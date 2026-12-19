@@ -1,6 +1,10 @@
 import { LearningPathNode, LearningPath } from '../entities/LearningPathNode';
 import { SkillScore } from '../entities/SkillScore';
 import { ADAPTIVE_THRESHOLDS, getRouteStrategy } from '@/core/constants/adaptiveThresholds';
+import {
+  getTurkishPlacementEntryNodeId,
+  getTurkishPlacementUnlockedNodeIds,
+} from './TurkishCefrPlacement';
 
 export interface AdaptRoadmapOptions {
   placementCefr?: string;
@@ -39,6 +43,13 @@ export class RouteEngine {
       } else if (options.placementCefr === 'A1' || options.placementCefr === 'Pre-A1') {
         recommendedEntryId = 'node_eng_a1_m1_greetings';
       }
+    } else if (courseId === 'course_turkish_01' && options?.placementCefr) {
+      for (const unlockedId of getTurkishPlacementUnlockedNodeIds(options.placementCefr)) {
+        placementUnlockedIds.add(unlockedId);
+      }
+      recommendedEntryId = getTurkishPlacementEntryNodeId(
+        options.placementCefr as Parameters<typeof getTurkishPlacementEntryNodeId>[0],
+      );
     }
 
     const adaptedNodes: LearningPathNode[] = [];

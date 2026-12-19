@@ -465,6 +465,15 @@ class SupabaseLessonRepository implements ILessonRepository {
       physicsLab: _physicsLab(
         raw['physicsLab'] ?? raw['physics_lab'],
       ),
+      turkishCarousel: _turkishCarousel(
+        raw['turkishCarousel'] ?? raw['turkish_carousel'],
+      ),
+      turkishGrammarLab: _turkishGrammarLab(
+        raw['turkishGrammarLab'] ?? raw['turkish_grammar_lab'],
+      ),
+      turkishSpeaking: _turkishSpeaking(
+        raw['turkishSpeaking'] ?? raw['turkish_speaking'],
+      ),
       interactiveQuestion: rawQuestion is Map
           ? _question(
               Map<String, dynamic>.from(rawQuestion),
@@ -472,6 +481,95 @@ class SupabaseLessonRepository implements ILessonRepository {
               skillId: skillId,
             )
           : fallbackQuestion,
+    );
+  }
+
+  static List<TurkishCarouselSlide>? _turkishCarousel(Object? value) {
+    if (value is! List) return null;
+    final out = <TurkishCarouselSlide>[];
+    for (final item in value.whereType<Map>()) {
+      final m = Map<String, dynamic>.from(item);
+      final turkishText = (m['turkishText'] ?? m['turkish_text'])?.toString().trim() ?? '';
+      if (turkishText.isEmpty) continue;
+      out.add(
+        TurkishCarouselSlide(
+          kind: (m['kind']?.toString() ?? 'vocab').trim(),
+          badgeUz: (m['badgeUz'] ?? m['badge_uz'])?.toString() ?? '',
+          badgeRu: (m['badgeRu'] ?? m['badge_ru'])?.toString() ?? '',
+          title: (m['title']?.toString() ?? '').trim(),
+          titleRu: (m['titleRu'] ?? m['title_ru'])?.toString(),
+          turkishText: turkishText,
+          pronunciation: m['pronunciation']?.toString(),
+          uzExplanation: (m['uzExplanation'] ?? m['uz_explanation'])?.toString() ?? '',
+          ruExplanation: (m['ruExplanation'] ?? m['ru_explanation'])?.toString() ?? '',
+          wrongUzbekTransfer: (m['wrongUzbekTransfer'] ?? m['wrong_uzbek_transfer'])?.toString(),
+          naturalTurkish: (m['naturalTurkish'] ?? m['natural_turkish'])?.toString(),
+        ),
+      );
+    }
+    return out.isEmpty ? null : List.unmodifiable(out);
+  }
+
+  static TurkishGrammarLab? _turkishGrammarLab(Object? value) {
+    if (value is! Map) return null;
+    final m = Map<String, dynamic>.from(value);
+    final root = m['root']?.toString().trim() ?? '';
+    if (root.isEmpty) return null;
+    final chain = <TurkishGrammarChainStep>[];
+    if (m['chain'] is List) {
+      for (final rawStep in (m['chain'] as List).whereType<Map>()) {
+        final s = Map<String, dynamic>.from(rawStep);
+        chain.add(
+          TurkishGrammarChainStep(
+            suffix: s['suffix']?.toString() ?? '',
+            surfaceForm: (s['surfaceForm'] ?? s['surface_form'])?.toString() ?? '',
+            triggerVowel: (s['triggerVowel'] ?? s['trigger_vowel'])?.toString() ?? '',
+            ruleNoteUz: (s['ruleNoteUz'] ?? s['rule_note_uz'])?.toString() ?? '',
+            ruleNoteRu: (s['ruleNoteRu'] ?? s['rule_note_ru'])?.toString() ?? '',
+            meaningUz: (s['meaningUz'] ?? s['meaning_uz'])?.toString() ?? '',
+            meaningRu: (s['meaningRu'] ?? s['meaning_ru'])?.toString() ?? '',
+          ),
+        );
+      }
+    }
+    return TurkishGrammarLab(
+      title: m['title']?.toString() ?? '',
+      titleRu: (m['titleRu'] ?? m['title_ru'])?.toString(),
+      root: root,
+      rootMeaningUz: (m['rootMeaningUz'] ?? m['root_meaning_uz'])?.toString() ?? '',
+      rootMeaningRu: (m['rootMeaningRu'] ?? m['root_meaning_ru'])?.toString() ?? '',
+      harmonyType: (m['harmonyType'] ?? m['harmony_type'])?.toString() ?? '2-way',
+      chain: List.unmodifiable(chain),
+      challengePromptUz: (m['challengePromptUz'] ?? m['challenge_prompt_uz'])?.toString() ?? '',
+      challengePromptRu: (m['challengePromptRu'] ?? m['challenge_prompt_ru'])?.toString() ?? '',
+      challengeStem: (m['challengeStem'] ?? m['challenge_stem'])?.toString() ?? '',
+      challengeOptions: _strings(m['challengeOptions'] ?? m['challenge_options']),
+      correctOptionIndex: ((m['correctOptionIndex'] ?? m['correct_option_index']) as num?)?.toInt() ?? 0,
+      explanationUz: (m['explanationUz'] ?? m['explanation_uz'])?.toString() ?? '',
+      explanationRu: (m['explanationRu'] ?? m['explanation_ru'])?.toString() ?? '',
+    );
+  }
+
+  static TurkishSpeakingActivity? _turkishSpeaking(Object? value) {
+    if (value is! Map) return null;
+    final m = Map<String, dynamic>.from(value);
+    final targetPhrase = (m['targetPhrase'] ?? m['target_phrase'])?.toString().trim() ?? '';
+    if (targetPhrase.isEmpty) return null;
+    return TurkishSpeakingActivity(
+      scenario: m['scenario']?.toString() ?? '',
+      scenarioRu: (m['scenarioRu'] ?? m['scenario_ru'])?.toString(),
+      targetPhrase: targetPhrase,
+      pronunciationGuide: (m['pronunciationGuide'] ?? m['pronunciation_guide'])?.toString() ?? '',
+      meaningUz: (m['meaningUz'] ?? m['meaning_uz'])?.toString() ?? '',
+      meaningRu: (m['meaningRu'] ?? m['meaning_ru'])?.toString() ?? '',
+      audioSrc: (m['audioSrc'] ?? m['audio_src'])?.toString(),
+      slowAudioSrc: (m['slowAudioSrc'] ?? m['slow_audio_src'])?.toString(),
+      roleplayPromptTr: (m['roleplayPromptTr'] ?? m['roleplay_prompt_tr'])?.toString() ?? '',
+      roleplayPromptUz: (m['roleplayPromptUz'] ?? m['roleplay_prompt_uz'])?.toString() ?? '',
+      roleplayPromptRu: (m['roleplayPromptRu'] ?? m['roleplay_prompt_ru'])?.toString() ?? '',
+      modelReplies: _strings(m['modelReplies'] ?? m['model_replies']),
+      tipsUz: _strings(m['tipsUz'] ?? m['tips_uz']),
+      tipsRu: _strings(m['tipsRu'] ?? m['tips_ru']),
     );
   }
 
@@ -599,6 +697,7 @@ class SupabaseLessonRepository implements ILessonRepository {
           : null,
       requiresMastery:
           courseId != 'course_physics_01' &&
+          courseId != 'course_turkish_01' &&
           raw['steps'] is List &&
           (raw['steps'] as List).whereType<Map>().any(
             (step) =>

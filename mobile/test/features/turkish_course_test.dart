@@ -1,0 +1,185 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+import 'package:bilimyol_mobile/core/theme/app_theme.dart';
+import 'package:bilimyol_mobile/data/datasources/turkish_curriculum.dart';
+import 'package:bilimyol_mobile/data/repositories/in_memory_course_repository.dart';
+import 'package:bilimyol_mobile/data/repositories/in_memory_learner_repository.dart';
+import 'package:bilimyol_mobile/data/repositories/in_memory_lesson_repository.dart';
+import 'package:bilimyol_mobile/data/services/demo_ai_tutor_service.dart';
+import 'package:bilimyol_mobile/data/services/i_ai_tutor_service.dart';
+import 'package:bilimyol_mobile/domain/entities/course.dart';
+import 'package:bilimyol_mobile/domain/entities/learning_path_node.dart';
+import 'package:bilimyol_mobile/domain/entities/question.dart';
+import 'package:bilimyol_mobile/domain/personalization/route_engine.dart';
+import 'package:bilimyol_mobile/domain/personalization/skill_scoring_engine.dart';
+import 'package:bilimyol_mobile/domain/usecases/submit_placement_test_use_case.dart';
+import 'package:bilimyol_mobile/features/lesson/turkish_experience_widgets.dart';
+
+void main() {
+  TestWidgetsFlutterBinding.ensureInitialized();
+  setUp(() => SharedPreferences.setMockInitialValues({}));
+
+  test('turkish curriculum exposes 7 modules, 6 skills, 43 lessons, 18 placement items, and 144+ flashcards', () async {
+    expect(turkishCourse.id, turkishCourseId);
+    expect(turkishCourse.subject, SubjectType.turkish);
+    expect(turkishSkills, hasLength(6));
+    expect(turkishLessons, hasLength(43));
+    expect(turkishTeachingLessonIds, hasLength(36));
+    expect(turkishRoadmapNodes, hasLength(43));
+    expect(turkishPlacementQuestions, hasLength(18));
+    expect(turkishAllFlashcards.length, greaterThanOrEqualTo(144));
+
+    final courseRepo = InMemoryCourseRepository();
+    final lessonRepo = InMemoryLessonRepository();
+    final allCourses = await courseRepo.getAllCourses();
+    expect(allCourses.any((c) => c.id == turkishCourseId), isTrue);
+    expect(allCourses.any((c) => c.id == 'course_math_01'), isTrue);
+    expect(allCourses.any((c) => c.id == 'course_eng_01'), isTrue);
+    expect(allCourses.any((c) => c.id == 'course_physics_01'), isTrue);
+
+    for (final lessonId in turkishTeachingLessonIds) {
+      final lesson = await lessonRepo.getLessonById(lessonId);
+      expect(lesson, isNotNull, reason: lessonId);
+      expect(lesson!.steps.length, greaterThanOrEqualTo(11), reason: lessonId);
+      expect(
+        lesson.steps.any((s) => (s.turkishCarousel?.length ?? 0) >= 4),
+        isTrue,
+        reason: '$lessonId missing carousel',
+      );
+      expect(
+        lesson.steps.any((s) => (s.turkishGrammarLab?.chain.isNotEmpty ?? false)),
+        isTrue,
+        reason: '$lessonId missing grammar lab',
+      );
+      expect(
+        lesson.steps.any((s) => (s.turkishSpeaking?.roleplayPromptTr.isNotEmpty ?? false)),
+        isTrue,
+        reason: '$lessonId missing speaking studio',
+      );
+      expect(
+        lesson.steps.any((s) => (s.flashcards?.length ?? 0) >= 4),
+        isTrue,
+        reason: '$lessonId missing flashcards',
+      );
+    }
+  });
+
+  test('Turkish İ/i and I/ı normalization, CEFR placement isolation, and Demo AI Speaking Partner work cleanly', () async {
+    expect(
+      normalizeTurkishTextAnswer("İstanbul'da çalışıyorum!"),
+      "istanbul'da çalışıyorum",
+    );
+    expect(normalizeTurkishTextAnswer('Iğdır'), 'ığdır');
+
+    final courseRepo = InMemoryCourseRepository();
+    final learnerRepo = InMemoryLearnerRepository();
+    final useCase = SubmitPlacementTestUseCase(courseRepo, learnerRepo);
+    final subs = turkishPlacementQuestions
+        .map(
+          (q) => QuestionAnswerSubmission(
+            questionId: q.id,
+            selectedIndex: q.correctIndex,
+            isCorrect: true,
+            timeSpentSeconds: 8,
+          ),
+        )
+        .toList();
+
+    final result = await useCase.execute(turkishCourseId, subs);
+    expect(result.cefrLevel, 'C1');
+    expect(
+      SkillScoringEngine.computeTurkishPlacementCefr(
+        turkishPlacementQuestions,
+        subs,
+      ),
+      'C1',
+    );
+
+    final profile = await learnerRepo.getProfile();
+    expect(profile.scoresByCourse[turkishCourseId], isNull);
+    expect(profile.placementCefrByCourse[turkishCourseId], 'C1');
+
+    final adapted = RouteEngine.adaptRoadmap(
+      courseId: turkishCourseId,
+      baseNodes: turkishRoadmapNodes,
+      skillScores: const {},
+      completedNodeIds: const [],
+      completedReinforcementIds: const [],
+      placementCefrTier: 'B2',
+    );
+    final b2Entry = adapted.nodes.firstWhere((n) => n.id == 'node_tr_b2_01');
+    expect(b2Entry.status, NodeStatus.available);
+    expect(adapted.activeNodeId, 'node_tr_b2_01');
+
+    final tutor = DemoAITutorService();
+    final reply = await tutor.askTutor(
+      const AskTutorRequest(
+        message: 'Merhaba, İstanbulde yaşıyorum',
+        courseId: turkishCourseId,
+        language: 'uz',
+      ),
+    );
+    expect(reply.answer, contains('1)'));
+    expect(reply.answer, contains('5)'));
+  });
+
+  for (final brightness in [Brightness.light, Brightness.dark]) {
+    testWidgets(
+      'Turkish interactive widgets render cleanly at 360x800 in ${brightness.name} mode with zero overflow',
+      (tester) async {
+        tester.view.physicalSize = const Size(360, 800);
+        tester.view.devicePixelRatio = 1.0;
+        addTearDown(tester.view.resetPhysicalSize);
+        addTearDown(tester.view.resetDevicePixelRatio);
+
+        final lesson = turkishLessons['lesson_tr_a1_01']!;
+        final carousel = lesson.steps
+            .firstWhere((s) => s.turkishCarousel != null)
+            .turkishCarousel!;
+        final lab = lesson.steps
+            .firstWhere((s) => s.turkishGrammarLab != null)
+            .turkishGrammarLab!;
+        final speaking = lesson.steps
+            .firstWhere((s) => s.turkishSpeaking != null)
+            .turkishSpeaking!;
+
+        await tester.pumpWidget(
+          MaterialApp(
+            theme: brightness == Brightness.dark
+                ? AppTheme.darkTheme
+                : AppTheme.lightTheme,
+            home: Scaffold(
+              body: SingleChildScrollView(
+                padding: const EdgeInsets.all(16),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    const TurkishDomainPill(domain: 'speaking', isRu: false),
+                    const SizedBox(height: 12),
+                    TurkishCarouselDeckWidget(slides: carousel, isRu: false),
+                    const SizedBox(height: 12),
+                    TurkishGrammarVisualizerWidget(lab: lab, isRu: false),
+                    const SizedBox(height: 12),
+                    TurkishSpeakingStudioWidget(
+                      activity: speaking,
+                      isRu: false,
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ),
+        );
+        await tester.pumpAndSettle();
+
+        expect(find.textContaining('Konuşma'), findsWidgets);
+        expect(find.text(carousel.first.title), findsOneWidget);
+        expect(find.textContaining(lab.root), findsWidgets);
+        expect(find.textContaining(speaking.targetPhrase), findsWidgets);
+        expect(tester.takeException(), isNull);
+      },
+    );
+  }
+}

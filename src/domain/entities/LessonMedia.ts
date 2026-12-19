@@ -1,4 +1,4 @@
-export type MediaLanguage = 'en' | 'uz' | 'ru';
+export type MediaLanguage = 'en' | 'tr' | 'uz' | 'ru';
 
 interface MediaBase {
   id?: string;
@@ -36,7 +36,7 @@ export const isSafeLessonImageSource = (value: unknown): value is string =>
   typeof value === 'string' && lessonAsset.test(value) && imageExt.test(value);
 
 const isApprovedLanguage = (value: unknown): value is MediaLanguage =>
-  value === 'en' || value === 'uz' || value === 'ru';
+  value === 'en' || value === 'tr' || value === 'uz' || value === 'ru';
 
 const isValidVtt = (value: unknown): value is string =>
   typeof value === 'string' && lessonAsset.test(value) && value.endsWith('.vtt');

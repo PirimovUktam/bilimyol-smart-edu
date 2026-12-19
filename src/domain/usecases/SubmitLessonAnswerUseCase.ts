@@ -107,7 +107,11 @@ export class SubmitLessonAnswerUseCase {
     language: 'uz' | 'ru' = 'uz',
   ): Promise<LessonAnswerResult> {
     const trimmed = answerText.trim();
-    const answerLanguage = question.courseId === 'course_eng_01' ? undefined : 'uz';
+    const answerLanguage = question.courseId === 'course_turkish_01'
+      ? 'tr'
+      : question.courseId === 'course_eng_01'
+      ? undefined
+      : 'uz';
     const normalized = normalizeFreeTextAnswer(trimmed, answerLanguage);
     const qType = question.questionType === 'fill_blank' ? 'fill_blank' : 'text_input';
 
@@ -195,13 +199,15 @@ export class SubmitLessonAnswerUseCase {
       overallScore = serverResult.overallScore;
       xpAwarded = serverResult.xpAwarded;
     } else {
+      const structuredLanguage = question.courseId === 'course_turkish_01' ? 'tr' : undefined;
       if (qType === 'word_match') {
-        isCorrect = evaluateWordMatch(payload.matchPairs ?? {}, question.matchPairs ?? []);
+        isCorrect = evaluateWordMatch(payload.matchPairs ?? {}, question.matchPairs ?? [], structuredLanguage);
       } else if (qType === 'sentence_order') {
         isCorrect = evaluateSentenceOrder(
           payload.orderedTokens ?? [],
           question.orderedTokens ?? [],
           question.acceptedAnswers ?? [],
+          structuredLanguage,
         );
       }
       explanation = isCorrect

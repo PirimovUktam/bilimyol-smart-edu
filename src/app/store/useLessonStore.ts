@@ -94,7 +94,11 @@ const hasPassedRequiredQuestions = (lesson: Lesson, answeredQuestionIds: string[
       !isValidAssessment(step.interactiveQuestion, lesson.courseId, lesson.skillId, allowMultiSkill)))) return false;
   const requiredIds = new Set(lesson.steps.flatMap((step) => step.interactiveQuestion ? [step.interactiveQuestion.id] : []));
   // complete_lesson currently rejects an empty required-assessment set too.
-  if (lesson.courseId === 'course_computer_literacy_01' || lesson.courseId === 'course_physics_01') {
+  if (
+    lesson.courseId === 'course_computer_literacy_01' ||
+    lesson.courseId === 'course_physics_01' ||
+    lesson.courseId === 'course_turkish_01'
+  ) {
     const correctCount = [...requiredIds].filter((id) => answeredQuestionIds.includes(id)).length;
     return requiredIds.size > 0 && correctCount >= Math.ceil(requiredIds.size * 0.8);
   }
@@ -431,7 +435,9 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     if (!currentLesson.requiresMastery && !hasPassedRequiredQuestions(currentLesson, get().answeredQuestionIds)) {
       set({
         error:
-          currentLesson.courseId === 'course_physics_01' || currentLesson.courseId === 'course_computer_literacy_01'
+          currentLesson.courseId === 'course_physics_01' ||
+          currentLesson.courseId === 'course_computer_literacy_01' ||
+          currentLesson.courseId === 'course_turkish_01'
             ? 'Darsni yakunlash uchun sinov savollarining kamida 80 foiziga to‘g‘ri javob bering.'
             : 'Darsni yakunlaş uçun barça yaroqli sinov savollariga töğri javob bering. Savol yetişmasa, darsni qayta oçing.',
       });

@@ -106,7 +106,33 @@ class LocalizedFeedback {
       );
 }
 
-String normalizeTextAnswer(String input, {bool uzbek = false}) {
+String normalizeTurkishTextAnswer(String input) {
+  var value = input.trim();
+  if (value.isEmpty) return '';
+  value = value
+      .replaceAll('\u2019', "'")
+      .replaceAll('\u2018', "'")
+      .replaceAll('\u02bc', "'")
+      .replaceAll('\u02bb', "'")
+      .replaceAll('\u00b4', "'")
+      .replaceAll('`', "'")
+      .replaceAll(',', ' ')
+      .replaceAll('İ', 'i')
+      .replaceAll('I', 'ı')
+      .toLowerCase()
+      .replaceAll('\u0307', '')
+      .replaceAll(RegExp(r'\s+'), ' ')
+      .replaceAll(RegExp(r'[.!?;]+$'), '')
+      .trim();
+  return value;
+}
+
+String normalizeTextAnswer(
+  String input, {
+  bool uzbek = false,
+  bool turkish = false,
+}) {
+  if (turkish) return normalizeTurkishTextAnswer(input);
   var value = (uzbek ? legacyUzbekSpelling(input) : input).trim();
   if (value.isEmpty) return '';
   value = value
@@ -213,11 +239,18 @@ class Question {
       mode == QuestionMode.textInput || mode == QuestionMode.fillBlank;
 
   bool isTextAnswerCorrect(String input) {
-    final uzbek = courseId != 'course_eng_01';
-    final normalized = normalizeTextAnswer(input, uzbek: uzbek);
+    final turkish = courseId == 'course_turkish_01';
+    final uzbek = !turkish && courseId != 'course_eng_01';
+    final normalized = normalizeTextAnswer(
+      input,
+      uzbek: uzbek,
+      turkish: turkish,
+    );
     if (normalized.isEmpty) return false;
     return acceptedAnswers.any(
-      (candidate) => normalizeTextAnswer(candidate, uzbek: uzbek) == normalized,
+      (candidate) =>
+          normalizeTextAnswer(candidate, uzbek: uzbek, turkish: turkish) ==
+          normalized,
     );
   }
 

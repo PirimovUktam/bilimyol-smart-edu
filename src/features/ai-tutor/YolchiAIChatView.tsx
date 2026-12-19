@@ -25,6 +25,20 @@ const prompts = [
   { get title() { return t('tutor.example'); }, icon: BookOpen },
   { get title() { return t('tutor.quiz'); }, icon: HelpCircle },
 ];
+const TURKISH_ROLEPLAY_PROMPTS_UZ = [
+  { title: '☕ Kafeda: «Bir Türk kahvesi lütfen» — rol o‘yini boshlaylik', icon: MessagesSquare },
+  { title: '🛍️ Do‘konda: narx so‘rash va savdolashish dialogi', icon: MessagesSquare },
+  { title: '✈️ Aeroport va mehmonxonada ro‘yxatdan o‘tish suhbati', icon: MessagesSquare },
+  { title: '💼 Ish suhbati / Universitetda o‘zimni tanishtirish', icon: BookOpen },
+  { title: '🎓 TYS Konuşma (B2–C1): fikr bildirish va 5 bosqichli tahlil', icon: HelpCircle },
+];
+const TURKISH_ROLEPLAY_PROMPTS_RU = [
+  { title: '☕ В кафе: ролевая игра «Bir Türk kahvesi lütfen»', icon: MessagesSquare },
+  { title: '🛍️ В магазине: диалог о цене и размерах на турецком', icon: MessagesSquare },
+  { title: '✈️ Аэропорт и отель: регистрация и вопросы по-турецки', icon: MessagesSquare },
+  { title: '💼 Собеседование / Университет: рассказ о себе на турецком', icon: BookOpen },
+  { title: '🎓 TYS Konuşma (B2–C1): монолог и разбор ошибок по 5 шагам', icon: HelpCircle },
+];
 
 export function YolchiAIChatView({ onStartLesson }: { onStartLesson: () => void }) {
   const { t } = useTranslation();
@@ -119,6 +133,9 @@ export function TutorConversation({
   compact?: boolean;
 }) {
   const { t, language } = useTranslation();
+  const activePrompts = courseId === 'course_turkish_01'
+    ? (language === 'ru' ? TURKISH_ROLEPLAY_PROMPTS_RU : TURKISH_ROLEPLAY_PROMPTS_UZ)
+    : prompts;
   const [messages, setMessages] = useState(() => readTutorHistory(conversation));
   const [draft, setDraft] = useState('');
   const [waiting, setWaiting] = useState(false);
@@ -308,7 +325,7 @@ export function TutorConversation({
               <p className="heading text-lg font-extrabold">{t('tutor.whichTopic')}</p>
               <p className="mx-auto mt-2 max-w-sm text-sm text-slatefine">{t('tutor.promptDescription')}</p>
               <div className={'mt-5 flex flex-wrap justify-center gap-2 ' + (compact ? '' : 'xl:hidden')}>
-                {prompts.map(({ title }) => (
+                {activePrompts.map(({ title }) => (
                   <Button key={title} size="sm" variant="outline" disabled={waiting} onClick={() => void send(title)}>
                     {title}
                   </Button>
@@ -407,7 +424,7 @@ export function TutorConversation({
             <span className="highlight">{t('tutor.quickPrompts')}</span>
             <h2 className="heading text-sm font-extrabold">{t('tutor.start')}</h2>
             <div className="space-y-1 pt-1">
-              {prompts.map(({ title, icon: Icon }) => (
+              {activePrompts.map(({ title, icon: Icon }) => (
                 <button
                   type="button"
                   key={title}

@@ -4,6 +4,7 @@ import { ENGLISH_A1_CURRICULUM_META } from './english/a1';
 import { ENGLISH_ALL_LESSONS_ORDER } from './english';
 import { COMPUTER_LITERACY_COURSE, COMPUTER_LITERACY_SKILLS } from './computerLiteracyCatalog';
 import { PHYSICS_COURSE } from './physicsCatalog';
+import { TURKISH_COURSE } from './turkishCatalog';
 
 export const SEED_COURSES: Course[] = [
   {
@@ -56,4 +57,5 @@ export const SEED_COURSES: Course[] = [
     totalStudentsEstimate: 850,
   },
   PHYSICS_COURSE,
+  TURKISH_COURSE,
 ];

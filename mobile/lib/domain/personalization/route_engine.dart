@@ -17,6 +17,31 @@ class RouteEngine {
     return null;
   }
 
+  static Set<String> _turkishPlacementUnlockedIds(String? rawTier) {
+    return switch (rawTier?.trim().toUpperCase()) {
+      'C2' || 'C1' => const {
+        'node_tr_a2_01',
+        'node_tr_b1_01',
+        'node_tr_b2_01',
+        'node_tr_c1_01',
+      },
+      'B2' => const {'node_tr_a2_01', 'node_tr_b1_01', 'node_tr_b2_01'},
+      'B1' => const {'node_tr_a2_01', 'node_tr_b1_01'},
+      'A2' => const {'node_tr_a2_01'},
+      _ => const {},
+    };
+  }
+
+  static String? _turkishPlacementEntryId(String? rawTier) {
+    return switch (rawTier?.trim().toUpperCase()) {
+      'C2' || 'C1' => 'node_tr_c1_01',
+      'B2' => 'node_tr_b2_01',
+      'B1' => 'node_tr_b1_01',
+      'A2' => 'node_tr_a2_01',
+      _ => null,
+    };
+  }
+
   /// Generates or adapts an adaptive learning path based on skill scores and completed nodes.
   static LearningPath adaptRoadmap({
     required String courseId,
@@ -62,16 +87,19 @@ class RouteEngine {
         (prereqId) => effectiveCompletedIds.contains(prereqId),
       );
       final placementUnlocked =
-          courseId == 'course_eng_01' &&
-          ((effectivePlacementTier == 'A2' &&
-                  baseNode.id == 'node_eng_a2_m1_directions') ||
-              (effectivePlacementTier == 'B1' &&
-                  (baseNode.id == 'node_eng_a2_m1_directions' ||
-                      baseNode.id == 'node_eng_b1_m1_travel')));
+          (courseId == 'course_eng_01' &&
+              ((effectivePlacementTier == 'A2' &&
+                      baseNode.id == 'node_eng_a2_m1_directions') ||
+                  (effectivePlacementTier == 'B1' &&
+                      (baseNode.id == 'node_eng_a2_m1_directions' ||
+                          baseNode.id == 'node_eng_b1_m1_travel')))) ||
+          (courseId == 'course_turkish_01' &&
+              _turkishPlacementUnlockedIds(placementCefrTier)
+                  .contains(baseNode.id));
       // Diagnostic >= 80% skips linear/foundational skill nodes, while keeping
       // rich CEFR modules, unit checkpoints, and level exit exams gated.
       final allowDiagnosticSkip =
-          courseId != 'course_eng_01' ||
+          (courseId != 'course_eng_01' && courseId != 'course_turkish_01') ||
           (!baseNode.hasRichExercise && !baseNode.isCheckpoint);
       final masteredViaDiagnostic =
           allowDiagnosticSkip &&
@@ -149,13 +177,15 @@ class RouteEngine {
 
     adaptedNodes.sort((a, b) => a.order.compareTo(b.order));
 
-    // Determine active node (respect placed English entry when unlocked)
+    // Determine active node (respect placed English/Turkish entry when unlocked)
     final placedTargetId = courseId == 'course_eng_01'
         ? (effectivePlacementTier == 'B1'
               ? 'node_eng_b1_m1_travel'
               : effectivePlacementTier == 'A2'
               ? 'node_eng_a2_m1_directions'
               : null)
+        : courseId == 'course_turkish_01'
+        ? _turkishPlacementEntryId(placementCefrTier)
         : null;
     final placedEntryNode = placedTargetId == null
         ? null
@@ -206,6 +236,10 @@ class RouteEngine {
             (effectivePlacementTier == 'B1' &&
                 (node.id == 'node_eng_a2_m1_directions' ||
                     node.id == 'node_eng_b1_m1_travel')))) {
+      return true;
+    }
+    if (node.courseId == 'course_turkish_01' &&
+        _turkishPlacementUnlockedIds(placementCefrTier).contains(node.id)) {
       return true;
     }
     if (node.status == NodeStatus.available ||

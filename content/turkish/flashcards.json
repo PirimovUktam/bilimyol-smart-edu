@@ -1,0 +1,4466 @@
+[
+  {
+    "lessonId": "lesson_tr_a1_01",
+    "moduleId": "tr_a1",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_01_1",
+      "front": "Merhaba",
+      "backUz": "Salom / Assalomu alaykum",
+      "backRu": "Здравствуйте / Привет",
+      "ipa": "[mer-ha-BA]",
+      "partOfSpeech": "ünlem",
+      "cefrLevel": "A1",
+      "example": "Merhaba, ben Sardor. Nasılsınız?",
+      "exampleUz": "Salom, men Sardorman. Qalaysiz?",
+      "exampleRu": "Здравствуйте, я Сардор. Как вы?",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_01_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_istanbul_ferry.png",
+      "alt": "Istanbul Bosfor paromida quyoshli tong va ikki suhbatdoshning salomlashish sahnasi.",
+      "altRu": "Солнечное утро на пароме через Босфор в Стамбуле и сцена приветствия двух собеседников.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_01",
+    "moduleId": "tr_a1",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_01_2",
+      "front": "Hoş bulduk",
+      "backUz": "Xush ko‘rdik (Hoş geldiniz javobi)",
+      "backRu": "Рад(ы) встрече (ответ на Hoş geldiniz)",
+      "ipa": "[hoş bul-DUK]",
+      "partOfSpeech": "kalıp ifade",
+      "cefrLevel": "A1",
+      "example": "Hoş geldiniz! — Hoş bulduk, teşekkür ederim.",
+      "exampleUz": "Xush kelibsiz! — Xush ko‘rdik, rahmat.",
+      "exampleRu": "Добро пожаловать! — Рад встрече, спасибо.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_01_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_istanbul_ferry.png",
+      "alt": "Istanbul Bosfor paromida quyoshli tong va ikki suhbatdoshning salomlashish sahnasi.",
+      "altRu": "Солнечное утро на пароме через Босфор в Стамбуле и сцена приветствия двух собеседников.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_01",
+    "moduleId": "tr_a1",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_01_3",
+      "front": "Memnun oldum",
+      "backUz": "Tanishganimdan xursandman",
+      "backRu": "Приятно познакомиться",
+      "ipa": "[mem-NUN ol-DUM]",
+      "partOfSpeech": "kalıp ifade",
+      "cefrLevel": "A1",
+      "example": "Tanıştığımıza çok memnun oldum.",
+      "exampleUz": "Tanishganimizdan juda xursandman.",
+      "exampleRu": "Очень приятно с вами познакомиться.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_01_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_istanbul_ferry.png",
+      "alt": "Istanbul Bosfor paromida quyoshli tong va ikki suhbatdoshning salomlashish sahnasi.",
+      "altRu": "Солнечное утро на пароме через Босфор в Стамбуле и сцена приветствия двух собеседников.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_01",
+    "moduleId": "tr_a1",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_01_4",
+      "front": "Anlamak",
+      "backUz": "Tushunmoq (≠ düşünmek: o‘ylamoq)",
+      "backRu": "Понимать (≠ düşünmek: думать)",
+      "ipa": "[an-la-MAK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "A1",
+      "example": "Evet, şimdi çok iyi anladım!",
+      "exampleUz": "Ha, endi juda yaxshi tushundim!",
+      "exampleRu": "Да, теперь я очень хорошо понял!",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_01_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_istanbul_ferry.png",
+      "alt": "Istanbul Bosfor paromida quyoshli tong va ikki suhbatdoshning salomlashish sahnasi.",
+      "altRu": "Солнечное утро на пароме через Босфор в Стамбуле и сцена приветствия двух собеседников.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_02",
+    "moduleId": "tr_a1",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_02_1",
+      "front": "Nerelisiniz?",
+      "backUz": "Qayerliksiz?",
+      "backRu": "Откуда вы?",
+      "ipa": "[ne-re-li-si-NİZ]",
+      "partOfSpeech": "soru",
+      "cefrLevel": "A1",
+      "example": "Siz nerelisiniz? — Özbekistanlıyım.",
+      "exampleUz": "Siz qayerliksiz? — O‘zbekistonlikman.",
+      "exampleRu": "Откуда вы? — Я из Узбекистана.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_02_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_campus_intro.png",
+      "alt": "Universitet hovlisida daftar ushlagan talabalarning tanishuv suhbati.",
+      "altRu": "Студенты с тетрадями во дворе университета знакомятся друг с другом.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_02",
+    "moduleId": "tr_a1",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_02_2",
+      "front": "Öğrenci",
+      "backUz": "Talaba / O‘quvchi",
+      "backRu": "Студент / Ученик",
+      "ipa": "[öğ-ren-Cİ]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "A1",
+      "example": "Ben üniversitede öğrenciyim.",
+      "exampleUz": "Men universitetda talabaman.",
+      "exampleRu": "Я студент в университете.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_02_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_campus_intro.png",
+      "alt": "Universitet hovlisida daftar ushlagan talabalarning tanishuv suhbati.",
+      "altRu": "Студенты с тетрадями во дворе университета знакомятся друг с другом.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_02",
+    "moduleId": "tr_a1",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_02_3",
+      "front": "Şimdi",
+      "backUz": "Hozir (≠ hazır: tayyor)",
+      "backRu": "Сейчас (≠ hazır: готов)",
+      "ipa": "[şim-Dİ]",
+      "partOfSpeech": "zarf",
+      "cefrLevel": "A1",
+      "example": "Şimdi Türkçe dersi başlıyor.",
+      "exampleUz": "Hozir turk tili darsi boshlanmoqda.",
+      "exampleRu": "Сейчас начинается урок турецкого.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_02_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_campus_intro.png",
+      "alt": "Universitet hovlisida daftar ushlagan talabalarning tanishuv suhbati.",
+      "altRu": "Студенты с тетрадями во дворе университета знакомятся друг с другом.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_02",
+    "moduleId": "tr_a1",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_02_4",
+      "front": "Saatler",
+      "backUz": "Soatlar (-ler istisnosi)",
+      "backRu": "Часы (исключение с -ler)",
+      "ipa": "[sa-at-LER]",
+      "partOfSpeech": "isim (istisna)",
+      "cefrLevel": "A1",
+      "example": "Duvar saatleri çok şık.",
+      "exampleUz": "Devor soatlari juda chiroyli.",
+      "exampleRu": "Настенные часы очень стильные.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_02_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_campus_intro.png",
+      "alt": "Universitet hovlisida daftar ushlagan talabalarning tanishuv suhbati.",
+      "altRu": "Студенты с тетрадями во дворе университета знакомятся друг с другом.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_03",
+    "moduleId": "tr_a1",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_03_1",
+      "front": "Kaç lira?",
+      "backUz": "Necha lira?",
+      "backRu": "Сколько лир?",
+      "ipa": "[kaç li-RA]",
+      "partOfSpeech": "soru",
+      "cefrLevel": "A1",
+      "example": "Bu kitap kaç lira acaba?",
+      "exampleUz": "Bu kitob necha lira ekan?",
+      "exampleRu": "Сколько стоит эта книга?",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_03_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_bazaar_market.png",
+      "alt": "Istanbul bozorida ziravorlar va yangi mevalar rastasi oldida xarid sahnasi.",
+      "altRu": "Сцена покупки специй и свежих фруктов на стамбульском базаре.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_03",
+    "moduleId": "tr_a1",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_03_2",
+      "front": "Buçuk",
+      "backUz": "Yarim (butun sondan keyin: 2,5)",
+      "backRu": "С половиной (после целого числа)",
+      "ipa": "[bu-ÇUK]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "A1",
+      "example": "Ders saat iki buçukta başlıyor.",
+      "exampleUz": "Dars soat ikki yarimda boshlanadi.",
+      "exampleRu": "Урок начинается в 2:30.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_03_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_bazaar_market.png",
+      "alt": "Istanbul bozorida ziravorlar va yangi mevalar rastasi oldida xarid sahnasi.",
+      "altRu": "Сцена покупки специй и свежих фруктов на стамбульском базаре.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_03",
+    "moduleId": "tr_a1",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_03_3",
+      "front": "Çeyrek",
+      "backUz": "Chorak (15 daqiqa)",
+      "backRu": "Четверть (15 минут)",
+      "ipa": "[çey-REK]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "A1",
+      "example": "Saat beşe çeyrek var.",
+      "exampleUz": "Soat beshga o‘n besh daqiqa kam (4:45).",
+      "exampleRu": "Без пятнадцати пять (4:45).",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_03_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_bazaar_market.png",
+      "alt": "Istanbul bozorida ziravorlar va yangi mevalar rastasi oldida xarid sahnasi.",
+      "altRu": "Сцена покупки специй и свежих фруктов на стамбульском базаре.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_03",
+    "moduleId": "tr_a1",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_03_4",
+      "front": "Taze",
+      "backUz": "Yangi / barra (meva, non)",
+      "backRu": "Свежий",
+      "ipa": "[ta-ZE]",
+      "partOfSpeech": "sıfat",
+      "cefrLevel": "A1",
+      "example": "Fırından taze simit aldık.",
+      "exampleUz": "Nonvoyxonadan issiq yangi simit oldik.",
+      "exampleRu": "Мы купили свежий симит из пекарни.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_03_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_bazaar_market.png",
+      "alt": "Istanbul bozorida ziravorlar va yangi mevalar rastasi oldida xarid sahnasi.",
+      "altRu": "Сцена покупки специй и свежих фруктов на стамбульском базаре.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_04",
+    "moduleId": "tr_a1",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_04_1",
+      "front": "Mutfak",
+      "backUz": "Oshxona (mutfakta)",
+      "backRu": "Кухня (mutfakta)",
+      "ipa": "[mut-FAK]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "A1",
+      "example": "Mutfakta kahvaltı hazırlıyoruz.",
+      "exampleUz": "Oshxonada nonushta tayyorlayapmiz.",
+      "exampleRu": "Мы готовим завтрак на кухне.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_04_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_turkish_home.png",
+      "alt": "Shinam turk xonadonida oila a’zolari va an’anaviy nonushta dasturxoni.",
+      "altRu": "Уютная турецкая гостиная с традиционным семейным завтраком.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_04",
+    "moduleId": "tr_a1",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_04_2",
+      "front": "Ağabey (Abi)",
+      "backUz": "Aka",
+      "backRu": "Старший брат",
+      "ipa": "[aa-bi]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "A1",
+      "example": "Ağabeyim Ankara'da doktor.",
+      "exampleUz": "Akam Anqarada shifokor.",
+      "exampleRu": "Мой старший брат врач в Анкаре.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_04_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_turkish_home.png",
+      "alt": "Shinam turk xonadonida oila a’zolari va an’anaviy nonushta dasturxoni.",
+      "altRu": "Уютная турецкая гостиная с традиционным семейным завтраком.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_04",
+    "moduleId": "tr_a1",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_04_3",
+      "front": "Müsait",
+      "backUz": "Bo‘sh / vaqti bor (≠ bekâr)",
+      "backRu": "Свободен / доступен (≠ bekâr)",
+      "ipa": "[mü-sa-İT]",
+      "partOfSpeech": "sıfat",
+      "cefrLevel": "A1",
+      "example": "Yarın öğleden sonra müsait misiniz?",
+      "exampleUz": "Ertaga tushdan keyin bo‘shmisiz?",
+      "exampleRu": "Вы свободны завтра после обеда?",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_04_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_turkish_home.png",
+      "alt": "Shinam turk xonadonida oila a’zolari va an’anaviy nonushta dasturxoni.",
+      "altRu": "Уютная турецкая гостиная с традиционным семейным завтраком.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_04",
+    "moduleId": "tr_a1",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_04_4",
+      "front": "Var / Yok",
+      "backUz": "Bor / Yo‘q",
+      "backRu": "Есть / Нет",
+      "ipa": "[var / yok]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "A1",
+      "example": "Masada peynir var ama şeker yok.",
+      "exampleUz": "Stolda pishloq bor, lekin shakar yo‘q.",
+      "exampleRu": "На столе есть сыр, но нет сахара.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_04_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_turkish_home.png",
+      "alt": "Shinam turk xonadonida oila a’zolari va an’anaviy nonushta dasturxoni.",
+      "altRu": "Уютная турецкая гостиная с традиционным семейным завтраком.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_05",
+    "moduleId": "tr_a1",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_05_1",
+      "front": "Çalışmak",
+      "backUz": "Ishlamoq / dars tayyorlamoq (≠ işlemek)",
+      "backRu": "Работать / учиться (≠ işlemek)",
+      "ipa": "[ça-lış-MAK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "A1",
+      "example": "Her gün yarım saat Türkçe çalışıyorum.",
+      "exampleUz": "Har kuni yarim soat turk tili mashq qilaman.",
+      "exampleRu": "Каждый день я полчаса занимаюсь турецким.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_05_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_daily_routine.png",
+      "alt": "Ertalabki noutbuk, qahva chashkasi va deraza ortida yurayotgan Istanbul tramvayi.",
+      "altRu": "Утренний ноутбук, чашка кофе и стамбульский трамвай за окном.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_05",
+    "moduleId": "tr_a1",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_05_2",
+      "front": "Beklemek",
+      "backUz": "Kutmoq (bekliyorum)",
+      "backRu": "Ждать (bekliyorum)",
+      "ipa": "[bek-le-MEK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "A1",
+      "example": "Durakta otobüs bekliyorum.",
+      "exampleUz": "Bekatda avtobus kutyapman.",
+      "exampleRu": "Я жду автобус на остановке.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_05_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_daily_routine.png",
+      "alt": "Ertalabki noutbuk, qahva chashkasi va deraza ortida yurayotgan Istanbul tramvayi.",
+      "altRu": "Утренний ноутбук, чашка кофе и стамбульский трамвай за окном.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_05",
+    "moduleId": "tr_a1",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_05_3",
+      "front": "İzlemek",
+      "backUz": "Tomosha qilmoq (film, TV)",
+      "backRu": "Смотреть (фильм, ТВ)",
+      "ipa": "[iz-le-MEK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "A1",
+      "example": "Akşam Türkçe bir dizi izliyoruz.",
+      "exampleUz": "Kechqurun turkcha serial tomosha qilyapmiz.",
+      "exampleRu": "Вечером мы смотрим турецкий сериал.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_05_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_daily_routine.png",
+      "alt": "Ertalabki noutbuk, qahva chashkasi va deraza ortida yurayotgan Istanbul tramvayi.",
+      "altRu": "Утренний ноутбук, чашка кофе и стамбульский трамвай за окном.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_05",
+    "moduleId": "tr_a1",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_05_4",
+      "front": "Kütüphane",
+      "backUz": "Kutubxona",
+      "backRu": "Библиотека",
+      "ipa": "[kü-tüp-ha-NE]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "A1",
+      "example": "Kütüphanede sessizce okuyorum.",
+      "exampleUz": "Kutubxonada jim o‘qiyapman.",
+      "exampleRu": "Я тихо читаю в библиотеке.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_05_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_daily_routine.png",
+      "alt": "Ertalabki noutbuk, qahva chashkasi va deraza ortida yurayotgan Istanbul tramvayi.",
+      "altRu": "Утренний ноутбук, чашка кофе и стамбульский трамвай за окном.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_06",
+    "moduleId": "tr_a1",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_06_1",
+      "front": "Buyurun",
+      "backUz": "Marhamat (≠ merhamet: rahm)",
+      "backRu": "Пожалуйста / Прошу (≠ merhamet)",
+      "ipa": "[bu-YU-run]",
+      "partOfSpeech": "kalıp ifade",
+      "cefrLevel": "A1",
+      "example": "Buyurun, çayınız hazır!",
+      "exampleUz": "Marhamat, choyingiz tayyor!",
+      "exampleRu": "Пожалуйста, ваш чай готов!",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_06_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cafe_restaurant.png",
+      "alt": "Istanbuldagi dengiz bo‘yi kafesida lola shaklidagi choy stakanlari va simit.",
+      "altRu": "Уютное кафе у моря в Стамбуле со стаканчиками турецкого чая и симитом.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_06",
+    "moduleId": "tr_a1",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_06_2",
+      "front": "Afiyet olsun",
+      "backUz": "Osh bo‘lsin / Yoqimli ishtaha",
+      "backRu": "Приятного аппетита",
+      "ipa": "[a-fi-YET ol-SUN]",
+      "partOfSpeech": "kalıp ifade",
+      "cefrLevel": "A1",
+      "example": "Yemek çok lezzetli, afiyet olsun!",
+      "exampleUz": "Ovqat juda mazali, yoqimli ishtaha!",
+      "exampleRu": "Еда очень вкусная, приятного аппетита!",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_06_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cafe_restaurant.png",
+      "alt": "Istanbuldagi dengiz bo‘yi kafesida lola shaklidagi choy stakanlari va simit.",
+      "altRu": "Уютное кафе у моря в Стамбуле со стаканчиками турецкого чая и симитом.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_06",
+    "moduleId": "tr_a1",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_06_3",
+      "front": "Hesap lütfen",
+      "backUz": "Hisobni keltiring, iltimos",
+      "backRu": "Счёт, пожалуйста",
+      "ipa": "[he-SAP lüt-FEN]",
+      "partOfSpeech": "kalıp ifade",
+      "cefrLevel": "A1",
+      "example": "Pardon, hesap lütfen.",
+      "exampleUz": "Kechirasiz, hisobni bering, iltimos.",
+      "exampleRu": "Извините, счёт, пожалуйста.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_06_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cafe_restaurant.png",
+      "alt": "Istanbuldagi dengiz bo‘yi kafesida lola shaklidagi choy stakanlari va simit.",
+      "altRu": "Уютное кафе у моря в Стамбуле со стаканчиками турецкого чая и симитом.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a1_06",
+    "moduleId": "tr_a1",
+    "cefrLevel": "A1",
+    "card": {
+      "id": "fc_tr_a1_06_4",
+      "front": "Elinize sağlık",
+      "backUz": "Qo‘lingiz dard ko‘rmasin (ovqat uchun rahmat)",
+      "backRu": "Спасибо за вкусную еду (букв. здоровья вашим рукам)",
+      "ipa": "[e-li-ni-ZE saa-LIK]",
+      "partOfSpeech": "kalıp ifade",
+      "cefrLevel": "A1",
+      "example": "Çorba harikaydı, elinize sağlık!",
+      "exampleUz": "Sho‘rva ajoyib edi, qo‘lingiz dard ko‘rmasin!",
+      "exampleRu": "Суп был потрясающий, спасибо!",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a1_06_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cafe_restaurant.png",
+      "alt": "Istanbuldagi dengiz bo‘yi kafesida lola shaklidagi choy stakanlari va simit.",
+      "altRu": "Уютное кафе у моря в Стамбуле со стаканчиками турецкого чая и симитом.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a2_01",
+    "moduleId": "tr_a2",
+    "cefrLevel": "A2",
+    "card": {
+      "id": "fc_tr_a2_01_1",
+      "front": "İnmek (-dan)",
+      "backUz": "Transportdan / zinadan tushmoq (≠ düşmek)",
+      "backRu": "Выходить из транспорта / спускаться (≠ düşmek)",
+      "ipa": "[in-MEK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "A2",
+      "example": "Gelecek durakta metrodan ineceğiz.",
+      "exampleUz": "Keyingi bekatda metrodan tushamiz.",
+      "exampleRu": "На следующей остановке мы выйдем из метро.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a2_01_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_city_metro.png",
+      "alt": "Istanbul metro bekatida yo‘nalish xaritasi oldida yo‘l so‘rayotgan ikki yo‘lovchi.",
+      "altRu": "Двое пассажиров у схемы стамбульского метро спрашивают дорогу.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a2_01",
+    "moduleId": "tr_a2",
+    "cefrLevel": "A2",
+    "card": {
+      "id": "fc_tr_a2_01_2",
+      "front": "Sokağa dönmek",
+      "backUz": "Ko‘chaga burilmoq (sokak → sokağa)",
+      "backRu": "Повернуть на улицу (sokak → sokağa)",
+      "ipa": "[so-ka-A dön-MEK]",
+      "partOfSpeech": "ifade",
+      "cefrLevel": "A2",
+      "example": "Işıklardan sonra sağdaki sokağa dönün.",
+      "exampleUz": "Svetofordan keyin o‘ngdagi ko‘chaga buriling.",
+      "exampleRu": "После светофора поверните на улицу справа.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a2_01_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_city_metro.png",
+      "alt": "Istanbul metro bekatida yo‘nalish xaritasi oldida yo‘l so‘rayotgan ikki yo‘lovchi.",
+      "altRu": "Двое пассажиров у схемы стамбульского метро спрашивают дорогу.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a2_01",
+    "moduleId": "tr_a2",
+    "cefrLevel": "A2",
+    "card": {
+      "id": "fc_tr_a2_01_3",
+      "front": "Sormak (-a)",
+      "backUz": "So‘ramoq (kimga? -a/-e bilan!)",
+      "backRu": "Спрашивать (у кого? с падежом -a/-e!)",
+      "ipa": "[sor-MAK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "A2",
+      "example": "Anlamadığın yeri öğretmene sor.",
+      "exampleUz": "Tushunmagan joyingni o‘qituvchidan so‘ra.",
+      "exampleRu": "Спроси у учителя то, что не понял.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a2_01_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_city_metro.png",
+      "alt": "Istanbul metro bekatida yo‘nalish xaritasi oldida yo‘l so‘rayotgan ikki yo‘lovchi.",
+      "altRu": "Двое пассажиров у схемы стамбульского метро спрашивают дорогу.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a2_01",
+    "moduleId": "tr_a2",
+    "cefrLevel": "A2",
+    "card": {
+      "id": "fc_tr_a2_01_4",
+      "front": "Dümdüz",
+      "backUz": "To‘ppa-to‘g‘ri",
+      "backRu": "Прямо-прямо",
+      "ipa": "[düm-DÜZ]",
+      "partOfSpeech": "zarf",
+      "cefrLevel": "A2",
+      "example": "Köprüye kadar dümdüz yürüyün.",
+      "exampleUz": "Ko‘prikkacha to‘ppa-to‘g‘ri yuring.",
+      "exampleRu": "Идите прямо до самого моста.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a2_01_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_city_metro.png",
+      "alt": "Istanbul metro bekatida yo‘nalish xaritasi oldida yo‘l so‘rayotgan ikki yo‘lovchi.",
+      "altRu": "Двое пассажиров у схемы стамбульского метро спрашивают дорогу.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a2_02",
+    "moduleId": "tr_a2",
+    "cefrLevel": "A2",
+    "card": {
+      "id": "fc_tr_a2_02_1",
+      "front": "Kapının kolu",
+      "backUz": "Eshikning dastasi (belirtili tamlama)",
+      "backRu": "Дверная ручка (определённый изафет)",
+      "ipa": "[ka-pı-NIN ko-LU]",
+      "partOfSpeech": "isim tamlaması",
+      "cefrLevel": "A2",
+      "example": "Kapının kolunu yavaşça çevirin.",
+      "exampleUz": "Eshikning dastasini asta buring.",
+      "exampleRu": "Осторожно поверните дверную ручку.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a2_02_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_turkish_home.png",
+      "alt": "Yangi ijaraga olingan shinam xonadonda stolda turk qahvasi va uy kalitlari.",
+      "altRu": "Уютная арендованная квартира: турецкий кофе на столе и связка ключей.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a2_02",
+    "moduleId": "tr_a2",
+    "cefrLevel": "A2",
+    "card": {
+      "id": "fc_tr_a2_02_2",
+      "front": "Türk kahvesi",
+      "backUz": "Turk qahvasi (belirtisiz tamlama)",
+      "backRu": "Турецкий кофе (неопределённый изафет)",
+      "ipa": "[türk kah-ve-Sİ]",
+      "partOfSpeech": "isim tamlaması",
+      "cefrLevel": "A2",
+      "example": "Yemekten sonra birer Türk kahvesi içelim.",
+      "exampleUz": "Ovqatdan so‘ng bittadan turk qahvasi ichaylik.",
+      "exampleRu": "После еды давайте выпьем по турецкому кофе.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a2_02_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_turkish_home.png",
+      "alt": "Yangi ijaraga olingan shinam xonadonda stolda turk qahvasi va uy kalitlari.",
+      "altRu": "Уютная арендованная квартира: турецкий кофе на столе и связка ключей.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a2_02",
+    "moduleId": "tr_a2",
+    "cefrLevel": "A2",
+    "card": {
+      "id": "fc_tr_a2_02_3",
+      "front": "Oturma odası",
+      "backUz": "Mehmonxona / o‘tirish xonasi",
+      "backRu": "Гостиная",
+      "ipa": "[o-tur-MA o-da-SI]",
+      "partOfSpeech": "isim tamlaması",
+      "cefrLevel": "A2",
+      "example": "Oturma odasında büyük bir kitaplık var.",
+      "exampleUz": "Mehmonxonada katta kitob javoni bor.",
+      "exampleRu": "В гостиной стоит большой книжный шкаф.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a2_02_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_turkish_home.png",
+      "alt": "Yangi ijaraga olingan shinam xonadonda stolda turk qahvasi va uy kalitlari.",
+      "altRu": "Уютная арендованная квартира: турецкий кофе на столе и связка ключей.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a2_02",
+    "moduleId": "tr_a2",
+    "cefrLevel": "A2",
+    "card": {
+      "id": "fc_tr_a2_02_4",
+      "front": "Ocak",
+      "backUz": "Gaz plitasi / Yanvar oyi",
+      "backRu": "Кухонная плита / Январь",
+      "ipa": "[o-CAK]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "A2",
+      "example": "Çaydanlık ocakta, birazdan demlenir.",
+      "exampleUz": "Choynak gaz plitasida, birozdan keyin damlanadi.",
+      "exampleRu": "Чайник на плите, скоро заварится.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a2_02_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_turkish_home.png",
+      "alt": "Yangi ijaraga olingan shinam xonadonda stolda turk qahvasi va uy kalitlari.",
+      "altRu": "Уютная арендованная квартира: турецкий кофе на столе и связка ключей.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a2_03",
+    "moduleId": "tr_a2",
+    "cefrLevel": "A2",
+    "card": {
+      "id": "fc_tr_a2_03_1",
+      "front": "Peri bacaları",
+      "backUz": "Kapadokya qoya ustunlari («peri mo‘rilari»)",
+      "backRu": "Каменные столбы («камины фей») Каппадокии",
+      "ipa": "[pe-Rİ ba-ca-la-RI]",
+      "partOfSpeech": "isim tamlaması",
+      "cefrLevel": "A2",
+      "example": "Gün batımında peri bacaları altın gibi parladı.",
+      "exampleUz": "Quyosh botishida peri mo‘rilari oltindek tovlandi.",
+      "exampleRu": "На закате скалы Каппадокии засияли как золото.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a2_03_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cappadocia_travel.png",
+      "alt": "Kapadokya osmonida tonggi quyoshda uchayotgan rang-barang havo sharlari va peri bacaları.",
+      "altRu": "Разноцветные воздушные шары над скалами Каппадокии на рассвете.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a2_03",
+    "moduleId": "tr_a2",
+    "cefrLevel": "A2",
+    "card": {
+      "id": "fc_tr_a2_03_2",
+      "front": "Gezmek",
+      "backUz": "Sayr qilmoq / sayohat qilib aylanmoq",
+      "backRu": "Гулять / путешествовать, осматривать",
+      "ipa": "[gez-MEK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "A2",
+      "example": "İki günde bütün eski şehri gezdik.",
+      "exampleUz": "Ikki kunda butun eski shaharni aylandik.",
+      "exampleRu": "За два дня мы обошли весь старый город.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a2_03_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cappadocia_travel.png",
+      "alt": "Kapadokya osmonida tonggi quyoshda uchayotgan rang-barang havo sharlari va peri bacaları.",
+      "altRu": "Разноцветные воздушные шары над скалами Каппадокии на рассвете.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a2_03",
+    "moduleId": "tr_a2",
+    "cefrLevel": "A2",
+    "card": {
+      "id": "fc_tr_a2_03_3",
+      "front": "Kızmak (-a)",
+      "backUz": "Jahli chiqmoq / ranjimoq (≠ isinmoq: ısınmak)",
+      "backRu": "Сердиться / злиться (≠ греться: ısınmak)",
+      "ipa": "[kız-MAK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "A2",
+      "example": "Geç kaldığımız için rehber biraz kızdı.",
+      "exampleUz": "Kechikkanimiz uchun gidning biroz jahli chiqdi.",
+      "exampleRu": "Гид немного рассердился, потому что мы опоздали.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a2_03_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cappadocia_travel.png",
+      "alt": "Kapadokya osmonida tonggi quyoshda uchayotgan rang-barang havo sharlari va peri bacaları.",
+      "altRu": "Разноцветные воздушные шары над скалами Каппадокии на рассвете.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a2_03",
+    "moduleId": "tr_a2",
+    "cefrLevel": "A2",
+    "card": {
+      "id": "fc_tr_a2_03_4",
+      "front": "İptal olmak",
+      "backUz": "Bekor qilinmoq",
+      "backRu": "Отменяться",
+      "ipa": "[ip-TAL ol-MAK]",
+      "partOfSpeech": "birleşik fiil",
+      "cefrLevel": "A2",
+      "example": "Şiddetli rüzgâr yüzünden uçuş iptal olmuş.",
+      "exampleUz": "Kuchli shamol tufayli parvoz bekor bo‘libdi.",
+      "exampleRu": "Из-за сильного ветра рейс, говорят, отменили.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a2_03_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cappadocia_travel.png",
+      "alt": "Kapadokya osmonida tonggi quyoshda uchayotgan rang-barang havo sharlari va peri bacaları.",
+      "altRu": "Разноцветные воздушные шары над скалами Каппадокии на рассвете.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a2_04",
+    "moduleId": "tr_a2",
+    "cefrLevel": "A2",
+    "card": {
+      "id": "fc_tr_a2_04_1",
+      "front": "Biniş kartı",
+      "backUz": "Samolyotga chiqish taloni (boarding pass)",
+      "backRu": "Посадочный талон",
+      "ipa": "[bi-NİŞ kar-TI]",
+      "partOfSpeech": "isim tamlaması",
+      "cefrLevel": "A2",
+      "example": "Biniş kartınızı kapıda hazır tutun.",
+      "exampleUz": "Chiqish taloningizni darvozada tayyor tuting.",
+      "exampleRu": "Держите посадочный талон готовым у выхода.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a2_04_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_istanbul_ferry.png",
+      "alt": "Istanbul safar chiptasi va biniş kartı bilan aeroport va parom yo‘nalishini rejalashtirayotgan sayohatchi.",
+      "altRu": "Путешественник с посадочным талоном планирует маршрут по Турции.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a2_04",
+    "moduleId": "tr_a2",
+    "cefrLevel": "A2",
+    "card": {
+      "id": "fc_tr_a2_04_2",
+      "front": "Aktarma",
+      "backUz": "O‘tish / peresadka (reys yoki metro)",
+      "backRu": "Пересадка (рейс или транспорт)",
+      "ipa": "[ak-tar-MA]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "A2",
+      "example": "İstanbul'dan Ankara'ya aktarmasız uçacağım.",
+      "exampleUz": "Istanbuldan Anqaraga to‘g‘ridan-to‘g‘ri (o‘tishsiz) uchaman.",
+      "exampleRu": "Я полечу из Стамбула в Анкару без пересадки.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a2_04_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_istanbul_ferry.png",
+      "alt": "Istanbul safar chiptasi va biniş kartı bilan aeroport va parom yo‘nalishini rejalashtirayotgan sayohatchi.",
+      "altRu": "Путешественник с посадочным талоном планирует маршрут по Турции.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a2_04",
+    "moduleId": "tr_a2",
+    "cefrLevel": "A2",
+    "card": {
+      "id": "fc_tr_a2_04_3",
+      "front": "Varmak (-a)",
+      "backUz": "Manzilga yetib bormoq (≠ bormoq: gitmek)",
+      "backRu": "Прибывать в пункт назначения (≠ gitmek)",
+      "ipa": "[var-MAK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "A2",
+      "example": "Uçak tam saatinde Trabzon'a varacak.",
+      "exampleUz": "Samolyot roppa-rosa vaqtida Trabzonga yetib boradi.",
+      "exampleRu": "Самолёт прибудет в Трабзон точно по расписанию.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a2_04_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_istanbul_ferry.png",
+      "alt": "Istanbul safar chiptasi va biniş kartı bilan aeroport va parom yo‘nalishini rejalashtirayotgan sayohatchi.",
+      "altRu": "Путешественник с посадочным талоном планирует маршрут по Турции.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a2_04",
+    "moduleId": "tr_a2",
+    "cefrLevel": "A2",
+    "card": {
+      "id": "fc_tr_a2_04_4",
+      "front": "Rötar",
+      "backUz": "Reys/poyezd kechikishi",
+      "backRu": "Задержка рейса/поезда",
+      "ipa": "[rö-TAR]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "A2",
+      "example": "Sis yüzünden uçuş yarım saat rötar yaptı.",
+      "exampleUz": "Tuman tufayli parvoz yarim soat kechikdi.",
+      "exampleRu": "Из-за тумана рейс задержался на полчаса.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a2_04_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_istanbul_ferry.png",
+      "alt": "Istanbul safar chiptasi va biniş kartı bilan aeroport va parom yo‘nalishini rejalashtirayotgan sayohatchi.",
+      "altRu": "Путешественник с посадочным талоном планирует маршрут по Турции.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a2_05",
+    "moduleId": "tr_a2",
+    "cefrLevel": "A2",
+    "card": {
+      "id": "fc_tr_a2_05_1",
+      "front": "Acayip",
+      "backUz": "G‘alati / ajib (≠ ajoyib: harika)",
+      "backRu": "Странный / необычный (≠ замечательный: harika)",
+      "ipa": "[a-ca-YİP]",
+      "partOfSpeech": "sıfat",
+      "cefrLevel": "A2",
+      "example": "Bugün hava acayip, hem güneş var hem yağmur yağıyor.",
+      "exampleUz": "Bugun havo g‘alati, ham quyosh bor, ham yomg‘ir yog‘yapti.",
+      "exampleRu": "Сегодня странная погода: и солнце, и дождь.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a2_05_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_bazaar_market.png",
+      "alt": "Istanbul Kapalıçarşı bozorida charm sumkalar, sopol idishlar va matolarni taqqoslayotgan xaridor va sotuvchi.",
+      "altRu": "Покупатель и продавец на Гранд-базаре в Стамбуле сравнивают кожаные сумки и керамику.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a2_05",
+    "moduleId": "tr_a2",
+    "cefrLevel": "A2",
+    "card": {
+      "id": "fc_tr_a2_05_2",
+      "front": "Nazik",
+      "backUz": "Xushmuomala / muloyim (≠ sinuvchan: kırılgan)",
+      "backRu": "Вежливый / любезный (≠ хрупкий: kırılgan)",
+      "ipa": "[na-ZİK]",
+      "partOfSpeech": "sıfat",
+      "cefrLevel": "A2",
+      "example": "Satıcı çok nazik davrandı ve bize çay ikram etti.",
+      "exampleUz": "Sotuvchi juda muloyim muomala qildi va bizga choy taklif qildi.",
+      "exampleRu": "Продавец был очень любезен и угостил нас чаем.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a2_05_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_bazaar_market.png",
+      "alt": "Istanbul Kapalıçarşı bozorida charm sumkalar, sopol idishlar va matolarni taqqoslayotgan xaridor va sotuvchi.",
+      "altRu": "Покупатель и продавец на Гранд-базаре в Стамбуле сравнивают кожаные сумки и керамику.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a2_05",
+    "moduleId": "tr_a2",
+    "cefrLevel": "A2",
+    "card": {
+      "id": "fc_tr_a2_05_3",
+      "front": "İndirim",
+      "backUz": "Chegirma",
+      "backRu": "Скидка",
+      "ipa": "[in-di-RİM]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "A2",
+      "example": "Kışlık montlarda yüzde otuz indirim var.",
+      "exampleUz": "Qishki kurtkalarda o‘ttiz foiz chegirma bor.",
+      "exampleRu": "На зимние куртки скидка тридцать процентов.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a2_05_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_bazaar_market.png",
+      "alt": "Istanbul Kapalıçarşı bozorida charm sumkalar, sopol idishlar va matolarni taqqoslayotgan xaridor va sotuvchi.",
+      "altRu": "Покупатель и продавец на Гранд-базаре в Стамбуле сравнивают кожаные сумки и керамику.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a2_05",
+    "moduleId": "tr_a2",
+    "cefrLevel": "A2",
+    "card": {
+      "id": "fc_tr_a2_05_4",
+      "front": "Kırılgan",
+      "backUz": "Sinuvchan / nozik (buyum)",
+      "backRu": "Хрупкий (о предмете)",
+      "ipa": "[kı-rıl-GAN]",
+      "partOfSpeech": "sıfat",
+      "cefrLevel": "A2",
+      "example": "Bu porselen fincanlar çok kırılgan, dikkatli taşı.",
+      "exampleUz": "Bu chinni finjonlar juda nozik (sinuvchan), ehtiyotlab ko‘tar.",
+      "exampleRu": "Эти фарфоровые чашки очень хрупкие, неси осторожно.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a2_05_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_bazaar_market.png",
+      "alt": "Istanbul Kapalıçarşı bozorida charm sumkalar, sopol idishlar va matolarni taqqoslayotgan xaridor va sotuvchi.",
+      "altRu": "Покупатель и продавец на Гранд-базаре в Стамбуле сравнивают кожаные сумки и керамику.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a2_06",
+    "moduleId": "tr_a2",
+    "cefrLevel": "A2",
+    "card": {
+      "id": "fc_tr_a2_06_1",
+      "front": "Rica etsem...",
+      "backUz": "Iltimos qilsam... (o‘ta muloyim so‘rov)",
+      "backRu": "Если позволите попросить / Не могли бы вы...",
+      "ipa": "[ri-CA et-SEM]",
+      "partOfSpeech": "kalıp ifade",
+      "cefrLevel": "A2",
+      "example": "Rica etsem bunu bir kez daha tekrarlar mısınız?",
+      "exampleUz": "Iltimos, buni yana bir bor takrorlab yuborasizmi?",
+      "exampleRu": "Не могли бы вы повторить это ещё раз?",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a2_06_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_daily_routine.png",
+      "alt": "Kovorking ofisida hamkasblar kofe ustida kundalik odatlar va yangi loyiha fikrlarini muhokama qilmoqda.",
+      "altRu": "Коллеги в коворкинге обсуждают повседневные привычки и делятся мнениями за кофе.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a2_06",
+    "moduleId": "tr_a2",
+    "cefrLevel": "A2",
+    "card": {
+      "id": "fc_tr_a2_06_2",
+      "front": "Bence / Bana göre",
+      "backUz": "Menimcha / Mening fikrimcha",
+      "backRu": "По-моему / На мой взгляд",
+      "ipa": "[ben-CE / ba-NA gö-RE]",
+      "partOfSpeech": "zarf",
+      "cefrLevel": "A2",
+      "example": "Bana göre sabah spor yapmak harika bir alışkanlık.",
+      "exampleUz": "Mening fikrimcha ertalab sport qilish ajoyib odat.",
+      "exampleRu": "На мой взгляд, утренний спорт — отличная привычка.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a2_06_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_daily_routine.png",
+      "alt": "Kovorking ofisida hamkasblar kofe ustida kundalik odatlar va yangi loyiha fikrlarini muhokama qilmoqda.",
+      "altRu": "Коллеги в коворкинге обсуждают повседневные привычки и делятся мнениями за кофе.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a2_06",
+    "moduleId": "tr_a2",
+    "cefrLevel": "A2",
+    "card": {
+      "id": "fc_tr_a2_06_3",
+      "front": "Sanmak (Sanırım)",
+      "backUz": "O‘ylamoq / taxmin qilmoq (≠ sanamoq: saymak)",
+      "backRu": "Полагать / думать (≠ считать: saymak)",
+      "ipa": "[san-MAK / sa-NI-rım]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "A2",
+      "example": "Sanırım toplantı saat üçte başlayacak.",
+      "exampleUz": "Taxminimcha yig‘ilish soat uchda boshlanadi.",
+      "exampleRu": "Думаю, собрание начнётся в три часа.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a2_06_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_daily_routine.png",
+      "alt": "Kovorking ofisida hamkasblar kofe ustida kundalik odatlar va yangi loyiha fikrlarini muhokama qilmoqda.",
+      "altRu": "Коллеги в коворкинге обсуждают повседневные привычки и делятся мнениями за кофе.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_a2_06",
+    "moduleId": "tr_a2",
+    "cefrLevel": "A2",
+    "card": {
+      "id": "fc_tr_a2_06_4",
+      "front": "Katılmak (-a)",
+      "backUz": "Fikrga qo‘shilmoq / tadbirda qatnashmoq",
+      "backRu": "Соглашаться / участвовать",
+      "ipa": "[ka-tıl-MAK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "A2",
+      "example": "Bu konuda sana tamamen katılıyorum.",
+      "exampleUz": "Bu borada senga to‘liq qo‘shilaman.",
+      "exampleRu": "В этом вопросе я полностью с тобой согласен.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_a2_06_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_daily_routine.png",
+      "alt": "Kovorking ofisida hamkasblar kofe ustida kundalik odatlar va yangi loyiha fikrlarini muhokama qilmoqda.",
+      "altRu": "Коллеги в коворкинге обсуждают повседневные привычки и делятся мнениями за кофе.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b1_01",
+    "moduleId": "tr_b1",
+    "cefrLevel": "B1",
+    "card": {
+      "id": "fc_tr_b1_01_1",
+      "front": "-(y)arak / -(y)erek",
+      "backUz": "Usul ravishdoshi (-ib / -gan holda)",
+      "backRu": "Деепричастие образа действия (делая что-либо)",
+      "ipa": "[-a-RAK / -e-REK]",
+      "partOfSpeech": "zarf-fiil",
+      "cefrLevel": "B1",
+      "example": "Her gün pratik yaparak akıcı konuşmaya başladı.",
+      "exampleUz": "Har kuni mashq qilib ravon gapira boshladi.",
+      "exampleRu": "Практикуясь каждый день, он начал говорить бегло.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b1_01_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_campus_intro.png",
+      "alt": "Istanbul universiteti kampusi bog‘ida qahva ichib semestr tajribalarini bo‘lishayotgan talabalar.",
+      "altRu": "Студенты в парке стамбульского кампуса делятся опытом учёбы за чашкой кофе.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b1_01",
+    "moduleId": "tr_b1",
+    "cefrLevel": "B1",
+    "card": {
+      "id": "fc_tr_b1_01_2",
+      "front": "-madan / -meden",
+      "backUz": "Bo‘lishsiz ravishdosh (-masdan / -may)",
+      "backRu": "Отрицательное деепричастие (не сделав)",
+      "ipa": "[-ma-DAN / -me-DEN]",
+      "partOfSpeech": "zarf-fiil",
+      "cefrLevel": "B1",
+      "example": "İyi düşünmeden karar verme.",
+      "exampleUz": "Yaxshi o‘ylamasdan qaror qabul qilma.",
+      "exampleRu": "Не принимай решение, не подумав хорошо.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b1_01_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_campus_intro.png",
+      "alt": "Istanbul universiteti kampusi bog‘ida qahva ichib semestr tajribalarini bo‘lishayotgan talabalar.",
+      "altRu": "Студенты в парке стамбульского кампуса делятся опытом учёбы за чашкой кофе.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b1_01",
+    "moduleId": "tr_b1",
+    "cefrLevel": "B1",
+    "card": {
+      "id": "fc_tr_b1_01_3",
+      "front": "-ken",
+      "backUz": "Paytida / -ayotganda (hech qachon -kan emas!)",
+      "backRu": "Во время / когда (всегда -ken!)",
+      "ipa": "[-ken]",
+      "partOfSpeech": "zarf-fiil (o‘zgarmas)",
+      "cefrLevel": "B1",
+      "example": "Metroda giderken sesli kitap dinlerim.",
+      "exampleUz": "Metroda ketayotganda audiokitob tinglayman.",
+      "exampleRu": "Когда еду в метро, слушаю аудиокнигу.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b1_01_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_campus_intro.png",
+      "alt": "Istanbul universiteti kampusi bog‘ida qahva ichib semestr tajribalarini bo‘lishayotgan talabalar.",
+      "altRu": "Студенты в парке стамбульского кампуса делятся опытом учёбы за чашкой кофе.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b1_01",
+    "moduleId": "tr_b1",
+    "cefrLevel": "B1",
+    "card": {
+      "id": "fc_tr_b1_01_4",
+      "front": "Yurt (Öğrenci yurdu)",
+      "backUz": "Talabalar yotoqxonasi / Vatan",
+      "backRu": "Студенческое общежитие / Родина",
+      "ipa": "[yurt]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "B1",
+      "example": "İlk yıl üniversite yurdunda kaldım.",
+      "exampleUz": "Birinchi yili universitet yotoqxonasida yashadim.",
+      "exampleRu": "Первый год я жил в университетском общежитии.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b1_01_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_campus_intro.png",
+      "alt": "Istanbul universiteti kampusi bog‘ida qahva ichib semestr tajribalarini bo‘lishayotgan talabalar.",
+      "altRu": "Студенты в парке стамбульского кампуса делятся опытом учёбы за чашкой кофе.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b1_02",
+    "moduleId": "tr_b1",
+    "cefrLevel": "B1",
+    "card": {
+      "id": "fc_tr_b1_02_1",
+      "front": "-malı / -meli",
+      "backUz": "Kerak / lozim (gereklilik kipi)",
+      "backRu": "Должен / следует (долженствование)",
+      "ipa": "[-ma-LI / -me-Lİ]",
+      "partOfSpeech": "kip eki",
+      "cefrLevel": "B1",
+      "example": "Bu fırsatı kesinlikle kaçırmamalısın.",
+      "exampleUz": "Bu imkoniyatni aslo qo‘ldan boy bermasliging kerak.",
+      "exampleRu": "Ты точно не должен упускать эту возможность.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b1_02_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_modern_office.png",
+      "alt": "Zamonaviy ofis uchrashuv xonasida loyiha taqvimini muhokama qilayotgan jamoa a’zolari.",
+      "altRu": "Коллеги в современном офисе обсуждают дедлайны проекта на командной встрече.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b1_02",
+    "moduleId": "tr_b1",
+    "cefrLevel": "B1",
+    "card": {
+      "id": "fc_tr_b1_02_2",
+      "front": "-(y)alım / -(y)elim",
+      "backUz": "Keling, ...-aylik (istek kipi)",
+      "backRu": "Давайте сделаем... (желательное наклонение)",
+      "ipa": "[-a-LIM / -e-LİM]",
+      "partOfSpeech": "kip eki",
+      "cefrLevel": "B1",
+      "example": "Önce bir kahve molası verelim, sonra devam edelim.",
+      "exampleUz": "Avval qahva tanaffusi qilaylik, keyin davom etamiz.",
+      "exampleRu": "Сначала сделаем перерыв на кофе, потом продолжим.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b1_02_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_modern_office.png",
+      "alt": "Zamonaviy ofis uchrashuv xonasida loyiha taqvimini muhokama qilayotgan jamoa a’zolari.",
+      "altRu": "Коллеги в современном офисе обсуждают дедлайны проекта на командной встрече.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b1_02",
+    "moduleId": "tr_b1",
+    "cefrLevel": "B1",
+    "card": {
+      "id": "fc_tr_b1_02_3",
+      "front": "Uyarmak",
+      "backUz": "Ogohlantirmoq (≠ uyg‘otmoq: uyandırmak)",
+      "backRu": "Предупреждать (≠ будить: uyandırmak)",
+      "ipa": "[u-yar-MAK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "B1",
+      "example": "Sistemi güncellemeden önce kullanıcıları uyardık.",
+      "exampleUz": "Tizimni yangilashdan oldin foydalanuvchilarni ogohlantirdik.",
+      "exampleRu": "Перед обновлением системы мы предупредили пользователей.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b1_02_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_modern_office.png",
+      "alt": "Zamonaviy ofis uchrashuv xonasida loyiha taqvimini muhokama qilayotgan jamoa a’zolari.",
+      "altRu": "Коллеги в современном офисе обсуждают дедлайны проекта на командной встрече.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b1_02",
+    "moduleId": "tr_b1",
+    "cefrLevel": "B1",
+    "card": {
+      "id": "fc_tr_b1_02_4",
+      "front": "Mesai (Fazla mesai)",
+      "backUz": "Ish soati (qo‘shimcha ish vaqti)",
+      "backRu": "Рабочее время (сверхурочная работа)",
+      "ipa": "[me-sa-İ]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "B1",
+      "example": "Mesai saat altıda bitiyor, sonra buluşalım.",
+      "exampleUz": "Ish vaqti soat oltida tugaydi, keyin uchrashaylik.",
+      "exampleRu": "Рабочий день заканчивается в шесть, давай встретимся после.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b1_02_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_modern_office.png",
+      "alt": "Zamonaviy ofis uchrashuv xonasida loyiha taqvimini muhokama qilayotgan jamoa a’zolari.",
+      "altRu": "Коллеги в современном офисе обсуждают дедлайны проекта на командной встрече.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b1_03",
+    "moduleId": "tr_b1",
+    "cefrLevel": "B1",
+    "card": {
+      "id": "fc_tr_b1_03_1",
+      "front": "Keşke",
+      "backUz": "Koshki / qaniydi (+ -sa / -saydı)",
+      "backRu": "Эх, если бы / вот бы (+ -sa / -saydı)",
+      "ipa": "[keş-KE]",
+      "partOfSpeech": "ünlem / bağlaç",
+      "cefrLevel": "B1",
+      "example": "Keşke Türkçeyi daha erken öğrenmeye başlasaydım!",
+      "exampleUz": "Koshki turk tilini ertaroq o‘rganishni boshlaganimda edi!",
+      "exampleRu": "Эх, если бы я начал учить турецкий раньше!",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b1_03_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_problem_solution.png",
+      "alt": "Ikki yo‘l ayrilishi sxemasi oldida ish taklifi va o‘qish rejasini taroziga solayotgan yosh mutaxassis.",
+      "altRu": "Молодой специалист взвешивает два варианта решения жизненной дилеммы.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b1_03",
+    "moduleId": "tr_b1",
+    "cefrLevel": "B1",
+    "card": {
+      "id": "fc_tr_b1_03_2",
+      "front": "Senin yerinde olsam",
+      "backUz": "Sening o‘rningda bo‘lsam...",
+      "backRu": "На твоём месте я бы...",
+      "ipa": "[se-NİN ye-rin-DE ol-SAM]",
+      "partOfSpeech": "kalıp ifade",
+      "cefrLevel": "B1",
+      "example": "Senin yerinde olsam bu projeye kesinlikle başvururdum.",
+      "exampleUz": "Sening o‘rningda bo‘lsam bu loyihaga albatta ariza topshirardim.",
+      "exampleRu": "На твоём месте я бы точно подал заявку на этот проект.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b1_03_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_problem_solution.png",
+      "alt": "Ikki yo‘l ayrilishi sxemasi oldida ish taklifi va o‘qish rejasini taroziga solayotgan yosh mutaxassis.",
+      "altRu": "Молодой специалист взвешивает два варианта решения жизненной дилеммы.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b1_03",
+    "moduleId": "tr_b1",
+    "cefrLevel": "B1",
+    "card": {
+      "id": "fc_tr_b1_03_3",
+      "front": "Vazgeçmek (-dan)",
+      "backUz": "Voz kechmoq / fikridan qaytmoq",
+      "backRu": "Отказываться / сдаваться",
+      "ipa": "[vaz-geç-MEK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "B1",
+      "example": "Zorluklar çıksa da hedefinden vazgeçme!",
+      "exampleUz": "Qiyinchiliklar chiqsa ham maqsadingdan voz kechma!",
+      "exampleRu": "Даже если возникнут трудности, не отказывайся от цели!",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b1_03_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_problem_solution.png",
+      "alt": "Ikki yo‘l ayrilishi sxemasi oldida ish taklifi va o‘qish rejasini taroziga solayotgan yosh mutaxassis.",
+      "altRu": "Молодой специалист взвешивает два варианта решения жизненной дилеммы.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b1_03",
+    "moduleId": "tr_b1",
+    "cefrLevel": "B1",
+    "card": {
+      "id": "fc_tr_b1_03_4",
+      "front": "Fark etmek",
+      "backUz": "Payqamoq / sezib qolmoq (≠ farq qilmoq: farklı olmak)",
+      "backRu": "Замечать / осознавать (≠ отличаться)",
+      "ipa": "[fark et-MEK]",
+      "partOfSpeech": "birleşik fiil",
+      "cefrLevel": "B1",
+      "example": "Yanlış otobüse bindiğimizi çok geç fark ettik.",
+      "exampleUz": "Noto‘g‘ri avtobusga chiqqanimizni juda kech payqadik.",
+      "exampleRu": "Мы слишком поздно заметили, что сели не на тот автобус.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b1_03_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_problem_solution.png",
+      "alt": "Ikki yo‘l ayrilishi sxemasi oldida ish taklifi va o‘qish rejasini taroziga solayotgan yosh mutaxassis.",
+      "altRu": "Молодой специалист взвешивает два варианта решения жизненной дилеммы.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b1_04",
+    "moduleId": "tr_b1",
+    "cefrLevel": "B1",
+    "card": {
+      "id": "fc_tr_b1_04_1",
+      "front": "Son dakika",
+      "backUz": "So‘nggi daqiqa (tezkor yangilik)",
+      "backRu": "Срочная новость (breaking news)",
+      "ipa": "[son da-ki-KA]",
+      "partOfSpeech": "isim tamlaması",
+      "cefrLevel": "B1",
+      "example": "Televizyonda önemli bir son dakika haberi geçti.",
+      "exampleUz": "Televizorda muhim so‘nggi daqiqa xabari o‘tdi.",
+      "exampleRu": "По телевизору передали важную срочную новость.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b1_04_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Kechki yangiliklar studiyasida boshlovchi va ob-havo xaritasi hamda teletayp ekrani.",
+      "altRu": "Ведущая вечерних новостей в телестудии на фоне карты погоды и бегущей строки.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b1_04",
+    "moduleId": "tr_b1",
+    "cefrLevel": "B1",
+    "card": {
+      "id": "fc_tr_b1_04_2",
+      "front": "Duymak",
+      "backUz": "Eshitmoq (≠ tuymoq/his qilmoq: hissetmek)",
+      "backRu": "Слышать (≠ чувствовать: hissetmek)",
+      "ipa": "[duy-MAK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "B1",
+      "example": "Gürültü yüzünden seni iyi duyamıyorum.",
+      "exampleUz": "Shovqin tufayli seni yaxshi eshita olmayapman.",
+      "exampleRu": "Из-за шума я тебя плохо слышу.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b1_04_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Kechki yangiliklar studiyasida boshlovchi va ob-havo xaritasi hamda teletayp ekrani.",
+      "altRu": "Ведущая вечерних новостей в телестудии на фоне карты погоды и бегущей строки.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b1_04",
+    "moduleId": "tr_b1",
+    "cefrLevel": "B1",
+    "card": {
+      "id": "fc_tr_b1_04_3",
+      "front": "Açıklama",
+      "backUz": "Izoh / rasmiy bayonot",
+      "backRu": "Заявление / объяснение",
+      "ipa": "[a-çık-la-MA]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "B1",
+      "example": "Bakanlık konu hakkında yazılı açıklama yaptı.",
+      "exampleUz": "Vazirlik mavzu yuzasidan yozma bayonot berdi.",
+      "exampleRu": "Министерство сделало письменное заявление по этому поводу.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b1_04_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Kechki yangiliklar studiyasida boshlovchi va ob-havo xaritasi hamda teletayp ekrani.",
+      "altRu": "Ведущая вечерних новостей в телестудии на фоне карты погоды и бегущей строки.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b1_04",
+    "moduleId": "tr_b1",
+    "cefrLevel": "B1",
+    "card": {
+      "id": "fc_tr_b1_04_4",
+      "front": "-(y)acakmış",
+      "backUz": "...-ar emish / ...-moqchi ekan (rivoyat)",
+      "backRu": "Говорят, будет... (пересказ будущего)",
+      "ipa": "[-a-cak-MIŞ]",
+      "partOfSpeech": "birleşik zaman",
+      "cefrLevel": "B1",
+      "example": "Hafta sonu müzeler ücretsiz olacakmış.",
+      "exampleUz": "Hafta oxirida muzeylar bepul bo‘lar ekan.",
+      "exampleRu": "Говорят, на выходных музеи будут бесплатными.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b1_04_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Kechki yangiliklar studiyasida boshlovchi va ob-havo xaritasi hamda teletayp ekrani.",
+      "altRu": "Ведущая вечерних новостей в телестудии на фоне карты погоды и бегущей строки.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b1_05",
+    "moduleId": "tr_b1",
+    "cefrLevel": "B1",
+    "card": {
+      "id": "fc_tr_b1_05_1",
+      "front": "-dığı için",
+      "backUz": "...-gani uchun (sabab ≠ -mak için: maqsad)",
+      "backRu": "Потому что / так как (причина ≠ цель)",
+      "ipa": "[-dı-I i-ÇİN]",
+      "partOfSpeech": "sebep yapısı",
+      "cefrLevel": "B1",
+      "example": "Çok çalıştığı için sınavda birinci oldu.",
+      "exampleUz": "Ko‘p o‘qigani uchun imtihonda birinchi o‘rinni oldi.",
+      "exampleRu": "Так как он много учился, занял первое место на экзамене.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b1_05_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_problem_solution.png",
+      "alt": "Katta shahar transporti va masofaviy ish mavzusidagi maqolani tahlil qilayotgan o‘quvchi.",
+      "altRu": "Читатель анализирует статью с аргументами «за» и «против» удалённой работы.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b1_05",
+    "moduleId": "tr_b1",
+    "cefrLevel": "B1",
+    "card": {
+      "id": "fc_tr_b1_05_2",
+      "front": "Oysa / Halbuki",
+      "backUz": "Holbuki / vaholanki (ziddiyat)",
+      "backRu": "Однако / между тем как",
+      "ipa": "[oy-SA / hal-bu-Kİ]",
+      "partOfSpeech": "bağlaç",
+      "cefrLevel": "B1",
+      "example": "Sınavı zor sandık, oysa sorular oldukça açıktı.",
+      "exampleUz": "Imtihonni qiyin deb o‘yladik, holbuki savollar ancha tushunarli edi.",
+      "exampleRu": "Мы думали, экзамен сложный, однако вопросы были вполне понятными.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b1_05_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_problem_solution.png",
+      "alt": "Katta shahar transporti va masofaviy ish mavzusidagi maqolani tahlil qilayotgan o‘quvchi.",
+      "altRu": "Читатель анализирует статью с аргументами «за» и «против» удалённой работы.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b1_05",
+    "moduleId": "tr_b1",
+    "cefrLevel": "B1",
+    "card": {
+      "id": "fc_tr_b1_05_3",
+      "front": "Bu yüzden",
+      "backUz": "Shu sababli / shuning uchun",
+      "backRu": "Поэтому / по этой причине",
+      "ipa": "[bu yüz-DEN]",
+      "partOfSpeech": "bağlaç",
+      "cefrLevel": "B1",
+      "example": "Uçuş ertelendi, bu yüzden otelde bir gece daha kaldık.",
+      "exampleUz": "Parvoz kechiktirildi, shu sababli mehmonxonada yana bir kecha qoldik.",
+      "exampleRu": "Рейс перенесли, поэтому мы остались в отеле ещё на одну ночь.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b1_05_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_problem_solution.png",
+      "alt": "Katta shahar transporti va masofaviy ish mavzusidagi maqolani tahlil qilayotgan o‘quvchi.",
+      "altRu": "Читатель анализирует статью с аргументами «за» и «против» удалённой работы.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b1_05",
+    "moduleId": "tr_b1",
+    "cefrLevel": "B1",
+    "card": {
+      "id": "fc_tr_b1_05_4",
+      "front": "Tartışmak",
+      "backUz": "Muhokama qilmoq / bahs yuritmoq",
+      "backRu": "Обсуждать / дискутировать",
+      "ipa": "[tar-tış-MAK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "B1",
+      "example": "Toplantıda yeni stratejiyi detaylıca tartıştık.",
+      "exampleUz": "Yig‘ilishda yangi strategiyani batafsil muhokama qildik.",
+      "exampleRu": "На собрании мы подробно обсудили новую стратегию.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b1_05_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_problem_solution.png",
+      "alt": "Katta shahar transporti va masofaviy ish mavzusidagi maqolani tahlil qilayotgan o‘quvchi.",
+      "altRu": "Читатель анализирует статью с аргументами «за» и «против» удалённой работы.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b1_06",
+    "moduleId": "tr_b1",
+    "cefrLevel": "B1",
+    "card": {
+      "id": "fc_tr_b1_06_1",
+      "front": "Arıza",
+      "backUz": "Texnik nosozlik / buzilish (≠ ariza: dilekçe)",
+      "backRu": "Техническая неисправность / поломка (≠ заявление)",
+      "ipa": "[a-rı-ZA]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "B1",
+      "example": "Asansör arızası yarın sabah giderilecek.",
+      "exampleUz": "Lift nosozligi ertaga ertalab bartaraf etiladi.",
+      "exampleRu": "Неисправность лифта устранят завтра утром.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b1_06_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_phone_service.png",
+      "alt": "Noutbukda rasmiy elektron xat yozayotgan va telefon orqali mijozlar xizmatiga murojaat qilayotgan foydalanuvchi.",
+      "altRu": "Пользователь звонит в службу поддержки и оформляет официальное письмо на ноутбуке.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b1_06",
+    "moduleId": "tr_b1",
+    "cefrLevel": "B1",
+    "card": {
+      "id": "fc_tr_b1_06_2",
+      "front": "Dilekçe",
+      "backUz": "Rasmiy yozma ariza / so‘rovnoma",
+      "backRu": "Официальное письменное заявление",
+      "ipa": "[di-lek-ÇE]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "B1",
+      "example": "Öğrenci işlerine kayıt dondurma dilekçesi verdim.",
+      "exampleUz": "Talabalar bo‘limiga akademik ta’til arizasi topshirdim.",
+      "exampleRu": "Я подал в деканат заявление на академический отпуск.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b1_06_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_phone_service.png",
+      "alt": "Noutbukda rasmiy elektron xat yozayotgan va telefon orqali mijozlar xizmatiga murojaat qilayotgan foydalanuvchi.",
+      "altRu": "Пользователь звонит в службу поддержки и оформляет официальное письмо на ноутбуке.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b1_06",
+    "moduleId": "tr_b1",
+    "cefrLevel": "B1",
+    "card": {
+      "id": "fc_tr_b1_06_3",
+      "front": "Hatta kalmak",
+      "backUz": "Telefon liniyasida kutib turmoq",
+      "backRu": "Оставаться на телефонной линии",
+      "ipa": "[hat-TA kal-MAK]",
+      "partOfSpeech": "ifade",
+      "cefrLevel": "B1",
+      "example": "Bir dakika hatta kalın, yetkili kişiye bağlıyorum.",
+      "exampleUz": "Bir daqiqa liniyada turing, mas’ul xodimga ulayapman.",
+      "exampleRu": "Оставайтесь минуту на линии, я переключаю на специалиста.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b1_06_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_phone_service.png",
+      "alt": "Noutbukda rasmiy elektron xat yozayotgan va telefon orqali mijozlar xizmatiga murojaat qilayotgan foydalanuvchi.",
+      "altRu": "Пользователь звонит в службу поддержки и оформляет официальное письмо на ноутбуке.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b1_06",
+    "moduleId": "tr_b1",
+    "cefrLevel": "B1",
+    "card": {
+      "id": "fc_tr_b1_06_4",
+      "front": "Havale / EFT",
+      "backUz": "Bank pul o‘tkazmasi (bir bank / banklararo)",
+      "backRu": "Банковский перевод (внутри банка / межбанковский)",
+      "ipa": "[ha-va-LE / e-fe-TE]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "B1",
+      "example": "Kira bedelini IBAN numarasına EFT ile gönderdim.",
+      "exampleUz": "Ijara pulini IBAN raqamiga banklararo o‘tkazma orqali yubordim.",
+      "exampleRu": "Я отправил арендную плату на IBAN межбанковским переводом.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b1_06_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_phone_service.png",
+      "alt": "Noutbukda rasmiy elektron xat yozayotgan va telefon orqali mijozlar xizmatiga murojaat qilayotgan foydalanuvchi.",
+      "altRu": "Пользователь звонит в службу поддержки и оформляет официальное письмо на ноутбуке.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_01",
+    "moduleId": "tr_b2",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_01_1",
+      "front": "Katılan",
+      "backUz": "Qatnashgan / qatnashayotgan (subyekt)",
+      "backRu": "Участвовавший / участвующий (субъект)",
+      "ipa": "[ka-tı-LAN]",
+      "partOfSpeech": "sıfat-fiil",
+      "cefrLevel": "B2",
+      "example": "Toplantıya katılan uzmanlar ortak bir rapor hazırladı.",
+      "exampleUz": "Yig‘ilishda qatnashgan mutaxassislar qo‘shma hisobot tayyorladi.",
+      "exampleRu": "Эксперты, участвовавшие во встрече, подготовили совместный отчёт.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_01_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet seminar xonasida noutbuk va ilmiy maqolalar ustida muhokama olib borayotgan talabalar.",
+      "altRu": "Студенты в университетской аудитории обсуждают научные статьи с ноутбуками и конспектами.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_01",
+    "moduleId": "tr_b2",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_01_2",
+      "front": "Okuduğum",
+      "backUz": "Men o‘qigan (obyekt sifatdoshi)",
+      "backRu": "Прочитанный мной (объектное причастие)",
+      "ipa": "[o-ku-du-UM]",
+      "partOfSpeech": "sıfat-fiil",
+      "cefrLevel": "B2",
+      "example": "Okuduğum makalede güncel veriler yer alıyordu.",
+      "exampleUz": "Men o‘qigan maqolada dolzarb ma’lumotlar o‘rin olgan edi.",
+      "exampleRu": "В статье, которую я читал, содержались актуальные данные.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_01_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet seminar xonasida noutbuk va ilmiy maqolalar ustida muhokama olib borayotgan talabalar.",
+      "altRu": "Студенты в университетской аудитории обсуждают научные статьи с ноутбуками и конспектами.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_01",
+    "moduleId": "tr_b2",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_01_3",
+      "front": "Sunacağımız",
+      "backUz": "Biz taqdim etadigan (kelasi obyekt)",
+      "backRu": "Который мы представим (будущее время)",
+      "ipa": "[su-na-ca-ı-MIZ]",
+      "partOfSpeech": "sıfat-fiil",
+      "cefrLevel": "B2",
+      "example": "Yarın sunacağımız proje bütçeyi yarıya indirecek.",
+      "exampleUz": "Ertaga taqdim etadigan loyihamiz budjetni yarmiga qisqartiradi.",
+      "exampleRu": "Проект, который мы представим завтра, сократит бюджет вдвое.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_01_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet seminar xonasida noutbuk va ilmiy maqolalar ustida muhokama olib borayotgan talabalar.",
+      "altRu": "Студенты в университетской аудитории обсуждают научные статьи с ноутбуками и конспектами.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_01",
+    "moduleId": "tr_b2",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_01_4",
+      "front": "Anlatmak",
+      "backUz": "Bayon qilmoq, hikoya/izoh qilmoq (≠ anglatmoq)",
+      "backRu": "Рассказывать, излагать (≠ означать)",
+      "ipa": "[an-lat-MAK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "B2",
+      "example": "Yazar, göç olgusunu sade bir dille anlatıyor.",
+      "exampleUz": "Muallif migratsiya hodisasini sodda tilda bayon qiladi.",
+      "exampleRu": "Автор описывает явление миграции простым языком.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_01_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet seminar xonasida noutbuk va ilmiy maqolalar ustida muhokama olib borayotgan talabalar.",
+      "altRu": "Студенты в университетской аудитории обсуждают научные статьи с ноутбуками и конспектами.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_02",
+    "moduleId": "tr_b2",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_02_1",
+      "front": "Açıklanmak",
+      "backUz": "E’lon qilinmoq, izohlanmoq",
+      "backRu": "Быть объявленным, разъясняться",
+      "ipa": "[a-çık-lan-MAK]",
+      "partOfSpeech": "fiil (edilgen)",
+      "cefrLevel": "B2",
+      "example": "Sınav sonuçları cuma günü açıklanacak.",
+      "exampleUz": "Imtihon natijalari juma kuni e’lon qilinadi.",
+      "exampleRu": "Результаты экзамена будут объявлены в пятницу.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_02_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Zamonaviy televizion yangiliklar studiyasida boshlovchilar kechki xabarlarni o‘qimoqda.",
+      "altRu": "Ведущие в современной новостной телестудии ведут вечерний выпуск новостей.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_02",
+    "moduleId": "tr_b2",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_02_2",
+      "front": "Alınmak",
+      "backUz": "Qabul qilinmoq / olinmoq (l → -ın)",
+      "backRu": "Приниматься / браться (после l → -ın)",
+      "ipa": "[a-lın-MAK]",
+      "partOfSpeech": "fiil (edilgen)",
+      "cefrLevel": "B2",
+      "example": "Yönetim kurulunda önemli önlemler alındı.",
+      "exampleUz": "Boshqaruv kengashida muhim choralar ko‘rildi (qabul qilindi).",
+      "exampleRu": "На заседании правления были приняты важные меры.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_02_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Zamonaviy televizion yangiliklar studiyasida boshlovchilar kechki xabarlarni o‘qimoqda.",
+      "altRu": "Ведущие в современной новостной телестудии ведут вечерний выпуск новостей.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_02",
+    "moduleId": "tr_b2",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_02_3",
+      "front": "Görüşmek",
+      "backUz": "Uchrashmoq, muzokara olib bormoq",
+      "backRu": "Встречаться, вести переговоры",
+      "ipa": "[gö-rüş-MEK]",
+      "partOfSpeech": "fiil (işteş)",
+      "cefrLevel": "B2",
+      "example": "İki ülke temsilcileri Ankara'da görüştü.",
+      "exampleUz": "Ikki davlat vakillari Anqarada muzokara o‘tkazdi.",
+      "exampleRu": "Представители двух стран провели переговоры в Анкаре.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_02_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Zamonaviy televizion yangiliklar studiyasida boshlovchilar kechki xabarlarni o‘qimoqda.",
+      "altRu": "Ведущие в современной новостной телестудии ведут вечерний выпуск новостей.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_02",
+    "moduleId": "tr_b2",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_02_4",
+      "front": "Saklamak",
+      "backUz": "Yashirmoq, sir tutmoq (≠ korumak: asramoq)",
+      "backRu": "Прятать, скрывать (≠ korumak: охранять)",
+      "ipa": "[sak-la-MAK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "B2",
+      "example": "Gerçekler halktan uzun süre saklanamaz.",
+      "exampleUz": "Haqiqat xalqdan uzoq vaqt yashirila olmaydi.",
+      "exampleRu": "Правду невозможно долго скрывать от людей.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_02_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Zamonaviy televizion yangiliklar studiyasida boshlovchilar kechki xabarlarni o‘qimoqda.",
+      "altRu": "Ведущие в современной новостной телестудии ведут вечерний выпуск новостей.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_03",
+    "moduleId": "tr_b2",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_03_1",
+      "front": "Yaptırmak",
+      "backUz": "Qildirmoq, buyurtma bermoq",
+      "backRu": "Поручать сделать, заказывать",
+      "ipa": "[yap-tır-MAK]",
+      "partOfSpeech": "fiil (ettirgen)",
+      "cefrLevel": "B2",
+      "example": "Ofis için yeni kartvizitler yaptırdık.",
+      "exampleUz": "Ofis uchun yangi tashrif qog‘ozlari qildirdik.",
+      "exampleRu": "Мы заказали новые визитки для офиса.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_03_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_modern_office.png",
+      "alt": "Zamonaviy ofisda loyiha rahbari va xodimlar jadval hamda texnik topshiriqlarni muhokama qilmoqda.",
+      "altRu": "Руководитель проекта и сотрудники в современном офисе обсуждают распределение задач и сроки.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_03",
+    "moduleId": "tr_b2",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_03_2",
+      "front": "Hazırlatmak",
+      "backUz": "Tayyorlatmoq (unli + -t)",
+      "backRu": "Поручать подготовить (гласная + -t)",
+      "ipa": "[ha-zır-lat-MAK]",
+      "partOfSpeech": "fiil (ettirgen)",
+      "cefrLevel": "B2",
+      "example": "Yönetici, mali raporu muhasebeye hazırlattı.",
+      "exampleUz": "Rahbar moliyaviy hisobotni buxgalteriyaga tayyorlatdi.",
+      "exampleRu": "Руководитель поручил бухгалтерии подготовить финансовый отчёт.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_03_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_modern_office.png",
+      "alt": "Zamonaviy ofisda loyiha rahbari va xodimlar jadval hamda texnik topshiriqlarni muhokama qilmoqda.",
+      "altRu": "Руководитель проекта и сотрудники в современном офисе обсуждают распределение задач и сроки.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_03",
+    "moduleId": "tr_b2",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_03_3",
+      "front": "Bildirmek",
+      "backUz": "Ma’lum qilmoq, xabar bermoq",
+      "backRu": "Уведомлять, сообщать",
+      "ipa": "[bil-dir-MEK]",
+      "partOfSpeech": "fiil (ettirgen)",
+      "cefrLevel": "B2",
+      "example": "Değişikliği müşterilere e-postayla bildirdik.",
+      "exampleUz": "O‘zgarishni mijozlarga elektron pochta orqali ma’lum qildik.",
+      "exampleRu": "Мы уведомили клиентов об изменении по электронной почте.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_03_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_modern_office.png",
+      "alt": "Zamonaviy ofisda loyiha rahbari va xodimlar jadval hamda texnik topshiriqlarni muhokama qilmoqda.",
+      "altRu": "Руководитель проекта и сотрудники в современном офисе обсуждают распределение задач и сроки.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_03",
+    "moduleId": "tr_b2",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_03_4",
+      "front": "İşletmek",
+      "backUz": "Korxona/biznes yurgizmoq (≠ kullanmak: foydalanmoq)",
+      "backRu": "Управлять бизнесом (≠ kullanmak: пользоваться)",
+      "ipa": "[iş-let-MEK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "B2",
+      "example": "Ailesi yıllardır Kadıköy'de küçük bir kitapçı işletiyor.",
+      "exampleUz": "Oilasi yillardan beri Kadıköy'da kichik kitob do‘koni yurgizadi.",
+      "exampleRu": "Его семья много лет держит небольшой книжный магазин в Кадыкёе.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_03_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_modern_office.png",
+      "alt": "Zamonaviy ofisda loyiha rahbari va xodimlar jadval hamda texnik topshiriqlarni muhokama qilmoqda.",
+      "altRu": "Руководитель проекта и сотрудники в современном офисе обсуждают распределение задач и сроки.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_04",
+    "moduleId": "tr_b2",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_04_1",
+      "front": "Belirtmek",
+      "backUz": "Ta’kidlab bildirmoq, qayd etmoq",
+      "backRu": "Отмечать, указывать, заявлять",
+      "ipa": "[be-lirt-MEK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "B2",
+      "example": "Bakan, görüşmelerin olumlu ilerlediğini belirtti.",
+      "exampleUz": "Vazir muzokaralar ijobiy ketayotganini qayd etdi.",
+      "exampleRu": "Министр отметил, что переговоры продвигаются позитивно.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_04_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Radio va podkast studiyasida mikrofon qarshisida mutaxassis bilan jonli intervyu.",
+      "altRu": "Живое интервью со специалистом у микрофона в радио- и подкаст-студии.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_04",
+    "moduleId": "tr_b2",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_04_2",
+      "front": "Vurgulamak",
+      "backUz": "Alohida urg‘u bermoq",
+      "backRu": "Подчёркивать, акцентировать",
+      "ipa": "[vur-gu-la-MAK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "B2",
+      "example": "Uzman, erken teşhisin hayati önem taşıdığını vurguladı.",
+      "exampleUz": "Mutaxassis erta tashxis hayotiy ahamiyatga ega ekanini urg‘uladi.",
+      "exampleRu": "Специалист подчеркнул жизненную важность ранней диагностики.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_04_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Radio va podkast studiyasida mikrofon qarshisida mutaxassis bilan jonli intervyu.",
+      "altRu": "Живое интервью со специалистом у микрофона в радио- и подкаст-студии.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_04",
+    "moduleId": "tr_b2",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_04_3",
+      "front": "Aktarmak",
+      "backUz": "Yetkazmoq, ko‘chirmoq (≠ axtarmoq: aramak)",
+      "backRu": "Передавать (данные/слова) (≠ искать: aramak)",
+      "ipa": "[ak-tar-MAK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "B2",
+      "example": "Muhabir, olay yerinden son gelişmeleri aktardı.",
+      "exampleUz": "Muxbir voqea joyidan so‘nggi yangiliklarni yetkazdi.",
+      "exampleRu": "Корреспондент передал последние новости с места событий.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_04_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Radio va podkast studiyasida mikrofon qarshisida mutaxassis bilan jonli intervyu.",
+      "altRu": "Живое интервью со специалистом у микрофона в радио- и подкаст-студии.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_04",
+    "moduleId": "tr_b2",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_04_4",
+      "front": "Talep etmek",
+      "backUz": "Rasman talab/so‘rov qilmoq",
+      "backRu": "Официально требовать / запрашивать",
+      "ipa": "[ta-LEP et-MEK]",
+      "partOfSpeech": "birleşik fiil",
+      "cefrLevel": "B2",
+      "example": "Komisyon, ek belgelerin sunulmasını talep etti.",
+      "exampleUz": "Komissiya qo‘shimcha hujjatlar taqdim etilishini talab qildi.",
+      "exampleRu": "Комиссия потребовала предоставить дополнительные документы.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_04_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Radio va podkast studiyasida mikrofon qarshisida mutaxassis bilan jonli intervyu.",
+      "altRu": "Живое интервью со специалистом у микрофона в радио- и подкаст-студии.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_05",
+    "moduleId": "tr_b2",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_05_1",
+      "front": "Buna karşılık",
+      "backUz": "Bunga qarama-qarshi o‘laroq",
+      "backRu": "В противоположность этому / взамен",
+      "ipa": "[bu-NA kar-şı-LIK]",
+      "partOfSpeech": "bağlaç",
+      "cefrLevel": "B2",
+      "example": "İhracat %12 arttı; buna karşılık ithalat %5 geriledi.",
+      "exampleUz": "Eksport 12% oshdi; bunga qarama-qarshi o‘laroq import 5% pasaydi.",
+      "exampleRu": "Экспорт вырос на 12%; в противоположность этому импорт снизился на 5%.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_05_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Seminar doskasida ustunli grafik va tahliliy ma’lumotlarni qiyoslayotgan talabalar.",
+      "altRu": "Студенты анализируют столбчатую диаграмму и статистические тренды на доске в аудитории.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_05",
+    "moduleId": "tr_b2",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_05_2",
+      "front": "Öte yandan",
+      "backUz": "Boshqa tomondan",
+      "backRu": "С другой стороны",
+      "ipa": "[ö-TE yan-DAN]",
+      "partOfSpeech": "bağlaç",
+      "cefrLevel": "B2",
+      "example": "Uzaktan eğitim esneklik sunar; öte yandan disiplin gerektirir.",
+      "exampleUz": "Masofaviy ta’lim moslashuvchanlik beradi; boshqa tomondan intizom talab qiladi.",
+      "exampleRu": "Дистанционное обучение даёт гибкость; с другой стороны, оно требует дисциплины.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_05_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Seminar doskasida ustunli grafik va tahliliy ma’lumotlarni qiyoslayotgan talabalar.",
+      "altRu": "Студенты анализируют столбчатую диаграмму и статистические тренды на доске в аудитории.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_05",
+    "moduleId": "tr_b2",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_05_3",
+      "front": "Veriler",
+      "backUz": "Ma’lumotlar, statistik ko‘rsatkichlar",
+      "backRu": "Данные, статистика",
+      "ipa": "[ve-ri-LER]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "B2",
+      "example": "Güncel veriler gösteriyor ki gençler mobil uygulamaları tercih ediyor.",
+      "exampleUz": "Dolzarb ma’lumotlar yoshlar mobil ilovalarni afzal ko‘rishini ko‘rsatmoqda.",
+      "exampleRu": "Актуальные данные показывают, что молодёжь предпочитает мобильные приложения.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_05_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Seminar doskasida ustunli grafik va tahliliy ma’lumotlarni qiyoslayotgan talabalar.",
+      "altRu": "Студенты анализируют столбчатую диаграмму и статистические тренды на доске в аудитории.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_05",
+    "moduleId": "tr_b2",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_05_4",
+      "front": "Karşılamak",
+      "backUz": "Kutib olmoq; xarajat/talabni qoplamoq (≠ karşı çıkmak)",
+      "backRu": "Встречать; покрывать спрос/расходы (≠ возражать)",
+      "ipa": "[kar-şı-la-MAK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "B2",
+      "example": "Yeni güneş santrali kentin elektrik ihtiyacını karşılıyor.",
+      "exampleUz": "Yangi quyosh stansiyasi shaharning elektr ehtiyojini qoplamoqda.",
+      "exampleRu": "Новая солнечная электростанция покрывает потребность города в электричестве.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_05_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Seminar doskasida ustunli grafik va tahliliy ma’lumotlarni qiyoslayotgan talabalar.",
+      "altRu": "Студенты анализируют столбчатую диаграмму и статистические тренды на доске в аудитории.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_06",
+    "moduleId": "tr_b2",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_06_1",
+      "front": "Dilekçe",
+      "backUz": "Rasmiy ariza",
+      "backRu": "Официальное заявление / прошение",
+      "ipa": "[di-lek-ÇE]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "B2",
+      "example": "Burs başvurusu için dekanlığa dilekçe verdim.",
+      "exampleUz": "Stipendiya arizasi uchun dekanatga rasmiy ariza topshirdim.",
+      "exampleRu": "Я подал официальное заявление в деканат на стипендию.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_06_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_modern_office.png",
+      "alt": "Universitet dekanati va zamonaviy ofisda rasmiy hujjatlar hamda e-posta yozishmalari.",
+      "altRu": "Оформление официальных заявлений и деловых писем в деканате университета и современном офисе.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_06",
+    "moduleId": "tr_b2",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_06_2",
+      "front": "Arz etmek",
+      "backUz": "Hurmat bilan taqdim/iltimos qilmoq (≠ şikâyet etmek)",
+      "backRu": "Почтительно представлять / просить (≠ жаловаться)",
+      "ipa": "[arz et-MEK]",
+      "partOfSpeech": "birleşik fiil",
+      "cefrLevel": "B2",
+      "example": "Gereğinin yapılmasını saygılarımla arz ederim.",
+      "exampleUz": "Zarur chora ko‘rilishini hurmat bilan so‘rayman.",
+      "exampleRu": "С уважением прошу принять необходимые меры.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_06_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_modern_office.png",
+      "alt": "Universitet dekanati va zamonaviy ofisda rasmiy hujjatlar hamda e-posta yozishmalari.",
+      "altRu": "Оформление официальных заявлений и деловых писем в деканате университета и современном офисе.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_06",
+    "moduleId": "tr_b2",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_06_3",
+      "front": "Sayın Yetkili",
+      "backUz": "Hurmatli mas’ul shaxs (murojaat)",
+      "backRu": "Уважаемый представитель / руководитель",
+      "ipa": "[sa-YIN yet-ki-Lİ]",
+      "partOfSpeech": "kalıp ifade",
+      "cefrLevel": "B2",
+      "example": "Sayın Yetkili, başvuruma ilişkin belgeleri ekte sunuyorum.",
+      "exampleUz": "Hurmatli mas’ul, arizamga oid hujjatlarni ilovada taqdim etyapman.",
+      "exampleRu": "Уважаемый представитель, направляю во вложении документы по моей заявке.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_06_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_modern_office.png",
+      "alt": "Universitet dekanati va zamonaviy ofisda rasmiy hujjatlar hamda e-posta yozishmalari.",
+      "altRu": "Оформление официальных заявлений и деловых писем в деканате университета и современном офисе.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_06",
+    "moduleId": "tr_b2",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_06_4",
+      "front": "Ekte / Ekinde",
+      "backUz": "Ilovada (xatga biriktirilgan holda)",
+      "backRu": "Во вложении / в приложении",
+      "ipa": "[ek-TE / e-kin-DE]",
+      "partOfSpeech": "zarf",
+      "cefrLevel": "B2",
+      "example": "Toplantı tutanağını e-postanın ekinde bulabilirsiniz.",
+      "exampleUz": "Yig‘ilish bayonnomasini e-postaning ilovasida topishingiz mumkin.",
+      "exampleRu": "Протокол встречи вы найдёте во вложении к письму.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_06_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_modern_office.png",
+      "alt": "Universitet dekanati va zamonaviy ofisda rasmiy hujjatlar hamda e-posta yozishmalari.",
+      "altRu": "Оформление официальных заявлений и деловых писем в деканате университета и современном офисе.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_01",
+    "moduleId": "tr_c1",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_01_1",
+      "front": "Kavramsal çerçeve",
+      "backUz": "Konseptual doira / nazariy asos",
+      "backRu": "Концептуальная рамка",
+      "ipa": "[kav-ram-SAL çer-çe-VE]",
+      "partOfSpeech": "isim tamlaması",
+      "cefrLevel": "C1",
+      "example": "Makalenin kavramsal çerçevesi son derece tutarlıdır.",
+      "exampleUz": "Maqolaning konseptual doirasi nihoyatda izchil.",
+      "exampleRu": "Концептуальная рамка статьи предельно последовательна.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_01_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet kutubxonasida magistratura talabalari ilmiy jurnallar va maqola annotatsiyalarini tahlil qilmoqda.",
+      "altRu": "Магистранты в университетской библиотеке анализируют научные журналы и аннотации статей.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_01",
+    "moduleId": "tr_c1",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_01_2",
+      "front": "Bulgular",
+      "backUz": "Tadqiqot natijalari, aniqlangan dalillar",
+      "backRu": "Результаты исследования, находки (findings)",
+      "ipa": "[bul-gu-LAR]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C1",
+      "example": "Ampirik bulgular önceki çalışmalarla örtüşmektedir.",
+      "exampleUz": "Empirik natijalar avvalgi tadqiqotlar bilan mos kelmoqda.",
+      "exampleRu": "Эмпирические результаты согласуются с предыдущими работами.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_01_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet kutubxonasida magistratura talabalari ilmiy jurnallar va maqola annotatsiyalarini tahlil qilmoqda.",
+      "altRu": "Магистранты в университетской библиотеке анализируют научные журналы и аннотации статей.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_01",
+    "moduleId": "tr_c1",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_01_3",
+      "front": "Çıkarım",
+      "backUz": "Ilmiy xulosa, mantiqiy yakun",
+      "backRu": "Умозаключение, аналитический вывод",
+      "ipa": "[çı-ka-RIM]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C1",
+      "example": "Yetersiz veriden genelleştirici çıkarım yapılmamalıdır.",
+      "exampleUz": "Yetarli bo‘lmagan ma’lumotdan umumlashtiruvchi xulosa chiqarilmasligi kerak.",
+      "exampleRu": "Нельзя делать обобщающие выводы из недостаточных данных.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_01_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet kutubxonasida magistratura talabalari ilmiy jurnallar va maqola annotatsiyalarini tahlil qilmoqda.",
+      "altRu": "Магистранты в университетской библиотеке анализируют научные журналы и аннотации статей.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_01",
+    "moduleId": "tr_c1",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_01_4",
+      "front": "Nitekim",
+      "backUz": "Darhaqiqat, haqiqatan ham (dalil keltirganda)",
+      "backRu": "Действительно, так и есть (ввод подтверждения)",
+      "ipa": "[ni-te-KİM]",
+      "partOfSpeech": "bağlaç",
+      "cefrLevel": "C1",
+      "example": "Erken okuma başarıyı artırır; nitekim son anket bunu kanıtlamıştır.",
+      "exampleUz": "Erta o‘qish muvaffaqiyatni oshiradi; darhaqiqat so‘nggi so‘rovnoma buni isbotladi.",
+      "exampleRu": "Раннее чтение повышает успеваемость; действительно, недавний опрос это подтвердил.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_01_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet kutubxonasida magistratura talabalari ilmiy jurnallar va maqola annotatsiyalarini tahlil qilmoqda.",
+      "altRu": "Магистранты в университетской библиотеке анализируют научные журналы и аннотации статей.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_02",
+    "moduleId": "tr_c1",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_02_1",
+      "front": "Gözden kaçırmak",
+      "backUz": "Beixtiyor e’tibordan chetda qoldirmoq",
+      "backRu": "Упустить из виду",
+      "ipa": "[göz-DEN ka-çır-MAK]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "C1",
+      "example": "Yoğunluktan dolayı önemli bir maddeyi gözden kaçırmışız.",
+      "exampleUz": "Bandlik sababli muhim bir bandni e’tibordan chetda qoldiribmiz.",
+      "exampleRu": "Из-за загруженности мы упустили из виду важный пункт.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_02_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Madaniy klub seminarida ikki suhbatdosh turkcha maqollar va iboralar kartochkalarini muhokama qilmoqda.",
+      "altRu": "Собеседники в культурно-академическом клубе обсуждают турецкие идиомы и пословицы.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_02",
+    "moduleId": "tr_c1",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_02_2",
+      "front": "Ele almak",
+      "backUz": "Ko‘rib chiqmoq, har tomonlama tahlil qilmoq",
+      "backRu": "Рассматривать, разбирать (тему/вопрос)",
+      "ipa": "[e-LE al-MAK]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "C1",
+      "example": "Bu bölümde enerji dönüşümü konusunu ele alacağız.",
+      "exampleUz": "Bu bo‘limda energiya transformatsiyasi mavzusini ko‘rib chiqamiz.",
+      "exampleRu": "В этом разделе мы рассмотрим тему энергетического перехода.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_02_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Madaniy klub seminarida ikki suhbatdosh turkcha maqollar va iboralar kartochkalarini muhokama qilmoqda.",
+      "altRu": "Собеседники в культурно-академическом клубе обсуждают турецкие идиомы и пословицы.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_02",
+    "moduleId": "tr_c1",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_02_3",
+      "front": "Kulağına küpe olmak",
+      "backUz": "Bir umrlik saboq bo‘lmoq",
+      "backRu": "Стать уроком на всю жизнь",
+      "ipa": "[ku-la-ı-NA kü-PE ol-MAK]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "C1",
+      "example": "Bu tecrübe bana ömür boyu kulağıma küpe oldu.",
+      "exampleUz": "Bu tajriba menga bir umrlik saboq bo‘ldi.",
+      "exampleRu": "Этот опыт стал для меня уроком на всю жизнь.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_02_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Madaniy klub seminarida ikki suhbatdosh turkcha maqollar va iboralar kartochkalarini muhokama qilmoqda.",
+      "altRu": "Собеседники в культурно-академическом клубе обсуждают турецкие идиомы и пословицы.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_02",
+    "moduleId": "tr_c1",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_02_4",
+      "front": "Damlaya damlaya göl olur",
+      "backUz": "Toma-toma ko‘l bo‘lur",
+      "backRu": "Капля по капле — озеро (малое копится в большое)",
+      "ipa": "[dam-la-YA dam-la-YA göl o-LUR]",
+      "partOfSpeech": "atasözü",
+      "cefrLevel": "C1",
+      "example": "Her gün on yeni sözcük öğren: damlaya damlaya göl olur.",
+      "exampleUz": "Har kuni o‘nta yangi so‘z o‘rgan: toma-toma ko‘l bo‘lur.",
+      "exampleRu": "Учи по десять слов в день: капля по капле и озеро наберётся.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_02_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Madaniy klub seminarida ikki suhbatdosh turkcha maqollar va iboralar kartochkalarini muhokama qilmoqda.",
+      "altRu": "Собеседники в культурно-академическом клубе обсуждают турецкие идиомы и пословицы.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_03",
+    "moduleId": "tr_c1",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_03_1",
+      "front": "-mış bulunmaktadır",
+      "backUz": "...gan hisoblanadi / rasman amalga oshdi",
+      "backRu": "Официальная фиксация свершившегося факта",
+      "ipa": "[-MIŞ bu-lun-mak-ta-DIR]",
+      "partOfSpeech": "dil bilgisi kalıbı",
+      "cefrLevel": "C1",
+      "example": "İkili iş birliği protokolü taraflarca imzalanmış bulunmaktadır.",
+      "exampleUz": "Ikki tomonlama hamkorlik protokoli tomonlar tarafidan rasman imzolandi.",
+      "exampleRu": "Двусторонний протокол о сотрудничестве официально подписан сторонами.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_03_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_modern_office.png",
+      "alt": "Xalqaro tashkilot konferens-zalida rasmiy bayonot va shartnoma matnini kelishayotgan mutaxassislar.",
+      "altRu": "Специалисты в конференц-зале международной организации согласуют текст официального коммюнике.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_03",
+    "moduleId": "tr_c1",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_03_2",
+      "front": "-ması beklenmektedir",
+      "backUz": "...ishi kutilmoqda (rasmiy prognoz)",
+      "backRu": "Ожидается, что... (институциональный прогноз)",
+      "ipa": "[-ma-SI bek-len-mek-te-DİR]",
+      "partOfSpeech": "dil bilgisi kalıbı",
+      "cefrLevel": "C1",
+      "example": "Raporun yıl sonunda yayımlanması beklenmektedir.",
+      "exampleUz": "Hisobot yil oxirida chop etilishi kutilmoqda.",
+      "exampleRu": "Ожидается, что отчёт будет опубликован в конце года.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_03_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_modern_office.png",
+      "alt": "Xalqaro tashkilot konferens-zalida rasmiy bayonot va shartnoma matnini kelishayotgan mutaxassislar.",
+      "altRu": "Специалисты в конференц-зале международной организации согласуют текст официального коммюнике.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_03",
+    "moduleId": "tr_c1",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_03_3",
+      "front": "Dolaylama",
+      "backUz": "Bilvosita / yumshoq tasviriy ifoda (perifraz)",
+      "backRu": "Перифраз, описательное смягчённое выражение",
+      "ipa": "[do-lay-la-MA]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C1",
+      "example": "Diplomatik metinlerde keskin ifadeler yerine dolaylama tercih edilir.",
+      "exampleUz": "Diplomatik matnlarda keskin iboralar o‘rniga yumshoq bilvosita ifodalar afzal ko‘riladi.",
+      "exampleRu": "В дипломатических текстах вместо резких формулировок предпочитают перифразы.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_03_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_modern_office.png",
+      "alt": "Xalqaro tashkilot konferens-zalida rasmiy bayonot va shartnoma matnini kelishayotgan mutaxassislar.",
+      "altRu": "Специалисты в конференц-зале международной организации согласуют текст официального коммюнике.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_03",
+    "moduleId": "tr_c1",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_03_4",
+      "front": "Uyarmak",
+      "backUz": "Ogohlantirmoq (≠ uyandırmak: uyg‘otmoq)",
+      "backRu": "Предупреждать (≠ uyandırmak: будить)",
+      "ipa": "[u-yar-MAK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "C1",
+      "example": "Meteoroloji, vatandaşları şiddetli rüzgâr konusunda uyardı.",
+      "exampleUz": "Meteorologiya xizmati fuqarolarni kuchli shamol haqida ogohlantirdi.",
+      "exampleRu": "Метеослужба предупредила граждан о сильном ветре.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_03_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_modern_office.png",
+      "alt": "Xalqaro tashkilot konferens-zalida rasmiy bayonot va shartnoma matnini kelishayotgan mutaxassislar.",
+      "altRu": "Специалисты в конференц-зале международной организации согласуют текст официального коммюнике.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_04",
+    "moduleId": "tr_c1",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_04_1",
+      "front": "Katılmakla birlikte",
+      "backUz": "Qo‘shilish bilan birga (ammo...)",
+      "backRu": "Соглашаясь с..., тем не менее...",
+      "ipa": "[ka-tıl-MAK-la bir-lik-TE]",
+      "partOfSpeech": "bağlaç kalıbı",
+      "cefrLevel": "C1",
+      "example": "Bu teze katılmakla birlikte uygulama sürecine dair çekincelerim var.",
+      "exampleUz": "Ushbu tezisga qo‘shilish bilan birga amaliyot jarayoni yuzasidan shubhalarim bor.",
+      "exampleRu": "Соглашаясь с этим тезисом, я имею оговорки относительно его реализации.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_04_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Konferensiya sahnasida panel ishtirokchilari mikrofon oldida ilmiy-ijtimoiy bahs olib bormoqda.",
+      "altRu": "Участники панельной дискуссии на сцене конференции ведут дебаты у микрофонов.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_04",
+    "moduleId": "tr_c1",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_04_2",
+      "front": "Her ne kadar ... olsa da",
+      "backUz": "Garchi ... bo‘lsa-da",
+      "backRu": "Хотя бы и... / Как бы ни...",
+      "ipa": "[her NE ka-DAR ... ol-SA da]",
+      "partOfSpeech": "bağlaç kalıbı",
+      "cefrLevel": "C1",
+      "example": "Her ne kadar süreç zorlu olsa da elde edilen kazanımlar kalıcıdır.",
+      "exampleUz": "Garchi jarayon mashaqqatli bo‘lsa-da, erishilgan yutuqlar barqarordir.",
+      "exampleRu": "Хотя процесс и сложен, достигнутые результаты долговечны.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_04_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Konferensiya sahnasida panel ishtirokchilari mikrofon oldida ilmiy-ijtimoiy bahs olib bormoqda.",
+      "altRu": "Участники панельной дискуссии на сцене конференции ведут дебаты у микрофонов.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_04",
+    "moduleId": "tr_c1",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_04_3",
+      "front": "Sorgulamak",
+      "backUz": "Tanqidiy tahlil qilmoq, shubha ostiga olmoq (≠ hol so‘rash)",
+      "backRu": "Критически осмысливать, подвергать сомнению",
+      "ipa": "[sor-gu-la-MAK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "C1",
+      "example": "Eleştirel düşünme, yerleşik kabulleri sorgulamayı gerektirir.",
+      "exampleUz": "Tanqidiy fikrlash o‘rnashib qolgan qarashlarni qayta tekshirishni talab qiladi.",
+      "exampleRu": "Критическое мышление требует подвергать сомнению устоявшиеся догмы.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_04_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Konferensiya sahnasida panel ishtirokchilari mikrofon oldida ilmiy-ijtimoiy bahs olib bormoqda.",
+      "altRu": "Участники панельной дискуссии на сцене конференции ведут дебаты у микрофонов.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_04",
+    "moduleId": "tr_c1",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_04_4",
+      "front": "Vurgulamak gerekirse",
+      "backUz": "Ta’kidlash zarur bo‘lsa",
+      "backRu": "Если особо подчеркнуть",
+      "ipa": "[vur-gu-la-MAK ge-re-kir-SE]",
+      "partOfSpeech": "kalıp ifade",
+      "cefrLevel": "C1",
+      "example": "Özetle vurgulamak gerekirse, şeffaflık güvenin temelidir.",
+      "exampleUz": "Xulosa qilib ta’kidlash kerak bo‘lsa, shaffoflik ishonchning asosidir.",
+      "exampleRu": "Резюмируя, стоит подчеркнуть: прозрачность — основа доверия.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_04_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Konferensiya sahnasida panel ishtirokchilari mikrofon oldida ilmiy-ijtimoiy bahs olib bormoqda.",
+      "altRu": "Участники панельной дискуссии на сцене конференции ведут дебаты у микрофонов.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_05",
+    "moduleId": "tr_c1",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_05_1",
+      "front": "Gerekçe",
+      "backUz": "Asos, dalil, vaj (≠ kerakcha: gerektiği kadar)",
+      "backRu": "Обоснование, довод, основание",
+      "ipa": "[ge-rek-ÇE]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C1",
+      "example": "Kararın temel gerekçeleri raporda ayrıntılı biçimde sıralanmıştır.",
+      "exampleUz": "Qarorning asosiy dalillari hisobotda batafsil sanab o‘tilgan.",
+      "exampleRu": "Основные доводы решения подробно изложены в отчёте.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_05_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_tys_exam.png",
+      "alt": "TYS imtihon auditoriyasida nomzod 4 qismli tahliliy esse rejasini yozmoqda.",
+      "altRu": "Кандидат в экзаменационной аудитории TYS составляет план 4-абзацного аналитического эссе.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_05",
+    "moduleId": "tr_c1",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_05_2",
+      "front": "Bu bağlamda",
+      "backUz": "Shu nuqtayi nazardan / shu kontekstda",
+      "backRu": "В этом контексте / в данной связи",
+      "ipa": "[bu baa-lam-DA]",
+      "partOfSpeech": "bağlaç kalıbı",
+      "cefrLevel": "C1",
+      "example": "Bu bağlamda eğitim politikalarının güncellenmesi kaçınılmazdır.",
+      "exampleUz": "Shu nuqtayi nazardan ta’lim siyosatini yangilash muqarrardir.",
+      "exampleRu": "В данном контексте обновление образовательной политики неизбежно.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_05_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_tys_exam.png",
+      "alt": "TYS imtihon auditoriyasida nomzod 4 qismli tahliliy esse rejasini yozmoqda.",
+      "altRu": "Кандидат в экзаменационной аудитории TYS составляет план 4-абзацного аналитического эссе.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_05",
+    "moduleId": "tr_c1",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_05_3",
+      "front": "Karşı görüş",
+      "backUz": "Qarshi fikr, muqobil nuqtayi nazar",
+      "backRu": "Противоположная точка зрения / контраргумент",
+      "ipa": "[kar-ŞI gö-RÜŞ]",
+      "partOfSpeech": "isim tamlaması",
+      "cefrLevel": "C1",
+      "example": "Güçlü bir deneme, karşı görüşü de nesnel biçimde değerlendirir.",
+      "exampleUz": "Kuchli esse qarshi fikrni ham xolisona baholaydi.",
+      "exampleRu": "Сильное эссе объективно оценивает и противоположную точку зрения.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_05_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_tys_exam.png",
+      "alt": "TYS imtihon auditoriyasida nomzod 4 qismli tahliliy esse rejasini yozmoqda.",
+      "altRu": "Кандидат в экзаменационной аудитории TYS составляет план 4-абзацного аналитического эссе.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_05",
+    "moduleId": "tr_c1",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_05_4",
+      "front": "Sonuç olarak",
+      "backUz": "Xulosa qilib aytganda, natijada",
+      "backRu": "В итоге / в заключение",
+      "ipa": "[so-NUÇ o-la-RAK]",
+      "partOfSpeech": "bağlaç kalıbı",
+      "cefrLevel": "C1",
+      "example": "Sonuç olarak dengeli bir dijital eğitim modeli en kalıcı çözümdür.",
+      "exampleUz": "Xulosa qilib aytganda, muvozanatli raqamli ta’lim modeli eng barqaror yechimdir.",
+      "exampleRu": "В заключение, сбалансированная модель цифрового образования — наиболее устойчивое решение.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_05_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_tys_exam.png",
+      "alt": "TYS imtihon auditoriyasida nomzod 4 qismli tahliliy esse rejasini yozmoqda.",
+      "altRu": "Кандидат в экзаменационной аудитории TYS составляет план 4-абзацного аналитического эссе.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_01",
+    "moduleId": "tr_c2",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_01_1",
+      "front": "Meğer (Meğerse)",
+      "backUz": "Ma’lum bo‘lishicha / qarasam (kutilmagan kashfiyot)",
+      "backRu": "Оказывается / как выяснилось (неожиданно)",
+      "ipa": "[me-ER]",
+      "partOfSpeech": "bağlaç / ünlem",
+      "cefrLevel": "C2",
+      "example": "Meğer o toplantıya hiç davet edilmemiş.",
+      "exampleUz": "Ma’lum bo‘lishicha u yig‘ilishga umuman taklif qilinmagan ekan.",
+      "exampleRu": "Оказывается, его вообще не приглашали на собрание.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_01_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet seminar xonasida professor va doktorantlar davra suhbati o‘tkazayotgan ilmiy muhit.",
+      "altRu": "Университетский семинар с преподавателем и исследователями за круглым столом.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_01",
+    "moduleId": "tr_c2",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_01_2",
+      "front": "Nitekim",
+      "backUz": "Darhaqiqat / chindan ham (avvalgi fikr tasdig‘i)",
+      "backRu": "Действительно / в самом деле (подтверждение тезиса)",
+      "ipa": "[ni-te-KİM]",
+      "partOfSpeech": "bağlaç",
+      "cefrLevel": "C2",
+      "example": "Erken önlem şarttı; nitekim ihmal ağır bedel doğurdu.",
+      "exampleUz": "Erta chora zarur edi; darhaqiqat e’tiborsizlik og‘ir tovon keltirdi.",
+      "exampleRu": "Ранние меры были необходимы; действительно, халатность обошлась дорого.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_01_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet seminar xonasida professor va doktorantlar davra suhbati o‘tkazayotgan ilmiy muhit.",
+      "altRu": "Университетский семинар с преподавателем и исследователями за круглым столом.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_01",
+    "moduleId": "tr_c2",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_01_3",
+      "front": "Bilakis",
+      "backUz": "Aksincha (yuqori rasmiy/adabiy uslub; ≠ belki)",
+      "backRu": "Напротив / наоборот (высокий стиль; ≠ belki)",
+      "ipa": "[bi-la-KİS]",
+      "partOfSpeech": "zarf",
+      "cefrLevel": "C2",
+      "example": "Bu düzenleme üretimi kısıtlamadı, bilakis teşvik etti.",
+      "exampleUz": "Bu tartib ishlab chiqarishni cheklamadi, aksincha rag‘batlantirdi.",
+      "exampleRu": "Это регулирование не ограничило производство, а, напротив, стимулировало его.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_01_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet seminar xonasida professor va doktorantlar davra suhbati o‘tkazayotgan ilmiy muhit.",
+      "altRu": "Университетский семинар с преподавателем и исследователями за круглым столом.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_01",
+    "moduleId": "tr_c2",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_01_4",
+      "front": "Manidar",
+      "backUz": "Tagma’noli / kinoyali (ko‘pincha yashirin ishorali)",
+      "backRu": "Многозначительный / с ироническим подтекстом",
+      "ipa": "[ma-ni-DAR]",
+      "partOfSpeech": "sıfat",
+      "cefrLevel": "C2",
+      "example": "Tam o sırada gelen istifa haberi oldukça manidardı.",
+      "exampleUz": "Aynan o‘sha paytda kelgan iste’fo xabari ancha tagma’noli (shubhali) edi.",
+      "exampleRu": "Новость об отставке именно в тот момент была весьма многозначительной.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_01_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet seminar xonasida professor va doktorantlar davra suhbati o‘tkazayotgan ilmiy muhit.",
+      "altRu": "Университетский семинар с преподавателем и исследователями за круглым столом.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_02",
+    "moduleId": "tr_c2",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_02_1",
+      "front": "Devrik cümle",
+      "backUz": "Kesimi oxirda kelmagan inversiyali gap",
+      "backRu": "Предложение с инверсией (сказуемое не в конце)",
+      "ipa": "[dev-RİK cüm-LE]",
+      "partOfSpeech": "dilbilgisi terimi",
+      "cefrLevel": "C2",
+      "example": "Yalnızca cesurlar aşar bu eşiği.",
+      "exampleUz": "Faqat jasurlar oshadi bu ostonadan.",
+      "exampleRu": "Лишь смелые переступают этот порог.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_02_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Adabiyot seminari: kutubxona tokchalari fonida falsafiy matnlarni muhokama qilayotgan ishtirokchilar.",
+      "altRu": "Литературный семинар на фоне книжных полок с обсуждением философских текстов.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_02",
+    "moduleId": "tr_c2",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_02_2",
+      "front": "Açmaz",
+      "backUz": "Boshi berk ko‘cha / falsafiy dilemma",
+      "backRu": "Тупик / неразрешимая дилемма",
+      "ipa": "[aç-MAZ]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C2",
+      "example": "Metin, modern bireyin kimlik açmazını irdeliyor.",
+      "exampleUz": "Matn zamonaviy shaxsning o‘zlik dilemmasini tadqiq etadi.",
+      "exampleRu": "Текст исследует дилемму идентичности современного человека.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_02_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Adabiyot seminari: kutubxona tokchalari fonida falsafiy matnlarni muhokama qilayotgan ishtirokchilar.",
+      "altRu": "Литературный семинар на фоне книжных полок с обсуждением философских текстов.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_02",
+    "moduleId": "tr_c2",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_02_3",
+      "front": "Deneme / Deney",
+      "backUz": "Deneme = esse / urinish · Deney = ilmiy tajriba",
+      "backRu": "Deneme = эссе / попытка · Deney = эксперимент",
+      "ipa": "[de-ne-ME / de-NEY]",
+      "partOfSpeech": "isim çifti",
+      "cefrLevel": "C2",
+      "example": "Montaigne'in denemeleri çağdaş düşünceyi şekillendirdi.",
+      "exampleUz": "Montenning esselari zamonaviy tafakkurni shakllantirdi.",
+      "exampleRu": "Эссе Монтеня сформировали современную мысль.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_02_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Adabiyot seminari: kutubxona tokchalari fonida falsafiy matnlarni muhokama qilayotgan ishtirokchilar.",
+      "altRu": "Литературный семинар на фоне книжных полок с обсуждением философских текстов.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_02",
+    "moduleId": "tr_c2",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_02_4",
+      "front": "İzlek",
+      "backUz": "Bosh mavzu / leytemotiv / yo‘nalish chizig‘i",
+      "backRu": "Сквозная тема / лейтмотив / траектория",
+      "ipa": "[iz-LEK]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C2",
+      "example": "Romanda bellek ve zaman izleği iç içe geçer.",
+      "exampleUz": "Romanda xotira va vaqt leytemotivi o‘zaro uyg‘unlashib ketadi.",
+      "exampleRu": "В романе лейтмотивы памяти и времени переплетаются.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_02_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Adabiyot seminari: kutubxona tokchalari fonida falsafiy matnlarni muhokama qilayotgan ishtirokchilar.",
+      "altRu": "Литературный семинар на фоне книжных полок с обсуждением философских текстов.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_03",
+    "moduleId": "tr_c2",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_03_1",
+      "front": "Saklı kalmak kaydıyla",
+      "backUz": "... saqlanib qolishi sharti bilan (huquqiy ogovorka)",
+      "backRu": "при условии сохранения (правовая оговорка)",
+      "ipa": "[sak-LI kal-MAK kay-dıy-LA]",
+      "partOfSpeech": "hukuki kalıp",
+      "cefrLevel": "C2",
+      "example": "Yasal haklarımız saklı kalmak kaydıyla ek süre tanıyoruz.",
+      "exampleUz": "Qonuniy huquqlarimiz saqlanib qolishi sharti bilan qo‘shimcha muddat beramiz.",
+      "exampleRu": "Мы предоставляем дополнительный срок при условии сохранения наших законных прав.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_03_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_modern_office.png",
+      "alt": "Zamonaviy xalqaro ofis majlislar zalida shartnoma hujjatlari va iqtisodiy grafiklar muhokamasi.",
+      "altRu": "Современный переговорный зал с договорными документами и экономическими графиками.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_03",
+    "moduleId": "tr_c2",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_03_2",
+      "front": "Mücbir sebep",
+      "backUz": "Fors-major / yengib bo‘lmas kuch",
+      "backRu": "Форс-мажор / непреодолимая сила",
+      "ipa": "[müc-BİR se-BEP]",
+      "partOfSpeech": "hukuki terim",
+      "cefrLevel": "C2",
+      "example": "Doğal afetler sözleşmede mücbir sebep sayılır.",
+      "exampleUz": "Tabiiy ofatlar shartnomada fors-major deb hisoblanadi.",
+      "exampleRu": "Стихийные бедствия считаются форс-мажором по договору.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_03_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_modern_office.png",
+      "alt": "Zamonaviy xalqaro ofis majlislar zalida shartnoma hujjatlari va iqtisodiy grafiklar muhokamasi.",
+      "altRu": "Современный переговорный зал с договорными документами и экономическими графиками.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_03",
+    "moduleId": "tr_c2",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_03_3",
+      "front": "Fesih (feshi)",
+      "backUz": "Shartnomani bekor qilish (feshetmek)",
+      "backRu": "Расторжение договора (feshetmek)",
+      "ipa": "[fe-SİH / fes-Hİ]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C2",
+      "example": "Sözleşmenin tek taraflı feshi ağır yaptırım doğurur.",
+      "exampleUz": "Shartnomani bir tomonlama bekor qilish og‘ir sanksiya keltirib chiqaradi.",
+      "exampleRu": "Одностороннее расторжение договора влечёт серьёзные санкции.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_03_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_modern_office.png",
+      "alt": "Zamonaviy xalqaro ofis majlislar zalida shartnoma hujjatlari va iqtisodiy grafiklar muhokamasi.",
+      "altRu": "Современный переговорный зал с договорными документами и экономическими графиками.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_03",
+    "moduleId": "tr_c2",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_03_4",
+      "front": "Kâr (≠ kar)",
+      "backUz": "Foyda / daromad (â bilan yoziladi)",
+      "backRu": "Прибыль (пишется с â, в отличие от kar = снег)",
+      "ipa": "[kyaar]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C2",
+      "example": "Şirketin net kâr marjı bu yıl yüzde sekiz yükseldi.",
+      "exampleUz": "Kompaniyaning sof foyda marjasi bu yil sakkiz foizga oshdi.",
+      "exampleRu": "Чистая маржа прибыли компании выросла в этом году на восемь процентов.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_03_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_modern_office.png",
+      "alt": "Zamonaviy xalqaro ofis majlislar zalida shartnoma hujjatlari va iqtisodiy grafiklar muhokamasi.",
+      "altRu": "Современный переговорный зал с договорными документами и экономическими графиками.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_04",
+    "moduleId": "tr_c2",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_04_1",
+      "front": "Buradan hareketle",
+      "backUz": "Shundan kelib chiqib / shu asosda",
+      "backRu": "Исходя из этого / опираясь на это",
+      "ipa": "[bu-ra-DAN ha-re-ket-LE]",
+      "partOfSpeech": "bağlaç öbeği",
+      "cefrLevel": "C2",
+      "example": "Buradan hareketle yeni bir eğitim modeli öneriyoruz.",
+      "exampleUz": "Shundan kelib chiqib yangi ta’lim modelini taklif qilamiz.",
+      "exampleRu": "Исходя из этого, мы предлагаем новую образовательную модель.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_04_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Istanbuldagi xalqaro konferensiya panelida ikki moderator va ma’ruzachilarning jonli savol-javob sessiyasi.",
+      "altRu": "Панельная дискуссия на международной конференции в Стамбуле с живым обменом мнениями.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_04",
+    "moduleId": "tr_c2",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_04_2",
+      "front": "Ortak payda",
+      "backUz": "Umumiy asos / umumiy maxraj",
+      "backRu": "Общий знаменатель / общая основа",
+      "ipa": "[or-TAK pay-DA]",
+      "partOfSpeech": "isim tamlaması",
+      "cefrLevel": "C2",
+      "example": "Farklı görüşler ortak bir paydada buluşturuldu.",
+      "exampleUz": "Turli qarashlar bitta umumiy asosda birlashtirildi.",
+      "exampleRu": "Различные взгляды были объединены на общей основе.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_04_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Istanbuldagi xalqaro konferensiya panelida ikki moderator va ma’ruzachilarning jonli savol-javob sessiyasi.",
+      "altRu": "Панельная дискуссия на международной конференции в Стамбуле с живым обменом мнениями.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_04",
+    "moduleId": "tr_c2",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_04_3",
+      "front": "Mihenk taşı",
+      "backUz": "Asosiy mezon / sinov toshi",
+      "backRu": "Пробный камень / главный критерий",
+      "ipa": "[mi-HENK ta-ŞI]",
+      "partOfSpeech": "deyim / terim",
+      "cefrLevel": "C2",
+      "example": "Güvenilirlik, akademik yayıncılığın mihenk taşıdır.",
+      "exampleUz": "Ishonchlilik — akademik nashriyotning bosh mezonidir.",
+      "exampleRu": "Надёжность — пробный камень академического книгоиздания.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_04_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Istanbuldagi xalqaro konferensiya panelida ikki moderator va ma’ruzachilarning jonli savol-javob sessiyasi.",
+      "altRu": "Панельная дискуссия на международной конференции в Стамбуле с живым обменом мнениями.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_04",
+    "moduleId": "tr_c2",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_04_4",
+      "front": "Şerh düşmek",
+      "backUz": "Alohida e’tirozli qayd / ogovorka kiritmoq",
+      "backRu": "Внести оговорку / заявить особое мнение",
+      "ipa": "[şerh düş-MEK]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "C2",
+      "example": "Komisyon üyesi kararın üçüncü maddesine şerh düştü.",
+      "exampleUz": "Komissiya a’zosi qarorning uchinchi bandiga alohida e’tirozli qayd kiritdi.",
+      "exampleRu": "Член комиссии внёс особое мнение по третьему пункту решения.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_04_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Istanbuldagi xalqaro konferensiya panelida ikki moderator va ma’ruzachilarning jonli savol-javob sessiyasi.",
+      "altRu": "Панельная дискуссия на международной конференции в Стамбуле с живым обменом мнениями.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_01",
+    "moduleId": "tr_tys",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_01_1",
+      "front": "Değinilmemiştir",
+      "backUz": "Tilga olinmagan / to‘xtalib o‘tilmagan (TYS inkor savoli)",
+      "backRu": "Не упомянуто / не затронуто (вопрос-исключение TYS)",
+      "ipa": "[de-ği-nil-me-miş-TİR]",
+      "partOfSpeech": "soru kökü",
+      "cefrLevel": "C1",
+      "example": "Bu parçada aşağıdakilerden hangisine değinilmemiştir?",
+      "exampleUz": "Bu parchada quyidagilardan qaysi biriga to‘xtalib o‘tilmagan?",
+      "exampleRu": "Чего из перечисленного не коснулись в этом отрывке?",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_01_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_tys_exam.png",
+      "alt": "Imtihon tayyorgarlik xonasida vaqt hisoblagich, TYS formatidagi o‘qish daftari va quloqchinlar.",
+      "altRu": "Учебная аудитория для подготовки к TYS с таймером, экзаменационным буклетом и наушниками.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_01",
+    "moduleId": "tr_tys",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_01_2",
+      "front": "Yadsınamaz",
+      "backUz": "Inkor etib bo‘lmaydigan / shubhasiz (kuchli tasdiq!)",
+      "backRu": "Неоспоримый / бесспорный (двойное отрицание = утверждение)",
+      "ipa": "[yad-sı-na-MAZ]",
+      "partOfSpeech": "sıfat / yüklem",
+      "cefrLevel": "C1",
+      "example": "Veri okuryazarlığının önemi yadsınamaz.",
+      "exampleUz": "Ma’lumotlar savodxonligining ahamiyati shubhasizdir.",
+      "exampleRu": "Важность грамотности работы с данными неоспорима.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_01_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_tys_exam.png",
+      "alt": "Imtihon tayyorgarlik xonasida vaqt hisoblagich, TYS formatidagi o‘qish daftari va quloqchinlar.",
+      "altRu": "Учебная аудитория для подготовки к TYS с таймером, экзаменационным буклетом и наушниками.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_01",
+    "moduleId": "tr_tys",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_01_3",
+      "front": "Ne var ki",
+      "backUz": "Biroq / ammo (Dinleme & Okuma burilish signali)",
+      "backRu": "Однако / тем не менее (сигнал поворота в TYS)",
+      "ipa": "[ne var Kİ]",
+      "partOfSpeech": "bağlaç",
+      "cefrLevel": "C1",
+      "example": "Plan kusursuzdu; ne var ki bütçe yetersiz kaldı.",
+      "exampleUz": "Reja mukammal edi; biroq byudjet yetmay qoldi.",
+      "exampleRu": "План был безупречен; однако бюджета не хватило.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_01_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_tys_exam.png",
+      "alt": "Imtihon tayyorgarlik xonasida vaqt hisoblagich, TYS formatidagi o‘qish daftari va quloqchinlar.",
+      "altRu": "Учебная аудитория для подготовки к TYS с таймером, экзаменационным буклетом и наушниками.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_01",
+    "moduleId": "tr_tys",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_01_4",
+      "front": "Çıkarımda bulunmak",
+      "backUz": "Matndan bilvosita xulosa chiqarmoq (inference)",
+      "backRu": "Делать логический вывод (инференция)",
+      "ipa": "[çı-ka-rım-DA bu-lun-MAK]",
+      "partOfSpeech": "akademik fiil",
+      "cefrLevel": "C1",
+      "example": "Yazarın üslubundan eleştirel bir çıkarımda bulunabiliriz.",
+      "exampleUz": "Muallif uslubidan tanqidiy xulosa chiqarishimiz mumkin.",
+      "exampleRu": "По стилю автора мы можем сделать критический вывод.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_01_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_tys_exam.png",
+      "alt": "Imtihon tayyorgarlik xonasida vaqt hisoblagich, TYS formatidagi o‘qish daftari va quloqchinlar.",
+      "altRu": "Учебная аудитория для подготовки к TYS с таймером, экзаменационным буклетом и наушниками.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_02",
+    "moduleId": "tr_tys",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_02_1",
+      "front": "Dilekçe",
+      "backUz": "Rasmiy ariza / murojaatnoma (TYS Yazma 1-vazifa)",
+      "backRu": "Официальное заявление / прошение (Задание 1 TYS)",
+      "ipa": "[di-lek-ÇE]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C1",
+      "example": "Mazeret sınavı için öğrenci işlerine dilekçe verdim.",
+      "exampleUz": "Uzrli imtihon uchun talabalar bo‘limiga rasmiy ariza topshirdim.",
+      "exampleRu": "Я подал официальное заявление в деканат для пересдачи.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_02_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_tys_exam.png",
+      "alt": "TYS 2. Oturum yozma ish varag‘i, so‘z sanagich reja va argumentatsiya xaritasi.",
+      "altRu": "Бланк письменной части TYS 2-й сессии с планом абзацев и схемой аргументации.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_02",
+    "moduleId": "tr_tys",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_02_2",
+      "front": "Her ne kadar ... -sa da",
+      "backUz": "Garchi ... bo‘lsa-da (qarshi fikrni tan olish qolipi)",
+      "backRu": "Хотя и ... / как бы ни ... (конструкция уступки)",
+      "ipa": "[her ne ka-DAR ... sa da]",
+      "partOfSpeech": "bağlaç kalıbı",
+      "cefrLevel": "C1",
+      "example": "Her ne kadar zaman kısıtlı olsa da planlı çalışma başarı getirir.",
+      "exampleUz": "Garchi vaqt cheklangan bo‘lsa-da, rejali mehnat muvaffaqiyat keltiradi.",
+      "exampleRu": "Хотя время и ограничено, планомерная работа приносит успех.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_02_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_tys_exam.png",
+      "alt": "TYS 2. Oturum yozma ish varag‘i, so‘z sanagich reja va argumentatsiya xaritasi.",
+      "altRu": "Бланк письменной части TYS 2-й сессии с планом абзацев и схемой аргументации.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_02",
+    "moduleId": "tr_tys",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_02_3",
+      "front": "Bunun yanı sıra",
+      "backUz": "Bundan tashqari / shu bilan birga (C1 bog‘lovchi)",
+      "backRu": "Наряду с этим / кроме того (связка C1)",
+      "ipa": "[bu-NUN ya-NI sı-RA]",
+      "partOfSpeech": "bağlaç öbeği",
+      "cefrLevel": "C1",
+      "example": "Bunun yanı sıra yerel üreticiler de desteklenmelidir.",
+      "exampleUz": "Shu bilan birga mahalliy ishlab chiqaruvchilar ham qo‘llab-quvvatlanishi kerak.",
+      "exampleRu": "Наряду с этим следует поддержать и местных производителей.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_02_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_tys_exam.png",
+      "alt": "TYS 2. Oturum yozma ish varag‘i, so‘z sanagich reja va argumentatsiya xaritasi.",
+      "altRu": "Бланк письменной части TYS 2-й сессии с планом абзацев и схемой аргументации.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_02",
+    "moduleId": "tr_tys",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_02_4",
+      "front": "Öte yandan",
+      "backUz": "Boshqa tomondan (2-nuqtai nazarga o‘tish)",
+      "backRu": "С другой стороны (переход к контраргументу)",
+      "ipa": "[ö-TE yan-DAN]",
+      "partOfSpeech": "bağlaç öbeği",
+      "cefrLevel": "C1",
+      "example": "Öte yandan, denetimsiz büyüme çevreye zarar verebilir.",
+      "exampleUz": "Boshqa tomondan, nazoratsiz o‘sish atrof-muhitga zarar yetkazishi mumkin.",
+      "exampleRu": "С другой стороны, бесконтрольный рост способен навредить экологии.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_02_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_tys_exam.png",
+      "alt": "TYS 2. Oturum yozma ish varag‘i, so‘z sanagich reja va argumentatsiya xaritasi.",
+      "altRu": "Бланк письменной части TYS 2-й сессии с планом абзацев и схемой аргументации.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_03",
+    "moduleId": "tr_tys",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_03_1",
+      "front": "Bağımsız Konuşma",
+      "backUz": "Mustaqil nutq (TYS 3. Oturum, 1-qism, ~5 daq monolog)",
+      "backRu": "Независимый монолог (TYS 3-я сессия, часть 1, ~5 мин)",
+      "ipa": "[ba-ğım-SIZ ko-nuş-MA]",
+      "partOfSpeech": "sınav terimi",
+      "cefrLevel": "C1",
+      "example": "Bağımsız konuşmada giriş, gelişme ve sonuç dengeli olmalıdır.",
+      "exampleUz": "Mustaqil nutqda kirish, rivojlantirish va xulosa muvozanatli bo‘lishi kerak.",
+      "exampleRu": "В независимом монологе введение, основная часть и вывод должны быть сбалансированы.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_03_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_tys_exam.png",
+      "alt": "TYS og‘zaki imtihon simulyatsiyasi: suhbat stoli, mavzu kartasi va vaqt ko‘rsatkichi.",
+      "altRu": "Симуляция устного экзамена TYS: стол собеседования, карточка темы и таймер.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_03",
+    "moduleId": "tr_tys",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_03_2",
+      "front": "Karşılıklı Konuşma",
+      "backUz": "O‘zaro suhbat / intervyu (TYS 3. Oturum, 7 savol, ~10 daq)",
+      "backRu": "Диалог / интервью (TYS 3-я сессия, 7 вопросов, ~10 мин)",
+      "ipa": "[kar-şı-lık-LI ko-nuş-MA]",
+      "partOfSpeech": "sınav terimi",
+      "cefrLevel": "C1",
+      "example": "Karşılıklı konuşmada her yanıtı bir örnekle destekledim.",
+      "exampleUz": "O‘zaro suhbatda har bir javobni bitta misol bilan mustahkamladim.",
+      "exampleRu": "В интервью я подкреплял каждый ответ конкретным примером.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_03_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_tys_exam.png",
+      "alt": "TYS og‘zaki imtihon simulyatsiyasi: suhbat stoli, mavzu kartasi va vaqt ko‘rsatkichi.",
+      "altRu": "Симуляция устного экзамена TYS: стол собеседования, карточка темы и таймер.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_03",
+    "moduleId": "tr_tys",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_03_3",
+      "front": "Doğrusunu söylemek gerekirse",
+      "backUz": "Rostini aytganda (fikr yig‘ish ko‘prigi)",
+      "backRu": "По правде говоря / честно говоря (речевой мостик)",
+      "ipa": "[doğ-ru-su-NU söy-le-MEK ge-re-kir-SE]",
+      "partOfSpeech": "sözlü köprü",
+      "cefrLevel": "C1",
+      "example": "Doğrusunu söylemek gerekirse bu konuya iki açıdan bakıyorum.",
+      "exampleUz": "Rostini aytganda bu masalaga ikki tomondan qarayman.",
+      "exampleRu": "Честно говоря, я смотрю на этот вопрос с двух сторон.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_03_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_tys_exam.png",
+      "alt": "TYS og‘zaki imtihon simulyatsiyasi: suhbat stoli, mavzu kartasi va vaqt ko‘rsatkichi.",
+      "altRu": "Симуляция устного экзамена TYS: стол собеседования, карточка темы и таймер.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_03",
+    "moduleId": "tr_tys",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_03_4",
+      "front": "Toparlamak gerekirse",
+      "backUz": "Xulosa qilib jamlaganda (monolog yakuni)",
+      "backRu": "Если подвести итог (завершение монолога)",
+      "ipa": "[to-par-la-MAK ge-re-kir-SE]",
+      "partOfSpeech": "sözlü köprü",
+      "cefrLevel": "C1",
+      "example": "Toparlamak gerekirse sürdürülebilir eğitim hepimizin sorumluluğudur.",
+      "exampleUz": "Xulosa qilib jamlaganda barqaror ta’lim barchamizning mas’uliyatimizdir.",
+      "exampleRu": "Если подвести итог, устойчивое образование — наша общая ответственность.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_03_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_tys_exam.png",
+      "alt": "TYS og‘zaki imtihon simulyatsiyasi: suhbat stoli, mavzu kartasi va vaqt ko‘rsatkichi.",
+      "altRu": "Симуляция устного экзамена TYS: стол собеседования, карточка темы и таймер.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  }
+]

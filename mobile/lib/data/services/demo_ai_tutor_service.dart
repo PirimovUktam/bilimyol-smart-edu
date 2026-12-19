@@ -336,6 +336,25 @@ class DemoAITutorService implements IAITutorService {
       );
     }
 
+    if (request.courseId == 'course_turkish_01') {
+      return AIExplanationResponse(
+        tutorName: 'Yo‘lchi AI · Turkcha Suhbatdosh',
+        title: isRu
+            ? '5-шаговый разбор турецкого выражения'
+            : 'Turk tili 5 bosqichli xato tahlili',
+        explanation: isRu
+            ? '1) Ваш ответ: «${request.selectedOption}».\n2) Верный вариант: «${request.correctOption}».\n3) Причина: проверьте гармонию гласных (Ünlü Uyumu), падежный аффикс или ложных друзей (Yalancı Eş Değer).\n4) Естественный вариант: «${request.correctOption}».'
+            : '1) Sizning javobingiz: «${request.selectedOption}».\n2) To‘g‘ri turkcha variant: «${request.correctOption}».\n3) Sababi: unlilar uyg‘unligi (Ünlü Uyumu), kelishik qo‘shimchasi yoki o‘zbekcha–turkcha soxta do‘st (Yalancı Eş Değer) qoidasini tekshiring.\n4) Tabiiyroq turkcha ifoda: «${request.correctOption}».',
+        remediationStep: isRu
+            ? '5) Повторите фразу вслух 2 раза и составьте свой короткий пример по-турецки.'
+            : '5) Qayta mashq: to‘g‘ri turkcha gapni ovoz chiqarib 2 marta ayting va o‘zingizga mos 1 ta gap tuzing.',
+        suggestedAction: isRu
+            ? 'Прослушайте аудио в темпе 0.75× и 1.0× в студии речи.'
+            : 'Gapirish studiyasida 0.75× va 1.0× tezlikda shadowing qilib mustahkamlang.',
+        isDeterministicFallback: true,
+      );
+    }
+
     if (request.courseId == 'course_physics_01') {
       return AIExplanationResponse(
         tutorName: 'Yo‘lchi AI',
@@ -618,6 +637,23 @@ class DemoAITutorService implements IAITutorService {
       return AskTutorResponse(
         tutorName: 'Yölçi AI',
         answer: assembled,
+        isAiGenerated: false,
+        isDeterministicFallback: true,
+      );
+    }
+
+    if (request.courseId == 'course_turkish_01') {
+      final topic = request.topic ?? (isRu ? 'живой диалог' : 'jonli muloqot');
+      final trAnswer = spoilerRequested
+          ? (isRu
+                ? 'Я не могу сразу назвать готовый ответ, но разберём правило по теме «$topic» вместе: проверьте последнюю гласную основы (Ünlü Uyumu) и падежный аффикс, затем попробуйте ответить снова.'
+                : 'Tayyor javobni oshkor qila olmayman, lekin «$topic» bo‘yicha birga yechamiz: so‘z o‘zagining oxirgi unlisini (Ünlü Uyumu) va kelishik qo‘shimchasini tekshirib, turkcha javob yozing.')
+          : (isRu
+                ? 'Merhaba! Практикуем тему «$topic»:\n1) Ваша фраза: «${request.message.trim()}»\n2) Ориентир: «Merhaba, Türkçe pratik yapmak istiyorum.»\n3) Подсказка: следите за гармонией гласных (-de/-da, -ler/-lar) и порядком слов (глагол в конце).\n4) Естественный вариант: «Harika! Bugün kafede mi yoksa işte mi konuşalım?»\n5) Ваш ход: ответьте 1–2 фразами по-турецки!'
+                : 'Merhaba! «$topic» mavzusida jonli turkcha suhbatlashamiz:\n1) Sizning gapingiz: «${request.message.trim()}»\n2) To‘g‘ri namuna: «Merhaba, bugün Türkçe pratik yapmak istiyorum.»\n3) Sabab va qoida: unlilar uyg‘unligi (-de/-da, -ler/-lar) va fe’lning gap oxirida kelishiga diqqat qiling.\n4) Tabiiyroq variant: «Harika! Kafede, mağazada veya iş görüşmesinde pratik yapalım mı?»\n5) Qayta mashq: menga 1–2 ta turkcha gap bilan javob yozing!');
+      return AskTutorResponse(
+        tutorName: 'Yo‘lchi AI · Turkcha Suhbatdosh',
+        answer: trAnswer,
         isAiGenerated: false,
         isDeterministicFallback: true,
       );

@@ -70,7 +70,8 @@ String updatedCourseText(String text, String courseId) {
   // Computer-literacy content preserves standard Uzbek Latin and original
   // Windows labels in English and Russian.
   if (courseId == 'course_computer_literacy_01' ||
-      courseId == 'course_physics_01') {
+      courseId == 'course_physics_01' ||
+      courseId == 'course_turkish_01') {
     return text;
   }
   if (courseId != 'course_eng_01') return updatedUzbekSpelling(text);

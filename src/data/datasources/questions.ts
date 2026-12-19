@@ -2,6 +2,7 @@ import { Question } from '@/domain/entities/Question';
 import { permuteQuestionOptions } from '@/core/utils/questionOptionOrder';
 import englishPlacementBankJson from '../../../content/english/placement-questions.json';
 import { PHYSICS_PLACEMENT_QUESTIONS } from './physicsPlacement';
+import { TURKISH_PLACEMENT_QUESTIONS } from './turkishPlacement';
 
 // Raw authored bank. Options are written with the correct answer first for
 // readability, then deterministically permuted below so learners never see a
@@ -345,4 +346,5 @@ export const PLACEMENT_QUESTIONS: Record<string, Question[]> = {
     ])
   ),
   course_physics_01: PHYSICS_PLACEMENT_QUESTIONS,
+  course_turkish_01: TURKISH_PLACEMENT_QUESTIONS,
 };

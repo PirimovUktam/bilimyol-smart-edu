@@ -1,0 +1,541 @@
+[
+  {
+    "id": "q_tr_place_01",
+    "courseId": "course_turkish_01",
+    "skillId": "skill_tr_speaking",
+    "skillDomain": "speaking",
+    "cefrLevel": "A1",
+    "difficulty": "easy",
+    "isPlacement": true,
+    "contextSnippet": "Komşu: Duyduğuma göre biraz üşütmüşsünüz. Çok geçmiş olsun!\nSiz: ___",
+    "text": "Qo‘shningiz «Çok geçmiş olsun!» (Tezroq sog‘ayib keting!) deganda qaysi javob eng tabiiy?",
+    "textRu": "Какой ответ наиболее естественен на пожелание «Çok geçmiş olsun!» (Выздоравливайте!)?",
+    "options": [
+      "Çok teşekkür ederim, sağ olun, şimdi daha iyiyim.",
+      "Afiyet olsun, yarın görüşürüz.",
+      "Hoş bulduk, hesap lütfen.",
+      "Elinize sağlık, ben mühendisim."
+    ],
+    "correctIndex": 0,
+    "explanation": "«Geçmiş olsun!» tilagiga «Teşekkür ederim, sağ olun!» deb javob qaytariladi.",
+    "explanationRu": "На пожелание «Geçmiş olsun!» отвечают благодарностью «Teşekkür ederim, sağ olun!».",
+    "explanations": [
+      "To‘g‘ri! Rahmat aytib ahvolingiz yaxshilanganini bildirish eng tabiiy javob.",
+      "«Afiyet olsun» ovqatlanayotgan kishiga tilanadi.",
+      "«Hoş bulduk» va «hesap lütfen» mehmondorchilik va restoran iboralari.",
+      "«Elinize sağlık» ovqat pishirgan kishiga aytiladi."
+    ]
+  },
+  {
+    "id": "q_tr_place_02",
+    "courseId": "course_turkish_01",
+    "skillId": "skill_tr_speaking",
+    "skillDomain": "speaking",
+    "cefrLevel": "B1",
+    "difficulty": "medium",
+    "isPlacement": true,
+    "contextSnippet": "Sekreter: Diş kliniği, buyurun nasıl yardımcı olabilirim?\nHasta: ___",
+    "text": "Klinikaga qo‘ng‘iroq qilib payshanbadagi qabulingizni jumaga ko‘chirishni xushmuomalalik bilan so‘rang:",
+    "textRu": "Вежливо попросите по телефону перенести приём у стоматолога с четверга на пятницу:",
+    "options": [
+      "Merhaba, perşembe günkü randevumu acaba cuma öğleden sonraya aldırabilir miyim?",
+      "Merhaba, perşembe günü gelmiyorum, cuma saat ikide oradayım.",
+      "Merhaba, perşembe günü dişçi nerede çalışıyormuş?",
+      "Merhaba, dün randevu aldım ama yarın hava çok güzel olacak."
+    ],
+    "correctIndex": 0,
+    "explanation": "«acaba ... aldırabilir miyim?» (ko‘chirtira olamanmi?) — B1 darajasidagi eng madaniy va tabiiy telefon murojaati.",
+    "explanationRu": "«acaba ... aldırabilir miyim?» — естественная вежливая просьба о переносе записи на уровне B1.",
+    "explanations": [
+      "To‘g‘ri! «acaba» va «-(y)abilir miyim?» xushmuomalalik hamda aniqlik beradi.",
+      "Buyruq ohangida, klinika jadvalini so‘ramasdan aytilgan.",
+      "Uchrashuvni ko‘chirish haqida hech narsa so‘ralmagan.",
+      "Ob-havo haqidagi gap vaziyatga aloqasiz."
+    ]
+  },
+  {
+    "id": "q_tr_place_03",
+    "courseId": "course_turkish_01",
+    "skillId": "skill_tr_speaking",
+    "skillDomain": "speaking",
+    "cefrLevel": "C1",
+    "difficulty": "hard",
+    "isPlacement": true,
+    "contextSnippet": "Moderatör: İlk konuşmacı, küçük işletmeler için vergi indiriminin tek başına istihdamı iki katına çıkaracağını savundu. Sizin değerlendirmeniz nedir?",
+    "text": "Iqtisodiy panelda hamkasb fikrini diplomatik e’tirof etib, muvozanatli C1 e’tiroz bildirish uchun eng munosib javobni tanlang:",
+    "textRu": "Выберите дипломатичное и аргументированное возражение уровня C1 на экономической панели:",
+    "options": [
+      "Bu önerinin kısa vadede maliyetleri hafifleteceğini kabul etmekle birlikte, mesleki eğitim ve kredi erişimi desteklenmeksizin istihdamda kalıcı bir sıçrama beklenemeyeceğini düşünüyorum.",
+      "Bu fikir tamamen gereksiz, zaten hiçbir şirket vergi indirimine önem vermez.",
+      "Evet, vergi indirimi çok güzel bir şey, herkese hayırlı olsun.",
+      "Vergiler geçen ay arttı ama benim ofisim Beşiktaş'ta."
+    ],
+    "correctIndex": 0,
+    "explanation": "«... kabul etmekle birlikte, ... desteklenmeksizin ...» — C1 akademik va diplomatik bahs nutqining eng yuksak qolipidir.",
+    "explanationRu": "Конструкция «... kabul etmekle birlikte, ... -meksizin ...» сочетает дипломатичность и точный аргумент уровня C1.",
+    "explanations": [
+      "To‘g‘ri! Avval ijobiy tomonni tan olish, so‘ng tizimli dalil bilan muvozanatlash.",
+      "Haddan tashqari keskin va dalilsiz rad etish.",
+      "Tahlilsiz qisqa ma’qullash, C1 darajasiga yetmaydi.",
+      "Mavzudan mutlaqo chetga chiqqan javob."
+    ]
+  },
+  {
+    "id": "q_tr_place_04",
+    "courseId": "course_turkish_01",
+    "skillId": "skill_tr_listening",
+    "skillDomain": "listening",
+    "cefrLevel": "A1",
+    "difficulty": "easy",
+    "isPlacement": true,
+    "audioId": "audio_tr_place_01",
+    "audioLines": [
+      {
+        "speaker": "Ahmet",
+        "voice": "tr-TR-AhmetNeural",
+        "tr": "Merhaba, İstanbulkart'ıma yüz lira yüklemek istiyorum. M2 metrosu nereden kalkıyor?",
+        "uz": "Salom, İstanbulkart’imga yuz lira yuklamoqchiman. M2 metrosi qayerdan jo‘naydi?",
+        "ru": "Здравствуйте, хочу пополнить İstanbulkart на сто лир. Откуда отправляется метро M2?"
+      },
+      {
+        "speaker": "Emel",
+        "voice": "tr-TR-EmelNeural",
+        "tr": "Buyurun, yüz lira yüklendi. Merdivenden aşağı inin, M2 yeşil hat ikinci perondan kalkıyor.",
+        "uz": "Marhamat, yuz lira yuklandi. Zinadan pastga tushing, M2 yashil yo‘nalish ikkinchi perrondan jo‘naydi.",
+        "ru": "Пожалуйста, сто лир зачислены. Спуститесь по лестнице, зелёная ветка M2 отправляется со второго перрона."
+      }
+    ],
+    "text": "Audio suhbatga ko‘ra Ahmet kartasiga qancha yukladi va M2 metrosi qaysi perrondan jo‘naydi?",
+    "textRu": "На какую сумму Ахмет пополнил карту в аудио и с какого перрона уходит метро M2?",
+    "options": [
+      "100 lira · 2-perrondan",
+      "200 lira · 1-perrondan",
+      "50 lira · 3-perrondan",
+      "100 lira · 4-perrondan"
+    ],
+    "correctIndex": 0,
+    "explanation": "Emel «yüz lira yüklendi» (100 lira) va «ikinci perondan kalkıyor» (2-perrondan) dedi.",
+    "explanationRu": "Эмель сказала: «yüz lira» (100 лир) и «ikinci peron» (2-й перрон).",
+    "explanations": [
+      "To‘g‘ri! 100 lira va 2-perron.",
+      "200 lira va 1-perron audioda aytilmagan.",
+      "50 lira va 3-perron audioda yo‘q.",
+      "4-perron emas, 2-perron («ikinci peron»)."
+    ]
+  },
+  {
+    "id": "q_tr_place_05",
+    "courseId": "course_turkish_01",
+    "skillId": "skill_tr_listening",
+    "skillDomain": "listening",
+    "cefrLevel": "B1",
+    "difficulty": "medium",
+    "isPlacement": true,
+    "audioId": "audio_tr_place_02",
+    "audioLines": [
+      {
+        "speaker": "Emel",
+        "voice": "tr-TR-EmelNeural",
+        "tr": "Hafta sonu Kapadokya'ya mı gitsek yoksa Bursa'ya mı? Balon turu hep hayalimdi.",
+        "uz": "Dam olish kuni Kapadokyaga borsakmikan yoki Bursagami? Havo shari sayohati doim orzuim edi.",
+        "ru": "Поедем на выходных в Каппадокию или в Бурсу? Полёт на воздушном шаре всегда был моей мечтой."
+      },
+      {
+        "speaker": "Ahmet",
+        "voice": "tr-TR-AhmetNeural",
+        "tr": "Hava durumuna baktım: cumartesi Kapadokya'da sert rüzgâr varmış, balonlar uçmayabilir. Bursa'ya ise deniz otobüsüyle iki saatte ulaşabiliyoruz.",
+        "uz": "Ob-havo ma’lumotiga qaradim: shanba kuni Kapadokyada kuchli shamol bo‘lar emish, sharlar uchmasligi mumkin. Bursaga esa dengiz avtobusi bilan ikki soatda yetib bora olamiz.",
+        "ru": "Я посмотрел прогноз: в субботу в Каппадокии ожидается сильный ветер, шары могут не полететь. А до Бурсы на морском автобусе мы доберёмся за два часа."
+      },
+      {
+        "speaker": "Emel",
+        "voice": "tr-TR-EmelNeural",
+        "tr": "Haklısın, o zaman balon turunu mayısa erteleyelim; bu hafta sonu Bursa'da Uludağ'ı ve tarihi hanları gezelim.",
+        "uz": "Haqsiz, unda havo shari sayohatini may oyiga qoldiraylik; bu dam olish kuni Bursada Uludog‘ va tarixiy karvonsaroylarni aylanaylik.",
+        "ru": "Ты прав, тогда отложим шары до мая; в эти выходные погуляем по Улудагу и историческим ханам в Бурсе."
+      }
+    ],
+    "text": "Audiodialogga ko‘ra Emel va Ahmet nega bu dam olish kuni Bursaga borishga qaror qildi?",
+    "textRu": "Почему в аудиодиалоге Эмель и Ахмет решили поехать на эти выходные в Бурсу?",
+    "options": [
+      "Kapadokyada kuchli shamol tufayli havo sharlari uchmasligi mumkin va Bursaga 2 soatda yetish osonroq",
+      "Bursadagi mehmonxonalar bepul ekanini do‘stlaridan eshitishdi",
+      "Kapadokyaga barcha avtobus chiptalari tugab qolgan",
+      "Emel havo sharida uchishdan qo‘rqishini aytdi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ahmet Kapadokyada kuchli shamol («sert rüzgâr») sababli sharlar uchmasligi mumkinligini, Bursaga esa 2 soatda borish qulayligini aytgach, ular Kapadokyani mayga qoldirishdi.",
+    "explanationRu": "Из-за сильного ветра в Каппадокии шары могут отменить, а до Бурсы всего 2 часа на морском автобусе.",
+    "explanations": [
+      "To‘g‘ri! Ob-havo sababi va 2 soatlik qulay yo‘l qarorni belgiladi.",
+      "Bepul mehmonxona haqida suhbatda gap yo‘q.",
+      "Chiptalar tugagani tilga olinmagan.",
+      "Aksincha, Emel «Balon turu hep hayalimdi» (doim orzuim edi) dedi."
+    ]
+  },
+  {
+    "id": "q_tr_place_06",
+    "courseId": "course_turkish_01",
+    "skillId": "skill_tr_listening",
+    "skillDomain": "listening",
+    "cefrLevel": "C1",
+    "difficulty": "hard",
+    "isPlacement": true,
+    "audioId": "audio_tr_place_03",
+    "audioLines": [
+      {
+        "speaker": "Emel",
+        "voice": "tr-TR-EmelNeural",
+        "tr": "Bilim Yayıncılığı podcastimize hoş geldiniz. Hocam, açık erişimli dergilerin yaygınlaşması akademik üretimi hızlandırdı mı?",
+        "uz": "«Ilmiy Nashriyot» podkastimizga xush kelibsiz. Ustoz, ochiq kirishli jurnallarning kengayishi ilmiy mahsuldorlikni tezlashtirdimi?",
+        "ru": "Добро пожаловать на подкаст «Научное издательство». Профессор, ускорило ли распространение журналов открытого доступа научную работу?"
+      },
+      {
+        "speaker": "Ahmet",
+        "voice": "tr-TR-AhmetNeural",
+        "tr": "İlk verilere bakıldığında son beş yılda yayımlanan makale sayısı neredeyse iki katına çıktı; oysa asıl darboğaz erişim değil, hakem değerlendirme süreçlerinin yavaşlığı.",
+        "uz": "Dastlabki ma’lumotlarga qaraganda so‘nggi besh yilda nashr etilgan maqolalar soni qariyb ikki baravar oshdi; biroq asosiy tor joy kirish imkoni emas, taqriz (hakamlar) jarayonining sekinligidir.",
+        "ru": "По первым данным число публикаций за пять лет почти удвоилось; однако главное узкое место — не доступ, а медлительность рецензирования."
+      },
+      {
+        "speaker": "Ahmet",
+        "voice": "tr-TR-AhmetNeural",
+        "tr": "Nitelikli hakemliği kurumsal olarak ödüllendirmeksizin yalnızca yayın sayısını büyütmek, bilimsel güvenilirliği uzun vadede zedeleyebilir.",
+        "uz": "Sifatli taqrizchilikni institutsional ravishda rag‘batlantirmasdan turib faqat nashrlar sonini ko‘paytirish uzoq muddatda ilmiy ishonchlilikka putur yetkazishi mumkin.",
+        "ru": "Простое наращивание числа публикаций без институционального поощрения качественного рецензирования способно подорвать научное доверие."
+      }
+    ],
+    "text": "Podkast mehmonining «oysa» dan keyingi tahliliga ko‘ra ilmiy nashriyotdagi asosiy xavf nimada?",
+    "textRu": "В чём, согласно анализу гостя подкаста после «oysa», заключается главный риск в научных публикациях?",
+    "options": [
+      "Sifatli taqriz jarayonini rag‘batlantirmasdan faqat maqolalar sonini oshirish ilmiy ishonchlilikni zaiflashtirishi mumkin",
+      "Ochiq kirishli jurnallarda maqolalar soni so‘nggi besh yilda ikki baravar kamayib ketgan",
+      "Tadqiqotchilar maqolalarni onlayn o‘qish imkoniyatidan butunlay mahrum bo‘lgan",
+      "Ilmiy jurnallar endi faqat bosma shaklda chop etilishi shart"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ahmet asosiy muammo sifatida hakamlar (taqriz) jarayonining sekinligini va sifatli taqrizni rag‘batlantirmay miqdorni oshirish ilmiy ishonchlilikka («bilimsel güvenilirliği») zarar yetkazishini ta’kidladi.",
+    "explanationRu": "Гость подчеркнул, что рост количества статей без поддержки качественного рецензирования угрожает научному доверию.",
+    "explanations": [
+      "To‘g‘ri! «Nitelikli hakemliği ödüllendirmeksizin... bilimsel güvenilirliği zedeleyebilir» fikrining aniq xulosasi.",
+      "Aksincha, maqolalar soni ikki baravar oshgani («iki katına çıktı») aytildi.",
+      "Ochiq kirish kengaygani ta’kidlangan, mahrumlik emas.",
+      "Bosma nashr majburiyati haqida gap yo‘q."
+    ]
+  },
+  {
+    "id": "q_tr_place_07",
+    "courseId": "course_turkish_01",
+    "skillId": "skill_tr_vocab",
+    "skillDomain": "vocab",
+    "cefrLevel": "A2",
+    "difficulty": "easy",
+    "isPlacement": true,
+    "text": "«Oshxonada sut gazda qiziyapti (isiyapti), ehtiyot bo‘l!» gapida «qizimoq» uchun qaysi turkcha fe’l to‘g‘ri qo‘llanadi?",
+    "textRu": "Какой турецкий глагол означает «нагреваться» (для молока на плите), а не «сердиться»?",
+    "options": [
+      "Mutfakta süt ocakta ısınıyor, dikkat et!",
+      "Mutfakta süt ocakta kızıyor, dikkat et!",
+      "Mutfakta süt ocakta düşünüyor, dikkat et!",
+      "Mutfakta süt ocakta bekâr oluyor, dikkat et!"
+    ],
+    "correctIndex": 0,
+    "explanation": "Isimoq / qizimoq (suyuqlik, xona) = «ısınmak»; «kızmak» esa asosan odamning jahli chiqishi!",
+    "explanationRu": "Греться/нагреваться — «ısınmak», а «kızmak» в современном бытовом турецком чаще означает «сердиться».",
+    "explanations": [
+      "To‘g‘ri! «süt ısınıyor» = sut isiyapti/qiziyapti.",
+      "«süt kızıyor» = «sutning jahli chiqyapti» bo‘lib kulgili eshitiladi.",
+      "«düşünüyor» = o‘ylayapti.",
+      "«bekâr» = bo‘ydoq."
+    ]
+  },
+  {
+    "id": "q_tr_place_08",
+    "courseId": "course_turkish_01",
+    "skillId": "skill_tr_vocab",
+    "skillDomain": "vocab",
+    "cefrLevel": "B2",
+    "difficulty": "medium",
+    "isPlacement": true,
+    "text": "«Bu billur guldonlar juda nozik (mo‘rt), qutiga ehtiyotlab joylashtiraylik» gapida «nazik» (xushmuomala) bilan adashtirmasdan qaysi sifatni tanlash kerak?",
+    "textRu": "Какое прилагательное подходит для хрупких хрустальных ваз (не путать с «nazik» = вежливый)?",
+    "options": [
+      "hassas ve kırılgan",
+      "nazik ve kibar",
+      "açıkgöz ve kurnaz",
+      "yaramaz ve inatçı"
+    ],
+    "correctIndex": 0,
+    "explanation": "O‘zbekcha «nozik» buyumga nisbatan turkchada «hassas / ince / kırılgan» bo‘ladi; «nazik» esa odamning xushmuomalaligiga aytiladi.",
+    "explanationRu": "Для хрупких предметов используют «hassas / kırılgan», тогда как «nazik» описывает вежливость человека.",
+    "explanations": [
+      "To‘g‘ri! «hassas ve kırılgan» shisha/billur buyumlar uchun aniq mos.",
+      "«nazik ve kibar» xushmuomala odamga aytiladi.",
+      "«açıkgöz» = ayyor/uddaburon (ochiqko‘ngil emas!).",
+      "«yaramaz» = sho‘x (bola)."
+    ]
+  },
+  {
+    "id": "q_tr_place_09",
+    "courseId": "course_turkish_01",
+    "skillId": "skill_tr_vocab",
+    "skillDomain": "vocab",
+    "cefrLevel": "C1",
+    "difficulty": "hard",
+    "isPlacement": true,
+    "text": "«Foydalanuvchi ma’lumotlarini ruxsatsiz uchinchi tomon bilan bo‘lishish kasbiy etika me’yorlariga ___ (aslo mos kelmaydi / zid).» bo‘shliqqa qaysi C1 fe’li eng aniq?",
+    "textRu": "Какой глагол уровня C1 точнее всего означает «несовместимо с нормами профессиональной этики»?",
+    "options": [
+      "bağdaşmıyor",
+      "katlanıyor",
+      "sığınıyor",
+      "rastlıyor"
+    ],
+    "correctIndex": 0,
+    "explanation": "«... ile bağdaşmamak» — ikki tamoyil yoki xatti-harakat bir-biriga mutlaqo zid ekanini bildiruvchi yuksak C1 fe’lidir.",
+    "explanationRu": "«... ile bağdaşmamak» — точный академический и юридический глагол «быть несовместимым с чем-либо».",
+    "explanations": [
+      "To‘g‘ri! «etik ilkelerle bağdaşmıyor» — C1 akademik/huquqiy kollokatsiya.",
+      "«katlanmak» = chidamoq.",
+      "«sığınmak» = boshpana izlamoq.",
+      "«rastlamak» = tasodifan duch kelmoq."
+    ]
+  },
+  {
+    "id": "q_tr_place_10",
+    "courseId": "course_turkish_01",
+    "skillId": "skill_tr_grammar",
+    "skillDomain": "grammar",
+    "cefrLevel": "A1",
+    "difficulty": "easy",
+    "isPlacement": true,
+    "text": "«Alining yangi mashinasi ko‘k rangda» gapida 3-shaxs egalik («s» bog‘lovchi harfi bilan) va qaratqich kelishigi to‘g‘ri berilgan variantni tanlang:",
+    "textRu": "Выберите верный вариант изафета «Новая машина Али синего цвета» (с соединительными n и s):",
+    "options": [
+      "Ali'nin yeni arabası mavi.",
+      "Ali'in yeni arabaı mavi.",
+      "Ali'nin yeni arabayı mavi.",
+      "Ali'de yeni arabası mavi."
+    ],
+    "correctIndex": 0,
+    "explanation": "Unli bilan tugagan «Ali» ga qaratqich «-nin» (n bog‘lovchi), «araba» ga esa 3-shaxs egalik «-sı» (s bog‘lovchi) qo‘shiladi: Ali'nin arabası.",
+    "explanationRu": "После гласной в «Ali» добавляется «-nin», а в «araba» — «-sı»: «Ali'nin yeni arabası».",
+    "explanations": [
+      "To‘g‘ri! «Ali'nin» va «arabası» — turkcha izofatning (belirtili isim tamlaması) to‘g‘ri shakli.",
+      "Unlidan keyin «n» va «s» kaynaştırma harflari tushirib qoldirilgan.",
+      "«arabayı» — tushum kelishigi, egalik emas.",
+      "«Ali'de» qaratqich emas, o‘rin-payt kelishigi."
+    ]
+  },
+  {
+    "id": "q_tr_place_11",
+    "courseId": "course_turkish_01",
+    "skillId": "skill_tr_grammar",
+    "skillDomain": "grammar",
+    "cefrLevel": "B1",
+    "difficulty": "medium",
+    "isPlacement": true,
+    "text": "«Uyga qaytishim bilanoq senga qo‘ng‘iroq qilaman» ma’nosini beruvchi payt ravishdoshi (-ınca / -r ... -maz) qaysi variantda to‘g‘ri?",
+    "textRu": "Какой вариант верно передаёт «Как только вернусь домой, сразу позвоню тебе»?",
+    "options": [
+      "Eve döner dönmez seni arayacağım.",
+      "Eve dönerek seni arayacağım.",
+      "Eve dönmeden önce seni aradım.",
+      "Eve döndüğüm için seni aramadım."
+    ],
+    "correctIndex": 0,
+    "explanation": "«-r ... -maz» («döner dönmez») bir ish-harakat tugashi bilanoq darhol ikkinchisi boshlanishini bildiradi.",
+    "explanationRu": "Конструкция «-r ... -maz» («döner dönmez») означает «как только / едва».",
+    "explanations": [
+      "To‘g‘ri! «döner dönmez» = qaytishim bilanoq.",
+      "«dönerek» = qaytayotib/qaytish orqali (darhol ketma-ketlikni bermaydi).",
+      "«dönmeden önce aradım» = qaytishdan oldin qo‘ng‘iroq qildim (ma’no boshqa).",
+      "«aramadım» bo‘lishsiz va sababiy gap."
+    ]
+  },
+  {
+    "id": "q_tr_place_12",
+    "courseId": "course_turkish_01",
+    "skillId": "skill_tr_grammar",
+    "skillDomain": "grammar",
+    "cefrLevel": "C1",
+    "difficulty": "hard",
+    "isPlacement": true,
+    "text": "«Ma’lumotlarni yod olishdan ko‘ra ularni tanqidiy tahlil qilish muhimroq» gapida C1 «-maktan ziyade» konstruksiyasi qaysi variantda benuqson?",
+    "textRu": "В каком варианте безупречно использована конструкция C1 «-maktan ziyade» («скорее ..., чем ...»)?",
+    "options": [
+      "Bilgiyi ezberlemekten ziyade eleştirel biçimde çözümlemek daha önemlidir.",
+      "Bilgiyi ezberlemeye ziyade eleştirel biçimde çözümlemek daha önemlidir.",
+      "Bilgiyi ezberlemeden ziyade eleştirel biçimde çözümlemiş önemlidir.",
+      "Bilgiyi ezberlemekle ziyade eleştirel biçimde çözümlemek daha önemlidir."
+    ],
+    "correctIndex": 0,
+    "explanation": "«Ziyade» chiqish kelishigi (-dan/-tan) bilan boshqariladi: «ezberlemek + ten ziyade» (jarangsiz k → t!).",
+    "explanationRu": "Послелог «ziyade» управляет исходным падежом (-dan/-tan): «ezberlemekten ziyade».",
+    "explanations": [
+      "To‘g‘ri! «-mekten ziyade» FıSTıKÇı ŞaHaP va C1 boshqaruv qoidasiga 100% mos.",
+      "«ziyade» jo‘nalish kelishigi (-ye) bilan qo‘llanmaydi.",
+      "«çözümlemiş önemlidir» grammatik jihatdan buzilgan.",
+      "«-le» vosita qo‘shimchasi «ziyade» bilan birikmaydi."
+    ]
+  },
+  {
+    "id": "q_tr_place_13",
+    "courseId": "course_turkish_01",
+    "skillId": "skill_tr_reading",
+    "skillDomain": "reading",
+    "cefrLevel": "A2",
+    "difficulty": "easy",
+    "isPlacement": true,
+    "contextSnippet": "MÜZE ZİYARET BİLGİLERİ: Müze pazartesi günleri kapalıdır. Salı–pazar 09.00–18.00 arası açıktır. Öğrenciler çarşamba günleri kimlik göstererek ücretsiz girebilir; sesli rehber ücreti kırk liradır.",
+    "text": "Muzey qoidalariga ko‘ra talaba chorshanba kuni bepul kirishi uchun nima qilishi kerak va muzey qaysi kuni yopiq?",
+    "textRu": "Что нужно студенту для бесплатного входа в среду и в какой день музей закрыт?",
+    "options": [
+      "Talabalik guvohnomasini ko‘rsatishi kerak · dushanba kuni yopiq",
+      "40 lira to‘lashi kerak · yakshanba kuni yopiq",
+      "Oldindan telefon qilishi kerak · seshanba kuni yopiq",
+      "Faqat soat 18:00 dan keyin kelishi kerak · juma kuni yopiq"
+    ],
+    "correctIndex": 0,
+    "explanation": "Matnda «pazartesi günleri kapalıdır» (dushanba yopiq) va «kimlik göstererek ücretsiz girebilir» (guvohnoma ko‘rsatib bepul) deyilgan.",
+    "explanationRu": "Музей закрыт по понедельникам («pazartesi»), а студенты проходят бесплатно по удостоверению («kimlik göstererek»).",
+    "explanations": [
+      "To‘g‘ri! Guvohnoma (kimlik) va dushanba (pazartesi).",
+      "40 lira kirish chiptasi emas, audio gid (sesli rehber) narxi.",
+      "Seshanba–yakshanba ochiq.",
+      "Muzey soat 18:00 da yopiladi."
+    ]
+  },
+  {
+    "id": "q_tr_place_14",
+    "courseId": "course_turkish_01",
+    "skillId": "skill_tr_reading",
+    "skillDomain": "reading",
+    "cefrLevel": "B2",
+    "difficulty": "medium",
+    "isPlacement": true,
+    "contextSnippet": "KÜLTÜR HABERİ: İstanbul'da 24 saat açık hizmet veren belediye kütüphaneleri özellikle sınav dönemlerinde rekor doluluk oranına ulaşıyor. Yer sıkıntısını önlemek için mobil uygulama üzerinden masa rezervasyonu zorunlu kılındı; ayrıca gece yarısı öğrencilere ücretsiz sıcak çorba ikram ediliyor.",
+    "text": "Yangilik matniga ko‘ra mobil ilova orqali stol band qilish nima uchun majburiy qilingan?",
+    "textRu": "Почему в 24-часовых библиотеках Стамбула ввели обязательную бронь стола через приложение?",
+    "options": [
+      "Imtihon davrlaridagi rekord bandlik tufayli joy yetishmovchiligining oldini olish uchun",
+      "Yarim tunda tarqatiladigan sho‘rva haqini oldindan undirish uchun",
+      "Kutubxonalarni kechasi soat 22:00 da yopish uchun",
+      "Faqat sayyohlarning kirishini cheklash uchun"
+    ],
+    "correctIndex": 0,
+    "explanation": "Matnda «Yer sıkıntısını önlemek için mobil uygulama üzerinden masa rezervasyonu zorunlu kılındı» (joy tanqisligining oldini olish uchun) deb aniq yozilgan.",
+    "explanationRu": "В тексте указана точная причина: «Yer sıkıntısını önlemek için» (чтобы предотвратить нехватку мест).",
+    "explanations": [
+      "To‘g‘ri! Joy yetishmovchiligini oldini olish maqsadida.",
+      "Sho‘rva bepul («ücretsiz») beriladi.",
+      "Kutubxonalar 24 soat ochiq.",
+      "Sayyohlar haqida ma’lumot yo‘q."
+    ]
+  },
+  {
+    "id": "q_tr_place_15",
+    "courseId": "course_turkish_01",
+    "skillId": "skill_tr_reading",
+    "skillDomain": "reading",
+    "cefrLevel": "C1",
+    "difficulty": "hard",
+    "isPlacement": true,
+    "contextSnippet": "BİLİŞSEL PSİKOLOJİ NOTU: Aynı anda birden fazla görevle ilgilenmek (çoklu görev), pek çok çalışana daha üretken olduğu izlenimini verse de beyin aslında görevleri eşzamanlı yürütmez; aksine hızla birinden diğerine sıçrar. Her sıçramada oluşan «geçiş maliyeti», derin odaklanma süresini aşındırır ve hata payını belirgin biçimde yükseltir.",
+    "text": "Parchaga ko‘ra ko‘p vazifani bir vaqtda bajarish (çoklu görev) nega aslida samaradorlikni pasaytiradi?",
+    "textRu": "Почему согласно отрывку многозадачность (çoklu görev) на деле снижает продуктивность?",
+    "options": [
+      "Miya vazifalarni bir paytda bajarmay tez-tez sakragani uchun har safar «o‘tish narxi» paydo bo‘lib diqqatni yemiradi va yanglishish ehtimolini oshiradi",
+      "Ko‘p vazifa bilan shug‘ullanuvchilar o‘zlarini har doim sekin ishlayotgandek his qiladi",
+      "Miya bir kunda faqat bitta oddiy vazifani bajarishga qodir",
+      "Texnologik vositalar diqqatni jamlashga mutlaqo yordam bermaydi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Matn miya «eşzamanlı yürütmez; hızla sıçrar» deydi va har sakrashdagi «geçiş maliyeti» chuqur diqqatni yemirib xatoni oshirishini asoslaydi.",
+    "explanationRu": "Мозг не работает параллельно, а постоянно переключается, что порождает «цену переключения», истощает фокус и растит число ошибок.",
+    "explanations": [
+      "To‘g‘ri! Matndagi «sıçrama → geçiş maliyeti → odaklanma aşınması + hata payı artışı» zanjirini aniq bergan.",
+      "Matn aksincha odamlarga «daha üretken olduğu izlenimini verse de» (samaraliroqdek tuyulsa-da) deydi.",
+      "Matnda kuniga faqat 1 ta vazifa cheklovi yo‘q.",
+      "Texnologiya haqida umumiy inkor berilmagan."
+    ]
+  },
+  {
+    "id": "q_tr_place_16",
+    "courseId": "course_turkish_01",
+    "skillId": "skill_tr_writing",
+    "skillDomain": "writing",
+    "cefrLevel": "A2",
+    "difficulty": "easy",
+    "isPlacement": true,
+    "text": "Atoqli shahar nomlariga qo‘shimcha ulash (apostrof va FıSTıKÇı ŞaHaP qoidasi) qaysi gapda to‘g‘ri yozilgan?",
+    "textRu": "В каком предложении верно оформлены апостроф и оглушение у названий городов?",
+    "options": [
+      "Yarın Kars'tan Ankara'ya hızlı trenle gideceğim.",
+      "Yarın Karstan Ankaraya hızlı trenle gideceğim.",
+      "Yarın Kars'dan Ankara'ya hızlı trenle gideceğim.",
+      "Yarın Kars'tan Ankara'a hızlı trenle gideceğim."
+    ],
+    "correctIndex": 0,
+    "explanation": "1) Atoqli otga kelishik apostrof bilan qo‘shiladi, 2) «Kars» jarangsiz «s» bilan tugaydi → «Kars'tan», 3) «Ankara» unli bilan tugaydi → «y» bog‘lovchi bilan «Ankara'ya».",
+    "explanationRu": "У имён собственных ставится апостроф; «Kars» (глухая s) → «Kars'tan»; «Ankara» (гласная) → «Ankara'ya».",
+    "explanations": [
+      "To‘g‘ri! Apostrof, jarangsizlashuv (s→t) va «y» bog‘lovchisi to‘liq bajarilgan.",
+      "Atoqli otlarda apostrof tushirib qoldirilgan.",
+      "Jarangsiz «s» dan keyin «-dan» emas, «-tan» bo‘ladi.",
+      "Unlidan keyin «y» bog‘lovchi harfi qo‘shilishi shart (Ankara'ya)."
+    ]
+  },
+  {
+    "id": "q_tr_place_17",
+    "courseId": "course_turkish_01",
+    "skillId": "skill_tr_writing",
+    "skillDomain": "writing",
+    "cefrLevel": "B2",
+    "difficulty": "medium",
+    "isPlacement": true,
+    "text": "Ishga ariza (iş başvurusu) bo‘yicha yuborilgan rasmiy elektron xatning eng professional B2 yakun jumlasini tanlang:",
+    "textRu": "Выберите наиболее профессиональную заключительную фразу для официального письма о приёме на работу (B2):",
+    "options": [
+      "Öz geçmişim ekte bilgilerinize sunulmuştur; ilginiz için teşekkür eder, olumlu dönüşünüzü beklerim.",
+      "CV dosyamı attım, hemen bakıp beni ararsanız süper olur.",
+      "İş ilanını gördüm, çok beğendim, hadi görüşürüz!",
+      "Öz geçmişimi okumadan karar vermeyin lütfen, kolay gelsin."
+    ],
+    "correctIndex": 0,
+    "explanation": "«ekte bilgilerinize sunulmuştur; ilginiz için teşekkür eder, olumlu dönüşünüzü beklerim» — turk ishbilarmonlik yozishmasining B2 standart yakunidir.",
+    "explanationRu": "«Öz geçmişim ekte bilgilerinize sunulmuştur; ilginiz için teşekkür eder, olumlu dönüşünüzü beklerim» — стандарт деловой переписки B2.",
+    "explanations": [
+      "To‘g‘ri! Rasmiy registr, majhul nisbat va xushmuomala yakun.",
+      "«attım», «süper olur» — og‘zaki norasmiy uslub.",
+      "«hadi görüşürüz» korporativ murojaatga mutlaqo to‘g‘ri kelmaydi.",
+      "Buyruq va norasmiy ohang aralashib ketgan."
+    ]
+  },
+  {
+    "id": "q_tr_place_18",
+    "courseId": "course_turkish_01",
+    "skillId": "skill_tr_writing",
+    "skillDomain": "writing",
+    "cefrLevel": "C1",
+    "difficulty": "hard",
+    "isPlacement": true,
+    "text": "Akademik esseda «oysaki» (SOMBAHÇEMİ), «de/da» bog‘lovchisi va nuqtali vergul (;) imlosi qaysi variantda to‘liq benuqson?",
+    "textRu": "В каком варианте безупречны правописание «oysaki», союза «de/da» и пунктуация для академического эссе C1?",
+    "options": [
+      "İlk tasarımda maliyetler düşük öngörülmüştü; oysaki saha verileri bakım giderlerinin de hızla arttığını gösterdi.",
+      "İlk tasarımda maliyetler düşük öngörülmüştü; oysa ki saha verileri bakım giderlerininde hızla arttığını gösterdi.",
+      "İlk tasarımda maliyetler düşük öngörülmüştü; oysaki saha verileri bakım giderlerinin te hızla arttığını gösterdi.",
+      "İlk tasarım da maliyetler düşük öngörülmüştü; oysa ki saha verileri bakım giderlerinin de hızla arttığını gösterdi."
+    ],
+    "correctIndex": 0,
+    "explanation": "1) «tasarımda» (kelishik, qo‘shib), 2) «oysaki» (SOMBAHÇEMİ istisnosi, qo‘shib), 3) «giderlerinin de» (bog‘lovchi, alohida va «te» ga aylanmaydi).",
+    "explanationRu": "«tasarımda» слитно (падеж), «oysaki» слитно (SOMBAHÇEMİ), «giderlerinin de» раздельно (союз).",
+    "explanations": [
+      "To‘g‘ri! Barcha uch imlo va tinish belgisi me’yori TDK ga 100% mos.",
+      "«oysa ki» ajratilgan va «giderlerininde» qo‘shib yuborilgan.",
+      "Bog‘lovchi «de» hech qachon «te» shaklini olmaydi.",
+      "«tasarım da» kelishigi ajratib yuborilgan va «oysa ki» ajratilgan."
+    ]
+  }
+]

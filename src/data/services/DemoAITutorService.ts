@@ -57,6 +57,37 @@ export class DemoAITutorService implements IAITutorService {
       return buildEnglishMistakeExplanation(request);
     }
 
+    if (request.courseId === 'course_turkish_01') {
+      if (request.language === 'ru') {
+        const correctRu = request.correctOption ? request.correctOption : 'проверьте правило ниже';
+        return {
+          tutorName: 'Yo‘lchi AI · Turkcha Suhbatdosh',
+          title: '5-шаговый разбор турецкого выражения',
+          explanation:
+            `1) Ваш ответ: «${request.selectedOption}».\n` +
+            `2) Правильный вариант: «${correctRu}».\n` +
+            `3) Почему ошибка: в турецком важны гармония гласных (Ünlü Uyumu), падежные аффиксы (-de/-da, -den/-dan, -(y)e/-(y)a) и «ложные друзья» (Yalancı Eş Değerler).\n` +
+            `4) Как говорят носители: «${correctRu}».`,
+          remediationStep: '5) Повторите вслух верный вариант 2 раза и составьте ещё одну похожую фразу о своём дне.',
+          suggestedAction: 'Закрепите форму в студии речи и переходите к следующему упражнению.',
+          isDeterministicFallback: true,
+        };
+      }
+      const correctUz = request.correctOption ? request.correctOption : 'quyidagi qoidaga mos variant';
+      return {
+        tutorName: 'Yo‘lchi AI · Turkcha Suhbatdosh',
+        title: 'Turk tili 5 bosqichli xato tahlili',
+        explanation:
+          `1) Siz aytgan/tanlagan variant: «${request.selectedOption}».\n` +
+          `2) To‘g‘ri turkcha variant: «${correctUz}».\n` +
+          `3) Nima uchun xato: turk tilida unlilar uyg‘unligi (Ünlü Uyumu), kelishik qo‘shimchalari (-de/-da, -(y)e/-(y)a, -den/-dan) yoki o‘zbekcha–turkcha soxta do‘stlar (Yalancı Eş Değer) farq qiladi.\n` +
+          `4) Tabiiyroq jonli turkcha ifoda: «${correctUz}».`,
+        remediationStep: '5) Qayta mashq: to‘g‘ri variantni ovoz chiqarib 2 marta ayting va o‘zingizga mos 1 ta yangi turkcha gap tuzing.',
+        suggestedAction: 'Gapirish studiyasida 0.75× va 1.0× tezlikda shadowing qilib mustahkamlang.',
+        isDeterministicFallback: true,
+      };
+    }
+
     if (request.courseId === 'course_physics_01') {
       if (request.language === 'ru') {
         const correctRu = request.correctOption ? `Верный ответ: ${request.correctOption}.` : '';
@@ -184,6 +215,59 @@ export class DemoAITutorService implements IAITutorService {
             correctIndex: 0,
             explanation: 'Otdan oldin sifat keladi: "deep understanding" — "juda çuqur tuşunça".',
             difficulty: 'medium',
+            isAiGenerated: false,
+            isDeterministicFallback: true,
+          },
+        ]),
+        isAiGenerated: false,
+        isDeterministicFallback: true,
+      };
+    }
+
+    if (request.courseId === 'course_turkish_01') {
+      return {
+        lessonId: `lesson_fallback_${request.skillId}_turkish`,
+        courseId: request.courseId,
+        skillId: request.skillId,
+        topic,
+        level: request.level || 'intermediate',
+        difficulty: normalizedDifficulty,
+        title: `${topic} bo‘yicha jonli turk tili mashqi`,
+        summary: 'Jonli muloqot, unlilar uyg‘unligi (Ünlü Uyumu), o‘zbekcha L1 qiyos va talaffuz amaliyoti.',
+        objective: 'Kundalik turkcha suhbatda to‘g‘ri qo‘shimcha va tabiiy iboralarni qo‘llash.',
+        estimatedMinutes: 11,
+        steps: [
+          {
+            id: 'step_1',
+            stepNumber: 1,
+            type: 'concept',
+            title: '1. SEE & UNDERSTAND · Unlilar uyg‘unligi',
+            content: 'Turk tilida -ler/-lar va -de/-da qo‘shimchalari so‘zning oxirgi unlisiga moslashadi: ince (e, i, ö, ü) → -ler/-de, kalın (a, ı, o, u) → -lar/-da.',
+            highlightNotes: ['ev → evler → evlerde', 'okul → okullar → okullarda'],
+          },
+          {
+            id: 'step_2',
+            stepNumber: 2,
+            type: 'interactive_question',
+            title: '2. PRACTICE · Qo‘shimcha tekshiruvi',
+            content: 'Katta unli uyg‘unligiga qarab to‘g‘ri variantni tanlang.',
+          },
+        ],
+        questions: publishAll([
+          {
+            id: 'q_demo_tr_1',
+            courseId: request.courseId,
+            skillId: request.skillId,
+            text: '«Men İstanbulda yashayman» gapining to‘g‘ri turkcha shaklini tanlang:',
+            options: [
+              'İstanbul’da yaşıyorum.',
+              'İstanbul’de yaşıyorum.',
+              'İstanbul’dan yaşıyorum.',
+              'İstanbul’a yaşıyorum.',
+            ],
+            correctIndex: 0,
+            explanation: 'İstanbul so‘zining oxirgi unlisi «u» (kalın), o‘rin-payt kelishigi «-da» bo‘ladi: İstanbul’da yaşıyorum.',
+            difficulty: 'easy',
             isAiGenerated: false,
             isDeterministicFallback: true,
           },
@@ -393,6 +477,28 @@ export class DemoAITutorService implements IAITutorService {
   async askTutor(request: AskTutorRequest): Promise<AskTutorResponse> {
     if (request.courseId === 'course_eng_01') {
       return buildEnglishTutorReply(request);
+    }
+    if (request.courseId === 'course_turkish_01') {
+      const userLine = request.message.trim();
+      const topic = request.topic || 'Kundalik muloqot';
+      return {
+        tutorName: 'Yo‘lchi AI · Turkcha Suhbatdosh',
+        answer: request.language === 'ru'
+          ? `Merhaba! Продолжаем живой диалог по теме «${topic}».\n\n` +
+            `1) Ваша фраза: «${userLine}»\n` +
+            `2) Ориентир по-турецки: «Merhaba, nasılsınız? Ben İstanbul’da pratik yapıyorum.»\n` +
+            `3) На что обратить внимание: проверяйте гармонию гласных (-de/-da, -ler/-lar) и порядок «подлежащее + дополнение + глагол в конце».\n` +
+            `4) Более естественный вариант: «Harika! Peki bugün nerede ve ne yapmak istiyorsunuz?»\n` +
+            `5) Ваш ход: ответьте 1–2 предложениями по-турецки — я разберу каждую деталь и продолжу диалог!`
+          : `Merhaba! «${topic}» mavzusida jonli turkcha suhbatni davom ettiramiz.\n\n` +
+            `1) Siz yozgan gap: «${userLine}»\n` +
+            `2) To‘g‘ri turkcha namuna: «Merhaba, nasılsınız? Bugün Türkçe pratik yapmak istiyorum.»\n` +
+            `3) Diqqat qiling: unlilar uyg‘unligi (-de/-da, -ler/-lar) va fe’lning gap oxirida kelishini tekshiring (o‘zbek tilidagi «bekor» ≠ turkcha «bekâr» — bo‘ydoq).\n` +
+            `4) Tabiiyroq jonli variant: «Harika! Hangi ortamda pratik yapalım — kafede mi, yoksa iş görüşmesinde mi?»\n` +
+            `5) Qayta mashq: menga 1–2 ta turkcha gap bilan javob bering, xatolaringizni 5 bosqichda tahlil qilib suhbatni davom ettiraman!`,
+        isAiGenerated: false,
+        isDeterministicFallback: true,
+      };
     }
     if (request.courseId === 'course_physics_01') {
       const topic = request.topic || 'ushbu fizik hodisa';

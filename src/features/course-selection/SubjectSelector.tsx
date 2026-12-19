@@ -62,9 +62,16 @@ export function SubjectSelector({
               ? Monitor
               : course.id === 'course_physics_01'
               ? Atom
+              : course.id === 'course_turkish_01'
+              ? Languages
               : subjectMeta.icon;
           const { tone } = subjectMeta;
-          const category = course.id === 'course_physics_01' ? t('courses.science') : subjectMeta.category;
+          const category =
+            course.id === 'course_physics_01'
+              ? t('courses.science')
+              : course.id === 'course_turkish_01'
+              ? t('courses.foreign')
+              : subjectMeta.category;
           const selected = course.id === selectedCourseId;
           const progress = progressByCourseId?.[course.id];
           const completed = completedByCourseId?.[course.id];

@@ -6,6 +6,7 @@ import type { LessonMedia, MediaLanguage } from '@/domain/entities/LessonMedia';
 
 const CAPTION_LABELS: Record<MediaLanguage, string> = {
   en: 'English',
+  tr: 'Türkçe',
   uz: 'Özbekça',
   ru: 'Русский',
 };
@@ -20,7 +21,7 @@ export function parseTranscriptTurns(transcript: string): Array<{ speaker?: stri
     .map((line) => line.trim())
     .filter(Boolean);
   return lines.map((line) => {
-    const match = line.match(/^([A-Za-z0-9'‘’.-]+(?:\s+[A-Za-z0-9'‘’.-]+)?):\s+(.+)$/);
+    const match = line.match(/^([A-Za-zÇĞİÖŞÜçğıöşü0-9'‘’.-]+(?:\s+[A-Za-zÇĞİÖŞÜçğıöşü0-9'‘’.-]+)?):\s+(.+)$/);
     if (match) {
       return { speaker: match[1], text: match[2] };
     }

@@ -7,6 +7,7 @@ import '../datasources/skills_data.dart';
 import '../datasources/questions_data.dart';
 import '../datasources/computer_literacy_curriculum.dart';
 import '../datasources/physics_curriculum.dart';
+import '../datasources/turkish_curriculum.dart';
 import '../../core/config/supabase_config.dart';
 
 class InMemoryCourseRepository implements ICourseRepository {
@@ -16,6 +17,7 @@ class InMemoryCourseRepository implements ICourseRepository {
       ...seedCourses,
       computerLiteracyCourse,
       physicsCourse,
+      turkishCourse,
     ]);
   }
 
@@ -23,6 +25,7 @@ class InMemoryCourseRepository implements ICourseRepository {
   Future<Course?> getCourseById(String courseId) async {
     if (courseId == computerLiteracyCourseId) return computerLiteracyCourse;
     if (courseId == physicsCourseId) return physicsCourse;
+    if (courseId == turkishCourseId) return turkishCourse;
     return seedCourses.where((c) => c.id == courseId).firstOrNull;
   }
 
@@ -34,6 +37,9 @@ class InMemoryCourseRepository implements ICourseRepository {
     if (courseId == physicsCourseId) {
       return List<Skill>.unmodifiable(physicsSkills);
     }
+    if (courseId == turkishCourseId) {
+      return List<Skill>.unmodifiable(turkishSkills);
+    }
     return seedSkills.where((s) => s.courseId == courseId).toList();
   }
 
@@ -44,6 +50,9 @@ class InMemoryCourseRepository implements ICourseRepository {
     if (SupabaseConfig.hasRemoteConfiguration) return const [];
     if (courseId == physicsCourseId) {
       return List.unmodifiable(physicsPlacementQuestions);
+    }
+    if (courseId == turkishCourseId) {
+      return List.unmodifiable(turkishPlacementQuestions);
     }
     return List.unmodifiable(placementQuestionsData[courseId] ?? []);
   }

@@ -18,6 +18,7 @@ import '../../data/datasources/english/a2_lessons_data.dart';
 import '../../data/datasources/english/b1_lessons_data.dart';
 import '../../data/datasources/english/cefr_skeleton_data.dart';
 import '../../data/datasources/physics_curriculum.dart';
+import '../../data/datasources/turkish_curriculum.dart';
 import '../../domain/entities/learner_profile.dart';
 import '../../domain/entities/learning_path_node.dart';
 import '../../domain/entities/lesson.dart';
@@ -153,6 +154,28 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
     return filtered.isNotEmpty
         ? filtered
         : _physicsAllFlashcards.take(3).toList();
+  }
+
+  List<LessonFlashcard> _unlockedTurkishFlashcards(
+    List<LearningPathNode> nodes,
+    LearnerProfile? profile,
+  ) {
+    final unlockedLessonIds = <String>{
+      ...turkishCourse.foundationLessonIds,
+      ...profile?.completedLessonIds ?? const [],
+      for (final node in nodes)
+        if (node.status != NodeStatus.locked &&
+            node.targetLessonId != null &&
+            node.targetLessonId!.trim().isNotEmpty)
+          node.targetLessonId!,
+    };
+    final filtered = turkishAllFlashcards.where((card) {
+      final lessonId = turkishCardLessonIdMap[card.id];
+      return lessonId == null || unlockedLessonIds.contains(lessonId);
+    }).toList();
+    return filtered.isNotEmpty
+        ? filtered
+        : turkishAllFlashcards.take(4).toList();
   }
 
   void _openSrsFlashcardsModal(
@@ -486,7 +509,8 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
 
                             if (roadmap.courseId ==
                                     'course_computer_literacy_01' ||
-                                roadmap.courseId == 'course_physics_01') {
+                                roadmap.courseId == 'course_physics_01' ||
+                                roadmap.courseId == turkishCourseId) {
                               return _buildComputerLiteracyRoadmap(
                                 context,
                                 c,
@@ -495,6 +519,7 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                                 lang,
                                 isPhysics:
                                     roadmap.courseId == 'course_physics_01',
+                                isTurkish: roadmap.courseId == turkishCourseId,
                               );
                             }
 
@@ -625,13 +650,19 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
     List<LearningPathNode> nodes,
     String lang, {
     bool isPhysics = false,
+    bool isTurkish = false,
   }) {
     final nodeById = <String, LearningPathNode>{for (final n in nodes) n.id: n};
     final modules = <String, List<LearningPathNode>>{};
     for (final node in nodes) {
       modules
           .putIfAbsent(
-            node.moduleId ?? (isPhysics ? 'phys_m01' : 'computer_m00'),
+            node.moduleId ??
+                (isPhysics
+                    ? 'phys_m01'
+                    : isTurkish
+                    ? 'tr_a1'
+                    : 'computer_m00'),
             () => [],
           )
           .add(node);
@@ -643,6 +674,9 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
     final profile = ref.watch(learnerStateNotifierProvider).valueOrNull;
     final unlockedPhysicsFlashcards = isPhysics
         ? _unlockedPhysicsFlashcards(nodes, profile)
+        : const <LessonFlashcard>[];
+    final unlockedTurkishFlashcards = isTurkish
+        ? _unlockedTurkishFlashcards(nodes, profile)
         : const <LessonFlashcard>[];
 
     return SingleChildScrollView(
@@ -657,6 +691,10 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                   ? (lang == 'ru'
                         ? '8 модулей · ${nodes.where((n) => !n.isCheckpoint).length} уроков · Виртуальная лаборатория'
                         : '8 modul · ${nodes.where((n) => !n.isCheckpoint).length} dars · Virtual Lab')
+                  : isTurkish
+                  ? (lang == 'ru'
+                        ? 'A1 → C2 + TYS B2–C1 · 7 модулей · Речь и аудио'
+                        : 'A1 → C2 + TYS B2–C1 · 7 modul · Jonli audio va gapiriş')
                   : (lang == 'ru'
                         ? '11 модулей · 50 уроков'
                         : '11 modul · 50 dars'),
@@ -664,6 +702,10 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                   ? (lang == 'ru'
                         ? 'Физика: с нуля до A+'
                         : 'Fizika: 0 dan Milliy Sertifikat A+ gacha')
+                  : isTurkish
+                  ? (lang == 'ru'
+                        ? 'Турецкий язык: от A1 до C2'
+                        : 'Turk tili: 0 dan C2 va TYS B2–C1 gaça')
                   : (lang == 'ru'
                         ? 'Компьютерная грамотность'
                         : 'Kompyuter savodxonligi'),
@@ -671,6 +713,10 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                   ? (lang == 'ru'
                         ? 'Явления, виртуальные эксперименты, графики, формулы СИ и задачи Национального сертификата.'
                         : 'Fizik hodisalar, virtual tajribalar, jonli grafiklar, SI formulalari va Milliy sertifikat masalalari.')
+                  : isTurkish
+                  ? (lang == 'ru'
+                        ? 'Живые диалоги, нейронное аудио, визуализатор аффиксов, карусели и студия речи.'
+                        : 'Jonli dialoglar, neyral audio, qöşimçalar vizualizatori, karusellar va gapiriş studiyasi.')
                   : (lang == 'ru'
                         ? 'Освойте компьютер с нуля: Windows, файлы, интернет и цифровая безопасность.'
                         : 'Noldan boshlab kompyuter, Windows, fayllar, internet va raqamli xavfsizlikni o‘rganing.'),
@@ -720,6 +766,58 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
               ],
             ),
           ),
+          if (isTurkish && turkishAllFlashcards.isNotEmpty) ...[
+            const SizedBox(height: 12),
+            AppCard(
+              key: const ValueKey('turkish_srs_flashcard_hub'),
+              padding: const EdgeInsets.all(14),
+              child: Row(
+                children: [
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          lang == 'ru'
+                              ? 'Визуальный словарь и аудио-карточки (SRS)'
+                              : 'Turkça vizual luğat va audio kartalar (SRS)',
+                          style: AppTypography.ui(
+                            fontSize: 13.5,
+                            fontWeight: FontWeight.w800,
+                            color: c.ink,
+                          ),
+                        ),
+                        const SizedBox(height: 2),
+                        Text(
+                          lang == 'ru'
+                              ? '${turkishAllFlashcards.length} карточек A1–C2 • ${unlockedTurkishFlashcards.length} открыто'
+                              : 'A1–C2 böyiça ${turkishAllFlashcards.length} ta flashcard • ${unlockedTurkishFlashcards.length} ta oçiq',
+                          style: AppTypography.ui(
+                            fontSize: 11.5,
+                            color: c.graphite,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                  const SizedBox(width: 10),
+                  AppButton(
+                    key: const ValueKey('turkish_open_srs_button'),
+                    text: lang == 'ru' ? 'Повторение SRS' : 'SRS Takrorlaş',
+                    size: AppButtonSize.small,
+                    variant: AppButtonVariant.secondary,
+                    onPressed: () => _openSrsFlashcardsModal(
+                      context,
+                      c,
+                      lang,
+                      unlockedTurkishFlashcards,
+                      courseId: turkishCourseId,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ],
           if (isPhysics && _physicsAllFlashcards.isNotEmpty) ...[
             const SizedBox(height: 12),
             AppCard(

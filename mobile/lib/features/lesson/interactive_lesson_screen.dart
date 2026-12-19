@@ -29,6 +29,7 @@ import 'flashcard_deck_widget.dart';
 import 'lesson_media_widget.dart';
 import 'math_function_graph_widget.dart';
 import 'physics_lab_widget.dart';
+import 'turkish_experience_widgets.dart';
 
 class InteractiveLessonScreen extends ConsumerStatefulWidget {
   const InteractiveLessonScreen({super.key});
@@ -706,6 +707,43 @@ class _InteractiveLessonScreenState
                             onReset: () => ref
                                 .read(lessonSessionNotifierProvider.notifier)
                                 .resetComputerActivity(currentStep.id),
+                          ),
+                          const SizedBox(height: 16),
+                        ],
+                        if (currentStep.turkishCarousel != null &&
+                            currentStep.turkishCarousel!.isNotEmpty) ...[
+                          TurkishCarouselDeckWidget(
+                            key: ValueKey(
+                              'turkish_carousel_${lesson.id}_${currentStep.id}',
+                            ),
+                            slides: currentStep.turkishCarousel!,
+                            isRu: lang == 'ru',
+                          ),
+                          const SizedBox(height: 16),
+                        ],
+                        if (currentStep.turkishGrammarLab != null) ...[
+                          TurkishGrammarVisualizerWidget(
+                            key: ValueKey(
+                              'turkish_grammar_${lesson.id}_${currentStep.id}',
+                            ),
+                            lab: currentStep.turkishGrammarLab!,
+                            isRu: lang == 'ru',
+                            isCompleted: lessonState
+                                .completedComputerActivityStepIds
+                                .contains(currentStep.id),
+                            onCompleted: () => ref
+                                .read(lessonSessionNotifierProvider.notifier)
+                                .markComputerActivityCompleted(currentStep.id),
+                          ),
+                          const SizedBox(height: 16),
+                        ],
+                        if (currentStep.turkishSpeaking != null) ...[
+                          TurkishSpeakingStudioWidget(
+                            key: ValueKey(
+                              'turkish_speaking_${lesson.id}_${currentStep.id}',
+                            ),
+                            activity: currentStep.turkishSpeaking!,
+                            isRu: lang == 'ru',
                           ),
                           const SizedBox(height: 16),
                         ],

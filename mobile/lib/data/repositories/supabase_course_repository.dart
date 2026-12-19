@@ -52,6 +52,11 @@ class SupabaseCourseRepository implements ICourseRepository {
       case 'physics':
       case 'fizika':
         return SubjectType.physics;
+      case 'turkish':
+      case 'turk':
+      case 'turk_tili':
+      case 'turkce':
+        return SubjectType.turkish;
       case 'mathematics':
       case 'math':
       case 'matematika':

@@ -1,0 +1,1235 @@
+{
+  "moduleId": "tr_tys",
+  "cefrLevel": "C1",
+  "order": 7,
+  "title": "TYS B2–C1 · Imtihon Strategiyasi va 4 Ko‘nikma Tayyorgarligi",
+  "titleRu": "TYS B2–C1 · Стратегия экзамена и подготовка по 4 навыкам",
+  "description": "2025–2026 TYS 3 sessiyali formatiga (Okuma, Dinleme, Yazma, Konuşma) mos strategiya, vaqt boshqaruvi, chalg‘ituvchi tuzoqlarni yechish va baholash rubrikalari. BilimYo‘l mustaqil tayyorgarlik moduli — rasmiy YEE sertifikati o‘rnini bosmaydi.",
+  "descriptionRu": "Стратегии, тайм-менеджмент, разбор ловушек и рубрики оценивания по формату 3 сессий TYS 2025–2026 (Okuma, Dinleme, Yazma, Konuşma). Независимый подготовительный модуль BilimYo‘l — не является официальной сертификацией YEE.",
+  "videoAssetId": "video_tr_tys",
+  "provenance": [
+    "BilimYo‘l original TYS B2–C1 preparation curriculum aligned to the published 2025–2026 Yunus Emre Enstitüsü TYS 3-session, 4-skill structure (Okuma 40q/60m, Dinleme 30q/45m, Yazma 2 tasks/60m, Konuşma 8 tasks/15m). Independent simulation and prep — no official certification claim."
+  ],
+  "lessons": [
+    {
+      "id": "lesson_tr_tys_01",
+      "skillId": "skill_tr_reading",
+      "skillDomain": "tys",
+      "cefrLevel": "C1",
+      "estimatedMinutes": 15,
+      "episodeTitle": "1-qism · TYS 1. Oturum: Okuma (40 savol) + Dinleme (30 savol)",
+      "title": "TYS 1. Oturum — Okuma va Dinleme strategiyasi hamda tuzoqlar",
+      "titleRu": "TYS 1-я сессия — стратегии и ловушки Okuma (40 вопр.) и Dinleme (30 вопр.)",
+      "summary": "Tanaffussiz 105 daqiqalik 1-sessiyada vaqt taqsimoti, Okuma (40 savol / 60 daq) va Dinleme (30 savol / 45 daq) dagi tipik distraktorlarni fosh etish.",
+      "summaryRu": "Распределение времени в непрерывной 105-минутной 1-й сессии, стратегии чтения (40 вопр. / 60 мин) и аудирования (30 вопр. / 45 мин).",
+      "canDoUz": "TYS 1. Oturum formatiga muvofiq 60 daqiqada 40 o‘qish savoli va 45 daqiqada 30 tinglash savolini chalg‘ituvchi tuzoqlarsiz tizimli yecha olaman.",
+      "canDoRu": "Могу системно решать задания Okuma (40 вопр. за 60 мин) и Dinleme (30 вопр. за 45 мин) 1-й сессии TYS, избегая типовых ловушек.",
+      "sceneVisualId": "scene_tys_exam",
+      "sceneVisualAltUz": "Imtihon tayyorgarlik xonasida vaqt hisoblagich, TYS formatidagi o‘qish daftari va quloqchinlar.",
+      "sceneVisualAltRu": "Учебная аудитория для подготовки к TYS с таймером, экзаменационным буклетом и наушниками.",
+      "hookUz": "TYS 1. Oturum da eng katta sinov faqat turk tilini bilish emas — 60 daqiqa Okuma dan so‘ng HECH QANDAY TANAFFUSSIZ darhol 45 daqiqa Dinleme boshlanadi! 105 daqiqa charchamasdan eng xavfli distraktorlarni qanday yengamiz?",
+      "hookRu": "Главное испытание 1-й сессии TYS — после 60 минут чтения (Okuma) БЕЗ ПЕРЕРЫВА сразу начинаются 45 минут аудирования (Dinleme)! Разберём тактику и главные ловушки.",
+      "dialogueAudioId": "audio_tr_tys_01",
+      "dialogueLines": [
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Sardor, TYS birinci oturumda Okuma ve Dinleme arasında mola olmadığını biliyor musun? Toplam yüz beş dakika kesintisiz odaklanmak gerekiyor.",
+          "uz": "Sardor, TYS birinchi sessiyasida Okuma va Dinleme o‘rtasida tanaffus yo‘qligini bilasanmi? Jami 105 daqiqa uzluksiz diqqat jamlash kerak.",
+          "ru": "Сардор, ты знаешь, что в первой сессии TYS между Okuma и Dinleme нет перерыва? Нужно держать фокус 105 минут подряд."
+        },
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "Evet, deneme çözerken özellikle kırkıncı okuma sorusundan sonra dinleme metinlerine geçerken dikkatim dağılmıştı.",
+          "uz": "Ha, sinov testini yechayotganimda ayniqsa 40-o‘qish savolidan keyin tinglash matnlariga o‘tayotganda diqqatim tarqab ketgandi.",
+          "ru": "Да, на пробнике после сорокового вопроса по чтению при переходе к аудированию у меня сбился фокус."
+        },
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Bunun ilacı basit: Okuma bölümünde her soru için ortalama bir buçuk dakika ayır, beş dakikayı optik kontrol ve nefes molasına bırak.",
+          "uz": "Buning davosi oddiy: Okuma bo‘limida har bir savolga o‘rtacha 1,5 daqiqa ajrat, oxirgi 5 daqiqani javob varaqasini tekshirish va nafas rostlashga qoldir.",
+          "ru": "Решение простое: выделяй на каждый вопрос чтения в среднем полторы минуты, а последние пять минут оставь на проверку бланка и перезагрузку."
+        },
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "Peki dinlemede ses kaydı başlamadan önceki saniyelerde ne yapmalıyım?",
+          "uz": "Xo‘sh, tinglashda audio yozuv boshlanishidan oldingi soniyalarda nima qilishim kerak?",
+          "ru": "А что делать за секунды до начала аудиозаписи в части Dinleme?"
+        },
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Sadece soru kökündeki anahtar sözcükleri ve olumsuz ekleri (-ma/-me, değinilmemiştir) çiz; seçeneklerdeki «yalnızca, kesinlikle, tümü» gibi aşırı genellemelere karşı uyanık ol!",
+          "uz": "Faqat savol o‘zagidagi kalit so‘zlar va inkor qo‘shimchalarini (-ma/-me, değinilmemiştir) chizib ol; variantlardagi «yalnızca, kesinlikle, tümü» kabi o‘ta keskin umumlashtirishlardan hushyor bo‘l!",
+          "ru": "Подчёркивай ключевые слова и отрицания в формулировке вопроса (-ma/-me, değinilmemiştir) и остерегайся крайних обобщений вроде «yalnızca, kesinlikle, tümü»!"
+        }
+      ],
+      "carousel": [
+        {
+          "kind": "hook",
+          "badgeUz": "1. Oturum Xaritasi · 50 ball",
+          "badgeRu": "Карта 1-й сессии · 50 баллов",
+          "title": "Okuma (40 / 60 daq) + Dinleme (30 / ~45 daq)",
+          "titleRu": "Okuma (40 / 60 мин) + Dinleme (30 / ~45 мин)",
+          "turkishText": "Okuma: 40 soru · 60 dk · 25 puan  →  (Mola yok!)  →  Dinleme: 30 soru (6 metin) · ~45 dk · 25 puan",
+          "uzExplanation": "2025–2026 TYS formatida 1. Oturum jami 100 ballning yarmini (50 ball) beradi. Okuma da 1 savolga ~1,3 daqiqa ajrating, shunda oxirida 5–8 daqiqa zaxira vaqtingiz qoladi.",
+          "ruExplanation": "В формате TYS 2025–2026 1-я сессия даёт половину всех баллов (50 из 100). В Okuma тратьте не более 1,3 мин на вопрос, оставляя 5–8 минут в резерве."
+        },
+        {
+          "kind": "vocab",
+          "badgeUz": "Okuma Savol O‘zaklari",
+          "badgeRu": "Формулировки вопросов Okuma",
+          "title": "Eng ko‘p uchraydigan 6 ta savol o‘zagi",
+          "titleRu": "6 самых частых формулировок вопросов",
+          "turkishText": "çıkarılamaz · değinilmemiştir · asıl vurgulanmak istenen · altı çizili sözle · hangisiyle sürdürülebilir · hangisine ulaşılabilir",
+          "pronunciation": "Inkor o‘zaklarni (-maz / -memiştir) DARHOL tagiga chizing!",
+          "uzExplanation": "«Değinilmemiştir» (tilga olinmagan) va «çıkarılamaz» (xulosa chiqarib bo‘lmaydi) savollarida 3 ta to‘g‘ri fikr emas, 1 ta matnda YO‘Q yoki ZID variant qidiriladi!",
+          "ruExplanation": "В вопросах с «değinilmemiştir» (не упомянуто) и «çıkarılamaz» (нельзя вывести) вы ищете единственный вариант, отсутствующий или противоречащий тексту."
+        },
+        {
+          "kind": "grammar",
+          "badgeUz": "Tuzoq Detektori #1",
+          "badgeRu": "Детектор ловушек №1",
+          "title": "Keskin umumlashtirish tuzog‘i (Aşırı Genelleme)",
+          "titleRu": "Ловушка крайнего обобщения",
+          "turkishText": "Matn: «bazı uzmanlar / çoğunlukla»  ↔  Tuzoq variant: «tüm uzmanlar / yalnızca / kesinlikle / hiçbir zaman»",
+          "uzExplanation": "TYS matnlari ehtiyotkor ilmiy tilda («çoğunlukla, kimi zaman, büyük ölçüde») yoziladi. Variantda «yalnızca, sadece, kesinlikle, tümüyle» tursa, matnda aynan shunday qat’iy cheklov borligini 2 marta tekshiring.",
+          "ruExplanation": "Тексты TYS написаны академически сдержанно («çoğunlukla, kimi zaman»). Слова «yalnızca, kesinlikle, tümüyle» в вариантах почти всегда служат дистракторами."
+        },
+        {
+          "kind": "grammar",
+          "badgeUz": "Dinleme Taktikasi · 6 Matn",
+          "badgeRu": "Тактика Dinleme · 6 текстов",
+          "title": "Burilish so‘zlariga quloq soling (Yön Değiştiriciler)",
+          "titleRu": "Сигналы смены смысла в аудировании",
+          "turkishText": "ancak · oysa · buna karşın · ne var ki · aslında · ilk bakışta ... gelgelelim",
+          "uzExplanation": "Dinleme da suhbatdosh avval chalg‘ituvchi fikr aytadi («İlk bakışta mantıklı görünüyor»), keyin «ancak / oysa / ne var ki» dan so‘ng HAQIQIY javob keladi! Birinchi eshitilgan so‘zga shoshilib belgilanmang.",
+          "ruExplanation": "В аудировании спикер часто сначала даёт дистрактор, а истинный ответ звучит сразу после маркеров поворота: «ancak, oysa, ne var ki, aslında»."
+        },
+        {
+          "kind": "uzbek_contrast",
+          "badgeUz": "Özbekçe ↔ Türkçe · Imtihon tuzog‘i",
+          "badgeRu": "Узбекский ↔ Турецкий · Ловушка",
+          "title": "«Salt / Yalnızca» va ikki karra inkor tuzog‘i",
+          "titleRu": "Ловушка двойного отрицания",
+          "turkishText": "«göz ardı edilemez» (= e’tiborsiz qoldirib bo‘lmaydi → MUHIM!)  |  «yadsınamaz» (= inkor etib bo‘lmaydi → HAQIQAT!)",
+          "uzExplanation": "«Yadsınamaz», «küçümsenemez», «göz ardı edilemez» so‘zlari shaklan inkor (-maz), lekin ma’nonan KUCHLI TASDIQDIR! O‘zbek talabalari ko‘pincha «-maz» ni ko‘rib inkor variantni belgilab qo‘yadi.",
+          "ruExplanation": "Формы «yadsınamaz» (нельзя отрицать), «küçümsenemez» (нельзя недооценивать), «göz ardı edilemez» грамматически отрицательны, но по смыслу означают сильное УТВЕРЖДЕНИЕ.",
+          "wrongUzbekTransfer": "«Etkisi yadsınamaz» → «Ta’siri yo‘q» deb tushunish (❌)",
+          "naturalTurkish": "«Etkisi yadsınamaz» = «Ta’siri inkor etib bo‘lmas darajada katta!» (✅)"
+        }
+      ],
+      "grammarLab": {
+        "title": "TYS ikki karra inkor formulasi: yadsı + n + a + maz = kuchli tasdiq",
+        "titleRu": "Формула двойного отрицания TYS: yadsı + n + a + maz",
+        "root": "yadsı",
+        "rootMeaningUz": "inkor et- / rad et-",
+        "rootMeaningRu": "отрицать",
+        "harmonyType": "4-way",
+        "chain": [
+          {
+            "suffix": "-n (edilgen)",
+            "surfaceForm": "yadsınmak",
+            "triggerVowel": "ı (kalın)",
+            "ruleNoteUz": "Majhul nisbat (passiv) qo‘shimchasi: inkor qilinmoq.",
+            "ruleNoteRu": "Аффикс страдательного залога: отрицаться.",
+            "meaningUz": "inkor qilinmoq",
+            "meaningRu": "отрицаться"
+          },
+          {
+            "suffix": "-amaz (yeterlik olumsuzu)",
+            "surfaceForm": "yadsınamaz",
+            "triggerVowel": "a (kalın)",
+            "ruleNoteUz": "Imkonsizlik qo‘shimchasi (-amaz) qo‘shilib «inkor etib bo‘lmaydigan / shubhasiz» ma’nosini yaratadi.",
+            "ruleNoteRu": "Невозможность (-amaz) превращает «отрицаться» в «неоспоримый / несомненный».",
+            "meaningUz": "inkor etib bo‘lmas (shubhasiz!)",
+            "meaningRu": "неоспоримый (бесспорный!)"
+          }
+        ],
+        "challengePromptUz": "TYS matnidagi «Kentleşmenin iklim üzerindeki etkisi küçümsenemez» gapining aniq ma’nosi qaysi?",
+        "challengePromptRu": "Что точно означает фраза из текста TYS «Kentleşmenin iklim üzerindeki etkisi küçümsenemez»?",
+        "challengeStem": "küçümse- (mensimaslik/kichraytirish) + -n + -emez →",
+        "challengeOptions": [
+          "Shaharlashtirishning iqlimga ta’siri juda jiddiy va ahamiyatli",
+          "Shaharlashtirishning iqlimga ta’siri nihoyatda kichik",
+          "Shaharlashtirish iqlimga umuman ta’sir ko‘rsatmaydi",
+          "Iqlim o‘zgarishi shaharlashtirishni to‘xtatadi"
+        ],
+        "correctOptionIndex": 0,
+        "explanationUz": "«Küçümsenemez» = kichraytirib/past baholab bo‘lmaydi → ya’ni ta’siri nihoyatda katta va jiddiy!",
+        "explanationRu": "«Küçümsenemez» (нельзя преуменьшать) означает, что влияние крайне серьёзно."
+      },
+      "speaking": {
+        "scenario": "TYS 1. Oturum matnini tezkor og‘zaki parafraz qilib asosiy g‘oyani ajratish",
+        "scenarioRu": "Быстрый устный парафраз главной мысли текста 1-й сессии TYS",
+        "targetPhrase": "Parçada asıl vurgulanmak istenen, dijital okumanın dikkat süresini kısalttığı ancak doğru yöntemle derinliğin korunabileceğidir.",
+        "pronunciationGuide": "[par-ça-DA a-SIL vur-gu-lan-MAK is-te-NEN de-rin-li-ĞİN ko-ru-na-bi-le-ce-ği-DİR]",
+        "meaningUz": "Parchada asosiy ta’kidlanmoqchi bo‘lgan fikr — raqamli o‘qish diqqat muddatini qisqartirsa-da, to‘g‘ri usul bilan chuqurlikni saqlab qolish mumkinligidir.",
+        "meaningRu": "Главная мысль отрывка в том, что цифровое чтение сокращает концентрацию, но при верной методике глубину можно сохранить.",
+        "roleplayPromptTr": "Okuma bölümünde zaman yetmediğinde hangi sırayla ilerlemeyi önerirsin?",
+        "roleplayPromptUz": "Okuma bo‘limida vaqt yetishmayotganda qaysi tartibda harakat qilishni tavsiya qilasan?",
+        "roleplayPromptRu": "В какой последовательности ты советуешь действовать, если в части Okuma не хватает времени?",
+        "modelReplies": [
+          "Önce soru kökünü okuyup anahtar kavramı belirliyorum, ardından metinde yalnızca ilgili paragrafı tarayıp aşırı genelleme içeren seçenekleri eliyorum.",
+          "Zor bir soruda iki dakikadan fazla oyalanmayıp işaret koyarak geçiyorum; kısa metinleri bitirdikten sonra kalan sürede ona dönüyorum."
+        ],
+        "tipsUz": [
+          "Dinleme da audio tugashini kutib o‘tirmay, javob eshitilgan lahza darhol belgilab boring — 2-marta qo‘yilmaydigan qismlarda xotira chalg‘ishi mumkin.",
+          "«Değinilmemiştir» savollarida har bir topilgan variant yoniga matn qator raqamini belgilang."
+        ],
+        "tipsRu": [
+          "В Dinleme отмечайте ответ сразу в момент звучания, не дожидаясь конца записи.",
+          "В вопросах «değinilmemiştir» вычёркивайте 3 подтверждённых в тексте пункта один за другим."
+        ]
+      },
+      "reading": {
+        "title": "TYS Okuma tipidagi mini-parcha: «Kentlerde Mikro Ormanlar»",
+        "titleRu": "Мини-текст формата TYS Okuma: «Микролеса в городах»",
+        "passageTr": "Son yıllarda birçok büyükşehirde beton alanların ortasına kurulan «mikro ormanlar», yerel bitki türlerinin sık biçimde dikilmesiyle oluşturuluyor. Araştırmalar, bu küçük ekosistemlerin yalnızca beş yıl içinde benzer büyüklükteki geleneksel parklara kıyasla iki kat daha fazla biyolojik çeşitlilik barındırdığını gösteriyor. Ne var ki uzmanlar, mikro ormanların kentsel ısı adası etkisini tek başına ortadan kaldırmaya yetmeyeceğini, ancak geniş ölçekli toplu taşıma ve yalıtım politikalarıyla birleştirildiğinde kalıcı sonuç vereceğini vurguluyor.",
+        "question": {
+          "id": "q_tr_tys_01_read",
+          "skillDomain": "tys",
+          "questionType": "multiple_choice",
+          "difficulty": "hard",
+          "text": "Yuqoridagi parchadan quyidagilardan qaysi biriga ERIŞILABİLİR (to‘g‘ri xulosa chiqarish mumkin)?",
+          "textRu": "Какой вывод МОЖНО сделать из приведённого отрывка формата TYS?",
+          "options": [
+            "Mikro o‘rmonlar bioxilma-xillikni tez oshirsa-da, shahar isishi muammosini boshqa ekologik choralar bilan birga hal qiladi",
+            "Mikro o‘rmonlar shaharlardagi issiqlik oroli ta’sirini yolg‘iz o‘zi butunlay bartaraf etadi",
+            "An’anaviy bog‘lar mikro o‘rmonlarga qaraganda besh yilda ikki baravar ko‘p bioxilma-xillik yaratadi",
+            "Mikro o‘rmonlarda faqat xorijdan keltirilgan manzarali o‘simliklar ekiladi"
+          ],
+          "correctIndex": 0,
+          "explanation": "Matnda 5 yilda 2 baravar ko‘p bioxilma-xillik berishi, lekin issiqlik muammosini yolg‘iz («tek başına») emas, jamoat transporti va izolyatsiya siyosati bilan birga hal qilishi aytilgan.",
+          "explanationRu": "Текст подтверждает двукратный рост биоразнообразия за 5 лет и оговаривает, что эффект устойчив лишь в сочетании с другими городскими мерами.",
+          "explanations": [
+            "To‘g‘ri! Matndagi «Ne var ki...» dan oldingi va keyingi ikkala faktni aniq umumlashtirgan.",
+            "Tuzoq! Matnda «tek başına ortadan kaldırmaya yetmeyeceğini» (yolg‘iz o‘zi yetmasligi) aniq aytilgan.",
+            "Teskari taqqoslash tuzog‘i: ikki baravar ko‘p bioxilma-xillik an’anaviy bog‘larda emas, mikro o‘rmonlarda.",
+            "Matnda «yerel bitki türleri» (mahalliy o‘simlik turlari) deyilgan."
+          ]
+        }
+      },
+      "writing": {
+        "question": {
+          "id": "q_tr_tys_01_write",
+          "skillDomain": "tys",
+          "questionType": "fill_blank",
+          "difficulty": "hard",
+          "text": "Dinleme va Okuma matnlarida kutilgan fikrni teskari burib haqiqiy xulosani kirituvchi 3 so‘zli burilish bog‘lovchisini («biroq / ammo» ma’nosida: ne ___ ___) to‘ldiring:",
+          "textRu": "Дополните трёхсловный союз поворота смысла («однако / но»), часто вводящий верный ответ в TYS:",
+          "blankTemplate": "Proje ilk bakışta ucuz görünüyor; ___ ___ ___ uzun vadede bakım giderleri bütçeyi aşıyor.",
+          "acceptedAnswers": ["ne var ki", "Ne var ki"],
+          "explanation": "«Ne var ki» («biroq / ammo shuni aytish kerakki») TYS Okuma va Dinleme matnlarida burilish nuqtasini bildiruvchi eng mashhur 3 so‘zli bog‘lovchidir («ki» alohida yoziladi!).",
+          "explanationRu": "«Ne var ki» («однако») — один из самых частых маркеров смены аргументации в текстах TYS.",
+          "wrongFeedback": "«Ne ... ki» qolipidagi 3 so‘zli qarama-qarshilik bog‘lovchisini yozing («ki» alohida yoziladi).",
+          "wrongFeedbackRu": "Впишите трёхсловный союз по модели «ne ... ki» («ki» пишется отдельно)."
+        }
+      },
+      "uzbekTrap": {
+        "question": {
+          "id": "q_tr_tys_01_trap",
+          "skillDomain": "tys",
+          "questionType": "error_correction",
+          "difficulty": "hard",
+          "text": "TYS matnidagi «Eğitimin toplumsal dönüşümdeki payı yadsınamaz» gapini o‘quvchi quyidagicha talqin qildi. Asl ma’noga to‘g‘ri keladigan parafrazni tanlang:",
+          "textRu": "Выберите точный парафраз фразы с двойным отрицанием «Eğitimin toplumsal dönüşümdeki payı yadsınamaz»:",
+          "sentenceWithError": "Eğitimin toplumsal dönüşümde neredeyse hiçbir etkisi yoktur.",
+          "options": [
+            "Eğitimin toplumsal dönüşümdeki rolü tartışılmaz ve son derece önemlidir.",
+            "Eğitimin toplumsal dönüşümdeki payı tamamen kanıtsızdır.",
+            "Eğitim yalnızca ekonomik büyüme için geçerlidir.",
+            "Toplumsal dönüşüm eğitim olmadan daha hızlı gerçekleşir."
+          ],
+          "correctIndex": 0,
+          "explanation": "«Yadsınamaz» = inkor etib bo‘lmaydi → ya’ni ta’limning roli bahssiz («tartışılmaz») va juda muhimdir!",
+          "explanationRu": "«Yadsınamaz» («нельзя отрицать») равносильно «неоспоримо и крайне важно».",
+          "explanations": [
+            "To‘g‘ri! Ikki karra inkor (yadsı + -namaz) kuchli tasdiq ma’nosini beradi.",
+            "«Yadsınamaz» ni inkor deb tushunish TYS dagi eng keng tarqalgan tuzoqdir.",
+            "«Yalnızca» — matnda yo‘q keskin cheklov tuzog‘i.",
+            "Matn mazmunining mutlaqo aksi."
+          ]
+        }
+      },
+      "flashcards": [
+        {
+          "id": "fc_tr_tys_01_1",
+          "front": "Değinilmemiştir",
+          "ipa": "[de-ği-nil-me-miş-TİR]",
+          "partOfSpeech": "soru kökü",
+          "backUz": "Tilga olinmagan / to‘xtalib o‘tilmagan (TYS inkor savoli)",
+          "backRu": "Не упомянуто / не затронуто (вопрос-исключение TYS)",
+          "example": "Bu parçada aşağıdakilerden hangisine değinilmemiştir?",
+          "exampleUz": "Bu parchada quyidagilardan qaysi biriga to‘xtalib o‘tilmagan?",
+          "exampleRu": "Чего из перечисленного не коснулись в этом отрывке?"
+        },
+        {
+          "id": "fc_tr_tys_01_2",
+          "front": "Yadsınamaz",
+          "ipa": "[yad-sı-na-MAZ]",
+          "partOfSpeech": "sıfat / yüklem",
+          "backUz": "Inkor etib bo‘lmaydigan / shubhasiz (kuchli tasdiq!)",
+          "backRu": "Неоспоримый / бесспорный (двойное отрицание = утверждение)",
+          "example": "Veri okuryazarlığının önemi yadsınamaz.",
+          "exampleUz": "Ma’lumotlar savodxonligining ahamiyati shubhasizdir.",
+          "exampleRu": "Важность грамотности работы с данными неоспорима."
+        },
+        {
+          "id": "fc_tr_tys_01_3",
+          "front": "Ne var ki",
+          "ipa": "[ne var Kİ]",
+          "partOfSpeech": "bağlaç",
+          "backUz": "Biroq / ammo (Dinleme & Okuma burilish signali)",
+          "backRu": "Однако / тем не менее (сигнал поворота в TYS)",
+          "example": "Plan kusursuzdu; ne var ki bütçe yetersiz kaldı.",
+          "exampleUz": "Reja mukammal edi; biroq byudjet yetmay qoldi.",
+          "exampleRu": "План был безупречен; однако бюджета не хватило."
+        },
+        {
+          "id": "fc_tr_tys_01_4",
+          "front": "Çıkarımda bulunmak",
+          "ipa": "[çı-ka-rım-DA bu-lun-MAK]",
+          "partOfSpeech": "akademik fiil",
+          "backUz": "Matndan bilvosita xulosa chiqarmoq (inference)",
+          "backRu": "Делать логический вывод (инференция)",
+          "example": "Yazarın üslubundan eleştirel bir çıkarımda bulunabiliriz.",
+          "exampleUz": "Muallif uslubidan tanqidiy xulosa chiqarishimiz mumkin.",
+          "exampleRu": "По стилю автора мы можем сделать критический вывод."
+        }
+      ],
+      "masteryQuestions": [
+        {
+          "id": "q_tr_tys_01_m1",
+          "skillDomain": "tys",
+          "questionType": "multiple_choice",
+          "difficulty": "medium",
+          "text": "2025–2026 TYS formatiga ko‘ra 1. Oturum (Okuma va Dinleme) qanday tuzilgan?",
+          "textRu": "Как организована 1-я сессия (Okuma и Dinleme) в формате TYS 2025–2026?",
+          "options": [
+            "Okuma (40 savol, 60 daq) tugagach tanaffussiz darhol Dinleme (30 savol, ~45 daq) boshlanadi; jami 50 ball",
+            "Okuma (20 savol, 30 daq) dan keyin 30 daqiqalik tanaffus berilib, so‘ng Dinleme o‘tkaziladi",
+            "Dinleme bo‘limi 2. Oturumda Yazma bilan birga o‘tkaziladi",
+            "Okuma va Dinleme birgalikda jami 25 ball beradi"
+          ],
+          "correctIndex": 0,
+          "explanation": "1. Oturumda Okuma (40 savol / 60 daq / 25 ball) va Dinleme (30 savol / ~45 daq / 25 ball) uzluksiz ketma-ket o‘tkaziladi; 15 daqiqalik tanaffus 1- va 2-sessiyalar o‘rtasida bo‘ladi.",
+          "explanationRu": "В 1-й сессии Okuma (40 вопр./60 мин/25 б.) и Dinleme (30 вопр./~45 мин/25 б.) идут подряд без перерыва; 15-минутный перерыв — перед 2-й сессией.",
+          "explanations": [
+            "To‘g‘ri! 40+30=70 savol, 25+25=50 ball, tanaffussiz 1. Oturum.",
+            "Okuma 40 savol / 60 daqiqa va Dinleme bilan orada tanaffus yo‘q.",
+            "2. Oturum faqat Yazma (60 daq, 2 vazifa) dan iborat.",
+            "Har biri alohida 25 balldan — jami 50 ball."
+          ]
+        },
+        {
+          "id": "q_tr_tys_01_m2",
+          "skillDomain": "listening",
+          "questionType": "multiple_choice",
+          "difficulty": "hard",
+          "text": "Suhbatga (dialogueLines) ko‘ra Emel Okuma bo‘limida qancha zaxira vaqt qoldirishni maslahat berdi?",
+          "textRu": "Сколько резервного времени в части Okuma советует оставлять Эмель в диалоге?",
+          "options": [
+            "Oxirgi 5 daqiqani optik varaqani tekshirish va nafas rostlashga qoldirishni",
+            "Oxirgi 20 daqiqani qayta o‘qishga qoldirishni",
+            "Vaqt qoldirmasdan har savolga 3 daqiqa sarflashni",
+            "Dinleme boshlangandan keyin Okuma javoblarini ko‘chirishni"
+          ],
+          "correctIndex": 0,
+          "explanation": "Emel: «...beş dakikayı optik kontrol ve nefes molasına bırak» deb aniq maslahat berdi.",
+          "explanationRu": "Эмель советует оставить 5 минут на проверку бланка и передышку перед аудированием.",
+          "explanations": [
+            "To‘g‘ri! 5 daqiqalik zaxira Dinleme ga tetik o‘tishni ta’minlaydi.",
+            "Dialogda 20 daqiqa emas, 5 daqiqa tilga olingan.",
+            "Har savolga 3 daqiqa sarflansa 40 savolga 120 daqiqa kerak bo‘lib qoladi.",
+            "Dinleme boshlanganda Okuma daftarchasi yopiladi."
+          ]
+        },
+        {
+          "id": "q_tr_tys_01_m3",
+          "skillDomain": "reading",
+          "questionType": "multiple_choice",
+          "difficulty": "hard",
+          "text": "TYS Okuma matnida «Araştırmaların çoğu bu yöntemi desteklese de kimi bulgular temkinli yaklaşım gerektiriyor» deyilgan. Qaysi variant «aşırı genelleme» (haddan tashqari umumlashtirish) tuzog‘iga tushgan?",
+          "textRu": "Какой вариант содержит типичную ловушку крайнего обобщения по отношению к цитате?",
+          "options": [
+            "Tüm araştırmalar bu yöntemin kesinlikle kusursuz olduğunu kanıtlamıştır.",
+            "Çalışmaların önemli bir bölümü yönteme olumlu bakmaktadır.",
+            "Bazı veriler yöntemin dikkatle değerlendirilmesine işaret etmektedir.",
+            "Yöntem hakkında bilim insanları arasında tam bir mutabakat henüz oluşmamıştır."
+          ],
+          "correctIndex": 0,
+          "explanation": "Matnda «çoğu» (ko‘pchiligi) va «kimi bulgular temkinli» deyilgan; «Tüm araştırmalar ... kesinlikle kusursuz» esa haddan tashqari umumlashtirish distraktoridir.",
+          "explanationRu": "Фраза «Tüm araştırmalar ... kesinlikle kusursuz» искажает сдержанные формулировки «çoğu» и «kimi bulgular».",
+          "explanations": [
+            "To‘g‘ri! «Tüm» va «kesinlikle kusursuz» matndagi ehtiyotkor cheklovni buzadi.",
+            "«Araştırmaların çoğu» ning aniq parafrazidir.",
+            "«Kimi bulgular temkinli yaklaşım gerektiriyor» ning to‘g‘ri parafrazidir.",
+            "Matndan mantiqan to‘g‘ri chiqariladigan xulosa."
+          ]
+        }
+      ],
+      "reinforcement": {
+        "id": "q_tr_tys_01_reinf",
+        "skillDomain": "tys",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Mustahkamlash: TYS savolida «Bu parçadan aşağıdakilerden hangisi ÇIKARILAMAZ?» deyilganda nima qidiriladi?",
+        "textRu": "Закрепление: что нужно найти при формулировке вопроса «Bu parçadan aşağıdakilerden hangisi ÇIKARILAMAZ?»?",
+        "options": [
+          "Matn mazmunidan mantiqan kelib chiqmaydigan yoki matnga zid bo‘lgan yagona variant",
+          "Matnning birinchi jumlasida so‘zma-so‘z yozilgan asosiy g‘oya",
+          "Muallif eng ko‘p ma’qullagan ijobiy xulosa",
+          "Matnga eng mos keladigan qisqa sarlavha"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Çıkarılamaz» (chiqarib bo‘lmaydi) — 3 ta variant matndan tasdiqlanadi, faqat 1 tasi matnda yo‘q yoki zid bo‘ladi.",
+        "explanationRu": "«Çıkarılamaz» требует найти единственный вариант, который нельзя вывести из текста.",
+        "explanations": [
+          "To‘g‘ri! Inkor o‘zakli savolda matndan tasdiqlanmaydigan yagona variant topiladi.",
+          "Bu «asıl vurgulanmak istenen» savoli uchun.",
+          "Bu tasdiq savoli, inkor emas.",
+          "Bu «en uygun başlık» savoli uchun."
+        ]
+      },
+      "falseFriends": [
+        {
+          "turkish": "yadsımak",
+          "turkishMeaningUz": "inkor etmoq (yadsınamaz = shubhasiz!)",
+          "turkishMeaningRu": "отрицать (yadsınamaz = неоспоримый!)",
+          "uzbekLookalike": "yoddan chiqarmoq",
+          "uzbekMeaning": "unutmoq (TR: unutmak)",
+          "exampleTr": "Bu teknolojinin eğitimdeki katkısı yadsınamaz."
+        }
+      ],
+      "culturalNoteUz": "Muhim eslatma: BilimYo‘l TYS tayyorgarlik darslari va sinov testlari 2025–2026 imtihon tuzilmasiga muvofiq mustaqil o‘quv mashg‘ulotlaridir; rasmiy TYS sertifikati faqat Yunus Emre Enstitüsü rasmiy imtihon markazlarida topshirilib olinadi.",
+      "culturalNoteRu": "Важное примечание: уроки и пробные тесты BilimYo‘l являются независимой подготовкой по формату 2025–2026 гг.; официальный сертификат TYS выдаётся исключительно официальными центрами Yunus Emre Enstitüsü.",
+      "reviewStatus": "published"
+    },
+    {
+      "id": "lesson_tr_tys_02",
+      "skillId": "skill_tr_writing",
+      "skillDomain": "tys",
+      "cefrLevel": "C1",
+      "estimatedMinutes": 16,
+      "episodeTitle": "2-qism · TYS 2. Oturum: Yazma (Dilekçe/Grafik + Kompozitsiya)",
+      "title": "TYS 2. Oturum — Yazma: 1-vazifa (≥125 so‘z) va 2-vazifa (≥200 so‘z)",
+      "titleRu": "TYS 2-я сессия — Yazma: Задание 1 (≥125 слов) и Задание 2 (≥200 слов)",
+      "summary": "60 daqiqalik Yazma sessiyasida 20 daqiqada rasmiy dilekçe/grafik sharhi (≥125 so‘z) va 40 daqiqada argumentativ esse (≥200 so‘z) yozish strukturasi va rubrikasi.",
+      "summaryRu": "Структура и рубрики 60-минутной сессии Yazma: 20 мин на официальное заявление/график (≥125 слов) и 40 мин на аргументативное эссе (≥200 слов).",
+      "canDoUz": "TYS Yazma rubrikasi bo‘yicha 1-vazifada rasmiy dilekçe/grafik tahlilini (≥125 so‘z) va 2-vazifada izchil argumentativ kompozitsiyani (≥200 so‘z) vaqtida yoza olaman.",
+      "canDoRu": "Могу в рамках лимита времени писать официальное обращение/описание графика (≥125 слов) и аргументативное эссе (≥200 слов) по критериям TYS Yazma.",
+      "sceneVisualId": "scene_tys_exam",
+      "sceneVisualAltUz": "TYS 2. Oturum yozma ish varag‘i, so‘z sanagich reja va argumentatsiya xaritasi.",
+      "sceneVisualAltRu": "Бланк письменной части TYS 2-й сессии с планом абзацев и схемой аргументации.",
+      "hookUz": "TYS 2. Oturumda 15 daqiqalik tanaffusdan so‘ng 60 daqiqada IKKITA matn yozishingiz kerak: 1-vazifa ≥125 so‘z (20 daq) va 2-vazifa ≥200 so‘z (40 daq). So‘z soni yetmasa ball keskin tushadi — shuning uchun tayyor 4-abzatsli skelet bilan 25/25 ga yo‘l ochamiz!",
+      "hookRu": "Во 2-й сессии TYS после 15-минутного перерыва за 60 минут нужно написать ДВА текста: Задание 1 (≥125 слов, 20 мин) и Задание 2 (≥200 слов, 40 мин). Освоим чёткий каркас абзацев!",
+      "dialogueAudioId": "audio_tr_tys_02",
+      "dialogueLines": [
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Yazma oturumu tam altmış dakika sürüyor. İlk yirmi dakikayı birinci bölüme, yani en az yüz yirmi beş kelimelik dilekçe, form veya grafik yorumuna ayırmalısın.",
+          "uz": "Yozma sessiyasi roppa-rosa 60 daqiqa davom etadi. Birinchi 20 daqiqani 1-vazifaga — ya’ni kamida 125 so‘zlik dilekçe, ariza yoki grafik sharhiga ajratishing kerak.",
+          "ru": "Сессия письма длится ровно 60 минут. Первые 20 минут выдели на 1-е задание — официальное заявление, форму или описание графика минимум на 125 слов."
+        },
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "Peki ikinci bölümdeki en az iki yüz kelimelik kompozisyonu kırk dakikada nasıl yetiştireceğim?",
+          "uz": "Xo‘sh, ikkinchi bo‘limdagi kamida 200 so‘zlik kompozitsiyani 40 daqiqada qanday ulguraman?",
+          "ru": "А как успеть за 40 минут написать композицию минимум на 200 слов во втором задании?"
+        },
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Beş dakika taslak plan yap: girişte konuyu ve tezini kur, iki gelişme paragrafında birer somut örnek ve karşı görüşe yanıt ver, sonuçta tekrara düşmeden özetle.",
+          "uz": "5 daqiqa qoralama reja tuz: kirishda mavzu va tezisingni qo‘y, ikkita rivojlantirish abzatsida bittadan aniq misol hamda qarshi fikrga javob ber, xulosada takrorga tushmay yakunla.",
+          "ru": "Пять минут потрать на план: во введении задай тезис, в двух абзацах основной части приведи по конкретному примеру и ответ контраргументу, в заключении подведи итог без повторов."
+        },
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "Son beş dakikada da «de/da» bağlaçlarını, «ki» yazımını ve noktalama işaretlerini kontrol etmem gerekir, değil mi?",
+          "uz": "Oxirgi 5 daqiqada esa «de/da» bog‘lovchilarini, «ki» imlosini va tinish belgilarini tekshirishim kerak, shundaymi?",
+          "ru": "А в последние пять минут нужно проверить союзы «de/da», написание «ki» и пунктуацию, верно?"
+        },
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Kesinlikle! Dil doğruluğu, paragraf tutarlılığı ve kelime çeşitliliği seni B2 bandından C1 bandına taşıyan en belirleyici üç ölçüttür.",
+          "uz": "Albatta! Til aniqligi, abzats izchilligi va leksik boylik seni B2 darajasidan C1 darajasiga olib chiqadigan eng hal qiluvchi uch mezondir.",
+          "ru": "Именно! Грамотность, связность абзацев и лексическое разнообразие — три главных критерия перехода из полосы B2 в C1."
+        }
+      ],
+      "carousel": [
+        {
+          "kind": "hook",
+          "badgeUz": "2. Oturum Xaritasi · 25 ball",
+          "badgeRu": "Карта 2-й сессии · 25 баллов",
+          "title": "60 daqiqa = 20 daq (1-vazifa) + 40 daq (2-vazifa)",
+          "titleRu": "60 мин = 20 мин (Задание 1) + 40 мин (Задание 2)",
+          "turkishText": "1. Bölüm: ≥125 kelime (Dilekçe / E-posta / Grafik) · 20 dk  |  2. Bölüm: ≥200 kelime (Kompozisyon) · 40 dk",
+          "uzExplanation": "1-vazifaga 20 daqiqadan ortiq vaqt sarflamang! 1-vazifada maqsadga aniq yetib (135–155 so‘z), asosiy kuchni 2-vazifa argumentativ essesiga (220–260 so‘z) yo‘naltiring.",
+          "ruExplanation": "Не тратьте больше 20 минут на 1-е задание (оптимально 135–155 слов), чтобы спокойно раскрыть 2-е эссе (220–260 слов)."
+        },
+        {
+          "kind": "vocab",
+          "badgeUz": "1-vazifa · Dilekçe & Grafik",
+          "badgeRu": "Задание 1 · Заявление и график",
+          "title": "Dilekçe va grafik tahlilining oltin qoliplari",
+          "titleRu": "Золотые формулы заявления и описания графика",
+          "turkishText": "Dilekçe: ... Müdürlüğü'ne / Gereğini saygılarımla arz ederim  |  Grafik: belirgin bir artış / yatay seyir / %... oranında gerileme",
+          "uzExplanation": "Dilekçeda: yuqori o‘ngda sana, markazda muassasa nomi (katta harf yoki bosh harflar), aniq sabab + talab, pastda «Gereğini saygılarımla arz ederim», ism-imzo va manzil bo‘lishi shart.",
+          "ruExplanation": "В dilekçe обязательны адресат, чёткое изложение причины и просьбы, финал «Gereğini saygılarımla arz ederim» и подпись. В графике сравнивайте тренды, а не перечисляйте все цифры."
+        },
+        {
+          "kind": "grammar",
+          "badgeUz": "2-vazifa · 4 Abzatsli Skelet",
+          "badgeRu": "Задание 2 · Каркас из 4 абзацев",
+          "title": "C1 Kompozitsiyasi arxitekturasi (220–260 so‘z)",
+          "titleRu": "Архитектура эссе C1 (220–260 слов)",
+          "turkishText": "1) Giriş (40–50s): kontekst + aniq tezis  →  2) Gelişme 1 (65–80s): 1-dalil + misol  →  3) Gelişme 2 (65–80s): 2-dalil + qarshi fikrga javob  →  4) Sonuç (40–50s): sintez",
+          "uzExplanation": "Qarshi fikrni tan olib, keyin unga munosib javob berish («Her ne kadar ... savunulsa da, uzun vadede ...») yozma ishni darhol C1 mezoniga olib chiqadi!",
+          "ruExplanation": "Уступка и опровержение контраргумента («Her ne kadar ... savunulsa da...») — главный маркер эссе уровня C1."
+        },
+        {
+          "kind": "vocab",
+          "badgeUz": "Bog‘lovchi Zanjir · Cohesion",
+          "badgeRu": "Связность текста · Cohesion",
+          "title": "«Ve / Ama / Çünkü» o‘rniga C1 bog‘lovchilari",
+          "titleRu": "Связки C1 вместо базовых «ve / ama / çünkü»",
+          "turkishText": "Öncelikle · Bunun yanı sıra · Öte yandan · Her ne kadar ... -sa da · Dolayısıyla · Sonuç olarak",
+          "uzExplanation": "Bir xil «ve / ama / çünkü» ni 10 marta takrorlash B1 darajasida qoldiradi; «bunun yanı sıra», «öte yandan», «bu bağlamda», «dolayısıyla» bilan abzatslar bir-biriga silliq ulanadi.",
+          "ruExplanation": "Избегайте повторов «ve / ama / çünkü»; используйте «bunun yanı sıra», «öte yandan», «bu bağlamda», «dolayısıyla» для связности уровня C1."
+        },
+        {
+          "kind": "uzbek_contrast",
+          "badgeUz": "TYS Imlo Tekshiruvi · 5 daqiqa",
+          "badgeRu": "Проверка орфографии TYS",
+          "title": "Eng ko‘p ball yeydigan 3 imlo xatosi",
+          "titleRu": "3 орфографические ошибки, снижающие балл",
+          "turkishText": "1) Bog‘lovchi «de/da» alohida («Ben de»)  |  2) «Her şey / hiç kimse» alohida  |  3) «birçok / birkaç» qo‘shib!",
+          "uzExplanation": "O‘zbek tilida «hamma narsa» ikki so‘z, turkchada ham «her şey» HAMISHA alohida yoziladi! «Birçok» va «birkaç» esa qo‘shib yoziladi; «yalnız» («yanlız» emas) va «yanlış» («yalnış» emas) imlosini tekshiring.",
+          "ruExplanation": "«Her şey» всегда пишется раздельно, «birçok / birkaç» — слитно; проверяйте частые ловушки «yalnız» (не yanlız) и «yanlış» (не yalnış).",
+          "wrongUzbekTransfer": "Herşey çok yanlız ve bende bunu biliyorum. (❌ 3 ta imlo xatosi)",
+          "naturalTurkish": "Her şey çok açık ve ben de bunu biliyorum. (✅)"
+        }
+      ],
+      "grammarLab": {
+        "title": "C1 qarshi fikrga javob qolipi: Her ne kadar ... -sa da, ...",
+        "titleRu": "Конструкция уступки C1: Her ne kadar ... -sa da, ...",
+        "root": "savun",
+        "rootMeaningUz": "himoya qil- / yoqla-",
+        "rootMeaningRu": "отстаивать / защищать тезис",
+        "harmonyType": "2-way",
+        "chain": [
+          {
+            "suffix": "-ul-sa da",
+            "surfaceForm": "savunulsa da",
+            "triggerVowel": "u (kalın) → a",
+            "ruleNoteUz": "Majhul (-ul) + shart (-sa) + alohida yoziladigan «da» bog‘lovchisi: «yoqlansa-da».",
+            "ruleNoteRu": "Пассив (-ul) + условие (-sa) + раздельный союз «da»: «хотя и утверждается».",
+            "meaningUz": "yoqlansa-da / da’vo qilinsa-da",
+            "meaningRu": "хотя и отстаивается"
+          },
+          {
+            "suffix": "Her ne kadar ... + ana cümle",
+            "surfaceForm": "Her ne kadar maliyetli olduğu savunulsa da, uzun vadede kazanç sağlar",
+            "triggerVowel": "concessive frame",
+            "ruleNoteUz": "Qarshi dalilni tan olib, darhol o‘z tezisini ustun qo‘yadigan eng kuchli TYS Yazma qolipidir.",
+            "ruleNoteRu": "Сильнейшая формула TYS Yazma: признаёт контраргумент и переводит фокус на ваш тезис.",
+            "meaningUz": "Garchi qimmatligi da’vo qilinsa-da, uzoq muddatda foyda keltiradi",
+            "meaningRu": "Хотя и утверждается, что это затратно, в долгую это приносит выгоду"
+          }
+        ],
+        "challengePromptUz": "TYS 2-vazifa essesida qarshi fikrni tan olib o‘z fikrini kuchaytirish uchun qaysi qolip imlo va grammatika jihatdan benuqson?",
+        "challengePromptRu": "Какая уступительная фраза для эссе TYS безупречна грамматически и орфографически?",
+        "challengeStem": "___ uzaktan çalışmanın iletişimi zayıflattığı öne sürülse ___, esnek modeller çalışan bağlılığını artırmaktadır.",
+        "challengeOptions": [
+          "Her ne kadar ... de",
+          "Her ne kadar ... te",
+          "Hernekadar ... de",
+          "Her ne kadar ... da"
+        ],
+        "correctOptionIndex": 0,
+        "explanationUz": "1) «Her ne kadar» 3 so‘z alohida yoziladi, 2) bog‘lovchi «de» hech qachon «te» ga aylanmaydi va «sürülse» dagi ingichka «e» ga uyg‘unlashib «de» bo‘ladi!",
+        "explanationRu": "«Her ne kadar» пишется раздельно, а союз «de» согласуется с мягкой «e» и никогда не оглушается в «te»."
+      },
+      "speaking": {
+        "scenario": "Yozma esse rejasini 30 soniyada og‘zaki himoya qilish",
+        "scenarioRu": "Устная защита плана эссе за 30 секунд",
+        "targetPhrase": "Her ne kadar dijital araçlar dikkat dağınıklığına yol açsa da, bilinçli kullanıldığında öğrenme hızını belirgin biçimde artırır.",
+        "pronunciationGuide": "[her ne ka-DAR yol aç-SA da · bi-linç-Lİ kul-la-nıl-dı-ğın-DA ar-tı-RIR]",
+        "meaningUz": "Garchi raqamli vositalar chalg‘ishga sabab bo‘lsa-da, ongli qo‘llanganda o‘rganish tezligini sezilarli oshiradi.",
+        "meaningRu": "Хотя цифровые инструменты и могут отвлекать, при осознанном использовании они заметно ускоряют обучение.",
+        "roleplayPromptTr": "TYS Yazma ikinci bölümde «Yapay zekâ destekli eğitim geleneksel sınıfların yerini alabilir mi?» konusu gelse tezinizi nasıl kurarsınız?",
+        "roleplayPromptUz": "TYS Yazma 2-vazifada «Sun’iy intellektli ta’lim an’anaviy sinflar o‘rnini bosa oladimi?» mavzusi tushsa tezisingizni qanday qurasiz?",
+        "roleplayPromptRu": "Как бы вы сформулировали тезис для 2-го задания TYS на тему «Заменит ли ИИ-обучение традиционные классы?»",
+        "modelReplies": [
+          "Yapay zekânın geleneksel sınıfları tamamen ikame etmeyeceğini, ancak kişiselleştirilmiş alıştırma ve anında geri bildirim yoluyla öğretmenin rolünü güçlendireceğini savunurum.",
+          "Öncelikle iki yaklaşımın üstün yönlerini karşılaştırır, ardından karma eğitim modelinin hem bilimsel verimlilik hem de insani etkileşim açısından en dengeli çözüm olduğunu örneklerim."
+        ],
+        "tipsUz": [
+          "TYS Yazmada «Bence...» ni haddan tashqari ko‘p ishlatmang; uning o‘rniga «Kanımca», «Bu bağlamda», «Görülmektedir ki» kabi akademik shakllarni aralashtiring.",
+          "So‘z sonini hisoblashda har bir qatordagi o‘rtacha so‘z sonini (masalan, 9 so‘z × 24 qator = 216 so‘z) tezda ko‘paytiring."
+        ],
+        "tipsRu": [
+          "Не злоупотребляйте «Bence»; чередуйте с «Kanımca», «Bu bağlamda», «Görülmektedir ki».",
+          "Оценивайте объём быстро: среднее число слов в строке × число строк."
+        ]
+      },
+      "reading": {
+        "title": "TYS 1-vazifa namunasi: Rasmiy dilekçe tuzilmasi",
+        "titleRu": "Образец 1-го задания TYS: официальное заявление (dilekçe)",
+        "passageTr": "14.05.2026\nİSTANBUL ÜNİVERSİTESİ YABANCI DİLLER YÜKSEKOKULU MÜDÜRLÜĞÜNE\n\nKurumunuzun 2025–2026 bahar dönemi C1 Türkçe hazırlık sınıfında 20260418 numaralı öğrenci olarak öğrenim görmekteyim. Ailevi bir sağlık mazereti nedeniyle 18–20 Mayıs 2026 tarihleri arasında yapılacak olan dönem içi değerlendirme oturumuna katılamayacağım. Hastane raporum işbu dilekçe ekinde sunulmaktadır.\n\nBelirtilen mazeretim göz önünde bulundurularak tarafıma telafi sınavı hakkı tanınması hususunda gereğini saygılarımla arz ederim.\n\nSardor Karimov\nEk: Sağlık Raporu (1 sayfa)\nİletişim: Kadıköy / İstanbul",
+        "question": {
+          "id": "q_tr_tys_02_read",
+          "skillDomain": "tys",
+          "questionType": "multiple_choice",
+          "difficulty": "medium",
+          "text": "Yuqoridagi dilekçeda rasmiy hujjat me’yorlariga muvofiq QAYSI asosiy unsur talabani qo‘shimcha imtihonga (telafi sınavı) haqli ekanini hujjatli asoslamoqda?",
+          "textRu": "Какой элемент официального заявления документально обосновывает право студента на пересдачу (telafi sınavı)?",
+          "options": [
+            "Ilova sifatida ko‘rsatilgan va taqdim etilgan shifoxona ma’lumotnomasi (Ek: Sağlık Raporu)",
+            "Talabaning yashash tumani (Kadıköy / İstanbul)",
+            "Bahorgi semestr boshlanish sanasi",
+            "Guruhdagi boshqa talabalarning imzosi"
+          ],
+          "correctIndex": 0,
+          "explanation": "Dilekçeda uzrli sababni tasdiqlovchi rasmiy ilova («Hastane raporum işbu dilekçe ekinde sunulmaktadır» va «Ek: Sağlık Raporu») asosiy dalil hisoblanadi.",
+          "explanationRu": "Официальным основанием служит медицинская справка, указанная в тексте и приложении («Ek: Sağlık Raporu»).",
+          "explanations": [
+            "To‘g‘ri! Rasmiy arizada ilova (Ek) ko‘rsatilishi va matnda qayd etilishi TYS 1-vazifasida yuqori ball beradi.",
+            "Manzil aloqa ma’lumoti bo‘lib, uzrli sabab dalili emas.",
+            "Semestr boshlanish sanasi matnda berilmagan.",
+            "Boshqa talabalarning imzosi tilga olinmagan."
+          ]
+        }
+      },
+      "writing": {
+        "question": {
+          "id": "q_tr_tys_02_write",
+          "skillDomain": "tys",
+          "questionType": "writing_prompt",
+          "evaluationMode": "self_assessed",
+          "difficulty": "hard",
+          "text": "TYS 2. Oturum · 2-vazifa (Kompozitsiya, ≥200 so‘z, 40 daq): «Büyük kentlerde bireysel otomobil kullanımının sınırlandırılıp toplu taşıma ve bisiklet yollarının yaygınlaştırılması yaşam kalitesini nasıl etkiler?» mavzusida 4 abzatsli (kirish, 2 rivojlantirish + qarshi fikrga javob, xulosa) argumentativ kompozitsiya yozing.",
+          "textRu": "TYS 2-я сессия · Задание 2 (Композиция, ≥200 слов, 40 мин): напишите аргументативное эссе из 4 абзацев о влиянии ограничения личных авто и развития общественного транспорта и велодорожек на качество жизни в мегаполисах.",
+          "contextSnippet": "TYS Yazma mezonlari: ≥200 so‘z · aniq tezis · kamida 2 rivojlantirish dalili + qarshi fikrga javob · C1 bog‘lovchilari (öncelikle, bunun yanı sıra, her ne kadar ... -sa da, dolayısıyla, sonuç olarak).",
+          "options": [],
+          "sampleResponse": "Günümüzde hızla büyüyen metropollerde ulaşım politikaları, kent sakinlerinin hem bedensel sağlığını hem de gündelik zaman yönetimini doğrudan belirlemektedir. Bireysel otomobil kullanımının kademeli olarak sınırlandırılması ve buna paralel biçimde toplu taşıma ile güvenli bisiklet ağlarının yaygınlaştırılması, kısa vadede alışkanlık değişimi gerektirse de uzun vadede kent yaşam kalitesini köklü biçimde yükseltecektir.\n\nÖncelikle çevresel ve sağlık kazanımları göz ardı edilemez. Yoğun otomobil trafiği yalnızca hava kirliliğini ve gürültü düzeyini artırmakla kalmıyor, aynı zamanda hareketsiz bir kent kültürü yaratarak kronik hastalık riskini büyütüyor. Oysa raylı sistemlerin genişletilmesi ve kesintisiz bisiklet yollarının kurulması, karbon salımını belirgin ölçüde azaltırken yurttaşları günlük yaşamın doğal bir parçası olarak fiziksel etkinliğe yönlendiriyor. Nitekim Avrupa ve Türkiye'deki birçok pilot bölgede yayalaştırılan caddelerde hem hava kalitesinin iyileştiği hem de yerel esnafın cirosunun arttığı gözlemlenmiştir.\n\nÖte yandan, bu dönüşümün ekonomik verimliliği yavaşlatacağı ve özellikle merkeze uzak mahallelerde yaşayanları mağdur edeceği yönünde eleştiriler dile getirilmektedir. Her ne kadar yetersiz altyapıyla getirilen ani kısıtlamalar haklı tepkilere yol açsa da, çözüm yasakçılık değil bütüncül planlamadır. Aktarma merkezlerinin çoğaltılması, gece seferlerinin artırılması ve yaşlılar ile engelliler için erişilebilir mikromobilite seçeneklerinin sunulması bu kaygıyı büyük ölçüde ortadan kaldıracaktır.\n\nSonuç olarak, otomobil merkezli kent tasarımından insan odaklı ulaşım düzenine geçmek bir lüks değil, sürdürülebilir bir gelecek için zorunluluktur. Güçlü toplu taşıma yatırımlarıyla desteklenen kademeli düzenlemeler, kentleri daha temiz, daha güvenli ve daha yaşanabilir ortak alanlara dönüştürecektir.",
+          "rubricCriteria": [
+            {
+              "id": "tys_w_volume",
+              "labelUz": "Hajm va tuzilma: ≥200 so‘z, aniq 4 abzats (Giriş, 2 ta Gelişme, Sonuç) to‘liq bajarilgan",
+              "labelRu": "Объём и структура: ≥200 слов, чёткие 4 абзаца (введение, 2 абзаца аргументации, заключение)"
+            },
+            {
+              "id": "tys_w_argument",
+              "labelUz": "Argumentatsiya: aniq tezis, real misol va qarshi fikrga asosli raddiya («Her ne kadar ... -sa da») mavjud",
+              "labelRu": "Аргументация: ясный тезис, конкретный пример и ответ на контраргумент"
+            },
+            {
+              "id": "tys_w_cohesion",
+              "labelUz": "Izchillik va leksika: B2–C1 bog‘lovchilari (öncelikle, oysa, öte yandan, sonuç olarak) va takrorsiz lug‘at",
+              "labelRu": "Связность и лексика: связки уровня B2–C1 и лексическое разнообразие без повторов"
+            },
+            {
+              "id": "tys_w_mechanics",
+              "labelUz": "Til aniqligi: de/da, ki, her şey/birçok imlosi va TDK tinish belgilari to‘g‘ri qo‘llangan",
+              "labelRu": "Грамотность: корректная орфография (de/da, ki, her şey/birçok) и пунктуация TDK"
+            }
+          ],
+          "selfAssessmentNoticeUz": "Ushbu TYS 2-vazifa (≥200 so‘z) namunasi va 4 mezonli rubrika o‘z-o‘zini baholash uchun mo‘ljallangan (rasmiy YEE baholashi emas).",
+          "selfAssessmentNoticeRu": "Образец Задания 2 (≥200 слов) и рубрика из 4 критериев предназначены для самооценки (не является официальной оценкой YEE).",
+          "explanation": "Namuna esse ~225 so‘zdan iborat bo‘lib, aniq tezis, ikki rivojlantirish abzatsi, qarshi fikrga diplomatik javob va sintez xulosasini C1 registrida jamlaydi.",
+          "explanationRu": "Образец содержит ~225 слов и объединяет ясный тезис, два абзаца аргументации с опровержением контраргумента и вывод на уровне C1."
+        }
+      },
+      "uzbekTrap": {
+        "question": {
+          "id": "q_tr_tys_02_trap",
+          "skillDomain": "grammar",
+          "questionType": "error_correction",
+          "difficulty": "hard",
+          "text": "Quyidagi TYS esse jumlasida 3 ta mashhur imlo xatosi (herşey, yanlız, bir çok) uchragan. TDK qoidasiga 100% mos variantni tanlang:",
+          "textRu": "Исправьте 3 частые орфографические ошибки TYS (herşey, yanlız, bir çok):",
+          "sentenceWithError": "Herşey yanlız teoride değil, bir çok uygulamada da kanıtlandı.",
+          "options": [
+            "Her şey yalnızca teoride değil, birçok uygulamada da kanıtlandı.",
+            "Herşey yalnızca teoride değil, birçok uygulamada da kanıtlandı.",
+            "Her şey yanlız teoride değil, bir çok uygulamada da kanıtlandı.",
+            "Her şey yalnızca teoride değil, birçok uygulamada ta kanıtlandı."
+          ],
+          "correctIndex": 0,
+          "explanation": "1) «Her şey» alohida, 2) «yalnız / yalnızca» (l-n tartibida!), 3) «birçok» qo‘shib yoziladi, 4) bog‘lovchi «da» alohida va «ta» ga aylanmaydi.",
+          "explanationRu": "1) «Her şey» раздельно, 2) «yalnızca» (через l-n), 3) «birçok» слитно, 4) союз «da» не оглушается.",
+          "explanations": [
+            "To‘g‘ri! Barcha 3 imlo qoidasi va «da» bog‘lovchisi mukammal.",
+            "«Herşey» qo‘shib yozilgani imlo me’yoriga zid.",
+            "«yanlız» va «bir çok» ning ikkalasi ham imlo qoidasini buzadi.",
+            "Bog‘lovchi «da» hech qachon «ta» bo‘lib yozilmaydi."
+          ]
+        }
+      },
+      "flashcards": [
+        {
+          "id": "fc_tr_tys_02_1",
+          "front": "Dilekçe",
+          "ipa": "[di-lek-ÇE]",
+          "partOfSpeech": "isim",
+          "backUz": "Rasmiy ariza / murojaatnoma (TYS Yazma 1-vazifa)",
+          "backRu": "Официальное заявление / прошение (Задание 1 TYS)",
+          "example": "Mazeret sınavı için öğrenci işlerine dilekçe verdim.",
+          "exampleUz": "Uzrli imtihon uchun talabalar bo‘limiga rasmiy ariza topshirdim.",
+          "exampleRu": "Я подал официальное заявление в деканат для пересдачи."
+        },
+        {
+          "id": "fc_tr_tys_02_2",
+          "front": "Her ne kadar ... -sa da",
+          "ipa": "[her ne ka-DAR ... sa da]",
+          "partOfSpeech": "bağlaç kalıbı",
+          "backUz": "Garchi ... bo‘lsa-da (qarshi fikrni tan olish qolipi)",
+          "backRu": "Хотя и ... / как бы ни ... (конструкция уступки)",
+          "example": "Her ne kadar zaman kısıtlı olsa da planlı çalışma başarı getirir.",
+          "exampleUz": "Garchi vaqt cheklangan bo‘lsa-da, rejali mehnat muvaffaqiyat keltiradi.",
+          "exampleRu": "Хотя время и ограничено, планомерная работа приносит успех."
+        },
+        {
+          "id": "fc_tr_tys_02_3",
+          "front": "Bunun yanı sıra",
+          "ipa": "[bu-NUN ya-NI sı-RA]",
+          "partOfSpeech": "bağlaç öbeği",
+          "backUz": "Bundan tashqari / shu bilan birga (C1 bog‘lovchi)",
+          "backRu": "Наряду с этим / кроме того (связка C1)",
+          "example": "Bunun yanı sıra yerel üreticiler de desteklenmelidir.",
+          "exampleUz": "Shu bilan birga mahalliy ishlab chiqaruvchilar ham qo‘llab-quvvatlanishi kerak.",
+          "exampleRu": "Наряду с этим следует поддержать и местных производителей."
+        },
+        {
+          "id": "fc_tr_tys_02_4",
+          "front": "Öte yandan",
+          "ipa": "[ö-TE yan-DAN]",
+          "partOfSpeech": "bağlaç öbeği",
+          "backUz": "Boshqa tomondan (2-nuqtai nazarga o‘tish)",
+          "backRu": "С другой стороны (переход к контраргументу)",
+          "example": "Öte yandan, denetimsiz büyüme çevreye zarar verebilir.",
+          "exampleUz": "Boshqa tomondan, nazoratsiz o‘sish atrof-muhitga zarar yetkazishi mumkin.",
+          "exampleRu": "С другой стороны, бесконтрольный рост способен навредить экологии."
+        }
+      ],
+      "masteryQuestions": [
+        {
+          "id": "q_tr_tys_02_m1",
+          "skillDomain": "tys",
+          "questionType": "multiple_choice",
+          "difficulty": "medium",
+          "text": "2025–2026 TYS 2. Oturum (Yazma) dagi 2 ta vazifaning rasmiy minimal so‘z va vaqt taqsimoti qaysi variantda aniq berilgan?",
+          "textRu": "Какой вариант точно отражает минимальный объём и время двух заданий TYS Yazma?",
+          "options": [
+            "1-vazifa: ≥125 so‘z (20 daq, dilekçe/form/grafik) · 2-vazifa: ≥200 so‘z (40 daq, kompozitsiya) — jami 60 daq / 25 ball",
+            "1-vazifa: ≥50 so‘z (10 daq) · 2-vazifa: ≥100 so‘z (50 daq) — jami 60 daq / 50 ball",
+            "Faqat 1 ta ≥350 so‘zlik ilmiy maqola — 90 daqiqa / 25 ball",
+            "1-vazifa: ≥250 so‘z (40 daq) · 2-vazifa: ≥100 so‘z (20 daq) — jami 60 daq / 25 ball"
+          ],
+          "correctIndex": 0,
+          "explanation": "TYS Yazma 60 daqiqa (25 ball): 1. Bölüm ≥125 so‘z (20 daq), 2. Bölüm ≥200 so‘z (40 daq).",
+          "explanationRu": "TYS Yazma (60 мин, 25 б.): Задание 1 — ≥125 слов (20 мин), Задание 2 — ≥200 слов (40 мин).",
+          "explanations": [
+            "To‘g‘ri! 20+40=60 daqiqa, ≥125 va ≥200 so‘z, jami 25 ball.",
+            "So‘z chegarasi va ball qiymati noto‘g‘ri ko‘rsatilgan.",
+            "Yazma 1 ta emas, 2 ta alohida vazifadan iborat.",
+            "1- va 2-vazifalarning so‘z hamda vaqt ko‘rsatkichlari teskari almashtirilgan."
+          ]
+        },
+        {
+          "id": "q_tr_tys_02_m2",
+          "skillDomain": "writing",
+          "questionType": "multiple_choice",
+          "difficulty": "hard",
+          "text": "TYS 1-vazifasida grafik/jadval tahlilini yozishda qaysi yondashuv eng yuqori ball keltiradi?",
+          "textRu": "Какой подход при описании графика в 1-м задании TYS приносит максимальный балл?",
+          "options": [
+            "Umumiy tendensiyani bayon qilib, eng yuqori va eng past ko‘rsatkichlarni solishtirish hamda izchil xulosa chiqarish",
+            "Jadvaldagi har bir raqamni tartib bilan sanab, hech qanday taqqoslash qilmaslik",
+            "Grafikdagi raqamlarga qaramay faqat shaxsiy hikoya yozish",
+            "Matnni 60 so‘z bilan qisqa tugatib, bo‘sh joy qoldirish"
+          ],
+          "correctIndex": 0,
+          "explanation": "Grafik sharhida quruq sanab o‘tish emas, asosiy yo‘nalish (artış, gerileme, yatay seyir) va muhim taqqoslashlar C1 bahosini beradi.",
+          "explanationRu": "Высокую оценку приносит выделение главных трендов и сопоставление ключевых показателей.",
+          "explanations": [
+            "To‘g‘ri! Tendensiya + taqqoslash + qisqa xulosa TYS 1-vazifasining oltin formulasidir.",
+            "Quruq sanab o‘tish tahlil va bog‘lanish mezonidan past ball oladi.",
+            "Vazifadan chetga chiqish mazmun ballini keskin tushiradi.",
+            "≥125 so‘z chegarasidan past matn hajm mezonidan jiddiy ball yo‘qotadi."
+          ]
+        },
+        {
+          "id": "q_tr_tys_02_m3",
+          "skillDomain": "grammar",
+          "questionType": "multiple_choice",
+          "difficulty": "hard",
+          "text": "Qaysi gapda «de/da» bog‘lovchisi va «-de/-da/-te/-ta» o‘rin-payt kelishigi imlosi to‘liq to‘g‘ri?",
+          "textRu": "В каком предложении правописание союза «de/da» и местного падежа «-de/-da/-te/-ta» полностью верно?",
+          "options": [
+            "Bu raporda da belirtildiği gibi, büyük kentlerde de yeşil alan ihtiyacı artmaktadır.",
+            "Bu rapordada belirtildiği gibi, büyük kentlerdede yeşil alan ihtiyacı artmaktadır.",
+            "Bu raporda ta belirtildiği gibi, büyük kentler de yeşil alan ihtiyacı artmaktadır.",
+            "Bu rapor da da belirtildiği gibi, büyük kentlerde de yeşil alan ihtiyacı artmaktadır."
+          ],
+          "correctIndex": 0,
+          "explanation": "«rapor-da» (kelishik, qo‘shib) + «da» (bog‘lovchi, alohida); «kentler-de» (kelishik, qo‘shib) + «de» (bog‘lovchi, alohida)!",
+          "explanationRu": "Падежные «-da/-de» пишутся слитно (raporda, kentlerde), а союз «da/de» — раздельно.",
+          "explanations": [
+            "To‘g‘ri! Har ikki juftlikda kelishik qo‘shib, bog‘lovchi alohida yozilgan.",
+            "Bog‘lovchilar so‘zga qo‘shib yozib yuborilgan.",
+            "Bog‘lovchi «ta» ga aylanmaydi va «kentler de» kelishiksiz qolgan.",
+            "«rapor da» da o‘rin-payt kelishigi ajratib yuborilgan."
+          ]
+        }
+      ],
+      "reinforcement": {
+        "id": "q_tr_tys_02_reinf",
+        "skillDomain": "writing",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Mustahkamlash: Grafikda 2020–2025-yillar oralig‘ida ko‘rsatkich deyarli o‘zgarmay bir tekisda turganini turkchada qanday ifodalaysiz?",
+        "textRu": "Закрепление: как описать по-турецки стабильный, почти не меняющийся показатель на графике?",
+        "options": [
+          "yatay bir seyir izlemiştir",
+          "keskin bir sıçrama yapmıştır",
+          "ani bir çöküş yaşamıştır",
+          "yarı yarıya gerilemiştir"
+        ],
+        "correctIndex": 0,
+        "explanation": "«Yatay seyir izlemek» (gorizontal chiziqda ketmoq / barqaror qolmoq) — turk iqtisodiy va grafik tahlilining eng professional iborasidir.",
+        "explanationRu": "«Yatay seyir izlemek» означает «оставаться на стабильном/ровном уровне».",
+        "explanations": [
+          "To‘g‘ri! Barqaror o‘zgarmas chiziq = yatay seyir.",
+          "Keskin sakrash (keskin o‘sish) ma’nosida.",
+          "To‘satdan qulash (keskin pasayish) ma’nosida.",
+          "Ikki baravar pasayish ma’nosida."
+        ]
+      },
+      "falseFriends": [
+        {
+          "turkish": "yanlış / yalnız",
+          "turkishMeaningUz": "yanlış = xato · yalnız = yolg‘iz / faqat",
+          "turkishMeaningRu": "yanlış = ошибочный · yalnız = одинокий / только",
+          "uzbekLookalike": "yolg‘iz / yanglish",
+          "uzbekMeaning": "TYS yozma ishida «l» va «n» o‘rnini almashtirish eng ko‘p uchraydigan imlo tuzog‘i",
+          "exampleTr": "Yalnız kalınca yanlış kararını fark etti."
+        }
+      ],
+      "culturalNoteUz": "TYS 2. Oturumda husnixat (o‘qilishi oson qo‘l yozuvi) va abzatslarni aniq xatboshidan boshlash ekspertlarning matn tuzilmasini tez baholashiga katta yordam beradi.",
+      "culturalNoteRu": "На 2-й сессии TYS разборчивый почерк и чёткое визуальное выделение абзацев существенно помогают экзаменаторам оценить структуру текста.",
+      "reviewStatus": "published"
+    },
+    {
+      "id": "lesson_tr_tys_03",
+      "skillId": "skill_tr_speaking",
+      "skillDomain": "tys",
+      "cefrLevel": "C1",
+      "estimatedMinutes": 15,
+      "episodeTitle": "3-qism · TYS 3. Oturum: Konuşma (Bağımsız + Karşılıklı)",
+      "title": "TYS 3. Oturum — Konuşma: Bağımsız (5 daq) va Karşılıklı (7 savol / 10 daq)",
+      "titleRu": "TYS 3-я сессия — Konuşma: монолог Bağımsız (5 мин) и интервью Karşılıklı (7 вопр. / 10 мин)",
+      "summary": "8 vazifali 15 daqiqalik Konuşma sessiyasida 5 daqiqalik mustaqil monologni tuzish, 7 savollik intervyuda to‘xtab qolmasdan fikrni kengaytirish va to‘ldiruvchi ko‘priklar.",
+      "summaryRu": "Структура 15-минутной сессии Konuşma (8 заданий): 5-минутный независимый монолог и 7 вопросов интервью без пауз и заминок.",
+      "canDoUz": "TYS 3. Oturumda 5 daqiqalik Bağımsız Konuşma monologini izchil tuzib, 7 savollik Karşılıklı Konuşma intervyusida tabiiy va dalilli javob bera olaman.",
+      "canDoRu": "Могу уверенно построить 5-минутный монолог Bağımsız Konuşma и аргументированно ответить на 7 вопросов интервью Karşılıklı Konuşma.",
+      "sceneVisualId": "scene_tys_exam",
+      "sceneVisualAltUz": "TYS og‘zaki imtihon simulyatsiyasi: suhbat stoli, mavzu kartasi va vaqt ko‘rsatkichi.",
+      "sceneVisualAltRu": "Симуляция устного экзамена TYS: стол собеседования, карточка темы и таймер.",
+      "hookUz": "TYS 3. Oturum atigi 15 daqiqa davom etadi, ammo 100 balldan 25 ballini beradi! 1 ta Bağımsız Konuşma (5 daq) + 7 ta Karşılıklı Konuşma savoli (10 daq) da hayajondan qotib qolmaslikning siri — tayyor og‘zaki ko‘priklar!",
+      "hookRu": "3-я сессия TYS длится всего ~15 минут, но приносит 25 баллов из 100! Секрет уверенности в 5-минутном монологе и 7 вопросах интервью — готовые речевые мостики.",
+      "dialogueAudioId": "audio_tr_tys_03",
+      "dialogueLines": [
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Hoş geldiniz. Üçüncü oturumun ilk bölümü Bağımsız Konuşma: seçtiğiniz konu üzerinde yaklaşık beş dakika boyunca düşüncelerinizi derli toplu aktarmanızı bekliyoruz.",
+          "uz": "Xush kelibsiz. Uchinchi sessiyaning birinchi qismi — Bağımsız Konuşma: tanlagan mavzuingiz bo‘yicha taxminan 5 daqiqa davomida fikrlaringizni tartibli bayon qilishingizni kutamiz.",
+          "ru": "Добро пожаловать. Первая часть 3-й сессии — Bağımsız Konuşma: просим вас связно изложить свои мысли по выбранной теме примерно за 5 минут."
+        },
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "Teşekkür ederim. Öncelikle konuyu genel hatlarıyla tanımlamak, ardından iki somut örnek üzerinden olumlu ve olumsuz yönlerini değerlendirmek istiyorum.",
+          "uz": "Rahmat. Avvalo mavzuni umumiy chizgilari bilan ta’riflab, so‘ngra ikkita aniq misol asosida ijobiy va salbiy jihatlarini baholamoqchiman.",
+          "ru": "Спасибо. Сначала я бы хотел очертить тему в общих чертах, а затем на двух конкретных примерах оценить её плюсы и минусы."
+        },
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Güzel bir yapı. İkinci bölüm olan Karşılıklı Konuşmada ise on dakika içinde yedi soru yönelteceğiz; kısa «evet/hayır» yerine gerekçeli yanıtlar vermeniz önemli.",
+          "uz": "Ajoyib struktura. Ikkinchi qism — Karşılıklı Konuşma da esa 10 daqiqa ichida 7 ta savol beramiz; qisqa «ha/yo‘q» o‘rniga asoslangan javoblar berishingiz muhim.",
+          "ru": "Отличная структура. Во второй части — Karşılıklı Konuşma — за 10 минут мы зададим 7 вопросов; важно давать развёрнутые обоснованные ответы, а не «да/нет»."
+        },
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "Anladım; bir soruyu tam duyamazsam ya da düşünmek için birkaç saniyeye ihtiyaç duyarsam doğal Türkçe ifadelerle zaman kazanabilirim, değil mi?",
+          "uz": "Tushundim; biror savolni yaxshi eshitmay qolsam yoki o‘ylash uchun bir necha soniya kerak bo‘lsa, tabiiy turkcha iboralar bilan vaqt yutishim mumkin, shundaymi?",
+          "ru": "Понял; если я не расслышу вопрос или мне понадобится пара секунд на размышление, я могу выиграть время естественными турецкими фразами, верно?"
+        },
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Kesinlikle! «Affedersiniz, soruyu yeniden ifade edebilir misiniz?» veya «İlginç bir soru, ilk aklıma gelen...» gibi doğal köprüler iletişimsel yetkinliğin göstergesidir.",
+          "uz": "Albatta! «Kechirasiz, savolni qayta ifodalay olasizmi?» yoki «Qiziq savol, birinchi xayolimga kelgani...» kabi tabiiy ko‘priklar kommunikativ mahorat belgisidir.",
+          "ru": "Безусловно! Естественные связки вроде «Affedersiniz, soruyu yeniden ifade edebilir misiniz?» или «İlginç bir soru, ilk aklıma gelen...» показывают высокий уровень коммуникации."
+        }
+      ],
+      "carousel": [
+        {
+          "kind": "hook",
+          "badgeUz": "3. Oturum Xaritasi · 25 ball",
+          "badgeRu": "Карта 3-й сессии · 25 баллов",
+          "title": "8 vazifa · ~15 daqiqa (1 Monolog + 7 Intervyu)",
+          "titleRu": "8 заданий · ~15 мин (1 монолог + 7 вопросов)",
+          "turkishText": "1) Bağımsız Konuşma (~5 dk): mustaqil monolog  |  2) Karşılıklı Konuşma (~10 dk): 7 savollik intervyu",
+          "uzExplanation": "Konuşma sessiyasida 4 mezon baholanadi: ravonlik (akıcılık), leksik-grammatik boylik, talaffuz tushunarliligi (anlaşılırlık — aksent uchun ball ayirilmaydi!) va mavzuni chuqur yoritish.",
+          "ruExplanation": "Оцениваются 4 критерия: беглость, лексико-грамматическое разнообразие, понятность произношения (акцент не штрафуется, если речь ясна) и глубина раскрытия темы."
+        },
+        {
+          "kind": "vocab",
+          "badgeUz": "Bağımsız Konuşma · 5 daq",
+          "badgeRu": "Bağımsız Konuşma · 5 мин",
+          "title": "5 daqiqalik monologning 4 bosqichli formulasi",
+          "titleRu": "4-шаговая формула 5-минутного монолога",
+          "turkishText": "1) Giriş (30s): «Bugün ... konusuna değinmek istiyorum» → 2) 2 Dalil + Misol (3 daq) → 3) Qarshi nuqta (1 daq) → 4) Yakun (30s): «Toparlamak gerekirse...»",
+          "uzExplanation": "Monologda «nima deyishimni bilmay qoldim» holatiga tushmaslik uchun mavzuni 3 qatlamda kengaytiring: Shaxsiy tajriba → Jamiyat/Turkiya-O‘zbekiston qiyosi → Kelajak bashorati.",
+          "ruExplanation": "Чтобы уверенно заполнить 5 минут без «воды», раскрывайте тему в 3 слоях: личный опыт → общество / сравнение стран → прогноз на будущее."
+        },
+        {
+          "kind": "vocab",
+          "badgeUz": "Karşılıklı Konuşma · 7 Savol",
+          "badgeRu": "Karşılıklı Konuşma · 7 вопросов",
+          "title": "7 savollik intervyuda 3-qadamli javob (P-E-E)",
+          "titleRu": "Формула ответа в интервью (Позиция — Причина — Пример)",
+          "turkishText": "Pozitsiya («Bana göre...») → Sabab («Çünkü / Zira...») → Misol («Örneğin geçen yıl...»)",
+          "uzExplanation": "Har bir intervyu savoliga 45–75 soniya atrofida 3–5 ta to‘liq gap bilan javob bering. «Evet, katılıyorum» deb to‘xtab qolish B2/C1 ballini keskin pasaytiradi.",
+          "ruExplanation": "Отвечайте на каждый из 7 вопросов примерно 45–75 секунд (3–5 полных предложений): тезис + обоснование + конкретный пример."
+        },
+        {
+          "kind": "grammar",
+          "badgeUz": "Tabiiy Pauza Ko‘priklari",
+          "badgeRu": "Естественные речевые связки",
+          "title": "O‘ylanib qolganda jim qolish o‘rniga tabiiy ko‘priklar",
+          "titleRu": "Что говорить вместо долгого молчания",
+          "turkishText": "Doğrusunu söylemek gerekirse... · Şöyle ki... · İlk aklıma gelen... · Başka bir açıdan bakarsak... · Toparlamak gerekirse...",
+          "uzExplanation": "«Eee... ııı...» o‘rniga «Doğrusunu söylemek gerekirse...» (Rostini aytganda...) yoki «Bu noktada şunu eklemek isterim...» deb 3 soniya fikr to‘plang — bu ona tili darajasidagi tabiiy strategiyadir!",
+          "ruExplanation": "Вместо «эээ...» используйте естественные связки «Doğrusunu söylemek gerekirse...», «Başka bir açıdan bakarsak...» — они дают время подумать и звучат нативно."
+        },
+        {
+          "kind": "uzbek_contrast",
+          "badgeUz": "Talaffuz & Intonatsiya",
+          "badgeRu": "Произношение и интонация",
+          "title": "Aksent emas, TUSHUNARLILIK va URG‘U muhim!",
+          "titleRu": "Важна понятность и ударение, а не отсутствие акцента",
+          "turkishText": "Anlaşılırlık > Aksansızlık  |  Diqqat: «ö/ü/ı» unlilarini va «çalışmak / düşünmek» false-friendlarini aniq ayting!",
+          "uzExplanation": "O‘zbekcha yengil aksent TYS da muammo emas! Eng muhimi — so‘z ma’nosini o‘zgartiradigan «ı/i», «o/ö», «u/ü» unlilari va false-friendlarni (masalan, «anlamak» o‘rniga «düşünmek» demaslik) aniq saqlashdir.",
+          "ruExplanation": "Лёгкий акцент не снижает балл на TYS; главное — чёткое различение смыслоразличительных гласных (ı/i, o/ö, u/ü) и отсутствие ложных друзей переводчика.",
+          "wrongUzbekTransfer": "Sizi çok iyi düşündüm, hazır cevap vereyim. (❌ 2 ta false friend)",
+          "naturalTurkish": "Sorunuzu çok iyi anladım, şimdi yanıtlayayım. (✅)"
+        }
+      ],
+      "grammarLab": {
+        "title": "Og‘zaki monolog ko‘prigi: toparla- + -mak gerekirse / söyle- + -mek gerekirse",
+        "titleRu": "Устная связка монолога: toparlamak gerekirse / söylemek gerekirse",
+        "root": "toparla",
+        "rootMeaningUz": "jamla- / yakunla-",
+        "rootMeaningRu": "обобщить / подвести итог",
+        "harmonyType": "2-way",
+        "chain": [
+          {
+            "suffix": "-mak",
+            "surfaceForm": "toparlamak",
+            "triggerVowel": "a (kalın)",
+            "ruleNoteUz": "Harakat nomi (masdar): jamlamoq.",
+            "ruleNoteRu": "Инфинитив: подвести итог.",
+            "meaningUz": "jamlamoq / xulosalamoq",
+            "meaningRu": "подытожить"
+          },
+          {
+            "suffix": "+ gerekirse",
+            "surfaceForm": "Toparlamak gerekirse",
+            "triggerVowel": "conditional framing",
+            "ruleNoteUz": "«Gerekirse» (kerak bo‘lsa) bilan birikib monologni chiroyli yakunlovchi C1 nutq ko‘prigini hosil qiladi.",
+            "ruleNoteRu": "С «gerekirse» образует изящную связку для завершения монолога уровня C1.",
+            "meaningUz": "Xulosa qilib jamlash kerak bo‘lsa...",
+            "meaningRu": "Если подвести итог..."
+          }
+        ],
+        "challengePromptUz": "5 daqiqalik Bağımsız Konuşma monologini yakunlashda qaysi kirish iborasi eng tabiiy va C1 darajasiga mos?",
+        "challengePromptRu": "Какая вводная фраза лучше всего подходит для завершения 5-минутного монолога Bağımsız Konuşma?",
+        "challengeStem": "___, bu konu yalnızca bireysel değil toplumsal bir sorumluluktur.",
+        "challengeOptions": [
+          "Toparlamak gerekirse",
+          "Hoş bulduk",
+          "Merhamet ederseniz",
+          "Gereğini rica ederim"
+        ],
+        "correctOptionIndex": 0,
+        "explanationUz": "«Toparlamak gerekirse» (Xulosa qilib jamlaganda) og‘zaki nutq yakunining eng tabiiy C1 ko‘prigidir.",
+        "explanationRu": "«Toparlamak gerekirse» — естественная связка для подведения итога в устном монологе."
+      },
+      "speaking": {
+        "scenario": "TYS 3. Oturum Bağımsız Konuşma ochilish va 2-qism intervyu javobi",
+        "scenarioRu": "Вступление в Bağımsız Konuşma и развёрнутый ответ на вопрос интервью",
+        "targetPhrase": "Doğrusunu söylemek gerekirse bu konu iki boyutlu; toparlamak gerekirse dengeli bir yaklaşım en sağlıklı çözümdür.",
+        "pronunciationGuide": "[doğ-ru-su-NU söy-le-MEK ge-re-kir-SE · to-par-la-MAK ge-re-kir-SE]",
+        "meaningUz": "Rostini aytganda bu masala ikki qirrali; xulosa qilib jamlaganda muvozanatli yondashuv eng sog‘lom yechimdir.",
+        "meaningRu": "По правде говоря, этот вопрос двусторонний; если подвести итог, сбалансированный подход — самое здоровое решение.",
+        "roleplayPromptTr": "Karşılıklı Konuşma (Soru 4/7): Sizce gençler yabancı dil öğrenirken yurt dışında yaşamak zorunda mı, yoksa kendi ülkelerinde de C1 seviyesine ulaşabilirler mi?",
+        "roleplayPromptUz": "Karşılıklı Konuşma (4/7-savol): Sizningcha yoshlar chet tilini o‘rganishda xorijda yashashi shartmi yoki o‘z yurtida ham C1 darajasiga chiqa oladimi?",
+        "roleplayPromptRu": "Интервью (Вопрос 4/7): Должна ли молодёжь жить за границей, чтобы выучить язык, или уровня C1 можно достичь и у себя в стране?",
+        "modelReplies": [
+          "İlginç bir soru; bana göre yurt dışında yaşamak büyük bir avantaj sağlasa da zorunlu değil. Çünkü bugün dijital kaynaklar, canlı ses kayıtları ve düzenli konuşma pratiğiyle kendi ülkemizde de C1 düzeyine ulaşmak mümkün. Örneğin benim birçok arkadaşım hiç yurt dışına çıkmadan akademik Türkçe okuyor ve sunum yapıyor.",
+          "Doğrusunu söylemek gerekirse belirleyici olan coğrafya değil, dile günlük maruz kalma disiplinidir. Yurt dışında yaşayıp yalnızca kendi ana dilini konuşanlar ilerleyemezken, kendi ülkesinde her gün dinleme ve konuşma pratiği yapanlar çok hızlı yol alıyor."
+        ],
+        "tipsUz": [
+          "Intervyu savolini tushunmay qolsangiz sarosimaga tushmang: «Affedersiniz, soruyu bir kez daha alabilir miyim?» deyish mutlaqo ruxsat etilgan.",
+          "Har javobda kamida 1 ta aniq hayotiy misol («Örneğin...») keltiring — bu ravonlik va lug‘at ballini oshiradi."
+        ],
+        "tipsRu": [
+          "Если вы не расслышали вопрос, спокойно попросите повторить: «Affedersiniz, soruyu bir kez daha alabilir miyim?».",
+          "Подкрепляйте каждый ответ конкретным примером («Örneğin...») для повышения балла за беглость."
+        ]
+      },
+      "reading": {
+        "title": "TYS 3. Oturum Bağımsız Konuşma mavzu kartasi namunasi",
+        "titleRu": "Образец карточки темы для TYS Bağımsız Konuşma",
+        "passageTr": "BAĞIMSIZ KONUŞMA KARTI — Konu: «Gönüllülük ve Toplumsal Dayanışma»\nYönerge: Aşağıdaki alt başlıkları da göz önünde bulundurarak yaklaşık 5 dakikalık akıcı bir konuşma yapınız.\n• Gençlerin gönüllü faaliyetlere katılımı neden önemlidir?\n• Kendi çevrenizde veya ülkenizde tanık olduğunuz bir dayanışma örneğini anlatınız.\n• Gönüllülük kültürünü yaygınlaştırmak için okullar ve belediyeler neler yapabilir?",
+        "question": {
+          "id": "q_tr_tys_03_read",
+          "skillDomain": "tys",
+          "questionType": "multiple_choice",
+          "difficulty": "medium",
+          "text": "Yuqoridagi Bağımsız Konuşma kartasidan maksimal ball olish uchun nomzod 5 daqiqalik monologda nima qilishi kerak?",
+          "textRu": "Что должен сделать кандидат на 5-минутном монологе по данной карточке для максимального балла?",
+          "options": [
+            "Uchala yo‘naltiruvchi bandni ham (ahamiyat + shaxsiy/mahalliy misol + maktab va hokimiyat takliflari) izchil bog‘lovchilar bilan yoritish",
+            "Faqat birinchi savolga 1 daqiqada javob berib monologni to‘xtatish",
+            "Kartadagi yo‘naltiruvchi bandlarga qaramay butunlay boshqa mavzuda gapirish",
+            "Barcha gaplarni qog‘ozga to‘liq yozib olib, ko‘zini ko‘tarmay o‘qib berish"
+          ],
+          "correctIndex": 0,
+          "explanation": "Kartadagi 3 ta alt başlık (yo‘naltiruvchi band) nomzodga 5 daqiqalik nutq rejasini beradi — uchalasini ham tabiiy o‘tishlar bilan yoritish mazmun va izchillikdan to‘liq ball keltiradi.",
+          "explanationRu": "Три подпункта карточки задают готовую структуру 5-минутного монолога; раскрытие всех трёх пунктов со связками даёт максимальный балл.",
+          "explanations": [
+            "To‘g‘ri! Uchala bandni izchil yoritish + misol + yakun C1 monolog standartidir.",
+            "1 daqiqalik qisqa javob Bağımsız Konuşma vaqt va mazmun talabini bajarmaydi.",
+            "Mavzudan chetga chiqish mazmun ballini keskin kamaytiradi.",
+            "Qog‘ozdan o‘qish emas, qisqa kalit so‘zlarga tayanib jonli gapirish baholanadi."
+          ]
+        }
+      },
+      "writing": {
+        "question": {
+          "id": "q_tr_tys_03_write",
+          "skillDomain": "tys",
+          "questionType": "sentence_order",
+          "difficulty": "medium",
+          "text": "Intervyuda tushunmagan savolni xushmuomalalik bilan qayta so‘rash gapini to‘g‘ri tartibda yig‘ing:",
+          "textRu": "Соберите вежливую фразу для переспроса вопроса на интервью TYS:",
+          "orderedTokens": ["Affedersiniz,", "soruyu", "yeniden", "ifade", "edebilir", "misiniz?"],
+          "acceptedAnswers": ["Affedersiniz, soruyu yeniden ifade edebilir misiniz?", "Affedersiniz soruyu yeniden ifade edebilir misiniz"],
+          "explanation": "«Affedersiniz, soruyu yeniden ifade edebilir misiniz?» — TYS intervyusida tushunarsiz savolni madaniy aniqlashtirishning eng tabiiy shakli.",
+          "explanationRu": "«Affedersiniz, soruyu yeniden ifade edebilir misiniz?» — вежливая просьба переформулировать вопрос.",
+          "wrongFeedback": "«Affedersiniz,» bilan boshlang va «edebilir misiniz?» savol shaklini oxiriga qo‘ying.",
+          "wrongFeedbackRu": "Начните с «Affedersiniz,», а вопросительную конструкцию «edebilir misiniz?» поставьте в конце."
+        }
+      },
+      "uzbekTrap": {
+        "question": {
+          "id": "q_tr_tys_03_trap",
+          "skillDomain": "speaking",
+          "questionType": "error_correction",
+          "difficulty": "hard",
+          "text": "TYS intervyusida o‘quvchi «Savolingizni tushundim, hozir fikrimni aytaman» demoqchi bo‘lib ikkita false-friend ishlatib qo‘ydi. To‘g‘ri turkcha variantni tanlang:",
+          "textRu": "Исправьте два ложных друга в ответе кандидата на интервью TYS («Я понял вопрос, сейчас выскажу мнение»):",
+          "sentenceWithError": "Sorunuzu düşündüm, hazır fikrimi anlatacağım.",
+          "options": [
+            "Sorunuzu anladım, şimdi düşüncemi paylaşmak isterim.",
+            "Sorunuzu düşündüm, şimdi fikrimi anlatacağım.",
+            "Sorunuzu anladım, hazır fikrimi anlatacağım.",
+            "Sorunuzu tanıdım, bekâr olarak cevaplayayım."
+          ],
+          "correctIndex": 0,
+          "explanation": "1) «Tushundim» = «anladım» («düşündüm» = o‘yladim), 2) «Hozir» = «şimdi» («hazır» = tayyor), 3) «düşüncemi paylaşmak isterim» intervyu uchun juda tabiiy C1 qolipi.",
+          "explanationRu": "1) «Понял» = «anladım» (не düşündüm), 2) «сейчас» = «şimdi» (не hazır).",
+          "explanations": [
+            "To‘g‘ri! Ikkala false-friend tuzatilgan va yuksak intervyu uslubida ifodalangan.",
+            "«Sorunuzu düşündüm» = savolingizni o‘yladim (tushundim emas).",
+            "«Hazır» = tayyor, «hozir» emas.",
+            "«Tanıdım» va «bekâr» mutlaqo boshqa ma’noda."
+          ]
+        }
+      },
+      "flashcards": [
+        {
+          "id": "fc_tr_tys_03_1",
+          "front": "Bağımsız Konuşma",
+          "ipa": "[ba-ğım-SIZ ko-nuş-MA]",
+          "partOfSpeech": "sınav terimi",
+          "backUz": "Mustaqil nutq (TYS 3. Oturum, 1-qism, ~5 daq monolog)",
+          "backRu": "Независимый монолог (TYS 3-я сессия, часть 1, ~5 мин)",
+          "example": "Bağımsız konuşmada giriş, gelişme ve sonuç dengeli olmalıdır.",
+          "exampleUz": "Mustaqil nutqda kirish, rivojlantirish va xulosa muvozanatli bo‘lishi kerak.",
+          "exampleRu": "В независимом монологе введение, основная часть и вывод должны быть сбалансированы."
+        },
+        {
+          "id": "fc_tr_tys_03_2",
+          "front": "Karşılıklı Konuşma",
+          "ipa": "[kar-şı-lık-LI ko-nuş-MA]",
+          "partOfSpeech": "sınav terimi",
+          "backUz": "O‘zaro suhbat / intervyu (TYS 3. Oturum, 7 savol, ~10 daq)",
+          "backRu": "Диалог / интервью (TYS 3-я сессия, 7 вопросов, ~10 мин)",
+          "example": "Karşılıklı konuşmada her yanıtı bir örnekle destekledim.",
+          "exampleUz": "O‘zaro suhbatda har bir javobni bitta misol bilan mustahkamladim.",
+          "exampleRu": "В интервью я подкреплял каждый ответ конкретным примером."
+        },
+        {
+          "id": "fc_tr_tys_03_3",
+          "front": "Doğrusunu söylemek gerekirse",
+          "ipa": "[doğ-ru-su-NU söy-le-MEK ge-re-kir-SE]",
+          "partOfSpeech": "sözlü köprü",
+          "backUz": "Rostini aytganda (fikr yig‘ish ko‘prigi)",
+          "backRu": "По правде говоря / честно говоря (речевой мостик)",
+          "example": "Doğrusunu söylemek gerekirse bu konuya iki açıdan bakıyorum.",
+          "exampleUz": "Rostini aytganda bu masalaga ikki tomondan qarayman.",
+          "exampleRu": "Честно говоря, я смотрю на этот вопрос с двух сторон."
+        },
+        {
+          "id": "fc_tr_tys_03_4",
+          "front": "Toparlamak gerekirse",
+          "ipa": "[to-par-la-MAK ge-re-kir-SE]",
+          "partOfSpeech": "sözlü köprü",
+          "backUz": "Xulosa qilib jamlaganda (monolog yakuni)",
+          "backRu": "Если подвести итог (завершение монолога)",
+          "example": "Toparlamak gerekirse sürdürülebilir eğitim hepimizin sorumluluğudur.",
+          "exampleUz": "Xulosa qilib jamlaganda barqaror ta’lim barchamizning mas’uliyatimizdir.",
+          "exampleRu": "Если подвести итог, устойчивое образование — наша общая ответственность."
+        }
+      ],
+      "masteryQuestions": [
+        {
+          "id": "q_tr_tys_03_m1",
+          "skillDomain": "tys",
+          "questionType": "multiple_choice",
+          "difficulty": "medium",
+          "text": "2025–2026 TYS 3. Oturum (Konuşma) ning aniq tuzilmasi qaysi?",
+          "textRu": "Какова точная структура 3-й сессии TYS (Konuşma)?",
+          "options": [
+            "Jami 8 vazifa (~15 daq, 25 ball): 1 ta Bağımsız Konuşma (~5 daq) + 7 ta Karşılıklı Konuşma savoli (~10 daq)",
+            "Faqat 2 ta yozma tarjima vazifasi (~30 daq, 25 ball)",
+            "15 daqiqa davomida 2 nomzodning o‘zaro bahsi, yakka monologsiz",
+            "3 ta 10 daqiqalik ilmiy ma’ruza (jami 30 daq, 50 ball)"
+          ],
+          "correctIndex": 0,
+          "explanation": "TYS Konuşma 8 vazifadan (1 ta Bağımsız Konuşma ~5 daq + 7 ta Karşılıklı Konuşma ~10 daq) iborat bo‘lib, jami ~15 daqiqa va 25 ballni tashkil etadi.",
+          "explanationRu": "TYS Konuşma состоит из 8 заданий: 1 монолог (~5 мин) + 7 вопросов интервью (~10 мин), итого ~15 минут и 25 баллов.",
+          "explanations": [
+            "To‘g‘ri! 1 + 7 = 8 vazifa, ~15 daqiqa, 25 ball.",
+            "Konuşma og‘zaki bo‘lim, yozma tarjima emas.",
+            "TYS da albatta yakka Bağımsız Konuşma monologi mavjud.",
+            "Vaqt 15 daqiqa atrofida va vazni 25 ball."
+          ]
+        },
+        {
+          "id": "q_tr_tys_03_m2",
+          "skillDomain": "speaking",
+          "questionType": "conversation_completion",
+          "dialogueContext": [
+            "Sınav Görevlisi (Soru 5/7): Sizce uzaktan çalışma aile içi iletişimi olumlu mu yoksa olumsuz mu etkiliyor?",
+            "Aday: ___"
+          ],
+          "difficulty": "hard",
+          "text": "Karşılıklı Konuşma da B2–C1 bandiga munosib eng kuchli javob qaysi?",
+          "textRu": "Какой ответ в Karşılıklı Konuşma соответствует уровню B2–C1?",
+          "options": [
+            "Açıkçası iki yönlü bir etkisi var: yolda geçen zamanı kazandırdığı için aileye daha fazla vakit kalıyor; ancak iş ile ev sınırı net çizilmezse gerginlik artabiliyor. Örneğin kendi çevremde çalışma saatini netleştiren aileler çok memnun.",
+            "Bence iyi, çünkü evde olmak güzel.",
+            "Evet, olumlu etkiliyor. Başka bir şey söylemek istemiyorum.",
+            "Ben hiç uzaktan çalışmadım, bu yüzden bu soruyu atlayalım."
+          ],
+          "correctIndex": 0,
+          "explanation": "C1 javobi ikki tomonlama tahlil («iki yönlü»), sabab-oqibat («çünkü / ancak») va real hayotiy misolni («Örneğin...») birlashtiradi.",
+          "explanationRu": "Ответ уровня C1 даёт двустороннюю оценку, причинно-следственную связь и конкретный пример.",
+          "explanations": [
+            "To‘g‘ri! Pozitsiya + ikki qirrali dalil + misol = maksimal kommunikativ ball.",
+            "Juda qisqa A1/A2 darajasidagi javob.",
+            "Suhbatni yopib qo‘yadigan quruq javob.",
+            "Savoldan qochish o‘rniga tajriba bo‘lmasa ham kuzatuv yoki faraz orqali fikr bildirish lozim."
+          ]
+        },
+        {
+          "id": "q_tr_tys_03_m3",
+          "skillDomain": "tys",
+          "questionType": "multiple_choice",
+          "difficulty": "medium",
+          "text": "TYS umumiy 100 ballik tizimida B2 va C1 darajalari uchun e’lon qilingan ball oraliqlari qaysi?",
+          "textRu": "Какие диапазоны баллов из 100 соответствуют уровням B2 и C1 в официальной шкале TYS?",
+          "options": [
+            "B2: 46–69 ball · C1: 70–100 ball (har 4 ko‘nikmadan 25 balldan)",
+            "B2: 20–40 ball · C1: 41–60 ball",
+            "B2: 80–89 ball · C1: 90–100 ball",
+            "Faqat Okuma va Yazma hisoblanadi, Konuşma ball bermaydi"
+          ],
+          "correctIndex": 0,
+          "explanation": "4 ta ko‘nikma × 25 ball = 100 ball; e’lon qilingan TYS mezoniga ko‘ra 46–69 ball B2, 70–100 ball C1 darajasiga mos keladi (eslatma: BilimYo‘l mock natijasi faqat taxminiy o‘quv ko‘rsatkichidir).",
+          "explanationRu": "4 навыка × 25 баллов = 100; по шкале TYS 46–69 баллов соответствует B2, 70–100 — C1 (результат пробника BilimYo‘l является ориентировочной оценкой).",
+          "explanations": [
+            "To‘g‘ri! 46–69 (B2) va 70–100 (C1) — TYS ning 4 ko‘nikmali 100 ballik shkalasi.",
+            "Bu oraliqlar haqiqiy TYS shkalasidan ancha past.",
+            "Bu chegaralar haddan tashqari yuqori ko‘rsatilgan.",
+            "Barcha 4 ko‘nikma teng 25 balldan ulushga ega."
+          ]
+        }
+      ],
+      "reinforcement": {
+        "id": "q_tr_tys_03_reinf",
+        "skillDomain": "speaking",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Mustahkamlash: Intervyuda o‘zingizda shaxsiy tajriba bo‘lmagan mavzu (masalan, kosmik turizm) so‘ralganda qanday strategiya eng to‘g‘ri?",
+        "textRu": "Закрепление: какая стратегия верна, если на интервью TYS задали вопрос на тему без вашего личного опыта?",
+        "options": [
+          "Shaxsiy tajriba yo‘qligini tabiiy aytib, o‘qigan maqolalaringiz yoki ehtimoliy ta’sirlar asosida dalilli mulohaza yuritish",
+          "«Bilmiyorum» deb jim qolish va keyingi savolni kutish",
+          "Mavzuni o‘zgartirib sevimli taomingiz haqida gapirib ketish",
+          "O‘zbek tilida javob berib tarjima so‘rash"
+        ],
+        "correctIndex": 0,
+        "explanation": "TYS sizning faktik bilimingizni emas, turk tilida fikr yuritish va faraz qilish qobiliyatingizni baholaydi («Doğrudan deneyimim yok ancak okuduklarımdan hareketle...»).",
+        "explanationRu": "TYS проверяет владение языком, а не эрудицию: естественно оговорите отсутствие личного опыта и рассуждайте гипотетически.",
+        "explanations": [
+          "To‘g‘ri! «Doğrudan deneyimim yok ama...» + faraziy tahlil C1 nutq strategiyasidir.",
+          "Jim qolish ravonlik va kommunikatsiya ballini yo‘qotishga olib keladi.",
+          "Mavzudan chetlashish vazifani bajarmaslik sanaladi.",
+          "Imtihonda faqat turk tilida muloqot qilinadi."
+        ]
+      },
+      "falseFriends": [
+        {
+          "turkish": "anlatmak",
+          "turkishMeaningUz": "hikoya qilib/tushuntirib bermoq (anlamak = tushunmoq)",
+          "turkishMeaningRu": "рассказывать / объяснять (anlamak = понимать)",
+          "uzbekLookalike": "anglatmoq",
+          "uzbekMeaning": "bildirmoq (TR «anlatmak» og‘zaki bayon qilish uchun eng faol fe’l)",
+          "exampleTr": "Şimdi size unutamadığım bir deneyimi anlatmak istiyorum."
+        }
+      ],
+      "culturalNoteUz": "TYS 3. Oturumda imtihon oluvchilar bilan ko‘z aloqasi, samimiy «Merhaba, hoş bulduk» salomlashuvi va yakunda «Zaman ayırdığınız için teşekkür ederim, iyi günler» deyish kuchli ijobiy taassurot qoldiradi.",
+      "culturalNoteRu": "На 3-й сессии TYS зрительный контакт, естественное приветствие и вежливое прощание «Zaman ayırdığınız için teşekkür ederim, iyi günler» создают уверенное впечатление.",
+      "reviewStatus": "published"
+    }
+  ]
+}

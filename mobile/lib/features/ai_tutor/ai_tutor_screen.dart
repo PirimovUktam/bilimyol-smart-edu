@@ -294,8 +294,24 @@ class _AITutorScreenState extends ConsumerState<AITutorScreen> {
     final c = AppSemanticColors.of(context);
     final s = _resolveStrings(context);
     final lang = s.isRu ? 'ru' : 'uz';
-    final quickChips = s.aiTutorQuickPrompts;
     final course = ref.watch(courseStateNotifierProvider).activeCourse;
+    final isTurkishCourse =
+        (widget.lesson?.courseId ?? course?.id) == 'course_turkish_01';
+    final quickChips = isTurkishCourse
+        ? (s.isRu
+              ? const [
+                  '☕ В кафе: ролевая игра по-турецки',
+                  '🛍️ В магазине: диалог о цене',
+                  '✈️ Аэропорт и отель: регистрация',
+                  '🎓 TYS Konuşma (B2–C1): 5-шаговый разбор',
+                ]
+              : const [
+                  '☕ Kafeda: «Bir Türk kahvesi lütfen» rol o‘yini',
+                  '🛍️ Do‘konda: narx so‘rash dialogi',
+                  '✈️ Aeroport va mehmonxona suhbati',
+                  '🎓 TYS Konuşma (B2–C1): 5 bosqichli tahlil',
+                ])
+        : s.aiTutorQuickPrompts;
     final keyboardOpen = MediaQuery.viewInsetsOf(context).bottom > 100;
     final showChips = !keyboardOpen;
     final isLargeText = MediaQuery.textScalerOf(context).scale(1.0) > 1.35;

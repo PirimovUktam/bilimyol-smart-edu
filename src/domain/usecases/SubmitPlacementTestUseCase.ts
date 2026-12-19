@@ -7,6 +7,10 @@ import {
   computeEnglishPlacementCefr,
   getEnglishPlacementEntryNodeId,
 } from '../personalization/EnglishCefrPlacement';
+import {
+  computeTurkishPlacementCefr,
+  getTurkishPlacementEntryNodeId,
+} from '../personalization/TurkishCefrPlacement';
 
 export class SubmitPlacementTestUseCase {
   constructor(
@@ -98,13 +102,20 @@ export class SubmitPlacementTestUseCase {
     assertCurrent();
     const profileSnapshot = await this.learnerRepo.getProfile();
     assertCurrent();
+    const isCefrPlacementCourse = courseId === 'course_eng_01' || courseId === 'course_turkish_01';
     const placementCefr = courseId === 'course_eng_01'
       ? computeEnglishPlacementCefr(questions, verifiedSubmissions, profileSnapshot.completedNodeIds ?? [])
+      : courseId === 'course_turkish_01'
+      ? computeTurkishPlacementCefr(questions, verifiedSubmissions, profileSnapshot.completedNodeIds ?? [])
       : undefined;
-    const recommendedNodeId = placementCefr ? getEnglishPlacementEntryNodeId(placementCefr) : undefined;
+    const recommendedNodeId = placementCefr
+      ? (courseId === 'course_turkish_01'
+          ? getTurkishPlacementEntryNodeId(placementCefr)
+          : getEnglishPlacementEntryNodeId(placementCefr))
+      : undefined;
 
     if (this.learnerRepo.supportsServerPlacementPersistence) {
-      if (courseId !== 'course_eng_01') {
+      if (!isCefrPlacementCourse) {
         computedScores = profileSnapshot.scoresByCourse[courseId] || {};
         weakestSkillId = findWeakestSkillId(computedScores);
       } else {
@@ -124,8 +135,8 @@ export class SubmitPlacementTestUseCase {
           : {}),
         placementSkillScoresByCourse: { ...(profileSnapshot.placementSkillScoresByCourse ?? {}), [courseId]: computedScores },
       });
-      // Isolate English placement scores from independent lesson/module mastery
-      if (courseId !== 'course_eng_01') {
+      // Isolate CEFR language placement scores from independent lesson/module mastery
+      if (!isCefrPlacementCourse) {
         await this.learnerRepo.saveSkillScores(courseId, computedScores);
       }
       await this.learnerRepo.addXp(20, `placement_completed_${courseId}`);

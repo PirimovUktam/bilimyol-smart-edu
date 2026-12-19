@@ -339,6 +339,8 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
         ? (await import('../datasources/computerLiteracy')).COMPUTER_LITERACY_ROADMAP
         : courseId === 'course_physics_01'
         ? (await import('../datasources/physics')).PHYSICS_ROADMAP
+        : courseId === 'course_turkish_01'
+        ? (await import('../datasources/turkish')).TURKISH_ROADMAP
         : courseId
         ? SEED_ROADMAP_NODES[courseId] || []
         : Object.values(SEED_ROADMAP_NODES).flat();
@@ -413,6 +415,17 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
         if (question) { matchedQuestion = question; break; }
       }
     }
+    if (!matchedQuestion && request.courseId === 'course_turkish_01') {
+      const { TURKISH_LESSONS } = await import('../datasources/turkish');
+      for (const lesson of Object.values(TURKISH_LESSONS)) {
+        if (lesson.reinforcementExercise?.id === request.questionId) {
+          matchedQuestion = lesson.reinforcementExercise;
+          break;
+        }
+        const question = lesson.steps.find((step) => step.interactiveQuestion?.id === request.questionId)?.interactiveQuestion;
+        if (question) { matchedQuestion = question; break; }
+      }
+    }
     const resolvedType = matchedQuestion?.questionType ?? request.questionType ?? 'multiple_choice';
     const lang = request.language ?? 'uz';
     const isPayloadKeyedType =
@@ -423,7 +436,12 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
       resolvedType === 'speaking_prompt' ||
       resolvedType === 'writing_prompt';
     const isTextRequest = resolvedType === 'text_input' || resolvedType === 'fill_blank';
-    const answerLanguage = request.courseId === 'course_eng_01' ? undefined : 'uz';
+    const answerLanguage =
+      request.courseId === 'course_turkish_01'
+        ? 'tr'
+        : request.courseId === 'course_eng_01'
+        ? undefined
+        : 'uz';
     const normalizedPayload = isTextRequest
       ? normalizeFreeTextAnswer(request.selectedAnswer, answerLanguage)
       : resolvedType === 'word_match'
@@ -487,7 +505,7 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
         : buildFreeTextWrongFeedback(request.selectedAnswer, matchedQuestion, lang);
     } else if (matchedQuestion && resolvedType === 'word_match') {
       const submittedPairs = parseWordMatchSubmission(request.selectedAnswer);
-      isCorrect = evaluateWordMatch(submittedPairs, matchedQuestion.matchPairs ?? []);
+      isCorrect = evaluateWordMatch(submittedPairs, matchedQuestion.matchPairs ?? [], answerLanguage);
       correctIndex = 0;
       correctOption = undefined;
       explanation = isCorrect
@@ -499,6 +517,7 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
         tokens,
         matchedQuestion.orderedTokens ?? [],
         matchedQuestion.acceptedAnswers ?? [],
+        answerLanguage,
       );
       correctIndex = 0;
       correctOption = undefined;

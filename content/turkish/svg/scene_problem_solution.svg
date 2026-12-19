@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="g_bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5F3FF"/>
+      <stop offset="100%" stop-color="#ECFDF5"/>
+    </linearGradient>
+  </defs>
+  
+      <rect width="960" height="540" fill="url(#g_bg)"/>
+      <circle cx="250" cy="270" r="115" fill="#7C3AED" opacity="0.16"/>
+      <circle cx="710" cy="270" r="115" fill="#10B981" opacity="0.18"/>
+      <rect x="145" y="195" width="210" height="150" rx="24" fill="#FFFFFF" stroke="#7C3AED" stroke-width="5"/>
+      <circle cx="250" cy="255" r="34" fill="#7C3AED"/>
+      <rect x="236" y="295" width="28" height="22" rx="6" fill="#F59E0B"/>
+      <path d="M375 270 L565 270" stroke="#0F172A" stroke-width="10" stroke-linecap="round" stroke-dasharray="18 14"/>
+      <polygon points="555,248 595,270 555,292" fill="#10B981"/>
+      <rect x="605" y="195" width="210" height="150" rx="24" fill="#FFFFFF" stroke="#10B981" stroke-width="5"/>
+      <circle cx="710" cy="270" r="46" fill="#10B981"/>
+      <path d="M686 270 L703 288 L738 250" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    
+</svg>

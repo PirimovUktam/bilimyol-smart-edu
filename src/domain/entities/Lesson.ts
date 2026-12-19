@@ -62,6 +62,9 @@ export interface LessonStep {
   computerActivity?: ComputerActivity;
   physicsVisual?: PhysicsVisual;
   physicsLab?: PhysicsLabConfig;
+  turkishCarousel?: TurkishCarouselSlide[];
+  turkishGrammarLab?: TurkishGrammarLab;
+  turkishSpeaking?: TurkishSpeakingActivity;
   media?: LessonMedia;
 }
 
@@ -128,6 +131,7 @@ export interface Lesson {
   isDeterministicFallback?: boolean;
   computerContent?: ComputerLessonContent;
   physicsContent?: PhysicsLessonContent;
+  turkishContent?: TurkishLessonContent;
 }
 
 export type PhysicsSimKind =
@@ -256,4 +260,93 @@ export interface PhysicsLessonContent {
   commonMistakes: string[];
   summary: string[];
   nextStepBridge: string;
+}
+
+export type TurkishCarouselSlideKind =
+  | 'hook'
+  | 'vocab'
+  | 'grammar'
+  | 'uzbek_contrast'
+  | 'false_friend'
+  | 'native_tip';
+
+export interface TurkishCarouselSlide {
+  kind: TurkishCarouselSlideKind;
+  badgeUz: string;
+  badgeRu: string;
+  title: string;
+  titleRu?: string;
+  turkishText: string;
+  pronunciation?: string;
+  uzExplanation: string;
+  ruExplanation: string;
+  wrongUzbekTransfer?: string;
+  naturalTurkish?: string;
+}
+
+export interface TurkishGrammarChainStep {
+  suffix: string;
+  surfaceForm: string;
+  triggerVowel: string;
+  ruleNoteUz: string;
+  ruleNoteRu: string;
+  meaningUz: string;
+  meaningRu: string;
+}
+
+export interface TurkishGrammarLab {
+  title: string;
+  titleRu?: string;
+  root: string;
+  rootMeaningUz: string;
+  rootMeaningRu: string;
+  harmonyType: '2-way' | '4-way' | 'consonant_mutation' | 'syntax';
+  chain: TurkishGrammarChainStep[];
+  challengePromptUz: string;
+  challengePromptRu: string;
+  challengeStem: string;
+  challengeOptions: string[];
+  correctOptionIndex: number;
+  explanationUz: string;
+  explanationRu: string;
+}
+
+export interface TurkishSpeakingActivity {
+  scenario: string;
+  scenarioRu?: string;
+  targetPhrase: string;
+  pronunciationGuide: string;
+  meaningUz: string;
+  meaningRu: string;
+  audioSrc?: string;
+  slowAudioSrc?: string;
+  roleplayPromptTr: string;
+  roleplayPromptUz: string;
+  roleplayPromptRu: string;
+  modelReplies: string[];
+  tipsUz: string[];
+  tipsRu: string[];
+}
+
+export interface TurkishFalseFriendEntry {
+  turkish: string;
+  turkishMeaningUz: string;
+  turkishMeaningRu: string;
+  uzbekLookalike: string;
+  uzbekMeaning: string;
+  exampleTr: string;
+}
+
+export interface TurkishLessonContent {
+  cefrLevel: CefrLevelId;
+  moduleId: string;
+  moduleTitle: string;
+  moduleTitleRu: string;
+  episodeTitle: string;
+  canDoUz: string;
+  canDoRu: string;
+  falseFriends: TurkishFalseFriendEntry[];
+  culturalNoteUz: string;
+  culturalNoteRu: string;
+  reviewStatus: 'draft' | 'verified' | 'published';
 }

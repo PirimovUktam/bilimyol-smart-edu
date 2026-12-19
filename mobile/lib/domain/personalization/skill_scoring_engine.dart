@@ -277,6 +277,77 @@ class SkillScoringEngine {
     );
   }
 
+  /// Computes calibrated Turkish CEFR placement tier (`A1`..`C1`).
+  /// Matches Web `TurkishCefrPlacement.computeTurkishPlacementCefr` parity.
+  static String computeTurkishPlacementCefr(
+    List<Question> questions,
+    List<QuestionAnswerSubmission> submissions, {
+    List<String> completedNodeIds = const [],
+  }) {
+    final questionsById = {for (final q in questions) q.id: q};
+    final deduped = <String, QuestionAnswerSubmission>{};
+    for (final sub in submissions) {
+      if (questionsById.containsKey(sub.questionId)) {
+        deduped[sub.questionId] = sub;
+      }
+    }
+
+    var total = 0;
+    var correct = 0;
+    final tierTotal = <String, int>{'A1': 0, 'A2': 0, 'B1': 0, 'B2': 0, 'C1': 0};
+    final tierCorrect = <String, int>{'A1': 0, 'A2': 0, 'B1': 0, 'B2': 0, 'C1': 0};
+
+    for (final sub in deduped.values) {
+      final q = questionsById[sub.questionId]!;
+      total += 1;
+      if (sub.isCorrect) correct += 1;
+      final norm = (q.cefrLevel ?? '').trim().toUpperCase();
+      final tier = switch (norm) {
+        'C1' || 'C2' => 'C1',
+        'B2' => 'B2',
+        'B1' => 'B1',
+        'A2' => 'A2',
+        'A1' || 'PRE-A1' => 'A1',
+        _ => switch (q.difficulty) {
+          QuestionDifficulty.hard => 'B2',
+          QuestionDifficulty.medium => 'B1',
+          QuestionDifficulty.easy => 'A1',
+        },
+      };
+      tierTotal[tier] = (tierTotal[tier] ?? 0) + 1;
+      if (sub.isCorrect) {
+        tierCorrect[tier] = (tierCorrect[tier] ?? 0) + 1;
+      }
+    }
+
+    final overall = total > 0 ? correct / total : 0.0;
+    double acc(String t) =>
+        (tierTotal[t] ?? 0) > 0 ? (tierCorrect[t] ?? 0) / tierTotal[t]! : overall;
+
+    var placed = 'A1';
+    if (total > 0) {
+      if (overall >= 0.88 && acc('A1') >= 0.75 && acc('B2') >= 0.65 && acc('C1') >= 0.6) {
+        placed = 'C1';
+      } else if (overall >= 0.75 && acc('A1') >= 0.65 && acc('B1') >= 0.6 && acc('B2') >= 0.5) {
+        placed = 'B2';
+      } else if (overall >= 0.6 && acc('A1') >= 0.6 && acc('A2') >= 0.5 && acc('B1') >= 0.45) {
+        placed = 'B1';
+      } else if (overall >= 0.4 && acc('A1') >= 0.5) {
+        placed = 'A2';
+      }
+    }
+
+    const order = ['A1', 'A2', 'B1', 'B2', 'C1'];
+    String atLeast(String cur, String floor) =>
+        order.indexOf(cur) >= order.indexOf(floor) ? cur : floor;
+
+    if (completedNodeIds.contains('node_tr_b2_99')) return atLeast(placed, 'C1');
+    if (completedNodeIds.contains('node_tr_b1_99')) return atLeast(placed, 'B2');
+    if (completedNodeIds.contains('node_tr_a2_99')) return atLeast(placed, 'B1');
+    if (completedNodeIds.contains('node_tr_a1_99')) return atLeast(placed, 'A2');
+    return placed;
+  }
+
   /// Real cumulative reinforcement score calculation
   static int calculateCumulativeReinforcementScore(
     int previousCorrect,

@@ -6,6 +6,7 @@ import '../datasources/roadmaps_data.dart';
 import '../../core/config/supabase_config.dart';
 import '../datasources/computer_literacy_curriculum.dart';
 import '../datasources/physics_curriculum.dart';
+import '../datasources/turkish_curriculum.dart';
 
 class InMemoryLessonRepository implements ILessonRepository {
   @override
@@ -15,6 +16,7 @@ class InMemoryLessonRepository implements ILessonRepository {
     if (SupabaseConfig.hasRemoteConfiguration) return null;
     return computerLiteracyLessons[lessonId] ??
         physicsLessons[lessonId] ??
+        turkishLessons[lessonId] ??
         seedLessons[lessonId];
   }
 
@@ -40,6 +42,14 @@ class InMemoryLessonRepository implements ILessonRepository {
           )
           .firstOrNull;
     }
+    if (courseId == turkishCourseId) {
+      return turkishLessons.values
+          .where(
+            (lesson) =>
+                lesson.courseId == courseId && lesson.skillId == skillId,
+          )
+          .firstOrNull;
+    }
     return seedLessons.values
         .where((l) => l.courseId == courseId && l.skillId == skillId)
         .firstOrNull;
@@ -53,6 +63,9 @@ class InMemoryLessonRepository implements ILessonRepository {
     }
     if (courseId == physicsCourseId) {
       return List.of(physicsRoadmapNodes);
+    }
+    if (courseId == turkishCourseId) {
+      return List.of(turkishRoadmapNodes);
     }
     return List.of(seedRoadmapNodes[courseId] ?? []);
   }

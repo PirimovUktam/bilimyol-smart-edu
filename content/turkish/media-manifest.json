@@ -1,0 +1,2362 @@
+{
+  "generatedAt": "2026-12-19T08:05:29.259Z",
+  "voices": [
+    "tr-TR-EmelNeural",
+    "tr-TR-AhmetNeural"
+  ],
+  "images": {
+    "scene_istanbul_ferry": {
+      "filename": "scene_istanbul_ferry.png",
+      "source": "/lesson-media/turkish/scene_istanbul_ferry.png",
+      "bytes": 125781,
+      "sha256": "175ce75218ceca20cd38daea26313103bf37e3b2982230c4cd42532978bbe430"
+    },
+    "scene_campus_intro": {
+      "filename": "scene_campus_intro.png",
+      "source": "/lesson-media/turkish/scene_campus_intro.png",
+      "bytes": 53597,
+      "sha256": "fbd033f1a20bb376def98e6ee45b0aa089d61099773b313eb1700d56e16fcaa6"
+    },
+    "scene_bazaar_market": {
+      "filename": "scene_bazaar_market.png",
+      "source": "/lesson-media/turkish/scene_bazaar_market.png",
+      "bytes": 105336,
+      "sha256": "5585ddf4ca71d9e12fdfad5a13a68b3359eb159d1a11722e58e12ca9a33927ba"
+    },
+    "scene_turkish_home": {
+      "filename": "scene_turkish_home.png",
+      "source": "/lesson-media/turkish/scene_turkish_home.png",
+      "bytes": 66103,
+      "sha256": "41d1962cd8088ee16d0927cca401f54263f0ac0f694531e79337f6fdc2b2037d"
+    },
+    "scene_daily_routine": {
+      "filename": "scene_daily_routine.png",
+      "source": "/lesson-media/turkish/scene_daily_routine.png",
+      "bytes": 58219,
+      "sha256": "46231b3415a727f040a52efb29810d6c15b8633cf86ee293cb7e5870d50e865c"
+    },
+    "scene_cafe_restaurant": {
+      "filename": "scene_cafe_restaurant.png",
+      "source": "/lesson-media/turkish/scene_cafe_restaurant.png",
+      "bytes": 85045,
+      "sha256": "5b0ac30778e6ed44523a6b1bc9cd306849e5adf612abf53acad615bcc9ec5166"
+    },
+    "scene_city_metro": {
+      "filename": "scene_city_metro.png",
+      "source": "/lesson-media/turkish/scene_city_metro.png",
+      "bytes": 53141,
+      "sha256": "78ba1fe01a62c1388bc0e27b9782f279f563122c24cb05af8e58a97465d27011"
+    },
+    "scene_cappadocia_travel": {
+      "filename": "scene_cappadocia_travel.png",
+      "source": "/lesson-media/turkish/scene_cappadocia_travel.png",
+      "bytes": 111104,
+      "sha256": "622b93e4e00af545091f55b6803757c744e2fb788211b6ddfc3c3c6c5b18ba90"
+    },
+    "scene_modern_office": {
+      "filename": "scene_modern_office.png",
+      "source": "/lesson-media/turkish/scene_modern_office.png",
+      "bytes": 61289,
+      "sha256": "4db1e1fe3f578dcb5b460ee445b45307447ebd65ad8ce078bb5326b42ecac487"
+    },
+    "scene_problem_solution": {
+      "filename": "scene_problem_solution.png",
+      "source": "/lesson-media/turkish/scene_problem_solution.png",
+      "bytes": 103110,
+      "sha256": "36475491c8ed481f1c13d42bb35fc0fdf451445db853fe1158b6fa21abad1ea5"
+    },
+    "scene_news_studio": {
+      "filename": "scene_news_studio.png",
+      "source": "/lesson-media/turkish/scene_news_studio.png",
+      "bytes": 138735,
+      "sha256": "778c7011639a59aba380c0c0c576791067bbd72272fab88ea232a5fd04fe1461"
+    },
+    "scene_phone_service": {
+      "filename": "scene_phone_service.png",
+      "source": "/lesson-media/turkish/scene_phone_service.png",
+      "bytes": 73694,
+      "sha256": "bc3ae4cebc6bf16d244bc19d6e0990bd1cc1be9e696b1c4d86554d9b995a61e1"
+    },
+    "scene_academic_seminar": {
+      "filename": "scene_academic_seminar.png",
+      "source": "/lesson-media/turkish/scene_academic_seminar.png",
+      "bytes": 53558,
+      "sha256": "ab979426afbf4254fb27f7ec273f7cb7679bc63247b5012d45a20f641ea306a3"
+    },
+    "scene_tys_exam": {
+      "filename": "scene_tys_exam.png",
+      "source": "/lesson-media/turkish/scene_tys_exam.png",
+      "bytes": 98296,
+      "sha256": "5e5505f228484c06c184e47a021d430c15e9f36e25543b1ad784da777642115f"
+    }
+  },
+  "audio": {
+    "audio_tr_a1_03": {
+      "id": "audio_tr_a1_03",
+      "filename": "audio_tr_a1_03.mp3",
+      "source": "/lesson-media/turkish/audio_tr_a1_03.mp3",
+      "durationSeconds": 23.058,
+      "turnDurations": [],
+      "bytes": 138909,
+      "sha256": "9571f9eb81ac0df8ec632a45dc7a37b19d0e793baec5b158a5963862c9d91337"
+    },
+    "audio_tr_a1_02": {
+      "id": "audio_tr_a1_02",
+      "filename": "audio_tr_a1_02.mp3",
+      "source": "/lesson-media/turkish/audio_tr_a1_02.mp3",
+      "durationSeconds": 24.618,
+      "turnDurations": [],
+      "bytes": 148269,
+      "sha256": "24b1393a71b2a24404bfa034adc8e222923aea184e5ef7ebd0f6d77d3d66dcf1"
+    },
+    "audio_tr_a1_04": {
+      "id": "audio_tr_a1_04",
+      "filename": "audio_tr_a1_04.mp3",
+      "source": "/lesson-media/turkish/audio_tr_a1_04.mp3",
+      "durationSeconds": 25.122,
+      "turnDurations": [],
+      "bytes": 151293,
+      "sha256": "3fdf6ef6f3bc880d81bd62efeacc8f67a41f9f30d94beec8efa850e4d9587371"
+    },
+    "audio_tr_a1_05": {
+      "id": "audio_tr_a1_05",
+      "filename": "audio_tr_a1_05.mp3",
+      "source": "/lesson-media/turkish/audio_tr_a1_05.mp3",
+      "durationSeconds": 24.234,
+      "turnDurations": [],
+      "bytes": 145965,
+      "sha256": "6be9d8f9ccc3db4179ccec1fe31a8c79524c62f75ff36703020f62a16c21e00c"
+    },
+    "audio_tr_a1_06": {
+      "id": "audio_tr_a1_06",
+      "filename": "audio_tr_a1_06.mp3",
+      "source": "/lesson-media/turkish/audio_tr_a1_06.mp3",
+      "durationSeconds": 24.392,
+      "turnDurations": [],
+      "bytes": 146973,
+      "sha256": "5d286d8056af5887a55003e35b306fe1d14b49a3cdea90449f5e872dab1243b6"
+    },
+    "audio_tr_a2_02": {
+      "id": "audio_tr_a2_02",
+      "filename": "audio_tr_a2_02.mp3",
+      "source": "/lesson-media/turkish/audio_tr_a2_02.mp3",
+      "durationSeconds": 32.202,
+      "turnDurations": [],
+      "bytes": 193773,
+      "sha256": "8daf82a0679099549d17bf1890211aa28dbc7c39de8e9d9cf5f23dd8feb374e1"
+    },
+    "audio_tr_a2_03": {
+      "id": "audio_tr_a2_03",
+      "filename": "audio_tr_a2_03.mp3",
+      "source": "/lesson-media/turkish/audio_tr_a2_03.mp3",
+      "durationSeconds": 37.712,
+      "turnDurations": [],
+      "bytes": 226893,
+      "sha256": "50c2dafbb0cca4c5c5d09438f6eb00e68dbf1f3e8c1759909345d6dd1bb69166"
+    },
+    "audio_tr_a2_04": {
+      "id": "audio_tr_a2_04",
+      "filename": "audio_tr_a2_04.mp3",
+      "source": "/lesson-media/turkish/audio_tr_a2_04.mp3",
+      "durationSeconds": 41.264,
+      "turnDurations": [],
+      "bytes": 248205,
+      "sha256": "36f9564bd50a8700f5feea1ff9eaaade5ebc2edb7d42e43282475edc494a5a54"
+    },
+    "audio_tr_a2_05": {
+      "id": "audio_tr_a2_05",
+      "filename": "audio_tr_a2_05.mp3",
+      "source": "/lesson-media/turkish/audio_tr_a2_05.mp3",
+      "durationSeconds": 41.192,
+      "turnDurations": [],
+      "bytes": 247773,
+      "sha256": "e775a846720d128e0f55bf234329f8c9247d8a18618ee9765505eedad5ef9575"
+    },
+    "audio_tr_a2_06": {
+      "id": "audio_tr_a2_06",
+      "filename": "audio_tr_a2_06.mp3",
+      "source": "/lesson-media/turkish/audio_tr_a2_06.mp3",
+      "durationSeconds": 40.04,
+      "turnDurations": [],
+      "bytes": 240861,
+      "sha256": "2c3be1151a6afb1f4136bb12c0c01dcbb3783e04ed139446a09d9b16d4a34fea"
+    },
+    "audio_tr_b1_02": {
+      "id": "audio_tr_b1_02",
+      "filename": "audio_tr_b1_02.mp3",
+      "source": "/lesson-media/turkish/audio_tr_b1_02.mp3",
+      "durationSeconds": 37.458,
+      "turnDurations": [],
+      "bytes": 225309,
+      "sha256": "2449287ac532f0681a72ccb04730f720b379e06bbcc237120fcb20929f6c3b5d"
+    },
+    "audio_tr_b1_03": {
+      "id": "audio_tr_b1_03",
+      "filename": "audio_tr_b1_03.mp3",
+      "source": "/lesson-media/turkish/audio_tr_b1_03.mp3",
+      "durationSeconds": 39.858,
+      "turnDurations": [],
+      "bytes": 239709,
+      "sha256": "743567a271225eb15e5867b4b47a05c481aaf769cd2471464c7412a9a934fce4"
+    },
+    "audio_tr_b1_04": {
+      "id": "audio_tr_b1_04",
+      "filename": "audio_tr_b1_04.mp3",
+      "source": "/lesson-media/turkish/audio_tr_b1_04.mp3",
+      "durationSeconds": 42.474,
+      "turnDurations": [],
+      "bytes": 255405,
+      "sha256": "cd2bb89e53ba6a6a27390884926813a087d34d9c54f807d9405eaf523b457a49"
+    },
+    "audio_tr_b1_05": {
+      "id": "audio_tr_b1_05",
+      "filename": "audio_tr_b1_05.mp3",
+      "source": "/lesson-media/turkish/audio_tr_b1_05.mp3",
+      "durationSeconds": 37.77,
+      "turnDurations": [],
+      "bytes": 227181,
+      "sha256": "d0b27644282d46c9bd62fdc2d7f4cdcdb894b4f0256af22f36347d169b95b103"
+    },
+    "audio_tr_b1_06": {
+      "id": "audio_tr_b1_06",
+      "filename": "audio_tr_b1_06.mp3",
+      "source": "/lesson-media/turkish/audio_tr_b1_06.mp3",
+      "durationSeconds": 43.568,
+      "turnDurations": [],
+      "bytes": 262029,
+      "sha256": "9d809714039a21dc1aae10e6b06b60a08a235783ae9576551d8f93f0e4dc6eeb"
+    },
+    "audio_tr_b1_01": {
+      "id": "audio_tr_b1_01",
+      "filename": "audio_tr_b1_01.mp3",
+      "source": "/lesson-media/turkish/audio_tr_b1_01.mp3",
+      "durationSeconds": 33.21,
+      "turnDurations": [
+        5.976,
+        7.416,
+        7.824,
+        10.944
+      ],
+      "bytes": 199821,
+      "sha256": "f0070ffef28e41e29dc93cff676edc6460d379f6150a72bacce7882b55d8a383"
+    },
+    "audio_tr_b2_02": {
+      "id": "audio_tr_b2_02",
+      "filename": "audio_tr_b2_02.mp3",
+      "source": "/lesson-media/turkish/audio_tr_b2_02.mp3",
+      "durationSeconds": 34.506,
+      "turnDurations": [],
+      "bytes": 207597,
+      "sha256": "705f3ddbf31893b7fc018ad5f258a1a62ffcf350a6091c8e3865d015e35ec698"
+    },
+    "audio_tr_b2_03": {
+      "id": "audio_tr_b2_03",
+      "filename": "audio_tr_b2_03.mp3",
+      "source": "/lesson-media/turkish/audio_tr_b2_03.mp3",
+      "durationSeconds": 30.978,
+      "turnDurations": [],
+      "bytes": 186429,
+      "sha256": "d4546afff8ef0c8287cec827a02252a4016e180bd0591246c905f6f8e129d33f"
+    },
+    "audio_tr_b2_04": {
+      "id": "audio_tr_b2_04",
+      "filename": "audio_tr_b2_04.mp3",
+      "source": "/lesson-media/turkish/audio_tr_b2_04.mp3",
+      "durationSeconds": 35.336,
+      "turnDurations": [],
+      "bytes": 212637,
+      "sha256": "a65acf610847cb7c45860828fdb0b1655dde1da880688f52aca46431dc09d107"
+    },
+    "audio_tr_b2_05": {
+      "id": "audio_tr_b2_05",
+      "filename": "audio_tr_b2_05.mp3",
+      "source": "/lesson-media/turkish/audio_tr_b2_05.mp3",
+      "durationSeconds": 35.394,
+      "turnDurations": [],
+      "bytes": 212925,
+      "sha256": "4c8ce1095d81f5054d09db6bf782501b2a001c0efdf139f363163dd77a12f525"
+    },
+    "audio_tr_b2_06": {
+      "id": "audio_tr_b2_06",
+      "filename": "audio_tr_b2_06.mp3",
+      "source": "/lesson-media/turkish/audio_tr_b2_06.mp3",
+      "durationSeconds": 41.514,
+      "turnDurations": [],
+      "bytes": 249645,
+      "sha256": "df91bca2816e32100a0acf25cf773a32dcd5957b4335210440bf258fe9311f9b"
+    },
+    "audio_tr_a2_01": {
+      "id": "audio_tr_a2_01",
+      "filename": "audio_tr_a2_01.mp3",
+      "source": "/lesson-media/turkish/audio_tr_a2_01.mp3",
+      "durationSeconds": 29.936,
+      "turnDurations": [
+        6.888,
+        5.136,
+        6.312,
+        6.984,
+        3.216
+      ],
+      "bytes": 180237,
+      "sha256": "946429daf0e1416429f8209d9d83521fc5811e04224f988c6e934844e276326a"
+    },
+    "audio_tr_c1_02": {
+      "id": "audio_tr_c1_02",
+      "filename": "audio_tr_c1_02.mp3",
+      "source": "/lesson-media/turkish/audio_tr_c1_02.mp3",
+      "durationSeconds": 37.722,
+      "turnDurations": [],
+      "bytes": 226893,
+      "sha256": "4440c7d2d5edc3ec437683acd2930e3e204219fd267d8f4cc8fd901f30df71a0"
+    },
+    "audio_tr_a1_01": {
+      "id": "audio_tr_a1_01",
+      "filename": "audio_tr_a1_01.mp3",
+      "source": "/lesson-media/turkish/audio_tr_a1_01.mp3",
+      "durationSeconds": 29.864,
+      "turnDurations": [
+        5.64,
+        8.16,
+        4.704,
+        5.808,
+        4.152
+      ],
+      "bytes": 179805,
+      "sha256": "aef29855b0efe218a70039507b95f45b32e6881a406c0fc6f74b7fa48f210e15"
+    },
+    "audio_tr_c1_03": {
+      "id": "audio_tr_c1_03",
+      "filename": "audio_tr_c1_03.mp3",
+      "source": "/lesson-media/turkish/audio_tr_c1_03.mp3",
+      "durationSeconds": 40.842,
+      "turnDurations": [],
+      "bytes": 245613,
+      "sha256": "9cad801588163c1225989b0e66da76500fc3230eafc59ebf253b72d3c490d986"
+    },
+    "audio_tr_c1_04": {
+      "id": "audio_tr_c1_04",
+      "filename": "audio_tr_c1_04.mp3",
+      "source": "/lesson-media/turkish/audio_tr_c1_04.mp3",
+      "durationSeconds": 41.178,
+      "turnDurations": [],
+      "bytes": 247629,
+      "sha256": "d1731b80966343d5912b1c78b0c34ff0af7ffaaf60189a75bc85c1b25be49396"
+    },
+    "audio_tr_c1_05": {
+      "id": "audio_tr_c1_05",
+      "filename": "audio_tr_c1_05.mp3",
+      "source": "/lesson-media/turkish/audio_tr_c1_05.mp3",
+      "durationSeconds": 38.178,
+      "turnDurations": [],
+      "bytes": 229629,
+      "sha256": "61e9ab0097e4e46f69234c1dc739b8ff45c3410b6aa6858b85490dad4c189b89"
+    },
+    "audio_tr_c2_02": {
+      "id": "audio_tr_c2_02",
+      "filename": "audio_tr_c2_02.mp3",
+      "source": "/lesson-media/turkish/audio_tr_c2_02.mp3",
+      "durationSeconds": 34.578,
+      "turnDurations": [],
+      "bytes": 208029,
+      "sha256": "88a18bc176ecc13e3929502dc65e419bf1c604bead833f1f67a386b968e880de"
+    },
+    "audio_tr_c2_03": {
+      "id": "audio_tr_c2_03",
+      "filename": "audio_tr_c2_03.mp3",
+      "source": "/lesson-media/turkish/audio_tr_c2_03.mp3",
+      "durationSeconds": 34.914,
+      "turnDurations": [],
+      "bytes": 210045,
+      "sha256": "d0c344cec3f1a51383a2dfdada11a3c34aa245435ea5a3790759ec1689eea172"
+    },
+    "audio_tr_c2_04": {
+      "id": "audio_tr_c2_04",
+      "filename": "audio_tr_c2_04.mp3",
+      "source": "/lesson-media/turkish/audio_tr_c2_04.mp3",
+      "durationSeconds": 52.89,
+      "turnDurations": [],
+      "bytes": 317901,
+      "sha256": "fdb92a1fc154d97e954c2f7dfa087bf9ccba858bd3825936b69fe040330ff1e7"
+    },
+    "audio_tr_b2_01": {
+      "id": "audio_tr_b2_01",
+      "filename": "audio_tr_b2_01.mp3",
+      "source": "/lesson-media/turkish/audio_tr_b2_01.mp3",
+      "durationSeconds": 34.904,
+      "turnDurations": [
+        5.784,
+        8.904,
+        6.432,
+        7.128,
+        5.256
+      ],
+      "bytes": 210045,
+      "sha256": "c771a704fb996e60e65eb69c66b959f75472ceb7a788774180785af1ab967521"
+    },
+    "audio_tr_tys_02": {
+      "id": "audio_tr_tys_02",
+      "filename": "audio_tr_tys_02.mp3",
+      "source": "/lesson-media/turkish/audio_tr_tys_02.mp3",
+      "durationSeconds": 48.824,
+      "turnDurations": [],
+      "bytes": 293565,
+      "sha256": "0fdf012465aa434609b982029405cf9445f2553cb759d5039b14ad82b66103c3"
+    },
+    "audio_tr_tys_03": {
+      "id": "audio_tr_tys_03",
+      "filename": "audio_tr_tys_03.mp3",
+      "source": "/lesson-media/turkish/audio_tr_tys_03.mp3",
+      "durationSeconds": 59.096,
+      "turnDurations": [],
+      "bytes": 355197,
+      "sha256": "63cb3b215f3066eb46bf1143ce3e68ab4b3f6d70265d42aeb13ec5305e58c9b4"
+    },
+    "audio_tr_a1_99": {
+      "id": "audio_tr_a1_99",
+      "filename": "audio_tr_a1_99.mp3",
+      "source": "/lesson-media/turkish/audio_tr_a1_99.mp3",
+      "durationSeconds": 19.972,
+      "turnDurations": [],
+      "bytes": 120477,
+      "sha256": "1c3b0034bc3dd2d77a8334a23798e2ab7919618cf1d226485b00c0a7070a848d"
+    },
+    "audio_tr_a2_99": {
+      "id": "audio_tr_a2_99",
+      "filename": "audio_tr_a2_99.mp3",
+      "source": "/lesson-media/turkish/audio_tr_a2_99.mp3",
+      "durationSeconds": 22.612,
+      "turnDurations": [],
+      "bytes": 136317,
+      "sha256": "eb6c54504086ccbbd43f9c52e39bd6c03a172f19df766a6f8636dff0cf6a2691"
+    },
+    "audio_tr_b1_99": {
+      "id": "audio_tr_b1_99",
+      "filename": "audio_tr_b1_99.mp3",
+      "source": "/lesson-media/turkish/audio_tr_b1_99.mp3",
+      "durationSeconds": 25.108,
+      "turnDurations": [],
+      "bytes": 151293,
+      "sha256": "0d3c1d7437133096eff273aa7749b960273dcfca236bd7e1c38396f5a1a20508"
+    },
+    "audio_tr_b2_99": {
+      "id": "audio_tr_b2_99",
+      "filename": "audio_tr_b2_99.mp3",
+      "source": "/lesson-media/turkish/audio_tr_b2_99.mp3",
+      "durationSeconds": 28.9,
+      "turnDurations": [],
+      "bytes": 174045,
+      "sha256": "4080c8b3fb081c35c9354fb03d063e7cd2ba754827463f6d32eff01e72054257"
+    },
+    "audio_tr_c1_99": {
+      "id": "audio_tr_c1_99",
+      "filename": "audio_tr_c1_99.mp3",
+      "source": "/lesson-media/turkish/audio_tr_c1_99.mp3",
+      "durationSeconds": 26.98,
+      "turnDurations": [],
+      "bytes": 162525,
+      "sha256": "565fdf32b0ce7ed07c2ac6fe65d83887bb65f9d1bf2f6445d6cb858068332dfa"
+    },
+    "audio_tr_c2_99": {
+      "id": "audio_tr_c2_99",
+      "filename": "audio_tr_c2_99.mp3",
+      "source": "/lesson-media/turkish/audio_tr_c2_99.mp3",
+      "durationSeconds": 25.324,
+      "turnDurations": [],
+      "bytes": 152589,
+      "sha256": "a89e42a1916fb72c4e46ad676fcb25710426596f0ede416543fbe54b7f6489e1"
+    },
+    "audio_tr_tys_99": {
+      "id": "audio_tr_tys_99",
+      "filename": "audio_tr_tys_99.mp3",
+      "source": "/lesson-media/turkish/audio_tr_tys_99.mp3",
+      "durationSeconds": 57.282,
+      "turnDurations": [],
+      "bytes": 344253,
+      "sha256": "e4803623e989327c09a49029334a54668c00965d1dc676930e32d5d151942ab2"
+    },
+    "audio_tr_place_01": {
+      "id": "audio_tr_place_01",
+      "filename": "audio_tr_place_01.mp3",
+      "source": "/lesson-media/turkish/audio_tr_place_01.mp3",
+      "durationSeconds": 16.334,
+      "turnDurations": [],
+      "bytes": 98589,
+      "sha256": "4e0853d8ac4e6c6663c989681ff3330ab9b6ae054a9a3f07fd973e5c8aa6bd86"
+    },
+    "audio_tr_place_02": {
+      "id": "audio_tr_place_02",
+      "filename": "audio_tr_place_02.mp3",
+      "source": "/lesson-media/turkish/audio_tr_place_02.mp3",
+      "durationSeconds": 26.068,
+      "turnDurations": [],
+      "bytes": 157053,
+      "sha256": "71599b26a128cd476009b4f924b1d426b2a12b9a88f9104a1c00a7025d7cc99e"
+    },
+    "audio_tr_place_03": {
+      "id": "audio_tr_place_03",
+      "filename": "audio_tr_place_03.mp3",
+      "source": "/lesson-media/turkish/audio_tr_place_03.mp3",
+      "durationSeconds": 30.364,
+      "turnDurations": [],
+      "bytes": 182829,
+      "sha256": "056eefe1e04a649821be088c486311f818592fbc56d363fb538a9b9d00025702"
+    },
+    "audio_tr_c1_01": {
+      "id": "audio_tr_c1_01",
+      "filename": "audio_tr_c1_01.mp3",
+      "source": "/lesson-media/turkish/audio_tr_c1_01.mp3",
+      "durationSeconds": 36.666,
+      "turnDurations": [
+        8.688,
+        8.736,
+        9.552,
+        8.64
+      ],
+      "bytes": 220557,
+      "sha256": "ca7a1b7a6b756c1bf3e5894c7b24de3a4382277a25391713429550150c6ab36f"
+    },
+    "audio_tr_c2_01": {
+      "id": "audio_tr_c2_01",
+      "filename": "audio_tr_c2_01.mp3",
+      "source": "/lesson-media/turkish/audio_tr_c2_01.mp3",
+      "durationSeconds": 33.066,
+      "turnDurations": [
+        8.976,
+        8.208,
+        7.632,
+        7.2
+      ],
+      "bytes": 198957,
+      "sha256": "c63057ca714d6bb400de486cdf6790421bba07236351d6e3cc9c19bfa7c6614e"
+    },
+    "audio_tr_tys_01": {
+      "id": "audio_tr_tys_01",
+      "filename": "audio_tr_tys_01.mp3",
+      "source": "/lesson-media/turkish/audio_tr_tys_01.mp3",
+      "durationSeconds": 47.336,
+      "turnDurations": [
+        10.416,
+        8.256,
+        10.176,
+        5.256,
+        11.832
+      ],
+      "bytes": 284637,
+      "sha256": "299f86f62747fc6acbe433ae6b4be9f3a8d08c9b3f8a1b5593daebffe7ca2981"
+    },
+    "audio_tr_a1_01_speak": {
+      "id": "audio_tr_a1_01_speak",
+      "filename": "audio_tr_a1_01_speak.mp3",
+      "source": "/lesson-media/turkish/audio_tr_a1_01_speak.mp3",
+      "durationSeconds": 6.576,
+      "bytes": 39981,
+      "sha256": "8106d4cb636ec8ba196cb301a51095def469ecb87b43604e6f8ae39826c371ea"
+    },
+    "fc_tr_a1_01_1": {
+      "id": "fc_tr_a1_01_1",
+      "filename": "fc_tr_a1_01_1.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a1_01_1.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "91a4ed68b6a949ba6dc554873e270d71e3f59d37d5970da50ad4221b92c6426e"
+    },
+    "audio_tr_a1_01_slow": {
+      "id": "audio_tr_a1_01_slow",
+      "filename": "audio_tr_a1_01_slow.mp3",
+      "source": "/lesson-media/turkish/audio_tr_a1_01_slow.mp3",
+      "durationSeconds": 8.736,
+      "bytes": 52941,
+      "sha256": "8dd8107ef1e9857dc45361d7ca34164c9c4db6ca1840153e40e9613436ddbe82"
+    },
+    "fc_tr_a1_01_2": {
+      "id": "fc_tr_a1_01_2",
+      "filename": "fc_tr_a1_01_2.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a1_01_2.mp3",
+      "durationSeconds": 1.944,
+      "bytes": 12189,
+      "sha256": "f1a96153f21ab5adc840d9eb199fe019863907427b536c70d12535479c3ad8cc"
+    },
+    "fc_tr_a1_01_3": {
+      "id": "fc_tr_a1_01_3",
+      "filename": "fc_tr_a1_01_3.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a1_01_3.mp3",
+      "durationSeconds": 2.16,
+      "bytes": 13485,
+      "sha256": "a18f96076a9097f322ea6c0a2e199f80f1e6d825a9d2694bca391e1618a2ac2c"
+    },
+    "fc_tr_a1_01_4": {
+      "id": "fc_tr_a1_01_4",
+      "filename": "fc_tr_a1_01_4.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a1_01_4.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "fe7de37a58a6301bd3db6e7d3eb6f6461dd3f7310957b02c5b0343ea3fd445f6"
+    },
+    "audio_tr_a1_02_speak": {
+      "id": "audio_tr_a1_02_speak",
+      "filename": "audio_tr_a1_02_speak.mp3",
+      "source": "/lesson-media/turkish/audio_tr_a1_02_speak.mp3",
+      "durationSeconds": 4.296,
+      "bytes": 26301,
+      "sha256": "a7ec137b1251a9e76b3d0d2b5e29c76fb27834deba0114529e6f63f92836e8a6"
+    },
+    "audio_tr_a1_02_slow": {
+      "id": "audio_tr_a1_02_slow",
+      "filename": "audio_tr_a1_02_slow.mp3",
+      "source": "/lesson-media/turkish/audio_tr_a1_02_slow.mp3",
+      "durationSeconds": 5.712,
+      "bytes": 34797,
+      "sha256": "e75890f5c37e7b8504a8b8f54cb33961e1b974a8ea1605a7fed6ded45cd3a407"
+    },
+    "fc_tr_a1_02_2": {
+      "id": "fc_tr_a1_02_2",
+      "filename": "fc_tr_a1_02_2.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a1_02_2.mp3",
+      "durationSeconds": 1.896,
+      "bytes": 11901,
+      "sha256": "00a2c04f89b16eb50ba5fb3d222fa12285fd0f790f32ab7f8fd8490d5472c920"
+    },
+    "fc_tr_a1_02_1": {
+      "id": "fc_tr_a1_02_1",
+      "filename": "fc_tr_a1_02_1.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a1_02_1.mp3",
+      "durationSeconds": 2.04,
+      "bytes": 12765,
+      "sha256": "4758753e5012c1f64ba29186bbb873c5e44de6a5ce7fb089070aced1996237bf"
+    },
+    "fc_tr_a1_02_3": {
+      "id": "fc_tr_a1_02_3",
+      "filename": "fc_tr_a1_02_3.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a1_02_3.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "0b04e900f77ac1da737a71326c8bc8e043c154b8578d7bb1f6ff75fa53c6e408"
+    },
+    "fc_tr_a1_02_4": {
+      "id": "fc_tr_a1_02_4",
+      "filename": "fc_tr_a1_02_4.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a1_02_4.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "7ce900477198b15de07bab118232c5979106fb2d3f76d401ae5927bf28048aa5"
+    },
+    "audio_tr_a1_03_speak": {
+      "id": "audio_tr_a1_03_speak",
+      "filename": "audio_tr_a1_03_speak.mp3",
+      "source": "/lesson-media/turkish/audio_tr_a1_03_speak.mp3",
+      "durationSeconds": 4.68,
+      "bytes": 28605,
+      "sha256": "4c3dba6195e0d85dfae6a477080f378de3cea26e0e529b2e3021f2e19a46089b"
+    },
+    "fc_tr_a1_03_1": {
+      "id": "fc_tr_a1_03_1",
+      "filename": "fc_tr_a1_03_1.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a1_03_1.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "668a199d88ca826dcbdced181798c71622d0e218bb490819ece311bf3de509f4"
+    },
+    "audio_tr_a1_03_slow": {
+      "id": "audio_tr_a1_03_slow",
+      "filename": "audio_tr_a1_03_slow.mp3",
+      "source": "/lesson-media/turkish/audio_tr_a1_03_slow.mp3",
+      "durationSeconds": 6.216,
+      "bytes": 37821,
+      "sha256": "56eba0a0f33a9f68b3b133703ecb44881d0201b204d4de19b01c99a5d8c92c45"
+    },
+    "fc_tr_a1_03_2": {
+      "id": "fc_tr_a1_03_2",
+      "filename": "fc_tr_a1_03_2.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a1_03_2.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "a3b8751d9373ba7d24c5054b652249ac0b722e24277d91e52e88eb9b393caf3e"
+    },
+    "fc_tr_a1_03_3": {
+      "id": "fc_tr_a1_03_3",
+      "filename": "fc_tr_a1_03_3.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a1_03_3.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "0d2fac5d3ec2eef8f8c24ec54a992d431442533eade72675cb1865ba009ee6b2"
+    },
+    "fc_tr_a1_03_4": {
+      "id": "fc_tr_a1_03_4",
+      "filename": "fc_tr_a1_03_4.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a1_03_4.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "5a1257d0fa062943a3b78700983dccf2671bf52bdefc229ff41debabdf48d8cf"
+    },
+    "audio_tr_a1_04_speak": {
+      "id": "audio_tr_a1_04_speak",
+      "filename": "audio_tr_a1_04_speak.mp3",
+      "source": "/lesson-media/turkish/audio_tr_a1_04_speak.mp3",
+      "durationSeconds": 3.816,
+      "bytes": 23421,
+      "sha256": "2ebdef01fca22e3b60f06251c840c7b417b6b21ff7402ea92b06036c89617ef7"
+    },
+    "audio_tr_a1_04_slow": {
+      "id": "audio_tr_a1_04_slow",
+      "filename": "audio_tr_a1_04_slow.mp3",
+      "source": "/lesson-media/turkish/audio_tr_a1_04_slow.mp3",
+      "durationSeconds": 5.064,
+      "bytes": 30909,
+      "sha256": "515758bdfad09fdbdc40f31d0784e10e8d5d605989c42afa487685deea7f2415"
+    },
+    "fc_tr_a1_04_1": {
+      "id": "fc_tr_a1_04_1",
+      "filename": "fc_tr_a1_04_1.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a1_04_1.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "6db3ec1f25747677d4a97bd80721be79115704fdf98df27625e4fb2a85604632"
+    },
+    "fc_tr_a1_04_2": {
+      "id": "fc_tr_a1_04_2",
+      "filename": "fc_tr_a1_04_2.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a1_04_2.mp3",
+      "durationSeconds": 2.256,
+      "bytes": 14061,
+      "sha256": "ce522bb9055a5396da3a47579deb742a4774977b9865091626588f0376a31e3f"
+    },
+    "fc_tr_a1_04_3": {
+      "id": "fc_tr_a1_04_3",
+      "filename": "fc_tr_a1_04_3.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a1_04_3.mp3",
+      "durationSeconds": 1.896,
+      "bytes": 11901,
+      "sha256": "1014c96f4004879aa8c5ca6bbff8fce1de5ca273233284e8171fc49da2a3d729"
+    },
+    "fc_tr_a1_04_4": {
+      "id": "fc_tr_a1_04_4",
+      "filename": "fc_tr_a1_04_4.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a1_04_4.mp3",
+      "durationSeconds": 2.112,
+      "bytes": 13197,
+      "sha256": "a0e22e0f7368ecbbd5b226d6e8111979b35fddd803c82b4dc447555a864aba0b"
+    },
+    "audio_tr_a1_05_speak": {
+      "id": "audio_tr_a1_05_speak",
+      "filename": "audio_tr_a1_05_speak.mp3",
+      "source": "/lesson-media/turkish/audio_tr_a1_05_speak.mp3",
+      "durationSeconds": 4.368,
+      "bytes": 26733,
+      "sha256": "6d622a7a2e83bf776e03b62a00f0944e3ffdfc6b0a59774b75130e82276e87b0"
+    },
+    "audio_tr_a1_05_slow": {
+      "id": "audio_tr_a1_05_slow",
+      "filename": "audio_tr_a1_05_slow.mp3",
+      "source": "/lesson-media/turkish/audio_tr_a1_05_slow.mp3",
+      "durationSeconds": 5.784,
+      "bytes": 35229,
+      "sha256": "2c5917bb14dbcdb785e47c09b44f255e4cd5fae7a16c6e222e7ba0b013d40240"
+    },
+    "fc_tr_a1_05_1": {
+      "id": "fc_tr_a1_05_1",
+      "filename": "fc_tr_a1_05_1.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a1_05_1.mp3",
+      "durationSeconds": 1.896,
+      "bytes": 11901,
+      "sha256": "4f6eae34d7d382eb3361b7407bbc6f9fac2d103090b67762663ececeedac43b6"
+    },
+    "fc_tr_a1_05_2": {
+      "id": "fc_tr_a1_05_2",
+      "filename": "fc_tr_a1_05_2.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a1_05_2.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "adfe6b55248f96dd8104a1705a77e12a2b6ca7e610ad770d96fa263b99da9569"
+    },
+    "fc_tr_a1_05_3": {
+      "id": "fc_tr_a1_05_3",
+      "filename": "fc_tr_a1_05_3.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a1_05_3.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "c12fa900463a6608d5b90f9fb9457e7d34ac1f0c131abba137cb664cdf633cc1"
+    },
+    "fc_tr_a1_05_4": {
+      "id": "fc_tr_a1_05_4",
+      "filename": "fc_tr_a1_05_4.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a1_05_4.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "8526dc2ed770a779f325b10946cee1ca6f01ee5e0432bc5bff10cc7c2a132803"
+    },
+    "audio_tr_a1_06_speak": {
+      "id": "audio_tr_a1_06_speak",
+      "filename": "audio_tr_a1_06_speak.mp3",
+      "source": "/lesson-media/turkish/audio_tr_a1_06_speak.mp3",
+      "durationSeconds": 5.688,
+      "bytes": 34653,
+      "sha256": "c32b5ad17cb924adfe267ef39b31827eb78bc98d11fba78f25efee117de307fd"
+    },
+    "audio_tr_a1_06_slow": {
+      "id": "audio_tr_a1_06_slow",
+      "filename": "audio_tr_a1_06_slow.mp3",
+      "source": "/lesson-media/turkish/audio_tr_a1_06_slow.mp3",
+      "durationSeconds": 7.56,
+      "bytes": 45885,
+      "sha256": "f0ccb557d5340ca4e5782082c29c1e46af1998ffd1b3a330c888749e1ec5ef00"
+    },
+    "fc_tr_a1_06_1": {
+      "id": "fc_tr_a1_06_1",
+      "filename": "fc_tr_a1_06_1.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a1_06_1.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "c88292a332e043ea4051907c01aa7f36b5a27a02c478dbdeaa32dbb6049d9131"
+    },
+    "fc_tr_a1_06_2": {
+      "id": "fc_tr_a1_06_2",
+      "filename": "fc_tr_a1_06_2.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a1_06_2.mp3",
+      "durationSeconds": 2.064,
+      "bytes": 12909,
+      "sha256": "5ee7b8bf0e15d89bb17607bec3169be84c93b60da34366d3d61ae6f29cf5a11d"
+    },
+    "fc_tr_a1_06_3": {
+      "id": "fc_tr_a1_06_3",
+      "filename": "fc_tr_a1_06_3.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a1_06_3.mp3",
+      "durationSeconds": 2.184,
+      "bytes": 13629,
+      "sha256": "27858028b27588bc25cdccdfaedbbd2b18d874fe2f32c88ca556ad15a6980496"
+    },
+    "fc_tr_a1_06_4": {
+      "id": "fc_tr_a1_06_4",
+      "filename": "fc_tr_a1_06_4.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a1_06_4.mp3",
+      "durationSeconds": 2.352,
+      "bytes": 14637,
+      "sha256": "1addd153689735d7cc7e96b159c50d5f06482c6c7acbe39d68a737ab7b90951b"
+    },
+    "audio_tr_a2_01_speak": {
+      "id": "audio_tr_a2_01_speak",
+      "filename": "audio_tr_a2_01_speak.mp3",
+      "source": "/lesson-media/turkish/audio_tr_a2_01_speak.mp3",
+      "durationSeconds": 4.992,
+      "bytes": 30477,
+      "sha256": "7be5dee603ac08cfffefc280e6aa1df3f45d45dda621e1bfe66fa91506081aa8"
+    },
+    "audio_tr_a2_01_slow": {
+      "id": "audio_tr_a2_01_slow",
+      "filename": "audio_tr_a2_01_slow.mp3",
+      "source": "/lesson-media/turkish/audio_tr_a2_01_slow.mp3",
+      "durationSeconds": 6.624,
+      "bytes": 40269,
+      "sha256": "238e2ae4847f15e9307840bd965cab7e368992b0ca90654a3569112e328d5fa2"
+    },
+    "fc_tr_a2_01_1": {
+      "id": "fc_tr_a2_01_1",
+      "filename": "fc_tr_a2_01_1.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a2_01_1.mp3",
+      "durationSeconds": 2.16,
+      "bytes": 13485,
+      "sha256": "133ba147f3d7f52c9bbf7577d3b2fa748881c0c595f5d05e1672cd7dab7b2094"
+    },
+    "fc_tr_a2_01_2": {
+      "id": "fc_tr_a2_01_2",
+      "filename": "fc_tr_a2_01_2.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a2_01_2.mp3",
+      "durationSeconds": 2.208,
+      "bytes": 13773,
+      "sha256": "0b3c8feedd67fa5e304f304079d873ad1a638e574a352da66284c9b46601b6a1"
+    },
+    "fc_tr_a2_01_3": {
+      "id": "fc_tr_a2_01_3",
+      "filename": "fc_tr_a2_01_3.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a2_01_3.mp3",
+      "durationSeconds": 2.304,
+      "bytes": 14349,
+      "sha256": "4ded84b530f3c7241c48d08dd806f38b9928cec712a98e7580954bec57fc1999"
+    },
+    "fc_tr_a2_01_4": {
+      "id": "fc_tr_a2_01_4",
+      "filename": "fc_tr_a2_01_4.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a2_01_4.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "fc1c289973332036dbdbf759d1f21b790d8bab7f77caa08351f616aaa4c688d9"
+    },
+    "audio_tr_a2_02_speak": {
+      "id": "audio_tr_a2_02_speak",
+      "filename": "audio_tr_a2_02_speak.mp3",
+      "source": "/lesson-media/turkish/audio_tr_a2_02_speak.mp3",
+      "durationSeconds": 4.824,
+      "bytes": 29469,
+      "sha256": "2d5a45a2be857dd7ca401dbdb67f28d616a68658ed269f4954e4b7caa0184a5e"
+    },
+    "audio_tr_a2_02_slow": {
+      "id": "audio_tr_a2_02_slow",
+      "filename": "audio_tr_a2_02_slow.mp3",
+      "source": "/lesson-media/turkish/audio_tr_a2_02_slow.mp3",
+      "durationSeconds": 6.432,
+      "bytes": 39117,
+      "sha256": "b66ba385339ab87069e96ea1bb279806a508de83e457fbcaaf75d0fc7f8202ea"
+    },
+    "fc_tr_a2_02_1": {
+      "id": "fc_tr_a2_02_1",
+      "filename": "fc_tr_a2_02_1.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a2_02_1.mp3",
+      "durationSeconds": 2.04,
+      "bytes": 12765,
+      "sha256": "dd8c36c3132a30b716e3953fae6a7e91a49e04a14544b8dad2a1c60bd7d01f00"
+    },
+    "fc_tr_a2_02_2": {
+      "id": "fc_tr_a2_02_2",
+      "filename": "fc_tr_a2_02_2.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a2_02_2.mp3",
+      "durationSeconds": 2.136,
+      "bytes": 13341,
+      "sha256": "7fe1ba03b9b08108730dac6bb5994fd2b6e5e20fc8b5dad156c98d261bd770db"
+    },
+    "fc_tr_a2_02_3": {
+      "id": "fc_tr_a2_02_3",
+      "filename": "fc_tr_a2_02_3.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a2_02_3.mp3",
+      "durationSeconds": 2.16,
+      "bytes": 13485,
+      "sha256": "e34bde89f4401b2f2734ad74ecdea231c3ba30d290ec98d7cce43cc486194306"
+    },
+    "fc_tr_a2_02_4": {
+      "id": "fc_tr_a2_02_4",
+      "filename": "fc_tr_a2_02_4.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a2_02_4.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "462db543fd8aa3a850cfac4c0bf3c11c6095d70d1d6411f01afa5cca67c39fe9"
+    },
+    "audio_tr_a2_03_speak": {
+      "id": "audio_tr_a2_03_speak",
+      "filename": "audio_tr_a2_03_speak.mp3",
+      "source": "/lesson-media/turkish/audio_tr_a2_03_speak.mp3",
+      "durationSeconds": 5.664,
+      "bytes": 34509,
+      "sha256": "8156eb7c49f1b106c361cde7d65638b61c13d897bcaf9f21287d6c79351fb906"
+    },
+    "audio_tr_a2_03_slow": {
+      "id": "audio_tr_a2_03_slow",
+      "filename": "audio_tr_a2_03_slow.mp3",
+      "source": "/lesson-media/turkish/audio_tr_a2_03_slow.mp3",
+      "durationSeconds": 7.536,
+      "bytes": 45741,
+      "sha256": "1f18ba3d57647356e8fb431a80d6529882e983ef790614a30d3ead551a0c6efd"
+    },
+    "fc_tr_a2_03_1": {
+      "id": "fc_tr_a2_03_1",
+      "filename": "fc_tr_a2_03_1.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a2_03_1.mp3",
+      "durationSeconds": 2.136,
+      "bytes": 13341,
+      "sha256": "ca44330f018a2e7af1905496362e4f7063928167a6a13fed808f5383bb7f3c85"
+    },
+    "fc_tr_a2_03_2": {
+      "id": "fc_tr_a2_03_2",
+      "filename": "fc_tr_a2_03_2.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a2_03_2.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "e5d5ed343ac831d5984980b16825e3bb6299aba58af5c1aa5b59b587f2039ecb"
+    },
+    "fc_tr_a2_03_3": {
+      "id": "fc_tr_a2_03_3",
+      "filename": "fc_tr_a2_03_3.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a2_03_3.mp3",
+      "durationSeconds": 2.256,
+      "bytes": 14061,
+      "sha256": "cb44f33aa31d93bee298257dc00bd5cb2d4e5140bf3c2b8c6b26f84cac1918cf"
+    },
+    "fc_tr_a2_03_4": {
+      "id": "fc_tr_a2_03_4",
+      "filename": "fc_tr_a2_03_4.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a2_03_4.mp3",
+      "durationSeconds": 2.064,
+      "bytes": 12909,
+      "sha256": "85de56d423c91e0d59724adebd169e7856dc79fe33f0d5c9e1519b2fd4b6c580"
+    },
+    "audio_tr_a2_04_speak": {
+      "id": "audio_tr_a2_04_speak",
+      "filename": "audio_tr_a2_04_speak.mp3",
+      "source": "/lesson-media/turkish/audio_tr_a2_04_speak.mp3",
+      "durationSeconds": 4.992,
+      "bytes": 30477,
+      "sha256": "9e968477073a54111c0ae8d46e372a8956a75f3d084dfb567be23ae67fdbf86a"
+    },
+    "audio_tr_a2_04_slow": {
+      "id": "audio_tr_a2_04_slow",
+      "filename": "audio_tr_a2_04_slow.mp3",
+      "source": "/lesson-media/turkish/audio_tr_a2_04_slow.mp3",
+      "durationSeconds": 6.648,
+      "bytes": 40413,
+      "sha256": "bb319bf29c0836c5916b748195450b655f8e2a94ffb1d9ce869f7725a3c41766"
+    },
+    "fc_tr_a2_04_1": {
+      "id": "fc_tr_a2_04_1",
+      "filename": "fc_tr_a2_04_1.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a2_04_1.mp3",
+      "durationSeconds": 2.064,
+      "bytes": 12909,
+      "sha256": "c19d47a3f54401bca927397c6c38d28f15b727b8e02ec6c47035dddecd13dedf"
+    },
+    "fc_tr_a2_04_2": {
+      "id": "fc_tr_a2_04_2",
+      "filename": "fc_tr_a2_04_2.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a2_04_2.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "f8cb98bc62a07f1d44dfe71f210deafe16f540ac05c1f48e615798d0ffe5a1d6"
+    },
+    "fc_tr_a2_04_3": {
+      "id": "fc_tr_a2_04_3",
+      "filename": "fc_tr_a2_04_3.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a2_04_3.mp3",
+      "durationSeconds": 2.28,
+      "bytes": 14205,
+      "sha256": "ca7671fa38af36be84d3b696b8d84db9053bf18ea939e55fe8894ef5e664e286"
+    },
+    "fc_tr_a2_04_4": {
+      "id": "fc_tr_a2_04_4",
+      "filename": "fc_tr_a2_04_4.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a2_04_4.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "80a8b5c6ad1020b855ff27686e5c05629fe3fe06863923ee5b2be9a2a93ba559"
+    },
+    "audio_tr_a2_05_speak": {
+      "id": "audio_tr_a2_05_speak",
+      "filename": "audio_tr_a2_05_speak.mp3",
+      "source": "/lesson-media/turkish/audio_tr_a2_05_speak.mp3",
+      "durationSeconds": 5.136,
+      "bytes": 31341,
+      "sha256": "2ec8d933ec603a6c35ec249eebe61e1bd48df84b0bf301cd6d29449541d9dca3"
+    },
+    "audio_tr_a2_05_slow": {
+      "id": "audio_tr_a2_05_slow",
+      "filename": "audio_tr_a2_05_slow.mp3",
+      "source": "/lesson-media/turkish/audio_tr_a2_05_slow.mp3",
+      "durationSeconds": 6.816,
+      "bytes": 41421,
+      "sha256": "7c82262f2d766a91221f702ad6fb62e450b72d4a382f341d3755e478dfddd56c"
+    },
+    "fc_tr_a2_05_1": {
+      "id": "fc_tr_a2_05_1",
+      "filename": "fc_tr_a2_05_1.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a2_05_1.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "4bccde3d9f67af80d85593c403778f2ae1b10f8c3754304f59b34ddf0015001b"
+    },
+    "fc_tr_a2_05_2": {
+      "id": "fc_tr_a2_05_2",
+      "filename": "fc_tr_a2_05_2.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a2_05_2.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "07e18c9549b65bc093477f1820a167cbaecb2ae0ac446a0279872e6b6b4fd050"
+    },
+    "fc_tr_a2_05_3": {
+      "id": "fc_tr_a2_05_3",
+      "filename": "fc_tr_a2_05_3.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a2_05_3.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "ecc6d9239b08876060708d6da45a628fcdbdc6e40a48bc696483f70ee220b283"
+    },
+    "fc_tr_a2_05_4": {
+      "id": "fc_tr_a2_05_4",
+      "filename": "fc_tr_a2_05_4.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a2_05_4.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "c8edafef7a0b4da507292c54fd827e0dd598d2945971bd1e66b13d7caa62b389"
+    },
+    "audio_tr_a2_06_speak": {
+      "id": "audio_tr_a2_06_speak",
+      "filename": "audio_tr_a2_06_speak.mp3",
+      "source": "/lesson-media/turkish/audio_tr_a2_06_speak.mp3",
+      "durationSeconds": 7.008,
+      "bytes": 42573,
+      "sha256": "738cd3a064df34cdbd492b4bc1bbc7bf71b11e07227aaa81ee3e41dc34622f03"
+    },
+    "audio_tr_a2_06_slow": {
+      "id": "audio_tr_a2_06_slow",
+      "filename": "audio_tr_a2_06_slow.mp3",
+      "source": "/lesson-media/turkish/audio_tr_a2_06_slow.mp3",
+      "durationSeconds": 9.336,
+      "bytes": 56541,
+      "sha256": "6e5d0c54b3f4dac8fed46029d31624ef929010f19d9c4f0b69e54c4a4b5f247f"
+    },
+    "fc_tr_a2_06_1": {
+      "id": "fc_tr_a2_06_1",
+      "filename": "fc_tr_a2_06_1.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a2_06_1.mp3",
+      "durationSeconds": 2.112,
+      "bytes": 13197,
+      "sha256": "94238c4cfde436fea53c233e13501fec348d1e2cecd115362d254a047f3ec290"
+    },
+    "fc_tr_a2_06_2": {
+      "id": "fc_tr_a2_06_2",
+      "filename": "fc_tr_a2_06_2.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a2_06_2.mp3",
+      "durationSeconds": 2.52,
+      "bytes": 15645,
+      "sha256": "8604f75ccfc9716692f80bf3f0cd01080af3495dd87491c7eac010f03ddca543"
+    },
+    "fc_tr_a2_06_3": {
+      "id": "fc_tr_a2_06_3",
+      "filename": "fc_tr_a2_06_3.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a2_06_3.mp3",
+      "durationSeconds": 2.472,
+      "bytes": 15357,
+      "sha256": "91288006277ca6747bb87289b91a4bef8a0b6ab4b693966490a9e6d921ac7efa"
+    },
+    "fc_tr_a2_06_4": {
+      "id": "fc_tr_a2_06_4",
+      "filename": "fc_tr_a2_06_4.mp3",
+      "source": "/lesson-media/turkish/fc_tr_a2_06_4.mp3",
+      "durationSeconds": 2.4,
+      "bytes": 14925,
+      "sha256": "50b6e55c7d4b1f20e09438fd6fe0435109244fa4533a03bb9ae55d0dbe2e0e9f"
+    },
+    "fc_tr_b1_01_1": {
+      "id": "fc_tr_b1_01_1",
+      "filename": "fc_tr_b1_01_1.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b1_01_1.mp3",
+      "durationSeconds": 2.304,
+      "bytes": 14349,
+      "sha256": "89cc3b451668f57c3417f0dadf9c37fe5c6697a132631604277cf65beabd7ff7"
+    },
+    "fc_tr_b1_01_3": {
+      "id": "fc_tr_b1_01_3",
+      "filename": "fc_tr_b1_01_3.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b1_01_3.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "cf63a5a7ced1769cbcef29a215f5180b56e8eefba2e1182f5003e62a0860c706"
+    },
+    "fc_tr_b1_01_4": {
+      "id": "fc_tr_b1_01_4",
+      "filename": "fc_tr_b1_01_4.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b1_01_4.mp3",
+      "durationSeconds": 2.592,
+      "bytes": 16077,
+      "sha256": "abfd0e8f15ed85c9cac591af8cf1cc542d241ef813338b40ed4c765b69d1dfb4"
+    },
+    "fc_tr_b1_01_2": {
+      "id": "fc_tr_b1_01_2",
+      "filename": "fc_tr_b1_01_2.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b1_01_2.mp3",
+      "durationSeconds": 2.28,
+      "bytes": 14205,
+      "sha256": "cefccaf2f012837336820f811de405a9b83dcf65fdf9e02b51b8b8b963f052aa"
+    },
+    "audio_tr_b1_01_slow": {
+      "id": "audio_tr_b1_01_slow",
+      "filename": "audio_tr_b1_01_slow.mp3",
+      "source": "/lesson-media/turkish/audio_tr_b1_01_slow.mp3",
+      "durationSeconds": 7.8,
+      "bytes": 47325,
+      "sha256": "45ddb5ca5ebe84bd83da35a25ba7c2380046581c910d9d5d47c6c73dc98a0648"
+    },
+    "audio_tr_b1_01_speak": {
+      "id": "audio_tr_b1_01_speak",
+      "filename": "audio_tr_b1_01_speak.mp3",
+      "source": "/lesson-media/turkish/audio_tr_b1_01_speak.mp3",
+      "durationSeconds": 5.856,
+      "bytes": 35661,
+      "sha256": "e95cfbcaee7a6a366b03e99e993ba0788d3c5f67cac257e51276f593f2f5bcad"
+    },
+    "fc_tr_b1_02_1": {
+      "id": "fc_tr_b1_02_1",
+      "filename": "fc_tr_b1_02_1.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b1_02_1.mp3",
+      "durationSeconds": 2.088,
+      "bytes": 13053,
+      "sha256": "76c816c8385ad483f60f0aa29adfa63938a0a393f3e37ac6a145672a0872f6d7"
+    },
+    "audio_tr_b1_02_speak": {
+      "id": "audio_tr_b1_02_speak",
+      "filename": "audio_tr_b1_02_speak.mp3",
+      "source": "/lesson-media/turkish/audio_tr_b1_02_speak.mp3",
+      "durationSeconds": 6.36,
+      "bytes": 38685,
+      "sha256": "4f2fb7110ad49e8ebf396c0cc82e0bf0cd454dbfc551709223b8e65d31c9c354"
+    },
+    "audio_tr_b1_02_slow": {
+      "id": "audio_tr_b1_02_slow",
+      "filename": "audio_tr_b1_02_slow.mp3",
+      "source": "/lesson-media/turkish/audio_tr_b1_02_slow.mp3",
+      "durationSeconds": 8.448,
+      "bytes": 51213,
+      "sha256": "87e639ad44f3865fdf7b984c603c26cb7c9cba3dbd6184d14a8d25a2aba5479e"
+    },
+    "fc_tr_b1_02_2": {
+      "id": "fc_tr_b1_02_2",
+      "filename": "fc_tr_b1_02_2.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b1_02_2.mp3",
+      "durationSeconds": 2.16,
+      "bytes": 13485,
+      "sha256": "615523a66d456d65e44046d3db3879b5b8aba711a6b74ccdc0af2f1af34296d0"
+    },
+    "fc_tr_b1_02_3": {
+      "id": "fc_tr_b1_02_3",
+      "filename": "fc_tr_b1_02_3.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b1_02_3.mp3",
+      "durationSeconds": 1.896,
+      "bytes": 11901,
+      "sha256": "c352f46828ad6a07530b06883312cbb6af81d7a84dbbb9ec0df8ec690e86301f"
+    },
+    "fc_tr_b1_02_4": {
+      "id": "fc_tr_b1_02_4",
+      "filename": "fc_tr_b1_02_4.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b1_02_4.mp3",
+      "durationSeconds": 2.808,
+      "bytes": 17373,
+      "sha256": "73e70a50d87109fb3d23d61456e6edb07df9d75c29077a6db1e8c0dbd6a93ad8"
+    },
+    "fc_tr_b1_03_1": {
+      "id": "fc_tr_b1_03_1",
+      "filename": "fc_tr_b1_03_1.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b1_03_1.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "a617ab355e8033df189e611d90f1ff91a475857590f6419046455fc24f3d7578"
+    },
+    "fc_tr_b1_03_2": {
+      "id": "fc_tr_b1_03_2",
+      "filename": "fc_tr_b1_03_2.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b1_03_2.mp3",
+      "durationSeconds": 2.664,
+      "bytes": 16509,
+      "sha256": "e55718b81d1801b5b033ceaa408b4d5d235c5d75695a31d306dd6ab21e163b8c"
+    },
+    "fc_tr_b1_03_3": {
+      "id": "fc_tr_b1_03_3",
+      "filename": "fc_tr_b1_03_3.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b1_03_3.mp3",
+      "durationSeconds": 2.184,
+      "bytes": 13629,
+      "sha256": "6deb998d1dc85b72ef0e12f2acc4ccfa7d37ecdf971de1e30bb85fc852fc2aad"
+    },
+    "audio_tr_b1_03_slow": {
+      "id": "audio_tr_b1_03_slow",
+      "filename": "audio_tr_b1_03_slow.mp3",
+      "source": "/lesson-media/turkish/audio_tr_b1_03_slow.mp3",
+      "durationSeconds": 8.304,
+      "bytes": 50349,
+      "sha256": "9f2484e30b7c8fd45c8ed5e72313966835aaecd60ccaad334f8456a7938be946"
+    },
+    "fc_tr_b1_03_4": {
+      "id": "fc_tr_b1_03_4",
+      "filename": "fc_tr_b1_03_4.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b1_03_4.mp3",
+      "durationSeconds": 2.016,
+      "bytes": 12621,
+      "sha256": "87958e95351d53d82919db672eebb0a156a7a3dc82e294375176fe50cc3c0512"
+    },
+    "audio_tr_b1_03_speak": {
+      "id": "audio_tr_b1_03_speak",
+      "filename": "audio_tr_b1_03_speak.mp3",
+      "source": "/lesson-media/turkish/audio_tr_b1_03_speak.mp3",
+      "durationSeconds": 6.24,
+      "bytes": 37965,
+      "sha256": "cff5ac624a1bf18d9d34e38c3afcde7d4422270c064fd0cb1d4067ba34739193"
+    },
+    "fc_tr_b1_04_1": {
+      "id": "fc_tr_b1_04_1",
+      "filename": "fc_tr_b1_04_1.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b1_04_1.mp3",
+      "durationSeconds": 2.04,
+      "bytes": 12765,
+      "sha256": "c87af785343e080e5aed739761e4b8ee825a32ccd466107f44fddc7a88b643bf"
+    },
+    "fc_tr_b1_04_2": {
+      "id": "fc_tr_b1_04_2",
+      "filename": "fc_tr_b1_04_2.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b1_04_2.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "cff66344dd3e08b372550770e5232147ec3d8e0d2c51e0405e7249653859b7f0"
+    },
+    "fc_tr_b1_04_3": {
+      "id": "fc_tr_b1_04_3",
+      "filename": "fc_tr_b1_04_3.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b1_04_3.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "6d4dbb48c15b0bf4deece6bf5b91a57f3ce1e700224e43eaf40d164e56a45674"
+    },
+    "audio_tr_b1_04_speak": {
+      "id": "audio_tr_b1_04_speak",
+      "filename": "audio_tr_b1_04_speak.mp3",
+      "source": "/lesson-media/turkish/audio_tr_b1_04_speak.mp3",
+      "durationSeconds": 7.032,
+      "bytes": 42717,
+      "sha256": "a497e323b31211ae7e40132c01d8315060c30a58e45732cfae94231c2e3b5038"
+    },
+    "audio_tr_b1_04_slow": {
+      "id": "audio_tr_b1_04_slow",
+      "filename": "audio_tr_b1_04_slow.mp3",
+      "source": "/lesson-media/turkish/audio_tr_b1_04_slow.mp3",
+      "durationSeconds": 9.336,
+      "bytes": 56541,
+      "sha256": "4b84941489ceb068e48bfe342e3e29925e2a15ff1bcafc4fad0574d3c5f47b94"
+    },
+    "fc_tr_b1_04_4": {
+      "id": "fc_tr_b1_04_4",
+      "filename": "fc_tr_b1_04_4.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b1_04_4.mp3",
+      "durationSeconds": 1.896,
+      "bytes": 11901,
+      "sha256": "d20d3a6df1347871d377a006862cb5131db28152151fec076ce757b944d4acaf"
+    },
+    "fc_tr_b1_05_1": {
+      "id": "fc_tr_b1_05_1",
+      "filename": "fc_tr_b1_05_1.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b1_05_1.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "ab4662d28964110fccdda2e1aac484bc0361a1a6d91ab800c3a2b734a41e0cb7"
+    },
+    "fc_tr_b1_05_2": {
+      "id": "fc_tr_b1_05_2",
+      "filename": "fc_tr_b1_05_2.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b1_05_2.mp3",
+      "durationSeconds": 2.352,
+      "bytes": 14637,
+      "sha256": "2deac9388dd6b63b809d61613861bfcd5ccdf92f8bcc48414724b88bf4cd172a"
+    },
+    "fc_tr_b1_05_3": {
+      "id": "fc_tr_b1_05_3",
+      "filename": "fc_tr_b1_05_3.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b1_05_3.mp3",
+      "durationSeconds": 1.944,
+      "bytes": 12189,
+      "sha256": "d01fc56d22753afee0e6dac0fefa6ebf723de18a5ae0281a49e9d895d651d326"
+    },
+    "audio_tr_b1_05_slow": {
+      "id": "audio_tr_b1_05_slow",
+      "filename": "audio_tr_b1_05_slow.mp3",
+      "source": "/lesson-media/turkish/audio_tr_b1_05_slow.mp3",
+      "durationSeconds": 9.984,
+      "bytes": 60429,
+      "sha256": "9a8d3c4ec3b55e7274b47d540a1151d11ef60304def8988d0ba055cd470fcd90"
+    },
+    "fc_tr_b1_05_4": {
+      "id": "fc_tr_b1_05_4",
+      "filename": "fc_tr_b1_05_4.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b1_05_4.mp3",
+      "durationSeconds": 1.992,
+      "bytes": 12477,
+      "sha256": "89d198ac7fd4f12c8b537a0f2a0929d59c35872b7997ba50ca7a9f42f40f2736"
+    },
+    "audio_tr_b1_05_speak": {
+      "id": "audio_tr_b1_05_speak",
+      "filename": "audio_tr_b1_05_speak.mp3",
+      "source": "/lesson-media/turkish/audio_tr_b1_05_speak.mp3",
+      "durationSeconds": 7.488,
+      "bytes": 45453,
+      "sha256": "a21c8f04939571a0d44ac0d729d1bdd617fb0095735c5f07ac41e94749ada675"
+    },
+    "fc_tr_b1_06_1": {
+      "id": "fc_tr_b1_06_1",
+      "filename": "fc_tr_b1_06_1.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b1_06_1.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "37387941350d4ac967252438d022e22448150a00f979ec77c8e6f729722d968d"
+    },
+    "audio_tr_b1_06_speak": {
+      "id": "audio_tr_b1_06_speak",
+      "filename": "audio_tr_b1_06_speak.mp3",
+      "source": "/lesson-media/turkish/audio_tr_b1_06_speak.mp3",
+      "durationSeconds": 6.792,
+      "bytes": 41277,
+      "sha256": "d06bbc5572182a5fb6baa09330e36fa7a09a20caddd83e52e867717e869b5a7c"
+    },
+    "fc_tr_b1_06_3": {
+      "id": "fc_tr_b1_06_3",
+      "filename": "fc_tr_b1_06_3.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b1_06_3.mp3",
+      "durationSeconds": 2.232,
+      "bytes": 13917,
+      "sha256": "d1a0a183adfd6c76988ea5408ab24e61b8a2587872771ec1e70b1b68c5c5e8b6"
+    },
+    "fc_tr_b1_06_4": {
+      "id": "fc_tr_b1_06_4",
+      "filename": "fc_tr_b1_06_4.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b1_06_4.mp3",
+      "durationSeconds": 2.616,
+      "bytes": 16221,
+      "sha256": "04c3b702d2e05d572548a97729f8bbfcc04bb111cf783701cfad76f025baae1d"
+    },
+    "fc_tr_b1_06_2": {
+      "id": "fc_tr_b1_06_2",
+      "filename": "fc_tr_b1_06_2.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b1_06_2.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "d429c784407170c169881d22c8b5c393bb73f6b4e6fe43a8449f9123def066d3"
+    },
+    "audio_tr_b1_06_slow": {
+      "id": "audio_tr_b1_06_slow",
+      "filename": "audio_tr_b1_06_slow.mp3",
+      "source": "/lesson-media/turkish/audio_tr_b1_06_slow.mp3",
+      "durationSeconds": 9.048,
+      "bytes": 54813,
+      "sha256": "4f84f93b3e7d920e6757496aa6cc1e38f7f5b163d0205dab078fde8b8b6999a9"
+    },
+    "fc_tr_b2_01_1": {
+      "id": "fc_tr_b2_01_1",
+      "filename": "fc_tr_b2_01_1.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b2_01_1.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "b07bbe52734b2e2b438eb03f6aa9dd0986afc03db7dd2b2bd83a7a5822621b93"
+    },
+    "audio_tr_b2_01_speak": {
+      "id": "audio_tr_b2_01_speak",
+      "filename": "audio_tr_b2_01_speak.mp3",
+      "source": "/lesson-media/turkish/audio_tr_b2_01_speak.mp3",
+      "durationSeconds": 5.64,
+      "bytes": 34365,
+      "sha256": "8be821b13a85f244f1a02315ca6bff488a089704279a98d63a8a25cb39bd3d98"
+    },
+    "fc_tr_b2_01_2": {
+      "id": "fc_tr_b2_01_2",
+      "filename": "fc_tr_b2_01_2.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b2_01_2.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "b0c8fd29c56327f31281a9b4140644a87a87c399a776485e8ba77b45c003232f"
+    },
+    "audio_tr_b2_01_slow": {
+      "id": "audio_tr_b2_01_slow",
+      "filename": "audio_tr_b2_01_slow.mp3",
+      "source": "/lesson-media/turkish/audio_tr_b2_01_slow.mp3",
+      "durationSeconds": 7.488,
+      "bytes": 45453,
+      "sha256": "f20c4bd7ee20d45f835ee02b7586a9568d585f7c1a355044e09a4d6ee4a0768a"
+    },
+    "fc_tr_b2_01_3": {
+      "id": "fc_tr_b2_01_3",
+      "filename": "fc_tr_b2_01_3.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b2_01_3.mp3",
+      "durationSeconds": 2.04,
+      "bytes": 12765,
+      "sha256": "d6a728fedac911b0f12948f5954de7693f7c161a04330a5e80bc7d2a7c3edd00"
+    },
+    "fc_tr_b2_01_4": {
+      "id": "fc_tr_b2_01_4",
+      "filename": "fc_tr_b2_01_4.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b2_01_4.mp3",
+      "durationSeconds": 1.944,
+      "bytes": 12189,
+      "sha256": "c6254150848cca60ee6fa6ef3a909bb5b9da08878ab5fe08eb99d6d26a437377"
+    },
+    "audio_tr_b2_02_slow": {
+      "id": "audio_tr_b2_02_slow",
+      "filename": "audio_tr_b2_02_slow.mp3",
+      "source": "/lesson-media/turkish/audio_tr_b2_02_slow.mp3",
+      "durationSeconds": 7.488,
+      "bytes": 45453,
+      "sha256": "a5434e5206d17b7dd2c24b8e908a99eb1b57c7517e8a6d6bcb4f4fbb8948db82"
+    },
+    "fc_tr_b2_02_1": {
+      "id": "fc_tr_b2_02_1",
+      "filename": "fc_tr_b2_02_1.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b2_02_1.mp3",
+      "durationSeconds": 2.088,
+      "bytes": 13053,
+      "sha256": "849b289b198d56fc09e41a715290ce2b043254587588c1ca133f10c7ebb06cef"
+    },
+    "audio_tr_b2_02_speak": {
+      "id": "audio_tr_b2_02_speak",
+      "filename": "audio_tr_b2_02_speak.mp3",
+      "source": "/lesson-media/turkish/audio_tr_b2_02_speak.mp3",
+      "durationSeconds": 5.616,
+      "bytes": 34221,
+      "sha256": "b95f2eef7130d12e67b3b027c8b8c6a6f90bb7180e1901d8721ec024f74caba4"
+    },
+    "fc_tr_b2_02_2": {
+      "id": "fc_tr_b2_02_2",
+      "filename": "fc_tr_b2_02_2.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b2_02_2.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "b0e0fe3d5503280c3012ccfb312ffddda64d897855558b3b4ed6dd6542a38cee"
+    },
+    "fc_tr_b2_02_3": {
+      "id": "fc_tr_b2_02_3",
+      "filename": "fc_tr_b2_02_3.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b2_02_3.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "de62157279a3e1ac7e9f9a878d10170f034f86f645176cdfe5e3d345afe21134"
+    },
+    "fc_tr_b2_02_4": {
+      "id": "fc_tr_b2_02_4",
+      "filename": "fc_tr_b2_02_4.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b2_02_4.mp3",
+      "durationSeconds": 1.944,
+      "bytes": 12189,
+      "sha256": "7789f9e5170a0faa017c251d9711f8e81d5936a1ff40168363afe26782bccb8f"
+    },
+    "fc_tr_b2_03_1": {
+      "id": "fc_tr_b2_03_1",
+      "filename": "fc_tr_b2_03_1.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b2_03_1.mp3",
+      "durationSeconds": 1.992,
+      "bytes": 12477,
+      "sha256": "4612fa7fb95d0dfd7f13c8ee8f10c055e19fa82a73e8f89d17f4596a823e7785"
+    },
+    "fc_tr_b2_03_3": {
+      "id": "fc_tr_b2_03_3",
+      "filename": "fc_tr_b2_03_3.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b2_03_3.mp3",
+      "durationSeconds": 1.944,
+      "bytes": 12189,
+      "sha256": "593c97cb61a58000429aabc3ebad6741bd0610e2f65000471f56bfd9eb95e42e"
+    },
+    "audio_tr_b2_03_slow": {
+      "id": "audio_tr_b2_03_slow",
+      "filename": "audio_tr_b2_03_slow.mp3",
+      "source": "/lesson-media/turkish/audio_tr_b2_03_slow.mp3",
+      "durationSeconds": 8.448,
+      "bytes": 51213,
+      "sha256": "5815a3e9d7352a787dfaf4c5f3cb7cd4b7449ea629280698a52e2cb314166196"
+    },
+    "fc_tr_b2_03_2": {
+      "id": "fc_tr_b2_03_2",
+      "filename": "fc_tr_b2_03_2.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b2_03_2.mp3",
+      "durationSeconds": 2.16,
+      "bytes": 13485,
+      "sha256": "4fc1cd0f2af08c9cf2a560c75db95058110aacd193b8168ec14ad522b2953edb"
+    },
+    "audio_tr_b2_03_speak": {
+      "id": "audio_tr_b2_03_speak",
+      "filename": "audio_tr_b2_03_speak.mp3",
+      "source": "/lesson-media/turkish/audio_tr_b2_03_speak.mp3",
+      "durationSeconds": 6.36,
+      "bytes": 38685,
+      "sha256": "a493389adcdeb46e8d5f6d1d44d45ce2e0542ae7d68778b28b703081e8cbb1f2"
+    },
+    "fc_tr_b2_03_4": {
+      "id": "fc_tr_b2_03_4",
+      "filename": "fc_tr_b2_03_4.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b2_03_4.mp3",
+      "durationSeconds": 1.896,
+      "bytes": 11901,
+      "sha256": "6016a9a4ee54511ff3c4e2d0b1ce0f07572b62b2492f2d2c793ba659a36ea2ee"
+    },
+    "audio_tr_b2_04_speak": {
+      "id": "audio_tr_b2_04_speak",
+      "filename": "audio_tr_b2_04_speak.mp3",
+      "source": "/lesson-media/turkish/audio_tr_b2_04_speak.mp3",
+      "durationSeconds": 7.008,
+      "bytes": 42573,
+      "sha256": "3bdd1b112f1ebc52ae08821fd95d1ffb60e2fe83f45d4e3f132bb2ed240d1f59"
+    },
+    "fc_tr_b2_04_1": {
+      "id": "fc_tr_b2_04_1",
+      "filename": "fc_tr_b2_04_1.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b2_04_1.mp3",
+      "durationSeconds": 1.92,
+      "bytes": 12045,
+      "sha256": "16cfd1d78cd09ea91dd36f8996ac0805be4be6479fc8b492d0974fab35f577ee"
+    },
+    "fc_tr_b2_04_2": {
+      "id": "fc_tr_b2_04_2",
+      "filename": "fc_tr_b2_04_2.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b2_04_2.mp3",
+      "durationSeconds": 1.992,
+      "bytes": 12477,
+      "sha256": "bac474950ea9a77b92a5fb597b5d8514a740817c0a2d00d3e5e597b20bcef461"
+    },
+    "fc_tr_b2_04_3": {
+      "id": "fc_tr_b2_04_3",
+      "filename": "fc_tr_b2_04_3.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b2_04_3.mp3",
+      "durationSeconds": 1.944,
+      "bytes": 12189,
+      "sha256": "78b01726a04d97b8310732a109a285776eaa7d801440733bcb7bb478b6c38c01"
+    },
+    "fc_tr_b2_04_4": {
+      "id": "fc_tr_b2_04_4",
+      "filename": "fc_tr_b2_04_4.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b2_04_4.mp3",
+      "durationSeconds": 1.968,
+      "bytes": 12333,
+      "sha256": "694ec684ba52531c63ebc449c8421d8478e397ae883e32ab512e05b72155ab0e"
+    },
+    "audio_tr_b2_04_slow": {
+      "id": "audio_tr_b2_04_slow",
+      "filename": "audio_tr_b2_04_slow.mp3",
+      "source": "/lesson-media/turkish/audio_tr_b2_04_slow.mp3",
+      "durationSeconds": 9.312,
+      "bytes": 56397,
+      "sha256": "ed0ee52b7295811fced6cef47f06e84dbb0de73ef7302800622387486710116f"
+    },
+    "audio_tr_b2_05_slow": {
+      "id": "audio_tr_b2_05_slow",
+      "filename": "audio_tr_b2_05_slow.mp3",
+      "source": "/lesson-media/turkish/audio_tr_b2_05_slow.mp3",
+      "durationSeconds": 10.2,
+      "bytes": 61725,
+      "sha256": "c7931dcb66fe424a497690fd5b0e7c0cc859c38128d2119284930657742ad0c1"
+    },
+    "fc_tr_b2_05_1": {
+      "id": "fc_tr_b2_05_1",
+      "filename": "fc_tr_b2_05_1.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b2_05_1.mp3",
+      "durationSeconds": 2.136,
+      "bytes": 13341,
+      "sha256": "6b55b67ebfdcf4abaf5c8136c6caae62d4547260a0d590b5f693a0b6dd9d5c0a"
+    },
+    "audio_tr_b2_05_speak": {
+      "id": "audio_tr_b2_05_speak",
+      "filename": "audio_tr_b2_05_speak.mp3",
+      "source": "/lesson-media/turkish/audio_tr_b2_05_speak.mp3",
+      "durationSeconds": 7.656,
+      "bytes": 46461,
+      "sha256": "b9c4541b62f97b82b53669d13c5de5a0e8000d125584fde01a0fba8a40e0cfe1"
+    },
+    "fc_tr_b2_05_2": {
+      "id": "fc_tr_b2_05_2",
+      "filename": "fc_tr_b2_05_2.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b2_05_2.mp3",
+      "durationSeconds": 2.088,
+      "bytes": 13053,
+      "sha256": "dc50eab2dfa49cbaf2487232f21c0c3daa7defa4fbe83b93438811fa1fffd876"
+    },
+    "fc_tr_b2_05_3": {
+      "id": "fc_tr_b2_05_3",
+      "filename": "fc_tr_b2_05_3.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b2_05_3.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "2091a280678b2ddb5e46db2a605f83e94ffbd8fad382b25699a04af71a1e4340"
+    },
+    "fc_tr_b2_05_4": {
+      "id": "fc_tr_b2_05_4",
+      "filename": "fc_tr_b2_05_4.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b2_05_4.mp3",
+      "durationSeconds": 2.064,
+      "bytes": 12909,
+      "sha256": "9740ae483094baa264f0d456be0c2ff408c10532ca6bb7d1a14970ad57620010"
+    },
+    "fc_tr_b2_06_1": {
+      "id": "fc_tr_b2_06_1",
+      "filename": "fc_tr_b2_06_1.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b2_06_1.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "c6f4b5851e3069fca897d2aefb94489745bd15c90f27b636ab3f5e154c0b6bfd"
+    },
+    "audio_tr_b2_06_speak": {
+      "id": "audio_tr_b2_06_speak",
+      "filename": "audio_tr_b2_06_speak.mp3",
+      "source": "/lesson-media/turkish/audio_tr_b2_06_speak.mp3",
+      "durationSeconds": 8.04,
+      "bytes": 48765,
+      "sha256": "fa5477f1ac681ae1a934712dfaa07e8e92aedf30b68305e784f17a7ce0a0c67b"
+    },
+    "fc_tr_b2_06_2": {
+      "id": "fc_tr_b2_06_2",
+      "filename": "fc_tr_b2_06_2.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b2_06_2.mp3",
+      "durationSeconds": 2.016,
+      "bytes": 12621,
+      "sha256": "33906a51d65691065b92970dd33d52c5b1f708ad45b866f6e7e69fa2145df0d8"
+    },
+    "fc_tr_b2_06_3": {
+      "id": "fc_tr_b2_06_3",
+      "filename": "fc_tr_b2_06_3.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b2_06_3.mp3",
+      "durationSeconds": 2.184,
+      "bytes": 13629,
+      "sha256": "6dc081fb240836479acbfe8e2fb87601cbc70f05741f45e5072b571ad8ec3e24"
+    },
+    "fc_tr_b2_06_4": {
+      "id": "fc_tr_b2_06_4",
+      "filename": "fc_tr_b2_06_4.mp3",
+      "source": "/lesson-media/turkish/fc_tr_b2_06_4.mp3",
+      "durationSeconds": 2.184,
+      "bytes": 13629,
+      "sha256": "2edd51909c5d1f64dcb08b58987ba19e129fbf84331ee0ea39ed523b1d2326e0"
+    },
+    "audio_tr_b2_06_slow": {
+      "id": "audio_tr_b2_06_slow",
+      "filename": "audio_tr_b2_06_slow.mp3",
+      "source": "/lesson-media/turkish/audio_tr_b2_06_slow.mp3",
+      "durationSeconds": 10.704,
+      "bytes": 64749,
+      "sha256": "0ac7c196ab1855029f690019448ce59cd6db232497ca1681c541c54d3392f65d"
+    },
+    "fc_tr_c1_01_1": {
+      "id": "fc_tr_c1_01_1",
+      "filename": "fc_tr_c1_01_1.mp3",
+      "source": "/lesson-media/turkish/fc_tr_c1_01_1.mp3",
+      "durationSeconds": 2.544,
+      "bytes": 15789,
+      "sha256": "bd367841dff272f790d134dcbfa852d504eac2d306f8d97f06f39bdff9c4473d"
+    },
+    "fc_tr_c1_01_2": {
+      "id": "fc_tr_c1_01_2",
+      "filename": "fc_tr_c1_01_2.mp3",
+      "source": "/lesson-media/turkish/fc_tr_c1_01_2.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "f555c1d05565826beed0d4f026a35483a79179e51f4f59f6ddd52934bfdbfbe1"
+    },
+    "fc_tr_c1_01_3": {
+      "id": "fc_tr_c1_01_3",
+      "filename": "fc_tr_c1_01_3.mp3",
+      "source": "/lesson-media/turkish/fc_tr_c1_01_3.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "7f4098d363c91eca4a96aafdae9a705ac8ff1b87e8378e12bdaf09a04cc1795b"
+    },
+    "audio_tr_c1_01_slow": {
+      "id": "audio_tr_c1_01_slow",
+      "filename": "audio_tr_c1_01_slow.mp3",
+      "source": "/lesson-media/turkish/audio_tr_c1_01_slow.mp3",
+      "durationSeconds": 10.368,
+      "bytes": 62733,
+      "sha256": "cabda306b4aa9c476e95612b33213131d81ef8a61ba4e1ecafdcb6b510c9284d"
+    },
+    "audio_tr_c1_01_speak": {
+      "id": "audio_tr_c1_01_speak",
+      "filename": "audio_tr_c1_01_speak.mp3",
+      "source": "/lesson-media/turkish/audio_tr_c1_01_speak.mp3",
+      "durationSeconds": 7.8,
+      "bytes": 47325,
+      "sha256": "687a562ec13040278536113d7a19c9db275a6c454ba1c4e8909cf3c376e85acd"
+    },
+    "fc_tr_c1_01_4": {
+      "id": "fc_tr_c1_01_4",
+      "filename": "fc_tr_c1_01_4.mp3",
+      "source": "/lesson-media/turkish/fc_tr_c1_01_4.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "33407a0e3957bc4f9615b790f90bb312ccd5f26e941399871dde8a749ed9ffc8"
+    },
+    "fc_tr_c1_02_1": {
+      "id": "fc_tr_c1_02_1",
+      "filename": "fc_tr_c1_02_1.mp3",
+      "source": "/lesson-media/turkish/fc_tr_c1_02_1.mp3",
+      "durationSeconds": 2.52,
+      "bytes": 15645,
+      "sha256": "ab2039351264589aa176afc6a5274b01b25272af68b3138209f971f627179b12"
+    },
+    "audio_tr_c1_02_speak": {
+      "id": "audio_tr_c1_02_speak",
+      "filename": "audio_tr_c1_02_speak.mp3",
+      "source": "/lesson-media/turkish/audio_tr_c1_02_speak.mp3",
+      "durationSeconds": 6.768,
+      "bytes": 41133,
+      "sha256": "263d194da75ac3c8e8d21a92e29cd19a1ba041b521beddd4da23896c65dbc47c"
+    },
+    "fc_tr_c1_02_2": {
+      "id": "fc_tr_c1_02_2",
+      "filename": "fc_tr_c1_02_2.mp3",
+      "source": "/lesson-media/turkish/fc_tr_c1_02_2.mp3",
+      "durationSeconds": 2.112,
+      "bytes": 13197,
+      "sha256": "4c06545d233d4eec6aaad20f1d7ae82b4171ed9a3e8c580eee433ed5e64a2872"
+    },
+    "fc_tr_c1_02_3": {
+      "id": "fc_tr_c1_02_3",
+      "filename": "fc_tr_c1_02_3.mp3",
+      "source": "/lesson-media/turkish/fc_tr_c1_02_3.mp3",
+      "durationSeconds": 2.448,
+      "bytes": 15213,
+      "sha256": "08addeccdd9374f4ce40c7ba319c3e8a7074cfd1de7ded4e8c3611bb5ef43761"
+    },
+    "audio_tr_c1_02_slow": {
+      "id": "audio_tr_c1_02_slow",
+      "filename": "audio_tr_c1_02_slow.mp3",
+      "source": "/lesson-media/turkish/audio_tr_c1_02_slow.mp3",
+      "durationSeconds": 9,
+      "bytes": 54525,
+      "sha256": "834b3b0e251daae81b6a2b7bf1a832fcf4157b7b56509b9272330230a14edb26"
+    },
+    "fc_tr_c1_02_4": {
+      "id": "fc_tr_c1_02_4",
+      "filename": "fc_tr_c1_02_4.mp3",
+      "source": "/lesson-media/turkish/fc_tr_c1_02_4.mp3",
+      "durationSeconds": 2.712,
+      "bytes": 16797,
+      "sha256": "1023210b374a2f0d360598817c47f29aaf5ad15408d2049b424c42044df24191"
+    },
+    "audio_tr_c1_03_speak": {
+      "id": "audio_tr_c1_03_speak",
+      "filename": "audio_tr_c1_03_speak.mp3",
+      "source": "/lesson-media/turkish/audio_tr_c1_03_speak.mp3",
+      "durationSeconds": 7.584,
+      "bytes": 46029,
+      "sha256": "061c6d3c168bbecd3d62aedecc82b22f825d8e6e6e3f76669b25c5be5a6b35ed"
+    },
+    "fc_tr_c1_03_1": {
+      "id": "fc_tr_c1_03_1",
+      "filename": "fc_tr_c1_03_1.mp3",
+      "source": "/lesson-media/turkish/fc_tr_c1_03_1.mp3",
+      "durationSeconds": 2.28,
+      "bytes": 14205,
+      "sha256": "dc260e09ed008766a0dd398286693065e7d7df1e04947e5cb056c13c4397cf49"
+    },
+    "audio_tr_c1_03_slow": {
+      "id": "audio_tr_c1_03_slow",
+      "filename": "audio_tr_c1_03_slow.mp3",
+      "source": "/lesson-media/turkish/audio_tr_c1_03_slow.mp3",
+      "durationSeconds": 10.08,
+      "bytes": 61005,
+      "sha256": "14bdc1f9e8bec11a2db89185e6a1f41626ebcf980291104adca327951991780c"
+    },
+    "fc_tr_c1_03_3": {
+      "id": "fc_tr_c1_03_3",
+      "filename": "fc_tr_c1_03_3.mp3",
+      "source": "/lesson-media/turkish/fc_tr_c1_03_3.mp3",
+      "durationSeconds": 1.896,
+      "bytes": 11901,
+      "sha256": "f469ef9056b39a0adc92b91b71ba6cb361d93831834ce642220381794912239c"
+    },
+    "fc_tr_c1_03_4": {
+      "id": "fc_tr_c1_03_4",
+      "filename": "fc_tr_c1_03_4.mp3",
+      "source": "/lesson-media/turkish/fc_tr_c1_03_4.mp3",
+      "durationSeconds": 1.896,
+      "bytes": 11901,
+      "sha256": "635d1bfe85809d6fae07e1fd5cc5e282bb2e60f053b7b70d9b2be5e605ebd975"
+    },
+    "fc_tr_c1_03_2": {
+      "id": "fc_tr_c1_03_2",
+      "filename": "fc_tr_c1_03_2.mp3",
+      "source": "/lesson-media/turkish/fc_tr_c1_03_2.mp3",
+      "durationSeconds": 2.472,
+      "bytes": 15357,
+      "sha256": "69974c68783a8d35e6a6282a2e1debd27d49d07f8326c8bcd557bea601d642c8"
+    },
+    "audio_tr_c1_04_speak": {
+      "id": "audio_tr_c1_04_speak",
+      "filename": "audio_tr_c1_04_speak.mp3",
+      "source": "/lesson-media/turkish/audio_tr_c1_04_speak.mp3",
+      "durationSeconds": 7.44,
+      "bytes": 45165,
+      "sha256": "93d5e0a1c3d92da9789007850142852dbc9cc613bd1a22fe09838f5ebdf07598"
+    },
+    "fc_tr_c1_04_2": {
+      "id": "fc_tr_c1_04_2",
+      "filename": "fc_tr_c1_04_2.mp3",
+      "source": "/lesson-media/turkish/fc_tr_c1_04_2.mp3",
+      "durationSeconds": 2.736,
+      "bytes": 16941,
+      "sha256": "d19aae786a7060d7ef9a08b7bf3ec5a90f41baa0433600bd935c717629f82e16"
+    },
+    "audio_tr_c1_04_slow": {
+      "id": "audio_tr_c1_04_slow",
+      "filename": "audio_tr_c1_04_slow.mp3",
+      "source": "/lesson-media/turkish/audio_tr_c1_04_slow.mp3",
+      "durationSeconds": 9.888,
+      "bytes": 59853,
+      "sha256": "2ec5086296ecbca5466f4b89dd28b2d72f8708c97f11b334a70d8b09aeebcb41"
+    },
+    "fc_tr_c1_04_1": {
+      "id": "fc_tr_c1_04_1",
+      "filename": "fc_tr_c1_04_1.mp3",
+      "source": "/lesson-media/turkish/fc_tr_c1_04_1.mp3",
+      "durationSeconds": 2.424,
+      "bytes": 15069,
+      "sha256": "aad624e6a55043d2f1d2b661c1807293329aef79347309488de6cc4a08be32da"
+    },
+    "fc_tr_c1_04_3": {
+      "id": "fc_tr_c1_04_3",
+      "filename": "fc_tr_c1_04_3.mp3",
+      "source": "/lesson-media/turkish/fc_tr_c1_04_3.mp3",
+      "durationSeconds": 2.04,
+      "bytes": 12765,
+      "sha256": "ead0791dfbbb5da27e572fbfaf6129bd10ed1ed2d2411966406bd09b58cf7eb0"
+    },
+    "fc_tr_c1_04_4": {
+      "id": "fc_tr_c1_04_4",
+      "filename": "fc_tr_c1_04_4.mp3",
+      "source": "/lesson-media/turkish/fc_tr_c1_04_4.mp3",
+      "durationSeconds": 2.568,
+      "bytes": 15933,
+      "sha256": "d74c1fb3d40bd35e7cb9a27d7a2bdda5483ed7a3b957331ebd9be67d81b80035"
+    },
+    "fc_tr_c1_05_1": {
+      "id": "fc_tr_c1_05_1",
+      "filename": "fc_tr_c1_05_1.mp3",
+      "source": "/lesson-media/turkish/fc_tr_c1_05_1.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "747fd4c890985cad8fde449c660459c8efb79f966224dd8af5bc4317715a8f74"
+    },
+    "fc_tr_c1_05_2": {
+      "id": "fc_tr_c1_05_2",
+      "filename": "fc_tr_c1_05_2.mp3",
+      "source": "/lesson-media/turkish/fc_tr_c1_05_2.mp3",
+      "durationSeconds": 2.088,
+      "bytes": 13053,
+      "sha256": "5a774a471dd5a14b5e715574e65515840b7695a3ed768ed3b0cc5fc5cc7067b4"
+    },
+    "audio_tr_c1_05_speak": {
+      "id": "audio_tr_c1_05_speak",
+      "filename": "audio_tr_c1_05_speak.mp3",
+      "source": "/lesson-media/turkish/audio_tr_c1_05_speak.mp3",
+      "durationSeconds": 8.568,
+      "bytes": 51933,
+      "sha256": "51fb1255309f4653d8be6b953457dc39cf19d5a53293b72a6c6e02affff23784"
+    },
+    "fc_tr_c1_05_3": {
+      "id": "fc_tr_c1_05_3",
+      "filename": "fc_tr_c1_05_3.mp3",
+      "source": "/lesson-media/turkish/fc_tr_c1_05_3.mp3",
+      "durationSeconds": 2.064,
+      "bytes": 12909,
+      "sha256": "259dfd7a3e52201bf03b0b6d4a9a9d6c5f9b854a155ce1af4f5e1d15345310bb"
+    },
+    "fc_tr_c1_05_4": {
+      "id": "fc_tr_c1_05_4",
+      "filename": "fc_tr_c1_05_4.mp3",
+      "source": "/lesson-media/turkish/fc_tr_c1_05_4.mp3",
+      "durationSeconds": 2.088,
+      "bytes": 13053,
+      "sha256": "005f8afb6c1243c0c8fe1131eaaf3390e105a8a61a33d1e26f1060d5f937c7e4"
+    },
+    "audio_tr_c1_05_slow": {
+      "id": "audio_tr_c1_05_slow",
+      "filename": "audio_tr_c1_05_slow.mp3",
+      "source": "/lesson-media/turkish/audio_tr_c1_05_slow.mp3",
+      "durationSeconds": 11.4,
+      "bytes": 68925,
+      "sha256": "4e2129abb22b3c52e7f2ae18d18b151b67a0d49481ca883dd7bbd1577dc5e7a3"
+    },
+    "fc_tr_c2_01_2": {
+      "id": "fc_tr_c2_01_2",
+      "filename": "fc_tr_c2_01_2.mp3",
+      "source": "/lesson-media/turkish/fc_tr_c2_01_2.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "4512970ea9c90960c3b430e397f326d1cfd7318235d62f22b12ffdc848711e9f"
+    },
+    "fc_tr_c2_01_3": {
+      "id": "fc_tr_c2_01_3",
+      "filename": "fc_tr_c2_01_3.mp3",
+      "source": "/lesson-media/turkish/fc_tr_c2_01_3.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "07256ba6dfc5c68624132f6b734140f698315e65ad48bd9bf8009f3cc4e5f77b"
+    },
+    "fc_tr_c2_01_1": {
+      "id": "fc_tr_c2_01_1",
+      "filename": "fc_tr_c2_01_1.mp3",
+      "source": "/lesson-media/turkish/fc_tr_c2_01_1.mp3",
+      "durationSeconds": 2.112,
+      "bytes": 13197,
+      "sha256": "b935af7e0260bfdc74a496b1f2f78d6b85962ac96e5e85ac95544236354b221c"
+    },
+    "audio_tr_c2_01_slow": {
+      "id": "audio_tr_c2_01_slow",
+      "filename": "audio_tr_c2_01_slow.mp3",
+      "source": "/lesson-media/turkish/audio_tr_c2_01_slow.mp3",
+      "durationSeconds": 9.072,
+      "bytes": 54957,
+      "sha256": "99fbb59a186bd5cac97df505afc406a9206da8a7a93bcde13f8e47a68969b416"
+    },
+    "fc_tr_c2_01_4": {
+      "id": "fc_tr_c2_01_4",
+      "filename": "fc_tr_c2_01_4.mp3",
+      "source": "/lesson-media/turkish/fc_tr_c2_01_4.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "c215a7f57c7aa79295e7d46979421959f618ccaa3030e02a0ac4d46c0d8385a4"
+    },
+    "audio_tr_c2_01_speak": {
+      "id": "audio_tr_c2_01_speak",
+      "filename": "audio_tr_c2_01_speak.mp3",
+      "source": "/lesson-media/turkish/audio_tr_c2_01_speak.mp3",
+      "durationSeconds": 6.816,
+      "bytes": 41421,
+      "sha256": "2b7e4a4bc13dd5b364f09701cd93f7b98bf47e8be2a8ecc60a39d09d03132494"
+    },
+    "fc_tr_c2_02_1": {
+      "id": "fc_tr_c2_02_1",
+      "filename": "fc_tr_c2_02_1.mp3",
+      "source": "/lesson-media/turkish/fc_tr_c2_02_1.mp3",
+      "durationSeconds": 2.136,
+      "bytes": 13341,
+      "sha256": "9e3358a36afcd4818440022a30729bba667ba595b3ae95e1d999319aa99bc697"
+    },
+    "fc_tr_c2_02_2": {
+      "id": "fc_tr_c2_02_2",
+      "filename": "fc_tr_c2_02_2.mp3",
+      "source": "/lesson-media/turkish/fc_tr_c2_02_2.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "581b5569d40ad360b6ba5fe5d46169f7e043f8f22098bffbc014220d9f959e31"
+    },
+    "audio_tr_c2_02_speak": {
+      "id": "audio_tr_c2_02_speak",
+      "filename": "audio_tr_c2_02_speak.mp3",
+      "source": "/lesson-media/turkish/audio_tr_c2_02_speak.mp3",
+      "durationSeconds": 7.248,
+      "bytes": 44013,
+      "sha256": "bc42cf3630143a32b78412dc38dc0088393579fcb0f1858930992e5351c521fc"
+    },
+    "audio_tr_c2_02_slow": {
+      "id": "audio_tr_c2_02_slow",
+      "filename": "audio_tr_c2_02_slow.mp3",
+      "source": "/lesson-media/turkish/audio_tr_c2_02_slow.mp3",
+      "durationSeconds": 9.648,
+      "bytes": 58413,
+      "sha256": "89b6a8efaca4e1e3dcb68083175b8b392c52ae31e810f027c1a765acf9375d96"
+    },
+    "fc_tr_c2_02_3": {
+      "id": "fc_tr_c2_02_3",
+      "filename": "fc_tr_c2_02_3.mp3",
+      "source": "/lesson-media/turkish/fc_tr_c2_02_3.mp3",
+      "durationSeconds": 2.232,
+      "bytes": 13917,
+      "sha256": "b36565a2c3ab20255a8759b09943234e61ddf332479c1b23d40ce35da7314db6"
+    },
+    "fc_tr_c2_02_4": {
+      "id": "fc_tr_c2_02_4",
+      "filename": "fc_tr_c2_02_4.mp3",
+      "source": "/lesson-media/turkish/fc_tr_c2_02_4.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "bd341664991c5c95ee9864decb8eaffa4b0f85ddd0cd0a4644f4eec677736fc6"
+    },
+    "fc_tr_c2_03_1": {
+      "id": "fc_tr_c2_03_1",
+      "filename": "fc_tr_c2_03_1.mp3",
+      "source": "/lesson-media/turkish/fc_tr_c2_03_1.mp3",
+      "durationSeconds": 2.688,
+      "bytes": 16653,
+      "sha256": "714ca54fb3b70be00e7c6b813997e666d7e129f765f45f0c249a83deec81190e"
+    },
+    "audio_tr_c2_03_slow": {
+      "id": "audio_tr_c2_03_slow",
+      "filename": "audio_tr_c2_03_slow.mp3",
+      "source": "/lesson-media/turkish/audio_tr_c2_03_slow.mp3",
+      "durationSeconds": 9.168,
+      "bytes": 55533,
+      "sha256": "4992968f8f34b608da978c937672f567379d2748b35918b5389c089a95c4c6b5"
+    },
+    "fc_tr_c2_03_2": {
+      "id": "fc_tr_c2_03_2",
+      "filename": "fc_tr_c2_03_2.mp3",
+      "source": "/lesson-media/turkish/fc_tr_c2_03_2.mp3",
+      "durationSeconds": 2.064,
+      "bytes": 12909,
+      "sha256": "6f7dadbc96b4007770538f41b62dbe617c00732febe28d1493420e4b61cc299f"
+    },
+    "audio_tr_c2_03_speak": {
+      "id": "audio_tr_c2_03_speak",
+      "filename": "audio_tr_c2_03_speak.mp3",
+      "source": "/lesson-media/turkish/audio_tr_c2_03_speak.mp3",
+      "durationSeconds": 6.888,
+      "bytes": 41853,
+      "sha256": "d9565462d438eb2300baea571d12c800442d76d11e4c2a8cb24fa65a75a6157f"
+    },
+    "fc_tr_c2_03_3": {
+      "id": "fc_tr_c2_03_3",
+      "filename": "fc_tr_c2_03_3.mp3",
+      "source": "/lesson-media/turkish/fc_tr_c2_03_3.mp3",
+      "durationSeconds": 2.136,
+      "bytes": 13341,
+      "sha256": "c34f5fe47825e87be9fbdc7a642e9ef3274f92cab4fa1f2e5c438e868ee674fa"
+    },
+    "fc_tr_c2_03_4": {
+      "id": "fc_tr_c2_03_4",
+      "filename": "fc_tr_c2_03_4.mp3",
+      "source": "/lesson-media/turkish/fc_tr_c2_03_4.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "1d525ee44b8f60687fcd33b76eb255c7f50e3b5773fa078e99047924470c6428"
+    },
+    "fc_tr_c2_04_2": {
+      "id": "fc_tr_c2_04_2",
+      "filename": "fc_tr_c2_04_2.mp3",
+      "source": "/lesson-media/turkish/fc_tr_c2_04_2.mp3",
+      "durationSeconds": 2.064,
+      "bytes": 12909,
+      "sha256": "776555afbbc649cc09218fce8b0fb8b9f8402cf674228b4f8d6ed51846315fde"
+    },
+    "audio_tr_c2_04_speak": {
+      "id": "audio_tr_c2_04_speak",
+      "filename": "audio_tr_c2_04_speak.mp3",
+      "source": "/lesson-media/turkish/audio_tr_c2_04_speak.mp3",
+      "durationSeconds": 7.776,
+      "bytes": 47181,
+      "sha256": "d4b4514a27b0d375eba76a522585e773178141779fc0daae5081ab942a1272f2"
+    },
+    "fc_tr_c2_04_1": {
+      "id": "fc_tr_c2_04_1",
+      "filename": "fc_tr_c2_04_1.mp3",
+      "source": "/lesson-media/turkish/fc_tr_c2_04_1.mp3",
+      "durationSeconds": 2.376,
+      "bytes": 14781,
+      "sha256": "58973820975d2decdff015a7cd7f9c5348a70cbbfdbe78e10b7fcdad4814f442"
+    },
+    "fc_tr_c2_04_3": {
+      "id": "fc_tr_c2_04_3",
+      "filename": "fc_tr_c2_04_3.mp3",
+      "source": "/lesson-media/turkish/fc_tr_c2_04_3.mp3",
+      "durationSeconds": 1.944,
+      "bytes": 12189,
+      "sha256": "749af195102f918b161e309d73978284fb44dbec6f18cda794ecb6f4e351a527"
+    },
+    "fc_tr_c2_04_4": {
+      "id": "fc_tr_c2_04_4",
+      "filename": "fc_tr_c2_04_4.mp3",
+      "source": "/lesson-media/turkish/fc_tr_c2_04_4.mp3",
+      "durationSeconds": 2.112,
+      "bytes": 13197,
+      "sha256": "602a846c89d35487cd71ccbe9039ea5947a171cfb3ad9d7b45a3a397dab0cba4"
+    },
+    "audio_tr_c2_04_slow": {
+      "id": "audio_tr_c2_04_slow",
+      "filename": "audio_tr_c2_04_slow.mp3",
+      "source": "/lesson-media/turkish/audio_tr_c2_04_slow.mp3",
+      "durationSeconds": 10.368,
+      "bytes": 62733,
+      "sha256": "13312851dbe9b48ed4fde70fbe5a66f5f64fa417f0e8574ec6dfc4f45be429dc"
+    },
+    "fc_tr_tys_01_2": {
+      "id": "fc_tr_tys_01_2",
+      "filename": "fc_tr_tys_01_2.mp3",
+      "source": "/lesson-media/turkish/fc_tr_tys_01_2.mp3",
+      "durationSeconds": 2.04,
+      "bytes": 12765,
+      "sha256": "9d357a92a0f74bed7437e0f00bde3b5e6fa9f6f92526a92f52946eaa0232d07e"
+    },
+    "fc_tr_tys_01_1": {
+      "id": "fc_tr_tys_01_1",
+      "filename": "fc_tr_tys_01_1.mp3",
+      "source": "/lesson-media/turkish/fc_tr_tys_01_1.mp3",
+      "durationSeconds": 2.232,
+      "bytes": 13917,
+      "sha256": "096f33f48232df70f508a4a8aeeeee1cc39be8417672a4def74fc80e1fb142da"
+    },
+    "fc_tr_tys_01_3": {
+      "id": "fc_tr_tys_01_3",
+      "filename": "fc_tr_tys_01_3.mp3",
+      "source": "/lesson-media/turkish/fc_tr_tys_01_3.mp3",
+      "durationSeconds": 1.992,
+      "bytes": 12477,
+      "sha256": "d9ba2be58eb0a71ba09be8ad3da03caec17c05b32dc9fbf7181d8a9dfb118fe9"
+    },
+    "audio_tr_tys_01_speak": {
+      "id": "audio_tr_tys_01_speak",
+      "filename": "audio_tr_tys_01_speak.mp3",
+      "source": "/lesson-media/turkish/audio_tr_tys_01_speak.mp3",
+      "durationSeconds": 8.928,
+      "bytes": 54093,
+      "sha256": "9a27400ef91d795255c71fdf7547c03ac6d70b59c7100a02e8df121eea114f6b"
+    },
+    "fc_tr_tys_01_4": {
+      "id": "fc_tr_tys_01_4",
+      "filename": "fc_tr_tys_01_4.mp3",
+      "source": "/lesson-media/turkish/fc_tr_tys_01_4.mp3",
+      "durationSeconds": 2.424,
+      "bytes": 15069,
+      "sha256": "03687f9703f76349ad90fb2dde00cad60ef92071c614b3033adbd6a02a88b8b9"
+    },
+    "audio_tr_tys_01_slow": {
+      "id": "audio_tr_tys_01_slow",
+      "filename": "audio_tr_tys_01_slow.mp3",
+      "source": "/lesson-media/turkish/audio_tr_tys_01_slow.mp3",
+      "durationSeconds": 11.88,
+      "bytes": 71805,
+      "sha256": "216b8fbb11df175580273265413d75759aaa6cc311a535c75edc3ffd72bbefd1"
+    },
+    "fc_tr_tys_02_1": {
+      "id": "fc_tr_tys_02_1",
+      "filename": "fc_tr_tys_02_1.mp3",
+      "source": "/lesson-media/turkish/fc_tr_tys_02_1.mp3",
+      "durationSeconds": 1.872,
+      "bytes": 11757,
+      "sha256": "8957204ec359a6287ee5ce0063817c4d8eea19e626411acf24eca6a074cf9f1b"
+    },
+    "audio_tr_tys_02_speak": {
+      "id": "audio_tr_tys_02_speak",
+      "filename": "audio_tr_tys_02_speak.mp3",
+      "source": "/lesson-media/turkish/audio_tr_tys_02_speak.mp3",
+      "durationSeconds": 8.112,
+      "bytes": 49197,
+      "sha256": "548cb5170134e68942667700011c906296269dc53230feb0a68f6bd870ac6e33"
+    },
+    "fc_tr_tys_02_4": {
+      "id": "fc_tr_tys_02_4",
+      "filename": "fc_tr_tys_02_4.mp3",
+      "source": "/lesson-media/turkish/fc_tr_tys_02_4.mp3",
+      "durationSeconds": 2.088,
+      "bytes": 13053,
+      "sha256": "2a38a7face0b9b6dd65a375ca88b232c5e1deaa3705ac687e02655b0d45eb7fd"
+    },
+    "fc_tr_tys_02_2": {
+      "id": "fc_tr_tys_02_2",
+      "filename": "fc_tr_tys_02_2.mp3",
+      "source": "/lesson-media/turkish/fc_tr_tys_02_2.mp3",
+      "durationSeconds": 2.592,
+      "bytes": 16077,
+      "sha256": "85ef9b843b1342ec7ca85a85bda6f1e66179779172acbef1e5a3d048ad013669"
+    },
+    "fc_tr_tys_02_3": {
+      "id": "fc_tr_tys_02_3",
+      "filename": "fc_tr_tys_02_3.mp3",
+      "source": "/lesson-media/turkish/fc_tr_tys_02_3.mp3",
+      "durationSeconds": 2.256,
+      "bytes": 14061,
+      "sha256": "f95d0e84436e302c2afb6e455f37053a689c71dec64dc6a726b4367c49002085"
+    },
+    "audio_tr_tys_02_slow": {
+      "id": "audio_tr_tys_02_slow",
+      "filename": "audio_tr_tys_02_slow.mp3",
+      "source": "/lesson-media/turkish/audio_tr_tys_02_slow.mp3",
+      "durationSeconds": 10.8,
+      "bytes": 65325,
+      "sha256": "769869945aa06eee94343e0294ce073f888a2aac3ff179d62246297a2ff93f62"
+    },
+    "audio_tr_tys_03_speak": {
+      "id": "audio_tr_tys_03_speak",
+      "filename": "audio_tr_tys_03_speak.mp3",
+      "source": "/lesson-media/turkish/audio_tr_tys_03_speak.mp3",
+      "durationSeconds": 8.304,
+      "bytes": 50349,
+      "sha256": "f9ec2953b9f3eec6571be98f0077ab9295d8ee634f6b8b9b776cbfc3a4beb256"
+    },
+    "fc_tr_tys_03_1": {
+      "id": "fc_tr_tys_03_1",
+      "filename": "fc_tr_tys_03_1.mp3",
+      "source": "/lesson-media/turkish/fc_tr_tys_03_1.mp3",
+      "durationSeconds": 2.304,
+      "bytes": 14349,
+      "sha256": "f561ca7931df5426262dab4230c376090da8956d5e314ce96bae605c2048b43f"
+    },
+    "fc_tr_tys_03_3": {
+      "id": "fc_tr_tys_03_3",
+      "filename": "fc_tr_tys_03_3.mp3",
+      "source": "/lesson-media/turkish/fc_tr_tys_03_3.mp3",
+      "durationSeconds": 3.024,
+      "bytes": 18669,
+      "sha256": "3f3afbe6c57dac1775482ba0260033adf777bdf5ad057b1ebe11057f914847e9"
+    },
+    "fc_tr_tys_03_2": {
+      "id": "fc_tr_tys_03_2",
+      "filename": "fc_tr_tys_03_2.mp3",
+      "source": "/lesson-media/turkish/fc_tr_tys_03_2.mp3",
+      "durationSeconds": 2.4,
+      "bytes": 14925,
+      "sha256": "a15547be4729b1237eeb52b8f9258defa5bbefae590c45856b52202666802443"
+    },
+    "fc_tr_tys_03_4": {
+      "id": "fc_tr_tys_03_4",
+      "filename": "fc_tr_tys_03_4.mp3",
+      "source": "/lesson-media/turkish/fc_tr_tys_03_4.mp3",
+      "durationSeconds": 2.568,
+      "bytes": 15933,
+      "sha256": "5ecd5d41df9917c813ba338f0f2e9d2341eb4fb247d3448fccd5d471a121d6ad"
+    },
+    "audio_tr_tys_03_slow": {
+      "id": "audio_tr_tys_03_slow",
+      "filename": "audio_tr_tys_03_slow.mp3",
+      "source": "/lesson-media/turkish/audio_tr_tys_03_slow.mp3",
+      "durationSeconds": 11.064,
+      "bytes": 66909,
+      "sha256": "d17135ef22a731a5eff9a6ffd7640a9881085861a3d3ec03237aa3e21f19637d"
+    }
+  },
+  "videos": {
+    "video_tr_a1": {
+      "id": "video_tr_a1",
+      "filename": "video_tr_a1.mp4",
+      "source": "/lesson-media/turkish/video_tr_a1.mp4",
+      "captionsFilename": "video_tr_a1.vtt",
+      "captions": "/lesson-media/turkish/video_tr_a1.vtt",
+      "posterImage": "/lesson-media/turkish/scene_istanbul_ferry.png",
+      "durationSeconds": 31.4,
+      "bytes": 276187,
+      "sha256": "f9560aea232ff168aa54d07ad2afc5beb7d1854fe58bfa0dea5632974419e3d3",
+      "captionsSha256": "e26c54d0d40db83ac69b2cb08064cb1aebbabb76252e2eba3018f918479cea9e"
+    },
+    "video_tr_a2": {
+      "id": "video_tr_a2",
+      "filename": "video_tr_a2.mp4",
+      "source": "/lesson-media/turkish/video_tr_a2.mp4",
+      "captionsFilename": "video_tr_a2.vtt",
+      "captions": "/lesson-media/turkish/video_tr_a2.vtt",
+      "posterImage": "/lesson-media/turkish/scene_city_metro.png",
+      "durationSeconds": 31.667,
+      "bytes": 293182,
+      "sha256": "cad782a464b8fb8ce59d1a378a87e61db479cee312099eb7f3c0a01c80ce0205",
+      "captionsSha256": "ea4f81bbf05eb1febf23fb945892d4fdc37e2d3e804d271489b147cf04e1156f"
+    },
+    "video_tr_b1": {
+      "id": "video_tr_b1",
+      "filename": "video_tr_b1.mp4",
+      "source": "/lesson-media/turkish/video_tr_b1.mp4",
+      "captionsFilename": "video_tr_b1.vtt",
+      "captions": "/lesson-media/turkish/video_tr_b1.vtt",
+      "posterImage": "/lesson-media/turkish/scene_campus_intro.png",
+      "durationSeconds": 34.867,
+      "bytes": 339963,
+      "sha256": "6d2767a93206b87bb4a66c2abbf5039e8a8380e862b8d13374becc57c561398a",
+      "captionsSha256": "20a1f7b51c69e43885811c2357dbcd5f963aa377f7f92d964b4f3248422336fc"
+    },
+    "video_tr_b2": {
+      "id": "video_tr_b2",
+      "filename": "video_tr_b2.mp4",
+      "source": "/lesson-media/turkish/video_tr_b2.mp4",
+      "captionsFilename": "video_tr_b2.vtt",
+      "captions": "/lesson-media/turkish/video_tr_b2.vtt",
+      "posterImage": "/lesson-media/turkish/scene_academic_seminar.png",
+      "durationSeconds": 36.867,
+      "bytes": 340005,
+      "sha256": "6029a04f09f398ba84c100d32cfa1467ceb90862cb30e617176cb6eb8f3b17ff",
+      "captionsSha256": "3c87bd5b70c84583271a3e7f16e5632ebee13786f33f4068597dcd437fa5e510"
+    },
+    "video_tr_c1": {
+      "id": "video_tr_c1",
+      "filename": "video_tr_c1.mp4",
+      "source": "/lesson-media/turkish/video_tr_c1.mp4",
+      "captionsFilename": "video_tr_c1.vtt",
+      "captions": "/lesson-media/turkish/video_tr_c1.vtt",
+      "posterImage": "/lesson-media/turkish/scene_academic_seminar.png",
+      "durationSeconds": 38.733,
+      "bytes": 359495,
+      "sha256": "f8564047bf1a7ee60d292fb8ce440949fbfc51f2d6598a965ae6af8d10439b46",
+      "captionsSha256": "a927a41e0e3b55e8e0ae26d18b11a0bcf8d67f4df1729350f07c4189c7ec5dce"
+    },
+    "video_tr_c2": {
+      "id": "video_tr_c2",
+      "filename": "video_tr_c2.mp4",
+      "source": "/lesson-media/turkish/video_tr_c2.mp4",
+      "captionsFilename": "video_tr_c2.vtt",
+      "captions": "/lesson-media/turkish/video_tr_c2.vtt",
+      "posterImage": "/lesson-media/turkish/scene_academic_seminar.png",
+      "durationSeconds": 35,
+      "bytes": 333628,
+      "sha256": "cd81f1421762147c2dcc575049a9207f0920337af9cbdd0d82c91e960f608757",
+      "captionsSha256": "174a6a5096079b4bde72e37157be8a44571b296c97e1495ffab13119a72e85fa"
+    },
+    "video_tr_tys": {
+      "id": "video_tr_tys",
+      "filename": "video_tr_tys.mp4",
+      "source": "/lesson-media/turkish/video_tr_tys.mp4",
+      "captionsFilename": "video_tr_tys.vtt",
+      "captions": "/lesson-media/turkish/video_tr_tys.vtt",
+      "posterImage": "/lesson-media/turkish/scene_tys_exam.png",
+      "durationSeconds": 49.133,
+      "bytes": 484322,
+      "sha256": "855488f34e6690a8bfb3ed36274603791d1d77c5498a6cb46755e7cd588dbcc4",
+      "captionsSha256": "1ab86f5c9ff2f9d1137465ab18619f058763ba948bb22821b9500e1a726d56b1"
+    }
+  }
+}

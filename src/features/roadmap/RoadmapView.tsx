@@ -25,6 +25,7 @@ import { resolveNextLearningLesson, resolveRoadmapNodeLessonId } from '@/app/rou
 import { ENGLISH_ALL_FLASHCARD_ENTRIES } from '@/data/datasources/english/flashcards';
 import { ENGLISH_CEFR_LEVELS } from '@/data/datasources/english/curriculum';
 import { PHYSICS_ALL_FLASHCARD_ENTRIES } from '@/data/datasources/physicsFlashcards';
+import { TURKISH_ALL_FLASHCARD_ENTRIES } from '@/data/datasources/turkishFlashcards';
 import { supabaseLessonRepository } from '@/data/repositories/SupabaseLessonRepository';
 import type { LessonFlashcard } from '@/domain/entities/Lesson';
 import type { LearningPathNode } from '@/domain/entities/LearningPathNode';
@@ -78,7 +79,8 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
   const isEnglishCourse = courseId === 'course_eng_01';
   const isComputerLiteracyCourse = courseId === 'course_computer_literacy_01';
   const isPhysicsCourse = courseId === 'course_physics_01';
-  const supportsSrsHub = isEnglishCourse || isPhysicsCourse;
+  const isTurkishCourse = courseId === 'course_turkish_01';
+  const supportsSrsHub = isEnglishCourse || isPhysicsCourse || isTurkishCourse;
 
   useEffect(() => {
     if (courseId) void useRoadmapStore.getState().loadRoadmap(courseId);
@@ -122,9 +124,15 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
 
   const unlockedCourseFlashcards = useMemo(() => {
     if (!supportsSrsHub) return [];
-    const entries = isPhysicsCourse ? PHYSICS_ALL_FLASHCARD_ENTRIES : ENGLISH_ALL_FLASHCARD_ENTRIES;
+    const entries = isPhysicsCourse
+      ? PHYSICS_ALL_FLASHCARD_ENTRIES
+      : isTurkishCourse
+      ? TURKISH_ALL_FLASHCARD_ENTRIES
+      : ENGLISH_ALL_FLASHCARD_ENTRIES;
     const starterDefaults = isPhysicsCourse
       ? (course?.foundationLessonIds ?? ['lesson_phys_01_01', 'lesson_phys_01_02', 'lesson_phys_01_03'])
+      : isTurkishCourse
+      ? (course?.foundationLessonIds ?? ['lesson_tr_a1_01', 'lesson_tr_a1_02'])
       : ['lesson_eng_starter', 'lesson_eng_foundation_02'];
     const unlockedLessonIds = new Set<string>([
       ...starterDefaults,
@@ -137,7 +145,7 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
       .filter((entry) => unlockedLessonIds.has(entry.lessonId))
       .map((entry) => entry.card);
     return pool.length > 0 ? pool : entries.map((entry) => entry.card);
-  }, [course?.foundationLessonIds, supportsSrsHub, isPhysicsCourse, nodes, profile?.completedLessonIds]);
+  }, [course?.foundationLessonIds, supportsSrsHub, isPhysicsCourse, isTurkishCourse, nodes, profile?.completedLessonIds]);
 
   const dueCourseFlashcards = useMemo(() => {
     const due = unlockedCourseFlashcards.filter((card) => isFlashcardDue(activeSrsMap[card.id]));
@@ -733,7 +741,7 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
             <p className="text-sm text-slatefine">
               {foundationCompleted} / {foundationPath.length}{t('path.lessonsDone')}</p>
             <Progress value={(100 * foundationCompleted) / foundationPath.length} tone="emerald" ariaLabel={t('path.foundationProgress')} />
-            {(isEnglishCourse || isPhysicsCourse) && onStartPlacement && (
+            {(isEnglishCourse || isPhysicsCourse || isTurkishCourse) && onStartPlacement && (
               <Button variant="outline" size="sm" onClick={onStartPlacement} className="min-h-11 w-full">
                 {t('path.takePlacementFromFoundation')}
               </Button>
@@ -757,6 +765,13 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
               {isPhysicsCourse && (
                 <p className="text-xs font-semibold text-brand-dark">
                   0 → Milliy Sertifikat A+ · 8 modul · {nodes.filter((n) => !n.isCheckpoint).length} virtual laboratoriya · Yakuniy Mock Imtihon
+                </p>
+              )}
+              {isTurkishCourse && (
+                <p className="text-xs font-semibold text-rose-600 dark:text-rose-400">
+                  {language === 'ru'
+                    ? 'A1 → C2 + TYS B2–C1 · 7 модулей · Живые диалоги, карусель, студия речи и ИИ-собеседник'
+                    : 'A1 → C2 + TYS B2–C1 · 7 modul · Jonli audio, karusel, qo‘shimchalar laboratoriyasi va gapirish studiyasi'}
                 </p>
               )}
               <h2 className="heading text-lg font-extrabold">
@@ -872,7 +887,7 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
 
           {isEnglishCourse ? (
             renderEnglishGroupedRoadmap()
-          ) : isComputerLiteracyCourse || isPhysicsCourse ? (
+          ) : isComputerLiteracyCourse || isPhysicsCourse || isTurkishCourse ? (
             renderComputerLiteracyRoadmap()
           ) : (
             <ol className="learning-timeline">

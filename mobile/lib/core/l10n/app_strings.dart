@@ -724,10 +724,15 @@ class AppStrings {
     SubjectType.it => _t('Kompyuter savodxonligi', 'Компьютерная грамотность'),
     SubjectType.logic => _t('Tafakkur', 'Логика и мышление'),
     SubjectType.physics => _t('Tabiiy va aniq fanlar', 'Физика и естествознание'),
+    SubjectType.turkish => _t('Xorijiy til', 'Иностранный язык'),
   };
   String get entryPhysics => _t(
     'Fizik hodisalarni virtual laboratoriyalar, grafiklar va Milliy sertifikat A+ masalalari orqali bosqichma-bosqich o‘zlashtirish.',
     'Освоение физики от базовых явлений и виртуальных лабораторий до задач уровня A+ Национального сертификата.',
+  );
+  String get entryTurkish => _t(
+    'Turk tilini A1 dan C2 gacha jonli dialoglar, audio shadowing, qöşimça vizualizatori va TYS B2–C1 maşqlari bilan örganiş.',
+    'Изучение турецкого от A1 до C2 через живые диалоги, аудио-шадоуинг, визуализатор аффиксов и подготовку к TYS B2–C1.',
   );
   String localizedCourseTitle(Course course) {
     if (!isRu) return course.title;
@@ -735,6 +740,7 @@ class AppStrings {
       'course_math_01' => 'Математика',
       'course_eng_01' => 'Английский язык',
       'course_logic' => 'Логика',
+      'course_turkish_01' => 'Турецкий язык',
       _ => course.title,
     };
   }
@@ -747,6 +753,8 @@ class AppStrings {
         'Грамматика, словарный запас и разговорная практика для повседневного общения.',
       'course_logic' =>
         'Закономерности, рассуждения, дедукция и тренировка аналитического мышления.',
+      'course_turkish_01' =>
+        'Турецкий с нуля до C2 и TYS B2–C1: живая речь, аудио, визуальный словарь и аффиксы.',
       _ => course.description,
     };
   }

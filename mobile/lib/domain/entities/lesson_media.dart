@@ -1,6 +1,6 @@
 enum LessonMediaKind { audio, video, image }
 
-enum LessonMediaLanguage { en, uz, ru }
+enum LessonMediaLanguage { en, tr, uz, ru }
 
 enum LessonMediaReviewStatus { approved, draft }
 
@@ -66,6 +66,8 @@ class LessonMedia {
     switch (language) {
       case LessonMediaLanguage.en:
         return 'en';
+      case LessonMediaLanguage.tr:
+        return 'tr';
       case LessonMediaLanguage.uz:
         return 'uz';
       case LessonMediaLanguage.ru:
@@ -77,6 +79,8 @@ class LessonMedia {
     switch (language) {
       case LessonMediaLanguage.en:
         return 'English';
+      case LessonMediaLanguage.tr:
+        return 'Türkçe';
       case LessonMediaLanguage.uz:
         return 'Özbekça';
       case LessonMediaLanguage.ru:
@@ -148,6 +152,8 @@ class LessonMedia {
     switch (raw?.toString().trim().toLowerCase()) {
       case 'en':
         return LessonMediaLanguage.en;
+      case 'tr':
+        return LessonMediaLanguage.tr;
       case 'uz':
         return LessonMediaLanguage.uz;
       case 'ru':

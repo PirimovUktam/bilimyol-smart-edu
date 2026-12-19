@@ -87,7 +87,23 @@ export interface QuestionAnswerSubmission {
   timeSpentSeconds: number;
 }
 
-export function normalizeFreeTextAnswer(input: string, language?: 'uz' | 'ru'): string {
+export function normalizeTurkishFreeText(input: string): string {
+  return input
+    .normalize('NFC')
+    .trim()
+    .replace(/,/g, ' ')
+    .replace(/[’‘`´\u02BB\u02BC]/g, "'")
+    .replace(/İ/g, 'i')
+    .replace(/I/g, 'ı')
+    .toLowerCase()
+    .replace(/\u0307/g, '')
+    .replace(/\s+/g, ' ')
+    .replace(/[\s.,!?;]+$/g, '')
+    .trim();
+}
+
+export function normalizeFreeTextAnswer(input: string, language?: 'uz' | 'ru' | 'tr'): string {
+  if (language === 'tr') return normalizeTurkishFreeText(input);
   return (language === 'uz' ? legacyUzbekSpelling(input) : input)
     .trim()
     .replace(/,/g, ' ')
@@ -101,7 +117,7 @@ export function normalizeFreeTextAnswer(input: string, language?: 'uz' | 'ru'): 
 export function matchesAcceptedAnswer(
   input: string,
   acceptedAnswers: string[] = [],
-  language?: 'uz' | 'ru',
+  language?: 'uz' | 'ru' | 'tr',
 ): boolean {
   const normalized = normalizeFreeTextAnswer(input, language);
   if (!normalized) return false;
@@ -114,13 +130,14 @@ export function matchesAcceptedAnswer(
 export function evaluateWordMatch(
   submittedPairs: Record<string, string>,
   matchPairs: WordMatchPair[] = [],
+  language?: 'uz' | 'ru' | 'tr',
 ): boolean {
   if (!matchPairs.length) return false;
   return matchPairs.every((pair) => {
     const chosen = submittedPairs[pair.id];
     if (typeof chosen !== 'string') return false;
     const trimmed = chosen.trim();
-    return trimmed === pair.id || normalizeFreeTextAnswer(trimmed) === normalizeFreeTextAnswer(pair.right);
+    return trimmed === pair.id || normalizeFreeTextAnswer(trimmed, language) === normalizeFreeTextAnswer(pair.right, language);
   });
 }
 
@@ -128,6 +145,7 @@ export function evaluateSentenceOrder(
   submittedTokens: string[],
   orderedTokens: string[] = [],
   acceptedAnswers: string[] = [],
+  language?: 'uz' | 'ru' | 'tr',
 ): boolean {
   if (!submittedTokens.length || !orderedTokens.length) return false;
   if (submittedTokens.length === orderedTokens.length &&
@@ -138,7 +156,7 @@ export function evaluateSentenceOrder(
   const targetCandidates = acceptedAnswers.length > 0
     ? acceptedAnswers
     : [orderedTokens.join(' ')];
-  return matchesAcceptedAnswer(joined, targetCandidates);
+  return matchesAcceptedAnswer(joined, targetCandidates, language);
 }
 
 export function getLocalizedQuestionExplanation(

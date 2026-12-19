@@ -1915,7 +1915,8 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
     });
     final isModularCourse =
         lesson.courseId == 'course_computer_literacy_01' ||
-        lesson.courseId == 'course_physics_01';
+        lesson.courseId == 'course_physics_01' ||
+        lesson.courseId == 'course_turkish_01';
     final requiredComputerActivities = lesson.steps
         .where(
           (step) => step.computerActivity != null || step.physicsLab != null,

@@ -14,6 +14,7 @@ import '../datasources/roadmaps_data.dart';
 import '../datasources/starter_lessons_data.dart';
 import '../datasources/computer_literacy_curriculum.dart';
 import '../datasources/physics_curriculum.dart';
+import '../datasources/turkish_curriculum.dart';
 
 class _SkillBaseline {
   final int score;
@@ -370,8 +371,11 @@ class InMemoryLearnerRepository extends ILearnerRepository {
               (a) =>
                   a.courseId == courseId &&
                   a.skillId == entry.key &&
-                  !(courseId == 'course_eng_01' &&
-                      a.lessonId == 'placement_test'),
+                  !(
+                    (courseId == 'course_eng_01' ||
+                        courseId == turkishCourseId) &&
+                    a.lessonId == 'placement_test'
+                  ),
             )
             .length;
         courseBaselines[entry.key] = _SkillBaseline(
@@ -421,6 +425,8 @@ class InMemoryLearnerRepository extends ILearnerRepository {
     await _ensureHydrated();
     final bank = courseId == physicsCourseId
         ? physicsPlacementQuestions
+        : courseId == turkishCourseId
+        ? turkishPlacementQuestions
         : placementQuestionsData[courseId];
     final question = bank
         ?.where((item) => item.id == questionId)
@@ -442,12 +448,15 @@ class InMemoryLearnerRepository extends ILearnerRepository {
             ? computerLiteracyRoadmapNodes
             : courseId == physicsCourseId
             ? physicsRoadmapNodes
+            : courseId == turkishCourseId
+            ? turkishRoadmapNodes
             : courseId != null
             ? (seedRoadmapNodes[courseId] ?? const [])
             : [
                 ...seedRoadmapNodes.values.expand((nodes) => nodes),
                 ...computerLiteracyRoadmapNodes,
                 ...physicsRoadmapNodes,
+                ...turkishRoadmapNodes,
               ];
         final targetNodeIds = roadmapNodes
             .where((node) => node.targetLessonId == lessonId)
@@ -523,7 +532,10 @@ class InMemoryLearnerRepository extends ILearnerRepository {
           (a) =>
               a.courseId == courseId &&
               a.skillId == skillId &&
-              !(courseId == 'course_eng_01' && a.lessonId == 'placement_test'),
+              !(
+                (courseId == 'course_eng_01' || courseId == turkishCourseId) &&
+                a.lessonId == 'placement_test'
+              ),
         )
         .toList();
     final baseline = _skillBaselines[courseId]?[skillId];
@@ -540,7 +552,8 @@ class InMemoryLearnerRepository extends ILearnerRepository {
     final int newScoreVal;
     if (postBaselineAttempts.isEmpty) {
       newScoreVal = baseline!.score;
-    } else if (courseId == 'course_eng_01' && baseline == null) {
+    } else if ((courseId == 'course_eng_01' || courseId == turkishCourseId) &&
+        baseline == null) {
       // English lesson attempts without a prior baseline deduplicate by
       // questionId (latest attempt wins) so retries yield full mastery.
       final latestByQuestion = <String, AnswerAttemptRecord>{};
@@ -622,9 +635,10 @@ class InMemoryLearnerRepository extends ILearnerRepository {
           actionKey != null && _processedActionKeys.add(actionKey);
       final addedToday = _applyDailyActivityInMemory(today);
 
-      // English placement scores remain isolated from independent lesson mastery.
+      // English & Turkish placement scores remain isolated from independent lesson mastery.
       final computedScore =
-          (courseId == 'course_eng_01' && lessonId == 'placement_test')
+          ((courseId == 'course_eng_01' || courseId == turkishCourseId) &&
+              lessonId == 'placement_test')
           ? null
           : _computeCourseSkillScore(courseId, skillId);
       final currentScores = Map<String, Map<String, SkillScore>>.from(
@@ -715,6 +729,7 @@ class InMemoryLearnerRepository extends ILearnerRepository {
     for (final candidate in [
       ...placementQuestionsData.values.expand((items) => items),
       ...physicsPlacementQuestions,
+      ...turkishPlacementQuestions,
     ]) {
       if (candidate.id == questionId) {
         question = candidate;
@@ -726,6 +741,7 @@ class InMemoryLearnerRepository extends ILearnerRepository {
         ...seedLessons.values,
         ...computerLiteracyLessons.values,
         ...physicsLessons.values,
+        ...turkishLessons.values,
       ];
       for (final lesson in bundledLessons) {
         for (final step in lesson.steps) {

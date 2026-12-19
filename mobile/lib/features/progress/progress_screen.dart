@@ -16,6 +16,7 @@ import '../../core/widgets/yolchi_ai_mascot.dart';
 import '../../data/datasources/courses_data.dart';
 import '../../data/datasources/computer_literacy_curriculum.dart';
 import '../../data/datasources/physics_curriculum.dart';
+import '../../data/datasources/turkish_curriculum.dart';
 import '../../domain/entities/course.dart';
 import '../../domain/personalization/learning_start.dart';
 import '../../domain/personalization/skill_scoring_engine.dart';
@@ -254,6 +255,11 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
                   courseState.courses,
                   physicsCourseId,
                   physicsCourse,
+                );
+                final trCourse = _resolveCourse(
+                  courseState.courses,
+                  turkishCourseId,
+                  turkishCourse,
                 );
 
                 final badges = progressBadges(profile, s);
@@ -497,6 +503,18 @@ class _ProgressScreenState extends ConsumerState<ProgressScreen> {
                                     )
                                   : 0,
                               visual: subjectVisual(SubjectType.physics, c),
+                            ),
+                            const SizedBox(height: 12),
+                            _SubjectBar(
+                              title: s.localizedCourseTitle(trCourse),
+                              percent:
+                                  (profile.scoresByCourse[turkishCourseId] !=
+                                      null)
+                                  ? SkillScoringEngine.computeOverallScore(
+                                      profile.scoresByCourse[turkishCourseId]!,
+                                    )
+                                  : 0,
+                              visual: subjectVisual(SubjectType.turkish, c),
                             ),
                           ],
                         ),

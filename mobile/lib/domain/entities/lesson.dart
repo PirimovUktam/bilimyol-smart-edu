@@ -173,6 +173,122 @@ class LessonFlashcard {
   }
 }
 
+class TurkishCarouselSlide {
+  final String kind;
+  final String badgeUz;
+  final String badgeRu;
+  final String title;
+  final String? titleRu;
+  final String turkishText;
+  final String? pronunciation;
+  final String uzExplanation;
+  final String ruExplanation;
+  final String? wrongUzbekTransfer;
+  final String? naturalTurkish;
+
+  const TurkishCarouselSlide({
+    required this.kind,
+    required this.badgeUz,
+    required this.badgeRu,
+    required this.title,
+    this.titleRu,
+    required this.turkishText,
+    this.pronunciation,
+    required this.uzExplanation,
+    required this.ruExplanation,
+    this.wrongUzbekTransfer,
+    this.naturalTurkish,
+  });
+}
+
+class TurkishGrammarChainStep {
+  final String suffix;
+  final String surfaceForm;
+  final String triggerVowel;
+  final String ruleNoteUz;
+  final String ruleNoteRu;
+  final String meaningUz;
+  final String meaningRu;
+
+  const TurkishGrammarChainStep({
+    required this.suffix,
+    required this.surfaceForm,
+    required this.triggerVowel,
+    required this.ruleNoteUz,
+    required this.ruleNoteRu,
+    required this.meaningUz,
+    required this.meaningRu,
+  });
+}
+
+class TurkishGrammarLab {
+  final String title;
+  final String? titleRu;
+  final String root;
+  final String rootMeaningUz;
+  final String rootMeaningRu;
+  final String harmonyType;
+  final List<TurkishGrammarChainStep> chain;
+  final String challengePromptUz;
+  final String challengePromptRu;
+  final String challengeStem;
+  final List<String> challengeOptions;
+  final int correctOptionIndex;
+  final String explanationUz;
+  final String explanationRu;
+
+  const TurkishGrammarLab({
+    required this.title,
+    this.titleRu,
+    required this.root,
+    required this.rootMeaningUz,
+    required this.rootMeaningRu,
+    required this.harmonyType,
+    required this.chain,
+    required this.challengePromptUz,
+    required this.challengePromptRu,
+    required this.challengeStem,
+    required this.challengeOptions,
+    required this.correctOptionIndex,
+    required this.explanationUz,
+    required this.explanationRu,
+  });
+}
+
+class TurkishSpeakingActivity {
+  final String scenario;
+  final String? scenarioRu;
+  final String targetPhrase;
+  final String pronunciationGuide;
+  final String meaningUz;
+  final String meaningRu;
+  final String? audioSrc;
+  final String? slowAudioSrc;
+  final String roleplayPromptTr;
+  final String roleplayPromptUz;
+  final String roleplayPromptRu;
+  final List<String> modelReplies;
+  final List<String> tipsUz;
+  final List<String> tipsRu;
+
+  const TurkishSpeakingActivity({
+    required this.scenario,
+    this.scenarioRu,
+    required this.targetPhrase,
+    required this.pronunciationGuide,
+    required this.meaningUz,
+    required this.meaningRu,
+    this.audioSrc,
+    this.slowAudioSrc,
+    required this.roleplayPromptTr,
+    required this.roleplayPromptUz,
+    required this.roleplayPromptRu,
+    this.modelReplies = const [],
+    this.tipsUz = const [],
+    this.tipsRu = const [],
+  });
+}
+
 class LessonStep {
   final String id;
   final int stepNumber;
@@ -195,6 +311,9 @@ class LessonStep {
   final ComputerLessonActivity? computerActivity;
   final PhysicsLessonVisual? physicsVisual;
   final PhysicsLessonLab? physicsLab;
+  final List<TurkishCarouselSlide>? turkishCarousel;
+  final TurkishGrammarLab? turkishGrammarLab;
+  final TurkishSpeakingActivity? turkishSpeaking;
 
   const LessonStep({
     required this.id,
@@ -218,6 +337,9 @@ class LessonStep {
     this.computerActivity,
     this.physicsVisual,
     this.physicsLab,
+    this.turkishCarousel,
+    this.turkishGrammarLab,
+    this.turkishSpeaking,
   });
 
   String localizedTitle(String uiLocale) {

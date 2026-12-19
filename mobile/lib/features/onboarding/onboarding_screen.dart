@@ -264,6 +264,7 @@ class _LearningPlanFormState extends ConsumerState<_LearningPlanForm> {
         SubjectType.mathematics => s.entryMathematics,
         SubjectType.it => s.entryIt,
         SubjectType.physics => s.entryPhysics,
+        SubjectType.turkish => s.entryTurkish,
       },
     };
 

@@ -124,8 +124,10 @@ class SubmitPlacementTestUseCase {
     }
 
     final overallScore = SkillScoringEngine.computeOverallScore(computedScores);
+    final isCefrLanguageCourse =
+        courseId == 'course_eng_01' || courseId == 'course_turkish_01';
     List<String> completedNodeIds = const [];
-    if (courseId == 'course_eng_01') {
+    if (isCefrLanguageCourse) {
       try {
         completedNodeIds = (await learnerRepository.getProfile()).completedNodeIds;
       } catch (_) {
@@ -134,6 +136,12 @@ class SubmitPlacementTestUseCase {
     }
     final cefrLevel = courseId == 'course_eng_01'
         ? SkillScoringEngine.computeEnglishPlacementCefr(
+            questions,
+            verifiedSubmissions,
+            completedNodeIds: completedNodeIds,
+          )
+        : courseId == 'course_turkish_01'
+        ? SkillScoringEngine.computeTurkishPlacementCefr(
             questions,
             verifiedSubmissions,
             completedNodeIds: completedNodeIds,
@@ -162,7 +170,7 @@ class SubmitPlacementTestUseCase {
     // The production placement RPC already awards XP and activity atomically.
     if (learnerRepository.supportsServerPlacementPersistence) {
       final persistedProfile = await learnerRepository.getProfile();
-      if (courseId != 'course_eng_01') {
+      if (!isCefrLanguageCourse) {
         computedScores = persistedProfile.scoresByCourse[courseId] ?? {};
       }
       weakestSkillId = '';
@@ -178,11 +186,11 @@ class SubmitPlacementTestUseCase {
         }
       }
     } else {
-      if (courseId == 'course_eng_01') {
+      if (isCefrLanguageCourse && cefrLevel != null) {
         await learnerRepository.savePlacementSummary(
           courseId: courseId,
           score: overallScore,
-          cefrTier: cefrLevel!,
+          cefrTier: cefrLevel,
         );
       } else {
         await learnerRepository.saveSkillScores(courseId, computedScores);

@@ -229,6 +229,15 @@ const sanitizeSteps = (steps: unknown, courseId: string, skillId: string, fallba
       physicsLab: (step.physicsLab || step.physics_lab) && typeof (step.physicsLab || step.physics_lab) === 'object'
         ? (step.physicsLab || step.physics_lab)
         : undefined,
+      turkishCarousel: Array.isArray(step.turkishCarousel || step.turkish_carousel)
+        ? (step.turkishCarousel || step.turkish_carousel)
+        : undefined,
+      turkishGrammarLab: (step.turkishGrammarLab || step.turkish_grammar_lab) && typeof (step.turkishGrammarLab || step.turkish_grammar_lab) === 'object'
+        ? (step.turkishGrammarLab || step.turkish_grammar_lab)
+        : undefined,
+      turkishSpeaking: (step.turkishSpeaking || step.turkish_speaking) && typeof (step.turkishSpeaking || step.turkish_speaking) === 'object'
+        ? (step.turkishSpeaking || step.turkish_speaking)
+        : undefined,
       media: readApprovedLessonMedia(step.media),
       interactiveQuestion: rawQuestion
         ? sanitizeQuestion(rawQuestion, courseId, skillId)
@@ -311,7 +320,13 @@ export function mapLearnerLesson(row: any): Lesson {
           },
         }
       : {}),
-    requiresMastery: row.course_id !== 'course_physics_01' && steps.some((step) => step.masteryCheckpoint),
+    ...(row.turkish_content || row.turkishContent
+      ? { turkishContent: row.turkish_content || row.turkishContent }
+      : {}),
+    requiresMastery:
+      row.course_id !== 'course_physics_01' &&
+      row.course_id !== 'course_turkish_01' &&
+      steps.some((step) => step.masteryCheckpoint),
     reinforcementExercise,
     ...(alternateExercise ? { alternateExercise } : {}),
     isAiGenerated: Boolean(row.generation_model && row.generation_model !== 'deterministic-fallback'),

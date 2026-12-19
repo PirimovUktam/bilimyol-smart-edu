@@ -52,6 +52,13 @@ import { ComputerLiteracyVisual } from './ComputerLiteracyVisual';
 import { PhysicsVirtualLab } from './PhysicsVirtualLab';
 import { PhysicsVisualDiagram } from './PhysicsVisualDiagram';
 import {
+  TurkishCarouselDeck,
+  TurkishDomainBadge,
+  TurkishGrammarVisualizer,
+  TurkishSpeakingStudio,
+  TurkishTysReadinessCard,
+} from './TurkishExperienceWidgets';
+import {
   PHYSICS_DOMAIN_LABELS,
   PHYSICS_TIER_LABELS,
   estimatePhysicsCertificateGrade,
@@ -763,6 +770,24 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
               />
             )}
 
+            {/* Turkish Experience Interactive Widgets */}
+            {currentStep.turkishCarousel && currentStep.turkishCarousel.length > 0 && (
+              <TurkishCarouselDeck slides={currentStep.turkishCarousel} language={language} />
+            )}
+
+            {currentStep.turkishGrammarLab && (
+              <TurkishGrammarVisualizer
+                lab={currentStep.turkishGrammarLab}
+                language={language}
+                isCompleted={completedPracticeStepIds.includes(currentStep.id)}
+                onComplete={() => markPracticeStepCompleted(currentStep.id)}
+              />
+            )}
+
+            {currentStep.turkishSpeaking && (
+              <TurkishSpeakingStudio activity={currentStep.turkishSpeaking} language={language} />
+            )}
+
             {/* Step Flashcard Deck (if any) */}
             {currentStep.type === 'flashcard' && currentStep.flashcards && currentStep.flashcards.length > 0 && (
               <FlashcardDeck
@@ -779,6 +804,14 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
             {/* Step Interactive Question (All 9 Modes) */}
             {interactiveQ && (
               <div className="pt-4 border-t border-hairline space-y-5">
+                {currentLesson.courseId === 'course_turkish_01' && interactiveQ.skillDomain && (
+                  <div className="flex flex-wrap items-center gap-2">
+                    <TurkishDomainBadge domain={interactiveQ.skillDomain} language={language} />
+                    {interactiveQ.cefrLevel && (
+                      <Badge variant="slate" size="sm">CEFR {interactiveQ.cefrLevel}</Badge>
+                    )}
+                  </div>
+                )}
                 <div data-question-mode={qType} className="space-y-5">
                   {interactiveQ.media && (
                   <LessonMediaPlayer
@@ -1393,6 +1426,38 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                 </div>
               </div>
             )}
+
+            {/* Turkish CEFR / TYS Readiness Breakdown (Level Exit & TYS Mock) */}
+            {!interactiveQ && isFinalStep && currentLesson.courseId === 'course_turkish_01' && (() => {
+              const quizItems = currentLesson.steps.flatMap((step) =>
+                step.interactiveQuestion
+                  ? [{
+                      question: step.interactiveQuestion,
+                      passed: answeredQuestionIds.includes(step.interactiveQuestion.id),
+                    }]
+                  : [],
+              );
+              const total = quizItems.length;
+              const passed = quizItems.filter((item) => item.passed).length;
+              const pct = total > 0 ? Math.round((passed / total) * 100) : 0;
+              const map = new Map<string, { domain: string; passed: number; total: number }>();
+              for (const item of quizItems) {
+                const domain = item.question.skillDomain ?? 'grammar';
+                const row = map.get(domain) ?? { domain, passed: 0, total: 0 };
+                row.total += 1;
+                if (item.passed) row.passed += 1;
+                map.set(domain, row);
+              }
+              return (
+                <TurkishTysReadinessCard
+                  scorePct={pct}
+                  correctCount={passed}
+                  totalCount={total}
+                  domainStats={Array.from(map.values())}
+                  language={language}
+                />
+              );
+            })()}
 
             {/* Milliy Sertifikat Diagnostic Error Analysis (Physics Final Step) */}
             {!interactiveQ && isFinalStep && currentLesson.courseId === 'course_physics_01' && (() => {
