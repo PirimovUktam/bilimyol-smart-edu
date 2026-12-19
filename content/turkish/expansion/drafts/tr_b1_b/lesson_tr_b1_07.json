@@ -1,0 +1,1068 @@
+{
+  "id": "lesson_tr_b1_07",
+  "skillId": "skill_tr_grammar",
+  "skillDomain": "grammar",
+  "cefrLevel": "B1",
+  "estimatedMinutes": 25,
+  "episodeTitle": "7-qism · Qarorlar chorrahasida: nimadan ko‘ra nimani afzal ko‘rasiz?",
+  "title": "-maktansa va -(y)acağına afzal ko‘rish ravishdoshlari",
+  "titleRu": "Деепричастия предпочтения -maktansa/-mektense и -(y)acağına/-(y)eceğine",
+  "summary": "Ikki muqobil harakatni qiyoslab birini afzal ko‘rishda -maktansa/-mektense va shaxsga bog‘langan -(y)acağına/-(y)eceğine ravishdoshlari, qaror qabul qilish hamda byudjetni tejash leksikasi va «tasarruf» yalancı eş değeri.",
+  "summaryRu": "Деепричастия предпочтения -maktansa/-mektense и личная форма -(y)acağına/-(y)eceğine для сопоставления альтернатив, лексика принятия решений и экономии, а также ложный друг «tasarruf».",
+  "canDoUz": "Muammoli vaziyatlarda turli variantlarni qiyoslab, «...gandan ko‘ra» ma’nosini -maktansa/-mektense va barcha 6 shaxsda -(y)acağına/-(y)eceğine ravishdoshlari bilan tabiiy ifodalay olaman.",
+  "canDoRu": "Могу сопоставлять альтернативы в проблемных ситуациях и естественно выражать предпочтение или совет с помощью -maktansa/-mektense и -(y)acağına/-(y)eceğine во всех 6 лицах.",
+  "sceneVisualId": "scene_problem_solution",
+  "sceneVisualAltUz": "Kichik loyiha jamoasi ish stolida muqobil variantlar, jadval va byudjet rejasini muhokama qilmoqda.",
+  "sceneVisualAltRu": "Команда проекта обсуждает альтернативные варианты, таблицу приоритетов и бюджет за рабочим столом.",
+  "hookUz": "Har kuni muhim tanlovlar oldida turamiz: tirbandlikda ikki soat kutgandan ko‘ra metroga chiqish, vaqtni bekorga sarflaganingdan ko‘ra reja tuzish! Bu darsda o‘zbekcha «...dan ko‘ra» tuzilmasini turk tilida «-maktansa» va shaxsli «-(y)acağına» bilan haqiqiy B1 darajasida qiyoslashni o‘rganamiz.",
+  "hookRu": "Каждый день мы делаем выбор: поехать на метро вместо того, чтобы стоять в пробке, или составить план вместо пустой траты времени. Освоим естественные турецкие конструкции предпочтения -maktansa и -(y)acağına на уровне B1.",
+  "dialogueAudioId": "audio_tr_b1_07",
+  "dialogueLines": [
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Arkadaşlar, yeni proje ofisi konusunda hâlâ kararsızız. Acele karar vermektense bugün bütün seçenekleri masaya yatırıp kıyaslayalım.",
+      "uz": "Do‘stlar, yangi loyiha ofisi borasida hanuz ikkilanyapmiz. Shoshilib qaror chiqargandan ko‘ra bugun barcha variantlarni stol ustiga qo‘yib taqqoslaylik.",
+      "ru": "Друзья, мы всё ещё не определились с новым проектным офисом. Вместо того чтобы принимать поспешное решение, давайте сегодня разложим все варианты и сравним их."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Haklısın Selin. Mali işler sorumlusu da bütün bütçemizi yüksek kiraya harcayacağımıza hibrit bir alternatif değerlendirmemiz gerektiğini söyledi.",
+      "uz": "Haqsan, Selin. Moliya mas’uli ham barcha byudjetimizni katta ijaraga sarflaganimizdan ko‘ra gibrid muqobil variantni ko‘rib chiqishimiz kerakligini aytdi.",
+      "ru": "Ты права, Селин. Финансовый координатор тоже сказал, что вместо того чтобы тратить весь бюджет на высокую аренду, нам стоит рассмотреть гибридную альтернативу."
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Bence de! Şehir merkezindeki gürültüye ve trafik stresine katlanmaktansa haftanın üç günü evden çalışmayı yeğlerim.",
+      "uz": "Menimcha ham! Shahar markazidagi shovqinga va tirbandlik stressiga chidagandan ko‘ra haftaning uch kuni uydan ishlashni afzal ko‘raman.",
+      "ru": "Я тоже так думаю! Вместо того чтобы терпеть шум в центре города и стресс от пробок, я предпочту работать три дня в неделю из дома."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Peki ortak çalışma alanında yer tutsak aylık masrafımız ne kadar azalır? Geçen ay hesaplamıştım ama güncel fiyatları karşılaştırmamıştık.",
+      "uz": "Xo‘sh, umumiy kovorking maydonida joy ijaraga olsak, oylik xarajatimiz qanchaga kamayadi? O‘tgan oy hisoblab ko‘rgan edim, lekin hozirgi narxlarni solishtirmagan edik.",
+      "ru": "А на сколько снизятся наши ежемесячные расходы, если мы арендуем места в коворкинге? В прошлом месяце я делал расчёт, но актуальные цены мы не сопоставляли."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Yaklaşık yüzde kırk tasarruf edebiliriz. O parayı boşa harcayacağımıza yeni yazılımlara ve ekip eğitimlerine öncelik vermemiz çok daha akıllıca olur.",
+      "uz": "Taxminan qirq foiz tejay olamiz. U pulni bekorga sarflaganimizdan ko‘ra yangi dasturlar va jamoa mashg‘ulotlariga ustuvorlik berishimiz ancha oqilona bo‘ladi.",
+      "ru": "Мы сможем сэкономить около сорока процентов. Вместо того чтобы тратить эти деньги впустую, гораздо разумнее отдать приоритет новому софту и обучению команды."
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Kesinlikle katılıyorum. Yalnız evden çalışırken işleri sürekli erteleyeceksek bu düzenin avantajı kalmaz, disiplinli olmalıyız.",
+      "uz": "Mutlaqo qo‘shilaman. Faqat uydan ishlaganda vazifalarni doim keyinga qoldiradigan bo‘lsak, bu tartibning afzalligi qolmaydi, intizomli bo‘lishimiz kerak.",
+      "ru": "Полностью согласна. Только если при работе из дома мы будем постоянно откладывать задачи, преимущество такого формата пропадёт — нужно быть дисциплинированными."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Doğru söylüyorsun. Eğer geçen yılki projede de böyle planlı davransaydık son hafta gece yarılarına kadar zahmetli bir sürecin içinde sıkışıp kalmazdık.",
+      "uz": "To‘g‘ri aytasan. Agar o‘tgan yilgi loyihada ham shunday rejali ish tutganimizda, oxirgi hafta yarim tungacha mashaqqatli jarayon ichida qolib ketmasdik.",
+      "ru": "Верно говоришь. Если бы и в прошлогоднем проекте мы действовали так же планомерно, в последнюю неделю не застряли бы в изнурительном процессе до полуночи."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "O hâlde pazartesi ve perşembe günleri merkezdeki ortak ofiste buluşalım. Böylece hem yüz yüze görüşürüz hem de yolda zaman kaybetmemiş oluruz.",
+      "uz": "Unday bo‘lsa dushanba va payshanba kunlari markazdagi umumiy ofisda uchrashaylik. Shunda ham yuzma-yuz fikr almashamiz, ham yo‘lda vaqt yo‘qotmagan bo‘lamiz.",
+      "ru": "Тогда давайте встречаться в центральном коворкинге по понедельникам и четвергам. Так мы и лично обсудим дела, и не потеряем время в дороге."
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Bence çok pratik bir çözüm oldu. Tek bir seçeneğe bağlı kalıp bütçeyi riske atmaktansa en azından üç ay bu hibrit modeli deneyelim.",
+      "uz": "Menimcha juda qulay yechim bo‘ldi. Bitta variantga bog‘lanib qolib byudjetni xavf ostiga qo‘ygandan ko‘ra hech bo‘lmaganda uch oy shu gibrid modelni sinab ko‘raylik.",
+      "ru": "По-моему, получилось очень практичное решение. Вместо того чтобы зависеть от одного варианта и рисковать бюджетом, давайте хотя бы три месяца протестируем эту гибридную модель."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Anlaştık! Boşuna vakit kaybedeceğimize hemen üç aylık deneme planını hazırlayıp bu akşam yönetime sunalım.",
+      "uz": "Kelishdik! Behuda vaqt yo‘qotganimizdan ko‘ra darhol uch oylik sinov rejasini tayyorlab bugun kechqurun rahbariyatga taqdim etaylik.",
+      "ru": "Договорились! Вместо того чтобы зря терять время, давайте прямо сейчас подготовим трёхмесячный пилотный план и представим его руководству сегодня вечером."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_b1_07_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Jamoa suhbatiga ko‘ra ular umumiy ofis va gibrid modelga o‘tish orqali tejalgan mablag‘ni nimaga yo‘naltirishni ma’qul ko‘rishdi?",
+    "textRu": "На что команда решила направить сэкономленные средства благодаря переходу на гибридную модель и коворкинг согласно диалогу?",
+    "options": [
+      "Shahar markazida yanada kattaroq alohida ofis ijarasiga",
+      "Yangi dasturiy ta’minot va jamoa o‘quv mashg‘ulotlariga",
+      "Xodimlar uchun shaxsiy xizmat avtomobillari sotib olishga",
+      "Faqat o‘tgan yilgi loyihaning eski qarzlarini yopishga"
+    ],
+    "correctIndex": 1,
+    "explanation": "Selin «Yaklaşık yüzde kırk tasarruf edebiliriz. O parayı boşa harcayacağımıza yeni yazılımlara ve ekip eğitimlerine öncelik vermemiz çok daha akıllıca olur» deydi.",
+    "explanationRu": "Селин отмечает, что можно сэкономить около 40% и направить эти средства в первую очередь на новое ПО и обучение команды («yeni yazılımlara ve ekip eğitimlerine»).",
+    "explanations": [
+      "Ular aynan yuqori ijarali markaziy ofis o‘rniga gibrid modelni tanlashdi.",
+      "To‘g‘ri! Tejalgan taxminan 40% mablag‘ni yangi dasturlar («yeni yazılımlar») va jamoa ta’limiga («ekip eğitimleri») yo‘naltirishga kelishishdi.",
+      "Dialogda xizmat avtomobillari sotib olish haqida umuman gapirilmagan.",
+      "O‘tgan yilgi loyiha faqat kechki mashaqqatli ish maromiga misol sifatida eslangan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Afzal ko‘rish · B1 sintaksisi",
+      "badgeRu": "Выражение предпочтения · B1",
+      "title": "Ikki muqobilni bir gapda qiyoslash: -maktansa va -(y)acağına",
+      "titleRu": "Сопоставление двух альтернатив в одном предложении",
+      "turkishText": "Trafikte beklemektense metroya binmek daha mantıklı.  |  Boşuna bekleyeceğine hemen başla!",
+      "pronunciation": "[-mak-TAN-sa / -mek-TEN-se  ·  -a-ca-ı-NA / -e-ce-yi-NE]",
+      "uzExplanation": "Turk tilida «bir ishni qilgandan ko‘ra boshqasini qilgan afzal» fikri ikki kuchli ravishdosh bilan ifodalanadi: shaxssiz/umumiy qiyos uchun «-maktansa / -mektense», aniq shaxsga qaratilgan maslahat yoki tanlov uchun esa «-(y)acağına / -(y)eceğine»!",
+      "ruExplanation": "Для значения «вместо того чтобы сделать А, лучше сделать Б» в турецком используются две формы: безличная «-maktansa/-mektense» для общих оценок и личная «-(y)acağına/-(y)eceğine» для советов и конкретного субъекта."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "1-qolip · -maktansa / -mektense",
+      "badgeRu": "Модель 1 · -maktansa / -mektense",
+      "title": "Masdar (-mak/-mek) + -tan/-ten + -sa/-se (ünsüz benzeşmesi!)",
+      "titleRu": "Инфинитив (-mak/-mek) + -tan/-ten + -sa/-se (оглушение!)",
+      "turkishText": "beklemek + -tan + -sa → beklemektense  ·  harcamak + -tan + -sa → harcamaktansa",
+      "pronunciation": "[bek-le-mek-TEN-se · har-ca-mak-TAN-sa · kat-lan-mak-TAN-sa]",
+      "uzExplanation": "«-mak/-mek» oxiri jarangsiz «k» bilan tugagani uchun chiqish kelishigi DOIM «-tan/-ten» bo‘ladi (hech qachon -dan/-den emas!): qalin unlida «-maktansa» (almak → almaktansa), ingichka unlida «-mektense» (beklemek → beklemektense). Odatda «yeğlemek», «tercih etmek», «daha mantıklı / verimli» bilan keladi.",
+      "ruExplanation": "Поскольку -mak/-mek оканчивается на глухой «k», исходный падеж всегда оглушается до -tan/-ten: «harcamaktansa», «beklemektense». Часто сочетается с yeğlemek, tercih etmek, daha mantıklı."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "2-qolip · -(y)acağına / -(y)eceğine",
+      "badgeRu": "Модель 2 · -(y)acağına / -(y)eceğine",
+      "title": "6 shaxsda egalik + jo‘nalish kelishigi (k → ğ yumshashi!)",
+      "titleRu": "Личные формы во всех 6 лицах (озвончение k → ğ!)",
+      "turkishText": "bekleyeceğime · oynayacağına · erteleyeceğine · harcayacağımıza · katlanacağınıza · şikâyet edeceklerine",
+      "pronunciation": "[-a-ca-ı-MA · -a-ca-ı-NA · -a-ca-ı-mı-ZA · -a-ca-ı-nı-ZA · -a-cak-la-rı-NA]",
+      "uzExplanation": "Formula: Fe’l + -(y)acak/-(y)ecek + egalik (-ım/-ın/-ı/-ımız/-ınız/-ları) + jo‘nalish kelishigi -(n)a/-(n)e. Unli oldida «k» harfi «ğ» ga aylanadi! Ko‘pincha maslahat, tanbeh yoki shaxsiy qarorda (-malı, -san iyi olur, -abilirsin) ishlatiladi: «Zamanını boşa harcayacağına kitap oku.»",
+      "ruExplanation": "Формула: глагол + -(y)acak/-(y)ecek + притяжательный аффикс + дательный падеж (с озвончением k → ğ). Передаёт личный выбор, совет или мягкий упрёк: «Bütün gün oturacağına biraz yürüyüş yap»."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Qaror va qiyoslash lug‘ati",
+      "badgeRu": "Лексика выбора и приоритетов",
+      "title": "Seçenek, öncelik, avantaj, göze almak va fedakârlık",
+      "titleRu": "Seçenek, öncelik, avantaj, göze almak и fedakârlık",
+      "turkishText": "yeğlemek · öncelik vermek · kıyaslamak · zahmetli · katlanmak · göze almak · riske atmak · en azından · hiç olmazsa",
+      "pronunciation": "[ye:-le-MEK · ön-ce-LİK ver-MEK · kı-yas-la-MAK · zah-met-Lİ · fe-da-kâ:r-LIK]",
+      "uzExplanation": "«yeğlemek» — tercih etmek’ning adabiy va ixcham sinonimi. «zorlukları göze almak» — barcha qiyinchilikka tayyor bo‘lib tavakkal qilish; «sağlığını riske atmak» — sog‘lig‘ini xavfga qo‘yish; «en azından / hiç olmazsa» — «hech bo‘lmaganda» ma’nosida murosali taklif kiritadi.",
+      "ruExplanation": "«yeğlemek» — более выразительный синоним «tercih etmek». «göze almak» — отважиться на трудности, «riske atmak» — подвергать риску, «en azından / hiç olmazsa» — по крайней мере / хотя бы."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Sintaktik tuzoq!",
+      "badgeRu": "Узбекский ↔ Турецкий · Ловушка кальки!",
+      "title": "O‘zbekcha «...dan ko‘ra» ni «-dan göre» deb kalka qilmang!",
+      "titleRu": "Не калькируйте узбекское «-dan ko‘ra» как «-dan göre»!",
+      "turkishText": "Beklemektense yürümek daha iyi.  |  Erteleyeceğine hemen bitir.",
+      "pronunciation": "«-maktan göre» ❌ → «-maktansa» ✅  |  «-acakına» ❌ → «-acağına» ✅",
+      "uzExplanation": "O‘zbek tilida «kutishdan ko‘ra» deganimiz uchun ko‘pchilik turkchada «beklemekten göre» yoki «beklediğinden göre» deb xato kalka yasaydi! Turk tilida «göre» faqat «ko‘ra / binoan» (bana göre = menga ko‘ra) ma’nosida keladi; qiyoslab afzal ko‘rish uchun faqat «-maktansa / -mektense» yoki «-(y)acağına» ishlating!",
+      "ruExplanation": "Из-за узбекского «kutishdan ko‘ra» учащиеся часто ошибочно строят кальку «beklemekten göre». В турецком «göre» значит «по мнению / согласно», а для предпочтения нужны строго «-maktansa» или «-(y)acağına».",
+      "wrongUzbekTransfer": "Trafikte beklemekten göre metroya binmek daha mantıklı, sen de işi erteleyecekine şimdi yap. (❌)",
+      "naturalTurkish": "Trafikte beklemektense metroya binmek daha mantıklı, sen de işi erteleyeceğine şimdi yap."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Byudjet tuzog‘i!",
+      "badgeRu": "Ложный друг · Экономия, а не владение!",
+      "title": "tasarruf ≠ «tasarrufida (mulkida/ixtiyorida)»!",
+      "titleRu": "tasarruf — экономия/сбережение, а НЕ «в распоряжении/собственности»!",
+      "turkishText": "enerji tasarrufu  |  bütçeden tasarruf etmek  |  devletin bünyesinde / mülkiyetinde",
+      "pronunciation": "[ta-sar-RUF et-MEK = tejamoq, iqtisod qilmoq]",
+      "uzExplanation": "O‘zbek tilida «tasarruf» asosan «mulk, ixtiyor, tasarrufida bo‘lish» (masalan, «vazirlik tasarrufida») ma’nosini beradi. Zamonaviy turk tilida esa «tasarruf / tasarruf etmek» deyarli har doim «tejash, iqtisod qilish, jamg‘arish» degani («sudan tasarruf etmek», «tasarruf hesabı»). O‘zbekcha «tasarrufida» ma’nosi uchun turkchada «bünyesinde», «kontrolünde» yoki «mülkiyetinde» ishlatiladi!",
+      "ruExplanation": "В узбекском «tasarruf» означает распоряжение или собственность («davlat tasarrufida»), тогда как в современном турецком «tasarruf (etmek)» — это экономия и сбережение («enerji tasarrufu», «bütçeden tasarruf etmek»). Для «в ведении/собственности» используйте «bünyesinde» или «mülkiyetinde».",
+      "wrongUzbekTransfer": "Bu okul belediyenin tasarrufunda, bütün bakım işlerini belediye yapıyor. (❌)",
+      "naturalTurkish": "Gereksiz ışıkları kapatarak elektrikten tasarruf edebiliriz; bu bina ise belediyenin bünyesinde."
+    }
+  ],
+  "grammarLab": {
+    "title": "Shaxsli afzal ko‘rish zanjiri: ertele → erteleyecek → erteleyeceğin → erteleyeceğine",
+    "titleRu": "Цепочка личного деепричастия: ertele → erteleyecek → erteleyeceğin → erteleyeceğine",
+    "root": "ertele",
+    "rootMeaningUz": "kechiktirmoq, keyinga qoldirmoq",
+    "rootMeaningRu": "откладывать, переносить на потом",
+    "harmonyType": "2-way + 4-way",
+    "chain": [
+      {
+        "suffix": "-yecek",
+        "surfaceForm": "erteleyecek",
+        "triggerVowel": "e (ince, unli bilan tugagan)",
+        "ruleNoteUz": "Unli bilan tugagan «ertele-» negiziga bog‘lovchi «y» va ingichka «-ecek» qo‘shiladi.",
+        "ruleNoteRu": "К основе на гласную «ertele-» добавляются соединительная «y» и мягкий аффикс «-ecek».",
+        "meaningUz": "kechiktiradigan / kechiktirmoqchi",
+        "meaningRu": "откладывающий / собирающийся отложить"
+      },
+      {
+        "suffix": "-in",
+        "surfaceForm": "erteleyeceğin",
+        "triggerVowel": "e (ince) + k → ğ yumshashi",
+        "ruleNoteUz": "2-shaxs birlik egalik «-in» unli bilan boshlangani uchun «k» tovushi «ğ» ga yumshaydi.",
+        "ruleNoteRu": "Перед гласной аффикса 2-го лица ед. ч. «-in» глухой «k» озвончается в «ğ».",
+        "meaningUz": "sening kechiktirishing",
+        "meaningRu": "твоё откладывание"
+      },
+      {
+        "suffix": "-e",
+        "surfaceForm": "erteleyeceğine",
+        "triggerVowel": "i (ince)",
+        "ruleNoteUz": "Jo‘nalish kelishigi «-e» qo‘shilib «kechiktirganingdan ko‘ra» ravishdoshini yakunlaydi.",
+        "ruleNoteRu": "Дательный падеж «-e» завершает деепричастие предпочтения «вместо того чтобы тебе откладывать».",
+        "meaningUz": "kechiktirganingdan ko‘ra (sen)",
+        "meaningRu": "вместо того чтобы ты откладывал"
+      }
+    ],
+    "challengePromptUz": "«Soatlab tirbandlikda kutgandan ko‘ra metroga chiqish ancha oqilona» gapida «beklemek» fe’lining to‘g‘ri «-maktansa» shakli qaysi?",
+    "challengePromptRu": "Какая форма от «beklemek» верна в предложении «Вместо того чтобы часами ждать в пробке, разумнее поехать на метро»?",
+    "challengeStem": "Saatlerce trafikte ___ metroya binmek çok daha mantıklı. (beklemek)",
+    "challengeOptions": [
+      "beklemekdense",
+      "beklemektense",
+      "beklemaktansa",
+      "beklemektanse"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "«bekle-» ingichka «e» bilan tugaydi → «-mek», jarangsiz «k» dan keyin «d → t» moslashuvi bo‘ladi → «-ten», oxirida esa ingichka «-se»: «beklemektense».",
+    "explanationRu": "Мягкая «e» требует «-mek», после глухого «k» ставится «-ten» и мягкий «-se»: «beklemektense»."
+  },
+  "speaking": {
+    "scenario": "Hamkasb yoki do‘st bilan muhim qaror (ish, o‘qish yoki byudjet) ustida muqobil variantlarni muhokama qilish",
+    "scenarioRu": "Обсуждение альтернативных вариантов и бюджета с коллегой или другом",
+    "targetPhrase": "Acele karar verip bütçemizi riske atmaktansa bütün seçenekleri kıyaslayıp akıllıca tasarruf etmeyi yeğliyorum.",
+    "pronunciationGuide": "[a-ce-LE ka-RAR ve-RİP büt-çe-mi-Zİ ris-KE at-mak-TAN-sa · bü-TÜN se-çe-nek-le-Rİ kı-yas-la-YIP a-kıl-LI-ca ta-sar-RUF et-me-Yİ ye:-Lİ-yo-rum]",
+    "meaningUz": "Shoshilib qaror chiqarib byudjetimizni xavf ostiga qo‘ygandan ko‘ra barcha variantlarni taqqoslab oqilona tejashni afzal ko‘raman.",
+    "meaningRu": "Вместо того чтобы принимать поспешное решение и рисковать нашим бюджетом, я предпочитаю сравнить все варианты и разумно сэкономить.",
+    "roleplayPromptTr": "Yeni proje için çok pahalı bir ofis tutmayı düşünüyoruz ama hâlâ kararsızım. Sence ne yapmalıyız?",
+    "roleplayPromptUz": "Yangi loyiha uchun juda qimmat ofis ijaraga olishni o‘ylayapmiz, lekin hanuz ikkilanyapman. Seningcha nima qilishimiz kerak?",
+    "roleplayPromptRu": "Мы думаем снять очень дорогой офис для нового проекта, но я всё ещё сомневаюсь. Как ты считаешь, что нам делать?",
+    "modelReplies": [
+      "Bütün birikimimizi kiraya harcayacağımıza hibrit bir alternatif deneyip en azından üç ay bütçeden tasarruf etsek çok daha mantıklı olur.",
+      "Tek bir seçeneğe bağlı kalıp ekibi riske atmaktansa birkaç ortak çalışma alanının fiyatını kıyaslayıp en verimli olanı seçmeliyiz."
+    ],
+    "tipsUz": [
+      "«-maktansa / -mektense» da urg‘u chiqish kelishigi bo‘g‘iniga (-TAN- / -TEN-) tushadi: [bek-le-mek-TEN-se], [har-ca-mak-TAN-sa].",
+      "«yeğlemek» va «-(y)acağına» dagi «ğ» harfini qattiq g‘ qilib emas, oldingi unlini biroz cho‘zib yumshoq talaffuz qiling."
+    ],
+    "tipsRu": [
+      "В «-maktansa / -mektense» ударение падает на слог -TAN-/-TEN-: [bek-le-mek-TEN-se].",
+      "Букву «ğ» в «yeğlemek» и «harcayacağımıza» произносите мягко, слегка удлиняя предшествующую гласную."
+    ]
+  },
+  "reading": {
+    "title": "Katta qarorlar oldidan: shoshilgandan ko‘ra variantlarni taqqoslash",
+    "titleRu": "Перед важными решениями: сравнивать варианты вместо спешки",
+    "passageTr": "Büyük şehirlerde yaşayan genç profesyoneller ve üniversite öğrencileri neredeyse her gün küçük ya da büyük tercihlerle karşılaşıyor. Aceleyle karar vermektense elimizdeki tüm seçenekleri sakince kıyaslamak, hem zaman hem de bütçe açısından çok daha mantıklı bir yaklaşımdır. Örneğin geçen sonbahar bizim tasarım ekibimiz, şehir merkezinde yüksek kirası olan bir ofis tutmak ile haftanın üç günü evden çalışıp iki gün ortak bir çalışma alanında buluşmak arasında oldukça kararsız kalmıştı. Yönetici arkadaşlarımız, bütün birikimimizi tek bir kira sözleşmesine harcayacağımıza bu kaynağı yeni eğitimlere ve ekipmanlara ayırmamız gerektiğini söyledi. Önce her iki alternatifin avantaj ve dezavantajlarını bir tabloda karşılaştırdık. Her sabah yoğun trafikte saatlerce beklemeye katlanmaktansa evden dinç bir kafayla çalışmanın çok daha verimli olacağını fark ettik. Elbette yüz yüze iletişimin azalması gibi bazı küçük zorlukları göze almak gerekiyordu; ancak doğru bir planlamayla bu eksikliği gidermek mümkündü. Böylece bütün işleri aynı anda yapmaya çalışıp asıl görevleri erteleyeceğimize haftalık öncelik sıramızı netleştirdik ve düzenli çevrim içi toplantılar belirledik. İlk üç ayın sonunda hem ulaşımdan hem de enerjiden ciddi ölçüde tasarruf ettiğimizi gördük. İşini son ana bırakıp boşuna stres yaşamaktansa akıllıca bir çalışma düzeni kuran herkes, kısa vadede küçük bir fedakârlık yapsa bile uzun vadede büyük bir fırsat kazanır. Siz de önemli bir kararın eşiğindeyseniz, kendinizi başkalarının hızıyla karşılaştırıp sağlığınızı riske atmaktansa en azından bir akşam sakin bir kafayla seçeneklerinizi değerlendirin; hiç olmazsa ertesi sabah daha kararlı ve pratik bir adım atabilirsiniz.",
+    "question": {
+      "id": "q_tr_b1_07_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Matnga ko‘ra dizayn jamoasi rahbarlari mavjud jamg‘armani yuqori ijaraga sarflash o‘rniga nimaga ajratishni taklif qilishgan?",
+      "textRu": "На что руководители дизайн-команды предложили направить сбережения вместо дорогой аренды согласно тексту?",
+      "options": [
+        "Yangi ta’lim dasturlari va zarur jihozlarga",
+        "Shahar chetidan doimiy bino sotib olishga",
+        "Xodimlar uchun qisqa dam olish safarlariga",
+        "Ijtimoiy tarmoqlardagi reklama kampaniyalariga"
+      ],
+      "correctIndex": 0,
+      "explanation": "Matnda «bütün birikimimizi tek bir kira sözleşmesine harcayacağımıza bu kaynağı yeni eğitimlere ve ekipmanlara ayırmamız gerektiğini söyledi» deyilgan.",
+      "explanationRu": "В тексте указано, что вместо аренды средства предложили направить на новые тренинги и оборудование («yeni eğitimlere ve ekipmanlara»).",
+      "explanations": [
+        "To‘g‘ri! Rahbarlar jamg‘armani yangi mashg‘ulotlar («yeni eğitimler») va jihozlarga («ekipmanlar») ajratishni tavsiya qilgan.",
+        "Matnda bino sotib olish emas, haftada ikki kun umumiy ish maydonida uchrashish haqida gap ketadi.",
+        "Dam olish safarlari matnda tilga olinmagan.",
+        "Reklama kampaniyalari haqida matnda ma’lumot yo‘q."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_b1_07_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Jamoa uydan ishlash modelining ehtimoliy kamchiligini bartaraf etish uchun qanday chorani qo‘llagan?",
+        "textRu": "Какую меру предприняла команда, чтобы компенсировать возможный минус удалённой работы?",
+        "options": [
+          "Barcha topshiriqlarni bir kunda bajarishga qaror qilgan",
+          "Haftalik ustuvorlik tartibini aniqlashtirib, muntazam onlayn yig‘ilishlar belgilagan",
+          "Yuzma-yuz uchrashuvlardan butunlay voz kechgan",
+          "Uch oydan so‘ng yana qimmat markaziy ofisga qaytgan"
+        ],
+        "correctIndex": 1,
+        "explanation": "Matnda «haftalık öncelik sıramızı netleştirdik ve düzenli çevrim içi toplantılar belirledik» deyilgan.",
+        "explanationRu": "Команда чётко определила еженедельные приоритеты и назначила регулярные онлайн-встречи («haftalık öncelik sıramızı netleştirdik ve düzenli çevrim içi toplantılar belirledik»).",
+        "explanations": [
+          "Aksincha, ular hamma ishni bir vaqtda qilishga urinib kechiktirish o‘rniga ustuvorlik belgilagan.",
+          "To‘g‘ri! Ustuvorlik tartibi va muntazam onlayn uchrashuvlar yordamida aloqa kamchiligini bartaraf etishgan.",
+          "Ular haftaning ikki kuni umumiy ish maydonida yuzma-yuz ham uchrashgan.",
+          "Uch oy yakunida ular transport va energiyadan katta tejamkorlikka erishganini ko‘rgan, eski ofisga qaytmagan."
+        ]
+      },
+      {
+        "id": "q_tr_b1_07_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matn oxirida muallif muhim qaror arafasida turgan o‘quvchilarga qanday xulosaviy maslahat beradi?",
+        "textRu": "Какой итоговый совет автор даёт читателям, стоящим перед важным решением?",
+        "options": [
+          "Boshqalarning tezligiga yetishish uchun har qanday xavfga tayyor bo‘lishni",
+          "Hech qanday fidokorlik qilmasdan faqat eng arzon yo‘lni tanlashni",
+          "O‘zini boshqalar bilan solishtirib sog‘lig‘ini xavfga qo‘ymay, sokin holda variantlarni baholashni",
+          "Qaror qabul qilishni kamida uch oyga kechiktirib turishni"
+        ],
+        "correctIndex": 2,
+        "explanation": "Muallif «kendinizi başkalarının hızıyla karşılaştırıp sağlığınızı riske atmaktansa en azından bir akşam sakin bir kafayla seçeneklerinizi değerlendirin» deb maslahat beradi.",
+        "explanationRu": "Автор советует не сравнивать себя с темпом других и не рисковать здоровьем, а спокойно оценить варианты хотя бы один вечер.",
+        "explanations": [
+          "Muallif aynan o‘zini boshqalarning sur’ati bilan solishtirib sog‘liqni xavfga qo‘ymaslikka chaqiradi.",
+          "Muallif qisqa muddatli kichik fidokorlik uzoq muddatli imkoniyat berishini ta’kidlaydi.",
+          "To‘g‘ri! Boshqalar bilan musobaqalashib sog‘liqni xavfga qo‘ygandan ko‘ra variantlarni xotirjam baholash tavsiya etiladi.",
+          "Uch oy kechiktirish emas, hech bo‘lmaganda bir oqshom o‘ylab ertasi tong qat’iy qadam tashlash aytilgan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_b1_07_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "medium",
+      "text": "«Har kuni tashqarida qimmat taomlarga pul sarflagandan ko‘ra uyda pishirish ancha tejamkor va foydaliroq» gapida «harcamak» fe’lini -maktansa/-mektense ravishdosh shaklida yozing:",
+      "textRu": "Впишите глагол «harcamak» в форме деепричастия предпочтения -maktansa/-mektense:",
+      "blankTemplate": "Her gün dışarıda pahalı yemeklere para ___ (harcamak) evde yemek pişirmek çok daha ekonomik ve sağlıklı.",
+      "acceptedAnswers": [
+        "harcamaktansa",
+        "Harcamaktansa"
+      ],
+      "explanation": "«harca-» qalin «a» unlisi bilan tugaydi → «harcamak» + jarangsiz «-tan» + «-sa» = «harcamaktansa».",
+      "explanationRu": "Твёрдая гласная «a» требует «-mak», затем глухой «-tan» и «-sa»: «harcamaktansa».",
+      "wrongFeedback": "Qalin unlili «harcamak» fe’liga jarangsiz «-tan» va «-sa» qo‘shiladi: harcamaktansa.",
+      "wrongFeedbackRu": "К инфинитиву с твёрдой гласной «harcamak» присоединяется «-tansa»: harcamaktansa."
+    },
+    "freePrompt": {
+      "id": "q_tr_b1_07_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 100,
+      "text": "Hayotingizdagi muhim bir tanlov (o‘qish, ish, byudjet yoki vaqt boshqaruvi) haqida kamida 100 so‘zlik turkcha matn yozing. Kamida ikki marta «-maktansa / -mektense», kamida ikki marta shaxsli «-(y)acağına / -(y)eceğine» hamda dars lug‘atidan (seçenek, kıyaslamak, öncelik, tasarruf etmek, avantaj, fedakârlık, göze almak, en azından) kamida 5 ta so‘zni tabiiy qo‘llang.",
+      "textRu": "Напишите связный текст на турецком языке (минимум 100 слов) о важном выборе в учёбе, работе или бюджете. Используйте не менее двух форм «-maktansa/-mektense», не менее двух личных форм «-(y)acağına/-(y)eceğine» и минимум 5 слов из словаря урока.",
+      "contextSnippet": "Yordamchi qoliplar: ... karar vermektense ... kıyaslamayı yeğledim | ... harcayacağıma ... öncelik verdim | ... göze aldım ama ... | En azından ...",
+      "sampleResponse": "Geçen yaz yüksek lisans başvurusu yapmadan önce iki seçenek arasında oldukça kararsız kalmıştım. Yurt dışındaki bir programa hemen başvurup bütün birikimimi riske atmaktansa önce yabancı dil seviyemi güçlendirip burs alternatiflerini dikkatlice kıyaslamayı yeğledim. Çevremdeki herkes acele etmemi söylüyordu. Ancak başkalarının temposuna bakıp panik yapacağıma kendi öncelik sıramı belirledim. Her akşam sosyal medyada zamanımı boşa harcayacağıma iki saat boyunca akademik makale okudum ve deneme sınavları çözdüm. Ayrıca dışarıda sık sık yemek yemektense evde yemek pişirerek bütçemden düzenli olarak tasarruf ettim. Bu süreçte bazı hafta sonu gezilerinden fedakârlık yapmayı göze aldım ama pişman değilim. Sonuçta hem çok daha verimli bir hazırlık dönemi geçirdim hem de kendime güvenim arttı. Büyük hedeflere ulaşmak isteyen herkesin işleri sürekli ertelemektense en azından bugün küçük ve akıllıca bir adım atması gerektiğine inanıyorum.",
+      "rubricCriteria": [
+        {
+          "id": "b1_07_w_c1",
+          "labelUz": "Matn kamida 100 ta turkcha so‘zdan iborat va aniq muammo–yechim tuzilmasiga ega",
+          "labelRu": "Объём текста не менее 100 турецких слов, соблюдена логика «дилемма → решение → итог»"
+        },
+        {
+          "id": "b1_07_w_c2",
+          "labelUz": "«-maktansa/-mektense» (kamida 2 ta) va shaxsli «-(y)acağına/-(y)eceğine» (kamida 2 ta) k → ğ yumshashi bilan to‘g‘ri qo‘llangan",
+          "labelRu": "Верно употреблены минимум 2 формы -maktansa/-mektense и 2 личные формы -(y)acağına/-(y)eceğine с озвончением k → ğ"
+        },
+        {
+          "id": "b1_07_w_c3",
+          "labelUz": "Dars lug‘atidan kamida 5 ta birlik (seçenek, kıyaslamak, tasarruf etmek, öncelik, fedakârlık va b.) tabiiy ishlatilgan",
+          "labelRu": "Естественно использовано не менее 5 слов из лексики урока (seçenek, kıyaslamak, tasarruf etmek и др.)"
+        }
+      ],
+      "explanation": "Namunaviy matn 125 so‘zdan iborat bo‘lib, «riske atmaktansa», «yemek yemektense», «ertelemektense» hamda 1-shaxsli «panik yapacağıma», «boşa harcayacağıma» tuzilmalarini dars leksikasi bilan uyg‘unlashtirgan.",
+      "explanationRu": "Образец содержит 125 слов и гармонично сочетает безличные (-maktansa) и личные (-(y)acağıma) конструкции с лексикой урока."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_b1_07_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "O‘zbek talaba «Tirbandlikda bekorga kutgandan ko‘ra metroga chiqish oqilona, sen ham vazifangni kechiktirganingdan ko‘ra hozir boshla» gapida kalka va undosh yumshashida xato qildi. To‘g‘ri turkcha gapni tanlang:",
+      "textRu": "Студент допустил кальку «-ten göre» и забыл озвончение «k → ğ» в личном деепричастии. Выберите правильный турецкий вариант:",
+      "sentenceWithError": "Trafikte boşuna beklemekten göre metroya binmek mantıklı, sen de görevini erteleyecekine şimdi başla.",
+      "options": [
+        "Trafikte boşuna beklemektense metroya binmek mantıklı, sen de görevini erteleyeceğine şimdi başla.",
+        "Trafikte boşuna beklemekdense metroya binmek mantıklı, sen de görevini erteleyecekine şimdi başla.",
+        "Trafikte boşuna beklemekten göre metroya binmek mantıklı, sen de görevini erteleyeceğine şimdi başla.",
+        "Trafikte boşuna beklemaktansa metroya binmek mantıklı, sen de görevini erteleyeceğime şimdi başla."
+      ],
+      "correctIndex": 0,
+      "explanation": "«beklemekten göre» o‘zbekcha kalka; to‘g‘ri shakl — «beklemektense» (-mek + -ten + -se). «sen» shaxsi uchun esa «ertele- + -yecek + -in + -e» → «erteleyeceğine» (k → ğ) bo‘ladi.",
+      "explanationRu": "«beklemekten göre» — неверная калька; нужно «beklemektense», а для «sen» с озвончением k → ğ: «erteleyeceğine».",
+      "explanations": [
+        "To‘g‘ri! «beklemektense» (ünsüz benzeşmesi) va «erteleyeceğine» (k → ğ yumshashi + 2-shaxs) to‘liq to‘g‘ri.",
+        "«beklemekdense» da jarangsiz «k» dan keyin «d → t» bo‘lishi kerak, «erteleyecekine» da esa «k → ğ» yumshashi unutilgan.",
+        "«beklemekten göre» o‘zbekcha «kutishdan ko‘ra» ning noto‘g‘ri kalkasidir.",
+        "«beklemaktansa» unli uyg‘unligini buzadi, «erteleyeceğime» esa «sen» emas «ben» shaxsidir."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_b1_07_001",
+      "lemma": "-maktansa / -mektense",
+      "pos": "ifade",
+      "uz": "...dan ko‘ra, ...gandan ko‘ra (afzal ko‘rish ravishdoshi)",
+      "ru": "вместо того чтобы, чем (деепричастие предпочтения)",
+      "exampleTr": "Trafikte saatlerce beklemektense metroya binip eve hızlıca gitmeyi tercih ederim.",
+      "exampleUz": "Tirbandlikda soatlab kutgandan ko‘ra metroga chiqib uyga tezroq borishni afzal ko‘raman.",
+      "exampleRu": "Вместо того чтобы часами стоять в пробке, я предпочитаю сесть на метро и быстро доехать домой.",
+      "topic": "-maktansa va -(y)acağına afzal ko‘rish ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_07_002",
+      "lemma": "-(y)acağına / -(y)eceğine",
+      "pos": "ifade",
+      "uz": "...ning o‘rniga, ...gandan ko‘ra (shaxsga bog‘langan afzal ko‘rish ravishdoshi)",
+      "ru": "вместо того чтобы (с личным показателем предпочтения)",
+      "exampleTr": "Bütün gün telefonla oynayacağına yarınki sunumun için biraz pratik yapsan iyi olur.",
+      "exampleUz": "Kun bo‘yi telefon o‘ynaganingdan ko‘ra ertangi taqdimoting uchun biroz mashq qilsang yaxshi bo‘ladi.",
+      "exampleRu": "Вместо того чтобы весь день играть в телефон, тебе лучше немного порепетировать завтрашнюю презентацию.",
+      "topic": "-maktansa va -(y)acağına afzal ko‘rish ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_07_003",
+      "lemma": "yeğlemek",
+      "pos": "fiil",
+      "uz": "afzal ko‘rmoq, ustun qo‘ymoq",
+      "ru": "предпочитать, отдавать предпочтение",
+      "exampleTr": "Kalabalık otellerde kalmaktansa doğanın içinde sakin bir evde dinlenmeyi yeğliyorum.",
+      "exampleUz": "Gavjum mehmonxonalarda qolgandan ko‘ra tabiat qo‘ynidagi sokin uyda dam olishni afzal ko‘raman.",
+      "exampleRu": "Вместо того чтобы останавливаться в шумных отелях, я предпочитаю отдыхать в тихом доме на природе.",
+      "topic": "-maktansa va -(y)acağına afzal ko‘rish ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_07_004",
+      "lemma": "seçenek",
+      "pos": "isim",
+      "uz": "variant, tanlov imkoniyati",
+      "ru": "вариант, опция, выбор",
+      "exampleTr": "Acele karar vermektense önümüzdeki tüm seçenekleri dikkatlice incelememiz gerekiyor.",
+      "exampleUz": "Shoshilib qaror chiqargandan ko‘ra oldimizdagi barcha variantlarni diqqat bilan ko‘rib chiqishimiz kerak.",
+      "exampleRu": "Вместо того чтобы принимать поспешное решение, нам нужно внимательно изучить все доступные варианты.",
+      "topic": "-maktansa va -(y)acağına afzal ko‘rish ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_07_005",
+      "lemma": "tercih",
+      "pos": "isim",
+      "uz": "tanlov, afzal ko‘rish",
+      "ru": "предпочтение, выбор",
+      "exampleTr": "Yabancı dil öğrenirken düzenli tekrar yapmak benim için en doğru tercihtir.",
+      "exampleUz": "Chet tilini o‘rganayotganda muntazam takrorlash men uchun eng to‘g‘ri tanlovdir.",
+      "exampleRu": "При изучении иностранного языка регулярное повторение — самый верный выбор для меня.",
+      "topic": "-maktansa va -(y)acağına afzal ko‘rish ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_07_006",
+      "lemma": "alternatif",
+      "pos": "isim",
+      "uz": "muqobil variant, alternativa",
+      "ru": "альтернатива, запасной вариант",
+      "exampleTr": "Tek bir plana bağlı kalmaktansa her zaman bir alternatif hazırlamak daha güvenlidir.",
+      "exampleUz": "Bitta rejaga bog‘lanib qolgandan ko‘ra har doim muqobil variant tayyorlab qo‘yish ishonchliroq.",
+      "exampleRu": "Вместо того чтобы зависеть от одного плана, всегда надёжнее подготовить альтернативу.",
+      "topic": "-maktansa va -(y)acağına afzal ko‘rish ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_07_007",
+      "lemma": "öncelik",
+      "pos": "isim",
+      "uz": "ustuvorlik, birinchi galdagi vazifa",
+      "ru": "приоритет, первоочередная задача",
+      "exampleTr": "Her işi aynı anda yapmaya çalışmaktansa öncelik sırası belirlemek işini kolaylaştırır.",
+      "exampleUz": "Hamma ishni bir vaqtda bajarishga uringandan ko‘ra ustuvorlik tartibini belgilash ishingni osonlashtiradi.",
+      "exampleRu": "Вместо того чтобы пытаться сделать всё сразу, определение приоритетов облегчит твою работу.",
+      "topic": "-maktansa va -(y)acağına afzal ko‘rish ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_07_008",
+      "lemma": "öncelik vermek",
+      "pos": "fiil",
+      "uz": "ustuvorlik bermoq, birinchi o‘ringa qo‘ymoq",
+      "ru": "отдавать приоритет, ставить на первое место",
+      "exampleTr": "Sınav haftasında eğlenceye vakit ayıracağına derslerine öncelik vermelisin.",
+      "exampleUz": "Imtihon haftasida ko‘ngilochar ishlarga vaqt ajratganingdan ko‘ra darslaringga ustuvorlik berishing kerak.",
+      "exampleRu": "На экзаменационной неделе вместо того чтобы тратить время на развлечения, тебе следует отдать приоритет учёбе.",
+      "topic": "-maktansa va -(y)acağına afzal ko‘rish ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_07_009",
+      "lemma": "kararsız",
+      "pos": "sıfat",
+      "uz": "ikkilanuvchi, qat’iyatsiz",
+      "ru": "нерешительный, сомневающийся",
+      "exampleTr": "Hangi bölümü seçeceği konusunda hâlâ kararsız ama hafta sonuna kadar kararını verecek.",
+      "exampleUz": "Qaysi yo‘nalishni tanlashi borasida hanuz ikkilanyapti, lekin dam olish kunigacha qarorini chiqaradi.",
+      "exampleRu": "Он всё ещё не решил, какое направление выбрать, но к выходным примет решение.",
+      "topic": "-maktansa va -(y)acağına afzal ko‘rish ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_07_010",
+      "lemma": "kararlı",
+      "pos": "sıfat",
+      "uz": "qat’iyatli, qarorida sobit",
+      "ru": "решительный, твёрдый в намерениях",
+      "exampleTr": "Zorluklar karşısında geri adım atmaktansa kararlı bir şekilde yoluna devam etti.",
+      "exampleUz": "Qiyinchiliklar oldida ortga chekingandan ko‘ra qat’iyatli tarzda yo‘lida davom etdi.",
+      "exampleRu": "Вместо того чтобы отступить перед трудностями, он решительно продолжил свой путь.",
+      "topic": "-maktansa va -(y)acağına afzal ko‘rish ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_07_011",
+      "lemma": "kıyaslamak",
+      "pos": "fiil",
+      "uz": "qiyoslamoq, taqqoslamoq",
+      "ru": "сравнивать, сопоставлять",
+      "exampleTr": "İlk gördüğün ürünü hemen alacağına birkaç mağazanın fiyatlarını kıyaslamalısın.",
+      "exampleUz": "Birinchi ko‘rgan mahsulotingni darhol olganingdan ko‘ra bir nechta do‘konning narxlarini taqqoslashing kerak.",
+      "exampleRu": "Вместо того чтобы сразу покупать первый попавшийся товар, тебе стоит сравнить цены в нескольких магазинах.",
+      "topic": "-maktansa va -(y)acağına afzal ko‘rish ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_07_012",
+      "lemma": "karşılaştırmak",
+      "pos": "fiil",
+      "uz": "solishtirmoq, chog‘ishtirmoq",
+      "ru": "сопоставлять, сравнивать",
+      "exampleTr": "Kendini başkalarıyla karşılaştırmaktansa kendi gelişimine odaklanmak sana daha çok huzur verir.",
+      "exampleUz": "O‘zingni boshqalar bilan solishtirgandan ko‘ra o‘z rivojlanishingga e’tibor qaratish senga ko‘proq xotirjamlik beradi.",
+      "exampleRu": "Вместо того чтобы сравнивать себя с другими, сосредоточенность на собственном развитии принесёт тебе больше спокойствия.",
+      "topic": "-maktansa va -(y)acağına afzal ko‘rish ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_07_013",
+      "lemma": "değerlendirmek",
+      "pos": "fiil",
+      "uz": "baholamoq; unumli foydalanmoq",
+      "ru": "оценивать; использовать с пользой",
+      "exampleTr": "Yaz tatilini evde boş geçireceğine yeni bir beceri kazanarak değerlendirebilirsin.",
+      "exampleUz": "Yozgi ta’tilni uyda bekor o‘tkazganingdan ko‘ra yangi ko‘nikma egallab unumli foydalanishing mumkin.",
+      "exampleRu": "Вместо того чтобы провести летние каникулы дома без дела, ты можешь использовать их с пользой и освоить новый навык.",
+      "topic": "-maktansa va -(y)acağına afzal ko‘rish ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_07_014",
+      "lemma": "mantıklı",
+      "pos": "sıfat",
+      "uz": "mantiqiy, oqilona",
+      "ru": "логичный, разумный",
+      "exampleTr": "Yağmurlu havada yürümektense otobüse binmek çok daha mantıklı görünüyor.",
+      "exampleUz": "Yomg‘irli havoda piyoda yurgandan ko‘ra avtobusga chiqish ancha oqilona ko‘rinyapti.",
+      "exampleRu": "В дождливую погоду сесть на автобус кажется намного разумнее, чем идти пешком.",
+      "topic": "-maktansa va -(y)acağına afzal ko‘rish ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_07_015",
+      "lemma": "akıllıca",
+      "pos": "zarf",
+      "uz": "aqllilik bilan, oqilona tarzda",
+      "ru": "разумно, мудро, с умом",
+      "exampleTr": "Bütün birikimini tek bir projeye yatırmaktansa paranı akıllıca dağıtmalısın.",
+      "exampleUz": "Barcha jamg‘armangni bitta loyihaga tikgandan ko‘ra pulingni oqilona taqsimlashing kerak.",
+      "exampleRu": "Вместо того чтобы вкладывать все сбережения в один проект, тебе следует разумно распределить деньги.",
+      "topic": "-maktansa va -(y)acağına afzal ko‘rish ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_07_016",
+      "lemma": "verimli",
+      "pos": "sıfat",
+      "uz": "samarali, unumli",
+      "ru": "продуктивный, эффективный",
+      "exampleTr": "Gece geç saatlere kadar uykusuz çalışmaktansa sabah dinç bir kafayla çalışmak daha verimli.",
+      "exampleUz": "Kechasi allamahalgacha uyqusiz ishlagandan ko‘ra ertalab tetik miya bilan ishlash samaraliroq.",
+      "exampleRu": "Работать утром на свежую голову продуктивнее, чем сидеть без сна до поздней ночи.",
+      "topic": "-maktansa va -(y)acağına afzal ko‘rish ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_07_017",
+      "lemma": "zahmetli",
+      "pos": "sıfat",
+      "uz": "mashaqqatli, sermehnat",
+      "ru": "трудоёмкий, хлопотный",
+      "exampleTr": "El yazısıyla uzun listeler hazırlamak oldukça zahmetli olduğu için dijital tablo kullanıyoruz.",
+      "exampleUz": "Qo‘lda uzun ro‘yxatlar tuzish ancha mashaqqatli bo‘lgani uchun raqamli jadvaldan foydalanamiz.",
+      "exampleRu": "Поскольку составлять длинные списки от руки довольно хлопотно, мы пользуемся цифровой таблицей.",
+      "topic": "-maktansa va -(y)acağına afzal ko‘rish ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_07_018",
+      "lemma": "pratik",
+      "pos": "sıfat",
+      "uz": "amaliy, qulay",
+      "ru": "практичный, удобный",
+      "exampleTr": "Büyük bir bavul taşımaktansa kısa seyahatlerde sırt çantası kullanmak daha pratik.",
+      "exampleUz": "Katta chamadon ko‘targandan ko‘ra qisqa safarlarda ryukzak ishlatish qulayroq.",
+      "exampleRu": "В коротких поездках практичнее брать рюкзак, чем таскать большой чемодан.",
+      "topic": "-maktansa va -(y)acağına afzal ko‘rish ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_07_019",
+      "lemma": "anlamsız",
+      "pos": "sıfat",
+      "uz": "ma’nosiz, befoyda",
+      "ru": "бессмысленный, не имеющий смысла",
+      "exampleTr": "Geçmişteki küçük hatalara üzülüp durmaktansa bugüne odaklanmak gerekir çünkü pişmanlık bazen anlamsızdır.",
+      "exampleUz": "O‘tmishdagi kichik xatolarga ezilib yurgandan ko‘ra bugunga e’tibor qaratish kerak, chunki afsuslanish ba’zan ma’nosizdir.",
+      "exampleRu": "Вместо того чтобы переживать из-за мелких ошибок прошлого, нужно сосредоточиться на настоящем, ведь сожаление порой бессмысленно.",
+      "topic": "-maktansa va -(y)acağına afzal ko‘rish ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_07_020",
+      "lemma": "boşuna",
+      "pos": "zarf",
+      "uz": "behuda, bekorga",
+      "ru": "напрасно, зря, впустую",
+      "exampleTr": "Kapının önünde boşuna bekleyeceğine içeri girip danışmaya sorabilirsin.",
+      "exampleUz": "Eshik oldida bekorga kutganingdan ko‘ra ichkariga kirib ma’lumotxonadan so‘rashing mumkin.",
+      "exampleRu": "Вместо того чтобы зря ждать перед дверью, можешь зайти внутрь и спросить на стойке информации.",
+      "topic": "-maktansa va -(y)acağına afzal ko‘rish ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_07_021",
+      "lemma": "ertelemek",
+      "pos": "fiil",
+      "uz": "kechiktirmoq, keyinga qoldirmoq",
+      "ru": "откладывать, переносить на потом",
+      "exampleTr": "Zor görevleri sürekli erteleyeceğine sabah ilk iş olarak onları tamamlamalısın.",
+      "exampleUz": "Qiyin vazifalarni doim keyinga qoldirganingdan ko‘ra ertalab birinchi ish qilib ularni bajarib qo‘yishing kerak.",
+      "exampleRu": "Вместо того чтобы постоянно откладывать сложные задачи, тебе стоит выполнить их первым делом с утра.",
+      "topic": "-maktansa va -(y)acağına afzal ko‘rish ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_07_022",
+      "lemma": "harcamak",
+      "pos": "fiil",
+      "uz": "sarflamoq, xarj qilmoq",
+      "ru": "тратить, расходовать",
+      "exampleTr": "Gereksiz aboneliklere her ay boşuna para harcamaktansa bu bütçeyi dil eğitimine ayırmak çok daha akıllıca.",
+      "exampleUz": "Keraksiz obunalarga har oy bekorga pul sarflagandan ko‘ra bu byudjetni til o‘rganishga ajratish ancha oqilona.",
+      "exampleRu": "Гораздо разумнее направить этот бюджет на изучение языка, чем каждый месяц зря тратить деньги на ненужные подписки.",
+      "topic": "-maktansa va -(y)acağına afzal ko‘rish ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_07_023",
+      "lemma": "biriktirmek",
+      "pos": "fiil",
+      "uz": "jamg‘armoq, yig‘moq",
+      "ru": "копить, откладывать",
+      "exampleTr": "İhtiyacın olmayan eşyaları alacağına gelecek yılki tatil için para biriktirebilirsin.",
+      "exampleUz": "Keraksiz buyumlarni sotib olganingdan ko‘ra kelasi yilgi ta’til uchun pul jamg‘arishing mumkin.",
+      "exampleRu": "Вместо того чтобы покупать ненужные вещи, ты можешь копить деньги на отпуск в следующем году.",
+      "topic": "-maktansa va -(y)acağına afzal ko‘rish ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_07_024",
+      "lemma": "tasarruf etmek",
+      "pos": "fiil",
+      "uz": "tejamoq, iqtisod qilmoq",
+      "ru": "экономить, сберегать",
+      "exampleTr": "Gereksiz ışıkları açık bırakmaktansa enerjiden tasarruf etmek hem doğayı hem bütçeyi korur.",
+      "exampleUz": "Keraksiz chiroqlarni yoqiq qoldirgandan ko‘ra energiyani tejash ham tabiatni, ham byudjetni asraydi.",
+      "exampleRu": "Экономить энергию вместо того чтобы оставлять свет включённым зря — это бережёт и природу, и бюджет.",
+      "topic": "-maktansa va -(y)acağına afzal ko‘rish ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_07_025",
+      "lemma": "katlanmak",
+      "pos": "fiil",
+      "uz": "chidamoq, bardosh bermoq",
+      "ru": "терпеть, мириться с чем-либо",
+      "exampleTr": "Şehir merkezindeki gürültüye katlanmaktansa biraz daha uzak ama sakin bir mahalleye taşındık.",
+      "exampleUz": "Shahar markazidagi shovqinga chidagandan ko‘ra biroz uzoqroq, lekin sokin mahallaga ko‘chib o‘tdik.",
+      "exampleRu": "Вместо того чтобы терпеть шум в центре города, мы переехали в более отдалённый, но тихий район.",
+      "topic": "-maktansa va -(y)acağına afzal ko‘rish ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_07_026",
+      "lemma": "göze almak",
+      "pos": "deyim",
+      "uz": "tavakkal qilmoq, barcha qiyinchilikka rozi bo‘lmoq",
+      "ru": "решаться на что-то, идти на риск",
+      "exampleTr": "Hayalindeki yüksek lisans programına girmek için bütün zorlukları göze aldı.",
+      "exampleUz": "Orzusidagi magistratura dasturiga kirish uchun barcha qiyinchiliklarga tayyor bo‘ldi.",
+      "exampleRu": "Чтобы поступить на магистерскую программу своей мечты, он пошёл на все трудности.",
+      "topic": "-maktansa va -(y)acağına afzal ko‘rish ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_07_027",
+      "lemma": "riske atmak",
+      "pos": "deyim",
+      "uz": "xavf ostiga qo‘ymoq",
+      "ru": "подвергать риску, рисковать чем-либо",
+      "exampleTr": "Sağlığını riske atmaktansa birkaç gün evde dinlenip doktorun önerilerine uymalısın.",
+      "exampleUz": "Sog‘lig‘ingni xavf ostiga qo‘ygandan ko‘ra bir necha kun uyda dam olib shifokor tavsiyalariga amal qilishing kerak.",
+      "exampleRu": "Вместо того чтобы подвергать своё здоровье риску, тебе стоит пару дней отдохнуть дома и следовать рекомендациям врача.",
+      "topic": "-maktansa va -(y)acağına afzal ko‘rish ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_07_028",
+      "lemma": "boşa harcamak",
+      "pos": "ifade",
+      "uz": "bekorga sarflamoq, sovurmoq",
+      "ru": "тратить впустую, растрачивать зря",
+      "exampleTr": "Değerli zamanını sosyal medyada boşa harcayacağına her akşam yirmi sayfa kitap okuyabilirsin.",
+      "exampleUz": "Qimmatli vaqtingni ijtimoiy tarmoqlarda bekorga sarflaganingdan ko‘ra har oqshom yigirma bet kitob o‘qishing mumkin.",
+      "exampleRu": "Вместо того чтобы тратить драгоценное время впустую в соцсетях, ты можешь каждый вечер читать по двадцать страниц книги.",
+      "topic": "-maktansa va -(y)acağına afzal ko‘rish ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_07_029",
+      "lemma": "fırsat",
+      "pos": "isim",
+      "uz": "imkoniyat, fursat",
+      "ru": "возможность, шанс",
+      "exampleTr": "Bu güzel fırsatı kaçırmaktansa hemen başvurup şansımı denemek istiyorum.",
+      "exampleUz": "Bu ajoyib imkoniyatni qo‘ldan boy bergandan ko‘ra darhol ariza topshirib omadimni sinab ko‘rmoqchiman.",
+      "exampleRu": "Вместо того чтобы упустить этот прекрасный шанс, я хочу сразу подать заявку и испытать удачу.",
+      "topic": "-maktansa va -(y)acağına afzal ko‘rish ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_07_030",
+      "lemma": "avantaj",
+      "pos": "isim",
+      "uz": "ustunlik, afzallik",
+      "ru": "преимущество, плюс",
+      "exampleTr": "Uzaktan çalışmanın en büyük avantajı yolda saatler kaybetmeden işe başlayabilmektir.",
+      "exampleUz": "Masofadan ishlashning eng katta afzalligi yo‘lda soatlar yo‘qotmasdan ishni boshlay olishdir.",
+      "exampleRu": "Главное преимущество удалённой работы — возможность приступить к делу, не теряя часов на дорогу.",
+      "topic": "-maktansa va -(y)acağına afzal ko‘rish ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_07_031",
+      "lemma": "dezavantaj",
+      "pos": "isim",
+      "uz": "kamchilik, noqulay tomon",
+      "ru": "недостаток, минус",
+      "exampleTr": "Her kararın hem avantajları hem de dezavantajları olduğu için acele etmemeliyiz.",
+      "exampleUz": "Har bir qarorning ham ustunliklari, ham kamchiliklari bo‘lgani uchun shoshilmasligimiz kerak.",
+      "exampleRu": "Поскольку у каждого решения есть и плюсы, и минусы, нам не следует торопиться.",
+      "topic": "-maktansa va -(y)acağına afzal ko‘rish ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_07_032",
+      "lemma": "fedakârlık",
+      "pos": "isim",
+      "uz": "fidokorlik, o‘z manfaatidan kechish",
+      "ru": "жертва, самоотверженность",
+      "exampleTr": "Büyük hedeflere ulaşmak için bazen kısa vadeli eğlencelerden fedakârlık yapmak gerekir.",
+      "exampleUz": "Katta maqsadlarga erishish uchun ba’zan qisqa muddatli o‘yin-kulgilardan voz kechishga to‘g‘ri keladi.",
+      "exampleRu": "Чтобы достичь больших целей, иногда приходится жертвовать краткосрочными развлечениями.",
+      "topic": "-maktansa va -(y)acağına afzal ko‘rish ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_07_033",
+      "lemma": "en azından",
+      "pos": "zarf",
+      "uz": "hech bo‘lmaganda, kamida",
+      "ru": "по крайней мере, хотя бы",
+      "exampleTr": "Bütün metni ezberlemeye çalışmaktansa en azından ana fikirleri not almalısın.",
+      "exampleUz": "Butun matnni yodlashga uringandan ko‘ra hech bo‘lmaganda asosiy fikrlarni qayd etib qo‘yishing kerak.",
+      "exampleRu": "Вместо того чтобы пытаться вызубрить весь текст, тебе стоит хотя бы записать главные мысли.",
+      "topic": "-maktansa va -(y)acağına afzal ko‘rish ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_07_034",
+      "lemma": "hiç olmazsa",
+      "pos": "zarf",
+      "uz": "hech bo‘lmasa, loaqal",
+      "ru": "хоть бы, по меньшей мере",
+      "exampleTr": "Toplantıya katılamayacaksan hiç olmazsa kısa bir mesajla bizi önceden bilgilendir.",
+      "exampleUz": "Yig‘ilishga qatnasha olmasang, hech bo‘lmasa qisqa xabar bilan bizni oldindan xabardor qil.",
+      "exampleRu": "Если ты не сможешь прийти на встречу, хотя бы заранее предупреди нас коротким сообщением.",
+      "topic": "-maktansa va -(y)acağına afzal ko‘rish ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_07_035",
+      "lemma": "seçmek",
+      "pos": "fiil",
+      "uz": "tanlamoq, saylamoq",
+      "ru": "выбирать, избирать",
+      "exampleTr": "Ucuz ama kalitesiz bir ayakkabı almaktansa uzun ömürlü bir model seçmek daha ekonomiktir.",
+      "exampleUz": "Arzon, lekin sifatsiz poyabzal olgandan ko‘ra uzoq chidaydigan modelni tanlash tejamkorroqdir.",
+      "exampleRu": "Выбрать долговечную модель экономичнее, чем покупать дешёвую, но некачественную обувь.",
+      "topic": "-maktansa va -(y)acağına afzal ko‘rish ravishdoshlari",
+      "cefrLevel": "B1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_b1_07_1",
+      "front": "Yeğlemek",
+      "ipa": "[ye:-le-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Afzal ko‘rmoq, ustun qo‘ymoq",
+      "backRu": "Предпочитать, отдавать предпочтение",
+      "example": "Gürültülü otellerde kalmaktansa doğada sakin bir evde dinlenmeyi yeğliyorum.",
+      "exampleUz": "Shovqinli mehmonxonalarda qolgandan ko‘ra tabiat qo‘ynidagi sokin uyda dam olishni afzal ko‘raman.",
+      "exampleRu": "Вместо шумных отелей я предпочитаю отдыхать в тихом доме на природе."
+    },
+    {
+      "id": "fc_tr_b1_07_2",
+      "front": "Seçenek",
+      "ipa": "[se-çe-NEK]",
+      "partOfSpeech": "isim",
+      "backUz": "Variant, tanlov imkoniyati",
+      "backRu": "Вариант, опция, выбор",
+      "example": "Karar vermeden önce masadaki bütün seçenekleri tek tek inceledik.",
+      "exampleUz": "Qaror chiqarishdan oldin stoldagi barcha variantlarni bitta-bitta ko‘rib chiqdik.",
+      "exampleRu": "Перед принятием решения мы по очереди изучили все варианты на столе."
+    },
+    {
+      "id": "fc_tr_b1_07_3",
+      "front": "Öncelik vermek",
+      "ipa": "[ön-ce-LİK ver-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Ustuvorlik bermoq, birinchi o‘ringa qo‘ymoq",
+      "backRu": "Отдавать приоритет, ставить на первое место",
+      "example": "Ekip eğitimlerine öncelik vermemiz uzun vadede büyük kazanç sağladı.",
+      "exampleUz": "Jamoa mashg‘ulotlariga ustuvorlik berishimiz uzoq muddatda katta foyda keltirdi.",
+      "exampleRu": "Приоритет обучению команды принёс большую выгоду в долгосрочной перспективе."
+    },
+    {
+      "id": "fc_tr_b1_07_4",
+      "front": "Kıyaslamak",
+      "ipa": "[kı-yas-la-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Qiyoslamoq, taqqoslamoq",
+      "backRu": "Сравнивать, сопоставлять",
+      "example": "Sözleşme imzalamadan önce üç farklı şirketin teklifini kıyasladık.",
+      "exampleUz": "Shartnoma imzolashdan oldin uchta turli kompaniyaning taklifini taqqosladik.",
+      "exampleRu": "Перед подписанием договора мы сравнили предложения трёх разных компаний."
+    },
+    {
+      "id": "fc_tr_b1_07_5",
+      "front": "Zahmetli",
+      "ipa": "[zah-met-Lİ]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Mashaqqatli, sermehnat",
+      "backRu": "Трудоёмкий, хлопотный",
+      "example": "Tüm verileri elle girmek çok zahmetli olduğu için yeni bir yazılım kurduk.",
+      "exampleUz": "Barcha ma’lumotlarni qo‘lda kiritish juda mashaqqatli bo‘lgani uchun yangi dastur o‘rnatdik.",
+      "exampleRu": "Поскольку вводить все данные вручную очень трудоёмко, мы установили новую программу."
+    },
+    {
+      "id": "fc_tr_b1_07_6",
+      "front": "Tasarruf etmek",
+      "ipa": "[ta-sar-RUF et-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Tejamoq, iqtisod qilmoq («mulk» emas!)",
+      "backRu": "Экономить, сберегать",
+      "example": "Hibrit çalışma modeli sayesinde ulaşımdan ve enerjiden tasarruf ettik.",
+      "exampleUz": "Gibrid ish modeli sharofati bilan transport va energiyani tejadik.",
+      "exampleRu": "Благодаря гибридной модели работы мы сэкономили на транспорте и энергии."
+    },
+    {
+      "id": "fc_tr_b1_07_7",
+      "front": "Göze almak",
+      "ipa": "[gö-ZE al-MAK]",
+      "partOfSpeech": "deyim",
+      "backUz": "Tavakkal qilmoq, qiyinchiliklarga rozi bo‘lmoq",
+      "backRu": "Решаться на что-то, идти на риск",
+      "example": "Kendi işini kurabilmek için başlangıçtaki bütün zorlukları göze aldı.",
+      "exampleUz": "O‘z biznesini yo‘lga qo‘yish uchun boshlanishidagi barcha qiyinchiliklarga tayyor bo‘ldi.",
+      "exampleRu": "Чтобы открыть своё дело, он отважился на все начальные трудности."
+    },
+    {
+      "id": "fc_tr_b1_07_8",
+      "front": "Fedakârlık",
+      "ipa": "[fe-da-kâ:r-LIK]",
+      "partOfSpeech": "isim",
+      "backUz": "Fidokorlik, o‘z manfaatidan kechish",
+      "backRu": "Жертва, самоотверженность",
+      "example": "Büyük bir hedefe ulaşmak bazen küçük konforlardan fedakârlık yapmayı gerektirir.",
+      "exampleUz": "Katta maqsadga erishish ba’zan kichik qulayliklardan voz kechishni talab qiladi.",
+      "exampleRu": "Достижение большой цели порой требует пожертвовать небольшим комфортом."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_b1_07_m1",
+      "skillDomain": "grammar",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Mert: Bu uluslararası burs programına başvursam mı bilmiyorum, belge hazırlamak biraz zahmetli görünüyor.",
+        "Zehra: ___"
+      ],
+      "difficulty": "medium",
+      "text": "Ikkilanayotgan do‘stiga «-(y)acağına» yordamida eng tabiiy B1 maslahat beruvchi javobni tanlang:",
+      "textRu": "Выберите наиболее естественный совет уровня B1 для сомневающегося друга с конструкцией предпочтения «-(y)acağına»:",
+      "options": [
+        "Böyle güzel bir fırsatı kaçıracağına birkaç gün zahmete katlanıp başvurunu tamamlasan çok daha akıllıca olur.",
+        "Böyle güzel bir fırsatı kaçırmakten göre birkaç gün zahmete katlanıp başvurunu tamamlasan çok daha anlamsız olur.",
+        "Böyle güzel bir fırsatı kaçıracakına bütün birikimini boşa harcayıp belgeleri ertelesen daha mantıklı olur.",
+        "Böyle güzel bir fırsatı kaçırmaktanse hiç olmazsa kimseyle kıyaslamayıp başvuruyu tamamen iptal etmelisin."
+      ],
+      "correctIndex": 0,
+      "explanation": "«kaçıracağına» (qo‘ldan boy berganingdan ko‘ra — 2-shaxs egalik + k → ğ) va «zahmete katlanıp» mantiqan ham, grammatik jihatdan ham eng to‘g‘ri maslahatdir.",
+      "explanationRu": "«kaçıracağına» (вместо того чтобы упустить, 2-е лицо + k → ğ) и «zahmete katlanıp» грамматически и логически точны.",
+      "explanations": [
+        "To‘g‘ri! «kaçıracağına» (k → ğ) va «akıllıca olur» aynan B1 maslahat uslubiga mos.",
+        "«kaçırmakten göre» noto‘g‘ri kalka va «anlamsız olur» mantiqan zid.",
+        "«kaçıracakına» da «k → ğ» yumshashi buzilgan, mazmun ham teskari.",
+        "«kaçırmaktanse» unli uyg‘unligini buzadi (-maktansa bo‘lishi kerak) va maslahat mantiqsiz."
+      ]
+    },
+    {
+      "id": "q_tr_b1_07_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "medium",
+      "text": "Qaror qabul qilish va afzal ko‘rishga oid turkcha birliklarni aniq o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте турецкие выражения выбора и предпочтения с их точным значением:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "yeğlemek",
+          "right": "afzal ko‘rmoq, ustun qo‘ymoq"
+        },
+        {
+          "id": "p2",
+          "left": "göze almak",
+          "right": "tavakkal qilmoq, qiyinchilikka rozi bo‘lmoq"
+        },
+        {
+          "id": "p3",
+          "left": "tasarruf etmek",
+          "right": "tejamoq, iqtisod qilmoq"
+        },
+        {
+          "id": "p4",
+          "left": "hiç olmazsa",
+          "right": "hech bo‘lmasa, loaqal"
+        }
+      ],
+      "explanation": "yeğlemek = afzal ko‘rmoq, göze almak = barcha qiyinchilikka rozi bo‘lib tavakkal qilmoq, tasarruf etmek = tejamoq, hiç olmazsa = hech bo‘lmasa.",
+      "explanationRu": "yeğlemek — предпочитать, göze almak — решаться на риск, tasarruf etmek — экономить, hiç olmazsa — хотя бы."
+    },
+    {
+      "id": "q_tr_b1_07_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "«Enerjiden tasarruf etmek için gereksiz cihazları kapatmayı yeğliyoruz» gapining aniq o‘zbekcha tarjimasi qaysi?",
+      "textRu": "Выберите точный перевод фразы «Enerjiden tasarruf etmek için gereksiz cihazları kapatmayı yeğliyoruz»:",
+      "options": [
+        "Energiyani davlat tasarrufiga o‘tkazish uchun keraksiz qurilmalarni ta’mirlashni rejalashtiryapmiz",
+        "Energiyani tejash uchun keraksiz qurilmalarni o‘chirib qo‘yishni afzal ko‘ramiz",
+        "Energiya sarfini ko‘paytirish uchun barcha qurilmalarni kechgacha ochiq qoldiramiz",
+        "Energiya narxini qiyoslash uchun yangi qurilmalar sotib olishdan voz kechdik"
+      ],
+      "correctIndex": 1,
+      "explanation": "Turk tilida «tasarruf etmek» = tejamoq (mulkka o‘tkazish emas!), «yeğliyoruz» = afzal ko‘ramiz.",
+      "explanationRu": "«tasarruf etmek» означает «экономить», а «yeğliyoruz» — «мы предпочитаем».",
+      "explanations": [
+        "Bu yalancı eş değer tuzog‘i: «tasarruf etmek» mulkka o‘tkazish emas, tejash demakdir.",
+        "To‘g‘ri! «Enerjiden tasarruf etmek» = energiyani tejash, «yeğliyoruz» = afzal ko‘ramiz.",
+        "«kapatmak» ochiq qoldirish emas, o‘chirish ma’nosini beradi.",
+        "Gapda narx qiyoslash yoki xaridni bekor qilish haqida so‘z yo‘q."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_b1_07_reinf",
+    "skillDomain": "grammar",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Keraksiz buyumlarga pul sarflaganimizdan ko‘ra kelasi yilgi ta’lim uchun jamg‘arib qo‘yganimiz ancha oqilona» gapining to‘g‘ri turkcha shakli qaysi?",
+    "textRu": "Закрепление: выберите верный турецкий перевод с формой 1-го лица мн. ч. «-(y)acağımıza»:",
+    "options": [
+      "Gereksiz eşyalara para harcayacağımıza gelecek yılki eğitim için para biriktirmemiz çok daha akıllıca.",
+      "Gereksiz eşyalara para harcayacakımıza gelecek yılki eğitim için para biriktirmemiz çok daha akıllıca.",
+      "Gereksiz eşyalara para harcamakdansa gelecek yılki eğitim için para biriktirmemiz çok daha akıllıca.",
+      "Gereksiz eşyalara para harcamaktan göre gelecek yılki eğitim için para biriktirmemiz çok daha akıllıca."
+    ],
+    "correctIndex": 0,
+    "explanation": "1-shaxs ko‘plik («biz») uchun «harca- + -yacak + -ımız + -a» (k → ğ yumshashi) = «harcayacağımıza».",
+    "explanationRu": "Для 1-го лица мн. ч. («biz») с озвончением k → ğ верно: «harcayacağımıza».",
+    "explanations": [
+      "To‘g‘ri! «harcayacağımıza» (y bog‘lovchisi + k → ğ + 1-shaxs ko‘plik + jo‘nalish kelishigi) mukammal.",
+      "«harcayacakımıza» da «k → ğ» yumshashi bajarilmagan.",
+      "«harcamakdansa» da jarangsiz «k» dan keyin «d → t» moslashuvi (-maktansa) unutilgan va shaxs ma’nosi tushib qolgan.",
+      "«harcamaktan göre» — o‘zbekcha «sarflashdan ko‘ra» ning noto‘g‘ri kalkasi."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "tasarruf",
+      "turkishMeaningUz": "tejash, iqtisod qilish, jamg‘arma",
+      "turkishMeaningRu": "экономия, сбережение",
+      "uzbekLookalike": "tasarruf (tasarrufida)",
+      "uzbekMeaning": "mulk, ixtiyor, egalik (TR: bünyesinde / mülkiyetinde / kontrolünde)",
+      "exampleTr": "Gereksiz ışıkları kapatarak elektrikten her ay önemli ölçüde tasarruf edebiliriz."
+    }
+  ],
+  "coversAuditGaps": [
+    "Preference converbs -maktansa/-mektense (impersonal with k+d->kt assimilation) vs personal -(y)acağına/-(y)eceğine across all 6 persons with k->ğ softening",
+    "Uzbek L1 contrastive prevention against '-maktan göre' calque and 'tasarruf' false friend",
+    "Decision-making, budgeting, and weighing pros/cons discourse at CEFR B1"
+  ],
+  "culturalNoteUz": "Turkiyada kundalik ish va oila muloqotida «-maktansa» neytral qiyoslash uchun, «-(y)acağına» esa ko‘pincha yaqin kishiga samimiy maslahat yoki yumshoq tanbeh berishda ishlatiladi («Boşuna üzüleceğine bir çay içip dinlen!»). Shuningdek, «tasarruf» so‘zi televizor va metro e’lonlarida «su tasarrufu», «enerji tasarrufu» shiorlarida juda ko‘p uchraydi.",
+  "culturalNoteRu": "В турецкой речи «-maktansa» звучит более нейтрально, а «-(y)acağına» часто несёт оттенок дружеского совета или мягкого упрёка («Boşuna üzüleceğine bir çay iç!»). Слово «tasarruf» постоянно встречается в социальной рекламе в Турции («su tasarrufu», «enerji tasarrufu»).",
+  "reviewStatus": "published"
+}

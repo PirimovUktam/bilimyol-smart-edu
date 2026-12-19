@@ -1,0 +1,1077 @@
+{
+  "id": "lesson_tr_b1_08",
+  "skillId": "skill_tr_grammar",
+  "skillDomain": "grammar",
+  "cefrLevel": "B1",
+  "estimatedMinutes": 25,
+  "episodeTitle": "8-qism · Hayot maromi va harakat tarzi: tinimsiz, kulib-o‘ynab va jon-jahdi bilan",
+  "title": "-(y)a ... -(y)a, -madan, -maksızın va -casına ravishdoshlari",
+  "titleRu": "Деепричастия образа действия -(y)a ... -(y)a, -madan, -maksızın и -casına",
+  "summary": "Harakatning takroriy, uzluksiz va o‘xshatish tarzini bildiruvchi -(y)a ... -(y)a (koşa koşa, güle oynaya), -madan/-meden, rasmiy -maksızın/-meksizin hamda -casına/-çasına ravishdoshlari va «âdeta» soxta do‘sti.",
+  "summaryRu": "Деепричастия образа действия: повторные -(y)a ... -(y)a (koşa koşa, güle oynaya), отрицательные -madan и книжные -maksızın, уподобительные -casına/-çasına, а также ложный друг «âdeta».",
+  "canDoUz": "Kundalik tartib, mehnat maromi va hissiyotlarni «koşa koşa», «tereddüt etmeden», «durmaksızın» va «hiç yorulmamışçasına» kabi jonli B1 ravishdoshlari bilan ta’sirchan tasvirlay olaman.",
+  "canDoRu": "Могу выразительно описывать распорядок дня, упорный труд и эмоции с помощью деепричастий -(y)a ... -(y)a, -madan, -maksızın и -casına/-çasına на уровне B1.",
+  "sceneVisualId": "scene_daily_routine",
+  "sceneVisualAltUz": "Tonggi shahar muhitida yugurish va kunlik ish maromini rejalashtirib suhbatlashayotgan do‘stlar.",
+  "sceneVisualAltRu": "Друзья обсуждают утренний распорядок, тренировку и волонтёрские дела в ритме городского утра.",
+  "hookUz": "«U tinimsiz ishladi» deyish bilan «U hech charchamagandek jon-jahdi bilan, to‘xtovsiz ishladi» deyish o‘rtasida katta farq bor! Bu darsda turk tilining eng rang-barang to‘rtta holat ravishdoshini — «-(y)a ... -(y)a», «-madan», «-maksızın» va «-casına» ni egallaymiz.",
+  "hookRu": "Есть огромная разница между сухой фразой «он работал долго» и яркой «он трудился без остановки, словно вовсе не устал». В этом уроке разберём четыре выразительных турецких деепричастия образа действия!",
+  "dialogueAudioId": "audio_tr_b1_08",
+  "dialogueLines": [
+    {
+      "speaker": "Zeynep",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Günaydın Emre, günaydın Burak! Sabah altıda yağmura aldırmadan parka koşa koşa gelmişsiniz, maşallah!",
+      "uz": "Xayrli tong Emre, xayrli tong Burak! Ertalab oltida yomg‘irga parvo qilmasdan parkka yugura-yugura kelibsizlar, mashalloh!",
+      "ru": "Доброе утро, Эмре, доброе утро, Бурак! В шесть утра, не обращая внимания на дождь, вы уже прибежали в парк — молодцы!"
+    },
+    {
+      "speaker": "Emre",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Günaydın Zeynep! İlk hafta soğukta istemeye istemeye uyanıyordum ama zamanla alıştım; artık her sabah güle oynaya çıkıyorum.",
+      "uz": "Xayrli tong, Zeynep! Birinchi hafta sovuqda istar-istamas uyg‘onardim, lekin vaqt o‘tib ko‘nikdim; endi har tong kulib-o‘ynab chiqaman.",
+      "ru": "Доброе утро, Зейнеп! В первую неделю я нехотя просыпался на холоде, но со временем привык — теперь каждое утро выхожу с радостью."
+    },
+    {
+      "speaker": "Burak",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Ben de öyle. Dün ofiste beş saat aralıksız bilgisayar başında oturmuştum, akşam eve ölürcesine yorgun döndüm ama bugünkü yürüyüş beni âdeta yeniledi.",
+      "uz": "Men ham shunday. Kecha ofisda besh soat tanaffussiz kompyuter qarshisida o‘tirgan edim, kechqurun uyga o‘lar darajada charchab qaytdim; lekin bugungi sayr meni go‘yo yangiladi.",
+      "ru": "У меня так же. Вчера я пять часов без перерыва просидел в офисе за компьютером и вернулся домой смертельно уставшим, но сегодняшняя прогулка меня буквально обновила."
+    },
+    {
+      "speaker": "Zeynep",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Ne güzel! Bu arada hafta sonu mahalle kütüphanesini yenileme etkinliğine katılacak mısınız? Koordinatör hâlâ gönüllü aradıklarını söyledi.",
+      "uz": "Qanday yaxshi! Aytgancha, dam olish kuni mahalla kutubxonasini yangilash tadbirida qatnashasizlarmi? Koordinator hanuz ko‘ngillilar izlayotganlarini aytdi.",
+      "ru": "Как здорово! Кстати, вы пойдёте на выходных обновлять районную библиотеку? Координатор сказал, что они всё ещё ищут волонтёров."
+    },
+    {
+      "speaker": "Emre",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Tereddüt etmeden gelirim! Geçen yıl da aynı grupla çalışmıştık; kimse şikâyet etmeden canla başla rafları boyamıştı.",
+      "uz": "Ikkilanmasdan kelaman! O‘tgan yili ham shu guruh bilan ishlagan edik; hech kim shikoyat qilmasdan jon-jahdi bilan javonlarni bo‘yagan edi.",
+      "ru": "Приду без колебаний! В прошлом году мы уже работали с этой группой: все без жалоб, со всей душой красили полки."
+    },
+    {
+      "speaker": "Burak",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Ben de seve seve yardım ederim. Yalnız geçen sefer farkında olmadan saatlerce ara vermeden çalışmıştık; bu kez kendimizi yormaksızın planlı ilerleyelim.",
+      "uz": "Men ham bajonidil yordam beraman. Faqat o‘tgan safar sezmasdan soatlab tanaffus qilmasdan ishlagan edik; bu safar o‘zimizni charchatmasdan reja bilan boraylik.",
+      "ru": "Я тоже с удовольствием помогу. Только в прошлый раз мы сами того не замечая работали часами без перерыва; в этот раз давайте действовать по плану, не изматывая себя."
+    },
+    {
+      "speaker": "Zeynep",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok haklısın Burak. İşleri aceleye getirmeden, düşüne taşına bölersek her kitap büyük bir özenle yerine yerleşir.",
+      "uz": "Juda haqsan, Burak. Ishlarni shoshma-shosharlik qilmasdan, obdon o‘ylab taqsimlasak, har bir kitob katta qunt bilan joyiga qo‘yiladi.",
+      "ru": "Ты совершенно прав, Бурак. Если распределить дела без спешки, хорошенько всё обдумав, каждая книга бережно встанет на своё место."
+    },
+    {
+      "speaker": "Emre",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Eski arkadaşımız Selim de geliyor mu? İkiniz geçen buluşmada yıllardır hiç ayrılmamışçasına soluksuz sohbet etmiştiniz.",
+      "uz": "Eski do‘stimiz Selim ham kelyaptimi? Ikkalangiz o‘tgan uchrashuvda yillardan beri hech ajralmagandek bir nafasda suhbatlashgan edingiz.",
+      "ru": "Наш старый друг Селим тоже придёт? На прошлой встрече вы вдвоём на одном дыхании проговорили так, словно никогда не расставались."
+    },
+    {
+      "speaker": "Zeynep",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Evet, o kadar ısrar ettim ki kıramadı! Cumartesi sabahı dokuzda kütüphanenin önünde buluşalım; isterseniz çekinmeden başka arkadaşlarınızı da getirin, kahve termoslarınızı da unutmayın.",
+      "uz": "Ha, shu qadar qattiq turib oldimki, ra’yimni qaytara olmadi! Shanba ertalab to‘qqizda kutubxona oldida ko‘rishamiz; xohlasangiz tortinmasdan boshqa do‘stlaringizni ham olib kelinglar, qahva termoslaringizni ham unutmanglar.",
+      "ru": "Да, я так настаивала, что он не смог отказать! Встречаемся в субботу в девять утра у библиотеки; если хотите, не стесняйтесь привести и других друзей, и не забудьте свои термосы с кофе."
+    },
+    {
+      "speaker": "Burak",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Tamam, anlaştık! Yağmur hâlâ durmaksızın yağıyor; gelin hemen sıcak birer çay içip işe geçelim.",
+      "uz": "Xo‘p, kelishdik! Yomg‘ir hanuz to‘xtovsiz yog‘yapti; keling, darhol bittadan issiq choy ichib ishga o‘taylik.",
+      "ru": "Договорились! Дождь всё ещё льёт без остановки; давайте поскорее выпьем по горячему чаю и пойдём на работу."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_b1_08_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Suhbatga ko‘ra Burak shanba kungi kutubxona tadbirida nimalarga e’tibor berishni taklif qildi?",
+    "textRu": "На что Бурак предложил обратить внимание во время субботнего обновления библиотеки согласно диалогу?",
+    "options": [
+      "Yomg‘ir tufayli tadbirni keyingi haftaga ko‘chirishni",
+      "O‘tgan safargidek tanaffussiz charchamasdan, reja bilan ishlashni",
+      "Faqat eski do‘sti Selim bilan javonlarni bo‘yashni",
+      "Soat oltida ofisga borib kompyuterda hisobot yozishni"
+    ],
+    "correctIndex": 1,
+    "explanation": "Burak «geçen sefer farkında olmadan saatlerce ara vermeden çalışmıştık; bu kez kendimizi yormaksızın planlı ilerleyelim» deydi.",
+    "explanationRu": "Бурак говорит, что в прошлый раз они незаметно для себя проработали часами без перерыва, и предлагает на этот раз работать по плану, не изматывая себя.",
+    "explanations": [
+      "Yomg‘ir hozir yog‘yapti, lekin shanba kungi tadbir bekor qilinmagan.",
+      "To‘g‘ri! Burak o‘zlarini charchatmasdan («kendimizi yormaksızın») rejali ishlashni taklif qiladi.",
+      "Selim ham kelishi aytilgan, lekin Burak faqat u bilan ishlashni so‘ramagan.",
+      "Besh soat kompyuterda o‘tirish Burakning kechagi ofis ishiga tegishli."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "4 holat ravishdoshi · B1",
+      "badgeRu": "4 деепричастия образа действия · B1",
+      "title": "Harakat qanday bajarildi? 4 kuchli turkcha usul",
+      "titleRu": "Как совершается действие? 4 выразительные модели",
+      "turkishText": "koşa koşa · tereddüt etmeden · durmaksızın · hiç ayrılmamışçasına",
+      "pronunciation": "[ko-ŞA ko-ŞA · te-red-DÜT ET-me-den · dur-MAK-sı-zın · ay-RIL-ma-mış-ça-sı-na]",
+      "uzExplanation": "B1 darajasida harakatning tarzini aniq va jonli tasvirlash uchun 4 ta zarf-fiil tizimi ishlaydi: 1) takroriy usul «-(y)a ... -(y)a», 2) inkoriy usul «-madan/-meden», 3) rasmiy-kuchaytirilgan «-maksızın/-meksizin», 4) o‘xshatish usuli «-casına/-cesine».",
+      "ruExplanation": "На уровне B1 для точного описания образа действия работают 4 конструкции: повторное -(y)a ... -(y)a, отрицательное -madan, книжно-усиленное -maksızın и уподобительное -casına/-çasına."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "1-guruh · -(y)a ... -(y)a",
+      "badgeRu": "Группа 1 · -(y)a ... -(y)a",
+      "title": "Takroriy fe’llar va juft iboralar: yugura-yugura, kulib-o‘ynab",
+      "titleRu": "Повторные глаголы и парные обороты",
+      "turkishText": "koşa koşa · seve seve · bile bile · istemeye istemeye · güle oynaya · düşüne taşına",
+      "pronunciation": "[se-VE se-VE · is-TE-me-ye is-TE-me-ye · gü-LE oy-na-YA · dü-şü-NE ta-şı-NA]",
+      "uzExplanation": "Bir fe’l ikki marta takrorlanib (yoki ikki yaqin fe’l juftlashib) 2-yo‘nalishli «-(y)a / -(y)e» oladi. Unli bilan tugagan negizdan keyin bog‘lovchi «y» SHART: «söyle- → söyleye söyleye», «isteme- → istemeye istemeye», «oyna- → oynaya»! Hech qachon tire (-) qo‘yilmaydi, ajratib yoziladi.",
+      "ruExplanation": "Глагол удваивается (или соединяется в пару) с аффиксом -(y)a/-(y)e. После гласной обязательно вставляется «y» (istemeye istemeye, söyleye söyleye). Пишется раздельно, без дефиса."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "2-guruh · -madan vs -maksızın",
+      "badgeRu": "Группа 2 · -madan vs -maksızın",
+      "title": "Kundalik «-madan» va rasmiy-uzluksiz «-maksızın»",
+      "titleRu": "Разговорное «-madan» и книжно-усиленное «-maksızın»",
+      "turkishText": "durmadan → durmaksızın  |  dinlenmeden → dinlenmeksizin  |  ara vermeden → ara vermeksizin",
+      "pronunciation": "[-MAK-sı-zın (qalin) · -MEK-si-zin (ingichka)]",
+      "uzExplanation": "«-madan / -meden» kundalik nutq va yozuvda («çekinmeden», «farkında olmadan», «göz kırpmadan», «pes etmeden») keng ishlatiladi. «-maksızın / -meksizin» esa xuddi shu ma’noning rasmiy, adabiy va kuchaytirilgan shaklidir: «dinlenmeksizin» (sira tinim bilmasdan), «durmaksızın» (mutlaqo to‘xtovsiz).",
+      "ruExplanation": "«-madan/-meden» универсально в речи и на письме, а «-maksızın/-meksizin» — книжно-усиленный вариант, подчёркивающий абсолютную непрерывность («durmaksızın», «dinlenmeksizin»)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "3-guruh · -casına / -çasına",
+      "badgeRu": "Группа 3 · -casına / -çasına",
+      "title": "Go‘yo ...gandek: sifatdosh/zamon + -casına/-çasına",
+      "titleRu": "«Словно, будто»: основа времени/причастия + -casına/-çasına",
+      "turkishText": "hiç ayrılmamışçasına · ölürcesine · uçarcasına · delicesine · çılgıncasına",
+      "pronunciation": "[ay-RIL-ma-mış-ça-sı-na · ö-LÜR-ce-si-ne · de-Lİ-ce-si-ne]",
+      "uzExplanation": "«-casına / -cesine» qo‘shimchasi odatda «-mış», «-r/-ar/-ır», «-yormuş» kabi negizlarga yoki sifatga («delicesine») ulanib «go‘yo ...gandek, ...ar darajada» ma’nosini beradi. Jarangsiz undoshdan (f, s, t, k, ç, ş, h, p) keyin «c → ç» bo‘ladi: «ayrılmamış + -casına → ayrılmamışçasına»!",
+      "ruExplanation": "Аффикс «-casına/-cesine» крепится к -mış, аористу (-r) или прилагательным и означает «словно, будто, до степени». После глухих согласных (особенно «ş» в -mış) «c» переходит в «ç»: «ayrılmamışçasına»."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Imlo va tovush!",
+      "badgeRu": "Узбекский ↔ Турецкий · Орфография и фонетика!",
+      "title": "«y» bog‘lovchisi, tire yo‘qligi va «-mışçasına» moslashuvi",
+      "titleRu": "Соединительная «y», раздельное написание и «-mışçasına»",
+      "turkishText": "istemeye istemeye (✅) · hiç yorulmamışçasına (✅) · dinlenmeksizin (✅)",
+      "pronunciation": "O‘zbekcha: «yugura-yugura» (tire bor)  ≠  Turkcha: «koşa koşa» (tire YO‘Q!)",
+      "uzExplanation": "O‘zbek tilida juft ravishdoshlar tire bilan yoziladi («yugura-yugura», «kulib-o‘ynab»), turk tilida esa HECH QACHON tire qo‘yilmaydi («koşa koşa», «güle oynaya»). Shuningdek, «isteme-» ga «y» qo‘shishni («istemeye istemeye») va «-mış» dan keyin «ç» yozishni («ayrılmamışçasına») unutmang!",
+      "ruExplanation": "В отличие от узбекского («yugura-yugura»), турецкие повторные деепричастия пишутся без дефиса («koşa koşa»). Обязательны «y» после гласной («istemeye istemeye») и «ç» после «ş» («yorulmamışçasına»).",
+      "wrongUzbekTransfer": "Başta isteme-isteme çalıştık, sonra hiç yorulmamışcasına dinlenmaksızın yürüdük. (❌)",
+      "naturalTurkish": "Başta istemeye istemeye çalıştık, sonra hiç yorulmamışçasına dinlenmeksizin yürüdük."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Katta ma’no siljishi!",
+      "badgeRu": "Ложный друг · «Буквально», а НЕ «обычно»!",
+      "title": "âdeta ≠ «odatda»! (âdeta = go‘yo / xuddi / deyarli)",
+      "titleRu": "âdeta — «буквально, словно», а НЕ «обычно»!",
+      "turkishText": "âdeta bir masal gibi  |  genellikle / normalde / çoğunlukla",
+      "pronunciation": "[A:-de-ta = go‘yo, xuddi  ·  ge-nel-LİK-le = odatda]",
+      "uzExplanation": "O‘zbek tilidagi «odatda» so‘ziga juda o‘xshash bo‘lgani uchun talabalar «Âdeta sabah yedide kalkarım» deb xato gapirishadi! Aslida turk tilida «âdeta» — «go‘yo, xuddi, deyarli» degani («Sabahki yürüyüş beni âdeta yeniledi» = Tonggi sayr meni go‘yo yangiladi). O‘zbekcha «odatda» uchun «genellikle», «normalde» yoki «çoğunlukla» ishlating!",
+      "ruExplanation": "Из-за сходства с узбекским «odatda» (обычно) учащиеся часто ошибаются с «âdeta». В турецком «âdeta» означает «словно, буквально, прямо-таки»! Для «обычно» используйте «genellikle», «normalde» или «çoğunlukla».",
+      "wrongUzbekTransfer": "Ben âdeta sabah saat yedide kahvaltı yaparım ve otobüse binerim. (❌)",
+      "naturalTurkish": "Ben genellikle sabah saat yedide kahvaltı yaparım; kar yağınca mahallemiz âdeta beyaz bir tabloya dönüştü."
+    }
+  ],
+  "grammarLab": {
+    "title": "O‘xshatish ravishdoshi zanjiri: ayrıl → ayrılma → ayrılmamış → ayrılmamışçasına",
+    "titleRu": "Цепочка уподобительного деепричастия: ayrıl → ayrılma → ayrılmamış → ayrılmamışçasına",
+    "root": "ayrıl",
+    "rootMeaningUz": "ajralmoq, xayrlashmoq",
+    "rootMeaningRu": "расставаться, разделяться",
+    "harmonyType": "2-way + 4-way",
+    "chain": [
+      {
+        "suffix": "-ma",
+        "surfaceForm": "ayrılma",
+        "triggerVowel": "ı (kalın)",
+        "ruleNoteUz": "Qalin «ı» unlisidan keyin fe’l inkori «-ma» shaklida qo‘shiladi.",
+        "ruleNoteRu": "После твёрдой «ı» отрицание глагола принимает форму «-ma».",
+        "meaningUz": "ajralmaslik",
+        "meaningRu": "не расставаться"
+      },
+      {
+        "suffix": "-mış",
+        "surfaceForm": "ayrılmamış",
+        "triggerVowel": "a (kalın, düz)",
+        "ruleNoteUz": "O‘tgan zamon sifatdoshi qalin «a» ga mos «-mış» bo‘lib ulanadi va jarangsiz «ş» bilan tugaydi.",
+        "ruleNoteRu": "Причастие прошедшего времени «-mış» согласуется с твёрдой «a» и оканчивается на глухой «ş».",
+        "meaningUz": "ajralmagan",
+        "meaningRu": "не расставшийся"
+      },
+      {
+        "suffix": "-çasına",
+        "surfaceForm": "ayrılmamışçasına",
+        "triggerVowel": "ı (kalın) + ş → ç benzeşmesi",
+        "ruleNoteUz": "Jarangsiz «ş» dan keyin «c → ç» undosh moslashuvi yuz beradi va «-çasına» qo‘shiladi.",
+        "ruleNoteRu": "После глухого «ş» происходит оглушение «c → ç», образуя «-çasına».",
+        "meaningUz": "go‘yo hech ajralmagandek",
+        "meaningRu": "словно никогда не расставались"
+      }
+    ],
+    "challengePromptUz": "«Jamoa uch kun tinim bilmasdan (dam olmasdan) ishladi» gapida «dinlenmek» fe’lining to‘g‘ri «-maksızın / -meksizin» shakli qaysi?",
+    "challengePromptRu": "Какая форма от «dinlenmek» верна во фразе «Команда работала три дня без отдыха»?",
+    "challengeStem": "Ekip üç gün boyunca ___ çalıştı ve projeyi zamanında bitirdi. (dinlenmek)",
+    "challengeOptions": [
+      "dinlenmaksızın",
+      "dinlenmeksizin",
+      "dinlenmeksiniz",
+      "dinlenmesizin"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "«dinlen-» ingichka «e» unlisi bilan tugaydi → to‘liq ingichka shakl «-meksizin»: «dinlenmeksizin».",
+    "explanationRu": "Основа «dinlen-» содержит мягкую «e», поэтому требуется мягкий вариант «-meksizin»: «dinlenmeksizin»."
+  },
+  "speaking": {
+    "scenario": "Kundalik odatni yo‘lga qo‘yish yoki ko‘ngilli loyiha tajribasini jonli ravishdoshlar bilan hikoya qilish",
+    "scenarioRu": "Рассказ о выработке привычки или волонтёрском проекте с выразительными деепричастиями",
+    "targetPhrase": "Başta istemeye istemeye başlasam da pes etmeden ve sabırla çalışarak zamanla güle oynaya ilerledim.",
+    "pronunciationGuide": "[baş-TA is-TE-me-ye is-TE-me-ye baş-la-SAM da · pes ET-me-den ve sa-BIR-la ça-lı-ŞA-rak za-MAN-la gü-LE oy-na-YA i-ler-le-DİM]",
+    "meaningUz": "Boshida istar-istamas boshlagan bo‘lsam ham, taslim bo‘lmasdan va sabr bilan ishlab, vaqt o‘tib kulib-o‘ynab ilg‘orlab ketdim.",
+    "meaningRu": "Хотя поначалу я начал нехотя, работая без сдачи и с терпением, со временем я стал продвигаться легко и с радостью.",
+    "roleplayPromptTr": "Yeni bir alışkanlık kazanırken ya da zor bir projede çalışırken motivasyonunu nasıl koruyorsun?",
+    "roleplayPromptUz": "Yangi odat shakllantirayotganda yoki qiyin loyihada ishlayotganda motivatsiyangni qanday saqlab qolasan?",
+    "roleplayPromptRu": "Как ты сохраняешь мотивацию, когда формируешь новую привычку или работаешь над сложным проектом?",
+    "modelReplies": [
+      "Kendimi ölürcesine yormaksızın her gün azar azar ilerlemeyi seçiyorum; böylece farkında olmadan sağlam bir rutin oluşuyor.",
+      "İlk engelde pes etmeden, düşüne taşına plan yapıyorum ve sevdiğim arkadaşlarımla canla başla çalışınca işler âdeta kolaylaşıyor."
+    ],
+    "tipsUz": [
+      "«koşa koşa», «güle oynaya», «seve seve» kabi juft ravishdoshlarni bir nafasda, ohangdor ritm bilan ayting.",
+      "«-madan» da urg‘u qo‘shimchadan oldingi bo‘g‘inga tushadi: [DUR-ma-dan], [çe-KİN-me-den], [pes ET-me-den]."
+    ],
+    "tipsRu": [
+      "Произносите парные деепричастия (koşa koşa, güle oynaya, seve seve) плавно, единым ритмом.",
+      "В форме «-madan» ударение падает на слог перед аффиксом: [DUR-ma-dan], [çe-KİN-me-den]."
+    ]
+  },
+  "reading": {
+    "title": "Tonggi oltidan oqshomgacha: taslim bo‘lmasdan o‘zgargan tartib",
+    "titleRu": "С шести утра до вечера: распорядок, изменившийся без сдачи",
+    "passageTr": "Yoğun şehir hayatında pek çoğumuz gün boyu bir yerden başka bir yere koşa koşa yetişmeye çalışıyor ama farkında olmadan kendi sağlığımızı ve huzurumuzu ihmal ediyoruz. Geçen kış mahallemizdeki eski halk kütüphanesini yenilemek için bir araya gelen gönüllü grubuna katıldığımda bu ritmin ne kadar değişebileceğini bizzat gördüm. İlk gün yağmur durmadan yağıyordu; buna rağmen on beş kadar genç tereddüt etmeden sabahın erken saatlerinde salonda toplandı. Başlangıçta raflardaki binlerce kitabı tek tek sınıflandırmak gözümüze çok zor görünmüştü. İstemeye istemeye başlasaydık muhtemelen birkaç saat sonra yorulurduk; oysa koordinatörümüz kimseyi zorlamadan görevleri paylaştırdı ve herkes işe güle oynaya koyuldu. Üç hafta boyunca hafta sonları neredeyse aralıksız ama büyük bir özenle çalıştık. Bazı günler akşam olduğunda ölürcesine yorulduğumuzu hissediyorduk fakat ertesi sabah hiç yorulmamışçasına yeniden fırçaları ve kitap kolilerini elimize alıyorduk. Kimse zorluklar karşısında pes etmeden, zaman zaman çıkan aksaklıklara direnerek canla başla emek verdi. Ben de yıllardır düzenli okuma alışkanlığı kazanmaya çalışıyordum; bu proje sırasında her gün azar azar, sabırla kitap düzenlerken yavaş yavaş kendi günlük rutinimi de kurdum. Açılış günü geldiğinde loş ve tozlu salon âdeta aydınlık bir kültür merkezine dönüşmüştü. İçeri giren çocukların raflara koşup kitapları soluksuz incelemesini izlerken düşüne taşına ve durmaksızın sürdürülen küçük adımların zamanla ne büyük sonuçlar doğurduğunu bir kez daha anladım. İnsan sevdiği bir amaca çekinmeden ve göz kırpmadan emek verdiğinde yorgunluk yerini derin bir mutluluğa bırakıyor.",
+    "question": {
+      "id": "q_tr_b1_08_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Matnga ko‘ra dastlab juda qiyin ko‘ringan kitob saralash ishini ko‘ngillilar nima sababdan «güle oynaya» (xursandchilik bilan) boshlashgan?",
+      "textRu": "Почему волонтёры с радостью («güle oynaya») взялись за трудную сортировку книг согласно тексту?",
+      "options": [
+        "Chunki ularga bu ish uchun katta maosh va’da qilingan edi",
+        "Chunki koordinator hech kimni majburlamasdan vazifalarni oqilona taqsimlagan edi",
+        "Chunki yomg‘ir to‘xtab, zalda faqat yuztacha kitob qolgan edi",
+        "Chunki ular ishni atigi bir necha soatda tugatishga kelishgan edi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Matnda «koordinatörümüz kimseyi zorlamadan görevleri paylaştırdı ve herkes işe güle oynaya koyuldu» deyilgan.",
+      "explanationRu": "В тексте сказано, что координатор никого не принуждая распределил задачи, и все с радостью взялись за дело.",
+      "explanations": [
+        "Guruh ko‘ngillilardan («gönüllü grubu») iborat bo‘lib, maosh haqida gap yo‘q.",
+        "To‘g‘ri! Koordinatorning majburlovsiz va adolatli taqsimoti jamoaga ruhiyat bag‘ishlagan.",
+        "Yomg‘ir tinmay yog‘ayotgan, javonlarda esa minglab kitoblar bor edi.",
+        "Ular uch hafta davomida dam olish kunlari ishlashgan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_b1_08_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Muallif kutubxonani yangilash loyihasi davomida o‘zi uchun qanday shaxsiy foyda ko‘rgan?",
+        "textRu": "Какую личную пользу извлёк автор во время проекта по обновлению библиотеки?",
+        "options": [
+          "Yillar davomida erisha olmagan muntazam kitob o‘qish kundalik tartibini sekin-asta yo‘lga qo‘ygan",
+          "Shahar chetiga ko‘chib, ofis ishini butunlay tashlagan",
+          "O‘zi alohida xususiy kitob do‘koni ochgan",
+          "Kechqurunlari umuman charchamaslik usulini topgan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Matnda «yıllardır düzenli okuma alışkanlığı kazanmaya çalışıyordum; bu proje sırasında her gün azar azar, sabırla kitap düzenlerken yavaş yavaş kendi günlük rutinimi de kurdum» deyilgan.",
+        "explanationRu": "Автор давно пытался выработать привычку регулярно читать и во время проекта постепенно выстроил собственный ежедневный распорядок.",
+        "explanations": [
+          "To‘g‘ri! Har kuni oz-ozdan va sabr bilan ishlash orqali o‘zining kundalik o‘qish odatini shakllantirgan.",
+          "Matnda ofis ishini tashlash yoki ko‘chish haqida ma’lumot yo‘q.",
+          "Xususiy do‘kon emas, mahalla xalq kutubxonasi yangilangan.",
+          "Muallif ba’zi kunlari o‘lar darajada charchashganini («ölürcesine yorulduğumuzu») ochiq aytgan."
+        ]
+      },
+      {
+        "id": "q_tr_b1_08_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matndagi «loş ve tozlu salon âdeta aydınlık bir kültür merkezine dönüşmüştü» jumlasida «âdeta» so‘zi qanday ma’no ifodalaydi?",
+        "textRu": "Какое значение передаёт слово «âdeta» во фразе «loş ve tozlu salon âdeta aydınlık bir kültür merkezine dönüşmüştü»?",
+        "options": [
+          "Odatda / har hafta takrorlanadigan tarzda",
+          "Go‘yo / xuddi / tom ma’noda",
+          "Tasodifan / xohlamaygina",
+          "Hech qachon / mutlaqo"
+        ],
+        "correctIndex": 1,
+        "explanation": "Turk tilida «âdeta» «odatda» emas, balki «go‘yo, xuddi, deyarli» ma’nosini bildiradi: qorong‘i va chang zal go‘yo yorug‘ madaniyat markaziga aylangan edi.",
+        "explanationRu": "В турецком «âdeta» значит «буквально, словно», а не «обычно».",
+        "explanations": [
+          "Bu o‘zbekcha «odatda» bilan bog‘liq yalancı eş değer tuzog‘i! «Odatda» = «genellikle».",
+          "To‘g‘ri! «âdeta» bu yerda o‘zgarishning naqadar ta’sirli ekanini («go‘yo / xuddi») kuchaytiradi.",
+          "«Tasodifan» yoki «istar-istamas» ma’nosini bermaydi.",
+          "Inkor ma’nosi yo‘q."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_b1_08_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "medium",
+      "text": "So‘zlarni to‘g‘ri turkcha tartibda joylashtiring («Ko‘ngilli yoshlar sira tanaffus qilmasdan jon-jahdlari bilan ishlab kutubxonani yangiladilar»):",
+      "textRu": "Расставьте фрагменты в правильном порядке («Молодые волонтёры, работая со всей душой без перерыва, обновили библиотеку»):",
+      "orderedTokens": [
+        "Gönüllü",
+        "gençler",
+        "hiç",
+        "ara vermeden",
+        "canla başla",
+        "çalışarak",
+        "kütüphaneyi",
+        "yenilediler"
+      ],
+      "acceptedAnswers": [
+        "Gönüllü gençler hiç ara vermeden canla başla çalışarak kütüphaneyi yenilediler",
+        "Gönüllü gençler hiç ara vermeden canla başla çalışarak kütüphaneyi yenilediler."
+      ],
+      "explanation": "Ega («Gönüllü gençler») boshida, harakat tarzi ravishdoshlari («hiç ara vermeden canla başla çalışarak») o‘rtada, tushum kelishigidagi to‘ldiruvchi («kütüphaneyi») va kesim («yenilediler») oxirida keladi.",
+      "explanationRu": "Подлежащее «Gönüllü gençler» стоит в начале, деепричастная группа «hiç ara vermeden canla başla çalışarak» — в середине, прямое дополнение и сказуемое «kütüphaneyi yenilediler» — в конце.",
+      "wrongFeedback": "Avval ega («Gönüllü gençler»), so‘ng ravishdoshlar («hiç ara vermeden canla başla çalışarak»), oxirida esa «kütüphaneyi yenilediler» keladi.",
+      "wrongFeedbackRu": "Сначала подлежащее, затем деепричастный оборот, а в самом конце «kütüphaneyi yenilediler»."
+    },
+    "freePrompt": {
+      "id": "q_tr_b1_08_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 100,
+      "text": "Biron yangi ko‘nikma (til o‘rganish, sport, dasturlash yoki jamoaviy loyiha) ni o‘zlashtirish jarayoningiz haqida kamida 100 so‘zlik turkcha hikoya yozing. To‘rtala ravishdosh turidan ham kamida bittadan (-(y)a ... -(y)a, -madan, -maksızın, -casına/-çasına) hamda «zamanla», «sabırla», «âdeta» so‘zlarini to‘g‘ri qo‘llang.",
+      "textRu": "Напишите рассказ на турецком (минимум 100 слов) о том, как вы осваивали новый навык или привычку. Используйте все четыре типа деепричастий (-(y)a ... -(y)a, -madan, -maksızın, -casına/-çasına), а также слова «zamanla», «sabırla» и «âdeta».",
+      "contextSnippet": "Yordamchi qoliplar: Başta istemeye istemeye ... | ... pes etmeden / çekinmeden ... | ... durmaksızın / dinlenmeksizin ... | ... -mışçasına ... | Zamanla ... âdeta ...",
+      "sampleResponse": "Geçen yıl Türkçe konuşma becerimi geliştirmek için kendime yeni bir günlük rutin oluşturdum. İlk haftalarda hata yapmaktan korktuğum için konuşma kulübüne istemeye istemeye gidiyordum. Ancak öğretmenimiz herkesin çekinmeden fikrini paylaşması gerektiğini söyleyince ben de tereddüt etmeden söz almaya başladım. Her sabah işe gitmeden önce azar azar yeni kelimeler tekrar ettim ve otobüste kulaklığımı takıp durmaksızın Türkçe podcast dinledim. Bazen akşamları ölürcesine yorgun olsam da pes etmeden en az on dakika sesli okuma yaptım. Hafta sonları ise arkadaşlarımla parkta yürürken güle oynaya sohbet ettik. Farkında olmadan telaffuzum yavaş yavaş düzeldi ve uzun cümleleri soluksuz kurabilir hâle geldim. Üç ayın sonunda yıllardır Türkiye'de yaşıyormuşçasına rahat diyalog kurabildiğimi fark ettim. Sabırla ve özenle sürdürülen düzenli çalışma, zamanla insana âdeta yeni bir kapı açıyor.",
+      "rubricCriteria": [
+        {
+          "id": "b1_08_w_c1",
+          "labelUz": "Kamida 100 ta turkcha so‘z va boshlanish → davom → natija izchilligi saqlangan",
+          "labelRu": "Минимум 100 турецких слов и связное развитие истории (начало → процесс → результат)"
+        },
+        {
+          "id": "b1_08_w_c2",
+          "labelUz": "To‘rtala ravishdosh (-(y)a...-(y)a, -madan, -maksızın, -casına/-çasına) imlo va tovush moslashuvi bilan to‘g‘ri yozilgan",
+          "labelRu": "Все четыре типа деепричастий употреблены без орфографических и фонетических ошибок"
+        },
+        {
+          "id": "b1_08_w_c3",
+          "labelUz": "«âdeta» («odatda» emas, «go‘yo/xuddi» ma’nosida), «zamanla» va «sabırla» to‘g‘ri kontekstda ishlatilgan",
+          "labelRu": "«âdeta» (в значении «словно/буквально»), «zamanla» и «sabırla» употреблены в точном контексте"
+        }
+      ],
+      "explanation": "Namunaviy matn 120 so‘zdan iborat bo‘lib, «istemeye istemeye», «güle oynaya», «çekinmeden», «tereddüt etmeden», «pes etmeden», «durmaksızın», «ölürcesine», «yaşıyormuşçasına» va «âdeta» birliklarini tabiiy B1 uslubida jamlaydi.",
+      "explanationRu": "Образец из 120 слов естественно объединяет все четыре деепричастных модели и лексику урока."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_b1_08_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "Talaba «-(y)a ... -(y)a», «-maksızın» va «-casına» qo‘shimchalarining tovush hamda imlo qoidalarida uchta xatoga yo‘l qo‘ydi. To‘g‘ri turkcha gapni tanlang:",
+      "textRu": "Ученик допустил три ошибки в фонетике и орфографии деепричастий -(y)a ... -(y)a, -maksızın и -casına. Выберите правильный вариант:",
+      "sentenceWithError": "Başta isteme-isteme başladık ama sonra dinlenmaksızın ve hiç yorulmamışcasına çalıştık.",
+      "options": [
+        "Başta istemeye istemeye başladık ama sonra dinlenmeksizin ve hiç yorulmamışçasına çalıştık.",
+        "Başta istemeye-istemeye başladık ama sonra dinlenmaksızın ve hiç yorulmamışçasına çalıştık.",
+        "Başta isteme isteme başladık ama sonra dinlenmeksizin ve hiç yorulmamışcasına çalıştık.",
+        "Başta istemeye istemeye başladık ama sonra dinlenmeksiniz ve hiç yorulmamışçasına çalıştık."
+      ],
+      "correctIndex": 0,
+      "explanation": "1) Unlidan keyin «y» va tiresiz: «istemeye istemeye»; 2) Ingichka unlili «dinlen-» → «dinlenmeksizin»; 3) Jarangsiz «ş» dan keyin «c → ç»: «yorulmamışçasına».",
+      "explanationRu": "Верно: раздельно с «y» («istemeye istemeye»), мягкая гармония («dinlenmeksizin») и оглушение после «ş» («yorulmamışçasına»).",
+      "explanations": [
+        "To‘g‘ri! Uchala qoida ham (y bog‘lovchisi, ingichka -meksizin va ş + c → ç) to‘liq bajarilgan.",
+        "Turk tilida juft ravishdoshlar tire bilan yozilmaydi va «dinlenmaksızın» unli uyg‘unligini buzadi.",
+        "«isteme isteme» da bog‘lovchi «y», «yorulmamışcasına» da esa «c → ç» moslashuvi unutilgan.",
+        "«dinlenmeksiniz» noto‘g‘ri qo‘shimcha (to‘g‘risi: «dinlenmeksizin»)."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_b1_08_001",
+      "lemma": "-maksızın / -meksizin",
+      "pos": "ifade",
+      "uz": "...masdan, ...may turib (rasmiy va kuchaytirilgan ravishdosh)",
+      "ru": "без того чтобы, не делая чего-либо (книжно-усиленное деепричастие)",
+      "exampleTr": "Ekibimiz gece gündüz dinlenmeksizin çalışarak projeyi vaktinde bitirdi.",
+      "exampleUz": "Jamoamiz kecha-yu kunduz tinim bilmasdan ishlab loyihani o‘z vaqtida yakunladi.",
+      "exampleRu": "Наша команда, работая день и ночь без отдыха, завершила проект вовремя.",
+      "topic": "-(y)a ... -(y)a, -madan, -maksızın va -casına ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_08_002",
+      "lemma": "-casına / -cesine",
+      "pos": "ifade",
+      "uz": "...gandek, go‘yo ...ayotgandek (o‘xshatish ravishdoshi)",
+      "ru": "словно, будто, так как будто (деепричастие уподобления)",
+      "exampleTr": "İki eski dost yıllardır hiç ayrılmamışçasına saatlerce sohbet etti.",
+      "exampleUz": "Ikki eski do‘st yillardan beri hech ajralmagandek soatlab suhbatlashdi.",
+      "exampleRu": "Два старых друга часами беседовали так, словно никогда не расставались.",
+      "topic": "-(y)a ... -(y)a, -madan, -maksızın va -casına ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_08_003",
+      "lemma": "-(y)a ... -(y)a",
+      "pos": "ifade",
+      "uz": "...a ...a (takrorlanuvchi holat ravishdoshi)",
+      "ru": "повторное деепричастие образа действия (бегом, смеясь и т. п.)",
+      "exampleTr": "Çocuklar okul bahçesinde şarkı söyleye söyleye oyun oynuyorlardı.",
+      "exampleUz": "Bolalar maktab hovlisida qo‘shiq ayta-ayta o‘yin o‘ynayotgan edilar.",
+      "exampleRu": "Дети играли в школьном дворе, напевая песни.",
+      "topic": "-(y)a ... -(y)a, -madan, -maksızın va -casına ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_08_004",
+      "lemma": "durmadan",
+      "pos": "zarf",
+      "uz": "tinimsiz, to‘xtamasdan",
+      "ru": "непрерывно, без остановки",
+      "exampleTr": "Dün akşamdan beri yağmur durmadan yağıyor ve sokaklar tamamen ıslandı.",
+      "exampleUz": "Kecha oqshomdan beri yomg‘ir to‘xtamasdan yog‘yapti va ko‘chalar butunlay ho‘l bo‘ldi.",
+      "exampleRu": "Со вчерашнего вечера дождь идёт без остановки, и улицы полностью промокли.",
+      "topic": "-(y)a ... -(y)a, -madan, -maksızın va -casına ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_08_005",
+      "lemma": "durmaksızın",
+      "pos": "zarf",
+      "uz": "to‘xtovsiz, uzluksiz",
+      "ru": "беспрерывно, не переставая",
+      "exampleTr": "Şehirdeki metro inşaatı kış aylarında bile durmaksızın devam ediyor.",
+      "exampleUz": "Shahardagi metro qurilishi qish oylarida ham to‘xtovsiz davom etmoqda.",
+      "exampleRu": "Строительство метро в городе продолжается непрерывно даже в зимние месяцы.",
+      "topic": "-(y)a ... -(y)a, -madan, -maksızın va -casına ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_08_006",
+      "lemma": "aralıksız",
+      "pos": "zarf",
+      "uz": "tanaffussiz, uzluksiz",
+      "ru": "безостановочно, без перерыва",
+      "exampleTr": "Üç saat aralıksız bilgisayar başında oturduktan sonra gözlerim çok yoruldu.",
+      "exampleUz": "Uch soat tanaffussiz kompyuter qarshisida o‘tirganimdan keyin ko‘zlarim juda charchadi.",
+      "exampleRu": "После того как я три часа без перерыва просидел за компьютером, мои глаза сильно устали.",
+      "topic": "-(y)a ... -(y)a, -madan, -maksızın va -casına ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_08_007",
+      "lemma": "farkında olmadan",
+      "pos": "ifade",
+      "uz": "sezmasdan, beixtiyor, bilmay qolib",
+      "ru": "сам того не замечая, невольно",
+      "exampleTr": "Heyecanla konuşurken farkında olmadan sesimi biraz fazla yükseltmişim.",
+      "exampleUz": "Hayajon bilan gapirayotib sezmasdan ovozimni biroz balandlatib yuboribman.",
+      "exampleRu": "Говоря с волнением, я сам того не замечая слишком повысил голос.",
+      "topic": "-(y)a ... -(y)a, -madan, -maksızın va -casına ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_08_008",
+      "lemma": "tereddüt etmeden",
+      "pos": "ifade",
+      "uz": "ikkilanmasdan, sira o‘ylanmay",
+      "ru": "без колебаний, не раздумывая",
+      "exampleTr": "Burs teklifini duyunca tereddüt etmeden hemen kabul etti.",
+      "exampleUz": "Stipendiya taklifini eshitishi bilan ikkilanmasdan darhol qabul qildi.",
+      "exampleRu": "Услышав предложение о стипендии, он без колебаний сразу согласился.",
+      "topic": "-(y)a ... -(y)a, -madan, -maksızın va -casına ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_08_009",
+      "lemma": "çekinmeden",
+      "pos": "zarf",
+      "uz": "tortinmasdan, uyalmasdan",
+      "ru": "не стесняясь, смело",
+      "exampleTr": "Derste anlamadığınız bir nokta olursa lütfen çekinmeden soru sorun.",
+      "exampleUz": "Darsda tushunmagan joyingiz bo‘lsa, iltimos, tortinmasdan savol bering.",
+      "exampleRu": "Если на уроке вам будет что-то непонятно, пожалуйста, задавайте вопросы не стесняясь.",
+      "topic": "-(y)a ... -(y)a, -madan, -maksızın va -casına ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_08_010",
+      "lemma": "ara vermeden",
+      "pos": "ifade",
+      "uz": "tanaffus qilmasdan, to‘xtamasdan",
+      "ru": "не делая перерыва, подряд",
+      "exampleTr": "Tercüman iki saat boyunca ara vermeden çeviri yaptığı için kısa bir mola istedi.",
+      "exampleUz": "Tarjimon ikki soat davomida to‘xtamasdan tarjima qilgani uchun qisqa tanaffus so‘radi.",
+      "exampleRu": "Поскольку переводчик работал два часа без перерыва, он попросил небольшую паузу.",
+      "topic": "-(y)a ... -(y)a, -madan, -maksızın va -casına ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_08_011",
+      "lemma": "göz kırpmadan",
+      "pos": "deyim",
+      "uz": "kiprik qoqmasdan, zarracha ikkilanmay",
+      "ru": "не моргнув глазом, не колеблясь",
+      "exampleTr": "Kardeşinin eğitimi için bütün birikimini göz kırpmadan harcadı.",
+      "exampleUz": "Ukasining ta’limi uchun barcha jamg‘armasini kiprik qoqmasdan sarfladi.",
+      "exampleRu": "Ради образования брата он не моргнув глазом потратил все свои сбережения.",
+      "topic": "-(y)a ... -(y)a, -madan, -maksızın va -casına ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_08_012",
+      "lemma": "pes etmeden",
+      "pos": "ifade",
+      "uz": "taslim bo‘lmasdan, bo‘sh kelmay",
+      "ru": "не сдаваясь, упорно",
+      "exampleTr": "İlk denemede başarısız olsa da pes etmeden çalışmaya devam etti ve sonunda kazandı.",
+      "exampleUz": "Birinchi urinishda omadi chopmasa ham taslim bo‘lmasdan ishlashda davom etdi va oxiri yutib chiqdi.",
+      "exampleRu": "Хотя в первой попытке он потерпел неудачу, он продолжал работать не сдаваясь и в итоге победил.",
+      "topic": "-(y)a ... -(y)a, -madan, -maksızın va -casına ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_08_013",
+      "lemma": "koşa koşa",
+      "pos": "ifade",
+      "uz": "yugura-yugura, shoshib-pishib",
+      "ru": "бегом, сломя голову, с готовностью",
+      "exampleTr": "Annesinin sesini duyan küçük çocuk kapıya doğru koşa koşa gitti.",
+      "exampleUz": "Onasining ovozini eshitgan kichkina bola eshik tomon yugura-yugura bordi.",
+      "exampleRu": "Услышав голос мамы, маленький ребёнок бегом бросился к двери.",
+      "topic": "-(y)a ... -(y)a, -madan, -maksızın va -casına ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_08_014",
+      "lemma": "güle oynaya",
+      "pos": "deyim",
+      "uz": "kulib-o‘ynab, xursandchilik bilan",
+      "ru": "весело, с радостью, играючи",
+      "exampleTr": "Sınav sonuçlarını öğrenen öğrenciler sınıftan güle oynaya çıktılar.",
+      "exampleUz": "Imtihon natijalarini bilgan talabalar sinfdan kulib-o‘ynab chiqishdi.",
+      "exampleRu": "Узнав результаты экзамена, студенты вышли из аудитории весело и радостно.",
+      "topic": "-(y)a ... -(y)a, -madan, -maksızın va -casına ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_08_015",
+      "lemma": "seve seve",
+      "pos": "ifade",
+      "uz": "bajonidil, jon deb, mamnuniyat bilan",
+      "ru": "с удовольствием, охотно",
+      "exampleTr": "Türkçe ödevinde zorlanıyorsan sana bu akşam seve seve yardım edebilirim.",
+      "exampleUz": "Turk tili vazifasida qiynalayotgan bo‘lsang, senga bugun kechqurun jon deb yordam bera olaman.",
+      "exampleRu": "Если у тебя трудности с домашним заданием по турецкому, я с удовольствием помогу тебе сегодня вечером.",
+      "topic": "-(y)a ... -(y)a, -madan, -maksızın va -casına ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_08_016",
+      "lemma": "bile bile",
+      "pos": "ifade",
+      "uz": "bila turib, ataylab",
+      "ru": "сознательно, заведомо, зная наперёд",
+      "exampleTr": "Havanın soğuk olacağını bile bile yanına kalın bir mont almamış.",
+      "exampleUz": "Havo sovuq bo‘lishini bila turib o‘zi bilan qalin kurtka olmabdi.",
+      "exampleRu": "Заведомо зная, что будет холодно, он не взял с собой тёплую куртку.",
+      "topic": "-(y)a ... -(y)a, -madan, -maksızın va -casına ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_08_017",
+      "lemma": "istemeye istemeye",
+      "pos": "ifade",
+      "uz": "istar-istamas, xohlamaygina",
+      "ru": "нехотя, против воли",
+      "exampleTr": "Tatilin bittiğini görünce bavulunu istemeye istemeye toplamaya başladı.",
+      "exampleUz": "Ta’til tugaganini ko‘rib chamadonini istar-istamas yig‘ishtira boshladi.",
+      "exampleRu": "Увидев, что отпуск закончился, он нехотя начал собирать чемодан.",
+      "topic": "-(y)a ... -(y)a, -madan, -maksızın va -casına ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_08_018",
+      "lemma": "düşüne taşına",
+      "pos": "ifade",
+      "uz": "obdon o‘ylab, chuqur mulohaza qilib",
+      "ru": "хорошенько обдумав, взвешенно",
+      "exampleTr": "Yeni iş teklifini kabul etmeden önce bütün şartları düşüne taşına değerlendirdi.",
+      "exampleUz": "Yangi ish taklifini qabul qilishdan oldin barcha shartlarni obdon o‘ylab baholadi.",
+      "exampleRu": "Прежде чем принять новое предложение о работе, он взвешенно оценил все условия.",
+      "topic": "-(y)a ... -(y)a, -madan, -maksızın va -casına ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_08_019",
+      "lemma": "azar azar",
+      "pos": "zarf",
+      "uz": "oz-ozdan, asta-sekin",
+      "ru": "понемногу, по чуть-чуть",
+      "exampleTr": "Her gün azar azar yeni kelime ezberleyerek üç ayda büyük ilerleme kaydettik.",
+      "exampleUz": "Har kuni oz-ozdan yangi so‘z yodlab uch oyda katta yutuqqa erishdik.",
+      "exampleRu": "Заучивая каждый день понемногу новые слова, за три месяца мы добились большого прогресса.",
+      "topic": "-(y)a ... -(y)a, -madan, -maksızın va -casına ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_08_020",
+      "lemma": "yavaş yavaş",
+      "pos": "zarf",
+      "uz": "sekin-asta, borgan sari",
+      "ru": "постепенно, медленно, потихоньку",
+      "exampleTr": "Yeni şehre taşındıktan sonra çevreye yavaş yavaş alışmaya başladım.",
+      "exampleUz": "Yangi shaharga ko‘chib o‘tganimdan keyin muhitga sekin-asta ko‘nika boshladim.",
+      "exampleRu": "После переезда в новый город я начал постепенно привыкать к окружению.",
+      "topic": "-(y)a ... -(y)a, -madan, -maksızın va -casına ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_08_021",
+      "lemma": "zamanla",
+      "pos": "zarf",
+      "uz": "vaqt o‘tishi bilan, borib-borib",
+      "ru": "со временем, постепенно",
+      "exampleTr": "Başta zor gibi görünen bu dil bilgisi kuralları bol pratikle zamanla kolaylaşır.",
+      "exampleUz": "Boshida qiyindek tuyuladigan bu grammatika qoidalari ko‘p mashq bilan vaqt o‘tib osonlashadi.",
+      "exampleRu": "Эти грамматические правила, кажущиеся сначала трудными, со временем при обильной практике становятся лёгкими.",
+      "topic": "-(y)a ... -(y)a, -madan, -maksızın va -casına ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_08_022",
+      "lemma": "âdeta",
+      "pos": "zarf",
+      "uz": "go‘yo, xuddi, deyarli",
+      "ru": "словно, буквально, прямо-таки",
+      "exampleTr": "Kar yağışının ardından şehir merkezi âdeta beyaz bir masal diyarına dönüştü.",
+      "exampleUz": "Qor yog‘ishidan keyin shahar markazi go‘yo oppoq ertaklar diyoriga aylandi.",
+      "exampleRu": "После снегопада центр города буквально превратился в белую сказочную страну.",
+      "topic": "-(y)a ... -(y)a, -madan, -maksızın va -casına ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_08_023",
+      "lemma": "delicesine",
+      "pos": "zarf",
+      "uz": "telbalarcha, haddan tashqari",
+      "ru": "безумно, неистово, отчаянно",
+      "exampleTr": "Rüzgâr bütün gece delicesine estiği için ağaçların dalları kırıldı.",
+      "exampleUz": "Shamol tun bo‘yi telbalarcha esgani uchun daraxtlarning shoxlari sindi.",
+      "exampleRu": "Поскольку ветер всю ночь дул неистово, ветки деревьев сломались.",
+      "topic": "-(y)a ... -(y)a, -madan, -maksızın va -casına ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_08_024",
+      "lemma": "çılgıncasına",
+      "pos": "zarf",
+      "uz": "aqldan ozgandek, jo‘shib",
+      "ru": "как сумасшедший, исступлённо",
+      "exampleTr": "Takım son dakikada gol atınca taraftarlar stadyumda çılgıncasına sevindi.",
+      "exampleUz": "Jamoa so‘nggi daqiqada gol urgach, muxlislar stadionda aqldan ozgandek quvonishdi.",
+      "exampleRu": "Когда команда забила гол на последней минуте, болельщики на стадионе радовались как сумасшедшие.",
+      "topic": "-(y)a ... -(y)a, -madan, -maksızın va -casına ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_08_025",
+      "lemma": "ölürcesine",
+      "pos": "zarf",
+      "uz": "o‘lar darajada, nihoyatda qattiq",
+      "ru": "смертельно, до изнеможения",
+      "exampleTr": "Bütün gün dağda yürüdükten sonra ölürcesine yorulduğumu hissettim.",
+      "exampleUz": "Kun bo‘yi tog‘da piyoda yurganimdan keyin nihoyatda qattiq charchaganimni his qildim.",
+      "exampleRu": "После целого дня ходьбы в горах я почувствовал, что смертельно устал.",
+      "topic": "-(y)a ... -(y)a, -madan, -maksızın va -casına ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_08_026",
+      "lemma": "canla başla",
+      "pos": "deyim",
+      "uz": "jon-jahdi bilan, sidqidildan",
+      "ru": "изо всех сил, со всей душой",
+      "exampleTr": "Gönüllü öğrenciler okul kütüphanesini yenilemek için canla başla çalıştılar.",
+      "exampleUz": "Ko‘ngilli talabalar maktab kutubxonasini yangilash uchun jon-jahdlari bilan ishladilar.",
+      "exampleRu": "Студенты-волонтёры со всей душой трудились, чтобы обновить школьную библиотеку.",
+      "topic": "-(y)a ... -(y)a, -madan, -maksızın va -casına ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_08_027",
+      "lemma": "soluksuz",
+      "pos": "zarf",
+      "uz": "nafas olmasdan, bir nafasda",
+      "ru": "на одном дыхании, затаив дыхание",
+      "exampleTr": "Ödüllü roman o kadar sürükleyiciydi ki hafta sonu kitabı soluksuz bitirdim.",
+      "exampleUz": "Mukofotga sazovor bo‘lgan roman shu qadar qiziqarli ediki, dam olish kuni kitobni bir nafasda tugatdim.",
+      "exampleRu": "Роман, получивший премию, был настолько захватывающим, что на выходных я прочитал книгу на одном дыхании.",
+      "topic": "-(y)a ... -(y)a, -madan, -maksızın va -casına ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_08_028",
+      "lemma": "özenle",
+      "pos": "zarf",
+      "uz": "qunt bilan, did va ehtiyotkorlik bilan",
+      "ru": "тщательно, бережно, с заботой",
+      "exampleTr": "Öğretmenimiz sınav kâğıtlarının her birini büyük bir özenle okuyup notlandırdı.",
+      "exampleUz": "O‘qituvchimiz imtihon varaqlarining har birini katta qunt bilan o‘qib baholadi.",
+      "exampleRu": "Наш преподаватель тщательно проверил и оценил каждую экзаменационную работу.",
+      "topic": "-(y)a ... -(y)a, -madan, -maksızın va -casına ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_08_029",
+      "lemma": "sabırla",
+      "pos": "zarf",
+      "uz": "sabr-toqat bilan",
+      "ru": "терпеливо, с терпением",
+      "exampleTr": "Sıra yavaş ilerlese de kimse şikâyet etmeden sabırla bekledi.",
+      "exampleUz": "Navbat sekin siljisa ham hech kim shikoyat qilmasdan sabr bilan kutdi.",
+      "exampleRu": "Хотя очередь двигалась медленно, все терпеливо ждали без жалоб.",
+      "topic": "-(y)a ... -(y)a, -madan, -maksızın va -casına ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_08_030",
+      "lemma": "sessizce",
+      "pos": "zarf",
+      "uz": "jimjit, ovoz chiqarmasdan",
+      "ru": "тихо, бесшумно, молча",
+      "exampleTr": "Ders başladıktan sonra gelen öğrenci kimseyi rahatsız etmeden sessizce arka sıraya oturdu.",
+      "exampleUz": "Dars boshlanganidan keyin kelgan talaba hech kimni bezovta qilmasdan jimjit orqa partaga o‘tirdi.",
+      "exampleRu": "Студент, пришедший после начала урока, никого не потревожив, тихо сел на заднюю парту.",
+      "topic": "-(y)a ... -(y)a, -madan, -maksızın va -casına ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_08_031",
+      "lemma": "tereddüt etmek",
+      "pos": "fiil",
+      "uz": "ikkilanmoq, shubhalanmoq",
+      "ru": "колебаться, сомневаться",
+      "exampleTr": "Yurt dışında yüksek lisans yapma fikri güzel ama ilk başta biraz tereddüt ettim.",
+      "exampleUz": "Xorijda magistraturada o‘qish fikri ajoyib, lekin boshida biroz ikkilandim.",
+      "exampleRu": "Идея учиться в магистратуре за границей отличная, но поначалу я немного колебался.",
+      "topic": "-(y)a ... -(y)a, -madan, -maksızın va -casına ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_08_032",
+      "lemma": "pes etmek",
+      "pos": "fiil",
+      "uz": "taslim bo‘lmoq, qo‘l siltamoq",
+      "ru": "сдаваться, опускать руки",
+      "exampleTr": "İlk engelde pes etmek yerine eksiklerimizi görüp yeniden denemeliyiz.",
+      "exampleUz": "Birinchi to‘siqda taslim bo‘lish o‘rniga kamchiliklarimizni ko‘rib qayta urinib ko‘rishimiz kerak.",
+      "exampleRu": "Вместо того чтобы сдаваться при первом препятствии, мы должны увидеть свои пробелы и попробовать снова.",
+      "topic": "-(y)a ... -(y)a, -madan, -maksızın va -casına ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_08_033",
+      "lemma": "direnmek",
+      "pos": "fiil",
+      "uz": "qarshilik ko‘rsatmoq, bardosh bermoq",
+      "ru": "сопротивляться, упорствовать",
+      "exampleTr": "Eski bina şiddetli fırtınaya saatlerce direndi ve hiçbir hasar görmedi.",
+      "exampleUz": "Eski bino kuchli bo‘ronga soatlab bardosh berdi va hech qanday zarar ko‘rmadi.",
+      "exampleRu": "Старое здание часами противостояло сильному шторму и не получило никаких повреждений.",
+      "topic": "-(y)a ... -(y)a, -madan, -maksızın va -casına ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_08_034",
+      "lemma": "ısrar etmek",
+      "pos": "fiil",
+      "uz": "qattiq turib olmoq, oyoq tirab olmoq",
+      "ru": "настаивать, упорно требовать",
+      "exampleTr": "Ev sahibimiz yemekte kalmamız için o kadar ısrar etti ki onu kıramadık.",
+      "exampleUz": "Mezbonimiz ovqatga qolishimiz uchun shu qadar qattiq turib oldiki, uning ra’yini qaytara olmadik.",
+      "exampleRu": "Наш хозяин так сильно настаивал, чтобы мы остались на ужин, что мы не смогли ему отказать.",
+      "topic": "-(y)a ... -(y)a, -madan, -maksızın va -casına ravishdoshlari",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_08_035",
+      "lemma": "çırpınmak",
+      "pos": "fiil",
+      "uz": "jon kuydirmoq, tinmay harakat qilmoq",
+      "ru": "биться, отчаянно стараться",
+      "exampleTr": "Annesi bütün aileye yetişebilmek için sabahtan akşama kadar durmadan çırpınıyor.",
+      "exampleUz": "Onasi butun oilaning ishiga ulgurish uchun ertalabdan kechgacha tinmay jon kuydiryapti.",
+      "exampleRu": "Его мама с утра до вечера без устали хлопочет, чтобы успеть помочь всей семье.",
+      "topic": "-(y)a ... -(y)a, -madan, -maksızın va -casına ravishdoshlari",
+      "cefrLevel": "B1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_b1_08_1",
+      "front": "Durmaksızın",
+      "ipa": "[dur-MAK-sı-zın]",
+      "partOfSpeech": "zarf",
+      "backUz": "To‘xtovsiz, uzluksiz (rasmiy va kuchaytirilgan)",
+      "backRu": "Беспрерывно, не переставая",
+      "example": "Kar fırtınası bütün gece durmaksızın devam ettiği için yollar kapandı.",
+      "exampleUz": "Qor bo‘roni tun bo‘yi to‘xtovsiz davom etgani uchun yo‘llar yopildi.",
+      "exampleRu": "Из-за того что снежная буря беспрерывно шла всю ночь, дороги закрылись."
+    },
+    {
+      "id": "fc_tr_b1_08_2",
+      "front": "Farkında olmadan",
+      "ipa": "[far-kın-DA OL-ma-dan]",
+      "partOfSpeech": "ifade",
+      "backUz": "Sezmasdan, beixtiyor, bilmay qolib",
+      "backRu": "Сам того не замечая, невольно",
+      "example": "Sohbete o kadar daldık ki farkında olmadan iki saat geçmiş.",
+      "exampleUz": "Suhbatga shu qadar berilib ketibmizki, sezmasdan ikki soat o‘tib ketibdi.",
+      "exampleRu": "Мы так увлеклись беседой, что сами не заметили, как прошли два часа."
+    },
+    {
+      "id": "fc_tr_b1_08_3",
+      "front": "Tereddüt etmeden",
+      "ipa": "[te-red-DÜT ET-me-den]",
+      "partOfSpeech": "ifade",
+      "backUz": "Ikkilanmasdan, sira o‘ylanmay",
+      "backRu": "Без колебаний, не раздумывая",
+      "example": "Gönüllü çağrısını görür görmez tereddüt etmeden listeye adını yazdırdı.",
+      "exampleUz": "Ko‘ngillilar chaqirig‘ini ko‘rishi bilanoq ikkilanmasdan ro‘yxatga ismini yozdirdi.",
+      "exampleRu": "Едва увидев призыв для волонтёров, он без колебаний записался в список."
+    },
+    {
+      "id": "fc_tr_b1_08_4",
+      "front": "Göz kırpmadan",
+      "ipa": "[göz KIRP-ma-dan]",
+      "partOfSpeech": "deyim",
+      "backUz": "Kiprik qoqmasdan, zarracha ikkilanmay",
+      "backRu": "Не моргнув глазом, не колеблясь",
+      "example": "Arkadaşına yardım etmek için hafta sonu planından göz kırpmadan vazgeçti.",
+      "exampleUz": "Do‘stiga yordam berish uchun dam olish kuni rejasidan kiprik qoqmasdan voz kechdi.",
+      "exampleRu": "Чтобы помочь другу, он не раздумывая отказался от планов на выходные."
+    },
+    {
+      "id": "fc_tr_b1_08_5",
+      "front": "Güle oynaya",
+      "ipa": "[gü-LE oy-na-YA]",
+      "partOfSpeech": "deyim",
+      "backUz": "Kulib-o‘ynab, xursandchilik bilan",
+      "backRu": "Весело, с радостью, играючи",
+      "example": "Yeni sınıf arkadaşlarıyla kaynaşınca okula her sabah güle oynaya gitmeye başladı.",
+      "exampleUz": "Yangi sinfdoshlari bilan chiqishib ketgach, maktabga har tong kulib-o‘ynab bora boshladi.",
+      "exampleRu": "Подружившись с новыми одноклассниками, он стал ходить в школу с радостью."
+    },
+    {
+      "id": "fc_tr_b1_08_6",
+      "front": "Düşüne taşına",
+      "ipa": "[dü-şü-NE ta-şı-NA]",
+      "partOfSpeech": "ifade",
+      "backUz": "Obdon o‘ylab, chuqur mulohaza qilib",
+      "backRu": "Хорошенько обдумав, взвешенно",
+      "example": "Bölüm değişikliği kararını ailesiyle birlikte düşüne taşına aldı.",
+      "exampleUz": "Fakultetni almashtirish qarorini oilasi bilan birga obdon o‘ylab qabul qildi.",
+      "exampleRu": "Решение о смене факультета он принял взвешенно, посоветовавшись с семьёй."
+    },
+    {
+      "id": "fc_tr_b1_08_7",
+      "front": "Âdeta",
+      "ipa": "[A:-de-ta]",
+      "partOfSpeech": "zarf",
+      "backUz": "Go‘yo, xuddi, deyarli («odatda» emas!)",
+      "backRu": "Словно, буквально, прямо-таки (не «обычно»!)",
+      "example": "Sabahki temiz hava ve yürüyüş beni âdeta yeniden canlandırdı.",
+      "exampleUz": "Tonggi toza havo va sayr meni go‘yo qayta jonlantirdi.",
+      "exampleRu": "Утренний свежий воздух и прогулка меня буквально оживили."
+    },
+    {
+      "id": "fc_tr_b1_08_8",
+      "front": "Canla başla",
+      "ipa": "[CAN-la BAŞ-la]",
+      "partOfSpeech": "deyim",
+      "backUz": "Jon-jahdi bilan, sidqidildan",
+      "backRu": "Изо всех сил, со всей душой",
+      "example": "Bütün ekip sergiyi açılış saatine yetiştirmek için canla başla çalıştı.",
+      "exampleUz": "Butun jamoa ko‘rgazmani ochilish soatiga ulgurtirish uchun jon-jahdi bilan ishladi.",
+      "exampleRu": "Вся команда со всей душой трудилась, чтобы успеть подготовить выставку к открытию."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_b1_08_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Elif: Cumartesi sabahı yeni daireme kitap kolilerini taşımam gerekiyor ama tek başıma zorlanacağım. Vaktin varsa yardım edebilir misin?",
+        "Tarık: ___"
+      ],
+      "difficulty": "medium",
+      "text": "Do‘stiga bajonidil va ikkilanmasdan yordam berishini bildiruvchi eng tabiiy turkcha javobni tanlang:",
+      "textRu": "Выберите наиболее естественный ответ, выражающий готовность охотно и без колебаний помочь другу:",
+      "options": [
+        "Elbette, tereddüt etmeden seve seve gelirim; ikimiz canla başla çalışırsak öğlene kadar bitiririz.",
+        "Elbette, istemeye istemeye ve bile bile gelirim; akşama kadar pes ederek bırakırız.",
+        "Elbette, farkında olmadan gelirim; hiç kimseyle konuşmaksızın ölürcesine uyuruz.",
+        "Elbette, âdeta her cumartesi taşınıyorum; göz kırpmadan kutuları erteleyelim."
+      ],
+      "correctIndex": 0,
+      "explanation": "«tereddüt etmeden» (ikkilanmasdan), «seve seve» (bajonidil) va «canla başla» (jon-jahdi bilan) samimiy yordam taklifiga eng mos iboralardir.",
+      "explanationRu": "«tereddüt etmeden», «seve seve» и «canla başla» точно передают дружескую готовность помочь.",
+      "explanations": [
+        "To‘g‘ri! Barcha uchala holat iborasi vaziyatga to‘liq va tabiiy mos keladi.",
+        "«istemeye istemeye» (istar-istamas) va «pes ederek» (taslim bo‘lib) samimiy yordamga zid.",
+        "«farkında olmadan» (sezmasdan) kelish va «ölürcesine uyuruz» vaziyatga mos emas.",
+        "Bu yerda «âdeta» o‘zbekcha «odatda» ma’nosida noto‘g‘ri ishlatilgan."
+      ]
+    },
+    {
+      "id": "q_tr_b1_08_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "medium",
+      "text": "Harakat tarzini bildiruvchi turkcha iboralarni ularning aniq o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте турецкие выражения образа действия с их точным значением:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "bile bile",
+          "right": "bila turib, ataylab"
+        },
+        {
+          "id": "p2",
+          "left": "istemeye istemeye",
+          "right": "istar-istamas, xohlamaygina"
+        },
+        {
+          "id": "p3",
+          "left": "göz kırpmadan",
+          "right": "kiprik qoqmasdan, zarracha ikkilanmay"
+        },
+        {
+          "id": "p4",
+          "left": "soluksuz",
+          "right": "nafas olmasdan, bir nafasda"
+        }
+      ],
+      "explanation": "bile bile = bila turib, istemeye istemeye = istar-istamas, göz kırpmadan = kiprik qoqmasdan, soluksuz = bir nafasda.",
+      "explanationRu": "bile bile — заведомо зная, istemeye istemeye — нехотя, göz kırpmadan — не моргнув глазом, soluksuz — на одном дыхании."
+    },
+    {
+      "id": "q_tr_b1_08_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "«Rüzgâr bütün gece delicesine estiği için sokaklar âdeta ıssız bir filme benziyordu» gapining aniq o‘zbekcha tarjimasi qaysi?",
+      "textRu": "Выберите точный перевод фразы «Rüzgâr bütün gece delicesine estiği için sokaklar âdeta ıssız bir filme benziyordu»:",
+      "options": [
+        "Shamol odatda kechalari sekin esgani uchun ko‘chalar doim tinch filmga o‘xshardi",
+        "Shamol tun bo‘yi telbalarcha esgani uchun ko‘chalar go‘yo kimsasiz bir filmga o‘xshab qolgan edi",
+        "Shamol tonggacha to‘xtovsiz yog‘gani uchun ko‘chalar odatdagidek gavjum ko‘rinardi",
+        "Shamol to‘xtab qolgani uchun ko‘chalar bir nafasda odamlar bilan to‘lib ketdi"
+      ],
+      "correctIndex": 1,
+      "explanation": "«delicesine» = telbalarcha (-cesine o‘xshatish ravishdoshi), «âdeta» = go‘yo / xuddi (odatda emas!).",
+      "explanationRu": "«delicesine» — безумно/неистово, «âdeta» — словно/буквально (не «обычно»).",
+      "explanations": [
+        "Bu yalancı eş değer tuzog‘i: «âdeta» odatda emas, «delicesine» ham sekin emas.",
+        "To‘g‘ri! «delicesine» (telbalarcha) va «âdeta» (go‘yo) aniq tarjima qilingan.",
+        "Shamol yog‘maydi (esadi) va «ıssız» gavjum emas, kimsasiz degani.",
+        "Gapda shamol to‘xtagani va ko‘cha to‘lgani aytilmagan."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_b1_08_reinf",
+    "skillDomain": "grammar",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: Quyidagi gaplardan qaysi birida barcha holat ravishdoshlari tovush moslashuvi va imlo qoidalariga to‘liq mos yozilgan?",
+    "textRu": "Закрепление: в каком предложении все деепричастия образа действия написаны без ошибок в фонетике и орфографии?",
+    "options": [
+      "Genç sporcu durmaksızın ve pes etmeden koşarak hiç yorulmamışçasına güle oynaya bitiş çizgisini geçti.",
+      "Genç sporcu durmeksizin ve pes etmadan koşarak hiç yorulmamışcasına güle-oynaya bitiş çizgisini geçti.",
+      "Genç sporcu durmaksızın ve pes etmeden koşarak hiç yorulmamışcasına güle oynaa bitiş çizgisini geçti.",
+      "Genç sporcu durmakdan ve pes etmeksizin koşarak hiç yorulmamışçasına gül oynaya bitiş çizgisini geçti."
+    ],
+    "correctIndex": 0,
+    "explanation": "«durmaksızın» (qalin), «pes etmeden» (ingichka), «yorulmamışçasına» (ş + c → ç) va «güle oynaya» (tiresiz + y bog‘lovchisi) — to‘rtalasi ham to‘liq to‘g‘ri.",
+    "explanationRu": "Все четыре формы верны только в первом варианте: durmaksızın, pes etmeden, yorulmamışçasına, güle oynaya.",
+    "explanations": [
+      "To‘g‘ri! Barcha to‘rtta holat ravishdoshi adabiy me’yorga to‘liq mos.",
+      "«durmeksizin», «etmadan», «yorulmamışcasına» va «güle-oynaya» (tire!) hammasi xato.",
+      "«yorulmamışcasına» da «ç» va «oynaa» da bog‘lovchi «y» («oynaya») yetishmaydi.",
+      "«durmakdan» va «gül oynaya» («güle» bo‘lishi kerak) grammatik jihatdan xato."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "âdeta",
+      "turkishMeaningUz": "go‘yo, xuddi, deyarli, tom ma’noda",
+      "turkishMeaningRu": "словно, буквально, прямо-таки",
+      "uzbekLookalike": "odatda",
+      "uzbekMeaning": "ko‘pincha, odat bo‘yicha (TR: genellikle / normalde / çoğunlukla)",
+      "exampleTr": "Kar yağışının ardından mahallemiz âdeta sessiz bir masal diyarına dönüştü."
+    }
+  ],
+  "coversAuditGaps": [
+    "Manner converb triad: reduplicated -(y)a ... -(y)a (including paired idioms), -madan/-meden vs formal -maksızın/-meksizin, and simulative -casına/-çasına with consonant assimilation",
+    "Uzbek L1 contrastive correction for hyphenation, y-buffer in vowel-final stems, and 'âdeta' vs Uzbek 'odatda' false friend",
+    "Daily routine, persistence, and vivid descriptive narration at CEFR B1"
+  ],
+  "culturalNoteUz": "Turk tilida «seve seve» (bajonidil) va «güle oynaya» (kulib-o‘ynab) iboralari mehmondo‘stlik va yordamsevarlik madaniyatining ajralmas qismidir: do‘stingiz yordam so‘raganda «Seve seve!» deyish iliq samimiyatni ko‘rsatadi. Rasmiy yangiliklar va maqolalarda esa «durmaksızın», «ara vermeksizin» shakllari juda keng qo‘llanadi.",
+  "culturalNoteRu": "Выражения «seve seve» (с удовольствием) и «güle oynaya» (с радостью) очень любимы в турецкой повседневной речи: ответив другу «Seve seve!», вы покажете искреннюю готовность помочь. В новостях и публицистике часто встречаются книжные «durmaksızın» и «ara vermeksizin».",
+  "reviewStatus": "published"
+}

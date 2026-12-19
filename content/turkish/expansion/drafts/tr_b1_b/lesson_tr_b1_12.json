@@ -1,0 +1,1075 @@
+{
+  "id": "lesson_tr_b1_12",
+  "skillId": "skill_tr_reading",
+  "skillDomain": "reading",
+  "cefrLevel": "B1",
+  "estimatedMinutes": 25,
+  "episodeTitle": "12-qism · Yangiliklar studiyasida ko‘chirma va o‘zlashtirma gap (Dolaylı anlatım)",
+  "title": "Ko‘chirma va o‘zlashtirma gap (dolaylı anlatım: -dığını söyledi, -(y)acağını belirtti, -masını istedi)",
+  "titleRu": "Прямая и косвенная речь (dolaylı anlatım: -dığını söyledi, -(y)acağını belirtti, -masını istedi)",
+  "summary": "Ko‘chirma gap (doğrudan anlatım + tırnak işareti + dedi) va o‘zlashtirma gap (dolaylı anlatım) tizimi: o‘tgan/hozirgi bayonotlar uchun -dığını, kelasi zamon va bashoratlar uchun -(y)acağını, ot kesimlar uchun olduğunu, buyruq va iltimoslar uchun -masını qoliplari hamda OAV/bayonot fe’llari.",
+  "summaryRu": "Прямая речь (doğrudan anlatım с кавычками и «dedi») и косвенная речь (dolaylı anlatım): модели на -dığını для настоящих и прошлых фактов, -(y)acağını для будущего и прогнозов, olduğunu для именных сказуемых, -masını для просьб и приказов, а также глаголы речи и журналистики.",
+  "canDoUz": "Yangiliklar, rasmiy bayonotlar va kundalik suhbatlarda birovning so‘zlarini ham ko‘chirma gap, ham o‘zlashtirma gap (-dığını söyledi, -(y)acağını belirtti, olduğunu açıkladı, -masını istedi) orqali shaxs va zamon almashinuvini buzmasdan aniq yetkaza olaman.",
+  "canDoRu": "Могу точно передавать чужие слова, новости и официальные заявления как в прямой, так и в косвенной речи (-dığını söyledi, -(y)acağını belirtti, olduğunu açıkladı, -masını istedi) без ошибок в согласовании лица и времени.",
+  "sceneVisualId": "scene_news_studio",
+  "sceneVisualAltUz": "Televideniye yangiliklar studiyasida boshlovchi, muxbir va muharrirning kechki efir bayonotlarini tekshirayotgan holati.",
+  "sceneVisualAltRu": "Ведущая, корреспондент и редактор в телевизионной новостной студии проверяют официальные заявления перед вечерним эфиром.",
+  "hookUz": "Vazir: «Yangi stipendiya oktabrda boshlanadi, hujjatlarni erta yuklang!» dedi — mana shunday ko‘chirma gapni turk gazetalari va jonli nutqda qanday qilib ravon o‘zlashtirma gapga aylantiramiz? Yangiliklar studiyasidagi jonli efir tayyorgarligiga kirib, «-dığını», «-(y)acağını» va «-masını» uchligini xatosiz egallaymiz!",
+  "hookRu": "Как превратить прямую цитату «Министр сказал: \"Новая стипендия начнётся в октябре, загружайте документы заранее!\"» в плавную турецкую косвенную речь для новостей и делового общения? Заглянем в новостную студию и освоим три золотые модели: -dığını, -(y)acağını и -masını!",
+  "dialogueAudioId": "audio_tr_b1_12",
+  "dialogueLines": [
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "İyi akşamlar Hakan, iyi akşamlar Ozan! Ana haber bültenine on dakika kaldı. Sosyal medyada yayılan metro kapanma söylentisi hakkında son durum nedir?",
+      "uz": "Xayrli oqshom, Hakan, xayrli oqshom, Ozan! Asosiy yangiliklar dasturiga o‘n daqiqa qoldi. Ijtimoiy tarmoqlarda tarqalgan metro yopilishi haqidagi mish-mish bo‘yicha so‘nggi vaziyat qanday?",
+      "ru": "Добрый вечер, Хакан, добрый вечер, Озан! До главного выпуска новостей осталось десять минут. Какова последняя ситуация со слухами в соцсетях о закрытии метро?"
+    },
+    {
+      "speaker": "Ozan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Belediye sözcüsüyle az önce görüştüm Defne. Sözcü, o hattın tamamen kapanacağı yönündeki iddiaları kesin bir dille yalanladı ve sadece gece bakımı yapıldığını doğruladı.",
+      "uz": "Hozirgina shahar hokimligi matbuot kotibi bilan gaplashdim, Defne. Kotib o‘sha yo‘nalish butunlay yopilishi haqidagi da’volarni qat’iy rad etdi va faqat tungi texnik xizmat ko‘rsatilayotganini tasdiqladi.",
+      "ru": "Я только что говорил с пресс-секретарём муниципалитета, Дефне. Он решительно опроверг утверждения о полном закрытии ветки и подтвердил, что проводится лишь ночное обслуживание."
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Çok iyi oldu! Haberi yazarken sözcünün söylediği bir cümleyi tırnak işareti içinde doğrudan anlatımla verelim, ayrıntıları ise dolaylı anlatımla özetleyelim.",
+      "uz": "Juda yaxshi bo‘ldi! Xabarni yozayotganda kotib aytgan bitta jumlani qo‘shtirnoq ichida ko‘chirma gap bilan beraylik, tafsilotlarni esa o‘zlashtirma gap bilan jamlaylik.",
+      "ru": "Отлично! В тексте новости дадим одну фразу представителя в кавычках прямой речью, а подробности обобщим в косвенной речи."
+    },
+    {
+      "speaker": "Ozan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Tamam. Sözcü kameraya dönüp \"Seferler sabah altıda normal düzeninde başlayacak.\" dedi. Ayrıca söz konusu bakımın yolculara daha güvenli ulaşım sağlayacağını ifade etti.",
+      "uz": "Xo‘p. Kotib kameraga qarab: «Qatnovlar ertalab soat oltida odatiy tartibda boshlanadi», dedi. Shuningdek, gap borayotgan ta’mir yo‘lovchilarga yanada xavfsiz transport ta’minlashini ta’kidladi.",
+      "ru": "Хорошо. Представитель повернулся к камере и сказал: «Рейсы начнутся в шесть утра в обычном режиме». Также он отметил, что это обслуживание обеспечит пассажирам более безопасный проезд."
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Peki eğitim bakanlığının yeni burs açıklaması yayımlandı mı? Öğrenciler başvuruların ne zaman açılacağını merak ediyor.",
+      "uz": "Xo‘sh, ta’lim vazirligining yangi stipendiya bayonoti e’lon qilindimi? Talabalar arizalar qachon ochilishini bilishga qiziqmoqda.",
+      "ru": "А официальное заявление министерства образования о новой стипендии уже опубликовали? Студентам интересно, когда откроется подача заявок."
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Evet, bakanlık az önce resmî siteden duyurdu. Yetkililer başvuru sisteminin pazartesi açılacağını belirtti ve adayların belgelerini son güne bırakmadan yüklemelerini hatırlattı.",
+      "uz": "Ha, vazirlik hozirgina rasmiy saytda e’lon qildi. Mas’ullar ariza tizimi dushanba kuni ochilishini bildirdi va nomzodlarga hujjatlarini oxirgi kunga qoldirmasdan yuklashlarini eslatdi.",
+      "ru": "Да, министерство только что объявило на официальном сайте. Представители сообщили, что система откроется в понедельник, и напомнили кандидатам загрузить документы, не откладывая на последний день."
+    },
+    {
+      "speaker": "Ozan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Uzmanların söylediğine göre bu yıl başvuru sayısında ciddi bir artış bekleniyormuş. Eğitim ekonomistleri dijital bursların önümüzdeki beş yılda iki kat büyüyeceğini öngörüyor.",
+      "uz": "Mutaxassislarning aytishicha, bu yil ariza topshiruvchilar sonida jiddiy o‘sish kutilayotgan ekan. Ta’lim iqtisodchilari raqamli stipendiyalar kelgusi besh yilda ikki baravar o‘sishini bashorat qilmoqda.",
+      "ru": "По словам специалистов, в этом году ожидается серьёзный рост числа заявок. Экономисты в сфере образования прогнозируют, что цифровые стипендии вырастут вдвое за ближайшие пять лет."
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Harika! Hava durumu bülteninde de meteoroloji yetkilileri hafta sonu sıcaklığın beş derece düşeceğini tahmin ediyor ve sürücülerin dikkatli olmasını tavsiye ediyor.",
+      "uz": "Ajoyib! Ob-havo ma’lumotida ham meteorologiya mutaxassislari dam olish kuni harorat besh darajaga pasayishini taxmin qilmoqda va haydovchilarga ehtiyotkor bo‘lishni tavsiya etmoqda.",
+      "ru": "Отлично! А в прогнозе погоды метеорологи предполагают, что в выходные температура опустится на пять градусов, и советуют водителям быть внимательными."
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Doğru, bir de yönetmenimiz canlı yayında kimsenin sözünü kesmeden soruları sırayla cevaplamamızı özellikle tembihledi.",
+      "uz": "To‘g‘ri, yana rejissyorimiz jonli efirda hech kimning gapini bo‘lmasdan savollarga navbat bilan javob berishimizni alohida tayinladi.",
+      "ru": "Верно, а ещё наш режиссёр строго наказал нам в прямом эфире никого не перебивать и отвечать на вопросы по очереди."
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Anlaşıldı! Önce yanlış söylentiyi net bir dille düzeltelim, sonra da tüm gelişmeleri aktaralım; doğrulanmamış hiçbir haberi paylaşmayacağımıza izleyicilerimize söz vermiştik zaten. Yayına hazırız!",
+      "uz": "Tushunarli! Avval noto‘g‘ri mish-mishga aniq tilda oydinlik kiritaylik, keyin esa barcha yangiliklarni yetkazaylik; tasdiqlanmagan hech bir xabarni tarqatmasligimizga tomoshabinlarimizga va’da bergan edik-ku. Efirga tayyormiz!",
+      "ru": "Поняла! Сначала чётко опровергнем ложный слух, а затем передадим все новости; мы ведь уже пообещали зрителям не делиться ни одной неподтверждённой новостью. Мы готовы к эфиру!"
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_b1_12_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Yangiliklar studiyasidagi suhbatga ko‘ra shahar hokimligi kotibi metro haqidagi mish-mishga qanday munosabat bildirgan?",
+    "textRu": "Как, согласно диалогу в новостной студии, пресс-секретарь муниципалитета отреагировал на слухи о метро?",
+    "options": [
+      "Yo‘nalish bir hafta davomida yopilishini tasdiqladi",
+      "Yo‘nalish butunlay yopilishi haqidagi da’volarni rad etib, faqat tungi ta’mir olib borilayotganini va qatnovlar ertalab 6 da boshlanishini tasdiqladi",
+      "Hech qanday bayonot berishdan bosh tortib, savollarga javob bermadi",
+      "Dam olish kuni havo sovishi sababli poyezdlar bekor qilinishini e’lon qildi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ozan kotibning «kapanacağı yönündeki iddiaları kesin bir dille yalanladı», «sadece gece bakımı yapıldığını doğruladı» va «Seferler sabah altıda normal düzeninde başlayacak» deganini aytadi.",
+    "explanationRu": "Озан передаёт, что пресс-секретарь опроверг слухи о закрытии, подтвердил лишь ночное обслуживание и заявил, что поезда пойдут в 6 утра по расписанию.",
+    "explanations": [
+      "Kotib yo‘nalish yopilishini tasdiqlamagan, aksincha qat’iy rad etgan («yalanladı»).",
+      "To‘g‘ri! Yopilish da’volari rad etildi, tungi texnik xizmat tasdiqlandi va ertalab 6 da odatiy qatnov boshlanadi.",
+      "Kotib Ozan bilan gaplashib kameraga ham rasmiy bayonot bergan.",
+      "Havo besh daraja sovishi meteorologiya bo‘limining alohida xabari edi."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "2 bayon usuli · OAV va nutq",
+      "badgeRu": "2 способа передачи речи",
+      "title": "Doğrudan anlatım (Ko‘chirma) vs Dolaylı anlatım (O‘zlashtirma)",
+      "titleRu": "Doğrudan anlatım (Прямая речь) vs Dolaylı anlatım (Косвенная речь)",
+      "turkishText": "Doğrudan anlatım: Ali \"Yarın geliyorum.\" dedi.  →  Dolaylı anlatım: Ali yarın geleceğini söyledi.",
+      "pronunciation": "[do:-ru-DAN an-la-TIM = aynan iqtibos · do-lay-LI an-la-TIM = o‘zlashtirma gap]",
+      "uzExplanation": "«Doğrudan anlatım» da birovning so‘zi qo‘shtirnoq («tırnak işareti») ichida o‘zgarishsiz beriladi va oxirida «demek» («dedi») keladi. «Dolaylı anlatım» da esa jumla shaxs va zamonga moslashtirilib, «-dığını / -(y)acağını / -masını» qoliplaridan biri bilan «söylemek, açıklamak, belirtmek, istemek» kabi fe’llarga ulanadi.",
+      "ruExplanation": "В «doğrudan anlatım» слова передаются дословно в кавычках с глаголом «demek». В «dolaylı anlatım» предложение перестраивается через «-dığını / -(y)acağını / -masını» и вводится глаголами «söylemek, açıklamak, belirtmek, istemek»."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Darak gaplar · -dığını vs -(y)acağını",
+      "badgeRu": "Повествовательные предложения",
+      "title": "O‘tgan/hozirgi → «-dığını» · Kelasi zamon → «-(y)acağını» · Ot kesim → «olduğunu»",
+      "titleRu": "Прошлое/настоящее → «-dığını» · Будущее → «-(y)acağını» · Именное → «olduğunu»",
+      "turkishText": "\"Sınava çalıştım.\" → çalıştığını söyledi  |  \"Başlayacak.\" → başlayacağını duyurdu  |  \"Haber doğru.\" → doğru olduğunu doğruladı",
+      "pronunciation": "[-dı-ı-NI / -di-yi-Nİ · -(y)a-ca-ı-NI / -(y)e-ce-yi-Nİ · ol-du-u-NU]",
+      "uzExplanation": "1) Hozirgi, keng yoki o‘tgan zamonli gaplar «-dık + egalik + -ı» ga o‘tadi («çalışmadığını itiraf etti», «bakım yapıldığını doğruladı»). 2) Kelasi zamon va bashoratlar «-(y)acak + egalik + -ı» ga o‘tadi («beş derece düşeceğini tahmin ediyor»). 3) Ot yoki sifat kesimli gaplar albatta «olmak» orqali «olduğunu» shakliga o‘tadi («haberin doğru olduğunu söyledi»).",
+      "ruExplanation": "1) Настоящее и прошедшее → «-dık + притяжательность + -ı». 2) Будущее и прогнозы → «-(y)acak + притяжательность + -ı». 3) Именные сказуемые всегда требуют «olduğunu» («haberin doğru olduğunu»)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Buyruq va iltimos · -masını",
+      "badgeRu": "Просьбы, советы и приказы · -masını",
+      "title": "Buyruq, maslahat va iltimoslar har doim «-ma + egalik + -ı» ga o‘tadi!",
+      "titleRu": "Приказы, просьбы и советы всегда переходят в «-ma + притяжательность + -ı»!",
+      "turkishText": "\"Belgeleri erken yükleyin.\" → Belgeleri erken yüklememizi hatırlattı / istedi.  |  \"Geç kalma!\" → Geç kalmamamı tembihledi.",
+      "pronunciation": "[-ma-sı-NI / -me-si-Nİ · -ma-mı-ZI · KAL-ma-ma-mı (bo‘lishsiz buyruqda urg‘u «-ma» dan oldin!)]",
+      "uzExplanation": "Diqqat! Asl gapda buyruq yoki maslahat bo‘lsa («Gelin!», «Su için!», «Sözümü kesme!»), o‘zlashtirma gapda «-dığını» EMAS, faqat «-ma/-me + egalik + -ı» ishlatiladi: «iki litre su içmemi tavsiye etti», «binayı boşaltmasını emretti», «kimsenin sözünü kesmememizi tembihledi» (bo‘lishsizda ikki «ma»: kes-me-me-miz-i!).",
+      "ruExplanation": "Если исходная фраза была приказом, просьбой или советом, в косвенной речи используется строго «-ma/-me + притяжательность + -ı» (не «-dığını»!): «su içmemi tavsiye etti», «boşaltmasını emretti», а при отрицании — двойное «-mama»: «geç kalmamamı tembihledi»."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Bayonot va OAV fe’llari",
+      "badgeRu": "Глаголы сообщений и прессы",
+      "title": "Faqat «söyledi» emas! 12 ta aniq turkcha bayonot fe’li",
+      "titleRu": "Не только «söyledi»! 12 точных глаголов речи",
+      "turkishText": "açıklamak · duyurmak · ifade etmek · dile getirmek · doğrulamak · yalanlamak · onaylamak · reddetmek · itiraf etmek · hatırlatmak · öngörmek · tavsiye etmek",
+      "pronunciation": "[a-çık-la-MAK · du-yur-MAK · do:-ru-la-MAK · ya-lan-la-MAK · i-ti-RAF et-MEK · ön-gör-MEK]",
+      "uzExplanation": "Har bir vaziyatning o‘z aniq fe’li bor: tasdiqlash — «doğrulamak / onaylamak»; rad etish — «yalanlamak / reddetmek / inkâr etmek»; aybini tan olish — «itiraf etmek»; bashorat — «öngörmek / tahmin etmek»; eslatish — «hatırlatmak»; qat’iy tayinlash — «tembihlemek»; maslahat — «tavsiye etmek». Shuningdek «söylediğine göre» (aytishicha) va «söz konusu» (gap borayotgan) iboralari nutqni juda boyitadi.",
+      "ruExplanation": "Подбирайте точный глагол под оттенок: подтвердить — «doğrulamak», опровергнуть — «yalanlamak», признаться — «itiraf etmek», прогнозировать — «öngörmek», напомнить — «hatırlatmak», строго наказать — «tembihlemek»."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Ot kesim tuzog‘i!",
+      "badgeRu": "Узбекский ↔ Турецкий · Ловушка именного сказуемого",
+      "title": "«... deb aytdi» o‘rniga «olduğunu» va «-masını» ni unutmang!",
+      "titleRu": "Не забывайте «olduğunu» и «-masını» вместо дословного переноса!",
+      "turkishText": "Haberin doğru olduğunu doğruladı. (✅)  |  Doktor yürüyüş yapmamı tavsiye etti. (✅)",
+      "pronunciation": "Sifat/ot + olduğunu  ·  Buyruq/maslahat + -masını / -mamı",
+      "uzExplanation": "O‘zbek tilida «Xabar to‘g‘ri deb tasdiqladi» yoki «Yurish qil deb maslahat berdi» deb qisqa gapiramiz. Turkcha rasmiy va B1+ nutqda sifat/ot kesimdan keyin «olduğunu» qo‘yilmasa gap uzilib qoladi («*haberin doğru söyledi» ❌ → «haberin doğru olduğunu söyledi» ✅), maslahat/buyruqda esa «-dığımı» emas, «-mamı» ishlatiladi!",
+      "ruExplanation": "В турецкой косвенной речи после прилагательного или существительного обязательно ставится «olduğunu» («doğru olduğunu söyledi»), а после глаголов совета и просьбы («tavsiye etmek, istemek») — «-ma + притяжательность» («yapmamı»), а не «-dık».",
+      "wrongUzbekTransfer": "Sözcü haberin doğru söyledi ve doktor bana su içtiğimi tavsiye etti. (❌)",
+      "naturalTurkish": "Sözcü haberin doğru olduğunu söyledi ve doktor bana bol su içmemi tavsiye etti."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Matbuot va oila!",
+      "badgeRu": "Ложный друг · Пресса и наставления!",
+      "title": "iddia etmek ≠ «kibrlanmoq» · tembihlemek ≠ «urishib tanbeh bermoq»!",
+      "titleRu": "iddia etmek — утверждать/заявлять · tembihlemek — строго наказывать/наставлять!",
+      "turkishText": "iddia etmek  |  tembihlemek  |  azarlamak  |  kibirlenmek",
+      "pronunciation": "[id-di-A: et-MEK = da’vo qilmoq · tem-bih-le-MEK = qattiq tayinlamoq]",
+      "uzExplanation": "1) O‘zbekcha «iddao» — kibr va dimog‘dorlik (TR: «kibir»). Turkcha «iddia etmek» esa neytral matbuot atamasi bo‘lib, «tasdiqlanmagan fikrni ilgari surmoq, da’vo qilmoq» demakdir. 2) O‘zbekcha «tanbeh bermoq» — xato uchun urishmoq/hayfsan bermoq (TR: «azarlamak»). Turkcha «tembihlemek» esa oldindan g‘amxo‘rlik yoki qat’iyat bilan tayinlab qo‘ymoq («Annem sıcak giyinmemi tembihledi»).",
+      "ruExplanation": "1) Турецкое «iddia etmek» — нейтральный глагол «утверждать, заявлять» (не «высокомерие», как узб. iddao). 2) «tembihlemek» — «заранее строго наказать, напомнить» («мама наказала тепло одеться»), а не «отчитать/вынести выговор» (azarlamak).",
+      "wrongUzbekTransfer": "Annem bana hava soğuk olduğu için sıcak giyinmemi azarladı. (❌)",
+      "naturalTurkish": "Annem yola çıkmadan önce sıcak giyinmemi ve varınca hemen aramamı tembihledi."
+    }
+  ],
+  "grammarLab": {
+    "title": "Kelasi zamon o‘zlashtirma zanjiri: başla → başlayacak → başlayacağı → başlayacağını",
+    "titleRu": "Цепочка будущего времени в косвенной речи: başla → başlayacak → başlayacağı → başlayacağını",
+    "root": "başla",
+    "rootMeaningUz": "boshlan-, boshla-",
+    "rootMeaningRu": "начинаться, начинать",
+    "harmonyType": "2-way + ünsüz yumuşaması",
+    "chain": [
+      {
+        "suffix": "-(y)acak",
+        "surfaceForm": "başlayacak",
+        "triggerVowel": "a (kalın) + y kaynaştırma",
+        "ruleNoteUz": "Unli bilan tugagan «başla-» ga kelasi zamon sifatdoshi «y» bog‘lovchisi bilan «-yacak» shaklida qo‘shiladi.",
+        "ruleNoteRu": "К глаголу на гласную «a» добавляется будущее причастие с соединительной «y»: «başlayacak».",
+        "meaningUz": "boshlanadigan / boshlanajak",
+        "meaningRu": "который начнётся"
+      },
+      {
+        "suffix": "-ı (k→ğ)",
+        "surfaceForm": "başlayacağı",
+        "triggerVowel": "a (kalın) + yumuşama",
+        "ruleNoteUz": "3-shaxs egalik «-ı» qo‘shilganda oxirgi «k» undoshi yumshab «ğ» ga aylanadi: «başlayacak + ı → başlayacağı».",
+        "ruleNoteRu": "При добавлении притяжательного «-ı» конечная «k» озвончается в «ğ»: «başlayacağı».",
+        "meaningUz": "uning boshlanishi (kelajakda)",
+        "meaningRu": "то, что это начнётся"
+      },
+      {
+        "suffix": "-nı",
+        "surfaceForm": "başlayacağını",
+        "triggerVowel": "3. kişi + belirtme (-nı)",
+        "ruleNoteUz": "«duyurdu / açıkladı / belirtti» fe’llari tushum kelishigini talab qiladi; 3-shaxs egalikdan keyin «n» qo‘yiladi: «başlayacağını duyurdu».",
+        "ruleNoteRu": "Глаголы речи требуют винительного падежа; после 3-го лица вставляется «n»: «başlayacağını duyurdu».",
+        "meaningUz": "boshlanishini (e’lon qildi)",
+        "meaningRu": "что начнётся (объявил)"
+      }
+    ],
+    "challengePromptUz": "«Kotiba bizga ariza hujjatlarini seshanba oqshomigacha topshirishimizni eslatdi» gapida qaysi o‘zlashtirma shakl to‘g‘ri?",
+    "challengePromptRu": "Какая форма косвенной речи верна во фразе «Секретарь напомнила нам сдать документы до вечера вторника»?",
+    "challengeStem": "Sekreter bize başvuru evraklarını salı akşamına kadar ___ hatırlattı. (teslim etmek + bizim + -ı)",
+    "challengeOptions": [
+      "teslim ettiğimizi",
+      "teslim edeceğimizi",
+      "teslim etmemizi",
+      "teslim etmemiz"
+    ],
+    "correctOptionIndex": 2,
+    "explanationUz": "Bu yerda iltimos/talab eslatilmoqda («Topshiring!» → buyruq/so‘rov), shuning uchun «-ma/-me + egalik + -ı» ishlatiladi: «teslim etmemizi hatırlattı».",
+    "explanationRu": "Передаётся побуждение/требование («Сдайте!»), поэтому требуется модель «-ma + притяжательность + -ı»: «teslim etmemizi hatırlattı»."
+  },
+  "speaking": {
+    "scenario": "Yangiliklar studiyasida vazirlik bayonotini va rasmiy tavsiyalarni o‘zlashtirma gapda yetkazish",
+    "scenarioRu": "Передача официального заявления министерства и рекомендаций в новостной студии с помощью косвенной речи",
+    "targetPhrase": "Bakanlık sözcüsü gazetecilere verdiği demeçte yeni burs programının ekim ayında başlayacağını duyurdu ve öğrencilerin başvurularını zamanında tamamlamasını hatırlattı.",
+    "pronunciationGuide": "[ba-kan-LIK söz-cü-SÜ ga-ze-te-ci-le-RE ver-di-Yİ de-meç-TE ye-Nİ burs prog-ra-mı-NIN e-KİM a-yın-DA baş-la-ya-ca-ı-NI du-yur-DU ve ö:-ren-ci-le-RİN baş-vu-ru-la-rı-NI za-ma-nın-DA ta-mam-la-ma-sı-NI ha-tır-lat-TI]",
+    "meaningUz": "Vazirlik matbuot kotibi jurnalistlarga bergan bayonotida yangi stipendiya dasturi oktabr oyida boshlanishini e’lon qildi va talabalarga arizalarini o‘z vaqtida yakunlashlarini eslatdi.",
+    "meaningRu": "Пресс-секретарь министерства в заявлении для журналистов объявил, что новая стипендиальная программа начнётся в октябре, и напомнил студентам вовремя завершить подачу заявок.",
+    "roleplayPromptTr": "Merhaba! Az önce üniversite rektörünün basın toplantısındaydınız. Rektör yeni dönem ve kütüphane saatleri hakkında neler açıkladı?",
+    "roleplayPromptUz": "Salom! Hozirgina universitet rektorining matbuot anjumanida edingiz. Rektor yangi semestr va kutubxona ish soatlari haqida nimalarni e’lon qildi?",
+    "roleplayPromptRu": "Здравствуйте! Вы только что были на пресс-конференции ректора университета. Что ректор объявил о новом семестре и часах работы библиотеки?",
+    "modelReplies": [
+      "Merhaba! Rektör yeni dönemin eylül sonunda başlayacağını duyurdu, ayrıca merkez kütüphanenin sınav haftalarında gece yarısına kadar açık olduğunu doğruladı.",
+      "Basın toplantısında rektör, öğrencilerin ders kayıtlarını cuma akşamına kadar tamamlamasını hatırlattı ve yeni çalışma salonlarının yakında hizmete gireceğine söz verdi."
+    ],
+    "tipsUz": [
+      "«başlayacağını» va «olduğunu» so‘zlaridagi «ğ» yumshoq talaffuz etilib, unlini silliq bog‘laydi: [baş-la-ya-ca-ı-NI], [ol-du-u-NU].",
+      "Xabar yetkazayotganda asosiy fikrdan oldin «yetkililer ... belirtti / uzmanlar ... öngörüyor» kabi aniq manba va fe’l qo‘llang."
+    ],
+    "tipsRu": [
+      "В длинных формах вроде «başlayacağını» и «olduğunu» буква «ğ» смягчает переход между гласными без твёрдого согласного звука.",
+      "Для естественного новостного звучания сочетайте точный источник («yetkililer, sözcü, uzmanlar») с подходящим глаголом («duyurdu, doğruladı, hatırlattı»)."
+    ]
+  },
+  "reading": {
+    "title": "Yangiliklar tahlili: «Mish-mishlardan rasmiy bayonotgacha: xabar qanday tekshiriladi?»",
+    "titleRu": "Аналитика СМИ: «От слухов до официального заявления: как проверяют новости?»",
+    "passageTr": "Dijital çağda bilgi saniyeler içinde milyonlarca kişiye ulaşıyor ancak bu hız bazen doğrulanmamış söylentilerin hızla yayılmasına da neden oluyor. Deneyimli bir gazetecinin en temel görevi, sosyal medyada karşılaştığı her iddiayı hemen paylaşmak değil, söz konusu bilginin kaynağını titizlikle kontrol etmektir. Geçen hafta şehirdeki tarihî halk kütüphanesinin yıl sonunda tamamen kapanacağı yönünde bir paylaşım kısa sürede gündem oldu. Bazı kullanıcılar binanın özel bir alışveriş merkezine dönüştürüleceğini ileri sürdü ve bu bilginin güvenilir bir kaynağın söylediğine göre kesin olduğunu iddia etti. Haber merkezimiz konuyu netleştirmek için hemen belediye basın bürosuyla iletişime geçti. Kurum sözcüsü gazetecilere verdiği resmî demeçte kapanma söylentilerini kesin bir dille yalanladı. Sözcü, doğrudan anlatımla aktardığımız şu net ifadeyi kullandı: \"Tarihî kütüphanemiz asla kapanmayacak, yalnızca iki ay sürecek kapsamlı bir çatı onarımı yapılacak.\" Bunun ardından yetkili, onarım süresince dijital arşiv hizmetinin kesintisiz devam edeceğini doğruladı ve kitapların güvenliği için tüm önlemlerin alındığını açıkladı. Ayrıca okurların ödünç aldıkları kitapları gelecek cumaya kadar şubelere teslim etmelerini hatırlattı ve yanlış bilgilere itibar etmemelerini tavsiye etti. Editörlerimiz haber metnini hazırlarken tırnak işareti içindeki kısa alıntıyı koruyup diğer tüm ayrıntıları dolaylı anlatımla okurlara sundu. Canlı yayında izleyicilerin merak ettiği soruları tek tek cevaplayan muhabirimiz, belediyenin sonbaharda yeni okuma salonları açacağına söz verdiğini de özellikle vurguladı. Medya uzmanları, bu tür olayların önümüzdeki yıllarda daha da sık yaşanacağını öngörüyor ve herkesin paylaşım yapmadan önce resmî duyuruları beklemesini tembihliyor.",
+    "question": {
+      "id": "q_tr_b1_12_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Matnga ko‘ra tarixiy xalq kutubxonasi haqidagi haqiqiy vaziyat nima ekan?",
+      "textRu": "Какова, согласно тексту, реальная ситуация с исторической народной библиотекой?",
+      "options": [
+        "Kutubxona yil oxirida yopilib, o‘rnida savdo markazi ochiladi",
+        "Kutubxona aslo yopilmaydi, faqat ikki oylik keng qamrovli tom ta’miri o‘tkaziladi va raqamli arxiv ishlashda davom etadi",
+        "Kutubxona ikki yilga boshqa shaharga ko‘chiriladi",
+        "Hokimiyat vakili ta’mir haqidagi xabarni inkor qildi va hech qanday ish bo‘lmasligini aytdi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Matbuot kotibi «Tarihî kütüphanemiz asla kapanmayacak, yalnızca iki ay sürecek kapsamlı bir çatı onarımı yapılacak» va raqamli arxiv uzluksiz davom etishini tasdiqladi.",
+      "explanationRu": "Представитель опроверг закрытие и сообщил, что пройдёт лишь двухмесячный ремонт крыши, а цифровой архив продолжит работать бесперебойно.",
+      "explanations": [
+        "Savdo markazi haqidagi gap ijtimoiy tarmoq foydalanuvchilarining tasdiqlanmagan da’vosi edi.",
+        "To‘g‘ri! Yopilish mish-mishi rad etildi, ikki oylik tom ta’miri va uzluksiz raqamli arxiv tasdiqlandi.",
+        "Kutubxonani boshqa shaharga ko‘chirish haqida matnda hech gap yo‘q.",
+        "Kotib yopilishni rad etdi, ammo ikki oylik tom ta’miri bo‘lishini o‘zi e’lon qildi."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_b1_12_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Hokimiyat vakili kutubxona kitobxonlariga nima eslatdi («hatırlattı») va nima tavsiya qildi («tavsiye etti»)?",
+        "textRu": "О чём представитель напомнил («hatırlattı») читателям и что им посоветовал («tavsiye etti»)?",
+        "options": [
+          "Yangi kitoblarni sotib olishni eslatdi va raqamli arxivdan foydalanmaslikni tavsiya qildi",
+          "Olingan kitoblarni kelasi jumagacha filiallarga topshirishni eslatdi va noto‘g‘ri ma’lumotlarga ishonmaslikni tavsiya qildi",
+          "Ijtimoiy tarmoqlarda bahs boshlashni eslatdi va kutubxonaga kelmaslikni tavsiya qildi",
+          "Ta’mir ishlarida ko‘ngilli qatnashishni eslatdi va arxivni yopishni tavsiya qildi"
+        ],
+        "correctIndex": 1,
+        "explanation": "Matnda «okurların ödünç aldıkları kitapları gelecek cumaya kadar şubelere teslim etmelerini hatırlattı ve yanlış bilgilere itibar etmemelerini tavsiye etti» deyilgan.",
+        "explanationRu": "Он напомнил читателям сдать взятые книги в филиалы до следующей пятницы и посоветовал не доверять ложной информации.",
+        "explanations": [
+          "Yangi kitob sotib olish haqida emas, olingan kitoblarni qaytarish haqida gap borgan.",
+          "To‘g‘ri! Kelasi jumagacha kitoblarni topshirishni eslatdi va yolg‘on xabarlarga ishonmaslikni tavsiya etdi.",
+          "Matnda ijtimoiy tarmoqlarda bahs qo‘zg‘ash haqida hech narsa yo‘q.",
+          "Ko‘ngilli ta’mirchi bo‘lish haqida so‘z yuritilmagan."
+        ]
+      },
+      {
+        "id": "q_tr_b1_12_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Muharrirlar xabar matnini tayyorlashda «doğrudan anlatım» va «dolaylı anlatım» ni qanday uyg‘unlashtirgan?",
+        "textRu": "Как редакторы сочетали прямую («doğrudan anlatım») и косвенную («dolaylı anlatım») речь при подготовке новости?",
+        "options": [
+          "Butun maqolani faqat qo‘shtirnoq ichidagi iqtiboslardan iborat qilgan",
+          "Qo‘shtirnoq ichidagi bitta qisqa aniq iqtibosni saqlab, qolgan barcha tafsilotlarni o‘zlashtirma gap orqali taqdim etgan",
+          "Matbuot kotibining so‘zlarini umuman kiritmasdan, faqat mish-mishlarni yozgan",
+          "Rasmiy bayonotni kutmasdan ijtimoiy tarmoq postlarini to‘g‘ridan-to‘g‘ri ko‘chirib bergan"
+        ],
+        "correctIndex": 1,
+        "explanation": "Matnda «Editörlerimiz haber metnini hazırlarken tırnak işareti içindeki kısa alıntıyı koruyup diğer tüm ayrıntıları dolaylı anlatımla okurlara sundu» deyilgan.",
+        "explanationRu": "Редакторы сохранили короткую прямую цитату в кавычках, а все остальные детали передали читателям в косвенной речи.",
+        "explanations": [
+          "Butun matn emas, faqat bitta asosiy jumla qo‘shtirnoq ichida berilgan.",
+          "To‘g‘ri! Bitta qisqa aniq iqtibos («tırnak işareti içindeki kısa alıntı») + tafsilotlar uchun «dolaylı anlatım».",
+          "Tahririyat aynan mish-mishni tekshirib rasmiy kotib bayonotini keltirgan.",
+          "Aksincha, jurnalistning asosiy vazifasi manbani tekshirish ekani ta’kidlangan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_b1_12_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "medium",
+      "text": "«Imtihon natijalari ertaga e’lon qilinadi» ko‘chirma gapini o‘zlashtirma gapga aylantiring («açıklanmak» fe’lining kelasi zamon o‘zlashtirma shaklini yozing):",
+      "textRu": "Преобразуйте прямую речь «Sınav sonuçları yarın açıklanacak» в косвенную, вписав верную форму от «açıklanmak»:",
+      "blankTemplate": "Üniversite yönetimi sınav sonuçlarının yarın ___ duyurdu.",
+      "acceptedAnswers": [
+        "açıklanacağını",
+        "Açıklanacağını"
+      ],
+      "explanation": "açıklan + acak (kelasi zamon) + ı (3-shaxs egalik, k→ğ) + nı (tushum kelishigi) → «açıklanacağını».",
+      "explanationRu": "açıklan + acak + ı (озвончение k→ğ) + nı (винительный падеж при «duyurdu») → «açıklanacağını».",
+      "wrongFeedback": "Kelasi zamon o‘zlashtirma gapda «k → ğ» yumshashi va tushum kelishigi «-nı» bilan «açıklanacağını» yoziladi.",
+      "wrongFeedbackRu": "Для будущего времени в косвенной речи используйте озвончение k→ğ и «-nı»: açıklanacağını."
+    },
+    "freePrompt": {
+      "id": "q_tr_b1_12_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 100,
+      "text": "Universitet yoki shahringizdagi muhim yangilik (masalan, yangi stipendiya, transport loyihasi yoki madaniyat festivali) haqida kamida 100 so‘zlik qisqa turkcha yangilik maqolasi yozing. Matnda: 1) qo‘shtirnoq ichida bitta ko‘chirma iqtibos («doğrudan anlatım + dedi»); 2) kamida bitta «-dığını / olduğunu»; 3) kamida bitta «-(y)acağını»; 4) kamida bitta «-masını» (istadi/hatırlattı/tavsiye etti/tembihledi) hamda kamida 4 ta bayonot fe’lini (açıklamak, duyurmak, doğrulamak, yalanlamak, öngörmek va b.) qo‘llang.",
+      "textRu": "Напишите короткую новостную заметку на турецком не короче 100 слов о важном событии в вашем университете или городе. Включите: 1) одну прямую цитату в кавычках; 2) минимум одну конструкцию «-dığını / olduğunu»; 3) минимум одну «-(y)acağını»; 4) минимум одну «-masını» и 4 глагола сообщений.",
+      "contextSnippet": "Yordamchi qoliplar: Belediye/Üniversite sözcüsü ... söylentilerini yalanladı | Yetkili, \"...\" dedi | Sözcü, projenin gelecek ay başlayacağını duyurdu | Ayrıca katılımcıların ... tamamlamasını hatırlattı | Uzmanlar bu adımın ... sağlayacağını öngörüyor.",
+      "sampleResponse": "Üniversitemizin uluslararası ilişkiler ofisi, yeni dönem burs ve değişim programı hakkında bu sabah kapsamlı bir basın açıklaması yaptı. Son günlerde öğrenciler arasında dolaşan, kontenjanın yarı yarıya azaltılacağı yönündeki söylentiler resmî olarak yalanlandı. Ofis yöneticisi gazetecilere verdiği demeçte, \"Bu yıl daha fazla öğrencimize yurt dışı deneyimi sunmak için bütçemizi artırdık.\" dedi. Yetkili, çevrim içi başvuru sisteminin pazartesi sabahı açılacağını duyurdu ve seçim sürecinin tamamen şeffaf olduğunu doğruladı. Ayrıca adayların not dökümlerini ve niyet mektuplarını son güne bırakmadan sisteme yüklemelerini hatırlattı. Danışman öğretim üyeleri ise öğrencilerin mülakat öncesinde mutlaka pratik yapmasını tavsiye etti. Eğitim uzmanları, söz konusu programın gelecek yıllarda uluslararası iş birliklerini güçlendireceğini öngörüyor ve gençlerin resmî duyuruları yakından takip etmesini tembihliyor.",
+      "rubricCriteria": [
+        {
+          "id": "b1_12_w_c1",
+          "labelUz": "Yangilik matni kamida 100 ta tabiiy turkcha so‘zdan iborat va jurnalistik uslubga mos",
+          "labelRu": "Заметка содержит не менее 100 естественных турецких слов в публицистическом стиле"
+        },
+        {
+          "id": "b1_12_w_c2",
+          "labelUz": "Qo‘shtirnoq ichida bitta ko‘chirma gap («...» dedi) to‘g‘ri tinish belgilari bilan keltirilgan",
+          "labelRu": "Включена прямая цитата в кавычках с глаголом «dedi»"
+        },
+        {
+          "id": "b1_12_w_c3",
+          "labelUz": "Uchala o‘zlashtirma qolip (-dığını / olduğunu, -(y)acağını va -masını) xatosiz ishlatilgan",
+          "labelRu": "Безошибочно использованы все три модели косвенной речи (-dığını/olduğunu, -(y)acağını, -masını)"
+        },
+        {
+          "id": "b1_12_w_c4",
+          "labelUz": "Kamida 4 ta aniq bayonot fe’li (duyurmak, doğrulamak, yalanlamak, hatırlatmak, tavsiye etmek, öngörmek va b.) qo‘llangan",
+          "labelRu": "Использованы минимум 4 точных глагола передачи речи"
+        }
+      ],
+      "explanation": "Namuna maqolada to‘g‘ridan-to‘g‘ri iqtibos («...» dedi), ot kesim o‘zlashtirmasi (şeffaf olduğunu doğruladı), kelasi zamon (açılacağını duyurdu, güçlendireceğini öngörüyor) va buyruq/maslahat (yüklemelerini hatırlattı, yapmasını tavsiye etti, takip etmesini tembihliyor) mukammal jamlangan.",
+      "explanationRu": "В образце сочетаются прямая цитата, именная косвенная речь (olduğunu), будущее время (-(y)acağını) и передача побуждения (-masını) с точной пресс-лексикой."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_b1_12_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "O‘zbek talaba «Shifokor menga har kuni muntazam piyoda yurishimni tavsiya qildi va tahlil natijasi yaxshi ekanini aytdi» gapida ham maslahat qolipini (-masını), ham ot kesim («olduğunu») ni noto‘g‘ri tuzdi. To‘g‘ri turkcha gapni tanlang:",
+      "textRu": "Ученик ошибся и в передаче совета (-masını), и в именном сказуемом (olduğunu) в предложении «Врач посоветовал мне каждый день регулярно ходить пешком и сказал, что результат анализа хороший». Выберите верный вариант:",
+      "sentenceWithError": "Doktor bana her gün düzenli yürüyüş yaptığımı tavsiye etti ve tahlil sonucunun iyi söyledi.",
+      "options": [
+        "Doktor bana her gün düzenli yürüyüş yapmamı tavsiye etti ve tahlil sonucunun iyi olduğunu söyledi.",
+        "Doktor bana her gün düzenli yürüyüş yapacağımı tavsiye etti ve tahlil sonucunun iyi dediğini söyledi.",
+        "Doktor bana her gün düzenli yürüyüş yaptığımı tavsiye etti ve tahlil sonucunun iyi olacağını söyledi.",
+        "Doktor bana her gün düzenli yürüyüş yapmamızı tavsiye etti ve tahlil sonucunun iyi olmasını söyledi."
+      ],
+      "correctIndex": 0,
+      "explanation": "Maslahat/buyruq o‘zlashtirilganda «-dığımı» emas, «-ma + egalik + -ı» («yapmamı tavsiye etti») ishlatiladi; sifat kesim («iyi») esa albatta «olduğunu» bilan ulanadi («iyi olduğunu söyledi»).",
+      "explanationRu": "После «tavsiye etti» требуется «-ma + притяжательность + -ı» («yapmamı»), а именное сказуемое «iyi» вводится через «olduğunu» («iyi olduğunu söyledi»).",
+      "explanations": [
+        "To‘g‘ri! «yapmamı tavsiye etti» va «iyi olduğunu söyledi» ikkala qoidaga ham to‘liq mos.",
+        "Maslahat uchun «yapacağımı» emas «yapmamı», sifat uchun esa «dediğini» emas «olduğunu» kerak.",
+        "«yaptığımı tavsiye etti» hali ham xato — «tavsiye etmek» harakat nomi (-mamı) talab qiladi.",
+        "Gap «bana» (menga) haqida, shuning uchun «yapmamızı» emas «yapmamı»; natija holati uchun esa «olmasını» emas «olduğunu» kerak."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_b1_12_001",
+      "lemma": "söylemek",
+      "pos": "fiil",
+      "uz": "aytmoq, demoq",
+      "ru": "сказать, говорить, сообщать",
+      "exampleTr": "Müdürümüz yeni projenin gelecek hafta başlayacağını toplantıda açıkça söyledi.",
+      "exampleUz": "Rahbarimiz yangi loyiha kelasi hafta boshlanishini yig‘ilishda ochiq-oydin aytdi.",
+      "exampleRu": "Наш руководитель чётко сказал на собрании, что новый проект начнётся на следующей неделе.",
+      "topic": "Ko‘chirma va o‘zlashtirma gap (dolaylı anlatım: -dığını söyledi, -(y)acağını belirtti, -masını istedi)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_12_002",
+      "lemma": "demek",
+      "pos": "fiil",
+      "uz": "demoq, aytmoq (ko‘chirma gapda)",
+      "ru": "сказать, молвить (в прямой речи)",
+      "exampleTr": "Öğretmenimiz sınıfa dönüp \"Yarınki derse mutlaka hazırlıklı gelin.\" dedi.",
+      "exampleUz": "O‘qituvchimiz sinfga qarab: «Ertangi darsga albatta tayyorlanib keling», dedi.",
+      "exampleRu": "Наш преподаватель повернулся к классу и сказал: «На завтрашний урок обязательно приходите подготовленными».",
+      "topic": "Ko‘chirma va o‘zlashtirma gap (dolaylı anlatım: -dığını söyledi, -(y)acağını belirtti, -masını istedi)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_12_003",
+      "lemma": "açıklamak",
+      "pos": "fiil",
+      "uz": "tushuntirmoq, bayonot bermoq, e’lon qilmoq",
+      "ru": "объяснять, объявлять, разъяснять",
+      "exampleTr": "Yetkililer başvuru takviminin bir hafta uzatıldığını resmî siteden açıkladılar.",
+      "exampleUz": "Mas’ullar ariza topshirish jadvali bir haftaga uzaytirilganini rasmiy saytda e’lon qildilar.",
+      "exampleRu": "Представители власти объявили на официальном сайте, что сроки подачи заявок продлены на неделю.",
+      "topic": "Ko‘chirma va o‘zlashtirma gap (dolaylı anlatım: -dığını söyledi, -(y)acağını belirtti, -masını istedi)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_12_004",
+      "lemma": "duyurmak",
+      "pos": "fiil",
+      "uz": "e’lon qilmoq, ommaga bildirmoq",
+      "ru": "объявлять, оповещать",
+      "exampleTr": "Belediye yeni tramvay hattının sonbaharda hizmete gireceğini resmî siteden duyurdu.",
+      "exampleUz": "Shahar hokimligi yangi tramvay yo‘nalishi kuzda ishga tushishini rasmiy saytda e’lon qildi.",
+      "exampleRu": "Муниципалитет объявил на официальном сайте, что новая трамвайная линия откроется осенью.",
+      "topic": "Ko‘chirma va o‘zlashtirma gap (dolaylı anlatım: -dığını söyledi, -(y)acağını belirtti, -masını istedi)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_12_005",
+      "lemma": "ifade etmek",
+      "pos": "fiil",
+      "uz": "ifodalamoq, ta’kidlab aytmoq",
+      "ru": "выражать, заявлять, отмечать",
+      "exampleTr": "Konuşmacı bu yeni sistemin öğrencilere büyük kolaylık sağlayacağını ifade etti.",
+      "exampleUz": "Ma’ruzachi bu yangi tizim talabalarga katta qulaylik yaratishini ta’kidladi.",
+      "exampleRu": "Докладчик отметил, что эта новая система обеспечит студентам большое удобство.",
+      "topic": "Ko‘chirma va o‘zlashtirma gap (dolaylı anlatım: -dığını söyledi, -(y)acağını belirtti, -masını istedi)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_12_006",
+      "lemma": "dile getirmek",
+      "pos": "deyim",
+      "uz": "tilga olmoq, izhor etmoq",
+      "ru": "высказывать, озвучивать",
+      "exampleTr": "Katılımcılar çalışma saatlerinin esnek olmasını istediklerini açıkça dile getirdiler.",
+      "exampleUz": "Ishtirokchilar ish soatlarining moslashuvchan bo‘lishini istashlarini ochiq tilga oldilar.",
+      "exampleRu": "Участники открыто высказали пожелание, чтобы рабочие часы были гибкими.",
+      "topic": "Ko‘chirma va o‘zlashtirma gap (dolaylı anlatım: -dığını söyledi, -(y)acağını belirtti, -masını istedi)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_12_007",
+      "lemma": "iddia etmek",
+      "pos": "fiil",
+      "uz": "da’vo qilmoq, ta’kidlamoq",
+      "ru": "утверждать, заявлять",
+      "exampleTr": "Bazı kaynaklar eski el yazmasının on altıncı yüzyıla ait olduğunu iddia ediyor.",
+      "exampleUz": "Ba’zi manbalar eski qo‘lyozmaning o‘n oltinchi asrga tegishli ekanini da’vo qilmoqda.",
+      "exampleRu": "Некоторые источники утверждают, что старинная рукопись относится к шестнадцатому веку.",
+      "topic": "Ko‘chirma va o‘zlashtirma gap (dolaylı anlatım: -dığını söyledi, -(y)acağını belirtti, -masını istedi)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_12_008",
+      "lemma": "savunmak",
+      "pos": "fiil",
+      "uz": "himoya qilmoq, biror fikrni yoqlamoq",
+      "ru": "защищать, отстаивать (мнение)",
+      "exampleTr": "Uzmanlar yabancı dil öğrenimine erken yaşta başlanmasının daha etkili olduğunu savunuyor.",
+      "exampleUz": "Mutaxassislar chet tilini o‘rganishni erta yoshda boshlash samaraliroq ekanini yoqlamoqda.",
+      "exampleRu": "Специалисты отстаивают мнение, что начинать изучение иностранного языка в раннем возрасте эффективнее.",
+      "topic": "Ko‘chirma va o‘zlashtirma gap (dolaylı anlatım: -dığını söyledi, -(y)acağını belirtti, -masını istedi)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_12_009",
+      "lemma": "ileri sürmek",
+      "pos": "deyim",
+      "uz": "ilgari surmoq, taxmin/da’vo bildirmoq",
+      "ru": "выдвигать (гипотезу, аргумент), утверждать",
+      "exampleTr": "Araştırma ekibi iklim değişikliğinin tarım üretimini hızla etkileyeceğini ileri sürdü.",
+      "exampleUz": "Tadqiqot guruhi iqlim o‘zgarishi qishloq xo‘jaligi mahsuldorligiga tez ta’sir ko‘rsatishini ilgari surdi.",
+      "exampleRu": "Исследовательская группа выдвинула утверждение, что изменение климата быстро повлияет на сельское хозяйство.",
+      "topic": "Ko‘chirma va o‘zlashtirma gap (dolaylı anlatım: -dığını söyledi, -(y)acağını belirtti, -masını istedi)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_12_010",
+      "lemma": "onaylamak",
+      "pos": "fiil",
+      "uz": "tasdiqlamoq, ma’qullamoq",
+      "ru": "одобрять, утверждать, подтверждать",
+      "exampleTr": "Bölüm başkanımız konferansa katılmamızı ve bütçe talebimizi memnuniyetle onayladı.",
+      "exampleUz": "Kafedra mudirimiz konferensiyada qatnashishimizni va byudjet so‘rovimizni mamnuniyat bilan ma’qulladi.",
+      "exampleRu": "Заведующий кафедрой с радостью одобрил наше участие в конференции и бюджетную заявку.",
+      "topic": "Ko‘chirma va o‘zlashtirma gap (dolaylı anlatım: -dığını söyledi, -(y)acağını belirtti, -masını istedi)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_12_011",
+      "lemma": "doğrulamak",
+      "pos": "fiil",
+      "uz": "to‘g‘riligini tasdiqlamoq",
+      "ru": "подтверждать, удостоверять",
+      "exampleTr": "Basın sözcüsü gazetede çıkan haberin tamamen doğru olduğunu kısa bir açıklamayla doğruladı.",
+      "exampleUz": "Matbuot kotibi gazetada chiqqan xabar butunlay to‘g‘ri ekanini qisqa bayonot bilan tasdiqladi.",
+      "exampleRu": "Пресс-секретарь коротким заявлением подтвердил, что опубликованная в газете новость полностью верна.",
+      "topic": "Ko‘chirma va o‘zlashtirma gap (dolaylı anlatım: -dığını söyledi, -(y)acağını belirtti, -masını istedi)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_12_012",
+      "lemma": "yalanlamak",
+      "pos": "fiil",
+      "uz": "rad etmoq, yolg‘onga chiqarmoq",
+      "ru": "опровергать",
+      "exampleTr": "Şirket sözcüsü sosyal medyada yayılan kapanma iddialarını kesin bir dille yalanladı.",
+      "exampleUz": "Kompaniya vakili ijtimoiy tarmoqlarda tarqalgan yopilish haqidagi da’volarni qat’iy rad etdi.",
+      "exampleRu": "Представитель компании решительно опроверг распространившиеся в соцсетях слухи о закрытии.",
+      "topic": "Ko‘chirma va o‘zlashtirma gap (dolaylı anlatım: -dığını söyledi, -(y)acağını belirtti, -masını istedi)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_12_013",
+      "lemma": "inkâr etmek",
+      "pos": "fiil",
+      "uz": "inkor etmoq, tan olmaslik",
+      "ru": "отрицать, не признавать",
+      "exampleTr": "Dosyayı yanlışlıkla sildiğini önce inkâr etti ama kayıtları görünce gerçeği kabul etti.",
+      "exampleUz": "Faylni adashib o‘chirib yuborganini avval inkor qildi, lekin qaydlarni ko‘rgach haqiqatni tan oldi.",
+      "exampleRu": "Сначала он отрицал, что случайно удалил файл, но, увидев журнал записей, признал правду.",
+      "topic": "Ko‘chirma va o‘zlashtirma gap (dolaylı anlatım: -dığını söyledi, -(y)acağını belirtti, -masını istedi)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_12_014",
+      "lemma": "reddetmek",
+      "pos": "fiil",
+      "uz": "rad etmoq, qabul qilmaslik",
+      "ru": "отклонять, отказываться, отвергать",
+      "exampleTr": "Ücret şartları beklentisini karşılamadığı için gelen teklifi nazikçe reddettiğini söyledi.",
+      "exampleUz": "Maosh shartlari kutganiga mos kelmagani uchun kelgan taklifni muloyimlik bilan rad etganini aytdi.",
+      "exampleRu": "Он сказал, что вежливо отклонил поступившее предложение, так как условия оплаты не соответствовали его ожиданиям.",
+      "topic": "Ko‘chirma va o‘zlashtirma gap (dolaylı anlatım: -dığını söyledi, -(y)acağını belirtti, -masını istedi)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_12_015",
+      "lemma": "itiraf etmek",
+      "pos": "fiil",
+      "uz": "tan olmoq, iqror bo‘lmoq",
+      "ru": "признаваться, признавать",
+      "exampleTr": "Arkadaşım o akşamki sınava yeterince çalışmadığını dürüstçe itiraf etti.",
+      "exampleUz": "Do‘stim o‘sha oqshomgi imtihonga yetarlicha tayyorlanmaganini ochiq tan oldi.",
+      "exampleRu": "Мой друг честно признался, что недостаточно подготовился к экзамену в тот вечер.",
+      "topic": "Ko‘chirma va o‘zlashtirma gap (dolaylı anlatım: -dığını söyledi, -(y)acağını belirtti, -masını istedi)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_12_016",
+      "lemma": "hatırlatmak",
+      "pos": "fiil",
+      "uz": "eslatmoq, yodiga solmoq",
+      "ru": "напоминать",
+      "exampleTr": "Kütüphane görevlisi ödünç aldığımız kitapları cuma gününe kadar iade etmemizi hatırlattı.",
+      "exampleUz": "Kutubxona xodimi ijaraga olgan kitoblarimizni juma kunigacha qaytarishimiz kerakligini eslatdi.",
+      "exampleRu": "Сотрудник библиотеки напомнил нам вернуть взятые книги до пятницы.",
+      "topic": "Ko‘chirma va o‘zlashtirma gap (dolaylı anlatım: -dığını söyledi, -(y)acağını belirtti, -masını istedi)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_12_017",
+      "lemma": "tembihlemek",
+      "pos": "fiil",
+      "uz": "tayinlamoq, qattiq uqtirmoq",
+      "ru": "наказывать (наставлять), строго предупреждать",
+      "exampleTr": "Annem yola çıkmadan önce sıcak giyinmemi ve varınca hemen aramamı tembihledi.",
+      "exampleUz": "Onam yo‘lga chiqishimdan oldin issiq kiyinishimni va yetib borgach darhol qo‘ng‘iroq qilishimni tayinladi.",
+      "exampleRu": "Перед отъездом мама строго наказала мне тепло одеться и сразу позвонить по приезде.",
+      "topic": "Ko‘chirma va o‘zlashtirma gap (dolaylı anlatım: -dığını söyledi, -(y)acağını belirtti, -masını istedi)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_12_018",
+      "lemma": "emretmek",
+      "pos": "fiil",
+      "uz": "buyurmoq, amr qilmoq",
+      "ru": "приказывать",
+      "exampleTr": "Güvenlik amiri acil tatbikat sırasında herkesin binayı düzenli biçimde boşaltmasını emretti.",
+      "exampleUz": "Xavfsizlik boshlig‘i favqulodda mashg‘ulot chog‘ida hamma binoni tartibli tarzda bo‘shatishini buyurdi.",
+      "exampleRu": "Начальник охраны приказал всем организованно покинуть здание во время учебной тревоги.",
+      "topic": "Ko‘chirma va o‘zlashtirma gap (dolaylı anlatım: -dığını söyledi, -(y)acağını belirtti, -masını istedi)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_12_019",
+      "lemma": "söz vermek",
+      "pos": "fiil",
+      "uz": "va’da bermoq",
+      "ru": "давать слово, обещать",
+      "exampleTr": "Kardeşim bu dönem bütün derslerine düzenli çalışacağına babamıza söz verdi.",
+      "exampleUz": "Ukam bu semestrda barcha darslariga muntazam tayyorlanishiga dadamizga va’da berdi.",
+      "exampleRu": "Мой брат пообещал отцу, что в этом семестре будет регулярно готовиться ко всем урокам.",
+      "topic": "Ko‘chirma va o‘zlashtirma gap (dolaylı anlatım: -dığını söyledi, -(y)acağını belirtti, -masını istedi)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_12_020",
+      "lemma": "tahmin etmek",
+      "pos": "fiil",
+      "uz": "taxmin qilmoq, chamalamoq",
+      "ru": "предполагать, угадывать, прогнозировать",
+      "exampleTr": "Meteoroloji uzmanları hafta sonu hava sıcaklığının beş derece düşeceğini tahmin ediyor.",
+      "exampleUz": "Meteorologiya mutaxassislari dam olish kuni havo harorati besh darajaga pasayishini taxmin qilmoqda.",
+      "exampleRu": "Метеорологи прогнозируют, что в выходные температура воздуха опустится на пять градусов.",
+      "topic": "Ko‘chirma va o‘zlashtirma gap (dolaylı anlatım: -dığını söyledi, -(y)acağını belirtti, -masını istedi)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_12_021",
+      "lemma": "öngörmek",
+      "pos": "fiil",
+      "uz": "oldindan ko‘ra bilmoq, bashorat qilmoq",
+      "ru": "предвидеть, прогнозировать, предусматривать",
+      "exampleTr": "Rapor önümüzdeki beş yılda dijital eğitim sektörünün iki kat büyüyeceğini öngörüyor.",
+      "exampleUz": "Hisobot kelgusi besh yilda raqamli ta’lim sohasi ikki baravar o‘sishini bashorat qilmoqda.",
+      "exampleRu": "Отчёт прогнозирует, что в ближайшие пять лет сектор цифрового образования вырастет вдвое.",
+      "topic": "Ko‘chirma va o‘zlashtirma gap (dolaylı anlatım: -dığını söyledi, -(y)acağını belirtti, -masını istedi)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_12_022",
+      "lemma": "zannetmek",
+      "pos": "fiil",
+      "uz": "o‘ylamoq, gumon qilmoq",
+      "ru": "полагать, думать, ошибочно считать",
+      "exampleTr": "Toplantının saat onda başlayacağını zannettiğim için ofise yarım saat erken geldim.",
+      "exampleUz": "Yig‘ilish soat o‘nda boshlanadi deb o‘ylaganim uchun ofisga yarim soat erta keldim.",
+      "exampleRu": "Поскольку я думал, что встреча начнётся в десять часов, я пришёл в офис на полчаса раньше.",
+      "topic": "Ko‘chirma va o‘zlashtirma gap (dolaylı anlatım: -dığını söyledi, -(y)acağını belirtti, -masını istedi)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_12_023",
+      "lemma": "tavsiye etmek",
+      "pos": "fiil",
+      "uz": "maslahat bermoq, tavsiya qilmoq",
+      "ru": "советовать, рекомендовать",
+      "exampleTr": "Doktor bana günde en az iki litre su içmemi ve yürüyüş yapmamı tavsiye etti.",
+      "exampleUz": "Shifokor menga kuniga kamida ikki litr suv ichishimni va piyoda yurishimni tavsiya qildi.",
+      "exampleRu": "Врач посоветовал мне пить не менее двух литров воды в день и ходить пешком.",
+      "topic": "Ko‘chirma va o‘zlashtirma gap (dolaylı anlatım: -dığını söyledi, -(y)acağını belirtti, -masını istedi)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_12_024",
+      "lemma": "cevaplamak",
+      "pos": "fiil",
+      "uz": "javob bermoq",
+      "ru": "отвечать на вопрос",
+      "exampleTr": "Konuk profesör dinleyicilerin yönelttiği bütün soruları büyük bir sabırla cevapladı.",
+      "exampleUz": "Mehmon professor tinglovchilar bergan barcha savollarga katta sabr bilan javob berdi.",
+      "exampleRu": "Приглашённый профессор с большим терпением ответил на все вопросы слушателей.",
+      "topic": "Ko‘chirma va o‘zlashtirma gap (dolaylı anlatım: -dığını söyledi, -(y)acağını belirtti, -masını istedi)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_12_025",
+      "lemma": "fısıldamak",
+      "pos": "fiil",
+      "uz": "pichirlamoq, shivirlamoq",
+      "ru": "шептать",
+      "exampleTr": "Kütüphanede kimseyi rahatsız etmemek için yanındaki arkadaşına birazdan çıkacağını fısıldadı.",
+      "exampleUz": "Kutubxonada hech kimni bezovta qilmaslik uchun yonidagi do‘stiga birozdan so‘ng chiqishini pichirladi.",
+      "exampleRu": "Чтобы никому не мешать в библиотеке, он прошептал сидящему рядом другу, что скоро выйдет.",
+      "topic": "Ko‘chirma va o‘zlashtirma gap (dolaylı anlatım: -dığını söyledi, -(y)acağını belirtti, -masını istedi)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_12_026",
+      "lemma": "bağırmak",
+      "pos": "fiil",
+      "uz": "baqirmoq, qichqirmoq",
+      "ru": "кричать",
+      "exampleTr": "Görevli trenin hareket etmek üzere olduğunu duyurmak için peronda yüksek sesle bağırdı.",
+      "exampleUz": "Xodim poyezd jo‘nash arafasida ekanini bildirish uchun perronda baland ovozda baqirdi.",
+      "exampleRu": "Дежурный громко крикнул на перроне, чтобы предупредить, что поезд вот-вот отправится.",
+      "topic": "Ko‘chirma va o‘zlashtirma gap (dolaylı anlatım: -dığını söyledi, -(y)acağını belirtti, -masını istedi)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_12_027",
+      "lemma": "sözünü kesmek",
+      "pos": "deyim",
+      "uz": "gapini bo‘lmoq",
+      "ru": "перебивать кого-либо",
+      "exampleTr": "Başkalarının sözünü kesmeden dinlemek etkili bir iletişimin en temel kuralıdır.",
+      "exampleUz": "Boshqalarning gapini bo‘lmasdan tinglash samarali muloqotning eng asosiy qoidasidir.",
+      "exampleRu": "Слушать других, не перебивая, — самое главное правило эффективного общения.",
+      "topic": "Ko‘chirma va o‘zlashtirma gap (dolaylı anlatım: -dığını söyledi, -(y)acağını belirtti, -masını istedi)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_12_028",
+      "lemma": "alıntı",
+      "pos": "isim",
+      "uz": "iqtibos, ko‘chirma",
+      "ru": "цитата, выдержка",
+      "exampleTr": "Makalemde güvenilir kaynaklardan aldığım iki kısa alıntıya yer verdim.",
+      "exampleUz": "Maqolamda ishonchli manbalardan olgan ikkita qisqa iqtibosga o‘rin berdim.",
+      "exampleRu": "В своей статье я привёл две короткие цитаты из надёжных источников.",
+      "topic": "Ko‘chirma va o‘zlashtirma gap (dolaylı anlatım: -dığını söyledi, -(y)acağını belirtti, -masını istedi)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_12_029",
+      "lemma": "söylenti",
+      "pos": "isim",
+      "uz": "mish-mish, ovoza",
+      "ru": "слух, молва",
+      "exampleTr": "Resmî bir açıklama yapılmadan ortalıkta dolaşan söylentilere inanmamamız gerekir.",
+      "exampleUz": "Rasmiy bayonot berilmasdan atrofda tarqalgan mish-mishlarga ishonmasligimiz kerak.",
+      "exampleRu": "До официального заявления нам не следует верить слухам, которые ходят вокруг.",
+      "topic": "Ko‘chirma va o‘zlashtirma gap (dolaylı anlatım: -dığını söyledi, -(y)acağını belirtti, -masını istedi)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_12_030",
+      "lemma": "demeç",
+      "pos": "isim",
+      "uz": "bayonot, matbuotga berilgan rasmiy so‘z",
+      "ru": "официальное заявление (для прессы), интервью",
+      "exampleTr": "Bakan gazetecilere verdiği demeçte yeni burs programının ayrıntılarını paylaştı.",
+      "exampleUz": "Vazir jurnalistlarga bergan bayonotida yangi stipendiya dasturining tafsilotlarini ulashdi.",
+      "exampleRu": "В заявлении для журналистов министр поделился подробностями новой стипендиальной программы.",
+      "topic": "Ko‘chirma va o‘zlashtirma gap (dolaylı anlatım: -dığını söyledi, -(y)acağını belirtti, -masını istedi)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_12_031",
+      "lemma": "doğrudan anlatım",
+      "pos": "tamlama",
+      "uz": "ko‘chirma gap, bevosita bayon",
+      "ru": "прямая речь",
+      "exampleTr": "Bir kişinin sözlerini hiç değiştirmeden aktardığımızda doğrudan anlatım kullanmış oluruz.",
+      "exampleUz": "Biror kishining so‘zlarini hech o‘zgartirmasdan yetkazganimizda ko‘chirma gapdan foydalangan bo‘lamiz.",
+      "exampleRu": "Когда мы передаём слова человека без изменений, мы используем прямую речь.",
+      "topic": "Ko‘chirma va o‘zlashtirma gap (dolaylı anlatım: -dığını söyledi, -(y)acağını belirtti, -masını istedi)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_12_032",
+      "lemma": "dolaylı anlatım",
+      "pos": "tamlama",
+      "uz": "o‘zlashtirma gap, bilvosita bayon",
+      "ru": "косвенная речь",
+      "exampleTr": "Gazete haberlerinde ve akademik metinlerde dolaylı anlatım yapıları çok sık kullanılır.",
+      "exampleUz": "Gazeta xabarlari va akademik matnlarda o‘zlashtirma gap qoliplari juda tez-tez ishlatiladi.",
+      "exampleRu": "В газетных новостях и академических текстах очень часто используются конструкции косвенной речи.",
+      "topic": "Ko‘chirma va o‘zlashtirma gap (dolaylı anlatım: -dığını söyledi, -(y)acağını belirtti, -masını istedi)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_12_033",
+      "lemma": "tırnak işareti",
+      "pos": "tamlama",
+      "uz": "qo‘shtirnoq belgisi",
+      "ru": "кавычки",
+      "exampleTr": "Başkasından yapılan bire bir alıntılar yazıda mutlaka tırnak işareti içine alınır.",
+      "exampleUz": "Boshqa kishidan olingan aynan iqtiboslar yozuvda albatta qo‘shtirnoq ichiga olinadi.",
+      "exampleRu": "Дословные цитаты других людей на письме обязательно заключаются в кавычки.",
+      "topic": "Ko‘chirma va o‘zlashtirma gap (dolaylı anlatım: -dığını söyledi, -(y)acağını belirtti, -masını istedi)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_12_034",
+      "lemma": "söylediğine göre",
+      "pos": "ifade",
+      "uz": "uning aytishicha, so‘zlariga ko‘ra",
+      "ru": "по его/её словам, судя по тому, что он/она сказал(а)",
+      "exampleTr": "Komşumuzun söylediğine göre bu binadaki asansör bakımı yarın öğleden sonra bitecekmiş.",
+      "exampleUz": "Qo‘shnimizning aytishicha, bu binodagi lift ta’miri ertaga tushdan keyin tugarmish.",
+      "exampleRu": "По словам нашего соседа, техническое обслуживание лифта в этом здании закончится завтра после обеда.",
+      "topic": "Ko‘chirma va o‘zlashtirma gap (dolaylı anlatım: -dığını söyledi, -(y)acağını belirtti, -masını istedi)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_12_035",
+      "lemma": "söz konusu",
+      "pos": "ifade",
+      "uz": "gap borayotgan, muhokamadagi",
+      "ru": "упомянутый, рассматриваемый, о котором идёт речь",
+      "exampleTr": "Söz konusu değişikliğin yeni eğitim öğretim döneminde yürürlüğe gireceği bildirildi.",
+      "exampleUz": "Gap borayotgan o‘zgarish yangi o‘quv yilida kuchga kirishi ma’lum qilindi.",
+      "exampleRu": "Было сообщено, что рассматриваемое изменение вступит в силу в новом учебном году.",
+      "topic": "Ko‘chirma va o‘zlashtirma gap (dolaylı anlatım: -dığını söyledi, -(y)acağını belirtti, -masını istedi)",
+      "cefrLevel": "B1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_b1_12_1",
+      "front": "Dolaylı anlatım",
+      "ipa": "[do-lay-LI an-la-TIM]",
+      "partOfSpeech": "tamlama",
+      "backUz": "O‘zlashtirma gap, bilvosita bayon",
+      "backRu": "Косвенная речь",
+      "example": "Gazete haberlerinde resmî açıklamalar genellikle dolaylı anlatımla aktarılır.",
+      "exampleUz": "Gazeta xabarlarida rasmiy bayonotlar odatda o‘zlashtirma gap bilan yetkaziladi.",
+      "exampleRu": "В газетных новостях официальные заявления обычно передаются косвенной речью."
+    },
+    {
+      "id": "fc_tr_b1_12_2",
+      "front": "Doğrudan anlatım",
+      "ipa": "[do:-ru-DAN an-la-TIM]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Ko‘chirma gap, bevosita bayon",
+      "backRu": "Прямая речь",
+      "example": "Konuşmacının sözlerini değiştirmeden aktarmak için doğrudan anlatım kullandık.",
+      "exampleUz": "Ma’ruzachining so‘zlarini o‘zgartirmasdan yetkazish uchun ko‘chirma gapdan foydalandik.",
+      "exampleRu": "Чтобы передать слова докладчика без изменений, мы использовали прямую речь."
+    },
+    {
+      "id": "fc_tr_b1_12_3",
+      "front": "Demeç",
+      "ipa": "[de-MEÇ]",
+      "partOfSpeech": "isim",
+      "backUz": "Bayonot, matbuotga berilgan rasmiy so‘z",
+      "backRu": "Официальное заявление для прессы",
+      "example": "Bakan gazetecilere verdiği kısa demeçte yeni projenin takvimini açıkladı.",
+      "exampleUz": "Vazir jurnalistlarga bergan qisqa bayonotida yangi loyiha jadvalini e’lon qildi.",
+      "exampleRu": "В коротком заявлении для журналистов министр объявил график нового проекта."
+    },
+    {
+      "id": "fc_tr_b1_12_4",
+      "front": "Söylenti",
+      "ipa": "[söy-len-Tİ]",
+      "partOfSpeech": "isim",
+      "backUz": "Mish-mish, ovoza",
+      "backRu": "Слух, молва",
+      "example": "Resmî bir duyuru yapılmadan sosyal medyadaki söylentilere inanmamalıyız.",
+      "exampleUz": "Rasmiy e’lon berilmasdan ijtimoiy tarmoqlardagi mish-mishlarga ishonmasligimiz kerak.",
+      "exampleRu": "До официального объявления не следует верить слухам в социальных сетях."
+    },
+    {
+      "id": "fc_tr_b1_12_5",
+      "front": "Yalanlamak",
+      "ipa": "[ya-lan-la-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Rad etmoq, yolg‘onga chiqarmoq",
+      "backRu": "Опровергать",
+      "example": "Belediye sözcüsü metro hattının kapanacağı iddialarını kesin bir dille yalanladı.",
+      "exampleUz": "Hokimlik kotibi metro yo‘nalishi yopilishi haqidagi da’volarni qat’iy rad etdi.",
+      "exampleRu": "Пресс-секретарь муниципалитета решительно опроверг утверждения о закрытии ветки метро."
+    },
+    {
+      "id": "fc_tr_b1_12_6",
+      "front": "Doğrulamak",
+      "ipa": "[do:-ru-la-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "To‘g‘riligini tasdiqlamoq",
+      "backRu": "Подтверждать, удостоверять",
+      "example": "Yetkililer dijital arşiv hizmetinin kesintisiz devam edeceğini doğruladı.",
+      "exampleUz": "Mas’ullar raqamli arxiv xizmati uzluksiz davom etishini tasdiqladi.",
+      "exampleRu": "Представители подтвердили, что цифровой архив продолжит работать без перебоев."
+    },
+    {
+      "id": "fc_tr_b1_12_7",
+      "front": "İddia etmek",
+      "ipa": "[id-di-A: et-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Da’vo qilmoq, tasdiqlanmagan fikr bildirmoq («kibrlanmoq» emas!)",
+      "backRu": "Утверждать, заявлять (не «высокомерие»!)",
+      "example": "Bazı kaynaklar eski el yazmasının on altıncı yüzyıla ait olduğunu iddia ediyor.",
+      "exampleUz": "Ba’zi manbalar eski qo‘lyozmaning o‘n oltinchi asrga oid ekanini da’vo qilmoqda.",
+      "exampleRu": "Некоторые источники утверждают, что старинная рукопись относится к шестнадцатому веку."
+    },
+    {
+      "id": "fc_tr_b1_12_8",
+      "front": "Tembihlemek",
+      "ipa": "[tem-bih-le-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Qattiq tayinlamoq, oldindan uqtirmoq («urishmoq» emas!)",
+      "backRu": "Строго наказывать (наставлять), предупреждать заранее",
+      "example": "Yönetmen canlı yayında kimsenin sözünü kesmememizi özellikle tembihledi.",
+      "exampleUz": "Rejissyor jonli efirda hech kimning gapini bo‘lmasligimizni alohida tayinladi.",
+      "exampleRu": "Режиссёр особенно наказал нам не перебивать друг друга в прямом эфире."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_b1_12_m1",
+      "skillDomain": "reading",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Defne: Ozan, basın toplantısından az önce çıktın. Bakanlık yetkilileri yeni başvuru tarihi ve belgeler hakkında ne söyledi?",
+        "Ozan: ___"
+      ],
+      "difficulty": "medium",
+      "text": "Muxbir Ozanning javobida ham kelasi zamon (-(y)acağını), ham talab/eslatma (-masını) to‘g‘ri qo‘llangan eng tabiiy variantni tanlang:",
+      "textRu": "Выберите реплику корреспондента, в которой верно использованы и будущее время (-(y)acağını), и передача требования (-masını):",
+      "options": [
+        "Yetkililer başvuruların pazartesi başlayacağını duyurdu ve adayların tüm belgeleri cuma akşamına kadar yüklemesini hatırlattı.",
+        "Yetkililer başvuruların pazartesi başladığını duyurdu ve adayların tüm belgeleri cuma akşamına kadar yüklediğini hatırlattı.",
+        "Yetkililer başvurular pazartesi başlayacak yalanladı ve adayların tüm belgeleri cuma akşamına kadar yükleyeceğini emretti.",
+        "Yetkililer başvuruların pazartesi başlamasını doğruladı ve adaylara tüm belgeleri cuma akşamına kadar yüklemeklerini tembihledi."
+      ],
+      "correctIndex": 0,
+      "explanation": "Kelasi zamondagi e’lon uchun «başlayacağını duyurdu», nomzodlarga talabni eslatish uchun esa «yüklemesini hatırlattı» to‘liq to‘g‘ri.",
+      "explanationRu": "Для объявления о будущем — «başlayacağını duyurdu», для напоминания о требовании — «yüklemesini hatırlattı».",
+      "explanations": [
+        "To‘g‘ri! «başlayacağını duyurdu» (kelasi zamon) va «yüklemesini hatırlattı» (talab/eslatma) mukammal mos.",
+        "«başladığını» o‘tgan zamonni bildiradi, «yüklediğini hatırlattı» esa yuklashni talab qilish emas, allaqachon yuklaganini eslatish ma’nosini berib qoladi.",
+        "«başlayacak yalanladı» sintaktik xato, «emretti» bilan «-acağını» emas «-masını» ishlatiladi.",
+        "«yüklemeklerini» noto‘g‘ri («-mek» egalik olmaydi!), dushanba kuni boshlanishi esa «başlayacağını» bo‘lishi kerak."
+      ]
+    },
+    {
+      "id": "q_tr_b1_12_m2",
+      "skillDomain": "reading",
+      "questionType": "sentence_order",
+      "difficulty": "medium",
+      "text": "So‘zlarni to‘g‘ri turkcha tartibda joylashtiring («Matbuot kotibi ijtimoiy tarmoqlardagi mish-mishlar asossiz ekanini e’lon qildi»):",
+      "textRu": "Расставьте слова в правильном порядке («Пресс-секретарь объявил, что слухи в соцсетях беспочвенны»):",
+      "orderedTokens": [
+        "Basın",
+        "sözcüsü",
+        "sosyal",
+        "medyadaki",
+        "söylentilerin",
+        "asılsız",
+        "olduğunu",
+        "açıkladı"
+      ],
+      "acceptedAnswers": [
+        "Basın sözcüsü sosyal medyadaki söylentilerin asılsız olduğunu açıkladı",
+        "Basın sözcüsü sosyal medyadaki söylentilerin asılsız olduğunu açıkladı."
+      ],
+      "explanation": "Ega («Basın sözcüsü») boshida, o‘zlashtirilgan qism («sosyal medyadaki söylentilerin asılsız olduğunu») o‘rtada va bayonot fe’li («açıkladı») eng oxirida keladi.",
+      "explanationRu": "Подлежащее «Basın sözcüsü» стоит в начале, косвенный оборот «sosyal medyadaki söylentilerin asılsız olduğunu» в середине, а глагол «açıkladı» в конце.",
+      "wrongFeedback": "«Basın sözcüsü» boshida, «asılsız olduğunu» birikmasi kesimdan oldin va «açıkladı» eng oxirida turadi.",
+      "wrongFeedbackRu": "Поставьте «Basın sözcüsü» в начало, «asılsız olduğunu» перед сказуемым, а «açıkladı» — в самый конец."
+    },
+    {
+      "id": "q_tr_b1_12_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "«Annem yola çıkmadan önce sıkı giyinmemi tembihledi; bazı komşular ise yarın kar yağacağını iddia ediyor» gapidagi «tembihledi» va «iddia ediyor» fe’llarining aniq ma’nosi qaysi?",
+      "textRu": "Что точно означают глаголы «tembihledi» и «iddia ediyor» в этом предложении?",
+      "options": [
+        "tembihledi = qattiq urishib hayfsan berdi; iddia ediyor = kibrlanib maqtanyapti",
+        "tembihledi = qattiq tayinladi / oldindan uqtirdi; iddia ediyor = da’vo qilyapti / tasdiqlanmagan fikr bildiryapti",
+        "tembihledi = rad etdi; iddia ediyor = sir saqlayapti",
+        "tembihledi = pichirladi; iddia ediyor = iqror bo‘lyapti"
+      ],
+      "correctIndex": 1,
+      "explanation": "Turk tilida «tembihlemek» — g‘amxo‘rlik yoki qat’iyat bilan oldindan tayinlab qo‘ymoq; «iddia etmek» esa — biror fikrni da’vo qilib ilgari surmoq.",
+      "explanationRu": "В турецком «tembihlemek» — заранее строго наказать/наставить, а «iddia etmek» — утверждать/заявлять.",
+      "explanations": [
+        "Bu ikkalasi ham o‘zbekcha yalancı eş değer tuzog‘i (urishmoq = «azarlamak», kibr = «kibir»).",
+        "To‘g‘ri! «tembihledi» = tayinladi/uqtirdi, «iddia ediyor» = da’vo qilyapti.",
+        "Rad etmoq — «yalanlamak / reddetmek».",
+        "Pichirlamoq — «fısıldamak», iqror bo‘lmoq — «itiraf etmek»."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_b1_12_reinf",
+    "skillDomain": "reading",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Rahbar: \"Yangi loyiha dushanba kuni boshlanadi, barcha hisobotlarni juma oqshomigacha yuboring.\" dedi» ko‘chirma gapini eng to‘g‘ri o‘zlashtirma gapga («dolaylı anlatım») aylantiring:",
+    "textRu": "Закрепление: преобразуйте прямую речь «Müdür: \"Yeni proje pazartesi günü başlayacak, bütün raporları cuma akşamına kadar gönderin.\" dedi» в верную косвенную речь:",
+    "options": [
+      "Müdür yeni projenin pazartesi günü başladığını belirtti ve bütün raporları cuma akşamına kadar gönderdiğimizi istedi.",
+      "Müdür yeni projenin pazartesi günü başlayacağını belirtti ve bütün raporları cuma akşamına kadar göndermemizi istedi.",
+      "Müdür yeni proje pazartesi günü başlayacak söyledi ve bütün raporları cuma akşamına kadar göndermekimizi hatırlattı.",
+      "Müdür yeni projenin pazartesi günü başlamasını belirtti ve bütün raporları cuma akşamına kadar göndereceğimizi emretti."
+    ],
+    "correctIndex": 1,
+    "explanation": "Kelasi zamon «başlayacak» → «başlayacağını belirtti», buyruq «gönderin» → «göndermemizi istedi» shaklida to‘g‘ri o‘zlashtiriladi.",
+    "explanationRu": "Будущее «başlayacak» → «başlayacağını belirtti», повелительное «gönderin» → «göndermemizi istedi».",
+    "explanations": [
+      "«başladığını» o‘tgan zamonni, «gönderdiğimizi» esa allaqachon yuborganimizni bildiradi — ikkalasi ham xato.",
+      "To‘g‘ri! Kelasi zamon uchun «başlayacağını», buyruq uchun esa «göndermemizi istedi» to‘liq aniq.",
+      "«başlayacak söyledi» va «göndermekimizi» grammatik jihatdan noto‘g‘ri.",
+      "Qoliplar o‘rni almashib qolgan: bayonot kelasi zamon («başlayacağını»), buyruq esa «-mamızı» bo‘lishi shart."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "iddia etmek",
+      "turkishMeaningUz": "da’vo qilmoq, tasdiqlanmagan fikrni ilgari surmoq",
+      "turkishMeaningRu": "утверждать, заявлять (нейтральный журналистский глагол)",
+      "uzbekLookalike": "iddao (iddao qilmoq)",
+      "uzbekMeaning": "kibr, dimog‘dorlik, o‘zini katta tutish (TR: kibir / böbürlenme)",
+      "exampleTr": "Bazı kaynaklar eski el yazmasının on altıncı yüzyıla ait olduğunu iddia ediyor."
+    },
+    {
+      "turkish": "tembihlemek",
+      "turkishMeaningUz": "qattiq tayinlamoq, oldindan uqtirib ogohlantirmoq",
+      "turkishMeaningRu": "строго наказывать (наставлять), заранее предупреждать",
+      "uzbekLookalike": "tanbeh bermoq",
+      "uzbekMeaning": "xato uchun urishmoq, koyimoq, hayfsan bermoq (TR: azarlamak / kınamak)",
+      "exampleTr": "Annem yola çıkmadan önce sıcak giyinmemi ve varınca hemen aramamı tembihledi."
+    }
+  ],
+  "coversAuditGaps": [
+    "Direct speech (doğrudan anlatım with tırnak işareti + demek) vs indirect speech (dolaylı anlatım) transformation rules across tenses and sentence moods",
+    "Complete indirect speech triad: -dığını (past/present statements), -(y)acağını (future/predictions), olduğunu (nominal predicates), and -masını / -mamasını (imperatives, requests, advice)",
+    "Journalistic reporting verbs and Uzbek L1 false friends in reporting discourse (iddia etmek ≠ kibir; tembihlemek ≠ azarlamak)"
+  ],
+  "culturalNoteUz": "Turkiya ommaviy axborot vositalarida rasmiy bayonotlar («demeç») va yangilik xabarlari qat’iy «dolaylı anlatım» me’yori bilan yoziladi: manbani aniq ko‘rsatish («bakanlık sözcüsü ... duyurdu», «uzmanlar ... öngörüyor») va tasdiqlanmagan xabarni «iddia ediliyor» yoki «söylediğine göre» orqali ajratish kasbiy jurnalistikaning asosiy talabidir.",
+  "culturalNoteRu": "В турецких СМИ официальные заявления («demeç») и новостные сводки строго следуют нормам «dolaylı anlatım»: чёткое указание источника («sözcü duyurdu», «uzmanlar öngörüyor») и отделение неподтверждённых версий через «iddia ediliyor» или «söylediğine göre» считаются стандартом журналистской этики.",
+  "reviewStatus": "published"
+}

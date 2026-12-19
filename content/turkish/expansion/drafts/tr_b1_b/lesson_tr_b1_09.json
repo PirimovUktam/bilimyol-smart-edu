@@ -1,0 +1,1068 @@
+{
+  "id": "lesson_tr_b1_09",
+  "skillId": "skill_tr_grammar",
+  "skillDomain": "grammar",
+  "cefrLevel": "B1",
+  "estimatedMinutes": 25,
+  "episodeTitle": "9-qism · Universitet kutubxonasida tadqiqot: barcha sifatdoshlar tizimi",
+  "title": "Barcha sifatdoshlar tizimi (sıfat-fiiller: -(y)an, -dık, -(y)acak, -mış, -r/-maz)",
+  "titleRu": "Полная система причастий (sıfat-fiiller: -(y)an, -dık, -(y)acak, -mış, -r/-maz)",
+  "summary": "Turk tilidagi beshta asosiy sifatdosh qo‘shimchasi (-(y)an, -dık+egalik, -(y)acak, -mış, -r/-maz), o‘zbekcha «-gan» ning ikkiga ajralishi, sifatdoshdan yasalgan ot/sifatlar va «izleyici» yalancı eş değeri.",
+  "summaryRu": "Пять основных причастных аффиксов турецкого языка (-(y)an, -dık+притяжательность, -(y)acak, -mış, -r/-maz), разграничение узбекского «-gan» на субъектное и объектное причастия, лексикализация причастий и ложный друг «izleyici».",
+  "canDoUz": "O‘zbek tilidagi bitta «-gan» o‘rniga turk tilida ega sifatdoshi -(y)an va obyekt sifatdoshi -dık+egalikni xatosiz ajrata olaman, kelajak (-(y)acak), natija (-mış) va doimiy xususiyat (-r/-maz) sifatdoshlari bilan akademik matn tuza olaman.",
+  "canDoRu": "Могу безошибочно различать субъектное причастие -(y)an и объектное -dık с притяжательностью, а также свободно употреблять формы -(y)acak, -mış и -r/-maz в академической и повседневной речи.",
+  "sceneVisualId": "scene_library_research",
+  "sceneVisualAltUz": "Universitet kutubxonasida talabalar va tadqiqotchilar arxiv hujjatlari va raqamli maqolalarni tahlil qilmoqda.",
+  "sceneVisualAltRu": "Студенты и исследователи в университетской библиотеке изучают архивные документы и цифровые статьи.",
+  "hookUz": "O‘zbek tilida «kitobni o‘qigan talaba» ham, «men o‘qigan kitob» ham bitta «-gan» bilan yasaladi. Turk tilida esa ular mutlaqo boshqa qo‘shimcha oladi: «kitabı okuyan öğrenci» vs «okuduğum kitap»! Bu darsda barcha 5 turkcha sifatdoshni yagona aniq tizimga keltiramiz.",
+  "hookRu": "В узбекском языке один аффикс «-gan» обслуживает и субъект, и объект, а в турецком система устроена строже: «kitabı okuyan öğrenci» vs «okuduğum kitap»! Соберём все 5 причастных моделей турецкого языка в единую систему.",
+  "dialogueAudioId": "audio_tr_b1_09",
+  "dialogueLines": [
+    {
+      "speaker": "Deniz",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Mert, Elif, yaklaşan sempozyum için arşivde aradığımız eski dergileri sonunda buldum! İnanılmaz belgeler çıktı.",
+      "uz": "Mert, Elif, yaqinlashayotgan simpozium uchun arxivda izlayotgan eski jurnallarimizni nihoyat topdim! Aql bovar qilmas hujjatlar chiqdi.",
+      "ru": "Мерт, Элиф, я наконец нашла старые журналы, которые мы искали в архиве для предстоящего симпозиума! Попались невероятные документы."
+    },
+    {
+      "speaker": "Mert",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Harika haber Deniz! Geçen hafta kütüphane yöneticisinin bahsettiği koleksiyon mu bu, yoksa bugüne kadar duyulmadık başka sayılar mı?",
+      "uz": "Ajoyib xabar, Deniz! Bu o‘tgan hafta kutubxona rahbari tilga olgan to‘plammi yoki bugungacha eshitilmagan boshqa sonlarmi?",
+      "ru": "Отличная новость, Дениз! Это та коллекция, о которой на прошлой неделе говорил директор библиотеки, или другие, ранее неслыханные номера?"
+    },
+    {
+      "speaker": "Elif",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Bakın, burada yüz yıl önce tanınmış bir eğitimcinin kaleme aldığı makale var. Alışılmış ders kitaplarının dışında çok özgün öneriler sunmuş.",
+      "uz": "Qaranglar, bu yerda yuz yil avval taniqli bir pedagog qalamiga mansub maqola bor. Odatiy darsliklardan tashqarida juda o‘ziga xos takliflar beribdi.",
+      "ru": "Смотрите, здесь статья, написанная известным педагогом сто лет назад. Он предложил очень оригинальные идеи, выходящие за рамки привычных учебников."
+    },
+    {
+      "speaker": "Deniz",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Arşivde çalışan uzmanlar bu kırılgan sayfaları dijital ortama aktarmış. Böylece gelecekte araştırma yapacak okuyucular da belgeleri kolayca inceleyebilecek.",
+      "uz": "Arxivda ishlaydigan mutaxassislar bu mo‘rt sahifalarni raqamli muhitga o‘tkazibdi. Shu tariqa kelajakda tadqiqot qiladigan kitobxonlar ham hujjatlarni osongina o‘rgana oladi.",
+      "ru": "Специалисты, работающие в архиве, перевели эти хрупкие страницы в цифровой формат. Так и будущие читатели-исследователи смогут легко изучать документы."
+    },
+    {
+      "speaker": "Mert",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Dijitalleşme gerçekten kaçınılmaz bir gelişme. Peki yarın sunacağımız bölümde hangi verileri öne çıkarmalıyız?",
+      "uz": "Raqamlashtirish rostdan ham muqarrar taraqqiyot. Xo‘sh, ertaga taqdim etadigan qismimizda qaysi ma’lumotlarni oldinga chiqarishimiz kerak?",
+      "ru": "Цифровизация — действительно неизбежное развитие. А какие данные нам стоит выделить в части, которую мы представим завтра?"
+    },
+    {
+      "speaker": "Elif",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Bence anlaşılmaz uzun tablolar göstermek yerine, salondaki katılımcıların ve izleyicilerin dikkatini çekecek görsel örnekler kullanalım.",
+      "uz": "Menimcha tushunarsiz uzun jadvallarni ko‘rsatish o‘rniga zaldagi ishtirokchilar va tomoshabinlarning e’tiborini tortadigan vizual misollardan foydalanaylik.",
+      "ru": "По-моему, вместо непонятных длинных таблиц давайте используем визуальные примеры, которые привлекут внимание участников и зрителей в зале."
+    },
+    {
+      "speaker": "Deniz",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok doğru! Hocamız da iyi hazırlanmış bir sunumda aranan en temel niteliğin açık ve güvenilir kaynaklara dayanmak olduğunu hatırlatmıştı.",
+      "uz": "Juda to‘g‘ri! Ustozimiz ham yaxshi tayyorlangan taqdimotda talab qilinadigan eng asosiy sifat aniq va ishonchli manbalarga tayanish ekanini eslatgan edi.",
+      "ru": "Очень верно! Наш преподаватель тоже напоминал, что главное качество хорошо подготовленной презентации — опора на ясные и надёжные источники."
+    },
+    {
+      "speaker": "Mert",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "O hâlde yapılacaklar listemizi güncelleyelim. Eğer beklenmedik bir teknik aksaklık yaşanırsa yedek dosyamız da hazır bulunsun.",
+      "uz": "Unday bo‘lsa bajariladigan ishlar ro‘yxatimizni yangilaylik. Agar kutilmagan texnik nosozlik yuz bersa, zaxira faylimiz ham tayyor tursin.",
+      "ru": "Тогда давайте обновим наш список задач. Если случится неожиданная техническая неполадка, пусть у нас будет готов резервный файл."
+    },
+    {
+      "speaker": "Elif",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Merak etmeyin, dün akşam güncellediğim sunum dosyasını hem buluta hem belleğe kaydettim. Akşama kadar çalışacaksak biraz hafif yiyecek de alalım mı?",
+      "uz": "Xavotir olmanglar, kecha oqshom yangilagan taqdimot faylimni ham bulutga, ham fleshkaga saqlab qo‘ydim. Kechgacha ishlaydigan bo‘lsak, biroz yengil yegulik ham olaylikmi?",
+      "ru": "Не волнуйтесь, презентацию, которую я обновила вчера вечером, я сохранила и в облаке, и на флешке. Если будем работать до вечера, может, возьмём немного лёгкой еды?"
+    },
+    {
+      "speaker": "Deniz",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Süper fikir! Tükenmez enerjimiz ve aramızdaki bu sarsılmaz iş birliğiyle yarın unutulmaz bir sunum yapacağız.",
+      "uz": "Zo‘r fikr! Bitmas-tuganmas g‘ayratimiz va o‘rtamizdagi bu mustahkam hamkorlik bilan ertaga unutilmas taqdimot qilamiz.",
+      "ru": "Отличная идея! С нашей неиссякаемой энергией и таким нерушимым сотрудничеством завтра мы сделаем незабываемую презентацию."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_b1_09_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Kutubxonadagi suhbatga ko‘ra ularning ustozi yaxshi tayyorlangan taqdimotdagi eng asosiy sifat (nitelik) nima ekanini eslatgan?",
+    "textRu": "Какое главное качество хорошо подготовленной презентации напомнил их преподаватель согласно диалогу в библиотеке?",
+    "options": [
+      "Taqdimotda iloji boricha ko‘proq uzun statistik jadvallar qo‘yish",
+      "Aniq va ishonchli manbalarga tayanish",
+      "Faqat bosma qog‘oz nusxalardan foydalanish",
+      "Taqdimot vaqtini ikki barobar uzaytirish"
+    ],
+    "correctIndex": 1,
+    "explanation": "Deniz «Hocamız da iyi hazırlanmış bir sunumda aranan en temel niteliğin açık ve güvenilir kaynaklara dayanmak olduğunu hatırlatmıştı» deydi.",
+    "explanationRu": "Дениз говорит, что преподаватель напоминал: главное качество хорошей презентации — опора на ясные и надёжные источники («açık ve güvenilir kaynaklara dayanmak»).",
+    "explanations": [
+      "Elif aksincha tushunarsiz uzun jadvallar o‘rniga vizual misollar ishlatishni taklif qildi.",
+      "To‘g‘ri! Ustoz aniq va ishonchli manbalarga tayanishni eng asosiy «nitelik» sifatida ta’kidlagan.",
+      "Mutaxassislar hujjatlarni raqamlashtirgan, Elif esa faylni bulut va fleshkaga saqlagan.",
+      "Dialogda taqdimot davomiyligini uzaytirish haqida gap yo‘q."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Sıfat-fiiller · 5 oltin qo‘shimcha",
+      "badgeRu": "Причастия (Sıfat-fiiller) · 5 моделей",
+      "title": "Turk tilidagi barcha sifatdoshlar bir tizimda",
+      "titleRu": "Вся система турецких причастий в одной схеме",
+      "turkishText": "-(y)an (özne)  ·  -dık + iyelik (nesne)  ·  -(y)acak (gelecek)  ·  -mış (sonuç)  ·  -r/-maz (kalıcı özellik)",
+      "pronunciation": "[a-ra-YAN · a-ra-dı-IM · a-ra-ya-CAK · ha-zır-lan-MIŞ · u-nu-tul-MAZ]",
+      "uzExplanation": "Sifatdosh (sıfat-fiil) — fe’lni sifatga aylantirib ot oldida aniqlovchi yasovchi qo‘shimchadir. B1 darajasida barcha 5 asosiy guruhni farqlash sizga uzun va aniq akademik gaplarni o‘qish hamda tuzish imkonini beradi.",
+      "ruExplanation": "Причастие (sıfat-fiil) превращает глагол в определение перед существительным. Владение всеми 5 группами на уровне B1 открывает доступ к точному академическому и деловому чтению и письму."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Eng muhim juftlik · -(y)an vs -dık",
+      "badgeRu": "Главная пара · -(y)an vs -dık",
+      "title": "Ega sifatdoshi -(y)an va Obyekt sifatdoshi -dık + egalik",
+      "titleRu": "Субъектное -(y)an и объектное -dık + притяжательность",
+      "turkishText": "Makaleyi okuyan öğrenci (özne)  |  Öğrencinin okuduğu makale (nesne)",
+      "pronunciation": "[-an/-en  vs  -dı-IM / -dı-IN / -dı-I / -dı-ı-MIZ / -dı-ı-NIZ / -dık-la-RI]",
+      "uzExplanation": "1) Aniqlanayotgan ot harakatni BAJARUVCHI (ega) bo‘lsa → «-(y)an / -(y)en»: «seminerde konuşan uzman», «yaklaşan sınav». 2) Aniqlanayotgan ot harakatning OBYEKTI (yoki o‘rni/vaqti) bo‘lsa → «-dık/-dik/-duk/-dük» (yoki -tık) + bajaruvchi egalik qo‘shimchasi (k → ğ): «aldığım tavsiye», «incelediğimiz belge»!",
+      "ruExplanation": "Если определяемое существительное — субъект действия, ставьте «-(y)an» (konuşan uzman). Если оно объект, место или время действия — «-dık» + притяжательный аффикс субъекта (aldığım tavsiye, incelediğimiz belge)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Kelajak va natija · -(y)acak va -mış",
+      "badgeRu": "Будущее и результат · -(y)acak и -mış",
+      "title": "-(y)acak (kelajak + otlashish) va -mış (tugallangan holat)",
+      "titleRu": "-(y)acak (будущее и субстантивация) и -mış (завершённость)",
+      "turkishText": "yarın yapılacak toplantı · okuyacağımız makale · yiyecek / yapılacaklar  |  iyi hazırlanmış sunum · gelişmiş · tanınmış",
+      "pronunciation": "[ya-pı-la-CAK · o-ku-ya-ca-ı-MIZ · ya-pı-la-cak-LAR · ge-liş-MİŞ]",
+      "uzExplanation": "«-(y)acak / -(y)ecek» kelajakdagi sifatdosh bo‘lib, ham ega («yarın yapılacak toplantı»), ham egalik bilan obyekt («sunacağımız veri») vazifasida keladi; ko‘p so‘zlar otlashgan: «yiyecek», «giyecek», «gelecek», «yapılacaklar». «-mış/-miş» esa tugallangan natija sifatini beradi: «tanınmış yazar», «alışılmış düzen», «geçmiş».",
+      "ruExplanation": "«-(y)acak» образует причастия будущего (как субъектные, так и объектные с притяжательностью) и существительные (yiyecek, giyecek, yapılacaklar). «-mış» описывает завершённый признак (gelişmiş, tanınmış, alışılmış)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Doimiy belgi · -r / -maz va qotib qolgan sifatdoshlar",
+      "badgeRu": "Постоянный признак · -r/-maz и лексикализованные формы",
+      "title": "Doimiy xususiyat (-r/-maz) va lug‘atlashgan sifatdoshlar",
+      "titleRu": "Постоянные признаки (-r/-maz) и устойчивые причастия",
+      "turkishText": "güvenilir · inanılmaz · kaçınılmaz · dayanılmaz · anlaşılmaz · görünmez · değişmez · tükenmez · sarsılmaz · beklenmedik · tanıdık",
+      "pronunciation": "[ka-çı-nıl-MAZ · sar-sıl-MAZ · bek-LEN-me-dik · du-YUL-ma-dık]",
+      "uzExplanation": "«-r / -ar / -ır» va inkor «-maz / -mez» doimiy yoki imkonsiz belgini yasaydi: «güvenilir kaynak» (ishonchli manba), «kaçınılmaz sonuç» (muqarrar natija), «sarsılmaz güven» (bukilmas ishonch). Ayrim «-dık» shakllari ham egaliksiz mustaqil sifatga aylangan: «tanıdık», «bilindik», «beklenmedik», «duyulmadık».",
+      "ruExplanation": "«-r/-maz» выражает постоянный или невозможный признак (güvenilir, kaçınılmaz, sarsılmaz, tükenmez). Часть форм на «-dık» закрепилась как самостоятельные прилагательные без притяжательности: tanıdık, bilindik, beklenmedik, duyulmadık."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · #1 B1 xatosi!",
+      "badgeRu": "Узбекский ↔ Турецкий · Главная ошибка B1!",
+      "title": "O‘zbekcha bitta «-gan» turk tilida IKKIGA bo‘linadi!",
+      "titleRu": "Один узбекский аффикс «-gan» делится в турецком на ДВА!",
+      "turkishText": "Dün gelen uzman  |  Dün okuduğum kitap",
+      "pronunciation": "«Men o‘qigan kitob» = «okuduğum kitap» ✅  («okuyan kitap» ❌!)",
+      "uzExplanation": "O‘zbek tilida «kitobni o‘qigan kishi» va «men o‘qigan kitob» ikkalasi ham «-gan» bilan yasalgani uchun talabalar turkchada «benim okuyan kitap» yoki «dün alan sözlük» deb qo‘pol xato qilishadi! Qoida oddiy: kitob o‘zi o‘qimaydi (u obyekt!), demak DOIM «okuduğum kitap», «satın aldığım sözlük» bo‘ladi!",
+      "ruExplanation": "Поскольку в узбекском «-gan» используется и для субъекта, и для объекта, студенты часто ошибаются («okuyan kitap»). Книга сама не читает — она объект, поэтому обязательно «okuduğum kitap», «satın aldığım sözlük»!",
+      "wrongUzbekTransfer": "Dün kütüphanede okuyan kitap ve uzmandan alan tavsiyeler çok faydalı oldu. (❌)",
+      "naturalTurkish": "Dün kütüphanede okuduğum kitap ve uzmandan aldığım tavsiyeler çok faydalı oldu."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Kutubxona va media!",
+      "badgeRu": "Ложный друг · Зритель, а НЕ «искатель»!",
+      "title": "izleyici ≠ «izlovchi (qidiruvchi)»! (izleyici = tomoshabin)",
+      "titleRu": "izleyici — зритель/наблюдатель, а НЕ «искатель»!",
+      "turkishText": "salondaki izleyiciler  |  film izlemek  |  bilgi aramak / araştırmacı",
+      "pronunciation": "[iz-le-yi-Cİ = tomoshabin, kuzatuvchi  ·  a-ra-MAK = izlamoq]",
+      "uzExplanation": "O‘zbek tilida «izlamoq» — qidirmoq, «izlovchi» — qidiruvchi degani. Turk tilida esa «izlemek» — tomosha qilmoq, kuzatmoq («belgesel izlemek», «dersi izlemek»), «izleyici» esa — tomoshabin yoki kuzatuvchi! O‘zbekcha «izlamoq / qidirmoq» uchun turk tilida «aramak» («kütüphanede kaynak aramak»), tadqiqotchi uchun esa «araştırmacı» ishlatiladi!",
+      "ruExplanation": "В узбекском «izlamoq» — искать, но в турецком «izlemek» означает «смотреть, наблюдать» («film izlemek»), а «izleyici» — зритель или аудитория! Для значения «искать» в турецком используется «aramak».",
+      "wrongUzbekTransfer": "Kütüphanede eski kitapları izliyorum çünkü ben bir bilgi izleyicisiyim. (❌)",
+      "naturalTurkish": "Kütüphanede eski kitapları arıyorum; belgesel sunumumuz ise salondaki bütün izleyicileri çok etkiledi."
+    }
+  ],
+  "grammarLab": {
+    "title": "Sifatdosh yasash zanjiri: bekle → beklen → beklenme → beklenmedik",
+    "titleRu": "Цепочка образования причастия: bekle → beklen → beklenme → beklenmedik",
+    "root": "bekle",
+    "rootMeaningUz": "kutmoq",
+    "rootMeaningRu": "ждать, ожидать",
+    "harmonyType": "2-way + 4-way",
+    "chain": [
+      {
+        "suffix": "-n",
+        "surfaceForm": "beklen",
+        "triggerVowel": "e (unli bilan tugagan)",
+        "ruleNoteUz": "Unli bilan tugagan «bekle-» fe’liga majhul nisbat (passive) qo‘shimchasi «-n» ulanadi.",
+        "ruleNoteRu": "К основе на гласную «bekle-» присоединяется показатель страдательного залога «-n».",
+        "meaningUz": "kutilmoq",
+        "meaningRu": "ожидаться"
+      },
+      {
+        "suffix": "-me",
+        "surfaceForm": "beklenme",
+        "triggerVowel": "e (ince)",
+        "ruleNoteUz": "Ingichka «e» unlisidan keyin fe’l inkori «-me» shaklida qo‘shiladi.",
+        "ruleNoteRu": "После мягкой гласной «e» отрицание принимает форму «-me».",
+        "meaningUz": "kutilmaslik",
+        "meaningRu": "не ожидаться"
+      },
+      {
+        "suffix": "-dik",
+        "surfaceForm": "beklenmedik",
+        "triggerVowel": "e (ince, düz)",
+        "ruleNoteUz": "«-dik» sifatdoshi qo‘shilib lug‘atlashgan sifat — «kutilmagan» so‘zini hosil qiladi.",
+        "ruleNoteRu": "Причастный аффикс «-dik» образует устойчивое прилагательное «неожиданный».",
+        "meaningUz": "kutilmagan, tasodifiy",
+        "meaningRu": "неожиданный, непредвиденный"
+      }
+    ],
+    "challengePromptUz": "«Kecha kutubxonada men o‘qigan maqola menga yangi nuqtayi nazar berdi» gapida qaysi sifatdosh to‘g‘ri?",
+    "challengePromptRu": "Какое причастие верно в предложении «Статья, которую я вчера прочитал в библиотеке, дала мне новый взгляд»?",
+    "challengeStem": "Dün kütüphanede ___ makale bana yepyeni bir bakış açısı kazandırdı. (okumak, ben)",
+    "challengeOptions": [
+      "okuyan",
+      "okuduğum",
+      "okudukum",
+      "okuyacağım"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "«makale» harakatning obyekti bo‘lgani uchun «-(y)an» emas, «-duk» + 1-shaxs egalik «-um» (k → ğ) qo‘yiladi: «okuduğum makale».",
+    "explanationRu": "Статья — объект действия (прошедшее время, 1-е лицо), поэтому нужно объектное причастие с озвончением k → ğ: «okuduğum»."
+  },
+  "speaking": {
+    "scenario": "Universitet kutubxonasida yoki seminarda o‘qigan manbalar va bo‘lajak taqdimot haqida ma’lumot berish",
+    "scenarioRu": "Рассказ о прочитанных источниках и предстоящей презентации в университетской библиотеке",
+    "targetPhrase": "Arşivde çalışan uzmanların önerdiği belgeler, yarın yapacağımız sunumun en güvenilir ve unutulmaz kaynakları oldu.",
+    "pronunciationGuide": "[ar-şiv-DE ça-lı-ŞAN uz-man-la-RIN ö-ner-di-Yİ bel-ge-LER · YA-rın ya-pa-ca-ı-MIZ su-nu-MUN en gü-ve-ni-LİR ve u-nu-tul-MAZ kay-nak-la-RI ol-DU]",
+    "meaningUz": "Arxivda ishlaydigan mutaxassislar tavsiya etgan hujjatlar ertaga qiladigan taqdimotimizning eng ishonchli va unutilmas manbalari bo‘ldi.",
+    "meaningRu": "Документы, рекомендованные специалистами архива, стали самыми надёжными и незабываемыми источниками для нашей завтрашней презентации.",
+    "roleplayPromptTr": "Yaklaşan sempozyum için kütüphanede nasıl bir araştırma yaptınız? Sunumda hangi niteliklere dikkat ediyorsunuz?",
+    "roleplayPromptUz": "Yaqinlashayotgan simpozium uchun kutubxonada qanday tadqiqot o‘tkazdingiz? Taqdimotda qaysi xususiyatlarga e’tibor beryapsiz?",
+    "roleplayPromptRu": "Какое исследование вы провели в библиотеке к предстоящему симпозиуму? На какие качества обращаете внимание в презентации?",
+    "modelReplies": [
+      "Geçmişte tanınmış yazarların yayımladığı eski dergileri taradık; okuyuculara ve izleyicilere alışılmış bilgilerin dışında beklenmedik bulgular sunacağız.",
+      "İncelediğimiz tüm verileri güvenilir kaynaklarla doğruladık; yarın katılacak dinleyiciler için anlaşılmaz terimler yerine açık ve akıcı örnekler hazırladık."
+    ],
+    "tipsUz": [
+      "«okuduğum», «önerdiği», «yapacağımız» so‘zlarida «ğ» unlini cho‘zadi; «k» tovushini mutlaqo chiqarmang.",
+      "Bir gap ichida «çalışan uzmanların önerdiği belge» kabi ega (-(y)an) va obyekt (-dık) sifatdoshlarini bemalol ketma-ket bog‘lash mumkin."
+    ],
+    "tipsRu": [
+      "В формах «önerdiği», «yapacağımız» буква «ğ» не читается как «г», а мягко соединяет гласные.",
+      "В турецком легко комбинировать субъектное и объектное причастия в одной группе: «çalışan uzmanların önerdiği belgeler»."
+    ]
+  },
+  "reading": {
+    "title": "Universitet kutubxonasida kashf etilgan arxivlar va o‘zgarayotgan tadqiqot odatlari",
+    "titleRu": "Архивы, открытые в университетской библиотеке, и меняющиеся привычки исследователей",
+    "passageTr": "Üniversite kütüphaneleri, geçmişte yalnızca sessizce ders çalışılan ve kalın ansiklopedilerin tarandığı mekânlar olarak bilinirdi; oysa bugün hızla gelişmiş dijital arşivleriyle yaşayan araştırma merkezlerine dönüşüyor. Geçen ay bölümümüzün yaklaşan sempozyumu için tarih arşivinde çalışırken katalogda daha önce neredeyse duyulmadık bazı şehir gazetelerine rastladık. Kütüphane yöneticisinin bize önerdiği bu eski sayılar, yüz yıl önce yaşanan gündelik hayatı ve o dönemin alışılmış mesleklerini inanılmaz bir netlikle anlatıyordu. Arşivde görev yapan uzman çalışanlar, kırılgan kâğıtlara zarar vermemek için tüm sayfaları yüksek çözünürlüklü tarayıcılarla dijital ortama aktarmış. Böylece yıllar önce tanınmış gazetecilerin kaleme aldığı yazılar, bugün dünyanın her yerindeki okuyuculara ve araştırmacılara kolayca ulaşabiliyor. Elbette dijitalleşmenin getirdiği değişim artık kaçınılmaz; yine de güvenilir kaynak seçmek ve elde edilen verileri doğrulamak akademik araştırmanın değişmez bir kuralı olmaya devam ediyor. Ekibimiz her sabah yapılacaklar listesini hazırlayıp inceleyeceğimiz dosyaları paylaşıyor, anlaşılmaz görünen eski ifadeleri birlikte çözümlüyor. Bu süreçte beklenmedik keşifler yapmak bize tükenmez bir merak ve çalışma heyecanı verdi. Geçen hafta düzenlediğimiz ön sunumda, belgesel tadında hazırladığımız görseller salondaki bütün katılımcıların ve izleyicilerin ilgisini çekti. Sunum sonunda alandaki deneyimli bir profesörün bizimle paylaştığı yapıcı yorumlar, gelecekte yayımlayacağımız makalenin nitelik ve özellik açısından çok daha güçlü olmasını sağlayacak. Kısacası, geçmişle gelecek arasında sarsılmaz bir köprü kuran modern kütüphaneler, yeni fikirler arayan ve doğru bilginin peşinde kararlılıkla yürüyen her öğrenci için vazgeçilmez bir rehberdir.",
+    "question": {
+      "id": "q_tr_b1_09_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Matnga ko‘ra arxivda ishlaydigan mutaxassislar mo‘rt eski gazeta sahifalarini saqlab qolish uchun nima qilishgan?",
+      "textRu": "Что сделали специалисты архива, чтобы сохранить хрупкие страницы старых газет согласно тексту?",
+      "options": [
+        "Ularni talabalar va kitobxonlar uchun butunlay yopib qo‘yishgan",
+        "Barcha sahifalarni yuqori aniqlikdagi skanerlar bilan raqamli muhitga o‘tkazishgan",
+        "Gazetalarni boshqa shahardagi markaziy muzeyga ko‘chirishgan",
+        "Faqat mashhur jurnalistlarning sarlavhalarini qayta chop etishgan"
+      ],
+      "correctIndex": 1,
+      "explanation": "Matnda «kırılgan kâğıtlara zarar vermemek için tüm sayfaları yüksek çözünürlüklü tarayıcılarla dijital ortama aktarmış» deyilgan.",
+      "explanationRu": "В тексте указано, что специалисты отсканировали все страницы в высоком разрешении и перевели их в цифровой вид.",
+      "explanations": [
+        "Aksincha, raqamlashtirish tufayli butun dunyodagi kitobxonlar ulardan foydalana oladi.",
+        "To‘g‘ri! Yuqori aniqlikdagi skanerlar yordamida raqamli muhitga o‘tkazishgan.",
+        "Matnda gazetalarni boshqa shaharga ko‘chirish haqida gap yo‘q.",
+        "Faqat sarlavhalar emas, barcha sahifalar to‘liq raqamlashtirilgan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_b1_09_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Matnda raqamlashtirish sharoitida ham akademik tadqiqotning qaysi «değişmez kuralı» (o‘zgarmas qoidasi) ta’kidlangan?",
+        "textRu": "Какое «неизменное правило» («değişmez kuralı») академического исследования подчёркивается в тексте даже в эпоху цифровизации?",
+        "options": [
+          "Ishonchli manba tanlash va olingan ma’lumotlarni tekshirib tasdiqlash",
+          "Faqat qalin qog‘oz ensiklopediyalardan foydalanish",
+          "Har bir taqdimotda hujjatli film namoyish etish",
+          "Eski iboralarni tahlil qilmasdan o‘tkazib yuborish"
+        ],
+        "correctIndex": 0,
+        "explanation": "Matnda «güvenilir kaynak seçmek ve elde edilen verileri doğrulamak akademik araştırmanın değişmez bir kuralı olmaya devam ediyor» deyilgan.",
+        "explanationRu": "Неизменным правилом остаётся выбор надёжных источников и проверка полученных данных («güvenilir kaynak seçmek ve elde edilen verileri doğrulamak»).",
+        "explanations": [
+          "To‘g‘ri! Ishonchli manba tanlash va ma’lumotlarni tasdiqlash o‘zgarmas qoida sifatida ko‘rsatilgan.",
+          "Matn kutubxonalar endi faqat qalin ensiklopediyalar bilan cheklanmasligini ta’kidlaydi.",
+          "Hujjatli film uslubidagi vizual materiallar jamoaning o‘z tanlovi bo‘lgan, umumiy qoida emas.",
+          "Jamoa tushunarsiz eski iboralarni birgalikda tahlil qilib yechgan."
+        ]
+      },
+      {
+        "id": "q_tr_b1_09_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnga ko‘ra dastlabki taqdimot yakunida tajribali professorning konstruktiv sharhlari jamoaga qanday yordam beradi?",
+        "textRu": "Как, согласно тексту, конструктивные замечания опытного профессора помогут команде?",
+        "options": [
+          "Kelajakda nashr etiladigan maqolaning sifat va xususiyat jihatidan ancha kuchli bo‘lishini ta’minlaydi",
+          "Jamoani arxiv tadqiqotini to‘xtatib yangi mavzu tanlashga majbur qiladi",
+          "Taqdimotni faqat kutubxona xodimlari uchun yopiq o‘tkazishga sabab bo‘ladi",
+          "Eski gazetalarni qayta skanerlash zaruratini tug‘diradi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Matnda «deneyimli bir profesörün bizimle paylaştığı yapıcı yorumlar, gelecekte yayımlayacağımız makalenin nitelik ve özellik açısından çok daha güçlü olmasını sağlayacak» deyilgan.",
+        "explanationRu": "Конструктивные замечания профессора помогут сделать будущую статью гораздо сильнее по качеству и характеристикам.",
+        "explanations": [
+          "To‘g‘ri! Professor sharhlari kelajakda chop etiladigan maqolani «nitelik ve özellik açısından» kuchaytiradi.",
+          "Professor tadqiqotni to‘xtatishni emas, uni yanada boyitishga yordam beruvchi konstruktiv fikrlar bildirgan.",
+          "Yopiq taqdimot haqida matnda hech narsa deyilmagan.",
+          "Qayta skanerlash haqida matnda ma’lumot yo‘q."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_b1_09_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "medium",
+      "text": "«O‘tgan oy kutubxonada men topgan tarixiy hujjatlar tadqiqotim yo‘nalishini o‘zgartirdi» gapida «bulmak» fe’lini 1-shaxs obyekt sifatdoshi (-dık + egalik) shaklida yozing:",
+      "textRu": "Впишите глагол «bulmak» в форме объектного причастия 1-го лица ед. ч. (-dık + притяжательность):",
+      "blankTemplate": "Geçen ay kütüphanede ___ (bulmak, ben) tarihî belgeler araştırmamın yönünü tamamen değiştirdi.",
+      "acceptedAnswers": [
+        "bulduğum",
+        "Bulduğum"
+      ],
+      "explanation": "«bul-» lablangan qalin «u» unlisiga ega → «-duk» + 1-shaxs egalik «-um» (k → ğ yumshashi) = «bulduğum».",
+      "explanationRu": "Огубленная твёрдая «u» требует «-duk» + «-um» с озвончением k → ğ: «bulduğum».",
+      "wrongFeedback": "«belgeler» obyekt bo‘lgani uchun «bulan» emas, «bul- + -duk + -um» (k → ğ) = «bulduğum» yoziladi.",
+      "wrongFeedbackRu": "Документы — объект действия, поэтому нужно «bulduğum» (с озвончением k → ğ)."
+    },
+    "freePrompt": {
+      "id": "q_tr_b1_09_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 100,
+      "text": "Unutilmas bir kitob, hujjatli film yoki o‘zingiz qatnashgan o‘quv/tadqiqot loyihasi haqida kamida 100 so‘zlik turkcha taqriz yozing. Barcha 5 sifatdosh guruhidan (-(y)an, -dık+egalik, -(y)acak, -mış, -r/-maz) kamida bittadan hamda dars lug‘atidan (beklenmedik, alışılmış, güvenilir/değişmez, izleyici/okuyucu, nitelik, sarsılmaz, yapılacaklar) kamida 5 ta so‘zni tabiiy qo‘llang.",
+      "textRu": "Напишите отзыв или рассказ на турецком (минимум 100 слов) о книге, документальном фильме или учебном исследовании. Используйте все 5 групп причастий (-(y)an, -dık+притяжательность, -(y)acak, -mış, -r/-maz) и минимум 5 слов из словаря урока.",
+      "contextSnippet": "Yordamchi qoliplar: Geçen dönem hazırladığımız ... | ... çalışan uzmanlardan aldığımız ... | İnceleyeceğimiz ... | ... beklenmedik / alışılmış ... | ... değişmez / sarsılmaz ...",
+      "sampleResponse": "Geçen dönem üniversite kütüphanesinde hazırladığımız araştırma projesi, öğrencilik hayatımdaki en unutulmaz deneyimlerden biri oldu. Konumuz, gelişmiş şehirlerdeki gençlerin okuma alışkanlıklarının son yirmi yılda nasıl değiştiğiydi. İlk hafta deneyimli bir uzmandan aldığımız tavsiyelerle yapılacaklar listemizi oluşturduk ve birlikte inceleyeceğimiz güncel makaleleri seçtik. Arşivde çalışırken rastladığımız beklenmedik istatistikler, alışılmış varsayımlarımızın çoğunu yeniden sorgulamamıza yol açtı. Özellikle genç okuyucuların basılı kitaplar kadar sesli kitaplara da yoğun ilgi gösterdiğini görmek inanılmaz bir bulguydu. Verileri titizlikle doğrulamak ve güvenilir kaynaklara dayanmak ekibimizin değişmez ilkesiydi. Projeyi tamamladığımızda düzenlediğimiz açık sunuma katılan izleyiciler ve öğretim üyeleri, paylaştığımız sonuçları büyük merakla dinledi. Bu çalışma sayesinde gelecekte yürüteceğim akademik araştırmalar için aranan nitelikleri kazandım ve takım arkadaşlarımla aramda sarsılmaz bir güven oluştu.",
+      "rubricCriteria": [
+        {
+          "id": "b1_09_w_c1",
+          "labelUz": "Matn kamida 100 ta turkcha so‘zdan iborat va aniq akademik/taqriz uslubida izchil yozilgan",
+          "labelRu": "Объём не менее 100 турецких слов, выдержан связный академический или обзорный стиль"
+        },
+        {
+          "id": "b1_09_w_c2",
+          "labelUz": "Ega (-(y)an) va obyekt (-dık+egalik) sifatdoshlari xatosiz ajratilgan; -(y)acak, -mış va -r/-maz ham qo‘llangan",
+          "labelRu": "Безошибочно разграничены -(y)an и -dık+притяжательность; употреблены также -(y)acak, -mış и -r/-maz"
+        },
+        {
+          "id": "b1_09_w_c3",
+          "labelUz": "Dars lug‘atidan kamida 5 ta birlik (beklenmedik, alışılmış, okuyucu, izleyici, nitelik, sarsılmaz va b.) to‘g‘ri ishlatilgan",
+          "labelRu": "Корректно использовано минимум 5 слов урока (beklenmedik, alışılmış, okuyucu, izleyici, nitelik и др.)"
+        }
+      ],
+      "explanation": "Namunaviy matn 113 so‘zdan iborat bo‘lib, barcha beshta sifatdosh guruhini («katılan / aranan», «hazırladığımız / aldığımız / paylaştığımız», «inceleyeceğimiz / yürüteceğim / yapılacaklar», «gelişmiş / alışılmış», «unutulmaz / inanılmaz / güvenilir / değişmez / sarsılmaz») mukammal birlashtirgan.",
+      "explanationRu": "Образец из 113 слов точно объединяет все 5 причастных моделей и лексику урока."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_b1_09_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "O‘zbek talaba «Kecha kutubxonada men o‘qigan kitob va mutaxassisdan olgan tavsiyalarim yaqinlashayotgan konferensiya uchun juda foydali bo‘ldi» gapida ega va obyekt sifatdoshlarini aralashtirib yubordi. To‘g‘ri gapni tanlang:",
+      "textRu": "Студент спутал субъектное -(y)an и объектное -dık из-за узбекского «-gan». Выберите правильный турецкий вариант:",
+      "sentenceWithError": "Dün kütüphanede okuyan kitap ve uzmandan alan tavsiyeler, yaklaşan konferans için çok yararlı oldu.",
+      "options": [
+        "Dün kütüphanede okuduğum kitap ve uzmandan aldığım tavsiyeler, yaklaşan konferans için çok yararlı oldu.",
+        "Dün kütüphanede okuduğum kitap ve uzmandan aldığım tavsiyeler, yaklaştığım konferans için çok yararlı oldu.",
+        "Dün kütüphanede okuyan kitap ve uzmandan aldığım tavsiyeler, yaklaşan konferans için çok yararlı oldu.",
+        "Dün kütüphanede okudukum kitap ve uzmandan aldıkım tavsiyeler, yaklaşan konferans için çok yararlı oldu."
+      ],
+      "correctIndex": 0,
+      "explanation": "«kitap» va «tavsiyeler» obyekt (o‘qilgan / olingan) → «okuduğum kitap», «aldığım tavsiyeler». «konferans» esa yaqinlashuvchi ega → «yaklaşan konferans»!",
+      "explanationRu": "«kitap» и «tavsiyeler» — объекты → «okuduğum», «aldığım»; а «konferans» — субъект → «yaklaşan».",
+      "explanations": [
+        "To‘g‘ri! Ikkala obyekt sifatdoshi (-dık + egalik) hamda ega sifatdoshi (yaklaşan) mukammal ajratilgan.",
+        "Konferensiya o‘zi yaqinlashyapti (ega), shuning uchun «yaklaştığım» emas, «yaklaşan konferans» bo‘ladi.",
+        "«okuyan kitap» — kitob o‘zi o‘qimaydi! Obyekt uchun «okuduğum kitap» shart.",
+        "«okudukum» va «aldıkım» da unli oldidagi «k → ğ» yumshashi bajarilmagan."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_b1_09_001",
+      "lemma": "-(y)an / -(y)en",
+      "pos": "ifade",
+      "uz": "...adigan / ...ayotgan / ...gan (ega sifatdoshi qo‘shimchasi)",
+      "ru": "субъектное причастие настоящего/прошедшего времени (-ющий, -вший)",
+      "exampleTr": "Seminerde söz alan konuşmacı güncel ekonomik verileri kısaca özetledi.",
+      "exampleUz": "Seminarda so‘zga chiqqan ma’ruzachi dolzarb iqtisodiy ma’lumotlarni qisqacha umumlashtirdi.",
+      "exampleRu": "Выступивший на семинаре докладчик кратко подытожил актуальные экономические данные.",
+      "topic": "Barcha sifatdoshlar tizimi (sıfat-fiiller: -(y)an, -dık, -(y)acak, -mış, -r/-maz)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_09_002",
+      "lemma": "-dık / -dik",
+      "pos": "ifade",
+      "uz": "...gan (egalik qo‘shimchali obyekt sifatdoshi)",
+      "ru": "объектное причастие с притяжательным аффиксом (который я/ты/он...)",
+      "exampleTr": "Geçen hafta satın aldığım sözlük akademik metinleri anlamamda çok işe yaradı.",
+      "exampleUz": "O‘tgan hafta sotib olgan lug‘atim akademik matnlarni tushunishimda juda qo‘l keldi.",
+      "exampleRu": "Словарь, который я купил на прошлой неделе, очень помог мне в понимании академических текстов.",
+      "topic": "Barcha sifatdoshlar tizimi (sıfat-fiiller: -(y)an, -dık, -(y)acak, -mış, -r/-maz)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_09_003",
+      "lemma": "-(y)acak / -(y)ecek",
+      "pos": "ifade",
+      "uz": "...adigan / ...moqchi bo‘lgan (kelasi zamon sifatdoshi)",
+      "ru": "причастие будущего времени (который будет сделан / предстоит)",
+      "exampleTr": "Yarın yapılacak toplantının gündemi bütün departmanlara önceden gönderildi.",
+      "exampleUz": "Ertaga o‘tkaziladigan yig‘ilishning kun tartibi barcha bo‘limlarga oldindan yuborildi.",
+      "exampleRu": "Повестка дня собрания, которое состоится завтра, была заранее разослана во все отделы.",
+      "topic": "Barcha sifatdoshlar tizimi (sıfat-fiiller: -(y)an, -dık, -(y)acak, -mış, -r/-maz)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_09_004",
+      "lemma": "-mış / -miş",
+      "pos": "ifade",
+      "uz": "...gan (natijali o‘tgan zamon sifatdoshi)",
+      "ru": "причастие завершённого состояния (-вший, -нный)",
+      "exampleTr": "İyi hazırlanmış bir sunum dinleyicilerin dikkatini ilk dakikadan itibaren çeker.",
+      "exampleUz": "Yaxshi tayyorlangan taqdimot tinglovchilarning e’tiborini ilk daqiqadanoq tortadi.",
+      "exampleRu": "Хорошо подготовленная презентация привлекает внимание слушателей с первой минуты.",
+      "topic": "Barcha sifatdoshlar tizimi (sıfat-fiiller: -(y)an, -dık, -(y)acak, -mış, -r/-maz)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_09_005",
+      "lemma": "-r / -maz",
+      "pos": "ifade",
+      "uz": "...ar / ...mas (umumiy va doimiy xususiyat sifatdoshi)",
+      "ru": "причастие широкого времени (постоянный или невозможный признак)",
+      "exampleTr": "Burası yılın her mevsiminde turist çeken ve unutulmaz manzaralar sunan bir bölge.",
+      "exampleUz": "Bu yer yilning har faslida sayyohlarni jalb qiladigan va unutilmas manzaralar taqdim etadigan hudud.",
+      "exampleRu": "Это регион, привлекающий туристов в любое время года и дарящий незабываемые виды.",
+      "topic": "Barcha sifatdoshlar tizimi (sıfat-fiiller: -(y)an, -dık, -(y)acak, -mış, -r/-maz)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_09_006",
+      "lemma": "tanıdık",
+      "pos": "sıfat",
+      "uz": "tanish, biladigan",
+      "ru": "знакомый, известный",
+      "exampleTr": "Yeni taşındığım semtte tanıdık bir yüz görmek beni gerçekten çok mutlu etti.",
+      "exampleUz": "Yangi ko‘chib o‘tgan tumanimda tanish chehrani ko‘rish meni chindan ham juda xursand qildi.",
+      "exampleRu": "Увидеть знакомое лицо в новом районе, куда я переехал, меня действительно очень обрадовало.",
+      "topic": "Barcha sifatdoshlar tizimi (sıfat-fiiller: -(y)an, -dık, -(y)acak, -mış, -r/-maz)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_09_007",
+      "lemma": "bilindik",
+      "pos": "sıfat",
+      "uz": "ma’lum, hammaga tanish, odatiy",
+      "ru": "общеизвестный, привычный, хорошо знакомый",
+      "exampleTr": "Yazar bu romanında bilindik kalıpların dışına çıkarak özgün bir üslup denemiş.",
+      "exampleUz": "Yozuvchi bu romanida hammaga tanish qoliplardan tashqariga chiqib o‘ziga xos uslubni sinab ko‘ribdi.",
+      "exampleRu": "В этом романе писатель вышел за рамки привычных шаблонов и попробовал оригинальный стиль.",
+      "topic": "Barcha sifatdoshlar tizimi (sıfat-fiiller: -(y)an, -dık, -(y)acak, -mış, -r/-maz)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_09_008",
+      "lemma": "beklenmedik",
+      "pos": "sıfat",
+      "uz": "kutilmagan, tasodifiy",
+      "ru": "неожиданный, непредвиденный",
+      "exampleTr": "Uçuş saatine az kala çıkan beklenmedik fırtına yüzünden seferimiz iki saat gecikti.",
+      "exampleUz": "Parvoz vaqtiga oz qolganda boshlangan kutilmagan bo‘ron sababli reysimiz ikki soatga kechikdi.",
+      "exampleRu": "Из-за неожиданной бури, начавшейся незадолго до вылета, наш рейс задержался на два часа.",
+      "topic": "Barcha sifatdoshlar tizimi (sıfat-fiiller: -(y)an, -dık, -(y)acak, -mış, -r/-maz)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_09_009",
+      "lemma": "duyulmadık",
+      "pos": "sıfat",
+      "uz": "eshitilmagan, misli ko‘rilmagan",
+      "ru": "неслыханный, невиданный",
+      "exampleTr": "Araştırmacılar eski arşivlerde bugüne kadar duyulmadık tarihî belgelere ulaştı.",
+      "exampleUz": "Tadqiqotchilar eski arxivlarda bugungacha eshitilmagan tarixiy hujjatlarga yetishdilar.",
+      "exampleRu": "Исследователи обнаружили в старых архивах ранее неслыханные исторические документы.",
+      "topic": "Barcha sifatdoshlar tizimi (sıfat-fiiller: -(y)an, -dık, -(y)acak, -mış, -r/-maz)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_09_010",
+      "lemma": "alışılmış",
+      "pos": "sıfat",
+      "uz": "odatiy, ko‘nikilgan",
+      "ru": "привычный, традиционный, обычный",
+      "exampleTr": "Yeni eğitim merkezi alışılmış sınıf düzeni yerine açık çalışma alanları sunuyor.",
+      "exampleUz": "Yangi ta’lim markazi odatiy sinf tartibi o‘rniga ochiq ish maydonlarini taklif qilmoqda.",
+      "exampleRu": "Новый учебный центр предлагает открытые рабочие пространства вместо привычной рассадки в классе.",
+      "topic": "Barcha sifatdoshlar tizimi (sıfat-fiiller: -(y)an, -dık, -(y)acak, -mış, -r/-maz)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_09_011",
+      "lemma": "tanınmış",
+      "pos": "sıfat",
+      "uz": "taniqli, mashhur",
+      "ru": "известный, знаменитый, признанный",
+      "exampleTr": "Konferansa Türkiye'nin farklı şehirlerinden birçok tanınmış bilim insanı davet edildi.",
+      "exampleUz": "Konferensiyaga Turkiyaning turli shaharlaridan ko‘plab taniqli olimlar taklif qilindi.",
+      "exampleRu": "На конференцию были приглашены многие известные учёные из разных городов Турции.",
+      "topic": "Barcha sifatdoshlar tizimi (sıfat-fiiller: -(y)an, -dık, -(y)acak, -mış, -r/-maz)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_09_012",
+      "lemma": "gelişmiş",
+      "pos": "sıfat",
+      "uz": "rivojlangan, taraqqiy etgan",
+      "ru": "развитый, продвинутый, совершенный",
+      "exampleTr": "Gelişmiş toplu taşıma ağı sayesinde şehir içinde her yere kolayca ulaşabiliyoruz.",
+      "exampleUz": "Rivojlangan jamoat transporti tarmog‘i sharofati bilan shahar ichida hamma joyga osongina yetib bora olamiz.",
+      "exampleRu": "Благодаря развитой сети общественного транспорта мы можем легко добраться в любую точку города.",
+      "topic": "Barcha sifatdoshlar tizimi (sıfat-fiiller: -(y)an, -dık, -(y)acak, -mış, -r/-maz)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_09_013",
+      "lemma": "geçmiş",
+      "pos": "isim",
+      "uz": "o‘tmish; o‘tgan davr",
+      "ru": "прошлое; минувший",
+      "exampleTr": "Geçmişte yaşadığımız deneyimler bugün aldığımız kararları doğrudan etkiliyor.",
+      "exampleUz": "O‘tmishda boshdan kechirgan tajribalarimiz bugun qabul qilayotgan qarorlarimizga bevosita ta’sir qiladi.",
+      "exampleRu": "Опыт, пережитый нами в прошлом, напрямую влияет на решения, которые мы принимаем сегодня.",
+      "topic": "Barcha sifatdoshlar tizimi (sıfat-fiiller: -(y)an, -dık, -(y)acak, -mış, -r/-maz)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_09_014",
+      "lemma": "gelecek",
+      "pos": "isim",
+      "uz": "kelajak; kelasi",
+      "ru": "будущее; грядущий",
+      "exampleTr": "Yabancı dil bilmek gençlere gelecekte uluslararası iş imkânları açıyor.",
+      "exampleUz": "Chet tilini bilish yoshlarga kelajakda xalqaro ish imkoniyatlarini ochib beradi.",
+      "exampleRu": "Знание иностранного языка открывает молодёжи международные карьерные возможности в будущем.",
+      "topic": "Barcha sifatdoshlar tizimi (sıfat-fiiller: -(y)an, -dık, -(y)acak, -mış, -r/-maz)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_09_015",
+      "lemma": "inanılmaz",
+      "pos": "sıfat",
+      "uz": "aql bovar qilmas, hayratlanarli",
+      "ru": "невероятный, потрясающий",
+      "exampleTr": "Kapadokya'da gün doğumunda balonları izlemek gerçekten inanılmaz bir deneyimdi.",
+      "exampleUz": "Kappadokiyada quyosh chiqishida havo sharlarini tomosha qilish chindan ham hayratlanarli tajriba edi.",
+      "exampleRu": "Наблюдать за воздушными шарами на рассвете в Каппадокии было поистине невероятным опытом.",
+      "topic": "Barcha sifatdoshlar tizimi (sıfat-fiiller: -(y)an, -dık, -(y)acak, -mış, -r/-maz)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_09_016",
+      "lemma": "kaçınılmaz",
+      "pos": "sıfat",
+      "uz": "muqarrar, qochib qutulib bo‘lmaydigan",
+      "ru": "неизбежный, неминуемый",
+      "exampleTr": "Hızlı teknolojik değişim çağında dijital beceriler kazanmak artık kaçınılmaz bir gereklilik.",
+      "exampleUz": "Tezkor texnologik o‘zgarishlar davrida raqamli ko‘nikmalarni egallash endi muqarrar zaruratdir.",
+      "exampleRu": "В эпоху стремительных технологических перемен приобретение цифровых навыков стало неизбежной необходимостью.",
+      "topic": "Barcha sifatdoshlar tizimi (sıfat-fiiller: -(y)an, -dık, -(y)acak, -mış, -r/-maz)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_09_017",
+      "lemma": "dayanılmaz",
+      "pos": "sıfat",
+      "uz": "chidab bo‘lmas, toqat qilib bo‘lmaydigan",
+      "ru": "невыносимый, нестерпимый",
+      "exampleTr": "Temmuz ayında güney sahillerinde öğle sıcağı bazen dayanılmaz bir hâl alıyor.",
+      "exampleUz": "Iyul oyida janubiy sohillarda tushki issiq ba’zan chidab bo‘lmas darajaga yetadi.",
+      "exampleRu": "В июле на южном побережье полуденная жара порой становится невыносимой.",
+      "topic": "Barcha sifatdoshlar tizimi (sıfat-fiiller: -(y)an, -dık, -(y)acak, -mış, -r/-maz)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_09_018",
+      "lemma": "anlaşılmaz",
+      "pos": "sıfat",
+      "uz": "tushunarsiz, anglab bo‘lmaydigan",
+      "ru": "непонятный, неясный",
+      "exampleTr": "Sözleşmedeki anlaşılmaz maddeleri imzalamadan önce mutlaka bir uzmana sormalısın.",
+      "exampleUz": "Shartnomadagi tushunarsiz bandlarni imzolashdan oldin albatta bir mutaxassisdan so‘rashing kerak.",
+      "exampleRu": "Прежде чем подписывать непонятные пункты в договоре, обязательно проконсультируйся со специалистом.",
+      "topic": "Barcha sifatdoshlar tizimi (sıfat-fiiller: -(y)an, -dık, -(y)acak, -mış, -r/-maz)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_09_019",
+      "lemma": "görünmez",
+      "pos": "sıfat",
+      "uz": "ko‘rinmas, ko‘zga ilg‘anmas",
+      "ru": "невидимый, незримый",
+      "exampleTr": "İnternet ortamındaki görünmez tehlikelere karşı kullanıcıların her zaman dikkatli olması gerekiyor.",
+      "exampleUz": "Internet muhitidagi ko‘rinmas xavflarga qarshi foydalanuvchilar har doim ehtiyotkor bo‘lishlari kerak.",
+      "exampleRu": "Пользователям следует всегда быть осторожными перед лицом невидимых угроз в интернете.",
+      "topic": "Barcha sifatdoshlar tizimi (sıfat-fiiller: -(y)an, -dık, -(y)acak, -mış, -r/-maz)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_09_020",
+      "lemma": "değişmez",
+      "pos": "sıfat",
+      "uz": "o‘zgarmas, doimiy",
+      "ru": "неизменный, постоянный",
+      "exampleTr": "Düzenli çalışmak ve dürüst olmak başarılı bir kariyerin değişmez kurallarıdır.",
+      "exampleUz": "Muntazam mehnat qilish va halol bo‘lish muvaffaqiyatli karyeraning o‘zgarmas qoidalaridir.",
+      "exampleRu": "Регулярный труд и честность — неизменные правила успешной карьеры.",
+      "topic": "Barcha sifatdoshlar tizimi (sıfat-fiiller: -(y)an, -dık, -(y)acak, -mış, -r/-maz)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_09_021",
+      "lemma": "tükenmez",
+      "pos": "sıfat",
+      "uz": "tugamas, bitmas-tuganmas",
+      "ru": "неиссякаемый, нескончаемый",
+      "exampleTr": "Yeni şeyler öğrenme konusunda tükenmez bir merakı ve enerjisi var.",
+      "exampleUz": "Uning yangi narsalarni o‘rganish borasida bitmas-tuganmas qiziqishi va g‘ayrati bor.",
+      "exampleRu": "У него неиссякаемое любопытство и энергия в изучении нового.",
+      "topic": "Barcha sifatdoshlar tizimi (sıfat-fiiller: -(y)an, -dık, -(y)acak, -mış, -r/-maz)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_09_022",
+      "lemma": "sarsılmaz",
+      "pos": "sıfat",
+      "uz": "bukilmas, mustahkam, tebranmas",
+      "ru": "непоколебимый, нерушимый",
+      "exampleTr": "Zor günlerde birbirine destek olan bu iki arkadaş arasında sarsılmaz bir güven oluştu.",
+      "exampleUz": "Qiyin kunlarda bir-birini qo‘llab-quvvatlagan bu ikki do‘st o‘rtasida mustahkam ishonch paydo bo‘ldi.",
+      "exampleRu": "Между этими двумя друзьями, поддерживавшими друг друга в трудные дни, сложилось непоколебимое доверие.",
+      "topic": "Barcha sifatdoshlar tizimi (sıfat-fiiller: -(y)an, -dık, -(y)acak, -mış, -r/-maz)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_09_023",
+      "lemma": "çalışan",
+      "pos": "isim",
+      "uz": "xodim, ishchi",
+      "ru": "сотрудник, работник",
+      "exampleTr": "Şirkette yeni göreve başlayan çalışanlar için pazartesi günü tanıtım eğitimi düzenlenecek.",
+      "exampleUz": "Kompaniyada yangi ish boshlagan xodimlar uchun dushanba kuni tanishtiruv mashg‘uloti o‘tkaziladi.",
+      "exampleRu": "Для сотрудников, недавно приступивших к работе в компании, в понедельник проведут вводный тренинг.",
+      "topic": "Barcha sifatdoshlar tizimi (sıfat-fiiller: -(y)an, -dık, -(y)acak, -mış, -r/-maz)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_09_024",
+      "lemma": "yaşanan",
+      "pos": "sıfat",
+      "uz": "yuz bergan, boshdan kechirilayotgan",
+      "ru": "происходящий, пережитый, случившийся",
+      "exampleTr": "Geçen hafta yaşanan elektrik kesintisinin nedeni belediye tarafından açıklandı.",
+      "exampleUz": "O‘tgan hafta yuz bergan elektr uzilishining sababi shahar hokimligi tomonidan tushuntirildi.",
+      "exampleRu": "Причина отключения электричества, произошедшего на прошлой неделе, была разъяснена муниципалитетом.",
+      "topic": "Barcha sifatdoshlar tizimi (sıfat-fiiller: -(y)an, -dık, -(y)acak, -mış, -r/-maz)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_09_025",
+      "lemma": "yaklaşan",
+      "pos": "sıfat",
+      "uz": "yaqinlashayotgan, kirib kelayotgan",
+      "ru": "приближающийся, предстоящий",
+      "exampleTr": "Yaklaşan sınav dönemi için kütüphanenin çalışma saatleri gece yarısına kadar uzatıldı.",
+      "exampleUz": "Yaqinlashayotgan imtihon davri uchun kutubxonaning ish soatlari yarim tungacha uzaytirildi.",
+      "exampleRu": "В преддверии приближающейся экзаменационной сессии часы работы библиотеки продлили до полуночи.",
+      "topic": "Barcha sifatdoshlar tizimi (sıfat-fiiller: -(y)an, -dık, -(y)acak, -mış, -r/-maz)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_09_026",
+      "lemma": "yiyecek",
+      "pos": "isim",
+      "uz": "yegulik, oziq-ovqat",
+      "ru": "еда, пища, продукты питания",
+      "exampleTr": "Uzun tren yolculuğu için yanımıza taze meyve ve hafif yiyecekler aldık.",
+      "exampleUz": "Uzoq poyezd safari uchun o‘zimiz bilan barra meva va yengil yeguliklar oldik.",
+      "exampleRu": "В долгую поездку на поезде мы взяли с собой свежие фрукты и лёгкую еду.",
+      "topic": "Barcha sifatdoshlar tizimi (sıfat-fiiller: -(y)an, -dık, -(y)acak, -mış, -r/-maz)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_09_027",
+      "lemma": "giyecek",
+      "pos": "isim",
+      "uz": "kiyim-kechak, kiyiladigan narsa",
+      "ru": "одежда, вещи для носки",
+      "exampleTr": "Akşamki dağ yürüyüşü serin olacağı için çantana kalın giyecek koymayı unutma.",
+      "exampleUz": "Kechki tog‘ sayri salqin bo‘lishi sababli sumkangga qalin kiyim-kechak solishni unutma.",
+      "exampleRu": "Поскольку вечерняя прогулка в горах будет прохладной, не забудь положить в рюкзак тёплую одежду.",
+      "topic": "Barcha sifatdoshlar tizimi (sıfat-fiiller: -(y)an, -dık, -(y)acak, -mış, -r/-maz)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_09_028",
+      "lemma": "yapılacaklar",
+      "pos": "isim",
+      "uz": "bajarilishi kerak bo‘lgan ishlar (ro‘yxati)",
+      "ru": "дела к выполнению, список задач",
+      "exampleTr": "Her sabah masama oturmadan önce o günün yapılacaklar listesini defterime yazarım.",
+      "exampleUz": "Har tong stolimga o‘tirishdan oldin o‘sha kunning bajariladigan ishlar ro‘yxatini daftarimga yozaman.",
+      "exampleRu": "Каждое утро, прежде чем сесть за стол, я записываю в блокнот список дел на день.",
+      "topic": "Barcha sifatdoshlar tizimi (sıfat-fiiller: -(y)an, -dık, -(y)acak, -mış, -r/-maz)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_09_029",
+      "lemma": "katılımcı",
+      "pos": "isim",
+      "uz": "ishtirokchi, qatnashuvchi",
+      "ru": "участник",
+      "exampleTr": "Atölyeye kayıt yaptıran bütün katılımcılara program sonunda dijital sertifika verilecek.",
+      "exampleUz": "Amaliy mashg‘ulotga ro‘yxatdan o‘tgan barcha ishtirokchilarga dastur yakunida raqamli sertifikat beriladi.",
+      "exampleRu": "Всем участникам, зарегистрировавшимся на мастер-класс, по окончании программы выдадут цифровой сертификат.",
+      "topic": "Barcha sifatdoshlar tizimi (sıfat-fiiller: -(y)an, -dık, -(y)acak, -mış, -r/-maz)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_09_030",
+      "lemma": "izleyici",
+      "pos": "isim",
+      "uz": "tomoshabin, kuzatuvchi",
+      "ru": "зритель, наблюдатель",
+      "exampleTr": "Belgeselde anlatılan gerçek hikâye salondaki bütün izleyicileri derinden etkiledi.",
+      "exampleUz": "Hujjatli filmda hikoya qilingan hayotiy voqea zaldagi barcha tomoshabinlarni chuqur ta’sirlantirdi.",
+      "exampleRu": "Реальная история, рассказанная в документальном фильме, глубоко тронула всех зрителей в зале.",
+      "topic": "Barcha sifatdoshlar tizimi (sıfat-fiiller: -(y)an, -dık, -(y)acak, -mış, -r/-maz)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_09_031",
+      "lemma": "okuyucu",
+      "pos": "isim",
+      "uz": "o‘quvchi, kitobxon",
+      "ru": "читатель",
+      "exampleTr": "Derginin son sayısında okuyucuların en çok beğendiği makaleler yeniden derlendi.",
+      "exampleUz": "Jurnalning so‘nggi sonida kitobxonlarga eng ko‘p yoqqan maqolalar qayta jamlandi.",
+      "exampleRu": "В последнем номере журнала заново собрали статьи, которые больше всего понравились читателям.",
+      "topic": "Barcha sifatdoshlar tizimi (sıfat-fiiller: -(y)an, -dık, -(y)acak, -mış, -r/-maz)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_09_032",
+      "lemma": "yönetici",
+      "pos": "isim",
+      "uz": "rahbar, boshqaruvchi, menejer",
+      "ru": "руководитель, менеджер, администратор",
+      "exampleTr": "Ekibini iyi dinleyen bir yönetici çalışma ortamında yüksek verim elde eder.",
+      "exampleUz": "Jamoasini yaxshi tinglaydigan rahbar ish muhitida yuqori samaradorlikka erishadi.",
+      "exampleRu": "Руководитель, умеющий слушать свою команду, добивается высокой продуктивности в рабочей среде.",
+      "topic": "Barcha sifatdoshlar tizimi (sıfat-fiiller: -(y)an, -dık, -(y)acak, -mış, -r/-maz)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_09_033",
+      "lemma": "uzman",
+      "pos": "isim",
+      "uz": "mutaxassis, ekspert",
+      "ru": "специалист, эксперт",
+      "exampleTr": "Alanında deneyimli bir uzmandan aldığımız tavsiyeler projemizin yönünü belirledi.",
+      "exampleUz": "O‘z sohasida tajribali mutaxassisdan olgan tavsiyalarimiz loyihamiz yo‘nalishini belgilab berdi.",
+      "exampleRu": "Советы, полученные нами от опытного в своей области специалиста, определили направление нашего проекта.",
+      "topic": "Barcha sifatdoshlar tizimi (sıfat-fiiller: -(y)an, -dık, -(y)acak, -mış, -r/-maz)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_09_034",
+      "lemma": "nitelik",
+      "pos": "isim",
+      "uz": "sifat, malaka, xususiyat",
+      "ru": "качество, квалификация, свойство",
+      "exampleTr": "İş ilanında aranan niteliklerin neredeyse tamamına sahip olduğum için hemen başvurdum.",
+      "exampleUz": "Ish e’lonida talab qilingan malakalarning deyarli barchasiga ega bo‘lganim uchun darhol ariza topshirdim.",
+      "exampleRu": "Поскольку я обладаю почти всеми качествами, требуемыми в вакансии, я сразу откликнулся.",
+      "topic": "Barcha sifatdoshlar tizimi (sıfat-fiiller: -(y)an, -dık, -(y)acak, -mış, -r/-maz)",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_09_035",
+      "lemma": "özellik",
+      "pos": "isim",
+      "uz": "xususiyat, o‘ziga xos belgi",
+      "ru": "особенность, характеристика, свойство",
+      "exampleTr": "Satın alacağım telefonda aradığım en önemli özellik pilinin uzun süre dayanmasıdır.",
+      "exampleUz": "Sotib olmoqchi bo‘lgan telefonimda izlayotgan eng muhim xususiyat batareyasining uzoqqa chidashidir.",
+      "exampleRu": "Самая важная характеристика, которую я ищу в телефоне для покупки, — долгая работа батареи.",
+      "topic": "Barcha sifatdoshlar tizimi (sıfat-fiiller: -(y)an, -dık, -(y)acak, -mış, -r/-maz)",
+      "cefrLevel": "B1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_b1_09_1",
+      "front": "Beklenmedik",
+      "ipa": "[bek-LEN-me-dik]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Kutilmagan, tasodifiy",
+      "backRu": "Неожиданный, непредвиденный",
+      "example": "Arşivde çalışırken araştırmamıza yön veren beklenmedik belgelere ulaştık.",
+      "exampleUz": "Arxivda ishlayotib tadqiqotimizga yo‘nalish bergan kutilmagan hujjatlarga yetishdik.",
+      "exampleRu": "Работая в архиве, мы нашли неожиданные документы, задавшие направление нашему исследованию."
+    },
+    {
+      "id": "fc_tr_b1_09_2",
+      "front": "Alışılmış",
+      "ipa": "[a-lı-şıl-MIŞ]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Odatiy, ko‘nikilgan",
+      "backRu": "Привычный, традиционный, обычный",
+      "example": "Bu yeni kütüphane alışılmış sessiz salonların yanında ortak atölyeler de sunuyor.",
+      "exampleUz": "Bu yangi kutubxona odatiy sokin zallar yonida umumiy amaliy xonalar ham taklif qilmoqda.",
+      "exampleRu": "Эта новая библиотека предлагает общие мастерские наряду с привычными тихими залами."
+    },
+    {
+      "id": "fc_tr_b1_09_3",
+      "front": "Kaçınılmaz",
+      "ipa": "[ka-çı-nıl-MAZ]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Muqarrar, qochib qutulib bo‘lmaydigan",
+      "backRu": "Неизбежный, неминуемый",
+      "example": "Akademik kaynakların dijitalleşmesi çağımızda artık kaçınılmaz bir süreçtir.",
+      "exampleUz": "Akademik manbalarning raqamlashtirilishi davrimizda endi muqarrar jarayondir.",
+      "exampleRu": "Оцифровка академических источников в нашу эпоху — уже неизбежный процесс."
+    },
+    {
+      "id": "fc_tr_b1_09_4",
+      "front": "Dayanılmaz",
+      "ipa": "[da-ya-nıl-MAZ]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Chidab bo‘lmas, toqat qilib bo‘lmaydigan",
+      "backRu": "Невыносимый, нестерпимый",
+      "example": "Salondaki gürültü dayanılmaz hâle gelince üst kattaki sessiz odaya geçtik.",
+      "exampleUz": "Zaldagi shovqin chidab bo‘lmas darajaga yetgach, yuqori qavatdagi sokin xonaga o‘tdik.",
+      "exampleRu": "Когда шум в зале стал невыносимым, мы перешли в тихую комнату на верхнем этаже."
+    },
+    {
+      "id": "fc_tr_b1_09_5",
+      "front": "Sarsılmaz",
+      "ipa": "[sar-sıl-MAZ]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Bukilmas, mustahkam, tebranmas",
+      "backRu": "Непоколебимый, нерушимый",
+      "example": "Aylarca birlikte çalışan araştırma ekibi arasında sarsılmaz bir güven oluştu.",
+      "exampleUz": "Oylab birga ishlagan tadqiqot jamoasi o‘rtasida mustahkam ishonch paydo bo‘ldi.",
+      "exampleRu": "В исследовательской команде, работавшей вместе месяцами, сложилось непоколебимое доверие."
+    },
+    {
+      "id": "fc_tr_b1_09_6",
+      "front": "Yapılacaklar",
+      "ipa": "[ya-pı-la-cak-LAR]",
+      "partOfSpeech": "isim",
+      "backUz": "Bajarilishi kerak bo‘lgan ishlar (ro‘yxati)",
+      "backRu": "Дела к выполнению, список задач",
+      "example": "Her pazartesi sabahı masama oturunca haftalık yapılacaklar listesini hazırlarım.",
+      "exampleUz": "Har dushanba tongi stolimga o‘tirgach, haftalik bajariladigan ishlar ro‘yxatini tuzaman.",
+      "exampleRu": "Каждый понедельник утром, садясь за стол, я составляю список задач на неделю."
+    },
+    {
+      "id": "fc_tr_b1_09_7",
+      "front": "İzleyici",
+      "ipa": "[iz-le-yi-Cİ]",
+      "partOfSpeech": "isim",
+      "backUz": "Tomoshabin, kuzatuvchi («izlovchi» emas!)",
+      "backRu": "Зритель, наблюдатель (не «искатель»!)",
+      "example": "Sempozyumdaki belgesel gösterimi salondaki bütün izleyicileri derinden etkiledi.",
+      "exampleUz": "Simpoziumdagi hujjatli film namoyishi zaldagi barcha tomoshabinlarni chuqur ta’sirlantirdi.",
+      "exampleRu": "Показ документального фильма на симпозиуме глубоко тронул всех зрителей в зале."
+    },
+    {
+      "id": "fc_tr_b1_09_8",
+      "front": "Nitelik",
+      "ipa": "[ni-te-LİK]",
+      "partOfSpeech": "isim",
+      "backUz": "Sifat, malaka, xususiyat",
+      "backRu": "Качество, квалификация, свойство",
+      "example": "Bu araştırmada aranan en önemli nitelik verileri tarafsızca yorumlayabilmektir.",
+      "exampleUz": "Bu tadqiqotda talab qilinadigan eng muhim malaka ma’lumotlarni xolis sharhlay olishdir.",
+      "exampleRu": "Самое важное качество, требуемое в этом исследовании, — умение беспристрастно толковать данные."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_b1_09_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Kütüphane Yöneticisi: Yaklaşan konferans için istediğiniz arşiv dosyalarını inceleyebildiniz mi? Yarınki sunumunuz hazır mı?",
+        "Araştırmacı: ___"
+      ],
+      "difficulty": "medium",
+      "text": "Kutubxona rahbarining savoliga -dık, -(y)acak va -mış sifatdoshlarini to‘g‘ri qo‘llab javob bering:",
+      "textRu": "Выберите грамматически точный ответ директору библиотеки с причастиями -dık, -(y)acak и -mış:",
+      "options": [
+        "Evet, sizin önerdiğiniz dosyaları taradık; yarın paylaşacağımız sunum iyi hazırlanmış ve güvenilir kaynaklara dayanıyor.",
+        "Evet, sizin öneren dosyaları taradık; yarın paylaşan sunum iyi hazırlanacak ve anlaşılmaz kaynaklara dayanıyor.",
+        "Evet, sizin önerdikiniz dosyaları taradık; yarın paylaşacakımız sunum iyi hazırlanan ve dayanılmaz kaynaklara dayanıyor.",
+        "Evet, sizin önermiş dosyaları taradık; yarın paylaştığımız sunum henüz başlamayan kaynaklara dayanıyor."
+      ],
+      "correctIndex": 0,
+      "explanation": "«sizin önerdiğiniz dosyalar» (-dık + 2-shaxs ko‘plik egalik), «yarın paylaşacağımız sunum» (-(y)acak + 1-shaxs ko‘plik), «iyi hazırlanmış» (-mış natija) va «güvenilir» (-r) mukammal qo‘llangan.",
+      "explanationRu": "«sizin önerdiğiniz», «yarın paylaşacağımız», «iyi hazırlanmış» и «güvenilir» грамматически и логически безупречны.",
+      "explanations": [
+        "To‘g‘ri! Barcha to‘rtta sifatdosh shakli ega/obyekt va zamonga ko‘ra aniq tanlangan.",
+        "«sizin öneren dosyalar» (obyektga -en qo‘yilmaydi!) va «anlaşılmaz kaynaklar» noto‘g‘ri.",
+        "«önerdikiniz» va «paylaşacakımız» da «k → ğ» yumshashi unutilgan, «dayanılmaz» esa mantiqsiz.",
+        "«sizin önermiş dosyalar» noto‘g‘ri va ertangi taqdimot uchun o‘tgan zamonli «paylaştığımız» mos emas."
+      ]
+    },
+    {
+      "id": "q_tr_b1_09_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "medium",
+      "text": "Sifatdoshlardan yasalgan turkcha so‘zlarni aniq o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте турецкие слова причастного происхождения с их точным значением:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "duyulmadık",
+          "right": "eshitilmagan, misli ko‘rilmagan"
+        },
+        {
+          "id": "p2",
+          "left": "kaçınılmaz",
+          "right": "muqarrar, qochib qutulib bo‘lmaydigan"
+        },
+        {
+          "id": "p3",
+          "left": "tükenmez",
+          "right": "tugamas, bitmas-tuganmas"
+        },
+        {
+          "id": "p4",
+          "left": "izleyici",
+          "right": "tomoshabin, kuzatuvchi"
+        }
+      ],
+      "explanation": "duyulmadık = eshitilmagan, kaçınılmaz = muqarrar, tükenmez = bitmas-tuganmas, izleyici = tomoshabin/kuzatuvchi.",
+      "explanationRu": "duyulmadık — неслыханный, kaçınılmaz — неизбежный, tükenmez — неиссякаемый, izleyici — зритель."
+    },
+    {
+      "id": "q_tr_b1_09_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "«Salondaki izleyiciler, belgeselde anlatılan inanılmaz ve duyulmadık hikâyeyi soluksuz takip etti» gapining aniq o‘zbekcha tarjimasi qaysi?",
+      "textRu": "Выберите точный перевод фразы «Salondaki izleyiciler, belgeselde anlatılan inanılmaz ve duyulmadık hikâyeyi soluksuz takip etti»:",
+      "options": [
+        "Zaldagi qidiruvchilar hujjatli filmda topilgan odatiy va tushunarsiz kitobni izlab chiqishdi",
+        "Zaldagi tomoshabinlar hujjatli filmda hikoya qilingan hayratlanarli va eshitilmagan voqeani bir nafasda kuzatishdi",
+        "Zaldagi rahbarlar filmda ko‘rsatilgan kutilgan va chidab bo‘lmas hisobotni muhokama qilishdi",
+        "Zaldagi kitobxonlar arxivda yozilgan o‘zgarmas qoidalarni qayta yozib olishdi"
+      ],
+      "correctIndex": 1,
+      "explanation": "«izleyiciler» = tomoshabinlar (qidiruvchilar emas!), «anlatılan» = hikoya qilingan, «inanılmaz» = hayratlanarli, «duyulmadık» = eshitilmagan.",
+      "explanationRu": "«izleyiciler» — зрители, «anlatılan» — рассказанная, «inanılmaz» — невероятная, «duyulmadık» — неслыханная.",
+      "explanations": [
+        "Bu yalancı eş değer tuzog‘i: «izleyici» qidiruvchi emas, tomoshabin degani!",
+        "To‘g‘ri! Barcha sifatdoshlar va «izleyiciler» so‘zi aniq tarjima qilingan.",
+        "«yönetici» (rahbar) va «dayanılmaz» (chidab bo‘lmas) bu gapda yo‘q.",
+        "«okuyucu» (kitobxon) va «değişmez» (o‘zgarmas) bu gapda ishlatilmagan."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_b1_09_reinf",
+    "skillDomain": "grammar",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Kutilmagan savollarga tayyor bo‘lgan tadqiqotchi o‘zi o‘rgangan manbalarga tayanib kelajakda ham bo‘lishadigan unutilmas taqdimot tayyorladi» mazmunini barcha sifatdosh qoidalariga mos beruvchi gap qaysi?",
+    "textRu": "Закрепление: выберите предложение, в котором все причастия (beklenmedik, -(y)an, -dık, -(y)acak, -maz) употреблены грамматически верно:",
+    "options": [
+      "Beklenmedik sorulara hazırlıklı olan araştırmacı, incelediği kaynaklara dayanarak gelecekte de paylaşacağı unutulmaz bir sunum hazırladı.",
+      "Beklenmeyen sorulara hazırlıklı olduğu araştırmacı, inceleyen kaynaklara dayanarak gelecekte de paylaşan unutulmaz bir sunum hazırladı.",
+      "Beklenmedik sorulara hazırlıklı olan araştırmacı, incelediki kaynaklara dayanarak gelecekte de paylaşacakı unutulmaz bir sunum hazırladı.",
+      "Beklenmedik sorulara hazırlıklı olmuş araştırmacı, incelediği kaynaklara dayanarak gelecekte de paylaştığı unutulmaz bir sunum hazırladı."
+    ],
+    "correctIndex": 0,
+    "explanation": "«Beklenmedik» (-dik lug‘atlashgan sifat), «olan araştırmacı» (ega → -(y)an), «incelediği kaynaklar» (obyekt → -dik + 3-shaxs egalik), «paylaşacağı sunum» (kelajak obyekt → -(y)acak + 3-shaxs egalik) va «unutulmaz» (-maz).",
+    "explanationRu": "Все 5 причастных форм верны в первом варианте: beklenmedik, olan, incelediği, paylaşacağı, unutulmaz.",
+    "explanations": [
+      "To‘g‘ri! Beshta sifatdoshning har biri ega/obyekt, zamon va k → ğ yumshashi qoidasiga to‘liq mos.",
+      "«hazırlıklı olduğu araştırmacı» va «inceleyen kaynaklar» ega/obyekt sifatdoshlarini chalkashtirgan.",
+      "«incelediki» va «paylaşacakı» da «k → ğ» yumshashi bajarilmagan.",
+      "«gelecekte de» (kelajakda ham) iborasi bilan o‘tgan zamonli «paylaştığı» emas, kelasi sifatdosh «paylaşacağı» kerak."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "izleyici",
+      "turkishMeaningUz": "tomoshabin, kuzatuvchi",
+      "turkishMeaningRu": "зритель, наблюдатель",
+      "uzbekLookalike": "izlovchi (izlamoq)",
+      "uzbekMeaning": "qidiruvchi, izlanuvchi (TR: arayan / araştırmacı)",
+      "exampleTr": "Belgeselde anlatılan gerçek hikâye salondaki bütün izleyicileri derinden etkiledi."
+    }
+  ],
+  "coversAuditGaps": [
+    "Complete Turkish participle system (sıfat-fiiller: -(y)an, -dık+possessive, -(y)acak, -mış, -r/-maz) with k->ğ softening and lexicalized participles",
+    "Uzbek L1 contrastive split of unitary '-gan' into Turkish subject (-(y)an) vs non-subject (-dık+possessive) participles",
+    "Academic library research register and 'izleyici / izlemek' vs Uzbek 'izlovchi / izlamoq' false friend"
+  ],
+  "culturalNoteUz": "Turkiya maktab va universitetlarida sifatdosh qo‘shimchalari mashhur «Anası mezar dikecekmiş» (-an, -ası, -maz, -ar, -dik, -ecek, -miş) mnemonik jumlasi bilan yodlanadi. Zamonaviy nutqda ularning 5 ta asosiy turi (-(y)an, -dık, -(y)acak, -mış, -r/-maz) eng faol bo‘lib, gazeta sarlavhalari va ilmiy maqolalarning deyarli har bir gapida uchraydi.",
+  "culturalNoteRu": "В школах и вузах Турции причастные аффиксы запоминают с помощью известной мнемонической фразы «Anası mezar dikecekmiş» (-an, -ası, -maz, -ar, -dik, -ecek, -miş). В живой речи и академических текстах наиболее продуктивны пять разобранных в уроке групп.",
+  "reviewStatus": "published"
+}
