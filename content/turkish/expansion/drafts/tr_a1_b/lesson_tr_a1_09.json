@@ -1,0 +1,873 @@
+{
+  "id": "lesson_tr_a1_09",
+  "skillId": "skill_tr_speaking",
+  "skillDomain": "speaking",
+  "cefrLevel": "A1",
+  "estimatedMinutes": 20,
+  "episodeTitle": "9-qism · Sinfda va ko‘chada buyruq mayli",
+  "title": "Buyruq mayli (Emir kipi: gel/gelin/gelsin) va sinf/ko‘cha ko‘rsatmalari",
+  "titleRu": "Повелительное наклонение (Emir kipi: gel/gelin/gelsin) и инструкции в классе и на улице",
+  "summary": "Emir kipi (sen, siz, o, onlar uchun tasdiq va -ma/-me inkor shakllari), sinf hamda ko‘cha ko‘rsatmalari, yo‘l belgilari va kundalik A1 tayanch fe’llari.",
+  "summaryRu": "Повелительное наклонение (утвердительные и отрицательные формы на -ma/-me для лиц sen, siz, o, onlar), инструкции в классе и на улице, знаки и базовые глаголы A1.",
+  "canDoUz": "Buyruq maylini barcha shaxslarda (sen, siz, o, onlar) tasdiq va inkor shaklida to‘g‘ri tuza olaman, sinfda hamda ko‘chada oddiy ko‘rsatmalar berib, ularni tushuna olaman.",
+  "canDoRu": "Могу правильно образовывать утвердительные и отрицательные формы повелительного наклонения (sen, siz, o, onlar), а также давать и понимать простые инструкции в классе и на улице.",
+  "sceneVisualId": "scene_university_lecture",
+  "sceneVisualAltUz": "Universitet auditoriyasida o‘qituvchi doska oldida talabalarga kitob ochish va tinglash bo‘yicha ko‘rsatma bermoqda.",
+  "sceneVisualAltRu": "Преподаватель у доски в университетской аудитории даёт студентам инструкции открыть книги и слушать запись.",
+  "hookUz": "Sinfga kirishingiz bilan ustoz «Lütfen oturun, kitapları açın, sessiz olun!» dedi; ko‘chada svetofor oldida esa «Durun, kırmızı ışıkta geçmeyin!» degan ogohlantirish eshitildi. Emir kipini va «Dur!» ≠ «O‘rningdan tur!» tuzog‘ini bir zumda o‘zlashtiramiz!",
+  "hookRu": "В аудитории преподаватель говорит «Lütfen oturun, kitapları açın, sessiz olun!», а на улице у светофора слышно «Durun, kırmızı ışıkta geçmeyin!». Быстро освоим Emir kipi и главную ловушку «Dur!» ≠ «Встань!».",
+  "dialogueAudioId": "audio_tr_a1_09",
+  "dialogueLines": [
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Günaydın arkadaşlar! Lütfen kapıda beklemeyin, içeri girin ve ön sıraya oturun.",
+      "uz": "Xayrli tong, do‘stlar! Iltimos, eshik oldida kutmang, ichkariga kiring va oldingi qatorga o‘tiring.",
+      "ru": "Доброе утро, друзья! Пожалуйста, не ждите у двери, заходите внутрь и садитесь на первый ряд."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Günaydın hocam! Sınıf biraz serin, şu büyük pencere açık.",
+      "uz": "Xayrli tong, ustoz! Sinf biroz salqin, ana u katta deraza ochiq.",
+      "ru": "Доброе утро, учитель! В классе немного прохладно, вон то большое окно открыто."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Evet, lütfen pencereyi kapat. Arkadaşlar, şimdi kitabın onuncu sayfasını açın ve sessiz olun.",
+      "uz": "Ha, iltimos derazani yop. Do‘stlar, endi kitobning o‘ninchi sahifasini oching va jim bo‘ling.",
+      "ru": "Да, пожалуйста, закрой окно. Друзья, теперь откройте десятую страницу учебника и соблюдайте тишину."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Hazırız hocam! Önce metni sesli okuyor muyuz, yoksa ses kaydını mı dinliyoruz?",
+      "uz": "Tayyormiz, ustoz! Avval matnni ovoz chiqarib o‘qiymizmi yoki audioyozuvni tinglaymizmi?",
+      "ru": "Готовы, учитель! Сначала читаем текст вслух или слушаем аудиозапись?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Önce kaydı dikkatle dinleyin, sonra yeni fiilleri defterinize yazın. Ali de tahtaya kalksın ve örneği yazsın!",
+      "uz": "Avval yozuvni diqqat bilan tinglang, keyin yangi fe’llarni daftaringizga yozing. Ali ham doskaga tursin va misolni yozsin!",
+      "ru": "Сначала внимательно послушайте запись, потом запишите новые глаголы в тетрадь. А Али пусть встанет к доске и напишет пример!"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Anladım hocam! Dersten sonra müzeye gidiyoruz, yol tarifini tekrar söyler misiniz?",
+      "uz": "Tushundim, ustoz! Darsdan keyin muzeyga boryapmiz, yo‘l ko‘rsatmasini yana bir marta aytib berasizmi?",
+      "ru": "Понял, учитель! После урока мы идём в музей, не повторите ли дорогу?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Tabii! Önce koridorda koşmayın, kapıdan sakin çıkın ve köşeden sağa dönün. Kırmızı ışıkta mutlaka durun, sakın karşıya geçmeyin!",
+      "uz": "Albatta! Avval yo‘lakda yugurmang, eshikdan xotirjam chiqing va burchakdan o‘ngga buriling. Qizil chiroqda albatta to‘xtang, zinhor narigi tomonga o‘tmang!",
+      "ru": "Конечно! Сначала не бегайте по коридору, спокойно выйдите из двери и поверните на углу направо. На красный свет обязательно остановитесь, ни за что не переходите дорогу!"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Çok teşekkürler hocam! Önce sağa ve sola bakıyoruz, sonra yeşil ışıkta yavaşça geçiyoruz.",
+      "uz": "Katta rahmat, ustoz! Avval o‘ngga va chapga qaraymiz, keyin yashil chiroqda sekin o‘tamiz.",
+      "ru": "Большое спасибо, учитель! Сначала смотрим направо и налево, потом спокойно переходим на зелёный свет."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_a1_09_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "easy",
+    "text": "Sinfdagi dialogga ko‘ra o‘qituvchi talabalarga avval nima qilishni va Aliga qanday vazifa bajarishni buyurdi?",
+    "textRu": "Что преподаватель велел студентам сделать сначала и какое задание дал Али согласно диалогу?",
+    "options": [
+      "Avval audioyozuvni tinglab, yangi fe’llarni daftarga yozishni; Ali esa doskaga turib misol yozishini",
+      "Avval matnni ovoz chiqarib o‘qib, kitoblarni yopishni; Ali esa derazani ochishini",
+      "Avval yo‘lakka chiqib muzeyga borishni; Ali esa eshik oldida kutishini",
+      "Avval uyga ketib, ertaga erta kelishni; Ali esa qizil chiroqda to‘xtashini"
+    ],
+    "correctIndex": 0,
+    "explanation": "O‘qituvchi «Önce kaydı dikkatle dinleyin, sonra yeni fiilleri defterinize yazın. Ali de tahtaya kalksın ve örneği yazsın!» deydi.",
+    "explanationRu": "Преподаватель говорит: «Önce kaydı dikkatle dinleyin, sonra yeni fiilleri defterinize yazın. Ali de tahtaya kalksın ve örneği yazsın!».",
+    "explanations": [
+      "To‘g‘ri! Barcha sinf ko‘rsatmalari va Alining topshirig‘i aynan shunday.",
+      "O‘qituvchi derazani ochishni emas, Ahmetdan yopishni so‘ragan.",
+      "Muzeyga darsdan keyin borishadi, eshikda kutmaslik («beklemeyin») aytilgan.",
+      "Qizil chiroq muzeyga borishdagi yo‘l ko‘rsatmasiga tegishli."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Emir kipi · 4 shaxs",
+      "badgeRu": "Повелительное наклонение · 4 лица",
+      "title": "Buyruq mayli jadvali (gel / gelin / gelsin / gelsinler)",
+      "titleRu": "Таблица повелительного наклонения (Emir kipi)",
+      "turkishText": "Sen: gel / gelme  |  Siz: gelin / gelmeyin  |  O: gelsin / gelmesin  |  Onlar: gelsinler",
+      "pronunciation": "«Ben» va «Biz» da Emir kipi yo‘q — o‘ziga buyruq berilmaydi!",
+      "uzExplanation": "«Sen» uchun fe’l o‘zagi o‘zicha qoladi (otur, aç, git). «Siz» uchun 4-yo‘nalishli «-(y)ın/-in/-un/-ün» (oturun, açın, gidin), «O» uchun «-sın/-sin/-sun/-sün» (gelsin, kalksın), inkor uchun esa o‘zakdan darhol keyin «-ma/-me» ulanadi!",
+      "ruExplanation": "Для «Sen» используется чистая основа (gel, aç), для «Siz» — «-(y)ın/-in/-un/-ün» (gelin, oturun), для «O» — «-sın/-sin/-sun/-sün» (gelsin). Отрицание образуется через «-ma/-me» сразу после основы."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Unli + «y» qoidasi",
+      "badgeRu": "Соединительная «y»",
+      "title": "Unli bilan tugagan fe’llar va inkorda «y» bog‘lovchisi",
+      "titleRu": "Буква «y» после гласной в утверждении и отрицании",
+      "turkishText": "dinle → dinleyin / dinlemeyin  |  oku → okuyun / okumayın  |  bekle → bekleyin / beklemeyin",
+      "pronunciation": "Unli + unli yonma-yon kelmaydi → o‘rtada «y» turadi!",
+      "uzExplanation": "Fe’l o‘zagi unli bilan tugasa (dinle-, oku-, bekle-) yoki inkor «-ma/-me» dan keyin «Siz» qo‘shimchasi qo‘shilsa, albatta «y» bog‘lovchi undoshi qo‘yiladi: «beklemeyin», «okuyun», «dinleyin».",
+      "ruExplanation": "Если основа оканчивается на гласную (dinle-, oku-) или стоит отрицание «-ma/-me», перед аффиксом «Siz» обязательно вставляется «y»: dinleyin, okumayın, beklemeyin."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "14 ta tayanch fe’l",
+      "badgeRu": "14 базовых глаголов",
+      "title": "Sinf va ko‘chadagi eng faol A1 fe’llari",
+      "titleRu": "Самые частые глаголы A1 в классе и на улице",
+      "turkishText": "gel · git · otur · kalk · aç · kapat · dinle · oku · yaz · bak · dur · geç · gir · çık",
+      "pronunciation": "sağa dönün (o‘ngga buriling) · sola bakın (chapga qarang) · tahtaya yazın",
+      "uzExplanation": "Juft antonim fe’llarni birga yodlash juda oson: gel ↔ git (kel ↔ bor), otur ↔ kalk (o‘tir ↔ tur), aç ↔ kapat (och ↔ yop), gir ↔ çık (kir ↔ chiq), dur ↔ geç (to‘xta ↔ o‘t)!",
+      "ruExplanation": "Глаголы легко запоминать антонимичными парами: gel ↔ git, otur ↔ kalk, aç ↔ kapat, gir ↔ çık, dur ↔ geç."
+    },
+    {
+      "kind": "native_tip",
+      "badgeUz": "Xushmuomala ko‘rsatma",
+      "badgeRu": "Вежливые инструкции",
+      "title": "«Lütfen» va rasmiy lavhalardagi «-(y)ınız»",
+      "titleRu": "«Lütfen» и официальная форма «-(y)ınız» на вывесках",
+      "turkishText": "Lütfen sessiz olunuz · Dikkat, yerler ıslak · Fotoğraf çekmek yasak",
+      "pronunciation": "«Lütfen» buyruqni darhol yumshoq iltimosga aylantiradi!",
+      "uzExplanation": "Kundalik nutqda «Lütfen oturun», «Lütfen yavaş konuşun» deyiladi. Muzey, metro va kutubxona yozuvlarida esa yanada rasmiy «-(y)ınız/-iniz/-unuz/-ünüz» («Giriniz», «Beklemeyiniz») hamda «Dikkat!», «Yasak!» so‘zlari uchraydi.",
+      "ruExplanation": "Слово «lütfen» смягчает повеление в вежливую просьбу. На вывесках и в транспорте используется официальная форма «-(y)ınız»: «Sessiz olunuz», «Giriniz», а также «Dikkat!» и «Yasak!»."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe",
+      "badgeRu": "Узбекский ↔ Турецкий",
+      "title": "«O‘rningdan tur» = kalk, «To‘xta» = dur!",
+      "titleRu": "«Вставай» = kalk, «Стой / Остановись» = dur!",
+      "turkishText": "Tahtaya kalkın!  |  Kırmızı ışıkta durun!  |  Yavaş yürüyün!",
+      "pronunciation": "«gitmek» fe’lida t → d yumshashi bor: git + in = gidin!",
+      "uzExplanation": "Ikki muhim qoidani eslab qoling: 1) O‘zbekcha «tur» (o‘rnidan turish) turkchada «kalk», «to‘xta» esa «dur»! 2) «gitmek» fe’li unli bilan boshlanuvchi qo‘shimcha olganda «t» harfi «d» ga yumshaydi: «git + in → gidin» (lekin «gitme», «gitsin» yumshamaydi).",
+      "ruExplanation": "Запомните два правила: 1) «встань» — это «kalk», а «стой/остановись» — «dur»; 2) в глаголе «gitmek» перед гласной «t» озвончается в «d»: «gidin» (но «gitme», «gitsin»).",
+      "wrongUzbekTransfer": "Sınav bitti, yerinizden durun ve eve gitin! (❌)",
+      "naturalTurkish": "Sınav bitti, yerinizden kalkın ve eve gidin!"
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Eng mashhur xato!",
+      "badgeRu": "Ложный друг · Частая ошибка!",
+      "title": "durmak ≠ o‘rnidan turmoq (kalkmak)!",
+      "titleRu": "durmak — «остановиться», а НЕ «встать с места»!",
+      "turkishText": "Dur! Kırmızı ışık yanıyor!  |  Kalk! Sabah oldu!",
+      "pronunciation": "[dur-MAK = to‘xtamoq / turib qolmoq · kalk-MAK = o‘rnidan turmoq]",
+      "uzExplanation": "O‘zbek tilida «Ertalab soat yettida turaman» va «Svetoforda tur» deb bitta «turmoq» fe’lini ishlatamiz. Turk tilida esa «Dur!» faqat «To‘xta! Qimirlama!» degani; o‘rindan yoki uyqudan turish uchun ALBATTA «kalkmak» (Kalk! / Kalkın!) ishlatiladi!",
+      "ruExplanation": "Узбекский глагол «turmoq» покрывает и «вставать», и «стоять». В турецком «durmak» значит «останавливаться / стоять», а «вставать с места или утром» — строго «kalkmak»!",
+      "wrongUzbekTransfer": "Sabah saat yedide yataktan dur! (❌)",
+      "naturalTurkish": "Sabah saat yedide yataktan kalk, kırmızı ışıkta ise hemen dur!"
+    }
+  ],
+  "grammarLab": {
+    "title": "Inkor buyruq zanjiri: gel → gelme → gelmeyin → gelmeyiniz",
+    "titleRu": "Цепочка отрицательного императива: gel → gelme → gelmeyin → gelmeyiniz",
+    "root": "gel",
+    "rootMeaningUz": "kelmoq (o‘zak)",
+    "rootMeaningRu": "приходить (основа)",
+    "harmonyType": "4-way",
+    "chain": [
+      {
+        "suffix": "-me",
+        "surfaceForm": "gelme",
+        "triggerVowel": "e (ince)",
+        "ruleNoteUz": "Ingichka «e» unlisidan keyin buyruq inkori «-me» qo‘shimchasi bilan yasaladi (Sen).",
+        "ruleNoteRu": "После мягкой «e» отрицание императива для «Sen» образуется через «-me».",
+        "meaningUz": "kelma (sen)",
+        "meaningRu": "не приходи (ты)"
+      },
+      {
+        "suffix": "-yin",
+        "surfaceForm": "gelmeyin",
+        "triggerVowel": "e (ince, düz)",
+        "ruleNoteUz": "Unli bilan tugagan «gelme» dan keyin «y» bog‘lovchisi va 4-yo‘nalishli «-in» ulanadi (Siz).",
+        "ruleNoteRu": "После гласной «e» вставляется «y» и добавляется аффикс «-in» для «Siz».",
+        "meaningUz": "kelmang (siz)",
+        "meaningRu": "не приходите (вы)"
+      },
+      {
+        "suffix": "-iz",
+        "surfaceForm": "gelmeyiniz",
+        "triggerVowel": "i (ince, düz)",
+        "ruleNoteUz": "«-iz» qo‘shilib rasmiy e’lon va juda xushmuomala murojaat shaklini beradi.",
+        "ruleNoteRu": "Аффикс «-iz» придаёт официальную и подчёркнуто вежливую форму.",
+        "meaningUz": "kelmangiz (rasmiy)",
+        "meaningRu": "не приходите (официально)"
+      }
+    ],
+    "challengePromptUz": "«Iltimos, kutubxonada telefoningizni o‘chiring (yoping)!» gapida «kapat-» o‘zagiga «Siz» buyruq qo‘shimchasi qanday ulanadi?",
+    "challengePromptRu": "Какая форма глагола «kapatmak» верна для вежливого повеления «Вы» («Закройте / Выключите»)?",
+    "challengeStem": "Telefonunuzu ___! (kapat + Siz)",
+    "challengeOptions": ["kapatin", "kapatun", "kapatın", "kapatün"],
+    "correctOptionIndex": 2,
+    "explanationUz": "«kapat» o‘zagining oxirgi unlisi qalin va lablanmagan «a» bo‘lgani uchun 4-yo‘nalishli uyg‘unlikda «-ın» ulanadi: kapatın.",
+    "explanationRu": "Последняя гласная основы «kapat» — твёрдая негубная «a», поэтому добавляется «-ın»: kapatın."
+  },
+  "speaking": {
+    "scenario": "Sinfda va ko‘chada aniq hamda xushmuomala ko‘rsatmalar berish",
+    "scenarioRu": "Вежливые и чёткие инструкции в классе и на улице",
+    "targetPhrase": "Lütfen sessiz olun, kitapları açın ve kırmızı ışıkta mutlaka durun.",
+    "pronunciationGuide": "[LÜT-fen ses-SİZ o-lun · ki-tap-la-RI a-çın · ve kır-mı-ZI ı-şık-TA mut-la-KA du-run]",
+    "meaningUz": "Iltimos, jim bo‘ling, kitoblarni oching va qizil chiroqda albatta to‘xtang.",
+    "meaningRu": "Пожалуйста, соблюдайте тишину, откройте книги и обязательно останавливайтесь на красный свет.",
+    "roleplayPromptTr": "Affedersiniz, kütüphane nerede ve içeride kurallar nasıl?",
+    "roleplayPromptUz": "Kechirasiz, kutubxona qayerda va ichkarida qoidalar qanday?",
+    "roleplayPromptRu": "Извините, где библиотека и какие правила внутри?",
+    "modelReplies": [
+      "Buradan düz gidin, ilk köşeden sola dönün. İçeride lütfen sessiz olun ve telefonunuzu kapatın.",
+      "Trafik lambasından sağa dönün, kırmızı ışıkta durun. Kütüphanede yüksek sesle konuşmayın!"
+    ],
+    "tipsUz": [
+      "Emir kipida urg‘u odatda qo‘shimchadan oldingi bo‘g‘inga tushadi: [o-TU-run], [A-çın], [bek-LE-me-yin].",
+      "Buyruqni yumshatish uchun gap boshiga «Lütfen» qo‘shishni odat qiling."
+    ],
+    "tipsRu": [
+      "В повелительном наклонении ударение обычно падает на слог перед личным или отрицательным аффиксом: [о-ТУ-рун], [бек-ЛЕ-ме-йин].",
+      "Добавляйте «Lütfen» в начале, чтобы просьба звучала мягко и вежливо."
+    ]
+  },
+  "reading": {
+    "title": "Til kursi sinf va kampus yo‘l qoidalari lavhasi",
+    "titleRu": "Памятка правил класса и безопасности в кампусе",
+    "passageTr": "Değerli öğrenciler, Türkçe derslerimizde başarılı ve güvenli bir gün için lütfen şu temel kurallara uyun. Sabah saat dokuzda sınıfa zamanında gelin, kesinlikle geç kalmayın ve kapıda beklemeyin. İçeri girin, ön sıralara rahatça oturun ve cep telefonunuzu hemen kapatın. Ders sırasında lütfen sessiz olun, öğretmeni dikkatle dinleyin, metinleri sırayla okuyun ve yeni kelimeleri temiz bir şekilde tahtadan defterinize yazın. Dersten sonra koridorda hızlı koşmayın, merdivenlerden yavaş çıkın. Kampüs kapısından dışarı çıkarken dikkat! Önce sağa ve sola bakın, kırmızı ışıkta mutlaka durun ve aceleyle karşıya geçmeyin. Unutmayın, kütüphane içinde yemek yemek kesinlikle yasak. Herkese güzel ve verimli dersler!",
+    "question": {
+      "id": "q_tr_a1_09_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "easy",
+      "text": "Kampus lavhasiga ko‘ra talabalar sinfga kirgach qaysi harakatlarni bajarishi kerak?",
+      "textRu": "Какие действия должны выполнить студенты, войдя в класс согласно памятке?",
+      "options": [
+        "Orqa qatorga o‘tirib, telefon ovozini baland qilish",
+        "Eshik oldida kutib, baland ovozda gaplashish",
+        "Oldingi qatorlarga o‘tirish, telefonni o‘chirish, jim bo‘lish va ustozni diqqat bilan tinglash",
+        "Dars paytida kutubxonada ovqatlanish"
+      ],
+      "correctIndex": 2,
+      "explanation": "Matnda «ön sıralara oturun ve telefonunuzu hemen kapatın. Ders sırasında lütfen sessiz olun, öğretmeni dikkatle dinleyin» deb yozilgan.",
+      "explanationRu": "В тексте написано: «ön sıralara oturun ve telefonunuzu hemen kapatın... sessiz olun, öğretmeni dikkatle dinleyin».",
+      "explanations": [
+        "Telefon ovozini baland qilish emas, darhol o‘chirish («hemen kapatın») so‘ralgan.",
+        "Eshik oldida kutish va shovqin qilish qoidaga zid.",
+        "To‘g‘ri! Barcha sinf qoidalari aynan shu bandda jamlangan.",
+        "Kutubxona ichida ovqatlanish qat’iyan taqiqlangan («kesinlikle yasak»)."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_a1_09_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "easy",
+        "text": "Qoidalar lavhasiga ko‘ra dars tugagach yo‘lak va zinapoyalarda nima qilish tavsiya etilgan?",
+        "textRu": "Что рекомендуется делать в коридоре и на лестнице после окончания урока согласно памятке?",
+        "options": [
+          "Tez yugurib tashqariga chiqish",
+          "Yo‘lakda tez yugurmaslik va zinapoyalardan sekin chiqish",
+          "Zinapoyada to‘xtab kutib turish",
+          "Telefon bilan rasmga olish"
+        ],
+        "correctIndex": 1,
+        "explanation": "Matnda «Dersten sonra koridorda hızlı koşmayın, merdivenlerden yavaş çıkın» deyilgan.",
+        "explanationRu": "В тексте указано: «koridorda hızlı koşmayın, merdivenlerden yavaş çıkın».",
+        "explanations": [
+          "Matn aynan tez yugurmaslikni («hızlı koşmayın») taqiqlaydi.",
+          "To‘g‘ri! «hızlı koşmayın» (tez yugurmang) va «yavaş çıkın» (sekin chiqing).",
+          "Zinapoyada kutib turish haqida gap yo‘q.",
+          "Rasmga olish bu matnda tilga olinmagan."
+        ]
+      },
+      {
+        "id": "q_tr_a1_09_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Kampus darvozasidan tashqariga chiqqanda xavfsizlik uchun nima qilish shart va kutubxonada nima taqiqlangan?",
+        "textRu": "Что обязательно делать у выхода из кампуса и что запрещено в библиотеке по тексту?",
+        "options": [
+          "Faqat o‘ngga qarash va yashil chiroqda to‘xtash; kutubxonada kitob o‘qish taqiqlangan",
+          "Qizil chiroqda tez o‘tish; kutubxonada yozish taqiqlangan",
+          "Darvozadan yugurib chiqish; kutubxonada o‘tirish taqiqlangan",
+          "O‘ngga va chapga qarash, qizil chiroqda albatta to‘xtash; kutubxona ichida ovqatlanish qat’iyan taqiqlangan"
+        ],
+        "correctIndex": 3,
+        "explanation": "Matnda «Önce sağa ve sola bakın, kırmızı ışıkta mutlaka durun» va «kütüphane içinde yemek yemek kesinlikle yasak» deyilgan.",
+        "explanationRu": "В тексте указано: «Önce sağa ve sola bakın, kırmızı ışıkta mutlaka durun» и «kütüphane içinde yemek yemek kesinlikle yasak».",
+        "explanations": [
+          "Ham o‘ngga, ham chapga qarash va QIZIL chiroqda to‘xtash aytilgan.",
+          "Matnda qizil chiroqda shoshilib o‘tmaslik («aceleyle karşıya geçmeyin») yozilgan.",
+          "Yugurish va o‘tirish haqidagi bu da’vo matnga zid.",
+          "To‘g‘ri! Yo‘l xavfsizligi ham, kutubxona taqiqi ham aniq berilgan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_a1_09_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "easy",
+      "text": "O‘qituvchining sinfdagi murojaatini «açmak» fe’lining «Siz» buyruq shakli bilan to‘ldiring:",
+      "textRu": "Дополните обращение преподавателя формой повелительного наклонения «Siz» от глагола «açmak»:",
+      "blankTemplate": "Arkadaşlar, ders başlıyor! Lütfen kitaplarınızı ___ ve sessiz olun.",
+      "acceptedAnswers": ["açın", "Açın", "açınız", "Açınız"],
+      "explanation": "«aç-» o‘zagi qalin «a» unlisiga ega, shuning uchun «Siz» buyruq shakli «açın» (yoki rasmiy «açınız») bo‘ladi.",
+      "explanationRu": "Основа «aç-» содержит твёрдую «a», поэтому форма для «Siz» — «açın» (или официальная «açınız»).",
+      "wrongFeedback": "«aç-» o‘zagiga «Siz» uchun 4-yo‘nalishli «-ın» qo‘shimchasini ulang: açın.",
+      "wrongFeedbackRu": "Присоедините к основе «aç-» аффикс «-ın» для «Siz»: açın."
+    },
+    "freePrompt": {
+      "id": "q_tr_a1_09_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 30,
+      "text": "Yangi talaba uchun sinf va ko‘cha xavfsizligi bo‘yicha kamida 30 so‘zlik qisqa ko‘rsatmalar ro‘yxatini turk tilida yozing: kamida 4 ta tasdiq buyruq (gelin, oturun, dinleyin, durun, sağa dönün va b.) va 2 ta inkor buyruq (geçmeyin, beklemeyin, koşmayın va b.) ishlating.",
+      "textRu": "Напишите для нового студента краткий список правил в классе и на улице не короче 30 слов на турецком: используйте минимум 4 утвердительных императива (gelin, oturun, dinleyin, durun и др.) и 2 отрицательных (geçmeyin, beklemeyin и др.).",
+      "contextSnippet": "Yordamchi qoliplar: Lütfen sınıfa zamanında ... | ... açın ve ... | Kütüphanede ... | Kırmızı ışıkta mutlaka ..., hızlı ...",
+      "sampleResponse": "Hoş geldiniz! Lütfen her sabah sınıfa zamanında gelin ve kapıda beklemeyin. İçeri girin, ön sıraya oturun ve defterinizi açın. Derste sessiz olun, öğretmeni dikkatle dinleyin ve yeni kelimeleri tahtadan yazın. Dışarı çıkarken önce sağa ve sola bakın, kırmızı ışıkta mutlaka durun ve sakın karşıya geçmeyin!",
+      "rubricCriteria": [
+        {
+          "id": "a1_09_w_c1",
+          "labelUz": "Kamida 30 ta turkcha so‘zda sinf va ko‘cha bo‘yicha aniq ko‘rsatmalar yozilgan",
+          "labelRu": "Минимум 30 слов на турецком с понятными инструкциями для класса и улицы"
+        },
+        {
+          "id": "a1_09_w_c2",
+          "labelUz": "Kamida 4 ta tasdiq buyruq shakli (gelin, oturun, açın, dinleyin, durun va b.) unli uyg‘unligida to‘g‘ri tuzilgan",
+          "labelRu": "Верно образованы минимум 4 утвердительных императива с соблюдением гармонии гласных"
+        },
+        {
+          "id": "a1_09_w_c3",
+          "labelUz": "Kamida 2 ta inkor buyruq shakli (-mayın/-meyin) to‘g‘ri ishlatilgan",
+          "labelRu": "Верно употреблены минимум 2 отрицательных императива (-mayın/-meyin)"
+        }
+      ],
+      "explanation": "Namuna matnda 40 dan ortiq so‘z, ko‘plab tasdiq buyruqlar (gelin, girin, oturun, açın, olun, dinleyin, yazın, bakın, durun) va 2 ta inkor buyruq (beklemeyin, geçmeyin) to‘g‘ri ishlatilgan.",
+      "explanationRu": "В образце более 40 слов, верные утвердительные и отрицательные формы Emir kipi."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_a1_09_trap",
+      "skillDomain": "vocab",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "O‘zbek talaba «Ertalab kechikma, soat yettida o‘rningdan tur!» demoqchi bo‘lib «durmak» va «kalkmak» fe’llarini adashtirdi. To‘g‘ri turkcha gapni tanlang:",
+      "textRu": "Ученик перепутал глаголы «durmak» и «kalkmak», пытаясь сказать «Утром не опаздывай, вставай с кровати в семь!». Выберите верный вариант:",
+      "sentenceWithError": "Sabah geç kalma, saat yedide yataktan dur!",
+      "options": [
+        "Sabah geç kalma, saat yedide yataktan otur!",
+        "Sabah geç kalma, saat yedide yataktan durma!",
+        "Sabah geç kalma, saat yedide yataktan kapat!",
+        "Sabah geç kalma, saat yedide yataktan kalk!"
+      ],
+      "correctIndex": 3,
+      "explanation": "Uyqudan yoki o‘rindan turish uchun «durmak» (to‘xtamoq) emas, «kalkmak» ishlatiladi: «saat yedide yataktan kalk!».",
+      "explanationRu": "Для значения «вставать утром / с места» используется «kalkmak», а не «durmak» («останавливаться»).",
+      "explanations": [
+        "«oturmak» — o‘tirmoq, o‘rnidan turish ma’nosini bermaydi.",
+        "«durma» — to‘xtama degani, uyqudan turishga mos emas.",
+        "«kapatmak» — yopmoq/o‘chirmoq fe’li.",
+        "To‘g‘ri! «yataktan kalk!» — o‘rningdan tur!"
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_a1_09_001",
+      "lemma": "gelmek",
+      "pos": "fiil",
+      "uz": "kelmoq",
+      "ru": "приходить, приезжать",
+      "exampleTr": "Lütfen saat dokuzda sınıfa zamanında gelin, geç kalmayın.",
+      "exampleUz": "Iltimos, soat to‘qqizda sinfga vaqtida keling, kechikmang.",
+      "exampleRu": "Пожалуйста, приходите в класс вовремя в девять часов, не опаздывайте.",
+      "topic": "Buyruq mayli va kundalik ko‘rsatmalar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_09_002",
+      "lemma": "gitmek",
+      "pos": "fiil",
+      "uz": "bormoq / ketmoq",
+      "ru": "идти, ехать, уходить",
+      "exampleTr": "Hemen gitme, önce şu kısa alıştırmayı bitir.",
+      "exampleUz": "Darhol ketma, avval mana bu qisqa mashqni tugat.",
+      "exampleRu": "Не уходи сразу, сначала закончи это короткое упражнение.",
+      "topic": "Buyruq mayli va kundalik ko‘rsatmalar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_09_003",
+      "lemma": "oturmak",
+      "pos": "fiil",
+      "uz": "o‘tirmoq / yashamoq",
+      "ru": "сидеть, садиться; проживать",
+      "exampleTr": "Hoş geldiniz, lütfen şöyle ön sıraya rahatça oturun.",
+      "exampleUz": "Xush kelibsiz, iltimos mana bu oldingi qatorga bemalol o‘tiring.",
+      "exampleRu": "Добро пожаловать, пожалуйста, удобно садитесь вот на первый ряд.",
+      "topic": "Buyruq mayli va kundalik ko‘rsatmalar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_09_004",
+      "lemma": "kalkmak",
+      "pos": "fiil",
+      "uz": "turmoq / o‘rnidan turmoq",
+      "ru": "вставать, подниматься",
+      "exampleTr": "Sabah erken kalk ve kahvaltıdan önce biraz yürü.",
+      "exampleUz": "Ertalab barvaqt tur va nonushtadan oldin biroz yur.",
+      "exampleRu": "Вставай утром рано и немного пройдись перед завтраком.",
+      "topic": "Buyruq mayli va kundalik ko‘rsatmalar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_09_005",
+      "lemma": "açmak",
+      "pos": "fiil",
+      "uz": "ochmoq",
+      "ru": "открывать, включать",
+      "exampleTr": "Arkadaşlar, şimdi kitabın on ikinci sayfasını açın.",
+      "exampleUz": "Do‘stlar, endi kitobning o‘n ikkinchi sahifasini oching.",
+      "exampleRu": "Друзья, теперь откройте двенадцатую страницу учебника.",
+      "topic": "Buyruq mayli va kundalik ko‘rsatmalar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_09_006",
+      "lemma": "kapatmak",
+      "pos": "fiil",
+      "uz": "yopmoq / o‘chirmoq (jihozni)",
+      "ru": "закрывать, выключать",
+      "exampleTr": "Sınıf biraz serin, lütfen şu açık pencereyi kapatın.",
+      "exampleUz": "Sinf biroz salqin, iltimos ana u ochiq derazani yoping.",
+      "exampleRu": "В классе немного прохладно, пожалуйста, закройте то открытое окно.",
+      "topic": "Buyruq mayli va kundalik ko‘rsatmalar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_09_007",
+      "lemma": "dinlemek",
+      "pos": "fiil",
+      "uz": "tinglamoq / quloq solmoq",
+      "ru": "слушать",
+      "exampleTr": "Önce ses kaydını dikkatle dinleyin, sonra tekrar edin.",
+      "exampleUz": "Avval audioyozuvni diqqat bilan tinglang, keyin takrorlang.",
+      "exampleRu": "Сначала внимательно послушайте аудиозапись, затем повторите.",
+      "topic": "Buyruq mayli va kundalik ko‘rsatmalar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_09_008",
+      "lemma": "okumak",
+      "pos": "fiil",
+      "uz": "o‘qimoq",
+      "ru": "читать, учиться",
+      "exampleTr": "Bu kısa diyaloğu sırayla ve sesli olarak okuyun.",
+      "exampleUz": "Bu qisqa dialogni navbat bilan va ovoz chiqarib o‘qing.",
+      "exampleRu": "Прочитайте этот короткий диалог по очереди и вслух.",
+      "topic": "Buyruq mayli va kundalik ko‘rsatmalar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_09_009",
+      "lemma": "yazmak",
+      "pos": "fiil",
+      "uz": "yozmoq",
+      "ru": "писать",
+      "exampleTr": "Yeni ifadeleri defterinize temiz ve okunaklı yazın.",
+      "exampleUz": "Yangi iboralarni daftaringizga ozoda va tushunarli yozing.",
+      "exampleRu": "Запишите новые выражения в тетрадь аккуратно и разборчиво.",
+      "topic": "Buyruq mayli va kundalik ko‘rsatmalar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_09_010",
+      "lemma": "bakmak",
+      "pos": "fiil",
+      "uz": "qaramoq",
+      "ru": "смотреть, взглянуть",
+      "exampleTr": "Önce mutlaka sağa ve sola bakın, sonra karşıya geçin.",
+      "exampleUz": "Avval albatta o‘ngga va chapga qarang, keyin narigi tomonga o‘ting.",
+      "exampleRu": "Сначала обязательно посмотрите направо и налево, потом переходите дорогу.",
+      "topic": "Buyruq mayli va kundalik ko‘rsatmalar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_09_011",
+      "lemma": "durmak",
+      "pos": "fiil",
+      "uz": "to‘xtamoq / turmoq",
+      "ru": "останавливаться, стоять",
+      "exampleTr": "Kırmızı ışık yanıyor, hemen burada durun ve geçmeyin!",
+      "exampleUz": "Qizil chiroq yonyapti, darhol shu yerda to‘xtang va o‘tmang!",
+      "exampleRu": "Горит красный свет, остановитесь прямо здесь и не переходите!",
+      "topic": "Buyruq mayli va kundalik ko‘rsatmalar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_09_012",
+      "lemma": "geçmek",
+      "pos": "fiil",
+      "uz": "o‘tmoq",
+      "ru": "проходить, переходить",
+      "exampleTr": "Yeşil ışık yanıyor, şimdi yaya geçidinden güvenle geçin.",
+      "exampleUz": "Yashil chiroq yondi, endi piyodalar o‘tish joyidan xavfsiz o‘ting.",
+      "exampleRu": "Горит зелёный свет, теперь спокойно переходите по пешеходному переходу.",
+      "topic": "Buyruq mayli va kundalik ko‘rsatmalar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_09_013",
+      "lemma": "girmek",
+      "pos": "fiil",
+      "uz": "kirmoq",
+      "ru": "входить",
+      "exampleTr": "Önce kapıyı çalın, sonra lütfen sakin bir şekilde odaya girin.",
+      "exampleUz": "Avval eshikni taqillating, keyin iltimos xotirjamlik bilan xonaga kiring.",
+      "exampleRu": "Сначала постучите в дверь, а затем спокойно войдите в комнату.",
+      "topic": "Buyruq mayli va kundalik ko‘rsatmalar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_09_014",
+      "lemma": "çıkmak",
+      "pos": "fiil",
+      "uz": "chiqmoq",
+      "ru": "выходить, подниматься",
+      "exampleTr": "Ders bitti, merdivenlerden sakin ve düzenli çıkın.",
+      "exampleUz": "Dars tugadi, zinapoyalardan sokin va tartibli chiqing.",
+      "exampleRu": "Урок окончен, выходите по лестнице спокойно и организованно.",
+      "topic": "Buyruq mayli va kundalik ko‘rsatmalar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_09_015",
+      "lemma": "dikkat",
+      "pos": "isim",
+      "uz": "diqqat / ehtiyot",
+      "ru": "внимание, осторожность",
+      "exampleTr": "Dikkat, yerler ıslak! Lütfen koridorda koşmayın, yavaş yürüyün.",
+      "exampleUz": "Diqqat, pol nam! Iltimos, yo‘lakda yugurmang, sekin yuring.",
+      "exampleRu": "Осторожно, пол мокрый! Пожалуйста, не бегайте в коридоре, идите медленно.",
+      "topic": "Buyruq mayli va kundalik ko‘rsatmalar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_09_016",
+      "lemma": "yasak",
+      "pos": "sıfat",
+      "uz": "taqiqlangan / man etilgan",
+      "ru": "запрещённый, запрещено",
+      "exampleTr": "Bu müzede flaşlı fotoğraf çekmek kesinlikle yasak.",
+      "exampleUz": "Bu muzeyda chiroqcha bilan rasmga olish qat’iyan taqiqlangan.",
+      "exampleRu": "В этом музее строго запрещено фотографировать со вспышкой.",
+      "topic": "Buyruq mayli va kundalik ko‘rsatmalar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_09_017",
+      "lemma": "lütfen",
+      "pos": "zarf",
+      "uz": "iltimos / marhamat qilib",
+      "ru": "пожалуйста",
+      "exampleTr": "Lütfen biraz daha yavaş konuşun, yeni kelimeleri not alıyorum.",
+      "exampleUz": "Iltimos, biroz sekinroq gapiring, yangi so‘zlarni yozib olyapman.",
+      "exampleRu": "Пожалуйста, говорите немного медленнее, я записываю новые слова.",
+      "topic": "Buyruq mayli va kundalik ko‘rsatmalar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_09_018",
+      "lemma": "sessiz",
+      "pos": "sıfat",
+      "uz": "sokin / jim / shovqinsiz",
+      "ru": "тихий, бесшумный",
+      "exampleTr": "Kütüphanede lütfen sessiz olun ve telefonunuzu kapatın.",
+      "exampleUz": "Kutubxonada iltimos jim bo‘ling va telefoningizni o‘chiring.",
+      "exampleRu": "В библиотеке, пожалуйста, соблюдайте тишину и выключите телефон.",
+      "topic": "Buyruq mayli va kundalik ko‘rsatmalar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_09_019",
+      "lemma": "yavaş",
+      "pos": "sıfat",
+      "uz": "sekin / asta",
+      "ru": "медленный, медленно",
+      "exampleTr": "Yol çok kalabalık, lütfen bisikleti biraz daha yavaş sür.",
+      "exampleUz": "Yo‘l juda gavjum, iltimos velosipedni biroz sekinroq hayda.",
+      "exampleRu": "На дороге многолюдно, пожалуйста, поезжай на велосипеде помедленнее.",
+      "topic": "Buyruq mayli va kundalik ko‘rsatmalar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_09_020",
+      "lemma": "hızlı",
+      "pos": "sıfat",
+      "uz": "tez",
+      "ru": "быстрый, быстро",
+      "exampleTr": "Çok hızlı yürümeyin, yağmurdan sonra kaldırım kaygan oluyor.",
+      "exampleUz": "Juda tez yurmang, yomg‘irdan keyin yo‘lak sirpanchiq bo‘ladi.",
+      "exampleRu": "Не идите слишком быстро, после дождя тротуар бывает скользким.",
+      "topic": "Buyruq mayli va kundalik ko‘rsatmalar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_09_021",
+      "lemma": "sağ",
+      "pos": "isim",
+      "uz": "o‘ng / o‘ng tomon",
+      "ru": "право, правая сторона",
+      "exampleTr": "Trafik lambasından sağa dönün, okul hemen karşınızda.",
+      "exampleUz": "Svetofordan o‘ngga buriling, maktab shundoq qarshingizda.",
+      "exampleRu": "Поверните направо на светофоре, школа прямо перед вами.",
+      "topic": "Buyruq mayli va kundalik ko‘rsatmalar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_09_022",
+      "lemma": "sol",
+      "pos": "isim",
+      "uz": "chap / chap tomon",
+      "ru": "лево, левая сторона",
+      "exampleTr": "İkinci kavşaktan sola dönün, eczane sol tarafta kalıyor.",
+      "exampleUz": "Ikkinchi chorrahadan chapga buriling, dorixona chap tomonda qoladi.",
+      "exampleRu": "Поверните налево на втором перекрёстке, аптека остаётся с левой стороны.",
+      "topic": "Buyruq mayli va kundalik ko‘rsatmalar",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_09_023",
+      "lemma": "tahta",
+      "pos": "isim",
+      "uz": "doska / taxta",
+      "ru": "доска (школьная), дерево",
+      "exampleTr": "Ali, lütfen tahtaya gel ve bugünün tarihini yaz.",
+      "exampleUz": "Ali, iltimos doskaga chiq va bugungi sanani yoz.",
+      "exampleRu": "Али, пожалуйста, выйди к доске и напиши сегодняшнюю дату.",
+      "topic": "Buyruq mayli va kundalik ko‘rsatmalar",
+      "cefrLevel": "A1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_a1_09_1",
+      "front": "Oturmak",
+      "ipa": "[o-tur-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "O‘tirmoq / yashamoq",
+      "backRu": "Садиться, сидеть; проживать",
+      "example": "Lütfen içeri girin ve şöyle ön sıraya oturun.",
+      "exampleUz": "Iltimos, ichkariga kiring va mana bu oldingi qatorga o‘tiring.",
+      "exampleRu": "Пожалуйста, войдите и садитесь на первый ряд."
+    },
+    {
+      "id": "fc_tr_a1_09_2",
+      "front": "Kalkmak",
+      "ipa": "[kalk-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "O‘rnidan turmoq / uyg‘onmoq",
+      "backRu": "Вставать, подниматься",
+      "example": "Sabah erken kalk ve derse zamanında gel.",
+      "exampleUz": "Ertalab barvaqt tur va darsga vaqtida kel.",
+      "exampleRu": "Вставай утром рано и приходи на урок вовремя."
+    },
+    {
+      "id": "fc_tr_a1_09_3",
+      "front": "Kapatmak",
+      "ipa": "[ka-pat-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Yopmoq / o‘chirmoq",
+      "backRu": "Закрывать, выключать",
+      "example": "Sınıf serin, lütfen şu pencereyi kapatın.",
+      "exampleUz": "Sinf salqin, iltimos ana u derazani yoping.",
+      "exampleRu": "В классе прохладно, пожалуйста, закройте вон то окно."
+    },
+    {
+      "id": "fc_tr_a1_09_4",
+      "front": "Dinlemek",
+      "ipa": "[din-le-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Tinglamoq",
+      "backRu": "Слушать",
+      "example": "Önce ses kaydını dikkatle dinleyin.",
+      "exampleUz": "Avval audioyozuvni diqqat bilan tinglang.",
+      "exampleRu": "Сначала внимательно послушайте аудиозапись."
+    },
+    {
+      "id": "fc_tr_a1_09_5",
+      "front": "Durmak",
+      "ipa": "[dur-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "To‘xtamoq / harakatsiz qolmoq (≠ kalkmak)",
+      "backRu": "Останавливаться, стоять (≠ kalkmak)",
+      "example": "Kırmızı ışıkta mutlaka durun ve geçmeyin!",
+      "exampleUz": "Qizil chiroqda albatta to‘xtang va o‘tmang!",
+      "exampleRu": "На красный свет обязательно остановитесь и не переходите!"
+    },
+    {
+      "id": "fc_tr_a1_09_6",
+      "front": "Dikkat",
+      "ipa": "[dik-KAT]",
+      "partOfSpeech": "isim",
+      "backUz": "Diqqat / ehtiyot",
+      "backRu": "Внимание, осторожность",
+      "example": "Dikkat, yerler ıslak, koridorda koşmayın!",
+      "exampleUz": "Diqqat, pol nam, yo‘lakda yugurmang!",
+      "exampleRu": "Осторожно, пол мокрый, не бегайте по коридору!"
+    },
+    {
+      "id": "fc_tr_a1_09_7",
+      "front": "Yasak",
+      "ipa": "[ya-SAK]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Taqiqlangan / man etilgan",
+      "backRu": "Запрещено, запрещённый",
+      "example": "Kütüphanede yüksek sesle konuşmak yasak.",
+      "exampleUz": "Kutubxonada baland ovozda gaplashish taqiqlangan.",
+      "exampleRu": "В библиотеке запрещено громко разговаривать."
+    },
+    {
+      "id": "fc_tr_a1_09_8",
+      "front": "Sessiz",
+      "ipa": "[ses-SİZ]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Sokin / jim",
+      "backRu": "Тихий, бесшумный",
+      "example": "Lütfen okuma salonunda sessiz olun.",
+      "exampleUz": "Iltimos, o‘quv zalida jim bo‘ling.",
+      "exampleRu": "Пожалуйста, соблюдайте тишину в читальном зале."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_a1_09_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Yolcu: Affedersiniz, müze nerede? Buradan nasıl gidiyorum?",
+        "Ahmet: ___"
+      ],
+      "difficulty": "easy",
+      "text": "Ko‘chada muzeyga borish yo‘lini Emir kipi bilan aniq va xushmuomala ko‘rsatuvchi javobni tanlang:",
+      "textRu": "Выберите вежливый и верный ответ в повелительном наклонении с объяснением дороги к музею:",
+      "options": [
+        "Düz gitin, sağa dönme, kırmızı ışıkta geçin!",
+        "Buradan düz gidin, köşeden sağa dönün, kırmızı ışıkta durun ve yeşil ışıkta geçin.",
+        "Buradan düz gelme, sola kalkın ve tahtaya yazın.",
+        "Müze yasak, burada sessiz okuyun."
+      ],
+      "correctIndex": 1,
+      "explanation": "«gitmek» → «gidin» (t→d yumshashi), «dönün», «durun» va «geçin» yo‘l ko‘rsatishda tabiiy va to‘g‘ri Emir kipi shakllari.",
+      "explanationRu": "«gidin» (с озвончением t→d), «dönün», «durun» и «geçin» — правильные и естественные формы указания пути.",
+      "explanations": [
+        "«gitin» xato (to‘g‘risi: «gidin») va qizil chiroqda o‘tish xavfli.",
+        "To‘g‘ri! Barcha buyruq shakllari va yo‘l qoidalari to‘liq to‘g‘ri.",
+        "«sola kalkın» va «tahtaya yazın» yo‘l ko‘rsatishga mos emas.",
+        "Bu gap yo‘l haqidagi savolga javob bermaydi."
+      ]
+    },
+    {
+      "id": "q_tr_a1_09_m2",
+      "skillDomain": "grammar",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Unli bilan tugagan «dinlemek» va 3-shaxs «gelmek» fe’llari Emir kipida qaysi qatorda to‘g‘ri yozilgan?",
+      "textRu": "В какой строке верно образованы формы Emir kipi для «dinlemek» (Siz) и «gelmek» (O)?",
+      "options": [
+        "Siz dikkatle dinleyin, Ali de hemen gelsin.",
+        "Siz dikkatle dinlein, Ali de hemen gelsın.",
+        "Siz dikkatle dinleyin, Ali de hemen gelin.",
+        "Siz dikkatle dinleyun, Ali de hemen gelsün."
+      ],
+      "correctIndex": 0,
+      "explanation": "Unlidan keyin «y» qo‘shilib «dinleyin» bo‘ladi; 3-shaxs birlik («O / Ali») uchun esa ingichka «-sin» ulanib «gelsin» yasaladi.",
+      "explanationRu": "После гласной ставится «y» → «dinleyin»; для 3-го лица «O» (Ali) после мягкой «e» → «gelsin».",
+      "explanations": [
+        "To‘g‘ri! Ikkala shakl ham «y» bog‘lovchisi va 4-yo‘nalishli unli uyg‘unligiga mos.",
+        "«dinlein» da «y» tushib qolgan, «gelsın» esa unli uyg‘unligini buzadi.",
+        "Ali (3-shaxs) uchun «gelin» (Siz) emas, «gelsin» ishlatiladi.",
+        "«dinleyun» va «gelsün» lablangan unli xatosi."
+      ]
+    },
+    {
+      "id": "q_tr_a1_09_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "«Kütüphanede yüksek sesle konuşmak yasak, lütfen sessiz olun ve telefonları kapatın» yozuvi nimani bildiradi?",
+      "textRu": "Что означает объявление «Kütüphanede yüksek sesle konuşmak yasak, lütfen sessiz olun ve telefonları kapatın»?",
+      "options": [
+        "Kutubxonada tez yuguring va derazalarni oching",
+        "Kutubxonada baland ovozda o‘qing va telefonni yoqing",
+        "Kutubxonada baland ovozda gaplashish taqiqlangan, iltimos jim bo‘ling va telefonlarni o‘chiring",
+        "Kutubxonada o‘tirish taqiqlangan, eshik oldida kuting"
+      ],
+      "correctIndex": 2,
+      "explanation": "«yasak» = taqiqlangan, «sessiz olun» = jim bo‘ling, «telefonları kapatın» = telefonlarni o‘chiring.",
+      "explanationRu": "«yasak» = запрещено, «sessiz olun» = соблюдайте тишину, «telefonları kapatın» = выключите телефоны.",
+      "explanations": [
+        "Yugurish va deraza ochish bu yozuvda yo‘q.",
+        "«kapatın» — yoqing emas, o‘chiring/yoping degani.",
+        "To‘g‘ri! Barcha kalit so‘zlar aniq tarjima qilingan.",
+        "O‘tirish taqiqlangani aytilmagan."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_a1_09_reinf",
+    "skillDomain": "grammar",
+    "questionType": "multiple_choice",
+    "difficulty": "easy",
+    "text": "Mustahkamlash: «Iltimos, eshik oldida kutmang!» (beklemek — Siz, inkor) gapining to‘g‘ri shakli qaysi?",
+    "textRu": "Закрепление: выберите верную отрицательную форму «Siz» для «Пожалуйста, не ждите у двери!»:",
+    "options": [
+      "Lütfen kapıda beklemeyin!",
+      "Lütfen kapıda beklemein!",
+      "Lütfen kapıda beklemayın!",
+      "Lütfen kapıda beklemesin!"
+    ],
+    "correctIndex": 0,
+    "explanation": "«bekle-» ingichka unlili fe’l bo‘lgani uchun inkor «-me» oladi, unlidan keyin «y» qo‘shilib «beklemeyin» bo‘ladi.",
+    "explanationRu": "Глагол «beklemek» мягкий → «-me» + соединительная «y» + «-in» = «beklemeyin».",
+    "explanations": [
+      "To‘g‘ri! «bekle + me + y + in» = «beklemeyin».",
+      "Ikki unli orasiga «y» qo‘shilishi shart («beklemein» xato).",
+      "«bekle-» ingichka unlili, «-mayın» qalin unli qo‘shimchasi mos kelmaydi.",
+      "«beklemesin» — 3-shaxs («O / u kutmasin») shakli."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "durmak",
+      "turkishMeaningUz": "to‘xtamoq / harakatsiz qolmoq (o‘rnidan turmoq = kalkmak)",
+      "turkishMeaningRu": "останавливаться, стоять (вставать = kalkmak)",
+      "uzbekLookalike": "turmoq",
+      "uzbekMeaning": "o‘rnidan turmoq / uyg‘onmoq (TR: kalkmak)",
+      "exampleTr": "Kırmızı ışıkta hemen durun, sabahları ise erken kalkın!"
+    }
+  ],
+  "coversAuditGaps": [
+    "Imperative mood (Emir Kipi: gel, gelme, gelin, gelmeyin, gelsin)",
+    "Give and follow simple classroom/street imperative instructions (gelin, oturun, kapatın, beklemeyin).",
+    "High-frequency core A1 verbs (~80–120 verbs needed; ~15 explicitly drilled)"
+  ],
+  "culturalNoteUz": "Turkiyada ko‘cha va transportda «Dikkat!» (Ehtiyot bo‘ling!), «Yasak!» (Taqiqlangan!) hamda «Giriniz / Çıkınız / Bekleyiniz» kabi rasmiy buyruq yozuvlarini tez-tez uchratasiz. Suhbatda esa «Lütfen» so‘zini qo‘shish nutqingizni juda muloyim qiladi.",
+  "culturalNoteRu": "На улицах и в транспорте Турции часто встречаются надписи «Dikkat!», «Yasak!», «Giriniz / Çıkınız / Bekleyiniz». В живой речи добавление слова «Lütfen» делает любую просьбу вежливой.",
+  "reviewStatus": "published"
+}

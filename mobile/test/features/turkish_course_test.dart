@@ -116,6 +116,69 @@ void main() {
         reason: lesson.id,
       );
     }
+
+    // A1.2 pilot parity (tr_a1_b: lessons 07–14, 17 steps, 180 vocab, 64 flashcards, remote routing)
+    const pilotIds = [
+      'lesson_tr_a1_07',
+      'lesson_tr_a1_08',
+      'lesson_tr_a1_09',
+      'lesson_tr_a1_10',
+      'lesson_tr_a1_11',
+      'lesson_tr_a1_12',
+      'lesson_tr_a1_13',
+      'lesson_tr_a1_14',
+    ];
+    const expectedVocab = [23, 23, 23, 23, 22, 22, 22, 22];
+    var pilotVocabTotal = 0;
+    var pilotFcTotal = 0;
+    for (var i = 0; i < pilotIds.length; i++) {
+      final id = pilotIds[i];
+      final lesson = turkishLessons[id];
+      expect(lesson, isNotNull, reason: id);
+      expect(lesson!.steps, hasLength(17), reason: id);
+      final vocabStep = lesson.steps.firstWhere(
+        (s) => s.id == '${id}_s09b_vocab_bank',
+      );
+      expect(vocabStep.turkishVocabBank, isNotNull, reason: id);
+      expect(
+        vocabStep.turkishVocabBank!.items,
+        hasLength(expectedVocab[i]),
+        reason: id,
+      );
+      final fcStep = lesson.steps.firstWhere(
+        (s) => s.id == '${id}_s09_remember',
+      );
+      expect(fcStep.flashcards, hasLength(8), reason: id);
+      pilotVocabTotal += vocabStep.turkishVocabBank!.items.length;
+      pilotFcTotal += fcStep.flashcards!.length;
+    }
+    expect(pilotVocabTotal, 180);
+    expect(pilotFcTotal, 64);
+
+    final a1ExitNode = turkishRoadmapNodes.firstWhere(
+      (n) => n.id == 'node_tr_a1_99',
+    );
+    expect(a1ExitNode.prerequisites, ['node_tr_a1_14']);
+
+    for (final remotePath in [
+      '/lesson-media/turkish/audio_tr_a1_07.mp3',
+      '/lesson-media/turkish/fc_tr_a1_07_1.mp3',
+      '/lesson-media/turkish/audio_tr_a1_07_vocab.mp3',
+    ]) {
+      final resolved = resolveTurkishMediaSource(remotePath);
+      expect(resolved, isNotNull, reason: remotePath);
+      expect(resolved!.isRemote, isTrue, reason: remotePath);
+      expect(
+        resolved.remoteUrl,
+        'https://bilimyol.uz$remotePath',
+        reason: remotePath,
+      );
+    }
+    final bundledScene = resolveTurkishMediaSource(
+      '/lesson-media/turkish/scene_hospital_clinic.png',
+    );
+    expect(bundledScene, isNotNull);
+    expect(bundledScene!.isRemote, isFalse);
   });
 
   test('Turkish İ/i and I/ı normalization, CEFR placement isolation, and Demo AI Speaking Partner work cleanly', () async {

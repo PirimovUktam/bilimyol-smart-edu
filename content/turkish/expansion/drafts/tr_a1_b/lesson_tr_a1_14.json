@@ -1,0 +1,872 @@
+{
+  "id": "lesson_tr_a1_14",
+  "skillId": "skill_tr_writing",
+  "skillDomain": "writing",
+  "cefrLevel": "A1",
+  "estimatedMinutes": 24,
+  "episodeTitle": "14-qism · Anketa to‘ldirish va ilk turkcha otkritka",
+  "title": "A1 mustaqil yozuv ustaxonasi (anketa to‘ldirish va 40–50 so‘zlik shaxsiy xat/otkritka)",
+  "titleRu": "Мастерская самостоятельного письма A1: анкеты и личная открытка (40–50 слов)",
+  "summary": "Mehmonxona va kurs ro‘yxat anketalarini (ad, soyad, uyruk, pasaport, tarih, e-posta, imza) to‘g‘ri to‘ldirish hamda 45–60 so‘zlik samimiy turkcha otkritka va shaxsiy xat yozish.",
+  "summaryRu": "Заполнение регистрационных анкет (имя, фамилия, гражданство, паспорт, дата, e-posta, подпись) и самостоятельное написание тёплой личной открытки или письма на 45–60 слов.",
+  "canDoUz": "Mehmonxona yoki kurs ro‘yxat anketasini (ism, familiya, fuqarolik, pasport, sana, elektron pochta, imzo) mustaqil to‘ldira olaman va oilam yoki do‘stimga 45–60 so‘zlik sodda turkcha otkritka/xat yoza olaman.",
+  "canDoRu": "Могу самостоятельно заполнить анкету в отеле или на курсах (имя, фамилия, гражданство, паспорт, дата, e-posta, подпись) и написать простую личную открытку или письмо на 45–60 слов.",
+  "sceneVisualId": "scene_cappadocia_travel",
+  "sceneVisualAltUz": "Kapadokiyadagi shinam tosh mehmonxona va tonggi havo sharlari manzarasida otkritka yozayotgan sayohatchi.",
+  "sceneVisualAltRu": "Уютный каменный отель в Каппадокии и путешественник, пишущий открытку на фоне утренних воздушных шаров.",
+  "hookUz": "Tasavvur qiling: Kapadokiyadagi shinam tosh mehmonxonaga yetib keldingiz. Qabulxonada sizga turkcha «Kayıt Formu» uzatishdi, kechqurun esa Toshkentdagi oilangizga ilk turkcha otkritkangizni yozyapsiz!",
+  "hookRu": "Представьте: вы приехали в уютный каменный отель в Каппадокии. На ресепшене вам дают турецкую анкету «Kayıt Formu», а вечером вы пишете семье в Ташкент свою первую открытку на турецком!",
+  "dialogueAudioId": "audio_tr_a1_14",
+  "dialogueLines": [
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Kapadokya Taş Otel'e hoş geldiniz! Giriş işlemi için bu kısa kayıt formunu doldurur musunuz?",
+      "uz": "Kapadokiya Tosh Mehmonxonasiga xush kelibsiz! Kirish rasmiylashtiruvi uchun ushbu qisqa ro‘yxat anketasini to‘ldirib berasizmi?",
+      "ru": "Добро пожаловать в отель «Каппадокия Таш»! Не заполните ли вы эту короткую регистрационную анкету для заселения?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Hoş bulduk! Tabii, hemen dolduruyorum. İlk satıra adımı ve soyadımı yazıyorum, doğru mu?",
+      "uz": "Xush ko‘rdik! Albatta, hoziroq to‘ldiryapman. Birinchi qatorga ismim va familiyamni yozyapman, to‘g‘rimi?",
+      "ru": "Рад встрече! Конечно, сейчас заполню. В первую строку я пишу имя и фамилию, верно?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Evet, pasaporttaki gibi yazın lütfen. Altına uyruk, doğum tarihi ve pasaport numarası geliyor.",
+      "uz": "Ha, iltimos pasportdagidek yozing. Tagiga fuqarolik, tug‘ilgan sana va pasport raqami keladi.",
+      "ru": "Да, напишите, пожалуйста, как в паспорте. Ниже идут гражданство, дата рождения и номер паспорта."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Uyruk kısmına Özbekistan yazıyorum. Giriş tarihi on iki Mayıs, çıkış tarihi on beş Mayıs.",
+      "uz": "Fuqarolik qismiga O‘zbekiston deb yozyapman. Kirish sanasi o‘n ikkinchi may, chiqish sanasi o‘n beshinchi may.",
+      "ru": "В графе гражданства пишу «Узбекистан». Дата заезда — двенадцатое мая, дата выезда — пятнадцатое мая."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Harika. E-posta adresinizi de ekleyin, fatura ve şehir rehberi e-posta ile geliyor.",
+      "uz": "Ajoyib. Elektron pochta manzilingizni ham qo‘shing, hisob-faktura va shahar qo‘llanmasi elektron pochta orqali keladi.",
+      "ru": "Отлично. Добавьте и ваш адрес электронной почты: счёт и путеводитель по городу приходят на почту."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Tamam, en alttaki boşluğa da imzamı atıyorum. Bir sorum var: yakında kartpostal satan yer var mı?",
+      "uz": "Xo‘p, eng pastki bo‘sh joyga imzomni ham qo‘yyapman. Bir savolim bor: yaqin atrofda otkritka sotadigan joy bormi?",
+      "ru": "Хорошо, в самом низу ставлю подпись. У меня вопрос: поблизости есть место, где продают открытки?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Evet, resepsiyonun yanında güzel Kapadokya kartpostalları var. Posta kutusu kapının yanında; kartpostalı buradan ailenize hemen gönderin.",
+      "uz": "Ha, qabulxonaning yonida chiroyli Kapadokiya otkritkalari bor. Pochta qutisi eshikning yonida; otkritkani shu yerdan oilangizga darhol jo‘nating.",
+      "ru": "Да, рядом с ресепшеном есть красивые открытки с видами Каппадокии. Почтовый ящик у двери; отправьте открытку семье прямо отсюда."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Çok güzel! Bu akşam Taşkent'teki aileme ilk Türkçe kartpostalımı yazıyorum.",
+      "uz": "Juda zo‘r! Bugun kechqurun Toshkentdagi oilamga ilk turkcha otkritkamni yozyapman.",
+      "ru": "Замечательно! Сегодня вечером я напишу семье в Ташкент свою первую открытку на турецком."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_a1_14_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "easy",
+    "text": "Mehmonxona qabulxonasidagi dialogga ko‘ra, Sardor anketaga qaysi kirish va chiqish sanalarini yozadi?",
+    "textRu": "Какие даты заезда и выезда Сардор вписывает в анкету согласно диалогу на ресепшене?",
+    "options": [
+      "10-maydan 14-maygacha",
+      "12-maydan 15-maygacha",
+      "12-apreldan 15-aprelgacha",
+      "15-maydan 18-maygacha"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dialogda Sardor «Giriş tarihi on iki Mayıs, çıkış tarihi on beş Mayıs» (12-maydan 15-maygacha) deydi.",
+    "explanationRu": "В диалоге Сардор говорит: «Giriş tarihi on iki Mayıs, çıkış tarihi on beş Mayıs» (с 12 по 15 мая).",
+    "explanations": [
+      "10 va 14 sanalari dialogda tilga olinmagan.",
+      "To‘g‘ri! Kirish sanasi — 12-may, chiqish sanasi — 15-may.",
+      "Oy aprel (Nisan) emas, may (Mayıs).",
+      "15-may kirish emas, chiqish sanasi."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Anketa xaritasi · Tez start",
+      "badgeRu": "Анкета · Быстрый старт",
+      "title": "Har bir turkcha anketada uchraydigan 7 band",
+      "titleRu": "7 полей, которые есть в каждой турецкой анкете",
+      "turkishText": "Ad · Soyad · Uyruk · Doğum Tarihi · Pasaport No · E-posta · İmza",
+      "pronunciation": "[ad · so-YAD · uy-RUK · do-UM ta-ri-Hİ · e-POS-ta · im-ZA]",
+      "uzExplanation": "Mehmonxona, kutubxona yoki til kursi anketalarida aynan shu 7 ta sarlavha uchraydi: «Ad» (ism), «Soyad» (familiya), «Uyruk» (fuqarolik), «Doğum Tarihi» (tug‘ilgan sana), «E-posta» (elektron pochta) va «İmza» (imzo).",
+      "ruExplanation": "В анкетах отелей, библиотек и курсов всегда встречаются эти 7 граф: Ad (имя), Soyad (фамилия), Uyruk (гражданство), Doğum Tarihi (дата рождения), Pasaport No, E-posta и İmza (подпись)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Xat va otkritka",
+      "badgeRu": "Письмо и открытка",
+      "title": "Samimiy turkcha otkritka uchun tayyor qoliplar",
+      "titleRu": "Готовые фразы для тёплой турецкой открытки",
+      "turkishText": "Sevgili ... · ...'dan selamlar! · Seni çok özlüyorum · Sevgiler!",
+      "pronunciation": "[sev-gi-Lİ · se-lam-LAR · se-Nİ çok öz-LÜ-yo-rum · sev-gi-LER]",
+      "uzExplanation": "Do‘st yoki oilaga xat «Sevgili Ailem,» yoki «Sevgili Arkadaşım,» deb boshlanadi. Yakunida «Seni/Sizi çok özlüyorum» (sog‘inyapman) va «Sevgiler!» (muhabbat bilan) ishlatiladi.",
+      "ruExplanation": "Личное письмо начинают с «Sevgili Ailem,» или «Sevgili Arkadaşım,», а заканчивают словами «Seni/Sizi çok özlüyorum» (очень скучаю) и «Sevgiler!» (с теплом/любовью)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "4 qadamli yozuv rejasi",
+      "badgeRu": "План письма из 4 шагов",
+      "title": "45–60 so‘zlik A1 otkritkani 4 qadamda yozing",
+      "titleRu": "Напишите открытку на 45–60 слов за 4 шага",
+      "turkishText": "1. Yer + Tarih + Sevgili ... → 2. Neredeyim? + Hava → 3. Ne yapıyorum? → 4. Özlüyorum + Sevgiler!",
+      "pronunciation": "Har qadamga 1–2 ta sodda şimdiki zaman gapi yozing!",
+      "uzExplanation": "Katta matn yozishdan cho‘chimang: 1) Shahar, sana va murojaat; 2) Qayerda turibsiz va ob-havo qanday; 3) Ertalab, kunduzi va kechqurun nima qilyapsiz (-iyor); 4) Sog‘inch, qachon qaytishingiz va «Sevgiler!» — 50 so‘z o‘z-o‘zidan chiqadi!",
+      "ruExplanation": "Не бойтесь объёма: 1) город, дата и обращение; 2) где вы и какая погода; 3) что делаете утром/днём/вечером (-iyor); 4) скучаю, когда вернусь и «Sevgiler!» — легко получится 50 слов!"
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe",
+      "badgeRu": "Узбекский ↔ Турецкий",
+      "title": "«Imzo chekmoq» emas — «İmza atmak»!",
+      "titleRu": "В турецком подпись «бросают» — «İmza atmak»!",
+      "turkishText": "form doldurmak · imza atmak · mesaj atmak / göndermek · tatil yapmak",
+      "pronunciation": "[form dol-dur-MAK · im-ZA at-MAK · me-SAJ at-MAK]",
+      "uzExplanation": "O‘zbek tilida «imzo chekmoq» deymiz, ammo turk tilida «imza çekmek» XATO! To‘g‘ri birikma — «imza atmak» (imzo qo‘ymoq). Xuddi shunday «xabar yubormoq» — «mesaj atmak / göndermek», «dam olmoq (ta’tilda)» esa — «tatil yapmak».",
+      "ruExplanation": "В отличие от узбекского «imzo chekmoq», по-турецки нельзя сказать «imza çekmek» — правильно только «imza atmak» (ставить подпись), «form doldurmak» (заполнять анкету) и «mesaj atmak» (отправлять сообщение)."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Diqqat!",
+      "badgeRu": "Ложный друг · Внимание!",
+      "title": "Doğum Tarihi = Tug‘ilgan SANA (tarix emas!)",
+      "titleRu": "Tarih в анкете — это «дата», а не «история»!",
+      "turkishText": "Doğum Tarihi: 14.04.2003 · Bugünün tarihi: 12.05.2026",
+      "pronunciation": "[do-UM ta-ri-Hİ · bu-gü-NÜN ta-ri-Hİ]",
+      "uzExplanation": "Turk tilida «tarih» so‘zi «tarix» fanidan tashqari eng ko‘p «SANA» ma’nosida keladi! Anketada «Doğum Tarihi» (tug‘ilgan sana), «Giriş Tarihi» (kirish sanasi) va «Çıkış Tarihi» (chiqish sanasi) yoziladi.",
+      "ruExplanation": "В турецком слово «tarih» означает не только «история», но в документах и анкетах прежде всего «дата»: «Doğum Tarihi» (дата рождения), «Giriş Tarihi» (дата заезда).",
+      "wrongUzbekTransfer": "Affedersiniz, formda neden «tarih» var? Ben tarih öğretmeni değilim! (❌ Anketadagi «Tarih»ni tarix fani deb o‘ylash)",
+      "naturalTurkish": "Doğum tarihi kısmına gün, ay ve yıl yazıyorum: 14.04.2003."
+    },
+    {
+      "kind": "native_tip",
+      "badgeUz": "Otkritka madaniyati",
+      "badgeRu": "Этикет открытки",
+      "title": "Shahar nomi, sana va apostrof qoidasi",
+      "titleRu": "Город, дата и апостроф в именах собственных",
+      "turkishText": "Kapadokya, 13 Mayıs · Antalya'dan · Taşkent'i · İstanbul'a",
+      "pronunciation": "Atoqli ot + ' + kelishik qo‘shimchasi!",
+      "uzExplanation": "Turkcha xat va otkritkalarda sana o‘ng yuqori burchakka yoziladi: «Kapadokya, 13 Mayıs». Shahar va mamlakat nomlariga kelishik qo‘shilganda albatta apostrof qo‘yiladi: «İstanbul'dan», «Taşkent'e», «Türkiye'de».",
+      "ruExplanation": "В турецких письмах город и дату пишут в правом верхнем углу («Kapadokya, 13 Mayıs»), а падежные аффиксы к названиям городов и стран всегда отделяют апострофом: «İstanbul'dan», «Taşkent'e»."
+    }
+  ],
+  "grammarLab": {
+    "title": "Xat so‘zida yumshash zanjiri: mektup → mektubum → mektubumda",
+    "titleRu": "Цепочка озвончения: mektup → mektubum → mektubumda",
+    "root": "mektup",
+    "rootMeaningUz": "maktub / xat",
+    "rootMeaningRu": "письмо",
+    "harmonyType": "4-way",
+    "chain": [
+      {
+        "suffix": "-um",
+        "surfaceForm": "mektubum",
+        "triggerVowel": "u (kalın, yuvarlak) + p → b",
+        "ruleNoteUz": "Unli bilan boshlanuvchi egalik qo‘shimchasi (-um) kelganda «p» harfi «b» ga yumshaydi (ünsüz yumuşaması): mektup + um → mektubum.",
+        "ruleNoteRu": "Перед гласным аффиксом принадлежности (-um) конечная «p» озвончается в «b»: mektubum.",
+        "meaningUz": "mening maktubim",
+        "meaningRu": "моё письмо"
+      },
+      {
+        "suffix": "-da",
+        "surfaceForm": "mektubumda",
+        "triggerVowel": "u (kalın)",
+        "ruleNoteUz": "Oxirgi unli qalin «u» bo‘lgani uchun o‘rin-payt kelishigi «-da» shaklida qo‘shiladi: «Mektubumda yeni şehrimi anlatıyorum».",
+        "ruleNoteRu": "После твёрдой «u» местный падеж принимает форму «-da»: «Mektubumda yeni şehrimi anlatıyorum».",
+        "meaningUz": "mening maktubimda",
+        "meaningRu": "в моём письме"
+      }
+    ],
+    "challengePromptUz": "«Maktubni yuboryapman» gapida «mektup» so‘ziga tushum kelishigi (-u) qo‘shilganda qaysi shakl to‘g‘ri?",
+    "challengePromptRu": "Выберите верную форму винительного падежа (-u) для слова «mektup» в фразе «Я отправляю письмо»:",
+    "challengeStem": "mektup + -u → ???",
+    "challengeOptions": ["mektupu", "mektubı", "mektubu", "mektübü"],
+    "correctOptionIndex": 2,
+    "explanationUz": "«mektup» so‘zidagi «p» harfi unli oldida «b» ga yumshaydi, qalin lablangan «u» dan keyin esa «-u» keladi: mektubu.",
+    "explanationRu": "Конечная «p» перед гласным переходит в «b», а после твёрдой огубленной «u» добавляется «-u»: mektubu."
+  },
+  "speaking": {
+    "scenario": "Mehmonxona qabulxonasida anketa ma’lumotlarini aytib berish",
+    "scenarioRu": "Устное заполнение данных анкеты на ресепшене отеля",
+    "targetPhrase": "Adım Sardor, soyadım Karimov. Uyruğum Özbekistan, giriş tarihim on iki Mayıs.",
+    "pronunciationGuide": "[a-DIM sar-DOR · so-ya-DIM ka-ri-MOV · uy-ru-UM öz-be-kis-TAN · gi-RİŞ ta-ri-HİM on i-Kİ ma-YIS]",
+    "meaningUz": "Ismim Sardor, familiyam Karimov. Fuqaroligim O‘zbekiston, kirish sanam o‘n ikkinchi may.",
+    "meaningRu": "Моё имя Сардор, фамилия Каримов. Гражданство — Узбекистан, дата заезда — двенадцатое мая.",
+    "roleplayPromptTr": "Hoş geldiniz! Kayıt formu için adınız, soyadınız, uyruğunuz ve çıkış tarihiniz nedir?",
+    "roleplayPromptUz": "Xush kelibsiz! Ro‘yxat anketasi uchun ismingiz, familiyangiz, fuqaroligingiz va chiqish sanangiz nima?",
+    "roleplayPromptRu": "Добро пожаловать! Назовите для анкеты ваши имя, фамилию, гражданство и дату выезда.",
+    "modelReplies": [
+      "Merhaba! Adım Sardor, soyadım Karimov. Uyruğum Özbekistan ve çıkış tarihim on beş Mayıs.",
+      "Hoş bulduk! Ben Madina Alimova, Özbekistanlıyım. Çıkış tarihim yirmi Haziran."
+    ],
+    "tipsUz": [
+      "«uyruk + um → uyruğum» so‘zida «k → ğ» yumshashini yumshoq cho‘zib ayting: [uy-ruu-um].",
+      "Anketa ma’lumotlarini aytayotganda «Doğum tarihim...» (Tug‘ilgan sanam...) va «Çıkış tarihim...» (Chiqish sanam...) qoliplaridan foydalaning."
+    ],
+    "tipsRu": [
+      "В «uyruğum» (uyruk + um) буква «k» переходит в «ğ» и удлиняет гласную: [уй-руу-ум].",
+      "На ресепшене используйте чёткие модели «Doğum tarihim...» и «Çıkış tarihim...»."
+    ]
+  },
+  "reading": {
+    "title": "To‘ldirilgan mehmonxona anketasi va Kapadokiya otkritkasi",
+    "titleRu": "Заполненная анкета отеля и открытка из Каппадокии",
+    "passageTr": "OTEL KAYIT FORMU\nAd: Sardor | Soyad: Karimov | Uyruk: Özbekistan\nDoğum Tarihi: 14.04.2003 | Pasaport No: FA 482910\nE-posta: sardor.karimov@posta.uz | Giriş Tarihi: 12.05.2026 | Çıkış Tarihi: 15.05.2026\n\nKAPADOKYA KARTPOSTALI\nKapadokya, 13 Mayıs\n\nSevgili Ailem,\nKapadokya'dan hepinize sıcak selamlar! Şu an Göreme'de küçük ve sakin bir taş otelde kalıyorum. Burada hava güneşli ama sabahları biraz serin. Her sabah gökyüzünde renkli balonlar görüyorum ve bol bol fotoğraf çekiyorum. Öğleden sonra yürüyüş yapıyorum, akşam ise sıcak çorba ve çay içiyorum. Tatilim çok güzel geçiyor ama sizi ve Taşkent'i şimdiden çok özlüyorum. Pazartesi günü İstanbul'a dönüyorum. Herkese kucak dolusu sevgiler!\n\nSardor",
+    "question": {
+      "id": "q_tr_a1_14_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "easy",
+      "text": "Mehmonxona ro‘yxat anketasiga ko‘ra Sardor mehmonxonada qaysi sanalarda qoladi?",
+      "textRu": "В какие даты Сардор останавливается в отеле согласно регистрационной анкете?",
+      "options": [
+        "12-maydan 15-maygacha (uch kecha)",
+        "13-maydan 16-maygacha (uch kecha)",
+        "14-apreldan 15-maygacha (bir oy)",
+        "12-maydan 20-maygacha (sakkiz kecha)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Anketada «Giriş Tarihi: 12.05.2026» va «Çıkış Tarihi: 15.05.2026» deb yozilgan.",
+      "explanationRu": "В анкете указано: «Giriş Tarihi: 12.05.2026» и «Çıkış Tarihi: 15.05.2026» (с 12 по 15 мая).",
+      "explanations": [
+        "To‘g‘ri! Kirish sanasi 12.05.2026, chiqish sanasi 15.05.2026 — jami uch kecha.",
+        "13-may — otkritka yozilgan sana, mehmonxonaga kirish sanasi emas.",
+        "14.04.2003 — Sardorning tug‘ilgan sanasi (Doğum Tarihi).",
+        "20-may sanasi anketada ham, otkritkada ham yo‘q."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_a1_14_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "easy",
+        "text": "Otkritka matniga ko‘ra Kapadokiyada ob-havo qanday?",
+        "textRu": "Какая погода в Каппадокии согласно тексту открытки?",
+        "options": [
+          "Kun bo‘yi yomg‘irli va qattiq shamolli",
+          "Kechasi qorli, kunduzi juda sovuq",
+          "Quyoshli, lekin ertalablari biroz salqin",
+          "Bulutli va juda issiq"
+        ],
+        "correctIndex": 2,
+        "explanation": "Sardor «Burada hava güneşli ama sabahları biraz serin» (Bu yerda havo quyoshli, lekin ertalablari biroz salqin) deb yozgan.",
+        "explanationRu": "Сардор пишет: «Burada hava güneşli ama sabahları biraz serin» (Здесь солнечно, но по утрам немного прохладно).",
+        "explanations": [
+          "Matnda yomg‘ir yoki shamol haqida aytilmagan.",
+          "Qor yoki qattiq sovuq tilga olinmagan.",
+          "To‘g‘ri! «güneşli» — quyoshli, «sabahları biraz serin» — ertalablari biroz salqin.",
+          "Bulutli yoki juda issiq ekani yozilmagan."
+        ]
+      },
+      {
+        "id": "q_tr_a1_14_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Otkritkaga ko‘ra Sardor dushanba kuni qayerga qaytadi?",
+        "textRu": "Куда Сардор возвращается в понедельник согласно открытке?",
+        "options": [
+          "To‘g‘ridan-to‘g‘ri Toshkentga",
+          "Anqaradagi til kursiga",
+          "Antaliya dengiz bo‘yiga",
+          "Istanbulga"
+        ],
+        "correctIndex": 3,
+        "explanation": "Otkritka oxirida «Pazartesi günü İstanbul'a dönüyorum» (Dushanba kuni Istanbulga qaytyapman) deb yozilgan.",
+        "explanationRu": "В конце открытки написано: «Pazartesi günü İstanbul'a dönüyorum» (В понедельник я возвращаюсь в Стамбул).",
+        "explanations": [
+          "Sardor Toshkentni sog‘inyapti, lekin dushanba kuni Istanbulga qaytadi.",
+          "Anqara otkritkada tilga olinmagan.",
+          "Antaliya yoki dengiz bo‘yi haqida matnda gap yo‘q.",
+          "To‘g‘ri! «Pazartesi günü İstanbul'a dönüyorum» — dushanba kuni Istanbulga qaytadi."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_a1_14_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "easy",
+      "text": "Otkritkadagi salomlashuv gapini to‘g‘ri turkcha tartibda tuzing («Istanbuldan sizga samimiy salomlar yuboryapman»):",
+      "textRu": "Расставьте слова в правильном порядке для фразы из открытки («Шлю вам тёплый привет из Стамбула»):",
+      "orderedTokens": [
+        "İstanbul'dan",
+        "size",
+        "sıcak",
+        "selamlar",
+        "gönderiyorum"
+      ],
+      "acceptedAnswers": [
+        "İstanbul'dan size sıcak selamlar gönderiyorum",
+        "İstanbul'dan size sıcak selamlar gönderiyorum."
+      ],
+      "explanation": "Turk tilida qayerdan (İstanbul'dan) + kimga (size) + qanday narsani (sıcak selamlar) + fe’l (gönderiyorum) tartibi eng tabiiy hisoblanadi.",
+      "explanationRu": "В турецком естественный порядок: откуда (İstanbul'dan) + кому (size) + что (sıcak selamlar) + глагол в конце (gönderiyorum).",
+      "wrongFeedback": "Fe’l («gönderiyorum») gap oxirida, «sıcak» sifati esa «selamlar» oldida kelishi kerak.",
+      "wrongFeedbackRu": "Глагол «gönderiyorum» ставится в конце, а прилагательное «sıcak» — перед «selamlar»."
+    },
+    "freePrompt": {
+      "id": "q_tr_a1_14_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 45,
+      "text": "A1 mustaqil yozuv ustaxonasi: tasavvur qiling, siz Turkiyadagi bir shaharda (Antaliya, Istanbul, Izmir yoki Kapadokiya) ta’tildasiz. O‘zbekistondagi oilangiz yoki yaqin do‘stingizga kamida 45 so‘zlik samimiy turkcha otkritka yoki shaxsiy xat yozing. Xatda sana/shahar, murojaat («Sevgili ...»), qayerda ekaningiz va ob-havo, kundalik mashg‘ulotlaringiz (-iyor), sog‘inch («özlüyorum») va iliq yakun («Sevgiler!») bo‘lsin.",
+      "textRu": "Мастерская письма A1: представьте, что вы отдыхаете в городе Турции (Анталья, Стамбул, Измир или Каппадокия). Напишите семье или близкому другу в Узбекистан тёплую личную открытку/письмо на турецком (минимум 45 слов): город и дата, обращение («Sevgili ...»), место и погода, ваши занятия (-iyor), «özlüyorum» и прощание («Sevgiler!»).",
+      "contextSnippet": "4 qadamli tayanch reja: 1) Shahar, sana + Sevgili ..., | 2) ...'dan selamlar! Hava güneşli / ılık. | 3) Sabahları ..., öğleden sonra ..., akşamları ... (-iyorum). | 4) Seni/Sizi çok özlüyorum. Yakında görüşürüz, sevgiler!",
+      "sampleResponse": "Antalya, 18 Temmuz\n\nSevgili Arkadaşım Jasur,\nAntalya'dan sana kucak dolusu selamlar! Şu an ailemle birlikte deniz kenarında güzel bir şehirde tatil yapıyorum. Burada hava her gün güneşli ve çok sıcak. Sabahları sakin denizde yüzüyorum, öğleden sonra eski sokaklarda yürüyorum ve akşamları sahilde çay içiyorum. Tatilim harika geçiyor ama seni ve Taşkent'i çok özlüyorum. Yakında görüşürüz, sevgiler!\n\nSardor",
+      "rubricCriteria": [
+        {
+          "id": "a1_14_w_c1",
+          "labelUz": "Shahar, sana va samimiy turkcha murojaat («Sevgili ...») to‘g‘ri qo‘llangan",
+          "labelRu": "Указаны город, дата и тёплое обращение («Sevgili ...»)"
+        },
+        {
+          "id": "a1_14_w_c2",
+          "labelUz": "Qayerda ekaningiz, ob-havo va kamida 2 ta kundalik mashg‘ulot şimdiki zaman (-iyor) bilan yozilgan",
+          "labelRu": "Описаны место, погода и минимум 2 занятия в настоящем времени (-iyor)"
+        },
+        {
+          "id": "a1_14_w_c3",
+          "labelUz": "Hajmi kamida 45 so‘z bo‘lib, sog‘inch («özlüyorum») va iliq yakun («Sevgiler!») kiritilgan",
+          "labelRu": "Объём не менее 45 слов, есть выражение скучания («özlüyorum») и тёплое прощание («Sevgiler!»)"
+        },
+        {
+          "id": "a1_14_w_c4",
+          "labelUz": "Turkcha harflar (ç, ğ, ı, İ, ö, ş, ü) va atoqli otlardagi apostroflar (Antalya'dan, Taşkent'i) xatosiz yozilgan",
+          "labelRu": "Турецкие буквы (ç, ğ, ı, İ, ö, ş, ü) и апострофы в именах собственных написаны без ошибок"
+        }
+      ],
+      "explanation": "Namuna otkritka 57 so‘zdan iborat bo‘lib, A1 darajadagi barcha 4 bosqichni (sana/murojaat, joy va ob-havo, kundalik mashg‘ulotlar, sog‘inch va yakun) tabiiy turkchada bog‘laydi.",
+      "explanationRu": "Образец открытки состоит из 57 слов и естественно объединяет все 4 элемента уровня A1: дату/обращение, место и погоду, повседневные занятия и тёплое прощание."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_a1_14_trap",
+      "skillDomain": "vocab",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "O‘zbek talaba «bugungi sana» va «imzo qo‘ymoq» iboralarini so‘zma-so‘z tarjima qilib xatoga yo‘l qo‘ydi. Eng to‘g‘ri turkcha gapni tanlang:",
+      "textRu": "Ученик дословно перевёл «сегодняшняя дата» и «поставить подпись» и допустил ошибки. Выберите правильный турецкий вариант:",
+      "sentenceWithError": "Lütfen bu formu doldurun, bugünün gününü yazın ve en alta imza çekin.",
+      "options": [
+        "Lütfen bu formu yazın, bugünün tarihini doldurun ve en alta imza çekin.",
+        "Lütfen bu formu doldurun, bugünün saatini yazın ve en alta imza çekin.",
+        "Lütfen bu formu atın, bugünün tarihini yazın ve en alta imza doldurun.",
+        "Lütfen bu formu doldurun, bugünün tarihini yazın ve en alta imza atın."
+      ],
+      "correctIndex": 3,
+      "explanation": "Turk tilida «anketa to‘ldirmoq» = «form doldurmak», «bugungi sana» = «bugünün tarihi», «imzo chekmoq» esa «imza çekmek» emas, «imza atmak» deyiladi.",
+      "explanationRu": "По-турецки: заполнять анкету — «form doldurmak», сегодняшняя дата — «bugünün tarihi», ставить подпись — «imza atmak» (не «çekmek»).",
+      "explanations": [
+        "«formu yazın», «tarihini doldurun» va «imza çekin» fe’l birikmalari noto‘g‘ri.",
+        "«bugünün saati» (sana emas) va «imza çekin» (o‘zbekcha kalka) xato.",
+        "«formu atın» (tashlang) va «imza doldurun» butunlay noto‘g‘ri birikmalar.",
+        "To‘g‘ri! «formu doldurun», «bugünün tarihini yazın» va «imza atın» — 100% tabiiy turkcha."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_a1_14_001",
+      "lemma": "ad",
+      "pos": "isim",
+      "uz": "ism",
+      "ru": "имя",
+      "exampleTr": "Lütfen kayıt formunun ilk satırına kendi adınızı açıkça yazın.",
+      "exampleUz": "Iltimos, ro‘yxatga olish anketasining birinchi qatoriga ismingizni aniq yozing.",
+      "exampleRu": "Пожалуйста, чётко напишите своё имя в первой строке регистрационной анкеты.",
+      "topic": "Mustaqil yozuv: anketa, xat va otkritka",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_14_002",
+      "lemma": "soyad",
+      "pos": "isim",
+      "uz": "familiya",
+      "ru": "фамилия",
+      "exampleTr": "Lütfen adınızı ve soyadınızı pasaporttaki gibi büyük harflerle yazın.",
+      "exampleUz": "Iltimos, ismingiz va familiyangizni pasportdagidek bosh harflar bilan yozing.",
+      "exampleRu": "Пожалуйста, напишите свои имя и фамилию заглавными буквами, как в паспорте.",
+      "topic": "Mustaqil yozuv: anketa, xat va otkritka",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_14_003",
+      "lemma": "uyruk",
+      "pos": "isim",
+      "uz": "fuqarolik (anketa bandi)",
+      "ru": "гражданство",
+      "exampleTr": "Otel giriş belgesinde uyruk kısmına Özbekistan yazıyorum.",
+      "exampleUz": "Mehmonxona kirish hujjatida fuqarolik qismiga O‘zbekiston deb yozyapman.",
+      "exampleRu": "В графе «гражданство» в регистрационной карте отеля я пишу «Узбекистан».",
+      "topic": "Mustaqil yozuv: anketa, xat va otkritka",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_14_004",
+      "lemma": "pasaport",
+      "pos": "isim",
+      "uz": "pasport",
+      "ru": "паспорт",
+      "exampleTr": "Kayıt işlemi için pasaport numaranızı ve doğum tarihinizi girin.",
+      "exampleUz": "Ro‘yxatdan o‘tish uchun pasport raqamingiz va tug‘ilgan sanangizni kiriting.",
+      "exampleRu": "Для регистрации введите номер вашего паспорта и дату рождения.",
+      "topic": "Mustaqil yozuv: anketa, xat va otkritka",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_14_005",
+      "lemma": "e-posta",
+      "pos": "isim",
+      "uz": "elektron pochta",
+      "ru": "электронная почта",
+      "exampleTr": "Kurs programı ve ders notları her hafta e-posta adresinize geliyor.",
+      "exampleUz": "Kurs dasturi va dars qaydlari har hafta elektron pochta manzilingizga keladi.",
+      "exampleRu": "Программа курса и учебные заметки каждую неделю приходят на вашу электронную почту.",
+      "topic": "Mustaqil yozuv: anketa, xat va otkritka",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_14_006",
+      "lemma": "imza",
+      "pos": "isim",
+      "uz": "imzo",
+      "ru": "подпись",
+      "exampleTr": "Belgeyi dikkatle okuyun ve en alttaki boşluğa imzanızı atın.",
+      "exampleUz": "Hujjatni diqqat bilan o‘qing va eng pastki bo‘sh joyga imzo qo‘ying.",
+      "exampleRu": "Внимательно прочитайте документ и поставьте свою подпись в самом низу.",
+      "topic": "Mustaqil yozuv: anketa, xat va otkritka",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_14_007",
+      "lemma": "tarih",
+      "pos": "isim",
+      "uz": "sana (shuningdek tarix)",
+      "ru": "дата (также история)",
+      "exampleTr": "Mektubun sağ üst köşesine bugünün tarihini ve şehri yazıyorum.",
+      "exampleUz": "Maktubning o‘ng yuqori burchagiga bugungi sana va shahar nomini yozyapman.",
+      "exampleRu": "В правом верхнем углу письма я пишу сегодняшнюю дату и город.",
+      "topic": "Mustaqil yozuv: anketa, xat va otkritka",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_14_008",
+      "lemma": "form",
+      "pos": "isim",
+      "uz": "anketa / blanka",
+      "ru": "анкета, бланк, форма",
+      "exampleTr": "Kütüphane üyeliği için resepsiyondan kısa bir başvuru formu alıyorum.",
+      "exampleUz": "Kutubxonaga a’zolik uchun qabulxonadan qisqa ariza anketasini olyapman.",
+      "exampleRu": "Для записи в библиотеку я беру на ресепшене короткую анкету.",
+      "topic": "Mustaqil yozuv: anketa, xat va otkritka",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_14_009",
+      "lemma": "doldurmak",
+      "pos": "fiil",
+      "uz": "to‘ldirmoq (anketa, blanka)",
+      "ru": "заполнять (анкету), наполнять",
+      "exampleTr": "Lütfen bu otel kayıt formunu mavi kalemle eksiksiz doldurun.",
+      "exampleUz": "Iltimos, bu mehmonxona ro‘yxat anketasini ko‘k ruchka bilan to‘liq to‘ldiring.",
+      "exampleRu": "Пожалуйста, полностью заполните эту регистрационную анкету отеля синей ручкой.",
+      "topic": "Mustaqil yozuv: anketa, xat va otkritka",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_14_010",
+      "lemma": "kartpostal",
+      "pos": "isim",
+      "uz": "otkritka / pochta varaqchasi",
+      "ru": "открытка",
+      "exampleTr": "Antalya tatilinden anneme deniz manzaralı bir kartpostal yazıyorum.",
+      "exampleUz": "Antaliya ta’tilidan onamga dengiz manzarali otkritka yozyapman.",
+      "exampleRu": "С отдыха в Анталье я пишу маме открытку с видом на море.",
+      "topic": "Mustaqil yozuv: anketa, xat va otkritka",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_14_011",
+      "lemma": "mektup",
+      "pos": "isim",
+      "uz": "maktub / xat",
+      "ru": "письмо",
+      "exampleTr": "Semerkant'taki dedeme Türkçe ve Özbekçe kısa bir mektup yazıyorum.",
+      "exampleUz": "Samarqanddagi bobomga turkcha va o‘zbekcha qisqa maktub yozyapman.",
+      "exampleRu": "Я пишу дедушке в Самарканд короткое письмо на турецком и узбекском.",
+      "topic": "Mustaqil yozuv: anketa, xat va otkritka",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_14_012",
+      "lemma": "mesaj",
+      "pos": "isim",
+      "uz": "xabar / SMS",
+      "ru": "сообщение",
+      "exampleTr": "Her akşam aileme telefonla kısa bir mesaj atıyorum.",
+      "exampleUz": "Har oqshom oilamga telefon orqali qisqa xabar yuboraman.",
+      "exampleRu": "Каждый вечер я отправляю семье короткое сообщение по телефону.",
+      "topic": "Mustaqil yozuv: anketa, xat va otkritka",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_14_013",
+      "lemma": "sevgili",
+      "pos": "sıfat",
+      "uz": "aziz / qadrli (xat boshida murojaat)",
+      "ru": "дорогой, любимый (обращение в письме)",
+      "exampleTr": "Sevgili arkadaşım Kerem, İstanbul'dan sana sıcak selamlar gönderiyorum.",
+      "exampleUz": "Aziz do‘stim Kerem, Istanbuldan senga samimiy salomlar yuboryapman.",
+      "exampleRu": "Дорогой друг Керем, шлю тебе тёплый привет из Стамбула.",
+      "topic": "Mustaqil yozuv: anketa, xat va otkritka",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_14_014",
+      "lemma": "sevgiler",
+      "pos": "kalıp ifade",
+      "uz": "muhabbat va hurmat bilan (xat yakunida)",
+      "ru": "с любовью, с теплом (в конце письма)",
+      "exampleTr": "Yakında yeniden görüşmek dileğiyle, herkese kucak dolusu sevgiler!",
+      "exampleUz": "Yaqinda yana ko‘rishish umidi bilan, barchaga cheksiz muhabbat va salomlar!",
+      "exampleRu": "С надеждой скоро увидеться снова, шлю всем самые тёплые пожелания!",
+      "topic": "Mustaqil yozuv: anketa, xat va otkritka",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_14_015",
+      "lemma": "selam",
+      "pos": "isim",
+      "uz": "salom",
+      "ru": "привет",
+      "exampleTr": "Evdeki herkese benden çok selam söyle, yakında arıyorum.",
+      "exampleUz": "Uydagi barchaga mendan ko‘p salom ayt, yaqinda qo‘ng‘iroq qilaman.",
+      "exampleRu": "Передавай от меня большой привет всем дома, скоро позвоню.",
+      "topic": "Mustaqil yozuv: anketa, xat va otkritka",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_14_016",
+      "lemma": "şehir",
+      "pos": "isim",
+      "uz": "shahar",
+      "ru": "город",
+      "exampleTr": "İzmir çok canlı, sıcak ve deniz kenarında güzel bir şehir.",
+      "exampleUz": "Izmir juda jonli, iliq va dengiz bo‘yidagi chiroyli shahar.",
+      "exampleRu": "Измир — очень живой, тёплый и красивый город на берегу моря.",
+      "topic": "Mustaqil yozuv: anketa, xat va otkritka",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_14_017",
+      "lemma": "ülke",
+      "pos": "isim",
+      "uz": "mamlakat / davlat",
+      "ru": "страна",
+      "exampleTr": "Türkiye ve Özbekistan tarih ve kültür açısından kardeş ülkeler.",
+      "exampleUz": "Turkiya va O‘zbekiston tarix hamda madaniyat jihatidan qardosh mamlakatlardir.",
+      "exampleRu": "Турция и Узбекистан — братские страны по истории и культуре.",
+      "topic": "Mustaqil yozuv: anketa, xat va otkritka",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_14_018",
+      "lemma": "tatil",
+      "pos": "isim",
+      "uz": "ta’til / dam olish",
+      "ru": "отпуск, каникулы",
+      "exampleTr": "Yaz tatilinde ailemle birlikte deniz kenarında bir hafta kalıyoruz.",
+      "exampleUz": "Yozgi ta’tilda oilam bilan birga dengiz bo‘yida bir hafta qolamiz.",
+      "exampleRu": "Во время летних каникул мы с семьёй проводим неделю у моря.",
+      "topic": "Mustaqil yozuv: anketa, xat va otkritka",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_14_019",
+      "lemma": "deniz",
+      "pos": "isim",
+      "uz": "dengiz",
+      "ru": "море",
+      "exampleTr": "Sabahları deniz çok sakin ve berrak, sahilde çay içiyoruz.",
+      "exampleUz": "Ertalablari dengiz juda sokin va tiniq, sohilda choy ichamiz.",
+      "exampleRu": "По утрам море очень спокойное и прозрачное, мы пьём чай на берегу.",
+      "topic": "Mustaqil yozuv: anketa, xat va otkritka",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_14_020",
+      "lemma": "göndermek",
+      "pos": "fiil",
+      "uz": "yubormoq / jo‘natmoq",
+      "ru": "отправлять, посылать",
+      "exampleTr": "Postaneden arkadaşlarıma güzel İstanbul kartpostalları gönderiyorum.",
+      "exampleUz": "Pochtadan do‘stlarimga chiroyli Istanbul otkritkalarini yuboryapman.",
+      "exampleRu": "Я отправляю друзьям с почты красивые открытки из Стамбула.",
+      "topic": "Mustaqil yozuv: anketa, xat va otkritka",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_14_021",
+      "lemma": "yazışmak",
+      "pos": "fiil",
+      "uz": "yozishmoq",
+      "ru": "переписываться",
+      "exampleTr": "Türk arkadaşlarımla her hafta Türkçe mesajlarla düzenli yazışıyorum.",
+      "exampleUz": "Turk do‘stlarim bilan har hafta turkcha xabarlar orqali muntazam yozishaman.",
+      "exampleRu": "Я регулярно каждую неделю переписываюсь с турецкими друзьями на турецком.",
+      "topic": "Mustaqil yozuv: anketa, xat va otkritka",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_14_022",
+      "lemma": "özlemek",
+      "pos": "fiil",
+      "uz": "sog‘inmoq",
+      "ru": "скучать (по кому-то/чему-то)",
+      "exampleTr": "Ailemi ve Taşkent'in sıcak ekmeğini şimdiden çok özlüyorum.",
+      "exampleUz": "Oilamni va Toshkentning issiq nonini hozirdanoq juda sog‘inyapman.",
+      "exampleRu": "Я уже очень скучаю по своей семье и горячим ташкентским лепёшкам.",
+      "topic": "Mustaqil yozuv: anketa, xat va otkritka",
+      "cefrLevel": "A1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_a1_14_1",
+      "front": "Soyad",
+      "ipa": "[so-YAD]",
+      "partOfSpeech": "isim",
+      "backUz": "Familiya",
+      "backRu": "Фамилия",
+      "example": "Adımı ve soyadımı kayıt formuna yazıyorum.",
+      "exampleUz": "Ismim va familiyamni ro‘yxat anketasiga yozyapman.",
+      "exampleRu": "Я вписываю имя и фамилию в регистрационную анкету."
+    },
+    {
+      "id": "fc_tr_a1_14_2",
+      "front": "Uyruk",
+      "ipa": "[uy-RUK]",
+      "partOfSpeech": "isim",
+      "backUz": "Fuqarolik (anketada)",
+      "backRu": "Гражданство (в анкете)",
+      "example": "Uyruk kısmına Özbekistan yazıyorum.",
+      "exampleUz": "Fuqarolik qismiga O‘zbekiston deb yozyapman.",
+      "exampleRu": "В графе гражданства я пишу «Узбекистан»."
+    },
+    {
+      "id": "fc_tr_a1_14_3",
+      "front": "Tarih",
+      "ipa": "[ta-RİH]",
+      "partOfSpeech": "isim",
+      "backUz": "Sana (anketada: Doğum Tarihi)",
+      "backRu": "Дата (также история)",
+      "example": "Formun üstüne bugünün tarihini yazıyorum.",
+      "exampleUz": "Anketa tepasiga bugungi sanani yozyapman.",
+      "exampleRu": "Вверху анкеты я пишу сегодняшнюю дату."
+    },
+    {
+      "id": "fc_tr_a1_14_4",
+      "front": "İmza",
+      "ipa": "[im-ZA]",
+      "partOfSpeech": "isim",
+      "backUz": "Imzo (imza atmak)",
+      "backRu": "Подпись (imza atmak)",
+      "example": "En alttaki satıra imzamı atıyorum.",
+      "exampleUz": "Eng pastki qatorga imzomni qo‘yyapman.",
+      "exampleRu": "На самой нижней строке я ставлю свою подпись."
+    },
+    {
+      "id": "fc_tr_a1_14_5",
+      "front": "Doldurmak",
+      "ipa": "[dol-dur-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "To‘ldirmoq (anketa, blanka)",
+      "backRu": "Заполнять (анкету)",
+      "example": "Otel kayıt formunu mavi kalemle dolduruyorum.",
+      "exampleUz": "Mehmonxona ro‘yxat anketasini ko‘k ruchka bilan to‘ldiryapman.",
+      "exampleRu": "Я заполняю регистрационную анкету отеля синей ручкой."
+    },
+    {
+      "id": "fc_tr_a1_14_6",
+      "front": "Kartpostal",
+      "ipa": "[kart-pos-TAL]",
+      "partOfSpeech": "isim",
+      "backUz": "Otkritka / pochta varaqchasi",
+      "backRu": "Открытка",
+      "example": "Aileme güzel bir Kapadokya kartpostalı gönderiyorum.",
+      "exampleUz": "Oilamga chiroyli Kapadokiya otkritkasini yuboryapman.",
+      "exampleRu": "Я отправляю семье красивую открытку из Каппадокии."
+    },
+    {
+      "id": "fc_tr_a1_14_7",
+      "front": "Sevgili",
+      "ipa": "[sev-gi-Lİ]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Aziz / qadrli (xat boshida)",
+      "backRu": "Дорогой (обращение в письме)",
+      "example": "Sevgili Ailem, İstanbul'dan hepinize selamlar!",
+      "exampleUz": "Aziz Oilam, Istanbuldan barchangizga salomlar!",
+      "exampleRu": "Дорогая семья, всем вам привет из Стамбула!"
+    },
+    {
+      "id": "fc_tr_a1_14_8",
+      "front": "Özlemek",
+      "ipa": "[öz-le-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Sog‘inmoq",
+      "backRu": "Скучать (по кому-то)",
+      "example": "Sizi ve Taşkent'i şimdiden çok özlüyorum.",
+      "exampleUz": "Sizlarni va Toshkentni hozirdanoq juda sog‘inyapman.",
+      "exampleRu": "Я уже очень скучаю по вам и по Ташкенту."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_a1_14_m1",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "easy",
+      "text": "Mehmonxona yoki kurs anketasidagi «Doğum Tarihi» va «Uyruk» kataklariga qaysi juftlik to‘g‘ri yoziladi?",
+      "textRu": "Какая пара данных правильно заполняет графы «Doğum Tarihi» и «Uyruk» в анкете отеля или курсов?",
+      "options": [
+        "Doğum Tarihi: Özbekistan tarihi | Uyruk: 14.04.2003",
+        "Doğum Tarihi: 14.04.2003 | Uyruk: Özbekistan",
+        "Doğum Tarihi: Karimov | Uyruk: sardor@posta.uz",
+        "Doğum Tarihi: Taşkent | Uyruk: FA 482910"
+      ],
+      "correctIndex": 1,
+      "explanation": "«Doğum Tarihi» — tug‘ilgan sana (14.04.2003), «Uyruk» esa fuqarolik/mamlakat (Özbekistan).",
+      "explanationRu": "«Doğum Tarihi» — дата рождения (14.04.2003), «Uyruk» — гражданство (Özbekistan).",
+      "explanations": [
+        "«Doğum Tarihi» tarix fani emas, tug‘ilgan sana; «Uyruk» esa sana emas, fuqarolik.",
+        "To‘g‘ri! Tug‘ilgan sana va fuqarolik o‘z joyiga aniq yozilgan.",
+        "«Karimov» familiya (Soyad), elektron pochta esa «E-posta» katagiga yoziladi.",
+        "«Taşkent» tug‘ilgan joy (Doğum Yeri), «FA 482910» esa pasport raqami."
+      ]
+    },
+    {
+      "id": "q_tr_a1_14_m2",
+      "skillDomain": "writing",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Resepsiyon: Kayıt formu neredeyse hazır, son olarak en alt satıra ne ekliyorsunuz?",
+        "Sardor: ___"
+      ],
+      "difficulty": "medium",
+      "text": "Mehmonxona anketasini yakunlash haqidagi suhbatda qaysi turkcha javob grammatik va uslubiy jihatdan to‘g‘ri?",
+      "textRu": "Какой турецкий ответ грамматически и стилистически верен для завершения заполнения анкеты в отеле?",
+      "options": [
+        "En alt satıra bugünün tarihini ve imzamı çekiyorum.",
+        "En alt satıra kartpostalımı ve denizimi dolduruyorum.",
+        "En alt satıra bugünün tarihini yazıyorum ve imzamı atıyorum.",
+        "En alt satıra pasaportumu gönderiyorum ve tatil atıyorum."
+      ],
+      "correctIndex": 2,
+      "explanation": "Anketa oxiriga bugungi sana yoziladi («bugünün tarihini yazıyorum») va imzo qo‘yiladi («imzamı atıyorum»).",
+      "explanationRu": "В конце анкеты пишут сегодняшнюю дату («bugünün tarihini yazıyorum») и ставят подпись («imzamı atıyorum»).",
+      "explanations": [
+        "Turk tilida «imza çekmek» deyilmaydi, «imza atmak» deyiladi.",
+        "Anketa satriga otkritka yoki dengiz to‘ldirilmaydi.",
+        "To‘g‘ri! «tarih yazmak» va «imza atmak» — ikkalasi ham aniq turkcha birikmalar.",
+        "«pasaport göndermek» va «tatil atmak» mantiqan va usluban xato."
+      ]
+    },
+    {
+      "id": "q_tr_a1_14_m3",
+      "skillDomain": "writing",
+      "questionType": "multiple_choice",
+      "difficulty": "easy",
+      "text": "Yaqin do‘stingizga yozilgan turkcha otkritkani boshlash va tugatish uchun qaysi juftlik eng tabiiy?",
+      "textRu": "Какая пара фраз наиболее естественно подходит для начала и конца турецкой открытки близкому другу?",
+      "options": [
+        "Boshi: Sevgili Arkadaşım, — Yakuni: Seni çok özlüyorum, sevgiler!",
+        "Boshi: Uyruk Özbekistan, — Yakuni: Pasaport numaram bu.",
+        "Boshi: Giriş Tarihi, — Yakuni: Formu doldurun.",
+        "Boshi: E-posta Adresi, — Yakuni: İmza atın."
+      ],
+      "correctIndex": 0,
+      "explanation": "Shaxsiy otkritka «Sevgili ...» murojaati bilan boshlanib, sog‘inch va «Sevgiler!» tilagi bilan yakunlanadi.",
+      "explanationRu": "Личную открытку начинают с обращения «Sevgili ...» и завершают тёплым прощанием «Sevgiler!».",
+      "explanations": [
+        "To‘g‘ri! Do‘stga yozilgan samimiy otkritkaning an’anaviy boshi va yakuni.",
+        "«Uyruk» va «Pasaport» shaxsiy otkritka emas, rasmiy anketa kataklari.",
+        "«Giriş Tarihi» va «Formu doldurun» qabulxona anketasiga oid.",
+        "«E-posta Adresi» va «İmza atın» rasmiy blanka yozuvlari."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_a1_14_reinf",
+    "skillDomain": "grammar",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Maktubimni do‘stimga yuboryapman» gapida «mektup» so‘zi egalik va tushum kelishigi bilan qanday yoziladi?",
+    "textRu": "Закрепление: как правильно пишется слово «mektup» с аффиксами принадлежности и винительного падежа в фразе «Я отправляю своё письмо другу»?",
+    "options": [
+      "Mektupumu arkadaşıma gönderiyorum.",
+      "Mektubumu arkadaşıma gönderiyorum.",
+      "Mektubımı arkadaşıma gönderiyorum.",
+      "Mektübümü arkadaşıma gönderiyorum."
+    ],
+    "correctIndex": 1,
+    "explanation": "«mektup + um + u» qo‘shilganda «p → b» ga yumshaydi, qalin lablangan «u» unlisi esa «-um-u» bilan uyg‘unlashadi: Mektubumu.",
+    "explanationRu": "При добавлении «-um-u» конечная «p» озвончается в «b», а твёрдая «u» требует «-um-u»: Mektubumu.",
+    "explanations": [
+      "«Mektupumu» da «p → b» yumshash qoidasi bajarilmagan.",
+      "To‘g‘ri! «p → b» yumshashi va 4-yo‘nalishli unli uyg‘unligi to‘liq saqlangan: Mektubumu.",
+      "«u» dan keyin «-ı» emas, lablangan «-u» keladi.",
+      "«mektup» so‘zida «ü» yo‘q, unlilar qalin «u» bo‘lib qoladi."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "tarih",
+      "turkishMeaningUz": "sana (shuningdek tarix)",
+      "turkishMeaningRu": "дата (также история)",
+      "uzbekLookalike": "tarix",
+      "uzbekMeaning": "o‘tmish voqealari (anketalarda «sana» ma’nosida keladi)",
+      "exampleTr": "Lütfen kayıt formuna doğum tarihinizi ve bugünün tarihini yazın."
+    },
+    {
+      "turkish": "tatil",
+      "turkishMeaningUz": "dam olish / hordiq / ta’til (jumladan hafta oxiri)",
+      "turkishMeaningRu": "отдых, отпуск, каникулы (включая выходные)",
+      "uzbekLookalike": "ta’til",
+      "uzbekMeaning": "asosan maktab yoki yillik mehnat ta’tili",
+      "exampleTr": "Yaz tatilinde ailemle birlikte deniz kenarında kalıyoruz."
+    }
+  ],
+  "coversAuditGaps": [
+    "Handle basic personal registration forms (name, nationality, passport, email, arrival/departure date).",
+    "Write short simple personal postcards, social bios, or 40–60 word messages independently.",
+    "ZERO independent A1 writing production anywhere in m01_a1 or lesson_tr_a1_99."
+  ],
+  "culturalNoteUz": "Turkiyada pochta xizmati «PTT» (sariq-ko‘k belgili) deb ataladi. Sayohatdan yaqinlarga kartpostal yuborish uchun PTT bo‘limidan «pul» (pochta markasi) olib, manzilning eng pastiga katta harflar bilan «ÖZBEKİSTAN» deb yoziladi.",
+  "culturalNoteRu": "Почтовая служба в Турции называется «PTT» (жёлто-синий логотип). Чтобы отправить открытку близким, в отделении PTT покупают марку («pul»), а в самом низу адреса заглавными буквами пишут «ÖZBEKİSTAN».",
+  "reviewStatus": "published"
+}

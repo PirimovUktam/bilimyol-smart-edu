@@ -1,0 +1,873 @@
+{
+  "id": "lesson_tr_a1_07",
+  "skillId": "skill_tr_grammar",
+  "skillDomain": "grammar",
+  "cefrLevel": "A1",
+  "estimatedMinutes": 20,
+  "episodeTitle": "7-qism · Kampusda tanishuv va kasblar",
+  "title": "To‘liq ek-fiil (shaxs qo‘shimchalari va değil inkori) hamda bu/şu/o ko‘rsatish olmoshlari",
+  "titleRu": "Полная парадигма ek-fiil (личные аффиксы и отрицание değil) и указательные местоимения bu/şu/o",
+  "summary": "Barcha 6 shaxs uchun ot kesim qo‘shimchalari (-ım/-sın/-Ø/-ız/-sınız/-lar), değil inkori, bu/şu/o va burada/şurada/orada masofa tizimi hamda kundalik kasblar.",
+  "summaryRu": "Личные аффиксы именного сказуемого для всех 6 лиц (-ım/-sın/-Ø/-ız/-sınız/-lar), отрицание değil, система расстояний bu/şu/o и burada/şurada/orada, а также повседневные профессии.",
+  "canDoUz": "O‘zim va boshqalarning kasbi, holati hamda qayerdaligini barcha 6 shaxsda tasdiq va değil inkorida ayta olaman, bu/şu/o hamda burada/şurada/orada yordamida masofani aniq ko‘rsata olaman.",
+  "canDoRu": "Могу называть профессии, состояния и местонахождение во всех 6 лицах в утверждении и отрицании с değil, а также точно указывать расстояние с помощью bu/şu/o и burada/şurada/orada.",
+  "sceneVisualId": "scene_campus_intro",
+  "sceneVisualAltUz": "Universitet kampusi hovlisida talabalar va turli kasb egalarining tanishuv suhbati.",
+  "sceneVisualAltRu": "Знакомство и беседа студентов и специалистов разных профессий во дворе университетского кампуса.",
+  "hookUz": "Tasavvur qiling: kampus hovlisida yangi do‘stlar davrasidasiz — biri advokat, biri shifokor, yana biri esa oshpaz. «Men charchagan emasman, biz shu yerdamiz, ular esa ana u yerda» kabi gaplarni 6 shaxsda tabiiy va xatosiz aytishni o‘rganamiz!",
+  "hookRu": "Представьте: вы во дворе кампуса в кругу новых друзей — один адвокат, другой врач, третий повар. Научимся естественно и безошибочно строить именные предложения во всех 6 лицах с değil и bu/şu/o!",
+  "dialogueAudioId": "audio_tr_a1_07",
+  "dialogueLines": [
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Merhaba Sardor! Bugün çok neşelisin, yorgun değil misin?",
+      "uz": "Salom Sardor! Bugun juda quvnoqsan, charchamadingmi?",
+      "ru": "Привет, Сардор! Ты сегодня очень весёлый, ты не устал?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Merhaba Emel! Hayır, yorgun değilim, bugün çok mutluyum. Bak, bu yeni arkadaşım Kemal.",
+      "uz": "Salom Emel! Yo‘q, charchagan emasman, bugun juda xursandman. Qara, bu yangi do‘stim Kemal.",
+      "ru": "Привет, Эмель! Нет, я не устал, сегодня я очень счастлив. Смотри, это мой новый друг Кемаль."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Hoş geldiniz Kemal Bey! Siz de Sardor gibi mühendis misiniz?",
+      "uz": "Xush kelibsiz, Kemal bey! Siz ham Sardor kabi muhandismisiz?",
+      "ru": "Добро пожаловать, Кемаль-бей! Вы тоже инженер, как Сардор?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Hayır, Kemal mühendis değil, o avukat. Ofisi şu beyaz binada, biz de şimdi buradayız.",
+      "uz": "Yo‘q, Kemal muhandis emas, u advokat. Ofisi ana u oq binoda, biz esa hozir shu yerdamiz.",
+      "ru": "Нет, Кемаль не инженер, он адвокат. Его офис вон в том белом здании, а мы сейчас здесь."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Ne güzel! Peki o ağacın altındaki iki kişi kim? Onlar öğretmen mi?",
+      "uz": "Qanday go‘zal! Xo‘sh, u daraxt tagidagi ikki kishi kim? Ular o‘qituvchimi?",
+      "ru": "Как здорово! А кто те двое под тем деревом? Они учителя?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Hayır, onlar öğretmen değiller. Biri doktor, diğeri hemşire. İkisi de orada biraz dinleniyor.",
+      "uz": "Yo‘q, ular o‘qituvchi emaslar. Biri shifokor, ikkinchisi hamshira. Ikkalasi ham u yerda biroz dam olyapti.",
+      "ru": "Нет, они не учителя. Один из них врач, другая — медсестра. Оба немного отдыхают там."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Harika! Siz de akşamki yemeğe hazır mısınız? Şuradaki lokantanın aşçısı çok usta biri!",
+      "uz": "Ajoyib! Siz ham kechki ovqatga tayyormisiz? Ana u yerdagi oshxonaning oshpazi juda mohir inson!",
+      "ru": "Замечательно! Вы тоже готовы к вечернему ужину? Повар вон в том ресторане настоящий мастер!"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Evet, biz hazırız! Servis şoförü de birazdan burada, hep birlikte gidiyoruz.",
+      "uz": "Ha, biz tayyormiz! Xizmat avtobusi haydovchisi ham birozdan keyin shu yerda bo‘ladi, hammamiz birga boramiz.",
+      "ru": "Да, мы готовы! Водитель служебного автобуса тоже скоро будет здесь, поедем все вместе."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_a1_07_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "easy",
+    "text": "Kampusdagi dialogga ko‘ra Kemalning kasbi nima va daraxt tagidagi ikki kishi kim?",
+    "textRu": "Кем работает Кемаль и кто двое под деревом согласно диалогу в кампусе?",
+    "options": [
+      "Kemal muhandis, daraxt tagidagilar esa o‘qituvchilar",
+      "Kemal shifokor, daraxt tagidagilar esa oshpaz va haydovchi",
+      "Kemal advokat, daraxt tagidagilar esa shifokor va hamshira",
+      "Kemal o‘qituvchi, daraxt tagidagilar esa muhandislar"
+    ],
+    "correctIndex": 2,
+    "explanation": "Dialogda Sardor «Kemal mühendis değil, o avukat» va daraxt tagidagilar haqida «Biri doktor, diğeri hemşire» deb aytadi.",
+    "explanationRu": "В диалоге Сардор говорит: «Kemal mühendis değil, o avukat», а о людях под деревом: «Biri doktor, diğeri hemşire».",
+    "explanations": [
+      "Sardor aynan «Kemal mühendis değil» va «onlar öğretmen değiller» deb inkor qilgan.",
+      "Oshpaz va haydovchi daraxt tagida emas, ular kechki reja haqida tilga olingan.",
+      "To‘g‘ri! Kemal — advokat, uzoqroqdagi daraxt tagidagilar esa shifokor va hamshira.",
+      "Dialogda hech kim o‘qituvchi ekanini tasdiqlamagan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "6 shaxs · To‘liq jadval",
+      "badgeRu": "6 лиц · Полная таблица",
+      "title": "Ot kesim shaxs qo‘shimchalari (Ek-fiil)",
+      "titleRu": "Личные аффиксы именного сказуемого (Ek-fiil)",
+      "turkishText": "Ben doktorum · Sen doktorsun · O doktor · Biz doktoruz · Siz doktorsunuz · Onlar doktorlar",
+      "pronunciation": "-ım/-im/-um/-üm · -sın/-sin/-sun/-sün · -Ø · -ız/-iz/-uz/-üz · -sınız · -lar/-ler",
+      "uzExplanation": "Turk tilida ot yoki sifatga shaxs qo‘shimchasi 4-yo‘nalishli unli uyg‘unligida ulanadi: Ben mutluyum (unlidan keyin «y»!), Sen mutlusun, O mutlu, Biz mutluyuz, Siz mutlusunuz, Onlar mutlular.",
+      "ruExplanation": "К существительному или прилагательному добавляются личные аффиксы по 4-сторонней гармонии гласных; после гласной перед -ım/-ız вставляется соединительная «y»: mutluyum, mutluyuz."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Inkor formulasi · değil",
+      "badgeRu": "Отрицание · değil",
+      "title": "«değil» inkori barcha 6 shaxsda",
+      "titleRu": "Отрицание «değil» во всех 6 лицах",
+      "turkishText": "değilim · değilsin · değil · değiliz · değilsiniz · değiller",
+      "pronunciation": "[de-Yİ-lim · de-YİL-sin · de-YİL · de-Yİ-liz · de-YİL-si-niz · de-YİL-ler]",
+      "uzExplanation": "Ot kesimni inkor qilishda asosiy ot o‘zgarmaydi, barcha shaxs qo‘shimchalari «değil» so‘ziga qo‘shiladi: «Ben yorgun değilim», «Biz hazır değiliz», «Onlar üzgün değiller».",
+      "ruExplanation": "При отрицании именного сказуемого само слово не меняется, а все личные аффиксы присоединяются к «değil»: «Ben yorgun değilim», «Biz hazır değiliz»."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "3 pog‘onali masofa",
+      "badgeRu": "3 ступени расстояния",
+      "title": "bu / şu / o va burada / şurada / orada",
+      "titleRu": "bu / şu / o и burada / şurada / orada",
+      "turkishText": "bu → bunlar → burada  |  şu → şunlar → şurada  |  o → onlar → orada",
+      "pronunciation": "bu/bura (yaqin) · şu/şura (ko‘rsatib turilgan) · o/ora (uzoq)",
+      "uzExplanation": "«bu / bunlar / burada» — qo‘l yetadigan darajada yaqin; «şu / şunlar / şurada» — ko‘z bilan ko‘rib, qo‘l bilan ko‘rsatilayotgan o‘rta masofa; «o / onlar / orada» — uzoqda yoki hozir ko‘rinmaydigan joy va shaxs uchun ishlatiladi.",
+      "ruExplanation": "«bu / burada» — совсем близко; «şu / şurada» — на среднем расстоянии (то, на что указывают); «o / orada» — далеко или вне поля зрения."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Kasblar va holatlar",
+      "badgeRu": "Профессии и состояния",
+      "title": "Kundalik kasblar va kayfiyat sifatlari",
+      "titleRu": "Повседневные профессии и прилагательные состояния",
+      "turkishText": "doktor · hemşire · avukat · aşçı · şoför · mutlu · yorgun · üzgün",
+      "pronunciation": "[hem-şi-RE · a-vu-KAT · aş-ÇI · şo-FÖR · yor-GUN · üz-GÜN]",
+      "uzExplanation": "Kasb aytganda turk tilida ko‘pincha «bir» qo‘yilmaydi: «Ben avukatım», «Ablam hemşire». Holat sifatlari bilan esa: «Ben üzgün değilim, çok mutluyum!».",
+      "ruExplanation": "При назывании профессии артикль «bir» обычно не ставится: «Ben avukatım», «Ablam hemşire». Состояния: «mutlu» (счастливый), «yorgun» (уставший), «üzgün» (грустный)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe",
+      "badgeRu": "Узбекский ↔ Турецкий",
+      "title": "Shaxs qo‘shimchasini otga emas, «değil» ga ulang!",
+      "titleRu": "Личный аффикс крепится к «değil», а не к имени!",
+      "turkishText": "Ben doktor değilim.  |  O doktor.  |  Biz buradayız.",
+      "pronunciation": "Ot + değil + shaxs qo‘shimchasi!",
+      "uzExplanation": "O‘zbek tilida ham «Men shifokor emasman» deymiz, lekin tez gapirganda talabalar ba’zan «Ben doktorum değil» deb ikkala so‘zga qo‘shimcha ulab yuborishadi. Yana bir muhim farq: 3-shaxsda odatda «-dir» qo‘shilmaydi («O avukat», rasmiy matnda esa «avukattır»).",
+      "ruExplanation": "Личный аффикс ставится строго после «değil» («Ben doktor değilim», а не «doktorum değil»). В 3-м лице в живой речи аффикс -dır опускается: «O avukat».",
+      "wrongUzbekTransfer": "Ben yorgunum değil, ben doktorum değil. (❌)",
+      "naturalTurkish": "Ben yorgun değilim, doktor da değilim."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Kasb tuzog‘i!",
+      "badgeRu": "Ложный друг · Профессии!",
+      "title": "memur ≠ ma’mur (rahbar/administrator)!",
+      "titleRu": "memur — госслужащий, а НЕ администратор!",
+      "turkishText": "memur  |  yönetici  |  müdür",
+      "pronunciation": "[me-MUR = davlat xizmatchisi · yö-ne-ti-Cİ = ma’mur/boshqaruvchi]",
+      "uzExplanation": "O‘zbek tilida «ma’mur» deganda muassasa rahbari yoki administrator tushuniladi. Turk tilida esa «memur» — oddiy davlat xizmatchisi yoki idora xodimi (masalan, «banka memuru», «devlet memuru»). «Ma’mur / rahbar» uchun «yönetici» yoki «müdür» ishlating!",
+      "ruExplanation": "В узбекском «ma’mur» — администратор/управляющий, но в турецком «memur» означает государственный служащий или клерк. Для «администратор/руководитель» используйте «yönetici» или «müdür».",
+      "wrongUzbekTransfer": "Bu otelin memuruyum, yani bütün oteli yönetiyorum. (❌)",
+      "naturalTurkish": "Dayım belediyede devlet memuru, ablam ise bu otelde yönetici."
+    }
+  ],
+  "grammarLab": {
+    "title": "Masofa va ek-fiil zanjiri: bura → burada → buradasın → buradasınız",
+    "titleRu": "Цепочка места и ek-fiil: bura → burada → buradasın → buradasınız",
+    "root": "bura",
+    "rootMeaningUz": "bu yer",
+    "rootMeaningRu": "это место",
+    "harmonyType": "4-way",
+    "chain": [
+      {
+        "suffix": "-da",
+        "surfaceForm": "burada",
+        "triggerVowel": "a (kalın)",
+        "ruleNoteUz": "O‘rin-payt kelishigi qalin «a» unlisidan keyin «-da» bo‘lib qo‘shiladi.",
+        "ruleNoteRu": "Местный падеж после твёрдой «a» принимает форму «-da».",
+        "meaningUz": "bu yerda",
+        "meaningRu": "здесь"
+      },
+      {
+        "suffix": "-sın",
+        "surfaceForm": "buradasın",
+        "triggerVowel": "a (kalın, düz)",
+        "ruleNoteUz": "Oxirgi unli «a» bo‘lgani uchun 2-shaxs birlik ek-fiil «-sın» shaklida keladi.",
+        "ruleNoteRu": "Последняя гласная «a» требует аффикса 2-го лица ед. ч. «-sın».",
+        "meaningUz": "bu yerdasan (sen)",
+        "meaningRu": "ты здесь"
+      },
+      {
+        "suffix": "-ız",
+        "surfaceForm": "buradasınız",
+        "triggerVowel": "ı (kalın, düz)",
+        "ruleNoteUz": "«-ız» qo‘shilib 2-shaxs ko‘plik va hurmat («Siz») shaklini hosil qiladi.",
+        "ruleNoteRu": "Аффикс «-ız» образует вежливую и множественную форму «Вы здесь».",
+        "meaningUz": "bu yerdasiz (siz)",
+        "meaningRu": "вы здесь"
+      }
+    ],
+    "challengePromptUz": "«Biz charchagan emasmiz» gapida «değil» so‘ziga qaysi shaxs qo‘shimchasi ulanadi?",
+    "challengePromptRu": "Какая форма «değil» верна для фразы «Мы не устали» (Biz)?",
+    "challengeStem": "Biz yorgun ___ (değil + biz)",
+    "challengeOptions": ["değilız", "değiliz", "değiluz", "değilüz"],
+    "correctOptionIndex": 1,
+    "explanationUz": "«değil» so‘zining oxirgi unlisi ingichka va lablanmagan «i» bo‘lgani uchun 1-shaxs ko‘plikda «-iz» qo‘shiladi: değiliz.",
+    "explanationRu": "Последняя гласная в «değil» — мягкая негубная «i», поэтому для «biz» добавляется «-iz»: değiliz."
+  },
+  "speaking": {
+    "scenario": "Kampusda o‘zingiz va do‘stlaringizning kasbini tanishtirish",
+    "scenarioRu": "Представление своей профессии и профессий друзей в кампусе",
+    "targetPhrase": "Ben mühendis değilim, avukatım; şuradaki arkadaşlarım ise doktor ve hemşire.",
+    "pronunciationGuide": "[ben mü-hen-DİS de-Yİ-lim · a-vu-KA-tım · ŞU-ra-da-ki ar-ka-daş-la-RIM i-se dok-TOR ve hem-şi-RE]",
+    "meaningUz": "Men muhandis emasman, advokatman; ana u yerdagi do‘stlarim esa shifokor va hamshira.",
+    "meaningRu": "Я не инженер, я адвокат; а мои друзья вон там — врач и медсестра.",
+    "roleplayPromptTr": "Merhaba! Siz doktor musunuz, yoksa başka bir meslekten misiniz? Arkadaşlarınız nerede?",
+    "roleplayPromptUz": "Salom! Siz shifokormisiz yoki boshqa kasb egasimisiz? Do‘stlaringiz qayerda?",
+    "roleplayPromptRu": "Здравствуйте! Вы врач или у вас другая профессия? Где ваши друзья?",
+    "modelReplies": [
+      "Merhaba! Ben doktor değilim, mühendisim. Arkadaşlarım şimdi şuradaki kafede.",
+      "Hayır, ben doktor değilim, öğretmenim. Ailem ise orada, Taşkent'te."
+    ],
+    "tipsUz": [
+      "«değilim» so‘zida «ğ» yumshoq aytiladi va quloqqa [de-yi-lim] kabi eshitiladi.",
+      "Yaqindagi narsa/joy uchun «bu / burada», qo‘l bilan ko‘rsatayotganingiz uchun «şu / şurada», uzoqdagisi uchun «o / orada» tanlang."
+    ],
+    "tipsRu": [
+      "В слове «değilim» буква «ğ» между гласными смягчается и звучит почти как [де-йи-лим].",
+      "Выбирайте «bu / burada» для близкого, «şu / şurada» для видимого на средней дистанции, «o / orada» для далёкого."
+    ]
+  },
+  "reading": {
+    "title": "Kampus do‘stlar klubi tanishuv taxtasi",
+    "titleRu": "Доска знакомств студенческого клуба кампуса",
+    "passageTr": "Merhaba arkadaşlar! Benim adım Selin. Ben öğrenci değilim, bu üniversitede İngilizce öğretmeniyim. Bugün kampüs bahçesindeyiz ve hava gerçekten çok güzel. Bakın, bu masadaki arkadaşlarım çok farklı mesleklerden. Yanımdaki Beyza devlet hastanesinde hemşire, kardeşi Murat ise doktor değil, o şehir merkezinde başarılı bir avukat. Şu beyaz binanın önündeki uzun boylu beyefendi bizim aşçımız Hasan Usta. Onun çorbaları ve sıcak yemekleri gerçekten harika! O kırmızı otobüsün yanındaki güler yüzlü bey ise servis şoförümüz Ali Bey. Biz bugün hiç yorgun değiliz, kimse üzgün değil; tam tersine çok mutluyuz ve akşamki büyük gezi için tamamen hazırız. Peki siz neredesiniz, bugün mutlu musunuz?",
+    "question": {
+      "id": "q_tr_a1_07_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "easy",
+      "text": "Kampus tanishuv matniga ko‘ra Selin va Muratning kasblari nima?",
+      "textRu": "Кем работают Селин и Мурат согласно тексту доски знакомств?",
+      "options": [
+        "Selin talaba, Murat esa shifokor",
+        "Selin ingliz tili o‘qituvchisi, Murat esa advokat",
+        "Selin hamshira, Murat esa oshpaz",
+        "Selin advokat, Murat esa avtobus haydovchisi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Matnda Selin «Ben öğrenci değilim, bu üniversitede İngilizce öğretmeniyim», Murat haqida esa «doktor değil, o başarılı bir avukat» deb yozgan.",
+      "explanationRu": "В тексте указано: Селин — преподаватель английского («İngilizce öğretmeniyim»), а Мурат — адвокат («doktor değil, o başarılı bir avukat»).",
+      "explanations": [
+        "Matnda ikkalasi ham inkor qilingan: «öğrenci değilim» va «doktor değil».",
+        "To‘g‘ri! Selin ingliz tili o‘qituvchisi, Beyzaning ukasi Murat esa advokat.",
+        "Hamshira — Beyza, oshpaz esa Hasan Usta.",
+        "Avtobus haydovchisi — Ali Bey."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_a1_07_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "easy",
+        "text": "Matnda «Şu beyaz binanın önündeki» iborasi bilan kim ko‘rsatilgan?",
+        "textRu": "На кого указывает выражение «Şu beyaz binanın önündeki» в тексте?",
+        "options": [
+          "Hamshira Beyza",
+          "Haydovchi Ali Bey",
+          "Advokat Murat",
+          "Oshpaz Hasan Usta"
+        ],
+        "correctIndex": 3,
+        "explanation": "«Şu beyaz binanın önündeki uzun boylu beyefendi bizim aşçımız Hasan Usta» deyilgan.",
+        "explanationRu": "В тексте сказано: «Şu beyaz binanın önündeki uzun boylu beyefendi bizim aşçımız Hasan Usta».",
+        "explanations": [
+          "Beyza Selinning yonidagi stolda («Yanımdaki Beyza hemşire»).",
+          "Ali Bey uzoqroqdagi qizil avtobus yonida («O kırmızı otobüsün yanındaki»).",
+          "Murat ham stol atrofida tanishtirilgan.",
+          "To‘g‘ri! Oq bino oldidagi kishi — mohir oshpaz Hasan Usta."
+        ]
+      },
+      {
+        "id": "q_tr_a1_07_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Selin va uning do‘stlari bugungi holatini qanday tasvirlagan?",
+        "textRu": "Как Селин описывает состояние своё и друзей сегодня?",
+        "options": [
+          "Ular charchagan emas, juda xursand va kechki sayohatga tayyor",
+          "Ular juda charchagan va kechki sayohatga tayyor emas",
+          "Ular biroz xafa, chunki ob-havo yomon",
+          "Ular hozir uyda va kechqurun ishga chiqadi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Matnda «Biz bugün hiç yorgun değiliz, ... çok mutluyuz ve akşamki büyük gezi için tamamen hazırız» deyilgan.",
+        "explanationRu": "В тексте написано: «Biz bugün hiç yorgun değiliz, ... çok mutluyuz ve akşamki büyük gezi için tamamen hazırız».",
+        "explanations": [
+          "To‘g‘ri! «yorgun değiliz», «çok mutluyuz» va «hazırız» aynan shu ma’noni beradi.",
+          "Matnda «yorgun değiliz» (charchagan emasmiz) va «hazırız» (tayyormiz) deyilgan.",
+          "Matnda «hava gerçekten çok güzel» (ob-havo rostdan ham juda go‘zal) va «çok mutluyuz» deyilgan.",
+          "Ular uyda emas, kampus bog‘ida («Bugün kampüs bahçesindeyiz»)."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_a1_07_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "easy",
+      "text": "Kasbni inkor qiluvchi dialogda «değil» so‘zini 1-shaxs birlik («Ben») shaklida yozing:",
+      "textRu": "Допишите отрицание «değil» в форме 1-го лица ед. ч. («Ben») в диалоге о профессии:",
+      "blankTemplate": "— Siz doktor musunuz?\n— Hayır, ben doktor ___, avukatım.",
+      "acceptedAnswers": ["değilim", "Değilim"],
+      "explanation": "«Ben» shaxsi uchun «değil» so‘ziga ingichka «-im» ulanadi: «Ben doktor değilim».",
+      "explanationRu": "Для лица «Ben» к «değil» добавляется мягкий аффикс «-im»: «değilim».",
+      "wrongFeedback": "«değil» so‘ziga «Ben» uchun «-im» qo‘shimchasini ulang: değilim.",
+      "wrongFeedbackRu": "Присоедините к «değil» аффикс 1-го лица «-im»: değilim."
+    },
+    "freePrompt": {
+      "id": "q_tr_a1_07_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 30,
+      "text": "O‘zingiz va ikki yaqiningiz (do‘stingiz yoki oila a’zongiz) haqida kamida 30 so‘zlik turkcha tanishuv matni yozing: kasblarni, kamida bitta «değil» inkorini, «bu/şu/o» yoki «burada/şurada/orada» so‘zini va kayfiyat sifatini (mutlu, yorgun, hazır, üzgün) ishlating.",
+      "textRu": "Напишите текст-знакомство о себе и двух близких людях не короче 30 слов на турецком: укажите профессии, хотя бы одно отрицание с «değil», слово из группы «bu/şu/o» или «burada/şurada/orada» и прилагательное состояния.",
+      "contextSnippet": "Yordamchi qoliplar: Ben ... değilim, ... | Bu benim arkadaşım ..., o ... | Biz şimdi buradayız ve çok ...",
+      "sampleResponse": "Merhaba! Benim adım Aziz. Ben doktor değilim, yazılım mühendisiyim ve şimdi İstanbul'dayım. Bu benim yakın arkadaşım Kerem, o da mühendis değil, bir şirkette avukat. Ablam ise şu an Taşkent'te, o hastanede hemşire. Hava orada çok güzel. Biz bugün hiç yorgun değiliz, çok mutluyuz ve yeni projeye hazırız.",
+      "rubricCriteria": [
+        {
+          "id": "a1_07_w_c1",
+          "labelUz": "Kamida 30 ta turkcha so‘z va to‘g‘ri ek-fiil shaxs qo‘shimchalari (-ım, -ız va b.) qo‘llangan",
+          "labelRu": "Минимум 30 турецких слов и верные личные аффиксы ek-fiil (-ım, -ız и др.)"
+        },
+        {
+          "id": "a1_07_w_c2",
+          "labelUz": "Kamida bitta «değil» inkor shakli (masalan, değilim / değil / değiliz) to‘g‘ri tuzilgan",
+          "labelRu": "Верно употреблена минимум одна форма отрицания «değil» (değilim / değil / değiliz)"
+        },
+        {
+          "id": "a1_07_w_c3",
+          "labelUz": "Kasb nomi, holat sifati hamda bu/şu/o yoki burada/şurada/orada to‘g‘ri ishlatilgan",
+          "labelRu": "Использованы названия профессий, прилагательное состояния и bu/şu/o или burada/şurada/orada"
+        }
+      ],
+      "explanation": "Namunaviy matnda barcha talablar bajarilgan: kasblar (mühendis, avukat, hemşire), değil inkori (değilim, değil, değiliz), ko‘rsatish va joy so‘zlari (bu, orada) hamda holat sifatlari (yorgun, mutlu, hazır).",
+      "explanationRu": "В образце выполнены все требования: профессии, формы değil, указательные слова и прилагательные состояния."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_a1_07_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "O‘zbek talaba «Men shifokor emasman, hamshiraman» gapida shaxs qo‘shimchasini noto‘g‘ri joyga uladi. To‘g‘ri turkcha gapni tanlang:",
+      "textRu": "Ученик поставил личный аффикс не на то слово в предложении «Я не врач, я медсестра». Выберите правильный турецкий вариант:",
+      "sentenceWithError": "Ben doktorum değil, ben hemşireyim.",
+      "options": [
+        "Ben doktor değil, ben hemşireyim.",
+        "Ben doktorum değilim, ben hemşireyim.",
+        "Ben doktor değilim, ben hemşireyim.",
+        "Ben doktor değilım, ben hemşireim."
+      ],
+      "correctIndex": 2,
+      "explanation": "Inkor gapda ot o‘zgarishsiz qoladi, 1-shaxs qo‘shimchasi faqat «değil» ga qo‘shiladi: «Ben doktor değilim, ben hemşireyim.»",
+      "explanationRu": "В отрицании само существительное остаётся без аффикса, а личный аффикс крепится к «değil»: «Ben doktor değilim, ben hemşireyim.»",
+      "explanations": [
+        "«Ben» uchun «değil» ga 1-shaxs qo‘shimchasi (-im) qo‘shilishi shart.",
+        "Shaxs qo‘shimchasi ham otga, ham «değil» ga ikki marta ulanmaydi.",
+        "To‘g‘ri! «doktor değilim» va unlidan keyin «y» bilan «hemşireyim» to‘liq to‘g‘ri.",
+        "«değil» ingichka «i» bilan tugaydi (-im), «hemşire» esa unli bilan tugagani uchun «y» talab qiladi (hemşireyim)."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_a1_07_001",
+      "lemma": "değil",
+      "pos": "edat",
+      "uz": "emas (ot kesim inkori)",
+      "ru": "не (отрицание именного сказуемого)",
+      "exampleTr": "Ben yorgun değilim, bugün kendimi çok iyi hissediyorum.",
+      "exampleUz": "Men charchagan emasman, bugun o‘zimni juda yaxshi his qilyapman.",
+      "exampleRu": "Я не устал, сегодня я чувствую себя очень хорошо.",
+      "topic": "Ek-fiil va ko‘rsatish olmoshlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_07_002",
+      "lemma": "ben",
+      "pos": "zamir",
+      "uz": "men",
+      "ru": "я",
+      "exampleTr": "Ben Özbekistanlıyım ve İstanbul'da Türkçe kursuna gidiyorum.",
+      "exampleUz": "Men O‘zbekistonlikman va Istanbulda turk tili kursiga boryapman.",
+      "exampleRu": "Я из Узбекистана и хожу на курсы турецкого языка в Стамбуле.",
+      "topic": "Ek-fiil va ko‘rsatish olmoshlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_07_003",
+      "lemma": "sen",
+      "pos": "zamir",
+      "uz": "sen",
+      "ru": "ты",
+      "exampleTr": "Sen bugün çok neşelisin, güzel bir haber mi var?",
+      "exampleUz": "Sen bugun juda quvnoqsan, biror yaxshi xabar bormi?",
+      "exampleRu": "Ты сегодня очень весёлый, есть какая-то хорошая новость?",
+      "topic": "Ek-fiil va ko‘rsatish olmoshlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_07_004",
+      "lemma": "o",
+      "pos": "zamir",
+      "uz": "u (shaxs va uzoqdagi ko‘rsatish olmoshi)",
+      "ru": "он, она, оно; тот, та, то",
+      "exampleTr": "O benim yeni arkadaşım, şu an Ankara'da yaşıyor.",
+      "exampleUz": "U mening yangi do‘stim, hozir Anqarada yashaydi.",
+      "exampleRu": "Он мой новый друг, сейчас он живёт в Анкаре.",
+      "topic": "Ek-fiil va ko‘rsatish olmoshlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_07_005",
+      "lemma": "biz",
+      "pos": "zamir",
+      "uz": "biz",
+      "ru": "мы",
+      "exampleTr": "Biz aynı sınıftayız ve her sabah birlikte ders çalışıyoruz.",
+      "exampleUz": "Biz bitta sinfdamiz va har tong birga dars qilamiz.",
+      "exampleRu": "Мы в одном классе и каждое утро занимаемся вместе.",
+      "topic": "Ek-fiil va ko‘rsatish olmoshlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_07_006",
+      "lemma": "siz",
+      "pos": "zamir",
+      "uz": "siz",
+      "ru": "вы",
+      "exampleTr": "Siz yeni Türkçe öğretmenimiz misiniz? Hoş geldiniz!",
+      "exampleUz": "Siz bizning yangi turk tili o‘qituvchimizmisiz? Xush kelibsiz!",
+      "exampleRu": "Вы наш новый преподаватель турецкого языка? Добро пожаловать!",
+      "topic": "Ek-fiil va ko‘rsatish olmoshlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_07_007",
+      "lemma": "onlar",
+      "pos": "zamir",
+      "uz": "ular",
+      "ru": "они",
+      "exampleTr": "Onlar doktor değiller, ikisi de üniversitede mimarlık okuyor.",
+      "exampleUz": "Ular shifokor emaslar, ikkalasi ham universitetda me’morchilik o‘qiydi.",
+      "exampleRu": "Они не врачи, оба учатся на архитектурном факультете в университете.",
+      "topic": "Ek-fiil va ko‘rsatish olmoshlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_07_008",
+      "lemma": "bu",
+      "pos": "zamir",
+      "uz": "bu (yaqindagi narsa yoki shaxs)",
+      "ru": "этот, эта, это (близко)",
+      "exampleTr": "Bu benim sözlüğüm, masanın üstünde her zaman duruyor.",
+      "exampleUz": "Bu mening lug‘atim, stolning ustida doim turadi.",
+      "exampleRu": "Это мой словарь, он всегда лежит на столе.",
+      "topic": "Ek-fiil va ko‘rsatish olmoshlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_07_009",
+      "lemma": "şu",
+      "pos": "zamir",
+      "uz": "shu / ana u (o‘rta masofadagi)",
+      "ru": "вот этот, тот (на среднем расстоянии)",
+      "exampleTr": "Şu çanta kimin? Pencerenin yanında tek başına duruyor.",
+      "exampleUz": "Ana u sumka kimniki? Deraza yonida yolg‘iz turibdi.",
+      "exampleRu": "Чья вот та сумка? Она стоит одна у окна.",
+      "topic": "Ek-fiil va ko‘rsatish olmoshlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_07_010",
+      "lemma": "burada",
+      "pos": "zarf",
+      "uz": "bu yerda",
+      "ru": "здесь, тут",
+      "exampleTr": "Ben bugün buradayım, öğleden sonra kütüphaneye geçiyorum.",
+      "exampleUz": "Men bugun shu yerdaman, tushdan keyin kutubxonaga o‘taman.",
+      "exampleRu": "Сегодня я здесь, после обеда иду в библиотеку.",
+      "topic": "Ek-fiil va ko‘rsatish olmoshlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_07_011",
+      "lemma": "şurada",
+      "pos": "zarf",
+      "uz": "shu yerda / ana u yerda",
+      "ru": "вон там (недалеко)",
+      "exampleTr": "Kafe tam şurada, köşedeki beyaz binanın alt katında.",
+      "exampleUz": "Kafe xuddi ana u yerda, burchakdagi oq binoning pastki qavatida.",
+      "exampleRu": "Кафе вон там, на нижнем этаже белого здания на углу.",
+      "topic": "Ek-fiil va ko‘rsatish olmoshlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_07_012",
+      "lemma": "orada",
+      "pos": "zarf",
+      "uz": "u yerda",
+      "ru": "там (далеко)",
+      "exampleTr": "Ailem şu an Taşkent'te, hava orada çok sıcak.",
+      "exampleUz": "Oilam hozir Toshkentda, u yerda ob-havo juda issiq.",
+      "exampleRu": "Моя семья сейчас в Ташкенте, там очень жаркая погода.",
+      "topic": "Ek-fiil va ko‘rsatish olmoshlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_07_013",
+      "lemma": "doktor",
+      "pos": "isim",
+      "uz": "shifokor",
+      "ru": "врач, доктор",
+      "exampleTr": "Amcam devlet hastanesinde çocuk doktoru, işini çok seviyor.",
+      "exampleUz": "Amakim davlat shifoxonasida bolalar shifokori, ishini juda yaxshi ko‘radi.",
+      "exampleRu": "Мой дядя детский врач в государственной больнице, он очень любит свою работу.",
+      "topic": "Ek-fiil va ko‘rsatish olmoshlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_07_014",
+      "lemma": "hemşire",
+      "pos": "isim",
+      "uz": "hamshira",
+      "ru": "медсестра",
+      "exampleTr": "Ablam hemşire değil ama hastanenin muhasebe bölümünde çalışıyor.",
+      "exampleUz": "Opam hamshira emas, lekin shifoxonaning buxgalteriya bo‘limida ishlaydi.",
+      "exampleRu": "Моя старшая сестра не медсестра, но она работает в бухгалтерии больницы.",
+      "topic": "Ek-fiil va ko‘rsatish olmoshlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_07_015",
+      "lemma": "mühendis",
+      "pos": "isim",
+      "uz": "muhandis",
+      "ru": "инженер",
+      "exampleTr": "Ben yazılım mühendisiyim ve uluslararası bir şirkette çalışıyorum.",
+      "exampleUz": "Men dasturiy ta’minot muhandisiman va xalqaro kompaniyada ishlayman.",
+      "exampleRu": "Я инженер-программист и работаю в международной компании.",
+      "topic": "Ek-fiil va ko‘rsatish olmoshlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_07_016",
+      "lemma": "avukat",
+      "pos": "isim",
+      "uz": "advokat",
+      "ru": "адвокат, юрист",
+      "exampleTr": "Komşumuz Leyla Hanım avukat, ofisi Kadıköy'de bulunuyor.",
+      "exampleUz": "Qo‘shnimiz Laylo xonim advokat, ofisi Kadiko‘yda joylashgan.",
+      "exampleRu": "Наша соседка Лейла-ханым адвокат, её офис находится в Кадыкёе.",
+      "topic": "Ek-fiil va ko‘rsatish olmoshlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_07_017",
+      "lemma": "öğretmen",
+      "pos": "isim",
+      "uz": "o‘qituvchi",
+      "ru": "учитель, преподаватель",
+      "exampleTr": "Bizim öğretmenimiz çok sabırlı ve dersleri eğlenceli anlatıyor.",
+      "exampleUz": "Bizning o‘qituvchimiz juda sabrli va darslarni qiziqarli tushuntiradi.",
+      "exampleRu": "Наш учитель очень терпеливый и интересно объясняет уроки.",
+      "topic": "Ek-fiil va ko‘rsatish olmoshlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_07_018",
+      "lemma": "aşçı",
+      "pos": "isim",
+      "uz": "oshpaz",
+      "ru": "повар",
+      "exampleTr": "Bu lokantadaki aşçı usta biri, çorbaları gerçekten harika.",
+      "exampleUz": "Bu oshxonadagi oshpaz mohir inson, sho‘rvalari rostdan ham ajoyib.",
+      "exampleRu": "Повар в этом ресторане настоящий мастер, его супы действительно чудесные.",
+      "topic": "Ek-fiil va ko‘rsatish olmoshlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_07_019",
+      "lemma": "şoför",
+      "pos": "isim",
+      "uz": "haydovchi",
+      "ru": "водитель, шофёр",
+      "exampleTr": "Otobüs şoförü çok dikkatli, yolculara her zaman gülümsüyor.",
+      "exampleUz": "Avtobus haydovchisi juda ehtiyotkor, yo‘lovchilarga har doim jilmayadi.",
+      "exampleRu": "Водитель автобуса очень внимательный, он всегда улыбается пассажирам.",
+      "topic": "Ek-fiil va ko‘rsatish olmoshlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_07_020",
+      "lemma": "mutlu",
+      "pos": "sıfat",
+      "uz": "baxtli / xursand",
+      "ru": "счастливый, довольный",
+      "exampleTr": "Ben bugün çok mutluyum çünkü yeni arkadaşlarım çok iyi.",
+      "exampleUz": "Men bugun juda baxtliman, chunki yangi do‘stlarim juda yaxshi.",
+      "exampleRu": "Я сегодня очень счастлив, потому что мои новые друзья очень хорошие.",
+      "topic": "Ek-fiil va ko‘rsatish olmoshlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_07_021",
+      "lemma": "yorgun",
+      "pos": "sıfat",
+      "uz": "charchagan",
+      "ru": "уставший",
+      "exampleTr": "Akşamları biraz yorgun oluyorum ama yine de kitap okuyorum.",
+      "exampleUz": "Kechqurunlari biroz charchagan bo‘laman, lekin baribir kitob o‘qiyman.",
+      "exampleRu": "По вечерам я немного устаю, но всё равно читаю книгу.",
+      "topic": "Ek-fiil va ko‘rsatish olmoshlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_07_022",
+      "lemma": "hazır",
+      "pos": "sıfat",
+      "uz": "tayyor («hozir» emas!)",
+      "ru": "готовый (не путать с узб. hozir)",
+      "exampleTr": "Kahvaltımız hazır mı? Çantam da kapının yanında hazır.",
+      "exampleUz": "Nonushtamiz tayyormi? Sumkam ham eshik yonida tayyor.",
+      "exampleRu": "Наш завтрак готов? Моя сумка тоже готова у двери.",
+      "topic": "Ek-fiil va ko‘rsatish olmoshlari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_07_023",
+      "lemma": "üzgün",
+      "pos": "sıfat",
+      "uz": "xafa / g‘amgin",
+      "ru": "грустный, расстроенный",
+      "exampleTr": "Bugün biraz üzgünüm çünkü en yakın arkadaşım İzmir'e taşınıyor.",
+      "exampleUz": "Bugun biroz xafaman, chunki eng yaqin do‘stim Izmirga ko‘chyapti.",
+      "exampleRu": "Сегодня я немного расстроен, потому что мой лучший друг переезжает в Измир.",
+      "topic": "Ek-fiil va ko‘rsatish olmoshlari",
+      "cefrLevel": "A1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_a1_07_1",
+      "front": "Değil",
+      "ipa": "[de-YİL]",
+      "partOfSpeech": "edat",
+      "backUz": "Emas (ot kesim inkori)",
+      "backRu": "Не (отрицание именного сказуемого)",
+      "example": "Ben yorgun değilim, çok mutluyum.",
+      "exampleUz": "Men charchagan emasman, juda xursandman.",
+      "exampleRu": "Я не устал, я очень счастлив."
+    },
+    {
+      "id": "fc_tr_a1_07_2",
+      "front": "Şu",
+      "ipa": "[şu]",
+      "partOfSpeech": "zamir",
+      "backUz": "Shu / ana u (o‘rta masofa)",
+      "backRu": "Вот этот, вон тот (средняя дистанция)",
+      "example": "Şu beyaz binada arkadaşımın ofisi var.",
+      "exampleUz": "Ana u oq binoda do‘stimning ofisi bor.",
+      "exampleRu": "Вон в том белом здании находится офис моего друга."
+    },
+    {
+      "id": "fc_tr_a1_07_3",
+      "front": "Burada",
+      "ipa": "[BU-ra-da]",
+      "partOfSpeech": "zarf",
+      "backUz": "Bu yerda / shu yerda",
+      "backRu": "Здесь, тут",
+      "example": "Biz bugün saat beşe kadar buradayız.",
+      "exampleUz": "Biz bugun soat beshgacha shu yerdamiz.",
+      "exampleRu": "Сегодня мы здесь до пяти часов."
+    },
+    {
+      "id": "fc_tr_a1_07_4",
+      "front": "Şurada",
+      "ipa": "[ŞU-ra-da]",
+      "partOfSpeech": "zarf",
+      "backUz": "Ana u yerda (ko‘rsatib turilgan)",
+      "backRu": "Вон там (недалеко)",
+      "example": "Küçük kafe tam şurada, köşede.",
+      "exampleUz": "Kichkina kafe xuddi ana u yerda, burchakda.",
+      "exampleRu": "Небольшое кафе вон там, на углу."
+    },
+    {
+      "id": "fc_tr_a1_07_5",
+      "front": "Hemşire",
+      "ipa": "[hem-şi-RE]",
+      "partOfSpeech": "isim",
+      "backUz": "Hamshira",
+      "backRu": "Медсестра",
+      "example": "Komşumuz Zeynep Hanım hastanede hemşire.",
+      "exampleUz": "Qo‘shnimiz Zaynab xonim shifoxonada hamshira.",
+      "exampleRu": "Наша соседка Зейнеп-ханым медсестра в больнице."
+    },
+    {
+      "id": "fc_tr_a1_07_6",
+      "front": "Avukat",
+      "ipa": "[a-vu-KAT]",
+      "partOfSpeech": "isim",
+      "backUz": "Advokat / huquqshunos",
+      "backRu": "Адвокат, юрист",
+      "example": "Kemal mühendis değil, çok başarılı bir avukat.",
+      "exampleUz": "Kemal muhandis emas, juda muvaffaqiyatli advokat.",
+      "exampleRu": "Кемаль не инженер, он очень успешный адвокат."
+    },
+    {
+      "id": "fc_tr_a1_07_7",
+      "front": "Aşçı",
+      "ipa": "[aş-ÇI]",
+      "partOfSpeech": "isim",
+      "backUz": "Oshpaz",
+      "backRu": "Повар",
+      "example": "Bu lokantanın aşçısı nefis yemekler yapıyor.",
+      "exampleUz": "Bu oshxonaning oshpazi mazali taomlar pishiradi.",
+      "exampleRu": "Повар этого ресторана готовит вкуснейшие блюда."
+    },
+    {
+      "id": "fc_tr_a1_07_8",
+      "front": "Yorgun",
+      "ipa": "[yor-GUN]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Charchagan",
+      "backRu": "Уставший",
+      "example": "Siz bugün biraz yorgunsunuz, biraz dinlenin.",
+      "exampleUz": "Siz bugun biroz charchagansiz, biroz dam oling.",
+      "exampleRu": "Вы сегодня немного устали, немного отдохните."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_a1_07_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Emel: Siz ve arkadaşınız bu okulda öğretmen misiniz?",
+        "Sardor: ___"
+      ],
+      "difficulty": "easy",
+      "text": "Kasb haqidagi «Siz» savoliga «Biz» bilan inkor javob beruvchi eng to‘g‘ri jumlani tanlang:",
+      "textRu": "Выберите грамматически верный отрицательный ответ от лица «Biz» на вопрос о профессии:",
+      "options": [
+        "Hayır, biz öğretmen değilim, biz doktorum.",
+        "Hayır, onlar öğretmen değiller, biz şurada.",
+        "Evet, biz öğretmen değiliz, çok yorgunuz.",
+        "Hayır, biz öğretmen değiliz; ben mühendisim, arkadaşım ise avukat."
+      ],
+      "correctIndex": 3,
+      "explanation": "«Siz ve arkadaşınız» savoliga «Biz» bilan «öğretmen değiliz» deb javob qaytariladi va haqiqiy kasblar aytiladi.",
+      "explanationRu": "На вопрос «Вы и ваш друг...» отвечают от лица «Biz»: «biz öğretmen değiliz».",
+      "explanations": [
+        "«Biz» egasi bilan «değilim» va «doktorum» moslashmaydi (1-shaxs birlik).",
+        "Savol «Siz» haqida, «onlar» haqida emas.",
+        "«Evet» (Ha) va «değiliz» (emasmiz) bir-biriga zid.",
+        "To‘g‘ri! «biz öğretmen değiliz» + aniq kasblar to‘liq mos."
+      ]
+    },
+    {
+      "id": "q_tr_a1_07_m2",
+      "skillDomain": "grammar",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Ko‘rsatish olmoshlari va joy ravishlari (bu/şu/o — burada/şurada/orada) masofaga ko‘ra qaysi gapda eng to‘g‘ri ishlatilgan?",
+      "textRu": "В каком предложении указательные слова (bu/şu/o и burada/şurada/orada) употреблены верно по дистанции?",
+      "options": [
+        "Ailem burada, beş bin kilometre uzaktaki Taşkent'te.",
+        "Bu elimdeki defter benim, şu pencere kenarındaki çanta senin, o uzaktaki bina ise kütüphane.",
+        "Şu elimde tuttuğum kalem benim, o hemen yanımdaki masa senin.",
+        "Bunlar çok uzaktaki dağlar, orada ise elimdeki kitap var."
+      ],
+      "correctIndex": 1,
+      "explanation": "Qo‘ldagi narsa = bu, ko‘z bilan ko‘rsatilayotgan o‘rta masofa = şu, uzoqdagi narsa = o.",
+      "explanationRu": "В руках = bu, на среднем расстоянии = şu, вдалеке = o.",
+      "explanations": [
+        "Besh ming kilometr uzoqdagi shahar uchun «burada» emas, «orada» ishlatiladi.",
+        "To‘g‘ri! Uchala masofa pog‘onasi (bu → şu → o) aniq va tabiiy qo‘llangan.",
+        "Qo‘ldagi qalam uchun «bu», yonimdagi stol uchun ham «bu» ishlatiladi.",
+        "Uzoqdagi tog‘lar uchun «onlar», qo‘ldagi kitob uchun esa «burada» kerak."
+      ]
+    },
+    {
+      "id": "q_tr_a1_07_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "«Dayım devlet memuru» gapining aniq o‘zbekcha ma’nosi qaysi?",
+      "textRu": "Что точно означает турецкая фраза «Dayım devlet memuru»?",
+      "options": [
+        "Tog‘am davlat xizmatchisi",
+        "Tog‘am mehmonxona rahbari (ma’muri)",
+        "Tog‘am xususiy avtobus haydovchisi",
+        "Tog‘am mashhur oshpaz"
+      ],
+      "correctIndex": 0,
+      "explanation": "Turk tilida «memur» — davlat xizmatchisi / idora xodimi (o‘zbekcha «ma’mur / rahbar» esa «yönetici / müdür»).",
+      "explanationRu": "В турецком «memur» — это государственный служащий, а не руководитель («yönetici / müdür»).",
+      "explanations": [
+        "To‘g‘ri! «devlet memuru» = davlat xizmatchisi.",
+        "Bu yalancı eş değer tuzog‘i: rahbar/administrator = «yönetici» yoki «müdür».",
+        "Haydovchi — «şoför».",
+        "Oshpaz — «aşçı»."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_a1_07_reinf",
+    "skillDomain": "grammar",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Siz bugun xafa emassiz, tayyorsiz» gapining to‘g‘ri ek-fiil shakli qaysi?",
+    "textRu": "Закрепление: выберите верную форму ek-fiil для фразы «Вы сегодня не грустите, вы готовы»:",
+    "options": [
+      "Siz bugün üzgünsünüz değil, hazırsiniz.",
+      "Siz bugün üzgün değiliz, hazırız.",
+      "Siz bugün üzgün değilsiniz, hazırsınız.",
+      "Siz bugün üzgün değilsin, hazırsın."
+    ],
+    "correctIndex": 2,
+    "explanation": "«Siz» uchun «değil» + «-siniz» → «değilsiniz», «hazır» (oxirgi unli qalin «ı») + «-sınız» → «hazırsınız».",
+    "explanationRu": "Для «Siz»: «değil» → «değilsiniz» (мягкая i), «hazır» → «hazırsınız» (твёрдая ı).",
+    "explanations": [
+      "«üzgünsünüz değil» tuzilmasi noto‘g‘ri va «hazırsiniz» unli uyg‘unligini buzadi.",
+      "«değiliz / hazırız» — bu «Biz» shaxsi uchun.",
+      "To‘g‘ri! Ikkala shaxs qo‘shimchasi ham «Siz» va 4-yo‘nalishli uyg‘unlikka to‘liq mos.",
+      "«değilsin / hazırsın» — bu «Sen» (birlik) shakli."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "memur",
+      "turkishMeaningUz": "davlat xizmatchisi / idora xodimi",
+      "turkishMeaningRu": "государственный служащий, клерк",
+      "uzbekLookalike": "ma’mur",
+      "uzbekMeaning": "rahbar, administrator (TR: yönetici / müdür)",
+      "exampleTr": "Dayım belediyede memur, ablam ise bir hastanede hemşire."
+    }
+  ],
+  "coversAuditGaps": [
+    "Full personal pronoun & nominal predicate copula paradigm (ek-fiil geniş zaman: -ım/-sın/-Ø/-ız/-sınız/-lar) and değil negation across all 6 persons",
+    "Demonstrative pronouns and spatial adverbs (bu/şu/o, bunlar/şunlar/onlar, bura/şura/ora, burada/şurada/orada)",
+    "Common professions (beyond student/engineer/teacher)"
+  ],
+  "culturalNoteUz": "Turkiyada o‘zingizdan katta yoki rasmiy kishiga «Siz» bilan murojaat qilish juda muhim. Oshpaz, haydovchi yoki usta hunarmandlarga hurmat bilan «Usta» (Hasan Usta) yoki «Bey/Hanım» deb murojaat qilinadi.",
+  "culturalNoteRu": "В Турции важно обращаться на «Siz» к старшим и незнакомцам. К поварам, водителям и мастерам с уважением обращаются «Usta» (например, Hasan Usta) или «Bey/Hanım».",
+  "reviewStatus": "published"
+}

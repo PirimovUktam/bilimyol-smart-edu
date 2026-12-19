@@ -334,4 +334,52 @@ describe('BilimYo‘l Turkish Language Experience (CEFR A1–C2 + TYS B2–C1)',
     expect(reply.answer).toContain('1)');
     expect(reply.answer).toContain('5)');
   });
+
+  it('exposes the complete A1.2 pilot module (tr_a1_b: lessons 07–14, 17 steps each, 180 vocab items, 64 flashcards, updated A1 exit prerequisite)', async () => {
+    const pilotIds = [
+      'lesson_tr_a1_07',
+      'lesson_tr_a1_08',
+      'lesson_tr_a1_09',
+      'lesson_tr_a1_10',
+      'lesson_tr_a1_11',
+      'lesson_tr_a1_12',
+      'lesson_tr_a1_13',
+      'lesson_tr_a1_14',
+    ];
+    const expectedVocabCounts = [23, 23, 23, 23, 22, 22, 22, 22];
+    let totalPilotVocab = 0;
+    let totalPilotFlashcards = 0;
+
+    for (let i = 0; i < pilotIds.length; i += 1) {
+      const id = pilotIds[i];
+      const lesson = await lessonRepo.getLessonById(id);
+      expect(lesson, id).not.toBeNull();
+      expect(lesson!.steps).toHaveLength(17);
+      expect(lesson!.steps.some((s) => s.id === `${id}_s02b_listen_check`)).toBe(true);
+      expect(lesson!.steps.some((s) => s.id === `${id}_s06b_read`)).toBe(true);
+      expect(lesson!.steps.some((s) => s.id === `${id}_s06c_read`)).toBe(true);
+      expect(lesson!.steps.some((s) => s.id === `${id}_s07b_write_free`)).toBe(true);
+      const vocabStep = lesson!.steps.find((s) => s.id === `${id}_s09b_vocab_bank`);
+      expect(vocabStep?.turkishVocabBank?.items).toHaveLength(expectedVocabCounts[i]);
+      expect(vocabStep?.turkishVocabBank?.audioSrc).toBe(
+        `/lesson-media/turkish/audio_tr_a1_${id.slice(-2)}_vocab.mp3`,
+      );
+      const fcStep = lesson!.steps.find((s) => s.id === `${id}_s09_remember`);
+      expect(fcStep?.flashcards).toHaveLength(8);
+      expect(lesson!.turkishContent?.editorial?.aiQaStatus).toBe('passed');
+      expect(lesson!.turkishContent?.editorial?.humanReviewStatus).toBe('pending');
+      expect(lesson!.turkishContent?.editorial?.humanReviewer).toBeNull();
+
+      totalPilotVocab += vocabStep!.turkishVocabBank!.items.length;
+      totalPilotFlashcards += fcStep!.flashcards!.length;
+    }
+
+    expect(totalPilotVocab).toBe(180);
+    expect(totalPilotFlashcards).toBe(64);
+
+    const a1ExitNode = TURKISH_ROADMAP.find((n) => n.id === 'node_tr_a1_99');
+    expect(a1ExitNode?.prerequisites).toEqual(['node_tr_a1_14']);
+    const a1_07Node = TURKISH_ROADMAP.find((n) => n.id === 'node_tr_a1_07');
+    expect(a1_07Node?.prerequisites).toEqual(['node_tr_a1_06']);
+  });
 });

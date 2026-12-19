@@ -1,0 +1,869 @@
+{
+  "id": "lesson_tr_a1_13",
+  "skillId": "skill_tr_speaking",
+  "skillDomain": "speaking",
+  "cefrLevel": "A1",
+  "estimatedMinutes": 22,
+  "episodeTitle": "13-qism · Klinikada va dorixonada",
+  "title": "Sog‘liq va dorixona asoslari (başım ağrıyor, ateş, ilaç, randevu)",
+  "titleRu": "Здоровье и аптека: симптомы, запись к врачу и лекарства",
+  "summary": "Tana a’zolari, og‘riq va isitmani ifodalash (başım ağrıyor, ateşim var), shifokor qabuliga yozilish va dorixonada oddiy dori so‘rash.",
+  "summaryRu": "Части тела, описание боли и температуры (başım ağrıyor, ateşim var), запись к врачу и покупка базовых лекарств в аптеке.",
+  "canDoUz": "Bosh, tomoq, qorin yoki tish og‘rig‘ini hamda isitmam borligini turkchada aniq ayta olaman, shifokor qabuliga yozilib dorixonada oddiy dori so‘ray olaman.",
+  "canDoRu": "Могу просто описать боль в голове, горле, животе или зубе и температуру, записаться к врачу и попросить базовые лекарства в аптеке.",
+  "sceneVisualId": "scene_hospital_clinic",
+  "sceneVisualAltUz": "Yorug‘ klinika qabulxonasi va dorixonada shifokor hamda dorixonachi bilan muloqot sahnasi.",
+  "sceneVisualAltRu": "Светлая регистратура клиники и аптека, где пациент общается с врачом и фармацевтом.",
+  "hookUz": "Tasavvur qiling: Istanbulda salqin yomg‘irda qolib ketdingiz, ertalab esa tomog‘ingiz achishib, isitmangiz chiqdi. Shifokor va dorixonachi bilan 5 ta aniq turkcha qolip orqali xotirjam muloqot qilishni o‘rganamiz!",
+  "hookRu": "Представьте: в Стамбуле вы попали под прохладный дождь, а утром заболело горло и поднялась температура. Освоим 5 чётких турецких фраз для спокойного общения в клинике и аптеке!",
+  "dialogueAudioId": "audio_tr_a1_13",
+  "dialogueLines": [
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Hoş geldiniz, buyurun oturun. Bugün neyiniz var, kendinizi nasıl hissediyorsunuz?",
+      "uz": "Xush kelibsiz, marhamat o‘tiring. Bugun nimangiz bezovta qilyapti, o‘zingizni qanday his qilyapsiz?",
+      "ru": "Добро пожаловать, присаживайтесь. Что вас сегодня беспокоит, как вы себя чувствуете?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Merhaba Doktor Hanım. Sabahtan beri başım ve boğazım çok ağrıyor. Kuru öksürüğüm de var.",
+      "uz": "Salom, doktor xonim. Ertalabdan beri boshim va tomog‘im qattiq og‘riyapti. Quruq yo‘talim ham bor.",
+      "ru": "Здравствуйте, доктор. С самого утра у меня сильно болят голова и горло. Ещё есть сухой кашель."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Çok geçmiş olsun. Ateşiniz var mı, yoksa sadece öksürük mü var?",
+      "uz": "Tuzalib keting. Isitmangiz bormi yoki faqat yo‘tal bormi?",
+      "ru": "Выздоравливайте. У вас есть температура или только кашель?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Evet, ateşim otuz sekiz derece. Kendimi biraz yorgun hissediyorum ama karnım ağrımıyor.",
+      "uz": "Ha, isitmam o‘ttiz sakkiz daraja. O‘zimni biroz charchagan his qilyapman, lekin qornim og‘rimayapti.",
+      "ru": "Да, у меня температура тридцать восемь градусов. Я чувствую себя немного уставшим, но живот не болит."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Şimdi muayene ediyorum, lütfen ağzınızı açın. Hafif bir grip var, korkmayın.",
+      "uz": "Hozir tibbiy ko‘rikdan o‘tkazyapman, iltimos og‘zingizni oching. Yengil gripp bor, qo‘rqmang.",
+      "ru": "Сейчас я проведу осмотр, пожалуйста, откройте рот. У вас лёгкий грипп, не волнуйтесь."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Anladım Doktor Hanım. Eczaneden hangi ilacı alıyorum ve nasıl kullanıyorum?",
+      "uz": "Tushundim, doktor xonim. Dorixonadan qaysi dorini olaman va qanday ichaman?",
+      "ru": "Понял, доктор. Какое лекарство мне купить в аптеке и как его принимать?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Size reçete yazıyorum. Bu ilacı sabah ve akşam tok karnına alın, bol su için ve iki gün evde dinlenin.",
+      "uz": "Sizga retsept yozyapman. Bu dorini ertalab va kechqurun to‘q qoringa iching, ko‘p suv iching va ikki kun uyda dam oling.",
+      "ru": "Я выписываю вам рецепт. Принимайте это лекарство утром и вечером на сытый желудок, пейте много воды и два дня отдыхайте дома."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Çok teşekkür ederim Doktor Hanım. Hemen yandaki eczaneye gidiyorum, iyi günler!",
+      "uz": "Katta rahmat, doktor xonim. Darhol yondagi dorixonaga boryapman, xayrli kun!",
+      "ru": "Большое спасибо, доктор. Я сразу иду в соседнюю аптеку, хорошего дня!"
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_a1_13_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "easy",
+    "text": "Klinika dialogiga ko‘ra, shifokor bemorga doridan tashqari yana nima qilishni tavsiya etadi?",
+    "textRu": "Согласно диалогу в клинике, что врач советует пациенту помимо приёма лекарства?",
+    "options": [
+      "Ertalab och qoringa uzoq piyoda yurish va sovuq suv ichish",
+      "Tish shifokori qabuliga darhol yangi navbat olish",
+      "Ko‘p suv ichish va ikki kun uyda dam olish",
+      "Kechqurun kasalxonada qolib yana ko‘rikdan o‘tish"
+    ],
+    "correctIndex": 2,
+    "explanation": "Shifokor bemorga «bol su için ve iki gün evde dinlenin» (ko‘p suv iching va ikki kun uyda dam oling) deb tavsiya beradi.",
+    "explanationRu": "Врач советует пациенту «bol su için ve iki gün evde dinlenin» (пейте много воды и два дня отдыхайте дома).",
+    "explanations": [
+      "Dialogda piyoda yurish yoki sovuq suv ichish haqida aytilmagan.",
+      "Bemorda tish og‘rig‘i emas, yengil gripp bor va tish shifokori tilga olinmagan.",
+      "To‘g‘ri! Shifokor dorini to‘q qoringa ichish bilan birga ko‘p suv ichish va ikki kun uyda dam olishni buyuradi.",
+      "Kasalxonada qolish emas, uyda dam olish tavsiya etilgan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Shikoyat qolipi · Tez start",
+      "badgeRu": "Симптомы · Быстрый старт",
+      "title": "Qayeringiz og‘riyapti? (...ım ağrıyor)",
+      "titleRu": "Что у вас болит? (...ım ağrıyor)",
+      "turkishText": "Başım ağrıyor · Boğazım ağrıyor · Karnım ağrıyor · Dişim ağrıyor",
+      "pronunciation": "[ba-ŞIM aa-RI-yor · bo-a-ZIM aa-RI-yor · kar-NIM aa-RI-yor]",
+      "uzExplanation": "Og‘riqni aytish juda oson: tana a’zosiga 1-shaxs egalik qo‘shimchasini (-ım/-im/-um/-üm) qo‘shib, oxiriga «ağrıyor» (og‘riyapti) deysiz. Ko‘plik a’zolar uchun «ayaklarım ağrıyor» ishlatiladi.",
+      "ruExplanation": "Сообщить о боли просто: добавьте к названию части тела аффикс принадлежности 1-го лица (-ım/-im/-um/-üm) и глагол «ağrıyor» (болит)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Klinika va dorixona",
+      "badgeRu": "Клиника и аптека",
+      "title": "Klinikada va dorixonada eng kerakli 6 so‘z",
+      "titleRu": "6 ключевых слов для клиники и аптеки",
+      "turkishText": "ateş · öksürük · grip · randevu · reçete · eczane",
+      "pronunciation": "[a-TEŞ · ök-sü-RÜK · grip · ran-de-VU · re-ÇE-te · ec-za-NE]",
+      "uzExplanation": "Qabulga yozilish — «randevu almak», tibbiy ko‘rik — «muayene», shifokor yozib beradigan qog‘oz — «reçete», dori sotiladigan joy esa — «eczane».",
+      "ruExplanation": "Запись на приём — «randevu almak», осмотр — «muayene», рецепт — «reçete», аптека — «eczane»."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "15 soniyalik qoida",
+      "badgeRu": "Правило за 15 секунд",
+      "title": "Tana a’zolarida unli tushishi va yumshash",
+      "titleRu": "Выпадение гласной и озвончение в частях тела",
+      "turkishText": "karın → karnım · ağız → ağzım | kulak → kulağım · ayak → ayağım",
+      "pronunciation": "[kar-NIM · aa-ZIM · ku-laa-IM · a-yaa-IM]",
+      "uzExplanation": "«karın, ağız, burun» so‘zlariga unli bilan boshlanuvchi qo‘shimcha kelganda o‘rtadagi tor unli tushib qoladi (karın+ım → karnım). «kulak, ayak» so‘zlarida esa oxirgi «k» harfi «ğ» ga yumshaydi (kulağım, ayağım)!",
+      "ruExplanation": "В словах «karın, ağız, burun» перед гласным аффиксом выпадает узкая гласная (karnım, ağzım). В «kulak, ayak» конечное «k» озвончается в «ğ» (kulağım, ayağım)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe",
+      "badgeRu": "Узбекский ↔ Турецкий",
+      "title": "«Isitmam bor» va «Tuzalib keting!» qoliplari",
+      "titleRu": "«У меня температура» и «Выздоравливайте!»",
+      "turkishText": "Ateşim var · Geçmiş olsun! · Tok karnına / Aç karnına",
+      "pronunciation": "[a-te-ŞİM var · geç-MİŞ ol-SUN · tok kar-nı-NA]",
+      "uzExplanation": "O‘zbek tilida «Isitmam bor» deymiz, turkchada esa «Ateşim var» deyiladi. Bemor odamga albatta «Geçmiş olsun!» (o‘tib ketsin / tuzalib keting) deyiladi. Dorixonada «tok karnına» — ovqatdan keyin (to‘q qoringa), «aç karnına» — och qoringa degani.",
+      "ruExplanation": "«У меня температура» — «Ateşim var». Больному всегда желают «Geçmiş olsun!». В аптеке «tok karnına» означает «на сытый желудок», а «aç karnına» — «натощак»."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Diqqat!",
+      "badgeRu": "Ложный друг · Внимание!",
+      "title": "ilaç ≠ iloj!",
+      "titleRu": "ilaç — это «лекарство», а НЕ «выход / способ»!",
+      "turkishText": "ilaç (dori) ≠ çare / imkân (iloj)",
+      "pronunciation": "[i-LAÇ ≠ ça-RE]",
+      "uzExplanation": "O‘zbekcha «iloj» (chora, imkoniyat) so‘zi turkcha «ilaç» bilan deyarli bir xil eshitiladi, lekin turk tilida «ilaç» FAQAT «DORI» degani! «Iloj / chora» uchun «çare» yoki «imkân» ishlatiladi.",
+      "ruExplanation": "Узбекское «iloj» (выход, возможность) созвучно турецкому «ilaç», но в турецком «ilaç» означает только «лекарство». Для значения «выход/мера» используется «çare».",
+      "wrongUzbekTransfer": "Başka bir ilaç yok, hemen doktora gidiyorum! (❌ «Boshqa iloj yo‘q» demoqchi bo‘lib «ilaç» ishlatish)",
+      "naturalTurkish": "Başka çare yok, hemen doktora gidiyorum ve eczaneden ilaç alıyorum."
+    },
+    {
+      "kind": "native_tip",
+      "badgeUz": "Turkiya hayoti",
+      "badgeRu": "Жизнь в Турции",
+      "title": "Kechqurun dori kerak bo‘lsa: Nöbetçi Eczane",
+      "titleRu": "Если лекарство нужно вечером: Nöbetçi Eczane",
+      "turkishText": "Nöbetçi eczane nerede? · Randevu almak istiyorum.",
+      "pronunciation": "[nö-bet-Çİ ec-za-NE ne-re-DE]",
+      "uzExplanation": "Turkiyada oddiy dorixonalar ko‘pincha soat 19.00 da yopiladi, shundan keyin har bir mahallada «Nöbetçi Eczane» (navbatchi dorixona) kechayu kunduz ishlaydi. Davlat klinikalariga esa 182 raqami yoki MHRS orqali «randevu» olinadi.",
+      "ruExplanation": "Обычные аптеки в Турции закрываются около 19:00, после чего в каждом районе круглосуточно работает дежурная аптека — «Nöbetçi Eczane». В госклинику записываются («randevu almak») через 182 или MHRS."
+    }
+  ],
+  "grammarLab": {
+    "title": "Tana a’zolarida yumshash zanjiri: kulak → kulağım → kulağımda",
+    "titleRu": "Цепочка озвончения в частях тела: kulak → kulağım → kulağımda",
+    "root": "kulak",
+    "rootMeaningUz": "quloq",
+    "rootMeaningRu": "ухо",
+    "harmonyType": "4-way",
+    "chain": [
+      {
+        "suffix": "-ım",
+        "surfaceForm": "kulağım",
+        "triggerVowel": "a (kalın, düz) + k → ğ",
+        "ruleNoteUz": "Unli bilan boshlanuvchi egalik qo‘shimchasi (-ım) qo‘shilganda oxirgi «k» harfi «ğ» ga yumshaydi (ünsüz yumuşaması).",
+        "ruleNoteRu": "Перед гласным аффиксом принадлежности (-ım) конечная «k» озвончается в «ğ».",
+        "meaningUz": "mening qulog‘im",
+        "meaningRu": "моё ухо"
+      },
+      {
+        "suffix": "-da",
+        "surfaceForm": "kulağımda",
+        "triggerVowel": "ı (kalın)",
+        "ruleNoteUz": "O‘rin-payt kelishigi oxirgi qalin «ı» unlisiga uyg‘unlashib «-da» shaklida ulanadi: «Kulağımda hafif bir ağrı var».",
+        "ruleNoteRu": "Местный падеж после твёрдой «ı» принимает форму «-da»: «Kulağımda hafif bir ağrı var».",
+        "meaningUz": "mening qulog‘imda",
+        "meaningRu": "в моём ухе"
+      }
+    ],
+    "challengePromptUz": "Xuddi shu qoida asosida «ayak» (oyoq) so‘ziga 1-shaxs egalik (-ım) qo‘shilganda qaysi shakl to‘g‘ri bo‘ladi?",
+    "challengePromptRu": "По тому же правилу выберите правильную форму слова «ayak» (нога) с аффиксом принадлежности 1-го лица (-ım):",
+    "challengeStem": "ayak + -ım → ???",
+    "challengeOptions": ["ayakım", "ayağım", "ayağem", "ayakim"],
+    "correctOptionIndex": 1,
+    "explanationUz": "«ayak» so‘zining oxirgi «k» harfi unli oldida «ğ» ga yumshaydi, qalin «a» dan keyin esa «-ım» keladi: ayağım.",
+    "explanationRu": "В слове «ayak» конечная «k» перед гласным переходит в «ğ», а после твёрдой «a» выбирается «-ım»: ayağım."
+  },
+  "speaking": {
+    "scenario": "Klinikada shikoyatni aytish va dorixonada dori so‘rash",
+    "scenarioRu": "Описание симптомов в клинике и покупка лекарства в аптеке",
+    "targetPhrase": "Merhaba, başım ve boğazım çok ağrıyor. Ateşim de var, bu reçetedeki ilacı istiyorum.",
+    "pronunciationGuide": "[MER-ha-ba · ba-ŞIM ve bo-a-ZIM çok aa-RI-yor · a-te-ŞİM de var · bu re-çe-te-de-Kİ i-la-CI is-Tİ-yo-rum]",
+    "meaningUz": "Salom, boshim va tomog‘im qattiq og‘riyapti. Isitmam ham bor, ushbu retseptdagi dorini olmoqchiman.",
+    "meaningRu": "Здравствуйте, у меня сильно болят голова и горло. Есть и температура, мне нужно лекарство из этого рецепта.",
+    "roleplayPromptTr": "Hoş geldiniz, geçmiş olsun! Şikâyetiniz nedir, nereniz ağrıyor?",
+    "roleplayPromptUz": "Xush kelibsiz, tuzalib keting! Shikoyatingiz nima, qayeringiz og‘riyapti?",
+    "roleplayPromptRu": "Добро пожаловать, выздоравливайте! На что жалуетесь, что у вас болит?",
+    "modelReplies": [
+      "Teşekkür ederim. Sabahtan beri başım ve boğazım ağrıyor, ateşim de var.",
+      "Sağ olun. İki gündür kuru öksürüğüm var ve karnım biraz ağrıyor."
+    ],
+    "tipsUz": [
+      "«ağrıyor» va «boğazım» so‘zlarida «ğ» harfini qattiq chiqarmang, oldingi unlini yumshoq cho‘zing: [aa-rı-yor], [bo-a-zım].",
+      "«ilaç» so‘ziga tushum kelishigi qo‘shilganda «ç → c» ga yumshaydi: ilacı [i-la-CI]."
+    ],
+    "tipsRu": [
+      "В словах «ağrıyor» и «boğazım» буква «ğ» не произносится твёрдо, а удлиняет гласную: [аа-ры-ёр], [бо-а-зым].",
+      "В слове «ilaç» перед гласным «ç» озвончается в «c»: ilacı [и-ла-ДЖЫ]."
+    ]
+  },
+  "reading": {
+    "title": "Klinika qabul varaqasi va dorixona yo‘riqnomasi",
+    "titleRu": "Талон клиники и памятка из аптеки",
+    "passageTr": "Kadıköy Aile Kliniği ve Şifa Eczanesi Bilgilendirme Notu\n\nHasta Adı: Sardor Karimov — Randevu Saati: 10.30, İkinci Kat, Muayene Odası 4.\nSardor bugün kendini hasta hissediyor. Sabahtan beri başı ve boğazı ağrıyor, ateşi otuz sekiz derece ve kuru öksürüğü var. Doktor Hanım muayene ediyor ve hafif grip tanısı koyuyor. Ardından iki ilaç için reçete yazıyor.\n\nEczacı kullanım bilgisini kutuya yazıyor:\n1. Ateş ve baş ağrısı tableti: Sabah ve akşam yemekten sonra tok karnına bir tablet için.\n2. Boğaz şurubu: Günde üç kez, yemekten sonra bir kaşık için.\nDoktor tavsiyesi: İki gün evde kalın, bol ılık su için ve iyi dinlenin. Acil durumda nöbetçi eczane caddenin köşesinde, yirmi dört saat açıktır.",
+    "question": {
+      "id": "q_tr_a1_13_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "easy",
+      "text": "Klinika eslatmasiga ko‘ra Sardorning tibbiy ko‘rigi qayerda va soat nechada bo‘ladi?",
+      "textRu": "Где и во сколько проходит медицинский осмотр Сардора согласно памятке клиники?",
+      "options": [
+        "Birinchi qavatdagi 2-xonada, soat 10.30 da",
+        "To‘rtinchi qavatdagi 2-xonada, soat 12.00 da",
+        "Shifa dorixonasining ichida, kuniga 24 soat davomida",
+        "Ikkinchi qavatdagi 4-ko‘rik xonasida, soat 10.30 da"
+      ],
+      "correctIndex": 3,
+      "explanation": "Matn boshida «Randevu Saati: 10.30, İkinci Kat, Muayene Odası 4» deb aniq ko‘rsatilgan.",
+      "explanationRu": "В начале памятки указано: «Randevu Saati: 10.30, İkinci Kat, Muayene Odası 4» (10:30, второй этаж, кабинет 4).",
+      "explanations": [
+        "Matnda birinchi qavat emas, ikkinchi qavat (İkinci Kat) va 4-xona ko‘rsatilgan.",
+        "Soat 12.00 emas, 10.30 va to‘rtinchi qavat emas, ikkinchi qavat.",
+        "Dorixonada tibbiy ko‘rik emas, dori berish jarayoni o‘tadi; 24 soat — navbatchi dorixonaning ish vaqti.",
+        "To‘g‘ri! Qabul vaqti 10.30, joyi — ikkinchi qavat, 4-ko‘rik xonasi."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_a1_13_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "easy",
+        "text": "Dorixonachi yozgan yo‘riqnomaga ko‘ra, isitma va bosh og‘rig‘i tabletkasi qanday ichiladi?",
+        "textRu": "Как нужно принимать таблетки от температуры и головной боли по инструкции фармацевта?",
+        "options": [
+          "Ertalab va kechqurun ovqatdan keyin to‘q qoringa bittadan",
+          "Kuniga uch marta ovqatdan oldin och qoringa bittadan",
+          "Faqat kechasi uxlashdan oldin ikkitadan",
+          "Tushlik paytida iliq suv bilan bir qoshiqdan"
+        ],
+        "correctIndex": 0,
+        "explanation": "1-bandda «Sabah ve akşam yemekten sonra tok karnına bir tablet için» deyilgan.",
+        "explanationRu": "В пункте 1 указано: «Sabah ve akşam yemekten sonra tok karnına bir tablet için» (утром и вечером после еды, на сытый желудок, по одной таблетке).",
+        "explanations": [
+          "To‘g‘ri! Tabletka ertalab va kechqurun ovqatdan keyin to‘q qoringa bitta ichiladi.",
+          "Kuniga uch marta tomoq siropiga tegishli, och qoringa ham deyilmagan.",
+          "Matnda ikkita tabletka ichish haqida gap yo‘q.",
+          "Bir qoshiqdan ichiladigan dori tabletka emas, tomoq siropi."
+        ]
+      },
+      {
+        "id": "q_tr_a1_13_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Matndagi tomoq siropi va navbatchi dorixona haqidagi qaysi fikr to‘g‘ri?",
+        "textRu": "Какое утверждение о сиропе для горла и дежурной аптеке соответствует тексту?",
+        "options": [
+          "Tomoq siropi kuniga ikki marta ichiladi, navbatchi dorixona soat 19.00 da yopiladi",
+          "Tomoq siropi kuniga uch marta ovqatdan keyin bir qoshiqdan ichiladi, navbatchi dorixona 24 soat ochiq",
+          "Shifokor uch xil dori yozgan va bemorga bir hafta uyda qolishni aytgan",
+          "Sardorning isitmasi yo‘q, faqat tishi va qulog‘i og‘riyapti"
+        ],
+        "correctIndex": 1,
+        "explanation": "Matnga ko‘ra tomoq siropi «Günde üç kez, yemekten sonra bir kaşık», navbatchi dorixona esa «yirmi dört saat açıktır».",
+        "explanationRu": "По тексту сироп принимают три раза в день после еды по одной ложке, а дежурная аптека открыта 24 часа (круглосуточно).",
+        "explanations": [
+          "Sirop kuniga ikki emas, uch marta ichiladi; navbatchi dorixona esa 24 soat ochiq.",
+          "To‘g‘ri! Ikkala fakt ham matndagi ma’lumotlarga to‘liq mos keladi.",
+          "Shifokor ikki dori yozgan va ikki kun uyda dam olishni tavsiya qilgan.",
+          "Sardorning isitmasi 38 daraja, boshi va tomog‘i og‘riyapti."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_a1_13_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "easy",
+      "text": "Shifokorga «Boshim og‘riyapti» deb aytish uchun bo‘sh joyni to‘g‘ri turkcha ibora bilan to‘ldiring:",
+      "textRu": "Заполните пропуск правильной турецкой фразой со значением «У меня болит голова»:",
+      "blankTemplate": "Merhaba Doktor Hanım, bugün ___.",
+      "acceptedAnswers": [
+        "başım ağrıyor",
+        "Başım ağrıyor",
+        "başım çok ağrıyor",
+        "Başım çok ağrıyor",
+        "benim başım ağrıyor",
+        "Benim başım ağrıyor"
+      ],
+      "explanation": "«Boshim og‘riyapti» turk tilida «başım ağrıyor» (bosh + ım + og‘ri + yor) shaklida yoziladi.",
+      "explanationRu": "«У меня болит голова» по-турецки — «başım ağrıyor».",
+      "wrongFeedback": "«baş» ga «-ım» egalik qo‘shimchasini qo‘shing va «ağrımak» fe’lini «ağrıyor» shaklida yozing.",
+      "wrongFeedbackRu": "Добавьте к «baş» аффикс «-ım» и поставьте глагол «ağrımak» в форму «ağrıyor»."
+    },
+    "freePrompt": {
+      "id": "q_tr_a1_13_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 30,
+      "text": "Bugun o‘zingizni biroz betob his qilyapsiz va turk tili darsiga bora olmaysiz. Ustozingizga kamida 30 so‘zlik qisqa turkcha xabar yozing: salomlashing, kamida 2 ta belgini ayting (masalan, başım/boğazım ağrıyor, ateşim/öksürüğüm var), klinika yoki dorixonaga borishingizni hamda uyda dam olishingizni bildiring.",
+      "textRu": "Сегодня вы чувствуете себя нездоровым и не можете прийти на урок турецкого. Напишите преподавателю короткое сообщение на турецком (минимум 30 слов): поздоровайтесь, назовите минимум 2 симптома, упомяните визит в клинику/аптеку и отдых дома.",
+      "contextSnippet": "Foydali tayanch so‘zlar: kendimi hasta hissediyorum · başım/boğazım ağrıyor · ateşim var · muayene · reçete · eczane · ilaç · evde dinleniyorum.",
+      "sampleResponse": "Merhaba hocam, iyi günler. Bugün kendimi biraz hasta hissediyorum ve derse gelemiyorum. Sabahtan beri başım ve boğazım çok ağrıyor, ateşim otuz sekiz derece. Doktor hafif grip için reçete veriyor, ben de şimdi eczaneden ilacımı alıyorum. İki gün evde dinleniyorum, perşembe günü derste görüşürüz.",
+      "rubricCriteria": [
+        {
+          "id": "a1_13_w_c1",
+          "labelUz": "Ustozga xushmuomala salom berilib, darsga kela olmaslik sababi aniq aytilgan",
+          "labelRu": "Есть вежливое приветствие преподавателю и причина отсутствия на уроке"
+        },
+        {
+          "id": "a1_13_w_c2",
+          "labelUz": "Kamida 2 ta sog‘liq belgisi to‘g‘ri turkcha qolipda yozilgan (masalan, başım ağrıyor, ateşim var)",
+          "labelRu": "Описаны минимум 2 симптома по правильным моделям (başım ağrıyor, ateşim var и т. п.)"
+        },
+        {
+          "id": "a1_13_w_c3",
+          "labelUz": "Klinika/shifokor, dorixona yoki dori (ilaç, reçete) hamda dam olish (dinleniyorum) tilga olingan",
+          "labelRu": "Упомянуты клиника/врач, аптека или лекарство (ilaç, reçete) и отдых дома"
+        },
+        {
+          "id": "a1_13_w_c4",
+          "labelUz": "Matn kamida 30 so‘zdan iborat va turkcha harflar (ç, ğ, ı, İ, ö, ş, ü) to‘g‘ri yozilgan",
+          "labelRu": "Объём не менее 30 слов, турецкие буквы (ç, ğ, ı, İ, ö, ş, ü) написаны корректно"
+        }
+      ],
+      "explanation": "Qisqa salom + 2 ta aniq simptom + shifokor/dorixona harakati + uyda dam olish rejasi CEFR A1 darajasidagi to‘liq amaliy xabar hisoblanadi.",
+      "explanationRu": "Краткое приветствие + 2 симптома + визит к врачу/в аптеку + план отдыха дома — полноценное сообщение уровня CEFR A1."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_a1_13_trap",
+      "skillDomain": "vocab",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "O‘zbek talaba «qorin» so‘zidagi unli tushishi va «ilaç / çare» farqida xato qildi. To‘g‘ri turkcha gapni tanlang:",
+      "textRu": "Ученик допустил ошибку с выпадением гласной в слове «karın» и ложным другом «ilaç/çare». Выберите правильное предложение:",
+      "sentenceWithError": "Bugün karınım çok ağrıyor; başka ilacım yok, hemen kliniğe gidiyorum.",
+      "options": [
+        "Bugün karınım çok ağrıyor; başka çarem yok, hemen kliniğe gidiyorum.",
+        "Bugün karnım çok ağrıyor; başka çarem yok, hemen kliniğe gidiyorum.",
+        "Bugün karnım çok ağrıyor; başka ateşim yok, hemen kliniğe gidiyorum.",
+        "Bugün kulağım çok ağrıyor; hastaneden randevu içiyorum."
+      ],
+      "correctIndex": 1,
+      "explanation": "«karın + ım → karnım» (tor unli tushishi), «boshqa ilojim yo‘q» esa turkchada «başka ilacım yok» (dori) emas, «başka çarem yok» deyiladi!",
+      "explanationRu": "«karın + ım → karnım» (выпадение гласной), а «нет другого выхода» по-турецки — «başka çarem yok», а не «başka ilacım yok» («ilaç» = лекарство).",
+      "explanations": [
+        "«çarem» to‘g‘ri, lekin «karınım» so‘zida o‘rtadagi «ı» unlisi tushib «karnım» bo‘lishi kerak.",
+        "To‘g‘ri! Ham unli tushishi («karnım»), ham «iloj = çare» («başka çarem yok») xatosiz qo‘llangan.",
+        "«ateş» — isitma degani, «iloj/chora» ma’nosini bermaydi.",
+        "«randevu içiyorum» mantiqan xato birikma («randevu alıyorum» deyiladi)."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_a1_13_001",
+      "lemma": "baş",
+      "pos": "isim",
+      "uz": "bosh",
+      "ru": "голова",
+      "exampleTr": "Sabahtan beri başım çok ağrıyor, biraz sessiz bir odada oturuyorum.",
+      "exampleUz": "Ertalabdan beri boshim qattiq og‘riyapti, biroz sokin xonada o‘tiribman.",
+      "exampleRu": "С самого утра у меня сильно болит голова, я немного сижу в тихой комнате.",
+      "topic": "Sog‘liq va dorixona asoslari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_13_002",
+      "lemma": "boğaz",
+      "pos": "isim",
+      "uz": "tomoq",
+      "ru": "горло",
+      "exampleTr": "Bugün hava çok soğuk ve boğazım biraz ağrıyor.",
+      "exampleUz": "Bugun havo juda sovuq va tomog‘im biroz og‘riyapti.",
+      "exampleRu": "Сегодня очень холодно, и у меня немного болит горло.",
+      "topic": "Sog‘liq va dorixona asoslari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_13_003",
+      "lemma": "karın",
+      "pos": "isim",
+      "uz": "qorin",
+      "ru": "живот",
+      "exampleTr": "Karnım ağrıyor ve midem bulanıyor, doktora gidiyorum.",
+      "exampleUz": "Qornim og‘riyapti va ko‘nglim ayniyapti, shifokorga boryapman.",
+      "exampleRu": "У меня болит живот и меня тошнит, я иду к врачу.",
+      "topic": "Sog‘liq va dorixona asoslari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_13_004",
+      "lemma": "diş",
+      "pos": "isim",
+      "uz": "tish",
+      "ru": "зуб",
+      "exampleTr": "Arka dişim iki gündür ağrıyor, hemen diş hekiminden randevu alıyorum.",
+      "exampleUz": "Orqa tishim ikki kundan beri og‘riyapti, darhol tish shifokori qabuliga yozilyapman.",
+      "exampleRu": "У меня два дня болит задний зуб, я срочно записываюсь к стоматологу.",
+      "topic": "Sog‘liq va dorixona asoslari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_13_005",
+      "lemma": "göz",
+      "pos": "isim",
+      "uz": "ko‘z",
+      "ru": "глаз",
+      "exampleTr": "Bilgisayara çok bakıyorum, bu yüzden akşamları gözlerim yoruluyor.",
+      "exampleUz": "Kompyuterga ko‘p qarayman, shuning uchun kechqurunlari ko‘zlarim charchayapti.",
+      "exampleRu": "Я много смотрю в компьютер, поэтому по вечерам у меня устают глаза.",
+      "topic": "Sog‘liq va dorixona asoslari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_13_006",
+      "lemma": "kulak",
+      "pos": "isim",
+      "uz": "quloq",
+      "ru": "ухо",
+      "exampleTr": "Rüzgârdan sonra sağ kulağım ağrıyor, şapkamı takıyorum.",
+      "exampleUz": "Shamoldan keyin o‘ng qulog‘im og‘riyapti, bosh kiyimimni kiyib olyapman.",
+      "exampleRu": "После ветра у меня болит правое ухо, я надеваю шапку.",
+      "topic": "Sog‘liq va dorixona asoslari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_13_007",
+      "lemma": "el",
+      "pos": "isim",
+      "uz": "qo‘l (kaft)",
+      "ru": "рука, кисть руки",
+      "exampleTr": "Yemekten önce ellerimizi sabunla ve ılık suyla yıkıyoruz.",
+      "exampleUz": "Ovqatlanishdan oldin qo‘llarimizni sovun va iliq suv bilan yuvamiz.",
+      "exampleRu": "Перед едой мы моем руки с мылом и тёплой водой.",
+      "topic": "Sog‘liq va dorixona asoslari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_13_008",
+      "lemma": "ayak",
+      "pos": "isim",
+      "uz": "oyoq (panja)",
+      "ru": "нога, стопа",
+      "exampleTr": "Her gün çok yürüyorum, bu yüzden akşamları ayaklarım ağrıyor.",
+      "exampleUz": "Har kuni ko‘p piyoda yuraman, shuning uchun kechqurunlari oyoqlarim og‘riydi.",
+      "exampleRu": "Я каждый день много хожу пешком, поэтому по вечерам у меня болят ноги.",
+      "topic": "Sog‘liq va dorixona asoslari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_13_009",
+      "lemma": "ağrımak",
+      "pos": "fiil",
+      "uz": "og‘rimoq",
+      "ru": "болеть (об органе)",
+      "exampleTr": "Kendimi pek iyi hissetmiyorum, bütün sırtım ve omuzlarım ağrıyor.",
+      "exampleUz": "O‘zimni uncha yaxshi his qilmayapman, butun belim va yelkalarim og‘riyapti.",
+      "exampleRu": "Я не очень хорошо себя чувствую, болят вся спина и плечи.",
+      "topic": "Sog‘liq va dorixona asoslari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_13_010",
+      "lemma": "ağrı",
+      "pos": "isim",
+      "uz": "og‘riq",
+      "ru": "боль",
+      "exampleTr": "Eczacı bana hafif baş ağrısı için uygun bir tablet veriyor.",
+      "exampleUz": "Dorixonachi menga yengil bosh og‘rig‘i uchun mos tabletka beryapti.",
+      "exampleRu": "Фармацевт даёт мне подходящую таблетку от лёгкой головной боли.",
+      "topic": "Sog‘liq va dorixona asoslari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_13_011",
+      "lemma": "ateş",
+      "pos": "isim",
+      "uz": "isitma / tana harorati (shuningdek olov)",
+      "ru": "температура, жар (также огонь)",
+      "exampleTr": "Çocuğun ateşi otuz sekiz derece, hemen kliniğe gidiyoruz.",
+      "exampleUz": "Bolaning isitmasi o‘ttiz sakkiz daraja, darhol klinikaga boryapmiz.",
+      "exampleRu": "У ребёнка температура тридцать восемь градусов, мы срочно едем в клинику.",
+      "topic": "Sog‘liq va dorixona asoslari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_13_012",
+      "lemma": "öksürük",
+      "pos": "isim",
+      "uz": "yo‘tal",
+      "ru": "кашель",
+      "exampleTr": "Kuru öksürüğüm var, günde iki kez sıcak ıhlamur içiyorum.",
+      "exampleUz": "Quruq yo‘talim bor, kuniga ikki marta issiq jo‘ka choyi ichyapman.",
+      "exampleRu": "У меня сухой кашель, два раза в день я пью горячий липовый чай.",
+      "topic": "Sog‘liq va dorixona asoslari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_13_013",
+      "lemma": "grip",
+      "pos": "isim",
+      "uz": "gripp / shamollash",
+      "ru": "грипп",
+      "exampleTr": "Kış mevsiminde birçok kişi grip oluyor, bol vitamin alıyoruz.",
+      "exampleUz": "Qish faslida ko‘plab odamlar gripp bo‘ladi, mo‘l vitamin qabul qilamiz.",
+      "exampleRu": "Зимой многие болеют гриппом, мы принимаем много витаминов.",
+      "topic": "Sog‘liq va dorixona asoslari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_13_014",
+      "lemma": "hasta",
+      "pos": "sıfat",
+      "uz": "kasal / bemor",
+      "ru": "больной, пациент",
+      "exampleTr": "Arkadaşım bugün biraz hasta, bu yüzden derse gelmiyor.",
+      "exampleUz": "Do‘stim bugun biroz kasal, shuning uchun darsga kelmayapti.",
+      "exampleRu": "Мой друг сегодня немного приболел, поэтому не идёт на урок.",
+      "topic": "Sog‘liq va dorixona asoslari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_13_015",
+      "lemma": "ilaç",
+      "pos": "isim",
+      "uz": "dori",
+      "ru": "лекарство",
+      "exampleTr": "Bu ilacı sabah ve akşam yemekten sonra tok karnına için.",
+      "exampleUz": "Bu dorini ertalab va kechqurun ovqatdan keyin to‘q qoringa iching.",
+      "exampleRu": "Принимайте это лекарство утром и вечером после еды, на сытый желудок.",
+      "topic": "Sog‘liq va dorixona asoslari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_13_016",
+      "lemma": "reçete",
+      "pos": "isim",
+      "uz": "retsept (shifokor yozuvi)",
+      "ru": "рецепт (врача)",
+      "exampleTr": "Doktor yeni bir reçete yazıyor, eczaneden ilaçları alıyorum.",
+      "exampleUz": "Shifokor yangi retsept yozyapti, dorixonadan dorilarni olyapman.",
+      "exampleRu": "Врач выписывает новый рецепт, я покупаю лекарства в аптеке.",
+      "topic": "Sog‘liq va dorixona asoslari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_13_017",
+      "lemma": "eczane",
+      "pos": "isim",
+      "uz": "dorixona",
+      "ru": "аптека",
+      "exampleTr": "Affedersiniz, bu mahallede nöbetçi eczane nerede bulunuyor?",
+      "exampleUz": "Kechirasiz, bu mahallada navbatchi dorixona qayerda joylashgan?",
+      "exampleRu": "Извините, где в этом районе находится дежурная аптека?",
+      "topic": "Sog‘liq va dorixona asoslari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_13_018",
+      "lemma": "hastane",
+      "pos": "isim",
+      "uz": "shifoxona / kasalxona",
+      "ru": "больница",
+      "exampleTr": "Şehir hastanesi metro durağının hemen yanında yer alıyor.",
+      "exampleUz": "Shahar shifoxonasi metro bekatining shundoq yonida joylashgan.",
+      "exampleRu": "Городская больница расположена прямо рядом со станцией метро.",
+      "topic": "Sog‘liq va dorixona asoslari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_13_019",
+      "lemma": "randevu",
+      "pos": "isim",
+      "uz": "qabulga yozilish / uchrashuv vaqti",
+      "ru": "запись на приём, встреча",
+      "exampleTr": "Yarın saat on bir için göz doktorundan randevu alıyorum.",
+      "exampleUz": "Ertaga soat o‘n bir uchun ko‘z shifokori qabuliga yozilyapman.",
+      "exampleRu": "Я записываюсь на завтра на одиннадцать часов к окулисту.",
+      "topic": "Sog‘liq va dorixona asoslari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_13_020",
+      "lemma": "muayene",
+      "pos": "isim",
+      "uz": "tibbiy ko‘rik",
+      "ru": "медицинский осмотр",
+      "exampleTr": "Muayene odası ikinci katta, lütfen şimdi içeri girin.",
+      "exampleUz": "Ko‘rik xonasi ikkinchi qavatda, iltimos hozir ichkariga kiring.",
+      "exampleRu": "Кабинет осмотра на втором этаже, пожалуйста, проходите сейчас.",
+      "topic": "Sog‘liq va dorixona asoslari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_13_021",
+      "lemma": "dinlenmek",
+      "pos": "fiil",
+      "uz": "dam olmoq",
+      "ru": "отдыхать",
+      "exampleTr": "İki gün evde kalın, bol su için ve iyi dinlenin.",
+      "exampleUz": "Ikki kun uyda qoling, ko‘p suv iching va yaxshi dam oling.",
+      "exampleRu": "Оставайтесь дома два дня, пейте много воды и хорошо отдохните.",
+      "topic": "Sog‘liq va dorixona asoslari",
+      "cefrLevel": "A1"
+    },
+    {
+      "id": "vb_tr_a1_13_022",
+      "lemma": "geçmiş olsun",
+      "pos": "kalıp ifade",
+      "uz": "tuzalib keting / dard ko‘rmang",
+      "ru": "выздоравливайте (пожелание больному)",
+      "exampleTr": "Çok geçmiş olsun, lütfen evde kalın ve iyi dinlenin!",
+      "exampleUz": "Tuzalib keting, iltimos uyda qoling va yaxshi dam oling!",
+      "exampleRu": "Выздоравливайте скорее, пожалуйста, оставайтесь дома и хорошо отдохните!",
+      "topic": "Sog‘liq va dorixona asoslari",
+      "cefrLevel": "A1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_a1_13_1",
+      "front": "Baş",
+      "ipa": "[BAŞ]",
+      "partOfSpeech": "isim",
+      "backUz": "Bosh",
+      "backRu": "Голова",
+      "example": "Sabahtan beri başım çok ağrıyor.",
+      "exampleUz": "Ertalabdan beri boshim qattiq og‘riyapti.",
+      "exampleRu": "С самого утра у меня сильно болит голова."
+    },
+    {
+      "id": "fc_tr_a1_13_2",
+      "front": "Boğaz",
+      "ipa": "[bo-AZ]",
+      "partOfSpeech": "isim",
+      "backUz": "Tomoq",
+      "backRu": "Горло",
+      "example": "Soğuk havada boğazım hemen ağrıyor.",
+      "exampleUz": "Sovuq havoda tomog‘im darhol og‘riydi.",
+      "exampleRu": "В холодную погоду у меня сразу болит горло."
+    },
+    {
+      "id": "fc_tr_a1_13_3",
+      "front": "Karın",
+      "ipa": "[ka-RIN]",
+      "partOfSpeech": "isim",
+      "backUz": "Qorin (egalikda: karnım)",
+      "backRu": "Живот (с аффиксом: karnım)",
+      "example": "Karnım ağrıyor, hemen doktora gidiyorum.",
+      "exampleUz": "Qornim og‘riyapti, darhol shifokorga boryapman.",
+      "exampleRu": "У меня болит живот, я срочно иду к врачу."
+    },
+    {
+      "id": "fc_tr_a1_13_4",
+      "front": "Ateş",
+      "ipa": "[a-TEŞ]",
+      "partOfSpeech": "isim",
+      "backUz": "Isitma / tana harorati",
+      "backRu": "Температура, жар",
+      "example": "Bugün ateşim otuz sekiz derece.",
+      "exampleUz": "Bugun isitmam o‘ttiz sakkiz daraja.",
+      "exampleRu": "Сегодня у меня температура тридцать восемь градусов."
+    },
+    {
+      "id": "fc_tr_a1_13_5",
+      "front": "İlaç",
+      "ipa": "[i-LAÇ]",
+      "partOfSpeech": "isim",
+      "backUz": "Dori (≠ iloj: çare)",
+      "backRu": "Лекарство (≠ узб. iloj)",
+      "example": "Bu ilacı yemekten sonra tok karnına için.",
+      "exampleUz": "Bu dorini ovqatdan keyin to‘q qoringa iching.",
+      "exampleRu": "Принимайте это лекарство после еды на сытый желудок."
+    },
+    {
+      "id": "fc_tr_a1_13_6",
+      "front": "Reçete",
+      "ipa": "[re-ÇE-te]",
+      "partOfSpeech": "isim",
+      "backUz": "Retsept (shifokor yozuvi)",
+      "backRu": "Рецепт врача",
+      "example": "Doktor yeni bir reçete yazıyor.",
+      "exampleUz": "Shifokor yangi retsept yozyapti.",
+      "exampleRu": "Врач выписывает новый рецепт."
+    },
+    {
+      "id": "fc_tr_a1_13_7",
+      "front": "Randevu",
+      "ipa": "[ran-de-VU]",
+      "partOfSpeech": "isim",
+      "backUz": "Qabulga yozilish / uchrashuv vaqti",
+      "backRu": "Запись на приём",
+      "example": "Yarın saat on için doktordan randevu alıyorum.",
+      "exampleUz": "Ertaga soat o‘n uchun shifokor qabuliga yozilyapman.",
+      "exampleRu": "Я записываюсь к врачу на завтра на десять часов."
+    },
+    {
+      "id": "fc_tr_a1_13_8",
+      "front": "Geçmiş olsun",
+      "ipa": "[geç-MİŞ ol-SUN]",
+      "partOfSpeech": "kalıp ifade",
+      "backUz": "Tuzalib keting / dard ko‘rmang",
+      "backRu": "Выздоравливайте",
+      "example": "Çok geçmiş olsun, evde iyi dinlenin!",
+      "exampleUz": "Tuzalib keting, uyda yaxshi dam oling!",
+      "exampleRu": "Скорее выздоравливайте, хорошо отдыхайте дома!"
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_a1_13_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Eczacı: Hoş geldiniz, size nasıl yardımcı olabilirim?",
+        "Sardor: ___"
+      ],
+      "difficulty": "easy",
+      "text": "Dorixonada retsept bo‘yicha dori so‘rash uchun suhbatni eng tabiiy turkcha javob bilan yakunlang:",
+      "textRu": "Завершите диалог в аптеке наиболее естественной репликой, чтобы попросить лекарство по рецепту:",
+      "options": [
+        "Merhaba, bu reçetedeki ilacı almak istiyorum. Günde kaç kez içiyorum?",
+        "Hoş bulduk, bana iki fincan Türk kahvesi ve hesap lütfen.",
+        "Merhaba, burada nöbetçi hastane kaçıncı katta oturuyor?",
+        "İyi akşamlar, eczanede yarın saat onda muayene yazıyorum."
+      ],
+      "correctIndex": 0,
+      "explanation": "Dorixonada «bu reçetedeki ilacı almak istiyorum» (ushbu retseptdagi dorini olmoqchiman) va ichish tartibini so‘rash eng tabiiy A1 muloqotidir.",
+      "explanationRu": "В аптеке естественно попросить лекарство по рецепту («bu reçetedeki ilacı almak istiyorum») и уточнить режим приёма.",
+      "explanations": [
+        "To‘g‘ri! Retsept bo‘yicha dorini aniq so‘rab, ichish tartibini ham aniqlashtiryapti.",
+        "Bu kafe/restorandagi buyurtma iborasi, dorixonaga mos emas.",
+        "Shifoxona haqida «oturuyor» fe’li ishlatilmaydi va dorixonada dori so‘raladi.",
+        "Bemor retsept yoki tibbiy ko‘rik yozmaydi — buni shifokor qiladi."
+      ]
+    },
+    {
+      "id": "q_tr_a1_13_m2",
+      "skillDomain": "grammar",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "«Qornim va qulog‘im og‘riyapti» gapining unli tushishi va yumshash qoidalariga mos turkcha shakli qaysi?",
+      "textRu": "Какой вариант фразы «У меня болят живот и ухо» соблюдает правила выпадения гласной и озвончения?",
+      "options": [
+        "Karınım ve kulakım ağrıyor.",
+        "Karnım ve kulakım ağrıyor.",
+        "Karnım ve kulağım ağrıyor.",
+        "Karınım ve kulağım ağrıyor."
+      ],
+      "correctIndex": 2,
+      "explanation": "«karın + ım → karnım» (o‘rtadagi ı tushadi) va «kulak + ım → kulağım» (k → ğ ga yumshaydi).",
+      "explanationRu": "«karın + ım → karnım» (выпадает ı) и «kulak + ım → kulağım» (k переходит в ğ).",
+      "explanations": [
+        "Ikkala so‘zda ham fonetik o‘zgarish bajarilmagan (karınım, kulakım xato).",
+        "«karnım» to‘g‘ri, lekin «kulakım» da «k → ğ» yumshashi qilinmagan.",
+        "To‘g‘ri! «karnım» va «kulağım» ikkalasi ham turk fonetikasiga to‘liq mos.",
+        "«kulağım» to‘g‘ri, ammo «karınım» da tor unli «ı» tushirilmagan."
+      ]
+    },
+    {
+      "id": "q_tr_a1_13_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "easy",
+      "text": "Do‘stingiz «Bugün ateşim otuz sekiz derece, biraz hastayım» desa, unga eng munosib turkcha javob qaysi?",
+      "textRu": "Какой ответ на турецком наиболее уместен, если друг сказал «Bugün ateşim otuz sekiz derece, biraz hastayım»?",
+      "options": [
+        "Afiyet olsun, kolay gelsin!",
+        "Hoş bulduk, elinize sağlık!",
+        "İyi yolculuklar, güle güle!",
+        "Çok geçmiş olsun, bol su iç ve evde iyi dinlen!"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bemor kishiga turk tilida «Çok geçmiş olsun!» (tuzalib keting!) deb tilak bildiriladi.",
+      "explanationRu": "Заболевшему человеку по-турецки всегда желают «Çok geçmiş olsun!» (Скорее выздоравливайте!).",
+      "explanations": [
+        "«Afiyet olsun» ovqatlanayotgan kishiga, «Kolay gelsin» ishlayotgan kishiga aytiladi.",
+        "«Elinize sağlık» ovqat pishirgan yoki mehnat qilgan kishiga minnatdorlik uchun aytiladi.",
+        "«İyi yolculuklar» safarga ketayotgan odamga tilanadi.",
+        "To‘g‘ri! Bemor do‘stga «Çok geçmiş olsun!» va dam olish tilagi aytiladi."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_a1_13_reinf",
+    "skillDomain": "vocab",
+    "questionType": "multiple_choice",
+    "difficulty": "easy",
+    "text": "Mustahkamlash: Dorixonachi dori qutisiga «Sabah ve akşam tok karnına için» deb yozsa, bu nimani anglatadi?",
+    "textRu": "Закрепление: что означает надпись фармацевта на упаковке «Sabah ve akşam tok karnına için»?",
+    "options": [
+      "Dorini ertalab va kechqurun ovqatdan keyin to‘q qoringa ichish kerak",
+      "Dorini faqat ertalab ovqatdan oldin och qoringa ichish kerak",
+      "Dorini kuniga uch marta faqat isitma tushmaganda ichish kerak",
+      "Dorini tushlikdan oldin shifokor xonasida ichish kerak"
+    ],
+    "correctIndex": 0,
+    "explanation": "«Sabah ve akşam» — ertalab va kechqurun, «tok karnına» — to‘q qoringa (ovqatdan keyin) degani.",
+    "explanationRu": "«Sabah ve akşam» — утром и вечером, «tok karnına» — на сытый желудок (после еды).",
+    "explanations": [
+      "To‘g‘ri! «tok karnına» to‘q qoringa (ovqatdan keyin) degan ma’noni beradi.",
+      "Och qoringa «aç karnına» deyiladi va bu yerda kechqurun ham ko‘rsatilgan.",
+      "Matnda kuniga uch marta emas, ertalab va kechqurun (ikki marta) deyilgan.",
+      "Tushlik yoki shifokor xonasi haqida hech qanday ko‘rsatma yo‘q."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "ilaç",
+      "turkishMeaningUz": "dori",
+      "turkishMeaningRu": "лекарство",
+      "uzbekLookalike": "iloj",
+      "uzbekMeaning": "chora, imkoniyat (TR: çare / imkân)",
+      "exampleTr": "Bu ilacı sabah ve akşam yemekten sonra tok karnına için."
+    },
+    {
+      "turkish": "ateş",
+      "turkishMeaningUz": "isitma / tana harorati (shuningdek olov)",
+      "turkishMeaningRu": "температура, жар (также огонь)",
+      "uzbekLookalike": "otash",
+      "uzbekMeaning": "olov, alanga (tibbiyotda «isitma» deyiladi)",
+      "exampleTr": "Ateşim otuz sekiz derece, hemen kliniğe gidiyorum."
+    }
+  ],
+  "coversAuditGaps": [
+    "Describe simple health discomforts (başım ağrıyor, ateşim var) and buy basic pharmacy items.",
+    "Body parts, symptoms & basic pharmacy/health"
+  ],
+  "culturalNoteUz": "Turkiyada dorixonachilar («eczacı») juda e’tiborli bo‘lib, har bir dori qutisining ustiga marker bilan «1×1 tok» (kuniga 1 marta to‘q qoringa) yoki «2×1 aç» (kuniga 2 marta och qoringa) deb yozib berishadi.",
+  "culturalNoteRu": "В Турции фармацевты («eczacı») очень внимательны: они прямо на коробке пишут маркером схему приёма, например «1×1 tok» (1 раз в день после еды) или «2×1 aç» (2 раза в день натощак).",
+  "reviewStatus": "published"
+}
