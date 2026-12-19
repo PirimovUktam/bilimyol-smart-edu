@@ -8,6 +8,7 @@ import {
   RUNNER_SECTOR_MS,
   advanceRunner,
   createRunnerState,
+  getRunnerRank,
   initialRunnerRecord,
   jumpRunner,
   moveRunner,
@@ -188,7 +189,7 @@ describe("cosmic runner game rules", () => {
       status: "complete",
     }, storage);
     expect(saved.saved).toBe(true);
-    expect(saved.record).toEqual({ version: 1, bestScore: 321, totalStars: 4, runsPlayed: 1 });
+    expect(saved.record).toEqual({ version: 2, bestScore: 321, totalStars: 4, runsPlayed: 1, bestCombo: 0, completedRuns: 1 });
     expect(readRunnerRecord(storage)).toEqual(saved.record);
 
     storage.setRaw("bilimyol.cosmic-runner.v1", "{invalid");
@@ -207,5 +208,19 @@ describe("cosmic runner game rules", () => {
     };
     expect(readRunnerRecord(blocked)).toEqual(initialRunnerRecord());
     expect(saveRunnerResult(startRunner(), blocked).saved).toBe(false);
+  });
+
+  it("migrates older records and unlocks five personal star ranks", () => {
+    const storage = memory();
+    storage.setRaw("bilimyol.cosmic-runner.v1", JSON.stringify({
+      version: 1, bestScore: 700, totalStars: 12, runsPlayed: 4,
+    }));
+    expect(readRunnerRecord(storage)).toEqual({
+      version: 2, bestScore: 700, totalStars: 12, runsPlayed: 4, bestCombo: 0, completedRuns: 0,
+    });
+    expect(getRunnerRank(0)).toMatchObject({ level: 1, nextStars: 5 });
+    expect(getRunnerRank(5)).toMatchObject({ level: 2, nextStars: 15 });
+    expect(getRunnerRank(30)).toMatchObject({ level: 4, nextStars: 50 });
+    expect(getRunnerRank(50)).toMatchObject({ level: 5, nextStars: null, progressPercent: 100 });
   });
 });
