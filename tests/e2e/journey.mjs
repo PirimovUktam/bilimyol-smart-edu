@@ -181,7 +181,15 @@ try {
   await page.goto(`${base}/?view=dashboard`, { waitUntil: 'domcontentloaded' });
   await heading(/Assalomu alaykum/);
   await screenshot('after-learn-1440.png');
+  await click('O‘yin', nav);
+  await heading('Ziyo parvozi');
+  assert.equal(new URL(page.url()).pathname, '/game');
+  await page.getByRole('link', { name: /BilimYo‘lga qaytish/ }).click();
+  await heading(/Assalomu alaykum/);
   await page.setViewportSize({ width: 360, height: 844 });
+  const mobileNav = page.getByRole('navigation', { name: 'Mobil navigatsiya' });
+  assert.equal(await mobileNav.getByRole('button', { name: 'O‘yin', exact: true }).isVisible(), true);
+  await checkWidth('game navigation', 360);
   await click('Bildirişnomalar');
   await checkWidth('open reminders', 360);
   await main.getByRole('button', { name: 'Yopiş', exact: true }).click();

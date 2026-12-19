@@ -4,6 +4,7 @@ import {
   ArrowRight,
   Check,
   Compass,
+  Gamepad2,
   MapPin,
   RotateCcw,
   Sparkles,
@@ -33,6 +34,7 @@ export interface ProductTourViewProps {
   mode?: 'first-visit' | 'replay';
   onComplete: () => void;
   onSkip: () => void;
+  onOpenGame: () => void;
 }
 
 type MiniOption = 'am' | 'is' | 'are';
@@ -43,6 +45,7 @@ export function ProductTourView({
   mode = 'first-visit',
   onComplete,
   onSkip,
+  onOpenGame,
 }: ProductTourViewProps) {
   const { t } = useTranslation();
   const prefersReducedMotion = usePrefersReducedMotion();
@@ -107,7 +110,7 @@ export function ProductTourView({
         className="mx-auto flex w-full max-w-6xl flex-col px-4 pt-2 pb-5 sm:px-8 sm:pt-4 lg:min-h-[calc(100dvh-4rem)] lg:justify-between lg:py-6"
         data-tour-scene={sceneIndex + 1}
       >
-        <div className="flex items-center justify-between gap-2 py-1 sm:py-2">
+        <div className="flex flex-wrap items-center justify-between gap-x-2 gap-y-2 py-1 sm:py-2">
           <BilimYolLogo
             size="sm"
             showSubtitle={false}
@@ -116,8 +119,17 @@ export function ProductTourView({
           />
 
           <div className="flex shrink-0 items-center gap-1.5 sm:gap-3">
+            <button
+              type="button"
+              onClick={onOpenGame}
+              aria-label={t('dashboard.game')}
+              className="inline-flex min-h-11 shrink-0 cursor-pointer items-center gap-2 rounded-xl border border-hairline bg-paper px-2.5 text-xs font-bold text-brand-dark transition-colors hover:bg-sand focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand sm:px-3 sm:text-sm"
+            >
+              <Gamepad2 aria-hidden="true" className="size-4" />
+              <span>{t('dashboard.game')}</span>
+            </button>
             <span
-              className="font-mono-num inline-flex min-h-9 shrink-0 items-center whitespace-nowrap border-l border-hairline px-2.5 text-xs font-bold text-slatefine sm:px-3"
+              className="font-mono-num hidden min-h-9 shrink-0 items-center whitespace-nowrap border-l border-hairline px-2.5 text-xs font-bold text-slatefine min-[360px]:inline-flex sm:px-3"
               aria-live="polite"
             >
               {t('tour.stepCounter', { current: sceneIndex + 1, total: scenes.length })}

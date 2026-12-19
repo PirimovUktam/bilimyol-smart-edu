@@ -1,12 +1,12 @@
 import { useTranslation } from '@/core/locales/useTranslation';
-import { ArrowRight, BarChart3, BookOpen, Check, Compass, Layers, Sparkles, Target, Zap } from 'lucide-react';
+import { ArrowRight, BarChart3, BookOpen, Check, Compass, Gamepad2, Layers, Sparkles, Target, Zap } from 'lucide-react';
 import { useAuth } from '@/core/context/AuthContext';
 import { BilimYolLogo } from '@/presentation/components/BilimYolLogo';
 import { Button } from '@/presentation/components/Button';
 import { CreatorCredit } from '@/presentation/components/CreatorCredit';
 import { YolchiAIMascot } from '@/presentation/components/YolchiAIMascot';
 
-export function WelcomeView({ onRegister, onLogin }: { onRegister: () => void; onLogin: () => void }) {
+export function WelcomeView({ onRegister, onLogin, onGame }: { onRegister: () => void; onLogin: () => void; onGame: () => void }) {
   const { t } = useTranslation();
   const { setDemoUser } = useAuth();
   return (
@@ -40,6 +40,24 @@ export function WelcomeView({ onRegister, onLogin }: { onRegister: () => void; o
           onClick={setDemoUser}
         >
           {t('auth.demo')}
+        </button>
+        <button
+          type="button"
+          onClick={onGame}
+          className="group block min-h-11 w-full max-w-xl cursor-pointer rounded-2xl border border-hairline bg-paper p-4 text-left shadow-sm transition-all hover:border-brand/35 hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+        >
+          <span className="flex items-center gap-3">
+            <span className="grid size-12 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-violet-600 to-cyan-600 text-white shadow-md shadow-violet-900/15">
+              <Gamepad2 aria-hidden="true" className="size-6" />
+            </span>
+            <span className="min-w-0 flex-1">
+              <span className="block text-xs font-bold text-brand-dark">{t('dashboard.gameEyebrow')}</span>
+              <span className="mt-0.5 block font-display text-base font-extrabold text-ink sm:text-lg">{t('dashboard.game')}</span>
+            </span>
+            <ArrowRight aria-hidden="true" className="size-5 shrink-0 text-brand-dark transition-transform group-hover:translate-x-1" />
+          </span>
+          <span className="mt-3 block text-sm leading-relaxed text-slatefine">{t('dashboard.gameDescription')}</span>
+          <span className="mt-2 block text-xs font-semibold text-brand-dark">{t('dashboard.gameGuest')}</span>
         </button>
         <div className="flex flex-wrap items-center gap-2.5 pt-1">
           <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-slatefine">
