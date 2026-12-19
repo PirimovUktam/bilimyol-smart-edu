@@ -1,0 +1,989 @@
+{
+  "id": "lesson_tr_a2_20",
+  "skillId": "skill_tr_writing",
+  "skillDomain": "writing",
+  "cefrLevel": "A2",
+  "estimatedMinutes": 22,
+  "episodeTitle": "20-qism · Rasmiy bo‘lmagan elektron xat, taklif va uzr xati",
+  "title": "Rasmiy bo‘lmagan elektron xat, taklif va uzr xati yozish",
+  "titleRu": "Написание неформального электронного письма, приглашения и извинения",
+  "summary": "Yaqin do‘st va tanishlarga samimiy turkcha elektron xat (konu, salomlashish, taklif, uzr va o‘rnini to‘ldirish, ilova qo‘shish hamda iliq xayrlashish) yozish qoliplari.",
+  "summaryRu": "Структура и живые формулы неформального электронного письма на турецком: тема, приветствие, приглашение, извинение с предложением загладить вину, вложения и тёплое прощание.",
+  "canDoUz": "Yaqin do‘stlarimga aniq mavzu (konu), samimiy murojaat, taklif (davet) yoki uzr (özür), o‘rnini to‘ldirish taklifi (telafi etmek) va iliq yakun bilan A2 darajada tabiiy elektron xat yoza olaman.",
+  "canDoRu": "Могу писать близким друзьям естественные электронные письма на уровне A2 с понятной темой, тёплым обращением, приглашением или извинением, предложением новой встречи и подходящим прощанием.",
+  "sceneVisualId": "scene_phone_service",
+  "sceneVisualAltUz": "Telefon va noutbuk orqali do‘stiga samimiy elektron xat va taklif yozayotgan talaba tasviri.",
+  "sceneVisualAltRu": "Иллюстрация общения и написания неформального электронного письма другу с телефона и ноутбука.",
+  "hookUz": "Do‘stingizni bayram kechasiga taklif qilmoqchisiz yoki kutilmagan ko‘ngilsizlik sababli uchrashuvga bora olmaganingiz uchun samimiy uzr xati yozmoqchisiz! Bugun turkcha norasmiy elektron xatning tayyor qoliplarini va «kutlama ≠ kutish» kabi muhim farqlarni o‘rganamiz.",
+  "hookRu": "Хотите пригласить друга на праздник или искренне извиниться за пропущенную встречу в электронном письме? Сегодня освоим готовые живые формулы турецкой переписки и разберём ловушку «kutlama ≠ ожидание»!",
+  "dialogueAudioId": "audio_tr_a2_20",
+  "dialogueLines": [
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Ahmet, ne yazıyorsun öyle uzun uzun? Yoksa iş için resmî bir rapor mu hazırlıyorsun?",
+      "uz": "Ahmet, shuncha uzun nima yozyapsan? Nahotki ish uchun rasmiy hisobot tayyorlayapsan?",
+      "ru": "Ахмет, что ты так долго пишешь? Неужели готовишь официальный отчёт для работы?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Hayır, İzmir'deki yakın dostum Kemal'e samimi bir e-posta yazıyorum. Görüşmeyeli neredeyse beş ay oldu!",
+      "uz": "Yo‘q, Izmirdagi yaqin do‘stim Kemalga samimiy elektron xat yozyapman. Ko‘rishmaganimizga deyarli besh oy bo‘ldi!",
+      "ru": "Нет, пишу тёплое письмо своему близкому другу Кемалю в Измир. Мы не виделись почти пять месяцев!"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Ne güzel! Onu cumartesi akşamı yapacağımız mezuniyet kutlamasına mı çağırıyorsun?",
+      "uz": "Qanday yaxshi! Uni shanba kechqurun o‘tkazadigan bitiruv bayramimizga chaqiryapsanmi?",
+      "ru": "Как здорово! Ты приглашаешь его на наше празднование выпуска в субботу вечером?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Evet, konu kısmına \"Cumartesi akşamı buluşma ve kutlama\" yazdım. Umarım hafta sonu ona uygundur çünkü gelmesini dört gözle bekliyorum.",
+      "uz": "Ha, mavzu qismiga «Shanba oqshomi uchrashuv va bayram» deb yozdim. Umid qilamanki dam olish kuni unga qulaydir, chunki kelishini intizorlik bilan kutyapman.",
+      "ru": "Да, в теме написал «Встреча и празднование в субботу вечером». Надеюсь, выходные ему подходят, потому что я с нетерпением жду его приезда."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Harika! Kafenin adresini ve harita görselini de e-postaya eklemeyi unutma ki yolu kolayca bulabilsin.",
+      "uz": "Ajoyib! Qahvaxonaning manzili va xarita rasmini ham elektron xatga ilova qilishni unutma, shunda yo‘lni oson topa oladi.",
+      "ru": "Отлично! Не забудь прикрепить к письму адрес кафе и картинку с картой, чтобы он легко нашёл дорогу."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Ekledim bile! Peki sen dün akşamki kitap kulübü etkinliğine katılabildin mi?",
+      "uz": "Allaqachon ilova qildim! Xo‘sh, sen kecha kechqurungi kitob klubi tadbiriga qatnasha oldingmi?",
+      "ru": "Уже прикрепил! А ты смогла вчера вечером пойти на встречу книжного клуба?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Maalesef gidemedim, tam çıkarken evde küçük bir aksilik çıktı. Az önce Zeynep'e uzun bir özür e-postası gönderdim.",
+      "uz": "Afsuski bora olmadim, endi chiqayotganimda uyda kichik bir ko‘ngilsizlik chiqib qoldi. Hozirgina Zaynabga batafsil uzr elektron xatini yubordim.",
+      "ru": "К сожалению, не смогла, прямо перед выходом дома вышла небольшая накладка. Только что отправила Зейнеп подробное письмо с извинениями."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "İyi yapmışsın, mazeretini yazınca mutlaka anlayış gösterir. Haftaya başka bir gün buluşup telafi edersiniz.",
+      "uz": "Yaxshi qilibsan, uzrli sababingni yozganingdan keyin albatta tushunadi. Kelasi hafta boshqa kuni uchrashib o‘rnini to‘ldirasizlar.",
+      "ru": "Правильно сделала, когда объяснишь уважительную причину, она обязательно отнесётся с пониманием. На следующей неделе встретитесь и наверстаете."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Aynen öyle yazdım, hatta yanıtını da hemen aldım! Kemal'e benden de çok selam ilet, görüşmek üzere!",
+      "uz": "Xuddi shunday yozdim, hatto javobini ham darhol oldim! Kemalga mendan ham ko‘p salom yetkaz, ko‘rishguncha!",
+      "ru": "Я именно так и написала, и уже сразу получила ответ! Передавай Кемалю и от меня большой привет, до встречи!"
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_a2_20_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Dialogga ko‘ra Ahmet va Emel qanday ikki xil elektron xat yozishmoqda?",
+    "textRu": "Какие два разных электронных письма пишут Ахмет и Эмель согласно диалогу?",
+    "options": [
+      "Ahmet ish uchun rasmiy hisobot, Emel esa sayohat taklifnomasi yozyapti",
+      "Ahmet do‘sti Kemalni bitiruv bayramiga taklif qilyapti, Emel esa kichik ko‘ngilsizlik tufayli tadbirga bora olmagani uchun Zaynabga uzr xati yubordi",
+      "Ahmet Zaynabdan uzr so‘rayapti, Emel esa Kemalga yangi qahvaxona xaritasini yuboryapti",
+      "Ikkalasi ham kitob klubiga a’zo bo‘lish uchun rasmiy ariza yozyapti"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ahmet Kemalni shanba kungi bitiruv bayramiga («mezuniyet kutlamasına») taklif qilib xat yozyapti va xaritani ilova qilgan; Emel esa uydagi ko‘ngilsizlik («aksilik») sababli bora olmagani uchun Zaynabga uzr xati («özür e-postası») yuborgan.",
+    "explanationRu": "Ахмет пишет Кемалю приглашение на празднование выпуска («kutlama»), а Эмель отправила Зейнеп письмо с извинениями («özür e-postası») из-за домашней накладки («aksilik»).",
+    "explanations": [
+      "Ahmet «Hayır» deb rasmiy hisobot emas, yaqin do‘stiga samimiy xat yozayotganini aytadi.",
+      "To‘g‘ri! Ahmet taklif xati, Emel esa uzr xati yozgan.",
+      "Rollar almashib qolgan: taklif xatini Ahmet Kemalga, uzr xatini Emel Zaynabga yozgan.",
+      "Dialogda rasmiy ariza emas, yaqin do‘stlar o‘rtasidagi norasmiy xatlar haqida gap bormoqda."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Elektron xat tuzilishi",
+      "badgeRu": "Структура письма",
+      "title": "Samimiy turkcha elektron xatning 5 qismi",
+      "titleRu": "5 частей дружеского электронного письма по-турецки",
+      "turkishText": "1. Konu → 2. Canım dostum / Selamlar → 3. Davet veya Özür → 4. Haber ver / Yanıtını bekliyorum → 5. Kendine iyi bak / Görüşmek üzere",
+      "pronunciation": "[ko-NU · CA-nım DOS-tum · se-lam-LAR · ken-di-NE i-Yİ bak · gö-rüş-MEK ü-ZE-re]",
+      "uzExplanation": "Yaxshi norasmiy xat qisqa va aniq «Konu» (mavzu) satridan boshlanadi, so‘ng iliq salomlashish («Merhaba Elif, nasılsın? Umarım iyisindir»), asosiy xabar (taklif yoki uzr), javob so‘rash («Haber verirsen çok sevinirim») va samimiy yakun bilan tugaydi.",
+      "ruExplanation": "Хорошее дружеское письмо строится из 5 блоков: чёткая тема («Konu»), тёплое приветствие, основная цель (приглашение или извинение), просьба ответить и доброжелательная концовка."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Taklif xati qoliplari",
+      "badgeRu": "Формулы приглашения",
+      "title": "Do‘stni taklif qilish va qulay vaqtni so‘rash",
+      "titleRu": "Как пригласить друга и уточнить удобное время",
+      "turkishText": "Cumartesi buluşalım mı?  |  Etkinliğe sen de katılır mısın?  |  Saat yedi sana uygun mu?  |  Gelebileceğini haber verirsen çok sevinirim.",
+      "pronunciation": "Istak (-alım mı?) · Keng zamon muloyim so‘rov (-r mısın?) · Shart (-san / -sen çok sevinirim)",
+      "uzExplanation": "Taklif yozishda «buluşalım mı?» (uchrashaylikmi?), «gelir misin?» (kelasanmi?), «haber verirsen çok sevinirim» (xabar bersang juda xursand bo‘laman) va «gelmeni dört gözle bekliyorum» (kelishingni intizorlik bilan kutyapman) eng tabiiy A2 qoliplaridir.",
+      "ruExplanation": "Для приглашения естественны конструкции «buluşalım mı?», «katılır mısın?», «uygun mu?», «haber verirsen çok sevinirim» и идиома «dört gözle bekliyorum» (жду с нетерпением)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Uzr va o‘rnini to‘ldirish",
+      "badgeRu": "Извинение и компенсация",
+      "title": "Kechirim so‘rash, sabab aytish va yangi kun belgilash",
+      "titleRu": "Как извиниться, объяснить причину и предложить новую встречу",
+      "turkishText": "Gelemediğim için çok üzgünüm / pişmanım.  |  Küçük bir aksilik çıktı.  |  Lütfen beni affet.  |  Haftaya mutlaka telafi edeceğim.",
+      "pronunciation": "-(y)amadığım için (qila olmaganim uchun) · mazeretim vardı · anlayışın için teşekkürler",
+      "uzExplanation": "Uzr xatida 3 qadam muhim: 1) afsus bildirish («Katılamadığım için çok pişmanım / özür dilerim»), 2) qisqa sabab («Evde bir aksilik çıktı / geçerli bir mazeretim vardı»), 3) o‘rnini to‘ldirish va’dasi («Önümüzdeki hafta mutlaka telafi edeceğim, anlayışın için çok teşekkürler»).",
+      "ruExplanation": "В письме-извинении важны 3 шага: искреннее сожаление («-amadığım için çok pişmanım»), краткая причина («aksilik çıktı / mazeret») и предложение загладить вину («mutlaka telafi edeceğim»)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Xat va muloqot fe’llari",
+      "badgeRu": "Глаголы переписки",
+      "title": "Javob berish, fayl ilova qilish va salom yetkazish",
+      "titleRu": "Ответ, вложения и передача приветов",
+      "turkishText": "yanıtlamak · eklemek · paylaşmak · iletmek · haber vermek · haberin olsun · hoşça kal",
+      "pronunciation": "[ya-nıt-la-MAK · ek-le-MEK · pay-laş-MAK · i-let-MEK · ha-be-RİN ol-SUN]",
+      "uzExplanation": "«E-postanı yanıtlamak» (xatingga javob yozmoq), «fotoğrafları paylaşmak» (suratlarni bo‘lishmoq), «adresi e-postaya eklemek» (manzilni xatga ilova qilmoq) va «evdekilere benden selam iletmek» (uydagilarga mendan salom yetkazmoq) — elektron xatlarning kundalik tayanch fe’llari.",
+      "ruExplanation": "Опорные глаголы переписки: «yanıtlamak» (отвечать на письмо), «eklemek» (прикреплять файл), «paylaşmak» (делиться фото), «iletmek» (передавать привет), «haberin olsun» (чтобы ты знал)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe",
+      "badgeRu": "Узбекский ↔ Турецкий",
+      "title": "«e-postanı yanıtlamak» (-ı) vs «e-postana cevap vermek» (-a)!",
+      "titleRu": "«e-postanı yanıtlamak» (вин. п.) против «e-postana cevap vermek» (дат. п.)!",
+      "turkishText": "E-postanı ancak bugün yanıtlayabildim.  |  Mesajına hemen cevap verdim.  |  Ailene benden selam ilet.",
+      "pronunciation": "e-postayı yanıtlamak (-ı)  ·  mesaja cevap vermek (-a)  ·  herkese selam iletmek (-a)",
+      "uzExplanation": "O‘zbek tilida «xatingga javob yozdim» (-ga) deymiz. Turk tilida «cevap vermek» ham -a oladi («e-postana cevap verdim»), lekin bitta so‘zli «yanıtlamak» fe’li tushum kelishigini (-ı/-i/-u/-ü) talab qiladi: «e-postanı yanıtladım», «mesajını yanıtlayabildim»!",
+      "ruExplanation": "Если с «cevap vermek» ставится дательный падеж («mesajına cevap verdim»), то переходный глагол «yanıtlamak» требует винительного падежа: «e-postanı yanıtladım»!",
+      "wrongUzbekTransfer": "Yoğun olduğum için e-postana ancak bugün yanıtlayabildim. (❌)",
+      "naturalTurkish": "Yoğun olduğum için e-postanı ancak bugün yanıtlayabildim."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Katta tuzoq!",
+      "badgeRu": "Ложный друг · Главная ловушка!",
+      "title": "kutlama ≠ kutish (beklemek) · eklemek ≠ urug‘ ekmoq!",
+      "titleRu": "kutlama — празднование (НЕ ожидание!), eklemek — прикреплять/добавлять!",
+      "turkishText": "mezuniyet kutlaması  |  dört gözle beklemek  |  e-postaya harita eklemek",
+      "pronunciation": "[kut-la-MA = nishonlash/bayram · bek-le-MEK = kutmoq · ek-le-MEK = qo‘shmoq/ilova qilmoq]",
+      "uzExplanation": "O‘zbek o‘quvchilari uchun eng mashhur tuzoq: «kutlamak / kutlama» turk tilida «kutmoq» (TR: beklemek) EMAS, balki «nishonlamoq / tabriklamoq / bayram kechasi» deganidir! Masalan, «Doğum gününü kutlarım» = Tug‘ilgan kuning bilan tabriklayman. «Eklemek» esa «ekin ekmoq» (TR: ekmek) emas, elektron xatga fayl, manzil yoki rasm «qo‘shmoq / ilova qilmoq» dir.",
+      "ruExplanation": "Частая ошибка узбекоязычных учащихся: «kutlamak / kutlama» означает «праздновать / поздравлять / торжество», а «ждать» по-турецки — «beklemek». Глагол «eklemek» означает «добавлять, прикреплять файл» (а не «сажать семена» — «ekmek»).",
+      "wrongUzbekTransfer": "Seni istasyonda bir saat kutladım ve e-postaya çiçek ektim. (❌)",
+      "naturalTurkish": "Seni istasyonda bir saat bekledim; kutlama davetiyesini ve haritayı e-postaya ekledim."
+    }
+  ],
+  "grammarLab": {
+    "title": "Javob berish zanjiri: yanıt → yanıtla → yanıtlayabil → yanıtlayabildim",
+    "titleRu": "Цепочка глагола ответа: yanıt → yanıtla → yanıtlayabil → yanıtlayabildim",
+    "root": "yanıt",
+    "rootMeaningUz": "javob (xatga javob)",
+    "rootMeaningRu": "ответ (на письмо)",
+    "harmonyType": "2-way",
+    "chain": [
+      {
+        "suffix": "-la",
+        "surfaceForm": "yanıtla",
+        "triggerVowel": "ı (kalın)",
+        "ruleNoteUz": "Otdan fe’l yasovchi «-la» qo‘shimchasi qalin «ı» unlisidan keyin qo‘shilib «javob bermoq» fe’lini yasaydi.",
+        "ruleNoteRu": "Аффикс «-la» после твёрдой «ı» образует глагол «отвечать на письмо/сообщение».",
+        "meaningUz": "javob yoz (fe’l o‘zagi)",
+        "meaningRu": "отвечай (основа)"
+      },
+      {
+        "suffix": "-yabil",
+        "surfaceForm": "yanıtlayabil",
+        "triggerVowel": "a (unli) + y",
+        "ruleNoteUz": "Unli «a» bilan tugagani uchun «y» bog‘lovchisi qo‘yiladi va imkoniyat qo‘shimchasi «-abil» ulanadi.",
+        "ruleNoteRu": "После гласной «a» вставляется соединительная «y» перед аффиксом возможности «-abil».",
+        "meaningUz": "javob bera ol",
+        "meaningRu": "смочь ответить"
+      },
+      {
+        "suffix": "-dim",
+        "surfaceForm": "yanıtlayabildim",
+        "triggerVowel": "i (ince, düz)",
+        "ruleNoteUz": "«-abil» ichidagi oxirgi unli ingichka «i» bo‘lgani uchun o‘tgan zamon + 1-shaxs «-dim» shaklida keladi.",
+        "ruleNoteRu": "Последняя гласная основы «i» в «-abil» требует мягкого аффикса прошедшего времени 1-го лица «-dim».",
+        "meaningUz": "javob yoza oldim",
+        "meaningRu": "я смог ответить"
+      }
+    ],
+    "challengePromptUz": "«Band bo‘lganim uchun elektron xatingga faqat bugun ertalab javob yoza oldim» gapida to‘g‘ri shaklni tanlang:",
+    "challengePromptRu": "Выберите правильную форму глагола в предложении «Из-за занятости я смог ответить на твоё письмо только сегодня утром»:",
+    "challengeStem": "Yoğun olduğum için e-postanı ancak bu sabah ___ (yanıtla + -(y)abil- + -di + ben).",
+    "challengeOptions": ["yanıtlayabildim", "yanıtlabildim", "yanıtlayabıldım", "yanıtlayabildım"],
+    "correctOptionIndex": 0,
+    "explanationUz": "«yanıtla» unli bilan tugaydi («y» shart: yanıtlayabil-), oxirgi unli «i» bo‘lgani uchun «-dim» qo‘shiladi: yanıtlayabildim.",
+    "explanationRu": "После гласной «a» нужна соединительная «y» (yanıtlayabil-), а после «i» — мягкое «-dim»: yanıtlayabildim."
+  },
+  "speaking": {
+    "scenario": "Uchrashuvga kela olmaganingiz uchun do‘stingizdan samimiy uzr so‘rab, hafta oxiriga yangi uchrashuv taklif qilish",
+    "scenarioRu": "Искреннее извинение перед другом за пропущенную встречу и предложение новой встречи на выходных",
+    "targetPhrase": "Canım dostum, küçük bir aksilik yüzünden dün gelemediğim için çok pişmanım; cumartesi buluşup mutlaka telafi edelim!",
+    "pronunciationGuide": "[CA-nım DOS-tum · kü-ÇÜK bir ak-si-LİK yü-zün-DEN dün ge-LE-me-di-im İ-çin çok piş-MA-nım · cu-MAR-te-si bu-lu-ŞUP MUT-la-ka te-la-Fİ e-de-LİM]",
+    "meaningUz": "Aziz do‘stim, kichik bir ko‘ngilsizlik tufayli kecha kela olmaganimdan juda pushaymonman; shanba kuni uchrashib albatta o‘rnini to‘ldiraylik!",
+    "meaningRu": "Дорогой друг, мне очень жаль, что из-за небольшой накладки я не смог прийти вчера; давай встретимся в субботу и обязательно всё наверстаем!",
+    "roleplayPromptTr": "Selam! Dün akşamki kutlamada seni çok aradık ama gelemedin, her şey yolunda mı? Bu hafta sonu müsait misin?",
+    "roleplayPromptUz": "Salom! Kecha kechqurungi bayramda seni juda izladik, lekin kela olmading, hammasi joyidami? Shu dam olish kuni bo‘shmisan?",
+    "roleplayPromptRu": "Привет! Вчера вечером на празднике мы тебя очень ждали, но ты не смог прийти, всё в порядке? Ты свободен в эти выходные?",
+    "modelReplies": [
+      "Canım dostum, haber vermediğim için lütfen beni affet. Yolda küçük bir aksilik çıktı ve telefonumun şarjı bitti. Cumartesi öğleden sonra sana uygunsa buluşup mutlaka telafi edelim!",
+      "Selamlar, gösterdiğin anlayış için çok teşekkürler! Dün geçerli bir mazeretim vardı, gerçekten çok pişmanım. Pazar günü sahilde kahve içmek için buluşalım mı?"
+    ],
+    "tipsUz": [
+      "«telafi etmek» (o‘rnini to‘ldirmoq) iborasini «mutlaka telafi edeceğim» (albatta o‘rnini to‘ldiraman) shaklida aytsangiz, uzringiz juda samimiy eshitiladi.",
+      "«dört gözle bekliyorum» iborasida urg‘uni «gözle» ga bering: [dört GÖZ-le bek-Lİ-yo-rum]."
+    ],
+    "tipsRu": [
+      "Обещание «mutlaka telafi edeceğim» (обязательно наверстаю/заглажу) делает извинение особенно тёплым и искренним.",
+      "В идиоме «dört gözle bekliyorum» делайте акцент на «gözle»: [dört GÖZ-le bek-Lİ-yo-rum]."
+    ]
+  },
+  "reading": {
+    "title": "Ikki do‘st o‘rtasidagi elektron yozishma: taklif xati va samimiy uzr javobi",
+    "titleRu": "Переписка двух друзей по электронной почте: приглашение и искреннее извинение",
+    "passageTr": "Konu: Cumartesi akşamı mezuniyet kutlamamız!\n\nCanım dostum Can, nasılsın? Umarım yeni işinde her şey yolundadır. Görüşmeyeli neredeyse dört ay oldu, sana anlatacak çok şeyim var. Haberin olsun, bu cumartesi saat yedide Kadıköy sahilindeki bahçeli kafede küçük bir mezuniyet kutlaması yapıyoruz ve bütün eski sınıf arkadaşlarımızı çağırdım. Bu güzel etkinliğe senin de katılmanı dört gözle bekliyorum. Kafenin adresini ve küçük haritayı bu e-postaya ekledim. Saat yedi sana uygunsa cuma akşamına kadar bana haber verirsen çok sevinirim. Evdeki herkese benden çok selam ilet. Görüşmek üzere, Deniz.\n\nKonu: Yanıt — Cumartesi akşamı mezuniyet kutlamamız!\n\nSevgili Deniz, selamlar! Yoğun olduğum için e-postanı ancak bugün yanıtlayabildim. Nazik davetin için çok teşekkürler ve mezuniyetini gönülden kutluyorum! Maalesef ailemle ilgili ani bir aksilik çıktı, bu yüzden bu hafta sonu şehir dışında olacağım. Geçerli bir mazeretim olmasa buluşmamızı asla kaçırmazdım, gerçekten çok pişmanım. Lütfen beni affet. Göstereceğin anlayış için şimdiden teşekkür ederim. Önümüzdeki hafta salı akşamı sana uygunsa baş başa kahve içip mutlaka telafi edeceğim. Kutlamada çekeceğiniz fotoğrafları benimle paylaşmayı unutma! Kendine iyi bak, hoşça kal. Can.",
+    "question": {
+      "id": "q_tr_a2_20_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Birinchi elektron xatga ko‘ra Deniz qachon va qayerda tadbir uyushtiryapti hamda xatga nimani ilova qilgan?",
+      "textRu": "Когда и где Дениз организует мероприятие и что прикрепил(а) к первому письму?",
+      "options": [
+        "Yakshanba kuni ertalab uyda nonushta qilyapti va suratlarni ilova qilgan",
+        "Shanba kuni soat yettida Kadiko‘y sohilidagi bog‘li kafeda bitiruv bayrami qilyapti; kafe manzili va kichik xaritani ilova qilgan",
+        "Juma kuni kechqurun universitetda seminar o‘tkazyapti va chipta ilova qilgan",
+        "Seshanba kuni tushlikda uchrashuv belgilagan va menyu ilova qilgan"
+      ],
+      "correctIndex": 1,
+      "explanation": "Deniz xatida «bu cumartesi saat yedide Kadıköy sahilindeki bahçeli kafede küçük bir mezuniyet kutlaması yapıyoruz» va «Kafenin adresini ve küçük haritayı bu e-postaya ekledim» deb yozgan.",
+      "explanationRu": "Дениз пишет о праздновании выпуска в субботу в семь вечера в кафе с садом на набережной Кадыкёя и прикрепляет адрес и карту.",
+      "explanations": [
+        "Tadbir yakshanbada emas shanbada, suratlarni esa keyinroq Can so‘ragan.",
+        "To‘g‘ri! Kun, soat, joy va ilova qilingan ma’lumotlar to‘liq mos.",
+        "Juma oqshomi — Deniz javob kutayotgan muddat («cuma akşamına kadar bana haber verirsen»).",
+        "Seshanba oqshomini Can o‘rnini to‘ldirish uchun keyingi haftaga taklif qilgan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_a2_20_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Ikkinchi xatda Can nima sababdan bayramga kela olmaydi va buni qanday qoplashni (telafi etmek) taklif qiladi?",
+        "textRu": "Почему Джан не сможет прийти на праздник и как предлагает загладить это во втором письме?",
+        "options": [
+          "Yangi ishi tufayli dam olish kunlari ofisda bo‘ladi va bir oydan keyin uchrashishni taklif qiladi",
+          "Oilasi bilan bog‘liq kutilmagan ko‘ngilsizlik sababli shahar tashqarisida bo‘ladi; kelasi hafta seshanba kechqurun yakkama-yakka qahva ichib uchrashishni taklif qiladi",
+          "Manzil va xaritani topa olmagani uchun kelmaydi va telefonda gaplashishni so‘raydi",
+          "Eski sinfdoshlarini ko‘rishni istamagani uchun bayramni bekor qilishni so‘raydi"
+        ],
+        "correctIndex": 1,
+        "explanation": "Can «ailemle ilgili ani bir aksilik çıktı, bu yüzden bu hafta sonu şehir dışında olacağım» va «Önümüzdeki hafta salı akşamı sana uygunsa baş başa kahve içip mutlaka telafi edeceğim» deb yozgan.",
+        "explanationRu": "Из-за внезапной семейной накладки Джан будет за городом и предлагает встретиться наедине за кофе во вторник вечером на следующей неделе.",
+        "explanations": [
+          "Ishda bandligi xatga kech javob berishiga sabab bo‘lgan, dam olish kuni esa oilaviy sabab bilan shahar tashqarisida bo‘ladi.",
+          "To‘g‘ri! Sabab (oilaviy aksilik / shahar tashqarisida bo‘lish) va yangi uchrashuv rejasi (kelasi seshanba oqshomi) aniq ko‘rsatilgan.",
+          "Deniz manzil va xaritani ilova qilgan, Can ularni topa olmagani haqida yozmagan.",
+          "Aksincha, Can «buluşmamızı asla kaçırmazdım» deb juda borishni istaganini bildiradi."
+        ]
+      },
+      {
+        "id": "q_tr_a2_20_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "easy",
+        "text": "Can xati oxirida Denizdan nimani unutmaslikni iltimos qildi?",
+        "textRu": "О чём Джан попросил Дениза не забыть в конце своего письма?",
+        "options": [
+          "Kafe xaritasini qaytadan yuborishni",
+          "Bayramda olinadigan suratlarni o‘zi bilan bo‘lishishni",
+          "Barcha sinfdoshlarga yangi elektron xat yozishni",
+          "Seshanba kungi uchrashuvni juma kuniga ko‘chirishni"
+        ],
+        "correctIndex": 1,
+        "explanation": "Can xati oxirida «Kutlamada çekeceğiniz fotoğrafları benimle paylaşmayı unutma!» deb iltimos qilgan.",
+        "explanationRu": "В конце письма Джан написал: «Kutlamada çekeceğiniz fotoğrafları benimle paylaşmayı unutma!» (Не забудь поделиться со мной фотографиями с праздника!).",
+        "explanations": [
+          "Xarita birinchi xatga allaqachon ilova qilingan edi.",
+          "To‘g‘ri! «fotoğrafları benimle paylaşmayı unutma» = suratlarni men bilan bo‘lishishni unutma.",
+          "Boshqa sinfdoshlarga xat yozish haqida so‘ralmagan.",
+          "Can uchrashuvni juma kuniga ko‘chirishni emas, seshanba oqshomini taklif qilgan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_a2_20_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "easy",
+      "text": "Uzr xatida «o‘rnini to‘ldiraman / aybimni yuvaman» ma’nosini beruvchi qo‘shma fe’lning birinchi so‘zini yozing:",
+      "textRu": "Впишите первое слово сложного глагола со значением «наверстаю / заглажу вину» в письме-извинении:",
+      "blankTemplate": "— Doğum günüme gelemediğin için üzülme, önemli değil.\n— Anlayışın için çok teşekkürler, önümüzdeki hafta mutlaka ___ edeceğim.",
+      "acceptedAnswers": ["telafi", "Telafi"],
+      "explanation": "«telafi etmek» — yo‘qotilgan uchrashuv yoki kechikishning o‘rnini to‘ldirmoq, aybni yuvmoq: «mutlaka telafi edeceğim».",
+      "explanationRu": "«telafi etmek» означает «компенсировать, наверстать, загладить вину»: «mutlaka telafi edeceğim».",
+      "wrongFeedback": "«o‘rnini to‘ldirmoq» ma’nosidagi «___ etmek» qo‘shma fe’lining birinchi so‘zini yozing: telafi.",
+      "wrongFeedbackRu": "Впишите первую часть глагола «___ etmek» со значением «наверстать / загладить»: telafi."
+    },
+    "freePrompt": {
+      "id": "q_tr_a2_20_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 50,
+      "text": "Yaqin do‘stingizga kamida 50 ta turkcha so‘zdan iborat rasmiy bo‘lmagan elektron xat yozing (taklif xati YOKI uchrashuvga bora olmaganingiz uchun uzr xati). Xatda albatta: 1) Konu (mavzu) satri, 2) samimiy salomlashish, 3) taklif yoki uzr sababi va o‘rnini to‘ldirish taklifi, 4) javob so‘rash (haber vermek / yanıt) hamda 5) iliq xayrlashish (kendine iyi bak / görüşmek üzere) bo‘lsin.",
+      "textRu": "Напишите близкому другу неформальное электронное письмо на турецком не короче 50 слов (приглашение ИЛИ извинение за пропущенную встречу). Обязательно включите: 1) строку Konu, 2) тёплое приветствие, 3) приглашение или причину извинения и предложение наверстать, 4) просьбу ответить и 5) доброжелательное прощание.",
+      "contextSnippet": "Yordamchi qoliplar: Konu: ... | Canım dostum ..., nasılsın? | Görüşmeyeli ... | Küçük bir aksilik yüzünden ... / ... kutlamasına seni de çağırmak istiyorum. | Sana uygunsa haber verirsen sevinirim. | Kendine iyi bak, görüşmek üzere!",
+      "sampleResponse": "Konu: Pazar günü buluşma ve küçük özrüm\n\nCanım dostum Selin, selamlar! Nasılsın? Umarım her şey yolundadır. Görüşmeyeli neredeyse iki ay oldu ve seni çok özledim. Dünkü doğum günü kutlamana katılamadığım için gerçekten çok pişmanım, lütfen beni affet. Tam evden çıkarken küçük bir aksilik çıktı ve iş yerinden acil aradılar. Gösterdiğin anlayış için çok teşekkür ederim. Bu pazar öğleden sonra saat üçte sahildeki yeni kafede buluşup mutlaka telafi edelim mi? Kafenin adresini e-postaya ekledim. Sana uygunsa bana haber verirsen çok sevinirim. Ailene de benden çok selam ilet. Kendine iyi bak, görüşmek üzere!",
+      "rubricCriteria": [
+        {
+          "id": "a2_20_w_c1",
+          "labelUz": "Kamida 50 ta turkcha so‘z yozilgan va elektron xatning barcha 5 qismi (Konu, salomlashish, asosiy qism, javob so‘rash, xayrlashish) mavjud",
+          "labelRu": "Написано не менее 50 турецких слов, соблюдены все 5 частей письма (Konu, приветствие, основная часть, просьба ответить, прощание)"
+        },
+        {
+          "id": "a2_20_w_c2",
+          "labelUz": "Samimiy taklif yoki uzr qoliplari (masalan: aksilik, pişmanım, affet, telafi etmek, uygun, haber vermek) o‘rinli qo‘llangan",
+          "labelRu": "Уместно употреблены формулы приглашения или извинения (aksilik, pişmanım, telafi etmek, uygun, haber vermek)"
+        },
+        {
+          "id": "a2_20_w_c3",
+          "labelUz": "Ohang do‘stona (sen shakli) saqlangan, A2 grammatikasi va kelishik boshqaruvi xatosiz tuzilgan",
+          "labelRu": "Выдержан дружеский регистр (на «ты»), без ошибок в грамматике и падежном управлении A2"
+        }
+      ],
+      "explanation": "Namunaviy xatda mavzu satri, samimiy salomlashish, uzr sababi, o‘rnini to‘ldirish taklifi, ilova eslatmasi, javob so‘rash va iliq xayrlashish to‘liq hamda tabiiy A2 turkchasida berilgan.",
+      "explanationRu": "В образце естественно и грамотно на уровне A2 объединены все элементы дружеского письма с извинением и новым приглашением."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_a2_20_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "Quyidagi elektron xat jumlasida «yanıtlamak» fe’lining kelishigi hamda «kutlama / beklemek» so‘zlari o‘zbekcha interferensiya tufayli chalkashtirilgan. To‘g‘ri turkcha gapni tanlang:",
+      "textRu": "В этой фразе из письма перепутаны падеж глагола «yanıtlamak» и значения «kutlama / beklemek». Выберите правильный турецкий вариант:",
+      "sentenceWithError": "Sevgili dostum, e-postana dün yanıtlayamadım ama cumartesi günkü beklemeni dört gözle kutluyorum.",
+      "options": [
+        "Sevgili dostum, e-postandan dün yanıtlayamadım ama cumartesi günkü kutlamanı dört gözle kutluyorum.",
+        "Sevgili dostum, e-postanı dün yanıtlayamadım ama cumartesi günkü kutlamanı dört gözle bekliyorum.",
+        "Sevgili dostum, e-postana dün yanıtlayamadım ama cumartesi günkü kutlamanı dört gözle bekliyorum.",
+        "Sevgili dostum, e-postanı dün yanıtlayamadım ama cumartesi günkü beklemeni dört gözle kutluyorum."
+      ],
+      "correctIndex": 1,
+      "explanation": "«yanıtlamak» tushum kelishigini (-ı: e-postanı yanıtlayamadım) talab qiladi; «kutlama» = bayram/nishonlash, «dört gözle beklemek» esa = intizorlik bilan kutmoq.",
+      "explanationRu": "«yanıtlamak» требует винительного падежа («e-postanı»), «kutlama» — празднование, а «dört gözle bekliyorum» — жду с нетерпением.",
+      "explanations": [
+        "«e-postandan yanıtlamak» xato (-ı kerak) va «dört gözle kutluyorum» mantiqsiz («bekliyorum» kerak).",
+        "To‘g‘ri! «e-postanı yanıtlayamadım» va «kutlamanı dört gözle bekliyorum» har jihatdan mukammal.",
+        "Ikkinchi qism to‘g‘ri, lekin «e-postana yanıtlayamadım» xato — «yanıtlamak» -ı oladi («cevap vermek» -a oladi).",
+        "Birinchi qism to‘g‘ri, lekin «beklemeni kutluyorum» yalancı eş değer tuzog‘iga tushgan."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_a2_20_001",
+      "lemma": "konu",
+      "pos": "isim",
+      "uz": "mavzu (elektron xat mavzusi)",
+      "ru": "тема (письма, разговора)",
+      "exampleTr": "E-postanın konu kısmına cumartesi günkü piknik hakkında kısa bir başlık yazdım.",
+      "exampleUz": "Elektron xatning mavzu qismiga shanba kungi piknik haqida qisqa sarlavha yozdim.",
+      "exampleRu": "В строке темы письма я написал короткий заголовок о субботнем пикнике.",
+      "topic": "Rasmiy bo‘lmagan elektron xat, taklif va uzr xati",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_20_002",
+      "lemma": "selamlar",
+      "pos": "ünlem",
+      "uz": "salomlar (xat boshi yoki yakunida)",
+      "ru": "привет, приветы (в письме)",
+      "exampleTr": "Taşkent'ten kucak dolusu selamlar, umarım her şey yolundadır.",
+      "exampleUz": "Toshkentdan quchoq-quchoq salomlar, umid qilamanki hamma narsa joyida.",
+      "exampleRu": "Огромный привет из Ташкента, надеюсь, у тебя всё в порядке.",
+      "topic": "Rasmiy bo‘lmagan elektron xat, taklif va uzr xati",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_20_003",
+      "lemma": "canım",
+      "pos": "ifade",
+      "uz": "azizim, jonim (yaqin do‘stga murojaat)",
+      "ru": "дорогой, дорогая (обращение к другу)",
+      "exampleTr": "Canım arkadaşım, yeni evini kutlamak için hafta sonu ziyarete gelmek istiyorum.",
+      "exampleUz": "Aziz do‘stim, yangi uying bilan tabriklash uchun dam olish kuni mehmonga kelmoqchiman.",
+      "exampleRu": "Дорогой друг, я хочу приехать в гости на выходных, чтобы поздравить тебя с новым домом.",
+      "topic": "Rasmiy bo‘lmagan elektron xat, taklif va uzr xati",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_20_004",
+      "lemma": "dostum",
+      "pos": "isim",
+      "uz": "do‘stim",
+      "ru": "мой друг, дружище",
+      "exampleTr": "Sevgili dostum, uzun zamandır haberleşemedik. Neler yapıyorsun?",
+      "exampleUz": "Qadrli do‘stim, ancha vaqtdan beri xabarlasha olmadik. Nimalar qilyapsan?",
+      "exampleRu": "Дорогой мой друг, мы давно не списывались. Чем ты занимаешься?",
+      "topic": "Rasmiy bo‘lmagan elektron xat, taklif va uzr xati",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_20_005",
+      "lemma": "nasılsın?",
+      "pos": "ifade",
+      "uz": "qalaysan?, ishlaring yaxshimi?",
+      "ru": "как ты?, как дела?",
+      "exampleTr": "Merhaba Elif, nasılsın? Yeni işine alışabildin mi?",
+      "exampleUz": "Salom Elif, qalaysan? Yangi ishingga ko‘nikib oldingmi?",
+      "exampleRu": "Привет, Элиф, как дела? Ты уже привыкла к новой работе?",
+      "topic": "Rasmiy bo‘lmagan elektron xat, taklif va uzr xati",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_20_006",
+      "lemma": "umarım",
+      "pos": "ifade",
+      "uz": "umid qilamanki",
+      "ru": "надеюсь",
+      "exampleTr": "Umarım sınavların iyi geçmiştir ve biraz dinlenmeye vaktin vardır.",
+      "exampleUz": "Umid qilamanki imtihonlaring yaxshi o‘tgan va biroz dam olishga vaqting bor.",
+      "exampleRu": "Надеюсь, твои экзамены прошли хорошо и у тебя есть время немного отдохнуть.",
+      "topic": "Rasmiy bo‘lmagan elektron xat, taklif va uzr xati",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_20_007",
+      "lemma": "görüşmeyeli",
+      "pos": "zarf",
+      "uz": "ko‘rishmaganimizdan beri",
+      "ru": "с тех пор как мы не виделись",
+      "exampleTr": "Görüşmeyeli neredeyse altı ay oldu, sana anlatacak çok şeyim var.",
+      "exampleUz": "Ko‘rishmaganimizga deyarli olti oy bo‘ldi, senga aytib beradigan gaplarim ko‘p.",
+      "exampleRu": "Прошло почти полгода с тех пор, как мы не виделись, мне столько нужно тебе рассказать.",
+      "topic": "Rasmiy bo‘lmagan elektron xat, taklif va uzr xati",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_20_008",
+      "lemma": "haberin olsun",
+      "pos": "ifade",
+      "uz": "xabaring bo‘lsin, bilib qo‘y",
+      "ru": "чтобы ты знал, имей в виду",
+      "exampleTr": "Pazar günü saat üçte sahilde kahve içeceğiz, haberin olsun.",
+      "exampleUz": "Yakshanba kuni soat uchda sohilda qahva ichamiz, xabaring bo‘lsin.",
+      "exampleRu": "В воскресенье в три часа мы будем пить кофе на набережной, имей в виду.",
+      "topic": "Rasmiy bo‘lmagan elektron xat, taklif va uzr xati",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_20_009",
+      "lemma": "davet",
+      "pos": "isim",
+      "uz": "taklif, da’vat",
+      "ru": "приглашение",
+      "exampleTr": "Nazik davetin için çok teşekkürler, o akşam mutlaka geleceğim.",
+      "exampleUz": "Chiroyli taklifing uchun katta rahmat, o‘sha oqshom albatta boraman.",
+      "exampleRu": "Большое спасибо за любезное приглашение, в тот вечер я обязательно приду.",
+      "topic": "Rasmiy bo‘lmagan elektron xat, taklif va uzr xati",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_20_010",
+      "lemma": "çağırmak",
+      "pos": "fiil",
+      "uz": "chaqirmoq, taklif qilmoq",
+      "ru": "звать, приглашать",
+      "exampleTr": "Cumartesi akşamı küçük bir yemek veriyorum, bütün yakın arkadaşlarımı çağırdım.",
+      "exampleUz": "Shanba kechqurun kichik ziyofat qilyapman, barcha yaqin do‘stlarimni chaqirdim.",
+      "exampleRu": "В субботу вечером я устраиваю небольшой ужин, позвал всех близких друзей.",
+      "topic": "Rasmiy bo‘lmagan elektron xat, taklif va uzr xati",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_20_011",
+      "lemma": "buluşmak",
+      "pos": "fiil",
+      "uz": "uchrashmoq, ko‘rishmoq",
+      "ru": "встречаться, видеться",
+      "exampleTr": "Cuma günü işten sonra Taksim'de buluşup biraz sohbet edelim mi?",
+      "exampleUz": "Juma kuni ishdan keyin Taqsimda uchrashib biroz suhbatlashaylikmi?",
+      "exampleRu": "Давай встретимся в пятницу после работы на Таксиме и немного поболтаем?",
+      "topic": "Rasmiy bo‘lmagan elektron xat, taklif va uzr xati",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_20_012",
+      "lemma": "buluşma",
+      "pos": "isim",
+      "uz": "uchrashuv, yig‘ilish",
+      "ru": "встреча, сбор",
+      "exampleTr": "Sınıf arkadaşlarıyla yapacağımız buluşma pazar öğleden sonra olacak.",
+      "exampleUz": "Sinfdoshlar bilan o‘tkazadigan uchrashuvimiz yakshanba tushdan keyin bo‘ladi.",
+      "exampleRu": "Наша встреча с одноклассниками состоится в воскресенье после обеда.",
+      "topic": "Rasmiy bo‘lmagan elektron xat, taklif va uzr xati",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_20_013",
+      "lemma": "kutlama",
+      "pos": "isim",
+      "uz": "nishonlash, bayram kechasi",
+      "ru": "празднование, торжество",
+      "exampleTr": "Mezuniyet kutlamamız için bahçeli güzel bir kafe ayarladık.",
+      "exampleUz": "Bitiruv bayramimiz uchun bog‘li chiroyli qahvaxona kelishib qo‘ydik.",
+      "exampleRu": "Для празднования нашего выпуска мы договорились о красивом кафе с садом.",
+      "topic": "Rasmiy bo‘lmagan elektron xat, taklif va uzr xati",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_20_014",
+      "lemma": "etkinlik",
+      "pos": "isim",
+      "uz": "tadbir, mashg‘ulot",
+      "ru": "мероприятие, событие",
+      "exampleTr": "Kültür merkezindeki bu hafta sonu etkinliğine sen de katılır mısın?",
+      "exampleUz": "Madaniyat markazidagi shu dam olish kuni tadbiriga sen ham qatnashasanmi?",
+      "exampleRu": "Ты тоже пойдёшь на мероприятие в культурном центре в эти выходные?",
+      "topic": "Rasmiy bo‘lmagan elektron xat, taklif va uzr xati",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_20_015",
+      "lemma": "uygun",
+      "pos": "sıfat",
+      "uz": "qulay, mos, muvofiq",
+      "ru": "подходящий, удобный",
+      "exampleTr": "Saat yedi sana uygun değilse buluşmayı biraz daha geçe alabiliriz.",
+      "exampleUz": "Soat yetti senga qulay bo‘lmasa, uchrashuvni biroz kechroqqa olishimiz mumkin.",
+      "exampleRu": "Если семь часов тебе не подходят, мы можем перенести встречу чуть попозже.",
+      "topic": "Rasmiy bo‘lmagan elektron xat, taklif va uzr xati",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_20_016",
+      "lemma": "haber vermek",
+      "pos": "fiil",
+      "uz": "xabar bermoq, bildirmoq",
+      "ru": "сообщать, дать знать",
+      "exampleTr": "Yarın akşama kadar gelebileceğini bana haber verirsen çok sevinirim.",
+      "exampleUz": "Ertaga kechgacha kela olishingni menga xabar bersang juda xursand bo‘laman.",
+      "exampleRu": "Буду очень рад, если до завтрашнего вечера дашь мне знать, сможешь ли прийти.",
+      "topic": "Rasmiy bo‘lmagan elektron xat, taklif va uzr xati",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_20_017",
+      "lemma": "dört gözle beklemek",
+      "pos": "deyim",
+      "uz": "intizorlik bilan kutmoq, to‘rt ko‘z bilan kutmoq",
+      "ru": "ждать с нетерпением",
+      "exampleTr": "Gelecek ay buraya gelmeni dört gözle bekliyorum.",
+      "exampleUz": "Kelasi oy bu yerga kelishingni intizorlik bilan kutyapman.",
+      "exampleRu": "С нетерпением жду твоего приезда в следующем месяце.",
+      "topic": "Rasmiy bo‘lmagan elektron xat, taklif va uzr xati",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_20_018",
+      "lemma": "özür",
+      "pos": "isim",
+      "uz": "uzr, kechirim",
+      "ru": "извинение",
+      "exampleTr": "Dün toplantıya katılamadığım için sana bu özür mesajını yazıyorum.",
+      "exampleUz": "Kecha yig‘ilishga qatnasha olmaganim uchun senga ushbu uzr xabarini yozyapman.",
+      "exampleRu": "Я пишу тебе это сообщение с извинениями за то, что не смог прийти на встречу вчера.",
+      "topic": "Rasmiy bo‘lmagan elektron xat, taklif va uzr xati",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_20_019",
+      "lemma": "mazeret",
+      "pos": "isim",
+      "uz": "uzrli sabab, bahona",
+      "ru": "уважительная причина, отговорка",
+      "exampleTr": "Geçerli bir mazeretim olmasa davetine mutlaka katılırdım.",
+      "exampleUz": "Uzrli sababim bo‘lmaganida taklifingga albatta borgan bo‘lardim.",
+      "exampleRu": "Если бы у меня не было уважительной причины, я бы обязательно пришёл по твоему приглашению.",
+      "topic": "Rasmiy bo‘lmagan elektron xat, taklif va uzr xati",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_20_020",
+      "lemma": "aksilik",
+      "pos": "isim",
+      "uz": "ko‘ngilsizlik, kutilmagan to‘siq",
+      "ru": "неприятность, накладка, досадная помеха",
+      "exampleTr": "Yolda küçük bir aksilik çıktı ama şimdi her şey düzeldi.",
+      "exampleUz": "Yo‘lda kichik bir ko‘ngilsizlik chiqdi, lekin hozir hammasi iziga tushdi.",
+      "exampleRu": "В дороге вышла небольшая накладка, но сейчас уже всё уладилось.",
+      "topic": "Rasmiy bo‘lmagan elektron xat, taklif va uzr xati",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_20_021",
+      "lemma": "telafi etmek",
+      "pos": "fiil",
+      "uz": "o‘rnini to‘ldirmoq, qoplamoq (aybni yuvmoq)",
+      "ru": "компенсировать, загладить вину, наверстать",
+      "exampleTr": "Bu hafta gelemediğim için çok üzgünüm, haftaya mutlaka telafi edeceğim.",
+      "exampleUz": "Bu hafta kela olmaganimdan juda afsusdaman, kelasi hafta albatta o‘rnini to‘ldiraman.",
+      "exampleRu": "Мне очень жаль, что не смог прийти на этой неделе, на следующей обязательно наверстаю.",
+      "topic": "Rasmiy bo‘lmagan elektron xat, taklif va uzr xati",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_20_022",
+      "lemma": "affetmek",
+      "pos": "fiil",
+      "uz": "kechirmoq, afv etmoq",
+      "ru": "прощать",
+      "exampleTr": "Doğum gününü bir gün geç kutladığım için lütfen beni affet.",
+      "exampleUz": "Tug‘ilgan kuning bilan bir kun kech tabriklaganim uchun iltimos meni kechir.",
+      "exampleRu": "Пожалуйста, прости меня за то, что поздравил тебя с днём рождения с опозданием на день.",
+      "topic": "Rasmiy bo‘lmagan elektron xat, taklif va uzr xati",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_20_023",
+      "lemma": "anlayış",
+      "pos": "isim",
+      "uz": "tushunish, xushfahmlik",
+      "ru": "понимание, чуткость",
+      "exampleTr": "Gösterdiğin sabır ve anlayış için sana çok teşekkür ederim.",
+      "exampleUz": "Ko‘rsatgan sabring va tushunganing uchun senga katta rahmat aytaman.",
+      "exampleRu": "Большое спасибо тебе за проявленное терпение и понимание.",
+      "topic": "Rasmiy bo‘lmagan elektron xat, taklif va uzr xati",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_20_024",
+      "lemma": "pişman",
+      "pos": "sıfat",
+      "uz": "pushaymon, afsuslangan",
+      "ru": "сожалеющий, раскаивающийся",
+      "exampleTr": "Sana önceden haber vermediğim için gerçekten çok pişmanım.",
+      "exampleUz": "Senga oldindan xabar bermaganim uchun chindan ham juda pushaymonman.",
+      "exampleRu": "Я действительно очень сожалею, что не предупредил тебя заранее.",
+      "topic": "Rasmiy bo‘lmagan elektron xat, taklif va uzr xati",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_20_025",
+      "lemma": "yanıt",
+      "pos": "isim",
+      "uz": "javob (xat yoki xabarga javob)",
+      "ru": "ответ, отклик",
+      "exampleTr": "Senden en kısa zamanda güzel bir yanıt bekliyorum.",
+      "exampleUz": "Sendan eng qisqa vaqtda yaxshi javob kutib qolaman.",
+      "exampleRu": "Жду от тебя хорошего ответа в самое ближайшее время.",
+      "topic": "Rasmiy bo‘lmagan elektron xat, taklif va uzr xati",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_20_026",
+      "lemma": "yanıtlamak",
+      "pos": "fiil",
+      "uz": "javob bermoq, javob yozmoq",
+      "ru": "отвечать (на письмо, сообщение)",
+      "exampleTr": "Yoğun olduğum için e-postanı ancak bugün yanıtlayabildim.",
+      "exampleUz": "Band bo‘lganim uchun elektron xatingga faqat bugun javob yoza oldim.",
+      "exampleRu": "Из-за занятости я смог ответить на твоё письмо только сегодня.",
+      "topic": "Rasmiy bo‘lmagan elektron xat, taklif va uzr xati",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_20_027",
+      "lemma": "iletmek",
+      "pos": "fiil",
+      "uz": "yetkazmoq, yo‘llamoq",
+      "ru": "передавать, пересылать",
+      "exampleTr": "Evdeki herkese benden çok selam iletmeyi unutma.",
+      "exampleUz": "Uydagi hammaga mendan ko‘p salom yetkazishni unutma.",
+      "exampleRu": "Не забудь передать всем дома от меня большой привет.",
+      "topic": "Rasmiy bo‘lmagan elektron xat, taklif va uzr xati",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_20_028",
+      "lemma": "paylaşmak",
+      "pos": "fiil",
+      "uz": "bo‘lishmoq, baham ko‘rmoq",
+      "ru": "делиться",
+      "exampleTr": "Gezide çektiğim tüm fotoğrafları bu akşam seninle paylaşacağım.",
+      "exampleUz": "Sayohatda olgan barcha suratlarimni bugun kechqurun sen bilan bo‘lishaman.",
+      "exampleRu": "Все фотографии, сделанные в поездке, я пришлю тебе сегодня вечером.",
+      "topic": "Rasmiy bo‘lmagan elektron xat, taklif va uzr xati",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_20_029",
+      "lemma": "eklemek",
+      "pos": "fiil",
+      "uz": "qo‘shmoq, ilova qilmoq",
+      "ru": "добавлять, прикреплять (файл)",
+      "exampleTr": "Kafenin adresini ve harita görselini bu e-postaya ekledim.",
+      "exampleUz": "Qahvaxonaning manzili va xarita rasmini ushbu elektron xatga ilova qildim.",
+      "exampleRu": "Адрес кафе и изображение карты я прикрепил к этому письму.",
+      "topic": "Rasmiy bo‘lmagan elektron xat, taklif va uzr xati",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_20_030",
+      "lemma": "hoşça kal",
+      "pos": "ifade",
+      "uz": "xayr, yaxshi qol",
+      "ru": "до свидания, всего доброго (на ты)",
+      "exampleTr": "Şimdilik hoşça kal, önümüzdeki hafta mutlaka tekrar yazışalım.",
+      "exampleUz": "Hozircha xayr, kelasi hafta albatta yana yozishamiz.",
+      "exampleRu": "Пока до свидания, на следующей неделе обязательно снова спишемся.",
+      "topic": "Rasmiy bo‘lmagan elektron xat, taklif va uzr xati",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_20_031",
+      "lemma": "kendine iyi bak",
+      "pos": "ifade",
+      "uz": "o‘zingni ehtiyot qil",
+      "ru": "береги себя",
+      "exampleTr": "Havalar soğuyor, kalın giyin ve kendine iyi bak.",
+      "exampleUz": "Kunlar soviyapti, qalin kiyin va o‘zingni ehtiyot qil.",
+      "exampleRu": "Холодает, одевайся теплее и береги себя.",
+      "topic": "Rasmiy bo‘lmagan elektron xat, taklif va uzr xati",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_20_032",
+      "lemma": "görüşmek üzere",
+      "pos": "ifade",
+      "uz": "ko‘rishguncha",
+      "ru": "до скорой встречи",
+      "exampleTr": "Cumartesi saat beşte istasyonun önünde görüşmek üzere!",
+      "exampleUz": "Shanba kuni soat beshda bekat oldida ko‘rishguncha!",
+      "exampleRu": "До встречи в субботу в пять часов перед станцией!",
+      "topic": "Rasmiy bo‘lmagan elektron xat, taklif va uzr xati",
+      "cefrLevel": "A2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_a2_20_1",
+      "front": "Görüşmeyeli",
+      "ipa": "[gö-RÜŞ-me-ye-li]",
+      "partOfSpeech": "zarf",
+      "backUz": "Ko‘rishmaganimizdan beri",
+      "backRu": "С тех пор как мы не виделись",
+      "example": "Görüşmeyeli neredeyse beş ay oldu, seni çok özledim!",
+      "exampleUz": "Ko‘rishmaganimizga deyarli besh oy bo‘ldi, seni juda sog‘indim!",
+      "exampleRu": "Прошло почти пять месяцев с нашей последней встречи, я очень по тебе соскучился!"
+    },
+    {
+      "id": "fc_tr_a2_20_2",
+      "front": "Kutlama",
+      "ipa": "[kut-la-MA]",
+      "partOfSpeech": "isim",
+      "backUz": "Nishonlash / bayram kechasi («kutish» emas!)",
+      "backRu": "Празднование, торжество (не ожидание!)",
+      "example": "Mezuniyet kutlamamız için sahilde güzel bir kafe seçtik.",
+      "exampleUz": "Bitiruv bayramimiz uchun sohilda chiroyli qahvaxona tanladik.",
+      "exampleRu": "Для празднования нашего выпуска мы выбрали красивое кафе на набережной."
+    },
+    {
+      "id": "fc_tr_a2_20_3",
+      "front": "Haber vermek",
+      "ipa": "[ha-BER ver-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Xabar bermoq / bildirmoq",
+      "backRu": "Сообщать, дать знать",
+      "example": "Cuma akşamına kadar gelebileceğini bana haber verirsen çok sevinirim.",
+      "exampleUz": "Juma oqshomigacha kela olishingni menga xabar bersang juda xursand bo‘laman.",
+      "exampleRu": "Буду очень рад, если до вечера пятницы дашь мне знать, сможешь ли прийти."
+    },
+    {
+      "id": "fc_tr_a2_20_4",
+      "front": "Dört gözle beklemek",
+      "ipa": "[dört GÖZ-le bek-le-MEK]",
+      "partOfSpeech": "deyim",
+      "backUz": "Intizorlik bilan kutmoq",
+      "backRu": "Ждать с нетерпением",
+      "example": "Hafta sonu buraya gelmeni dört gözle bekliyorum.",
+      "exampleUz": "Dam olish kuni bu yerga kelishingni intizorlik bilan kutyapman.",
+      "exampleRu": "С нетерпением жду твоего приезда на выходных."
+    },
+    {
+      "id": "fc_tr_a2_20_5",
+      "front": "Aksilik",
+      "ipa": "[ak-si-LİK]",
+      "partOfSpeech": "isim",
+      "backUz": "Ko‘ngilsizlik / kutilmagan to‘siq",
+      "backRu": "Накладка, неприятность, помеха",
+      "example": "Tam çıkarken küçük bir aksilik çıktı ama şimdi her şey yolunda.",
+      "exampleUz": "Endi chiqayotganimda kichik bir ko‘ngilsizlik chiqdi, lekin hozir hammasi joyida.",
+      "exampleRu": "Прямо перед выходом случилась небольшая накладка, но сейчас всё в порядке."
+    },
+    {
+      "id": "fc_tr_a2_20_6",
+      "front": "Telafi etmek",
+      "ipa": "[te-la-Fİ et-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "O‘rnini to‘ldirmoq / aybni yuvmoq",
+      "backRu": "Наверстать, загладить вину, компенсировать",
+      "example": "Bu hafta gelemediğim için üzgünüm, haftaya mutlaka telafi edeceğim.",
+      "exampleUz": "Bu hafta kela olmaganimdan afsusdaman, kelasi hafta albatta o‘rnini to‘ldiraman.",
+      "exampleRu": "Мне жаль, что не смог прийти на этой неделе, на следующей обязательно наверстаю."
+    },
+    {
+      "id": "fc_tr_a2_20_7",
+      "front": "Yanıtlamak",
+      "ipa": "[ya-nıt-la-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Javob yozmoq / javob bermoq (-ı bilan)",
+      "backRu": "Отвечать на письмо или сообщение (с вин. п.)",
+      "example": "Yoğun olduğum için e-postanı ancak bu sabah yanıtlayabildim.",
+      "exampleUz": "Band bo‘lganim uchun elektron xatingga faqat bugun ertalab javob yoza oldim.",
+      "exampleRu": "Из-за занятости я смог ответить на твоё письмо только сегодня утром."
+    },
+    {
+      "id": "fc_tr_a2_20_8",
+      "front": "Eklemek",
+      "ipa": "[ek-le-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Qo‘shmoq / fayl ilova qilmoq",
+      "backRu": "Добавлять, прикреплять (файл к письму)",
+      "example": "Kafenin adresini ve harita görselini bu e-postaya ekledim.",
+      "exampleUz": "Qahvaxonaning manzili va xarita rasmini ushbu elektron xatga ilova qildim.",
+      "exampleRu": "Я прикрепил к этому письму адрес кафе и картинку с картой."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_a2_20_m1",
+      "skillDomain": "writing",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Deniz: Canım dostum, dün akşamki buluşmamıza evde küçük bir aksilik çıktığı için gelemedim, lütfen beni affet!",
+        "Can: ___"
+      ],
+      "difficulty": "easy",
+      "text": "Do‘stingizning uzr xabariga xushfahmlik va iliqlik bilan javob qaytaruvchi eng tabiiy jumlani tanlang:",
+      "textRu": "Выберите наиболее тёплый и естественный ответ на извинение друга:",
+      "options": [
+        "Hiç sorun değil dostum, olur böyle aksilikler! Önemli olan her şeyin düzelmesi; önümüzdeki hafta buluşup telafi ederiz.",
+        "Evet, çok pişmanım, ben de konu kısmını dört gözle ekledim ve hoşça kal.",
+        "Hayır, mazeretini yanıtlamıyorum çünkü kutlamayı haritada bekledim.",
+        "Haberin olsun, bana hiç anlayış iletmedin ve bu yüzden adresini affettim."
+      ],
+      "correctIndex": 0,
+      "explanation": "Do‘stining uzrini tushunish bilan qabul qilish («Hiç sorun değil, olur böyle aksilikler!») va kelasi haftada o‘rnini to‘ldirishni taklif qilish («buluşup telafi ederiz») eng tabiiy javobdir.",
+      "explanationRu": "Принять извинение с пониманием («Hiç sorun değil...») и предложить наверстать на следующей неделе («telafi ederiz») — единственно естественный ответ.",
+      "explanations": [
+        "To‘g‘ri! Samimiy tushunish va «buluşup telafi ederiz» qolipi mukammal ishlatilgan.",
+        "«konu kısmını dört gözle ekledim» mantiqsiz, «pişmanım» ham uzr so‘ragan tarafga tegishli.",
+        "«kutlamayı haritada bekledim» ma’nosiz va ohang ham qo‘pol.",
+        "«anlayış iletmedin» va «adresini affettim» noto‘g‘ri birikmalar."
+      ]
+    },
+    {
+      "id": "q_tr_a2_20_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "easy",
+      "text": "Elektron xat, taklif va uzr mavzusidagi kalit iboralarni aniq o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте ключевые выражения из писем-приглашений и извинений с их переводом:",
+      "matchPairs": [
+        { "id": "p1", "left": "dört gözle beklemek", "right": "intizorlik bilan kutmoq" },
+        { "id": "p2", "left": "aksilik", "right": "kutilmagan ko‘ngilsizlik / to‘siq" },
+        { "id": "p3", "left": "telafi etmek", "right": "o‘rnini to‘ldirmoq / aybni yuvmoq" },
+        { "id": "p4", "left": "kutlama", "right": "nishonlash / bayram kechasi" }
+      ],
+      "explanation": "dört gözle beklemek = intizorlik bilan kutmoq, aksilik = ko‘ngilsizlik, telafi etmek = o‘rnini to‘ldirmoq, kutlama = nishonlash/bayram.",
+      "explanationRu": "dört gözle beklemek — ждать с нетерпением, aksilik — накладка, telafi etmek — наверстать, kutlama — празднование."
+    },
+    {
+      "id": "q_tr_a2_20_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "«Mezuniyet kutlamamızın davetiyesini ve haritayı e-postaya ekledim; evdeki herkese de benden selam ilet!» gapining aniq o‘zbekcha ma’nosi qaysi?",
+      "textRu": "Какой перевод предложения «Mezuniyet kutlamamızın davetiyesini ve haritayı e-postaya ekledim; evdeki herkese de benden selam ilet!» верный?",
+      "options": [
+        "Bitiruv kutishimizning xatini yirtib tashladim va uydagilardan xabar so‘radim",
+        "Bitiruv bayramimizning taklifnomasini va xaritani elektron xatga ilova qildim; uydagi hammaga ham mendan salom yetkaz!",
+        "Bitiruv imtihonimiz uchun ekin ekdim va uydagilarga xat yozishni taqiqladim",
+        "Bitiruv uchrashuvini bekor qildim va xaritani pochta orqali jo‘natdim"
+      ],
+      "correctIndex": 1,
+      "explanation": "«mezuniyet kutlaması» = bitiruv bayrami, «e-postaya ekledim» = elektron xatga ilova qildim, «selam ilet» = salom yetkaz.",
+      "explanationRu": "«mezuniyet kutlaması» — празднование выпуска, «ekledim» — прикрепил, «selam ilet» — передай привет.",
+      "explanations": [
+        "«kutlama» kutish emas, bayram; xat yirtilmagan, aksincha ilova qilingan.",
+        "To‘g‘ri! Barcha uchta asosiy so‘z («kutlama», «eklemek», «iletmek») aniq tarjima qilingan.",
+        "«eklemek» urug‘ ekish («ekmek») emas, fayl ilova qilishdir.",
+        "Gapda bekor qilish yoki oddiy pochta haqida so‘z yo‘q."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_a2_20_reinf",
+    "skillDomain": "writing",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: yaqin do‘stga yozilgan samimiy elektron xatning grammatik va uslubiy jihatdan eng to‘g‘ri parchasi qaysi?",
+    "textRu": "Закрепление: выберите грамматически и стилистически наиболее правильный фрагмент дружеского письма:",
+    "options": [
+      "Canım dostum, görüşmeyeli uzun zaman oldu! Cumartesi günkü etkinliğe gelebileceğini bana haber verirsen çok sevinirim. Kendine iyi bak, görüşmek üzere!",
+      "Sayın dostum, görüşmeden önce e-postana yanıtlayabildim ve seni kutlamada iki saat kutladım. Hoşça kalınız!",
+      "Canım dostum, küçük bir aksilik sayesinde dün gelemedim, bu yüzden bana anlayış affet ve haritayı ektim.",
+      "Merhaba arkadaşım, dört gözle mazeretini bekliyorum çünkü yarın hiçbir şey telafi etmeyeceğim. İyi uykular!"
+    ],
+    "correctIndex": 0,
+    "explanation": "Samimiy murojaat («Canım dostum»), «görüşmeyeli», shart qolipi («haber verirsen çok sevinirim») va tabiiy yakun («Kendine iyi bak, görüşmek üzere!») to‘liq A2 norasmiy xat standartiga mos.",
+    "explanationRu": "Тёплое обращение, «görüşmeyeli», вежливая просьба «haber verirsen çok sevinirim» и естественная концовка полностью соответствуют жанру дружеского письма.",
+    "explanations": [
+      "To‘g‘ri! Ham grammatika, ham samimiy do‘stona registr mukammal.",
+      "«e-postana yanıtlamak» kelishik xatosi (-ı kerak), «kutladım» esa «kutdim» emas; «Sayın» va «Hoşça kalınız» ham yaqin do‘stga haddan tashqari rasmiy.",
+      "«aksilik sayesinde» salbiy vaziyatda xato («yüzünden» kerak), «anlayış affet» va «haritayı ektim» ham noto‘g‘ri.",
+      "«mazeretini bekliyorum» va «telafi etmeyeceğim» samimiy xat mazmuniga mutlaqo zid."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "kutlama",
+      "turkishMeaningUz": "nishonlash, bayram kechasi, tabriklash",
+      "turkishMeaningRu": "празднование, торжество, поздравление",
+      "uzbekLookalike": "kutmoq / kutish",
+      "uzbekMeaning": "intizor bo‘lib turmoq, kutib turmoq (TR: beklemek)",
+      "exampleTr": "Mezuniyet kutlamamız için sahilde bahçeli güzel bir kafe ayarladık."
+    },
+    {
+      "turkish": "eklemek",
+      "turkishMeaningUz": "qo‘shmoq, elektron xatga fayl yoki ma’lumot ilova qilmoq",
+      "turkishMeaningRu": "добавлять, прикреплять (файл к письму)",
+      "uzbekLookalike": "ekmoq",
+      "uzbekMeaning": "yerga urug‘ yoki ko‘chat qadamoq (TR: ekmek)",
+      "exampleTr": "Kafenin adresini ve harita görselini bu e-postaya ekledim."
+    }
+  ],
+  "coversAuditGaps": [
+    "Writing informal Turkish emails (konu, greetings, invitations, apologies, attachments, and warm closings) at CEFR A2",
+    "Apology and rescheduling pragmatics (-amadığım için pişmanım, aksilik/mazeret, telafi etmek, anlayış)",
+    "Uzbek L1 interference and false friends in correspondence (e-postanı yanıtlamak vs e-postana cevap vermek; kutlama vs beklemek; eklemek vs ekmek)"
+  ],
+  "culturalNoteUz": "Turk tilidagi elektron xat va xabarlarda yaqin do‘stlar bilan xayrlashganda «Kendine iyi bak» (O‘zingni ehtiyot qil), «Görüşmek üzere» (Ko‘rishguncha) va «Evdekilere çok selam söyle / ilet» (Uydagilarga ko‘p salom ayt) iboralari juda iliq taassurot qoldiradi. Rasmiy xatlardan farqli o‘laroq, yaqin do‘stga «Sayın» o‘rniga «Canım dostum» yoki «Sevgili ...» deb murojaat qilinadi.",
+  "culturalNoteRu": "В дружеских турецких письмах особенно тепло звучат прощания «Kendine iyi bak» (Береги себя), «Görüşmek üzere» (До скорой встречи) и передача приветов близким («Evdekilere çok selam ilet»). В отличие от деловых писем с «Sayın», к близким друзьям обращаются «Canım dostum» или «Sevgili ...».",
+  "reviewStatus": "published"
+}

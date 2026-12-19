@@ -1,0 +1,1022 @@
+{
+  "id": "lesson_tr_a2_21",
+  "skillId": "skill_tr_speaking",
+  "skillDomain": "speaking",
+  "cefrLevel": "A2",
+  "estimatedMinutes": 22,
+  "episodeTitle": "21-qism · Restoranda buyurtmani o‘zgartirish, shikoyat va xushmuomala e’tiroz",
+  "title": "Restoranda buyurtmani o‘zgartirish, shikoyat va xushmuomala e’tiroz",
+  "titleRu": "Изменение заказа, жалоба и вежливое возражение в ресторане",
+  "summary": "Restoran va lokantada buyurtmani o‘zgartirish (porsiyon, yerine, vejetaryen, alerji), taom holatini muloyim aytish (acı, ekşi, yağlı, tuzsuz, çiğ, yanık, bayat, ılık, soğumak, ısıtmak) hamda adisyon, xatolik, şikâyet, itiraz etmek va ikram bilan bog‘liq xushmuomala muloqot.",
+  "summaryRu": "Изменение заказа в ресторане и локанта (porsiyon, yerine, vejetaryen, alerji), вежливое описание недостатков блюда (acı, ekşi, yağlı, tuzsuz, çiğ, yanık, bayat, ılık, soğumak, ısıtmak), проверка счёта (adisyon), мягкое возражение (itiraz etmek) и комплимент от заведения (ikram).",
+  "canDoUz": "Restoran va lokantada buyurtmadagi xatolik, sovib qolgan yoki noto‘g‘ri pishirilgan taom, allergiya va vegetarian talablari hamda hisob varag‘idagi (adisyon) ortiqcha yozuv yuzasidan qo‘polliksiz, xushmuomala va aniq e’tiroz bildira olaman.",
+  "canDoRu": "Могу вежливо и чётко сообщить официанту или управляющему об ошибке в заказе, остывшем или неверно приготовленном блюде, аллергии, вегетарианских предпочтениях и лишней позиции в счёте (adisyon).",
+  "sceneVisualId": "scene_cafe_restaurant",
+  "sceneVisualAltUz": "Istanbuldagi shinam restoranda mijoz va ofitsiant o‘rtasida buyurtma va hisob bo‘yicha xushmuomala muloqot.",
+  "sceneVisualAltRu": "Вежливый разговор гостя и официанта о заказе и счёте в уютном ресторане Стамбула.",
+  "hookUz": "Tasavvur qiling: Istanbuldagi chiroyli restoranga kirdingiz, lekin buyurtma kechikdi, sho‘rva sovib qolibdi, non eskirgan, hisob varag‘iga («adisyon») esa siz so‘ramagan ichimlik qo‘shilib qolibdi! Qo‘pol buyruq bermasdan, turkcha madaniy ohangda qanday e’tiroz bildirish va «ikram» hamda «bardak» so‘zlaridagi kulgili tuzoqlardan qochishni o‘rganamiz.",
+  "hookRu": "Представьте: вы пришли в красивый ресторан в Стамбуле, но заказ задержался, суп остыл, хлеб оказался чёрствым, а в счёт («adisyon») вписали лишний напиток! Научимся вежливо и уверенно решать такие ситуации без резкого тона, а заодно разберём ложных друзей «ikram» и «bardak».",
+  "dialogueAudioId": "audio_tr_a2_21",
+  "dialogueLines": [
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Affedersiniz, bakabilir misiniz? Yirmi dakika önce sipariş verdik ama mevsim salatamız eksik kalmış, hâlâ gelmedi.",
+      "uz": "Kechirasiz, qarab yubora olasizmi? Yigirma daqiqa oldin buyurtma berdik, lekin mavsumiy salatimiz yetishmayapti, hali ham kelmadi.",
+      "ru": "Простите, вы не могли бы подойти? Мы сделали заказ двадцать минут назад, но сезонный салат до сих пор не принесли."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Çok özür dilerim efendim, bugün restoran oldukça kalabalık. Salatanızı hemen getiriyorum, başka bir eksiğimiz var mı?",
+      "uz": "Juda uzr so‘rayman, xonim, bugun restoran ancha gavjum. Salatingizni darhol olib kelaman, yana biror yetishmovchilik bormi?",
+      "ru": "Приношу свои извинения, сегодня в ресторане довольно людно. Я сейчас же принесу ваш салат, чего-нибудь ещё не хватает?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Kusura bakmayın ama mercimek çorbam biraz soğumuş ve oldukça tuzsuz olmuş. Rica etsem mutfakta biraz ısıtabilir misiniz?",
+      "uz": "Kechirasiz-ku, yasmiq sho‘rvam biroz sovib qolibdi va ancha tuzsiz bo‘libdi. Iltimos, oshxonada biroz isitib bera olasizmi?",
+      "ru": "Извините, но мой чечевичный суп немного остыл и оказался совсем пресным. Не могли бы вы немного подогреть его на кухне?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Tabii ki hemen ısıtıp sıcak bir kâsede getiririm, yanına tuzluk da bırakayım. Izgara köfteniz nasıl olmuş?",
+      "uz": "Albatta, darhol isitib issiq kosada olib kelaman, yoniga tuzdon ham qo‘yib qo‘yay. Grildagi kotletingiz qanday chiqibdi?",
+      "ru": "Конечно, я сразу подогрею и принесу в горячей пиале, а рядом поставлю солонку. Как ваши котлеты на гриле?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Sanırım siparişte küçük bir yanlışlık olmuş. Ben köfteyi iyi pişmiş ve acısız istemiştim ama içi hâlâ az pişmiş, biraz çiğ kalmış. Ayrıca arkadaşım vejetaryen, pilavın yerine yarım porsiyon ızgara sebze alabilir miyiz?",
+      "uz": "Menimcha, buyurtmada kichik xatolik bo‘libdi. Men kotletni yaxshi pishgan va achchiqsiz so‘ragan edim, lekin ichi hali ham kam pishgan, biroz xom qolibdi. Shuningdek, do‘stim vegetarian, palov o‘rniga yarim porsiya grilda pishirilgan sabzavot olsak bo‘ladimi?",
+      "ru": "Кажется, в заказе вышла небольшая ошибка. Я просила котлеты полной прожарки и неострые, но внутри они всё ещё полусырые. Кроме того, мой друг вегетарианец — можно нам вместо риса полпорции овощей на гриле?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Hemen değiştiriyorum efendim. Masadaki ekmekler de biraz bayat kalmış gibi, taze ekmek ve birkaç tane daha peçete getireyim. Fıstığa ya da başka bir şeye alerjiniz var mı?",
+      "uz": "Darhol almashtiraman, xonim. Stoldagi nonlar ham biroz eskirib qolganga o‘xshaydi, yangi non va yana bir nechta salfetka olib kelay. Pistaga yoki boshqa biror narsaga allergiyangiz bormi?",
+      "ru": "Я сейчас же всё заменю. Хлеб на столе тоже кажется немного чёрствым, принесу свежий хлеб и ещё несколько салфеток. Есть ли у вас аллергия на фисташки или что-то ещё?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Evet, benim fıstığa alerjim var, sorduğunuz için çok teşekkür ederim. Bir de zahmet olmazsa şu çatlak tabağı ve bu bardağı da değiştirebilir misiniz?",
+      "uz": "Ha, mening pistaga allergiyam bor, so‘raganingiz uchun katta rahmat. Yana malol kelmasa ana u darz ketgan likopchani va bu stakanni ham almashtira olasizmi?",
+      "ru": "Да, у меня аллергия на фисташки, большое спасибо, что спросили. И если не трудно, вы не могли бы заменить вон ту треснутую тарелку и этот стакан?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Elbette, her şeyi yeniliyorum. Restoran müdürümüz de gecikme için çok üzgün; yemekten sonra size fıstıksız tatlı ve iki fincan Türk kahvesi ikram etmek istiyoruz.",
+      "uz": "Albatta, hamma narsani yangilab kelaman. Restoran boshqaruvchimiz ham kechikish uchun juda xijolatda; ovqatdan keyin sizga pistasiz shirinlik va ikki finjon turk qahvasi tortiq qilmoqchimiz.",
+      "ru": "Разумеется, я всё обновлю. Наш управляющий тоже очень сожалеет о задержке; после еды мы хотим угостить вас десертом без фисташек и двумя чашками турецкого кофе за счёт заведения."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Çok naziksiniz, teşekkürler! Yalnız masadaki adisyona az önce göz attım, küçük bir şeye itiraz etmem gerekiyor: istemediğimiz bir ayran fazladan yazılmış.",
+      "uz": "Juda muloyimsiz, rahmat! Faqat stoldagi hisob varag‘iga hozirgina ko‘z yugurtirdim, bir kichik narsaga e’tiroz bildirishim kerak ekan: biz so‘ramagan bitta ayron ortiqcha yozilibdi.",
+      "ru": "Вы очень любезны, спасибо! Только я сейчас взглянула на счёт на столе и должна вежливо возразить по одной мелочи: там вписан лишний айран, который мы не заказывали."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Haklısınız efendim, hemen kontrol edip fazla ayranı adisyondan çıkarıyorum. Nazik uyarınız için teşekkürler, yemeklerinizi hemen yeniliyorum; afiyet olsun!",
+      "uz": "Haqsiz, xonim, darhol tekshirib ortiqcha ayronni chekdan chiqarib tashlayman. Muloyim eslatmangiz uchun rahmat, taomlaringizni darhol yangilab olib kelaman; yoqimli ishtaha!",
+      "ru": "Вы правы, я сейчас же проверю и уберу лишний айран из счёта. Спасибо за вежливое замечание, сейчас всё обновлю для вас — приятного аппетита!"
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_a2_21_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "easy",
+    "text": "Restorandagi suhbatga ko‘ra Emelning nimaga allergiyasi bor va restoran boshqaruvchisi kechikish uchun nima tortiq («ikram») qilmoqchi?",
+    "textRu": "На что у Эмель аллергия согласно диалогу в ресторане и чем управляющий хочет угостить гостей («ikram») за задержку?",
+    "options": [
+      "Emelning sutga allergiyasi bor; boshqaruvchi ikki porsiya palov tortiq qilmoqchi",
+      "Emelning pistaga allergiyasi bor; boshqaruvchi pistasiz shirinlik va ikki finjon turk qahvasi tortiq qilmoqchi",
+      "Emelning qalampirga allergiyasi bor; boshqaruvchi bitta ayron va salatni hisobdan o‘chirmoqchi",
+      "Emelning hech narsaga allergiyasi yo‘q; boshqaruvchi faqat yangi non tortiq qilmoqchi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dialogda Emel «benim fıstığa alerjim var» deydi, Ahmet esa «size fıstıksız tatlı ve iki fincan Türk kahvesi ikram etmek istiyoruz» deb javob beradi.",
+    "explanationRu": "В диалоге Эмель говорит «benim fıstığa alerjim var», а Ахмет отвечает, что ресторан угостит десертом без фисташек и двумя чашками турецкого кофе.",
+    "explanations": [
+      "Sut allergiyasi va palov tortig‘i haqida dialogda gap yo‘q.",
+      "To‘g‘ri! Emelning pistaga allergiyasi bor, shuning uchun pistasiz shirinlik va ikki finjon turk qahvasi tortiq qilinadi.",
+      "Ayron chekda ortiqcha yozilgani uchun o‘chiriladi, qalampirga allergiya esa aytilmagan.",
+      "Emel pistaga allergiyasi borligini aniq aytgan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Xushmuomala e’tiroz formulasi",
+      "badgeRu": "Формула вежливого возражения",
+      "title": "Restoranda shikoyatni yumshoq aytishning 3 qadami",
+      "titleRu": "3 шага вежливого замечания в ресторане",
+      "turkishText": "Affedersiniz / Kusura bakmayın  →  Sanırım ... olmuş / soğumuş  →  Rica etsem değiştirebilir misiniz?",
+      "pronunciation": "[af-fe-DER-si-niz · sa-NI-rım yan-lış-LIK ol-MUŞ · ri-CA et-SEM de-yiş-ti-re-bi-LİR mi-si-niz]",
+      "uzExplanation": "Turkiyada ofitsiantga qo‘pol ohangda gapirish o‘rniga 3 pog‘onali qolip ishlatiladi: 1) kirish uzri («Affedersiniz / Pardon»), 2) kutilmagan xatoni «-mış» bilan yumshoq bildirish («soğumuş», «fazla yazılmış»), 3) «-(y)abilir misiniz? / -r mısınız?» bilan yechim so‘rash.",
+      "ruExplanation": "В Турции жалобу смягчают в 3 шага: 1) вежливое обращение («Affedersiniz / Kusura bakmayın»), 2) констатация факта через «-mış» («soğumuş», «fazla yazılmış»), 3) просьба через «-(y)abilir misiniz? / -r mısınız?»."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "A2 -mış + yerine + -(y)abilir",
+      "badgeRu": "A2 -mış + yerine + -(y)abilir",
+      "title": "Buyurtmani o‘zgartirish va e’tiroz tuzilmalari",
+      "titleRu": "Конструкции для изменения заказа и возражения",
+      "turkishText": "Çorba soğumuş · Pilav yerine yarım porsiyon sebze alabilir miyim? · Adisyonda bir içecek fazla yazılmış",
+      "pronunciation": "[çor-BA so-u-MUŞ · pi-LAV ye-ri-NE ya-RIM por-si-YON · a-dis-yon-DA faz-LA ya-zıl-MIŞ]",
+      "uzExplanation": "«-mış» qo‘shimchasi nuqsonni siz endi payqaganingizni bildiradi va ayblov ohangini yumshatadi («tuzsuz olmuş», «çiğ kalmış»). Taomni boshqasiga almashtirishda «yerine» ko‘makchisi («pilav yerine sebze») va «alabilir miyim?» juda qulay.",
+      "ruExplanation": "Аффикс «-mış» показывает, что вы только что обнаружили недочёт, и делает тон мягче («tuzsuz olmuş», «çiğ kalmış»). Для замены гарнира используйте послелог «yerine» + «alabilir miyim?»."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Taom sifatlari va chek lug‘ati",
+      "badgeRu": "Словарь вкусов, прожарки и счёта",
+      "title": "Taom holati va restoran atamalari",
+      "titleRu": "Состояние блюд и ресторанная лексика",
+      "turkishText": "acı · ekşi · yağlı · tuzsuz · çiğ · yanık · bayat · ılık  |  adisyon · eksik · fazla · bahşiş",
+      "pronunciation": "[a-CI · ek-Şİ · yaa-LI · tuz-SUZ · çi: · ya-NIK · ba-YAT · ı-LIK · a-dis-YON · bah-ŞİŞ]",
+      "uzExplanation": "Ta’m va harorat: «acı» (achchiq), «ekşi» (nordon), «yağlı» (yog‘li), «tuzsuz» (tuzsiz), «ılık» (iliq). Pishirish darajasi: «çiğ» (xom), «az pişmiş» (kam pishgan), «iyi pişmiş» (yaxshi pishgan), «yanık» (kuygan), «bayat» (eskirgan). Hisobda: «adisyon» (buyurtma cheki), «eksik» (kam), «fazla» (ortiqcha), «bahşiş» (choychaqa).",
+      "ruExplanation": "Вкус и температура: acı (острый), ekşi (кислый), yağlı (жирный), tuzsuz (пресный), ılık (чуть тёплый). Приготовление: çiğ (сырой), az/iyi pişmiş (слабой/полной прожарки), yanık (подгоревший), bayat (чёрствый). Счёт: adisyon, eksik, fazla, bahşiş."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Muloqot odobi",
+      "badgeRu": "Узбекский ↔ Турецкий · Этикет в ресторане",
+      "title": "«Isıtın! / Değiştirin!» emas, «Isıtabilir misiniz?» deng!",
+      "titleRu": "Не приказ «Isıtın!», а просьба «Isıtabilir misiniz?»",
+      "turkishText": "Zahmet olmazsa ısıtır mısınız?  |  Rica etsem değiştirebilir misiniz?  |  Tekrar kontrol eder misiniz?",
+      "pronunciation": "[zah-MET OL-maz-sa ı-sı-TIR mı-sı-nız · ri-CA et-SEM de-yiş-ti-re-bi-LİR mi-si-niz]",
+      "uzExplanation": "O‘zbek tilida «Isitib bering», «Almashtirib bering» deb buyruq maylida yumshoq ohangda aytish mumkin, lekin turkchada «Isıtın!», «Değiştirin!» keskin buyruqdek eshitiladi. Doim «Rica etsem...», «Zahmet olmazsa...» + aorist/imkoniyat savoli ishlating!",
+      "ruExplanation": "Прямой императив («Isıtın!», «Değiştirin!») в турецком ресторане звучит резко. Всегда смягчайте просьбу оборотами «Rica etsem...», «Zahmet olmazsa...» и вопросом на «-r mısınız? / -(y)abilir misiniz?».",
+      "wrongUzbekTransfer": "Garson, bu çorba soğudu, hemen ısıt ve ekmeği değiştir! (❌)",
+      "naturalTurkish": "Affedersiniz, çorba biraz soğumuş, zahmet olmazsa ısıtabilir misiniz?"
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Tekin tortiq!",
+      "badgeRu": "Ложный друг · Угощение от заведения!",
+      "title": "ikram ≠ faqat «izzat-ikrom»! (ikram = restoran hisobidan tortiq)",
+      "titleRu": "ikram — бесплатное угощение от заведения, а не «почёт/уважение»!",
+      "turkishText": "ikram  |  ikram etmek  |  Çaylar ikramımızdır!  |  saygı",
+      "pronunciation": "[ik-RAM = tekin tortiq / ziyofat · say-GI = hurmat-ehtirom]",
+      "uzExplanation": "O‘zbek tilida «ikrom» asosan «izzat-ikrom, hurmat» ma’nosida keladi. Turkiyadagi restoran va lokantalarda «Bu çay ve baklava ikramımızdır» deyilsa, bu «hisobga kirmaydi, restoran tomonidan bepul tortiq» degani! Hurmat-ehtirom esa turkchada «saygı» deyiladi.",
+      "ruExplanation": "В узбекском «ikrom» ассоциируется с почётом, а в турецком ресторане «ikram / ikram etmek» означает бесплатное угощение (комплимент от заведения), которое не включается в счёт. Уважение по-турецки — «saygı».",
+      "wrongUzbekTransfer": "Büyüklerimize her zaman çok ikram göstermeliyiz. (❌)",
+      "naturalTurkish": "Gecikme için özür dileyip masamıza çay ve baklava ikram ettiler."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Stakan va piyola!",
+      "badgeRu": "Ложный друг · Стакан, а не беспорядок!",
+      "title": "bardak ≠ tartibsizlik! (bardak = stakan, fincan = qahva piyolasi)",
+      "titleRu": "bardak — стакан, а НЕ «бардак» (беспорядок)!",
+      "turkishText": "bir bardak su  |  bir fincan Türk kahvesi  |  dağınıklık",
+      "pronunciation": "[bar-DAK = stakan · fin-CAN = qahva finjoni · da-ı-nık-LIK = tartibsizlik]",
+      "uzExplanation": "Ruscha orqali o‘zlashgan «bardak» (tartibsizlik) so‘zi bilan adashtirmang: turk tilida «bardak» — oddiy suv yoki choy stakani («bir bardak su», «ince belli çay bardağı»)! Turk qahvasi uchun esa «fincan» ishlatiladi. Tartibsizlik turkchada «dağınıklık» yoki «kargaşa» deyiladi.",
+      "ruExplanation": "Не путайте с русским «бардак»: в турецком «bardak» — это обычный стакан для воды или чая, а маленькая чашка для кофе называется «fincan». Беспорядок по-турецки — «dağınıklık».",
+      "wrongUzbekTransfer": "Bu restoranda büyük bir bardak var, yani her yer çok dağınık! (❌)",
+      "naturalTurkish": "Affedersiniz, bu bardak tam temiz değil, yeni bir bardak ve iki fincan kahve alabilir miyiz?"
+    }
+  ],
+  "grammarLab": {
+    "title": "Xushmuomala so‘rov zanjiri: değiştir → değiştirebil → değiştirebilir → değiştirebilir misiniz",
+    "titleRu": "Цепочка вежливой просьбы: değiştir → değiştirebil → değiştirebilir → değiştirebilir misiniz",
+    "root": "değiştir",
+    "rootMeaningUz": "almashtirmoq",
+    "rootMeaningRu": "менять, заменять",
+    "harmonyType": "2-way + 4-way",
+    "chain": [
+      {
+        "suffix": "-ebil",
+        "surfaceForm": "değiştirebil",
+        "triggerVowel": "i (ince)",
+        "ruleNoteUz": "O‘zakning oxirgi unlisi ingichka «i» bo‘lgani uchun imkoniyat qo‘shimchasi 2-yo‘nalishda «-ebil» shaklida qo‘shiladi.",
+        "ruleNoteRu": "Последняя гласная основы «i» мягкая, поэтому аффикс возможности принимает форму «-ebil».",
+        "meaningUz": "almashtira ol-",
+        "meaningRu": "смочь заменить"
+      },
+      {
+        "suffix": "-ir",
+        "surfaceForm": "değiştirebilir",
+        "triggerVowel": "i (ince, düz)",
+        "ruleNoteUz": "Imkoniyat asosiga keng zamon (aorist) «-ir» qo‘shilib, muloyim iltimos ohangini yaratadi.",
+        "ruleNoteRu": "К основе возможности добавляется аорист «-ir», формируя основу вежливой просьбы.",
+        "meaningUz": "almashtira oladi",
+        "meaningRu": "может заменить"
+      },
+      {
+        "suffix": " misiniz",
+        "surfaceForm": "değiştirebilir misiniz",
+        "triggerVowel": "i (ince, düz)",
+        "ruleNoteUz": "So‘roq yuklamasi «mi» alohida yoziladi va «Siz» uchun «-siniz» qo‘shiladi: «değiştirebilir misiniz?».",
+        "ruleNoteRu": "Вопросительная частица «mi» пишется раздельно с аффиксом «-siniz» для вежливого «Вы».",
+        "meaningUz": "almashtira olasizmi?",
+        "meaningRu": "вы не могли бы заменить?"
+      }
+    ],
+    "challengePromptUz": "«Kechirasiz, bu sovuq sho‘rvani biroz isitib berasizmi?» gapida «ısıtmak» fe’lining to‘g‘ri keng zamon (aorist) + «Siz» so‘roq shakli qaysi?",
+    "challengePromptRu": "Какая вопросительная форма аориста на «Вы» от глагола «ısıtmak» верна во фразе «Не могли бы вы немного подогреть этот холодный суп?»?",
+    "challengeStem": "Affedersiniz, bu soğuk çorbayı biraz ___? (ısıtmak + aorist + Siz)",
+    "challengeOptions": [
+      "ısıtır mısınız",
+      "ısıtar mısınız",
+      "ısıtır misiniz",
+      "ısıtır musunuz"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "«ısıt-» ko‘p bo‘g‘inli fe’l va oxirgi unlisi qalin, lablanmagan «ı» bo‘lgani uchun aorist «-ır» va so‘roq «mısınız» bo‘ladi: «ısıtır mısınız?».",
+    "explanationRu": "Многосложный глагол «ısıt-» с последней твёрдой негубной «ı» принимает аорист «-ır» и вопросительную форму «mısınız»: «ısıtır mısınız?»."
+  },
+  "speaking": {
+    "scenario": "Restoranda buyurtmadagi xatolikni muloyim aytish va almashtirishni so‘rash",
+    "scenarioRu": "Вежливое сообщение об ошибке в заказе и просьба о замене в ресторане",
+    "targetPhrase": "Affedersiniz, sanırım siparişte küçük bir yanlışlık olmuş; bu yemek biraz soğumuş. Rica etsem ısıtabilir misiniz?",
+    "pronunciationGuide": "[af-fe-DER-si-niz · sa-NI-rım si-pa-riş-TE kü-ÇÜK bir yan-lış-LIK ol-MUŞ · bu ye-MEK Bİ-raz so-u-MUŞ · ri-CA et-SEM ı-sı-ta-bi-LİR mi-si-niz]",
+    "meaningUz": "Kechirasiz, menimcha buyurtmada kichik xatolik bo‘libdi; bu taom biroz sovib qolibdi. Iltimos, isitib bera olasizmi?",
+    "meaningRu": "Простите, кажется, в заказе вышла небольшая ошибка; это блюдо немного остыло. Не могли бы вы его подогреть?",
+    "roleplayPromptTr": "Buyurun efendim, yemekleriniz nasıl? Bir eksiğiniz veya değiştirmek istediğiniz bir şey var mı?",
+    "roleplayPromptUz": "Marhamat, xonim/janob, taomlaringiz qanday? Biror yetishmovchilik yoki almashtirmoqchi bo‘lgan narsangiz bormi?",
+    "roleplayPromptRu": "Слушаю вас, как ваши блюда? Чего-то не хватает или хотите что-то заменить?",
+    "modelReplies": [
+      "Kusura bakmayın, bu pide biraz yanık gelmiş ve salatanın sosu bana fazla ekşi geldi. Mümkünse pideyi değiştirebilir misiniz?",
+      "Teşekkürler, yemekler lezzetli ama arkadaşım vejetaryen ve çorbamız biraz ılık kalmış. Rica etsem çorbayı ısıtıp birkaç peçete getirebilir misiniz?"
+    ],
+    "tipsUz": [
+      "Shikoyatni «Sanırım küçük bir yanlışlık olmuş» deb boshlasangiz, ofitsiant himoyalanmasdan darhol yordam berishga kirishadi.",
+      "Hisob varag‘ini («adisyon») to‘lashdan oldin xotirjam ko‘zdan kechiring va ortiqcha yozuv bo‘lsa «Pardon, burada bir içecek fazla görünüyor, tekrar kontrol eder misiniz?» deng."
+    ],
+    "tipsRu": [
+      "Начинайте замечание с «Sanırım küçük bir yanlışlık olmuş» — такая формулировка снимает напряжение и ускоряет решение вопроса.",
+      "Перед оплатой спокойно проверьте «adisyon» и при ошибке скажите: «Pardon, burada bir içecek fazla görünüyor, tekrar kontrol eder misiniz?»."
+    ]
+  },
+  "reading": {
+    "title": "Kadiko‘ydagi lokantada xotirjam yechim",
+    "titleRu": "Спокойное решение проблемы в локанта в Кадыкёе",
+    "passageTr": "Geçen cuma akşamı arkadaşımla birlikte Kadıköy'de deniz kenarına yakın meşhur bir restorana gittik. Hafta sonu öncesi olduğu için içerisi oldukça kalabalıktı ama boş bir masa bulabildik. Garson yanımıza geldikten sonra hemen sipariş verdik. Ben mercimek çorbası ve iyi pişmiş ızgara köfte istedim. Arkadaşım vejetaryen olduğu için et yerine sebzeli güveç ve mevsim salatası seçti. Ayrıca benim fıstığa alerjim var, bu yüzden garsona bunu önceden hatırlattım. Yirmi beş dakika bekledikten sonra yemeklerimiz geldi ama birkaç küçük sorun vardı. Çorbam soğumuş ve oldukça tuzsuz olmuştu, masadaki ekmekler ise biraz bayat görünüyordu. Üstelik arkadaşımın salatası hâlâ eksikti ve benim tabağımdaki köfte az pişmiş, içi biraz çiğ kalmıştı. Biz hiç sinirlenmedik ve kaba davranmadık. Garsonu kibarca çağırıp durumu anlattık: çorbayı ısıtmasını, köfteyi tekrar pişirmesini ve taze ekmekle birkaç peçete getirmesini rica ettik. Garson çok özür diledi ve birkaç dakika sonra her şeyi sıcak ve taze olarak getirdi. Yemek bitince adisyonu istedik ancak istemediğimiz bir çay fazla yazılmıştı. Nazikçe itiraz ettik; restoran müdürü bizzat yanımıza gelip yanlışlığı düzeltti ve özür için bize iki fincan Türk kahvesi ikram etti. İlgili servis için masaya güzel bir bahşiş bırakıp mutlu ayrıldık.",
+    "question": {
+      "id": "q_tr_a2_21_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "easy",
+      "text": "Kadiko‘ydagi restoran haqidagi matnga ko‘ra ovqatlar kelganda qaysi muammolar aniqlangan?",
+      "textRu": "Какие проблемы обнаружились, когда принесли блюда, согласно тексту о ресторане в Кадыкёе?",
+      "options": [
+        "Taomlar juda achchiq va yog‘li edi, ofitsiant esa chek olib kelishni unutdi",
+        "Sho‘rva sovigan va tuzsiz edi, non eskirgan, do‘stining salati yetishmas, kotlet esa kam pishgan edi",
+        "Restoranda bo‘sh stol yo‘q edi va vegetarian taomlar butunlay tugab qolgan edi",
+        "Barcha likopchalar singan, qahva esa iliq va nordon bo‘lib chiqdi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Matnda «Çorbam soğumuş ve oldukça tuzsuz olmuştu, ekmekler bayat görünüyordu, arkadaşımın salatası eksikti ve köfte az pişmiş, içi çiğ kalmıştı» deyilgan.",
+      "explanationRu": "В тексте перечислено: суп остыл и был пресным, хлеб чёрствым, салат друга не принесли, а котлеты оказались полусырыми.",
+      "explanations": [
+        "Matnda taomlar achchiq yoki yog‘li ekani aytilmagan.",
+        "To‘g‘ri! Barcha to‘rt muammo matnda aynan shu tarzda keltirilgan.",
+        "Ular bo‘sh stol topa olishgan («boş bir masa bulabildik») va sabzavotli taom buyurtma qilishgan.",
+        "Singan likopcha yoki nordon qahva haqida matnda gap yo‘q."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_a2_21_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "easy",
+        "text": "Mijozlar hisob varag‘ida («adisyon») qanday xatolikni payqashdi va muammoni kim hal qildi?",
+        "textRu": "Какую ошибку гости заметили в счёте («adisyon») и кто её исправил?",
+        "options": [
+          "Chekda salat narxi ikki marta yozilgan edi, muammoni oshpaz hal qildi",
+          "Chekda ular so‘ramagan bitta choy ortiqcha yozilgan edi, restoran boshqaruvchisi shaxsan kelib tuzatdi",
+          "Chekda choychaqa majburiy qo‘shilgan edi, mijozlar to‘lamasdan chiqib ketishdi",
+          "Chek umuman xatosiz edi, shuning uchun ular e’tiroz bildirishmadi"
+        ],
+        "correctIndex": 1,
+        "explanation": "Matnda «istemediğimiz bir çay fazla yazılmıştı. Nazikçe itiraz ettik; restoran müdürü bizzat yanımıza gelip yanlışlığı düzeltti» deyilgan.",
+        "explanationRu": "В счёте лишним записали не заказанный чай; гости вежливо возразили, и управляющий лично исправил ошибку.",
+        "explanations": [
+          "Salat ikki marta yozilgani yoki oshpaz kelgani haqida gap yo‘q.",
+          "To‘g‘ri! Ortiqcha choy yozilgan edi va restoran müdürü shaxsan kelib xatolikni tuzatdi.",
+          "Ular xizmatdan mamnun bo‘lib o‘z xohishlari bilan choychaqa qoldirishdi.",
+          "Chekda ortiqcha choy bo‘lgani uchun ular muloyim e’tiroz bildirishdi."
+        ]
+      },
+      {
+        "id": "q_tr_a2_21_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Matn oxirida mijozlar nimaga xursand bo‘lib chiqib ketishdi va stolga nima qoldirishdi?",
+        "textRu": "Почему гости ушли довольными в конце текста и что они оставили на столе?",
+        "options": [
+          "Chunki ovqat bepul bo‘ldi; stolga shikoyat xati qoldirishdi",
+          "Chunki boshqaruvchi uzr sifatida ikki finjon turk qahvasi tortiq qildi va e’tiborli xizmat uchun ular yaxshi choychaqa qoldirishdi",
+          "Chunki boshqa restoranga o‘tishdi; stolga faqat bo‘sh likopchalarni qoldirishdi",
+          "Chunki ofitsiant chekni yirtib tashladi; stolga yangi non qoldirishdi"
+        ],
+        "correctIndex": 1,
+        "explanation": "Matn oxirida «özür için bize iki fincan Türk kahvesi ikram etti. İlgili servis için masaya güzel bir bahşiş bırakıp mutlu ayrıldık» deyilgan.",
+        "explanationRu": "Управляющий угостил их двумя чашками турецкого кофе, а гости оставили хорошие чаевые за внимательный сервис.",
+        "explanations": [
+          "Butun ovqat bepul bo‘lmagan, faqat ikki finjon qahva tortiq («ikram») qilingan.",
+          "To‘g‘ri! «iki fincan Türk kahvesi ikram etti» va «güzel bir bahşiş bırakıp mutlu ayrıldık».",
+          "Ular boshqa restoranga ko‘chib o‘tishmagan.",
+          "Ofitsiant chekni yirtib tashlamagan, boshqaruvchi faqat ortiqcha choyni tuzatgan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_a2_21_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "easy",
+      "text": "Restorandagi xushmuomala iltimosda «ısıtmak» (isitmoq) fe’lini keng zamon (aorist) shakliga qo‘yib yozing:",
+      "textRu": "Впишите глагол «ısıtmak» (подогреть) в форме аориста в вежливую просьбу в ресторане:",
+      "blankTemplate": "— Pardon, bu mercimek çorbası tamamen soğumuş. Zahmet olmazsa biraz ___ mısınız?\n— Tabii efendim, hemen mutfağa götürüp getiriyorum.",
+      "acceptedAnswers": [
+        "ısıtır",
+        "Isıtır"
+      ],
+      "explanation": "«ısıt-» ko‘p bo‘g‘inli fe’l va oxirgi unlisi qalin «ı» bo‘lgani uchun keng zamon (aorist) shakli «ısıtır» bo‘ladi: «ısıtır mısınız?».",
+      "explanationRu": "У многосложного глагола «ısıt-» с последней гласной «ı» форма аориста — «ısıtır» («ısıtır mısınız?»).",
+      "wrongFeedback": "«ısıt-» o‘zagiga 4-yo‘nalishli keng zamon qo‘shimchasi «-ır» ni qo‘shing: ısıtır.",
+      "wrongFeedbackRu": "Добавьте к основе «ısıt-» аффикс аориста «-ır»: ısıtır."
+    },
+    "freePrompt": {
+      "id": "q_tr_a2_21_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 50,
+      "text": "Yaqinda borgan restoran yoki lokantadagi kichik xizmat muammosi va uning xushmuomala hal etilishi haqida restoran boshqaruvchisiga («müdür») kamida 50 so‘zlik turkcha fikr-mulohaza xati yozing. Kamida 6 ta dars so‘zini (sipariş vermek, porsiyon, soğumak, ısıtmak, bayat, çiğ, yanık, eksik, fazla, adisyon, yanlışlık, itiraz etmek, ikram, bahşiş, alerji, vejetaryen) hamda «-mış» va «-(y)abilir misiniz? / yerine» qoliplarini ishlating.",
+      "textRu": "Напишите управляющему ресторана («müdür») вежливый отзыв на турецком (не короче 50 слов) о небольшой проблеме с заказом и её решении. Используйте минимум 6 слов урока, формы «-mış» и «-(y)abilir misiniz? / yerine».",
+      "contextSnippet": "Yordamchi qoliplar: Merhaba Sayın Müdür, dün akşam restoranınızda ... | Sipariş verdiğimiz yemek biraz ... kalmış | Pilav yerine ... rica ettik | Adisyondaki küçük yanlışlık ... | İkramınız için teşekkür ederiz.",
+      "sampleResponse": "Merhaba, dün akşam arkadaşlarımla birlikte restoranınızda yemek yedik ve servisle ilgili kısa bir geri bildirim yazmak istedim. Ortam çok güzeldi ama yoğunluk nedeniyle birkaç küçük sorun yaşadık. Sipariş verdiğimiz çorba masaya gelene kadar soğumuş ve ekmekler biraz bayat kalmıştı. Ayrıca vejetaryen arkadaşım için pilav yerine yarım porsiyon ızgara sebze rica ettik. Sonunda adisyonda istemediğimiz bir içecek fazla yazılmıştı ve nazikçe itiraz ettik. Ancak garsonunuz çok kibar davrandı, çorbayı hemen ısıtıp getirdi ve yanlışlığı düzeltti. Özür olarak iki fincan kahve ikram ettiğiniz için teşekkür eder, tekrar gelmek isteriz.",
+      "rubricCriteria": [
+        {
+          "id": "a2_21_w_c1",
+          "labelUz": "Kamida 50 ta turkcha so‘z hamda restoran va e’tiroz lug‘atidan kamida 6 ta so‘z to‘g‘ri qo‘llangan",
+          "labelRu": "Минимум 50 турецких слов и не менее 6 терминов из ресторанной лексики урока"
+        },
+        {
+          "id": "a2_21_w_c2",
+          "labelUz": "Nuqsonlarni yumshoq aytishda «-mış» (soğumuş, yazılmış va b.) hamda «yerine» yoki xushmuomala so‘rov ishlatilgan",
+          "labelRu": "Использованы смягчающие формы «-mış» (soğumuş, yazılmış и др.) и «yerine» / вежливая просьба"
+        },
+        {
+          "id": "a2_21_w_c3",
+          "labelUz": "Xat ohangi muloyim va konstruktiv, muammo hamda yechim aniq bog‘langan",
+          "labelRu": "Тон отзыва вежливый и конструктивный, проблема и решение логично связаны"
+        }
+      ],
+      "explanation": "Namunaviy matn 87 so‘zdan iborat bo‘lib, restoran, sipariş vermek, soğumak, bayat, vejetaryen, yerine, porsiyon, adisyon, fazla, itiraz etmek, ısıtmak, yanlışlık, fincan va ikram so‘zlarini A2 grammatikasi bilan tabiiy birlashtirgan.",
+      "explanationRu": "Образец состоит из 87 слов и естественно объединяет ключевую лексику урока и грамматику уровня A2."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_a2_21_trap",
+      "skillDomain": "speaking",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "O‘zbek talaba restoranda «Kechirasiz, choylar iliq kelibdi, iltimos yangisini olib kela olasizmi? Hisob varag‘ida ham bitta ichimlik ortiqcha yozilibdi» demoqchi bo‘lib, qo‘pol buyruq va «ikram» so‘zida xato qildi. Eng to‘g‘ri turkcha variantni tanlang:",
+      "textRu": "Ученик допустил резкий тон и ошибку со словом «ikram», пытаясь вежливо сказать: «Простите, чай принесли чуть тёплым, не могли бы вы принести свежий? И в счёте лишний напиток». Выберите верный вариант:",
+      "sentenceWithError": "Garson, çaylar ılık geldi, çabuk değiştir! Adisyonda da bir içecek ikram yazılmış.",
+      "options": [
+        "Affedersiniz, çaylar biraz ılık gelmiş. Rica etsem taze demlenmiş getirebilir misiniz? Adisyonda da bir içecek fazla yazılmış.",
+        "Garson, çaylar çok bayat oldu, hemen ısıt! Adisyonda da bir içecek ikram değil, bahşiş yazılmış.",
+        "Affedersiniz, çaylar çok çiğ kalmış, zahmet olmazsa şikâyet edebilir misiniz? Adisyonda da bir fincan eksik yazılmış.",
+        "Pardon, bu lokantada büyük bir bardak var, çayları hemen değiştir ve adisyonu ikram et!"
+      ],
+      "correctIndex": 0,
+      "explanation": "Xushmuomala kirish («Affedersiniz»), yumshoq «-mış» («ılık gelmiş»), muloyim iltimos («rica etsem ... getirebilir misiniz?») va chekdagi ortiqcha yozuv uchun «fazla yazılmış» (ikram emas!) ishlatiladi.",
+      "explanationRu": "Вежливое «Affedersiniz», мягкое «ılık gelmiş», просьба «rica etsem getirebilir misiniz?» и «fazla yazılmış» (а не «ikram»!) — единственно правильный вариант.",
+      "explanations": [
+        "To‘g‘ri! Ham ohang muloyim, ham «ılık gelmiş», «getirebilir misiniz?» va «fazla yazılmış» aniq qo‘llangan.",
+        "«çaylar bayat oldu» va «hemen ısıt!» ham noto‘g‘ri, ham qo‘pol; «bahşiş» esa choychaqa degani.",
+        "Choy «çiğ» (xom) bo‘lmaydi, «eksik» esa ortiqcha emas, kam degani.",
+        "«bardak» tartibsizlik emas (stakan), «adisyonu ikram et!» esa qo‘pol va mantiqsiz."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_a2_21_001",
+      "lemma": "restoran",
+      "pos": "isim",
+      "uz": "restoran",
+      "ru": "ресторан",
+      "exampleTr": "Bu restoranın manzarası harika ama bugün servis biraz yavaş.",
+      "exampleUz": "Bu restoranning manzarasi ajoyib, lekin bugun xizmat ko‘rsatish biroz sekin.",
+      "exampleRu": "У этого ресторана прекрасный вид, но сегодня обслуживание немного медленное.",
+      "topic": "Restoranda buyurtmani o‘zgartirish, shikoyat va xushmuomala e’tiroz",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_21_002",
+      "lemma": "lokanta",
+      "pos": "isim",
+      "uz": "oshxona, milliy taomlar lokantasi",
+      "ru": "столовая, небольшое кафе домашней кухни",
+      "exampleTr": "Öğle yemeği için köşedeki esnaf lokantasına gidip ev yemeği yedik.",
+      "exampleUz": "Tushlik uchun burchakdagi mahalliy lokantaga borib uy taomi yedik.",
+      "exampleRu": "На обед мы пошли в местное кафе на углу и поели домашней еды.",
+      "topic": "Restoranda buyurtmani o‘zgartirish, shikoyat va xushmuomala e’tiroz",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_21_003",
+      "lemma": "sipariş vermek",
+      "pos": "fiil",
+      "uz": "buyurtma bermoq",
+      "ru": "сделать заказ",
+      "exampleTr": "Yirmi dakika önce sipariş verdik ama yemeklerimiz hâlâ gelmedi.",
+      "exampleUz": "Yigirma daqiqa oldin buyurtma berdik, lekin ovqatlarimiz hali ham kelmadi.",
+      "exampleRu": "Мы сделали заказ двадцать минут назад, но наши блюда всё ещё не принесли.",
+      "topic": "Restoranda buyurtmani o‘zgartirish, shikoyat va xushmuomala e’tiroz",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_21_004",
+      "lemma": "porsiyon",
+      "pos": "isim",
+      "uz": "porsiya, ulush",
+      "ru": "порция",
+      "exampleTr": "Affedersiniz, pilavın yerine yarım porsiyon ızgara sebze alabilir miyim?",
+      "exampleUz": "Kechirasiz, palov o‘rniga yarim porsiya grilda pishirilgan sabzavot olsam bo‘ladimi?",
+      "exampleRu": "Простите, могу я вместо риса взять полпорции овощей на гриле?",
+      "topic": "Restoranda buyurtmani o‘zgartirish, shikoyat va xushmuomala e’tiroz",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_21_005",
+      "lemma": "ikram",
+      "pos": "isim",
+      "uz": "ziyofat, restoran hisobidan tekin tortiq",
+      "ru": "угощение (комплимент от заведения)",
+      "exampleTr": "Gecikme için özür dileyip masamıza çay ve baklava ikram ettiler.",
+      "exampleUz": "Kechikish uchun uzr so‘rab, stolimizga choy va paxlava tortiq qilishdi.",
+      "exampleRu": "Они извинились за задержку и угостили наш столик чаем и пахлавой.",
+      "topic": "Restoranda buyurtmani o‘zgartirish, shikoyat va xushmuomala e’tiroz",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_21_006",
+      "lemma": "bahşiş",
+      "pos": "isim",
+      "uz": "choychaqa",
+      "ru": "чаевые",
+      "exampleTr": "Garson çok nazik ve ilgiliydi, hesabın yanına bahşiş de bıraktık.",
+      "exampleUz": "Ofitsiant juda muloyim va e’tiborli edi, hisob yoniga choychaqa ham qoldirdik.",
+      "exampleRu": "Официант был очень вежливым и внимательным, мы также оставили чаевые к счёту.",
+      "topic": "Restoranda buyurtmani o‘zgartirish, shikoyat va xushmuomala e’tiroz",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_21_007",
+      "lemma": "adisyon",
+      "pos": "isim",
+      "uz": "buyurtma cheki, hisob varag‘i",
+      "ru": "счёт (в ресторане), чек заказа",
+      "exampleTr": "Pardon, adisyonda istemediğimiz bir içecek fazladan yazılmış.",
+      "exampleUz": "Kechirasiz, hisob varag‘ida biz so‘ramagan bir ichimlik ortiqcha yozilibdi.",
+      "exampleRu": "Извините, в счёте лишним записан напиток, который мы не заказывали.",
+      "topic": "Restoranda buyurtmani o‘zgartirish, shikoyat va xushmuomala e’tiroz",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_21_008",
+      "lemma": "peçete",
+      "pos": "isim",
+      "uz": "salfetka",
+      "ru": "салфетка",
+      "exampleTr": "Rica etsem masamıza birkaç tane daha peçete getirebilir misiniz?",
+      "exampleUz": "Iltimos, stolimizga yana bir nechta salfetka olib kela olasizmi?",
+      "exampleRu": "Не могли бы вы принести на наш столик ещё несколько салфеток?",
+      "topic": "Restoranda buyurtmani o‘zgartirish, shikoyat va xushmuomala e’tiroz",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_21_009",
+      "lemma": "tabak",
+      "pos": "isim",
+      "uz": "likopcha, tarelka",
+      "ru": "тарелка",
+      "exampleTr": "Kusura bakmayın, bu tabağın kenarı biraz çatlak görünüyor. Değiştirebilir miyiz?",
+      "exampleUz": "Kechirasiz, bu likopchaning cheti biroz darz ketganga o‘xshaydi. Almashtira olamizmi?",
+      "exampleRu": "Извините, край этой тарелки кажется немного треснутым. Можно её поменять?",
+      "topic": "Restoranda buyurtmani o‘zgartirish, shikoyat va xushmuomala e’tiroz",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_21_010",
+      "lemma": "bardak",
+      "pos": "isim",
+      "uz": "stakan",
+      "ru": "стакан",
+      "exampleTr": "Affedersiniz, bu bardak tam temiz değil. Rica etsem yeni bir bardak verir misiniz?",
+      "exampleUz": "Kechirasiz, bu stakan unchalik toza emas. Iltimos, yangi stakan berasizmi?",
+      "exampleRu": "Простите, этот стакан не совсем чистый. Дайте, пожалуйста, новый.",
+      "topic": "Restoranda buyurtmani o‘zgartirish, shikoyat va xushmuomala e’tiroz",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_21_011",
+      "lemma": "fincan",
+      "pos": "isim",
+      "uz": "finjon (qahva piyolasi)",
+      "ru": "чашка (кофейная)",
+      "exampleTr": "Yemekten sonra iki fincan orta şekerli Türk kahvesi rica edebilir miyiz?",
+      "exampleUz": "Ovqatdan keyin ikki finjon o‘rtacha shakarli turk qahvasi so‘rasak bo‘ladimi?",
+      "exampleRu": "Можно нам после еды две чашки турецкого кофе средней сладости?",
+      "topic": "Restoranda buyurtmani o‘zgartirish, shikoyat va xushmuomala e’tiroz",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_21_012",
+      "lemma": "acı",
+      "pos": "sıfat",
+      "uz": "achchiq (qalampirli)",
+      "ru": "острый (о пище)",
+      "exampleTr": "Ben acı yiyemiyorum. Lütfen kebabı acısız hazırlayabilir misiniz?",
+      "exampleUz": "Men achchiq yeya olmayman. Iltimos, kabobni achchiqsiz tayyorlab bera olasizmi?",
+      "exampleRu": "Я не могу есть острое. Приготовьте, пожалуйста, кебаб без острого перца.",
+      "topic": "Restoranda buyurtmani o‘zgartirish, shikoyat va xushmuomala e’tiroz",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_21_013",
+      "lemma": "ekşi",
+      "pos": "sıfat",
+      "uz": "nordon",
+      "ru": "кислый",
+      "exampleTr": "Salatanın sosu bana biraz fazla ekşi geldi. Yanında zeytinyağı alabilir miyim?",
+      "exampleUz": "Salatning sousi menga biroz ortiqcha nordon tuyuldi. Yoniga zaytun yog‘i olsam bo‘ladimi?",
+      "exampleRu": "Заправка салата показалась мне слегка кисловатой. Можно оливковое масло отдельно?",
+      "topic": "Restoranda buyurtmani o‘zgartirish, shikoyat va xushmuomala e’tiroz",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_21_014",
+      "lemma": "yağlı",
+      "pos": "sıfat",
+      "uz": "yog‘li",
+      "ru": "жирный, масляный",
+      "exampleTr": "Midem hassas olduğu için çok yağlı yemekler yememeye çalışıyorum.",
+      "exampleUz": "Oshqozonim ta’sirchan bo‘lgani uchun juda yog‘li taomlar yemaslikka harakat qilaman.",
+      "exampleRu": "Поскольку у меня чувствительный желудок, я стараюсь не есть слишком жирную пищу.",
+      "topic": "Restoranda buyurtmani o‘zgartirish, shikoyat va xushmuomala e’tiroz",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_21_015",
+      "lemma": "tuzsuz",
+      "pos": "sıfat",
+      "uz": "tuzsiz, tuzi past",
+      "ru": "несолёный, пресный",
+      "exampleTr": "Çorba biraz tuzsuz olmuş. Masaya tuzluk getirebilir misiniz?",
+      "exampleUz": "Sho‘rva biroz tuzsiz bo‘libdi. Stolga tuzdon olib kela olasizmi?",
+      "exampleRu": "Суп оказался немного пресным. Вы не могли бы принести солонку?",
+      "topic": "Restoranda buyurtmani o‘zgartirish, shikoyat va xushmuomala e’tiroz",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_21_016",
+      "lemma": "çiğ",
+      "pos": "sıfat",
+      "uz": "xom, pishmagan",
+      "ru": "сырой, непрожаренный",
+      "exampleTr": "Affedersiniz, tavuğun içi hâlâ biraz çiğ kalmış. Tekrar pişirebilir misiniz?",
+      "exampleUz": "Kechirasiz, tovuqning ichi hali ham biroz xom qolibdi. Qaytadan pishirib bera olasizmi?",
+      "exampleRu": "Простите, курица внутри всё ещё немного сырая. Можно её доготовить?",
+      "topic": "Restoranda buyurtmani o‘zgartirish, shikoyat va xushmuomala e’tiroz",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_21_017",
+      "lemma": "yanık",
+      "pos": "sıfat",
+      "uz": "kuygan",
+      "ru": "подгоревший",
+      "exampleTr": "Pidenin kenarları oldukça yanık gelmiş. Mümkünse değiştirebilir miyiz?",
+      "exampleUz": "Pidening chetlari ancha kuyib ketibdi. Imkoni bo‘lsa almashtira olamizmi?",
+      "exampleRu": "Края пиде сильно подгорели. Если возможно, можно его заменить?",
+      "topic": "Restoranda buyurtmani o‘zgartirish, shikoyat va xushmuomala e’tiroz",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_21_018",
+      "lemma": "bayat",
+      "pos": "sıfat",
+      "uz": "eskirgan, suvi qochgan (non, shirinlik)",
+      "ru": "чёрствый, несвежий",
+      "exampleTr": "Masadaki ekmekler biraz bayat görünüyor. Taze ekmek var mı?",
+      "exampleUz": "Stoldagi nonlar biroz eskirganga o‘xshaydi. Yangi non bormi?",
+      "exampleRu": "Хлеб на столе кажется немного чёрствым. У вас есть свежий?",
+      "topic": "Restoranda buyurtmani o‘zgartirish, shikoyat va xushmuomala e’tiroz",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_21_019",
+      "lemma": "ılık",
+      "pos": "sıfat",
+      "uz": "iliq",
+      "ru": "тепловатый, чуть тёплый",
+      "exampleTr": "Çay sıcak değil de ılık gelmiş. Rica etsem taze demlenmiş getirebilir misiniz?",
+      "exampleUz": "Choy issiq emas, iliq kelibdi. Iltimos, yangi damlanganini olib kela olasizmi?",
+      "exampleRu": "Чай принесли не горячим, а чуть тёплым. Можно, пожалуйста, свежезаваренный?",
+      "topic": "Restoranda buyurtmani o‘zgartirish, shikoyat va xushmuomala e’tiroz",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_21_020",
+      "lemma": "soğumak",
+      "pos": "fiil",
+      "uz": "sovimoq, sovib qolmoq",
+      "ru": "остывать",
+      "exampleTr": "Yemek masaya gelene kadar tamamen soğumuş. Zahmet olmazsa ısıtır mısınız?",
+      "exampleUz": "Taom stolga kelgunicha butunlay sovib qolibdi. Malol kelmasa isitib berasizmi?",
+      "exampleRu": "Пока блюдо несли к столу, оно совсем остыло. Не могли бы вы его подогреть?",
+      "topic": "Restoranda buyurtmani o‘zgartirish, shikoyat va xushmuomala e’tiroz",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_21_021",
+      "lemma": "ısıtmak",
+      "pos": "fiil",
+      "uz": "isitmoq",
+      "ru": "подогревать, греть",
+      "exampleTr": "Garson çorbayı mutfağa götürüp hemen yeniden ısıtıp getirdi.",
+      "exampleUz": "Ofitsiant sho‘rvani oshxonaga olib kirib, darhol qayta isitib olib keldi.",
+      "exampleRu": "Официант отнёс суп на кухню и сразу же принёс его снова подогретым.",
+      "topic": "Restoranda buyurtmani o‘zgartirish, shikoyat va xushmuomala e’tiroz",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_21_022",
+      "lemma": "az pişmiş",
+      "pos": "sıfat",
+      "uz": "kam pishirilgan, nimxom",
+      "ru": "слабой прожарки, полусырой",
+      "exampleTr": "Ben az pişmiş et sevmiyorum, lütfen orta veya iyi pişmiş olsun.",
+      "exampleUz": "Men kam pishirilgan go‘shtni yoqtirmayman, iltimos o‘rtacha yoki yaxshi pishgan bo‘lsin.",
+      "exampleRu": "Я не люблю мясо слабой прожарки, сделайте, пожалуйста, средней или полной.",
+      "topic": "Restoranda buyurtmani o‘zgartirish, shikoyat va xushmuomala e’tiroz",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_21_023",
+      "lemma": "iyi pişmiş",
+      "pos": "sıfat",
+      "uz": "yaxshi pishirilgan",
+      "ru": "хорошо прожаренный, полной прожарки",
+      "exampleTr": "Izgara köftemi özellikle iyi pişmiş rica etmiştim.",
+      "exampleUz": "Grildagi kotletimni ataylab yaxshi pishirilgan bo‘lishini so‘ragan edim.",
+      "exampleRu": "Я специально просил сделать мои котлеты на гриле хорошо прожаренными.",
+      "topic": "Restoranda buyurtmani o‘zgartirish, shikoyat va xushmuomala e’tiroz",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_21_024",
+      "lemma": "alerji",
+      "pos": "isim",
+      "uz": "allergiya",
+      "ru": "аллергия",
+      "exampleTr": "Fıstığa alerjim var. Bu tatlının içinde kuruyemiş var mı?",
+      "exampleUz": "Pistaga allergiyam bor. Bu shirinlikning ichida yong‘oq-pista bormi?",
+      "exampleRu": "У меня аллергия на фисташки. Есть ли в этом десерте орехи?",
+      "topic": "Restoranda buyurtmani o‘zgartirish, shikoyat va xushmuomala e’tiroz",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_21_025",
+      "lemma": "vejetaryen",
+      "pos": "sıfat",
+      "uz": "vegetarian, go‘shtsiz",
+      "ru": "вегетарианский",
+      "exampleTr": "Arkadaşım et yemiyor. Menünüzde vejetaryen ana yemek seçenekleri nelerdir?",
+      "exampleUz": "Do‘stim go‘sht yemaydi. Menyuyingizda qanday go‘shtsiz asosiy taomlar bor?",
+      "exampleRu": "Мой друг не ест мясо. Какие вегетарианские основные блюда есть в вашем меню?",
+      "topic": "Restoranda buyurtmani o‘zgartirish, shikoyat va xushmuomala e’tiroz",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_21_026",
+      "lemma": "şikâyet",
+      "pos": "isim",
+      "uz": "shikoyat",
+      "ru": "жалоба",
+      "exampleTr": "Restoran yetkilisi şikâyetimizi kibarca dinledi ve sorunu hemen çözdü.",
+      "exampleUz": "Restoran mas’uli shikoyatimizni muloyimlik bilan tingladi va muammoni darhol hal qildi.",
+      "exampleRu": "Представитель ресторана вежливо выслушал нашу жалобу и сразу решил проблему.",
+      "topic": "Restoranda buyurtmani o‘zgartirish, shikoyat va xushmuomala e’tiroz",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_21_027",
+      "lemma": "şikâyet etmek",
+      "pos": "fiil",
+      "uz": "shikoyat qilmoq",
+      "ru": "жаловаться, подавать жалобу",
+      "exampleTr": "Kaba davranmak istemedim ama kırk dakika bekleyince durumu şikâyet ettim.",
+      "exampleUz": "Qo‘pol munosabatda bo‘lishni istamadim, lekin qirq daqiqa kutgach vaziyatdan shikoyat qildim.",
+      "exampleRu": "Я не хотел грубить, но после сорока минут ожидания пожаловался на ситуацию.",
+      "topic": "Restoranda buyurtmani o‘zgartirish, shikoyat va xushmuomala e’tiroz",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_21_028",
+      "lemma": "itiraz etmek",
+      "pos": "fiil",
+      "uz": "e’tiroz bildirmoq",
+      "ru": "возражать, оспаривать",
+      "exampleTr": "Hesapta hata görünce nazik bir dille fiyata itiraz ettik.",
+      "exampleUz": "Hisobda xatoni ko‘rgach, muloyim ohangda narxga e’tiroz bildirdik.",
+      "exampleRu": "Увидев ошибку в счёте, мы вежливо оспорили сумму.",
+      "topic": "Restoranda buyurtmani o‘zgartirish, shikoyat va xushmuomala e’tiroz",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_21_029",
+      "lemma": "yanlışlık",
+      "pos": "isim",
+      "uz": "xatolik, anglashilmovchilik",
+      "ru": "ошибка, недоразумение",
+      "exampleTr": "Sanırım siparişte küçük bir yanlışlık oldu, ben mercimek çorbası istemiştim.",
+      "exampleUz": "Menimcha, buyurtmada kichik xatolik bo‘libdi, men yasmiq sho‘rva so‘ragan edim.",
+      "exampleRu": "Кажется, в заказе вышла небольшая ошибка, я просил чечевичный суп.",
+      "topic": "Restoranda buyurtmani o‘zgartirish, shikoyat va xushmuomala e’tiroz",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_21_030",
+      "lemma": "fazla",
+      "pos": "sıfat",
+      "uz": "ortiqcha, haddan ziyod",
+      "ru": "лишний, чрезмерный, слишком",
+      "exampleTr": "Pardon, bu adisyonda bir çay fazla görünüyor. Tekrar kontrol eder misiniz?",
+      "exampleUz": "Kechirasiz, bu chekda bitta choy ortiqcha ko‘rinyapti. Yana bir bor tekshirib berasizmi?",
+      "exampleRu": "Простите, в этом счёте один чай кажется лишним. Проверите ещё раз?",
+      "topic": "Restoranda buyurtmani o‘zgartirish, shikoyat va xushmuomala e’tiroz",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_21_031",
+      "lemma": "eksik",
+      "pos": "sıfat",
+      "uz": "kam, yetishmaydigan",
+      "ru": "недостающий, неполный",
+      "exampleTr": "Siparişimiz geldi ama mevsim salatamız ve iki ayranımız hâlâ eksik.",
+      "exampleUz": "Buyurtmamiz keldi, lekin mavsumiy salatimiz va ikkita ayronimiz hali ham yetishmayapti.",
+      "exampleRu": "Наш заказ принесли, но сезонного салата и двух айранов всё ещё не хватает.",
+      "topic": "Restoranda buyurtmani o‘zgartirish, shikoyat va xushmuomala e’tiroz",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_21_032",
+      "lemma": "müdür",
+      "pos": "isim",
+      "uz": "boshqaruvchi, menejer, direktor",
+      "ru": "управляющий, менеджер, директор",
+      "exampleTr": "Sorun çözülmeyince nazikçe restoran müdürüyle görüşmek istediğimizi söyledik.",
+      "exampleUz": "Muammo hal bo‘lmagach, muloyimlik bilan restoran boshqaruvchisi bilan ko‘rishmoqchi ekanimizni aytdik.",
+      "exampleRu": "Когда проблема не решилась, мы вежливо сказали, что хотим поговорить с управляющим ресторана.",
+      "topic": "Restoranda buyurtmani o‘zgartirish, shikoyat va xushmuomala e’tiroz",
+      "cefrLevel": "A2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_a2_21_1",
+      "front": "Sipariş vermek",
+      "ipa": "[si-pa-RİŞ ver-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Buyurtma bermoq",
+      "backRu": "Сделать заказ",
+      "example": "Masaya oturduktan beş dakika sonra hemen sipariş verdik.",
+      "exampleUz": "Stolga o‘tirganimizdan besh daqiqa o‘tib darhol buyurtma berdik.",
+      "exampleRu": "Через пять минут после того как мы сели за стол, мы сразу сделали заказ."
+    },
+    {
+      "id": "fc_tr_a2_21_2",
+      "front": "Porsiyon",
+      "ipa": "[por-si-YON]",
+      "partOfSpeech": "isim",
+      "backUz": "Porsiya, ulush",
+      "backRu": "Порция",
+      "example": "Pilav yerine yarım porsiyon ızgara sebze alabilir miyim?",
+      "exampleUz": "Palov o‘rniga yarim porsiya grilda pishirilgan sabzavot olsam bo‘ladimi?",
+      "exampleRu": "Могу я вместо риса взять полпорции овощей на гриле?"
+    },
+    {
+      "id": "fc_tr_a2_21_3",
+      "front": "İkram",
+      "ipa": "[ik-RAM]",
+      "partOfSpeech": "isim",
+      "backUz": "Restoran hisobidan bepul tortiq («hurmat» emas!)",
+      "backRu": "Бесплатное угощение от заведения (комплимент)",
+      "example": "Restoran müdürü gecikme için masamıza iki fincan kahve ikram etti.",
+      "exampleUz": "Restoran boshqaruvchisi kechikish uchun stolimizga ikki finjon qahva tortiq qildi.",
+      "exampleRu": "Управляющий ресторана угостил наш столик двумя чашками кофе за задержку."
+    },
+    {
+      "id": "fc_tr_a2_21_4",
+      "front": "Adisyon",
+      "ipa": "[a-dis-YON]",
+      "partOfSpeech": "isim",
+      "backUz": "Buyurtma cheki, hisob varag‘i",
+      "backRu": "Счёт (чек заказа в ресторане)",
+      "example": "Ödeme yapmadan önce adisyonu kontrol ettik ve fazla içeceği fark ettik.",
+      "exampleUz": "To‘lov qilishdan oldin hisob varag‘ini tekshirdik va ortiqcha ichimlikni payqadik.",
+      "exampleRu": "Перед оплатой мы проверили счёт и заметили лишний напиток."
+    },
+    {
+      "id": "fc_tr_a2_21_5",
+      "front": "Bayat",
+      "ipa": "[ba-YAT]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Eskirgan, suvi qochgan (non, shirinlik)",
+      "backRu": "Чёрствый, несвежий",
+      "example": "Bu ekmekler biraz bayat görünüyor. Taze ekmek getirebilir misiniz?",
+      "exampleUz": "Bu nonlar biroz eskirganga o‘xshaydi. Yangi non olib kela olasizmi?",
+      "exampleRu": "Этот хлеб кажется немного чёрствым. Не могли бы вы принести свежий?"
+    },
+    {
+      "id": "fc_tr_a2_21_6",
+      "front": "Çiğ",
+      "ipa": "[çi:]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Xom, yaxshi pishmagan",
+      "backRu": "Сырой, непрожаренный",
+      "example": "Affedersiniz, köftenin içi hâlâ biraz çiğ kalmış.",
+      "exampleUz": "Kechirasiz, kotletning ichi hali ham biroz xom qolibdi.",
+      "exampleRu": "Простите, котлеты внутри всё ещё остались немного сырыми."
+    },
+    {
+      "id": "fc_tr_a2_21_7",
+      "front": "Isıtmak",
+      "ipa": "[ı-sıt-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Isitmoq",
+      "backRu": "Подогревать, греть",
+      "example": "Çorba masaya gelene kadar soğumuş. Zahmet olmazsa ısıtır mısınız?",
+      "exampleUz": "Sho‘rva stolga kelgunicha sovib qolibdi. Malol kelmasa isitib berasizmi?",
+      "exampleRu": "Суп остыл, пока его несли к столу. Вы не могли бы его подогреть?"
+    },
+    {
+      "id": "fc_tr_a2_21_8",
+      "front": "İtiraz etmek",
+      "ipa": "[i-ti-RAZ et-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "E’tiroz bildirmoq",
+      "backRu": "Возражать, оспаривать",
+      "example": "Adisyonda hata görünce nazik bir dille fazla ücrete itiraz ettik.",
+      "exampleUz": "Hisob varag‘ida xatoni ko‘rgach, muloyim ohangda ortiqcha to‘lovga e’tiroz bildirdik.",
+      "exampleRu": "Увидев ошибку в счёте, мы вежливо оспорили лишнюю сумму."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_a2_21_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Garson: Buyurun efendim, acılı kebap siparişiniz geldi! Afiyet olsun!",
+        "Müşteri: ___"
+      ],
+      "difficulty": "easy",
+      "text": "Siz vegetarian va achchiqsiz sabzavotli taom buyurtma qilgan edingiz. Ofitsiantga eng xushmuomala va aniq javobni tanlang:",
+      "textRu": "Вы заказывали неострое вегетарианское овощное блюдо. Выберите самый вежливый и точный ответ официанту:",
+      "options": [
+        "Pardon, sanırım küçük bir yanlışlık olmuş. Ben vejetaryenim ve acı yiyemiyorum, sebze yemeği istemiştim. Değiştirebilir miyiz?",
+        "Bu kebap neden bu kadar tuzsuz? Hemen çabuk ısıt ve bana iki bardak bahşiş getir!",
+        "Ben et sevmiyorum ama şikâyet etmek için bu acılı kebabı adisyona fazla yazabilir misiniz?",
+        "Teşekkürler, kebap biraz bayat olmuş, pilavın yerine fıstıklı alerji alabilir miyim?"
+      ],
+      "correctIndex": 0,
+      "explanation": "Xatolikni muloyim aytish («Pardon, sanırım küçük bir yanlışlık olmuş»), sababini bildirish («vejetaryenim ve acı yiyemiyorum») va «Değiştirebilir miyiz?» bilan so‘rash eng tabiiy turkcha javobdir.",
+      "explanationRu": "Вежливое указание на ошибку («sanırım küçük bir yanlışlık olmuş»), объяснение причины и просьба «Değiştirebilir miyiz?» — идеальная реакция.",
+      "explanations": [
+        "To‘g‘ri! Muloyim kirish, aniq sabab va «Değiştirebilir miyiz?» to‘liq mos.",
+        "«hemen çabuk ısıt» qo‘pol buyruq, «iki bardak bahşiş» esa umuman ma’nosiz.",
+        "«adisyona fazla yazabilir misiniz?» (chekka ortiqcha yozib qo‘yasizmi?) mantiqqa zid.",
+        "«fıstıklı alerji alabilir miyim?» (pistali allergiya olsam bo‘ladimi?) xato va mantiqsiz."
+      ]
+    },
+    {
+      "id": "q_tr_a2_21_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "easy",
+      "text": "Restoranda taom holatini bildiruvchi turkcha sifatlarni aniq o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте турецкие прилагательные состояния блюда с их точным значением:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "çiğ",
+          "right": "xom, yaxshi pishmagan"
+        },
+        {
+          "id": "p2",
+          "left": "yanık",
+          "right": "kuygan"
+        },
+        {
+          "id": "p3",
+          "left": "bayat",
+          "right": "eskirgan, suvi qochgan"
+        },
+        {
+          "id": "p4",
+          "left": "ılık",
+          "right": "iliq (issiq ham, muzdek ham emas)"
+        }
+      ],
+      "explanation": "çiğ = xom, yanık = kuygan, bayat = eskirgan/suvi qochgan (non, pishiriq), ılık = iliq.",
+      "explanationRu": "çiğ — сырой, yanık — подгоревший, bayat — чёрствый, ılık — чуть тёплый."
+    },
+    {
+      "id": "q_tr_a2_21_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "«Gecikme için özür dileyip masamıza iki fincan Türk kahvesi ikram ettiler» gapining aniq o‘zbekcha ma’nosi qaysi?",
+      "textRu": "Каков точный перевод фразы «Gecikme için özür dileyip masamıza iki fincan Türk kahvesi ikram ettiler»?",
+      "options": [
+        "Kechikish uchun uzr so‘rab, hisobimizga ikki stakan turk qahvasini ortiqcha yozishdi",
+        "Kechikish uchun uzr so‘rab, stolimizga restoran hisobidan ikki finjon turk qahvasi tortiq qilishdi",
+        "Kechikish uchun e’tiroz bildirib, stolimizdan ikki likopcha shirinlikni olib ketishdi",
+        "Kechikish uchun katta hurmat ko‘rsatib, bizdan ikki porsiya choychaqa so‘rashdi"
+      ],
+      "correctIndex": 1,
+      "explanation": "«iki fincan Türk kahvesi» = ikki finjon turk qahvasi, «ikram etmek» = muassasa hisobidan bepul tortiq qilish.",
+      "explanationRu": "«iki fincan Türk kahvesi ikram ettiler» означает «угостили двумя чашками турецкого кофе за счёт заведения».",
+      "explanations": [
+        "«ikram etmek» chekka ortiqcha yozish emas, aksincha bepul tortiq qilishdir.",
+        "To‘g‘ri! «ikram» — restoran hisobidan tortiq, «fincan» esa qahva finjoni.",
+        "Matnda e’tiroz bildirish yoki likopcha olib ketish haqida gap yo‘q.",
+        "«ikram» bu yerda choychaqa so‘rash emas, bepul mehmondorchilik degani."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_a2_21_reinf",
+    "skillDomain": "speaking",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Kechirasiz, pistaga allergiyam bor, bu shirinlik o‘rniga yarim porsiya meva olsam bo‘ladimi?» gapining eng to‘g‘ri turkcha shakli qaysi?",
+    "textRu": "Закрепление: выберите верный турецкий перевод для «Простите, у меня аллергия на фисташки, могу я вместо этого десерта взять полпорции фруктов?»:",
+    "options": [
+      "Affedersiniz, fıstığa alerjim var. Bu tatlının yerine yarım porsiyon meyve alabilir miyim?",
+      "Affedersiniz, fıstıktan alerjim var, bu tatlının eksik yarım bardak meyve alır mıyım?",
+      "Garson, fıstıkta şikâyetim var, bu tatlının fazla yarım porsiyon meyve hemen ver!",
+      "Pardon, fıstığa bahşişim var, bu tatlının içinde yarım adisyon meyve ısıtabilir miyim?"
+    ],
+    "correctIndex": 0,
+    "explanation": "«fıstığa alerjim var» (-a kelishigi bilan), «bu tatlının yerine» (bu shirinlik o‘rniga), «yarım porsiyon meyve alabilir miyim?» (yarim porsiya meva olsam bo‘ladimi?).",
+    "explanationRu": "«fıstığa alerjim var» (дательный падеж), послелог «yerine» и вежливая просьба «alabilir miyim?» образуют единственно верную фразу.",
+    "explanations": [
+      "To‘g‘ri! Boshqaruv («fıstığa alerjim var»), «yerine» va muloyim «alabilir miyim?» to‘liq to‘g‘ri.",
+      "«fıstıktan alerji» va «tatlının eksik yarım bardak» grammatik hamda lug‘aviy jihatdan xato.",
+      "«hemen ver!» qo‘pol buyruq va «fıstıkta şikâyet» noto‘g‘ri ibora.",
+      "«bahşişim var», «yarım adisyon» va «meyve ısıtabilir miyim?» mantiqsiz."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "ikram",
+      "turkishMeaningUz": "restoran yoki mezbon hisobidan bepul tortiq / ziyofat",
+      "turkishMeaningRu": "бесплатное угощение (комплимент от заведения или хозяев)",
+      "uzbekLookalike": "ikrom",
+      "uzbekMeaning": "izzat-ikrom, hurmat-ehtirom (TR: saygı / hürmet)",
+      "exampleTr": "Gecikme için özür dileyip masamıza çay ve baklava ikram ettiler."
+    },
+    {
+      "turkish": "bardak",
+      "turkishMeaningUz": "stakan (suv, choy uchun idish)",
+      "turkishMeaningRu": "стакан",
+      "uzbekLookalike": "bardak (ruscha orqali)",
+      "uzbekMeaning": "tartibsizlik, alg‘ov-dalg‘ov (TR: dağınıklık / kargaşa)",
+      "exampleTr": "Affedersiniz, bu bardak tam temiz değil, yeni bir bardak alabilir miyim?"
+    }
+  ],
+  "coversAuditGaps": [
+    "Polite A2 complaint, mitigation (-mış softening + aorist/ability requests) and order modification in restaurants/lokantas",
+    "Food condition, cooking level, allergy/dietary restriction, and bill (adisyon) dispute vocabulary",
+    "Restaurant cultural false friends for Uzbek/Russian speakers (ikram ≠ saygı; bardak ≠ dağınıklık; tabak/fincan precision)"
+  ],
+  "culturalNoteUz": "Turkiyada ko‘pgina lokanta va restoranlarda taomdan keyin choy yoki kichik shirinlik «ikram» (bepul tortiq) sifatida keltiriladi. Xizmatdan mamnun qolsangiz, hisobning taxminan 5–10 foizi atrofida «bahşiş» qoldirish odat tusiga kirgan; muammo chiqqanda esa «Affedersiniz / Kusura bakmayın» bilan xotirjam murojaat qilish eng tez natija beradi.",
+  "culturalNoteRu": "Во многих ресторанах и локантах Турции чай или небольшой десерт после еды подают как «ikram» (комплимент от заведения). При хорошем обслуживании принято оставлять около 5–10% чаевых («bahşiş»), а любые замечания по заказу или «adisyon» лучше начинать спокойно с «Affedersiniz / Kusura bakmayın».",
+  "reviewStatus": "published"
+}

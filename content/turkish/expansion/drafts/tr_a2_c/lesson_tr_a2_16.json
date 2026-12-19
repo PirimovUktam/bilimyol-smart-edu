@@ -1,0 +1,1011 @@
+{
+  "id": "lesson_tr_a2_16",
+  "skillId": "skill_tr_grammar",
+  "skillDomain": "grammar",
+  "cefrLevel": "A2",
+  "estimatedMinutes": 22,
+  "episodeTitle": "16-qism · Metroda uchrashuv va ko‘makchilar kelishik boshqaruvi",
+  "title": "Ko‘makchilar va ularning kelishik boshqaruvi (gibi, kadar, göre, karşı, doğru, rağmen)",
+  "titleRu": "Послелоги и их падежное управление (gibi, kadar, göre, karşı, doğru, rağmen)",
+  "summary": "Turk tilidagi ko‘makchilarni kelishik boshqaruviga ko‘ra guruhlash: bosh/qaratqich (gibi, kadar, hakkında, yerine), jo‘nalish -a (göre, karşı, doğru, rağmen, kadar, ait), chiqish -dan (beri, dolayı, ötürü, başka, itibaren) hamda makon ko‘makchilari.",
+  "summaryRu": "Группировка турецких послелогов по падежному управлению: именительный/родительный (gibi, kadar, hakkında, yerine), дательный -a (göre, karşı, doğru, rağmen, kadar, ait), исходный -dan (beri, dolayı, ötürü, başka, itibaren) и пространственные послелоги.",
+  "canDoUz": "Shahar transporti, uchrashuv, vaqt, sabab va qiyoslash haqida gapirganda ko‘makchilarni (gibi, kadar, göre, karşı, doğru, rağmen, beri, dolayı, yerine) to‘g‘ri kelishik bilan bog‘lab qo‘llay olaman.",
+  "canDoRu": "Могу точно сочетать турецкие послелоги (gibi, kadar, göre, karşı, doğru, rağmen, beri, dolayı, yerine) с нужными падежами в диалогах о транспорте, встречах, времени, причинах и сравнениях.",
+  "sceneVisualId": "scene_city_metro",
+  "sceneVisualAltUz": "Yomg‘irli oqshomda shahar metro bekati oldida uchrashuv belgilayotgan do‘stlar.",
+  "sceneVisualAltRu": "Друзья договариваются о встрече перед станцией городского метро дождливым вечером.",
+  "hookUz": "Tasavvur qiling: Istanbulda yomg‘irli oqshom, tirbandlik sababli avtobus o‘rniga metroga mindingiz va bekat oldida do‘stingizni kutyapsiz. «Yomg‘irga qaramay», «tirbandlik tufayli», «menga ko‘ra», «sendek» iboralarida qaysi ko‘makchi qaysi kelishikni (-Ø / -in / -a / -dan) talab qilishini bir marta va umrbod tizimlashtiramiz!",
+  "hookRu": "Представьте дождливый вечер в Стамбуле: из-за пробок вы поехали на метро вместо автобуса и ждёте друга у станции. Раз и навсегда разберём, какой падеж (-Ø / -in / -a / -dan) требует каждый турецкий послелог!",
+  "dialogueAudioId": "audio_tr_a2_16",
+  "dialogueLines": [
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Alo Ahmet! Ben sabahtan beri kütüphanedeydim, şimdi metro istasyonunun önünde seni bekliyorum. Neredesin?",
+      "uz": "Alo Ahmet! Men ertalabdan beri kutubxonada edim, hozir metro bekati oldida seni kutyapman. Qayerdasan?",
+      "ru": "Алло, Ахмет! Я с утра была в библиотеке, сейчас жду тебя перед станцией метро. Ты где?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Merhaba Emel! Yoğun trafikten dolayı otobüs yerine metroya bindim, beş dakika içinde oradayım. Yağmur hâlâ devam ediyor mu?",
+      "uz": "Salom Emel! Qattiq tirbandlik sababli avtobus o‘rniga metroga mindim, besh daqiqa ichida u yerdaman. Yomg‘ir hali ham davom etyaptimi?",
+      "ru": "Привет, Эмель! Из-за сильных пробок я сел на метро вместо автобуса, буду через пять минут. Дождь всё ещё идёт?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Evet, şiddetli yağmura rağmen meydanın ortasında hâlâ çok insan var. Ben şemsiyemi açtım ama hava sonbahar gibi oldukça serin.",
+      "uz": "Ha, kuchli yomg‘irga qaramasdan maydon o‘rtasida hali ham odam ko‘p. Men soyabonimni ochdim, lekin havo kuz kabi ancha salqin.",
+      "ru": "Да, несмотря на сильный дождь, посреди площади всё ещё много людей. Я открыла зонт, но погода довольно прохладная, как осенью."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Hava durumuna göre akşama doğru yağmur dinecek. Benden başka biri gelecek mi, yoksa sadece ikimiz mi buluşuyoruz?",
+      "uz": "Ob-havo ma’lumotiga ko‘ra kechga yaqin yomg‘ir tinadi. Mendan boshqa yana kimdir keladimi yoki faqat ikkalamiz uchrashamizmi?",
+      "ru": "Согласно прогнозу погоды, ближе к вечеру дождь прекратится. Кто-нибудь кроме меня придёт, или мы встречаемся только вдвоём?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Yalnızca ikimiz değiliz, Zeynep de geliyor. Onun dersi saat altıya kadar sürüyormuş ama yine de bize katılacak; sadece biraz geç kalabilir.",
+      "uz": "Faqatgina ikkalamiz emasmiz, Zaynab ham kelyapti. Uning darsi soat oltigacha davom etar ekan, lekin baribir bizga qo‘shiladi; faqat biroz kechikishi mumkin.",
+      "ru": "Не только мы вдвоём, Зейнеп тоже идёт. Её пара, оказывается, длится до шести часов, но она всё равно к нам присоединится — просто может немного опоздать."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Anladım. İstasyonun hemen arkasında sakin bir kafe var, beklediğimizin aksine yağmurlu günlerde orası pek kalabalık olmuyor. Oraya doğru yürüyelim mi?",
+      "uz": "Tushundim. Bekatning shundoqqina orqasida tinch kafe bor, kutganimizning aksiga yomg‘irli kunlarda u yer unchalik gavjum bo‘lmaydi. O‘sha tomon yuraylikmi?",
+      "ru": "Понял. Сразу за станцией есть тихое кафе, вопреки ожиданиям в дождливые дни там не слишком людно. Пойдём в ту сторону?"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Harika fikir! Deniz kenarında oturmak için hava soğuk, tramvay durağının yakınındaki o sıcak kafe bana göre çok daha rahat.",
+      "uz": "Ajoyib fikr! Dengiz bo‘yida o‘tirish uchun havo sovuq, tramvay bekati yaqinidagi o‘sha issiq kafe menga ko‘ra ancha qulayroq.",
+      "ru": "Отличная идея! Для набережной слишком холодно, а то уютное кафе рядом с трамвайной остановкой, по-моему, гораздо комфортнее."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Kesinlikle! Üstelik bu kafedeki çalışanlar müşterilere karşı her zaman çok kibar davranıyor. Pazar günü haricinde her gün geç saate dek açıklar.",
+      "uz": "Albatta! Ustiga-ustak bu kafedagi xodimlar mijozlarga nisbatan har doim juda muloyim munosabatda bo‘lishadi. Yakshanba kunidan tashqari har kuni kechgacha ochiqlar.",
+      "ru": "Точно! К тому же сотрудники этого кафе всегда очень вежливо относятся к клиентам. Они открыты допоздна каждый день, кроме воскресенья."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Ne güzel! O zaman sen gelmeden önce ben yeni projemiz hakkında birkaç not çıkarayım. Çaydan başka sıcak bir içecek ister misin?",
+      "uz": "Qanday yaxshi! Unda sen kelishingdan oldin men yangi loyihamiz haqida bir nechta qayd yozib turay. Choydan boshqa biror issiq ichimlik xohlaysanmi?",
+      "ru": "Как здорово! Тогда до твоего прихода я сделаю пару заметок о нашем новом проекте. Хочешь какой-нибудь горячий напиток кроме чая?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Benim için bir ıhlamur harika olur! Metro neredeyse istasyona vardı, iki dakika sonra yanındayım; benim kadar sen de üşüdün herhâlde!",
+      "uz": "Men uchun bitta jo‘ka (ihlamur) choyi ajoyib bo‘ladi! Metro deyarli bekatga yetib keldi, ikki daqiqadan keyin yoningdaman; mendek sen ham sovqotgandirsan!",
+      "ru": "Для меня липовый чай будет идеально! Метро уже почти доехало до станции, через две минуты я буду рядом — ты, наверное, замёрзла так же, как и я!"
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_a2_16_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "easy",
+    "text": "Metro suhbatiga ko‘ra Ahmet nima uchun metroga mingan va do‘stlar qayerda o‘tirishga kelishishdi?",
+    "textRu": "Почему Ахмет поехал на метро и где друзья договорились посидеть согласно диалогу?",
+    "options": [
+      "Avtobus buzilgani uchun metroga mingan; ular dengiz bo‘yida o‘tirishga kelishishdi",
+      "Qattiq tirbandlik sababli avtobus o‘rniga metroga mingan; bekat orqasidagi va tramvay bekati yaqinidagi tinch kafega borishadi",
+      "Yomg‘ir tingani uchun metroga mingan; ular kutubxonaning ichida qolishga kelishishdi",
+      "Zaynab kutayotgani uchun metroga mingan; yakshanba kuni ochiq bo‘lgan restoranga borishadi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ahmet «Yoğun trafikten dolayı otobüs yerine metroya bindim» deydi, keyin esa «İstasyonun hemen arkasında / tramvay durağının yakınındaki o sıcak kafe» ga borishga kelishishadi.",
+    "explanationRu": "Ахмет поехал на метро из-за сильных пробок вместо автобуса, а посидеть друзья решили в тихом тёплом кафе за станцией рядом с трамвайной остановкой.",
+    "explanations": [
+      "Dengiz bo‘yi ob-havo sovuqligi sababli rad etilgan.",
+      "To‘g‘ri! «Yoğun trafikten dolayı otobüs yerine metroya bindim» va bekat orqasidagi kafe tanlangan.",
+      "Yomg‘ir hali davom etmoqda, Emel esa kutubxonadan chiqib bo‘lgan.",
+      "Kafe yakshanba kunidan tashqari («Pazar günü haricinde») ochiq."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Kelishik boshqaruvi xaritasi",
+      "badgeRu": "Карта падежного управления",
+      "title": "Ko‘makchilarning 3 asosiy kelishik guruhi (-Ø/-in · -a · -dan)",
+      "titleRu": "3 главные группы послелогов по падежам (-Ø/-in · -a · -dan)",
+      "turkishText": "yaz günü gibi · benim kadar  |  yağmura rağmen · bana göre  |  sabahtan beri · trafikten dolayı",
+      "pronunciation": "Har bir ko‘makchi o‘zidan oldingi so‘zga aniq kelishik tanlaydi!",
+      "uzExplanation": "Turk tilida ko‘makchilar o‘zidan oldin kelgan so‘zning kelishigini boshqaradi: 1) bosh/qaratqich kelishigi («gibi», «kadar» [qiyos], «hakkında», «yerine», «boyunca»); 2) jo‘nalish «-a/-e» («göre», «karşı», «doğru», «rağmen», «karşın», «kadar» [chegara], «dek», «ait»); 3) chiqish «-dan/-den» («beri», «dolayı», «ötürü», «başka», «itibaren»).",
+      "ruExplanation": "Послелоги управляют падежом предшествующего слова: 1) им./род. (gibi, kadar в сравнении, hakkında, yerine); 2) дат. -a/-e (göre, karşı, doğru, rağmen, kadar как предел, ait); 3) исх. -dan/-den (beri, dolayı, ötürü, başka, itibaren)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Jo‘nalish kelishigi · -(y)a / -(y)e",
+      "badgeRu": "Дательный падеж · -(y)a / -(y)e",
+      "title": "-a göre · -a karşı · -a doğru · -a rağmen · -a kadar · -a ait",
+      "titleRu": "-a göre · -a karşı · -a doğru · -a rağmen · -a kadar · -a ait",
+      "turkishText": "Bana göre · Müşterilere karşı · Sahile doğru · Yağmura rağmen · Saat altıya kadar · Kime ait?",
+      "pronunciation": "[ba-NA gö-RE · sa-hi-LE doo-RU · yaa-mu-RA RAA-men · al-tı-YA ka-DAR]",
+      "uzExplanation": "Bu oltita ko‘makchi DOIM jo‘nalish kelishigi «-(y)a/-(y)e» talab qiladi: «hava durumuna göre» (ma’lumotga ko‘ra), «öğrencilere karşı» (o‘quvchilarga nisbatan), «akşama doğru» (kechga yaqin), «yağmura rağmen / karşın» (yomg‘irga qaramay), «saat altıya kadar / sabaha dek» (oltigacha / tonggacha), «bana ait» (menga tegishli).",
+      "ruExplanation": "Все эти послелоги требуют дательного падежа -(y)a/-(y)e: hava durumuna göre (по прогнозу), müşterilere karşı (к клиентам), sahile doğru (к набережной), yağmura rağmen (несмотря на дождь), saat altıya kadar (до шести), bana ait (принадлежит мне)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Chiqish kelishigi · -dan / -den / -tan / -ten",
+      "badgeRu": "Исходный падеж · -dan / -den / -tan / -ten",
+      "title": "-dan beri · -dan dolayı · -dan ötürü · -dan başka · -dan itibaren",
+      "titleRu": "-dan beri · -dan dolayı · -dan ötürü · -dan başka · -dan itibaren",
+      "turkishText": "Eylülden beri · Trafikten dolayı · Sorunlardan ötürü · Çaydan başka · Pazartesiden itibaren",
+      "pronunciation": "[ey-lül-DEN be-Rİ · tra-fik-TEN do-la-YI · çay-DAN baş-KA · i-ti-BA-ren]",
+      "uzExplanation": "Vaqt boshlanishi («-dan beri» — beri, «-dan itibaren» — boshlab), sabab («-dan dolayı», «-dan ötürü» — tufayli/sababli) va istisno («-dan başka» — boshqa/tashqari) ko‘makchilari DOIM chiqish kelishigi «-dan/-tan» bilan keladi. Jarangsiz tovushdan keyin d → t: «trafikten dolayı», «sabahtan beri»!",
+      "ruExplanation": "Начало времени (-dan beri, -dan itibaren), причина (-dan dolayı, -dan ötürü) и исключение (-dan başka) всегда требуют исходного падежа -dan/-tan. После глухих согласных d переходит в t: trafikten dolayı, sabahtan beri."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Makon va urg‘u so‘zlari",
+      "badgeRu": "Пространственные ориентиры и частицы",
+      "title": "önünde · arkasında · etrafında · yakınında · ortasında · kenarında",
+      "titleRu": "önünde · arkasında · etrafında · yakınında · ortasında · kenarında",
+      "turkishText": "İstasyonun önünde · Okulun arkasında · Gölün etrafında · Meydanın ortasında · Deniz kenarında · Sadece / Yalnızca / Bile",
+      "pronunciation": "[ö-nün-DE · ar-ka-sın-DA · et-ra-fın-DA · ya-kı-nın-DA · or-ta-sın-DA]",
+      "uzExplanation": "Makon ko‘makchilari ko‘pincha izofa bilan keladi: «metro istasyonunun önünde» (bekat oldida), «durağın yakınında» (bekat yaqinida), «şehir gürültüsünün uzağında» (shovqindan uzoqda), «proje üzerinde» (loyiha ustida). Cheklov va urg‘u uchun: «sadece / yalnızca» (faqat), «bile» (hatto), «yerine» (o‘rniga), «dışında / haricinde» (tashqari).",
+      "ruExplanation": "Пространственные послелоги строятся по изафету: istasyonun önünde (перед станцией), durağın yakınında (рядом с остановкой), meydanın ortasında (посреди площади). Ограничители: sadece / yalnızca (только), bile (даже), yerine (вместо)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Olmosh va sabab tuzog‘i",
+      "badgeRu": "Узбекский ↔ Турецкий · Ловушка местоимений и причины",
+      "title": "«benim gibi / senin kadar» va «trafikten dolayı»!",
+      "titleRu": "«benim gibi / senin kadar» и «trafikten dolayı»!",
+      "turkishText": "Benim gibi · Senin kadar · Onun hakkında · Trafikten dolayı · Yağmura rağmen",
+      "pronunciation": "Shaxs olmoshi + -in + gibi/kadar/için  |  Ot + -dan + dolayı!",
+      "uzExplanation": "O‘zbekchada «men kabi / sen qadar / tirbandlik sababli» so‘zlariga qo‘shimcha qo‘shilmaydi. Turkchada esa: 1) «gibi», «kadar», «için», «hakkında» oldidan shaxs olmoshlari qaratqich kelishigini oladi: «benim gibi», «senin kadar», «bizim için» (faqat «onlar gibi» o‘zgarmaydi); 2) «dolayı» oldidan albatta «-dan/-tan», «rağmen» oldidan «-a/-e» shart!",
+      "ruExplanation": "Перед gibi, kadar, için, hakkında личные местоимения (кроме onlar) принимают родительный падеж: benim gibi, senin kadar, onun hakkında. А перед dolayı обязательно -dan/-tan (trafikten dolayı), перед rağmen — -a/-e (yağmura rağmen).",
+      "wrongUzbekTransfer": "Ben gibi herkes trafik dolayı geç kaldı ve yağmur rağmen bekledi. (❌)",
+      "naturalTurkish": "Benim gibi herkes trafikten dolayı geç kaldı ve yağmura rağmen bekledi."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Eng ko‘p uchraydigan tuzoq!",
+      "badgeRu": "Ложный друг · «bile» — это НЕ «с»!",
+      "title": "bile ≠ bilan! (bile = hatto · bilan = ile / -(y)la)",
+      "titleRu": "bile — это «даже», а НЕ узб. «bilan» («с» = ile / -(y)la)!",
+      "turkishText": "bile  |  ile / -(y)la  |  arkadaşımla  |  o bile",
+      "pronunciation": "[bi-LE = hatto · i-LE / -la = bilan]",
+      "uzExplanation": "O‘zbek tilidagi «bilan» so‘ziga o‘xshagani uchun o‘quvchilar tez-tez «arkadaşım bile» deb xato qilishadi. Turk tilida «bile» — «hatto» degani («O bile vaktinde geldi» — Hatto u ham o‘z vaqtida keldi)! O‘zbekcha «bilan» uchun doim «ile» yoki «-(y)la/-(y)le» ishlating: «arkadaşımla», «metro ile»!",
+      "ruExplanation": "Из-за созвучия с узбекским «bilan» ученики путают «bile» с «ile». В турецком «bile» значит «даже» («Ben bile şaşırdım»), а «с / вместе с» передаётся через «ile / -(y)la»: «arkadaşımla».",
+      "wrongUzbekTransfer": "Arkadaşım bile metro istasyonuna yürüdüm. (❌ Do‘stim bilan yurdim?!)",
+      "naturalTurkish": "Arkadaşımla metro istasyonuna yürüdüm; yağmura rağmen o bile çok hızlıydı."
+    }
+  ],
+  "grammarLab": {
+    "title": "Makon ko‘makchisi zanjiri: yakın → yakını → yakınında → yakınındaki",
+    "titleRu": "Цепочка пространственного послелога: yakın → yakını → yakınında → yakınındaki",
+    "root": "yakın",
+    "rootMeaningUz": "yaqin",
+    "rootMeaningRu": "близкий",
+    "harmonyType": "4-way",
+    "chain": [
+      {
+        "suffix": "-ı",
+        "surfaceForm": "yakını",
+        "triggerVowel": "ı (kalın, düz)",
+        "ruleNoteUz": "Qalin «ı» dan keyin 3-shaxs egalik qo‘shimchasi «-ı» qo‘shilib izofa asosini yasaydi (durağın yakını).",
+        "ruleNoteRu": "После твёрдой «ı» добавляется притяжательный аффикс 3-го лица «-ı» (durağın yakını).",
+        "meaningUz": "uning yaqini",
+        "meaningRu": "близость чего-л."
+      },
+      {
+        "suffix": "-nda",
+        "surfaceForm": "yakınında",
+        "triggerVowel": "ı (kalın) + n (ulovchi)",
+        "ruleNoteUz": "3-shaxs egalikdan keyin «n» ulovchi undoshi va o‘rin-payt «-da» qo‘shiladi: durağın yakınında.",
+        "ruleNoteRu": "После 3-го лица принадлежности вставляется буферная «n» и местный падеж «-da»: yakınında.",
+        "meaningUz": "yaqinida",
+        "meaningRu": "рядом с, вблизи"
+      },
+      {
+        "suffix": "-ki",
+        "surfaceForm": "yakınındaki",
+        "triggerVowel": "o‘zgarmas (-ki)",
+        "ruleNoteUz": "Sifat yasovchi «-ki» unli uyg‘unligiga bo‘ysunmaydi: durağın yakınındaki kafe (bekat yaqinidagi kafe).",
+        "ruleNoteRu": "Аффикс «-ki» неизменяем и образует определение: durağın yakınındaki kafe.",
+        "meaningUz": "yaqinidagi",
+        "meaningRu": "находящийся рядом с"
+      }
+    ],
+    "challengePromptUz": "«Kuchli yomg‘irga qaramasdan metro bekatiga vaqtida yetib keldik» gapida «rağmen» qaysi kelishikni talab qiladi?",
+    "challengePromptRu": "Какой падеж требует послелог «rağmen» во фразе «Несмотря на сильный дождь...»?",
+    "challengeStem": "Şiddetli yağmur___ rağmen metro durağına vaktinde yetiştik.",
+    "challengeOptions": ["dan", "a", "da", "ı"],
+    "correctOptionIndex": 1,
+    "explanationUz": "«rağmen» va «karşın» ko‘makchilari doim jo‘nalish kelishigi -(y)a/-(y)e bilan keladi: «yağmura rağmen».",
+    "explanationRu": "Послелоги «rağmen» и «karşın» всегда требуют дательного падежа -(y)a/-(y)e: «yağmura rağmen»."
+  },
+  "speaking": {
+    "scenario": "Metro bekati atrofida uchrashuv joyi va ob-havo haqida kelishish",
+    "scenarioRu": "Договорённость о месте встречи у метро с учётом погоды и пробок",
+    "targetPhrase": "Yoğun trafikten dolayı otobüs yerine metroya bindim; yağmura rağmen saat beşe kadar istasyonun önünde olacağım.",
+    "pronunciationGuide": "[yo-UN tra-fik-TEN do-la-YI o-to-BÜS ye-ri-NE met-ro-YA bin-DİM · yaa-mu-RA RAA-men sa-AT be-ŞE ka-DAR is-tas-yo-NUN ö-nün-DE o-la-CA-ım]",
+    "meaningUz": "Qattiq tirbandlik sababli avtobus o‘rniga metroga mindim; yomg‘irga qaramasdan soat beshgacha bekat oldida bo‘laman.",
+    "meaningRu": "Из-за сильных пробок я сел на метро вместо автобуса; несмотря на дождь, до пяти часов буду перед станцией.",
+    "roleplayPromptTr": "Merhaba! Trafik bugün çok yoğun, sen nasıl geliyorsun? Saat kaçta ve tam olarak nerede buluşalım?",
+    "roleplayPromptUz": "Salom! Bugun tirbandlik juda kuchli, sen qanday kelyapsan? Soat nechada va aynan qayerda uchrashaylik?",
+    "roleplayPromptRu": "Привет! Сегодня сильные пробки, как ты добираешься? Во сколько и где именно встретимся?",
+    "modelReplies": [
+      "Merhaba! Trafikten dolayı otobüs yerine tramvaya bindim. Saat altıya doğru meydanın ortasında, büyük ağacın yakınında buluşalım.",
+      "Selam! Yağmura rağmen metro ile çok hızlı geliyorum. İstasyonun arkasındaki kafede saat beşe kadar seni bekleyebilirim."
+    ],
+    "tipsUz": [
+      "«rağmen» so‘zida «ğ» unlini biroz cho‘zadi va urg‘u birinchi bo‘g‘inda turadi [RA:-men]; oldingi so‘zning «-a/-e» qo‘shimchasini aniq ayting («yağmura rağmen»).",
+      "«dolayı» oldidan jarangsiz tovushlarga e’tibor bering: «trafikten dolayı», «soğuktan dolayı»."
+    ],
+    "tipsRu": [
+      "В слове «rağmen» буква «ğ» слегка удлиняет гласную, а ударение падает на первый слог [РАА-мен]; чётко произносите дательный падеж перед ним («yağmura rağmen»).",
+      "Следите за оглушением перед «dolayı»: «trafikten dolayı», «soğuktan dolayı»."
+    ]
+  },
+  "reading": {
+    "title": "Istanbulda metro bilan har kunlik yo‘l",
+    "titleRu": "Ежедневные поездки на метро в Стамбуле",
+    "passageTr": "Geçen eylülden beri İstanbul'da yaşıyorum ve her gün işe gitmek için otobüs yerine metroyu tercih ediyorum. Bana göre büyük bir şehirde metro, yoğun trafikten dolayı en hızlı ve en rahat ulaşım aracı. Geçen pazartesi gününden itibaren yeni bir ofiste çalışmaya başladım. Yeni ofisimiz şehir merkezinin biraz uzağında ama metro istasyonunun çok yakınında bulunuyor. Sabahları saat sekize doğru evden çıkıyorum ve yirmi dakika içinde durağa varıyorum. Geçen salı sabahı şiddetli yağmura rağmen işe vaktinde yetiştim. Beklediğimin aksine vagonlar o sabah pek kalabalık değildi, hatta oturacak yer bile buldum! Yolculuk boyunca pencereden dışarıyı izledim ve yeni projemiz üzerinde düşündüm. Öğle tatilinde iş arkadaşlarımla ofisin arkasındaki parkın etrafında kısa bir yürüyüş yaptık. Parkın ortasında yaşlı bir çınar ağacı, kenarında ise küçük bir çay bahçesi vardı. Hava durumuna göre hafta sonu güneşli olacak; o zaman deniz kenarında uzun bir yürüyüş yapacağız ve akşam altıya kadar dinleneceğiz.",
+    "question": {
+      "id": "q_tr_a2_16_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "easy",
+      "text": "Matnga ko‘ra muallif nima uchun avtobus o‘rniga metroni afzal ko‘radi va yangi ofisi qayerda joylashgan?",
+      "textRu": "Почему автор предпочитает метро автобусу и где находится его новый офис?",
+      "options": [
+        "Metro bepul bo‘lgani uchun; ofis dengiz qirg‘og‘ining o‘rtasida joylashgan",
+        "Kuchli tirbandlik sababli metro eng tez va qulay vosita; ofis markazdan biroz uzoqda, lekin metro bekatining juda yaqinida",
+        "Ofis yonida avtobus yurmagani uchun; ofis shahar markazining qoq o‘rtasida joylashgan",
+        "Havo sovuq bo‘lgani uchun; ofis kichik choy bog‘ining ichida joylashgan"
+      ],
+      "correctIndex": 1,
+      "explanation": "Matnda «yoğun trafikten dolayı en hızlı ve en rahat ulaşım aracı» va «şehir merkezinin biraz uzağında ama metro istasyonunun çok yakınında bulunuyor» deyilgan.",
+      "explanationRu": "Из-за плотного трафика метро быстрее и удобнее, а новый офис расположен чуть вдали от центра, но совсем рядом со станцией метро.",
+      "explanations": [
+        "Metro bepul ekani aytilmagan, dengiz bo‘yiga esa dam olish kuni borishmoqchi.",
+        "To‘g‘ri! Tirbandlik sababli metro qulay, ofis esa markazdan biroz uzoqroqda va metro bekatiga juda yaqin.",
+        "Ofis shahar markazidan biroz uzoqroqda («şehir merkezinin biraz uzağında»).",
+        "Choy bog‘i ofis orqasidagi bog‘ning chetida joylashgan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_a2_16_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "easy",
+        "text": "O‘tgan seshanba kuni ertalab muallif kutganining aksiga nima yuz berdi?",
+        "textRu": "Что произошло вопреки ожиданиям автора утром в прошлый вторник?",
+        "options": [
+          "Yomg‘ir sababli metro to‘xtab qoldi va u ishga kechikdi",
+          "Vagonlar unchalik gavjum emas edi, hatto o‘tirishga joy ham topdi",
+          "Barcha do‘stlari bilan tasodifan bitta vagonda uchrashib qoldi",
+          "Tushlikda bog‘ yopiq bo‘lgani uchun ofisda qolishdi"
+        ],
+        "correctIndex": 1,
+        "explanation": "Matnda «Beklediğimin aksine vagonlar o sabah pek kalabalık değildi, hatta oturacak yer bile buldum!» deyilgan.",
+        "explanationRu": "Вопреки ожиданиям вагоны не были переполнены, и автор даже нашёл сидячее место («oturacak yer bile buldum»).",
+        "explanations": [
+          "Aksincha, u kuchli yomg‘irga qaramasdan ishga o‘z vaqtida yetib borgan.",
+          "To‘g‘ri! «Beklediğimin aksine» vagonlar tinch edi va hatto o‘tiradigan joy ham topilgan.",
+          "Vagonda do‘stlar bilan uchrashish haqida gap yo‘q; hamkasblar bilan tushlikda bog‘da yurishgan.",
+          "Tushlikda ofis orqasidagi bog‘ atrofida bemalol sayr qilishgan."
+        ]
+      },
+      {
+        "id": "q_tr_a2_16_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Ob-havo ma’lumotiga ko‘ra dam olish kuni havo qanday bo‘ladi va ular nima qilishni rejalashtirishgan?",
+        "textRu": "Какая погода ожидается на выходных по прогнозу и что они планируют сделать?",
+        "options": [
+          "Yomg‘irli bo‘ladi; ular butun kun uyda kitob o‘qishadi",
+          "Quyoshli bo‘ladi; dengiz bo‘yida uzoq sayr qilib, kech soat oltigacha dam olishadi",
+          "Salqin va shamolli bo‘ladi; ofis orqasidagi choy bog‘iga borishadi",
+          "Qor yog‘adi; shahar tashqarisiga avtobusda ketishadi"
+        ],
+        "correctIndex": 1,
+        "explanation": "Matn oxirida «Hava durumuna göre hafta sonu güneşli olacak; o zaman deniz kenarında uzun bir yürüyüş yapacağız ve akşam altıya kadar dinleneceğiz» deyilgan.",
+        "explanationRu": "По прогнозу выходные будут солнечными; они собираются долго гулять у моря и отдыхать до шести вечера.",
+        "explanations": [
+          "Matnda dam olish kuni quyoshli («güneşli») bo‘lishi aytilgan.",
+          "To‘g‘ri! Dengiz bo‘yida uzoq sayr va kech soat oltigacha dam olish rejalashtirilgan.",
+          "Ofis orqasidagi bog‘ga ular ish kuni tushlikda chiqishgan.",
+          "Qor va shahar tashqarisi haqida matnda ma’lumot yo‘q."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_a2_16_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "easy",
+      "text": "So‘zlarni to‘g‘ri turkcha tartibda joylashtiring («Kuchli yomg‘irga qaramasdan konsertga o‘z vaqtida yetib keldik»):",
+      "textRu": "Расставьте слова в правильном турецком порядке («Несмотря на сильный дождь, мы успели на концерт вовремя»):",
+      "orderedTokens": ["Şiddetli", "yağmura", "rağmen", "konsere", "vaktinde", "yetiştik"],
+      "acceptedAnswers": [
+        "Şiddetli yağmura rağmen konsere vaktinde yetiştik",
+        "Şiddetli yağmura rağmen konsere vaktinde yetiştik."
+      ],
+      "explanation": "Ko‘makchili birikma «Şiddetli yağmura rağmen» gap boshida, keyin yo‘nalish «konsere», ravish «vaktinde» va fe’l «yetiştik» gap oxirida turadi.",
+      "explanationRu": "Послеложная группа «Şiddetli yağmura rağmen» стоит в начале, а сказуемое «yetiştik» — в самом конце.",
+      "wrongFeedback": "Avval «Şiddetli yağmura rağmen» (kuchli yomg‘irga qaramasdan), oxirida esa «yetiştik» fe’li keladi.",
+      "wrongFeedbackRu": "Начните с «Şiddetli yağmura rağmen», а глагол «yetiştik» поставьте в конец."
+    },
+    "freePrompt": {
+      "id": "q_tr_a2_16_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 50,
+      "text": "Har kuni ishga, universitetga yoki kursga qanday borishingiz haqida kamida 50 so‘zlik turkcha matn yozing. Kamida 6 ta ko‘makchini (gibi, kadar, göre, karşı, doğru, rağmen, beri, dolayı, yerine, boyunca, önünde, yakınında, arkasında) to‘g‘ri kelishik bilan ishlating.",
+      "textRu": "Напишите текст на турецком (не короче 50 слов) о вашей ежедневной дороге на работу или учёбу. Используйте минимум 6 послелогов урока с правильными падежами.",
+      "contextSnippet": "Yordamchi qoliplar: Bana göre ... | Yoğun trafikten dolayı ... yerine ... | Geçen aydan beri ... | Kötü havaya rağmen ... | Saat ... kadar ...",
+      "sampleResponse": "Benim için şehir içinde en pratik ulaşım aracı metro çünkü yoğun trafikten dolayı otobüsler çok yavaş ilerliyor. Geçen aydan beri işe otobüs yerine metro ile gidiyorum. Evimiz metro istasyonunun çok yakınında, parkın hemen arkasında bulunuyor. Sabahları saat sekize doğru evden çıkıyorum ve kötü havaya rağmen ofise vaktinde yetişiyorum. Bana göre metro yolculuğu çok rahat; yolculuk boyunca kitap okuyorum veya kulaklıkla müzik dinliyorum. Akşam saat altıya kadar çalışıp aynı yoldan eve dönüyorum.",
+      "rubricCriteria": [
+        {
+          "id": "a2_16_w_c1",
+          "labelUz": "Kamida 50 ta turkcha so‘z hamda kamida 6 ta dars ko‘makchisi qo‘llangan",
+          "labelRu": "Минимум 50 турецких слов и не менее 6 целевых послелогов урока"
+        },
+        {
+          "id": "a2_16_w_c2",
+          "labelUz": "Kelishik boshqaruvi to‘g‘ri: -a göre / -a doğru / -a rağmen / -a kadar hamda -dan beri / -dan dolayı",
+          "labelRu": "Верное падежное управление: -a göre / -a doğru / -a rağmen / -a kadar и -dan beri / -dan dolayı"
+        },
+        {
+          "id": "a2_16_w_c3",
+          "labelUz": "Shaxs olmoshi + gibi/kadar/için qaratqichda (benim için/gibi) va «bile» (hatto) «ile» (bilan) bilan adashtirilmagan",
+          "labelRu": "Местоимения с için/gibi/kadar в родительном падеже, и «bile» не перепутано с «ile»"
+        }
+      ],
+      "explanation": "Namunaviy matn 71 so‘zdan iborat bo‘lib, barcha talablarni bajaradi: benim için, yoğun trafikten dolayı, geçen aydan beri, otobüs yerine, istasyonunun yakınında, parkın arkasında, saat sekize doğru, kötü havaya rağmen, bana göre, yolculuk boyunca, saat altıya kadar.",
+      "explanationRu": "Образец состоит из 71 слова и демонстрирует все три группы падежного управления послелогов."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_a2_16_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "O‘zbek talaba «Mendek hamma tirbandlik sababli kechikdi, lekin yomg‘irga qaramasdan konsertga yetib keldik» gapida ko‘makchilarning kelishik boshqaruvida xato qildi. To‘g‘ri turkcha gapni tanlang:",
+      "textRu": "Ученик ошибся в падежном управлении послелогов gibi, dolayı и rağmen. Выберите правильный турецкий вариант:",
+      "sentenceWithError": "Ben gibi herkes trafik dolayı geç kaldı ama yağmur rağmen konsere yetiştik.",
+      "options": [
+        "Benim gibi herkes trafikten dolayı geç kaldı ama yağmura rağmen konsere yetiştik.",
+        "Ben gibi herkes trafikten dolayı geç kaldı ama yağmurdan rağmen konsere yetiştik.",
+        "Benim gibi herkes trafiğe dolayı geç kaldı ama yağmura rağmen konsere yetiştik.",
+        "Bana gibi herkes trafik dolayı geç kaldı ama yağmurda rağmen konsere yetiştik."
+      ],
+      "correctIndex": 0,
+      "explanation": "«gibi» oldidan shaxs olmoshi qaratqich oladi («benim gibi»), «dolayı» chiqish kelishigi bilan («trafikten dolayı»), «rağmen» esa jo‘nalish kelishigi bilan («yağmura rağmen») keladi.",
+      "explanationRu": "Перед «gibi» местоимение стоит в род. п. («benim gibi»), перед «dolayı» нужен исх. п. («trafikten dolayı»), а перед «rağmen» — дат. п. («yağmura rağmen»).",
+      "explanations": [
+        "To‘g‘ri! Har uchala ko‘makchi (benim gibi, trafikten dolayı, yağmura rağmen) o‘z kelishigini olgan.",
+        "«Ben gibi» da qaratqich yetishmaydi, «rağmen» esa «-dan» emas, «-a» oladi.",
+        "«dolayı» jo‘nalish («trafiğe») emas, chiqish kelishigi («trafikten») talab qiladi.",
+        "«Bana gibi», «trafik dolayı» va «yağmurda rağmen» — uchalasi ham kelishik xatosi."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_a2_16_001",
+      "lemma": "gibi",
+      "pos": "edat",
+      "uz": "kabi, singari, -dek",
+      "ru": "как, словно, подобно",
+      "exampleTr": "Hava bugün yaz günü gibi çok sıcak ve açık.",
+      "exampleUz": "Bugun havo yoz kunidek juda issiq va ochiq.",
+      "exampleRu": "Сегодня погода очень тёплая и ясная, словно в летний день.",
+      "topic": "Ko‘makchilar va ularning kelishik boshqaruvi",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_16_002",
+      "lemma": "kadar",
+      "pos": "edat",
+      "uz": "qadar, -gacha; -chalik",
+      "ru": "до (с дат. п.); настолько же, сколько",
+      "exampleTr": "Akşam saat altıya kadar kütüphanede ders çalıştım.",
+      "exampleUz": "Kechqurun soat oltigacha kutubxonada dars qildim.",
+      "exampleRu": "До шести часов вечера я занимался в библиотеке.",
+      "topic": "Ko‘makchilar va ularning kelishik boshqaruvi",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_16_003",
+      "lemma": "göre",
+      "pos": "edat",
+      "uz": "ko‘ra, binoan, nisbatan (-a bilan)",
+      "ru": "по, согласно, по сравнению с (с дат. п.)",
+      "exampleTr": "Hava durumuna göre yarın öğleden sonra yağmur yağacak.",
+      "exampleUz": "Ob-havo ma’lumotiga ko‘ra ertaga tushdan keyin yomg‘ir yog‘adi.",
+      "exampleRu": "Согласно прогнозу погоды, завтра после обеда пойдёт дождь.",
+      "topic": "Ko‘makchilar va ularning kelishik boshqaruvi",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_16_004",
+      "lemma": "karşı",
+      "pos": "edat",
+      "uz": "qarshi, nisbatan, yaqin (-a bilan)",
+      "ru": "против, по отношению к, ближе к (с дат. п.)",
+      "exampleTr": "Öğretmenimiz tüm öğrencilere karşı çok sabırlı davranıyor.",
+      "exampleUz": "O‘qituvchimiz barcha o‘quvchilarga nisbatan juda sabrli munosabatda bo‘ladi.",
+      "exampleRu": "Наш преподаватель очень терпеливо относится ко всем ученикам.",
+      "topic": "Ko‘makchilar va ularning kelishik boshqaruvi",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_16_005",
+      "lemma": "doğru",
+      "pos": "edat",
+      "uz": "tomon, qarab; yaqin (-a bilan)",
+      "ru": "по направлению к, к (с дат. п.)",
+      "exampleTr": "Akşamüstü sahile doğru uzun bir yürüyüş yaptık.",
+      "exampleUz": "Kechki payt sohil tomon uzoq sayr qildik.",
+      "exampleRu": "К вечеру мы совершили долгую прогулку в сторону набережной.",
+      "topic": "Ko‘makchilar va ularning kelishik boshqaruvi",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_16_006",
+      "lemma": "rağmen",
+      "pos": "edat",
+      "uz": "qaramasdan, qaramay (-a bilan)",
+      "ru": "несмотря на, вопреки (с дат. п.)",
+      "exampleTr": "Şiddetli yağmura rağmen konsere vaktinde yetiştik.",
+      "exampleUz": "Kuchli yomg‘irga qaramasdan konsertga o‘z vaqtida yetib keldik.",
+      "exampleRu": "Несмотря на сильный дождь, мы успели на концерт вовремя.",
+      "topic": "Ko‘makchilar va ularning kelishik boshqaruvi",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_16_007",
+      "lemma": "karşın",
+      "pos": "edat",
+      "uz": "qaramay, qaramasdan (-a bilan)",
+      "ru": "несмотря на, вопреки (с дат. п.)",
+      "exampleTr": "Tüm yorgunluğuna karşın misafirleri güler yüzle karşıladı.",
+      "exampleUz": "Butun charchog‘iga qaramay mehmonlarni ochiq chehra bilan kutib oldi.",
+      "exampleRu": "Несмотря на всю свою усталость, он приветливо встретил гостей.",
+      "topic": "Ko‘makchilar va ularning kelishik boshqaruvi",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_16_008",
+      "lemma": "beri",
+      "pos": "edat",
+      "uz": "beri, buyon (-dan bilan)",
+      "ru": "с тех пор как, начиная с (с исх. п.)",
+      "exampleTr": "Geçen eylülden beri bu mahallede oturuyoruz.",
+      "exampleUz": "O‘tgan sentabrdan beri shu mahallada yashaymiz.",
+      "exampleRu": "С прошлого сентября мы живём в этом районе.",
+      "topic": "Ko‘makchilar va ularning kelishik boshqaruvi",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_16_009",
+      "lemma": "dolayı",
+      "pos": "edat",
+      "uz": "tufayli, sababli (-dan bilan)",
+      "ru": "из-за, вследствие, по причине (с исх. п.)",
+      "exampleTr": "Yoğun trafikten dolayı toplantıya on dakika geç kaldım.",
+      "exampleUz": "Tirbandlik sababli yig‘ilishga o‘n daqiqa kechikdim.",
+      "exampleRu": "Из-за плотного движения я опоздал на встречу на десять минут.",
+      "topic": "Ko‘makchilar va ularning kelishik boshqaruvi",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_16_010",
+      "lemma": "ötürü",
+      "pos": "edat",
+      "uz": "sababli, bois (-dan bilan)",
+      "ru": "из-за, по причине (с исх. п.)",
+      "exampleTr": "Sağlık sorunlarından ötürü bu haftaki geziye katılamadı.",
+      "exampleUz": "Sog‘lig‘idagi muammolar sababli bu haftagi sayohatga qatnasha olmadi.",
+      "exampleRu": "Из-за проблем со здоровьем он не смог принять участие в поездке на этой неделе.",
+      "topic": "Ko‘makchilar va ularning kelishik boshqaruvi",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_16_011",
+      "lemma": "başka",
+      "pos": "edat",
+      "uz": "boshqa, tashqari (-dan bilan)",
+      "ru": "кроме, помимо (с исх. п.)",
+      "exampleTr": "Çaydan başka sıcak bir içecek ister misiniz?",
+      "exampleUz": "Choydan boshqa biror issiq ichimlik xohlaysizmi?",
+      "exampleRu": "Хотите какой-нибудь горячий напиток кроме чая?",
+      "topic": "Ko‘makchilar va ularning kelishik boshqaruvi",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_16_012",
+      "lemma": "itibaren",
+      "pos": "edat",
+      "uz": "boshlab, e’tiboran (-dan bilan)",
+      "ru": "начиная с (с исх. п.)",
+      "exampleTr": "Pazartesi gününden itibaren yeni ders programımız başlıyor.",
+      "exampleUz": "Dushanba kunidan boshlab yangi dars jadvalimiz boshlanadi.",
+      "exampleRu": "Начиная с понедельника действует наше новое расписание занятий.",
+      "topic": "Ko‘makchilar va ularning kelishik boshqaruvi",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_16_013",
+      "lemma": "ait",
+      "pos": "edat",
+      "uz": "tegishli, oid (-a bilan)",
+      "ru": "принадлежащий, относящийся к (с дат. п.)",
+      "exampleTr": "Masanın üzerindeki siyah defter kime ait?",
+      "exampleUz": "Stol ustidagi qora daftar kimga tegishli?",
+      "exampleRu": "Кому принадлежит чёрная тетрадь на столе?",
+      "topic": "Ko‘makchilar va ularning kelishik boshqaruvi",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_16_014",
+      "lemma": "dek",
+      "pos": "edat",
+      "uz": "-gacha, qadar (-a bilan)",
+      "ru": "до, вплоть до (с дат. п.)",
+      "exampleTr": "Sabaha dek yağan kar bütün yolları kapladı.",
+      "exampleUz": "Tonggacha yog‘gan qor barcha yo‘llarni qopladi.",
+      "exampleRu": "Снег, шедший до самого утра, покрыл все дороги.",
+      "topic": "Ko‘makchilar va ularning kelishik boshqaruvi",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_16_015",
+      "lemma": "üzere",
+      "pos": "edat",
+      "uz": "sharti bilan; maqsadida; arafasida",
+      "ru": "с целью, при условии; вот-вот",
+      "exampleTr": "Yarın geri getirmek üzere kitabını ödünç alabilir miyim?",
+      "exampleUz": "Ertaga qaytarib berish sharti bilan kitobingni olib tursam bo‘ladimi?",
+      "exampleRu": "Могу я одолжить твою книгу с условием вернуть завтра?",
+      "topic": "Ko‘makchilar va ularning kelishik boshqaruvi",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_16_016",
+      "lemma": "hakkında",
+      "pos": "edat",
+      "uz": "haqida, to‘g‘risida",
+      "ru": "о, об, насчёт, относительно",
+      "exampleTr": "Türk mutfağı hakkında çok ilginç bir belgesel izledim.",
+      "exampleUz": "Turk oshxonasi haqida juda qiziqarli hujjatli film tomosha qildim.",
+      "exampleRu": "Я посмотрел очень интересный документальный фильм о турецкой кухне.",
+      "topic": "Ko‘makchilar va ularning kelishik boshqaruvi",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_16_017",
+      "lemma": "boyunca",
+      "pos": "edat",
+      "uz": "davomida, bo‘ylab",
+      "ru": "в течение, на протяжении, вдоль",
+      "exampleTr": "Yolculuk boyunca pencereden yeşil dağları seyrettik.",
+      "exampleUz": "Sayohat davomida derazadan yashil tog‘larni tomosha qildik.",
+      "exampleRu": "На протяжении всей поездки мы любовались зелёными горами из окна.",
+      "topic": "Ko‘makchilar va ularning kelishik boshqaruvi",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_16_018",
+      "lemma": "dışında",
+      "pos": "edat",
+      "uz": "tashqarisida; bundan tashqari",
+      "ru": "вне, за пределами; кроме",
+      "exampleTr": "Hafta sonu şehir dışında küçük bir köye gittik.",
+      "exampleUz": "Dam olish kuni shahar tashqarisidagi kichik bir qishloqqa bordik.",
+      "exampleRu": "На выходных мы поехали в небольшую деревню за городом.",
+      "topic": "Ko‘makchilar va ularning kelishik boshqaruvi",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_16_019",
+      "lemma": "haricinde",
+      "pos": "edat",
+      "uz": "tashqari, istisno qilganda",
+      "ru": "за исключением, помимо",
+      "exampleTr": "Pazar günü haricinde her gün sabah dokuzda açığız.",
+      "exampleUz": "Yakshanba kunidan tashqari har kuni ertalab soat to‘qqizda ochiqmiz.",
+      "exampleRu": "Мы открыты каждый день в девять утра, за исключением воскресенья.",
+      "topic": "Ko‘makchilar va ularning kelishik boshqaruvi",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_16_020",
+      "lemma": "yerine",
+      "pos": "edat",
+      "uz": "o‘rniga",
+      "ru": "вместо",
+      "exampleTr": "Bugün kahve yerine taze sıkılmış portakal suyu içtim.",
+      "exampleUz": "Bugun qahva o‘rniga yangi siqilgan apelsin sharbati ichdim.",
+      "exampleRu": "Сегодня вместо кофе я выпил свежевыжатый апельсиновый сок.",
+      "topic": "Ko‘makchilar va ularning kelishik boshqaruvi",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_16_021",
+      "lemma": "aksine",
+      "pos": "edat",
+      "uz": "aksincha, teskarisiga (-in bilan)",
+      "ru": "вопреки, в отличие от, наоборот",
+      "exampleTr": "Beklediğimizin aksine sınav soruları oldukça anlaşılırdı.",
+      "exampleUz": "Kutganimizning aksiga imtihon savollari ancha tushunarli edi.",
+      "exampleRu": "Вопреки нашим ожиданиям экзаменационные вопросы были вполне понятными.",
+      "topic": "Ko‘makchilar va ularning kelishik boshqaruvi",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_16_022",
+      "lemma": "tarafından",
+      "pos": "edat",
+      "uz": "tomonidan",
+      "ru": "со стороны, кем-либо (при страд. залоге)",
+      "exampleTr": "Bu tarihî köprü yüz yıl önce ünlü bir mimar tarafından yapıldı.",
+      "exampleUz": "Bu tarixiy ko‘prik yuz yil avval mashhur bir me’mor tomonidan qurilgan.",
+      "exampleRu": "Этот исторический мост был построен сто лет назад известным архитектором.",
+      "topic": "Ko‘makchilar va ularning kelishik boshqaruvi",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_16_023",
+      "lemma": "sadece",
+      "pos": "edat",
+      "uz": "faqat, xolos",
+      "ru": "только, лишь",
+      "exampleTr": "Bu mağazada sadece nakit ödeme kabul ediyorlar.",
+      "exampleUz": "Bu do‘konda faqat naqd to‘lov qabul qilishadi.",
+      "exampleRu": "В этом магазине принимают только наличную оплату.",
+      "topic": "Ko‘makchilar va ularning kelishik boshqaruvi",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_16_024",
+      "lemma": "yalnızca",
+      "pos": "edat",
+      "uz": "faqatgina, yolg‘iz",
+      "ru": "лишь, исключительно",
+      "exampleTr": "Bu indirim yalnızca öğrenciler için geçerlidir.",
+      "exampleUz": "Bu chegirma faqatgina talabalar uchun amal qiladi.",
+      "exampleRu": "Эта скидка действует исключительно для студентов.",
+      "topic": "Ko‘makchilar va ularning kelishik boshqaruvi",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_16_025",
+      "lemma": "bile",
+      "pos": "bağlaç",
+      "uz": "hatto, ham",
+      "ru": "даже",
+      "exampleTr": "O kadar hızlı konuştu ki ben bile bazı kelimeleri kaçırdım.",
+      "exampleUz": "Shunchalik tez gapirdiki, hatto men ham ba’zi so‘zlarni ilg‘ay olmadim.",
+      "exampleRu": "Он говорил так быстро, что даже я пропустил некоторые слова.",
+      "topic": "Ko‘makchilar va ularning kelishik boshqaruvi",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_16_026",
+      "lemma": "önünde",
+      "pos": "edat",
+      "uz": "oldida, ro‘parasida",
+      "ru": "перед, впереди",
+      "exampleTr": "Saat beşte metro istasyonunun önünde buluşalım.",
+      "exampleUz": "Soat beshda metro bekati oldida uchrashaylik.",
+      "exampleRu": "Давай встретимся в пять часов перед станцией метро.",
+      "topic": "Ko‘makchilar va ularning kelishik boshqaruvi",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_16_027",
+      "lemma": "arkasında",
+      "pos": "edat",
+      "uz": "orqasida, ortida",
+      "ru": "за, позади",
+      "exampleTr": "Büyük okulun hemen arkasında sakin bir park var.",
+      "exampleUz": "Katta maktabning shundoqqina orqasida tinch bir bog‘ bor.",
+      "exampleRu": "Сразу за большой школой находится тихий парк.",
+      "topic": "Ko‘makchilar va ularning kelishik boshqaruvi",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_16_028",
+      "lemma": "etrafında",
+      "pos": "edat",
+      "uz": "atrofida, tevaragida",
+      "ru": "вокруг, около",
+      "exampleTr": "Gölün etrafında bisiklet sürmek gerçekten çok keyifli.",
+      "exampleUz": "Ko‘l atrofida velosiped haydash chindan ham juda maroqli.",
+      "exampleRu": "Кататься на велосипеде вокруг озера действительно очень приятно.",
+      "topic": "Ko‘makchilar va ularning kelishik boshqaruvi",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_16_029",
+      "lemma": "yakınında",
+      "pos": "edat",
+      "uz": "yaqinida, yonginasida",
+      "ru": "рядом с, вблизи",
+      "exampleTr": "Otelimiz tramvay durağının çok yakınında bulunuyor.",
+      "exampleUz": "Mehmonxonamiz tramvay bekatining juda yaqinida joylashgan.",
+      "exampleRu": "Наш отель находится совсем рядом с трамвайной остановкой.",
+      "topic": "Ko‘makchilar va ularning kelishik boshqaruvi",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_16_030",
+      "lemma": "uzağında",
+      "pos": "edat",
+      "uz": "uzoqda, yirog‘ida",
+      "ru": "вдали от, далеко от",
+      "exampleTr": "Şehrin uzağında sakin bir köyde birkaç gün dinlenmek istiyorum.",
+      "exampleUz": "Shahardan uzoqda sokin bir qishloqda bir necha kun dam olmoqchiman.",
+      "exampleRu": "Я хочу отдохнуть несколько дней в тихой деревне вдали от города.",
+      "topic": "Ko‘makchilar va ularning kelishik boshqaruvi",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_16_031",
+      "lemma": "ortasında",
+      "pos": "edat",
+      "uz": "o‘rtasida, qoq markazida",
+      "ru": "посреди, в центре",
+      "exampleTr": "Meydanın ortasında büyük ve eski bir çınar ağacı duruyor.",
+      "exampleUz": "Maydonning o‘rtasida katta va keksa chinor daraxti turibdi.",
+      "exampleRu": "Посреди площади стоит большой старый платан.",
+      "topic": "Ko‘makchilar va ularning kelishik boshqaruvi",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_16_032",
+      "lemma": "kenarında",
+      "pos": "edat",
+      "uz": "chetida, bo‘yida, qirg‘og‘ida",
+      "ru": "на краю, на берегу, у края",
+      "exampleTr": "Deniz kenarında oturup güneşin batışını izledik.",
+      "exampleUz": "Dengiz bo‘yida o‘tirib quyosh botishini tomosha qildik.",
+      "exampleRu": "Мы сидели на берегу моря и смотрели на закат.",
+      "topic": "Ko‘makchilar va ularning kelishik boshqaruvi",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_16_033",
+      "lemma": "üzerinde",
+      "pos": "edat",
+      "uz": "ustida; mavzusi ustida",
+      "ru": "на, поверх; над (темой, задачей)",
+      "exampleTr": "Şu anda yeni bir proje üzerinde birlikte çalışıyoruz.",
+      "exampleUz": "Hozir yangi bir loyiha ustida birgalikda ishlayapmiz.",
+      "exampleRu": "Сейчас мы вместе работаем над новым проектом.",
+      "topic": "Ko‘makchilar va ularning kelishik boshqaruvi",
+      "cefrLevel": "A2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_a2_16_1",
+      "front": "Gibi",
+      "ipa": "[Gİ-bi]",
+      "partOfSpeech": "edat",
+      "backUz": "Kabi, singari, -dek (olmosh bilan: benim gibi)",
+      "backRu": "Как, словно, подобно (с мест.: benim gibi)",
+      "example": "Hava bugün yaz günü gibi çok sıcak ve açık.",
+      "exampleUz": "Bugun havo yoz kunidek juda issiq va ochiq.",
+      "exampleRu": "Сегодня погода тёплая и ясная, словно летний день."
+    },
+    {
+      "id": "fc_tr_a2_16_2",
+      "front": "Kadar",
+      "ipa": "[ka-DAR]",
+      "partOfSpeech": "edat",
+      "backUz": "-gacha (-a bilan); qadar, -chalik (qiyos)",
+      "backRu": "До (с дат. п.); настолько же, сколько",
+      "example": "Akşam saat altıya kadar kütüphanede ders çalıştım.",
+      "exampleUz": "Kechqurun soat oltigacha kutubxonada dars qildim.",
+      "exampleRu": "До шести вечера я занимался в библиотеке."
+    },
+    {
+      "id": "fc_tr_a2_16_3",
+      "front": "Göre",
+      "ipa": "[gö-RE]",
+      "partOfSpeech": "edat",
+      "backUz": "Ko‘ra, binoan, nisbatan (-a bilan)",
+      "backRu": "По, согласно, по мнению (с дат. п.)",
+      "example": "Hava durumuna göre yarın öğleden sonra yağmur yağacak.",
+      "exampleUz": "Ob-havo ma’lumotiga ko‘ra ertaga tushdan keyin yomg‘ir yog‘adi.",
+      "exampleRu": "По прогнозу погоды завтра после обеда пойдёт дождь."
+    },
+    {
+      "id": "fc_tr_a2_16_4",
+      "front": "Karşı",
+      "ipa": "[kar-ŞI]",
+      "partOfSpeech": "edat",
+      "backUz": "Qarshi, nisbatan, yaqin (-a bilan)",
+      "backRu": "Против, по отношению к (с дат. п.)",
+      "example": "Öğretmenimiz tüm öğrencilere karşı çok sabırlı davranıyor.",
+      "exampleUz": "O‘qituvchimiz barcha o‘quvchilarga nisbatan juda sabrli munosabatda bo‘ladi.",
+      "exampleRu": "Наш преподаватель очень терпеливо относится ко всем ученикам."
+    },
+    {
+      "id": "fc_tr_a2_16_5",
+      "front": "Doğru",
+      "ipa": "[doo-RU]",
+      "partOfSpeech": "edat",
+      "backUz": "Tomon, qarab; yaqin (-a bilan)",
+      "backRu": "В сторону, по направлению к, ближе к (с дат. п.)",
+      "example": "Akşamüstü sahile doğru uzun bir yürüyüş yaptık.",
+      "exampleUz": "Kechki payt sohil tomon uzoq sayr qildik.",
+      "exampleRu": "К вечеру мы прогулялись в сторону набережной."
+    },
+    {
+      "id": "fc_tr_a2_16_6",
+      "front": "Rağmen",
+      "ipa": "[RAA-men]",
+      "partOfSpeech": "edat",
+      "backUz": "Qaramasdan, qaramay (-a bilan)",
+      "backRu": "Несмотря на, вопреки (с дат. п.)",
+      "example": "Şiddetli yağmura rağmen konsere vaktinde yetiştik.",
+      "exampleUz": "Kuchli yomg‘irga qaramasdan konsertga o‘z vaqtida yetib keldik.",
+      "exampleRu": "Несмотря на сильный дождь, мы успели на концерт вовремя."
+    },
+    {
+      "id": "fc_tr_a2_16_7",
+      "front": "Beri",
+      "ipa": "[be-Rİ]",
+      "partOfSpeech": "edat",
+      "backUz": "Beri, buyon (-dan bilan)",
+      "backRu": "С тех пор как, с (с исх. п.)",
+      "example": "Geçen eylülden beri bu mahallede oturuyoruz.",
+      "exampleUz": "O‘tgan sentabrdan beri shu mahallada yashaymiz.",
+      "exampleRu": "С прошлого сентября мы живём в этом районе."
+    },
+    {
+      "id": "fc_tr_a2_16_8",
+      "front": "Dolayı",
+      "ipa": "[do-la-YI]",
+      "partOfSpeech": "edat",
+      "backUz": "Tufayli, sababli (-dan bilan)",
+      "backRu": "Из-за, вследствие (с исх. п.)",
+      "example": "Yoğun trafikten dolayı toplantıya on dakika geç kaldım.",
+      "exampleUz": "Tirbandlik sababli yig‘ilishga o‘n daqiqa kechikdim.",
+      "exampleRu": "Из-за плотного трафика я опоздал на встречу на десять минут."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_a2_16_m1",
+      "skillDomain": "grammar",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Emel: Yeni iş yerin nerede ve oraya nasıl gidiyorsun?",
+        "Ahmet: ___"
+      ],
+      "difficulty": "easy",
+      "text": "Ko‘makchilar va ularning kelishik boshqaruvini to‘g‘ri qo‘llab Emelning savoliga eng mos javobni tanlang:",
+      "textRu": "Выберите грамматически верный ответ на вопрос Эмель с правильным падежным управлением послелогов:",
+      "options": [
+        "Ofisimiz metro istasyonunun yakınında; yoğun trafikten dolayı otobüs yerine metro ile gidiyorum.",
+        "Ofisimiz metro istasyonunun yakınından; yoğun trafiğe dolayı otobüs gibi metro bile gidiyorum.",
+        "Ofisimiz metro istasyonunu önünde; yoğun trafik dolayı otobüs göre metro ile gidiyorum.",
+        "Ofisimiz metro istasyonuna arkasında; yoğun trafikten rağmen otobüs beri metro ile gidiyorum."
+      ],
+      "correctIndex": 0,
+      "explanation": "«metro istasyonunun yakınında», «yoğun trafikten dolayı» va «otobüs yerine metro ile» — barcha ko‘makchilar o‘z kelishigida.",
+      "explanationRu": "«metro istasyonunun yakınında», «yoğun trafikten dolayı» и «otobüs yerine metro ile» полностью верны.",
+      "explanations": [
+        "To‘g‘ri! Makon izofasi, «-dan dolayı» va «yerine / ile» benuqson qo‘llangan.",
+        "«trafiğe dolayı» (-dan kerak) va «metro bile» (bilan = ile, bile = hatto!) noto‘g‘ri.",
+        "«istasyonunu önünde» va «trafik dolayı» kelishik xatolariga ega.",
+        "«trafikten rağmen» (-a kerak) va «otobüs beri» mantiqsiz."
+      ]
+    },
+    {
+      "id": "q_tr_a2_16_m2",
+      "skillDomain": "grammar",
+      "questionType": "word_match",
+      "difficulty": "easy",
+      "text": "Har bir ko‘makchini u talab qiladigan kelishik qolipi bilan juftlang:",
+      "textRu": "Сопоставьте каждый послелог с падежом, которым он управляет:",
+      "matchPairs": [
+        { "id": "p1", "left": "rağmen / göre / doğru", "right": "jo‘nalish kelishigi: -(y)a / -(y)e" },
+        { "id": "p2", "left": "beri / dolayı / başka", "right": "chiqish kelishigi: -dan / -den / -tan / -ten" },
+        { "id": "p3", "left": "benim gibi / senin kadar", "right": "shaxs olmoshi + qaratqich kelishigi (-in)" },
+        { "id": "p4", "left": "önünde / arkasında / ortasında", "right": "izofali makon birikmasi (-in ... -ında)" }
+      ],
+      "explanation": "-a rağmen/göre/doğru, -dan beri/dolayı/başka, benim gibi / senin kadar va istasyonun önünde/arkasında.",
+      "explanationRu": "-a rağmen/göre/doğru, -dan beri/dolayı/başka, benim gibi / senin kadar и пространственные изафеты."
+    },
+    {
+      "id": "q_tr_a2_16_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "«Beklediğimizin aksine vagonlar sakindi, hatta oturacak yer bile buldum» gapining aniq o‘zbekcha ma’nosi qaysi?",
+      "textRu": "Каков точный перевод фразы «Beklediğimizin aksine vagonlar sakindi, hatta oturacak yer bile buldum»?",
+      "options": [
+        "Kutganimizdek vagonlar gavjum edi, o‘tiradigan joy bilan topmadim",
+        "Kutganimizning aksiga vagonlar tinch edi, hatto o‘tiradigan joy ham topdim",
+        "Kutganimizdan keyin vagonlar to‘xtadi, lekin do‘stim bilan chiqdim",
+        "Kutganimizga ko‘ra vagonlar bo‘sh edi, faqat tik turib ketdim"
+      ],
+      "correctIndex": 1,
+      "explanation": "«beklediğimizin aksine» = kutganimizning aksiga, «sakin» = tinch, «bile» = hatto/ham («bilan» emas!).",
+      "explanationRu": "«beklediğimizin aksine» — вопреки ожиданиям, «sakin» — спокойный, «bile» — даже.",
+      "explanations": [
+        "«aksine» — aksiga, «bile» esa «bilan» emas, «hatto/ham» degani.",
+        "To‘g‘ri! «aksine» (aksiga) va «bile» (hatto/ham) aniq tarjima qilingan.",
+        "Vagonlar to‘xtashi yoki do‘st haqida gap yo‘q.",
+        "Gapda «oturacak yer bile buldum» (o‘tiradigan joy ham topdim) deyilgan."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_a2_16_reinf",
+    "skillDomain": "grammar",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Dushanba kunidan boshlab yangi dars jadvalimiz amal qiladi va yakshanba kunidan tashqari har kuni soat oltigacha ochiqmiz» gapining eng to‘g‘ri turkcha shakli qaysi?",
+    "textRu": "Закрепление: выберите верный турецкий перевод для «Начиная с понедельника действует новое расписание, и мы открыты до шести каждый день, кроме воскресенья»:",
+    "options": [
+      "Pazartesi gününden itibaren yeni ders programımız başlıyor ve pazar günü haricinde her gün saat altıya kadar açığız.",
+      "Pazartesi gününe itibaren yeni ders programımız başlıyor ve pazar günü yerine her gün saat altıdan kadar açığız.",
+      "Pazartesi gününden göre yeni ders programımız başlıyor ve pazar günü rağmen her gün saat altıda kadar açığız.",
+      "Pazartesi gününde beri yeni ders programımız başlıyor ve pazar günü bile her gün saat altıyı kadar açığız."
+    ],
+    "correctIndex": 0,
+    "explanation": "«-dan itibaren» (boshlab), «haricinde» (tashqari) va «saat altıya kadar» (-a kadar = soat oltigacha) to‘liq to‘g‘ri.",
+    "explanationRu": "«Pazartesi gününden itibaren», «pazar günü haricinde» и «saat altıya kadar» — единственно верный вариант.",
+    "explanations": [
+      "To‘g‘ri! Har uchala ko‘makchi (gününden itibaren, haricinde, saat altıya kadar) to‘g‘ri kelishikda.",
+      "«itibaren» «-dan» oladi, «yerine» o‘rniga degani, vaqt chegarasi esa «altıya kadar» bo‘ladi.",
+      "«-dan göre» va «pazar günü rağmen» kelishik va ma’no jihatidan xato.",
+      "«gününde beri», «bile» va «altıyı kadar» grammatik xatolar."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "bile",
+      "turkishMeaningUz": "hatto, ham (kuchaytiruv yuklamasi)",
+      "turkishMeaningRu": "даже",
+      "uzbekLookalike": "bilan",
+      "uzbekMeaning": "birgalik/vosita ko‘makchisi (TR: ile / -(y)la)",
+      "exampleTr": "Yoğun trafiğe rağmen o bile vaktinde geldi; ben arkadaşımla metroya bindim."
+    },
+    {
+      "turkish": "sağ",
+      "turkishMeaningUz": "o‘ng tomon; tirik",
+      "turkishMeaningRu": "правый; живой",
+      "uzbekLookalike": "sog‘",
+      "uzbekMeaning": "sog‘lom, salomat (TR: sağlıklı)",
+      "exampleTr": "Metro istasyonunun önünde sağa doğru dönün, kafe hemen köşede."
+    }
+  ],
+  "coversAuditGaps": [
+    "Complete A2 Turkish postposition case-government system: nominative/genitive (gibi, kadar, hakkında, yerine, boyunca), dative -a (göre, karşı, doğru, rağmen, karşın, kadar, dek, ait), and ablative -dan (beri, dolayı, ötürü, başka, itibaren)",
+    "Genitive inflection of personal pronouns before postpositions (benim gibi, senin kadar, onun hakkında, bizim için) and spatial izafet postpositions (önünde, arkasında, etrafında, yakınında, ortasında, kenarında)",
+    "High-frequency Uzbek L1 false friends in everyday postpositions & directions (bile = hatto ≠ uz. bilan [TR: ile]; sağ = o‘ng ≠ uz. sog‘ [TR: sağlıklı])"
+  ],
+  "culturalNoteUz": "Istanbulda metrolar, tramvaylar va vapurlar («İstanbulkart» bilan) shahar tirbandligidan qochishning eng ommabop usulidir. Manzil so‘raganda turklar ko‘pincha «sağa doğru dönün» (o‘ngga buriling), «istasyonun hemen arkasında» (bekatning shundoqqina orqasida) va «meydanın ortasında» (maydon o‘rtasida) kabi makon ko‘makchilaridan foydalanadilar.",
+  "culturalNoteRu": "В Стамбуле метро, трамваи и паромы (по карте «İstanbulkart») — самый надёжный способ обойти пробки. Объясняя дорогу, местные жители постоянно используют пространственные послелоги: «sağa doğru dönün», «istasyonun hemen arkasında», «durağın yakınında».",
+  "reviewStatus": "published"
+}

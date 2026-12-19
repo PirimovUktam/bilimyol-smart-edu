@@ -1,0 +1,1000 @@
+{
+  "id": "lesson_tr_a2_15",
+  "skillId": "skill_tr_grammar",
+  "skillDomain": "grammar",
+  "cefrLevel": "A2",
+  "estimatedMinutes": 22,
+  "episodeTitle": "15-qism · Kampusda tadbir tayyorgarligi va gumon olmoshlari",
+  "title": "Gumon va jamlik olmoshlari (herkes, kimse, bir şey, hiçbir şey, bazıları, hepsi)",
+  "titleRu": "Неопределённые и обобщительные местоимения (herkes, kimse, bir şey, hiçbir şey, bazıları, hepsi)",
+  "summary": "Shaxs, narsa va joyni noaniq yoki jamlovchi tarzda ifodalash (herkes, kimse, hiç kimse, bir şey, hiçbir şey, her yer), qismli jamlik olmoshlari (bazıları, birçoğu, çoğu, birkaçı, hepsi, hiçbiri) hamda inkor mosligi qoidalari.",
+  "summaryRu": "Неопределённые и обобщительные местоимения лица, предмета и места (herkes, kimse, hiç kimse, bir şey, hiçbir şey, her yer), партитивные местоимения (bazıları, birçoğu, çoğu, birkaçı, hepsi, hiçbiri) и правила согласования с отрицанием.",
+  "canDoUz": "Guruh, tadbir va kundalik vaziyatlarda odamlar, narsalar va joylar haqida gumon hamda jamlik olmoshlarini (herkes, kimse, hiçbir şey, bazıları, hepsi, hiçbiri) tasdiq, so‘roq va inkor gaplarda to‘g‘ri qo‘llay olaman.",
+  "canDoRu": "Могу грамотно употреблять неопределённые и обобщительные местоимения (herkes, kimse, hiçbir şey, bazıları, hepsi, hiçbiri) в утвердительных, вопросительных и отрицательных предложениях в повседневных ситуациях.",
+  "sceneVisualId": "scene_campus_intro",
+  "sceneVisualAltUz": "Universitet kampusi hovlisida xalqaro madaniyat kuni tadbiriga tayyorgarlik ko‘rayotgan talabalar.",
+  "sceneVisualAltRu": "Студенты готовятся к международному дню культуры во дворе университетского кампуса.",
+  "hookUz": "Tasavvur qiling: universitet kampusida xalqaro talabalar uchrashuvini tashkil qilyapsiz. «Hamma tayyormi?», «Zalda hech kim yo‘q», «Ba’zilari ertalab keladi, ko‘pchiligi tushdan keyin», «Hech qanday muammo yo‘q» kabi gaplarni turkchada bitta ham xatosiz aytishni o‘rganamiz!",
+  "hookRu": "Представьте: вы организуете встречу иностранных студентов в кампусе. Научимся безошибочно говорить по-турецки «все готовы», «в зале никого нет», «некоторые придут утром, большинство после обеда», «нет никакой проблемы»!",
+  "dialogueAudioId": "audio_tr_a2_15",
+  "dialogueLines": [
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Merhaba Ahmet! Yarınki uluslararası öğrenci buluşması için herkes hazır mı?",
+      "uz": "Salom Ahmet! Ertangi xalqaro talabalar uchrashuvi uchun hamma tayyormi?",
+      "ru": "Привет, Ахмет! Все готовы к завтрашней встрече иностранных студентов?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Merhaba Emel! Evet, neredeyse her şey hazır. Kulüp üyelerinin çoğu sabah erkenden salona geldi ve masaları düzenledi.",
+      "uz": "Salom Emel! Ha, deyarli hamma narsa tayyor. Klub a’zolarining aksariyati ertalab barvaqt zalga keldi va stollarni tartibga soldi.",
+      "ru": "Привет, Эмель! Да, почти всё готово. Большинство членов клуба пришло в зал рано утром и расставило столы."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Çok güzel! Peki afişleri astınız mı? Koridorda kimseyi göremedim. Acaba içeride kimse var mı?",
+      "uz": "Juda yaxshi! Xo‘sh, afishalarni ilib qo‘ydingizmi? Yo‘lakda hech kimni ko‘rmadim. Ichkarida biror kishi bormikan?",
+      "ru": "Отлично! А афиши вы повесили? Я никого не увидела в коридоре. Внутри кто-нибудь есть?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Şu an salonda hiç kimse yok, herkes biraz dinlenmek için bahçeye çıktı. Afişlerin birkaçını kapıya, diğerlerini panolara astık.",
+      "uz": "Hozir zalda hech kim yo‘q, hamma biroz dam olish uchun bog‘ga chiqdi. Afishalarning bir nechtasini eshikka, qolganlarini taxtalarga ildik.",
+      "ru": "Сейчас в зале вообще никого нет, все вышли в сад немного отдохнуть. Несколько афиш мы повесили на дверь, а остальные — на стенды."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Harika olmuş! Az önce beni telefonla biri aradı ama ses çok net değildi. Galiba başka bir fakülteden birisi katılım listesini sordu.",
+      "uz": "Ajoyib bo‘libdi! Biroz oldin menga birov qo‘ng‘iroq qildi, lekin ovoz unchalik aniq emas edi. Shekilli boshqa fakultetdan kimdir qatnashuvchilar ro‘yxatini so‘radi.",
+      "ru": "Здорово получилось! Только что мне кто-то звонил, но звук был не очень чётким. Кажется, кто-то с другого факультета спрашивал список участников."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Merak etme, listeyi kontrol ettim; hiçbir sorun yok. Misafirlerin birçoğu saat onda gelecek, bazıları ise öğleden sonra katılacak.",
+      "uz": "Xavotir olma, ro‘yxatni tekshirdim; hech qanday muammo yo‘q. Mehmonlarning ko‘pchiligi soat o‘nda keladi, ba’zilari esa tushdan keyin qo‘shiladi.",
+      "ru": "Не волнуйся, я проверил список; никакой проблемы нет. Многие из гостей придут в десять часов, а некоторые присоединятся после обеда."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Peki ikramlar nasıl? Çay ve kurabiyeler tamam mı, yoksa marketten bir şey alalım mı?",
+      "uz": "Xo‘sh, mehmonlar uchun noz-ne’matlar qalay? Choy va pechenyelar tayyormi yoki do‘kondan biror narsa olaylikmi?",
+      "ru": "А как дела с угощением? Чай и печенье готовы, или купим что-нибудь в магазине?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Bütün içecekleri kendi arabamızla getirdik, hiçbir şey eksik değil. Kurabiyelerin hepsini de mutfaktaki dolaba yerleştirdik.",
+      "uz": "Barcha ichimliklarni o‘z mashinamizda olib keldik, hech narsa kam emas. Pechenyelarning hammasini esa oshxonadagi shkafga joylashtirdik.",
+      "ru": "Все напитки мы привезли на своей машине, всё на месте — всего хватает. Всё печенье мы тоже убрали в кухонный шкаф."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Süpersiniz! Gerçekten hepimiz çok güzel bir ekip olduk ve zor anlarda birbirimize hemen destek oluyoruz.",
+      "uz": "Barakalla! Chindan ham hammamiz juda ajoyib jamoa bo‘ldik va qiyin paytlarda bir-birimizni darhol qo‘llab-quvvatlaymiz.",
+      "ru": "Вы молодцы! Мы все действительно стали отличной командой и в трудные моменты сразу поддерживаем друг друга."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Kesinlikle! Herhangi bir şey gerekirse beni arayabilirsin; yarın sabah her yer pırıl pırıl olacak, sen ve ekibindeki arkadaşlar hepiniz çok mutlu olacaksınız.",
+      "uz": "Albatta! Istalgan biror narsa kerak bo‘lsa, menga qo‘ng‘iroq qilishing mumkin; ertaga ertalab hamma joy top-toza bo‘ladi, sen va jamoangdagi do‘stlar hammangiz juda xursand bo‘lasizlar.",
+      "ru": "Конечно! Если понадобится что-нибудь ещё, можешь мне позвонить; завтра утром всё вокруг будет сиять чистотой, и вы с ребятами из твоей команды все будете очень рады."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_a2_15_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "easy",
+    "text": "Kampusdagi dialogga ko‘ra hozir zalda kim bor va mehmonlar qaysi vaqtda kelishadi?",
+    "textRu": "Кто сейчас находится в зале и когда придут гости согласно диалогу в кампусе?",
+    "options": [
+      "Zalda hamma klub a’zolari afisha ilib o‘tiribdi; barcha mehmonlar faqat kechqurun keladi",
+      "Hozir zalda hech kim yo‘q, hamma bog‘ga chiqqan; mehmonlarning ko‘pchiligi soat o‘nda, ba’zilari tushdan keyin keladi",
+      "Zalda boshqa fakultetdan bitta talaba kutyapti; mehmonlarning hech biri soat o‘nda kelmaydi",
+      "Zalda faqat Ahmet qolgan; mehmonlarning barchasi ertalab soat sakkizda yetib keladi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ahmet «Şu an salonda hiç kimse yok, herkes biraz dinlenmek için bahçeye çıktı» va «Misafirlerin birçoğu saat onda gelecek, bazıları ise öğleden sonra katılacak» deb aytadi.",
+    "explanationRu": "Ахмет говорит, что сейчас в зале никого нет (все вышли в сад), а большинство гостей придёт в десять часов, некоторые — после обеда.",
+    "explanations": [
+      "Afishalar allaqachon ilib bo‘lingan va hamma dam olish uchun bog‘ga chiqqan.",
+      "To‘g‘ri! Hozir zalda hech kim yo‘q; mehmonlarning ko‘pchiligi soat o‘nda, ba’zilari tushdan keyin qo‘shiladi.",
+      "Boshqa fakultetdan kimdir telefonda qo‘ng‘iroq qilgan, zalda kutayotgani aytilmagan.",
+      "Soat sakkizda kelish haqida dialogda gap yo‘q."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Shaxs · Narsa · Joy tizimi",
+      "badgeRu": "Система: лицо · предмет · место",
+      "title": "her- / bir- / hiçbir- — 3 ustunli gumon olmoshlari jadvali",
+      "titleRu": "3 столпа неопределённых местоимений: her- / bir- / hiçbir-",
+      "turkishText": "herkes · biri / birisi · hiç kimse  |  her şey · bir şey · hiçbir şey  |  her yer · bir yer · hiçbir yer",
+      "pronunciation": "[HER-kes · bi-Rİ · hiç KİM-se · her ŞEY · HİÇ-bir şey]",
+      "uzExplanation": "Turk tilida gumon va jamlik so‘zlari aniq tizim bo‘yicha yasaladi: jamlik («herkes», «her şey», «her yer»), noaniq birlik («biri / birisi», «bir şey», «bir yer») va to‘liq inkor («hiç kimse / kimse», «hiçbir şey», «hiçbir yer»). Diqqat: «şey» so‘zi DOIM alohida yoziladi («bir şey», «her şey», «hiçbir şey»)!",
+      "ruExplanation": "Местоимения образуют чёткую сетку: обобщение (herkes, her şey, her yer), неопределённость (biri, bir şey, bir yer) и отрицание (kimse / hiç kimse, hiçbir şey, hiçbir yer). Важно: «şey» всегда пишется раздельно!"
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Inkor mosligi · Negation",
+      "badgeRu": "Согласование с отрицанием",
+      "title": "«kimse», «hiçbir şey», «hiçbiri» DOIM inkor kesim talab qiladi!",
+      "titleRu": "«kimse», «hiçbir şey», «hiçbiri» требуют отрицательного сказуемого!",
+      "turkishText": "Evde kimse yok. · Hiçbir şey yemedim. · Hiçbiri gelmedi. · İçeride kimse var mı?",
+      "pronunciation": "Inkor gap: kimse + yok / değil / -ma-  |  So‘roq gap: kimse var mı? (biror kishi bormi?)",
+      "uzExplanation": "«hiç kimse», «hiçbir şey», «hiçbiri» va «hiçbir yer» qatnashgan gapda kesim albatta inkor shaklda («yok», «değil», «-ma/-me») bo‘lishi shart: «Hiçbir şey anlamadım». «kimse» esa so‘roq va shart gapda «biror kishi» ma’nosini beradi: «İçeride kimse var mı?».",
+      "ruExplanation": "С «hiç kimse», «hiçbir şey», «hiçbiri», «hiçbir yer» глагол или предикат обязан быть в отрицании (yok, değil, -ma/-me). В вопросе «kimse» означает «кто-нибудь»: «İçeride kimse var mı?»."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Sifat vs Olmosh",
+      "badgeRu": "Прилагательное vs Местоимение",
+      "title": "bazı / birkaç / birçok + ot  ↔  bazıları / birkaçı / birçoğu / hepsi",
+      "titleRu": "bazı / birkaç / birçok + сущ. ↔ bazıları / birkaçı / birçoğu / hepsi",
+      "turkishText": "birkaç kişi · birçok öğrenci · hiçbir sorun · bazı günler  |  öğrencilerin birçoğu · soruların bazıları · hepsi",
+      "pronunciation": "[BİR-kaç ki-Şİ · BİR-ço-ğu · ba-zı-la-RI · HEP-si · tü-MÜ]",
+      "uzExplanation": "«birkaç», «birçok» va «hiçbir» dan keyin kelgan otga ko‘plik «-lar/-ler» QO‘SHILMAYDI («birkaç dakika», «birçok yer», «hiçbir sorun»). Faqat «bazı» dan keyin ot ko‘plikda keladi («bazı günler»). Egalik qo‘shimchali shakllar esa mustaqil olmosh bo‘ladi: «hepsi», «hepimiz», «hepiniz», «bazıları», «birkaçı», «birçoğu», «çoğu», «tümü», «hiçbiri».",
+      "ruExplanation": "После «birkaç», «birçok», «hiçbir» существительное стоит строго в единственном числе (birkaç kişi, birçok yer, hiçbir sorun), а после «bazı» — во множественном (bazı günler). Формы с притяжательным аффиксом выступают самостоятельно: bazıları, birçoğu, hepsi, hiçbiri."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Tanlov va o‘zlik olmoshlari",
+      "badgeRu": "Выбор, возвратность и взаимность",
+      "title": "herhangi biri · başkası · diğeri · öbürü · kendi · birbirimiz",
+      "titleRu": "herhangi biri · başkası · diğeri · öbürü · kendi · birbirimiz",
+      "turkishText": "Kalemlerden herhangi birini al · Biri benim, diğeri senin · Kendi başıma · Birbirimize destek oluyoruz",
+      "pronunciation": "[her-HAN-gi bi-Rİ · baş-ka-SI · di-e-Rİ · ö-bü-RÜ · bir-bi-ri-MİZ]",
+      "uzExplanation": "«herhangi bir / herhangi biri» — istalgan biror (narsa/kishi); «diğeri / öbürü» — ikki narsadan narigisi/boshqasi; «başkası» — o‘zga birov; «kendi» — o‘z (kendi başıma — o‘zim mustaqil); «birbirimiz» — bir-birimiz (birbirimize yardım ediyoruz).",
+      "ruExplanation": "«herhangi biri» — любой из; «diğeri / öbürü» — другой (из двух); «başkası» — кто-то другой; «kendi» — сам/свой; «birbirimiz» — друг друга (о нас)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · 3 ta tipik xato",
+      "badgeRu": "Узбекский ↔ Турецкий · 3 частые ошибки",
+      "title": "«herkes» bilan birlik fe’l, «birkaç/birçok» dan keyin esa ko‘pliksiz ot!",
+      "titleRu": "С «herkes» — глагол в ед. ч., а после «birkaç/birçok» — без -lar/-ler!",
+      "turkishText": "Herkes sınıfa geldi.  |  Birkaç arkadaşım geldi.  |  Hiçbir sorun yok.",
+      "pronunciation": "herkes (s bilan, -ler yo‘q!) · birkaç + birlik ot!",
+      "uzExplanation": "O‘zbek tilida «bir necha do‘stlar» yoki «hamma keldilar» deyish mumkin. Turk tilida esa: 1) «herkes» doim «s» bilan yoziladi («herkez» emas!) va 3-shaxs birlik fe’l oladi («Herkes geldi»); 2) «birkaç», «birçok», «hiçbir» dan keyin otga «-lar/-ler» qo‘shilmaydi («birkaç arkadaşım», «birçok kitap»).",
+      "ruExplanation": "В турецком: 1) «herkes» пишется через «s» и требует глагола в 3-м лице ед. ч. («Herkes geldi»); 2) после «birkaç / birçok / hiçbir» аффикс множественного числа -lar/-ler не ставится («birkaç arkadaş»)." ,
+      "wrongUzbekTransfer": "Herkez geldiler ve birkaç arkadaşlar hiç bir sorunlar bulmadı. (❌)",
+      "naturalTurkish": "Herkes geldi ve birkaç arkadaş hiçbir sorun bulmadı."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Tadbir lug‘ati!",
+      "badgeRu": "Ложный друг · Гость, а не чужеземец!",
+      "title": "misafir ≠ musofir! (misafir = mehmon)",
+      "titleRu": "misafir — это гость, а НЕ узб. «musofir» (человек на чужбине)!",
+      "turkishText": "misafir  |  misafirperver  |  gurbetçi  |  yabancı",
+      "pronunciation": "[mi-sa-FİR = mehmon · gur-bet-Çİ = musofir/g‘urbatdagi kishi]",
+      "uzExplanation": "O‘zbek tilida «musofir» so‘zi o‘z yurtidan uzoqda, begona yerda yurgan odamni bildiradi. Turk tilida esa «misafir» — oddiy «mehmon» degani («Misafirlerin çoğu saat onda geldi» — Mehmonlarning aksariyati soat o‘nda keldi). O‘zbekcha «musofir» ma’nosiga turkchada «gurbetçi» yoki «yolcu» yaqinroq!",
+      "ruExplanation": "В узбекском «musofir» — человек на чужбине, но турецкое «misafir» означает просто «гость» (например, «Misafirlerin çoğu salona geldi» — Большинство гостей пришло в зал).",
+      "wrongUzbekTransfer": "Yurt dışında yaşayan misafirler memleketlerini çok özlüyor. (❌ Mehmonlar?!)",
+      "naturalTurkish": "Misafirlerin çoğu saat sekizden önce salona geldi."
+    }
+  ],
+  "grammarLab": {
+    "title": "Gumon olmoshi zanjiri: bazı → bazılar → bazıları → bazılarına",
+    "titleRu": "Цепочка местоимения: bazı → bazılar → bazıları → bazılarına",
+    "root": "bazı",
+    "rootMeaningUz": "ba’zi, ayrim",
+    "rootMeaningRu": "некоторые",
+    "harmonyType": "4-way",
+    "chain": [
+      {
+        "suffix": "-lar",
+        "surfaceForm": "bazılar",
+        "triggerVowel": "ı (kalın)",
+        "ruleNoteUz": "Qalin «ı» unlisidan keyin ko‘plik qo‘shimchasi «-lar» shaklida qo‘shilib olmosh asosini yasaydi.",
+        "ruleNoteRu": "После твёрдой «ı» добавляется аффикс множественного числа «-lar» как основа местоимения.",
+        "meaningUz": "ba’zilar (asos)",
+        "meaningRu": "некоторые (основа)"
+      },
+      {
+        "suffix": "-ı",
+        "surfaceForm": "bazıları",
+        "triggerVowel": "a (kalın, düz)",
+        "ruleNoteUz": "3-shaxs egalik qo‘shimchasi «-ı» qo‘shilib mustaqil «bazıları» (ba’zilari) olmoshini hosil qiladi.",
+        "ruleNoteRu": "Притяжательный аффикс 3-го лица «-ı» образует самостоятельное местоимение «bazıları».",
+        "meaningUz": "ba’zilari",
+        "meaningRu": "некоторые из них"
+      },
+      {
+        "suffix": "-na",
+        "surfaceForm": "bazılarına",
+        "triggerVowel": "ı (kalın) + n (ulovchi)",
+        "ruleNoteUz": "3-shaxs egalikdan keyin kelishik oldidan albatta «n» ulovchi undoshi kiradi: bazıları + n + a.",
+        "ruleNoteRu": "После притяжательного аффикса 3-го лица перед падежом обязательно вставляется буферная «n»: bazılarına.",
+        "meaningUz": "ba’zilariga",
+        "meaningRu": "некоторым из них"
+      }
+    ],
+    "challengePromptUz": "«Kitoblarning hammasini o‘qidim» gapida «hepsi» so‘ziga tushum kelishigi qanday ulanadi?",
+    "challengePromptRu": "Как верно присоединить винительный падеж к «hepsi» во фразе «Я прочитал все книги»?",
+    "challengeStem": "Kitapların hepsi çok güzel, ___ (hepsi + -i) bir ayda okudum.",
+    "challengeOptions": ["hepsiyi", "hepsini", "hepsii", "hepsını"],
+    "correctOptionIndex": 1,
+    "explanationUz": "«hepsi» so‘zining oxirida 3-shaxs egalik «-si» bor, shuning uchun kelishik oldidan «y» emas, «n» ulovchi undoshi keladi: «hepsini».",
+    "explanationRu": "В «hepsi» уже есть притяжательный аффикс 3-го лица «-si», поэтому перед падежом -i ставится буферная «n»: «hepsini»."
+  },
+  "speaking": {
+    "scenario": "Kampusdagi tadbir tayyorgarligi haqida do‘stingizga qisqa hisobot berish",
+    "scenarioRu": "Короткий отчёт другу о подготовке к мероприятию в кампусе",
+    "targetPhrase": "Merak etme, her şey hazır ve hiçbir sorun yok; arkadaşlarımızın çoğu geldi, bazıları da birazdan burada olacak.",
+    "pronunciationGuide": "[me-RAK ET-me · her ŞEY ha-ZIR ve HİÇ-bir so-RUN yok · ar-ka-daş-la-rı-mı-ZIN ço-U gel-Dİ · ba-zı-la-RI da bi-raz-DAN BU-ra-da o-la-CAK]",
+    "meaningUz": "Xavotir olma, hamma narsa tayyor va hech qanday muammo yo‘q; do‘stlarimizning aksariyati keldi, ba’zilari ham birozdan keyin shu yerda bo‘ladi.",
+    "meaningRu": "Не волнуйся, всё готово и нет никакой проблемы; большинство наших друзей пришло, а некоторые скоро будут здесь.",
+    "roleplayPromptTr": "Merhaba! Yarınki kulüp toplantısı için herkes hazır mı? Eksik bir şey var mı? Salonda kimse kaldı mı?",
+    "roleplayPromptUz": "Salom! Ertangi klub yig‘ilishi uchun hamma tayyormi? Kam biror narsa bormi? Zalda biror kishi qoldimi?",
+    "roleplayPromptRu": "Привет! Все готовы к завтрашней встрече клуба? Чего-нибудь не хватает? В зале кто-нибудь остался?",
+    "modelReplies": [
+      "Merhaba! Evet, herkes hazır ve hiçbir şey eksik değil. Şu an salonda hiç kimse yok, bütün arkadaşlarımız bahçeye çıktı.",
+      "Selam! Neredeyse her şey tamam, sadece birkaç sandalye getireceğiz. Üyelerin birçoğu sabah burada olacak."
+    ],
+    "tipsUz": [
+      "«herkes» so‘zini aytganda oxirgi tovush aniq «s» bo‘lsin [HER-kes], «z» qilib yubormang.",
+      "«hiçbir şey» va «hiç kimse» iboralaridan keyin gapni albatta «yok / değil / -madı» kabi inkor kesim bilan tugating."
+    ],
+    "tipsRu": [
+      "Произносите «herkes» с чётким глухим «s» на конце [ХЕР-кес], а не «z».",
+      "После «hiçbir şey» и «hiç kimse» всегда завершайте фразу отрицательным сказуемым (yok / değil / -madı)."
+    ]
+  },
+  "reading": {
+    "title": "Kampusdagi xalqaro madaniyat kuni",
+    "titleRu": "Международный день культуры в кампусе",
+    "passageTr": "Geçen cuma üniversitemizin kampüsünde büyük bir uluslararası kültür günü düzenledik. Sabah saat dokuzda bahçeye indiğim zaman henüz hiç kimse yoktu, her yer çok sessizdi. Ancak yarım saat sonra kulüpteki bütün arkadaşlarım geldi ve hemen çalışmaya başladık. Hepimiz görevleri kendi aramızda paylaştık. Öğrencilerin bazıları uzun masaları kurdu, birçoğu ise farklı ülkelerin bayraklarını ve fotoğraflarını astı. Birkaç kişi sıcak çay ve geleneksel tatlıları hazırladı. Saat onda misafirlerin çoğu bahçeye geldi ve çok geçmeden her yer renklendi. Kimse kendini yalnız hissetmedi çünkü herkes birbirine gülümsedi ve sohbet etti. Ben farklı masaları gezdim; yemeklerin hepsini tattım, hiçbiri kötü değildi, aksine tümü çok lezzetliydi! Öğleden sonra başka bir fakülteden birisi sahneye çıktı ve güzel bir şarkı söyledi. Akşama kadar hiçbir sorun yaşamadık, hiçbir şey eksik kalmadı. Günün sonunda hepimiz biraz yorgunduk ama kimse eve gitmek istemedi. Bu güzel etkinlikte birbirimizi daha yakından tanıdık ve unutulmaz anılar biriktirdik.",
+    "question": {
+      "id": "q_tr_a2_15_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "easy",
+      "text": "Matnga ko‘ra muallif ertalab soat to‘qqizda kampus bog‘iga tushganda vaziyat qanday edi va yarim soatdan keyin nima bo‘ldi?",
+      "textRu": "Какой была обстановка в саду в девять утра и что произошло через полчаса?",
+      "options": [
+        "Bog‘da allaqachon hamma mehmonlar yig‘ilib bo‘lgan edi; yarim soatdan keyin tadbir tugadi",
+        "Hali hech kim yo‘q va hamma joy tinch edi; yarim soatdan keyin klubdagi barcha do‘stlar kelib ishni boshlashdi",
+        "Faqat boshqa fakultetdan bir kishi qo‘shiq aytayotgan edi; yarim soatdan keyin yomg‘ir yog‘di",
+        "Barcha stollar tayyor, lekin ichimliklar yo‘q edi; yarim soatdan keyin do‘konga ketishdi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Matnda «Sabah saat dokuzda bahçeye indiğim zaman henüz hiç kimse yoktu, her yer çok sessizdi. Ancak yarım saat sonra kulüpteki bütün arkadaşlarım geldi ve hemen çalışmaya başladık» deyilgan.",
+      "explanationRu": "В девять утра ещё никого не было и вокруг стояла тишина, а через полчаса пришли все друзья из клуба и начали работу.",
+      "explanations": [
+        "Mehmonlar soat o‘nda kelgan, soat to‘qqizda esa hali hech kim yo‘q edi.",
+        "To‘g‘ri! «henüz hiç kimse yoktu, her yer çok sessizdi» va yarim soatdan so‘ng barcha do‘stlar kelgan.",
+        "Boshqa fakultetdan bir kishi tushdan keyin sahnaga chiqqan.",
+        "Stollarni yarim soatdan keyin do‘stlar birgalikda o‘rnatishgan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_a2_15_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "easy",
+        "text": "Muallif tadbirda tatib ko‘rgan taomlari haqida qanday fikr bildirgan?",
+        "textRu": "Как автор отзывается о блюдах, попробованных на мероприятии?",
+        "options": [
+          "Faqat ba’zilarini tatib ko‘rdi, ko‘pchiligi yoqmadi",
+          "Hech narsa yemadi, chunki shirinliklar tez tugab qoldi",
+          "Hammasini tatib ko‘rdi, hech biri yomon emas, aksincha barchasi juda mazali edi",
+          "Faqat choy ichdi, boshqa hech narsaga ulgurmadi"
+        ],
+        "correctIndex": 2,
+        "explanation": "Matnda «yemeklerin hepsini tattım, hiçbiri kötü değildi, aksine tümü çok lezzetliydi!» deb yozilgan.",
+        "explanationRu": "В тексте сказано: «yemeklerin hepsini tattım, hiçbiri kötü değildi, aksine tümü çok lezzetliydi!».",
+        "explanations": [
+          "Muallif hammasini («hepsini») tatib ko‘rgan va barchasini maqtagan.",
+          "Matnda «hiçbir şey eksik kalmadı» deyilgan, taomlar tugab qolmagan.",
+          "To‘g‘ri! «hepsini tattım», «hiçbiri kötü değildi» va «tümü çok lezzetliydi».",
+          "Choydan tashqari barcha taomlarni tatib ko‘rgan."
+        ]
+      },
+      {
+        "id": "q_tr_a2_15_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Kunning oxirida ishtirokchilarning kayfiyati qanday edi?",
+        "textRu": "Каким было настроение участников в конце дня?",
+        "options": [
+          "Hamma charchab, tezroq uyga ketishni xohladi",
+          "Ba’zi muammolar chiqqani uchun hech kim bir-biri bilan gaplashmadi",
+          "Hammasi biroz charchagan edi, lekin hech kim uyga ketishni xohlamadi",
+          "Faqat bir nechta kishi qoldi, qolganlari tushdan keyin ketib qoldi"
+        ],
+        "correctIndex": 2,
+        "explanation": "Matnda «Günün sonunda hepimiz biraz yorgunduk ama kimse eve gitmek istemedi» deyilgan.",
+        "explanationRu": "В конце дня все немного устали, но никто не хотел уходить домой («kimse eve gitmek istemedi»).",
+        "explanations": [
+          "Matnda aynan buning aksi — «kimse eve gitmek istemedi» (hech kim uyga ketishni xohlamadi) deyilgan.",
+          "Matnda «hiçbir sorun yaşamadık» (hech qanday muammo bo‘lmadi) deyilgan.",
+          "To‘g‘ri! Charchoqqa qaramay tadbir shunchalik yoqqanki, hech kim ketgisi kelmagan.",
+          "Tushdan keyin ketib qolish haqida matnda gap yo‘q."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_a2_15_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "easy",
+      "text": "Inkor gapda «hech narsa» ma’nosini beruvchi ikki so‘zli gumon olmoshini to‘g‘ri imlo bilan yozing:",
+      "textRu": "Впишите отрицательное местоимение со значением «ничего» с правильным раздельным написанием:",
+      "blankTemplate": "Sabah çok acele çıktım, bu yüzden kahvaltıda ___ yemedim.",
+      "acceptedAnswers": ["hiçbir şey", "Hiçbir şey"],
+      "explanation": "«hiçbir» qo‘shib, «şey» esa doim alohida yoziladi: «hiçbir şey» (hech narsa). Gap oxirida inkor fe’l «yemedim» bilan to‘liq moslashadi.",
+      "explanationRu": "«hiçbir» пишется слитно, а «şey» всегда раздельно: «hiçbir şey».",
+      "wrongFeedback": "«hiçbir» qo‘shib, «şey» esa alohida yoziladi: hiçbir şey.",
+      "wrongFeedbackRu": "Пишите «hiçbir» слитно и «şey» отдельно: hiçbir şey."
+    },
+    "freePrompt": {
+      "id": "q_tr_a2_15_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 50,
+      "text": "Do‘stlaringiz yoki sinfdoshlaringiz bilan o‘tkazgan biror tadbir, sayr yoki piknik haqida kamida 50 so‘zlik turkcha hikoya yozing. Kamida 6 ta gumon va jamlik olmoshini (herkes, kimse / hiç kimse, bir şey / hiçbir şey, bazıları, birçoğu, hepsi, hepimiz, hiçbiri, birbirimiz) to‘g‘ri ishlating.",
+      "textRu": "Напишите рассказ на турецком (не короче 50 слов) о мероприятии, прогулке или пикнике с друзьями. Используйте минимум 6 неопределённых и обобщительных местоимений урока.",
+      "contextSnippet": "Yordamchi qoliplar: Geçen hafta sonu hepimiz ... | Arkadaşlarımın bazıları ..., birçoğu ise ... | Yemeklerin hepsi ..., hiçbiri ... | Kimse ... ve hiçbir sorun yaşamadık.",
+      "sampleResponse": "Geçen hafta sonu arkadaşlarımızla kampüs bahçesinde küçük bir piknik yaptık. Başta hiç kimse hava güzel olacak mı bilmiyordu ama sabah güneş açtı ve her yer çok aydınlık oldu. Hepimiz evden bir şey getirdik. Arkadaşlarımın bazıları sıcak börek yaptı, birçoğu ise taze meyve ve içecek getirdi. Yemeklerin hepsi çok lezzetliydi, hiçbiri artmadı. Gün boyunca hiçbir sorun yaşamadık, kimse sıkılmadı ve bütün gün birbirimizle sohbet ettik.",
+      "rubricCriteria": [
+        {
+          "id": "a2_15_w_c1",
+          "labelUz": "Kamida 50 ta turkcha so‘z hamda kamida 6 ta gumon/jamlik olmoshi va sifati qo‘llangan",
+          "labelRu": "Минимум 50 турецких слов и не менее 6 неопределённых/обобщительных местоимений"
+        },
+        {
+          "id": "a2_15_w_c2",
+          "labelUz": "«kimse / hiç kimse / hiçbir şey / hiçbiri» faqat inkor kesim bilan to‘g‘ri moslashtirilgan",
+          "labelRu": "«kimse / hiç kimse / hiçbir şey / hiçbiri» верно согласованы с отрицательным сказуемым"
+        },
+        {
+          "id": "a2_15_w_c3",
+          "labelUz": "«bir şey / hiçbir şey» alohida yozilgan, «herkes» birlik fe’l bilan va «birkaç / hiçbir» ko‘pliksiz ot bilan ishlatilgan",
+          "labelRu": "Соблюдено раздельное написание «şey», ед. число глагола с «herkes» и ед. число сущ. после «birkaç/hiçbir»"
+        }
+      ],
+      "explanation": "Namunaviy matn 64 so‘zdan iborat bo‘lib, barcha talablarni bajaradi: hiç kimse, her yer, hepimiz, bir şey, bazıları, birçoğu, hepsi, hiçbiri, hiçbir sorun, kimse, bütün gün, birbirimizle.",
+      "explanationRu": "Образец содержит 64 слова и органично включает все целевые местоимения и правила согласования с отрицанием."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_a2_15_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "O‘zbek talaba «Hamma sinfga keldi, bir necha do‘st savol so‘radi, lekin hech qanday muammo yo‘q» gapida imlo va ko‘plik qoidalarida xato qildi. To‘g‘ri turkcha gapni tanlang:",
+      "textRu": "Ученик допустил ошибки в правописании «herkes» и числе существительных после «birkaç / hiçbir». Выберите правильный турецкий вариант:",
+      "sentenceWithError": "Herkez sınıfa geldiler, birkaç arkadaşlar soru sordu ama hiçbir sorunlar yok.",
+      "options": [
+        "Herkes sınıfa geldi, birkaç arkadaş soru sordu ama hiçbir sorun yok.",
+        "Herkez sınıfa geldi, birkaç arkadaşlar soru sordu ama hiçbir sorun yok.",
+        "Herkes sınıfa geldiler, birkaç arkadaş soru sordu ama hiçbir sorunlar yok.",
+        "Herkes sınıfa geldi, bazı arkadaş soru sordu ama hiçbir şey sorun yok."
+      ],
+      "correctIndex": 0,
+      "explanation": "«herkes» «s» bilan yozilib 3-shaxs birlik fe’l oladi («geldi»); «birkaç» va «hiçbir» dan keyin otga «-lar/-ler» qo‘shilmaydi («birkaç arkadaş», «hiçbir sorun»).",
+      "explanationRu": "«herkes» пишется с «s» и требует глагола в ед. ч. («geldi»), а после «birkaç» и «hiçbir» существительное стоит без -lar/-ler.",
+      "explanations": [
+        "To‘g‘ri! «Herkes ... geldi», «birkaç arkadaş» va «hiçbir sorun yok» barcha qoidalarga mos.",
+        "«Herkez» imlo xatosi («herkes» bo‘lishi kerak) va «birkaç arkadaşlar»da ortiqcha «-lar» bor.",
+        "«Herkes geldiler» va «hiçbir sorunlar»da ortiqcha ko‘plik qo‘shimchasi ishlatilgan.",
+        "«bazı» dan keyin ko‘plik kerak («bazı arkadaşlar»), «hiçbir şey sorun» esa noto‘g‘ri birikma."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_a2_15_001",
+      "lemma": "herkes",
+      "pos": "zamir",
+      "uz": "hamma, barcha (odamlar)",
+      "ru": "все, каждый (о людях)",
+      "exampleTr": "Bugün sınıfta herkes ödevini zamanında teslim etti.",
+      "exampleUz": "Bugun sinfda hamma vazifasini o‘z vaqtida topshirdi.",
+      "exampleRu": "Сегодня в классе все сдали домашнее задание вовремя.",
+      "topic": "Gumon va jamlik olmoshlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_15_002",
+      "lemma": "kimse",
+      "pos": "zamir",
+      "uz": "hech kim (inkorda); biror kishi (so‘roq va shartda)",
+      "ru": "никто (в отрицании); кто-нибудь (в вопросе и условии)",
+      "exampleTr": "Kapıyı çaldım ama evde kimse yoktu.",
+      "exampleUz": "Eshikni taqillatdim, lekin uyda hech kim yo‘q edi.",
+      "exampleRu": "Я постучал в дверь, но дома никого не было.",
+      "topic": "Gumon va jamlik olmoshlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_15_003",
+      "lemma": "hiç kimse",
+      "pos": "zamir",
+      "uz": "hech kim, birorta ham kishi",
+      "ru": "абсолютно никто, ни один человек",
+      "exampleTr": "Bu sırrı benden başka hiç kimse bilmiyor.",
+      "exampleUz": "Bu sirni mendan boshqa hech kim bilmaydi.",
+      "exampleRu": "Эту тайну кроме меня вообще никто не знает.",
+      "topic": "Gumon va jamlik olmoshlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_15_004",
+      "lemma": "biri",
+      "pos": "zamir",
+      "uz": "birov, bir kishi, bittasi",
+      "ru": "кто-то, один из",
+      "exampleTr": "Az önce seni telefonla biri aradı ama adını söylemedi.",
+      "exampleUz": "Biroz oldin senga birov qo‘ng‘iroq qildi, lekin ismini aytmadi.",
+      "exampleRu": "Только что тебе кто-то звонил, но не назвал своё имя.",
+      "topic": "Gumon va jamlik olmoshlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_15_005",
+      "lemma": "birisi",
+      "pos": "zamir",
+      "uz": "kimdir, biror odam",
+      "ru": "кто-то, некто",
+      "exampleTr": "Koridorda birisi bekliyor, galiba yeni komşumuz.",
+      "exampleUz": "Yo‘lakda kimdir kutyapti, shekilli yangi qo‘shnimiz.",
+      "exampleRu": "В коридоре кто-то ждёт, кажется, это наш новый сосед.",
+      "topic": "Gumon va jamlik olmoshlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_15_006",
+      "lemma": "başkası",
+      "pos": "zamir",
+      "uz": "boshqa birov, o‘zga kishi",
+      "ru": "кто-то другой, другой человек",
+      "exampleTr": "Bu işi sen yapamazsan başkası hemen üstlenebilir.",
+      "exampleUz": "Bu ishni sen qila olmasang, boshqa birov darhol zimmasiga olishi mumkin.",
+      "exampleRu": "Если ты не сможешь сделать эту работу, кто-то другой сразу возьмётся за неё.",
+      "topic": "Gumon va jamlik olmoshlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_15_007",
+      "lemma": "bir şey",
+      "pos": "zamir",
+      "uz": "bir narsa, biror narsa",
+      "ru": "что-то, что-нибудь",
+      "exampleTr": "Marketten eve dönerken soğuk bir şey alalım mı?",
+      "exampleUz": "Do‘kondan uyga qaytayotganda biror salqin narsa olaylikmi?",
+      "exampleRu": "Давай купим что-нибудь холодное по дороге домой из магазина?",
+      "topic": "Gumon va jamlik olmoshlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_15_008",
+      "lemma": "hiçbir şey",
+      "pos": "zamir",
+      "uz": "hech narsa",
+      "ru": "ничего",
+      "exampleTr": "Sabah aceleyle çıktım ve kahvaltıda hiçbir şey yemedim.",
+      "exampleUz": "Ertalab shoshib chiqdim va nonushtada hech narsa yemadim.",
+      "exampleRu": "Утром я вышел в спешке и ничего не съел на завтрак.",
+      "topic": "Gumon va jamlik olmoshlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_15_009",
+      "lemma": "her şey",
+      "pos": "zamir",
+      "uz": "hamma narsa, barcha narsa",
+      "ru": "всё",
+      "exampleTr": "Merak etme, yarınki sunum için her şey hazır.",
+      "exampleUz": "Xavotir olma, ertangi taqdimot uchun hamma narsa tayyor.",
+      "exampleRu": "Не волнуйся, к завтрашней презентации всё готово.",
+      "topic": "Gumon va jamlik olmoshlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_15_010",
+      "lemma": "bir yer",
+      "pos": "ifade",
+      "uz": "biror joy, qandaydir joy",
+      "ru": "какое-то место, куда-нибудь",
+      "exampleTr": "Akşam yemeği için sessiz bir yer bulalım.",
+      "exampleUz": "Kechki ovqat uchun tinch biror joy topaylik.",
+      "exampleRu": "Давай найдём тихое место для ужина.",
+      "topic": "Gumon va jamlik olmoshlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_15_011",
+      "lemma": "hiçbir yer",
+      "pos": "ifade",
+      "uz": "hech qayer, biron-bir joy ham",
+      "ru": "нигде, никуда",
+      "exampleTr": "Yağmur dinmediği için hafta sonu hiçbir yere gitmedik.",
+      "exampleUz": "Yomg‘ir tinmagani uchun dam olish kuni hech qayerga bormadik.",
+      "exampleRu": "Из-за того что дождь не прекращался, мы на выходных никуда не ходили.",
+      "topic": "Gumon va jamlik olmoshlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_15_012",
+      "lemma": "her yer",
+      "pos": "ifade",
+      "uz": "hamma joy, har yer",
+      "ru": "везде, повсюду",
+      "exampleTr": "Gece kar yağdı ve sabah her yer bembeyaz oldu.",
+      "exampleUz": "Kechasi qor yog‘di va ertalab hamma joy oppoq bo‘ldi.",
+      "exampleRu": "Ночью шёл снег, и утром всё вокруг стало белоснежным.",
+      "topic": "Gumon va jamlik olmoshlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_15_013",
+      "lemma": "bazıları",
+      "pos": "zamir",
+      "uz": "ba’zilari, ayrimlari",
+      "ru": "некоторые (из них)",
+      "exampleTr": "Soruların bazıları kolaydı ama son iki soru biraz zordu.",
+      "exampleUz": "Savollarning ba’zilari oson edi, lekin oxirgi ikki savol biroz qiyin edi.",
+      "exampleRu": "Некоторые из вопросов были лёгкими, но последние два оказались немного сложными.",
+      "topic": "Gumon va jamlik olmoshlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_15_014",
+      "lemma": "hepsi",
+      "pos": "zamir",
+      "uz": "hammasi, barchasi",
+      "ru": "все они, всё это",
+      "exampleTr": "Mutfaktaki elmalar çok taze, hepsini pazardan aldık.",
+      "exampleUz": "Oshxonadagi olmalar juda barra, hammasini bozordan oldik.",
+      "exampleRu": "Яблоки на кухне очень свежие, мы купили их все на рынке.",
+      "topic": "Gumon va jamlik olmoshlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_15_015",
+      "lemma": "hepimiz",
+      "pos": "zamir",
+      "uz": "hammamiz, barchamiz",
+      "ru": "все мы",
+      "exampleTr": "Gezi sonunda hepimiz çok yorulduk ama çok eğlendik.",
+      "exampleUz": "Sayohat oxirida hammamiz juda charchadik, lekin juda maroqli vaqt o‘tkazdik.",
+      "exampleRu": "В конце поездки все мы очень устали, но отлично повеселились.",
+      "topic": "Gumon va jamlik olmoshlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_15_016",
+      "lemma": "hepiniz",
+      "pos": "zamir",
+      "uz": "hammangiz, barchangiz",
+      "ru": "все вы",
+      "exampleTr": "Doğum günüme geldiğiniz için hepinize çok teşekkür ederim.",
+      "exampleUz": "Tug‘ilgan kunimga kelganingiz uchun hammangizga katta rahmat aytaman.",
+      "exampleRu": "Большое спасибо всем вам за то, что пришли на мой день рождения.",
+      "topic": "Gumon va jamlik olmoshlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_15_017",
+      "lemma": "birkaçı",
+      "pos": "zamir",
+      "uz": "bir nechtasi",
+      "ru": "несколько из них",
+      "exampleTr": "Bu kitapların birkaçı bana ait, diğerleri kütüphaneden.",
+      "exampleUz": "Bu kitoblarning bir nechtasi meniki, qolganlari kutubxonadan.",
+      "exampleRu": "Несколько из этих книг принадлежат мне, а остальные из библиотеки.",
+      "topic": "Gumon va jamlik olmoshlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_15_018",
+      "lemma": "birçoğu",
+      "pos": "zamir",
+      "uz": "ko‘pchiligi, bir talayi",
+      "ru": "многие из них",
+      "exampleTr": "Kurs arkadaşlarımızın birçoğu üniversite sınavına hazırlanıyor.",
+      "exampleUz": "Kursdoshlarimizning ko‘pchiligi universitet imtihoniga tayyorlanyapti.",
+      "exampleRu": "Многие из наших однокурсников готовятся к университетскому экзамену.",
+      "topic": "Gumon va jamlik olmoshlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_15_019",
+      "lemma": "çoğu",
+      "pos": "zamir",
+      "uz": "ko‘pi, aksariyati",
+      "ru": "большинство, большая часть",
+      "exampleTr": "Misafirlerin çoğu saat sekizden önce salona geldi.",
+      "exampleUz": "Mehmonlarning aksariyati soat sakkizdan oldin zalga keldi.",
+      "exampleRu": "Большинство гостей пришло в зал до восьми часов.",
+      "topic": "Gumon va jamlik olmoshlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_15_020",
+      "lemma": "tümü",
+      "pos": "zamir",
+      "uz": "barchasi, jami, butunlay hammasi",
+      "ru": "все целиком, вся совокупность",
+      "exampleTr": "Belgelerin tümünü tek bir mavi dosyaya yerleştirdim.",
+      "exampleUz": "Hujjatlarning barchasini bitta ko‘k papkaga joylashtirdim.",
+      "exampleRu": "Все документы целиком я сложил в одну синюю папку.",
+      "topic": "Gumon va jamlik olmoshlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_15_021",
+      "lemma": "hiçbiri",
+      "pos": "zamir",
+      "uz": "hech biri, birortasi ham",
+      "ru": "ни один из них",
+      "exampleTr": "Üç ceket denedim ama hiçbiri bana tam olmadı.",
+      "exampleUz": "Uchta kurtka kiyib ko‘rdim, lekin hech biri menga aniq tushmadi.",
+      "exampleRu": "Я примерил три куртки, но ни одна из них мне толком не подошла.",
+      "topic": "Gumon va jamlik olmoshlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_15_022",
+      "lemma": "herhangi biri",
+      "pos": "zamir",
+      "uz": "istalgan biri, har qanday biri",
+      "ru": "любой, кто угодно, что угодно",
+      "exampleTr": "Kalemlerden herhangi birini alabilirsin, hepsi güzel yazıyor.",
+      "exampleUz": "Ruchkalardan istalgan birini olishing mumkin, hammasi yaxshi yozadi.",
+      "exampleRu": "Ты можешь взять любую из ручек, все они хорошо пишут.",
+      "topic": "Gumon va jamlik olmoshlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_15_023",
+      "lemma": "diğeri",
+      "pos": "zamir",
+      "uz": "boshqasi, narigisi, ikkinchisi",
+      "ru": "другой, второй",
+      "exampleTr": "İki bilet aldım; biri benim, diğeri ise kardeşimin.",
+      "exampleUz": "Ikkita chipta oldim, biri meniki, boshqasi esa ukamniki.",
+      "exampleRu": "Я купил два билета: один мой, а другой моего брата.",
+      "topic": "Gumon va jamlik olmoshlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_15_024",
+      "lemma": "öbürü",
+      "pos": "zamir",
+      "uz": "narigisi, boshqasi",
+      "ru": "тот другой, иной",
+      "exampleTr": "Bu çanta çok ağır görünüyor, öbürünü taşıyayım.",
+      "exampleUz": "Bu sumka juda og‘ir ko‘rinyapti, narigisini ko‘taray.",
+      "exampleRu": "Эта сумка кажется очень тяжёлой, давай я понесу ту другую.",
+      "topic": "Gumon va jamlik olmoshlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_15_025",
+      "lemma": "bazı",
+      "pos": "sıfat",
+      "uz": "ba’zi, ayrim",
+      "ru": "некоторые",
+      "exampleTr": "Bazı günler işten sonra yürüyerek eve dönüyorum.",
+      "exampleUz": "Ba’zi kunlari ishdan keyin uyga piyoda qaytaman.",
+      "exampleRu": "В некоторые дни я возвращаюсь домой с работы пешком.",
+      "topic": "Gumon va jamlik olmoshlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_15_026",
+      "lemma": "birkaç",
+      "pos": "sıfat",
+      "uz": "bir necha",
+      "ru": "несколько",
+      "exampleTr": "Birkaç dakika beklersen hemen hazırlanıp geliyorum.",
+      "exampleUz": "Bir necha daqiqa kutsang, hozir tayyorlanib chiqaman.",
+      "exampleRu": "Если подождёшь несколько минут, я сейчас соберусь и приду.",
+      "topic": "Gumon va jamlik olmoshlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_15_027",
+      "lemma": "birçok",
+      "pos": "sıfat",
+      "uz": "ko‘p, bir qancha",
+      "ru": "много, множество",
+      "exampleTr": "İstanbul'da ziyaret etmek istediğim birçok tarihî yer var.",
+      "exampleUz": "Istanbulda borib ko‘rishni istagan ko‘p tarixiy joylarim bor.",
+      "exampleRu": "В Стамбуле есть много исторических мест, которые я хочу посетить.",
+      "topic": "Gumon va jamlik olmoshlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_15_028",
+      "lemma": "hiçbir",
+      "pos": "sıfat",
+      "uz": "hech qanday, hech bir",
+      "ru": "никакой, ни один",
+      "exampleTr": "Bu konuda hiçbir sorun yok, planımız aynen devam ediyor.",
+      "exampleUz": "Bu masalada hech qanday muammo yo‘q, rejamiz aynan davom etyapti.",
+      "exampleRu": "В этом вопросе нет никакой проблемы, наш план продолжается без изменений.",
+      "topic": "Gumon va jamlik olmoshlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_15_029",
+      "lemma": "herhangi bir",
+      "pos": "sıfat",
+      "uz": "biror, har qanday, istalgan",
+      "ru": "какой-либо, любой",
+      "exampleTr": "Herhangi bir sorun çıkarsa beni hemen arayabilirsin.",
+      "exampleUz": "Biror muammo chiqsa, menga darhol qo‘ng‘iroq qilishing mumkin.",
+      "exampleRu": "Если возникнет какая-либо проблема, ты можешь сразу мне позвонить.",
+      "topic": "Gumon va jamlik olmoshlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_15_030",
+      "lemma": "bütün",
+      "pos": "sıfat",
+      "uz": "butun, barcha, hamma",
+      "ru": "весь, целый, все",
+      "exampleTr": "Bütün hafta boyunca yoğun bir şekilde sınava çalıştık.",
+      "exampleUz": "Butun hafta davomida imtihonga qattiq tayyorlandik.",
+      "exampleRu": "Всю неделю мы напряжённо готовились к экзамену.",
+      "topic": "Gumon va jamlik olmoshlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_15_031",
+      "lemma": "tüm",
+      "pos": "sıfat",
+      "uz": "barcha, jamiki",
+      "ru": "все, весь",
+      "exampleTr": "Tüm sınıf bu proje için ortak bir sunum hazırladı.",
+      "exampleUz": "Barcha sinf bu loyiha uchun umumiy taqdimot tayyorladi.",
+      "exampleRu": "Весь класс подготовил общую презентацию для этого проекта.",
+      "topic": "Gumon va jamlik olmoshlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_15_032",
+      "lemma": "kendi",
+      "pos": "zamir",
+      "uz": "o‘z (o‘zlik olmoshi)",
+      "ru": "сам, свой, собственный",
+      "exampleTr": "Bu yemeği ilk kez kendi başıma yaptım.",
+      "exampleUz": "Bu taomni birinchi marta o‘zim mustaqil pishirdim.",
+      "exampleRu": "Это блюдо я впервые приготовил самостоятельно.",
+      "topic": "Gumon va jamlik olmoshlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_15_033",
+      "lemma": "birbirimiz",
+      "pos": "zamir",
+      "uz": "bir-birimiz",
+      "ru": "друг друга (о нас)",
+      "exampleTr": "Zor zamanlarda hep birbirimize destek oluyoruz.",
+      "exampleUz": "Qiyin paytlarda doim bir-birimizni qo‘llab-quvvatlaymiz.",
+      "exampleRu": "В трудные времена мы всегда поддерживаем друг друга.",
+      "topic": "Gumon va jamlik olmoshlari",
+      "cefrLevel": "A2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_a2_15_1",
+      "front": "Herkes",
+      "ipa": "[HER-kes]",
+      "partOfSpeech": "zamir",
+      "backUz": "Hamma, barcha (3-shaxs birlik fe’l bilan)",
+      "backRu": "Все, каждый (с глаголом в ед. ч.)",
+      "example": "Bugün sınıfta herkes ödevini zamanında teslim etti.",
+      "exampleUz": "Bugun sinfda hamma vazifasini o‘z vaqtida topshirdi.",
+      "exampleRu": "Сегодня в классе все сдали домашнее задание вовремя."
+    },
+    {
+      "id": "fc_tr_a2_15_2",
+      "front": "Kimse",
+      "ipa": "[KİM-se]",
+      "partOfSpeech": "zamir",
+      "backUz": "Hech kim (inkorda); biror kishi (so‘roqda)",
+      "backRu": "Никто (в отриц.); кто-нибудь (в вопросе)",
+      "example": "Kapıyı çaldım ama evde kimse yoktu.",
+      "exampleUz": "Eshikni taqillatdim, lekin uyda hech kim yo‘q edi.",
+      "exampleRu": "Я постучал в дверь, но дома никого не было."
+    },
+    {
+      "id": "fc_tr_a2_15_3",
+      "front": "Hiçbir şey",
+      "ipa": "[HİÇ-bir şey]",
+      "partOfSpeech": "zamir",
+      "backUz": "Hech narsa (doim inkor kesim bilan)",
+      "backRu": "Ничего (всегда с отрицанием)",
+      "example": "Akşama kadar hiçbir şey eksik kalmadı.",
+      "exampleUz": "Kechgacha hech narsa kam qolmadi.",
+      "exampleRu": "До вечера всего хватило, ни в чём не было недостатка."
+    },
+    {
+      "id": "fc_tr_a2_15_4",
+      "front": "Bazıları",
+      "ipa": "[ba-zı-la-RI]",
+      "partOfSpeech": "zamir",
+      "backUz": "Ba’zilari, ayrimlari",
+      "backRu": "Некоторые из них",
+      "example": "Soruların bazıları kolaydı ama son iki soru biraz zordu.",
+      "exampleUz": "Savollarning ba’zilari oson edi, lekin oxirgi ikki savol biroz qiyin edi.",
+      "exampleRu": "Некоторые вопросы были лёгкими, а последние два немного сложными."
+    },
+    {
+      "id": "fc_tr_a2_15_5",
+      "front": "Hepsi",
+      "ipa": "[HEP-si]",
+      "partOfSpeech": "zamir",
+      "backUz": "Hammasi, barchasi",
+      "backRu": "Все они, всё это",
+      "example": "Mutfaktaki elmalar çok taze, hepsini pazardan aldık.",
+      "exampleUz": "Oshxonadagi olmalar juda barra, hammasini bozordan oldik.",
+      "exampleRu": "Яблоки на кухне очень свежие, мы купили их все на рынке."
+    },
+    {
+      "id": "fc_tr_a2_15_6",
+      "front": "Hiçbiri",
+      "ipa": "[HİÇ-bi-ri]",
+      "partOfSpeech": "zamir",
+      "backUz": "Hech biri, birortasi ham",
+      "backRu": "Ни один из них",
+      "example": "Üç ceket denedim ama hiçbiri bana tam olmadı.",
+      "exampleUz": "Uchta kurtka kiyib ko‘rdim, lekin hech biri menga aniq tushmadi.",
+      "exampleRu": "Я примерил три куртки, но ни одна из них мне не подошла."
+    },
+    {
+      "id": "fc_tr_a2_15_7",
+      "front": "Birçoğu",
+      "ipa": "[BİR-ço-ğu]",
+      "partOfSpeech": "zamir",
+      "backUz": "Ko‘pchiligi, bir talayi",
+      "backRu": "Многие из них",
+      "example": "Kurs arkadaşlarımızın birçoğu üniversite sınavına hazırlanıyor.",
+      "exampleUz": "Kursdoshlarimizning ko‘pchiligi universitet imtihoniga tayyorlanyapti.",
+      "exampleRu": "Многие из наших однокурсников готовятся к экзамену в университет."
+    },
+    {
+      "id": "fc_tr_a2_15_8",
+      "front": "Herhangi biri",
+      "ipa": "[her-HAN-gi bi-Rİ]",
+      "partOfSpeech": "zamir",
+      "backUz": "Istalgan biri, har qanday biri",
+      "backRu": "Любой, кто угодно",
+      "example": "Kalemlerden herhangi birini alabilirsin, hepsi güzel yazıyor.",
+      "exampleUz": "Ruchkalardan istalgan birini olishing mumkin, hammasi yaxshi yozadi.",
+      "exampleRu": "Можешь взять любую из ручек, все они хорошо пишут."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_a2_15_m1",
+      "skillDomain": "grammar",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Emel: Salonda kimse var mı, yoksa masadaki tatlılardan bir şey kaldı mı?",
+        "Ahmet: ___"
+      ],
+      "difficulty": "easy",
+      "text": "Gumon olmoshlari va inkor mosligini saqlagan holda Emelning savoliga eng to‘g‘ri javobni tanlang:",
+      "textRu": "Выберите грамматически верный ответ на вопрос Эмель с правильным согласованием отрицательных местоимений:",
+      "options": [
+        "Hayır, salonda hiç kimse var ve masada hiçbir şey kaldı.",
+        "Hayır, salonda hiç kimse yok ve tatlıların hiçbiri kalmadı; misafirler hepsini yedi.",
+        "Hayır, salonda herkes yok ve tatlıların birçoğu kalmadı, birkaç arkadaşlar geldi.",
+        "Evet, salonda kimse yok ve tatlıların hiçbiri bitmedi, hepsiyi sakladık."
+      ],
+      "correctIndex": 1,
+      "explanation": "«hiç kimse yok», «hiçbiri kalmadı» va «hepsini yedi» (ulovchi «n» bilan) to‘liq to‘g‘ri.",
+      "explanationRu": "«hiç kimse yok», «hiçbiri kalmadı» и «hepsini yedi» (с буферной «n») грамматически безупречны.",
+      "explanations": [
+        "«hiç kimse» va «hiçbir şey» tasdiq kesimlar («var», «kaldı») bilan ishlatilmaydi.",
+        "To‘g‘ri! Barcha inkor olmoshlari inkor kesim bilan, «hepsini» esa «n» bilan to‘g‘ri tuzilgan.",
+        "«herkes yok» tabiiy emas («kimse yok» kerak) va «birkaç arkadaşlar»da ortiqcha «-lar» bor.",
+        "«Evet, kimse yok» mantiqan zid, «hepsiyi» esa xato («hepsini» bo‘lishi shart)."
+      ]
+    },
+    {
+      "id": "q_tr_a2_15_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "easy",
+      "text": "Har bir turkcha gumon va jamlik olmoshini uning aniq o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте каждое турецкое неопределённое местоимение с его точным значением:",
+      "matchPairs": [
+        { "id": "p1", "left": "hiçbiri", "right": "hech biri, birortasi ham" },
+        { "id": "p2", "left": "birçoğu", "right": "ko‘pchiligi, bir talayi" },
+        { "id": "p3", "left": "herhangi biri", "right": "istalgan biri, har qanday biri" },
+        { "id": "p4", "left": "birbirimiz", "right": "bir-birimiz" }
+      ],
+      "explanation": "hiçbiri = hech biri, birçoğu = ko‘pchiligi, herhangi biri = istalgan biri, birbirimiz = bir-birimiz.",
+      "explanationRu": "hiçbiri — ни один, birçoğu — многие, herhangi biri — любой, birbirimiz — друг друга."
+    },
+    {
+      "id": "q_tr_a2_15_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "«Misafirlerin çoğu saat sekizden önce salona geldi» gapining aniq o‘zbekcha tarjimasi qaysi?",
+      "textRu": "Какой перевод фразы «Misafirlerin çoğu saat sekizden önce salona geldi» является точным?",
+      "options": [
+        "Musofirlarning hammasi soat sakkizdan keyin zaldan chiqib ketdi",
+        "Mehmonlarning aksariyati soat sakkizdan oldin zalga keldi",
+        "Mehmonlarning hech biri soat sakkizgacha zalga kelmadi",
+        "Qo‘shnilarning bir nechtasi soat sakkizda zalni tozaladi"
+      ],
+      "correctIndex": 1,
+      "explanation": "«misafir» = mehmon («musofir» emas!), «çoğu» = aksariyati/ko‘pi, «saat sekizden önce» = soat sakkizdan oldin.",
+      "explanationRu": "«misafir» — гость (а не чужеземец), «çoğu» — большинство, «saat sekizden önce» — до восьми часов.",
+      "explanations": [
+        "«misafir» o‘zbekcha «musofir» emas, «mehmon»; shuningdek «önce» — oldin, «geldi» — keldi.",
+        "To‘g‘ri! «Misafirlerin çoğu» — mehmonlarning aksariyati, «saat sekizden önce» — sakkizdan oldin.",
+        "Gap tasdiqda («geldi») va «çoğu» (aksariyati) ishlatilgan.",
+        "Matnda qo‘shnilar yoki zalni tozalash haqida so‘z yo‘q."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_a2_15_reinf",
+    "skillDomain": "grammar",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Yomg‘ir tinmagani uchun dam olish kuni hech qayerga bormadik, uyda hamma narsani o‘zimiz tartibga soldik» gapining to‘g‘ri turkcha shakli qaysi?",
+    "textRu": "Закрепление: выберите правильный турецкий перевод для «Поскольку дождь не прекращался, мы на выходных никуда не ходили, а дома всё сами привели в порядок»:",
+    "options": [
+      "Yağmur dinmediği için hafta sonu hiçbir yere gitmedik, evde her şeyi kendi başımıza düzenledik.",
+      "Yağmur dinmediği için hafta sonu hiçbir yere gittik, evde herşey kendi başımıza düzenledik.",
+      "Yağmur dinmediği için hafta sonu her yere gitmedik, evde hiçbir şey kendi başımıza düzenledik.",
+      "Yağmur dinmediği için hafta sonu bir yer gitmedik, evde her şeyi başkası düzenledik."
+    ],
+    "correctIndex": 0,
+    "explanation": "«hiçbir yere gitmedik» (inkor + inkor), «her şeyi» (alohida yozilgan + tushum kelishigi) va «kendi başımıza» (o‘zimiz mustaqil) to‘liq to‘g‘ri.",
+    "explanationRu": "«hiçbir yere gitmedik», раздельное «her şeyi» и «kendi başımıza» — полностью верный вариант.",
+    "explanations": [
+      "To‘g‘ri! Inkor mosligi («hiçbir yere gitmedik»), «her şeyi» imlosi va «kendi başımıza» aniq qo‘llangan.",
+      "«hiçbir yere» tasdiq fe’l («gittik») bilan ishlatilmaydi, «herşey» esa qo‘shib yozilmaydi.",
+      "«her yere gitmedik» (hamma joyga bormadik) va «hiçbir şey düzenledik» (inkorsiz!) noto‘g‘ri.",
+      "«bir yer» jo‘nalish kelishigisiz qolgan va «başkası» (boshqa birov) ma’noni buzadi."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "misafir",
+      "turkishMeaningUz": "mehmon",
+      "turkishMeaningRu": "гость",
+      "uzbekLookalike": "musofir",
+      "uzbekMeaning": "o‘zga yurtda yurgan kishi, g‘arib (TR: gurbetçi / yolcu)",
+      "exampleTr": "Misafirlerin çoğu saat sekizden önce salona geldi ve herkes çok mutlu oldu."
+    }
+  ],
+  "coversAuditGaps": [
+    "Full A2 indefinite & universal pronoun matrix across person/thing/place (herkes, kimse, hiç kimse, biri/birisi, başkası, bir şey, hiçbir şey, her şey, bir yer, hiçbir yer, her yer)",
+    "Partitive indefinite pronouns & determiners with strict number and negation agreement (bazıları, hepsi, hepimiz, hepiniz, birkaçı, birçoğu, çoğu, tümü, hiçbiri, herhangi biri; birkaç/birçok/hiçbir + singular noun)",
+    "High-frequency Uzbek L1 false friend in social events (misafir = mehmon ≠ uz. musofir)"
+  ],
+  "culturalNoteUz": "Turkiyada «misafir» (mehmon) tushunchasi juda e’zozlanadi — «Misafir umduğunu değil, bulduğunu yer» (Mehmon kutganini emas, borini yeydi) degan maqol mehmondo‘stlikning samimiyligini bildiradi. Shuningdek, rasmiy va norasmiy nutqda «herkes» so‘zi ko‘plik ma’nosini bersa-da, fe’l deyarli doim birlikda aytiladi («Herkes geldi»).",
+  "culturalNoteRu": "В Турции гостеприимство (misafirperverlik) занимает особое место, а «misafir» всегда означает «гость». В живой и официальной речи после «herkes» сказуемое ставится в единственном числе («Herkes geldi»).",
+  "reviewStatus": "published"
+}

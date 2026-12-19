@@ -1,0 +1,1000 @@
+{
+  "id": "lesson_tr_a2_19",
+  "skillId": "skill_tr_reading",
+  "skillDomain": "reading",
+  "cefrLevel": "A2",
+  "estimatedMinutes": 22,
+  "episodeTitle": "19-qism · Sayohat kundaligi, shahar taassurotlari va tarjimayi hol",
+  "title": "Sayohat kundaligi, shahar taassurotlari va tarjimayi hol hikoyalarini o‘qish",
+  "titleRu": "Чтение путевых дневников, впечатлений о городах и кратких биографий",
+  "summary": "Sayohat kundaliklari va qisqa tarjimayi hol matnlarida -dı/-mış o‘tgan zamonlari, idi ek-fiili, shahar va me’morchilik taassurotlari hamda xronologik voqealar zanjirini o‘qib tushunish.",
+  "summaryRu": "Понимание путевых дневников и кратких биографий: времена -dı и -mış, именное прошедшее idi, описание городских впечатлений и хронологической последовательности событий.",
+  "canDoUz": "Turk tilidagi sayohat kundaliklari, shahar haqidagi taassurot matnlari va mashhur insonlarning qisqa tarjimayi hollarini o‘qib, asosiy faktlar, xronologiya va muallif kayfiyatini aniq ajrata olaman.",
+  "canDoRu": "Могу читать путевые дневники, впечатления о городах и краткие биографии на турецком, точно выделяя факты, хронологию жизни и эмоциональную оценку автора.",
+  "sceneVisualId": "scene_cappadocia_travel",
+  "sceneVisualAltUz": "Kapadokiyada quyosh chiqishini, qoyalar manzarasini va havo sharlarini kuzatayotgan sayohatchilar tasviri.",
+  "sceneVisualAltRu": "Иллюстрация путешественников в Каппадокии на рассвете с видом на скалы и воздушные шары.",
+  "hookUz": "Sayohatdan qaytgan do‘stingizning kundaligini yoki bir turk yozuvchisining hayot yo‘lini o‘qish — A2 darajada tilni chinakam his qilishning eng yoqimli usuli! Bugun shahar taassurotlari va tarjimayi hol matnlarini o‘qib tushunish sirlarini hamda «hayran kalmak ≠ hayron qolmoq» tuzog‘ini o‘rganamiz.",
+  "hookRu": "Чтение путевых дневников и коротких биографий — лучший способ по-настоящему почувствовать живой турецкий на уровне A2! Сегодня научимся разбирать хронологию, городские описания и отличать «hayran kalmak» от обычного удивления.",
+  "dialogueAudioId": "audio_tr_a2_19",
+  "dialogueLines": [
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Hoş geldin Ahmet! Kapadokya ve İzmir seyahatin nasıl geçti? Günlüğüne yine bol bol not aldın mı?",
+      "uz": "Xush kelibsan, Ahmet! Kapadokiya va Izmir sayohating qanday o‘tdi? Kundaligingga yana ko‘plab qaydlar yozdingmi?",
+      "ru": "С возвращением, Ахмет! Как прошла твоя поездка в Каппадокию и Измир? Ты снова сделал много записей в дневнике?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Hoş bulduk Emel! Gerçekten unutulmaz bir geziydi. Her akşam günlüğüme o günkü izlenimlerimi ve gördüğüm yerleri yazdım.",
+      "uz": "Xush ko‘rdik, Emel! Chindan ham unutilmas sayohat bo‘ldi. Har oqshom kundaligimga o‘sha kungi taassurotlarim va ko‘rgan joylarimni yozib bordim.",
+      "ru": "Спасибо, Эмель! Это была действительно незабываемая поездка. Каждый вечер я записывал в дневник впечатления за день и увиденные места."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Seni en çok hangi şehir etkiledi? Kapadokya'nın sabah manzarası fotoğraflardaki kadar büyüleyici miydi?",
+      "uz": "Senga eng ko‘p qaysi shahar ta’sir qildi? Kapadokiyaning tonggi manzarasi suratlardagidek maftunkormidi?",
+      "ru": "Какой город впечатлил тебя больше всего? Утренний пейзаж Каппадокии был таким же завораживающим, как на фото?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Hatta daha da etkileyiciydi! Gün doğumunda vadideki eski taş evlere ve manzaraya hepimiz hayran kaldık. Sabahları orası çok huzurlu oluyor.",
+      "uz": "Hatto yanada ta’sirliroq edi! Quyosh chiqishida vodiydagi eski tosh uylar va manzaraga hammamiz maftun bo‘ldik. Ertalablari u yer juda osoyishta bo‘lar ekan.",
+      "ru": "Даже ещё более впечатляющим! На рассвете мы все пришли в восторг от старых каменных домов в долине и этого вида. По утрам там очень спокойно."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "İzmir'de neler yaptın? Sahilde ve eski çarşıda dolaşmaya vaktin oldu mu?",
+      "uz": "Izmirda nimalar qilding? Sohilda va eski bozorda aylanishga vaqting bo‘ldimi?",
+      "ru": "А что ты делал в Измире? Успел погулять по набережной и старому базару?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Evet, İzmir sahili akşamları çok canlıydı. Eski çarşıda yürürken küçük bir sahaf keşfettim ve oradan ünlü bir yazarın biyografisini aldım.",
+      "uz": "Ha, Izmir sohili kechqurunlari juda jonli edi. Eski bozorda yurib, kichik bir eski kitoblar do‘konini kashf etdim va u yerdan mashhur bir yozuvchining tarjimayi holini oldim.",
+      "ru": "Да, набережная Измира по вечерам была очень оживлённой. Гуляя по старому базару, я открыл для себя букинистическую лавку и купил там биографию известного писателя."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Harika! Kimin hayat hikâyesini okuyorsun? O yazarın eserleri kolay anlaşılıyor mu?",
+      "uz": "Ajoyib! Kimning hayot hikoyasini o‘qiyapsan? U yozuvchining asarlari oson tushuniladimi?",
+      "ru": "Здорово! Чью историю жизни ты читаешь? Произведения этого писателя легко читаются?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Sait Faik'in yaşamını okuyorum. Çocukluk yılları Sakarya'da geçmiş, gençliğinde İstanbul'da okumuş ve adalardaki sıradan insanların hayatını anlatan çok sıcak eserler yazmış.",
+      "uz": "Sait Foikning hayotini o‘qiyapman. Bolalik yillari Sakaryada o‘tibdi, yoshligida Istanbulda o‘qibdi va orollardagi oddiy odamlarning hayotini tasvirlovchi juda samimiy asarlar yozibdi.",
+      "ru": "Я читаю о жизни Саита Фаика. Его детство прошло в Сакарье, в юности он учился в Стамбуле и написал очень тёплые произведения о жизни простых людей на островах."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Kitabı bitirince bana da ödünç verir misin? Hem senin seyahat günlüğündeki fotoğraflara da bakmak istiyorum!",
+      "uz": "Kitobni tugatganingda menga ham berib turasanmi? Hamda sening sayohat kundaligingdagi suratlarni ham ko‘rmoqchiman!",
+      "ru": "Когда дочитаешь книгу, дашь и мне почитать? А ещё я хочу посмотреть фотографии из твоего путевого дневника!"
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_a2_19_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Dialogga ko‘ra Ahmet Izmirning eski bozorida nimani kashf etdi va qanday kitob sotib oldi?",
+    "textRu": "Что Ахмет открыл для себя на старом базаре в Измире и какую книгу купил согласно диалогу?",
+    "options": [
+      "Yangi shahar xaritasini topdi va Kapadokiya haqida qo‘llanma oldi",
+      "Kichik eski kitoblar do‘konini (sahaf) kashf etdi va mashhur yozuvchi Sait Foikning tarjimayi holini oldi",
+      "Tarixiy saroyga kirdi va u yerdan rasm albomi sotib oldi",
+      "Sohilda tinch qahvaxona topdi va Emelga kundalik daftar oldi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ahmet «Eski çarşıda yürürken küçük bir sahaf keşfettim ve oradan ünlü bir yazarın biyografisini aldım» va keyingi qatorda «Sait Faik'in yaşamını okuyorum» deb aytadi.",
+    "explanationRu": "Ахмет говорит, что на старом базаре открыл букинистическую лавку («küçük bir sahaf keşfettim») и купил биографию писателя Саита Фаика.",
+    "explanations": [
+      "Dialogda xarita yoki qo‘llanma sotib olish haqida aytilmagan.",
+      "To‘g‘ri! Ahmet eski bozorda kichik bukinist do‘konini kashf etib, Sait Foik tarjimayi holini sotib olgan.",
+      "Tarixiy saroy va rasm albomi dialogda tilga olinmagan.",
+      "Kundalik daftarni Ahmet o‘zi safar davomida yozib borgan, Izmirdan Emelga daftar olmagan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Ikki o‘qish janri",
+      "badgeRu": "Два жанра чтения",
+      "title": "Sayohat kundaligi (-dı) va Tarjimayi hol (-dı / -mış)",
+      "titleRu": "Путевой дневник (-dı) и Биография (-dı / -mış)",
+      "turkishText": "Sabah sahilde dolaştım, manzaraya hayran kaldım.  |  Yazar 1930'da doğdu; çocukluğu küçük bir kasabada geçmiş.",
+      "pronunciation": "Kundalik: Men ko‘rdim → -dı / -ydı · Tarjimayi hol: fakt (-dı) yoki hikoya/o‘qilgan ma’lumot (-mış)",
+      "uzExplanation": "Sayohat kundaligida muallif o‘zi ko‘rgan va boshdan kechirgan voqealarni aniq o‘tgan zamon (-dı) hamda holat ifodalovchi «idi» (-ydı) bilan yozadi. Tarjimayi hol (biyografi) matnlarida esa tarixiy yillar va aniq faktlar -dı bilan, hikoyaviy yoki boshqalardan eshitilgan/o‘qilgan tafsilotlar esa ko‘pincha -mış bilan beriladi.",
+      "ruExplanation": "В путевом дневнике личный опыт передаётся прошедшим временем -dı и связкой idi (-ydı). В биографиях даты и факты идут с -dı, а пересказанные из книг подробности часто передаются с помощью -mış."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Xronologiya zanjiri",
+      "badgeRu": "Хронологическая цепочка",
+      "title": "Tarjimayi hol matnini tez tushunish uchun 5 asosiy bosqich",
+      "titleRu": "5 ключевых вех для быстрого чтения биографии",
+      "turkishText": "... yılında doğdu → ... büyüdü → ... mezun oldu → ilk eserini yazdı → ... tanındı",
+      "pronunciation": "[doğ-DU · bü-yü-DÜ · me-ZUN ol-DU · e-se-ri-Nİ yaz-DI]",
+      "uzExplanation": "Biografik matnni o‘qiganda sanalar va payt ko‘rsatkichlariga e’tibor bering: «çocukluk yılları» (bolalik yillari), «gençliğinde» (yoshligida), «üniversiteden mezun olduktan sonra» (universitetni bitirgandan so‘ng), «daha sonra» (keyinchalik). Bu belgilar savollarga tez javob topishga yordam beradi.",
+      "ruExplanation": "При чтении биографий ориентируйтесь на вехи и маркеры времени: «çocukluk yılları», «gençliğinde», «mezun olduktan sonra», «daha sonra». Они сразу выстраивают линию жизни героя."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Shahar va taassurotlar",
+      "badgeRu": "Город и впечатления",
+      "title": "Sayohat kundaligidagi joylar va yorqin sifatlar",
+      "titleRu": "Места и яркие прилагательные из путевых заметок",
+      "turkishText": "manzara · sahil · ada · kale · cami · saray · çarşı  |  tarihî · etkileyici · unutulmaz · büyüleyici · canlı · huzurlu",
+      "pronunciation": "[MAN-za-ra · sa-HİL · ta-ri-HÎ · et-ki-le-yi-Cİ · bü-yü-le-yi-Cİ · hu-zur-LU]",
+      "uzExplanation": "Kundalikda shaharning ruhini ikki qarama-qarshi sifat juda yaxshi ochib beradi: «canlı» (gavjum, jo‘shqin, hayot qaynagan — masalan, Kadıköy) va «huzurlu» (tinch, osoyishta, xotirjam — masalan, erta tonggi qirg‘oq). «Tarihî» so‘zida oxirgi «î» cho‘ziqroq aytiladi.",
+      "ruExplanation": "Атмосферу города отлично передаёт контраст «canlı» (оживлённый, кипящий жизнью) и «huzurlu» (спокойный, умиротворённый). В слове «tarihî» последний гласный произносится чуть протяжнее."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Sayohat va ijod fe’llari",
+      "badgeRu": "Глаголы путешествий и творчества",
+      "title": "Kashf etish, aylanish va hayot yo‘li so‘zlari",
+      "titleRu": "Слова об открытиях, прогулках и жизненном пути",
+      "turkishText": "keşfetmek · dolaşmak · hayran kalmak · doğmak · büyümek · mezun olmak · yazar · sanatçı · eser",
+      "pronunciation": "[keş-fet-MEK · do-laş-MAK · hay-RAN kal-MAK · me-ZUN ol-MAK · sa-nat-ÇI]",
+      "uzExplanation": "«Keşfetmek» (yangi joyni kashf etmoq — «keşif + etmek» birikishida «i» tushadi!), «dolaşmak» (bemalol aylanib kezmoq) va «anı» (xotira) sayohat matnlarining yuragi. «Sanatçı» esa keng ma’noda rassom, haykaltarosh, musiqachi yoki san’atkor deganidir.",
+      "ruExplanation": "В глаголе «keşfetmek» (открывать для себя) выпадает гласный «i» из «keşif». «Dolaşmak» — неспешно прогуливаться, «anı» — воспоминание, «sanatçı» — деятель искусства (художник, музыкант, артист)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe",
+      "badgeRu": "Узбекский ↔ Турецкий",
+      "title": "«hayran kalmak» (-a) va «mezun olmak» (-dan) kelishik tuzog‘i!",
+      "titleRu": "Ловушки падежей: «hayran kalmak» (-a) и «mezun olmak» (-dan)!",
+      "turkishText": "Şehrin mimarisine hayran kaldım.  |  Ablam İstanbul Üniversitesinden mezun oldu.",
+      "pronunciation": "bir şeye hayran kalmak (-a/-e)  ·  bir okuldan mezun olmak (-dan/-den)",
+      "uzExplanation": "O‘zbek tilida «universitetni bitirdi» (tushum -ni) deymiz, lekin turk tilida «mezun olmak» HAR DOIM chiqish kelishigini (-dan/-den) oladi: «üniversiteden mezun oldu». Xuddi shunday, «hayran kalmak» esa jo‘nalish kelishigini (-a/-e) talab qiladi: «manzaraya hayran kaldık».",
+      "ruExplanation": "В отличие от «окончить университет» (вин. п.), в турецком «mezun olmak» строго требует исходного падежа (-dan/-den): «üniversiteden mezun oldu». А «hayran kalmak» требует дательного (-a/-e): «manzaraya hayran kaldık».",
+      "wrongUzbekTransfer": "Manzaradan hayran kaldım ve ablam bu üniversiteyi mezun oldu. (❌)",
+      "naturalTurkish": "Manzaraya hayran kaldım ve ablam bu üniversiteden mezun oldu."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Ma’no farqi!",
+      "badgeRu": "Ложный друг · Разница значений!",
+      "title": "hayran kalmak ≠ hayron qolmoq (ajablanmoq)!",
+      "titleRu": "hayran kalmak — восхититься, а НЕ просто удивиться (şaşırmak)!",
+      "turkishText": "manzaraya hayran kalmak  |  habere şaşırmak  |  huzurlu bir kasaba",
+      "pronunciation": "[hay-RAN kal-MAK = qoyil qolmoq / maftun bo‘lmoq · şa-şır-MAK = hayron qolmoq]",
+      "uzExplanation": "O‘zbek tilida «hayron qolmoq» ko‘pincha tushunmaslik, ajablanish yoki noxush yangilikka taajjublanishni bildiradi («Nega kelmadi deb hayron qoldim»). Turk tilida esa «hayran kalmak» FAQAT ijobiy ma’noda — go‘zallik, mahorat yoki asarga qoyil qolib maftun bo‘lishni bildiradi! Oddiy ajablanish uchun «şaşırmak» ishlating. Shuningdek, «huzurlu» — «huzurida» emas, balki «tinch, osoyishta, xotirjam» deganidir.",
+      "ruExplanation": "Узбекское «hayron qolmoq» означает удивление или недоумение (по-турецки это «şaşırmak»). Турецкое «hayran kalmak» всегда выражает глубокое восхищение красотой или талантом! А «huzurlu» означает «умиротворённый, спокойный».",
+      "wrongUzbekTransfer": "Otobüsün iptal olmasına çok hayran kaldım. (❌)",
+      "naturalTurkish": "Otobüsün iptal olmasına çok şaşırdım ama şehrin eski sokaklarına hayran kaldım."
+    }
+  ],
+  "grammarLab": {
+    "title": "Taassurot sifati va idi zanjiri: etki → etkile → etkileyici → etkileyiciydi",
+    "titleRu": "Цепочка прилагательного впечатления и idi: etki → etkile → etkileyici → etkileyiciydi",
+    "root": "etki",
+    "rootMeaningUz": "ta’sir",
+    "rootMeaningRu": "влияние, впечатление",
+    "harmonyType": "4-way",
+    "chain": [
+      {
+        "suffix": "-le",
+        "surfaceForm": "etkile",
+        "triggerVowel": "i (ince)",
+        "ruleNoteUz": "Otdan fe’l yasovchi «-le» qo‘shimchasi ingichka «i» dan keyin qo‘shilib «ta’sir qilmoq» fe’lini yasaydi.",
+        "ruleNoteRu": "Аффикс «-le» после мягкой «i» образует глагол «впечатлять, воздействовать».",
+        "meaningUz": "ta’sir qil (fe’l o‘zagi)",
+        "meaningRu": "впечатляй (основа)"
+      },
+      {
+        "suffix": "-yici",
+        "surfaceForm": "etkileyici",
+        "triggerVowel": "e (ince, düz) + y",
+        "ruleNoteUz": "Unlidan keyin «y» bog‘lovchisi bilan «-ici» qo‘shilib sifat yasaydi: ta’sirli, hayratlanarli.",
+        "ruleNoteRu": "С соединительной «y» после гласной «e» аффикс «-ici» образует прилагательное «впечатляющий».",
+        "meaningUz": "ta’sirli, hayratlanarli",
+        "meaningRu": "впечатляющий"
+      },
+      {
+        "suffix": "-ydi",
+        "surfaceForm": "etkileyiciydi",
+        "triggerVowel": "i (ince, düz) + y",
+        "ruleNoteUz": "Ek-fiil o‘tgan zamon «idi» unli bilan tugagan sifatga «-ydi» bo‘lib birikadi: ta’sirli edi.",
+        "ruleNoteRu": "Прошедшее время именного сказуемого «idi» после гласной присоединяется как «-ydi»: был впечатляющим.",
+        "meaningUz": "ta’sirli edi",
+        "meaningRu": "был впечатляющим"
+      }
+    ],
+    "challengePromptUz": "«Bu kichik sohil shaharchasi erta tongda juda osoyishta edi» gapida «huzurlu + idi» birikmasining to‘g‘ri shaklini tanlang:",
+    "challengePromptRu": "Выберите правильную форму «huzurlu + idi» в предложении «Этот маленький прибрежный городок был очень спокойным ранним утром»:",
+    "challengeStem": "Bu küçük sahil kasabası sabah erken saatlerde çok ___ (huzurlu + idi).",
+    "challengeOptions": ["huzurluydu", "huzurludi", "huzurlüydü", "huzurluydı"],
+    "correctOptionIndex": 0,
+    "explanationUz": "«huzurlu» so‘zi qalin va lablangan «u» unlisi bilan tugaydi; unlidan keyin «y» va 4-yo‘nalishli uyg‘unlikda «-du» keladi: huzurluydu.",
+    "explanationRu": "Слово «huzurlu» оканчивается на твёрдую губную «u», поэтому «idi» присоединяется как «-ydu»: huzurluydu."
+  },
+  "speaking": {
+    "scenario": "Sayohatda ko‘rgan shahringiz haqidagi taassurotlaringiz va esda qolarli bir xotirangizni so‘zlab berish",
+    "scenarioRu": "Рассказ о впечатлениях от города, в котором вы побывали, и о памятном моменте путешествия",
+    "targetPhrase": "Kapadokya'nın sabah manzarasına hayran kaldım; eski taş sokaklarda dolaşıp küçük bir atölye keşfetmek unutulmaz bir anıydı.",
+    "pronunciationGuide": "[ka-pa-DOK-ya-nın sa-BAH man-za-ra-sı-NA hay-RAN kal-DIM · es-Kİ taş so-kak-lar-DA do-la-ŞIP kü-ÇÜK bir a-TÖL-ye keş-fet-MEK u-nu-tul-MAZ bir a-NIY-dı]",
+    "meaningUz": "Kapadokiyaning tonggi manzarasiga maftun bo‘ldim; eski tosh ko‘chalarda aylanib kichik ustaxonani kashf etish unutilmas xotira bo‘ldi.",
+    "meaningRu": "Я восхитился утренним пейзажем Каппадокии; прогулка по старым каменным улочкам и открытие маленькой мастерской стали незабываемым воспоминанием.",
+    "roleplayPromptTr": "Son gezdiğin şehir hangisiydi? Oradaki izlenimlerini, en çok beğendiğin tarihî yerleri ve unutulmaz bir anını anlatır mısın?",
+    "roleplayPromptUz": "Oxirgi marta qaysi shaharga sayohat qilding? U yerdagi taassurotlaring, eng yoqqan tarixiy joylaring va unutilmas xotirangni aytib berasanmi?",
+    "roleplayPromptRu": "Какой город ты посетил последним? Расскажешь о своих впечатлениях, любимых исторических местах и одном незабываемом моменте?",
+    "modelReplies": [
+      "Geçen yaz Bursa'ya gittim. Şehrin tarihî camilerine ve eski çarşısına hayran kaldım. Sabah erken saatlerde dar sokaklarda dolaşmak çok huzurluydu.",
+      "Geçen ay İstanbul'da Büyükada'ya vapurla geçtim. Ada hem çok sakin hem de büyüleyiciydi; sahilde bisikletle dolaşıp güzel manzaralar seyrettik."
+    ],
+    "tipsUz": [
+      "«hayran kaldım» deganda maftun bo‘lgan narsangizga albatta «-a/-e» qo‘shimchasini ulang («mimarisine hayran kaldım», «manzarasına hayran kaldım»).",
+      "«tarihî» so‘zidagi «î» ni bir oz cho‘zibroq, «etkileyiciydi» so‘zida esa «-ydi» oldidan ohangni tushirmay ravon ayting."
+    ],
+    "tipsRu": [
+      "С глаголом «hayran kalmak» обязательно ставьте дательный падеж (-a/-e): «manzarasına hayran kaldım».",
+      "В слове «tarihî» слегка удлиняйте конечное «î», а «etkileyiciydi» произносите слитно, без лишней паузы перед «-ydi»."
+    ]
+  },
+  "reading": {
+    "title": "Kapadokya sayohat kundaligim va bir kulol-yozuvchining hayot hikoyasi",
+    "titleRu": "Мой путевой дневник из Каппадокии и история жизни одного художника-писателя",
+    "passageTr": "14 Mayıs, Ürgüp. Bugün Kapadokya seyahatimin üçüncü günü ve günlüğüme yazacak harika anılar biriktirdim. Sabah altıda uyandım, taş otelimizin terasına çıktım ve gökyüzünde yükselen balonların büyüleyici manzarasını seyrettim. Hava serin, vadi ise inanılmaz derecede huzurluydu. Kahvaltıdan sonra haritaya bakmadan eski çarşıda ve dar sokaklarda dolaştım. Küçük bir çıkmaz sokakta tarihî bir taş evden dönüştürülmüş sakin bir seramik müzesi keşfettim. Müzenin girişinde ünlü yerel sanatçı ve yazar Kemal Kaya'nın kısa biyografisi asılıydı. Metne göre Kemal Kaya 1948 yılında Nevşehir'de doğdu ve çocukluk yılları dedesinin çömlek atölyesinde geçti. Gençliğinde İstanbul'a taşındı ve 1971 yılında güzel sanatlar fakültesinden mezun oldu. Uzun yıllar Avrupa'daki farklı şehirleri gezdikten sonra doğduğu kasabaya geri döndü. Yaşamı boyunca hem yüzlerce seramik eser üretti hem de Anadolu köylerindeki geleneksel hayatı anlatan dört kitap yazdı. Salonlarda sergilenen mavi desenli tabaklara gerçekten hayran kaldım. Akşam sahil şehirleri kadar canlı küçük bir meydanda çay içerken bu gezinin benim için ne kadar etkileyici ve unutulmaz olduğunu bir kez daha düşündüm.",
+    "question": {
+      "id": "q_tr_a2_19_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Sayohat kundaligiga ko‘ra muallif nonushtadan keyin kichik berk ko‘chada nimani kashf etdi?",
+      "textRu": "Что автор обнаружил в маленьком тупике после завтрака согласно путевому дневнику?",
+      "options": [
+        "Yangi havo sharlari uchiriladigan katta maydonni",
+        "Tarixiy tosh uydan aylantirilgan sokin keramika muzeyini",
+        "Qadimiy qal’a ichidagi katta kitob bozorini",
+        "Dengiz bo‘yidagi gavjum choyxonani"
+      ],
+      "correctIndex": 1,
+      "explanation": "Matnda «Küçük bir çıkmaz sokakta tarihî bir taş evden dönüştürülmüş sakin bir seramik müzesi keşfettim» deb aniq yozilgan.",
+      "explanationRu": "В дневнике сказано: «Küçük bir çıkmaz sokakta tarihî bir taş evden dönüştürülmüş sakin bir seramik müzesi keşfettim».",
+      "explanations": [
+        "Havo sharlarini muallif nonushtadan oldin mehmonxona ayvonidan tomosha qilgan.",
+        "To‘g‘ri! Muallif tarixiy tosh uyda ochilgan sokin keramika muzeyini kashf etgan.",
+        "Matnda qal’a yoki kitob bozori tilga olinmagan.",
+        "Urgup dengiz bo‘yida emas; «sahil şehirleri kadar canlı» qiyoslash sifatida kichik maydon uchun ishlatilgan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_a2_19_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Muzeydagi tarjimayi holga ko‘ra Kemal Kaya 1971-yilda nima qildi va keyinroq qayerga qaytdi?",
+        "textRu": "Что Кемаль Кая сделал в 1971 году и куда вернулся позже согласно биографии в музее?",
+        "options": [
+          "1971-yilda Nevshehirda tug‘ildi va keyinroq Istanbulga ko‘chdi",
+          "1971-yilda nafis san’at fakultetini bitirdi va Yevropa shaharlarini kezganidan keyin tug‘ilgan shaharchasiga qaytdi",
+          "1971-yilda birinchi kitobini yozdi va Yevropada butunlay yashab qoldi",
+          "1971-yilda bobosining ustaxonasini sotdi va Izmirga ko‘chib ketdi"
+        ],
+        "correctIndex": 1,
+        "explanation": "Matnda «1971 yılında güzel sanatlar fakültesinden mezun oldu. Uzun yıllar Avrupa'daki farklı şehirleri gezdikten sonra doğduğu kasabaya geri döndü» deyilgan.",
+        "explanationRu": "В тексте указано: в 1971 году он окончил факультет изящных искусств («mezun oldu»), а после путешествий по Европе вернулся в родной городок.",
+        "explanations": [
+          "U 1971-yilda emas, 1948-yilda tug‘ilgan.",
+          "To‘g‘ri! Xronologiya aniq: 1948 tug‘ilish → 1971 bitirish → Yevropa sayohatlari → tug‘ilgan shaharchasiga qaytish.",
+          "U Yevropada yashab qolmagan, aksincha ona shaharchasiga qaytib kelgan.",
+          "Ustaxonani sotish yoki Izmirga ko‘chish haqida matnda hech narsa yo‘q."
+        ]
+      },
+      {
+        "id": "q_tr_a2_19_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "easy",
+        "text": "Matndagi «Salonlarda sergilenen mavi desenli tabaklara gerçekten hayran kaldım» gapidan muallifning munosabati haqida qanday xulosa chiqadi?",
+        "textRu": "Какое отношение автора выражает фраза «mavi desenli tabaklara gerçekten hayran kaldım»?",
+        "options": [
+          "Muallif likopchalar narxini ko‘rib biroz norozi bo‘lgan",
+          "Muallif moviy naqshli likopchalarni tushunmay ikkilanib qolgan",
+          "Muallif moviy naqshli likopchalarning go‘zalligiga qattiq maftun bo‘lgan va qoyil qolgan",
+          "Muallif likopchalarni yoqtirmay zaldagi ko‘rgazmani tez tark etgan"
+        ],
+        "correctIndex": 2,
+        "explanation": "Turk tilida «hayran kalmak» chuqur hayratlanish, qoyil qolish va maftun bo‘lishni bildiradi.",
+        "explanationRu": "В турецком «hayran kalmak» всегда выражает сильное восхищение и восторг.",
+        "explanations": [
+          "Matnda narx yoki norozilik haqida umuman so‘z yo‘q.",
+          "Ikkilanish yoki shunchaki ajablanish «şaşırmak» bo‘ladi, «hayran kalmak» esa chuqur zavq va qoyil qolishdir.",
+          "To‘g‘ri! «hayran kaldım» — yuksak baho va maftunlik ifodasi.",
+          "Muallif ko‘rgazmani juda yoqtirgan va sayohatini «etkileyici ve unutulmaz» deb baholagan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_a2_19_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "easy",
+      "text": "Tarjimayi hol gapida «mezun olmak» fe’li bilan to‘g‘ri kelishikda keladigan so‘zni yozing («üniversite» + to‘g‘ri kelishik):",
+      "textRu": "Впишите слово «üniversite» в правильном падеже для глагола «mezun olmak» в биографическом предложении:",
+      "blankTemplate": "— Ablan ne zaman öğretmenliğe başladı?\n— Geçen yıl Ankara'daki ___ mezun oldu ve hemen çalışmaya başladı.",
+      "acceptedAnswers": ["üniversiteden", "Üniversiteden"],
+      "explanation": "Turk tilida «mezun olmak» doimo chiqish kelishigi (-dan/-den) bilan keladi: «üniversiteden mezun oldu» («üniversiteyi» emas!).",
+      "explanationRu": "Глагол «mezun olmak» всегда требует исходного падежа (-dan/-den): «üniversiteden mezun oldu».",
+      "wrongFeedback": "«üniversite» so‘ziga chiqish kelishigi «-den» qo‘shimchasini ulang: üniversiteden.",
+      "wrongFeedbackRu": "Присоедините к «üniversite» аффикс исходного падежа «-den»: üniversiteden."
+    },
+    "freePrompt": {
+      "id": "q_tr_a2_19_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 50,
+      "text": "O‘zingiz borgan bir shahar haqida sayohat kundaligi sahifasini YOKI siz hurmat qiladigan bir inson (yozuvchi, san’atkor yoki yaqiningiz) haqida kamida 50 so‘zlik qisqa tarjimayi hol yozing. Matnda -dı/-mış o‘tgan zamonlari, idi (-ydı) hamda dars lug‘atidan kamida 5 ta so‘z (masalan: seyahat, manzara, dolaşmak, keşfetmek, hayran kalmak, huzurlu, doğmak, mezun olmak, eser) ishlating.",
+      "textRu": "Напишите страницу путевого дневника о посещённом городе ИЛИ краткую биографию уважаемого человека (писателя, художника или близкого) не короче 50 слов. Используйте прошедшие времена -dı/-mış, форму idi (-ydı) и минимум 5 слов из словаря урока.",
+      "contextSnippet": "Yordamchi qoliplar: Geçen yaz ... seyahatine çıktım. | Sabah ... dolaştım ve ... keşfettim. | ... manzarasına hayran kaldım. | ... yılında doğdu, ... mezun oldu ve ...",
+      "sampleResponse": "Geçen sonbahar ailemle birlikte Semerkant'a unutulmaz bir seyahat yaptık. İlk gün sabah erken saatlerde tarihî meydanda dolaştım; hava serin ve şehir çok huzurluydu. Eski çarşıda yürürken küçük bir çay evi keşfettik ve orada yerel ustalarla sohbet ettik. Mavi çinili camilerin ve sarayların büyüleyici manzarasına hepimiz hayran kaldık. Akşam günlüğüme bütün izlenimlerimi yazdım. Ayrıca müzede ünlü bir sanatçının biyografisini okudum; o 1955'te doğmuş, üniversiteden mezun olduktan sonra harika eserler bırakmış.",
+      "rubricCriteria": [
+        {
+          "id": "a2_19_w_c1",
+          "labelUz": "Kamida 50 ta turkcha so‘z yozilgan va voqealar mantiqiy xronologik ketma-ketlikda berilgan",
+          "labelRu": "Написано не менее 50 турецких слов с логичной хронологией событий"
+        },
+        {
+          "id": "a2_19_w_c2",
+          "labelUz": "Dars lug‘atidan kamida 5 ta sayohat yoki tarjimayi hol so‘zi kontekstga mos qo‘llangan",
+          "labelRu": "Уместно употреблено минимум 5 слов из лексики путевых заметок или биографии"
+        },
+        {
+          "id": "a2_19_w_c3",
+          "labelUz": "O‘tgan zamon (-dı/-mış, idi) hamda kelishik boshqaruvi (-a hayran kalmak, -dan mezun olmak) xatosiz tuzilgan",
+          "labelRu": "Без ошибок использованы прошедшие времена (-dı/-mış, idi) и падежное управление (-a hayran kalmak, -dan mezun olmak)"
+        }
+      ],
+      "explanation": "Namunaviy matnda kundalik taassurotlari (-dı, huzurluydu) va muzeyda o‘qilgan qisqa biografiya (-mış) bitta tabiiy A2 hikoyada uyg‘unlashgan.",
+      "explanationRu": "В образце гармонично объединены личные впечатления дневника (-dı, huzurluydu) и краткая биография (-mış) на уровне A2."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_a2_19_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "Quyidagi gapda «hayran kalmak» va «mezun olmak» fe’llarining kelishiklari o‘zbek tilidan to‘g‘ridan-to‘g‘ri ko‘chirilgan. To‘g‘ri turkcha gapni tanlang:",
+      "textRu": "В этом предложении падежи при «hayran kalmak» и «mezun olmak» скопированы с узбекского. Выберите правильный турецкий вариант:",
+      "sentenceWithError": "Bursa'nın eski mimarisinden hayran kaldım ve kardeşim geçen yıl bu üniversiteyi mezun oldu.",
+      "options": [
+        "Bursa'nın eski mimarisini hayran kaldım ve kardeşim geçen yıl bu üniversiteye mezun oldu.",
+        "Bursa'nın eski mimarisine hayran kaldım ve kardeşim geçen yıl bu üniversiteden mezun oldu.",
+        "Bursa'nın eski mimarisinde hayran kaldım ve kardeşim geçen yıl bu üniversitede mezun oldu.",
+        "Bursa'nın eski mimarisinden hayran kaldım ve kardeşim geçen yıl bu üniversiteden mezun oldu."
+      ],
+      "correctIndex": 1,
+      "explanation": "«hayran kalmak» jo‘nalish kelishigini (-a: mimarisine hayran kaldım), «mezun olmak» esa chiqish kelishigini (-dan: üniversiteden mezun oldu) talab qiladi.",
+      "explanationRu": "«hayran kalmak» требует дательного падежа («mimarisine»), а «mezun olmak» — исходного («üniversiteden»).",
+      "explanations": [
+        "Tushum (-ni) va jo‘nalish (-ye) kelishiklari noto‘g‘ri fe’llarga biriktirilgan.",
+        "To‘g‘ri! «mimarisine hayran kaldım» (-e) va «üniversiteden mezun oldu» (-den) mukammal.",
+        "O‘rin-payt kelishigi (-de) bu ikki fe’l bilan boshqaruv tuzmaydi.",
+        "Ikkinchi qism to‘g‘ri bo‘lsa-da, «mimarisinden hayran kaldım» xato (-e kerak)."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_a2_19_001",
+      "lemma": "seyahat",
+      "pos": "isim",
+      "uz": "sayohat, safar",
+      "ru": "путешествие, поездка",
+      "exampleTr": "Geçen yaz yaptığımız Ege seyahati hayatımın en güzel tatiliydi.",
+      "exampleUz": "O‘tgan yozda qilgan Egey sayohatimiz hayotimdagi eng chiroyli ta’til edi.",
+      "exampleRu": "Путешествие по Эгейскому побережью прошлым летом было лучшим отпуском в моей жизни.",
+      "topic": "Sayohat kundaligi, shahar taassurotlari va tarjimayi hol",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_19_002",
+      "lemma": "günlük",
+      "pos": "isim",
+      "uz": "kundalik (daftar)",
+      "ru": "дневник",
+      "exampleTr": "Gezdiğim şehirlerde yaşadıklarımı her akşam günlüğüme yazıyorum.",
+      "exampleUz": "Aylangan shaharlarimda boshdan kechirganlarimni har kech kundaligimga yozaman.",
+      "exampleRu": "Каждый вечер я записываю в свой дневник впечатления о городах, где побывал.",
+      "topic": "Sayohat kundaligi, shahar taassurotlari va tarjimayi hol",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_19_003",
+      "lemma": "gezi",
+      "pos": "isim",
+      "uz": "ekskursiya, sayohat, sayr",
+      "ru": "экскурсия, поездка, прогулка",
+      "exampleTr": "Okulumuz bu cumartesi Bursa'ya günübirlik bir kültür gezisi düzenliyor.",
+      "exampleUz": "Maktabimiz shu shanba kuni Bursaga bir kunlik madaniy ekskursiya uyushtiryapti.",
+      "exampleRu": "В эту субботу наша школа организует однодневную культурную экскурсию в Бурсу.",
+      "topic": "Sayohat kundaligi, shahar taassurotlari va tarjimayi hol",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_19_004",
+      "lemma": "anı",
+      "pos": "isim",
+      "uz": "xotira, esdalik",
+      "ru": "воспоминание",
+      "exampleTr": "Kapadokya'da gün doğumunu izlediğimiz sabah unutulmaz bir anı oldu.",
+      "exampleUz": "Kapadokiyada quyosh chiqishini tomosha qilgan tongimiz unutilmas xotira bo‘ldi.",
+      "exampleRu": "Утро, когда мы наблюдали рассвет в Каппадокии, стало незабываемым воспоминанием.",
+      "topic": "Sayohat kundaligi, shahar taassurotlari va tarjimayi hol",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_19_005",
+      "lemma": "izlenim",
+      "pos": "isim",
+      "uz": "taassurot",
+      "ru": "впечатление",
+      "exampleTr": "Şehir hakkındaki ilk izlenimim insanların çok sıcakkanlı olmasıydı.",
+      "exampleUz": "Shahar haqidagi ilk taassurotim odamlarning juda samimiy ekani bo‘ldi.",
+      "exampleRu": "Моим первым впечатлением о городе было то, что люди здесь очень доброжелательные.",
+      "topic": "Sayohat kundaligi, shahar taassurotlari va tarjimayi hol",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_19_006",
+      "lemma": "manzara",
+      "pos": "isim",
+      "uz": "manzara, ko‘rinish",
+      "ru": "вид, пейзаж",
+      "exampleTr": "Galata Kulesi'nin tepesinden İstanbul'un eşsiz manzarasını seyrettik.",
+      "exampleUz": "Galata minorasi tepasidan Istanbulning betakror manzarasini tomosha qildik.",
+      "exampleRu": "С вершины Галатской башни мы любовались неповторимым видом на Стамбул.",
+      "topic": "Sayohat kundaligi, shahar taassurotlari va tarjimayi hol",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_19_007",
+      "lemma": "sahil",
+      "pos": "isim",
+      "uz": "sohil, dengiz bo‘yi",
+      "ru": "побережье, набережная, берег",
+      "exampleTr": "İzmir'de akşamları sahilde yürümek bana büyük bir huzur veriyor.",
+      "exampleUz": "Izmirda kechqurunlari sohilda sayr qilish menga katta xotirjamlik beradi.",
+      "exampleRu": "Вечерние прогулки по набережной в Измире дарят мне большое спокойствие.",
+      "topic": "Sayohat kundaligi, shahar taassurotlari va tarjimayi hol",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_19_008",
+      "lemma": "ada",
+      "pos": "isim",
+      "uz": "orol",
+      "ru": "остров",
+      "exampleTr": "Pazar günü vapurla Büyükada'ya geçtik ve adayı bisikletle gezdik.",
+      "exampleUz": "Yakshanba kuni parom bilan Buyukadaga o‘tdik va orolni velosipedda aylandik.",
+      "exampleRu": "В воскресенье мы переправились на пароме на Бююкаду и объехали остров на велосипеде.",
+      "topic": "Sayohat kundaligi, shahar taassurotlari va tarjimayi hol",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_19_009",
+      "lemma": "kale",
+      "pos": "isim",
+      "uz": "qal’a, qo‘rg‘on",
+      "ru": "крепость, замок",
+      "exampleTr": "Ankara Kalesi'nin dar sokaklarında eski ahşap evleri fotoğrafladık.",
+      "exampleUz": "Anqara qal’asining tor ko‘chalarida eski yog‘och uylarni suratga oldik.",
+      "exampleRu": "На узких улочках крепости Анкары мы фотографировали старые деревянные дома.",
+      "topic": "Sayohat kundaligi, shahar taassurotlari va tarjimayi hol",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_19_010",
+      "lemma": "cami",
+      "pos": "isim",
+      "uz": "masjid",
+      "ru": "мечеть",
+      "exampleTr": "Sultanahmet Camii'nin mavi çinileri ziyaretçileri hemen büyülüyor.",
+      "exampleUz": "Sultonahmad masjidining moviy koshinlari ziyoratchilarni darhol maftun etadi.",
+      "exampleRu": "Голубые изразцы мечети Султанахмет сразу очаровывают посетителей.",
+      "topic": "Sayohat kundaligi, shahar taassurotlari va tarjimayi hol",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_19_011",
+      "lemma": "saray",
+      "pos": "isim",
+      "uz": "saroy",
+      "ru": "дворец",
+      "exampleTr": "Topkapı Sarayı'nın bahçesinde dolaşırken tarih kitaplarını hatırladım.",
+      "exampleUz": "To‘pqopi saroyi bog‘ida aylanib yurib, tarix kitoblarini esladim.",
+      "exampleRu": "Гуляя по саду дворца Топкапы, я вспомнил книги по истории.",
+      "topic": "Sayohat kundaligi, shahar taassurotlari va tarjimayi hol",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_19_012",
+      "lemma": "çarşı",
+      "pos": "isim",
+      "uz": "bozor, savdo rastasi",
+      "ru": "базар, крытый рынок, торговые ряды",
+      "exampleTr": "Mısır Çarşısı'nda baharat ve taze kahve kokusu her yeri sarıyordu.",
+      "exampleUz": "Misr bozorida ziravorlar va yangi qahva hidi hamma yoqni tutib turardi.",
+      "exampleRu": "На Египетском базаре аромат специй и свежего кофе наполнял всё вокруг.",
+      "topic": "Sayohat kundaligi, shahar taassurotlari va tarjimayi hol",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_19_013",
+      "lemma": "tarihî",
+      "pos": "sıfat",
+      "uz": "tarixiy",
+      "ru": "исторический",
+      "exampleTr": "Semerkant ve İstanbul gibi tarihî şehirler beni her zaman derinden etkiler.",
+      "exampleUz": "Samarqand va Istanbul kabi tarixiy shaharlar meni doim chuqur ta’sirlantiradi.",
+      "exampleRu": "Такие исторические города, как Самарканд и Стамбул, всегда глубоко меня впечатляют.",
+      "topic": "Sayohat kundaligi, shahar taassurotlari va tarjimayi hol",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_19_014",
+      "lemma": "etkileyici",
+      "pos": "sıfat",
+      "uz": "ta’sirli, hayratlanarli",
+      "ru": "впечатляющий, выразительный",
+      "exampleTr": "Efes Antik Kenti'ndeki büyük tiyatro gerçekten çok etkileyiciydi.",
+      "exampleUz": "Efes qadimiy shahridagi katta teatr chindan ham juda ta’sirli edi.",
+      "exampleRu": "Большой театр в древнем городе Эфес был действительно очень впечатляющим.",
+      "topic": "Sayohat kundaligi, shahar taassurotlari va tarjimayi hol",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_19_015",
+      "lemma": "unutulmaz",
+      "pos": "sıfat",
+      "uz": "unutilmas",
+      "ru": "незабываемый",
+      "exampleTr": "Boğaz'da gün batımında çay içmek bizim için unutulmaz bir akşamdı.",
+      "exampleUz": "Bo‘g‘ozda quyosh botishida choy ichish biz uchun unutilmas oqshom bo‘ldi.",
+      "exampleRu": "Пить чай на Босфоре на закате стало для нас незабываемым вечером.",
+      "topic": "Sayohat kundaligi, shahar taassurotlari va tarjimayi hol",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_19_016",
+      "lemma": "büyüleyici",
+      "pos": "sıfat",
+      "uz": "maftunkor, sehrli",
+      "ru": "завораживающий, очаровательный",
+      "exampleTr": "Pamukkale'nin beyaz travertenleri uzaktan büyüleyici görünüyordu.",
+      "exampleUz": "Pamukkalening oppoq travertinlari uzoqdan maftunkor ko‘rinardi.",
+      "exampleRu": "Белые травертины Памуккале издалека выглядели завораживающе.",
+      "topic": "Sayohat kundaligi, shahar taassurotlari va tarjimayi hol",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_19_017",
+      "lemma": "canlı",
+      "pos": "sıfat",
+      "uz": "jonli, gavjum, jo‘shqin",
+      "ru": "оживлённый, живой, энергичный",
+      "exampleTr": "Kadıköy sokakları gece geç saatlere kadar canlı ve hareketli kalıyor.",
+      "exampleUz": "Kadiko‘y ko‘chalari tungi kech soatlargacha jonli va serharakat bo‘lib qoladi.",
+      "exampleRu": "Улицы Кадыкёя остаются оживлёнными и шумными до поздней ночи.",
+      "topic": "Sayohat kundaligi, shahar taassurotlari va tarjimayi hol",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_19_018",
+      "lemma": "huzurlu",
+      "pos": "sıfat",
+      "uz": "osoyishta, tinch, xotirjam",
+      "ru": "умиротворённый, спокойный",
+      "exampleTr": "Sabah erken saatlerde bu küçük sahil kasabası çok huzurlu oluyor.",
+      "exampleUz": "Erta tongda bu kichik sohil shaharchasi juda osoyishta bo‘ladi.",
+      "exampleRu": "Ранним утром этот небольшой прибрежный городок очень спокойный.",
+      "topic": "Sayohat kundaligi, shahar taassurotlari va tarjimayi hol",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_19_019",
+      "lemma": "keşfetmek",
+      "pos": "fiil",
+      "uz": "kashf etmoq, yangi joylarni ochmoq",
+      "ru": "открывать для себя, исследовать",
+      "exampleTr": "Haritaya bakmadan ara sokaklarda yürüyüp yeni kafeler keşfettik.",
+      "exampleUz": "Xaritaga qaramay ichki ko‘chalarda yurib, yangi qahvaxonalarni kashf etdik.",
+      "exampleRu": "Гуляя по переулкам без карты, мы открыли для себя новые кафе.",
+      "topic": "Sayohat kundaligi, shahar taassurotlari va tarjimayi hol",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_19_020",
+      "lemma": "dolaşmak",
+      "pos": "fiil",
+      "uz": "aylanmoq, kezmoq, sayr qilmoq",
+      "ru": "бродить, прогуливаться, обходить",
+      "exampleTr": "Öğleden sonra eski kitapçıları dolaştım ve iki roman aldım.",
+      "exampleUz": "Tushdan keyin eski kitob do‘konlarini aylandim va ikkita roman oldim.",
+      "exampleRu": "После обеда я побродил по букинистическим магазинам и купил два романа.",
+      "topic": "Sayohat kundaligi, shahar taassurotlari va tarjimayi hol",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_19_021",
+      "lemma": "hayran kalmak",
+      "pos": "fiil",
+      "uz": "hayratda qolmoq, maftun bo‘lmoq",
+      "ru": "восхититься, прийти в восторг",
+      "exampleTr": "Şehrin temizliğine ve eski mimarisine gerçekten hayran kaldık.",
+      "exampleUz": "Shaharning ozodaligi va qadimiy me’morchiligiga chindan maftun bo‘ldik.",
+      "exampleRu": "Мы по-настоящему восхитились чистотой города и его старинной архитектурой.",
+      "topic": "Sayohat kundaligi, shahar taassurotlari va tarjimayi hol",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_19_022",
+      "lemma": "hayat",
+      "pos": "isim",
+      "uz": "hayot, turmush",
+      "ru": "жизнь",
+      "exampleTr": "Ünlü ressamın zorlu ama ilham verici hayatını ilgiyle okudum.",
+      "exampleUz": "Mashhur rassomning mashaqqatli, ammo ilhomlantiruvchi hayotini qiziqish bilan o‘qidim.",
+      "exampleRu": "Я с интересом прочитал о трудной, но вдохновляющей жизни знаменитого художника.",
+      "topic": "Sayohat kundaligi, shahar taassurotlari va tarjimayi hol",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_19_023",
+      "lemma": "yaşam",
+      "pos": "isim",
+      "uz": "hayot, yashash tarzi",
+      "ru": "жизнь, бытие, образ жизни",
+      "exampleTr": "Bu belgesel Anadolu köylerindeki geleneksel yaşamı anlatıyor.",
+      "exampleUz": "Bu hujjatli film Onado‘li qishloqlaridagi an’anaviy hayotni hikoya qiladi.",
+      "exampleRu": "Этот документальный фильм рассказывает о традиционной жизни в анатолийских деревнях.",
+      "topic": "Sayohat kundaligi, shahar taassurotlari va tarjimayi hol",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_19_024",
+      "lemma": "çocukluk",
+      "pos": "isim",
+      "uz": "bolalik",
+      "ru": "детство",
+      "exampleTr": "Yazarın çocukluk yılları Karadeniz kıyısındaki küçük bir kasabada geçti.",
+      "exampleUz": "Yozuvchining bolalik yillari Qora dengiz sohilidagi kichik bir shaharchada o‘tdi.",
+      "exampleRu": "Детские годы писателя прошли в маленьком городке на берегу Чёрного моря.",
+      "topic": "Sayohat kundaligi, shahar taassurotlari va tarjimayi hol",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_19_025",
+      "lemma": "gençlik",
+      "pos": "isim",
+      "uz": "yoshlik",
+      "ru": "молодость, юность",
+      "exampleTr": "Dedem bize sık sık gençlik yıllarındaki yolculuklarını anlatır.",
+      "exampleUz": "Bobom bizga tez-tez yoshlik yillaridagi safarlarini hikoya qilib beradi.",
+      "exampleRu": "Дедушка часто рассказывает нам о путешествиях своей молодости.",
+      "topic": "Sayohat kundaligi, shahar taassurotlari va tarjimayi hol",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_19_026",
+      "lemma": "doğmak",
+      "pos": "fiil",
+      "uz": "tug‘ilmoq",
+      "ru": "родиться",
+      "exampleTr": "Şair 1930 yılında Eskişehir'de doğdu ve orada ilkokula başladı.",
+      "exampleUz": "Shoir 1930-yilda Eskishehirda tug‘ildi va o‘sha yerda boshlang‘ich maktabga bordi.",
+      "exampleRu": "Поэт родился в 1930 году в Эскишехире и там пошёл в начальную школу.",
+      "topic": "Sayohat kundaligi, shahar taassurotlari va tarjimayi hol",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_19_027",
+      "lemma": "büyümek",
+      "pos": "fiil",
+      "uz": "ulg‘aymoq, katta bo‘lmoq",
+      "ru": "расти, вырастать",
+      "exampleTr": "Büyük bir ailede büyüdüğü için paylaşmayı çok erken öğrendi.",
+      "exampleUz": "Katta oilada ulg‘aygani uchun bo‘lishishni juda erta o‘rgandi.",
+      "exampleRu": "Поскольку он вырос в большой семье, он очень рано научился делиться.",
+      "topic": "Sayohat kundaligi, shahar taassurotlari va tarjimayi hol",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_19_028",
+      "lemma": "mezun olmak",
+      "pos": "fiil",
+      "uz": "bitirmoq (o‘qishni tamomlamoq)",
+      "ru": "окончить учебное заведение, выпуститься",
+      "exampleTr": "Ablam geçen yıl İstanbul Üniversitesi edebiyat bölümünden mezun oldu.",
+      "exampleUz": "Opam o‘tgan yili Istanbul universitetining adabiyot fakultetini bitirdi.",
+      "exampleRu": "В прошлом году моя сестра окончила литературный факультет Стамбульского университета.",
+      "topic": "Sayohat kundaligi, shahar taassurotlari va tarjimayi hol",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_19_029",
+      "lemma": "yazar",
+      "pos": "isim",
+      "uz": "yozuvchi, muallif",
+      "ru": "писатель, автор",
+      "exampleTr": "Bu yazarın kısa öyküleri Türkçe öğrenenler için çok akıcı.",
+      "exampleUz": "Bu yozuvchining qisqa hikoyalari turk tilini o‘rganuvchilar uchun juda ravon.",
+      "exampleRu": "Короткие рассказы этого писателя очень легко читаются изучающими турецкий.",
+      "topic": "Sayohat kundaligi, shahar taassurotlari va tarjimayi hol",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_19_030",
+      "lemma": "sanatçı",
+      "pos": "isim",
+      "uz": "san’atkor, ijodkor",
+      "ru": "деятель искусства, артист, художник",
+      "exampleTr": "Genç sanatçı ilk sergisini doğduğu şehirde açtı.",
+      "exampleUz": "Yosh san’atkor ilk ko‘rgazmasini tug‘ilgan shahrida ochdi.",
+      "exampleRu": "Молодой художник открыл свою первую выставку в родном городе.",
+      "topic": "Sayohat kundaligi, shahar taassurotlari va tarjimayi hol",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_19_031",
+      "lemma": "biyografi",
+      "pos": "isim",
+      "uz": "tarjimayi hol, biografiya",
+      "ru": "биография",
+      "exampleTr": "Derste bilim insanlarının kısa biyografilerini okuyup özetledik.",
+      "exampleUz": "Darsda olimlarning qisqa tarjimayi hollarini o‘qib, xulosa yozdik.",
+      "exampleRu": "На уроке мы читали и пересказывали краткие биографии учёных.",
+      "topic": "Sayohat kundaligi, shahar taassurotlari va tarjimayi hol",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_19_032",
+      "lemma": "eser",
+      "pos": "isim",
+      "uz": "asar (adabiy, ilmiy yoki san’at asari)",
+      "ru": "произведение, труд",
+      "exampleTr": "Müzede farklı dönemlere ait yüzlerce değerli eser sergileniyor.",
+      "exampleUz": "Muzeyda turli davrlarga oid yuzlab qimmatli asarlar namoyish etilyapti.",
+      "exampleRu": "В музее выставлены сотни ценных произведений разных эпох.",
+      "topic": "Sayohat kundaligi, shahar taassurotlari va tarjimayi hol",
+      "cefrLevel": "A2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_a2_19_1",
+      "front": "Günlük",
+      "ipa": "[gün-LÜK]",
+      "partOfSpeech": "isim",
+      "backUz": "Kundalik daftar (shaxsiy qaydlar)",
+      "backRu": "Дневник",
+      "example": "Her akşam seyahat günlüğüme o günkü anılarımı yazıyorum.",
+      "exampleUz": "Har kech sayohat kundaligimga o‘sha kungi xotiralarimni yozaman.",
+      "exampleRu": "Каждый вечер я записываю в путевой дневник воспоминания за день."
+    },
+    {
+      "id": "fc_tr_a2_19_2",
+      "front": "İzlenim",
+      "ipa": "[iz-le-NİM]",
+      "partOfSpeech": "isim",
+      "backUz": "Taassurot",
+      "backRu": "Впечатление",
+      "example": "İstanbul hakkındaki ilk izlenimim gerçekten çok olumluydu.",
+      "exampleUz": "Istanbul haqidagi ilk taassurotim rostdan ham juda ijobiy bo‘ldi.",
+      "exampleRu": "Моё первое впечатление о Стамбуле было действительно очень положительным."
+    },
+    {
+      "id": "fc_tr_a2_19_3",
+      "front": "Keşfetmek",
+      "ipa": "[keş-fet-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Kashf etmoq / yangi joy ochmoq",
+      "backRu": "Открывать для себя, исследовать",
+      "example": "Dar sokaklarda yürürken sakin bir sahaf ve küçük bir kafe keşfettik.",
+      "exampleUz": "Tor ko‘chalarda yurib, sokin bukinist do‘koni va kichik qahvaxonani kashf etdik.",
+      "exampleRu": "Гуляя по узким улочкам, мы открыли тихую букинистическую лавку и маленькое кафе."
+    },
+    {
+      "id": "fc_tr_a2_19_4",
+      "front": "Dolaşmak",
+      "ipa": "[do-laş-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Aylanmoq / kezmoq / sayr qilmoq",
+      "backRu": "Прогуливаться, бродить, обходить",
+      "example": "Öğleden sonra tarihî çarşıda ve kale çevresinde rahatça dolaştık.",
+      "exampleUz": "Tushdan keyin tarixiy bozorda va qal’a atrofida bemalol aylandik.",
+      "exampleRu": "После обеда мы неспешно прогулялись по историческому базару и вокруг крепости."
+    },
+    {
+      "id": "fc_tr_a2_19_5",
+      "front": "Hayran kalmak",
+      "ipa": "[hay-RAN kal-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Maftun bo‘lmoq / qoyil qolmoq (-a bilan)",
+      "backRu": "Восхититься, прийти в восторг (с -a)",
+      "example": "Sultanahmet Camii'nin mavi çinilerine bütün grup hayran kaldı.",
+      "exampleUz": "Sultonahmad masjidining moviy koshinlariga butun guruh maftun bo‘ldi.",
+      "exampleRu": "Вся группа пришла в восторг от голубых изразцов мечети Султанахмет."
+    },
+    {
+      "id": "fc_tr_a2_19_6",
+      "front": "Huzurlu",
+      "ipa": "[hu-zur-LU]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Osoyishta / tinch / xotirjam",
+      "backRu": "Умиротворённый, спокойный",
+      "example": "Sabah erken saatlerde bu küçük ada inanılmaz derecede huzurlu oluyor.",
+      "exampleUz": "Erta tongda bu kichkina orol nihoyatda osoyishta bo‘ladi.",
+      "exampleRu": "Ранним утром этот маленький остров невероятно спокоен."
+    },
+    {
+      "id": "fc_tr_a2_19_7",
+      "front": "Mezun olmak",
+      "ipa": "[me-ZUN ol-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "O‘qishni bitirmoq (-dan bilan)",
+      "backRu": "Окончить учебное заведение (с -dan)",
+      "example": "Yazar 1984 yılında edebiyat bölümünden mezun oldu.",
+      "exampleUz": "Yozuvchi 1984-yilda adabiyot fakultetini bitirdi.",
+      "exampleRu": "Писатель окончил литературный факультет в 1984 году."
+    },
+    {
+      "id": "fc_tr_a2_19_8",
+      "front": "Eser",
+      "ipa": "[e-SER]",
+      "partOfSpeech": "isim",
+      "backUz": "Asar (adabiy, ilmiy, san’at)",
+      "backRu": "Произведение, труд",
+      "example": "Sanatçı yaşamı boyunca yüzlerce değerli eser bıraktı.",
+      "exampleUz": "San’atkor hayoti davomida yuzlab qimmatli asarlar qoldirdi.",
+      "exampleRu": "За свою жизнь художник оставил сотни ценных произведений."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_a2_19_m1",
+      "skillDomain": "reading",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Emel: Büyükada gezisindeki izlenimlerin nasıldı? Ada çok kalabalık mıydı?",
+        "Ahmet: ___"
+      ],
+      "difficulty": "easy",
+      "text": "Sayohat taassurotlarini tabiiy A2 sifatlari va kelishiklari bilan ifodalovchi eng to‘g‘ri javobni tanlang:",
+      "textRu": "Выберите наиболее естественный ответ, грамотно передающий впечатления от поездки на уровне A2:",
+      "options": [
+        "Sabah erken gittiğimiz için ada çok huzurluydu; sahilde bisikletle dolaştık ve eski ahşap evlere hayran kaldık.",
+        "Sabah erken gittiğimiz için ada çok biyografiydi; sahili mezun olduk ve eserden doğduk.",
+        "Sabah erken gittiğimiz için adanın sokaklarından hayran kaldım ve çocukluğumu çarşıyı keşfettim.",
+        "Sabah erken gittiğimiz için ada çok canlı değildi ama vapuru büyüdük ve saraydan dolaştık."
+      ],
+      "correctIndex": 0,
+      "explanation": "«huzurluydu» (osoyishta edi), «sahilde dolaştık» (sohilda aylandik) va «eski ahşap evlere hayran kaldık» (-e kelishigi) ham ma’no, ham grammatika jihatidan mukammal.",
+      "explanationRu": "«huzurluydu», «sahilde dolaştık» и «evlere hayran kaldık» — единственно верный по смыслу и падежам ответ.",
+      "explanations": [
+        "To‘g‘ri! Ek-fiil «huzurluydu», «dolaşmak» va «-e hayran kalmak» to‘liq to‘g‘ri qo‘llangan.",
+        "«biyografiydi», «sahili mezun olduk» va «eserden doğduk» ma’nosiz birikmalar.",
+        "«hayran kalmak» -dan emas -a bilan keladi; «çocukluğumu çarşıyı keşfettim» ham xato.",
+        "«vapuru büyüdük» va «saraydan dolaştık» noto‘g‘ri fe’l va kelishik ishlatilgan."
+      ]
+    },
+    {
+      "id": "q_tr_a2_19_m2",
+      "skillDomain": "reading",
+      "questionType": "sentence_order",
+      "difficulty": "medium",
+      "text": "So‘zlarni to‘g‘ri tartibda joylashtirib «Kapadokiyaning maftunkor manzarasiga hammamiz chindan maftun bo‘ldik» gapini tuzing:",
+      "textRu": "Расставьте слова в правильном порядке, чтобы получить предложение «Мы все действительно восхитились завораживающим видом Каппадокии»:",
+      "orderedTokens": [
+        "Kapadokya'nın",
+        "büyüleyici",
+        "manzarasına",
+        "hepimiz",
+        "gerçekten",
+        "hayran",
+        "kaldık"
+      ],
+      "acceptedAnswers": [
+        "Kapadokya'nın büyüleyici manzarasına hepimiz gerçekten hayran kaldık",
+        "Kapadokya'nın büyüleyici manzarasına hepimiz gerçekten hayran kaldık.",
+        "Hepimiz Kapadokya'nın büyüleyici manzarasına gerçekten hayran kaldık",
+        "Hepimiz Kapadokya'nın büyüleyici manzarasına gerçekten hayran kaldık."
+      ],
+      "explanation": "Izofa birikmasi («Kapadokya'nın büyüleyici manzarasına») oldinda, qo‘shma fe’l («hayran kaldık») esa gap oxirida turadi.",
+      "explanationRu": "Изафетная группа с дательным падежом («Kapadokya'nın büyüleyici manzarasına») предшествует глагольному сказуемому «hayran kaldık».",
+      "wrongFeedback": "Avval «Kapadokya'nın büyüleyici manzarasına» birikmasini, so‘ngra «hepimiz gerçekten hayran kaldık» qismini joylashtiring.",
+      "wrongFeedbackRu": "Сначала соберите группу «Kapadokya'nın büyüleyici manzarasına», затем «hepimiz gerçekten hayran kaldık»."
+    },
+    {
+      "id": "q_tr_a2_19_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "«hayran kalmak» va «şaşırmak» fe’llari ma’nosiga ko‘ra qaysi gapda eng to‘g‘ri ishlatilgan?",
+      "textRu": "В каком предложении глаголы «hayran kalmak» и «şaşırmak» употреблены верно по смыслу?",
+      "options": [
+        "Sınavın aniden ertelenmesine çok hayran kaldık ama müzedeki eserlere şaşırdık.",
+        "Uçağın iptal olmasına çok şaşırdık ama ertesi gün gezdiğimiz tarihî saraya gerçekten hayran kaldık.",
+        "Kötü havaya ve yağmura hepimiz hayran kaldık çünkü bütün gezimiz bozuldu.",
+        "Otobüsü kaçırdığım için kendime çok hayran kaldım, ne yapacağımı bilemedim."
+      ],
+      "correctIndex": 1,
+      "explanation": "Kutilmagan noxush holatga ajablanish = «şaşırmak» («iptal olmasına şaşırdık»); go‘zallikka qoyil qolish = «hayran kalmak» («tarihî saraya hayran kaldık»).",
+      "explanationRu": "Удивление от отмены рейса передаётся через «şaşırmak», а восхищение историческим дворцом — через «hayran kalmak».",
+      "explanations": [
+        "Imtihonning kutilmaganda qoldirilishiga «hayran kalmak» (maftun bo‘lish) qo‘llanmaydi.",
+        "To‘g‘ri! Noxush kutilmaganlik uchun «şaşırdık», go‘zal saroy uchun «hayran kaldık» aynan mos.",
+        "Sayohatni buzgan yomon ob-havoga maftun bo‘linmaydi.",
+        "Avtobusni o‘tkazib yuborganda «hayran kalmak» emas, afsuslanish yoki ajablanish ifodalanadi."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_a2_19_reinf",
+    "skillDomain": "reading",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Yazar 1938'de Eskişehir'de doğdu, çocukluğu orada geçti, gençliğinde Ankara'daki üniversiteden mezun oldu ve Anadolu yaşamını anlatan yirmi eser yayımladı» qisqa biografiyasidan qaysi ma’lumot to‘g‘ri?",
+    "textRu": "Закрепление: какое утверждение верно согласно краткой биографии писателя из Эскишехира?",
+    "options": [
+      "Yozuvchi Anqarada tug‘ilgan va bolaligini Yevropada o‘tkazgan",
+      "Yozuvchi 1938-yilda Eskishehirda tug‘ilgan, Anqaradagi universitetni bitirgan va Onado‘li hayoti haqida yigirmata asar nashr ettirgan",
+      "Yozuvchi universitetni bitirmagan va faqat bitta sayohat kundaligi yozgan",
+      "Yozuvchi Eskishehir qal’asida san’at muzeyi ochgan va hech qachon Anqaraga bormagan"
+    ],
+    "correctIndex": 1,
+    "explanation": "Matndagi xronologiya: 1938-yilda Eskishehirda tug‘ilish («doğdu») → Anqarada universitetni bitirish («mezun oldu») → Onado‘li hayoti haqida 20 ta asar («yirmi eser»).",
+    "explanationRu": "Хронология в тексте: родился в 1938 в Эскишехире, окончил университет в Анкаре, издал 20 произведений о жизни Анатолии.",
+    "explanations": [
+      "U Anqarada emas, Eskishehirda tug‘ilgan va bolaligi ham o‘sha yerda o‘tgan.",
+      "To‘g‘ri! Barcha uchta biografik fakt aniq va xronologiyaga to‘liq mos.",
+      "Matnda universitetni bitirgani («mezun oldu») va 20 ta asar yozgani aytilgan.",
+      "Muzey ochish haqida gap yo‘q, u yoshligida Anqarada o‘qigan."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "hayran kalmak",
+      "turkishMeaningUz": "chuqur maftun bo‘lmoq, qoyil qolmoq (faqat ijobiy hayrat)",
+      "turkishMeaningRu": "восхититься, прийти в восторг (только положительно)",
+      "uzbekLookalike": "hayron qolmoq",
+      "uzbekMeaning": "ajablanmoq, taajjublanmoq, tushunmay qolmoq (TR: şaşırmak)",
+      "exampleTr": "Kapadokya'nın sabah manzarasına ve tarihî taş evlerine hepimiz hayran kaldık."
+    },
+    {
+      "turkish": "huzurlu",
+      "turkishMeaningUz": "osoyishta, tinch, xotirjam (ichki va muhit sokinligi)",
+      "turkishMeaningRu": "умиротворённый, спокойный, тихий",
+      "uzbekLookalike": "huzur",
+      "uzbekMeaning": "odatda «huzurida» (oldida) yoki «lazzat / maza» ma’nosida",
+      "exampleTr": "Sabah erken saatlerde bu küçük sahil kasabası çok huzurlu oluyor."
+    }
+  ],
+  "coversAuditGaps": [
+    "Reading comprehension of personal travel diaries (seyahat günlüğü) and short biographical narratives (biyografi) at CEFR A2",
+    "Contrast of witnessed past (-dı / idi) and biographical/reported past (-mış) with chronological time markers",
+    "Uzbek L1 case-government and false-friend traps (-a hayran kalmak vs şaşırmak; -dan mezun olmak; huzurlu)"
+  ],
+  "culturalNoteUz": "Turkiyada ko‘plab shaharlarda eski kitoblar va nodir nashrlar sotiladigan do‘konlar «sahaf» deb ataladi (ayniqsa Istanbuldagi Beyazıt va Kadıköy sahaflari mashhur). Sayohat chog‘ida shunday do‘konlardan turk yozuvchilari (masalan, Sait Faik Abasıyanık yoki Orhan Veli) haqidagi qisqa hikoya va biografiyalar olish A2 o‘quvchilar uchun ajoyib o‘qish mashqidir.",
+  "culturalNoteRu": "В Турции букинистические магазины со старыми книгами и редкими изданиями называются «sahaf» (особенно известны лавки в стамбульских районах Беязыт и Кадыкёй). Короткие рассказы и биографии турецких авторов вроде Саита Фаика отлично подходят для чтения на уровне A2.",
+  "reviewStatus": "published"
+}

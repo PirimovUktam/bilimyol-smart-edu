@@ -1,0 +1,1008 @@
+{
+  "id": "lesson_tr_a2_17",
+  "skillId": "skill_tr_vocab",
+  "skillDomain": "vocab",
+  "cefrLevel": "A2",
+  "estimatedMinutes": 22,
+  "episodeTitle": "17-qism · Yangi shaharga ko‘nikish va fe’l kelishik boshqaruvi",
+  "title": "Fe’l boshqaruvi (fiil-durum uyumu: yardım etmek -a, korkmak -dan, hoşlanmak -dan) — o‘zbekcha interferensiya tuzoqlari",
+  "titleRu": "Управление глаголов (fiil-durum uyumu: yardım etmek -a, korkmak -dan, hoşlanmak -dan) и ловушки узбекской интерференции",
+  "summary": "Turk tilida fe’llarning kelishik boshqaruvi (-a: yardım etmek, sevinmek, üzülmek, danışmak, destek olmak, alışmak; -dan: korkmak, hoşlanmak, sıkılmak, emin olmak; ile: evlenmek, ilgilenmek, tanışmak; -ı: merak etmek) va o‘zbek tilidan ko‘chadigan tipik xatolar.",
+  "summaryRu": "Падежное управление турецких глаголов (-a: yardım etmek, sevinmek, üzülmek, danışmak, destek olmak, alışmak; -dan: korkmak, hoşlanmak, sıkılmak, emin olmak; ile: evlenmek, ilgilenmek, tanışmak; -ı: merak etmek) и профилактика ошибок переноса.",
+  "canDoUz": "Hissiyot, yordam, qiziqish va kundalik muammolarni hal qilish haqida gapirganda eng ko‘p ishlatiladigan turkcha fe’llarni o‘zbekcha interferensiyaga tushmasdan to‘g‘ri kelishik (-a / -dan / ile / -ı) bilan qo‘llay olaman.",
+  "canDoRu": "Могу без ошибок переноса сочетать частотные турецкие глаголы с нужными падежами (-a / -dan / ile / -ı) в разговорах об эмоциях, помощи, интересах и решении бытовых проблем.",
+  "sceneVisualId": "scene_problem_solution",
+  "sceneVisualAltUz": "Yangi shaharga ko‘chib kelgan do‘stiga yordam berish va kundalik muammolarni hal qilish haqida suhbatlashayotgan ikki kishi.",
+  "sceneVisualAltRu": "Двое друзей обсуждают помощь с адаптацией в новом городе и решение повседневных задач.",
+  "hookUz": "O‘zbekchada «xabardan xursand bo‘ldim», «shifokor bilan maslahatlashdim», «fotografiyaga qiziqaman», «sendan xavotirlandim» deymiz. Turk tilida esa bu to‘rttala fe’lning KELISHIGI MUTLAQO BOSHQA! Bugun o‘zbek o‘quvchilari eng ko‘p tushadigan 10+ fe’l boshqaruvi tuzog‘ini butunlay yengamiz.",
+  "hookRu": "По-узбекски говорят «xabardan xursand bo‘ldim», «shifokor bilan maslahatlashdim», «fotografiyaga qiziqaman», а в турецком у каждого из этих глаголов другой падеж! В этом уроке разберём главные ловушки глагольного управления.",
+  "dialogueAudioId": "audio_tr_a2_17",
+  "dialogueLines": [
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Merhaba Ahmet! Dün akşam telefonunu açmayınca seni çok merak ettim. Her şey yolunda mı?",
+      "uz": "Salom Ahmet! Kecha kechqurun telefoningni ko‘tarmaganingdan sendan juda xavotirlandim. Hamma narsa joyidami?",
+      "ru": "Привет, Ахмет! Когда ты вчера вечером не взял трубку, я очень за тебя заволновалась. Всё в порядке?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Merhaba Emel, kusura bakma! Dün geçen ay İzmir'den taşınan kuzenim Kerem'e uğradım, akşam da metroda eski bir arkadaşıma rastladım; telefonum sessizdeydi.",
+      "uz": "Salom Emel, uzr so‘rayman! Kecha o‘tgan oy Izmirdan ko‘chib kelgan amakivachcham Keremnikiga kirib o‘tdim, kechqurun esa metroda eski do‘stimga duch keldim; telefonim ovozsizda edi.",
+      "ru": "Привет, Эмель, извини! Вчера я зашёл к двоюродному брату Керему, который переехал из Измира в прошлом месяце, а вечером в метро случайно встретил старого друга; телефон был на беззвучном."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Kerem'le görüşmene çok sevindim! Yeni şehrin hızlı temposuna alıştı mı, yoksa hâlâ biraz zorlanıyor mu?",
+      "uz": "Kerem bilan ko‘rishganingdan juda xursand bo‘ldim! Yangi shaharning tezkor sur’atiga ko‘nikdimi yoki hali ham biroz qiynalyaptimi?",
+      "ru": "Я очень рада, что вы увиделись с Керемом! Он уже привык к быстрому ритму нового города или ему всё ещё немного трудно?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Başta kalabalıktan ve trafikten çok bıktı ama artık yavaş yavaş alışıyor. Dün yeni evinin işlerinde ona yardım ettim, ailemiz de ona her konuda destek oldu.",
+      "uz": "Boshida gavjumlik va tirbandlikdan juda bezor bo‘ldi, lekin endi sekin-asta ko‘nikyapti. Kecha yangi uyining ishlarida unga yordam berdim, oilamiz ham uni har jabhada qo‘llab-quvvatladi.",
+      "ru": "Сначала он очень устал от толпы и пробок, но теперь постепенно привыкает. Вчера я помог ему обустроиться в новой квартире, и наша семья поддержала его во всём."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Ne güzel! Peki kursa başladı mı? Bazen yeni öğrenciler hata yapmaktan korkuyor veya sınıfta konuşmaktan utanıyor.",
+      "uz": "Qanday yaxshi! Xo‘sh, kursni boshladimi? Ba’zan yangi o‘quvchilar xato qilishdan qo‘rqadi yoki sinfda gapirishdan uyaladi.",
+      "ru": "Как здорово! А на курсы он пошёл? Иногда новые ученики боятся ошибиться или стесняются говорить в классе."
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Haklısın! İlk hafta sınıfta konuşmaktan biraz utandı ama öğretmenimiz ona çok güvendi. Şimdi yeni insanlarla tanıştı ve ev arkadaşıyla çok iyi anlaşıyor.",
+      "uz": "Haqsan! Birinchi hafta sinfda gapirishdan biroz uyaldi, lekin o‘qituvchimiz unga juda ishondi. Hozir yangi odamlar bilan tanishdi va xonadoshi bilan juda yaxshi chiqishadi.",
+      "ru": "Ты права! В первую неделю он немного стеснялся говорить в классе, но преподаватель ему очень доверял. Теперь он познакомился с новыми людьми и отлично ладит с соседом."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Harika bir haber! Boş zamanlarında nelerden hoşlanıyor? Hangi hobilerle ilgileniyor?",
+      "uz": "Ajoyib xabar! Bo‘sh vaqtlarida nimalarni yoqtiradi? Qaysi mashg‘ulotlarga qiziqadi?",
+      "ru": "Отличная новость! Что ему нравится в свободное время? Какими хобби он увлекается?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Müzikten çok hoşlanıyor, ayrıca fotoğrafçılıkla ilgileniyor. Bir de Türk kahvesini çaya tercih ediyor ve taze böreğe bayılıyor!",
+      "uz": "Musiqani juda yoqtiradi, shuningdek fotografiyaga qiziqadi. Yana turk qahvasini choydan afzal ko‘radi va issiq bo‘rakni juda yaxshi ko‘radi!",
+      "ru": "Ему очень нравится музыка, а ещё он увлекается фотографией. К тому же он предпочитает турецкий кофе чаю и обожает свежий бёрек!"
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Bu arada dün hafif bir baş ağrım var demiştin, ilaç almadan önce bir doktora danıştın mı?",
+      "uz": "Aytgancha, kecha boshing biroz og‘riyapti degan eding, dori ichishdan oldin shifokor bilan maslahatlashdingmi?",
+      "ru": "Кстати, вчера ты говорил о лёгкой головной боли — ты посоветовался с врачом перед приёмом лекарства?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Evet, sabah sağlık ocağına uğradım ve doktora danıştım. Doktorun tavsiyelerine uydum, biraz dinlenince ağrıdan hemen kurtuldum; ilgin için sana çok teşekkür ederim!",
+      "uz": "Ha, ertalab poliklinikaga kirib o‘tdim va shifokor bilan maslahatlashdim. Shifokor tavsiyalariga rioya qildim, biroz dam olgach og‘riqdan darhol qutuldim; e’tiboring uchun senga katta rahmat!",
+      "ru": "Да, утром я зашёл в поликлинику и проконсультировался с врачом. Следовал его советам, немного отдохнул и сразу избавился от боли; большое спасибо тебе за заботу!"
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_a2_17_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "easy",
+    "text": "Suhbatga ko‘ra Kerem nimalarga qiziqadi va Ahmet bosh og‘rig‘idan qanday qutulgan?",
+    "textRu": "Чем увлекается Керем и как Ахмет избавился от головной боли согласно диалогу?",
+    "options": [
+      "Kerem sport va suzishga qiziqadi; Ahmet dorixonadan o‘zi dori olib ichgan",
+      "Kerem musiqani yoqtiradi va fotografiyaga qiziqadi; Ahmet poliklinikada shifokor bilan maslahatlashib, tavsiyalarga rioya qilgan va biroz dam olgan",
+      "Kerem faqat choy ichishni yoqtiradi; Ahmet shifokorga bormasdan butun kun ishlagan",
+      "Kerem surat chizishga qiziqadi; Ahmet bosh og‘rig‘i sababli Izmirdan qaytolmagan"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ahmet Kerem haqida «Müzikten çok hoşlanıyor, ayrıca fotoğrafçılıkla ilgileniyor» deydi, o‘zi haqida esa «sağlık ocağına uğradım ve doktora danıştım. Doktorun tavsiyelerine uydum, biraz dinlenince ağrıdan hemen kurtuldum» deydi.",
+    "explanationRu": "Керему нравятся музыка и фотография, а Ахмет сходил к врачу, выполнил рекомендации и немного отдохнул.",
+    "explanations": [
+      "Sport yoki dorixonadan o‘zi dori olish haqida dialogda gap yo‘q.",
+      "To‘g‘ri! Kerem musiqa va fotografiyaga qiziqadi; Ahmet shifokor bilan maslahatlashib, dam olgach og‘riqdan qutulgan.",
+      "Aksincha, Kerem qahvani choydan afzal ko‘radi («kahveyi çaya tercih ediyor»).",
+      "Kerem Izmirdan o‘tgan oy ko‘chib kelgan, Ahmet Izmirga bormagan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Fiil-Durum Uyumu · 4 ta guruh",
+      "badgeRu": "Управление глаголов · 4 группы",
+      "title": "Har bir fe’lning o‘z «kalit» kelishigi bor!",
+      "titleRu": "У каждого турецкого глагола свой «ключевой» падеж!",
+      "turkishText": "-a: yardım etmek, sevinmek, danışmak  |  -dan: korkmak, hoşlanmak  |  ile: evlenmek, ilgilenmek  |  -ı: merak etmek",
+      "pronunciation": "Fe’lni yakka emas, doim kelishigi bilan yodlang: «korkmak (-dan)», «danışmak (-a)»!",
+      "uzExplanation": "Turk tilida fe’lning ma’nosini bilishning o‘zi yetarli emas — uning qaysi kelishikni boshqarishini bilish shart. Eng muhim 4 guruh: jo‘nalish «-a/-e», chiqish «-dan/-den», vosita «ile / -(y)la» va tushum «-ı/-i».",
+      "ruExplanation": "В турецком важно запоминать глагол сразу вместе с его падежом: дательный (-a), исходный (-dan), послелог (ile) или винительный (-ı)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Jo‘nalish kelishigi · -(y)a / -(y)e",
+      "badgeRu": "Дательный падеж · -(y)a / -(y)e",
+      "title": "yardım etmek · sevinmek · üzülmek · danışmak · destek olmak · alışmak",
+      "titleRu": "yardım etmek · sevinmek · üzülmek · danışmak · destek olmak · alışmak",
+      "turkishText": "Bana yardım etti · Bu habere sevindim · Bu duruma üzüldüm · Doktora danıştım · Bana destek oldu · Şehre alıştım",
+      "pronunciation": "Shuningdek -a bilan: inanmak · güvenmek · şaşırmak · bayılmak · benzemek · yakışmak · uymak · rastlamak · uğramak · dayanmak · teşekkür etmek · dikkat etmek",
+      "uzExplanation": "O‘zbekchada «xabardan xursand/xafa bo‘ldim» (-dan), «shifokor bilan maslahatlashdim» (bilan) va «meni qo‘llab-quvvatladi» (-ni) deyilsa-da, turk tilida bu fe’llarning BARCHASI «-a/-e» oladi: «bu habere sevindim», «bu duruma üzüldüm», «doktora danıştım», «bana destek oldu», «bana yardım etti»!",
+      "ruExplanation": "Глаголы sevinmek (радоваться), üzülmek (огорчаться), danışmak (советоваться), destek olmak (поддерживать), yardım etmek (помогать), alışmak (привыкать), güvenmek (доверять) управляют дательным падежом -(y)a/-(y)e."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Chiqish kelishigi · -dan / -den / -tan / -ten",
+      "badgeRu": "Исходный падеж · -dan / -den / -tan / -ten",
+      "title": "korkmak · hoşlanmak · utanmak · sıkılmak · bıkmak · bahsetmek · emin olmak",
+      "titleRu": "korkmak · hoşlanmak · utanmak · sıkılmak · bıkmak · bahsetmek · emin olmak",
+      "turkishText": "Karanlıktan korkmak · Müzikten hoşlanmak · Konuşmaktan utanmak · Trafikten bıkmak · Adresten emin olmak · Ağrıdan kurtulmak",
+      "pronunciation": "Shuningdek -dan bilan: faydalanmak · ayrılmak · sıkılmak",
+      "uzExplanation": "Qo‘rquv, uyalish, zerikish, yoqtirish («hoşlanmak»), qutulish va amin bo‘lish fe’llari DOIM «-dan/-tan» bilan keladi! Diqqat: o‘zbekchada «musiqani yoqtiraman» (-ni) va «manzilga ishonchim komil» (-ga) deyiladi, turkchada esa: «müzikten hoşlanıyorum» va «bu adresten eminim»!",
+      "ruExplanation": "Глаголы korkmak (бояться), hoşlanmak (нравиться/любить), utanmak (стесняться), sıkılmak (скучать), bıkmak (пресытиться), bahsetmek (упоминать), faydalanmak (пользоваться), kurtulmak (избавиться), emin olmak (быть уверенным) требуют -dan/-tan."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "ile / -(y)la · -ı va juft boshqaruv",
+      "badgeRu": "ile / -(y)la · -ı и двойное управление",
+      "title": "evlenmek (ile) · ilgilenmek (ile) · merak etmek (-ı) · tercih etmek (-ı ... -a)",
+      "titleRu": "evlenmek (ile) · ilgilenmek (ile) · merak etmek (-ı) · tercih etmek (-ı ... -a)",
+      "turkishText": "Murat ile evlendi · Müzikle ilgileniyorum · Arkadaşımla anlaşıyorum · Seni merak ettim · Kahveyi çaya tercih ediyorum",
+      "pronunciation": "[ev-len-MEK i-le · il-gi-len-MEK i-le · me-RAK et-MEK (-ı) · ter-CİH et-MEK (-ı ... -a)]",
+      "uzExplanation": "To‘rtta eng muhim tuzoq: 1) «evlenmek» → «-ga» emas, «ile» («Murat ile evlendi»); 2) «ilgilenmek» → «-ga» emas, «ile» («fotoğrafçılıkla ilgileniyorum»); 3) «merak etmek» → «-dan» emas, «-ı» («seni çok merak ettim»); 4) «tercih etmek» → «-dan» emas, «-ı ... -a» («kahveyi çaya tercih ediyorum» — qahvani choydan afzal ko‘raman)!",
+      "ruExplanation": "Важные исключения: evlenmek + ile (выходить замуж/жениться), ilgilenmek + ile (интересоваться), merak etmek + -ı (волноваться о ком-л.), tercih etmek + -ı ... -a (предпочитать что-л. чему-л.)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · 5 ta oltin almashtirish",
+      "badgeRu": "Узбекский ↔ Турецкий · 5 главных замен падежей",
+      "title": "O‘zbekcha kelishikni turkchaga to‘g‘ridan-to‘g‘ri ko‘chirmang!",
+      "titleRu": "Не переносите узбекские падежи дословно в турецкий!",
+      "turkishText": "Habere sevindim (-a) · Doktora danıştım (-a) · Müzikle ilgileniyorum (ile) · Seni merak ettim (-ı) · Müzikten hoşlanıyorum (-dan)",
+      "pronunciation": "UZ -dan → TR -a (sevinmek) · UZ bilan → TR -a (danışmak) · UZ -ga → TR ile (ilgilenmek/evlenmek)!",
+      "uzExplanation": "O‘zbekcha qoliplardan so‘zma-so‘z tarjima qilish eng ko‘p uchraydigan A2 xatosidir: «haberden sevindim» ❌ → «habere sevindim» ✔; «doktorla danıştım» ❌ → «doktora danıştım» ✔; «Murat'a evlendi» ❌ → «Murat ile evlendi» ✔; «senden merak ettim» ❌ → «seni merak ettim» ✔; «beni destek oldu» ❌ → «bana destek oldu» ✔!",
+      "ruExplanation": "Дословный перенос падежей — главный источник ошибок на A2: habere sevindim (не haberden), doktora danıştım (не doktorla), Murat ile evlendi (не Murat'a), seni merak ettim (не senden), bana destek oldu (не beni).",
+      "wrongUzbekTransfer": "Ablam Murat'a evlendi, bu haberden çok sevindik ve senden merak ettim. (❌)",
+      "naturalTurkish": "Ablam Murat ile evlendi, bu habere çok sevindik ve seni çok merak ettim."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Fe’l juftliklari!",
+      "badgeRu": "Ложный друг · Глагольные пары!",
+      "title": "danışmak (-a) ≠ tanishmoq!  |  sıkılmak (-dan) ≠ qattiq siqilmoq!",
+      "titleRu": "danışmak — советоваться (НЕ «знакомиться»), sıkılmak — скучать!",
+      "turkishText": "doktora danışmak  |  arkadaşla tanışmak  |  evde oturmaktan sıkılmak",
+      "pronunciation": "[da-nış-MAK = maslahatlashmoq (-a) · ta-nış-MAK = tanishmoq (ile) · sı-kıl-MAK = zerikmoq (-dan)]",
+      "uzExplanation": "1) Turkcha «danışmak» o‘zbekcha «tanishmoq»qa o‘xshab eshitilsa-da, u «maslahatlashmoq» degani va «-a» oladi («doktora danışmak»); «tanishmoq» esa turkchada «tanışmak» («ile» bilan). 2) Turkcha «sıkılmak» asosan «zerikmoq» ma’nosida keladi («oturmaktan sıkıldım»), o‘zbekcha «yuragi siqilib g‘am chekmoq» uchun esa «üzülmek» yoki «bunalmak» ishlatiladi.",
+      "ruExplanation": "«danışmak» (-a) значит «советоваться», а «знакомиться» — «tanışmak» (ile). «sıkılmak» (-dan) в повседневной речи прежде всего значит «скучать, уставать от однообразия».",
+      "wrongUzbekTransfer": "Kursta yeni arkadaşlarla danıştım. (❌ Yangi do‘stlar bilan tanishdim emas, maslahatlashdim bo‘lib qoldi!)",
+      "naturalTurkish": "Kursta yeni arkadaşlarla tanıştım, ilaç için ise doktora danıştım."
+    }
+  ],
+  "grammarLab": {
+    "title": "Fe’l boshqaruvi zanjiri: sorun → sorunlar → sorunlarımız → sorunlarımızdan",
+    "titleRu": "Цепочка глагольного управления: sorun → sorunlar → sorunlarımız → sorunlarımızdan",
+    "root": "sorun",
+    "rootMeaningUz": "muammo",
+    "rootMeaningRu": "проблема",
+    "harmonyType": "4-way",
+    "chain": [
+      {
+        "suffix": "-lar",
+        "surfaceForm": "sorunlar",
+        "triggerVowel": "u (kalın)",
+        "ruleNoteUz": "Qalin «u» unlisidan keyin ko‘plik qo‘shimchasi «-lar» shaklida qo‘shiladi.",
+        "ruleNoteRu": "После твёрдой «u» добавляется аффикс множественного числа «-lar».",
+        "meaningUz": "muammolar",
+        "meaningRu": "проблемы"
+      },
+      {
+        "suffix": "-ımız",
+        "surfaceForm": "sorunlarımız",
+        "triggerVowel": "a (kalın, düz)",
+        "ruleNoteUz": "1-shaxs ko‘plik egalik qo‘shimchasi qalin «a» dan keyin «-ımız» bo‘lib keladi.",
+        "ruleNoteRu": "Притяжательный аффикс «наши» после твёрдой «a» принимает форму «-ımız».",
+        "meaningUz": "muammolarimiz",
+        "meaningRu": "наши проблемы"
+      },
+      {
+        "suffix": "-dan",
+        "surfaceForm": "sorunlarımızdan",
+        "triggerVowel": "ı (kalın) + z (jarangli)",
+        "ruleNoteUz": "«kurtulmak» va «bahsetmek» fe’llari chiqish kelishigini talab qilgani uchun oxiriga «-dan» ulanadi.",
+        "ruleNoteRu": "Глаголы «kurtulmak» и «bahsetmek» требуют исходного падежа, поэтому в конец ставится «-dan».",
+        "meaningUz": "muammolarimizdan (qutuldik / so‘z yuritdik)",
+        "meaningRu": "от наших проблем / о наших проблемах"
+      }
+    ],
+    "challengePromptUz": "«Bu go‘zal xabardan butun oila juda xursand bo‘ldik» gapida «sevinmek» fe’li «haber» so‘ziga qaysi kelishikni ulaydi?",
+    "challengePromptRu": "Какой падеж требует глагол «sevinmek» к слову «haber» во фразе «Мы очень обрадовались этой новости»?",
+    "challengeStem": "Bu güzel haber___ bütün aile çok sevindik.",
+    "challengeOptions": ["den", "e", "i", "le"],
+    "correctOptionIndex": 1,
+    "explanationUz": "O‘zbekchada «xabardan» (-dan) deyilsa-da, turk tilida «sevinmek» va «üzülmek» DOIM jo‘nalish kelishigi -(y)a/-(y)e oladi: «bu güzel habere sevindik».",
+    "explanationRu": "Глаголы «sevinmek» и «üzülmek» в турецком всегда управляют дательным падежом -(y)a/-(y)e: «bu güzel habere sevindik»."
+  },
+  "speaking": {
+    "scenario": "Yangi shaharga ko‘nikish, qiziqishlar va do‘stlar yordami haqida suhbat",
+    "scenarioRu": "Рассказ об адаптации в новом городе, хобби и поддержке друзей",
+    "targetPhrase": "Başta hata yapmaktan korkuyordum ama yeni arkadaşlarımla tanıştım, bana destek oldular ve bu güzel habere çok sevindim.",
+    "pronunciationGuide": "[baş-TA ha-TA yap-mak-TAN kor-KU-yor-dum · A-ma ye-Nİ ar-ka-daş-la-RIM-la ta-nış-TIM · ba-NA des-TEK ol-du-LAR ve bu gü-ZEL ha-be-RE çok se-vin-DİM]",
+    "meaningUz": "Boshida xato qilishdan qo‘rqardim, lekin yangi do‘stlarim bilan tanishdim, ular meni qo‘llab-quvvatladilar va bu go‘zal xabardan juda xursand bo‘ldim.",
+    "meaningRu": "Сначала я боялся делать ошибки, но познакомился с новыми друзьями, они поддержали меня, и я очень обрадовался этой хорошей новости.",
+    "roleplayPromptTr": "Yeni şehre ve kursa alıştın mı? Boş zamanlarında nelerden hoşlanıyorsun? Hangi hobilerle ilgileniyorsun?",
+    "roleplayPromptUz": "Yangi shaharga va kursga ko‘nikdingmi? Bo‘sh vaqtingda nimalarni yoqtirasan? Qaysi mashg‘ulotlarga qiziqasan?",
+    "roleplayPromptRu": "Ты привык к новому городу и курсам? Что тебе нравится в свободное время? Какими хобби ты увлекаешься?",
+    "modelReplies": [
+      "Evet, iki ayda yeni şehrin temposuna alıştım! Boş zamanlarımda müzikten hoşlanıyorum ve fotoğrafçılıkla ilgileniyorum.",
+      "Başta trafikten bıktım ama arkadaşlarım bana çok yardım etti. Şimdi kitap okumaktan hoşlanıyorum ve kahveyi çaya tercih ediyorum."
+    ],
+    "tipsUz": [
+      "«müzikten hoşlanıyorum» (-dan) va «fotoğrafçılıkla ilgileniyorum» (ile) juftliklarini bitta nafasda qolip sifatida mashq qiling.",
+      "«hata yapmaktan korkmuyorum» da «-mak + -tan» jarangsizlashishiga e’tibor bering (-maktan)."
+    ],
+    "tipsRu": [
+      "Отработайте связки «müzikten hoşlanıyorum» (-dan) и «fotoğrafçılıkla ilgileniyorum» (-la) как готовые блоки.",
+      "Следите за оглушением в «-maktan»: «konuşmaktan utanma», «hata yapmaktan korkma»."
+    ]
+  },
+  "reading": {
+    "title": "Yangi shaharga moslashish: bir talabaning olti oyi",
+    "titleRu": "Адаптация в новом городе: шесть месяцев одного студента",
+    "passageTr": "Altı ay önce üniversite eğitimi için Taşkent'ten ayrıldım ve İstanbul'a taşındım. İlk haftalarda büyük şehrin hızlı temposuna alışmak biraz zordu. Bazen yeni bir mahallede beklenmedik bir sorunla karşılaşıyordum ve metroda yanlış durakta inmekten korkuyordum. Ayrıca sınıfta hata yapmaktan biraz utandığım için başta çok az konuştum. Ancak yurttaki yeni oda arkadaşımla çok iyi anlaştık; o bana her gün Türkçe pratiğinde yardım etti ve zor anlarda bana destek oldu. Dil kursunda farklı ülkelerden birçok insanla tanıştım. Öğretmenimiz kütüphanedeki ücretsiz internetten faydalanma yollarından bahsetti ve bize hep güvendi. Boş zamanlarımda bütün gün odada oturmaktan sıkılınca fotoğrafçılıkla ve klasik müzikle ilgilenmeye başladım. Ben sakin kafelerde kitap okumaktan hoşlanıyorum ve sabahları taze çayı kahveye tercih ediyorum. Geçen hafta ablam üniversiteden arkadaşı Murat ile evlendi; bu güzel habere çok sevindim ama düğüne gidemediğim için bu duruma biraz üzüldüm. Bugün artık bu kararımdan ve yeni düzenimden eminim, ilk aylardaki stresten kurtuldum ve bana inanan herkese teşekkür ediyorum.",
+    "question": {
+      "id": "q_tr_a2_17_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "easy",
+      "text": "Matnga ko‘ra muallif dastlabki haftalarda nimadan qo‘rqqan va sinfda nima uchun kam gapirgan?",
+      "textRu": "Чего автор боялся в первые недели и почему мало говорил в классе?",
+      "options": [
+        "Yotoqxonada yolg‘iz qolishdan qo‘rqqan; o‘qituvchi bilan kelisha olmagani uchun kam gapirgan",
+        "Metroda noto‘g‘ri bekatda tushib qolishdan qo‘rqqan; sinfda xato qilishdan biroz uyalgani uchun boshida kam gapirgan",
+        "Qahva ichishdan qo‘rqqan; kutubxonada internet bo‘lmagani uchun kam gapirgan",
+        "Shifokor bilan maslahatlashishdan qo‘rqqan; turkcha darslik topa olmagani uchun kam gapirgan"
+      ],
+      "correctIndex": 1,
+      "explanation": "Matnda «metroda yanlış durakta inmekten korkuyordum. Ayrıca sınıfta hata yapmaktan biraz utandığım için başta çok az konuştum» deyilgan.",
+      "explanationRu": "Автор боялся выйти не на той станции метро и стеснялся делать ошибки в классе.",
+      "explanations": [
+        "Aksincha, u xonadoshi bilan juda yaxshi chiqishgan va o‘qituvchi ularga doim ishongan.",
+        "To‘g‘ri! «yanlış durakta inmekten korkuyordum» va «hata yapmaktan biraz utandığım için».",
+        "Kutubxonada bepul internet bor edi, u esa choyni qahvadan afzal ko‘radi.",
+        "Matnda shifokor yoki darslik yetishmasligi haqida gap yo‘q."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_a2_17_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "easy",
+        "text": "Muallif bo‘sh vaqtida nimalarga qiziqa boshlagan va ertalab qaysi ichimlikni afzal ko‘radi?",
+        "textRu": "Чем автор увлёкся в свободное время и какой напиток предпочитает по утрам?",
+        "options": [
+          "Rassomchilikka qiziqa boshlagan; ertalab apelsin sharbatini afzal ko‘radi",
+          "Fotografiya va klassik musiqaga qiziqa boshlagan; ertalab barra choyni qahvadan afzal ko‘radi",
+          "Futbolga qiziqa boshlagan; ertalab qahvani choydan afzal ko‘radi",
+          "Pazandachilikka qiziqa boshlagan; ertalab umuman hech narsa ichmaydi"
+        ],
+        "correctIndex": 1,
+        "explanation": "Matnda «fotoğrafçılıkla ve klasik müzikle ilgilenmeye başladım» va «sabahları taze çayı kahveye tercih ediyorum» deyilgan.",
+        "explanationRu": "Автор увлёкся фотографией и классической музыкой, а по утрам предпочитает свежий чай кофе.",
+        "explanations": [
+          "Rassomchilik va apelsin sharbati matnda tilga olinmagan.",
+          "To‘g‘ri! «fotoğrafçılıkla ve klasik müzikle» hamda «taze çayı kahveye tercih ediyorum».",
+          "E’tibor bering: «çayı kahveye tercih ediyorum» = choyni qahvadan afzal ko‘raman (qahvani emas!).",
+          "Matnda pazandachilik haqida ma’lumot yo‘q."
+        ]
+      },
+      {
+        "id": "q_tr_a2_17_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "O‘tgan hafta muallif nimadan xursand bo‘ldi va nimadan biroz xafa bo‘ldi?",
+        "textRu": "Чему автор обрадовался на прошлой неделе и из-за чего немного расстроился?",
+        "options": [
+          "Opasining Murodga turmushga chiqqanidan xursand bo‘ldi, lekin to‘yga bora olmaganidan biroz xafa bo‘ldi",
+          "Imtihondan o‘tganidan xursand bo‘ldi, lekin xonadoshi ketganidan xafa bo‘ldi",
+          "Yangi uy topganidan xursand bo‘ldi, lekin yomg‘ir yog‘ganidan xafa bo‘ldi",
+          "Toshkentga qaytganidan xursand bo‘ldi, lekin kurs tugaganidan xafa bo‘ldi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Matnda «Geçen hafta ablam üniversiteden arkadaşı Murat ile evlendi; bu güzel habere çok sevindim ama düğüne gidemediğim için bu duruma biraz üzüldüm» deyilgan.",
+        "explanationRu": "Автор обрадовался свадьбе старшей сестры с Муратом, но немного огорчился, что не смог поехать на свадьбу.",
+        "explanations": [
+          "To‘g‘ri! «Murat ile evlendi; bu güzel habere çok sevindim» va «düğüne gidemediğim için bu duruma biraz üzüldüm».",
+          "Xonadoshining ketishi haqida matnda gap yo‘q.",
+          "Yangi uy yoki yomg‘ir haqida bu matnda aytilmagan.",
+          "Muallif hali Istanbulda o‘qishini davom ettirmoqda."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_a2_17_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "easy",
+      "text": "«Bu dorilarni ichishdan oldin albatta shifokor bilan maslahatlashishing kerak» gapida «doktor» so‘zini «danışmak» fe’li talab qiladigan to‘g‘ri kelishikda yozing:",
+      "textRu": "Впишите слово «doktor» в правильном падеже для глагола «danışmak» («обязательно посоветуйся с врачом»):",
+      "blankTemplate": "Bu ilaçları kullanmadan önce mutlaka bir ___ (doktor) danışmalısın.",
+      "acceptedAnswers": ["doktora", "Doktora"],
+      "explanation": "O‘zbekchada «shifokor bilan maslahatlashmoq» deyilsa-da, turk tilida «danışmak» fe’li jo‘nalish kelishigi -(y)a/-(y)e oladi: «doktora danışmalısın».",
+      "explanationRu": "В турецком «danışmak» требует дательного падежа -a: «doktora danışmalısın» (не «doktorla»).",
+      "wrongFeedback": "«danışmak» fe’li «ile» emas, jo‘nalish kelishigi «-a» oladi: doktora.",
+      "wrongFeedbackRu": "Глагол «danışmak» управляет дательным падежом -a, а не «ile»: doktora."
+    },
+    "freePrompt": {
+      "id": "q_tr_a2_17_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 50,
+      "text": "Yangi maktab, kurs, ish yoki shaharga qanday ko‘nikkaningiz, qaysi mashg‘ulotlarni yoqtirishingiz va sizga kim yordam bergani haqida kamida 50 so‘zlik turkcha matn yozing. Kamida 6 ta dars fe’lini (korkmak -dan, hoşlanmak -dan, sıkılmak -dan, alışmak -a, yardım etmek -a, destek olmak -a, sevinmek -a, tanışmak ile, ilgilenmek ile, merak etmek -ı) to‘g‘ri kelishik bilan ishlating.",
+      "textRu": "Напишите рассказ на турецком (не короче 50 слов) о том, как вы привыкали к новой учёбе, работе или городу и кто вам помог. Используйте минимум 6 глаголов урока с верными падежами.",
+      "contextSnippet": "Yordamchi qoliplar: Başta ... korkuyordum / utanıyordum | ... bana yardım etti ve destek oldu | ... alıştım ve ... ilgilenmeye başladım | ... hoşlanıyorum ve ... teşekkür ediyorum.",
+      "sampleResponse": "Geçen yıl yeni bir okula başladığım zaman başta biraz zorlandım ama arkadaşlarımla hemen tanıştım ve onlarla çok iyi anlaştım. İlk günlerde sınıfta konuşmaktan korkuyordum ve hata yapmaktan utanıyordum. Öğretmenim bana her konuda destek oldu ve bana çok yardım etti. Kısa sürede yeni derslere alıştım ve müzikle ilgilenmeye başladım. Hafta sonları evde oturmaktan sıkılıyorum, bu yüzden parkta yürümekten hoşlanıyorum. Ailemin başarımı duyunca bu habere çok sevinmesi beni mutlu etti; bana güvenen herkese teşekkür ediyorum.",
+      "rubricCriteria": [
+        {
+          "id": "a2_17_w_c1",
+          "labelUz": "Kamida 50 ta turkcha so‘z hamda kamida 6 ta fe’l boshqaruvi juftligi qo‘llangan",
+          "labelRu": "Минимум 50 турецких слов и не менее 6 целевых глаголов урока"
+        },
+        {
+          "id": "a2_17_w_c2",
+          "labelUz": "Jo‘nalish (-a: alışmak, destek olmak, sevinmek, yardım etmek) va chiqish (-dan: korkmak, utanmak, sıkılmak, hoşlanmak) kelishiklari aniq",
+          "labelRu": "Верно употреблены дательный (-a) и исходный (-dan) падежи при глаголах"
+        },
+        {
+          "id": "a2_17_w_c3",
+          "labelUz": "«ile» fe’llari (tanışmak, anlaşmak, ilgilenmek) o‘zbekcha «-ga» bilan adashtirilmagan",
+          "labelRu": "Глаголы с «ile» (tanışmak, anlaşmak, ilgilenmek) употреблены без ошибок переноса"
+        }
+      ],
+      "explanation": "Namunaviy matn 73 so‘zdan iborat bo‘lib, barcha talablarni bajaradi: arkadaşlarımla tanıştım, onlarla anlaştım, konuşmaktan korkuyordum, hata yapmaktan utanıyordum, bana destek oldu, bana yardım etti, derslere alıştım, müzikle ilgilenmeye, oturmaktan sıkılıyorum, yürümekten hoşlanıyorum, bu habere sevinmesi, bana güvenen herkese teşekkür ediyorum.",
+      "explanationRu": "Образец состоит из 73 слов и безупречно отрабатывает все 4 группы глагольного управления."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_a2_17_trap",
+      "skillDomain": "vocab",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "O‘zbek talaba «Opam Murodga turmushga chiqdi, bu xabardan juda xursand bo‘ldik va men ham musiqaga qiziqaman» gapida fe’l boshqaruvida o‘zbekcha kelishiklarni ko‘chirib xato qildi. To‘g‘ri turkcha gapni tanlang:",
+      "textRu": "Ученик перенёс узбекские падежи к глаголам evlenmek, sevinmek и ilgilenmek. Выберите правильный турецкий вариант:",
+      "sentenceWithError": "Ablam Murat'a evlendi, bu haberden çok sevindik ve ben de müziğe ilgileniyorum.",
+      "options": [
+        "Ablam Murat ile evlendi, bu habere çok sevindik ve ben de müzikle ilgileniyorum.",
+        "Ablam Murat ile evlendi, bu haberden çok sevindik ve ben de müziğe ilgileniyorum.",
+        "Ablam Murat'tan evlendi, bu habere çok sevindik ve ben de müzikten ilgileniyorum.",
+        "Ablam Murat'ı evlendi, bu haberi çok sevindik ve ben de müzikle ilgileniyorum."
+      ],
+      "correctIndex": 0,
+      "explanation": "«evlenmek» + ile («Murat ile evlendi»), «sevinmek» + -a («bu habere sevindik»), «ilgilenmek» + ile («müzikle ilgileniyorum»).",
+      "explanationRu": "«evlenmek» требует «ile», «sevinmek» — дательного «-a», а «ilgilenmek» — «ile / -la».",
+      "explanations": [
+        "To‘g‘ri! Uchala fe’l ham o‘zbekcha interferensiyasiz to‘g‘ri turkcha kelishikda qo‘llangan.",
+        "«sevinmek» «-dan» emas «-a» oladi («habere»), «ilgilenmek» esa «-ga» emas «ile» oladi («müzikle»).",
+        "«evlenmek» va «ilgilenmek» chiqish kelishigi «-tan/-ten» bilan emas, «ile» bilan keladi.",
+        "«evlenmek» va «sevinmek» tushum kelishigi «-ı/-i» olmaydi."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_a2_17_001",
+      "lemma": "korkmak",
+      "pos": "fiil",
+      "uz": "qo‘rqmoq (-dan kelishigi bilan)",
+      "ru": "бояться (чего-л., с исх. п. -dan)",
+      "exampleTr": "Küçük kardeşim karanlıktan ve yüksek sesten çok korkuyor.",
+      "exampleUz": "Kichik ukam qorong‘ilikdan va baland ovozdan juda qo‘rqadi.",
+      "exampleRu": "Мой младший брат очень боится темноты и громкого шума.",
+      "topic": "Fe’l boshqaruvi va o‘zbekcha interferensiya tuzoqlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_17_002",
+      "lemma": "utanmak",
+      "pos": "fiil",
+      "uz": "uyalmoq, tortinmoq (-dan kelishigi bilan)",
+      "ru": "стесняться, стыдиться (кого-л./чего-л., с исх. п. -dan)",
+      "exampleTr": "Sınıfta yüksek sesle Türkçe konuşmaktan hiç utanma.",
+      "exampleUz": "Sinfda baland ovozda turkcha gapirishdan hech uyalma.",
+      "exampleRu": "Нисколько не стесняйся говорить по-турецки вслух в классе.",
+      "topic": "Fe’l boshqaruvi va o‘zbekcha interferensiya tuzoqlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_17_003",
+      "lemma": "sıkılmak",
+      "pos": "fiil",
+      "uz": "zerikmoq, bezmoq (-dan kelishigi bilan)",
+      "ru": "скучать, уставать от однообразия (с исх. п. -dan)",
+      "exampleTr": "Bütün gün evde oturmaktan sıkıldım ve yürüyüşe çıktım.",
+      "exampleUz": "Kun bo‘yi uyda o‘tirishdan zerikdim va sayrga chiqdim.",
+      "exampleRu": "Мне надоело сидеть дома весь день, и я вышел на прогулку.",
+      "topic": "Fe’l boshqaruvi va o‘zbekcha interferensiya tuzoqlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_17_004",
+      "lemma": "bıkmak",
+      "pos": "fiil",
+      "uz": "joniga tegmoq, bezor bo‘lmoq (-dan kelishigi bilan)",
+      "ru": "устать до предела, пресытиться (чем-л., с исх. п. -dan)",
+      "exampleTr": "Her sabah aynı trafikte beklemekten artık gerçekten bıktım.",
+      "exampleUz": "Har tong bir xil tirbandlikda kutishdan chindan ham bezor bo‘ldim.",
+      "exampleRu": "Мне уже действительно надоело каждое утро стоять в одной и той же пробке.",
+      "topic": "Fe’l boshqaruvi va o‘zbekcha interferensiya tuzoqlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_17_005",
+      "lemma": "bahsetmek",
+      "pos": "fiil",
+      "uz": "so‘z yuritmoq, gapirib bermoq (-dan kelishigi bilan)",
+      "ru": "упоминать, рассказывать (о чём-л., с исх. п. -dan)",
+      "exampleTr": "Öğretmenimiz derste Türkiye'deki tarihî şehirlerden bahsetti.",
+      "exampleUz": "O‘qituvchimiz darsda Turkiyadagi tarixiy shaharlardan so‘z yuritdi.",
+      "exampleRu": "Наш учитель на уроке рассказал об исторических городах Турции.",
+      "topic": "Fe’l boshqaruvi va o‘zbekcha interferensiya tuzoqlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_17_006",
+      "lemma": "faydalanmak",
+      "pos": "fiil",
+      "uz": "foydalanmoq (-dan kelishigi bilan)",
+      "ru": "пользоваться, извлекать пользу (из чего-л., с исх. п. -dan)",
+      "exampleTr": "Öğrenciler kütüphanedeki ücretsiz internetten faydalanabiliyor.",
+      "exampleUz": "Talabalar kutubxonadagi bepul internetdan foydalana olishadi.",
+      "exampleRu": "Студенты могут пользоваться бесплатным интернетом в библиотеке.",
+      "topic": "Fe’l boshqaruvi va o‘zbekcha interferensiya tuzoqlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_17_007",
+      "lemma": "kurtulmak",
+      "pos": "fiil",
+      "uz": "qutulmoq, xalos bo‘lmoq (-dan kelishigi bilan)",
+      "ru": "избавиться, спастись (от чего-л., с исх. п. -dan)",
+      "exampleTr": "Düzenli yürüyüş yaparak bel ağrısından sonunda kurtuldum.",
+      "exampleUz": "Muntazam piyoda yurib, oxiri bel og‘rig‘idan qutuldim.",
+      "exampleRu": "Благодаря регулярным прогулкам я наконец избавился от боли в спине.",
+      "topic": "Fe’l boshqaruvi va o‘zbekcha interferensiya tuzoqlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_17_008",
+      "lemma": "ayrılmak",
+      "pos": "fiil",
+      "uz": "ajralmoq, ketmoq (-dan kelishigi bilan)",
+      "ru": "расставаться, уезжать, уходить (откуда-л., с исх. п. -dan)",
+      "exampleTr": "Otelden saat on birde ayrıldık ve havaalanına doğru yola çıktık.",
+      "exampleUz": "Mehmonxonadan soat o‘n birda chiqib ketdik va aeroport tomon yo‘l oldik.",
+      "exampleRu": "Мы покинули отель в одиннадцать часов и отправились в сторону аэропорта.",
+      "topic": "Fe’l boshqaruvi va o‘zbekcha interferensiya tuzoqlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_17_009",
+      "lemma": "emin olmak",
+      "pos": "fiil",
+      "uz": "ishonch hosil qilmoq, amin bo‘lmoq (-dan kelishigi bilan)",
+      "ru": "быть уверенным, убедиться (в чём-л., с исх. п. -dan)",
+      "exampleTr": "Bu adresten emin misin? Sokak biraz farklı görünüyor.",
+      "exampleUz": "Bu manzilga ishonching komilmi? Ko‘cha biroz boshqacha ko‘rinyapti.",
+      "exampleRu": "Ты уверен в этом адресе? Улица выглядит немного иначе.",
+      "topic": "Fe’l boshqaruvi va o‘zbekcha interferensiya tuzoqlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_17_010",
+      "lemma": "inanmak",
+      "pos": "fiil",
+      "uz": "ishonmoq (-a kelishigi bilan)",
+      "ru": "верить (кому-л./чему-л., с дат. п. -a)",
+      "exampleTr": "Senin bu sınavı başarıyla geçeceğine yürekten inanıyorum.",
+      "exampleUz": "Sening bu imtihondan muvaffaqiyatli o‘tishingga chin dildan ishonaman.",
+      "exampleRu": "Я искренне верю, что ты успешно сдашь этот экзамен.",
+      "topic": "Fe’l boshqaruvi va o‘zbekcha interferensiya tuzoqlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_17_011",
+      "lemma": "güvenmek",
+      "pos": "fiil",
+      "uz": "ishonch bildirmoq, tayanmoq (-a kelishigi bilan)",
+      "ru": "доверять, полагаться (на кого-л./что-л., с дат. п. -a)",
+      "exampleTr": "En yakın arkadaşıma her zaman gözüm kapalı güveniyorum.",
+      "exampleUz": "Eng yaqin do‘stimga har doim hech ikkilanmay ishonaman.",
+      "exampleRu": "Я всегда безоговорочно доверяю своему лучшему другу.",
+      "topic": "Fe’l boshqaruvi va o‘zbekcha interferensiya tuzoqlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_17_012",
+      "lemma": "alışmak",
+      "pos": "fiil",
+      "uz": "o‘rganib qolmoq, ko‘nikmoq (-a kelishigi bilan)",
+      "ru": "привыкать (к кому-л./чему-л., с дат. п. -a)",
+      "exampleTr": "Başta zordu ama iki ayda yeni şehrin temposuna alıştım.",
+      "exampleUz": "Boshida qiyin edi, lekin ikki oyda yangi shahar sur’atiga ko‘nikdim.",
+      "exampleRu": "Сначала было трудно, но за два месяца я привык к ритму нового города.",
+      "topic": "Fe’l boshqaruvi va o‘zbekcha interferensiya tuzoqlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_17_013",
+      "lemma": "sevinmek",
+      "pos": "fiil",
+      "uz": "xursand bo‘lmoq (-a kelishigi bilan; o‘zbekcha -dan tuzog‘i!)",
+      "ru": "радоваться (чему-л., с дат. п. -a)",
+      "exampleTr": "Kardeşimin üniversiteyi kazanmasına ailece çok sevindik.",
+      "exampleUz": "Ukamning universitetga kirganidan oilaviy juda xursand bo‘ldik.",
+      "exampleRu": "Вся наша семья очень обрадовалась поступлению брата в университет.",
+      "topic": "Fe’l boshqaruvi va o‘zbekcha interferensiya tuzoqlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_17_014",
+      "lemma": "üzülmek",
+      "pos": "fiil",
+      "uz": "xafa bo‘lmoq, qayg‘urmoq (-a kelishigi bilan; o‘zbekcha -dan tuzog‘i!)",
+      "ru": "огорчаться, расстраиваться (из-за чего-л., с дат. п. -a)",
+      "exampleTr": "Gezinin yağmur yüzünden iptal olmasına hepimiz üzüldük.",
+      "exampleUz": "Sayohatning yomg‘ir sabab bekor qilinganidan hammamiz xafa bo‘ldik.",
+      "exampleRu": "Мы все расстроились из-за того, что поездку отменили из-за дождя.",
+      "topic": "Fe’l boshqaruvi va o‘zbekcha interferensiya tuzoqlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_17_015",
+      "lemma": "şaşırmak",
+      "pos": "fiil",
+      "uz": "hayron qolmoq (-a kelishigi bilan)",
+      "ru": "удивляться (чему-л., с дат. п. -a)",
+      "exampleTr": "Bu kadar kısa sürede Türkçe öğrenmene gerçekten çok şaşırdım.",
+      "exampleUz": "Bunchalik qisqa vaqtda turk tilini o‘rganganingga chindan hayron qoldim.",
+      "exampleRu": "Я действительно очень удивился тому, что ты так быстро выучил турецкий.",
+      "topic": "Fe’l boshqaruvi va o‘zbekcha interferensiya tuzoqlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_17_016",
+      "lemma": "bayılmak",
+      "pos": "fiil",
+      "uz": "juda yoqtirmoq, mahliyo bo‘lmoq (-a kelishigi bilan)",
+      "ru": "обожать, быть в восторге (от чего-л., с дат. п. -a)",
+      "exampleTr": "Özbek pilavına ve taze fırın ekmeğine bayılıyorum.",
+      "exampleUz": "O‘zbek palovi va issiq nonvoy nonini juda yaxshi ko‘raman.",
+      "exampleRu": "Я обожаю узбекский плов и свежий хлеб из пекарни.",
+      "topic": "Fe’l boshqaruvi va o‘zbekcha interferensiya tuzoqlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_17_017",
+      "lemma": "benzemek",
+      "pos": "fiil",
+      "uz": "o‘xshamoq (-a kelishigi bilan)",
+      "ru": "быть похожим (на кого-л./что-л., с дат. п. -a)",
+      "exampleTr": "Türkçe ve Özbekçe dil bilgisi açısından birbirine çok benziyor.",
+      "exampleUz": "Turk va o‘zbek tillari grammatika jihatidan bir-biriga juda o‘xshaydi.",
+      "exampleRu": "Турецкий и узбекский языки грамматически очень похожи друг на друга.",
+      "topic": "Fe’l boshqaruvi va o‘zbekcha interferensiya tuzoqlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_17_018",
+      "lemma": "yakışmak",
+      "pos": "fiil",
+      "uz": "yarashmoq (-a kelishigi bilan)",
+      "ru": "идти, быть к лицу (кому-л., с дат. п. -a)",
+      "exampleTr": "Bu lacivert gömlek sana çok yakışmış, mutlaka almalısın.",
+      "exampleUz": "Bu to‘q ko‘k ko‘ylak senga juda yarashibdi, albatta olishing kerak.",
+      "exampleRu": "Эта тёмно-синяя рубашка тебе очень идёт, обязательно купи её.",
+      "topic": "Fe’l boshqaruvi va o‘zbekcha interferensiya tuzoqlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_17_019",
+      "lemma": "uymak",
+      "pos": "fiil",
+      "uz": "mos kelmoq; rioya qilmoq (-a kelishigi bilan)",
+      "ru": "подходить; соблюдать, следовать (чему-л., с дат. п. -a)",
+      "exampleTr": "Trafik kurallarına uymak herkesin güvenliği için şarttır.",
+      "exampleUz": "Yo‘l harakati qoidalariga rioya qilish hammaning xavfsizligi uchun shart.",
+      "exampleRu": "Соблюдать правила дорожного движения обязательно для безопасности всех.",
+      "topic": "Fe’l boshqaruvi va o‘zbekcha interferensiya tuzoqlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_17_020",
+      "lemma": "rastlamak",
+      "pos": "fiil",
+      "uz": "duch kelmoq, tasodifan uchratmoq (-a kelishigi bilan)",
+      "ru": "случайно встретить, наткнуться (на кого-л./что-л., с дат. п. -a)",
+      "exampleTr": "Dün metroda liseden eski bir arkadaşıma rastladım.",
+      "exampleUz": "Kecha metroda litseydagi eski bir do‘stimga duch keldim.",
+      "exampleRu": "Вчера в метро я случайно встретил старого школьного друга.",
+      "topic": "Fe’l boshqaruvi va o‘zbekcha interferensiya tuzoqlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_17_021",
+      "lemma": "uğramak",
+      "pos": "fiil",
+      "uz": "kirib o‘tmoq, yo‘l-yo‘lakay bormoq (-a kelishigi bilan)",
+      "ru": "заглянуть, зайти по пути (куда-л./к кому-л., с дат. п. -a)",
+      "exampleTr": "İşten çıkınca eve gitmeden önce eczaneye uğramam gerekiyor.",
+      "exampleUz": "Ishdan chiqqach, uyga ketishdan oldin dorixonaga kirib o‘tishim kerak.",
+      "exampleRu": "После работы перед возвращением домой мне нужно заглянуть в аптеку.",
+      "topic": "Fe’l boshqaruvi va o‘zbekcha interferensiya tuzoqlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_17_022",
+      "lemma": "danışmak",
+      "pos": "fiil",
+      "uz": "maslahatlashmoq, murojaat qilmoq (-a kelishigi bilan; o‘zbekcha bilan tuzog‘i!)",
+      "ru": "советоваться, консультироваться (с кем-л., с дат. п. -a)",
+      "exampleTr": "Bu ilaçları kullanmadan önce mutlaka bir doktora danışmalısın.",
+      "exampleUz": "Bu dorilarni ichishdan oldin albatta shifokor bilan maslahatlashishing kerak.",
+      "exampleRu": "Перед приёмом этих лекарств обязательно нужно проконсультироваться с врачом.",
+      "topic": "Fe’l boshqaruvi va o‘zbekcha interferensiya tuzoqlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_17_023",
+      "lemma": "dayanmak",
+      "pos": "fiil",
+      "uz": "chidamoq, bardosh bermoq (-a kelishigi bilan)",
+      "ru": "выдерживать, терпеть (что-л., с дат. п. -a)",
+      "exampleTr": "Yaz aylarındaki aşırı sıcağa pek dayanamıyorum.",
+      "exampleUz": "Yoz oylaridagi haddan tashqari issiqqa unchalik chiday olmayman.",
+      "exampleRu": "Я не очень хорошо переношу сильную летнюю жару.",
+      "topic": "Fe’l boshqaruvi va o‘zbekcha interferensiya tuzoqlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_17_024",
+      "lemma": "tercih etmek",
+      "pos": "fiil",
+      "uz": "afzal ko‘rmoq (-ı ... -a bilan)",
+      "ru": "предпочитать (что-л. чему-л., с вин. п. -ı и дат. п. -a)",
+      "exampleTr": "Sabahları kahveyi çaya tercih ediyorum çünkü daha çabuk uyanıyorum.",
+      "exampleUz": "Ertalablari qahvani choydan afzal ko‘raman, chunki tezroq uyg‘onaman.",
+      "exampleRu": "По утрам я предпочитаю кофе чаю, потому что так быстрее просыпаюсь.",
+      "topic": "Fe’l boshqaruvi va o‘zbekcha interferensiya tuzoqlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_17_025",
+      "lemma": "teşekkür etmek",
+      "pos": "fiil",
+      "uz": "rahmat aytmoq, minnatdorchilik bildirmoq (-a kelishigi bilan)",
+      "ru": "благодарить (кого-л., с дат. п. -a)",
+      "exampleTr": "Nazik yardımı için resepsiyondaki görevliye teşekkür ettim.",
+      "exampleUz": "Muloyim yordami uchun qabulxonadagi xodimga rahmat aytdim.",
+      "exampleRu": "Я поблагодарил сотрудника на ресепшене за любезную помощь.",
+      "topic": "Fe’l boshqaruvi va o‘zbekcha interferensiya tuzoqlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_17_026",
+      "lemma": "dikkat etmek",
+      "pos": "fiil",
+      "uz": "e’tibor bermoq, diqqat qilmoq (-a kelishigi bilan)",
+      "ru": "обращать внимание, беречь (что-л., с дат. п. -a)",
+      "exampleTr": "Kışın soğuk havalarda sağlığına her zamankinden fazla dikkat et.",
+      "exampleUz": "Qishning sovuq kunlarida sog‘lig‘ingga har doimgidan ko‘proq e’tibor ber.",
+      "exampleRu": "В холодную зимнюю погоду следи за своим здоровьем внимательнее обычного.",
+      "topic": "Fe’l boshqaruvi va o‘zbekcha interferensiya tuzoqlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_17_027",
+      "lemma": "destek olmak",
+      "pos": "fiil",
+      "uz": "qo‘llab-quvvatlamoq (-a kelishigi bilan; o‘zbekcha -ni tuzog‘i!)",
+      "ru": "поддерживать (кого-л./что-л., с дат. п. -a)",
+      "exampleTr": "Ailem yeni iş kurarken bana her konuda destek oldu.",
+      "exampleUz": "Oilam yangi ish boshlaganimda meni har jabhada qo‘llab-quvvatladi.",
+      "exampleRu": "Моя семья поддержала меня во всём, когда я начинал новое дело.",
+      "topic": "Fe’l boshqaruvi va o‘zbekcha interferensiya tuzoqlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_17_028",
+      "lemma": "evlenmek",
+      "pos": "fiil",
+      "uz": "turmush qurmoq, uylanmoq/tegmoq (ile bilan; o‘zbekcha -ga tuzog‘i!)",
+      "ru": "жениться, выходить замуж (за кого-л., с послелогом ile)",
+      "exampleTr": "Ablam geçen yaz üniversitede tanıştığı Murat ile evlendi.",
+      "exampleUz": "Opam o‘tgan yozda universitetda tanishgan Murodga turmushga chiqdi.",
+      "exampleRu": "Моя старшая сестра прошлым летом вышла замуж за Мурата, с которым познакомилась в университете.",
+      "topic": "Fe’l boshqaruvi va o‘zbekcha interferensiya tuzoqlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_17_029",
+      "lemma": "tanışmak",
+      "pos": "fiil",
+      "uz": "tanishmoq (ile bilan)",
+      "ru": "знакомиться (с кем-л., с послелогом ile)",
+      "exampleTr": "Dil kursunda farklı ülkelerden gelen birçok insanla tanıştım.",
+      "exampleUz": "Til kursida turli mamlakatlardan kelgan ko‘plab insonlar bilan tanishdim.",
+      "exampleRu": "На языковых курсах я познакомился со многими людьми из разных стран.",
+      "topic": "Fe’l boshqaruvi va o‘zbekcha interferensiya tuzoqlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_17_030",
+      "lemma": "ilgilenmek",
+      "pos": "fiil",
+      "uz": "qiziqmoq, shug‘ullanmoq (ile bilan; o‘zbekcha -ga tuzog‘i!)",
+      "ru": "интересоваться, заниматься (чем-л./кем-л., с послелогом ile)",
+      "exampleTr": "Boş zamanlarımda fotoğrafçılıkla ve klasik müzikle ilgileniyorum.",
+      "exampleUz": "Bo‘sh vaqtlarimda fotografiya va klassik musiqaga qiziqaman.",
+      "exampleRu": "В свободное время я увлекаюсь фотографией и классической музыкой.",
+      "topic": "Fe’l boshqaruvi va o‘zbekcha interferensiya tuzoqlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_17_031",
+      "lemma": "anlaşmak",
+      "pos": "fiil",
+      "uz": "kelishmoq, til topishmoq (ile bilan)",
+      "ru": "ладить, договариваться (с кем-л., с послелогом ile)",
+      "exampleTr": "Yeni ev arkadaşımla çok iyi anlaşıyoruz ve ev işlerini paylaşıyoruz.",
+      "exampleUz": "Yangi xonadoshim bilan juda yaxshi chiqishamiz va uy ishlarini bo‘lishamiz.",
+      "exampleRu": "Мы отлично ладим с новым соседом по квартире и делим домашние дела.",
+      "topic": "Fe’l boshqaruvi va o‘zbekcha interferensiya tuzoqlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_17_032",
+      "lemma": "karşılaşmak",
+      "pos": "fiil",
+      "uz": "uchrashmoq, ro‘para kelmoq (ile bilan)",
+      "ru": "встречаться, сталкиваться (с кем-л./чем-л., с послелогом ile)",
+      "exampleTr": "Yolculuk sırasında beklenmedik bir sorunla karşılaşırsan bizi ara.",
+      "exampleUz": "Sayohat davomida kutilmagan muammoga duch kelsang, bizga qo‘ng‘iroq qil.",
+      "exampleRu": "Если во время поездки столкнёшься с неожиданной проблемой, позвони нам.",
+      "topic": "Fe’l boshqaruvi va o‘zbekcha interferensiya tuzoqlari",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_17_033",
+      "lemma": "merak etmek",
+      "pos": "fiil",
+      "uz": "xavotirlanmoq, qiziqmoq (-ı kelishigi bilan; o‘zbekcha -dan tuzog‘i!)",
+      "ru": "волноваться о ком-л., интересоваться (с вин. п. -ı)",
+      "exampleTr": "Telefonunu açmayınca seni çok merak ettim. İyi misin?",
+      "exampleUz": "Telefoningni ko‘tarmaganingdan sendan juda xavotirlandim. Yaxshimisan?",
+      "exampleRu": "Когда ты не взял трубку, я очень за тебя заволновался. Ты в порядке?",
+      "topic": "Fe’l boshqaruvi va o‘zbekcha interferensiya tuzoqlari",
+      "cefrLevel": "A2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_a2_17_1",
+      "front": "Korkmak",
+      "ipa": "[kork-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Qo‘rqmoq (-dan kelishigi bilan)",
+      "backRu": "Бояться (чего-л., с -dan)",
+      "example": "Küçük kardeşim karanlıktan ve yüksek sesten çok korkuyor.",
+      "exampleUz": "Kichik ukam qorong‘ilikdan va baland ovozdan juda qo‘rqadi.",
+      "exampleRu": "Мой младший брат очень боится темноты и громкого шума."
+    },
+    {
+      "id": "fc_tr_a2_17_2",
+      "front": "Sevinmek",
+      "ipa": "[se-vin-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Xursand bo‘lmoq (-a bilan! O‘zbekcha -dan tuzog‘i)",
+      "backRu": "Радоваться (чему-л., с -a)",
+      "example": "Kardeşimin üniversiteyi kazanmasına ailece çok sevindik.",
+      "exampleUz": "Ukamning universitetga kirganidan oilaviy juda xursand bo‘ldik.",
+      "exampleRu": "Вся семья очень обрадовалась поступлению брата в университет."
+    },
+    {
+      "id": "fc_tr_a2_17_3",
+      "front": "Üzülmek",
+      "ipa": "[ü-zül-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Xafa bo‘lmoq, qayg‘urmoq (-a bilan!)",
+      "backRu": "Огорчаться, расстраиваться (с -a)",
+      "example": "Gezinin yağmur yüzünden iptal olmasına hepimiz üzüldük.",
+      "exampleUz": "Sayohatning yomg‘ir sabab bekor qilinganidan hammamiz xafa bo‘ldik.",
+      "exampleRu": "Мы все расстроились, что поездку отменили из-за дождя."
+    },
+    {
+      "id": "fc_tr_a2_17_4",
+      "front": "Alışmak",
+      "ipa": "[a-lış-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "O‘rganib qolmoq, ko‘nikmoq (-a bilan)",
+      "backRu": "Привыкать (к чему-л., с -a)",
+      "example": "Başta zordu ama iki ayda yeni şehrin temposuna alıştım.",
+      "exampleUz": "Boshida qiyin edi, lekin ikki oyda yangi shahar sur’atiga ko‘nikdim.",
+      "exampleRu": "Сначала было трудно, но за два месяца я привык к ритму города."
+    },
+    {
+      "id": "fc_tr_a2_17_5",
+      "front": "Danışmak",
+      "ipa": "[da-nış-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Maslahatlashmoq (-a bilan! «tanishmoq» emas)",
+      "backRu": "Советоваться, консультироваться (с -a)",
+      "example": "Bu ilaçları kullanmadan önce mutlaka bir doktora danışmalısın.",
+      "exampleUz": "Bu dorilarni ichishdan oldin albatta shifokor bilan maslahatlashishing kerak.",
+      "exampleRu": "Перед приёмом лекарств нужно обязательно посоветоваться с врачом."
+    },
+    {
+      "id": "fc_tr_a2_17_6",
+      "front": "Destek olmak",
+      "ipa": "[des-TEK ol-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Qo‘llab-quvvatlamoq (-a bilan! O‘zbekcha -ni tuzog‘i)",
+      "backRu": "Поддерживать (кого-л., с -a)",
+      "example": "Ailem yeni iş kurarken bana her konuda destek oldu.",
+      "exampleUz": "Oilam yangi ish boshlaganimda meni har jabhada qo‘llab-quvvatladi.",
+      "exampleRu": "Семья поддержала меня во всём, когда я начинал новое дело."
+    },
+    {
+      "id": "fc_tr_a2_17_7",
+      "front": "İlgilenmek",
+      "ipa": "[il-gi-len-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Qiziqmoq, shug‘ullanmoq (ile bilan! O‘zbekcha -ga tuzog‘i)",
+      "backRu": "Интересоваться, заниматься (с ile)",
+      "example": "Boş zamanlarımda fotoğrafçılıkla ve klasik müzikle ilgileniyorum.",
+      "exampleUz": "Bo‘sh vaqtlarimda fotografiya va klassik musiqaga qiziqaman.",
+      "exampleRu": "В свободное время я увлекаюсь фотографией и классической музыкой."
+    },
+    {
+      "id": "fc_tr_a2_17_8",
+      "front": "Merak etmek",
+      "ipa": "[me-RAK et-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Xavotirlanmoq, qiziqmoq (-ı bilan! O‘zbekcha -dan tuzog‘i)",
+      "backRu": "Волноваться о ком-л., интересоваться (с -ı)",
+      "example": "Telefonunu açmayınca seni çok merak ettim. İyi misin?",
+      "exampleUz": "Telefoningni ko‘tarmaganingdan sendan juda xavotirlandim. Yaxshimisan?",
+      "exampleRu": "Когда ты не взял трубку, я очень за тебя заволновался. Всё хорошо?"
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_a2_17_m1",
+      "skillDomain": "vocab",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Emel: Dün akşam telefonumu duymadım, kusura bakma! Bir de sabah kahvaltıda çay mı kahve mi içersin?",
+        "Ahmet: ___"
+      ],
+      "difficulty": "easy",
+      "text": "«merak etmek (-ı)» va «tercih etmek (-ı ... -a)» fe’l boshqaruvini to‘g‘ri qo‘llagan javobni tanlang:",
+      "textRu": "Выберите ответ с правильным управлением глаголов «merak etmek (-ı)» и «tercih etmek (-ı ... -a)»:",
+      "options": [
+        "Önemli değil ama seni çok merak ettim! Sabahları kahveyi çaya tercih ediyorum.",
+        "Önemli değil ama senden çok merak ettim! Sabahları kahveyi çaydan tercih ediyorum.",
+        "Önemli değil ama sana çok merak ettim! Sabahları kahveyle çaya tercih ediyorum.",
+        "Önemli değil ama seninle çok merak ettim! Sabahları kahveden çayı tercih ediyorum."
+      ],
+      "correctIndex": 0,
+      "explanation": "«seni çok merak ettim» (-ı) va «kahveyi çaya tercih ediyorum» (-ı ... -a) — o‘zbekcha «-dan» interferensiyasiz to‘g‘ri shakllar.",
+      "explanationRu": "«seni çok merak ettim» (-ı) и «kahveyi çaya tercih ediyorum» (-ı ... -a) — грамматически точный ответ.",
+      "explanations": [
+        "To‘g‘ri! «merak etmek» tushum kelishigi («seni»), «tercih etmek» esa «-ı ... -a» («kahveyi çaya») oladi.",
+        "«senden merak ettim» va «çaydan tercih ediyorum» — aynan o‘zbekchadan ko‘chgan kelishik xatolari!",
+        "«merak etmek» jo‘nalish («sana») olmaydi, «tercih etmek» esa «ile» bilan ishlatilmaydi.",
+        "«seninle merak ettim» va «kahveden çayı» kelishik boshqaruvini buzadi."
+      ]
+    },
+    {
+      "id": "q_tr_a2_17_m2",
+      "skillDomain": "grammar",
+      "questionType": "word_match",
+      "difficulty": "easy",
+      "text": "Har bir turkcha fe’llar guruhini u talab qiladigan kelishik bilan to‘g‘ri juftlang:",
+      "textRu": "Сопоставьте каждую группу турецких глаголов с падежом, которым она управляет:",
+      "matchPairs": [
+        { "id": "p1", "left": "sevinmek / üzülmek / danışmak / destek olmak", "right": "jo‘nalish kelishigi: -(y)a / -(y)e" },
+        { "id": "p2", "left": "korkmak / hoşlanmak / sıkılmak / emin olmak", "right": "chiqish kelishigi: -dan / -den / -tan / -ten" },
+        { "id": "p3", "left": "evlenmek / ilgilenmek / tanışmak / anlaşmak", "right": "vosita va birgalik: ile / -(y)la / -(y)le" },
+        { "id": "p4", "left": "merak etmek", "right": "tushum kelishigi: -(y)ı / -(y)i / -(y)u / -(y)ü" }
+      ],
+      "explanation": "-a: sevinmek/üzülmek/danışmak/destek olmak; -dan: korkmak/hoşlanmak/sıkılmak/emin olmak; ile: evlenmek/ilgilenmek/tanışmak/anlaşmak; -ı: merak etmek.",
+      "explanationRu": "-a (sevinmek, danışmak), -dan (korkmak, hoşlanmak), ile (evlenmek, ilgilenmek) и -ı (merak etmek)."
+    },
+    {
+      "id": "q_tr_a2_17_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "«Bütün gün evde oturmaktan sıkıldım, akşam doktora danışıp yürüyüşe çıktım» gapining aniq o‘zbekcha ma’nosi qaysi?",
+      "textRu": "Каков точный перевод фразы «Bütün gün evde oturmaktan sıkıldım, akşam doktora danışıp yürüyüşe çıktım»?",
+      "options": [
+        "Kun bo‘yi uyda o‘tirib qattiq xafa bo‘ldim, kechqurun shifokor bilan tanishib sayrga chiqdim",
+        "Kun bo‘yi uyda o‘tirishdan zerikdim, kechqurun shifokor bilan maslahatlashib sayrga chiqdim",
+        "Kun bo‘yi uyda o‘tirishdan qo‘rqdim, kechqurun shifokorni kutib uyda qoldim",
+        "Kun bo‘yi uyda o‘tirishga ko‘nikdim, kechqurun shifokorga rahmat aytdim"
+      ],
+      "correctIndex": 1,
+      "explanation": "«sıkılmak (-dan)» = zerikmoq, «danışmak (-a)» = maslahatlashmoq («tanışmak» = tanishmoq bilan adashtirmang!).",
+      "explanationRu": "«sıkılmak» — скучать/надоесть, «danışmak» — советоваться (не путать с «tanışmak» — знакомиться).",
+      "explanations": [
+        "Bu yalancı eş değer tuzog‘i: «sıkılmak» bu yerda zerikmoq, «danışmak» esa tanishmoq emas, maslahatlashmoq.",
+        "To‘g‘ri! «oturmaktan sıkıldım» (o‘tirishdan zerikdim) va «doktora danışıp» (shifokor bilan maslahatlashib).",
+        "«korkmak» (qo‘rqmoq) gapda yo‘q va u sayrga chiqqan («yürüyüşe çıktım»).",
+        "«alışmak» va «teşekkür etmek» bu gapda ishlatilmagan."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_a2_17_reinf",
+    "skillDomain": "vocab",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Oilam yangi ish boshlaganimda meni qo‘llab-quvvatladi, men esa musiqani yoqtiraman va bu manzilga ishonchim komil» gapining to‘g‘ri turkcha shakli qaysi?",
+    "textRu": "Закрепление: выберите правильный турецкий перевод для «Моя семья поддержала меня при начале новой работы, мне нравится музыка, и я уверен в этом адресе»:",
+    "options": [
+      "Ailem yeni iş kurarken bana destek oldu, ben müzikten hoşlanıyorum ve bu adresten eminim.",
+      "Ailem yeni iş kurarken beni destek oldu, ben müziği hoşlanıyorum ve bu adrese eminim.",
+      "Ailem yeni iş kurarken benimle destek oldu, ben müzikle hoşlanıyorum ve bu adresi eminim.",
+      "Ailem yeni iş kurarken benden destek oldu, ben müziğe hoşlanıyorum ve bu adreste eminim."
+    ],
+    "correctIndex": 0,
+    "explanation": "«destek olmak (-a)» → «bana destek oldu», «hoşlanmak (-dan)» → «müzikten hoşlanıyorum», «emin olmak (-dan)» → «bu adresten eminim».",
+    "explanationRu": "«bana destek oldu» (-a), «müzikten hoşlanıyorum» (-dan) и «bu adresten eminim» (-dan).",
+    "explanations": [
+      "To‘g‘ri! Har uchala fe’l (bana destek oldu, müzikten hoşlanıyorum, bu adresten eminim) aniq kelishikda.",
+      "«beni destek oldu», «müziği hoşlanıyorum» va «adrese eminim» — aynan o‘zbekcha kelishik kalkalari!",
+      "«ile» va «-i» bu uchala fe’lga mos kelmaydi.",
+      "«benden», «müziğe» va «adreste» barcha kelishiklarni noto‘g‘ri qo‘llagan."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "danışmak",
+      "turkishMeaningUz": "maslahatlashmoq, kengashmoq (-a kelishigi bilan)",
+      "turkishMeaningRu": "советоваться, консультироваться (с дат. п. -a)",
+      "uzbekLookalike": "tanishmoq",
+      "uzbekMeaning": "yangi odam bilan tanishmoq (TR: tanışmak — ile bilan)",
+      "exampleTr": "İlaç almadan önce mutlaka doktora danışmalısın, kursta ise yeni arkadaşlarla tanıştım."
+    },
+    {
+      "turkish": "sıkılmak",
+      "turkishMeaningUz": "zerikmoq, bezmoq (-dan kelishigi bilan)",
+      "turkishMeaningRu": "скучать, уставать от однообразия (с исх. п. -dan)",
+      "uzbekLookalike": "siqilmoq",
+      "uzbekMeaning": "qattiq g‘am chekmoq, yuragi siqilmoq (TR: üzülmek / bunalmak)",
+      "exampleTr": "Bütün gün evde oturmaktan sıkıldım ve sahile doğru yürüyüşe çıktım."
+    }
+  ],
+  "coversAuditGaps": [
+    "Systematic A2 Turkish verb-case government (fiil-durum uyumu) across -a (yardım etmek, sevinmek, üzülmek, danışmak, destek olmak, alışmak, inanmak, güvenmek, bayılmak), -dan (korkmak, hoşlanmak, utanmak, sıkılmak, bıkmak, bahsetmek, faydalanmak, kurtulmak, emin olmak), ile (evlenmek, ilgilenmek, tanışmak, anlaşmak, karşılaşmak), and -ı / dual (merak etmek, tercih etmek)",
+    "Targeted Uzbek L1 case-interference remediation (sevinmek/üzülmek -a vs uz. -dan; danışmak -a vs uz. bilan; destek olmak -a vs uz. -ni; evlenmek/ilgilenmek ile vs uz. -ga; merak etmek -ı vs uz. -dan; hoşlanmak/emin olmak -dan vs uz. -ni/-ga)",
+    "High-frequency Uzbek-Turkish verbal false friends (danışmak ≠ tanışmak; sıkılmak ≠ uz. siqilmoq)"
+  ],
+  "culturalNoteUz": "Turkiyada kundalik suhbatda «Seni çok merak ettim!» (Sendan juda xavotirlandim!) iborasi yaqinlik va g‘amxo‘rlik belgisidir, «Bana çok destek oldun» (Meni juda qo‘llab-quvvatlading) esa eng samimiy minnatdorchilik shakllaridan biridir. O‘zbek talabalar bu iboralarni to‘g‘ri kelishikda aytsa, nutqi darhol ona tilidek tabiiy eshitiladi.",
+  "culturalNoteRu": "В повседневной турецкой речи фраза «Seni çok merak ettim!» выражает тёплую заботу, а «Bana çok destek oldun» — искреннюю благодарность. Точное употребление падежей при этих глаголах сразу делает речь естественной.",
+  "reviewStatus": "published"
+}

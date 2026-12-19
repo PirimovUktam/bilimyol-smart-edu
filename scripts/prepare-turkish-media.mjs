@@ -636,7 +636,18 @@ async function synthesizeClip(voice, text, outMp3, rate = '+0%', pitch = '+0Hz',
       '--file', tmpTxt,
       '--write-media', tmpMp3,
     ];
-    await execFileAsync('edge-tts', ttsArgs);
+    const maxAttempts = 5;
+    for (let attempt = 1; attempt <= maxAttempts; attempt += 1) {
+      try {
+        await execFileAsync('edge-tts', ttsArgs, { timeout: 60_000 });
+        break;
+      } catch (err) {
+        if (attempt === maxAttempts) throw err;
+        const delayMs = Math.min(16_000, 1500 * 2 ** (attempt - 1)) + Math.floor(Math.random() * 500);
+        console.warn(`[turkish-media] edge-tts retry ${attempt}/${maxAttempts} for ${path.basename(outMp3)} after ${delayMs}ms (${err.code || err.message?.split('\n')[0] || 'error'})`);
+        await new Promise((r) => setTimeout(r, delayMs));
+      }
+    }
     await execFileAsync('ffmpeg', [
       '-y', '-v', 'error',
       '-i', tmpMp3,
