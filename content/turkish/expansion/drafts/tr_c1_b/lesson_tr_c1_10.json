@@ -1,0 +1,1287 @@
+{
+  "id": "lesson_tr_c1_10",
+  "skillId": "skill_tr_vocab",
+  "skillDomain": "vocab",
+  "cefrLevel": "C1",
+  "estimatedMinutes": 32,
+  "episodeTitle": "10-qism · Metodologiya ma’ruzasi: korrelyatsiya, sababiylik va tadqiqot dizayni",
+  "title": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+  "titleRu": "Лексика научных исследований, методология и коллокации причинности и корреляции",
+  "summary": "Ilmiy tadqiqot metodologiyasi va statistik tafakkur leksikasi (50 atama): araştırma deseni, seçkisiz atama, tabakalı/amaçlı örnekleme, sıfır/alternatif hipotez, karıştırıcı/aracı/düzenleyici değişken, iç/dış/yapı geçerliği, sahte/pozitif/negatif korelasyon, nedensel bağ, ters nedensellik, regresyon analizi, veri çeşitlemesi, yanlışlanabilirlik, işlemsel tanım; ilmiy fe’l kollokatsiyalari (sınamak, yanlışlamak, yordamak, belirleyici rol oynamak, katalizör işlevi görmek) hamda «gözlemlemek ≠ ko‘zlamoq» va «vaka ≠ olay» farqlari.",
+  "summaryRu": "Методологическая и статистическая лексика научного исследования (50 единиц): araştırma deseni, seçkisiz atama, tabakalı/amaçlı örnekleme, sıfır/alternatif hipotez, karıştırıcı/aracı/düzenleyici değişken, iç/dış/yapı geçerliği, sahte korelasyon, nedensel çıkarım, ters nedensellik, veri çeşitlemesi, yanlışlanabilirlik; научные глагольные коллокации (sınamak, yanlışlamak, yordamak, belirleyici rol oynamak, katalizör işlevi görmek) и ложные друзья.",
+  "canDoUz": "Ilmiy ma’ruza va tadqiqot maqolalarida tadqiqot dizayni, tanlanma turlari, validlik mezonlari hamda korrelyatsiya bilan sababiy bog‘liqlik o‘rtasidagi farqni aniq turkcha kollokatsiyalar bilan tahlil qila va ifodalay olaman.",
+  "canDoRu": "Могу точно различать и употреблять в научных лекциях и статьях термины дизайна исследования, видов выборки, типов валидности, а также коллокации, разграничивающие корреляцию и причинно-следственную связь.",
+  "sceneVisualId": "scene_university_lecture",
+  "sceneVisualAltUz": "Universitet ma’ruza zalida professor va magistrantlar ekrandagi regressiya grafigi hamda tadqiqot metodologiyasi sxemasini muhokama qilmoqda.",
+  "sceneVisualAltRu": "В университетской аудитории профессор и магистранты обсуждают график регрессии и схему методологии исследования на экране.",
+  "hookUz": "Statistikada yozda muzqaymoq savdosi oshishi bilan cho‘milish havzalaridagi noxush hodisalar soni ham birga ortadi — lekin muzqaymoq bunga sabab emas, ortda yashirin «karıştırıcı değişken» (harorat!) turibdi. Ilmiy turk tilida «sahte korelasyon», «ters nedensellik», «seçkisiz atama» va «yordamak» kabi aniq atamalarni bilsangiz, eng murakkab metodologiya ma’ruzasini ham benuqson anglaysiz. Prof. Dr. İpek, Dr. Oğuz, Melis va Tarık bilan ma’ruza zaliga kiramiz!",
+  "hookRu": "Летом продажи мороженого и число инцидентов на пляжах растут синхронно — но не из-за мороженого, а из-за скрытой смешивающей переменной («karıştırıcı değişken» — жары!). Освоив точные турецкие термины «sahte korelasyon», «ters nedensellik», «seçkisiz atama» и «yordamak», вы сможете безошибочно разбирать любую методологическую лекцию. Присоединяемся к проф. Ипек, д-ру Огузу, Мелис и Тарыку!",
+  "dialogueAudioId": "audio_tr_c1_10",
+  "dialogueLines": [
+    {
+      "speaker": "İpek",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Değerli arkadaşlar, bugünkü araştırma yöntemleri dersinde alan yazında en sık rastlanan mantık yanılgısını, yani korelasyon ile nedensel bağ arasındaki ince çizgiyi mercek altına alıyoruz. Tarık, geçen hafta incelediğimiz gözlemsel çalışmada hangi bulgu dikkatini çekmişti?",
+      "uz": "Hurmatli do‘stlar, bugungi tadqiqot metodlari darsida ilmiy adabiyotlarda eng ko‘p uchraydigan mantiqiy xatoni, ya’ni korrelyatsiya bilan sababiy bog‘liqlik o‘rtasidagi nozik chegarani diqqat markaziga olamiz. Tarık, o‘tgan hafta ko‘rib chiqqan kuzatuv tadqiqotida qaysi natija e’tiboringni tortgan edi?",
+      "ru": "Уважаемые коллеги, на сегодняшней лекции по методологии исследований мы разберём самую частую логическую ошибку в научной литературе — тонкую грань между корреляцией и причинно-следственной связью. Тарык, какой результат привлёк твоё внимание в наблюдательном исследовании на прошлой неделе?"
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Hocam, raporda evinde çok sayıda basılı kitap bulunan öğrencilerin okuma puanları arasında güçlü bir pozitif korelasyon saptanmıştı. Ancak bazı yorumcular «ateş olmayan yerden duman çıkmaz» diyerek kitap sayısının başarıyı doğrudan artırdığını ileri sürdü; oysaki aile gelir düzeyi ve ebeveyn eğitimi gibi karıştırıcı değişkenler kontrol edilmemişti.",
+      "uz": "Ustoz, hisobotda uyida ko‘p bosma kitobi bor o‘quvchilarning o‘qish ballari o‘rtasida kuchli ijobiy korrelyatsiya aniqlangan edi. Biroq ayrim sharhlovchilar «shamol bo‘lmasa daraxtning uchi qimirlamaydi» degandek kitob soni muvaffaqiyatni bevosita oshirishini da’vo qildi; vaholanki, oila daromadi va ota-ona ma’lumoti kabi chalg‘ituvchi o‘zgaruvchilar nazorat qilinmagan edi.",
+      "ru": "Профессор, в отчёте была выявлена сильная положительная корреляция между числом печатных книг дома и баллами за чтение. Однако некоторые комментаторы, рассуждая по принципу «дыма без огня не бывает», заявили, что сами книги напрямую повышают успеваемость; между тем такие смешивающие переменные, как доход семьи и образование родителей, не контролировались."
+    },
+    {
+      "speaker": "Oğuz",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok isabetli bir saptama, Tarık. İstatistikte iki ölçümün birlikte yükselmesi çoğu kez sahte korelasyon ya da ters nedensellik barındırabilir; yani kitaplar başarıyı değil, hâlihazırda yüksek akademik başarı gösteren ailelerin okuma alışkanlığı evdeki kitap sayısını artırıyor olabilir. Bu yüzden gözlemsel verilerden aceleyle nedensel çıkarım yapmaktan kaçınmak gerekir.",
+      "uz": "Juda aniq kuzatuv, Tarık. Statistikada ikki ko‘rsatkichning birga o‘sishi ko‘pincha soxta korrelyatsiya yoki teskari sababiylikni yashirishi mumkin; ya’ni kitoblar muvaffaqiyatni emas, balki allaqachon yuqori akademik natijaga ega oilalarning mutolaa odati uydagi kitob sonini oshirayotgan bo‘lishi ehtimol. Shuning uchun kuzatuv ma’lumotlaridan shoshilinch sababiy xulosa chiqarishdan tiyilish kerak.",
+      "ru": "Очень точное наблюдение, Тарык. В статистике совместный рост двух показателей часто скрывает ложную корреляцию или обратную причинность: возможно, не книги повышают успеваемость, а привычки уже успешных семей увеличивают домашнюю библиотеку. Поэтому по наблюдательным данным нельзя поспешно делать причинные выводы."
+    },
+    {
+      "speaker": "Melis",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Peki hocam, sağlam bir nedensel bağ kurabilmek için araştırma desenini nasıl yapılandırmalıyız? Deney ve kontrol gruplarına seçkisiz atama uygulayıp ön test ve son test ölçümleri almak iç geçerlik açısından en güvenilir yol mudur?",
+      "uz": "Xo‘sh, ustoz, ishonchli sababiy bog‘liqlik o‘rnatish uchun tadqiqot dizaynini qanday qurishimiz kerak? Tajriba va nazorat guruhlariga tasodifiy taqsimlash qo‘llab, dastlabki va yakuniy sinov o‘lchovlarini olish ichki validlik jihatidan eng ishonchli yo‘lmi?",
+      "ru": "Профессор, а как тогда выстроить дизайн исследования для надёжного выявления причинной связи? Случайное распределение в экспериментальную и контрольную группы с претестом и посттестом — самый надёжный путь для внутренней валидности?"
+    },
+    {
+      "speaker": "İpek",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Evet, Melis; seçkisiz atama, gruplar arasındaki görünmeyen farkları dengeleyerek iç geçerliği ciddi biçimde güçlendirir. Ne var ki laboratuvar koşullarını aşırı derecede sıkılaştırdığınızda bu kez dış geçerlik, yani bulguların gerçek sınıf veya toplum ortamına genellenebilirlik düzeyi zayıflayabilir. Dolayısıyla iyi bir araştırma protokolü, bu iki geçerlik türü arasında dikkatli bir denge gözetmelidir.",
+      "uz": "Ha, Melis; tasodifiy taqsimlash guruhlar o‘rtasidagi ko‘rinmas farqlarni muvozanatlashtirib, ichki validlikni sezilarli kuchaytiradi. Biroq laboratoriya sharoitlarini haddan ortiq qattiqlashtirganingizda bu safar tashqi validlik, ya’ni natijalarni real sinf yoki jamiyat muhitiga umumlashtira olish darajasi susayishi mumkin. Shu bois yaxshi tadqiqot bayonnomasi shu ikki validlik turi o‘rtasida puxta muvozanat saqlashi kerak.",
+      "ru": "Да, Мелис; рандомизация уравновешивает скрытые различия между группами и заметно усиливает внутреннюю валидность. Однако при чрезмерно строгих лабораторных условиях может снизиться внешняя валидность, то есть обобщаемость выводов на реальную аудиторию или общество. Поэтому качественный протокол исследования ищет баланс между ними."
+    },
+    {
+      "speaker": "Oğuz",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Buna ek olarak, karmaşık toplumsal süreçlerde aracı değişken ile düzenleyici değişkeni birbirinden ayırt etmek de belirleyici rol oynar. Örneğin, akademik motivasyon bir öğretim yönteminin başarıya etkisini aktaran aracı değişken olabilirken öğrencinin sosyoekonomik durumu bu etkinin yönünü veya şiddetini değiştiren düzenleyici değişken işlevi görebilir.",
+      "uz": "Bunga qo‘shimcha ravishda, murakkab ijtimoiy jarayonlarda vositachi o‘zgaruvchi bilan tartibga soluvchi o‘zgaruvchini farqlash ham hal qiluvchi rol o‘ynaydi. Masalan, akademik motivatsiya biror o‘qitish metodining muvaffaqiyatga ta’sirini uzatuvchi vositachi o‘zgaruvchi bo‘lishi mumkin; o‘quvchining ijtimoiy-iqtisodiy holati esa bu ta’sirning yo‘nalishi yoki kuchini o‘zgartiruvchi tartibga soluvchi o‘zgaruvchi vazifasini bajarishi mumkin.",
+      "ru": "Кроме того, в сложных социальных процессах определяющую роль играет различение медиаторной и модераторной переменных. Например, академическая мотивация может служить медиатором, передающим эффект методики на успеваемость, а социально-экономический статус — модератором, меняющим силу или направление этого эффекта."
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Anladım; regresyon analizi kurarken yalnızca betimsel istatistik vermekle yetinmeyip çıkarımsal istatistik aracılığıyla sıfır hipotezini sınamak, varyans ve normal dağılım varsayımlarını denetlemek şart. Peki hangi değişkenin sonucu ne ölçüde yordadığını raporlarken nasıl bir dil kullanmalıyız?",
+      "uz": "Tushundim; regressiya tahlilini tuzayotganda faqat tavsifiy statistika berish bilan cheklanmay, xulosaviy statistika orqali nol gipotezasini sinab ko‘rish, dispersiya va normal taqsimot shartlarini tekshirish shart ekan. Xo‘sh, qaysi o‘zgaruvchi natijani qay darajada bashorat qilishini yozayotganda qanday uslub ishlatishimiz kerak?",
+      "ru": "Понял: при построении регрессионного анализа нельзя ограничиваться описательной статистикой — нужно проверять нулевую гипотезу средствами инференциальной статистики, контролируя дисперсию и нормальное распределение. А какой язык уместен при описании того, в какой мере переменная предсказывает результат?"
+    },
+    {
+      "speaker": "İpek",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Harika bir soru. «Kesin olarak kanıtlamıştır» gibi iddialı ifadeler yerine «bu yordayıcı değişken toplam varyansın önemli bir kısmını yordamaktadır», «sıfır hipotezi mevcut veriler ışığında yanlışlanmıştır» ya da «dijital erişim bu dönüşümde katalizör işlevi görmektedir» gibi ölçülü ve nesnel akademik kalıplar tercih edilmelidir.",
+      "uz": "Ajoyib savol. «Mutlaqo isbotladi» kabi keskin iboralar o‘rniga «ushbu prediktor o‘zgaruvchi umumiy dispersiyaning muhim qismini bashoratlamoqda», «nol gipotezasi mavjud ma’lumotlar asosida rad etildi» yoki «raqamli imkoniyat bu o‘zgarishda katalizator vazifasini bajarmoqda» kabi vazmin va xolis akademik qoliplarni tanlash lozim.",
+      "ru": "Отличный вопрос. Вместо категоричных формул вроде «окончательно доказало» следует выбирать взвешенные объективные обороты: «эта переменная-предиктор предсказывает значительную долю дисперсии», «нулевая гипотеза опровергнута на основе имеющихся данных» или «цифровой доступ выступает катализатором»."
+    },
+    {
+      "speaker": "Melis",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Ben tez çalışmamda nicel tabakalı örnekleme ile nitel amaçlı örnekleme yaklaşımlarını birleştirmeyi planlıyorum. Sayısal verilerin yanında derinlemesine görüşme ve odak grup görüşmesi yapıp tematik analiz uygulayarak veri çeşitlemesi sağlamam yapı geçerliği açısından yararlı olur mu?",
+      "uz": "Men dissertatsiyamda miqdoriy qatlamli tanlanma bilan sifatli maqsadli tanlanma yondashuvlarini birlashtirishni rejalashtiryapman. Raqamli ma’lumotlar bilan birga chuqurlashtirilgan intervyu va fokus-guruh suhbati o‘tkazib, tematik tahlil orqali ma’lumot triangulyatsiyasini ta’minlashim konstrukt validligi jihatidan foydali bo‘ladimi?",
+      "ru": "В диссертации я планирую совместить количественную стратифицированную выборку и качественную целевую выборку. Будет ли полезно для конструктной валидности обеспечить триангуляцию данных через глубинные и фокус-групповые интервью с тематическим анализом?"
+    },
+    {
+      "speaker": "Oğuz",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Kesinlikle, Melis; ancak büyük saha uygulamasına geçmeden önce küçük bir grupla pilot çalışma yürütüp tüm kavramların işlemsel tanımını ve ölçülebilirlik düzeyini sınamanı öneririm. Nitekim kuramsal temeli sağlam olmayan bir ölçek, ne kadar çok veri toplarsan topla sağlıklı içerik analizi üretmez.",
+      "uz": "Albatta, Melis; biroq katta dala amaliyotiga o‘tishdan oldin kichik guruh bilan sinov (pilot) tadqiqot o‘tkazib, barcha tushunchalarning operatsional ta’rifini va o‘lchanuvchanlik darajasini tekshirib ko‘rishingni tavsiya qilaman. Darhaqiqat, nazariy asosi mustahkam bo‘lmagan shkala qancha ko‘p ma’lumot yig‘sang ham ishonchli kontent tahlili bermaydi.",
+      "ru": "Безусловно, Мелис; но до масштабного полевого этапа советую провести пилотное исследование на малой группе, чтобы проверить операциональные определения и измеримость всех понятий. Ведь без прочной теоретической базы шкала не даст надёжного контент-анализа, сколько бы данных ни было собрано."
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Bir de tekil bir vaka çalışması ile geniş ölçekli bir sistematik derleme veya meta analiz arasındaki farkı unutmamalıyız, değil mi hocam? Biri derinlemesine bağlam sunarken diğeri onlarca bağımsız çalışmanın istatistiksel gücünü bir araya getiriyor.",
+      "uz": "Yana alohida bir holat tadqiqoti (keys-stadi) bilan keng ko‘lamli tizimli sharh yoki meta-tahlil o‘rtasidagi farqni ham unutmasligimiz kerak, shunday emasmi ustoz? Biri chuqur kontekst bersa, ikkinchisi o‘nlab mustaqil tadqiqotlarning statistik kuchini birlashtiradi.",
+      "ru": "И ещё важно помнить разницу между отдельным кейс-стади и масштабным систематическим обзором или метаанализом, верно, профессор? Первое даёт глубокий контекст, а второе объединяет статистическую мощь десятков независимых работ."
+    },
+    {
+      "speaker": "İpek",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Tam olarak öyle. Unutmayın: Bilimsel bir savın değeri, yalnızca doğrulanmak için seçilmiş örneklerde değil; şeffaf bir araştırma protokolü içinde yanlışlanabilirlik sınavından geçebilmesinde gizlidir.",
+      "uz": "Xuddi shunday. Unutmang: ilmiy tezisning qimmati faqat tasdiqlash uchun saralab olingan misollarda emas, balki shaffof tadqiqot bayonnomasi doirasida rad etila olishlik (falsifikatsiya) sinovidan o‘ta olishida yashiringan.",
+      "ru": "Именно так. Помните: ценность научного тезиса кроется не в подобранных для подтверждения примерах, а в способности выдержать проверку на фальсифицируемость в рамках прозрачного протокола исследования."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_c1_10_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Ma’ruza muhokamasida Prof. Dr. İpek «seçkisiz atama» ning afzalligi va cheklovi haqida nima dedi hamda Dr. Oğuz «aracı değişken» bilan «düzenleyici değişken» farqini qanday misol bilan tushuntirdi?",
+    "textRu": "Что проф. Ипек сказала о плюсах и ограничениях «seçkisiz atama» и на каком примере д-р Огуз объяснил разницу между «aracı değişken» и «düzenleyici değişken»?",
+    "options": [
+      "İpek «seçkisiz atama» ichki validlikni («iç geçerlik») kuchaytirishini, ammo laboratoriya sharoitini haddan ortiq qattiqlashtirish tashqi validlikni («dış geçerlik / genellenebilirlik») susaytirishi mumkinligini aytdi; Oğuz esa motivatsiyani ta’sirni uzatuvchi «aracı değişken», ijtimoiy-iqtisodiy holatni esa ta’sir kuchi yoki yo‘nalishini o‘zgartiruvchi «düzenleyici değişken» sifatida keltirdi",
+      "İpek «seçkisiz atama» faqat sifatli fokus-guruh suhbatlarida qo‘llanishini aytdi; Oğuz esa motivatsiya va daromadni bir xil ma’nodagi «sahte korelasyon» deb atadi",
+      "İpek laboratoriya sharoiti tashqi validlikni har doim oshirishini ta’kidladi; Oğuz esa «pilot çalışma» o‘tkazish vaqt isrofi ekanini bildirdi",
+      "İpek «seçkisiz atama» o‘rniga faqat tavsifiy statistika yetarli ekanini aytdi; Oğuz esa «düzenleyici değişken» faqat laboratoriya tajribalarida uchrashini aytdi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Prof. İpek «seçkisiz atama» ichki validlikni kuchaytirishi, lekin haddan tashqari qattiq laboratoriya nazorati tashqi validlik va umumlashtiriluvchanlikni pasaytirishi mumkinligini ta’kidlaydi; Dr. Oğuz esa akademik motivatsiyani «aracı değişken», ijtimoiy-iqtisodiy holatni «düzenleyici değişken» misolida izohlaydi.",
+    "explanationRu": "Проф. Ипек объяснила баланс между внутренней валидностью (усиливаемой рандомизацией) и внешней валидностью (обобщаемостью); д-р Огуз привёл мотивацию как медиатор («aracı değişken»), а социально-экономический статус как модератор («düzenleyici değişken»).",
+    "explanations": [
+      "To‘g‘ri! Har ikki metodologik tushuntirish ma’ruza mazmuniga 100% aniq mos keladi.",
+      "«Seçkisiz atama» eksperimental dizaynga tegishli; Oğuz motivatsiya va ijtimoiy-iqtisodiy holatni aniq ikki xil o‘zgaruvchi turiga ajratdi.",
+      "İpek aksincha laboratoriya sharoiti haddan tashqari qattiqlashsa tashqi validlik susayishi mumkinligini, Oğuz esa pilot tadqiqot zarurligini aytdi.",
+      "Tarık va İpek faqat tavsifiy statistika bilan cheklanib bo‘lmasligini, xulosaviy statistika va gipoteza sinovi shartligini ta’kidladilar."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Statistik tafakkur · Oltin qoida",
+      "badgeRu": "Статистическое мышление · Золотое правило",
+      "title": "Korelasyon ≠ Nedensellik: 4 ta mantiqiy tuzoqni farqlang",
+      "titleRu": "Корреляция ≠ причинность: различайте 4 логические ловушки",
+      "turkishText": "pozitif / negatif korelasyon  |  sahte korelasyon  |  karıştırıcı değişken  |  ters nedensellik",
+      "pronunciation": "[sah-TE ko-re-las-YON · ka-rış-tı-rı-CI de-yiş-KEN · ters ne-den-sel-LİK]",
+      "uzExplanation": "Ikki ko‘rsatkich birga o‘ssa (`pozitif korelasyon`) yoki biri o‘sib ikkinchisi kamaysa (`negatif korelasyon`), bu hali `nedensel bağ` (sabab-oqibat) degani emas! Avval uchta xavfni tekshiring: 1) tasodifiy yoki uchinchi omil tug‘dirgan `sahte korelasyon`; 2) har ikkala ko‘rsatkichga yashirin ta’sir etuvchi `karıştırıcı değişken`; 3) sabab bilan oqibatning o‘rni almashib qolgan `ters nedensellik`.",
+      "ruExplanation": "Совместное изменение двух показателей (`pozitif/negatif korelasyon`) ещё не доказывает причинной связи (`nedensel bağ`). Всегда проверяйте: 1) ложную корреляцию (`sahte korelasyon`); 2) скрытую смешивающую переменную (`karıştırıcı değişken`); 3) обратную причинность (`ters nedensellik`)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Tadqiqot dizayni va tanlanma",
+      "badgeRu": "Дизайн исследования и выборка",
+      "title": "Araştırma deseni: tajriba, kuzatuv, keys-stadi va meta-tahlil",
+      "titleRu": "Araştırma deseni: эксперимент, наблюдение, кейс-стади и метаанализ",
+      "turkishText": "araştırma deseni · seçkisiz atama · tabakalı örnekleme · amaçlı örnekleme · ön test / son test · gözlemsel çalışma · vaka çalışması · sistematik derleme · meta analiz",
+      "pronunciation": "[seç-ki-SİZ a-ta-MA · ta-ba-ka-LI ör-nek-le-ME · a-maç-LI ör-nek-le-ME]",
+      "uzExplanation": "Miqdoriy tajribada `seçkisiz atama` (randomizatsiya) va `ön test / son test` qo‘llanadi; katta populyatsiyada qatlamlar ulushini saqlash uchun `tabakalı örnekleme`, sifatli tadqiqotda (`derinlemesine görüşme`, `odak grup görüşmesi`) esa `amaçlı örnekleme` tanlanadi. Aralashuvsiz kuzatish — `gözlemsel çalışma`, bitta holatni chuqur o‘rganish — `vaka çalışması`, ko‘p tadqiqotlarni statistik jamlash esa `meta analiz` va `sistematik derleme` dir.",
+      "ruExplanation": "В эксперименте применяются `seçkisiz atama` (рандомизация) и `ön test / son test`; для сохранения пропорций слоёв — `tabakalı örnekleme`, в качественных интервью — `amaçlı örnekleme`. Наблюдение без вмешательства — `gözlemsel çalışma`, разбор отдельного случая — `vaka çalışması`, статистическое объединение многих работ — `meta analiz`."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Validlik va o‘zgaruvchilar",
+      "badgeRu": "Валидность и переменные",
+      "title": "İç / Dış / Yapı geçerliği hamda Aracı vs Düzenleyici değişken",
+      "titleRu": "Внутренняя, внешняя, конструктная валидность; медиатор и модератор",
+      "turkishText": "iç geçerlik · dış geçerlik · yapı geçerliği · aracı değişken · düzenleyici değişken · işlemsel tanım · yanlışlanabilirlik · veri çeşitlemesi",
+      "pronunciation": "[iç ge-çer-LİK · dış ge-çer-LİK · ya-PI ge-çer-li-yi · iş-lem-SEL ta-NIM]",
+      "uzExplanation": "`İç geçerlik` — natija chindan ham tajriba ta’siridan kelganini; `dış geçerlik` — xulosalarning boshqa guruhlarga `genellenebilirlik` darajasini; `yapı geçerliği` — o‘lchov vositasi aynan ko‘zlangan abstrakt tushunchani (`işlemsel tanım`) o‘lchashini ko‘rsatadi. `Aracı değişken` (mediator) sabab va oqibat orasidagi mexanizmni tushuntirsa, `düzenleyici değişken` (moderator) ta’sirning kuchini yoki yo‘nalishini o‘zgartiradi!",
+      "ruExplanation": "`İç geçerlik` (внутренняя валидность) подтверждает реальность эффекта внутри эксперимента; `dış geçerlik` (внешняя) отвечает за обобщаемость (`genellenebilirlik`); `yapı geçerliği` (конструктная) — за соответствие измерения операциональному определению (`işlemsel tanım`). `Aracı değişken` передаёт эффект, а `düzenleyici değişken` меняет его силу или направление."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Sabab-korrelyatsiya kollokatsiyalari",
+      "badgeRu": "Коллокации причинности и корреляции",
+      "title": "Ilmiy fe’llar va akademik kollokatsiyalar zanjiri",
+      "titleRu": "Академические глаголы и устойчивые словосочетания C1",
+      "turkishText": "sıfır hipotezini sınamak / yanlışlamak  |  varyansı yordamak  |  tetikleyici etken  |  belirleyici rol oynamak  |  katalizör işlevi görmek",
+      "pronunciation": "[sı-na-MAK · yan-lış-la-MAK · yor-da-MAK · ka-ta-li-ZÖR iş-le-vi gör-mek]",
+      "uzExplanation": "C1 ilmiy uslubida oddiy «tahmin etmek» emas, statistik model uchun «yordamak» (`Bu değişken başarıyı anlamlı biçimde yordamaktadır`) ishlatiladi! Gipoteza «kontrol etmek» emas, «sıfır hipotezini sınamak / yanlışlamak / alternatif hipotezin doğrulanması» tarzida qo‘llanadi. Sabab darajasini nozik ajrating: jarayonni boshlab beruvchi — `tetikleyici etken`, tezlashtiruvchi — `katalizör işlevi görmek`, hal qiluvchi — `belirleyici rol oynamak`.",
+      "ruExplanation": "В статистическом моделировании вместо «tahmin etmek» используется точный термин «yordamak» (предиктор — «yordayıcı»). Гипотезу проверяют и опровергают глаголами «sınamak / yanlışlamak». Различайте оттенки причинности: пусковой фактор — «tetikleyici etken», ускоритель — «katalizör işlevi görmek», решающий фактор — «belirleyici rol oynamak»."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Ilmiy kollokatsiya",
+      "badgeRu": "Узбекский ↔ Турецкий · Научные коллокации",
+      "title": "«Gipotezani tekshirish» va «katalizator rolini bajarish» kalkalaridan qoching!",
+      "titleRu": "Избегайте калек при переводе научных глаголов и конструкций!",
+      "turkishText": "sıfır hipotezini sınamak  |  katalizör işlevi görmek  |  belirleyici rol oynamak  |  alan yazını taramak",
+      "pronunciation": "«hipotezi sınamak» · «işlevi görmek» · «alan yazın»",
+      "uzExplanation": "O‘zbek tilida «vazifasini bajarmoq» ko‘pincha «görevini yapmak» deb kalka qilinadi, ammo ilmiy turk tilida barqaror kollokatsiya — «katalizör işlevi görmek»! Xuddi shuningdek, «adabiyotlarni ko‘rib chiqish» — «alan yazını taramak», «natijani oldindan aytish» (regressiyada) — «yordamak», «gipotezani tekshirish» — «hipotezi sınamak» dir.",
+      "ruExplanation": "Вместо дословных калек вроде «görev yapmak» или «tahmin etmek» в научном турецком используются устойчивые коллокации: «katalizör işlevi görmek», «alan yazını taramak», «hipotezi sınamak», «varyansı yordamak».",
+      "wrongUzbekTransfer": "Bu araştırmada sıfır hipotezini kontrol ettik ve yeni yöntemin katalizör vazifesi yaptığını tahmin ettik. (❌)",
+      "naturalTurkish": "Bu araştırmada sıfır hipotezi sınanmış; yeni öğretim yönteminin öğrenme hızında katalizör işlevi gördüğü ve başarıyı anlamlı düzeyde yordadığı saptanmıştır."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Metodologiya tuzog‘i!",
+      "badgeRu": "Ложные друзья · Методология!",
+      "title": "gözlemlemek ≠ ko‘zlamoq (amaçlamak)!  vaka ≠ oddiy voqea (olay)!",
+      "titleRu": "gözlemlemek — наблюдать (НЕ намереваться!), vaka — кейс/случай (НЕ любое событие!)",
+      "turkishText": "gözlemsel çalışma · gözlemlemek  |  vaka çalışması (case study)  |  amaçlamak · olay",
+      "pronunciation": "[göz-lem-le-MEK = kuzatmoq · va-KA = keys/klinik-ijtimoiy holat]",
+      "uzExplanation": "1) O‘zbek tilida «ko‘zlamoq» — maqsad qilmoq, niyat qilmoq (TR: «amaçlamak / hedeflemek»). Turk tilida «gözlemlemek» esa hech qachon «maqsad qilmoq» emas, faqat «ilmiy kuzatuv olib bormoq» (`gözlemsel çalışma` = kuzatuv tadqiqoti) degani! 2) O‘zbekcha «voqea» kundalik hodisa va sarguzashtni anglatsa (TR: «olay»), akademik turkchada «vaka» aynan metodologik, tibbiy yoki huquqiy «keys / alohida holat» (`vaka çalışması`) ma’nosida qo‘llanadi.",
+      "ruExplanation": "1) Узб. «ko‘zlamoq» (преследовать цель) по-турецки — «amaçlamak / hedeflemek», а тур. «gözlemlemek» означает исключительно «вести наблюдение». 2) Узб. «voqea» (обычное событие) соответствует тур. «olay», тогда как «vaka» в науке — конкретный кейс или клинический/правовой случай («vaka çalışması»).",
+      "wrongUzbekTransfer": "Bu çalışma eğitimde verimliliği artırmayı gözlemlemektedir ve dün sınıfta komik bir vaka oldu. (❌)",
+      "naturalTurkish": "Bu çalışma eğitimde verimliliği artırmayı amaçlamakta, saha aşamasında ise üç okulda vaka çalışması ve sistematik gözlem yürütmektedir."
+    }
+  ],
+  "grammarLab": {
+    "title": "Ilmiy atama yasalishi: yanlış → yanlışla → yanlışlan → yanlışlanabilir → yanlışlanabilirlik",
+    "titleRu": "Словообразование научного термина: yanlış → yanlışla → yanlışlan → yanlışlanabilir → yanlışlanabilirlik",
+    "root": "yanlış",
+    "rootMeaningUz": "noto‘g‘ri, xato",
+    "rootMeaningRu": "ошибочный, ложный",
+    "harmonyType": "2-way + 4-way + edilgen (-n) + yeterlik (-(y)abil) + soyut isim (-lik)",
+    "chain": [
+      {
+        "suffix": "-la",
+        "surfaceForm": "yanlışla",
+        "triggerVowel": "ı (kalın) → -la (sifatdan o‘timli fe’l)",
+        "ruleNoteUz": "Qalin unlidan keyin «-la» qo‘shilib «falsifikatsiya qilmoq, dalil bilan rad etmoq» fe’lini yasaydi.",
+        "ruleNoteRu": "После твёрдой гласной аффикс «-la» образует переходный глагол «опровергать, фальсифицировать».",
+        "meaningUz": "rad etmoq, falsifikatsiya qilmoq",
+        "meaningRu": "опровергать, фальсифицировать"
+      },
+      {
+        "suffix": "-n",
+        "surfaceForm": "yanlışlan",
+        "triggerVowel": "a (unli bilan tugagan o‘zak) → -n (edilgen)",
+        "ruleNoteUz": "Unli bilan tugagan fe’lga majhul «-n» ulanadi: «rad etilmoq / falsifikatsiya qilinmoq».",
+        "ruleNoteRu": "К основе на гласную присоединяется пассив «-n»: «быть опровергнутым».",
+        "meaningUz": "rad etilmoq",
+        "meaningRu": "опровергаться"
+      },
+      {
+        "suffix": "-abilir",
+        "surfaceForm": "yanlışlanabilir",
+        "triggerVowel": "a (kalın) → -abil (yeterlik) + -ir (geniş zaman sıfatı)",
+        "ruleNoteUz": "Imkoniyat fe’li «-abil-» va hozirgi-kelasi sifatdoshi «-ir» bilan «rad etila oladigan, falsifikatsiyalanuvchan» sifati yasaladi.",
+        "ruleNoteRu": "Модальность возможности «-abil-» и причастие «-ir» дают прилагательное «фальсифицируемый».",
+        "meaningUz": "rad etila oladigan (falsifikatsiyalanuvchan)",
+        "meaningRu": "фальсифицируемый, опровержимый"
+      },
+      {
+        "suffix": "-lik",
+        "surfaceForm": "yanlışlanabilirlik",
+        "triggerVowel": "i (ince, düz) → -lik (abstrakt ot)",
+        "ruleNoteUz": "Oxirgi unli ingichka «i» bo‘lgani uchun «-lik» qo‘shilib fan falsafasining markaziy atamasini yasaydi.",
+        "ruleNoteRu": "После мягкой «i» аффикс «-lik» образует ключевой абстрактный термин философии науки.",
+        "meaningUz": "rad etila olishlik (falsifikatsiyalanuvchanlik)",
+        "meaningRu": "фальсифицируемость"
+      }
+    ],
+    "challengePromptUz": "Regressiya tahlilida natijani statistik jihatdan bashoratlovchi (prediktor) o‘zgaruvchi uchun «yordamak» fe’lidan yasalgan to‘g‘ri sifat qaysi?",
+    "challengePromptRu": "Какое прилагательное от глагола «yordamak» верно обозначает переменную-предиктор в регрессионном анализе?",
+    "challengeStem": "Regresyon modelinde ___ değişken olarak haftalık çalışma süresi seçilmiştir.",
+    "challengeOptions": [
+      "yordamcı",
+      "yordayıcı",
+      "yordamlı",
+      "yordama"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "«yordamak» (statistik bashoratlamoq) o‘zagidan unlidan keyin «y» bog‘lovchisi va «-ıcı» sifat yasovchisi bilan «yordayıcı» (prediktor) yasaladi; «yordamcı» emas!",
+    "explanationRu": "От глагола «yordamak» с соединительной «y» и суффиксом «-ıcı» образуется «yordayıcı» (предиктивный / предиктор)."
+  },
+  "speaking": {
+    "scenario": "Doktorantura tadqiqot taklifi himoyasida korrelyatsiyani sababiylik deb talqin etgan savolga aniq metodologik atamalar bilan javob berish",
+    "scenarioRu": "Ответ на вопрос об ошибочном отождествлении корреляции с причинностью на защите проспекта диссертации",
+    "targetPhrase": "Gözlemsel veriler iki değişken arasında güçlü bir pozitif korelasyona işaret etmekle birlikte, karıştırıcı değişkenler ve ters nedensellik olasılığı dışlanmadan doğrudan bir nedensel bağ kurmak bilimsel açıdan sakıncalıdır.",
+    "pronunciationGuide": "[göz-lem-SEL ve-ri-LER · po-zi-TİF ko-re-las-yo-NA i-şa:-ret et-MEK-le bir-lik-TE · ka-rış-tı-rı-CI de-yiş-ken-LER · ne-den-SEL ba: kur-MAK sa-kın-ca-LI-dır]",
+    "meaningUz": "Kuzatuv ma’lumotlari ikki o‘zgaruvchi o‘rtasida kuchli ijobiy korrelyatsiyaga ishora qilsa-da, chalg‘ituvchi o‘zgaruvchilar va teskari sababiylik ehtimolini istisno qilmasdan bevosita sababiy bog‘liqlik o‘rnatish ilmiy jihatdan noo‘rindir.",
+    "meaningRu": "Хотя наблюдательные данные указывают на сильную положительную корреляцию между двумя переменными, устанавливать прямую причинную связь без исключения смешивающих переменных и обратной причинности научно некорректно.",
+    "roleplayPromptTr": "Jüri üyesi olarak soruyorum: Anket sonuçlarınızda yüksek bir korelasyon katsayısı bulmuşsunuz. Bu bulguya dayanarak birinci etkenin doğrudan başarıyı artırdığını söyleyemez miyiz?",
+    "roleplayPromptUz": "Hakamlar hay’ati a’zosi sifatida so‘rayman: so‘rovnoma natijalaringizda yuqori korrelyatsiya koeffitsiyentini topibsiz. Shu natijaga tayanib, birinchi omil muvaffaqiyatni bevosita oshiradi deb ayta olmaymizmi?",
+    "roleplayPromptRu": "Как член комиссии спрашиваю: в вашем опросе получен высокий коэффициент корреляции. Разве на этом основании нельзя утверждать, что первый фактор напрямую повышает успеваемость?",
+    "modelReplies": [
+      "Tek başına anket verisi bir gözlemsel çalışma niteliği taşıdığı için yalnızca güçlü bir ilişkiye işaret etmektedir; ancak karıştırıcı değişkenleri ve ters nedensellik ihtimalini denetlemeden kesin bir nedensel çıkarım yapmak iç geçerlik ilkeleriyle bağdaşmaz. Bu nedenle ikinci aşamada seçkisiz atama ve ön test–son test içeren gerçek deneysel bir araştırma deseni öngördük.",
+      "Elbette bu katsayı önemli bir yordayıcı eğilime ışık tutmaktadır; ne var ki korelasyonun sahte korelasyon olup olmadığını anlamak için regresyon analizi ile sosyoekonomik değişkenleri modele dâhil etmemiz ve derinlemesine görüşmelerle veri çeşitlemesi yapmamız gerekmektedir."
+    ],
+    "tipsUz": [
+      "«-makla birlikte, ...» bog‘lamasi va «bilimsel açıdan sakıncalıdır» iborasi C1 ilmiy himoyada keskin e’tirozni xushmuomala va xolis shaklda ifodalashga xizmat qiladi.",
+      "«yordamak / yordayıcı» va «seçkisiz atama» kabi sof turkcha metodologik atamalarni tabiiy qo‘llash hakamlar hay’ati oldida yuqori akademik registrni namoyon etadi."
+    ],
+    "tipsRu": [
+      "Конструкция «-makla birlikte, ...» и оборот «bilimsel açıdan sakıncalıdır» позволяют вежливо и объективно возразить на защите.",
+      "Использование точных турецких терминов «yordayıcı», «seçkisiz atama», «veri çeşitlemesi» демонстрирует высокий академический регистр C1."
+    ]
+  },
+  "reading": {
+    "title": "Gözlemsel Veriden Nedensel Çıkarıma: Korelasyon Tuzakları, Geçerlik Dengesi ve Yöntemsel Çoğulculuk",
+    "titleRu": "От наблюдательных данных к причинному выводу: ловушки корреляции, баланс валидности и методологический плюрализм",
+    "passageTr": "Çağdaş sosyal bilimlerde ve eğitim araştırmalarında nicel veri hacminin hızla artması, ilk bakışta güvenilir bulgulara ulaşmayı kolaylaştırmış gibi görünmektedir. Oysaki alan yazın dikkatle incelendiğinde, pek çok çalışmanın sağlam bir araştırma deseni ve açık bir kuramsal temel olmaksızın yalnızca sayısal birlikteliklerden kesin hükümler çıkardığı göze çarpmaktadır. Bu hatanın merkezinde, istatistiksel korelasyon ile gerçek nedensel bağ arasındaki kavramsal sınırın bulanıklaştırılması yer alır. İki değişken arasında yüksek bir pozitif korelasyon ya da belirgin bir negatif korelasyon gözlemlenmesi, bu iki olgunun birbiriyle aynı veya ters yönde hareket ettiğini betimler; ancak birinin diğerini ürettiğini tek başına kanıtlamaz. Nitekim gözlemsel çalışma verilerinde sıkça karşılaşılan sahte korelasyon olgusu, çoğu kez her iki değişkeni eş zamanlı etkileyen gizli bir karıştırıcı değişken nedeniyle ortaya çıkar. Benzer biçimde, ters nedensellik ihtimali de araştırmacıları sıkça yanıltır: Örneğin, yüksek dijital beceriye sahip öğrencilerin daha iyi akademik performans sergilemesi, teknolojinin başarıyı artırdığından değil, hâlihazırda yüksek başarı gösteren öğrencilerin dijital kaynaklara daha erken erişmesinden kaynaklanıyor olabilir.\n\nBu mantıksal tuzakları aşarak sağlam bir nedensel çıkarım yapabilmek için, araştırmanın daha başlangıç aşamasında şeffaf bir araştırma protokolü ve net bir işlemsel tanım oluşturulması şarttır. Soyut bir kavramın ölçülebilirlik düzeyi açıkça belirlenmediği sürece, toplanan verilerin yapı geçerliği tartışmalı kalır. Deneysel tasarımlarda katılımcıların gruplara seçkisiz atama yoluyla yerleştirilmesi ve müdahale öncesi ile sonrasında ön test ve son test uygulanması, karıştırıcı etkenleri dengeleyerek iç geçerlik düzeyini belirgin biçimde yükseltir. Ne var ki bilimsel geçerlik tek boyutlu değildir: Laboratuvar koşullarında sağlanan yüksek kontrol, bulguların gerçek toplumsal yaşama aktarılmasını yani dış geçerlik ve genellenebilirlik kapasitesini zaman zaman daraltabilir. Bu gerilimi azaltmak amacıyla büyük ölçekli saha çalışmalarında tabakalı örnekleme kullanılırken belirli bir toplumsal olguyu derinliğine anlamayı hedefleyen nitel vaka çalışması tasarımlarında amaçlı örnekleme tercih edilmektedir.\n\nÖte yandan modern metodoloji, yalnızca «bir etken diğerine neden olur mu» sorusuyla yetinmez; «bu etki hangi mekanizma üzerinden ve hangi koşullar altında işler» sorularına da yanıt arar. Bu noktada aracı değişken, temel etkenin sonuca nasıl aktarıldığını açıklarken düzenleyici değişken, söz konusu ilişkinin yönünü veya şiddetini değiştiren bağlamsal koşulları ortaya koyar. İstatistiksel değerlendirmede yalnızca ortalama ve dağılımı özetleyen betimsel istatistik yeterli değildir; araştırmacılar varyans ve normal dağılım varsayımlarını denetledikten sonra çıkarımsal istatistik ve çoklu regresyon analizi yardımıyla sıfır hipotezini sınamak zorundadır. Bilim felsefesinin temel ölçütü olan yanlışlanabilirlik ilkesi uyarınca, kuramsal olarak yanlışlamak mümkün olmayan bir iddia bilimsel sayılamaz; dolayısıyla alternatif hipotez ancak sıfır hipotezinin verilerle tutarlı biçimde reddedilmesi hâlinde geçici olarak doğrulanmak suretiyle desteklenir.\n\nSon yıllarda artan karma yöntem uygulamaları, büyük saha çalışmasından önce yürütülen bir pilot çalışma ile ölçek kusurlarının giderilmesini ve sayısal verilerin derinlemesine görüşme, odak grup görüşmesi, içerik analizi ve tematik analiz gibi nitel tekniklerle desteklenmesini öne çıkarmaktadır. Farklı kaynakları birleştiren bu veri çeşitlemesi yaklaşımı, tek bir yöntemin kör noktalarını kapatarak sonuçların güvenilirliğini artırır. Nihayetinde tekil bir araştırmanın bulguları ne kadar parlak görünürse görünsün, alandaki kalıcı bilgi birikimi, onlarca bağımsız çalışmayı bütüncül biçimde değerlendiren sistematik derleme ve meta analiz çalışmaları sayesinde olgunlaşır. Kısacası bir etkenin salt yordayıcı bir unsur mu, süreci başlatan tetikleyici etken mi, yoksa dönüşümü hızlandıran katalizör işlevi gören belirleyici bir dinamik mi olduğunu ayırt etmek, metodolojik titizliğin gerçek ölçütüdür.",
+    "question": {
+      "id": "q_tr_c1_10_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Matnning 1-xatboshisiga ko‘ra kuzatuv tadqiqotlarida («gözlemsel çalışma») yuqori korrelyatsiyadan shoshilinch sababiy xulosa chiqarish nima uchun xato bo‘lishi mumkin?",
+      "textRu": "Почему, согласно первому абзацу статьи, поспешный причинный вывод на основе высокой корреляции в наблюдательных исследованиях может быть ошибочным?",
+      "options": [
+        "Chunki ikki o‘zgaruvchiga bir vaqtda ta’sir etuvchi yashirin «karıştırıcı değişken» soxta korrelyatsiya tug‘dirishi yoki sabab bilan oqibatning o‘rni almashib qolgan «ters nedensellik» mavjud bo‘lishi mumkin",
+        "Chunki ijobiy korrelyatsiya faqat laboratoriya tajribalarida paydo bo‘ladi va ijtimoiy fanlarda hech qachon kuzatilmaydi",
+        "Chunki salbiy korrelyatsiya ikki o‘zgaruvchi o‘rtasida umuman hech qanday matematik bog‘liqlik yo‘qligini bildiradi",
+        "Chunki raqamli ma’lumotlar hajmi ko‘paygani sayin barcha korrelyatsiyalar avtomatik ravishda sababiy bog‘liqlikka aylanadi"
+      ],
+      "correctIndex": 0,
+      "explanation": "1-xatboshida korrelyatsiyaning faqat birga yoki teskari yo‘nalishda harakatlanishni tasvirlashi, kuzatuv ma’lumotlarida esa yashirin «karıştırıcı değişken» (`sahte korelasyon`) va «ters nedensellik» kabi jiddiy tuzoqlar uchrashi aniq tushuntirilgan.",
+      "explanationRu": "В первом абзаце поясняется, что корреляция лишь описывает совместное изменение, тогда как в наблюдательных данных часто скрыты смешивающие переменные («karıştırıcı değişken» → ложная корреляция) или обратная причинность («ters nedensellik»).",
+      "explanations": [
+        "To‘g‘ri! Matndagi har ikki asosiy tuzoq (`sahte korelasyon / karıştırıcı değişken` va `ters nedensellik`) aniq keltirilgan.",
+        "Matnda ijobiy va salbiy korrelyatsiya aynan ijtimoiy va ta’limiy tadqiqotlarda keng uchrashi aytilgan.",
+        "Salbiy korrelyatsiya bog‘liqlik yo‘qligini emas, o‘zgaruvchilarning teskari yo‘nalishda o‘zgarishini bildiradi.",
+        "Matn buning aksini ta’kidlaydi: ma’lumot hajmi oshishi mustahkam tadqiqot dizaynisiz sababiylikni kafolatlamaydi."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_c1_10_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnda «iç geçerlik» bilan «dış geçerlik» o‘rtasidagi metodologik ziddiyat va «veri çeşitlemesi» ning o‘rni qanday izohlangan?",
+        "textRu": "Как в тексте объясняется методологическое напряжение между «iç geçerlik» и «dış geçerlik» и какую роль играет «veri çeşitlemesi»?",
+        "options": [
+          "«Seçkisiz atama» va qattiq laboratoriya nazorati ichki validlikni oshirsa-da, natijalarning real hayotga umumlashtirilishi (tashqi validlik) ni toraytirishi mumkin; «veri çeşitlemesi» esa miqdoriy va sifatli usullarni birlashtirib bitta metodning ko‘r nuqtalarini yopadi",
+          "Ichki validlik faqat sifatli fokus-guruh suhbatlari orqali, tashqi validlik esa faqat bitta keys-stadi orqali maksimal darajaga yetkaziladi",
+          "«Veri çeşitlemesi» barcha sifatli intervyulardan voz kechib, faqat tavsifiy statistika o‘rtachalariga tayanishni anglatadi",
+          "Tashqi validlikni oshirish uchun tadqiqot protokolini yashirish va «işlemsel tanım» tuzmaslik tavsiya etiladi"
+        ],
+        "correctIndex": 0,
+        "explanation": "2-xatboshida laboratoriya nazorati va «seçkisiz atama» ning ichki validlikni ko‘tarishi, biroq tashqi validlik va «genellenebilirlik» ni toraytirishi mumkinligi; 4-xatboshida esa «veri çeşitlemesi» turli manba va usullarni uyg‘unlashtirib yakka metodning ko‘r nuqtalarini yopishi bayon etilgan.",
+        "explanationRu": "Во втором абзаце показан баланс между внутренним контролем и обобщаемостью, а в четвёртом — роль триангуляции данных («veri çeşitlemesi») в компенсации слепых зон одного метода.",
+        "explanations": [
+          "To‘g‘ri! Ham ichki–tashqi validlik muvozanati, ham triangulyatsiya (`veri çeşitlemesi`) funksiyasi matnga to‘liq mos.",
+          "Matnda «seçkisiz atama» eksperimental dizaynda ichki validlikni oshirishi, «vaka çalışması» esa chuqur tushunish uchun «amaçlı örnekleme» bilan ishlatilishi aytilgan.",
+          "Aksincha, «veri çeşitlemesi» raqamli ma’lumotlarni chuqurlashtirilgan intervyu, fokus-guruh va tematik tahlil bilan boyitishni anglatadi.",
+          "Matn shaffof tadqiqot bayonnomasi va aniq operatsional ta’rif («işlemsel tanım») ni qat’iy shart sifatida ko‘rsatadi."
+        ]
+      },
+      {
+        "id": "q_tr_c1_10_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "3-xatboshiga ko‘ra fan falsafasidagi «yanlışlanabilirlik» tamoyili gipotezalarni sinash jarayonida nimani talab qiladi?",
+        "textRu": "Чего, согласно третьему абзацу, требует принцип фальсифицируемости («yanlışlanabilirlik») при проверке гипотез?",
+        "options": [
+          "Nazariy jihatdan dalil bilan rad etilishi (falsifikatsiya qilinishi) imkonsiz bo‘lgan da’vo ilmiy hisoblanmaydi; muqobil gipoteza faqat nol gipotezasi ma’lumotlar bilan izchil rad etilgan taqdirdagina vaqtincha qo‘llab-quvvatlanadi",
+          "Ilmiy gipoteza hech qachon rad etilmaydigan darajada umumiy tuzilishi va faqat bitta tasdiqlovchi misol topilishi bilan uzil-kesil isbotlanishi lozim",
+          "Tavsifiy statistika o‘rtachasi chiqarilishi bilan nol gipotezasini sinab ko‘rishga va normal taqsimotni tekshirishga hojat qolmaydi",
+          "«Aracı değişken» mavjud bo‘lganda barcha muqobil gipotezalar avtomatik tarzda ilmiy qonunga aylanadi"
+        ],
+        "correctIndex": 0,
+        "explanation": "3-xatboshida «kuramsal olarak yanlışlamak mümkün olmayan bir iddia bilimsel sayılamaz; dolayısıyla alternatif hipotez ancak sıfır hipotezinin verilerle tutarlı biçimde reddedilmesi hâlinde geçici olarak doğrulanmak suretiyle desteklenir» deyilgan.",
+        "explanationRu": "В третьем абзаце прямо указано, что нефальсифицируемое утверждение не научно, а альтернативная гипотеза получает временное подтверждение лишь при последовательном отклонении нулевой гипотезы на данных.",
+        "explanations": [
+          "To‘g‘ri! «Yanlışlanabilirlik» mezoni va nol/muqobil gipoteza munosabati aniq ifodalangan.",
+          "Rad etib bo‘lmaydigan da’vo ilmiy hisoblanmaydi; tasdiqlash ham «uzil-kesil» emas, «vaqtincha» (`geçici olarak`) bo‘ladi.",
+          "Matnda tavsifiy statistika yetarli emasligi, dispersiya va normal taqsimot tekshirilib xulosaviy statistika bilan nol gipotezasini sinash shartligi yozilgan.",
+          "«Aracı değişken» ta’sir mexanizmini tushuntiruvchi o‘zgaruvchi bo‘lib, gipotezani avtomatik qonunga aylantirmaydi."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_c1_10_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "hard",
+      "text": "Metodologiya hisobotida «nol gipotezasini sinab ko‘rmoq» ilmiy kollokatsiyasini to‘g‘ri C1 fe’li bilan (infinitiv shaklida) to‘ldiring:",
+      "textRu": "Допишите точный научный глагол C1 в форме инфинитива в устойчивой коллокации «проверять нулевую гипотезу»:",
+      "blankTemplate": "Araştırmacılar, sahte korelasyonu gerçek nedensel bağdan ayırabilmek için çıkarımsal istatistik yardımıyla sıfır hipotezini ___ zorundadır.",
+      "acceptedAnswers": [
+        "sınamak",
+        "Sınamak"
+      ],
+      "explanation": "Turk ilmiy metodologiyasida gipotezani tekshirish / sinovdan o‘tkazish uchun aniq akademik fe’l — «sınamak» («sıfır hipotezini sınamak»).",
+      "explanationRu": "В турецкой научной методологии для проверки гипотезы используется точный глагол «sınamak» («sıfır hipotezini sınamak»).",
+      "wrongFeedback": "«Tekshirish / sinab ko‘rish» ma’nosidagi akademik metodologiya fe’lini (`sınamak`) infinitiv shaklida yozing.",
+      "wrongFeedbackRu": "Введите научный глагол со значением «проверять (гипотезу)» в инфинитиве: «sınamak»."
+    },
+    "freePrompt": {
+      "id": "q_tr_c1_10_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 200,
+      "text": "«Kunlik ekran vaqti ko‘p bo‘lgan talabalarning akademik natijasi pastroq» degan kuzatuv da’vosini sinab ko‘rish uchun kamida 200 so‘zlik C1 darajasidagi tadqiqot metodologiyasi taklifi («araştırma protokolü») yozing. Unda kamida 7 ta dars atamasini (`araştırma deseni`, `karıştırıcı değişken`, `ters nedensellik`, `seçkisiz atama` yoki `tabakalı örnekleme`, `ön test / son test`, `iç geçerlik / dış geçerlik`, `veri çeşitlemesi`, `yordayıcı` / `katalizör işlevi görmek`) hamda ilmiy kollokatsiyalarni qo‘llang.",
+      "textRu": "Напишите проект методологии исследования (не менее 200 слов) на турецком уровня C1 для проверки утверждения «У студентов с большим экранным временем ниже академическая успеваемость». Используйте не менее 7 терминов урока (`araştırma deseni`, `karıştırıcı değişken`, `ters nedensellik`, `seçkisiz atama` / `tabakalı örnekleme`, `ön test / son test`, `iç geçerlik / dış geçerlik`, `veri çeşitlemesi`, `yordayıcı`).",
+      "contextSnippet": "Tuzilma taklifi: 1) Kuzatuv korrelyatsiyasidagi tuzoqlar (karıştırıcı değişken, ters nedensellik); 2) Taklif etilayotgan araştırma deseni, örnekleme va işlemsel tanım; 3) Statistik tahlil, veri çeşitlemesi va validlik muvozanati.",
+      "sampleResponse": "Üniversite öğrencilerinin günlük ekran süresi ile akademik başarıları arasında bildirilen negatif korelasyon, alan yazında sıkça tartışılmakla birlikte tek başına kesin bir nedensel bağ kanıtlamamaktadır. Gözlemsel çalışma verilerine dayanan bu tür bulgular, uyku düzeni, çalışma ortamı ya da sosyoekonomik koşullar gibi bir karıştırıcı değişken etkisini gizleyebileceği gibi akademik zorluk yaşayan öğrencilerin stresten kaçmak amacıyla ekran kullanımını artırması biçiminde bir ters nedensellik de barındırabilir. Bu nedenle önerilen araştırma protokolü, söz konusu iddiayı karma yöntemli bir araştırma deseni içinde sınamayı amaçlamaktadır.\n\nİlk aşamada farklı fakültelerden tabakalı örnekleme yoluyla seçilecek dört yüz öğrencinin verileri toplanmadan önce, kırk kişilik bir grupta pilot çalışma yürütülerek ekran kullanımının niteliğini ayırt eden net bir işlemsel tanım geliştirilecektir. Böylece ders amaçlı dijital okuma ile pasif içerik tüketimi ayrıştırılarak ölçeğin yapı geçerliği güvence altına alınacaktır. İkinci aşamada ise katılımcılar seçkisiz atama yöntemiyle deney ve kontrol gruplarına ayrılacak; sekiz haftalık yapılandırılmış dijital denge programının başında ve sonunda ön test ile son test ölçümleri uygulanacaktır. Bu düzenleme iç geçerlik düzeyini yükseltirken farklı bölümlerin temsili dış geçerlik ve genellenebilirlik katkısı sunacaktır.\n\nElde edilen sayısal veriler önce betimsel istatistik ile özetlenecek, ardından varyans ve normal dağılım varsayımları denetlenerek çoklu regresyon analizi yoluyla sıfır hipotezi sınanacak ve ekran süresinin başarıyı ne ölçüde yordadığı belirlenecektir. Modelde öz düzenleme becerisi aracı değişken, bölüm iş yükü ise düzenleyici değişken olarak test edilecektir. Son olarak amaçlı örnekleme ile seçilecek yirmi öğrenciyle yapılacak derinlemesine görüşme ve tematik analiz sayesinde veri çeşitlemesi sağlanacak; ekran süresinin başarıyı doğrudan belirleyen bir tetikleyici etken mi olduğu, yoksa mevcut çalışma alışkanlıklarını pekiştiren bir katalizör işlevi mi gördüğü güvenilir biçimde değerlendirilecektir.",
+      "rubricCriteria": [
+        {
+          "id": "c1_10_w_c1",
+          "labelUz": "Hajmi kamida 200 so‘z va tadqiqot protokolining mantiqiy bosqichlari (muammo tanqidi, dizayn/tanlanma, tahlil va validlik) izchil yoritilgan",
+          "labelRu": "Объём не менее 200 слов и логичная структура протокола исследования (критика, дизайн/выборка, анализ и валидность)"
+        },
+        {
+          "id": "c1_10_w_c2",
+          "labelUz": "Kamida 7 ta metodologiya va statistika atamasi (`karıştırıcı değişken`, `ters nedensellik`, `işlemsel tanım`, `seçkisiz atama`, `veri çeşitlemesi` va b.) aniq ma’noda qo‘llangan",
+          "labelRu": "Не менее 7 методологических и статистических терминов употреблены в точном значении"
+        },
+        {
+          "id": "c1_10_w_c3",
+          "labelUz": "Ilmiy fe’l kollokatsiyalari (`sıfır hipotezini sınamak`, `katalizör işlevi görmek`, `yordamak`, `amaçlamak`) kalka va yalancı eş değer xatolarisiz ishlatilgan",
+          "labelRu": "Академические коллокации (`sınamak`, `katalizör işlevi görmek`, `yordamak`) использованы без калек и ложных друзей"
+        },
+        {
+          "id": "c1_10_w_c4",
+          "labelUz": "Xolis akademik uslub (majhul bayon, nominalizatsiya, vazmin hedging va TDK imlosi) saqlangan",
+          "labelRu": "Выдержан объективный академический стиль (пассив, номинализация, хеджирование и нормы TDK)"
+        }
+      ],
+      "explanation": "Namunaviy javob 240+ so‘zdan iborat bo‘lib, korrelyatsiya tuzoqlari, aralash metodli tadqiqot dizayni, o‘zgaruvchilar (karıştırıcı, aracı, düzenleyici), uch validlik turi va ilmiy kollokatsiyalarni C1 saviyasida qamrab oladi.",
+      "explanationRu": "Образец объёмом свыше 240 слов охватывает ловушки корреляции, смешанный дизайн исследования, типы переменных, три вида валидности и точные научные коллокации уровня C1."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_c1_10_trap",
+      "skillDomain": "vocab",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek doktorant metodologiya annotatsiyasida «ko‘zlamoq» fe’lini «gözlemlemek» deb yozib, «vaka çalışması» va ilmiy kollokatsiyalarni («sınamak», «yordamak») chalkashtirdi. Akademik turk tiliga 100% mos to‘g‘ri variantni tanlang:",
+      "textRu": "Докторант в методологической аннотации перепутал «gözlemlemek / amaçlamak», неверно употребил «vaka» и нарушил научные коллокации («sınamak», «yordamak»). Выберите полностью корректный академический вариант:",
+      "sentenceWithError": "Bu çalışma eğitimde fırsat eşitliğini güçlendirmeyi gözlemlemekte ve iki okulda geçen günlük bir vakayı kontrol ederek hipotezi tahmin etmektedir.",
+      "options": [
+        "Bu çalışma eğitimde fırsat eşitliğini güçlendirmeyi amaçlamakta; iki okulda yürütülen sistematik bir vaka çalışması aracılığıyla sıfır hipotezini sınamakta ve başarıyı yordamaktadır.",
+        "Bu çalışma eğitimde fırsat eşitliğini güçlendirmeyi gözlemlemekte; iki okulda yürütülen sistematik bir olay çalışması aracılığıyla sıfır hipotezini tahmin etmektedir.",
+        "Bu çalışma eğitimde fırsat eşitliğini güçlendirmeyi amaçlamakta; ancak dün kantinde yaşanan sıradan bir vaka çalışmasını gözlemlemektedir.",
+        "Bu çalışma eğitimde fırsat eşitliğini güçlendirmeyi hedeflemekte ve iki okuldaki rastgele vakaları kontrol ederek kesin nedensel bağ ispat etmektedir."
+      ],
+      "correctIndex": 0,
+      "explanation": "«Maqsad qilmoq» (`ko‘zlamoq`) = «amaçlamak / hedeflemek» (`gözlemlemek` = kuzatmoq!); metodologik tadqiqot atamasi = «vaka çalışması»; gipotezani tekshirish = «sıfır hipotezini sınamak»; statistik bashorat = «yordamak».",
+      "explanationRu": "«Преследовать цель» — «amaçlamak» (не «gözlemlemek»); метод кейс-стади — «vaka çalışması»; проверка гипотезы — «sıfır hipotezini sınamak»; статистический прогноз — «yordamak».",
+      "explanations": [
+        "To‘g‘ri! «amaçlamakta», «vaka çalışması», «sıfır hipotezini sınamakta» va «yordamaktadır» mukammal C1 akademik kollokatsiyalardir.",
+        "«gözlemlemekte» (maqsad o‘rnida xato), «olay çalışması» (noto‘g‘ri atama) va «hipotezi tahmin etmek» (noto‘g‘ri kollokatsiya).",
+        "Oshxonadagi oddiy kundalik hodisa «vaka çalışması» emas, «olay» dir.",
+        "«Rastgele vakaları kontrol etmek» ilmiy terminologiya emas va ikki maktab kuzatuvidan «kesin nedensel bağ ispat etmek» metodologik xatodir."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_c1_10_001",
+      "lemma": "araştırma deseni",
+      "pos": "tamlama",
+      "uz": "tadqiqot dizayni/sxemasi",
+      "ru": "дизайн исследования, исследовательский план",
+      "exampleTr": "Çalışmanın sorusuna uygun bir araştırma deseni seçilmeden veri toplamaya geçmek yöntemsel tutarlılığı zedeler.",
+      "exampleUz": "Tadqiqot savoliga mos tadqiqot dizaynini tanlamasdan ma’lumot yig‘ishga o‘tish metodik izchillikka zarar yetkazadi.",
+      "exampleRu": "Переход к сбору данных без выбора дизайна исследования, соответствующего исследовательскому вопросу, подрывает методологическую согласованность.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_002",
+      "lemma": "vaka çalışması",
+      "pos": "tamlama",
+      "uz": "keys-stadi, alohida holat tadqiqoti",
+      "ru": "кейс-стади, исследование отдельного случая",
+      "exampleTr": "Nadir görülen bir kurumsal dönüşümü derinlemesine anlamak amacıyla nitel bir vaka çalışması yürütülmüştür.",
+      "exampleUz": "Kam uchraydigan institutsional transformatsiyani chuqur anglash maqsadida sifatli keys-stadi o‘tkazildi.",
+      "exampleRu": "Чтобы глубоко понять редкую институциональную трансформацию, было проведено качественное исследование отдельного случая.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_003",
+      "lemma": "alan yazın",
+      "pos": "tamlama",
+      "uz": "ilmiy adabiyotlar majmui (literatürning turkcha muqobili)",
+      "ru": "научная литература по предметной области",
+      "exampleTr": "Güncel alan yazın incelendiğinde iki dilli erken eğitim konusunda belirgin bir yöntemsel boşluk göze çarpmaktadır.",
+      "exampleUz": "Dolzarb ilmiy adabiyotlar ko‘rib chiqilganda ikki tilli erta ta’lim borasida sezilarli metodik bo‘shliq ko‘zga tashlanmoqda.",
+      "exampleRu": "При обзоре актуальной научной литературы становится заметен существенный методологический пробел в изучении раннего билингвального образования.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_004",
+      "lemma": "seçkisiz atama",
+      "pos": "tamlama",
+      "uz": "tasodifiy taqsimlash (randomizatsiya)",
+      "ru": "случайное распределение, рандомизация",
+      "exampleTr": "Katılımcıların deney ve kontrol gruplarına seçkisiz atama yoluyla dağıtılması başlangıç farklarını en aza indirir.",
+      "exampleUz": "Ishtirokchilarni tajriba va nazorat guruhlariga tasodifiy taqsimlash orqali joylashtirish dastlabki farqlarni minimumga tushiradi.",
+      "exampleRu": "Случайное распределение участников между экспериментальной и контрольной группами сводит к минимуму исходные различия.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_005",
+      "lemma": "tabakalı örnekleme",
+      "pos": "tamlama",
+      "uz": "qatlamli tanlanma (stratifikatsiyalashgan tanlash)",
+      "ru": "стратифицированная выборка",
+      "exampleTr": "Her gelir diliminin nüfustaki oranına göre temsil edilebilmesi için araştırmada tabakalı örnekleme yöntemi benimsenmiştir.",
+      "exampleUz": "Har bir daromad qatlami aholidagi ulushiga mos ravishda ifodalanishi uchun tadqiqotda qatlamli tanlanma usuli qabul qilindi.",
+      "exampleRu": "Чтобы каждая доходная группа была представлена пропорционально её доле в населении, в исследовании применили стратифицированную выборку.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_006",
+      "lemma": "amaçlı örnekleme",
+      "pos": "tamlama",
+      "uz": "maqsadli tanlanma",
+      "ru": "целенаправленная (целевая) выборка",
+      "exampleTr": "Nitel görüşmelerde bilgi açısından zengin katılımcılara ulaşmak üzere ölçüt temelli amaçlı örnekleme uygulanmıştır.",
+      "exampleUz": "Sifatli intervyularda axborotga boy ishtirokchilarni qamrab olish uchun mezonli maqsadli tanlanma qo‘llandi.",
+      "exampleRu": "В качественных интервью для отбора наиболее информативных участников применялась критериальная целевая выборка.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_007",
+      "lemma": "sıfır hipotezi",
+      "pos": "tamlama",
+      "uz": "nol gipotezasi",
+      "ru": "нулевая гипотеза",
+      "exampleTr": "İki grup arasındaki fark istatistiksel olarak anlamlı çıktığı için değişkenler arasında ilişki olmadığını savunan sıfır hipotezi reddedildi.",
+      "exampleUz": "Ikki guruh o‘rtasidagi farq statistik jihatdan ahamiyatli chiqqani sababli o‘zgaruvchilar orasida bog‘liqlik yo‘q degan nol gipotezasi rad etildi.",
+      "exampleRu": "Поскольку различие между двумя группами оказалось статистически значимым, нулевая гипотеза об отсутствии связи была отвергнута.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_008",
+      "lemma": "alternatif hipotez",
+      "pos": "tamlama",
+      "uz": "muqobil gipoteza",
+      "ru": "альтернативная гипотеза",
+      "exampleTr": "Deneysel veriler, yeni öğretim yönteminin kalıcılığı artırdığını öngören alternatif hipotez lehine güçlü kanıtlar sunmuştur.",
+      "exampleUz": "Tajriba ma’lumotlari yangi o‘qitish usuli bilim barqarorligini oshirishini bashorat qilgan muqobil gipoteza foydasiga kuchli dalillar berdi.",
+      "exampleRu": "Экспериментальные данные предоставили веские доказательства в пользу альтернативной гипотезы о том, что новый метод обучения повышает прочность усвоения.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_009",
+      "lemma": "karıştırıcı değişken",
+      "pos": "tamlama",
+      "uz": "chalg‘ituvchi o‘zgaruvchi (confounding variable)",
+      "ru": "смешивающая (вмешивающаяся) переменная",
+      "exampleTr": "Sosyoekonomik düzey kontrol altına alınmazsa sınav başarısı analizinde önemli bir karıştırıcı değişken olarak sonuçları çarpıtabilir.",
+      "exampleUz": "Ijtimoiy-iqtisodiy daraja nazorat qilinmasa, imtihon natijalari tahlilida muhim chalg‘ituvchi o‘zgaruvchi sifatida xulosalarni buzishi mumkin.",
+      "exampleRu": "Если не контролировать социально-экономический статус, он может исказить результаты анализа успеваемости как смешивающая переменная.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_010",
+      "lemma": "aracı değişken",
+      "pos": "tamlama",
+      "uz": "vositachi o‘zgaruvchi (mediator)",
+      "ru": "медиаторная (опосредующая) переменная",
+      "exampleTr": "Model sonuçları, uyku kalitesinin stres ile akademik performans arasındaki ilişkide aracı değişken rolü üstlendiğini göstermektedir.",
+      "exampleUz": "Model natijalari uyqu sifati stress bilan akademik o‘zlashtirish o‘rtasidagi bog‘liqlikda vositachi o‘zgaruvchi vazifasini bajarishini ko‘rsatmoqda.",
+      "exampleRu": "Результаты модели показывают, что качество сна выступает медиаторной переменной в связи между стрессом и успеваемостью.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_011",
+      "lemma": "düzenleyici değişken",
+      "pos": "tamlama",
+      "uz": "tartibga soluvchi o‘zgaruvchi (moderator)",
+      "ru": "модераторная переменная",
+      "exampleTr": "Yaş faktörü, dijital okuryazarlık eğitiminin etkisini farklılaştıran anlamlı bir düzenleyici değişken olarak tespit edilmiştir.",
+      "exampleUz": "Yosh omili raqamli savodxonlik ta’limining ta’sirini farqlantiruvchi ahamiyatli moderator o‘zgaruvchi sifatida aniqlandi.",
+      "exampleRu": "Возрастной фактор был выявлен как значимая модераторная переменная, изменяющая силу эффекта обучения цифровой грамотности.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_012",
+      "lemma": "iç geçerlik",
+      "pos": "tamlama",
+      "uz": "ichki validlik (tajribadagi sabab-oqibat ishonchliligi)",
+      "ru": "внутренняя валидность",
+      "exampleTr": "Deney sürecinde dış etkenlerin sıkı biçimde kontrol edilmesi, çalışmanın iç geçerlik düzeyini doğrudan yükseltir.",
+      "exampleUz": "Tajriba davomida tashqi omillarning qat’iy nazorat qilinishi tadqiqotning ichki validlik darajasini bevosita oshiradi.",
+      "exampleRu": "Строгий контроль внешних факторов в ходе эксперимента напрямую повышает уровень внутренней валидности исследования.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_013",
+      "lemma": "dış geçerlik",
+      "pos": "tamlama",
+      "uz": "tashqi validlik (natijalarni kengroq guruhlarga tatbiq eta olish)",
+      "ru": "внешняя валидность",
+      "exampleTr": "Laboratuvar ortamı aşırı yapay kurgulandığında elde edilen bulguların gerçek yaşama aktarılmasını sağlayan dış geçerlik zayıflar.",
+      "exampleUz": "Laboratoriya muhiti haddan tashqari sun’iy tuzilganda olingan natijalarni real hayotga tatbiq etish imkonini beruvchi tashqi validlik zaiflashadi.",
+      "exampleRu": "При чрезмерной искусственности лабораторных условий ослабевает внешняя валидность, позволяющая переносить выводы на реальную жизнь.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_014",
+      "lemma": "yapı geçerliği",
+      "pos": "tamlama",
+      "uz": "konstrukt validligi (o‘lchov vositasi aynan ko‘zlangan tushunchani o‘lchashi)",
+      "ru": "конструктная валидность",
+      "exampleTr": "Geliştirilen tutum ölçeğinin yapı geçerliği, doğrulayıcı faktör analizi kullanılarak ampirik biçimde sınanmıştır.",
+      "exampleUz": "Ishlab chiqilgan munosabat shkalasining konstrukt validligi tasdiqlovchi omil tahlili yordamida empirik sinovdan o‘tkazildi.",
+      "exampleRu": "Конструктная валидность разработанной шкалы установок была эмпирически проверена с помощью конфирматорного факторного анализа.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_015",
+      "lemma": "sahte korelasyon",
+      "pos": "tamlama",
+      "uz": "soxta/tasodifiy korrelyatsiya",
+      "ru": "ложная корреляция",
+      "exampleTr": "İki değişkenin aynı dönemde artması aralarında nedensel bir bağ bulunduğunu kanıtlamaz; çoğu zaman sahte korelasyon söz konusudur.",
+      "exampleUz": "Ikkita o‘zgaruvchining bir davrda o‘sishi ular orasida sababiy bog‘liqlik borligini isbotlamaydi; ko‘pincha bu soxta korrelyatsiya bo‘ladi.",
+      "exampleRu": "Одновременный рост двух переменных не доказывает причинной связи между ними; зачастую имеет место ложная корреляция.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_016",
+      "lemma": "pozitif korelasyon",
+      "pos": "tamlama",
+      "uz": "ijobiy korrelyatsiya (birga o‘sish/kamayish bog‘liqligi)",
+      "ru": "положительная корреляция",
+      "exampleTr": "Düzenli okuma süresi ile sözcük dağarcığı genişliği arasında istatistiksel olarak güçlü bir pozitif korelasyon saptanmıştır.",
+      "exampleUz": "Muntazam mutolaa vaqti bilan lug‘at boyligi kengligi o‘rtasida statistik jihatdan kuchli ijobiy korrelyatsiya aniqlandi.",
+      "exampleRu": "Между регулярным временем чтения и объёмом словарного запаса установлена статистически сильная положительная корреляция.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_017",
+      "lemma": "negatif korelasyon",
+      "pos": "tamlama",
+      "uz": "salbiy korrelyatsiya (teskari yo‘nalishli bog‘liqlik)",
+      "ru": "отрицательная корреляция",
+      "exampleTr": "Yeşil alan yoğunluğu ile yaz aylarındaki ortalama yüzey sıcaklığı arasında belirgin bir negatif korelasyon gözlemlenmektedir.",
+      "exampleUz": "Yashil hududlar zichligi bilan yoz oylaridagi o‘rtacha sirt harorati o‘rtasida yaqqol salbiy korrelyatsiya kuzatilmoqda.",
+      "exampleRu": "Между плотностью зелёных насаждений и средней летней температурой поверхности наблюдается выраженная отрицательная корреляция.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_018",
+      "lemma": "nedensel bağ",
+      "pos": "tamlama",
+      "uz": "sababiy bog‘liqlik",
+      "ru": "причинно-следственная связь",
+      "exampleTr": "Yalnızca kesitsel anket verilerine dayanarak iki toplumsal olgu arasında doğrudan bir nedensel bağ kurmak hatalıdır.",
+      "exampleUz": "Faqat bir martalik kesma so‘rovnoma ma’lumotlariga tayanib ikki ijtimoiy hodisa o‘rtasida bevosita sababiy bog‘liqlik o‘rnatish xatodir.",
+      "exampleRu": "Ошибочно устанавливать прямую причинно-следственную связь между двумя социальными явлениями лишь на основе одномоментного опроса.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_019",
+      "lemma": "nedensel çıkarım",
+      "pos": "tamlama",
+      "uz": "sababiy xulosa chiqarish (causal inference)",
+      "ru": "причинный вывод, каузальная инференция",
+      "exampleTr": "Doğal deney tasarımları, rastgele atamanın mümkün olmadığı sosyal bilimlerde güvenilir nedensel çıkarım yapılmasını kolaylaştırır.",
+      "exampleUz": "Tabiiy tajriba sxemalari tasodifiy taqsimlash imkonsiz bo‘lgan ijtimoiy fanlarda ishonchli sababiy xulosa chiqarishni osonlashtiradi.",
+      "exampleRu": "Дизайны естественных экспериментов облегчают надёжный причинный вывод в социальных науках там, где рандомизация невозможна.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_020",
+      "lemma": "ters nedensellik",
+      "pos": "tamlama",
+      "uz": "teskari sababiylik (sabab va oqibatning o‘rni almashishi)",
+      "ru": "обратная причинность",
+      "exampleTr": "Ekonomik büyümenin mi kurumsal kaliteyi artırdığı yoksa bunun ters nedensellik mi içerdiği hâlâ tartışmalıdır.",
+      "exampleUz": "Iqtisodiy o‘sish institutsional sifatni oshiradimi yoki bu yerda teskari sababiylik bormi — hanuz bahslidir.",
+      "exampleRu": "Повышает ли экономический рост качество институтов или здесь действует обратная причинность — по-прежнему предмет споров.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_021",
+      "lemma": "regresyon analizi",
+      "pos": "tamlama",
+      "uz": "regressiya tahlili",
+      "ru": "регрессионный анализ",
+      "exampleTr": "Çoklu regresyon analizi, beş bağımsız değişkenin öğrencilerin akademik yazma puanlarındaki varyansı ne ölçüde açıkladığını ortaya koydu.",
+      "exampleUz": "Ko‘p o‘zgaruvchili regressiya tahlili beshta mustaqil o‘zgaruvchi talabalarning akademik yozuv ballaridagi tarqoqlikni qay darajada tushuntirishini ko‘rsatdi.",
+      "exampleRu": "Множественный регрессионный анализ показал, в какой мере пять независимых переменных объясняют дисперсию баллов за академическое письмо.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_022",
+      "lemma": "varyans",
+      "pos": "isim",
+      "uz": "dispersiya, varians (qiymatlarning o‘rtachadan tarqoqligi)",
+      "ru": "дисперсия (статистическая)",
+      "exampleTr": "Gruplar arası varyans grup içi varyanstan anlamlı ölçüde yüksek çıktığında müdahalenin etkisi istatistiksel olarak desteklenir.",
+      "exampleUz": "Guruhlararo dispersiya guruh ichidagi dispersiyadan sezilarli darajada yuqori chiqqanda ta’sirning samarasi statistik tasdiqlanadi.",
+      "exampleRu": "Когда межгрупповая дисперсия значимо превышает внутригрупповую, эффект вмешательства получает статистическое подтверждение.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_023",
+      "lemma": "normal dağılım",
+      "pos": "tamlama",
+      "uz": "normal taqsimot",
+      "ru": "нормальное распределение",
+      "exampleTr": "Parametrik testlere geçmeden önce tüm sürekli değişkenlerin normal dağılım varsayımını karşılayıp karşılamadığı kontrol edildi.",
+      "exampleUz": "Parametrik testlarga o‘tishdan avval barcha uzluksiz o‘zgaruvchilar normal taqsimot shartiga javob berish-bermasligi tekshirildi.",
+      "exampleRu": "Перед переходом к параметрическим тестам проверили, соответствуют ли все непрерывные переменные допущению о нормальном распределении.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_024",
+      "lemma": "betimsel istatistik",
+      "pos": "tamlama",
+      "uz": "tavsifiy statistika",
+      "ru": "описательная статистика",
+      "exampleTr": "Bulgular bölümünün ilk tablosunda katılımcıların demografik özelliklerine ilişkin betimsel istatistik değerleri sunulmuştur.",
+      "exampleUz": "Natijalar bo‘limining birinchi jadvalida ishtirokchilarning demografik xususiyatlariga oid tavsifiy statistika ko‘rsatkichlari berilgan.",
+      "exampleRu": "В первой таблице раздела результатов представлены показатели описательной статистики по демографическим характеристикам участников.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_025",
+      "lemma": "çıkarımsal istatistik",
+      "pos": "tamlama",
+      "uz": "xulosaviy (inferensial) statistika",
+      "ru": "инференциальная (выводная) статистика",
+      "exampleTr": "Çıkarımsal istatistik yöntemleri, sınırlı bir örneklemden hareketle ana evren hakkında olasılıksal genellemeler yapmamızı sağlar.",
+      "exampleUz": "Xulosaviy statistika usullari cheklangan tanlanmadan kelib chiqib bosh to‘plam haqida ehtimoliy umumlashtirishlar qilish imkonini beradi.",
+      "exampleRu": "Методы инференциальной статистики позволяют делать вероятностные обобщения о генеральной совокупности на основе ограниченной выборки.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_026",
+      "lemma": "meta analiz",
+      "pos": "tamlama",
+      "uz": "meta-tahlil (ko‘plab mustaqil tadqiqot natijalarini statistik birlashtirish)",
+      "ru": "метаанализ",
+      "exampleTr": "Son on yılda yayımlanan otuz altı deneyi birleştiren meta analiz, erken müdahale programlarının genel etki büyüklüğünü hesapladı.",
+      "exampleUz": "So‘nggi o‘n yilda nashr etilgan o‘ttiz oltita tajribani birlashtirgan meta-tahlil erta aralashuv dasturlarining umumiy ta’sir hajmini hisobladi.",
+      "exampleRu": "Метаанализ, объединивший тридцать шесть экспериментов за последнее десятилетие, вычислил общий размер эффекта программ раннего вмешательства.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_027",
+      "lemma": "sistematik derleme",
+      "pos": "tamlama",
+      "uz": "tizimli sharh (systematic review)",
+      "ru": "систематический обзор",
+      "exampleTr": "Önceden belirlenen dâhil etme ölçütleriyle yürütülen sistematik derleme, araştırmacının kişisel kaynak seçme yanlılığını azaltır.",
+      "exampleUz": "Oldindan belgilangan kiritish mezonlari asosida o‘tkazilgan tizimli sharh tadqiqotchining manba tanlashdagi tarafkashligini kamaytiradi.",
+      "exampleRu": "Систематический обзор, проводимый по заранее заданным критериям включения, снижает субъективную предвзятость отбора источников.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_028",
+      "lemma": "pilot çalışma",
+      "pos": "tamlama",
+      "uz": "sinov (pilot) tadqiqot",
+      "ru": "пилотное исследование",
+      "exampleTr": "Ana saha uygulamasına geçmeden önce otuz katılımcıyla yapılan pilot çalışma, anket yönergelerindeki pürüzleri erkenden ortaya çıkardı.",
+      "exampleUz": "Asosiy dala bosqichiga o‘tishdan avval o‘ttiz nafar ishtirokchi bilan o‘tkazilgan sinov tadqiqoti so‘rovnoma yo‘riqnomalaridagi kamchiliklarni erta aniqladi.",
+      "exampleRu": "Пилотное исследование с тридцатью участниками перед основным полевым этапом заранее выявило недочёты в инструкциях анкеты.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_029",
+      "lemma": "ön test",
+      "pos": "tamlama",
+      "uz": "dastlabki sinov (pre-test)",
+      "ru": "претест, предварительное тестирование",
+      "exampleTr": "Eğitim programının başlangıcında uygulanan ön test, deney ve kontrol gruplarının başlangıç bilgi düzeylerinin denk olduğunu gösterdi.",
+      "exampleUz": "O‘quv dasturi boshida o‘tkazilgan dastlabki sinov tajriba va nazorat guruhlarining boshlang‘ich bilim darajasi teng ekanini ko‘rsatdi.",
+      "exampleRu": "Претест, проведённый в начале учебной программы, показал равенство исходного уровня знаний экспериментальной и контрольной групп.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_030",
+      "lemma": "son test",
+      "pos": "tamlama",
+      "uz": "yakuniy sinov (post-test)",
+      "ru": "посттест, итоговое тестирование",
+      "exampleTr": "Sekiz haftalık uygulamanın bitiminde yapılan son test puanları, deney grubunda anlamlı bir ilerleme kaydedildiğini doğruladı.",
+      "exampleUz": "Sakkiz haftalik mashg‘ulot yakunida olingan yakuniy sinov ballari tajriba guruhida sezilarli o‘sish qayd etilganini tasdiqladi.",
+      "exampleRu": "Баллы посттеста по окончании восьминедельного курса подтвердили значимый прогресс в экспериментальной группе.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_031",
+      "lemma": "veri çeşitlemesi",
+      "pos": "tamlama",
+      "uz": "ma’lumot triangulyatsiyasi (bir necha usul bilan tekshirish)",
+      "ru": "триангуляция данных",
+      "exampleTr": "Gözlem notlarını, anket sonuçlarını ve resmî kayıtları birlikte değerlendiren veri çeşitlemesi bulguların inandırıcılığını artırır.",
+      "exampleUz": "Kuzatuv qaydlarini, so‘rovnoma natijalarini va rasmiy hujjatlarni birgalikda baholovchi ma’lumot triangulyatsiyasi xulosalar ishonchliligini oshiradi.",
+      "exampleRu": "Триангуляция данных, объединяющая заметки наблюдений, итоги опросов и официальные записи, повышает убедительность выводов.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_032",
+      "lemma": "derinlemesine görüşme",
+      "pos": "tamlama",
+      "uz": "chuqurlashtirilgan intervyu",
+      "ru": "глубинное интервью",
+      "exampleTr": "Yarı yapılandırılmış derinlemesine görüşme tekniği, katılımcıların karar alma motivasyonlarını kendi sözcükleriyle aktarmasını sağladı.",
+      "exampleUz": "Yarim tuzilmali chuqurlashtirilgan intervyu usuli ishtirokchilarga qaror qabul qilish motivlarini o‘z so‘zlari bilan bayon etish imkonini berdi.",
+      "exampleRu": "Полуструктурированное глубинное интервью позволило участникам своими словами раскрыть мотивы принятия решений.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_033",
+      "lemma": "odak grup görüşmesi",
+      "pos": "tamlama",
+      "uz": "fokus-guruh suhbati",
+      "ru": "фокус-групповое интервью",
+      "exampleTr": "Sekiz öğretmenle yapılan odak grup görüşmesi, yeni değerlendirme sistemine ilişkin ortak endişelerin etkileşim içinde ortaya çıkmasını sağladı.",
+      "exampleUz": "Sakkiz nafar o‘qituvchi bilan o‘tkazilgan fokus-guruh suhbati yangi baholash tizimiga oid umumiy xavotirlarning jonli muloqotda yuzaga chiqishiga yordam berdi.",
+      "exampleRu": "Фокус-групповое интервью с восемью преподавателями позволило в ходе живого взаимодействия выявить общие опасения по поводу новой системы оценивания.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_034",
+      "lemma": "içerik analizi",
+      "pos": "tamlama",
+      "uz": "kontent tahlili",
+      "ru": "контент-анализ",
+      "exampleTr": "Beş yıllık gazete arşivine uygulanan içerik analizi, çevre haberlerinin çerçevelenmesindeki tematik dönüşümü sayısallaştırdı.",
+      "exampleUz": "Besh yillik gazeta arxiviga qo‘llangan kontent tahlili ekologiya yangiliklarini yoritishdagi tematik o‘zgarishni raqamlashtirdi.",
+      "exampleRu": "Контент-анализ пятилетнего газетного архива количественно отразил тематический сдвиг в подаче экологических новостей.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_035",
+      "lemma": "tematik analiz",
+      "pos": "tamlama",
+      "uz": "tematik tahlil",
+      "ru": "тематический анализ",
+      "exampleTr": "Deşifre edilen görüşme metinleri üzerinde yürütülen tematik analiz sonucunda dört ana örüntü ve dokuz alt kategori belirlendi.",
+      "exampleUz": "Matnga o‘girilgan intervyu yozuvlari ustida o‘tkazilgan tematik tahlil natijasida to‘rtta asosiy mavzu va to‘qqizta kichik toifa aniqlandi.",
+      "exampleRu": "В результате тематического анализа расшифрованных интервью были выделены четыре основные темы и девять подкатегорий.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_036",
+      "lemma": "gözlemsel çalışma",
+      "pos": "tamlama",
+      "uz": "kuzatuv tadqiqoti (aralashuvsiz tadqiqot)",
+      "ru": "наблюдательное (обсервационное) исследование",
+      "exampleTr": "Etik nedenlerle deneysel müdahale yapılamayan tıbbi konularda geniş kapsamlı bir gözlemsel çalışma değerli ipuçları sunar.",
+      "exampleUz": "Axloqiy sabablarga ko‘ra tajribaviy aralashuv mumkin bo‘lmagan tibbiy mavzularda keng ko‘lamli kuzatuv tadqiqoti qimmatli ma’lumotlar beradi.",
+      "exampleRu": "В медицинских темах, где экспериментальное вмешательство невозможно по этическим причинам, масштабное наблюдательное исследование даёт ценные ориентиры.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_037",
+      "lemma": "yanlışlanabilirlik",
+      "pos": "isim",
+      "uz": "rad etila olishlik, falsifikatsiyalanuvchanlik",
+      "ru": "фальсифицируемость, опровержимость",
+      "exampleTr": "Bilim felsefesinde yanlışlanabilirlik ölçütü, bilimsel bir kuramın deneyle çürütülebilecek açık öngörüler üretmesini gerektirir.",
+      "exampleUz": "Fan falsafasida rad etila olishlik mezoni ilmiy nazariyaning tajriba orqali inkor etilishi mumkin bo‘lgan aniq bashoratlar berishini talab qiladi.",
+      "exampleRu": "В философии науки критерий фальсифицируемости требует, чтобы научная теория делала чёткие предсказания, которые в принципе можно опровергнуть опытом.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_038",
+      "lemma": "genellenebilirlik",
+      "pos": "isim",
+      "uz": "umumlashtiriluvchanlik",
+      "ru": "обобщаемость, репрезентативность выводов",
+      "exampleTr": "Örneklemin yalnızca gönüllü lisans öğrencilerinden oluşması, çalışmanın daha geniş nüfusa genellenebilirlik düzeyini sınırlandırmaktadır.",
+      "exampleUz": "Tanlanmaning faqat ko‘ngilli bakalavr talabalaridan tuzilgani tadqiqot natijalarini kengroq aholiga umumlashtirish darajasini cheklaydi.",
+      "exampleRu": "Тот факт, что выборка состояла только из добровольцев-бакалавров, ограничивает обобщаемость результатов на более широкую популяцию.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_039",
+      "lemma": "ölçülebilirlik",
+      "pos": "isim",
+      "uz": "o‘lchanuvchanlik",
+      "ru": "измеримость",
+      "exampleTr": "Soyut bir kavramın ampirik araştırmaya konu olabilmesi için somut göstergeler üzerinden ölçülebilirlik kazanması şarttır.",
+      "exampleUz": "Mavhum tushuncha empirik tadqiqot obyektiga aylanishi uchun aniq ko‘rsatkichlar orqali o‘lchanuvchanlikka ega bo‘lishi shart.",
+      "exampleRu": "Чтобы абстрактное понятие стало предметом эмпирического исследования, оно должно обрести измеримость через конкретные индикаторы.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_040",
+      "lemma": "işlemsel tanım",
+      "pos": "tamlama",
+      "uz": "operatsional ta’rif (o‘zgaruvchini qanday o‘lchash qoidasi)",
+      "ru": "операциональное определение",
+      "exampleTr": "Araştırmacılar, eleştirel düşünme becerisi için net bir işlemsel tanım oluşturarak puanlama ölçütlerini standartlaştırdılar.",
+      "exampleUz": "Tadqiqotchilar tanqidiy fikrlash ko‘nikmasi uchun aniq operatsional ta’rif tuzib baholash mezonlarini standartlashtirdilar.",
+      "exampleRu": "Исследователи сформулировали чёткое операциональное определение критического мышления и стандартизировали критерии оценки.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_041",
+      "lemma": "kuramsal temel",
+      "pos": "tamlama",
+      "uz": "nazariy asos",
+      "ru": "теоретическая основа",
+      "exampleTr": "Sağlam bir kuramsal temel üzerine inşa edilmeyen veri yığınları anlamlı bir bilimsel açıklamaya dönüşemez.",
+      "exampleUz": "Mustahkam nazariy asosga qurilmagan ma’lumotlar to‘plami mazmunli ilmiy izohga aylana olmaydi.",
+      "exampleRu": "Массивы данных, не опирающиеся на прочную теоретическую основу, не могут превратиться в осмысленное научное объяснение.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_042",
+      "lemma": "araştırma protokolü",
+      "pos": "tamlama",
+      "uz": "tadqiqot bayonnomasi/protokoli",
+      "ru": "протокол исследования",
+      "exampleTr": "Veri toplama başlamadan önce açık bir platformda kaydedilen araştırma protokolü, seçici raporlama riskini ortadan kaldırır.",
+      "exampleUz": "Ma’lumot yig‘ishdan avval ochiq platformada ro‘yxatga olingan tadqiqot protokoli tanlab hisobot berish xavfini bartaraf etadi.",
+      "exampleRu": "Протокол исследования, зарегистрированный на открытой платформе до начала сбора данных, устраняет риск выборочной отчётности.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_043",
+      "lemma": "sınamak",
+      "pos": "fiil",
+      "uz": "sinab ko‘rmoq, gipotezani tekshirmoq",
+      "ru": "проверять (гипотезу), испытывать",
+      "exampleTr": "Kurulan yapısal eşitlik modeli, üç farklı ülkeden toplanan boylamsal verilerle ayrı ayrı sınanmıştır.",
+      "exampleUz": "Tuzilgan strukturaviy tenglama modeli uchta turli mamlakatdan yig‘ilgan uzoq muddatli ma’lumotlar bilan alohida sinovdan o‘tkazildi.",
+      "exampleRu": "Построенная модель структурных уравнений была отдельно проверена на лонгитюдных данных из трёх разных стран.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_044",
+      "lemma": "doğrulanmak",
+      "pos": "fiil",
+      "uz": "tasdiqlanmoq, isbotini topmoq",
+      "ru": "подтверждаться, верифицироваться",
+      "exampleTr": "İlk deneyde gözlemlenen olumlu etki, bağımsız bir araştırma ekibinin gerçekleştirdiği tekrar çalışmasında da doğrulanmıştır.",
+      "exampleUz": "Birinchi tajribada kuzatilgan ijobiy ta’sir mustaqil tadqiqot guruhi o‘tkazgan takroriy tadqiqotda ham tasdiqlandi.",
+      "exampleRu": "Положительный эффект, наблюдавшийся в первом эксперименте, подтвердился и в репликационном исследовании независимой группы.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_045",
+      "lemma": "yanlışlamak",
+      "pos": "fiil",
+      "uz": "rad etmoq, falsifikatsiya qilmoq",
+      "ru": "опровергать, фальсифицировать",
+      "exampleTr": "Yeni uydu ölçümleri, bölgedeki kuraklığın yalnızca mevsimsel döngülerden kaynaklandığı varsayımını kesin biçimde yanlışladı.",
+      "exampleUz": "Yangi sun’iy yo‘ldosh o‘lchovlari mintaqadagi qurg‘oqchilik faqat mavsumiy davrlardan kelib chiqadi degan farazni qat’iy rad etdi.",
+      "exampleRu": "Новые спутниковые измерения однозначно опровергли предположение о том, что засуха в регионе вызвана лишь сезонными циклами.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_046",
+      "lemma": "yordamak",
+      "pos": "fiil",
+      "uz": "prognoz qilmoq, statistik jihatdan bashoratlamoq",
+      "ru": "предсказывать, прогнозировать (в статистической модели)",
+      "exampleTr": "Lisedeki okuduğunu anlama başarısı, üniversite birinci sınıftaki akademik uyumu anlamlı düzeyde yordamaktadır.",
+      "exampleUz": "Litseydagi o‘qib tushunish natijasi universitet birinchi kursidagi akademik moslashuvni sezilarli darajada bashoratlaydi.",
+      "exampleRu": "Успеваемость по пониманию прочитанного в старшей школе статистически значимо предсказывает академическую адаптацию на первом курсе вуза.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_047",
+      "lemma": "yordayıcı",
+      "pos": "sıfat",
+      "uz": "bashoratlovchi, prediktor",
+      "ru": "предиктивный, прогностический (переменная-предиктор)",
+      "exampleTr": "Analizde öz düzenleme becerisi, çevrim içi ders tamamlama oranının en güçlü yordayıcı değişkeni olarak öne çıktı.",
+      "exampleUz": "Tahlilda o‘zini boshqarish ko‘nikmasi onlayn darslarni yakunlash ko‘rsatkichining eng kuchli bashoratlovchi o‘zgaruvchisi sifatida ajralib turdi.",
+      "exampleRu": "В ходе анализа навык саморегуляции выделился как самый сильный предикторный фактор завершения онлайн-курсов.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_048",
+      "lemma": "tetikleyici etken",
+      "pos": "tamlama",
+      "uz": "qo‘zg‘atuvchi/turtki beruvchi omil",
+      "ru": "триггерный (пусковой) фактор",
+      "exampleTr": "Hızlı kira artışı tek neden olmasa da genç nüfusun merkezden taşınmasında temel tetikleyici etken işlevi görmüştür.",
+      "exampleUz": "Ijara narxining tez oshishi yagona sabab bo‘lmasa-da, yosh aholining markazdan ko‘chishida asosiy turtki beruvchi omil bo‘ldi.",
+      "exampleRu": "Хотя стремительный рост аренды не единственная причина, он выступил основным пусковым фактором оттока молодёжи из центра.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_049",
+      "lemma": "belirleyici rol oynamak",
+      "pos": "fiil",
+      "uz": "hal qiluvchi rol o‘ynamoq",
+      "ru": "играть определяющую роль",
+      "exampleTr": "Kurumsal destek mekanizmaları, genç bilim insanlarının uzun soluklu projelere yönelmesinde belirleyici rol oynamaktadır.",
+      "exampleUz": "Institutsional qo‘llab-quvvatlash mexanizmlari yosh olimlarning uzoq muddatli loyihalarga yo‘nalishida hal qiluvchi rol o‘ynaydi.",
+      "exampleRu": "Институциональные механизмы поддержки играют определяющую роль в том, что молодые учёные берутся за долгосрочные проекты.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_10_050",
+      "lemma": "katalizör işlevi görmek",
+      "pos": "fiil",
+      "uz": "katalizator vazifasini bajarmoq (jarayonni tezlashtirmoq)",
+      "ru": "выступать катализатором, ускорять процесс",
+      "exampleTr": "Açık veri politikaları, farklı üniversiteler arasındaki disiplinler arası iş birliklerinin hızlanmasında katalizör işlevi görmektedir.",
+      "exampleUz": "Ochiq ma’lumotlar siyosati turli universitetlar o‘rtasidagi fanlararo hamkorlik tezlashishida katalizator vazifasini bajarmoqda.",
+      "exampleRu": "Политика открытых данных выступает катализатором ускорения междисциплинарного сотрудничества между университетами.",
+      "topic": "Ilmiy tadqiqot leksikasi, metodologiya va sabab-korrelyatsiya kollokatsiyalari",
+      "cefrLevel": "C1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_c1_10_1",
+      "front": "Araştırma deseni",
+      "ipa": "[a-raş-tır-MA de-se-ni]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Tadqiqot dizayni / metodologik sxemasi",
+      "backRu": "Дизайн исследования, исследовательский план",
+      "example": "Araştırma sorusunun niteliğine uygun bir araştırma deseni seçilmeden sağlıklı veri toplanamaz.",
+      "exampleUz": "Tadqiqot savolining tabiatiga mos tadqiqot dizayni tanlanmasdan ishonchli ma’lumot yig‘ib bo‘lmaydi.",
+      "exampleRu": "Без выбора дизайна исследования, соответствующего природе исследовательского вопроса, невозможно собрать надёжные данные."
+    },
+    {
+      "id": "fc_tr_c1_10_2",
+      "front": "Seçkisiz atama",
+      "ipa": "[seç-ki-SİZ a-ta-MA]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Tasodifiy taqsimlash (randomizatsiya)",
+      "backRu": "Случайное распределение, рандомизация",
+      "example": "Katılımcıların deney ve kontrol gruplarına seçkisiz atama ile yerleştirilmesi, yanlılık riskini en aza indirir.",
+      "exampleUz": "Ishtirokchilarni tajriba va nazorat guruhlariga tasodifiy taqsimlash bilan joylashtirish tarafkashlik xavfini minimal darajaga tushiradi.",
+      "exampleRu": "Случайное распределение участников по экспериментальной и контрольной группам сводит к минимуму риск смещения."
+    },
+    {
+      "id": "fc_tr_c1_10_3",
+      "front": "Karıştırıcı değişken",
+      "ipa": "[ka-rış-tı-rı-CI de-yiş-KEN]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Chalg‘ituvchi o‘zgaruvchi (har ikki ko‘rsatkichga ta’sir etuvchi yashirin omil)",
+      "backRu": "Смешивающая (вмешивающаяся) переменная",
+      "example": "Aile gelir düzeyi kontrol edilmediğinde, bu karıştırıcı değişken iki değişken arasında sahte bir ilişki yaratabilir.",
+      "exampleUz": "Oila daromadi nazorat qilinmaganda bu chalg‘ituvchi o‘zgaruvchi ikki ko‘rsatkich o‘rtasida soxta bog‘liqlik yaratishi mumkin.",
+      "exampleRu": "Если уровень дохода семьи не контролируется, эта смешивающая переменная способна создать ложную связь между показателями."
+    },
+    {
+      "id": "fc_tr_c1_10_4",
+      "front": "Sahte korelasyon",
+      "ipa": "[sah-TE ko-re-las-YON]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Soxta / tasodifiy korrelyatsiya (aslida sababiy bog‘liq bo‘lmagan moslik)",
+      "backRu": "Ложная корреляция",
+      "example": "İki zaman serisinin aynı dönemde yükselmesi, ortada gerçek bir nedensel bağ değil yalnızca sahte korelasyon bulunduğunu gösterebilir.",
+      "exampleUz": "Ikki vaqt qatorining bir davrda ko‘tarilishi haqiqiy sababiy bog‘liqlik emas, balki shunchaki soxta korrelyatsiya mavjudligini ko‘rsatishi mumkin.",
+      "exampleRu": "Синхронный рост двух временных рядов может свидетельствовать не о реальной причинной связи, а лишь о ложной корреляции."
+    },
+    {
+      "id": "fc_tr_c1_10_5",
+      "front": "Ters nedensellik",
+      "ipa": "[ters ne-den-sel-LİK]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Teskari sababiylik (sabab bilan oqibatning o‘rni almashib qolishi)",
+      "backRu": "Обратная причинность",
+      "example": "Klinik araştırmalarda ters nedensellik olasılığı dışlanmadıkça hangi etkenin neden, hangisinin sonuç olduğu kesinleştirilemez.",
+      "exampleUz": "Klinik tadqiqotlarda teskari sababiylik ehtimoli istisno qilinmaguncha qaysi omil sabab va qaysisi oqibat ekanini aniqlab bo‘lmaydi.",
+      "exampleRu": "В клинических исследованиях без исключения обратной причинности нельзя точно установить, какой фактор является причиной, а какой следствием."
+    },
+    {
+      "id": "fc_tr_c1_10_6",
+      "front": "İç geçerlik",
+      "ipa": "[iç ge-çer-LİK]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Ichki validlik (tajribadagi o‘zgarish chindan ham aralashuv natijasi ekaniga ishonchlilik)",
+      "backRu": "Внутренняя валидность",
+      "example": "Ön test ve son test ölçümleriyle desteklenen kontrollü bir deney, araştırmanın iç geçerlik düzeyini güçlendirir.",
+      "exampleUz": "Dastlabki va yakuniy sinov o‘lchovlari bilan mustahkamlangan nazoratli tajriba tadqiqotning ichki validlik darajasini kuchaytiradi.",
+      "exampleRu": "Контролируемый эксперимент с претестом и посттестом укрепляет внутреннюю валидность исследования."
+    },
+    {
+      "id": "fc_tr_c1_10_7",
+      "front": "Yanlışlanabilirlik",
+      "ipa": "[yan-lış-la-na-bi-lir-LİK]",
+      "partOfSpeech": "isim",
+      "backUz": "Rad etila olishlik, falsifikatsiyalanuvchanlik",
+      "backRu": "Фальсифицируемость, опровержимость",
+      "example": "Bilimsel kuramları dogmatik varsayımlardan ayıran en temel ölçüt, deneysel bulgularla sınanabilen yanlışlanabilirlik özelliğidir.",
+      "exampleUz": "Ilmiy nazariyalarni dogmatik taxminlardan ajratuvchi eng asosiy mezon tajriba natijalari bilan sinab ko‘riladigan falsifikatsiyalanuvchanlik xususiyatidir.",
+      "exampleRu": "Главный критерий, отличающий научные теории от догматических предположений, — фальсифицируемость, проверяемая эмпирическими данными."
+    },
+    {
+      "id": "fc_tr_c1_10_8",
+      "front": "Yordamak",
+      "ipa": "[yor-da-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Statistik model orqali prognoz qilmoq, bashoratlamoq",
+      "backRu": "Предсказывать, прогнозировать (в статистической модели)",
+      "example": "Regresyon analizi sonuçları, düzenli okuma alışkanlığının akademik yazma başarısını anlamlı biçimde yordadığını göstermektedir.",
+      "exampleUz": "Regressiya tahlili natijalari muntazam mutolaa odati akademik yozish muvaffaqiyatini sezilarli darajada bashoratlashini ko‘rsatmoqda.",
+      "exampleRu": "Результаты регрессионного анализа показывают, что регулярная привычка к чтению статистически значимо предсказывает успехи в академическом письме."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_c1_10_m1",
+      "skillDomain": "vocab",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Araştırmacı: İstatistik modelimizde düzenli spor yapmanın uyku kalitesini artırdığını gördük; ancak bu etkinin yalnızca genç yetişkinlerde çok güçlü olduğu, ileri yaş grubunda ise belirgin biçimde zayıfladığı ortaya çıktı. Yaş değişkenini raporda nasıl adlandırmalıyız?",
+        "Danışman: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Metodologiya maslahatchisining «aracı değişken» va «düzenleyici değişken» farqini aniq ko‘rsatuvchi javobini tanlang:",
+      "textRu": "Выберите ответ научного руководителя, точно разграничивающий «aracı değişken» и «düzenleyici değişken»:",
+      "options": [
+        "Yaş değişkeni burada sporun uyku kalitesine olan etkisinin şiddetini değiştirdiği için bir düzenleyici değişken niteliğindedir; oysaki sporun uyku üzerindeki etkisini aktaran stres azalması gibi bir iç mekanizma olsaydı onu aracı değişken olarak tanımlardık.",
+        "Yaş değişkeni kesinlikle bir sahte korelasyon olarak raporlanmalıdır; çünkü iki grup arasında yaş farkı varsa regresyon analizi yapılamaz.",
+        "Yaş değişkeni spor ile uyku arasındaki mekanizmayı yaratan aracı değişkendir; çünkü spor yapmak katılımcıların yaşını doğrudan değiştirmektedir.",
+        "Bu durumda yaş değişkeni bir sıfır hipotezidir ve raporda yalnızca betimsel istatistik olarak bırakılıp sınanmamalıdır."
+      ],
+      "correctIndex": 0,
+      "explanation": "Ta’sirning kuchi yoki yo‘nalishini guruhlarga qarab o‘zgartiruvchi omil — «düzenleyici değişken» (moderator); ta’sir mexanizmini uzatuvchi ichki bo‘g‘in (masalan, stressning kamayishi) esa «aracı değişken» (mediator) dir.",
+      "explanationRu": "Переменная, меняющая силу или направление эффекта в разных подгруппах, — модератор («düzenleyici değişken»), а промежуточный механизм передачи эффекта — медиатор («aracı değişken»).",
+      "explanations": [
+        "To‘g‘ri! Yosh ta’sir kuchini o‘zgartirgani uchun «düzenleyici değişken», ta’sir mexanizmi (stress kamayishi) esa «aracı değişken» bo‘ladi.",
+        "Guruhlararo ta’sir kuchi farqlanishi soxta korrelyatsiya emas, aynan moderatsiya (interaksiya) effektidir.",
+        "Sport bilan shug‘ullanish ishtirokchining yoshini o‘zgartirmaydi, shuning uchun yosh mediator («aracı değişken») bo‘la olmaydi.",
+        "Yosh — o‘zgaruvchi, «sıfır hipotezi» emas."
+      ]
+    },
+    {
+      "id": "q_tr_c1_10_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "hard",
+      "text": "Ilmiy tadqiqot metodologiyasiga oid har bir turkcha atamani uning aniq izohi bilan juftlang:",
+      "textRu": "Сопоставьте каждый методологический термин с его точным определением:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "tabakalı örnekleme",
+          "right": "Aholini muayyan qatlamlarga (yosh, hudud, daromad) bo‘lib, har bir qatlamdan mutanosib tanlanma olish"
+        },
+        {
+          "id": "p2",
+          "left": "veri çeşitlemesi",
+          "right": "Xulosalar ishonchliligini oshirish uchun miqdoriy va sifatli bir necha manba hamda usulni birgalikda qo‘llash"
+        },
+        {
+          "id": "p3",
+          "left": "işlemsel tanım",
+          "right": "Abstrakt tushunchani tadqiqotda qanday aniq ko‘rsatkich va o‘lchov birligi bilan o‘lchash qoidasi"
+        },
+        {
+          "id": "p4",
+          "left": "meta analiz",
+          "right": "Bitta mavzudagi ko‘plab mustaqil tadqiqotlarning miqdoriy natijalarini statistik usulda birlashtirib umumlashtirish"
+        }
+      ],
+      "explanation": "«Tabakalı örnekleme» = stratifikatsiyalangan tanlanma, «veri çeşitlemesi» = triangulyatsiya, «işlemsel tanım» = operatsional ta’rif, «meta analiz» = mustaqil tadqiqotlar natijalarini statistik birlashtirish.",
+      "explanationRu": "«Tabakalı örnekleme» = стратифицированная выборка, «veri çeşitlemesi» = триангуляция данных, «işlemsel tanım» = операциональное определение, «meta analiz» = метаанализ."
+    },
+    {
+      "id": "q_tr_c1_10_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "«Çevrim içi eğitim platformlarının yaygınlaşması bu dönüşümü tek başına başlatmamış; ancak hâlihazırda var olan erişim eğilimini hızlandırarak ___ .» — Bo‘shliqqa ma’no va C1 kollokatsiya jihatidan eng aniq tushadigan ibora qaysi?",
+      "textRu": "Какая коллокация C1 точнее всего заполняет пропуск в значении «не запустило само по себе, но ускорило уже существующую тенденцию»?",
+      "options": [
+        "katalizör işlevi görmüştür",
+        "sahte korelasyon kurmuştur",
+        "ters nedensellik doğurmuştur",
+        "betimsel istatistik sunmuştur"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jarayonni o‘zi boshlamasdan, mavjud tendensiyani tezlashtiruvchi omil uchun eng aniq ilmiy kollokatsiya — «katalizör işlevi görmek» (katalizator vazifasini bajarmoq).",
+      "explanationRu": "Для фактора, который не является первопричиной, но ускоряет уже идущий процесс, точная турецкая коллокация — «katalizör işlevi görmek».",
+      "explanations": [
+        "To‘g‘ri! «Hızlandırarak katalizör işlevi görmüştür» — C1 akademik uslubiga xos mukammal kollokatsiya.",
+        "«Sahte korelasyon» tasodifiy statistik moslik bo‘lib, jarayonni tezlashtirish ma’nosini bermaydi.",
+        "«Ters nedensellik» sabab va oqibatning o‘rni almashishi demakdir.",
+        "«Betimsel istatistik» o‘rtacha va foizlarni tavsiflash bo‘lib, bu kontekstga mos emas."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_c1_10_reinf",
+    "skillDomain": "vocab",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Mustahkamlash: Bir hisobotda «Shaharda qancha ko‘p shifoxona bo‘lsa, bemorlar soni ham shuncha yuqori; demak, yangi shifoxonalar kasallikni ko‘paytiryapti» degan xulosa berilgan. Ushbu xato qaysi metodologik atamalar bilan eng aniq tashxislanadi?",
+    "textRu": "Закрепление: в отчёте сделан вывод «Чем больше больниц в городе, тем больше пациентов, значит, больницы вызывают болезни». Какими методологическими терминами точнее всего диагностировать эту ошибку?",
+    "options": [
+      "Teskari sababiylik («ters nedensellik») va aholi zichligi kabi chalg‘ituvchi o‘zgaruvchini («karıştırıcı değişken») e’tiborsiz qoldirish",
+      "Tajriba guruhiga «seçkisiz atama» qo‘llash natijasida yuzaga kelgan yuqori «iç geçerlik»",
+      "Chuqurlashtirilgan intervyular orqali «veri çeşitlemesi» va «tematik analiz» o‘tkazish",
+      "Tadqiqotda «pilot çalışma» o‘tkazilib, o‘lchov vositasining «yapı geçerliği» oshirilishi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Shifoxonalar kasallikni keltirib chiqarmaydi; aksincha aholi ko‘p va davolanishga ehtiyoj yuqori shaharlarda ko‘proq shifoxona quriladi (`ters nedensellik`) hamda aholi soni/zichligi umumiy `karıştırıcı değişken` vazifasini bajaradi.",
+    "explanationRu": "Больницы не вызывают болезни: наоборот, их строят там, где велик спрос на лечение («ters nedensellik»), а численность населения выступает общей смешивающей переменной («karıştırıcı değişken»).",
+    "explanations": [
+      "To‘g‘ri! Bu holat ham «ters nedensellik» (ehtiyoj tufayli shifoxona quriladi), ham «karıştırıcı değişken» (aholi soni) ning klassik namunasidir.",
+      "Bu vaziyatda hech qanday randomizatsiyalashgan tajriba (`seçkisiz atama`) mavjud emas.",
+      "«Veri çeşitlemesi» va «tematik analiz» sifatli-aralash tadqiqot usullari bo‘lib, bu mantiqiy xatoning nomi emas.",
+      "«Pilot çalışma» va «yapı geçerliği» o‘lchov asbobini sinashga tegishli."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "gözlemlemek",
+      "turkishMeaningUz": "ilmiy kuzatmoq, kuzatuv olib bormoq («gözlemsel çalışma»)",
+      "turkishMeaningRu": "наблюдать, вести научное наблюдение",
+      "uzbekLookalike": "ko‘zlamoq",
+      "uzbekMeaning": "maqsad qilmoq, niyat qilmoq (TR: amaçlamak / hedeflemek)",
+      "exampleTr": "Bu gözlemsel çalışma, öğrencilerin doğal sınıf ortamındaki okuma davranışlarını müdahalesiz biçimde gözlemlemektedir."
+    },
+    {
+      "turkish": "vaka",
+      "turkishMeaningUz": "keys, tibbiy/huquqiy/ijtimoiy alohida holat («vaka çalışması»)",
+      "turkishMeaningRu": "кейс, клинический, правовой или социологический случай",
+      "uzbekLookalike": "voqea",
+      "uzbekMeaning": "kundalik hodisa, sarguzasht (TR: olay)",
+      "exampleTr": "Araştırmacı, tekil bir vaka çalışması üzerinden kent içi eğitim eşitsizliğini derinlemesine incelemiştir."
+    }
+  ],
+  "coversAuditGaps": [
+    "C1 research methodology, statistical reasoning, and experimental vs observational design vocabulary (araştırma deseni, seçkisiz atama, tabakalı/amaçlı örnekleme, iç/dış/yapı geçerliği, veri çeşitlemesi, yanlışlanabilirlik)",
+    "High-register causation vs correlation collocations (sahte korelasyon, karıştırıcı/aracı/düzenleyici değişken, ters nedensellik, sıfır hipotezini sınamak, yordamak, katalizör işlevi görmek)"
+  ],
+  "culturalNoteUz": "Turkiya universitetlari va TÜBİTAK ilmiy grant loyihalarida metodologiya bo‘limida sof turkcha atamalardan foydalanish («literatür» yonida «alan yazın», «randomizasyon» o‘rniga «seçkisiz atama», «triangülasyon» o‘rniga «veri çeşitlemesi», «tahmin etmek» o‘rniga «yordamak») yuqori akademik savodxonlik belgisi sifatida qadrlanadi.",
+  "culturalNoteRu": "В турецких университетах и грантовых заявках TÜBİTAK владение аутентичными турецкими методологическими терминами («alan yazın», «seçkisiz atama», «veri çeşitlemesi», «yordamak», «yanlışlanabilirlik») наряду с международными эквивалентами считается признаком высокой академической культуры.",
+  "reviewStatus": "published"
+}

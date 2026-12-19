@@ -1,0 +1,1303 @@
+{
+  "id": "lesson_tr_c1_11",
+  "skillId": "skill_tr_writing",
+  "skillDomain": "writing",
+  "cefrLevel": "C1",
+  "estimatedMinutes": 32,
+  "episodeTitle": "11-qism · Nashr etikasi ustaxonasi: tuzilmaviy referat, sintez va iqtibos intizomi",
+  "title": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+  "titleRu": "Академический реферат (özet), синтез литературы и этика цитирования (200+ слов)",
+  "summary": "200+ so‘zlik tuzilmaviy referat (yapılandırılmış özet, özetçe, genişletilmiş özet) va tanqidiy adabiyotlar sintezi yozish: sentezlemek, harmanlamak, derleme makale, tematik sınıflandırma, örtüşen/ayrışan bulgular, literatür/kuramsal boşluk; iqtibos va nashr etikasi (aktarım fiili, açımlama, birincil/ikincil kaynak, blok alıntı, künye, kaynakça biçemi, yamalı intihal, öz intihal, aşırma, dilimleme, uydurma veri, çarpıtma, haksız/hayalet yazarlık, çıkar çatışması, çift kör hakemlik, geri çekme) hamda «aşırma ≠ oshirish» va «dizin ≠ tizim» tuzoqlari.",
+  "summaryRu": "Написание структурированных аннотаций (200+ слов) и критического синтеза литературы: yapılandırılmış özet, özetçe, genişletilmiş özet, sentezlemek, harmanlamak, derleme makale, tematik sınıflandırma, örtüşen/ayrışan bulgular, literatür boşluğu; этика цитирования и публикаций (aktarım fiili, açımlama, yamalı/öz intihal, aşırma, dilimleme, çıkar çatışması, çift kör hakemlik, geri çekme) и ложные друзья.",
+  "canDoUz": "200+ so‘zlik tuzilmaviy akademik referat va tanqidiy adabiyotlar sintezi yoza olaman, birlamchi manbalarni to‘g‘ri «aktarım fiili» va «açımlama» bilan uyg‘unlashtirib, «yamalı intihal», «dilimleme» va boshqa nashr etikasi buzilishlaridan xoli ilmiy matn yarata olaman.",
+  "canDoRu": "Могу написать структурированный академический реферат и критический синтез литературы объёмом 200+ слов, корректно применять глаголы цитирования (aktarım fiili) и перефразирование (açımlama), избегая мозаичного плагиата, дробления публикаций и других нарушений публикационной этики.",
+  "sceneVisualId": "scene_library_research",
+  "sceneVisualAltUz": "Universitet kutubxonasidagi ilmiy yozuv ustaxonasida jurnal bosh muharriri, etika qo‘mitasi a’zosi va tadqiqotchilar maqola referati hamda antiplagiat hisobotini tahlil qilmoqda.",
+  "sceneVisualAltRu": "На семинаре по академическому письму в университетской библиотеке главный редактор журнала, член этического комитета и исследователи разбирают аннотацию статьи и отчёт о заимствованиях.",
+  "hookUz": "Ilmiy jurnalga maqola yuborganingizda taqrizchilar birinchi bo‘lib nimaga qaraydi? Tuzilmaviy referatga («yapılandırılmış özet»), adabiyotlar ro‘yxatga emas, haqiqiy sintezga aylantirilganiga («sentezlemek / harmanlamak») va «benzerlik raporu» ortidagi nashr etikasiga! Past o‘xshashlik foizi ham «yamalı intihal» yoki «dilimleme» ni yashira olmaydi. Bugun Prof. Dr. Nazan, Editör Emre, Ceren va Alper bilan haqiqiy tahririyat ustaxonasida C1 akademik yozuv sirlarini o‘zlashtiramiz!",
+  "hookRu": "На что рецензенты научного журнала смотрят в первую очередь? На структурированную аннотацию («yapılandırılmış özet»), на критический синтез источников вместо механического перечисления и на публикационную этику за отчётом о совпадениях («benzerlik raporu»). Низкий процент совпадений сам по себе не спасает от мозаичного плагиата или «нарезки салями». Сегодня вместе с проф. Назан, редактором Эмре, Джерен и Альпером разберём стандарты академического письма C1!",
+  "dialogueAudioId": "audio_tr_c1_11",
+  "dialogueLines": [
+    {
+      "speaker": "Nazan",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Hoş geldiniz, arkadaşlar; bugünkü akademik yazım ve yayın etiği atölyesinde hem etkili bir yapılandırılmış özet kurmayı hem de derleme makale ve özgün araştırma makalesi yazarken literatürü nasıl sentezleyeceğimizi inceleyeceğiz. Ceren, senin gönderdiğin taslakta ilk gözümüze çarpan noktayla başlayalım mı?",
+      "uz": "Xush kelibsiz, do‘stlar; bugungi akademik yozuv va nashr etikasi ustaxonasida ham samarali tuzilmaviy referat qurishni, ham sharhli maqola va original tadqiqot maqolasini yozishda ilmiy adabiyotlarni qanday sintez qilishni ko‘rib chiqamiz. Ceren, sen yuborgan qoralamada birinchi bo‘lib ko‘zimizga tashlangan jihatdan boshlaylikmi?",
+      "ru": "Добро пожаловать, коллеги; на сегодняшнем практикуме по академическому письму и публикационной этике мы разберём составление структурированной аннотации и синтез литературы для обзорных и оригинальных статей. Джерен, начнём с первого замечания по твоему черновику?"
+    },
+    {
+      "speaker": "Ceren",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Memnuniyetle, hocam; taslağım için hazırladığım özetçe ile genişletilmiş özet arasındaki dengeyi kurmakta zorlandım. Ayrıca literatür taramasında on beş makaleyi kronolojik sırayla özetledim ama hakemler metnin eleştirel değerlendirme içermediğini belirtti.",
+      "uz": "Mamnuniyat bilan, ustoz; qoralamam uchun tayyorlagan qisqa annotatsiya bilan kengaytirilgan referat o‘rtasidagi muvozanatni topishda qiynaldim. Bundan tashqari, adabiyotlar sharhida o‘n beshta maqolani xronologik tartibda qisqacha bayon qildim, lekin taqrizchilar matnda tanqidiy baholash yetishmasligini bildirdi.",
+      "ru": "С удовольствием, профессор; мне было сложно выдержать баланс между краткой и расширенной аннотацией. Кроме того, в обзоре литературы я хронологически пересказала пятнадцать статей, но рецензенты указали на отсутствие критической оценки."
+    },
+    {
+      "speaker": "Emre",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok yaygın bir durum, Ceren. Yazarları sırayla anlatmak bir derleme değil, yalnızca kaynak listesi üretir; oysaki nitelikli bir sentez, birincil kaynaklardaki örtüşen bulgular ile ayrışan bulguları tematik sınıflandırma içinde harmanlayarak alandaki literatür boşluğunu ve kuramsal boşluğu görünür kılar.",
+      "uz": "Juda keng tarqalgan holat, Ceren. Mualliflarni ketma-ket hikoya qilib chiqish tahliliy sharh emas, shunchaki manbalar ro‘yxatini beradi; vaholanki, sifatli sintez birlamchi manbalardagi kesishuvchi va zid natijalarni mavzuiy tasnif ichida uyg‘unlashtirib, sohadagi adabiyot bo‘shlig‘i va nazariy bo‘shliqni ko‘rinadigan qiladi.",
+      "ru": "Очень частая ситуация, Джерен. Последовательный пересказ авторов даёт не синтез, а каталог источников; качественный обзор органично сопоставляет совпадающие и расходящиеся результаты первоисточников в рамках тематической классификации, выявляя пробел в литературе и теоретический пробел."
+    },
+    {
+      "speaker": "Alper",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Hocam, aktarım fiili seçimi de bu eleştirel tonu doğrudan etkiliyor, değil mi? Örneğin bir yazarın görüşüne mesafeli yaklaşırken «savunmaktadır» ya da «ileri sürmektedir» demekle, deneysel bir veriyi aktarırken «saptamaktadır» veya «ortaya koymaktadır» demek arasında ciddi bir nüans farkı var.",
+      "uz": "Ustoz, iqtibos (uzatish) fe’lini tanlash ham ushbu tanqidiy ohangga bevosita ta’sir qiladi, shunday emasmi? Masalan, bir muallifning fikriga masofa saqlab yondashganda «savunmaktadır» yoki «ileri sürmektedir» deyish bilan empirik natijani uzatayotganda «saptamaktadır» yoki «ortaya koymaktadır» deyish o‘rtasida jiddiy ma’no nozikligi bor.",
+      "ru": "Профессор, ведь выбор глагола цитирования тоже напрямую задаёт критический тон, верно? Например, есть серьёзный нюанс между дистанцирующими «savunmaktadır / ileri sürmektedir» и констатирующими эмпирический факт «saptamaktadır / ortaya koymaktadır»."
+    },
+    {
+      "speaker": "Nazan",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Kesinlikle, Alper; üstelik alıntı yaparken mümkün oldukça ikincil kaynak yerine mutlaka birincil kaynağa atıfta bulunmak gerekir. Kırk sözcüğü aşan doğrudan alıntılarda blok alıntı kurallarına uyulmalı; seçilen kaynakça biçemi doğrultusunda künye, sayfa aralığı, son not ve çapraz başvuru tutarlılığı ince eleyip sık dokuyarak denetlenmelidir.",
+      "uz": "Albatta, Alper; qolaversa, iqtibos keltirayotganda imkon qadar ikkilamchi manba o‘rniga albatta birlamchi manbaga havola berish zarur. Qirq so‘zdan oshadigan bevosita iqtiboslarda blokli iqtibos qoidalariga amal qilinishi, tanlangan adabiyotlar ro‘yxati uslubi bo‘yicha bibliografik pasport, sahifa oralig‘i, matn oxiridagi izoh va o‘zaro havolalar izchilligi sinchiklab tekshirilishi lozim.",
+      "ru": "Совершенно верно, Альпер; к тому же при цитировании следует по возможности ссылаться на первоисточник, а не на вторичный источник. Для прямых цитат длиннее сорока слов применяются правила блочной цитаты, а библиографическое описание, диапазон страниц, концевые сноски и перекрёстные ссылки тщательно выверяются по выбранному стилю."
+    },
+    {
+      "speaker": "Emre",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Şimdi yayın etiği boyutuna geçelim; çünkü editör masasına gelen dosyalarda benzerlik raporu tek başına her şeyi göstermiyor. Pek çok genç yazar, kaynak metinden yalnızca birkaç sözcüğü eş anlamlısıyla değiştirip yapıyı aynen koruduğunda bunun geçerli bir açımlama olduğunu sanıyor; hâlbuki bu açık bir yamalı intihal ve aşırma biçimidir.",
+      "uz": "Endi nashr etikasi jihatiga o‘taylik; chunki muharrir stoliga keladigan fayllarda o‘xshashlik hisoboti yolg‘iz o‘zi hamma narsani ko‘rsatib bermaydi. Ko‘pgina yosh mualliflar manba matnidagi atigi bir nechta so‘zni sinonimi bilan almashtirib, gap tuzilishini aynan qoldirganda buni to‘g‘ri parafraz deb o‘ylashadi; holbuki, bu ochiqdan-ochiq yamoqli plagiat va ko‘chirmachilik shaklidir.",
+      "ru": "Теперь перейдём к публикационной этике, ведь отчёт о совпадениях сам по себе не раскрывает всех проблем. Многие начинающие авторы, заменив лишь пару слов синонимами и оставив структуру фразы прежней, считают это корректным перефразированием; между тем это явный мозаичный плагиат."
+    },
+    {
+      "speaker": "Ceren",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Peki hocam, düşük bir benzerlik oranı olsa bile hangi durumlar ciddi etik ihlal sayılır? Geçen ay bir derginin uluslararası atıf dizini kapsamında yayımlanan iki makale için geri çekme kararı aldığını okumuştum.",
+      "uz": "Xo‘sh, ustoz, o‘xshashlik foizi past bo‘lsa ham qaysi holatlar jiddiy etik qoidabuzarlik sanaladi? O‘tgan oy bir jurnalning xalqaro iqtiboslar indeksi doirasida chop etilgan ikki maqola bo‘yicha nashrdan qaytarib olish (retraksiya) qarorini chiqarganini o‘qigan edim.",
+      "ru": "А какие случаи, профессор, считаются серьёзным нарушением этики даже при низком проценте совпадений? В прошлом месяце я читала, что журнал принял решение о ретракции двух статей из международного индекса цитирования."
+    },
+    {
+      "speaker": "Emre",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "İşte tam burada ihlal türlerini net bilmek gerekir: Kendi eski metnini atıf vermeden yeniden yayımlamak öz intihaldir; tek bir veri setini yapay biçimde bölerek üç ayrı makale çıkarmak dilimleme sayılır. En ağır ihlaller ise hiç toplanmamış uydurma veri sunmak, gerçek ölçümleri çarpıtma yoluyla değiştirmek, katkı sunmayan kişiyi eklemek yani haksız yazarlık ve gerçek yazarı gizleyen hayalet yazarlıktır.",
+      "uz": "Aynan shu yerda qoidabuzarlik turlarini aniq bilish kerak: o‘zining eski matnini havola bermasdan qayta chop etish — o‘z-o‘zidan ko‘chirish; bitta ma’lumotlar to‘plamini sun’iy bo‘lib uchta alohida maqola chiqarish — dilimleme (parchalash) hisoblanadi. Eng og‘ir qoidabuzarliklar esa umuman yig‘ilmagan to‘qima ma’lumot taqdim etish, real o‘lchovlarni soxtalashtirish, hissa qo‘shmagan kishini kiritish (nohaq mualliflik) va asl yozuvchini yashiruvchi yashirin mualliflikdir.",
+      "ru": "Здесь важно чётко различать виды нарушений: повторная публикация собственного текста без ссылки — самоплагиат; искусственное дробление одного массива данных на несколько статей — «нарезка салями» (dilimleme). К тягчайшим нарушениям относятся фабрикация данных, фальсификация результатов, неправомерное (почётное) и теневое авторство."
+    },
+    {
+      "speaker": "Alper",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Bir de finansman desteğini ya da kurumsal bağı gizlemekten doğan çıkar çatışması beyanı meselesi var. Sorumlu yazar olarak başvuruda hem çıkar çatışması olmadığını hem de açık erişim ve etik kurul koşullarını eksiksiz yerine getirdiğimizi belgelememiz gerekiyor, değil mi?",
+      "uz": "Yana moliyaviy ko‘makni yoki muassasa bilan bog‘liqlikni yashirishdan kelib chiqadigan manfaatlar to‘qnashuvi bayonoti masalasi ham bor. Mas’ul muallif sifatida topshirishda ham manfaatlar to‘qnashuvi yo‘qligini, ham ochiq kirish va etika qo‘mitasi shartlarini to‘liq bajarganimizni hujjatlashtirishimiz lozim, shunday emasmi?",
+      "ru": "Есть ещё вопрос декларации конфликта интересов, связанного с финансированием или аффилиацией. Как ответственный автор, я должен при подаче документально подтвердить отсутствие конфликта интересов и соблюдение требований открытого доступа и этического комитета, верно?"
+    },
+    {
+      "speaker": "Nazan",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Evet, Alper; sorumlu yazar tüm sürecin idari ve etik muhatabıdır. Üstelik makale çift kör hakemlik sürecine girerken dosya üst verilerinde yazar kimliğinin gizlenmesi de tarafsızlık açısından zorunludur. Sadece derginin etki faktörü ya da girdiği dizin adına değil, sahaya sunulan gerçek bilimsel katkı ve araştırma boşluğunu kapatma gücüne odaklanılmalıdır.",
+      "uz": "Ha, Alper; mas’ul muallif butun jarayonning ma’muriy va etik mas’ulidir. Qolaversa, maqola ikki tomonlama yopiq taqriz jarayoniga kirayotganda fayl metama’lumotlarida muallif shaxsini yashirish ham xolislik nuqtayi nazaridan majburiydir. Faqat jurnalning impakt-faktori yoki kirgan indeksi uchun emas, balki sohaga qo‘shilayotgan haqiqiy ilmiy hissa va tadqiqot bo‘shlig‘ini to‘ldirish kuchiga e’tibor qaratish kerak.",
+      "ru": "Да, Альпер; ответственный автор несёт административную и этическую ответственность за весь процесс. При двойном слепом рецензировании обязательно удалять имя автора даже из метаданных файла. Ориентироваться нужно не только на импакт-фактор и индекс журнала, но прежде всего на реальный научный вклад и закрытие исследовательского пробела."
+    },
+    {
+      "speaker": "Ceren",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "O hâlde ben önce literatürdeki ortak eğilimleri üç tematik başlık altında yeniden sınıflandırıp kendi sözcüklerimle açımlama yapacağım; ardından amaç, yöntem, bulgular ve bilimsel katkı ekseninde iki yüz sözcüklük bir yapılandırılmış özet kaleme alacağım.",
+      "uz": "Unda men avval adabiyotlardagi umumiy tendensiyalarni uchta mavzuiy sarlavha ostida qayta tasniflab, o‘z so‘zlarim bilan parafraz qilaman; so‘ng maqsad, metod, natijalar va ilmiy hissa o‘qida ikki yuz so‘zlik tuzilmaviy referat yozaman.",
+      "ru": "Тогда я сначала переклассифицирую общие тенденции литературы по трём тематическим блокам с полноценным перефразированием, а затем напишу структурированную аннотацию на двести слов по осям цели, метода, результатов и научного вклада."
+    },
+    {
+      "speaker": "Nazan",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Mükemmel bir yol haritası, Ceren. Şimdi yayın etiği ve eleştirel literatür sentezi üzerine hazırladığımız örnek akademik metni okuyalım; ardından kendi yapılandırılmış özetinizi yazma pratiğine geçelim.",
+      "uz": "Ajoyib yo‘l xaritasi, Ceren. Endi nashr etikasi va tanqidiy adabiyotlar sintezi bo‘yicha tayyorlangan namunaviy akademik matnni o‘qiylik; so‘ng o‘z tuzilmaviy referatingizni yozish amaliyotiga o‘tamiz.",
+      "ru": "Отличный план, Джерен. Теперь прочитаем образцовый академический текст о публикационной этике и критическом синтезе литературы, а затем перейдём к практике написания собственной структурированной аннотации."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_c1_11_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Tahririyat ustaxonasi dialogiga ko‘ra Editör Emre «yamalı intihal» va «dilimleme» qoidabuzarliklarini qanday ta’rifladi hamda Prof. Nazan «çift kör hakemlik» jarayonida qaysi amaliy talabni eslatdi?",
+    "textRu": "Как редактор Эмре определил нарушения «yamalı intihal» и «dilimleme» и какое практическое требование двойного слепого рецензирования напомнила проф. Назан?",
+    "options": [
+      "Emre manba matnining gap tuzilishini saqlab atigi bir nechta so‘zni sinonimga almashtirishni «yamalı intihal», bitta ma’lumotlar to‘plamini sun’iy bo‘lib bir necha maqola chiqarishni «dilimleme» deb ta’rifladi; Nazan esa «çift kör hakemlik» da fayl metama’lumotlaridan ham muallif shaxsini yashirish majburiyligini eslatdi",
+      "Emre «yamalı intihal» ni faqat to‘g‘ridan-to‘g‘ri blokli iqtibos deb, «dilimleme» ni esa uzoq adabiyotlar ro‘yxatini qisqartirish deb izohladi; Nazan esa muallif ismini sarlavha sahifasida taqrizchiga ko‘rsatish shartligini aytdi",
+      "Emre past o‘xshashlik foizi («benzerlik oranı») har qanday etik qoidabuzarlik yo‘qligini kafolatlashini aytdi; Nazan esa faqat jurnalning impakt-faktori muhimligini ta’kidladi",
+      "Emre «dilimleme» ni maqolani nashrdan qaytarib olish («geri çekme») bilan bir xil deb atadi; Nazan esa ikkilamchi manbalardan iqtibos olishni birlamchi manbadan afzal ko‘rdi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Emre sinonim almashtirib sintaksisni aynan qoldirishni «yamalı intihal», bitta ma’lumotlar to‘plamini sun’iy bo‘lib ko‘p maqola chiqarishni «dilimleme» deb izohlaydi; Nazan esa «çift kör hakemlik» da fayl metama’lumotlarida ham muallif kimligini yashirishni ta’kidlaydi.",
+    "explanationRu": "Эмре определил замену отдельных слов синонимами при сохранении структуры как мозаичный плагиат («yamalı intihal»), а искусственное дробление одного набора данных — как «dilimleme»; Назан напомнила об обязательном удалении имени автора из метаданных при двойном слепом рецензировании.",
+    "explanations": [
+      "To‘g‘ri! Har ikki etik ta’rif ham, fayl metama’lumotlarini anonimlashtirish talabi ham dialogga to‘liq mos.",
+      "Blokli iqtibos qoidaga muvofiq berilsa plagiat emas; «çift kör hakemlik» da muallif shaxsi taqrizchidan yashiriladi.",
+      "Aksincha, Emre o‘xshashlik hisoboti hamma narsani ko‘rsatmasligini, Nazan esa impakt-faktordan ko‘ra ilmiy hissa muhimligini aytgan.",
+      "«Geri çekme» — retraksiya (jazo/qaytarib olish), «dilimleme» esa ma’lumotlarni sun’iy bo‘laklash; Nazan aynan «birincil kaynak» ni talab qilgan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Sintez san’ati · C1 Yozuv",
+      "badgeRu": "Искусство синтеза · Письмо C1",
+      "title": "Xronologik ro‘yxatdan tanqidiy adabiyotlar sinteziga o‘tish",
+      "titleRu": "Переход от хронологического пересказа к критическому синтезу",
+      "turkishText": "sentezlemek · harmanlamak · tematik sınıflandırma · ortak eğilim · örtüşen bulgular · ayrışan bulgular · literatür boşluğu",
+      "pronunciation": "[sen-tez-le-MEK · har-man-la-MAK · ör-tü-ŞEN bul-gu-LAR · ay-rı-ŞAN bul-gu-LAR]",
+      "uzExplanation": "«A muallifi buni dedi, B muallifi uni dedi» uslubi B1–B2 darajasida qoladi. C1 akademik yozuvda manbalar g‘oya bo‘yicha guruhlanadi (`tematik sınıflandırma`): qaysi tadqiqotlar bir-birini tasdiqlaydi (`örtüşen bulgular`, `ortak eğilim`), qaysilari zid natija beradi (`ayrışan bulgular`) va shu ziddiyat qanday `literatür boşluğu` yoki `kuramsal boşluk` ni ochadi!",
+      "ruExplanation": "Перечисление «автор А сказал..., автор Б сказал...» не является синтезом. На уровне C1 источники группируются тематически (`tematik sınıflandırma`): выявляются общие тренды (`ortak eğilim`), совпадающие (`örtüşen bulgular`) и расходящиеся результаты (`ayrışan bulgular`), из чего логично вытекает пробел в исследованиях (`literatür boşluğu`)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Aktarım fiilleri · Nuans shkalasi",
+      "badgeRu": "Глаголы цитирования · Шкала оттенков",
+      "title": "«Yapılandırılmış özet» va «aktarım fiili» ning 3 darajasi",
+      "titleRu": "Структурированная аннотация и 3 регистра глаголов цитирования",
+      "turkishText": "Nesnel: belirtmek · saptamak · ortaya koymak  |  Temkinli: işaret etmek · önermek  |  İddialı / Eleştirel: savunmak · ileri sürmek · eleştirmek",
+      "pronunciation": "Amaç → Yöntem → Bulgular → Bilimsel Katkı (Yapılandırılmış özet)",
+      "uzExplanation": "`Yapılandırılmış özet` 4 aniq blokda quriladi: Amaç, Yöntem, Bulgular va Sonuç/Bilimsel Katkı (`özetçe` qisqaroq, `genişletilmiş özet` esa 750–1500 so‘zgacha bo‘ladi). Boshqa muallif fikrini uzatishda `aktarım fiili` pozitsiyangizni bildiradi: faktik natija uchun `saptamaktadır / ortaya koymaktadır`, bahsli tezis uchun `ileri sürmektedir / savunmaktadır`, ehtiyotkor ishora uchun `işaret etmektedir` tanlang!",
+      "ruExplanation": "`Yapılandırılmış özet` строится по блокам: Цель, Метод, Результаты, Вклад. Выбор глагола цитирования (`aktarım fiili`) передаёт вашу оценку: нейтрально-фактические (`saptamak, ortaya koymak`), сдержанно-гипотетические (`işaret etmek, önermek`) и полемически-тезисные (`savunmak, ileri sürmek, eleştirmek`)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Iqtibos va bibliografiya",
+      "badgeRu": "Цитирование и библиография",
+      "title": "Birincil kaynak, açımlama, blok alıntı va künye tizimi",
+      "titleRu": "Первоисточник, перефразирование, блочная цитата и библиография",
+      "turkishText": "alıntılamak · atıfta bulunmak · atıf vermek · açımlama · birincil kaynak · ikincil kaynak · blok alıntı · kaynakça biçemi · künye · sayfa aralığı · son not · çapraz başvuru",
+      "pronunciation": "[a-çım-la-MA · a-tıf-TA bu-lun-MAK · kün-YE · çap-RAZ baş-vu-ru]",
+      "uzExplanation": "Imkon boricha `ikincil kaynak` (boshqa maqola orqali ko‘rilgan) emas, asl `birincil kaynak` ni o‘qib `atıfta bulunmak` lozim. Qisqa sitata qo‘shtirnoqda, 40+ so‘zlik bevosita iqtibos esa ichkariga surilgan `blok alıntı` shaklida beriladi. Har bir nashrning to‘liq pasporti (`künye` va `sayfa aralığı`) tanlangan `kaynakça biçemi` (APA, MLA, Chicago) bo‘yicha tekshiriladi.",
+      "ruExplanation": "Всегда старайтесь ссылаться на первоисточник (`birincil kaynak`), а не на вторичный (`ikincil kaynak`). Прямые цитаты длиннее 40 слов оформляются как `blok alıntı`. Полные выходные данные (`künye`, `sayfa aralığı`), `son not` и `çapraz başvuru` строго подчиняются выбранному стилю (`kaynakça biçemi`)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Yayın etiği · Qizil chiziqlar",
+      "badgeRu": "Публикационная этика · Красные линии",
+      "title": "Plagiatdan retraksiyagacha: 8 ta asosiy etik qoidabuzarlik",
+      "titleRu": "От плагиата до ретракции: 8 ключевых нарушений этики",
+      "turkishText": "aşırma · yamalı intihal · öz intihal · dilimleme · uydurma veri · çarpıtma · haksız yazarlık · hayalet yazarlık · çıkar çatışması · geri çekme",
+      "pronunciation": "[ya-ma-LI in-ti-HAL · di-lim-le-ME · uy-dur-MA ve-Rİ · çar-pıt-MA]",
+      "uzExplanation": "`Aşırma` (plagiat) faqat so‘zma-so‘z ko‘chirish emas: parchalarni ulab chiqish — `yamalı intihal`, eski maqolasini havolasiz qayta ishlatish — `öz intihal`, bitta tadqiqotni sun’iy bo‘lib bir necha maqola chiqarish — `dilimleme` dir! Ma’lumot to‘qish (`uydurma veri`), o‘zgartirish (`çarpıtma`), hissasiz ism qo‘shish (`haksız yazarlık`) yoki asl muallifni yashirish (`hayalet yazarlık`) jurnallar tomonidan maqolani nashrdan qaytarib olish (`geri çekme`) bilan jazolanadi.",
+      "ruExplanation": "Нарушения `yayın etiği` выходят далеко за рамки дословного копирования: `yamalı intihal` (мозаичный плагиат), `öz intihal` (самоплагиат), `dilimleme` (искусственное дробление), `uydurma veri` (фабрикация), `çarpıtma` (фальсификация), `haksız/hayalet yazarlık` и скрытый `çıkar çatışması` ведут к ретракции (`geri çekme`)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Parafraz va boshqaruv",
+      "badgeRu": "Узбекский ↔ Турецкий · Парафраз и управление",
+      "title": "«Atıfta bulunmak» (-e!) boshqaruvi va haqiqiy «açımlama» mezoni",
+      "titleRu": "Управление «atıfta bulunmak» (-e!) и критерий подлинного парафраза",
+      "turkishText": "birincil kaynağa atıfta bulunmak  |  yazarın bulgularına atıf vermek  |  açımlama ≠ yalnızca eş anlamlı değiştirmek",
+      "pronunciation": "«bir kaynağa atıfta bulunmak» (-a/-e jo‘nalish kelishigi!)",
+      "uzExplanation": "O‘zbek tilida «manbani havola qilish / iqtibos keltirish» tushum kelishigida (`-ni`) aytilsa-da, turk tilida «alıntılamak» tushum (`kaynağı alıntılamak`), lekin «atıfta bulunmak» va «atıf yapmak / vermek» QAT’IY jo‘nalish kelishigini (`-a/-e`) boshqaradi: «birincil kaynağa atıfta bulunmak»! Yana bir tuzoq: asl jumlaning 2–3 so‘zini almashtirib qoldirish «açımlama» emas, «yamalı intihal» dir — fikrni o‘z sintaksisingiz bilan qayta quring!",
+      "ruExplanation": "Глагол «alıntılamak» требует винительного падежа («kaynağı alıntılamak»), но выражения «atıfta bulunmak» и «atıf vermek» строго управляют дательным падежом (`-a/-e`): «birincil kaynağa atıfta bulunmak». Подлинный парафраз («açımlama») перестраивает и лексику, и синтаксис с обязательной ссылкой.",
+      "wrongUzbekTransfer": "Makalede yalnızca ikincil kaynağı atıfta bulunarak çalışmayı tamamladık. (❌)",
+      "naturalTurkish": "Makalede ikincil kaynaklarla yetinmek yerine doğrudan birincil kaynağa atıfta bulunduk ve temel savı özgün bir açımlama ile aktardık."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Nashr etikasi!",
+      "badgeRu": "Ложные друзья · Публикационная этика!",
+      "title": "aşırma ≠ oshirish (artırmak)!  dizin ≠ tizim (sistem)!",
+      "titleRu": "aşırma — плагиат (НЕ повышение!), dizin — научный индекс (НЕ система!)",
+      "turkishText": "aşırma (intihal) vs artırmak  |  atıf dizini (indeks) vs sistem / dizge  |  künye (bibliyografik pasaport)",
+      "pronunciation": "[a-şır-MA = plagiat/o‘g‘irlash · di-ZİN = indeks/ko‘rsatkich · kün-YE = nashr pasporti]",
+      "uzExplanation": "1) O‘zbek tilida «oshirish» — sifat, son yoki hissani yuksaltirish (TR: «artırmak / yükseltmek»). Turk tilida «aşırma» esa butunlay teskari va salbiy atama bo‘lib, «plagiat, o‘zganing matnini o‘g‘irlab ko‘chirish» (`intihal`) degani! 2) «Dizin» o‘zbekcha «tizim» (`sistem / dizge`) bilan chalg‘itiladi; aslida turk akademik tilida «dizin» — ilmiy ma’lumotlar bazasi indeksi (`atıf dizini`, `TR Dizin`) yoki kitob oxiridagi atamalar ko‘rsatkichidir!",
+      "ruExplanation": "1) Узб. «oshirish» (повышать, увеличивать) по-турецки — «artırmak», тогда как тур. «aşırma» означает «плагиат, присвоение чужого текста». 2) «Dizin» нельзя путать с узб. «tizim» (система = «sistem / dizge»): в науке «dizin» — это индекс цитирования («atıf dizini», «TR Dizin») или указатель.",
+      "wrongUzbekTransfer": "Dergimizin bilimsel katkısını aşırmak için yeni bir kalite dizini kurduk. (❌)",
+      "naturalTurkish": "Dergimizin bilimsel katkısını artırmak için aşırmaya karşı sıkı bir denetim sistemi kurduk ve uluslararası atıf dizinlerine başvurduk."
+    }
+  ],
+  "grammarLab": {
+    "title": "Akademik sifatdosh zanjiri: yapı → yapılan → yapılandır → yapılandırıl → yapılandırılmış",
+    "titleRu": "Цепочка академического причастия: yapı → yapılan → yapılandır → yapılandırıl → yapılandırılmış",
+    "root": "yapı",
+    "rootMeaningUz": "tuzilma, struktura",
+    "rootMeaningRu": "структура, строение",
+    "harmonyType": "2-way + 4-way + ettirgen (-dır) + edilgen (-ıl) + sıfat-fiil (-mış)",
+    "chain": [
+      {
+        "suffix": "-lan",
+        "surfaceForm": "yapılan",
+        "triggerVowel": "ı (kalın) → -lan (otdan fe’l yasash)",
+        "ruleNoteUz": "Qalin «ı» unlisidan keyin «-lan» qo‘shilib «tuzilma kasb etmoq, shakllanmoq» fe’lini yasaydi.",
+        "ruleNoteRu": "После твёрдой «ı» суффикс «-lan» образует глагол «структурироваться, оформляться».",
+        "meaningUz": "tuzilmaga kirmoq, shakllanmoq",
+        "meaningRu": "приобретать структуру"
+      },
+      {
+        "suffix": "-dır",
+        "surfaceForm": "yapılandır",
+        "triggerVowel": "a (kalın, düz) + n (jarangli) → -dır",
+        "ruleNoteUz": "Jarangli «n» undoshidan keyin orttirma «-dır» qo‘shilib «tuzilmalashtirmoq, tartibga solmoq» o‘timli fe’lini hosil qiladi.",
+        "ruleNoteRu": "После звонкой «n» каузатив «-dır» образует переходный глагол «структурировать».",
+        "meaningUz": "tuzilmalashtirmoq",
+        "meaningRu": "структурировать"
+      },
+      {
+        "suffix": "-ıl",
+        "surfaceForm": "yapılandırıl",
+        "triggerVowel": "ı (kalın, düz) → -ıl (edilgen)",
+        "ruleNoteUz": "Undosh bilan tugagan o‘zakka majhul «-ıl» ulanadi: «tuzilmalashtirilmoq».",
+        "ruleNoteRu": "Пассивный суффикс «-ıl» образует основу «быть структурированным».",
+        "meaningUz": "tuzilmalashtirilmoq",
+        "meaningRu": "быть структурированным"
+      },
+      {
+        "suffix": "-mış",
+        "surfaceForm": "yapılandırılmış",
+        "triggerVowel": "ı (kalın, düz) → -mış (sifatdosh)",
+        "ruleNoteUz": "Natijaviy sifatdosh «-mış» bilan «tuzilmaviy / qat’iy bo‘limlarga ajratilgan» ilmiy sifati yasaladi: «yapılandırılmış özet».",
+        "ruleNoteRu": "Причастие результата «-mış» образует академический термин «структурированный»: «yapılandırılmış özet».",
+        "meaningUz": "tuzilmalashtirilgan, tuzilmaviy",
+        "meaningRu": "структурированный"
+      }
+    ],
+    "challengePromptUz": "«İkincil kaynaklarla yetinmek yerine doğrudan ___ atıfta bulunmak bilimsel güvenilirliği artırır» gapida «birincil kaynak» birikmasi qaysi kelishik shaklida kelishi shart?",
+    "challengePromptRu": "В какой падежной форме должно стоять словосочетание «birincil kaynak» при управлении «atıfta bulunmak»?",
+    "challengeStem": "İkincil kaynaklarla yetinmek yerine doğrudan ___ atıfta bulunmak bilimsel güvenilirliği artırır.",
+    "challengeOptions": [
+      "birincil kaynağı",
+      "birincil kaynağa",
+      "birincil kaynaktan",
+      "birincil kaynakta"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "«Atıfta bulunmak» jo‘nalish kelishigini (`-a/-e`) boshqaradi; «kaynak» so‘zidagi oxirgi «k» unli oldida yumshab «ğ» ga aylanadi: «birincil kaynağa atıfta bulunmak».",
+    "explanationRu": "Выражение «atıfta bulunmak» требует дательного падежа (`-a/-e`), при этом конечная «k» в «kaynak» озвончается в «ğ»: «birincil kaynağa»."
+  },
+  "speaking": {
+    "scenario": "Ilmiy jurnal tahririyati yig‘ilishida sharhli maqola («derleme makale») ichidagi sintez sifati va iqtibos etikasini asoslab tushuntirish",
+    "scenarioRu": "Обоснование качества синтеза литературы и соблюдения этики цитирования в обзорной статье на заседании редколлегии",
+    "targetPhrase": "Çalışmamızda yalnızca ikincil kaynakları art arda sıralamaktan ziyade, birincil kaynaklardaki örtüşen ve ayrışan bulguları tematik sınıflandırma içinde harmanlayarak alandaki kuramsal boşluğu görünür kılmayı amaçladık.",
+    "pronunciationGuide": "[ça-lış-ma-mız-DA · i-kin-CİL kay-nak-la-RI sı-ra-la-mak-TAN zi-ya-DE · ör-tü-ŞEN ve ay-rı-ŞAN bul-gu-la-RI har-man-la-ya-RAK · ku-ram-SAL boş-lu-U gö-rü-NÜR kıl-ma-YI]",
+    "meaningUz": "Tadqiqotimizda shunchaki ikkilamchi manbalarni ketma-ket sanashdan ko‘ra, birlamchi manbalardagi mos keluvchi va farqlanuvchi natijalarni mavzuiy tasnif ichida uyg‘unlashtirib, sohadagi nazariy bo‘shliqni ko‘rinadigan qilishni maqsad qildik.",
+    "meaningRu": "В нашей работе мы стремились не просто перечислить вторичные источники подряд, а гармонично синтезировать совпадающие и расходящиеся результаты первоисточников в тематической классификации, чтобы выявить теоретический пробел.",
+    "roleplayPromptTr": "Alan editörü olarak soruyorum: Gönderdiğiniz derleme makalede benzerlik oranı yüzde on ikinin altında görünüyor; yine de kaynakları gerçekten sentezlediğinizi ve yamalı intihalden kaçındığınızı nasıl temin ediyorsunuz?",
+    "roleplayPromptUz": "Soha muharriri sifatida so‘rayman: yuborgan sharhli maqolangizda o‘xshashlik foizi o‘n ikki foizdan past ko‘rinmoqda; shunga qaramay, manbalarni chindan ham sintez qilganingiz va yamoqli plagiatdan qochganingizni qanday kafolatlaysiz?",
+    "roleplayPromptRu": "Как отраслевой редактор спрашиваю: процент совпадений в вашей обзорной статье ниже двенадцати процентов; тем не менее, как вы гарантируете подлинный синтез источников и отсутствие мозаичного плагиата?",
+    "modelReplies": [
+      "Yalnızca düşük bir benzerlik raporuna güvenmek yerine her birincil kaynağı özgün açımlama tekniğiyle yeniden kurguladık ve gerekli yerlerde sayfa aralığını belirten blok alıntı kurallarına uyduk. Ayrıca metin boyunca örtüşen ve ayrışan bulguları tematik sınıflandırma altında karşılaştırarak net bir literatür boşluğu ortaya koyduk.",
+      "Sorumlu yazar olarak tüm künye kayıtlarını ve aktarım fiillerini tek tek gözden geçirdim; ikincil kaynaklara dayanan tüm aktarımları birincil kaynaklardan doğruladım. Ek olarak çalışmamızda herhangi bir çıkar çatışması ya da öz intihal bulunmadığını etik beyan formunda belgeledik."
+    ],
+    "tipsUz": [
+      "«-maktan ziyade, ... -arak ... görünür kılmak» zanjiri C1 ilmiy nutqida qarama-qarshi yondashuvlarni bir nafasda ravon bog‘laydi.",
+      "Tahririyat bilan muloqotda «sorumlu yazar olarak», «özgün açımlama», «etik beyan» va «birincil kaynaklardan doğrulamak» kabi rasmiy-akademik iboralardan foydalaning."
+    ],
+    "tipsRu": [
+      "Конструкция «-maktan ziyade, ... -arak ... görünür kılmak» позволяет на уровне C1 элегантно противопоставить поверхностный подход глубокому синтезу.",
+      "В диалоге с редакцией используйте точные термины «sorumlu yazar olarak», «özgün açımlama», «birincil kaynaklardan doğrulamak»."
+    ]
+  },
+  "reading": {
+    "title": "Akademik Özet, Eleştirel Literatür Sintezi ve Yayın Etiği: Özgün Katkının Ölçütleri",
+    "titleRu": "Академический реферат, критический синтез литературы и публикационная этика: критерии оригинального вклада",
+    "passageTr": "Çağdaş akademide bilgi üretiminin katlanarak artması, bir araştırmanın kalitesini yalnızca topladığı verilerin hacmiyle değil, mevcut birikimle kurduğu eleştirel ve etik diyalogla ölçmeyi zorunlu kılmıştır. Okurun ve dergi editörlerinin bir çalışmayla ilk temas noktası olan özet bölümü, bu niteliğin en yoğun vitrinidir. Uluslararası dergilerde kısa bir özetçe çoğu kez çalışmanın genel çerçevesini duyururken amaç, yöntem, temel bulgular ve bilimsel katkı başlıklarını açıkça ayrıştıran yapılandırılmış özet modeli okunabilirliği ve denetlenebilirliği belirgin biçimde artırır. Bilimsel toplantılarda ise araştırmanın kuramsal arka planını ve ön sonuçlarını daha ayrıntılı sunan genişletilmiş özet biçimi tercih edilmektedir. Hangi türde yazılırsa yazılsın, nitelikli bir özetin temel görevi metnin sonuna gelindiğinde elde edilecek özgün çıkarımı yalın, ölçülü ve eksiksiz biçimde yansıtmaktır.\n\nÖte yandan gerek bir özgün araştırma makalesi gerekse kapsamlı bir derleme makale kaleme alınırken sıkça düşülen en büyük yanılgı, önceki çalışmaları art arda özetleyip sıralamayı sentez sanmaktır. Hâlbuki bir araştırmacının mevcut kaynakları gerçek anlamda sentezlemek ve harmanlamak için, önce alan yazındaki ortak eğilimleri belirlemesi, ardından çalışmalar arasındaki örtüşen bulgular ile ayrışan bulguları anlamlı bir tematik sınıflandırma içinde karşılaştırması gerekir. Bu eleştirel değerlendirme süreci, yalnızca geçmişte ne yapıldığını aktarmakla kalmaz; henüz yeterince incelenmemiş bir literatür boşluğu, yöntemsel bir araştırma boşluğu ya da kuramsal boşluk bulunduğunu ikna edici biçimde ortaya koyar. Bu aşamada seçilen aktarım fiili de yazarın entelektüel duruşunu ele verir: Bir bulguya nesnel mesafeyle yaklaşıldığında «saptamaktadır» veya «belirtmektedir» fiilleri öne çıkarken tartışmalı bir iddiaya dikkat çekildiğinde «savunmaktadır» ya da «ileri sürmektedir» fiilleri tercih edilir.\n\nAkademik yazımın güvenilirliği, dilsel ustalık kadar sıkı bir kaynak gösterme disiplinine ve yayın etiği bilincine dayanır. Araştırmacılar mümkün olan her durumda ikincil kaynak yerine doğrudan birincil kaynağa ulaşmalı, her doğrudan ya da dolaylı aktarımda seçilen kaynakça biçemi kurallarına uygun biçimde atıfta bulunmak ve eksiksiz künye sunmak zorundadır. Uzun doğrudan alıntılarda blok alıntı düzeni, açıklayıcı notlarda son not ve metin içi bölümler arasında çapraz başvuru tutarlılığı titizlikle korunmalıdır. Yazarların sıklıkla gözden kaçırdığı bir nokta da açımlama ile aşırma arasındaki kesin sınırdır: Başka bir metnin söz dizimini koruyup yalnızca birkaç sözcüğü eş anlamlısıyla değiştirmek özgün bir açımlama değil, açık bir yamalı intihal örneğidir. Üstelik antiplagiat yazılımlarının ürettiği düşük bir benzerlik oranı ve temiz görünen bir benzerlik raporu, etik ihlal bulunmadığını tek başına kanıtlamaz.\n\nNitekim uluslararası yayın etiği kurulları, salt metin benzerliğinin ötesindeki ağır sapmaları da dikkatle izlemektedir. Yazarın önceki yayınlarından atıf vermeden parça aktarması öz intihal, tek bir araştırmayı yapay biçimde bölerek birden fazla makaleye dönüştürmesi dilimleme olarak tanımlanır. Hiç elde edilmemiş uydurma veri üretmek, var olan bulguları çarpıtma yoluyla eğip bükmek, çalışmaya gerçek katkı sunmayan kişileri listeye ekleyen haksız yazarlık ya da gerçek yazarın adını gizleyen hayalet yazarlık ise akademik güveni temelden sarsar. Ayrıca mali destek veya kurumsal ilişkilerden doğabilecek çıkar çatışması durumlarının açıkça beyan edilmesi, özellikle sorumlu yazar için ertelenemez bir yükümlülüktür. Açık erişim yayıncılığının genişlediği günümüzde, bir derginin yalnızca etki faktörü veya yer aldığı atıf dizini değil, çift kör hakemlik sürecini ne kadar tarafsız işlettiği ve ciddi ihlal tespit edildiğinde geri çekme mekanizmasını şeffaflıkla uygulayıp uygulamadığı bilimsel itibarın gerçek ölçütünü oluşturmaktadır.",
+    "question": {
+      "id": "q_tr_c1_11_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Maqolaning 2-xatboshisiga ko‘ra haqiqiy adabiyotlar sintezi («sentezlemek / harmanlamak») oddiy xronologik manba sanashdan nimasi bilan tubdan farq qiladi?",
+      "textRu": "Чем, согласно второму абзацу статьи, подлинный синтез литературы («sentezlemek / harmanlamak») принципиально отличается от простого перечисления источников?",
+      "options": [
+        "U umumiy tendensiyalarni aniqlab, mos keluvchi («örtüşen») va zid («ayrışan») natijalarni mavzuiy tasnif («tematik sınıflandırma») ichida qiyoslaydi hamda sohadagi adabiyot, metod yoki nazariy bo‘shliqni asoslab ko‘rsatadi",
+        "U har bir muallifning maqolasini faqat nashr yili bo‘yicha alohida xatboshida qisqacha hikoya qilib beradi va tanqidiy bahodan qochadi",
+        "U faqat bir xil xulosaga kelgan tadqiqotlarni tanlab olib, bir-biriga zid natijalarni matndan chiqarib tashlaydi",
+        "U faqat «savunmaktadır» kabi keskin fe’llarni ishlatib, barcha oldingi tadqiqotlarni butunlay rad etishni maqsad qiladi"
+      ],
+      "correctIndex": 0,
+      "explanation": "2-xatboshida haqiqiy sintez «ortak eğilimleri belirlemesi, ... örtüşen bulgular ile ayrışan bulguları anlamlı bir tematik sınıflandırma içinde karşılaştırması» va natijada «literatür boşluğu, araştırma boşluğu ya da kuramsal boşluk» ni ishonarli ko‘rsatishi sifatida ta’riflangan.",
+      "explanationRu": "Во втором абзаце синтез определяется как выявление общих тенденций, сопоставление совпадающих и расходящихся результатов в тематической классификации и убедительное обоснование пробела в литературе или теории.",
+      "explanations": [
+        "To‘g‘ri! Matndagi sintez formulasi (`ortak eğilim` + `örtüşen/ayrışan bulgular` + `tematik sınıflandırma` → `literatür/kuramsal boşluk`) to‘liq berilgan.",
+        "Mualliflarni ketma-ket sanash matnda aynan eng keng tarqalgan xato deb tanqid qilingan.",
+        "Matnda zid natijalarni (`ayrışan bulgular`) yashirish emas, balki ularni mos natijalar bilan birga qiyoslash talab etiladi.",
+        "Matnda xolis natijalar uchun `saptamaktadır / belirtmektedir`, bahsli da’volar uchun esa `savunmaktadır / ileri sürmektedir` tanlanishi ko‘rsatilgan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_c1_11_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnga ko‘ra nima uchun antiplagiat dasturidan olingan past «benzerlik oranı» maqolaning nashr etikasi jihatidan mutlaqo toza ekanini kafolatlamaydi?",
+        "textRu": "Почему, согласно тексту, низкий процент совпадений («benzerlik oranı») в отчёте антиплагиата сам по себе не гарантирует этической безупречности статьи?",
+        "options": [
+          "Chunki sintaksisni o‘zgartirmay ayrim so‘zlarni sinonimga almashtirish («yamalı intihal»), bitta tadqiqotni sun’iy bo‘lib nashr etish («dilimleme»), to‘qima/soxta ma’lumotlar («uydurma veri / çarpıtma») hamda mualliflik va manfaatlar to‘qnashuvi buzilishlari oddiy matn o‘xshashligi ko‘rsatkichida ko‘rinmasligi mumkin",
+          "Chunki antiplagiat dasturlari faqat bibliografik pasport («künye») va sahifa oralig‘ini tekshiradi, asosiy matnni o‘qimaydi",
+          "Chunki barcha ilmiy jurnallar o‘xshashlik hisobotini butunlay bekor qilib, faqat «genişletilmiş özet» ni tekshiradi",
+          "Chunki «blok alıntı» va «son not» qo‘llangan har qanday maqola avtomatik ravishda «öz intihal» deb topiladi"
+        ],
+        "correctIndex": 0,
+        "explanation": "3–4-xatboshilarda past «benzerlik oranı» yolg‘iz o‘zi etik ihlal yo‘qligini isbotlamasligi, chunki «yamalı intihal», «öz intihal», «dilimleme», «uydurma veri», «çarpıtma», «haksız/hayalet yazarlık» va «çıkar çatışması» kabi og‘ir qoidabuzarliklar matn o‘xshashligidan tashqarida yuz berishi ko‘rsatilgan.",
+        "explanationRu": "В 3–4 абзацах показано, что низкий процент текстовых совпадений не выявляет мозаичный плагиат, дробление публикаций, фабрикацию/фальсификацию данных, нарушения авторства и скрытый конфликт интересов.",
+        "explanations": [
+          "To‘g‘ri! Matndagi antiplagiat cheklovi va og‘ir etik qoidabuzarliklar ro‘yxati aniq qamrab olingan.",
+          "Antiplagiat dasturi matn o‘xshashligini o‘lchaydi, ammo ma’lumot soxtaligi yoki dilimleme kabi buzilishlarni aniqlay olmaydi.",
+          "Matnda o‘xshashlik hisoboti bekor qilingani emas, balki uning yolg‘iz o‘zi yetarli emasligi aytilgan.",
+          "To‘g‘ri rasmiylashtirilgan blokli iqtibos va son not plagiat emas, aksincha akademik intizomning qismidir."
+        ]
+      },
+      {
+        "id": "q_tr_c1_11_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Yakuniy xatboshida muallif ochiq kirish («açık erişim») davrida ilmiy jurnalning haqiqiy nufuzi nimaga bog‘liqligini ta’kidlaydi?",
+        "textRu": "От чего, как подчёркивает автор в последнем абзаце, зависит подлинная научная репутация журнала в эпоху открытого доступа («açık erişim»)?",
+        "options": [
+          "Faqat uning impakt-faktori («etki faktörü») yoki qaysi iqtiboslar indeksida («atıf dizini») ekaniga emas, balki «çift kör hakemlik» ni qanchalik xolis yuritishi va jiddiy etik qoidabuzarlikda «geri çekme» (retraksiya) mexanizmini shaffof qo‘llashiga",
+          "Faqat jurnal yiliga qancha ko‘p «derleme makale» chop etishi va sahifa oralig‘ining uzunligiga",
+          "Tahririyatning mualliflardan «çıkar çatışması» bayonotini talab qilmasdan barcha qo‘lyozmalarni tezkor chop etishiga",
+          "Jurnalning barcha maqolalarda faqat ikkilamchi manbalarga havola berilishini majburiy qilib qo‘yishiga"
+        ],
+        "correctIndex": 0,
+        "explanation": "So‘nggi jumlada «bir derginin yalnızca etki faktörü veya yer aldığı atıf dizini değil, çift kör hakemlik sürecini ne kadar tarafsız işlettiği ve ciddi ihlal tespit edildiğinde geri çekme mekanizmasını şeffaflıkla uygulayıp uygulamadığı bilimsel itibarın gerçek ölçütünü oluşturmaktadır» deyilgan.",
+        "explanationRu": "В заключительной фразе подчёркнуто: истинная репутация журнала измеряется не только импакт-фактором и индексом, но прежде всего беспристрастностью двойного слепого рецензирования и прозрачностью механизма ретракции.",
+        "explanations": [
+          "To‘g‘ri! Xolis «çift kör hakemlik» va shaffof «geri çekme» mexanizmi matnda haqiqiy nufuz mezoni sifatida ko‘rsatilgan.",
+          "Maqola soni yoki sahifa uzunligi nufuz mezoni sifatida tilga olinmagan.",
+          "Aksincha, «çıkar çatışması» bayonoti ayniqsa «sorumlu yazar» uchun kechiktirib bo‘lmaydigan majburiyat ekani ta’kidlangan.",
+          "Matnda ikkilamchi emas, birlamchi manbalarga murojaat qilish qat’iy talab qilinadi."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_c1_11_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "hard",
+      "text": "Tanqidiy sharh maqolasining vazifasini ifodalovchi C1 akademik jumlasini to‘g‘ri so‘z tartibida tuzing («Tanqidiy sharh maqolasi birlamchi manbalardagi farqlanuvchi natijalarni uyg‘unlashtirib, sohadagi adabiyot bo‘shlig‘ini aniqlaydi»):",
+      "textRu": "Составьте академическое предложение C1 о роли критической обзорной статьи в правильном порядке слов («Критическая обзорная статья, синтезируя расходящиеся результаты первоисточников, выявляет пробел в литературе области»):",
+      "orderedTokens": [
+        "Eleştirel",
+        "bir",
+        "derleme",
+        "makale",
+        "birincil",
+        "kaynaklardaki",
+        "ayrışan",
+        "bulguları",
+        "harmanlayarak",
+        "alandaki",
+        "literatür",
+        "boşluğunu",
+        "belirler"
+      ],
+      "acceptedAnswers": [
+        "Eleştirel bir derleme makale birincil kaynaklardaki ayrışan bulguları harmanlayarak alandaki literatür boşluğunu belirler",
+        "Eleştirel bir derleme makale birincil kaynaklardaki ayrışan bulguları harmanlayarak alandaki literatür boşluğunu belirler.",
+        "Eleştirel bir derleme makale, birincil kaynaklardaki ayrışan bulguları harmanlayarak alandaki literatür boşluğunu belirler",
+        "Eleştirel bir derleme makale, birincil kaynaklardaki ayrışan bulguları harmanlayarak alandaki literatür boşluğunu belirler."
+      ],
+      "explanation": "Ega («Eleştirel bir derleme makale») + ravishdoshli sintez bo‘lagi («birincil kaynaklardaki ayrışan bulguları harmanlayarak») + aniq to‘ldiruvchi («alandaki literatür boşluğunu») + kesim («belirler»).",
+      "explanationRu": "Подлежащее («Eleştirel bir derleme makale») + деепричастный оборот («birincil kaynaklardaki ayrışan bulguları harmanlayarak») + прямое дополнение («alandaki literatür boşluğunu») + сказуемое («belirler»).",
+      "wrongFeedback": "Gapni «Eleştirel bir derleme makale» bilan boshlab, «birincil kaynaklardaki ayrışan bulguları harmanlayarak» ni o‘rtaga va «alandaki literatür boşluğunu belirler» ni oxiriga qo‘ying.",
+      "wrongFeedbackRu": "Начните с «Eleştirel bir derleme makale», в середину поставьте «birincil kaynaklardaki ayrışan bulguları harmanlayarak» и завершите «alandaki literatür boşluğunu belirler»."
+    },
+    "freePrompt": {
+      "id": "q_tr_c1_11_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 200,
+      "text": "O‘z mutaxassisligingiz yoki universitetlarda sun’iy intellekt vositalaridan foydalanish va nashr etikasi mavzusida kamida 200 so‘zlik C1 darajasidagi «yapılandırılmış özet» (Amaç, Yöntem, Literatür Sintezi / Bulgular, Bilimsel Katkı va Etik Beyan) yozing. Matnda kamida 7 ta dars atamasini (`yapılandırılmış özet`, `derleme makale`, `örtüşen bulgular`, `ayrışan bulgular`, `tematik sınıflandırma`, `literatür boşluğu`, `açımlama`, `birincil kaynak`, `çıkar çatışması` va b.), kamida ikkita turli `aktarım fiili` (`saptamaktadır`, `ileri sürmektedir`, `işaret etmektedir`) hamda APA uslubidagi matn ichidagi havolalarni qo‘llang.",
+      "textRu": "Напишите структурированный академический реферат («yapılandırılmış özet», не менее 200 слов) на турецком уровня C1 по своей специальности или на тему использования инструментов ИИ и публикационной этики в университетах (Amaç, Yöntem, Literatür Sintezi, Bilimsel Katkı и Etik Beyan). Используйте не менее 7 терминов урока, минимум два разных глагола цитирования (`aktarım fiili`) и внутритекстовые ссылки в стиле APA.",
+      "contextSnippet": "Tuzilma taklifi: Amaç (maqsad va dolzarblik) · Yöntem (birlamchi manbalarni saralash va tematik sınıflandırma) · Bulgular ve Literatür Sintezi (örtüşen/ayrışan bulgular + 2 ta aktarım fiili + APA havola) · Bilimsel Katkı ve Yayın Etiği (literatür boşluğu, açımlama, çıkar çatışması).",
+      "sampleResponse": "Amaç: Bu derleme makale, yükseköğretimde üretken yapay zekâ araçlarının akademik yazım süreçlerine dâhil edilmesiyle ortaya çıkan yayın etiği tartışmalarını eleştirel değerlendirme süzgecinden geçirmeyi ve alandaki kuramsal boşluğu belirlemeyi amaçlamaktadır.\n\nYöntem: Araştırma kapsamında uluslararası atıf dizinlerinde ve TR Dizin veri tabanında 2022–2026 yılları arasında yayımlanan kırk sekiz birincil kaynak taranmış; yalnızca çift kör hakemlik sürecinden geçmiş özgün araştırma makaleleri incelemeye alınmıştır. Elde edilen çalışmalar mekanik biçimde sıralanmak yerine üç eksende tematik sınıflandırma yoluyla harmanlanmıştır: açımlama ve aşırma sınırları, yazarlık sorumluluğu ve dergi denetim mekanizmaları.\n\nBulgular ve Literatür Sintezi: İncelenen çalışmalardaki ortak eğilim, geleneksel benzerlik raporlarının yapay zekâ destekli yamalı intihal biçimlerini saptamakta yetersiz kaldığını ortaya koymaktadır (Karahan, 2024; Demir ve Özkan, 2025). Bununla birlikte kurumsal yaptırımlar konusunda ayrışan bulgular göze çarpmaktadır: Bazı araştırmacılar bu araçların dil düzeltmesi amacıyla kullanılmasının bilimsel üretkenliği desteklediğini ileri sürmekte (Aydın, 2024); oysaki diğer çalışmalar şeffaf beyan yapılmadığında hayalet yazarlık ve uydurma veri riskinin arttığına işaret etmektedir (Yılmaz, 2025). Buna karşılık lisansüstü eğitimde birincil kaynağa atıfta bulunma ve özgün açımlama becerisinin sistematik biçimde öğretilmesine odaklanan uygulamalı çalışmaların sınırlı kalması belirgin bir literatür boşluğu doğurmaktadır.\n\nBilimsel Katkı ve Yayın Etiği: Çalışma, sorumlu yazar için şeffaf araç kullanım beyanı, açık çıkar çatışması bildirimi ve gerektiğinde geri çekme ilkelerini birleştiren bütüncül bir uygulama çerçevesi sunmaktadır. Metindeki tüm aktarımlar APA kaynakça biçemine uygun olarak doğrulanmış; herhangi bir öz intihal, dilimleme veya çıkar çatışması bulunmadığı beyan edilmiştir.",
+      "rubricCriteria": [
+        {
+          "id": "c1_11_w_c1",
+          "labelUz": "Hajmi kamida 200 so‘z va «yapılandırılmış özet» bo‘limlari (Amaç, Yöntem, Bulgular/Sintez, Bilimsel Katkı/Etik) aniq tuzilgan",
+          "labelRu": "Объём не менее 200 слов и чёткая структура «yapılandırılmış özet» (Amaç, Yöntem, Bulgular, Katkı/Etik)"
+        },
+        {
+          "id": "c1_11_w_c2",
+          "labelUz": "Adabiyotlar shunchaki sanab chiqilmasdan «ortak eğilim», «örtüşen / ayrışan bulgular» va «literatür boşluğu» orqali chinakam sintez qilingan",
+          "labelRu": "Выполнен подлинный синтез источников через «ortak eğilim», «örtüşen/ayrışan bulgular» и «literatür boşluğu»"
+        },
+        {
+          "id": "c1_11_w_c3",
+          "labelUz": "Kamida ikkita farqli «aktarım fiili» (`ortaya koymaktadır`, `ileri sürmekte`, `işaret etmektedir`) va APA matn ichidagi havolalar to‘g‘ri qo‘llangan",
+          "labelRu": "Уместно употреблены минимум два разных глагола цитирования (`aktarım fiili`) и внутритекстовые ссылки APA"
+        },
+        {
+          "id": "c1_11_w_c4",
+          "labelUz": "«Atıfta bulunmak» (-e), «aşırma» / «dizin» «yalancı eş değer» lari va TDK imlosi (`yapay zekâ`, `dâhil`, `oysaki`, `;`) benuqson saqlangan",
+          "labelRu": "Соблюдены управление «atıfta bulunmak» (-e), точность терминов «aşırma / dizin» и нормы орфографии TDK"
+        }
+      ],
+      "explanation": "Namunaviy javob 220+ so‘zlik haqiqiy C1 «yapılandırılmış özet» bo‘lib, adabiyotlar sintezi, turli «aktarım» fe’llari, APA havolalari, nashr etikasi bayonoti va mukammal TDK imlosini o‘zida jamlagan.",
+      "explanationRu": "Образец объёмом более 220 слов представляет собой полноценную структурированную аннотацию C1 с тематическим синтезом, глаголами цитирования, ссылками APA и этической декларацией."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_c1_11_trap",
+      "skillDomain": "writing",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek tadqiqotchi maqola xulosasida «atıfta bulunmak» kelishik boshqaruvini buzdi hamda «aşırma» (plagiat) va «dizin» (indeks) yalancı eş değerlarini noto‘g‘ri qo‘lladi. Benuqson C1 akademik gapni tanlang:",
+      "textRu": "Исследователь нарушил управление «atıfta bulunmak» и допустил ошибки с ложными друзьями «aşırma» (плагиат) и «dizin» (индекс). Выберите безупречный академический вариант C1:",
+      "sentenceWithError": "Çalışmamızın bilimsel katkısını aşırmak için birincil kaynağı atıfta bulunduk ve yeni bir değerlendirme dizini oluşturduk.",
+      "options": [
+        "Çalışmamızın bilimsel katkısını artırmak için doğrudan birincil kaynağa atıfta bulunduk ve uluslararası atıf dizinlerinin etik ölçütlerine uygun bir değerlendirme sistemi oluşturduk.",
+        "Çalışmamızın bilimsel katkısını aşırmak için doğrudan birincil kaynağa atıfta bulunduk ve yeni bir değerlendirme sistemi oluşturduk.",
+        "Çalışmamızın bilimsel katkısını artırmak için doğrudan birincil kaynağı atıfta bulunduk ve yeni bir değerlendirme dizini oluşturduk.",
+        "Çalışmamızın bilimsel katkısını artırmak için doğrudan birincil kaynaktan atıfta bulunduk ve her türlü aşırmayı yükselttik."
+      ],
+      "correctIndex": 0,
+      "explanation": "1) «Hissani oshirish» = «katkıyı artırmak» (`aşırmak` = plagiat qilmoq / o‘g‘irlamoq!); 2) «atıfta bulunmak» jo‘nalish kelishigini oladi: «birincil kaynağa atıfta bulunduk»; 3) «baholash tizimi» = «değerlendirme sistemi», «dizin» esa ilmiy indeks (`atıf dizini`).",
+      "explanationRu": "1) «Повысить вклад» — «katkıyı artırmak» (не «aşırmak» = плагиат); 2) «atıfta bulunmak» требует дательного падежа («birincil kaynağa»); 3) «система оценивания» — «değerlendirme sistemi», тогда как «dizin» — научный индекс.",
+      "explanations": [
+        "To‘g‘ri! «artırmak», «birincil kaynağa atıfta bulunduk», «atıf dizinleri» va «değerlendirme sistemi» to‘liq aniq.",
+        "«Katkısını aşırmak» — «hissasini o‘g‘irlamoq / plagiat qilmoq» degan teskari ma’no berib qo‘yadi!",
+        "«Birincil kaynağı atıfta bulunduk» kelishik boshqaruvini buzadi va «değerlendirme dizini» o‘rniga «sistemi» kerak.",
+        "«Kaynaktan atıfta bulunduk» noto‘g‘ri kelishik va «aşırmayı yükselttik» («plagiatni oshirdik») butunlay mantiqsiz."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_c1_11_001",
+      "lemma": "özetçe",
+      "pos": "isim",
+      "uz": "qisqa annotatsiya, ixcham referat",
+      "ru": "краткая аннотация, конспективное резюме",
+      "exampleTr": "Dergi yazım kuralları gereği makalenin başında hem Türkçe hem de yabancı dilde iki yüz sözcüklük bir özetçe yer almalıdır.",
+      "exampleUz": "Jurnal talablariga ko‘ra maqola boshida ham turk, ham xorijiy tilda ikki yuz so‘zlik qisqa annotatsiya bo‘lishi kerak.",
+      "exampleRu": "По правилам журнала в начале статьи должна помещаться краткая аннотация объёмом в двести слов на турецком и иностранном языках.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_002",
+      "lemma": "yapılandırılmış özet",
+      "pos": "tamlama",
+      "uz": "tuzilmaviy referat/annotatsiya (maqsad, metod, natija, xulosa)",
+      "ru": "структурированная аннотация",
+      "exampleTr": "Amaç, yöntem, bulgular ve sonuç alt başlıklarından oluşan yapılandırılmış özet, okurun makaleyi saniyeler içinde taramasını sağlar.",
+      "exampleUz": "Maqsad, metod, natijalar va xulosa kichik sarlavhalaridan iborat tuzilmaviy referat o‘quvchiga maqolani soniyalar ichida baholash imkonini beradi.",
+      "exampleRu": "Структурированная аннотация с разделами «цель», «метод», «результаты» и «выводы» позволяет читателю оценить статью за считаные секунды.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_003",
+      "lemma": "genişletilmiş özet",
+      "pos": "tamlama",
+      "uz": "kengaytirilgan referat (extended abstract)",
+      "ru": "расширенная аннотация (расширенные тезисы)",
+      "exampleTr": "Sempozyuma kabul edilen araştırmacılardan temel tabloları da içeren bin sözcüklük bir genişletilmiş özet teslim etmeleri istendi.",
+      "exampleUz": "Simpoziumga qabul qilingan tadqiqotchilardan asosiy jadvallarni ham o‘z ichiga olgan ming so‘zlik kengaytirilgan referat topshirish so‘raldi.",
+      "exampleRu": "Исследователей, принятых на симпозиум, попросили представить расширенную аннотацию на тысячу слов с основными таблицами.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_004",
+      "lemma": "sentezlemek",
+      "pos": "fiil",
+      "uz": "sintez qilmoq, umumlashtirib birlashtirmoq",
+      "ru": "синтезировать, обобщать воедино",
+      "exampleTr": "Nitelikli bir alan yazın incelemesi, kaynakları tek tek sıralamak yerine ortak temalar etrafında sentezlemekle başlar.",
+      "exampleUz": "Sifatli adabiyotlar sharhi manbalarni birma-bir sanash o‘rniga ularni umumiy mavzular atrofida sintez qilishdan boshlanadi.",
+      "exampleRu": "Качественный обзор литературы начинается не с перечисления источников по очереди, а с их синтеза вокруг общих тем.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_005",
+      "lemma": "harmanlamak",
+      "pos": "fiil",
+      "uz": "uyg‘unlashtirib birlashtirmoq (turli manba va yondashuvlarni)",
+      "ru": "органично объединять, сочетать (источники, подходы)",
+      "exampleTr": "Yazar, tarihî arşiv verilerini güncel sosyolojik kuramlarla ustaca harmanlayarak ikna edici bir çerçeve kurmuştur.",
+      "exampleUz": "Muallif tarixiy arxiv ma’lumotlarini zamonaviy sotsiologik nazariyalar bilan mohirona uyg‘unlashtirib ishontiruvchi asos yaratgan.",
+      "exampleRu": "Автор искусно объединил архивные исторические данные с современными социологическими теориями, создав убедительную рамку.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_006",
+      "lemma": "derlemek",
+      "pos": "fiil",
+      "uz": "to‘plamoq, tizimli sharh/to‘plam tuzmoq",
+      "ru": "собирать, составлять (обзор, сборник)",
+      "exampleTr": "Araştırma ekibi son yirmi yılda beş farklı dilde yayımlanan tüm saha raporlarını tek bir veri tabanında derledi.",
+      "exampleUz": "Tadqiqot guruhi so‘nggi yigirma yilda beshta tilda nashr qilingan barcha dala hisobotlarini yagona ma’lumotlar bazasiga jamladi.",
+      "exampleRu": "Исследовательская группа собрала в единую базу все полевые отчёты, опубликованные на пяти языках за последние двадцать лет.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_007",
+      "lemma": "derleme makale",
+      "pos": "tamlama",
+      "uz": "sharhli ilmiy maqola (review article)",
+      "ru": "обзорная научная статья",
+      "exampleTr": "Bu derleme makale, yeni bir deney sunmak yerine alanda son on yılda biriken tartışmaları eleştirel biçimde değerlendirir.",
+      "exampleUz": "Ushbu sharhli maqola yangi tajriba taqdim etish o‘rniga sohada so‘nggi o‘n yilda to‘plangan munozaralarni tanqidiy baholaydi.",
+      "exampleRu": "Вместо нового эксперимента эта обзорная статья критически оценивает дискуссии, накопившиеся в области за последнее десятилетие.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_008",
+      "lemma": "özgün araştırma makalesi",
+      "pos": "tamlama",
+      "uz": "original tadqiqot maqolasi",
+      "ru": "оригинальная исследовательская статья",
+      "exampleTr": "Dergi her sayısında en az altı özgün araştırma makalesi ile iki eleştirel kitap incelemesine yer vermektedir.",
+      "exampleUz": "Jurnal har bir sonida kamida oltita original tadqiqot maqolasi hamda ikkita tanqidiy kitob taqriziga o‘rin beradi.",
+      "exampleRu": "В каждом выпуске журнал публикует не менее шести оригинальных исследовательских статей и двух критических рецензий на книги.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_009",
+      "lemma": "alıntılamak",
+      "pos": "fiil",
+      "uz": "iqtibos keltirmoq",
+      "ru": "цитировать",
+      "exampleTr": "Bir kaynaktan bire bir cümle alıntılamak gerektiğinde tırnak işareti kullanmak ve sayfa numarasını belirtmek zorunludur.",
+      "exampleUz": "Manbadan so‘zma-so‘z jumla iqtibos keltirish kerak bo‘lganda qo‘shtirnoq ishlatish va sahifa raqamini ko‘rsatish majburiydir.",
+      "exampleRu": "При дословном цитировании из источника обязательно использовать кавычки и указывать номер страницы.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_010",
+      "lemma": "atıfta bulunmak",
+      "pos": "fiil",
+      "uz": "havola bermoq, murojaat qilmoq",
+      "ru": "ссылаться на, делать отсылку к",
+      "exampleTr": "Kendi tezini güçlendiren çalışmaların yanında karşıt bulgulara da atıfta bulunmak akademik olgunluğun göstergesidir.",
+      "exampleUz": "O‘z tezisini qo‘llovchi ishlar qatorida qarshi natijalarga ham havola berish akademik yetuklik belgisidir.",
+      "exampleRu": "Ссылка не только на работы, поддерживающие собственный тезис, но и на противоречащие результаты — признак академической зрелости.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_011",
+      "lemma": "atıf vermek",
+      "pos": "fiil",
+      "uz": "iqtibos/havola ko‘rsatmoq",
+      "ru": "приводить библиографическую ссылку",
+      "exampleTr": "Başka bir yazarın özgün kavramını kendi sözcüklerinizle aktarsanız dahi kaynağa eksiksiz biçimde atıf vermek gerekir.",
+      "exampleUz": "Boshqa muallifning original tushunchasini o‘z so‘zlaringiz bilan bayon qilsangiz ham, manbaga to‘liq havola ko‘rsatish shart.",
+      "exampleRu": "Даже если вы передаёте оригинальную концепцию другого автора своими словами, необходимо дать полную ссылку на источник.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_012",
+      "lemma": "aktarım fiili",
+      "pos": "tamlama",
+      "uz": "iqtibos/uzatish fe’li (reporting verb: savunmak, ileri sürmek, saptamak)",
+      "ru": "глагол передачи чужой речи (цитирования)",
+      "exampleTr": "Seçilen aktarım fiili, yazarın aktardığı görüşe katılıp katılmadığını ya da mesafeli durduğunu okura incelikle iletir.",
+      "exampleUz": "Tanlangan uzatish fe’li muallif keltirayotgan fikrga qo‘shilishini yoki masofali yondashishini o‘quvchiga nozik tarzda yetkazadi.",
+      "exampleRu": "Выбор глагола цитирования тонко передаёт читателю, разделяет ли автор приводимую точку зрения или дистанцируется от неё.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_013",
+      "lemma": "açımlama",
+      "pos": "isim",
+      "uz": "parafraz, o‘z so‘zi bilan qayta bayon qilish",
+      "ru": "перефразирование, парафраз",
+      "exampleTr": "Başarılı bir açımlama, kaynak metnin yalnızca birkaç kelimesini değiştirmek değil fikri yeni bir söz dizimiyle yeniden üretmektir.",
+      "exampleUz": "Muvaffaqiyatli parafraz manba matnning atigi bir necha so‘zini almashtirish emas, balki fikrni yangi gap qurilishida qayta yaratishdir.",
+      "exampleRu": "Удачный парафраз — это не замена пары слов в исходном тексте, а воспроизведение мысли в новой синтаксической структуре.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_014",
+      "lemma": "öz intihal",
+      "pos": "tamlama",
+      "uz": "o‘z-o‘zidan ko‘chirish (self-plagiarism)",
+      "ru": "самоплагиат",
+      "exampleTr": "Daha önce yayımlanmış kendi makalesinden atıf yapmadan geniş bölümler kopyalamak yayın etiğinde öz intihal sayılır.",
+      "exampleUz": "Ilgari nashr etilgan o‘z maqolasidan havolasiz katta parchalarni ko‘chirish nashr etikasida o‘z-o‘zidan ko‘chirish (self-plagiat) hisoblanadi.",
+      "exampleRu": "Копирование крупных фрагментов из собственной ранее опубликованной статьи без ссылки считается в издательской этике самоплагиатом.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_015",
+      "lemma": "yamalı intihal",
+      "pos": "tamlama",
+      "uz": "mozaik/yamoqli plagiat (turli manbalardan parchalarni ulab chiqish)",
+      "ru": "мозаичный плагиат (компиляция чужих фрагментов)",
+      "exampleTr": "Farklı makalelerden alınan cümleleri birkaç eş anlamlı sözcükle birleştirmek, akademik değerlendirmede yamalı intihal olarak adlandırılır.",
+      "exampleUz": "Turli maqolalardan olingan gaplarni bir nechta sinonim so‘z bilan ulab qo‘yish akademik baholashda mozaik plagiat deb ataladi.",
+      "exampleRu": "Склеивание предложений из разных статей с подстановкой нескольких синонимов в академической оценке называется мозаичным плагиатом.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_016",
+      "lemma": "aşırma",
+      "pos": "isim",
+      "uz": "plagiat, ko‘chirmachilik (intihalning turkcha muqobili)",
+      "ru": "плагиат, присвоение чужого текста",
+      "exampleTr": "Üniversite etik yönergesi, kaynak göstermeden yapılan her türlü metin veya fikir aktarımını açık bir aşırma suçu sayar.",
+      "exampleUz": "Universitet etika yo‘riqnomasi manba ko‘rsatmasdan amalga oshirilgan har qanday matn yoki g‘oya ko‘chirishini ochiq plagiat deb hisoblaydi.",
+      "exampleRu": "Университетский этический регламент признаёт любое заимствование текста или идеи без указания источника явным плагиатом.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_017",
+      "lemma": "uydurma veri",
+      "pos": "tamlama",
+      "uz": "to‘qib chiqarilgan ma’lumot (fabrikatsiya)",
+      "ru": "сфабрикованные (вымышленные) данные",
+      "exampleTr": "Gerçekleştirilmemiş anketlere dayalı uydurma veri üretmek, bir araştırmacının akademik kariyerini tamamen sonlandırabilecek ağır bir ihlaldir.",
+      "exampleUz": "O‘tkazilmagan so‘rovnomalar asosida to‘qima ma’lumot yaratish tadqiqotchining akademik faoliyatiga butkul chek qo‘yadigan og‘ir qoidabuzarlikdir.",
+      "exampleRu": "Создание сфабрикованных данных на основе непроведённых опросов — тяжкое нарушение, способное полностью завершить академическую карьеру.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_018",
+      "lemma": "çarpıtma",
+      "pos": "isim",
+      "uz": "soxtalashtirish, ma’lumotni buzib ko‘rsatish (falsifikatsiya)",
+      "ru": "фальсификация, намеренное искажение (данных)",
+      "exampleTr": "Hipotezi desteklemeyen ölçümleri gerekçesiz biçimde veri setinden çıkarmak bilimsel çarpıtma kapsamına girmektedir.",
+      "exampleUz": "Gipotezani qo‘llamaydigan o‘lchovlarni asossiz tarzda ma’lumotlar bazasidan olib tashlash ilmiy soxtalashtirish doirasiga kiradi.",
+      "exampleRu": "Безосновательное удаление из массива данных измерений, не подтверждающих гипотезу, относится к научной фальсификации.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_019",
+      "lemma": "dilimleme",
+      "pos": "isim",
+      "uz": "bitta tadqiqotni sun’iy ravishda ko‘p maqolaga bo‘lib chop etish (salami slicing)",
+      "ru": "дробление публикации («нарезка салями»)",
+      "exampleTr": "Tek bir veri setinin bütünlüğünü bozarak birden fazla küçük yayın üretmek yayın etiğinde dilimleme olarak eleştirilir.",
+      "exampleUz": "Yagona tadqiqot ma’lumotlarining yaxlitligini buzib bir nechta kichik maqolalar chiqarish nashr etikasida sun’iy bo‘laklash sifatida tanqid qilinadi.",
+      "exampleRu": "Разрушение целостности одного исследования ради выпуска нескольких мелких статей критикуется в издательской этике как дробление публикаций.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_020",
+      "lemma": "haksız yazarlık",
+      "pos": "tamlama",
+      "uz": "nohaq mualliflik (hissa qo‘shmagan shaxsni muallif etib yozish)",
+      "ru": "неправомерное (почётное) авторство",
+      "exampleTr": "Araştırma tasarımına ve yazımına aktif katkı sunmayan kişilerin makale künyesine eklenmesi haksız yazarlık ihlalidir.",
+      "exampleUz": "Tadqiqot dizayni va yozilishiga faol hissa qo‘shmagan shaxslarni maqola mualliflari qatoriga kiritish nohaq mualliflik buzilishidir.",
+      "exampleRu": "Включение в список авторов лиц, не внёсших реального вклада в исследование и текст, является нарушением в виде неправомерного авторства.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_021",
+      "lemma": "hayalet yazarlık",
+      "pos": "tamlama",
+      "uz": "yashirin mualliflik (asl yozuvchini ko‘rsatmaslik)",
+      "ru": "теневое (призрачное) авторство",
+      "exampleTr": "Metni fiilen kaleme alan araştırmacının adını gizleyen hayalet yazarlık uygulaması bilimsel şeffaflıkla bağdaşmaz.",
+      "exampleUz": "Matnni amalda yozgan tadqiqotchining nomini yashiruvchi pinhona mualliflik amaliyoti ilmiy shaffoflikka ziddir.",
+      "exampleRu": "Практика теневого авторства, скрывающая имя исследователя, фактически написавшего текст, несовместима с научной прозрачностью.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_022",
+      "lemma": "çıkar çatışması",
+      "pos": "tamlama",
+      "uz": "manfaatlar to‘qnashuvi",
+      "ru": "конфликт интересов",
+      "exampleTr": "Dergiye gönderilen her makalenin sonunda finansal destekçiler ve olası çıkar çatışması beyanı açıkça yer almalıdır.",
+      "exampleUz": "Jurnalga yuborilgan har bir maqola oxirida moliyaviy homiylar hamda ehtimoliy manfaatlar to‘qnashuvi bayonoti ochiq ko‘rsatilishi lozim.",
+      "exampleRu": "В конце каждой направляемой в журнал статьи должны быть открыто указаны источники финансирования и заявление о возможном конфликте интересов.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_023",
+      "lemma": "etik ihlal",
+      "pos": "tamlama",
+      "uz": "axloqiy/etik qoidabuzarlik",
+      "ru": "нарушение этических норм",
+      "exampleTr": "Yayın kurulu, hakem değerlendirmesi sırasında tespit edilen ciddi bir etik ihlal nedeniyle makaleyi süreçten çıkardı.",
+      "exampleUz": "Tahririyat kengashi taqriz jarayonida aniqlangan jiddiy etik qoidabuzarlik sababli maqolani ko‘rib chiqishdan chetlatdi.",
+      "exampleRu": "Редакционная коллегия сняла статью с рассмотрения из-за серьёзного этического нарушения, выявленного при рецензировании.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_024",
+      "lemma": "benzerlik oranı",
+      "pos": "tamlama",
+      "uz": "o‘xshashlik foizi (antiplagiat tekshiruvida)",
+      "ru": "процент совпадений (оригинальности)",
+      "exampleTr": "Enstitü yönetmeliğine göre kaynakça hariç tutulduğunda yüksek lisans tezinde benzerlik oranı yüzde on beşi geçmemelidir.",
+      "exampleUz": "Institut nizomiga ko‘ra adabiyotlar ro‘yxati chiqarib tashlanganda magistrlik dissertatsiyasida o‘xshashlik foizi o‘n beshdan oshmasligi kerak.",
+      "exampleRu": "По регламенту института без учёта библиографии процент совпадений в магистерской диссертации не должен превышать пятнадцати.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_025",
+      "lemma": "benzerlik raporu",
+      "pos": "tamlama",
+      "uz": "o‘xshashlik hisoboti (antiplagiat xulosasi)",
+      "ru": "отчёт о проверке на заимствования",
+      "exampleTr": "Danışman öğretim üyesi, tez savunmasından önce sistemden alınan ayrıntılı benzerlik raporunu tek tek inceledi.",
+      "exampleUz": "Ilmiy rahbar dissertatsiya himoyasidan oldin tizimdan olingan batafsil o‘xshashlik hisobotini birma-bir tekshirdi.",
+      "exampleRu": "Научный руководитель перед защитой диссертации построчно изучил подробный отчёт о проверке на заимствования.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_026",
+      "lemma": "birincil kaynak",
+      "pos": "tamlama",
+      "uz": "birlamchi manba",
+      "ru": "первоисточник",
+      "exampleTr": "Tarihsel veya kuramsal bir iddiayı doğrularken yorumlara bağlı kalmadan doğrudan birincil kaynağa ulaşmak esastır.",
+      "exampleUz": "Tarixiy yoki nazariy da’voni tasdiqlashda talqinlarga bog‘lanib qolmasdan bevosita birlamchi manbaga murojaat qilish asosiy qoidadir.",
+      "exampleRu": "При проверке исторического или теоретического тезиса важно обращаться непосредственно к первоисточнику, не ограничиваясь пересказами.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_027",
+      "lemma": "ikincil kaynak",
+      "pos": "tamlama",
+      "uz": "ikkilamchi manba",
+      "ru": "вторичный источник",
+      "exampleTr": "Asıl esere erişilemediği durumlarda aktaran ibaresiyle ikincil kaynak gösterilebilir; ne var ki bu yöntem ölçülü kullanılmalıdır.",
+      "exampleUz": "Asl asarga yetib borish imkonsiz bo‘lgan holatlarda keltiruvchi orqali ikkilamchi manba ko‘rsatilishi mumkin; biroq bu usul me’yorida qo‘llanishi kerak.",
+      "exampleRu": "Когда оригинал недоступен, можно сослаться на вторичный источник с пометкой о цитировании; тем не менее этот приём следует применять умеренно.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_028",
+      "lemma": "kaynakça biçemi",
+      "pos": "tamlama",
+      "uz": "adabiyotlar ro‘yxati uslubi (APA, MLA, Chicago va b.)",
+      "ru": "стиль библиографического оформления",
+      "exampleTr": "Metin içi göndermelerle son sayfadaki dizin arasında tek bir kaynakça biçemi tutarlı biçimde korunmalıdır.",
+      "exampleUz": "Matn ichidagi havolalar bilan oxirgi sahifadagi ro‘yxat o‘rtasida yagona bibliografik uslub izchil saqlanishi lozim.",
+      "exampleRu": "Между внутритекстовыми ссылками и списком литературы в конце работы необходимо последовательно соблюдать единый библиографический стиль.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_029",
+      "lemma": "son not",
+      "pos": "tamlama",
+      "uz": "matn oxiridagi izoh (endnote)",
+      "ru": "концевая сноска (примечание в конце текста)",
+      "exampleTr": "Sayfa düzenini sade tutmak isteyen bazı tarih dergileri, açıklayıcı dipnotlar yerine makale bitiminde son not kullanımını ister.",
+      "exampleUz": "Sahifa ko‘rinishini sodda saqlashni istagan ayrim tarix jurnallari sahifa osti izohi o‘rniga maqola oxiridagi izohlarni talab qiladi.",
+      "exampleRu": "Некоторые исторические журналы ради лаконичной вёрстки требуют использовать концевые сноски вместо постраничных примечаний.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_030",
+      "lemma": "künye",
+      "pos": "isim",
+      "uz": "bibliografik tavsif, nashr pasporti",
+      "ru": "выходные данные, библиографическое описание",
+      "exampleTr": "Kaynakçaya eklenen her kitabın künye bilgisinde yazar adı, basım yılı, yayınevi ve basım yeri eksiksiz yer almalıdır.",
+      "exampleUz": "Adabiyotlar ro‘yxatiga kiritilgan har bir kitobning bibliografik tavsifida muallif nomi, nashr yili, nashriyot va joyi to‘liq ko‘rsatilishi kerak.",
+      "exampleRu": "В библиографическом описании каждой книги должны без пропусков указываться автор, год издания, издательство и место выхода.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_031",
+      "lemma": "sayfa aralığı",
+      "pos": "tamlama",
+      "uz": "sahifalar oralig‘i",
+      "ru": "диапазон страниц",
+      "exampleTr": "Dergi makalelerine ve derleme kitap bölümlerine kaynakçada mutlaka başlangıç ve bitişi gösteren sayfa aralığı eklenir.",
+      "exampleUz": "Jurnal maqolalari hamda to‘plam kitob bo‘limlari uchun adabiyotlar ro‘yxatida albatta boshlanish va tugash sahifalari oralig‘i ko‘rsatiladi.",
+      "exampleRu": "В библиографических записях журнальных статей и глав сборников обязательно указывается диапазон страниц от начала до конца.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_032",
+      "lemma": "blok alıntı",
+      "pos": "tamlama",
+      "uz": "uzun/blokli iqtibos (40+ so‘zlik ichkariga surilgan iqtibos)",
+      "ru": "блочная цитата",
+      "exampleTr": "Kırk sözcüğü aşan doğrudan aktarımlar tırnak işareti konulmadan soldan girintili bir blok alıntı biçiminde düzenlenir.",
+      "exampleUz": "Qirq so‘zdan oshadigan to‘g‘ridan-to‘g‘ri iqtiboslar qo‘shtirnoqsiz, chapdan chekinish bilan blokli iqtibos shaklida rasmiylashtiriladi.",
+      "exampleRu": "Прямые цитаты объёмом более сорока слов оформляются без кавычек в виде блочной цитаты с отступом слева.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_033",
+      "lemma": "çift kör hakemlik",
+      "pos": "tamlama",
+      "uz": "ikki tomonlama yopiq taqriz (double-blind peer review)",
+      "ru": "двойное слепое рецензирование",
+      "exampleTr": "Yazar ile değerlendiricinin kimliklerinin karşılıklı gizlendiği çift kör hakemlik süreci akademik tarafsızlığı güvence altına alır.",
+      "exampleUz": "Muallif va taqrizchining shaxsi o‘zaro sir tutiladigan ikki tomonlama yopiq taqriz jarayoni akademik xolislikni kafolatlaydi.",
+      "exampleRu": "Процесс двойного слепого рецензирования, при котором личности автора и рецензента взаимно скрыты, гарантирует академическую беспристрастность.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_034",
+      "lemma": "dizin",
+      "pos": "isim",
+      "uz": "indeks, ko‘rsatkich (ilmiy bazalar va kitob oxiri ko‘rsatkichi)",
+      "ru": "индекс, указатель (научная база индексирования)",
+      "exampleTr": "Uluslararası saygın bir dizin tarafından taranan dergiler, katı yayın etiği ve düzenli basım ölçütlerine uymak zorundadır.",
+      "exampleUz": "Xalqaro nufuzli indeks tomonidan qamrab olingan jurnallar qat’iy nashr etikasi va muntazam chop etish mezonlariga rioya qilishi shart.",
+      "exampleRu": "Журналы, индексируемые авторитетной международной базой, обязаны соблюдать строгие нормы издательской этики и регулярность выпуска.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_035",
+      "lemma": "etki faktörü",
+      "pos": "tamlama",
+      "uz": "impakt-faktor (jurnalning o‘rtacha iqtiboslanish ko‘rsatkichi)",
+      "ru": "импакт-фактор",
+      "exampleTr": "Bir derginin yüksek etki faktörü taşıması önemli bir göstergedir; bununla birlikte tek tek makalelerin niteliği bağımsız değerlendirilmelidir.",
+      "exampleUz": "Jurnalning yuqori impakt-faktorga ega bo‘lishi muhim ko‘rsatkichdir; shu bilan birga alohida maqolalarning sifati mustaqil baholanishi kerak.",
+      "exampleRu": "Высокий импакт-фактор журнала — важный показатель; вместе с тем качество отдельных статей следует оценивать самостоятельно.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_036",
+      "lemma": "atıf dizini",
+      "pos": "tamlama",
+      "uz": "iqtiboslar indeksi",
+      "ru": "индекс цитирования",
+      "exampleTr": "Araştırmacılar, belirli bir kuramın yıllar içindeki yayılımını izlemek için kapsamlı bir atıf dizini üzerinden tarama yapmaktadır.",
+      "exampleUz": "Tadqiqotchilar muayyan nazariyaning yillar davomida tarqalishini kuzatish uchun keng qamrovli iqtiboslar indeksi orqali qidiruv olib boradilar.",
+      "exampleRu": "Чтобы проследить распространение определённой теории по годам, исследователи ведут поиск по крупному индексу цитирования.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_037",
+      "lemma": "bilimsel katkı",
+      "pos": "tamlama",
+      "uz": "ilmiy hissa",
+      "ru": "научный вклад",
+      "exampleTr": "Özetin son cümlesinde çalışmanın mevcut bilgi birikimine hangi özgün bilimsel katkıyı sunduğu açıkça vurgulanmalıdır.",
+      "exampleUz": "Referatning oxirgi gapida tadqiqot mavjud bilimlar zaxirasiga qanday o‘ziga xos ilmiy hissa qo‘shgani aniq ta’kidlanishi kerak.",
+      "exampleRu": "В последнем предложении аннотации следует чётко подчеркнуть, какой оригинальный научный вклад работа вносит в существующее знание.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_038",
+      "lemma": "literatür boşluğu",
+      "pos": "tamlama",
+      "uz": "ilmiy adabiyotdagi bo‘shliq (research gap)",
+      "ru": "пробел в научной литературе",
+      "exampleTr": "Giriş bölümünün temel işlevi, önceki çalışmaları sentezleyerek bu makalenin doldurmayı amaçladığı literatür boşluğunu göstermektir.",
+      "exampleUz": "Kirish bo‘limining asosiy vazifasi avvalgi tadqiqotlarni sintez qilib ushbu maqola to‘ldirishni ko‘zlagan ilmiy bo‘shliqni ko‘rsatishdir.",
+      "exampleRu": "Главная задача введения — синтезировать предыдущие работы и показать пробел в литературе, который стремится заполнить статья.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_039",
+      "lemma": "araştırma boşluğu",
+      "pos": "tamlama",
+      "uz": "tadqiqotdagi o‘rganilmagan bo‘shliq",
+      "ru": "исследовательский пробел",
+      "exampleTr": "Kırsal okullardaki dijital eşitsizliğe dair boylamsal verilerin azlığı alanda belirgin bir araştırma boşluğu bırakmaktadır.",
+      "exampleUz": "Qishloq maktablaridagi raqamli tengsizlik bo‘yicha uzoq muddatli ma’lumotlarning kamligi sohada yaqqol tadqiqot bo‘shlig‘ini qoldirmoqda.",
+      "exampleRu": "Нехватка лонгитюдных данных о цифровом неравенстве в сельских школах оставляет заметный исследовательский пробел.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_040",
+      "lemma": "kuramsal boşluk",
+      "pos": "tamlama",
+      "uz": "nazariy bo‘shliq",
+      "ru": "теоретический пробел",
+      "exampleTr": "Saha çalışmaları hızla çoğalsa da kavramlar arasındaki ilişkiyi açıklayan modellerin eksikliği ciddi bir kuramsal boşluk doğurmaktadır.",
+      "exampleUz": "Dala tadqiqotlari tez ko‘payayotgan bo‘lsa-da, tushunchalar o‘rtasidagi aloqani tushuntiruvchi modellar yetishmasligi jiddiy nazariy bo‘shliq tug‘dirmoqda.",
+      "exampleRu": "Хотя полевых исследований становится всё больше, нехватка моделей, объясняющих связь между понятиями, создаёт серьёзный теоретический пробел.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_041",
+      "lemma": "ortak eğilim",
+      "pos": "tamlama",
+      "uz": "umumiy tendensiya",
+      "ru": "общая тенденция",
+      "exampleTr": "Son beş yılda yayımlanan makaleler karşılaştırıldığında karma yöntem kullanımına doğru güçlü bir ortak eğilim göze çarpmaktadır.",
+      "exampleUz": "So‘nggi besh yilda chop etilgan maqolalar qiyoslanganda aralash metodlarni qo‘llashga qaratilgan kuchli umumiy tendensiya ko‘zga tashlanadi.",
+      "exampleRu": "При сопоставлении статей последних пяти лет заметна устойчивая общая тенденция к применению смешанных методов.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_042",
+      "lemma": "ayrışan bulgular",
+      "pos": "tamlama",
+      "uz": "bir-biridan farqlanuvchi/zid natijalar",
+      "ru": "расходящиеся результаты",
+      "exampleTr": "Adil bir literatür sentezi yalnızca uyumlu sonuçları değil farklı örneklemlerden çıkan ayrışan bulguları da tartışmaya açar.",
+      "exampleUz": "Xolis adabiyotlar sintezi faqat uyg‘un natijalarni emas, balki turli tanlanmalardan chiqqan farqlanuvchi natijalarni ham muhokamaga qo‘yadi.",
+      "exampleRu": "Добросовестный синтез литературы включает в обсуждение не только согласующиеся выводы, но и расходящиеся результаты из разных выборок.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_043",
+      "lemma": "örtüşen bulgular",
+      "pos": "tamlama",
+      "uz": "mos keluvchi/kesishuvchi natijalar",
+      "ru": "совпадающие (пересекающиеся) результаты",
+      "exampleTr": "Üç ayrı coğrafyada yürütülen bağımsız çalışmaların ürettiği örtüşen bulgular, önerilen modelin dış geçerliğini pekiştirmektedir.",
+      "exampleUz": "Uchta alohida mintaqada olib borilgan mustaqil tadqiqotlarning mos keluvchi natijalari taklif etilgan modelning tashqi validligini mustahkamlaydi.",
+      "exampleRu": "Совпадающие результаты независимых исследований в трёх разных регионах укрепляют внешнюю валидность предложенной модели.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_044",
+      "lemma": "tematik sınıflandırma",
+      "pos": "tamlama",
+      "uz": "mavzuiy/tematik tasniflash",
+      "ru": "тематическая классификация",
+      "exampleTr": "Kaynakları yalnızca yayım yılına göre dizmek yerine tematik sınıflandırma yapmak okuyucuya tartışmanın eksenlerini hızla gösterir.",
+      "exampleUz": "Manbalarni faqat nashr yiliga qarab tizish o‘rniga tematik tasniflash o‘quvchiga munozaraning asosiy yo‘nalishlarini tez ko‘rsatadi.",
+      "exampleRu": "Тематическая классификация источников вместо простой хронологической расстановки быстро раскрывает читателю оси дискуссии.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_045",
+      "lemma": "eleştirel değerlendirme",
+      "pos": "tamlama",
+      "uz": "tanqidiy baholash",
+      "ru": "критическая оценка",
+      "exampleTr": "İyi bir akademik özet ve sentez metni, mevcut araştırmaların güçlü yanlarıyla birlikte sınırlılıklarını da içeren eleştirel değerlendirme sunar.",
+      "exampleUz": "Yaxshi akademik referat va sintez matni mavjud tadqiqotlarning kuchli tomonlari bilan birga cheklovlarini ham qamrab olgan tanqidiy bahoni taqdim etadi.",
+      "exampleRu": "Качественный академический синтез предлагает критическую оценку, отражающую как сильные стороны, так и ограничения существующих работ.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_046",
+      "lemma": "çapraz başvuru",
+      "pos": "tamlama",
+      "uz": "o‘zaro havola (cross-reference)",
+      "ru": "перекрёстная ссылка",
+      "exampleTr": "Kapsamlı tezlerde okuyucunun ilgili tablo ve ek belgelere kolayca ulaşabilmesi için düzenli bir çapraz başvuru sistemi kurulur.",
+      "exampleUz": "Katta hajmli dissertatsiyalarda o‘quvchi tegishli jadval va ilova hujjatlarga oson o‘tishi uchun tartibli o‘zaro havola tizimi tuziladi.",
+      "exampleRu": "В объёмных диссертациях выстраивается чёткая система перекрёстных ссылок, чтобы читатель легко находил нужные таблицы и приложения.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_047",
+      "lemma": "geri çekme",
+      "pos": "isim",
+      "uz": "maqolani nashrdan qaytarib olish (retraksiya)",
+      "ru": "отзыв публикации, ретракция",
+      "exampleTr": "Veri analizinde telafi edilemez bir çarpıtma kanıtlandığında dergi editörlüğü kamuya açık bir geri çekme bildirimi yayımlar.",
+      "exampleUz": "Ma’lumot tahlilida tuzatib bo‘lmaydigan soxtalashtirish isbotlanganda jurnal tahririyati ommaviy retraksiya e’lonini chop etadi.",
+      "exampleRu": "При доказательстве неисправимой фальсификации данных редакция журнала публикует открытое уведомление об отзыве статьи.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_048",
+      "lemma": "açık erişim",
+      "pos": "tamlama",
+      "uz": "ochiq kirish (open access)",
+      "ru": "открытый доступ",
+      "exampleTr": "Kamu kaynaklarıyla desteklenen araştırmaların açık erişim ilkeleriyle yayımlanması bilimsel bilginin dolaşımını hızlandırmaktadır.",
+      "exampleUz": "Davlat mablag‘lari hisobidan moliyalashtirilgan tadqiqotlarning ochiq kirish tamoyillari asosida chop etilishi ilmiy bilim aylanishini tezlashtirmoqda.",
+      "exampleRu": "Публикация исследований, финансируемых из общественных фондов, в открытом доступе ускоряет циркуляцию научных знаний.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_049",
+      "lemma": "yayın etiği",
+      "pos": "tamlama",
+      "uz": "nashr etikasi",
+      "ru": "публикационная этика",
+      "exampleTr": "Yayın etiği ilkeleri, yazarların olduğu kadar hakemlerin ve editörlerin de şeffaflık ile gizlilik sorumluluklarını tanımlar.",
+      "exampleUz": "Nashr etikasi tamoyillari mualliflar bilan bir qatorda taqrizchilar va muharrirlarning ham shaffoflik hamda maxfiylik mas’uliyatini belgilaydi.",
+      "exampleRu": "Принципы публикационной этики определяют обязанности по прозрачности и конфиденциальности не только авторов, но и рецензентов с редакторами.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_11_050",
+      "lemma": "sorumlu yazar",
+      "pos": "tamlama",
+      "uz": "mas’ul muallif (yozishmalarni yurituvchi asosiy muallif)",
+      "ru": "ответственный автор (автор для переписки)",
+      "exampleTr": "Çok yazarlı çalışmalarda dergi editörüyle yazışmaları yürütmek ve hakem düzeltmelerini koordine etmek sorumlu yazarın görevidir.",
+      "exampleUz": "Ko‘p muallifli tadqiqotlarda jurnal muharriri bilan yozishmalarni yuritish va taqriz tuzatishlarini muvofiqlashtirish mas’ul muallifning vazifasidir.",
+      "exampleRu": "В коллективных работах ведение переписки с редактором журнала и координация правок по рецензиям входят в обязанности ответственного автора.",
+      "topic": "Akademik referat (özet), adabiyotlar sintezi va iqtibos etikasi (200+ so‘z)",
+      "cefrLevel": "C1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_c1_11_1",
+      "front": "Yapılandırılmış özet",
+      "ipa": "[ya-pı-lan-dı-rıl-MIŞ ö-ZET]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Tuzilmaviy referat / annotatsiya (Amaç, Yöntem, Bulgular, Sonuç bo‘limli)",
+      "backRu": "Структурированная аннотация",
+      "example": "Birçok hakemli tıp ve eğitim dergisi, başvuruda iki yüz elli sözcüklük yapılandırılmış özet talep etmektedir.",
+      "exampleUz": "Ko‘plab taqrizli tibbiyot va ta’lim jurnallari topshirishda ikki yuz ellik so‘zlik tuzilmaviy referat talab qiladi.",
+      "exampleRu": "Многие рецензируемые медицинские и педагогические журналы требуют при подаче структурированную аннотацию на двести пятьдесят слов."
+    },
+    {
+      "id": "fc_tr_c1_11_2",
+      "front": "Derleme makale",
+      "ipa": "[der-le-ME ma-ka-LE]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Sharhli ilmiy maqola (mavjud tadqiqotlarni tanqidiy sintez qiluvchi maqola)",
+      "backRu": "Обзорная научная статья",
+      "example": "Nitelikli bir derleme makale, son on yıldaki ayrışan bulguları tematik sınıflandırma içinde sentezler.",
+      "exampleUz": "Sifatli sharhli ilmiy maqola so‘nggi o‘n yildagi farqlanuvchi natijalarni mavzuiy tasnif ichida sintez qiladi.",
+      "exampleRu": "Качественная обзорная статья синтезирует расходящиеся результаты последнего десятилетия в рамках тематической классификации."
+    },
+    {
+      "id": "fc_tr_c1_11_3",
+      "front": "Aktarım fiili",
+      "ipa": "[ak-ta-RIM fi-i-li]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Iqtibos / uzatish fe’li (savunmak, ileri sürmek, saptamak, işaret etmek)",
+      "backRu": "Глагол передачи чужой речи (цитирования)",
+      "example": "Doğru seçilmiş bir aktarım fiili, yazarın alıntıladığı görüşe katılıp katılmadığını incelikle yansıtır.",
+      "exampleUz": "To‘g‘ri tanlangan iqtibos fe’li muallifning keltirilayotgan fikrga qo‘shilish yoki masofa saqlashini nozik tarzda aks ettiradi.",
+      "exampleRu": "Точно подобранный глагол цитирования тонко передаёт, разделяет ли автор цитируемую точку зрения или дистанцируется от неё."
+    },
+    {
+      "id": "fc_tr_c1_11_4",
+      "front": "Açımlama",
+      "ipa": "[a-çım-la-MA]",
+      "partOfSpeech": "isim",
+      "backUz": "Parafraz (manba fikrini o‘z so‘zlari va yangi sintaksis bilan havolali qayta bayon etish)",
+      "backRu": "Перефразирование, парафраз",
+      "example": "Özgün bir açımlama, kaynak cümlenin yalnızca kelimelerini değil söz dizimsel yapısını da dönüştürerek atıf vermeyi gerektirir.",
+      "exampleUz": "Haqiqiy parafraz manba jumlasining faqat so‘zlarini emas, sintaktik tuzilishini ham o‘zgartirib havola berishni talab qiladi.",
+      "exampleRu": "Подлинное перефразирование требует перестроить не только лексику, но и синтаксис исходной фразы с обязательной ссылкой."
+    },
+    {
+      "id": "fc_tr_c1_11_5",
+      "front": "Yamalı intihal",
+      "ipa": "[ya-ma-LI in-ti-HAL]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Mozaik / yamoqli plagiat (turli manbalardan parchalarni yengil o‘zgartirib ulab chiqish)",
+      "backRu": "Мозаичный плагиат",
+      "example": "Farklı makalelerden alınan cümleleri birkaç eş anlamlıyla değiştirip birleştirmek, açımlama değil yamalı intihaldir.",
+      "exampleUz": "Turli maqolalardan olingan jumlalarni bir necha sinonim bilan o‘zgartirib ulash parafraz emas, yamoqli plagiatdir.",
+      "exampleRu": "Соединение фраз из разных статей с заменой пары слов синонимами — не перефразирование, а мозаичный плагиат."
+    },
+    {
+      "id": "fc_tr_c1_11_6",
+      "front": "Dilimleme",
+      "ipa": "[di-lim-le-ME]",
+      "partOfSpeech": "isim",
+      "backUz": "Bitta tadqiqotni sun’iy ravishda bir necha maqolaga bo‘lib chop etish qoidabuzarligi",
+      "backRu": "Дробление публикации («нарезка салями»)",
+      "example": "Tek bir saha araştırmasının verilerini yapay biçimde bölerek üç makaleye yaymak, yayın etiği açısından dilimleme ihlalidir.",
+      "exampleUz": "Bitta dala tadqiqoti ma’lumotlarini sun’iy bo‘lib uchta maqolaga yoyish nashr etikasi bo‘yicha «dilimleme» qoidabuzarligidir.",
+      "exampleRu": "Искусственное разделение данных одного полевого исследования на три статьи считается нарушением этики («dilimleme»)."
+    },
+    {
+      "id": "fc_tr_c1_11_7",
+      "front": "Çift kör hakemlik",
+      "ipa": "[çift kör ha-kem-LİK]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Ikki tomonlama yopiq taqriz (muallif va taqrizchi bir-birining shaxsini bilmaydi)",
+      "backRu": "Двойное слепое рецензирование",
+      "example": "Çift kör hakemlik sürecinde değerlendirmenin tarafsız kalması için yazar adı metinden ve dosya üst verilerinden silinir.",
+      "exampleUz": "Ikki tomonlama yopiq taqriz jarayonida baholash xolis qolishi uchun muallif ismi matndan va fayl metama’lumotlaridan o‘chiriladi.",
+      "exampleRu": "При двойном слепом рецензировании для беспристрастности имя автора удаляется из текста и метаданных файла."
+    },
+    {
+      "id": "fc_tr_c1_11_8",
+      "front": "Literatür boşluğu",
+      "ipa": "[li-te-ra-TÜR boş-lu-u]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Ilmiy adabiyotdagi o‘rganilmagan bo‘shliq (yangi tadqiqotning asosiy dalili)",
+      "backRu": "Пробел в научной литературе",
+      "example": "İyi kurgulanmış bir giriş bölümü, mevcut bulguları sentezleyerek çalışmanın hangi literatür boşluğunu doldurduğunu netleştirir.",
+      "exampleUz": "Puxta qurilgan kirish bo‘limi mavjud natijalarni sintez qilib, tadqiqot qaysi ilmiy bo‘shliqni to‘ldirishini aniqlashtiradi.",
+      "exampleRu": "Хорошо выстроенное введение синтезирует известные результаты и чётко показывает, какой пробел в литературе закрывает работа."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_c1_11_m1",
+      "skillDomain": "writing",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Alan Editörü: Gönderdiğiniz taslağın genel benzerlik oranı yüzde dokuz çıktı; ancak literatür bölümünde bir paragrafın kaynak makaleyle neredeyse aynı söz dizimini koruyup yalnızca birkaç sözcüğü değiştirdiğini fark ettik. Bu düzeltmeyi nasıl yapacaksınız?",
+        "Sorumlu Yazar: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Mas’ul muallifning («sorumlu yazar») nashr etikasini chuqur anglovchi va professional C1 javobini tanlang:",
+      "textRu": "Выберите профессиональный ответ ответственного автора («sorumlu yazar»), демонстрирующий глубокое понимание публикационной этики C1:",
+      "options": [
+        "Uyarınız için teşekkür ederim; genel benzerlik oranının düşük olması yamalı intihal riskini ortadan kaldırmaz. İlgili paragrafı birincil kaynağa yeniden başvurarak tamamen özgün bir açımlama ile baştan kurgulayacak, eksiksiz metin içi atıf ekleyecek ve gerekli doğrudan alıntıları tırnak içine alacağım.",
+        "Benzerlik raporu yüzde on beşin altında olduğu için hiçbir etik ihlal söz konusu değildir; bu nedenle paragrafı değiştirmeden yalnızca eş anlamlı iki sözcük daha eklemem yeterlidir.",
+        "Sorunu çözmek için aynı verileri iki kısa makaleye bölerek dilimleme yapacağım ve metindeki tüm birincil kaynakları ikincil kaynaklarla değiştireceğim.",
+        "Bu paragrafı daha önce kendi yayımladığım makaleden aldığım için atıf vermeme gerek yok; ayrıca çift kör hakemlik dosyasına adımı açıkça yazacağım."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variantda past «benzerlik oranı» «yamalı intihal» ni oqlamasligi tan olinib, birlamchi manbaga qaytib to‘liq yangi «açımlama» qurish va aniq havola berish majburiyati C1 tahririyat tilida ifodalangan.",
+      "explanationRu": "Первый ответ признаёт, что низкий процент совпадений не оправдывает мозаичный плагиат, и предлагает корректное исправление через возврат к первоисточнику и полноценное перефразирование со ссылкой.",
+      "explanations": [
+        "To‘g‘ri! Mas’ul muallif muammoni tan olib, nashr etikasi qoidalariga to‘liq mos aniq yechim taklif qiladi.",
+        "Yana ikki sinonim almashtirish «yamalı intihal» ni bartaraf etmaydi, balki uni davom ettiradi.",
+        "«Dilimleme» (sun’iy bo‘lish) va ikkilamchi manbaga o‘tish yangi etik qoidabuzarlik keltirib chiqaradi.",
+        "O‘zining avvalgi matnini havolasiz ko‘chirish — «öz intihal», yopiq taqriz fayliga ism yozish esa «çift kör hakemlik» ni buzadi."
+      ]
+    },
+    {
+      "id": "q_tr_c1_11_m2",
+      "skillDomain": "writing",
+      "questionType": "word_match",
+      "difficulty": "hard",
+      "text": "Nashr etikasi («yayın etiği») buzilishlarining har bir turkcha atamasini uning aniq ta’rifi bilan juftlang:",
+      "textRu": "Сопоставьте каждый термин нарушения публикационной этики с его точным определением:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "yamalı intihal",
+          "right": "Turli manbalardan olingan parchalarni sintaksisini saqlab bir necha sinonim bilan ulab chiqish"
+        },
+        {
+          "id": "p2",
+          "left": "dilimleme",
+          "right": "Bitta tadqiqot ma’lumotlarini nashr sonini ko‘paytirish uchun sun’iy ravishda bir necha maqolaga bo‘lish"
+        },
+        {
+          "id": "p3",
+          "left": "hayalet yazarlık",
+          "right": "Maqolani yozishda asosiy ilmiy hissa qo‘shgan haqiqiy muallifning ismini ataylab yashirish"
+        },
+        {
+          "id": "p4",
+          "left": "çarpıtma",
+          "right": "Mavjud tadqiqot natijalari yoki o‘lchov ma’lumotlarini ko‘zlangan xulosaga moslab ataylab buzib ko‘rsatish"
+        }
+      ],
+      "explanation": "«Yamalı intihal» = mozaik plagiat, «dilimleme» = sun’iy parchalash (salami slicing), «hayalet yazarlık» = yashirin mualliflik, «çarpıtma» = ma’lumot falsifikatsiyasi.",
+      "explanationRu": "«Yamalı intihal» = мозаичный плагиат, «dilimleme» = дробление публикации, «hayalet yazarlık» = теневое авторство, «çarpıtma» = фальсификация данных."
+    },
+    {
+      "id": "q_tr_c1_11_m3",
+      "skillDomain": "writing",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Adabiyotlar sintezida muallif bir tadqiqotchining bahsli tezisiga tanqidiy masofa saqlab havola bermoqchi, ikkinchi tadqiqotchining empirik natijasini esa xolis fakt sifatida qayd etmoqchi. Qaysi jumlada «aktarım fiili» juftligi eng nozik va aniq tanlangan?",
+      "textRu": "В синтезе литературы автор хочет дистанцированно передать спорный тезис одного учёного и нейтрально констатировать эмпирический результат другого. В каком предложении пара глаголов цитирования («aktarım fiili») выбрана наиболее точно?",
+      "options": [
+        "Kaya (2023) kentsel dönüşümün her koşulda toplumsal uyumu güçlendirdiğini ileri sürmektedir; oysaki Demir ve Akın (2025) beş yıllık saha verilerine dayanarak kira artışlarının yerel dayanışma ağlarını zayıflattığını saptamaktadır.",
+        "Kaya (2023) kentsel dönüşümün her koşulda toplumsal uyumu güçlendirdiğini kesinlikle kanıtlamıştır; Demir ve Akın (2025) ise bunu yalnızca tahmin etmektedir.",
+        "Kaya (2023) kentsel dönüşümü anlatıp durmaktadır; Demir ve Akın (2025) ise bu konuda biraz konuşmuştur.",
+        "Kaya (2023) kentsel dönüşümü aşırmaktadır; oysaki Demir ve Akın (2025) beş yıllık verileri çarpıtmaktadır."
+      ],
+      "correctIndex": 0,
+      "explanation": "Bahsli tezis uchun «ileri sürmektedir» (da’vo qilmoqda / ilgari surmoqda) muallifdan xolis masofa saqlaydi; besh yillik dala ma’lumotlari asosidagi empirik natija uchun esa «saptamaktadır» (aniqlamoqda / qayd etmoqda) eng aniq C1 «aktarım fiili» dir.",
+      "explanationRu": "Глагол «ileri sürmektedir» создаёт академическую дистанцию по отношению к спорному тезису, а «saptamaktadır» объективно фиксирует эмпирический результат полевого исследования.",
+      "explanations": [
+        "To‘g‘ri! «İleri sürmektedir» (bahsli tezis) + «oysaki» + «saptamaktadır» (empirik natija) — C1 adabiyotlar sintezining namunasi.",
+        "«Kesinlikle kanıtlamıştır» bahsli tezisga nisbatan masofa saqlamaydi, aksincha uni mutlaq haqiqat deb qabul qiladi.",
+        "«Anlatıp durmaktadır» va «biraz konuşmuştur» akademik registrga emas, kundalik so‘zlashuvga xos.",
+        "«Aşırmaktadır» (plagiat qilmoqda) va «çarpıtmaktadır» (soxtalashtirmoqda) dalilsiz etik ayblov bo‘lib, oddiy sintez fe’llari emas."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_c1_11_reinf",
+    "skillDomain": "writing",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Mustahkamlash: Bir akademik jurnalda chop etilgan maqolaning ma’lumotlari aslida hech qachon yig‘ilmagani («uydurma veri») va laboratoriya rahbari hech qanday ilmiy hissa qo‘shmasdan mualliflar qatoriga kiritilgani («haksız yazarlık») aniqlansa, xalqaro nashr etikasi bo‘yicha tahririyat qanday rasmiy chora ko‘radi?",
+    "textRu": "Закрепление: какую официальную меру должна принять редакция по стандартам международной публикационной этики, если в опубликованной статье выявлены фабрикация данных («uydurma veri») и неправомерное авторство («haksız yazarlık»)?",
+    "options": [
+      "Maqola bo‘yicha shaffof asoslantirilgan «geri çekme» (retraksiya) qarorini e’lon qiladi va bu haqda tegishli «atıf dizini» hamda muassasa etika qo‘mitasini xabardor qiladi",
+      "Maqolaning faqat «künye» va «sayfa aralığı» qismini o‘zgartirib, o‘quvchilarga bildirmasdan saqlab qoladi",
+      "Tadqiqotchidan maqolani «genişletilmiş özet» shakliga qisqartirib, «son not» qo‘shishni so‘raydi",
+      "Jurnalning «etki faktörü» pasaymasligi uchun qoidabuzarlikni yashirib, muallifga «açık erişim» mukofoti beradi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Og‘ir etik qoidabuzarliklar (`uydurma veri`, `çarpıtma`, `haksız yazarlık`) tasdiqlanganda xalqaro nashr etikasi shaffof «geri çekme» (retraksiya) e’lon qilishni va ilmiy jamoatchilik hamda indekslarni xabardor qilishni talab etadi.",
+    "explanationRu": "При подтверждении тяжких нарушений (`uydurma veri`, `haksız yazarlık`) международная публикационная этика требует прозрачной ретракции («geri çekme») с уведомлением индексов цитирования и этического комитета.",
+    "explanations": [
+      "To‘g‘ri! Shaffof «geri çekme» va etika qo‘mitasi/indekslarni xabardor qilish xalqaro nashr etikasining asosiy chorasidir.",
+      "Og‘ir soxtalashtirishni yashirincha tahrirlab qo‘yish ilmiy adabiyot ishonchliligini buzadi.",
+      "To‘qima ma’lumotli maqola qisqartirilib saqlab qolinmaydi, u nashrdan qaytarib olinadi.",
+      "Impakt-faktor uchun qoidabuzarlikni yashirish jurnalning o‘zining akademik obro‘siga jiddiy zarar yetkazadi."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "aşırma",
+      "turkishMeaningUz": "plagiat, o‘zganing matni yoki g‘oyasini o‘g‘irlab ko‘chirish (intihal)",
+      "turkishMeaningRu": "плагиат, присвоение чужого текста или идеи",
+      "uzbekLookalike": "oshirish",
+      "uzbekMeaning": "ko‘paytirish, yuksaltirish, darajasini oshirish (TR: artırmak / yükseltmek)",
+      "exampleTr": "Yayın etiği kurulu, taslakta tespit edilen aşırma nedeniyle makaleyi değerlendirme dışı bıraktı."
+    },
+    {
+      "turkish": "dizin",
+      "turkishMeaningUz": "ilmiy ma’lumotlar bazasi indeksi («atıf dizini», «TR Dizin») yoki kitob ko‘rsatkichi",
+      "turkishMeaningRu": "научный индекс цитирования, указатель",
+      "uzbekLookalike": "tizim",
+      "uzbekMeaning": "sistema, tartibga solingan tuzilma (TR: sistem / dizge)",
+      "exampleTr": "Araştırmacılar, derleme makale için uluslararası atıf dizinlerinde taranan hakemli dergileri seçti."
+    }
+  ],
+  "coversAuditGaps": [
+    "Writing 200+ word C1 structured academic abstracts (yapılandırılmış özet, özetçe, genişletilmiş özet) and thematic literature synthesis (sentezlemek, harmanlamak, örtüşen/ayrışan bulgular, literatür/kuramsal boşluk)",
+    "Academic citation ethics, reporting verbs (aktarım fiili), genuine paraphrasing (açımlama) vs mosaic/self plagiarism (yamalı/öz intihal, aşırma), salami slicing (dilimleme), peer review, and retraction governance"
+  ],
+  "culturalNoteUz": "Turkiyada oliy ta’lim tizimi (YÖK) va TÜBİTAK ULAKBİM tarkibidagi «TR Dizin» ilmiy jurnallari «çift kör hakemlik», «benzerlik raporu» (odatda adabiyotlar ro‘yxatisiz 15–20% chegara bilan birga mazmuniy nazorat) va «çıkar çatışması» bayonotini majburiy etib belgilagan; shuning uchun turkcha akademik atamalarni aniq bilish magistratura va doktorantura nashrlari uchun hal qiluvchi ahamiyatga ega.",
+  "culturalNoteRu": "В системе высшего образования Турции (YÖK) и базе «TR Dizin» при TÜBİTAK ULAKBİM обязательны двойное слепое рецензирование («çift kör hakemlik»), содержательная проверка отчёта о заимствованиях («benzerlik raporu») и декларация конфликта интересов («çıkar çatışması»), поэтому точное владение этой терминологией критически важно для публикаций.",
+  "reviewStatus": "published"
+}

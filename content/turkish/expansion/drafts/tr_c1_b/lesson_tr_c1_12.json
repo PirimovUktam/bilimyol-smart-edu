@@ -1,0 +1,1296 @@
+{
+  "id": "lesson_tr_c1_12",
+  "skillId": "skill_tr_speaking",
+  "skillDomain": "speaking",
+  "cefrLevel": "C1",
+  "estimatedMinutes": 32,
+  "episodeTitle": "12-qism · Akademik seminar muhokamasi: metodologik savol va diplomatik raddiya",
+  "title": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+  "titleRu": "Методологические вопросы и дипломатичное возражение на академическом семинаре",
+  "summary": "Ilmiy seminar, simpozium va dissertatsiya muhokamalarida metodologik savol yo‘llash, diplomatik yumshatish (hedging: naçizane, affınıza sığınarak, katkıda bulunmak adına, ihtiyat payı bırakmak), muloyim raddiya (metodolojik çekince, alternatif yorum, karşı tez, reddiye, bu noktada ayrışmak) va suhbatni shaxsiy tortishuv (münakaşa) ga aylantirmay konstruktiv kelishuv zamini (uzlaşı zemini, yapıcı diyalog) ga olib chiqish mahorati.",
+  "summaryRu": "Навыки постановки методологических вопросов, дипломатичного смягчения (hedging: naçizane, affınıza sığınarak, katkıda bulunmak adına, ihtiyat payı bırakmak), корректного возражения (metodolojik çekince, alternatif yorum, karşı tez, reddiye) и перевода академической полемики от личных препирательств (münakaşa) к конструктивному диалогу и консенсусу (uzlaşı zemini, yapıcı diyalog).",
+  "canDoUz": "Ilmiy seminar va panel muhokamalarida ma’ruzachining hissasini e’tirof etgan holda tadqiqot dizayni, tanlanma reprezentativligi va o‘lchov vositasi yuzasidan aniq metodologik savollar bera olaman, diplomatik raddiya bildira olaman hamda o‘z tezisimning chegaralarini chizib, muqobil talqinlarga vazmin va dalilli javob qaytara olaman.",
+  "canDoRu": "Могу на научных семинарах и панельных дискуссиях дипломатично формулировать методологические вопросы о дизайне исследования, репрезентативности выборки и измерительном инструменте, корректно выдвигать контраргументы, а также взвешенно и аргументированно защищать границы собственного тезиса.",
+  "sceneVisualId": "scene_academic_seminar",
+  "sceneVisualAltUz": "Universitet ilmiy seminari zalida moderator professor, ma’ruzachi doktorant hamda ikki nafar tadqiqotchi metodologik jadval va taqdimot slaydi atrofida konstruktiv muhokama olib bormoqda.",
+  "sceneVisualAltRu": "В зале университетского научного семинара профессор-модератор, докладчик и двое исследователей ведут конструктивное обсуждение методологии перед экраном с презентацией.",
+  "hookUz": "Tasavvur qiling: Istanbuldagi nufuzli ilmiy seminarda hamkasbingizning taqdimotida jiddiy metodologik bo‘shliqni payqadingiz — tanlanma faqat bitta shahardan olingan, natija esa butun mamlakatga umumlashtirilmoqda. «Xato qildingiz!» desangiz, suhbat darhol sovuq «münakaşa» ga aylanadi. C1 darajadagi haqiqiy akademik madaniyat — shaxsga emas, usulga qaratilgan «diplomatik üslup», «affınıza sığınarak», «naçizane» va «ihtiyat payı bırakmak» san’atidir. Bugun Prof. Dr. Selma, Dr. Kerem, Doç. Dr. Defne va Orhan bilan seminar muhokamasining eng nozik qoidalarini amalda egallaymiz!",
+  "hookRu": "Представьте: на престижном научном семинаре в Стамбуле вы заметили серьёзный методологический пробел в докладе коллеги — выборка ограничена одним городом, а вывод обобщается на всю страну. Прямолинейное «Вы ошибаетесь!» мгновенно превратит дискуссию в резкую перепалку («münakaşa»). Истинная академическая культура уровня C1 — это «diplomatik üslup», формулы смягчения («affınıza sığınarak», «naçizane», «ihtiyat payı bırakmak») и фокус на методе, а не на личности. Отработаем это искусство вместе с проф. Сельмой, д-ром Керемом, доц. Дефне и Орханом!",
+  "dialogueAudioId": "audio_tr_c1_12",
+  "dialogueLines": [
+    {
+      "speaker": "Selma",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Değerli meslektaşlarım, Dr. Kerem Bey'in eş zamansız çevrim içi derslerin akademik süreklilik üzerindeki etkisine dair kapsamlı sunumu için teşekkür ediyoruz. Şimdi soru-cevap bölümüne geçiyoruz; eleştirilerimizi akademik nezaket çerçevesinde ve yapıcı diyalog anlayışıyla paylaşmamızı rica ediyorum. İlk sözü Doç. Dr. Defne Hanım'a veriyorum.",
+      "uz": "Hurmatli hamkasblar, Dr. Kerem beyning asinxron onlayn darslarning akademik izchillikka ta’siri haqidagi keng qamrovli taqdimoti uchun minnatdorlik bildiramiz. Endi savol-javob bo‘limiga o‘tamiz; tanqidlarimizni akademik odob doirasida va konstruktiv muloqot ruhida bildirishimizni so‘rayman. Birinchi so‘zni Doç. Dr. Defne xonimga beraman.",
+      "ru": "Уважаемые коллеги, благодарим д-ра Керема за содержательный доклад о влиянии асинхронных онлайн-курсов на академическую устойчивость. Переходим к вопросам и ответам; прошу высказывать замечания в рамках академической вежливости и конструктивного диалога. Первое слово предоставляю доц. Дефне."
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Teşekkür ederim, Selma Hocam. Kerem Bey, öncelikle geniş veri setiniz ve sunumunuzdaki yöntemsel titizlik için sizi kutluyorum. Bununla birlikte, affınıza sığınarak bir noktaya açıklık getirmenizi rica edeceğim: Anketlerin yalnızca üç büyükşehirdeki vakıf üniversitelerinde uygulanması, örneklem temsiliyeti bakımından önemli bir metodolojik çekince doğurmuyor mu?",
+      "uz": "Rahmat, Selma ustoz. Kerem bey, avvalo keng ma’lumotlar to‘plamingiz va taqdimotingizdagi metodik puxtalik uchun sizni tabriklayman. Shu bilan birga, ma’zur tutasiz-u, bir jihatga oydinlik kiritishingizni so‘ramoqchiman: so‘rovnomalar faqat uchta yirik shahardagi vaqf universitetlarida o‘tkazilgani tanlanma reprezentativligi jihatidan jiddiy metodologik e’tiroz tug‘dirmaydimi?",
+      "ru": "Спасибо, профессор Сельма. Керем-бей, прежде всего поздравляю вас с масштабным массивом данных и методологической строгостью доклада. Вместе с тем, прошу прощения за вопрос, не могли бы вы прояснить один момент: проведение анкетирования лишь в частных университетах трёх мегаполисов не создаёт ли существенной методологической оговорки в плане репрезентативности выборки?"
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Defne Hocam, çalışmamızın kalbine dokunan son derece isabetli bir soru yönelttiniz; bu gerçekten haklı bir kaygı. Sizin de belirttiğiniz gibi mevcut aşamada devlet üniversiteleri ile Anadolu'daki küçük kampüsler veri tabanımıza dâhil edilmedi. Bu nedenle çalışmamızın kuramsal sınırlarını çizerek bulgularımızı yalnızca yüksek dijital altyapılı kent yerleşkeleriyle kısıtladık ve ulusal ölçekte keskin bir genellemeden özellikle kaçındık.",
+      "uz": "Defne ustoz, tadqiqotimiz mohiyatiga teguvchi nihoyatda o‘rinli savol yo‘lladingiz; bu chindan ham asosli xavotir. Siz ham ta’kidlaganingizdek, hozirgi bosqichda davlat universitetlari hamda Anadoludagi kichik kampuslar ma’lumotlar bazamizga kiritilmadi. Shu bois tadqiqotimizning nazariy chegaralarini aniq belgilab, natijalarimizni faqat yuqori raqamli infratuzilmaga ega shahar kampuslari bilan chekladik va mamlakat miqyosida keskin umumlashtirishdan ataylab tiyildik.",
+      "ru": "Дефне-ханым, вы задали исключительно меткий вопрос, затрагивающий самую суть работы; это вполне обоснованная обеспокоенность. Как вы справедливо отметили, на текущем этапе государственные вузы и небольшие кампусы Анатолии не вошли в базу. Поэтому мы очертили теоретические границы исследования, ограничив выводы городскими кампусами с развитой цифровой инфраструктурой, и намеренно воздержались от категоричных обобщений на всю страну."
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Bu sınırlandırmayı açıkça belirtmeniz çok kıymetli; ancak izin verirseniz sonuç slaydındaki bir hususun altını çizmek isterim. Orada eş zamansız videoların doğrudan ders bırakma oranını düşürdüğü ileri sürülüyor. Kontrol grubunun bulunmaması tasarımın zayıf halkasını oluştururken bu nedensellik iddiasını daha ihtiyatlı ifade etmek ve belirli bir ihtiyat payı bırakmak daha isabetli olmaz mı?",
+      "uz": "Ushbu cheklovni ochiq ko‘rsatishingiz juda qimmatli; biroq ruxsat bersangiz, xulosa slaydidagi bir jihatni alohida ta’kidlamoqchiman. U yerda asinxron videolar bevosita o‘qishni tashlab ketish darajasini pasaytirishi ilgari surilmoqda. Nazorat guruhi yo‘qligi dizaynning zaif bo‘g‘inini tashkil etib turgan bir paytda, ushbu sababiylik da’vosini ehtiyotkorroq ifodalash va ma’lum ehtiyot chegarasi qoldirish to‘g‘riroq bo‘lmaydimi?",
+      "ru": "Очень ценно, что вы прямо обозначаете это ограничение; однако позвольте особо подчеркнуть один момент на итоговом слайде. Там утверждается, что асинхронные видео напрямую снижают отсев студентов. Поскольку отсутствие контрольной группы составляет слабое звено дизайна, не было бы точнее сформулировать это утверждение о причинности более осторожно, оставив запас осторожности?"
+    },
+    {
+      "speaker": "Orhan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Sözünüzü balla kesiyorum, Defne Hocam; tam bu noktada tartışmaya katkıda bulunmak adına naçizane bir gözlemimi paylaşabilir miyim? Kerem Bey'in kullandığı öz bildirim ölçeğinin farklı bir kültürde geliştirilmiş bir ölçme aracı olduğunu fark ettim. Ben de veri kaynağını sorgulamak ve alternatif yorum sunmak açısından, öğrencilerin ders bırakmama eğiliminin videolardan ziyade rehberlik danışmanlığı sıklığından kaynaklanıp kaynaklanmadığını merak ediyorum.",
+      "uz": "Uzr, so‘zingizni bo‘lyapman, Defne ustoz; xuddi shu o‘rinda muhokamaga hissa qo‘shish maqsadida kamtarona bir kuzatuvimni ulashsam maylimi? Kerem bey qo‘llagan o‘z-o‘zini baholash shkalasi boshqa madaniyatda ishlab chiqilgan o‘lchov vositasi ekanini payqadim. Men ham ma’lumot manbasini tekshirish va muqobil talqin berish jihatidan talabalarning o‘qishda qolish moyilligi videolardan ko‘ra akademik maslahat uchrashuvlari tezligidan kelib chiqmaganmikan, deb qiziqyapman.",
+      "ru": "Прошу прощения, что перебиваю, Дефне-ханым; можно ли именно здесь в порядке дополнения к дискуссии поделиться скромным наблюдением? Я заметил, что использованная Керем-беем шкала самоотчёта — это измерительный инструмент, разработанный в иной культуре. Проверяя источник данных и предлагая альтернативную интерпретацию, хочу спросить: не могла ли устойчивость студентов зависеть скорее от частоты академического наставничества, чем от самих видео?"
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Her iki değerlendirme de makalemizi yayın öncesinde güçlendirecek son derece değerli tespitler. Öncelikle Orhan Bey'in belirttiği ölçme aracı konusunda ek kanıt sunmak isterim: Ölçeğimizin Türkçe uyarlaması geçen yıl iki bağımsız uzmanla doğrulayıcı faktör analizinden geçirildi ve güvenirlik katsayısı kabul edilebilir sınırların oldukça üzerinde çıktı. Yine de danışmanlık sıklığını karıştırıcı değişken olarak modele eklememiş olmamız önemli bir yöntemsel boşluk.",
+      "uz": "Har ikki baholash ham maqolamizni nashrdan oldin mustahkamlaydigan nihoyatda qimmatli kuzatuvlardir. Avvalo Orhan bey tilga olgan o‘lchov vositasi yuzasidan qo‘shimcha dalil keltirmoqchiman: shkalaning turkcha moslashtirilishi o‘tgan yili ikki mustaqil mutaxassis bilan tasdiqlovchi faktor tahlilidan o‘tkazildi va ishonchlilik koeffitsiyenti maqbul chegaralardan ancha yuqori chiqdi. Shunga qaramay, maslahat uchrashuvlari tezligini aralashuvchi o‘zgaruvchi sifatida modelga kiritmaganimiz muhim metodik bo‘shliqdir.",
+      "ru": "Обе оценки — исключительно ценные замечания, которые усилят нашу статью до публикации. Прежде всего по измерительному инструменту, упомянутому Орханом, хочу привести дополнительные доказательства: турецкая адаптация шкалы прошла в прошлом году конфирматорный факторный анализ у двух независимых экспертов, а коэффициент надёжности оказался значительно выше допустимых пределов. Тем не менее невключение частоты консультаций в модель как вмешивающейся переменной — действительно важный методологический пробел."
+    },
+    {
+      "speaker": "Selma",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Gördüğünüz gibi, yöntemsel eleştiri doğrudan kişiye değil araştırma tasarımına yöneldiğinde savunmacı bir münakaşa yerine konuyu derinleştiren üretken bir fikir alışverişi ortaya çıkıyor. Kerem Bey, Defne Hocamızın nedensellik uyarısına karşılık sonuç bölümünde savınızı yumuşatmayı mı yoksa karşı tezleri yanıtlayan yeni bir regresyon modeliyle savınızı desteklemeyi mi planlıyorsunuz?",
+      "uz": "Ko‘rib turganingizdek, metodik tanqid shaxsga emas, balki bevosita tadqiqot dizayniga yo‘naltirilganda himoyalanuvchi tortishuv o‘rniga mavzuni chuqurlashtiruvchi samarali fikr almashinuvi yuzaga keladi. Kerem bey, Defne ustozimizning sababiylik borasidagi ogohlantirishiga javoban xulosa bo‘limida da’voingizni yumshatishni rejalashtiryapsizmi yoki qarshi tezislarga javob beruvchi yangi regressiya modeli bilan tezisingizni dalillamoqchimisiz?",
+      "ru": "Как видите, когда методологическая критика направлена на дизайн исследования, а не на личность, вместо оборонительного препирательства возникает плодотворный обмен идеями, углубляющий тему. Керем-бей, в ответ на предостережение Дефне-ханым о причинности вы планируете смягчить свой тезис в заключении или подкрепить его новой регрессионной моделью, отвечающей на контртезисы?"
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Açıkçası iki adımı birlikte atmak niyetindeyim, Selma Hocam. Kısa vadede mevcut makalede nedensellik yerine güçlü ilişki vurgusu yaparak savımı yumuşatacağım. Zira kontrol grubu olmadan kesin yargı kurmak çalışmayı hakem değerlendirmesinde eleştiriye açık bırakır. İkinci aşamada ise devlet üniversitelerini ve yarı deneysel bir kontrol grubunu ekleyerek araştırmanın kapsamını genişletmeyi hedefliyoruz.",
+      "uz": "Rostini aytsam, ikkala qadamni birgalikda tashlash niyatidaman, Selma ustoz. Qisqa muddatda amaldagi maqolada sababiylik o‘rniga kuchli bog‘liqlikka urg‘u berib da’voimni yumshataman; zero nazorat guruhisiz qat’iy hukm chiqarish ishni ilmiy taqriz jarayonida tanqidga ochiq qoldiradi. Ikkinchi bosqichda esa davlat universitetlari va yarim tajribaviy nazorat guruhini qo‘shib tadqiqot qamrovini kengaytirishni maqsad qilganmiz.",
+      "ru": "Откровенно говоря, я намерен совместить оба шага, профессор Сельма. В краткосрочной перспективе в текущей статье я смягчу формулировку, заменив причинность на устойчивую взаимосвязь, ведь категоричное суждение без контрольной группы оставит работу уязвимой на рецензировании. А на втором этапе мы расширим охват исследования, добавив государственные вузы и квазиэкспериментальную контрольную группу."
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Bu yaklaşımı gerçekten takdir ediyorum, Kerem Bey. Genel çerçevede sizinle hemfikir olsak da tek bir noktada hâlâ ayrışıyoruz: Yalnızca nicel anketlerle öğrencilerin bırakma motivasyonunu açıklamak bana kalırsa tartışmaya açık kalacaktır. İkinci aşamaya odak grup görüşmeleri eklerseniz hem reddiye niteliğindeki karşıt bulguları yakalayabilir hem de savınızı çok daha sağlam temellendirebilirsiniz.",
+      "uz": "Ushbu yondashuvni chindan ham yuksak baholayman, Kerem bey. Umumiy doirada siz bilan hamfikr bo‘lsak-da, birgina nuqtada fikrimiz hanuz ajraladi: faqat miqdoriy so‘rovnomalar bilan talabalarning o‘qishni tashlab ketish motivatsiyasini tushuntirish, nazarimda, bahsga ochiq qolaveradi. Ikkinchi bosqichga fokus-guruh suhbatlarini qo‘shsangiz, ham raddiya xarakteridagi zid natijalarni ilg‘ay olasiz, ham tezisingizni ancha mustahkam asoslaysiz.",
+      "ru": "Я искренне ценю такой подход, Керем-бей. Хотя в общих рамках мы согласны, в одном пункте наши позиции всё ещё расходятся: объяснение мотивации отсева исключительно количественными анкетами, на мой взгляд, останется спорным. Если на втором этапе вы добавите фокус-группы, то сможете уловить противоречащие данные и гораздо прочнее обосновать свой тезис."
+    },
+    {
+      "speaker": "Orhan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Defne Hocamın bu önerisi kesinlikle gözden geçirmeye değer; nitekim bizim bölümde geçen dönem karma yöntemle yürütülen pilot proje, nicel verilerin gizlediği yapısal engelleri görünür kılmıştı. İsterseniz farklı bir okuma önermek ve ortak bir veri protokolü geliştirmek için oturum sonrası kısa bir toplantı yapabiliriz.",
+      "uz": "Defne ustozning bu taklifi albatta qayta ko‘rib chiqishga arziydi; zero bizning kafedrada o‘tgan semestrda aralash metod bilan o‘tkazilgan sinov loyihasi miqdoriy ma’lumotlar yashirib turgan tizimli to‘siqlarni yaqqol ko‘rsatgan edi. Istasangiz, boshqacha talqin taklif qilish va umumiy ma’lumotlar bayonnomasini ishlab chiqish uchun sessiyadan keyin qisqa uchrashuv o‘tkazishimiz mumkin.",
+      "ru": "Предложение Дефне-ханым безусловно заслуживает внимания: пилотный проект со смешанными методами на нашей кафедре в прошлом семестре как раз выявил структурные барьеры, скрытые за цифрами. Если хотите, после заседания мы можем провести короткую встречу, чтобы обсудить иное прочтение данных и разработать общий протокол."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Memnuniyetle, Orhan Bey! Karma yöntem tasarımı için iş birliği yapmamız, bugün dile getirilen yöntemsel sorunların çoğunu kökten çözecektir. Eleştirilerini böylesine yapıcı yaklaşım ve diplomatik üslupla paylaşan tüm hocalarıma gönülden teşekkür ederim.",
+      "uz": "Bajonidil, Orhan bey! Aralash metod dizayni bo‘yicha hamkorlik qilishimiz bugun tilga olingan metodik muammolarning aksariyatini tubdan hal qiladi. Tanqidlarini shunday konstruktiv yondashuv va diplomatik uslubda bildirgan barcha ustozlarimga chin dildan minnatdorlik bildiraman.",
+      "ru": "С удовольствием, Орхан-бей! Сотрудничество по дизайну смешанных методов позволит принципиально решить большинство названных сегодня методологических проблем. Сердечно благодарю всех коллег за критику, высказанную с таким конструктивным подходом и дипломатичным стилем."
+    },
+    {
+      "speaker": "Selma",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Harika bir uzlaşı zemini oluştu; üstelik farklı kuramsal bakış açılarının karşılıklı anlayış içinde nasıl ortak bir araştırmaya dönüşebileceğine tanıklık ettik. Süremiz dolduğu için bu oturumu kapatıyor, verimli katkılarınız için hepinize teşekkür ediyorum.",
+      "uz": "Ajoyib kelishuv zamini yaratildi; ustiga-ustak turli nazariy qarashlar o‘zaro tushunish muhitida qanday qilib qo‘shma tadqiqotga aylanishi mumkinligiga guvoh bo‘ldik. Vaqtimiz tugagani sababli ushbu sessiyani yopaman va samarali hissalaringiz uchun barchangizga rahmat aytaman.",
+      "ru": "Сформировалась прекрасная почва для консенсуса; более того, мы увидели, как разные теоретические взгляды в атмосфере взаимопонимания перерастают в совместное исследование. Время подошло к концу, закрываю заседание и благодарю всех за плодотворный вклад."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_c1_12_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Seminar muhokamasi dialogiga ko‘ra Dr. Kerem metodologik e’tirozlarga javoban qisqa va uzoq muddatda qanday ikki qadamni rejalashtirdi?",
+    "textRu": "Какие два шага (в краткосрочной и долгосрочной перспективе) запланировал д-р Керем в ответ на методологические замечания в диалоге?",
+    "options": [
+      "Qisqa muddatda joriy maqolada sababiylik da’vosini yumshatib kuchli bog‘liqlikka urg‘u beradi; ikkinchi bosqichda esa davlat universitetlari va yarim tajribaviy nazorat guruhini qo‘shib qamrovni kengaytiradi",
+      "Qisqa muddatda maqolani butunlay qaytarib oladi; uzoq muddatda esa faqat uchta vaqf universitetida takroriy so‘rovnoma o‘tkazadi",
+      "Qisqa muddatda Orhanning o‘lchov vositasi haqidagi e’tirozini rad etib shkalani almashtiradi; uzoq muddatda esa nazorat guruhidan butunlay voz kechadi",
+      "Qisqa muddatda Defne ustozning fikriga qarshi keskin yozma raddiya chop etadi; uzoq muddatda esa fokus-guruh suhbatlarini taqiqlaydi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dr. Kerem joriy maqolada sababiylik o‘rniga kuchli bog‘liqlikka urg‘u berib da’vosini yumshatishini («savımı yumuşatacağım»), ikkinchi bosqichda esa davlat universitetlari va yarim tajribaviy nazorat guruhini qo‘shib tadqiqot qamrovini kengaytirishini («kapsamını genişletmeyi») aytadi.",
+    "explanationRu": "Д-р Керем заявляет, что в текущей статье смягчит тезис (сместив акцент с причинности на сильную взаимосвязь), а на втором этапе расширит охват за счёт государственных вузов и квазиэкспериментальной контрольной группы.",
+    "explanations": [
+      "To‘g‘ri! Har ikki bosqich — «savımı yumuşatacağım» va davlat universitetlari + nazorat guruhi bilan «kapsamını genişletmek» dialogda aniq bayon etilgan.",
+      "Dr. Kerem maqolani qaytarib olishni emas, balki xulosa ifodasini yumshatishni va keyingi bosqichda davlat universitetlarini ham qo‘shishni aytgan.",
+      "O‘lchov vositasi tasdiqlovchi faktor tahlilidan o‘tgani uchun shkalani almashtirish emas, balki aralashuvchi o‘zgaruvchi va nazorat guruhini qo‘shish muhokama qilingan.",
+      "Dialogda hech qanday keskin raddiya yoki fokus-guruhni rad etish yo‘q; aksincha, aralash metod bo‘yicha hamkorlikka kelishilgan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "3 bosqichli seminar formulasi",
+      "badgeRu": "3-ступенчатая формула семинара",
+      "title": "Akademik raddiyaning oltin zanjiri: E’tirof → Yumshatish → Metodologik savol",
+      "titleRu": "Золотая цепочка академического возражения: Признание → Смягчение → Вопрос к методу",
+      "turkishText": "1. Kapsamlı sunumunuz için teşekkür etmekle birlikte...  |  2. Affınıza sığınarak / Naçizane bir çekincemi paylaşmak isterim...  |  3. ...bir noktaya açıklık getirebilir misiniz?",
+      "pronunciation": "«Shaxsga emas, tadqiqot dizayniga yo‘naltirilgan tanqid = yapıcı diyalog»",
+      "uzExplanation": "C1 darajadagi turk ilmiy muhokamasida to‘g‘ridan-to‘g‘ri e’tiroz bildirilmaydi. Avval ma’ruzachining mehnati qisqacha e’tirof etiladi («yöntemsel titizlik için teşekkür ederim»), so‘ng diplomatik yumshatish («affınıza sığınarak», «naçizane», «katkıda bulunmak adına») bilan e’tiroz shaxsdan ajratiladi va nihoyat aniq metodologik savol («örneklem temsiliyeti», «ölçme aracı») qo‘yiladi.",
+      "ruExplanation": "В академической дискуссии C1 на турецком языке возражение строится трёхступенчато: сначала краткое признание вклада докладчика, затем формула дипломатичного смягчения («affınıza sığınarak», «naçizane», «katkıda bulunmak adına») и лишь затем точный методологический вопрос к дизайну исследования."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Diplomatik yumshatish · Hedging",
+      "badgeRu": "Дипломатичное смягчение · Hedging",
+      "title": "Qat’iy hukmni yumshatuvchi C1 grammatik va leksik vositalar",
+      "titleRu": "Грамматические и лексические средства смягчения категоричности на C1",
+      "turkishText": "-makla birlikte · -sa da · -(y)abilir miyim · daha ihtiyatlı ifade etmek · ihtiyat payı bırakmak · tartışmaya açık olmak · gözden geçirmeye değer",
+      "pronunciation": "[na:-çi-ZA:-ne · af-fı-nı-ZA sı-ı-na-rak · ih-ti-YAT pa-yı bı-rak-mak]",
+      "uzExplanation": "Ziddiyatni keskin «ama/fakat» o‘rniga «-makla birlikte» («temel savınıza katılmakla birlikte...») orqali yumshatish, buyruq o‘rniga «gözden geçirmeye değer görünüyor» yoki «daha ihtiyatlı ifade etmek isabetli olmaz mı?» kabi inkor-so‘roq va imkoniyat qoliplaridan foydalanish C1 akademik nutqining bosh belgisidir.",
+      "ruExplanation": "Замена резкого «ama» на уступительное «-makla birlikte», использование вежливо-вопросительных моделей («daha isabetli olmaz mı?») и конструкций осторожной оценки («tartışmaya açık», «gözden geçirmeye değer») отличают зрелую речь уровня C1."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Metodologik tekshiruv leksikasi",
+      "badgeRu": "Лексика методологической критики",
+      "title": "Tadqiqot dizaynini sinovdan o‘tkazuvchi asosiy atamalar",
+      "titleRu": "Ключевые термины для проверки дизайна исследования",
+      "turkishText": "metodolojik çekince · yöntemsel boşluk · örneklem temsiliyeti · ölçme aracı · zayıf halka · veri kaynağını sorgulamak · alternatif yorum · karşı tez · reddiye",
+      "pronunciation": "[me-to-do-lo-JİK çe-kin-ce · ör-nek-LEM tem-si-li-ye-ti · red-di-YE]",
+      "uzExplanation": "Seminarda savol berayotganda umumiy «yomon/zaif» so‘zlari o‘rniga aniq atamalarni tanlang: tanlanma qamrovi uchun «örneklem temsiliyeti», anketa/shkala uchun «ölçme aracı», tizimdagi eng kuchsiz nuqta uchun «zayıf halka», muqobil ilmiy izoh uchun esa «alternatif yorum» yoki «karşı tez».",
+      "ruExplanation": "Вместо расплывчатых оценок используйте точные термины: «örneklem temsiliyeti» (репрезентативность выборки), «ölçme aracı» (инструмент измерения), «zayıf halka» (слабое звено), «yöntemsel boşluk» (методологический пробел), «alternatif yorum» (альтернативная интерпретация)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Himoya va moderatorlik",
+      "badgeRu": "Защита тезиса и модерация",
+      "title": "Savolga munosib javob berish va suhbatni boshqarish qoliplari",
+      "titleRu": "Стратегии ответа на критику и управления дискуссией",
+      "turkishText": "isabetli bir soru · haklı bir kaygı · değerli bir tespit · sınırlarını çizmek · savını desteklemek / yumuşatmak · ek kanıt sunmak · sözünü balla kesmek · uzlaşı zemini",
+      "pronunciation": "[i-sa-bet-Lİ bir so-ru · sö-zü-nü BAL-la kes-mek · uz-la-ŞI ze-mi-ni]",
+      "uzExplanation": "Ma’ruzachi savolni qadrlash bilan boshlaydi («isabetli bir soru», «haklı bir kaygı»), so‘ng zaruratga qarab «ek kanıt sunmak» bilan tezisini mustahkamlaydi yoki «sınırlarını çizmek / savını yumuşatmak» orqali keskin umumlashtirishdan tiyiladi. O‘rtaga nazokat bilan kirishda «sözünüzü balla kesiyorum» iborasi juda tabiiy eshitiladi.",
+      "ruExplanation": "Докладчик начинает с признания ценности вопроса («isabetli bir soru», «haklı bir kaygı»), затем либо приводит дополнительные доказательства («ek kanıt sunmak»), либо очерчивает границы и смягчает тезис («sınırlarını çizmek», «savını yumuşatmak»). Для вежливого перебивания служит идиома «sözünü balla kesmek»."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Pragmatik masofa",
+      "badgeRu": "Узбекский ↔ Турецкий · Прагматическая дистанция",
+      "title": "To‘g‘ridan-to‘g‘ri e’tirozdan diplomatik akademik raddiyaga o‘tish",
+      "titleRu": "От прямолинейного возражения к дипломатичному академическому отклику",
+      "turkishText": "Sizin de belirttiğiniz gibi...  |  Bu noktada ayrışıyorum.  |  Farklı bir okuma önermek isterim.",
+      "pronunciation": "«Yanlışsınız!» (❌) → «Bu noktada sizinle ayrışıyor, alternatif bir yorum önermek istiyorum.» (✅)",
+      "uzExplanation": "O‘zbek tilidagi «Bu xulosa noto‘g‘ri, chunki...» kabi bevosita e’tiroz turk akademik muhitida haddan tashqari keskin va shaxsiyatga tegadigandek qabul qilinadi. Bundan tashqari, «affınıza sığınarak» iborasida boshqaruv jo‘nalish kelishigi («-a sığınmak», «-dan» emas!) bilan yasalishiga hamda «katkıda bulunmak» da «-da» o‘rin-payt kelishigi qo‘llanishiga diqqat qiling.",
+      "ruExplanation": "Прямолинейное «Bu sonuç yanlış» в турецкой академической среде звучит чрезмерно резко. Смягчайте позицию формулами «bu noktada ayrışıyorum» и «farklı bir okuma önermek isterim», а также помните точное управление: «affınıza sığınarak» (дательный падеж -a) и «katkıda bulunmak» (местный падеж -da).",
+      "wrongUzbekTransfer": "Affınızdan sığınarak söylüyorum, bu yöntem tamamen yanlış ve sizinle münakaşa etmek istiyorum. (❌)",
+      "naturalTurkish": "Affınıza sığınarak bir hususun altını çizmek isterim: Örneklem seçimi konusunda sizinle bu noktada ayrışıyor ve farklı bir okuma öneriyorum."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Bahs va tekshiruv!",
+      "badgeRu": "Ложные друзья · Спор и проверка!",
+      "title": "münakaşa ≠ ilmiy «munozara»!  sorgulamak ≠ faqat politsiya «so‘roq»i!",
+      "titleRu": "münakaşa — резкая перепалка (НЕ научная дискуссия!), sorgulamak — критически проверять",
+      "turkishText": "yapıcı tartışma / fikir alışverişi (✅) vs kişisel münakaşa (⚠️)  |  veri kaynağını sorgulamak (✅)",
+      "pronunciation": "[mü-na-ka-ŞA = keskin/hissiy tortishuv · sor-gu-la-MAK = tanqidiy tekshirmoq/shubha bilan tahlil qilmoq]",
+      "uzExplanation": "1) O‘zbek tilida «munozara / munoqasha» ilmiy bahsni ham anglatishi mumkin, ammo zamonaviy turk tilida «münakaşa» ko‘proq qizishib ketilgan, shaxsiy va noxush tortishuv (janjalga yaqin bahs) tusiga ega! Ilmiy seminarda «tartışma», «yapıcı diyalog» yoki «fikir alışverişi» ishlating. 2) O‘zbekcha «so‘roq qilmoq» asosan tergov ma’nosini bersa, turk tilida «sorgulamak» ilmiy tanqidiy tafakkurning asosiy fe’lidir: «veri kaynağını sorgulamak» = ma’lumot manbasini sinchiklab tekshirmoq.",
+      "ruExplanation": "1) В современном турецком «münakaşa» чаще имеет негативный оттенок резкого, эмоционального препирательства; для научной дискуссии используйте «tartışma», «yapıcı diyalog» или «fikir alışverişi». 2) Глагол «sorgulamak» в академическом турецком означает не только допрос, но прежде всего критический анализ и проверку оснований («veri kaynağını sorgulamak»).",
+      "wrongUzbekTransfer": "Seminerde profesörle çok güzel bir münakaşa yaptık. (❌)",
+      "naturalTurkish": "Seminerde profesörle veri kaynağını sorguladığımız son derece verimli ve yapıcı bir tartışma yürüttük."
+    }
+  ],
+  "grammarLab": {
+    "title": "Akademik yumshatish va nominalizatsiya zanjiri: sorgu → sorgula → sorgulan → sorgulanabil → sorgulanabilir → sorgulanabilirlik",
+    "titleRu": "Цепочка академического смягчения и номинализации: sorgu → sorgula → sorgulan → sorgulanabil → sorgulanabilir → sorgulanabilirlik",
+    "root": "sorgu",
+    "rootMeaningUz": "so‘rov, tekshiruv, savol ostiga olish",
+    "rootMeaningRu": "запрос, проверка, критический вопрос",
+    "harmonyType": "2-way + 4-way (yapım + edilgen + yeterlilik + geniş zaman sıfat-fiil + soyut isim)",
+    "chain": [
+      {
+        "suffix": "-la",
+        "surfaceForm": "sorgula",
+        "triggerVowel": "u (kalın) → -la",
+        "ruleNoteUz": "Otdan fe’l yasovchi «-la» qalin «u» unlisidan keyin qo‘shilib «tanqidiy tekshirmoq / shubha ostiga olmoq» ma’nosini beradi.",
+        "ruleNoteRu": "Отглагольно-именной суффикс «-la» после твёрдой «u» образует глагол «критически проверять, ставить под сомнение».",
+        "meaningUz": "tanqidiy tekshirmoq",
+        "meaningRu": "критически проверять"
+      },
+      {
+        "suffix": "-n",
+        "surfaceForm": "sorgulan",
+        "triggerVowel": "a (ünlüyle biten kök) → -n (edilgen)",
+        "ruleNoteUz": "Unli bilan tugagan fe’l negiziga «-n» majhul nisbat qo‘shimchasi qo‘shilib xolis shaxssiz tus beradi.",
+        "ruleNoteRu": "К основе на гласную присоединяется пассивный аффикс «-n», создавая объективный академический тон.",
+        "meaningUz": "tanqidiy tekshirilmoq",
+        "meaningRu": "подвергаться критической проверке"
+      },
+      {
+        "suffix": "-abil",
+        "surfaceForm": "sorgulanabil",
+        "triggerVowel": "a (kalın) → -abil (yeterlilik / ihtiyatlılık)",
+        "ruleNoteUz": "Imkoniyat fe’li «-abil» qat’iy hukmni yumshatib «tekshirilishi mumkin bo‘lmoq» (diplomatik hedging) ma’nosini kiritadi.",
+        "ruleNoteRu": "Модальный аффикс «-abil» смягчает категоричность, добавляя оттенок возможности (дипломатичный hedging).",
+        "meaningUz": "shubha ostiga olinishi mumkin bo‘lmoq",
+        "meaningRu": "мочь быть поставленным под сомнение"
+      },
+      {
+        "suffix": "-ir",
+        "surfaceForm": "sorgulanabilir",
+        "triggerVowel": "i (ince) → -ir (geniş zaman sıfat-fiil)",
+        "ruleNoteUz": "«-abil» tarkibidagi oxirgi unli ingichka «i» bo‘lgani uchun keng zamon sifatdoshi «-ir» bilan ulanadi: «bahsga/tekshiruvga ochiq».",
+        "ruleNoteRu": "Последняя гласная «i» в «-abil» требует аффикса широкого времени «-ir»: «подлежащий проверке / дискуссионный».",
+        "meaningUz": "tanqidiy tekshirilishi mumkin bo‘lgan",
+        "meaningRu": "дискуссионный, поддающийся проверке"
+      },
+      {
+        "suffix": "-lik",
+        "surfaceForm": "sorgulanabilirlik",
+        "triggerVowel": "i (ince, düz) → -lik (soyut isim)",
+        "ruleNoteUz": "«-lik» qo‘shimchasi ilmiy tushuncha (mavhum ot) yasaydi: «tekshiriluvchanlik / metodologik shubha ostiga olinuvchanlik».",
+        "ruleNoteRu": "Суффикс «-lik» образует абстрактное научное понятие «проверяемость / оспариваемость».",
+        "meaningUz": "tanqidiy tekshiriluvchanlik",
+        "meaningRu": "проверяемость, оспариваемость"
+      }
+    ],
+    "challengePromptUz": "Diplomatik raddiya jumlasida bo‘sh o‘ringa ham boshqaruv, ham akademik uslub jihatidan eng to‘g‘ri qolipni tanlang:",
+    "challengePromptRu": "Выберите грамматически и стилистически верную дипломатичную формулу для заполнения пропуска в семинарском вопросе:",
+    "challengeStem": "___ bir noktaya açıklık getirmenizi rica edebilir miyim: Bu ölçme aracı farklı bölgelerde de sınandı mı?",
+    "challengeOptions": [
+      "Affınızdan sığınarak",
+      "Affınıza sığınarak",
+      "Affınızı sığınarak",
+      "Affınızda sığınarak"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "«Sığınmak» fe’li turk tilida jo‘nalish kelishigini (-a/-e) boshqaradi; shuning uchun rasmiy diplomatik kirish qolipi doim «Affınıza sığınarak» shaklida yoziladi va aytiladi.",
+    "explanationRu": "Глагол «sığınmak» управляет дательным падежом (-a/-e), поэтому нормативная дипломатичная формула звучит исключительно «Affınıza sığınarak»."
+  },
+  "speaking": {
+    "scenario": "Universitet ilmiy seminarida hamkasb taqdimotiga metodologik savol berish va diplomatik raddiya bildirish",
+    "scenarioRu": "Постановка методологического вопроса и дипломатичное возражение на университетском научном семинаре",
+    "targetPhrase": "Öncelikle kapsamlı sunumunuz için teşekkür etmekle birlikte, affınıza sığınarak örneklem temsiliyeti konusunda naçizane bir metodolojik çekincemi paylaşmak isterim.",
+    "pronunciationGuide": "[ön-ce-LİK-le kap-sam-LI su-nu-mu-nuz i-çin te-şek-KÜR et-mek-le bir-lik-te · af-fı-nı-ZA sı-ı-na-rak ör-nek-LEM tem-si-li-ye-ti ko-nu-sun-da na:-çi-ZA:-ne bir me-to-do-lo-JİK çe-kin-ce-mi pay-laş-MAK is-te-rim]",
+    "meaningUz": "Avvalo keng qamrovli taqdimotingiz uchun minnatdorlik bildirish bilan birga, ma’zur tutasiz-u, tanlanma reprezentativligi masalasida kamtarona bir metodologik e’tirozimni baham ko‘rmoqchiman.",
+    "meaningRu": "Прежде всего благодарю вас за содержательный доклад, однако, прошу прощения, позволю себе скромно высказать одну методологическую оговорку относительно репрезентативности выборки.",
+    "roleplayPromptTr": "Sunumumda elde ettiğimiz anket verilerinin tüm üniversite öğrencilerinin çevrim içi öğrenme alışkanlıklarını doğrudan açıkladığını savundum. Seminerde söz alan bir tartışmacı olarak, çalışmanın güçlü yönünü teslim edip yöntemime dair diplomatik bir eleştiri ve alternatif bir yorum yöneltir misiniz?",
+    "roleplayPromptUz": "Taqdimotimda olingan so‘rovnoma natijalari barcha universitet talabalarining onlayn o‘qish odatlarini bevosita tushuntirishini da’vo qildim. Seminarda so‘z olgan muhokamachi sifatida tadqiqotning kuchli jihatini e’tirof etib, metodimga diplomatik tanqid va muqobil talqin yo‘llaysizmi?",
+    "roleplayPromptRu": "В своём докладе я утверждал, что наши анкетные данные напрямую объясняют привычки онлайн-обучения всех студентов. Как участник семинара, признайте сильную сторону работы, выскажите дипломатичное методологическое замечание и предложите альтернативную интерпретацию.",
+    "modelReplies": [
+      "Değerli sunumunuz ve yüksek veri toplama disiplininiz için öncelikle teşekkür ederim. Bununla birlikte, izin verirseniz bir hususun altını çizmek isterim: Anketin yalnızca gönüllü katılımcılarla uygulanması örneklem temsiliyeti açısından bir yöntemsel boşluk yaratıyor olabilir. Bu noktada keskin bir genellemeden kaçınarak sonuç bölümünde belirli bir ihtiyat payı bırakmanız ve sosyoekonomik farklılıkları içeren alternatif bir yorumu tartışmaya açmanız çalışmanızı daha da güçlendirecektir.",
+      "Sözünüzü balla kesiyorum, katkıda bulunmak adına naçizane bir soru yöneltmek isterim. Sizin de belirttiğiniz gibi elde edilen korelasyon oldukça dikkat çekici; ne var ki kontrol grubunun bulunmaması nedeniyle nedensellik iddiası konusunda sizinle bu noktada ayrışıyorum. Kullanılan ölçme aracının farklı fakültelerde nasıl işlediğini ek kanıtlarla desteklemeniz veya kapsamınızı belirli bir öğrenci grubuyla sınırlandırmanız, olası reddiyeleri önceden karşılamaya yardımcı olacaktır."
+    ],
+    "tipsUz": [
+      "«Teşekkür etmekle birlikte...» va «affınıza sığınarak» kirish qismlarida ohangni sokin va hurmatli tuting; «örneklem temsiliyeti» va «ihtiyat payı bırakmak» kabi tayanch atamalarga aniq urg‘u bering.",
+      "«Sizin de belirttiğiniz gibi» yoki «haklı bir kaygı» kabi ko‘prik iboralar bilan qarshi tomonning fikrini tinglaganingizni ko‘rsating — bu muhokamani «münakaşa» dan saqlab, «uzlaşı zemini» ga olib chiqadi."
+    ],
+    "tipsRu": [
+      "Произносите вводные формулы «Teşekkür etmekle birlikte...» и «affınıza sığınarak» спокойным, уважительным тоном, делая чёткий смысловой акцент на терминах «örneklem temsiliyeti» и «ihtiyat payı bırakmak».",
+      "Показывайте, что услышали собеседника, через связки «Sizin de belirttiğiniz gibi» и «değerli bir tespit» — это предотвращает перерастание спора в «münakaşa» и формирует «uzlaşı zemini»."
+    ]
+  },
+  "reading": {
+    "title": "Akademik Seminerlerde Yapıcı Eleştiri Kültürü, Metodolojik Çekince ve Diplomatik Reddiye Sanatı",
+    "titleRu": "Культура конструктивной критики, методологических оговорок и дипломатичного возражения на академических семинарах",
+    "passageTr": "Üniversite seminerleri, bilimsel bilginin yalnızca aktarıldığı tek yönlü kürsüler değil, kuramsal varsayımların sınandığı ve araştırma tasarımlarının olgunlaştırıldığı kolektif eleştiri alanlarıdır. Türk düşünce tarihinde sıkça anılan «barika-i hakikat müsademe-i efkârdan doğar» sözü, hakikat kıvılcımının ancak farklı fikirlerin çarpışmasıyla parlayacağını hatırlatır. Ne var ki bilimsel tartışmanın verimli bir fikir alışverişine dönüşmesi ile kişisel bir münakaşaya savrulması arasındaki çizgi sanıldığından çok daha incedir. Bu ince çizgiyi koruyan temel unsur ise akademik nezaket çerçevesinde kurulan diplomatik üsluptur.\n\nNitelikli bir seminer katılımcısı, sunuma yönelteceği yöntemsel eleştiriyi üç aşamalı bir söylem mimarisi üzerine inşa eder. İlk aşamada konuşmacının emeği ve çalışmanın özgün katkısı kısa, samimi bir ifadeyle teslim edilir. Zira doğrudan eksiklere saldıran bir giriş karşı tarafta anında savunma refleksi tetikler. İkinci aşamada «affınıza sığınarak», «naçizane» veya «katkıda bulunmak adına» gibi yumuşatıcı kalıplar devreye sokularak eleştirinin araştırmacının şahsına değil, yalnızca yönteme ve veri yapısına yöneldiği açıkça hissettirilir. Üçüncü aşamada ise «örneklem temsiliyeti», «ölçme aracı» güvenirliği veya karıştırıcı değişkenlerin denetlenmesi gibi somut bir metodolojik çekince net bir soru biçiminde ortaya konur.\n\nDiplomatik reddiye sürecinde kullanılan sözcük seçimi de en az yöntem bilgisi kadar belirleyicidir. Araştırmanın tasarımındaki eksiklikleri «tamamen yanlış» gibi keskin ve yargılayıcı sıfatlarla damgalamak yerine «yöntemsel boşluk», «tasarımın zayıf halkası» veya «gözden geçirmeye değer bir husus» gibi nesnel ifadeler tercih edilir. Benzer biçimde, mevcut verilere dayanarak farklı bir okuma önermek isteyen akademisyen, karşı tezini «bu noktada sizinle ayrışıyorum» ya da «alternatif bir yorum olarak şu etken de tartışmaya açık görünmektedir» kalıplarıyla çerçeveler. Böylece veri kaynağını sorgulamak yıkıcı bir suçlama olmaktan çıkar, araştırmayı yayın sürecindeki zorlu hakem değerlendirmesine hazırlayan yapıcı bir katkıya dönüşür.\n\nElbette seminer diyaloğu tek taraflı değildir; sunumu yapan araştırmacının da yöneltilen eleştirileri yönetme becerisi akademik yetkinliğin önemli bir göstergesidir. Deneyimli bir konuşmacı, kendisine yöneltilen zorlu soruyu «isabetli bir soru», «haklı bir kaygı» veya «değerli bir tespit» diyerek karşılar ve ardından elindeki verilere göre iki stratejiden birini seçer. Eğer eleştiri yanlış bir anlaşılmadan kaynaklanıyorsa konuşmacı yedek analizlerle ek kanıt sunarak savını destekler ve çalışmanın kuramsal sınırlarını çizerek hangi soruların bu tasarımın kapsamı dışında bırakıldığını sakinlikle açıklar. Buna karşılık eleştiri gerçekten bir yöntemsel soruna işaret ediyorsa araştırmacı savunmacı bir direnç göstermek yerine keskin bir genellemeden kaçınacağını belirterek savını yumuşatır ve sonuç cümlelerinde belirli bir ihtiyat payı bırakmayı kabul eder.\n\nOturum başkanının rolü de bu dengenin sürdürülmesinde kritik önem taşır. Tartışmanın harareti yükseldiğinde veya bir konuşmacı süreyi aştığında moderatör, «sözünüzü balla kesiyorum» gibi geleneksel nezaket deyimleriyle nazikçe müdahale ederek konuyu derinleştiren temel eksene geri döner. Öte yandan uluslararası seminerlere katılan araştırmacılar için dil içi üslup bilinci kadar kültürler arası edimbilim farkındalığı da önem taşır; çünkü bir dilde sıradan bir doğruluk testi sayılan doğrudan itiraz, Türk akademik ortamında yeterince yumuşatılmadığında kişisel bir meydan okuma gibi algılanabilir. Buna karşılık yöntemsel boşlukları yapıcı bir yaklaşımla işaret etmek, çalışmanın kapsamını daraltmak ya da genişletmek üzerine somut öneriler sunmak ve veri kayıplarının kabul edilebilir sınırlar içinde kalıp kalmadığını serinkanlılıkla değerlendirmek, yazarın kendi savını güçlendirmesine doğrudan hizmet eder. Sonuç olarak, farklı ekollerin birbirini susturmaya çalıştığı değil, ortak zemin aradığı ve karşılıklı anlayış içinde uzlaşı zemini kurduğu her yapıcı diyalog, yalnızca tek bir makalenin niteliğini yükseltmekle kalmaz; aynı zamanda gelecek kuşak araştırmacılar için sürdürülebilir bir bilim ahlakı inşa eder.",
+    "question": {
+      "id": "q_tr_c1_12_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Matnga ko‘ra malakali seminar ishtirokchisi o‘zining metodologik tanqidini qaysi uch bosqichli nutq arxitekturasi asosida quradi?",
+      "textRu": "На какой трёхступенчатой речевой архитектуре строит методологическую критику опытный участник семинара согласно тексту?",
+      "options": [
+        "1) Ma’ruzachining mehnati va hissasini qisqacha e’tirof etish; 2) yumshatuvchi qoliplar bilan tanqidni shaxsdan ajratish; 3) aniq metodologik e’tirozni ravshan savol shaklida qo‘yish",
+        "1) Avval keskin raddiya bilan zaif nuqtani fosh etish; 2) ma’ruzachining shaxsiy tajribasini muhokama qilish; 3) oxirida umumiy maqtov aytish",
+        "1) Moderatorga murojaat qilib ma’ruzani to‘xtatish; 2) faqat miqdoriy jadvallarni rad etish; 3) sessiyadan so‘ng yozma shikoyat yuborish",
+        "1) Tarixiy maqol keltirish; 2) barcha nazariy qarashlarni bir xil deb e’lon qilish; 3) savol berishdan butunlay voz kechish"
+      ],
+      "correctIndex": 0,
+      "explanation": "Matnning 2-xatboshisida uch bosqich aniq ko‘rsatilgan: avval ma’ruzachining mehnati va original hissasi e’tirof etiladi, so‘ng «affınıza sığınarak / naçizane» kabi yumshatuvchi qoliplar kiritiladi, nihoyat «örneklem temsiliyeti» yoki «ölçme aracı» kabi aniq metodologik e’tiroz ravshan savol shaklida beriladi.",
+      "explanationRu": "Во втором абзаце выделены три ступени: признание труда и вклада докладчика, использование смягчающих формул для отделения критики от личности и постановка конкретного методологического вопроса.",
+      "explanations": [
+        "To‘g‘ri! Uchala bosqich matndagi ketma-ketlik va mantiqqa to‘liq mos.",
+        "Matnda to‘g‘ridan-to‘g‘ri kamchiliklarga hujum qilish himoyalanish refleksini qo‘zg‘atishi ta’kidlangan.",
+        "Moderatorga murojaat qilib ma’ruzani to‘xtatish haqida matnda hech narsa deyilmagan.",
+        "Matn savol berishdan voz kechishga emas, balki aniq va diplomatik metodologik savol berishga undaydi."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_c1_12_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnga ko‘ra ma’ruzachiga berilgan tanqid haqiqiy metodik muammoga («yöntemsel sorun») ishora qilayotgan bo‘lsa, tajribali tadqiqotchi qanday yo‘l tutadi?",
+        "textRu": "Как поступает опытный докладчик, если направленная к нему критика действительно указывает на методологическую проблему?",
+        "options": [
+          "Tushunmovchilik borligini aytib, hech qanday tahrirsiz avvalgi qat’iy xulosasini saqlab qoladi",
+          "Himoyalanuvchi qarshilik ko‘rsatish o‘rniga keskin umumlashtirishdan tiyilishini bildirib, da’vosini yumshatadi va xulosa gaplarida ehtiyot chegarasini qoldirishni qabul qiladi",
+          "Muhokamani darhol to‘xtatishni so‘rab, moderatorni aralashishga chaqiradi",
+          "Tadqiqotning barcha ma’lumotlarini rad etib, seminar zalini tark etadi"
+        ],
+        "correctIndex": 1,
+        "explanation": "4-xatboshida tushunmovchilik bo‘lsa qo‘shimcha dalil keltirilishi, ammo tanqid chindan ham metodik muammoni ko‘rsatsa, tadqiqotchi himoyalanuvchi qarshilik qilmay keskin umumlashtirishdan tiyilishi, «savını yumuşatması» va «ihtiyat payı bırakması» bayon etilgan.",
+        "explanationRu": "В четвёртом абзаце указано: при реальной методологической проблеме исследователь отказывается от оборонительного сопротивления, избегает резких обобщений, смягчает тезис и оставляет запас осторожности в выводах.",
+        "explanations": [
+          "Qo‘shimcha dalil bilan tushuntirish — faqat noto‘g‘ri tushunish («yanlış bir anlaşılmadan») holati uchun.",
+          "To‘g‘ri! Matndagi «savunmacı bir direnç göstermek yerine... savını yumuşatır ve... ihtiyat payı bırakmayı kabul eder» qismiga aynan mos.",
+          "Moderator faqat bahs qizib ketganda yoki vaqt oshganda muloyimlik bilan aralashadi.",
+          "Matnda tadqiqotdan butunlay voz kechish haqida so‘z yo‘q."
+        ]
+      },
+      {
+        "id": "q_tr_c1_12_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Matnda keltirilgan «barika-i hakikat müsademe-i efkârdan doğar» hikmati hamda «sözünüzü balla kesiyorum» iborasi mos ravishda qanday vazifada tilga olingan?",
+        "textRu": "В какой функции в тексте упомянуты изречение «barika-i hakikat müsademe-i efkârdan doğar» и идиома «sözünüzü balla kesiyorum»?",
+        "options": [
+          "Birinchisi haqiqat fikrlar to‘qnashuvidan tug‘ilishini ko‘rsatish uchun, ikkinchisi esa moderator bahs qiziganda yoki vaqt oshganda muloyimlik bilan aralashishiga misol sifatida",
+          "Ikkalasi ham seminarda fikr qarama-qarshiligini butunlay taqiqlash zarurligini isbotlash uchun",
+          "Birinchisi faqat adabiy matnlar tahriri uchun, ikkinchisi esa ma’ruzachining da’vosini keskin rad etish uchun",
+          "Birinchisi miqdoriy so‘rovnomalar foydasini, ikkinchisi esa yozma taqriz qoidalarini izohlash uchun"
+        ],
+        "correctIndex": 0,
+        "explanation": "1-xatboshida «barika-i hakikat müsademe-i efkârdan doğar» haqiqat fikrlar to‘qnashuvidan tug‘ilishini, 5-xatboshida esa «sözünüzü balla kesiyorum» moderatorning nazokat bilan suhbatga aralashishini ifodalaydi.",
+        "explanationRu": "В первом абзаце афоризм иллюстрирует рождение истины в столкновении идей, а в пятом идиома «sözünüzü balla kesiyorum» приведена как пример тактичного вмешательства модератора.",
+        "explanations": [
+          "To‘g‘ri! Har ikki iboraning matndagi kontekstual vazifasi aniq ko‘rsatilgan.",
+          "Matn fikrlar to‘qnashuvini taqiqlamaydi, balki uni diplomatik va konstruktiv tarzda yuritishni himoya qiladi.",
+          "«Sözünüzü balla kesiyorum» keskin rad etish emas, balki muloyimlik bilan so‘z bo‘lish iborasidir.",
+          "Bu iboralar so‘rovnoma statistikasi yoki yozma taqriz emas, og‘zaki seminar madaniyati kontekstida berilgan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_c1_12_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "medium",
+      "text": "Seminar muhokamasida muloyim kirish qolipini to‘ldirish uchun «sığınmak» fe’lini «-arak» ravishdosh shaklida yozing:",
+      "textRu": "Допишите деепричастие на «-arak» от глагола «sığınmak», чтобы завершить дипломатичную вводную формулу на семинаре:",
+      "blankTemplate": "Affınıza ___ bir noktaya açıklık getirmenizi rica ediyorum: Kontrol grubundaki yaş dağılımı sonuçları nasıl etkiledi?",
+      "acceptedAnswers": [
+        "sığınarak",
+        "Sığınarak"
+      ],
+      "explanation": "«Affınıza sığınarak» (uzringizga tayanib / ma’zur tutasiz-u) — yuqori registrdagi turk akademik nutqida muloyim savol va e’tiroz oldidan ishlatiladigan barqaror qolipdir.",
+      "explanationRu": "«Affınıza sığınarak» — устойчивая вежливая формула высокого регистра перед академическим вопросом или замечанием.",
+      "wrongFeedback": "«sığın-» negiziga qalin unli uyg‘unligida «-arak» qo‘shing: sığınarak.",
+      "wrongFeedbackRu": "Присоедините к основе «sığın-» аффикс «-arak» по твёрдой гармонии гласных: sığınarak."
+    },
+    "freePrompt": {
+      "id": "q_tr_c1_12_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 200,
+      "text": "Universitet seminarida bir hamkasbingiz sun’iy intellekt yordamida insholarni avtomatik baholash tizimi o‘qituvchi baholashini to‘liq almashtirishi mumkinligi haqida taqdimot qildi. Ushbu taqdimotga kamida 200 so‘zlik rasmiy turkcha seminar baholash qaydnomasi va diplomatik raddiya («seminer değerlendirme notu ve diplomatik reddiye») yozing: 1) taqdimotning kuchli jihatini e’tirof eting; 2) «affınıza sığınarak», «naçizane», «metodolojik çekince», «örneklem temsiliyeti», «ölçme aracı» va «zayıf halka» iboralaridan foydalanib metodologik savollar qo‘ying; 3) «alternatif yorum» va «ihtiyat payı bırakmak» asosida konstruktiv «uzlaşı zemini» taklif qiling.",
+      "textRu": "На университетском семинаре коллега представил доклад о том, что автоматическая проверка эссе с помощью ИИ может полностью заменить оценивание преподавателем. Напишите официальную семинарскую рецензию и дипломатичное возражение на турецком языке (минимум 200 слов): 1) отметьте сильные стороны доклада; 2) сформулируйте методологические вопросы с использованием выражений «affınıza sığınarak», «naçizane», «metodolojik çekince», «örneklem temsiliyeti», «ölçme aracı», «zayıf halka»; 3) предложите «alternatif yorum» и конструктивный «uzlaşı zemini» с акцентом на «ihtiyat payı bırakmak».",
+      "contextSnippet": "Tavsiya etilgan reja: 1) E’tirof va kirish (Kapsamlı sunumunuz için teşekkür etmekle birlikte...) → 2) Metodologik e’tiroz va o‘lchov vositasi tahlili (Affınıza sığınarak... / örneklem temsiliyeti / zayıf halka) → 3) Muqobil talqin va kelishuv zamini (Naçizane önerim... / ihtiyat payı bırakmak / uzlaşı zemini).",
+      "sampleResponse": "Değerli meslektaşım, yapay zekâ destekli otomatik yazılı değerlendirme sistemlerinin yükseköğretimdeki potansiyeline ilişkin kapsamlı ve güncel sunumunuz için öncelikle teşekkür ederim. Geniş bir metin derlemi üzerinde yürüttüğünüz yüksek hızlı puanlama deneyi, ölçme süreçlerindeki zaman baskısını azaltma bakımından son derece değerli bir katkı sunmaktadır. Bununla birlikte, tartışmaya katkıda bulunmak adına ve affınıza sığınarak araştırma tasarımına ilişkin birkaç metodolojik çekincemi paylaşmak isterim.\n\nİlk olarak, veri setinizin yalnızca tek bir fakültedeki kısa bilgilendirici metinlerden oluşması örneklem temsiliyeti açısından önemli bir yöntemsel boşluk doğurmaktadır. Eleştirel düşünme, örtük ironi ve yaratıcı argümantasyon içeren uzun akademik denemelerde aynı algoritmanın nasıl performans göstereceği hâlâ tartışmaya açık görünmektedir. İkinci olarak, çalışmada kullanılan ölçme aracının insan değerlendiricilerle karşılaştırıldığı aşamada yalnızca yüzeysel dil bilgisi ölçütlerine odaklanılması, tasarımın zayıf halkasını oluşturmaktadır. Bu noktada, otomatik sistemlerin öğretmen değerlendirmesinin yerini bütünüyle alabileceği yönündeki temel savınız konusunda sizinle ayrışıyorum.\n\nVeri kaynağını sorgulamak ve alternatif bir yorum önermek gerekirse algoritmaların insan değerlendiricinin yerine geçmesinden ziyade ön tarama ve biçimsel geri bildirim aşamasında destekleyici bir yardımcı rol üstlenmesi çok daha gerçekçi bir tablo çizmektedir. Dolayısıyla naçizane önerim, sonuç bölümündeki keskin genellemeden kaçınarak belirli bir ihtiyat payı bırakmanız ve hibrit bir değerlendirme modeli ekseninde savınızı yumuşatmanız yönündedir. Farklı disiplinlerden alınan metinlerle çalışmanın kapsamını genişletmeniz hâlinde hem olası reddiyeleri önceden karşılayacak hem de eğitim bilimleri ile yapay zekâ araştırmacıları arasında verimli bir uzlaşı zemini oluşturacaksınız.",
+      "rubricCriteria": [
+        {
+          "id": "c1_12_w_c1",
+          "labelUz": "Kamida 200 ta turkcha so‘z, mantiqiy 3 qismli tuzilma (e’tirof → metodologik e’tiroz → konstruktiv yechim) va yuqori C1 akademik uslub",
+          "labelRu": "Минимум 200 турецких слов, чёткая 3-частная структура (признание → методологическая критика → конструктивное решение) и регистр C1"
+        },
+        {
+          "id": "c1_12_w_c2",
+          "labelUz": "Diplomatik yumshatish qoliplari («affınıza sığınarak», «naçizane», «-makla birlikte», «ihtiyat payı bırakmak») o‘rinli va grammatik xatosiz qo‘llangan",
+          "labelRu": "Корректно применены формулы дипломатичного смягчения («affınıza sığınarak», «naçizane», «-makla birlikte», «ihtiyat payı bırakmak»)"
+        },
+        {
+          "id": "c1_12_w_c3",
+          "labelUz": "Aniq metodologik atamalar («örneklem temsiliyeti», «ölçme aracı», «yöntemsel boşluk», «zayıf halka», «alternatif yorum») tadqiqot dizayniga nisbatan ishlatilgan",
+          "labelRu": "Точные методологические термины («örneklem temsiliyeti», «ölçme aracı», «yöntemsel boşluk», «zayıf halka», «alternatif yorum») применены к дизайну исследования"
+        },
+        {
+          "id": "c1_12_w_c4",
+          "labelUz": "Shaxsiy hujum va keskin «münakaşa» ohangi yo‘q; «savını yumuşatmak» va «uzlaşı zemini» asosida konstruktiv yakun yasalgan",
+          "labelRu": "Отсутствуют резкие личные выпады; финал выстроен конструктивно с опорой на «savını yumuşatmak» и «uzlaşı zemini»"
+        }
+      ],
+      "explanation": "Namunaviy raddiya 215 dan ortiq so‘zdan iborat bo‘lib, e’tirof, diplomatik yumshatish, metodologik tahlil, muqobil talqin va kelishuv zaminini C1 me’yorlarida mukammal uyg‘unlashtirgan.",
+      "explanationRu": "Образец объёмом более 215 слов гармонично соединяет признание вклада, дипломатичное смягчение, методологический разбор, альтернативную интерпретацию и поиск консенсуса на уровне C1."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_c1_12_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "Quyidagi seminar replikasida ham kelishik boshqaruvi («affınızdan sığınarak»), ham leksik-pragmatik registr («münakaşa», keskin «tamamen yanlış») xatosi bor. C1 akademik uslubiga to‘liq mos to‘g‘ri variantni tanlang:",
+      "textRu": "В следующей реплике на семинаре допущены ошибка падежного управления («affınızdan sığınarak») и стилистико-лексическая ошибка («münakaşa», категоричное «tamamen yanlış»). Выберите безупречный вариант уровня C1:",
+      "sentenceWithError": "Affınızdan sığınarak söylüyorum, sizin örnekleminiz tamamen yanlış; bu konuda sizinle hemen münakaşa etmek istiyorum.",
+      "options": [
+        "Affınıza sığınarak bir noktaya açıklık getirmek istiyorum: Örneklem temsiliyeti bakımından bu noktada sizinle ayrışıyor, yapıcı bir tartışma içinde alternatif bir yorum önermek istiyorum.",
+        "Affınızdan sığınarak bir noktaya açıklık getirmek istiyorum: Örnekleminiz tamamen yanlış olduğu için sizinle münakaşa yapmak istiyorum.",
+        "Affınızı sığınarak söylüyorum: Örnekleminiz yanlış ama ben yine de münakaşaya katkıda bulunmak adına konuşuyorum.",
+        "Affınızda sığınarak belirtiyorum: Sizin bütün çalışmanız geçersizdir ve keskin bir genelleme yapmalısınız."
+      ],
+      "correctIndex": 0,
+      "explanation": "«Sığınmak» jo‘nalish kelishigini oladi («Affınıza sığınarak»); «tamamen yanlış» va «münakaşa» o‘rniga esa diplomatik «bu noktada sizinle ayrışıyor», «yapıcı bir tartışma» va «alternatif bir yorum» qo‘llanadi.",
+      "explanationRu": "Глагол «sığınmak» требует дательного падежа («Affınıza sığınarak»), а вместо резкого «tamamen yanlış» и конфликтного «münakaşa» используются дипломатичные «bu noktada sizinle ayrışıyor», «yapıcı bir tartışma» и «alternatif bir yorum».",
+      "explanations": [
+        "To‘g‘ri! Jo‘nalish kelishigi («Affınıza sığınarak») ham, C1 diplomatik raddiya registri ham mukammal tuzatilgan.",
+        "«Affınızdan sığınarak» boshqaruvi ham, «tamamen yanlış» va «münakaşa» uslubi ham xatoligicha qolgan.",
+        "«Affınızı sığınarak» (tushum kelishigi) noto‘g‘ri boshqaruv, «münakaşa» esa ilmiy muhokamaga mos emas.",
+        "«Affınızda sığınarak» (o‘rin-payt) xato boshqaruv bo‘lib, «bütün çalışmanız geçersizdir» keskin va noakademik ohangda."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_c1_12_001",
+      "lemma": "naçizane",
+      "pos": "zarf",
+      "uz": "kamtarona, ojizona (muloyim akademik taklifda)",
+      "ru": "скромно, позволю себе скромно заметить",
+      "exampleTr": "Naçizane önerim, kontrol grubunun yaş dağılımını ek bir tabloda ayrıca raporlamanız yönündedir.",
+      "exampleUz": "Kamtarona taklifim shuki, nazorat guruhining yosh taqsimotini qo‘shimcha jadvalda alohida ko‘rsatsangiz.",
+      "exampleRu": "Моё скромное предложение состоит в том, чтобы дополнительно отразить возрастное распределение контрольной группы в отдельной таблице.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_002",
+      "lemma": "affınıza sığınarak",
+      "pos": "ifade",
+      "uz": "uzringizga tayanib, ma’zur tutasiz-u",
+      "ru": "прошу прощения (за смелость), осмелюсь заметить",
+      "exampleTr": "Affınıza sığınarak bir noktayı sormak istiyorum: Örneklem büyüklüğünü belirlerken güç analizi uyguladınız mı?",
+      "exampleUz": "Ma’zur tutasiz-u, bir jihatni so‘ramoqchiman: tanlanma hajmini belgilashda quvvat tahlilini qo‘lladingizmi?",
+      "exampleRu": "Прошу прощения за вопрос, но позвольте уточнить: проводили ли вы анализ статистической мощности при расчёте размера выборки?",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_003",
+      "lemma": "katkıda bulunmak adına",
+      "pos": "ifade",
+      "uz": "hissa qo‘shish maqsadida",
+      "ru": "чтобы внести свой вклад, в порядке дополнения",
+      "exampleTr": "Tartışmaya katkıda bulunmak adına aynı sorunun nitel yöntemle incelendiği yakın tarihli bir çalışmayı anımsatmak isterim.",
+      "exampleUz": "Muhokamaga hissa qo‘shish maqsadida ayni masalani sifatli usulda o‘rgangan yaqinda chiqqan tadqiqotni eslatib o‘tmoqchiman.",
+      "exampleRu": "Чтобы внести вклад в дискуссию, хочу напомнить о недавнем исследовании, в котором этот же вопрос изучался качественным методом.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_004",
+      "lemma": "bir noktaya açıklık getirmek",
+      "pos": "fiil",
+      "uz": "bir jihatga oydinlik kiritmoq",
+      "ru": "внести ясность в один момент",
+      "exampleTr": "Yöntem bölümündeki kodlama aşamasına ilişkin bir noktaya açıklık getirebilir misiniz?",
+      "exampleUz": "Metod bo‘limidagi kodlash bosqichiga oid bir jihatga oydinlik kirita olasizmi?",
+      "exampleRu": "Не могли бы вы внести ясность в один момент, касающийся этапа кодирования в разделе методологии?",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_005",
+      "lemma": "bir hususun altını çizmek",
+      "pos": "fiil",
+      "uz": "bir jihatni alohida ta’kidlamoq",
+      "ru": "особо подчеркнуть одно обстоятельство",
+      "exampleTr": "Öncelikle sunumunuz için teşekkür ederken veri güvenilirliğiyle ilgili bir hususun altını çizmek istiyorum.",
+      "exampleUz": "Avvalo taqdimotingiz uchun minnatdorlik bildirar ekanman, ma’lumot ishonchliligiga oid bir jihatni alohida ta’kidlamoqchiman.",
+      "exampleRu": "Прежде всего благодарю вас за доклад и хочу особо подчеркнуть одно обстоятельство, связанное с надёжностью данных.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_006",
+      "lemma": "metodolojik çekince",
+      "pos": "tamlama",
+      "uz": "metodologik e’tiroz/shubha",
+      "ru": "методологическая оговорка (сомнение)",
+      "exampleTr": "Konuşmacının temel savına katılmakla birlikte anketlerin tek bir dönem içinde uygulanmasına dair metodolojik çekincemi paylaşmak isterim.",
+      "exampleUz": "Ma’ruzachining asosiy tezisiga qo‘shilsam-da, so‘rovnomalar faqat bir davrda o‘tkazilganiga oid metodologik e’tirozimni bildirmoqchiman.",
+      "exampleRu": "Разделяя основной тезис докладчика, я всё же хочу высказать методологическую оговорку по поводу сбора анкет в один период.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_007",
+      "lemma": "yöntemsel eleştiri",
+      "pos": "tamlama",
+      "uz": "uslubiy/metodik tanqid",
+      "ru": "методологическая критика",
+      "exampleTr": "Kişiyi değil araştırma tasarımını hedef alan yapıcı bir yöntemsel eleştiri, çalışmanın yayın sürecinde olgunlaşmasına yardımcı olur.",
+      "exampleUz": "Shaxsni emas, tadqiqot dizaynini nishonga olgan konstruktiv metodik tanqid ishning nashr jarayonida pishib yetilishiga yordam beradi.",
+      "exampleRu": "Конструктивная методологическая критика, направленная на дизайн исследования, а не на автора, помогает усовершенствовать работу к публикации.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_008",
+      "lemma": "yöntemsel boşluk",
+      "pos": "tamlama",
+      "uz": "metodik bo‘shliq/kamchilik",
+      "ru": "методологический пробел",
+      "exampleTr": "Kontrol grubunun bulunmaması, deneysel etkiyi diğer faktörlerden ayırmayı güçleştiren bir yöntemsel boşluk yaratmaktadır.",
+      "exampleUz": "Nazorat guruhining mavjud emasligi tajribaviy ta’sirni boshqa omillardan ajratishni qiyinlashtiruvchi metodik bo‘shliq hosil qiladi.",
+      "exampleRu": "Отсутствие контрольной группы создаёт методологический пробел, затрудняющий отделение экспериментального эффекта от иных факторов.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_009",
+      "lemma": "yöntemsel titizlik",
+      "pos": "tamlama",
+      "uz": "metodik puxtalik va aniqlik",
+      "ru": "методологическая строгость (тщательность)",
+      "exampleTr": "Seminerde en çok takdir edilen yön, tüm görüşme verilerinin iki bağımsız kodlayıcıyla denetlenmesindeki yöntemsel titizlik oldu.",
+      "exampleUz": "Seminarda eng ko‘p olqishlangan jihat barcha intervyu ma’lumotlarini ikki mustaqil kodlovchi bilan tekshirishdagi metodik puxtalik bo‘ldi.",
+      "exampleRu": "Наиболее высоко на семинаре оценили методологическую строгость в проверке всех интервью двумя независимыми кодировщиками.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_010",
+      "lemma": "yöntemsel sorun",
+      "pos": "tamlama",
+      "uz": "metodik muammo",
+      "ru": "методологическая проблема",
+      "exampleTr": "Öz bildirim anketlerinde sosyal beğenirlik etkisi, araştırmacıların mutlaka göz önüne alması gereken bir yöntemsel sorundur.",
+      "exampleUz": "O‘z-o‘zini baholash so‘rovnomalarida ijtimoiy ma’qullikka intilish ta’siri tadqiqotchilar albatta hisobga olishi kerak bo‘lgan metodik muammodir.",
+      "exampleRu": "Эффект социальной желательности в анкетах самоотчёта является методологической проблемой, которую исследователям необходимо учитывать.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_011",
+      "lemma": "diplomatik üslup",
+      "pos": "tamlama",
+      "uz": "diplomatik uslub",
+      "ru": "дипломатичный стиль",
+      "exampleTr": "Keskin eleştirileri bile diplomatik üslup içinde dile getirmek, seminer ortamında savunmacı tepkileri önler.",
+      "exampleUz": "Hatto keskin tanqidlarni ham diplomatik uslubda ifodalash seminar muhitida himoyalanuvchi munosabatlarning oldini oladi.",
+      "exampleRu": "Выражение даже острой критики в дипломатичном стиле предотвращает защитные реакции в обстановке семинара.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_012",
+      "lemma": "nezaket çerçevesinde",
+      "pos": "ifade",
+      "uz": "odob va muloyimlik doirasida",
+      "ru": "в рамках вежливости, корректно",
+      "exampleTr": "Farklı ekollere mensup iki akademisyen, zıt görüşlerini akademik nezaket çerçevesinde ve kanıtlarla tartıştı.",
+      "exampleUz": "Turli ilmiy maktablarga mansub ikki olim o‘z qarama-qarshi fikrlarini akademik odob doirasida va dalillar bilan muhokama qildilar.",
+      "exampleRu": "Два учёных из разных школ обсудили противоположные взгляды в рамках академической вежливости и с опорой на факты.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_013",
+      "lemma": "yapıcı yaklaşım",
+      "pos": "tamlama",
+      "uz": "konstruktiv yondashuv",
+      "ru": "конструктивный подход",
+      "exampleTr": "Eksikleri saymakla kalmayıp çözüm önerisi de sunan yapıcı yaklaşım, genç araştırmacıların motivasyonunu güçlendirir.",
+      "exampleUz": "Kamchiliklarni sanab o‘tish bilan cheklanmay, yechim taklifini ham beruvchi konstruktiv yondashuv yosh tadqiqotchilar ishtiyoqini kuchaytiradi.",
+      "exampleRu": "Конструктивный подход, не ограничивающийся перечнем недостатков, а предлагающий решения, укрепляет мотивацию молодых исследователей.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_014",
+      "lemma": "haklı bir kaygı",
+      "pos": "tamlama",
+      "uz": "o‘rinli xavotir",
+      "ru": "обоснованная обеспокоенность",
+      "exampleTr": "Veri toplama süresinin kısalığına işaret etmeniz son derece haklı bir kaygıdır; ikinci aşamada bu eksiklik giderilecektir.",
+      "exampleUz": "Ma’lumot yig‘ish muddati qisqaligini ko‘rsatishingiz nihoyatda o‘rinli xavotirdir; ikkinchi bosqichda bu kamchilik bartaraf etiladi.",
+      "exampleRu": "Ваше указание на краткость срока сбора данных — вполне обоснованная обеспокоенность; на втором этапе этот пробел будет устранён.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_015",
+      "lemma": "değerli bir tespit",
+      "pos": "tamlama",
+      "uz": "qimmatli kuzatuv/aniqlash",
+      "ru": "ценное наблюдение (замечание)",
+      "exampleTr": "Bölgesel lehçe farklarının ölçek maddelerini etkileyebileceği yönündeki uyarınız gerçekten değerli bir tespittir.",
+      "exampleUz": "Hududiy sheva farqlari shkala bandlariga ta’sir qilishi mumkinligi haqidagi eslatmangiz chindan ham qimmatli kuzatuvdir.",
+      "exampleRu": "Ваше предостережение о возможном влиянии региональных диалектных различий на пункты шкалы — действительно ценное наблюдение.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_016",
+      "lemma": "isabetli bir soru",
+      "pos": "tamlama",
+      "uz": "o‘rinli va aniq savol",
+      "ru": "меткий (точный) вопрос",
+      "exampleTr": "Analizdeki kayıp verileri nasıl yönettiğimizi sormanız çalışmanın kalbine dokunan çok isabetli bir soru oldu.",
+      "exampleUz": "Tahlildagi yetishmayotgan ma’lumotlarni qanday boshqarganimizni so‘rashingiz tadqiqot mohiyatiga teguvchi juda o‘rinli savol bo‘ldi.",
+      "exampleRu": "Ваш вопрос о том, как мы обрабатывали пропущенные данные в анализе, оказался очень метким и затронул самую суть работы.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_017",
+      "lemma": "isabetli",
+      "pos": "sıfat",
+      "uz": "to‘g‘ri, o‘rinli, nishonga aniq tekkan",
+      "ru": "меткий, точный, удачный",
+      "exampleTr": "Tartışmacının sunduğu karşılaştırmalı tablo, modeldeki varsayım hatasını görünür kılan son derece isabetli bir örnekti.",
+      "exampleUz": "Munozarachi keltirgan qiyosiy jadval modeldagi faraz xatosini yaqqol ko‘rsatib bergan nihoyatda o‘rinli misol bo‘ldi.",
+      "exampleRu": "Сравнительная таблица, представленная оппонентом, стала исключительно метким примером, выявившим ошибку в допущениях модели.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_018",
+      "lemma": "sizin de belirttiğiniz gibi",
+      "pos": "ifade",
+      "uz": "siz ham ta’kidlaganingizdek",
+      "ru": "как вы справедливо отметили",
+      "exampleTr": "Sizin de belirttiğiniz gibi bu ölçüm yalnızca kısa vadeli etkiyi yansıtıyor; uzun vadeli izleme gelecek yıl başlayacak.",
+      "exampleUz": "Siz ham ta’kidlaganingizdek, bu o‘lchov faqat qisqa muddatli ta’sirni aks ettiradi; uzoq muddatli kuzatuv kelasi yili boshlanadi.",
+      "exampleRu": "Как вы справедливо отметили, данное измерение отражает лишь краткосрочный эффект; долгосрочный мониторинг начнётся в следующем году.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_019",
+      "lemma": "bu noktada ayrışmak",
+      "pos": "fiil",
+      "uz": "shu nuqtada fikran ajralmoq",
+      "ru": "расходиться во мнениях в этом пункте",
+      "exampleTr": "Genel çerçevede hemfikiriz; ne var ki verilerin nedensellik kanıtı sayılması konusunda sizinle bu noktada ayrışıyorum.",
+      "exampleUz": "Umumiy doirada hamfikrmiz; biroq ma’lumotlarni sababiylik dalili deb hisoblash masalasida siz bilan shu nuqtada fikrimiz ajraladi.",
+      "exampleRu": "В общих рамках мы согласны; тем не менее в вопросе признания этих данных доказательством причинности наши мнения здесь расходятся.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_020",
+      "lemma": "farklı bir okuma önermek",
+      "pos": "fiil",
+      "uz": "boshqacha talqin taklif qilmoq",
+      "ru": "предлагать иное прочтение (интерпретацию)",
+      "exampleTr": "Aynı istatistik tablosuna bakarak kurumsal dönüşüm lehine farklı bir okuma önermek de pekâlâ mümkündür.",
+      "exampleUz": "Xuddi shu statistik jadvalga qarab institutsional o‘zgarish foydasiga boshqacha talqin taklif qilish ham bemalol mumkin.",
+      "exampleRu": "Глядя на ту же статистическую таблицу, вполне возможно предложить иное прочтение в пользу институциональных изменений.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_021",
+      "lemma": "ihtiyat payı bırakmak",
+      "pos": "deyim",
+      "uz": "ehtiyot chorasi/chegarasi qoldirmoq",
+      "ru": "оставлять запас осторожности, избегать категоричности",
+      "exampleTr": "Ön bulguları yorumlarken kesin hüküm kurmak yerine belirli bir ihtiyat payı bırakmak bilimsel inandırıcılığı artırır.",
+      "exampleUz": "Dastlabki natijalarni sharhlashda qat’iy hukm chiqarish o‘rniga ma’lum ehtiyot chegarasi qoldirish ilmiy ishonchlilikni oshiradi.",
+      "exampleRu": "При интерпретации предварительных результатов отказ от категоричности в пользу осторожной оговорки повышает научную убедительность.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_022",
+      "lemma": "tartışmaya açık olmak",
+      "pos": "fiil",
+      "uz": "bahsga ochiq bo‘lmoq",
+      "ru": "быть открытым для дискуссии, оставаться спорным",
+      "exampleTr": "Kullanılan kavramsal sınıflandırmanın kültürler arası geçerliği hâlâ tartışmaya açık olmaya devam etmektedir.",
+      "exampleUz": "Qo‘llangan konseptual tasnifning madaniyatlararo amal qilishi hanuz bahsga ochiq bo‘lib qolmoqda.",
+      "exampleRu": "Межкультурная применимость использованной концептуальной классификации по-прежнему остаётся открытой для дискуссии.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_023",
+      "lemma": "gözden geçirmeye değer",
+      "pos": "ifade",
+      "uz": "qayta ko‘rib chiqishga arzigulik",
+      "ru": "заслуживающий пересмотра (внимательного изучения)",
+      "exampleTr": "Dışlayıcı ölçütlerin örneklem dengesini nasıl etkilediği konusu, nihai rapor öncesinde kesinlikle gözden geçirmeye değer görünüyor.",
+      "exampleUz": "Chiqarib tashlash mezonlari tanlanma muvozanatiga qanday ta’sir qilgani masalasi yakuniy hisobotdan oldin albatta qayta ko‘rib chiqishga arziydi.",
+      "exampleRu": "Вопрос о том, как критерии исключения повлияли на баланс выборки, безусловно заслуживает пересмотра до итогового отчёта.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_024",
+      "lemma": "daha ihtiyatlı ifade etmek",
+      "pos": "fiil",
+      "uz": "ehtiyotkorroq ifodalamoq",
+      "ru": "сформулировать более осторожно (сдержанно)",
+      "exampleTr": "Bulgular güçlü bir eğilim gösterse de sonuç cümlesindeki nedensellik iddiasını daha ihtiyatlı ifade etmek yararlı olacaktır.",
+      "exampleUz": "Natijalar kuchli tendensiyani ko‘rsatsa-da, xulosa gapidagi sababiylik da’vosini ehtiyotkorroq ifodalash foydali bo‘ladi.",
+      "exampleRu": "Хотя результаты показывают сильную тенденцию, утверждение о причинности в итоговом выводе полезно сформулировать более осторожно.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_025",
+      "lemma": "keskin bir genelleme",
+      "pos": "tamlama",
+      "uz": "keskin umumlashtirish",
+      "ru": "резкое (категоричное) обобщение",
+      "exampleTr": "Yalnızca iki üniversiteden elde edilen anketlerle tüm yükseköğretim sistemi hakkında keskin bir genelleme yapılması güçtür.",
+      "exampleUz": "Faqat ikki universitetdan olingan so‘rovnomalar bilan butun oliy ta’lim tizimi haqida keskin umumlashtirish qilish qiyin.",
+      "exampleRu": "На основе анкет лишь из двух университетов трудно делать категоричное обобщение обо всей системе высшего образования.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_026",
+      "lemma": "genellemeden kaçınmak",
+      "pos": "fiil",
+      "uz": "umumlashtirishdan tiyilmoq",
+      "ru": "воздерживаться от обобщений",
+      "exampleTr": "Örneklemimiz sınırlı bir meslek grubunu kapsadığı için tartışma bölümünde kasıtlı olarak büyük genellemeden kaçındık.",
+      "exampleUz": "Tanlanmamiz cheklangan kasbiy guruhni qamrab olgani sababli muhokama bo‘limida ataylab keng umumlashtirishdan tiyildik.",
+      "exampleRu": "Поскольку наша выборка охватывает узкую профессиональную группу, в разделе обсуждения мы намеренно воздержались от широких обобщений.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_027",
+      "lemma": "sınırlarını çizmek",
+      "pos": "fiil",
+      "uz": "chegaralarini belgilab bermoq",
+      "ru": "очертить границы (применимости)",
+      "exampleTr": "Konuşmacı, yanıtında çalışmanın kuramsal sınırlarını çizerek hangi soruların bu araştırmanın dışında kaldığını açıkladı.",
+      "exampleUz": "Ma’ruzachi javobida tadqiqotning nazariy chegaralarini belgilab, qaysi savollar ushbu izlanish doirasidan tashqarida qolishini tushuntirdi.",
+      "exampleRu": "В своём ответе докладчик очертил теоретические границы работы и пояснил, какие вопросы остаются за рамками исследования.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_028",
+      "lemma": "kapsamını daraltmak",
+      "pos": "fiil",
+      "uz": "qamrovini toraytirmoq",
+      "ru": "сузить охват (рамки)",
+      "exampleTr": "Araştırma sorusunun kapsamını daraltmak, daha derinlemesine ve denetlenebilir bir analiz yürütülmesini kolaylaştırır.",
+      "exampleUz": "Tadqiqot savolining qamrovini toraytirish yanada chuqurroq va tekshirilishi oson tahlil olib borishni yengillashtiradi.",
+      "exampleRu": "Сужение охвата исследовательского вопроса облегчает проведение более глубокого и проверяемого анализа.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_029",
+      "lemma": "kapsamını genişletmek",
+      "pos": "fiil",
+      "uz": "qamrovini kengaytirmoq",
+      "ru": "расширить охват (рамки)",
+      "exampleTr": "Gelecek dönemdeki projede kırsal okulları da ekleyerek çalışmanın kapsamını genişletmeyi planlıyoruz.",
+      "exampleUz": "Kelasi davrdagi loyihada qishloq maktablarini ham qo‘shish orqali tadqiqot qamrovini kengaytirishni rejalashtiryapmiz.",
+      "exampleRu": "В проекте следующего периода мы планируем расширить охват исследования, добавив также сельские школы.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_030",
+      "lemma": "karşı tez",
+      "pos": "tamlama",
+      "uz": "qarshi tezis, antitezis",
+      "ru": "контртезис, антитезис",
+      "exampleTr": "Seminerde sunulan her ana iddia, disiplin içindeki güçlü bir karşı tez ile sınandığında gerçek sağlamlığını gösterir.",
+      "exampleUz": "Seminarda ilgari surilgan har bir asosiy da’vo soha ichidagi kuchli qarshi tezis bilan sinalgandagina haqiqiy pishiqligini ko‘rsatadi.",
+      "exampleRu": "Любое основное утверждение на семинаре доказывает свою прочность лишь при проверке сильным контртезисом из этой же дисциплины.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_031",
+      "lemma": "reddiye",
+      "pos": "isim",
+      "uz": "raddiya, ilmiy e’tiroz nutqi yoki matni",
+      "ru": "опровержение, полемический ответ",
+      "exampleTr": "İki araştırmacı arasında yayımlanan nazik ve kanıta dayalı reddiye yazıları, yöntem tartışmasını ileriye taşıdı.",
+      "exampleUz": "Ikki tadqiqotchi o‘rtasida e’lon qilingan odobli va dalillarga asoslangan raddiya maqolalari metodologik bahsni oldinga siljitdi.",
+      "exampleRu": "Корректные и аргументированные статьи-опровержения между двумя исследователями продвинули методологическую дискуссию вперёд.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_032",
+      "lemma": "savını desteklemek",
+      "pos": "fiil",
+      "uz": "o‘z tezisini dalillamoq",
+      "ru": "подкреплять свой тезис (доводами)",
+      "exampleTr": "Araştırmacı, yöneltilen eleştirinin ardından ek bir regresyon çıktısı paylaşarak savını somut verilerle destekledi.",
+      "exampleUz": "Tadqiqotchi bildirilgan tanqiddan so‘ng qo‘shimcha regressiya natijasini ko‘rsatib o‘z tezisini aniq ma’lumotlar bilan dalilladi.",
+      "exampleRu": "После критического замечания исследователь показал дополнительный расчёт регрессии и подкрепил свой тезис конкретными данными.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_033",
+      "lemma": "savını güçlendirmek",
+      "pos": "fiil",
+      "uz": "o‘z da’vosini mustahkamlamoq",
+      "ru": "усилить свой аргумент (тезис)",
+      "exampleTr": "Karşıt açıklamaları önceden ele alıp yanıtlamak, yazarın kendi savını güçlendirmesinin en etkili yollarından biridir.",
+      "exampleUz": "Qarshi tushuntirishlarni oldindan ko‘rib chiqib javob qaytarish muallifning o‘z da’vosini mustahkamlashining eng samarali yo‘llaridandir.",
+      "exampleRu": "Заблаговременный разбор и опровержение встречных объяснений — один из самых действенных способов усилить собственный тезис.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_034",
+      "lemma": "savını yumuşatmak",
+      "pos": "fiil",
+      "uz": "o‘z da’vosini yumshatmoq (keskinlikni pasaytirmoq)",
+      "ru": "смягчить свой тезис (формулировку)",
+      "exampleTr": "Tartışmacıların haklı uyarılarını dikkate alan yazar, makalenin son hâlinde kesin ifadeleri değiştirerek savını yumuşattı.",
+      "exampleUz": "Munozarachilarning o‘rinli ogohlantirishlarini hisobga olgan muallif maqolaning yakuniy shaklida qat’iy iboralarni o‘zgartirib da’vosini yumshatdi.",
+      "exampleRu": "Учтя обоснованные замечания участников дискуссии, автор в итоговой версии заменил категоричные формулировки и смягчил свой тезис.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_035",
+      "lemma": "zayıf halka",
+      "pos": "tamlama",
+      "uz": "zaif bo‘g‘in, eng kuchsiz nuqta",
+      "ru": "слабое звено",
+      "exampleTr": "Ölçüm aracının yalnızca çevrim içi uygulanması, kırsal katılım açısından araştırma tasarımının zayıf halkasını oluşturmaktadır.",
+      "exampleUz": "O‘lchov vositasining faqat onlayn qo‘llanilishi qishloq ishtiroki nuqtayi nazaridan tadqiqot dizaynining zaif bo‘g‘inini tashkil qiladi.",
+      "exampleRu": "Проведение измерений исключительно онлайн составляет слабое звено дизайна исследования с точки зрения охвата сельских респондентов.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_036",
+      "lemma": "eleştiriye açık",
+      "pos": "sıfat",
+      "uz": "tanqidga ochiq",
+      "ru": "открытый для критики, уязвимый для возражений",
+      "exampleTr": "Örneklemin gönüllülük esasına göre seçilmesi, sonuçların genellenmesi noktasında yöntemi eleştiriye açık bırakmaktadır.",
+      "exampleUz": "Tanlanmaning ko‘ngillilik asosida tuzilishi natijalarni umumlashtirish nuqtasida metodni tanqidga ochiq qoldirmoqda.",
+      "exampleRu": "Формирование выборки на добровольной основе оставляет метод уязвимым для критики в части обобщения результатов.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_037",
+      "lemma": "kabul edilebilir sınır",
+      "pos": "tamlama",
+      "uz": "maqbul chegara",
+      "ru": "допустимый предел (граница)",
+      "exampleTr": "Veri kaybı oranının yüzde üçün altında kalması, istatistiksel güvenirlik bakımından kabul edilebilir sınır içindedir.",
+      "exampleUz": "Ma’lumot yo‘qolish darajasi uch foizdan past bo‘lishi statistik ishonchlilik jihatidan maqbul chegara ichidadir.",
+      "exampleRu": "Уровень потерь данных ниже трёх процентов находится в допустимых пределах с точки зрения статистической надёжности.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_038",
+      "lemma": "ek kanıt sunmak",
+      "pos": "fiil",
+      "uz": "qo‘shimcha dalil keltirmoq",
+      "ru": "представить дополнительные доказательства",
+      "exampleTr": "Konuşmacı, yöntemine yöneltilen soruları yanıtlamak için slaytların sonundaki ek kanıtları sunarak tutarlılığı gösterdi.",
+      "exampleUz": "Ma’ruzachi metodiga yo‘llangan savollarga javob berish uchun slaydlar oxiridagi qo‘shimcha dalillarni keltirib izchillikni ko‘rsatdi.",
+      "exampleRu": "Отвечая на вопросы по методологии, докладчик привёл дополнительные доказательства из резервных слайдов и подтвердил согласованность работы.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_039",
+      "lemma": "alternatif yorum",
+      "pos": "tamlama",
+      "uz": "muqobil talqin",
+      "ru": "альтернативная интерпретация",
+      "exampleTr": "İzin verirseniz bulgularınızın aynı ölçüde açıklayıcı olabilecek alternatif bir yorumunu tartışmaya sunmak isterim.",
+      "exampleUz": "Ruxsat bersangiz, natijalaringizning xuddi shunchalik tushuntiruvchi bo‘lishi mumkin bo‘lgan muqobil talqinini muhokamaga qo‘ymoqchiman.",
+      "exampleRu": "Если позволите, я хотел бы вынести на обсуждение альтернативную интерпретацию ваших данных, обладающую не меньшей объяснительной силой.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_040",
+      "lemma": "örneklem temsiliyeti",
+      "pos": "tamlama",
+      "uz": "tanlanmaning reprezentativligi (vakillik darajasi)",
+      "ru": "репрезентативность выборки",
+      "exampleTr": "Soru-cevap bölümünde en çok vurgulanan konu, kır-kent dengesi açısından örneklem temsiliyetinin yeterliliği oldu.",
+      "exampleUz": "Savol-javob bo‘limida eng ko‘p ta’kidlangan masala qishloq-shahar muvozanati nuqtayi nazaridan tanlanma reprezentativligining yetarliligi bo‘ldi.",
+      "exampleRu": "Главной темой в секции вопросов и ответов стала достаточность репрезентативности выборки в плане баланса между городом и селом.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_041",
+      "lemma": "ölçme aracı",
+      "pos": "tamlama",
+      "uz": "o‘lchov vositasi (test, anketa, shkala)",
+      "ru": "измерительный инструмент",
+      "exampleTr": "Başka bir kültürde geliştirilmiş bir ölçme aracı Türkçeye uyarlanırken yalnızca dil çevirisi değil psikometrik geçerlik de sınanır.",
+      "exampleUz": "Boshqa madaniyatda yaratilgan o‘lchov vositasi turk tiliga moslashtirilayotganda nafaqat tarjima, balki psixometrik validlik ham sinaladi.",
+      "exampleRu": "При адаптации к турецкому языку измерительного инструмента из другой культуры проверяют не только перевод, но и психометрическую валидность.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_042",
+      "lemma": "veri kaynağını sorgulamak",
+      "pos": "fiil",
+      "uz": "ma’lumot manbasini shubha ostiga olmoq / tekshirmoq",
+      "ru": "ставить под сомнение (проверять) источник данных",
+      "exampleTr": "Eleştirel bir seminer katılımcısı, sunulan istatistiklerin güncelliğini anlamak için öncelikle veri kaynağını sorgular.",
+      "exampleUz": "Tanqidiy seminar ishtirokchisi taqdim etilgan statistikaning dolzarbligini bilish uchun avvalo ma’lumot manbasini tekshiradi.",
+      "exampleRu": "Критически настроенный участник семинара прежде всего проверяет источник данных, чтобы оценить актуальность приведённой статистики.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_043",
+      "lemma": "müdahale etmek",
+      "pos": "fiil",
+      "uz": "aralashmoq, tartibga solish uchun so‘z qo‘shmoq",
+      "ru": "вмешиваться (в дискуссию)",
+      "exampleTr": "Tartışma konunun dışına taşmaya başladığında oturum başkanı nazikçe müdahale ederek sözü tekrar ana soruya çevirdi.",
+      "exampleUz": "Muhokama mavzudan chetga chiqa boshlaganda majlis raisi muloyimlik bilan aralashib suhbatni yana asosiy savolga qaytardi.",
+      "exampleRu": "Когда дискуссия начала уходить в сторону от темы, председатель мягко вмешался и вернул разговор к главному вопросу.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_044",
+      "lemma": "sözünü balla kesmek",
+      "pos": "deyim",
+      "uz": "uzr so‘rab muloyimlik bilan so‘zini bo‘lmoq",
+      "ru": "вежливо перебить (букв. прервать речь мёдом)",
+      "exampleTr": "Sözünüzü balla kesiyorum; bu noktada örneklem yaş aralığını netleştirirsek tartışma daha sağlıklı ilerleyecektir.",
+      "exampleUz": "Uzr, so‘zingizni bo‘lyapman; shu o‘rinda tanlanmaning yosh oralig‘ini aniqlashtirsak, muhokama yanada samarali davom etadi.",
+      "exampleRu": "Прошу прощения, что перебиваю; если уточнить здесь возрастной диапазон выборки, дискуссия пойдёт продуктивнее.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_045",
+      "lemma": "konuyu derinleştirmek",
+      "pos": "fiil",
+      "uz": "mavzuni chuqurlashtirmoq",
+      "ru": "углубить тему",
+      "exampleTr": "Dinleyicilerden gelen karşılaştırmalı sorular, ilk sunumda kısaca geçilen etik boyut açısından konuyu derinleştirdi.",
+      "exampleUz": "Tinglovchilardan tushgan qiyosiy savollar dastlabki taqdimotda qisqa o‘tilgan etik jihat bo‘yicha mavzuni chuqurlashtirdi.",
+      "exampleRu": "Сравнительные вопросы из зала углубили тему в этическом аспекте, который в самом докладе был затронут лишь кратко.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_046",
+      "lemma": "ortak zemin aramak",
+      "pos": "fiil",
+      "uz": "umumiy asos/nuqta izlamoq",
+      "ru": "искать общую почву (точки соприкосновения)",
+      "exampleTr": "Akademik tartışmada amaç karşı tarafı susturmak değil kuramsal ayrılıklar arasında ortak zemin aramaktır.",
+      "exampleUz": "Akademik munozarada maqsad qarshi tomonni jim qilish emas, balki nazariy farqlar orasidan umumiy asos izlashdir.",
+      "exampleRu": "Цель академического спора — не заставить оппонента замолчать, а искать общую почву среди теоретических расхождений.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_047",
+      "lemma": "uzlaşı zemini",
+      "pos": "tamlama",
+      "uz": "kelishuv zamini, murosa asosi",
+      "ru": "почва для консенсуса, основа согласия",
+      "exampleTr": "Her iki yöntemin birbirini tamamlayıcı yönlerine odaklanılması, seminer sonunda verimli bir uzlaşı zemini oluşturdu.",
+      "exampleUz": "Har ikki usulning bir-birini to‘ldiruvchi jihatlariga e’tibor qaratilishi seminar yakunida samarali kelishuv zaminini yaratdi.",
+      "exampleRu": "Акцент на взаимодополняемости обоих методов создал к концу семинара плодотворную почву для консенсуса.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_048",
+      "lemma": "karşılıklı anlayış",
+      "pos": "tamlama",
+      "uz": "o‘zaro tushunish",
+      "ru": "взаимопонимание",
+      "exampleTr": "Disiplinler arası çalışma gruplarında terminoloji farklarını sabırla açıklamak karşılıklı anlayış ortamını güçlendirir.",
+      "exampleUz": "Fanlararo ishchi guruhlarda terminologik farqlarni sabr bilan tushuntirish o‘zaro tushunish muhitini mustahkamlaydi.",
+      "exampleRu": "Терпеливое разъяснение терминологических различий в междисциплинарных группах укрепляет атмосферу взаимопонимания.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_049",
+      "lemma": "yapıcı diyalog",
+      "pos": "tamlama",
+      "uz": "konstruktiv muloqot",
+      "ru": "конструктивный диалог",
+      "exampleTr": "Yöntemsel itirazların kanıtlarla desteklendiği yapıcı diyalog, akademik seminerlerin en verimli çıktısıdır.",
+      "exampleUz": "Metodik e’tirozlar dalillar bilan quvvatlanadigan konstruktiv muloqot akademik seminarlarning eng samarali natijasidir.",
+      "exampleRu": "Конструктивный диалог, в котором методологические возражения подкрепляются фактами, — главный результат научных семинаров.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_12_050",
+      "lemma": "münakaşa",
+      "pos": "isim",
+      "uz": "tortishuv, keskin bahs",
+      "ru": "препирательство, жаркий спор",
+      "exampleTr": "Oturum başkanı, verimli bir fikir alışverişinin kişisel bir münakaşaya dönüşmemesi için süre ve üslup sınırlarını hatırlattı.",
+      "exampleUz": "Majlis raisi samarali fikr almashinuvi shaxsiy tortishuvga aylanib ketmasligi uchun vaqt va odob chegaralarini eslatdi.",
+      "exampleRu": "Председатель напомнил о регламенте и корректности тона, чтобы плодотворный обмен мнениями не перерос в личное препирательство.",
+      "topic": "Seminar muhokamasida metodologik savol berish va diplomatik raddiya",
+      "cefrLevel": "C1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_c1_12_1",
+      "front": "Naçizane",
+      "ipa": "[na:-çi-ZA:-ne]",
+      "partOfSpeech": "zarf",
+      "backUz": "Kamtarona, ojizona (ilmiy taklif va e’tirozni yumshatuvchi rasmiy ravish)",
+      "backRu": "Скромно, позволю себе скромно заметить",
+      "example": "Naçizane önerim, kontrol grubunun yaş dağılımını ek bir tabloda ayrıca raporlamanız yönündedir.",
+      "exampleUz": "Kamtarona taklifim shuki, nazorat guruhining yosh taqsimotini qo‘shimcha jadvalda alohida ko‘rsatsangiz.",
+      "exampleRu": "Моё скромное предложение состоит в том, чтобы дополнительно отразить возрастное распределение контрольной группы в отдельной таблице."
+    },
+    {
+      "id": "fc_tr_c1_12_2",
+      "front": "Affınıza sığınarak",
+      "ipa": "[af-fı-nı-ZA sı-ı-na-rak]",
+      "partOfSpeech": "ifade",
+      "backUz": "Uzringizga tayanib, ma’zur tutasiz-u (diplomatik savol kirishi)",
+      "backRu": "Прошу прощения (за смелость), осмелюсь заметить",
+      "example": "Affınıza sığınarak bir noktaya açıklık getirmenizi rica edeceğim: Örneklem seçiminde hangi dışlama ölçütlerini kullandınız?",
+      "exampleUz": "Ma’zur tutasiz-u, bir jihatga oydinlik kiritishingizni so‘rayman: tanlanma tuzishda qaysi chiqarib tashlash mezonlarini qo‘lladingiz?",
+      "exampleRu": "Прошу прощения за вопрос, но не могли бы вы прояснить один момент: какие критерии исключения вы использовали при формировании выборки?"
+    },
+    {
+      "id": "fc_tr_c1_12_3",
+      "front": "Metodolojik çekince",
+      "ipa": "[me-to-do-lo-JİK çe-kin-ce]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Metodologik e’tiroz / uslubiy shubha",
+      "backRu": "Методологическая оговорка (сомнение)",
+      "example": "Sunumun kuramsal çerçevesini desteklemekle birlikte veri toplama takvimine dair metodolojik çekincemi dile getirmek isterim.",
+      "exampleUz": "Taqdimotning nazariy doirasini qo‘llab-quvvatlasam-da, ma’lumot yig‘ish jadvaliga oid metodologik e’tirozimni bildirmoqchiman.",
+      "exampleRu": "Поддерживая теоретическую рамку доклада, я всё же хочу высказать методологическую оговорку относительно графика сбора данных."
+    },
+    {
+      "id": "fc_tr_c1_12_4",
+      "front": "İhtiyat payı bırakmak",
+      "ipa": "[ih-ti-YAT pa-yı bı-rak-mak]",
+      "partOfSpeech": "deyim",
+      "backUz": "Ehtiyot chegarasi qoldirmoq, qat’iy hukmdan tiyilmoq",
+      "backRu": "Оставлять запас осторожности, избегать категоричности",
+      "example": "Ön bulguları yorumlarken kesin nedensellik kurmak yerine belirli bir ihtiyat payı bırakmak bilimsel güvenilirliği yükseltir.",
+      "exampleUz": "Dastlabki natijalarni sharhlashda qat’iy sababiylik da’vosi o‘rniga ma’lum ehtiyot chegarasi qoldirish ilmiy ishonchlilikni oshiradi.",
+      "exampleRu": "При интерпретации предварительных результатов отказ от категоричной причинности в пользу запаса осторожности повышает научную убедительность."
+    },
+    {
+      "id": "fc_tr_c1_12_5",
+      "front": "Reddiye",
+      "ipa": "[red-di-YE]",
+      "partOfSpeech": "isim",
+      "backUz": "Raddiya, dalillarga asoslangan ilmiy e’tiroz nutqi yoki matni",
+      "backRu": "Опровержение, полемический ответ",
+      "example": "İki araştırmacı arasında yayımlanan nazik ve kanıta dayalı reddiye yazıları, yöntem tartışmasını yeni bir aşamaya taşıdı.",
+      "exampleUz": "Ikki tadqiqotchi o‘rtasida e’lon qilingan odobli va dalillarga tayangan raddiya maqolalari metod bahsini yangi bosqichga olib chiqdi.",
+      "exampleRu": "Корректные и аргументированные статьи-опровержения между двумя исследователями вывели методологическую дискуссию на новый уровень."
+    },
+    {
+      "id": "fc_tr_c1_12_6",
+      "front": "Zayıf halka",
+      "ipa": "[za-YIF hal-ka]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Zaif bo‘g‘in, tizim yoki dizayndagi eng kuchsiz nuqta",
+      "backRu": "Слабое звено",
+      "example": "Kontrol grubunun eksikliği, deneysel etkiyi diğer etkenlerden ayırma noktasında araştırma tasarımının zayıf halkasını oluşturuyor.",
+      "exampleUz": "Nazorat guruhining yo‘qligi tajribaviy ta’sirni boshqa omillardan ajratishda tadqiqot dizaynining zaif bo‘g‘inini tashkil etmoqda.",
+      "exampleRu": "Отсутствие контрольной группы составляет слабое звено дизайна исследования в отделении экспериментального эффекта от иных факторов."
+    },
+    {
+      "id": "fc_tr_c1_12_7",
+      "front": "Sözünü balla kesmek",
+      "ipa": "[sö-zü-nü BAL-la kes-mek]",
+      "partOfSpeech": "deyim",
+      "backUz": "Uzr so‘rab, muloyimlik bilan suhbatdoshning so‘zini bo‘lmoq",
+      "backRu": "Вежливо перебить (букв. «прервать речь мёдом»)",
+      "example": "Sözünüzü balla kesiyorum, hocam; tam bu aşamada veri setindeki kayıp gözlem oranını paylaşabilir misiniz?",
+      "exampleUz": "Uzr, so‘zingizni bo‘lyapman, ustoz; xuddi shu bosqichda ma’lumotlar to‘plamidagi yetishmayotgan kuzatuvlar ulushini ayta olasizmi?",
+      "exampleRu": "Прошу прощения, что перебиваю, профессор; не могли бы вы именно на этом этапе уточнить долю пропущенных наблюдений?"
+    },
+    {
+      "id": "fc_tr_c1_12_8",
+      "front": "Uzlaşı zemini",
+      "ipa": "[uz-la-ŞI ze-mi-ni]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Kelishuv zamini, o‘zaro murosa va hamkorlik asosi",
+      "backRu": "Почва для консенсуса, основа согласия",
+      "example": "Nicel ve nitel yöntemlerin birbirini tamamladığı karma tasarım önerisi, seminer sonunda verimli bir uzlaşı zemini oluşturdu.",
+      "exampleUz": "Miqdoriy va sifatli metodlar bir-birini to‘ldiradigan aralash dizayn taklifi seminar yakunida samarali kelishuv zaminini yaratdi.",
+      "exampleRu": "Предложение смешанного дизайна, объединяющего количественные и качественные методы, создало к концу семинара прочную почву для консенсуса."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_c1_12_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Tartışmacı: Çalışmanız oldukça kapsamlı; ancak yalnızca gönüllü katılımcılara ulaşmanız sonuçlarda seçim yanlılığı yaratmış olamaz mı?",
+        "Sunucu: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Seminarda tanlanma og‘ishi haqidagi jiddiy metodologik savolga ma’ruzachining eng vazmin, dalilli va C1 akademik odobiga mos javobini tanlang:",
+      "textRu": "Выберите наиболее взвешенный, аргументированный и академически корректный ответ докладчика на серьёзный методологический вопрос о смещении выборки:",
+      "options": [
+        "Son derece isabetli bir soru ve haklı bir kaygı. Bu sınırlılığın farkında olarak çalışmamızın kapsamını gönüllü üniversite topluluklarıyla sınırlandırdık; ayrıca demografik dağılımı ulusal ortalamayla karşılaştıran ek kanıtları yedek slaytlarda sunabilirim.",
+        "Bu eleştiriyi hiç anlamıyorum; gönüllü katılımcı bulmak çok zor olduğu için sizin de aynı hatayı yapmanız gerekirdi.",
+        "Yanılıyorsunuz, gönüllü anketlerde hiçbir zaman seçim yanlılığı oluşmaz ve bu konu kesinlikle tartışmaya açık değildir.",
+        "Sizinle kişisel bir münakaşaya girmek istemiyorum; lütfen yalnızca sonuçlarımı beğendiyseniz soru sorun."
+      ],
+      "correctIndex": 0,
+      "explanation": "C1 ilmiy himoyasida avval savolning o‘rinliligi tan olinadi («isabetli bir soru ve haklı bir kaygı»), so‘ng tadqiqot chegaralari chiziladi va qo‘shimcha dalil («ek kanıt») taqdim etiladi.",
+      "explanationRu": "В зрелой академической защите сначала признаётся ценность вопроса («isabetli bir soru ve haklı bir kaygı»), затем обозначаются границы работы и предлагаются дополнительные доказательства («ek kanıt»).",
+      "explanations": [
+        "To‘g‘ri! E’tirof, aniq chegara belgilash va qo‘shimcha dalil keltirish C1 seminar javobining etalonidir.",
+        "Himoyalanuvchi va shaxsiyatga o‘tuvchi munosabat akademik muhokama odobiga zid.",
+        "Ko‘ngilli tanlanmada og‘ish bo‘lmasligini qat’iy da’vo qilish ham metodologik, ham uslubiy jihatdan noto‘g‘ri.",
+        "Tanqidni rad etib «münakaşa» ga burish konstruktiv muloqotni barbod qiladi."
+      ]
+    },
+    {
+      "id": "q_tr_c1_12_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "medium",
+      "text": "Seminar muhokamasi va diplomatik raddiyaga oid har bir turkcha iborani uning aniq o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте каждое турецкое выражение из практики научных семинаров с его точным значением:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "sözünü balla kesmek",
+          "right": "Uzr so‘rab, muloyimlik bilan suhbatdoshning so‘zini bo‘lmoq"
+        },
+        {
+          "id": "p2",
+          "left": "ihtiyat payı bırakmak",
+          "right": "Qat’iy hukm chiqarmasdan ma’lum ehtiyot chegarasini qoldirmoq"
+        },
+        {
+          "id": "p3",
+          "left": "zayıf halka",
+          "right": "Tadqiqot dizayni yoki tizimidagi eng kuchsiz va zaif bo‘g‘in"
+        },
+        {
+          "id": "p4",
+          "left": "savını yumuşatmak",
+          "right": "O‘rinli tanqiddan keyin asosiy da’voning keskinligini pasaytirmoq"
+        }
+      ],
+      "explanation": "«sözünü balla kesmek» = muloyimlik bilan so‘z bo‘lish, «ihtiyat payı bırakmak» = ehtiyot chegarasi qoldirish, «zayıf halka» = zaif bo‘g‘in, «savını yumuşatmak» = da’vo keskinligini pasaytirish.",
+      "explanationRu": "«sözünü balla kesmek» — вежливо перебить, «ihtiyat payı bırakmak» — оставить запас осторожности, «zayıf halka» — слабое звено, «savını yumuşatmak» — смягчить формулировку тезиса."
+    },
+    {
+      "id": "q_tr_c1_12_m3",
+      "skillDomain": "speaking",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Ma’ruzachining xulosasi faqat bitta maktab ma’lumotlariga tayanib butun mamlakat tizimi haqida qat’iy hukm chiqarayotgan bo‘lsa, seminarda bu kamchilikni qaysi atama bilan diplomatik ifodalash eng to‘g‘ri?",
+      "textRu": "Какой формулировкой наиболее дипломатично и точно обозначить на семинаре ситуацию, когда докладчик делает категоричный вывод о всей стране по данным одной школы?",
+      "options": [
+        "Yalnızca tek bir okula dayanan verilerle tüm ulusal sistem hakkında keskin bir genelleme yapmak yerine, çalışmanın sınırlarını çizerek daha ihtiyatlı ifade etmek isabetli olacaktır",
+        "Bu çalışmada aşırı yöntemsel titizlik yapıldığı için kapsamı daha da daraltıp hiçbir veri toplamamak gerekir",
+        "Veri kaynağını sorgulamak akademik nezakete aykırı olduğundan, her türlü karşı tezden ve reddiyeden kaçınılmalıdır",
+        "Kabul edilebilir sınırlar içinde kalmak adına ölçme aracını hiç kullanmadan yalnızca kişisel bir münakaşa yürütülmelidir"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bitta maktab ma’lumotidan butun mamlakatga qat’iy xulosa chiqarish — «keskin bir genelleme» bo‘lib, uning diplomatik yechimi «çalışmanın sınırlarını çizmek» va «daha ihtiyatlı ifade etmek» dir.",
+      "explanationRu": "Категоричный вывод о всей стране по данным одной школы — это «keskin bir genelleme»; корректное решение — очертить границы работы («sınırlarını çizmek») и сформулировать вывод осторожнее («daha ihtiyatlı ifade etmek»).",
+      "explanations": [
+        "To‘g‘ri! «Keskin bir genelleme», «sınırlarını çizmek» va «daha ihtiyatlı ifade etmek» vaziyatga aniq mos tushadi.",
+        "«Yöntemsel titizlik» — kamchilik emas, aksincha yuksak metodik puxtalikdir.",
+        "«Veri kaynağını sorgulamak» akademik odobga zid emas, aksincha ilmiy tahlilning zarur qismidir.",
+        "«Münakaşa» ilmiy usul o‘rnini bosa olmaydi."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_c1_12_reinf",
+    "skillDomain": "speaking",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: Seminar moderatorining bahs qizib, shaxsiy tortishuvga aylanayotgan pallada suhbatni yana konstruktiv o‘zanga burish uchun aytadigan eng tabiiy turkcha jumlasi qaysi?",
+    "textRu": "Закрепление: выберите наиболее естественную реплику модератора семинара, чтобы мягко вернуть накалившийся спор в конструктивное русло:",
+    "options": [
+      "Sözünüzü balla kesiyorum, değerli hocalarım; bu verimli fikir alışverişinin kişisel bir münakaşaya dönüşmemesi için gelin farklı yaklaşımlar arasında ortak zemin arayalım ve ana metodolojik sorumuza dönelim.",
+      "Derhâl susun, çünkü akademik seminerlerde hiçbir metodolojik çekince ve alternatif yorum kabul edilmez.",
+      "Artık yapıcı diyalog bitti, bundan sonra yalnızca birbirinize karşı sert bir münakaşa yürütmenizi bekliyorum.",
+      "Affınızdan sığınarak oturumu iptal ediyorum zira karşılıklı anlayış bilimsel tartışmaya zarar verir."
+    ],
+    "correctIndex": 0,
+    "explanation": "Moderator «sözünüzü balla kesiyorum» bilan muloyim aralashadi, «kişisel bir münakaşa» xavfining oldini oladi va «ortak zemin arayalım» orqali jamoani yana asosiy metodologik savolga qaytaradi.",
+    "explanationRu": "Модератор тактично вмешивается через «sözünüzü balla kesiyorum», предупреждает перерастание в «kişisel bir münakaşa» и призывает искать «ortak zemin» вокруг главного методологического вопроса.",
+    "explanations": [
+      "To‘g‘ri! Barcha C1 seminar moderatorligi iboralari tabiiy va mukammal qo‘llangan.",
+      "«Derhâl susun» qo‘pol va noakademik; metodologik e’tiroz esa seminar asosidir.",
+      "Moderatorning vazifasi «münakaşa» ni avj oldirish emas, balki «yapıcı diyalog» ni saqlashdir.",
+      "«Affınızdan sığınarak» kelishik boshqaruvi xato («Affınıza»), mazmun esa ilmiy mantiqqa zid."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "münakaşa",
+      "turkishMeaningUz": "qizishib ketilgan keskin va shaxsiy tortishuv, janjalga yaqin bahs (ilmiy munozara emas!)",
+      "turkishMeaningRu": "жаркое препирательство, перепалка с личным накалом (не академическая дискуссия)",
+      "uzbekLookalike": "munozara / munoqasha",
+      "uzbekMeaning": "o‘zbek tilida ilmiy bahs yoki fikr almashishni ham anglatadi (TR: tartışma / yapıcı diyalog / fikir alışverişi)",
+      "exampleTr": "Oturum başkanı, verimli bir fikir alışverişinin kişisel bir münakaşaya dönüşmemesi için nazikçe müdahale etti."
+    },
+    {
+      "turkish": "sorgulamak",
+      "turkishMeaningUz": "ilmiy-tanqidiy nuqtayi nazardan tekshirmoq, asoslarini shubha ostiga olib tahlil qilmoq",
+      "turkishMeaningRu": "критически проверять, подвергать научному анализу основания и источники",
+      "uzbekLookalike": "so‘roq qilmoq",
+      "uzbekMeaning": "o‘zbek tilida asosan tergov yoki politsiya so‘rog‘ini anglatadi (TR akademik kontekstda: veri kaynağını sorgulamak = manbani sinchiklab tekshirmoq)",
+      "exampleTr": "Eleştirel bir araştırmacı, sunulan istatistikleri kabul etmeden önce mutlaka veri kaynağını sorgular."
+    }
+  ],
+  "coversAuditGaps": [
+    "C1 academic seminar discourse: 3-stage methodological critique, polite hedging (affınıza sığınarak, naçizane, -makla birlikte, ihtiyat payı bırakmak), and diplomatic rebuttal (reddiye, karşı tez, alternatif yorum)",
+    "Oral academic moderation and pragmatic false friends in Uzbek-Turkish transfer (münakaşa vs tartışma/yapıcı diyalog, sorgulamak, sözünü balla kesmek, uzlaşı zemini)"
+  ],
+  "culturalNoteUz": "Turkiya universitetlaridagi seminar va magistratura/doktorantura tez himoyalarida akademik unvon va hurmat qoliplari («Hocam», «Değerli meslektaşlarım», «Affınıza sığınarak», «Naçizane») juda muhim ijtimoiy muvozanat vositasidir: hatto jiddiy nazariy kelishmovchilikda ham ohang sokin saqlanadi va e’tiroz har doim «çalışma / tasarım / veri» ga yo‘naltiriladi.",
+  "culturalNoteRu": "На семинарах и защитах диссертаций в турецких университетах формулы академической вежливости («Hocam», «Değerli meslektaşlarım», «Affınıza sığınarak», «Naçizane») выполняют важную функцию сохранения баланса: даже при глубоких теоретических расхождениях тон остаётся сдержанным, а критика адресуется исследованию, дизайну и данным, а не автору.",
+  "reviewStatus": "published"
+}

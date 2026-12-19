@@ -22444,6 +22444,1990 @@
     }
   },
   {
+    "lessonId": "lesson_tr_c1_06",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_06_1",
+      "front": "-masıyla birlikte",
+      "backUz": "...-ishi bilan birga, ...-ishi ortidanoq bir vaqtda",
+      "backRu": "Одновременно с тем как, по мере того как, вместе с",
+      "ipa": "[-ma-SIY-la bir-lik-TE]",
+      "partOfSpeech": "ifade",
+      "cefrLevel": "C1",
+      "example": "Açık erişimli arşivlerin yaygınlaşmasıyla birlikte karşılaştırmalı çalışmalar hız kazandı.",
+      "exampleUz": "Ochiq arxivlarning keng tarqalishi bilan birga qiyosiy tadqiqotlar tezlashdi.",
+      "exampleRu": "Одновременно с распространением открытых архивов ускорились сравнительные исследования.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_06_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet amfiteatrida ikki nafar professor va aspirantlar slaydlar qarshisida akademik bog‘lamalar hamda tadqiqot metodologiyasi bo‘yicha ma’ruza muhokamasini olib bormoqda.",
+      "altRu": "В университетской аудитории двое преподавателей и аспиранты обсуждают академические связки и методологию исследования перед слайдами лекции.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_06",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_06_2",
+      "front": "Söz konusu olduğunda",
+      "backUz": "Gap ... haqida ketganda, ... masalasiga kelganda",
+      "backRu": "Когда речь заходит о, в том что касается",
+      "ipa": "[SÖZ ko-nu-su ol-du-un-DA]",
+      "partOfSpeech": "ifade",
+      "cefrLevel": "C1",
+      "example": "Bilimsel etik söz konusu olduğunda, hiçbir istisnaya göz yumulamaz.",
+      "exampleUz": "Gap ilmiy etika haqida ketganda, hech qanday istisnoga ko‘z yumib bo‘lmaydi.",
+      "exampleRu": "Когда речь заходит о научной этике, нельзя закрывать глаза ни на какие исключения.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_06_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet amfiteatrida ikki nafar professor va aspirantlar slaydlar qarshisida akademik bog‘lamalar hamda tadqiqot metodologiyasi bo‘yicha ma’ruza muhokamasini olib bormoqda.",
+      "altRu": "В университетской аудитории двое преподавателей и аспиранты обсуждают академические связки и методологию исследования перед слайдами лекции.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_06",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_06_3",
+      "front": "-dığı oranda",
+      "backUz": "... darajada, ... nisbatda (proporsional bog‘liqlik)",
+      "backRu": "В той степени в какой, пропорционально тому как",
+      "ipa": "[-dı-I o-ran-DA]",
+      "partOfSpeech": "ifade",
+      "cefrLevel": "C1",
+      "example": "Yöntemsel şeffaflık sağlandığı oranda araştırma bulgularının güvenilirliği de artar.",
+      "exampleUz": "Metodologik shaffoflik ta’minlangan nisbatda tadqiqot natijalarining ishonchliligi ham oshadi.",
+      "exampleRu": "В той степени, в какой обеспечена методологическая прозрачность, растёт и надёжность результатов.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_06_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet amfiteatrida ikki nafar professor va aspirantlar slaydlar qarshisida akademik bog‘lamalar hamda tadqiqot metodologiyasi bo‘yicha ma’ruza muhokamasini olib bormoqda.",
+      "altRu": "В университетской аудитории двое преподавателей и аспиранты обсуждают академические связки и методологию исследования перед слайдами лекции.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_06",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_06_4",
+      "front": "-ması bakımından",
+      "backUz": "...-ishi nuqtayi nazaridan, ...-ishi jihatidan",
+      "backRu": "С точки зрения того что, в отношении",
+      "ipa": "[-ma-SI ba-kı-mın-DAN]",
+      "partOfSpeech": "ifade",
+      "cefrLevel": "C1",
+      "example": "Bu makale, iki farklı kuramı sentezlemesi bakımından literatürde önemli bir boşluğu dolduruyor.",
+      "exampleUz": "Bu maqola ikki xil nazariyani sintez qilishi nuqtayi nazaridan ilmiy adabiyotdagi muhim bo‘shliqni to‘ldiradi.",
+      "exampleRu": "Эта статья восполняет важный пробел в литературе с точки зрения синтеза двух разных теорий.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_06_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet amfiteatrida ikki nafar professor va aspirantlar slaydlar qarshisida akademik bog‘lamalar hamda tadqiqot metodologiyasi bo‘yicha ma’ruza muhokamasini olib bormoqda.",
+      "altRu": "В университетской аудитории двое преподавателей и аспиранты обсуждают академические связки и методологию исследования перед слайдами лекции.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_06",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_06_5",
+      "front": "-mak pahasına",
+      "backUz": "... evaziga bo‘lsa ham, ...-ishni qurbon qilish hisobiga",
+      "backRu": "Ценой того чтобы, даже в ущерб",
+      "ipa": "[-mak pa-ha-sı-NA]",
+      "partOfSpeech": "ifade",
+      "cefrLevel": "C1",
+      "example": "Süreyi kısaltmak pahasına örneklem büyüklüğünü daraltmak, istatistiksel geçerliliği zedeler.",
+      "exampleUz": "Muddatni qisqartirish evaziga tanlama hajmini toraytirish statistik haqqoniylikka putur yetkazadi.",
+      "exampleRu": "Сокращение объёма выборки ценой выигрыша во времени подрывает статистическую валидность.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_06_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet amfiteatrida ikki nafar professor va aspirantlar slaydlar qarshisida akademik bog‘lamalar hamda tadqiqot metodologiyasi bo‘yicha ma’ruza muhokamasini olib bormoqda.",
+      "altRu": "В университетской аудитории двое преподавателей и аспиранты обсуждают академические связки и методологию исследования перед слайдами лекции.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_06",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_06_6",
+      "front": "Nezdinde",
+      "backUz": "... huzurida, ... nazarida (tashkilot yoki hamjamiyat oldida)",
+      "backRu": "В глазах, перед лицом, при (органе)",
+      "ipa": "[nez-din-DE]",
+      "partOfSpeech": "edat",
+      "cefrLevel": "C1",
+      "example": "Bağımsız doğrulama süreçleri, kurumun uluslararası akademi nezdindeki saygınlığını pekiştirdi.",
+      "exampleUz": "Mustaqil tekshiruv jarayonlari muassasaning xalqaro akademiya nazaridagi obro‘sini mustahkamladi.",
+      "exampleRu": "Процедуры независимой верификации укрепили авторитет учреждения в глазах международного академического сообщества.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_06_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet amfiteatrida ikki nafar professor va aspirantlar slaydlar qarshisida akademik bog‘lamalar hamda tadqiqot metodologiyasi bo‘yicha ma’ruza muhokamasini olib bormoqda.",
+      "altRu": "В университетской аудитории двое преподавателей и аспиранты обсуждают академические связки и методологию исследования перед слайдами лекции.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_06",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_06_7",
+      "front": "Hilafına",
+      "backUz": "...-ga zid ravishda, ... aksiga",
+      "backRu": "Вопреки, в нарушение, наперекор",
+      "ipa": "[hi-la-fı-NA]",
+      "partOfSpeech": "edat",
+      "cefrLevel": "C1",
+      "example": "Arşiv kayıtlarının hilafına ileri sürülen savlar, hakem raporlarında haklı olarak reddedildi.",
+      "exampleUz": "Arxiv qaydlariga zid ravishda ilgari surilgan da’volar taqriz hisobotlarida haqli ravishda rad etildi.",
+      "exampleRu": "Тезисы, выдвинутые вопреки архивным записям, были справедливо отклонены в отзывах рецензентов.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_06_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet amfiteatrida ikki nafar professor va aspirantlar slaydlar qarshisida akademik bog‘lamalar hamda tadqiqot metodologiyasi bo‘yicha ma’ruza muhokamasini olib bormoqda.",
+      "altRu": "В университетской аудитории двое преподавателей и аспиранты обсуждают академические связки и методологию исследования перед слайдами лекции.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_06",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_06_8",
+      "front": "Binaenaleyh",
+      "backUz": "Binobarin, shu bois, shunday ekan (yuqori rasmiy-akademik xulosa)",
+      "backRu": "Следовательно, в силу этого, посему",
+      "ipa": "[bi-na-e-na-LEYH]",
+      "partOfSpeech": "bağlaç",
+      "cefrLevel": "C1",
+      "example": "Mevcut veriler tek bir nedene indirgenememektedir; binaenaleyh çok etkenli bir model kurulmalıdır.",
+      "exampleUz": "Mavjud ma’lumotlarni bitta sababga bog‘lab bo‘lmaydi; binobarin, ko‘p omilli model tuzilishi lozim.",
+      "exampleRu": "Имеющиеся данные невозможно свести к одной причине; следовательно, необходимо построить многофакторную модель.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_06_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet amfiteatrida ikki nafar professor va aspirantlar slaydlar qarshisida akademik bog‘lamalar hamda tadqiqot metodologiyasi bo‘yicha ma’ruza muhokamasini olib bormoqda.",
+      "altRu": "В университетской аудитории двое преподавателей и аспиранты обсуждают академические связки и методологию исследования перед слайдами лекции.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_07",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_07_1",
+      "front": "Adlaştırma",
+      "backUz": "Otlashtirish, nominalizatsiya (fe’l yoki sifatni ot vazifasiga o‘tkazish)",
+      "backRu": "Номинализация, субстантивация",
+      "ipa": "[ad-laş-tır-MA]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C1",
+      "example": "Akademik Türkçede adlaştırma, birden fazla yargıyı tek bir tümcede yoğunlaştırmayı sağlar.",
+      "exampleUz": "Akademik turk tilida otlashtirish bir nechta hukmni bitta gapda zichlashtirish imkonini beradi.",
+      "exampleRu": "В академическом турецком номинализация позволяет объединить несколько суждений в одном предложении.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_07_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Universitet tadqiqot kutubxonasining o‘quv zalida sintaksis professori, jurnal muharriri va ikki doktorant ekranda murakkab akademik gaplarni bo‘laklarga ajratib qayta tuzmoqda.",
+      "altRu": "В читальном зале университетской научной библиотеки профессор синтаксиса, редактор журнала и два докторанта разбирают и перестраивают сложные академические предложения.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_07",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_07_2",
+      "front": "Girişik birleşik cümle",
+      "backUz": "Fe’l shakllari (eylemsi: mastar, ortaç, ulaç) vositasida tuzilgan qo‘shma gap",
+      "backRu": "Сложноподчинённое предложение с неличными глагольными формами",
+      "ipa": "[gi-ri-ŞİK bir-le-ŞİK cüm-LE]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Uzun bir girişik birleşik cümle çözümlenirken önce temel yüklem belirlenmelidir.",
+      "exampleUz": "Uzun fe’l-shaklli qo‘shma gapni tahlil qilishda avval bosh kesim aniqlanishi lozim.",
+      "exampleRu": "При разборе длинного предложения с неличными формами сначала нужно определить главное сказуемое.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_07_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Universitet tadqiqot kutubxonasining o‘quv zalida sintaksis professori, jurnal muharriri va ikki doktorant ekranda murakkab akademik gaplarni bo‘laklarga ajratib qayta tuzmoqda.",
+      "altRu": "В читальном зале университетской научной библиотеки профессор синтаксиса, редактор журнала и два докторанта разбирают и перестраивают сложные академические предложения.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_07",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_07_3",
+      "front": "Eylemsi",
+      "backUz": "Fe’l shakli (harakat nomi / mastar, sifatdosh / ortaç, ravishdosh / ulaç)",
+      "backRu": "Неличная форма глагола (причастие, деепричастие, масдар)",
+      "ipa": "[ey-lem-Sİ]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C1",
+      "example": "Her eylemsi, yan yargıyı temel tümcenin bir ögesine dönüştürerek söz dizimini sıkılaştırır.",
+      "exampleUz": "Har bir fe’l shakli ergash hukmni bosh gapning bo‘lagiga aylantirib sintaksisni ixchamlashtiradi.",
+      "exampleRu": "Каждая неличная форма глагола превращает придаточную предикацию в член главного предложения.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_07_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Universitet tadqiqot kutubxonasining o‘quv zalida sintaksis professori, jurnal muharriri va ikki doktorant ekranda murakkab akademik gaplarni bo‘laklarga ajratib qayta tuzmoqda.",
+      "altRu": "В читальном зале университетской научной библиотеки профессор синтаксиса, редактор журнала и два докторанта разбирают и перестраивают сложные академические предложения.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_07",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_07_4",
+      "front": "Zincirleme ad tamlaması",
+      "backUz": "Zanjirsimon ot birikmasi (uch va undan ortiq otli izofa zanjiri)",
+      "backRu": "Цепочечный изафет",
+      "ipa": "[zin-cir-le-ME AD tam-la-ma-sı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Aşırı uzayan bir zincirleme ad tamlaması, okurun tamlayan ve tamlanan bağını yitirmesine yol açar.",
+      "exampleUz": "Haddan ortiq cho‘zilgan zanjirsimon ot birikmasi o‘quvchining aniqlovchi va aniqlanmish bog‘ini yo‘qotishiga olib keladi.",
+      "exampleRu": "Чрезмерно длинный цепочечный изафет мешает читателю удерживать связь между определением и определяемым.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_07_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Universitet tadqiqot kutubxonasining o‘quv zalida sintaksis professori, jurnal muharriri va ikki doktorant ekranda murakkab akademik gaplarni bo‘laklarga ajratib qayta tuzmoqda.",
+      "altRu": "В читальном зале университетской научной библиотеки профессор синтаксиса, редактор журнала и два докторанта разбирают и перестраивают сложные академические предложения.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_07",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_07_5",
+      "front": "Ara söz",
+      "backUz": "Kiritma so‘z yoki kiritma gap (ikki vergul yo tire bilan ajratilgan izoh)",
+      "backRu": "Вводная конструкция, вставное пояснение",
+      "ipa": "[a-RA söz]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "İki kısa çizgi arasına alınan ara söz, cümlenin ana akışını kesmeden ek bir açıklama sunar.",
+      "exampleUz": "Ikki qisqa tire orasiga olingan kiritma bo‘lak gapning asosiy oqimini uzmasdan qo‘shimcha izoh beradi.",
+      "exampleRu": "Вводное пояснение между двумя тире даёт уточнение, не разрывая основной ход фразы.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_07_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Universitet tadqiqot kutubxonasining o‘quv zalida sintaksis professori, jurnal muharriri va ikki doktorant ekranda murakkab akademik gaplarni bo‘laklarga ajratib qayta tuzmoqda.",
+      "altRu": "В читальном зале университетской научной библиотеки профессор синтаксиса, редактор журнала и два докторанта разбирают и перестраивают сложные академические предложения.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_07",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_07_6",
+      "front": "Gönderim",
+      "backUz": "Ishora, referens (matndagi oldingi yoki keyingi tushunchaga bog‘lanish)",
+      "backRu": "Референция, отсылка в тексте",
+      "ipa": "[gön-de-RİM]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C1",
+      "example": "«Bu yaklaşım» ifadesinin önceki paragrafta hangi kurama gönderim yaptığı açıkça anlaşılmalıdır.",
+      "exampleUz": "«Bu yaklaşım» iborasi oldingi xatboshida qaysi nazariyaga ishora qilayotgani aniq tushunilishi kerak.",
+      "exampleRu": "Должно быть ясно, к какой именно теории в предыдущем абзаце отсылает оборот «bu yaklaşım».",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_07_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Universitet tadqiqot kutubxonasining o‘quv zalida sintaksis professori, jurnal muharriri va ikki doktorant ekranda murakkab akademik gaplarni bo‘laklarga ajratib qayta tuzmoqda.",
+      "altRu": "В читальном зале университетской научной библиотеки профессор синтаксиса, редактор журнала и два докторанта разбирают и перестраивают сложные академические предложения.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_07",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_07_7",
+      "front": "Açımlamak",
+      "backUz": "Ochib bermoq, yoyib va aniqlashtirib tushuntirmoq",
+      "backRu": "Развёртывать, раскрывать (смысл)",
+      "ipa": "[a-çım-la-MAK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "C1",
+      "example": "Yazar, kuramsal çerçeveyi somut örneklerle açımlamak suretiyle metni daha anlaşılır kıldı.",
+      "exampleUz": "Muallif nazariy asosni aniq misollar bilan ochib berish orqali matnni yanada tushunarli qildi.",
+      "exampleRu": "Автор сделал текст понятнее, раскрыв теоретическую рамку на конкретных примерах.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_07_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Universitet tadqiqot kutubxonasining o‘quv zalida sintaksis professori, jurnal muharriri va ikki doktorant ekranda murakkab akademik gaplarni bo‘laklarga ajratib qayta tuzmoqda.",
+      "altRu": "В читальном зале университетской научной библиотеки профессор синтаксиса, редактор журнала и два докторанта разбирают и перестраивают сложные академические предложения.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_07",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_07_8",
+      "front": "Girift",
+      "backUz": "Chigal, ichma-ich murakkab (uslub yoki sintaktik tuzilma)",
+      "backRu": "Запутанный, замысловатый, сложный по переплетению",
+      "ipa": "[gi-RİFT]",
+      "partOfSpeech": "sıfat",
+      "cefrLevel": "C1",
+      "example": "Editör, okunması güç girift cümleleri duru ve dengeli bir akademik üsluba dönüştürdü.",
+      "exampleUz": "Muharrir o‘qilishi qiyin chigal gaplarni tiniq va muvozanatli akademik uslubga aylantirdi.",
+      "exampleRu": "Редактор преобразовал трудночитаемые запутанные фразы в прозрачный и сбалансированный академический стиль.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_07_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Universitet tadqiqot kutubxonasining o‘quv zalida sintaksis professori, jurnal muharriri va ikki doktorant ekranda murakkab akademik gaplarni bo‘laklarga ajratib qayta tuzmoqda.",
+      "altRu": "В читальном зале университетской научной библиотеки профессор синтаксиса, редактор журнала и два докторанта разбирают и перестраивают сложные академические предложения.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_08",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_08_1",
+      "front": "Ön kabul",
+      "backUz": "Dastlabki e’tirof, isbotlanmasdan asos qilib olingan yashirin taxmin (presuppozitsiya)",
+      "backRu": "Пресуппозиция, исходное допущение",
+      "ipa": "[ÖN ka-bul]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Eleştirel dinleyici, konuşmacının sorusuna gizlediği tartışmalı ön kabulü hemen fark eder.",
+      "exampleUz": "Tanqidiy tinglovchi ma’ruzachi savol ichiga yashirgan bahsli dastlabki e’tirofni darhol payqaydi.",
+      "exampleRu": "Критический слушатель сразу замечает спорную пресуппозицию, скрытую в вопросе докладчика.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_08_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet simpoziumining yalpi majlis zalida ilmiy kengash raisi, taklif etilgan bosh ma’ruzachi va ikki nafar diskurs tadqiqotchisi ma’ruzadan keyingi savol-javob muhokamasini olib bormoqda.",
+      "altRu": "В зале пленарного заседания университетского симпозиума председатель научного комитета, приглашённый ключевой докладчик и двое исследователей дискурса ведут обсуждение после доклада.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_08",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_08_2",
+      "front": "Örtük varsayım",
+      "backUz": "Yashirin faraz, oshkor aytilmagan taxmin",
+      "backRu": "Скрытое допущение, имплицитная предпосылка",
+      "ipa": "[ör-TÜK var-sa-yım]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Raporun sonuç bölümü, tüm bölgelerin aynı imkânlara sahip olduğu yönünde örtük varsayım taşıyor.",
+      "exampleUz": "Hisobotning xulosa qismi barcha hududlar bir xil imkoniyatga ega degan yashirin farazga tayanadi.",
+      "exampleRu": "Выводы отчёта опираются на скрытое допущение о равных возможностях всех регионов.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_08_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet simpoziumining yalpi majlis zalida ilmiy kengash raisi, taklif etilgan bosh ma’ruzachi va ikki nafar diskurs tadqiqotchisi ma’ruzadan keyingi savol-javob muhokamasini olib bormoqda.",
+      "altRu": "В зале пленарного заседания университетского симпозиума председатель научного комитета, приглашённый ключевой докладчик и двое исследователей дискурса ведут обсуждение после доклада.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_08",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_08_3",
+      "front": "Sezdirim",
+      "backUz": "Implikatura, so‘zma-so‘z aytmay bilvosita ishora orqali anglatish",
+      "backRu": "Импликатура, косвенный намёк",
+      "ipa": "[sez-di-RİM]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C1",
+      "example": "Akademik söylem analizinde açık ifadeler kadar ince sezdirimler de çözümlenir.",
+      "exampleUz": "Akademik diskurs tahlilida ochiq iboralar qatori nozik implikaturalar ham tahlil qilinadi.",
+      "exampleRu": "В академическом дискурс-анализе разбираются не только прямые высказывания, но и тонкие импликатуры.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_08_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet simpoziumining yalpi majlis zalida ilmiy kengash raisi, taklif etilgan bosh ma’ruzachi va ikki nafar diskurs tadqiqotchisi ma’ruzadan keyingi savol-javob muhokamasini olib bormoqda.",
+      "altRu": "В зале пленарного заседания университетского симпозиума председатель научного комитета, приглашённый ключевой докладчик и двое исследователей дискурса ведут обсуждение после доклада.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_08",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_08_4",
+      "front": "Çağrılı konuşmacı",
+      "backUz": "Taklif etilgan bosh ma’ruzachi (simpoziumning asosiy spikeri, keynote speaker)",
+      "backRu": "Приглашённый (ключевой) докладчик",
+      "ipa": "[ça:-rı-LI ko-nuş-ma-cı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Sempozyumun açılış genel oturumunda çağrılı konuşmacı güncel dil politikalarını değerlendirdi.",
+      "exampleUz": "Simpoziumning ochilish yalpi majlisida taklif etilgan bosh ma’ruzachi zamonaviy til siyosatini baholadi.",
+      "exampleRu": "На открывающем пленарном заседании симпозиума приглашённый докладчик оценил современную языковую политику.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_08_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet simpoziumining yalpi majlis zalida ilmiy kengash raisi, taklif etilgan bosh ma’ruzachi va ikki nafar diskurs tadqiqotchisi ma’ruzadan keyingi savol-javob muhokamasini olib bormoqda.",
+      "altRu": "В зале пленарного заседания университетского симпозиума председатель научного комитета, приглашённый ключевой докладчик и двое исследователей дискурса ведут обсуждение после доклада.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_08",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_08_5",
+      "front": "Bürün",
+      "backUz": "Prosodiya (nutq ohangi, urg‘u, pauza va ritm tizimi)",
+      "backRu": "Просодия (интонация, ритм и ударение речи)",
+      "ipa": "[bü-RÜN]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C1",
+      "example": "Konuşmacının ses tonu ve duraklamaları, yani bürün özellikleri, metindeki ince ironiyi ele verdi.",
+      "exampleUz": "Ma’ruzachining ovoz ohangi va pauzalari, ya’ni prosodiya xususiyatlari matndagi nozik kinoyani fosh qildi.",
+      "exampleRu": "Интонация и паузы докладчика — просодические признаки — выдали тонкую иронию текста.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_08_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet simpoziumining yalpi majlis zalida ilmiy kengash raisi, taklif etilgan bosh ma’ruzachi va ikki nafar diskurs tadqiqotchisi ma’ruzadan keyingi savol-javob muhokamasini olib bormoqda.",
+      "altRu": "В зале пленарного заседания университетского симпозиума председатель научного комитета, приглашённый ключевой докладчик и двое исследователей дискурса ведут обсуждение после доклада.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_08",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_08_6",
+      "front": "İhtiyatlı",
+      "backUz": "Ehtiyotkor, vazmin, shoshma-shosharlik qilmaydigan (bayonot va bahoda)",
+      "backRu": "Осторожный, сдержанный (в суждениях)",
+      "ipa": "[ih-ti-yat-LI]",
+      "partOfSpeech": "sıfat",
+      "cefrLevel": "C1",
+      "example": "Örneklem sınırlı olduğu için araştırmacı sonuçları yorumlarken son derece ihtiyatlı bir dil seçti.",
+      "exampleUz": "Tanlama cheklangan bo‘lgani sababli tadqiqotchi natijalarni sharhlashda nihoyatda ehtiyotkor til tanladi.",
+      "exampleRu": "Из-за ограниченной выборки исследователь выбрал предельно осторожный язык при интерпретации результатов.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_08_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet simpoziumining yalpi majlis zalida ilmiy kengash raisi, taklif etilgan bosh ma’ruzachi va ikki nafar diskurs tadqiqotchisi ma’ruzadan keyingi savol-javob muhokamasini olib bormoqda.",
+      "altRu": "В зале пленарного заседания университетского симпозиума председатель научного комитета, приглашённый ключевой докладчик и двое исследователей дискурса ведут обсуждение после доклада.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_08",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_08_7",
+      "front": "Süzgeçten geçirmek",
+      "backUz": "Tanqidiy g‘alvirdan / elakdan o‘tkazmoq, sinchiklab tekshirmoq",
+      "backRu": "Пропускать через критический фильтр, тщательно проверять",
+      "ipa": "[süz-geç-TEN ge-çir-mek]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "C1",
+      "example": "Kürsüden duyulan her iddiayı kanıt ve yöntem ölçütleriyle süzgeçten geçirmek gerekir.",
+      "exampleUz": "Minbardan eshitilgan har bir da’voni dalil va metod mezonlari bilan tanqidiy g‘alvirdan o‘tkazish lozim.",
+      "exampleRu": "Каждый тезис, прозвучавший с трибуны, следует проверять через критический фильтр доказательств и методологии.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_08_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet simpoziumining yalpi majlis zalida ilmiy kengash raisi, taklif etilgan bosh ma’ruzachi va ikki nafar diskurs tadqiqotchisi ma’ruzadan keyingi savol-javob muhokamasini olib bormoqda.",
+      "altRu": "В зале пленарного заседания университетского симпозиума председатель научного комитета, приглашённый ключевой докладчик и двое исследователей дискурса ведут обсуждение после доклада.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_08",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_08_8",
+      "front": "Doğrulama yanlılığı",
+      "backUz": "Tasdiqlash tarafkashligi (faqat o‘z fikrini tasdiqlovchi dalillarni terish og‘ishi)",
+      "backRu": "Предвзятость подтверждения",
+      "ipa": "[do:-ru-la-MA yan-lı-lı-ı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Yalnızca hipotezi destekleyen verileri seçip karşıt bulguları dışlamak doğrulama yanlılığına yol açar.",
+      "exampleUz": "Faqat gipotezani qo‘llovchi ma’lumotlarni tanlab, zid topilmalarni chetlatish tasdiqlash tarafkashligiga olib keladi.",
+      "exampleRu": "Отбор лишь подтверждающих гипотезу данных при игнорировании противоречащих ведёт к предвзятости подтверждения.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_08_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet simpoziumining yalpi majlis zalida ilmiy kengash raisi, taklif etilgan bosh ma’ruzachi va ikki nafar diskurs tadqiqotchisi ma’ruzadan keyingi savol-javob muhokamasini olib bormoqda.",
+      "altRu": "В зале пленарного заседания университетского симпозиума председатель научного комитета, приглашённый ключевой докладчик и двое исследователей дискурса ведут обсуждение после доклада.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_09",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_09_1",
+      "front": "Soylulaştırma",
+      "backUz": "Jentrifikatsiya (tarixiy mahallani badavlat qatlamga moslab o‘zgartirish)",
+      "backRu": "Джентрификация",
+      "ipa": "[soy-lu-laş-tır-MA]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C1",
+      "example": "Tarihî yarımadadaki kontrolsüz soylulaştırma, dar gelirli aileleri kent çeperine göç etmeye zorlamaktadır.",
+      "exampleUz": "Tarixiy yarimoroldagi nazoratsiz jentrifikatsiya kam daromadli oilalarni shahar chekkasiga ko‘chishga majbur qilmoqda.",
+      "exampleRu": "Бесконтрольная джентрификация на историческом полуострове вынуждает малообеспеченные семьи переселяться на окраину города.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_09_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Universitet tadqiqot kutubxonasida professor va doktorantlar shahar xaritasi hamda ijtimoiy-falsafiy ilmiy maqolalarni muhokama qilmoqda.",
+      "altRu": "В исследовательской библиотеке университета преподаватели и докторанты обсуждают карту города и социально-философские научные статьи.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_09",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_09_2",
+      "front": "Mekânsal ayrışma",
+      "backUz": "Makoniy tabaqalanish / fazoviy ajralish",
+      "backRu": "Пространственная сегрегация",
+      "ipa": "[me-kân-SAL ay-rış-MA]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Kapalı güvenlikli sitelerin yaygınlaşması, metropollerdeki mekânsal ayrışmayı daha da görünür kılmaktadır.",
+      "exampleUz": "Yopiq qo‘riqlanadigan turar joy majmualarining ko‘payishi megapolislardagi makoniy tabaqalanishni yanada yaqqol qilmoqda.",
+      "exampleRu": "Распространение закрытых охраняемых жилых комплексов делает пространственную сегрегацию в мегаполисах ещё более заметной.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_09_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Universitet tadqiqot kutubxonasida professor va doktorantlar shahar xaritasi hamda ijtimoiy-falsafiy ilmiy maqolalarni muhokama qilmoqda.",
+      "altRu": "В исследовательской библиотеке университета преподаватели и докторанты обсуждают карту города и социально-философские научные статьи.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_09",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_09_3",
+      "front": "Kent hakkı",
+      "backUz": "Shaharga bo‘lgan huquq (shahar makoni qarorlarida teng ishtirok etish)",
+      "backRu": "Право на город",
+      "ipa": "[KENT hak-kı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Kent hakkı yaklaşımı, yurttaşların yaşam alanlarını ilgilendiren planlama kararlarına doğrudan katılmasını savunur.",
+      "exampleUz": "Shaharga bo‘lgan huquq yondashuvi fuqarolarning o‘z yashash makoniga oid rejalashtirish qarorlarida bevosita ishtirok etishini himoya qiladi.",
+      "exampleRu": "Концепция права на город отстаивает прямое участие граждан в градостроительных решениях, касающихся их среды обитания.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_09_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Universitet tadqiqot kutubxonasida professor va doktorantlar shahar xaritasi hamda ijtimoiy-falsafiy ilmiy maqolalarni muhokama qilmoqda.",
+      "altRu": "В исследовательской библиотеке университета преподаватели и докторанты обсуждают карту города и социально-философские научные статьи.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_09",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_09_4",
+      "front": "Kent belleği",
+      "backUz": "Shahar xotirasi (tarixiy joylar va jamoaviy xotiralar majmui)",
+      "backRu": "Городская память",
+      "ipa": "[KENT bel-le-yi]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Yüzyıllık sinema salonlarının ve esnaf çarşılarının yıkılması, kent belleğinde onarılması güç boşluklar bırakmaktadır.",
+      "exampleUz": "Yuz yillik kinoteatrlar va hunarmand bozorlarining buzilishi shahar xotirasida tiklash qiyin bo‘lgan bo‘shliqlar qoldirmoqda.",
+      "exampleRu": "Снос вековых кинотеатров и ремесленных рядов оставляет трудновосполнимые пробелы в городской памяти.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_09_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Universitet tadqiqot kutubxonasida professor va doktorantlar shahar xaritasi hamda ijtimoiy-falsafiy ilmiy maqolalarni muhokama qilmoqda.",
+      "altRu": "В исследовательской библиотеке университета преподаватели и докторанты обсуждают карту города и социально-философские научные статьи.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_09",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_09_5",
+      "front": "Kentsel yayılma",
+      "backUz": "Shaharning betartib kengayishi",
+      "backRu": "Расползание городов (урбанистическая экспансия)",
+      "ipa": "[kent-SEL ya-yıl-MA]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Plansız kentsel yayılma, verimli tarım topraklarını tüketirken ulaşım altyapısı üzerindeki yükü katlamaktadır.",
+      "exampleUz": "Rejasiz shahar kengayishi unumdor qishloq xo‘jaligi yerlarini yutib yuborish bilan birga transport infratuzilmasiga yukni bir necha barobar oshirmoqda.",
+      "exampleRu": "Стихийное расползание городов поглощает плодородные сельхозземли и многократно увеличивает нагрузку на транспортную инфраструктуру.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_09_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Universitet tadqiqot kutubxonasida professor va doktorantlar shahar xaritasi hamda ijtimoiy-falsafiy ilmiy maqolalarni muhokama qilmoqda.",
+      "altRu": "В исследовательской библиотеке университета преподаватели и докторанты обсуждают карту города и социально-философские научные статьи.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_09",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_09_6",
+      "front": "Müşterekler",
+      "backUz": "Umumiy boyliklar va resurslar (bog‘lar, sohillar, jamoat maydonlari)",
+      "backRu": "Общие блага, общественные ресурсы",
+      "ipa": "[müş-te-rek-LER]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C1",
+      "example": "Kıyı şeritleri ve şehir parkları gibi ekolojik müşterekler, yalnızca piyasa rantına bırakılamayacak kadar değerlidir.",
+      "exampleUz": "Sohil chiziqlari va shahar bog‘lari kabi ekologik umumiy boyliklar faqat bozor rentasiga tashlab qo‘yib bo‘lmaydigan darajada qimmatlidir.",
+      "exampleRu": "Экологические общие блага, такие как береговые линии и городские парки, слишком ценны, чтобы отдавать их на откуп рыночной ренте.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_09_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Universitet tadqiqot kutubxonasida professor va doktorantlar shahar xaritasi hamda ijtimoiy-falsafiy ilmiy maqolalarni muhokama qilmoqda.",
+      "altRu": "В исследовательской библиотеке университета преподаватели и докторанты обсуждают карту города и социально-философские научные статьи.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_09",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_09_7",
+      "front": "Paradigma kayması",
+      "backUz": "Paradigma almashinuvi / ilmiy tafakkur qolipining tubdan siljishi",
+      "backRu": "Смена парадигмы",
+      "ipa": "[pa-ra-DİG-ma kay-ma-sı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Otomobil odaklı ulaşımdan yaya ve iklim odaklı planlamaya geçiş, çağdaş şehircilikte köklü bir paradigma kaymasıdır.",
+      "exampleUz": "Avtomobilga yo‘naltirilgan transportdan piyoda va iqlimga yo‘naltirilgan rejalashtirishga o‘tish zamonaviy shaharsozlikda tub paradigma almashinuvidir.",
+      "exampleRu": "Переход от автомобилецентричного транспорта к пешеходному и климатическому планированию знаменует глубокую смену парадигмы в современной урбанистике.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_09_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Universitet tadqiqot kutubxonasida professor va doktorantlar shahar xaritasi hamda ijtimoiy-falsafiy ilmiy maqolalarni muhokama qilmoqda.",
+      "altRu": "В исследовательской библиотеке университета преподаватели и докторанты обсуждают карту города и социально-философские научные статьи.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_09",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_09_8",
+      "front": "Düşünümsellik",
+      "backUz": "Refleksivlik (tadqiqotchining o‘z mavqeyi va taxminlarini tanqidiy mushohada etishi)",
+      "backRu": "Рефлексивность",
+      "ipa": "[dü-şü-nüm-sel-LİK]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C1",
+      "example": "Nitel saha araştırmalarında düşünümsellik, yazarın kendi kültürel ön kabullerini okura şeffaf biçimde açmasını gerektirir.",
+      "exampleUz": "Sifatli dala tadqiqotlarida refleksivlik muallifdan o‘zining madaniy oldindan o‘rnashgan qarashlarini o‘quvchiga shaffof ochib berishni talab qiladi.",
+      "exampleRu": "В качественных полевых исследованиях рефлексивность требует от автора открыто осознавать и показывать читателю собственные культурные предпосылки.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_09_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Universitet tadqiqot kutubxonasida professor va doktorantlar shahar xaritasi hamda ijtimoiy-falsafiy ilmiy maqolalarni muhokama qilmoqda.",
+      "altRu": "В исследовательской библиотеке университета преподаватели и докторанты обсуждают карту города и социально-философские научные статьи.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_10",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_10_1",
+      "front": "Araştırma deseni",
+      "backUz": "Tadqiqot dizayni / metodologik sxemasi",
+      "backRu": "Дизайн исследования, исследовательский план",
+      "ipa": "[a-raş-tır-MA de-se-ni]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Araştırma sorusunun niteliğine uygun bir araştırma deseni seçilmeden sağlıklı veri toplanamaz.",
+      "exampleUz": "Tadqiqot savolining tabiatiga mos tadqiqot dizayni tanlanmasdan ishonchli ma’lumot yig‘ib bo‘lmaydi.",
+      "exampleRu": "Без выбора дизайна исследования, соответствующего природе исследовательского вопроса, невозможно собрать надёжные данные.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_10_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet ma’ruza zalida professor va magistrantlar ekrandagi regressiya grafigi hamda tadqiqot metodologiyasi sxemasini muhokama qilmoqda.",
+      "altRu": "В университетской аудитории профессор и магистранты обсуждают график регрессии и схему методологии исследования на экране.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_10",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_10_2",
+      "front": "Seçkisiz atama",
+      "backUz": "Tasodifiy taqsimlash (randomizatsiya)",
+      "backRu": "Случайное распределение, рандомизация",
+      "ipa": "[seç-ki-SİZ a-ta-MA]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Katılımcıların deney ve kontrol gruplarına seçkisiz atama ile yerleştirilmesi, yanlılık riskini en aza indirir.",
+      "exampleUz": "Ishtirokchilarni tajriba va nazorat guruhlariga tasodifiy taqsimlash bilan joylashtirish tarafkashlik xavfini minimal darajaga tushiradi.",
+      "exampleRu": "Случайное распределение участников по экспериментальной и контрольной группам сводит к минимуму риск смещения.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_10_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet ma’ruza zalida professor va magistrantlar ekrandagi regressiya grafigi hamda tadqiqot metodologiyasi sxemasini muhokama qilmoqda.",
+      "altRu": "В университетской аудитории профессор и магистранты обсуждают график регрессии и схему методологии исследования на экране.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_10",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_10_3",
+      "front": "Karıştırıcı değişken",
+      "backUz": "Chalg‘ituvchi o‘zgaruvchi (har ikki ko‘rsatkichga ta’sir etuvchi yashirin omil)",
+      "backRu": "Смешивающая (вмешивающаяся) переменная",
+      "ipa": "[ka-rış-tı-rı-CI de-yiş-KEN]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Aile gelir düzeyi kontrol edilmediğinde, bu karıştırıcı değişken iki değişken arasında sahte bir ilişki yaratabilir.",
+      "exampleUz": "Oila daromadi nazorat qilinmaganda bu chalg‘ituvchi o‘zgaruvchi ikki ko‘rsatkich o‘rtasida soxta bog‘liqlik yaratishi mumkin.",
+      "exampleRu": "Если уровень дохода семьи не контролируется, эта смешивающая переменная способна создать ложную связь между показателями.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_10_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet ma’ruza zalida professor va magistrantlar ekrandagi regressiya grafigi hamda tadqiqot metodologiyasi sxemasini muhokama qilmoqda.",
+      "altRu": "В университетской аудитории профессор и магистранты обсуждают график регрессии и схему методологии исследования на экране.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_10",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_10_4",
+      "front": "Sahte korelasyon",
+      "backUz": "Soxta / tasodifiy korrelyatsiya (aslida sababiy bog‘liq bo‘lmagan moslik)",
+      "backRu": "Ложная корреляция",
+      "ipa": "[sah-TE ko-re-las-YON]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "İki zaman serisinin aynı dönemde yükselmesi, ortada gerçek bir nedensel bağ değil yalnızca sahte korelasyon bulunduğunu gösterebilir.",
+      "exampleUz": "Ikki vaqt qatorining bir davrda ko‘tarilishi haqiqiy sababiy bog‘liqlik emas, balki shunchaki soxta korrelyatsiya mavjudligini ko‘rsatishi mumkin.",
+      "exampleRu": "Синхронный рост двух временных рядов может свидетельствовать не о реальной причинной связи, а лишь о ложной корреляции.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_10_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet ma’ruza zalida professor va magistrantlar ekrandagi regressiya grafigi hamda tadqiqot metodologiyasi sxemasini muhokama qilmoqda.",
+      "altRu": "В университетской аудитории профессор и магистранты обсуждают график регрессии и схему методологии исследования на экране.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_10",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_10_5",
+      "front": "Ters nedensellik",
+      "backUz": "Teskari sababiylik (sabab bilan oqibatning o‘rni almashib qolishi)",
+      "backRu": "Обратная причинность",
+      "ipa": "[ters ne-den-sel-LİK]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Klinik araştırmalarda ters nedensellik olasılığı dışlanmadıkça hangi etkenin neden, hangisinin sonuç olduğu kesinleştirilemez.",
+      "exampleUz": "Klinik tadqiqotlarda teskari sababiylik ehtimoli istisno qilinmaguncha qaysi omil sabab va qaysisi oqibat ekanini aniqlab bo‘lmaydi.",
+      "exampleRu": "В клинических исследованиях без исключения обратной причинности нельзя точно установить, какой фактор является причиной, а какой следствием.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_10_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet ma’ruza zalida professor va magistrantlar ekrandagi regressiya grafigi hamda tadqiqot metodologiyasi sxemasini muhokama qilmoqda.",
+      "altRu": "В университетской аудитории профессор и магистранты обсуждают график регрессии и схему методологии исследования на экране.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_10",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_10_6",
+      "front": "İç geçerlik",
+      "backUz": "Ichki validlik (tajribadagi o‘zgarish chindan ham aralashuv natijasi ekaniga ishonchlilik)",
+      "backRu": "Внутренняя валидность",
+      "ipa": "[iç ge-çer-LİK]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Ön test ve son test ölçümleriyle desteklenen kontrollü bir deney, araştırmanın iç geçerlik düzeyini güçlendirir.",
+      "exampleUz": "Dastlabki va yakuniy sinov o‘lchovlari bilan mustahkamlangan nazoratli tajriba tadqiqotning ichki validlik darajasini kuchaytiradi.",
+      "exampleRu": "Контролируемый эксперимент с претестом и посттестом укрепляет внутреннюю валидность исследования.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_10_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet ma’ruza zalida professor va magistrantlar ekrandagi regressiya grafigi hamda tadqiqot metodologiyasi sxemasini muhokama qilmoqda.",
+      "altRu": "В университетской аудитории профессор и магистранты обсуждают график регрессии и схему методологии исследования на экране.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_10",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_10_7",
+      "front": "Yanlışlanabilirlik",
+      "backUz": "Rad etila olishlik, falsifikatsiyalanuvchanlik",
+      "backRu": "Фальсифицируемость, опровержимость",
+      "ipa": "[yan-lış-la-na-bi-lir-LİK]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C1",
+      "example": "Bilimsel kuramları dogmatik varsayımlardan ayıran en temel ölçüt, deneysel bulgularla sınanabilen yanlışlanabilirlik özelliğidir.",
+      "exampleUz": "Ilmiy nazariyalarni dogmatik taxminlardan ajratuvchi eng asosiy mezon tajriba natijalari bilan sinab ko‘riladigan falsifikatsiyalanuvchanlik xususiyatidir.",
+      "exampleRu": "Главный критерий, отличающий научные теории от догматических предположений, — фальсифицируемость, проверяемая эмпирическими данными.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_10_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet ma’ruza zalida professor va magistrantlar ekrandagi regressiya grafigi hamda tadqiqot metodologiyasi sxemasini muhokama qilmoqda.",
+      "altRu": "В университетской аудитории профессор и магистранты обсуждают график регрессии и схему методологии исследования на экране.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_10",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_10_8",
+      "front": "Yordamak",
+      "backUz": "Statistik model orqali prognoz qilmoq, bashoratlamoq",
+      "backRu": "Предсказывать, прогнозировать (в статистической модели)",
+      "ipa": "[yor-da-MAK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "C1",
+      "example": "Regresyon analizi sonuçları, düzenli okuma alışkanlığının akademik yazma başarısını anlamlı biçimde yordadığını göstermektedir.",
+      "exampleUz": "Regressiya tahlili natijalari muntazam mutolaa odati akademik yozish muvaffaqiyatini sezilarli darajada bashoratlashini ko‘rsatmoqda.",
+      "exampleRu": "Результаты регрессионного анализа показывают, что регулярная привычка к чтению статистически значимо предсказывает успехи в академическом письме.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_10_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet ma’ruza zalida professor va magistrantlar ekrandagi regressiya grafigi hamda tadqiqot metodologiyasi sxemasini muhokama qilmoqda.",
+      "altRu": "В университетской аудитории профессор и магистранты обсуждают график регрессии и схему методологии исследования на экране.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_11",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_11_1",
+      "front": "Yapılandırılmış özet",
+      "backUz": "Tuzilmaviy referat / annotatsiya (Amaç, Yöntem, Bulgular, Sonuç bo‘limli)",
+      "backRu": "Структурированная аннотация",
+      "ipa": "[ya-pı-lan-dı-rıl-MIŞ ö-ZET]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Birçok hakemli tıp ve eğitim dergisi, başvuruda iki yüz elli sözcüklük yapılandırılmış özet talep etmektedir.",
+      "exampleUz": "Ko‘plab taqrizli tibbiyot va ta’lim jurnallari topshirishda ikki yuz ellik so‘zlik tuzilmaviy referat talab qiladi.",
+      "exampleRu": "Многие рецензируемые медицинские и педагогические журналы требуют при подаче структурированную аннотацию на двести пятьдесят слов.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_11_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Universitet kutubxonasidagi ilmiy yozuv ustaxonasida jurnal bosh muharriri, etika qo‘mitasi a’zosi va tadqiqotchilar maqola referati hamda antiplagiat hisobotini tahlil qilmoqda.",
+      "altRu": "На семинаре по академическому письму в университетской библиотеке главный редактор журнала, член этического комитета и исследователи разбирают аннотацию статьи и отчёт о заимствованиях.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_11",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_11_2",
+      "front": "Derleme makale",
+      "backUz": "Sharhli ilmiy maqola (mavjud tadqiqotlarni tanqidiy sintez qiluvchi maqola)",
+      "backRu": "Обзорная научная статья",
+      "ipa": "[der-le-ME ma-ka-LE]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Nitelikli bir derleme makale, son on yıldaki ayrışan bulguları tematik sınıflandırma içinde sentezler.",
+      "exampleUz": "Sifatli sharhli ilmiy maqola so‘nggi o‘n yildagi farqlanuvchi natijalarni mavzuiy tasnif ichida sintez qiladi.",
+      "exampleRu": "Качественная обзорная статья синтезирует расходящиеся результаты последнего десятилетия в рамках тематической классификации.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_11_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Universitet kutubxonasidagi ilmiy yozuv ustaxonasida jurnal bosh muharriri, etika qo‘mitasi a’zosi va tadqiqotchilar maqola referati hamda antiplagiat hisobotini tahlil qilmoqda.",
+      "altRu": "На семинаре по академическому письму в университетской библиотеке главный редактор журнала, член этического комитета и исследователи разбирают аннотацию статьи и отчёт о заимствованиях.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_11",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_11_3",
+      "front": "Aktarım fiili",
+      "backUz": "Iqtibos / uzatish fe’li (savunmak, ileri sürmek, saptamak, işaret etmek)",
+      "backRu": "Глагол передачи чужой речи (цитирования)",
+      "ipa": "[ak-ta-RIM fi-i-li]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Doğru seçilmiş bir aktarım fiili, yazarın alıntıladığı görüşe katılıp katılmadığını incelikle yansıtır.",
+      "exampleUz": "To‘g‘ri tanlangan iqtibos fe’li muallifning keltirilayotgan fikrga qo‘shilish yoki masofa saqlashini nozik tarzda aks ettiradi.",
+      "exampleRu": "Точно подобранный глагол цитирования тонко передаёт, разделяет ли автор цитируемую точку зрения или дистанцируется от неё.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_11_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Universitet kutubxonasidagi ilmiy yozuv ustaxonasida jurnal bosh muharriri, etika qo‘mitasi a’zosi va tadqiqotchilar maqola referati hamda antiplagiat hisobotini tahlil qilmoqda.",
+      "altRu": "На семинаре по академическому письму в университетской библиотеке главный редактор журнала, член этического комитета и исследователи разбирают аннотацию статьи и отчёт о заимствованиях.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_11",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_11_4",
+      "front": "Açımlama",
+      "backUz": "Parafraz (manba fikrini o‘z so‘zlari va yangi sintaksis bilan havolali qayta bayon etish)",
+      "backRu": "Перефразирование, парафраз",
+      "ipa": "[a-çım-la-MA]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C1",
+      "example": "Özgün bir açımlama, kaynak cümlenin yalnızca kelimelerini değil söz dizimsel yapısını da dönüştürerek atıf vermeyi gerektirir.",
+      "exampleUz": "Haqiqiy parafraz manba jumlasining faqat so‘zlarini emas, sintaktik tuzilishini ham o‘zgartirib havola berishni talab qiladi.",
+      "exampleRu": "Подлинное перефразирование требует перестроить не только лексику, но и синтаксис исходной фразы с обязательной ссылкой.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_11_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Universitet kutubxonasidagi ilmiy yozuv ustaxonasida jurnal bosh muharriri, etika qo‘mitasi a’zosi va tadqiqotchilar maqola referati hamda antiplagiat hisobotini tahlil qilmoqda.",
+      "altRu": "На семинаре по академическому письму в университетской библиотеке главный редактор журнала, член этического комитета и исследователи разбирают аннотацию статьи и отчёт о заимствованиях.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_11",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_11_5",
+      "front": "Yamalı intihal",
+      "backUz": "Mozaik / yamoqli plagiat (turli manbalardan parchalarni yengil o‘zgartirib ulab chiqish)",
+      "backRu": "Мозаичный плагиат",
+      "ipa": "[ya-ma-LI in-ti-HAL]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Farklı makalelerden alınan cümleleri birkaç eş anlamlıyla değiştirip birleştirmek, açımlama değil yamalı intihaldir.",
+      "exampleUz": "Turli maqolalardan olingan jumlalarni bir necha sinonim bilan o‘zgartirib ulash parafraz emas, yamoqli plagiatdir.",
+      "exampleRu": "Соединение фраз из разных статей с заменой пары слов синонимами — не перефразирование, а мозаичный плагиат.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_11_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Universitet kutubxonasidagi ilmiy yozuv ustaxonasida jurnal bosh muharriri, etika qo‘mitasi a’zosi va tadqiqotchilar maqola referati hamda antiplagiat hisobotini tahlil qilmoqda.",
+      "altRu": "На семинаре по академическому письму в университетской библиотеке главный редактор журнала, член этического комитета и исследователи разбирают аннотацию статьи и отчёт о заимствованиях.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_11",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_11_6",
+      "front": "Dilimleme",
+      "backUz": "Bitta tadqiqotni sun’iy ravishda bir necha maqolaga bo‘lib chop etish qoidabuzarligi",
+      "backRu": "Дробление публикации («нарезка салями»)",
+      "ipa": "[di-lim-le-ME]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C1",
+      "example": "Tek bir saha araştırmasının verilerini yapay biçimde bölerek üç makaleye yaymak, yayın etiği açısından dilimleme ihlalidir.",
+      "exampleUz": "Bitta dala tadqiqoti ma’lumotlarini sun’iy bo‘lib uchta maqolaga yoyish nashr etikasi bo‘yicha «dilimleme» qoidabuzarligidir.",
+      "exampleRu": "Искусственное разделение данных одного полевого исследования на три статьи считается нарушением этики («dilimleme»).",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_11_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Universitet kutubxonasidagi ilmiy yozuv ustaxonasida jurnal bosh muharriri, etika qo‘mitasi a’zosi va tadqiqotchilar maqola referati hamda antiplagiat hisobotini tahlil qilmoqda.",
+      "altRu": "На семинаре по академическому письму в университетской библиотеке главный редактор журнала, член этического комитета и исследователи разбирают аннотацию статьи и отчёт о заимствованиях.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_11",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_11_7",
+      "front": "Çift kör hakemlik",
+      "backUz": "Ikki tomonlama yopiq taqriz (muallif va taqrizchi bir-birining shaxsini bilmaydi)",
+      "backRu": "Двойное слепое рецензирование",
+      "ipa": "[çift kör ha-kem-LİK]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Çift kör hakemlik sürecinde değerlendirmenin tarafsız kalması için yazar adı metinden ve dosya üst verilerinden silinir.",
+      "exampleUz": "Ikki tomonlama yopiq taqriz jarayonida baholash xolis qolishi uchun muallif ismi matndan va fayl metama’lumotlaridan o‘chiriladi.",
+      "exampleRu": "При двойном слепом рецензировании для беспристрастности имя автора удаляется из текста и метаданных файла.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_11_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Universitet kutubxonasidagi ilmiy yozuv ustaxonasida jurnal bosh muharriri, etika qo‘mitasi a’zosi va tadqiqotchilar maqola referati hamda antiplagiat hisobotini tahlil qilmoqda.",
+      "altRu": "На семинаре по академическому письму в университетской библиотеке главный редактор журнала, член этического комитета и исследователи разбирают аннотацию статьи и отчёт о заимствованиях.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_11",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_11_8",
+      "front": "Literatür boşluğu",
+      "backUz": "Ilmiy adabiyotdagi o‘rganilmagan bo‘shliq (yangi tadqiqotning asosiy dalili)",
+      "backRu": "Пробел в научной литературе",
+      "ipa": "[li-te-ra-TÜR boş-lu-u]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "İyi kurgulanmış bir giriş bölümü, mevcut bulguları sentezleyerek çalışmanın hangi literatür boşluğunu doldurduğunu netleştirir.",
+      "exampleUz": "Puxta qurilgan kirish bo‘limi mavjud natijalarni sintez qilib, tadqiqot qaysi ilmiy bo‘shliqni to‘ldirishini aniqlashtiradi.",
+      "exampleRu": "Хорошо выстроенное введение синтезирует известные результаты и чётко показывает, какой пробел в литературе закрывает работа.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_11_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Universitet kutubxonasidagi ilmiy yozuv ustaxonasida jurnal bosh muharriri, etika qo‘mitasi a’zosi va tadqiqotchilar maqola referati hamda antiplagiat hisobotini tahlil qilmoqda.",
+      "altRu": "На семинаре по академическому письму в университетской библиотеке главный редактор журнала, член этического комитета и исследователи разбирают аннотацию статьи и отчёт о заимствованиях.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_12",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_12_1",
+      "front": "Naçizane",
+      "backUz": "Kamtarona, ojizona (ilmiy taklif va e’tirozni yumshatuvchi rasmiy ravish)",
+      "backRu": "Скромно, позволю себе скромно заметить",
+      "ipa": "[na:-çi-ZA:-ne]",
+      "partOfSpeech": "zarf",
+      "cefrLevel": "C1",
+      "example": "Naçizane önerim, kontrol grubunun yaş dağılımını ek bir tabloda ayrıca raporlamanız yönündedir.",
+      "exampleUz": "Kamtarona taklifim shuki, nazorat guruhining yosh taqsimotini qo‘shimcha jadvalda alohida ko‘rsatsangiz.",
+      "exampleRu": "Моё скромное предложение состоит в том, чтобы дополнительно отразить возрастное распределение контрольной группы в отдельной таблице.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_12_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet ilmiy seminari zalida moderator professor, ma’ruzachi doktorant hamda ikki nafar tadqiqotchi metodologik jadval va taqdimot slaydi atrofida konstruktiv muhokama olib bormoqda.",
+      "altRu": "В зале университетского научного семинара профессор-модератор, докладчик и двое исследователей ведут конструктивное обсуждение методологии перед экраном с презентацией.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_12",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_12_2",
+      "front": "Affınıza sığınarak",
+      "backUz": "Uzringizga tayanib, ma’zur tutasiz-u (diplomatik savol kirishi)",
+      "backRu": "Прошу прощения (за смелость), осмелюсь заметить",
+      "ipa": "[af-fı-nı-ZA sı-ı-na-rak]",
+      "partOfSpeech": "ifade",
+      "cefrLevel": "C1",
+      "example": "Affınıza sığınarak bir noktaya açıklık getirmenizi rica edeceğim: Örneklem seçiminde hangi dışlama ölçütlerini kullandınız?",
+      "exampleUz": "Ma’zur tutasiz-u, bir jihatga oydinlik kiritishingizni so‘rayman: tanlanma tuzishda qaysi chiqarib tashlash mezonlarini qo‘lladingiz?",
+      "exampleRu": "Прошу прощения за вопрос, но не могли бы вы прояснить один момент: какие критерии исключения вы использовали при формировании выборки?",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_12_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet ilmiy seminari zalida moderator professor, ma’ruzachi doktorant hamda ikki nafar tadqiqotchi metodologik jadval va taqdimot slaydi atrofida konstruktiv muhokama olib bormoqda.",
+      "altRu": "В зале университетского научного семинара профессор-модератор, докладчик и двое исследователей ведут конструктивное обсуждение методологии перед экраном с презентацией.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_12",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_12_3",
+      "front": "Metodolojik çekince",
+      "backUz": "Metodologik e’tiroz / uslubiy shubha",
+      "backRu": "Методологическая оговорка (сомнение)",
+      "ipa": "[me-to-do-lo-JİK çe-kin-ce]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Sunumun kuramsal çerçevesini desteklemekle birlikte veri toplama takvimine dair metodolojik çekincemi dile getirmek isterim.",
+      "exampleUz": "Taqdimotning nazariy doirasini qo‘llab-quvvatlasam-da, ma’lumot yig‘ish jadvaliga oid metodologik e’tirozimni bildirmoqchiman.",
+      "exampleRu": "Поддерживая теоретическую рамку доклада, я всё же хочу высказать методологическую оговорку относительно графика сбора данных.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_12_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet ilmiy seminari zalida moderator professor, ma’ruzachi doktorant hamda ikki nafar tadqiqotchi metodologik jadval va taqdimot slaydi atrofida konstruktiv muhokama olib bormoqda.",
+      "altRu": "В зале университетского научного семинара профессор-модератор, докладчик и двое исследователей ведут конструктивное обсуждение методологии перед экраном с презентацией.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_12",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_12_4",
+      "front": "İhtiyat payı bırakmak",
+      "backUz": "Ehtiyot chegarasi qoldirmoq, qat’iy hukmdan tiyilmoq",
+      "backRu": "Оставлять запас осторожности, избегать категоричности",
+      "ipa": "[ih-ti-YAT pa-yı bı-rak-mak]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "C1",
+      "example": "Ön bulguları yorumlarken kesin nedensellik kurmak yerine belirli bir ihtiyat payı bırakmak bilimsel güvenilirliği yükseltir.",
+      "exampleUz": "Dastlabki natijalarni sharhlashda qat’iy sababiylik da’vosi o‘rniga ma’lum ehtiyot chegarasi qoldirish ilmiy ishonchlilikni oshiradi.",
+      "exampleRu": "При интерпретации предварительных результатов отказ от категоричной причинности в пользу запаса осторожности повышает научную убедительность.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_12_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet ilmiy seminari zalida moderator professor, ma’ruzachi doktorant hamda ikki nafar tadqiqotchi metodologik jadval va taqdimot slaydi atrofida konstruktiv muhokama olib bormoqda.",
+      "altRu": "В зале университетского научного семинара профессор-модератор, докладчик и двое исследователей ведут конструктивное обсуждение методологии перед экраном с презентацией.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_12",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_12_5",
+      "front": "Reddiye",
+      "backUz": "Raddiya, dalillarga asoslangan ilmiy e’tiroz nutqi yoki matni",
+      "backRu": "Опровержение, полемический ответ",
+      "ipa": "[red-di-YE]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C1",
+      "example": "İki araştırmacı arasında yayımlanan nazik ve kanıta dayalı reddiye yazıları, yöntem tartışmasını yeni bir aşamaya taşıdı.",
+      "exampleUz": "Ikki tadqiqotchi o‘rtasida e’lon qilingan odobli va dalillarga tayangan raddiya maqolalari metod bahsini yangi bosqichga olib chiqdi.",
+      "exampleRu": "Корректные и аргументированные статьи-опровержения между двумя исследователями вывели методологическую дискуссию на новый уровень.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_12_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet ilmiy seminari zalida moderator professor, ma’ruzachi doktorant hamda ikki nafar tadqiqotchi metodologik jadval va taqdimot slaydi atrofida konstruktiv muhokama olib bormoqda.",
+      "altRu": "В зале университетского научного семинара профессор-модератор, докладчик и двое исследователей ведут конструктивное обсуждение методологии перед экраном с презентацией.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_12",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_12_6",
+      "front": "Zayıf halka",
+      "backUz": "Zaif bo‘g‘in, tizim yoki dizayndagi eng kuchsiz nuqta",
+      "backRu": "Слабое звено",
+      "ipa": "[za-YIF hal-ka]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Kontrol grubunun eksikliği, deneysel etkiyi diğer etkenlerden ayırma noktasında araştırma tasarımının zayıf halkasını oluşturuyor.",
+      "exampleUz": "Nazorat guruhining yo‘qligi tajribaviy ta’sirni boshqa omillardan ajratishda tadqiqot dizaynining zaif bo‘g‘inini tashkil etmoqda.",
+      "exampleRu": "Отсутствие контрольной группы составляет слабое звено дизайна исследования в отделении экспериментального эффекта от иных факторов.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_12_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet ilmiy seminari zalida moderator professor, ma’ruzachi doktorant hamda ikki nafar tadqiqotchi metodologik jadval va taqdimot slaydi atrofida konstruktiv muhokama olib bormoqda.",
+      "altRu": "В зале университетского научного семинара профессор-модератор, докладчик и двое исследователей ведут конструктивное обсуждение методологии перед экраном с презентацией.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_12",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_12_7",
+      "front": "Sözünü balla kesmek",
+      "backUz": "Uzr so‘rab, muloyimlik bilan suhbatdoshning so‘zini bo‘lmoq",
+      "backRu": "Вежливо перебить (букв. «прервать речь мёдом»)",
+      "ipa": "[sö-zü-nü BAL-la kes-mek]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "C1",
+      "example": "Sözünüzü balla kesiyorum, hocam; tam bu aşamada veri setindeki kayıp gözlem oranını paylaşabilir misiniz?",
+      "exampleUz": "Uzr, so‘zingizni bo‘lyapman, ustoz; xuddi shu bosqichda ma’lumotlar to‘plamidagi yetishmayotgan kuzatuvlar ulushini ayta olasizmi?",
+      "exampleRu": "Прошу прощения, что перебиваю, профессор; не могли бы вы именно на этом этапе уточнить долю пропущенных наблюдений?",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_12_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet ilmiy seminari zalida moderator professor, ma’ruzachi doktorant hamda ikki nafar tadqiqotchi metodologik jadval va taqdimot slaydi atrofida konstruktiv muhokama olib bormoqda.",
+      "altRu": "В зале университетского научного семинара профессор-модератор, докладчик и двое исследователей ведут конструктивное обсуждение методологии перед экраном с презентацией.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_12",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_12_8",
+      "front": "Uzlaşı zemini",
+      "backUz": "Kelishuv zamini, o‘zaro murosa va hamkorlik asosi",
+      "backRu": "Почва для консенсуса, основа согласия",
+      "ipa": "[uz-la-ŞI ze-mi-ni]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Nicel ve nitel yöntemlerin birbirini tamamladığı karma tasarım önerisi, seminer sonunda verimli bir uzlaşı zemini oluşturdu.",
+      "exampleUz": "Miqdoriy va sifatli metodlar bir-birini to‘ldiradigan aralash dizayn taklifi seminar yakunida samarali kelishuv zaminini yaratdi.",
+      "exampleRu": "Предложение смешанного дизайна, объединяющего количественные и качественные методы, создало к концу семинара прочную почву для консенсуса.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_12_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet ilmiy seminari zalida moderator professor, ma’ruzachi doktorant hamda ikki nafar tadqiqotchi metodologik jadval va taqdimot slaydi atrofida konstruktiv muhokama olib bormoqda.",
+      "altRu": "В зале университетского научного семинара профессор-модератор, докладчик и двое исследователей ведут конструктивное обсуждение методологии перед экраном с презентацией.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_13",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_13_1",
+      "front": "Düzeltme işareti",
+      "backUz": "Sirkumfleks belgisi (^: â, î, û — TDK rasmiy atamasi)",
+      "backRu": "Циркумфлекс, знак смягчения и долготы (^)",
+      "ipa": "[dü-zelt-ME i-şa-re-ti]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Türk Dil Kurumunun kurallarına göre düzeltme işareti hem anlam ayrımı hem de ince okunuş ve nispet eki için kullanılır.",
+      "exampleUz": "Turk tili jamiyati qoidalariga ko‘ra sirkumfleks belgisi ham ma’no farqlash, ham yumshoq talaffuz va nisbat qo‘shimchasi uchun qo‘llanadi.",
+      "exampleRu": "По правилам TDK циркумфлекс применяется для различения значений, обозначения мягкого чтения и аффикса относительности.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_13_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_legal_office.png",
+      "alt": "Anqaradagi huquqiy-akademik nashriyot tahririyatida bosh muharrir, mevzuot huquqshunosi, katta korrektor va tadqiqotchi xodim TDK imlo qo‘llanmasi asosida rasmiy nizom matnini tekshirmoqda.",
+      "altRu": "В редакции юридико-академического издательства в Анкаре главный редактор, юрист-нормотворец, старший корректор и научный сотрудник сверяют текст регламента по справочнику TDK.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_13",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_13_2",
+      "front": "Noktalı virgül",
+      "backUz": "Nuqtali vergul (;) — ichida vergul bor guruh va gaplarni ajratuvchi belgi",
+      "backRu": "Точка с запятой (;)",
+      "ipa": "[nok-ta-LI vir-gül]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "İçinde zaten virgüller bulunan hüküm gruplarını birbirinden ayırmak gerektiğinde cümlede noktalı virgül kullanılır.",
+      "exampleUz": "Ichida allaqachon vergullar mavjud bo‘lgan hukm guruhlarini bir-biridan ajratish zarur bo‘lganda gapda nuqtali vergul ishlatiladi.",
+      "exampleRu": "Для разделения групп положений, внутри которых уже стоят запятые, в предложении используется точка с запятой.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_13_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_legal_office.png",
+      "alt": "Anqaradagi huquqiy-akademik nashriyot tahririyatida bosh muharrir, mevzuot huquqshunosi, katta korrektor va tadqiqotchi xodim TDK imlo qo‘llanmasi asosida rasmiy nizom matnini tekshirmoqda.",
+      "altRu": "В редакции юридико-академического издательства в Анкаре главный редактор, юрист-нормотворец, старший корректор и научный сотрудник сверяют текст регламента по справочнику TDK.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_13",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_13_3",
+      "front": "Kesme işareti",
+      "backUz": "Ajratish apostrofi (') — yasovchi qo‘shimchasiz atoqli ot va bosh harfli qisqartmalarda",
+      "backRu": "Апостроф (')",
+      "ipa": "[kes-ME i-şa-re-ti]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Özel adlara gelen yapım eklerinden sonra kesme işareti konmaz; bu nedenle Türkçenin ve Ankaralılar bitişik yazılır.",
+      "exampleUz": "Atoqli otlarga qo‘shilgan so‘z yasovchi qo‘shimchalardan keyin apostrof qo‘yilmaydi; shu bois «Türkçenin» va «Ankaralılar» qo‘shib yoziladi.",
+      "exampleRu": "После словообразовательных суффиксов при именах собственных апостроф не ставится, поэтому Türkçenin и Ankaralılar пишутся слитно.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_13_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_legal_office.png",
+      "alt": "Anqaradagi huquqiy-akademik nashriyot tahririyatida bosh muharrir, mevzuot huquqshunosi, katta korrektor va tadqiqotchi xodim TDK imlo qo‘llanmasi asosida rasmiy nizom matnini tekshirmoqda.",
+      "altRu": "В редакции юридико-академического издательства в Анкаре главный редактор, юрист-нормотворец, старший корректор и научный сотрудник сверяют текст регламента по справочнику TDK.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_13",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_13_4",
+      "front": "Nispet eki",
+      "backUz": "Arabcha nisbat qo‘shimchasi (-î: millî, dinî, ilmî, askerî)",
+      "backRu": "Аффикс относительности (-î)",
+      "ipa": "[nis-PET e-ki]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "İyelik eki ile karışmasını önlemek için Arapça kökenli nispet eki taşıyan ilmî ve askerî sıfatları düzeltme işaretiyle yazılır.",
+      "exampleUz": "Egalik qo‘shimchasi bilan chalkashmasligi uchun arabcha nisbat qo‘shimchasini olgan «ilmî» va «askerî» sifatlari sirkumfleks bilan yoziladi.",
+      "exampleRu": "Чтобы избежать смешения с аффиксом принадлежности, прилагательные ilmî и askerî с аффиксом относительности пишутся с циркумфлексом.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_13_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_legal_office.png",
+      "alt": "Anqaradagi huquqiy-akademik nashriyot tahririyatida bosh muharrir, mevzuot huquqshunosi, katta korrektor va tadqiqotchi xodim TDK imlo qo‘llanmasi asosida rasmiy nizom matnini tekshirmoqda.",
+      "altRu": "В редакции юридико-академического издательства в Анкаре главный редактор, юрист-нормотворец, старший корректор и научный сотрудник сверяют текст регламента по справочнику TDK.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_13",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_13_5",
+      "front": "Hâlbuki",
+      "backUz": "Holbuki, vaholanki (SOMBAHÇEMİ: doim qo‘shib va sirkumfleks (â) bilan yoziladi)",
+      "backRu": "Тогда как, между тем как (слитно с -ki)",
+      "ipa": "[HA:L-bu-ki]",
+      "partOfSpeech": "bağlaç",
+      "cefrLevel": "C1",
+      "example": "İlk bakışta iki değişken arasında güçlü bir bağ sanıldı; hâlbuki ayrıntılı kontrol bunun sahte korelasyon olduğunu kanıtladı.",
+      "exampleUz": "Bir qarashda ikki o‘zgaruvchi orasida kuchli bog‘liqlik bor deb o‘ylandi; holbuki batafsil tekshiruv bu soxta korrelyatsiya ekanini isbotladi.",
+      "exampleRu": "На первый взгляд казалось, что между переменными сильная связь; между тем как детальная проверка доказала ложную корреляцию.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_13_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_legal_office.png",
+      "alt": "Anqaradagi huquqiy-akademik nashriyot tahririyatida bosh muharrir, mevzuot huquqshunosi, katta korrektor va tadqiqotchi xodim TDK imlo qo‘llanmasi asosida rasmiy nizom matnini tekshirmoqda.",
+      "altRu": "В редакции юридико-академического издательства в Анкаре главный редактор, юрист-нормотворец, старший корректор и научный сотрудник сверяют текст регламента по справочнику TDK.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_13",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_13_6",
+      "front": "Sıra dışı",
+      "backUz": "G‘ayrioddiy, odatdan tashqari (TDK: dışı bilan doim ajratib yoziladi)",
+      "backRu": "Неординарный, выходящий за рамки обычного (раздельно)",
+      "ipa": "[sı-RA dı-şı]",
+      "partOfSpeech": "sıfat",
+      "cefrLevel": "C1",
+      "example": "TDK kuralları gereği iç, dış ve sıra sözcükleriyle kurulan birleşik yapılar ayrı yazıldığı için sıra dışı biçimi doğrudur.",
+      "exampleUz": "TDK qoidalariga ko‘ra «iç», «dış» va «sıra» so‘zlari bilan yasalgan birikmalar ajratib yozilgani bois «sıra dışı» shakli to‘g‘ridir.",
+      "exampleRu": "По правилам TDK сочетания со словами iç, dış и sıra пишутся раздельно, поэтому верна форма sıra dışı.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_13_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_legal_office.png",
+      "alt": "Anqaradagi huquqiy-akademik nashriyot tahririyatida bosh muharrir, mevzuot huquqshunosi, katta korrektor va tadqiqotchi xodim TDK imlo qo‘llanmasi asosida rasmiy nizom matnini tekshirmoqda.",
+      "altRu": "В редакции юридико-академического издательства в Анкаре главный редактор, юрист-нормотворец, старший корректор и научный сотрудник сверяют текст регламента по справочнику TDK.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_13",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_13_7",
+      "front": "Olağanüstü",
+      "backUz": "Favqulodda (TDK: mavhum ma’nodagi -üstü qo‘shib yoziladi)",
+      "backRu": "Чрезвычайный, выдающийся (слитно)",
+      "ipa": "[o-la-an-üs-TÜ]",
+      "partOfSpeech": "sıfat",
+      "cefrLevel": "C1",
+      "example": "Somut bir yer bildirmeyen alt ve üst sözcükleri bitişik yazıldığı için olağanüstü sıfatı tek sözcük olarak kaleme alınır.",
+      "exampleUz": "Aniq jismoniy joy bildirmaydigan «alt» va «üst» so‘zlari qo‘shib yozilgani sababli «olağanüstü» sifati bitta so‘z sifatida yoziladi.",
+      "exampleRu": "Поскольку alt и üst в отвлечённом значении пишутся слитно, прилагательное olağanüstü оформляется одним словом.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_13_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_legal_office.png",
+      "alt": "Anqaradagi huquqiy-akademik nashriyot tahririyatida bosh muharrir, mevzuot huquqshunosi, katta korrektor va tadqiqotchi xodim TDK imlo qo‘llanmasi asosida rasmiy nizom matnini tekshirmoqda.",
+      "altRu": "В редакции юридико-академического издательства в Анкаре главный редактор, юрист-нормотворец, старший корректор и научный сотрудник сверяют текст регламента по справочнику TDK.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_13",
+    "moduleId": "tr_c1_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_13_8",
+      "front": "Birtakım",
+      "backUz": "Ba’zi, ayrim (gumon sifati qo‘shib; son bildiruvchi «bir takım» esa ajratib yoziladi)",
+      "backRu": "Некоторые, кое-какие (слитно в значении неопределённого прилагательного)",
+      "ipa": "[bir-ta-KIM]",
+      "partOfSpeech": "sıfat",
+      "cefrLevel": "C1",
+      "example": "Bazı anlamına gelen birtakım sıfatı bitişik yazılır; buna karşın sayı bildiren bir takım belge öbeği ayrı yazılır.",
+      "exampleUz": "«Ba’zi» ma’nosidagi «birtakım» sifati qo‘shib yoziladi; aksincha, son bildiruvchi «bir takım belge» birikmasi ajratib yoziladi.",
+      "exampleRu": "В значении «некоторые» слово birtakım пишется слитно, тогда как сочетание «bir takım belge» («один комплект документов») — раздельно.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_13_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_legal_office.png",
+      "alt": "Anqaradagi huquqiy-akademik nashriyot tahririyatida bosh muharrir, mevzuot huquqshunosi, katta korrektor va tadqiqotchi xodim TDK imlo qo‘llanmasi asosida rasmiy nizom matnini tekshirmoqda.",
+      "altRu": "В редакции юридико-академического издательства в Анкаре главный редактор, юрист-нормотворец, старший корректор и научный сотрудник сверяют текст регламента по справочнику TDK.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
     "lessonId": "lesson_tr_c2_01",
     "moduleId": "tr_c2",
     "cefrLevel": "C2",

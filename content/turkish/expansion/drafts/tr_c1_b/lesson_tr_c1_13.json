@@ -1,0 +1,1302 @@
+{
+  "id": "lesson_tr_c1_13",
+  "skillId": "skill_tr_writing",
+  "skillDomain": "writing",
+  "cefrLevel": "C1",
+  "estimatedMinutes": 32,
+  "episodeTitle": "13-qism · TDK imlo tahririyati: qo‘shma so‘zlar, SOMBAHÇEMİ, tinish belgilari va sirkumfleks",
+  "title": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+  "titleRu": "Тонкости орфографии TDK: сложные слова, SOMBAHÇEMİ, тире, точка с запятой и циркумфлекс (â, î, û)",
+  "summary": "Türk Dil Kurumu (TDK) Yazım Kılavuzu asosida C1 rasmiy, huquqiy va akademik matnlarda yagona imlo birligini (yazım birliği) ta’minlash: qo‘shma so‘zlarda bitişik va ayrı yazım qoidalari (ünlü düşmesi, ünsüz türemesi, anlam kayması, sıra dışı / olağanüstü / yurt dışı / art arda / birtakım), SOMBAHÇEMİ barqaror -ki bog‘lovchilari (hâlbuki, illaki va b.), nuqtali vergul (;), qisqa/uzun tire (- / —), kesme işareti (TDK'nin vs Türkçenin) hamda düzeltme işareti (â, î, û) ning uch rasmiy vazifasi.",
+  "summaryRu": "Обеспечение орфографического единообразия (yazım birliği) в официальных, правовых и научных текстах уровня C1 по справочнику TDK Yazım Kılavuzu: слитное и раздельное написание сложных слов (ünlü düşmesi, ünsüz türemesi, anlam kayması, sıra dışı, olağanüstü, yurt dışı, art arda, birtakım), мнемоника SOMBAHÇEMİ (hâlbuki, illaki и др.), точка с запятой (;), дефис и длинное тире (- / —), апостроф (TDK'nin и Türkçenin) и три официальные функции циркумфлекса (â, î, û).",
+  "canDoUz": "TDK Yazım Kılavuzu me’yorlariga qat’iy amal qilgan holda qo‘shma so‘zlar, juft so‘zlar (ikileme) va SOMBAHÇEMİ bog‘lovchilarini xatosiz yoza olaman, murakkab huquqiy-akademik gaplarda nuqtali vergul, tire, qavslar va «kesme işareti» ni to‘g‘ri qo‘llay olaman hamda sirkumfleks (â, î, û) yordamida ma’no va talaffuz nozikliklarini aniq ajrata olaman.",
+  "canDoRu": "Могу строго следовать нормам TDK Yazım Kılavuzu в написании сложных слов, парных слов (ikileme) и союзов группы SOMBAHÇEMİ, грамотно применять точку с запятой, дефис, тире, скобки и апостроф в сложных академических и правовых текстах, а также точно использовать циркумфлекс (â, î, û) для смысловых и фонетических различий.",
+  "sceneVisualId": "scene_legal_office",
+  "sceneVisualAltUz": "Anqaradagi huquqiy-akademik nashriyot tahririyatida bosh muharrir, mevzuot huquqshunosi, katta korrektor va tadqiqotchi xodim TDK imlo qo‘llanmasi asosida rasmiy nizom matnini tekshirmoqda.",
+  "sceneVisualAltRu": "В редакции юридико-академического издательства в Анкаре главный редактор, юрист-нормотворец, старший корректор и научный сотрудник сверяют текст регламента по справочнику TDK.",
+  "hookUz": "Bitta sirkumfleks belgisi butun gapning ma’nosini o‘zgartirib yuborishini bilarmidingiz? «Hâl» (holat/kelishik) va «hal» (ulgurji sabzavot bozori), «hâlâ» (hanuz) va «hala» (amma), «askerî» (harbiy) va «askeri» (uning askari)! Yoki nega «olağanüstü» qo‘shib, «olağan dışı» va «yurt dışı» esa ajratib yoziladi? Nega «TDK'nın» emas, «TDK'nin», lekin «Türkçe'nin» emas, «Türkçenin»? Bugun Anqaradagi huquqiy nashriyot tahririyatida Nalan, Tarık, Berna va Emre bilan TDK imlosining C1 darajadagi eng nozik sirlarini mukammal o‘rganamiz!",
+  "hookRu": "Знаете ли вы, что один-единственный циркумфлекс способен полностью изменить смысл предложения? «Hâl» (состояние/падеж) и «hal» (оптовый овощной рынок), «hâlâ» (всё ещё) и «hala» (тётя по отцу), «askerî» (военный) и «askeri» (его солдат)! Почему «olağanüstü» пишется слитно, а «olağan dışı» и «yurt dışı» — раздельно? Почему верно «TDK'nin», но «Türkçenin» без апострофа? Сегодня в редакции юридического издательства в Анкаре вместе с Налан, Тарыком, Берной и Эмре разберём высший пилотаж орфографии TDK!",
+  "dialogueAudioId": "audio_tr_c1_13",
+  "dialogueLines": [
+    {
+      "speaker": "Nalan",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Günaydın, arkadaşlar. Yeni yayımlayacağımız hukuk derlemesi ve mevzuat şerhi için son redaksiyon toplantısındayız. Farklı yazarlardan gelen bölümler arasında sıkı bir yazım birliği kurmadan metni matbaaya gönderemeyiz; TDK'nin güncel yazım kılavuzu ışığında tespit ettiğiniz kritik yazım yanlışlarını sırayla gözden geçirelim.",
+      "uz": "Xayrli tong, do‘stlar. Yangi chop etadigan huquqiy to‘plamimiz va qonunchilik sharhi uchun yakuniy tahrir yig‘ilishidamiz. Turli mualliflardan kelgan bo‘limlar o‘rtasida qat’iy imlo birligini ta’minlamay turib matnni bosmaxonaga yubora olmaymiz; TDKning dolzarb imlo qo‘llanmasi asosida aniqlagan muhim imlo xatolarini navbat bilan ko‘rib chiqaylik.",
+      "ru": "Доброе утро, коллеги. Мы собрались на финальную редакторскую сверку нашего юридического сборника и комментария к регламентам. Без строгого единообразия орфографии между главами разных авторов мы не можем сдать текст в печать; разберём по порядку ключевые орфографические ошибки по актуальному справочнику TDK."
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "İlk bulguyu kısaltmalar ve kesme işareti konusunda paylaşayım, Nalan Hanım. Üçüncü bölümde büyük harfli kısaltmaya gelen ek «TDK'nın» diye yazılmış; oysa Türkçede büyük harfli kısaltmaların okunuşu esas alınır ve «K» harfi «ke» diye okunduğu için doğrusu «TDK'nin» biçimidir. Aynı sayfada «Türkçe'nin» ve «Türk Dil Kurumu'nun» yazılışlarını da düzelttim. Zira yapım eki almış özel adlarla kurum adlarına gelen ekler kesme işaretiyle ayrılmaz.",
+      "uz": "Birinchi kuzatuvni qisqartmalar va apostrof masalasida ulashay, Nalan xonim. Uchinchi bo‘limda bosh harfli qisqartmaga qo‘shilgan qo‘shimcha «TDK'nın» deb yozilgan ekan; vaholanki, turk tilida bosh harfli qisqartmalarning o‘qilishi asos olinadi va «K» harfi «ke» deb o‘qilgani uchun to‘g‘risi «TDK'nin» shaklidir. Xuddi shu sahifada «Türkçe'nin» va «Türk Dil Kurumu'nun» yozilishlarini ham tuzatdim; zero so‘z yasovchi qo‘shimcha olgan atoqli otlar va muassasa nomlariga qo‘shiladigan qo‘shimchalar apostrof bilan ajratilmaydi.",
+      "ru": "Начну с аббревиатур и апострофа, Налан-ханым. В третьей главе аффикс при прописной аббревиатуре написали как «TDK'nın»; однако в турецком опираются на чтение последней буквы, а «K» читается «ke», поэтому верно «TDK'nin». На той же странице я исправил «Türkçe'nin» и «Türk Dil Kurumu'nun», ведь после словообразовательных суффиксов при именах собственных и после названий учреждений апостроф не ставится."
+    },
+    {
+      "speaker": "Berna",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Ben de birleşik sözcüklerde bitişik yazım ve ayrı yazım dengesine odaklandım. Metinde «sıradışı», «olağandışı» ve «yurtdışı» sözcükleri bitişik bırakılmış; hâlbuki TDK kuralları gereği iç, dış ve sıra sözcükleriyle kurulan yapılar daima ayrı yazılır. Buna karşın somut yer bildirmeyen «olağanüstü» ve «gerçeküstü» sıfatları ile bazı anlamındaki «birtakım» sözcüğü kesinlikle bitişik yazılmalıdır.",
+      "uz": "Men esa qo‘shma so‘zlardagi qo‘shib yozish va ajratib yozish muvozanatiga e’tibor qaratdim. Matnda «sıradışı», «olağandışı» va «yurtdışı» so‘zlari qo‘shib yozilib ketgan; holbuki TDK qoidalariga ko‘ra «iç», «dış» va «sıra» so‘zlari bilan yasalgan birikmalar doim ajratib yoziladi. Aksincha, aniq jismoniy joy bildirmaydigan «olağanüstü» va «gerçeküstü» sifatlari hamda «ba’zi» ma’nosidagi «birtakım» so‘zi albatta qo‘shib yozilishi shart.",
+      "ru": "А я сосредоточилась на слитном и раздельном написании сложных слов. В тексте оставили слитными «sıradışı», «olağandışı» и «yurtdışı»; между тем как по правилам TDK сочетания со словами iç, dış и sıra всегда пишутся раздельно. Напротив, отвлечённые прилагательные «olağanüstü», «gerçeküstü» и неопределённое «birtakım» («некоторые») обязательно пишутся слитно."
+    },
+    {
+      "speaker": "Emre",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Berna Hanım, burada sayı bildiren «bir takım belge» ile belgisiz «birtakım belgeler» farkını dipnotta hatırlatmamız çok yararlı oldu. Ayrıca ikileme kuralında da ilginç bir hata yakaladım: Bir yazar «art-arda» şeklinde araya kısa çizgi koymuş, bir diğeri ise «ard arda» diye ünsüz yumuşaması yapmış. Oysa Türkçede tüm ikilemeler hem ayrı hem de noktalama işaretsiz yazılır ve ilk sözcükte yumuşama yapılmaz: Doğrusu «art arda»dır.",
+      "uz": "Berna xonim, bu yerda son bildiruvchi «bir takım belge» bilan gumon ma’nosidagi «birtakım belgeler» farqini izohda eslatishimiz juda foydali bo‘ldi. Shuningdek, juft so‘z qoidasida ham qiziq xatoni ushladim: bir muallif «art-arda» deb orasiga chiziqcha qo‘ygan, boshqasi esa «ard arda» deb undosh yumshashi qilgan. Vaholanki, turk tilida barcha juft so‘zlar ham ajratib, ham tinish belgisiz yoziladi va birinchi so‘zda yumshash qilinmaydi: to‘g‘risi «art arda»dir.",
+      "ru": "Берна-ханым, очень полезно, что мы напомнили в сноске разницу между «bir takım belge» (один комплект) и «birtakım belgeler» (некоторые документы). Кроме того, я заметил ошибку в парных словах: один автор поставил дефис («art-arda»), а другой озвончил согласный («ard arda»). Между тем парные слова в турецком всегда пишутся раздельно, без знаков препинания и без озвончения первого слова: верно «art arda»."
+    },
+    {
+      "speaker": "Nalan",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok titiz bir tarama olmuş, Emre. Peki yardımcı eylemle kurulan birleşik fiillerde ve SOMBAHÇEMİ bağlaçlarında durum nasıl? Özellikle «hâlbuki» ve «illaki» gibi kalıplaşmış örneklerde yazarlarımız sık sık tereddüt yaşıyor.",
+      "uz": "Juda puxta tekshiruv bo‘libdi, Emre. Xo‘sh, ko‘makchi fe’l bilan yasalgan qo‘shma fe’llarda va SOMBAHÇEMİ bog‘lovchilarida ahvol qanday? Ayniqsa «hâlbuki» va «illaki» kabi qoliplashgan misollarda mualliflarimiz tez-tez ikkilanib qolishadi.",
+      "ru": "Очень тщательная вычитка, Эмре. А как обстоят дела с составными глаголами со вспомогательным глаголом и союзами группы SOMBAHÇEMİ? Особенно в закреплённых словах вроде «hâlbuki» и «illaki» наши авторы нередко сомневаются."
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Haklısınız, Nalan Hanım. Yardımcı fiillerde ölçüt son derece açık: Ünlü düşmesi veya ünsüz türemesi varsa «sabretmek, keşfetmek, hissetmek, reddetmek» gibi bitişik; herhangi bir ses olayı yoksa «fark etmek, arz etmek, terk etmek» gibi ayrı yazılır. SOMBAHÇEMİ grubunda ise «sanki, oysaki, mademki, belki, hâlbuki, çünkü, meğerki, illaki» sözcükleri kalıplaştığı için bitişik yazılır. Fakat bu kısaltmadaki «a» ve «e» harfleri yalnızca okunuşu kolaylaştıran yardımcı seslerdir; dolayısıyla «eğer ki» yine ayrı kalır.",
+      "uz": "Haqsiz, Nalan xonim. Ko‘makchi fe’llarda mezon nihoyatda aniq: unli tushishi yoki undosh orttirilishi bo‘lsa «sabretmek, keşfetmek, hissetmek, reddetmek» kabi qo‘shib; hech qanday fonetik hodisa bo‘lmasa «fark etmek, arz etmek, terk etmek» kabi ajratib yoziladi. SOMBAHÇEMİ guruhida esa «sanki, oysaki, mademki, belki, hâlbuki, çünkü, meğerki, illaki» so‘zlari qoliplashgani uchun qo‘shib yoziladi; ammo ushbu qisqartmadagi «a» va «e» harflari faqat o‘qishni osonlashtiruvchi yordamchi tovushlardir, binobarin «eğer ki» baribir ajratib yoziladi.",
+      "ru": "Вы правы, Налан-ханым. Для составных глаголов критерий предельно чёткий: если есть выпадение гласного или удвоение согласного — слитно («sabretmek, keşfetmek, hissetmek, reddetmek»); если фонетических изменений нет — раздельно («fark etmek, arz etmek, terk etmek»). В группе SOMBAHÇEMİ слова «sanki, oysaki, mademki, belki, hâlbuki, çünkü, meğerki, illaki» пишутся слитно, но гласные «a» и «e» в мнемонике лишь вспомогательные, поэтому «eğer ki» остаётся раздельным."
+    },
+    {
+      "speaker": "Berna",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Bir de hukuk metinlerinde anlamı doğrudan değiştiren düzeltme işareti meselesi var. Yönetmelik taslağında «askerî yargı» yerine «askeri yargı», «ilmî mütalaa» yerine «ilmi mütalaa» ve «olağan hâl» yerine «olağan hal» yazılmış. Düzeltme işareti kalktı söylentisi tamamen yanlıştır: TDK bunu hem «âlem-alem, âşık-aşık, hâl-hal, hâlâ-hala» gibi anlam karışıklığını önlemek, hem «kâtip, kâinat, rüzgâr, mahkûm, sükût» gibi sözcüklerde ince okunuşu göstermek, hem de «millî, dinî, ilmî, askerî» örneklerindeki nispet ekini belirtmek için hâlâ zorunlu tutuyor.",
+      "uz": "Yana huquqiy matnlarda ma’noni bevosita o‘zgartiradigan sirkumfleks belgisi masalasi ham bor. Nizom loyihasida «askerî yargı» o‘rniga «askeri yargı», «ilmî mütalaa» o‘rniga «ilmi mütalaa» va «olağan hâl» o‘rniga «olağan hal» yozilibdi. «Sirkumfleks bekor qilindi» degan mish-mish mutlaqo noto‘g‘ri: TDK uni ham «âlem-alem, âşık-aşık, hâl-hal, hâlâ-hala» kabi ma’no chalkashligining oldini olish, ham «kâtip, kâinat, rüzgâr, mahkûm, sükût» kabi so‘zlarda yumshoq talaffuzni ko‘rsatish, hamda «millî, dinî, ilmî, askerî» misollaridagi nisbat qo‘shimchasini ajratish uchun hanuz majburiy saqlab kelmoqda.",
+      "ru": "И ещё вопрос циркумфлекса, напрямую меняющего смысл в правовых текстах. В проекте регламента вместо «askerî yargı» написали «askeri yargı», вместо «ilmî mütalaa» — «ilmi mütalaa», а вместо «olağan hâl» — «olağan hal». Слухи об отмене циркумфлекса полностью ложны: TDK по-прежнему требует его для различения омографов («âlem-alem, âşık-aşık, hâl-hal, hâlâ-hala»), обозначения мягкости согласных («kâtip, kâinat, rüzgâr, mahkûm, sükût») и аффикса относительности («millî, dinî, ilmî, askerî»)."
+    },
+    {
+      "speaker": "Emre",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Gerçekten de «hâl» ile meyve sebze pazarı anlamındaki «hal» veya «hâlâ» ile babanın kız kardeşi olan «hala» karışsa metin ciddiyetini tamamen kaybeder! Ben ayrıca eski arşiv belgelerine değinen bölümdeki «tezgâh, yadigâr, dergâh» sözcüklerindeki düzeltme işaretlerini tek tek denetledim; hepsi artık TDK ile tam uyumlu.",
+      "uz": "Rostdan ham «hâl» bilan meva-sabzavot ulgurji bozori ma’nosidagi «hal» yoki «hâlâ» bilan otaning singlisi/opasi «hala» chalkashsa, matn o‘z jiddiyligini butunlay yo‘qotadi! Men shuningdek eski arxiv hujjatlariga tegishli bo‘limdagi «tezgâh, yadigâr, dergâh» so‘zlaridagi sirkumfleks belgilarini bittama-bitta tekshirib chiqdim; barchasi endi TDK bilan to‘liq uyg‘un.",
+      "ru": "Действительно, если перепутать «hâl» с оптовым рынком «hal» или «hâlâ» с тётей по отцу «hala», текст полностью потеряет серьёзность! Я также поштучно проверил циркумфлексы в словах «tezgâh, yadigâr, dergâh» в архивном разделе — теперь всё полностью соответствует TDK."
+    },
+    {
+      "speaker": "Nalan",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Peki noktalama işaretleri tarafında en çok hangi aksaklıklarla karşılaştık? Özellikle uzun kanun maddelerinde noktalı virgül, iki nokta, yay ayraç ve köşeli ayraç kullanımı sıkça birbirine karışıyor.",
+      "uz": "Xo‘sh, tinish belgilari tomonida eng ko‘p qaysi kamchiliklarga duch keldik? Ayniqsa uzun qonun moddalarida nuqtali vergul, ikki nuqta, oddiy qavs va kvadrat qavs qo‘llanishi tez-tez chalkashib ketadi.",
+      "ru": "А с какими недочётами мы чаще всего столкнулись в пунктуации? В длинных статьях законов особенно часто путают точку с запятой, двоеточие, круглые и квадратные скобки."
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok yerinde bir tespit: İçinde zaten virgüller bulunan iki farklı hüküm grubunu yalnızca virgülle bağlamışlardı, ben bunları noktalı virgülle ayırdım. Aynı şekilde bağlaçlardan önce ve tek şart ekinden sonra konulan gereksiz virgülleri temizledim. Ayrıca doğrudan alıntı içinde editörün eklediği açıklayıcı sözcükleri yay ayraçtan çıkarıp köşeli ayraç içine aldım; atlanan cümle bölümlerini de üç nokta ile belirttim.",
+      "uz": "Juda o‘rinli kuzatuv: ichida allaqachon vergullar mavjud bo‘lgan ikki xil hukm guruhini faqat vergul bilan bog‘lab qo‘yishgan ekan, men ularni nuqtali vergul bilan ajratdim. Xuddi shunday, bog‘lovchilardan oldin va bitta shart qo‘shimchasidan keyin qo‘yilgan ortiqcha vergullarni tozaladim. Bundan tashqari, to‘g‘ridan-to‘g‘ri iqtibos ichida muharrir qo‘shgan izoh so‘zlarni oddiy qavsdan chiqarib kvadrat qavs ichiga oldim; tushirib qoldirilgan gap qismlarini esa ko‘p nuqta bilan belgiladim.",
+      "ru": "Очень точное замечание: две группы норм, внутри которых уже стояли запятые, соединили обычной запятой — я разделил их точкой с запятой. Убрал лишние запятые перед союзами и после одиночного условного аффикса. Кроме того, пояснения редактора внутри прямой цитаты я перенёс из круглых скобок в квадратные, а пропуски в цитате оформил многоточием."
+    },
+    {
+      "speaker": "Berna",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Son olarak çizgiler ve tırnak işaretlerinde de düzenleme yaptım: Satır başındaki konuşma bölümlerinde kısa çizgi yerine uzun çizgi kullandım, «Ankara-İstanbul» gibi aralık ifadelerinde ve ara sözlerde ise kısa çizgiyi korudum. Tırnak içinde ikinci kez vurgulanması gereken mahkeme kararı başlığını tek tırnak içine aldım, ek biçimlerini gösterirken de eğik çizgi kullandım.",
+      "uz": "Nihoyat, chiziqlar va qo‘shtirnoqlarda ham tartib o‘rnatdim: yangi qatordan boshlanuvchi dialoglarda chiziqcha o‘rniga uzun tire qo‘ydim, «Ankara-İstanbul» kabi oraliq iboralarda va kiritma so‘zlarda esa qisqa chiziqchani saqladim. Qo‘shtirnoq ichida qayta ajratilishi kerak bo‘lgan sud qarori sarlavhasini bittalik qo‘shtirnoq ichiga oldim, qo‘shimcha shakllarini ko‘rsatishda esa qiya chiziqdan foydalandim.",
+      "ru": "Наконец, я навела порядок в тире и кавычках: для реплик с новой строки заменила дефис на длинное тире, а дефис сохранила во вводных конструкциях и парах вроде «Ankara-İstanbul». Заголовок судебного решения внутри прямой речи выделила одинарными кавычками, а варианты аффиксов показала через косую черту."
+    },
+    {
+      "speaker": "Nalan",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Ellerinize sağlık, arkadaşlar; bir hukuk ve bilim metninin güvenilirliği yalnızca savlarının gücünden değil, tam da bu sessiz yazım birliği ve noktalama disiplininden gelir. Son denetim listesini imzalayıp eseri yayına hazırlayalım.",
+      "uz": "Qo‘lingiz dard ko‘rmasin, do‘stlar; huquqiy va ilmiy matnning ishonchliligi nafaqat dalillarining kuchidan, balki xuddi mana shu sokin imlo birligi va tinish belgilari intizomidan kelib chiqadi. Yakuniy nazorat ro‘yxatini imzolab, asarni nashrga tayyorlaylik.",
+      "ru": "Прекрасная работа, коллеги: надёжность правового и научного текста складывается не только из силы аргументов, но и из этой безупречной дисциплины орфографии и пунктуации. Подпишем итоговый чек-лист и сдадим книгу в печать."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_c1_13_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Tahririyat yig‘ilishi dialogiga ko‘ra Tarık apostrof («kesme işareti») hamda SOMBAHÇEMİ qoidasiga oid qaysi ikki nozik jihatni tushuntirdi?",
+    "textRu": "Какие два тонких правила относительно апострофа («kesme işareti») и мнемоники SOMBAHÇEMİ разъяснил Тарык в диалоге редакции?",
+    "options": [
+      "«TDK'nin» shakli oxirgi harf «ke» deb o‘qilgani uchun to‘g‘ri, lekin «Türkçenin» va muassasa nomlarida apostrof qo‘yilmaydi; SOMBAHÇEMİ da 8 ta qoliplashgan so‘z qo‘shib yozilsa-da, «e» yordamchi harf bo‘lgani uchun «eğer ki» ajratib yoziladi",
+      "Barcha muassasa nomlari va «Türkçe'nin» apostrof bilan yoziladi; SOMBAHÇEMİ dagi har bir harf alohida so‘z bo‘lib «eğerki» ham qo‘shib yoziladi",
+      "«TDK'nın» shakli qalin unli bilan yoziladi; SOMBAHÇEMİ faqat ko‘makchi fe’llarda undosh orttirilishini eslab qolish uchun ishlatiladi",
+      "Bosh harfli qisqartmalarga hech qachon apostrof qo‘yilmaydi; «hâlbuki» va «illaki» so‘zlari esa TDK bo‘yicha ajratib yoziladi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tarık 2- va 6-replikalarda «K» harfi «ke» deb o‘qilishi bois «TDK'nin» to‘g‘ri ekanini, yasovchi qo‘shimchali atoqli otlar («Türkçenin») va muassasa nomlarida («Türk Dil Kurumunun») apostrof qo‘yilmasligini, SOMBAHÇEMİ da esa «e» faqat o‘qishni osonlashtiruvchi harf bo‘lib «eğer ki» ajratib qolishini tushuntiradi.",
+    "explanationRu": "Тарык поясняет, что «TDK'nin» верно из-за чтения буквы «K» как «ke», тогда как в «Türkçenin» и названиях учреждений апостроф не ставится, а в SOMBAHÇEMİ буква «e» вспомогательная и «eğer ki» пишется раздельно.",
+    "explanations": [
+      "To‘g‘ri! Har ikki TDK qoidasi Tarıkning tushuntirishiga 100% mos.",
+      "Tarık aynan «Türkçe'nin» va «Türk Dil Kurumu'nun» dagi apostroflarni olib tashlaganini, «eğer ki» esa ajratib yozilishini aytgan.",
+      "«TDK'nın» noto‘g‘ri shakl deb tuzatilgan; SOMBAHÇEMİ esa ko‘makchi fe’llar emas, -ki bog‘lovchilari mnemonikasidir.",
+      "Bosh harfli qisqartmalarga apostrof qo‘yiladi («TDK'nin»), «hâlbuki» va «illaki» esa qo‘shib yoziladi."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "TDK · Yazım Birliği",
+      "badgeRu": "TDK · Единообразие орфографии",
+      "title": "Nima uchun C1 darajada TDK imlo intizomi hal qiluvchi ahamiyatga ega?",
+      "titleRu": "Почему дисциплина орфографии TDK критична на уровне C1?",
+      "turkishText": "yazım kılavuzu · yazım birliği · yazım yanlışı · anlam kayması · ünlü düşmesi · ünsüz türemesi",
+      "pronunciation": "«Bitta sirkumfleks yoki bitta vergul huquqiy-ilmiy hukm ma’nosini o‘zgartirishi mumkin»",
+      "uzExplanation": "C1 akademik, huquqiy va nashriyot matnlarida kichik ko‘ringan «yazım yanlışı» (masalan, «TDK'nın», «sıradışı», «hal» vs «hâl») muallifning professional nufuziga putur yetkazadi. TDK «Yazım Kılavuzu» qoidalari tasodifiy emas — ular fonetika, ma’no ko‘chishi va sintaktik aniqlikka tayanadi.",
+      "ruExplanation": "В научных, правовых и редакционных текстах уровня C1 даже мелкая орфографическая ошибка («TDK'nın», «sıradışı», смешение «hal» и «hâl») подрывает доверие к автору. Правила TDK Yazım Kılavuzu опираются на чёткую логику фонетики, сдвига значения и синтаксиса."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Birleşik Sözcük & SOMBAHÇEMİ",
+      "badgeRu": "Сложные слова и SOMBAHÇEMİ",
+      "title": "Bitişik yazım vs Ayrı yazım: 5 oltin mezon",
+      "titleRu": "Слитное и раздельное написание: 5 золотых критериев",
+      "turkishText": "Bitişik: sabretmek, hissetmek, olağanüstü, gerçeküstü, birtakım, sanki, oysaki, mademki, belki, hâlbuki, çünkü, meğerki, illaki  |  Ayrı: fark etmek, sıra dışı, olağan dışı, yurt dışı, art arda, bir takım (sayı), eğer ki",
+      "pronunciation": "SOMBAHÇEMİ = S(anki) O(ysaki) M(ademki) B(elki) [a] H(âlbuki) Ç(ünkü) [e] M(eğerki) İ(llaki)",
+      "uzExplanation": "1) Ko‘makchi fe’lda fonetik hodisa (`ünlü düşmesi / ünsüz türemesi`) bo‘lsa — bitişik (`sabretmek, hissetmek`), bo‘lmasa — ayrı (`fark etmek`). 2) `iç, dış, sıra` bilan — doim ayrı (`sıra dışı, olağan dışı, yurt dışı`). 3) Mavhum `-altı/-üstü` — bitişik (`olağanüstü, gerçeküstü`). 4) Barcha `ikileme` lar ajratib va yumshashsiz (`art arda, yan yana`). 5) `SOMBAHÇEMİ` dagi 8 so‘z bitişik, ammo `a` va `e` faqat talaffuz harfi (`eğer ki` ayrı!).",
+      "ruExplanation": "1) Со вспомогательным глаголом при фонетическом изменении — слитно (`sabretmek, hissetmek`), без него — раздельно (`fark etmek`). 2) Со словами `iç, dış, sıra` — раздельно (`sıra dışı, olağan dışı, yurt dışı`). 3) Отвлечённое `-üstü/-altı` — слитно (`olağanüstü, gerçeküstü`). 4) Все `ikileme` — раздельно и без дефиса (`art arda`). 5) 8 слов SOMBAHÇEMİ — слитно, но `eğer ki` — раздельно!"
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Düzeltme İşareti · â, î, û",
+      "badgeRu": "Циркумфлекс · â, î, û",
+      "title": "Sirkumfleksning 3 rasmiy TDK vazifasi («bekor qilingan» emas!)",
+      "titleRu": "3 официальные функции циркумфлекса TDK (он НЕ отменён!)",
+      "turkishText": "1. Anlam ayrımı: âlem/alem · âşık/aşık · hâl/hal · hâlâ/hala  |  2. İnce g/k/l: kâinat · kâtip · rüzgâr · tezgâh · yadigâr · dergâh · mahkûm · sükût  |  3. Nispet eki (-î): millî · dinî · ilmî · askerî",
+      "pronunciation": "[A:-lem = olam vs a-LEM = bayroq · ha:l = holat vs hal = ulgurji bozor · as-ke-Rİ: = harbiy vs as-ke-Rİ = uning askari]",
+      "uzExplanation": "TDK düzeltme işareti (`^`) ni hech qachon bekor qilmagan! U 3 vazifani bajaradi: 1) Omonim/omograflarni ajratish (`hâl/hal`, `hâlâ/hala`, `âlem/alem`, `âşık/aşık`); 2) Arab-fors o‘zlashmalarida `g, k, l` undoshlarining yumshoq o‘qilishini ko‘rsatish (`kâinat, kâtip, rüzgâr, tezgâh, yadigâr, dergâh, mahkûm, sükût`); 3) Arabcha `nispet eki -î` ni 3-shaxs egalik/tushum `-i` dan farqlash (`millî, dinî, ilmî, askerî`).",
+      "ruExplanation": "TDK не отменяло циркумфлекс (`^`). У него 3 функции: 1) различение омографов (`hâl/hal`, `hâlâ/hala`, `âlem/alem`, `âşık/aşık`); 2) смягчение `g, k, l` перед `a/u` (`kâinat, kâtip, rüzgâr, tezgâh, yadigâr, dergâh, mahkûm, sükût`); 3) обозначение аффикса относительности `-î` (`millî, dinî, ilmî, askerî`)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Noktalama İşaretleri · C1",
+      "badgeRu": "Пунктуация высшего регистра",
+      "title": "Nuqtali vergul (;), tirelar (- / —), qavslar ((), []) va apostrof (')",
+      "titleRu": "Точка с запятой (;), дефис/тире (- / —), скобки ((), []) и апостроф (')",
+      "turkishText": "noktalı virgül (;) · kısa çizgi (-) · uzun çizgi (—) · kesme işareti (') · iki nokta (:) · üç nokta (...) · yay ayraç () · köşeli ayraç [] · eğik çizgi (/) · tek tırnak ('...') · virgül (,)",
+      "pronunciation": "«İçinde virgül bulunan takımlar → noktalı virgül (;) | Alıntı içi editör notu → köşeli ayraç ([...])»",
+      "uzExplanation": "Ichida vergul bo‘lgan guruhlar yoki uyushgan gaplarni `noktalı virgül (;)` ajratadi. Dialog boshida `uzun çizgi (—)`, kiritma so‘z va `Ankara-İstanbul` kabi juftliklarda `kısa çizgi (-)` qo‘yiladi. To‘g‘ridan-to‘g‘ri iqtibos ichidagi tahrirchi izohi `köşeli ayraç []`, qo‘shtirnoq ichidagi ikkinchi iqtibos esa `tek tırnak ('...')` ichiga olinadi. `ve/veya` bog‘lovchilari hamda bitta `-sa/-se` shart qo‘shimchasidan keyin `virgül` qo‘yilmaydi!",
+      "ruExplanation": "Группы с внутренними запятыми разделяет `noktalı virgül (;)`. Реплику открывает `uzun çizgi (—)`, а вводные и диапазоны вроде `Ankara-İstanbul` — `kısa çizgi (-)`. Пояснение редактора внутри цитаты берётся в `köşeli ayraç []`, вложенная цитата — в `tek tırnak ('...')`. Перед/после `ve/veya` и после одиночного `-sa/-se` запятая не ставится."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · 4 ta imlo tuzog‘i",
+      "badgeRu": "Узбекский ↔ Турецкий · 4 ловушки правописания",
+      "title": "O‘zbek imlo odatlaridan turk TDK me’yoriga o‘tish",
+      "titleRu": "Преодоление узбекских орфографических привычек по нормам TDK",
+      "turkishText": "art arda (✅) ≠ art-arda (❌)  |  TDK'nin (✅) ≠ TDK'nın (❌)  |  Türkçenin (✅) ≠ Türkçe'nin (❌)  |  ilmî / millî (✅)",
+      "pronunciation": "O‘zbekcha «ketma-ket» (chiziqchali) → Turkcha «art arda» (chiziqchasiz va ajratib!)",
+      "uzExplanation": "1) O‘zbek tilida juft so‘zlar chiziqcha bilan (`ketma-ket, yonma-yon`), turk tilida esa barcha `ikileme` lar chiziqchasiz va ajratib yoziladi (`art arda, yan yana, el ele`). 2) O‘zbekcha `TDKning` da apostrof yo‘q; turkchada esa bosh harfli qisqartma oxirgi harf talaffuziga ko‘ra apostrof bilan yoziladi (`TDK'nin` — `ke`!), ammo so‘z yasovchili atoqli otlarda (`Türkçenin, Özbekçenin, Ankaralılar`) va muassasa nomlarida (`Türk Dil Kurumunun`) apostrof QO‘YILMAYDI! 3) O‘zbekcha `-iy` (`ilmiy, milliy, diniy`) turkchada `nispet eki -î` (`ilmî, millî, dinî`) bo‘ladi.",
+      "ruExplanation": "1) В узбекском парные слова пишутся через дефис (`ketma-ket`), а в турецком все `ikileme` пишутся раздельно и без дефиса (`art arda, yan yana`). 2) В турецком прописные аббревиатуры принимают апостроф по чтению последней буквы (`TDK'nin` от `ke`), но имена собственные со словообразовательными суффиксами (`Türkçenin`) и названия учреждений (`Türk Dil Kurumunun`) пишутся БЕЗ апострофа. 3) Узбекскому `-iy` (`ilmiy, milliy`) соответствует турецкий суффикс `-î` (`ilmî, millî`).",
+      "wrongUzbekTransfer": "TDK'nın kılavuzuna göre art-arda gelen sıradışı ifadeler Türkçe'nin yapısında halâ tartışılıyor. (❌)",
+      "naturalTurkish": "TDK'nin kılavuzuna göre art arda gelen sıra dışı ifadeler Türkçenin yapısında hâlâ tartışılıyor."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Sirkumfleks tuzog‘i!",
+      "badgeRu": "Ложные друзья · Ловушка циркумфлекса!",
+      "title": "hala (amma!) ≠ xola (teyze) ≠ hâlâ (hanuz)!  hal (ulgurji bozor!) ≠ hâl (holat)!",
+      "titleRu": "hala (тётя по отцу) ≠ узб. xola (teyze) ≠ hâlâ (всё ещё); hal (оптовый рынок) ≠ hâl (состояние)",
+      "turkishText": "hala (babanın kız kardeşi) · teyze (annenin kız kardeşi) · hâlâ (henüz, şimdiye dek)  |  hal (toptancı pazarı) · hâl (durum, dil bilgisinde durum eki)",
+      "pronunciation": "[ha-LA = amma · HA:-la: = hanuz · hal = ulgurji bozor · ha:l = holat/kelishik]",
+      "uzExplanation": "O‘zbek tilida so‘zlashuvchilar uchun ikki karra tuzoq! 1) O‘zbekcha «xola» — onaning opasi/singlisi (TR: `teyze`), turkcha sirkumflekssiz `hala` esa — otaning opasi/singlisi (o‘zbekcha «amma»)! Sirkumfleksli `hâlâ` esa mutlaqo boshqa so‘z — «hanuz, haligacha»! 2) O‘zbekcha «hol / holat» so‘zini turkchada sirkumflekssiz `hal` deb yozsangiz, u «ulgurji meva-sabzavot bozori» (`sebze meyve hali`) ma’nosiga o‘tib ketadi; «holat / kelishik» uchun doim `hâl` (`hâl ekleri`, `olağan hâl`) yozing!",
+      "ruExplanation": "Двойная ловушка для носителей узбекского! 1) Узбекское «xola» (тётя по матери) по-турецки — `teyze`, тогда как турецкое `hala` без циркумфлекса — тётя по отцу («amma»), а `hâlâ` с циркумфлексом — наречие «всё ещё, до сих пор»! 2) Слово `hal` без циркумфлекса означает «оптовый плодоовощной рынок», а значение «состояние / падеж» требует циркумфлекса: `hâl` (`hâl ekleri`).",
+      "wrongUzbekTransfer": "Bu hukuki hal, annemin kardeşi olan halamızın davasında hala çözülmedi. (❌)",
+      "naturalTurkish": "Bu hukuki hâl, annemin kız kardeşi olan teyzemizin davasında hâlâ çözülmedi."
+    }
+  ],
+  "grammarLab": {
+    "title": "Kesme işareti va yasovchi qo‘shimcha zanjiri: Türk → Türkçe → Türkçeleş → Türkçeleştir → Türkçeleştirme → Türkçeleştirmenin",
+    "titleRu": "Цепочка правила апострофа и словообразования: Türk → Türkçe → Türkçeleş → Türkçeleştir → Türkçeleştirme → Türkçeleştirmenin",
+    "root": "Türk",
+    "rootMeaningUz": "turk (atoqli ot negizi)",
+    "rootMeaningRu": "турок / тюрк (основа имени собственного)",
+    "harmonyType": "2-way + 4-way + benzeşme (k→ç, ş→t) + kesme işareti kuralı",
+    "chain": [
+      {
+        "suffix": "-çe",
+        "surfaceForm": "Türkçe",
+        "triggerVowel": "ü (ince) + k (sert ünsüz) → -çe (yapım eki)",
+        "ruleNoteUz": "Jarangsiz «k» dan keyin «-ce» jarangsizlashib «-çe» bo‘ladi; so‘z yasovchi qo‘shimcha bo‘lgani uchun apostrof QO‘YILMAYDI.",
+        "ruleNoteRu": "После глухой «k» суффикс «-ce» оглушается в «-çe»; поскольку это словообразовательный суффикс, апостроф НЕ ставится.",
+        "meaningUz": "turk tili",
+        "meaningRu": "турецкий язык"
+      },
+      {
+        "suffix": "-leş",
+        "surfaceForm": "Türkçeleş",
+        "triggerVowel": "e (ince) → -leş (yapım eki)",
+        "ruleNoteUz": "Ingichka «e» dan keyin «-leş» qo‘shilib «turkchaga moslashmoq» fe’lini yasaydi.",
+        "ruleNoteRu": "После мягкой «e» суффикс «-leş» образует глагол «отюречиваться / осваиваться в турецком языке».",
+        "meaningUz": "turkchalashmoq",
+        "meaningRu": "осваиваться в турецком языке"
+      },
+      {
+        "suffix": "-tir",
+        "surfaceForm": "Türkçeleştir",
+        "triggerVowel": "e (ince) + ş (sert ünsüz) → -tir (ettirgen)",
+        "ruleNoteUz": "Jarangsiz «ş» dan keyin orttirma «-dir» jarangsizlashib «-tir» ga aylanadi: «turkchalashtirmoq».",
+        "ruleNoteRu": "После глухой «ş» каузатив оглушается в «-tir»: «переводить / адаптировать на турецкий».",
+        "meaningUz": "turkchalashtirmoq",
+        "meaningRu": "адаптировать на турецкий язык"
+      },
+      {
+        "suffix": "-me",
+        "surfaceForm": "Türkçeleştirme",
+        "triggerVowel": "i (ince) → -me (isim-fiil)",
+        "ruleNoteUz": "Harakat nomi qo‘shimchasi «-me» qo‘shilib «turkchalashtirish» atamasini hosil qiladi.",
+        "ruleNoteRu": "Отглагольный аффикс «-me» образует существительное «адаптация на турецкий».",
+        "meaningUz": "turkchalashtirish",
+        "meaningRu": "адаптация на турецкий"
+      },
+      {
+        "suffix": "-nin",
+        "surfaceForm": "Türkçeleştirmenin",
+        "triggerVowel": "e (ünlüyle biten yapım ekli özel ad) → kesme işaretsiz -nin!",
+        "ruleNoteUz": "TDK oltin qoidasi: atoqli otga bir marta so‘z yasovchi qo‘shimcha (-çe va b.) qo‘shildimi, undan keyingi barcha kelishik va egalik qo‘shimchalari ham apostrofsiz («kesme işareti» siz) qo‘shib yoziladi!",
+        "ruleNoteRu": "Золотое правило TDK: если к имени собственному присоединён хотя бы один словообразовательный суффикс, все последующие падежные и притяжательные аффиксы также пишутся слитно без апострофа!",
+        "meaningUz": "turkchalashtirishning",
+        "meaningRu": "адаптации на турецкий (род. п.)"
+      }
+    ],
+    "challengePromptUz": "TDK Yazım Kılavuzu bo‘yicha bosh harfli qisqartma hamda so‘z yasovchi qo‘shimchali atoqli otga qo‘shimcha qo‘shilgan qaysi juftlik to‘liq to‘g‘ri yozilgan?",
+    "challengePromptRu": "В какой паре по правилам TDK Yazım Kılavuzu безошибочно написаны аффиксы при прописной аббревиатуре и имени собственном со словообразовательным суффиксом?",
+    "challengeStem": "___ yayımladığı son kılavuz, ___ inceliklerini ayrıntılı biçimde açıklamaktadır.",
+    "challengeOptions": [
+      "TDK'nın ... Türkçe'nin",
+      "TDK'nin ... Türkçenin",
+      "TDK'nın ... Türkçenin",
+      "TDK'nin ... Türkçe'nin"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "«K» harfi turk alifbosida «ke» deb o‘qilgani uchun «TDK'nin» to‘g‘ri; «Türkçe» esa «-çe» so‘z yasovchi qo‘shimchasini olgani uchun «Türkçenin» apostrofsiz yoziladi.",
+    "explanationRu": "Буква «K» читается «ke», поэтому верно «TDK'nin»; слово «Türkçe» содержит словообразовательный суффикс «-çe», поэтому «Türkçenin» пишется без апострофа."
+  },
+  "speaking": {
+    "scenario": "Huquqiy yoki ilmiy tahririyat kengashida TDK imlo va tinish belgilari tuzatishlarini asoslab berish",
+    "scenarioRu": "Аргументация орфографических и пунктуационных правок по нормам TDK на заседании редакции",
+    "targetPhrase": "TDK'nin güncel yazım kılavuzu uyarınca sıra dışı ve art arda öbekleri ayrı, olağanüstü ve hâlbuki sözcükleri bitişik yazılır; ayrıca ilmî ve askerî gibi nispet eki taşıyan sıfatlarda düzeltme işareti korunur.",
+    "pronunciationGuide": "[te-de-ke-NİN gün-CEL ya-zım kı-la-vu-zu u-ya-rın-ca sı-RA dı-şı ve ART ar-da ö-bek-le-ri ay-RI · o-la-an-üs-TÜ ve HA:L-bu-ki söz-cük-le-ri bi-ti-ŞİK ya-zı-lır · il-Mİ: ve as-ke-Rİ: gi-bi nis-PET e-ki ta-şı-yan sı-fat-lar-da dü-zelt-ME i-şa:-re-ti ko-ru-nur]",
+    "meaningUz": "TDKning dolzarb imlo qo‘llanmasiga muvofiq «sıra dışı» va «art arda» birikmalari ajratib, «olağanüstü» va «hâlbuki» so‘zlari esa qo‘shib yoziladi; shuningdek, «ilmî» va «askerî» kabi nisbat qo‘shimchasini olgan sifatlarda sirkumfleks belgisi saqlanadi.",
+    "meaningRu": "Согласно актуальному справочнику TDK сочетания «sıra dışı» и «art arda» пишутся раздельно, слова «olağanüstü» и «hâlbuki» — слитно; кроме того, в прилагательных с аффиксом относительности «ilmî» и «askerî» сохраняется циркумфлекс.",
+    "roleplayPromptTr": "Yayın kurulu toplantısındayız. Bir yazar «TDK'nın kurallarına göre düzeltme işareti artık kalktı, dolayısıyla askeri ve ilmi yazabiliriz; ayrıca sıradışı ve art-arda biçimleri de sorun çıkarmaz» diye itiraz ediyor. Editör olarak bu iddiayı TDK ölçütleriyle nazikçe ve somut örneklerle nasıl düzeltirsiniz?",
+    "roleplayPromptUz": "Tahririyat kengashi yig‘ilishidamiz. Bir muallif «TDK qoidalariga ko‘ra sirkumfleks allaqachon bekor qilingan, shuning uchun askeri va ilmi deb yozishimiz mumkin; bundan tashqari sıradışı va art-arda ham muammo tug‘dirmaydi» deb e’tiroz bildiryapti. Muharrir sifatida bu da’voni TDK mezonlari va aniq misollar bilan muloyimlikda qanday tuzatasiz?",
+    "roleplayPromptRu": "Мы на заседании редколлегии. Автор возражает: «Циркумфлекс давно отменён, поэтому можно писать askeri и ilmi, а sıradışı и art-arda тоже не проблема». Как редактор, вежливо и аргументированно исправьте это утверждение со ссылкой на правила и примеры TDK.",
+    "modelReplies": [
+      "Katkınız için teşekkür ederim; ancak yazım birliğini korumak adına TDK'nin güncel kılavuzundaki birkaç kesin kuralı anımsatmak isterim. Öncelikle kısaltmanın doğru okunuşu «TDK'nin» biçimindedir. İkinci olarak, düzeltme işareti kesinlikle kaldırılmamıştır: Nispet eki taşıyan «askerî» ve «ilmî» sıfatları ile «hâl-hal» ve «hâlâ-hala» gibi anlamı değişen sözcüklerde hâlâ zorunludur. Son olarak, «dış» sözcüğüyle kurulan «sıra dışı» ve ikileme olan «art arda» hiçbir noktalama işareti konmadan ayrı yazılır.",
+      "Bu yaygın yanılgıyı açıklığa kavuşturmak yayın kalitemiz açısından çok önemli. Düzeltme işareti yalnızca estetik bir tercih değil, «ilmi» (onun ilmi) ile «ilmî» (bilimsel) arasındaki anlam farkını koruyan temel bir ayıraçtır. Aynı şekilde «kâtip, mahkûm, rüzgâr» gibi sözcüklerde ince okunuşu gösterir. Birleşik yapılarda ise «olağanüstü» ve «birtakım» bitişik yazılırken «sıra dışı, yurt dışı» ve tüm ikilemeler («art arda») TDK gereği daima ayrı bırakılır."
+    ],
+    "tipsUz": [
+      "Bosh harfli qisqartmani og‘zaki talaffuzda «te-de-ka-nın» emas, balki aniq «te-de-ke-nin» deb ayting — bu C1 darajadagi savodli turk nutqining muhim belgisidir.",
+      "«İlmî, millî, askerî, dinî» so‘zlarida oxirgi «î» tovushini biroz cho‘zibroq, «kâtip, rüzgâr, mahkûm, sükût» so‘zlarida esa oldingi «k / g» undoshlarini yumshoq talaffuz qiling."
+    ],
+    "tipsRu": [
+      "В устной речи произносите аббревиатуру чётко как «те-де-ке-нин» («TDK'nin»), а не «те-де-ка-нын» — это яркий маркер грамотной турецкой речи уровня C1.",
+      "В словах «ilmî, millî, askerî, dinî» слегка продлевайте конечное «î», а в словах «kâtip, rüzgâr, mahkûm, sükût» произносите согласные «k» и «g» мягко."
+    ]
+  },
+  "reading": {
+    "title": "Resmî ve Akademik Metinlerde Yazım Birliği: TDK Kılavuzu Işığında Birleşik Sözcükler, Noktalama ve Düzeltme İşareti",
+    "titleRu": "Единообразие орфографии в официальных и научных текстах: сложные слова, пунктуация и циркумфлекс по справочнику TDK",
+    "passageTr": "Hukuk metinleri, yönetmelikler ve hakemli akademik dergiler için yazım birliği yalnızca biçimsel bir süs değil, yorum güvenliğinin temel koşuludur. Bir kanun maddesinde eksik bırakılan tek bir noktalı virgül, yanlış yere konulan bir kesme işareti veya ihmal edilen bir düzeltme işareti, metnin hukuki ve bilimsel anlamını kökten değiştirebilir. Bu nedenle Türkçede yetkin yazarlık düzeyine ulaşan her araştırmacı, Türk Dil Kurumunun güncel yazım kılavuzunu masa başı başvuru kaynağı olarak benimser ve sezgiye değil, tutarlı kurallara dayanarak yazar.\n\nİleri düzey metinlerde en sık karşılaşılan yazım yanlışı kümesi, birleşik sözcüklerde bitişik yazım ile ayrı yazım sınırının karıştırılmasıdır. TDK ölçütleri aslında son derece sistemlidir: Yardımcı eylemlerle kurulan yapılarda ünlü düşmesi veya ünsüz türemesi meydana geliyorsa sözcükler «sabretmek, keşfetmek, hissetmek, reddetmek» örneklerindeki gibi bitişik yazılır; ses olayı yoksa «fark etmek, terk etmek, kabul etmek» gibi ayrı bırakılır. İsim tamlaması ya da sıfat öbeği görünümündeki birleşik adlarda ise bileşenlerin anlam kayması yaşayıp yaşamadığına bakılır. Somut bir mekân bildirmeyen «olağanüstü» ve «gerçeküstü» sıfatları bitişik yazılırken «iç, dış, sıra» sözcükleriyle kurulan «sıra dışı, olağan dışı, yurt dışı» öbekleri daima ayrı yazılır. Benzer biçimde, «bazı» anlamını taşıyan belgisiz «birtakım» sıfatı bitişik; sayı belirten «bir takım elbise» öbeği ise ayrıdır. Tüm ikilemeler —«art arda, yan yana, el ele»— hiçbir virgül veya kısa çizgi eklenmeden ayrı yazılır ve ilk sözcükte ünsüz yumuşaması yapılmaz. Kalıplaşmış bağlaç grubunda ise SOMBAHÇEMİ olarak bilinen «sanki, oysaki, mademki, belki, hâlbuki, çünkü, meğerki, illaki» sözcükleri bitişik yazılır; buna karşılık bu ezber kısaltmasındaki «a» ve «e» harfleri yalnızca okuma kolaylığı sağladığından «eğer ki» ayrı yazılmaya devam eder.\n\nNoktalama işaretleri de uzun akademik cümlelerin mantıksal iskeletini kurar. Ögeleri arasında zaten virgül bulunan türleri veya sıralı cümleleri ayırmada noktalı virgül vazgeçilmezdir; oysa bağlaçlardan önce veya sonra ve tek şart ekinden sonra virgül konması açık bir kural ihlalidir. İki nokta açıklama ve örneklerin kapısını açarken doğrudan alıntılarda atlanan bölümler üç nokta ile gösterilir. Ek bilgiler için yay ayraç kullanılır; ancak doğrudan bir alıntı içine araştırmacının sonradan eklediği açıklayıcı sözcükler veya ayraç içinde dış ayraç gerektiren yapılar mutlaka köşeli ayraç içine alınır. Tırnak içindeki bir cümlede yeniden öne çıkarılan ifade tek tırnak ile belirtilir; dil bilgisinde ek varyantlarını göstermede eğik çizgi, satır başındaki konuşmalarda uzun çizgi, ara sözler ile «Ankara-İstanbul» gibi aralık ifadelerinde ise kısa çizgi tercih edilir. Kesme işareti ise yalnızca yalın özel adların çekim ekleri ile büyük harfli kısaltmalarda kullanılır; kısaltma ekinde son harfin okunuşu esas alındığından «TDK'nin» doğrudur fakat yapım eki almış «Türkçenin» ve kurum adı olan «Türk Dil Kurumunun» biçimleri kesme işareti olmadan yazılır.\n\nSon olarak, kamuoyunda zaman zaman «kaldırıldığı» öne sürülen düzeltme işareti, TDK tarafından üç açık işlevle hâlâ zorunlu tutulmaktadır. Birincisi, yazılışları bir olduğu hâlde anlamları ayrı sözcükleri ayırmaktır: «âlem» (evren) ile «alem» (bayrak, nişan), «âşık» (sevdaya düşmüş kişi veya halk ozanı) ile «aşık» (eklem kemiği), «hâl» (durum, dil bilgisinde durum eki) ile «hal» (toptancı pazarı) ve «hâlâ» (henüz) ile «hala» (babanın kız kardeşi) bu işlevin en çarpıcı örnekleridir. İkincisi, Arapça ve Farsçadan geçen «kâinat, kâtip, rüzgâr, tezgâh, yadigâr, dergâh, mahkûm, sükût» gibi sözcüklerdeki ince «g, k, l» seslerini göstermektir. Üçüncüsü ise iyelik veya belirtme ekiyle karışmasını engellemek üzere «millî, dinî, ilmî, askerî» sıfatlarındaki nispet ekini işaretlemektir. Kısacası, noktalama ve imla kurallarına hâkimiyet, düşüncenin berraklığını koruyan en güçlü akademik disiplindir.",
+    "question": {
+      "id": "q_tr_c1_13_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Matndagi TDK mezonlariga ko‘ra quyidagi qo‘shma so‘z va juft so‘z guruhlaridan qaysi biri to‘liq to‘g‘ri yozilgan?",
+      "textRu": "Какая группа сложных и парных слов написана полностью в соответствии с критериями TDK, изложенными в тексте?",
+      "options": [
+        "sabretmek, olağanüstü, birtakım (bazı), sıra dışı, yurt dışı, art arda, hâlbuki",
+        "sabr etmek, olağan üstü, bir takım (bazı), sıradışı, yurtdışı, art-arda, halbu ki",
+        "hissetmek, gerçek üstü, birtakım (bazı), olağandışı, ard arda, illa ki, eğerki",
+        "keşf etmek, olağanüstü, sıra dışı, yurt dışı, yan-yana, oysa ki, meğerki"
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variantdagi barcha 7 so‘z TDK me’yoriga 100% mos: `sabretmek` (ünlü düşmesi -> bitişik), `olağanüstü` (mavhum -üstü -> bitişik), `birtakım` (bazı -> bitişik), `sıra dışı` va `yurt dışı` (dış -> ayrı), `art arda` (ikileme, yumshashsiz va chiziqchasiz -> ayrı), `hâlbuki` (SOMBAHÇEMİ -> bitişik).",
+      "explanationRu": "В первом варианте все 7 слов на 100% соответствуют TDK: sabretmek, olağanüstü, birtakım, sıra dışı, yurt dışı, art arda, hâlbuki.",
+      "explanations": [
+        "To‘g‘ri! Barcha 7 ta birlik TDK Yazım Kılavuzu qoidalariga to‘liq mos.",
+        "Bu variantda barcha 7 so‘z qoidaga zid yozilgan (`sabr etmek`, `sıradışı`, `art-arda`, `halbu ki` va b.).",
+        "`gerçek üstü`, `olağandışı`, `ard arda`, `illa ki` va `eğerki` — barchasi TDK bo‘yicha imlo xatosi.",
+        "`keşf etmek`, `yan-yana` va `oysa ki` TDK qoidalarini buzadi."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_c1_13_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnga ko‘ra tinish belgilari va apostrof («kesme işareti») qo‘llanishiga oid qaysi hukm TDK qoidalariga TO‘LIQ mos keladi?",
+        "textRu": "Какое утверждение о пунктуации и апострофе («kesme işareti») полностью соответствует правилам TDK из текста?",
+        "options": [
+          "To‘g‘ridan-to‘g‘ri iqtibos ichida tadqiqotchi qo‘shgan izoh so‘zlar kvadrat qavs («köşeli ayraç») ichiga olinadi; so‘z yasovchi qo‘shimcha olgan «Türkçenin» va muassasa nomi «Türk Dil Kurumunun» apostrofsiz yoziladi",
+          "Bog‘lovchilardan oldin va bitta shart qo‘shimchasidan keyin albatta vergul qo‘yiladi; dialog boshida esa doim qisqa chiziqcha ishlatiladi",
+          "Qo‘shtirnoq ichidagi takroriy iqtibos ko‘p nuqta bilan ajratiladi; «TDK'nın» esa bosh harfli qisqartma bo‘lgani uchun qalin unli bilan yoziladi",
+          "Ichida vergul bo‘lmagan har qanday sodda gapda barcha uyushiq bo‘laklar faqat nuqtali vergul bilan ajratilishi shart"
+        ],
+        "correctIndex": 0,
+        "explanation": "Matnning 3-xatboshisida to‘g‘ridan-to‘g‘ri iqtibos ichidagi izoh so‘zlar `köşeli ayraç` ichiga olinishi, `Türkçenin` va `Türk Dil Kurumunun` esa `kesme işareti` siz yozilishi aniq ko‘rsatilgan.",
+        "explanationRu": "В третьем абзаце указано: пояснительные вставки исследователя внутри прямой цитаты берутся в квадратные скобки («köşeli ayraç»), а «Türkçenin» и «Türk Dil Kurumunun» пишутся без апострофа.",
+        "explanations": [
+          "To‘g‘ri! Har ikki qoida matndagi TDK mezonlariga to‘liq mos.",
+          "Bog‘lovchi va bitta shart qo‘shimchasidan keyin vergul qo‘yish qoida buzilishi; dialog boshida esa qisqa emas, `uzun çizgi` ishlatiladi.",
+          "Qo‘shtirnoq ichidagi ikkinchi iqtibos `tek tırnak` bilan olinadi; qisqartma esa `TDK'nin` tarzida yoziladi.",
+          "Nuqtali vergul ichida allaqachon vergul bo‘lgan guruhlar yoki uyushgan gaplarni ajratish uchun qo‘llanadi."
+        ]
+      },
+      {
+        "id": "q_tr_c1_13_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Matnga ko‘ra «kâtip, rüzgâr, mahkûm, sükût» so‘zlarida sirkumfleks («düzeltme işareti») qaysi rasmiy TDK vazifasini bajaradi?",
+        "textRu": "Какую из трёх официальных функций TDK выполняет циркумфлекс в словах «kâtip, rüzgâr, mahkûm, sükût» согласно тексту?",
+        "options": [
+          "Arab va fors tillaridan o‘zlashgan bu so‘zlarda «g, k, l» undoshlarining yumshoq (ingichka) talaffuz qilinishini ko‘rsatish",
+          "Uchinchi shaxs egalik qo‘shimchasidan arabcha nisbat qo‘shimchasini (-î) farqlash",
+          "So‘zlarning ko‘makchi fe’l bilan qo‘shib yozilishini ta’minlash",
+          "Juft so‘zlarda undosh yumshashining oldini olish"
+        ],
+        "correctIndex": 0,
+        "explanation": "4-xatboshida sirkumfleksning 2-vazifasi sifatida arab-fors o‘zlashmalaridagi («kâinat, kâtip, rüzgâr, tezgâh, yadigâr, dergâh, mahkûm, sükût») yumshoq «g, k, l» tovushlarini ko‘rsatish keltirilgan.",
+        "explanationRu": "В четвёртом абзаце указана вторая функция циркумфлекса — обозначение мягкого произношения «g, k, l» в заимствованиях вроде «kâinat, kâtip, rüzgâr, mahkûm, sükût».",
+        "explanations": [
+          "To‘g‘ri! Bu so‘zlarda `â` va `û` oldingi `k` yoki `g` undoshining yumshoq o‘qilishini bildiradi.",
+          "Nisbat `-î` vazifasi «millî, dinî, ilmî, askerî» sifatlariga tegishli.",
+          "Ko‘makchi fe’llar bilan qo‘shib yozish `ünlü düşmesi / ünsüz türemesi` qoidasiga bog‘liq.",
+          "Juft so‘zlar (`art arda`) alohida `ikileme` qoidasiga bo‘ysunadi."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_c1_13_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "hard",
+      "text": "TDK imlosiga to‘liq mos C1 gapini hosil qilish uchun quyidagi qismlarni to‘g‘ri tartibda joylashtiring («Barcha juft so‘zlar alohida yoziladi; holbuki favqulodda holatlarda ayrim qo‘shma sifatlar qo‘shib yoziladi»):",
+      "textRu": "Расставьте фрагменты в правильном порядке, чтобы получить предложение уровня C1 с безупречной орфографией TDK:",
+      "orderedTokens": [
+        "Türkçede art arda gibi tüm ikilemeler ayrı yazılır;",
+        "hâlbuki",
+        "olağanüstü durumları anlatan",
+        "birtakım birleşik sıfatlar",
+        "TDK'nin kuralınca bitişik yazılır"
+      ],
+      "acceptedAnswers": [
+        "Türkçede art arda gibi tüm ikilemeler ayrı yazılır; hâlbuki olağanüstü durumları anlatan birtakım birleşik sıfatlar TDK'nin kuralınca bitişik yazılır.",
+        "Türkçede art arda gibi tüm ikilemeler ayrı yazılır; hâlbuki olağanüstü durumları anlatan birtakım birleşik sıfatlar TDK'nin kuralınca bitişik yazılır"
+      ],
+      "explanation": "Gapda `noktalı virgül (;)`, SOMBAHÇEMİ `hâlbuki`, `ikileme` (`art arda`), mavhum `-üstü` (`olağanüstü`), gumon `birtakım` va `TDK'nin` qoidalari to‘liq jamlangan.",
+      "explanationRu": "Предложение объединяет точку с запятой (;), союз `hâlbuki`, парное слово `art arda`, слитные `olağanüstü` и `birtakım`, а также корректную форму `TDK'nin`.",
+      "wrongFeedback": "Avval nuqtali vergul bilan tugagan birinchi qismni, so‘ng «hâlbuki» bog‘lovchisini, keyin aniqlovchi («olağanüstü durumları anlatan»), ega («birtakım birleşik sıfatlar») va oxirida kesimni («TDK'nin kuralınca bitişik yazılır») joylashtiring.",
+      "wrongFeedbackRu": "Сначала поставьте первую часть с точкой с запятой, затем «hâlbuki», определение («olağanüstü durumları anlatan»), подлежащее («birtakım birleşik sıfatlar») и в конце сказуемое."
+    },
+    "freePrompt": {
+      "id": "q_tr_c1_13_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 200,
+      "text": "Siz ilmiy-huquqiy jurnal tahririyatining bosh korrektorisiz. Jurnalga topshirilgan bir maqolada quyidagi imlo va tinish belgilari xatolari topildi: «TDK'nın», «Türkçe'nin», «sıradışı», «yurtdışı», «art-arda», «olağan üstü», «halbu ki», «askeri ve ilmi raporlar», «hala çözülmedi», iqtibos ichidagi muharrir izohi uchun oddiy qavs va ikki guruhli uzun jumlada nuqtali vergul o‘rniga faqat vergul. Tahririyat kengashi uchun kamida 200 so‘zlik rasmiy turkcha imlo tahriri hisoboti («Editörlük ve Yazım Birliği Denetim Raporu») yozib, har bir xatoni TDK qoidasi bilan asoslab tuzating.",
+      "textRu": "Вы главный корректор редакции научно-правового журнала. В поступившей статье обнаружены ошибки: «TDK'nın», «Türkçe'nin», «sıradışı», «yurtdışı», «art-arda», «olağan üstü», «halbu ki», «askeri ve ilmi raporlar», «hala çözülmedi», круглые скобки вместо квадратных для пояснения редактора в цитате и отсутствие точки с запятой в сложном перечислении. Напишите для редколлегии официальный редакторский отчёт («Editörlük ve Yazım Birliği Denetim Raporu») на турецком языке (минимум 200 слов), аргументированно исправив каждую ошибку по правилам TDK.",
+      "contextSnippet": "Hisobot tuzilmasi: 1) Maqsad va TDK me’yori (TDK'nin yazım kılavuzu, yazım birliği) → 2) Qo‘shma so‘zlar, ikileme va SOMBAHÇEMİ tuzatishlari → 3) Sirkumfleks (düzeltme işareti) va tinish belgilari (noktalı virgül, köşeli ayraç, kesme işareti) tahlili.",
+      "sampleResponse": "Sayın Yayın Kurulu Üyeleri, gelecek sayımızda yayımlanması planlanan araştırma makalesi, TDK'nin güncel yazım kılavuzu doğrultusunda kapsamlı bir yazım birliği denetiminden geçirilmiştir. Metnin bilimsel içeriği güçlü olmakla birlikte, baskı öncesinde mutlaka giderilmesi gereken birtakım yazım yanlışları ve noktalama aksaklıkları saptanmıştır.\n\nİlk grupta birleşik sözcükler, ikilemeler ve kalıplaşmış bağlaçlar yer almaktadır. Taslakta «sıradışı» ve «yurtdışı» sözcükleri bitişik yazılmıştır; oysa «dış» sözcüğüyle kurulan yapılar daima ayrı yazıldığından doğruları «sıra dışı» ve «yurt dışı» biçimindedir. Benzer biçimde, «art-arda» ikilemesindeki kısa çizgi kaldırılmış ve ifade «art arda» olarak düzeltilmiştir; buna karşılık somut bir mekân bildirmeyen «olağan üstü» öbeği «olağanüstü», SOMBAHÇEMİ grubundaki «halbu ki» bağlacı ise «hâlbuki» şeklinde bitişik hâle getirilmiştir.\n\nİkinci grupta kısaltmalar, kesme işareti ve düzeltme işareti denetlenmiştir. Büyük harfli kısaltmada son harfin okunuşu esas alındığından «TDK'nın» ifadesi «TDK'nin» olarak değiştirilmiş; yapım eki almış özel ad olan «Türkçe'nin» sözcüğündeki gereksiz kesme işareti kaldırılarak «Türkçenin» yazımı benimsenmiştir. Ayrıca nispet eki taşıyan «askeri» ve «ilmi» sıfatları anlam karışıklığını önlemek için «askerî» ve «ilmî» biçiminde düzeltilmiş; «henüz» anlamındaki «hala» zarfı ise «hâlâ» olarak yenilenmiştir.\n\nSon olarak noktalama tutarlılığı sağlanmıştır: İçinde virgüller bulunan iki ayrı değerlendirme grubu noktalı virgül ile ayrılmış; doğrudan alıntı içinde editörün eklediği açıklayıcı sözcükler ise yay ayraç yerine köşeli ayraç içine alınmıştır. Buna ek olarak, tırnak içinde yeniden vurgulanan terimler tek tırnakla belirtilmiş ve satır başındaki konuşma örnekleri kısa çizgi yerine uzun çizgiyle düzenlenmiştir. Bu kapsamlı düzenlemelerin ardından makalenin yazım birliği bakımından yayına hazır hâle geldiğini saygıyla arz ederim.",
+      "rubricCriteria": [
+        {
+          "id": "c1_13_w_c1",
+          "labelUz": "Kamida 200 ta turkcha so‘z va rasmiy tahririyat hisoboti (editörlük raporu) uslubi hamda mantiqiy bo‘limlar",
+          "labelRu": "Минимум 200 турецких слов, выдержанный стиль официального редакторского отчёта и чёткая структура"
+        },
+        {
+          "id": "c1_13_w_c2",
+          "labelUz": "Barcha qo‘shma so‘z, ikileme va SOMBAHÇEMİ xatolari («sıra dışı», «yurt dışı», «art arda», «olağanüstü», «hâlbuki») TDK qoidasi bilan aniq tuzatilgan",
+          "labelRu": "Все ошибки в сложных словах, парных словах и SOMBAHÇEMİ («sıra dışı», «yurt dışı», «art arda», «olağanüstü», «hâlbuki») точно исправлены с опорой на TDK"
+        },
+        {
+          "id": "c1_13_w_c3",
+          "labelUz": "Apostrof («TDK'nin», «Türkçenin») va sirkumfleks («askerî», «ilmî», «hâlâ») qoidalari xatosiz tushuntirilgan",
+          "labelRu": "Безошибочно разъяснены правила апострофа («TDK'nin», «Türkçenin») и циркумфлекса («askerî», «ilmî», «hâlâ»)"
+        },
+        {
+          "id": "c1_13_w_c4",
+          "labelUz": "Hisobot matnining o‘zida ham «noktalı virgül», «köşeli ayraç» va «düzeltme işareti» amalda TDK me’yoriga muvofiq qo‘llangan",
+          "labelRu": "В самом тексте отчёта точка с запятой, квадратные скобки и циркумфлекс применены в строгом соответствии с нормами TDK"
+        }
+      ],
+      "explanation": "Namunaviy tahrir hisoboti 230 dan ortiq so‘zdan iborat bo‘lib, topshiriqdagi barcha imlo va tinish belgilari xatolarini TDK mezonlari asosida aniq va izchil tuzatib bergan.",
+      "explanationRu": "Образец отчёта объёмом свыше 230 слов последовательно и аргументированно исправляет все орфографические и пунктуационные ошибки задания по правилам TDK."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_c1_13_trap",
+      "skillDomain": "writing",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "Quyidagi turkcha jumlada o‘zbek imlo odatlari va noto‘g‘ri TDK talqini tufayli beshta imlo xatosi («TDK'nın», «art-arda», «sıradışı», «Türkçe'nin», «halâ») uchraydi. Barcha xatolari to‘liq tuzatilgan yagona to‘g‘ri variantni tanlang:",
+      "textRu": "В следующем турецком предложении допущено пять орфографических ошибок («TDK'nın», «art-arda», «sıradışı», «Türkçe'nin», «halâ»). Выберите единственный вариант, в котором исправлены все пять ошибок:",
+      "sentenceWithError": "TDK'nın yeni kılavuzuna göre art-arda sıralanan sıradışı örnekler Türkçe'nin yapısında halâ tartışılıyor.",
+      "options": [
+        "TDK'nin yeni kılavuzuna göre art arda sıralanan sıra dışı örnekler Türkçenin yapısında hâlâ tartışılıyor.",
+        "TDK'nın yeni kılavuzuna göre art arda sıralanan sıra dışı örnekler Türkçenin yapısında hâlâ tartışılıyor.",
+        "TDK'nin yeni kılavuzuna göre ard arda sıralanan sıradışı örnekler Türkçenin yapısında hala tartışılıyor.",
+        "TDK'nin yeni kılavuzuna göre art arda sıralanan sıra dışı örnekler Türkçe'nin yapısında halâ tartışılıyor."
+      ],
+      "correctIndex": 0,
+      "explanation": "Beshta tuzatish: 1) «TDK'nin» («ke» o‘qilishi); 2) «art arda» (ikileme — ajratib, chiziqchasiz va yumshashsiz); 3) «sıra dışı» (dış -> ajratib); 4) «Türkçenin» (yapım eki bor -> apostrofsiz); 5) «hâlâ» (ikkala «a» ustida sirkumfleks!).",
+      "explanationRu": "Пять исправлений: 1) «TDK'nin» (от чтения «ke»); 2) «art arda» (раздельно, без дефиса и без озвончения); 3) «sıra dışı» (раздельно); 4) «Türkçenin» (без апострофа); 5) «hâlâ» (циркумфлекс над обеими «a»).",
+      "explanations": [
+        "To‘g‘ri! Barcha 5 ta TDK imlo qoidasi benuqson bajarilgan.",
+        "«TDK'nın» noto‘g‘ri — «K» harfi «ke» deb o‘qilgani uchun «TDK'nin» bo‘lishi kerak.",
+        "«ard arda» (yumshash xato), «sıradışı» (qo‘shib yozish xato) va «hala» (amma!) xatolari qolgan.",
+        "«Türkçe'nin» da apostrof ortiqcha, «halâ» da esa birinchi «a» ustida ham sirkumfleks bo‘lishi shart («hâlâ»)."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_c1_13_001",
+      "lemma": "düzeltme işareti",
+      "pos": "tamlama",
+      "uz": "sirkumfleks belgisi (^: â, î, û — TDK rasmiy atamasi)",
+      "ru": "циркумфлекс, знак смягчения и долготы (^)",
+      "exampleTr": "Türk Dil Kurumunun kurallarına göre düzeltme işareti yazılışları bir, anlamları ayrı sözcükleri ayırt etmek için kullanılır.",
+      "exampleUz": "Turk tili jamiyati qoidalariga ko‘ra sirkumfleks belgisi yozilishi bir xil, ma’nosi farqli so‘zlarni ajratish uchun qo‘llanadi.",
+      "exampleRu": "По правилам Турецкого лингвистического общества циркумфлекс используется для различения одинаково пишущихся, но разных по значению слов.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_002",
+      "lemma": "noktalı virgül",
+      "pos": "tamlama",
+      "uz": "nuqtali vergul (;)",
+      "ru": "точка с запятой (;)",
+      "exampleTr": "İçinde virgüller bulunan tür veya takımları birbirinden ayırmak gerektiğinde cümlede noktalı virgül kullanılır.",
+      "exampleUz": "Ichida vergullar qatnashgan tur yoki guruhlarni bir-biridan ajratish zarur bo‘lganda gapda nuqtali vergul ishlatiladi.",
+      "exampleRu": "Когда требуется разделить группы однородных членов, внутри которых уже стоят запятые, в предложении ставится точка с запятой.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_003",
+      "lemma": "kısa çizgi",
+      "pos": "tamlama",
+      "uz": "chiziqcha, defis / qisqa tire (-)",
+      "ru": "дефис, короткое тире (-)",
+      "exampleTr": "Ara sözlerin iki yanında, hece bölünmelerinde ve arasında anlamı veren Ankara-İstanbul gibi yapılarda kısa çizgi konur.",
+      "exampleUz": "Kiritma iboralar ikki tomonida, bo‘g‘in ko‘chirishda va «orasida» ma’nosini beruvchi Ankara-İstanbul kabi juftliklarda chiziqcha qo‘yiladi.",
+      "exampleRu": "Дефис ставится по обе стороны вводных конструкций, при переносе по слогам и в парах со значением «между», например Ankara-İstanbul.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_004",
+      "lemma": "uzun çizgi",
+      "pos": "tamlama",
+      "uz": "uzun tire, suhbat chizig‘i (—)",
+      "ru": "длинное тире (знак прямой речи)",
+      "exampleTr": "Yazıda satır başına alınan konuşmaları göstermek için kullanılan uzun çizgi, konuşma çizgisi adıyla da bilinir.",
+      "exampleUz": "Yozuvda yangi qatordan boshlanadigan dialoglarni ko‘rsatish uchun ishlatiladigan uzun tire suhbat chizig‘i deb ham ataladi.",
+      "exampleRu": "Длинное тире, обозначающее реплики с новой строки на письме, также известно как знак прямой речи.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_005",
+      "lemma": "kesme işareti",
+      "pos": "tamlama",
+      "uz": "ajratish apostrofi (')",
+      "ru": "апостроф (отделяющий окончания от имён собственных)",
+      "exampleTr": "Özel adlara getirilen yapım eklerinden sonra kesme işareti konmaz; bu nedenle Türkçenin ve Ankaralılar biçimleri bitişik yazılır.",
+      "exampleUz": "Atoqli otlarga qo‘shiladigan so‘z yasovchi qo‘shimchalardan keyin apostrof qo‘yilmaydi; shu bois «Türkçenin» va «Ankaralılar» qo‘shib yoziladi.",
+      "exampleRu": "После словообразовательных суффиксов при именах собственных апостроф не ставится, поэтому формы Türkçenin и Ankaralılar пишутся слитно.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_006",
+      "lemma": "iki nokta",
+      "pos": "tamlama",
+      "uz": "ikki nuqta (:)",
+      "ru": "двоеточие (:)",
+      "exampleTr": "Kendisiyle ilgili örnek verilecek veya açıklama yapılacak cümlenin sonuna iki nokta konur; ardından tam cümle gelirse büyük harfle başlanır.",
+      "exampleUz": "Misol keltiriladigan yoki izoh beriladigan gap oxiriga ikki nuqta qo‘yiladi; undan keyin to‘liq gap kelsa, bosh harf bilan yoziladi.",
+      "exampleRu": "В конце предложения перед примерами или пояснением ставится двоеточие; если далее следует полное предложение, оно начинается с заглавной буквы.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_007",
+      "lemma": "üç nokta",
+      "pos": "tamlama",
+      "uz": "ko‘p nuqta (...)",
+      "ru": "многоточие (...)",
+      "exampleTr": "Alıntılarda başta, ortada veya sonda alınmayan sözcük ya da bölümlerin yerine üç nokta yerleştirilir.",
+      "exampleUz": "Iqtiboslarda boshida, o‘rtasida yoki oxirida tushirib qoldirilgan so‘z va qismlar o‘rniga ko‘p nuqta qo‘yiladi.",
+      "exampleRu": "В цитатах на месте пропущенных в начале, середине или конце слов и фрагментов ставится многоточие.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_008",
+      "lemma": "yay ayraç",
+      "pos": "tamlama",
+      "uz": "oddiy qavs ( () )",
+      "ru": "круглые скобки ()",
+      "exampleTr": "Cümledeki anlamı tamamlayan ek bilgiler ve yabancı terimlerin okunuşu ya da karşılığı yay ayraç içinde gösterilir.",
+      "exampleUz": "Gapdagi ma’noni to‘ldiruvchi qo‘shimcha ma’lumotlar va xorijiy atamalarning muqobili oddiy qavs ichida beriladi.",
+      "exampleRu": "Дополнительные пояснения к предложению, а также чтение или эквиваленты иностранных терминов заключаются в круглые скобки.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_009",
+      "lemma": "köşeli ayraç",
+      "pos": "tamlama",
+      "uz": "kvadrat qavs ( [] )",
+      "ru": "квадратные скобки []",
+      "exampleTr": "Doğrudan alıntı içinde araştırmacının eklediği açıklayıcı sözcükler veya ayraç içinde ayraç gerektiğinde köşeli ayraç kullanılır.",
+      "exampleUz": "To‘g‘ridan-to‘g‘ri iqtibos ichida tadqiqotchi qo‘shgan izoh so‘zlar yoki qavs ichida qavs kerak bo‘lganda kvadrat qavs ishlatiladi.",
+      "exampleRu": "Пояснительные вставки исследователя внутри прямой цитаты и внешние скобки вокруг круглых оформляются квадратными скобками.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_010",
+      "lemma": "eğik çizgi",
+      "pos": "tamlama",
+      "uz": "qiya chiziq (/)",
+      "ru": "косая черта, слэш (/)",
+      "exampleTr": "Dil bilgisinde eklerin farklı biçimlerini göstermek ve yan yana yazılan dizeleri ayırmak için eğik çizgi kullanılır.",
+      "exampleUz": "Grammatikada qo‘shimchalarning turli variantlarini ko‘rsatish va yonma-yon yozilgan misralarni ajratish uchun qiya chiziq qo‘llanadi.",
+      "exampleRu": "В грамматике для обозначения вариантов аффиксов, а также для разделения стихотворных строк в подбор используется косая черта.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_011",
+      "lemma": "virgül",
+      "pos": "isim",
+      "uz": "vergul (,)",
+      "ru": "запятая (,)",
+      "exampleTr": "TDK kuralları uyarınca bağlaçlardan önce veya sonra ve şart ekinden sonra cümlede virgül kullanılmaz.",
+      "exampleUz": "TDK qoidalariga ko‘ra bog‘lovchilardan oldin yoki keyin hamda shart qo‘shimchasidan so‘ng gapda vergul qo‘yilmaydi.",
+      "exampleRu": "Согласно правилам TDK запятая не ставится ни до, ни после союзов, а также после условного аффикса.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_012",
+      "lemma": "tek tırnak",
+      "pos": "tamlama",
+      "uz": "bittalik qo‘shtirnoq ('...')",
+      "ru": "одинарные кавычки",
+      "exampleTr": "Tırnak içinde verilen bir cümlenin içinde yeniden tırnağa alınması gereken bir söz bulunduğunda tek tırnak işareti tercih edilir.",
+      "exampleUz": "Qo‘shtirnoq ichidagi gapda yana qo‘shtirnoqqa olinishi kerak bo‘lgan so‘z uchrasa, bittalik qo‘shtirnoq qo‘llanadi.",
+      "exampleRu": "Когда внутри фразы, уже заключённой в кавычки, требуется выделить ещё одно выражение, используют одинарные кавычки.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_013",
+      "lemma": "birleşik sözcük",
+      "pos": "tamlama",
+      "uz": "qo‘shma so‘z",
+      "ru": "сложное слово",
+      "exampleTr": "Bir birleşik sözcük, bileşenlerinden en az biri anlam kaymasına uğradığında veya ses olayı gerçekleştiğinde bitişik yazılır.",
+      "exampleUz": "Qo‘shma so‘z tarkibiy qismlaridan kamida biri ma’no ko‘chishiga uchraganda yoki fonetik hodisa yuz berganda qo‘shib yoziladi.",
+      "exampleRu": "Сложное слово пишется слитно, если хотя бы один из его компонентов утратил прямое значение или произошло фонетическое изменение.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_014",
+      "lemma": "bitişik yazım",
+      "pos": "tamlama",
+      "uz": "qo‘shib yozish",
+      "ru": "слитное написание",
+      "exampleTr": "Akademik metinlerde olağanüstü, birtakım ve hâlbuki gibi sözcüklerde bitişik yazım kuralına özenle uyulmalıdır.",
+      "exampleUz": "Akademik matnlarda «olağanüstü», «birtakım» va «hâlbuki» kabi so‘zlarda qo‘shib yozish qoidasiga qat’iy amal qilinishi kerak.",
+      "exampleRu": "В академических текстах необходимо строго соблюдать правило слитного написания для слов вроде olağanüstü, birtakım и hâlbuki.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_015",
+      "lemma": "ayrı yazım",
+      "pos": "tamlama",
+      "uz": "ajratib yozish",
+      "ru": "раздельное написание",
+      "exampleTr": "Sıra dışı, yurt dışı, art arda ve pek çok örneklerinde olduğu gibi TDK ayrı yazım ilkesini açık biçimde belirlemiştir.",
+      "exampleUz": "«Sıra dışı», «yurt dışı», «art arda» va «pek çok» misollarida bo‘lgani kabi TDK ajratib yozish tamoyilini aniq belgilab qo‘ygan.",
+      "exampleRu": "В таких примерах, как sıra dışı, yurt dışı, art arda и pek çok, TDK однозначно закрепило принцип раздельного написания.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_016",
+      "lemma": "yazım kılavuzu",
+      "pos": "tamlama",
+      "uz": "imlo qo‘llanmasi (TDK Yazım Kılavuzu)",
+      "ru": "орфографический справочник",
+      "exampleTr": "Tereddüt edilen birleşik sözcüklerin güncel biçimini denetlemek için her editör masasında TDK'nin yazım kılavuzu bulunur.",
+      "exampleUz": "Shubha tug‘diradigan qo‘shma so‘zlarning dolzarb shaklini tekshirish uchun har bir muharrir stolida TDKning imlo qo‘llanmasi turadi.",
+      "exampleRu": "Чтобы сверять актуальное написание сомнительных сложных слов, у каждого редактора под рукой находится орфографический справочник TDK.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_017",
+      "lemma": "yazım yanlışı",
+      "pos": "tamlama",
+      "uz": "imlo xatosi",
+      "ru": "орфографическая ошибка",
+      "exampleTr": "Bağlaç olan ki sözcüğünün yanlışlıkla bitişik yazılması, resmî metinlerde en sık rastlanan yazım yanlışı türlerinden biridir.",
+      "exampleUz": "Bog‘lovchi ki ning xatolik bilan qo‘shib yozilishi rasmiy matnlarda eng ko‘p uchraydigan imlo xatolaridan biridir.",
+      "exampleRu": "Ошибочное слитное написание союза ki — один из самых распространённых видов орфографических ошибок в официальных текстах.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_018",
+      "lemma": "yazım birliği",
+      "pos": "tamlama",
+      "uz": "imlo birligi (yagona imlo me’yori)",
+      "ru": "единообразие орфографии",
+      "exampleTr": "Çok yazarlı bir derleme kitapta terimlerin tüm bölümlerde aynı biçimde geçmesi için sıkı bir yazım birliği sağlanmalıdır.",
+      "exampleUz": "Ko‘p muallifli to‘plam kitobda atamalar barcha bo‘limlarda bir xil shaklda kelishi uchun qat’iy imlo birligi ta’minlanishi zarur.",
+      "exampleRu": "В коллективной монографии необходимо обеспечить строгое единообразие орфографии, чтобы термины во всех главах писались одинаково.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_019",
+      "lemma": "ünlü düşmesi",
+      "pos": "tamlama",
+      "uz": "unli tushishi (masalan: kayıp + olmak -> kaybolmak)",
+      "ru": "выпадение гласного",
+      "exampleTr": "Yardımcı eylemle kurulan birleşik fiillerde ünlü düşmesi görüldüğünde sözcükler sabretmek ve keşfetmek gibi bitişik yazılır.",
+      "exampleUz": "Ko‘makchi fe’l bilan yasalgan qo‘shma fe’llarda unli tushishi kuzatilganda so‘zlar «sabretmek» va «keşfetmek» kabi qo‘shib yoziladi.",
+      "exampleRu": "Если в составных глаголах со вспомогательным глаголом происходит выпадение гласного, они пишутся слитно, как sabretmek и keşfetmek.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_020",
+      "lemma": "ünsüz türemesi",
+      "pos": "tamlama",
+      "uz": "undosh orttirilishi (masalan: his + etmek -> hissetmek)",
+      "ru": "удвоение (появление) согласного",
+      "exampleTr": "Hissetmek, reddetmek ve affetmek örneklerindeki ünsüz türemesi bu birleşik eylemlerin bitişik yazılmasını zorunlu kılar.",
+      "exampleUz": "Hissetmek, reddetmek va affetmek misollaridagi undosh orttirilishi bu qo‘shma fe’llarning qo‘shib yozilishini shart qilib qo‘yadi.",
+      "exampleRu": "Удвоение согласного в глаголах hissetmek, reddetmek и affetmek делает их слитное написание обязательным.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_021",
+      "lemma": "anlam kayması",
+      "pos": "tamlama",
+      "uz": "ma’no ko‘chishi (qo‘shma so‘zni biriktiruvchi asosiy omil)",
+      "ru": "сдвиг значения, переосмысление",
+      "exampleTr": "Bileşenlerin ikisi de gerçek anlamını yitirip anlam kayması yaşadığında ortaya çıkan birleşik adlar her zaman bitişik yazılır.",
+      "exampleUz": "Har ikki qism asl ma’nosini yo‘qotib ma’no ko‘chishiga uchraganda hosil bo‘ladigan qo‘shma otlar doim qo‘shib yoziladi.",
+      "exampleRu": "Когда оба компонента утрачивают прямое значение вследствие сдвига значения, образованные сложные существительные всегда пишутся слитно.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_022",
+      "lemma": "ikileme",
+      "pos": "isim",
+      "uz": "juft/takroriy so‘z (TDK bo‘yicha doim ajratib, tinish belgisiz yoziladi)",
+      "ru": "парное слово, редупликация",
+      "exampleTr": "Türkçede yan yana, el ele ve yavaş yavaş gibi her ikileme ayrı yazılır; iki sözcük arasına virgül veya kısa çizgi konmaz.",
+      "exampleUz": "Turk tilida «yan yana», «el ele» va «yavaş yavaş» kabi barcha juft so‘zlar ajratib yoziladi; orasiga vergul yoki chiziqcha qo‘yilmaydi.",
+      "exampleRu": "В турецком языке любые парные слова вроде yan yana, el ele и yavaş yavaş пишутся раздельно, без запятой и дефиса между ними.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_023",
+      "lemma": "nispet eki",
+      "pos": "tamlama",
+      "uz": "nisbat qo‘shimchasi (-î: millî, dinî, ilmî, askerî)",
+      "ru": "аффикс относительности (-î арабского происхождения)",
+      "exampleTr": "Belirtme durum eki ile karışmasını önlemek için Arapça kökenli nispet eki taşıyan sözcüklerde düzeltme işareti kullanılır.",
+      "exampleUz": "Tushum kelishigi qo‘shimchasi bilan chalkashmasligi uchun arabcha nisbat qo‘shimchasini olgan so‘zlarda sirkumfleks qo‘llanadi.",
+      "exampleRu": "Чтобы избежать смешения с винительным падежом, в словах с арабским аффиксом относительности -î ставится циркумфлекс.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_024",
+      "lemma": "kısaltma",
+      "pos": "isim",
+      "uz": "qisqartma, abbreviatura",
+      "ru": "аббревиатура, сокращение",
+      "exampleTr": "Büyük harfli bir kısaltma ek aldığında son harfin okunuşu esas alınır; bu kural gereği TDK'nin yazılışı doğrudur.",
+      "exampleUz": "Bosh harfli qisqartmaga qo‘shimcha qo‘shilganda oxirgi harfning o‘qilishi asos olinadi; shu qoidaga ko‘ra TDK'nin yozilishi to‘g‘ridir.",
+      "exampleRu": "При присоединении аффикса к прописной аббревиатуре опираются на чтение последней буквы; по этому правилу верно написание TDK'nin.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_025",
+      "lemma": "hâlbuki",
+      "pos": "bağlaç",
+      "uz": "holbuki, vaholanki (SOMBAHÇEMİ: qo‘shib va sirkumfleks bilan yoziladi!)",
+      "ru": "тогда как, между тем как (слитное написание с -ki)",
+      "exampleTr": "İlk bakışta iki değişken arasında güçlü bir bağ olduğu sanıldı; hâlbuki ayrıntılı kontrol bunun sahte korelasyon olduğunu gösterdi.",
+      "exampleUz": "Bir qarashda ikki o‘zgaruvchi orasida kuchli bog‘liqlik bor deb o‘ylandi; holbuki batafsil tekshiruv bu soxta korrelyatsiya ekanini ko‘rsatdi.",
+      "exampleRu": "На первый взгляд казалось, что между переменными есть сильная связь; между тем как детальная проверка выявила ложную корреляцию.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_026",
+      "lemma": "illaki",
+      "pos": "zarf",
+      "uz": "albatta, shubhasiz (SOMBAHÇEMİ: doim qo‘shib yoziladi!)",
+      "ru": "обязательно, непременно (слитное написание с -ki)",
+      "exampleTr": "Kalıplaşmış yazım kuralı gereği SOMBAHÇEMİ grubundaki illaki sözcüğü bağlaç işlevinde de daima bitişik yazılır.",
+      "exampleUz": "Barqarorlashgan imlo qoidasiga ko‘ra SOMBAHÇEMİ guruhidagi illaki so‘zi bog‘lovchi vazifasida ham doim qo‘shib yoziladi.",
+      "exampleRu": "По закреплённому орфографическому правилу слово illaki из мнемоники SOMBAHÇEMİ всегда пишется слитно.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_027",
+      "lemma": "oysa",
+      "pos": "bağlaç",
+      "uz": "vaholanki, aslida esa",
+      "ru": "однако, между тем как, а на деле",
+      "exampleTr": "Metindeki kısaltmalar tutarlı sanılıyordu; oysa son okumada üç ayrı yazım biçiminin bir arada kullanıldığı görüldü.",
+      "exampleUz": "Matndagi qisqartmalar izchil deb hisoblanayotgan edi; vaholanki yakuniy tekshiruvda uch xil yozilish shakli aralashib ketgani ko‘rindi.",
+      "exampleRu": "Считалось, что сокращения в тексте единообразны; между тем при финальной вычитке обнаружились три разных варианта написания.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_028",
+      "lemma": "âlem",
+      "pos": "isim",
+      "uz": "olam, dunyo (alem = bayroq/belgi bilan farqlanadi)",
+      "ru": "мир, вселенная (в отличие от alem — знамя, навершие)",
+      "exampleTr": "Bilim âlemi, yeni yayımlanan etimoloji sözlüğündeki kapsamlı arşiv taramasını büyük bir ilgiyle karşıladı.",
+      "exampleUz": "Ilm olami yangi chop etilgan etimologiya lug‘atidagi keng qamrovli arxiv tadqiqotini katta qiziqish bilan qarshi oldi.",
+      "exampleRu": "Научный мир с большим интересом встретил масштабную архивную работу в новом этимологическом словаре.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_029",
+      "lemma": "âşık",
+      "pos": "isim",
+      "uz": "oshiq; xalq shoiri (aşık = oshiq suyagi bilan farqlanadi)",
+      "ru": "влюблённый; ашик, народный поэт-сказитель (в отличие от aşık — бабка, кость)",
+      "exampleTr": "Anadolu sözlü kültürünü inceleyen makale, on yedinci yüzyıl âşık edebiyatının dil özelliklerine geniş yer ayırmaktadır.",
+      "exampleUz": "Anadolu og‘zaki madaniyatini o‘rganuvchi maqola o‘n yettinchi asr oshiq adabiyotining til xususiyatlariga keng o‘rin ajratadi.",
+      "exampleRu": "Статья об устной культуре Анатолии уделяет большое внимание языковым особенностям ашикской литературы семнадцатого века.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_030",
+      "lemma": "hâl",
+      "pos": "isim",
+      "uz": "holat, vaziyat; kelishik (hal = ulgurji meva-sabzavot bozori bilan farqlanadi)",
+      "ru": "состояние, положение; падеж (в отличие от hal — оптовый рынок)",
+      "exampleTr": "İsim çekimindeki hâl ekleri incelenirken düzeltme işareti kullanılmazsa sözcük pazar yeri anlamına gelen hal ile karışır.",
+      "exampleUz": "Ot turlanishidagi kelishik qo‘shimchalari o‘rganilayotganda sirkumfleks qo‘yilmasa, so‘z ulgurji bozor ma’nosidagi hal bilan chalkashadi.",
+      "exampleRu": "При изучении падежных аффиксов без циркумфлекса слово hâl (падеж, состояние) смешивается со словом hal (оптовый рынок).",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_031",
+      "lemma": "hâlâ",
+      "pos": "zarf",
+      "uz": "hanuz, haligacha (hala = amma bilan farqlanadi)",
+      "ru": "всё ещё, до сих пор (в отличие от hala — тётя по отцу)",
+      "exampleTr": "Üzerinden onlarca yıl geçmesine karşın bu kuramsal tartışma sosyal bilimler literatüründe hâlâ güncelliğini korumaktadır.",
+      "exampleUz": "Oradan o‘nlab yillar o‘tishiga qaramay bu nazariy munozara ijtimoiy fanlar adabiyotida hanuz dolzarbligini saqlab kelmoqda.",
+      "exampleRu": "Несмотря на прошедшие десятилетия, эта теоретическая дискуссия до сих пор сохраняет актуальность в литературе по социальным наукам.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_032",
+      "lemma": "kâinat",
+      "pos": "isim",
+      "uz": "koinot, borliq (yumshoq k dan keyin â yoziladi)",
+      "ru": "вселенная, космос, мироздание",
+      "exampleTr": "Klasik bilim tarihi metinlerinde kâinat sözcüğü ince k sesi nedeniyle mutlaka düzeltme işaretiyle yazılır.",
+      "exampleUz": "Mumtoz fan tarixi matnlarida «kâinat» so‘zi yumshoq k tovushi sababli albatta sirkumfleks bilan yoziladi.",
+      "exampleRu": "В текстах по классической истории науки слово kâinat обязательно пишется с циркумфлексом из-за мягкого произношения согласного k.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_033",
+      "lemma": "kâtip",
+      "pos": "isim",
+      "uz": "kotib, mirzo (yumshoq k dan keyin â yoziladi)",
+      "ru": "секретарь, писец, делопроизводитель",
+      "exampleTr": "Osmanlı arşiv belgelerini çözümleyen tarihçiler, farklı yüzyıllardaki kâtip notlarından dönem ekonomisine dair ipuçları çıkarır.",
+      "exampleUz": "Usmonli arxiv hujjatlarini o‘rganuvchi tarixchilar turli asrlardagi kotib qaydlaridan davr iqtisodiyoti haqida ma’lumotlar oladilar.",
+      "exampleRu": "Историки, расшифровывающие османские архивы, извлекают сведения об экономике эпохи из пометок писцов разных веков.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_034",
+      "lemma": "rüzgâr",
+      "pos": "isim",
+      "uz": "shamol (yumshoq g dan keyin â yoziladi)",
+      "ru": "ветер",
+      "exampleTr": "İklim raporlarında rüzgâr koridorlarının korunması, kent içi hava kalitesini iyileştiren temel etkenlerden biri olarak gösterilir.",
+      "exampleUz": "Iqlim hisobotlarida shamol yo‘laklarini saqlab qolish shahar ichidagi havo sifatini yaxshilovchi asosiy omillardan biri sifatida ko‘rsatiladi.",
+      "exampleRu": "В климатических отчётах сохранение ветровых коридоров указывается как один из главных факторов улучшения качества городского воздуха.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_035",
+      "lemma": "tezgâh",
+      "pos": "isim",
+      "uz": "dastgoh, peshtaxta (yumshoq g dan keyin â yoziladi)",
+      "ru": "станок, верстак, прилавок",
+      "exampleTr": "Geleneksel dokuma atölyelerindeki ahşap tezgâh kültürü, somut olmayan kültürel miras projeleri kapsamında belgelenmektedir.",
+      "exampleUz": "An’anaviy to‘quv ustaxonalaridagi yog‘och dastgoh madaniyati nomoddiy madaniy meros loyihalari doirasida hujjatlashtirilmoqda.",
+      "exampleRu": "Культура деревянных ткацких станков в традиционных мастерских документируется в рамках проектов по нематериальному наследию.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_036",
+      "lemma": "yadigâr",
+      "pos": "isim",
+      "uz": "yodgorlik, avloddan qolgan esdalik (yumshoq g dan keyin â yoziladi)",
+      "ru": "реликвия, памятное наследие",
+      "exampleTr": "Tarihî kütüphanedeki el yazmaları, farklı coğrafyaların ortak ilim geleneğinden kalan kıymetli bir yadigâr niteliğindedir.",
+      "exampleUz": "Tarixiy kutubxonadagi qo‘lyozmalar turli o‘lkalarning umumiy ilm an’anasidan qolgan qimmatli yodgorlik maqomidadir.",
+      "exampleRu": "Рукописи в исторической библиотеке представляют собой ценную реликвию общей научной традиции разных регионов.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_037",
+      "lemma": "dergâh",
+      "pos": "isim",
+      "uz": "dargoh, madaniy-ma’rifiy maskan (yumshoq g dan keyin â yoziladi)",
+      "ru": "обитель, культурно-духовный центр (дергях)",
+      "exampleTr": "Kent tarihi monografisi, on dokuzuncu yüzyılda sosyal dayanışma merkezi işlevi gören dergâh yapılarını mimari açıdan inceliyor.",
+      "exampleUz": "Shahar tarixi monografiyasi o‘n to‘qqizinchi asrda ijtimoiy hamjihatlik markazi bo‘lgan dargoh binolarini me’moriy jihatdan o‘rganadi.",
+      "exampleRu": "Монография по истории города изучает с архитектурной точки зрения здания дергяхов, служившие центрами солидарности в девятнадцатом веке.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_038",
+      "lemma": "mahkûm",
+      "pos": "isim",
+      "uz": "mahkum (yumshoq k dan keyin û yoziladi)",
+      "ru": "осуждённый, обречённый",
+      "exampleTr": "Özgün kaynaklara ulaşmayan ve eleştirel süzgeçten geçmeyen bir değerlendirme, yüzeysel kalmaya mahkûmdur.",
+      "exampleUz": "Asl manbalarga yetib bormagan va tanqidiy g‘alvirdan o‘tmagan baholash yuzaki bo‘lib qolishga mahkumdir.",
+      "exampleRu": "Оценка, не опирающаяся на первоисточники и не прошедшая критической проверки, обречена остаться поверхностной.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_039",
+      "lemma": "sükût",
+      "pos": "isim",
+      "uz": "sukut, jimlik (yumshoq k dan keyin û yoziladi)",
+      "ru": "тишина, безмолвие, молчание",
+      "exampleTr": "Oturumda yöneltilen zorlu metodolojik sorunun ardından salonda birkaç saniyelik derin bir sükût hâkim oldu.",
+      "exampleUz": "Majlisda berilgan murakkab metodologik savoldan keyin zalda bir necha soniyalik chuqur sukut hukm surdi.",
+      "exampleRu": "После сложного методологического вопроса на заседании в зале на несколько секунд воцарилось глубокое молчание.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_040",
+      "lemma": "millî",
+      "pos": "sıfat",
+      "uz": "milliy (nisbat î si bilan yoziladi)",
+      "ru": "национальный (с циркумфлексом î)",
+      "exampleTr": "Millî eğitim politikalarının uzun vadeli etkileri, bağımsız araştırma enstitüleri tarafından beş yıllık dönemlerle ölçülmektedir.",
+      "exampleUz": "Milliy ta’lim siyosatining uzoq muddatli ta’sirlari mustaqil tadqiqot institutlari tomonidan besh yillik davrlarda o‘lchanadi.",
+      "exampleRu": "Долгосрочные эффекты национальной образовательной политики измеряются независимыми институтами по пятилетним периодам.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_041",
+      "lemma": "dinî",
+      "pos": "sıfat",
+      "uz": "diniy (nisbat î si bilan yoziladi; dini = uning dini)",
+      "ru": "религиозный (в отличие от dini — его религия)",
+      "exampleTr": "Kültür tarihi dersinde dinî mimari ile sivil mimarinin kent merkezindeki mekânsal ilişkisi karşılaştırmalı biçimde incelendi.",
+      "exampleUz": "Madaniyat tarixi darsida diniy me’morchilik va fuqarolik me’morchiligining shahar markazidagi makoniy aloqasi qiyosiy o‘rganildi.",
+      "exampleRu": "На занятии по истории культуры сравнительно изучалась пространственная связь религиозной и гражданской архитектуры в центре города.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_042",
+      "lemma": "ilmî",
+      "pos": "sıfat",
+      "uz": "ilmiy (nisbat î si bilan yoziladi; ilmi = uning ilmi)",
+      "ru": "научный (в отличие от ilmi — его наука/знание)",
+      "exampleTr": "Tarihî metinlerde sıkça geçen ilmî sıfatı, iyelik eki almış ilmi sözcüğünden ayrılmak üzere düzeltme işaretiyle yazılır.",
+      "exampleUz": "Tarixiy matnlarda ko‘p uchraydigan «ilmî» sifati egalik qo‘shimchali «ilmi» so‘zidan ajratish uchun sirkumfleks bilan yoziladi.",
+      "exampleRu": "Часто встречающееся в текстах прилагательное ilmî пишется с циркумфлексом, чтобы отличать его от формы ilmi с аффиксом принадлежности.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_043",
+      "lemma": "askerî",
+      "pos": "sıfat",
+      "uz": "harbiy (nisbat î si bilan yoziladi; askeri = uning askari)",
+      "ru": "военный (в отличие от askeri — его солдат)",
+      "exampleTr": "Askerî arşivlerin araştırmacılara açılmasıyla birlikte bölgenin diplomatik tarihine ilişkin birçok yeni belge gün yüzüne çıktı.",
+      "exampleUz": "Harbiy arxivlar tadqiqotchilarga ochilishi bilan mintaqaning diplomatik tarixiga oid ko‘plab yangi hujjatlar yuzaga chiqdi.",
+      "exampleRu": "С открытием военных архивов для исследователей было выявлено множество новых документов по дипломатической истории региона.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_044",
+      "lemma": "sıra dışı",
+      "pos": "sıfat",
+      "uz": "g‘ayrioddiy, odatdan tashqari (TDK: dışı bilan yasalgan so‘zlar ajratib yoziladi!)",
+      "ru": "неординарный, выходящий за рамки обычного (раздельное написание)",
+      "exampleTr": "TDK kuralları gereği iç, dış ve sıra sözcükleriyle kurulan birleşik yapılar ayrı yazıldığı için sıra dışı biçimi doğrudur.",
+      "exampleUz": "TDK qoidalariga ko‘ra «iç», «dış» va «sıra» so‘zlari bilan tuzilgan birikmalar ajratib yozilgani bois «sıra dışı» shakli to‘g‘ridir.",
+      "exampleRu": "По правилам TDK сочетания со словами iç, dış и sıra пишутся раздельно, поэтому верна форма sıra dışı.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_045",
+      "lemma": "olağan dışı",
+      "pos": "sıfat",
+      "uz": "odatdan tashqari, favqulodda (TDK: ajratib yoziladi!)",
+      "ru": "необычный, нетипичный, экстраординарный (раздельное написание)",
+      "exampleTr": "İstatistik serisindeki olağan dışı sıçrama, ölçüm aracındaki kalibrasyon hatasından kaynaklanmış olabilir.",
+      "exampleUz": "Statistik qatordagi odatdan tashqari sakrash o‘lchov asbobidagi sozlash xatosidan kelib chiqqan bo‘lishi mumkin.",
+      "exampleRu": "Нетипичный скачок в статистическом ряду мог быть вызван ошибкой настройки измерительного прибора.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_046",
+      "lemma": "yurt dışı",
+      "pos": "isim",
+      "uz": "chet el, xorij (TDK: ajratib yoziladi!)",
+      "ru": "заграница, зарубежье (раздельное написание)",
+      "exampleTr": "Doktora sonrası yurt dışı araştırma bursları, genç akademisyenlerin uluslararası yayın ağlarına katılmasını hızlandırmaktadır.",
+      "exampleUz": "Doktoranturadan keyingi xorijiy tadqiqot stipendiyalari yosh olimlarning xalqaro nashr tarmoqlariga qo‘shilishini tezlashtirmoqda.",
+      "exampleRu": "Постдокторские зарубежные исследовательские гранты ускоряют интеграцию молодых учёных в международные публикационные сети.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_047",
+      "lemma": "olağanüstü",
+      "pos": "sıfat",
+      "uz": "favqulodda (TDK: mavhum ma’nodagi -üstü qo‘shib yoziladi!)",
+      "ru": "чрезвычайный, выдающийся (слитное написание)",
+      "exampleTr": "Somut bir yer bildirmeyen alt ve üst sözcükleri bitişik yazıldığı için olağanüstü sıfatı tek sözcük olarak kaleme alınır.",
+      "exampleUz": "Aniq jismoniy joy bildirmaydigan «alt» va «üst» so‘zlari qo‘shib yozilgani bois «olağanüstü» sifati bitta so‘z sifatida yoziladi.",
+      "exampleRu": "Поскольку слова alt и üst в отвлечённом значении пишутся слитно, прилагательное olağanüstü оформляется как одно слово.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_048",
+      "lemma": "gerçeküstü",
+      "pos": "sıfat",
+      "uz": "syurreal, voqelikdan ustun (TDK: qo‘shib yoziladi!)",
+      "ru": "сюрреалистический, сверхреальный (слитное написание)",
+      "exampleTr": "Modern edebiyat eleştirisi, yirminci yüzyıl romanındaki gerçeküstü imgelerin toplumsal travmayı nasıl yansıttığını irdeler.",
+      "exampleUz": "Zamonaviy adabiyot tanqidi yigirmanchi asr romanidagi syurreal obrazlar ijtimoiy jarohatni qanday aks ettirishini tahlil qiladi.",
+      "exampleRu": "Современная литературная критика исследует, как сюрреалистические образы в романе двадцатого века отражают социальную травму.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_049",
+      "lemma": "art arda",
+      "pos": "zarf",
+      "uz": "ketma-ket, birin-ketin (TDK: juft so‘z, doim ajratib yoziladi!)",
+      "ru": "подряд, один за другим (раздельное написание)",
+      "exampleTr": "İkileme kuralı uyarınca art arda ifadesi hem ayrı yazılır hem de ilk sözcükte ünsüz yumuşaması yapılmadan korunur.",
+      "exampleUz": "Juft so‘z qoidasiga ko‘ra art arda iborasi ham ajratib yoziladi, ham birinchi so‘zda undosh yumshashi qilinmasdan saqlanadi.",
+      "exampleRu": "По правилу парных слов выражение art arda пишется раздельно и без озвончения конечного согласного в первом слове.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_13_050",
+      "lemma": "birtakım",
+      "pos": "sıfat",
+      "uz": "ba’zi, ayrim (belgisiz sifat sifatida qo‘shib yoziladi; bir takım = bitta to‘plam)",
+      "ru": "некоторые, кое-какие (слитно в значении неопределённого прилагательного)",
+      "exampleTr": "Bazı anlamına gelen birtakım sıfatı bitişik yazılır; buna karşın sayı bildiren bir takım elbise öbeği ayrı yazılır.",
+      "exampleUz": "«Ba’zi» ma’nosidagi «birtakım» sifati qo‘shib yoziladi; aksincha, son bildiruvchi «bir takım elbise» birikmasi ajratib yoziladi.",
+      "exampleRu": "В значении «некоторые» слово birtakım пишется слитно, тогда как числительное с существительным bir takım elbise пишется раздельно.",
+      "topic": "TDK imlo nozikliklari: qo‘shma so‘zlar, SOMBAHÇEMİ, tire, nuqtali vergul va sirkumfleks (â, î, û)",
+      "cefrLevel": "C1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_c1_13_1",
+      "front": "Düzeltme işareti",
+      "ipa": "[dü-zelt-ME i-şa-re-ti]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Sirkumfleks belgisi (^: â, î, û — TDK rasmiy atamasi)",
+      "backRu": "Циркумфлекс, знак смягчения и долготы (^)",
+      "example": "Türk Dil Kurumunun kurallarına göre düzeltme işareti hem anlam ayrımı hem de ince okunuş ve nispet eki için kullanılır.",
+      "exampleUz": "Turk tili jamiyati qoidalariga ko‘ra sirkumfleks belgisi ham ma’no farqlash, ham yumshoq talaffuz va nisbat qo‘shimchasi uchun qo‘llanadi.",
+      "exampleRu": "По правилам TDK циркумфлекс применяется для различения значений, обозначения мягкого чтения и аффикса относительности."
+    },
+    {
+      "id": "fc_tr_c1_13_2",
+      "front": "Noktalı virgül",
+      "ipa": "[nok-ta-LI vir-gül]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Nuqtali vergul (;) — ichida vergul bor guruh va gaplarni ajratuvchi belgi",
+      "backRu": "Точка с запятой (;)",
+      "example": "İçinde zaten virgüller bulunan hüküm gruplarını birbirinden ayırmak gerektiğinde cümlede noktalı virgül kullanılır.",
+      "exampleUz": "Ichida allaqachon vergullar mavjud bo‘lgan hukm guruhlarini bir-biridan ajratish zarur bo‘lganda gapda nuqtali vergul ishlatiladi.",
+      "exampleRu": "Для разделения групп положений, внутри которых уже стоят запятые, в предложении используется точка с запятой."
+    },
+    {
+      "id": "fc_tr_c1_13_3",
+      "front": "Kesme işareti",
+      "ipa": "[kes-ME i-şa-re-ti]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Ajratish apostrofi (') — yasovchi qo‘shimchasiz atoqli ot va bosh harfli qisqartmalarda",
+      "backRu": "Апостроф (')",
+      "example": "Özel adlara gelen yapım eklerinden sonra kesme işareti konmaz; bu nedenle Türkçenin ve Ankaralılar bitişik yazılır.",
+      "exampleUz": "Atoqli otlarga qo‘shilgan so‘z yasovchi qo‘shimchalardan keyin apostrof qo‘yilmaydi; shu bois «Türkçenin» va «Ankaralılar» qo‘shib yoziladi.",
+      "exampleRu": "После словообразовательных суффиксов при именах собственных апостроф не ставится, поэтому Türkçenin и Ankaralılar пишутся слитно."
+    },
+    {
+      "id": "fc_tr_c1_13_4",
+      "front": "Nispet eki",
+      "ipa": "[nis-PET e-ki]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Arabcha nisbat qo‘shimchasi (-î: millî, dinî, ilmî, askerî)",
+      "backRu": "Аффикс относительности (-î)",
+      "example": "İyelik eki ile karışmasını önlemek için Arapça kökenli nispet eki taşıyan ilmî ve askerî sıfatları düzeltme işaretiyle yazılır.",
+      "exampleUz": "Egalik qo‘shimchasi bilan chalkashmasligi uchun arabcha nisbat qo‘shimchasini olgan «ilmî» va «askerî» sifatlari sirkumfleks bilan yoziladi.",
+      "exampleRu": "Чтобы избежать смешения с аффиксом принадлежности, прилагательные ilmî и askerî с аффиксом относительности пишутся с циркумфлексом."
+    },
+    {
+      "id": "fc_tr_c1_13_5",
+      "front": "Hâlbuki",
+      "ipa": "[HA:L-bu-ki]",
+      "partOfSpeech": "bağlaç",
+      "backUz": "Holbuki, vaholanki (SOMBAHÇEMİ: doim qo‘shib va sirkumfleks (â) bilan yoziladi)",
+      "backRu": "Тогда как, между тем как (слитно с -ki)",
+      "example": "İlk bakışta iki değişken arasında güçlü bir bağ sanıldı; hâlbuki ayrıntılı kontrol bunun sahte korelasyon olduğunu kanıtladı.",
+      "exampleUz": "Bir qarashda ikki o‘zgaruvchi orasida kuchli bog‘liqlik bor deb o‘ylandi; holbuki batafsil tekshiruv bu soxta korrelyatsiya ekanini isbotladi.",
+      "exampleRu": "На первый взгляд казалось, что между переменными сильная связь; между тем как детальная проверка доказала ложную корреляцию."
+    },
+    {
+      "id": "fc_tr_c1_13_6",
+      "front": "Sıra dışı",
+      "ipa": "[sı-RA dı-şı]",
+      "partOfSpeech": "sıfat",
+      "backUz": "G‘ayrioddiy, odatdan tashqari (TDK: dışı bilan doim ajratib yoziladi)",
+      "backRu": "Неординарный, выходящий за рамки обычного (раздельно)",
+      "example": "TDK kuralları gereği iç, dış ve sıra sözcükleriyle kurulan birleşik yapılar ayrı yazıldığı için sıra dışı biçimi doğrudur.",
+      "exampleUz": "TDK qoidalariga ko‘ra «iç», «dış» va «sıra» so‘zlari bilan yasalgan birikmalar ajratib yozilgani bois «sıra dışı» shakli to‘g‘ridir.",
+      "exampleRu": "По правилам TDK сочетания со словами iç, dış и sıra пишутся раздельно, поэтому верна форма sıra dışı."
+    },
+    {
+      "id": "fc_tr_c1_13_7",
+      "front": "Olağanüstü",
+      "ipa": "[o-la-an-üs-TÜ]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Favqulodda (TDK: mavhum ma’nodagi -üstü qo‘shib yoziladi)",
+      "backRu": "Чрезвычайный, выдающийся (слитно)",
+      "example": "Somut bir yer bildirmeyen alt ve üst sözcükleri bitişik yazıldığı için olağanüstü sıfatı tek sözcük olarak kaleme alınır.",
+      "exampleUz": "Aniq jismoniy joy bildirmaydigan «alt» va «üst» so‘zlari qo‘shib yozilgani sababli «olağanüstü» sifati bitta so‘z sifatida yoziladi.",
+      "exampleRu": "Поскольку alt и üst в отвлечённом значении пишутся слитно, прилагательное olağanüstü оформляется одним словом."
+    },
+    {
+      "id": "fc_tr_c1_13_8",
+      "front": "Birtakım",
+      "ipa": "[bir-ta-KIM]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Ba’zi, ayrim (gumon sifati qo‘shib; son bildiruvchi «bir takım» esa ajratib yoziladi)",
+      "backRu": "Некоторые, кое-какие (слитно в значении неопределённого прилагательного)",
+      "example": "Bazı anlamına gelen birtakım sıfatı bitişik yazılır; buna karşın sayı bildiren bir takım belge öbeği ayrı yazılır.",
+      "exampleUz": "«Ba’zi» ma’nosidagi «birtakım» sifati qo‘shib yoziladi; aksincha, son bildiruvchi «bir takım belge» birikmasi ajratib yoziladi.",
+      "exampleRu": "В значении «некоторые» слово birtakım пишется слитно, тогда как сочетание «bir takım belge» («один комплект документов») — раздельно."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_c1_13_m1",
+      "skillDomain": "writing",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Yazar: Doğrudan alıntı yaptığım bu kanun cümlesinin içine okuyucunun kolay anlaması için iki kelimelik kendi açıklamamı eklemek istiyorum, ayrıca içinde virgüller bulunan iki farklı hüküm grubunu ayırmam gerekiyor. Hangi noktalama işaretlerini kullanmalıyım?",
+        "Baş Editör: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Bosh muharrirning TDK tinish belgilari qoidalariga 100% mos javobini tanlang:",
+      "textRu": "Выберите ответ главного редактора, на 100% соответствующий правилам пунктуации TDK:",
+      "options": [
+        "Doğrudan alıntı içine sizin eklediğiniz açıklayıcı sözcükleri köşeli ayraç ([...]) içine alın; içinde zaten virgüller bulunan iki ayrı hüküm grubunu ise noktalı virgül (;) ile ayırın.",
+        "Alıntı içi açıklamanızı uzun çizgi (—) ile ayırın; hüküm grupları arasına ise yalnızca üç nokta (...) koyun.",
+        "Alıntı içi açıklamayı kesme işareti (') içine alın; virgüllü hüküm gruplarının arasına bağlaçtan sonra ikinci bir virgül ekleyin.",
+        "Her iki durumda da yalnızca eğik çizgi (/) kullanmanız TDK Yazım Kılavuzu açısından yeterlidir."
+      ],
+      "correctIndex": 0,
+      "explanation": "TDK qoidalariga ko‘ra bevosita iqtibos ichida muallif/muharrir qo‘shgan izoh `köşeli ayraç []` ichiga olinadi, ichida vergul mavjud bo‘lgan guruhlar esa `noktalı virgül (;)` bilan ajratiladi.",
+      "explanationRu": "По правилам TDK пояснительные вставки редактора в прямой цитате берутся в квадратные скобки (`köşeli ayraç`), а группы с внутренними запятыми разделяются точкой с запятой (`noktalı virgül`).",
+      "explanations": [
+        "To‘g‘ri! `köşeli ayraç []` ham, `noktalı virgül (;)` ham TDK qoidalariga aniq mos.",
+        "`uzun çizgi` yangi qatordagi dialoglar uchun, `üç nokta` esa iqtibosdagi tushirib qoldirilgan qismlar uchun qo‘llanadi.",
+        "`kesme işareti` iqtibos ichidagi izoh uchun emas; bog‘lovchidan keyin vergul qo‘yish esa xato.",
+        "`eğik çizgi` qo‘shimcha variantlari va yonma-yon yozilgan she’r misralari uchun ishlatiladi."
+      ]
+    },
+    {
+      "id": "q_tr_c1_13_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "medium",
+      "text": "TDK imlo va tinish belgilariga oid har bir atamani uning aniq qoidasi bilan juftlang:",
+      "textRu": "Сопоставьте каждый орфографический и пунктуационный термин TDK с его точным правилом:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "noktalı virgül",
+          "right": "Ichida allaqachon vergullar mavjud bo‘lgan guruhlar yoki uyushgan gaplarni ajratish belgisi (;)"
+        },
+        {
+          "id": "p2",
+          "left": "köşeli ayraç",
+          "right": "Bevosita iqtibos ichidagi tahrirchi izohi yoki oddiy qavs ustidan tashqi qavs qo‘yish belgisi ([])"
+        },
+        {
+          "id": "p3",
+          "left": "nispet eki",
+          "right": "Egalik qo‘shimchasidan farqlash uchun millî, dinî, ilmî, askerî so‘zlarida sirkumfleks bilan yoziladigan -î qo‘shimchasi"
+        },
+        {
+          "id": "p4",
+          "left": "ikileme",
+          "right": "Turk tilida doim ajratib, tinish belgisiz va undosh yumshashisiz yoziladigan juft so‘z (art arda, yan yana)"
+        }
+      ],
+      "explanation": "Har to‘rtala atama TDK Yazım Kılavuzu dagi rasmiy ta’rifiga aniq moslashtirildi.",
+      "explanationRu": "Все четыре термина точно соотнесены с их официальными определениями в справочнике TDK."
+    },
+    {
+      "id": "q_tr_c1_13_m3",
+      "skillDomain": "writing",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Quyidagi to‘rt gapdan QAYSI BIRIDA barcha so‘zlar va tinish belgilari TDK Yazım Kılavuzu me’yorlariga 100% muvofiq yozilgan?",
+      "textRu": "В каком из четырёх предложений все слова и знаки препинания на 100% соответствуют нормам TDK Yazım Kılavuzu?",
+      "options": [
+        "Yurt dışı arşivlerinden çıkan ilmî belgeler, Türk Dil Kurumunun yayımladığı kılavuza göre incelendi; hâlbuki birtakım olağan dışı kayıtlar hâlâ değerlendirme aşamasındadır.",
+        "Yurtdışı arşivlerinden çıkan ilmi belgeler, Türk Dil Kurumu'nun yayımladığı kılavuza göre incelendi; halbu ki bir takım olağandışı kayıtlar hala değerlendirme aşamasındadır.",
+        "Yurt dışı arşivlerinden çıkan ilmî belgeler, ve Türk Dil Kurumunun kılavuzuna göre art-arda incelendi; eğerki olağan üstü bir durum çıkarsa rapor yenilenecektir.",
+        "Yurt dışı arşivlerinden çıkan askerî ve dini belgeler, TDK'nın kılavuzuna göre keşf edildi; oysa ki kâtip notları sükut içinde saklanmıştı."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-gapda har bir unsur mukammal: `Yurt dışı` (ayrı), `ilmî` (nispet -î), `Türk Dil Kurumunun` (muassasa nomi -> apostrofsiz), `;` (noktalı virgül), `hâlbuki` (SOMBAHÇEMİ -> bitişik), `birtakım` (bazı -> bitişik), `olağan dışı` (ayrı), `hâlâ` (sirkumfleksli).",
+      "explanationRu": "В первом предложении безупречен каждый элемент: `Yurt dışı`, `ilmî`, `Türk Dil Kurumunun` (без апострофа), `;`, `hâlbuki`, `birtakım`, `olağan dışı`, `hâlâ`.",
+      "explanations": [
+        "To‘g‘ri! Barcha qo‘shma so‘zlar, apostrof, nuqtali vergul, SOMBAHÇEMİ va sirkumfleks me’yorlari 100% to‘g‘ri.",
+        "`Yurtdışı`, `ilmi`, `Türk Dil Kurumu'nun`, `halbu ki`, `olağandışı` va `hala` — barchasi TDK bo‘yicha xato.",
+        "`ve` bog‘lovchisidan oldin vergul qo‘yish, `art-arda`, `eğerki` va `olağan üstü` TDK qoidalariga zid.",
+        "`dini` (dinî bo‘lishi kerak), `TDK'nın` (TDK'nin), `keşf edildi` (keşfedildi), `oysa ki` (oysaki) va `sükut` (sükût) xatolari mavjud."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_c1_13_reinf",
+    "skillDomain": "writing",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: Sirkumfleks (`^`) tushirib qoldirilsa ma’nosi butunlay boshqa so‘zga aylanib ketadigan juftliklar qaysi qatorda aniq va to‘g‘ri izohlangan?",
+    "textRu": "Закрепление: в каком варианте точно разъяснены смысловые пары слов, значение которых полностью меняется без циркумфлекса (`^`)?",
+    "options": [
+      "«hâl» = holat/kelishik vs «hal» = ulgurji bozor; «hâlâ» = hanuz vs «hala» = amma; «askerî» = harbiy vs «askeri» = uning askari; «âlem» = olam vs «alem» = bayroq/belgi",
+      "«hâl» = ulgurji bozor vs «hal» = holat; «hâlâ» = xola vs «hala» = hanuz; «askerî» = uning askari vs «askeri» = harbiy",
+      "«âlem» = faqat olim kishi vs «alem» = koinot; «âşık» = oshiq suyagi vs «aşık» = xalq shoiri",
+      "«hâl» va «hal» hamda «hâlâ» va «hala» o‘rtasida ma’no farqi yo‘q, chunki TDK sirkumfleksni butunlay bekor qilgan"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sirkumfleks ma’no farqlovchi kuchli belgidir: `hâl` (holat/kelishik) ≠ `hal` (ulgurji bozor), `hâlâ` (hanuz) ≠ `hala` (amma), `askerî` (harbiy) ≠ `askeri` (uning askari), `âlem` (olam) ≠ `alem` (bayroq/qubba uchi).",
+    "explanationRu": "Циркумфлекс строго различает значения: `hâl` (состояние/падеж) ≠ `hal` (оптовый рынок), `hâlâ` (всё ещё) ≠ `hala` (тётя по отцу), `askerî` (военный) ≠ `askeri` (его солдат), `âlem` (мир) ≠ `alem` (знамя/навершие).",
+    "explanations": [
+      "To‘g‘ri! Barcha to‘rtala juftlikning ma’nosi aniq va xatosiz farqlangan.",
+      "Bu variantda barcha juftliklarning ma’nosi teskarisiga almashtirib qo‘yilgan.",
+      "«âşık» — oshiq / xalq shoiri, «aşık» esa oshiq suyagi; bu yerda ma’nolar almashib qolgan.",
+      "TDK sirkumfleksni hech qachon bekor qilmagan; bu keng tarqalgan noto‘g‘ri mish-mishdir."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "hala",
+      "turkishMeaningUz": "amma (otaning opasi yoki singlisi); sirkumfleksli «hâlâ» esa «hanuz, haligacha» degani",
+      "turkishMeaningRu": "тётя по отцу (сестра отца); а «hâlâ» с циркумфлексом означает «всё ещё, до сих пор»",
+      "uzbekLookalike": "xola",
+      "uzbekMeaning": "onaning opasi yoki singlisi (TR: teyze!)",
+      "exampleTr": "Babamın kız kardeşi olan halam emekli hukukçudur; ancak bu dava dosyası hâlâ kapanmadı."
+    },
+    {
+      "turkish": "hal",
+      "turkishMeaningUz": "ulgurji meva-sabzavot yoki baliq bozori (sirkumflekssiz!)",
+      "turkishMeaningRu": "оптовый плодоовощной или рыбный рынок (без циркумфлекса)",
+      "uzbekLookalike": "hol / holat",
+      "uzbekMeaning": "vaziyat, holat, ahvol (TR: sirkumfleksli «hâl» — olağan hâl, hâl ekleri)",
+      "exampleTr": "Sebze meyve hali sabah erken açılır; hukuk metnindeki olağan hâl kavramı ise mutlaka düzeltme işaretiyle yazılır."
+    }
+  ],
+  "coversAuditGaps": [
+    "TDK Yazım Kılavuzu C1 precision orthography: compound word solid vs separate rules (ünlü düşmesi, ünsüz türemesi, anlam kayması, sıra dışı / olağanüstü / yurt dışı / birtakım / art arda) and SOMBAHÇEMİ fossilized -ki forms",
+    "Advanced Turkish punctuation (noktalı virgül, kısa/uzun çizgi, köşeli ayraç, tek tırnak, kesme işareti on abbreviations vs derivational proper nouns) and all three official TDK functions of the circumflex (â, î, û)"
+  ],
+  "culturalNoteUz": "Turkiyada ko‘p yillardan beri «TDK şapkayı (düzeltme işaretini) kaldırdı» degan noto‘g‘ri mish-mish yuradi; aslida Türk Dil Kurumu bu belgini hech qachon bekor qilmagan! Akademik jurnallar, KPSS/ALES/TYS kabi rasmiy imtihonlar va Oliy sud (Yargıtay) qarorlarida «TDK'nin», «Türkçenin», «sıra dışı», «art arda» va «â, î, û» me’yorlariga amal qilish yuksak yozma madaniyat belgisi sanaladi.",
+  "culturalNoteRu": "В Турции много лет ходит ошибочный слух, будто TDK отменило «шапочку» (düzeltme işareti), однако на самом деле циркумфлекс никогда не отменялся. В академических журналах, на экзаменах TYS/ALES и в решениях судов соблюдение норм «TDK'nin», «Türkçenin», «sıra dışı», «art arda» и «â, î, û» служит признаком высокой письменной культуры.",
+  "reviewStatus": "published"
+}
