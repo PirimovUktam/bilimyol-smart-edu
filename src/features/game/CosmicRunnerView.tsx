@@ -342,7 +342,7 @@ export function CosmicRunnerView() {
   })();
 
   const messageForEvent = () => {
-    if (game.event === "star") return t("Yulduz olindi · +85", "Звезда собрана · +85");
+    if (game.event === "star") return t("Yulduz olindi · +5", "Звезда собрана · +5");
     if (game.event === "hit") return t("Asteroid tegdi", "Астероид задел вас");
     if (game.event === "barrier") return t("To‘siq urildi", "Столкновение с барьером");
     if (game.event === "planet") return t("Sayyora topildi · +120", "Планета найдена · +120");
