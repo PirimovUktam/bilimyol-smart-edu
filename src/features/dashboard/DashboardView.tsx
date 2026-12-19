@@ -14,8 +14,10 @@ import {
   Crown,
   Flame,
   FlaskConical,
+  Gamepad2,
   Languages,
   MessagesSquare,
+  Orbit,
   Play,
   Search,
   Sparkles,
@@ -46,6 +48,7 @@ import { Button } from '@/presentation/components/Button';
 import { WeeklyActivity } from '@/presentation/components/WeeklyActivity';
 
 interface DashboardViewProps {
+  onOpenGame: () => void;
   onContinueLesson: (lessonId: string) => void;
   onOpenRoadmap: () => void;
   onOpenKnowledgeMap?: () => void;
@@ -61,6 +64,7 @@ type CourseFilterTab = 'active' | 'recommended' | 'all';
 
 
 export function DashboardView({
+  onOpenGame,
   onContinueLesson,
   onOpenRoadmap,
   onOpenKnowledgeMap,
@@ -682,6 +686,43 @@ export function DashboardView({
                 <p className="text-xs text-rose-200">{t('dashboard.pathFailed')}</p>
               )}
             </div>
+          </section>
+
+          <section
+            aria-labelledby="game-card-heading"
+            className="fade-up relative isolate overflow-hidden rounded-2xl border border-indigo-300/15 bg-gradient-to-br from-[#252044] via-[#20294f] to-[#123c50] p-5 text-white shadow-lg shadow-indigo-950/10 sm:flex sm:items-center sm:justify-between sm:gap-6 sm:p-6"
+          >
+            <div aria-hidden="true" className="pointer-events-none absolute -top-20 -right-10 hidden size-56 rounded-full border border-cyan-100/10 sm:block">
+              <span className="absolute inset-5 rounded-full border border-violet-100/10" />
+              <Orbit className="absolute top-16 right-16 size-20 text-cyan-100/15" />
+            </div>
+            <div className="relative z-10 flex min-w-0 items-start gap-4">
+              <span className="grid size-12 shrink-0 place-items-center rounded-2xl border border-white/15 bg-white/10 text-cyan-100 shadow-inner shadow-white/5">
+                <Gamepad2 aria-hidden="true" className="size-6" />
+              </span>
+              <div className="min-w-0">
+                <p className="inline-flex items-center gap-1.5 text-xs font-bold text-cyan-100">
+                  <Sparkles aria-hidden="true" className="size-3.5" />{t('dashboard.gameEyebrow')}
+                </p>
+                <h2 id="game-card-heading" className="mt-1 font-display text-xl font-extrabold tracking-tight sm:text-2xl">
+                  {t('dashboard.game')}
+                </h2>
+                <p className="mt-1.5 max-w-xl text-sm leading-relaxed text-indigo-100/90">
+                  {t('dashboard.gameDescription')}
+                </p>
+                <span className="mt-3 inline-flex rounded-full border border-white/15 bg-white/5 px-3 py-1 text-xs font-semibold text-indigo-100">
+                  {t('dashboard.gameDiscoveries')}
+                </span>
+              </div>
+            </div>
+            <button
+              type="button"
+              onClick={onOpenGame}
+              className="relative z-10 mt-5 inline-flex min-h-12 w-full shrink-0 cursor-pointer items-center justify-center gap-2 rounded-xl bg-cyan-100 px-5 text-sm font-extrabold text-[#18223a] shadow-md shadow-black/15 transition-colors hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-cyan-100 sm:mt-0 sm:w-auto"
+            >
+              {t('dashboard.gameStart')}
+              <ArrowRight aria-hidden="true" className="size-4" />
+            </button>
           </section>
 
           {/* MENING KURSLARIM SECTION */}

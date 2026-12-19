@@ -178,6 +178,12 @@ export const uz = {
     recoverySent: "manzilida hisob mavjud bölsa, tiklaş havolasi poçtangizga keladi.",
   },
   dashboard: {
+    game: "Ziyo parvozi",
+    gameEyebrow: "BilimYo‘l mini-o‘yini",
+    gameDescription: "Raketani boshqaring va yulduzlar, sayyoralar hamda asteroidlar haqida 3 ta bilimni kashf eting.",
+    gameDiscoveries: "3 bekat · 3 bilim kashfiyoti",
+    gameStart: "Parvozni boshlash",
+    gameGuest: "Hisob ochmasdan sinab ko‘ring",
     courseSwitchFailed: "Fanni almaştirib bölmadi. Qayta urinib köring.",
     firstSubject: "Birinçi faningizni tanlang",
     foundation: "Boşlanğiç darsingiz",
@@ -847,7 +853,7 @@ export const uz = {
   common: {
     language: 'Interfeys tili', light: 'Yoruğ rejimni yoqiş', dark: 'Qoronği rejimni yoqiş',
     settings: 'Köriniş va til', close: 'Yopiş', loading: 'Yuklanmoqda…',
-    home: 'Boş sahifa', courses: 'Kurslar', path: 'Ta’lim yöli', tutor: 'Yölçi AI',
+    home: 'Boş sahifa', game: 'O‘yin', courses: 'Kurslar', path: 'Ta’lim yöli', tutor: 'Yölçi AI',
     progress: 'Natijalar', map: 'Yutuqlar va xarita', profile: 'Profil', admin: 'Boşqaruv', teacherPanel: 'Ustoz paneli',
     switchCourse: 'Fanni almaştiriş', chooseCourse: 'Fan tanlaş', navigation: 'Asosiy navigatsiya', mobileNavigation: 'Mobil navigatsiya',
   },

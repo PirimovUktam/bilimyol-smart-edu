@@ -180,6 +180,12 @@ export const ru: Translated<typeof uz> = {
     recoverySent: "существует аккаунт, на него придёт ссылка для восстановления.",
   },
   dashboard: {
+    game: "Полёт знаний",
+    gameEyebrow: "Обучающая мини-игра BilimYo‘l",
+    gameDescription: "Управляйте ракетой и узнайте три факта о звёздах, планетах и астероидах.",
+    gameDiscoveries: "3 станции · 3 открытия",
+    gameStart: "Начать полёт",
+    gameGuest: "Попробовать без регистрации",
     courseSwitchFailed: "Не удалось сменить предмет. Повторите попытку.",
     firstSubject: "Выберите первый предмет",
     foundation: "Ваш вводный урок",
@@ -849,7 +855,7 @@ export const ru: Translated<typeof uz> = {
   common: {
     language: 'Язык интерфейса', light: 'Включить светлую тему', dark: 'Включить тёмную тему',
     settings: 'Тема и язык', close: 'Закрыть', loading: 'Загрузка…',
-    home: 'Главная', courses: 'Курсы', path: 'Путь обучения', tutor: 'Yölçi AI',
+    home: 'Главная', game: 'Игра', courses: 'Курсы', path: 'Путь обучения', tutor: 'Yölçi AI',
     progress: 'Результаты', map: 'Достижения и карта', profile: 'Профиль', admin: 'Управление', teacherPanel: 'Панель учителя',
     switchCourse: 'Сменить предмет', chooseCourse: 'Выбрать предмет', navigation: 'Основная навигация', mobileNavigation: 'Мобильная навигация',
   },

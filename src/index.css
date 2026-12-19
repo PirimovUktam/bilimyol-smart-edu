@@ -359,7 +359,7 @@
   z-index: 35;
   inset: auto 0 0;
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 4px;
   padding: 0.4rem 0.5rem max(0.4rem, env(safe-area-inset-bottom));
   background: rgba(11, 14, 41, 0.96);

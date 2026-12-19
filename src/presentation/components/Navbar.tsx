@@ -7,6 +7,7 @@ import {
   ChevronDown,
   Clock,
   Crown,
+  Gamepad2,
   House,
   Layers,
   Route,
@@ -30,6 +31,7 @@ interface NavbarProps {
 
 const studyLinks = [
   { id: 'dashboard', label: 'common.home', icon: House },
+  { id: 'game', label: 'common.game', icon: Gamepad2 },
   { id: 'course-selection', label: 'common.courses', icon: Layers },
   { id: 'roadmap', label: 'common.path', icon: Route },
   { id: 'ai-tutor', label: 'common.tutor', icon: MessageCircle },
@@ -39,6 +41,7 @@ const studyLinks = [
 
 const mobileLinks = [
   { id: 'dashboard', label: 'common.home', icon: House },
+  { id: 'game', label: 'common.game', icon: Gamepad2 },
   { id: 'roadmap', label: 'common.path', icon: Route },
   { id: 'ai-tutor', label: 'common.tutor', icon: MessageCircle },
   { id: 'progress', label: 'common.progress', icon: ChartNoAxesCombined },

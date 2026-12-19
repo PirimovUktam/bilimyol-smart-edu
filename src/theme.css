@@ -99,6 +99,191 @@ html, body, .workspace-shell, .workspace-shell[data-view="dashboard"] {
 }
 .workspace-shell[data-view="dashboard"] footer { color: var(--color-slatefine); border-color: var(--color-hairline); }
 .auth-showcase .heading, .learning-hero .heading { color: #fff; }
+.game-page :is(button, a, input, [tabindex]):focus-visible { outline: 2px solid var(--color-path); outline-offset: 3px; }
+.cosmic-game { color: #eef2ff; }
+.cosmic-header, .cosmic-brand-mark, .cosmic-back-link, .cosmic-eyebrow, .cosmic-record > span { display: flex; align-items: center; }
+.cosmic-header { justify-content: space-between; gap: 1rem; margin-bottom: 1.6rem; }
+.cosmic-back-link { min-height: 2.75rem; gap: .55rem; padding: 0 .8rem; border-radius: 999px; color: #54617a; font-size: .875rem; font-weight: 700; transition: color 160ms ease, background-color 160ms ease; }
+.cosmic-back-link:hover { color: #28365a; background: #f0f2f8; }
+.cosmic-brand-mark { gap: .45rem; color: #69758e; font-size: .7rem; font-weight: 800; letter-spacing: .14em; }
+.cosmic-brand-mark svg { color: #7464d9; }
+.cosmic-intro { display: flex; align-items: end; justify-content: space-between; gap: 1.5rem; margin: 0 auto 1.35rem; max-width: 67rem; }
+.cosmic-eyebrow { gap: .45rem; margin: 0 0 .55rem; color: #7566d5; font-size: .68rem; font-weight: 850; letter-spacing: .13em; }
+.cosmic-intro h1 { margin: 0; color: #17223e; font-size: clamp(2rem, 5vw, 3.45rem); font-weight: 850; letter-spacing: -.055em; line-height: 1.02; }
+.cosmic-description { max-width: 42rem; margin: .7rem 0 0; color: #66728a; font-size: .96rem; line-height: 1.6; }
+.cosmic-record { display: grid; min-width: 11.5rem; gap: .25rem; padding: .8rem 1rem; border: 1px solid #e4e8f0; border-radius: 1rem; background: #fff; box-shadow: 0 8px 24px #1c2d5210; }
+.cosmic-record > span { gap: .45rem; color: #69758e; font-size: .63rem; font-weight: 850; letter-spacing: .09em; }
+.cosmic-record > span svg { color: #d39a37; }
+.cosmic-record strong { color: #202d4d; font-size: 1.55rem; font-variant-numeric: tabular-nums; line-height: 1.1; }
+.cosmic-record small { color: #8993a7; font-size: .7rem; }
+.cosmic-machine { max-width: 67rem; margin: 0 auto; overflow: hidden; border: 1px solid #d7ddec; border-radius: 1.55rem; background: #0b1020; box-shadow: 0 28px 75px #202e511f, 0 4px 14px #202e510d; }
+.cosmic-hud { position: relative; z-index: 2; display: grid; min-height: 4.6rem; grid-template-columns: minmax(0, 1fr) auto auto auto; align-items: center; gap: 1.1rem; padding: .7rem 1.2rem; border-bottom: 1px solid #ffffff12; background: linear-gradient(100deg, #131b32, #17162e 60%, #21182c); }
+.cosmic-sector-readout, .cosmic-score-readout { display: grid; min-width: 0; gap: .15rem; }
+.cosmic-sector-readout > span, .cosmic-score-readout > span { color: #9da8c3; font-size: .58rem; font-weight: 850; letter-spacing: .13em; }
+.cosmic-sector-readout strong { overflow: hidden; color: #fff; font-size: .83rem; text-overflow: ellipsis; white-space: nowrap; }
+.cosmic-sector-readout i { color: #93a0be; font-style: normal; }
+.cosmic-score-readout { text-align: right; }
+.cosmic-score-readout strong { color: #fff; font-size: 1.1rem; font-variant-numeric: tabular-nums; }
+.cosmic-lives { display: flex; align-items: center; gap: .24rem; }
+.cosmic-lives svg { width: 1.13rem; height: 1.13rem; stroke-width: 2.4; }
+.cosmic-lives .is-alive { fill: #ff779d; color: #ff779d; filter: drop-shadow(0 0 5px #ff779966); }
+.cosmic-lives .is-lost { fill: #8791a322; color: #8791a355; }
+.cosmic-pause { display: grid; width: 2.35rem; height: 2.35rem; place-items: center; border: 1px solid #ffffff25; border-radius: .75rem; background: #ffffff0c; color: #fff; cursor: pointer; transition: background-color 140ms ease, transform 140ms ease; }
+.cosmic-pause:hover { background: #ffffff20; }
+.cosmic-pause:active { transform: scale(.95); }
+.cosmic-stage { position: relative; overflow: hidden; outline: none; background: #10132d; }
+.cosmic-stage:focus-visible { box-shadow: inset 0 0 0 3px #c7a3ff; }
+.cosmic-canvas { display: block; width: 100%; height: clamp(340px, 56vh, 555px); touch-action: none; }
+.cosmic-overlay { position: absolute; inset: 0; display: grid; place-items: center; padding: 1rem; background: linear-gradient(180deg, #080d1b18, #080d1b7a); }
+.cosmic-overlay-card { width: min(100%, 30rem); padding: clamp(1.25rem, 4vw, 2rem); border: 1px solid #ffffff2b; border-radius: 1.5rem; background: linear-gradient(145deg, #131a31ef, #201b39ee); box-shadow: 0 24px 70px #05091488, inset 0 1px #ffffff15; text-align: center; backdrop-filter: blur(18px); animation: cosmic-card-enter 220ms cubic-bezier(.23, 1, .32, 1) both; }
+.cosmic-orbit-icon, .cosmic-result-icon { display: grid; width: 3.1rem; height: 3.1rem; place-items: center; margin: 0 auto .85rem; border: 1px solid #9cf5ed55; border-radius: 1rem; background: #89f4e91a; color: #a5fff4; box-shadow: 0 0 28px #81f3e923; }
+.cosmic-result-icon { border-color: #ffdc9e66; background: #ffdb9e1a; color: #ffdc9e; }
+.cosmic-overlay-kicker { margin: 0; color: #b4bddd; font-size: .62rem; font-weight: 850; letter-spacing: .15em; }
+.cosmic-overlay-card h2 { margin: .48rem 0 0; color: #fff; font-size: clamp(1.4rem, 4vw, 2.15rem); font-weight: 850; letter-spacing: -.04em; line-height: 1.12; }
+.cosmic-overlay-copy { max-width: 25rem; margin: .65rem auto 0; color: #c2c9dc; font-size: .88rem; line-height: 1.55; }
+.cosmic-key-guide { display: flex; justify-content: center; gap: .6rem; margin: 1rem 0 1.15rem; }
+.cosmic-key-guide > span { display: inline-flex; align-items: center; gap: .24rem; padding: .4rem .5rem; border: 1px solid #ffffff1c; border-radius: .7rem; background: #ffffff0a; }
+.cosmic-key-guide kbd { min-width: 1.55rem; padding: .16rem .25rem; border: 1px solid #ffffff40; border-bottom-width: 2px; border-radius: .3rem; color: #fff; font: 700 .67rem ui-monospace, SFMono-Regular, Consolas, monospace; }
+.cosmic-key-guide small { margin-left: .2rem; color: #c1c9df; font-size: .68rem; }
+.cosmic-start-button { border: 1px solid #a9fff2 !important; background: linear-gradient(120deg, #b4fff0, #b6d9ff) !important; color: #18253e !important; box-shadow: 0 8px 28px #87eee644 !important; transition: filter 140ms ease, transform 140ms ease !important; }
+.cosmic-start-button:hover { filter: brightness(1.06); }
+.cosmic-start-button:active { transform: scale(.98); }
+.cosmic-event { position: absolute; z-index: 1; top: 50%; left: 50%; display: flex; align-items: center; gap: .45rem; padding: .55rem .8rem; border: 1px solid #ffffff2b; border-radius: 999px; background: #11182bd9; color: #f5f4ff; font-size: .78rem; font-weight: 800; box-shadow: 0 8px 25px #05091466; transform: translate(-50%, -50%); pointer-events: none; }
+.cosmic-event-star, .cosmic-event-dodge { border-color: #ffdf8f77; color: #ffe7a6; }
+.cosmic-event-hit { border-color: #ff829b77; color: #ffc1ca; }
+.cosmic-result-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; margin: 1.15rem 0 .8rem; }
+.cosmic-result-stats > div { display: grid; gap: .18rem; padding: .6rem .3rem; border: 1px solid #ffffff1a; border-radius: .8rem; background: #ffffff0a; }
+.cosmic-result-stats span { color: #aeb8d2; font-size: .56rem; font-weight: 850; letter-spacing: .08em; }
+.cosmic-result-stats strong { color: #fff; font-size: 1.15rem; font-variant-numeric: tabular-nums; }
+.cosmic-result-stats small { color: #b4bdd4; font-size: .64rem; }
+.cosmic-new-record { display: flex; align-items: center; justify-content: center; gap: .35rem; margin: .65rem 0; color: #ffe4a3; font-size: .78rem; font-weight: 800; }
+.cosmic-progress-row { padding: .8rem 1.2rem .9rem; background: #101629; }
+.cosmic-progress-caption { display: flex; justify-content: space-between; gap: .75rem; margin-bottom: .5rem; color: #b7c1da; font-size: .72rem; font-weight: 700; }
+.cosmic-progress-caption > span:last-child { display: inline-flex; align-items: center; gap: .3rem; color: #ffe4a3; font-variant-numeric: tabular-nums; }
+.cosmic-progress-track { height: .38rem; overflow: hidden; border-radius: 999px; background: #ffffff17; }
+.cosmic-progress-track > span { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg, #7ff2e4, #9ac7ff, #d39fff); box-shadow: 0 0 12px #a4f8ef77; transition: width 120ms linear; }
+.cosmic-sector-track { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .35rem; margin-top: .55rem; }
+.cosmic-sector-track > span { height: .15rem; border-radius: 999px; background: #ffffff1d; }
+.cosmic-sector-track > span.is-current { background: #aefff0; box-shadow: 0 0 9px #8ffff099; }
+.cosmic-sector-track > span.is-complete { background: #bca3ff; }
+.cosmic-controls { display: flex; align-items: center; justify-content: space-between; gap: 1rem; max-width: 67rem; margin: .9rem auto 0; padding: 0 .2rem; }
+.cosmic-controls-note { display: flex; align-items: center; gap: .75rem; color: #7667d8; }
+.cosmic-controls-note > div { display: grid; gap: .16rem; }
+.cosmic-controls-note strong { color: #293654; font-size: .84rem; }
+.cosmic-controls-note span { color: #78839a; font-size: .72rem; }
+.cosmic-touch-controls { display: flex; align-items: center; gap: .5rem; }
+.cosmic-control-button { display: inline-flex; min-width: 3rem; min-height: 2.85rem; align-items: center; justify-content: center; gap: .4rem; padding: 0 .8rem; border: 1px solid #dce1ec; border-radius: .85rem; background: #fff; color: #364364; cursor: pointer; box-shadow: 0 3px 9px #1e2c490d; transition: border-color 140ms ease, background-color 140ms ease, transform 140ms ease; }
+.cosmic-control-button:hover:not(:disabled) { border-color: #a9a0e9; background: #f8f7ff; }
+.cosmic-control-button:active:not(:disabled) { transform: scale(.96); }
+.cosmic-control-button:disabled { color: #a9b1c1; cursor: default; opacity: .62; }
+.cosmic-control-button svg { width: 1.15rem; height: 1.15rem; }
+.cosmic-jump-button { min-width: 6.4rem; border-color: #d6d2f6; background: #f5f3ff; color: #6757bf; font-size: .62rem; font-weight: 850; letter-spacing: .06em; }
+.cosmic-storage-note { display: flex; align-items: center; justify-content: center; gap: .4rem; margin: .9rem 0 0; color: #818ba0; font-size: .7rem; text-align: center; }
+.cosmic-storage-note svg { color: #9487e4; }
+html[data-theme="dark"] .cosmic-back-link { color: #c2cce2; }
+html[data-theme="dark"] .cosmic-back-link:hover { background: #1b2540; color: #fff; }
+html[data-theme="dark"] .cosmic-brand-mark { color: #aab6d0; }
+html[data-theme="dark"] .cosmic-intro h1 { color: #f3f5ff; }
+html[data-theme="dark"] .cosmic-eyebrow { color: #b6aaff; }
+html[data-theme="dark"] .cosmic-description { color: #b5c0d8; }
+html[data-theme="dark"] .cosmic-record { border-color: #293552; background: #141b2d; box-shadow: 0 8px 24px #02061555; }
+html[data-theme="dark"] .cosmic-record > span { color: #aab6d0; }
+html[data-theme="dark"] .cosmic-record strong { color: #f4f6ff; }
+html[data-theme="dark"] .cosmic-record small { color: #9eabc5; }
+html[data-theme="dark"] .cosmic-controls-note { color: #b6aaff; }
+html[data-theme="dark"] .cosmic-controls-note strong { color: #e8ecfa; }
+html[data-theme="dark"] .cosmic-controls-note span, html[data-theme="dark"] .cosmic-storage-note { color: #aab6d0; }
+html[data-theme="dark"] .cosmic-control-button { border-color: #33415e; background: #172139; color: #e4eaff; box-shadow: none; }
+html[data-theme="dark"] .cosmic-control-button:hover:not(:disabled) { border-color: #897ddd; background: #242448; }
+html[data-theme="dark"] .cosmic-jump-button { border-color: #5d538d; background: #24213f; color: #dbd3ff; }
+@keyframes cosmic-card-enter { from { opacity: 0; transform: translateY(8px) scale(.98); } to { opacity: 1; transform: translateY(0) scale(1); } }
+@media (max-width: 680px) {
+  .cosmic-game { padding-top: 1rem; }
+  .cosmic-header { margin-bottom: 1rem; }
+  .cosmic-brand-mark { font-size: .59rem; letter-spacing: .08em; }
+  .cosmic-intro { align-items: start; flex-direction: column; gap: .8rem; margin-bottom: .9rem; }
+  .cosmic-intro h1 { font-size: clamp(1.9rem, 9vw, 2.7rem); }
+  .cosmic-description { margin-top: .45rem; font-size: .82rem; }
+  .cosmic-record { width: 100%; min-width: 0; grid-template-columns: 1fr auto; align-items: center; padding: .55rem .8rem; }
+  .cosmic-record > span { grid-column: 1; }
+  .cosmic-record strong { grid-column: 2; grid-row: 1 / span 2; font-size: 1.2rem; }
+  .cosmic-record small { grid-column: 1; }
+  .cosmic-machine { border-radius: 1.1rem; }
+  .cosmic-hud { min-height: 3.8rem; gap: .55rem; padding: .55rem .7rem; }
+  .cosmic-sector-readout strong { max-width: 9.4rem; font-size: .68rem; }
+  .cosmic-sector-readout > span, .cosmic-score-readout > span { font-size: .52rem; }
+  .cosmic-score-readout strong { font-size: .94rem; }
+  .cosmic-lives { gap: .12rem; }
+  .cosmic-lives svg { width: .95rem; height: .95rem; }
+  .cosmic-pause { width: 2rem; height: 2rem; }
+  .cosmic-canvas { height: clamp(350px, 53vh, 470px); }
+  .cosmic-overlay { padding: .65rem; }
+  .cosmic-overlay-card { padding: 1rem; border-radius: 1.15rem; }
+  .cosmic-ready-card .cosmic-orbit-icon { width: 2.5rem; height: 2.5rem; margin-bottom: .55rem; }
+  .cosmic-overlay-copy { margin-top: .45rem; font-size: .76rem; }
+  .cosmic-key-guide { margin: .7rem 0 .8rem; }
+  .cosmic-progress-row { padding: .65rem .75rem .75rem; }
+  .cosmic-progress-caption { font-size: .65rem; }
+  .cosmic-controls { align-items: stretch; flex-direction: column; gap: .65rem; margin-top: .7rem; }
+  .cosmic-controls-note { display: none; }
+  .cosmic-touch-controls { justify-content: center; }
+  .cosmic-control-button { min-width: 3.5rem; min-height: 3rem; }
+  .cosmic-jump-button { flex: 1; max-width: 10rem; }
+  .cosmic-storage-note { margin-top: .7rem; font-size: .64rem; }
+}
+@media (max-width: 360px) {
+  .cosmic-brand-mark { display: none; }
+  .cosmic-hud { grid-template-columns: minmax(0, 1fr) auto auto auto; gap: .38rem; padding-inline: .55rem; }
+  .cosmic-sector-readout strong { max-width: 7rem; font-size: .62rem; }
+  .cosmic-result-stats { gap: .3rem; }
+  .cosmic-result-stats > div { padding: .5rem .2rem; }
+  .cosmic-result-stats strong { font-size: .98rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cosmic-overlay-card { animation-name: cosmic-card-fade; }
+  .cosmic-start-button, .cosmic-control-button, .cosmic-pause { transition-duration: .01ms; }
+}
+@keyframes cosmic-card-fade { from { opacity: 0; } to { opacity: 1; } }.game-page :is(button, a, input):focus-visible { outline: 2px solid var(--color-path); outline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) {
   .cosmos-card, .cosmos-cta-btn, .workspace-nav-link, .workspace-tab { transition: none; transform: none; }
 }
+.cosmic-discovery-toast { position: absolute; z-index: 3; top: .9rem; left: 50%; display: grid; width: min(34rem, calc(100% - 2rem)); grid-template-columns: auto minmax(0, 1fr); align-items: start; gap: .75rem; padding: .8rem .95rem; border: 1px solid #a6fff055; border-radius: 1rem; background: linear-gradient(130deg, #101d31f2, #242044f2); box-shadow: 0 16px 42px #03071288, inset 0 1px #ffffff15; color: #f5f7ff; transform: translateX(-50%); pointer-events: none; animation: cosmic-discovery-enter 240ms cubic-bezier(.23, 1, .32, 1) both; }
+.cosmic-discovery-toast > span { display: grid; width: 2.35rem; height: 2.35rem; place-items: center; border: 1px solid #8af5ed55; border-radius: .72rem; background: #8af5ed18; color: #9bfff1; }
+.cosmic-discovery-toast > span svg { width: 1.2rem; height: 1.2rem; }
+.cosmic-discovery-toast > div { display: grid; gap: .18rem; min-width: 0; }
+.cosmic-discovery-toast small { color: #8ff5e4; font-size: .57rem; font-weight: 900; letter-spacing: .13em; }
+.cosmic-discovery-toast strong { color: #fff; font-size: .84rem; line-height: 1.25; }
+.cosmic-discovery-toast p { margin: .08rem 0 0; color: #c7d0e5; font-size: .72rem; line-height: 1.45; }
+.cosmic-result-discoveries { display: flex; align-items: center; justify-content: center; gap: .4rem; margin: .2rem 0 .8rem; color: #a7fff0; font-size: .76rem; font-weight: 800; }
+.cosmic-codex { max-width: 67rem; margin: 1.25rem auto 0; padding: 1.2rem; border: 1px solid #e1e6ef; border-radius: 1.25rem; background: linear-gradient(135deg, #fff, #f7f8ff); box-shadow: 0 12px 36px #202e510d; }
+.cosmic-codex-header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: .95rem; }
+.cosmic-codex-header > div { min-width: 0; }
+.cosmic-codex-eyebrow { display: flex; align-items: center; gap: .4rem; margin: 0 0 .3rem; color: #6d60c5; font-size: .59rem; font-weight: 900; letter-spacing: .12em; }
+.cosmic-codex-header h2 { margin: 0; color: #1e2a48; font-size: clamp(1.05rem, 2.5vw, 1.4rem); font-weight: 850; letter-spacing: -.035em; }
+.cosmic-codex-header > div > p:last-child { margin: .25rem 0 0; color: #748097; font-size: .76rem; }
+.cosmic-codex-count { display: grid; flex: 0 0 auto; width: 3.25rem; height: 3.25rem; place-content: center; border: 1px solid #d8d3ff; border-radius: 1rem; background: linear-gradient(145deg, #f0eeff, #e8f8ff); color: #51499e; font-size: 1.05rem; font-variant-numeric: tabular-nums; box-shadow: inset 0 1px #fff; }
+.cosmic-codex-count span { display: inline; color: #9189c8; font-size: .67rem; }
+.cosmic-discovery-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .65rem; }
+.cosmic-discovery-card { display: grid; grid-template-columns: auto minmax(0, 1fr); align-content: start; gap: .65rem; min-width: 0; padding: .85rem; border: 1px solid #e3e7ef; border-radius: .95rem; background: #ffffffb8; transition: border-color 180ms ease, background-color 180ms ease, transform 180ms ease, box-shadow 180ms ease; }
+.cosmic-discovery-card.is-unlocked { border-color: #bfe8df; background: linear-gradient(145deg, #f2fffa, #f6f8ff); box-shadow: 0 6px 18px #6ab9a510; }
+.cosmic-discovery-icon { display: grid; width: 2.25rem; height: 2.25rem; place-items: center; border: 1px solid #e0e4ee; border-radius: .75rem; background: #f4f5f9; color: #8b94a8; }
+.cosmic-discovery-card.is-unlocked .cosmic-discovery-icon { border-color: #b8e8dc; background: #e1fbf1; color: #148d78; }
+.cosmic-discovery-card > div { min-width: 0; }
+.cosmic-discovery-card small { color: #9099ac; font-size: .53rem; font-weight: 900; letter-spacing: .1em; }
+.cosmic-discovery-card.is-unlocked small { color: #218d7a; }
+.cosmic-discovery-card h3 { margin: .24rem 0 .2rem; color: #293452; font-size: .82rem; font-weight: 800; line-height: 1.3; }
+.cosmic-discovery-card p { margin: 0; color: #728098; font-size: .7rem; line-height: 1.45; }
+html[data-theme="dark"] .cosmic-codex { border-color: #293552; background: linear-gradient(135deg, #141b2d, #17192f); box-shadow: 0 12px 36px #02061544; }
+html[data-theme="dark"] .cosmic-codex-header h2, html[data-theme="dark"] .cosmic-discovery-card h3 { color: #edf0ff; }
+html[data-theme="dark"] .cosmic-codex-header > div > p:last-child, html[data-theme="dark"] .cosmic-discovery-card p { color: #aab6d0; }
+html[data-theme="dark"] .cosmic-discovery-card { border-color: #303c59; background: #1a2238; }
+html[data-theme="dark"] .cosmic-discovery-card.is-unlocked { border-color: #276c65; background: linear-gradient(145deg, #172c34, #1b223a); }
+html[data-theme="dark"] .cosmic-discovery-icon { border-color: #3a4561; background: #252d45; color: #aab6d0; }
+html[data-theme="dark"] .cosmic-discovery-card.is-unlocked .cosmic-discovery-icon { border-color: #276c65; background: #173a39; color: #83e8ce; }
+html[data-theme="dark"] .cosmic-codex-eyebrow, html[data-theme="dark"] .cosmic-discovery-card.is-unlocked small { color: #9cebd8; }
+html[data-theme="dark"] .cosmic-codex-count { border-color: #514987; background: linear-gradient(145deg, #262447, #1e3040); color: #e5deff; }
+html[data-theme="dark"] .cosmic-codex-count span { color: #aaa3d7; }
+@media (max-width: 720px) { .cosmic-discovery-grid { grid-template-columns: 1fr; } .cosmic-discovery-card { padding: .7rem; } }
+@media (max-width: 420px) { .cosmic-discovery-toast { top: .55rem; width: calc(100% - 1rem); gap: .55rem; padding: .65rem; } .cosmic-discovery-toast > span { width: 2rem; height: 2rem; } .cosmic-discovery-toast strong { font-size: .74rem; } .cosmic-discovery-toast p { font-size: .66rem; } .cosmic-codex { margin-top: .95rem; padding: .85rem; } }
+@media (prefers-reduced-motion: reduce) { .cosmic-discovery-toast { animation: none; } .cosmic-discovery-card { transition: none; } }
+@keyframes cosmic-discovery-enter { from { opacity: 0; transform: translate(-50%, -6px); } to { opacity: 1; transform: translate(-50%, 0); } }
