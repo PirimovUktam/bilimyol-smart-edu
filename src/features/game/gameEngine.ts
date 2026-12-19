@@ -9,7 +9,8 @@ export const RUNNER_PLAYER_HIT_AT = 0.66;
 export type RunnerStatus = "ready" | "running" | "paused" | "complete" | "over";
 export type RunnerLane = 0 | 1 | 2;
 export type RunnerItemKind = "star" | "planet" | "asteroid" | "barrier";
-export type RunnerEvent = "star" | "hit" | "dodge" | "discovery" | "sector" | null;
+export type RunnerEvent = "star" | "planet" | "hit" | "barrier" | "dodge" | "discovery" | "sector" | null;
+export type RunnerEventSource = "star" | "planet" | "asteroid" | "barrier" | "dodge" | "sector" | null;
 
 export type RunnerItem = {
   id: number;
@@ -37,6 +38,8 @@ export type RunnerState = {
   spawnInMs: number;
   nextItemId: number;
   event: RunnerEvent;
+  eventSource: RunnerEventSource;
+  eventSequence: number;
   eventMs: number;
 };
 
@@ -116,6 +119,8 @@ export const createRunnerState = (status: RunnerStatus = "ready"): RunnerState =
   spawnInMs: 720,
   nextItemId: 1,
   event: null,
+  eventSource: null,
+  eventSequence: 0,
   eventMs: 0,
 });
 
@@ -196,6 +201,8 @@ export function advanceRunner(
   let insightIndex = state.insightMs > dt ? state.insightIndex : null;
   let insightMs = Math.max(0, state.insightMs - dt);
   let event = state.eventMs > dt ? state.event : null;
+  let eventSource = state.eventMs > dt ? state.eventSource : null;
+  let eventSequence = state.eventSequence;
   let eventMs = Math.max(0, state.eventMs - dt);
   let spawnInMs = state.spawnInMs - dt;
   let nextItemId = state.nextItemId;
@@ -206,6 +213,8 @@ export function advanceRunner(
 
   if (previousSector !== sector) {
     event = "sector";
+    eventSource = "sector";
+    eventSequence += 1;
     eventMs = 1_900;
   }
 
@@ -228,41 +237,54 @@ export function advanceRunner(
         combo += 1;
         score += STAR_SCORE + Math.min(combo - 1, 8) * 12;
         event = "star";
+        eventSource = "star";
+        eventSequence += 1;
         eventMs = 900;
         if (sector === 0 && (knowledgeMask & 1) === 0) {
           knowledgeMask |= 1;
           insightIndex = 0;
           insightMs = 5_500;
           event = "discovery";
+          eventSequence += 1;
           eventMs = 5_500;
         }
       } else if (item.kind === "planet" && item.lane === state.lane && sector === 1) {
         score += 120;
         combo += 1;
+        event = "planet";
+        eventSource = "planet";
+        eventSequence += 1;
+        eventMs = 900;
         if ((knowledgeMask & 2) === 0) {
           knowledgeMask |= 2;
           insightIndex = 1;
           insightMs = 5_500;
           event = "discovery";
+          eventSequence += 1;
           eventMs = 5_500;
         }
       } else if ((item.kind === "asteroid" || item.kind === "barrier") && item.lane === state.lane) {
         if (item.kind === "asteroid" && jumpMs > 0) {
           score += DODGE_SCORE;
           event = "dodge";
+          eventSource = "dodge";
+          eventSequence += 1;
           eventMs = 850;
           if (sector === 2 && (knowledgeMask & 4) === 0) {
             knowledgeMask |= 4;
             insightIndex = 2;
             insightMs = 5_500;
             event = "discovery";
+            eventSequence += 1;
             eventMs = 5_500;
           }
         } else if (invulnerableMs <= 0) {
           lives = Math.max(0, lives - 1);
           invulnerableMs = RUNNER_INVULNERABLE_MS;
           combo = 0;
-          event = "hit";
+          event = item.kind === "asteroid" ? "hit" : "barrier";
+          eventSource = item.kind;
+          eventSequence += 1;
           eventMs = 1_150;
         }
       } else if (item.kind === "star") {
@@ -298,6 +320,8 @@ export function advanceRunner(
     spawnInMs,
     nextItemId,
     event,
+    eventSource,
+    eventSequence,
     eventMs,
   };
 }
@@ -354,11 +378,12 @@ export function readRunnerRecord(storage?: StorageLike): RunnerRecord {
 export function saveRunnerResult(
   state: RunnerState,
   storage?: StorageLike,
-): { record: RunnerRecord; saved: boolean } {
+): { record: RunnerRecord; saved: boolean; newRecord: boolean } {
   const previous = readRunnerRecord(storage);
   if (state.status !== "over" && state.status !== "complete") {
-    return { record: previous, saved: false };
+    return { record: previous, saved: false, newRecord: false };
   }
+  const newRecord = Math.floor(state.score) > previous.bestScore;
   const record: RunnerRecord = {
     version: 2,
     bestScore: Math.max(previous.bestScore, Math.floor(state.score)),
@@ -369,10 +394,10 @@ export function saveRunnerResult(
   };
   try {
     const store = storage ?? (typeof window === "undefined" ? undefined : window.localStorage);
-    if (!store) return { record: previous, saved: false };
+    if (!store) return { record: previous, saved: false, newRecord };
     store.setItem(STORAGE_KEY, JSON.stringify(record));
-    return { record, saved: true };
+    return { record, saved: true, newRecord };
   } catch {
-    return { record: previous, saved: false };
+    return { record: previous, saved: false, newRecord };
   }
 }

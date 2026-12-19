@@ -37,7 +37,7 @@ import {
   type RunnerStatus,
 } from "./gameEngine";
 import { drawRunnerScene } from "./gameScene";
-import { isRunnerSoundEnabled, playRunnerSound, setRunnerSoundEnabled } from "./gameAudio";
+import { getRunnerFrameSounds, getRunnerResultSounds, isRunnerSoundEnabled, playRunnerSound, setRunnerSoundEnabled } from "./gameAudio";
 
 const SECTOR_NAMES = [
   { uz: "Yorug‘lik bekati", ru: "Станция света" },
@@ -104,11 +104,13 @@ export function CosmicRunnerView() {
   const [saved, setSaved] = useState(true);
   const [reducedMotion, setReducedMotion] = useState(false);
   const [soundEnabled, setSoundEnabled] = useState(isRunnerSoundEnabled);
-  const previousSoundStateRef = useRef<{ event: RunnerEvent; eventMs: number; status: RunnerStatus }>({
+  const previousSoundStateRef = useRef<{ event: RunnerEvent; eventSequence: number; status: RunnerStatus }>({
     event: null,
-    eventMs: 0,
+    eventSequence: 0,
     status: "ready",
   });
+  const newRecordRef = useRef(false);
+  const [newRecord, setNewRecord] = useState(false);
 
   const commit = useCallback((next: RunnerState) => {
     gameRef.current = next;
@@ -119,6 +121,8 @@ export function CosmicRunnerView() {
     runIdRef.current += 1;
     visualLaneRef.current = 1;
     setSaved(true);
+    newRecordRef.current = false;
+    setNewRecord(false);
     commit(startRunner());
     playRunnerSound("start");
   }, [commit]);
@@ -130,15 +134,25 @@ export function CosmicRunnerView() {
   }, [soundEnabled]);
 
   const move = useCallback((direction: -1 | 1) => {
-    commit(moveRunner(gameRef.current, direction));
+    const current = gameRef.current;
+    const next = moveRunner(current, direction);
+    if (next !== current) playRunnerSound("move");
+    commit(next);
   }, [commit]);
 
   const jump = useCallback(() => {
-    commit(jumpRunner(gameRef.current));
+    const current = gameRef.current;
+    const next = jumpRunner(current);
+    if (next !== current) playRunnerSound("jump");
+    commit(next);
   }, [commit]);
 
   const togglePause = useCallback(() => {
-    commit(toggleRunnerPause(gameRef.current));
+    const current = gameRef.current;
+    const next = toggleRunnerPause(current);
+    if (next.status === "paused") playRunnerSound("pause");
+    else if (next.status === "running" && current.status === "paused") playRunnerSound("resume");
+    commit(next);
   }, [commit]);
 
   useEffect(() => {
@@ -156,17 +170,19 @@ export function CosmicRunnerView() {
     const result = saveRunnerResult(gameRef.current);
     setRecord(result.record);
     setSaved(result.saved);
+    newRecordRef.current = result.newRecord;
+    setNewRecord(result.newRecord);
   }, [game.status]);
 
   useEffect(() => {
     const previous = previousSoundStateRef.current;
-    if (game.status === "complete" && previous.status !== "complete") playRunnerSound("complete");
-    else if (game.status === "over" && previous.status !== "over") playRunnerSound("over");
-    else if (game.status === "running" && game.event && (game.event !== previous.event || game.eventMs > previous.eventMs + 100)) {
-      playRunnerSound(game.event);
+    if ((game.status === "complete" || game.status === "over") && previous.status !== game.status) {
+      getRunnerResultSounds(game.status, newRecordRef.current).forEach((sound, index) => {
+        playRunnerSound(sound, index === 0 ? 0 : 360);
+      });
     }
-    previousSoundStateRef.current = { event: game.event, eventMs: game.eventMs, status: game.status };
-  }, [game.event, game.eventMs, game.status]);
+    previousSoundStateRef.current = { event: game.event, eventSequence: game.eventSequence, status: game.status };
+  }, [game.event, game.eventSequence, game.eventSource, game.status]);
 
   useEffect(() => {
     if (game.status === "running") stageRef.current?.focus({ preventScroll: true });
@@ -178,12 +194,12 @@ export function CosmicRunnerView() {
   useEffect(() => {
     const onVisibilityChange = () => {
       if (document.hidden && gameRef.current.status === "running") {
-        commit(toggleRunnerPause(gameRef.current));
+        togglePause();
       }
     };
     document.addEventListener("visibilitychange", onVisibilityChange);
     return () => document.removeEventListener("visibilitychange", onVisibilityChange);
-  }, [commit]);
+  }, [togglePause]);
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -238,6 +254,8 @@ export function CosmicRunnerView() {
       const delta = Math.min(80, time - previousTime);
       previousTime = time;
       const next = advanceRunner(gameRef.current, delta);
+      const frameSounds = getRunnerFrameSounds(gameRef.current, next);
+      frameSounds.forEach((sound, index) => playRunnerSound(sound, index * 140));
       gameRef.current = next;
       if (reducedMotion) visualLaneRef.current = next.lane;
       else visualLaneRef.current += (next.lane - visualLaneRef.current) * (1 - Math.exp(-delta / 65));
@@ -316,6 +334,8 @@ export function CosmicRunnerView() {
     }
     if (game.event === "star") return t("Yulduz olindi", "Звезда собрана");
     if (game.event === "hit") return t("Asteroid tegdi. Jon kamaydi.", "Астероид задел вас. Жизней стало меньше.");
+    if (game.event === "barrier") return t("To‘siq tegdi. Jon kamaydi.", "Столкновение с барьером. Жизней стало меньше.");
+    if (game.event === "planet") return t("Sayyora topildi", "Планета найдена");
     if (game.event === "dodge") return t("Asteroid ustidan ajoyib sakradingiz", "Отличный прыжок через астероид");
     if (game.event === "sector") return t("Yangi kosmik hududga kirdingiz", "Вы вошли в новый космический сектор");
     return t(String(game.lane + 1) + "-yo‘lak", "Полоса " + String(game.lane + 1));
@@ -324,6 +344,8 @@ export function CosmicRunnerView() {
   const messageForEvent = () => {
     if (game.event === "star") return t("Yulduz olindi · +85", "Звезда собрана · +85");
     if (game.event === "hit") return t("Asteroid tegdi", "Астероид задел вас");
+    if (game.event === "barrier") return t("To‘siq urildi", "Столкновение с барьером");
+    if (game.event === "planet") return t("Sayyora topildi · +120", "Планета найдена · +120");
     if (game.event === "dodge") return t("Sakrash aniq bo‘ldi · +60", "Точный прыжок · +60");
     if (game.event === "discovery" && game.insightIndex !== null) {
       const discovery = DISCOVERIES[game.insightIndex];
@@ -460,7 +482,7 @@ export function CosmicRunnerView() {
                     <div><span>{t("MASOFA", "ДИСТАНЦИЯ")}</span><strong>{(game.distanceMeters / 1000).toFixed(1)} <small>km</small></strong></div>
                   </div>
                   <p className="cosmic-result-discoveries"><BookOpenCheck aria-hidden="true" className="size-4" /> {t("Ochildi: " + discoveryCount + " / 3 kashfiyot", "Открыто: " + discoveryCount + " / 3 открытия")}</p>
-                  {game.score >= record.bestScore && game.score > 0 && (
+                  {newRecord && game.score > 0 && (
                     <p className="cosmic-new-record"><Trophy aria-hidden="true" className="size-4" /> {t("Yangi shaxsiy rekord!", "Новый личный рекорд!")}</p>
                   )}
                   <Button size="lg" className="cosmic-start-button" onClick={start} leftIcon={<RotateCcw aria-hidden="true" className="size-4" />}>
