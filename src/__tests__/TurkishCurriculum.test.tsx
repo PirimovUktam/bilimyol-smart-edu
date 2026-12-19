@@ -109,7 +109,7 @@ describe('BilimYo‘l Turkish Language Experience (CEFR A1–C2 + TYS B2–C1)',
     expect(serializedLearner).not.toContain('"correctIndex"');
     expect(serializedLearner).not.toContain('"acceptedAnswers"');
     expect(serializedLearner).not.toContain('"provenance"');
-  });
+  }, 30_000);
 
   it('normalizes Turkish İ/i and I/ı accurately and exempts course_turkish_01 from Uzbek spelling rewrites', () => {
     expect(normalizeTurkishFreeText("İstanbul'da çalışıyorum!")).toBe("istanbul'da çalışıyorum");

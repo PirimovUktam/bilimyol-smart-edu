@@ -39,13 +39,20 @@
 - **Barqarorlik yaxshilanishi:** `prepare-turkish-media.mjs` ichidagi `synthesizeClip()` ga 5 urinishli eksponensial qayta urinish (retry) va 60s timeout qo‘shildi.
 - **Batch 1 Yakuniy QA:** `16/16` QA darvozasi, Web (`typecheck`, `oxlint`, `vitest 81/81 · 566/566`, `vite build 4.58s`) va Flutter (`flutter analyze --no-pub` 0 xato, `flutter test --no-pub` `+588 ~2`) 100% muvaffaqiyatli o‘tdi.
 
+### 4. Batch 2 — B1–B2 Kengaytmasi (`tr_b1_b`, `tr_b1_c`, `tr_b1_d`, `tr_b2_b`, `tr_b2_c`, `tr_b2_d`) — YAKUNLANDI
+- **Commitlar:**
+  - B1: `c2d9dcb` (`tr_b1_b`: 8 dars, 280 lug‘at), `74a68cc` (`tr_b1_c`: 8 dars, 320 lug‘at), `b9c5d60` (`tr_b1_d`: 6 dars, 350 lug‘at).
+  - B2: `264ca35` (`tr_b2_b`: 8 dars, 320 lug‘at), `6941419` (`tr_b2_c`: 8 dars, 380 lug‘at), `1218e64` (`tr_b2_d`: 6 dars, 350 lug‘at).
+- **Joriy jami ko‘rsatkichlar:** `17` modul (`7` core + `10` kengaytma), `119` dars (`112` o‘quv + `7` sinov), `1 229` noyob savol (`273` rich), `752` flashcard, `2 900` yangi unikal kengaytma lug‘ati (`+ 139` core = `3 039`, `0` dublikat), `1 219` media fayl (`307` bundled + `912` masofaviy MP3), `5` Dart part, `21` expansion SQL batch, `119/119` `humanReviewStatus: "pending"` (`totalAiFindingsFixed: 737`).
+- **Batch 2 Yakuniy QA:** `16/16` QA darvozasi, Web (`typecheck`, `oxlint`, `vitest 81/81 · 566/566`, `vite build 6.40s`, `roadmap-index` `45.95 kB` gzip) va Flutter (`flutter analyze --no-pub` 0 xato, `flutter test --no-pub` `+588 ~2`) 100% muvaffaqiyatli o‘tdi.
+
 ---
 
 ## Rejalashtirilgan keyingi bosqichlar
 
 - [x] **2-bosqich:** Web CEFR darajasi va modul bo‘yicha `lazy loading` + `code splitting`
 - [x] **Batch 1 (A1–A2):** `tr_a1_c` (8L, 220V), `tr_a2_b` (8L, 240V), `tr_a2_c` (8L, 260V)
-- [ ] **Batch 2 (B1–B2):** `tr_b1_b` (8L, 280V), `tr_b1_c` (8L, 320V), `tr_b1_d` (6L, 350V), `tr_b2_b` (8L, 320V), `tr_b2_c` (8L, 380V), `tr_b2_d` (6L, 350V)
+- [x] **Batch 2 (B1–B2):** `tr_b1_b` (8L, 280V), `tr_b1_c` (8L, 320V), `tr_b1_d` (6L, 350V), `tr_b2_b` (8L, 320V), `tr_b2_c` (8L, 380V), `tr_b2_d` (6L, 350V)
 - [ ] **Batch 3 (C1–C2):** `tr_c1_b` (8L, 400V), `tr_c1_c` (8L, 450V), `tr_c1_d` (8L, 450V), `tr_c1_e` (6L, 500V), `tr_c2_b` (8L, 500V), `tr_c2_c` (8L, 600V), `tr_c2_d` (8L, 600V), `tr_c2_e` (6L, 800V)
 - [ ] **Batch 4 (TYS va baholash):** `tr_tys_b` (4L + Mock #2, 120V), `tr_tys_c` (4L + Mock #3, 120V), `placement.json` (18 → 36 savol, A1–C2), `assessments.json` produktiv topshiriqlar
 - [ ] **5-bosqich:** Yakuniy CEFR qamrov auditi, `16/16` QA, Web/Playwright/Flutter testlar, to‘liq Staging tekshiruvi va Production chiqarish rejasi
