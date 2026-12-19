@@ -31,11 +31,41 @@
       "hookRu": "В узбекском и «участвовавший студент», и «прочитанная мной статья» образуются с «-gan». В турецком это две строго разные системы: «katılan öğrenci» и «okuduğum makale»!",
       "dialogueAudioId": "audio_tr_b2_01",
       "dialogueLines": [
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Sardor, geçen hafta seminere katılan profesörün önerdiği makaleyi inceledin mi?", "uz": "Sardor, o‘tgan hafta seminarda qatnashgan professor tavsiya qilgan maqolani ko‘rib chiqdingmi?", "ru": "Сардор, ты изучил статью, которую порекомендовал профессор, участвовавший на прошлой неделе в семинаре?" },
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Evet, okuduğum en kapsamlı çalışma buydu. Özellikle kentsel dönüşümü anlatan bölüm çok çarpıcıydı.", "uz": "Ha, men o‘qigan eng keng qamrovli tadqiqot shu bo‘ldi. Ayniqsa shahar yangilanishini bayon qiluvchi bo‘lim juda ta’sirli edi.", "ru": "Да, это самое обстоятельное исследование, которое я читал. Особенно впечатлил раздел, описывающий городскую трансформацию." },
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Haklısın. Yarınki oturumda sunacağımız raporun kaynakçasına onu da ekleyelim.", "uz": "Haqsan. Ertangi sessiyada taqdim etadigan hisobotimizning adabiyotlar ro‘yxatiga uni ham qo‘shaylik.", "ru": "Ты прав. Давай добавим его в список литературы отчёта, который мы представим на завтрашнем заседании." },
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Harika fikir! Değerlendirme yapacak hocaların ilgisini çekeceğinden eminim.", "uz": "Ajoyib fikr! Baho beradigan ustozlarning qiziqishini uyg‘otishiga ishonchim komil.", "ru": "Отличная идея! Уверен, что это заинтересует преподавателей, которые будут нас оценивать." },
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "O hâlde akşam buluşup hazırladığın slaytların son hâline birlikte bakalım.", "uz": "U holda kechqurun uchrashib, sen tayyorlagan slaydlarning yakuniy ko‘rinishiga birga qaraylik.", "ru": "Тогда давай встретимся вечером и вместе посмотрим финальную версию подготовленных тобой слайдов." }
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Sardor, geçen hafta seminere katılan profesörün önerdiği makaleyi inceledin mi?",
+          "uz": "Sardor, o‘tgan hafta seminarda qatnashgan professor tavsiya qilgan maqolani ko‘rib chiqdingmi?",
+          "ru": "Сардор, ты изучил статью, которую порекомендовал профессор, участвовавший на прошлой неделе в семинаре?"
+        },
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "Evet, okuduğum en kapsamlı çalışma buydu. Özellikle kentsel dönüşümü anlatan bölüm çok çarpıcıydı.",
+          "uz": "Ha, men o‘qigan eng keng qamrovli tadqiqot shu bo‘ldi. Ayniqsa shahar yangilanishini bayon qiluvchi bo‘lim juda ta’sirli edi.",
+          "ru": "Да, это самое обстоятельное исследование, которое я читал. Особенно впечатлил раздел, описывающий городскую трансформацию."
+        },
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Haklısın. Yarınki oturumda sunacağımız raporun kaynakçasına onu da ekleyelim.",
+          "uz": "Haqsan. Ertangi sessiyada taqdim etadigan hisobotimizning adabiyotlar ro‘yxatiga uni ham qo‘shaylik.",
+          "ru": "Ты прав. Давай добавим его в список литературы отчёта, который мы представим на завтрашнем заседании."
+        },
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "Harika fikir! Değerlendirme yapacak hocaların ilgisini çekeceğinden eminim.",
+          "uz": "Ajoyib fikr! Baho beradigan ustozlarning qiziqishini uyg‘otishiga ishonchim komil.",
+          "ru": "Отличная идея! Уверен, что это заинтересует преподавателей, которые будут нас оценивать."
+        },
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "O hâlde akşam buluşup hazırladığın slaytların son hâline birlikte bakalım.",
+          "uz": "U holda kechqurun uchrashib, sen tayyorlagan slaydlarning yakuniy ko‘rinishiga birga qaraylik.",
+          "ru": "Тогда давай встретимся вечером и вместе посмотрим финальную версию подготовленных тобой слайдов."
+        }
       ],
       "carousel": [
         {
@@ -66,7 +96,7 @@
           "title": "-dık + iyelik va -(y)acak + iyelik (k → ğ!)",
           "titleRu": "-dık + притяжательность и -(y)acak + притяжательность",
           "turkishText": "okuduğum kitap · önerdiğiniz makale · sunacağımız rapor · gideceği üniversite",
-          "pronunciation": "-dık/-dik/-duk/-dük + ım/ın/ı/ımız/ınız/ları → k → ğ!",
+          "pronunciation": "-dık/-dik/-duk/-dük + ım/ın/ı/ımız/ınız → k → ğ! (-ları: -dıkları, k saqlanadi)",
           "uzExplanation": "O‘tgan va hozirgi obyekt uchun «-dık/-dik/-duk/-dük» (Fıstıkçı Şahap dan keyin «-tık/-tik/-tuk/-tük»: yaptığım, seçtiğimiz), kelasi zamon uchun esa «-(y)acak/-(y)ecek» olinadi. Egalik unlisi oldida «k → ğ» yumshaydi!",
           "ruExplanation": "Для прошлого/настоящего объекта используется «-dık» (после глухих «-tık»: yaptığım), для будущего — «-(y)acak». Перед гласной притяжательного аффикса «k» озвончается в «ğ»."
         },
@@ -88,12 +118,12 @@
           "badgeRu": "Ложный друг · Академический",
           "title": "anlatmak ≠ anglatmoq!",
           "titleRu": "anlatmak — «рассказывать/объяснять», НЕ «означать»!",
-          "turkishText": "anlatmak (bayon qilmoq, tushuntirib bermoq)  ≠  anlamına gelmek / ifade etmek (anglatmoq)",
+          "turkishText": "anlatmak ≠ anlamına gelmek / ifade etmek",
           "pronunciation": "[an-lat-MAK]",
           "uzExplanation": "O‘zbekcha «Bu so‘z nimani anglatadi?» jumlasini «Bu kelime ne anlatıyor?» emas, «Bu kelime ne anlama geliyor?» deb ayting. «Anlatmak» — hikoya qilish, izohlash yoki mavzuni bayon etishdir («Kentsel dönüşümü anlatan makale»).",
           "ruExplanation": "Узбекскому «anglatmoq» (означать) в турецком соответствует «anlamına gelmek / ifade etmek», тогда как «anlatmak» значит «рассказывать, излагать, объяснять».",
           "wrongUzbekTransfer": "Bu terim hangi kavramı anlatır? (❌)",
-          "naturalTurkish": "Bu terim hangi anlama gelir? / Makale bu konuyu anlatıyor. (✅)"
+          "naturalTurkish": "Bu terim ne anlama gelir? / Makale bu konuyu anlatıyor. (✅)"
         }
       ],
       "grammarLab": {
@@ -104,13 +134,34 @@
         "rootMeaningRu": "читай",
         "harmonyType": "consonant_mutation",
         "chain": [
-          { "suffix": "-duk", "surfaceForm": "okuduk", "triggerVowel": "u (kalın, yuvarlak)", "ruleNoteUz": "Oxirgi unli «u» bo‘lgani uchun 4-yo‘nalishli «-duk» sifatdosh qo‘shimchasi ulanadi.", "ruleNoteRu": "После гласной «u» выбирается аффикс «-duk».", "meaningUz": "o‘qilgan (negiz)", "meaningRu": "прочитанный (основа)" },
-          { "suffix": "-um", "surfaceForm": "okuduğum", "triggerVowel": "k → ğ yumuşama + u", "ruleNoteUz": "1-shaxs egalik «-um» unli bilan boshlangani uchun «k → ğ» ga yumshaydi.", "ruleNoteRu": "Перед гласной притяжательного аффикса «-um» согласная «k» переходит в «ğ».", "meaningUz": "men o‘qigan (kitob/maqola)", "meaningRu": "прочитанный мной" }
+          {
+            "suffix": "-duk",
+            "surfaceForm": "okuduk",
+            "triggerVowel": "u (kalın, yuvarlak)",
+            "ruleNoteUz": "Oxirgi unli «u» bo‘lgani uchun 4-yo‘nalishli «-duk» sifatdosh qo‘shimchasi ulanadi.",
+            "ruleNoteRu": "После гласной «u» выбирается аффикс «-duk».",
+            "meaningUz": "o‘qilgan (negiz)",
+            "meaningRu": "прочитанный (основа)"
+          },
+          {
+            "suffix": "-um",
+            "surfaceForm": "okuduğum",
+            "triggerVowel": "k → ğ yumuşama + u",
+            "ruleNoteUz": "1-shaxs egalik «-um» unli bilan boshlangani uchun «k → ğ» ga yumshaydi.",
+            "ruleNoteRu": "Перед гласной притяжательного аффикса «-um» согласная «k» переходит в «ğ».",
+            "meaningUz": "men o‘qigan (kitob/maqola)",
+            "meaningRu": "прочитанный мной"
+          }
         ],
         "challengePromptUz": "«Biz ertaga taqdim etadigan hisobot» birikmasida bo‘sh joyga qaysi shakl to‘g‘ri keladi? (sunmak = taqdim etmoq)",
         "challengePromptRu": "Выберите верную форму для «отчёт, который мы представим завтра» (sunmak):",
         "challengeStem": "Yarın ___ rapor hazır.",
-        "challengeOptions": ["sunan", "sunacağımız", "sunduğumuz", "sunacakımız"],
+        "challengeOptions": [
+          "sunan",
+          "sunacağımız",
+          "sunduğumuz",
+          "sunacakımız"
+        ],
         "correctOptionIndex": 1,
         "explanationUz": "«Yarın» kelasi zamonni, «rapor» esa harakat obyektini bildiradi → sun + acak + ımız → k → ğ: «sunacağımız».",
         "explanationRu": "«Yarın» указывает на будущее время, а «rapor» — объект действия → «sunacağımız» (с озвончением k → ğ)."
@@ -159,7 +210,7 @@
           "explanation": "Matnda «katılımcıların önceden gönderdiği bildiriler tartışılacak» (ishtirokchilar oldindan yuborgan ma’ruzalar muhokama qilinadi) deyilgan.",
           "explanationRu": "В тексте указано: «katılımcıların önceden gönderdiği bildiriler tartışılacak» (доклады, заранее присланные участниками).",
           "explanations": [
-            "Ertalabki sessiyada akademisyenler tajriba almashadi, ma’ruza yozilmaydi.",
+            "Ertalabki sessiyada olimlar tajriba almashadi, ma’ruza yozilmaydi.",
             "To‘g‘ri! «önceden gönderdiği bildiriler» — oldindan yuborgan ma’ruzalar.",
             "Kitob o‘tgan yili emas, yil oxirida chop etiladi («yıl sonunda yayımlanacak»).",
             "Tahrir hay’ati endi belgilanadi («editör kurulu belirlenecek»)."
@@ -175,7 +226,10 @@
           "text": "«Ustozimiz tavsiya qilgan kitobni kutubxonadan oldim» gapida «tavsiya qilmoq» (önermek) fe’lini to‘g‘ri obyekt sifatdoshi shaklida yozing:",
           "textRu": "Впишите верную форму объектного причастия от глагола «önermek» («Книгу, которую порекомендовал наш преподаватель, я взял в библиотеке»):",
           "blankTemplate": "Hocamızın ___ kitabı kütüphaneden aldım.",
-          "acceptedAnswers": ["önerdiği", "Hocamızın önerdiği kitabı kütüphaneden aldım"],
+          "acceptedAnswers": [
+            "önerdiği",
+            "Hocamızın önerdiği kitabı kütüphaneden aldım"
+          ],
           "explanation": "«Hocamızın» (3-shaxs egasi) + «öner-» (ingichka «e») + «-dik» + «-i» (k → ğ) = «önerdiği».",
           "explanationRu": "«Hocamızın» (3-е лицо) + «öner-» + «-dik» + «-i» (k → ğ) → «önerdiği».",
           "wrongFeedback": "«öner-» ga obyekt sifatdoshi «-dik» va 3-shaxs egalik «-i» qo‘shilib, «k → ğ» yumshaydi: «önerdiği».",
@@ -209,10 +263,50 @@
         }
       },
       "flashcards": [
-        { "id": "fc_tr_b2_01_1", "front": "Katılan", "ipa": "[ka-tı-LAN]", "partOfSpeech": "sıfat-fiil", "backUz": "Qatnashgan / qatnashayotgan (subyekt)", "backRu": "Участвовавший / участвующий (субъект)", "example": "Toplantıya katılan uzmanlar ortak bir rapor hazırladı.", "exampleUz": "Yig‘ilishda qatnashgan mutaxassislar qo‘shma hisobot tayyorladi.", "exampleRu": "Эксперты, участвовавшие во встрече, подготовили совместный отчёт." },
-        { "id": "fc_tr_b2_01_2", "front": "Okuduğum", "ipa": "[o-ku-du-UM]", "partOfSpeech": "sıfat-fiil", "backUz": "Men o‘qigan (obyekt sifatdoshi)", "backRu": "Прочитанный мной (объектное причастие)", "example": "Okuduğum makalede güncel veriler yer alıyordu.", "exampleUz": "Men o‘qigan maqolada dolzarb ma’lumotlar o‘rin olgan edi.", "exampleRu": "В статье, которую я читал, содержались актуальные данные." },
-        { "id": "fc_tr_b2_01_3", "front": "Sunacağımız", "ipa": "[su-na-ca-ı-MIZ]", "partOfSpeech": "sıfat-fiil", "backUz": "Biz taqdim etadigan (kelasi obyekt)", "backRu": "Который мы представим (будущее время)", "example": "Yarın sunacağımız proje bütçeyi yarıya indirecek.", "exampleUz": "Ertaga taqdim etadigan loyihamiz budjetni yarmiga qisqartiradi.", "exampleRu": "Проект, который мы представим завтра, сократит бюджет вдвое." },
-        { "id": "fc_tr_b2_01_4", "front": "Anlatmak", "ipa": "[an-lat-MAK]", "partOfSpeech": "fiil", "backUz": "Bayon qilmoq, hikoya/izoh qilmoq (≠ anglatmoq)", "backRu": "Рассказывать, излагать (≠ означать)", "example": "Yazar, göç olgusunu sade bir dille anlatıyor.", "exampleUz": "Muallif migratsiya hodisasini sodda tilda bayon qiladi.", "exampleRu": "Автор описывает явление миграции простым языком." }
+        {
+          "id": "fc_tr_b2_01_1",
+          "front": "Katılan",
+          "ipa": "[ka-tı-LAN]",
+          "partOfSpeech": "sıfat-fiil",
+          "backUz": "Qatnashgan / qatnashayotgan (subyekt)",
+          "backRu": "Участвовавший / участвующий (субъект)",
+          "example": "Toplantıya katılan uzmanlar ortak bir rapor hazırladı.",
+          "exampleUz": "Yig‘ilishda qatnashgan mutaxassislar qo‘shma hisobot tayyorladi.",
+          "exampleRu": "Эксперты, участвовавшие во встрече, подготовили совместный отчёт."
+        },
+        {
+          "id": "fc_tr_b2_01_2",
+          "front": "Okuduğum",
+          "ipa": "[o-ku-du-UM]",
+          "partOfSpeech": "sıfat-fiil",
+          "backUz": "Men o‘qigan (obyekt sifatdoshi)",
+          "backRu": "Прочитанный мной (объектное причастие)",
+          "example": "Okuduğum makalede güncel veriler yer alıyordu.",
+          "exampleUz": "Men o‘qigan maqolada dolzarb ma’lumotlar o‘rin olgan edi.",
+          "exampleRu": "В статье, которую я читал, содержались актуальные данные."
+        },
+        {
+          "id": "fc_tr_b2_01_3",
+          "front": "Sunacağımız",
+          "ipa": "[su-na-ca-ı-MIZ]",
+          "partOfSpeech": "sıfat-fiil",
+          "backUz": "Biz taqdim etadigan (kelasi obyekt)",
+          "backRu": "Который мы представим (будущее время)",
+          "example": "Yarın sunacağımız proje bütçeyi yarıya indirecek.",
+          "exampleUz": "Ertaga taqdim etadigan loyihamiz budjetni yarmiga qisqartiradi.",
+          "exampleRu": "Проект, который мы представим завтра, сократит бюджет вдвое."
+        },
+        {
+          "id": "fc_tr_b2_01_4",
+          "front": "Anlatmak",
+          "ipa": "[an-lat-MAK]",
+          "partOfSpeech": "fiil",
+          "backUz": "Bayon qilmoq, hikoya/izoh qilmoq (≠ anglatmoq)",
+          "backRu": "Рассказывать, излагать (≠ означать)",
+          "example": "Yazar, göç olgusunu sade bir dille anlatıyor.",
+          "exampleUz": "Muallif migratsiya hodisasini sodda tilda bayon qiladi.",
+          "exampleRu": "Автор описывает явление миграции простым языком."
+        }
       ],
       "masteryQuestions": [
         {
@@ -309,7 +403,14 @@
         ]
       },
       "falseFriends": [
-        { "turkish": "anlatmak", "turkishMeaningUz": "hikoya qilmoq, bayon etmoq, tushuntirmoq", "turkishMeaningRu": "рассказывать, излагать, объяснять", "uzbekLookalike": "anglatmoq", "uzbekMeaning": "ma’no bildirmoq (TR: anlamına gelmek / ifade etmek)", "exampleTr": "Bu belgesel İstanbul'un tarihini etkileyici biçimde anlatıyor." }
+        {
+          "turkish": "anlatmak",
+          "turkishMeaningUz": "hikoya qilmoq, bayon etmoq, tushuntirmoq",
+          "turkishMeaningRu": "рассказывать, излагать, объяснять",
+          "uzbekLookalike": "anglatmoq",
+          "uzbekMeaning": "ma’no bildirmoq (TR: anlamına gelmek / ifade etmek)",
+          "exampleTr": "Bu belgesel İstanbul'un tarihini etkileyici biçimde anlatıyor."
+        }
       ],
       "culturalNoteUz": "Turk akademik va jurnalistika uslubida bitta gap ichida bir nechta sifatdosh zanjiri («geçen yıl yayımlanan ve uzmanların sıkça atıf yaptığı rapor») juda keng ishlatiladi; tarjimani har doim oxirgi otdan boshlab o‘qing!",
       "culturalNoteRu": "В турецкой академической речи и прессе часто встречаются длинные цепочки причастий перед определяемым существительным; для понимания смысла начинайте разбор с главного существительного в конце конструкции.",
@@ -335,10 +436,34 @@
       "hookRu": "В турецких новостях каждые 10 секунд звучит «karar alındı, proje açıklandı, görüşmeler yapıldı». Почему где-то -ın, где-то -n, а где-то -ıl? Разберём 3 чётких правила!",
       "dialogueAudioId": "audio_tr_b2_02",
       "dialogueLines": [
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "İyi akşamlar sayın seyirciler. Şehir içi raylı sistem projesi bugün bakanlık tarafından resmen açıklandı.", "uz": "Xayrli kech, aziz tomoshabinlar. Shahar ichi temir yo‘l tizimi loyihasi bugun vazirlik tomonidan rasman e’lon qilindi.", "ru": "Добрый вечер, уважаемые зрители. Проект городской рельсовой системы сегодня был официально объявлен министерством." },
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "İlk etapta üç yeni istasyonun açılması planlanıyor. Belediye yetkilileri ve mühendisler sabah saatlerinde bir araya gelip görüştü.", "uz": "Birinchi bosqichda uchta yangi bekat ochilishi rejalashtirilmoqda. Shahar hokimligi vakillari va muhandislar ertalab uchrashib muzokara olib bordi.", "ru": "На первом этапе планируется открытие трёх новых станций. Представители муниципалитета и инженеры встретились утром и провели переговоры." },
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Toplantıda çevre koruma önlemleri üzerinde özellikle duruldu ve yeni kararlar oy birliğiyle alındı.", "uz": "Yig‘ilishda atrof-muhitni muhofaza qilish choralariga alohida to‘xtalindi va yangi qarorlar bir ovozdan qabul qilindi.", "ru": "На встрече особое внимание уделили мерам по охране окружающей среды, и новые решения были приняты единогласно." },
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Ayrıca bütçe detaylarının kamuoyundan saklanmayacağı, tüm verilerin şeffaf biçimde paylaşılacağı bildirildi.", "uz": "Shuningdek, budjet tafsilotlari jamoatchilikdan yashirilmasligi, barcha ma’lumotlar shaffof tarzda e’lon qilinishi ma’lum qilindi.", "ru": "Также было сообщено, что детали бюджета не будут скрываться от общественности, а все данные будут опубликованы прозрачно." }
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "İyi akşamlar sayın seyirciler. Şehir içi raylı sistem projesi bugün bakanlık tarafından resmen açıklandı.",
+          "uz": "Xayrli kech, aziz tomoshabinlar. Shahar ichi temir yo‘l tizimi loyihasi bugun vazirlik tomonidan rasman e’lon qilindi.",
+          "ru": "Добрый вечер, уважаемые зрители. Проект городской рельсовой системы сегодня был официально объявлен министерством."
+        },
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "İlk etapta üç yeni istasyonun açılması planlanıyor. Belediye yetkilileri ve mühendisler sabah saatlerinde bir araya gelip görüştü.",
+          "uz": "Birinchi bosqichda uchta yangi bekat ochilishi rejalashtirilmoqda. Shahar hokimligi vakillari va muhandislar ertalab uchrashib muzokara olib bordi.",
+          "ru": "На первом этапе планируется открытие трёх новых станций. Представители муниципалитета и инженеры встретились утром и провели переговоры."
+        },
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Toplantıda çevre koruma önlemleri üzerinde özellikle duruldu ve yeni kararlar oy birliğiyle alındı.",
+          "uz": "Yig‘ilishda atrof-muhitni muhofaza qilish choralariga alohida to‘xtalindi va yangi qarorlar bir ovozdan qabul qilindi.",
+          "ru": "На встрече особое внимание уделили мерам по охране окружающей среды, и новые решения были приняты единогласно."
+        },
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "Ayrıca bütçe detaylarının kamuoyundan saklanmayacağı, tüm verilerin şeffaf biçimde paylaşılacağı bildirildi.",
+          "uz": "Shuningdek, budjet tafsilotlari jamoatchilikdan yashirilmasligi, barcha ma’lumotlar shaffof tarzda e’lon qilinishi ma’lum qilindi.",
+          "ru": "Также было сообщено, что детали бюджета не будут скрываться от общественности, а все данные будут опубликованы прозрачно."
+        }
       ],
       "carousel": [
         {
@@ -347,7 +472,7 @@
           "badgeRu": "Страдательный залог · 3 правила",
           "title": "-n / -ın / -ıl: qaysi fe’lga qaysi biri?",
           "titleRu": "Выбор между -n, -ın и -ıl",
-          "turkishText": "Unli → -n (açıkla-n-mak)  |  «l» → -ın (al-ın-mak, bil-in-mek)  |  Boshqa undosh → -ıl (yap-ıl-mak)",
+          "turkishText": "Ünlü → -n (açıkla-n-mak)  |  «l» → -ın (al-ın-mak, bil-in-mek)  |  Diğer ünsüz → -ıl (yap-ıl-mak)",
           "pronunciation": "Unli + n  ·  L + ın/in/un/ün  ·  Boshqa undosh + ıl/il/ul/ül",
           "uzExplanation": "1) Unli bilan tugagan fe’llarga «-n» (okunmak, başlanmak); 2) «l» bilan tugaganlarga «-ın/-in/-un/-ün» (alınmak, bulunmak, silinmek — ❌ alılmak emas!); 3) Qolgan barcha undoshlarga «-ıl/-il/-ul/-ül» (yazılmak, açılmak) qo‘shiladi.",
           "ruExplanation": "1) После гласной — «-n» (okunmak); 2) после «l» — «-ın/-in/-un/-ün» (alınmak, bilinmek); 3) после всех остальных согласных — «-ıl/-il/-ul/-ül» (yazılmak, yapılmak)."
@@ -358,7 +483,7 @@
           "badgeRu": "Возвратный vs Страдательный",
           "title": "O‘zlik (-ın) va Majhul (-ıl/-ın) farqi",
           "titleRu": "Различие возвратного и страдательного залогов",
-          "turkishText": "Çocuk yıkandı (Dönüşlü: o‘zi yuvindi)  |  Sokaklar yıkandı (Edilgen: birov tomonidan yuvildi)",
+          "turkishText": "Çocuk yıkandı (Dönüşlü)  |  Sokaklar yıkandı (Edilgen)",
           "uzExplanation": "Dönüşlü nisbatda ega harakatni O‘ZI ustida bajaradi (giyinmek = kiyinmoq, hazırlanmak = tayyorlanmoq, sevinmek = quvonmoq). Edilgen nisbatda esa harakatni boshqa shaxs bajaradi va kerak bo‘lsa «tarafından» (tomonidan) bilan ko‘rsatiladi.",
           "ruExplanation": "В возвратном залоге (Dönüşlü) субъект совершает действие над собой (giyinmek, hazırlanmak). В страдательном (Edilgen) действие совершается извне; деятель может вводиться словом «tarafından»."
         },
@@ -376,7 +501,7 @@
           "kind": "uzbek_contrast",
           "badgeUz": "Özbekçe ↔ Türkçe",
           "badgeRu": "Узбекский ↔ Турецкий",
-          "title": "Egasiz majhul (İmpersonal Passive) — o‘zbekchada kam, turkchada keng!",
+          "title": "Egasiz majhul (Impersonal Passive) — o‘zbekchada kam, turkchada keng!",
           "titleRu": "Безличный пассив в турецком",
           "turkishText": "Burada sigara içilmez · Kütüphanede sessiz olunur · Konu üzerinde duruldu",
           "uzExplanation": "Turk tilida o‘timsiz fe’llardan ham majhul yasaladi: «Buradan geçilmez» (Bu yerdan o‘tilmaydi), «Pazar günleri geç kalkılır» (Yakshanba kunlari kech turiladi). Bu uslub qoidalar va yangiliklarda juda tabiiy!",
@@ -388,12 +513,12 @@
           "badgeRu": "Ложный друг · Пресса",
           "title": "saklamak ≠ himoya qilib saqlamoq (korumak)!",
           "titleRu": "saklamak — «прятать/скрывать», а «охранять» — korumak!",
-          "turkishText": "saklamak (yashirmoq, bekitmoq)  ≠  korumak (muhofaza qilmoq, asramoq)",
+          "turkishText": "saklamak ≠ korumak",
           "pronunciation": "[sak-la-MAK ≠ ko-ru-MAK]",
           "uzExplanation": "O‘zbekcha «tabiatni saqlash» ni «doğayı saklamak» desangiz, «tabiatni yashirib qo‘yish» ma’nosi chiqadi! Muhofaza qilish = «korumak» («çevre koruma»), sir tutish yoki bekitish = «saklamak» («gerçeği saklamak»).",
           "ruExplanation": "«Saklamak» означает «прятать, скрывать» (или хранить в укромном месте). «Охранять / защищать (природу, права)» по-турецки — «korumak».",
           "wrongUzbekTransfer": "Doğayı saklamak için yeni yasalar çıkarıldı. (❌ Tabiatni yashirish uchun)",
-          "naturalTurkish": "Doğayı korumak için yeni yasalar çıkarıldı. (✅ Tabiatni muhofaza qilish uchun)"
+          "naturalTurkish": "Doğayı korumak için yeni yasalar çıkarıldı."
         }
       ],
       "grammarLab": {
@@ -404,13 +529,34 @@
         "rootMeaningRu": "объяви / поясни",
         "harmonyType": "4-way",
         "chain": [
-          { "suffix": "-n", "surfaceForm": "açıklan", "triggerVowel": "a (unli bilan tugaydi)", "ruleNoteUz": "Fe’l negizi «a» unlisi bilan tugagani uchun majhul nisbat «-n» bilan yasaladi (❌ açıklayıl emas!).", "ruleNoteRu": "Основа оканчивается на гласную «a», поэтому страдательный залог образуется с «-n».", "meaningUz": "e’lon qilin-", "meaningRu": "быть объявленным" },
-          { "suffix": "-dı", "surfaceForm": "açıklandı", "triggerVowel": "a (kalın, düz) + n (jarangli)", "ruleNoteUz": "«n» jarangli va «a» qalin bo‘lgani uchun o‘tgan zamon «-dı» qo‘shiladi.", "ruleNoteRu": "После звонкой «n» и твёрдой «a» добавляется прошедшее время «-dı».", "meaningUz": "e’lon qilindi", "meaningRu": "было объявлено" }
+          {
+            "suffix": "-n",
+            "surfaceForm": "açıklan",
+            "triggerVowel": "a (unli bilan tugaydi)",
+            "ruleNoteUz": "Fe’l negizi «a» unlisi bilan tugagani uchun majhul nisbat «-n» bilan yasaladi (❌ açıklayıl emas!).",
+            "ruleNoteRu": "Основа оканчивается на гласную «a», поэтому страдательный залог образуется с «-n».",
+            "meaningUz": "e’lon qilin-",
+            "meaningRu": "быть объявленным"
+          },
+          {
+            "suffix": "-dı",
+            "surfaceForm": "açıklandı",
+            "triggerVowel": "a (kalın, düz) + n (jarangli)",
+            "ruleNoteUz": "«n» jarangli va «a» qalin bo‘lgani uchun o‘tgan zamon «-dı» qo‘shiladi.",
+            "ruleNoteRu": "После звонкой «n» и твёрдой «a» добавляется прошедшее время «-dı».",
+            "meaningUz": "e’lon qilindi",
+            "meaningRu": "было объявлено"
+          }
         ],
         "challengePromptUz": "«Qaror bir ovozdan qabul qilindi» (almak = olmoq/qabul qilmoq) gapiga qaysi majhul shakl to‘g‘ri?",
         "challengePromptRu": "Выберите верную пассивную форму от «almak» для «Решение было принято единогласно»:",
         "challengeStem": "Karar oy birliğiyle ___.",
-        "challengeOptions": ["alıldı", "alındı", "alandı", "aldırıldı"],
+        "challengeOptions": [
+          "alıldı",
+          "alındı",
+          "alandı",
+          "aldırıldı"
+        ],
         "correctOptionIndex": 1,
         "explanationUz": "«al-» fe’li «l» harfi bilan tugagani uchun «-ıl» emas, «-ın» qo‘shiladi: al + ın + dı → «alındı».",
         "explanationRu": "Глагол «al-» оканчивается на «l», поэтому выбирается аффикс «-ın», а не «-ıl»: «alındı»."
@@ -475,7 +621,10 @@
           "text": "«Yangi qoida ertaga vazirlik tomonidan e’lon qilinadi» gapidagi bo‘sh joyni «açıklamak» fe’lining kelasi zamon majhul shaklida to‘ldiring:",
           "textRu": "Заполните пропуск пассивной формой будущего времени от глагола «açıklamak» («Новое правило будет объявлено министерством завтра»):",
           "blankTemplate": "Yeni kural yarın bakanlık tarafından ___.",
-          "acceptedAnswers": ["açıklanacak", "Yeni kural yarın bakanlık tarafından açıklanacak"],
+          "acceptedAnswers": [
+            "açıklanacak",
+            "Yeni kural yarın bakanlık tarafından açıklanacak"
+          ],
           "explanation": "«açıkla-» unli bilan tugaydi → majhul «-n» + kelasi «-acak» = «açıklanacak».",
           "explanationRu": "Основа на гласную «açıkla-» + пассив «-n» + будущее время «-acak» → «açıklanacak».",
           "wrongFeedback": "«açıkla-» ga avval «-n» (majhul), so‘ng «-acak» qo‘shiladi: «açıklanacak».",
@@ -509,10 +658,50 @@
         }
       },
       "flashcards": [
-        { "id": "fc_tr_b2_02_1", "front": "Açıklanmak", "ipa": "[a-çık-lan-MAK]", "partOfSpeech": "fiil (edilgen)", "backUz": "E’lon qilinmoq, izohlanmoq", "backRu": "Быть объявленным, разъясняться", "example": "Sınav sonuçları cuma günü açıklanacak.", "exampleUz": "Imtihon natijalari juma kuni e’lon qilinadi.", "exampleRu": "Результаты экзамена будут объявлены в пятницу." },
-        { "id": "fc_tr_b2_02_2", "front": "Alınmak", "ipa": "[a-lın-MAK]", "partOfSpeech": "fiil (edilgen)", "backUz": "Qabul qilinmoq / olinmoq (l → -ın)", "backRu": "Приниматься / браться (после l → -ın)", "example": "Yönetim kurulunda önemli önlemler alındı.", "exampleUz": "Boshqaruv kengashida muhim choralar ko‘rildi (qabul qilindi).", "exampleRu": "На заседании правления были приняты важные меры." },
-        { "id": "fc_tr_b2_02_3", "front": "Görüşmek", "ipa": "[gö-rüş-MEK]", "partOfSpeech": "fiil (işteş)", "backUz": "Uchrashmoq, muzokara olib bormoq", "backRu": "Встречаться, вести переговоры", "example": "İki ülke temsilcileri Ankara'da görüştü.", "exampleUz": "Ikki davlat vakillari Anqarada muzokara o‘tkazdi.", "exampleRu": "Представители двух стран провели переговоры в Анкаре." },
-        { "id": "fc_tr_b2_02_4", "front": "Saklamak", "ipa": "[sak-la-MAK]", "partOfSpeech": "fiil", "backUz": "Yashirmoq, sir tutmoq (≠ korumak: asramoq)", "backRu": "Прятать, скрывать (≠ korumak: охранять)", "example": "Gerçekler halktan uzun süre saklanamaz.", "exampleUz": "Haqiqat xalqdan uzoq vaqt yashirila olmaydi.", "exampleRu": "Правду невозможно долго скрывать от людей." }
+        {
+          "id": "fc_tr_b2_02_1",
+          "front": "Açıklanmak",
+          "ipa": "[a-çık-lan-MAK]",
+          "partOfSpeech": "fiil (edilgen)",
+          "backUz": "E’lon qilinmoq, izohlanmoq",
+          "backRu": "Быть объявленным, разъясняться",
+          "example": "Sınav sonuçları cuma günü açıklanacak.",
+          "exampleUz": "Imtihon natijalari juma kuni e’lon qilinadi.",
+          "exampleRu": "Результаты экзамена будут объявлены в пятницу."
+        },
+        {
+          "id": "fc_tr_b2_02_2",
+          "front": "Alınmak",
+          "ipa": "[a-lın-MAK]",
+          "partOfSpeech": "fiil (edilgen)",
+          "backUz": "Qabul qilinmoq / olinmoq (l → -ın)",
+          "backRu": "Приниматься / браться (после l → -ın)",
+          "example": "Yönetim kurulunda önemli önlemler alındı.",
+          "exampleUz": "Boshqaruv kengashida muhim choralar ko‘rildi (qabul qilindi).",
+          "exampleRu": "На заседании правления были приняты важные меры."
+        },
+        {
+          "id": "fc_tr_b2_02_3",
+          "front": "Görüşmek",
+          "ipa": "[gö-rüş-MEK]",
+          "partOfSpeech": "fiil (işteş)",
+          "backUz": "Uchrashmoq, muzokara olib bormoq",
+          "backRu": "Встречаться, вести переговоры",
+          "example": "İki ülke temsilcileri Ankara'da görüştü.",
+          "exampleUz": "Ikki davlat vakillari Anqarada muzokara o‘tkazdi.",
+          "exampleRu": "Представители двух стран провели переговоры в Анкаре."
+        },
+        {
+          "id": "fc_tr_b2_02_4",
+          "front": "Saklamak",
+          "ipa": "[sak-la-MAK]",
+          "partOfSpeech": "fiil",
+          "backUz": "Yashirmoq, sir tutmoq (≠ korumak: asramoq)",
+          "backRu": "Прятать, скрывать (≠ korumak: охранять)",
+          "example": "Gerçekler halktan uzun süre saklanamaz.",
+          "exampleUz": "Haqiqat xalqdan uzoq vaqt yashirila olmaydi.",
+          "exampleRu": "Правду невозможно долго скрывать от людей."
+        }
       ],
       "masteryQuestions": [
         {
@@ -568,7 +757,12 @@
           "difficulty": "medium",
           "text": "«İki şirket yeni iş birliği şartlarında ___» gapiga o‘zaro kelishuvni bildiruvchi işteş fe’lni tanlang:",
           "textRu": "Выберите глагол взаимного залога для «Две компании договорились об условиях сотрудничества»:",
-          "options": ["anlaşıldı", "uzlaştı", "saklandı", "giyindi"],
+          "options": [
+            "anlaşıldı",
+            "uzlaştı",
+            "saklandı",
+            "giyindi"
+          ],
           "correctIndex": 1,
           "explanation": "«uzlaşmak» (o‘zaro murosaga/kelishuvga kelmoq) — işteş nisbatdagi faol fe’l: «İki şirket ... uzlaştı».",
           "explanationRu": "«uzlaşmak» (прийти к соглашению) — глагол взаимного залога, сочетающийся с подлежащим «iki şirket».",
@@ -604,7 +798,14 @@
         ]
       },
       "falseFriends": [
-        { "turkish": "saklamak", "turkishMeaningUz": "yashirmoq, sir tutmoq", "turkishMeaningRu": "прятать, скрывать", "uzbekLookalike": "saqlamoq", "uzbekMeaning": "muhofaza qilmoq, asramoq (TR: korumak)", "exampleTr": "Bütçe raporu kamuoyundan saklanmamalıdır." }
+        {
+          "turkish": "saklamak",
+          "turkishMeaningUz": "yashirmoq, sir tutmoq",
+          "turkishMeaningRu": "прятать, скрывать",
+          "uzbekLookalike": "saqlamoq",
+          "uzbekMeaning": "muhofaza qilmoq, asramoq (TR: korumak)",
+          "exampleTr": "Bütçe raporu kamuoyundan saklanmamalıdır."
+        }
       ],
       "culturalNoteUz": "Turkiyadagi rasmiy ogohlantirish lavhalarida «Girilmez» (Kirish taqiqlanadi), «Park Yapılmaz» (To‘xtash mumkin emas) kabi egasiz majhul buyruqlar keskin «Taqiqlanadi!» so‘zidan ko‘ra ko‘proq qo‘llanadi.",
       "culturalNoteRu": "На табличках и в правилах Турции преобладают безличные пассивные формы («Girilmez», «Sigara içilmez»), звучащие более нейтрально и официально.",
@@ -630,10 +831,34 @@
       "hookRu": "Как сказать в офисе «Мы поручили дизайнеру переделать отчёт» или «Я отдал машину в ремонт»? В турецком понудительный залог (Ettirgen) решает это одним глаголом!",
       "dialogueAudioId": "audio_tr_b2_03",
       "dialogueLines": [
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Sardor, müşteri sunumu hazır mı? Grafikleri tasarım ekibine yenilettin mi?", "uz": "Sardor, mijoz taqdimoti tayyormi? Grafiklarni dizayn jamoasiga yangilatdingmi?", "ru": "Сардор, презентация для клиента готова? Ты попросил команду дизайна обновить графики?" },
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Evet, sabah hepsini güncellettim. Ayrıca sözleşme metnini hukuk birimine kontrol ettirdik.", "uz": "Ha, ertalab hammasini yangilatdim. Shuningdek, shartnoma matnini huquq bo‘limiga tekshirtirdik.", "ru": "Да, утром я отдал всё на обновление. Кроме того, мы проверили текст договора через юридический отдел." },
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Harika! Peki bozulan projeksiyon cihazını teknik servise tamir ettirdiniz mi?", "uz": "Ajoyib! Xo‘sh, buzilgan proyektor qurilmasini texnik servisga tuzattirdingizmi?", "ru": "Отлично! А сломанный проектор вы уже отдали в ремонт в техсервис?" },
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "İdari işler müdürüne arattım, öğleye kadar onarımını yaptırtacak. Yeni sistemi sorunsuz kullanabileceğiz.", "uz": "Ma’muriy ishlar mudiriga qo‘ng‘iroq qildirdim, tushgacha ta’mirini qildirib beradi. Yangi tizimni muammosiz ishlata olamiz.", "ru": "Я попросил начальника хозотдела позвонить им, он организует ремонт к обеду. Сможем пользоваться новой системой без сбоев." }
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Sardor, müşteri sunumu hazır mı? Grafikleri tasarım ekibine yenilettin mi?",
+          "uz": "Sardor, mijoz taqdimoti tayyormi? Grafiklarni dizayn jamoasiga yangilatdingmi?",
+          "ru": "Сардор, презентация для клиента готова? Ты попросил команду дизайна обновить графики?"
+        },
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "Evet, sabah hepsini güncellettim. Ayrıca sözleşme metnini hukuk birimine kontrol ettirdik.",
+          "uz": "Ha, ertalab hammasini yangilatdim. Shuningdek, shartnoma matnini huquq bo‘limiga tekshirtirdik.",
+          "ru": "Да, утром я отдал всё на обновление. Кроме того, мы проверили текст договора через юридический отдел."
+        },
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Harika! Peki bozulan projeksiyon cihazını teknik servise tamir ettirdiniz mi?",
+          "uz": "Ajoyib! Xo‘sh, buzilgan proyektor qurilmasini texnik servisga tuzattirdingizmi?",
+          "ru": "Отлично! А сломанный проектор вы уже отдали в ремонт в техсервис?"
+        },
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "İdari işler müdürüne arattım, öğleye kadar onarımını yaptırtacak. Yeni sistemi sorunsuz kullanabileceğiz.",
+          "uz": "Ma’muriy ishlar mudiriga qo‘ng‘iroq qildirdim, tushgacha ta’mirini qildirib beradi. Yangi tizimni muammosiz ishlata olamiz.",
+          "ru": "Я попросил начальника хозотдела позвонить им, он организует ремонт к обеду. Сможем пользоваться новой системой без сбоев."
+        }
       ],
       "carousel": [
         {
@@ -642,7 +867,7 @@
           "badgeRu": "Каузатив · 3 основных аффикса",
           "title": "-t, -dır/-tır va -ır/-ar qoidalari",
           "titleRu": "Правила выбора -t, -dır/-tır и -ır/-ar",
-          "turkishText": "Ko‘p bo‘g‘inli + unli/r/l → -t (hazırla-t, otur-t)  |  Ko‘pchilik fe’l → -dır/-tır (yap-tır, bil-dir)  |  Qisqa fe’llar → -ır/-er/-ar (bit-ir, çık-ar)",
+          "turkishText": "Çok heceli + ünlü/r/l → -t (hazırla-t, otur-t)  |  Genel → -dır/-tır (yap-tır, bil-dir)  |  Kısa fiiller → -ır/-er/-ar (bit-ir, çık-ar)",
           "uzExplanation": "1) 2+ bo‘g‘inli va unli, «r» yoki «l» bilan tugagan fe’llar «-t» oladi (hazırlatmak, temizletmek, bekle-t-mek); 2) Asosiy standart qo‘shimcha «-dır/-dir/-dur/-dür / -tır/-tir/-tur/-tür» (yaptırmak, açtırmak, yazdırmak); 3) Ayrim 1 bo‘g‘inli fe’llar «-ır/-ar» oladi (bitirmek, düşürmek, çıkarmak).",
           "ruExplanation": "1) Многосложные основы на гласную, r или l принимают «-t» (hazırlatmak, temizletmek); 2) стандартный аффикс — «-dır/-tır» (yaptırmak, bildirmek); 3) ряд односложных глаголов берёт «-ır/-ar» (bitirmek, çıkarmak)."
         },
@@ -672,7 +897,7 @@
           "badgeRu": "Ложный друг · Офисная ошибка",
           "title": "işletmek ≠ foydalanmoq (kullanmak)!",
           "titleRu": "işletmek — «управлять бизнесом», НЕ «пользоваться»!",
-          "turkishText": "kullanmak (ishlatmoq / foydalanmoq)  ≠  işletmek (korxona/do‘kon yurgizmoq)",
+          "turkishText": "kullanmak ≠ işletmek",
           "pronunciation": "[kul-lan-MAK ≠ iş-let-MEK]",
           "uzExplanation": "O‘zbekcha «Bu dasturni har kuni ishlatamiz» ni «Bu programı işletiyoruz» desangiz, xato bo‘ladi! Asbob, telefon, dasturdan foydalanish = «kullanmak». «İşletmek» esa korxona, kafe, mehmonxona yurgizish («kafe işletmek») yoki hazillashib laqillatishdir!",
           "ruExplanation": "Пользоваться программой, телефоном, оборудованием — «kullanmak». Глагол «işletmek» означает «вести бизнес / эксплуатировать предприятие» («otel işletmek»).",
@@ -688,14 +913,43 @@
         "rootMeaningRu": "делай",
         "harmonyType": "consonant_mutation",
         "chain": [
-          { "suffix": "-tır", "surfaceForm": "yaptır", "triggerVowel": "p (Fıstıkçı Şahap) + a", "ruleNoteUz": "«p» jarangsiz bo‘lgani uchun «-dır → -tır» bo‘ladi: yaptırmak (qildirmoq).", "ruleNoteRu": "После глухой «p» аффикс оглушается в «-tır»: yaptırmak.", "meaningUz": "qildir-", "meaningRu": "заставить/поручить сделать" },
-          { "suffix": "-t", "surfaceForm": "yaptırt", "triggerVowel": "r bilan tugagan 2 bo‘g‘inli negiz", "ruleNoteUz": "«yaptır» ikki bo‘g‘inli va «r» bilan tugagani uchun ikkinchi orttirma «-t» bo‘ladi.", "ruleNoteRu": "Двусложная основа на «r» принимает второй каузативный аффикс «-t».", "meaningUz": "birov orqali qildir-", "meaningRu": "поручить сделать через посредника" },
-          { "suffix": "-tım", "surfaceForm": "yaptırttım", "triggerVowel": "t (jarangsiz) + ı", "ruleNoteUz": "O‘tgan zamon «-tı» + «-m» qo‘shilib qo‘sh «tt» hosil bo‘ladi.", "ruleNoteRu": "Прошедшее время «-tı» + «-m» образует удвоенное «tt».", "meaningUz": "(vositachi orqali) qildirdim", "meaningRu": "я организовал выполнение (через кого-то)" }
+          {
+            "suffix": "-tır",
+            "surfaceForm": "yaptır",
+            "triggerVowel": "p (Fıstıkçı Şahap) + a",
+            "ruleNoteUz": "«p» jarangsiz bo‘lgani uchun «-dır → -tır» bo‘ladi: yaptırmak (qildirmoq).",
+            "ruleNoteRu": "После глухой «p» аффикс оглушается в «-tır»: yaptırmak.",
+            "meaningUz": "qildir-",
+            "meaningRu": "заставить/поручить сделать"
+          },
+          {
+            "suffix": "-t",
+            "surfaceForm": "yaptırt",
+            "triggerVowel": "r bilan tugagan 2 bo‘g‘inli negiz",
+            "ruleNoteUz": "«yaptır» ikki bo‘g‘inli va «r» bilan tugagani uchun ikkinchi orttirma «-t» bo‘ladi.",
+            "ruleNoteRu": "Двусложная основа на «r» принимает второй каузативный аффикс «-t».",
+            "meaningUz": "birov orqali qildir-",
+            "meaningRu": "поручить сделать через посредника"
+          },
+          {
+            "suffix": "-tım",
+            "surfaceForm": "yaptırttım",
+            "triggerVowel": "t (jarangsiz) + ı",
+            "ruleNoteUz": "O‘tgan zamon «-tı» + «-m» qo‘shilib qo‘sh «tt» hosil bo‘ladi.",
+            "ruleNoteRu": "Прошедшее время «-tı» + «-m» образует удвоенное «tt».",
+            "meaningUz": "(vositachi orqali) qildirdim",
+            "meaningRu": "я организовал выполнение (через кого-то)"
+          }
         ],
         "challengePromptUz": "«Men hisobotni mutaxassisga tayyorlatdim» (hazırlamak = tayyorlamoq) gapiga to‘g‘ri shaklni tanlang:",
         "challengePromptRu": "Выберите верный каузатив от «hazırlamak» («Я поручил специалисту подготовить отчёт»):",
         "challengeStem": "Raporu uzmana ___.",
-        "challengeOptions": ["hazırladırdım", "hazırlattım", "hazırladım", "hazırlantım"],
+        "challengeOptions": [
+          "hazırladırdım",
+          "hazırlattım",
+          "hazırladım",
+          "hazırlantım"
+        ],
         "correctOptionIndex": 1,
         "explanationUz": "«hazırla-» ko‘p bo‘g‘inli va unli bilan tugaydi → «-t» (hazırlat-) + o‘tgan zamon «-tı» + «-m» = «hazırlattım».",
         "explanationRu": "Многосложная основа на гласную «hazırla-» принимает «-t» → «hazırlattım»."
@@ -704,7 +958,7 @@
         "scenario": "Ofisda rahbar bilan topshiriq va servis holatini kelishish",
         "scenarioRu": "Согласование рабочих поручений и сервисных задач в офисе",
         "targetPhrase": "Sözleşmeyi hukuk ekibine incelettik, eksik belgeleri de yarına kadar hazırlatıyoruz.",
-        "pronunciationGuide": "[söz-leş-me-Yİ hu-KUK e-ki-bi-NE in-ce-let-TİK · ha-zır-la-tı-YO-ruz]",
+        "pronunciationGuide": "[söz-leş-me-Yİ hu-KUK e-ki-bi-NE in-ce-let-TİK · ha-zır-la-TI-yo-ruz]",
         "meaningUz": "Shartnomani huquq jamoasiga tekshirtirdik, yetishmayotgan hujjatlarni ham ertagacha tayyorlatyapmiz.",
         "meaningRu": "Мы отдали договор на проверку юристам, а недостающие документы поручили подготовить к завтрашнему дню.",
         "roleplayPromptTr": "Toplantı öncesi sunum dosyaları ve teknik ekipman hazır mı?",
@@ -719,7 +973,7 @@
           "«kontrol etmek → kontrol ettirmek», «tamir etmek → tamir ettirmek» juftliklari ishxona nutqida eng ko‘p ishlatiladi."
         ],
         "tipsRu": [
-          "Запомните короткий «-t» у многосложных глаголов на гласную: hazırlatmak, inceletmek, güncellemek → güncellettirmek.",
+          "Запомните короткий «-t» у многосложных глаголов на гласную: hazırlatmak, inceletmek, güncellemek → güncelletmek.",
           "Связки «kontrol ettirmek» и «tamir ettirmek» — основа деловой и бытовой речи."
         ]
       },
@@ -759,8 +1013,16 @@
           "difficulty": "medium",
           "text": "«Hisobotni dizayn jamoasiga qayta tayyorlatdik» gapini to‘g‘ri turkcha tartibda yig‘ing:",
           "textRu": "Соберите предложение «Мы поручили команде дизайна заново подготовить отчёт»:",
-          "orderedTokens": ["Raporu", "tasarım", "ekibine", "yeniden", "hazırlattık"],
-          "acceptedAnswers": ["Raporu tasarım ekibine yeniden hazırlattık"],
+          "orderedTokens": [
+            "Raporu",
+            "tasarım",
+            "ekibine",
+            "yeniden",
+            "hazırlattık"
+          ],
+          "acceptedAnswers": [
+            "Raporu tasarım ekibine yeniden hazırlattık"
+          ],
           "explanation": "Obyekt («Raporu») + ijrochi («tasarım ekibine») + ravish («yeniden») + orttirma kesim («hazırlattık»).",
           "explanationRu": "Объект («Raporu») + исполнитель в дательном падеже («tasarım ekibine») + наречие («yeniden») + глагол («hazırlattık»).",
           "wrongFeedback": "Obyekt («Raporu») boshida, ijrochi («tasarım ekibine») undan keyin, fe’l («hazırlattık») oxirida turadi.",
@@ -794,10 +1056,50 @@
         }
       },
       "flashcards": [
-        { "id": "fc_tr_b2_03_1", "front": "Yaptırmak", "ipa": "[yap-tır-MAK]", "partOfSpeech": "fiil (ettirgen)", "backUz": "Qildirmoq, buyurtma bermoq", "backRu": "Поручать сделать, заказывать", "example": "Ofis için yeni kartvizitler yaptırdık.", "exampleUz": "Ofis uchun yangi tashrif qog‘ozlari qildirdik.", "exampleRu": "Мы заказали новые визитки для офиса." },
-        { "id": "fc_tr_b2_03_2", "front": "Hazırlatmak", "ipa": "[ha-zır-lat-MAK]", "partOfSpeech": "fiil (ettirgen)", "backUz": "Tayyorlatmoq (unli + -t)", "backRu": "Поручать подготовить (гласная + -t)", "example": "Yönetici, mali raporu muhasebeye hazırlattı.", "exampleUz": "Rahbar moliyaviy hisobotni buxgalteriyaga tayyorlatdi.", "exampleRu": "Руководитель поручил бухгалтерии подготовить финансовый отчёт." },
-        { "id": "fc_tr_b2_03_3", "front": "Bildirmek", "ipa": "[bil-dir-MEK]", "partOfSpeech": "fiil (ettirgen)", "backUz": "Ma’lum qilmoq, xabar bermoq", "backRu": "Уведомлять, сообщать", "example": "Değişikliği müşterilere e-postayla bildirdik.", "exampleUz": "O‘zgarishni mijozlarga elektron pochta orqali ma’lum qildik.", "exampleRu": "Мы уведомили клиентов об изменении по электронной почте." },
-        { "id": "fc_tr_b2_03_4", "front": "İşletmek", "ipa": "[iş-let-MEK]", "partOfSpeech": "fiil", "backUz": "Korxona/biznes yurgizmoq (≠ kullanmak: foydalanmoq)", "backRu": "Управлять бизнесом (≠ kullanmak: пользоваться)", "example": "Ailesi yıllardır Kadıköy'de küçük bir kitapçı işletiyor.", "exampleUz": "Oilasi yillardan beri Kadıköy'da kichik kitob do‘koni yurgizadi.", "exampleRu": "Его семья много лет держит небольшой книжный магазин в Кадыкёе." }
+        {
+          "id": "fc_tr_b2_03_1",
+          "front": "Yaptırmak",
+          "ipa": "[yap-tır-MAK]",
+          "partOfSpeech": "fiil (ettirgen)",
+          "backUz": "Qildirmoq, buyurtma bermoq",
+          "backRu": "Поручать сделать, заказывать",
+          "example": "Ofis için yeni kartvizitler yaptırdık.",
+          "exampleUz": "Ofis uchun yangi tashrif qog‘ozlari qildirdik.",
+          "exampleRu": "Мы заказали новые визитки для офиса."
+        },
+        {
+          "id": "fc_tr_b2_03_2",
+          "front": "Hazırlatmak",
+          "ipa": "[ha-zır-lat-MAK]",
+          "partOfSpeech": "fiil (ettirgen)",
+          "backUz": "Tayyorlatmoq (unli + -t)",
+          "backRu": "Поручать подготовить (гласная + -t)",
+          "example": "Yönetici, mali raporu muhasebeye hazırlattı.",
+          "exampleUz": "Rahbar moliyaviy hisobotni buxgalteriyaga tayyorlatdi.",
+          "exampleRu": "Руководитель поручил бухгалтерии подготовить финансовый отчёт."
+        },
+        {
+          "id": "fc_tr_b2_03_3",
+          "front": "Bildirmek",
+          "ipa": "[bil-dir-MEK]",
+          "partOfSpeech": "fiil (ettirgen)",
+          "backUz": "Ma’lum qilmoq, xabar bermoq",
+          "backRu": "Уведомлять, сообщать",
+          "example": "Değişikliği müşterilere e-postayla bildirdik.",
+          "exampleUz": "O‘zgarishni mijozlarga elektron pochta orqali ma’lum qildik.",
+          "exampleRu": "Мы уведомили клиентов об изменении по электронной почте."
+        },
+        {
+          "id": "fc_tr_b2_03_4",
+          "front": "İşletmek",
+          "ipa": "[iş-let-MEK]",
+          "partOfSpeech": "fiil",
+          "backUz": "Korxona/biznes yurgizmoq (≠ kullanmak: foydalanmoq)",
+          "backRu": "Управлять бизнесом (≠ kullanmak: пользоваться)",
+          "example": "Ailesi yıllardır Kadıköy'de küçük bir kitapçı işletiyor.",
+          "exampleUz": "Oilasi yillardan beri Kadikoyda kichik kitob do‘koni yurgizadi.",
+          "exampleRu": "Его семья много лет держит небольшой книжный магазин в Кадыкёе."
+        }
       ],
       "masteryQuestions": [
         {
@@ -827,7 +1129,10 @@
           "id": "q_tr_b2_03_m2",
           "skillDomain": "speaking",
           "questionType": "conversation_completion",
-          "dialogueContext": ["Emel: Kırılan ofis camını ne zaman değiştiriyorsunuz?", "Sardor: ___"],
+          "dialogueContext": [
+            "Emel: Kırılan ofis camını ne zaman değiştiriyorsunuz?",
+            "Sardor: ___"
+          ],
           "difficulty": "medium",
           "text": "Xizmat buyurtmasini tabiiy ettirgen shaklida bildiruvchi javobni tanlang:",
           "textRu": "Выберите естественный ответ с понудительным залогом о заказе услуги:",
@@ -866,7 +1171,7 @@
           "explanations": [
             "«bekledirdi» xato; unli bilan tugagan ko‘p bo‘g‘inli fe’l «-t» oladi.",
             "To‘g‘ri! «müşteriyi yarım saat bekletti».",
-            "«bekletmek» o‘timsiz fe’ldan yasalgani uchun tushum kelishigi («müşteriyi») talab qiladi.",
+            "«bekletmek» («kimni kuttirmoq?») tushum kelishigini («müşteriyi») talab qiladi, jo‘nalish kelishigini («müşteriye») emas.",
             "«bekledi» — menejerning o‘zi kutdi degani, ma’no teskari."
           ]
         }
@@ -895,7 +1200,14 @@
         ]
       },
       "falseFriends": [
-        { "turkish": "işletmek", "turkishMeaningUz": "korxona/do‘kon yurgizmoq, boshqarmoq", "turkishMeaningRu": "управлять предприятием, вести бизнес", "uzbekLookalike": "ishlatmoq", "uzbekMeaning": "foydalanmoq (TR: kullanmak)", "exampleTr": "İki arkadaş birlikte modern bir kahve dükkânı işletiyor." }
+        {
+          "turkish": "işletmek",
+          "turkishMeaningUz": "korxona/do‘kon yurgizmoq, boshqarmoq",
+          "turkishMeaningRu": "управлять предприятием, вести бизнес",
+          "uzbekLookalike": "ishlatmoq",
+          "uzbekMeaning": "foydalanmoq (TR: kullanmak)",
+          "exampleTr": "İki arkadaş birlikte modern bir kahve dükkânı işletiyor."
+        }
       ],
       "culturalNoteUz": "Turkiyada maishiy xizmatlarda o‘zingiz qilmagan ishni «yaptım» demaysiz: soch oldirish «saçımı kestirdim», tish davolatish «dişimi çektirdim/yaptırdım», kostyum tiktirish «takım elbise diktirdim» deyiladi.",
       "culturalNoteRu": "В турецкой речи действия в сфере услуг всегда выражаются каузативом: «saçımı kestirdim» (постригся), «aracımı yıkattım» (помыл машину на мойке), а не «saçımı kestim» (сам себе отрезал).",
@@ -921,11 +1233,41 @@
       "hookRu": "В узбекском часто используют конструкцию с «deb». В турецкой журналистике и речи уровня B2 стандартом служат компактные причастные и масдарные обороты: «geleceğini belirtti», «hazır olmamızı istedi»!",
       "dialogueAudioId": "audio_tr_b2_04",
       "dialogueLines": [
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Sayın rektörle yaptığınız röportaj nasıl geçti? Yeni burs programı hakkında neler aktardı?", "uz": "Hurmatli rektor bilan qilgan intervyuingiz qanday o‘tdi? Yangi stipendiya dasturi haqida nimalarni yetkazdi?", "ru": "Как прошло ваше интервью с ректором? Что он сообщил о новой стипендиальной программе?" },
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Oldukça verimli geçti. Rektör, bu yıl uluslararası öğrenci kontenjanının yüzde yirmi artırıldığını söyledi.", "uz": "Juda samarali o‘tdi. Rektor bu yil xalqaro talabalar kvotasi yigirma foizga oshirilganini aytdi.", "ru": "Прошло весьма продуктивно. Ректор сказал, что в этом году квота для иностранных студентов увеличена на двадцать процентов." },
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Harika bir haber! Peki başvuruların ne zaman başlayacağını belirtti mi?", "uz": "Ajoyib yangilik! Xo‘sh, arizalar qachon boshlanishini ta’kidladimi?", "ru": "Прекрасная новость! А он уточнил, когда начнётся приём заявок?" },
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Evet, sistemin eylül başında açılacağını belirtti ve adayların belgelerini önceden hazırlamasını istedi.", "uz": "Ha, tizim sentabr boshida ochilishini bildirdi va nomzodlardan hujjatlarini oldindan tayyorlashini so‘radi.", "ru": "Да, он отметил, что система откроется в начале сентября, и попросил кандидатов заранее подготовить документы." },
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Dil sınavının çevrim içi yapılıp yapılmayacağını sordun mu?", "uz": "Til imtihoni onlayn o‘tkazilishi yoki o‘tkazilmasligini so‘radingmi?", "ru": "Ты спросил, будет ли языковой экзамен проводиться онлайн или нет?" }
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Sayın rektörle yaptığınız röportaj nasıl geçti? Yeni burs programı hakkında neler aktardı?",
+          "uz": "Hurmatli rektor bilan qilgan intervyuingiz qanday o‘tdi? Yangi stipendiya dasturi haqida nimalarni yetkazdi?",
+          "ru": "Как прошло ваше интервью с ректором? Что он сообщил о новой стипендиальной программе?"
+        },
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "Oldukça verimli geçti. Rektör, bu yıl uluslararası öğrenci kontenjanının yüzde yirmi artırıldığını söyledi.",
+          "uz": "Juda samarali o‘tdi. Rektor bu yil xalqaro talabalar kvotasi yigirma foizga oshirilganini aytdi.",
+          "ru": "Прошло весьма продуктивно. Ректор сказал, что в этом году квота для иностранных студентов увеличена на двадцать процентов."
+        },
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Harika bir haber! Peki başvuruların ne zaman başlayacağını belirtti mi?",
+          "uz": "Ajoyib yangilik! Xo‘sh, arizalar qachon boshlanishini ta’kidladimi?",
+          "ru": "Прекрасная новость! А он уточнил, когда начнётся приём заявок?"
+        },
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "Evet, sistemin eylül başında açılacağını belirtti ve adayların belgelerini önceden hazırlamasını istedi.",
+          "uz": "Ha, tizim sentabr boshida ochilishini bildirdi va nomzodlardan hujjatlarini oldindan tayyorlashini so‘radi.",
+          "ru": "Да, он отметил, что система откроется в начале сентября, и попросил кандидатов заранее подготовить документы."
+        },
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Dil sınavının çevrim içi yapılıp yapılmayacağını sordunuz mu?",
+          "uz": "Til imtihoni onlayn o‘tkazilishi yoki o‘tkazilmasligini so‘radingizmi?",
+          "ru": "Вы спросили, будет ли языковой экзамен проводиться онлайн или нет?"
+        }
       ],
       "carousel": [
         {
@@ -952,7 +1294,7 @@
           "kind": "grammar",
           "badgeUz": "Savolni ko‘chirish",
           "badgeRu": "Косвенные вопросы",
-          "title": "Ha/yo‘q savoli: -ıp -madığını / -(y)ıp -(y)amayacağını",
+          "title": "Ha/yo‘q savoli: -(y)ıp -madığını / -(y)ıp -mayacağını",
           "titleRu": "Вопросы «да/нет»: -ıp -madığını",
           "turkishText": "«Geldi mi?» → Gelip gelmediğini sordu  |  «Yapılacak mı?» → Yapılıp yapılmayacağını sordu",
           "uzExplanation": "«mı/mi» li savol o‘zlashtirma gapga o‘tganda «mı» tushib, uning o‘rniga «bo‘lishli -(y)ıp + bo‘lishsiz -madığını/-mayacağını» juftligi keladi! Maxsus so‘roq so‘zlar («ne zaman, neden») esa joyida qoladi: «Ne zaman başlayacağını sordu».",
@@ -964,7 +1306,7 @@
           "badgeRu": "Узбекский ↔ Турецкий",
           "title": "«Diye» (deb) vs Rasmiy Dolaylı Anlatım",
           "titleRu": "«Diye» vs официальная косвенная речь",
-          "turkishText": "«Geleceğim» diye söyledi (og‘zaki)  →  Geleceğini belirtti (B2/TYS rasmiy)",
+          "turkishText": "«Geleceğim» diye söyledi (günlük)  →  Geleceğini belirtti (resmî / TYS)",
           "uzExplanation": "O‘zbekcha «deb aytdi» ga mos «diye söyledi» faqat ko‘chirma gapda (qo‘shtirnoq bilan) yoki jonli suhbatda ishlatiladi. B2 imtihon va xabarlarda albatta «-dığını / -(y)acağını / -masını» qoliplaridan foydalaning.",
           "ruExplanation": "Конструкция с «diye» передаёт прямую цитату. В B2-речи, интервью и TYS ожидается полноценная косвенная речь на «-dığını / -(y)acağını / -masını»."
         },
@@ -974,7 +1316,7 @@
           "badgeRu": "Ложный друг · Журналистика",
           "title": "aktarmak ≠ qidirmoq (aramak)!",
           "titleRu": "aktarmak — «передавать/сообщать», НЕ «искать»!",
-          "turkishText": "aktarmak (yetkazmoq, ko‘chirmoq, hikoya qilmoq)  ≠  aramak (axtarmoq, qidirmoq)",
+          "turkishText": "aktarmak ≠ aramak",
           "pronunciation": "[ak-tar-MAK ≠ a-ra-MAK]",
           "uzExplanation": "O‘zbekcha «axtarmoq» (qidirmoq) so‘zi turkcha «aktarmak» bilan bir xil eshitiladi, lekin «aktarmak» — ma’lumotni yetkazish, parvozda transfer qilish yoki matnni ko‘chirish! «Qidirmoq» = «aramak».",
           "ruExplanation": "Узбекское «axtarmoq» (искать) по-турецки — «aramak». Глагол «aktarmak» означает «передавать (сведения, слова), пересаживаться/переносить».",
@@ -990,14 +1332,43 @@
         "rootMeaningRu": "начинайся",
         "harmonyType": "consonant_mutation",
         "chain": [
-          { "suffix": "-yacak", "surfaceForm": "başlayacak", "triggerVowel": "a (unli → y + acak)", "ruleNoteUz": "Kelasi zamon o‘zlashtirma negizi: başla + y + acak.", "ruleNoteRu": "Основа будущего времени с соединительной «y».", "meaningUz": "boshlanadigan", "meaningRu": "который начнётся" },
-          { "suffix": "-ı", "surfaceForm": "başlayacağı", "triggerVowel": "k → ğ yumuşama + ı", "ruleNoteUz": "3-shaxs egalik «-ı» oldida «k → ğ» yumshaydi.", "ruleNoteRu": "Перед аффиксом 3-го лица «-ı» согласная «k» переходит в «ğ».", "meaningUz": "uning boshlanishi", "meaningRu": "его начало (что оно начнётся)" },
-          { "suffix": "-nı", "surfaceForm": "başlayacağını", "triggerVowel": "3-shaxs egalikdan keyin «n» + ı", "ruleNoteUz": "«belirtti / söyledi» fe’llari tushum kelishigini talab qiladi; 3-shaxs egalikdan keyin bog‘lovchi «n» qo‘yiladi.", "ruleNoteRu": "Глаголы речи требуют винительного падежа; после 3-го лица вставляется «n».", "meaningUz": "boshlanishini (bildirdi)", "meaningRu": "что начнётся (сообщил)" }
+          {
+            "suffix": "-yacak",
+            "surfaceForm": "başlayacak",
+            "triggerVowel": "a (unli → y + acak)",
+            "ruleNoteUz": "Kelasi zamon o‘zlashtirma negizi: başla + y + acak.",
+            "ruleNoteRu": "Основа будущего времени с соединительной «y».",
+            "meaningUz": "boshlanadigan",
+            "meaningRu": "который начнётся"
+          },
+          {
+            "suffix": "-ı",
+            "surfaceForm": "başlayacağı",
+            "triggerVowel": "k → ğ yumuşama + ı",
+            "ruleNoteUz": "3-shaxs egalik «-ı» oldida «k → ğ» yumshaydi.",
+            "ruleNoteRu": "Перед аффиксом 3-го лица «-ı» согласная «k» переходит в «ğ».",
+            "meaningUz": "uning boshlanishi",
+            "meaningRu": "его начало (что оно начнётся)"
+          },
+          {
+            "suffix": "-nı",
+            "surfaceForm": "başlayacağını",
+            "triggerVowel": "3-shaxs egalikdan keyin «n» + ı",
+            "ruleNoteUz": "«belirtti / söyledi» fe’llari tushum kelishigini talab qiladi; 3-shaxs egalikdan keyin bog‘lovchi «n» qo‘yiladi.",
+            "ruleNoteRu": "Глаголы речи требуют винительного падежа; после 3-го лица вставляется «n».",
+            "meaningUz": "boshlanishini (bildirdi)",
+            "meaningRu": "что начнётся (сообщил)"
+          }
         ],
         "challengePromptUz": "«Mudir barchamizdan hisobotni vaqtida topshirishimizni so‘radi» (teslim etmek) gapini to‘ldiring:",
         "challengePromptRu": "Завершите фразу «Директор попросил нас всех вовремя сдать отчёт»:",
         "challengeStem": "Müdür, raporu zamanında ___ istedi.",
-        "challengeOptions": ["teslim ettiğimizi", "teslim etmemizi", "teslim edeceğimizi", "teslim etmesini"],
+        "challengeOptions": [
+          "teslim ettiğimizi",
+          "teslim etmemizi",
+          "teslim edeceğimizi",
+          "teslim etmesini"
+        ],
         "correctOptionIndex": 1,
         "explanationUz": "«istedi» (so‘radi/talab qildi) iltimos-buyruq fe’li bo‘lgani uchun «-ma/-me + egalik (biz: -miz) + -i» ishlatiladi: «teslim etmemizi».",
         "explanationRu": "С глаголом просьбы/требования «istedi» используется «-me + притяжательный (мы: -miz) + -i»: «teslim etmemizi»."
@@ -1062,7 +1433,10 @@
           "text": "«Mutaxassis loyiha kelasi oy yakunlanishini bildirdi» gapida «tamamlanmak» (yakunlanmoq) fe’lini kelasi zamon o‘zlashtirma shaklida yozing:",
           "textRu": "Впишите форму косвенной речи будущего времени от «tamamlanmak» («Эксперт заявил, что проект завершится в следующем месяце»):",
           "blankTemplate": "Uzman, projenin gelecek ay ___ belirtti.",
-          "acceptedAnswers": ["tamamlanacağını", "Uzman, projenin gelecek ay tamamlanacağını belirtti"],
+          "acceptedAnswers": [
+            "tamamlanacağını",
+            "Uzman, projenin gelecek ay tamamlanacağını belirtti"
+          ],
           "explanation": "«tamamlan-» + «-acak» + 3-shaxs egalik «-ı» (k→ğ) + «-nı» = «tamamlanacağını».",
           "explanationRu": "«tamamlan-» + «-acak» + «-ı» (k→ğ) + «-nı» → «tamamlanacağını».",
           "wrongFeedback": "Kelasi zamon o‘zlashtirma shakli: tamamlan + acak + ı (k→ğ) + nı → «tamamlanacağını».",
@@ -1096,10 +1470,50 @@
         }
       },
       "flashcards": [
-        { "id": "fc_tr_b2_04_1", "front": "Belirtmek", "ipa": "[be-lirt-MEK]", "partOfSpeech": "fiil", "backUz": "Ta’kidlab bildirmoq, qayd etmoq", "backRu": "Отмечать, указывать, заявлять", "example": "Bakan, görüşmelerin olumlu ilerlediğini belirtti.", "exampleUz": "Vazir muzokaralar ijobiy ketayotganini qayd etdi.", "exampleRu": "Министр отметил, что переговоры продвигаются позитивно." },
-        { "id": "fc_tr_b2_04_2", "front": "Vurgulamak", "ipa": "[vur-gu-la-MAK]", "partOfSpeech": "fiil", "backUz": "Alohida urg‘u bermoq", "backRu": "Подчёркивать, акцентировать", "example": "Uzman, erken teşhisin hayati önem taşıdığını vurguladı.", "exampleUz": "Mutaxassis erta tashxis hayotiy ahamiyatga ega ekanini urg‘uladi.", "exampleRu": "Специалист подчеркнул жизненную важность ранней диагностики." },
-        { "id": "fc_tr_b2_04_3", "front": "Aktarmak", "ipa": "[ak-tar-MAK]", "partOfSpeech": "fiil", "backUz": "Yetkazmoq, ko‘chirmoq (≠ axtarmoq: aramak)", "backRu": "Передавать (данные/слова) (≠ искать: aramak)", "example": "Muhabir, olay yerinden son gelişmeleri aktardı.", "exampleUz": "Muxbir voqea joyidan so‘nggi yangiliklarni yetkazdi.", "exampleRu": "Корреспондент передал последние новости с места событий." },
-        { "id": "fc_tr_b2_04_4", "front": "Talep etmek", "ipa": "[ta-LEP et-MEK]", "partOfSpeech": "birleşik fiil", "backUz": "Rasman talab/so‘rov qilmoq", "backRu": "Официально требовать / запрашивать", "example": "Komisyon, ek belgelerin sunulmasını talep etti.", "exampleUz": "Komissiya qo‘shimcha hujjatlar taqdim etilishini talab qildi.", "exampleRu": "Комиссия потребовала предоставить дополнительные документы." }
+        {
+          "id": "fc_tr_b2_04_1",
+          "front": "Belirtmek",
+          "ipa": "[be-lirt-MEK]",
+          "partOfSpeech": "fiil",
+          "backUz": "Ta’kidlab bildirmoq, qayd etmoq",
+          "backRu": "Отмечать, указывать, заявлять",
+          "example": "Bakan, görüşmelerin olumlu ilerlediğini belirtti.",
+          "exampleUz": "Vazir muzokaralar ijobiy ketayotganini qayd etdi.",
+          "exampleRu": "Министр отметил, что переговоры продвигаются позитивно."
+        },
+        {
+          "id": "fc_tr_b2_04_2",
+          "front": "Vurgulamak",
+          "ipa": "[vur-gu-la-MAK]",
+          "partOfSpeech": "fiil",
+          "backUz": "Alohida urg‘u bermoq",
+          "backRu": "Подчёркивать, акцентировать",
+          "example": "Uzman, erken teşhisin hayati önem taşıdığını vurguladı.",
+          "exampleUz": "Mutaxassis erta tashxis hayotiy ahamiyatga ega ekanini urg‘uladi.",
+          "exampleRu": "Специалист подчеркнул жизненную важность ранней диагностики."
+        },
+        {
+          "id": "fc_tr_b2_04_3",
+          "front": "Aktarmak",
+          "ipa": "[ak-tar-MAK]",
+          "partOfSpeech": "fiil",
+          "backUz": "Yetkazmoq, ko‘chirmoq (≠ axtarmoq: aramak)",
+          "backRu": "Передавать (данные/слова) (≠ искать: aramak)",
+          "example": "Muhabir, olay yerinden son gelişmeleri aktardı.",
+          "exampleUz": "Muxbir voqea joyidan so‘nggi yangiliklarni yetkazdi.",
+          "exampleRu": "Корреспондент передал последние новости с места событий."
+        },
+        {
+          "id": "fc_tr_b2_04_4",
+          "front": "Talep etmek",
+          "ipa": "[ta-LEP et-MEK]",
+          "partOfSpeech": "birleşik fiil",
+          "backUz": "Rasman talab/so‘rov qilmoq",
+          "backRu": "Официально требовать / запрашивать",
+          "example": "Komisyon, ek belgelerin sunulmasını talep etti.",
+          "exampleUz": "Komissiya qo‘shimcha hujjatlar taqdim etilishini talab qildi.",
+          "exampleRu": "Комиссия потребовала предоставить дополнительные документы."
+        }
       ],
       "masteryQuestions": [
         {
@@ -1116,8 +1530,8 @@
             "Toplantının ertelenip ertelendiğini sordu."
           ],
           "correctIndex": 0,
-          "explanation": "Kelasi zamondagi ha/yo‘q savoli «-(y)ıp + -(y)mayacağını» qolipiga o‘tadi: «ertelenip ertelenmeyeceğini sordu».",
-          "explanationRu": "Общий вопрос в будущем времени переходит в «-(y)ıp + -(y)mayacağını»: «ertelenip ertelenmeyeceğini sordu».",
+          "explanation": "Kelasi zamondagi ha/yo‘q savoli «-(y)ıp + -mayacağını / -meyeceğini» qolipiga o‘tadi: «ertelenip ertelenmeyeceğini sordu».",
+          "explanationRu": "Общий вопрос в будущем времени переходит в «-(y)ıp + -mayacağını / -meyeceğini»: «ertelenip ertelenmeyeceğini sordu».",
           "explanations": [
             "To‘g‘ri! «ertelen-ip ertelen-me-yeceğ-i-ni» aniq kelasi zamon savol o‘zlashtirmasi.",
             "«mi olduğunu» turk tilida grammatik xato.",
@@ -1196,7 +1610,14 @@
         ]
       },
       "falseFriends": [
-        { "turkish": "aktarmak", "turkishMeaningUz": "xabar/fikrni yetkazmoq, ko‘chirmoq", "turkishMeaningRu": "передавать (информацию), переносить", "uzbekLookalike": "axtarmoq", "uzbekMeaning": "qidirmoq (TR: aramak)", "exampleTr": "Genç gazeteci, konferanstaki tartışmaları okurlara tarafsızca aktardı." }
+        {
+          "turkish": "aktarmak",
+          "turkishMeaningUz": "xabar/fikrni yetkazmoq, ko‘chirmoq",
+          "turkishMeaningRu": "передавать (информацию), переносить",
+          "uzbekLookalike": "axtarmoq",
+          "uzbekMeaning": "qidirmoq (TR: aramak)",
+          "exampleTr": "Genç gazeteci, konferanstaki tartışmaları okurlara tarafsızca aktardı."
+        }
       ],
       "culturalNoteUz": "Turk ommaviy axborot vositalarida bilvosita iqtibos berishda «-dığını öne sürdü» (da’vo qildi), «-dığına dikkat çekti» (e’tibor qaratdi) va «-dığını kaydetti» (qayd etdi) birikmalari neytral jurnalistik uslubning asosidir.",
       "culturalNoteRu": "В турецкой прессе для нейтрального цитирования вместо однообразного «dedi» используют точные маркеры позиции: «dikkat çekti» (обратил внимание), «kaydetti» (отметил), «öne sürdü» (выдвинул тезис).",
@@ -1222,10 +1643,34 @@
       "hookRu": "В задании TYS Yazma Görev 1 часто нужно описать таблицу, график или сопоставить тенденции. Вместо базовых «ama, ve» используйте маркеры «veriler gösteriyor ki, buna karşılık, öte yandan» для уверенного B2!",
       "dialogueAudioId": "audio_tr_b2_05",
       "dialogueLines": [
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Sardor, 2019–2025 çalışma modelleri grafiğine baktın mı? Veriler gösteriyor ki hibrit çalışma oranı üç katına çıkmış.", "uz": "Sardor, 2019–2025 ish modellari grafigiga qaradingmi? Ma’lumotlar shuni ko‘rsatmoqdaki, gibrid ishlash ulushi uch barobar oshgan.", "ru": "Сардор, ты смотрел график моделей работы за 2019–2025 годы? Данные показывают, что доля гибридной занятости выросла втрое." },
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Evet, dikkat çekici bir değişim. Buna karşılık tam zamanlı ofis çalışması yüzde yetmişten yüzde kırk ikiye gerilemiş.", "uz": "Ha, e’tiborga molik o‘zgarish. Bunga qarama-qarshi o‘laroq, to‘liq ofisda ishlash yetmish foizdan qirq ikki foizga pasaygan.", "ru": "Да, заметный сдвиг. В противоположность этому полная офисная занятость снизилась с семидесяти до сорока двух процентов." },
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Öte yandan, tamamen uzaktan çalışanların oranında son iki yılda hafif bir düşüş gözlemleniyor.", "uz": "Boshqa tomondan, to‘liq masofaviy ishlovchilar ulushida so‘nggi ikki yilda biroz pasayish kuzatilmoqda.", "ru": "С другой стороны, в доле полностью удалённых сотрудников за последние два года наблюдается небольшое снижение." },
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Demek ki şirketler esnekliği korumak istiyor ancak yüz yüze ekip iletişiminin eksikliğini de karşılamak zorunda.", "uz": "Demak, kompaniyalar moslashuvchanlikni saqlab qolmoqchi, biroq yuzma-yuz jamoaviy muloqot tanqisligini ham qoplashga majbur.", "ru": "Значит, компании хотят сохранить гибкость, но при этом вынуждены компенсировать нехватку живого командного общения." }
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Sardor, 2019–2025 çalışma modelleri grafiğine baktın mı? Veriler gösteriyor ki hibrit çalışma oranı üç katına çıkmış.",
+          "uz": "Sardor, 2019–2025 ish modellari grafigiga qaradingmi? Ma’lumotlar shuni ko‘rsatmoqdaki, gibrid ishlash ulushi uch barobar oshgan.",
+          "ru": "Сардор, ты смотрел график моделей работы за 2019–2025 годы? Данные показывают, что доля гибридной занятости выросла втрое."
+        },
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "Evet, dikkat çekici bir değişim. Buna karşılık tam zamanlı ofis çalışması yüzde yetmişten yüzde kırk ikiye gerilemiş.",
+          "uz": "Ha, e’tiborga molik o‘zgarish. Bunga qarama-qarshi o‘laroq, to‘liq ofisda ishlash yetmish foizdan qirq ikki foizga pasaygan.",
+          "ru": "Да, заметный сдвиг. В противоположность этому полная офисная занятость снизилась с семидесяти до сорока двух процентов."
+        },
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Öte yandan, tamamen uzaktan çalışanların oranında son iki yılda hafif bir düşüş gözlemleniyor.",
+          "uz": "Boshqa tomondan, to‘liq masofaviy ishlovchilar ulushida so‘nggi ikki yilda biroz pasayish kuzatilmoqda.",
+          "ru": "С другой стороны, в доле полностью удалённых сотрудников за последние два года наблюдается небольшое снижение."
+        },
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "Demek ki şirketler esnekliği korumak istiyor ancak yüz yüze ekip iletişimi ihtiyacını da karşılamak zorunda.",
+          "uz": "Demak, kompaniyalar moslashuvchanlikni saqlab qolmoqchi, biroq yuzma-yuz jamoaviy muloqot ehtiyojini ham qondirishga majbur.",
+          "ru": "Значит, компании хотят сохранить гибкость, но при этом вынуждены удовлетворять потребность в живом командном общении."
+        }
       ],
       "carousel": [
         {
@@ -1254,7 +1699,7 @@
           "badgeRu": "Стратегия TYS Yazma Görev 1",
           "title": "3 qismli oltin qolip (Kirish → Qiyos → Xulosa)",
           "titleRu": "3-частная структура комментария к данным",
-          "turkishText": "1) Umumiy trend (Grafik ... göstermektedir)  →  2) Asosiy qiyos (Buna karşılık...)  →  3) Qisqa izoh/xulosa (Özetle...)",
+          "turkishText": "1) Genel eğilim (Grafik ... göstermektedir)  →  2) Temel karşılaştırma (Buna karşılık...)  →  3) Özet (Özetle...)",
           "uzExplanation": "TYS B2 yozma topshirig‘ida har bir raqamni mexanik sanab chiqmang: eng katta o‘sish va pasayishni ajrating, kamida ikkita bog‘lovchi ishlating va sabab-oqibat xulosasi bilan yakunlang.",
           "ruExplanation": "Не перечисляйте все числа подряд: выделите главный тренд, сопоставьте ключевые контрасты с помощью связок и дайте краткий аналитический вывод."
         },
@@ -1264,7 +1709,7 @@
           "badgeRu": "Ложный друг · Аргументация",
           "title": "karşılamak ≠ qarshi chiqmoq (karşı çıkmak)!",
           "titleRu": "karşılamak — «встречать/покрывать», а «возражать» — karşı çıkmak!",
-          "turkishText": "karşılamak (kutib olmoq; ehtiyoj/xarajatni qoplamoq)  ≠  karşı çıkmak (qarshi chiqmoq)",
+          "turkishText": "karşılamak ≠ karşı çıkmak",
           "pronunciation": "[kar-şı-la-MAK ≠ kar-ŞI çık-MAK]",
           "uzExplanation": "O‘zbekcha «Men bu fikrga qarshiman» ni «Bu fikri karşılıyorum» desangiz, teskari ma’no chiqadi! Qarshi chiqish = «karşı çıkmak» («Bu öneriye karşı çıkıyorum»). «Karşılamak» esa mehmonni kutib olish yoki ehtiyojni qoplash («maliyetleri karşılamak»)!",
           "ruExplanation": "«Karşı çıkmak» — выступать против, возражать. «Karşılamak» означает «встречать» либо «покрывать/удовлетворять (расходы, спрос)».",
@@ -1280,13 +1725,34 @@
         "rootMeaningRu": "напротив / против",
         "harmonyType": "syntax",
         "chain": [
-          { "suffix": "-lık", "surfaceForm": "karşılık", "triggerVowel": "ı (kalın, düz)", "ruleNoteUz": "«-lık» mavhum ot yasab «evaz / qiyos / javob» ma’nosini beradi.", "ruleNoteRu": "Аффикс «-lık» образует существительное «эквивалент / ответ / соответствие».", "meaningUz": "evaz / muqobil", "meaningRu": "соответствие / противовес" },
-          { "suffix": "buna +", "surfaceForm": "buna karşılık", "triggerVowel": "jo‘nalish kelishigi (bu → buna)", "ruleNoteUz": "Oldingi gapga ishora qiluvchi «buna» bilan kuchli B2 qarama-qarshilik bog‘lovchisi hosil bo‘ladi.", "ruleNoteRu": "С указательным «buna» образуется связка контраста уровня B2.", "meaningUz": "bunga qarama-qarshi o‘laroq", "meaningRu": "в противоположность этому" }
+          {
+            "suffix": "-lık",
+            "surfaceForm": "karşılık",
+            "triggerVowel": "ı (kalın, düz)",
+            "ruleNoteUz": "«-lık» mavhum ot yasab «evaz / qiyos / javob» ma’nosini beradi.",
+            "ruleNoteRu": "Аффикс «-lık» образует существительное «эквивалент / ответ / соответствие».",
+            "meaningUz": "evaz / muqobil",
+            "meaningRu": "соответствие / противовес"
+          },
+          {
+            "suffix": "buna +",
+            "surfaceForm": "buna karşılık",
+            "triggerVowel": "jo‘nalish kelishigi (bu → buna)",
+            "ruleNoteUz": "Oldingi gapga ishora qiluvchi «buna» bilan kuchli B2 qarama-qarshilik bog‘lovchisi hosil bo‘ladi.",
+            "ruleNoteRu": "С указательным «buna» образуется связка контраста уровня B2.",
+            "meaningUz": "bunga qarama-qarshi o‘laroq",
+            "meaningRu": "в противоположность этому"
+          }
         ],
         "challengePromptUz": "Ikki statistik ko‘rsatkich o‘rtasidagi keskin qarama-qarshilikni qaysi bog‘lovchi eng aniq ifodalaydi?",
         "challengePromptRu": "Какая связка наиболее точно выражает контраст между двумя статистическими показателями?",
         "challengeStem": "Hibrit çalışma oranı hızla yükseldi; ___, tam zamanlı ofis oranı %42'ye geriledi.",
-        "challengeOptions": ["çünkü", "buna karşılık", "ayrıca", "örneğin"],
+        "challengeOptions": [
+          "çünkü",
+          "buna karşılık",
+          "ayrıca",
+          "örneğin"
+        ],
         "correctOptionIndex": 1,
         "explanationUz": "Bir ko‘rsatkich oshib, ikkinchisi pasaygan ziddiyatni «buna karşılık» (bunga qarama-qarshi o‘laroq) eng aniq bog‘laydi.",
         "explanationRu": "Контраст между ростом одного показателя и падением другого точно передаёт «buna karşılık»."
@@ -1295,7 +1761,7 @@
         "scenario": "Seminarda statistik jadval natijalarini og‘zaki sharhlash",
         "scenarioRu": "Устный комментарий к статистической таблице на семинаре",
         "targetPhrase": "Veriler gösteriyor ki hibrit çalışma üç katına çıktı; buna karşılık tam zamanlı ofis oranı belirgin biçimde geriledi.",
-        "pronunciationGuide": "[ve-ri-LER gös-te-ri-YOR ki hib-RİT ça-lış-MA · bu-NA kar-şı-LIK]",
+        "pronunciationGuide": "[ve-ri-LER gös-te-Rİ-yor ki hib-RİT ça-lış-MA · bu-NA kar-şı-LIK]",
         "meaningUz": "Ma’lumotlar shuni ko‘rsatmoqdaki, gibrid ishlash uch barobar oshdi; bunga qarama-qarshi o‘laroq, to‘liq ofis ulushi sezilarli pasaydi.",
         "meaningRu": "Данные показывают, что гибридная работа выросла втрое; в противоположность этому доля полной офисной занятости заметно снизилась.",
         "roleplayPromptTr": "Grafikteki en çarpıcı eğilimi ve olası nedenini iki cümlede özetler misiniz?",
@@ -1317,7 +1783,7 @@
       "reading": {
         "title": "2019–2025 raqamli o‘qish odatlari hisoboti",
         "titleRu": "Отчёт о привычках цифрового чтения за 2019–2025 годы",
-        "passageTr": "Türkiye Yayıncılar Araştırma Merkezi'nin 2019–2025 verileri, genç yetişkinlerin okuma alışkanlıklarında belirgin bir dönüşüm yaşandığını ortaya koymaktadır. Basılı kitap okuma oranı altı yılda %64'ten %51'e gerilemiştir. Buna karşılık sesli kitap dinleme oranı %8'den %27'ye yükselerek en hızlı artışı göstermiştir. Öte yandan, uzun akademik makalelerde okurların %70'i hâlâ basılı ya da not alınabilen PDF formatını tercih etmektedir.",
+        "passageTr": "Türkiye Yayıncılar Araştırma Merkezinin 2019–2025 verileri, genç yetişkinlerin okuma alışkanlıklarında belirgin bir dönüşüm yaşandığını ortaya koymaktadır. Basılı kitap okuma oranı altı yılda %64'ten %51'e gerilemiştir. Buna karşılık sesli kitap dinleme oranı %8'den %27'ye yükselerek en hızlı artışı göstermiştir. Öte yandan, uzun akademik makalelerde okurların %70'i hâlâ basılı ya da not alınabilen PDF formatını tercih etmektedir.",
         "question": {
           "id": "q_tr_b2_05_read",
           "skillDomain": "reading",
@@ -1387,20 +1853,76 @@
           "text": "Bahs va grafik tahlilida ishlatiladigan turkcha iboralarni aniq o‘zbekcha ma’nosi bilan juftlang:",
           "textRu": "Сопоставьте турецкие выражения для дебатов и анализа данных с их точным переводом:",
           "matchPairs": [
-            { "id": "p1", "left": "Buna karşılık", "right": "Bunga qarama-qarshi o‘laroq" },
-            { "id": "p2", "left": "Öte yandan", "right": "Boshqa tomondan" },
-            { "id": "p3", "left": "Karşı çıkmak", "right": "E’tiroz bildirmoq / qarshi chiqmoq" },
-            { "id": "p4", "left": "Karşılamak", "right": "Kutib olmoq / ehtiyojni qoplamoq" }
+            {
+              "id": "p1",
+              "left": "Buna karşılık",
+              "right": "Bunga qarama-qarshi o‘laroq"
+            },
+            {
+              "id": "p2",
+              "left": "Öte yandan",
+              "right": "Boshqa tomondan"
+            },
+            {
+              "id": "p3",
+              "left": "Karşı çıkmak",
+              "right": "E’tiroz bildirmoq / qarshi chiqmoq"
+            },
+            {
+              "id": "p4",
+              "left": "Karşılamak",
+              "right": "Kutib olmoq / ehtiyojni qoplamoq"
+            }
           ],
           "explanation": "«Karşı çıkmak» (qarshi chiqmoq) va «karşılamak» (kutib olmoq/qoplamoq) farqiga alohida diqqat qiling.",
           "explanationRu": "Особое внимание уделите разнице между «karşı çıkmak» (возражать) и «karşılamak» (встречать / покрывать нужды)."
         }
       },
       "flashcards": [
-        { "id": "fc_tr_b2_05_1", "front": "Buna karşılık", "ipa": "[bu-NA kar-şı-LIK]", "partOfSpeech": "bağlaç", "backUz": "Bunga qarama-qarshi o‘laroq", "backRu": "В противоположность этому / взамен", "example": "İhracat %12 arttı; buna karşılık ithalat %5 geriledi.", "exampleUz": "Eksport 12% oshdi; bunga qarama-qarshi o‘laroq import 5% pasaydi.", "exampleRu": "Экспорт вырос на 12%; в противоположность этому импорт снизился на 5%." },
-        { "id": "fc_tr_b2_05_2", "front": "Öte yandan", "ipa": "[ö-TE yan-DAN]", "partOfSpeech": "bağlaç", "backUz": "Boshqa tomondan", "backRu": "С другой стороны", "example": "Uzaktan eğitim esneklik sunar; öte yandan disiplin gerektirir.", "exampleUz": "Masofaviy ta’lim moslashuvchanlik beradi; boshqa tomondan intizom talab qiladi.", "exampleRu": "Дистанционное обучение даёт гибкость; с другой стороны, оно требует дисциплины." },
-        { "id": "fc_tr_b2_05_3", "front": "Veriler", "ipa": "[ve-ri-LER]", "partOfSpeech": "isim", "backUz": "Ma’lumotlar, statistik ko‘rsatkichlar", "backRu": "Данные, статистика", "example": "Güncel veriler gösteriyor ki gençler mobil uygulamaları tercih ediyor.", "exampleUz": "Dolzarb ma’lumotlar yoshlar mobil ilovalarni afzal ko‘rishini ko‘rsatmoqda.", "exampleRu": "Актуальные данные показывают, что молодёжь предпочитает мобильные приложения." },
-        { "id": "fc_tr_b2_05_4", "front": "Karşılamak", "ipa": "[kar-şı-la-MAK]", "partOfSpeech": "fiil", "backUz": "Kutib olmoq; xarajat/talabni qoplamoq (≠ karşı çıkmak)", "backRu": "Встречать; покрывать спрос/расходы (≠ возражать)", "example": "Yeni güneş santrali kentin elektrik ihtiyacını karşılıyor.", "exampleUz": "Yangi quyosh stansiyasi shaharning elektr ehtiyojini qoplamoqda.", "exampleRu": "Новая солнечная электростанция покрывает потребность города в электричестве." }
+        {
+          "id": "fc_tr_b2_05_1",
+          "front": "Buna karşılık",
+          "ipa": "[bu-NA kar-şı-LIK]",
+          "partOfSpeech": "bağlaç",
+          "backUz": "Bunga qarama-qarshi o‘laroq",
+          "backRu": "В противоположность этому / взамен",
+          "example": "İhracat %12 arttı; buna karşılık ithalat %5 geriledi.",
+          "exampleUz": "Eksport 12% oshdi; bunga qarama-qarshi o‘laroq import 5% pasaydi.",
+          "exampleRu": "Экспорт вырос на 12%; в противоположность этому импорт снизился на 5%."
+        },
+        {
+          "id": "fc_tr_b2_05_2",
+          "front": "Öte yandan",
+          "ipa": "[ö-TE yan-DAN]",
+          "partOfSpeech": "bağlaç",
+          "backUz": "Boshqa tomondan",
+          "backRu": "С другой стороны",
+          "example": "Uzaktan eğitim esneklik sunar; öte yandan disiplin gerektirir.",
+          "exampleUz": "Masofaviy ta’lim moslashuvchanlik beradi; boshqa tomondan intizom talab qiladi.",
+          "exampleRu": "Дистанционное обучение даёт гибкость; с другой стороны, оно требует дисциплины."
+        },
+        {
+          "id": "fc_tr_b2_05_3",
+          "front": "Veriler",
+          "ipa": "[ve-ri-LER]",
+          "partOfSpeech": "isim",
+          "backUz": "Ma’lumotlar, statistik ko‘rsatkichlar",
+          "backRu": "Данные, статистика",
+          "example": "Güncel veriler gösteriyor ki gençler mobil uygulamaları tercih ediyor.",
+          "exampleUz": "Dolzarb ma’lumotlar yoshlar mobil ilovalarni afzal ko‘rishini ko‘rsatmoqda.",
+          "exampleRu": "Актуальные данные показывают, что молодёжь предпочитает мобильные приложения."
+        },
+        {
+          "id": "fc_tr_b2_05_4",
+          "front": "Karşılamak",
+          "ipa": "[kar-şı-la-MAK]",
+          "partOfSpeech": "fiil",
+          "backUz": "Kutib olmoq; xarajat/talabni qoplamoq (≠ karşı çıkmak)",
+          "backRu": "Встречать; покрывать спрос/расходы (≠ возражать)",
+          "example": "Yeni güneş santrali kentin elektrik ihtiyacını karşılıyor.",
+          "exampleUz": "Yangi quyosh stansiyasi shaharning elektr ehtiyojini qoplamoqda.",
+          "exampleRu": "Новая солнечная электростанция покрывает потребность города в электричестве."
+        }
       ],
       "masteryQuestions": [
         {
@@ -1497,7 +2019,14 @@
         ]
       },
       "falseFriends": [
-        { "turkish": "karşılamak", "turkishMeaningUz": "kutib olmoq; ehtiyoj/xarajatni qoplamoq", "turkishMeaningRu": "встречать; покрывать потребности/расходы", "uzbekLookalike": "qarshi chiqmoq", "uzbekMeaning": "e’tiroz bildirmoq (TR: karşı çıkmak)", "exampleTr": "Burs tutarı öğrencinin barınma giderlerini büyük ölçüde karşılıyor." }
+        {
+          "turkish": "karşılamak",
+          "turkishMeaningUz": "kutib olmoq; ehtiyoj/xarajatni qoplamoq",
+          "turkishMeaningRu": "встречать; покрывать потребности/расходы",
+          "uzbekLookalike": "qarshi chiqmoq",
+          "uzbekMeaning": "e’tiroz bildirmoq (TR: karşı çıkmak)",
+          "exampleTr": "Burs tutarı öğrencinin barınma giderlerini büyük ölçüde karşılıyor."
+        }
       ],
       "culturalNoteUz": "Turk tilida foiz belgisi («%») har doim sondan OLDIN va bo‘shliqsiz yoziladi (%42); «faiz» so‘zi esa foiz ulushi emas, faqat bank/kredit foiz stavkasini bildiradi!",
       "culturalNoteRu": "В турецком языке знак процента пишется перед числом без пробела (%42), а слово «faiz» означает исключительно банковский процент, но не долю.",
@@ -1523,10 +2052,34 @@
       "hookRu": "В конце турецкого официального заявления (dilekçe) пишут «Gereğinin yapılmasını saygılarımla arz ederim». Узбекоязычные студенты часто путают «arz» с «жалобой», хотя в турецком это высшая формула вежливой просьбы!",
       "dialogueAudioId": "audio_tr_b2_06",
       "dialogueLines": [
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Sardor Bey, staj başvurusu için öğrenci işlerinden onaylı belge almanız gerekiyor. Dilekçenizi hazırladınız mı?", "uz": "Sardor bey, amaliyot arizasi uchun talabalar bo‘limidan tasdiqlangan ma’lumotnoma olishingiz kerak. Arizangizni tayyorladingizmi?", "ru": "Сардор-бей, для заявки на стажировку вам нужна заверенная справка из студенческого отдела. Вы подготовили заявление (dilekçe)?" },
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Evet Emel Hanım, Fakülte Dekanlığına hitaben yazdım. Ancak kapanış cümlesinde «rica ederim» mi yoksa «arz ederim» mi kullanmalıyım?", "uz": "Ha, Emel xonim, fakultet dekanati nomiga yozdim. Biroq yakuniy jumlada «rica ederim» ishlatishim kerakmi yoki «arz ederim»mi?", "ru": "Да, Эмель-ханым, я адресовал его в деканат факультета. Но в заключительной фразе мне лучше написать «rica ederim» или «arz ederim»?" },
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Kurum üst makama hitap edildiği için mutlaka «Gereğinin yapılmasını saygılarımla arz ederim» yazmalısınız. «Rica ederim» üst makamdan alt makama kullanılır.", "uz": "Yuqori idoraga murojaat qilingani uchun albatta «Gereğinin yapılmasını saygılarımla arz ederim» deb yozishingiz kerak. «Rica ederim» yuqori idoradan quyiga ishlatiladi.", "ru": "Поскольку вы обращаетесь в вышестоящую инстанцию, обязательно пишите «arz ederim». «Rica ederim» используется сверху вниз." },
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Çok değerli bir bilgi, teşekkür ederim! Özgeçmişimi ve niyet mektubumu da kurumsal e-postanın ekinde göndereceğim.", "uz": "Juda qimmatli ma’lumot, rahmat! Rezyumeyim va motivatsiya xatimni ham korporativ e-postaga ilova qilib yuboraman.", "ru": "Очень ценная информация, спасибо! Резюме и мотивационное письмо я также отправлю во вложении корпоративного письма." }
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Sardor Bey, staj başvurusu için öğrenci işlerinden onaylı belge almanız gerekiyor. Dilekçenizi hazırladınız mı?",
+          "uz": "Sardor bey, amaliyot arizasi uchun talabalar bo‘limidan tasdiqlangan ma’lumotnoma olishingiz kerak. Arizangizni tayyorladingizmi?",
+          "ru": "Сардор-бей, для заявки на стажировку вам нужна заверенная справка из студенческого отдела. Вы подготовили заявление (dilekçe)?"
+        },
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "Evet Emel Hanım, Fakülte Dekanlığına hitaben yazdım. Ancak kapanış cümlesinde «rica ederim» mi yoksa «arz ederim» mi kullanmalıyım?",
+          "uz": "Ha, Emel xonim, fakultet dekanati nomiga yozdim. Biroq yakuniy jumlada «rica ederim» ishlatishim kerakmi yoki «arz ederim»mi?",
+          "ru": "Да, Эмель-ханым, я адресовал его в деканат факультета. Но в заключительной фразе мне лучше написать «rica ederim» или «arz ederim»?"
+        },
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Üst makama hitap edildiği için mutlaka «Gereğinin yapılmasını saygılarımla arz ederim» yazmalısınız. «Rica ederim» üst makamdan alt makama kullanılır.",
+          "uz": "Yuqori idoraga murojaat qilingani uchun albatta «Gereğinin yapılmasını saygılarımla arz ederim» deb yozishingiz kerak. «Rica ederim» yuqori idoradan quyiga ishlatiladi.",
+          "ru": "Поскольку вы обращаетесь в вышестоящую инстанцию, обязательно пишите «arz ederim». «Rica ederim» используется сверху вниз."
+        },
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "Çok değerli bir bilgi, teşekkür ederim! Öz geçmişimi ve niyet mektubumu da kurumsal e-postanın ekinde göndereceğim.",
+          "uz": "Juda qimmatli ma’lumot, rahmat! Rezyumem va motivatsiya xatimni ham korporativ e-postaga ilova qilib yuboraman.",
+          "ru": "Очень ценная информация, спасибо! Резюме и мотивационное письмо я также отправлю во вложении корпоративного письма."
+        }
       ],
       "carousel": [
         {
@@ -1535,7 +2088,7 @@
           "badgeRu": "Стандарт Dilekçe",
           "title": "Rasmiy ariza (Dilekçe) ning 5 majburiy qismi",
           "titleRu": "5 обязательных частей официального заявления",
-          "turkishText": "1. Muassasa nomi (BOSH HARFLARDA)  2. Qisqa sabab va talab  3. «... saygılarımla arz ederim.»  4. Sana va Imzo  5. Manzil va Ilovalar (Ekler)",
+          "turkishText": "1. KURUM ADI  2. Gerekçe ve talep  3. «... saygılarımla arz ederim.»  4. Tarih ve İmza  5. Adres ve Ekler",
           "uzExplanation": "Sarlavha har doim jo‘nalish kelishigida yoziladi: «MÜHENDİSLİK FAKÜLTESİ DEKANLIĞINA». Matn qisqa, aniq va hissiyotsiz bo‘ladi; oxirida o‘ngda ism-familiya/imzo, chapda esa manzil, telefon va ilova qilingan hujjatlar («Ek: ...») ko‘rsatiladi.",
           "ruExplanation": "Шапка всегда стоит в дательном падеже («... DEKANLIĞINA»). Текст лаконичен и нейтрален; внизу справа — дата, ФИО и подпись, слева — контакты и список приложений («Ek: ...»)."
         },
@@ -1555,8 +2108,8 @@
           "badgeRu": "Официальная иерархия",
           "title": "Arz etmek vs Rica etmek — TDK va davlat qoidasi!",
           "titleRu": "Arz etmek vs Rica etmek в документообороте",
-          "turkishText": "Fuqaro/Talaba → Idora: «arz ederim»  |  Rahbar → Xodim: «rica ederim»  |  Teng idoralar: «arz ve rica ederim»",
-          "uzExplanation": "Turk rasmiy yozishmalarida «arz etmek» quyi bosqichdan yuqori makomga hurmat bilan murojaat qilish, «rica etmek» esa rahbarning topshiriq berishidir. Talaba dekanatga «rica ederim» deb yozsa, odobsiz ko‘rinadi!",
+          "turkishText": "Üst makama: «arz ederim»  |  Alt makama: «rica ederim»  |  Eşit makamlara: «arz ve rica ederim»",
+          "uzExplanation": "Turk rasmiy yozishmalarida «arz etmek» quyi bosqichdan yuqori maqomga hurmat bilan murojaat qilish, «rica etmek» esa rahbarning topshiriq berishidir. Talaba dekanatga «rica ederim» deb yozsa, odobsiz ko‘rinadi!",
           "ruExplanation": "В турецком документообороте «arz ederim» пишут в вышестоящую инстанцию, а «rica ederim» — подчинённым. Студенту писать в деканат «rica ederim» стилистически неверно!"
         },
         {
@@ -1565,7 +2118,7 @@
           "badgeRu": "Ложный друг · Официальный стиль",
           "title": "arz etmek ≠ shikoyat qilmoq (şikâyet etmek)!",
           "titleRu": "arz etmek — «почтительно представлять», НЕ «жаловаться»!",
-          "turkishText": "arz etmek (hurmat bilan taqdim/iltimos qilmoq)  ≠  şikâyet etmek (arz/shikoyat qilmoq)",
+          "turkishText": "arz etmek ≠ şikâyet etmek",
           "pronunciation": "[arz et-MEK ≠ şi-kâ-YET et-MEK]",
           "uzExplanation": "O‘zbekcha «arz qilmoq» ko‘pincha shikoyat ma’nosida keladi. Turk tilida «arz etmek» mutlaqo shikoyat emas — rasmiy hurmat bilan bildirish/so‘rashdir! Shikoyat qilish esa faqat «şikâyet etmek».",
           "ruExplanation": "Узбекское «arz qilmoq» часто означает «жаловаться», но турецкое «arz etmek» — это уважительная подача просьбы или доклада. «Жаловаться» по-турецки — «şikâyet etmek».",
@@ -1581,8 +2134,24 @@
         "rootMeaningRu": "необходимое / должное",
         "harmonyType": "consonant_mutation",
         "chain": [
-          { "suffix": "-i", "surfaceForm": "gereği", "triggerVowel": "k → ğ yumuşama + i", "ruleNoteUz": "3-shaxs egalik «-i» oldida «k → ğ» yumshaydi: kerakli chora.", "ruleNoteRu": "Перед аффиксом «-i» происходит озвончение k → ğ: «gereği».", "meaningUz": "zarur chorasi", "meaningRu": "необходимые меры" },
-          { "suffix": "-nin", "surfaceForm": "gereğinin", "triggerVowel": "3-shaxs egalikdan keyin «n» + in", "ruleNoteUz": "«yapılmasını» bilan izofa zanjiri qurish uchun qaratqich kelishigi «-nin» qo‘shiladi.", "ruleNoteRu": "Родительный падеж «-nin» связывает изафет с «yapılmasını».", "meaningUz": "zarur chorasining (ko‘rilishini)", "meaningRu": "принятия необходимых мер" }
+          {
+            "suffix": "-i",
+            "surfaceForm": "gereği",
+            "triggerVowel": "k → ğ yumuşama + i",
+            "ruleNoteUz": "3-shaxs egalik «-i» oldida «k → ğ» yumshaydi: kerakli chora.",
+            "ruleNoteRu": "Перед аффиксом «-i» происходит озвончение k → ğ: «gereği».",
+            "meaningUz": "zarur chorasi",
+            "meaningRu": "необходимые меры"
+          },
+          {
+            "suffix": "-nin",
+            "surfaceForm": "gereğinin",
+            "triggerVowel": "3-shaxs egalikdan keyin «n» + in",
+            "ruleNoteUz": "«yapılmasını» bilan izofa zanjiri qurish uchun qaratqich kelishigi «-nin» qo‘shiladi.",
+            "ruleNoteRu": "Родительный падеж «-nin» связывает изафет с «yapılmasını».",
+            "meaningUz": "zarur chorasining (ko‘rilishini)",
+            "meaningRu": "принятия необходимых мер"
+          }
         ],
         "challengePromptUz": "Talaba universitet dekanatiga yozgan arizasini qaysi rasmiy jumla bilan yakunlashi shart?",
         "challengePromptRu": "Какой официальной фразой студент должен завершить заявление в деканат?",
@@ -1601,7 +2170,7 @@
         "scenario": "Ish uchrashuvida rasmiy taklif va kelishuv bayon etish",
         "scenarioRu": "Официальное предложение и подведение итогов на деловой встрече",
         "targetPhrase": "Sayın yetkililer, başvuru dosyalarımızı ekte bilgilerinize sunuyor, değerlendirmenizi saygılarımızla arz ediyoruz.",
-        "pronunciationGuide": "[sa-YIN yet-ki-li-LER · ek-TE bil-gi-le-ri-ni-ZE su-nu-YOR · arz e-di-YO-ruz]",
+        "pronunciationGuide": "[sa-YIN yet-ki-li-LER · ek-TE bil-gi-le-ri-ni-ZE su-NU-yor · arz e-Dİ-yo-ruz]",
         "meaningUz": "Hurmatli mas’ullar, ariza hujjatlarimizni ilovada e’tiboringizga taqdim etamiz va ko‘rib chiqishingizni hurmat bilan so‘raymiz.",
         "meaningRu": "Уважаемые представители, представляем пакет заявочных документов во вложении и с уважением просим рассмотреть его.",
         "roleplayPromptTr": "Toplantı sonunda ortak kararlarımızı ve sonraki adımı nasıl özetlersiniz?",
@@ -1658,7 +2227,7 @@
           "text": "TYS / Kasbiy yozishma mashqi: Kompaniya kadrlar bo‘limiga (İnsan Kaynakları Müdürlüğü) yozgi amaliyot (yaz stajı) uchun rasmiy kurumsal e-posta yoki qisqa başvuru mektubu yozing (70–110 so‘z). Rasmiy murojaat, malaka/sabab, ilova («ekte») va hurmat yakunini qo‘shing.",
           "textRu": "Практика деловой переписки: напишите официальное электронное письмо или краткое сопроводительное письмо (70–110 слов) в отдел кадров (İnsan Kaynakları Müdürlüğü) с заявкой на летнюю стажировку. Включите официальное обращение, мотивацию, упоминание вложений («ekte») и вежливое завершение.",
           "options": [],
-          "sampleResponse": "Konu: 2026 Yaz Dönemi Yazılım Geliştirme Stajı Başvurusu\n\nSayın İnsan Kaynakları Yetkilisi,\n\nİstanbul Teknik Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Kurumunuzun yapay zekâ ve eğitim teknolojileri alanındaki yenilikçi projelerini yakından takip etmekte ve 2026 yaz döneminde şirketinizde zorunlu mesleki stajımı gerçekleştirmek istemekteyim.\n\nÜniversite bünyesinde yürüttüğüm web ve mobil uygulama projeleri sayesinde ekip çalışması ile çevik yazılım süreçlerinde deneyim kazandım. Güncel özgeçmişimi, transkriptimi ve niyet mektubumu ekte bilgilerinize sunuyorum.\n\nBaşvurumun değerlendirilmesi hususunda gereğinin yapılmasını saygılarımla arz eder, iyi çalışmalar dilerim.\n\nSardor Karimov",
+          "sampleResponse": "Konu: 2026 Yaz Dönemi Yazılım Geliştirme Stajı Başvurusu\n\nSayın İnsan Kaynakları Yetkilisi,\n\nİstanbul Teknik Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Kurumunuzun yapay zekâ ve eğitim teknolojileri alanındaki yenilikçi projelerini yakından takip etmekte ve 2026 yaz döneminde şirketinizde zorunlu mesleki stajımı gerçekleştirmek istemekteyim.\n\nÜniversite bünyesinde yürüttüğüm web ve mobil uygulama projeleri sayesinde ekip çalışması ile çevik yazılım süreçlerinde deneyim kazandım. Güncel öz geçmişimi, transkriptimi ve niyet mektubumu ekte bilgilerinize sunuyorum.\n\nBaşvurumun değerlendirilmesi hususunda gereğinin yapılmasını saygılarımla arz eder, iyi çalışmalar dilerim.\n\nSardor Karimov",
           "rubricCriteria": [
             {
               "id": "crit_tr_b2_06_1",
@@ -1711,10 +2280,50 @@
         }
       },
       "flashcards": [
-        { "id": "fc_tr_b2_06_1", "front": "Dilekçe", "ipa": "[di-lek-ÇE]", "partOfSpeech": "isim", "backUz": "Rasmiy ariza", "backRu": "Официальное заявление / прошение", "example": "Burs başvurusu için dekanlığa dilekçe verdim.", "exampleUz": "Stipendiya arizasi uchun dekanatga rasmiy ariza topshirdim.", "exampleRu": "Я подал официальное заявление в деканат на стипендию." },
-        { "id": "fc_tr_b2_06_2", "front": "Arz etmek", "ipa": "[arz et-MEK]", "partOfSpeech": "birleşik fiil", "backUz": "Hurmat bilan taqdim/iltimos qilmoq (≠ şikâyet etmek)", "backRu": "Почтительно представлять / просить (≠ жаловаться)", "example": "Gereğinin yapılmasını saygılarımla arz ederim.", "exampleUz": "Zarur chora ko‘rilishini hurmat bilan so‘rayman.", "exampleRu": "С уважением прошу принять необходимые меры." },
-        { "id": "fc_tr_b2_06_3", "front": "Sayın Yetkili", "ipa": "[sa-YIN yet-ki-Lİ]", "partOfSpeech": "kalıp ifade", "backUz": "Hurmatli mas’ul shaxs (murojaat)", "backRu": "Уважаемый представитель / руководитель", "example": "Sayın Yetkili, başvuruma ilişkin belgeleri ekte sunuyorum.", "exampleUz": "Hurmatli mas’ul, arizamga oid hujjatlarni ilovada taqdim etyapman.", "exampleRu": "Уважаемый представитель, направляю во вложении документы по моей заявке." },
-        { "id": "fc_tr_b2_06_4", "front": "Ekte / Ekinde", "ipa": "[ek-TE / e-kin-DE]", "partOfSpeech": "zarf", "backUz": "Ilovada (xatga biriktirilgan holda)", "backRu": "Во вложении / в приложении", "example": "Toplantı tutanağını e-postanın ekinde bulabilirsiniz.", "exampleUz": "Yig‘ilish bayonnomasini e-postaning ilovasida topishingiz mumkin.", "exampleRu": "Протокол встречи вы найдёте во вложении к письму." }
+        {
+          "id": "fc_tr_b2_06_1",
+          "front": "Dilekçe",
+          "ipa": "[di-lek-ÇE]",
+          "partOfSpeech": "isim",
+          "backUz": "Rasmiy ariza",
+          "backRu": "Официальное заявление / прошение",
+          "example": "Burs başvurusu için dekanlığa dilekçe verdim.",
+          "exampleUz": "Stipendiya arizasi uchun dekanatga rasmiy ariza topshirdim.",
+          "exampleRu": "Я подал официальное заявление в деканат на стипендию."
+        },
+        {
+          "id": "fc_tr_b2_06_2",
+          "front": "Arz etmek",
+          "ipa": "[arz et-MEK]",
+          "partOfSpeech": "birleşik fiil",
+          "backUz": "Hurmat bilan taqdim/iltimos qilmoq (≠ şikâyet etmek)",
+          "backRu": "Почтительно представлять / просить (≠ жаловаться)",
+          "example": "Gereğinin yapılmasını saygılarımla arz ederim.",
+          "exampleUz": "Zarur chora ko‘rilishini hurmat bilan so‘rayman.",
+          "exampleRu": "С уважением прошу принять необходимые меры."
+        },
+        {
+          "id": "fc_tr_b2_06_3",
+          "front": "Sayın Yetkili",
+          "ipa": "[sa-YIN yet-ki-Lİ]",
+          "partOfSpeech": "kalıp ifade",
+          "backUz": "Hurmatli mas’ul shaxs (murojaat)",
+          "backRu": "Уважаемый представитель / руководитель",
+          "example": "Sayın Yetkili, başvuruma ilişkin belgeleri ekte sunuyorum.",
+          "exampleUz": "Hurmatli mas’ul, arizamga oid hujjatlarni ilovada taqdim etyapman.",
+          "exampleRu": "Уважаемый представитель, направляю во вложении документы по моей заявке."
+        },
+        {
+          "id": "fc_tr_b2_06_4",
+          "front": "Ekte / Ekinde",
+          "ipa": "[ek-TE / e-kin-DE]",
+          "partOfSpeech": "zarf",
+          "backUz": "Ilovada (xatga biriktirilgan holda)",
+          "backRu": "Во вложении / в приложении",
+          "example": "Toplantı tutanağını e-postanın ekinde bulabilirsiniz.",
+          "exampleUz": "Yig‘ilish bayonnomasini e-postaning ilovasida topishingiz mumkin.",
+          "exampleRu": "Протокол встречи вы найдёте во вложении к письму."
+        }
       ],
       "masteryQuestions": [
         {
@@ -1767,7 +2376,10 @@
           "id": "q_tr_b2_06_m3",
           "skillDomain": "speaking",
           "questionType": "conversation_completion",
-          "dialogueContext": ["Yetkili: Staj başvurunuzla ilgili belgeleri ne zaman iletebilirsiniz?", "Aday: ___"],
+          "dialogueContext": [
+            "Yetkili: Staj başvurunuzla ilgili belgeleri ne zaman iletebilirsiniz?",
+            "Aday: ___"
+          ],
           "difficulty": "medium",
           "text": "Ish suhbatida eng professional va rasmiy javobni tanlang:",
           "textRu": "Выберите наиболее профессиональный и официальный ответ на собеседовании:",
@@ -1796,23 +2408,30 @@
         "text": "Mustahkamlash: «Ishga qabul arizasiga ilova qilingan rezyume va motivatsiya xati» turk tilida nima deyiladi?",
         "textRu": "Закрепление: как по-турецки называются «резюме и мотивационное письмо»?",
         "options": [
-          "özgeçmiş ve niyet mektubu",
+          "öz geçmiş ve niyet mektubu",
           "dilekçe ve fatura",
           "tutanak ve makbuz",
           "bildiri ve özet"
         ],
         "correctIndex": 0,
-        "explanation": "Rezyume = «özgeçmiş» (CV), motivatsiya xati = «niyet mektubu».",
-        "explanationRu": "Резюме — «özgeçmiş», мотивационное письмо — «niyet mektubu».",
+        "explanation": "Rezyume = «öz geçmiş» (CV), motivatsiya xati = «niyet mektubu».",
+        "explanationRu": "Резюме — «öz geçmiş», мотивационное письмо — «niyet mektubu».",
         "explanations": [
-          "To‘g‘ri! «özgeçmiş» va «niyet mektubu» — ish va stipendiya arizasining asosiy hujjatlari.",
+          "To‘g‘ri! «öz geçmiş» va «niyet mektubu» — ish va stipendiya arizasining asosiy hujjatlari.",
           "«fatura» — hisob-faktura/chek.",
           "«tutanak» — bayonnoma, «makbuz» — kvitansiya.",
           "«bildiri» — ilmiy ma’ruza, «özet» — annotatsiya."
         ]
       },
       "falseFriends": [
-        { "turkish": "arz etmek", "turkishMeaningUz": "rasmiy hurmat bilan taqdim/iltimos qilmoq", "turkishMeaningRu": "почтительно представлять / просить", "uzbekLookalike": "arz qilmoq", "uzbekMeaning": "shikoyat qilmoq (TR: şikâyet etmek)", "exampleTr": "Gereğinin yapılmasını saygılarımla arz ederim." }
+        {
+          "turkish": "arz etmek",
+          "turkishMeaningUz": "rasmiy hurmat bilan taqdim/iltimos qilmoq",
+          "turkishMeaningRu": "почтительно представлять / просить",
+          "uzbekLookalike": "arz qilmoq",
+          "uzbekMeaning": "shikoyat qilmoq (TR: şikâyet etmek)",
+          "exampleTr": "Gereğinin yapılmasını saygılarımla arz ederim."
+        }
       ],
       "culturalNoteUz": "Turkiyada ko‘plab davlat idoralari va universitetlar «e-Devlet» va «EBYS» (Elektron Hujjat Boshqaruv Tizimi) orqali ishlaydi, ammo rasmiy dilekçe matnining an’anaviy qolipi raqamli shaklda ham aynan saqlanadi.",
       "culturalNoteRu": "Хотя вузы и ведомства Турции перешли на электронный документооборот (e-Devlet, EBYS), классическая структура и вежливые формулы «dilekçe» строго соблюдаются и в цифровых обращениях.",

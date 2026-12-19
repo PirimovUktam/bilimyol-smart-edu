@@ -693,8 +693,8 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                         : '8 modul · ${nodes.where((n) => !n.isCheckpoint).length} dars · Virtual Lab')
                   : isTurkish
                   ? (lang == 'ru'
-                        ? 'A1 → C2 + TYS B2–C1 · 7 модулей · Речь и аудио'
-                        : 'A1 → C2 + TYS B2–C1 · 7 modul · Jonli audio va gapiriş')
+                        ? 'A1–B2 базовый + C1–C2 вводный и TYS B2–C1 · 7 модулей'
+                        : 'A1–B2 asosiy + C1–C2 kiriş va TYS B2–C1 · 7 modul')
                   : (lang == 'ru'
                         ? '11 модулей · 50 уроков'
                         : '11 modul · 50 dars'),
@@ -704,8 +704,8 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                         : 'Fizika: 0 dan Milliy Sertifikat A+ gacha')
                   : isTurkish
                   ? (lang == 'ru'
-                        ? 'Турецкий язык: от A1 до C2'
-                        : 'Turk tili: 0 dan C2 va TYS B2–C1 gaça')
+                        ? 'Турецкий язык: A1–B2, вводный C1–C2 и TYS'
+                        : 'Turk tili: A1–B2 asosiy, C1–C2 kiriş va TYS')
                   : (lang == 'ru'
                         ? 'Компьютерная грамотность'
                         : 'Kompyuter savodxonligi'),
@@ -715,8 +715,8 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
                         : 'Fizik hodisalar, virtual tajribalar, jonli grafiklar, SI formulalari va Milliy sertifikat masalalari.')
                   : isTurkish
                   ? (lang == 'ru'
-                        ? 'Живые диалоги, нейронное аудио, визуализатор аффиксов, карусели и студия речи.'
-                        : 'Jonli dialoglar, neyral audio, qöşimçalar vizualizatori, karusellar va gapiriş studiyasi.')
+                        ? 'Живые диалоги, нейронное аудио, визуализатор аффиксов, карусели и полный 180-мин пробный TYS (43 урока; C1–C2 — вводные модули).'
+                        : 'Jonli dialoglar, neyral audio, qöşimçalar vizualizatori, karusellar va töliq 180 daqiqalik TYS mock (43 dars; C1–C2 kiriş bosqiçlari).')
                   : (lang == 'ru'
                         ? 'Освойте компьютер с нуля: Windows, файлы, интернет и цифровая безопасность.'
                         : 'Noldan boshlab kompyuter, Windows, fayllar, internet va raqamli xavfsizlikni o‘rganing.'),

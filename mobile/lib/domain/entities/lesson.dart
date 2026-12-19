@@ -376,6 +376,57 @@ class LessonStep {
   }
 }
 
+class TurkishEditorialStatus {
+  final String aiQaStatus;
+  final String aiQaVersion;
+  final int aiFindingsFixed;
+  final String humanReviewStatus;
+  final String? humanReviewer;
+  final String? humanReviewedAt;
+
+  const TurkishEditorialStatus({
+    required this.aiQaStatus,
+    required this.aiQaVersion,
+    this.aiFindingsFixed = 0,
+    required this.humanReviewStatus,
+    this.humanReviewer,
+    this.humanReviewedAt,
+  });
+
+  bool get isHumanApproved =>
+      humanReviewStatus == 'approved' &&
+      humanReviewer != null &&
+      humanReviewer!.trim().isNotEmpty &&
+      humanReviewedAt != null &&
+      humanReviewedAt!.trim().isNotEmpty;
+
+  static TurkishEditorialStatus? tryParse(Object? raw) {
+    if (raw is! Map) return null;
+    final m = Map<String, dynamic>.from(raw);
+    final aiStatus = (m['aiQaStatus'] ?? m['ai_qa_status'])?.toString().trim();
+    final humanStatus = (m['humanReviewStatus'] ?? m['human_review_status'])
+        ?.toString()
+        .trim();
+    if (aiStatus == null ||
+        aiStatus.isEmpty ||
+        humanStatus == null ||
+        humanStatus.isEmpty) {
+      return null;
+    }
+    return TurkishEditorialStatus(
+      aiQaStatus: aiStatus,
+      aiQaVersion: (m['aiQaVersion'] ?? m['ai_qa_version'])?.toString() ?? '',
+      aiFindingsFixed:
+          ((m['aiFindingsFixed'] ?? m['ai_findings_fixed']) as num?)?.toInt() ??
+          0,
+      humanReviewStatus: humanStatus,
+      humanReviewer: (m['humanReviewer'] ?? m['human_reviewer'])?.toString(),
+      humanReviewedAt: (m['humanReviewedAt'] ?? m['human_reviewed_at'])
+          ?.toString(),
+    );
+  }
+}
+
 class Lesson {
   final String id;
   final String courseId;
@@ -395,6 +446,8 @@ class Lesson {
   final String? summaryRu;
   final String? officialCefrDisclaimerUz;
   final String? officialCefrDisclaimerRu;
+  final TurkishEditorialStatus? turkishEditorial;
+  final bool isTysMockExam;
   final List<LessonStep> steps;
   final Question reinforcementExercise;
   final Question? alternateExercise;
@@ -419,6 +472,8 @@ class Lesson {
     this.summaryRu,
     this.officialCefrDisclaimerUz,
     this.officialCefrDisclaimerRu,
+    this.turkishEditorial,
+    this.isTysMockExam = false,
     required this.steps,
     required this.reinforcementExercise,
     this.alternateExercise,

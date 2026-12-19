@@ -2,13 +2,13 @@
   "moduleId": "tr_c1",
   "cefrLevel": "C1",
   "order": 5,
-  "title": "C1 · Akademik Türkçe, İboralar, Rasmiy Uslub va Tahliliy Esse",
+  "title": "C1 · Akademik Türkçe, Iboralar, Rasmiy Uslub va Tahliliy Esse",
   "titleRu": "C1 · Академический турецкий, идиомы, официальный стиль и аналитическое эссе",
-  "description": "Ilmiy maqola annotatsiyalari, deyim va atasözleri, diplomatik-institutsional uslub (-mış bulunmaktadır), panel munozarasi va 200+ so‘zlik TYS C1 tahliliy esseni egallang.",
-  "descriptionRu": "Научные аннотации, фразеологизмы и пословицы, дипломатический и институциональный регистр (-mış bulunmaktadır), панельные дебаты и аналитическое эссе TYS C1 (200+ слов).",
+  "description": "C1 kirish va asosiy akademik modullar (5 tanlangan dars): ilmiy maqola annotatsiyalari, deyim va atasözleri, diplomatik-institutsional uslub (-mış bulunmaktadır), panel munozarasi va 200+ so‘zlik TYS C1 tahliliy esse asoslari.",
+  "descriptionRu": "Вводные и базовые академические модули C1 (5 избранных уроков): научные аннотации, фразеологизмы и пословицы, дипломатический и институциональный регистр (-mış bulunmaktadır), панельные дебаты и основы аналитического эссе TYS C1 (200+ слов).",
   "videoAssetId": "video_tr_c1",
   "provenance": [
-    "BilimYo‘l original CEFR C1 curriculum aligned to YEE Yedi İklim C1, İÜ İstanbul C1, TYS C1 speaking/writing descriptors, and Uzbek L1 contrastive discourse analysis."
+    "BilimYo‘l original introductory and core CEFR C1 academic modules (5 lessons) aligned to YEE Yedi İklim C1, İÜ İstanbul C1, TYS C1 speaking/writing descriptors, and Uzbek L1 contrastive discourse analysis."
   ],
   "lessons": [
     {
@@ -31,10 +31,34 @@
       "hookRu": "В магистратуре в Турции и в секции TYS C1 Okuma встречаются плотные научные тексты. Освоив опорные маркеры «kavramsal çerçeve, bulgular, çıkarım, nitekim», вы будете считывать структуру любой статьи за минуту!",
       "dialogueAudioId": "audio_tr_c1_01",
       "dialogueLines": [
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Sardor, hakemli dergiye göndereceğimiz makalenin özetini inceledim. Kavramsal çerçeve oldukça sağlam kurulmuş.", "uz": "Sardor, taqrizli jurnalga yuboradigan maqolamizning annotatsiyasini ko‘rib chiqdim. Konseptual doira ancha puxta qurilgan.", "ru": "Сардор, я просмотрела аннотацию статьи для рецензируемого журнала. Концептуальная рамка выстроена очень основательно." },
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Teşekkürler Emel. Özellikle ampirik bulgular ile kuramsal çıkarımlar arasındaki bağı netleştirmeye çalıştım.", "uz": "Rahmat, Emel. Ayniqsa empirik natijalar bilan nazariy xulosalar o‘rtasidagi bog‘liqlikni aniq ko‘rsatishga harakat qildim.", "ru": "Спасибо, Эмель. Я особенно старался чётко показать связь между эмпирическими результатами и теоретическими выводами." },
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Bu bağlamda yöntem bölümünde örneklem sayısını da kısaca belirtmemiz yerinde olur. Nitekim hakemler buna özellikle dikkat ediyor.", "uz": "Shu nuqtayi nazardan metod bo‘limida tanlanma (namuna) sonini ham qisqacha ko‘rsatishimiz o‘rinli bo‘ladi. Darhaqiqat, taqrizchilar bunga alohida e’tibor beradi.", "ru": "В этом контексте уместно кратко указать объём выборки в разделе методологии. Действительно, рецензенты обращают на это особое внимание." },
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Kesinlikle katılıyorum. Ayrıca veri analizi araçlarının hızla geliştiğini vurgulayan bir sonuç cümlesi ekleyelim.", "uz": "Mutlaqo qo‘shilaman. Shuningdek, ma’lumot tahlili vositalari tez rivojlanayotganini ta’kidlovchi xulosa gapini ham qo‘shaylik.", "ru": "Полностью согласен. Также добавим итоговую фразу, подчёркивающую быстрое развитие инструментов анализа данных." }
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Sardor, hakemli dergiye göndereceğimiz makalenin özetini inceledim. Kavramsal çerçeve oldukça sağlam kurulmuş.",
+          "uz": "Sardor, taqrizli jurnalga yuboradigan maqolamizning annotatsiyasini ko‘rib chiqdim. Konseptual doira ancha puxta qurilgan.",
+          "ru": "Сардор, я просмотрела аннотацию статьи для рецензируемого журнала. Концептуальная рамка выстроена очень основательно."
+        },
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "Teşekkürler Emel. Özellikle ampirik bulgular ile kuramsal çıkarımlar arasındaki bağı netleştirmeye çalıştım.",
+          "uz": "Rahmat, Emel. Ayniqsa empirik natijalar bilan nazariy xulosalar o‘rtasidagi bog‘liqlikni aniq ko‘rsatishga harakat qildim.",
+          "ru": "Спасибо, Эмель. Я особенно старался чётко показать связь между эмпирическими результатами и теоретическими выводами."
+        },
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Bu bağlamda yöntem bölümünde örneklem sayısını da kısaca belirtmemiz yerinde olur. Nitekim hakemler buna özellikle dikkat ediyor.",
+          "uz": "Shu nuqtayi nazardan metod bo‘limida tanlanma (namuna) sonini ham qisqacha ko‘rsatishimiz o‘rinli bo‘ladi. Darhaqiqat, taqrizchilar bunga alohida e’tibor beradi.",
+          "ru": "В этом контексте уместно кратко указать объём выборки в разделе методологии. Действительно, рецензенты обращают на это особое внимание."
+        },
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "Kesinlikle katılıyorum. Ayrıca veri analizi araçlarının hızla geliştiğini vurgulayan bir sonuç cümlesi ekleyelim.",
+          "uz": "Mutlaqo qo‘shilaman. Shuningdek, ma’lumot tahlili vositalari tez rivojlanayotganini ta’kidlovchi xulosa gapini ham qo‘shaylik.",
+          "ru": "Полностью согласен. Также добавим итоговую фразу, подчёркивающую быстрое развитие инструментов анализа данных."
+        }
       ],
       "carousel": [
         {
@@ -54,7 +78,7 @@
           "badgeRu": "Дискурсивные маркеры C1",
           "title": "Matnni ilmiy qiluvchi 4 bog‘lovchi",
           "titleRu": "4 связки академического уровня",
-          "turkishText": "bu bağlamda (shu kontekstda) · nitekim (darhaqiqat) · dolayısıyla (binobarin) · söz konusu (mazkur)",
+          "turkishText": "bu bağlamda · nitekim · dolayısıyla · söz konusu",
           "uzExplanation": "«Nitekim» avvalgi nazariy fikrni aniq dalil bilan tasdiqlaydi; «bu bağlamda» fikrni ma’lum kontekstga bog‘laydi; «dolayısıyla» mantiqiy oqibatni chiqaradi; «söz konusu» esa yuqorida tilga olingan mavzuga qaytadi.",
           "ruExplanation": "«Nitekim» подтверждает тезис фактом («действительно, как показывает...»), «bu bağlamda» задаёт рамку («в этом контексте»), «dolayısıyla» вводит следствие («следовательно»), «söz konusu» отсылает к предмету («рассматриваемый»)."
         },
@@ -74,7 +98,7 @@
           "badgeRu": "Ложный друг · Академический",
           "title": "gelişmek ≠ kelishmoq (anlaşmak / uzlaşmak)!",
           "titleRu": "gelişmek — «развиваться», а НЕ «договариваться»!",
-          "turkishText": "gelişmek (rivojlanmoq, taraqqiy etmoq)  ≠  anlaşmak / uzlaşmak (kelishmoq)",
+          "turkishText": "gelişmek ≠ anlaşmak / uzlaşmak",
           "pronunciation": "[ge-liş-MEK ≠ an-laş-MAK]",
           "uzExplanation": "O‘zbekcha «kelishmoq» (bitimga kelmoq) ga juda o‘xshash «gelişmek» turk tilida faqat «rivojlanmoq, takomillashmoq» degani! Tomonlar kelishdi = «Taraflar anlaştı / uzlaştı».",
           "ruExplanation": "Узбекское «kelishmoq» (договориться) по-турецки — «anlaşmak / uzlaşmak». Глагол «gelişmek» означает исключительно «развиваться, прогрессировать».",
@@ -90,13 +114,34 @@
         "rootMeaningRu": "понятие / концепт",
         "harmonyType": "2-way",
         "chain": [
-          { "suffix": "-sal", "surfaceForm": "kavramsal", "triggerVowel": "a (kalın)", "ruleNoteUz": "Qalin «a» unlisidan keyin 2-yo‘nalishli «-sal» sifat yasovchi qo‘shimchasi keladi (ingichkada «-sel»: bilimsel, kuramsal → a qalin).", "ruleNoteRu": "После твёрдой «a» добавляется словообразовательный аффикс «-sal».", "meaningUz": "konseptual, tushunchaviy", "meaningRu": "концептуальный" },
-          { "suffix": "+ çerçeve", "surfaceForm": "kavramsal çerçeve", "triggerVowel": "sifat + ot (ilmiy atama)", "ruleNoteUz": "Tadqiqotning nazariy chegarasi va tayanch tushunchalar tizimini bildiruvchi C1 akademik atama.", "ruleNoteRu": "Устойчивый академический термин для обозначения теоретической базы исследования.", "meaningUz": "konseptual doira / nazariy asos", "meaningRu": "концептуальная рамка" }
+          {
+            "suffix": "-sal",
+            "surfaceForm": "kavramsal",
+            "triggerVowel": "a (kalın)",
+            "ruleNoteUz": "Qalin «a» unlisidan keyin 2-yo‘nalishli «-sal» sifat yasovchi qo‘shimchasi keladi (ingichkada «-sel»: bilimsel, kuramsal → a qalin).",
+            "ruleNoteRu": "После твёрдой «a» добавляется словообразовательный аффикс «-sal».",
+            "meaningUz": "konseptual, tushunchaviy",
+            "meaningRu": "концептуальный"
+          },
+          {
+            "suffix": "+ çerçeve",
+            "surfaceForm": "kavramsal çerçeve",
+            "triggerVowel": "sifat + ot (ilmiy atama)",
+            "ruleNoteUz": "Tadqiqotning nazariy chegarasi va tayanch tushunchalar tizimini bildiruvchi C1 akademik atama.",
+            "ruleNoteRu": "Устойчивый академический термин для обозначения теоретической базы исследования.",
+            "meaningUz": "konseptual doira / nazariy asos",
+            "meaningRu": "концептуальная рамка"
+          }
         ],
         "challengePromptUz": "«Bilim» (ilm) va «kuram» (nazariya) so‘zlaridan 2-yo‘nalishli uyg‘unlikda yasalgan to‘g‘ri juftlikni tanlang:",
         "challengePromptRu": "Выберите верную пару научных прилагательных от «bilim» (наука) и «kuram» (теория):",
         "challengeStem": "___ ve ___ yaklaşım",
-        "challengeOptions": ["bilimsal ve kuramsel", "bilimsel ve kuramsal", "bilimsel ve kuramsel", "bilimsal ve kuramsal"],
+        "challengeOptions": [
+          "bilimsal ve kuramsel",
+          "bilimsel ve kuramsal",
+          "bilimsel ve kuramsel",
+          "bilimsal ve kuramsal"
+        ],
         "correctOptionIndex": 1,
         "explanationUz": "«bilim» ingichka «i» → «bilimsel»; «kuram» qalin «a» → «kuramsal».",
         "explanationRu": "«bilim» (мягкая i) → «bilimsel»; «kuram» (твёрдая a) → «kuramsal»."
@@ -127,7 +172,7 @@
       "reading": {
         "title": "Ta’lim texnologiyalari bo‘yicha ilmiy maqola annotatsiyasi (Öz)",
         "titleRu": "Аннотация научной статьи по образовательным технологиям",
-        "passageTr": "Öz: Bu çalışma, yükseköğretimde uyarlanabilir öğrenme platformlarının öğrenci özerkliği üzerindeki etkisini incelemeyi amaçlamaktadır. Kavramsal çerçeve, öz-düzenlemeli öğrenme kuramı üzerine inşa edilmiştir. Araştırmanın örneklemini üç farklı üniversiteden toplam 240 lisans öğrencisi oluşturmaktadır. Nicel veriler, düzenli geri bildirim alan grupta başarı ortalamasının %18 yükseldiğini ortaya koymuştur. Nitekim nitel görüşmelerde de katılımcılar anlık yönlendirmenin motivasyonu beslediğini vurgulamıştır. Bu bağlamda elde edilen bulgular, dijital araçların pedagojik rehberlikle bütünleştirilmesi gerektiği çıkarımını desteklemektedir.",
+        "passageTr": "Öz: Bu çalışma, yükseköğretimde uyarlanabilir öğrenme platformlarının öğrenci özerkliği üzerindeki etkisini incelemeyi amaçlamaktadır. Kavramsal çerçeve, öz düzenlemeli öğrenme kuramı üzerine inşa edilmiştir. Araştırmanın örneklemini üç farklı üniversiteden toplam 240 lisans öğrencisi oluşturmaktadır. Nicel veriler, düzenli geri bildirim alan grupta başarı ortalamasının %18 yükseldiğini ortaya koymuştur. Nitekim nitel görüşmelerde de katılımcılar anlık yönlendirmenin motivasyonu beslediğini vurgulamıştır. Bu bağlamda elde edilen bulgular, dijital araçların pedagojik rehberlikle bütünleştirilmesi gerektiği çıkarımını desteklemektedir.",
         "question": {
           "id": "q_tr_c1_01_read",
           "skillDomain": "reading",
@@ -161,7 +206,10 @@
           "text": "«Tadqiqotning natijalari (bulgular) ushbu farazni kuchli tasdiqlamoqda» gapidagi bo‘sh joyni egalik qo‘shimchasi bilan to‘ldiring:",
           "textRu": "Заполните пропуск словом «bulgular» с нужным аффиксом принадлежности («Результаты исследования убедительно подтверждают эту гипотезу»):",
           "blankTemplate": "Araştırmanın ___ bu hipotezi güçlü biçimde doğrulamaktadır.",
-          "acceptedAnswers": ["bulguları", "Araştırmanın bulguları bu hipotezi güçlü biçimde doğrulamaktadır"],
+          "acceptedAnswers": [
+            "bulguları",
+            "Araştırmanın bulguları bu hipotezi güçlü biçimde doğrulamaktadır"
+          ],
           "explanation": "Izofa birikmasi: «Araştırmanın» + «bulgular» + 3-shaxs egalik «-ı» = «bulguları».",
           "explanationRu": "Изафетная цепочка: «Araştırmanın» + «bulgular» + «-ı» → «bulguları».",
           "wrongFeedback": "«Araştırmanın» bilan izofa bog‘lanishi uchun «bulgular» ga «-ı» qo‘shiladi: «bulguları».",
@@ -195,10 +243,50 @@
         }
       },
       "flashcards": [
-        { "id": "fc_tr_c1_01_1", "front": "Kavramsal çerçeve", "ipa": "[kav-ram-SAL çer-çe-VE]", "partOfSpeech": "isim tamlaması", "backUz": "Konseptual doira / nazariy asos", "backRu": "Концептуальная рамка", "example": "Makalenin kavramsal çerçevesi son derece tutarlıdır.", "exampleUz": "Maqolaning konseptual doirasi nihoyatda izchil.", "exampleRu": "Концептуальная рамка статьи предельно последовательна." },
-        { "id": "fc_tr_c1_01_2", "front": "Bulgular", "ipa": "[bul-gu-LAR]", "partOfSpeech": "isim", "backUz": "Tadqiqot natijalari, aniqlangan dalillar", "backRu": "Результаты исследования, находки (findings)", "example": "Ampirik bulgular önceki çalışmalarla örtüşmektedir.", "exampleUz": "Empirik natijalar avvalgi tadqiqotlar bilan mos kelmoqda.", "exampleRu": "Эмпирические результаты согласуются с предыдущими работами." },
-        { "id": "fc_tr_c1_01_3", "front": "Çıkarım", "ipa": "[çı-ka-RIM]", "partOfSpeech": "isim", "backUz": "Ilmiy xulosa, mantiqiy yakun", "backRu": "Умозаключение, аналитический вывод", "example": "Yetersiz veriden genelleştirici çıkarım yapılmamalıdır.", "exampleUz": "Yetarli bo‘lmagan ma’lumotdan umumlashtiruvchi xulosa chiqarilmasligi kerak.", "exampleRu": "Нельзя делать обобщающие выводы из недостаточных данных." },
-        { "id": "fc_tr_c1_01_4", "front": "Nitekim", "ipa": "[ni-te-KİM]", "partOfSpeech": "bağlaç", "backUz": "Darhaqiqat, haqiqatan ham (dalil keltirganda)", "backRu": "Действительно, так и есть (ввод подтверждения)", "example": "Erken okuma başarıyı artırır; nitekim son anket bunu kanıtlamıştır.", "exampleUz": "Erta o‘qish muvaffaqiyatni oshiradi; darhaqiqat so‘nggi so‘rovnoma buni isbotladi.", "exampleRu": "Раннее чтение повышает успеваемость; действительно, недавний опрос это подтвердил." }
+        {
+          "id": "fc_tr_c1_01_1",
+          "front": "Kavramsal çerçeve",
+          "ipa": "[kav-ram-SAL çer-çe-VE]",
+          "partOfSpeech": "isim tamlaması",
+          "backUz": "Konseptual doira / nazariy asos",
+          "backRu": "Концептуальная рамка",
+          "example": "Makalenin kavramsal çerçevesi son derece tutarlıdır.",
+          "exampleUz": "Maqolaning konseptual doirasi nihoyatda izchil.",
+          "exampleRu": "Концептуальная рамка статьи предельно последовательна."
+        },
+        {
+          "id": "fc_tr_c1_01_2",
+          "front": "Bulgular",
+          "ipa": "[bul-gu-LAR]",
+          "partOfSpeech": "isim",
+          "backUz": "Tadqiqot natijalari, aniqlangan dalillar",
+          "backRu": "Результаты исследования, находки (findings)",
+          "example": "Ampirik bulgular önceki çalışmalarla örtüşmektedir.",
+          "exampleUz": "Empirik natijalar avvalgi tadqiqotlar bilan mos kelmoqda.",
+          "exampleRu": "Эмпирические результаты согласуются с предыдущими работами."
+        },
+        {
+          "id": "fc_tr_c1_01_3",
+          "front": "Çıkarım",
+          "ipa": "[çı-ka-RIM]",
+          "partOfSpeech": "isim",
+          "backUz": "Ilmiy xulosa, mantiqiy yakun",
+          "backRu": "Умозаключение, аналитический вывод",
+          "example": "Yetersiz veriden genelleştirici çıkarım yapılmamalıdır.",
+          "exampleUz": "Yetarli bo‘lmagan ma’lumotdan umumlashtiruvchi xulosa chiqarilmasligi kerak.",
+          "exampleRu": "Нельзя делать обобщающие выводы из недостаточных данных."
+        },
+        {
+          "id": "fc_tr_c1_01_4",
+          "front": "Nitekim",
+          "ipa": "[ni-te-KİM]",
+          "partOfSpeech": "bağlaç",
+          "backUz": "Darhaqiqat, haqiqatan ham (dalil keltirganda)",
+          "backRu": "Действительно, так и есть (ввод подтверждения)",
+          "example": "Erken okuma başarıyı artırır; nitekim son anket bunu kanıtlamıştır.",
+          "exampleUz": "Erta o‘qish muvaffaqiyatni oshiradi; darhaqiqat so‘nggi so‘rovnoma buni isbotladi.",
+          "exampleRu": "Раннее чтение повышает успеваемость; действительно, недавний опрос это подтвердил."
+        }
       ],
       "masteryQuestions": [
         {
@@ -231,13 +319,18 @@
           "difficulty": "hard",
           "text": "«İklim değişikliği tarım verimliliğini doğrudan etkiliyor; ___, son beş yılda kurak bölgelerde rekolte %15 düştü.» Avvalgi fikrni aniq dalil bilan tasdiqlovchi bog‘lovchini tanlang:",
           "textRu": "Выберите связку, вводящую фактическое подтверждение предыдущего тезиса:",
-          "options": ["oysa", "nitekim", "buna karşılık", "aksine"],
+          "options": [
+            "oysa",
+            "nitekim",
+            "buna karşılık",
+            "aksine"
+          ],
           "correctIndex": 1,
           "explanation": "«nitekim» (darhaqiqat, haqiqatan ham) oldingi umumiy da’voni real statistik dalil bilan mustahkamlaydi.",
           "explanationRu": "«nitekim» вводит реальное подтверждение ранее высказанного тезиса.",
           "explanations": [
             "«oysa» (holbuki) qarama-qarshilik bildiradi.",
-            "To‘g‘ri! «nitekim» tasdiqlovchi faktoldi diskurs belgisidir.",
+            "To‘g‘ri! «nitekim» tasdiqlovchi dalil keltiruvchi diskurs belgisidir.",
             "«buna karşılık» ziddiyatli qiyos uchun ishlatiladi.",
             "«aksine» (aksincha) oldingi fikrga zid ma’lumot keltiradi."
           ]
@@ -290,7 +383,14 @@
         ]
       },
       "falseFriends": [
-        { "turkish": "gelişmek", "turkishMeaningUz": "rivojlanmoq, taraqqiy etmoq", "turkishMeaningRu": "развиваться, прогрессировать", "uzbekLookalike": "kelishmoq", "uzbekMeaning": "bitimga kelmoq (TR: anlaşmak / uzlaşmak)", "exampleTr": "Yapay zekâ temelli dil modelleri son yıllarda olağanüstü hızla gelişmektedir." }
+        {
+          "turkish": "gelişmek",
+          "turkishMeaningUz": "rivojlanmoq, taraqqiy etmoq",
+          "turkishMeaningRu": "развиваться, прогрессировать",
+          "uzbekLookalike": "kelishmoq",
+          "uzbekMeaning": "bitimga kelmoq (TR: anlaşmak / uzlaşmak)",
+          "exampleTr": "Yapay zekâ temelli dil modelleri son yıllarda olağanüstü hızla gelişmektedir."
+        }
       ],
       "culturalNoteUz": "Turkiyadagi «DergiPark» va «YÖK Tez Merkezi» portallarida deyarli barcha ilmiy maqola va dissertatsiyalar «Öz» (turkcha) va «Abstract» (inglizcha) qismlari bilan ochiq nashr etiladi — C1 o‘qish mashqi uchun beqiyos manba!",
       "culturalNoteRu": "На турецких академических порталах DergiPark и YÖK Tez Merkezi тысячи статей и диссертаций доступны в открытом доступе с аннотациями «Öz» — отличный ресурс для практики C1.",
@@ -316,10 +416,34 @@
       "hookRu": "«Damlaya damlaya göl olur» полностью созвучно узбекскому «Toma-toma ko‘l bo‘lur»! Но идиомы вроде «kulağına küpe olmak» или «gözden kaçırmak» нельзя переводить буквально — именно они отличают речь уровня C1!",
       "dialogueAudioId": "audio_tr_c1_02",
       "dialogueLines": [
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Sardor, taslak raporu satır satır gözden geçirdim. Çok kritik bir detayı gözden kaçırmışız!", "uz": "Sardor, qoralama hisobotni satrma-satr ko‘zdan kechirdim. Juda muhim bir tafsilotni e’tibordan chetda qoldiribmiz!", "ru": "Сардор, я построчно просмотрела черновик отчёта. Мы упустили из виду одну очень важную деталь!" },
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Gerçekten mi? Bütçe kalemlerini yeniden ele alalım o zaman. Geçen seferki hata zaten kulağıma küpe oldu.", "uz": "Rostdanmi? U holda budjet moddalarini qayta ko‘rib chiqaylik. O‘tgan safargi xato shundoq ham bir umrlik saboq bo‘lgan.", "ru": "Правда? Тогда давай заново разберём статьи бюджета. Прошлая ошибка и так стала для меня уроком на всю жизнь." },
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Merak etme, hâlâ vaktimiz var. Her gün düzenli çalışarak projeyi çok iyi bir noktaya getirdik; ne demişler, damlaya damlaya göl olur.", "uz": "Xavotir olma, hali vaqtimiz bor. Har kuni muntazam ishlab loyihani juda yaxshi darajaga olib keldik; bejiz aytishmagan: toma-toma ko‘l bo‘lur.", "ru": "Не переживай, время ещё есть. Ежедневной планомерной работой мы довели проект до отличного уровня — не зря говорят: капля по капле и озеро наберётся." },
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Aynen öyle! Kimsenin bizi aceleci tahminlerle kandırmasına izin vermeden tüm rakamları tek tek doğrulayalım.", "uz": "Xuddi shunday! Hech kimning bizni shoshilinch taxminlar bilan chalg‘itishiga yo‘l qo‘ymay, barcha raqamlarni bitta-bitta tasdiqlaylik.", "ru": "Именно так! Не позволяя никому ввести нас в заблуждение поспешными оценками, проверим все цифры одну за другой." }
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Sardor, taslak raporu satır satır gözden geçirdim. Çok kritik bir detayı gözden kaçırmışız!",
+          "uz": "Sardor, qoralama hisobotni satrma-satr ko‘zdan kechirdim. Juda muhim bir tafsilotni e’tibordan chetda qoldiribmiz!",
+          "ru": "Сардор, я построчно просмотрела черновик отчёта. Мы упустили из виду одну очень важную деталь!"
+        },
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "Gerçekten mi? Bütçe kalemlerini yeniden ele alalım o zaman. Geçen seferki hata zaten kulağıma küpe oldu.",
+          "uz": "Rostdanmi? U holda budjet moddalarini qayta ko‘rib chiqaylik. O‘tgan safargi xato shundoq ham bir umrlik saboq bo‘lgan.",
+          "ru": "Правда? Тогда давай заново разберём статьи бюджета. Прошлая ошибка и так стала для меня уроком на всю жизнь."
+        },
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Merak etme, hâlâ vaktimiz var. Her gün düzenli çalışarak projeyi çok iyi bir noktaya getirdik; ne demişler, damlaya damlaya göl olur.",
+          "uz": "Xavotir olma, hali vaqtimiz bor. Har kuni muntazam ishlab loyihani juda yaxshi darajaga olib keldik; bejiz aytishmagan: toma-toma ko‘l bo‘lur.",
+          "ru": "Не переживай, время ещё есть. Ежедневной планомерной работой мы довели проект до отличного уровня — не зря говорят: капля по капле и озеро наберётся."
+        },
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "Aynen öyle! Kimsenin bizi aceleci tahminlerle kandırmasına izin vermeden tüm rakamları tek tek doğrulayalım.",
+          "uz": "Xuddi shunday! Hech kimning bizni shoshilinch taxminlar bilan chalg‘itishiga yo‘l qo‘ymay, barcha raqamlarni bitta-bitta tasdiqlaylik.",
+          "ru": "Именно так! Не позволяя никому ввести нас в заблуждение поспешными оценками, проверим все цифры одну за другой."
+        }
       ],
       "carousel": [
         {
@@ -328,7 +452,7 @@
           "badgeRu": "Ключевые идиомы C1",
           "title": "«Göz» bilan yasalgan 3 ta C1 oltin ibora",
           "titleRu": "3 важнейшие идиомы со словом «göz»",
-          "turkishText": "gözden kaçırmak (e’tibordan chetda qoldirmoq) · gözden geçirmek (ko‘zdan kechirmoq) · göz ardı etmek (e’tiborsiz qoldirmoq)",
+          "turkishText": "gözden kaçırmak · gözden geçirmek · göz ardı etmek",
           "uzExplanation": "E’tibor bering: «gözden kaçırmak» beixtiyor ko‘rmay qolish, «göz ardı etmek» esa ataylab hisobga olmaslik («Bu riski göz ardı edemeyiz»)! «Gözden geçirmek» esa diqqat bilan qayta tekshirishdir.",
           "ruExplanation": "Различайте оттенки: «gözden kaçırmak» — нечаянно упустить, «göz ardı etmek» — намеренно игнорировать («Bu riski göz ardı edemeyiz»), «gözden geçirmek» — внимательно пересмотреть."
         },
@@ -338,7 +462,7 @@
           "badgeRu": "Идиомы анализа и опыта",
           "title": "ele almak · kulağına küpe olmak · elinden geleni yapmak",
           "titleRu": "ele almak · kulağına küpe olmak · elinden geleni yapmak",
-          "turkishText": "konuyu ele almak (mavzuni ko‘rib chiqmoq)  |  kulağına küpe olmak (saboq bo‘lmoq)",
+          "turkishText": "konuyu ele almak  |  kulağına küpe olmak",
           "uzExplanation": "«ele almak» C1 akademik maqola va esselarning #1 fe’lidir («Bu makale göç konusunu ele almaktadır»). «Kulağına küpe olmak» — boshdan kechirgan voqea bir umrga unutilmas saboq bo‘lib qolishidir.",
           "ruExplanation": "«ele almak» — главный глагол академического анализа («рассматривать тему»). «Kulağına küpe olmak» (букв. стать серьгой в ухе) означает «получить незабываемый урок на всю жизнь»."
         },
@@ -358,7 +482,7 @@
           "badgeRu": "Различие Deyim и Atasözü",
           "title": "Iborani tuslaymiz, maqolni o‘zgartirmaymiz!",
           "titleRu": "Идиомы спрягаются, пословицы неизменны!",
-          "turkishText": "kulağıma küpe oldu (shaxsga ko‘ra o‘zgaradi)  ≠  Damlaya damlaya göl olur (o‘zgarmas hikmat)",
+          "turkishText": "kulağıma küpe oldu (deyim)  ≠  Damlaya damlaya göl olur (atasözü)",
           "uzExplanation": "«Deyim» (ibora) zamon va shaxsga qarab tuslanadi (gözden kaçırdım, kulağına küpe olsun). «Atasözü» (maqol) esa umumiy hukm bo‘lib, odatda keng zamonda (-ır/-ar) qotgan shaklda qoladi.",
           "ruExplanation": "Идиома (deyim) изменяется по лицам и временам («gözden kaçırdık, kulağıma küpe oldu»). Пословица (atasözü) — застывшее суждение, обычно в аористе (-ır/-ar)."
         },
@@ -368,7 +492,7 @@
           "badgeRu": "Ложный друг · Внимание!",
           "title": "kandırmak ≠ qondirmoq (tatmin etmek)!",
           "titleRu": "kandırmak — «обманывать», НЕ «удовлетворять»!",
-          "turkishText": "kandırmak (aldamoq, laqillatib ishontirmoq)  ≠  tatmin etmek / gidermek (qoniqtirmoq)",
+          "turkishText": "kandırmak ≠ tatmin etmek / gidermek",
           "pronunciation": "[kan-dır-MAK ≠ tat-MİN et-MEK]",
           "uzExplanation": "O‘zbekcha «mijozni qondirmoq / qoniqtirmoq» ni «müşteriyi kandırmak» desangiz, «mijozni aldamoq» degan jiddiy ayblovga aylanadi! Qoniqtirish = «tatmin etmek / memnun etmek».",
           "ruExplanation": "«Kandırmak» означает «обмануть, провести, уговорить хитростью». «Удовлетворить (клиента, спрос)» по-турецки — «tatmin etmek / karşılamak».",
@@ -384,14 +508,43 @@
         "rootMeaningRu": "глаз",
         "harmonyType": "2-way",
         "chain": [
-          { "suffix": "-den", "surfaceForm": "gözden", "triggerVowel": "ö (ince)", "ruleNoteUz": "«ö» ingichka unli bo‘lgani uchun chiqish kelishigi «-den» qo‘shiladi.", "ruleNoteRu": "После мягкой «ö» исходный падеж — «-den».", "meaningUz": "ko‘zdan", "meaningRu": "из поля зрения" },
-          { "suffix": "+ kaçırmak", "surfaceForm": "gözden kaçırmak", "triggerVowel": "ko‘chma ma’noli deyim", "ruleNoteUz": "«kaçırmak» (qochirib yubormoq) bilan «beixtiyor e’tibordan chetda qoldirmoq» iborasi yasaladi.", "ruleNoteRu": "С «kaçırmak» образуется идиома «упустить из виду».", "meaningUz": "e’tibordan chetda qoldirmoq", "meaningRu": "упустить из виду" },
-          { "suffix": "+ geçirmek", "surfaceForm": "gözden geçirmek", "triggerVowel": "ko‘chma ma’noli deyim", "ruleNoteUz": "«geçirmek» (o‘tkazmoq) bilan «diqqat bilan qayta tekshirib chiqmoq» iborasi yasaladi.", "ruleNoteRu": "С «geçirmek» образуется идиома «тщательно пересмотреть».", "meaningUz": "ko‘zdan kechirmoq, tekshirmoq", "meaningRu": "просмотреть, перепроверить" }
+          {
+            "suffix": "-den",
+            "surfaceForm": "gözden",
+            "triggerVowel": "ö (ince)",
+            "ruleNoteUz": "«ö» ingichka unli bo‘lgani uchun chiqish kelishigi «-den» qo‘shiladi.",
+            "ruleNoteRu": "После мягкой «ö» исходный падеж — «-den».",
+            "meaningUz": "ko‘zdan",
+            "meaningRu": "из поля зрения"
+          },
+          {
+            "suffix": "+ kaçırmak",
+            "surfaceForm": "gözden kaçırmak",
+            "triggerVowel": "ko‘chma ma’noli deyim",
+            "ruleNoteUz": "«kaçırmak» (qochirib yubormoq) bilan «beixtiyor e’tibordan chetda qoldirmoq» iborasi yasaladi.",
+            "ruleNoteRu": "С «kaçırmak» образуется идиома «упустить из виду».",
+            "meaningUz": "e’tibordan chetda qoldirmoq",
+            "meaningRu": "упустить из виду"
+          },
+          {
+            "suffix": "+ geçirmek",
+            "surfaceForm": "gözden geçirmek",
+            "triggerVowel": "ko‘chma ma’noli deyim",
+            "ruleNoteUz": "«geçirmek» (o‘tkazmoq) bilan «diqqat bilan qayta tekshirib chiqmoq» iborasi yasaladi.",
+            "ruleNoteRu": "С «geçirmek» образуется идиома «тщательно пересмотреть».",
+            "meaningUz": "ko‘zdan kechirmoq, tekshirmoq",
+            "meaningRu": "просмотреть, перепроверить"
+          }
         ],
         "challengePromptUz": "«Xavfni ataylab hisobga olmaslik / e’tiborsiz qoldirish mumkin emas» gapiga qaysi ibora mos?",
         "challengePromptRu": "Какая идиома подходит в фразу «Нельзя намеренно игнорировать этот риск»?",
         "challengeStem": "Bu ciddi riski asla ___ edemeyiz.",
-        "challengeOptions": ["gözden", "göz ardı", "ele", "kulağına"],
+        "challengeOptions": [
+          "gözden",
+          "göz ardı",
+          "ele",
+          "kulağına"
+        ],
         "correctOptionIndex": 1,
         "explanationUz": "«göz ardı etmek» = ataylab e’tiborsiz qoldirmoq / hisobga olmaslik.",
         "explanationRu": "«göz ardı etmek» — намеренно игнорировать / не принимать в расчёт."
@@ -455,8 +608,16 @@
           "difficulty": "medium",
           "text": "«Bu muhim tafsilotni e’tibordan chetda qoldirmasligimiz kerak» gapini to‘g‘ri turkcha tartibda yig‘ing:",
           "textRu": "Соберите предложение «Мы не должны упускать из виду эту важную деталь»:",
-          "orderedTokens": ["Bu", "önemli", "ayrıntıyı", "gözden", "kaçırmamalıyız"],
-          "acceptedAnswers": ["Bu önemli ayrıntıyı gözden kaçırmamalıyız"],
+          "orderedTokens": [
+            "Bu",
+            "önemli",
+            "ayrıntıyı",
+            "gözden",
+            "kaçırmamalıyız"
+          ],
+          "acceptedAnswers": [
+            "Bu önemli ayrıntıyı gözden kaçırmamalıyız"
+          ],
           "explanation": "«gözden kaçırmamak» + majburiyat «-malı» + «-yız» = «Bu önemli ayrıntıyı gözden kaçırmamalıyız».",
           "explanationRu": "Объект («Bu önemli ayrıntıyı») + устойчивая идиома «gözden kaçırmamalıyız» в конце.",
           "wrongFeedback": "«Bu önemli ayrıntıyı» boshida, «gözden kaçırmamalıyız» iborasi ajralmasdan oxirida keladi.",
@@ -472,20 +633,76 @@
           "text": "Turkcha ibora va maqollarni aniq o‘zbekcha ma’nosi bilan juftlang:",
           "textRu": "Сопоставьте турецкие идиомы и пословицы с их точным значением:",
           "matchPairs": [
-            { "id": "p1", "left": "Gözden kaçırmak", "right": "Beixtiyor e’tibordan chetda qoldirmoq" },
-            { "id": "p2", "left": "Ele almak", "right": "Mavzuni ko‘rib chiqmoq / tahlil qilmoq" },
-            { "id": "p3", "left": "Kulağına küpe olmak", "right": "Unutilmas saboq bo‘lmoq" },
-            { "id": "p4", "left": "Damlaya damlaya göl olur", "right": "Toma-toma ko‘l bo‘lur" }
+            {
+              "id": "p1",
+              "left": "Gözden kaçırmak",
+              "right": "Beixtiyor e’tibordan chetda qoldirmoq"
+            },
+            {
+              "id": "p2",
+              "left": "Ele almak",
+              "right": "Mavzuni ko‘rib chiqmoq / tahlil qilmoq"
+            },
+            {
+              "id": "p3",
+              "left": "Kulağına küpe olmak",
+              "right": "Unutilmas saboq bo‘lmoq"
+            },
+            {
+              "id": "p4",
+              "left": "Damlaya damlaya göl olur",
+              "right": "Toma-toma ko‘l bo‘lur"
+            }
           ],
           "explanation": "Bu 4 ibora va maqol ham TYS C1 matnlarida, ham kundalik madaniy nutqda eng faol birliklardir.",
           "explanationRu": "Эти 4 выражения активно встречаются как в текстах TYS C1, так и в живой речи."
         }
       },
       "flashcards": [
-        { "id": "fc_tr_c1_02_1", "front": "Gözden kaçırmak", "ipa": "[göz-DEN ka-çır-MAK]", "partOfSpeech": "deyim", "backUz": "Beixtiyor e’tibordan chetda qoldirmoq", "backRu": "Упустить из виду", "example": "Yoğunluktan dolayı önemli bir maddeyi gözden kaçırmışız.", "exampleUz": "Bandlik sababli muhim bir bandni e’tibordan chetda qoldiribmiz.", "exampleRu": "Из-за загруженности мы упустили из виду важный пункт." },
-        { "id": "fc_tr_c1_02_2", "front": "Ele almak", "ipa": "[e-LE al-MAK]", "partOfSpeech": "deyim", "backUz": "Ko‘rib chiqmoq, har tomonlama tahlil qilmoq", "backRu": "Рассматривать, разбирать (тему/вопрос)", "example": "Bu bölümde enerji dönüşümü konusunu ele alacağız.", "exampleUz": "Bu bo‘limda energiya transformatsiyasi mavzusini ko‘rib chiqamiz.", "exampleRu": "В этом разделе мы рассмотрим тему энергетического перехода." },
-        { "id": "fc_tr_c1_02_3", "front": "Kulağına küpe olmak", "ipa": "[ku-la-ı-NA kü-PE ol-MAK]", "partOfSpeech": "deyim", "backUz": "Bir umrlik saboq bo‘lmoq", "backRu": "Стать уроком на всю жизнь", "example": "Bu tecrübe bana ömür boyu kulağıma küpe oldu.", "exampleUz": "Bu tajriba menga bir umrlik saboq bo‘ldi.", "exampleRu": "Этот опыт стал для меня уроком на всю жизнь." },
-        { "id": "fc_tr_c1_02_4", "front": "Damlaya damlaya göl olur", "ipa": "[dam-la-YA dam-la-YA göl o-LUR]", "partOfSpeech": "atasözü", "backUz": "Toma-toma ko‘l bo‘lur", "backRu": "Капля по капле — озеро (малое копится в большое)", "example": "Her gün on yeni sözcük öğren: damlaya damlaya göl olur.", "exampleUz": "Har kuni o‘nta yangi so‘z o‘rgan: toma-toma ko‘l bo‘lur.", "exampleRu": "Учи по десять слов в день: капля по капле и озеро наберётся." }
+        {
+          "id": "fc_tr_c1_02_1",
+          "front": "Gözden kaçırmak",
+          "ipa": "[göz-DEN ka-çır-MAK]",
+          "partOfSpeech": "deyim",
+          "backUz": "Beixtiyor e’tibordan chetda qoldirmoq",
+          "backRu": "Упустить из виду",
+          "example": "Yoğunluktan dolayı önemli bir maddeyi gözden kaçırmışız.",
+          "exampleUz": "Bandlik sababli muhim bir bandni e’tibordan chetda qoldiribmiz.",
+          "exampleRu": "Из-за загруженности мы упустили из виду важный пункт."
+        },
+        {
+          "id": "fc_tr_c1_02_2",
+          "front": "Ele almak",
+          "ipa": "[e-LE al-MAK]",
+          "partOfSpeech": "deyim",
+          "backUz": "Ko‘rib chiqmoq, har tomonlama tahlil qilmoq",
+          "backRu": "Рассматривать, разбирать (тему/вопрос)",
+          "example": "Bu bölümde enerji dönüşümü konusunu ele alacağız.",
+          "exampleUz": "Bu bo‘limda energiya transformatsiyasi mavzusini ko‘rib chiqamiz.",
+          "exampleRu": "В этом разделе мы рассмотрим тему энергетического перехода."
+        },
+        {
+          "id": "fc_tr_c1_02_3",
+          "front": "Kulağına küpe olmak",
+          "ipa": "[ku-la-ı-NA kü-PE ol-MAK]",
+          "partOfSpeech": "deyim",
+          "backUz": "Bir umrlik saboq bo‘lmoq",
+          "backRu": "Стать уроком на всю жизнь",
+          "example": "Bu tecrübe ömür boyu kulağıma küpe oldu.",
+          "exampleUz": "Bu tajriba menga bir umrlik saboq bo‘ldi.",
+          "exampleRu": "Этот опыт стал для меня уроком на всю жизнь."
+        },
+        {
+          "id": "fc_tr_c1_02_4",
+          "front": "Damlaya damlaya göl olur",
+          "ipa": "[dam-la-YA dam-la-YA göl o-LUR]",
+          "partOfSpeech": "atasözü",
+          "backUz": "Toma-toma ko‘l bo‘lur",
+          "backRu": "Капля по капле — озеро (малое копится в большое)",
+          "example": "Her gün on yeni sözcük öğren: damlaya damlaya göl olur.",
+          "exampleUz": "Har kuni o‘nta yangi so‘z o‘rgan: toma-toma ko‘l bo‘lur.",
+          "exampleRu": "Учи по десять слов в день: капля по капле и озеро наберётся."
+        }
       ],
       "masteryQuestions": [
         {
@@ -582,7 +799,14 @@
         ]
       },
       "falseFriends": [
-        { "turkish": "kandırmak", "turkishMeaningUz": "aldamoq, laqillatib ishontirmoq", "turkishMeaningRu": "обманывать, вводить в заблуждение", "uzbekLookalike": "qondirmoq", "uzbekMeaning": "ehtiyojni qoniqtirmoq (TR: tatmin etmek / karşılamak)", "exampleTr": "Tüketicileri yanıltıcı reklamlarla kandırmak hukuken yasaktır." }
+        {
+          "turkish": "kandırmak",
+          "turkishMeaningUz": "aldamoq, laqillatib ishontirmoq",
+          "turkishMeaningRu": "обманывать, вводить в заблуждение",
+          "uzbekLookalike": "qondirmoq",
+          "uzbekMeaning": "ehtiyojni qoniqtirmoq (TR: tatmin etmek / karşılamak)",
+          "exampleTr": "Tüketicileri yanıltıcı reklamlarla kandırmak hukuken yasaktır."
+        }
       ],
       "culturalNoteUz": "Turk tilida «deyim» lar TDK «Atasözleri ve Deyimler Sözlüğü» da alohida tasniflanadi; ko‘plab iboralar tana a’zolari («göz, kulak, el, dil, gönül») bilan yasalib, nutqqa kuchli hissiy va uslubiy bo‘yoq beradi.",
       "culturalNoteRu": "В турецком языке огромное число идиом строится вокруг слов «göz, kulak, el, gönül»; уместное использование 1–2 идиом на устном экзамене TYS C1 сразу повышает оценку за лексическое богатство.",
@@ -608,10 +832,34 @@
       "hookRu": "В быту говорят «Süre bitti», а в официальном коммюнике — «Başvuru süresi sona ermiş bulunmaktadır». Умение свободно переключать регистр и смягчать формулировки — визитная карточка уровня C1!",
       "dialogueAudioId": "audio_tr_c1_03",
       "dialogueLines": [
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Sardor Bey, komisyonun resmî duyuru taslağını incelediniz mi? Dil yeterince diplomatik mi sizce?", "uz": "Sardor bey, komissiyaning rasmiy e’lon loyihasini ko‘rib chiqdingizmi? Sizningcha, til yetarlicha diplomatikmi?", "ru": "Сардор-бей, вы посмотрели проект официального объявления комиссии? На ваш взгляд, формулировки достаточно дипломатичны?" },
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Genel hatlarıyla çok başarılı, Emel Hanım. Ancak «Sonuçlar gecikecek» yerine «Değerlendirme sürecinin gelecek hafta tamamlanması beklenmektedir» dememiz daha kurumsal olur.", "uz": "Umumiy jihatdan juda muvaffaqiyatli, Emel xonim. Biroq «Natijalar kechikadi» o‘rniga «Baholash jarayoni kelasi hafta yakunlanishi kutilmoqda» deyishimiz yanada rasmiyroq bo‘ladi.", "ru": "В целом очень удачно, Эмель-ханым. Однако вместо «Результаты задержатся» более институционально прозвучит «Ожидается, что процесс оценки завершится на следующей неделе»." },
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Kesinlikle haklısınız. Ayrıca «Yeni yönerge bugün yürürlüğe girmiş bulunmaktadır» ifadesiyle başlarsak hukuki netlik kazanır.", "uz": "Mutlaqo haqsiz. Shuningdek, «Yangi yo‘riqnoma bugun kuchga kirgan hisoblanadi» iborasi bilan boshlasak, huquqiy aniqlik kuchayadi.", "ru": "Вы абсолютно правы. Кроме того, если мы начнём с формулы «Yeni yönerge bugün yürürlüğe girmiş bulunmaktadır», текст обретёт юридическую точность." },
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Adayların belge eksikliği konusunda önceden uyarılmış olduğu bilgisini de nazikçe ekleyelim; böylece yanlış anlaşılmaya yer kalmaz.", "uz": "Nomzodlar hujjat yetishmovchiligi borasida oldindan ogohlantirilgani haqidagi ma’lumotni ham muloyimlik bilan qo‘shaylik; shunda tushunmovchilikka o‘rin qolmaydi.", "ru": "Давайте также деликатно добавим, что кандидаты были заранее предупреждены о неполноте документов, чтобы исключить недоразумения." }
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Sardor Bey, komisyonun resmî duyuru taslağını incelediniz mi? Dil yeterince diplomatik mi sizce?",
+          "uz": "Sardor bey, komissiyaning rasmiy e’lon loyihasini ko‘rib chiqdingizmi? Sizningcha, til yetarlicha diplomatikmi?",
+          "ru": "Сардор-бей, вы посмотрели проект официального объявления комиссии? На ваш взгляд, формулировки достаточно дипломатичны?"
+        },
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "Genel hatlarıyla çok başarılı, Emel Hanım. Ancak «Sonuçlar gecikecek» yerine «Değerlendirme sürecinin gelecek hafta tamamlanması beklenmektedir» dememiz daha kurumsal olur.",
+          "uz": "Umumiy jihatdan juda muvaffaqiyatli, Emel xonim. Biroq «Natijalar kechikadi» o‘rniga «Baholash jarayoni kelasi hafta yakunlanishi kutilmoqda» deyishimiz yanada rasmiyroq bo‘ladi.",
+          "ru": "В целом очень удачно, Эмель-ханым. Однако вместо «Результаты задержатся» более институционально прозвучит «Ожидается, что процесс оценки завершится на следующей неделе»."
+        },
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Kesinlikle haklısınız. Ayrıca «Yeni yönerge bugün yürürlüğe girmiş bulunmaktadır» ifadesiyle başlarsak hukuki netlik kazanır.",
+          "uz": "Mutlaqo haqsiz. Shuningdek, «Yangi yo‘riqnoma bugun kuchga kirgan hisoblanadi» iborasi bilan boshlasak, huquqiy aniqlik kuchayadi.",
+          "ru": "Вы абсолютно правы. Кроме того, если мы начнём с формулы «Yeni yönerge bugün yürürlüğe girmiş bulunmaktadır», текст обретёт юридическую точность."
+        },
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "Adayların belge eksikliği konusunda önceden uyarılmış olduğu bilgisini de nazikçe ekleyelim; böylece yanlış anlaşılmaya yer kalmaz.",
+          "uz": "Nomzodlar hujjat yetishmovchiligi borasida oldindan ogohlantirilgani haqidagi ma’lumotni ham muloyimlik bilan qo‘shaylik; shunda tushunmovchilikka o‘rin qolmaydi.",
+          "ru": "Давайте также деликатно добавим, что кандидаты были заранее предупреждены о неполноте документов, чтобы исключить недоразумения."
+        }
       ],
       "carousel": [
         {
@@ -641,8 +889,8 @@
           "title": "-makta olup · hususunda · itibarıyla · dolaylama",
           "titleRu": "-makta olup · hususunda · itibarıyla · dolaylama",
           "turkishText": "Başvurular devam etmekte olup...  |  Bu hususta...  |  1 Ocak itibarıyla...",
-          "uzExplanation": "«-makta olup» ikki rasmiy gapni birlashtiradi («davom etmoqda bo‘lib...»). «Dolaylama» — bir tushunchani obrazli yoki yumshoqroq so‘zlar birikmasi bilan atash (masalan, «altın boynuz» = Haliç, «beyaz altın» = pamuk; diplomatik tilda «ekonomik daralma» = kriz o‘rniga).",
-          "ruExplanation": "«-makta olup» соединяет два официальных клаузала; «itibarıyla» — «по состоянию на / начиная с». «Dolaylama» — замена прямого слова образным или более мягким описательным оборотом."
+          "uzExplanation": "«-makta olup» ikki rasmiy gapni birlashtiradi («davom etmoqda bo‘lib...»). «Dolaylama» — bir tushunchani obrazli yoki yumshoqroq so‘zlar birikmasi bilan atash (masalan, «Altın Boynuz» = Haliç, «beyaz altın» = pamuk; diplomatik yumshatishda «ekonomik daralma» = kriz o‘rniga).",
+          "ruExplanation": "«-makta olup» соединяет две официальные части предложения; «itibarıyla» — «по состоянию на / начиная с». «Dolaylama» — замена прямого слова образным или более мягким описательным оборотом."
         },
         {
           "kind": "false_friend",
@@ -650,7 +898,7 @@
           "badgeRu": "Ложный друг · Уведомления",
           "title": "uyarmak ≠ uyg‘otmoq (uyandırmak)!",
           "titleRu": "uyarmak — «предупреждать», а «будить» — uyandırmak!",
-          "turkishText": "uyarmak (ogohlantirmoq)  ≠  uyandırmak (uyqudan uyg‘otmoq)",
+          "turkishText": "uyarmak ≠ uyandırmak",
           "pronunciation": "[u-yar-MAK ≠ u-yan-dır-MAK]",
           "uzExplanation": "O‘zbekcha «uyg‘otmoq» ga o‘xshash «uyarmak» turk tilida «ogohlantirmoq, tanbeh bermoq» degani («Kurum çalışanları önceden uyarıldı»). Uyqudan uyg‘otish esa «uyandırmak» («Sabah beni saat yedide uyandır»)!",
           "ruExplanation": "«Uyarmak» означает «предупреждать, делать замечание», а «разбудить ото сна» — «uyandırmak».",
@@ -666,14 +914,43 @@
         "rootMeaningRu": "жди",
         "harmonyType": "4-way",
         "chain": [
-          { "suffix": "-n", "surfaceForm": "beklen", "triggerVowel": "e (unli → -n edilgen)", "ruleNoteUz": "Unli bilan tugagan negizga «-n» qo‘shilib majhul «kutilmoq» yasaladi.", "ruleNoteRu": "После гласной пассив образуется с «-n»: «beklen-».", "meaningUz": "kutil-", "meaningRu": "ожидаться" },
-          { "suffix": "-mekte", "surfaceForm": "beklenmekte", "triggerVowel": "e (ince)", "ruleNoteUz": "«-makta/-mekte» rasmiy-akademik davomli zamon bo‘lib, «-iyor» ning yuqori registrdagi muqobilidir.", "ruleNoteRu": "«-mekte» — высокий официальный эквивалент «-iyor».", "meaningUz": "kutilmoqda", "meaningRu": "ожидается (офиц.)" },
-          { "suffix": "-dir", "surfaceForm": "beklenmektedir", "triggerVowel": "e (ince, düz) + e", "ruleNoteUz": "«-dir» tasdiq qo‘shimchasi bayonotga yakuniy huquqiy-institutsional ohang beradi.", "ruleNoteRu": "Аффикс «-dir» придаёт высказыванию официальную завершённость.", "meaningUz": "kutilmoqda (rasmiy tasdiq)", "meaningRu": "ожидается (официальное утверждение)" }
+          {
+            "suffix": "-n",
+            "surfaceForm": "beklen",
+            "triggerVowel": "e (unli → -n edilgen)",
+            "ruleNoteUz": "Unli bilan tugagan negizga «-n» qo‘shilib majhul «kutilmoq» yasaladi.",
+            "ruleNoteRu": "После гласной пассив образуется с «-n»: «beklen-».",
+            "meaningUz": "kutil-",
+            "meaningRu": "ожидаться"
+          },
+          {
+            "suffix": "-mekte",
+            "surfaceForm": "beklenmekte",
+            "triggerVowel": "e (ince)",
+            "ruleNoteUz": "«-makta/-mekte» rasmiy-akademik davomli zamon bo‘lib, «-iyor» ning yuqori registrdagi muqobilidir.",
+            "ruleNoteRu": "«-mekte» — высокий официальный эквивалент «-iyor».",
+            "meaningUz": "kutilmoqda",
+            "meaningRu": "ожидается (офиц.)"
+          },
+          {
+            "suffix": "-dir",
+            "surfaceForm": "beklenmektedir",
+            "triggerVowel": "e (ince, düz) + e",
+            "ruleNoteUz": "«-dir» tasdiq qo‘shimchasi bayonotga yakuniy huquqiy-institutsional ohang beradi.",
+            "ruleNoteRu": "Аффикс «-dir» придаёт высказыванию официальную завершённость.",
+            "meaningUz": "kutilmoqda (rasmiy tasdiq)",
+            "meaningRu": "ожидается (официальное утверждение)"
+          }
         ],
         "challengePromptUz": "«Yangi qoida ertadan e’tiboran kuchga kirishi rejalashtirilmoqda» (öngörmek = ko‘zda tutmoq/rejalashtirmoq) gapini to‘ldiring:",
         "challengePromptRu": "Завершите официальную фразу с глаголом «öngörmek» («Ожидается/предусматривается, что новое правило вступит в силу завтра»):",
         "challengeStem": "Yeni düzenlemenin yarın yürürlüğe girmesi ___.",
-        "challengeOptions": ["öngörüyor", "öngörülmektedir", "öngörülmiş", "öngöreceğiz"],
+        "challengeOptions": [
+          "öngörüyor",
+          "öngörülmektedir",
+          "öngörülmiş",
+          "öngöreceğiz"
+        ],
         "correctOptionIndex": 1,
         "explanationUz": "«öngör-» + majhul «-ül» + rasmiy «-mekte» + «-dir» = «öngörülmektedir» (kutilmoqda / ko‘zda tutilmoqda).",
         "explanationRu": "Пассив «-ül» + официальное «-mekte» + «-dir» → «öngörülmektedir»."
@@ -738,7 +1015,10 @@
           "text": "«Yangi nizom bugundan e’tiboran kuchga kirgan (rasmiy institutsional shakl: girmek + -mış bulunmaktadır)» gapini to‘ldiring:",
           "textRu": "Завершите официальное предложение формой «-mış bulunmaktadır» от глагола «girmek» («Новое положение вступило в силу с сегодняшнего дня»):",
           "blankTemplate": "Yeni yönetmelik bugünden itibaren yürürlüğe ___.",
-          "acceptedAnswers": ["girmiş bulunmaktadır", "Yeni yönetmelik bugünden itibaren yürürlüğe girmiş bulunmaktadır"],
+          "acceptedAnswers": [
+            "girmiş bulunmaktadır",
+            "Yeni yönetmelik bugünden itibaren yürürlüğe girmiş bulunmaktadır"
+          ],
           "explanation": "«gir-» (ingichka «i») + «-miş» + «bulunmaktadır» = «girmiş bulunmaktadır».",
           "explanationRu": "«gir-» + «-miş» + «bulunmaktadır» → «girmiş bulunmaktadır».",
           "wrongFeedback": "«girmek» ga 4-yo‘nalishli «-miş» va «bulunmaktadır» biriktiriladi: «girmiş bulunmaktadır».",
@@ -772,10 +1052,50 @@
         }
       },
       "flashcards": [
-        { "id": "fc_tr_c1_03_1", "front": "-mış bulunmaktadır", "ipa": "[-MIŞ bu-lun-mak-ta-DIR]", "partOfSpeech": "dil bilgisi kalıbı", "backUz": "...gan hisoblanadi / rasman amalga oshdi", "backRu": "Официальная фиксация свершившегося факта", "example": "İkili iş birliği protokolü taraflarca imzalanmış bulunmaktadır.", "exampleUz": "Ikki tomonlama hamkorlik protokoli tomonlar tarafidan rasman imzolandi.", "exampleRu": "Двусторонний протокол о сотрудничестве официально подписан сторонами." },
-        { "id": "fc_tr_c1_03_2", "front": "-ması beklenmektedir", "ipa": "[-ma-SI bek-len-mek-te-DİR]", "partOfSpeech": "dil bilgisi kalıbı", "backUz": "...ishi kutilmoqda (rasmiy prognoz)", "backRu": "Ожидается, что... (институциональный прогноз)", "example": "Raporun yıl sonunda yayımlanması beklenmektedir.", "exampleUz": "Hisobot yil oxirida chop etilishi kutilmoqda.", "exampleRu": "Ожидается, что отчёт будет опубликован в конце года." },
-        { "id": "fc_tr_c1_03_3", "front": "Dolaylama", "ipa": "[do-lay-la-MA]", "partOfSpeech": "isim", "backUz": "Bilvosita / yumshoq tasviriy ifoda (perifraz)", "backRu": "Перифраз, описательное смягчённое выражение", "example": "Diplomatik metinlerde keskin ifadeler yerine dolaylama tercih edilir.", "exampleUz": "Diplomatik matnlarda keskin iboralar o‘rniga yumshoq bilvosita ifodalar afzal ko‘riladi.", "exampleRu": "В дипломатических текстах вместо резких формулировок предпочитают перифразы." },
-        { "id": "fc_tr_c1_03_4", "front": "Uyarmak", "ipa": "[u-yar-MAK]", "partOfSpeech": "fiil", "backUz": "Ogohlantirmoq (≠ uyandırmak: uyg‘otmoq)", "backRu": "Предупреждать (≠ uyandırmak: будить)", "example": "Meteoroloji, vatandaşları şiddetli rüzgâr konusunda uyardı.", "exampleUz": "Meteorologiya xizmati fuqarolarni kuchli shamol haqida ogohlantirdi.", "exampleRu": "Метеослужба предупредила граждан о сильном ветре." }
+        {
+          "id": "fc_tr_c1_03_1",
+          "front": "-mış bulunmaktadır",
+          "ipa": "[-MIŞ bu-lun-mak-ta-DIR]",
+          "partOfSpeech": "dil bilgisi kalıbı",
+          "backUz": "...gan hisoblanadi / rasman amalga oshdi",
+          "backRu": "Официальная фиксация свершившегося факта",
+          "example": "İkili iş birliği protokolü taraflarca imzalanmış bulunmaktadır.",
+          "exampleUz": "Ikki tomonlama hamkorlik protokoli tomonlar tarafidan rasman imzolandi.",
+          "exampleRu": "Двусторонний протокол о сотрудничестве официально подписан сторонами."
+        },
+        {
+          "id": "fc_tr_c1_03_2",
+          "front": "-ması beklenmektedir",
+          "ipa": "[-ma-SI bek-len-mek-te-DİR]",
+          "partOfSpeech": "dil bilgisi kalıbı",
+          "backUz": "...ishi kutilmoqda (rasmiy prognoz)",
+          "backRu": "Ожидается, что... (институциональный прогноз)",
+          "example": "Raporun yıl sonunda yayımlanması beklenmektedir.",
+          "exampleUz": "Hisobot yil oxirida chop etilishi kutilmoqda.",
+          "exampleRu": "Ожидается, что отчёт будет опубликован в конце года."
+        },
+        {
+          "id": "fc_tr_c1_03_3",
+          "front": "Dolaylama",
+          "ipa": "[do-lay-la-MA]",
+          "partOfSpeech": "isim",
+          "backUz": "Bilvosita / yumshoq tasviriy ifoda (perifraz)",
+          "backRu": "Перифраз, описательное смягчённое выражение",
+          "example": "Diplomatik metinlerde keskin ifadeler yerine dolaylama tercih edilir.",
+          "exampleUz": "Diplomatik matnlarda keskin iboralar o‘rniga yumshoq bilvosita ifodalar afzal ko‘riladi.",
+          "exampleRu": "В дипломатических текстах вместо резких формулировок предпочитают перифразы."
+        },
+        {
+          "id": "fc_tr_c1_03_4",
+          "front": "Uyarmak",
+          "ipa": "[u-yar-MAK]",
+          "partOfSpeech": "fiil",
+          "backUz": "Ogohlantirmoq (≠ uyandırmak: uyg‘otmoq)",
+          "backRu": "Предупреждать (≠ uyandırmak: будить)",
+          "example": "Meteoroloji, vatandaşları şiddetli rüzgâr konusunda uyardı.",
+          "exampleUz": "Meteorologiya xizmati fuqarolarni kuchli shamol haqida ogohlantirdi.",
+          "exampleRu": "Метеослужба предупредила граждан о сильном ветре."
+        }
       ],
       "masteryQuestions": [
         {
@@ -792,7 +1112,7 @@
             "Paranız yetmediği için teklifinizi çöpe attık."
           ],
           "correctIndex": 1,
-          "explanation": "«mevcut bütçe koşullarında uygulanması şu aşamada mümkün görünmemektedir» rad javobini hurmat va ob’yektiv sabab bilan yumshatib beradi.",
+          "explanation": "«mevcut bütçe koşullarında uygulanması şu aşamada mümkün görünmemektedir» rad javobini hurmat va obyektiv sabab bilan yumshatib beradi.",
           "explanationRu": "Формула «şu aşamada mümkün görünmemektedir» деликатно и аргументированно оформляет отказ.",
           "explanations": [
             "Haddan tashqari keskin va noxush ohang.",
@@ -808,7 +1128,12 @@
           "difficulty": "medium",
           "text": "«Çalışmalar hızla devam ___ olup yeni merkezin sonbaharda açılması planlanmaktadır.» Bo‘sh joyga qaysi rasmiy shakl keladi?",
           "textRu": "Какая официальная форма должна стоять перед «olup»?",
-          "options": ["ediyor", "etmekte", "etmiş", "edecek"],
+          "options": [
+            "ediyor",
+            "etmekte",
+            "etmiş",
+            "edecek"
+          ],
           "correctIndex": 1,
           "explanation": "Rasmiy hujjatda davom etayotgan jarayonni keyingi gapga bog‘lash qolipi: «-makta/-mekte olup» («devam etmekte olup»).",
           "explanationRu": "Устойчивая официально-деловая связка — «-makta/-mekte olup» («devam etmekte olup»).",
@@ -867,7 +1192,14 @@
         ]
       },
       "falseFriends": [
-        { "turkish": "uyarmak", "turkishMeaningUz": "ogohlantirmoq, tanbeh bermoq", "turkishMeaningRu": "предупреждать, делать замечание", "uzbekLookalike": "uyg‘otmoq", "uzbekMeaning": "uyqudan turg‘izmoq (TR: uyandırmak)", "exampleTr": "Yetkililer, yoğun kar yağışı öncesinde sürücüleri uyardı." }
+        {
+          "turkish": "uyarmak",
+          "turkishMeaningUz": "ogohlantirmoq, tanbeh bermoq",
+          "turkishMeaningRu": "предупреждать, делать замечание",
+          "uzbekLookalike": "uyg‘otmoq",
+          "uzbekMeaning": "uyqudan turg‘izmoq (TR: uyandırmak)",
+          "exampleTr": "Yetkililer, yoğun kar yağışı öncesinde sürücüleri uyardı."
+        }
       ],
       "culturalNoteUz": "Turkiya Respublikasi «Resmî Gazete» (Rasmiy gazeta) qonunlari va vazirlik qarorlari C1 institutsional tilining etalonidir; ularda «... kabul edilmiş bulunmaktadır» va «... yürürlüğe girer» qoliplari tizimli ravishda qo‘llanadi.",
       "culturalNoteRu": "Официальное издание «Resmî Gazete» (Официальный вестник Турции) служит эталоном институционального турецкого языка, где последовательно используются формы «-mış bulunmaktadır» и «-ması beklenmektedir».",
@@ -893,10 +1225,34 @@
       "hookRu": "В дебатах уровня C1 резкое «Вы неправы!» снижает коммуникативный балл. Сильный оратор сначала признаёт часть довода: «Görüşünüze katılmakla birlikte, uzun vadeli etkileri de sorgulamamız gerekiyor!»",
       "dialogueAudioId": "audio_tr_c1_04",
       "dialogueLines": [
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Sayın panelistler, otomasyonun iş gücü piyasasını hızla dönüştürdüğü ortada. Bu süreç yeni fırsatlar doğuruyor mu, yoksa istihdamı tehdit mi ediyor?", "uz": "Hurmatli panel ishtirokchilari, avtomatlashtirish mehnat bozorini tez o‘zgartirayotgani ravshan. Bu jarayon yangi imkoniyatlar yaratyaptimi yoki bandlikka tahdid solyaptimi?", "ru": "Уважаемые участники панели, очевидно, что автоматизация стремительно меняет рынок труда. Создаёт ли этот процесс новые возможности или угрожает занятости?" },
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Her ne kadar rutin mesleklerde daralma yaşansa da, veri analitiği ve yeşil enerji gibi alanlarda milyonlarca yeni rol ortaya çıkıyor.", "uz": "Garchi muntazam (rutin) kasblarda qisqarish kuzatilsa-da, ma’lumotlar tahlili va yashil energiya kabi sohalarda millionlab yangi kasblar paydo bo‘lmoqda.", "ru": "Хотя в рутинных профессиях и наблюдается сокращение, в сферах анализа данных и зелёной энергетики возникают миллионы новых ролей." },
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Sözünü ettiğiniz noktaya kısmen katılmakla birlikte, mevcut çalışanların bu dönüşüme ne kadar hızlı uyum sağlayabileceğini sorgulamamız gerektiğini düşünüyorum.", "uz": "Siz tilga olgan nuqtaga qisman qo‘shilish bilan birga, mavjud xodimlar bu o‘zgarishga qay darajada tez moslasha olishini tanqidiy tekshirishimiz kerak, deb o‘ylayman.", "ru": "Частично соглашаясь с отмеченным вами пунктом, я считаю, что нам необходимо критически оценить, насколько быстро нынешние работники смогут адаптироваться." },
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Çok yerinde bir katkı. Özetle vurgulamak gerekirse, yaşam boyu eğitim politikaları olmadan teknolojik geçiş adil biçimde yönetilemez.", "uz": "Juda o‘rinli qo‘shimcha. Xulosa qilib ta’kidlash kerak bo‘lsa, umrbod ta’lim siyosatisiz texnologik o‘tishni adolatli boshqarib bo‘lmaydi.", "ru": "Весьма уместное дополнение. Подводя итог, стоит подчеркнуть: без политики непрерывного образования технологический переход невозможно провести справедливо." }
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Sayın panelistler, otomasyonun iş gücü piyasasını hızla dönüştürdüğü ortada. Bu süreç yeni fırsatlar doğuruyor mu, yoksa istihdamı tehdit mi ediyor?",
+          "uz": "Hurmatli panel ishtirokchilari, avtomatlashtirish mehnat bozorini tez o‘zgartirayotgani ravshan. Bu jarayon yangi imkoniyatlar yaratyaptimi yoki bandlikka tahdid solyaptimi?",
+          "ru": "Уважаемые участники панели, очевидно, что автоматизация стремительно меняет рынок труда. Создаёт ли этот процесс новые возможности или угрожает занятости?"
+        },
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "Her ne kadar rutin mesleklerde daralma yaşansa da, veri analitiği ve yeşil enerji gibi alanlarda milyonlarca yeni rol ortaya çıkıyor.",
+          "uz": "Garchi muntazam (rutin) kasblarda qisqarish kuzatilsa-da, ma’lumotlar tahlili va yashil energiya kabi sohalarda millionlab yangi kasblar paydo bo‘lmoqda.",
+          "ru": "Хотя в рутинных профессиях и наблюдается сокращение, в сферах анализа данных и зелёной энергетики возникают миллионы новых ролей."
+        },
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Sözünü ettiğiniz noktaya kısmen katılmakla birlikte, mevcut çalışanların bu dönüşüme ne kadar hızlı uyum sağlayabileceğini sorgulamamız gerektiğini düşünüyorum.",
+          "uz": "Siz tilga olgan nuqtaga qisman qo‘shilish bilan birga, mavjud xodimlar bu o‘zgarishga qay darajada tez moslasha olishini tanqidiy tekshirishimiz kerak, deb o‘ylayman.",
+          "ru": "Частично соглашаясь с отмеченным вами пунктом, я считаю, что нам необходимо критически оценить, насколько быстро нынешние работники смогут адаптироваться."
+        },
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "Çok yerinde bir katkı. Özetle vurgulamak gerekirse, yaşam boyu eğitim politikaları olmadan teknolojik geçiş adil biçimde yönetilemez.",
+          "uz": "Juda o‘rinli qo‘shimcha. Xulosa qilib ta’kidlash kerak bo‘lsa, umrbod ta’lim siyosatisiz texnologik o‘tishni adolatli boshqarib bo‘lmaydi.",
+          "ru": "Весьма уместное дополнение. Подводя итог, стоит подчеркнуть: без политики непрерывного образования технологический переход невозможно провести справедливо."
+        }
       ],
       "carousel": [
         {
@@ -937,10 +1293,10 @@
           "badgeRu": "Ложный друг · Критический анализ",
           "title": "sorgulamak ≠ hol-ahvol so‘roqlamoq!",
           "titleRu": "sorgulamak — «подвергать сомнению / критически анализировать»",
-          "turkishText": "sorgulamak (tanqidiy tekshirmoq, shubha ostiga olmoq)  ≠  hâl hatır sormak (hol-ahvol so‘ramoq)",
+          "turkishText": "sorgulamak ≠ hâl hatır sormak",
           "pronunciation": "[sor-gu-la-MAK]",
           "uzExplanation": "O‘zbekcha «do‘stimning holini so‘roqladim» ni «arkadaşımı sorguladım» desangiz, «do‘stimni tergov qildim / shubha ostiga oldim» ma’nosi chiqadi! «Sorgulamak» — huquqiy tergov yoki ilmiy tanqidiy tekshirishdir («Varsayımları sorgulamak»).",
-          "ruExplanation": "«Sorgulamak» означает «допрашивать» либо «критически переосмысливать / подвергать сомнению» (ключевой глагол дебатов C1), но никак не «справлятьcя о здоровье» («hâl hatır sormak»).",
+          "ruExplanation": "«Sorgulamak» означает «допрашивать» либо «критически переосмысливать / подвергать сомнению» (ключевой глагол дебатов C1), но никак не «справляться о здоровье» («hâl hatır sormak»).",
           "wrongUzbekTransfer": "Hasta dedemi arayıp onu sorguladım. (❌ Bobomni tergov qildim!)",
           "naturalTurkish": "Hasta dedemi arayıp hâlini hatırını sordum. / Mevcut varsayımları sorgulamalıyız. (✅)"
         }
@@ -953,13 +1309,34 @@
         "rootMeaningRu": "соглашайся / участвуй",
         "harmonyType": "syntax",
         "chain": [
-          { "suffix": "-mak", "surfaceForm": "katılmak", "triggerVowel": "ı (kalın)", "ruleNoteUz": "Harakat nomi yasovchi «-mak» («qo‘shilish»).", "ruleNoteRu": "Инфинитив / масдар «-mak».", "meaningUz": "qo‘shilish", "meaningRu": "соглашаться" },
-          { "suffix": "-la birlikte", "surfaceForm": "katılmakla birlikte", "triggerVowel": "a (kalın) + ile → -la", "ruleNoteUz": "«-makla birlikte» birinchi fikrni e’tirof etib, darhol qarama-qarshi yoki qo‘shimcha nuqtani ochadi.", "ruleNoteRu": "Конструкция «-makla birlikte» признаёт довод собеседника и мягко вводит оговорку.", "meaningUz": "qo‘shilish bilan birga (ammo...)", "meaningRu": "хотя я согласен (однако...)" }
+          {
+            "suffix": "-mak",
+            "surfaceForm": "katılmak",
+            "triggerVowel": "ı (kalın)",
+            "ruleNoteUz": "Harakat nomi yasovchi «-mak» («qo‘shilish»).",
+            "ruleNoteRu": "Инфинитив / масдар «-mak».",
+            "meaningUz": "qo‘shilish",
+            "meaningRu": "соглашаться"
+          },
+          {
+            "suffix": "-la birlikte",
+            "surfaceForm": "katılmakla birlikte",
+            "triggerVowel": "a (kalın) + ile → -la",
+            "ruleNoteUz": "«-makla birlikte» birinchi fikrni e’tirof etib, darhol qarama-qarshi yoki qo‘shimcha nuqtani ochadi.",
+            "ruleNoteRu": "Конструкция «-makla birlikte» признаёт довод собеседника и мягко вводит оговорку.",
+            "meaningUz": "qo‘shilish bilan birga (ammo...)",
+            "meaningRu": "хотя я согласен (однако...)"
+          }
         ],
         "challengePromptUz": "«Garchi reja istiqbolli ko‘rinsa-da, moliyaviy xatarlarni e’tibordan chetda qoldira olmaymiz» gapini to‘ldiring:",
         "challengePromptRu": "Завершите уступительную конструкцию («Хотя план выглядит перспективным, мы не можем игнорировать финансовые риски»):",
         "challengeStem": "Her ne kadar plan umut verici ___, mali riskleri göz ardı edemeyiz.",
-        "challengeOptions": ["görünüyor da", "görünse de", "görünmekle", "göründü de"],
+        "challengeOptions": [
+          "görünüyor da",
+          "görünse de",
+          "görünmekle",
+          "göründü de"
+        ],
         "correctOptionIndex": 1,
         "explanationUz": "«Her ne kadar» juft bog‘lovchisi shart mayli «-sa/-se + da/de» ni talab qiladi: «görünse de».",
         "explanationRu": "Парный союз «Her ne kadar» требует условной формы «-sa/-se + da/de»: «görünse de»."
@@ -1023,8 +1400,16 @@
           "difficulty": "medium",
           "text": "«Fikringizga qo‘shilish bilan birga boshqacha o‘ylayman» diplomatik gapini yig‘ing:",
           "textRu": "Соберите дипломатичную фразу «Хотя я согласен с вашим мнением, я думаю иначе»:",
-          "orderedTokens": ["Görüşünüze", "katılmakla", "birlikte", "farklı", "düşünüyorum"],
-          "acceptedAnswers": ["Görüşünüze katılmakla birlikte farklı düşünüyorum"],
+          "orderedTokens": [
+            "Görüşünüze",
+            "katılmakla",
+            "birlikte",
+            "farklı",
+            "düşünüyorum"
+          ],
+          "acceptedAnswers": [
+            "Görüşünüze katılmakla birlikte farklı düşünüyorum"
+          ],
           "explanation": "«Görüşünüze katılmakla birlikte» (fikringizga qo‘shilish bilan birga) + «farklı düşünüyorum» (boshqacha o‘ylayman).",
           "explanationRu": "Уступительный оборот «Görüşünüze katılmakla birlikte» + главная часть «farklı düşünüyorum».",
           "wrongFeedback": "«Görüşünüze katılmakla birlikte» birinchi qismda, «farklı düşünüyorum» ikkinchi qismda keladi.",
@@ -1058,17 +1443,60 @@
         }
       },
       "flashcards": [
-        { "id": "fc_tr_c1_04_1", "front": "Katılmakla birlikte", "ipa": "[ka-tıl-MAK-la bir-lik-TE]", "partOfSpeech": "bağlaç kalıbı", "backUz": "Qo‘shilish bilan birga (ammo...)", "backRu": "Соглашаясь с..., тем не менее...", "example": "Bu teze katılmakla birlikte uygulama sürecine dair çekincelerim var.", "exampleUz": "Ushbu tezisga qo‘shilish bilan birga amaliyot jarayoni yuzasidan shubhalarim bor.", "exampleRu": "Соглашаясь с этим тезисом, я имею оговорки относительно его реализации." },
-        { "id": "fc_tr_c1_04_2", "front": "Her ne kadar ... olsa da", "ipa": "[her NE ka-DAR ... ol-SA da]", "partOfSpeech": "bağlaç kalıbı", "backUz": "Garchi ... bo‘lsa-da", "backRu": "Хотя бы и... / Как бы ни...", "example": "Her ne kadar süreç zorlu olsa da elde edilen kazanımlar kalıcıdır.", "exampleUz": "Garchi jarayon mashaqqatli bo‘lsa-da, erishilgan yutuqlar barqarordir.", "exampleRu": "Хотя процесс и сложен, достигнутые результаты долговечны." },
-        { "id": "fc_tr_c1_04_3", "front": "Sorgulamak", "ipa": "[sor-gu-la-MAK]", "partOfSpeech": "fiil", "backUz": "Tanqidiy tahlil qilmoq, shubha ostiga olmoq (≠ hol so‘rash)", "backRu": "Критически осмысливать, подвергать сомнению", "example": "Eleştirel düşünme, yerleşik kabulleri sorgulamayı gerektirir.", "exampleUz": "Tanqidiy fikrlash o‘rnashib qolgan qarashlarni qayta tekshirishni talab qiladi.", "exampleRu": "Критическое мышление требует подвергать сомнению устоявшиеся догмы." },
-        { "id": "fc_tr_c1_04_4", "front": "Vurgulamak gerekirse", "ipa": "[vur-gu-la-MAK ge-re-kir-SE]", "partOfSpeech": "kalıp ifade", "backUz": "Ta’kidlash zarur bo‘lsa", "backRu": "Если особо подчеркнуть", "example": "Özetle vurgulamak gerekirse, şeffaflık güvenin temelidir.", "exampleUz": "Xulosa qilib ta’kidlash kerak bo‘lsa, shaffoflik ishonchning asosidir.", "exampleRu": "Резюмируя, стоит подчеркнуть: прозрачность — основа доверия." }
+        {
+          "id": "fc_tr_c1_04_1",
+          "front": "Katılmakla birlikte",
+          "ipa": "[ka-tıl-MAK-la bir-lik-TE]",
+          "partOfSpeech": "bağlaç kalıbı",
+          "backUz": "Qo‘shilish bilan birga (ammo...)",
+          "backRu": "Соглашаясь с..., тем не менее...",
+          "example": "Bu teze katılmakla birlikte uygulama sürecine dair çekincelerim var.",
+          "exampleUz": "Ushbu tezisga qo‘shilish bilan birga amaliyot jarayoni yuzasidan shubhalarim bor.",
+          "exampleRu": "Соглашаясь с этим тезисом, я имею оговорки относительно его реализации."
+        },
+        {
+          "id": "fc_tr_c1_04_2",
+          "front": "Her ne kadar ... olsa da",
+          "ipa": "[her NE ka-DAR ... ol-SA da]",
+          "partOfSpeech": "bağlaç kalıbı",
+          "backUz": "Garchi ... bo‘lsa-da",
+          "backRu": "Хотя бы и... / Как бы ни...",
+          "example": "Her ne kadar süreç zorlu olsa da elde edilen kazanımlar kalıcıdır.",
+          "exampleUz": "Garchi jarayon mashaqqatli bo‘lsa-da, erishilgan yutuqlar barqarordir.",
+          "exampleRu": "Хотя процесс и сложен, достигнутые результаты долговечны."
+        },
+        {
+          "id": "fc_tr_c1_04_3",
+          "front": "Sorgulamak",
+          "ipa": "[sor-gu-la-MAK]",
+          "partOfSpeech": "fiil",
+          "backUz": "Tanqidiy tahlil qilmoq, shubha ostiga olmoq (≠ hol so‘rash)",
+          "backRu": "Критически осмысливать, подвергать сомнению",
+          "example": "Eleştirel düşünme, yerleşik kabulleri sorgulamayı gerektirir.",
+          "exampleUz": "Tanqidiy fikrlash o‘rnashib qolgan qarashlarni qayta tekshirishni talab qiladi.",
+          "exampleRu": "Критическое мышление требует подвергать сомнению устоявшиеся догмы."
+        },
+        {
+          "id": "fc_tr_c1_04_4",
+          "front": "Vurgulamak gerekirse",
+          "ipa": "[vur-gu-la-MAK ge-re-kir-SE]",
+          "partOfSpeech": "kalıp ifade",
+          "backUz": "Ta’kidlash zarur bo‘lsa",
+          "backRu": "Если особо подчеркнуть",
+          "example": "Özetle vurgulamak gerekirse, şeffaflık güvenin temelidir.",
+          "exampleUz": "Xulosa qilib ta’kidlash kerak bo‘lsa, shaffoflik ishonchning asosidir.",
+          "exampleRu": "Резюмируя, стоит подчеркнуть: прозрачность — основа доверия."
+        }
       ],
       "masteryQuestions": [
         {
           "id": "q_tr_c1_04_m1",
           "skillDomain": "speaking",
           "questionType": "conversation_completion",
-          "dialogueContext": ["Moderatör: Süremiz dolmak üzere, son olarak dinleyicilere ana mesajınızı nasıl özetlersiniz?", "Konuşmacı: ___"],
+          "dialogueContext": [
+            "Moderatör: Süremiz dolmak üzere, son olarak dinleyicilere ana mesajınızı nasıl özetlersiniz?",
+            "Konuşmacı: ___"
+          ],
           "difficulty": "medium",
           "text": "Taqdimot yakuniga eng mos C1 nutq qolipini tanlang:",
           "textRu": "Выберите наиболее подходящую финальную формулу уровня C1 для выступления:",
@@ -1159,9 +1587,16 @@
         ]
       },
       "falseFriends": [
-        { "turkish": "sorgulamak", "turkishMeaningUz": "tanqidiy tekshirmoq, shubha ostiga olmoq, tergov qilmoq", "turkishMeaningRu": "подвергать сомнению, критически анализировать, допрашивать", "uzbekLookalike": "so‘roqlamoq", "uzbekMeaning": "hol-ahvol so‘rash (TR: hâl hatır sormak)", "exampleTr": "Genç araştırmacılar, geleneksel yöntemlerin etkililiğini bilimsel verilerle sorguluyor." }
+        {
+          "turkish": "sorgulamak",
+          "turkishMeaningUz": "tanqidiy tekshirmoq, shubha ostiga olmoq, tergov qilmoq",
+          "turkishMeaningRu": "подвергать сомнению, критически анализировать, допрашивать",
+          "uzbekLookalike": "so‘roqlamoq",
+          "uzbekMeaning": "hol-ahvol so‘rash (TR: hâl hatır sormak)",
+          "exampleTr": "Genç araştırmacılar, geleneksel yöntemlerin etkililiğini bilimsel verilerle sorguluyor."
+        }
       ],
-      "culturalNoteUz": "TYS C1 Konuşma imtihonida «Bağımsız Konuşma» va «Karşılıklı Konuşma» qismlarida fikringizga qo‘shilmaydigan hayoliy raqib nuqtayi nazarini ham eslatib o‘tish («Bazı kesimler ... savunsa da») yuqori kognitiv yetuklik belgisi sifatida baholanadi.",
+      "culturalNoteUz": "TYS C1 Konuşma imtihonida «Bağımsız Konuşma» va «Karşılıklı Konuşma» qismlarida fikringizga qo‘shilmaydigan xayoliy raqib nuqtayi nazarini ham eslatib o‘tish («Bazı kesimler ... savunsa da») yuqori kognitiv yetuklik belgisi sifatida baholanadi.",
       "culturalNoteRu": "На устной части TYS C1 умение самостоятельно озвучить и аргументированно разобрать возможную противоположную точку зрения («Bazı kesimler ... savunsa da») — ключевой критерий высшего балла.",
       "reviewStatus": "published"
     },
@@ -1185,10 +1620,34 @@
       "hookRu": "Решающее испытание на TYS C1 — Yazma Görev 2 (аналитическое эссе от 200 слов). Большинство теряет баллы не из-за нехватки идей, а из-за отсутствия чёткой 4-абзацной структуры и блока контраргументации!",
       "dialogueAudioId": "audio_tr_c1_05",
       "dialogueLines": [
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Sardor, TYS Yazma Görev 2 denemeni okudum. 230 kelimeye ulaşmışsın ve tez cümlen daha ilk paragraftan kristal gibi net!", "uz": "Sardor, TYS Yazma Görev 2 sinov essengni o‘qidim. 230 so‘zga yetibsan va tezis gaping ilk xatboshidanoq kristalldek tiniq!", "ru": "Сардор, я прочитала твоё пробное эссе для TYS Yazma Görev 2. Ты набрал 230 слов, а тезис предельно ясен уже в первом абзаце!" },
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Çok sevindim! Özellikle üçüncü paragrafta karşı görüşü verip ardından somut gerekçelerle çürütmeye özen gösterdim.", "uz": "Juda xursand bo‘ldim! Ayniqsa uchinchi xatboshida qarshi fikrni keltirib, ortidan aniq dalillar bilan rad etishga alohida e’tibor berdim.", "ru": "Очень рад! В третьем абзаце я специально представил противоположную точку зрения, а затем опроверг её конкретными доводами." },
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Bu strateji C1 puanını doğrudan yukarı taşıyor. Çünkü sınav değerlendiricileri tek yönlü sloganlar yerine çok boyutlu analiz arıyor.", "uz": "Bu strategiya C1 ballini bevosita yuqoriga ko‘taradi. Chunki imtihon baholovchilari bir yoqlama shiorlar emas, ko‘p qirrali tahlilni izlaydi.", "ru": "Эта стратегия напрямую выводит на балл C1, ведь экзаменаторы ждут многостороннего анализа, а не односторонних лозунгов." },
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Sonuç paragrafında da yeni bir argüman açmadan temel gerekçelerimi özetleyip geleceğe dönük bir öneriyle bitirdim.", "uz": "Xulosa xatboshisida ham yangi dalil ochmasdan asosiy asoslarimni jamlab, kelajakka qaratilgan taklif bilan yakunladim.", "ru": "А в заключении я не вводил новых аргументов, а подытожил главные основания и завершил текст перспективным предложением." }
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Sardor, TYS Yazma Görev 2 denemeni okudum. 230 kelimeye ulaşmışsın ve tez cümlen daha ilk paragraftan kristal gibi net!",
+          "uz": "Sardor, TYS Yazma Görev 2 sinov essengni o‘qidim. 230 so‘zga yetibsan va tezis gaping ilk xatboshidanoq kristalldek tiniq!",
+          "ru": "Сардор, я прочитала твоё пробное эссе для TYS Yazma Görev 2. Ты набрал 230 слов, а тезис предельно ясен уже в первом абзаце!"
+        },
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "Çok sevindim! Özellikle üçüncü paragrafta karşı görüşü verip ardından somut gerekçelerle çürütmeye özen gösterdim.",
+          "uz": "Juda xursand bo‘ldim! Ayniqsa uchinchi xatboshida qarshi fikrni keltirib, ortidan aniq dalillar bilan rad etishga alohida e’tibor berdim.",
+          "ru": "Очень рад! В третьем абзаце я специально представил противоположную точку зрения, а затем опроверг её конкретными доводами."
+        },
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Bu strateji C1 puanını doğrudan yukarı taşıyor. Çünkü sınav değerlendiricileri tek yönlü sloganlar yerine çok boyutlu analiz arıyor.",
+          "uz": "Bu strategiya C1 ballini bevosita yuqoriga ko‘taradi. Chunki imtihon baholovchilari bir yoqlama shiorlar emas, ko‘p qirrali tahlilni izlaydi.",
+          "ru": "Эта стратегия напрямую выводит на балл C1, ведь экзаменаторы ждут многостороннего анализа, а не односторонних лозунгов."
+        },
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "Sonuç paragrafında da yeni bir argüman açmadan temel gerekçelerimi özetleyip geleceğe dönük bir öneriyle bitirdim.",
+          "uz": "Xulosa xatboshisida ham yangi dalil ochmasdan asosiy asoslarimni jamlab, kelajakka qaratilgan taklif bilan yakunladim.",
+          "ru": "А в заключении я не вводил новых аргументов, а подытожил главные основания и завершил текст перспективным предложением."
+        }
       ],
       "carousel": [
         {
@@ -1197,7 +1656,7 @@
           "badgeRu": "Архитектура эссе TYS C1",
           "title": "4 xatboshili oltin reja (200–260 so‘z)",
           "titleRu": "Золотой план из 4 абзацев (200–260 слов)",
-          "turkishText": "1. Giriş + Tez (~45 so‘z) · 2. Asosiy dalillar (~70 so‘z) · 3. Qarshi fikr + Çürütme (~70 so‘z) · 4. Sonuç + Taklif (~45 so‘z)",
+          "turkishText": "1. Giriş + Tez (~45 kelime) · 2. Temel kanıtlar (~70 kelime) · 3. Karşı görüş + Çürütme (~70 kelime) · 4. Sonuç + Öneri (~45 kelime)",
           "uzExplanation": "TYS Yazma da 5 daqiqani albatta rejaga ajrating: har bir xatboshi bitta aniq g‘oyani («konu cümlesi») tashisin. Xulosa qismida HECH QACHON mutlaqo yangi dalil qo‘shmang — tezisni yangi so‘zlar bilan qayta tasdiqlang!",
           "ruExplanation": "Выделите 5 минут на план: каждый абзац раскрывает одну мысль. В заключении никогда не вводите новый аргумент — перефразируйте тезис и обобщите доводы."
         },
@@ -1243,14 +1702,43 @@
         "rootMeaningRu": "необходимость",
         "harmonyType": "syntax",
         "chain": [
-          { "suffix": "-çe", "surfaceForm": "gerekçe", "triggerVowel": "k (jarangsiz → ç) + e (ince)", "ruleNoteUz": "«k» jarangsiz bo‘lgani uchun «-ce → -çe» bo‘lib «dalil/asos» atamasi yasaladi.", "ruleNoteRu": "После глухой «k» суффикс оглушается в «-çe»: «gerekçe» (обоснование).", "meaningUz": "asos, dalil", "meaningRu": "обоснование, довод" },
-          { "suffix": "-ler", "surfaceForm": "gerekçeler", "triggerVowel": "e (ince)", "ruleNoteUz": "Ko‘plik qo‘shimchasi ingichka «-ler» bilan ulanadi.", "ruleNoteRu": "Множественное число с мягким «-ler».", "meaningUz": "dalillar, asoslar", "meaningRu": "доводы, основания" },
-          { "suffix": "bu ... ışığında", "surfaceForm": "bu gerekçeler ışığında", "triggerVowel": "C1 xulosa ko‘prigi", "ruleNoteUz": "Tahliliy esse xulosasini kuchli boshlovchi yuqori registrli bog‘lovchi birikma.", "ruleNoteRu": "Высокорегистровая формула перехода к заключению эссе.", "meaningUz": "ushbu dalillar nuqtayi nazaridan", "meaningRu": "в свете приведённых доводов" }
+          {
+            "suffix": "-çe",
+            "surfaceForm": "gerekçe",
+            "triggerVowel": "k (jarangsiz → ç) + e (ince)",
+            "ruleNoteUz": "«k» jarangsiz bo‘lgani uchun «-ce → -çe» bo‘lib «dalil/asos» atamasi yasaladi.",
+            "ruleNoteRu": "После глухой «k» суффикс оглушается в «-çe»: «gerekçe» (обоснование).",
+            "meaningUz": "asos, dalil",
+            "meaningRu": "обоснование, довод"
+          },
+          {
+            "suffix": "-ler",
+            "surfaceForm": "gerekçeler",
+            "triggerVowel": "e (ince)",
+            "ruleNoteUz": "Ko‘plik qo‘shimchasi ingichka «-ler» bilan ulanadi.",
+            "ruleNoteRu": "Множественное число с мягким «-ler».",
+            "meaningUz": "dalillar, asoslar",
+            "meaningRu": "доводы, основания"
+          },
+          {
+            "suffix": "bu ... ışığında",
+            "surfaceForm": "bu gerekçeler ışığında",
+            "triggerVowel": "C1 xulosa ko‘prigi",
+            "ruleNoteUz": "Tahliliy esse xulosasini kuchli boshlovchi yuqori registrli bog‘lovchi birikma.",
+            "ruleNoteRu": "Высокорегистровая формула перехода к заключению эссе.",
+            "meaningUz": "ushbu dalillar nuqtayi nazaridan",
+            "meaningRu": "в свете приведённых доводов"
+          }
         ],
         "challengePromptUz": "Esse xatboshilarida qarshi fikrning zaif nuqtasini ko‘rsatish uchun qaysi juftlik eng kuchli?",
         "challengePromptRu": "Какая формула наиболее убедительно вводит опровержение контраргумента в эссе C1?",
         "challengeStem": "Bazı kesimler yapay zekânın tembelliğe yol açtığını savunmaktadır; ___, bu yaklaşım doğru pedagojik rehberliğin rolünü göz ardı etmektedir.",
-        "challengeOptions": ["çünkü", "ne var ki", "örneğin", "nitekim"],
+        "challengeOptions": [
+          "çünkü",
+          "ne var ki",
+          "örneğin",
+          "nitekim"
+        ],
         "correctOptionIndex": 1,
         "explanationUz": "«ne var ki» (biroq / lekin shuni unutmaslik kerakki) qarshi fikrdan keyin kuchli rad etish («çürütme») ni ochadi.",
         "explanationRu": "«ne var ki» (однако / тем не менее) — сильный маркер перехода от контраргумента к его опровержению."
@@ -1369,10 +1857,50 @@
         }
       },
       "flashcards": [
-        { "id": "fc_tr_c1_05_1", "front": "Gerekçe", "ipa": "[ge-rek-ÇE]", "partOfSpeech": "isim", "backUz": "Asos, dalil, vaj (≠ kerakcha: gerektiği kadar)", "backRu": "Обоснование, довод, основание", "example": "Kararın temel gerekçeleri raporda ayrıntılı biçimde sıralanmıştır.", "exampleUz": "Qarorning asosiy dalillari hisobotda batafsil sanab o‘tilgan.", "exampleRu": "Основные доводы решения подробно изложены в отчёте." },
-        { "id": "fc_tr_c1_05_2", "front": "Bu bağlamda", "ipa": "[bu baa-lam-DA]", "partOfSpeech": "bağlaç kalıbı", "backUz": "Shu nuqtayi nazardan / shu kontekstda", "backRu": "В этом контексте / в данной связи", "example": "Bu bağlamda eğitim politikalarının güncellenmesi kaçınılmazdır.", "exampleUz": "Shu nuqtayi nazardan ta’lim siyosatini yangilash muqarrardir.", "exampleRu": "В данном контексте обновление образовательной политики неизбежно." },
-        { "id": "fc_tr_c1_05_3", "front": "Karşı görüş", "ipa": "[kar-ŞI gö-RÜŞ]", "partOfSpeech": "isim tamlaması", "backUz": "Qarshi fikr, muqobil nuqtayi nazar", "backRu": "Противоположная точка зрения / контраргумент", "example": "Güçlü bir deneme, karşı görüşü de nesnel biçimde değerlendirir.", "exampleUz": "Kuchli esse qarshi fikrni ham xolisona baholaydi.", "exampleRu": "Сильное эссе объективно оценивает и противоположную точку зрения." },
-        { "id": "fc_tr_c1_05_4", "front": "Sonuç olarak", "ipa": "[so-NUÇ o-la-RAK]", "partOfSpeech": "bağlaç kalıbı", "backUz": "Xulosa qilib aytganda, natijada", "backRu": "В итоге / в заключение", "example": "Sonuç olarak dengeli bir dijital eğitim modeli en kalıcı çözümdür.", "exampleUz": "Xulosa qilib aytganda, muvozanatli raqamli ta’lim modeli eng barqaror yechimdir.", "exampleRu": "В заключение, сбалансированная модель цифрового образования — наиболее устойчивое решение." }
+        {
+          "id": "fc_tr_c1_05_1",
+          "front": "Gerekçe",
+          "ipa": "[ge-rek-ÇE]",
+          "partOfSpeech": "isim",
+          "backUz": "Asos, dalil, vaj (≠ kerakcha: gerektiği kadar)",
+          "backRu": "Обоснование, довод, основание",
+          "example": "Kararın temel gerekçeleri raporda ayrıntılı biçimde sıralanmıştır.",
+          "exampleUz": "Qarorning asosiy dalillari hisobotda batafsil sanab o‘tilgan.",
+          "exampleRu": "Основные доводы решения подробно изложены в отчёте."
+        },
+        {
+          "id": "fc_tr_c1_05_2",
+          "front": "Bu bağlamda",
+          "ipa": "[bu baa-lam-DA]",
+          "partOfSpeech": "bağlaç kalıbı",
+          "backUz": "Shu nuqtayi nazardan / shu kontekstda",
+          "backRu": "В этом контексте / в данной связи",
+          "example": "Bu bağlamda eğitim politikalarının güncellenmesi kaçınılmazdır.",
+          "exampleUz": "Shu nuqtayi nazardan ta’lim siyosatini yangilash muqarrardir.",
+          "exampleRu": "В данном контексте обновление образовательной политики неизбежно."
+        },
+        {
+          "id": "fc_tr_c1_05_3",
+          "front": "Karşı görüş",
+          "ipa": "[kar-ŞI gö-RÜŞ]",
+          "partOfSpeech": "isim tamlaması",
+          "backUz": "Qarshi fikr, muqobil nuqtayi nazar",
+          "backRu": "Противоположная точка зрения / контраргумент",
+          "example": "Güçlü bir deneme, karşı görüşü de nesnel biçimde değerlendirir.",
+          "exampleUz": "Kuchli esse qarshi fikrni ham xolisona baholaydi.",
+          "exampleRu": "Сильное эссе объективно оценивает и противоположную точку зрения."
+        },
+        {
+          "id": "fc_tr_c1_05_4",
+          "front": "Sonuç olarak",
+          "ipa": "[so-NUÇ o-la-RAK]",
+          "partOfSpeech": "bağlaç kalıbı",
+          "backUz": "Xulosa qilib aytganda, natijada",
+          "backRu": "В итоге / в заключение",
+          "example": "Sonuç olarak dengeli bir dijital eğitim modeli en kalıcı çözümdür.",
+          "exampleUz": "Xulosa qilib aytganda, muvozanatli raqamli ta’lim modeli eng barqaror yechimdir.",
+          "exampleRu": "В заключение, сбалансированная модель цифрового образования — наиболее устойчивое решение."
+        }
       ],
       "masteryQuestions": [
         {
@@ -1405,7 +1933,12 @@
           "difficulty": "hard",
           "text": "«Bu qarorning ilmiy va iqtisodiy asoslari hisobotda keltirilgan» gapida «asoslar/dalillar» uchun qaysi turkcha so‘z eng aniq?",
           "textRu": "Какое турецкое слово наиболее точно передаёт «научные и экономические обоснования/доводы»?",
-          "options": ["gereksinimler", "gerekçeler", "gereçler", "gerçekçilik"],
+          "options": [
+            "gereksinimler",
+            "gerekçeler",
+            "gereçler",
+            "gerçekçilik"
+          ],
           "correctIndex": 1,
           "explanation": "«gerekçeler» = qaror yoki pozitsiyani asoslovchi dalillar; «gereksinimler» = ehtiyojlar; «gereçler» = asbob-uskunalar.",
           "explanationRu": "«gerekçeler» — обоснования/доводы; «gereksinimler» — потребности; «gereçler» — материалы/инструменты.",
@@ -1454,7 +1987,7 @@
           "Bu riski anlatmasak da"
         ],
         "correctIndex": 0,
-        "explanation": "«yadsımak» (inkor etmoq) + imkonsizlik + majhul + shart = «yadsınamasa da» (inkor etib bo‘lmasa-da) — C1 esse uslubining yorqin belgisi.",
+        "explanation": "«yadsımak» (inkor etmoq) + majhul (-n) + imkonsizlik (-ama) + shart (-sa) + da = «yadsınamasa da» (inkor etib bo‘lmasa-da) — C1 esse uslubining yorqin belgisi.",
         "explanationRu": "«yadsımak» (отрицать) → «yadsınamasa da» (хотя невозможно отрицать) — выразительный оборот уровня C1.",
         "explanations": [
           "To‘g‘ri! «yadsınamaz bir gerçek / yadsınamasa da» TYS C1 da yuqori baholanadi.",
@@ -1464,7 +1997,14 @@
         ]
       },
       "falseFriends": [
-        { "turkish": "gerekçe", "turkishMeaningUz": "ilmiy yoki huquqiy asos, dalil, vaj", "turkishMeaningRu": "обоснование, довод, основание", "uzbekLookalike": "kerakcha", "uzbekMeaning": "kerakli miqdorda (TR: gerektiği kadar)", "exampleTr": "Önerilen reformun ekonomik ve toplumsal gerekçeleri ikna edicidir." }
+        {
+          "turkish": "gerekçe",
+          "turkishMeaningUz": "ilmiy yoki huquqiy asos, dalil, vaj",
+          "turkishMeaningRu": "обоснование, довод, основание",
+          "uzbekLookalike": "kerakcha",
+          "uzbekMeaning": "kerakli miqdorda (TR: gerektiği kadar)",
+          "exampleTr": "Önerilen reformun ekonomik ve toplumsal gerekçeleri ikna edicidir."
+        }
       ],
       "culturalNoteUz": "Yunus Emre Enstitüsü (YEE) TYS imtihonida Yazma bo‘limi ikki vazifadan iborat: Görev 1 (qisqa amaliy/grafik/xat sharhi) va Görev 2 (kengaytirilgan tahliliy esse). Rasmiy imtihonda har bir vazifa mazmun, tuzilma, lug‘at boyligi va grammatik aniqlik bo‘yicha baholanadi.",
       "culturalNoteRu": "В экзамене YEE TYS секция «Yazma» состоит из двух заданий: Görev 1 (практическое/комментарий к данным) и Görev 2 (развёрнутое аналитическое эссе), оцениваемых по содержанию, структуре, лексике и грамматике.",

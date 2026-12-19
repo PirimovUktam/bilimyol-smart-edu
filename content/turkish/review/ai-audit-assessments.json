@@ -1,0 +1,540 @@
+{
+  "auditor": "ai-linguistic-qa",
+  "version": "turkish-ai-qa-2026-12-19",
+  "filesAudited": [
+    "assessments.json",
+    "placement.json",
+    "tys_mock_full.json"
+  ],
+  "lessonsAudited": [
+    "lesson_tr_a1_99",
+    "lesson_tr_a2_99",
+    "lesson_tr_b1_99",
+    "lesson_tr_b2_99",
+    "lesson_tr_c1_99",
+    "lesson_tr_c2_99",
+    "lesson_tr_tys_99"
+  ],
+  "findingsFixedByLesson": {
+    "lesson_tr_a1_99": 6,
+    "lesson_tr_a2_99": 8,
+    "lesson_tr_b1_99": 4,
+    "lesson_tr_b2_99": 3,
+    "lesson_tr_c1_99": 1,
+    "lesson_tr_c2_99": 1,
+    "lesson_tr_tys_99": 22,
+    "placement": 5
+  },
+  "totalFindingsFixed": 50,
+  "findings": [
+    {
+      "lessonId": "lesson_tr_a1_99",
+      "file": "assessments.json",
+      "field": "moduleCheckpoints[0].questions[1].contextSnippet (q_tr_a1_99_02)",
+      "severity": "major",
+      "category": "orthography",
+      "before": "DİL OKULU DUYURUSU: A1 Türkçe kursu Salı ve Perşembe günleri saat 18:30'da üçüncü kattaki 304 numaralı sınıfta yapılıyor. Ders arası on beş dakika, bahçede ücretsiz çay var.",
+      "after": "DİL OKULU DUYURUSU: A1 Türkçe kursu salı ve perşembe günleri saat 18.30'da üçüncü kattaki 304 numaralı sınıfta yapılıyor. Ders arası on beş dakika, bahçede ücretsiz çay var.",
+      "reason": "TDK Yazım Kılavuzu rules: day names not attached to a specific numeric date must be lowercase (salı, perşembe), and Turkish time expressions use a dot rather than a colon (18.30'da)."
+    },
+    {
+      "lessonId": "lesson_tr_a1_99",
+      "file": "assessments.json",
+      "field": "moduleCheckpoints[0].questions[1].explanation (q_tr_a1_99_02)",
+      "severity": "minor",
+      "category": "orthography",
+      "before": "«Salı» = seshanba, «Perşembe» = payshanba, «304 numaralı sınıfta» = 304-xonada.",
+      "after": "«salı» = seshanba, «perşembe» = payshanba, «304 numaralı sınıfta» = 304-xonada.",
+      "reason": "Aligned quoted Turkish day names to TDK lowercase convention (salı, perşembe)."
+    },
+    {
+      "lessonId": "lesson_tr_a1_99",
+      "file": "assessments.json",
+      "field": "moduleCheckpoints[0].questions[1].explanationRu (q_tr_a1_99_02)",
+      "severity": "minor",
+      "category": "orthography",
+      "before": "«Salı» — вторник, «Perşembe» — четверг, аудитория 304.",
+      "after": "«salı» — вторник, «perşembe» — четверг, аудитория 304.",
+      "reason": "Aligned quoted Turkish day names in Russian explanation to TDK lowercase convention."
+    },
+    {
+      "lessonId": "lesson_tr_a1_99",
+      "file": "assessments.json",
+      "field": "moduleCheckpoints[0].questions[1].explanations[0] (q_tr_a1_99_02)",
+      "severity": "minor",
+      "category": "orthography",
+      "before": "To‘g‘ri! Salı (seshanba) va Perşembe (payshanba), 304-xona.",
+      "after": "To‘g‘ri! salı (seshanba) va perşembe (payshanba), 304-xona.",
+      "reason": "Aligned Turkish day names in per-option explanation to TDK lowercase convention."
+    },
+    {
+      "lessonId": "lesson_tr_a1_99",
+      "file": "assessments.json",
+      "field": "moduleCheckpoints[0].questions[1].explanations[1] (q_tr_a1_99_02)",
+      "severity": "minor",
+      "category": "orthography",
+      "before": "Dushanba (Pazartesi) va chorshanba (Çarşamba) e’londa yo‘q.",
+      "after": "Dushanba (pazartesi) va chorshanba (çarşamba) e’londa yo‘q.",
+      "reason": "Aligned Turkish day names (pazartesi, çarşamba) to TDK lowercase convention."
+    },
+    {
+      "lessonId": "lesson_tr_a1_99",
+      "file": "assessments.json",
+      "field": "moduleCheckpoints[0].questions[1].explanations[2] (q_tr_a1_99_02)",
+      "severity": "minor",
+      "category": "orthography",
+      "before": "Juma (Cuma) va 105-xona tilga olinmagan.",
+      "after": "Juma (cuma) va 105-xona tilga olinmagan.",
+      "reason": "Aligned Turkish day name (cuma) to TDK lowercase convention."
+    },
+    {
+      "lessonId": "lesson_tr_a2_99",
+      "file": "assessments.json",
+      "field": "moduleCheckpoints[1].listeningLines[1].tr",
+      "severity": "critical",
+      "category": "grammar",
+      "before": "Dün uçak bileti aldım çünkü tren biletinden daha ucuzdu. Cuma akşamı yedide havalimanından otobüse bineceğim.",
+      "after": "Dün uçak bileti aldım çünkü tren biletinden daha ucuzdu. Cuma akşamı yedide havalimanına otobüsle gideceğim.",
+      "reason": "Ablative 'havalimanından otobüse bineceğim' ('board a bus FROM the airport') reversed travel direction and contradicted both the Russian translation ('поеду в аэропорт на автобусе') and q_tr_a2_99_01.explanations[2] ('U aeroportga avtobusda borishini aytdi'). Corrected to dative 'havalimanına otobüsle gideceğim'. Audio asset audio_tr_a2_99 requires TTS regeneration."
+    },
+    {
+      "lessonId": "lesson_tr_a2_99",
+      "file": "assessments.json",
+      "field": "moduleCheckpoints[1].listeningLines[1].uz",
+      "severity": "major",
+      "category": "uzbek_translation",
+      "before": "Kecha samolyot chiptasi oldim, chunki poyezd chiptasidan arzonroq edi. Juma kechqurun yettida aeroportdan avtobusga chiqaman.",
+      "after": "Kecha samolyot chiptasi oldim, chunki poyezd chiptasidan arzonroq edi. Juma kechqurun yettida aeroportga avtobus bilan boraman.",
+      "reason": "Aligned Uzbek translation with corrected direction of travel ('aeroportga avtobus bilan boraman'), matching Turkish, Russian, and q_tr_a2_99_01.explanations[2]."
+    },
+    {
+      "lessonId": "lesson_tr_a2_99",
+      "file": "assessments.json",
+      "field": "moduleCheckpoints[1].listeningLines[2].tr",
+      "severity": "major",
+      "category": "naturalness",
+      "before": "Harika, o zaman şimdiden iyi yolculuklar! Dönünce fotoğraf çekmeyi unutma.",
+      "after": "Harika, o zaman şimdiden iyi yolculuklar! Dönünce fotoğrafları göstermeyi unutma.",
+      "reason": "'Dönünce fotoğraf çekmeyi unutma' illogically told the traveler to take photos AFTER returning home. Changed to 'Dönünce fotoğrafları göstermeyi unutma' to preserve the A2 -(y)ınca structure while restoring natural semantics. Audio asset audio_tr_a2_99 requires TTS regeneration."
+    },
+    {
+      "lessonId": "lesson_tr_a2_99",
+      "file": "assessments.json",
+      "field": "moduleCheckpoints[1].listeningLines[2].uz",
+      "severity": "major",
+      "category": "uzbek_translation",
+      "before": "Ajoyib, unda oldindan oq yo‘l! Qaytganingda rasmga olishni unutma.",
+      "after": "Ajoyib, unda oldindan oq yo‘l! Qaytganingda suratlarni ko‘rsatishni unutma.",
+      "reason": "Updated Uzbek translation to match corrected logical Turkish line ('Dönünce fotoğrafları göstermeyi unutma')."
+    },
+    {
+      "lessonId": "lesson_tr_a2_99",
+      "file": "assessments.json",
+      "field": "moduleCheckpoints[1].listeningLines[2].ru",
+      "severity": "major",
+      "category": "russian_translation",
+      "before": "Отлично, тогда заранее счастливого пути! Не забудь сделать фотографии.",
+      "after": "Отлично, тогда заранее счастливого пути! Когда вернёшься, не забудь показать фотографии.",
+      "reason": "Updated Russian translation to match corrected Turkish line including 'Dönünce' ('Когда вернёшься, не забудь показать фотографии')."
+    },
+    {
+      "lessonId": "lesson_tr_a2_99",
+      "file": "assessments.json",
+      "field": "moduleCheckpoints[1].questions[1].contextSnippet (q_tr_a2_99_02)",
+      "severity": "minor",
+      "category": "naturalness",
+      "before": "SEMT POLİKLİNİĞİ BİLGİ NOTU: Muayene randevunuzu internetten aldıysanız saatinden on beş dakika önce danışmaya kimliğinizi gösteriniz. Reçetenizi eczaneden üç iş günü içinde alabilirsiniz.",
+      "after": "SEMT POLİKLİNİĞİ BİLGİ NOTU: Muayene randevunuzu internetten aldıysanız saatinden on beş dakika önce danışmaya kimliğinizi gösteriniz. Reçetenizdeki ilaçları eczaneden üç iş günü içinde alabilirsiniz.",
+      "reason": "In idiomatic Turkish, a doctor issues the 'reçete' and the pharmacy dispenses the prescribed medicines ('Reçetenizdeki ilaçları eczaneden ... alabilirsiniz'). Also aligns with existing textRu ('получить лекарство по рецепту') and explanations[3] ('Dori dorixonadan olinadi')."
+    },
+    {
+      "lessonId": "lesson_tr_a2_99",
+      "file": "assessments.json",
+      "field": "moduleCheckpoints[1].questions[1].text (q_tr_a2_99_02)",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "Poliklinika eslatmasiga ko‘ra bemor qabuldan qancha oldin kelishi va retseptni necha kun ichida dorixonadan olishi kerak?",
+      "after": "Poliklinika eslatmasiga ko‘ra bemor qabuldan qancha oldin kelishi va retsept bo‘yicha dorilarni necha kun ichida dorixonadan olishi kerak?",
+      "reason": "Aligned Uzbek prompt wording ('retsept bo‘yicha dorilarni') with updated Turkish notice and Russian prompt."
+    },
+    {
+      "lessonId": "lesson_tr_a2_99",
+      "file": "assessments.json",
+      "field": "moduleCheckpoints[1].questions[1].options[0..3] (q_tr_a2_99_02)",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "15 daqiqa oldin kelish · retseptni 3 ish kuni ichida olish | 30 daqiqa oldin kelish · retseptni 1 hafta ichida olish | 15 daqiqa kechikib kelish · retseptni o‘sha kuni kechqurun olish | Navbatsiz kirish · retsept faqat poliklinikada beriladi",
+      "after": "15 daqiqa oldin kelish · dorilarni 3 ish kuni ichida olish | 30 daqiqa oldin kelish · dorilarni 1 hafta ichida olish | 15 daqiqa kechikib kelish · dorilarni o‘sha kuni kechqurun olish | Navbatsiz kirish · dori faqat poliklinikada beriladi",
+      "reason": "Aligned all four Uzbek options with 'Reçetenizdeki ilaçları eczaneden ... alabilirsiniz' and explanations[3]."
+    },
+    {
+      "lessonId": "lesson_tr_b1_99",
+      "file": "assessments.json",
+      "field": "moduleCheckpoints[2].listeningLines[0].tr",
+      "severity": "critical",
+      "category": "pedagogy",
+      "before": "Duydun mu Sardor? Bizim şirket yazın dört günlük çalışma sistemini deneyecekmiş!",
+      "after": "Duydun mu Ahmet? Bizim şirket yazın dört günlük çalışma sistemini deneyecekmiş!",
+      "reason": "Character continuity error: the interlocutor in listeningLines[1] has speaker 'Ahmet' and q_tr_b1_99_01 specifically asks about 'Ahmet', contradicting 'Sardor' in the dialogue. Audio asset audio_tr_b1_99 requires TTS regeneration."
+    },
+    {
+      "lessonId": "lesson_tr_b1_99",
+      "file": "assessments.json",
+      "field": "moduleCheckpoints[2].listeningLines[0].uz",
+      "severity": "major",
+      "category": "uzbek_translation",
+      "before": "Eshitdingmi Sardor? Bizning kompaniya yozda to‘rt kunlik ish tizimini sinab ko‘rar emish!",
+      "after": "Eshitdingmi, Ahmet? Bizning kompaniya yozda to‘rt kunlik ish tizimini sinab ko‘rar emish!",
+      "reason": "Aligned addressee name ('Ahmet') with listeningLines[1] speaker and q_tr_b1_99_01, and added standard Uzbek vocative comma."
+    },
+    {
+      "lessonId": "lesson_tr_b1_99",
+      "file": "assessments.json",
+      "field": "moduleCheckpoints[2].listeningLines[0].ru",
+      "severity": "major",
+      "category": "russian_translation",
+      "before": "Слышал, Сардор? Наша компания летом якобы протестирует четырёхдневную рабочую неделю!",
+      "after": "Слышал, Ахмет? Наша компания летом якобы протестирует четырёхдневную рабочую неделю!",
+      "reason": "Aligned Russian addressee name ('Ахмет') with listeningLines[1] speaker and q_tr_b1_99_01."
+    },
+    {
+      "lessonId": "lesson_tr_b1_99",
+      "file": "assessments.json",
+      "field": "moduleCheckpoints[2].listeningLines[2].uz",
+      "severity": "major",
+      "category": "uzbek_translation",
+      "before": "Haqsiz; rahbar ertangi yig‘ilishda tafsilotlarni e’lon qiladi, ertalab albatta qayd yozib olaylik.",
+      "after": "Haqsan; rahbar ertangi yig‘ilishda tafsilotlarni e’lon qiladi, ertalab albatta qayd yozib olaylik.",
+      "reason": "Turkish 'Haklısın' is 2nd-person singular informal ('sen', matching 'Eshitdingmi', 'Jiddiymisan', and Russian 'Ты прав'). Using 'Haqsiz' mismatched register and created a confusing Uzbek homograph with 'haqsiz' ('unjust/wrong')."
+    },
+    {
+      "lessonId": "lesson_tr_b2_99",
+      "file": "assessments.json",
+      "field": "moduleCheckpoints[3].questions[0].options[3] (q_tr_b2_99_01)",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "Loyiha kelasi yilga qoldirilgan · byudjetni qisqartirish",
+      "after": "Loyiha kelasi yilga qoldirilgan · budjetni qisqartirish",
+      "reason": "Standard Uzbek Latin orthography uses 'budjet' (matching m07_tys.json)."
+    },
+    {
+      "lessonId": "lesson_tr_b2_99",
+      "file": "assessments.json",
+      "field": "moduleCheckpoints[3].questions[2].explanation (q_tr_b2_99_03)",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "Harakat egasi aniqlanayotganda «-an/-en» (yazan araştırmacı), harakat ob’ekti aniqlanayotganda «-dık + iyelik» (okuduğum makale) ishlatiladi!",
+      "after": "Harakat egasi aniqlanayotganda «-an/-en» (yazan araştırmacı), harakat obyekti aniqlanayotganda «-dık + iyelik» (okuduğum makale) ishlatiladi!",
+      "reason": "Standard Uzbek Latin orthography spells 'obyekt' with 'y' without apostrophe (matching m04_b2.json)."
+    },
+    {
+      "lessonId": "lesson_tr_b2_99",
+      "file": "assessments.json",
+      "field": "moduleCheckpoints[3].questions[2].explanations[0] (q_tr_b2_99_03)",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "To‘g‘ri! «Okuduğum makale» (ob’ekt) va «yazan araştırmacı» (sub’ekt).",
+      "after": "To‘g‘ri! «Okuduğum makale» (obyekt) va «yazan araştırmacı» (subyekt).",
+      "reason": "Standard Uzbek Latin orthography uses 'obyekt' and 'subyekt' (matching m04_b2.json)."
+    },
+    {
+      "lessonId": "lesson_tr_c1_99",
+      "file": "assessments.json",
+      "field": "moduleCheckpoints[4].questions[3].options[0] (q_tr_c1_99_04)",
+      "severity": "major",
+      "category": "grammar",
+      "before": "tüm riskleri önceden öngörüp alternatif bir plan geliştirdik",
+      "after": "tüm riskleri öngörüp alternatif bir plan geliştirdik",
+      "reason": "'önceden öngörmek' is a classic Turkish pleonasm (gereksiz sözcük kullanımından kaynaklanan anlatım bozukluğu per TDK) because 'öngörmek' already contains 'in advance' (ön + görmek). Removed redundant 'önceden' from the C1 model answer."
+    },
+    {
+      "lessonId": "lesson_tr_c2_99",
+      "file": "assessments.json",
+      "field": "moduleCheckpoints[5].questions[4].explanations[1] (q_tr_c2_99_05)",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "Sub’ektiv baho, sintez yo‘q.",
+      "after": "Subyektiv baho, sintez yo‘q.",
+      "reason": "Standard Uzbek Latin orthography uses 'Subyektiv' without apostrophe."
+    },
+    {
+      "lessonId": "placement",
+      "file": "placement.json",
+      "field": "[1].contextSnippet (q_tr_place_02)",
+      "severity": "minor",
+      "category": "orthography",
+      "before": "Sekreter: Diş kliniği, buyurun nasıl yardımcı olabilirim?\nHasta: ___",
+      "after": "Sekreter: Diş kliniği, buyurun, nasıl yardımcı olabilirim?\nHasta: ___",
+      "reason": "Standard Turkish punctuation sets off the politeness interjection 'buyurun' with a comma before the following question clause."
+    },
+    {
+      "lessonId": "placement",
+      "file": "placement.json",
+      "field": "[4].audioLines[2].tr (q_tr_place_05)",
+      "severity": "minor",
+      "category": "orthography",
+      "before": "Haklısın, o zaman balon turunu mayısa erteleyelim; bu hafta sonu Bursa'da Uludağ'ı ve tarihi hanları gezelim.",
+      "after": "Haklısın, o zaman balon turunu mayısa erteleyelim; bu hafta sonu Bursa'da Uludağ'ı ve tarihî hanları gezelim.",
+      "reason": "TDK Yazım Kılavuzu requires the circumflex on the adjectival nispet suffix in 'tarihî hanları' (to distinguish from accusative/possessive 'tarihi'). Pronunciation is unchanged."
+    },
+    {
+      "lessonId": "placement",
+      "file": "placement.json",
+      "field": "[4].audioLines[2].uz (q_tr_place_05)",
+      "severity": "major",
+      "category": "uzbek_translation",
+      "before": "Haqsiz, unda havo shari sayohatini may oyiga qoldiraylik; bu dam olish kuni Bursada Uludog‘ va tarixiy karvonsaroylarni aylanaylik.",
+      "after": "Haqsan, unda havo shari sayohatini may oyiga qoldiraylik; bu dam olish kuni Bursada Uludog‘ va tarixiy karvonsaroylarni aylanaylik.",
+      "reason": "Turkish 'Haklısın' is 2nd-person singular informal ('sen', matching Russian 'Ты прав'). Using 'Haqsiz' mismatched register and created a confusing Uzbek homograph with 'haqsiz' ('unjust/wrong')."
+    },
+    {
+      "lessonId": "placement",
+      "file": "placement.json",
+      "field": "[14].contextSnippet (q_tr_place_15)",
+      "severity": "minor",
+      "category": "orthography",
+      "before": "... beyin aslında görevleri eşzamanlı yürütmez; aksine hızla birinden diğerine sıçrar. ...",
+      "after": "... beyin aslında görevleri eş zamanlı yürütmez; aksine hızla birinden diğerine sıçrar. ...",
+      "reason": "TDK Güncel Türkçe Sözlük prescribes 'eş zamanlı' written separately (two words)."
+    },
+    {
+      "lessonId": "placement",
+      "file": "placement.json",
+      "field": "[14].explanation (q_tr_place_15)",
+      "severity": "minor",
+      "category": "orthography",
+      "before": "Matn miya «eşzamanlı yürütmez; hızla sıçrar» deydi va har sakrashdagi «geçiş maliyeti» chuqur diqqatni yemirib xatoni oshirishini asoslaydi.",
+      "after": "Matn miya «eş zamanlı yürütmez; hızla sıçrar» deydi va har sakrashdagi «geçiş maliyeti» chuqur diqqatni yemirib xatoni oshirishini asoslaydi.",
+      "reason": "Aligned Turkish quote in explanation to match TDK-corrected 'eş zamanlı' in contextSnippet."
+    },
+    {
+      "lessonId": "lesson_tr_tys_99",
+      "file": "tys_mock_full.json",
+      "field": "sections.reading.passages[0].textTr (tys_r_p01)",
+      "severity": "minor",
+      "category": "orthography",
+      "before": "Üstelik özel araç erişimi kaldırılırken toplu taşıma aktarmaları güçlendirilmezse, yaşlı sakinler ve hareket kısıtlılığı yaşayan yurttaşlar kentin merkezinden kopma riskiyle karşılaşıyor.",
+      "after": "Üstelik özel araç erişimi kaldırılırken toplu taşıma aktarmaları güçlendirilmezse yaşlı sakinler ve hareket kısıtlılığı yaşayan yurttaşlar kentin merkezinden kopma riskiyle karşılaşıyor.",
+      "reason": "TDK Yazım Kılavuzu punctuation rule: no comma may appear directly after the conditional suffix -sa/-se ('güçlendirilmezse')."
+    },
+    {
+      "lessonId": "lesson_tr_tys_99",
+      "file": "tys_mock_full.json",
+      "field": "sections.reading.passages[0].questions[3].explanations[1] (q_tr_tys_99_r04)",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "Byudjet xarajatlari bu iboraning ma’nosini tashkil qilmaydi.",
+      "after": "Budjet xarajatlari bu iboraning ma’nosini tashkil qilmaydi.",
+      "reason": "Standard Uzbek Latin orthography uses 'Budjet'."
+    },
+    {
+      "lessonId": "lesson_tr_tys_99",
+      "file": "tys_mock_full.json",
+      "field": "sections.reading.passages[6].textTr (tys_r_p07)",
+      "severity": "minor",
+      "category": "orthography",
+      "before": "Eski kâğıt ve nemli taş kokusunun birbirine karıştığı dar bir sahaf dükkânına ne zaman adım atsam, gözüm hiçbir zaman el değmemiş, pırıl pırıl baskıları aramaz.",
+      "after": "Eski kâğıt ve nemli taş kokusunun birbirine karıştığı dar bir sahaf dükkânına ne zaman adım atsam gözüm hiçbir zaman el değmemiş, pırıl pırıl baskıları aramaz.",
+      "reason": "TDK punctuation rule: no comma directly after the conditional suffix -sa/-se ('adım atsam')."
+    },
+    {
+      "lessonId": "lesson_tr_tys_99",
+      "file": "tys_mock_full.json",
+      "field": "sections.listening.clips[0].titleTr (audio_tr_tys_l01)",
+      "severity": "minor",
+      "category": "orthography",
+      "before": "Akademik Danışmanlık: Çift Anadal ve Değişim Programı",
+      "after": "Akademik Danışmanlık: Çift Ana Dal ve Değişim Programı",
+      "reason": "TDK Güncel Türkçe Sözlük prescribes 'ana dal' written separately."
+    },
+    {
+      "lessonId": "lesson_tr_tys_99",
+      "file": "tys_mock_full.json",
+      "field": "sections.listening.clips[0].lines[0].tr (audio_tr_tys_l01)",
+      "severity": "minor",
+      "category": "orthography",
+      "before": "... ancak çift anadal zorunlu laboratuvar dersin yalnızca güz döneminde açılıyor.",
+      "after": "... ancak çift ana dal zorunlu laboratuvar dersin yalnızca güz döneminde açılıyor.",
+      "reason": "TDK Güncel Türkçe Sözlük prescribes 'ana dal' written separately. Spoken pronunciation is unchanged."
+    },
+    {
+      "lessonId": "lesson_tr_tys_99",
+      "file": "tys_mock_full.json",
+      "field": "sections.listening.clips[0].questions[2].options[1] (q_tr_tys_99_l03)",
+      "severity": "minor",
+      "category": "orthography",
+      "before": "Çift anadal programından çekilip güz döneminde yurt dışına gitmekte ısrar etti",
+      "after": "Çift ana dal programından çekilip güz döneminde yurt dışına gitmekte ısrar etti",
+      "reason": "Aligned option spelling with TDK 'ana dal'."
+    },
+    {
+      "lessonId": "lesson_tr_tys_99",
+      "file": "tys_mock_full.json",
+      "field": "sections.listening.clips[1].lines[0].tr (audio_tr_tys_l02)",
+      "severity": "major",
+      "category": "orthography",
+      "before": "İzmir Kültür Müzesi'nden günaydın sevgili ziyaretçiler. ...",
+      "after": "İzmir Kültür Müzesinden günaydın sevgili ziyaretçiler. ...",
+      "reason": "TDK Yazım Kılavuzu prohibits apostrophes on suffixes attached to institution/establishment names (kurum ve kuruluş adları: e.g. Topkapı Sarayı Müzesinde). Consistent with the rule explicitly tested in q_tr_tys_99_w1. Spoken pronunciation is unchanged."
+    },
+    {
+      "lessonId": "lesson_tr_tys_99",
+      "file": "tys_mock_full.json",
+      "field": "sections.listening.clips[1].lines[2].tr (audio_tr_tys_l02)",
+      "severity": "minor",
+      "category": "orthography",
+      "before": "... saat on dokuzda baş restoratörümüzün yöneteceği ücretsiz bir atölye söyleşisi düzenlenecektir. ...",
+      "after": "... saat on dokuzda başrestoratörümüzün yöneteceği ücretsiz bir atölye söyleşisi düzenlenecektir. ...",
+      "reason": "TDK Yazım Kılavuzu mandates that titles formed with 'baş-' are written joined (başbakan, başhekim, başyazar, başrestoratör). Spoken pronunciation is unchanged."
+    },
+    {
+      "lessonId": "lesson_tr_tys_99",
+      "file": "tys_mock_full.json",
+      "field": "sections.listening.clips[5].lines[2].uz (audio_tr_tys_l06)",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "... o‘tgan oktyabrda ko‘plab birinchi qavatlar zarar ko‘rgandi. ...",
+      "after": "... o‘tgan oktabrda ko‘plab birinchi qavatlar zarar ko‘rgandi. ...",
+      "reason": "Official Uzbek Latin month spelling is 'oktabr' (without 'y', matching m05_c1.json)."
+    },
+    {
+      "lessonId": "lesson_tr_tys_99",
+      "file": "tys_mock_full.json",
+      "field": "sections.listening.clips[5].lines[3].uz (audio_tr_tys_l06)",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "... bepul elektr halqa transporti ham loyiha byudjetiga kiritildi.",
+      "after": "... bepul elektr halqa transporti ham loyiha budjetiga kiritildi.",
+      "reason": "Standard Uzbek Latin orthography uses 'budjet'."
+    },
+    {
+      "lessonId": "lesson_tr_tys_99",
+      "file": "tys_mock_full.json",
+      "field": "sections.listening.clips[6].lines[0].uz (audio_tr_tys_l07)",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "... barcha to‘rtta modulni 1-oktyabrda ishga tushirishimizni so‘rayapti. ...",
+      "after": "... barcha to‘rtta modulni 1-oktabrda ishga tushirishimizni so‘rayapti. ...",
+      "reason": "Official Uzbek Latin month spelling is 'oktabr'."
+    },
+    {
+      "lessonId": "lesson_tr_tys_99",
+      "file": "tys_mock_full.json",
+      "field": "sections.listening.clips[6].lines[3].uz (audio_tr_tys_l07)",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "... asosiy hisob-faktura va hisobot modullarini 1-oktyabrda muammosiz topshiramiz, ...",
+      "after": "... asosiy hisob-faktura va hisobot modullarini 1-oktabrda muammosiz topshiramiz, ...",
+      "reason": "Official Uzbek Latin month spelling is 'oktabr'."
+    },
+    {
+      "lessonId": "lesson_tr_tys_99",
+      "file": "tys_mock_full.json",
+      "field": "sections.listening.clips[6].questions[0].text (q_tr_tys_99_l19)",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "Dinleme · Klip 7 (1/3): Ahmet nima uchun to‘rtta modulning hammasini bir vaqtda 1-oktyabrda ishga tushirishga qarshi chiqdi?",
+      "after": "Dinleme · Klip 7 (1/3): Ahmet nima uchun to‘rtta modulning hammasini bir vaqtda 1-oktabrda ishga tushirishga qarshi chiqdi?",
+      "reason": "Official Uzbek Latin month spelling is 'oktabr'."
+    },
+    {
+      "lessonId": "lesson_tr_tys_99",
+      "file": "tys_mock_full.json",
+      "field": "sections.listening.clips[6].questions[1].explanations[2] (q_tr_tys_99_l20)",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "To‘g‘ri! Asosiy hisob-faktura va hisobot 1-oktyabrda, prognoz paneli 3 haftadan so‘ng ochiladi.",
+      "after": "To‘g‘ri! Asosiy hisob-faktura va hisobot 1-oktabrda, prognoz paneli 3 haftadan so‘ng ochiladi.",
+      "reason": "Official Uzbek Latin month spelling is 'oktabr'."
+    },
+    {
+      "lessonId": "lesson_tr_tys_99",
+      "file": "tys_mock_full.json",
+      "field": "sections.listening.clips[9].lines[1].uz (audio_tr_tys_l10)",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "Juda o‘rinli savol, rahmat. Haqsiz; hech bir algoritm iboraning tarixiy ma’no tovlanishini yoki yozuvchining satr osti kinoyasini birinchi urinishdayoq benuqson bera olmaydi.",
+      "after": "Juda o‘rinli savol, rahmat. Siz haqsiz; hech bir algoritm iboraning tarixiy ma’no tovlanishini yoki yozuvchining satr osti kinoyasini birinchi urinishdayoq benuqson bera olmaydi.",
+      "reason": "Bare 'Haqsiz;' in Uzbek is homographic with the adjective 'haqsiz' ('unjust/wrong'). Adding 'Siz haqsiz;' unambiguously conveys formal Turkish 'Haklısınız' ('Вы правы')."
+    },
+    {
+      "lessonId": "lesson_tr_tys_99",
+      "file": "tys_mock_full.json",
+      "field": "sections.writing.tasks[0].sampleResponse (q_tr_tys_99_w1)",
+      "severity": "major",
+      "category": "grammar",
+      "before": "... çevrim içi ön kayıt uygulamasına geçilmesini önermekteyiz. Taleplerimizin mahallemizin kültürel yaşamına değerli katkı sunacağı inancıyla gereğini bilgilerinize ve takdirlerinize saygılarımla arz ederim.",
+      "after": "... çevrim içi ön kayıt uygulamasına geçilmesini önermekteyim. Taleplerimin mahallemizin kültürel yaşamına değerli katkı sunacağı inancıyla gereğini bilgilerinize ve takdirlerinize saygılarımla arz ederim.",
+      "reason": "Person-agreement inconsistency (kişi uyumu): the dilekçe opens in 1st-person singular ('sakinlerinden biri olarak ... takip etmekteyim'), closes in 1st-person singular ('saygılarımla arz ederim'), and is signed by one resident ('Dilara Özdemir'), yet shifted to plural ('önermekteyiz. Taleplerimizin'). Unified to 1st-person singular while preserving the exact 164-word count."
+    },
+    {
+      "lessonId": "lesson_tr_tys_99",
+      "file": "tys_mock_full.json",
+      "field": "sections.writing.tasks[1].sampleResponse (q_tr_tys_99_w2)",
+      "severity": "major",
+      "category": "orthography",
+      "before": "Örneğin Avrupa'nın ve Akdeniz havzasının pek çok tarihî merkezinde ... Her ne kadar ani ve plansız yasakların kısa dönemde gelir kaybına yol açabileceği haklı bir kaygı olsa da, çözüm turizmi engellemek değil nitelikli ve sürdürülebilir biçimde yönlendirmektir.",
+      "after": "Örneğin Avrupa'nın ve Akdeniz Havzası'nın pek çok tarihî merkezinde ... Her ne kadar ani ve plansız yasakların kısa dönemde gelir kaybına yol açabileceği haklı bir kaygı olsa da çözüm turizmi engellemek değil nitelikli ve sürdürülebilir biçimde yönlendirmektir.",
+      "reason": "Two TDK orthography/punctuation fixes in the C1 model essay (which rubric w2_c4 explicitly evaluates for TDK compliance): (1) capitalized proper geographic region 'Akdeniz Havzası'nın' with apostrophe, and (2) removed disallowed comma after conjunction/conditional 'olsa da'. Preserves the exact 279-word count."
+    },
+    {
+      "lessonId": "lesson_tr_tys_99",
+      "file": "tys_mock_full.json",
+      "field": "sections.speaking.independent.sampleResponse (q_tr_tys_99_s0)",
+      "severity": "minor",
+      "category": "orthography",
+      "before": "Toparlamak gerekirse, gıdaya saygı göstermek yalnızca aile bütçesini rahatlatmakla kalmaz;",
+      "after": "Toparlamak gerekirse gıdaya saygı göstermek yalnızca aile bütçesini rahatlatmakla kalmaz;",
+      "reason": "TDK punctuation rule: no comma directly after conditional -se ('gerekirse'), also matching q_tr_tys_99_s7 ('Doğrusunu söylemek gerekirse iki düzey...')."
+    },
+    {
+      "lessonId": "lesson_tr_tys_99",
+      "file": "tys_mock_full.json",
+      "field": "sections.speaking.independent.rubricCriteria[0].labelUz (q_tr_tys_99_s0)",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "Kartadagi 3 band qamrovi: isrof sabablari, uy/oshxona/restoran yechimlari va byudjet-ekologiya foydasi izchil yoritilgan",
+      "after": "Kartadagi 3 band qamrovi: isrof sabablari, uy/oshxona/restoran yechimlari va budjet-ekologiya foydasi izchil yoritilgan",
+      "reason": "Standard Uzbek Latin orthography uses 'budjet'."
+    },
+    {
+      "lessonId": "lesson_tr_tys_99",
+      "file": "tys_mock_full.json",
+      "field": "sections.speaking.independent.rubricCriteria[2].labelUz (q_tr_tys_99_s0)",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "C1 leksika va grammatika: «son kullanma tarihi, yarım porsiyon, ihtiyaç sahipleri, yalnız ... kalmaz» kabi tabiiy birikmalar",
+      "after": "C1 leksika va grammatika: «son kullanma tarihi, yarım porsiyon, ihtiyaç sahipleri, yalnızca ... -makla kalmaz» kabi tabiiy birikmalar",
+      "reason": "Aligned quoted C1 correlative structure in rubric to exact form in sampleResponse ('yalnızca ... rahatlatmakla kalmaz')."
+    },
+    {
+      "lessonId": "lesson_tr_tys_99",
+      "file": "tys_mock_full.json",
+      "field": "sections.speaking.interactive[5].text & rubricCriteria[1].labelUz (q_tr_tys_99_s6)",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "cheklangan hokimiyat byudjetini ... / Cheklangan byudjet shartini hisobga olish",
+      "after": "cheklangan hokimiyat budjetini ... / Cheklangan budjet shartini hisobga olish",
+      "reason": "Standard Uzbek Latin orthography uses 'budjet'."
+    },
+    {
+      "lessonId": "lesson_tr_tys_99",
+      "file": "tys_mock_full.json",
+      "field": "sections.speaking.interactive[5].contextSnippet & sampleResponse (q_tr_tys_99_s6)",
+      "severity": "minor",
+      "category": "orthography",
+      "before": "... yetkiniz olsaydı, nasıl bir proje ... / Böyle bir yetkim olsaydı, mahallemizde ...",
+      "after": "... yetkiniz olsaydı nasıl bir proje ... / Böyle bir yetkim olsaydı mahallemizde ...",
+      "reason": "TDK punctuation rule: no comma directly after the conditional form 'olsaydı'."
+    }
+  ],
+  "notesForHumanExperts": [
+    "TTS audio regeneration required for ONLY two modified audio transcripts where spoken words changed: assessments.json -> lesson_tr_a2_99 (audio_tr_a2_99: listeningLines[1..2].tr) and lesson_tr_b1_99 (audio_tr_b1_99: listeningLines[0].tr, 'Sardor' -> 'Ahmet'). All other Turkish script fixes (tarihî, ana dal, Müzesinden, başrestoratörümüzün) are purely orthographic and do not alter spoken pronunciation.",
+    "Build pipeline rebuild needed after human sign-off: run prepare-turkish-media.mjs (for regenerated audio) and prepare-turkish.mjs to propagate fixes into published.json, learner.json, placement-questions.json, turkish_curriculum.g.dart, and SQL migrations.",
+    "Psychometric option-length bias & distractor plausibility review recommended before field piloting: correct options are >1.5x longer than average distractors on 14/39 MCQs in assessments.json (notably speaking/reading items q_tr_a2_99_05, q_tr_b1_99_05, q_tr_b2_99_02/05, q_tr_c1_99_02/05, q_tr_c2_99_02/05), 7/18 items in placement.json (especially C1 item q_tr_place_03 at 2.92x where distractors use A1/absurd phrasing that lower-level learners can eliminate without C1 mastery, plus q_tr_place_15 at 2.18x), and 14/71 MCQs in tys_mock_full.json (notably r25, r26, r31, r36, l11, l12, l18, l21, l29).",
+    "Answer-key verification passed 100% across all 128 objective MCQs (39 in assessments.json + 18 in placement.json + 40 Reading + 30 Listening + 1 TYS reinforcement in tys_mock_full.json) plus 3 fill_blank items in assessments.json: every MCQ has 1 unambiguously correct answer strictly supported by its passage/clip, aligned explanation/explanationRu/explanations[], and zero spoiler phrases.",
+    "Writing & Speaking verification in tys_mock_full.json passed 100%: q_tr_tys_99_w1 (minWords=125, points=10, authentic 164-word dilekçe sample, 4 bilingual rubrics), q_tr_tys_99_w2 (minWords=200, points=15, authentic 279-word 4-paragraph essay sample, 4 bilingual rubrics), q_tr_tys_99_s0 (points=10, 60s prep / 120s speak, 135-word sample, 4 bilingual rubrics), and q_tr_tys_99_s1..s7 (authentic B2-C1 prompts, 59-73 word samples, 4 bilingual rubrics each).",
+    "Honest non-TYS / non-calibrated wording check passed inside all three assigned JSON files (assessments.json level exits claim only module-level checks without awarding a TYS band or full C2 mastery; placement.json makes no empirical calibration claims). However, inspect scripts/prepare-turkish.mjs (outside this audit's edit scope) lines ~639-641 (generic checkpoint summary step referencing 'TYS B2–C1 tayyorgarlik darajangiz' on A1-C2 exits) and line ~685 (comment '18 calibrated A1-C1 items') to ensure downstream compiled outputs keep the same strict honesty.",
+    "No item has been marked human-reviewed. Native TFL/YEE TYS psychometric review and live learner piloting remain required before claiming empirical calibration on placement.json or equating on tys_mock_full.json."
+  ]
+}

@@ -21,10 +21,14 @@ import { updatedCourseText } from '@/core/locales/uzbekAlphabet';
 import {
   TurkishCarouselDeck,
   TurkishDomainBadge,
+  TurkishEditorialBadge,
   TurkishGrammarVisualizer,
+  TurkishLevelExitSummary,
   TurkishSpeakingStudio,
   TurkishTysReadinessCard,
 } from '@/features/lesson/TurkishExperienceWidgets';
+import { computeTysResult } from '@/domain/assessment/tysScoring';
+import { hasPassedRequiredQuestions } from '@/app/store/useLessonStore';
 
 describe('BilimYo‘l Turkish Language Experience (CEFR A1–C2 + TYS B2–C1)', () => {
   let courseRepo: InMemoryCourseRepository;
@@ -153,11 +157,62 @@ describe('BilimYo‘l Turkish Language Experience (CEFR A1–C2 + TYS B2–C1)',
     expect(adapted.activeNodeId).toBe('node_tr_b2_01');
   });
 
-  it('estimates TYS B2–C1 bands honestly with non-official YEE disclaimer and renders all Turkish widgets cleanly', async () => {
-    expect(estimateTurkishTysBand(78).band).toBe('C1');
-    expect(estimateTurkishTysBand(58).band).toBe('B2');
-    expect(estimateTurkishTysBand(35).band).toBe('below_b2');
-    expect(estimateTurkishTysBand(78).disclaimerUz).toContain('Yunus Emre Enstitüsü');
+  it('estimates TYS B2–C1 bands strictly enforcing YEE 2026-11-23 section minimums, validates 180-min TYS mock & editorial gates, and renders all Turkish widgets cleanly', async () => {
+    expect(
+      estimateTurkishTysBand({ reading: 20, listening: 18, writing: 20, speaking: 20 }).band,
+    ).toBe('C1');
+    expect(
+      estimateTurkishTysBand({ reading: 14, listening: 12, writing: 16, speaking: 16 }).band,
+    ).toBe('B2');
+    const failedMin = estimateTurkishTysBand({
+      reading: 7,
+      listening: 25,
+      writing: 25,
+      speaking: 25,
+    });
+    expect(failedMin.totalScore).toBe(82);
+    expect(failedMin.band).toBe('below_minimum');
+    expect(failedMin.failedMinimums).toEqual(['reading']);
+    expect(failedMin.disclaimerUz).toContain('Yunus Emre Enstitüsü');
+    expect(failedMin.disclaimerUz).toContain('MTT/Rasch');
+
+    // Full 180-min TYS Mock structure & completion gate
+    const tysMock = TURKISH_LESSONS.lesson_tr_tys_99;
+    expect(tysMock).toBeDefined();
+    expect(tysMock.estimatedMinutes).toBe(180);
+    const mockQuestions = tysMock.steps.flatMap((s) => (s.interactiveQuestion ? [s.interactiveQuestion] : []));
+    const rQs = mockQuestions.filter((q) => q.skillDomain === 'reading');
+    const lQs = mockQuestions.filter((q) => q.skillDomain === 'listening');
+    const wQs = mockQuestions.filter((q) => q.skillDomain === 'writing');
+    const sQs = mockQuestions.filter((q) => q.skillDomain === 'speaking');
+    expect(rQs).toHaveLength(40);
+    expect(lQs).toHaveLength(30);
+    expect(wQs).toHaveLength(2);
+    expect(wQs.map((q) => q.minWords)).toEqual([125, 200]);
+    expect(sQs).toHaveLength(8);
+
+    const allMockIds = mockQuestions.map((q) => q.id);
+    // Passes when every question is attempted (even with wrong MCQs) AND w1>=125w, w2>=200w
+    expect(
+      hasPassedRequiredQuestions(tysMock, [], allMockIds, {
+        [wQs[0].id]: { words: 130, checked: 3, total: 4, checkedIds: ['c1', 'c2', 'c3'] },
+        [wQs[1].id]: { words: 210, checked: 4, total: 4, checkedIds: ['c1', 'c2', 'c3', 'c4'] },
+      }),
+    ).toBe(true);
+    // Fails when w2 is below 200 words
+    expect(
+      hasPassedRequiredQuestions(tysMock, [], allMockIds, {
+        [wQs[0].id]: { words: 130, checked: 4, total: 4, checkedIds: ['c1', 'c2', 'c3', 'c4'] },
+        [wQs[1].id]: { words: 150, checked: 4, total: 4, checkedIds: ['c1', 'c2', 'c3', 'c4'] },
+      }),
+    ).toBe(false);
+
+    // Every single one of the 43 Turkish lessons carries editorial status with pending human review
+    for (const lesson of Object.values(TURKISH_LESSONS)) {
+      expect(lesson.turkishContent?.editorial?.aiQaStatus).toBe('passed');
+      expect(lesson.turkishContent?.editorial?.humanReviewStatus).toBe('pending');
+      expect(lesson.turkishContent?.editorial?.humanReviewer).toBeNull();
+    }
 
     const lessonA1 = TURKISH_LESSONS.lesson_tr_a1_01;
     const carouselStep = lessonA1.steps.find((s) => s.turkishCarousel);
@@ -166,6 +221,11 @@ describe('BilimYo‘l Turkish Language Experience (CEFR A1–C2 + TYS B2–C1)',
 
     const badgeHtml = renderToStaticMarkup(<TurkishDomainBadge domain="speaking" language="uz" />);
     expect(badgeHtml).toContain('Konuşma');
+
+    const editorialHtml = renderToStaticMarkup(
+      <TurkishEditorialBadge editorial={lessonA1.turkishContent?.editorial} language="uz" />,
+    );
+    expect(editorialHtml).toContain('kutilmoqda');
 
     const carouselHtml = renderToStaticMarkup(
       <TurkishCarouselDeck slides={carouselStep!.turkishCarousel!} language="uz" />,
@@ -182,22 +242,28 @@ describe('BilimYo‘l Turkish Language Experience (CEFR A1–C2 + TYS B2–C1)',
     );
     expect(speakHtml).toContain(speakStep!.turkishSpeaking!.targetPhrase);
 
-    const tysHtml = renderToStaticMarkup(
-      <TurkishTysReadinessCard
-        scorePct={74}
-        correctCount={15}
-        totalCount={20}
-        domainStats={[
-          { domain: 'reading', passed: 4, total: 5 },
-          { domain: 'listening', passed: 4, total: 5 },
-          { domain: 'writing', passed: 3, total: 5 },
-          { domain: 'speaking', passed: 4, total: 5 },
-        ]}
+    const exitHtml = renderToStaticMarkup(
+      <TurkishLevelExitSummary
+        cefrLevel="A2"
+        correctCount={7}
+        totalCount={8}
+        domainStats={[{ domain: 'reading', passed: 3, total: 4 }]}
         language="uz"
       />,
     );
-    expect(tysHtml).toContain('TYS');
+    expect(exitHtml).toContain('CEFR A2');
+    expect(exitHtml).not.toContain('TYS · B2');
+    expect(exitHtml).not.toContain('TYS · C1');
+
+    const tysHtml = renderToStaticMarkup(
+      <TurkishTysReadinessCard
+        result={computeTysResult({ reading: 7, listening: 25, writing: 25, speaking: 25 })}
+        language="uz"
+      />,
+    );
+    expect(tysHtml).toContain('Minimal baraj bajarilmadi');
     expect(tysHtml).toContain('Yunus Emre');
+    expect(tysHtml).toContain('MTT/Rasch');
 
     // AI Turkish Speaking Partner 5-part coaching
     const demoTutor = new DemoAITutorService();

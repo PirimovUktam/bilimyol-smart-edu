@@ -9,6 +9,7 @@ import 'package:bilimyol_mobile/data/repositories/in_memory_learner_repository.d
 import 'package:bilimyol_mobile/data/repositories/in_memory_lesson_repository.dart';
 import 'package:bilimyol_mobile/data/services/demo_ai_tutor_service.dart';
 import 'package:bilimyol_mobile/data/services/i_ai_tutor_service.dart';
+import 'package:bilimyol_mobile/domain/assessment/tys_scoring.dart';
 import 'package:bilimyol_mobile/domain/entities/course.dart';
 import 'package:bilimyol_mobile/domain/entities/learning_path_node.dart';
 import 'package:bilimyol_mobile/domain/entities/question.dart';
@@ -62,6 +63,32 @@ void main() {
         lesson.steps.any((s) => (s.flashcards?.length ?? 0) >= 4),
         isTrue,
         reason: '$lessonId missing flashcards',
+      );
+    }
+
+    // Full 180-min TYS Mock structure & editorial metadata
+    final tysMock = turkishLessons['lesson_tr_tys_99']!;
+    expect(tysMock.estimatedMinutes, 180);
+    expect(tysMock.isTysMockExam, isTrue);
+    final mockQs = tysMock.steps
+        .map((s) => s.interactiveQuestion)
+        .whereType<Question>()
+        .toList();
+    expect(mockQs.where((q) => q.skillDomain == 'reading'), hasLength(40));
+    expect(mockQs.where((q) => q.skillDomain == 'listening'), hasLength(30));
+    final writingQs = mockQs.where((q) => q.skillDomain == 'writing').toList();
+    expect(writingQs, hasLength(2));
+    expect(writingQs[0].minWords, 125);
+    expect(writingQs[1].minWords, 200);
+    expect(mockQs.where((q) => q.skillDomain == 'speaking'), hasLength(8));
+
+    for (final lesson in turkishLessons.values) {
+      expect(lesson.turkishEditorial, isNotNull, reason: lesson.id);
+      expect(lesson.turkishEditorial!.aiQaStatus, 'passed', reason: lesson.id);
+      expect(
+        lesson.turkishEditorial!.humanReviewStatus,
+        'pending',
+        reason: lesson.id,
       );
     }
   });
@@ -145,6 +172,15 @@ void main() {
             .firstWhere((s) => s.turkishSpeaking != null)
             .turkishSpeaking!;
 
+        final failedMinTys = computeTysResult(
+          const TysSectionScores(
+            reading: 7,
+            listening: 25,
+            writing: 25,
+            speaking: 25,
+          ),
+        );
+
         await tester.pumpWidget(
           MaterialApp(
             theme: brightness == Brightness.dark
@@ -157,6 +193,11 @@ void main() {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     const TurkishDomainPill(domain: 'speaking', isRu: false),
+                    const SizedBox(height: 8),
+                    TurkishEditorialBadgeWidget(
+                      editorial: lesson.turkishEditorial,
+                      isRu: false,
+                    ),
                     const SizedBox(height: 12),
                     TurkishCarouselDeckWidget(slides: carousel, isRu: false),
                     const SizedBox(height: 12),
@@ -164,6 +205,19 @@ void main() {
                     const SizedBox(height: 12),
                     TurkishSpeakingStudioWidget(
                       activity: speaking,
+                      isRu: false,
+                    ),
+                    const SizedBox(height: 12),
+                    const TurkishLevelExitSummaryCardWidget(
+                      cefrLevel: 'A2',
+                      correctCount: 7,
+                      totalCount: 8,
+                      domainStats: [(domain: 'reading', passed: 3, total: 4)],
+                      isRu: false,
+                    ),
+                    const SizedBox(height: 12),
+                    TurkishTysResultCardWidget(
+                      result: failedMinTys,
                       isRu: false,
                     ),
                   ],
@@ -175,6 +229,15 @@ void main() {
         await tester.pumpAndSettle();
 
         expect(find.textContaining('Konuşma'), findsWidgets);
+        expect(find.byKey(const Key('turkish_editorial_badge')), findsOneWidget);
+        expect(find.textContaining('kutilmoqda'), findsOneWidget);
+        expect(
+          find.byKey(const Key('flutter_speaking_no_stt_notice')),
+          findsOneWidget,
+        );
+        expect(find.byKey(const Key('turkish_level_exit_summary')), findsOneWidget);
+        expect(find.byKey(const Key('turkish_tys_result_card')), findsOneWidget);
+        expect(find.textContaining('Minimal baraj bajarilmadi'), findsOneWidget);
         expect(find.text(carousel.first.title), findsOneWidget);
         expect(find.textContaining(lab.root), findsWidgets);
         expect(find.textContaining(speaking.targetPhrase), findsWidgets);

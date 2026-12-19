@@ -1,0 +1,624 @@
+{
+  "auditor": "ai-linguistic-qa",
+  "version": "turkish-ai-qa-2026-12-19",
+  "filesAudited": [
+    "m03_b1.json",
+    "m04_b2.json"
+  ],
+  "lessonsAudited": [
+    "lesson_tr_b1_01",
+    "lesson_tr_b1_02",
+    "lesson_tr_b1_03",
+    "lesson_tr_b1_04",
+    "lesson_tr_b1_05",
+    "lesson_tr_b1_06",
+    "lesson_tr_b2_01",
+    "lesson_tr_b2_02",
+    "lesson_tr_b2_03",
+    "lesson_tr_b2_04",
+    "lesson_tr_b2_05",
+    "lesson_tr_b2_06"
+  ],
+  "findingsFixedByLesson": {
+    "lesson_tr_b1_01": 5,
+    "lesson_tr_b1_02": 6,
+    "lesson_tr_b1_03": 4,
+    "lesson_tr_b1_04": 7,
+    "lesson_tr_b1_05": 4,
+    "lesson_tr_b1_06": 3,
+    "lesson_tr_b2_01": 3,
+    "lesson_tr_b2_02": 1,
+    "lesson_tr_b2_03": 4,
+    "lesson_tr_b2_04": 6,
+    "lesson_tr_b2_05": 5,
+    "lesson_tr_b2_06": 10
+  },
+  "totalFindingsFixed": 58,
+  "findings": [
+    {
+      "lessonId": "lesson_tr_b1_01",
+      "file": "m03_b1.json",
+      "field": "carousel[1].pronunciation",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "[o-kur-KEN · ça-lı-şır-KEN · ço-cuk-KEN]",
+      "after": "[o-KUR-ken · ça-lı-ŞIR-ken · ço-CUK-ken]",
+      "reason": "Turkish enclitic '-ken' is strictly unstressed (vurgusuz ek); stress falls on the syllable immediately preceding '-ken'."
+    },
+    {
+      "lessonId": "lesson_tr_b1_01",
+      "file": "m03_b1.json",
+      "field": "carousel[1].uzExplanation",
+      "severity": "major",
+      "category": "pedagogy",
+      "before": "O‘zbek tilida «o‘qiyotganimda / bolaligimda» shakli unliga qarab o‘zgaradi, shuning uchun ko‘pchilik turkchada «okurkan, çalışırkan» deb xato qiladi! «-ken» unli uyg‘unligiga bo‘ysunmaydigan o‘zgarmas qo‘shimchadir!",
+      "after": "O‘zbek tilidagi «o‘qirkan / ishlarkan» (-kan) ta’siri va turkcha 2-yo‘nalishli unli uyg‘unligini haddan tashqari qo‘llash sababli ko‘pchilik «okurkan, çalışırkan» deb xato qiladi! Aslida «-ken» unli uyg‘unligiga bo‘ysunmaydigan o‘zgarmas qo‘shimchadir!",
+      "reason": "Standard Uzbek does not have vowel harmony on 'o‘qiyotganimda / bolaligimda'; the L1 transfer error ('okurkan, çalışırkan') stems from Uzbek '-kan' ('o‘qirkan / ishlarkan') plus overgeneralization of Turkish 2-way vowel harmony."
+    },
+    {
+      "lessonId": "lesson_tr_b1_01",
+      "file": "m03_b1.json",
+      "field": "masteryQuestions[0].options[2]",
+      "severity": "major",
+      "category": "grammar",
+      "before": "Eve vararken beni ara!",
+      "after": "Eve varırken beni ara!",
+      "reason": "'varmak' is one of the 13 Turkish monosyllabic aorist exceptions taking '-ır' ('varır', never 'varar'), so with '-ken' the valid Turkish form is 'varırken'."
+    },
+    {
+      "lessonId": "lesson_tr_b1_01",
+      "file": "m03_b1.json",
+      "field": "masteryQuestions[0].explanations[2]",
+      "severity": "major",
+      "category": "grammar",
+      "before": "«vararken» = yetib borayotganda (jarayon paytida).",
+      "after": "«varırken» = yetib borayotganda (jarayon paytida; «yetib borgach» emas).",
+      "reason": "Aligned option explanation with the grammatical Turkish form 'varırken' instead of validating non-existent 'vararken'."
+    },
+    {
+      "lessonId": "lesson_tr_b1_01",
+      "file": "m03_b1.json",
+      "field": "masteryQuestions[1].text",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "Qaysi gapda «-(y)ip» qo‘shimchasi noto‘g‘ri emas, balki eng tabiiy qo‘llangan?",
+      "after": "Qaysi gapda «-(y)ip» qo‘shimchasi to‘g‘ri va tabiiy qo‘llangan?",
+      "reason": "Simplified awkward Uzbek double-negative wording ('noto‘g‘ri emas, balki eng tabiiy') to clear standard Uzbek."
+    },
+    {
+      "lessonId": "lesson_tr_b1_02",
+      "file": "m03_b1.json",
+      "field": "carousel[0].pronunciation",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "[bit-ir-me-li-YİZ · geç kal-ma-ma-LI-sın]",
+      "after": "[bi-tir-me-Lİ-yiz · geç KAL-ma-ma-lı-sın]",
+      "reason": "Corrected Turkish CV syllabification ('bi-tir', not 'bit-ir') and word stress (personal clitic '-yiz' is unstressed; negative '-ma-' is pre-stressing)."
+    },
+    {
+      "lessonId": "lesson_tr_b1_02",
+      "file": "m03_b1.json",
+      "field": "carousel[2].pronunciation",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "[yar-DIM e-de-YİM · iç-e-LİM mi]",
+      "after": "[yar-DIM e-de-YİM · i-çe-LİM mi]",
+      "reason": "Corrected Turkish syllabification ('i-çe-LİM', not 'iç-e-LİM')."
+    },
+    {
+      "lessonId": "lesson_tr_b1_02",
+      "file": "m03_b1.json",
+      "field": "grammarLab.challengePromptUz",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "«Keling, sunumni ertaga emas, bugun tayyorlaylik!» («hazırlamak», istek kipi, biz):",
+      "after": "«Keling, taqdimotni ertaga emas, bugun tayyorlaylik!» («hazırlamak», istek kipi, biz):",
+      "reason": "Replaced untranslated Turkish 'sunumni' inside Uzbek prompt with standard Uzbek 'taqdimotni'."
+    },
+    {
+      "lessonId": "lesson_tr_b1_02",
+      "file": "m03_b1.json",
+      "field": "speaking.pronunciationGuide",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "[ra-po-RU ya-rı-NA bı-rak-ma-ma-lı-YIZ · kon-TROL e-de-LİM · ha-zır-la-ya-YIM]",
+      "after": "[ra-po-RU ya-rı-NA bı-RAK-ma-ma-lı-yız · kon-TROL e-de-LİM · ha-zır-la-ya-YIM]",
+      "reason": "Negative suffix '-ma-' is pre-stressing and personal clitic '-yız' is unstressed in Turkish ('bı-RAK-ma-ma-lı-yız')."
+    },
+    {
+      "lessonId": "lesson_tr_b1_02",
+      "file": "m03_b1.json",
+      "field": "reading.passageTr",
+      "severity": "major",
+      "category": "orthography",
+      "before": "Merhaba ekip! Müşteri toplantımız perşembe saat 11:00'e alındı. Bu yüzden yeni bütçe tablosunu çarşamba akşamına kadar kesinlikle bitirmemiz gerekiyor. Teknik ekipten onay almadan fiyatı paylaşmamalıyız. Herkes kendi bölümünü yarın öğlene kadar eklesin, saat 15:00'te kısa bir prova yapalım. Kolay gelsin!",
+      "after": "Merhaba ekip! Müşteri toplantımız perşembe saat 11.00'e alındı. Bu yüzden yeni bütçe tablosunu çarşamba akşamına kadar kesinlikle bitirmemiz gerekiyor. Teknik ekipten onay almadan fiyatı paylaşmamalıyız. Herkes kendi bölümünü yarın öğlene kadar eklesin, saat 15.00'te kısa bir prova yapalım. Kolay gelsin!",
+      "reason": "Per TDK Yazım Kılavuzu, hours and minutes are separated by a dot (.), not a colon (:): '11.00'e' and '15.00'te'."
+    },
+    {
+      "lessonId": "lesson_tr_b1_02",
+      "file": "m03_b1.json",
+      "field": "flashcards[1].exampleUz",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "Avval qahva tanaffusi qilaylik, keyin davom etamiz.",
+      "after": "Avval qahva tanaffusi qilaylik, keyin davom etaylik.",
+      "reason": "Aligned Uzbek translation with optative 'devam edelim' ('davom etaylik') on the '-(y)alım / -(y)elim' flashcard."
+    },
+    {
+      "lessonId": "lesson_tr_b1_03",
+      "file": "m03_b1.json",
+      "field": "carousel[3].wrongUzbekTransfer",
+      "severity": "major",
+      "category": "false_friend",
+      "before": "Bu iki şehir iklim olarak çok fark ediyor mu? (⚠️ odatda farklı)",
+      "after": "Bu telefon o telefondan çok fark ediyor. (❌)",
+      "reason": "In Turkish, 'iklim olarak çok fark ediyor' is actually acceptable in sense 2 of 'fark etmek' ('differ / make a difference'); the genuinely ungrammatical Uzbek calque is ablative '-dan + fark etmek' ('o telefondan çok fark ediyor'), matching uzExplanation."
+    },
+    {
+      "lessonId": "lesson_tr_b1_03",
+      "file": "m03_b1.json",
+      "field": "grammarLab.challengePromptUz",
+      "severity": "major",
+      "category": "pedagogy",
+      "before": "«Agar yetarli vaqtim bo‘lsa, senga albatta yordam beraman» (real shart, olmak, ben):",
+      "after": "«Agar yetarli vaqtim bo‘lsa, senga albatta yordam beraman» (real shart, olmak):",
+      "reason": "The grammatical subject of 'Yeterli vaktim ___' is 3rd-person singular 'vaktim' ('olursa'), not 'ben' ('olursam'); removed misleading 'ben' hint."
+    },
+    {
+      "lessonId": "lesson_tr_b1_03",
+      "file": "m03_b1.json",
+      "field": "speaking.pronunciationGuide",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "[se-NİN ye-rin-DE ol-SAM vaz-geç-mez-DİM · so-rar-SAN]",
+      "after": "[se-NİN ye-rin-DE ol-SAM vaz-GEÇ-mez-dim · so-RAR-san]",
+      "reason": "Past copula '-dim' and conditional copula '-san' after aorist 'sorar-' are unstressed in Turkish ('vaz-GEÇ-mez-dim', 'so-RAR-san')."
+    },
+    {
+      "lessonId": "lesson_tr_b1_03",
+      "file": "m03_b1.json",
+      "field": "flashcards[0].ipa",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "[keş-KE]",
+      "after": "[KEŞ-ke]",
+      "reason": "'Keşke' carries initial-syllable stress in Turkish ('KEŞ-ke'), not final stress."
+    },
+    {
+      "lessonId": "lesson_tr_b1_04",
+      "file": "m03_b1.json",
+      "field": "dialogueLines[0].tr",
+      "severity": "major",
+      "category": "orthography",
+      "before": "İyi akşamlar seyirciler! Son dakika gelişmesiyle karşınızdayız. Marmara bölgesinde yoğun sis nedeniyle vapur seferleri geçici olarak durduruldu.",
+      "after": "İyi akşamlar seyirciler! Son dakika gelişmesiyle karşınızdayız. Marmara Bölgesi'nde yoğun sis nedeniyle vapur seferleri geçici olarak durduruldu.",
+      "reason": "Per TDK Yazım Kılavuzu, official geographic region names are capitalized and separated from inflectional suffixes with an apostrophe: 'Marmara Bölgesi'nde'."
+    },
+    {
+      "lessonId": "lesson_tr_b1_04",
+      "file": "m03_b1.json",
+      "field": "dialogueLines[1].uz",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "Emel, kechki yangiliklarni eshitdingmi? Men naq iskele tomon yurayotgan edim, to‘satdan e’lon berildi: barcha qatnovlar bekor qilinibdi!",
+      "after": "Emel, kechki yangiliklarni eshitdingmi? Men aynan pristan tomon yurayotgan edim, to‘satdan e’lon berildi: barcha qatnovlar bekor qilinibdi!",
+      "reason": "Replaced untranslated Turkish 'iskele' and colloquial 'naq' in Uzbek dialogue line with standard Uzbek 'aynan pristan'."
+    },
+    {
+      "lessonId": "lesson_tr_b1_04",
+      "file": "m03_b1.json",
+      "field": "carousel[2].badgeUz",
+      "severity": "major",
+      "category": "orthography",
+      "before": "Yangiliklar va OAV luğati",
+      "after": "Yangiliklar va OAV lug‘ati",
+      "reason": "Removed stray Turkish letter 'ğ' from Uzbek word; standard Uzbek orthography is 'lug‘ati'."
+    },
+    {
+      "lessonId": "lesson_tr_b1_04",
+      "file": "m03_b1.json",
+      "field": "carousel[2].uzExplanation",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "«son dakika» = so‘nggi daqiqa xabari, «gündem» = kun tartibi, «açıklama» = rasmiy bayonot, «duyuru» = e’lon, «geçici olarak» = vaqtinchalik.",
+      "after": "«son dakika» = so‘nggi daqiqa xabari, «gündem» = kun tartibi, «açıklama» = rasmiy bayonot, «duyuru» = e’lon, «yoğun sis» = quyuq tuman, «geçici olarak» = vaqtinchalik.",
+      "reason": "Added missing 5th gloss ('yoğun sis' = quyuq tuman) so all 6 phrases advertised in the card title and turkishText are explained."
+    },
+    {
+      "lessonId": "lesson_tr_b1_04",
+      "file": "m03_b1.json",
+      "field": "carousel[2].ruExplanation",
+      "severity": "minor",
+      "category": "russian_translation",
+      "before": "«son dakika» — срочная новость, «gündem» — повестка дня, «açıklama» — заявление, «duyuru» — объявление, «geçici olarak» — временно.",
+      "after": "«son dakika» — срочная новость, «gündem» — повестка дня, «açıklama» — заявление, «duyuru» — объявление, «yoğun sis» — густой туман, «geçici olarak» — временно.",
+      "reason": "Added missing 5th Russian gloss ('yoğun sis' — густой туман) to match all 6 phrases in the card."
+    },
+    {
+      "lessonId": "lesson_tr_b1_04",
+      "file": "m03_b1.json",
+      "field": "speaking.pronunciationGuide",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "[ha-ber-le-Rİ duy-DUN mu · ya-a-cak-MIŞ · er-te-le-ni-yor-MUŞ]",
+      "after": "[ha-ber-le-ri-Nİ duy-DUN mu · ya-a-CAK-mış · er-te-le-Nİ-yor-muş]",
+      "reason": "Restored missing accusative syllable '-ni' to match targetPhrase ('haberlerini'), and corrected Turkish stress before unstressed evidential copula '-mış/-muş' and pre-stressing '-yor'."
+    },
+    {
+      "lessonId": "lesson_tr_b1_04",
+      "file": "m03_b1.json",
+      "field": "flashcards[3].ipa",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "[-a-cak-MIŞ]",
+      "after": "[-a-CAK-mış]",
+      "reason": "Evidential copula clitic '-mış' ('imiş') is unstressed in Turkish; stress falls on '-CAK'."
+    },
+    {
+      "lessonId": "lesson_tr_b1_05",
+      "file": "m03_b1.json",
+      "field": "grammarLab.challengePromptUz",
+      "severity": "critical",
+      "category": "answer_key",
+      "before": "«Vaqtimiz yo‘qligi (bo‘lmagani) uchun uchrashuvni ertaga ko‘chirdik» (olmak, bo‘lishsiz, biz):",
+      "after": "«Vaqtimiz yo‘qligi (bo‘lmagani) uchun uchrashuvni ertaga ko‘chirdik» (olmak, bo‘lishsiz):",
+      "reason": "The prompt explicitly hinted 'biz', directly contradicting the correct answer 'olmadığı' (3rd-person singular agreeing with 'vaktimiz') and misleading learners into selecting wrong distractor 'olmadığımız'."
+    },
+    {
+      "lessonId": "lesson_tr_b1_05",
+      "file": "m03_b1.json",
+      "field": "speaking.pronunciationGuide",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "[kay-bet-me-di-i-MİZ i-ÇİN · oy-SA hib-RİT mo-DEL]",
+      "after": "[kay-bet-me-di-i-MİZ i-ÇİN · OY-sa hib-RİT mo-DEL]",
+      "reason": "'Oysa' carries initial-syllable stress in Turkish ('OY-sa')."
+    },
+    {
+      "lessonId": "lesson_tr_b1_05",
+      "file": "m03_b1.json",
+      "field": "writing.question.explanationRu",
+      "severity": "minor",
+      "category": "russian_translation",
+      "before": "Сначала придаточная причины (Trafik yoğun olduğu için), затем следствие (toplantıya geciktik).",
+      "after": "Сначала придаточная часть причины (Trafik yoğun olduğu için), затем следствие (toplantıya geciktik).",
+      "reason": "Fixed Russian agreement ('придаточная часть причины' instead of ungrammatical bare 'придаточная причины')."
+    },
+    {
+      "lessonId": "lesson_tr_b1_05",
+      "file": "m03_b1.json",
+      "field": "flashcards[1].ipa",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "[oy-SA / hal-bu-Kİ]",
+      "after": "[OY-sa / HAL-bu-ki]",
+      "reason": "Both 'oysa' and 'halbuki' carry initial-syllable stress in Turkish ('OY-sa', 'HAL-bu-ki')."
+    },
+    {
+      "lessonId": "lesson_tr_b1_06",
+      "file": "m03_b1.json",
+      "field": "carousel[0].pronunciation",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "[hat-TA ka-LIN · ba-lı-YO-rum · a-rı-ZA kay-DI]",
+      "after": "[hat-TA ka-LIN · ba-LI-yo-rum · a-rı-ZA kay-DI]",
+      "reason": "Present continuous suffix '-yor' is pre-stressing in Turkish ('ba-LI-yo-rum', not 'ba-lı-YO-rum')."
+    },
+    {
+      "lessonId": "lesson_tr_b1_06",
+      "file": "m03_b1.json",
+      "field": "grammarLab.challengePromptUz",
+      "severity": "major",
+      "category": "pedagogy",
+      "before": "«Men bu uyning internetini mutaxassisga tuzattirmoqchiman (ta’mirlatmoqchiman)» (yaptırmak — yapmak + -tır):",
+      "after": "«Ertaga texnik servisga modemni tuzattirmoqchiman» («yapmak» fe’lining orttirma shaklini tanlang):",
+      "reason": "Removed verbatim answer spoiler ('yaptırmak') from the challenge prompt (anti-spoiler gate) and aligned Uzbek sentence with challengeStem ('Yarın teknik servise modemi ___ istiyorum.')."
+    },
+    {
+      "lessonId": "lesson_tr_b1_06",
+      "file": "m03_b1.json",
+      "field": "uzbekTrap.question.textRu",
+      "severity": "minor",
+      "category": "russian_translation",
+      "before": "Исправьте ошибку ложного друга «arıza/dilekçe» в фразе «Я написал заявление в банк на новую карту»:",
+      "after": "Исправьте ошибку ложного друга «arıza/dilekçe» во фразе «Я написал заявление в банк на новую карту»:",
+      "reason": "Corrected Russian preposition before consonant cluster 'фр-' ('во фразе', not 'в фразе')."
+    },
+    {
+      "lessonId": "lesson_tr_b2_01",
+      "file": "m04_b2.json",
+      "field": "carousel[2].pronunciation",
+      "severity": "minor",
+      "category": "grammar",
+      "before": "-dık/-dik/-duk/-dük + ım/ın/ı/ımız/ınız/ları → k → ğ!",
+      "after": "-dık/-dik/-duk/-dük + ım/ın/ı/ımız/ınız → k → ğ! (-ları: -dıkları, k saqlanadi)",
+      "reason": "Consonant softening k → ğ occurs only before vowel-initial possessive suffixes, not before consonant-initial '-ları' ('okudukları', never 'okuduğları')."
+    },
+    {
+      "lessonId": "lesson_tr_b2_01",
+      "file": "m04_b2.json",
+      "field": "carousel[4].naturalTurkish",
+      "severity": "minor",
+      "category": "naturalness",
+      "before": "Bu terim hangi anlama gelir? / Makale bu konuyu anlatıyor. (✅)",
+      "after": "Bu terim ne anlama gelir? / Makale bu konuyu anlatıyor. (✅)",
+      "reason": "'ne anlama gelir?' is the standard idiomatic Turkish phrasing (consistent with masteryQuestions[2])."
+    },
+    {
+      "lessonId": "lesson_tr_b2_01",
+      "file": "m04_b2.json",
+      "field": "reading.question.explanations[0]",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "Ertalabki sessiyada akademisyenler tajriba almashadi, ma’ruza yozilmaydi.",
+      "after": "Ertalabki sessiyada olimlar tajriba almashadi, ma’ruza yozilmaydi.",
+      "reason": "Replaced untranslated Turkish noun 'akademisyenler' inside Uzbek explanation with standard Uzbek 'olimlar'."
+    },
+    {
+      "lessonId": "lesson_tr_b2_02",
+      "file": "m04_b2.json",
+      "field": "carousel[3].title",
+      "severity": "minor",
+      "category": "orthography",
+      "before": "Egasiz majhul (İmpersonal Passive) — o‘zbekchada kam, turkchada keng!",
+      "after": "Egasiz majhul (Impersonal Passive) — o‘zbekchada kam, turkchada keng!",
+      "reason": "Removed stray Turkish dotted capital 'İ' in English grammatical term 'Impersonal Passive'."
+    },
+    {
+      "lessonId": "lesson_tr_b2_03",
+      "file": "m04_b2.json",
+      "field": "speaking.pronunciationGuide",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "[söz-leş-me-Yİ hu-KUK e-ki-bi-NE in-ce-let-TİK · ha-zır-la-tı-YO-ruz]",
+      "after": "[söz-leş-me-Yİ hu-KUK e-ki-bi-NE in-ce-let-TİK · ha-zır-la-TI-yo-ruz]",
+      "reason": "Present continuous suffix '-yor' is pre-stressing in Turkish ('ha-zır-la-TI-yo-ruz')."
+    },
+    {
+      "lessonId": "lesson_tr_b2_03",
+      "file": "m04_b2.json",
+      "field": "speaking.tipsRu[0]",
+      "severity": "major",
+      "category": "grammar",
+      "before": "Запомните короткий «-t» у многосложных глаголов на гласную: hazırlatmak, inceletmek, güncellemek → güncellettirmek.",
+      "after": "Запомните короткий «-t» у многосложных глаголов на гласную: hazırlatmak, inceletmek, güncellemek → güncelletmek.",
+      "reason": "The single short '-t' causative of 'güncellemek' is 'güncelletmek'; 'güncellettirmek' is a double causative (-t + -tir) contradicting the rule being illustrated."
+    },
+    {
+      "lessonId": "lesson_tr_b2_03",
+      "file": "m04_b2.json",
+      "field": "flashcards[3].exampleUz",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "Oilasi yillardan beri Kadıköy'da kichik kitob do‘koni yurgizadi.",
+      "after": "Oilasi yillardan beri Kadikoyda kichik kitob do‘koni yurgizadi.",
+      "reason": "Standardized Uzbek orthography without Turkish letters ('ı/ö') or Turkish proper-noun apostrophe (matching 'Istanbulda', 'Anqarada', 'Izmirda')."
+    },
+    {
+      "lessonId": "lesson_tr_b2_03",
+      "file": "m04_b2.json",
+      "field": "masteryQuestions[2].explanations[2]",
+      "severity": "minor",
+      "category": "grammar",
+      "before": "«bekletmek» o‘timsiz fe’ldan yasalgani uchun tushum kelishigi («müşteriyi») talab qiladi.",
+      "after": "«bekletmek» («kimni kuttirmoq?») tushum kelishigini («müşteriyi») talab qiladi, jo‘nalish kelishigini («müşteriye») emas.",
+      "reason": "'beklemek' is not strictly intransitive (cf. 'otobüsü bekliyorum', 'seni bekliyorum'); clarified directly that 'bekletmek' governs accusative ('müşteriyi')."
+    },
+    {
+      "lessonId": "lesson_tr_b2_04",
+      "file": "m04_b2.json",
+      "field": "dialogueLines[4].tr",
+      "severity": "major",
+      "category": "naturalness",
+      "before": "Dil sınavının çevrim içi yapılıp yapılmayacağını sordun mu?",
+      "after": "Dil sınavının çevrim içi yapılıp yapılmayacağını sordunuz mu?",
+      "reason": "Emel addresses Ahmet formally with 'Siz' ('yaptığınız') in line 0 of the radio-interview dialogue, so line 4 should keep 'Siz' ('sordunuz mu?') instead of switching inconsistently to 'sen'."
+    },
+    {
+      "lessonId": "lesson_tr_b2_04",
+      "file": "m04_b2.json",
+      "field": "dialogueLines[4].uz",
+      "severity": "major",
+      "category": "uzbek_translation",
+      "before": "Til imtihoni onlayn o‘tkazilishi yoki o‘tkazilmasligini so‘radingmi?",
+      "after": "Til imtihoni onlayn o‘tkazilishi yoki o‘tkazilmasligini so‘radingizmi?",
+      "reason": "Aligned Uzbek formality ('so‘radingizmi?') with line 0 ('intervyuingiz') and updated Turkish line 4 ('sordunuz mu?')."
+    },
+    {
+      "lessonId": "lesson_tr_b2_04",
+      "file": "m04_b2.json",
+      "field": "dialogueLines[4].ru",
+      "severity": "major",
+      "category": "russian_translation",
+      "before": "Ты спросил, будет ли языковой экзамен проводиться онлайн или нет?",
+      "after": "Вы спросили, будет ли языковой экзамен проводиться онлайн или нет?",
+      "reason": "Aligned Russian formality ('Вы спросили') with line 0 ('ваше интервью') and updated Turkish line 4 ('sordunuz mu?')."
+    },
+    {
+      "lessonId": "lesson_tr_b2_04",
+      "file": "m04_b2.json",
+      "field": "carousel[2].title",
+      "severity": "critical",
+      "category": "grammar",
+      "before": "Ha/yo‘q savoli: -ıp -madığını / -(y)ıp -(y)amayacağını",
+      "after": "Ha/yo‘q savoli: -(y)ıp -madığını / -(y)ıp -mayacağını",
+      "reason": "'-(y)amayacağını' is the negative potential/ability form ('whether one cannot'), not the future negative indirect question suffix ('-mayacağını', e.g. 'yapılıp yapılmayacağını')."
+    },
+    {
+      "lessonId": "lesson_tr_b2_04",
+      "file": "m04_b2.json",
+      "field": "masteryQuestions[0].explanation",
+      "severity": "major",
+      "category": "grammar",
+      "before": "Kelasi zamondagi ha/yo‘q savoli «-(y)ıp + -(y)mayacağını» qolipiga o‘tadi: «ertelenip ertelenmeyeceğini sordu».",
+      "after": "Kelasi zamondagi ha/yo‘q savoli «-(y)ıp + -mayacağını / -meyeceğini» qolipiga o‘tadi: «ertelenip ertelenmeyeceğini sordu».",
+      "reason": "Negative suffix '-ma/-me' begins with consonant 'm' and never takes a leading buffer '-(y)'; corrected suffix notation to '-mayacağını / -meyeceğini'."
+    },
+    {
+      "lessonId": "lesson_tr_b2_04",
+      "file": "m04_b2.json",
+      "field": "masteryQuestions[0].explanationRu",
+      "severity": "major",
+      "category": "grammar",
+      "before": "Общий вопрос в будущем времени переходит в «-(y)ıp + -(y)mayacağını»: «ertelenip ertelenmeyeceğini sordu».",
+      "after": "Общий вопрос в будущем времени переходит в «-(y)ıp + -mayacağını / -meyeceğini»: «ertelenip ertelenmeyeceğini sordu».",
+      "reason": "Fixed impossible leading buffer notation '-(y)mayacağını' to '-mayacağını / -meyeceğini' in Russian explanation."
+    },
+    {
+      "lessonId": "lesson_tr_b2_05",
+      "file": "m04_b2.json",
+      "field": "dialogueLines[3].tr",
+      "severity": "major",
+      "category": "naturalness",
+      "before": "Demek ki şirketler esnekliği korumak istiyor ancak yüz yüze ekip iletişiminin eksikliğini de karşılamak zorunda.",
+      "after": "Demek ki şirketler esnekliği korumak istiyor ancak yüz yüze ekip iletişimi ihtiyacını da karşılamak zorunda.",
+      "reason": "'eksikliğini karşılamak' is a collocation calque from Uzbek/Russian ('tanqisligini qoplash' / 'компенсировать нехватку'); in idiomatic Turkish 'karşılamak' collocates with 'ihtiyaç / talep / gider' ('ihtiyacını karşılamak'), while 'eksiklik' takes 'gidermek'."
+    },
+    {
+      "lessonId": "lesson_tr_b2_05",
+      "file": "m04_b2.json",
+      "field": "dialogueLines[3].uz",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "Demak, kompaniyalar moslashuvchanlikni saqlab qolmoqchi, biroq yuzma-yuz jamoaviy muloqot tanqisligini ham qoplashga majbur.",
+      "after": "Demak, kompaniyalar moslashuvchanlikni saqlab qolmoqchi, biroq yuzma-yuz jamoaviy muloqot ehtiyojini ham qondirishga majbur.",
+      "reason": "Aligned Uzbek translation with updated idiomatic Turkish 'ihtiyacını da karşılamak zorunda'."
+    },
+    {
+      "lessonId": "lesson_tr_b2_05",
+      "file": "m04_b2.json",
+      "field": "dialogueLines[3].ru",
+      "severity": "minor",
+      "category": "russian_translation",
+      "before": "Значит, компании хотят сохранить гибкость, но при этом вынуждены компенсировать нехватку живого командного общения.",
+      "after": "Значит, компании хотят сохранить гибкость, но при этом вынуждены удовлетворять потребность в живом командном общении.",
+      "reason": "Aligned Russian translation with updated idiomatic Turkish 'ihtiyacını da karşılamak zorunda'."
+    },
+    {
+      "lessonId": "lesson_tr_b2_05",
+      "file": "m04_b2.json",
+      "field": "speaking.pronunciationGuide",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "[ve-ri-LER gös-te-ri-YOR ki hib-RİT ça-lış-MA · bu-NA kar-şı-LIK]",
+      "after": "[ve-ri-LER gös-te-Rİ-yor ki hib-RİT ça-lış-MA · bu-NA kar-şı-LIK]",
+      "reason": "Present continuous suffix '-yor' is pre-stressing in Turkish ('gös-te-Rİ-yor')."
+    },
+    {
+      "lessonId": "lesson_tr_b2_05",
+      "file": "m04_b2.json",
+      "field": "reading.passageTr",
+      "severity": "major",
+      "category": "orthography",
+      "before": "Türkiye Yayıncılar Araştırma Merkezi'nin 2019–2025 verileri, genç yetişkinlerin okuma alışkanlıklarında belirgin bir dönüşüm yaşandığını ortaya koymaktadır. Basılı kitap okuma oranı altı yılda %64'ten %51'e gerilemiştir. Buna karşılık sesli kitap dinleme oranı %8'den %27'ye yükselerek en hızlı artışı göstermiştir. Öte yandan, uzun akademik makalelerde okurların %70'i hâlâ basılı ya da not alınabilen PDF formatını tercih etmektedir.",
+      "after": "Türkiye Yayıncılar Araştırma Merkezinin 2019–2025 verileri, genç yetişkinlerin okuma alışkanlıklarında belirgin bir dönüşüm yaşandığını ortaya koymaktadır. Basılı kitap okuma oranı altı yılda %64'ten %51'e gerilemiştir. Buna karşılık sesli kitap dinleme oranı %8'den %27'ye yükselerek en hızlı artışı göstermiştir. Öte yandan, uzun akademik makalelerde okurların %70'i hâlâ basılı ya da not alınabilen PDF formatını tercih etmektedir.",
+      "reason": "Per TDK Yazım Kılavuzu, inflectional suffixes attached to spelled-out institution/organization names are not separated with an apostrophe ('Türkiye Yayıncılar Araştırma Merkezinin')."
+    },
+    {
+      "lessonId": "lesson_tr_b2_06",
+      "file": "m04_b2.json",
+      "field": "dialogueLines[2].tr",
+      "severity": "critical",
+      "category": "grammar",
+      "before": "Kurum üst makama hitap edildiği için mutlaka «Gereğinin yapılmasını saygılarımla arz ederim» yazmalısınız. «Rica ederim» üst makamdan alt makama kullanılır.",
+      "after": "Üst makama hitap edildiği için mutlaka «Gereğinin yapılmasını saygılarımla arz ederim» yazmalısınız. «Rica ederim» üst makamdan alt makama kullanılır.",
+      "reason": "Removed stray ungrammatical leading noun 'Kurum' colliding directly with 'üst makama', restoring grammatical Turkish matching UZ/RU translations."
+    },
+    {
+      "lessonId": "lesson_tr_b2_06",
+      "file": "m04_b2.json",
+      "field": "dialogueLines[3].tr",
+      "severity": "major",
+      "category": "orthography",
+      "before": "Çok değerli bir bilgi, teşekkür ederim! Özgeçmişimi ve niyet mektubumu da kurumsal e-postanın ekinde göndereceğim.",
+      "after": "Çok değerli bir bilgi, teşekkür ederim! Öz geçmişimi ve niyet mektubumu da kurumsal e-postanın ekinde göndereceğim.",
+      "reason": "Per TDK Yazım Kılavuzu, 'öz geçmiş' is written as two separate words ('Öz geçmişimi')."
+    },
+    {
+      "lessonId": "lesson_tr_b2_06",
+      "file": "m04_b2.json",
+      "field": "dialogueLines[3].uz",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "Juda qimmatli ma’lumot, rahmat! Rezyumeyim va motivatsiya xatimni ham korporativ e-postaga ilova qilib yuboraman.",
+      "after": "Juda qimmatli ma’lumot, rahmat! Rezyumem va motivatsiya xatimni ham korporativ e-postaga ilova qilib yuboraman.",
+      "reason": "Corrected Uzbek 1st-person possessive after vowel-final 'rezyume' to standard 'Rezyumem'."
+    },
+    {
+      "lessonId": "lesson_tr_b2_06",
+      "file": "m04_b2.json",
+      "field": "carousel[2].uzExplanation",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "Turk rasmiy yozishmalarida «arz etmek» quyi bosqichdan yuqori makomga hurmat bilan murojaat qilish, «rica etmek» esa rahbarning topshiriq berishidir. Talaba dekanatga «rica ederim» deb yozsa, odobsiz ko‘rinadi!",
+      "after": "Turk rasmiy yozishmalarida «arz etmek» quyi bosqichdan yuqori maqomga hurmat bilan murojaat qilish, «rica etmek» esa rahbarning topshiriq berishidir. Talaba dekanatga «rica ederim» deb yozsa, odobsiz ko‘rinadi!",
+      "reason": "Corrected Turkish-influenced 'makomga' to standard Uzbek orthography 'maqomga'."
+    },
+    {
+      "lessonId": "lesson_tr_b2_06",
+      "file": "m04_b2.json",
+      "field": "speaking.pronunciationGuide",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "[sa-YIN yet-ki-li-LER · ek-TE bil-gi-le-ri-ni-ZE su-nu-YOR · arz e-di-YO-ruz]",
+      "after": "[sa-YIN yet-ki-li-LER · ek-TE bil-gi-le-ri-ni-ZE su-NU-yor · arz e-Dİ-yo-ruz]",
+      "reason": "Present continuous suffix '-yor' is pre-stressing in Turkish ('su-NU-yor', 'e-Dİ-yo-ruz')."
+    },
+    {
+      "lessonId": "lesson_tr_b2_06",
+      "file": "m04_b2.json",
+      "field": "writing.question.sampleResponse",
+      "severity": "major",
+      "category": "orthography",
+      "before": "Konu: 2026 Yaz Dönemi Yazılım Geliştirme Stajı Başvurusu\n\nSayın İnsan Kaynakları Yetkilisi,\n\nİstanbul Teknik Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Kurumunuzun yapay zekâ ve eğitim teknolojileri alanındaki yenilikçi projelerini yakından takip etmekte ve 2026 yaz döneminde şirketinizde zorunlu mesleki stajımı gerçekleştirmek istemekteyim.\n\nÜniversite bünyesinde yürüttüğüm web ve mobil uygulama projeleri sayesinde ekip çalışması ile çevik yazılım süreçlerinde deneyim kazandım. Güncel özgeçmişimi, transkriptimi ve niyet mektubumu ekte bilgilerinize sunuyorum.\n\nBaşvurumun değerlendirilmesi hususunda gereğinin yapılmasını saygılarımla arz eder, iyi çalışmalar dilerim.\n\nSardor Karimov",
+      "after": "Konu: 2026 Yaz Dönemi Yazılım Geliştirme Stajı Başvurusu\n\nSayın İnsan Kaynakları Yetkilisi,\n\nİstanbul Teknik Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Kurumunuzun yapay zekâ ve eğitim teknolojileri alanındaki yenilikçi projelerini yakından takip etmekte ve 2026 yaz döneminde şirketinizde zorunlu mesleki stajımı gerçekleştirmek istemekteyim.\n\nÜniversite bünyesinde yürüttüğüm web ve mobil uygulama projeleri sayesinde ekip çalışması ile çevik yazılım süreçlerinde deneyim kazandım. Güncel öz geçmişimi, transkriptimi ve niyet mektubumu ekte bilgilerinize sunuyorum.\n\nBaşvurumun değerlendirilmesi hususunda gereğinin yapılmasını saygılarımla arz eder, iyi çalışmalar dilerim.\n\nSardor Karimov",
+      "reason": "Per TDK Yazım Kılavuzu, 'öz geçmiş' is written separately ('öz geçmişimi')."
+    },
+    {
+      "lessonId": "lesson_tr_b2_06",
+      "file": "m04_b2.json",
+      "field": "reinforcement.options[0]",
+      "severity": "major",
+      "category": "orthography",
+      "before": "özgeçmiş ve niyet mektubu",
+      "after": "öz geçmiş ve niyet mektubu",
+      "reason": "Per TDK Yazım Kılavuzu, 'öz geçmiş' is written as two separate words."
+    },
+    {
+      "lessonId": "lesson_tr_b2_06",
+      "file": "m04_b2.json",
+      "field": "reinforcement.explanation",
+      "severity": "minor",
+      "category": "orthography",
+      "before": "Rezyume = «özgeçmiş» (CV), motivatsiya xati = «niyet mektubu».",
+      "after": "Rezyume = «öz geçmiş» (CV), motivatsiya xati = «niyet mektubu».",
+      "reason": "Aligned Uzbek explanation with TDK spelling 'öz geçmiş'."
+    },
+    {
+      "lessonId": "lesson_tr_b2_06",
+      "file": "m04_b2.json",
+      "field": "reinforcement.explanationRu",
+      "severity": "minor",
+      "category": "orthography",
+      "before": "Резюме — «özgeçmiş», мотивационное письмо — «niyet mektubu».",
+      "after": "Резюме — «öz geçmiş», мотивационное письмо — «niyet mektubu».",
+      "reason": "Aligned Russian explanation with TDK spelling 'öz geçmiş'."
+    },
+    {
+      "lessonId": "lesson_tr_b2_06",
+      "file": "m04_b2.json",
+      "field": "reinforcement.explanations[0]",
+      "severity": "minor",
+      "category": "orthography",
+      "before": "To‘g‘ri! «özgeçmiş» va «niyet mektubu» — ish va stipendiya arizasining asosiy hujjatlari.",
+      "after": "To‘g‘ri! «öz geçmiş» va «niyet mektubu» — ish va stipendiya arizasining asosiy hujjatlari.",
+      "reason": "Aligned per-option explanation with TDK spelling 'öz geçmiş'."
+    }
+  ],
+  "notesForHumanExperts": [
+    "Audio regeneration recommended for 3 B2 dialogue tracks where spoken Turkish text was fixed: audio_tr_b2_04 (sordun mu -> sordunuz mu for Siz register consistency), audio_tr_b2_05 (eksikliğini -> ihtiyacını for idiomatic collocation with karşılamak), and audio_tr_b2_06 (removed stray ungrammatical 'Kurum' in dialogueLines[2].tr). Orthographic-only edits in audio_tr_b1_04 ('Marmara Bölgesi'nde') and audio_tr_b2_06 ('Öz geçmişimi') do not alter spoken pronunciation.",
+    "Register nuance verified across B1-06 vs B2-06: 'rica ederim' in B1-06 (resident/customer emails to Site Yönetimi or an internet provider) is idiomatic and polite in Turkish customer correspondence, while 'arz ederim' in B2-06 is strictly required for formal 'dilekçe' petitions addressed upward to state or academic authorities (e.g., Fakülte Dekanlığına). Human TÖMER reviewers may optionally add a one-line cross-reference in B2-06 noting that everyday customer emails still permit 'rica ederim'.",
+    "All 12 lessons (6 B1 + 6 B2) preserve 100% of original lesson/question/flashcard/audio/visual/video IDs and reviewStatus='published'. All 84 quiz/lab/writing/mastery/reinforcement items were verified for unambiguous single-correct keys and aligned UZ/RU feedback."
+  ]
+}

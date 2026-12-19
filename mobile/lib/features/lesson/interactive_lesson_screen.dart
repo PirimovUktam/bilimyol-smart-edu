@@ -15,6 +15,7 @@ import '../../core/widgets/app_button.dart';
 import '../../core/widgets/app_card.dart';
 import '../../core/widgets/friendly_error_state.dart';
 import '../../data/services/i_ai_tutor_service.dart';
+import '../../domain/assessment/tys_scoring.dart';
 import '../../domain/entities/course.dart';
 import '../../domain/entities/lesson.dart';
 import '../../domain/entities/question.dart';
@@ -516,6 +517,32 @@ class _InteractiveLessonScreenState
                           ),
                           const SizedBox(height: 6),
                         ],
+                        if (lesson.courseId == 'course_turkish_01') ...[
+                          Wrap(
+                            spacing: 6,
+                            runSpacing: 6,
+                            crossAxisAlignment: WrapCrossAlignment.center,
+                            children: [
+                              if (lesson.cefrLevel != null &&
+                                  lesson.cefrLevel!.trim().isNotEmpty)
+                                AppBadge(
+                                  text: 'CEFR ${lesson.cefrLevel!}',
+                                  variant: AppBadgeVariant.blue,
+                                ),
+                              if (lesson.skillDomain != null &&
+                                  lesson.skillDomain!.trim().isNotEmpty)
+                                TurkishDomainPill(
+                                  domain: lesson.skillDomain!,
+                                  isRu: isRu,
+                                ),
+                              TurkishEditorialBadgeWidget(
+                                editorial: lesson.turkishEditorial,
+                                isRu: isRu,
+                              ),
+                            ],
+                          ),
+                          const SizedBox(height: 10),
+                        ],
                         Text(
                           currentStep.localizedTitle(lang),
                           style: AppTypography.ui(
@@ -806,6 +833,16 @@ class _InteractiveLessonScreenState
                         ],
                         if (currentStep.interactiveQuestion == null &&
                             currentStepIndex == totalSteps - 1 &&
+                            lesson.courseId == 'course_turkish_01') ...[
+                          _buildTurkishFinalSummaryCard(
+                            lesson,
+                            lessonState,
+                            isRu,
+                          ),
+                          const SizedBox(height: 16),
+                        ],
+                        if (currentStep.interactiveQuestion == null &&
+                            currentStepIndex == totalSteps - 1 &&
                             lesson.courseId == 'course_physics_01') ...[
                           _buildPhysicsErrorAnalysisCard(
                             lesson,
@@ -849,10 +886,13 @@ class _InteractiveLessonScreenState
                           lessonState.answerResult != null &&
                           ((q.isSelfAssessed &&
                                   lessonState.answerResult!.isCorrect) ||
+                              (!q.isSelfAssessed &&
+                                  lesson.id == 'lesson_tr_tys_99') ||
                               (lesson.requiresMastery &&
                                   lesson.alternateExercise == null));
                       final wrongRevealNonMastery =
                           !lesson.requiresMastery &&
+                          lesson.id != 'lesson_tr_tys_99' &&
                           lessonState.answerResult != null &&
                           !lessonState.answerResult!.isCorrect;
                       final quizCtaDisabled =
@@ -1230,43 +1270,113 @@ class _InteractiveLessonScreenState
             ),
             const SizedBox(height: 10),
           ] else if (question.isSelfAssessed) ...[
-            TextField(
-              key: const Key('self_assessed_text_input'),
-              controller: _textController,
-              enabled: !lessonState.isSubmittingAnswer,
-              maxLines: 3,
-              textInputAction: TextInputAction.newline,
-              style: AppTypography.ui(
-                fontSize: 14.5,
-                fontWeight: FontWeight.w600,
-                color: c.ink,
-              ),
-              decoration: InputDecoration(
-                hintText: question.mode == QuestionMode.speakingPrompt
-                    ? (isRu
-                          ? 'Запишите краткие тезисы устного ответа на английском...'
-                          : 'Oğzaki javobingiz matnini ingliz tilida yozing...')
-                    : (isRu
-                          ? 'Напишите ваш короткий текст на английском...'
-                          : 'Qisqa matningizni ingliz tilida yozing...'),
-                hintStyle: AppTypography.ui(fontSize: 13, color: c.slatefine),
-                filled: true,
-                fillColor: c.subtle,
-                contentPadding: const EdgeInsets.all(14),
-                border: OutlineInputBorder(
-                  borderRadius: BorderRadius.circular(14),
-                  borderSide: BorderSide(color: c.slatefine),
-                ),
-                enabledBorder: OutlineInputBorder(
-                  borderRadius: BorderRadius.circular(14),
-                  borderSide: BorderSide(color: c.slatefine),
-                ),
-                focusedBorder: OutlineInputBorder(
-                  borderRadius: BorderRadius.circular(14),
-                  borderSide: BorderSide(color: c.brand, width: 1.8),
-                ),
-              ),
-              onChanged: notifier.setTextAnswer,
+            Builder(
+              builder: (context) {
+                final liveWords = countWords(lessonState.textAnswer);
+                final minW = question.minWords ?? 0;
+                final meetsMin = minW == 0 || liveWords >= minW;
+                final isTr = question.courseId == 'course_turkish_01';
+                return Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    Wrap(
+                      spacing: 8,
+                      runSpacing: 6,
+                      alignment: WrapAlignment.spaceBetween,
+                      crossAxisAlignment: WrapCrossAlignment.center,
+                      children: [
+                        Text(
+                          isRu ? 'Ваш ответ:' : 'Sizning javobingiz:',
+                          style: AppTypography.ui(
+                            fontSize: 12.5,
+                            fontWeight: FontWeight.w700,
+                            color: c.ink,
+                          ),
+                        ),
+                        Container(
+                          key: const Key('self_assessed_word_count'),
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: 8,
+                            vertical: 3,
+                          ),
+                          decoration: BoxDecoration(
+                            color: minW > 0
+                                ? (meetsMin ? c.successSoft : c.warningSoft)
+                                : c.subtle,
+                            borderRadius: BorderRadius.circular(999),
+                            border: Border.all(
+                              color: minW > 0
+                                  ? (meetsMin ? c.success : c.warning)
+                                      .withValues(alpha: 0.45)
+                                  : c.hairline,
+                            ),
+                          ),
+                          child: Text(
+                            '${isRu ? '$liveWords слов' : '$liveWords so‘z'}${minW > 0 ? (isRu ? ' · мин. $minW' : ' · kamida $minW so‘z') : ''}',
+                            style: AppTypography.mono(
+                              fontSize: 11.5,
+                              fontWeight: FontWeight.w700,
+                              color: minW > 0
+                                  ? (meetsMin ? c.successText : c.ink)
+                                  : c.slatefine,
+                            ),
+                          ),
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 8),
+                    TextField(
+                      key: const Key('self_assessed_text_input'),
+                      controller: _textController,
+                      enabled: !lessonState.isSubmittingAnswer,
+                      maxLines: minW >= 125 ? 7 : 3,
+                      textInputAction: TextInputAction.newline,
+                      style: AppTypography.ui(
+                        fontSize: 14.5,
+                        fontWeight: FontWeight.w600,
+                        color: c.ink,
+                      ),
+                      decoration: InputDecoration(
+                        hintText: question.mode == QuestionMode.speakingPrompt
+                            ? (isTr
+                                  ? (isRu
+                                        ? 'Запишите ваш устный ответ по-турецки…'
+                                        : 'Og‘zaki javobingiz matnini turk tilida yozing…')
+                                  : (isRu
+                                        ? 'Запишите краткие тезисы устного ответа на английском...'
+                                        : 'Oğzaki javobingiz matnini ingliz tilida yozing...'))
+                            : (isTr
+                                  ? (isRu
+                                        ? 'Напишите ваш текст по-турецки…'
+                                        : 'Matningizni turk tilida yozing…')
+                                  : (isRu
+                                        ? 'Напишите ваш короткий текст на английском...'
+                                        : 'Qisqa matningizni ingliz tilida yozing...')),
+                        hintStyle: AppTypography.ui(
+                          fontSize: 13,
+                          color: c.slatefine,
+                        ),
+                        filled: true,
+                        fillColor: c.subtle,
+                        contentPadding: const EdgeInsets.all(14),
+                        border: OutlineInputBorder(
+                          borderRadius: BorderRadius.circular(14),
+                          borderSide: BorderSide(color: c.slatefine),
+                        ),
+                        enabledBorder: OutlineInputBorder(
+                          borderRadius: BorderRadius.circular(14),
+                          borderSide: BorderSide(color: c.slatefine),
+                        ),
+                        focusedBorder: OutlineInputBorder(
+                          borderRadius: BorderRadius.circular(14),
+                          borderSide: BorderSide(color: c.brand, width: 1.8),
+                        ),
+                      ),
+                      onChanged: notifier.setTextAnswer,
+                    ),
+                  ],
+                );
+              },
             ),
             if (result != null) ...[
               const SizedBox(height: 14),
@@ -2299,6 +2409,124 @@ class _InteractiveLessonScreenState
         ),
       );
     context.go('/roadmap');
+  }
+
+  Widget _buildTurkishFinalSummaryCard(
+    Lesson lesson,
+    LessonSessionState lessonState,
+    bool isRu,
+  ) {
+    final notifier = ref.read(lessonSessionNotifierProvider.notifier);
+    final passedIds = notifier.passedQuestionIds;
+    final questions = lesson.steps
+        .map((step) => step.interactiveQuestion)
+        .whereType<Question>()
+        .toList(growable: false);
+
+    if (lesson.id == 'lesson_tr_tys_99') {
+      final readingQs = questions
+          .where((q) => q.skillDomain == 'reading')
+          .toList(growable: false);
+      final listeningQs = questions
+          .where((q) => q.skillDomain == 'listening')
+          .toList(growable: false);
+      final writingQs = questions
+          .where((q) => q.skillDomain == 'writing')
+          .toList(growable: false);
+      final speakingQs = questions
+          .where((q) => q.skillDomain == 'speaking')
+          .toList(growable: false);
+
+      final readingScore = scoreObjectiveSection(
+        readingQs.where((q) => passedIds.contains(q.id)).length,
+        readingQs.isEmpty ? 40 : readingQs.length,
+      );
+      final listeningScore = scoreObjectiveSection(
+        listeningQs.where((q) => passedIds.contains(q.id)).length,
+        listeningQs.isEmpty ? 30 : listeningQs.length,
+      );
+
+      var writingScore = 0.0;
+      for (var i = 0; i < writingQs.length; i++) {
+        final q = writingQs[i];
+        final snap = lessonState.selfAssessmentByQuestionId[q.id];
+        final maxPts =
+            q.points ??
+            (i == 0
+                ? TysInternalTaskPoints.writingTask1
+                : TysInternalTaskPoints.writingTask2);
+        final minW = q.minWords ?? (i == 0 ? 125 : 200);
+        writingScore += scoreSelfAssessedTask(
+          points: maxPts,
+          words: snap?.words ?? 0,
+          minWords: minW,
+          checked: snap?.checked ?? 0,
+          totalCriteria: (snap != null && snap.total > 0)
+              ? snap.total
+              : (q.rubricCriteria.isEmpty ? 1 : q.rubricCriteria.length),
+        );
+      }
+
+      var speakingScore = 0.0;
+      for (var i = 0; i < speakingQs.length; i++) {
+        final q = speakingQs[i];
+        final snap = lessonState.selfAssessmentByQuestionId[q.id];
+        final maxPts =
+            q.points ??
+            (i == 0
+                ? TysInternalTaskPoints.speakingIndependent
+                : TysInternalTaskPoints.speakingInteractiveEach);
+        speakingScore += scoreSelfAssessedTask(
+          points: maxPts,
+          words: snap?.words ?? 0,
+          minWords: q.minWords ?? 1,
+          checked: snap?.checked ?? 0,
+          totalCriteria: (snap != null && snap.total > 0)
+              ? snap.total
+              : (q.rubricCriteria.isEmpty ? 1 : q.rubricCriteria.length),
+        );
+      }
+
+      final result = computeTysResult(
+        TysSectionScores(
+          reading: readingScore,
+          listening: listeningScore,
+          writing: writingScore,
+          speaking: speakingScore,
+        ),
+      );
+      return TurkishTysResultCardWidget(result: result, isRu: isRu);
+    }
+
+    if (!lesson.id.endsWith('_99')) {
+      return const SizedBox.shrink();
+    }
+
+    final total = questions.length;
+    final passed = questions.where((q) => passedIds.contains(q.id)).length;
+    final domainMap = <String, ({int passed, int total})>{};
+    for (final q in questions) {
+      final d = q.skillDomain ?? 'grammar';
+      final prev = domainMap[d] ?? (passed: 0, total: 0);
+      domainMap[d] = (
+        passed: prev.passed + (passedIds.contains(q.id) ? 1 : 0),
+        total: prev.total + 1,
+      );
+    }
+    return TurkishLevelExitSummaryCardWidget(
+      cefrLevel: lesson.cefrLevel ?? 'A1',
+      correctCount: passed,
+      totalCount: total,
+      domainStats: [
+        for (final entry in domainMap.entries)
+          (
+            domain: entry.key,
+            passed: entry.value.passed,
+            total: entry.value.total,
+          ),
+      ],
+      isRu: isRu,
+    );
   }
 
   String _physicsTierLabel(String tier, bool isRu) {

@@ -1,0 +1,1402 @@
+{
+  "auditor": "ai-linguistic-qa",
+  "version": "turkish-ai-qa-2026-12-19",
+  "filesAudited": [
+    "m01_a1.json",
+    "m02_a2.json"
+  ],
+  "lessonsAudited": [
+    "lesson_tr_a1_01",
+    "lesson_tr_a1_02",
+    "lesson_tr_a1_03",
+    "lesson_tr_a1_04",
+    "lesson_tr_a1_05",
+    "lesson_tr_a1_06",
+    "lesson_tr_a2_01",
+    "lesson_tr_a2_02",
+    "lesson_tr_a2_03",
+    "lesson_tr_a2_04",
+    "lesson_tr_a2_05",
+    "lesson_tr_a2_06"
+  ],
+  "findingsFixedByLesson": {
+    "lesson_tr_a1_01": 20,
+    "lesson_tr_a1_02": 14,
+    "lesson_tr_a1_03": 8,
+    "lesson_tr_a1_04": 6,
+    "lesson_tr_a1_05": 8,
+    "lesson_tr_a1_06": 9,
+    "lesson_tr_a2_01": 14,
+    "lesson_tr_a2_02": 8,
+    "lesson_tr_a2_03": 12,
+    "lesson_tr_a2_04": 9,
+    "lesson_tr_a2_05": 9,
+    "lesson_tr_a2_06": 14
+  },
+  "findingsFixedByModule": {
+    "tr_a1": 2,
+    "tr_a2": 2
+  },
+  "totalFindingsFixed": 135,
+  "findings": [
+    {
+      "lessonId": "tr_a1",
+      "file": "m01_a1.json",
+      "field": "title",
+      "severity": "major",
+      "category": "orthography",
+      "before": "A1 · Ilk Qadamlar va Jonli Salomlaşuv",
+      "after": "A1 · Ilk Qadamlar va Jonli Salomlashuv",
+      "reason": "Uzbek word \"Salomlaşuv\" contained Turkish diacritic \"ş\"; corrected to standard Uzbek Latin \"Salomlashuv\"."
+    },
+    {
+      "lessonId": "tr_a1",
+      "file": "m01_a1.json",
+      "field": "description",
+      "severity": "major",
+      "category": "orthography",
+      "before": "Turk alifbosi, talaffuz, salomlaşuv, sonlar, oila, şimdiki zaman va kundalik dialoglarni 0 dan özlaştiring.",
+      "after": "Turk alifbosi, talaffuz, salomlashuv, sonlar, oila, şimdiki zaman va kundalik dialoglar asoslarini 0 dan o‘rganing.",
+      "reason": "Fixed Turkish-letter leaks in Uzbek words (\"salomlaşuv\" -> \"salomlashuv\", \"özlaştiring\" -> \"o‘rganing\") and tightened scope claim honestly to A1 foundations."
+    },
+    {
+      "lessonId": "lesson_tr_a1_01",
+      "file": "m01_a1.json",
+      "field": "title",
+      "severity": "major",
+      "category": "orthography",
+      "before": "Turk alifbosi, talaffuz va salomlaşiş",
+      "after": "Turk alifbosi, talaffuz va salomlashish",
+      "reason": "Uzbek word \"salomlaşiş\" contained Turkish \"ş\"; corrected to \"salomlashish\"."
+    },
+    {
+      "lessonId": "lesson_tr_a1_01",
+      "file": "m01_a1.json",
+      "field": "summary",
+      "severity": "major",
+      "category": "orthography",
+      "before": "29 harfli turk alifbosi (ç, ğ, ı, İ, ö, ş, ü), tabiiy salomlaşiş iboralari va ilk jonli dialog.",
+      "after": "29 harfli turk alifbosi (ç, ğ, ı, İ, ö, ş, ü), tabiiy salomlashish iboralari va ilk jonli dialog.",
+      "reason": "Uzbek word \"salomlaşiş\" contained Turkish \"ş\"; corrected to \"salomlashish\"."
+    },
+    {
+      "lessonId": "lesson_tr_a1_01",
+      "file": "m01_a1.json",
+      "field": "canDoUz",
+      "severity": "major",
+      "category": "orthography",
+      "before": "Turk alifbosidagi maxsus harflarni töğri talaffuz qila olaman va odamlar bilan rasmiy hamda samimiy salomlaşa olaman.",
+      "after": "Turk alifbosidagi maxsus harflarni to‘g‘ri talaffuz qila olaman va odamlar bilan rasmiy hamda samimiy salomlasha olaman.",
+      "reason": "Uzbek words \"töğri\" and \"salomlaşa\" contained Turkish \"ö/ğ/ş\"; corrected to \"to‘g‘ri\" and \"salomlasha\"."
+    },
+    {
+      "lessonId": "lesson_tr_a1_01",
+      "file": "m01_a1.json",
+      "field": "carousel[0].title",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "Turk alifbosidagi 6 ta kalit harf",
+      "after": "Turk alifbosidagi 7 ta kalit harf",
+      "reason": "Card lists 7 distinct Turkish letters (Ç, Ğ, I, İ, Ö, Ş, Ü), consistent with summary and Slide 2 (\"İ/i and I/ı are two distinct letters\"); updated count from 6 to 7."
+    },
+    {
+      "lessonId": "lesson_tr_a1_01",
+      "file": "m01_a1.json",
+      "field": "carousel[0].titleRu",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "6 ключевых букв турецкого алфавита",
+      "after": "7 ключевых букв турецкого алфавита",
+      "reason": "Aligned Russian slide heading count from 6 to 7 distinct Turkish letters (Ç, Ğ, I, İ, Ö, Ş, Ü)."
+    },
+    {
+      "lessonId": "lesson_tr_a1_01",
+      "file": "m01_a1.json",
+      "field": "carousel[1].badgeUz",
+      "severity": "major",
+      "category": "orthography",
+      "before": "Kundalik salomlaşuv",
+      "after": "Kundalik salomlashuv",
+      "reason": "Uzbek word \"salomlaşuv\" contained Turkish \"ş\"; corrected to \"salomlashuv\"."
+    },
+    {
+      "lessonId": "lesson_tr_a1_01",
+      "file": "m01_a1.json",
+      "field": "carousel[2].turkishText",
+      "severity": "minor",
+      "category": "orthography",
+      "before": "İstanbul → istanbul  |  Işık → ışık",
+      "after": "İsim → isim  |  Işık → ışık",
+      "reason": "Per TDK orthography, proper noun \"İstanbul\" is never written lowercase (\"istanbul\"); replaced with common noun pair \"İsim → isim\" alongside \"Işık → ışık\"."
+    },
+    {
+      "lessonId": "lesson_tr_a1_01",
+      "file": "m01_a1.json",
+      "field": "carousel[2].uzExplanation",
+      "severity": "major",
+      "category": "pedagogy",
+      "before": "Turk tilida «İ» ning kichigi «i», «I» ning kichigi esa nuqtasiz «ı»! Ularni almashtirish so‘z ma’nosini o‘zgartiradi: «sık» (tez-tez/tor) vs «sik» (qo‘pol!).",
+      "after": "Turk tilida «İ» ning kichigi «i», «I» ning kichigi esa nuqtasiz «ı»! Ularni almashtirish so‘z ma’nosini butunlay o‘zgartiradi: «kır» (dala / kulrang) vs «kir» (ifloslik), «ılık» (iliq) vs «ilik» (tugma izi / ilik).",
+      "reason": "Replaced explicit Turkish vulgar profanity (\"sik\") in beginner A1 lesson with standard TÖMER classroom-safe minimal pairs (\"kır/kir\", \"ılık/ilik\")."
+    },
+    {
+      "lessonId": "lesson_tr_a1_01",
+      "file": "m01_a1.json",
+      "field": "carousel[2].ruExplanation",
+      "severity": "minor",
+      "category": "russian_translation",
+      "before": "В турецком İ/i и I/ı — две разные буквы! Путаница меняет смысл слова, поэтому точка над İ обязательна даже в заглавной форме.",
+      "after": "В турецком İ/i и I/ı — две разные буквы! Путаница меняет смысл слова («kır» — поле/серый vs «kir» — грязь, «ılık» — тёплый vs «ilik» — петля/костный мозг), поэтому точка над İ обязательна даже в заглавной форме.",
+      "reason": "Added matching classroom-safe minimal-pair examples (\"kır/kir\", \"ılık/ilik\") to Russian explanation for parity with Uzbek."
+    },
+    {
+      "lessonId": "lesson_tr_a1_01",
+      "file": "m01_a1.json",
+      "field": "carousel[4].turkishText",
+      "severity": "major",
+      "category": "orthography",
+      "before": "anlamak (tushunmoq)  ≠  düşünmek (o‘ylamoq)",
+      "after": "anlamak ≠ düşünmek",
+      "reason": "Removed Uzbek glosses containing \"q\" and \"‘\" from Turkish display field (rendered in both Uzbek and Russian UI modes); meanings remain in uzExplanation/ruExplanation."
+    },
+    {
+      "lessonId": "lesson_tr_a1_01",
+      "file": "m01_a1.json",
+      "field": "carousel[4].naturalTurkish",
+      "severity": "major",
+      "category": "orthography",
+      "before": "Hocam, sizi anladım! (✅ Ustoz, sizni tushundim!)",
+      "after": "Hocam, sizi anladım!",
+      "reason": "Removed Uzbek translation and redundant checkmark from Turkish-only naturalTurkish field."
+    },
+    {
+      "lessonId": "lesson_tr_a1_01",
+      "file": "m01_a1.json",
+      "field": "grammarLab.title",
+      "severity": "major",
+      "category": "orthography",
+      "before": "İlk qöşimça zanjiri: hurmat va salomlaşuv",
+      "after": "Ilk qo‘shimcha zanjiri: hurmat va salomlashuv",
+      "reason": "Fixed three Turkish orthography leaks in Uzbek title (\"İlk qöşimça ... salomlaşuv\" -> \"Ilk qo‘shimcha ... salomlashuv\")."
+    },
+    {
+      "lessonId": "lesson_tr_a1_01",
+      "file": "m01_a1.json",
+      "field": "speaking.pronunciationGuide",
+      "severity": "minor",
+      "category": "naturalness",
+      "before": "[mer-ha-BA · hoş bul-DUK · be-nim a-DIM sar-DOR · mem-NUN ol-DUM]",
+      "after": "[MER-ha-ba · hoş bul-DUK · be-nim a-DIM sar-DOR · mem-NUN ol-DUM]",
+      "reason": "Corrected Istanbul Turkish primary stress on \"Merhaba\" from final syllable [mer-ha-BA] to initial syllable [MER-ha-ba]."
+    },
+    {
+      "lessonId": "lesson_tr_a1_01",
+      "file": "m01_a1.json",
+      "field": "writing.question.acceptedAnswers",
+      "severity": "minor",
+      "category": "answer_key",
+      "before": "[\"Hoş bulduk\",\"hoş bulduk\",\"Hoş bulduk teşekkür ederim\",\"Hoş bulduk, teşekkür ederim\"]",
+      "after": "[\"Hoş bulduk\",\"hoş bulduk\",\"Hoş bulduk!\",\"Hoş bulduk teşekkür ederim\",\"Hoş bulduk, teşekkür ederim\",\"Hoş bulduk, sağ olun\"]",
+      "reason": "Added natural accepted variants with exclamation mark and \"sağ olun\"."
+    },
+    {
+      "lessonId": "lesson_tr_a1_01",
+      "file": "m01_a1.json",
+      "field": "flashcards[0].ipa",
+      "severity": "minor",
+      "category": "naturalness",
+      "before": "[mer-ha-BA]",
+      "after": "[MER-ha-ba]",
+      "reason": "Corrected Istanbul Turkish primary stress on \"Merhaba\" to [MER-ha-ba]."
+    },
+    {
+      "lessonId": "lesson_tr_a1_01",
+      "file": "m01_a1.json",
+      "field": "masteryQuestions[1].text",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "Qaysi so‘zda turkcha «İ» va «ı» harflari to‘g‘ri yozilgan?",
+      "after": "Qaysi juftlikda turkcha «İ» va «ı» harflari to‘g‘ri yozilgan?",
+      "reason": "Each option contains a pair of words (\"İstanbul ve sıcak\"), not a single word; updated Uzbek prompt from \"so‘zda\" to \"juftlikda\"."
+    },
+    {
+      "lessonId": "lesson_tr_a1_01",
+      "file": "m01_a1.json",
+      "field": "masteryQuestions[1].textRu",
+      "severity": "minor",
+      "category": "russian_translation",
+      "before": "В каком слове турецкие буквы İ и ı написаны верно?",
+      "after": "В какой паре слов турецкие буквы İ и ı написаны верно?",
+      "reason": "Updated Russian prompt from \"В каком слове\" to \"В какой паре слов\" to match the two-word options."
+    },
+    {
+      "lessonId": "lesson_tr_a1_01",
+      "file": "m01_a1.json",
+      "field": "masteryQuestions[1].explanationRu",
+      "severity": "major",
+      "category": "russian_translation",
+      "before": "«İstanbul» пишется с заглавной İ (с точкой), «sıcak» — с безударной ı (без точки).",
+      "after": "«İstanbul» пишется с заглавной İ (с точкой), а «sıcak» — с твёрдой ı (без точки).",
+      "reason": "Fixed linguistic error: \"ı\" was called \"безударной\" (unstressed) instead of \"твёрдой\" (back/hard vowel without a dot)."
+    },
+    {
+      "lessonId": "lesson_tr_a1_01",
+      "file": "m01_a1.json",
+      "field": "masteryQuestions[1].explanations[2]",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "«sıkak» noto‘g‘ri shakl.",
+      "after": "«İstânbul» da ortiqcha «â» belgisi bor va «sıkak» noto‘g‘ri shakl.",
+      "reason": "Also noted the erroneous circumflex in distractor \"İstânbul\" alongside \"sıkak\"."
+    },
+    {
+      "lessonId": "lesson_tr_a1_01",
+      "file": "m01_a1.json",
+      "field": "reinforcement.explanation",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "Turk tilida «yumuşak g» (ğ) qalin unlidan keyin unlini cho‘zadi va tomog‘dan qattiq chiqmaydi.",
+      "after": "Turk tilida «yumuşak g» (ğ) qalin unlidan keyin unlini cho‘zadi va tomoqdan qattiq chiqmaydi.",
+      "reason": "Fixed Uzbek morphological spelling \"tomog‘dan\" -> \"tomoqdan\" (q does not voice before -dan)."
+    },
+    {
+      "lessonId": "lesson_tr_a1_02",
+      "file": "m01_a1.json",
+      "field": "summary",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "«Nerelisiniz?», olmosh qo‘shimchalari (-ım/-sın/-ız) va ko‘plik qo‘shimchasi (-lar/-ler) orqali unlilar uyg‘unligini egallash.",
+      "after": "«Nerelisiniz?», shaxs-kesimlik qo‘shimchalari (-ım/-sın/-ız) va ko‘plik qo‘shimchasi (-lar/-ler) orqali unlilar uyg‘unligini egallash.",
+      "reason": "Improved Uzbek grammatical term \"olmosh qo‘shimchalari\" -> \"shaxs-kesimlik qo‘shimchalari\" to match summaryRu (\"личные аффиксы сказуемости\")."
+    },
+    {
+      "lessonId": "lesson_tr_a1_02",
+      "file": "m01_a1.json",
+      "field": "carousel[1].turkishText",
+      "severity": "minor",
+      "category": "naturalness",
+      "before": "Özbekistanlıyım · Türkiyeliyim · Taşkentliyim",
+      "after": "Özbekistanlıyım · İstanbulluyum · Taşkentliyim",
+      "reason": "Replaced \"Türkiyeliyim\" with idiomatic \"İstanbulluyum\" to better match A1 \"Nerelisiniz?\" and demonstrate the rounded \"-lu\" allomorph promised in the slide title."
+    },
+    {
+      "lessonId": "lesson_tr_a1_02",
+      "file": "m01_a1.json",
+      "field": "carousel[1].pronunciation",
+      "severity": "minor",
+      "category": "naturalness",
+      "before": "[öz-be-kis-tan-lı-YIM · taş-kent-li-YİM]",
+      "after": "[öz-be-kis-tan-LI-yım · is-tan-bul-LU-yum · taş-kent-Lİ-yim]",
+      "reason": "Updated pronunciation to include \"İstanbulluyum\" and corrected unstressed copular suffix stress (-LI-yım, -LU-yum, -Lİ-yim)."
+    },
+    {
+      "lessonId": "lesson_tr_a1_02",
+      "file": "m01_a1.json",
+      "field": "carousel[1].uzExplanation",
+      "severity": "major",
+      "category": "uzbek_translation",
+      "before": "Shahar yoki mamlakat nomiga 4-yo‘nalishli «-lı/-li/-lu/-lü» qo‘shilib kelib chiqish yasaladi, unlidan keyin esa «y» bog‘lovchi harfi tushadi: Özbekistan + lı + y + ım.",
+      "after": "Shahar yoki mamlakat nomiga 4-yo‘nalishli «-lı/-li/-lu/-lü» qo‘shilib kelib chiqish yasaladi, unlidan keyin esa «y» bog‘lovchi undoshi qo‘shiladi: Özbekistan + lı + y + ım.",
+      "reason": "Fixed opposite-meaning Uzbek verb (\"«y» bog‘lovchi harfi tushadi\" = drops out -> \"«y» bog‘lovchi undoshi qo‘shiladi\" = is inserted)."
+    },
+    {
+      "lessonId": "lesson_tr_a1_02",
+      "file": "m01_a1.json",
+      "field": "carousel[2].naturalTurkish",
+      "severity": "minor",
+      "category": "orthography",
+      "before": "Sınıfta beş öğrenci var. (✅)",
+      "after": "Sınıfta beş öğrenci var.",
+      "reason": "Removed redundant \"(✅)\" suffix from Turkish display field."
+    },
+    {
+      "lessonId": "lesson_tr_a1_02",
+      "file": "m01_a1.json",
+      "field": "carousel[3].turkishText",
+      "severity": "major",
+      "category": "orthography",
+      "before": "şimdi (hozir)  ≠  hazır (tayyor)",
+      "after": "şimdi ≠ hazır",
+      "reason": "Removed Uzbek parenthetical glosses from Turkish display field; glosses are provided in uzExplanation/ruExplanation."
+    },
+    {
+      "lessonId": "lesson_tr_a1_02",
+      "file": "m01_a1.json",
+      "field": "carousel[3].pronunciation",
+      "severity": "minor",
+      "category": "naturalness",
+      "before": "[şim-Dİ ≠ ha-ZIR]",
+      "after": "[ŞİM-di ≠ ha-ZIR]",
+      "reason": "Corrected authentic Turkish initial stress on \"şimdi\" ([ŞİM-di])."
+    },
+    {
+      "lessonId": "lesson_tr_a1_02",
+      "file": "m01_a1.json",
+      "field": "carousel[3].naturalTurkish",
+      "severity": "major",
+      "category": "orthography",
+      "before": "Şimdi sınıftayım. (✅ Hozir sinfdaman)",
+      "after": "Şimdi sınıftayım.",
+      "reason": "Removed Uzbek translation and redundant checkmark from Turkish display field."
+    },
+    {
+      "lessonId": "lesson_tr_a1_02",
+      "file": "m01_a1.json",
+      "field": "carousel[4].badgeUz",
+      "severity": "major",
+      "category": "orthography",
+      "before": "İstisno so‘zlar",
+      "after": "Istisno so‘zlar",
+      "reason": "Fixed Turkish dotted capital \"İ\" leaked into Uzbek word (\"İstisno\" -> \"Istisno\")."
+    },
+    {
+      "lessonId": "lesson_tr_a1_02",
+      "file": "m01_a1.json",
+      "field": "carousel[4].uzExplanation",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "«saat, hayal, kalp, harf» so‘zlari arabchadan o‘zlashgan yumshoq «l/t» bilan tugagani uchun «-lar» emas, «-ler» oladi: saatler, kalpler!",
+      "after": "«saat, hayal, kalp, harf» kabi arabchadan o‘zlashgan ayrim so‘zlarning oxirgi bo‘g‘ini yumshoq talaffuz qilingani uchun «-lar» emas, «-ler» oladi: saatler, kalpler!",
+      "reason": "Corrected phonetic explanation: \"kalp\" and \"harf\" end in p/f rather than l/t; explained palatal/soft final syllable pronunciation accurately."
+    },
+    {
+      "lessonId": "lesson_tr_a1_02",
+      "file": "m01_a1.json",
+      "field": "grammarLab.challengePromptUz",
+      "severity": "major",
+      "category": "pedagogy",
+      "before": "«ö» va «e» ingichka unlilariga qarab «öğrenci» (talaba) so‘zining ko‘plik shaklini tanlang:",
+      "after": "Oxirgi ingichka «i» unlisiga qarab «öğrenci» (talaba) so‘zining ko‘plik shaklini tanlang:",
+      "reason": "Fixed contradictory vowel-harmony hint: harmony on \"öğrenci\" is triggered by its LAST vowel \"i\", not \"ö\" and \"e\"."
+    },
+    {
+      "lessonId": "lesson_tr_a1_02",
+      "file": "m01_a1.json",
+      "field": "speaking.pronunciationGuide",
+      "severity": "minor",
+      "category": "naturalness",
+      "before": "[ben öz-be-kis-tan-lı-YIM · şim-Dİ is-tan-bul-DA öğ-ren-ci-YİM]",
+      "after": "[ben öz-be-kis-tan-LI-yım · ŞİM-di is-TAN-bul-da öğ-ren-Cİ-yim]",
+      "reason": "Corrected Istanbul Turkish stress on \"şimdi\" ([ŞİM-di]), \"İstanbul'da\" ([is-TAN-bul-da]), and unstressed copular endings (-LI-yım, -Cİ-yim)."
+    },
+    {
+      "lessonId": "lesson_tr_a1_02",
+      "file": "m01_a1.json",
+      "field": "flashcards[0].ipa",
+      "severity": "minor",
+      "category": "naturalness",
+      "before": "[ne-re-li-si-NİZ]",
+      "after": "[NE-re-li-si-niz]",
+      "reason": "Corrected interrogative stress on \"Nerelisiniz?\" to [NE-re-li-si-niz]."
+    },
+    {
+      "lessonId": "lesson_tr_a1_02",
+      "file": "m01_a1.json",
+      "field": "flashcards[2].ipa",
+      "severity": "minor",
+      "category": "naturalness",
+      "before": "[şim-Dİ]",
+      "after": "[ŞİM-di]",
+      "reason": "Corrected initial stress on \"Şimdi\" to [ŞİM-di]."
+    },
+    {
+      "lessonId": "lesson_tr_a1_03",
+      "file": "m01_a1.json",
+      "field": "episodeTitle",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "3-qism · Misir bozorida xarid va soat so‘rash",
+      "after": "3-qism · Misr bozorida xarid va soat so‘rash",
+      "reason": "Standardized Uzbek spelling \"Misir\" -> \"Misr\"."
+    },
+    {
+      "lessonId": "lesson_tr_a1_03",
+      "file": "m01_a1.json",
+      "field": "canDoUz",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "Turk tilida soat nechiligini, hafta kunlarini va do‘konda mahsulot narxini tushunib ayta olaman.",
+      "after": "Turk tilida soat nechaligini, hafta kunlarini va do‘konda mahsulot narxini tushunib ayta olaman.",
+      "reason": "Fixed Uzbek typo \"nechiligini\" -> \"nechaligini\"."
+    },
+    {
+      "lessonId": "lesson_tr_a1_03",
+      "file": "m01_a1.json",
+      "field": "dialogueLines[0].uz",
+      "severity": "major",
+      "category": "uzbek_translation",
+      "before": "Hormanang! Anavi olmalarning kilosi necha lira?",
+      "after": "Hormang! Anavi olmalarning kilosi necha lira?",
+      "reason": "Fixed Uzbek greeting typo \"Hormanang!\" -> \"Hormang!\" (2pl imperative of hormoq)."
+    },
+    {
+      "lessonId": "lesson_tr_a1_03",
+      "file": "m01_a1.json",
+      "field": "carousel[1].turkishText",
+      "severity": "minor",
+      "category": "orthography",
+      "before": "Saat beş (5:00) · Saat beş buçuk (5:30) · Saat beşi çeyrek geçiyor (5:15)",
+      "after": "Saat beş (05.00) · Saat beş buçuk (05.30) · Saat beşi çeyrek geçiyor (05.15)",
+      "reason": "Updated Turkish clock-time examples to TDK dot format (05.00, 05.30, 05.15)."
+    },
+    {
+      "lessonId": "lesson_tr_a1_03",
+      "file": "m01_a1.json",
+      "field": "carousel[3].naturalTurkish",
+      "severity": "minor",
+      "category": "orthography",
+      "before": "Saat dört buçuk. (✅)",
+      "after": "Saat dört buçuk.",
+      "reason": "Removed redundant \"(✅)\" suffix from Turkish display field."
+    },
+    {
+      "lessonId": "lesson_tr_a1_03",
+      "file": "m01_a1.json",
+      "field": "speaking.meaningUz",
+      "severity": "major",
+      "category": "uzbek_translation",
+      "before": "Hormanang! Bir yarim kilo olma necha lira?",
+      "after": "Hormang! Bir yarim kilo olma necha lira?",
+      "reason": "Fixed Uzbek greeting typo \"Hormanang!\" -> \"Hormang!\"."
+    },
+    {
+      "lessonId": "lesson_tr_a1_03",
+      "file": "m01_a1.json",
+      "field": "reading.passageTr",
+      "severity": "minor",
+      "category": "orthography",
+      "before": "Mısır Çarşısı Baharat Evi\nPazartesi – Cumartesi: 09:00 – 19:30\nPazar: Kapalı\nÖzel Türk çayı (yarım kilo): 120 TL · Lokum (bir kilo): 240 TL",
+      "after": "Mısır Çarşısı Baharat Evi\nPazartesi – Cumartesi: 09.00 – 19.30\nPazar: Kapalı\nÖzel Türk çayı (yarım kilo): 120 TL · Lokum (bir kilo): 240 TL",
+      "reason": "Updated Turkish shop-hours notation to TDK dot format (09.00 – 19.30)."
+    },
+    {
+      "lessonId": "lesson_tr_a1_03",
+      "file": "m01_a1.json",
+      "field": "writing.question.acceptedAnswers",
+      "severity": "minor",
+      "category": "answer_key",
+      "before": "[\"dört buçuk\",\"Saat dört buçuk\"]",
+      "after": "[\"dört buçuk\",\"Dört buçuk\",\"Saat dört buçuk\",\"saat dört buçuk\",\"Saat dört buçuk.\"]",
+      "reason": "Added capitalized and punctuated variants for learner input tolerance."
+    },
+    {
+      "lessonId": "lesson_tr_a1_04",
+      "file": "m01_a1.json",
+      "field": "carousel[0].badgeUz",
+      "severity": "major",
+      "category": "orthography",
+      "before": "Oila va Uy · Vizual luğat",
+      "after": "Oila va Uy · Vizual lug‘at",
+      "reason": "Fixed Turkish \"ğ\" leaked into Uzbek word (\"luğat\" -> \"lug‘at\")."
+    },
+    {
+      "lessonId": "lesson_tr_a1_04",
+      "file": "m01_a1.json",
+      "field": "carousel[3].turkishText",
+      "severity": "major",
+      "category": "orthography",
+      "before": "bekâr (bo‘ydoq / turmush qurmagan)  ≠  boş / müsait (bo‘sh)",
+      "after": "bekâr ≠ boş / müsait",
+      "reason": "Removed Uzbek glosses containing \"q\" and \"‘\" from Turkish display field."
+    },
+    {
+      "lessonId": "lesson_tr_a1_04",
+      "file": "m01_a1.json",
+      "field": "carousel[3].naturalTurkish",
+      "severity": "major",
+      "category": "orthography",
+      "before": "Akşam müsaitim, görüşelim mi? (✅ Kechqurun bo‘shman)",
+      "after": "Akşam müsaitim, görüşelim mi?",
+      "reason": "Removed Uzbek gloss and redundant checkmark from Turkish display field."
+    },
+    {
+      "lessonId": "lesson_tr_a1_04",
+      "file": "m01_a1.json",
+      "field": "grammarLab.title",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "FıSTıKÇı ŞaHaP + Ünlü Uyumu: mutfak → mutfaklar → mutfakta",
+      "after": "FıSTıKÇı ŞaHaP + Ünlü Uyumu: mutfak → mutfakta → mutfaktan",
+      "reason": "Aligned GrammarLab title with actual chain steps (mutfak → mutfakta → mutfaktan; removed unlisted \"mutfaklar\")."
+    },
+    {
+      "lessonId": "lesson_tr_a1_04",
+      "file": "m01_a1.json",
+      "field": "grammarLab.titleRu",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "Оглушение FıSTıKÇı ŞaHaP: mutfak → mutfakta",
+      "after": "Оглушение FıSTıKÇı ŞaHaP: mutfak → mutfakta → mutfaktan",
+      "reason": "Aligned Russian GrammarLab title with both chain steps (mutfakta, mutfaktan)."
+    },
+    {
+      "lessonId": "lesson_tr_a1_04",
+      "file": "m01_a1.json",
+      "field": "speaking.pronunciationGuide",
+      "severity": "minor",
+      "category": "naturalness",
+      "before": "[mut-fak-TA ta-ZE çay VAR · ak-ŞAM mü-sa-i-TİM]",
+      "after": "[mut-fak-TA ta-ZE çay VAR · ak-ŞAM mü-sa-İ-tim]",
+      "reason": "Corrected unstressed copula stress in \"müsaitim\" ([mü-sa-İ-tim])."
+    },
+    {
+      "lessonId": "lesson_tr_a1_05",
+      "file": "m01_a1.json",
+      "field": "dialogueLines[3].tr",
+      "severity": "major",
+      "category": "naturalness",
+      "before": "Tabii ki geliyorum! Saat yedide orada oluyorum.",
+      "after": "Tabii ki geliyorum! Saat yedide orada olurum.",
+      "reason": "Replaced unnatural non-native \"Saat yedide orada oluyorum\" with authentic Istanbul Turkish \"Saat yedide orada olurum\"."
+    },
+    {
+      "lessonId": "lesson_tr_a1_05",
+      "file": "m01_a1.json",
+      "field": "carousel[2].turkishText",
+      "severity": "major",
+      "category": "orthography",
+      "before": "çalışmak (ishlamoq / dars tayyorlamoq)  ≠  işlemek (qayta ishlamoq / jinoyat qilmoq)",
+      "after": "çalışmak ≠ işlemek",
+      "reason": "Removed Uzbek glosses containing \"q\" from Turkish display field."
+    },
+    {
+      "lessonId": "lesson_tr_a1_05",
+      "file": "m01_a1.json",
+      "field": "carousel[2].uzExplanation",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "Odamning ishxonada ishlashi ham, dars tayyorlashi ham «çalışmak»! «Bankada çalışıyorum» (Bankda ishlayman), «Türkçe çalışıyorum» (Turk tili mashq qilyapman).",
+      "after": "Odamning ishxonada ishlashi ham, dars tayyorlashi ham «çalışmak» («Bankada çalışıyorum», «Türkçe çalışıyorum»)! «İşlemek» esa qayta ishlash, jinoyat sodir etish yoki mexanizm ishlashi ma’nosida qo‘llanadi.",
+      "reason": "Preserved full gloss of false friend \"işlemek\" inside uzExplanation after cleaning turkishText."
+    },
+    {
+      "lessonId": "lesson_tr_a1_05",
+      "file": "m01_a1.json",
+      "field": "carousel[2].ruExplanation",
+      "severity": "minor",
+      "category": "russian_translation",
+      "before": "Для работы и учёбы человека в турецком используется «çalışmak» (Bankada çalışıyorum, Türkçe çalışıyorum).",
+      "after": "Для работы и учёбы человека в турецком используется «çalışmak» (Bankada çalışıyorum, Türkçe çalışıyorum), а «işlemek» означает «обрабатывать, совершать (преступление) или работать (о механизме)».",
+      "reason": "Added full gloss of false friend \"işlemek\" inside ruExplanation for Uzbek/Russian parity."
+    },
+    {
+      "lessonId": "lesson_tr_a1_05",
+      "file": "m01_a1.json",
+      "field": "carousel[2].naturalTurkish",
+      "severity": "minor",
+      "category": "orthography",
+      "before": "Ben büyük bir şirkette çalışıyorum. (✅)",
+      "after": "Ben büyük bir şirkette çalışıyorum.",
+      "reason": "Removed redundant \"(✅)\" suffix from Turkish display field."
+    },
+    {
+      "lessonId": "lesson_tr_a1_05",
+      "file": "m01_a1.json",
+      "field": "speaking.pronunciationGuide",
+      "severity": "minor",
+      "category": "naturalness",
+      "before": "[şim-Dİ kü-tüp-ha-ne-DE türk-ÇE ça-lı-şı-YO-rum]",
+      "after": "[ŞİM-di kü-tüp-ha-ne-DE TÜRK-çe ça-lı-ŞI-yo-rum]",
+      "reason": "Corrected Istanbul Turkish stress on \"şimdi\" ([ŞİM-di]), \"Türkçe\" ([TÜRK-çe]), and pre--yor stress ([ça-lı-ŞI-yo-rum])."
+    },
+    {
+      "lessonId": "lesson_tr_a1_05",
+      "file": "m01_a1.json",
+      "field": "speaking.tipsUz[1]",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "«işliyorum» emas, «çalışıyorum» deying!",
+      "after": "«işliyorum» emas, «çalışıyorum» deng!",
+      "reason": "Fixed Uzbek imperative typo \"deying!\" -> \"deng!\"."
+    },
+    {
+      "lessonId": "lesson_tr_a1_05",
+      "file": "m01_a1.json",
+      "field": "writing.question.acceptedAnswers",
+      "severity": "minor",
+      "category": "answer_key",
+      "before": "[\"çalışıyorum\",\"Ben İstanbul'da çalışıyorum\"]",
+      "after": "[\"çalışıyorum\",\"Çalışıyorum\",\"Ben İstanbul'da çalışıyorum\",\"Ben İstanbul'da çalışıyorum.\"]",
+      "reason": "Added capitalized and punctuated variants for learner input tolerance."
+    },
+    {
+      "lessonId": "lesson_tr_a1_06",
+      "file": "m01_a1.json",
+      "field": "dialogueLines[4].tr",
+      "severity": "minor",
+      "category": "naturalness",
+      "before": "Hemen getiriyorum, buyurun, afiyet olsun!",
+      "after": "Tabii, hemen getiriyorum... Buyurun, afiyet olsun!",
+      "reason": "Added natural transition ellipsis between taking the order (\"Tabii, hemen getiriyorum...\") and serving it (\"Buyurun, afiyet olsun!\")."
+    },
+    {
+      "lessonId": "lesson_tr_a1_06",
+      "file": "m01_a1.json",
+      "field": "dialogueLines[4].uz",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "Darhol olib kelaman, marhamat, osh bo‘lsin!",
+      "after": "Albatta, darhol olib kelaman... Marhamat, osh bo‘lsin!",
+      "reason": "Aligned Uzbek translation with refined Turkish dialogue line."
+    },
+    {
+      "lessonId": "lesson_tr_a1_06",
+      "file": "m01_a1.json",
+      "field": "dialogueLines[4].ru",
+      "severity": "minor",
+      "category": "russian_translation",
+      "before": "Сейчас принесу, пожалуйста, приятного аппетита!",
+      "after": "Конечно, сейчас принесу... Пожалуйста, приятного аппетита!",
+      "reason": "Aligned Russian translation with refined Turkish dialogue line."
+    },
+    {
+      "lessonId": "lesson_tr_a1_06",
+      "file": "m01_a1.json",
+      "field": "carousel[1].pronunciation",
+      "severity": "minor",
+      "category": "naturalness",
+      "before": "[a-la-bi-LİR mi-yim · he-SAP lüt-FEN]",
+      "after": "[a-la-bi-LİR mi-yim · he-SAP LÜT-fen]",
+      "reason": "Corrected initial stress on \"lütfen\" ([LÜT-fen])."
+    },
+    {
+      "lessonId": "lesson_tr_a1_06",
+      "file": "m01_a1.json",
+      "field": "carousel[2].turkishText",
+      "severity": "major",
+      "category": "orthography",
+      "before": "buyurun / lütfen (marhamat / iltimos)  ≠  merhamet (rahm-shafqat)",
+      "after": "buyurun / lütfen ≠ merhamet",
+      "reason": "Removed Uzbek glosses containing \"q\" from Turkish display field."
+    },
+    {
+      "lessonId": "lesson_tr_a1_06",
+      "file": "m01_a1.json",
+      "field": "carousel[2].pronunciation",
+      "severity": "minor",
+      "category": "naturalness",
+      "before": "[bu-YU-run · lüt-FEN ≠ mer-ha-MET]",
+      "after": "[bu-YU-run · LÜT-fen ≠ mer-ha-MET]",
+      "reason": "Corrected initial stress on \"lütfen\" ([LÜT-fen])."
+    },
+    {
+      "lessonId": "lesson_tr_a1_06",
+      "file": "m01_a1.json",
+      "field": "carousel[2].naturalTurkish",
+      "severity": "major",
+      "category": "orthography",
+      "before": "Buyurun, çayınız! Afiyet olsun! (✅ Marhamat, choyingiz!)",
+      "after": "Buyurun, çayınız! Afiyet olsun!",
+      "reason": "Removed Uzbek translation and redundant checkmark from Turkish display field."
+    },
+    {
+      "lessonId": "lesson_tr_a1_06",
+      "file": "m01_a1.json",
+      "field": "speaking.modelReplies[1]",
+      "severity": "minor",
+      "category": "naturalness",
+      "before": "Şekersiz sade olsun, teşekkür ederim. Hesabı da alabilir miyim?",
+      "after": "Sade olsun lütfen, teşekkür ederim. Bir de bir bardak su alabilir miyim?",
+      "reason": "Removed redundant \"Şekersiz sade\" and premature bill request during initial coffee order; replaced with natural cafe reply."
+    },
+    {
+      "lessonId": "lesson_tr_a1_06",
+      "file": "m01_a1.json",
+      "field": "flashcards[2].ipa",
+      "severity": "minor",
+      "category": "naturalness",
+      "before": "[he-SAP lüt-FEN]",
+      "after": "[he-SAP LÜT-fen]",
+      "reason": "Corrected initial stress on \"lütfen\" ([LÜT-fen])."
+    },
+    {
+      "lessonId": "tr_a2",
+      "file": "m02_a2.json",
+      "field": "description",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "Kelishiklar, ünsüz yumuşaması, isim tamlamaları, -dı/-mış o‘tgan zamonlari, gelecek zaman, qiyoslash va geniş zaman orqali erkin kundalik muloqot.",
+      "after": "Kelishiklar, ünsüz yumuşaması, isim tamlamaları, -dı/-mış o‘tgan zamonlari, gelecek zaman, qiyoslash va geniş zaman orqali A2 darajadagi kundalik muloqot asoslari.",
+      "reason": "Tightened scope claim honestly from \"erkin kundalik muloqot\" (fluent communication) to \"A2 darajadagi kundalik muloqot asoslari\"."
+    },
+    {
+      "lessonId": "tr_a2",
+      "file": "m02_a2.json",
+      "field": "descriptionRu",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "Падежи, озвончение согласных, изафет, прошедшие времена -dı/-mış, будущее время, сравнения и широкое время для уверенного повседневного общения.",
+      "after": "Падежи, озвончение согласных, изафет, прошедшие времена -dı/-mış, будущее время, сравнения и широкое время для повседневного общения на уровне A2.",
+      "reason": "Tightened Russian scope claim honestly to \"для повседневного общения на уровне A2\"."
+    },
+    {
+      "lessonId": "lesson_tr_a2_01",
+      "file": "m02_a2.json",
+      "field": "dialogueLines[0].tr",
+      "severity": "critical",
+      "category": "orthography",
+      "before": "Afedersiniz, Galata Kulesi'ne nasıl gidebilirim? Metrodan yeni indim.",
+      "after": "Affedersiniz, Galata Kulesi'ne nasıl gidebilirim? Metrodan yeni indim.",
+      "reason": "TDK spelling fix: \"Afedersiniz\" -> \"Affedersiniz\" (mandatory consonant gemination in af + etmek)."
+    },
+    {
+      "lessonId": "lesson_tr_a2_01",
+      "file": "m02_a2.json",
+      "field": "carousel[0].badgeUz",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "Ünsüz Yumuşaması · KetÇap",
+      "after": "Ünsüz Yumuşaması · KeTÇaP",
+      "reason": "Standardized mnemonic capitalization \"KetÇap\" -> \"KeTÇaP\" to highlight all four consonants (k, t, ç, p)."
+    },
+    {
+      "lessonId": "lesson_tr_a2_01",
+      "file": "m02_a2.json",
+      "field": "carousel[0].badgeRu",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "Озвончение согласных · KetÇap",
+      "after": "Озвончение согласных · KeTÇaP",
+      "reason": "Standardized Russian badge mnemonic capitalization \"KetÇap\" -> \"KeTÇaP\"."
+    },
+    {
+      "lessonId": "lesson_tr_a2_01",
+      "file": "m02_a2.json",
+      "field": "carousel[2].pronunciation",
+      "severity": "minor",
+      "category": "naturalness",
+      "before": "[düm-DÜZ · sa-A dö-NÜN · so-LA dö-NÜN]",
+      "after": "[DÜM-düz · sa-A DÖ-nün · so-LA DÖ-nün]",
+      "reason": "Corrected Turkish stress on reduplicated intensifier \"dümdüz\" ([DÜM-düz]) and 2pl imperative \"dönün\" ([DÖ-nün])."
+    },
+    {
+      "lessonId": "lesson_tr_a2_01",
+      "file": "m02_a2.json",
+      "field": "carousel[3].turkishText",
+      "severity": "major",
+      "category": "orthography",
+      "before": "otobüsten inmek (tushmoq ✅)  ≠  otobüsten düşmek (yiqilmoq ❌)",
+      "after": "otobüsten inmek ≠ otobüsten düşmek",
+      "reason": "Removed Uzbek glosses containing \"q\" from Turkish display field."
+    },
+    {
+      "lessonId": "lesson_tr_a2_01",
+      "file": "m02_a2.json",
+      "field": "carousel[3].naturalTurkish",
+      "severity": "major",
+      "category": "orthography",
+      "before": "Taksim durağında otobüsten indim. (✅ Avtobusdan tushdim)",
+      "after": "Taksim durağında otobüsten indim.",
+      "reason": "Removed Uzbek translation and redundant checkmark from Turkish display field."
+    },
+    {
+      "lessonId": "lesson_tr_a2_01",
+      "file": "m02_a2.json",
+      "field": "carousel[4].naturalTurkish",
+      "severity": "minor",
+      "category": "orthography",
+      "before": "Polis memuruna yolu sordum. (✅)",
+      "after": "Polis memuruna yolu sordum.",
+      "reason": "Removed redundant \"(✅)\" suffix from Turkish display field."
+    },
+    {
+      "lessonId": "lesson_tr_a2_01",
+      "file": "m02_a2.json",
+      "field": "speaking.targetPhrase",
+      "severity": "critical",
+      "category": "orthography",
+      "before": "Afedersiniz, Şişhane durağından inince ikinci sokağa mı döneceğim?",
+      "after": "Affedersiniz, Şişhane durağından inince ikinci sokağa mı döneceğim?",
+      "reason": "TDK spelling fix: \"Afedersiniz\" -> \"Affedersiniz\"."
+    },
+    {
+      "lessonId": "lesson_tr_a2_01",
+      "file": "m02_a2.json",
+      "field": "speaking.pronunciationGuide",
+      "severity": "minor",
+      "category": "naturalness",
+      "before": "[a-fe-der-si-NİZ · şiş-ha-NE du-ra-ın-DAN i-nin-CE i-kin-Cİ so-ka-A mı dö-ne-ce-İM]",
+      "after": "[af-fe-DER-si-niz · şiş-ha-NE du-ra-ın-DAN i-nin-CE i-kin-Cİ so-ka-A mı dö-ne-CE-im]",
+      "reason": "Updated pronunciation for \"Affedersiniz\" and corrected stress ([af-fe-DER-si-niz], [dö-ne-CE-im])."
+    },
+    {
+      "lessonId": "lesson_tr_a2_01",
+      "file": "m02_a2.json",
+      "field": "speaking.modelReplies[0]",
+      "severity": "critical",
+      "category": "orthography",
+      "before": "Afedersiniz, Galata Kulesi'ne gitmek istiyorum. Bu sokaktan dümdüz mü gideyim?",
+      "after": "Affedersiniz, Galata Kulesi'ne gitmek istiyorum. Bu sokaktan dümdüz mü gideyim?",
+      "reason": "TDK spelling fix: \"Afedersiniz\" -> \"Affedersiniz\"."
+    },
+    {
+      "lessonId": "lesson_tr_a2_01",
+      "file": "m02_a2.json",
+      "field": "flashcards[3].ipa",
+      "severity": "minor",
+      "category": "naturalness",
+      "before": "[düm-DÜZ]",
+      "after": "[DÜM-düz]",
+      "reason": "Corrected initial stress on reduplicated intensifier \"Dümdüz\" ([DÜM-düz])."
+    },
+    {
+      "lessonId": "lesson_tr_a2_01",
+      "file": "m02_a2.json",
+      "field": "masteryQuestions[1].textRu",
+      "severity": "minor",
+      "category": "russian_translation",
+      "before": "Какой вариант верно передаёт «Я спросил этот вопрос у друга»?",
+      "after": "Какой вариант верно передаёт «Я задал этот вопрос другу»?",
+      "reason": "Improved Russian collocation \"спросил этот вопрос у друга\" -> \"задал этот вопрос другу\"."
+    },
+    {
+      "lessonId": "lesson_tr_a2_01",
+      "file": "m02_a2.json",
+      "field": "masteryQuestions[2].dialogueContext[0]",
+      "severity": "critical",
+      "category": "orthography",
+      "before": "Turist: Afedersiniz, Marmaray istasyonu nerede?",
+      "after": "Turist: Affedersiniz, Marmaray istasyonu nerede?",
+      "reason": "TDK spelling fix: \"Afedersiniz\" -> \"Affedersiniz\"."
+    },
+    {
+      "lessonId": "lesson_tr_a2_01",
+      "file": "m02_a2.json",
+      "field": "reinforcement.explanation",
+      "severity": "major",
+      "category": "orthography",
+      "before": "Atoqli otlar (Ahmet'e, Zonguldak'a) va ko‘p chet el so‘zlari (markete, hukuka) YОZUVDA yumshamaydi (garchi talaffuzda biroz yumshoq eshitilsa ham).",
+      "after": "Atoqli otlar (Ahmet'e, Zonguldak'a) va ko‘p chet el so‘zlari (markete, hukuka) YOZUVDA yumshamaydi (garchi talaffuzda biroz yumshoq eshitilsa ham).",
+      "reason": "Replaced stray Cyrillic capital \"О\" (U+041E) homoglyph inside Latin Uzbek word \"YОZUVDA\" -> \"YOZUVDA\"."
+    },
+    {
+      "lessonId": "lesson_tr_a2_02",
+      "file": "m02_a2.json",
+      "field": "carousel[2].turkishText",
+      "severity": "major",
+      "category": "orthography",
+      "before": "evinde (uyida ✅) · odasından (xonasidan ✅) · kolunu (dastasini ✅)",
+      "after": "evinde · odasından · kolunu",
+      "reason": "Removed Uzbek glosses containing \"x\" from Turkish display field."
+    },
+    {
+      "lessonId": "lesson_tr_a2_02",
+      "file": "m02_a2.json",
+      "field": "carousel[2].uzExplanation",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "O‘zbek tilida «uyida», «xonasidan» da «n» yo‘q. Turk tilida esa 3-shaxs egaligi (-(s)ı) bilan kelishik (-da/-dan/-a/-ı) orasiga HAMISHA «n» kiradi: evi + n + de = evinde!",
+      "after": "O‘zbek tilida «uyida», «xonasidan», «dastasini» so‘zlarida «n» yo‘q. Turk tilida esa 3-shaxs egaligi (-(s)ı) bilan kelishik (-da/-dan/-a/-ı) orasiga HAMISHA «n» kiradi: evi + n + de = evinde, odası + n + dan = odasından, kolu + n + u = kolunu!",
+      "reason": "Included all three glossed examples (evinde, odasından, kolunu) inside uzExplanation after cleaning turkishText."
+    },
+    {
+      "lessonId": "lesson_tr_a2_02",
+      "file": "m02_a2.json",
+      "field": "carousel[2].naturalTurkish",
+      "severity": "minor",
+      "category": "orthography",
+      "before": "Emel'in evinde kahve içtik. (✅)",
+      "after": "Emel'in evinde kahve içtik.",
+      "reason": "Removed redundant \"(✅)\" suffix from Turkish display field."
+    },
+    {
+      "lessonId": "lesson_tr_a2_02",
+      "file": "m02_a2.json",
+      "field": "carousel[3].turkishText",
+      "severity": "major",
+      "category": "orthography",
+      "before": "ocak (gaz plitasi / yanvar oyi) · fırın (duxovka / nonvoyxona)",
+      "after": "ocak · fırın",
+      "reason": "Removed Uzbek glosses containing \"x\" from Turkish display field."
+    },
+    {
+      "lessonId": "lesson_tr_a2_02",
+      "file": "m02_a2.json",
+      "field": "carousel[3].uzExplanation",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "O‘zbekcha «o‘choq» asosan hovlidagi olovxona, lekin turkcha «ocak» zamonaviy oshxonadagi GAZ PLITASI («Çay ocakta kaynıyor») va yana YANVAR oyi («Ocak ayında kar yağar») demakdir!",
+      "after": "O‘zbekcha «o‘choq» asosan hovlidagi olovxona, lekin turkcha «ocak» zamonaviy oshxonadagi GAZ PLITASI («Çay ocakta kaynıyor») va yana YANVAR oyi («Ocak ayında kar yağar») demakdir; «fırın» esa ham duxovka, ham nonvoyxonani bildiradi.",
+      "reason": "Added missing gloss for \"fırın\" (duxovka / nonvoyxona) to uzExplanation to match ruExplanation and turkishText."
+    },
+    {
+      "lessonId": "lesson_tr_a2_02",
+      "file": "m02_a2.json",
+      "field": "carousel[3].naturalTurkish",
+      "severity": "major",
+      "category": "orthography",
+      "before": "Mutfaktaki ocağı kapattın mı? (✅ Oshxonadagi gaz plitasini o‘chirdingmi?)",
+      "after": "Mutfaktaki ocağı kapattın mı?",
+      "reason": "Removed Uzbek translation containing \"x\" and \"‘\" from Turkish display field."
+    },
+    {
+      "lessonId": "lesson_tr_a2_02",
+      "file": "m02_a2.json",
+      "field": "masteryQuestions[1].explanation",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "«su» va «ne» so‘zlari egalik va qaratqichda «y» bog‘lovchi undoshini oladi: suyum, suyun, suyu, suyun (meyve suyu).",
+      "after": "«su» va «ne» so‘zlari egalik va qaratqichda «y» bog‘lovchi undoshini oladi: suyum (suvim), suyun (suving / suvning), suyu (suvi → meyve suyu).",
+      "reason": "Disambiguated repeated \"suyun\" (2sg possessive vs genitive) with explicit Uzbek glosses."
+    },
+    {
+      "lessonId": "lesson_tr_a2_02",
+      "file": "m02_a2.json",
+      "field": "masteryQuestions[2].explanations[1]",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "«telefonu» aniq tushum kelishigi (-n-u) bilan to‘ldirilishi kerak.",
+      "after": "«telefonu» faqat «telefonni» degani; «o‘z telefonini» (3-shaxs egalik + «-n-» + tushum) uchun «telefonunu» bo‘lishi kerak.",
+      "reason": "Clarified grammatical reason: bare \"telefonu\" is accusative (\"the phone\"), whereas \"her phone (acc.)\" requires 3sg possessive + buffer -n- + accusative (\"telefonunu\")."
+    },
+    {
+      "lessonId": "lesson_tr_a2_03",
+      "file": "m02_a2.json",
+      "field": "dialogueLines[1].uz",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "Ajoyib o‘tdi! Ertalab beshda turdik, Göremeda sharga chiqdik va quyosh chiqishini tomosha qildik.",
+      "after": "Ajoyib o‘tdi! Ertalab beshda turdik, Göreme'da sharga chiqdik va quyosh chiqishini tomosha qildik.",
+      "reason": "Standardized proper-noun apostrophe for Turkish toponym in Uzbek (\"Göremeda\" -> \"Göreme'da\")."
+    },
+    {
+      "lessonId": "lesson_tr_a2_03",
+      "file": "m02_a2.json",
+      "field": "dialogueLines[3].tr",
+      "severity": "major",
+      "category": "orthography",
+      "before": "Evet, rehberimiz söyledi. Bir de yeraltı şehrini gezdik; eskiden orada binlerce insan yaşamış!",
+      "after": "Evet, rehberimiz söyledi. Bir de yer altı şehrini gezdik; eskiden orada binlerce insan yaşamış!",
+      "reason": "TDK spelling fix: concrete physical underground city is written separately (\"yer altı şehrini\", not \"yeraltı şehrini\")."
+    },
+    {
+      "lessonId": "lesson_tr_a2_03",
+      "file": "m02_a2.json",
+      "field": "carousel[1].turkishText",
+      "severity": "major",
+      "category": "orthography",
+      "before": "iptal olmuş (bo‘libdi) · yaşamış (yashagan ekan) · uyumuşum (uxlab qolibman!)",
+      "after": "iptal olmuş · yaşamış · uyumuşum",
+      "reason": "Removed Uzbek glosses containing \"‘\" and \"q\" from Turkish display field."
+    },
+    {
+      "lessonId": "lesson_tr_a2_03",
+      "file": "m02_a2.json",
+      "field": "carousel[1].uzExplanation",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "O‘zbek tilidagi «-ibdi / -gan ekan» ning aynan turkcha muqobili! 1) Boshqadan eshitish («Dün kar yağmış»), 2) Kutilmaganda sezib qolish («Aaa, otobüsü kaçırmışım!»), 3) Ertak/tarix («Eskiden burada yaşamışlar»).",
+      "after": "O‘zbek tilidagi «-ibdi / -gan ekan» ning aynan turkcha muqobili! 1) Boshqadan eshitish («Dün kar yağmış», «uçuşlar iptal olmuş»), 2) Kutilmaganda sezib qolish («Aaa, otobüsü kaçırmışım!», «uyumuşum» = uxlab qolibman), 3) Ertak/tarix («Eskiden burada yaşamışlar»).",
+      "reason": "Explicitly included \"iptal olmuş\" and \"uyumuşum\" inside uzExplanation after cleaning turkishText."
+    },
+    {
+      "lessonId": "lesson_tr_a2_03",
+      "file": "m02_a2.json",
+      "field": "carousel[1].ruExplanation",
+      "severity": "minor",
+      "category": "russian_translation",
+      "before": "Используется для: 1) пересказа с чужих слов, 2) внезапного открытия («Ой, я проспал!» — Uyumuşum!), 3) исторических легенд и сказок.",
+      "after": "Используется для: 1) пересказа с чужих слов (iptal olmuş), 2) внезапного открытия («Ой, я уснул/проспал!» — Uyumuşum!), 3) исторических легенд и сказок (yaşamış).",
+      "reason": "Explicitly linked \"iptal olmuş\" and \"yaşamış\" in ruExplanation for clarity."
+    },
+    {
+      "lessonId": "lesson_tr_a2_03",
+      "file": "m02_a2.json",
+      "field": "carousel[2].turkishText",
+      "severity": "major",
+      "category": "orthography",
+      "before": "Çok güzel oldu! (ko‘rdim)  vs  Çok güzel olmuş! (ko‘rib hayratlandim)",
+      "after": "Çok güzel oldu!  vs  Çok güzel olmuş!",
+      "reason": "Removed Uzbek glosses containing \"‘\" from Turkish display field."
+    },
+    {
+      "lessonId": "lesson_tr_a2_03",
+      "file": "m02_a2.json",
+      "field": "carousel[2].uzExplanation",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "Do‘stingizning yangi soch turmagini ko‘rganda «Saçın çok güzel olmuş!» (-muş = zo‘r bo‘libdi!) deyiladi — «oldu» emas! Bu turk tilida samimiy hayrat va maqtov ohangini beradi.",
+      "after": "Do‘stingizning yangi soch turmagini ko‘rganda «Saçın çok güzel olmuş!» (-muş = zo‘r bo‘libdi!) deyiladi — «oldu» (o‘zim jarayonni ko‘rdim) emas! Bu turk tilida samimiy hayrat va maqtov ohangini beradi.",
+      "reason": "Preserved the witnessed nuance of \"oldu\" inside uzExplanation after cleaning turkishText."
+    },
+    {
+      "lessonId": "lesson_tr_a2_03",
+      "file": "m02_a2.json",
+      "field": "carousel[3].turkishText",
+      "severity": "major",
+      "category": "orthography",
+      "before": "kızmak (jahli chiqmoq)  ≠  ısınmak (isinmoq / qizimoq)",
+      "after": "kızmak ≠ ısınmak",
+      "reason": "Removed Uzbek glosses containing \"q\" from Turkish display field."
+    },
+    {
+      "lessonId": "lesson_tr_a2_03",
+      "file": "m02_a2.json",
+      "field": "carousel[3].naturalTurkish",
+      "severity": "major",
+      "category": "orthography",
+      "before": "Bugün Kapadokya'da hava çok ısındı! (✅ Havo juda isidi)",
+      "after": "Bugün Kapadokya'da hava çok ısındı!",
+      "reason": "Removed Uzbek translation and redundant checkmark from Turkish display field."
+    },
+    {
+      "lessonId": "lesson_tr_a2_03",
+      "file": "m02_a2.json",
+      "field": "speaking.modelReplies[1]",
+      "severity": "major",
+      "category": "orthography",
+      "before": "Çok güzel geçti, hava da çok ısındı. Eski yeraltı şehrinde binlerce kişi yaşamış!",
+      "after": "Çok güzel geçti, hava da çok ısındı. Eski yer altı şehrinde binlerce kişi yaşamış!",
+      "reason": "TDK spelling fix: concrete physical underground city is written separately (\"yer altı şehrinde\")."
+    },
+    {
+      "lessonId": "lesson_tr_a2_03",
+      "file": "m02_a2.json",
+      "field": "uzbekTrap.question.explanations[3]",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "«sıcaklamak» standart adabiy turk tilida tabiiy emas.",
+      "after": "«sıcaklamak» ob-havo uchun emas, odamning issiqlab ketishi uchun ishlatiladi (masalan: Çok sıcakladım).",
+      "reason": "Refined lexical note: \"sıcaklamak\" is a real Turkish verb used for people feeling hot (\"Çok sıcakladım\"), not for weather (\"hava\")."
+    },
+    {
+      "lessonId": "lesson_tr_a2_03",
+      "file": "m02_a2.json",
+      "field": "masteryQuestions[2].dialogueContext[0]",
+      "severity": "critical",
+      "category": "pedagogy",
+      "before": "Emel: Yeni kestirdiğin saçın nasıl duruyor bakayım!",
+      "after": "Emel: Saçımı yeni kestirdim, nasıl duruyor?",
+      "reason": "Fixed speaker-perspective inversion: Emel previously asked to see Sardor's haircut (\"kestirdiğin saçın\") yet Sardor answered \"Çok yakışmış, harika olmuş!\" while the prompt asks to compliment a friend's new look. Changed Emel's line to \"Saçımı yeni kestirdim, nasıl duruyor?\"."
+    },
+    {
+      "lessonId": "lesson_tr_a2_04",
+      "file": "m02_a2.json",
+      "field": "dialogueLines[4].tr",
+      "severity": "major",
+      "category": "orthography",
+      "before": "Saat 10:30'da B4 kapısından kalkacak, 11:45'te İzmir'e varacaksınız. İyi uçuşlar!",
+      "after": "Saat 10.30'da B4 kapısından kalkacak, 11.45'te İzmir'e varacaksınız. İyi uçuşlar!",
+      "reason": "TDK Yazım Kılavuzu requires a dot rather than colon in Turkish clock times (\"10.30'da\", \"11.45'te\")."
+    },
+    {
+      "lessonId": "lesson_tr_a2_04",
+      "file": "m02_a2.json",
+      "field": "carousel[0].pronunciation",
+      "severity": "minor",
+      "category": "naturalness",
+      "before": "[a-la-ca-IM · gi-de-ce-İM · ver-me-ye-ce-İM]",
+      "after": "[a-la-CA-ım · gi-de-CE-im · ver-me-ye-CE-im]",
+      "reason": "Corrected future-tense stress before unstressed 1st-person endings ([a-la-CA-ım], [gi-de-CE-im], [ver-me-ye-CE-im])."
+    },
+    {
+      "lessonId": "lesson_tr_a2_04",
+      "file": "m02_a2.json",
+      "field": "carousel[1].uzExplanation",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "«biniş kartı» = chiqish taloni (boarding pass), «kapı» = gate/darvoza, «cam kenarı» = deraza yoni, «aktarma» = o‘tish/peresadka, «rötar» = reys kechikishi.",
+      "after": "«biniş kartı» = chiqish taloni (boarding pass), «kapı» = gate/darvoza, «cam kenarı» = deraza yoni, «koridor» = yo‘lak tomoni, «aktarma» = o‘tish/peresadka, «rötar» = reys kechikishi.",
+      "reason": "Added missing definition of \"koridor\" so all 6 words promised in the slide title are explained."
+    },
+    {
+      "lessonId": "lesson_tr_a2_04",
+      "file": "m02_a2.json",
+      "field": "carousel[1].ruExplanation",
+      "severity": "minor",
+      "category": "russian_translation",
+      "before": "«biniş kartı» — посадочный талон, «kapı» — выход, «cam kenarı» — у окна, «aktarma» — пересадка, «rötar» — задержка рейса.",
+      "after": "«biniş kartı» — посадочный талон, «kapı» — выход, «cam kenarı» — у окна, «koridor» — у прохода, «aktarma» — пересадка, «rötar» — задержка рейса.",
+      "reason": "Added missing Russian definition of \"koridor\" so all 6 words promised in the slide title are explained."
+    },
+    {
+      "lessonId": "lesson_tr_a2_04",
+      "file": "m02_a2.json",
+      "field": "carousel[2].turkishText",
+      "severity": "major",
+      "category": "orthography",
+      "before": "Yozuv: yarın geleceğim  |  Jonli nutq: [yarın geleceem / gelecem]",
+      "after": "yarın geleceğim  →  [yarın geleceem / gelecem]",
+      "reason": "Removed Uzbek labels (\"Yozuv:\", \"Jonli nutq:\" containing \"q\") from Turkish display field."
+    },
+    {
+      "lessonId": "lesson_tr_a2_04",
+      "file": "m02_a2.json",
+      "field": "carousel[3].turkishText",
+      "severity": "major",
+      "category": "orthography",
+      "before": "İzmir'e gideceğim (yo‘lga chiqaman)  vs  İzmir'e saat 11'de varacağım (yetib boraman)",
+      "after": "İzmir'e gideceğim  vs  İzmir'e saat 11'de varacağım",
+      "reason": "Removed Uzbek glosses containing \"‘\" and \"q\" from Turkish display field."
+    },
+    {
+      "lessonId": "lesson_tr_a2_04",
+      "file": "m02_a2.json",
+      "field": "carousel[3].naturalTurkish",
+      "severity": "major",
+      "category": "orthography",
+      "before": "Yarın arkadaşımla sinemaya gideceğim. (✅ Ertaga do‘stim bilan kinoga boraman)",
+      "after": "Yarın arkadaşımla sinemaya gideceğim.",
+      "reason": "Removed Uzbek translation containing \"‘\" from Turkish display field."
+    },
+    {
+      "lessonId": "lesson_tr_a2_04",
+      "file": "m02_a2.json",
+      "field": "speaking.pronunciationGuide",
+      "severity": "minor",
+      "category": "naturalness",
+      "before": "[iz-mi-RE u-ça-ca-IM · ba-GAJ ver-me-ye-ce-İM · cam ke-na-RI a-la-bi-LİR mi-yim]",
+      "after": "[İZ-mi-re u-ça-CA-ım · ba-GAJ ver-me-ye-CE-im · cam ke-na-RI a-la-bi-LİR mi-yim]",
+      "reason": "Corrected authentic Turkish initial stress on place name \"İzmir\" ([İZ-mi-re]) and future-tense stress ([u-ça-CA-ım], [ver-me-ye-CE-im])."
+    },
+    {
+      "lessonId": "lesson_tr_a2_04",
+      "file": "m02_a2.json",
+      "field": "reading.passageTr",
+      "severity": "major",
+      "category": "orthography",
+      "before": "Sayın Yolcumuz, TK2314 sefer sayılı İstanbul–İzmir uçuşunuz yoğun hava trafiği nedeniyle 25 dakika rötar yapacaktır. Uçak saat 10:55'te B7 kapısından kalkacaktır. Biniş kartınız değişmeyecek, yeni kapı ekranlardan duyurulacaktır. Anlayışınız için teşekkür ederiz.",
+      "after": "Sayın Yolcumuz, TK2314 sefer sayılı İstanbul–İzmir uçuşunuz yoğun hava trafiği nedeniyle 25 dakika rötar yapacaktır. Uçak saat 10.55'te B7 kapısından kalkacaktır. Biniş kartınız değişmeyecek, yeni kapı ekranlardan duyurulacaktır. Anlayışınız için teşekkür ederiz.",
+      "reason": "TDK Yazım Kılavuzu requires a dot rather than colon in Turkish clock times (\"10.55'te\")."
+    },
+    {
+      "lessonId": "lesson_tr_a2_05",
+      "file": "m02_a2.json",
+      "field": "dialogueLines[0].tr",
+      "severity": "minor",
+      "category": "naturalness",
+      "before": "Merhaba, kolay gelsin! Şu mavi seramik tabak çok harika görünüyor, fiyatı ne kadar?",
+      "after": "Merhaba, kolay gelsin! Şu mavi seramik tabak gerçekten harika görünüyor, fiyatı ne kadar?",
+      "reason": "Replaced unnatural \"çok harika\" with idiomatic Turkish \"gerçekten harika\" (\"harika\" is an absolute adjective)."
+    },
+    {
+      "lessonId": "lesson_tr_a2_05",
+      "file": "m02_a2.json",
+      "field": "dialogueLines[0].uz",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "Salom, hormang! Anavi ko‘k sopol lagan juda ajoyib ko‘rinyapti, narxi qancha?",
+      "after": "Salom, hormang! Anavi ko‘k sopol lagan rostdan ham ajoyib ko‘rinyapti, narxi qancha?",
+      "reason": "Aligned Uzbek translation (\"rostdan ham ajoyib\") with refined Turkish \"gerçekten harika\"."
+    },
+    {
+      "lessonId": "lesson_tr_a2_05",
+      "file": "m02_a2.json",
+      "field": "dialogueLines[3].tr",
+      "severity": "major",
+      "category": "naturalness",
+      "before": "Hiç merak etmeyin, en sağlam kutumuza özenle sarıyoruz. İkisini alırsanız güzel bir indirim yaparım!",
+      "after": "Hiç merak etmeyin, özenle sarıp en sağlam kutumuza koyuyoruz. İkisini alırsanız güzel bir indirim yaparım!",
+      "reason": "Fixed unnatural verb-case collocation (\"kutumuza sarıyoruz\" = wrap into a box -> \"özenle sarıp en sağlam kutumuza koyuyoruz\")."
+    },
+    {
+      "lessonId": "lesson_tr_a2_05",
+      "file": "m02_a2.json",
+      "field": "dialogueLines[3].uz",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "Hech xavotir olmang, eng mustahkam qutimizga ehtiyotlab o‘rab beramiz. Ikkalasini olsangiz chiroyli chegirma qilib beraman!",
+      "after": "Hech xavotir olmang, ehtiyotlab o‘rab, eng mustahkam qutimizga solib beramiz. Ikkalasini olsangiz chiroyli chegirma qilib beraman!",
+      "reason": "Aligned Uzbek translation with refined Turkish wrapping/boxing collocation."
+    },
+    {
+      "lessonId": "lesson_tr_a2_05",
+      "file": "m02_a2.json",
+      "field": "dialogueLines[3].ru",
+      "severity": "minor",
+      "category": "russian_translation",
+      "before": "Не переживайте, мы бережно упакуем в самую прочную коробку. Если возьмёте обе, сделаю хорошую скидку!",
+      "after": "Не переживайте, мы бережно обернём и положим в нашу самую прочную коробку. Если возьмёте обе, сделаю хорошую скидку!",
+      "reason": "Aligned Russian translation with refined Turkish wrapping/boxing collocation."
+    },
+    {
+      "lessonId": "lesson_tr_a2_05",
+      "file": "m02_a2.json",
+      "field": "carousel[1].turkishText",
+      "severity": "major",
+      "category": "orthography",
+      "before": "harika / muhteşem (ajoyib ✅)  ≠  acayip (g‘alati / ajib ⚠️)",
+      "after": "harika / muhteşem ≠ acayip",
+      "reason": "Removed Uzbek glosses containing \"‘\" from Turkish display field."
+    },
+    {
+      "lessonId": "lesson_tr_a2_05",
+      "file": "m02_a2.json",
+      "field": "carousel[1].naturalTurkish",
+      "severity": "major",
+      "category": "orthography",
+      "before": "Bu elbise harika, bayıldım! (✅ Bu ko‘ylak ajoyib!)",
+      "after": "Bu elbise harika, bayıldım!",
+      "reason": "Removed Uzbek translation containing \"‘\" from Turkish display field."
+    },
+    {
+      "lessonId": "lesson_tr_a2_05",
+      "file": "m02_a2.json",
+      "field": "carousel[2].turkishText",
+      "severity": "major",
+      "category": "orthography",
+      "before": "nazik (xushmuomala / odobli)  ≠  kırılgan / hassas / ince (nozik)",
+      "after": "nazik ≠ kırılgan / hassas / ince",
+      "reason": "Removed Uzbek glosses containing \"x\" from Turkish display field."
+    },
+    {
+      "lessonId": "lesson_tr_a2_05",
+      "file": "m02_a2.json",
+      "field": "carousel[2].naturalTurkish",
+      "severity": "major",
+      "category": "orthography",
+      "before": "Bu cam bardak çok kırılgan, düşerse kırılır. (✅ Stakan juda sinuvchan)",
+      "after": "Bu cam bardak çok kırılgan, düşerse kırılır.",
+      "reason": "Removed Uzbek translation and redundant checkmark from Turkish display field."
+    },
+    {
+      "lessonId": "lesson_tr_a2_06",
+      "file": "m02_a2.json",
+      "field": "dialogueLines[3].tr",
+      "severity": "minor",
+      "category": "naturalness",
+      "before": "Bence sabah çalışmak çok daha iyi, çünkü zihnim taze olur. Gece geç saatte asla ağır yemek yemem ve çalışmam.",
+      "after": "Bence sabah çalışmak çok daha iyi, çünkü zihnim açık olur. Gece geç saatte asla ağır yemek yemem ve çalışmam.",
+      "reason": "Replaced Russian/English calque \"zihnim taze olur\" with authentic Turkish idiom \"zihnim açık olur\"."
+    },
+    {
+      "lessonId": "lesson_tr_a2_06",
+      "file": "m02_a2.json",
+      "field": "carousel[0].turkishText",
+      "severity": "major",
+      "category": "orthography",
+      "before": "Unli: okur, başlar · 1 bo‘g‘in: yapar, açar · Ko‘p bo‘g‘in: çalışır, öğrenir",
+      "after": "okur, başlar (-r) · yapar, açar (-ar/-er) · çalışır, öğrenir (-ır/-ir)",
+      "reason": "Removed Uzbek labels (\"Unli\", \"bo‘g‘in\", \"Ko‘p\") containing \"‘\" from Turkish display field."
+    },
+    {
+      "lessonId": "lesson_tr_a2_06",
+      "file": "m02_a2.json",
+      "field": "carousel[1].pronunciation",
+      "severity": "minor",
+      "category": "naturalness",
+      "before": "[iç-MEM · iç-me-YİZ ≠ ❌ içmezim]",
+      "after": "[İÇ-mem · İÇ-me-yiz ≠ ❌ içmezim]",
+      "reason": "Corrected Turkish negative verb stress to precede negative suffix -me ([İÇ-mem], [İÇ-me-yiz])."
+    },
+    {
+      "lessonId": "lesson_tr_a2_06",
+      "file": "m02_a2.json",
+      "field": "carousel[3].turkishText",
+      "severity": "major",
+      "category": "orthography",
+      "before": "Sanırım (o‘ylashimcha / taxminimcha)  ≠  Sayıyorum (sanayapman: 1, 2, 3)",
+      "after": "Sanırım ≠ Sayıyorum",
+      "reason": "Removed Uzbek glosses containing \"‘\" and \"x\" from Turkish display field."
+    },
+    {
+      "lessonId": "lesson_tr_a2_06",
+      "file": "m02_a2.json",
+      "field": "carousel[3].pronunciation",
+      "severity": "minor",
+      "category": "naturalness",
+      "before": "[sa-NI-rım ≠ sa-yı-YO-rum]",
+      "after": "[sa-NI-rım ≠ sa-YI-yo-rum]",
+      "reason": "Corrected pre--yor stress in \"sayıyorum\" ([sa-YI-yo-rum])."
+    },
+    {
+      "lessonId": "lesson_tr_a2_06",
+      "file": "m02_a2.json",
+      "field": "carousel[3].uzExplanation",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "O‘zbekcha «sanamoq» (1, 2, 3 deb hisoblash) turk tilida «saymak»! Turkcha «sanmak» esa «gumon qilmoq / shunday deb o‘ylamoq» degani: «Sanırım yağmur yağacak» (O‘ylashimcha yomg‘ir yog‘adi).",
+      "after": "O‘zbekcha «sanamoq» (1, 2, 3 deb hisoblash) turk tilida «saymak» («Sayıyorum» = sanayapman)! Turkcha «sanmak» esa «gumon qilmoq / shunday deb o‘ylamoq» degani: «Sanırım yağmur yağacak» (O‘ylashimcha yomg‘ir yog‘adi).",
+      "reason": "Included explicit \"Sayıyorum\" gloss inside uzExplanation after cleaning turkishText."
+    },
+    {
+      "lessonId": "lesson_tr_a2_06",
+      "file": "m02_a2.json",
+      "field": "carousel[3].ruExplanation",
+      "severity": "minor",
+      "category": "russian_translation",
+      "before": "Считать числа — «saymak», а «sanmak» значит «полагать, думать» («Sanırım yarın hava güzel olur»).",
+      "after": "Считать числа — «saymak» («Sayıyorum» = считаю), а «sanmak» значит «полагать, думать» («Sanırım yarın hava güzel olur»).",
+      "reason": "Included explicit \"Sayıyorum\" gloss inside ruExplanation for Uzbek/Russian parity."
+    },
+    {
+      "lessonId": "lesson_tr_a2_06",
+      "file": "m02_a2.json",
+      "field": "carousel[3].naturalTurkish",
+      "severity": "major",
+      "category": "orthography",
+      "before": "Paraları sayıyorum. (✅ Pullarni sanayapman)",
+      "after": "Paraları sayıyorum.",
+      "reason": "Removed Uzbek translation and redundant checkmark from Turkish display field."
+    },
+    {
+      "lessonId": "lesson_tr_a2_06",
+      "file": "m02_a2.json",
+      "field": "grammarLab.title",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "Geniş Zaman zanjiri: aç → açar → açarsınız (va bo‘lishsiz -mem)",
+      "after": "Geniş Zaman zanjiri: aç → açar → açarım (va bo‘lishsiz -mem)",
+      "reason": "Aligned GrammarLab title with actual chain steps (aç → açar → açarım; removed unlisted \"açarsınız\")."
+    },
+    {
+      "lessonId": "lesson_tr_a2_06",
+      "file": "m02_a2.json",
+      "field": "grammarLab.titleRu",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "Широкое время: aç → açar → açarsınız",
+      "after": "Широкое время: aç → açar → açarım",
+      "reason": "Aligned Russian GrammarLab title with actual chain steps (aç → açar → açarım)."
+    },
+    {
+      "lessonId": "lesson_tr_a2_06",
+      "file": "m02_a2.json",
+      "field": "speaking.pronunciationGuide",
+      "severity": "minor",
+      "category": "naturalness",
+      "before": "[ri-CA et-SEM se-Sİ bi-RAZ kı-SAR mı-sı-nız · ben-CE da-HA i-Yİ ça-lı-şı-RIZ]",
+      "after": "[ri-CA et-SEM se-Sİ bi-RAZ kı-SAR mı-sı-nız · BEN-ce da-HA i-Yİ ça-lı-ŞI-rız]",
+      "reason": "Corrected unstressed \"-ce\" ([BEN-ce]) and unstressed 1pl \"-ız\" ([ça-lı-ŞI-rız])."
+    },
+    {
+      "lessonId": "lesson_tr_a2_06",
+      "file": "m02_a2.json",
+      "field": "uzbekTrap.question.text",
+      "severity": "major",
+      "category": "pedagogy",
+      "before": "Geniş zaman bo‘lishsiz 1-shaxs va «sanmak/saymak» xatosini tuzating:",
+      "after": "Geniş zaman bo‘lishsiz 1-shaxs xatosini tuzating:",
+      "reason": "Removed phantom mention of \"«sanmak/saymak»\" from Uzbek prompt: the sentenceWithError tests only 1st-person negative geniş zaman (matches textRu)."
+    },
+    {
+      "lessonId": "lesson_tr_a2_06",
+      "file": "m02_a2.json",
+      "field": "flashcards[1].ipa",
+      "severity": "minor",
+      "category": "naturalness",
+      "before": "[ben-CE / ba-NA gö-RE]",
+      "after": "[BEN-ce / ba-NA gö-RE]",
+      "reason": "Corrected stress on \"Bence\" to [BEN-ce]."
+    },
+    {
+      "lessonId": "lesson_tr_a2_06",
+      "file": "m02_a2.json",
+      "field": "culturalNoteUz",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "Turkiyada «Rica ederim» ikki ma’noda ishlatiladi: «Teşekkür ederim» ga javob sifatida «Arzimaydi!», jumla boshida esa «Iltimos qilaman» («Rica etsem...») sifatida.",
+      "after": "Turkiyada «Rica ederim» — «Teşekkür ederim» ga «Arzimaydi!» deb javob berishda, «Rica etsem...» esa muloyim iltimos qilishda («Iltimos qilsam...») keng ishlatiladi.",
+      "reason": "Aligned Uzbek cultural note with culturalNoteRu to clearly distinguish \"Rica ederim\" (you're welcome) from \"Rica etsem...\" (soft polite request)."
+    }
+  ],
+  "notesForHumanExperts": [
+    "Audio regeneration notice: Turkish text in dialogueLines[].tr or speaking.targetPhrase was edited for TDK correctness or naturalness in lesson_tr_a1_05 (oluyorum -> olurum), lesson_tr_a1_06 (Hemen getiriyorum -> Tabii, hemen getiriyorum...), lesson_tr_a2_01 (Afedersiniz -> Affedersiniz), lesson_tr_a2_03 (yeraltı -> yer altı), lesson_tr_a2_04 (10:30/11:45 -> 10.30/11.45), lesson_tr_a2_05 (çok harika -> gerçekten harika; kutumuza sarıyoruz -> özenle sarıp en sağlam kutumuza koyuyoruz), and lesson_tr_a2_06 (zihnim taze -> zihnim açık). Re-run TTS media generation before shipping so audio tracks match updated transcripts.",
+    "Russian-mode UX note for wrongUzbekTransfer: Several carousel[].wrongUzbekTransfer strings still include brief Uzbek parenthetical glosses (e.g., \"(❌ Avtobusdan yiqildim)\") which render identically in Russian UI mode; consider adding an optional wrongUzbekTransferRu field or keeping wrongUzbekTransfer strictly Turkish with explanations in uzExplanation/ruExplanation.",
+    "UI label leak outside assigned JSON scope: src/features/lesson/TurkishExperienceWidgets.tsx (lines 250 and 258) currently contains Uzbek labels with Turkish letters (\"Özbekçadan köçadigan xato\" and \"Tabiiy turkça variant\") — recommend fixing to \"O‘zbekchadan ko‘chadigan xato\" and \"Tabiiy turkcha variant\" in a UI pass.",
+    "Pedagogical pacing note (lesson_tr_a1_05): Dialogue line 4 now uses idiomatic \"Saat yedide orada olurum.\" (aorist/geniş zaman), which is taught formally in lesson_tr_a2_06. Native Turkish teachers should confirm whether introducing \"orada olurum\" as a fixed formulaic A1 chunk (similar to \"görüşürüz\", \"alabilir miyim\") is preferred over rewriting the line to a near-future motion verb like \"Saat yedide sinemada buluşuyoruz.\".",
+    "Character-to-voice naming convention: Across all 12 lessons, dialogueLines use speaker=\"Ahmet\" (TTS voice tr-TR-AhmetNeural) for the male learner character named \"Sardor\" inside the dialogue text, and some reading/mastery questions refer to him as \"Sardor\" even when his name does not appear in that specific dialogue (e.g. lesson_tr_a1_03 masteryQuestions[0]). Verify this does not confuse learners reading the dialogue transcript.",
+    "Proper-noun & place-name conventions to confirm with a TDK editor: \"Kadıköy iskelesine\" (generic pier vs capitalized \"Kadıköy İskelesi'ne\" in lesson_tr_a2_01 reading), \"Galata Otel'e\" (brand name vs possessive \"Galata Oteli'ne\" in lesson_tr_a1_06 reading), and colloquial \"abicim\" in lesson_tr_a1_03 hookUz (TDK written form \"ağabeyciğim\").",
+    "Pronunciation guide convention: The \"ipa\" and \"pronunciationGuide\" fields use learner-friendly syllable-stress notation (e.g., [MER-ha-ba], [ŞİM-di]) rather than strict IPA. A native Istanbul phonetician should review secondary stress and soft-g ([ğ]) lengthening conventions across all 12 lessons for uniformity."
+  ]
+}

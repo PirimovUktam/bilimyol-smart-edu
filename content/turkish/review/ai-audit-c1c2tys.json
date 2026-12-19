@@ -1,0 +1,501 @@
+{
+  "auditor": "ai-linguistic-qa",
+  "version": "turkish-ai-qa-2026-12-19",
+  "filesAudited": [
+    "m05_c1.json",
+    "m06_c2.json",
+    "m07_tys.json"
+  ],
+  "lessonsAudited": [
+    "lesson_tr_c1_01",
+    "lesson_tr_c1_02",
+    "lesson_tr_c1_03",
+    "lesson_tr_c1_04",
+    "lesson_tr_c1_05",
+    "lesson_tr_c2_01",
+    "lesson_tr_c2_02",
+    "lesson_tr_c2_03",
+    "lesson_tr_c2_04",
+    "lesson_tr_tys_01",
+    "lesson_tr_tys_02",
+    "lesson_tr_tys_03"
+  ],
+  "findingsFixedByLesson": {
+    "module:tr_c1": 4,
+    "lesson_tr_c1_01": 2,
+    "lesson_tr_c1_02": 1,
+    "lesson_tr_c1_03": 3,
+    "lesson_tr_c1_04": 2,
+    "lesson_tr_c1_05": 1,
+    "module:tr_c2": 3,
+    "lesson_tr_c2_01": 3,
+    "lesson_tr_c2_02": 4,
+    "lesson_tr_c2_03": 1,
+    "lesson_tr_c2_04": 4,
+    "module:tr_tys": 3,
+    "lesson_tr_tys_01": 5,
+    "lesson_tr_tys_02": 5,
+    "lesson_tr_tys_03": 4
+  },
+  "totalFindingsFixed": 45,
+  "findings": [
+    {
+      "lessonId": "module:tr_c1",
+      "file": "m05_c1.json",
+      "field": "title",
+      "severity": "major",
+      "category": "orthography",
+      "before": "C1 · Akademik Türkçe, İboralar, Rasmiy Uslub va Tahliliy Esse",
+      "after": "C1 · Akademik Türkçe, Iboralar, Rasmiy Uslub va Tahliliy Esse",
+      "reason": "Uzbek word 'Iboralar' used Turkish dotted capital 'İ' instead of standard Uzbek Latin 'I'."
+    },
+    {
+      "lessonId": "module:tr_c1",
+      "file": "m05_c1.json",
+      "field": "description",
+      "severity": "major",
+      "category": "honest_scope",
+      "before": "Ilmiy maqola annotatsiyalari, deyim va atasözleri, diplomatik-institutsional uslub (-mış bulunmaktadır), panel munozarasi va 200+ so‘zlik TYS C1 tahliliy esseni egallang.",
+      "after": "C1 kirish va asosiy akademik modullar (5 tanlangan dars): ilmiy maqola annotatsiyalari, deyim va atasözleri, diplomatik-institutsional uslub (-mış bulunmaktadır), panel munozarasi va 200+ so‘zlik TYS C1 tahliliy esse asoslari.",
+      "reason": "Reframed honestly as introductory and core academic C1 modules (5 selected lessons) rather than implying full standalone C1 mastery."
+    },
+    {
+      "lessonId": "module:tr_c1",
+      "file": "m05_c1.json",
+      "field": "descriptionRu",
+      "severity": "major",
+      "category": "honest_scope",
+      "before": "Научные аннотации, фразеологизмы и пословицы, дипломатический и институциональный регистр (-mış bulunmaktadır), панельные дебаты и аналитическое эссе TYS C1 (200+ слов).",
+      "after": "Вводные и базовые академические модули C1 (5 избранных уроков): научные аннотации, фразеологизмы и пословицы, дипломатический и институциональный регистр (-mış bulunmaktadır), панельные дебаты и основы аналитического эссе TYS C1 (200+ слов).",
+      "reason": "Aligned Russian description with honest introductory/core C1 module scope."
+    },
+    {
+      "lessonId": "module:tr_c1",
+      "file": "m05_c1.json",
+      "field": "provenance[0]",
+      "severity": "minor",
+      "category": "honest_scope",
+      "before": "BilimYo‘l original CEFR C1 curriculum aligned to YEE Yedi İklim C1, İÜ İstanbul C1, TYS C1 speaking/writing descriptors, and Uzbek L1 contrastive discourse analysis.",
+      "after": "BilimYo‘l original introductory and core CEFR C1 academic modules (5 lessons) aligned to YEE Yedi İklim C1, İÜ İstanbul C1, TYS C1 speaking/writing descriptors, and Uzbek L1 contrastive discourse analysis.",
+      "reason": "Clarified provenance scope as introductory/core selected modules rather than a complete standalone C1 curriculum."
+    },
+    {
+      "lessonId": "lesson_tr_c1_01",
+      "file": "m05_c1.json",
+      "field": "reading.passageTr",
+      "severity": "minor",
+      "category": "orthography",
+      "before": "Kavramsal çerçeve, öz-düzenlemeli öğrenme kuramı üzerine inşa edilmiştir.",
+      "after": "Kavramsal çerçeve, öz düzenlemeli öğrenme kuramı üzerine inşa edilmiştir.",
+      "reason": "Per TDK Yazım Kılavuzu, Turkish compound modifiers ('öz düzenlemeli') are written separately without an English-style hyphen."
+    },
+    {
+      "lessonId": "lesson_tr_c1_01",
+      "file": "m05_c1.json",
+      "field": "masteryQuestions[1].explanations[1]",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "To‘g‘ri! «nitekim» tasdiqlovchi faktoldi diskurs belgisidir.",
+      "after": "To‘g‘ri! «nitekim» tasdiqlovchi dalil keltiruvchi diskurs belgisidir.",
+      "reason": "Corrected non-standard Uzbek coinage/typo 'faktoldi' to natural Uzbek 'dalil keltiruvchi'."
+    },
+    {
+      "lessonId": "lesson_tr_c1_02",
+      "file": "m05_c1.json",
+      "field": "flashcards[2].example",
+      "severity": "major",
+      "category": "grammar",
+      "before": "Bu tecrübe bana ömür boyu kulağıma küpe oldu.",
+      "after": "Bu tecrübe ömür boyu kulağıma küpe oldu.",
+      "reason": "Removed ungrammatical pleonastic double dative ('bana ... kulağıma') caused by Uzbek L1 transfer ('menga ... saboq bo‘ldi'); 'kulağıma küpe olmak' already contains the dative complement."
+    },
+    {
+      "lessonId": "lesson_tr_c1_03",
+      "file": "m05_c1.json",
+      "field": "carousel[2].uzExplanation",
+      "severity": "minor",
+      "category": "orthography",
+      "before": "(masalan, «altın boynuz» = Haliç, «beyaz altın» = pamuk; diplomatik tilda «ekonomik daralma» = kriz o‘rniga).",
+      "after": "(masalan, «Altın Boynuz» = Haliç, «beyaz altın» = pamuk; diplomatik yumshatishda «ekonomik daralma» = kriz o‘rniga).",
+      "reason": "Capitalized proper geographic appellation 'Altın Boynuz' per TDK and clarified 'ekonomik daralma' as diplomatic softening/euphemism."
+    },
+    {
+      "lessonId": "lesson_tr_c1_03",
+      "file": "m05_c1.json",
+      "field": "carousel[2].ruExplanation",
+      "severity": "major",
+      "category": "russian_translation",
+      "before": "«-makta olup» соединяет два официальных клаузала; «itibarıyla» — «по состоянию на / начиная с».",
+      "after": "«-makta olup» соединяет две официальные части предложения; «itibarıyla» — «по состоянию на / начиная с».",
+      "reason": "Fixed erroneous Russian noun form 'два официальных клаузала' (Russian 'клауза' is feminine) to idiomatic 'две официальные части предложения'."
+    },
+    {
+      "lessonId": "lesson_tr_c1_03",
+      "file": "m05_c1.json",
+      "field": "masteryQuestions[0].explanation",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "rad javobini hurmat va ob’yektiv sabab bilan yumshatib beradi.",
+      "after": "rad javobini hurmat va obyektiv sabab bilan yumshatib beradi.",
+      "reason": "Standardized Uzbek Latin spelling ('obyektiv' without apostrophe, consistent with lesson_tr_c1_01)."
+    },
+    {
+      "lessonId": "lesson_tr_c1_04",
+      "file": "m05_c1.json",
+      "field": "carousel[3].ruExplanation",
+      "severity": "major",
+      "category": "orthography",
+      "before": "но никак не «справлятьcя о здоровье» («hâl hatır sormak»).",
+      "after": "но никак не «справляться о здоровье» («hâl hatır sormak»).",
+      "reason": "Replaced stray Latin 'c' (U+0063) homoglyph embedded inside Cyrillic word 'справляться' with Cyrillic 'с' (U+0441)."
+    },
+    {
+      "lessonId": "lesson_tr_c1_04",
+      "file": "m05_c1.json",
+      "field": "culturalNoteUz",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "fikringizga qo‘shilmaydigan hayoliy raqib nuqtayi nazarini ham eslatib o‘tish",
+      "after": "fikringizga qo‘shilmaydigan xayoliy raqib nuqtayi nazarini ham eslatib o‘tish",
+      "reason": "Corrected Uzbek orthography: 'xayoliy' (with 'x', from 'xayol'), not 'hayoliy'."
+    },
+    {
+      "lessonId": "lesson_tr_c1_05",
+      "file": "m05_c1.json",
+      "field": "reinforcement.explanation",
+      "severity": "major",
+      "category": "grammar",
+      "before": "«yadsımak» (inkor etmoq) + imkonsizlik + majhul + shart = «yadsınamasa da» (inkor etib bo‘lmasa-da) — C1 esse uslubining yorqin belgisi.",
+      "after": "«yadsımak» (inkor etmoq) + majhul (-n) + imkonsizlik (-ama) + shart (-sa) + da = «yadsınamasa da» (inkor etib bo‘lmasa-da) — C1 esse uslubining yorqin belgisi.",
+      "reason": "Fixed inverted Turkish morpheme sequence: passive voice '-n' (majhul) strictly precedes impotential '-ama' (imkonsizlik)."
+    },
+    {
+      "lessonId": "module:tr_c2",
+      "file": "m06_c2.json",
+      "field": "description",
+      "severity": "critical",
+      "category": "honest_scope",
+      "before": "Nozik pragmatik yuklamalar (hani, sanki, meğer, nitekim, bilakis), adabiy-falsafiy matnlar, devrik cümle, huquqiy-iqtisodiy muzokara va madaniyatlararo sintez orqali C2 darajasiga chiqing.",
+      "after": "C2 kirish va uslubiy mahorat tanlovi (4 tanlangan dars): nozik pragmatik yuklamalar (hani, sanki, meğer, nitekim, bilakis), adabiy-falsafiy matnlar, devrik cümle, huquqiy-iqtisodiy muzokara va madaniyatlararo sintez bo‘yicha kirish modullari.",
+      "reason": "Removed overclaim 'orqali C2 darajasiga chiqing' (claiming full C2 mastery from 4 lessons) and reframed honestly as 'C2 kirish va uslubiy mahorat tanlovi'."
+    },
+    {
+      "lessonId": "module:tr_c2",
+      "file": "m06_c2.json",
+      "field": "descriptionRu",
+      "severity": "major",
+      "category": "honest_scope",
+      "before": "Тонкие прагматические частицы (hani, sanki, meğer, nitekim, bilakis), литературно-философские тексты, инверсия (devrik cümle), юридико-экономические переговоры и межкультурный синтез уровня C2.",
+      "after": "Вводный курс C2 и подборка модулей стилистического мастерства (4 избранных урока): тонкие прагматические частицы (hani, sanki, meğer, nitekim, bilakis), литературно-философские тексты, инверсия (devrik cümle), юридико-экономические переговоры и межкультурный синтез.",
+      "reason": "Aligned Russian description with honest introductory C2 stylistic selection framing."
+    },
+    {
+      "lessonId": "module:tr_c2",
+      "file": "m06_c2.json",
+      "field": "provenance[0]",
+      "severity": "minor",
+      "category": "honest_scope",
+      "before": "BilimYo‘l original CEFR C2 curriculum aligned to CEFR Companion Volume C2 mastery descriptors, YEE Yedi İklim C2 stylistic benchmarks, and Uzbek–Turkish contrastive pragmatics.",
+      "after": "BilimYo‘l original introductory CEFR C2 stylistic selection (4 modules) aligned to CEFR Companion Volume C2 descriptors, YEE Yedi İklim C2 stylistic benchmarks, and Uzbek–Turkish contrastive pragmatics.",
+      "reason": "Clarified provenance as an introductory 4-module C2 stylistic selection rather than a standalone full C2 curriculum."
+    },
+    {
+      "lessonId": "lesson_tr_c2_01",
+      "file": "m06_c2.json",
+      "field": "speaking.targetPhrase (+ pronunciationGuide, meaningUz, meaningRu)",
+      "severity": "major",
+      "category": "naturalness",
+      "before": "Öngörümüz boşa çıkmadı; nitekim son veriler savımızı doğruluyor, bilakis karşı tez zayıflıyor.",
+      "after": "Öngörümüz boşa çıkmadı; nitekim son veriler savımızı zayıflatmadı, bilakis güçlü biçimde doğruladı.",
+      "reason": "In native Turkish (and as taught in this lesson's own grammarLab and q_tr_c2_01_m2), 'bilakis' follows a negated or refuted clause rather than a positive predicate; updated targetPhrase and its synchronized pronunciationGuide/meaningUz/meaningRu."
+    },
+    {
+      "lessonId": "lesson_tr_c2_01",
+      "file": "m06_c2.json",
+      "field": "reading.passageTr",
+      "severity": "major",
+      "category": "orthography",
+      "before": "Kentin tarihi dokusunu koruma iddiasıyla başlatılan proje, ilk duyurulduğunda herkesçe alkışlanmıştı.",
+      "after": "Kentin tarihî dokusunu koruma iddiasıyla başlatılan proje, ilk duyurulduğunda herkesçe alkışlanmıştı.",
+      "reason": "Per TDK Yazım Kılavuzu, adjectival nispet suffix '-î' in 'tarihî' ('historical') requires the circumflex to distinguish it from 'tarihi' ('history of')."
+    },
+    {
+      "lessonId": "lesson_tr_c2_01",
+      "file": "m06_c2.json",
+      "field": "masteryQuestions[0].text",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "«Bu karar krizi hafifletmek şöyle dursun, ___ piyasada panik yarattı.» bo‘sh joyga eng mos juftlik qaysi?",
+      "after": "«Bu karar krizi hafifletmek şöyle dursun, ___ piyasada panik yarattı.» bo‘sh joyga eng mos so‘z qaysi?",
+      "reason": "Fixed inaccurate Uzbek prompt word 'juftlik' ('pair') to 'so‘z' ('word'), since the item has a single blank and single-word options."
+    },
+    {
+      "lessonId": "lesson_tr_c2_02",
+      "file": "m06_c2.json",
+      "field": "dialogueLines[0].tr & dialogueLines[0].ru",
+      "severity": "minor",
+      "category": "orthography",
+      "before": "devrik sözdizimine / (devrik sözdizimi)",
+      "after": "devrik söz dizimine / (devrik söz dizimi)",
+      "reason": "Per TDK Güncel Türkçe Sözlük, 'söz dizimi' is written as two separate words (identical pronunciation, no TTS impact)."
+    },
+    {
+      "lessonId": "lesson_tr_c2_02",
+      "file": "m06_c2.json",
+      "field": "speaking.targetPhrase",
+      "severity": "minor",
+      "category": "orthography",
+      "before": "Yazar, devrik sözdizimiyle okuru edilgen bir izleyici olmaktan çıkarıp metnin ortak kurucusuna dönüştürüyor.",
+      "after": "Yazar, devrik söz dizimiyle okuru edilgen bir izleyici olmaktan çıkarıp metnin ortak kurucusuna dönüştürüyor.",
+      "reason": "Aligned compound spelling 'söz dizimi' to TDK Yazım Kılavuzu (separate words)."
+    },
+    {
+      "lessonId": "lesson_tr_c2_02",
+      "file": "m06_c2.json",
+      "field": "carousel[1].uzExplanation & flashcards[3].backUz & flashcards[3].exampleUz",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "leytemotiv / leytemotivi",
+      "after": "leytmotiv / leytmotivi",
+      "reason": "Corrected Uzbek spelling 'leytemotiv' to standard 'leytmotiv'."
+    },
+    {
+      "lessonId": "lesson_tr_c2_02",
+      "file": "m06_c2.json",
+      "field": "flashcards[0].partOfSpeech",
+      "severity": "minor",
+      "category": "orthography",
+      "before": "dilbilgisi terimi",
+      "after": "dil bilgisi terimi",
+      "reason": "Per TDK Yazım Kılavuzu, 'dil bilgisi' is written separately (consistent with m05_c1.json)."
+    },
+    {
+      "lessonId": "lesson_tr_c2_03",
+      "file": "m06_c2.json",
+      "field": "carousel[4].title",
+      "severity": "major",
+      "category": "false_friend",
+      "before": "kâr ≠ kor · icra ≠ ijro (xususiy ma’no) · dava ≠ davo!",
+      "after": "dava ≠ davo (tedavi) · kâr ≠ kar (qor)!",
+      "reason": "Fixed Uzbek typo 'kor' (which means 'use/benefit', not snow 'qor') to Turkish 'kar (qor)' and removed unexplained 'icra' reference so title matches titleRu, turkishText, and uzExplanation."
+    },
+    {
+      "lessonId": "lesson_tr_c2_04",
+      "file": "m06_c2.json",
+      "field": "reading.passageTr",
+      "severity": "minor",
+      "category": "orthography",
+      "before": "Konuşmacı A (Dilbilimci): ... Moderator Sentezi:",
+      "after": "Konuşmacı A (Dil Bilimci): ... Moderatör Sentezi:",
+      "reason": "Per TDK Güncel Türkçe Sözlük, 'dil bilimci' is written separately and Turkish spelling requires 'Moderatör' with 'ö'."
+    },
+    {
+      "lessonId": "lesson_tr_c2_04",
+      "file": "m06_c2.json",
+      "field": "writing.question.acceptedAnswers",
+      "severity": "major",
+      "category": "answer_key",
+      "before": "[\"şerh\", \"şerhini\"]",
+      "after": "[\"şerh\", \"Değerli sunumunuza küçük bir şerh düşmek isterim\", \"Değerli sunumunuza küçük bir şerh düşmek isterim.\"]",
+      "reason": "Removed ungrammatical accepted answer 'şerhini' ('küçük bir şerhini düşmek' violates Turkish indefinite 'bir' syntax); added full-sentence accepted variants."
+    },
+    {
+      "lessonId": "lesson_tr_c2_04",
+      "file": "m06_c2.json",
+      "field": "uzbekTrap.question.explanation",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "so‘ngra ob’ektiv dalilga tayanib «şerh düşmek» bilan yumshoq e’tiroz kiritiladi.",
+      "after": "so‘ngra obyektiv dalilga tayanib «şerh düşmek» bilan yumshoq e’tiroz kiritiladi.",
+      "reason": "Standardized Uzbek Latin orthography ('obyektiv')."
+    },
+    {
+      "lessonId": "lesson_tr_c2_04",
+      "file": "m06_c2.json",
+      "field": "masteryQuestions[0].dialogueContext[0]",
+      "severity": "minor",
+      "category": "orthography",
+      "before": "Moderator: Üç farklı raporu dinledik; süre dolmadan tek bir sonuç cümlesiyle toparlar mısınız?",
+      "after": "Moderatör: Üç farklı raporu dinledik; süre dolmadan tek bir sonuç cümlesiyle toparlar mısınız?",
+      "reason": "Fixed English-style 'Moderator' in Turkish dialogue context to TDK Turkish 'Moderatör'."
+    },
+    {
+      "lessonId": "module:tr_tys",
+      "file": "m07_tys.json",
+      "field": "description",
+      "severity": "critical",
+      "category": "tys_rules",
+      "before": "2025–2026 TYS 3 sessiyali formatiga (Okuma, Dinleme, Yazma, Konuşma) mos strategiya, vaqt boshqaruvi, chalg‘ituvchi tuzoqlarni yechish va baholash rubrikalari. BilimYo‘l mustaqil tayyorgarlik moduli — rasmiy YEE sertifikati o‘rnini bosmaydi.",
+      "after": "Rasmiy 2026 YEE TYS (180 daq, 100 ball, 3 sessiya) qoidalariga mos strategiya, vaqt boshqaruvi, chalg‘ituvchi tuzoqlar va 4 bo‘lim minimal barajlari (Okuma ≥8, Dinleme ≥6, Yazma ≥16, Konuşma ≥16; B2 46–69 / C1 70–100 + barcha barajlar). BilimYo‘l mustaqil tayyorgarlik moduli — rasmiy YEE sertifikati yoki MTT/Rasch kalibratsiyasi o‘rnini bosmaydi.",
+      "reason": "Aligned module description with official 2026-11-23 YEE TYS rules (180 min total, 100 pts, mandatory 4 section minimums 8/6/16/16, B2/C1 cutoffs + all minimums, explicit disclaimer of no official YEE certification or MTT/Rasch calibration)."
+    },
+    {
+      "lessonId": "module:tr_tys",
+      "file": "m07_tys.json",
+      "field": "descriptionRu",
+      "severity": "critical",
+      "category": "tys_rules",
+      "before": "Стратегии, тайм-менеджмент, разбор ловушек и рубрики оценивания по формату 3 сессий TYS 2025–2026 (Okuma, Dinleme, Yazma, Konuşma). Независимый подготовительный модуль BilimYo‘l — не является официальной сертификацией YEE.",
+      "after": "Стратегии, тайм-менеджмент, разбор ловушек и минимальные пороги 4 секций по официальным правилам YEE TYS 2026 (180 мин, 100 баллов: Okuma ≥8, Dinleme ≥6, Yazma ≥16, Konuşma ≥16; B2 46–69 / C1 70–100 при выполнении всех 4 минимумов). Независимый подготовительный модуль BilimYo‘l — не заменяет официальную сертификацию YEE и не претендует на калибровку MTT/Rasch.",
+      "reason": "Aligned Russian description with official 2026-11-23 YEE TYS rules and explicit disclaimers."
+    },
+    {
+      "lessonId": "module:tr_tys",
+      "file": "m07_tys.json",
+      "field": "provenance[0]",
+      "severity": "major",
+      "category": "tys_rules",
+      "before": "BilimYo‘l original TYS B2–C1 preparation curriculum aligned to the published 2025–2026 Yunus Emre Enstitüsü TYS 3-session, 4-skill structure (Okuma 40q/60m, Dinleme 30q/45m, Yazma 2 tasks/60m, Konuşma 8 tasks/15m). Independent simulation and prep — no official certification claim.",
+      "after": "BilimYo‘l original TYS B2–C1 preparation module aligned to official 2026-11-23 Yunus Emre Enstitüsü TYS rules (180 min total, 100 pts: Okuma 40q/60m/25p min 8; Dinleme 30q/45m/25p min 6; Yazma 2 tasks ≥125w & ≥200w / 60m / 25p min 16; Konuşma 1 independent + 7 interactive / 15m / 25p min 16; B2 = 46–69 & all 4 minimums, C1 = 70–100 & all 4 minimums; failing any minimum denies a certificate regardless of total score). Independent study prep — no official YEE certification or MTT/Rasch calibration claim.",
+      "reason": "Updated provenance with complete, exact 2026-11-23 YEE TYS rules including all 4 section minimums, 180-min total, hard fail rule, and no MTT/Rasch calibration claim."
+    },
+    {
+      "lessonId": "lesson_tr_tys_01",
+      "file": "m07_tys.json",
+      "field": "carousel[0] (title, titleRu, turkishText, uzExplanation, ruExplanation)",
+      "severity": "critical",
+      "category": "tys_rules",
+      "before": "Okuma (40 / 60 daq) + Dinleme (30 / ~45 daq) | Okuma: 40 soru · 60 dk · 25 puan → (Mola yok!) → Dinleme: 30 soru (6 metin) · ~45 dk · 25 puan (no section minimums mentioned)",
+      "after": "Okuma (40 savol / 60 daq, min. 8) + Dinleme (30 savol / 45 daq, min. 6) | Okuma: 40 soru · 60 dk · 25 puan (min. 8) → (Mola yok!) → Dinleme: 30 soru · 45 dk · 25 puan (min. 6) + full 180-min / hard minimum rule explanations",
+      "reason": "Added mandatory official 2026-11-23 YEE section minimums (Okuma ≥8, Dinleme ≥6), exact 45-min Listening duration, and hard certificate-denial rule if any section minimum is missed."
+    },
+    {
+      "lessonId": "lesson_tr_tys_01",
+      "file": "m07_tys.json",
+      "field": "reading.question.text",
+      "severity": "critical",
+      "category": "orthography",
+      "before": "Yuqoridagi parchadan quyidagilardan qaysi biriga ERIŞILABİLİR (to‘g‘ri xulosa chiqarish mumkin)?",
+      "after": "Yuqoridagi parchadan quyidagilardan qaysi biriga ULAŞILABİLİR (to‘g‘ri xulosa chiqarish mumkin)?",
+      "reason": "'ERIŞILABİLİR' contained multiple severe Turkish errors (dotless I instead of İ and impossible back-vowel harmony '-ILABİLİR' on front-vowel 'eriş-') and used the wrong verb instead of the standard TYS stem 'ULAŞILABİLİR' taught in carousel[1]."
+    },
+    {
+      "lessonId": "lesson_tr_tys_01",
+      "file": "m07_tys.json",
+      "field": "writing.question (text, textRu, blankTemplate, acceptedAnswers)",
+      "severity": "major",
+      "category": "answer_key",
+      "before": "text hinted 'ne ___ ___', blankTemplate had '___ ___ ___', acceptedAnswers: [\"ne var ki\", \"Ne var ki\"]",
+      "after": "Unambiguous prompt for full 3-word conjunction, single '___' blankTemplate, acceptedAnswers including full-sentence variants",
+      "reason": "Hinting 'ne ___ ___' in text misled learners into typing 'var ki' (which failed validation against 'ne var ki'); unified with single-blank convention used across all other fill_blank questions."
+    },
+    {
+      "lessonId": "lesson_tr_tys_01",
+      "file": "m07_tys.json",
+      "field": "flashcards[2].exampleUz",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "Reja mukammal edi; biroq byudjet yetmay qoldi.",
+      "after": "Reja mukammal edi; biroq budjet yetmay qoldi.",
+      "reason": "Standardized Uzbek orthography ('budjet', consistent with m05_c1.json)."
+    },
+    {
+      "lessonId": "lesson_tr_tys_01",
+      "file": "m07_tys.json",
+      "field": "masteryQuestions[0] (text, textRu, options[0], explanation, explanationRu, explanations[0])",
+      "severity": "major",
+      "category": "tys_rules",
+      "before": "Okuma (40 savol, 60 daq) tugagach tanaffussiz darhol Dinleme (30 savol, ~45 daq) boshlanadi; jami 50 ball",
+      "after": "Okuma (40 savol, 60 daq, min. 8) tugagach tanaffussiz darhol Dinleme (30 savol, 45 daq, min. 6) boshlanadi; jami 50 ball",
+      "reason": "Updated to exact 45-min Listening duration and added mandatory official section minimums (Okuma ≥8, Dinleme ≥6)."
+    },
+    {
+      "lessonId": "lesson_tr_tys_02",
+      "file": "m07_tys.json",
+      "field": "carousel[0] (turkishText, uzExplanation, ruExplanation)",
+      "severity": "critical",
+      "category": "tys_rules",
+      "before": "1. Bölüm: ≥125 kelime (Dilekçe / E-posta / Grafik) · 20 dk | 2. Bölüm: ≥200 kelime (Kompozisyon) · 40 dk (no Yazma minimum mentioned)",
+      "after": "1. Bölüm: ≥125 kelime (Dilekçe / E-posta / Grafik) · 20 dk | 2. Bölüm: ≥200 kelime (Kompozisyon) · 40 dk | Baraj: en az 16/25 puan + explicit warning in UZ/RU that scoring below 16/25 denies a certificate regardless of total score",
+      "reason": "Added the critical official 2026-11-23 YEE Writing minimum of 16/25 points and hard certificate-denial rule."
+    },
+    {
+      "lessonId": "lesson_tr_tys_02",
+      "file": "m07_tys.json",
+      "field": "carousel[1].turkishText",
+      "severity": "major",
+      "category": "orthography",
+      "before": "Dilekçe: ... Müdürlüğü'ne / Gereğini saygılarımla arz ederim  |  Grafik: belirgin bir artış / yatay seyir / %... oranında gerileme",
+      "after": "Dilekçe: ... Müdürlüğüne / Gereğini saygılarımla arz ederim  |  Grafik: belirgin bir artış / yatay seyir / %... oranında gerileme",
+      "reason": "Per TDK Yazım Kılavuzu, suffixes on institution/kurum/müdürlük names never take an apostrophe ('Müdürlüğüne', matching 'MÜDÜRLÜĞÜNE' in the lesson's own reading passage)."
+    },
+    {
+      "lessonId": "lesson_tr_tys_02",
+      "file": "m07_tys.json",
+      "field": "writing.question.explanation & explanationRu",
+      "severity": "minor",
+      "category": "pedagogy",
+      "before": "Namuna esse ~225 so‘zdan iborat... / Образец содержит ~225 слов...",
+      "after": "Namuna esse ~220 so‘zdan iborat... / Образец содержит ~220 слов...",
+      "reason": "Aligned stated sample word count closer to actual word count (218 words)."
+    },
+    {
+      "lessonId": "lesson_tr_tys_02",
+      "file": "m07_tys.json",
+      "field": "flashcards[3].backUz",
+      "severity": "minor",
+      "category": "uzbek_translation",
+      "before": "Boshqa tomondan (2-nuqtai nazarga o‘tish)",
+      "after": "Boshqa tomondan (2-nuqtayi nazarga o‘tish)",
+      "reason": "Corrected Uzbek spelling 'nuqtai nazar' to standard 'nuqtayi nazar' (matching m05_c1.json)."
+    },
+    {
+      "lessonId": "lesson_tr_tys_02",
+      "file": "m07_tys.json",
+      "field": "masteryQuestions[0] (text, textRu, options[0], explanation, explanationRu, explanations[0])",
+      "severity": "major",
+      "category": "tys_rules",
+      "before": "1-vazifa: ≥125 so‘z (20 daq, dilekçe/form/grafik) · 2-vazifa: ≥200 so‘z (40 daq, kompozitsiya) — jami 60 daq / 25 ball",
+      "after": "1-vazifa: ≥125 so‘z (20 daq) · 2-vazifa: ≥200 so‘z (40 daq) — jami 60 daq / 25 ball, minimal baraj 16 ball",
+      "reason": "Added the mandatory 16/25 Writing minimum per official 2026-11-23 YEE rules."
+    },
+    {
+      "lessonId": "lesson_tr_tys_03",
+      "file": "m07_tys.json",
+      "field": "hookRu",
+      "severity": "minor",
+      "category": "tys_rules",
+      "before": "3-я сессия TYS длится всего ~15 минут, но приносит 25 баллов из 100!",
+      "after": "3-я сессия TYS длится всего 15 минут, но приносит 25 баллов из 100 (обязательный минимум — 16)!",
+      "reason": "Aligned Russian hook to exact official 15-min Speaking duration and mandatory 16/25 minimum."
+    },
+    {
+      "lessonId": "lesson_tr_tys_03",
+      "file": "m07_tys.json",
+      "field": "carousel[0] (title, titleRu, turkishText, uzExplanation, ruExplanation)",
+      "severity": "critical",
+      "category": "tys_rules",
+      "before": "8 vazifa · ~15 daqiqa (1 Monolog + 7 Intervyu) (no Speaking minimum or 180-min total mentioned)",
+      "after": "8 vazifa · 15 daqiqa (1 Monolog + 7 Intervyu · min. 16/25) + exact 180-min / 100-pt structure and all 4 minimums (8/6/16/16) in UZ/RU explanations",
+      "reason": "Added official 15-min exact duration, mandatory 16/25 Speaking minimum, and complete 4-skill minimum overview."
+    },
+    {
+      "lessonId": "lesson_tr_tys_03",
+      "file": "m07_tys.json",
+      "field": "masteryQuestions[0] (text, textRu, options[0], explanation, explanationRu, explanations[0])",
+      "severity": "major",
+      "category": "tys_rules",
+      "before": "Jami 8 vazifa (~15 daq, 25 ball): 1 ta Bağımsız Konuşma (~5 daq) + 7 ta Karşılıklı Konuşma savoli (~10 daq)",
+      "after": "Jami 8 vazifa (15 daq, 25 ball, min. 16 ball): 1 ta Bağımsız Konuşma + 7 ta Karşılıklı Konuşma savoli",
+      "reason": "Updated to exact 15-min official duration and mandatory 16/25 Speaking minimum."
+    },
+    {
+      "lessonId": "lesson_tr_tys_03",
+      "file": "m07_tys.json",
+      "field": "masteryQuestions[2] (text, textRu, options, explanation, explanationRu, explanations)",
+      "severity": "critical",
+      "category": "tys_rules",
+      "before": "B2: 46–69 ball · C1: 70–100 ball (har 4 ko‘nikmadan 25 balldan) — omitted all 4 section minimums and hard fail rule",
+      "after": "B2: 46–69 ball · C1: 70–100 ball HAMDA barcha 4 bo‘lim minimumi bajarilishi shart (Okuma ≥8, Dinleme ≥6, Yazma ≥16, Konuşma ≥16) + explicit 180-min total, certificate-denial rule regardless of total score, and no official YEE / MTT/Rasch calibration disclaimer",
+      "reason": "Previous question implied 46–69 / 70–100 alone grants B2/C1, omitting the decisive official 2026-11-23 YEE rule that failing ANY of the 4 section minimums (8/6/16/16) denies a certificate regardless of total score."
+    }
+  ],
+  "notesForHumanExperts": [
+    "Exact lesson distribution audited: m05_c1.json contains 5 lessons (lesson_tr_c1_01..05), m06_c2.json contains 4 lessons (lesson_tr_c2_01..04), and m07_tys.json contains 3 lessons (lesson_tr_tys_01..03) — 12 lessons total.",
+    "In m06_c2.json and m07_tys.json, 100% of multiple-choice questions currently author correctIndex = 0 (first option). Confirm that Web and Flutter quiz runners shuffle options deterministically at runtime, or vary authored option order during human expert review.",
+    "No IDs, reviewStatus ('published'), or dialogueAudioId mappings were modified. In lesson_tr_c2_02.dialogueLines[0].tr, 'sözdizimine' -> 'söz dizimine' has identical phonetic pronunciation and does not require TTS audio regeneration.",
+    "In m05_c1.json lesson_tr_c1_05, minor stylistic calques ('kristal gibi net' in dialogueLines[0].tr, 'bağımsız araştırma kaslarını' in reading.passageTr, and 'yapay zekâ araçları ... güçlü bir yöntemdir' in sampleResponse) were preserved to avoid unnecessary audio/rubric churn and are flagged for native Turkish stylist review.",
+    "Several long concessive clauses across m05_c1.json and m07_tys.json place a pause comma immediately after '-sa da,' (e.g., 'Her ne kadar ... olsa da, ...'). While common in contemporary Turkish academic prose, strict TDK punctuation rules omit commas after conditional '-sa/-se' and conjunction 'da/de'; confirm preferred house style with TÖMER/YEE experts.",
+    "No lesson was marked human-reviewed; all content remains AI-audited only and awaits native Turkish TÖMER/YEE & Uzbek pedagogical sign-off."
+  ]
+}

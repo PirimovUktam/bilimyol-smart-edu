@@ -134,6 +134,8 @@ Question _parseQuestion(Map<String, dynamic> raw, {bool isPlacement = false}) {
     matchPairs: matchPairs,
     orderedTokens: _strings(raw['orderedTokens']),
     sampleResponse: _optString(raw['sampleResponse']),
+    minWords: raw['minWords'] is num ? (raw['minWords'] as num).toInt() : null,
+    points: raw['points'] is num ? (raw['points'] as num).toDouble() : null,
     rubricCriteria: rubricCriteria,
     selfAssessmentNoticeUz: _optString(raw['selfAssessmentNoticeUz']),
     selfAssessmentNoticeRu: _optString(raw['selfAssessmentNoticeRu']),
@@ -294,8 +296,12 @@ Lesson _parseLesson(Map<String, dynamic> raw) {
   final reinf = _parseQuestion(
     Map<String, dynamic>.from(raw['reinforcementExercise'] as Map),
   );
+  final turkishContent = raw['turkishContent'] is Map
+      ? Map<String, dynamic>.from(raw['turkishContent'] as Map)
+      : null;
+  final id = _string(raw['id']);
   return Lesson(
-    id: _string(raw['id']),
+    id: id,
     courseId: _string(raw['courseId'], turkishCourseId),
     skillId: _string(raw['skillId'], 'skill_tr_speaking'),
     skillDomain: _optString(raw['skillDomain']),
@@ -311,6 +317,11 @@ Lesson _parseLesson(Map<String, dynamic> raw) {
     summaryRu: _optString(raw['summaryRu']),
     officialCefrDisclaimerUz: _optString(raw['officialCefrDisclaimerUz']),
     officialCefrDisclaimerRu: _optString(raw['officialCefrDisclaimerRu']),
+    turkishEditorial: TurkishEditorialStatus.tryParse(
+      turkishContent?['editorial'],
+    ),
+    isTysMockExam:
+        id == 'lesson_tr_tys_99' || turkishContent?['tysExam'] != null,
     steps: steps,
     reinforcementExercise: reinf,
     requiresMastery: false,

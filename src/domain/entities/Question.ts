@@ -65,6 +65,8 @@ export interface Question {
   matchPairs?: WordMatchPair[];
   orderedTokens?: string[];
   sampleResponse?: string;
+  minWords?: number;
+  points?: number;
   rubricCriteria?: RubricCriterion[];
   selfAssessmentNoticeUz?: string;
   selfAssessmentNoticeRu?: string;

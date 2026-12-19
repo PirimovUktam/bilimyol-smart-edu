@@ -4,11 +4,11 @@
   "order": 6,
   "title": "C2 · Uslubiy Mahorat, Adabiy Turkcha va Rasmiy Muzokara",
   "titleRu": "C2 · Стилистическое мастерство, литературный турецкий и официальные переговоры",
-  "description": "Nozik pragmatik yuklamalar (hani, sanki, meğer, nitekim, bilakis), adabiy-falsafiy matnlar, devrik cümle, huquqiy-iqtisodiy muzokara va madaniyatlararo sintez orqali C2 darajasiga chiqing.",
-  "descriptionRu": "Тонкие прагматические частицы (hani, sanki, meğer, nitekim, bilakis), литературно-философские тексты, инверсия (devrik cümle), юридико-экономические переговоры и межкультурный синтез уровня C2.",
+  "description": "C2 kirish va uslubiy mahorat tanlovi (4 tanlangan dars): nozik pragmatik yuklamalar (hani, sanki, meğer, nitekim, bilakis), adabiy-falsafiy matnlar, devrik cümle, huquqiy-iqtisodiy muzokara va madaniyatlararo sintez bo‘yicha kirish modullari.",
+  "descriptionRu": "Вводный курс C2 и подборка модулей стилистического мастерства (4 избранных урока): тонкие прагматические частицы (hani, sanki, meğer, nitekim, bilakis), литературно-философские тексты, инверсия (devrik cümle), юридико-экономические переговоры и межкультурный синтез.",
   "videoAssetId": "video_tr_c2",
   "provenance": [
-    "BilimYo‘l original CEFR C2 curriculum aligned to CEFR Companion Volume C2 mastery descriptors, YEE Yedi İklim C2 stylistic benchmarks, and Uzbek–Turkish contrastive pragmatics."
+    "BilimYo‘l original introductory CEFR C2 stylistic selection (4 modules) aligned to CEFR Companion Volume C2 descriptors, YEE Yedi İklim C2 stylistic benchmarks, and Uzbek–Turkish contrastive pragmatics."
   ],
   "lessons": [
     {
@@ -67,7 +67,7 @@
           "badgeRu": "Открытие и подтверждение · C2",
           "title": "meğer (meğerse) va nitekim farqi",
           "titleRu": "Различие meğer (meğerse) и nitekim",
-          "turkishText": "meğer (+ -mış) = qarasam / ma’lum bo‘lishicha  |  nitekim = darhaqiqat / buning dalili sifatida",
+          "turkishText": "meğer (+ -mış)  |  nitekim",
           "pronunciation": "[me-ER · ni-te-KİM]",
           "uzExplanation": "«Meğer» so‘zlovchining oldingi taxmini noto‘g‘ri chiqqanini va haqiqatni kech anglaganini bildiradi (deyarli doim «-mış» bilan). «Nitekim» esa oldingi fikrni real voqea yoki natija bilan tasdiqlaydi.",
           "ruExplanation": "«Meğer» выражает неожиданное осознание факта вопреки прежним ожиданиям (обычно с -mış). «Nitekim» подтверждает предыдущий тезис реальным следствием или примером."
@@ -78,7 +78,7 @@
           "badgeRu": "Усиление и контраст",
           "title": "üstelik, bilakis va aksine",
           "titleRu": "üstelik, bilakis и aksine",
-          "turkishText": "üstelik = ustiga-ustak  |  bilakis = aksincha (yuqori uslub)  |  şöyle dursun = u yoqda tursin",
+          "turkishText": "üstelik  |  bilakis  |  şöyle dursun",
           "pronunciation": "[üs-te-LİK · bi-la-KİS]",
           "uzExplanation": "«Bilakis» — «aksine» ning yanada rasmiy, adabiy va keskin raddiya tusidagi muqobili. «Üstelik» argumentga kutilmagan og‘irlik qo‘shadi; «X şöyle dursun, Y» konstruksiyasi esa keskin kontrast yaratadi.",
           "ruExplanation": "«Bilakis» — высокий стилистический синоним «aksine» (напротив). «Üstelik» усиливает довод («мало того / к тому же»), а «X şöyle dursun» означает «не говоря уже о X»."
@@ -100,7 +100,7 @@
           "badgeRu": "Узбекский ↔ Турецкий · Прагматика",
           "title": "«Demak» ≠ «meğer», «balki» ≠ «bilakis»!",
           "titleRu": "Точные соответствия прагматических маркеров",
-          "turkishText": "meğer (ma’lum bo‘lishicha, kutilmaganda)  ≠  demek ki (mantiqiy xulosa)",
+          "turkishText": "meğer ≠ demek ki",
           "uzExplanation": "O‘zbek tilida «ekan» qo‘shimchasi ham xulosani, ham kutilmagan kashfiyotni bera oladi. Turk tilida mantiqiy xulosa uchun «demek ki», avvalgi yanglish tasavvur fosh bo‘lganda esa «meğer» ishlatiladi.",
           "ruExplanation": "В турецком чётко различаются логический вывод («demek ki») и неожиданное разоблачение прежней иллюзии («meğer ... -mış»).",
           "wrongUzbekTransfer": "Demek ki o yıllardır bizi kandırıyormuş, ben hiç bilmiyordum! (❌ zaif ohang)",
@@ -112,7 +112,7 @@
           "badgeRu": "Ложный друг · C2",
           "title": "manidar ≠ ma’noli (oddiy) · bilakis ≠ balki!",
           "titleRu": "manidar (многозначительный/ироничный) и bilakis (напротив)",
-          "turkishText": "manidar (kinoyali / tagma’noli)  ≠  anlamlı (mazmunli)  |  bilakis ≠ belki",
+          "turkishText": "manidar ≠ anlamlı  |  bilakis ≠ belki",
           "pronunciation": "[ma-ni-DAR · bi-la-KİS]",
           "uzExplanation": "O‘zbekcha «ma’noli» ijobiy mazmunni bildiradi, turkcha «manidar» esa ko‘pincha shubhali, kinoyali yoki tagida boshqa niyat yotgan holatga aytiladi («manidar bir sessizlik»). «Bilakis» ham «balki» (belki) emas, «aksincha» degani!",
           "ruExplanation": "«Manidar» в турецком чаще несёт оттенок иронии или скрытого подтекста («многозначительное молчание»), а «bilakis» означает «напротив», а не «возможно» («belki»).",
@@ -150,7 +150,12 @@
         "challengePromptUz": "Avvalgi bashoratning amalda tasdiqlanganini ifodalash uchun qaysi bog‘lovchi eng aniq mos keladi?",
         "challengePromptRu": "Какой маркер точнее всего подтверждает, что прежний прогноз сбылся на практике?",
         "challengeStem": "Ekonomistler enflasyonun yıl sonunda yavaşlayacağını öngörmüştü; ___ aralık verileri belirgin bir düşüş gösterdi.",
-        "challengeOptions": ["nitekim", "bilakis", "meğer", "hani"],
+        "challengeOptions": [
+          "nitekim",
+          "bilakis",
+          "meğer",
+          "hani"
+        ],
         "correctOptionIndex": 0,
         "explanationUz": "Oldingi bashorat amalda o‘z tasdig‘ini topgani uchun «nitekim» (darhaqiqat / buning natijasi o‘laroq) yagona aniq tanlovdir.",
         "explanationRu": "Поскольку прежний прогноз подтвердился данными, единственно точным маркером является «nitekim»."
@@ -158,10 +163,10 @@
       "speaking": {
         "scenario": "Akademik munozarada yumshoq kinoya va aniq raddiya bildirish",
         "scenarioRu": "Умеренная ирония и точное возражение в академической дискуссии",
-        "targetPhrase": "Öngörümüz boşa çıkmadı; nitekim son veriler savımızı doğruluyor, bilakis karşı tez zayıflıyor.",
-        "pronunciationGuide": "[ön-gö-rü-MÜZ bo-ŞA çık-ma-dı · ni-te-KİM son ve-ri-LER sa-vı-mı-ZI doğ-ru-lu-YOR]",
-        "meaningUz": "Bashoratimiz bekorga ketmadi; darhaqiqat so‘nggi ma’lumotlar tezisimizni tasdiqlamoqda, aksincha qarshi tezis zaiflashmoqda.",
-        "meaningRu": "Наш прогноз не был напрасным; действительно, последние данные подтверждают наш тезис, а контртезис, напротив, ослабевает.",
+        "targetPhrase": "Öngörümüz boşa çıkmadı; nitekim son veriler savımızı zayıflatmadı, bilakis güçlü biçimde doğruladı.",
+        "pronunciationGuide": "[ön-gö-rü-MÜZ bo-ŞA çık-ma-dı · ni-te-KİM son ve-ri-LER sa-vı-mı-ZI za-yıf-lat-ma-dı · bi-la-KİS güç-LÜ bi-çim-DE doğ-ru-la-DI]",
+        "meaningUz": "Bashoratimiz bekorga ketmadi; darhaqiqat so‘nggi ma’lumotlar tezisimizni zaiflashtirmadi, aksincha kuchli tarzda tasdiqladi.",
+        "meaningRu": "Наш прогноз не был напрасным; действительно, последние данные не ослабили наш тезис, а, напротив, убедительно подтвердили его.",
         "roleplayPromptTr": "Bu reformun kısa vadede verimliliği düşürdüğünü iddia edenler var; siz ne dersiniz?",
         "roleplayPromptUz": "Bu islohot qisqa muddatda samaradorlikni pasaytirganini da’vo qiluvchilar bor; siz nima deysiz?",
         "roleplayPromptRu": "Некоторые утверждают, что эта реформа снизила эффективность в краткосрочной перспективе; что вы ответите?",
@@ -181,7 +186,7 @@
       "reading": {
         "title": "Sharhlovchi maqolasidan parcha",
         "titleRu": "Фрагмент аналитической колонки",
-        "passageTr": "Kentin tarihi dokusunu koruma iddiasıyla başlatılan proje, ilk duyurulduğunda herkesçe alkışlanmıştı. Hani yıllardır beklenen o hassas restorasyon nihayet gerçekleşecekti ya; meğer ihale şartnamesinde özgün cephelerin korunmasına dair bağlayıcı tek bir madde bile bulunmuyormuş. Nitekim inşaatın üçüncü ayında yüzyıllık taş kemerler yerini cam bloklara bıraktı. Yetkililer ise sanki kamuoyu hiçbir şey fark etmemiş gibi, projeyi «çağdaş uyarlama» diye savunuyor; üstelik eleştirileri «gelişmeye direnmek» biçiminde yaftalıyor.",
+        "passageTr": "Kentin tarihî dokusunu koruma iddiasıyla başlatılan proje, ilk duyurulduğunda herkesçe alkışlanmıştı. Hani yıllardır beklenen o hassas restorasyon nihayet gerçekleşecekti ya; meğer ihale şartnamesinde özgün cephelerin korunmasına dair bağlayıcı tek bir madde bile bulunmuyormuş. Nitekim inşaatın üçüncü ayında yüzyıllık taş kemerler yerini cam bloklara bıraktı. Yetkililer ise sanki kamuoyu hiçbir şey fark etmemiş gibi, projeyi «çağdaş uyarlama» diye savunuyor; üstelik eleştirileri «gelişmeye direnmek» biçiminde yaftalıyor.",
         "question": {
           "id": "q_tr_c2_01_read",
           "skillDomain": "reading",
@@ -215,7 +220,10 @@
           "text": "Kutilmagan haqiqat fosh bo‘lganini («qarasak / ma’lum bo‘lishicha») bildiruvchi C2 yuklamasini yozing:",
           "textRu": "Впишите частицу уровня C2, выражающую неожиданное осознание вопреки прежнему мнению:",
           "blankTemplate": "Onun teklifimize karşı çıktığını sanıyorduk; ___ en başından beri projeyi gizlice destekliyormuş.",
-          "acceptedAnswers": ["meğer", "meğerse"],
+          "acceptedAnswers": [
+            "meğer",
+            "meğerse"
+          ],
           "explanation": "Oldingi taxminga zid haqiqatni «-yormuş» bilan ochuvchi yuklama — «meğer» (yoki «meğerse»).",
           "explanationRu": "Для выражения неожиданного факта вопреки прежнему представлению с формой -yormuş используется «meğer» / «meğerse».",
           "wrongFeedback": "Avvalgi yanglish tasavvurning aksini «-mış/-yormuş» bilan bildiruvchi kashfiyot yuklamasini eslang (m... bilan boshlanadi).",
@@ -300,9 +308,14 @@
           "skillDomain": "vocab",
           "questionType": "multiple_choice",
           "difficulty": "hard",
-          "text": "«Bu karar krizi hafifletmek şöyle dursun, ___ piyasada panik yarattı.» bo‘sh joyga eng mos juftlik qaysi?",
+          "text": "«Bu karar krizi hafifletmek şöyle dursun, ___ piyasada panik yarattı.» bo‘sh joyga eng mos so‘z qaysi?",
           "textRu": "Выберите наиболее точное слово для пропуска в контрастной конструкции:",
-          "options": ["bilakis", "nitekim", "hani", "sanki"],
+          "options": [
+            "bilakis",
+            "nitekim",
+            "hani",
+            "sanki"
+          ],
           "correctIndex": 0,
           "explanation": "«... şöyle dursun» (u yoqda tursin) kutilgan natijaning tamoman teskarisini kiritadi — «bilakis» (aksincha) usluban mukammal mos keladi.",
           "explanationRu": "Конструкция «şöyle dursun» усиливает контраст, который идеально завершает «bilakis» (напротив).",
@@ -432,9 +445,9 @@
         {
           "speaker": "Emel",
           "voice": "tr-TR-EmelNeural",
-          "tr": "Bu denemede yazarın kurallı cümlelerden bilinçli biçimde kaçınıp devrik sözdizimine yaslanması dikkatinizi çekti mi?",
+          "tr": "Bu denemede yazarın kurallı cümlelerden bilinçli biçimde kaçınıp devrik söz dizimine yaslanması dikkatinizi çekti mi?",
           "uz": "Bu esseda muallifning oddiy qoidali gaplardan ongli ravishda qochib, devrik (inversiyali) sintaksisga tayanishi e’tiboringizni tortdimi?",
-          "ru": "Вы заметили, как автор в этом эссе сознательно уходит от канонического порядка слов и опирается на инверсию (devrik sözdizimi)?"
+          "ru": "Вы заметили, как автор в этом эссе сознательно уходит от канонического порядка слов и опирается на инверсию (devrik söz dizimi)?"
         },
         {
           "speaker": "Ahmet",
@@ -478,7 +491,7 @@
           "titleRu": "Ключевые понятия философского эссе",
           "turkishText": "özne · izlek · sav · açmaz · tin · süreklilik · kırılma · ironik mesafe",
           "pronunciation": "[öz-NE · iz-LEK · aç-MAZ]",
-          "uzExplanation": "«İzlek» = bosh mavzu (leytemotiv), «sav» = tezis, «açmaz» = boshi berk ko‘cha (dilemma/aporiya), «süreklilik» = uzluksizlik, «kırılma» = burilish/uzilish nuqtasi.",
+          "uzExplanation": "«İzlek» = bosh mavzu (leytmotiv), «sav» = tezis, «açmaz» = boshi berk ko‘cha (dilemma/aporiya), «süreklilik» = uzluksizlik, «kırılma» = burilish/uzilish nuqtasi.",
           "ruExplanation": "«İzlek» — сквозная тема, «sav» — тезис, «açmaz» — тупик/дилемма, «süreklilik» — преемственность, «kırılma» — перелом/разрыв."
         },
         {
@@ -497,7 +510,7 @@
           "badgeRu": "Узбекский ↔ Турецкий · Стиль",
           "title": "Inversiyada vergul va ohang intizomi",
           "titleRu": "Пунктуация и регистр инверсии",
-          "turkishText": "Badiiy esse / nutq: ✅ devrik cümle  |  Rasmiy qaror / ilmiy xulosa: ✅ kurallı cümle",
+          "turkishText": "Edebî deneme / söylev: devrik cümle  |  Resmî karar / bilimsel sonuç: kurallı cümle",
           "uzExplanation": "O‘zbek va turk tillarining ikkalasida ham poetik inversiya bor, biroq turk adabiy esselarida (masalan, Nurullah Ataç an’anasi) devrik cümle tizimli ritm vositasi; ilmiy va huquqiy hujjatlarda esa qat’iy SOV (kurallı) saqlanadi.",
           "ruExplanation": "В турецкой эссеистике (традиция Нуруллаха Атача) devrik cümle — мощный ритмический приём, но в юридических и научных текстах обязателен канонический порядок SOV.",
           "wrongUzbekTransfer": "Reddedilmiştir başvuru kurul tarafından. (❌ Rasmiy qarorda noo‘rin inversiya)",
@@ -509,7 +522,7 @@
           "badgeRu": "Ложный друг · Литература",
           "title": "deneme ≠ tajriba (ilmiy sinov) · kurgu ≠ qurilma!",
           "titleRu": "deneme (эссе) и kurgu (вымысел / монтаж)",
-          "turkishText": "deneme (adabiy esse / urinish)  |  deney (ilmiy tajriba)  |  kurgu (badiiy to‘qima / kompozitsiya)",
+          "turkishText": "deneme  |  deney  |  kurgu",
           "pronunciation": "[de-ne-ME · de-NEY · kur-GU]",
           "uzExplanation": "Adabiy janrda «deneme» — falsafiy-badiiy ESSE! Laboratoriya tajribasi esa «deney» deyiladi. «Kurgu» esa badiiy asarning syujet to‘qimasi (fiction) yoki kino montajini bildiradi.",
           "ruExplanation": "В литературе «deneme» — это эссе, тогда как научный эксперимент — «deney». «Kurgu» означает художественный вымысел, построение сюжета или монтаж."
@@ -558,7 +571,7 @@
       "speaking": {
         "scenario": "Adabiy-falsafiy munozarada matn uslubini og‘zaki sharhlash",
         "scenarioRu": "Устный стилистический комментарий литературно-философского текста",
-        "targetPhrase": "Yazar, devrik sözdizimiyle okuru edilgen bir izleyici olmaktan çıkarıp metnin ortak kurucusuna dönüştürüyor.",
+        "targetPhrase": "Yazar, devrik söz dizimiyle okuru edilgen bir izleyici olmaktan çıkarıp metnin ortak kurucusuna dönüştürüyor.",
         "pronunciationGuide": "[ya-ZAR dev-RİK söz-di-zi-miy-LE o-ku-RU or-TAK ku-ru-cu-su-NA dö-nüş-tü-rü-YOR]",
         "meaningUz": "Muallif devrik sintaksis orqali o‘quvchini passiv kuzatuvchilikdan chiqarib, matnning hammuallifiga aylantirmoqda.",
         "meaningRu": "Через инверсию автор выводит читателя из роли пассивного наблюдателя и делает его соавтором текста.",
@@ -614,8 +627,16 @@
           "difficulty": "hard",
           "text": "Urg‘u «sukunatda» («sessizlikte») so‘ziga tushadigan poetik devrik cümle ni yig‘ing:",
           "textRu": "Соберите поэтическую инверсию с фокусом на слове «sessizlikte» («в тишине рождается истинная мысль»):",
-          "orderedTokens": ["Sessizlikte", "filizlenir", "gerçek", "düşünce"],
-          "acceptedAnswers": ["Sessizlikte filizlenir gerçek düşünce", "Sessizlikte filizlenir gerçek düşünce."],
+          "orderedTokens": [
+            "Sessizlikte",
+            "filizlenir",
+            "gerçek",
+            "düşünce"
+          ],
+          "acceptedAnswers": [
+            "Sessizlikte filizlenir gerçek düşünce",
+            "Sessizlikte filizlenir gerçek düşünce."
+          ],
           "explanation": "«Sessizlikte» kesim («filizlenir») dan bevosita oldin turib bosh urg‘uni oladi, ega («gerçek düşünce») esa post-verbal aks-sado sifatida keladi.",
           "explanationRu": "«Sessizlikte» стоит перед сказуемым «filizlenir» в позиции главного фокуса, а подлежащее «gerçek düşünce» следует после глагола.",
           "wrongFeedback": "Fokusdagi bo‘lak kesimdan («filizlenir») darhol oldin, ega esa kesimdan keyin joylashishi kerak.",
@@ -653,7 +674,7 @@
           "id": "fc_tr_c2_02_1",
           "front": "Devrik cümle",
           "ipa": "[dev-RİK cüm-LE]",
-          "partOfSpeech": "dilbilgisi terimi",
+          "partOfSpeech": "dil bilgisi terimi",
           "backUz": "Kesimi oxirda kelmagan inversiyali gap",
           "backRu": "Предложение с инверсией (сказуемое не в конце)",
           "example": "Yalnızca cesurlar aşar bu eşiği.",
@@ -687,10 +708,10 @@
           "front": "İzlek",
           "ipa": "[iz-LEK]",
           "partOfSpeech": "isim",
-          "backUz": "Bosh mavzu / leytemotiv / yo‘nalish chizig‘i",
+          "backUz": "Bosh mavzu / leytmotiv / yo‘nalish chizig‘i",
           "backRu": "Сквозная тема / лейтмотив / траектория",
           "example": "Romanda bellek ve zaman izleği iç içe geçer.",
-          "exampleUz": "Romanda xotira va vaqt leytemotivi o‘zaro uyg‘unlashib ketadi.",
+          "exampleUz": "Romanda xotira va vaqt leytmotivi o‘zaro uyg‘unlashib ketadi.",
           "exampleRu": "В романе лейтмотивы памяти и времени переплетаются."
         }
       ],
@@ -889,7 +910,7 @@
           "badgeRu": "Узбекский ↔ Турецкий · Официальный стиль",
           "title": "«Arz etmek» vs «Rica etmek» ierarxiyasi",
           "titleRu": "Иерархия «arz etmek» и «rica etmek»",
-          "turkishText": "Yuqori organga: Bilgilerinize arz ederim  |  Teng/quyi bo‘limga: Gereğini rica ederim",
+          "turkishText": "Üst makama: Bilgilerinize arz ederim  |  Eşit / alt birime: Gereğini rica ederim",
           "uzExplanation": "Turkiya rasmiy yozishmalarida (Resmî Yazışma Kuralları) quyi darajadan yuqoriga «arz ederim», yuqoridan quyiga «rica ederim», teng muassasalar o‘rtasida esa «arz ve rica ederim» ishlatiladi!",
           "ruExplanation": "В турецком делопроизводстве вышестоящему органу пишут «arz ederim», нижестоящему — «rica ederim», равному — «arz ve rica ederim».",
           "wrongUzbekTransfer": "Sayın Bakanım, gereğini rica ederim. (❌ Yuqori rahbarga «rica» noo‘rin)",
@@ -899,9 +920,9 @@
           "kind": "false_friend",
           "badgeUz": "Yalancı Eş Değer · Iqtisod",
           "badgeRu": "Ложный друг · Экономика",
-          "title": "kâr ≠ kor · icra ≠ ijro (xususiy ma’no) · dava ≠ davo!",
+          "title": "dava ≠ davo (tedavi) · kâr ≠ kar (qor)!",
           "titleRu": "dava (судебный иск, НЕ лекарство) и kâr (прибыль)",
-          "turkishText": "dava (sud da’vosi / g‘oya)  ≠  tedavi / ilaç (davo)  |  kâr (foyda) ≠ kar (qor)",
+          "turkishText": "dava ≠ tedavi / ilaç  |  kâr ≠ kar",
           "pronunciation": "[da-VA · kâr (yumshoq k + uzun a)]",
           "uzExplanation": "O‘zbekcha «davo» (shifo) turkchada «tedavi/şifa» bo‘ladi; «dava» esa SUD ISHI, da’vo arizasi («dava açmak» = sudga bermoq)! «Kâr» (foyda) so‘zida esa sirkumfleks (â) shart — aks holda «kar» (qor) bo‘lib qoladi.",
           "ruExplanation": "«Dava» — судебный иск или дело («dava açmak» = подать в суд), а не лечение («tedavi»). «Kâr» (прибыль) пишется с циркумфлексом, в отличие от «kar» (снег)."
@@ -937,7 +958,12 @@
         "challengePromptUz": "«Shartnomani bekor qilish» («fesih» + «-i») so‘zida unli tushishi (ünlü düşmesi) to‘g‘ri qo‘llangan shaklni tanlang:",
         "challengePromptRu": "Выберите форму слова «fesih» (расторжение) с правильным выпадением гласной:",
         "challengeStem": "Sözleşmenin tek taraflı ___ durumunda tazminat ödenir.",
-        "challengeOptions": ["feshi", "fesihi", "feski", "fesıhı"],
+        "challengeOptions": [
+          "feshi",
+          "fesihi",
+          "feski",
+          "fesıhı"
+        ],
         "correctOptionIndex": 0,
         "explanationUz": "«fesih» so‘ziga «-i» egalik qo‘shimchasi qo‘shilganda «i» unlisi tushadi: fesih + i → feshi (xuddi «hüküm → hükmü» kabi).",
         "explanationRu": "При добавлении аффикса «-i» к «fesih» происходит выпадение гласной: feshi."
@@ -1307,7 +1333,7 @@
           "badgeRu": "Ложный друг · Нюанс",
           "title": "isabetli ≠ tasodifiy · şerh ≠ sharh (keng izoh)!",
           "titleRu": "isabetli (меткий) и şerh düşmek (внести оговорку/особое мнение)",
-          "turkishText": "isabetli (o‘rinli / nishonga aniq tekkan)  |  şerh düşmek (rasmiy e’tiroz/ogovorka kiritmoq)",
+          "turkishText": "isabetli  |  şerh düşmek",
           "pronunciation": "[i-sa-bet-Lİ · şerh düş-MEK]",
           "uzExplanation": "«İsabetli bir değerlendirme» — juda aniq va to‘g‘ri baho! «Şerh düşmek» esa oddiy tushuntirish emas, ko‘pincha qarorga yoki fikrga alohida e’tirozli qayd kiritish demakdir.",
           "ruExplanation": "«İsabetli» — меткий, точный. «Şerh düşmek» в дискуссии и праве означает «внести особое мнение / оговорку»."
@@ -1343,7 +1369,12 @@
         "challengePromptUz": "Ikki ma’ruzachining qarashlarini jamlab, keyingi taklifga o‘tish uchun qaysi bog‘lovchi eng tabiiy?",
         "challengePromptRu": "Какая связка наиболее естественно переводит синтез мнений к практическому выводу?",
         "challengeStem": "Her iki uzman da veri şeffaflığını vurguladı; ___ ortak bir izleme platformu kurulması elzemdir.",
-        "challengeOptions": ["buradan hareketle", "söz gelimi", "ne yazık ki", "meğerse"],
+        "challengeOptions": [
+          "buradan hareketle",
+          "söz gelimi",
+          "ne yazık ki",
+          "meğerse"
+        ],
         "correctOptionIndex": 0,
         "explanationUz": "«Buradan hareketle» («shundan kelib chiqqan holda») sintez qilingan xulosadan amaliy taklifga o‘tishning eng yuksak akademik ko‘prigidir.",
         "explanationRu": "«Buradan hareketle» («исходя из этого») идеально переводит обобщение к практическому предложению."
@@ -1374,7 +1405,7 @@
       "reading": {
         "title": "Ikki ma’ruzachi tezislarining qiyosiy bayonnomasi",
         "titleRu": "Сравнительный протокол двух докладов",
-        "passageTr": "Konuşmacı A (Dilbilimci): Dijital mecralardaki kısaltmalar ve yabancı kökenli ödünçlemeler, genç kuşakların soyut kavramları kendi ana dilinde ifade etme yetisini aşındırıyor; bu nedenle terim üretimi kurumsal olarak desteklenmelidir.\nKonuşmacı B (İletişim Uzmanı): Dil canlı bir organizmadır; yasaklayıcı tutumlar hiçbir dönemde kalıcı sonuç vermemiştir. Yeni kavramlara esnek biçimde uyum sağlarken, etkili içerik üretimi yoluyla Türkçenin çekim gücünü artırmak gerekir.\nModerator Sentezi: Her iki yaklaşım, dilin yalnızca koruma refleksiyle değil, bilinçli üretimle yaşayabileceği noktasında kesişmektedir.",
+        "passageTr": "Konuşmacı A (Dil Bilimci): Dijital mecralardaki kısaltmalar ve yabancı kökenli ödünçlemeler, genç kuşakların soyut kavramları kendi ana dilinde ifade etme yetisini aşındırıyor; bu nedenle terim üretimi kurumsal olarak desteklenmelidir.\nKonuşmacı B (İletişim Uzmanı): Dil canlı bir organizmadır; yasaklayıcı tutumlar hiçbir dönemde kalıcı sonuç vermemiştir. Yeni kavramlara esnek biçimde uyum sağlarken, etkili içerik üretimi yoluyla Türkçenin çekim gücünü artırmak gerekir.\nModeratör Sentezi: Her iki yaklaşım, dilin yalnızca koruma refleksiyle değil, bilinçli üretimle yaşayabileceği noktasında kesişmektedir.",
         "question": {
           "id": "q_tr_c2_04_read",
           "skillDomain": "reading",
@@ -1408,7 +1439,11 @@
           "text": "«Fikringizga kichik bir e’tirozli qayd/ogovorka kiritmoqchiman» ma’nosidagi yuksak C2 iborasini to‘ldiring:",
           "textRu": "Дополните изящную академическую формулу «внести небольшую оговорку к тезису»:",
           "blankTemplate": "Değerli sunumunuza küçük bir ___ düşmek isterim.",
-          "acceptedAnswers": ["şerh", "şerhini"],
+          "acceptedAnswers": [
+            "şerh",
+            "Değerli sunumunuza küçük bir şerh düşmek isterim",
+            "Değerli sunumunuza küçük bir şerh düşmek isterim."
+          ],
           "explanation": "«Şerh düşmek» — akademik, diplomatik va huquqiy nutqda alohida e’tiroz yoki izoh kiritishning eng nafis turkcha iborasidir.",
           "explanationRu": "«Şerh düşmek» — устоявшаяся формула высокого стиля для внесения оговорки или особого мнения.",
           "wrongFeedback": "«... düşmek» fe’li bilan birga keladigan va «alohida qayd/e’tiroz» ma’nosini beruvchi 4 harfli so‘zni eslang (ş... bilan boshlanadi).",
@@ -1431,7 +1466,7 @@
             "Sanki yanlış konuşuyorsunuz, bilakis susmanız daha iyi olur."
           ],
           "correctIndex": 0,
-          "explanation": "Madaniyatlararo pragmatikada avval hissa e’tirof etiladi («Değerli katkınız için...»), so‘ngra ob’ektiv dalilga tayanib «şerh düşmek» bilan yumshoq e’tiroz kiritiladi.",
+          "explanation": "Madaniyatlararo pragmatikada avval hissa e’tirof etiladi («Değerli katkınız için...»), so‘ngra obyektiv dalilga tayanib «şerh düşmek» bilan yumshoq e’tiroz kiritiladi.",
           "explanationRu": "В академической прагматике сначала выражается уважение к вкладу оппонента, затем вводится аргументированная оговорка через «şerh düşmek».",
           "explanations": [
             "To‘g‘ri! Yuksak akademik odob, faktga tayangan dalil va «face-saving» pragmatika.",
@@ -1493,7 +1528,7 @@
           "skillDomain": "speaking",
           "questionType": "conversation_completion",
           "dialogueContext": [
-            "Moderator: Üç farklı raporu dinledik; süre dolmadan tek bir sonuç cümlesiyle toparlar mısınız?",
+            "Moderatör: Üç farklı raporu dinledik; süre dolmadan tek bir sonuç cümlesiyle toparlar mısınız?",
             "Konuşmacı: ___"
           ],
           "difficulty": "hard",

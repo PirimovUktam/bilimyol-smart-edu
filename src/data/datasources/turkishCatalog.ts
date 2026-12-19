@@ -1,50 +1,83 @@
 import catalog from '../../../content/turkish/catalog.json';
 import type { Course } from '@/domain/entities/Course';
 import type { Skill } from '@/domain/entities/Skill';
+import {
+  computeTysResult,
+  formatTysScore,
+  type TysBand,
+  type TysSectionKey,
+  type TysSectionScores,
+} from '@/domain/assessment/tysScoring';
 
-export type TurkishTysBand = 'C1' | 'B2' | 'below_b2';
+export type TurkishTysBand = TysBand;
 
 export interface TurkishTysEstimate {
   band: TurkishTysBand;
-  scorePct: number;
+  totalScore: number;
+  sectionScores: TysSectionScores;
+  failedMinimums: TysSectionKey[];
   labelUz: string;
   labelRu: string;
   disclaimerUz: string;
   disclaimerRu: string;
 }
 
-export function estimateTurkishTysBand(scorePct: number): TurkishTysEstimate {
-  const clamped = Math.max(0, Math.min(100, Math.round(Number.isFinite(scorePct) ? scorePct : 0)));
+/**
+ * Computes approximate TYS B2–C1 band using official YEE section minimums
+ * (Reading >= 8, Listening >= 6, Writing >= 16, Speaking >= 16).
+ */
+export function estimateTurkishTysBand(scores: TysSectionScores): TurkishTysEstimate {
+  const res = computeTysResult(scores);
+  const totalStr = formatTysScore(res.total);
   const disclaimerUz =
-    'Bu natija BilimYo‘l ichki diagnostikasi bo‘lib, rasmiy Yunus Emre Enstitüsü TYS sertifikatini bermaydi.';
+    'Chiziqli taxminiy shkala (rasmiy MTT/Rasch kalibrlash emas). Yazma va Konuşma o‘zini baholash asosida hisoblanadi va Yunus Emre Enstitüsü rasmiy TYS sertifikatini bermaydi.';
   const disclaimerRu =
-    'Это внутренняя диагностика BilimYo‘l; она не заменяет официальный сертификат TYS (Yunus Emre Enstitüsü).';
+    'Линейная оценочная шкала (не официальная калибровка MTT/Rasch). Разделы Yazma и Konuşma основаны на самооценке и не заменяют официальный сертификат TYS (Yunus Emre Enstitüsü).';
 
-  if (clamped >= 70) {
+  if (res.band === 'below_minimum') {
+    const failedStr = res.failedMinimums.join(', ');
     return {
-      band: 'C1',
-      scorePct: clamped,
-      labelUz: `TYS C1 tayyorlik darajasi (${clamped}/100 · 70–100 oraliq)`,
-      labelRu: `Уровень готовности TYS C1 (${clamped}/100 · диапазон 70–100)`,
+      band: 'below_minimum',
+      totalScore: res.total,
+      sectionScores: res.sectionScores,
+      failedMinimums: res.failedMinimums,
+      labelUz: `Minimal bo‘lim chegarasi bajarilmadi (${totalStr}/100 · yetmagan: ${failedStr})`,
+      labelRu: `Не выполнен минимальный порог раздела (${totalStr}/100 · ниже порога: ${failedStr})`,
       disclaimerUz,
       disclaimerRu,
     };
   }
-  if (clamped >= 46) {
+  if (res.band === 'C1') {
+    return {
+      band: 'C1',
+      totalScore: res.total,
+      sectionScores: res.sectionScores,
+      failedMinimums: [],
+      labelUz: `TYS C1 taxminiy tayyorlik (${totalStr}/100 · 70–100 va barcha minimumlar bajarilgan)`,
+      labelRu: `Ориентировочный уровень TYS C1 (${totalStr}/100 · 70–100 и все минимумы выполнены)`,
+      disclaimerUz,
+      disclaimerRu,
+    };
+  }
+  if (res.band === 'B2') {
     return {
       band: 'B2',
-      scorePct: clamped,
-      labelUz: `TYS B2 tayyorlik darajasi (${clamped}/100 · 46–69 oraliq)`,
-      labelRu: `Уровень готовности TYS B2 (${clamped}/100 · диапазон 46–69)`,
+      totalScore: res.total,
+      sectionScores: res.sectionScores,
+      failedMinimums: [],
+      labelUz: `TYS B2 taxminiy tayyorlik (${totalStr}/100 · 46–69 va barcha minimumlar bajarilgan)`,
+      labelRu: `Ориентировочный уровень TYS B2 (${totalStr}/100 · 46–69 и все минимумы выполнены)`,
       disclaimerUz,
       disclaimerRu,
     };
   }
   return {
     band: 'below_b2',
-    scorePct: clamped,
-    labelUz: `B2 chegarasidan past (${clamped}/100 · maqsad ≥ 46)`,
-    labelRu: `Ниже порога B2 (${clamped}/100 · цель ≥ 46)`,
+    totalScore: res.total,
+    sectionScores: res.sectionScores,
+    failedMinimums: [],
+    labelUz: `B2 chegarasidan past (${totalStr}/100 · maqsad ≥ 46)`,
+    labelRu: `Ниже порога B2 (${totalStr}/100 · цель ≥ 46)`,
     disclaimerUz,
     disclaimerRu,
   };

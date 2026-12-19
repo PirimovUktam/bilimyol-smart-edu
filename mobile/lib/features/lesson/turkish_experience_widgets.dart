@@ -5,6 +5,7 @@ import 'package:just_audio/just_audio.dart';
 
 import '../../core/theme/app_semantic_colors.dart';
 import '../../core/widgets/app_card.dart';
+import '../../domain/assessment/tys_scoring.dart';
 import '../../domain/entities/lesson.dart';
 import '../../domain/entities/lesson_media.dart';
 import '../../domain/entities/question.dart';
@@ -639,6 +640,35 @@ class _TurkishSpeakingStudioWidgetState
         children: [
           TurkishDomainPill(domain: 'speaking', isRu: widget.isRu),
           const SizedBox(height: 8),
+          Container(
+            key: const Key('flutter_speaking_no_stt_notice'),
+            padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
+            decoration: BoxDecoration(
+              color: c.subtle,
+              borderRadius: BorderRadius.circular(10),
+              border: Border.all(color: c.hairline),
+            ),
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Icon(Icons.mic_off_rounded, size: 16, color: c.slatefine),
+                const SizedBox(width: 8),
+                Expanded(
+                  child: Text(
+                    widget.isRu
+                        ? 'В мобильном приложении нет автоматического распознавания речи и оценки произношения: повторите вслух, затем запишите ответ для проверки.'
+                        : 'Mobil ilovada avtomatik nutqni aniqlash va talaffuz bahosi yo‘q: ovoz chiqarib takrorlang, so‘ng javobni yozib tekshiring.',
+                    style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                      color: c.slatefine,
+                      fontWeight: FontWeight.w600,
+                      height: 1.35,
+                    ),
+                  ),
+                ),
+              ],
+            ),
+          ),
+          const SizedBox(height: 8),
           Text(
             widget.isRu ? (a.scenarioRu ?? a.scenario) : a.scenario,
             style: Theme.of(context).textTheme.titleSmall?.copyWith(
@@ -742,8 +772,8 @@ class _TurkishSpeakingStudioWidgetState
                   const SizedBox(height: 8),
                   Text(
                     widget.isRu
-                        ? 'Понятность ключевых слов: $score%'
-                        : 'Kalit sözlar tuşunarliligi: $score%',
+                        ? 'Совпадение ключевых слов в тексте: $score% — это не оценка произношения'
+                        : 'Yozilgan javobdagi kalit so‘zlar mosligi: $score% — bu talaffuz bahosi emas',
                     style: Theme.of(context).textTheme.bodySmall?.copyWith(
                       color: c.successText,
                       fontWeight: FontWeight.w700,
@@ -775,6 +805,355 @@ class _TurkishSpeakingStudioWidgetState
                       ),
                     ),
               ],
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class TurkishEditorialBadgeWidget extends StatelessWidget {
+  const TurkishEditorialBadgeWidget({
+    super.key,
+    required this.editorial,
+    required this.isRu,
+  });
+
+  final TurkishEditorialStatus? editorial;
+  final bool isRu;
+
+  @override
+  Widget build(BuildContext context) {
+    final approved = editorial?.isHumanApproved == true;
+    final color = approved ? const Color(0xFF059669) : const Color(0xFFD97706);
+    final label = approved
+        ? (isRu ? 'Одобрено экспертом ✓' : 'Ekspert tasdiqlagan ✓')
+        : (isRu
+            ? 'AI-проверка ✓ · Ожидает эксперта'
+            : 'AI tekshiruvi ✓ · Ekspert tekshiruvi kutilmoqda');
+
+    return Container(
+      key: const Key('turkish_editorial_badge'),
+      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+      decoration: BoxDecoration(
+        color: color.withValues(alpha: 0.12),
+        borderRadius: BorderRadius.circular(999),
+        border: Border.all(color: color.withValues(alpha: 0.35)),
+      ),
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Icon(Icons.verified_user_outlined, size: 14, color: color),
+          const SizedBox(width: 6),
+          Flexible(
+            child: Text(
+              label,
+              overflow: TextOverflow.ellipsis,
+              style: Theme.of(context).textTheme.labelSmall?.copyWith(
+                color: color,
+                fontWeight: FontWeight.w700,
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class TurkishLevelExitSummaryCardWidget extends StatelessWidget {
+  const TurkishLevelExitSummaryCardWidget({
+    super.key,
+    required this.cefrLevel,
+    required this.correctCount,
+    required this.totalCount,
+    required this.domainStats,
+    required this.isRu,
+  });
+
+  final String cefrLevel;
+  final int correctCount;
+  final int totalCount;
+  final List<({String domain, int passed, int total})> domainStats;
+  final bool isRu;
+
+  @override
+  Widget build(BuildContext context) {
+    final c = AppSemanticColors.of(context);
+    final pct = totalCount > 0 ? ((correctCount / totalCount) * 100).round() : 0;
+    final passed = totalCount > 0 && correctCount >= (totalCount * 0.8).ceil();
+
+    return AppCard(
+      key: const Key('turkish_level_exit_summary'),
+      padding: const EdgeInsets.all(16),
+      borderColor: const Color(0xFF059669).withValues(alpha: 0.35),
+      backgroundColor: const Color(0xFF059669).withValues(
+        alpha: c.isDark ? 0.12 : 0.05,
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Wrap(
+            alignment: WrapAlignment.spaceBetween,
+            crossAxisAlignment: WrapCrossAlignment.center,
+            spacing: 8,
+            runSpacing: 6,
+            children: [
+              Text(
+                'CEFR $cefrLevel · ${isRu ? 'Итог этапа' : 'Daraja sinovi'}',
+                style: Theme.of(context).textTheme.titleSmall?.copyWith(
+                  color: const Color(0xFF059669),
+                  fontWeight: FontWeight.w800,
+                ),
+              ),
+              Text(
+                '$correctCount/$totalCount ($pct%)',
+                style: Theme.of(context).textTheme.titleSmall?.copyWith(
+                  fontFamily: 'monospace',
+                  fontWeight: FontWeight.w900,
+                  color: c.ink,
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 8),
+          Text(
+            passed
+                ? (isRu
+                    ? 'Порог ≥ 80% выполнен — этап CEFR $cefrLevel пройден!'
+                    : '≥ 80% talabi bajarildi — CEFR $cefrLevel bosqichi yakunlandi!')
+                : (isRu
+                    ? 'Для завершения этапа CEFR $cefrLevel необходимо набрать не менее 80%.'
+                    : 'CEFR $cefrLevel bosqichini yakunlash uchun kamida 80% natija talab qilinadi.'),
+            style: Theme.of(context).textTheme.bodyMedium?.copyWith(
+              color: passed ? c.successText : c.ink,
+              fontWeight: FontWeight.w700,
+            ),
+          ),
+          if (domainStats.isNotEmpty) ...[
+            const SizedBox(height: 10),
+            for (final stat in domainStats)
+              Padding(
+                padding: const EdgeInsets.only(bottom: 6),
+                child: Row(
+                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                  children: [
+                    Flexible(
+                      child: TurkishDomainPill(
+                        domain: stat.domain,
+                        isRu: isRu,
+                      ),
+                    ),
+                    const SizedBox(width: 8),
+                    Text(
+                      '${stat.passed}/${stat.total}',
+                      style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                        fontFamily: 'monospace',
+                        fontWeight: FontWeight.w800,
+                        color: c.ink,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+          ],
+          const SizedBox(height: 6),
+          Text(
+            isRu
+                ? 'Это внутренняя проверка этапа BilimYo‘l (не оценка сертификата TYS).'
+                : 'Bu BilimYo‘l ichki bosqich tekshiruvi bo‘lib, TYS sertifikat darajasini anglatmaydi.',
+            style: Theme.of(context).textTheme.bodySmall?.copyWith(
+              color: c.slatefine,
+              fontSize: 11.5,
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class TurkishTysResultCardWidget extends StatelessWidget {
+  const TurkishTysResultCardWidget({
+    super.key,
+    required this.result,
+    required this.isRu,
+  });
+
+  final TysResult result;
+  final bool isRu;
+
+  @override
+  Widget build(BuildContext context) {
+    final c = AppSemanticColors.of(context);
+    final totalStr = formatTysScore(result.total);
+    final isFail =
+        result.band == TysBand.belowMinimum || result.band == TysBand.belowB2;
+    final headerColor = isFail ? const Color(0xFFE11D48) : const Color(0xFF4F46E5);
+
+    final bandLabel = switch (result.band) {
+      TysBand.c1 => 'TYS · C1 (taxminiy)',
+      TysBand.b2 => 'TYS · B2 (taxminiy)',
+      TysBand.belowMinimum =>
+        isRu ? 'TYS · Минимум не выполнен' : 'TYS · Minimal baraj bajarilmadi',
+      TysBand.belowB2 => isRu ? 'TYS · Ниже B2' : 'TYS · B2 dan past',
+    };
+
+    final failedNames = result.failedMinimums.map((s) => s.name).join(', ');
+    final summary = switch (result.band) {
+      TysBand.c1 => isRu
+          ? 'Ориентировочный уровень TYS C1 ($totalStr/100 · все 4 минимальных порога выполнены)'
+          : 'TYS C1 taxminiy daraja ($totalStr/100 · barcha 4 bo‘lim minimumi bajarildi)',
+      TysBand.b2 => isRu
+          ? 'Ориентировочный уровень TYS B2 ($totalStr/100 · все 4 минимальных порога выполнены)'
+          : 'TYS B2 taxminiy daraja ($totalStr/100 · barcha 4 bo‘lim minimumi bajarildi)',
+      TysBand.belowMinimum => isRu
+          ? 'Уровень TYS не присваивается: не выполнен минимальный порог ($failedNames), независимо от суммы $totalStr/100.'
+          : 'TYS darajasi berilmaydi: umumiy $totalStr/100 ballga qaramasdan minimal bo‘lim chegarasi bajarilmadi ($failedNames).',
+      TysBand.belowB2 => isRu
+          ? 'Ниже порога TYS B2 ($totalStr/100 < 46) — укрепите слабые навыки.'
+          : 'TYS B2 chegarasidan past ($totalStr/100 < 46) — zaif ko‘nikmalarni mustahkamlang.',
+    };
+
+    final rows = <(TysSectionKey, String, double, int, bool)>[
+      (
+        TysSectionKey.reading,
+        isRu ? 'Чтение (Okuma)' : 'Okuma',
+        result.sectionScores.reading,
+        TysOfficialRules.readingMinPoints.toInt(),
+        false,
+      ),
+      (
+        TysSectionKey.listening,
+        isRu ? 'Аудирование (Dinleme)' : 'Dinleme',
+        result.sectionScores.listening,
+        TysOfficialRules.listeningMinPoints.toInt(),
+        false,
+      ),
+      (
+        TysSectionKey.writing,
+        isRu ? 'Письмо (Yazma)' : 'Yazma',
+        result.sectionScores.writing,
+        TysOfficialRules.writingMinPoints.toInt(),
+        true,
+      ),
+      (
+        TysSectionKey.speaking,
+        isRu ? 'Говорение (Konuşma)' : 'Konuşma',
+        result.sectionScores.speaking,
+        TysOfficialRules.speakingMinPoints.toInt(),
+        true,
+      ),
+    ];
+
+    return AppCard(
+      key: const Key('turkish_tys_result_card'),
+      padding: const EdgeInsets.all(16),
+      borderColor: headerColor.withValues(alpha: 0.35),
+      backgroundColor: headerColor.withValues(alpha: c.isDark ? 0.12 : 0.05),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Wrap(
+            alignment: WrapAlignment.spaceBetween,
+            crossAxisAlignment: WrapCrossAlignment.center,
+            spacing: 8,
+            runSpacing: 6,
+            children: [
+              Text(
+                bandLabel,
+                style: Theme.of(context).textTheme.titleSmall?.copyWith(
+                  color: headerColor,
+                  fontWeight: FontWeight.w800,
+                ),
+              ),
+              Text(
+                '$totalStr / 100',
+                style: Theme.of(context).textTheme.titleSmall?.copyWith(
+                  fontFamily: 'monospace',
+                  fontWeight: FontWeight.w900,
+                  color: c.ink,
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 8),
+          Text(
+            summary,
+            style: Theme.of(context).textTheme.bodyMedium?.copyWith(
+              color: result.band == TysBand.belowMinimum ? c.errorText : c.ink,
+              fontWeight: FontWeight.w700,
+            ),
+          ),
+          const SizedBox(height: 12),
+          for (final (key, label, score, minVal, selfAssessed) in rows) ...[
+            Builder(
+              builder: (context) {
+                final failed = result.failedMinimums.contains(key);
+                return Container(
+                  margin: const EdgeInsets.only(bottom: 8),
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 12,
+                    vertical: 8,
+                  ),
+                  decoration: BoxDecoration(
+                    color: failed ? c.errorSoft : c.paper,
+                    borderRadius: BorderRadius.circular(10),
+                    border: Border.all(
+                      color: failed
+                          ? const Color(0xFFE11D48).withValues(alpha: 0.5)
+                          : c.hairline,
+                    ),
+                  ),
+                  child: Row(
+                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                    children: [
+                      Expanded(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              label,
+                              style: Theme.of(context).textTheme.bodySmall
+                                  ?.copyWith(
+                                    fontWeight: FontWeight.w800,
+                                    color: c.ink,
+                                  ),
+                            ),
+                            Text(
+                              '${isRu ? 'мин.' : 'min'} $minVal${selfAssessed ? (isRu ? ' · самооценка' : ' · o‘zini baholash') : ''}',
+                              style: Theme.of(context).textTheme.labelSmall
+                                  ?.copyWith(
+                                    color: failed ? c.errorText : c.slatefine,
+                                  ),
+                            ),
+                          ],
+                        ),
+                      ),
+                      Text(
+                        '${formatTysScore(score)}/25',
+                        style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                          fontFamily: 'monospace',
+                          fontWeight: FontWeight.w900,
+                          color: failed ? c.errorText : c.ink,
+                        ),
+                      ),
+                    ],
+                  ),
+                );
+              },
+            ),
+          ],
+          const SizedBox(height: 4),
+          Text(
+            isRu
+                ? 'Оценочный результат по линейной шкале (не официальная калибровка MTT/Rasch); Yazma и Konuşma рассчитаны на основе самооценки. Не заменяет официальный сертификат TYS (Yunus Emre Enstitüsü, 2026-11-23).'
+                : 'Taxminiy chiziqli shkala (rasmiy MTT/Rasch kalibrlash emas); Yazma va Konuşma o‘zini baholash asosida hisoblangan. Yunus Emre Enstitüsü rasmiy TYS sertifikatini almashtirmaydi (2026-11-23 yo‘riqnoma chegaralari asosida).',
+            style: Theme.of(context).textTheme.bodySmall?.copyWith(
+              color: c.slatefine,
+              fontSize: 11.5,
+              height: 1.35,
             ),
           ),
         ],

@@ -28,6 +28,7 @@ import '../domain/entities/placement_session.dart';
 import '../domain/entities/question.dart';
 import '../domain/entities/learning_path_node.dart';
 import '../domain/entities/lesson.dart';
+import '../domain/assessment/tys_scoring.dart';
 import '../domain/personalization/adaptive_question_selector.dart';
 import '../domain/personalization/learning_start.dart';
 
@@ -1134,6 +1135,20 @@ final roadmapStateNotifierProvider =
     });
 
 // 5. Lesson State Notifier
+class SelfAssessmentSnapshot {
+  final int words;
+  final int checked;
+  final int total;
+  final Set<String> checkedIds;
+
+  const SelfAssessmentSnapshot({
+    this.words = 0,
+    this.checked = 0,
+    this.total = 0,
+    this.checkedIds = const {},
+  });
+}
+
 class LessonSessionState {
   final Lesson? lesson;
   final bool isLoading;
@@ -1146,6 +1161,7 @@ class LessonSessionState {
   final String? activeMatchLeftId;
   final List<String> selectedOrderTokens;
   final Set<String> checkedRubricIds;
+  final Map<String, SelfAssessmentSnapshot> selfAssessmentByQuestionId;
   final Set<String> completedComputerActivityStepIds;
   final LessonAnswerResult? answerResult;
   final Map<String, int> consecutiveMistakesBySkill;
@@ -1168,6 +1184,7 @@ class LessonSessionState {
     this.activeMatchLeftId,
     this.selectedOrderTokens = const [],
     this.checkedRubricIds = const {},
+    this.selfAssessmentByQuestionId = const {},
     this.completedComputerActivityStepIds = const {},
     this.answerResult,
     this.consecutiveMistakesBySkill = const {},
@@ -1191,6 +1208,7 @@ class LessonSessionState {
     String? activeMatchLeftId,
     List<String>? selectedOrderTokens,
     Set<String>? checkedRubricIds,
+    Map<String, SelfAssessmentSnapshot>? selfAssessmentByQuestionId,
     Set<String>? completedComputerActivityStepIds,
     LessonAnswerResult? answerResult,
     Map<String, int>? consecutiveMistakesBySkill,
@@ -1230,6 +1248,8 @@ class LessonSessionState {
       checkedRubricIds: clearRichExerciseState
           ? const {}
           : (checkedRubricIds ?? this.checkedRubricIds),
+      selfAssessmentByQuestionId:
+          selfAssessmentByQuestionId ?? this.selfAssessmentByQuestionId,
       completedComputerActivityStepIds:
           completedComputerActivityStepIds ??
           this.completedComputerActivityStepIds,
@@ -1258,6 +1278,7 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
   int _stepGeneration = 0;
   int _answerGeneration = 0;
   final Set<String> _passedQuestionIds = {};
+  final Set<String> _attemptedQuestionIds = {};
   final Map<String, LessonAnswerResult> _pendingSubmittedResults = {};
   ReinforcementResult? _completedReinforcement;
   String? _lastLessonId;
@@ -1266,6 +1287,8 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
   int get stepGeneration => _stepGeneration;
   Set<String> get passedQuestionIds =>
       Set<String>.unmodifiable(_passedQuestionIds);
+  Set<String> get attemptedQuestionIds =>
+      Set<String>.unmodifiable(_attemptedQuestionIds);
 
   LessonSessionNotifier(this.ref) : super(const LessonSessionState());
 
@@ -1284,6 +1307,7 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
     _stepGeneration++;
     _answerGeneration++;
     _passedQuestionIds.clear();
+    _attemptedQuestionIds.clear();
     _pendingSubmittedResults.clear();
     _completedReinforcement = null;
     _lastLessonId = lessonId;
@@ -1671,7 +1695,23 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
     } else {
       updated.add(criterionId);
     }
-    state = state.copyWith(checkedRubricIds: updated);
+    final question = _activeStep(lesson)?.interactiveQuestion;
+    Map<String, SelfAssessmentSnapshot>? nextSnapshots;
+    if (question != null) {
+      final existing = state.selfAssessmentByQuestionId[question.id];
+      nextSnapshots = Map<String, SelfAssessmentSnapshot>.from(
+        state.selfAssessmentByQuestionId,
+      )..[question.id] = SelfAssessmentSnapshot(
+          words: existing?.words ?? countWords(state.textAnswer),
+          checked: updated.length,
+          total: question.rubricCriteria.length,
+          checkedIds: Set<String>.unmodifiable(updated),
+        );
+    }
+    state = state.copyWith(
+      checkedRubricIds: updated,
+      selfAssessmentByQuestionId: nextSnapshots,
+    );
   }
 
   Future<void> submitInteractiveQuiz({String? uiLocale}) async {
@@ -1697,6 +1737,20 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
         ? state.selectedOrderTokens.any((t) => t.trim().isNotEmpty)
         : state.selectedOptionIndex != null;
     if (!hasInput) return;
+
+    if (question.isSelfAssessed &&
+        question.minWords != null &&
+        question.minWords! > 0) {
+      final words = countWords(state.textAnswer);
+      if (words < question.minWords!) {
+        state = state.copyWith(
+          answerError: resolvedLocale == 'ru'
+              ? 'Напишите минимум ${question.minWords} слов (сейчас: $words).'
+              : 'Kamida ${question.minWords} so‘z yozing (hozir: $words so‘z).',
+        );
+        return;
+      }
+    }
 
     final selectedIndex = question.usesOptionSelection
         ? state.selectedOptionIndex!
@@ -1751,6 +1805,18 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
       final updatedQuestionStreaks = Map<String, int>.from(
         state.consecutiveMistakesByQuestion,
       );
+      _attemptedQuestionIds.add(question.id);
+      Map<String, SelfAssessmentSnapshot>? updatedSnapshots;
+      if (question.isSelfAssessed) {
+        updatedSnapshots = Map<String, SelfAssessmentSnapshot>.from(
+          state.selfAssessmentByQuestionId,
+        )..[question.id] = SelfAssessmentSnapshot(
+            words: countWords(selectedText ?? ''),
+            checked: state.checkedRubricIds.length,
+            total: question.rubricCriteria.length,
+            checkedIds: Set<String>.unmodifiable(state.checkedRubricIds),
+          );
+      }
       var roadmapRefreshed = false;
       final completedOnFinalStep =
           result.isCorrect &&
@@ -1790,6 +1856,7 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
             }
             state = state.copyWith(
               isSubmittingAnswer: false,
+              selfAssessmentByQuestionId: updatedSnapshots,
               consecutiveMistakesBySkill: updatedSkillStreaks,
               consecutiveMistakesByQuestion: updatedQuestionStreaks,
             );
@@ -1828,6 +1895,7 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
       state = state.copyWith(
         isSubmittingAnswer: false,
         answerResult: result,
+        selfAssessmentByQuestionId: updatedSnapshots,
         consecutiveMistakesBySkill: updatedSkillStreaks,
         consecutiveMistakesByQuestion: updatedQuestionStreaks,
         clearAnswerError: true,
@@ -1887,6 +1955,8 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
           (allowMultiSkill &&
               lesson.courseId == 'course_eng_01' &&
               question.skillId.startsWith('skill_eng_')) ||
+          (lesson.courseId == 'course_turkish_01' &&
+              question.skillId.startsWith('skill_tr_')) ||
           (lesson.courseId == 'course_physics_01' &&
               question.skillId.startsWith('skill_phys_'));
       final invalidMcq =
@@ -1929,10 +1999,22 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
             state.completedComputerActivityStepIds.containsAll(
               requiredComputerActivities,
             ));
+    final isTysMock = lesson.id == 'lesson_tr_tys_99';
+    final requiredQuestions = lesson.steps
+        .map((step) => step.interactiveQuestion)
+        .whereType<Question>()
+        .toList(growable: false);
     final requiredCorrectAnswers = isModularCourse
         ? (requiredIds.length * 0.8).ceil()
         : requiredIds.length;
-    final assessmentRequirementsMet = isModularCourse
+    final assessmentRequirementsMet = isTysMock
+        ? (_attemptedQuestionIds.containsAll(requiredIds) &&
+              requiredQuestions.every((q) {
+                if (q.minWords == null || q.minWords! <= 0) return true;
+                final snap = state.selfAssessmentByQuestionId[q.id];
+                return snap != null && snap.words >= q.minWords!;
+              }))
+        : isModularCourse
         ? _passedQuestionIds.length >= requiredCorrectAnswers
         : _passedQuestionIds.containsAll(requiredIds);
     if (requiredIds.isEmpty ||
@@ -1942,12 +2024,16 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
       state = state.copyWith(
         answerError: uiLocale == 'ru'
             ? (activityRequirementsMet
-                  ? (isModularCourse
+                  ? (isTysMock
+                        ? 'Для завершения пробного TYS выполните все задания и соблюдайте минимальный объём слов (125 / 200 слов).'
+                        : isModularCourse
                         ? 'Ответьте правильно минимум на 80% вопросов урока.'
                         : 'Сначала правильно ответьте на все интерактивные вопросы урока.')
                   : 'Сначала выполните практическое задание урока.')
             : (activityRequirementsMet
-                  ? (isModularCourse
+                  ? (isTysMock
+                        ? 'TYS mock imtihonini yakunlash uchun barcha savollarga javob bering va yozma topshiriqlarda minimal so‘z talabini (125 / 200 so‘z) bajaring.'
+                        : isModularCourse
                         ? 'Darsni yakunlash uchun savollarning kamida 80 foiziga to‘g‘ri javob bering.'
                         : 'Avval darsdagi barça interaktiv savollarga töğri javob bering.')
                   : 'Darsni yakunlashdan oldin virtual laboratoriya yoki amaliy mashqni bajaring.'),

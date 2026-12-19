@@ -337,16 +337,38 @@ export interface TurkishFalseFriendEntry {
   exampleTr: string;
 }
 
+export interface TurkishEditorialStatus {
+  aiQaStatus: 'passed' | 'pending' | 'failed';
+  aiQaVersion: string;
+  aiFindingsFixed: number;
+  humanReviewStatus: 'pending' | 'in_review' | 'approved';
+  humanReviewer: string | null;
+  humanReviewedAt: string | null;
+}
+
+export interface TurkishTysExamMeta {
+  totalMinutes: number;
+  sections: {
+    reading: { questions: number; minutes: number; maxPoints: number; minPoints: number };
+    listening: { questions: number; minutes: number; maxPoints: number; minPoints: number };
+    writing: { tasks: number; minWords: number[]; minutes: number; maxPoints: number; minPoints: number; taskPoints: number[] };
+    speaking: { independent: number; interactive: number; minutes: number; maxPoints: number; minPoints: number; independentPoints: number; interactiveTotalPoints: number };
+  };
+}
+
 export interface TurkishLessonContent {
   cefrLevel: CefrLevelId;
   moduleId: string;
-  moduleTitle: string;
-  moduleTitleRu: string;
-  episodeTitle: string;
-  canDoUz: string;
-  canDoRu: string;
-  falseFriends: TurkishFalseFriendEntry[];
-  culturalNoteUz: string;
-  culturalNoteRu: string;
-  reviewStatus: 'draft' | 'verified' | 'published';
+  moduleTitle?: string;
+  moduleTitleRu?: string;
+  episodeTitle?: string;
+  canDoUz?: string;
+  canDoRu?: string;
+  falseFriends?: TurkishFalseFriendEntry[];
+  culturalNoteUz?: string;
+  culturalNoteRu?: string;
+  publicationStatus?: 'draft' | 'verified' | 'published';
+  reviewStatus?: 'draft' | 'verified' | 'published';
+  editorial?: TurkishEditorialStatus;
+  tysExam?: TurkishTysExamMeta;
 }

@@ -1,3 +1,5 @@
+import { execFileSync } from 'node:child_process';
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -18,6 +20,7 @@ const catalog = JSON.parse(fs.readFileSync(path.join(contentDir, 'catalog.json')
 const flashcards = JSON.parse(fs.readFileSync(path.join(contentDir, 'flashcards.json'), 'utf8'));
 const placement = JSON.parse(fs.readFileSync(path.join(contentDir, 'placement-questions.json'), 'utf8'));
 const mediaManifest = JSON.parse(fs.readFileSync(path.join(contentDir, 'media-manifest.json'), 'utf8'));
+const editorialStatus = JSON.parse(fs.readFileSync(path.join(contentDir, 'editorial-status.json'), 'utf8'));
 const dartGen = fs.readFileSync(
   path.join(root, 'mobile', 'lib', 'data', 'datasources', 'turkish_curriculum.g.dart'),
   'utf8',
@@ -90,7 +93,11 @@ for (const lesson of published.lessons) {
   const isAssessment = lesson.id.endsWith('_99') || lesson.id.includes('tys_mock');
   if (isAssessment) {
     assessmentCount += 1;
-    assert(lesson.steps.some((s) => s.media?.kind === 'audio' && s.media?.language === 'tr'), `${lesson.id}: assessment missing Turkish audio`);
+    assert(
+      lesson.steps.some((s) => s.media?.kind === 'audio' && s.media?.language === 'tr') ||
+      lesson.steps.some((s) => s.interactiveQuestion?.media?.kind === 'audio' && s.interactiveQuestion?.media?.language === 'tr'),
+      `${lesson.id}: assessment missing Turkish audio`,
+    );
   } else {
     teachingCount += 1;
     assert(lesson.steps.length >= 11, `${lesson.id}: teaching lesson must have >= 11 steps (got ${lesson.steps.length})`);
@@ -185,6 +192,166 @@ assert(Object.keys(mediaManifest.images || {}).length >= 14, 'media-manifest mus
 assert(Object.keys(mediaManifest.videos || {}).length >= 7, 'media-manifest must have >= 7 micro-videos');
 assert(Object.keys(mediaManifest.audio || {}).length >= 250, `media-manifest must have >= 250 audio files (got ${Object.keys(mediaManifest.audio || {}).length})`);
 
+// G9: Full 180-min TYS Mock structure gate (2026-11-23 YEE rules)
+const tysMockLesson = published.lessons.find((l) => l.id === 'lesson_tr_tys_99');
+const tysMockNode = published.roadmap.find((n) => n.targetLessonId === 'lesson_tr_tys_99');
+assert(Boolean(tysMockLesson), 'Missing lesson_tr_tys_99');
+if (tysMockLesson) {
+  assert(tysMockLesson.estimatedMinutes === 180, `lesson_tr_tys_99 estimatedMinutes must be 180 (got ${tysMockLesson.estimatedMinutes})`);
+  assert(tysMockNode?.estimatedMinutes === 180, `node_tr_tys_99 estimatedMinutes must be 180 (got ${tysMockNode?.estimatedMinutes})`);
+  assert(tysMockLesson.turkishContent?.tysExam?.officialFormatDate === '2026-11-23', 'lesson_tr_tys_99 missing tysExam officialFormatDate 2026-11-23');
+  const mockQs = tysMockLesson.steps.map((s) => s.interactiveQuestion).filter(Boolean);
+  const rQs = mockQs.filter((q) => q.skillDomain === 'reading');
+  const lQs = mockQs.filter((q) => q.skillDomain === 'listening');
+  const wQs = mockQs.filter((q) => q.skillDomain === 'writing');
+  const sQs = mockQs.filter((q) => q.skillDomain === 'speaking');
+  assert(rQs.length === 40, `TYS Mock must have 40 reading questions (got ${rQs.length})`);
+  assert(rQs.every((q) => typeof q.contextSnippet === 'string' && q.contextSnippet.trim().length >= 150), 'All 40 TYS Mock reading questions must include contextSnippet passage');
+  assert(lQs.length === 30, `TYS Mock must have 30 listening questions (got ${lQs.length})`);
+  assert(lQs.every((q) => q.media?.kind === 'audio' && q.media?.language === 'tr'), 'All 30 TYS Mock listening questions must include Turkish audio media');
+  assert(wQs.length === 2, `TYS Mock must have 2 writing tasks (got ${wQs.length})`);
+  if (wQs.length === 2) {
+    assert(wQs[0].minWords === 125 && wQs[0].points === 10, `TYS Mock writing task 1 must require minWords=125 and points=10 (got ${wQs[0].minWords}, ${wQs[0].points})`);
+    assert(wQs[1].minWords === 200 && wQs[1].points === 15, `TYS Mock writing task 2 must require minWords=200 and points=15 (got ${wQs[1].minWords}, ${wQs[1].points})`);
+  }
+  assert(sQs.length === 8, `TYS Mock must have 8 speaking tasks: 1 independent + 7 interactive (got ${sQs.length})`);
+  if (sQs.length === 8) {
+    assert(sQs[0].points === 10, `TYS Mock independent speaking task s0 must have points=10 (got ${sQs[0].points})`);
+  }
+}
+
+// G10: Editorial status integrity gate (AI QA vs Human Review separated)
+assert(editorialStatus && typeof editorialStatus.lessons === 'object', 'editorial-status.json missing lessons map');
+for (const lesson of published.lessons) {
+  const ed = lesson.turkishContent?.editorial;
+  assert(Boolean(ed), `${lesson.id}: missing turkishContent.editorial`);
+  assert(Boolean(editorialStatus.lessons?.[lesson.id]), `editorial-status.json missing ${lesson.id}`);
+  if (ed) {
+    assert(ed.aiQaStatus === 'passed', `${lesson.id}: editorial.aiQaStatus must be passed`);
+    if (ed.humanReviewStatus === 'approved') {
+      assert(
+        typeof ed.humanReviewer === 'string' && ed.humanReviewer.trim().length > 0 &&
+        typeof ed.humanReviewedAt === 'string' && ed.humanReviewedAt.trim().length > 0,
+        `${lesson.id}: humanReviewStatus='approved' without humanReviewer + humanReviewedAt`,
+      );
+    }
+  }
+}
+
+// G11: Turkish-only orthography gate (no q/x/w/ʻ/‘/’ in pure Turkish strings except explicit loanwords)
+const TURKISH_LOANWORD_ALLOWLIST = /\b(WhatsApp|Wi-Fi|QR|WebVTT|PowerPoint|Excel|Word|PDF|URL|HTTP|HTTPS|API|TYS|CEFR|YEE|TDK|CV|SUV|e-mail|podcast|online|offline|check-in|check-out|selfie|link|app|chat|laptop|software|hardware|feedback|deadline|workshop|freelance|startup|sprint|pitch|marketing|branding|networking|coworking|vlog|blog|hashtag|podcast'i|podcast'ler|QR'lı|Wi-Fi'ye|WhatsApp'tan|WhatsApp'ta|WhatsApp'a|X'te|YouTube|Twitter|Instagram|TikTok|Google|Zoom|Teams|Slack|LinkedIn|Netflix|Spotify|iPhone|Android|Windows|MacBook|iPad|taxi|taksi|faks|ekstra|ekspres|kompleks|maksimum|minimum|oksidasyon|oksijen|röntgen|kilowatt|watt|newtons?)\b/gi;
+const FORBIDDEN_TR_CHARS = /[qxwQXWʻ‘’]/;
+const checkTurkishOnly = (text, label) => {
+  if (typeof text !== 'string' || !text.trim()) return;
+  const cleaned = text.replace(TURKISH_LOANWORD_ALLOWLIST, '');
+  const match = cleaned.match(FORBIDDEN_TR_CHARS);
+  if (match) {
+    assert(false, `Turkish orthography violation (${match[0]}) in ${label}: "${text.slice(0, 120)}"`);
+  }
+};
+
+for (const modFile of ['m01_a1.json', 'm02_a2.json', 'm03_b1.json', 'm04_b2.json', 'm05_c1.json', 'm06_c2.json', 'm07_tys.json']) {
+  const mod = JSON.parse(fs.readFileSync(path.join(contentDir, modFile), 'utf8'));
+  for (const lesson of mod.lessons ?? []) {
+    for (const [idx, line] of (lesson.dialogueLines ?? []).entries()) {
+      checkTurkishOnly(line.tr, `${lesson.id}.dialogueLines[${idx}].tr`);
+    }
+    for (const [idx, slide] of (lesson.carousel ?? []).entries()) {
+      checkTurkishOnly(slide.turkishText, `${lesson.id}.carousel[${idx}].turkishText`);
+      checkTurkishOnly(slide.naturalTurkish, `${lesson.id}.carousel[${idx}].naturalTurkish`);
+    }
+    checkTurkishOnly(lesson.speaking?.targetPhrase, `${lesson.id}.speaking.targetPhrase`);
+    checkTurkishOnly(lesson.speaking?.roleplayPromptTr, `${lesson.id}.speaking.roleplayPromptTr`);
+    for (const [idx, rep] of (lesson.speaking?.modelReplies ?? []).entries()) {
+      checkTurkishOnly(rep, `${lesson.id}.speaking.modelReplies[${idx}]`);
+    }
+    checkTurkishOnly(lesson.reading?.passageTr, `${lesson.id}.reading.passageTr`);
+    for (const card of lesson.flashcards ?? []) {
+      checkTurkishOnly(card.front, `${lesson.id}.flashcard.${card.id}.front`);
+      checkTurkishOnly(card.example, `${lesson.id}.flashcard.${card.id}.example`);
+    }
+  }
+}
+const tysMockSrc = JSON.parse(fs.readFileSync(path.join(contentDir, 'tys_mock_full.json'), 'utf8'));
+for (const p of tysMockSrc.sections?.reading?.passages ?? []) {
+  checkTurkishOnly(p.titleTr, `tys_mock.${p.id}.titleTr`);
+  checkTurkishOnly(p.textTr, `tys_mock.${p.id}.textTr`);
+}
+for (const c of tysMockSrc.sections?.listening?.clips ?? []) {
+  const clipId = c.audioId || c.id;
+  checkTurkishOnly(c.titleTr, `tys_mock.${clipId}.titleTr`);
+  for (const [idx, line] of (c.lines ?? []).entries()) {
+    checkTurkishOnly(line.tr, `tys_mock.${clipId}.lines[${idx}].tr`);
+  }
+}
+for (const w of tysMockSrc.sections?.writing?.tasks ?? []) {
+  checkTurkishOnly(w.sampleResponse, `tys_mock.${w.id}.sampleResponse`);
+}
+if (tysMockSrc.sections?.speaking?.independent) {
+  checkTurkishOnly(tysMockSrc.sections.speaking.independent.sampleResponse, 'tys_mock.s0.sampleResponse');
+}
+for (const s of tysMockSrc.sections?.speaking?.interactive ?? []) {
+  checkTurkishOnly(s.sampleResponse, `tys_mock.${s.id}.sampleResponse`);
+}
+
+// G12: Honest-claim gate in compiled learner artifacts
+const compiledLearnerSurfaces = [
+  ['learner.json', learnerText],
+  ['catalog.json', JSON.stringify(catalog)],
+  ['turkish_curriculum.g.dart', dartGen],
+];
+const FORBIDDEN_CLAIMS = [
+  /to['‘’`]?liq\s+c2/i,
+  /полный\s+c2/i,
+  /\bcalibrated\b/i,
+  /kalibrlangan/i,
+];
+for (const [name, body] of compiledLearnerSurfaces) {
+  for (const pat of FORBIDDEN_CLAIMS) {
+    assert(!pat.test(body), `Honest-claim violation (${pat}) in ${name}`);
+  }
+}
+
+// G13: Manifest audio textSha256 freshness gate
+const normalizeForTts = (raw) =>
+  String(raw || '')
+    .replace(/\(([^)]+)\)/g, '$1')
+    .replace(/\s*\/\s*/g, ', ')
+    .replace(/[-–—]+/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim() || 'Türkçe';
+const sha256Str = (val) => crypto.createHash('sha256').update(String(val), 'utf8').digest('hex');
+for (const [audioId, meta] of Object.entries(mediaManifest.audio ?? {})) {
+  assert(typeof meta.textSha256 === 'string' && meta.textSha256.length === 64, `Audio ${audioId} missing 64-char textSha256 in media-manifest.json`);
+}
+for (const c of tysMockSrc.sections?.listening?.clips ?? []) {
+  const clipId = c.audioId || c.id;
+  const expected = sha256Str(
+    JSON.stringify(
+      (c.lines ?? []).map((l) => ({
+        voice: l.voice || 'tr-TR-EmelNeural',
+        rate: l.rate || '+0%',
+        text: normalizeForTts(l.tr),
+      })),
+    ),
+  );
+  const actual = mediaManifest.audio?.[clipId]?.textSha256;
+  assert(actual === expected, `Stale or missing textSha256 for TYS mock clip ${clipId}`);
+}
+
+// G14: Already-applied v1 migrations must stay byte-identical vs base commit ffe63a9
+const IMMUTABLE_V1_MIGRATIONS = [
+  'supabase/migrations/20261219120000_turkish_schema_and_rpcs.sql',
+  'supabase/migrations/20261219120100_turkish_lessons_part1.sql',
+  'supabase/migrations/20261219120200_turkish_lessons_part2.sql',
+  'supabase/migrations/20261219120300_turkish_lessons_part3.sql',
+];
+try {
+  execFileSync('git', ['diff', '--quiet', 'ffe63a9', '--', ...IMMUTABLE_V1_MIGRATIONS], { cwd: root });
+} catch {
+  assert(false, 'Immutable already-applied Turkish v1 migrations (20261219120000..120300) were modified!');
+}
+
 if (errors.length > 0) {
   console.error(`[verify-turkish-curriculum] FAILED with ${errors.length} error(s):`);
   for (const err of errors.slice(0, 40)) {
@@ -195,5 +362,5 @@ if (errors.length > 0) {
 }
 
 console.log(
-  `[verify-turkish-curriculum] PASSED ALL 10 QA GATES: 7 modules, ${published.lessons.length} lessons (${teachingCount} teaching + ${assessmentCount} assessments), ${seenQIds.size} unique questions (${richTypeCount} rich interactive), ${seenCardIds.size} flashcards, ${placement.length} placement items, ${referencedPaths.size} byte-identical Web/Flutter media assets.`,
+  `[verify-turkish-curriculum] PASSED ALL 14 QA GATES: 7 modules, ${published.lessons.length} lessons (${teachingCount} teaching + ${assessmentCount} assessments), ${seenQIds.size} unique questions (${richTypeCount} rich interactive), ${seenCardIds.size} flashcards, ${placement.length} placement items, ${referencedPaths.size} byte-identical Web/Flutter media assets.`,
 );

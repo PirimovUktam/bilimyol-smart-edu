@@ -174,6 +174,8 @@ class SupabaseLessonRepository implements ILessonRepository {
       orderedTokens: _strings(raw['orderedTokens'] ?? raw['ordered_tokens']),
       sampleResponse:
           raw['sampleResponse'] as String? ?? raw['sample_response'] as String?,
+      minWords: ((raw['minWords'] ?? raw['min_words']) as num?)?.toInt(),
+      points: (raw['points'] as num?)?.toDouble(),
       rubricCriteria: _rubricCriteria(
         raw['rubricCriteria'] ?? raw['rubric_criteria'],
       ),
@@ -686,6 +688,13 @@ class SupabaseLessonRepository implements ILessonRepository {
       officialCefrDisclaimerRu:
           raw['officialCefrDisclaimerRu'] as String? ??
           raw['official_cefr_disclaimer_ru'] as String?,
+      turkishEditorial: TurkishEditorialStatus.tryParse(
+        ((raw['turkish_content'] ?? raw['turkishContent']) as Map?)?['editorial'],
+      ),
+      isTysMockExam:
+          _string(raw['id']) == 'lesson_tr_tys_99' ||
+          ((raw['turkish_content'] ?? raw['turkishContent']) as Map?)?['tysExam'] !=
+              null,
       steps: steps,
       reinforcementExercise: reinforcement,
       alternateExercise: rawAlternate is Map

@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'dart:math';
 
 import '../../core/storage/local_storage_service.dart';
+import '../../domain/assessment/tys_scoring.dart';
 import '../../domain/entities/learner_profile.dart';
 import '../../domain/entities/question.dart';
 import '../../domain/entities/skill_score.dart';
@@ -802,7 +803,11 @@ class InMemoryLearnerRepository extends ILearnerRepository {
             candidate.orderedTokens.join(' ').trim() == selectedAnswer.trim();
       }
       if (candidate.isSelfAssessed) {
-        return selectedAnswer.trim().isNotEmpty;
+        if (selectedAnswer.trim().isEmpty) return false;
+        if (candidate.minWords != null && candidate.minWords! > 0) {
+          return countWords(selectedAnswer) >= candidate.minWords!;
+        }
+        return true;
       }
       return selectedIndex == candidate.correctIndex;
     }

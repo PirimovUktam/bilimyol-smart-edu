@@ -31,10 +31,34 @@
       "hookRu": "На уровне B1 мы переходим от коротких фраз к плавной речи: «Kahvaltı yapıp derse girdim», «Çalışarak başardım», «Okurken not aldım»!",
       "dialogueAudioId": "audio_tr_b1_01",
       "dialogueLines": [
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Sardor, ilk dönemin nasıl geçti? Üniversite yurduna alıştın mı?", "uz": "Sardor, birinchi semestring qanday o‘tdi? Universitet yotoqxonasiga ko‘nikdingmi?", "ru": "Сардор, как прошёл твой первый семестр? Привык к университетскому общежитию?" },
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Başta zorlandım ama derslere düzenli katılarak ve her gün pratik yaparak Türkçemi hızla geliştirdim.", "uz": "Boshida qiynaldim, lekin darslarga muntazam qatnashib va har kuni mashq qilib turk tilimni tez rivojlantirdim.", "ru": "Сначала было трудно, но, регулярно посещая занятия и практикуясь каждый день, я быстро улучшил турецкий." },
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Süper! Sınav haftasında nasıl hazırlandın? Sabahlara kadar uyumadan mı çalıştın?", "uz": "Zo‘r! Imtihon haftasida qanday tayyorlanding? Tonggacha uxlamasdan dars qildingmi?", "ru": "Супер! Как ты готовился в экзаменационную неделю? Учил всю ночь без сна?" },
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Hayır, hiç acele etmeden planlı çalıştım. Kütüphanede okurken özet çıkardım, sınavlar bitince de biraz dinlenip arkadaşlarla Boğaz'a gittik.", "uz": "Yo‘q, hech shoshilmasdan reja bilan tayyorlandim. Kutubxonada o‘qiyotganda konspekt chiqardim, imtihonlar tugagach esa biroz dam olib do‘stlar bilan Bosforga bordik.", "ru": "Нет, я готовился планомерно, без спешки. Читая в библиотеке, делал конспекты, а как только экзамены закончились, немного отдохнул и поехал с друзьями на Босфор." }
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Sardor, ilk dönemin nasıl geçti? Üniversite yurduna alıştın mı?",
+          "uz": "Sardor, birinchi semestring qanday o‘tdi? Universitet yotoqxonasiga ko‘nikdingmi?",
+          "ru": "Сардор, как прошёл твой первый семестр? Привык к университетскому общежитию?"
+        },
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "Başta zorlandım ama derslere düzenli katılarak ve her gün pratik yaparak Türkçemi hızla geliştirdim.",
+          "uz": "Boshida qiynaldim, lekin darslarga muntazam qatnashib va har kuni mashq qilib turk tilimni tez rivojlantirdim.",
+          "ru": "Сначала было трудно, но, регулярно посещая занятия и практикуясь каждый день, я быстро улучшил турецкий."
+        },
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Süper! Sınav haftasında nasıl hazırlandın? Sabahlara kadar uyumadan mı çalıştın?",
+          "uz": "Zo‘r! Imtihon haftasida qanday tayyorlanding? Tonggacha uxlamasdan dars qildingmi?",
+          "ru": "Супер! Как ты готовился в экзаменационную неделю? Учил всю ночь без сна?"
+        },
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "Hayır, hiç acele etmeden planlı çalıştım. Kütüphanede okurken özet çıkardım, sınavlar bitince de biraz dinlenip arkadaşlarla Boğaz'a gittik.",
+          "uz": "Yo‘q, hech shoshilmasdan reja bilan tayyorlandim. Kutubxonada o‘qiyotganda konspekt chiqardim, imtihonlar tugagach esa biroz dam olib do‘stlar bilan Bosforga bordik.",
+          "ru": "Нет, я готовился планомерно, без спешки. Читая в библиотеке, делал конспекты, а как только экзамены закончились, немного отдохнул и поехал с друзьями на Босфор."
+        }
       ],
       "carousel": [
         {
@@ -55,8 +79,8 @@
           "title": "«-ken» HECH QACHON «-kan» bo‘lmaydi!",
           "titleRu": "Аффикс «-ken» НИКОГДА не меняется на «-kan»!",
           "turkishText": "okurken (✅) · çalışırken (✅) · çocukken (✅)  ≠  okurkan (❌)",
-          "pronunciation": "[o-kur-KEN · ça-lı-şır-KEN · ço-cuk-KEN]",
-          "uzExplanation": "O‘zbek tilida «o‘qiyotganimda / bolaligimda» shakli unliga qarab o‘zgaradi, shuning uchun ko‘pchilik turkchada «okurkan, çalışırkan» deb xato qiladi! «-ken» unli uyg‘unligiga bo‘ysunmaydigan o‘zgarmas qo‘shimchadir!",
+          "pronunciation": "[o-KUR-ken · ça-lı-ŞIR-ken · ço-CUK-ken]",
+          "uzExplanation": "O‘zbek tilidagi «o‘qirkan / ishlarkan» (-kan) ta’siri va turkcha 2-yo‘nalishli unli uyg‘unligini haddan tashqari qo‘llash sababli ko‘pchilik «okurkan, çalışırkan» deb xato qiladi! Aslida «-ken» unli uyg‘unligiga bo‘ysunmaydigan o‘zgarmas qo‘shimchadir!",
           "ruExplanation": "«-ken» — один из немногих аффиксов вне гармонии гласных! После любой гласной пишется только «-ken»: okurken, çalışırken, yoldayken.",
           "wrongUzbekTransfer": "Kitap okurkan ve yemek yaparkan müzik dinliyorum. (❌)",
           "naturalTurkish": "Kitap okurken ve yemek yaparken müzik dinliyorum. (✅)"
@@ -77,12 +101,12 @@
           "badgeRu": "Ложный друг · Кампус",
           "title": "yurt = vatan + talabalar yotoqxonasi!",
           "titleRu": "yurt — это и «родина», и «студенческое общежитие»!",
-          "turkishText": "öğrenci yurdu (yotoqxona) · yurt dışı (chet el) · yurt içi (mamlakat ichi)",
+          "turkishText": "öğrenci yurdu · yurt dışı · yurt içi",
           "pronunciation": "[öğ-ren-Cİ yur-DU · yurt dı-ŞI]",
           "uzExplanation": "O‘zbekcha «yurt» faqat vatan/mamlakat ma’nosida keladi. Turkiyada talaba «Yurtta kalıyorum» desa, «Yotoqxonada yashayapman» degani! «Yurt dışı» esa chet el (xorij) demakdir.",
           "ruExplanation": "В Турции «yurt» активно означает «общежитие» (Yurtta kalıyorum), а «yurt dışı» — «заграница».",
           "wrongUzbekTransfer": "Yurtta kalıyorum (= Vatanimda qolyapman deb noto‘g‘ri tushunish)",
-          "naturalTurkish": "Üniversite yurdunda kalıyorum. (✅ Universitet yotoqxonasida yashayapman)"
+          "naturalTurkish": "Üniversite yurdunda kalıyorum."
         }
       ],
       "grammarLab": {
@@ -93,13 +117,34 @@
         "rootMeaningRu": "работай / учись",
         "harmonyType": "4-way",
         "chain": [
-          { "suffix": "-ır", "surfaceForm": "çalışır", "triggerVowel": "ı (ko‘p bo‘g‘inli fe’l → Geniş Zaman)", "ruleNoteUz": "«-ken» fe’l negiziga to‘g‘ridan-to‘g‘ri emas, avval zamon (odatda geniş zaman -ır/-ar) qo‘shimchasiga ulanadi!", "ruleNoteRu": "К глаголу «-ken» присоединяется через основу времени (обычно широкое время -ır/-ar).", "meaningUz": "ishlaydi / o‘qiydi", "meaningRu": "работает / учится" },
-          { "suffix": "-ken", "surfaceForm": "çalışırken", "triggerVowel": "O‘zgarmas (invariant!)", "ruleNoteUz": "Oldingi unli qalin «ı» bo‘lsa ham «-ken» hech qachon «-kan» bo‘lmaydi!", "ruleNoteRu": "Несмотря на твёрдую «ı», «-ken» остаётся неизменным!", "meaningUz": "ishlayotganda / dars qilayotganda", "meaningRu": "во время работы / учёбы" }
+          {
+            "suffix": "-ır",
+            "surfaceForm": "çalışır",
+            "triggerVowel": "ı (ko‘p bo‘g‘inli fe’l → Geniş Zaman)",
+            "ruleNoteUz": "«-ken» fe’l negiziga to‘g‘ridan-to‘g‘ri emas, avval zamon (odatda geniş zaman -ır/-ar) qo‘shimchasiga ulanadi!",
+            "ruleNoteRu": "К глаголу «-ken» присоединяется через основу времени (обычно широкое время -ır/-ar).",
+            "meaningUz": "ishlaydi / o‘qiydi",
+            "meaningRu": "работает / учится"
+          },
+          {
+            "suffix": "-ken",
+            "surfaceForm": "çalışırken",
+            "triggerVowel": "O‘zgarmas (invariant!)",
+            "ruleNoteUz": "Oldingi unli qalin «ı» bo‘lsa ham «-ken» hech qachon «-kan» bo‘lmaydi!",
+            "ruleNoteRu": "Несмотря на твёрдую «ı», «-ken» остаётся неизменным!",
+            "meaningUz": "ishlayotganda / dars qilayotganda",
+            "meaningRu": "во время работы / учёбы"
+          }
         ],
         "challengePromptUz": "«Men musiqa tinglayotib (tinglagan holda) yuraman» gapida «dinlemek» ga qaysi zarf-fiil to‘g‘ri ulanadi?",
         "challengePromptRu": "Выберите верную форму деепричастия от «dinlemek» («Я гуляю, слушая музыку»):",
         "challengeStem": "Müzik ___ yürüyorum.",
-        "challengeOptions": ["dinleyerek", "dinlarak", "dinleken", "dinlemeden"],
+        "challengeOptions": [
+          "dinleyerek",
+          "dinlarak",
+          "dinleken",
+          "dinlemeden"
+        ],
         "correctOptionIndex": 0,
         "explanationUz": "«dinle-» ingichka unli bilan tugaydi → bog‘lovchi «y» + «-erek» = «dinleyerek» (tinglagan holda).",
         "explanationRu": "Глагол «dinle-» оканчивается на мягкую гласную → «y» + «-erek» = «dinleyerek»."
@@ -164,7 +209,10 @@
           "text": "«Ertalab nonushta qilmasdan uydan chiqdim» gapini «yapmak» fe’lining «-madan» zarf-fiili bilan to‘ldiring:",
           "textRu": "Дополните предложение деепричастием с «-madan» от глагола «yapmak» («Вышел из дома, не позавтракав»):",
           "blankTemplate": "Sabah kahvaltı ___ evden çıktım.",
-          "acceptedAnswers": ["yapmadan", "Yapmadan"],
+          "acceptedAnswers": [
+            "yapmadan",
+            "Yapmadan"
+          ],
           "explanation": "yap + madan → «yapmadan» (qilmasdan, qalin «a» → -madan).",
           "explanationRu": "yap + madan → «yapmadan» (твёрдая «a» требует «-madan»).",
           "wrongFeedback": "«-masdan» ma’nosini berish uchun qalin unlili «yap-» ga «-madan» qo‘shiladi.",
@@ -198,10 +246,50 @@
         }
       },
       "flashcards": [
-        { "id": "fc_tr_b1_01_1", "front": "-(y)arak / -(y)erek", "ipa": "[-a-RAK / -e-REK]", "partOfSpeech": "zarf-fiil", "backUz": "Usul ravishdoshi (-ib / -gan holda)", "backRu": "Деепричастие образа действия (делая что-либо)", "example": "Her gün pratik yaparak akıcı konuşmaya başladı.", "exampleUz": "Har kuni mashq qilib ravon gapira boshladi.", "exampleRu": "Практикуясь каждый день, он начал говорить бегло." },
-        { "id": "fc_tr_b1_01_2", "front": "-madan / -meden", "ipa": "[-ma-DAN / -me-DEN]", "partOfSpeech": "zarf-fiil", "backUz": "Bo‘lishsiz ravishdosh (-masdan / -may)", "backRu": "Отрицательное деепричастие (не сделав)", "example": "İyi düşünmeden karar verme.", "exampleUz": "Yaxshi o‘ylamasdan qaror qabul qilma.", "exampleRu": "Не принимай решение, не подумав хорошо." },
-        { "id": "fc_tr_b1_01_3", "front": "-ken", "ipa": "[-ken]", "partOfSpeech": "zarf-fiil (o‘zgarmas)", "backUz": "Paytida / -ayotganda (hech qachon -kan emas!)", "backRu": "Во время / когда (всегда -ken!)", "example": "Metroda giderken sesli kitap dinlerim.", "exampleUz": "Metroda ketayotganda audiokitob tinglayman.", "exampleRu": "Когда еду в метро, слушаю аудиокнигу." },
-        { "id": "fc_tr_b1_01_4", "front": "Yurt (Öğrenci yurdu)", "ipa": "[yurt]", "partOfSpeech": "isim", "backUz": "Talabalar yotoqxonasi / Vatan", "backRu": "Студенческое общежитие / Родина", "example": "İlk yıl üniversite yurdunda kaldım.", "exampleUz": "Birinchi yili universitet yotoqxonasida yashadim.", "exampleRu": "Первый год я жил в университетском общежитии." }
+        {
+          "id": "fc_tr_b1_01_1",
+          "front": "-(y)arak / -(y)erek",
+          "ipa": "[-a-RAK / -e-REK]",
+          "partOfSpeech": "zarf-fiil",
+          "backUz": "Usul ravishdoshi (-ib / -gan holda)",
+          "backRu": "Деепричастие образа действия (делая что-либо)",
+          "example": "Her gün pratik yaparak akıcı konuşmaya başladı.",
+          "exampleUz": "Har kuni mashq qilib ravon gapira boshladi.",
+          "exampleRu": "Практикуясь каждый день, он начал говорить бегло."
+        },
+        {
+          "id": "fc_tr_b1_01_2",
+          "front": "-madan / -meden",
+          "ipa": "[-ma-DAN / -me-DEN]",
+          "partOfSpeech": "zarf-fiil",
+          "backUz": "Bo‘lishsiz ravishdosh (-masdan / -may)",
+          "backRu": "Отрицательное деепричастие (не сделав)",
+          "example": "İyi düşünmeden karar verme.",
+          "exampleUz": "Yaxshi o‘ylamasdan qaror qabul qilma.",
+          "exampleRu": "Не принимай решение, не подумав хорошо."
+        },
+        {
+          "id": "fc_tr_b1_01_3",
+          "front": "-ken",
+          "ipa": "[-ken]",
+          "partOfSpeech": "zarf-fiil (o‘zgarmas)",
+          "backUz": "Paytida / -ayotganda (hech qachon -kan emas!)",
+          "backRu": "Во время / когда (всегда -ken!)",
+          "example": "Metroda giderken sesli kitap dinlerim.",
+          "exampleUz": "Metroda ketayotganda audiokitob tinglayman.",
+          "exampleRu": "Когда еду в метро, слушаю аудиокнигу."
+        },
+        {
+          "id": "fc_tr_b1_01_4",
+          "front": "Yurt (Öğrenci yurdu)",
+          "ipa": "[yurt]",
+          "partOfSpeech": "isim",
+          "backUz": "Talabalar yotoqxonasi / Vatan",
+          "backRu": "Студенческое общежитие / Родина",
+          "example": "İlk yıl üniversite yurdunda kaldım.",
+          "exampleUz": "Birinchi yili universitet yotoqxonasida yashadim.",
+          "exampleRu": "Первый год я жил в университетском общежитии."
+        }
       ],
       "masteryQuestions": [
         {
@@ -214,7 +302,7 @@
           "options": [
             "Eve varmadan beni ara!",
             "Eve varınca beni ara!",
-            "Eve vararken beni ara!",
+            "Eve varırken beni ara!",
             "Eve varıp beni aramadın!"
           ],
           "correctIndex": 1,
@@ -223,7 +311,7 @@
           "explanations": [
             "«varmadan» = yetib bormasdan (teskari ma’no).",
             "To‘g‘ri! «var + ınca» = yetib borgach.",
-            "«vararken» = yetib borayotganda (jarayon paytida).",
+            "«varırken» = yetib borayotganda (jarayon paytida; «yetib borgach» emas).",
             "Bu o‘tgan zamondagi shikoyat, buyruq emas."
           ]
         },
@@ -232,7 +320,7 @@
           "skillDomain": "grammar",
           "questionType": "multiple_choice",
           "difficulty": "medium",
-          "text": "Qaysi gapda «-(y)ip» qo‘shimchasi noto‘g‘ri emas, balki eng tabiiy qo‘llangan?",
+          "text": "Qaysi gapda «-(y)ip» qo‘shimchasi to‘g‘ri va tabiiy qo‘llangan?",
           "textRu": "В каком предложении деепричастие «-(y)ip» употреблено естественно и правильно?",
           "options": [
             "Kapıyı açıp içeri girdi.",
@@ -298,7 +386,14 @@
         ]
       },
       "falseFriends": [
-        { "turkish": "yurt", "turkishMeaningUz": "talabalar yotoqxonasi / vatan", "turkishMeaningRu": "студенческое общежитие / родина", "uzbekLookalike": "yurt", "uzbekMeaning": "faqat vatan / el", "exampleTr": "Yeni dönemde devlet yurdunda kalacağım." }
+        {
+          "turkish": "yurt",
+          "turkishMeaningUz": "talabalar yotoqxonasi / vatan",
+          "turkishMeaningRu": "студенческое общежитие / родина",
+          "uzbekLookalike": "yurt",
+          "uzbekMeaning": "faqat vatan / el",
+          "exampleTr": "Yeni dönemde devlet yurdunda kalacağım."
+        }
       ],
       "culturalNoteUz": "Turkiyadagi davlat universitetlarida «KYK yurdu» (Kredi ve Yurtlar Kurumu) — talabalar uchun arzon va ommabop davlat yotoqxonalar tarmog‘i hisoblanadi.",
       "culturalNoteRu": "В Турции государственные студенческие общежития называют «KYK yurdu» — они широко распространены при университетах.",
@@ -324,10 +419,34 @@
       "hookRu": "В турецком нельзя сказать «Ben gitmek lazım» для конкретного лица — нужно «Benim gitmem lazım» или «Gitmeliyim»! Разберём деловую лексику и наклонения долженствования.",
       "dialogueAudioId": "audio_tr_b1_02",
       "dialogueLines": [
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Günaydın Sardor! Cuma günkü müşteri sunumuna hazırlanmamız gerekiyor. Önce görev paylaşımı yapalım mı?", "uz": "Xayrli tong Sardor! Juma kungi mijoz taqdimotiga tayyorlanishimiz kerak. Avval vazifalarni taqsimlab olaylikmi?", "ru": "Доброе утро, Сардор! Нам нужно подготовиться к пятничной презентации для клиента. Сначала распределим задачи?" },
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Harika fikir! Ben veri analizini bitireyim, sen de slayt tasarımına bak. Ama tasarımcıyı şimdiden uyarmalıyız.", "uz": "Ajoyib fikr! Men ma’lumotlar tahlilini tugatay, sen esa slayd dizayniga qara. Lekin dizaynerni hozirdanoq ogohlantirishimiz kerak.", "ru": "Отличная идея! Давай я закончу анализ данных, а ты посмотришь дизайн слайдов. Но дизайнера надо предупредить уже сейчас." },
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Haklısın, son dakikaya bırakmamalıyız. Bence bu akşam fazla mesai yapmadan saat altıya kadar taslağı tamamlayalım.", "uz": "Haqsan, oxirgi daqiqaga qoldirmasligimiz kerak. Menimcha bugun kechqurun qo‘shimcha ish soatisiz soat oltigacha qoralamani tugataylik.", "ru": "Ты прав, нельзя откладывать на последнюю минуту. Давай завершим черновик до шести без переработки." },
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Tamam, benim saat ikide kısa bir toplantıya girmem lazım, ondan sonra hemen birlikte kontrol edelim.", "uz": "Xo‘p, men soat ikkida qisqa yig‘ilishga kirishim zarur, shundan keyin darhol birga tekshiraylik.", "ru": "Хорошо, в два часа мне нужно зайти на короткую встречу, а сразу после проверим всё вместе." }
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Günaydın Sardor! Cuma günkü müşteri sunumuna hazırlanmamız gerekiyor. Önce görev paylaşımı yapalım mı?",
+          "uz": "Xayrli tong Sardor! Juma kungi mijoz taqdimotiga tayyorlanishimiz kerak. Avval vazifalarni taqsimlab olaylikmi?",
+          "ru": "Доброе утро, Сардор! Нам нужно подготовиться к пятничной презентации для клиента. Сначала распределим задачи?"
+        },
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "Harika fikir! Ben veri analizini bitireyim, sen de slayt tasarımına bak. Ama tasarımcıyı şimdiden uyarmalıyız.",
+          "uz": "Ajoyib fikr! Men ma’lumotlar tahlilini tugatay, sen esa slayd dizayniga qara. Lekin dizaynerni hozirdanoq ogohlantirishimiz kerak.",
+          "ru": "Отличная идея! Давай я закончу анализ данных, а ты посмотришь дизайн слайдов. Но дизайнера надо предупредить уже сейчас."
+        },
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Haklısın, son dakikaya bırakmamalıyız. Bence bu akşam fazla mesai yapmadan saat altıya kadar taslağı tamamlayalım.",
+          "uz": "Haqsan, oxirgi daqiqaga qoldirmasligimiz kerak. Menimcha bugun kechqurun qo‘shimcha ish soatisiz soat oltigacha qoralamani tugataylik.",
+          "ru": "Ты прав, нельзя откладывать на последнюю минуту. Давай завершим черновик до шести без переработки."
+        },
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "Tamam, benim saat ikide kısa bir toplantıya girmem lazım, ondan sonra hemen birlikte kontrol edelim.",
+          "uz": "Xo‘p, men soat ikkida qisqa yig‘ilishga kirishim zarur, shundan keyin darhol birga tekshiraylik.",
+          "ru": "Хорошо, в два часа мне нужно зайти на короткую встречу, а сразу после проверим всё вместе."
+        }
       ],
       "carousel": [
         {
@@ -337,7 +456,7 @@
           "title": "Majburiyat, maslahat va kuchli tavsiya",
           "titleRu": "Обязанность, совет и рекомендация",
           "turkishText": "yapmalıyım · bitirmeliyiz · geç kalmamalısın · uyarmalıyız",
-          "pronunciation": "[bit-ir-me-li-YİZ · geç kal-ma-ma-LI-sın]",
+          "pronunciation": "[bi-tir-me-Lİ-yiz · geç KAL-ma-ma-lı-sın]",
           "uzExplanation": "2-yo‘nalishli uyg‘unlik: a/ı/o/u → -malı, e/i/ö/ü → -meli. Bo‘lishsiz: «-mamalı / -memeli» («Ertelememeliyiz» = kechiktirmasligimiz kerak). Shaxs oldidan unlidan keyin «y» qo‘yiladi: gitmeliyim, yapmalıyız.",
           "ruExplanation": "После твёрдых гласных — -malı, после мягких — -meli. Отрицание: -mamalı/-memeli. Перед личным окончанием 1-го лица вставляется «y»: gitmeliyim, gitmeliyiz."
         },
@@ -347,7 +466,7 @@
           "badgeRu": "Узбекский ↔ Турецкий · Важно!",
           "title": "Shaxsiy zaruratda «-mak lazım» emas, «-mam lazım»!",
           "titleRu": "Для конкретного лица «-mam lazım», а не «-mak lazım»!",
-          "turkishText": "Umumiy: Spor yapmak lazım  |  Shaxsiy: Benim erken gitmem lazım / gerekiyor",
+          "turkishText": "Genel: Spor yapmak lazım  |  Kişisel: Benim erken gitmem lazım / gerekiyor",
           "uzExplanation": "O‘zbek tilida ham «borishim kerak» deymiz! Turk tilida «lazım» va «gerekiyor» bilan aniq shaxs bo‘lsa, fe’lga «-ma/-me» + egalik (-m/-n/-sı/-mız/-nız/-ları) qo‘shiladi: «Çalışmamız gerekiyor».",
           "ruExplanation": "«-mak lazım» подходит только для общих фраз («Надо много работать»). Для конкретного лица нужна форма с принадлежностью: «Gitmem lazım», «Çalışmanız gerekiyor».",
           "wrongUzbekTransfer": "Ben bugün müdürle konuşmak lazım. (❌)",
@@ -360,7 +479,7 @@
           "title": "«Men qilay...» va «Keling, qilaylik!»",
           "titleRu": "«Давай я сделаю...» и «Давайте сделаем!»",
           "turkishText": "Ben yardım edeyim · Kahve içelim mi? · Toplantıyı başlatalım!",
-          "pronunciation": "[yar-DIM e-de-YİM · iç-e-LİM mi]",
+          "pronunciation": "[yar-DIM e-de-YİM · i-çe-LİM mi]",
           "uzExplanation": "1-shaxs birlik «-(y)ayım/-(y)eyim» (o‘zim taklif qilganda: «Kapıyı kapatayım mı?») va 1-shaxs ko‘plik «-(y)alım/-(y)elim» (birgalikda taklif: «Görev paylaşımı yapalım»).",
           "ruExplanation": "«-(y)ayım/-(y)eyim» — предложение помощи от «я» («Давайте я помогу»), «-(y)alım/-(y)elim» — совместное предложение («Давайте начнём»)."
         },
@@ -370,12 +489,12 @@
           "badgeRu": "Ложный друг · Работа",
           "title": "uyarmak (ogohlantirmoq) ≠ uyandırmak (uyg‘otmoq)!",
           "titleRu": "uyarmak (предупреждать) ≠ uyandırmak (будить)!",
-          "turkishText": "uyarmak (ogohlantirmoq ✅)  ≠  uyandırmak (uyqudan uyg‘otmoq)",
+          "turkishText": "uyarmak ≠ uyandırmak",
           "pronunciation": "[u-yar-MAK ≠ u-yan-dır-MAK]",
           "uzExplanation": "«uyarmak» o‘zbekcha «uyg‘otmoq» ga o‘xshab ketadi, lekin ma’nosi — «ogohlantirmoq / tanbeh bermoq» («Ekibi gecikme konusunda uyardık»). Uyqudan uyg‘otish esa «uyandırmak»!",
           "ruExplanation": "«Uyarmak» означает «предупредить / сделать замечание», а «разбудить ото сна» — «uyandırmak».",
           "wrongUzbekTransfer": "Sabah yedide beni uyarır mısın? (❌ Meni ogohlantirasanmi?)",
-          "naturalTurkish": "Sabah yedide beni uyandırır mısın? (✅ Ertalab yettida meni uyg‘otasanmi?)"
+          "naturalTurkish": "Sabah yedide beni uyandırır mısın?"
         }
       ],
       "grammarLab": {
@@ -386,13 +505,34 @@
         "rootMeaningRu": "заверши / закончи",
         "harmonyType": "2-way",
         "chain": [
-          { "suffix": "-meli", "surfaceForm": "bitirmeli", "triggerVowel": "i (ince)", "ruleNoteUz": "«bitir» oxirgi unlisi ingichka «i» bo‘lgani uchun 2-yo‘nalishli «-meli» ulanadi.", "ruleNoteRu": "Мягкая «i» требует варианта «-meli».", "meaningUz": "tugatishi kerak", "meaningRu": "должен закончить" },
-          { "suffix": "-yiz", "surfaceForm": "bitirmeliyiz", "triggerVowel": "i (unli → -y- bog‘lovchi)", "ruleNoteUz": "«-meli» unli bilan tugagani uchun «biz» (-iz) oldidan bog‘lovchi «y» qo‘yiladi.", "ruleNoteRu": "Между гласной «i» и окончанием «-iz» вставляется «y».", "meaningUz": "tugatishimiz kerak", "meaningRu": "мы должны закончить" }
+          {
+            "suffix": "-meli",
+            "surfaceForm": "bitirmeli",
+            "triggerVowel": "i (ince)",
+            "ruleNoteUz": "«bitir» oxirgi unlisi ingichka «i» bo‘lgani uchun 2-yo‘nalishli «-meli» ulanadi.",
+            "ruleNoteRu": "Мягкая «i» требует варианта «-meli».",
+            "meaningUz": "tugatishi kerak",
+            "meaningRu": "должен закончить"
+          },
+          {
+            "suffix": "-yiz",
+            "surfaceForm": "bitirmeliyiz",
+            "triggerVowel": "i (unli → -y- bog‘lovchi)",
+            "ruleNoteUz": "«-meli» unli bilan tugagani uchun «biz» (-iz) oldidan bog‘lovchi «y» qo‘yiladi.",
+            "ruleNoteRu": "Между гласной «i» и окончанием «-iz» вставляется «y».",
+            "meaningUz": "tugatishimiz kerak",
+            "meaningRu": "мы должны закончить"
+          }
         ],
-        "challengePromptUz": "«Keling, sunumni ertaga emas, bugun tayyorlaylik!» («hazırlamak», istek kipi, biz):",
+        "challengePromptUz": "«Keling, taqdimotni ertaga emas, bugun tayyorlaylik!» («hazırlamak», istek kipi, biz):",
         "challengePromptRu": "Выберите форму «Давайте подготовим!» от «hazırlamak» (желательное наклонение, мы):",
         "challengeStem": "Sunumu bugün ___!",
-        "challengeOptions": ["hazırlayalım", "hazırlalım", "hazırlayelim", "hazırlamalı"],
+        "challengeOptions": [
+          "hazırlayalım",
+          "hazırlalım",
+          "hazırlayelim",
+          "hazırlamalı"
+        ],
         "correctOptionIndex": 0,
         "explanationUz": "«hazırla-» qalin «a» unlisi bilan tugaydi → bog‘lovchi «y» + «-alım» = «hazırlayalım»!",
         "explanationRu": "Глагол «hazırla-» оканчивается на твёрдую гласную «a» → «y» + «-alım» = «hazırlayalım»."
@@ -401,7 +541,7 @@
         "scenario": "Hamkasb bilan loyiha muddatlarini rejalashtirish",
         "scenarioRu": "Планирование дедлайнов проекта с коллегой",
         "targetPhrase": "Raporu yarına bırakmamalıyız; önce verileri kontrol edelim, sonra ben sunumu hazırlayayım.",
-        "pronunciationGuide": "[ra-po-RU ya-rı-NA bı-rak-ma-ma-lı-YIZ · kon-TROL e-de-LİM · ha-zır-la-ya-YIM]",
+        "pronunciationGuide": "[ra-po-RU ya-rı-NA bı-RAK-ma-ma-lı-yız · kon-TROL e-de-LİM · ha-zır-la-ya-YIM]",
         "meaningUz": "Hisobotni ertaga qoldirmasligimiz kerak; avval ma’lumotlarni tekshiraylik, keyin men taqdimotni tayyorlay.",
         "meaningRu": "Нельзя откладывать отчёт на завтра; сначала проверим данные, а затем я подготовлю презентацию.",
         "roleplayPromptTr": "Proje teslimine iki gün kaldı, biraz gerideyiz. Sence ne yapmalıyız?",
@@ -423,7 +563,7 @@
       "reading": {
         "title": "Jamoa rahbarining Slack xabari",
         "titleRu": "Сообщение руководителя команды в Slack",
-        "passageTr": "Merhaba ekip! Müşteri toplantımız perşembe saat 11:00'e alındı. Bu yüzden yeni bütçe tablosunu çarşamba akşamına kadar kesinlikle bitirmemiz gerekiyor. Teknik ekipten onay almadan fiyatı paylaşmamalıyız. Herkes kendi bölümünü yarın öğlene kadar eklesin, saat 15:00'te kısa bir prova yapalım. Kolay gelsin!",
+        "passageTr": "Merhaba ekip! Müşteri toplantımız perşembe saat 11.00'e alındı. Bu yüzden yeni bütçe tablosunu çarşamba akşamına kadar kesinlikle bitirmemiz gerekiyor. Teknik ekipten onay almadan fiyatı paylaşmamalıyız. Herkes kendi bölümünü yarın öğlene kadar eklesin, saat 15.00'te kısa bir prova yapalım. Kolay gelsin!",
         "question": {
           "id": "q_tr_b1_02_read",
           "skillDomain": "reading",
@@ -456,8 +596,16 @@
           "difficulty": "easy",
           "text": "So‘zlarni to‘g‘ri turkcha tartibda joylashtiring («Hisobotni kechgacha albatta tugatishimiz kerak»):",
           "textRu": "Расставьте слова в верном порядке («Мы обязательно должны закончить отчёт до вечера»):",
-          "orderedTokens": ["Raporu", "akşama", "kadar", "mutlaka", "bitirmeliyiz"],
-          "acceptedAnswers": ["Raporu akşama kadar mutlaka bitirmeliyiz"],
+          "orderedTokens": [
+            "Raporu",
+            "akşama",
+            "kadar",
+            "mutlaka",
+            "bitirmeliyiz"
+          ],
+          "acceptedAnswers": [
+            "Raporu akşama kadar mutlaka bitirmeliyiz"
+          ],
           "explanation": "To‘ldiruvchi («Raporu») + muddat («akşama kadar») + kuchaytiruvchi («mutlaka») + kesim («bitirmeliyiz»).",
           "explanationRu": "Объект (Raporu) + срок (akşama kadar) + наречие (mutlaka) + сказуемое (bitirmeliyiz).",
           "wrongFeedback": "«akşama kadar» muddatni bildiradi, «bitirmeliyiz» esa gap oxirida keladi.",
@@ -491,10 +639,50 @@
         }
       },
       "flashcards": [
-        { "id": "fc_tr_b1_02_1", "front": "-malı / -meli", "ipa": "[-ma-LI / -me-Lİ]", "partOfSpeech": "kip eki", "backUz": "Kerak / lozim (gereklilik kipi)", "backRu": "Должен / следует (долженствование)", "example": "Bu fırsatı kesinlikle kaçırmamalısın.", "exampleUz": "Bu imkoniyatni aslo qo‘ldan boy bermasliging kerak.", "exampleRu": "Ты точно не должен упускать эту возможность." },
-        { "id": "fc_tr_b1_02_2", "front": "-(y)alım / -(y)elim", "ipa": "[-a-LIM / -e-LİM]", "partOfSpeech": "kip eki", "backUz": "Keling, ...-aylik (istek kipi)", "backRu": "Давайте сделаем... (желательное наклонение)", "example": "Önce bir kahve molası verelim, sonra devam edelim.", "exampleUz": "Avval qahva tanaffusi qilaylik, keyin davom etamiz.", "exampleRu": "Сначала сделаем перерыв на кофе, потом продолжим." },
-        { "id": "fc_tr_b1_02_3", "front": "Uyarmak", "ipa": "[u-yar-MAK]", "partOfSpeech": "fiil", "backUz": "Ogohlantirmoq (≠ uyg‘otmoq: uyandırmak)", "backRu": "Предупреждать (≠ будить: uyandırmak)", "example": "Sistemi güncellemeden önce kullanıcıları uyardık.", "exampleUz": "Tizimni yangilashdan oldin foydalanuvchilarni ogohlantirdik.", "exampleRu": "Перед обновлением системы мы предупредили пользователей." },
-        { "id": "fc_tr_b1_02_4", "front": "Mesai (Fazla mesai)", "ipa": "[me-sa-İ]", "partOfSpeech": "isim", "backUz": "Ish soati (qo‘shimcha ish vaqti)", "backRu": "Рабочее время (сверхурочная работа)", "example": "Mesai saat altıda bitiyor, sonra buluşalım.", "exampleUz": "Ish vaqti soat oltida tugaydi, keyin uchrashaylik.", "exampleRu": "Рабочий день заканчивается в шесть, давай встретимся после." }
+        {
+          "id": "fc_tr_b1_02_1",
+          "front": "-malı / -meli",
+          "ipa": "[-ma-LI / -me-Lİ]",
+          "partOfSpeech": "kip eki",
+          "backUz": "Kerak / lozim (gereklilik kipi)",
+          "backRu": "Должен / следует (долженствование)",
+          "example": "Bu fırsatı kesinlikle kaçırmamalısın.",
+          "exampleUz": "Bu imkoniyatni aslo qo‘ldan boy bermasliging kerak.",
+          "exampleRu": "Ты точно не должен упускать эту возможность."
+        },
+        {
+          "id": "fc_tr_b1_02_2",
+          "front": "-(y)alım / -(y)elim",
+          "ipa": "[-a-LIM / -e-LİM]",
+          "partOfSpeech": "kip eki",
+          "backUz": "Keling, ...-aylik (istek kipi)",
+          "backRu": "Давайте сделаем... (желательное наклонение)",
+          "example": "Önce bir kahve molası verelim, sonra devam edelim.",
+          "exampleUz": "Avval qahva tanaffusi qilaylik, keyin davom etaylik.",
+          "exampleRu": "Сначала сделаем перерыв на кофе, потом продолжим."
+        },
+        {
+          "id": "fc_tr_b1_02_3",
+          "front": "Uyarmak",
+          "ipa": "[u-yar-MAK]",
+          "partOfSpeech": "fiil",
+          "backUz": "Ogohlantirmoq (≠ uyg‘otmoq: uyandırmak)",
+          "backRu": "Предупреждать (≠ будить: uyandırmak)",
+          "example": "Sistemi güncellemeden önce kullanıcıları uyardık.",
+          "exampleUz": "Tizimni yangilashdan oldin foydalanuvchilarni ogohlantirdik.",
+          "exampleRu": "Перед обновлением системы мы предупредили пользователей."
+        },
+        {
+          "id": "fc_tr_b1_02_4",
+          "front": "Mesai (Fazla mesai)",
+          "ipa": "[me-sa-İ]",
+          "partOfSpeech": "isim",
+          "backUz": "Ish soati (qo‘shimcha ish vaqti)",
+          "backRu": "Рабочее время (сверхурочная работа)",
+          "example": "Mesai saat altıda bitiyor, sonra buluşalım.",
+          "exampleUz": "Ish vaqti soat oltida tugaydi, keyin uchrashaylik.",
+          "exampleRu": "Рабочий день заканчивается в шесть, давай встретимся после."
+        }
       ],
       "masteryQuestions": [
         {
@@ -524,7 +712,10 @@
           "id": "q_tr_b1_02_m2",
           "skillDomain": "speaking",
           "questionType": "conversation_completion",
-          "dialogueContext": ["Meslektaş: Bu dosyalar çok ağır, hepsini tek başıma taşıyamıyorum.", "Sardor: ___"],
+          "dialogueContext": [
+            "Meslektaş: Bu dosyalar çok ağır, hepsini tek başıma taşıyamıyorum.",
+            "Sardor: ___"
+          ],
           "difficulty": "easy",
           "text": "Hamkasbingizga yordam taklif qilish uchun istek kipidagi eng tabiiy javobni tanlang:",
           "textRu": "Выберите наиболее естественное предложение помощи в желательном наклонении:",
@@ -592,7 +783,14 @@
         ]
       },
       "falseFriends": [
-        { "turkish": "uyarmak", "turkishMeaningUz": "ogohlantirmoq / tanbeh bermoq", "turkishMeaningRu": "предупреждать", "uzbekLookalike": "uyg‘otmoq", "uzbekMeaning": "uyqudan turg‘izmoq (TR: uyandırmak)", "exampleTr": "Fırtına başlamadan önce yolcuları uyardılar." }
+        {
+          "turkish": "uyarmak",
+          "turkishMeaningUz": "ogohlantirmoq / tanbeh bermoq",
+          "turkishMeaningRu": "предупреждать",
+          "uzbekLookalike": "uyg‘otmoq",
+          "uzbekMeaning": "uyqudan turg‘izmoq (TR: uyandırmak)",
+          "exampleTr": "Fırtına başlamadan önce yolcuları uyardılar."
+        }
       ],
       "culturalNoteUz": "Turkiya ish madaniyatida hamkasblar bilan elektron xat yoki Slack xabarini «İyi çalışmalar» (Samarali ishlar tilayman!) yoki «Kolay gelsin» bilan yakunlash kasbiy odob belgisidir.",
       "culturalNoteRu": "В турецкой деловой культуре сообщения коллегам принято завершать пожеланием «İyi çalışmalar» (Хорошей работы) или «Kolay gelsin».",
@@ -618,10 +816,34 @@
       "hookRu": "Чем отличается реальное условие «yağarsa» от нереального «Keşke alsaydım»? Научимся точно выражать условия, советы и сожаления на уровне B1!",
       "dialogueAudioId": "audio_tr_b1_03",
       "dialogueLines": [
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Emel, kafam çok karışık. Ankara'dan güzel bir iş teklifi aldım ama kabul edersem İstanbul'daki yüksek lisansı bırakmam gerekecek.", "uz": "Emel, boshim juda qotib qoldi. Anqaradan yaxshi ish taklifi oldim, lekin qabul qilsam Istanbuldagi magistraturani tashlashimga to‘g‘ri keladi.", "ru": "Эмель, я совсем запутался. Получил хорошее предложение о работе в Анкаре, но если соглашусь, придётся бросить магистратуру в Стамбуле." },
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Gerçekten zor bir karar. Senin yerinde olsam önce şirketle uzaktan çalışma imkânını konuşurdum.", "uz": "Rostdan ham qiyin qaror. Sening o‘rningda bo‘lsam avval kompaniya bilan masofadan ishlash imkoniyatini gaplashib ko‘rardim.", "ru": "Действительно сложное решение. На твоём месте я бы сначала обсудила с компанией возможность удалённой работы." },
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Haklısın! Eğer haftada iki gün uzaktan çalışmaya izin verirlerse hem okuluma devam ederim hem işi kaçırmam.", "uz": "Haqsan! Agar haftada ikki kun masofadan ishlashga ruxsat berishsa, ham o‘qishimni davom ettiraman, ham ishni qo‘ldan chiqarmayman.", "ru": "Ты права! Если разрешат работать удалённо два дня в неделю, я и учёбу продолжу, и работу не упущу." },
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Kesinlikle! Geçen yıl ben de benzer bir teklifi hemen reddetmiştim. Keşke şartları daha erken fark edip sorsaydım, hiç pişman olmazdım.", "uz": "Albatta! O‘tgan yili men ham shunga o‘xshash taklifni darhol rad etgandim. Koshki shartlarni ertaroq payqab so‘raganimda edi, hech pushaymon bo‘lmasdim.", "ru": "Точно! В прошлом году я тоже сразу отказалась от похожего предложения. Эх, если бы я раньше заметила условия и спросила, совсем бы не жалела." }
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "Emel, kafam çok karışık. Ankara'dan güzel bir iş teklifi aldım ama kabul edersem İstanbul'daki yüksek lisansı bırakmam gerekecek.",
+          "uz": "Emel, boshim juda qotib qoldi. Anqaradan yaxshi ish taklifi oldim, lekin qabul qilsam Istanbuldagi magistraturani tashlashimga to‘g‘ri keladi.",
+          "ru": "Эмель, я совсем запутался. Получил хорошее предложение о работе в Анкаре, но если соглашусь, придётся бросить магистратуру в Стамбуле."
+        },
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Gerçekten zor bir karar. Senin yerinde olsam önce şirketle uzaktan çalışma imkânını konuşurdum.",
+          "uz": "Rostdan ham qiyin qaror. Sening o‘rningda bo‘lsam avval kompaniya bilan masofadan ishlash imkoniyatini gaplashib ko‘rardim.",
+          "ru": "Действительно сложное решение. На твоём месте я бы сначала обсудила с компанией возможность удалённой работы."
+        },
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "Haklısın! Eğer haftada iki gün uzaktan çalışmaya izin verirlerse hem okuluma devam ederim hem işi kaçırmam.",
+          "uz": "Haqsan! Agar haftada ikki kun masofadan ishlashga ruxsat berishsa, ham o‘qishimni davom ettiraman, ham ishni qo‘ldan chiqarmayman.",
+          "ru": "Ты права! Если разрешат работать удалённо два дня в неделю, я и учёбу продолжу, и работу не упущу."
+        },
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Kesinlikle! Geçen yıl ben de benzer bir teklifi hemen reddetmiştim. Keşke şartları daha erken fark edip sorsaydım, hiç pişman olmazdım.",
+          "uz": "Albatta! O‘tgan yili men ham shunga o‘xshash taklifni darhol rad etgandim. Koshki shartlarni ertaroq payqab so‘raganimda edi, hech pushaymon bo‘lmasdim.",
+          "ru": "Точно! В прошлом году я тоже сразу отказалась от похожего предложения. Эх, если бы я раньше заметила условия и спросила, совсем бы не жалела."
+        }
       ],
       "carousel": [
         {
@@ -662,12 +884,12 @@
           "badgeRu": "Ложный друг · Важное выражение",
           "title": "fark etmek (payqamoq) ≠ farq qilmoq (farklı olmak)!",
           "titleRu": "fark etmek (заметить) ≠ отличаться (farklı olmak)!",
-          "turkishText": "Hatayı fark ettim (Xatoni payqadim ✅)  vs  İki telefon birbirinden farklı (Farq qiladi ✅)",
+          "turkishText": "Hatayı fark ettim  |  İki telefon birbirinden farklı",
           "pronunciation": "[fark et-MEK = sezib/bilib qolmoq]",
           "uzExplanation": "O‘zbekcha «farq qilmoq» deb o‘ylab «Bu telefon o telefondan fark ediyor» demang! Turkchada «fark etmek» = PAYQAMOQ / SEZMOQ («Geldiğini fark etmedim»); «farq qilmoq» esa «farklı olmak»!",
           "ruExplanation": "«Fark etmek» означает «заметить, осознать» («Hatayı fark ettim»), а «отличаться» — «farklı olmak».",
-          "wrongUzbekTransfer": "Bu iki şehir iklim olarak çok fark ediyor mu? (⚠️ odatda farklı)",
-          "naturalTurkish": "Hatanın nerede olduğunu hemen fark ettim! (✅ Xato qayerdaligini darhol payqadim!)"
+          "wrongUzbekTransfer": "Bu telefon o telefondan çok fark ediyor. (❌)",
+          "naturalTurkish": "Hatanın nerede olduğunu hemen fark ettim!"
         }
       ],
       "grammarLab": {
@@ -678,14 +900,43 @@
         "rootMeaningRu": "выйди",
         "harmonyType": "2-way",
         "chain": [
-          { "suffix": "-sa", "surfaceForm": "çıksa", "triggerVowel": "ı (kalın)", "ruleNoteUz": "Shart kipi 2-yo‘nalishli uyg‘unlik bo‘yicha «-sa» oladi (Fıstıkçı Şahap ta’sir qilmaydi).", "ruleNoteRu": "Условный аффикс «-sa» подчиняется 2-сторонней гармонии.", "meaningUz": "chiqsa", "meaningRu": "если бы вышел" },
-          { "suffix": "-ydı", "surfaceForm": "çıksaydı", "triggerVowel": "a (kalın) + -y- + -dı", "ruleNoteUz": "O‘tgan zamon hikoyasi (-ydı) qo‘shilib amalga oshmagan shartga aylanadi.", "ruleNoteRu": "Добавление «-ydı» переводит условие в нереальное прошлое.", "meaningUz": "chiqqanida edi", "meaningRu": "если бы он вышел (тогда)" },
-          { "suffix": "-k", "surfaceForm": "çıksaydık", "triggerVowel": "ı (1-shaxs ko‘plik)", "ruleNoteUz": "«Biz» shaxsi uchun «-k» ulanadi: Erken çıksaydık yetişirdik!", "ruleNoteRu": "Для «мы» добавляется «-k»: Erken çıksaydık!", "meaningUz": "chiqqanimizda edi", "meaningRu": "если бы мы вышли" }
+          {
+            "suffix": "-sa",
+            "surfaceForm": "çıksa",
+            "triggerVowel": "ı (kalın)",
+            "ruleNoteUz": "Shart kipi 2-yo‘nalishli uyg‘unlik bo‘yicha «-sa» oladi (Fıstıkçı Şahap ta’sir qilmaydi).",
+            "ruleNoteRu": "Условный аффикс «-sa» подчиняется 2-сторонней гармонии.",
+            "meaningUz": "chiqsa",
+            "meaningRu": "если бы вышел"
+          },
+          {
+            "suffix": "-ydı",
+            "surfaceForm": "çıksaydı",
+            "triggerVowel": "a (kalın) + -y- + -dı",
+            "ruleNoteUz": "O‘tgan zamon hikoyasi (-ydı) qo‘shilib amalga oshmagan shartga aylanadi.",
+            "ruleNoteRu": "Добавление «-ydı» переводит условие в нереальное прошлое.",
+            "meaningUz": "chiqqanida edi",
+            "meaningRu": "если бы он вышел (тогда)"
+          },
+          {
+            "suffix": "-k",
+            "surfaceForm": "çıksaydık",
+            "triggerVowel": "ı (1-shaxs ko‘plik)",
+            "ruleNoteUz": "«Biz» shaxsi uchun «-k» ulanadi: Erken çıksaydık yetişirdik!",
+            "ruleNoteRu": "Для «мы» добавляется «-k»: Erken çıksaydık!",
+            "meaningUz": "chiqqanimizda edi",
+            "meaningRu": "если бы мы вышли"
+          }
         ],
-        "challengePromptUz": "«Agar yetarli vaqtim bo‘lsa, senga albatta yordam beraman» (real shart, olmak, ben):",
+        "challengePromptUz": "«Agar yetarli vaqtim bo‘lsa, senga albatta yordam beraman» (real shart, olmak):",
         "challengePromptRu": "Выберите реальное условие («Если у меня будет время, я обязательно помогу»):",
         "challengeStem": "Yeterli vaktim ___, sana mutlaka yardım ederim.",
-        "challengeOptions": ["olursa", "olsaydı", "olurmuşsa", "oldusa"],
+        "challengeOptions": [
+          "olursa",
+          "olsaydı",
+          "olurmuşsa",
+          "oldusa"
+        ],
         "correctOptionIndex": 0,
         "explanationUz": "Real kelajak sharti «geniş zaman + -sa»: ol + ur + sa → «vaktim olursa» (vaqtim bo‘lsa).",
         "explanationRu": "Реальное условие строится по модели «широкое время + -sa»: vaktim olursa."
@@ -694,7 +945,7 @@
         "scenario": "Do‘stning ish va o‘qish dilemmasiga maslahat berish",
         "scenarioRu": "Совет другу в сложной жизненной дилемме",
         "targetPhrase": "Senin yerinde olsam hemen vazgeçmezdim; şartları sorarsan iyi bir çözüm bulabilirsin.",
-        "pronunciationGuide": "[se-NİN ye-rin-DE ol-SAM vaz-geç-mez-DİM · so-rar-SAN]",
+        "pronunciationGuide": "[se-NİN ye-rin-DE ol-SAM vaz-GEÇ-mez-dim · so-RAR-san]",
         "meaningUz": "Sening o‘rningda bo‘lsam darhol voz kechmasdim; shartlarni so‘rasang yaxshi yechim topa olasan.",
         "meaningRu": "На твоём месте я бы не сдавался сразу; если уточнишь условия, сможешь найти хорошее решение.",
         "roleplayPromptTr": "İki güzel seçenek arasında kaldım ama yanlış karar vermekten korkuyorum. Ne önerirsin?",
@@ -750,7 +1001,10 @@
           "text": "«Koshki kecha soyabonimni yonimga olganimda edi!» gapini «almak» fe’lining noreal o‘tgan shart (ben) shakli bilan to‘ldiring:",
           "textRu": "Дополните фразу формой нереального условия от «almak» (я, «Эх, если бы я вчера взял зонт!»):",
           "blankTemplate": "Keşke dün şemsiyemi yanıma ___!",
-          "acceptedAnswers": ["alsaydım", "Alsaydım"],
+          "acceptedAnswers": [
+            "alsaydım",
+            "Alsaydım"
+          ],
           "explanation": "al + sa + y + dı + m → «alsaydım» (olganimda edi).",
           "explanationRu": "al + sa + y + dı + m → «alsaydım».",
           "wrongFeedback": "«Keşke dün...» o‘tgan zamondagi afsus bo‘lgani uchun «al-» ga «-saydım» qo‘shiladi.",
@@ -784,10 +1038,50 @@
         }
       },
       "flashcards": [
-        { "id": "fc_tr_b1_03_1", "front": "Keşke", "ipa": "[keş-KE]", "partOfSpeech": "ünlem / bağlaç", "backUz": "Koshki / qaniydi (+ -sa / -saydı)", "backRu": "Эх, если бы / вот бы (+ -sa / -saydı)", "example": "Keşke Türkçeyi daha erken öğrenmeye başlasaydım!", "exampleUz": "Koshki turk tilini ertaroq o‘rganishni boshlaganimda edi!", "exampleRu": "Эх, если бы я начал учить турецкий раньше!" },
-        { "id": "fc_tr_b1_03_2", "front": "Senin yerinde olsam", "ipa": "[se-NİN ye-rin-DE ol-SAM]", "partOfSpeech": "kalıp ifade", "backUz": "Sening o‘rningda bo‘lsam...", "backRu": "На твоём месте я бы...", "example": "Senin yerinde olsam bu projeye kesinlikle başvururdum.", "exampleUz": "Sening o‘rningda bo‘lsam bu loyihaga albatta ariza topshirardim.", "exampleRu": "На твоём месте я бы точно подал заявку на этот проект." },
-        { "id": "fc_tr_b1_03_3", "front": "Vazgeçmek (-dan)", "ipa": "[vaz-geç-MEK]", "partOfSpeech": "fiil", "backUz": "Voz kechmoq / fikridan qaytmoq", "backRu": "Отказываться / сдаваться", "example": "Zorluklar çıksa da hedefinden vazgeçme!", "exampleUz": "Qiyinchiliklar chiqsa ham maqsadingdan voz kechma!", "exampleRu": "Даже если возникнут трудности, не отказывайся от цели!" },
-        { "id": "fc_tr_b1_03_4", "front": "Fark etmek", "ipa": "[fark et-MEK]", "partOfSpeech": "birleşik fiil", "backUz": "Payqamoq / sezib qolmoq (≠ farq qilmoq: farklı olmak)", "backRu": "Замечать / осознавать (≠ отличаться)", "example": "Yanlış otobüse bindiğimizi çok geç fark ettik.", "exampleUz": "Noto‘g‘ri avtobusga chiqqanimizni juda kech payqadik.", "exampleRu": "Мы слишком поздно заметили, что сели не на тот автобус." }
+        {
+          "id": "fc_tr_b1_03_1",
+          "front": "Keşke",
+          "ipa": "[KEŞ-ke]",
+          "partOfSpeech": "ünlem / bağlaç",
+          "backUz": "Koshki / qaniydi (+ -sa / -saydı)",
+          "backRu": "Эх, если бы / вот бы (+ -sa / -saydı)",
+          "example": "Keşke Türkçeyi daha erken öğrenmeye başlasaydım!",
+          "exampleUz": "Koshki turk tilini ertaroq o‘rganishni boshlaganimda edi!",
+          "exampleRu": "Эх, если бы я начал учить турецкий раньше!"
+        },
+        {
+          "id": "fc_tr_b1_03_2",
+          "front": "Senin yerinde olsam",
+          "ipa": "[se-NİN ye-rin-DE ol-SAM]",
+          "partOfSpeech": "kalıp ifade",
+          "backUz": "Sening o‘rningda bo‘lsam...",
+          "backRu": "На твоём месте я бы...",
+          "example": "Senin yerinde olsam bu projeye kesinlikle başvururdum.",
+          "exampleUz": "Sening o‘rningda bo‘lsam bu loyihaga albatta ariza topshirardim.",
+          "exampleRu": "На твоём месте я бы точно подал заявку на этот проект."
+        },
+        {
+          "id": "fc_tr_b1_03_3",
+          "front": "Vazgeçmek (-dan)",
+          "ipa": "[vaz-geç-MEK]",
+          "partOfSpeech": "fiil",
+          "backUz": "Voz kechmoq / fikridan qaytmoq",
+          "backRu": "Отказываться / сдаваться",
+          "example": "Zorluklar çıksa da hedefinden vazgeçme!",
+          "exampleUz": "Qiyinchiliklar chiqsa ham maqsadingdan voz kechma!",
+          "exampleRu": "Даже если возникнут трудности, не отказывайся от цели!"
+        },
+        {
+          "id": "fc_tr_b1_03_4",
+          "front": "Fark etmek",
+          "ipa": "[fark et-MEK]",
+          "partOfSpeech": "birleşik fiil",
+          "backUz": "Payqamoq / sezib qolmoq (≠ farq qilmoq: farklı olmak)",
+          "backRu": "Замечать / осознавать (≠ отличаться)",
+          "example": "Yanlış otobüse bindiğimizi çok geç fark ettik.",
+          "exampleUz": "Noto‘g‘ri avtobusga chiqqanimizni juda kech payqadik.",
+          "exampleRu": "Мы слишком поздно заметили, что сели не на тот автобус."
+        }
       ],
       "masteryQuestions": [
         {
@@ -884,7 +1178,14 @@
         ]
       },
       "falseFriends": [
-        { "turkish": "fark etmek", "turkishMeaningUz": "payqamoq / sezib qolmoq", "turkishMeaningRu": "замечать / осознавать", "uzbekLookalike": "farq qilmoq", "uzbekMeaning": "boshqacha bo‘lmoq (TR: farklı olmak)", "exampleTr": "Cüzdanımı evde unuttuğumu kasada fark ettim." }
+        {
+          "turkish": "fark etmek",
+          "turkishMeaningUz": "payqamoq / sezib qolmoq",
+          "turkishMeaningRu": "замечать / осознавать",
+          "uzbekLookalike": "farq qilmoq",
+          "uzbekMeaning": "boshqacha bo‘lmoq (TR: farklı olmak)",
+          "exampleTr": "Cüzdanımı evde unuttuğumu kasada fark ettim."
+        }
       ],
       "culturalNoteUz": "Turk tilida «Keşke» so‘zi ko‘pincha samimiy orzu va do‘stona afsusda ishlatiladi; masalan mehmondorchilikda «Keşke biraz daha kalsaydınız!» (Koshki biroz ko‘proq qolsangiz edi!) deyiladi.",
       "culturalNoteRu": "Фраза «Keşke biraz daha kalsaydınız!» (Жаль, что вы не можете остаться подольше!) — тёплая формула турецкого гостеприимства.",
@@ -910,10 +1211,34 @@
       "hookRu": "В турецких новостях и разговорах постоянно звучат формы «yağıyordu», «gitmişti», «tatil olacakmış». Научимся с полуслова понимать сложные времена и не путать «duymak» с «hissetmek»!",
       "dialogueAudioId": "audio_tr_b1_04",
       "dialogueLines": [
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "İyi akşamlar seyirciler! Son dakika gelişmesiyle karşınızdayız. Marmara bölgesinde yoğun sis nedeniyle vapur seferleri geçici olarak durduruldu.", "uz": "Xayrli kech, tomoshabinlar! So‘nggi daqiqa yangiligi bilan qarshingizdamiz. Marmara hududida quyuq tuman sababli parom qatnovlari vaqtincha to‘xtatildi.", "ru": "Добрый вечер, зрители! Срочная новость: в регионе Мармара из-за густого тумана временно приостановлены паромные рейсы." },
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Emel, akşam haberlerini duydun mu? Ben tam iskeleye doğru yürüyordum, birden anons yapıldı: bütün seferler iptal edilmiş!", "uz": "Emel, kechki yangiliklarni eshitdingmi? Men naq iskele tomon yurayotgan edim, to‘satdan e’lon berildi: barcha qatnovlar bekor qilinibdi!", "ru": "Эмель, ты слышала вечерние новости? Я как раз шёл к причалу, и вдруг объявили: все рейсы отменены!" },
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Evet, Meteoroloji zaten sabah saatlerinde uyarı yapmıştı. Yarın öğleden sonra hava açacakmış, seferler normale dönüyormuş.", "uz": "Ha, Meteorologiya allaqachon ertalabki soatlarda ogohlantirgan edi. Ertaga tushdan keyin havo ochilar emish, qatnovlar me’yorga qaytayotgan ekan.", "ru": "Да, метеослужба предупреждала об этом ещё утром. Говорят, завтра после обеда прояснится и рейсы вернутся к норме." },
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "İyi bari! Dün akşam da trafik çok yoğundu; ben metroya ulaştığımda son tren çoktan gitmişti.", "uz": "Yaxshi-ku! Kecha kechqurun ham tirbandlik juda kuchli edi; men metroga yetib borganimda oxirgi poyezd allaqachon ketib bo‘lgan edi.", "ru": "Ну и хорошо! Вчера вечером тоже были пробки; когда я добрался до метро, последний поезд уже давно ушёл." }
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "İyi akşamlar seyirciler! Son dakika gelişmesiyle karşınızdayız. Marmara Bölgesi'nde yoğun sis nedeniyle vapur seferleri geçici olarak durduruldu.",
+          "uz": "Xayrli kech, tomoshabinlar! So‘nggi daqiqa yangiligi bilan qarshingizdamiz. Marmara hududida quyuq tuman sababli parom qatnovlari vaqtincha to‘xtatildi.",
+          "ru": "Добрый вечер, зрители! Срочная новость: в регионе Мармара из-за густого тумана временно приостановлены паромные рейсы."
+        },
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "Emel, akşam haberlerini duydun mu? Ben tam iskeleye doğru yürüyordum, birden anons yapıldı: bütün seferler iptal edilmiş!",
+          "uz": "Emel, kechki yangiliklarni eshitdingmi? Men aynan pristan tomon yurayotgan edim, to‘satdan e’lon berildi: barcha qatnovlar bekor qilinibdi!",
+          "ru": "Эмель, ты слышала вечерние новости? Я как раз шёл к причалу, и вдруг объявили: все рейсы отменены!"
+        },
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Evet, Meteoroloji zaten sabah saatlerinde uyarı yapmıştı. Yarın öğleden sonra hava açacakmış, seferler normale dönüyormuş.",
+          "uz": "Ha, Meteorologiya allaqachon ertalabki soatlarda ogohlantirgan edi. Ertaga tushdan keyin havo ochilar emish, qatnovlar me’yorga qaytayotgan ekan.",
+          "ru": "Да, метеослужба предупреждала об этом ещё утром. Говорят, завтра после обеда прояснится и рейсы вернутся к норме."
+        },
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "İyi bari! Dün akşam da trafik çok yoğundu; ben metroya ulaştığımda son tren çoktan gitmişti.",
+          "uz": "Yaxshi-ku! Kecha kechqurun ham tirbandlik juda kuchli edi; men metroga yetib borganimda oxirgi poyezd allaqachon ketib bo‘lgan edi.",
+          "ru": "Ну и хорошо! Вчера вечером тоже были пробки; когда я добрался до метро, последний поезд уже давно ушёл."
+        }
       ],
       "carousel": [
         {
@@ -940,13 +1265,13 @@
         },
         {
           "kind": "vocab",
-          "badgeUz": "Yangiliklar va OAV luğati",
+          "badgeUz": "Yangiliklar va OAV lug‘ati",
           "badgeRu": "Словарь новостей и СМИ",
           "title": "Turk telekanallarida har kuni eshitiladigan 6 ibora",
           "titleRu": "6 ключевых фраз турецких новостей",
           "turkishText": "son dakika · gündem · açıklama · duyuru · yoğun sis · geçici olarak",
-          "uzExplanation": "«son dakika» = so‘nggi daqiqa xabari, «gündem» = kun tartibi, «açıklama» = rasmiy bayonot, «duyuru» = e’lon, «geçici olarak» = vaqtinchalik.",
-          "ruExplanation": "«son dakika» — срочная новость, «gündem» — повестка дня, «açıklama» — заявление, «duyuru» — объявление, «geçici olarak» — временно."
+          "uzExplanation": "«son dakika» = so‘nggi daqiqa xabari, «gündem» = kun tartibi, «açıklama» = rasmiy bayonot, «duyuru» = e’lon, «yoğun sis» = quyuq tuman, «geçici olarak» = vaqtinchalik.",
+          "ruExplanation": "«son dakika» — срочная новость, «gündem» — повестка дня, «açıklama» — заявление, «duyuru» — объявление, «yoğun sis» — густой туман, «geçici olarak» — временно."
         },
         {
           "kind": "false_friend",
@@ -954,7 +1279,7 @@
           "badgeRu": "Ложный друг · Органы чувств",
           "title": "duymak (eshitmoq) ≠ tuymoq / his qilmoq (hissetmek)!",
           "titleRu": "duymak (слышать) ≠ чувствовать (hissetmek)!",
-          "turkishText": "Haberi duydum (Xabarni eshitdim ✅)  ≠  Mutluluk hissettim (Baxt his qildim ✅)",
+          "turkishText": "Haberi duydum ≠ Mutluluk hissettim",
           "pronunciation": "[duy-MAK = quloq bilan eshitmoq]",
           "uzExplanation": "O‘zbekcha «tuymoq» (his etmoq) ga o‘xshasa-da, turkcha «duymak» 99% hollarda «ESHITMOQ» degani! «Beni duyuyor musun?» = «Meni eshityapsanmi?», «Haberleri duydun mu?» = «Yangiliklarni eshitdingmi?».",
           "ruExplanation": "«Duymak» в турецком — это «слышать» («Beni duyuyor musun?» = Ты меня слышишь?), а «чувствовать» — «hissetmek».",
@@ -970,14 +1295,43 @@
         "rootMeaningRu": "смотри / наблюдай",
         "harmonyType": "4-way",
         "chain": [
-          { "suffix": "-yor", "surfaceForm": "izliyor", "triggerVowel": "e → i (ünlü daralması)", "ruleNoteUz": "«izle-» ning oxirgi «e» unlisi «-yor» oldida «i» ga torayadi.", "ruleNoteRu": "Конечная «e» сужается в «i» перед -yor.", "meaningUz": "tomosha qilyapti", "meaningRu": "смотрит" },
-          { "suffix": "-du", "surfaceForm": "izliyordu", "triggerVowel": "o (kalın, yuvarlak)", "ruleNoteUz": "«-yor» har doim «o» bilan tugagani uchun hikâye qo‘shimchasi HAMISHA «-du» bo‘ladi!", "ruleNoteRu": "После «o» в -yor всегда идёт «-du».", "meaningUz": "tomosha qilayotgan edi", "meaningRu": "смотрел (в процессе)" },
-          { "suffix": "-k", "surfaceForm": "izliyorduk", "triggerVowel": "u (1-shaxs ko‘plik)", "ruleNoteUz": "«Biz» shaxsi uchun qisqa «-k» qo‘shiladi: Haberleri izliyorduk, birden elektrik kesildi.", "ruleNoteRu": "Для «мы» добавляется «-k»: izliyorduk.", "meaningUz": "tomosha qilayotgan edik", "meaningRu": "мы смотрели" }
+          {
+            "suffix": "-yor",
+            "surfaceForm": "izliyor",
+            "triggerVowel": "e → i (ünlü daralması)",
+            "ruleNoteUz": "«izle-» ning oxirgi «e» unlisi «-yor» oldida «i» ga torayadi.",
+            "ruleNoteRu": "Конечная «e» сужается в «i» перед -yor.",
+            "meaningUz": "tomosha qilyapti",
+            "meaningRu": "смотрит"
+          },
+          {
+            "suffix": "-du",
+            "surfaceForm": "izliyordu",
+            "triggerVowel": "o (kalın, yuvarlak)",
+            "ruleNoteUz": "«-yor» har doim «o» bilan tugagani uchun hikâye qo‘shimchasi HAMISHA «-du» bo‘ladi!",
+            "ruleNoteRu": "После «o» в -yor всегда идёт «-du».",
+            "meaningUz": "tomosha qilayotgan edi",
+            "meaningRu": "смотрел (в процессе)"
+          },
+          {
+            "suffix": "-k",
+            "surfaceForm": "izliyorduk",
+            "triggerVowel": "u (1-shaxs ko‘plik)",
+            "ruleNoteUz": "«Biz» shaxsi uchun qisqa «-k» qo‘shiladi: Haberleri izliyorduk, birden elektrik kesildi.",
+            "ruleNoteRu": "Для «мы» добавляется «-k»: izliyorduk.",
+            "meaningUz": "tomosha qilayotgan edik",
+            "meaningRu": "мы смотрели"
+          }
         ],
         "challengePromptUz": "«Aytishlaricha, yangi metro liniyasi kelasi oy ochilar ekan!» (rivayet kelasi zamon — açılmak):",
         "challengePromptRu": "Выберите форму пересказа будущего («Говорят, новая линия метро откроется в следующем месяце»):",
         "challengeStem": "Yeni metro hattı gelecek ay ___!",
-        "challengeOptions": ["açılacakmış", "açılıyordu", "açılmıştı", "açıldıymış"],
+        "challengeOptions": [
+          "açılacakmış",
+          "açılıyordu",
+          "açılmıştı",
+          "açıldıymış"
+        ],
         "correctOptionIndex": 0,
         "explanationUz": "Eshitilgan kelajak xabari «-(y)acak + mış» bilan yasaladi: açıl + acak + mış = açılacakmış!",
         "explanationRu": "Пересказ будущего события строится по модели «-(y)acak + mış»: açılacakmış."
@@ -986,7 +1340,7 @@
         "scenario": "Eshitilgan yangilik va voqeani do‘stga so‘zlab berish",
         "scenarioRu": "Пересказ услышанной новости другу",
         "targetPhrase": "Akşam haberlerini duydun mu? Yarın kar yağacakmış, bazı seferler erteleniyormuş.",
-        "pronunciationGuide": "[ha-ber-le-Rİ duy-DUN mu · ya-a-cak-MIŞ · er-te-le-ni-yor-MUŞ]",
+        "pronunciationGuide": "[ha-ber-le-ri-Nİ duy-DUN mu · ya-a-CAK-mış · er-te-le-Nİ-yor-muş]",
         "meaningUz": "Kechki yangiliklarni eshitdingmi? Ertaga qor yog‘ar ekan, ba’zi qatnovlar kechiktirilayotgan emish.",
         "meaningRu": "Ты слышал вечерние новости? Говорят, завтра пойдёт снег и некоторые рейсы переносят.",
         "roleplayPromptTr": "Dün akşam metroya yetişebildin mi? Hava durumu için ne dediler?",
@@ -1042,7 +1396,10 @@
           "text": "«Bekatga yetib borganimizda oxirgi poyezd allaqachon ketib bo‘lgan edi» gapini «gitmek» fe’lining «-mıştı» (-mişti) shakli bilan to‘ldiring:",
           "textRu": "Дополните предложение предпрошедшим временем глагола «gitmek» («Последний поезд уже ушёл»):",
           "blankTemplate": "İstasyona vardığımızda son tren çoktan ___.",
-          "acceptedAnswers": ["gitmişti", "Gitmişti"],
+          "acceptedAnswers": [
+            "gitmişti",
+            "Gitmişti"
+          ],
           "explanation": "git + miş + ti → «ş» jarangsiz (Fıstıkçı Şahap) bo‘lgani uchun d→t: «gitmişti»!",
           "explanationRu": "git + miş + ti → после глухой «ş» добавляется «-ti»: «gitmişti».",
           "wrongFeedback": "«git + miş» dan keyin «ş» jarangsiz undosh bo‘lgani uchun «-di» emas, «-ti» qo‘shiladi.",
@@ -1076,10 +1433,50 @@
         }
       },
       "flashcards": [
-        { "id": "fc_tr_b1_04_1", "front": "Son dakika", "ipa": "[son da-ki-KA]", "partOfSpeech": "isim tamlaması", "backUz": "So‘nggi daqiqa (tezkor yangilik)", "backRu": "Срочная новость (breaking news)", "example": "Televizyonda önemli bir son dakika haberi geçti.", "exampleUz": "Televizorda muhim so‘nggi daqiqa xabari o‘tdi.", "exampleRu": "По телевизору передали важную срочную новость." },
-        { "id": "fc_tr_b1_04_2", "front": "Duymak", "ipa": "[duy-MAK]", "partOfSpeech": "fiil", "backUz": "Eshitmoq (≠ tuymoq/his qilmoq: hissetmek)", "backRu": "Слышать (≠ чувствовать: hissetmek)", "example": "Gürültü yüzünden seni iyi duyamıyorum.", "exampleUz": "Shovqin tufayli seni yaxshi eshita olmayapman.", "exampleRu": "Из-за шума я тебя плохо слышу." },
-        { "id": "fc_tr_b1_04_3", "front": "Açıklama", "ipa": "[a-çık-la-MA]", "partOfSpeech": "isim", "backUz": "Izoh / rasmiy bayonot", "backRu": "Заявление / объяснение", "example": "Bakanlık konu hakkında yazılı açıklama yaptı.", "exampleUz": "Vazirlik mavzu yuzasidan yozma bayonot berdi.", "exampleRu": "Министерство сделало письменное заявление по этому поводу." },
-        { "id": "fc_tr_b1_04_4", "front": "-(y)acakmış", "ipa": "[-a-cak-MIŞ]", "partOfSpeech": "birleşik zaman", "backUz": "...-ar emish / ...-moqchi ekan (rivoyat)", "backRu": "Говорят, будет... (пересказ будущего)", "example": "Hafta sonu müzeler ücretsiz olacakmış.", "exampleUz": "Hafta oxirida muzeylar bepul bo‘lar ekan.", "exampleRu": "Говорят, на выходных музеи будут бесплатными." }
+        {
+          "id": "fc_tr_b1_04_1",
+          "front": "Son dakika",
+          "ipa": "[son da-ki-KA]",
+          "partOfSpeech": "isim tamlaması",
+          "backUz": "So‘nggi daqiqa (tezkor yangilik)",
+          "backRu": "Срочная новость (breaking news)",
+          "example": "Televizyonda önemli bir son dakika haberi geçti.",
+          "exampleUz": "Televizorda muhim so‘nggi daqiqa xabari o‘tdi.",
+          "exampleRu": "По телевизору передали важную срочную новость."
+        },
+        {
+          "id": "fc_tr_b1_04_2",
+          "front": "Duymak",
+          "ipa": "[duy-MAK]",
+          "partOfSpeech": "fiil",
+          "backUz": "Eshitmoq (≠ tuymoq/his qilmoq: hissetmek)",
+          "backRu": "Слышать (≠ чувствовать: hissetmek)",
+          "example": "Gürültü yüzünden seni iyi duyamıyorum.",
+          "exampleUz": "Shovqin tufayli seni yaxshi eshita olmayapman.",
+          "exampleRu": "Из-за шума я тебя плохо слышу."
+        },
+        {
+          "id": "fc_tr_b1_04_3",
+          "front": "Açıklama",
+          "ipa": "[a-çık-la-MA]",
+          "partOfSpeech": "isim",
+          "backUz": "Izoh / rasmiy bayonot",
+          "backRu": "Заявление / объяснение",
+          "example": "Bakanlık konu hakkında yazılı açıklama yaptı.",
+          "exampleUz": "Vazirlik mavzu yuzasidan yozma bayonot berdi.",
+          "exampleRu": "Министерство сделало письменное заявление по этому поводу."
+        },
+        {
+          "id": "fc_tr_b1_04_4",
+          "front": "-(y)acakmış",
+          "ipa": "[-a-CAK-mış]",
+          "partOfSpeech": "birleşik zaman",
+          "backUz": "...-ar emish / ...-moqchi ekan (rivoyat)",
+          "backRu": "Говорят, будет... (пересказ будущего)",
+          "example": "Hafta sonu müzeler ücretsiz olacakmış.",
+          "exampleUz": "Hafta oxirida muzeylar bepul bo‘lar ekan.",
+          "exampleRu": "Говорят, на выходных музеи будут бесплатными."
+        }
       ],
       "masteryQuestions": [
         {
@@ -1176,7 +1573,14 @@
         ]
       },
       "falseFriends": [
-        { "turkish": "duymak", "turkishMeaningUz": "eshitmoq", "turkishMeaningRu": "слышать", "uzbekLookalike": "tuymoq", "uzbekMeaning": "his qilmoq (TR: hissetmek)", "exampleTr": "Bu güzel haberi duyunca çok sevindim." }
+        {
+          "turkish": "duymak",
+          "turkishMeaningUz": "eshitmoq",
+          "turkishMeaningRu": "слышать",
+          "uzbekLookalike": "tuymoq",
+          "uzbekMeaning": "his qilmoq (TR: hissetmek)",
+          "exampleTr": "Bu güzel haberi duyunca çok sevindim."
+        }
       ],
       "culturalNoteUz": "Turkiyada radio va televideniye yangiliklarini TRT Haber yoki NTV kabi kanallardan har kuni 5 daqiqa tinglash B1–B2 darajadagi rivayet (-mış/-ıyormuş) va rasmiy leksikani tez mustahkamlaydi.",
       "culturalNoteRu": "Ежедневное прослушивание 5-минутных выпусков TRT Haber отлично тренирует понимание форм -mış / -ıyormuş и медийной лексики.",
@@ -1202,10 +1606,34 @@
       "hookRu": "Главная ловушка уровня B1 — путать цель «-mak için» и причину «-dığı için»! Освоим отглагольные имена и связки аргументации (bu yüzden, oysa, rağmen).",
       "dialogueAudioId": "audio_tr_b1_05",
       "dialogueLines": [
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Sardor, uzaktan çalışma hakkındaki şu makaleyi okudun mu? İki farklı görüşü çok güzel tartışmışlar.", "uz": "Sardor, masofadan ishlash haqidagi mana bu maqolani o‘qidingmi? Ikki xil qarashni juda chiroyli muhokama qilishibdi.", "ru": "Сардор, ты читал эту статью об удалённой работе? Там очень хорошо разобрали две точки зрения." },
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Evet, okudum! Bence trafikte zaman kaybetmediğimiz için evden çalışmak büyük bir avantaj; bu yüzden verimlilik artıyor.", "uz": "Ha, o‘qidim! Menimcha tirbandlikda vaqt yo‘qotmaganimiz uchun uydan ishlash katta ustunlik; shu sababli samaradorlik oshyapti.", "ru": "Да, читал! По-моему, так как мы не теряем время в пробках, работа из дома — большой плюс; поэтому растёт продуктивность." },
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Doğru, ama bazı çalışanlar ekip iletişimini korumanın zorlaştığını söylüyor. Oysa hibrit modelde her iki avantajı birleştirmek mümkün!", "uz": "To‘g‘ri, lekin ba’zi xodimlar jamoaviy muloqotni saqlash qiyinlashayotganini aytishyapti. Holbuki gibrid modelda ikkala ustunlikni birlashtirish mumkin!", "ru": "Верно, но часть сотрудников говорит, что сохранять командное общение стало сложнее. Однако в гибридной модели можно объединить оба плюса!" },
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Haklısın! Yazarın konuyu anlatışı da çok akıcıydı; gelecek hafta seminerde bu konuyu mutlaka tartışalım.", "uz": "Haqsan! Muallifning mavzuni bayon qilishi ham juda ravon edi; kelasi hafta seminarda bu mavzuni albatta muhokama qilaylik.", "ru": "Согласен! И стиль изложения автора очень живой; давай обязательно обсудим эту тему на семинаре на следующей неделе." }
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Sardor, uzaktan çalışma hakkındaki şu makaleyi okudun mu? İki farklı görüşü çok güzel tartışmışlar.",
+          "uz": "Sardor, masofadan ishlash haqidagi mana bu maqolani o‘qidingmi? Ikki xil qarashni juda chiroyli muhokama qilishibdi.",
+          "ru": "Сардор, ты читал эту статью об удалённой работе? Там очень хорошо разобрали две точки зрения."
+        },
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "Evet, okudum! Bence trafikte zaman kaybetmediğimiz için evden çalışmak büyük bir avantaj; bu yüzden verimlilik artıyor.",
+          "uz": "Ha, o‘qidim! Menimcha tirbandlikda vaqt yo‘qotmaganimiz uchun uydan ishlash katta ustunlik; shu sababli samaradorlik oshyapti.",
+          "ru": "Да, читал! По-моему, так как мы не теряем время в пробках, работа из дома — большой плюс; поэтому растёт продуктивность."
+        },
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Doğru, ama bazı çalışanlar ekip iletişimini korumanın zorlaştığını söylüyor. Oysa hibrit modelde her iki avantajı birleştirmek mümkün!",
+          "uz": "To‘g‘ri, lekin ba’zi xodimlar jamoaviy muloqotni saqlash qiyinlashayotganini aytishyapti. Holbuki gibrid modelda ikkala ustunlikni birlashtirish mumkin!",
+          "ru": "Верно, но часть сотрудников говорит, что сохранять командное общение стало сложнее. Однако в гибридной модели можно объединить оба плюса!"
+        },
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "Haklısın! Yazarın konuyu anlatışı da çok akıcıydı; gelecek hafta seminerde bu konuyu mutlaka tartışalım.",
+          "uz": "Haqsan! Muallifning mavzuni bayon qilishi ham juda ravon edi; kelasi hafta seminarda bu mavzuni albatta muhokama qilaylik.",
+          "ru": "Согласен! И стиль изложения автора очень живой; давай обязательно обсудим эту тему на семинаре на следующей неделе."
+        }
       ],
       "carousel": [
         {
@@ -1225,11 +1653,11 @@
           "badgeRu": "Узбекский ↔ Турецкий · Ключевой контраст!",
           "title": "-dığı için (sabab: -gani uchun) vs -mak için (maqsad: -ish uchun)!",
           "titleRu": "-dığı için (причина) vs -mak için (цель)!",
-          "turkishText": "Geç kaldığım için özür dilerim (sabab)  vs  Erken varmak için koştum (maqsad)",
+          "turkishText": "Geç kaldığım için özür dilerim (neden)  |  Erken varmak için koştum (amaç)",
           "uzExplanation": "O‘zbek tilidagi «-gani uchun» = turkcha «-dığı için» (k→ğ + egalik: kaldığım için, olduğu için, bilmediğimiz için). «-ish uchun» (maqsad) esa = «-mak için» («Türkçe öğrenmek için geldim»)!",
           "ruExplanation": "Причина («потому что») — «-dığı için» с личным аффиксом (kaldığım için, yağdığı için). Цель («чтобы») — «-mak için» (öğrenmek için).",
           "wrongUzbekTransfer": "Hava soğuk olmak için dışarı çıkmadık. (❌ Maqsad bo‘lib qoldi)",
-          "naturalTurkish": "Hava soğuk olduğu için dışarı çıkmadık. (✅ Havo sovuq bo‘lgani uchun chiqmadik)"
+          "naturalTurkish": "Hava soğuk olduğu için dışarı çıkmadık."
         },
         {
           "kind": "vocab",
@@ -1237,7 +1665,7 @@
           "badgeRu": "Союзы аргументации",
           "title": "bu yüzden · oysa / halbuki · -a rağmen",
           "titleRu": "bu yüzden · oysa / halbuki · -a rağmen",
-          "turkishText": "bu yüzden (shu sababli) · oysa / halbuki (holbuki) · yağmura rağmen (yomg‘irga qaramay)",
+          "turkishText": "bu yüzden · oysa / halbuki · yağmura rağmen",
           "uzExplanation": "Natija uchun «bu yüzden / dolayısıyla» («Yorgundum, bu yüzden erken uyudum»), kutilganiga zid haqiqat uchun «oysa / halbuki» («Herkes zor sandı, oysa çok kolaydı»), to‘siqqa qaramay esa «-a rağmen» ishlatiladi.",
           "ruExplanation": "«bu yüzden» — поэтому, «oysa / halbuki» — однако / между тем как, «-a rağmen» — несмотря на."
         },
@@ -1247,12 +1675,12 @@
           "badgeRu": "Ложный друг · Академический стиль",
           "title": "tartışmak = muhokama qilmoq (faqat janjal emas!)",
           "titleRu": "tartışmak — обсуждать/дискутировать (не только ссориться!)",
-          "turkishText": "Konuyu tartışalım (Mavzuni muhokama qilaylik) · Tartışma programı (Munozara dasturi)",
+          "turkishText": "Konuyu tartışalım · Tartışma programı",
           "pronunciation": "[tar-tış-MAK]",
           "uzExplanation": "O‘zbekcha «tortishmoq» asosan janjallashish yoki qaysarlik ma’nosida keladi. Turk tilida «tartışmak» ilmiy va kasbiy muhitda «fikr almashib muhokama qilmoq» («Toplantıda projeyi tartıştık») ma’nosida keng qo‘llanadi!",
           "ruExplanation": "В академической и деловой среде «tartışmak» означает «конструктивно обсуждать, дискутировать», а не только «спорить/ссориться».",
           "wrongUzbekTransfer": "Seminerde bu konuyu tartıştık (= janjallashdik deb noto‘g‘ri tushunish)",
-          "naturalTurkish": "Seminerde yeni yöntemleri verimli şekilde tartıştık. (✅ Yangi usullarni samarali muhokama qildik)"
+          "naturalTurkish": "Seminerde yeni yöntemleri verimli şekilde tartıştık."
         }
       ],
       "grammarLab": {
@@ -1263,13 +1691,34 @@
         "rootMeaningRu": "останься (geç kal- = опоздай)",
         "harmonyType": "consonant_mutation",
         "chain": [
-          { "suffix": "-dık", "surfaceForm": "kaldık", "triggerVowel": "a (kalın → -dık)", "ruleNoteUz": "Sifatdosh «-dık/-dik/-duk/-dük» (jarangsizdan keyin -tık) sabab tuzilishining asosini yaratadi.", "ruleNoteRu": "Причастие «-dık» образует основу причинной конструкции.", "meaningUz": "qolgan", "meaningRu": "оставшийся / опоздавший" },
-          { "suffix": "-ım", "surfaceForm": "kaldığım", "triggerVowel": "k → ğ yumuşama + -ım (ben)", "ruleNoteUz": "1-shaxs egalik «-ım» qo‘shilganda «k → ğ» yumshaydi: geç kaldığım için!", "ruleNoteRu": "Перед личным «-ım» происходит k → ğ: geç kaldığım için!", "meaningUz": "qolganim (uchun)", "meaningRu": "так как я опоздал" }
+          {
+            "suffix": "-dık",
+            "surfaceForm": "kaldık",
+            "triggerVowel": "a (kalın → -dık)",
+            "ruleNoteUz": "Sifatdosh «-dık/-dik/-duk/-dük» (jarangsizdan keyin -tık) sabab tuzilishining asosini yaratadi.",
+            "ruleNoteRu": "Причастие «-dık» образует основу причинной конструкции.",
+            "meaningUz": "qolgan",
+            "meaningRu": "оставшийся / опоздавший"
+          },
+          {
+            "suffix": "-ım",
+            "surfaceForm": "kaldığım",
+            "triggerVowel": "k → ğ yumuşama + -ım (ben)",
+            "ruleNoteUz": "1-shaxs egalik «-ım» qo‘shilganda «k → ğ» yumshaydi: geç kaldığım için!",
+            "ruleNoteRu": "Перед личным «-ım» происходит k → ğ: geç kaldığım için!",
+            "meaningUz": "qolganim (uchun)",
+            "meaningRu": "так как я опоздал"
+          }
         ],
-        "challengePromptUz": "«Vaqtimiz yo‘qligi (bo‘lmagani) uchun uchrashuvni ertaga ko‘chirdik» (olmak, bo‘lishsiz, biz):",
+        "challengePromptUz": "«Vaqtimiz yo‘qligi (bo‘lmagani) uchun uchrashuvni ertaga ko‘chirdik» (olmak, bo‘lishsiz):",
         "challengePromptRu": "Выберите верную причинную форму («Так как у нас не было времени...»):",
         "challengeStem": "Vaktimiz ___ için toplantıyı yarına erteledik.",
-        "challengeOptions": ["olmadığımız", "olmadığı", "olmamak", "olmayacak"],
+        "challengeOptions": [
+          "olmadığımız",
+          "olmadığı",
+          "olmamak",
+          "olmayacak"
+        ],
         "correctOptionIndex": 1,
         "explanationUz": "Ega — «vaktimiz» (3-shaxs birlik: bizning vaqtimiz), shuning uchun «vaktimiz olmadığı için»! (Agar ega «biz» bo‘lsa: «Zaman bulamadığımız için»).",
         "explanationRu": "Подлежащее придаточной части — «vaktimiz» (3-е лицо ед. ч.), поэтому «vaktimiz olmadığı için»."
@@ -1278,7 +1727,7 @@
         "scenario": "Maqola yuzasidan asosli fikr va qarshi dalil keltirish",
         "scenarioRu": "Аргументированное мнение и контраргумент по статье",
         "targetPhrase": "Trafikte zaman kaybetmediğimiz için uzaktan çalışmayı seviyorum; oysa hibrit model ekip ruhunu daha iyi koruyor.",
-        "pronunciationGuide": "[kay-bet-me-di-i-MİZ i-ÇİN · oy-SA hib-RİT mo-DEL]",
+        "pronunciationGuide": "[kay-bet-me-di-i-MİZ i-ÇİN · OY-sa hib-RİT mo-DEL]",
         "meaningUz": "Tirbandlikda vaqt yo‘qotmaganimiz uchun masofadan ishlashni yoqtiraman; holbuki gibrid model jamoa ruhini yaxshiroq saqlaydi.",
         "meaningRu": "Мне нравится удалёнка, так как мы не тратим время в пробках; однако гибридная модель лучше сохраняет командный дух.",
         "roleplayPromptTr": "Büyük şehirlerde toplu taşıma mı yoksa bisiklet yolları mı daha öncelikli olmalı?",
@@ -1333,10 +1782,19 @@
           "difficulty": "medium",
           "text": "Sababli gapni to‘g‘ri tartibda yig‘ing («Tirbandlik kuchli bo‘lgani uchun yig‘ilishga kechikdik»):",
           "textRu": "Соберите предложение с причиной («Из-за сильной пробки мы опоздали на собрание»):",
-          "orderedTokens": ["Trafik", "yoğun", "olduğu", "için", "toplantıya", "geciktik"],
-          "acceptedAnswers": ["Trafik yoğun olduğu için toplantıya geciktik"],
+          "orderedTokens": [
+            "Trafik",
+            "yoğun",
+            "olduğu",
+            "için",
+            "toplantıya",
+            "geciktik"
+          ],
+          "acceptedAnswers": [
+            "Trafik yoğun olduğu için toplantıya geciktik"
+          ],
           "explanation": "Sabab qismi («Trafik yoğun olduğu için») oldin, natija («toplantıya geciktik») keyin keladi.",
-          "explanationRu": "Сначала придаточная причины (Trafik yoğun olduğu için), затем следствие (toplantıya geciktik).",
+          "explanationRu": "Сначала придаточная часть причины (Trafik yoğun olduğu için), затем следствие (toplantıya geciktik).",
           "wrongFeedback": "«Trafik yoğun olduğu için» sabab blokini birinchi qismda jamlang.",
           "wrongFeedbackRu": "Соберите блок причины «Trafik yoğun olduğu için» в первой части предложения."
         }
@@ -1368,10 +1826,50 @@
         }
       },
       "flashcards": [
-        { "id": "fc_tr_b1_05_1", "front": "-dığı için", "ipa": "[-dı-I i-ÇİN]", "partOfSpeech": "sebep yapısı", "backUz": "...-gani uchun (sabab ≠ -mak için: maqsad)", "backRu": "Потому что / так как (причина ≠ цель)", "example": "Çok çalıştığı için sınavda birinci oldu.", "exampleUz": "Ko‘p o‘qigani uchun imtihonda birinchi o‘rinni oldi.", "exampleRu": "Так как он много учился, занял первое место на экзамене." },
-        { "id": "fc_tr_b1_05_2", "front": "Oysa / Halbuki", "ipa": "[oy-SA / hal-bu-Kİ]", "partOfSpeech": "bağlaç", "backUz": "Holbuki / vaholanki (ziddiyat)", "backRu": "Однако / между тем как", "example": "Sınavı zor sandık, oysa sorular oldukça açıktı.", "exampleUz": "Imtihonni qiyin deb o‘yladik, holbuki savollar ancha tushunarli edi.", "exampleRu": "Мы думали, экзамен сложный, однако вопросы были вполне понятными." },
-        { "id": "fc_tr_b1_05_3", "front": "Bu yüzden", "ipa": "[bu yüz-DEN]", "partOfSpeech": "bağlaç", "backUz": "Shu sababli / shuning uchun", "backRu": "Поэтому / по этой причине", "example": "Uçuş ertelendi, bu yüzden otelde bir gece daha kaldık.", "exampleUz": "Parvoz kechiktirildi, shu sababli mehmonxonada yana bir kecha qoldik.", "exampleRu": "Рейс перенесли, поэтому мы остались в отеле ещё на одну ночь." },
-        { "id": "fc_tr_b1_05_4", "front": "Tartışmak", "ipa": "[tar-tış-MAK]", "partOfSpeech": "fiil", "backUz": "Muhokama qilmoq / bahs yuritmoq", "backRu": "Обсуждать / дискутировать", "example": "Toplantıda yeni stratejiyi detaylıca tartıştık.", "exampleUz": "Yig‘ilishda yangi strategiyani batafsil muhokama qildik.", "exampleRu": "На собрании мы подробно обсудили новую стратегию." }
+        {
+          "id": "fc_tr_b1_05_1",
+          "front": "-dığı için",
+          "ipa": "[-dı-I i-ÇİN]",
+          "partOfSpeech": "sebep yapısı",
+          "backUz": "...-gani uchun (sabab ≠ -mak için: maqsad)",
+          "backRu": "Потому что / так как (причина ≠ цель)",
+          "example": "Çok çalıştığı için sınavda birinci oldu.",
+          "exampleUz": "Ko‘p o‘qigani uchun imtihonda birinchi o‘rinni oldi.",
+          "exampleRu": "Так как он много учился, занял первое место на экзамене."
+        },
+        {
+          "id": "fc_tr_b1_05_2",
+          "front": "Oysa / Halbuki",
+          "ipa": "[OY-sa / HAL-bu-ki]",
+          "partOfSpeech": "bağlaç",
+          "backUz": "Holbuki / vaholanki (ziddiyat)",
+          "backRu": "Однако / между тем как",
+          "example": "Sınavı zor sandık, oysa sorular oldukça açıktı.",
+          "exampleUz": "Imtihonni qiyin deb o‘yladik, holbuki savollar ancha tushunarli edi.",
+          "exampleRu": "Мы думали, экзамен сложный, однако вопросы были вполне понятными."
+        },
+        {
+          "id": "fc_tr_b1_05_3",
+          "front": "Bu yüzden",
+          "ipa": "[bu yüz-DEN]",
+          "partOfSpeech": "bağlaç",
+          "backUz": "Shu sababli / shuning uchun",
+          "backRu": "Поэтому / по этой причине",
+          "example": "Uçuş ertelendi, bu yüzden otelde bir gece daha kaldık.",
+          "exampleUz": "Parvoz kechiktirildi, shu sababli mehmonxonada yana bir kecha qoldik.",
+          "exampleRu": "Рейс перенесли, поэтому мы остались в отеле ещё на одну ночь."
+        },
+        {
+          "id": "fc_tr_b1_05_4",
+          "front": "Tartışmak",
+          "ipa": "[tar-tış-MAK]",
+          "partOfSpeech": "fiil",
+          "backUz": "Muhokama qilmoq / bahs yuritmoq",
+          "backRu": "Обсуждать / дискутировать",
+          "example": "Toplantıda yeni stratejiyi detaylıca tartıştık.",
+          "exampleUz": "Yig‘ilishda yangi strategiyani batafsil muhokama qildik.",
+          "exampleRu": "На собрании мы подробно обсудили новую стратегию."
+        }
       ],
       "masteryQuestions": [
         {
@@ -1468,7 +1966,14 @@
         ]
       },
       "falseFriends": [
-        { "turkish": "tartışmak", "turkishMeaningUz": "muhokama qilmoq / ilmiy bahs yuritmoq", "turkishMeaningRu": "обсуждать / дискутировать", "uzbekLookalike": "tortishmoq", "uzbekMeaning": "asosan janjallashmoq / talashmoq", "exampleTr": "Bu öneriyi ekipçe sakin bir şekilde tartışalım." }
+        {
+          "turkish": "tartışmak",
+          "turkishMeaningUz": "muhokama qilmoq / ilmiy bahs yuritmoq",
+          "turkishMeaningRu": "обсуждать / дискутировать",
+          "uzbekLookalike": "tortishmoq",
+          "uzbekMeaning": "asosan janjallashmoq / talashmoq",
+          "exampleTr": "Bu öneriyi ekipçe sakin bir şekilde tartışalım."
+        }
       ],
       "culturalNoteUz": "TYS (Türkçe Yeterlik Sınavı) B2 va C1 o‘qish hamda yozish bo‘limlarida «-dığı için, bu yüzden, oysa, halbuki, -a rağmen» bog‘lovchilarini to‘g‘ri ishlatish ballni sezilarli oshiradi.",
       "culturalNoteRu": "Уверенное владение связками «-dığı için, bu yüzden, oysa, -a rağmen» — один из главных критериев высокого балла в частях Okuma и Yazma экзамена TYS.",
@@ -1494,11 +1999,41 @@
       "hookRu": "Если сказать в турецком банке «Size bir arıza yazdım», вас поймут как «Я написал вам поломку»! Разберём телефонный этикет, банкинг и напишем настоящее деловое письмо.",
       "dialogueAudioId": "audio_tr_b1_06",
       "dialogueLines": [
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "İyi günler, Anadolu Bank Müşteri Hizmetleri, ben Emel. Size nasıl yardımcı olabilirim?", "uz": "Xayrli kun, Anadolu Bank mijozlar xizmati, men Emelman. Sizga qanday yordam bera olaman?", "ru": "Добрый день, служба поддержки Anadolu Bank, меня зовут Эмель. Чем могу вам помочь?" },
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Merhaba Emel Hanım. Yeni dairemin kira ödemesi için hesabımdan havale yapmak istiyorum ama mobil uygulamada hata alıyorum.", "uz": "Salom Emel xonim. Yangi uyimning ijara to‘lovi uchun hisobimdan pul o‘tkazmoqchiman, lekin mobil ilovada xatolik chiqyapti.", "ru": "Здравствуйте, Эмель-ханым. Хочу сделать перевод со своего счёта для оплаты аренды новой квартиры, но в приложении появляется ошибка." },
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Anlıyorum efendim, hemen kontrol edeyim. Lütfen birkaç saniye hatta kalın, sizi ilgili birime bağlıyorum.", "uz": "Tushunyapman, janob, darhol tekshiray. Iltimos bir necha soniya liniyada turing, sizni tegishli bo‘limga ulayapman.", "ru": "Понимаю вас, сейчас проверю. Пожалуйста, оставайтесь на линии пару секунд, я соединяю вас с профильным отделом." },
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Tabii, bekliyorum. Bir de otomatik fatura talimatı için şubeye dilekçe vermem gerekiyor mu?", "uz": "Albatta, kutyapman. Yana avtomatik kommunal to‘lov topshirig‘i uchun filialga ariza topshirishim kerakmi?", "ru": "Конечно, жду. И нужно ли подавать заявление в отделение для автоплатежа по счетам?" },
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Hayır, şubeye gelmenize gerek yok; yazılı talebinizi e-posta ile iletebilir veya uygulamadan anında onaylayabilirsiniz.", "uz": "Yo‘q, filialga kelishingiz shart emas; yozma so‘rovingizni e-mail orqali yuborishingiz yoki ilovadan darhol tasdiqlashingiz mumkin.", "ru": "Нет, приходить в отделение не нужно; вы можете отправить письменный запрос по почте или сразу подтвердить в приложении." }
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "İyi günler, Anadolu Bank Müşteri Hizmetleri, ben Emel. Size nasıl yardımcı olabilirim?",
+          "uz": "Xayrli kun, Anadolu Bank mijozlar xizmati, men Emelman. Sizga qanday yordam bera olaman?",
+          "ru": "Добрый день, служба поддержки Anadolu Bank, меня зовут Эмель. Чем могу вам помочь?"
+        },
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "Merhaba Emel Hanım. Yeni dairemin kira ödemesi için hesabımdan havale yapmak istiyorum ama mobil uygulamada hata alıyorum.",
+          "uz": "Salom Emel xonim. Yangi uyimning ijara to‘lovi uchun hisobimdan pul o‘tkazmoqchiman, lekin mobil ilovada xatolik chiqyapti.",
+          "ru": "Здравствуйте, Эмель-ханым. Хочу сделать перевод со своего счёта для оплаты аренды новой квартиры, но в приложении появляется ошибка."
+        },
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Anlıyorum efendim, hemen kontrol edeyim. Lütfen birkaç saniye hatta kalın, sizi ilgili birime bağlıyorum.",
+          "uz": "Tushunyapman, janob, darhol tekshiray. Iltimos bir necha soniya liniyada turing, sizni tegishli bo‘limga ulayapman.",
+          "ru": "Понимаю вас, сейчас проверю. Пожалуйста, оставайтесь на линии пару секунд, я соединяю вас с профильным отделом."
+        },
+        {
+          "speaker": "Ahmet",
+          "voice": "tr-TR-AhmetNeural",
+          "tr": "Tabii, bekliyorum. Bir de otomatik fatura talimatı için şubeye dilekçe vermem gerekiyor mu?",
+          "uz": "Albatta, kutyapman. Yana avtomatik kommunal to‘lov topshirig‘i uchun filialga ariza topshirishim kerakmi?",
+          "ru": "Конечно, жду. И нужно ли подавать заявление в отделение для автоплатежа по счетам?"
+        },
+        {
+          "speaker": "Emel",
+          "voice": "tr-TR-EmelNeural",
+          "tr": "Hayır, şubeye gelmenize gerek yok; yazılı talebinizi e-posta ile iletebilir veya uygulamadan anında onaylayabilirsiniz.",
+          "uz": "Yo‘q, filialga kelishingiz shart emas; yozma so‘rovingizni e-mail orqali yuborishingiz yoki ilovadan darhol tasdiqlashingiz mumkin.",
+          "ru": "Нет, приходить в отделение не нужно; вы можете отправить письменный запрос по почте или сразу подтвердить в приложении."
+        }
       ],
       "carousel": [
         {
@@ -1508,7 +2043,7 @@
           "title": "Alo, hatta kalın, bağlıyorum!",
           "titleRu": "Ключевые фразы для звонков в поддержку",
           "turkishText": "Hatta kalın · Bağlıyorum · Sesiniz kesiliyor · Randevu oluşturmak · Arıza kaydı",
-          "pronunciation": "[hat-TA ka-LIN · ba-lı-YO-rum · a-rı-ZA kay-DI]",
+          "pronunciation": "[hat-TA ka-LIN · ba-LI-yo-rum · a-rı-ZA kay-DI]",
           "uzExplanation": "«Hatta kalın» (liniyada turing), «İlgili birime bağlıyorum» (tegishli bo‘limga ulayapman), «Arıza kaydı oluşturmak» (texnik nosozlik bo‘yicha buyurtma ochish), «Randevu almak» (qabulga yozilish).",
           "ruExplanation": "«Hatta kalın» — оставайтесь на линии, «Bağlıyorum» — соединяю, «Arıza kaydı» — заявка о неисправности, «Randevu almak» — записаться на приём."
         },
@@ -1528,7 +2063,7 @@
           "badgeRu": "Шаблон делового письма · B1",
           "title": "4 qismli mukammal turkcha rasmiy xat",
           "titleRu": "4 части грамотного официального письма",
-          "turkishText": "1. Sayın Yetkili, → 2. Muammo/Maqsad → 3. Aniq so‘rov (... rica ederim) → 4. Saygılarımla,",
+          "turkishText": "1. Sayın Yetkili, → 2. Konu / Amaç → 3. Açık talep (... rica ederim) → 4. Saygılarımla,",
           "uzExplanation": "Murojaat: «Sayın Yetkili,» yoki «Sayın [Ism] Bey/Hanım,». Asosiy qismda qisqa va aniq faktlar. Yakun: «Yardımınız için teşekkür eder, iyi çalışmalar dilerim. Saygılarımla, [Ism Familiya]».",
           "ruExplanation": "Обращение: «Sayın Yetkili,». Далее суть и вежливая просьба («... oluşturabilir misiniz? / rica ederim»). Завершение: «İyi çalışmalar dilerim. Saygılarımla, ...»."
         },
@@ -1538,7 +2073,7 @@
           "badgeRu": "Ложный друг · Критически важно!",
           "title": "arıza (nosozlik) ≠ ariza (dilekçe / başvuru)!",
           "titleRu": "arıza (поломка) ≠ заявление (dilekçe / başvuru)!",
-          "turkishText": "dilekçe / başvuru (rasmiy ariza ✅)  ≠  arıza (texnik nosozlik / buzilish ⚠️)",
+          "turkishText": "dilekçe / başvuru ≠ arıza",
           "pronunciation": "[di-lek-ÇE · baş-vu-RU ≠ a-rı-ZA]",
           "uzExplanation": "O‘zbekcha «ariza yozdim» ni turkchaga «arıza yazdım» deb tarjima qilmang! Turk tilida «arıza» = internet, lift, mashina BUZILISHI («İnternet arızası var»). Yozma ariza esa «dilekçe» yoki «başvuru»!",
           "ruExplanation": "«Arıza» в турецком — техническая неисправность, поломка («Asansör arızalı»). А официальное заявление — «dilekçe» или «başvuru».",
@@ -1554,13 +2089,34 @@
         "rootMeaningRu": "открой",
         "harmonyType": "consonant_mutation",
         "chain": [
-          { "suffix": "-tır", "surfaceForm": "açtır", "triggerVowel": "ç (Fıstıkçı Şahap) + a → ı", "ruleNoteUz": "Bankda hisobni xodimga ochtirganda «açmak» emas, orttirma «açtırmak» (-tır) ishlatiladi!", "ruleNoteRu": "Когда услугу выполняет сотрудник банка/сервиса, используется понудительный залог «-tır»: hesap açtırmak.", "meaningUz": "ochtir-", "meaningRu": "попросить открыть / оформить" },
-          { "suffix": "-mak", "surfaceForm": "açtırmak", "triggerVowel": "ı (kalın → -mak)", "ruleNoteUz": "«Bankada yeni hesap açtırmak istiyorum» — eng tabiiy kasbiy ibora.", "ruleNoteRu": "«Bankada yeni hesap açtırmak istiyorum» — абсолютно естественная фраза.", "meaningUz": "ochtirish (xizmat orqali)", "meaningRu": "открыть (через сотрудника)" }
+          {
+            "suffix": "-tır",
+            "surfaceForm": "açtır",
+            "triggerVowel": "ç (Fıstıkçı Şahap) + a → ı",
+            "ruleNoteUz": "Bankda hisobni xodimga ochtirganda «açmak» emas, orttirma «açtırmak» (-tır) ishlatiladi!",
+            "ruleNoteRu": "Когда услугу выполняет сотрудник банка/сервиса, используется понудительный залог «-tır»: hesap açtırmak.",
+            "meaningUz": "ochtir-",
+            "meaningRu": "попросить открыть / оформить"
+          },
+          {
+            "suffix": "-mak",
+            "surfaceForm": "açtırmak",
+            "triggerVowel": "ı (kalın → -mak)",
+            "ruleNoteUz": "«Bankada yeni hesap açtırmak istiyorum» — eng tabiiy kasbiy ibora.",
+            "ruleNoteRu": "«Bankada yeni hesap açtırmak istiyorum» — абсолютно естественная фраза.",
+            "meaningUz": "ochtirish (xizmat orqali)",
+            "meaningRu": "открыть (через сотрудника)"
+          }
         ],
-        "challengePromptUz": "«Men bu uyning internetini mutaxassisga tuzattirmoqchiman (ta’mirlatmoqchiman)» (yaptırmak — yapmak + -tır):",
+        "challengePromptUz": "«Ertaga texnik servisga modemni tuzattirmoqchiman» («yapmak» fe’lining orttirma shaklini tanlang):",
         "challengePromptRu": "Выберите форму понудительного залога от «yapmak» («отремонтировать через мастера»):",
         "challengeStem": "Yarın teknik servise modemi ___ istiyorum.",
-        "challengeOptions": ["yaptırmak", "yapdırmak", "yaptirmek", "yapmak"],
+        "challengeOptions": [
+          "yaptırmak",
+          "yapdırmak",
+          "yaptirmek",
+          "yapmak"
+        ],
         "correctOptionIndex": 0,
         "explanationUz": "«yap» jarangsiz «p» (Fıstıkçı Şahap) va qalin «a» bilan tugaydi → «yap + tır + mak = yaptırmak»!",
         "explanationRu": "После глухой «p» и твёрдой «a» добавляется «-tır»: yaptırmak."
@@ -1658,7 +2214,7 @@
           "questionType": "error_correction",
           "difficulty": "medium",
           "text": "«Bank mudiriga yangi karta uchun rasmiy ariza yozdim» gapidagi mashhur «arıza/dilekçe» xatosini tuzating:",
-          "textRu": "Исправьте ошибку ложного друга «arıza/dilekçe» в фразе «Я написал заявление в банк на новую карту»:",
+          "textRu": "Исправьте ошибку ложного друга «arıza/dilekçe» во фразе «Я написал заявление в банк на новую карту»:",
           "sentenceWithError": "Banka şubesine yeni kart için bir arıza yazdım ve görevliye teslim ettim.",
           "options": [
             "Banka şubesine yeni kart için bir dilekçe yazdım ve görevliye teslim ettim.",
@@ -1678,10 +2234,50 @@
         }
       },
       "flashcards": [
-        { "id": "fc_tr_b1_06_1", "front": "Arıza", "ipa": "[a-rı-ZA]", "partOfSpeech": "isim", "backUz": "Texnik nosozlik / buzilish (≠ ariza: dilekçe)", "backRu": "Техническая неисправность / поломка (≠ заявление)", "example": "Asansör arızası yarın sabah giderilecek.", "exampleUz": "Lift nosozligi ertaga ertalab bartaraf etiladi.", "exampleRu": "Неисправность лифта устранят завтра утром." },
-        { "id": "fc_tr_b1_06_2", "front": "Dilekçe", "ipa": "[di-lek-ÇE]", "partOfSpeech": "isim", "backUz": "Rasmiy yozma ariza / so‘rovnoma", "backRu": "Официальное письменное заявление", "example": "Öğrenci işlerine kayıt dondurma dilekçesi verdim.", "exampleUz": "Talabalar bo‘limiga akademik ta’til arizasi topshirdim.", "exampleRu": "Я подал в деканат заявление на академический отпуск." },
-        { "id": "fc_tr_b1_06_3", "front": "Hatta kalmak", "ipa": "[hat-TA kal-MAK]", "partOfSpeech": "ifade", "backUz": "Telefon liniyasida kutib turmoq", "backRu": "Оставаться на телефонной линии", "example": "Bir dakika hatta kalın, yetkili kişiye bağlıyorum.", "exampleUz": "Bir daqiqa liniyada turing, mas’ul xodimga ulayapman.", "exampleRu": "Оставайтесь минуту на линии, я переключаю на специалиста." },
-        { "id": "fc_tr_b1_06_4", "front": "Havale / EFT", "ipa": "[ha-va-LE / e-fe-TE]", "partOfSpeech": "isim", "backUz": "Bank pul o‘tkazmasi (bir bank / banklararo)", "backRu": "Банковский перевод (внутри банка / межбанковский)", "example": "Kira bedelini IBAN numarasına EFT ile gönderdim.", "exampleUz": "Ijara pulini IBAN raqamiga banklararo o‘tkazma orqali yubordim.", "exampleRu": "Я отправил арендную плату на IBAN межбанковским переводом." }
+        {
+          "id": "fc_tr_b1_06_1",
+          "front": "Arıza",
+          "ipa": "[a-rı-ZA]",
+          "partOfSpeech": "isim",
+          "backUz": "Texnik nosozlik / buzilish (≠ ariza: dilekçe)",
+          "backRu": "Техническая неисправность / поломка (≠ заявление)",
+          "example": "Asansör arızası yarın sabah giderilecek.",
+          "exampleUz": "Lift nosozligi ertaga ertalab bartaraf etiladi.",
+          "exampleRu": "Неисправность лифта устранят завтра утром."
+        },
+        {
+          "id": "fc_tr_b1_06_2",
+          "front": "Dilekçe",
+          "ipa": "[di-lek-ÇE]",
+          "partOfSpeech": "isim",
+          "backUz": "Rasmiy yozma ariza / so‘rovnoma",
+          "backRu": "Официальное письменное заявление",
+          "example": "Öğrenci işlerine kayıt dondurma dilekçesi verdim.",
+          "exampleUz": "Talabalar bo‘limiga akademik ta’til arizasi topshirdim.",
+          "exampleRu": "Я подал в деканат заявление на академический отпуск."
+        },
+        {
+          "id": "fc_tr_b1_06_3",
+          "front": "Hatta kalmak",
+          "ipa": "[hat-TA kal-MAK]",
+          "partOfSpeech": "ifade",
+          "backUz": "Telefon liniyasida kutib turmoq",
+          "backRu": "Оставаться на телефонной линии",
+          "example": "Bir dakika hatta kalın, yetkili kişiye bağlıyorum.",
+          "exampleUz": "Bir daqiqa liniyada turing, mas’ul xodimga ulayapman.",
+          "exampleRu": "Оставайтесь минуту на линии, я переключаю на специалиста."
+        },
+        {
+          "id": "fc_tr_b1_06_4",
+          "front": "Havale / EFT",
+          "ipa": "[ha-va-LE / e-fe-TE]",
+          "partOfSpeech": "isim",
+          "backUz": "Bank pul o‘tkazmasi (bir bank / banklararo)",
+          "backRu": "Банковский перевод (внутри банка / межбанковский)",
+          "example": "Kira bedelini IBAN numarasına EFT ile gönderdim.",
+          "exampleUz": "Ijara pulini IBAN raqamiga banklararo o‘tkazma orqali yubordim.",
+          "exampleRu": "Я отправил арендную плату на IBAN межбанковским переводом."
+        }
       ],
       "masteryQuestions": [
         {
@@ -1711,7 +2307,10 @@
           "id": "q_tr_b1_06_m2",
           "skillDomain": "listening",
           "questionType": "conversation_completion",
-          "dialogueContext": ["Müşteri Temsilcisi: İşleminiz için sizi teknik birime aktarıyorum, lütfen hatta kalın.", "Müşteri: ___"],
+          "dialogueContext": [
+            "Müşteri Temsilcisi: İşleminiz için sizi teknik birime aktarıyorum, lütfen hatta kalın.",
+            "Müşteri: ___"
+          ],
           "difficulty": "easy",
           "text": "Bank/xizmat operatori liniyada turishni so‘raganda eng tabiiy javob qaysi?",
           "textRu": "Выберите наиболее естественный ответ оператору, который просит оставаться на линии:",
@@ -1779,7 +2378,14 @@
         ]
       },
       "falseFriends": [
-        { "turkish": "arıza", "turkishMeaningUz": "texnik nosozlik / buzilish", "turkishMeaningRu": "техническая неисправность / поломка", "uzbekLookalike": "ariza", "uzbekMeaning": "rasmiy yozma murojaat (TR: dilekçe / başvuru)", "exampleTr": "Elektrik arızasını bildirmek için çağrı merkezini aradık." }
+        {
+          "turkish": "arıza",
+          "turkishMeaningUz": "texnik nosozlik / buzilish",
+          "turkishMeaningRu": "техническая неисправность / поломка",
+          "uzbekLookalike": "ariza",
+          "uzbekMeaning": "rasmiy yozma murojaat (TR: dilekçe / başvuru)",
+          "exampleTr": "Elektrik arızasını bildirmek için çağrı merkezini aradık."
+        }
       ],
       "culturalNoteUz": "Turkiyada banklarda «FAST» tizimi orqali 7/24 istalgan bankka bir necha soniyada pul o‘tkazish mumkin; ijara to‘lovida esa izoh («açıklama») qismiga «Ekim ayı kirası» deb yozib qo‘yish qonuniy jihatdan muhim.",
       "culturalNoteRu": "В Турции через систему FAST можно переводить деньги между банками 24/7 за секунды; при оплате аренды важно писать в примечании (açıklama) «... ayı kirası».",

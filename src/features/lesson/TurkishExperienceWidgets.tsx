@@ -7,6 +7,7 @@ import {
   CheckCircle2,
   ChevronLeft,
   ChevronRight,
+  Download,
   Headphones,
   Layers,
   Mic,
@@ -14,6 +15,7 @@ import {
   PenTool,
   Play,
   RotateCcw,
+  ShieldCheck,
   Sparkles,
   Square,
   Volume2,
@@ -21,39 +23,30 @@ import {
 } from 'lucide-react';
 import type {
   TurkishCarouselSlide,
+  TurkishEditorialStatus,
   TurkishGrammarLab,
   TurkishSpeakingActivity,
 } from '@/domain/entities/Lesson';
 import { normalizeTurkishFreeText } from '@/domain/entities/Question';
+import {
+  TYS_OFFICIAL_RULES,
+  formatTysScore,
+  type TysResult,
+  type TysSectionKey,
+} from '@/domain/assessment/tysScoring';
+import {
+  decideSpeechStart,
+  detectTurkishSpeechSupport,
+  getSpeechRecognitionCtor,
+  hasRemoteSpeechConsent,
+  installTurkishOnDeviceSpeech,
+  setRemoteSpeechConsent,
+  type OnDeviceSpeechAvailability,
+  type SpeechRecognitionLike,
+} from '@/features/lesson/speechRecognitionSupport';
 import { Button } from '@/presentation/components/Button';
 
 type UiLanguage = 'uz' | 'ru';
-
-interface SpeechRecognitionEventLike {
-  results: ArrayLike<ArrayLike<{ transcript: string; confidence?: number }>>;
-}
-
-interface SpeechRecognitionLike {
-  lang: string;
-  interimResults: boolean;
-  maxAlternatives: number;
-  onresult: ((event: SpeechRecognitionEventLike) => void) | null;
-  onerror: ((event: { error?: string }) => void) | null;
-  onend: (() => void) | null;
-  start: () => void;
-  stop: () => void;
-}
-
-type SpeechRecognitionCtor = new () => SpeechRecognitionLike;
-
-function getSpeechRecognitionCtor(): SpeechRecognitionCtor | null {
-  if (typeof window === 'undefined') return null;
-  const w = window as unknown as {
-    SpeechRecognition?: SpeechRecognitionCtor;
-    webkitSpeechRecognition?: SpeechRecognitionCtor;
-  };
-  return w.SpeechRecognition ?? w.webkitSpeechRecognition ?? null;
-}
 
 const SLIDE_STYLE: Record<
   TurkishCarouselSlide['kind'],
@@ -523,6 +516,36 @@ function computeIntelligibility(spoken: string, targets: string[]): { score: num
   return best;
 }
 
+export const TurkishEditorialBadge: React.FC<{
+  editorial?: TurkishEditorialStatus;
+  language: UiLanguage;
+}> = ({ editorial, language }) => {
+  const isRu = language === 'ru';
+  const isHumanApproved = Boolean(
+    editorial &&
+      editorial.humanReviewStatus === 'approved' &&
+      editorial.humanReviewer &&
+      editorial.humanReviewedAt,
+  );
+  return (
+    <span
+      data-testid="turkish-editorial-badge"
+      className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-0.5 text-[11px] font-bold ${
+        isHumanApproved
+          ? 'border-emerald-500/35 bg-emerald-500/12 text-emerald-800 dark:text-emerald-200'
+          : 'border-amber-500/35 bg-amber-500/12 text-amber-800 dark:text-amber-200'
+      }`}
+    >
+      <ShieldCheck className="size-3.5 shrink-0" aria-hidden="true" />
+      {isHumanApproved
+        ? (isRu ? 'Одобрено экспертом ✓' : 'Ekspert tasdiqlagan ✓')
+        : (isRu
+            ? 'AI-проверка ✓ · Ожидает проверки эксперта'
+            : 'AI tekshiruvi ✓ · Ekspert tekshiruvi kutilmoqda')}
+    </span>
+  );
+};
+
 export const TurkishSpeakingStudio: React.FC<{
   activity: TurkishSpeakingActivity;
   language: UiLanguage;
@@ -537,7 +560,23 @@ export const TurkishSpeakingStudio: React.FC<{
   const [typedPractice, setTypedPractice] = useState('');
   const [showModels, setShowModels] = useState(false);
 
-  const hasSpeechApi = useMemo(() => getSpeechRecognitionCtor() !== null, []);
+  const [hasSpeechApi, setHasSpeechApi] = useState<boolean>(() => getSpeechRecognitionCtor() !== null);
+  const [onDeviceStatus, setOnDeviceStatus] = useState<OnDeviceSpeechAvailability>('unknown');
+  const [isInstallingLocal, setIsInstallingLocal] = useState(false);
+  const [remoteConsentGranted, setRemoteConsentGranted] = useState<boolean>(() => hasRemoteSpeechConsent());
+  const [showRemoteConsentPrompt, setShowRemoteConsentPrompt] = useState(false);
+
+  useEffect(() => {
+    let active = true;
+    void detectTurkishSpeechSupport().then((support) => {
+      if (!active) return;
+      setHasSpeechApi(support.api);
+      setOnDeviceStatus(support.onDevice);
+    });
+    return () => {
+      active = false;
+    };
+  }, []);
 
   useEffect(() => {
     setRecognizedText('');
@@ -545,6 +584,7 @@ export const TurkishSpeakingStudio: React.FC<{
     setTypedPractice('');
     setShowModels(false);
     setIsListening(false);
+    setShowRemoteConsentPrompt(false);
     return () => {
       audioRef.current?.pause();
       recognitionRef.current?.stop();
@@ -564,12 +604,7 @@ export const TurkishSpeakingStudio: React.FC<{
     void audio.play().catch(() => setPlaybackMode(null));
   };
 
-  const toggleMic = () => {
-    if (isListening) {
-      recognitionRef.current?.stop();
-      setIsListening(false);
-      return;
-    }
+  const startRecognitionSession = (forceLocal: boolean) => {
     const Ctor = getSpeechRecognitionCtor();
     if (!Ctor) return;
     setSpeechError(null);
@@ -577,6 +612,9 @@ export const TurkishSpeakingStudio: React.FC<{
     rec.lang = 'tr-TR';
     rec.interimResults = false;
     rec.maxAlternatives = 2;
+    if (forceLocal) {
+      rec.processLocally = true;
+    }
     rec.onresult = (event) => {
       const transcript = event.results?.[0]?.[0]?.transcript?.trim() ?? '';
       if (transcript) setRecognizedText(transcript);
@@ -585,7 +623,7 @@ export const TurkishSpeakingStudio: React.FC<{
       setSpeechError(
         isRu
           ? 'Микрофон недоступен. Потренируйтесь вслух и введите свой вариант ниже.'
-          : 'Mikrofon ulanmadi. Ovoz çiqarib takrorlang va javobingizni pastda yozib tekşiring.',
+          : 'Mikrofon ulanmadi. Ovoz chiqarib takrorlang va javobingizni pastda yozib tekshiring.',
       );
       setIsListening(false);
     };
@@ -599,6 +637,59 @@ export const TurkishSpeakingStudio: React.FC<{
     }
   };
 
+  const handleInstallLocalPack = async () => {
+    setIsInstallingLocal(true);
+    setSpeechError(null);
+    const ok = await installTurkishOnDeviceSpeech();
+    setIsInstallingLocal(false);
+    if (ok) {
+      setOnDeviceStatus('available');
+      setShowRemoteConsentPrompt(false);
+    } else {
+      setSpeechError(
+        isRu
+          ? 'Не удалось загрузить локальный пакет tr-TR. Вы можете тренироваться текстом или разрешить облачное распознавание браузера на этот сеанс.'
+          : 'Qurilmadagi tr-TR offline paketini yuklab bo‘lmadi. Matn bilan mashq qilishingiz yoki brauzerning bulutli tanishiga shu seans uchun ruxsat berishingiz mumkin.',
+      );
+    }
+  };
+
+  const toggleMic = () => {
+    if (isListening) {
+      recognitionRef.current?.stop();
+      setIsListening(false);
+      return;
+    }
+    const decision = decideSpeechStart({
+      hasApi: hasSpeechApi,
+      onDevice: onDeviceStatus,
+      hasConsent: remoteConsentGranted,
+    });
+    if (decision === 'unsupported') return;
+    if (decision === 'local') {
+      startRecognitionSession(true);
+      return;
+    }
+    if (decision === 'consent_required') {
+      setShowRemoteConsentPrompt(true);
+      return;
+    }
+    startRecognitionSession(false);
+  };
+
+  const handleGrantRemoteConsent = () => {
+    setRemoteSpeechConsent(true);
+    setRemoteConsentGranted(true);
+    setShowRemoteConsentPrompt(false);
+    startRecognitionSession(false);
+  };
+
+  const handleDeclineRemoteConsent = () => {
+    setRemoteSpeechConsent(false);
+    setRemoteConsentGranted(false);
+    setShowRemoteConsentPrompt(false);
+  };
+
   const candidateText = recognizedText || typedPractice;
   const targets = useMemo(
     () => [activity.targetPhrase, ...activity.modelReplies].filter(Boolean),
@@ -607,6 +698,16 @@ export const TurkishSpeakingStudio: React.FC<{
   const intelligibility = candidateText.trim()
     ? computeIntelligibility(candidateText, targets)
     : null;
+
+  const privacyBadgeText = !hasSpeechApi
+    ? (isRu ? 'Ввод текстом · аудио не записывается' : 'Matn mashqi · audio yozib olinmaydi')
+    : onDeviceStatus === 'available'
+    ? (isRu
+        ? 'Распознавание на устройстве — аудио не покидает устройство'
+        : 'Qurilmada aniqlanadi — audio qurilmadan chiqmaydi')
+    : (isRu
+        ? 'Облачное STT браузера только с согласия · BilimYo‘l не хранит аудио'
+        : 'Faqat rozilik bilan brauzer STT · BilimYo‘l audio saqlamaydi');
 
   return (
     <section
@@ -618,15 +719,18 @@ export const TurkishSpeakingStudio: React.FC<{
           <Mic className="size-3.5" aria-hidden="true" />
           {isRu ? activity.scenarioRu || activity.scenario : activity.scenario}
         </span>
-        <span className="text-[11px] font-semibold text-slatefine">
-          {isRu ? 'Оценка по понятности · без записи на сервер' : 'Tuşunarlilik böyiça baho · ovoz serverga saqlanmaydi'}
+        <span
+          data-testid="speech-privacy-badge"
+          className="text-[11px] font-semibold text-slatefine"
+        >
+          {privacyBadgeText}
         </span>
       </div>
 
       {/* Shadowing Target Card */}
       <div className="rounded-xl border border-hairline bg-paper p-4">
         <p className="text-xs font-bold uppercase tracking-wide text-slatefine">
-          {isRu ? '1. Послушайте и повторите вслух (Shadowing)' : '1. Eşiting va ovoz çiqarib takrorlang (Shadowing)'}
+          {isRu ? '1. Послушайте и повторите вслух (Shadowing)' : '1. Eshiting va ovoz chiqarib takrorlang (Shadowing)'}
         </p>
         <p className="mt-1.5 text-lg font-extrabold text-ink sm:text-xl">{activity.targetPhrase}</p>
         <p className="mt-1 font-mono text-xs text-rose-700 dark:text-rose-300">{activity.pronunciationGuide}</p>
@@ -657,7 +761,7 @@ export const TurkishSpeakingStudio: React.FC<{
       {/* Role-play Turn */}
       <div className="space-y-3 rounded-xl border border-hairline bg-paper p-4">
         <p className="text-xs font-bold uppercase tracking-wide text-slatefine">
-          {isRu ? '2. Ответьте собеседнику по-турецки' : '2. Suhbatdoşga turkça javob bering'}
+          {isRu ? '2. Ответьте собеседнику по-турецки' : '2. Suhbatdoshga turkcha javob bering'}
         </p>
         <div className="rounded-xl border border-sky-500/25 bg-sky-500/8 px-3.5 py-2.5">
           <p className="text-sm font-extrabold text-ink">“{activity.roleplayPromptTr}”</p>
@@ -668,28 +772,82 @@ export const TurkishSpeakingStudio: React.FC<{
 
         <div className="flex flex-wrap items-center gap-2">
           {hasSpeechApi ? (
-            <Button
-              variant={isListening ? 'danger' : 'primary'}
-              size="sm"
-              onClick={toggleMic}
-              leftIcon={isListening ? <Square className="size-3.5" /> : <Mic className="size-4" />}
-            >
-              {isListening
-                ? (isRu ? 'Остановить запись' : 'Tinglaşni töxtatiş')
-                : (isRu ? 'Говорить по-турецки (tr-TR)' : 'Turkça gapiriş (tr-TR)')}
-            </Button>
+            <>
+              <Button
+                variant={isListening ? 'danger' : 'primary'}
+                size="sm"
+                onClick={toggleMic}
+                leftIcon={isListening ? <Square className="size-3.5" /> : <Mic className="size-4" />}
+              >
+                {isListening
+                  ? (isRu ? 'Остановить запись' : 'Tinglashni to‘xtatish')
+                  : (isRu ? 'Говорить по-турецки (tr-TR)' : 'Turkcha gapirish (tr-TR)')}
+              </Button>
+              {onDeviceStatus === 'downloadable' && (
+                <Button
+                  variant="outline"
+                  size="sm"
+                  disabled={isInstallingLocal}
+                  onClick={() => void handleInstallLocalPack()}
+                  leftIcon={<Download className="size-3.5" />}
+                >
+                  {isInstallingLocal
+                    ? (isRu ? 'Загрузка пакета tr-TR…' : 'Offline paket yuklanmoqda…')
+                    : (isRu ? 'Скачать турецкий offline-пакет' : 'Turkcha offline modelni yuklab olish')}
+                </Button>
+              )}
+            </>
           ) : (
-            <span className="inline-flex items-center gap-1.5 rounded-xl border border-hairline bg-canvas px-3 py-1.5 text-xs font-semibold text-slatefine">
-              <MicOff className="size-3.5" aria-hidden="true" />
-              {isRu ? 'Голосовой ввод браузера недоступен — практикуйтесь вслух и текстом' : 'Brauzer ovozli kiritişi yöq — ovoz çiqarib va matn bilan maşq qiling'}
+            <span
+              data-testid="speech-unsupported-notice"
+              className="inline-flex items-center gap-1.5 rounded-xl border border-hairline bg-canvas px-3 py-1.5 text-xs font-semibold text-slatefine"
+            >
+              <MicOff className="size-3.5 shrink-0" aria-hidden="true" />
+              {isRu
+                ? 'В вашем браузере нет распознавания речи — повторяйте вслух и проверяйте ответом в тексте'
+                : 'Brauzeringizda nutqni aniqlash yo‘q — ovoz chiqarib takrorlang va matn bilan tekshiring'}
             </span>
           )}
           <Button variant="ghost" size="sm" onClick={() => setShowModels((v) => !v)}>
             {showModels
-              ? (isRu ? 'Скрыть образцы' : 'Namunani yaşiriş')
+              ? (isRu ? 'Скрыть образцы' : 'Namunani yashirish')
               : (isRu ? 'Показать образцы ответа' : 'Tabiiy javob namunasi')}
           </Button>
         </div>
+
+        {/* Inline Consent Gate before first remote vendor SpeechRecognition call */}
+        {showRemoteConsentPrompt && (
+          <div
+            role="region"
+            aria-label={isRu ? 'Согласие на распознавание речи' : 'Nutqni aniqlash roziligi'}
+            data-testid="remote-speech-consent-panel"
+            className="space-y-3 rounded-xl border border-amber-500/40 bg-amber-500/10 p-3.5 text-xs"
+          >
+            <div className="flex items-start gap-2">
+              <AlertTriangle className="mt-0.5 size-4 shrink-0 text-amber-600 dark:text-amber-400" aria-hidden="true" />
+              <div className="space-y-1">
+                <p className="font-extrabold text-ink">
+                  {isRu
+                    ? 'Внешняя обработка голоса браузером'
+                    : 'Brauzerning tashqi nutq xizmati haqida ogohlantirish'}
+                </p>
+                <p className="leading-relaxed text-graphite">
+                  {isRu
+                    ? 'Локальное распознавание tr-TR в этом браузере недоступно. Для преобразования речи в текст ваш браузер может отправить аудиопоток в облачный сервис своего разработчика (Google / Microsoft / Apple). BilimYo‘l не получает, не записывает и не хранит ваши аудиозаписи.'
+                    : 'Ushbu brauzerda tr-TR uchun qurilma ichidagi (on-device) aniqlash mavjud emas. Nutqni matnga aylantirish uchun brauzer ovoz oqimini o‘z provayderi bulutiga (Google / Microsoft / Apple) yuborishi mumkin. BilimYo‘l audio yozuvlaringizni qabul qilmaydi va serverda saqlamaydi.'}
+                </p>
+              </div>
+            </div>
+            <div className="flex flex-wrap gap-2">
+              <Button variant="primary" size="sm" onClick={handleGrantRemoteConsent}>
+                {isRu ? 'Согласен (только на этот сеанс)' : 'Roziman (faqat shu seans)'}
+              </Button>
+              <Button variant="outline" size="sm" onClick={handleDeclineRemoteConsent}>
+                {isRu ? 'Нет, потренируюсь текстом' : 'Yo‘q, matn bilan mashq qilaman'}
+              </Button>
+            </div>
+          </div>
+        )}
 
         <input
           type="text"
@@ -698,8 +856,8 @@ export const TurkishSpeakingStudio: React.FC<{
             setRecognizedText('');
             setTypedPractice(e.target.value);
           }}
-          placeholder={isRu ? 'Или напишите вашу реплику по-турецки…' : 'Yoki turkça javobingizni yozib tekşiring…'}
-          aria-label={isRu ? 'Ваша реплика по-турецки' : 'Turkça javobingiz'}
+          placeholder={isRu ? 'Или напишите вашу реплику по-турецки…' : 'Yoki turkcha javobingizni yozib tekshiring…'}
+          aria-label={isRu ? 'Ваша реплика по-турецки' : 'Turkcha javobingiz'}
           className="form-input w-full px-3.5 py-2 text-sm"
         />
 
@@ -708,13 +866,17 @@ export const TurkishSpeakingStudio: React.FC<{
         {intelligibility && (
           <div className="rounded-xl border border-emerald-500/30 bg-emerald-500/10 p-3 text-xs">
             <p className="font-extrabold text-emerald-800 dark:text-emerald-200">
-              {isRu
-                ? `Понятность ключевых слов: ${intelligibility.score}% (региональный акцент не снижает оценку)`
-                : `Kalit sözlar tuşunarliligi: ${intelligibility.score}% (aksent xato sifatida baholanmaydi)`}
+              {recognizedText
+                ? (isRu
+                    ? `Совпадение ключевых слов в распознанном тексте: ${intelligibility.score}% — это не оценка произношения`
+                    : `Tanilgan matndagi kalit so‘zlar mosligi: ${intelligibility.score}% — bu talaffuz bahosi emas`)
+                : (isRu
+                    ? `Совпадение ключевых слов в тексте: ${intelligibility.score}% — это не оценка произношения`
+                    : `Yozilgan matndagi kalit so‘zlar mosligi: ${intelligibility.score}% — bu talaffuz bahosi emas`)}
             </p>
             {intelligibility.missingWords.length > 0 && (
               <p className="mt-1 text-slatefine">
-                {isRu ? 'Попробуйте также включить:' : 'Yana qöşib ayting:'}{' '}
+                {isRu ? 'Попробуйте также включить:' : 'Yana qo‘shib ayting:'}{' '}
                 <strong className="text-ink">{intelligibility.missingWords.slice(0, 4).join(', ')}</strong>
               </p>
             )}
@@ -723,7 +885,7 @@ export const TurkishSpeakingStudio: React.FC<{
 
         {showModels && activity.modelReplies.length > 0 && (
           <div className="space-y-1.5 rounded-xl border border-hairline bg-canvas/70 p-3 text-xs">
-            <p className="font-extrabold text-ink">{isRu ? 'Естественные варианты ответа:' : 'Tabiiy turkça javob variantlari:'}</p>
+            <p className="font-extrabold text-ink">{isRu ? 'Естественные варианты ответа:' : 'Tabiiy turkcha javob variantlari:'}</p>
             {activity.modelReplies.map((reply, idx) => (
               <p key={idx} className="font-semibold text-indigo-700 dark:text-indigo-300">• {reply}</p>
             ))}
@@ -742,38 +904,41 @@ export const TurkishSpeakingStudio: React.FC<{
   );
 };
 
-export const TurkishTysReadinessCard: React.FC<{
-  scorePct: number;
+export const TurkishLevelExitSummary: React.FC<{
+  cefrLevel: string;
   correctCount: number;
   totalCount: number;
   domainStats: Array<{ domain: string; passed: number; total: number }>;
   language: UiLanguage;
-}> = ({ scorePct, correctCount, totalCount, domainStats, language }) => {
+}> = ({ cefrLevel, correctCount, totalCount, domainStats, language }) => {
   const isRu = language === 'ru';
-  const clamped = Math.max(0, Math.min(100, Math.round(scorePct)));
-  const band = clamped >= 70 ? 'C1' : clamped >= 46 ? 'B2' : 'A2–B1';
-  const bandSummary =
-    band === 'C1'
-      ? (isRu ? 'TYS C1 уровень (70–100 баллов)' : 'TYS C1 daraja oralığı (70–100 ball)')
-      : band === 'B2'
-      ? (isRu ? 'TYS B2 уровень (46–69 баллов)' : 'TYS B2 daraja oralığı (46–69 ball)')
-      : (isRu ? 'Ниже порога TYS B2 (< 46 баллов) — усильте слабые навыки' : 'TYS B2 çegarasidan past (< 46 ball) — zaif könikmalarni mustahkamlang');
+  const pct = totalCount > 0 ? Math.round((correctCount / totalCount) * 100) : 0;
+  const passed = totalCount > 0 && correctCount >= Math.ceil(totalCount * 0.8);
 
   return (
     <section
-      aria-label={isRu ? 'Оценка готовности к TYS' : 'TYS tayyorgarlik tahlili'}
-      className="space-y-3 rounded-2xl border border-indigo-500/30 bg-gradient-to-br from-indigo-500/[0.07] via-paper to-rose-500/[0.05] p-4 sm:p-5"
+      data-testid="turkish-level-exit-summary"
+      aria-label={isRu ? 'Итоги этапа CEFR' : 'CEFR daraja yakuni'}
+      className="space-y-3 rounded-2xl border border-emerald-500/30 bg-gradient-to-br from-emerald-500/[0.07] via-paper to-sky-500/[0.05] p-4 sm:p-5"
     >
       <div className="flex flex-wrap items-center justify-between gap-2">
-        <span className="inline-flex items-center gap-1.5 rounded-full bg-indigo-600/15 px-3 py-1 text-xs font-extrabold text-indigo-700 dark:text-indigo-300">
+        <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-600/15 px-3 py-1 text-xs font-extrabold text-emerald-700 dark:text-emerald-300">
           <Award className="size-4" aria-hidden="true" />
-          TYS · CEFR {band}
+          CEFR {cefrLevel} · {isRu ? 'Итог этапа' : 'Daraja sinovi'}
         </span>
         <span className="font-mono text-sm font-black text-ink">
-          {correctCount}/{totalCount} ({clamped}%)
+          {correctCount}/{totalCount} ({pct}%)
         </span>
       </div>
-      <p className="text-sm font-extrabold text-ink">{bandSummary}</p>
+      <p className={`text-sm font-extrabold ${passed ? 'text-emerald-700 dark:text-emerald-300' : 'text-amber-700 dark:text-amber-300'}`}>
+        {passed
+          ? (isRu
+              ? `Порог ≥ 80% выполнен — этап CEFR ${cefrLevel} пройден!`
+              : `≥ 80% talabi bajarildi — CEFR ${cefrLevel} bosqichi yakunlandi!`)
+          : (isRu
+              ? `Для завершения этапа CEFR ${cefrLevel} необходимо набрать не менее 80%.`
+              : `CEFR ${cefrLevel} bosqichini yakunlash uchun kamida 80% natija talab qilinadi.`)}
+      </p>
       {domainStats.length > 0 && (
         <div className="grid gap-2 sm:grid-cols-2">
           {domainStats.map((stat) => (
@@ -788,8 +953,120 @@ export const TurkishTysReadinessCard: React.FC<{
       )}
       <p className="text-[11px] leading-relaxed text-slatefine">
         {isRu
-          ? 'Внутренняя диагностика BilimYo‘l служит для подготовки и не заменяет официальный сертификат Türkçe Yeterlik Sınavı (Yunus Emre Enstitüsü).'
-          : 'Bu natija BilimYöl içki tayyorgarlik bahosi bölib, Yunus Emre Enstitüsü rasmiy TYS sertifikatini almashtirmaydi.'}
+          ? 'Это внутренняя проверка этапа BilimYo‘l (не оценка сертификата TYS).'
+          : 'Bu BilimYo‘l ichki bosqich tekshiruvi bo‘lib, TYS sertifikat darajasini anglatmaydi.'}
+      </p>
+    </section>
+  );
+};
+
+export const TurkishTysReadinessCard: React.FC<{
+  result: TysResult;
+  language: UiLanguage;
+}> = ({ result, language }) => {
+  const isRu = language === 'ru';
+  const totalStr = formatTysScore(result.total);
+
+  const sectionRows: Array<{
+    key: TysSectionKey;
+    labelUz: string;
+    labelRu: string;
+    min: number;
+    max: number;
+    selfAssessed: boolean;
+  }> = [
+    { key: 'reading', labelUz: 'Okuma', labelRu: 'Чтение (Okuma)', min: TYS_OFFICIAL_RULES.sections.reading.minPoints, max: 25, selfAssessed: false },
+    { key: 'listening', labelUz: 'Dinleme', labelRu: 'Аудирование (Dinleme)', min: TYS_OFFICIAL_RULES.sections.listening.minPoints, max: 25, selfAssessed: false },
+    { key: 'writing', labelUz: 'Yazma', labelRu: 'Письмо (Yazma)', min: TYS_OFFICIAL_RULES.sections.writing.minPoints, max: 25, selfAssessed: true },
+    { key: 'speaking', labelUz: 'Konuşma', labelRu: 'Говорение (Konuşma)', min: TYS_OFFICIAL_RULES.sections.speaking.minPoints, max: 25, selfAssessed: true },
+  ];
+
+  const bandPill =
+    result.band === 'C1'
+      ? 'TYS · C1 (taxminiy)'
+      : result.band === 'B2'
+      ? 'TYS · B2 (taxminiy)'
+      : result.band === 'below_minimum'
+      ? (isRu ? 'TYS · Минимум не выполнен' : 'TYS · Minimal baraj bajarilmadi')
+      : (isRu ? 'TYS · Ниже B2' : 'TYS · B2 dan past');
+
+  const bandSummary =
+    result.band === 'C1'
+      ? (isRu
+          ? `Ориентировочный уровень TYS C1 (${totalStr}/100 · все 4 минимальных порога выполнены)`
+          : `TYS C1 taxminiy daraja (${totalStr}/100 · barcha 4 bo‘lim minimumi bajarildi)`)
+      : result.band === 'B2'
+      ? (isRu
+          ? `Ориентировочный уровень TYS B2 (${totalStr}/100 · все 4 минимальных порога выполнены)`
+          : `TYS B2 taxminiy daraja (${totalStr}/100 · barcha 4 bo‘lim minimumi bajarildi)`)
+      : result.band === 'below_minimum'
+      ? (isRu
+          ? `Уровень TYS не присваивается: не выполнен минимальный порог (${result.failedMinimums.join(', ')}), независимо от суммы ${totalStr}/100.`
+          : `TYS darajasi berilmaydi: umumiy ${totalStr}/100 ballga qaramasdan minimal bo‘lim chegarasi bajarilmadi (${result.failedMinimums.join(', ')}).`)
+      : (isRu
+          ? `Ниже порога TYS B2 (${totalStr}/100 < 46) — укрепите слабые навыки.`
+          : `TYS B2 chegarasidan past (${totalStr}/100 < 46) — zaif ko‘nikmalarni mustahkamlang.`);
+
+  return (
+    <section
+      data-testid="turkish-tys-readiness-card"
+      aria-label={isRu ? 'Оценка готовности к TYS' : 'TYS tayyorgarlik tahlili'}
+      className="space-y-3 rounded-2xl border border-indigo-500/30 bg-gradient-to-br from-indigo-500/[0.07] via-paper to-rose-500/[0.05] p-4 sm:p-5"
+    >
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <span className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-extrabold ${
+          result.band === 'below_minimum' || result.band === 'below_b2'
+            ? 'bg-rose-600/15 text-rose-700 dark:text-rose-300'
+            : 'bg-indigo-600/15 text-indigo-700 dark:text-indigo-300'
+        }`}>
+          <Award className="size-4" aria-hidden="true" />
+          {bandPill}
+        </span>
+        <span className="font-mono text-sm font-black text-ink">
+          {totalStr} / 100
+        </span>
+      </div>
+
+      <p className={`text-sm font-extrabold ${result.band === 'below_minimum' ? 'text-rose-700 dark:text-rose-300' : 'text-ink'}`}>
+        {bandSummary}
+      </p>
+
+      <div className="grid gap-2 sm:grid-cols-2">
+        {sectionRows.map((row) => {
+          const val = result.sectionScores[row.key];
+          const failed = result.failedMinimums.includes(row.key);
+          return (
+            <div
+              key={row.key}
+              data-tys-section={row.key}
+              data-tys-failed={failed ? 'true' : 'false'}
+              className={`flex items-center justify-between gap-2 rounded-xl border px-3 py-2 text-xs ${
+                failed
+                  ? 'border-rose-500/50 bg-rose-500/10'
+                  : 'border-hairline bg-paper'
+              }`}
+            >
+              <div className="min-w-0">
+                <p className="font-extrabold text-ink truncate">
+                  {isRu ? row.labelRu : row.labelUz}
+                </p>
+                <p className={`text-[11px] font-semibold ${failed ? 'text-rose-700 dark:text-rose-300' : 'text-slatefine'}`}>
+                  {isRu ? `мин. ${row.min}` : `min ${row.min}`}
+                  {row.selfAssessed ? (isRu ? ' · самооценка' : ' · o‘zini baholash') : ''}
+                </p>
+              </div>
+              <span className={`font-mono text-xs font-black ${failed ? 'text-rose-700 dark:text-rose-300' : 'text-ink'}`}>
+                {formatTysScore(val)}/{row.max}
+              </span>
+            </div>
+          );
+        })}
+      </div>
+
+      <p className="text-[11px] leading-relaxed text-slatefine">
+        {isRu
+          ? 'Оценочный результат по линейной шкале (не официальная калибровка MTT/Rasch); Yazma и Konuşma рассчитаны на основе самооценки. Не заменяет официальный сертификат Türkçe Yeterlik Sınavı (Yunus Emre Enstitüsü, 2026-11-23).'
+          : 'Taxminiy chiziqli shkala (rasmiy MTT/Rasch kalibrlash emas); Yazma va Konuşma o‘zini baholash asosida hisoblangan. Yunus Emre Enstitüsü rasmiy TYS sertifikatini almashtirmaydi (2026-11-23 yo‘riqnoma chegaralari asosida).'}
       </p>
     </section>
   );

@@ -54,10 +54,19 @@ import { PhysicsVisualDiagram } from './PhysicsVisualDiagram';
 import {
   TurkishCarouselDeck,
   TurkishDomainBadge,
+  TurkishEditorialBadge,
   TurkishGrammarVisualizer,
+  TurkishLevelExitSummary,
   TurkishSpeakingStudio,
   TurkishTysReadinessCard,
 } from './TurkishExperienceWidgets';
+import {
+  TYS_INTERNAL_TASK_POINTS,
+  computeTysResult,
+  countWords,
+  scoreObjectiveSection,
+  scoreSelfAssessedTask,
+} from '@/domain/assessment/tysScoring';
 import {
   PHYSICS_DOMAIN_LABELS,
   PHYSICS_TIER_LABELS,
@@ -123,6 +132,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     showReinforcementModal,
     isCompleted,
     answeredQuestionIds,
+    selfAssessmentByQuestionId,
     completedPracticeStepIds,
     correctAnswerCount,
     consecutiveMistakes,
@@ -137,6 +147,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     submitTextAnswer,
     submitStructuredAnswer,
     submitSelfAssessment,
+    updateSelfAssessmentRubric,
     switchToAlternateExercise,
     clearAnswerResult,
     openAIPanel,
@@ -456,6 +467,18 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
       productiveInputRef.current?.focus();
       return;
     }
+    if (interactiveQ?.minWords && interactiveQ.minWords > 0) {
+      const words = countWords(textAnswer);
+      if (words < interactiveQ.minWords) {
+        setLocalInputError(
+          language === 'ru'
+            ? `Напишите минимум ${interactiveQ.minWords} слов (сейчас: ${words}).`
+            : `Kamida ${interactiveQ.minWords} so‘z yozing (hozir: ${words} so‘z).`,
+        );
+        productiveInputRef.current?.focus();
+        return;
+      }
+    }
     setLocalInputError(null);
     const res = await submitSelfAssessment(textAnswer, checkedRubricIds);
     const activeSession = useLessonStore.getState();
@@ -541,6 +564,20 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
           <Button variant="outline" size="sm" onClick={onBackToRoadmap}
             leftIcon={<ArrowLeft aria-hidden="true" className="size-4" />} className="min-h-11">{t('lesson.backPath')}</Button>
         </div>} />
+      {currentLesson.courseId === 'course_turkish_01' && (
+        <div className="flex flex-wrap items-center gap-2">
+          {currentLesson.cefrLevel && (
+            <Badge variant="indigo" size="sm">CEFR {currentLesson.cefrLevel}</Badge>
+          )}
+          {currentLesson.skillDomain && (
+            <TurkishDomainBadge domain={currentLesson.skillDomain} language={language} />
+          )}
+          <TurkishEditorialBadge
+            editorial={currentLesson.turkishContent?.editorial}
+            language={language}
+          />
+        </div>
+      )}
       {currentLesson.physicsContent && currentStepIndex === 0 && currentLesson.physicsContent.objectives.length > 0 && (
         <section className="space-y-3 rounded-2xl border border-hairline bg-paper p-4 sm:p-5" aria-labelledby="physics-lesson-objectives">
           <div className="space-y-1">
@@ -864,6 +901,16 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                       )}
                     </div>
                   </div>
+                  {currentLesson.courseId === 'course_turkish_01' &&
+                    interactiveQ.contextSnippet &&
+                    interactiveQ.contextSnippet.trim().length > 0 && (
+                    <div
+                      data-testid="question-context-snippet"
+                      className="rounded-xl border border-hairline bg-paper p-3.5 text-sm leading-relaxed text-ink whitespace-pre-line"
+                    >
+                      {interactiveQ.contextSnippet}
+                    </div>
+                  )}
                   <h3 className="font-display text-base sm:text-lg font-bold text-ink">
                     {localizedQuestionText}
                   </h3>
@@ -1043,34 +1090,58 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                 )}
 
                 {/* Mode 5 & 6: speaking_prompt & writing_prompt (self_assessed) */}
-                {isSelfAssessed && (
-                  <div className="space-y-3">
-                    <label htmlFor={productiveInputId} className="block text-sm font-semibold text-ink">
-                      {t('lesson.selfAssessedInputLabel')}
-                    </label>
-                    <textarea
-                      ref={productiveInputRef}
-                      id={productiveInputId}
-                      rows={4}
-                      value={textAnswer}
-                      onChange={(e) => {
-                        setTextAnswer(e.target.value);
-                        setLocalInputError(null);
-                      }}
-                      placeholder={t('lesson.selfAssessedPlaceholder')}
-                      disabled={isEvaluatingAnswer || (hasSubmittedCurrent && lastAnswerResult?.isCorrect === true)}
-                      className="form-input w-full px-4 py-3"
-                    />
-                    {localInputError && (
-                      <p
-                        role="alert"
-                        className="rounded-xl border border-coral/30 bg-coral/10 px-3 py-2 text-xs font-semibold text-ink"
-                      >
-                        {localInputError}
-                      </p>
-                    )}
-                  </div>
-                )}
+                {isSelfAssessed && (() => {
+                  const liveWordCount = countWords(textAnswer);
+                  const minWordsReq = interactiveQ.minWords ?? 0;
+                  const meetsMinWords = minWordsReq === 0 || liveWordCount >= minWordsReq;
+                  return (
+                    <div className="space-y-3">
+                      <div className="flex flex-wrap items-center justify-between gap-2">
+                        <label htmlFor={productiveInputId} className="block text-sm font-semibold text-ink">
+                          {t('lesson.selfAssessedInputLabel')}
+                        </label>
+                        <div className="flex flex-wrap items-center gap-2 text-xs">
+                          <span
+                            data-testid="self-assessed-word-count"
+                            className={`rounded-full border px-2.5 py-0.5 font-mono font-bold ${
+                              minWordsReq > 0
+                                ? meetsMinWords
+                                  ? 'border-emerald-500/40 bg-emerald-500/12 text-emerald-800 dark:text-emerald-200'
+                                  : 'border-amber-500/40 bg-amber-500/12 text-amber-800 dark:text-amber-200'
+                                : 'border-hairline bg-canvas text-slatefine'
+                            }`}
+                          >
+                            {language === 'ru' ? `${liveWordCount} слов` : `${liveWordCount} so‘z`}
+                            {minWordsReq > 0
+                              ? (language === 'ru' ? ` · мин. ${minWordsReq}` : ` · kamida ${minWordsReq} so‘z`)
+                              : ''}
+                          </span>
+                        </div>
+                      </div>
+                      <textarea
+                        ref={productiveInputRef}
+                        id={productiveInputId}
+                        rows={minWordsReq >= 125 ? 8 : 4}
+                        value={textAnswer}
+                        onChange={(e) => {
+                          setTextAnswer(e.target.value);
+                          setLocalInputError(null);
+                        }}
+                        placeholder={t('lesson.selfAssessedPlaceholder')}
+                        disabled={isEvaluatingAnswer || (hasSubmittedCurrent && lastAnswerResult?.isCorrect === true)}
+                        className="form-input w-full px-4 py-3"
+                      />
+                      {localInputError && (
+                        <p
+                          role="alert"
+                          className="rounded-xl border border-coral/30 bg-coral/10 px-3 py-2 text-xs font-semibold text-ink"
+                        >
+                          {localInputError}
+                        </p>
+                      )}
+                    </div>
+                  );
+                })()}
 
                 {/* Mode 7, 8, 9: multiple_choice, error_correction, conversation_completion */}
                 {isChoiceQuestion && (
@@ -1220,13 +1291,17 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                                   <input
                                     type="checkbox"
                                     checked={checked}
-                                    onChange={() =>
-                                      setCheckedRubricIds((prev) =>
-                                        prev.includes(criterion.id)
-                                          ? prev.filter((id) => id !== criterion.id)
-                                          : [...prev, criterion.id]
-                                      )
-                                    }
+                                    onChange={() => {
+                                      const nextIds = checkedRubricIds.includes(criterion.id)
+                                        ? checkedRubricIds.filter((id) => id !== criterion.id)
+                                        : [...checkedRubricIds, criterion.id];
+                                      setCheckedRubricIds(nextIds);
+                                      updateSelfAssessmentRubric(
+                                        interactiveQ.id,
+                                        nextIds,
+                                        interactiveQ.rubricCriteria?.length ?? 0,
+                                      );
+                                    }}
                                     className="size-4 accent-brand"
                                   />
                                   <span>{label}</span>
@@ -1427,7 +1502,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
               </div>
             )}
 
-            {/* Turkish CEFR / TYS Readiness Breakdown (Level Exit & TYS Mock) */}
+            {/* Turkish Assessment Summary: TYS Mock gets strict 4-section TYSResult; CEFR Level Exits get CEFR summary (never TYS band) */}
             {!interactiveQ && isFinalStep && currentLesson.courseId === 'course_turkish_01' && (() => {
               const quizItems = currentLesson.steps.flatMap((step) =>
                 step.interactiveQuestion
@@ -1437,9 +1512,75 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                     }]
                   : [],
               );
+              if (currentLesson.id === 'lesson_tr_tys_99') {
+                const readingItems = quizItems.filter((item) => item.question.skillDomain === 'reading');
+                const listeningItems = quizItems.filter((item) => item.question.skillDomain === 'listening');
+                const writingItems = quizItems.filter((item) => item.question.skillDomain === 'writing');
+                const speakingItems = quizItems.filter((item) => item.question.skillDomain === 'speaking');
+
+                const readingScore = scoreObjectiveSection(
+                  readingItems.filter((i) => i.passed).length,
+                  readingItems.length || 40,
+                );
+                const listeningScore = scoreObjectiveSection(
+                  listeningItems.filter((i) => i.passed).length,
+                  listeningItems.length || 30,
+                );
+                const writingScore = writingItems.reduce((sum, item, idx) => {
+                  const q = item.question;
+                  const snap = selfAssessmentByQuestionId[q.id];
+                  const maxPoints =
+                    q.points ??
+                    (idx === 0
+                      ? TYS_INTERNAL_TASK_POINTS.writingTask1
+                      : TYS_INTERNAL_TASK_POINTS.writingTask2);
+                  const minWords = q.minWords ?? (idx === 0 ? 125 : 200);
+                  return (
+                    sum +
+                    scoreSelfAssessedTask({
+                      points: maxPoints,
+                      words: snap?.words ?? 0,
+                      minWords,
+                      checked: snap?.checked ?? 0,
+                      totalCriteria: snap?.total || q.rubricCriteria?.length || 1,
+                    })
+                  );
+                }, 0);
+                const speakingScore = speakingItems.reduce((sum, item, idx) => {
+                  const q = item.question;
+                  const snap = selfAssessmentByQuestionId[q.id];
+                  const maxPoints =
+                    q.points ??
+                    (idx === 0
+                      ? TYS_INTERNAL_TASK_POINTS.speakingIndependent
+                      : TYS_INTERNAL_TASK_POINTS.speakingInteractiveEach);
+                  return (
+                    sum +
+                    scoreSelfAssessedTask({
+                      points: maxPoints,
+                      words: snap?.words ?? 0,
+                      minWords: q.minWords ?? 1,
+                      checked: snap?.checked ?? 0,
+                      totalCriteria: snap?.total || q.rubricCriteria?.length || 1,
+                    })
+                  );
+                }, 0);
+
+                const tysResult = computeTysResult({
+                  reading: readingScore,
+                  listening: listeningScore,
+                  writing: writingScore,
+                  speaking: speakingScore,
+                });
+                return <TurkishTysReadinessCard result={tysResult} language={language} />;
+              }
+
+              if (!currentLesson.id.endsWith('_99')) {
+                return null;
+              }
+
               const total = quizItems.length;
               const passed = quizItems.filter((item) => item.passed).length;
-              const pct = total > 0 ? Math.round((passed / total) * 100) : 0;
               const map = new Map<string, { domain: string; passed: number; total: number }>();
               for (const item of quizItems) {
                 const domain = item.question.skillDomain ?? 'grammar';
@@ -1449,8 +1590,8 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                 map.set(domain, row);
               }
               return (
-                <TurkishTysReadinessCard
-                  scorePct={pct}
+                <TurkishLevelExitSummary
+                  cefrLevel={currentLesson.cefrLevel ?? 'A1'}
                   correctCount={passed}
                   totalCount={total}
                   domainStats={Array.from(map.values())}

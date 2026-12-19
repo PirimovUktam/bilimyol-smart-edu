@@ -2,9 +2,9 @@
   "moduleId": "tr_a1",
   "cefrLevel": "A1",
   "order": 1,
-  "title": "A1 · Ilk Qadamlar va Jonli Salomlaşuv",
+  "title": "A1 · Ilk Qadamlar va Jonli Salomlashuv",
   "titleRu": "A1 · Первые шаги и живое приветствие",
-  "description": "Turk alifbosi, talaffuz, salomlaşuv, sonlar, oila, şimdiki zaman va kundalik dialoglarni 0 dan özlaştiring.",
+  "description": "Turk alifbosi, talaffuz, salomlashuv, sonlar, oila, şimdiki zaman va kundalik dialoglar asoslarini 0 dan o‘rganing.",
   "descriptionRu": "Турецкий алфавит, произношение, приветствия, числа, семья, настоящее время и повседневные диалоги с нуля.",
   "videoAssetId": "video_tr_a1",
   "provenance": [
@@ -18,11 +18,11 @@
       "cefrLevel": "A1",
       "estimatedMinutes": 10,
       "episodeTitle": "1-qism · Istanbul paromida ilk tanishuv",
-      "title": "Turk alifbosi, talaffuz va salomlaşiş",
+      "title": "Turk alifbosi, talaffuz va salomlashish",
       "titleRu": "Турецкий алфавит, произношение и приветствия",
-      "summary": "29 harfli turk alifbosi (ç, ğ, ı, İ, ö, ş, ü), tabiiy salomlaşiş iboralari va ilk jonli dialog.",
+      "summary": "29 harfli turk alifbosi (ç, ğ, ı, İ, ö, ş, ü), tabiiy salomlashish iboralari va ilk jonli dialog.",
       "summaryRu": "29 букв турецкого алфавита (ç, ğ, ı, İ, ö, ş, ü), живые приветствия и первый диалог.",
-      "canDoUz": "Turk alifbosidagi maxsus harflarni töğri talaffuz qila olaman va odamlar bilan rasmiy hamda samimiy salomlaşa olaman.",
+      "canDoUz": "Turk alifbosidagi maxsus harflarni to‘g‘ri talaffuz qila olaman va odamlar bilan rasmiy hamda samimiy salomlasha olaman.",
       "canDoRu": "Могу правильно произносить особые буквы турецкого алфавита и приветствовать собеседников формально и неформально.",
       "sceneVisualId": "scene_istanbul_ferry",
       "sceneVisualAltUz": "Istanbul Bosfor paromida quyoshli tong va ikki suhbatdoshning salomlashish sahnasi.",
@@ -42,8 +42,8 @@
           "kind": "hook",
           "badgeUz": "29 harf · Tez start",
           "badgeRu": "29 букв · Быстрый старт",
-          "title": "Turk alifbosidagi 6 ta kalit harf",
-          "titleRu": "6 ключевых букв турецкого алфавита",
+          "title": "Turk alifbosidagi 7 ta kalit harf",
+          "titleRu": "7 ключевых букв турецкого алфавита",
           "turkishText": "Ç ç · Ğ ğ · I ı / İ i · Ö ö · Ş ş · Ü ü",
           "pronunciation": "c = [j], ç = [ch], ş = [sh], ı = orqa qisqa [ı]",
           "uzExplanation": "Turk alifbosida 8 ta unli (a, e, ı, i, o, ö, u, ü) va 21 ta undosh bor. «c» harfi o‘zbekcha «j» (can = jon), «ğ» (yumuşak g) esa oldingi unlini cho‘zadi (dağ ≈ daa).",
@@ -51,7 +51,7 @@
         },
         {
           "kind": "vocab",
-          "badgeUz": "Kundalik salomlaşuv",
+          "badgeUz": "Kundalik salomlashuv",
           "badgeRu": "Повседневные приветствия",
           "title": "Kun vaqtiga qarab tabiiy salomlar",
           "titleRu": "Приветствия по времени суток",
@@ -66,10 +66,10 @@
           "badgeRu": "Правило за 15 секунд",
           "title": "Nuqtali İ va nuqtasiz I farqi",
           "titleRu": "Различие İ (с точкой) и I (без точки)",
-          "turkishText": "İstanbul → istanbul  |  Işık → ışık",
+          "turkishText": "İsim → isim  |  Işık → ışık",
           "pronunciation": "i/İ = ingichka [i] · ı/I = yo‘g‘on [ı]",
-          "uzExplanation": "Turk tilida «İ» ning kichigi «i», «I» ning kichigi esa nuqtasiz «ı»! Ularni almashtirish so‘z ma’nosini o‘zgartiradi: «sık» (tez-tez/tor) vs «sik» (qo‘pol!).",
-          "ruExplanation": "В турецком İ/i и I/ı — две разные буквы! Путаница меняет смысл слова, поэтому точка над İ обязательна даже в заглавной форме."
+          "uzExplanation": "Turk tilida «İ» ning kichigi «i», «I» ning kichigi esa nuqtasiz «ı»! Ularni almashtirish so‘z ma’nosini butunlay o‘zgartiradi: «kır» (dala / kulrang) vs «kir» (ifloslik), «ılık» (iliq) vs «ilik» (tugma izi / ilik).",
+          "ruExplanation": "В турецком İ/i и I/ı — две разные буквы! Путаница меняет смысл слова («kır» — поле/серый vs «kir» — грязь, «ılık» — тёплый vs «ilik» — петля/костный мозг), поэтому точка над İ обязательна даже в заглавной форме."
         },
         {
           "kind": "uzbek_contrast",
@@ -88,16 +88,16 @@
           "badgeRu": "Ложный друг · Внимание!",
           "title": "düşünmek ≠ tushunmoq!",
           "titleRu": "düşünmek — это НЕ «понимать»!",
-          "turkishText": "anlamak (tushunmoq)  ≠  düşünmek (o‘ylamoq)",
+          "turkishText": "anlamak ≠ düşünmek",
           "pronunciation": "[an-la-MAK ≠ dü-şün-MEK]",
           "uzExplanation": "O‘zbekcha «tushunmoq» so‘zi turkcha «düşünmek» ga juda o‘xshaydi, lekin «düşünmek» — O‘YLAMOQ degani! «Tushundim» deyish uchun «Anladım» ishlating.",
           "ruExplanation": "Узбекское «tushunmoq» созвучно с турецким «düşünmek», но «düşünmek» значит «думать». «Понять» по-турецки — «anlamak» (Anladım = Я понял).",
           "wrongUzbekTransfer": "Hocam, ben sizi düşündüm. (❌ Ustoz, men sizni o‘yladim)",
-          "naturalTurkish": "Hocam, sizi anladım! (✅ Ustoz, sizni tushundim!)"
+          "naturalTurkish": "Hocam, sizi anladım!"
         }
       ],
       "grammarLab": {
-        "title": "İlk qöşimça zanjiri: hurmat va salomlaşuv",
+        "title": "Ilk qo‘shimcha zanjiri: hurmat va salomlashuv",
         "titleRu": "Первая цепочка аффиксов: вежливость и обращение",
         "root": "nasıl",
         "rootMeaningUz": "qanday / qalay",
@@ -119,7 +119,7 @@
         "scenario": "Istanbul paromida yangi tanishuv",
         "scenarioRu": "Первое знакомство на пароме в Стамбуле",
         "targetPhrase": "Merhaba! Hoş bulduk. Benim adım Sardor, memnun oldum.",
-        "pronunciationGuide": "[mer-ha-BA · hoş bul-DUK · be-nim a-DIM sar-DOR · mem-NUN ol-DUM]",
+        "pronunciationGuide": "[MER-ha-ba · hoş bul-DUK · be-nim a-DIM sar-DOR · mem-NUN ol-DUM]",
         "meaningUz": "Salom! Xush ko‘rdik. Mening ismim Sardor, tanishganimdan xursandman.",
         "meaningRu": "Здравствуйте! Рад встрече. Меня зовут Сардор, приятно познакомиться.",
         "roleplayPromptTr": "Merhaba, hoş geldiniz! Nasılsınız?",
@@ -170,7 +170,7 @@
           "text": "«Hoş geldiniz!» degan mezbonga tabiiy turkcha javobni yozing:",
           "textRu": "Напишите естественный турецкий ответ на «Hoş geldiniz!»:",
           "blankTemplate": "— Hoş geldiniz!\n— ___!",
-          "acceptedAnswers": ["Hoş bulduk", "hoş bulduk", "Hoş bulduk teşekkür ederim", "Hoş bulduk, teşekkür ederim"],
+          "acceptedAnswers": ["Hoş bulduk", "hoş bulduk", "Hoş bulduk!", "Hoş bulduk teşekkür ederim", "Hoş bulduk, teşekkür ederim", "Hoş bulduk, sağ olun"],
           "explanation": "«Hoş geldiniz» ga juft javob — «Hoş bulduk» (xush ko‘rdik / xush topdik).",
           "explanationRu": "Парный ответ на «Hoş geldiniz» — «Hoş bulduk».",
           "wrongFeedback": "«Hoş geldiniz» ga turk tilida «Hoş bulduk» deb javob beriladi.",
@@ -199,7 +199,7 @@
         }
       },
       "flashcards": [
-        { "id": "fc_tr_a1_01_1", "front": "Merhaba", "ipa": "[mer-ha-BA]", "partOfSpeech": "ünlem", "backUz": "Salom / Assalomu alaykum", "backRu": "Здравствуйте / Привет", "example": "Merhaba, ben Sardor. Nasılsınız?", "exampleUz": "Salom, men Sardorman. Qalaysiz?", "exampleRu": "Здравствуйте, я Сардор. Как вы?" },
+        { "id": "fc_tr_a1_01_1", "front": "Merhaba", "ipa": "[MER-ha-ba]", "partOfSpeech": "ünlem", "backUz": "Salom / Assalomu alaykum", "backRu": "Здравствуйте / Привет", "example": "Merhaba, ben Sardor. Nasılsınız?", "exampleUz": "Salom, men Sardorman. Qalaysiz?", "exampleRu": "Здравствуйте, я Сардор. Как вы?" },
         { "id": "fc_tr_a1_01_2", "front": "Hoş bulduk", "ipa": "[hoş bul-DUK]", "partOfSpeech": "kalıp ifade", "backUz": "Xush ko‘rdik (Hoş geldiniz javobi)", "backRu": "Рад(ы) встрече (ответ на Hoş geldiniz)", "example": "Hoş geldiniz! — Hoş bulduk, teşekkür ederim.", "exampleUz": "Xush kelibsiz! — Xush ko‘rdik, rahmat.", "exampleRu": "Добро пожаловать! — Рад встрече, спасибо." },
         { "id": "fc_tr_a1_01_3", "front": "Memnun oldum", "ipa": "[mem-NUN ol-DUM]", "partOfSpeech": "kalıp ifade", "backUz": "Tanishganimdan xursandman", "backRu": "Приятно познакомиться", "example": "Tanıştığımıza çok memnun oldum.", "exampleUz": "Tanishganimizdan juda xursandman.", "exampleRu": "Очень приятно с вами познакомиться." },
         { "id": "fc_tr_a1_01_4", "front": "Anlamak", "ipa": "[an-la-MAK]", "partOfSpeech": "fiil", "backUz": "Tushunmoq (≠ düşünmek: o‘ylamoq)", "backRu": "Понимать (≠ düşünmek: думать)", "example": "Evet, şimdi çok iyi anladım!", "exampleUz": "Ha, endi juda yaxshi tushundim!", "exampleRu": "Да, теперь я очень хорошо понял!" }
@@ -229,16 +229,16 @@
           "skillDomain": "grammar",
           "questionType": "multiple_choice",
           "difficulty": "easy",
-          "text": "Qaysi so‘zda turkcha «İ» va «ı» harflari to‘g‘ri yozilgan?",
-          "textRu": "В каком слове турецкие буквы İ и ı написаны верно?",
+          "text": "Qaysi juftlikda turkcha «İ» va «ı» harflari to‘g‘ri yozilgan?",
+          "textRu": "В какой паре слов турецкие буквы İ и ı написаны верно?",
           "options": ["İstanbul ve sıcak", "Istanbul ve sicak", "İstânbul ve sıkak", "Istanbül ve şıcak"],
           "correctIndex": 0,
           "explanation": "«İstanbul» nuqtali bosh «İ» bilan, «sıcak» (issiq) esa nuqtasiz «ı» bilan yoziladi.",
-          "explanationRu": "«İstanbul» пишется с заглавной İ (с точкой), «sıcak» — с безударной ı (без точки).",
+          "explanationRu": "«İstanbul» пишется с заглавной İ (с точкой), а «sıcak» — с твёрдой ı (без точки).",
           "explanations": [
             "To‘g‘ri! Ikkala so‘z ham turk imlosiga to‘liq mos.",
             "«Istanbul» da bosh İ nuqtasi va «sıcak» da ı harfi xato.",
-            "«sıkak» noto‘g‘ri shakl.",
+            "«İstânbul» da ortiqcha «â» belgisi bor va «sıkak» noto‘g‘ri shakl.",
             "«Istanbül» va «şıcak» imlo xatosi."
           ]
         },
@@ -270,7 +270,7 @@
         "textRu": "Закрепление: как произносится буква «ğ» в выражении «Sağ olun»?",
         "options": ["Alohida undosh kabi emas, oldingi «a» unlisini cho‘zadi (saa olun)", "Qattiq o‘zbekcha «g‘» kabi qisqa aytiladi", "«k» harfi kabi o‘qiladi", "«y» ga aylanib «say» bo‘ladi"],
         "correctIndex": 0,
-        "explanation": "Turk tilida «yumuşak g» (ğ) qalin unlidan keyin unlini cho‘zadi va tomog‘dan qattiq chiqmaydi.",
+        "explanation": "Turk tilida «yumuşak g» (ğ) qalin unlidan keyin unlini cho‘zadi va tomoqdan qattiq chiqmaydi.",
         "explanationRu": "В турецком «ğ» после твёрдой гласной удлиняет её, не произносясь как твёрдый согласный.",
         "explanations": [
           "To‘g‘ri! «sağ olun» yumshoq cho‘ziq [saa olun] tarzida eshitiladi.",
@@ -295,7 +295,7 @@
       "episodeTitle": "2-qism · Universitet hovlisida o‘zini tanishtirish",
       "title": "O‘zini tanishtirish, mamlakatlar va 2-yo‘nalishli Ünlü Uyumu",
       "titleRu": "Представление себя, страны и 2-сторонняя гармония гласных",
-      "summary": "«Nerelisiniz?», olmosh qo‘shimchalari (-ım/-sın/-ız) va ko‘plik qo‘shimchasi (-lar/-ler) orqali unlilar uyg‘unligini egallash.",
+      "summary": "«Nerelisiniz?», shaxs-kesimlik qo‘shimchalari (-ım/-sın/-ız) va ko‘plik qo‘shimchasi (-lar/-ler) orqali unlilar uyg‘unligini egallash.",
       "summaryRu": "«Nerelisiniz?», личные аффиксы сказуемости и аффикс множественного числа (-lar/-ler) с гармонией гласных.",
       "canDoUz": "O‘zimning ismim, qayerdan ekanim va kasbimni aytib, so‘zlarga -lar/-ler qo‘shimchasini xatosiz ulay olaman.",
       "canDoRu": "Могу рассказать о своём имени, стране и профессии и безошибочно присоединять аффиксы -lar/-ler.",
@@ -329,9 +329,9 @@
           "badgeRu": "Страны и национальность",
           "title": "Qayerliksiz? (-lı / -li / -lu / -lü)",
           "titleRu": "Откуда вы? (-lı / -li / -lu / -lü)",
-          "turkishText": "Özbekistanlıyım · Türkiyeliyim · Taşkentliyim",
-          "pronunciation": "[öz-be-kis-tan-lı-YIM · taş-kent-li-YİM]",
-          "uzExplanation": "Shahar yoki mamlakat nomiga 4-yo‘nalishli «-lı/-li/-lu/-lü» qo‘shilib kelib chiqish yasaladi, unlidan keyin esa «y» bog‘lovchi harfi tushadi: Özbekistan + lı + y + ım.",
+          "turkishText": "Özbekistanlıyım · İstanbulluyum · Taşkentliyim",
+          "pronunciation": "[öz-be-kis-tan-LI-yım · is-tan-bul-LU-yum · taş-kent-Lİ-yim]",
+          "uzExplanation": "Shahar yoki mamlakat nomiga 4-yo‘nalishli «-lı/-li/-lu/-lü» qo‘shilib kelib chiqish yasaladi, unlidan keyin esa «y» bog‘lovchi undoshi qo‘shiladi: Özbekistan + lı + y + ım.",
           "ruExplanation": "К названию страны/города добавляется «-lı/-li/-lu/-lü», а перед личным аффиксом после гласной вставляется соединительная «y»."
         },
         {
@@ -344,7 +344,7 @@
           "uzExplanation": "O‘zbek tilida ham «uchta kitob» deymiz, lekin ba’zan «ko‘p do‘stlar» deb qo‘yamiz. Turk tilida son yoki «çok / birkaç» dan keyin ot HAMISHA birlikda qoladi: «birkaç arkadaş», «iki ders».",
           "ruExplanation": "После числительных и слов «çok / birkaç» существительное в турецком всегда стоит в единственном числе: «iki ders», «üç kitap».",
           "wrongUzbekTransfer": "Sınıfta beş öğrenciler var. (❌)",
-          "naturalTurkish": "Sınıfta beş öğrenci var. (✅)"
+          "naturalTurkish": "Sınıfta beş öğrenci var."
         },
         {
           "kind": "false_friend",
@@ -352,21 +352,21 @@
           "badgeRu": "Ложный друг",
           "title": "hazır ≠ hozir (şimdi)!",
           "titleRu": "hazır — это «готов», а НЕ «сейчас»!",
-          "turkishText": "şimdi (hozir)  ≠  hazır (tayyor)",
-          "pronunciation": "[şim-Dİ ≠ ha-ZIR]",
+          "turkishText": "şimdi ≠ hazır",
+          "pronunciation": "[ŞİM-di ≠ ha-ZIR]",
           "uzExplanation": "O‘zbekcha «Hozir kelaman» ni turkchaga «Hazır geliyorum» deb tarjima qilish eng mashhur xato! «Hazır» = tayyor («Kahvaltı hazır»), «hozir» esa = «şimdi»!",
           "ruExplanation": "«Hazır» по-турецки означает «готов», а «сейчас» — это «şimdi».",
           "wrongUzbekTransfer": "Hazır sınıftayım. (❌ Tayyor sinfdaman)",
-          "naturalTurkish": "Şimdi sınıftayım. (✅ Hozir sinfdaman)"
+          "naturalTurkish": "Şimdi sınıftayım."
         },
         {
           "kind": "native_tip",
-          "badgeUz": "İstisno so‘zlar",
+          "badgeUz": "Istisno so‘zlar",
           "badgeRu": "Исключения",
           "title": "O‘zlashma so‘zlardagi 4 ta mashhur istisno",
           "titleRu": "4 частых исключения в заимствованиях",
           "turkishText": "saatler · hayaller · kalpler · harfler",
-          "uzExplanation": "«saat, hayal, kalp, harf» so‘zlari arabchadan o‘zlashgan yumshoq «l/t» bilan tugagani uchun «-lar» emas, «-ler» oladi: saatler, kalpler!",
+          "uzExplanation": "«saat, hayal, kalp, harf» kabi arabchadan o‘zlashgan ayrim so‘zlarning oxirgi bo‘g‘ini yumshoq talaffuz qilingani uchun «-lar» emas, «-ler» oladi: saatler, kalpler!",
           "ruExplanation": "Слова «saat, hayal, kalp, harf» — частые исключения: они принимают мягкий аффикс «-ler» (saatler, kalpler)."
         }
       ],
@@ -382,7 +382,7 @@
           { "suffix": "-imiz", "surfaceForm": "evlerimiz", "triggerVowel": "e (ince, düz)", "ruleNoteUz": "1-shaxs ko‘plik egalik qo‘shimchasi (bizning).", "ruleNoteRu": "Аффикс принадлежности 1-го лица мн. ч. (наш).", "meaningUz": "uylarimiz", "meaningRu": "наши дома" },
           { "suffix": "-den", "surfaceForm": "evlerimizden", "triggerVowel": "i (ince)", "ruleNoteUz": "Chiqish kelishigi ingichka unlidan keyin «-den» shaklida ulanadi.", "ruleNoteRu": "Исходный падеж после мягкой гласной — «-den».", "meaningUz": "uylarimizdan", "meaningRu": "из наших домов" }
         ],
-        "challengePromptUz": "«ö» va «e» ingichka unlilariga qarab «öğrenci» (talaba) so‘zining ko‘plik shaklini tanlang:",
+        "challengePromptUz": "Oxirgi ingichka «i» unlisiga qarab «öğrenci» (talaba) so‘zining ko‘plik shaklini tanlang:",
         "challengePromptRu": "Выберите верную форму множественного числа для «öğrenci» (студент):",
         "challengeStem": "öğrenci + ???",
         "challengeOptions": ["öğrenciler", "öğrencilar", "öğrencilör", "öğrencilır"],
@@ -394,7 +394,7 @@
         "scenario": "O‘zini guruhda tanishtirish",
         "scenarioRu": "Представление себя в учебной группе",
         "targetPhrase": "Ben Özbekistanlıyım, şimdi İstanbul'da öğrenciyim.",
-        "pronunciationGuide": "[ben öz-be-kis-tan-lı-YIM · şim-Dİ is-tan-bul-DA öğ-ren-ci-YİM]",
+        "pronunciationGuide": "[ben öz-be-kis-tan-LI-yım · ŞİM-di is-TAN-bul-da öğ-ren-Cİ-yim]",
         "meaningUz": "Men o‘zbekistonlikman, hozir Istanbulda talabaman.",
         "meaningRu": "Я из Узбекистана, сейчас я студент в Стамбуле.",
         "roleplayPromptTr": "Merhaba! Siz nerelisiniz ve ne iş yapıyorsunuz?",
@@ -474,9 +474,9 @@
         }
       },
       "flashcards": [
-        { "id": "fc_tr_a1_02_1", "front": "Nerelisiniz?", "ipa": "[ne-re-li-si-NİZ]", "partOfSpeech": "soru", "backUz": "Qayerliksiz?", "backRu": "Откуда вы?", "example": "Siz nerelisiniz? — Özbekistanlıyım.", "exampleUz": "Siz qayerliksiz? — O‘zbekistonlikman.", "exampleRu": "Откуда вы? — Я из Узбекистана." },
+        { "id": "fc_tr_a1_02_1", "front": "Nerelisiniz?", "ipa": "[NE-re-li-si-niz]", "partOfSpeech": "soru", "backUz": "Qayerliksiz?", "backRu": "Откуда вы?", "example": "Siz nerelisiniz? — Özbekistanlıyım.", "exampleUz": "Siz qayerliksiz? — O‘zbekistonlikman.", "exampleRu": "Откуда вы? — Я из Узбекистана." },
         { "id": "fc_tr_a1_02_2", "front": "Öğrenci", "ipa": "[öğ-ren-Cİ]", "partOfSpeech": "isim", "backUz": "Talaba / O‘quvchi", "backRu": "Студент / Ученик", "example": "Ben üniversitede öğrenciyim.", "exampleUz": "Men universitetda talabaman.", "exampleRu": "Я студент в университете." },
-        { "id": "fc_tr_a1_02_3", "front": "Şimdi", "ipa": "[şim-Dİ]", "partOfSpeech": "zarf", "backUz": "Hozir (≠ hazır: tayyor)", "backRu": "Сейчас (≠ hazır: готов)", "example": "Şimdi Türkçe dersi başlıyor.", "exampleUz": "Hozir turk tili darsi boshlanmoqda.", "exampleRu": "Сейчас начинается урок турецкого." },
+        { "id": "fc_tr_a1_02_3", "front": "Şimdi", "ipa": "[ŞİM-di]", "partOfSpeech": "zarf", "backUz": "Hozir (≠ hazır: tayyor)", "backRu": "Сейчас (≠ hazır: готов)", "example": "Şimdi Türkçe dersi başlıyor.", "exampleUz": "Hozir turk tili darsi boshlanmoqda.", "exampleRu": "Сейчас начинается урок турецкого." },
         { "id": "fc_tr_a1_02_4", "front": "Saatler", "ipa": "[sa-at-LER]", "partOfSpeech": "isim (istisna)", "backUz": "Soatlar (-ler istisnosi)", "backRu": "Часы (исключение с -ler)", "example": "Duvar saatleri çok şık.", "exampleUz": "Devor soatlari juda chiroyli.", "exampleRu": "Настенные часы очень стильные." }
       ],
       "masteryQuestions": [
@@ -567,12 +567,12 @@
       "skillDomain": "listening",
       "cefrLevel": "A1",
       "estimatedMinutes": 11,
-      "episodeTitle": "3-qism · Misir bozorida xarid va soat so‘rash",
+      "episodeTitle": "3-qism · Misr bozorida xarid va soat so‘rash",
       "title": "Sonlar, vaqt, hafta kunlari va narx so‘rash",
       "titleRu": "Числа, время, дни недели и покупки на рынке",
       "summary": "0 dan 1000 gacha sonlar, «Saat kaç?», hafta kunlari va do‘konda narx so‘rash («Kaç lira?») dialoglari.",
       "summaryRu": "Числа от 0 до 1000, время («Saat kaç?»), дни недели и диалоги о ценах («Kaç lira?»).",
-      "canDoUz": "Turk tilida soat nechiligini, hafta kunlarini va do‘konda mahsulot narxini tushunib ayta olaman.",
+      "canDoUz": "Turk tilida soat nechaligini, hafta kunlarini va do‘konda mahsulot narxini tushunib ayta olaman.",
       "canDoRu": "Могу понимать и называть время, дни недели и цены при покупках.",
       "sceneVisualId": "scene_bazaar_market",
       "sceneVisualAltUz": "Istanbul bozorida ziravorlar va yangi mevalar rastasi oldida xarid sahnasi.",
@@ -581,7 +581,7 @@
       "hookRu": "На стамбульском рынке продавец быстро отвечает: «Yüz elli lira!». Научимся мгновенно схватывать числа, цены и время на слух!",
       "dialogueAudioId": "audio_tr_a1_03",
       "dialogueLines": [
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Kolay gelsin! Şu elmaların kilosu kaç lira?", "uz": "Hormanang! Anavi olmalarning kilosi necha lira?", "ru": "Лёгкой работы! Сколько стоит килограмм вон тех яблок?" },
+        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Kolay gelsin! Şu elmaların kilosu kaç lira?", "uz": "Hormang! Anavi olmalarning kilosi necha lira?", "ru": "Лёгкой работы! Сколько стоит килограмм вон тех яблок?" },
         { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Hoş geldiniz! Kilosu kırk beş lira. Çok taze.", "uz": "Xush kelibsiz! Kilosi qirq besh lira. Juda yangi.", "ru": "Добро пожаловать! Килограмм 45 лир. Очень свежие." },
         { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Harika, iki kilo elma alayım. Bir de saat kaç acaba?", "uz": "Ajoyib, ikki kilo olma olay. Yana soat necha bo‘ldi ekan?", "ru": "Отлично, возьму два килограмма яблок. И сколько сейчас времени?" },
         { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Saat dört buçuk. Toplam doksan lira, buyurun.", "uz": "Soat to‘rt yarim. Jami to‘qson lira, marhamat.", "ru": "Половина пятого (4:30). Всего 90 лир, пожалуйста." }
@@ -604,7 +604,7 @@
           "badgeRu": "Как назвать время",
           "title": "Aniq soat, yarim (buçuk) va chorak (çeyrek)",
           "titleRu": "Точный час, половина и четверть",
-          "turkishText": "Saat beş (5:00) · Saat beş buçuk (5:30) · Saat beşi çeyrek geçiyor (5:15)",
+          "turkishText": "Saat beş (05.00) · Saat beş buçuk (05.30) · Saat beşi çeyrek geçiyor (05.15)",
           "pronunciation": "[bu-ÇUK = yarim · çey-REK = 15 daqiqa]",
           "uzExplanation": "«Yarim» = «buçuk» (soat 4:30 = dört buçuk). «O‘tdi» = «geçiyor» (beşi on geçiyor = 5:10), «kam» = «var» (altıya çeyrek var = 5:45).",
           "ruExplanation": "«buçuk» — половина (4:30 = dört buçuk), «geçiyor» — после часа (5:15 = beşi çeyrek geçiyor), «var» — до часа (5:45 = altıya çeyrek var)."
@@ -629,7 +629,7 @@
           "uzExplanation": "O‘zbek tilida ikkalasiga ham «yarim» deymiz. Turk tilida 0,5 ga «yarım» (yarım saat), butun sondan keyin esa «buçuk» (iki buçuk saat = 2,5 soat) ishlatiladi!",
           "ruExplanation": "«yarım» используется для 0,5 (yarım saat), а «buçuk» — после целого числа (iki buçuk = 2,5).",
           "wrongUzbekTransfer": "Saat dört yarım. (❌)",
-          "naturalTurkish": "Saat dört buçuk. (✅)"
+          "naturalTurkish": "Saat dört buçuk."
         },
         {
           "kind": "native_tip",
@@ -666,7 +666,7 @@
         "scenarioRu": "Покупка фруктов на рынке",
         "targetPhrase": "Kolay gelsin! Bir buçuk kilo elma kaç lira?",
         "pronunciationGuide": "[ko-LAY gel-SİN · bir bu-ÇUK ki-LO el-MA kaç li-RA]",
-        "meaningUz": "Hormanang! Bir yarim kilo olma necha lira?",
+        "meaningUz": "Hormang! Bir yarim kilo olma necha lira?",
         "meaningRu": "Лёгкой работы! Сколько стоит полтора килограмма яблок?",
         "roleplayPromptTr": "Hoş geldiniz! Ne arzu edersiniz? Portakallar çok taze!",
         "roleplayPromptUz": "Xush kelibsiz! Nima xohlaysiz? Apelsinlar juda yangi!",
@@ -687,7 +687,7 @@
       "reading": {
         "title": "Do‘kon ish vaqti lavhasi",
         "titleRu": "График работы магазина",
-        "passageTr": "Mısır Çarşısı Baharat Evi\nPazartesi – Cumartesi: 09:00 – 19:30\nPazar: Kapalı\nÖzel Türk çayı (yarım kilo): 120 TL · Lokum (bir kilo): 240 TL",
+        "passageTr": "Mısır Çarşısı Baharat Evi\nPazartesi – Cumartesi: 09.00 – 19.30\nPazar: Kapalı\nÖzel Türk çayı (yarım kilo): 120 TL · Lokum (bir kilo): 240 TL",
         "question": {
           "id": "q_tr_a1_03_read",
           "skillDomain": "reading",
@@ -716,7 +716,7 @@
           "text": "«Soat to‘rt yarim» (04:30) iborasini turkcha yozing:",
           "textRu": "Напишите по-турецки «половина пятого / 4:30»:",
           "blankTemplate": "Saat ___ ___.",
-          "acceptedAnswers": ["dört buçuk", "Saat dört buçuk"],
+          "acceptedAnswers": ["dört buçuk", "Dört buçuk", "Saat dört buçuk", "saat dört buçuk", "Saat dört buçuk."],
           "explanation": "04:30 = «Saat dört buçuk».",
           "explanationRu": "04:30 по-турецки — «Saat dört buçuk».",
           "wrongFeedback": "«4» = «dört», soatda yarim esa «buçuk» bo‘ladi.",
@@ -856,7 +856,7 @@
       "carousel": [
         {
           "kind": "vocab",
-          "badgeUz": "Oila va Uy · Vizual luğat",
+          "badgeUz": "Oila va Uy · Vizual lug‘at",
           "badgeRu": "Семья и дом",
           "title": "Oila a’zolari va xonalar",
           "titleRu": "Члены семьи и комнаты",
@@ -892,17 +892,17 @@
           "badgeRu": "Ложный друг · Важно!",
           "title": "bekâr ≠ bekor (bo‘sh)!",
           "titleRu": "bekâr — это «холост / не замужем», НЕ «свободен»!",
-          "turkishText": "bekâr (bo‘ydoq / turmush qurmagan)  ≠  boş / müsait (bo‘sh)",
+          "turkishText": "bekâr ≠ boş / müsait",
           "pronunciation": "[be-KÂR ≠ mü-sa-İT]",
           "uzExplanation": "O‘zbekcha «Bugun bekorman (bo‘shman)» ni «Bugün bekârım» desangiz, «Bugun bo‘ydoqman!» bo‘lib kulgili eshitiladi! Bo‘sh vaqt uchun «müsaitim / boşum» ishlating.",
           "ruExplanation": "«Bekâr» означает «холост / не замужем». Чтобы сказать «я сегодня свободен», используйте «müsaitim» или «boşum».",
           "wrongUzbekTransfer": "Akşam bekârım, görüşelim mi? (❌ Kechqurun bo‘ydoqman)",
-          "naturalTurkish": "Akşam müsaitim, görüşelim mi? (✅ Kechqurun bo‘shman)"
+          "naturalTurkish": "Akşam müsaitim, görüşelim mi?"
         }
       ],
       "grammarLab": {
-        "title": "FıSTıKÇı ŞaHaP + Ünlü Uyumu: mutfak → mutfaklar → mutfakta",
-        "titleRu": "Оглушение FıSTıKÇı ŞaHaP: mutfak → mutfakta",
+        "title": "FıSTıKÇı ŞaHaP + Ünlü Uyumu: mutfak → mutfakta → mutfaktan",
+        "titleRu": "Оглушение FıSTıKÇı ŞaHaP: mutfak → mutfakta → mutfaktan",
         "root": "mutfak",
         "rootMeaningUz": "oshxona",
         "rootMeaningRu": "кухня",
@@ -923,7 +923,7 @@
         "scenario": "Mehmonga uyingiz va oilangizni tanishtirish",
         "scenarioRu": "Рассказ гостю о доме и семье",
         "targetPhrase": "Mutfakta taze çay var, akşam müsaitim.",
-        "pronunciationGuide": "[mut-fak-TA ta-ZE çay VAR · ak-ŞAM mü-sa-i-TİM]",
+        "pronunciationGuide": "[mut-fak-TA ta-ZE çay VAR · ak-ŞAM mü-sa-İ-tim]",
         "meaningUz": "Oshxonada yangi choy bor, kechqurun bo‘shman.",
         "meaningRu": "На кухне есть свежий чай, вечером я свободен.",
         "roleplayPromptTr": "Ailen nerede yaşıyor? Akşam müsait misin?",
@@ -1112,7 +1112,7 @@
         { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Alo Sardor, ne yapıyorsun? Şimdi müsait misin?", "uz": "Alo Sardor, nima qilyapsan? Hozir bo‘shmisan?", "ru": "Алло, Сардор, что делаешь? Сейчас свободен?" },
         { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Selam Emel! Kütüphanede Türkçe çalışıyorum ve kahve içiyorum.", "uz": "Salom Emel! Kutubxonada turk tili o‘qiyapman (mashq qilyapman) va qahva ichyapman.", "ru": "Привет, Эмель! Занимаюсь турецким в библиотеке и пью кофе." },
         { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Ben de tramvay bekliyorum. Akşam sinemaya gidiyoruz, sen de geliyor musun?", "uz": "Men ham tramvay kutyapman. Kechqurun kinoga boryapmiz, sen ham kelasanmi?", "ru": "Я тоже жду трамвай. Вечером идём в кино, ты с нами?" },
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Tabii ki geliyorum! Saat yedide orada oluyorum.", "uz": "Albatta boraman! Soat yettida u yerda bo‘laman.", "ru": "Конечно, иду! В семь часов буду там." }
+        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Tabii ki geliyorum! Saat yedide orada olurum.", "uz": "Albatta boraman! Soat yettida u yerda bo‘laman.", "ru": "Конечно, иду! В семь часов буду там." }
       ],
       "carousel": [
         {
@@ -1141,12 +1141,12 @@
           "badgeRu": "Ложный друг · Ошибка №1",
           "title": "çalışmak ≠ işlemek!",
           "titleRu": "çalışmak — работать/учиться, а НЕ işlemek!",
-          "turkishText": "çalışmak (ishlamoq / dars tayyorlamoq)  ≠  işlemek (qayta ishlamoq / jinoyat qilmoq)",
+          "turkishText": "çalışmak ≠ işlemek",
           "pronunciation": "[ça-lış-MAK]",
-          "uzExplanation": "Odamning ishxonada ishlashi ham, dars tayyorlashi ham «çalışmak»! «Bankada çalışıyorum» (Bankda ishlayman), «Türkçe çalışıyorum» (Turk tili mashq qilyapman).",
-          "ruExplanation": "Для работы и учёбы человека в турецком используется «çalışmak» (Bankada çalışıyorum, Türkçe çalışıyorum).",
+          "uzExplanation": "Odamning ishxonada ishlashi ham, dars tayyorlashi ham «çalışmak» («Bankada çalışıyorum», «Türkçe çalışıyorum»)! «İşlemek» esa qayta ishlash, jinoyat sodir etish yoki mexanizm ishlashi ma’nosida qo‘llanadi.",
+          "ruExplanation": "Для работы и учёбы человека в турецком используется «çalışmak» (Bankada çalışıyorum, Türkçe çalışıyorum), а «işlemek» означает «обрабатывать, совершать (преступление) или работать (о механизме)».",
           "wrongUzbekTransfer": "Ben büyük bir şirkette işliyorum. (❌)",
-          "naturalTurkish": "Ben büyük bir şirkette çalışıyorum. (✅)"
+          "naturalTurkish": "Ben büyük bir şirkette çalışıyorum."
         },
         {
           "kind": "uzbek_contrast",
@@ -1183,7 +1183,7 @@
         "scenario": "Do‘st bilan telefonda rejalar haqida gaplashish",
         "scenarioRu": "Телефонный разговор с другом о планах",
         "targetPhrase": "Şimdi kütüphanede Türkçe çalışıyorum, akşam geliyorum.",
-        "pronunciationGuide": "[şim-Dİ kü-tüp-ha-ne-DE türk-ÇE ça-lı-şı-YO-rum]",
+        "pronunciationGuide": "[ŞİM-di kü-tüp-ha-ne-DE TÜRK-çe ça-lı-ŞI-yo-rum]",
         "meaningUz": "Hozir kutubxonada turk tili mashq qilyapman, kechqurun boraman.",
         "meaningRu": "Сейчас занимаюсь турецким в библиотеке, вечером приду.",
         "roleplayPromptTr": "Selam! Ne yapıyorsun, neredesin?",
@@ -1195,7 +1195,7 @@
         ],
         "tipsUz": [
           "«geliyorum», «çalışıyorum» da jonli nutqda «r» biroz yumshoq eshitilsa ham, yozuvda albatta yoziladi.",
-          "«işliyorum» emas, «çalışıyorum» deying!"
+          "«işliyorum» emas, «çalışıyorum» deng!"
         ],
         "tipsRu": [
           "В разговорной речи «r» в -yorum звучит мягко, но на письме всегда сохраняется.",
@@ -1234,7 +1234,7 @@
           "text": "«Men Istanbulda ishlayapman» gapini to‘g‘ri turkcha fe’l bilan to‘ldiring:",
           "textRu": "Дополните предложение «Я работаю в Стамбуле» правильным турецким глаголом:",
           "blankTemplate": "Ben İstanbul'da ___.",
-          "acceptedAnswers": ["çalışıyorum", "Ben İstanbul'da çalışıyorum"],
+          "acceptedAnswers": ["çalışıyorum", "Çalışıyorum", "Ben İstanbul'da çalışıyorum", "Ben İstanbul'da çalışıyorum."],
           "explanation": "Odamning ishlashi = «çalışmak» → «çalışıyorum».",
           "explanationRu": "Работать = «çalışmak» → «çalışıyorum».",
           "wrongFeedback": "«işliyorum» emas! Odam ishlashi uchun «çalışıyorum» yozing.",
@@ -1374,7 +1374,7 @@
         { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Merhaba! Bir Türk kahvesi ve bir simit alabilir miyim?", "uz": "Salom! Bitta turk qahvasi va bitta simit olsam bo‘ladimi?", "ru": "Здравствуйте! Можно один турецкий кофе и один симит?" },
         { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Tabii, kahveniz şekerli mi yoksa sade mi olsun?", "uz": "Albatta, qahvangiz shakarli bo‘lsinmi yoki shakarsizmi?", "ru": "Конечно, кофе с сахаром или без сахара?" },
         { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Orta şekerli olsun lütfen. Bir de su alabilir miyim?", "uz": "O‘rtacha shakarli bo‘lsin, iltimos. Yana suv ham olsam bo‘ladimi?", "ru": "Средней сладости, пожалуйста. И можно ещё воды?" },
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Hemen getiriyorum, buyurun, afiyet olsun!", "uz": "Darhol olib kelaman, marhamat, osh bo‘lsin!", "ru": "Сейчас принесу, пожалуйста, приятного аппетита!" }
+        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Tabii, hemen getiriyorum... Buyurun, afiyet olsun!", "uz": "Albatta, darhol olib kelaman... Marhamat, osh bo‘lsin!", "ru": "Конечно, сейчас принесу... Пожалуйста, приятного аппетита!" }
       ],
       "carousel": [
         {
@@ -1394,7 +1394,7 @@
           "title": "Buyurtma va chek so‘rashning oltin iboralari",
           "titleRu": "Золотые фразы для кафе и отеля",
           "turkishText": "... alabilir miyim? · Hesap lütfen · Boş odanız var mı? · Afiyet olsun",
-          "pronunciation": "[a-la-bi-LİR mi-yim · he-SAP lüt-FEN]",
+          "pronunciation": "[a-la-bi-LİR mi-yim · he-SAP LÜT-fen]",
           "uzExplanation": "«... alabilir miyim?» — eng xushmuomala buyurtma formulasi. Ofitsiantni chaqirish uchun «Pardon / Bakar mısınız?» deyiladi. Ovqatdan so‘ng «Elinize sağlık!» (Qo‘lingiz dard ko‘rmasin!) deyiladi.",
           "ruExplanation": "«Alabilir miyim?» — вежливый заказ, «Bakar mısınız?» — позвать официанта, «Hesap lütfen» — счёт, «Elinize sağlık» — благодарность повару."
         },
@@ -1404,12 +1404,12 @@
           "badgeRu": "Ложный друг",
           "title": "merhamet ≠ marhamat (buyurun)!",
           "titleRu": "merhamet — милосердие, а «пожалуйста» — buyurun / lütfen!",
-          "turkishText": "buyurun / lütfen (marhamat / iltimos)  ≠  merhamet (rahm-shafqat)",
-          "pronunciation": "[bu-YU-run · lüt-FEN ≠ mer-ha-MET]",
+          "turkishText": "buyurun / lütfen ≠ merhamet",
+          "pronunciation": "[bu-YU-run · LÜT-fen ≠ mer-ha-MET]",
           "uzExplanation": "O‘zbekcha «Marhamat, oling!» ni turkchada «Buyurun!», iltimosda esa «Lütfen» deb ayting. «Merhamet» faqat rahm-shafqat ma’nosini bildiradi.",
           "ruExplanation": "«Buyurun» = «прошу / вот, пожалуйста», «lütfen» = «пожалуйста (просьба)». «Merhamet» означает «милосердие».",
           "wrongUzbekTransfer": "Merhamet, çayınız! (❌ Rahm-shafqat, choyingiz!)",
-          "naturalTurkish": "Buyurun, çayınız! Afiyet olsun! (✅ Marhamat, choyingiz!)"
+          "naturalTurkish": "Buyurun, çayınız! Afiyet olsun!"
         },
         {
           "kind": "uzbek_contrast",
@@ -1453,7 +1453,7 @@
         "roleplayPromptRu": "Добро пожаловать! Какой кофе желаете? Хотите что-нибудь ещё?",
         "modelReplies": [
           "Orta şekerli olsun lütfen. Bir de su alabilir miyim?",
-          "Şekersiz sade olsun, teşekkür ederim. Hesabı da alabilir miyim?"
+          "Sade olsun lütfen, teşekkür ederim. Bir de bir bardak su alabilir miyim?"
         ],
         "tipsUz": [
           "Turk qahvasi 3 xil bo‘ladi: sade (shakarsiz), orta (o‘rtacha), şekerli (shirin).",
@@ -1527,7 +1527,7 @@
       "flashcards": [
         { "id": "fc_tr_a1_06_1", "front": "Buyurun", "ipa": "[bu-YU-run]", "partOfSpeech": "kalıp ifade", "backUz": "Marhamat (≠ merhamet: rahm)", "backRu": "Пожалуйста / Прошу (≠ merhamet)", "example": "Buyurun, çayınız hazır!", "exampleUz": "Marhamat, choyingiz tayyor!", "exampleRu": "Пожалуйста, ваш чай готов!" },
         { "id": "fc_tr_a1_06_2", "front": "Afiyet olsun", "ipa": "[a-fi-YET ol-SUN]", "partOfSpeech": "kalıp ifade", "backUz": "Osh bo‘lsin / Yoqimli ishtaha", "backRu": "Приятного аппетита", "example": "Yemek çok lezzetli, afiyet olsun!", "exampleUz": "Ovqat juda mazali, yoqimli ishtaha!", "exampleRu": "Еда очень вкусная, приятного аппетита!" },
-        { "id": "fc_tr_a1_06_3", "front": "Hesap lütfen", "ipa": "[he-SAP lüt-FEN]", "partOfSpeech": "kalıp ifade", "backUz": "Hisobni keltiring, iltimos", "backRu": "Счёт, пожалуйста", "example": "Pardon, hesap lütfen.", "exampleUz": "Kechirasiz, hisobni bering, iltimos.", "exampleRu": "Извините, счёт, пожалуйста." },
+        { "id": "fc_tr_a1_06_3", "front": "Hesap lütfen", "ipa": "[he-SAP LÜT-fen]", "partOfSpeech": "kalıp ifade", "backUz": "Hisobni keltiring, iltimos", "backRu": "Счёт, пожалуйста", "example": "Pardon, hesap lütfen.", "exampleUz": "Kechirasiz, hisobni bering, iltimos.", "exampleRu": "Извините, счёт, пожалуйста." },
         { "id": "fc_tr_a1_06_4", "front": "Elinize sağlık", "ipa": "[e-li-ni-ZE saa-LIK]", "partOfSpeech": "kalıp ifade", "backUz": "Qo‘lingiz dard ko‘rmasin (ovqat uchun rahmat)", "backRu": "Спасибо за вкусную еду (букв. здоровья вашим рукам)", "example": "Çorba harikaydı, elinize sağlık!", "exampleUz": "Sho‘rva ajoyib edi, qo‘lingiz dard ko‘rmasin!", "exampleRu": "Суп был потрясающий, спасибо!" }
       ],
       "masteryQuestions": [

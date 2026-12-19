@@ -1,0 +1,358 @@
+{
+  "schemaVersion": 1,
+  "aiQaVersion": "turkish-ai-qa-2026-12-19",
+  "auditedAt": "2026-12-19",
+  "totalLessons": 43,
+  "humanApprovedCount": 0,
+  "humanPendingCount": 43,
+  "totalAiFindingsFixed": 288,
+  "placementAiFindingsFixed": 5,
+  "moduleMetaAiFindingsFixed": 14,
+  "policy": "AI QA pass is tracked separately from human expert sign-off. A lesson may only set humanReviewStatus=\"approved\" with non-empty humanReviewer and ISO humanReviewedAt.",
+  "lessons": {
+    "lesson_tr_a1_01": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 20,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_a1_02": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 14,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_a1_03": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 8,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_a1_04": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 6,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_a1_05": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 8,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_a1_06": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 9,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_a1_99": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 6,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_a2_01": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 14,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_a2_02": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 8,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_a2_03": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 12,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_a2_04": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 9,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_a2_05": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 9,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_a2_06": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 14,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_a2_99": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 8,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_b1_01": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 5,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_b1_02": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 6,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_b1_03": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 4,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_b1_04": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 7,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_b1_05": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 4,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_b1_06": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 3,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_b1_99": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 4,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_b2_01": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 3,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_b2_02": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 1,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_b2_03": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 4,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_b2_04": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 6,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_b2_05": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 5,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_b2_06": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 10,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_b2_99": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 3,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_c1_01": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 2,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_c1_02": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 1,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_c1_03": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 3,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_c1_04": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 2,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_c1_05": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 1,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_c1_99": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 1,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_c2_01": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 3,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_c2_02": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 4,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_c2_03": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 1,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_c2_04": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 4,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_c2_99": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 1,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_tys_01": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 5,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_tys_02": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 5,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_tys_03": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 4,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_tys_99": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-ai-qa-2026-12-19",
+      "aiFindingsFixed": 22,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    }
+  }
+}

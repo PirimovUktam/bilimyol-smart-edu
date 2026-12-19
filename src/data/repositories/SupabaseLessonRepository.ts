@@ -114,6 +114,10 @@ const sanitizeQuestion = (raw: any, courseId: string, skillId: string): Question
     ...(typeof (raw.sampleResponse || raw.sample_response) === 'string'
       ? { sampleResponse: raw.sampleResponse || raw.sample_response }
       : {}),
+    ...(typeof (raw.minWords ?? raw.min_words) === 'number'
+      ? { minWords: raw.minWords ?? raw.min_words }
+      : {}),
+    ...(typeof raw.points === 'number' ? { points: raw.points } : {}),
     ...(rubricCriteria && rubricCriteria.length > 0 ? { rubricCriteria } : {}),
     ...(typeof (raw.selfAssessmentNoticeUz || raw.self_assessment_notice_uz) === 'string'
       ? { selfAssessmentNoticeUz: raw.selfAssessmentNoticeUz || raw.self_assessment_notice_uz }

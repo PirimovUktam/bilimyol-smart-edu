@@ -4,8 +4,8 @@
   "order": 2,
   "title": "A2 · Shahar Hayoti, O‘tgan va Kelasi Zamonlar",
   "titleRu": "A2 · Городская жизнь, прошедшее и будущее время",
-  "description": "Kelishiklar, ünsüz yumuşaması, isim tamlamaları, -dı/-mış o‘tgan zamonlari, gelecek zaman, qiyoslash va geniş zaman orqali erkin kundalik muloqot.",
-  "descriptionRu": "Падежи, озвончение согласных, изафет, прошедшие времена -dı/-mış, будущее время, сравнения и широкое время для уверенного повседневного общения.",
+  "description": "Kelishiklar, ünsüz yumuşaması, isim tamlamaları, -dı/-mış o‘tgan zamonlari, gelecek zaman, qiyoslash va geniş zaman orqali A2 darajadagi kundalik muloqot asoslari.",
+  "descriptionRu": "Падежи, озвончение согласных, изафет, прошедшие времена -dı/-mış, будущее время, сравнения и широкое время для повседневного общения на уровне A2.",
   "videoAssetId": "video_tr_a2",
   "provenance": [
     "BilimYo‘l original CEFR A2 curriculum aligned to YEE Yedi İklim A2, İÜ İstanbul A2, and Uzbek L1 contrastive morphology/syntax."
@@ -31,7 +31,7 @@
       "hookRu": "Если сказать в Стамбуле «Otobüsten düştüm», прохожие решат, что вы выпали из автобуса и ушиблись! Разберёмся с падежами, глаголом inmek и озвончением согласных.",
       "dialogueAudioId": "audio_tr_a2_01",
       "dialogueLines": [
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Afedersiniz, Galata Kulesi'ne nasıl gidebilirim? Metrodan yeni indim.", "uz": "Kechirasiz, Galata minorasiga qanday borsam bo‘ladi? Metrodan hozirgina tushdim.", "ru": "Извините, как пройти к Галатской башне? Я только что вышел из метро." },
+        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Affedersiniz, Galata Kulesi'ne nasıl gidebilirim? Metrodan yeni indim.", "uz": "Kechirasiz, Galata minorasiga qanday borsam bo‘ladi? Metrodan hozirgina tushdim.", "ru": "Извините, как пройти к Галатской башне? Я только что вышел из метро." },
         { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Şişhane durağından çıkınca dümdüz yürüyün, sonra ikinci sokağa dönün.", "uz": "Shishhane bekatidan chiqqach to‘g‘riga yuring, keyin ikkinchi ko‘chaga buriling.", "ru": "Выйдя на станции Шишхане, идите прямо, затем поверните на вторую улицу." },
         { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Peki, elimdeki şu haritayı ve kitabı çantama koyayım. Çok uzak mı?", "uz": "Xo‘p, qo‘limdagi mana bu xarita va kitobni sumkamga solib olay. Juda uzoqmi?", "ru": "Хорошо, уберу эту карту и книгу в сумку. Это далеко?" },
         { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Hayır, sadece beş dakika. Sağdaki ağaçları geçince kuleyi hemen göreceksiniz.", "uz": "Yo‘q, atigi besh daqiqa. O‘ngdagi daraxtlardan o‘tgach minorani darhol ko‘rasiz.", "ru": "Нет, всего пять минут. Как пройдёте деревья справа, сразу увидите башню." },
@@ -40,8 +40,8 @@
       "carousel": [
         {
           "kind": "grammar",
-          "badgeUz": "Ünsüz Yumuşaması · KetÇap",
-          "badgeRu": "Озвончение согласных · KetÇap",
+          "badgeUz": "Ünsüz Yumuşaması · KeTÇaP",
+          "badgeRu": "Озвончение согласных · KeTÇaP",
           "title": "p, ç, t, k → b, c, d, ğ (unli qo‘shilganda!)",
           "titleRu": "p, ç, t, k → b, c, d, ğ перед гласным аффиксом",
           "turkishText": "kitap → kitabı · ağaç → ağacı · kâğıt → kâğıdı · sokak → sokağa",
@@ -67,7 +67,7 @@
           "title": "Istanbulda eng kerakli yo‘nalish so‘zlari",
           "titleRu": "Ключевые фразы для ориентирования",
           "turkishText": "dümdüz · sağa dönün · sola dönün · karşıda · köşede · durak",
-          "pronunciation": "[düm-DÜZ · sa-A dö-NÜN · so-LA dö-NÜN]",
+          "pronunciation": "[DÜM-düz · sa-A DÖ-nün · so-LA DÖ-nün]",
           "uzExplanation": "«Dümdüz gidin» (to‘ppa-to‘g‘ri boring), «sağa/sola dönün» (o‘ngga/chapga buriling), «karşıda» (ro‘parada), «köşede» (burchakda). Metro va avtobus bekati — «durak» (yoki «istasyon»).",
           "ruExplanation": "«Dümdüz gidin» (идите прямо), «sağa/sola dönün» (поверните направо/налево), «karşıda» (напротив), «köşede» (на углу)."
         },
@@ -77,12 +77,12 @@
           "badgeRu": "Ложный друг · Транспорт",
           "title": "otobüsten inmek ≠ otobüsten düşmek!",
           "titleRu": "inmek (выходить) ≠ düşmek (падать)!",
-          "turkishText": "otobüsten inmek (tushmoq ✅)  ≠  otobüsten düşmek (yiqilmoq ❌)",
+          "turkishText": "otobüsten inmek ≠ otobüsten düşmek",
           "pronunciation": "[o-to-büs-TEN in-MEK]",
           "uzExplanation": "O‘zbekcha «avtobusdan tushdim» ni «otobüsten düştüm» desangiz, «avtobusdan qulab/yiqilib tushdim» bo‘ladi! Transportdan tushish HAMISHA «-dan inmek», chiqish esa «-a binmek»!",
           "ruExplanation": "Выходить из транспорта по-турецки — «-dan inmek», а «düşmek» означает «упасть»! Садиться в транспорт — «-a binmek».",
           "wrongUzbekTransfer": "Taksim durağında otobüsten düştüm. (❌ Avtobusdan yiqildim)",
-          "naturalTurkish": "Taksim durağında otobüsten indim. (✅ Avtobusdan tushdim)"
+          "naturalTurkish": "Taksim durağında otobüsten indim."
         },
         {
           "kind": "uzbek_contrast",
@@ -94,7 +94,7 @@
           "uzExplanation": "O‘zbek tilida «do‘stimdan so‘radim» (-dan) deymiz, lekin turk tilida «sormak» fe’li kimga murojaat qilinganini jo‘nalish kelishigi (-a/-e) bilan bog‘laydi: «Polise yolu sordum»!",
           "ruExplanation": "В отличие от узбекского «-dan so‘ramoq», турецкий «sormak» управляет дательно-направительным падежом (-a/-e): «Arkadaşıma sordum».",
           "wrongUzbekTransfer": "Polis memurundan yolu sordum. (❌)",
-          "naturalTurkish": "Polis memuruna yolu sordum. (✅)"
+          "naturalTurkish": "Polis memuruna yolu sordum."
         }
       ],
       "grammarLab": {
@@ -120,15 +120,15 @@
       "speaking": {
         "scenario": "Shishhane metrosi chiqishida yo‘l so‘rash",
         "scenarioRu": "Уточнение маршрута у выхода из метро Шишхане",
-        "targetPhrase": "Afedersiniz, Şişhane durağından inince ikinci sokağa mı döneceğim?",
-        "pronunciationGuide": "[a-fe-der-si-NİZ · şiş-ha-NE du-ra-ın-DAN i-nin-CE i-kin-Cİ so-ka-A mı dö-ne-ce-İM]",
+        "targetPhrase": "Affedersiniz, Şişhane durağından inince ikinci sokağa mı döneceğim?",
+        "pronunciationGuide": "[af-fe-DER-si-niz · şiş-ha-NE du-ra-ın-DAN i-nin-CE i-kin-Cİ so-ka-A mı dö-ne-CE-im]",
         "meaningUz": "Kechirasiz, Shishhane bekatidan tushgach ikkinchi ko‘chaga burilamanmi?",
         "meaningRu": "Извините, выйдя на станции Шишхане, мне повернуть на вторую улицу?",
         "roleplayPromptTr": "Merhaba, kayboldunuz mu? Nereye gitmek istiyorsunuz?",
         "roleplayPromptUz": "Salom, adashib qoldingizmi? Qayerga bormoqchisiz?",
         "roleplayPromptRu": "Здравствуйте, вы заблудились? Куда вам нужно пройти?",
         "modelReplies": [
-          "Afedersiniz, Galata Kulesi'ne gitmek istiyorum. Bu sokaktan dümdüz mü gideyim?",
+          "Affedersiniz, Galata Kulesi'ne gitmek istiyorum. Bu sokaktan dümdüz mü gideyim?",
           "Merhaba, metro durağını arıyorum. Sağa mı yoksa sola mı dönmeliyim?"
         ],
         "tipsUz": [
@@ -214,7 +214,7 @@
         { "id": "fc_tr_a2_01_1", "front": "İnmek (-dan)", "ipa": "[in-MEK]", "partOfSpeech": "fiil", "backUz": "Transportdan / zinadan tushmoq (≠ düşmek)", "backRu": "Выходить из транспорта / спускаться (≠ düşmek)", "example": "Gelecek durakta metrodan ineceğiz.", "exampleUz": "Keyingi bekatda metrodan tushamiz.", "exampleRu": "На следующей остановке мы выйдем из метро." },
         { "id": "fc_tr_a2_01_2", "front": "Sokağa dönmek", "ipa": "[so-ka-A dön-MEK]", "partOfSpeech": "ifade", "backUz": "Ko‘chaga burilmoq (sokak → sokağa)", "backRu": "Повернуть на улицу (sokak → sokağa)", "example": "Işıklardan sonra sağdaki sokağa dönün.", "exampleUz": "Svetofordan keyin o‘ngdagi ko‘chaga buriling.", "exampleRu": "После светофора поверните на улицу справа." },
         { "id": "fc_tr_a2_01_3", "front": "Sormak (-a)", "ipa": "[sor-MAK]", "partOfSpeech": "fiil", "backUz": "So‘ramoq (kimga? -a/-e bilan!)", "backRu": "Спрашивать (у кого? с падежом -a/-e!)", "example": "Anlamadığın yeri öğretmene sor.", "exampleUz": "Tushunmagan joyingni o‘qituvchidan so‘ra.", "exampleRu": "Спроси у учителя то, что не понял." },
-        { "id": "fc_tr_a2_01_4", "front": "Dümdüz", "ipa": "[düm-DÜZ]", "partOfSpeech": "zarf", "backUz": "To‘ppa-to‘g‘ri", "backRu": "Прямо-прямо", "example": "Köprüye kadar dümdüz yürüyün.", "exampleUz": "Ko‘prikkacha to‘ppa-to‘g‘ri yuring.", "exampleRu": "Идите прямо до самого моста." }
+        { "id": "fc_tr_a2_01_4", "front": "Dümdüz", "ipa": "[DÜM-düz]", "partOfSpeech": "zarf", "backUz": "To‘ppa-to‘g‘ri", "backRu": "Прямо-прямо", "example": "Köprüye kadar dümdüz yürüyün.", "exampleUz": "Ko‘prikkacha to‘ppa-to‘g‘ri yuring.", "exampleRu": "Идите прямо до самого моста." }
       ],
       "masteryQuestions": [
         {
@@ -246,7 +246,7 @@
           "questionType": "multiple_choice",
           "difficulty": "medium",
           "text": "«Men bu savolni do‘stimdan so‘radim» gapining eng tabiiy turkcha shakli qaysi?",
-          "textRu": "Какой вариант верно передаёт «Я спросил этот вопрос у друга»?",
+          "textRu": "Какой вариант верно передаёт «Я задал этот вопрос другу»?",
           "options": [
             "Bu soruyu arkadaşımdan sordum.",
             "Bu soruyu arkadaşıma sordum.",
@@ -267,7 +267,7 @@
           "id": "q_tr_a2_01_m3",
           "skillDomain": "speaking",
           "questionType": "conversation_completion",
-          "dialogueContext": ["Turist: Afedersiniz, Marmaray istasyonu nerede?", "Yerli: ___"],
+          "dialogueContext": ["Turist: Affedersiniz, Marmaray istasyonu nerede?", "Yerli: ___"],
           "difficulty": "easy",
           "text": "Yo‘l so‘ragan sayyohga eng aniq javobni tanlang:",
           "textRu": "Выберите наиболее понятный ответ туристу, спросившему дорогу:",
@@ -302,7 +302,7 @@
           "Ahmet'de ve markette"
         ],
         "correctIndex": 0,
-        "explanation": "Atoqli otlar (Ahmet'e, Zonguldak'a) va ko‘p chet el so‘zlari (markete, hukuka) YОZUVDA yumshamaydi (garchi talaffuzda biroz yumshoq eshitilsa ham).",
+        "explanation": "Atoqli otlar (Ahmet'e, Zonguldak'a) va ko‘p chet el so‘zlari (markete, hukuka) YOZUVDA yumshamaydi (garchi talaffuzda biroz yumshoq eshitilsa ham).",
         "explanationRu": "Имена собственные (Ahmet'e) и многие заимствования (markete) на письме НЕ озвончаются.",
         "explanations": [
           "To‘g‘ri! Yozuvda «Ahmet'e» va «markete» asl undoshini saqlaydi.",
@@ -372,11 +372,11 @@
           "badgeRu": "Узбекский ↔ Турецкий · Важно!",
           "title": "3-shaxs egalikdan keyin ALBATTA «-n-» keladi!",
           "titleRu": "Соединительная «-n-» после аффикса 3-го лица!",
-          "turkishText": "evinde (uyida ✅) · odasından (xonasidan ✅) · kolunu (dastasini ✅)",
-          "uzExplanation": "O‘zbek tilida «uyida», «xonasidan» da «n» yo‘q. Turk tilida esa 3-shaxs egaligi (-(s)ı) bilan kelishik (-da/-dan/-a/-ı) orasiga HAMISHA «n» kiradi: evi + n + de = evinde!",
+          "turkishText": "evinde · odasından · kolunu",
+          "uzExplanation": "O‘zbek tilida «uyida», «xonasidan», «dastasini» so‘zlarida «n» yo‘q. Turk tilida esa 3-shaxs egaligi (-(s)ı) bilan kelishik (-da/-dan/-a/-ı) orasiga HAMISHA «n» kiradi: evi + n + de = evinde, odası + n + dan = odasından, kolu + n + u = kolunu!",
           "ruExplanation": "Между аффиксом 3-го лица -(s)ı и любым падежом в турецком ВСЕГДА вставляется «n»: evi + n + de → evinde, kapısı + n + ı → kapısını.",
           "wrongUzbekTransfer": "Emel'in evide kahve içtik. (❌)",
-          "naturalTurkish": "Emel'in evinde kahve içtik. (✅)"
+          "naturalTurkish": "Emel'in evinde kahve içtik."
         },
         {
           "kind": "false_friend",
@@ -384,12 +384,12 @@
           "badgeRu": "Ложный друг · Дом и календарь",
           "title": "ocak ≠ faqat o‘choq!",
           "titleRu": "ocak — это газовая плита и январь!",
-          "turkishText": "ocak (gaz plitasi / yanvar oyi) · fırın (duxovka / nonvoyxona)",
+          "turkishText": "ocak · fırın",
           "pronunciation": "[o-CAK · fı-RIN]",
-          "uzExplanation": "O‘zbekcha «o‘choq» asosan hovlidagi olovxona, lekin turkcha «ocak» zamonaviy oshxonadagi GAZ PLITASI («Çay ocakta kaynıyor») va yana YANVAR oyi («Ocak ayında kar yağar») demakdir!",
+          "uzExplanation": "O‘zbekcha «o‘choq» asosan hovlidagi olovxona, lekin turkcha «ocak» zamonaviy oshxonadagi GAZ PLITASI («Çay ocakta kaynıyor») va yana YANVAR oyi («Ocak ayında kar yağar») demakdir; «fırın» esa ham duxovka, ham nonvoyxonani bildiradi.",
           "ruExplanation": "Турецкое «ocak» означает и кухонную плиту (очаг), и месяц январь; а «fırın» — это духовка и пекарня.",
           "wrongUzbekTransfer": "Ocağı unutma, bahçede yakalım! (uy ichidagi plitaga nisbatan chalkashlik)",
-          "naturalTurkish": "Mutfaktaki ocağı kapattın mı? (✅ Oshxonadagi gaz plitasini o‘chirdingmi?)"
+          "naturalTurkish": "Mutfaktaki ocağı kapattın mı?"
         }
       ],
       "grammarLab": {
@@ -549,7 +549,7 @@
             "suyim ve meyve suyi"
           ],
           "correctIndex": 1,
-          "explanation": "«su» va «ne» so‘zlari egalik va qaratqichda «y» bog‘lovchi undoshini oladi: suyum, suyun, suyu, suyun (meyve suyu).",
+          "explanation": "«su» va «ne» so‘zlari egalik va qaratqichda «y» bog‘lovchi undoshini oladi: suyum (suvim), suyun (suving / suvning), suyu (suvi → meyve suyu).",
           "explanationRu": "Слово «su» — исключение, использующее буфер «y»: suyum, meyve suyu.",
           "explanations": [
             "«su» da «-s-» emas, «-y-» ishlatiladi.",
@@ -576,7 +576,7 @@
           "explanationRu": "В обоих словах после 3-го лица нужна соединительная «-n-»: odasından, telefonunu.",
           "explanations": [
             "«odasıdan» da «-n-» tushib qolgan.",
-            "«telefonu» aniq tushum kelishigi (-n-u) bilan to‘ldirilishi kerak.",
+            "«telefonu» faqat «telefonni» degani; «o‘z telefonini» (3-shaxs egalik + «-n-» + tushum) uchun «telefonunu» bo‘lishi kerak.",
             "To‘g‘ri! «odasından» va «telefonunu» benuqson tuzilgan.",
             "«odasıda» (xonasida) ham kelishik, ham «-n-» bo‘yicha mos emas."
           ]
@@ -633,9 +633,9 @@
       "dialogueAudioId": "audio_tr_a2_03",
       "dialogueLines": [
         { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Hoş geldin Sardor! Kapadokya gezin nasıl geçti? Sıcak hava balonuna bindin mi?", "uz": "Xush kelibsan Sardor! Kapadokya sayohating qanday o‘tdi? Havo shariga chiqdingmi?", "ru": "С возвращением, Сардор! Как прошла поездка в Каппадокию? Ты летал на воздушном шаре?" },
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Harika geçti! Sabah beşte kalktık, Göreme'de balona bindik ve güneşin doğuşunu izledik.", "uz": "Ajoyib o‘tdi! Ertalab beshda turdik, Göremeda sharga chiqdik va quyosh chiqishini tomosha qildik.", "ru": "Прошла чудесно! Мы встали в пять утра, сели в шар в Гёреме и смотрели рассвет." },
+        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Harika geçti! Sabah beşte kalktık, Göreme'de balona bindik ve güneşin doğuşunu izledik.", "uz": "Ajoyib o‘tdi! Ertalab beshda turdik, Göreme'da sharga chiqdik va quyosh chiqishini tomosha qildik.", "ru": "Прошла чудесно! Мы встали в пять утра, сели в шар в Гёреме и смотрели рассвет." },
         { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Ne şanslısın! Duyduğuma göre dün rüzgâr yüzünden bütün uçuşlar iptal olmuş.", "uz": "Qanday omadlisan! Eshitishimcha kecha shamol tufayli barcha parvozlar bekor bo‘lgan ekan.", "ru": "Как тебе повезло! Как я слышала, вчера из-за ветра все полёты отменились." },
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Evet, rehberimiz söyledi. Bir de yeraltı şehrini gezdik; eskiden orada binlerce insan yaşamış!", "uz": "Ha, gidimiz aytdi. Yana yerosti shahrini aylandik; qadimda u yerda minglab odamlar yashagan ekan!", "ru": "Да, наш гид рассказал. Ещё мы осмотрели подземный город; говорят, в древности там жили тысячи людей!" },
+        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Evet, rehberimiz söyledi. Bir de yer altı şehrini gezdik; eskiden orada binlerce insan yaşamış!", "uz": "Ha, gidimiz aytdi. Yana yerosti shahrini aylandik; qadimda u yerda minglab odamlar yashagan ekan!", "ru": "Да, наш гид рассказал. Ещё мы осмотрели подземный город; говорят, в древности там жили тысячи людей!" },
         { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Aa, hava da çok ısınmış, üstündeki ceket kalın gelmiş olmalı!", "uz": "Voy, havo ham ancha isib ketibdi, ustingdagi kurtka qalin kelgan bo‘lsa kerak!", "ru": "Ой, да ещё и так потеплело — твоя куртка, наверное, оказалась слишком тёплой!" }
       ],
       "carousel": [
@@ -656,10 +656,10 @@
           "badgeRu": "Неочевидное прошлое (-mış)",
           "title": "Eshitilgan, tarixiy yoki kutilmagan kashfiyot",
           "titleRu": "Чужие слова, история или внезапное осознание",
-          "turkishText": "iptal olmuş (bo‘libdi) · yaşamış (yashagan ekan) · uyumuşum (uxlab qolibman!)",
+          "turkishText": "iptal olmuş · yaşamış · uyumuşum",
           "pronunciation": "[ip-TAL ol-MUŞ · u-yu-MU-şum]",
-          "uzExplanation": "O‘zbek tilidagi «-ibdi / -gan ekan» ning aynan turkcha muqobili! 1) Boshqadan eshitish («Dün kar yağmış»), 2) Kutilmaganda sezib qolish («Aaa, otobüsü kaçırmışım!»), 3) Ertak/tarix («Eskiden burada yaşamışlar»).",
-          "ruExplanation": "Используется для: 1) пересказа с чужих слов, 2) внезапного открытия («Ой, я проспал!» — Uyumuşum!), 3) исторических легенд и сказок."
+          "uzExplanation": "O‘zbek tilidagi «-ibdi / -gan ekan» ning aynan turkcha muqobili! 1) Boshqadan eshitish («Dün kar yağmış», «uçuşlar iptal olmuş»), 2) Kutilmaganda sezib qolish («Aaa, otobüsü kaçırmışım!», «uyumuşum» = uxlab qolibman), 3) Ertak/tarix («Eskiden burada yaşamışlar»).",
+          "ruExplanation": "Используется для: 1) пересказа с чужих слов (iptal olmuş), 2) внезапного открытия («Ой, я уснул/проспал!» — Uyumuşum!), 3) исторических легенд и сказок (yaşamış)."
         },
         {
           "kind": "uzbek_contrast",
@@ -667,8 +667,8 @@
           "badgeRu": "Узбекский ↔ Турецкий",
           "title": "O‘zbek tilining «-di» vs «-ibdi» sezgisini ishga soling!",
           "titleRu": "Прямая параллель с узбекским «-di» и «-ibdi»",
-          "turkishText": "Çok güzel oldu! (ko‘rdim)  vs  Çok güzel olmuş! (ko‘rib hayratlandim)",
-          "uzExplanation": "Do‘stingizning yangi soch turmagini ko‘rganda «Saçın çok güzel olmuş!» (-muş = zo‘r bo‘libdi!) deyiladi — «oldu» emas! Bu turk tilida samimiy hayrat va maqtov ohangini beradi.",
+          "turkishText": "Çok güzel oldu!  vs  Çok güzel olmuş!",
+          "uzExplanation": "Do‘stingizning yangi soch turmagini ko‘rganda «Saçın çok güzel olmuş!» (-muş = zo‘r bo‘libdi!) deyiladi — «oldu» (o‘zim jarayonni ko‘rdim) emas! Bu turk tilida samimiy hayrat va maqtov ohangini beradi.",
           "ruExplanation": "Комплимент при взгляде на результат всегда звучит с -mış: «Saçın çok güzel olmuş!», «Yemek çok lezzetli olmuş!»."
         },
         {
@@ -677,12 +677,12 @@
           "badgeRu": "Ложный друг · Внимание!",
           "title": "kızmak ≠ qizimoq / isinmoq!",
           "titleRu": "kızmak — сердиться, а «потеплеть/нагреться» — ısınmak!",
-          "turkishText": "kızmak (jahli chiqmoq)  ≠  ısınmak (isinmoq / qizimoq)",
+          "turkishText": "kızmak ≠ ısınmak",
           "pronunciation": "[kız-MAK ≠ ı-sın-MAK]",
           "uzExplanation": "O‘zbekcha «Havo qizidi / isidi» ni «Hava kızdı» desangiz, «Havoning jahli chiqdi» bo‘lib qoladi! Issiqlik uchun «ısınmak» («Hava ısındı»), jahl chiqishi uchun esa «kızmak» («Rehber bana kızdı») ishlating.",
           "ruExplanation": "«Kızmak» по-турецки — злиться/сердиться! А «потеплеть, согреться» — это «ısınmak» (Hava çok ısındı).",
           "wrongUzbekTransfer": "Bugün Kapadokya'da hava çok kızdı! (❌ Havoning jahli chiqdi)",
-          "naturalTurkish": "Bugün Kapadokya'da hava çok ısındı! (✅ Havo juda isidi)"
+          "naturalTurkish": "Bugün Kapadokya'da hava çok ısındı!"
         }
       ],
       "grammarLab": {
@@ -716,7 +716,7 @@
         "roleplayPromptRu": "Как прошёл отпуск? Что вам больше всего понравилось в Каппадокии?",
         "modelReplies": [
           "Harikaydı! Peri bacalarını gezdik ve gün doğumunda balona bindik.",
-          "Çok güzel geçti, hava da çok ısındı. Eski yeraltı şehrinde binlerce kişi yaşamış!"
+          "Çok güzel geçti, hava da çok ısındı. Eski yer altı şehrinde binlerce kişi yaşamış!"
         ],
         "tipsUz": [
           "O‘zingiz qilgan ishlarda «gittik, gördük, bindik» (-dı/-tı), eshitganlaringizda esa «olmuş, yaşamış» (-mış) ishlating.",
@@ -793,7 +793,7 @@
             "«kızmış» hamon «jahli chiqibdi» ma’nosini beradi.",
             "To‘g‘ri! «Hava çok ısındı» = havo juda isidi.",
             "«kızarmak» = qizarmoq (yuz yoki non qizarishi).",
-            "«sıcaklamak» standart adabiy turk tilida tabiiy emas."
+            "«sıcaklamak» ob-havo uchun emas, odamning issiqlab ketishi uchun ishlatiladi (masalan: Çok sıcakladım)."
           ]
         }
       },
@@ -854,7 +854,7 @@
           "id": "q_tr_a2_03_m3",
           "skillDomain": "listening",
           "questionType": "conversation_completion",
-          "dialogueContext": ["Emel: Yeni kestirdiğin saçın nasıl duruyor bakayım!", "Sardor: ___"],
+          "dialogueContext": ["Emel: Saçımı yeni kestirdim, nasıl duruyor?", "Sardor: ___"],
           "difficulty": "medium",
           "text": "Do‘stingizning yangi ko‘rinishiga samimiy hayrat/maqtov bildirish uchun qaysi turkcha shakl eng tabiiy?",
           "textRu": "Какая форма самая естественная для искреннего комплимента новому образу?",
@@ -929,7 +929,7 @@
         { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Merhaba, buyurun! Önce İzmir'e uçacağım, hafta sonu da Antalya'ya geçeceğim.", "uz": "Salom, marhamat! Avval Izmirga uchaman, hafta oxirida esa Antalyaga o‘taman.", "ru": "Здравствуйте, вот, пожалуйста! Сначала полечу в Измир, а на выходных поеду в Анталью." },
         { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Bagajınızı verecek misiniz? Cam kenarı mı yoksa koridor mu istersiniz?", "uz": "Bagajingizni topshirasizmi? Deraza yonini xohlaysizmi yoki yo‘lak tomonnimi?", "ru": "Вы будете сдавать багаж? Хотите место у окна или у прохода?" },
         { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Sadece sırt çantam var, bagaj vermeyeceğim. Cam kenarı harika olur. Uçak kaçta kalkacak?", "uz": "Faqat ryukzagim bor, bagaj topshirmayman. Deraza yoni ajoyib bo‘ladi. Samolyot soat nechada uchadi?", "ru": "У меня только рюкзак, багаж сдавать не буду. У окна будет отлично. Во сколько вылет?" },
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Saat 10:30'da B4 kapısından kalkacak, 11:45'te İzmir'e varacaksınız. İyi uçuşlar!", "uz": "Soat 10:30 da B4 darvozasidan uchadi, 11:45 da Izmirga yetib borasiz. Oq yo‘l!", "ru": "Вылет в 10:30 с выхода B4, в Измир вы прибудете в 11:45. Приятного полёта!" }
+        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Saat 10.30'da B4 kapısından kalkacak, 11.45'te İzmir'e varacaksınız. İyi uçuşlar!", "uz": "Soat 10:30 da B4 darvozasidan uchadi, 11:45 da Izmirga yetib borasiz. Oq yo‘l!", "ru": "Вылет в 10:30 с выхода B4, в Измир вы прибудете в 11:45. Приятного полёта!" }
       ],
       "carousel": [
         {
@@ -939,7 +939,7 @@
           "title": "1-shaxsda k → ğ majburiy yumshashi!",
           "titleRu": "Обязательное k → ğ в 1-м лице!",
           "turkishText": "alacağım · gideceğim · okuyacağız · vermeyeceğim",
-          "pronunciation": "[a-la-ca-IM · gi-de-ce-İM · ver-me-ye-ce-İM]",
+          "pronunciation": "[a-la-CA-ım · gi-de-CE-im · ver-me-ye-CE-im]",
           "uzExplanation": "2-yo‘nalishli uyg‘unlik: a/ı/o/u → -(y)acak, e/i/ö/ü → -(y)ecek. «Ben (-ım/-im)» va «Biz (-ız/-iz)» unli bilan boshlangani uchun «k → ğ» yumshaydi: yapacağım, geleceğiz!",
           "ruExplanation": "После твёрдых гласных — -(y)acak, после мягких — -(y)ecek. В 1-м лице (ben/biz) «k» переходит в «ğ»: yapacağım, geleceğiz."
         },
@@ -951,8 +951,8 @@
           "titleRu": "6 главных слов в аэропорту",
           "turkishText": "biniş kartı · kapı · cam kenarı · koridor · aktarma · rötar",
           "pronunciation": "[bi-NİŞ kar-TI · ak-tar-MA · rö-TAR]",
-          "uzExplanation": "«biniş kartı» = chiqish taloni (boarding pass), «kapı» = gate/darvoza, «cam kenarı» = deraza yoni, «aktarma» = o‘tish/peresadka, «rötar» = reys kechikishi.",
-          "ruExplanation": "«biniş kartı» — посадочный талон, «kapı» — выход, «cam kenarı» — у окна, «aktarma» — пересадка, «rötar» — задержка рейса."
+          "uzExplanation": "«biniş kartı» = chiqish taloni (boarding pass), «kapı» = gate/darvoza, «cam kenarı» = deraza yoni, «koridor» = yo‘lak tomoni, «aktarma» = o‘tish/peresadka, «rötar» = reys kechikishi.",
+          "ruExplanation": "«biniş kartı» — посадочный талон, «kapı» — выход, «cam kenarı» — у окна, «koridor» — у прохода, «aktarma» — пересадка, «rötar» — задержка рейса."
         },
         {
           "kind": "uzbek_contrast",
@@ -960,7 +960,7 @@
           "badgeRu": "Узбекский ↔ Турецкий · Произношение",
           "title": "Yozuvda «gideceğim», jonli nutqda [gidecem]!",
           "titleRu": "На письме «gideceğim», в речи — [гидеджем]!",
-          "turkishText": "Yozuv: yarın geleceğim  |  Jonli nutq: [yarın geleceem / gelecem]",
+          "turkishText": "yarın geleceğim  →  [yarın geleceem / gelecem]",
           "uzExplanation": "Turklar og‘zaki suhbatda «-acağım / -eceğim» ni tezlashtirib «-acam / -ecem» kabi talaffuz qiladilar — eshitganda hayron qolmang! Lekin yozuvda HAMISHA «-acağım / -eceğim» yoziladi.",
           "ruExplanation": "В быстрой разговорной речи «geleceğim» часто звучит как [геледжем], но на письме всегда сохраняется «-acağım / -eceğim»."
         },
@@ -970,12 +970,12 @@
           "badgeRu": "Ложный друг · Глаголы движения",
           "title": "varmak (yetib bormoq) ≠ gitmek (bormoq)!",
           "titleRu": "varmak (прибыть) ≠ gitmek (идти/ехать)!",
-          "turkishText": "İzmir'e gideceğim (yo‘lga chiqaman)  vs  İzmir'e saat 11'de varacağım (yetib boraman)",
+          "turkishText": "İzmir'e gideceğim  vs  İzmir'e saat 11'de varacağım",
           "pronunciation": "[var-MAK = manzilga yetib kelmoq]",
           "uzExplanation": "O‘zbekcha «bormoq» so‘ziga o‘xshash turkcha «varmak» faqat «manzilga YETIB BORMOQ» (arrive) degani! Oddiy «Men maktabga boryapman» uchun HAMISHA «gitmek» ishlatiladi.",
           "ruExplanation": "«Varmak» означает именно «прибыть в пункт назначения» (arrive), а «идти/ехать куда-то» — всегда «gitmek».",
           "wrongUzbekTransfer": "Yarın arkadaşımla sinemaya varacağım. (❌ manzilga yetish emas, borish nazarda tutilgan)",
-          "naturalTurkish": "Yarın arkadaşımla sinemaya gideceğim. (✅ Ertaga do‘stim bilan kinoga boraman)"
+          "naturalTurkish": "Yarın arkadaşımla sinemaya gideceğim."
         }
       ],
       "grammarLab": {
@@ -1001,7 +1001,7 @@
         "scenario": "Aeroport ro‘yxatga olish peshtaxtasida suhbat",
         "scenarioRu": "Диалог на стойке регистрации в аэропорту",
         "targetPhrase": "İzmir'e uçacağım, bagaj vermeyeceğim; cam kenarı alabilir miyim?",
-        "pronunciationGuide": "[iz-mi-RE u-ça-ca-IM · ba-GAJ ver-me-ye-ce-İM · cam ke-na-RI a-la-bi-LİR mi-yim]",
+        "pronunciationGuide": "[İZ-mi-re u-ça-CA-ım · ba-GAJ ver-me-ye-CE-im · cam ke-na-RI a-la-bi-LİR mi-yim]",
         "meaningUz": "Izmirga uchaman, bagaj topshirmayman; deraza yonidan joy olsam bo‘ladimi?",
         "meaningRu": "Я лечу в Измир, багаж сдавать не буду; можно место у окна?",
         "roleplayPromptTr": "İyi günler! Pasaportunuzu görebilir miyim? Bagajınız var mı?",
@@ -1023,7 +1023,7 @@
       "reading": {
         "title": "Aviakompaniya SMS xabarnomasi",
         "titleRu": "SMS-уведомление от авиакомпании",
-        "passageTr": "Sayın Yolcumuz, TK2314 sefer sayılı İstanbul–İzmir uçuşunuz yoğun hava trafiği nedeniyle 25 dakika rötar yapacaktır. Uçak saat 10:55'te B7 kapısından kalkacaktır. Biniş kartınız değişmeyecek, yeni kapı ekranlardan duyurulacaktır. Anlayışınız için teşekkür ederiz.",
+        "passageTr": "Sayın Yolcumuz, TK2314 sefer sayılı İstanbul–İzmir uçuşunuz yoğun hava trafiği nedeniyle 25 dakika rötar yapacaktır. Uçak saat 10.55'te B7 kapısından kalkacaktır. Biniş kartınız değişmeyecek, yeni kapı ekranlardan duyurulacaktır. Anlayışınız için teşekkür ederiz.",
         "question": {
           "id": "q_tr_a2_04_read",
           "skillDomain": "reading",
@@ -1218,10 +1218,10 @@
       "hookRu": "Если сказать продавцу «Bu çok acayip!», он услышит «Это очень странно!», а не «Замечательно!». Разберём сравнение (daha/en), торг и два главных ложных друга!",
       "dialogueAudioId": "audio_tr_a2_05",
       "dialogueLines": [
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Merhaba, kolay gelsin! Şu mavi seramik tabak çok harika görünüyor, fiyatı ne kadar?", "uz": "Salom, hormang! Anavi ko‘k sopol lagan juda ajoyib ko‘rinyapti, narxi qancha?", "ru": "Здравствуйте, лёгкой работы! Вон та синяя керамическая тарелка выглядит потрясающе, сколько она стоит?" },
+        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Merhaba, kolay gelsin! Şu mavi seramik tabak gerçekten harika görünüyor, fiyatı ne kadar?", "uz": "Salom, hormang! Anavi ko‘k sopol lagan rostdan ham ajoyib ko‘rinyapti, narxi qancha?", "ru": "Здравствуйте, лёгкой работы! Вон та синяя керамическая тарелка выглядит потрясающе, сколько она стоит?" },
         { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Hoş geldiniz! Bu el yapımı İznik çinisi, 650 lira. Yanındaki küçük tabak bundan daha ucuz, 400 lira.", "uz": "Xush kelibsiz! Bu qo‘lda yasalgan Iznik chinisi, 650 lira. Yonidagi kichik lagan bundan arzonroq, 400 lira.", "ru": "Добро пожаловать! Это ручная изникская керамика, 650 лир. Маленькая тарелка рядом дешевле этой, 400 лир." },
         { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Büyük olan gerçekten daha şık ama biraz kırılgan gibi. Uçakta kırılır mı?", "uz": "Kattasi rostdan ham chiroyliroq, lekin biroz sinuvchan (nozik) ko‘rinadi. Samolyotda sinib qolmaydimi?", "ru": "Большая действительно элегантнее, но кажется немного хрупкой. Она не разобьётся в самолёте?" },
-        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Hiç merak etmeyin, en sağlam kutumuza özenle sarıyoruz. İkisini alırsanız güzel bir indirim yaparım!", "uz": "Hech xavotir olmang, eng mustahkam qutimizga ehtiyotlab o‘rab beramiz. Ikkalasini olsangiz chiroyli chegirma qilib beraman!", "ru": "Не переживайте, мы бережно упакуем в самую прочную коробку. Если возьмёте обе, сделаю хорошую скидку!" },
+        { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Hiç merak etmeyin, özenle sarıp en sağlam kutumuza koyuyoruz. İkisini alırsanız güzel bir indirim yaparım!", "uz": "Hech xavotir olmang, ehtiyotlab o‘rab, eng mustahkam qutimizga solib beramiz. Ikkalasini olsangiz chiroyli chegirma qilib beraman!", "ru": "Не переживайте, мы бережно обернём и положим в нашу самую прочную коробку. Если возьмёте обе, сделаю хорошую скидку!" },
         { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Çok naziksiniz, teşekkür ederim! Peki, ikisi için son fiyat ne olur?", "uz": "Juda xushmuomalasiz, rahmat! Xo‘sh, ikkalasi uchun oxirgi narx qancha bo‘ladi?", "ru": "Вы очень любезны, спасибо! И какая будет окончательная цена за обе?" }
       ],
       "carousel": [
@@ -1242,12 +1242,12 @@
           "badgeRu": "Ложный друг · №1",
           "title": "acayip ≠ ajoyib!",
           "titleRu": "acayip — странный, а «замечательный» — harika / muhteşem!",
-          "turkishText": "harika / muhteşem (ajoyib ✅)  ≠  acayip (g‘alati / ajib ⚠️)",
+          "turkishText": "harika / muhteşem ≠ acayip",
           "pronunciation": "[ha-ri-KA · muh-te-ŞEM ≠ a-ca-YİP]",
           "uzExplanation": "O‘zbekcha «Ajoyib!» deb maqtamoqchi bo‘lsangiz «Harika! / Muhteşem! / Şahane!» deng. «Acayip» — g‘alati, tushunarsiz (yoki og‘zaki nutqda «juda»: acayip soğuk = rosa sovuq) degani!",
           "ruExplanation": "«Acayip» означает «странный, необычный» (в разговорной речи также «ужасно/очень»). «Замечательный» по-турецки — «harika» или «muhteşem».",
           "wrongUzbekTransfer": "Bu elbise çok acayip, bayıldım! (❌ Bu ko‘ylak juda g‘alati)",
-          "naturalTurkish": "Bu elbise harika, bayıldım! (✅ Bu ko‘ylak ajoyib!)"
+          "naturalTurkish": "Bu elbise harika, bayıldım!"
         },
         {
           "kind": "false_friend",
@@ -1255,12 +1255,12 @@
           "badgeRu": "Ложный друг · №2",
           "title": "nazik ≠ nozik (sinuvchan/ingichka)!",
           "titleRu": "nazik — вежливый, а «хрупкий/тонкий» — kırılgan / ince!",
-          "turkishText": "nazik (xushmuomala / odobli)  ≠  kırılgan / hassas / ince (nozik)",
+          "turkishText": "nazik ≠ kırılgan / hassas / ince",
           "pronunciation": "[na-ZİK ≠ kı-rıl-GAN / has-SAS]",
           "uzExplanation": "Turk tilida «Çok naziksiniz» = «Juda xushmuomala/muloyimsiz» (odamga nisbatan!). Shisha/sopol buyumning nozikligi uchun «kırılgan» (sinuvchan) yoki «hassas» (ta’sirchan) ishlating.",
           "ruExplanation": "«Nazik» — вежливый, обходительный (о человеке). Для хрупкого предмета используйте «kırılgan», для тонкого — «ince», для деликатного — «hassas».",
           "wrongUzbekTransfer": "Bu cam bardak çok nazik, düşerse kırılır. (❌ Stakan juda xushmuomala)",
-          "naturalTurkish": "Bu cam bardak çok kırılgan, düşerse kırılır. (✅ Stakan juda sinuvchan)"
+          "naturalTurkish": "Bu cam bardak çok kırılgan, düşerse kırılır."
         },
         {
           "kind": "vocab",
@@ -1509,7 +1509,7 @@
         { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Sardor, rica etsem pencereyi biraz açar mısın? Oda biraz sıcak oldu.", "uz": "Sardor, iltimos qilsam derazani biroz ochib yuborasanmi? Xona biroz isib ketdi.", "ru": "Сардор, можно тебя попросить немного приоткрыть окно? В комнате стало жарковато." },
         { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Tabii ki, hemen açarım! Bu arada sen her sabah bu kadar erken mi kalkarsın?", "uz": "Albatta, darhol ochaman! Aytgancha, sen har tong shunchalik erta turasanmi?", "ru": "Конечно, сейчас открою! Кстати, ты каждое утро встаёшь так рано?" },
         { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Evet, genellikle saat altıda uyanırım, kahve içmeden güne başlamam. Sana göre sabah mı yoksa akşam mı çalışmak daha verimli?", "uz": "Ha, odatda soat oltida uyg‘onaman, qahva ichmasdan kunni boshlamayman. Seningcha ertalabmi yoki kechqurun ishlash samaraliroq?", "ru": "Да, обычно просыпаюсь в шесть, без кофе день не начинаю. По-твоему, продуктивнее работать утром или вечером?" },
-        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Bence sabah çalışmak çok daha iyi, çünkü zihnim taze olur. Gece geç saatte asla ağır yemek yemem ve çalışmam.", "uz": "Menimcha ertalab ishlash ancha yaxshi, chunki miyam tetik bo‘ladi. Kechasi kech payt aslo og‘ir ovqat yemayman va ishlamayman.", "ru": "По-моему, утром работать намного лучше, потому что голова свежая. Поздно вечером я никогда не ем тяжёлую еду и не работаю." },
+        { "speaker": "Ahmet", "voice": "tr-TR-AhmetNeural", "tr": "Bence sabah çalışmak çok daha iyi, çünkü zihnim açık olur. Gece geç saatte asla ağır yemek yemem ve çalışmam.", "uz": "Menimcha ertalab ishlash ancha yaxshi, chunki miyam tetik bo‘ladi. Kechasi kech payt aslo og‘ir ovqat yemayman va ishlamayman.", "ru": "По-моему, утром работать намного лучше, потому что голова свежая. Поздно вечером я никогда не ем тяжёлую еду и не работаю." },
         { "speaker": "Emel", "voice": "tr-TR-EmelNeural", "tr": "Sana tamamen katılıyorum! Sanırım düzenli uyku her işin temeli.", "uz": "Senga to‘liq qo‘shilaman! Menimcha (o‘ylashimcha), tartibli uyqu har bir ishning asosi.", "ru": "Полностью с тобой согласна! Думаю, регулярный сон — основа всего." }
       ],
       "carousel": [
@@ -1519,7 +1519,7 @@
           "badgeRu": "Широкое время · 3 группы",
           "title": "-r, -ar/-er va -ır/-ir/-ur/-ür qoidasi",
           "titleRu": "Выбор -r, -ar/-er или -ır/-ir/-ur/-ür",
-          "turkishText": "Unli: okur, başlar · 1 bo‘g‘in: yapar, açar · Ko‘p bo‘g‘in: çalışır, öğrenir",
+          "turkishText": "okur, başlar (-r) · yapar, açar (-ar/-er) · çalışır, öğrenir (-ır/-ir)",
           "pronunciation": "13 ta mashhur 1-bo‘g‘inli istisno: gelir, alır, verir, görür, bilir, kalır!",
           "uzExplanation": "1) Unli bilan tugasa → -r (okur, uyur); 2) Ko‘p bo‘g‘inli undoshli fe’l → -ır/-ir/-ur/-ür (çalışır, konuşur); 3) 1 bo‘g‘inli fe’l → -ar/-er (yapar, gider), lekin 13 ta mashhur fe’l (gelir, alır, verir, bilir, görür, kalır, bulur, durur, ölür, sanır, varır, vurur, olur) -ır/-ir oladi!",
           "ruExplanation": "После гласной — -r (okur); многосложные — -ır/-ir/-ur/-ür (çalışır); односложные — -ar/-er (yapar), кроме 13 частых глаголов (gelir, alır, verir, bilir, görür, kalır и др.)."
@@ -1531,7 +1531,7 @@
           "title": "1-shaxsda «z» tushib qoladi: -mam / -mem!",
           "titleRu": "В 1-м лице «z» выпадает: -mam / -mem!",
           "turkishText": "Ben içmem · Biz içmeyiz  |  Sen içmezsin · O içmez · Siz içmezsiniz",
-          "pronunciation": "[iç-MEM · iç-me-YİZ ≠ ❌ içmezim]",
+          "pronunciation": "[İÇ-mem · İÇ-me-yiz ≠ ❌ içmezim]",
           "uzExplanation": "Geniş zaman bo‘lishsiz shakli odatda «-maz/-mez» («O kahve içmez»), LEKIN «ben» va «biz» da «z» yo‘qoladi: «Ben yapmam», «Ben gitmem», «Biz unutmayız»!",
           "ruExplanation": "Обычно отрицание — -maz/-mez (O içmez), НО в 1-м лице «z» исчезает: Ben içmem, Biz içmeyiz (никогда не «içmezim»!)."
         },
@@ -1551,17 +1551,17 @@
           "badgeRu": "Ложный друг · Глаголы мнения",
           "title": "sanmak (o‘ylamoq) ≠ sanamoq (saymak)!",
           "titleRu": "sanmak (полагать) ≠ считать (saymak)!",
-          "turkishText": "Sanırım (o‘ylashimcha / taxminimcha)  ≠  Sayıyorum (sanayapman: 1, 2, 3)",
-          "pronunciation": "[sa-NI-rım ≠ sa-yı-YO-rum]",
-          "uzExplanation": "O‘zbekcha «sanamoq» (1, 2, 3 deb hisoblash) turk tilida «saymak»! Turkcha «sanmak» esa «gumon qilmoq / shunday deb o‘ylamoq» degani: «Sanırım yağmur yağacak» (O‘ylashimcha yomg‘ir yog‘adi).",
-          "ruExplanation": "Считать числа — «saymak», а «sanmak» значит «полагать, думать» («Sanırım yarın hava güzel olur»).",
+          "turkishText": "Sanırım ≠ Sayıyorum",
+          "pronunciation": "[sa-NI-rım ≠ sa-YI-yo-rum]",
+          "uzExplanation": "O‘zbekcha «sanamoq» (1, 2, 3 deb hisoblash) turk tilida «saymak» («Sayıyorum» = sanayapman)! Turkcha «sanmak» esa «gumon qilmoq / shunday deb o‘ylamoq» degani: «Sanırım yağmur yağacak» (O‘ylashimcha yomg‘ir yog‘adi).",
+          "ruExplanation": "Считать числа — «saymak» («Sayıyorum» = считаю), а «sanmak» значит «полагать, думать» («Sanırım yarın hava güzel olur»).",
           "wrongUzbekTransfer": "Paraları sanıyorum. (❌ Pullarni o‘ylayapman/taxmin qilyapman)",
-          "naturalTurkish": "Paraları sayıyorum. (✅ Pullarni sanayapman)"
+          "naturalTurkish": "Paraları sayıyorum."
         }
       ],
       "grammarLab": {
-        "title": "Geniş Zaman zanjiri: aç → açar → açarsınız (va bo‘lishsiz -mem)",
-        "titleRu": "Широкое время: aç → açar → açarsınız",
+        "title": "Geniş Zaman zanjiri: aç → açar → açarım (va bo‘lishsiz -mem)",
+        "titleRu": "Широкое время: aç → açar → açarım",
         "root": "aç",
         "rootMeaningUz": "och-",
         "rootMeaningRu": "открой",
@@ -1582,7 +1582,7 @@
         "scenario": "Kovorkingda muloyim iltimos va kundalik odat haqida fikr",
         "scenarioRu": "Вежливая просьба и обмен мнениями в коворкинге",
         "targetPhrase": "Rica etsem sesi biraz kısar mısınız? Bence sessiz ortamda daha iyi çalışırız.",
-        "pronunciationGuide": "[ri-CA et-SEM se-Sİ bi-RAZ kı-SAR mı-sı-nız · ben-CE da-HA i-Yİ ça-lı-şı-RIZ]",
+        "pronunciationGuide": "[ri-CA et-SEM se-Sİ bi-RAZ kı-SAR mı-sı-nız · BEN-ce da-HA i-Yİ ça-lı-ŞI-rız]",
         "meaningUz": "Iltimos qilsam ovozni biroz pasaytirasizmi? Menimcha sokin muhitda yaxshiroq ishlaymiz.",
         "meaningRu": "Не могли бы вы немного убавить звук? По-моему, в тишине мы работаем лучше.",
         "roleplayPromptTr": "Sana göre yabancı dil öğrenmenin en etkili yolu nedir?",
@@ -1651,7 +1651,7 @@
           "skillDomain": "grammar",
           "questionType": "error_correction",
           "difficulty": "medium",
-          "text": "Geniş zaman bo‘lishsiz 1-shaxs va «sanmak/saymak» xatosini tuzating:",
+          "text": "Geniş zaman bo‘lishsiz 1-shaxs xatosini tuzating:",
           "textRu": "Исправьте ошибку в отрицании 1-го лица широкого времени:",
           "sentenceWithError": "Ben asla şekerli çay içmezim ve geç saatte kahve içmeyiz.",
           "options": [
@@ -1673,7 +1673,7 @@
       },
       "flashcards": [
         { "id": "fc_tr_a2_06_1", "front": "Rica etsem...", "ipa": "[ri-CA et-SEM]", "partOfSpeech": "kalıp ifade", "backUz": "Iltimos qilsam... (o‘ta muloyim so‘rov)", "backRu": "Если позволите попросить / Не могли бы вы...", "example": "Rica etsem bunu bir kez daha tekrarlar mısınız?", "exampleUz": "Iltimos, buni yana bir bor takrorlab yuborasizmi?", "exampleRu": "Не могли бы вы повторить это ещё раз?" },
-        { "id": "fc_tr_a2_06_2", "front": "Bence / Bana göre", "ipa": "[ben-CE / ba-NA gö-RE]", "partOfSpeech": "zarf", "backUz": "Menimcha / Mening fikrimcha", "backRu": "По-моему / На мой взгляд", "example": "Bana göre sabah spor yapmak harika bir alışkanlık.", "exampleUz": "Mening fikrimcha ertalab sport qilish ajoyib odat.", "exampleRu": "На мой взгляд, утренний спорт — отличная привычка." },
+        { "id": "fc_tr_a2_06_2", "front": "Bence / Bana göre", "ipa": "[BEN-ce / ba-NA gö-RE]", "partOfSpeech": "zarf", "backUz": "Menimcha / Mening fikrimcha", "backRu": "По-моему / На мой взгляд", "example": "Bana göre sabah spor yapmak harika bir alışkanlık.", "exampleUz": "Mening fikrimcha ertalab sport qilish ajoyib odat.", "exampleRu": "На мой взгляд, утренний спорт — отличная привычка." },
         { "id": "fc_tr_a2_06_3", "front": "Sanmak (Sanırım)", "ipa": "[san-MAK / sa-NI-rım]", "partOfSpeech": "fiil", "backUz": "O‘ylamoq / taxmin qilmoq (≠ sanamoq: saymak)", "backRu": "Полагать / думать (≠ считать: saymak)", "example": "Sanırım toplantı saat üçte başlayacak.", "exampleUz": "Taxminimcha yig‘ilish soat uchda boshlanadi.", "exampleRu": "Думаю, собрание начнётся в три часа." },
         { "id": "fc_tr_a2_06_4", "front": "Katılmak (-a)", "ipa": "[ka-tıl-MAK]", "partOfSpeech": "fiil", "backUz": "Fikrga qo‘shilmoq / tadbirda qatnashmoq", "backRu": "Соглашаться / участвовать", "example": "Bu konuda sana tamamen katılıyorum.", "exampleUz": "Bu borada senga to‘liq qo‘shilaman.", "exampleRu": "В этом вопросе я полностью с тобой согласен." }
       ],
@@ -1775,7 +1775,7 @@
       "falseFriends": [
         { "turkish": "sanmak", "turkishMeaningUz": "o‘ylamoq / taxmin qilmoq", "turkishMeaningRu": "полагать / думать", "uzbekLookalike": "sanamoq", "uzbekMeaning": "1, 2, 3 deb sanamoq (TR: saymak)", "exampleTr": "Sanırım yarın hava bugün kadar soğuk olmaz." }
       ],
-      "culturalNoteUz": "Turkiyada «Rica ederim» ikki ma’noda ishlatiladi: «Teşekkür ederim» ga javob sifatida «Arzimaydi!», jumla boshida esa «Iltimos qilaman» («Rica etsem...») sifatida.",
+      "culturalNoteUz": "Turkiyada «Rica ederim» — «Teşekkür ederim» ga «Arzimaydi!» deb javob berishda, «Rica etsem...» esa muloyim iltimos qilishda («Iltimos qilsam...») keng ishlatiladi.",
       "culturalNoteRu": "Выражение «Rica ederim» в Турции используется как ответ «Пожалуйста / Не за что» на благодарность, а «Rica etsem...» — как мягкое «Не могли бы вы...».",
       "reviewStatus": "published"
     }

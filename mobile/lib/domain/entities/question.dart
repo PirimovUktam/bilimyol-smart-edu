@@ -172,6 +172,8 @@ class Question {
   final List<WordMatchPair> matchPairs;
   final List<String> orderedTokens;
   final String? sampleResponse;
+  final int? minWords;
+  final double? points;
   final List<RubricCriterion> rubricCriteria;
   final String? selfAssessmentNoticeUz;
   final String? selfAssessmentNoticeRu;
@@ -209,6 +211,8 @@ class Question {
     this.matchPairs = const [],
     this.orderedTokens = const [],
     this.sampleResponse,
+    this.minWords,
+    this.points,
     this.rubricCriteria = const [],
     this.selfAssessmentNoticeUz,
     this.selfAssessmentNoticeRu,
@@ -350,6 +354,8 @@ class Question {
     List<WordMatchPair>? matchPairs,
     List<String>? orderedTokens,
     String? sampleResponse,
+    int? minWords,
+    double? points,
     List<RubricCriterion>? rubricCriteria,
     String? selfAssessmentNoticeUz,
     String? selfAssessmentNoticeRu,
@@ -387,6 +393,8 @@ class Question {
       matchPairs: matchPairs ?? this.matchPairs,
       orderedTokens: orderedTokens ?? this.orderedTokens,
       sampleResponse: sampleResponse ?? this.sampleResponse,
+      minWords: minWords ?? this.minWords,
+      points: points ?? this.points,
       rubricCriteria: rubricCriteria ?? this.rubricCriteria,
       selfAssessmentNoticeUz:
           selfAssessmentNoticeUz ?? this.selfAssessmentNoticeUz,

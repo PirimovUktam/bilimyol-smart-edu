@@ -4,11 +4,11 @@
   "order": 7,
   "title": "TYS B2–C1 · Imtihon Strategiyasi va 4 Ko‘nikma Tayyorgarligi",
   "titleRu": "TYS B2–C1 · Стратегия экзамена и подготовка по 4 навыкам",
-  "description": "2025–2026 TYS 3 sessiyali formatiga (Okuma, Dinleme, Yazma, Konuşma) mos strategiya, vaqt boshqaruvi, chalg‘ituvchi tuzoqlarni yechish va baholash rubrikalari. BilimYo‘l mustaqil tayyorgarlik moduli — rasmiy YEE sertifikati o‘rnini bosmaydi.",
-  "descriptionRu": "Стратегии, тайм-менеджмент, разбор ловушек и рубрики оценивания по формату 3 сессий TYS 2025–2026 (Okuma, Dinleme, Yazma, Konuşma). Независимый подготовительный модуль BilimYo‘l — не является официальной сертификацией YEE.",
+  "description": "Rasmiy 2026 YEE TYS (180 daq, 100 ball, 3 sessiya) qoidalariga mos strategiya, vaqt boshqaruvi, chalg‘ituvchi tuzoqlar va 4 bo‘lim minimal barajlari (Okuma ≥8, Dinleme ≥6, Yazma ≥16, Konuşma ≥16; B2 46–69 / C1 70–100 + barcha barajlar). BilimYo‘l mustaqil tayyorgarlik moduli — rasmiy YEE sertifikati yoki MTT/Rasch kalibratsiyasi o‘rnini bosmaydi.",
+  "descriptionRu": "Стратегии, тайм-менеджмент, разбор ловушек и минимальные пороги 4 секций по официальным правилам YEE TYS 2026 (180 мин, 100 баллов: Okuma ≥8, Dinleme ≥6, Yazma ≥16, Konuşma ≥16; B2 46–69 / C1 70–100 при выполнении всех 4 минимумов). Независимый подготовительный модуль BilimYo‘l — не заменяет официальную сертификацию YEE и не претендует на калибровку MTT/Rasch.",
   "videoAssetId": "video_tr_tys",
   "provenance": [
-    "BilimYo‘l original TYS B2–C1 preparation curriculum aligned to the published 2025–2026 Yunus Emre Enstitüsü TYS 3-session, 4-skill structure (Okuma 40q/60m, Dinleme 30q/45m, Yazma 2 tasks/60m, Konuşma 8 tasks/15m). Independent simulation and prep — no official certification claim."
+    "BilimYo‘l original TYS B2–C1 preparation module aligned to official 2026-11-23 Yunus Emre Enstitüsü TYS rules (180 min total, 100 pts: Okuma 40q/60m/25p min 8; Dinleme 30q/45m/25p min 6; Yazma 2 tasks ≥125w & ≥200w / 60m / 25p min 16; Konuşma 1 independent + 7 interactive / 15m / 25p min 16; B2 = 46–69 & all 4 minimums, C1 = 70–100 & all 4 minimums; failing any minimum denies a certificate regardless of total score). Independent study prep — no official YEE certification or MTT/Rasch calibration claim."
   ],
   "lessons": [
     {
@@ -72,11 +72,11 @@
           "kind": "hook",
           "badgeUz": "1. Oturum Xaritasi · 50 ball",
           "badgeRu": "Карта 1-й сессии · 50 баллов",
-          "title": "Okuma (40 / 60 daq) + Dinleme (30 / ~45 daq)",
-          "titleRu": "Okuma (40 / 60 мин) + Dinleme (30 / ~45 мин)",
-          "turkishText": "Okuma: 40 soru · 60 dk · 25 puan  →  (Mola yok!)  →  Dinleme: 30 soru (6 metin) · ~45 dk · 25 puan",
-          "uzExplanation": "2025–2026 TYS formatida 1. Oturum jami 100 ballning yarmini (50 ball) beradi. Okuma da 1 savolga ~1,3 daqiqa ajrating, shunda oxirida 5–8 daqiqa zaxira vaqtingiz qoladi.",
-          "ruExplanation": "В формате TYS 2025–2026 1-я сессия даёт половину всех баллов (50 из 100). В Okuma тратьте не более 1,3 мин на вопрос, оставляя 5–8 минут в резерве."
+          "title": "Okuma (40 savol / 60 daq, min. 8) + Dinleme (30 savol / 45 daq, min. 6)",
+          "titleRu": "Okuma (40 вопр. / 60 мин, мин. 8) + Dinleme (30 вопр. / 45 мин, мин. 6)",
+          "turkishText": "Okuma: 40 soru · 60 dk · 25 puan (min. 8)  →  (Mola yok!)  →  Dinleme: 30 soru · 45 dk · 25 puan (min. 6)",
+          "uzExplanation": "Rasmiy YEE TYS formatida (jami 180 daq, 100 ball) 1. Oturum 50 ball beradi. Sertifikat olish uchun Okuma dan kamida 8/25 va Dinleme dan kamida 6/25 ball olish majburiy — istalgan bo‘lim minimumi bajarilmasa, umumiy balldan qat’i nazar sertifikat berilmaydi! Okuma da 1 savolga ~1,3 daqiqa ajrating.",
+          "ruExplanation": "В официальном формате YEE TYS (всего 180 мин, 100 баллов) 1-я сессия даёт 50 баллов. Обязательные минимумы: Okuma ≥8/25 и Dinleme ≥6/25 — недобор порога в любой секции лишает сертификата независимо от суммы баллов! В Okuma тратьте ~1,3 мин на вопрос."
         },
         {
           "kind": "vocab",
@@ -95,7 +95,7 @@
           "badgeRu": "Детектор ловушек №1",
           "title": "Keskin umumlashtirish tuzog‘i (Aşırı Genelleme)",
           "titleRu": "Ловушка крайнего обобщения",
-          "turkishText": "Matn: «bazı uzmanlar / çoğunlukla»  ↔  Tuzoq variant: «tüm uzmanlar / yalnızca / kesinlikle / hiçbir zaman»",
+          "turkishText": "Metin: «bazı uzmanlar / çoğunlukla»  ↔  Çeldirici: «tüm uzmanlar / yalnızca / kesinlikle / hiçbir zaman»",
           "uzExplanation": "TYS matnlari ehtiyotkor ilmiy tilda («çoğunlukla, kimi zaman, büyük ölçüde») yoziladi. Variantda «yalnızca, sadece, kesinlikle, tümüyle» tursa, matnda aynan shunday qat’iy cheklov borligini 2 marta tekshiring.",
           "ruExplanation": "Тексты TYS написаны академически сдержанно («çoğunlukla, kimi zaman»). Слова «yalnızca, kesinlikle, tümüyle» в вариантах почти всегда служат дистракторами."
         },
@@ -115,11 +115,11 @@
           "badgeRu": "Узбекский ↔ Турецкий · Ловушка",
           "title": "«Salt / Yalnızca» va ikki karra inkor tuzog‘i",
           "titleRu": "Ловушка двойного отрицания",
-          "turkishText": "«göz ardı edilemez» (= e’tiborsiz qoldirib bo‘lmaydi → MUHIM!)  |  «yadsınamaz» (= inkor etib bo‘lmaydi → HAQIQAT!)",
+          "turkishText": "«göz ardı edilemez»  |  «yadsınamaz»",
           "uzExplanation": "«Yadsınamaz», «küçümsenemez», «göz ardı edilemez» so‘zlari shaklan inkor (-maz), lekin ma’nonan KUCHLI TASDIQDIR! O‘zbek talabalari ko‘pincha «-maz» ni ko‘rib inkor variantni belgilab qo‘yadi.",
           "ruExplanation": "Формы «yadsınamaz» (нельзя отрицать), «küçümsenemez» (нельзя недооценивать), «göz ardı edilemez» грамматически отрицательны, но по смыслу означают сильное УТВЕРЖДЕНИЕ.",
           "wrongUzbekTransfer": "«Etkisi yadsınamaz» → «Ta’siri yo‘q» deb tushunish (❌)",
-          "naturalTurkish": "«Etkisi yadsınamaz» = «Ta’siri inkor etib bo‘lmas darajada katta!» (✅)"
+          "naturalTurkish": "Bu yöntemin etkisi yadsınamaz."
         }
       ],
       "grammarLab": {
@@ -194,7 +194,7 @@
           "skillDomain": "tys",
           "questionType": "multiple_choice",
           "difficulty": "hard",
-          "text": "Yuqoridagi parchadan quyidagilardan qaysi biriga ERIŞILABİLİR (to‘g‘ri xulosa chiqarish mumkin)?",
+          "text": "Yuqoridagi parchadan quyidagilardan qaysi biriga ULAŞILABİLİR (to‘g‘ri xulosa chiqarish mumkin)?",
           "textRu": "Какой вывод МОЖНО сделать из приведённого отрывка формата TYS?",
           "options": [
             "Mikro o‘rmonlar bioxilma-xillikni tez oshirsa-da, shahar isishi muammosini boshqa ekologik choralar bilan birga hal qiladi",
@@ -219,10 +219,15 @@
           "skillDomain": "tys",
           "questionType": "fill_blank",
           "difficulty": "hard",
-          "text": "Dinleme va Okuma matnlarida kutilgan fikrni teskari burib haqiqiy xulosani kirituvchi 3 so‘zli burilish bog‘lovchisini («biroq / ammo» ma’nosida: ne ___ ___) to‘ldiring:",
-          "textRu": "Дополните трёхсловный союз поворота смысла («однако / но»), часто вводящий верный ответ в TYS:",
-          "blankTemplate": "Proje ilk bakışta ucuz görünüyor; ___ ___ ___ uzun vadede bakım giderleri bütçeyi aşıyor.",
-          "acceptedAnswers": ["ne var ki", "Ne var ki"],
+          "text": "Dinleme va Okuma matnlarida kutilgan fikrni teskari burib haqiqiy xulosani kirituvchi 3 so‘zli burilish bog‘lovchisini («biroq / ammo» ma’nosida) to‘liq yozing:",
+          "textRu": "Впишите трёхсловный союз поворота смысла («однако / но»), часто вводящий верный ответ в TYS:",
+          "blankTemplate": "Proje ilk bakışta ucuz görünüyor; ___ uzun vadede bakım giderleri bütçeyi aşıyor.",
+          "acceptedAnswers": [
+            "ne var ki",
+            "Ne var ki",
+            "Proje ilk bakışta ucuz görünüyor; ne var ki uzun vadede bakım giderleri bütçeyi aşıyor",
+            "Proje ilk bakışta ucuz görünüyor; ne var ki uzun vadede bakım giderleri bütçeyi aşıyor."
+          ],
           "explanation": "«Ne var ki» («biroq / ammo shuni aytish kerakki») TYS Okuma va Dinleme matnlarida burilish nuqtasini bildiruvchi eng mashhur 3 so‘zli bog‘lovchidir («ki» alohida yoziladi!).",
           "explanationRu": "«Ne var ki» («однако») — один из самых частых маркеров смены аргументации в текстах TYS.",
           "wrongFeedback": "«Ne ... ki» qolipidagi 3 so‘zli qarama-qarshilik bog‘lovchisini yozing («ki» alohida yoziladi).",
@@ -286,7 +291,7 @@
           "backUz": "Biroq / ammo (Dinleme & Okuma burilish signali)",
           "backRu": "Однако / тем не менее (сигнал поворота в TYS)",
           "example": "Plan kusursuzdu; ne var ki bütçe yetersiz kaldı.",
-          "exampleUz": "Reja mukammal edi; biroq byudjet yetmay qoldi.",
+          "exampleUz": "Reja mukammal edi; biroq budjet yetmay qoldi.",
           "exampleRu": "План был безупречен; однако бюджета не хватило."
         },
         {
@@ -307,19 +312,19 @@
           "skillDomain": "tys",
           "questionType": "multiple_choice",
           "difficulty": "medium",
-          "text": "2025–2026 TYS formatiga ko‘ra 1. Oturum (Okuma va Dinleme) qanday tuzilgan?",
-          "textRu": "Как организована 1-я сессия (Okuma и Dinleme) в формате TYS 2025–2026?",
+          "text": "Rasmiy YEE TYS formatiga ko‘ra 1. Oturum (Okuma va Dinleme) qanday tuzilgan?",
+          "textRu": "Как организована 1-я сессия (Okuma и Dinleme) в официальном формате YEE TYS?",
           "options": [
-            "Okuma (40 savol, 60 daq) tugagach tanaffussiz darhol Dinleme (30 savol, ~45 daq) boshlanadi; jami 50 ball",
+            "Okuma (40 savol, 60 daq, min. 8) tugagach tanaffussiz darhol Dinleme (30 savol, 45 daq, min. 6) boshlanadi; jami 50 ball",
             "Okuma (20 savol, 30 daq) dan keyin 30 daqiqalik tanaffus berilib, so‘ng Dinleme o‘tkaziladi",
             "Dinleme bo‘limi 2. Oturumda Yazma bilan birga o‘tkaziladi",
             "Okuma va Dinleme birgalikda jami 25 ball beradi"
           ],
           "correctIndex": 0,
-          "explanation": "1. Oturumda Okuma (40 savol / 60 daq / 25 ball) va Dinleme (30 savol / ~45 daq / 25 ball) uzluksiz ketma-ket o‘tkaziladi; 15 daqiqalik tanaffus 1- va 2-sessiyalar o‘rtasida bo‘ladi.",
-          "explanationRu": "В 1-й сессии Okuma (40 вопр./60 мин/25 б.) и Dinleme (30 вопр./~45 мин/25 б.) идут подряд без перерыва; 15-минутный перерыв — перед 2-й сессией.",
+          "explanation": "1. Oturumda Okuma (40 savol / 60 daq / 25 ball, min. 8) va Dinleme (30 savol / 45 daq / 25 ball, min. 6) uzluksiz ketma-ket o‘tkaziladi; 15 daqiqalik tanaffus 1- va 2-sessiyalar o‘rtasida bo‘ladi.",
+          "explanationRu": "В 1-й сессии Okuma (40 вопр./60 мин/25 б., мин. 8) и Dinleme (30 вопр./45 мин/25 б., мин. 6) идут подряд без перерыва; 15-минутный перерыв — перед 2-й сессией.",
           "explanations": [
-            "To‘g‘ri! 40+30=70 savol, 25+25=50 ball, tanaffussiz 1. Oturum.",
+            "To‘g‘ri! 40+30=70 savol, 60+45=105 daqiqa, 25+25=50 ball (barajlar: Okuma ≥8, Dinleme ≥6).",
             "Okuma 40 savol / 60 daqiqa va Dinleme bilan orada tanaffus yo‘q.",
             "2. Oturum faqat Yazma (60 daq, 2 vazifa) dan iborat.",
             "Har biri alohida 25 balldan — jami 50 ball."
@@ -472,9 +477,9 @@
           "badgeRu": "Карта 2-й сессии · 25 баллов",
           "title": "60 daqiqa = 20 daq (1-vazifa) + 40 daq (2-vazifa)",
           "titleRu": "60 мин = 20 мин (Задание 1) + 40 мин (Задание 2)",
-          "turkishText": "1. Bölüm: ≥125 kelime (Dilekçe / E-posta / Grafik) · 20 dk  |  2. Bölüm: ≥200 kelime (Kompozisyon) · 40 dk",
-          "uzExplanation": "1-vazifaga 20 daqiqadan ortiq vaqt sarflamang! 1-vazifada maqsadga aniq yetib (135–155 so‘z), asosiy kuchni 2-vazifa argumentativ essesiga (220–260 so‘z) yo‘naltiring.",
-          "ruExplanation": "Не тратьте больше 20 минут на 1-е задание (оптимально 135–155 слов), чтобы спокойно раскрыть 2-е эссе (220–260 слов)."
+          "turkishText": "1. Bölüm: ≥125 kelime (Dilekçe / E-posta / Grafik) · 20 dk  |  2. Bölüm: ≥200 kelime (Kompozisyon) · 40 dk  |  Baraj: en az 16/25 puan",
+          "uzExplanation": "Yazma bo‘limida sertifikat uchun kamida 16/25 ball to‘plash majburiy — 16 dan past ball olinsa, umumiy ball 46+ yoki 70+ bo‘lsa ham sertifikat berilmaydi! 1-vazifaga 20 daqiqadan ortiq vaqt sarflamang (135–155 so‘z), asosiy kuchni 2-vazifa essesiga (220–260 so‘z) yo‘naltiring.",
+          "ruExplanation": "Обязательный минимум в секции Yazma — 16 из 25 баллов: при результате ниже 16 сертификат не выдаётся независимо от общей суммы! Тратьте не более 20 мин на 1-е задание (135–155 слов) и 40 мин на 2-е эссе (220–260 слов)."
         },
         {
           "kind": "vocab",
@@ -482,7 +487,7 @@
           "badgeRu": "Задание 1 · Заявление и график",
           "title": "Dilekçe va grafik tahlilining oltin qoliplari",
           "titleRu": "Золотые формулы заявления и описания графика",
-          "turkishText": "Dilekçe: ... Müdürlüğü'ne / Gereğini saygılarımla arz ederim  |  Grafik: belirgin bir artış / yatay seyir / %... oranında gerileme",
+          "turkishText": "Dilekçe: ... Müdürlüğüne / Gereğini saygılarımla arz ederim  |  Grafik: belirgin bir artış / yatay seyir / %... oranında gerileme",
           "uzExplanation": "Dilekçeda: yuqori o‘ngda sana, markazda muassasa nomi (katta harf yoki bosh harflar), aniq sabab + talab, pastda «Gereğini saygılarımla arz ederim», ism-imzo va manzil bo‘lishi shart.",
           "ruExplanation": "В dilekçe обязательны адресат, чёткое изложение причины и просьбы, финал «Gereğini saygılarımla arz ederim» и подпись. В графике сравнивайте тренды, а не перечисляйте все цифры."
         },
@@ -492,7 +497,7 @@
           "badgeRu": "Задание 2 · Каркас из 4 абзацев",
           "title": "C1 Kompozitsiyasi arxitekturasi (220–260 so‘z)",
           "titleRu": "Архитектура эссе C1 (220–260 слов)",
-          "turkishText": "1) Giriş (40–50s): kontekst + aniq tezis  →  2) Gelişme 1 (65–80s): 1-dalil + misol  →  3) Gelişme 2 (65–80s): 2-dalil + qarshi fikrga javob  →  4) Sonuç (40–50s): sintez",
+          "turkishText": "1) Giriş (40–50 kelime): bağlam + tez  →  2) Gelişme 1 (65–80 kelime): 1. kanıt + örnek  →  3) Gelişme 2 (65–80 kelime): 2. kanıt + çürütme  →  4) Sonuç (40–50 kelime): sentez",
           "uzExplanation": "Qarshi fikrni tan olib, keyin unga munosib javob berish («Her ne kadar ... savunulsa da, uzun vadede ...») yozma ishni darhol C1 mezoniga olib chiqadi!",
           "ruExplanation": "Уступка и опровержение контраргумента («Her ne kadar ... savunulsa da...») — главный маркер эссе уровня C1."
         },
@@ -512,7 +517,7 @@
           "badgeRu": "Проверка орфографии TYS",
           "title": "Eng ko‘p ball yeydigan 3 imlo xatosi",
           "titleRu": "3 орфографические ошибки, снижающие балл",
-          "turkishText": "1) Bog‘lovchi «de/da» alohida («Ben de»)  |  2) «Her şey / hiç kimse» alohida  |  3) «birçok / birkaç» qo‘shib!",
+          "turkishText": "1) Bağlaç «de/da» ayrı («Ben de»)  |  2) «Her şey / hiç kimse» ayrı  |  3) «birçok / birkaç» bitişik!",
           "uzExplanation": "O‘zbek tilida «hamma narsa» ikki so‘z, turkchada ham «her şey» HAMISHA alohida yoziladi! «Birçok» va «birkaç» esa qo‘shib yoziladi; «yalnız» («yanlız» emas) va «yanlış» («yalnış» emas) imlosini tekshiring.",
           "ruExplanation": "«Her şey» всегда пишется раздельно, «birçok / birkaç» — слитно; проверяйте частые ловушки «yalnız» (не yanlız) и «yanlış» (не yalnış).",
           "wrongUzbekTransfer": "Herşey çok yanlız ve bende bunu biliyorum. (❌ 3 ta imlo xatosi)",
@@ -646,8 +651,8 @@
           ],
           "selfAssessmentNoticeUz": "Ushbu TYS 2-vazifa (≥200 so‘z) namunasi va 4 mezonli rubrika o‘z-o‘zini baholash uchun mo‘ljallangan (rasmiy YEE baholashi emas).",
           "selfAssessmentNoticeRu": "Образец Задания 2 (≥200 слов) и рубрика из 4 критериев предназначены для самооценки (не является официальной оценкой YEE).",
-          "explanation": "Namuna esse ~225 so‘zdan iborat bo‘lib, aniq tezis, ikki rivojlantirish abzatsi, qarshi fikrga diplomatik javob va sintez xulosasini C1 registrida jamlaydi.",
-          "explanationRu": "Образец содержит ~225 слов и объединяет ясный тезис, два абзаца аргументации с опровержением контраргумента и вывод на уровне C1."
+          "explanation": "Namuna esse ~220 so‘zdan iborat bo‘lib, aniq tezis, ikki rivojlantirish abzatsi, qarshi fikrga diplomatik javob va sintez xulosasini C1 registrida jamlaydi.",
+          "explanationRu": "Образец содержит ~220 слов и объединяет ясный тезис, два абзаца аргументации с опровержением контраргумента и вывод на уровне C1."
         }
       },
       "uzbekTrap": {
@@ -715,7 +720,7 @@
           "front": "Öte yandan",
           "ipa": "[ö-TE yan-DAN]",
           "partOfSpeech": "bağlaç öbeği",
-          "backUz": "Boshqa tomondan (2-nuqtai nazarga o‘tish)",
+          "backUz": "Boshqa tomondan (2-nuqtayi nazarga o‘tish)",
           "backRu": "С другой стороны (переход к контраргументу)",
           "example": "Öte yandan, denetimsiz büyüme çevreye zarar verebilir.",
           "exampleUz": "Boshqa tomondan, nazoratsiz o‘sish atrof-muhitga zarar yetkazishi mumkin.",
@@ -728,19 +733,19 @@
           "skillDomain": "tys",
           "questionType": "multiple_choice",
           "difficulty": "medium",
-          "text": "2025–2026 TYS 2. Oturum (Yazma) dagi 2 ta vazifaning rasmiy minimal so‘z va vaqt taqsimoti qaysi variantda aniq berilgan?",
-          "textRu": "Какой вариант точно отражает минимальный объём и время двух заданий TYS Yazma?",
+          "text": "Rasmiy YEE TYS 2. Oturum (Yazma) dagi 2 ta vazifaning minimal so‘z, vaqt va baraj talabi qaysi variantda aniq berilgan?",
+          "textRu": "Какой вариант точно отражает минимальный объём, время и пороговый балл двух заданий TYS Yazma?",
           "options": [
-            "1-vazifa: ≥125 so‘z (20 daq, dilekçe/form/grafik) · 2-vazifa: ≥200 so‘z (40 daq, kompozitsiya) — jami 60 daq / 25 ball",
+            "1-vazifa: ≥125 so‘z (20 daq) · 2-vazifa: ≥200 so‘z (40 daq) — jami 60 daq / 25 ball, minimal baraj 16 ball",
             "1-vazifa: ≥50 so‘z (10 daq) · 2-vazifa: ≥100 so‘z (50 daq) — jami 60 daq / 50 ball",
             "Faqat 1 ta ≥350 so‘zlik ilmiy maqola — 90 daqiqa / 25 ball",
             "1-vazifa: ≥250 so‘z (40 daq) · 2-vazifa: ≥100 so‘z (20 daq) — jami 60 daq / 25 ball"
           ],
           "correctIndex": 0,
-          "explanation": "TYS Yazma 60 daqiqa (25 ball): 1. Bölüm ≥125 so‘z (20 daq), 2. Bölüm ≥200 so‘z (40 daq).",
-          "explanationRu": "TYS Yazma (60 мин, 25 б.): Задание 1 — ≥125 слов (20 мин), Задание 2 — ≥200 слов (40 мин).",
+          "explanation": "TYS Yazma 60 daqiqa (25 ball, minimal baraj 16 ball): 1. Bölüm ≥125 so‘z (20 daq), 2. Bölüm ≥200 so‘z (40 daq).",
+          "explanationRu": "TYS Yazma (60 мин, 25 б., обязательный минимум 16 б.): Задание 1 — ≥125 слов (20 мин), Задание 2 — ≥200 слов (40 мин).",
           "explanations": [
-            "To‘g‘ri! 20+40=60 daqiqa, ≥125 va ≥200 so‘z, jami 25 ball.",
+            "To‘g‘ri! 20+40=60 daqiqa, ≥125 va ≥200 so‘z, jami 25 ball va majburiy 16 ballik minimal baraj.",
             "So‘z chegarasi va ball qiymati noto‘g‘ri ko‘rsatilgan.",
             "Yazma 1 ta emas, 2 ta alohida vazifadan iborat.",
             "1- va 2-vazifalarning so‘z hamda vaqt ko‘rsatkichlari teskari almashtirilgan."
@@ -847,7 +852,7 @@
       "sceneVisualAltUz": "TYS og‘zaki imtihon simulyatsiyasi: suhbat stoli, mavzu kartasi va vaqt ko‘rsatkichi.",
       "sceneVisualAltRu": "Симуляция устного экзамена TYS: стол собеседования, карточка темы и таймер.",
       "hookUz": "TYS 3. Oturum atigi 15 daqiqa davom etadi, ammo 100 balldan 25 ballini beradi! 1 ta Bağımsız Konuşma (5 daq) + 7 ta Karşılıklı Konuşma savoli (10 daq) da hayajondan qotib qolmaslikning siri — tayyor og‘zaki ko‘priklar!",
-      "hookRu": "3-я сессия TYS длится всего ~15 минут, но приносит 25 баллов из 100! Секрет уверенности в 5-минутном монологе и 7 вопросах интервью — готовые речевые мостики.",
+      "hookRu": "3-я сессия TYS длится всего 15 минут, но приносит 25 баллов из 100 (обязательный минимум — 16)! Секрет уверенности в 5-минутном монологе и 7 вопросах интервью — готовые речевые мостики.",
       "dialogueAudioId": "audio_tr_tys_03",
       "dialogueLines": [
         {
@@ -891,11 +896,11 @@
           "kind": "hook",
           "badgeUz": "3. Oturum Xaritasi · 25 ball",
           "badgeRu": "Карта 3-й сессии · 25 баллов",
-          "title": "8 vazifa · ~15 daqiqa (1 Monolog + 7 Intervyu)",
-          "titleRu": "8 заданий · ~15 мин (1 монолог + 7 вопросов)",
-          "turkishText": "1) Bağımsız Konuşma (~5 dk): mustaqil monolog  |  2) Karşılıklı Konuşma (~10 dk): 7 savollik intervyu",
-          "uzExplanation": "Konuşma sessiyasida 4 mezon baholanadi: ravonlik (akıcılık), leksik-grammatik boylik, talaffuz tushunarliligi (anlaşılırlık — aksent uchun ball ayirilmaydi!) va mavzuni chuqur yoritish.",
-          "ruExplanation": "Оцениваются 4 критерия: беглость, лексико-грамматическое разнообразие, понятность произношения (акцент не штрафуется, если речь ясна) и глубина раскрытия темы."
+          "title": "8 vazifa · 15 daqiqa (1 Monolog + 7 Intervyu · min. 16/25)",
+          "titleRu": "8 заданий · 15 мин (1 монолог + 7 вопросов · мин. 16/25)",
+          "turkishText": "1) Bağımsız Konuşma (~5 dk): 1 monolog  |  2) Karşılıklı Konuşma (~10 dk): 7 soru  |  Baraj: en az 16/25 puan",
+          "uzExplanation": "Konuşma sessiyasida sertifikat uchun kamida 16/25 ball olish shart (jami TYS 180 daq / 100 ball; 4 baraj: Okuma ≥8, Dinleme ≥6, Yazma ≥16, Konuşma ≥16). 4 mezon baholanadi: ravonlik (akıcılık), leksik-grammatik boylik, talaffuz tushunarliligi (anlaşılırlık — aksent uchun ball ayirilmaydi!) va mavzuni chuqur yoritish.",
+          "ruExplanation": "Обязательный минимум в секции Konuşma — 16 из 25 баллов (весь TYS — 180 мин / 100 баллов; минимумы: Okuma ≥8, Dinleme ≥6, Yazma ≥16, Konuşma ≥16). Оцениваются 4 критерия: беглость, лексико-грамматическое разнообразие, понятность произношения и глубина раскрытия темы."
         },
         {
           "kind": "vocab",
@@ -903,7 +908,7 @@
           "badgeRu": "Bağımsız Konuşma · 5 мин",
           "title": "5 daqiqalik monologning 4 bosqichli formulasi",
           "titleRu": "4-шаговая формула 5-минутного монолога",
-          "turkishText": "1) Giriş (30s): «Bugün ... konusuna değinmek istiyorum» → 2) 2 Dalil + Misol (3 daq) → 3) Qarshi nuqta (1 daq) → 4) Yakun (30s): «Toparlamak gerekirse...»",
+          "turkishText": "1) Giriş (30 sn): «Bugün ... konusuna değinmek istiyorum» → 2) 2 Kanıt + Örnek (3 dk) → 3) Karşı bakış açısı (1 dk) → 4) Sonuç (30 sn): «Toparlamak gerekirse...»",
           "uzExplanation": "Monologda «nima deyishimni bilmay qoldim» holatiga tushmaslik uchun mavzuni 3 qatlamda kengaytiring: Shaxsiy tajriba → Jamiyat/Turkiya-O‘zbekiston qiyosi → Kelajak bashorati.",
           "ruExplanation": "Чтобы уверенно заполнить 5 минут без «воды», раскрывайте тему в 3 слоях: личный опыт → общество / сравнение стран → прогноз на будущее."
         },
@@ -933,7 +938,7 @@
           "badgeRu": "Произношение и интонация",
           "title": "Aksent emas, TUSHUNARLILIK va URG‘U muhim!",
           "titleRu": "Важна понятность и ударение, а не отсутствие акцента",
-          "turkishText": "Anlaşılırlık > Aksansızlık  |  Diqqat: «ö/ü/ı» unlilarini va «çalışmak / düşünmek» false-friendlarini aniq ayting!",
+          "turkishText": "Anlaşılırlık > Aksansızlık  |  «ö/ü/ı» ünlüleri ve «çalışmak / düşünmek» ayrımına dikkat!",
           "uzExplanation": "O‘zbekcha yengil aksent TYS da muammo emas! Eng muhimi — so‘z ma’nosini o‘zgartiradigan «ı/i», «o/ö», «u/ü» unlilari va false-friendlarni (masalan, «anlamak» o‘rniga «düşünmek» demaslik) aniq saqlashdir.",
           "ruExplanation": "Лёгкий акцент не снижает балл на TYS; главное — чёткое различение смыслоразличительных гласных (ı/i, o/ö, u/ü) и отсутствие ложных друзей переводчика.",
           "wrongUzbekTransfer": "Sizi çok iyi düşündüm, hazır cevap vereyim. (❌ 2 ta false friend)",
@@ -1039,8 +1044,18 @@
           "difficulty": "medium",
           "text": "Intervyuda tushunmagan savolni xushmuomalalik bilan qayta so‘rash gapini to‘g‘ri tartibda yig‘ing:",
           "textRu": "Соберите вежливую фразу для переспроса вопроса на интервью TYS:",
-          "orderedTokens": ["Affedersiniz,", "soruyu", "yeniden", "ifade", "edebilir", "misiniz?"],
-          "acceptedAnswers": ["Affedersiniz, soruyu yeniden ifade edebilir misiniz?", "Affedersiniz soruyu yeniden ifade edebilir misiniz"],
+          "orderedTokens": [
+            "Affedersiniz,",
+            "soruyu",
+            "yeniden",
+            "ifade",
+            "edebilir",
+            "misiniz?"
+          ],
+          "acceptedAnswers": [
+            "Affedersiniz, soruyu yeniden ifade edebilir misiniz?",
+            "Affedersiniz soruyu yeniden ifade edebilir misiniz"
+          ],
           "explanation": "«Affedersiniz, soruyu yeniden ifade edebilir misiniz?» — TYS intervyusida tushunarsiz savolni madaniy aniqlashtirishning eng tabiiy shakli.",
           "explanationRu": "«Affedersiniz, soruyu yeniden ifade edebilir misiniz?» — вежливая просьба переформулировать вопрос.",
           "wrongFeedback": "«Affedersiniz,» bilan boshlang va «edebilir misiniz?» savol shaklini oxiriga qo‘ying.",
@@ -1125,19 +1140,19 @@
           "skillDomain": "tys",
           "questionType": "multiple_choice",
           "difficulty": "medium",
-          "text": "2025–2026 TYS 3. Oturum (Konuşma) ning aniq tuzilmasi qaysi?",
-          "textRu": "Какова точная структура 3-й сессии TYS (Konuşma)?",
+          "text": "Rasmiy YEE TYS 3. Oturum (Konuşma) ning aniq tuzilmasi va minimal baraji qaysi?",
+          "textRu": "Каковы точная структура и минимальный порог 3-й сессии TYS (Konuşma)?",
           "options": [
-            "Jami 8 vazifa (~15 daq, 25 ball): 1 ta Bağımsız Konuşma (~5 daq) + 7 ta Karşılıklı Konuşma savoli (~10 daq)",
+            "Jami 8 vazifa (15 daq, 25 ball, min. 16 ball): 1 ta Bağımsız Konuşma + 7 ta Karşılıklı Konuşma savoli",
             "Faqat 2 ta yozma tarjima vazifasi (~30 daq, 25 ball)",
             "15 daqiqa davomida 2 nomzodning o‘zaro bahsi, yakka monologsiz",
             "3 ta 10 daqiqalik ilmiy ma’ruza (jami 30 daq, 50 ball)"
           ],
           "correctIndex": 0,
-          "explanation": "TYS Konuşma 8 vazifadan (1 ta Bağımsız Konuşma ~5 daq + 7 ta Karşılıklı Konuşma ~10 daq) iborat bo‘lib, jami ~15 daqiqa va 25 ballni tashkil etadi.",
-          "explanationRu": "TYS Konuşma состоит из 8 заданий: 1 монолог (~5 мин) + 7 вопросов интервью (~10 мин), итого ~15 минут и 25 баллов.",
+          "explanation": "TYS Konuşma 8 vazifadan (1 ta Bağımsız Konuşma + 7 ta Karşılıklı Konuşma) iborat bo‘lib, jami 15 daqiqa, 25 ball va kamida 16 ballik majburiy barajga ega.",
+          "explanationRu": "TYS Konuşma состоит из 8 заданий: 1 независимый монолог + 7 интерактивных вопросов, всего 15 минут, 25 баллов и обязательный минимум 16 баллов.",
           "explanations": [
-            "To‘g‘ri! 1 + 7 = 8 vazifa, ~15 daqiqa, 25 ball.",
+            "To‘g‘ri! 1 + 7 = 8 vazifa, 15 daqiqa, 25 ball, majburiy minimal baraj — 16 ball.",
             "Konuşma og‘zaki bo‘lim, yozma tarjima emas.",
             "TYS da albatta yakka Bağımsız Konuşma monologi mavjud.",
             "Vaqt 15 daqiqa atrofida va vazni 25 ball."
@@ -1175,22 +1190,22 @@
           "skillDomain": "tys",
           "questionType": "multiple_choice",
           "difficulty": "medium",
-          "text": "TYS umumiy 100 ballik tizimida B2 va C1 darajalari uchun e’lon qilingan ball oraliqlari qaysi?",
-          "textRu": "Какие диапазоны баллов из 100 соответствуют уровням B2 и C1 в официальной шкале TYS?",
+          "text": "Rasmiy YEE TYS (180 daq, 100 ball) qoidasiga ko‘ra B2 va C1 sertifikatini olish uchun umumiy ball va bo‘lim barajlari qanday bo‘lishi shart?",
+          "textRu": "Каковы официальные требования YEE TYS (180 мин, 100 баллов) по общему баллу и секционным минимумам для сертификатов B2 и C1?",
           "options": [
-            "B2: 46–69 ball · C1: 70–100 ball (har 4 ko‘nikmadan 25 balldan)",
-            "B2: 20–40 ball · C1: 41–60 ball",
-            "B2: 80–89 ball · C1: 90–100 ball",
-            "Faqat Okuma va Yazma hisoblanadi, Konuşma ball bermaydi"
+            "B2: 46–69 ball · C1: 70–100 ball HAMDA barcha 4 bo‘lim minimumi bajarilishi shart (Okuma ≥8, Dinleme ≥6, Yazma ≥16, Konuşma ≥16)",
+            "Faqat umumiy 46+ ball to‘plash kifoya, bo‘limlardagi minimal baraj talab qilinmaydi",
+            "B2: 80–89 ball · C1: 90–100 ball, har bir bo‘limdan kamida 20 ball",
+            "Faqat Okuma va Yazma hisoblanadi, Konuşma sertifikatga ta’sir qilmaydi"
           ],
           "correctIndex": 0,
-          "explanation": "4 ta ko‘nikma × 25 ball = 100 ball; e’lon qilingan TYS mezoniga ko‘ra 46–69 ball B2, 70–100 ball C1 darajasiga mos keladi (eslatma: BilimYo‘l mock natijasi faqat taxminiy o‘quv ko‘rsatkichidir).",
-          "explanationRu": "4 навыка × 25 баллов = 100; по шкале TYS 46–69 баллов соответствует B2, 70–100 — C1 (результат пробника BilimYo‘l является ориентировочной оценкой).",
+          "explanation": "4 ta ko‘nikma × 25 ball = 100 ball (jami 180 daqiqa). Rasmiy YEE qoidasiga ko‘ra B2 = 46–69 ball, C1 = 70–100 ball HAMDA barcha 4 bo‘lim minimumi (Okuma ≥8, Dinleme ≥6, Yazma ≥16, Konuşma ≥16) bajarilishi shart; istalgan bitta bo‘lim barajidan o‘tilmasa, umumiy balldan qat’i nazar sertifikat berilmaydi (eslatma: BilimYo‘l sinovlari mustaqil mashq bo‘lib, rasmiy YEE sertifikati yoki MTT/Rasch kalibratsiyasini bermaydi).",
+          "explanationRu": "4 навыка × 25 баллов = 100 (всего 180 минут). По официальным правилам YEE: B2 = 46–69 баллов, C1 = 70–100 баллов И обязательное выполнение всех 4 секционных минимумов (Okuma ≥8, Dinleme ≥6, Yazma ≥16, Konuşma ≥16); недобор минимума хотя бы в одной секции лишает сертификата независимо от суммы баллов (пробники BilimYo‘l — независимая тренировка без официальной сертификации YEE и без калибровки MTT/Rasch).",
           "explanations": [
-            "To‘g‘ri! 46–69 (B2) va 70–100 (C1) — TYS ning 4 ko‘nikmali 100 ballik shkalasi.",
-            "Bu oraliqlar haqiqiy TYS shkalasidan ancha past.",
-            "Bu chegaralar haddan tashqari yuqori ko‘rsatilgan.",
-            "Barcha 4 ko‘nikma teng 25 balldan ulushga ega."
+            "To‘g‘ri! B2 (46–69) va C1 (70–100) uchun umumiy ball bilan birga barcha 4 bo‘lim minimumi (8/6/16/16) majburiy.",
+            "Xato: bitta bo‘lim minimumidan past ball olinganda umumiy ball 70+ bo‘lsa ham sertifikat berilmaydi.",
+            "Bu chegaralar rasmiy TYS shkalasidan haddan tashqari yuqori ko‘rsatilgan.",
+            "Barcha 4 ko‘nikma teng 25 balldan ulushga va alohida majburiy barajga ega."
           ]
         }
       ],

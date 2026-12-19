@@ -55,7 +55,7 @@
     "isPlacement": true,
     "text": "Klinikaga qo‘ng‘iroq qilib payshanbadagi qabulingizni jumaga ko‘chirishni xushmuomalalik bilan so‘rang:",
     "textRu": "Вежливо попросите по телефону перенести приём у стоматолога с четверга на пятницу:",
-    "contextSnippet": "Sekreter: Diş kliniği, buyurun nasıl yardımcı olabilirim?\nHasta: ___",
+    "contextSnippet": "Sekreter: Diş kliniği, buyurun, nasıl yardımcı olabilirim?\nHasta: ___",
     "questionType": "multiple_choice",
     "evaluationMode": "deterministic",
     "options": [
@@ -233,7 +233,7 @@
       "titleUz": "Diagnostika · Dinleme",
       "titleRu": "Диагностика · Аудирование",
       "source": "/lesson-media/turkish/audio_tr_place_02.mp3",
-      "transcript": "Emel: Hafta sonu Kapadokya'ya mı gitsek yoksa Bursa'ya mı? Balon turu hep hayalimdi.\nAhmet: Hava durumuna baktım: cumartesi Kapadokya'da sert rüzgâr varmış, balonlar uçmayabilir. Bursa'ya ise deniz otobüsüyle iki saatte ulaşabiliyoruz.\nEmel: Haklısın, o zaman balon turunu mayısa erteleyelim; bu hafta sonu Bursa'da Uludağ'ı ve tarihi hanları gezelim.",
+      "transcript": "Emel: Hafta sonu Kapadokya'ya mı gitsek yoksa Bursa'ya mı? Balon turu hep hayalimdi.\nAhmet: Hava durumuna baktım: cumartesi Kapadokya'da sert rüzgâr varmış, balonlar uçmayabilir. Bursa'ya ise deniz otobüsüyle iki saatte ulaşabiliyoruz.\nEmel: Haklısın, o zaman balon turunu mayısa erteleyelim; bu hafta sonu Bursa'da Uludağ'ı ve tarihî hanları gezelim.",
       "durationSeconds": 26.068,
       "reviewStatus": "approved"
     },
@@ -693,7 +693,7 @@
     "isPlacement": true,
     "text": "Parchaga ko‘ra ko‘p vazifani bir vaqtda bajarish (çoklu görev) nega aslida samaradorlikni pasaytiradi?",
     "textRu": "Почему согласно отрывку многозадачность (çoklu görev) на деле снижает продуктивность?",
-    "contextSnippet": "BİLİŞSEL PSİKOLOJİ NOTU: Aynı anda birden fazla görevle ilgilenmek (çoklu görev), pek çok çalışana daha üretken olduğu izlenimini verse de beyin aslında görevleri eşzamanlı yürütmez; aksine hızla birinden diğerine sıçrar. Her sıçramada oluşan «geçiş maliyeti», derin odaklanma süresini aşındırır ve hata payını belirgin biçimde yükseltir.",
+    "contextSnippet": "BİLİŞSEL PSİKOLOJİ NOTU: Aynı anda birden fazla görevle ilgilenmek (çoklu görev), pek çok çalışana daha üretken olduğu izlenimini verse de beyin aslında görevleri eş zamanlı yürütmez; aksine hızla birinden diğerine sıçrar. Her sıçramada oluşan «geçiş maliyeti», derin odaklanma süresini aşındırır ve hata payını belirgin biçimde yükseltir.",
     "questionType": "multiple_choice",
     "evaluationMode": "deterministic",
     "options": [
@@ -704,7 +704,7 @@
     ],
     "correctIndex": 0,
     "difficulty": "hard",
-    "explanation": "Matn miya «eşzamanlı yürütmez; hızla sıçrar» deydi va har sakrashdagi «geçiş maliyeti» chuqur diqqatni yemirib xatoni oshirishini asoslaydi.",
+    "explanation": "Matn miya «eş zamanlı yürütmez; hızla sıçrar» deydi va har sakrashdagi «geçiş maliyeti» chuqur diqqatni yemirib xatoni oshirishini asoslaydi.",
     "explanationRu": "Мозг не работает параллельно, а постоянно переключается, что порождает «цену переключения», истощает фокус и растит число ошибок.",
     "explanations": [
       "To‘g‘ri! Matndagi «sıçrama → geçiş maliyeti → odaklanma aşınması + hata payı artışı» zanjirini aniq bergan.",

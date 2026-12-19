@@ -317,6 +317,91 @@ function sha256File(filePath) {
   return crypto.createHash('sha256').update(fs.readFileSync(filePath)).digest('hex');
 }
 
+function sha256String(value) {
+  return crypto.createHash('sha256').update(String(value), 'utf8').digest('hex');
+}
+
+function computeDialogueTextSha256(lines) {
+  const payload = (lines ?? []).map((l) => ({
+    voice: l.voice || 'tr-TR-EmelNeural',
+    rate: l.rate || '+0%',
+    text: normalizeForTts(l.tr),
+  }));
+  return sha256String(JSON.stringify(payload));
+}
+
+function computeSingleTextSha256(voice, rate, text) {
+  return sha256String(
+    JSON.stringify({
+      voice: voice || 'tr-TR-EmelNeural',
+      rate: rate || '+0%',
+      text: normalizeForTts(text),
+    }),
+  );
+}
+
+async function loadBaselineTextHashes(baseCommit = 'ffe63a9') {
+  const hashes = new Map();
+  const readGitJson = async (relPath) => {
+    try {
+      const { stdout } = await execFileAsync('git', ['show', `${baseCommit}:${relPath}`], {
+        cwd: rootDir,
+        maxBuffer: 16 * 1024 * 1024,
+      });
+      return JSON.parse(stdout);
+    } catch {
+      return null;
+    }
+  };
+
+  for (const file of MODULE_FILES) {
+    const mod = await readGitJson(`content/turkish/${file}`);
+    if (!mod || !Array.isArray(mod.lessons)) continue;
+    for (const lesson of mod.lessons) {
+      if (lesson.dialogueAudioId && Array.isArray(lesson.dialogueLines) && lesson.dialogueLines.length > 0) {
+        hashes.set(lesson.dialogueAudioId, computeDialogueTextSha256(lesson.dialogueLines));
+      }
+      if (lesson.speaking?.targetPhrase) {
+        hashes.set(
+          `${lesson.dialogueAudioId}_speak`,
+          computeSingleTextSha256('tr-TR-EmelNeural', '+0%', lesson.speaking.targetPhrase),
+        );
+        hashes.set(
+          `${lesson.dialogueAudioId}_slow`,
+          computeSingleTextSha256('tr-TR-EmelNeural', '-25%', lesson.speaking.targetPhrase),
+        );
+      }
+      for (const card of lesson.flashcards ?? []) {
+        hashes.set(card.id, computeSingleTextSha256('tr-TR-EmelNeural', '-5%', card.front));
+      }
+    }
+  }
+
+  const assessments = await readGitJson('content/turkish/assessments.json');
+  if (assessments) {
+    const allChecks = [
+      ...(assessments.moduleCheckpoints ?? []),
+      ...(assessments.tysMockExam ? [assessments.tysMockExam] : []),
+    ];
+    for (const check of allChecks) {
+      if (check.listeningAudioId && Array.isArray(check.listeningLines) && check.listeningLines.length > 0) {
+        hashes.set(check.listeningAudioId, computeDialogueTextSha256(check.listeningLines));
+      }
+    }
+  }
+
+  const placement = await readGitJson('content/turkish/placement.json');
+  if (Array.isArray(placement)) {
+    for (const item of placement) {
+      if (item.audioId && Array.isArray(item.audioLines) && item.audioLines.length > 0) {
+        hashes.set(item.audioId, computeDialogueTextSha256(item.audioLines));
+      }
+    }
+  }
+
+  return hashes;
+}
+
 async function probeDurationSeconds(mediaPath) {
   const { stdout } = await execFileAsync('ffprobe', [
     '-v', 'error',
@@ -570,6 +655,21 @@ function collectMediaTasks() {
     }
   }
 
+  const tysMockPath = path.join(contentDir, 'tys_mock_full.json');
+  if (!pilotOnly && fs.existsSync(tysMockPath)) {
+    const tysMock = JSON.parse(fs.readFileSync(tysMockPath, 'utf8'));
+    for (const clip of tysMock.sections?.listening?.clips ?? []) {
+      const clipId = clip.audioId || clip.id;
+      if (clipId && Array.isArray(clip.lines) && clip.lines.length > 0) {
+        dialogues.push({
+          id: clipId,
+          filename: `${clipId}.mp3`,
+          lines: clip.lines,
+        });
+      }
+    }
+  }
+
   const placementPath = path.join(contentDir, 'placement.json');
   if (!pilotOnly && fs.existsSync(placementPath)) {
     const placement = JSON.parse(fs.readFileSync(placementPath, 'utf8'));
@@ -613,6 +713,28 @@ async function verifyManifest() {
       }
     }
   }
+  const { dialogues, singles } = collectMediaTasks();
+  const expectedTextHashById = new Map();
+  for (const d of dialogues) {
+    expectedTextHashById.set(d.id, computeDialogueTextSha256(d.lines));
+  }
+  for (const s of singles) {
+    expectedTextHashById.set(s.id, computeSingleTextSha256(s.voice, s.rate, s.text));
+  }
+
+  for (const [id, expectedTextSha] of expectedTextHashById.entries()) {
+    const aud = manifest.audio?.[id];
+    if (!aud) {
+      throw new Error(`Missing required audio entry in manifest: ${id}`);
+    }
+    if (!aud.textSha256) {
+      throw new Error(`Missing textSha256 on manifest audio entry: ${id}`);
+    }
+    if (aud.textSha256 !== expectedTextSha) {
+      throw new Error(`Stale audio textSha256 for ${id} — re-run prepare-turkish-media.mjs`);
+    }
+  }
+
   for (const aud of Object.values(manifest.audio ?? {})) {
     if (!Number.isFinite(aud.durationSeconds) || aud.durationSeconds <= 0) {
       throw new Error(`Invalid durationSeconds for audio ${aud.filename}`);
@@ -648,8 +770,11 @@ async function main() {
   const images = await rasterizeScenes();
 
   const { dialogues, singles, videos } = collectMediaTasks();
-  const audio = { ...(existingManifest.audio ?? {}) };
+  const baselineHashes = await loadBaselineTextHashes('ffe63a9');
+  const prevAudio = existingManifest.audio ?? {};
+  const audio = {};
   const dialogueTurnMap = new Map();
+  const resynthesizedDialogueIds = new Set();
 
   const videoDialogueIds = new Set(videos.map((v) => v.dialogueAudioId));
 
@@ -657,16 +782,23 @@ async function main() {
   await runPool(dialogues, 4, async (item) => {
     const webOut = path.join(webDir, item.filename);
     const flutterOut = path.join(flutterDir, item.filename);
-    const needsTurnTimings = videoDialogueIds.has(item.id) && !audio[item.id]?.turnDurations;
+    const currentTextSha = computeDialogueTextSha256(item.lines);
+    const previousTextSha = prevAudio[item.id]?.textSha256 ?? baselineHashes.get(item.id);
+    const textChanged = !previousTextSha || previousTextSha !== currentTextSha;
+    const needsTurnTimings = videoDialogueIds.has(item.id) && !prevAudio[item.id]?.turnDurations;
     let durationSeconds;
-    if (forceAll || !fs.existsSync(webOut) || !fs.existsSync(flutterOut) || needsTurnTimings) {
+    if (forceAll || !fs.existsSync(webOut) || !fs.existsSync(flutterOut) || needsTurnTimings || textChanged) {
+      if (textChanged && fs.existsSync(webOut)) {
+        console.log(`[turkish-media] Text changed -> re-synthesizing dialogue ${item.id}`);
+      }
       const res = await synthesizeDialogue(item.lines, webOut);
       copyBoth(webOut, item.filename);
       durationSeconds = res.totalDuration;
       dialogueTurnMap.set(item.id, res.turnDurations);
+      resynthesizedDialogueIds.add(item.id);
     } else {
       durationSeconds = await probeDurationSeconds(webOut);
-      dialogueTurnMap.set(item.id, audio[item.id]?.turnDurations ?? []);
+      dialogueTurnMap.set(item.id, prevAudio[item.id]?.turnDurations ?? []);
     }
     audio[item.id] = {
       id: item.id,
@@ -676,6 +808,7 @@ async function main() {
       turnDurations: dialogueTurnMap.get(item.id),
       bytes: fs.statSync(webOut).size,
       sha256: sha256File(webOut),
+      textSha256: currentTextSha,
     };
   });
 
@@ -683,7 +816,13 @@ async function main() {
   await runPool(singles, 6, async (item) => {
     const webOut = path.join(webDir, item.filename);
     const flutterOut = path.join(flutterDir, item.filename);
-    if (forceAll || !fs.existsSync(webOut) || !fs.existsSync(flutterOut)) {
+    const currentTextSha = computeSingleTextSha256(item.voice, item.rate, item.text);
+    const previousTextSha = prevAudio[item.id]?.textSha256 ?? baselineHashes.get(item.id);
+    const textChanged = !previousTextSha || previousTextSha !== currentTextSha;
+    if (forceAll || !fs.existsSync(webOut) || !fs.existsSync(flutterOut) || textChanged) {
+      if (textChanged && fs.existsSync(webOut)) {
+        console.log(`[turkish-media] Text changed -> re-synthesizing clip ${item.id}`);
+      }
       await synthesizeClip(item.voice, item.text, webOut, item.rate);
       copyBoth(webOut, item.filename);
     }
@@ -695,6 +834,7 @@ async function main() {
       durationSeconds,
       bytes: fs.statSync(webOut).size,
       sha256: sha256File(webOut),
+      textSha256: currentTextSha,
     };
   });
 
@@ -711,7 +851,11 @@ async function main() {
     fs.writeFileSync(webVtt, vttText, 'utf8');
     copyBoth(webVtt, vid.captionsFilename);
 
-    if (forceAll || !fs.existsSync(webMp4) || !fs.existsSync(flutterMp4)) {
+    const dialogueChanged = resynthesizedDialogueIds.has(vid.dialogueAudioId);
+    if (forceAll || dialogueChanged || !fs.existsSync(webMp4) || !fs.existsSync(flutterMp4)) {
+      if (dialogueChanged && fs.existsSync(webMp4)) {
+        console.log(`[turkish-media] Dialogue updated -> re-rendering video ${vid.id}`);
+      }
       await buildMicroVideo(posterPng, dialogueMp3, webMp4, audioMeta.durationSeconds);
       copyBoth(webMp4, vid.filename);
     }

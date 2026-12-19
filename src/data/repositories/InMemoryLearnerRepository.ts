@@ -24,6 +24,7 @@ import {
   matchesAcceptedAnswer,
   normalizeFreeTextAnswer,
 } from '@/domain/entities/Question';
+import { countWords } from '@/domain/assessment/tysScoring';
 
 function buildFreeTextWrongFeedback(
   rawAnswer: string,
@@ -526,14 +527,20 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
         : getLocalizedMistakeFeedback(matchedQuestion, tokens.join(' '), lang);
     } else if (matchedQuestion && (resolvedType === 'speaking_prompt' || resolvedType === 'writing_prompt')) {
       const submission = parseSelfAssessedSubmission(request.selectedAnswer);
-      isCorrect = submission.response.length > 0;
+      const words = countWords(submission.response);
+      const minWords = matchedQuestion.minWords ?? 0;
+      isCorrect = minWords > 0 ? words >= minWords : submission.response.length >= 3;
       correctIndex = 0;
       correctOption = undefined;
       explanation = isCorrect
         ? getLocalizedQuestionExplanation(matchedQuestion, lang)
+        : minWords > 0
+        ? (lang === 'ru'
+            ? `Нужно минимум ${minWords} слов (сейчас: ${words}). Дополните текст и отправьте снова.`
+            : `Kamida ${minWords} ta so‘z yozing (hozir: ${words} ta). Matnni to‘ldirib qayta topshiring.`)
         : (lang === 'ru'
-            ? 'Пожалуйста, сначала напишите свой ответ.'
-            : 'Iltimos, avval javobingizni yozing.');
+            ? 'Пожалуйста, сначала напишите свой ответ (не менее 3 символов).'
+            : 'Iltimos, avval javobingizni yozing (kamida 3 ta belgi).');
     } else if (matchedQuestion) {
       correctIndex = matchedQuestion.correctIndex;
       const selectedOption = matchedQuestion.options[request.selectedIndex] ?? request.selectedAnswer;

@@ -1,6 +1,7 @@
 import { create } from 'zustand';
 import { Lesson } from '@/domain/entities/Lesson';
 import { Question, normalizeFreeTextAnswer } from '@/domain/entities/Question';
+import { countWords } from '@/domain/assessment/tysScoring';
 import { supabaseLessonRepository } from '@/data/repositories/SupabaseLessonRepository';
 import { supabaseLearnerRepository } from '@/data/repositories/SupabaseLearnerRepository';
 import { GeminiAITutorService } from '@/data/services/GeminiAITutorService';
@@ -53,6 +54,14 @@ export const isValidAssessment = (
     courseId === 'course_eng_01' &&
     typeof candidate.skillId === 'string' &&
     candidate.skillId.startsWith('skill_eng_')
+  ) || (
+    courseId === 'course_turkish_01' &&
+    typeof candidate.skillId === 'string' &&
+    candidate.skillId.startsWith('skill_tr_')
+  ) || (
+    courseId === 'course_physics_01' &&
+    typeof candidate.skillId === 'string' &&
+    candidate.skillId.startsWith('skill_phys_')
   );
   if (!hasText(candidate.id) || candidate.courseId !== courseId || !skillMatches ||
     !hasText(candidate.text)) {
@@ -87,12 +96,40 @@ export const isIntegratedEnglishLesson = (lesson: Lesson): boolean =>
     lesson.id.includes('_exit') ||
     ['A2', 'B1', 'B2', 'C1', 'C2'].includes(lesson.cefrLevel ?? ''));
 
-const hasPassedRequiredQuestions = (lesson: Lesson, answeredQuestionIds: string[]): boolean => {
+export interface SelfAssessmentSnapshot {
+  words: number;
+  checked: number;
+  total: number;
+  checkedIds: string[];
+}
+
+export const hasPassedRequiredQuestions = (
+  lesson: Lesson,
+  answeredQuestionIds: string[],
+  attemptedQuestionIds: string[] = [],
+  selfAssessmentByQuestionId: Record<string, SelfAssessmentSnapshot> = {},
+): boolean => {
   const allowMultiSkill = isIntegratedEnglishLesson(lesson);
   if (!Array.isArray(lesson.steps) || lesson.steps.length === 0 || lesson.steps.some((step) =>
     !step || ((step.type === 'interactive_question' || step.interactiveQuestion != null) &&
       !isValidAssessment(step.interactiveQuestion, lesson.courseId, lesson.skillId, allowMultiSkill)))) return false;
-  const requiredIds = new Set(lesson.steps.flatMap((step) => step.interactiveQuestion ? [step.interactiveQuestion.id] : []));
+  const requiredQuestions = lesson.steps.flatMap((step) => step.interactiveQuestion ? [step.interactiveQuestion] : []);
+  const requiredIds = new Set(requiredQuestions.map((q) => q.id));
+  if (requiredIds.size === 0) return false;
+
+  // Full 180-min TYS Mock Exam completes when every question has been attempted
+  // (even with wrong objective choices so learners still receive a TYS band breakdown)
+  // AND any writing/speaking prompt with minWords satisfies its word minimum.
+  if (lesson.id === 'lesson_tr_tys_99') {
+    const allAttempted = [...requiredIds].every((id) => attemptedQuestionIds.includes(id));
+    if (!allAttempted) return false;
+    return requiredQuestions.every((q) => {
+      if (!q.minWords || q.minWords <= 0) return true;
+      const snap = selfAssessmentByQuestionId[q.id];
+      return Boolean(snap && snap.words >= q.minWords);
+    });
+  }
+
   // complete_lesson currently rejects an empty required-assessment set too.
   if (
     lesson.courseId === 'course_computer_literacy_01' ||
@@ -100,9 +137,9 @@ const hasPassedRequiredQuestions = (lesson: Lesson, answeredQuestionIds: string[
     lesson.courseId === 'course_turkish_01'
   ) {
     const correctCount = [...requiredIds].filter((id) => answeredQuestionIds.includes(id)).length;
-    return requiredIds.size > 0 && correctCount >= Math.ceil(requiredIds.size * 0.8);
+    return correctCount >= Math.ceil(requiredIds.size * 0.8);
   }
-  return requiredIds.size > 0 && [...requiredIds].every((id) => hasText(id) && answeredQuestionIds.includes(id));
+  return [...requiredIds].every((id) => hasText(id) && answeredQuestionIds.includes(id));
 };
 
 export const shouldCompleteLesson = (currentStepIndex: number, totalSteps: number): boolean =>
@@ -122,6 +159,8 @@ interface LessonState {
   showReinforcementModal: boolean;
   isCompleted: boolean;
   answeredQuestionIds: string[];
+  attemptedQuestionIds: string[];
+  selfAssessmentByQuestionId: Record<string, SelfAssessmentSnapshot>;
   completedPracticeStepIds: string[];
   correctAnswerCount: number;
   consecutiveMistakes: number;
@@ -150,6 +189,11 @@ interface LessonState {
     responseText: string,
     checkedCriteriaIds: string[],
   ) => Promise<LessonAnswerResult | null>;
+  updateSelfAssessmentRubric: (
+    questionId: string,
+    checkedCriteriaIds: string[],
+    totalCriteria: number,
+  ) => void;
   switchToAlternateExercise: () => boolean;
   clearAnswerResult: () => void;
   openAIPanel: () => void;
@@ -174,6 +218,8 @@ export const useLessonStore = create<LessonState>((set, get) => ({
   showReinforcementModal: false,
   isCompleted: false,
   answeredQuestionIds: [],
+  attemptedQuestionIds: [],
+  selfAssessmentByQuestionId: {},
   completedPracticeStepIds: [],
   correctAnswerCount: 0,
   consecutiveMistakes: 0,
@@ -228,6 +274,8 @@ export const useLessonStore = create<LessonState>((set, get) => ({
         showReinforcementModal: false,
         isCompleted: false,
         answeredQuestionIds: [],
+        attemptedQuestionIds: [],
+        selfAssessmentByQuestionId: {},
         completedPracticeStepIds: [],
         correctAnswerCount: 0,
         consecutiveMistakes: 0,
@@ -249,6 +297,8 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       showReinforcementModal: false,
       isCompleted: false,
       answeredQuestionIds: [],
+      attemptedQuestionIds: [],
+      selfAssessmentByQuestionId: {},
       completedPracticeStepIds: [],
       correctAnswerCount: 0,
       consecutiveMistakes: 0,
@@ -304,6 +354,8 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       showReinforcementModal: false,
       isCompleted: false,
       answeredQuestionIds: [],
+      attemptedQuestionIds: [],
+      selfAssessmentByQuestionId: {},
       completedPracticeStepIds: [],
       correctAnswerCount: 0,
       consecutiveMistakes: 0,
@@ -432,12 +484,19 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       });
       return;
     }
-    if (!currentLesson.requiresMastery && !hasPassedRequiredQuestions(currentLesson, get().answeredQuestionIds)) {
+    if (!currentLesson.requiresMastery && !hasPassedRequiredQuestions(
+      currentLesson,
+      get().answeredQuestionIds,
+      get().attemptedQuestionIds,
+      get().selfAssessmentByQuestionId,
+    )) {
       set({
         error:
-          currentLesson.courseId === 'course_physics_01' ||
-          currentLesson.courseId === 'course_computer_literacy_01' ||
-          currentLesson.courseId === 'course_turkish_01'
+          currentLesson.id === 'lesson_tr_tys_99'
+            ? 'TYS mock imtihonini yakunlash uchun barcha savollarga javob bering va yozma topshiriqlarda minimal so‘z talabini (125 / 200 so‘z) bajaring.'
+            : currentLesson.courseId === 'course_physics_01' ||
+              currentLesson.courseId === 'course_computer_literacy_01' ||
+              currentLesson.courseId === 'course_turkish_01'
             ? 'Darsni yakunlash uchun sinov savollarining kamida 80 foiziga to‘g‘ri javob bering.'
             : 'Darsni yakunlaş uçun barça yaroqli sinov savollariga töğri javob bering. Savol yetişmasa, darsni qayta oçing.',
       });
@@ -568,12 +627,21 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       if (pendingMasteryAnswer?.key === attemptKey) pendingMasteryAnswer = null;
       if (!isCurrent()) return null;
 
+      const attemptedQuestionIds = get().attemptedQuestionIds.includes(question.id)
+        ? get().attemptedQuestionIds
+        : [...get().attemptedQuestionIds, question.id];
+
       if (result.isCorrect) {
         const answeredQuestionIds = get().answeredQuestionIds.includes(question.id)
           ? get().answeredQuestionIds
           : [...get().answeredQuestionIds, question.id];
         const isCompleted = shouldCompleteLesson(currentStepIndex, currentLesson.steps.length) &&
-          hasPassedRequiredQuestions(currentLesson, answeredQuestionIds);
+          hasPassedRequiredQuestions(
+            currentLesson,
+            answeredQuestionIds,
+            attemptedQuestionIds,
+            get().selfAssessmentByQuestionId,
+          );
         if (isCompleted && !get().isCompleted) {
           if (!isCurrent()) return null;
           await persistCompletion(currentLesson, requestSession);
@@ -587,6 +655,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
           isCompleted,
           showAIPanel: false,
           answeredQuestionIds,
+          attemptedQuestionIds,
           correctAnswerCount: answeredQuestionIds.length,
           consecutiveMistakes: 0,
           consecutiveMistakeSkillId: null,
@@ -604,6 +673,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
           lastAnswerResult: result,
           isEvaluatingAnswer: false,
           showAIPanel: false,
+          attemptedQuestionIds,
           consecutiveMistakes: nextMistakeCount,
           consecutiveMistakeSkillId: question.skillId,
           error: null,
@@ -677,12 +747,21 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       if (pendingMasteryAnswer?.key === attemptKey) pendingMasteryAnswer = null;
       if (!isCurrent()) return null;
 
+      const attemptedQuestionIds = get().attemptedQuestionIds.includes(question.id)
+        ? get().attemptedQuestionIds
+        : [...get().attemptedQuestionIds, question.id];
+
       if (result.isCorrect) {
         const answeredQuestionIds = get().answeredQuestionIds.includes(question.id)
           ? get().answeredQuestionIds
           : [...get().answeredQuestionIds, question.id];
         const isCompleted = shouldCompleteLesson(currentStepIndex, currentLesson.steps.length) &&
-          hasPassedRequiredQuestions(currentLesson, answeredQuestionIds);
+          hasPassedRequiredQuestions(
+            currentLesson,
+            answeredQuestionIds,
+            attemptedQuestionIds,
+            get().selfAssessmentByQuestionId,
+          );
         if (isCompleted && !get().isCompleted) {
           if (!isCurrent()) return null;
           await persistCompletion(currentLesson, requestSession);
@@ -696,6 +775,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
           isCompleted,
           showAIPanel: false,
           answeredQuestionIds,
+          attemptedQuestionIds,
           correctAnswerCount: answeredQuestionIds.length,
           consecutiveMistakes: 0,
           consecutiveMistakeSkillId: null,
@@ -710,6 +790,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
           lastAnswerResult: result,
           isEvaluatingAnswer: false,
           showAIPanel: false,
+          attemptedQuestionIds,
           consecutiveMistakes: nextMistakeCount,
           consecutiveMistakeSkillId: question.skillId,
           error: null,
@@ -811,12 +892,21 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       );
       if (!isCurrent()) return null;
 
+      const attemptedQuestionIds = get().attemptedQuestionIds.includes(question.id)
+        ? get().attemptedQuestionIds
+        : [...get().attemptedQuestionIds, question.id];
+
       if (result.isCorrect) {
         const answeredQuestionIds = get().answeredQuestionIds.includes(question.id)
           ? get().answeredQuestionIds
           : [...get().answeredQuestionIds, question.id];
         const completed = shouldCompleteLesson(currentStepIndex, currentLesson.steps.length) &&
-          hasPassedRequiredQuestions(currentLesson, answeredQuestionIds);
+          hasPassedRequiredQuestions(
+            currentLesson,
+            answeredQuestionIds,
+            attemptedQuestionIds,
+            get().selfAssessmentByQuestionId,
+          );
         if (completed && !get().isCompleted) {
           if (!isCurrent()) return null;
           await persistCompletion(currentLesson, requestSession);
@@ -830,6 +920,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
           isCompleted: completed,
           showAIPanel: false,
           answeredQuestionIds,
+          attemptedQuestionIds,
           correctAnswerCount: answeredQuestionIds.length,
           consecutiveMistakes: 0,
           consecutiveMistakeSkillId: null,
@@ -844,6 +935,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
           lastAnswerResult: result,
           isEvaluatingAnswer: false,
           showAIPanel: false,
+          attemptedQuestionIds,
           consecutiveMistakes: nextMistakeCount,
           consecutiveMistakeSkillId: question.skillId,
           error: null,
@@ -913,6 +1005,21 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       );
       if (!isCurrent()) return null;
 
+      const attemptedQuestionIds = get().attemptedQuestionIds.includes(question.id)
+        ? get().attemptedQuestionIds
+        : [...get().attemptedQuestionIds, question.id];
+      const wordCount = countWords(trimmed);
+      const totalCriteria = question.rubricCriteria?.length ?? 0;
+      const nextSnapshots: Record<string, SelfAssessmentSnapshot> = {
+        ...get().selfAssessmentByQuestionId,
+        [question.id]: {
+          words: wordCount,
+          checked: checkedCriteriaIds.length,
+          total: totalCriteria,
+          checkedIds: [...checkedCriteriaIds],
+        },
+      };
+
       if (result.isCorrect) {
         const answeredQuestionIds = get().answeredQuestionIds.includes(question.id)
           ? get().answeredQuestionIds
@@ -926,6 +1033,8 @@ export const useLessonStore = create<LessonState>((set, get) => ({
           isEvaluatingAnswer: false,
           showAIPanel: false,
           answeredQuestionIds,
+          attemptedQuestionIds,
+          selfAssessmentByQuestionId: nextSnapshots,
           correctAnswerCount: answeredQuestionIds.length,
           error: null,
         });
@@ -936,6 +1045,8 @@ export const useLessonStore = create<LessonState>((set, get) => ({
           lastAnswerResult: result,
           isEvaluatingAnswer: false,
           showAIPanel: false,
+          attemptedQuestionIds,
+          selfAssessmentByQuestionId: nextSnapshots,
           error: null,
         });
       }
@@ -950,6 +1061,27 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       });
       return null;
     }
+  },
+
+  updateSelfAssessmentRubric: (
+    questionId: string,
+    checkedCriteriaIds: string[],
+    totalCriteria: number,
+  ) => {
+    set((state) => {
+      const existing = state.selfAssessmentByQuestionId[questionId];
+      return {
+        selfAssessmentByQuestionId: {
+          ...state.selfAssessmentByQuestionId,
+          [questionId]: {
+            words: existing?.words ?? 0,
+            checked: checkedCriteriaIds.length,
+            total: totalCriteria,
+            checkedIds: [...checkedCriteriaIds],
+          },
+        },
+      };
+    });
   },
 
   switchToAlternateExercise: () => {
@@ -1016,6 +1148,8 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       showReinforcementModal: false,
       isCompleted: false,
       answeredQuestionIds: [],
+      attemptedQuestionIds: [],
+      selfAssessmentByQuestionId: {},
       completedPracticeStepIds: [],
       correctAnswerCount: 0,
       consecutiveMistakes: 0,
@@ -1039,6 +1173,8 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       showReinforcementModal: false,
       isCompleted: false,
       answeredQuestionIds: [],
+      attemptedQuestionIds: [],
+      selfAssessmentByQuestionId: {},
       completedPracticeStepIds: [],
       correctAnswerCount: 0,
       consecutiveMistakes: 0,

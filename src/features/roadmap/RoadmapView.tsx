@@ -770,8 +770,8 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
               {isTurkishCourse && (
                 <p className="text-xs font-semibold text-rose-600 dark:text-rose-400">
                   {language === 'ru'
-                    ? 'A1 → C2 + TYS B2–C1 · 7 модулей · Живые диалоги, карусель, студия речи и ИИ-собеседник'
-                    : 'A1 → C2 + TYS B2–C1 · 7 modul · Jonli audio, karusel, qo‘shimchalar laboratoriyasi va gapirish studiyasi'}
+                    ? 'A1–B2 базовый курс + вводные модули C1–C2 и подготовка к TYS B2–C1 · 7 модулей · Живые диалоги, карусель и студия речи'
+                    : 'A1–B2 asosiy kurs + C1–C2 kirish modullari va TYS B2–C1 tayyorgarlik · 7 modul · Jonli audio, karusel va gapirish studiyasi'}
                 </p>
               )}
               <h2 className="heading text-lg font-extrabold">
