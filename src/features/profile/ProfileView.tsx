@@ -1,6 +1,6 @@
 import { useEffect, useState, type FormEvent } from 'react';
 import {
-  Bell, BookOpen, ChartNoAxesCombined, ChevronRight, Compass, HelpCircle, KeyRound, LogOut, Settings2, ShieldCheck,
+  Bell, BookOpen, ChartNoAxesCombined, ChevronRight, Compass, HelpCircle, KeyRound, LogOut, MonitorSmartphone, Settings2, ShieldCheck,
   Trophy, UserRound, type LucideIcon,
 } from 'lucide-react';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
@@ -23,6 +23,7 @@ import { Button } from '@/presentation/components/Button';
 import { Modal } from '@/presentation/components/Modal';
 import { PageHeader } from '@/presentation/components/PageHeader';
 import { Progress } from '@/presentation/components/Progress';
+import { DeviceSessionsDialog } from './DeviceSessions';
 import './profile.css';
 
 interface ProfileViewProps {
@@ -423,6 +424,7 @@ function AccountSettings({ onSignOut, onReplayTour, onOpenHelp }: Pick<ProfileVi
   const [securityError, setSecurityError] = useState('');
   const [securityAction, setSecurityAction] = useState<'email' | 'exit' | null>(null);
   const [confirmExit, setConfirmExit] = useState(false);
+  const [devicesOpen, setDevicesOpen] = useState(false);
   const isAdmin = profile?.role === 'admin';
 
   const requestRecovery = async () => {
@@ -468,6 +470,10 @@ function AccountSettings({ onSignOut, onReplayTour, onOpenHelp }: Pick<ProfileVi
                 onClick={() => void requestRecovery()} leftIcon={<KeyRound aria-hidden="true" className="size-4" />}>
                 {t('profile.password')}
               </Button>
+              <Button variant="outline" size="sm" disabled={securityAction !== null} onClick={() => setDevicesOpen(true)}
+                leftIcon={<MonitorSmartphone aria-hidden="true" className="size-4" />}>
+                {t('profile.devices')}
+              </Button>
               <Button variant="outline" size="sm" disabled={securityAction !== null} onClick={() => setConfirmExit(true)}>
                 {t('profile.logoutAll')}
               </Button>
@@ -505,6 +511,8 @@ function AccountSettings({ onSignOut, onReplayTour, onOpenHelp }: Pick<ProfileVi
           )}
         </div>
       )}
+
+      <DeviceSessionsDialog isOpen={devicesOpen} onClose={() => setDevicesOpen(false)} />
 
       <Modal isOpen={confirmExit} title={t('profile.logoutAllConfirm')} maxWidth="sm"
         dismissable={securityAction !== 'exit'} onClose={() => setConfirmExit(false)}>

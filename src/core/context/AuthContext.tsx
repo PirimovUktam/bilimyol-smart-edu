@@ -10,6 +10,7 @@ import { usePlacementStore } from '@/app/store/usePlacementStore';
 import { isDemoRuntimeActive, setDemoRuntimeActive } from '@/core/runtime/demoRuntime';
 import { clearTutorHistory } from '@/core/runtime/tutorHistory';
 import { authError } from '@/core/utils/authErrors';
+import { getJwtSessionId, touchDeviceSession } from '@/core/services/deviceSessions';
 import { disableWebPush } from '@/core/services/webPush';
 
 /** Roles stored in public.profiles.role (see admin_platform migration). */
@@ -403,6 +404,39 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       invalidatePendingAuth();
     };
   }, [clearAuthState, clearSessionStores, fetchProfile, invalidatePendingAuth, setRecoveryUser]);
+
+  const sessionUserId = session?.user.id ?? null;
+  const sessionAccessToken = session?.access_token ?? null;
+  useEffect(() => {
+    if (isDemoMode || !sessionUserId || !sessionAccessToken) return;
+    const sessionId = getJwtSessionId(sessionAccessToken);
+    if (!sessionId) return;
+
+    const ping = () => {
+      void touchDeviceSession(sessionId);
+    };
+    ping();
+
+    const onVisibilityChange = () => {
+      if (typeof document !== 'undefined' && document.visibilityState === 'visible') {
+        ping();
+      }
+    };
+    if (typeof document !== 'undefined') {
+      document.addEventListener('visibilitychange', onVisibilityChange);
+    }
+    if (typeof window !== 'undefined' && typeof window.addEventListener === 'function') {
+      window.addEventListener('focus', ping);
+    }
+    return () => {
+      if (typeof document !== 'undefined') {
+        document.removeEventListener('visibilitychange', onVisibilityChange);
+      }
+      if (typeof window !== 'undefined' && typeof window.removeEventListener === 'function') {
+        window.removeEventListener('focus', ping);
+      }
+    };
+  }, [isDemoMode, sessionUserId, sessionAccessToken]);
 
   const signIn = async (email: string, password: string) => {
     if (signingOut.current !== null) return { error: staleActionError() };
