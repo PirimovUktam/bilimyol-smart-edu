@@ -1,0 +1,990 @@
+{
+  "id": "lesson_tr_a2_11",
+  "skillId": "skill_tr_reading",
+  "skillDomain": "reading",
+  "cefrLevel": "A2",
+  "estimatedMinutes": 22,
+  "episodeTitle": "11-qism · Hodisalar zanjiri va kundalik vaqt bog‘lamalari",
+  "title": "Vaqt bog‘lamalari: -dan önce, -dan sonra, -dığı zaman bilan hodisalar zanjiri",
+  "titleRu": "Временные конструкции -dan önce, -dan sonra, -dığı zaman и цепочка событий",
+  "summary": "Otlar bilan -dan önce/-dan sonra, fe’llar bilan -madan önce/-dıktan sonra, shaxsga moslashuvchi -dığı zaman hamda matndagi hodisalar tartibini (ilk önce, ardından, o sırada, en sonunda) aniq o‘qish va bayon qilish.",
+  "summaryRu": "Конструкции -dan önce/-dan sonra с именами, -madan önce/-dıktan sonra с глаголами, согласование -dığı zaman по лицам и чтение хронологической цепочки событий (ilk önce, ardından, o sırada, en sonunda).",
+  "canDoUz": "Kundalik tartib, safar va ish voqealarini -dan önce/-madan önce, -dan sonra/-dıktan sonra va -dığı zaman yordamida aniq ketma-ketlikda o‘qib tushuna olaman hamda o‘zim hikoya qila olaman.",
+  "canDoRu": "Могу понимать при чтении и самостоятельно описывать последовательность событий дня или поездки с помощью -dan önce/-madan önce, -dan sonra/-dıktan sonra и -dığı zaman.",
+  "sceneVisualId": "scene_daily_routine",
+  "sceneVisualAltUz": "Kundalik reja daftari, soat va ertalabdan kechgacha bo‘lgan mashg‘ulotlar ketma-ketligi tasviri.",
+  "sceneVisualAltRu": "Ежедневник, часы и визуальная последовательность повседневных дел с утра до вечера.",
+  "hookUz": "Kuningiz qanday o‘tganini aytib berayotganda «avval nonushtadan oldin tayyorlandim, uydan chiqishdan oldin oynalarni yopdim, yig‘ilishdan keyin qahva ichdik, xabaringni ko‘rganimda darhol javob yozdim» kabi zanjirlar nutqingizni jonlantiradi. Bugun turkcha vaqt bog‘lamalarini xatosiz ulashni o‘rganamiz!",
+  "hookRu": "Когда вы рассказываете о своём дне — «сначала собрался до завтрака, перед выходом закрыл окна, после встречи выпил кофе, когда увидел сообщение, сразу ответил» — именно временные связки делают речь живой и логичной. Сегодня освоим их полностью!",
+  "dialogueAudioId": "audio_tr_a2_11",
+  "dialogueLines": [
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Selam Ahmet! Az önce seni aradım ama telefonun meşguldü. Sabahki sunuma zamanında yetişebildin mi?",
+      "uz": "Salom Ahmet! Hozirgina senga qo‘ng‘iroq qildim, lekin telefoning band edi. Ertalabki taqdimotga o‘z vaqtida ulgura oldingmi?",
+      "ru": "Привет, Ахмет! Я только что тебе звонила, но телефон был занят. Ты успел вовремя на утреннюю презентацию?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Selam Emel! Evet, şanslıydım. İlk önce kahvaltıdan önce bütün belgelerimi hazırladım, ardından hızlıca evden çıktım.",
+      "uz": "Salom Emel! Ha, omadim keldi. Eng avvalo nonushtadan oldin barcha hujjatlarimni tayyorladim, ketidan tezda uydan chiqdim.",
+      "ru": "Привет, Эмель! Да, мне повезло. Сначала я подготовил все документы до завтрака, а затем быстро вышел из дома."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Harika! Peki evden çıkmadan önce şarj aletini almayı unutmadın değil mi?",
+      "uz": "Ajoyib! Xo‘sh, uydan chiqishdan oldin quvvatlagichingni olishni unutmading, shundaymi?",
+      "ru": "Замечательно! А перед выходом из дома ты ведь не забыл взять зарядное устройство?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Ne yazık ki unuttum! Kapıyı kilitlediğim zaman birden hatırladım ama geri dönemedim, yoksa otobüsü kaçıracaktım.",
+      "uz": "Afsuski unutdim! Eshikni qulflaganimda to‘satdan esladim, lekin ortga qayta olmadim, aks holda avtobusga kechikardim.",
+      "ru": "К сожалению, забыл! Когда я запер дверь, вдруг вспомнил, но не смог вернуться, иначе опоздал бы на автобус."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Merak etme, benim yedek kablom var. Peki sunumdan sonra ne yaptınız? Biraz mola verdiniz mi?",
+      "uz": "Xavotir olma, menda zaxira sim bor. Xo‘sh, taqdimotdan keyin nima qildingiz? Biroz tanaffus qildingizmi?",
+      "ru": "Не переживай, у меня есть запасной кабель. А что вы делали после презентации? Сделали небольшой перерыв?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Evet, raporu bitirdikten sonra ekipçe bahçede bir süre çay içtik. O sırada yönetici geldi ve yeni haftanın işlerini planladık.",
+      "uz": "Ha, hisobotni tugatganimizdan keyin jamoa bilan bog‘da bir muddat choy ichdik. O‘sha paytda rahbar keldi va yangi haftaning ishlarini rejalashtirdik.",
+      "ru": "Да, после того как мы закончили отчёт, всей командой немного попили чай в саду. В это время пришёл руководитель, и мы спланировали дела на новую неделю."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Çok düzenli geçmiş! Benim de dersim birazdan başlıyor, dersten sonra birlikte kütüphaneye geçelim mi?",
+      "uz": "Juda tartibli o‘tibdi! Mening ham darsim birozdan keyin boshlanadi, darsdan keyin birga kutubxonaga o‘tamizmi?",
+      "ru": "Всё прошло очень организованно! У меня тоже скоро начнётся занятие, может, после урока вместе пойдём в библиотеку?"
+    },
+    {
+      "speaker": "Ahmet",
+      "voice": "tr-TR-AhmetNeural",
+      "tr": "Olur tabii! Senin dersin bittiği zaman bana hemen mesaj at, ben de kapıda beklerim.",
+      "uz": "Albatta bo‘ladi! Sening darsing tugagan paytda menga darhol xabar yoz, men ham eshik oldida kutib turaman.",
+      "ru": "Конечно! Как только твой урок закончится, сразу напиши мне сообщение, я подожду у входа."
+    },
+    {
+      "speaker": "Emel",
+      "voice": "tr-TR-EmelNeural",
+      "tr": "Anlaştık! En sonunda bütün ödevlerimizi ertesi güne kalmadan bitireceğiz.",
+      "uz": "Kelishdik! Nihoyat barcha uy vazifalarimizni ertasi kunga qoldirmasdan tugatamiz.",
+      "ru": "Договорились! Наконец-то мы закончим все домашние задания, не откладывая на следующий день."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_a2_11_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Dialogdagi hodisalar ketma-ketligiga ko‘ra Ahmet avval nima qildi va keyin nima sodir bo‘ldi?",
+    "textRu": "Согласно последовательности событий в диалоге, что Ахмет сделал сначала и что случилось потом?",
+    "options": [
+      "Avval uydan chiqdi, keyin nonushtadan oldin hujjatlarni tayyorladi va taqdimotga kechikdi",
+      "Nonushtadan oldin hujjatlarni tayyorladi, eshikni qulflaganida quvvatlagichini unutganini esladi, hisobotdan keyin esa bog‘da choy ichdi",
+      "Quvvatlagichini olish uchun uyga qaytdi, shuning uchun ertalabki taqdimotga ulgura olmadi",
+      "Rahbar bilan ertalab kutubxonada uchrashdi va tushdan keyin yangi taqdimotni boshladi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ahmet avval «kahvaltıdan önce belgelerimi hazırladım», keyin «kapıyı kilitlediğim zaman hatırladım ama geri dönemedim», oxirida esa «raporu bitirdikten sonra bahçede çay içtik» deydi.",
+    "explanationRu": "Ахмет сначала подготовил документы до завтрака, вспомнил о зарядке, когда запер дверь, а после завершения отчёта выпил чай с командой в саду.",
+    "explanations": [
+      "U hujjatlarni uydan chiqishdan oldin tayyorlagan va taqdimotga o‘z vaqtida yetib borgan.",
+      "To‘g‘ri! Voqealarning uchala bosqichi ham dialogdagi vaqt zanjiriga to‘liq mos.",
+      "Ahmet «geri dönemedim» (qayta olmadim) deydi va taqdimotga o‘z vaqtida ulgurgan.",
+      "Rahbar bog‘dagi choy tanaffusi paytida kelgan; kutubxona esa Emelning darsidan keyingi reja."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Vaqt zanjiri · 3 ustun",
+      "badgeRu": "Цепочка времени · 3 опоры",
+      "title": "Oldin, keyin va ayni paytda: hodisalarni bog‘lash",
+      "titleRu": "До, после и в момент действия: связываем события",
+      "turkishText": "-dan önce  |  -dan sonra  |  -dığı zaman",
+      "pronunciation": "dersten önce (darsdan oldin) · dersten sonra (darsdan keyin) · geldiği zaman (kelganida)",
+      "uzExplanation": "Hodisalar ketma-ketligini aniq ko‘rsatish uchun turk tilida uchta asosiy qolip ishlatiladi: «-dan önce» (oldin), «-dan sonra» (keyin) va «-dığı zaman» (ayni o‘sha paytda / -ganida). Ular matnni o‘qishda voqealar tartibini tez ilg‘ash kalitidir.",
+      "ruExplanation": "Для точной передачи хронологии в турецком используются три базовые модели: «-dan önce» (до), «-dan sonra» (после) и «-dığı zaman» (когда, в то время как)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Ot vs Fe’l · Muhim farq",
+      "badgeRu": "Имя vs Глагол · Важное отличие",
+      "title": "Ot bilan «-dan önce/sonra», fe’l bilan «-madan önce / -dıktan sonra»",
+      "titleRu": "С существительным «-dan önce/sonra», с глаголом «-madan önce / -dıktan sonra»",
+      "turkishText": "toplantıdan önce / sonra  |  çıkmadan önce  |  bitirdikten sonra",
+      "pronunciation": "Ot + -dan/-den/-tan/-ten · Fe’l + -madan/-meden önce · Fe’l + -dıktan/-dikten/-tıktan/-tikten sonra",
+      "uzExplanation": "Otlardan keyin chiqish kelishigi qo‘shiladi: «uçuştan önce», «toplantıdan sonra». Fe’llardan keyin esa o‘ziga xos qo‘shimchalar ishlatiladi: «evden çıkmadan önce» (uydan chiqmasdan oldin), «ödevi bitirdikten sonra» (vazifani tugatgandan keyin). Jarangsiz undoshdan keyin «-tıktan/-tikten» keladi: «gittikten sonra», «yaptıktan sonra».",
+      "ruExplanation": "После существительных ставится исходный падеж («toplantıdan sonra»), а после глаголов — специальные формы: «-madan/-meden önce» (прежде чем) и «-dıktan/-dikten/-tıktan/-tikten sonra» (после того как)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "-dığı zaman · Shaxs moslashuvi",
+      "badgeRu": "-dığı zaman · Личные аффиксы",
+      "title": "«-dığı zaman» — kim bajarsa, shunga mos egalik oladi!",
+      "titleRu": "«-dığı zaman» согласуется с подлежащим через притяжательный аффикс!",
+      "turkishText": "gördüğüm zaman · istediğin zaman · geldiği zaman · bitirdiğimiz zaman",
+      "pronunciation": "Ben → -dığım · Sen → -dığın · O → -dığı · Biz → -dığımız · Siz → -dığınız · Onlar → -dıkları",
+      "uzExplanation": "«-dığı zaman» (-gan paytda / -ganida) qolipida «k → ğ» yumshashi yuz beradi va ish-harakat egasiga mos egalik qo‘shimchasi ulanadi: «Mesajını gördüğüm zaman hemen yazdım», «İstediğin zaman arayabilirsin», «Ders bittiği zaman çıkıyoruz».",
+      "ruExplanation": "В конструкции «-dığı zaman» буква «k» озвончается в «ğ», и добавляется притяжательный аффикс лица: gördüğüm zaman (когда я увидел), istediğin zaman (когда захочешь), bittiği zaman (когда закончится)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Matn ko‘priklari",
+      "badgeRu": "Хронологические маркеры",
+      "title": "Voqealarni tartiblovchi ravishlar",
+      "titleRu": "Наречия последовательности для чтения и пересказа",
+      "turkishText": "ilk önce · ardından · o sırada · aynı anda · bir süre · ertesi gün · en sonunda",
+      "pronunciation": "[ilk ÖN-ce · ar-dın-DAN · o sı-ra-DA · er-te-Sİ gün · en so-nun-DA]",
+      "uzExplanation": "Matn o‘qiyotganda voqealar zanjirini shu so‘zlar boshqaradi: «ilk önce» (eng avvalo), «ardından» (ketidan), «o sırada» (o‘sha paytda), «bir süre» (bir muddat), «ertesi gün» (ertasi kuni), «en sonunda» (oxir-oqibat / nihoyat).",
+      "ruExplanation": "При чтении текста за порядок событий отвечают маркеры: ilk önce (сначала), ardından (затем), o sırada (в этот момент), bir süre (некоторое время), ertesi gün (на следующий день), en sonunda (в конце концов)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe",
+      "badgeRu": "Узбекский ↔ Турецкий",
+      "title": "«Chiqishdan oldin» = «çıkmak önce» EMAS, «çıkmadan önce»!",
+      "titleRu": "«Перед выходом» — НЕ «çıkmak önce», а «çıkmadan önce»!",
+      "turkishText": "Evden çıkmadan önce  |  Ödevi bitirdikten sonra",
+      "pronunciation": "Aslo «-mak önce / -mak sonra» demang — faqat «-madan önce» va «-dıktan sonra»!",
+      "uzExplanation": "O‘zbek tilida «chiqishdan oldin» va «tugatishdan keyin» harakat nomi (-ish) bilan yasaladi, shuning uchun talabalar turkchada «çıkmak önce» yoki «bitirmek sonra» deb xato qiladilar. Turk tilida fe’l bilan har doim «-madan önce» (çıkmadan önce) va «-dıktan sonra» (bitirdikten sonra) ishlatiladi!",
+      "ruExplanation": "Под влиянием узбекского («chiqishdan oldin») учащиеся ошибочно ставят инфинитив «-mak» перед önce/sonra. В турецком после глагола всегда требуются «-madan önce» и «-dıktan sonra».",
+      "wrongUzbekTransfer": "Evden çıkmak önce ışıkları kapattım, ders bitmek sonra eve gittim. (❌)",
+      "naturalTurkish": "Evden çıkmadan önce ışıkları kapattım, ders bittikten sonra eve gittim."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Vaqt va tartib tuzog‘i!",
+      "badgeRu": "Ложный друг · Время и порядок!",
+      "title": "sıra ≠ sira (hech qachon) · hemen ≠ hamon!",
+      "titleRu": "sıra — очередь/порядок, а НЕ «никогда»; hemen — сразу, а НЕ «всё ещё»!",
+      "turkishText": "sıra beklemek  |  oluş sırası  |  hemen  |  hâlâ",
+      "pronunciation": "[sı-RA = navbat/tartib · HE-men = darhol · HA-la = hamon/hali ham]",
+      "uzExplanation": "O‘zbekcha «sira» = hech qachon (TR: «asla / hiç»), lekin turkcha «sıra» = navbat, qator yoki tartib («bilet sırası», «o sırada» = o‘sha paytda)! Xuddi shunday, o‘zbekcha «hamon» = hanuzgacha (TR: «hâlâ»), turkcha «hemen» esa «darhol / hoziroq» deganidir!",
+      "ruExplanation": "Узбекское «sira» значит «никогда» (TR: asla), а турецкое «sıra» — «очередь, порядок, парта». Аналогично, узбекское «hamon» = «всё ещё» (TR: hâlâ), тогда как турецкое «hemen» означает «сразу, немедленно».",
+      "wrongUzbekTransfer": "Arkadaşım hemen evde, daha çıkmadı; ben bu bahaneye sıra inanmıyorum. (❌)",
+      "naturalTurkish": "Arkadaşım hâlâ evde ama biz gişede kısa bir sıra bekledik, içeri girince hemen rehberi dinledik."
+    }
+  ],
+  "grammarLab": {
+    "title": "Fe’lli vaqt zanjiri: bitir → bitirdik → bitirdikten → bitirdikten sonra",
+    "titleRu": "Цепочка глагольного времени: bitir → bitirdik → bitirdikten → bitirdikten sonra",
+    "root": "bitir",
+    "rootMeaningUz": "tugatmoq / bitirmoq",
+    "rootMeaningRu": "заканчивать, завершать",
+    "harmonyType": "consonant_mutation",
+    "chain": [
+      {
+        "suffix": "-dik",
+        "surfaceForm": "bitirdik",
+        "triggerVowel": "i (ince, düz)",
+        "ruleNoteUz": "«bitir-» o‘zagi jarangli «r» va ingichka «i» bilan tugagani uchun «-dik» qo‘shiladi.",
+        "ruleNoteRu": "Основа «bitir-» оканчивается на звонкий «r» и мягкую «i», поэтому добавляется «-dik».",
+        "meaningUz": "tugatgan- (sifatdosh negizi)",
+        "meaningRu": "основа завершённого действия"
+      },
+      {
+        "suffix": "-ten",
+        "surfaceForm": "bitirdikten",
+        "triggerVowel": "k (jarangsiz undosh) + i",
+        "ruleNoteUz": "«k» jarangsiz (sert) undosh bo‘lgani uchun chiqish kelishigi «-den» emas, «-ten» ga aylanadi.",
+        "ruleNoteRu": "После глухого «k» аффикс исходного падежа оглушается: «-ten» вместо «-den».",
+        "meaningUz": "tugatgandan",
+        "meaningRu": "после завершения (связка)"
+      },
+      {
+        "suffix": "sonra",
+        "surfaceForm": "bitirdikten sonra",
+        "triggerVowel": "vaqt ko‘makchisi",
+        "ruleNoteUz": "«sonra» so‘zi qo‘shilib barcha shaxslar uchun bir xil «-gandan keyin» qolipini beradi.",
+        "ruleNoteRu": "Слово «sonra» завершает конструкцию «после того как», единую для всех лиц.",
+        "meaningUz": "tugatgandan keyin",
+        "meaningRu": "после того как закончил(и)"
+      }
+    ],
+    "challengePromptUz": "«Uydan chiqishdan oldin chiroqlarni o‘chiraman» gapida fe’lli vaqt qolipi qanday yasaladi?",
+    "challengePromptRu": "Какая глагольная форма верна в предложении «Перед выходом из дома я выключаю свет»?",
+    "challengeStem": "Evden ___ ışıkları kapatıyorum. (çık- + -madan önce)",
+    "challengeOptions": ["çıkmadan önce", "çıkdıktan önce", "çıkmak önce", "çıktıktan önce"],
+    "correctOptionIndex": 0,
+    "explanationUz": "Fe’ldan keyin «oldin» ma’nosini berish uchun qalin unlili «çık-» o‘zagiga «-madan önce» ulanadi: «Evden çıkmadan önce».",
+    "explanationRu": "Для значения «прежде чем» к основе с твёрдой гласной «çık-» добавляется «-madan önce»: «Evden çıkmadan önce»."
+  },
+  "speaking": {
+    "scenario": "Kundalik ishlaringiz va safar rejangizni vaqt ketma-ketligida so‘zlab berish",
+    "scenarioRu": "Рассказ о своём распорядке дня и последовательности событий",
+    "targetPhrase": "İlk önce kahvaltı yapıyorum, evden çıkmadan önce çantamı kontrol ediyorum, dersten sonra da kütüphanede çalışıyorum.",
+    "pronunciationGuide": "[ilk ÖN-ce kah-val-TI ya-PI-yo-rum · ev-DEN ÇIK-ma-dan ÖN-ce çan-ta-MI kon-TROL e-Dİ-yo-rum · ders-TEN SON-ra da kü-tüp-ha-ne-DE ça-lı-ŞI-yo-rum]",
+    "meaningUz": "Eng avvalo nonushta qilaman, uydan chiqishdan oldin sumkamni tekshiraman, darsdan keyin esa kutubxonada ishlayman.",
+    "meaningRu": "Сначала я завтракаю, перед выходом из дома проверяю сумку, а после урока занимаюсь в библиотеке.",
+    "roleplayPromptTr": "Hafta içi günlerin nasıl geçiyor? İşe veya okula gitmeden önce ve akşam eve döndüğün zaman neler yapıyorsun?",
+    "roleplayPromptUz": "Ish kunlaring qanday o‘tadi? Ishga yoki o‘qishga ketishdan oldin va kechqurun uyga qaytganingda nimalar qilasan?",
+    "roleplayPromptRu": "Как проходят твои будни? Что ты делаешь перед тем, как пойти на работу или учёбу, и когда возвращаешься вечером домой?",
+    "modelReplies": [
+      "İlk önce saat yedide uyanıyorum, kahvaltıdan önce biraz spor yapıyorum. Akşam eve döndüğüm zaman biraz dinlenip kitap okuyorum.",
+      "Evden çıkmadan önce mutlaka hava durumuna bakıyorum ve planımı kontrol ediyorum. İşten sonra kısa bir mola veriyorum, ardından Türkçe çalışıyorum."
+    ],
+    "tipsUz": [
+      "«-madan önce» da urg‘u «-madan» dan oldingi bo‘g‘inga (ÇIK-ma-dan ÖN-ce), «-dıktan sonra» da esa «SON-ra» ning birinchi bo‘g‘iniga tushadi.",
+      "«-dığı zaman» da «ğ» tovushini cho‘zib yumshoq ayting: «döndüğüm zaman» [dön-dü-ÜM za-MAN]."
+    ],
+    "tipsRu": [
+      "В конструкции «-madan önce» избегайте вставки «-mak»: говорите слитно «gitmeden önce», «çıkmadan önce».",
+      "В формах «döndüğüm zaman» и «gördüğüm zaman» буква «ğ» не читается как [г], а лишь мягко удлиняет гласную."
+    ]
+  },
+  "reading": {
+    "title": "Murodning sermazmun juma kuni: bir kunlik voqealar zanjiri",
+    "titleRu": "Насыщенная пятница Мурата: цепочка событий одного дня",
+    "passageTr": "Murat İstanbul'da yeni bir yazılım şirketinde çalışıyor ve cuma günlerini her zaman dikkatlice planlıyor. Geçen cuma sabahı ilk önce saat altıda uyandı. Kahvaltıdan önce yarım saat parkta yürüdü, ardından eve dönüp hızla hazırlandı. Evden çıkmadan önce pencereleri kapattı, ocağı kontrol etti ve pasaport fotokopisini çantasına koydu. Metro istasyonuna geldiği zaman gişede kısa bir sıra vardı ama kartını az önce doldurduğu için hiç beklemeden geçti ve ofise tam zamanında ulaştı. Sabahki toplantı saat dokuzda başladı. Toplantıdan sonra bütün ekip bahçede on beş dakika mola verdi. O sırada eski bir üniversite arkadaşı Murat'ı aradı ve akşam için davet etti. Murat öğleden önce haftalık raporunu bitirdi, öğle yemeğinden sonra yeni projenin detaylarına devam etti. İşlerini tamamen bitirdikten sonra ofisten çıktı ve arkadaşıyla Kadıköy'de buluştu. Bir süre sohbet ettiler, eski günleri gülümseyerek hatırladılar. Eve döndüğü zaman saat ondu. Ertesi gün erken kalkacağı için hemen uyudu ve en sonunda çok verimli bir haftayı huzurla tamamladı.",
+    "question": {
+      "id": "q_tr_a2_11_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Matndagi hodisalar tartibiga ko‘ra Murod nonushtadan OLDIN nima qildi?",
+      "textRu": "Что Мурат сделал ДО завтрака согласно хронологии текста?",
+      "options": [
+        "Yig‘ilish uchun haftalik hisobotini yozib tugatdi",
+        "Yarim soat parkda piyoda sayr qildi",
+        "Uydan chiqib metro kassasida navbat kutdi",
+        "Kadiko‘yda eski universitet do‘sti bilan uchrashdi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Matnda «Kahvaltıdan önce yarım saat parkta yürüdü, ardından eve dönüp hızla hazırlandı» deyilgan.",
+      "explanationRu": "В тексте прямо сказано: «Kahvaltıdan önce yarım saat parkta yürüdü».",
+      "explanations": [
+        "Haftalik hisobotni u tushdan oldin ofisda tugatgan («öğleden önce haftalık raporunu bitirdi»).",
+        "To‘g‘ri! U soat oltida uyg‘onib, nonushtadan oldin yarim soat parkda yurgan.",
+        "Metro bekatiga u nonushta va tayyorgarlikdan keyin borgan, kartasi oldindan to‘ldirilgani uchun navbat kutmagan.",
+        "Do‘sti bilan uchrashuv kechqurun ishlarini tugatganidan keyin bo‘lgan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_a2_11_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Eski universitet do‘sti Murodga qaysi paytda qo‘ng‘iroq qildi?",
+        "textRu": "В какой момент Мурату позвонил старый университетский друг?",
+        "options": [
+          "Ertalab uydan chiqishidan oldin",
+          "Yig‘ilishdan keyin jamoa bog‘da tanaffus qilayotgan paytda",
+          "Kechqurun soat o‘nda uyga qaytganida",
+          "Ertasi kuni ertalab uyg‘onganida"
+        ],
+        "correctIndex": 1,
+        "explanation": "«Toplantıdan sonra bütün ekip bahçede on beş dakika mola verdi. O sırada eski bir üniversite arkadaşı Murat'ı aradı.»",
+        "explanationRu": "«Toplantıdan sonra bütün ekip bahçede on beş dakika mola verdi. O sırada eski bir üniversite arkadaşı Murat'ı aradı.»",
+        "explanations": [
+          "Uydan chiqishdan oldin u derazalar va gaz plitasini tekshirgan.",
+          "To‘g‘ri! «O sırada» (o‘sha paytda) aynan bog‘dagi 15 daqiqalik tanaffusga ishora qiladi.",
+          "Soat o‘nda uyga qaytganida u ertasi kuni erta turishi sababli darhol uxlagan.",
+          "Matnda ertasi kunning voqealari tasvirlanmagan."
+        ]
+      },
+      {
+        "id": "q_tr_a2_11_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Matnga ko‘ra Murod nima uchun metro kassasida navbat («sıra») kutmasdan o‘tib ketdi?",
+        "textRu": "Почему Мурат прошёл в метро без ожидания в очереди у кассы согласно тексту?",
+        "options": [
+          "Chunki transport kartasini biroz oldin to‘ldirib qo‘ygan edi",
+          "Chunki o‘sha kuni metroda hech qanday navbat yo‘q edi",
+          "Chunki ofis uyiga juda yaqin bo‘lib, piyoda bordi",
+          "Chunki metro avtobus tufayli yigirma daqiqa kechikdi"
+        ],
+        "correctIndex": 0,
+        "explanation": "Matnda «gişede kısa bir sıra vardı ama kartını az önce doldurduğu için hiç beklemeden geçti» deyilgan.",
+        "explanationRu": "В тексте указано: «kartını az önce doldurduğu için hiç beklemeden geçti».",
+        "explanations": [
+          "To‘g‘ri! «kartını az önce doldurduğu için» — kartasini biroz oldin to‘ldirgani sababli.",
+          "Aksincha, kassada qisqa navbat bor edi («gişede kısa bir sıra vardı»).",
+          "U ofisga metro bilan borgan va o‘z vaqtida yetib kelgan.",
+          "Matnda kechikish bo‘lmagan, Murod ofisga «tam zamanında» yetib borgan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_a2_11_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "medium",
+      "text": "So‘zlarni to‘g‘ri turkcha tartibda joylashtirib «Uydan chiqishdan oldin barcha derazalarni yopaman» gapini tuzing:",
+      "textRu": "Расставьте слова в правильном турецком порядке, чтобы получить предложение «Перед выходом из дома я закрываю все окна»:",
+      "orderedTokens": [
+        "Evden",
+        "çıkmadan",
+        "önce",
+        "bütün",
+        "pencereleri",
+        "kapatıyorum"
+      ],
+      "acceptedAnswers": [
+        "Evden çıkmadan önce bütün pencereleri kapatıyorum",
+        "Evden çıkmadan önce bütün pencereleri kapatıyorum."
+      ],
+      "explanation": "Vaqt birikmasi («Evden çıkmadan önce») gap boshida, to‘ldiruvchi («bütün pencereleri») undan keyin, asosiy fe’l («kapatıyorum») esa gap oxirida keladi.",
+      "explanationRu": "Временной оборот («Evden çıkmadan önce») стоит в начале, затем дополнение («bütün pencereleri»), и в конце — сказуемое («kapatıyorum»).",
+      "wrongFeedback": "Avval «Evden çıkmadan önce» vaqt birikmasini, so‘ngra «bütün pencereleri kapatıyorum» qismini joylashtiring.",
+      "wrongFeedbackRu": "Сначала поставьте временной оборот «Evden çıkmadan önce», затем объект «bütün pencereleri» и глагол «kapatıyorum»."
+    },
+    "freePrompt": {
+      "id": "q_tr_a2_11_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "medium",
+      "minWords": 50,
+      "text": "Odatiy ish kuningiz yoki yaqinda bo‘lib o‘tgan safaringizni voqealar ketma-ketligida kamida 50 so‘zlik turkcha matn qilib yozing. Matnda kamida bitta -dan önce/-madan önce, bitta -dan sonra/-dıktan sonra, bitta -dığı zaman va ikkita tartib ravishi (ilk önce, ardından, o sırada, en sonunda) ishlating.",
+      "textRu": "Опишите свой обычный будний день или недавнюю поездку в хронологическом порядке (минимум 50 турецких слов). Используйте хотя бы по одной конструкции -dan önce/-madan önce, -dan sonra/-dıktan sonra, -dığı zaman и два маркера порядка (ilk önce, ardından, o sırada, en sonunda).",
+      "contextSnippet": "Yordamchi qoliplar: İlk önce ... | Kahvaltıdan / Evden çıkmadan önce ... | ... -dıktan sonra ... | ... -dığım zaman ... | En sonunda ...",
+      "sampleResponse": "Hafta içi günlerim genellikle çok düzenli geçer. İlk önce saat yedide uyanıyorum ve kahvaltıdan önce biraz esneme hareketi yapıyorum. Evden çıkmadan önce mutlaka çantamı ve telefonumu kontrol ediyorum, böylece hiçbir şeyi unutmuyorum. Kursa zamanında ulaştığım zaman arkadaşlarımla kısa bir sohbet ediyoruz. Dersten sonra kütüphanede bir süre yeni kelimeleri tekrar ediyorum, ardından eve dönüyorum. Akşam yemeğini bitirdikten sonra yarım saat kitap okuyorum. O sırada sıcak bitki çayı içmeyi çok seviyorum. En sonunda ertesi günün planını hazırlayıp erken uyuyorum.",
+      "rubricCriteria": [
+        {
+          "id": "a2_11_w_c1",
+          "labelUz": "Kamida 50 ta turkcha so‘z yozilgan va voqealar mantiqiy vaqt ketma-ketligida berilgan",
+          "labelRu": "Написано не менее 50 турецких слов с чёткой хронологической последовательностью"
+        },
+        {
+          "id": "a2_11_w_c2",
+          "labelUz": "Kamida bitta -dan/-madan önce, bitta -dan/-dıktan sonra va bitta -dığı zaman (-dığım zaman va b.) to‘g‘ri yasalgan",
+          "labelRu": "Грамматически верно использованы -dan/-madan önce, -dan/-dıktan sonra и -dığı zaman"
+        },
+        {
+          "id": "a2_11_w_c3",
+          "labelUz": "Kamida 2 ta tartib ravishi (ilk önce, ardından, o sırada, ertesi gün, en sonunda) o‘rinli qo‘llangan",
+          "labelRu": "Уместно употреблены минимум 2 хронологических наречия (ilk önce, ardından, o sırada, en sonunda)"
+        }
+      ],
+      "explanation": "Namunaviy matnda barcha vaqt bog‘lamalari (kahvaltıdan önce, çıkmadan önce, ulaştığım zaman, dersten sonra, bitirdikten sonra) hamda tartib so‘zlari (ilk önce, ardından, o sırada, en sonunda, ertesi gün) tabiiy zanjir hosil qilgan.",
+      "explanationRu": "В образце органично соединены все временные конструкции и маркеры последовательности."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_a2_11_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "O‘zbek talaba «Dars tugagandan keyin kutubxonaga bordim, lekin chiqishdan oldin kitobimni stolda unutdim» gapida fe’lli vaqt qoliplarini noto‘g‘ri yasadi. To‘g‘ri turkcha gapni tanlang:",
+      "textRu": "Ученик допустил ошибку в глагольных конструкциях времени («После того как урок закончился, я пошёл в библиотеку, но перед выходом забыл книгу на столе»). Выберите верный вариант:",
+      "sentenceWithError": "Ders bitmek sonra kütüphaneye gittim ama çıkmak önce kitabımı masada unuttum.",
+      "options": [
+        "Ders bittikten sonra kütüphaneye gittim ama çıkmadan önce kitabımı masada unuttum.",
+        "Ders bitmeden sonra kütüphaneye gittim ama çıktıktan önce kitabımı masada unuttum.",
+        "Ders bittiden sonra kütüphaneye gittim ama çıkmaktan önce kitabımı masada unuttum.",
+        "Ders bitdikten sonra kütüphaneye gittim ama çıkmeden önce kitabımı masada unuttum."
+      ],
+      "correctIndex": 0,
+      "explanation": "Fe’l bilan «-gandan keyin» = «-dıktan/-tıktan sonra» («bit-» jarangsiz «t» bilan tugaydi → «bittikten sonra»), «-ishdan oldin» = «-madan/-meden önce» («çık-» qalin «ı» bilan → «çıkmadan önce»).",
+      "explanationRu": "После глагола «bit-» (глухая «t») требуется «-tikten sonra» → «bittikten sonra», а для «çık-» (твёрдая «ı») — «-madan önce» → «çıkmadan önce».",
+      "explanations": [
+        "To‘g‘ri! «bittikten sonra» (undosh moslashuvi bilan) va «çıkmadan önce» (qalin unli uyg‘unligi bilan) mukammal.",
+        "«-madan» faqat «önce» bilan, «-dıktan» esa faqat «sonra» bilan keladi; bu yerda o‘rni almashib qolgan.",
+        "«bittiden» va «çıkmaktan» noto‘g‘ri qoliplar.",
+        "«bit-» jarangsiz «t» dan keyin «-tikten» oladi («bitdikten» emas), «çık-» esa qalin «-madan» oladi («çıkmeden» emas)."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_a2_11_001",
+      "lemma": "-dan önce",
+      "pos": "ifade",
+      "uz": "-dan oldin / -dan avval",
+      "ru": "до, перед (чем-л.)",
+      "exampleTr": "Uçuştan önce pasaportumu ve biniş kartımı iki kez kontrol ettim.",
+      "exampleUz": "Parvozdan oldin pasportim va chiqish talonimni ikki marta tekshirdim.",
+      "exampleRu": "Перед вылетом я дважды проверил паспорт и посадочный талон.",
+      "topic": "Vaqt bog‘lamalari va hodisalar zanjiri",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_11_002",
+      "lemma": "-dan sonra",
+      "pos": "ifade",
+      "uz": "-dan keyin / -dan so‘ng",
+      "ru": "после (чего-л.)",
+      "exampleTr": "Toplantıdan sonra bütün ekip bahçede birlikte Türk kahvesi içti.",
+      "exampleUz": "Yig‘ilishdan keyin butun jamoa bog‘da birga turk qahvasi ichdi.",
+      "exampleRu": "После собрания вся команда вместе выпила турецкий кофе в саду.",
+      "topic": "Vaqt bog‘lamalari va hodisalar zanjiri",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_11_003",
+      "lemma": "-dığı zaman",
+      "pos": "ifade",
+      "uz": "-gan paytda / -ganida",
+      "ru": "когда, в то время как",
+      "exampleTr": "İstediğin zaman beni arayabilirsin, telefonum hep açık.",
+      "exampleUz": "Xohlagan paytingda menga qo‘ng‘iroq qilishing mumkin, telefonim doim yoqiq.",
+      "exampleRu": "Ты можешь позвонить мне, когда захочешь, мой телефон всегда включён.",
+      "topic": "Vaqt bog‘lamalari va hodisalar zanjiri",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_11_004",
+      "lemma": "-madan önce",
+      "pos": "ifade",
+      "uz": "-masdan oldin / -ishdan avval",
+      "ru": "прежде чем, до того как",
+      "exampleTr": "Evden çıkmadan önce pencereleri kapatıp ocağı kontrol ediyorum.",
+      "exampleUz": "Uydan chiqishdan oldin derazalarni yopib, gaz plitasini tekshiraman.",
+      "exampleRu": "Прежде чем выйти из дома, я закрываю окна и проверяю плиту.",
+      "topic": "Vaqt bog‘lamalari va hodisalar zanjiri",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_11_005",
+      "lemma": "-dıktan sonra",
+      "pos": "ifade",
+      "uz": "-gandan keyin / -gach",
+      "ru": "после того как",
+      "exampleTr": "Ödevlerimi bitirdikten sonra arkadaşlarımla parkta buluştum.",
+      "exampleUz": "Uy vazifalarimni tugatganimdan keyin do‘stlarim bilan bog‘da uchrashdim.",
+      "exampleRu": "После того как я закончил домашнее задание, я встретился с друзьями в парке.",
+      "topic": "Vaqt bog‘lamalari va hodisalar zanjiri",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_11_006",
+      "lemma": "ilk önce",
+      "pos": "zarf",
+      "uz": "eng avvalo / birinchi navbatda",
+      "ru": "сначала, прежде всего",
+      "exampleTr": "İlk önce malzemeleri hazırlayalım, sonra yemeği pişirmeye geçeriz.",
+      "exampleUz": "Eng avvalo masalliqlarni tayyorlaylik, keyin ovqat pishirishga o‘tamiz.",
+      "exampleRu": "Сначала подготовим ингредиенты, а потом перейдём к приготовлению блюда.",
+      "topic": "Vaqt bog‘lamalari va hodisalar zanjiri",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_11_007",
+      "lemma": "ardından",
+      "pos": "zarf",
+      "uz": "ketidan / shundan so‘ng",
+      "ru": "вслед за этим, затем",
+      "exampleTr": "Önce şimşek çaktı, hemen ardından sağanak yağmur başladı.",
+      "exampleUz": "Avval chaqmoq chaqdi, darhol ketidan jala yomg‘ir boshlandi.",
+      "exampleRu": "Сначала сверкнула молния, а сразу вслед за этим начался проливной дождь.",
+      "topic": "Vaqt bog‘lamalari va hodisalar zanjiri",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_11_008",
+      "lemma": "daha sonra",
+      "pos": "zarf",
+      "uz": "keyinroq / birozdan so‘ng",
+      "ru": "позже, потом",
+      "exampleTr": "Şimdi biraz meşgulüm, seni biraz daha sonra arayabilir miyim?",
+      "exampleUz": "Hozir biroz bandman, senga biroz keyinroq qo‘ng‘iroq qilsam bo‘ladimi?",
+      "exampleRu": "Сейчас я немного занят, можно я позвоню тебе чуть позже?",
+      "topic": "Vaqt bog‘lamalari va hodisalar zanjiri",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_11_009",
+      "lemma": "daha önce",
+      "pos": "zarf",
+      "uz": "ilgariroq / avvalroq",
+      "ru": "ранее, раньше",
+      "exampleTr": "Daha önce Kapadokya'ya hiç gitmemiştim, bu ilk ziyaretim olacak.",
+      "exampleUz": "Ilgari Kappadokiyaga hech bormagan edim, bu birinchi safarim bo‘ladi.",
+      "exampleRu": "Раньше я никогда не бывал в Каппадокии, это будет моя первая поездка.",
+      "topic": "Vaqt bog‘lamalari va hodisalar zanjiri",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_11_010",
+      "lemma": "en sonunda",
+      "pos": "zarf",
+      "uz": "oxir-oqibat / nihoyat",
+      "ru": "в конце концов, наконец",
+      "exampleTr": "İki saat aradıktan sonra en sonunda aradığımız küçük kitabevi karşımıza çıktı.",
+      "exampleUz": "Ikki soat qidirgandan keyin nihoyat biz izlagan kichik kitob do‘koni oldimizdan chiqdi.",
+      "exampleRu": "После двух часов поисков мы наконец нашли нужный нам маленький книжный магазин.",
+      "topic": "Vaqt bog‘lamalari va hodisalar zanjiri",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_11_011",
+      "lemma": "hemen",
+      "pos": "zarf",
+      "uz": "darhol / tezda",
+      "ru": "сразу, немедленно",
+      "exampleTr": "Mesajını gördüğüm zaman hemen cevap yazdım ama internet yavaştı.",
+      "exampleUz": "Xabaringni ko‘rgan zahotim darhol javob yozdim, lekin internet sekin edi.",
+      "exampleRu": "Как только я увидел твоё сообщение, сразу написал ответ, но интернет был медленным.",
+      "topic": "Vaqt bog‘lamalari va hodisalar zanjiri",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_11_012",
+      "lemma": "az önce",
+      "pos": "zarf",
+      "uz": "hozirgina / biroz oldin",
+      "ru": "только что, недавно",
+      "exampleTr": "Kurye az önce geldi ve paketi kapıdaki güvenliğe bıraktı.",
+      "exampleUz": "Kuryer hozirgina keldi va paketni darvozadagi qo‘riqchiga qoldirdi.",
+      "exampleRu": "Курьер только что приезжал и оставил посылку у охраны на входе.",
+      "topic": "Vaqt bog‘lamalari va hodisalar zanjiri",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_11_013",
+      "lemma": "birazdan",
+      "pos": "zarf",
+      "uz": "birozdan keyin / sal o‘tib",
+      "ru": "скоро, через минуту",
+      "exampleTr": "Çay birazdan demlenir, isterseniz önce kekten tadabilirsiniz.",
+      "exampleUz": "Choy birozdan keyin damlanadi, xohlasangiz avval kekdan tatib ko‘rishingiz mumkin.",
+      "exampleRu": "Чай скоро заварится, если хотите, можете сначала попробовать кекс.",
+      "topic": "Vaqt bog‘lamalari va hodisalar zanjiri",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_11_014",
+      "lemma": "o sırada",
+      "pos": "zarf",
+      "uz": "o‘sha paytda / ayni damda",
+      "ru": "в это время, в тот момент",
+      "exampleTr": "Biz yemekte sohbet ediyorduk, o sırada eski bir sınıf arkadaşımız içeri girdi.",
+      "exampleUz": "Biz ovqat ustida suhbatlashayotgan edik, o‘sha paytda eski sinfdoshimiz kirib keldi.",
+      "exampleRu": "Мы беседовали за ужином, и в этот момент вошёл наш старый одноклассник.",
+      "topic": "Vaqt bog‘lamalari va hodisalar zanjiri",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_11_015",
+      "lemma": "aynı anda",
+      "pos": "zarf",
+      "uz": "bir vaqtda / ayni paytda",
+      "ru": "одновременно, в одно и то же время",
+      "exampleTr": "İki telefon aynı anda çalınca hangisine önce bakacağımı şaşırdım.",
+      "exampleUz": "Ikkita telefon bir vaqtda jiringlagach, avval qaysi biriga qarashni bilmay qoldim.",
+      "exampleRu": "Когда оба телефона зазвонили одновременно, я растерялся, на какой ответить первым.",
+      "topic": "Vaqt bog‘lamalari va hodisalar zanjiri",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_11_016",
+      "lemma": "ertesi gün",
+      "pos": "zarf",
+      "uz": "ertasi kuni",
+      "ru": "на следующий день",
+      "exampleTr": "Salı akşamı başvuru yaptım, ertesi gün sabah bana olumlu haber geldi.",
+      "exampleUz": "Seshanba kechqurun ariza topshirdim, ertasi kuni ertalab menga ijobiy xabar keldi.",
+      "exampleRu": "Во вторник вечером я подал заявку, а на следующий день утром получил положительный ответ.",
+      "topic": "Vaqt bog‘lamalari va hodisalar zanjiri",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_11_017",
+      "lemma": "bir süre",
+      "pos": "zarf",
+      "uz": "bir muddat / bir oz vaqt",
+      "ru": "некоторое время",
+      "exampleTr": "Yağmur dinene kadar durakta bir süre bekledik.",
+      "exampleUz": "Yomg‘ir tingunicha bekatda bir muddat kutdik.",
+      "exampleRu": "Мы некоторое время подождали на остановке, пока не стих дождь.",
+      "topic": "Vaqt bog‘lamalari va hodisalar zanjiri",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_11_018",
+      "lemma": "zamanında",
+      "pos": "zarf",
+      "uz": "o‘z vaqtida",
+      "ru": "вовремя, в срок",
+      "exampleTr": "Evden yarım saat erken çıktığımız için seminere tam zamanında yetiştik.",
+      "exampleUz": "Uydan yarim soat erta chiqqanimiz uchun seminarga ayni o‘z vaqtida yetib keldik.",
+      "exampleRu": "Поскольку мы вышли из дома на полчаса раньше, мы успели на семинар точно вовремя.",
+      "topic": "Vaqt bog‘lamalari va hodisalar zanjiri",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_11_019",
+      "lemma": "gecikmek",
+      "pos": "fiil",
+      "uz": "kechikmoq / ushlanib qolmoq",
+      "ru": "опаздывать, задерживаться",
+      "exampleTr": "Köprüde kaza olduğu için otobüsümüz yirmi dakika gecikti.",
+      "exampleUz": "Ko‘prikda avariya bo‘lgani uchun avtobusimiz yigirma daqiqa kechikdi.",
+      "exampleRu": "Из-за аварии на мосту наш автобус задержался на двадцать минут.",
+      "topic": "Vaqt bog‘lamalari va hodisalar zanjiri",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_11_020",
+      "lemma": "hazırlanmak",
+      "pos": "fiil",
+      "uz": "tayyorlanmoq",
+      "ru": "готовиться, собираться",
+      "exampleTr": "Sabah kahvaltıdan sonra on beş dakikada hazırlanıp işe gidiyorum.",
+      "exampleUz": "Ertalab nonushtadan keyin o‘n besh daqiqada tayyorlanib ishga boraman.",
+      "exampleRu": "Утром после завтрака я собираюсь за пятнадцать минут и иду на работу.",
+      "topic": "Vaqt bog‘lamalari va hodisalar zanjiri",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_11_021",
+      "lemma": "başlamak",
+      "pos": "fiil",
+      "uz": "boshlamoq / boshlanmoq",
+      "ru": "начинать, начинаться",
+      "exampleTr": "Yeni Türkçe dönemi pazartesi sabahı saat dokuzda başlıyor.",
+      "exampleUz": "Yangi turk tili o‘quv davri dushanba kuni ertalab soat to‘qqizda boshlanadi.",
+      "exampleRu": "Новый семестр турецкого языка начинается в понедельник в девять утра.",
+      "topic": "Vaqt bog‘lamalari va hodisalar zanjiri",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_11_022",
+      "lemma": "bitirmek",
+      "pos": "fiil",
+      "uz": "tugatmoq / bitirmoq",
+      "ru": "заканчивать, завершать",
+      "exampleTr": "Raporu öğleden önce bitirip yöneticimize e-posta ile gönderdim.",
+      "exampleUz": "Hisobotni tushdan oldin tugatib, rahbarimizga elektron pochta orqali yubordim.",
+      "exampleRu": "Я закончил отчёт до обеда и отправил его руководителю по электронной почте.",
+      "topic": "Vaqt bog‘lamalari va hodisalar zanjiri",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_11_023",
+      "lemma": "devam etmek",
+      "pos": "fiil",
+      "uz": "davom etmoq / davom ettirmoq",
+      "ru": "продолжать, продолжаться",
+      "exampleTr": "Kısa bir aradan sonra ikinci bölümle dersimize devam edeceğiz.",
+      "exampleUz": "Qisqa tanaffusdan so‘ng ikkinchi bo‘lim bilan darsimizni davom ettiramiz.",
+      "exampleRu": "После короткого перерыва мы продолжим урок со второго раздела.",
+      "topic": "Vaqt bog‘lamalari va hodisalar zanjiri",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_11_024",
+      "lemma": "mola vermek",
+      "pos": "fiil",
+      "uz": "tanaffus qilmoq / dam olish uchun to‘xtamoq",
+      "ru": "делать перерыв, останавливаться на привал",
+      "exampleTr": "Üç saat araba kullandıktan sonra dinlenme tesisinde mola verdik.",
+      "exampleUz": "Uch soat mashina haydagandan keyin dam olish maskanida tanaffus qildik.",
+      "exampleRu": "После трёх часов за рулём мы сделали перерыв в придорожном комплексе отдыха.",
+      "topic": "Vaqt bog‘lamalari va hodisalar zanjiri",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_11_025",
+      "lemma": "sıra",
+      "pos": "isim",
+      "uz": "navbat / tartib",
+      "ru": "очередь, порядок",
+      "exampleTr": "Müzeye girmeden önce bilet gişesinde kısa bir sıra bekledik.",
+      "exampleUz": "Muzeyga kirishdan oldin chipta kassasida qisqa navbat kutdik.",
+      "exampleRu": "Перед входом в музей мы немного постояли в очереди у билетной кассы.",
+      "topic": "Vaqt bog‘lamalari va hodisalar zanjiri",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_11_026",
+      "lemma": "olay",
+      "pos": "isim",
+      "uz": "hodisa / voqea",
+      "ru": "событие, происшествие",
+      "exampleTr": "Metindeki olayları oluş sırasına göre numaralandırmanız gerekiyor.",
+      "exampleUz": "Matndagi voqealarni sodir bo‘lish tartibiga ko‘ra raqamlashingiz kerak.",
+      "exampleRu": "Вам нужно пронумеровать события в тексте в порядке их следования.",
+      "topic": "Vaqt bog‘lamalari va hodisalar zanjiri",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_11_027",
+      "lemma": "plan",
+      "pos": "isim",
+      "uz": "reja",
+      "ru": "план",
+      "exampleTr": "Hafta sonu için henüz kesin bir plan yapmadık, havaya göre karar vereceğiz.",
+      "exampleUz": "Dam olish kuni uchun hali aniq reja tuzmadik, ob-havoga qarab qaror qilamiz.",
+      "exampleRu": "На выходные мы ещё не составили точного плана, решим по погоде.",
+      "topic": "Vaqt bog‘lamalari va hodisalar zanjiri",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_11_028",
+      "lemma": "planlamak",
+      "pos": "fiil",
+      "uz": "rejalashtirmoq",
+      "ru": "планировать",
+      "exampleTr": "Geziye çıkmadan önce gidilecek yerleri tek tek planladık.",
+      "exampleUz": "Sayohatga chiqishdan oldin boriladigan joylarni birma-bir rejalashtirdik.",
+      "exampleRu": "Перед поездкой мы по порядку спланировали места, которые посетим.",
+      "topic": "Vaqt bog‘lamalari va hodisalar zanjiri",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_11_029",
+      "lemma": "hatırlamak",
+      "pos": "fiil",
+      "uz": "eslamoq / yodga olmoq",
+      "ru": "помнить, вспоминать",
+      "exampleTr": "Eski fotoğraflara baktığım zaman üniversite yıllarımı gülümseyerek hatırlıyorum.",
+      "exampleUz": "Eski suratlarga qaraganimda universitet yillarimni tabassum bilan eslayman.",
+      "exampleRu": "Когда я смотрю на старые фотографии, я с улыбкой вспоминаю студенческие годы.",
+      "topic": "Vaqt bog‘lamalari va hodisalar zanjiri",
+      "cefrLevel": "A2"
+    },
+    {
+      "id": "vb_tr_a2_11_030",
+      "lemma": "unutmak",
+      "pos": "fiil",
+      "uz": "unutmoq",
+      "ru": "забывать",
+      "exampleTr": "Aceleyle çıkınca şarj aletimi masanın üstünde unutmuşum.",
+      "exampleUz": "Shoshilib chiqqanimda quvvatlagichimni stol ustida unutib qoldirgan ekanman.",
+      "exampleRu": "Выходя в спешке, я, оказывается, забыл зарядное устройство на столе.",
+      "topic": "Vaqt bog‘lamalari va hodisalar zanjiri",
+      "cefrLevel": "A2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_a2_11_1",
+      "front": "İlk önce",
+      "ipa": "[ilk ÖN-ce]",
+      "partOfSpeech": "zarf",
+      "backUz": "Eng avvalo / birinchi navbatda",
+      "backRu": "Сначала, прежде всего",
+      "example": "İlk önce malzemeleri hazırlayalım, sonra başlayalım.",
+      "exampleUz": "Eng avvalo masalliqlarni tayyorlaylik, keyin boshlaylik.",
+      "exampleRu": "Сначала подготовим ингредиенты, потом начнём."
+    },
+    {
+      "id": "fc_tr_a2_11_2",
+      "front": "Ardından",
+      "ipa": "[ar-dın-DAN]",
+      "partOfSpeech": "zarf",
+      "backUz": "Ketidan / shundan so‘ng",
+      "backRu": "Вслед за этим, затем",
+      "example": "Önce şimşek çaktı, ardından yağmur başladı.",
+      "exampleUz": "Avval chaqmoq chaqdi, ketidan yomg‘ir boshlandi.",
+      "exampleRu": "Сначала сверкнула молния, затем начался дождь."
+    },
+    {
+      "id": "fc_tr_a2_11_3",
+      "front": "En sonunda",
+      "ipa": "[en so-nun-DA]",
+      "partOfSpeech": "zarf",
+      "backUz": "Oxir-oqibat / nihoyat",
+      "backRu": "В конце концов, наконец",
+      "example": "Uzun bir yolculuktan sonra en sonunda köye ulaştık.",
+      "exampleUz": "Uzoq safardan keyin nihoyat qishloqqa yetib keldik.",
+      "exampleRu": "После долгой дороги мы наконец добрались до деревни."
+    },
+    {
+      "id": "fc_tr_a2_11_4",
+      "front": "Az önce",
+      "ipa": "[az ÖN-ce]",
+      "partOfSpeech": "zarf",
+      "backUz": "Hozirgina / biroz oldin",
+      "backRu": "Только что, недавно",
+      "example": "Kurye az önce geldi ve paketi teslim etti.",
+      "exampleUz": "Kuryer hozirgina keldi va paketni topshirdi.",
+      "exampleRu": "Курьер только что пришёл и вручил посылку."
+    },
+    {
+      "id": "fc_tr_a2_11_5",
+      "front": "O sırada",
+      "ipa": "[o sı-ra-DA]",
+      "partOfSpeech": "zarf",
+      "backUz": "O‘sha paytda / ayni damda",
+      "backRu": "В это время, в тот момент",
+      "example": "Bahçede çay içiyorduk, o sırada telefonum çaldı.",
+      "exampleUz": "Bog‘da choy ichayotgan edik, o‘sha paytda telefonim jiringladi.",
+      "exampleRu": "Мы пили чай в саду, и в этот момент зазвонил мой телефон."
+    },
+    {
+      "id": "fc_tr_a2_11_6",
+      "front": "Ertesi gün",
+      "ipa": "[er-te-Sİ gün]",
+      "partOfSpeech": "zarf",
+      "backUz": "Ertasi kuni",
+      "backRu": "На следующий день",
+      "example": "Akşam başvurdum, ertesi gün sabah cevap geldi.",
+      "exampleUz": "Kechqurun ariza topshirdim, ertasi kuni ertalab javob keldi.",
+      "exampleRu": "Вечером я подал заявку, а на следующий день утром пришёл ответ."
+    },
+    {
+      "id": "fc_tr_a2_11_7",
+      "front": "Zamanında",
+      "ipa": "[za-ma-nın-DA]",
+      "partOfSpeech": "zarf",
+      "backUz": "O‘z vaqtida",
+      "backRu": "Вовремя, в срок",
+      "example": "Erken çıktığımız için seminere tam zamanında yetiştik.",
+      "exampleUz": "Erta chiqqanimiz uchun seminarga ayni o‘z vaqtida yetib keldik.",
+      "exampleRu": "Так как мы вышли рано, то успели на семинар точно вовремя."
+    },
+    {
+      "id": "fc_tr_a2_11_8",
+      "front": "Mola vermek",
+      "ipa": "[MO-la ver-mek]",
+      "partOfSpeech": "fiil",
+      "backUz": "Tanaffus qilmoq / dam olish uchun to‘xtamoq",
+      "backRu": "Делать перерыв, останавливаться на привал",
+      "example": "İki saat çalıştıktan sonra on dakika mola verdik.",
+      "exampleUz": "Ikki soat ishlagandan keyin o‘n daqiqa tanaffus qildik.",
+      "exampleRu": "После двух часов работы мы сделали десятиминутный перерыв."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_a2_11_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Emel: Haftalık raporu bitirdin mi? Şimdi kahve molası verebilir miyiz?",
+        "Ahmet: ___"
+      ],
+      "difficulty": "medium",
+      "text": "Vaqt bog‘lamalarini to‘g‘ri qo‘llab, tanaffus rejasini aniq aytuvchi eng tabiiy javobni tanlang:",
+      "textRu": "Выберите наиболее естественный ответ с правильными временными конструкциями:",
+      "options": [
+        "Son sayfayı kontrol etmek sonra hemen geliyorum, birazdan mola verebiliriz.",
+        "Son sayfayı kontrol ettikten sonra hemen geliyorum, birazdan mola verebiliriz.",
+        "Son sayfayı kontrol etmeden sonra hemen geliyorum, birazdan mola verebiliriz.",
+        "Son sayfayı kontrol etdiği zaman önce geliyorum, az önce mola verebiliriz."
+      ],
+      "correctIndex": 1,
+      "explanation": "«kontrol et-» fe’li jarangsiz «t» bilan tugaydi, shuning uchun «-tikten sonra» → «kontrol ettikten sonra»; «birazdan» esa «birozdan keyin» degani.",
+      "explanationRu": "Основа «et-» оканчивается на глухую «t», поэтому требуется «ettikten sonra», а «birazdan» означает «скоро, через минуту».",
+      "explanations": [
+        "Fe’l + «-mak sonra» shakli turk tilida ishlatilmaydi.",
+        "To‘g‘ri! «kontrol ettikten sonra» va «birazdan» grammatik va mazmunan mukammal.",
+        "«-madan/-meden» faqat «önce» bilan ishlatiladi, «sonra» bilan emas.",
+        "«etdiği» da undosh moslashuvi xatosi bor (to‘g‘risi: ettiği), «zaman önce» birga kelmaydi va «az önce» o‘tgan vaqtga tegishli."
+      ]
+    },
+    {
+      "id": "q_tr_a2_11_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "easy",
+      "text": "Matndagi hodisalarni bog‘lovchi turkcha vaqt ravishlarini o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте турецкие временные маркеры с их точным переводом:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "ardından",
+          "right": "ketidan / shundan so‘ng"
+        },
+        {
+          "id": "p2",
+          "left": "az önce",
+          "right": "hozirgina / biroz oldin"
+        },
+        {
+          "id": "p3",
+          "left": "o sırada",
+          "right": "o‘sha paytda / ayni damda"
+        },
+        {
+          "id": "p4",
+          "left": "en sonunda",
+          "right": "oxir-oqibat / nihoyat"
+        }
+      ],
+      "explanation": "ardından = ketidan, az önce = hozirgina, o sırada = o‘sha paytda, en sonunda = nihoyat.",
+      "explanationRu": "ardından — затем, az önce — только что, o sırada — в тот момент, en sonunda — наконец."
+    },
+    {
+      "id": "q_tr_a2_11_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "«Gişede kısa bir sıra bekledik, içeri girince hemen rehberi dinledik» gapining aniq o‘zbekcha tarjimasi qaysi?",
+      "textRu": "Какой перевод предложения «Gişede kısa bir sıra bekledik, içeri girince hemen rehberi dinledik» точный?",
+      "options": [
+        "Kassada sira kutmadik, ichkariga kirgach hanuzgacha yo‘lboshchini eshitdik",
+        "Kassada qisqa navbat kutdik, ichkariga kirgach darhol yo‘lboshchini tingladik",
+        "Kassada bir soat kechikdik, ichkariga kirgach biroz tanaffus qildik",
+        "Kassada hamon navbat yo‘q edi, shuning uchun darhol ortga qaytdik"
+      ],
+      "correctIndex": 1,
+      "explanation": "Turk tilida «sıra» — navbat (o‘zbekcha «sira» emas!), «hemen» esa — darhol (o‘zbekcha «hamon» emas!).",
+      "explanationRu": "В турецком «sıra» означает «очередь», а «hemen» — «сразу, немедленно».",
+      "explanations": [
+        "Bu ikki karra soxta do‘st tuzog‘i: «sıra» ≠ sira (aslo), «hemen» ≠ hamon (hâlâ).",
+        "To‘g‘ri! «kısa bir sıra bekledik» = qisqa navbat kutdik, «hemen dinledik» = darhol tingladik.",
+        "Gapda kechikish («gecikmek») va tanaffus («mola») haqida aytilmagan.",
+        "«kısa bir sıra vardı / bekledik» — navbat kutganlarini bildiradi."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_a2_11_reinf",
+    "skillDomain": "grammar",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «-dığı zaman» va «-madan önce» qoliplari to‘g‘ri qo‘llangan gapni toping:",
+    "textRu": "Закрепление: выберите предложение с правильными формами «-dığı zaman» и «-madan önce»:",
+    "options": [
+      "Eski fotoğraflara baktığım zaman gülümsüyorum, uyumadan önce de günlüğümü yazıyorum.",
+      "Eski fotoğraflara bakdığım zaman gülümsüyorum, uyumak önce de günlüğümü yazıyorum.",
+      "Eski fotoğraflara baktığı zaman ben gülümsüyorum, uyuduktan önce de günlüğümü yazıyorum.",
+      "Eski fotoğraflara baktığım önce gülümsüyorum, uyumadan sonra da günlüğümü yazıyorum."
+    ],
+    "correctIndex": 0,
+    "explanation": "«bak-» + «-tığım zaman» (jarangsiz «k» → «t», «Ben» uchun «-ım») hamda «uyu-» + «-madan önce» to‘liq to‘g‘ri.",
+    "explanationRu": "«baktığım zaman» (оглушение после k + 1-е лицо) и «uyumadan önce» построены полностью верно.",
+    "explanations": [
+      "To‘g‘ri! «baktığım zaman» va «uyumadan önce» unli-undosh uyg‘unligi hamda shaxsga to‘liq mos.",
+      "«bak-» dan keyin «-tığım» keladi («bakdığım» emas), «uyumak önce» ham xato.",
+      "Ega «Ben» bo‘lganda «baktığım zaman» ishlatiladi, «uyuduktan önce» birikmasi esa mavjud emas.",
+      "«-tığım» «önce» bilan, «-madan» esa «sonra» bilan birikmaydi."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "sıra",
+      "turkishMeaningUz": "navbat / tartib / maktab partasi",
+      "turkishMeaningRu": "очередь, порядок, школьная парта",
+      "uzbekLookalike": "sira",
+      "uzbekMeaning": "hech qachon, aslo (TR: asla / hiç)",
+      "exampleTr": "Müzeye girmeden önce gişede kısa bir sıra bekledik."
+    },
+    {
+      "turkish": "hemen",
+      "turkishMeaningUz": "darhol / tezda / hoziroq",
+      "turkishMeaningRu": "сразу, немедленно",
+      "uzbekLookalike": "hamon",
+      "uzbekMeaning": "hanuzgacha, hali ham (TR: hâlâ)",
+      "exampleTr": "Mesajını gördüğüm zaman hemen cevap yazdım."
+    }
+  ],
+  "coversAuditGaps": [
+    "Temporal clause connectors contrasting nominal (-dan önce/-dan sonra) vs verbal (-madan önce/-dıktan sonra) morphology",
+    "Personal agreement and k->ğ lenition in -dığı zaman temporal clauses and chronological sequence reading markers (ilk önce, ardından, o sırada, ertesi gün, en sonunda)"
+  ],
+  "culturalNoteUz": "Turkiyada kafe, bank, pochta va muzeylarda «sıra» (navbat) madaniyatiga qat’iy amal qilinadi. Navbat oxirini so‘rash uchun «Sıra sizde mi?» (Navbat sizdami?) yoki «Son sırada kim var?» iboralarini ishlatish juda tabiiy eshitiladi.",
+  "culturalNoteRu": "В Турции строго соблюдают культуру очереди («sıra») в банках, музеях и кафе. Естественный способ уточнить порядок: «Sıra sizde mi?» (Ваша очередь?) или «Sırada mısınız?» (Вы стоите в очереди?).",
+  "reviewStatus": "published"
+}
