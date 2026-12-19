@@ -36,12 +36,17 @@ import '../data/services/i_ai_tutor_service.dart';
 import '../data/services/demo_ai_tutor_service.dart';
 import '../data/services/supabase_ai_tutor_service.dart';
 import '../data/repositories/supabase_learner_repository.dart';
+import '../data/device_sessions_service.dart';
 import '../features/lesson/reading_position.dart';
 import '../features/notifications/notification_feed.dart';
 
 // --- App Storage & Settings ---
 final localStorageServiceProvider = Provider<LocalStorageService>(
   (ref) => LocalStorageService(),
+);
+
+final deviceSessionsServiceProvider = Provider<IDeviceSessionsService>(
+  (ref) => DeviceSessionsService(SupabaseConfig.client),
 );
 
 class AppSettingsState {

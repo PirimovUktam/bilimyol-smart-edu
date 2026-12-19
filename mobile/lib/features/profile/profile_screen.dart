@@ -471,6 +471,11 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
                   label: s.profileResetPassword,
                   onTap: _isSendingReset ? null : _sendPasswordReset,
                 ),
+              _ProfileAction(
+                icon: Icons.devices_rounded,
+                label: s.profileDevices,
+                onTap: () => context.push('/profile/devices'),
+              ),
             ],
             const Divider(),
             _ProfileAction(

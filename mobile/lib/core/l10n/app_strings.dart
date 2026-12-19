@@ -532,6 +532,46 @@ class AppStrings {
   );
   String get profileSecurity => _t('Xavfsizlik', 'Безопасность');
   String get profileResetPassword => _t('Parolni özgartiriş', 'Изменить пароль');
+  String get profileDevices => _t('Qurilmalar', 'Устройства');
+  String get profileDevicesSubtitle => _t(
+    'Hisobingizga kirilgan barça qurilmalar va faol sessiyalar röyxati.',
+    'Все устройства и активные сеансы, с которых выполнен вход в ваш аккаунт.',
+  );
+  String get profileDevicesLoadFailed => _t(
+    'Qurilmalar röyxatini yuklab bölmadi.',
+    'Не удалось загрузить список устройств.',
+  );
+  String get profileDevicesEmpty => _t(
+    'Faol sessiya topilmadi',
+    'Активные сеансы не найдены',
+  );
+  String get profileDevicesCurrent => _t('Şu qurilma', 'Это устройство');
+  String get profileDevicesSignedInAt => _t('Kirgan vaqti', 'Время входа');
+  String get profileDevicesLastActive => _t('Oxirgi faollik', 'Последняя активность');
+  String get profileDevicesSignOut => _t('Çiqariş', 'Завершить');
+  String get profileDevicesSignOutTitle => _t(
+    'Qurilmani çiqariş',
+    'Завершить сеанс',
+  );
+  String get profileDevicesSignOutConfirm => _t(
+    'Uşbu qurilmani hisobdan çiqarasizmi?',
+    'Завершить сеанс на этом устройстве?',
+  );
+  String get profileDevicesSignOutFailed => _t(
+    'Qurilmani çiqarib bölmadi. Qayta urinib köring.',
+    'Не удалось завершить сеанс. Повторите попытку.',
+  );
+  String get profileDevicesDisconnectNote => _t(
+    'Çiqarilgan qurilma 1 soat içida butunlay uziladi.',
+    'Отключённое устройство полностью потеряет доступ в течение 1 часа.',
+  );
+  String get profileDevicesJustNow => _t('hozirgina', 'только что');
+  String profileDevicesMinutesAgo(int count) =>
+      _t('$count daqiqa oldin', '$count мин назад');
+  String profileDevicesHoursAgo(int count) =>
+      _t('$count soat oldin', '$count ч назад');
+  String profileDevicesDaysAgo(int count) =>
+      _t('$count kun oldin', '$count дн назад');
   String profileResetLinkPrompt(String email) => _t(
     'Parolni özgartiriş havolasini $email manziliga yuboramiz.',
     'Отправим ссылку для смены пароля на $email.',

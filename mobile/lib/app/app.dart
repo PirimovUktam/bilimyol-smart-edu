@@ -2,6 +2,9 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:supabase_flutter/supabase_flutter.dart';
+import '../core/auth/demo_session.dart';
+import '../core/config/supabase_config.dart';
 import '../core/l10n/app_strings.dart';
 import '../core/notifications/native_notifications.dart';
 import '../core/theme/app_theme.dart';
@@ -18,14 +21,28 @@ class BilimYolApp extends ConsumerStatefulWidget {
 class _BilimYolAppState extends ConsumerState<BilimYolApp>
     with WidgetsBindingObserver {
   NativeNotifications? _notifications;
+  StreamSubscription<AuthState>? _authSub;
   bool _opening = false;
+
+  void _touchDeviceSessionIfSignedIn() {
+    if (demoSessionActive.value) return;
+    if (SupabaseConfig.client?.auth.currentSession == null) return;
+    unawaited(ref.read(deviceSessionsServiceProvider).touch());
+  }
 
   @override
   void initState() {
     super.initState();
+    WidgetsBinding.instance.addObserver(this);
+    _touchDeviceSessionIfSignedIn();
+    _authSub = SupabaseConfig.client?.auth.onAuthStateChange.listen((state) {
+      if (state.event == AuthChangeEvent.signedIn ||
+          state.event == AuthChangeEvent.tokenRefreshed) {
+        _touchDeviceSessionIfSignedIn();
+      }
+    });
     _notifications = ref.read(nativeNotificationsProvider);
     if (_notifications == null) return;
-    WidgetsBinding.instance.addObserver(this);
     _notifications!.addListener(_scheduleNotification);
     appRouter.routeInformationProvider.addListener(_scheduleNotification);
     _scheduleNotification();
@@ -33,8 +50,9 @@ class _BilimYolAppState extends ConsumerState<BilimYolApp>
 
   @override
   void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
+    _authSub?.cancel();
     if (_notifications != null) {
-      WidgetsBinding.instance.removeObserver(this);
       _notifications!.removeListener(_scheduleNotification);
       appRouter.routeInformationProvider.removeListener(_scheduleNotification);
     }
@@ -43,7 +61,10 @@ class _BilimYolAppState extends ConsumerState<BilimYolApp>
 
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
-    if (state == AppLifecycleState.resumed) _notifications?.refresh();
+    if (state == AppLifecycleState.resumed) {
+      _notifications?.refresh();
+      _touchDeviceSessionIfSignedIn();
+    }
   }
 
   void _scheduleNotification() {
