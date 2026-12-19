@@ -1220,6 +1220,80 @@ fs.writeFileSync(
 fs.writeFileSync(path.join(contentDir, 'flashcards.json'), `${JSON.stringify(flashcardEntries, null, 2)}\n`, 'utf8');
 fs.writeFileSync(path.join(contentDir, 'placement-questions.json'), `${JSON.stringify(placementQuestions, null, 2)}\n`, 'utf8');
 
+// Code-split Web chunks by CEFR level & module (keeps initial Roadmap load lightweight even at 189 lessons)
+const chunksDir = path.join(contentDir, 'chunks');
+fs.rmSync(chunksDir, { recursive: true, force: true });
+fs.mkdirSync(chunksDir, { recursive: true });
+
+const resolveChunkId = (lesson) => {
+  if (lesson.turkishContent?.tysExam) return lesson.id.replace(/^lesson_/, '');
+  if (lesson.id.endsWith('_99')) return `cp_${String(lesson.cefrLevel || 'a1').toLowerCase()}`;
+  return lesson.moduleId || lesson.turkishContent?.moduleId || 'tr_misc';
+};
+
+const chunksById = new Map();
+const lessonToChunk = {};
+const skillFirstLesson = {};
+const questionToChunk = {};
+
+for (const lesson of allLessons) {
+  const chunkId = resolveChunkId(lesson);
+  lessonToChunk[lesson.id] = chunkId;
+  if (!skillFirstLesson[lesson.skillId]) {
+    skillFirstLesson[lesson.skillId] = lesson.id;
+  }
+  if (!chunksById.has(chunkId)) {
+    chunksById.set(chunkId, {
+      chunkId,
+      moduleId: lesson.moduleId || lesson.turkishContent?.moduleId || chunkId,
+      cefrLevel: lesson.cefrLevel || lesson.turkishContent?.cefrLevel || 'A1',
+      lessons: [],
+    });
+  }
+  chunksById.get(chunkId).lessons.push(lesson);
+
+  for (const step of lesson.steps ?? []) {
+    if (step.interactiveQuestion?.id) {
+      questionToChunk[step.interactiveQuestion.id] = chunkId;
+    }
+  }
+  if (lesson.reinforcementExercise?.id) {
+    questionToChunk[lesson.reinforcementExercise.id] = chunkId;
+  }
+}
+
+for (const [chunkId, chunkPayload] of chunksById.entries()) {
+  fs.writeFileSync(
+    path.join(chunksDir, `module_${chunkId}.json`),
+    `${JSON.stringify(chunkPayload)}\n`,
+    'utf8',
+  );
+}
+
+const flashcardsByLevel = new Map(['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].map((lvl) => [lvl, []]));
+for (const entry of flashcardEntries) {
+  const lvl = flashcardsByLevel.has(entry.cefrLevel) ? entry.cefrLevel : 'A1';
+  flashcardsByLevel.get(lvl).push(entry);
+}
+for (const [lvl, entries] of flashcardsByLevel.entries()) {
+  fs.writeFileSync(
+    path.join(chunksDir, `flashcards_${lvl}.json`),
+    `${JSON.stringify(entries)}\n`,
+    'utf8',
+  );
+}
+
+fs.writeFileSync(
+  path.join(contentDir, 'roadmap-index.json'),
+  `${JSON.stringify({ roadmap: roadmapNodes, lessonToChunk, skillFirstLesson })}\n`,
+  'utf8',
+);
+fs.writeFileSync(
+  path.join(contentDir, 'question-index.json'),
+  `${JSON.stringify(questionToChunk)}\n`,
+  'utf8',
+);
+
 // Flutter generated payload split into <= 2.5 MB part files (zero provenance)
 const mobilePayload = JSON.stringify({
   course: courseMeta,

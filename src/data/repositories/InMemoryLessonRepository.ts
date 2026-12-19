@@ -25,8 +25,8 @@ export class InMemoryLessonRepository implements ILessonRepository {
       return PHYSICS_LESSONS[lessonId] ?? null;
     }
     if (lessonId.startsWith('lesson_tr_')) {
-      const { TURKISH_LESSONS } = await import('../datasources/turkish');
-      return TURKISH_LESSONS[lessonId] ?? null;
+      const { loadTurkishLessonById } = await import('../datasources/turkishLazy');
+      return loadTurkishLessonById(lessonId);
     }
     return this.getLessonByIdSync(lessonId);
   }
@@ -41,8 +41,8 @@ export class InMemoryLessonRepository implements ILessonRepository {
       return Object.values(PHYSICS_LESSONS).find((lesson) => lesson.skillId === skillId) ?? null;
     }
     if (courseId === 'course_turkish_01') {
-      const { TURKISH_LESSONS } = await import('../datasources/turkish');
-      return Object.values(TURKISH_LESSONS).find((lesson) => lesson.skillId === skillId) ?? null;
+      const { loadTurkishLessonBySkill } = await import('../datasources/turkishLazy');
+      return loadTurkishLessonBySkill(skillId);
     }
     for (const l of this.runtimeLessons.values()) {
       if (l.courseId === courseId && l.skillId === skillId) {
@@ -65,8 +65,8 @@ export class InMemoryLessonRepository implements ILessonRepository {
       return PHYSICS_ROADMAP.map((node) => ({ ...node }));
     }
     if (courseId === 'course_turkish_01') {
-      const { TURKISH_ROADMAP } = await import('../datasources/turkish');
-      return TURKISH_ROADMAP.map((node) => ({ ...node }));
+      const { loadTurkishRoadmap } = await import('../datasources/turkishLazy');
+      return (await loadTurkishRoadmap()).map((node) => ({ ...node }));
     }
     const nodes = SEED_ROADMAP_NODES[courseId];
     return nodes ? nodes.map((n) => ({ ...n })) : [];

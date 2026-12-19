@@ -341,7 +341,7 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
         : courseId === 'course_physics_01'
         ? (await import('../datasources/physics')).PHYSICS_ROADMAP
         : courseId === 'course_turkish_01'
-        ? (await import('../datasources/turkish')).TURKISH_ROADMAP
+        ? await (await import('../datasources/turkishLazy')).loadTurkishRoadmap()
         : courseId
         ? SEED_ROADMAP_NODES[courseId] || []
         : Object.values(SEED_ROADMAP_NODES).flat();
@@ -417,15 +417,8 @@ export class InMemoryLearnerRepository implements ILearnerRepository {
       }
     }
     if (!matchedQuestion && request.courseId === 'course_turkish_01') {
-      const { TURKISH_LESSONS } = await import('../datasources/turkish');
-      for (const lesson of Object.values(TURKISH_LESSONS)) {
-        if (lesson.reinforcementExercise?.id === request.questionId) {
-          matchedQuestion = lesson.reinforcementExercise;
-          break;
-        }
-        const question = lesson.steps.find((step) => step.interactiveQuestion?.id === request.questionId)?.interactiveQuestion;
-        if (question) { matchedQuestion = question; break; }
-      }
+      const { loadTurkishQuestionById } = await import('../datasources/turkishLazy');
+      matchedQuestion = await loadTurkishQuestionById(request.questionId);
     }
     const resolvedType = matchedQuestion?.questionType ?? request.questionType ?? 'multiple_choice';
     const lang = request.language ?? 'uz';

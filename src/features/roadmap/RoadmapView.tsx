@@ -25,7 +25,11 @@ import { resolveNextLearningLesson, resolveRoadmapNodeLessonId } from '@/app/rou
 import { ENGLISH_ALL_FLASHCARD_ENTRIES } from '@/data/datasources/english/flashcards';
 import { ENGLISH_CEFR_LEVELS } from '@/data/datasources/english/curriculum';
 import { PHYSICS_ALL_FLASHCARD_ENTRIES } from '@/data/datasources/physicsFlashcards';
-import { TURKISH_ALL_FLASHCARD_ENTRIES } from '@/data/datasources/turkishFlashcards';
+import type { TurkishFlashcardEntry } from '@/data/datasources/turkishFlashcards';
+import {
+  inferTurkishCefrLevelFromLessonId,
+  loadTurkishFlashcardsForLevels,
+} from '@/data/datasources/turkishLazy';
 import { supabaseLessonRepository } from '@/data/repositories/SupabaseLessonRepository';
 import type { LessonFlashcard } from '@/domain/entities/Lesson';
 import type { LearningPathNode } from '@/domain/entities/LearningPathNode';
@@ -71,6 +75,7 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
   const practiceRequest = useRef(0);
   const [lockedNoticeNodeId, setLockedNoticeNodeId] = useState<string | null>(null);
   const [showSrsHub, setShowSrsHub] = useState(false);
+  const [turkishFlashcardEntries, setTurkishFlashcardEntries] = useState<TurkishFlashcardEntry[]>([]);
   const [srsHubSession, setSrsHubSession] = useState<{
     cards: LessonFlashcard[];
     startEmpty: boolean;
@@ -122,12 +127,43 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
     [supportsSrsHub, courseId, profile?.flashcardSrsByCourse],
   );
 
+  const unlockedTurkishLevelKey = useMemo(() => {
+    if (!isTurkishCourse) return '';
+    const levels = new Set<CefrLevelId>(['A1']);
+    for (const n of nodes) {
+      if (n.status !== 'locked') {
+        levels.add((n.cefrLevel as CefrLevelId | undefined) ?? inferTurkishCefrLevelFromLessonId(n.targetLessonId));
+      }
+    }
+    for (const id of profile?.completedLessonIds ?? []) {
+      if (id.startsWith('lesson_tr_')) {
+        levels.add(inferTurkishCefrLevelFromLessonId(id));
+      }
+    }
+    return Array.from(levels).sort().join(',');
+  }, [isTurkishCourse, nodes, profile?.completedLessonIds]);
+
+  useEffect(() => {
+    if (!isTurkishCourse || !unlockedTurkishLevelKey) {
+      setTurkishFlashcardEntries([]);
+      return;
+    }
+    let cancelled = false;
+    const levels = unlockedTurkishLevelKey.split(',') as CefrLevelId[];
+    void loadTurkishFlashcardsForLevels(levels).then((loaded) => {
+      if (!cancelled) setTurkishFlashcardEntries(loaded);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [isTurkishCourse, unlockedTurkishLevelKey]);
+
   const unlockedCourseFlashcards = useMemo(() => {
     if (!supportsSrsHub) return [];
     const entries = isPhysicsCourse
       ? PHYSICS_ALL_FLASHCARD_ENTRIES
       : isTurkishCourse
-      ? TURKISH_ALL_FLASHCARD_ENTRIES
+      ? turkishFlashcardEntries
       : ENGLISH_ALL_FLASHCARD_ENTRIES;
     const starterDefaults = isPhysicsCourse
       ? (course?.foundationLessonIds ?? ['lesson_phys_01_01', 'lesson_phys_01_02', 'lesson_phys_01_03'])
@@ -145,7 +181,7 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
       .filter((entry) => unlockedLessonIds.has(entry.lessonId))
       .map((entry) => entry.card);
     return pool.length > 0 ? pool : entries.map((entry) => entry.card);
-  }, [course?.foundationLessonIds, supportsSrsHub, isPhysicsCourse, isTurkishCourse, nodes, profile?.completedLessonIds]);
+  }, [course?.foundationLessonIds, supportsSrsHub, isPhysicsCourse, isTurkishCourse, turkishFlashcardEntries, nodes, profile?.completedLessonIds]);
 
   const dueCourseFlashcards = useMemo(() => {
     const due = unlockedCourseFlashcards.filter((card) => isFlashcardDue(activeSrsMap[card.id]));
