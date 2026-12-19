@@ -1,5 +1,5 @@
 import { create } from 'zustand';
-import { Lesson } from '@/domain/entities/Lesson';
+import { isTurkishTysMock, Lesson } from '@/domain/entities/Lesson';
 import { Question, normalizeFreeTextAnswer } from '@/domain/entities/Question';
 import { countWords } from '@/domain/assessment/tysScoring';
 import { supabaseLessonRepository } from '@/data/repositories/SupabaseLessonRepository';
@@ -120,7 +120,7 @@ export const hasPassedRequiredQuestions = (
   // Full 180-min TYS Mock Exam completes when every question has been attempted
   // (even with wrong objective choices so learners still receive a TYS band breakdown)
   // AND any writing/speaking prompt with minWords satisfies its word minimum.
-  if (lesson.id === 'lesson_tr_tys_99') {
+  if (isTurkishTysMock(lesson)) {
     const allAttempted = [...requiredIds].every((id) => attemptedQuestionIds.includes(id));
     if (!allAttempted) return false;
     return requiredQuestions.every((q) => {
@@ -492,7 +492,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
     )) {
       set({
         error:
-          currentLesson.id === 'lesson_tr_tys_99'
+          isTurkishTysMock(currentLesson)
             ? 'TYS mock imtihonini yakunlash uchun barcha savollarga javob bering va yozma topshiriqlarda minimal so‘z talabini (125 / 200 so‘z) bajaring.'
             : currentLesson.courseId === 'course_physics_01' ||
               currentLesson.courseId === 'course_computer_literacy_01' ||

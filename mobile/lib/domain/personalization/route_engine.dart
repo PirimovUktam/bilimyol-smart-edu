@@ -19,7 +19,14 @@ class RouteEngine {
 
   static Set<String> _turkishPlacementUnlockedIds(String? rawTier) {
     return switch (rawTier?.trim().toUpperCase()) {
-      'C2' || 'C1' => const {
+      'C2' => const {
+        'node_tr_a2_01',
+        'node_tr_b1_01',
+        'node_tr_b2_01',
+        'node_tr_c1_01',
+        'node_tr_c2_01',
+      },
+      'C1' => const {
         'node_tr_a2_01',
         'node_tr_b1_01',
         'node_tr_b2_01',
@@ -34,7 +41,8 @@ class RouteEngine {
 
   static String? _turkishPlacementEntryId(String? rawTier) {
     return switch (rawTier?.trim().toUpperCase()) {
-      'C2' || 'C1' => 'node_tr_c1_01',
+      'C2' => 'node_tr_c2_01',
+      'C1' => 'node_tr_c1_01',
       'B2' => 'node_tr_b2_01',
       'B1' => 'node_tr_b1_01',
       'A2' => 'node_tr_a2_01',

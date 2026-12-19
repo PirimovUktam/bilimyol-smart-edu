@@ -242,6 +242,9 @@ const sanitizeSteps = (steps: unknown, courseId: string, skillId: string, fallba
       turkishSpeaking: (step.turkishSpeaking || step.turkish_speaking) && typeof (step.turkishSpeaking || step.turkish_speaking) === 'object'
         ? (step.turkishSpeaking || step.turkish_speaking)
         : undefined,
+      turkishVocabBank: (step.turkishVocabBank || step.turkish_vocab_bank) && typeof (step.turkishVocabBank || step.turkish_vocab_bank) === 'object'
+        ? (step.turkishVocabBank || step.turkish_vocab_bank)
+        : undefined,
       media: readApprovedLessonMedia(step.media),
       interactiveQuestion: rawQuestion
         ? sanitizeQuestion(rawQuestion, courseId, skillId)

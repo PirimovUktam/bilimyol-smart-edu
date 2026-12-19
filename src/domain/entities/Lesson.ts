@@ -65,6 +65,7 @@ export interface LessonStep {
   turkishCarousel?: TurkishCarouselSlide[];
   turkishGrammarLab?: TurkishGrammarLab;
   turkishSpeaking?: TurkishSpeakingActivity;
+  turkishVocabBank?: TurkishVocabBank;
   media?: LessonMedia;
 }
 
@@ -328,6 +329,24 @@ export interface TurkishSpeakingActivity {
   tipsRu: string[];
 }
 
+export interface TurkishVocabBankItem {
+  id: string;
+  lemma: string;
+  pos: string;
+  uz: string;
+  ru: string;
+  exampleTr: string;
+  exampleUz: string;
+  exampleRu: string;
+  topic: string;
+  cefrLevel: string;
+}
+
+export interface TurkishVocabBank {
+  audioSrc?: string;
+  items: TurkishVocabBankItem[];
+}
+
 export interface TurkishFalseFriendEntry {
   turkish: string;
   turkishMeaningUz: string;
@@ -347,13 +366,20 @@ export interface TurkishEditorialStatus {
 }
 
 export interface TurkishTysExamMeta {
+  officialFormatDate?: string;
   totalMinutes: number;
-  sections: {
+  sections?: {
     reading: { questions: number; minutes: number; maxPoints: number; minPoints: number };
     listening: { questions: number; minutes: number; maxPoints: number; minPoints: number };
     writing: { tasks: number; minWords: number[]; minutes: number; maxPoints: number; minPoints: number; taskPoints: number[] };
     speaking: { independent: number; interactive: number; minutes: number; maxPoints: number; minPoints: number; independentPoints: number; interactiveTotalPoints: number };
   };
+}
+
+export function isTurkishTysMock(
+  lesson?: Pick<Lesson, 'turkishContent'> | null,
+): boolean {
+  return Boolean(lesson?.turkishContent?.tysExam);
 }
 
 export interface TurkishLessonContent {

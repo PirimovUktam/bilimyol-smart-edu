@@ -59,7 +59,9 @@ import {
   TurkishLevelExitSummary,
   TurkishSpeakingStudio,
   TurkishTysReadinessCard,
+  TurkishVocabBankPanel,
 } from './TurkishExperienceWidgets';
+import { isTurkishTysMock } from '@/domain/entities/Lesson';
 import {
   TYS_INTERNAL_TASK_POINTS,
   computeTysResult,
@@ -825,6 +827,10 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
               <TurkishSpeakingStudio activity={currentStep.turkishSpeaking} language={language} />
             )}
 
+            {currentStep.turkishVocabBank && (
+              <TurkishVocabBankPanel bank={currentStep.turkishVocabBank} language={language} />
+            )}
+
             {/* Step Flashcard Deck (if any) */}
             {currentStep.type === 'flashcard' && currentStep.flashcards && currentStep.flashcards.length > 0 && (
               <FlashcardDeck
@@ -1512,7 +1518,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                     }]
                   : [],
               );
-              if (currentLesson.id === 'lesson_tr_tys_99') {
+              if (isTurkishTysMock(currentLesson)) {
                 const readingItems = quizItems.filter((item) => item.question.skillDomain === 'reading');
                 const listeningItems = quizItems.filter((item) => item.question.skillDomain === 'listening');
                 const writingItems = quizItems.filter((item) => item.question.skillDomain === 'writing');

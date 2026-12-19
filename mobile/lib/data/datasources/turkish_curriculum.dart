@@ -250,6 +250,37 @@ TurkishSpeakingActivity? _parseSpeaking(Object? raw) {
   );
 }
 
+TurkishVocabBank? _parseVocabBank(Object? raw) {
+  if (raw is! Map) return null;
+  final m = Map<String, dynamic>.from(raw);
+  final rawItems = m['items'];
+  if (rawItems is! List || rawItems.isEmpty) return null;
+  final items = rawItems
+      .whereType<Map>()
+      .map((entry) {
+        final item = Map<String, dynamic>.from(entry);
+        return TurkishVocabBankItem(
+          id: _string(item['id']),
+          lemma: _string(item['lemma']),
+          pos: _string(item['pos']),
+          uz: _string(item['uz']),
+          ru: _string(item['ru']),
+          exampleTr: _string(item['exampleTr'] ?? item['example_tr']),
+          exampleUz: _string(item['exampleUz'] ?? item['example_uz']),
+          exampleRu: _string(item['exampleRu'] ?? item['example_ru']),
+          topic: _string(item['topic']),
+          cefrLevel: _string(item['cefrLevel'] ?? item['cefr_level']),
+        );
+      })
+      .where((e) => e.lemma.isNotEmpty)
+      .toList(growable: false);
+  if (items.isEmpty) return null;
+  return TurkishVocabBank(
+    audioSrc: _optString(m['audioSrc'] ?? m['audio_src']),
+    items: items,
+  );
+}
+
 LessonStep _parseStep(Map<String, dynamic> raw) {
   final rawCards = raw['flashcards'];
   final cards = rawCards is List && rawCards.isNotEmpty
@@ -285,6 +316,7 @@ LessonStep _parseStep(Map<String, dynamic> raw) {
     turkishCarousel: _parseCarousel(raw['turkishCarousel']),
     turkishGrammarLab: _parseGrammarLab(raw['turkishGrammarLab']),
     turkishSpeaking: _parseSpeaking(raw['turkishSpeaking']),
+    turkishVocabBank: _parseVocabBank(raw['turkishVocabBank']),
   );
 }
 
@@ -320,8 +352,7 @@ Lesson _parseLesson(Map<String, dynamic> raw) {
     turkishEditorial: TurkishEditorialStatus.tryParse(
       turkishContent?['editorial'],
     ),
-    isTysMockExam:
-        id == 'lesson_tr_tys_99' || turkishContent?['tysExam'] != null,
+    isTysMockExam: turkishContent?['tysExam'] != null,
     steps: steps,
     reinforcementExercise: reinf,
     requiresMastery: false,

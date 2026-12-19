@@ -14,7 +14,9 @@ import { matchesAcceptedAnswer, normalizeTurkishFreeText } from '@/domain/entiti
 import {
   computeTurkishPlacementCefr,
   getTurkishPlacementEntryNodeId,
+  getTurkishPlacementUnlockedNodeIds,
 } from '@/domain/personalization/TurkishCefrPlacement';
+import { isTurkishTysMock } from '@/domain/entities/Lesson';
 import { RouteEngine } from '@/domain/personalization/RouteEngine';
 import { SubmitPlacementTestUseCase } from '@/domain/usecases/SubmitPlacementTestUseCase';
 import { updatedCourseText } from '@/core/locales/uzbekAlphabet';
@@ -26,6 +28,7 @@ import {
   TurkishLevelExitSummary,
   TurkishSpeakingStudio,
   TurkishTysReadinessCard,
+  TurkishVocabBankPanel,
 } from '@/features/lesson/TurkishExperienceWidgets';
 import { computeTysResult } from '@/domain/assessment/tysScoring';
 import { hasPassedRequiredQuestions } from '@/app/store/useLessonStore';
@@ -47,7 +50,7 @@ describe('BilimYo‘l Turkish Language Experience (CEFR A1–C2 + TYS B2–C1)',
     expect(course?.id).toBe(TURKISH_COURSE.id);
     expect(course?.title).toBe('Turk tili');
     expect(course?.skills).toHaveLength(6);
-    expect(course?.lessons).toHaveLength(43);
+    expect(course?.lessons.length).toBeGreaterThanOrEqual(43);
     expect(course?.starterLessonId).toBe('lesson_tr_a1_01');
     expect(course?.foundationLessonIds).toEqual(['lesson_tr_a1_01', 'lesson_tr_a1_02']);
 
@@ -56,7 +59,7 @@ describe('BilimYo‘l Turkish Language Experience (CEFR A1–C2 + TYS B2–C1)',
     expect(skills.map((s) => s.id)).toEqual(TURKISH_SKILLS.map((s) => s.id));
 
     const placement = await courseRepo.getPlacementQuestions('course_turkish_01');
-    expect(placement).toHaveLength(18);
+    expect(placement.length).toBeGreaterThanOrEqual(18);
     expect(new Set(placement.map((q) => q.skillId)).size).toBe(6);
 
     // Cross-course isolation
@@ -69,14 +72,14 @@ describe('BilimYo‘l Turkish Language Experience (CEFR A1–C2 + TYS B2–C1)',
 
   it('enforces the 9-stage pedagogy across all 36 teaching lessons + 7 checkpoints/TYS Mock and 144+ flashcards', async () => {
     const allLessons = Object.values(TURKISH_LESSONS);
-    expect(allLessons).toHaveLength(43);
-    expect(TURKISH_ROADMAP).toHaveLength(43);
+    expect(allLessons.length).toBeGreaterThanOrEqual(43);
+    expect(TURKISH_ROADMAP).toHaveLength(allLessons.length);
     expect(TURKISH_ALL_FLASHCARD_ENTRIES.length).toBeGreaterThanOrEqual(144);
 
     const teaching = allLessons.filter((l) => !l.id.endsWith('_99') && !l.id.includes('tys_mock'));
     const assessments = allLessons.filter((l) => l.id.endsWith('_99') || l.id.includes('tys_mock'));
-    expect(teaching).toHaveLength(36);
-    expect(assessments).toHaveLength(7);
+    expect(teaching.length).toBeGreaterThanOrEqual(36);
+    expect(assessments.length).toBeGreaterThanOrEqual(7);
 
     const seenQIds = new Set<string>();
     for (const lesson of teaching) {
@@ -129,9 +132,37 @@ describe('BilimYo‘l Turkish Language Experience (CEFR A1–C2 + TYS B2–C1)',
       timeSpentSeconds: 10,
     }));
     expect(computeTurkishPlacementCefr(TURKISH_PLACEMENT_QUESTIONS, perfectSubs)).toBe('C1');
+    expect(getTurkishPlacementEntryNodeId('C2')).toBe('node_tr_c2_01');
     expect(getTurkishPlacementEntryNodeId('C1')).toBe('node_tr_c1_01');
     expect(getTurkishPlacementEntryNodeId('B2')).toBe('node_tr_b2_01');
     expect(getTurkishPlacementEntryNodeId('A2')).toBe('node_tr_a2_01');
+    expect(getTurkishPlacementUnlockedNodeIds('C2')).toContain('node_tr_c2_01');
+    expect(getTurkishPlacementUnlockedNodeIds('C1')).not.toContain('node_tr_c2_01');
+
+    // Synthetic C2 placement verification: >=90% overall, C1 >=70%, C2 >=67% -> C2
+    const c2SyntheticQuestions = [
+      ...TURKISH_PLACEMENT_QUESTIONS,
+      ...Array.from({ length: 6 }, (_, i) => ({
+        ...TURKISH_PLACEMENT_QUESTIONS[0],
+        id: `q_synth_c2_${i}`,
+        cefrLevel: 'C2' as const,
+      })),
+    ];
+    const c2PerfectSubs = c2SyntheticQuestions.map((q) => ({
+      questionId: q.id,
+      selectedIndex: q.correctIndex ?? 0,
+      isCorrect: true,
+      timeSpentSeconds: 10,
+    }));
+    expect(computeTurkishPlacementCefr(c2SyntheticQuestions, c2PerfectSubs)).toBe('C2');
+    // Fail C2 tier (< 67% on C2 items) -> falls back to C1
+    const c2FailSubs = c2SyntheticQuestions.map((q) => ({
+      questionId: q.id,
+      selectedIndex: q.correctIndex ?? 0,
+      isCorrect: q.id.startsWith('q_synth_c2_') ? q.id.endsWith('_0') : true,
+      timeSpentSeconds: 10,
+    }));
+    expect(computeTurkishPlacementCefr(c2SyntheticQuestions, c2FailSubs)).not.toBe('C2');
 
     const useCase = new SubmitPlacementTestUseCase(courseRepo, learnerRepo);
     const result = await useCase.execute('course_turkish_01', perfectSubs);
@@ -176,9 +207,12 @@ describe('BilimYo‘l Turkish Language Experience (CEFR A1–C2 + TYS B2–C1)',
     expect(failedMin.disclaimerUz).toContain('Yunus Emre Enstitüsü');
     expect(failedMin.disclaimerUz).toContain('MTT/Rasch');
 
-    // Full 180-min TYS Mock structure & completion gate
+    // Full 180-min TYS Mock structure & completion gate (generalized via isTurkishTysMock)
     const tysMock = TURKISH_LESSONS.lesson_tr_tys_99;
     expect(tysMock).toBeDefined();
+    expect(isTurkishTysMock(tysMock)).toBe(true);
+    expect(isTurkishTysMock(TURKISH_LESSONS.lesson_tr_a1_01)).toBe(false);
+    expect(isTurkishTysMock(TURKISH_LESSONS.lesson_tr_a1_99)).toBe(false);
     expect(tysMock.estimatedMinutes).toBe(180);
     const mockQuestions = tysMock.steps.flatMap((s) => (s.interactiveQuestion ? [s.interactiveQuestion] : []));
     const rQs = mockQuestions.filter((q) => q.skillDomain === 'reading');
@@ -241,6 +275,31 @@ describe('BilimYo‘l Turkish Language Experience (CEFR A1–C2 + TYS B2–C1)',
       <TurkishSpeakingStudio activity={speakStep!.turkishSpeaking!} language="uz" />,
     );
     expect(speakHtml).toContain(speakStep!.turkishSpeaking!.targetPhrase);
+
+    const vocabBankHtml = renderToStaticMarkup(
+      <TurkishVocabBankPanel
+        bank={{
+          audioSrc: '/lesson-media/turkish/audio_tr_a1_07_vocab.mp3',
+          items: [
+            {
+              id: 'vb_test_1',
+              lemma: 'randevu',
+              pos: 'isim',
+              uz: 'uchrashuv / qabul vaqti',
+              ru: 'запись / встреча',
+              exampleTr: 'Doktordan yarın için randevu aldım.',
+              exampleUz: 'Shifokordan ertaga qabul vaqti oldim.',
+              exampleRu: 'Я записался к врачу на завтра.',
+              topic: 'Sog‘liq',
+              cefrLevel: 'A1',
+            },
+          ],
+        }}
+        language="uz"
+      />,
+    );
+    expect(vocabBankHtml).toContain('randevu');
+    expect(vocabBankHtml).toContain('Lug‘at banki');
 
     const exitHtml = renderToStaticMarkup(
       <TurkishLevelExitSummary

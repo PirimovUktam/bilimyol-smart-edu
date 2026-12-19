@@ -1,3 +1,4 @@
+import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -6,14 +7,35 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const contentDir = path.join(root, 'content', 'turkish');
 const courseId = 'course_turkish_01';
 
+// Level-ordered canonical module list; missing expansion files are skipped so pilot & batches compile cleanly.
 const MODULE_FILES = [
   'm01_a1.json',
+  'm01b_a1.json',
+  'm01c_a1.json',
   'm02_a2.json',
+  'm02b_a2.json',
+  'm02c_a2.json',
   'm03_b1.json',
+  'm03b_b1.json',
+  'm03c_b1.json',
+  'm03d_b1.json',
   'm04_b2.json',
+  'm04b_b2.json',
+  'm04c_b2.json',
+  'm04d_b2.json',
   'm05_c1.json',
+  'm05b_c1.json',
+  'm05c_c1.json',
+  'm05d_c1.json',
+  'm05e_c1.json',
   'm06_c2.json',
+  'm06b_c2.json',
+  'm06c_c2.json',
+  'm06d_c2.json',
+  'm06e_c2.json',
   'm07_tys.json',
+  'm07b_tys.json',
+  'm07c_tys.json',
 ];
 
 const SKILLS = [
@@ -206,11 +228,13 @@ function normalizeQuestion(raw, { lessonSkillId, cefrLevel, defaultDifficulty = 
       fail(`${raw.id}: sentence_order requires >= 3 orderedTokens`);
     }
   } else if (qType === 'speaking_prompt' || qType === 'writing_prompt') {
-    if (typeof raw.sampleResponse !== 'string' || raw.sampleResponse.trim().length < 10) {
-      fail(`${raw.id}: ${qType} requires sampleResponse`);
+    const sampleResp = raw.sampleResponse || raw.sampleAnswer;
+    if (typeof sampleResp !== 'string' || sampleResp.trim().length < 10) {
+      fail(`${raw.id}: ${qType} requires sampleResponse (or sampleAnswer)`);
     }
   }
 
+  const resolvedSampleResponse = raw.sampleResponse || raw.sampleAnswer;
   const resolvedContextSnippet = overrideContextSnippet ?? raw.contextSnippet;
 
   const base = {
@@ -234,7 +258,7 @@ function normalizeQuestion(raw, { lessonSkillId, cefrLevel, defaultDifficulty = 
     ...(Array.isArray(raw.dialogueContext) ? { dialogueContext: raw.dialogueContext } : {}),
     ...(Array.isArray(raw.matchPairs) ? { matchPairs: raw.matchPairs } : {}),
     ...(Array.isArray(raw.orderedTokens) ? { orderedTokens: raw.orderedTokens } : {}),
-    ...(raw.sampleResponse ? { sampleResponse: raw.sampleResponse } : {}),
+    ...(resolvedSampleResponse ? { sampleResponse: resolvedSampleResponse } : {}),
     ...(typeof raw.minWords === 'number' ? { minWords: raw.minWords } : {}),
     ...(typeof raw.points === 'number' ? { points: raw.points } : {}),
     ...(Array.isArray(raw.rubricCriteria) ? { rubricCriteria: raw.rubricCriteria } : {}),
@@ -323,10 +347,20 @@ function getImageMedia(sceneId, title, titleRu, altUz, altRu) {
   };
 }
 
-const modules = MODULE_FILES.map((file) => {
-  const full = path.join(contentDir, file);
-  if (!fs.existsSync(full)) fail(`Missing module file: ${full}`);
-  return JSON.parse(fs.readFileSync(full, 'utf8'));
+const modules = MODULE_FILES
+  .map((file) => {
+    const full = path.join(contentDir, file);
+    if (!fs.existsSync(full)) return null;
+    return JSON.parse(fs.readFileSync(full, 'utf8'));
+  })
+  .filter(Boolean);
+
+// Map each CEFR level (A1..C2) to the index of its LAST loaded non-TYS module so checkpoints attach after all modules of that level.
+const lastModuleIdxByCefr = new Map();
+modules.forEach((m, idx) => {
+  if (!m.moduleId.startsWith('tr_tys') && m.cefrLevel && ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].includes(m.cefrLevel)) {
+    lastModuleIdxByCefr.set(m.cefrLevel, idx);
+  }
 });
 
 const assessmentsRaw = JSON.parse(fs.readFileSync(path.join(contentDir, 'assessments.json'), 'utf8'));
@@ -376,7 +410,271 @@ const flashcardEntries = [];
 let nodeOrder = 1;
 let prevNodeId = null;
 
-for (const mod of modules) {
+function compileTysMock(mock, mod) {
+  if (seenLessonIds.has(mock.id)) fail(`Duplicate TYS mock id: ${mock.id}`);
+  seenLessonIds.add(mock.id);
+  const mockSkillId = mock.skillId || 'skill_tr_speaking';
+  if (!VALID_SKILL_IDS.has(mockSkillId)) fail(`${mock.id}: invalid skillId ${mockSkillId}`);
+
+  const mockSceneImg = getImageMedia(
+    mock.sceneVisualId || 'scene_tys_exam',
+    mock.title,
+    mock.titleRu,
+    'TYS B2–C1 imtihon zaliga tayyorgarlik',
+    'Подготовка к экзамену TYS B2–C1',
+  );
+
+  const mockSteps = [];
+  let stepNum = 1;
+
+  mockSteps.push({
+    id: `${mock.id}_s${String(stepNum).padStart(2, '0')}_intro`,
+    stepNumber: stepNum++,
+    type: 'visual_example',
+    title: '1. Rasmiy TYS (2026-11-23) tuzilmasi va baholash qoidalari',
+    titleRu: '1. Официальная структура TYS (2026-11-23) и правила оценивания',
+    subtitle: 'Jami 180 daqiqa · 80 topshiriq · 4 bo‘lim × 25 ball',
+    subtitleRu: 'Всего 180 минут · 80 заданий · 4 раздела × 25 баллов',
+    content: [
+      mock.summary,
+      '',
+      'Rasmiy Yunus Emre Enstitüsü (2026-11-23) bo‘lim tuzilmasi va minimal chegaralar:',
+      '• Okuma (O‘qish): 40 savol · 60 daqiqa · 25 ball · minimal baraj ≥ 8',
+      '• Dinleme (Tinglash): 30 savol · 45 daqiqa · 25 ball · minimal baraj ≥ 6',
+      '• Yazma (Yozish): 2 topshiriq (≥125 so‘z va ≥200 so‘z) · 60 daqiqa · 25 ball · minimal baraj ≥ 16',
+      '• Konuşma (Gapirish): 1 mustaqil + 7 interaktiv savol · 15 daqiqa · 25 ball · minimal baraj ≥ 16',
+      '',
+      'Sertifikat chegaralari: B2 = 46–69 ball VA barcha 4 minimal chegara bajarilgan; C1 = 70–100 ball VA barcha 4 minimal chegara bajarilgan. Istalgan bo‘lim minimumdan past bo‘lsa, umumiy balldan qat’i nazar TYS darajasi berilmaydi.',
+      'Muhim eslatma: BilimYo‘l chiziqli taxminiy shkala ishlatadi (rasmiy MTT/Rasch kalibrlash emas); Yazma va Konuşma o‘zini baholash asosida hisoblanadi.',
+    ].join('\n'),
+    contentRu: [
+      mock.summaryRu,
+      '',
+      'Официальная структура разделов TYS (Yunus Emre Enstitüsü, 2026-11-23) и минимальные пороги:',
+      '• Okuma (Чтение): 40 вопросов · 60 минут · 25 баллов · минимум ≥ 8',
+      '• Dinleme (Аудирование): 30 вопросов · 45 минут · 25 баллов · минимум ≥ 6',
+      '• Yazma (Письмо): 2 задания (≥125 и ≥200 слов) · 60 минут · 25 баллов · минимум ≥ 16',
+      '• Konuşma (Говорение): 1 самостоятельное + 7 интерактивных · 15 минут · 25 баллов · минимум ≥ 16',
+      '',
+      'Уровни: B2 = 46–69 баллов И выполнение всех 4 минимумов; C1 = 70–100 баллов И выполнение всех 4 минимумов. Если хотя бы один навык ниже минимума, уровень TYS не присваивается независимо от общей суммы.',
+      'Примечание: BilimYo‘l использует линейную оценочную шкалу (не официальную калибровку MTT/Rasch); Yazma и Konuşma рассчитываются по самооценке.',
+    ].join('\n'),
+    media: mockSceneImg,
+  });
+
+  mockSteps.push({
+    id: `${mock.id}_s${String(stepNum).padStart(2, '0')}_reading_intro`,
+    stepNumber: stepNum++,
+    type: 'concept',
+    title: '1-bo‘lim · Okuma (O‘qib tushunish — 40 savol · 60 daqiqa)',
+    titleRu: 'Раздел 1 · Okuma (Чтение — 40 вопросов · 60 минут)',
+    content: '8 ta original B2–C1 matn va har bir matn bo‘yicha 5 tadan jami 40 ta savol. Minimal o‘tish chegarasi: 8 / 25 ball.',
+    contentRu: '8 оригинальных текстов B2–C1 и по 5 вопросов к каждому (всего 40 вопросов). Минимальный порог: 8 / 25 баллов.',
+  });
+  let rIndex = 1;
+  for (const passage of mock.sections.reading.passages) {
+    const snippet = `${passage.titleTr}\n\n${passage.textTr}`;
+    for (const rawQ of passage.questions) {
+      const q = normalizeQuestion(rawQ, {
+        lessonSkillId: mockSkillId,
+        cefrLevel: rawQ.cefrLevel || 'B2',
+        overrideSkillDomain: 'reading',
+        overrideContextSnippet: snippet,
+      });
+      mockSteps.push({
+        id: `${mock.id}_s${String(stepNum).padStart(2, '0')}_r${String(rIndex).padStart(2, '0')}`,
+        stepNumber: stepNum++,
+        type: 'interactive_question',
+        title: `Okuma ${rIndex}/40 · ${passage.titleTr}`,
+        titleRu: `Okuma ${rIndex}/40 · ${passage.titleTr}`,
+        content: 'Matnni diqqat bilan o‘qing va savolga eng aniq javobni tanlang.',
+        contentRu: 'Внимательно прочитайте текст и выберите наиболее точный ответ.',
+        interactiveQuestion: q,
+      });
+      rIndex += 1;
+    }
+  }
+
+  mockSteps.push({
+    id: `${mock.id}_s${String(stepNum).padStart(2, '0')}_listening_intro`,
+    stepNumber: stepNum++,
+    type: 'concept',
+    title: '2-bo‘lim · Dinleme (Tinglab tushunish — 30 savol · 45 daqiqa)',
+    titleRu: 'Раздел 2 · Dinleme (Аудирование — 30 вопросов · 45 минут)',
+    content: '10 ta tabiiy turkcha audio yozuv va jami 30 ta savol. Minimal o‘tish chegarasi: 6 / 25 ball.',
+    contentRu: '10 естественных аудиозаписей на турецком и всего 30 вопросов. Минимальный порог: 6 / 25 баллов.',
+  });
+  let lIndex = 1;
+  for (const clip of mock.sections.listening.clips) {
+    const clipId = clip.audioId || clip.id;
+    const clipMedia = getAudioMedia(
+      clipId,
+      `Dinleme · ${clip.titleTr}`,
+      `Аудирование · ${clip.titleRu || clip.titleTr}`,
+      clip.lines,
+      'scene_tys_exam',
+      clip.titleTr,
+    );
+    for (const rawQ of clip.questions) {
+      const q = normalizeQuestion(rawQ, {
+        lessonSkillId: mockSkillId,
+        cefrLevel: rawQ.cefrLevel || 'B2',
+        overrideSkillDomain: 'listening',
+        media: clipMedia,
+      });
+      mockSteps.push({
+        id: `${mock.id}_s${String(stepNum).padStart(2, '0')}_l${String(lIndex).padStart(2, '0')}`,
+        stepNumber: stepNum++,
+        type: 'interactive_question',
+        title: `Dinleme ${lIndex}/30 · ${clip.titleTr}`,
+        titleRu: `Dinleme ${lIndex}/30 · ${clip.titleRu || clip.titleTr}`,
+        content: 'Audio yozuvni tinglang va eshitgan ma’lumotga tayangan holda to‘g‘ri variantni belgilang.',
+        contentRu: 'Прослушайте аудиозапись и выберите правильный вариант на основе услышанного.',
+        interactiveQuestion: q,
+      });
+      lIndex += 1;
+    }
+  }
+
+  mockSteps.push({
+    id: `${mock.id}_s${String(stepNum).padStart(2, '0')}_writing_intro`,
+    stepNumber: stepNum++,
+    type: 'concept',
+    title: '3-bo‘lim · Yazma (Yozish — 2 topshiriq · 60 daqiqa)',
+    titleRu: 'Раздел 3 · Yazma (Письмо — 2 задания · 60 минут)',
+    content: mock.id === 'lesson_tr_tys_99'
+      ? '1-topshiriq: kamida 125 so‘z (10 ball, rasmiy murojaat/dilekçe). 2-topshiriq: kamida 200 so‘z (15 ball, akademik esse). Minimal o‘tish chegarasi: 16 / 25 ball. So‘z soni minimumdan kam bo‘lsa topshiriq qabul qilinmaydi.'
+      : '1-topshiriq: kamida 125 so‘z (10 ball, rasmiy murojaat/dilekçe yoki grafik tahlili). 2-topshiriq: kamida 200 so‘z (15 ball, akademik esse). Minimal o‘tish chegarasi: 16 / 25 ball. So‘z soni minimumdan kam bo‘lsa topshiriq qabul qilinmaydi.',
+    contentRu: mock.id === 'lesson_tr_tys_99'
+      ? 'Задание 1: минимум 125 слов (10 баллов, официальное обращение). Задание 2: минимум 200 слов (15 баллов, академическое эссе). Минимальный порог: 16 / 25 баллов.'
+      : 'Задание 1: минимум 125 слов (10 баллов, официальное обращение или анализ графика). Задание 2: минимум 200 слов (15 баллов, академическое эссе). Минимальный порог: 16 / 25 баллов.',
+  });
+  mock.sections.writing.tasks.forEach((rawTask, idx) => {
+    const q = normalizeQuestion(rawTask, {
+      lessonSkillId: mockSkillId,
+      cefrLevel: rawTask.cefrLevel || (idx === 0 ? 'B2' : 'C1'),
+      overrideSkillDomain: 'writing',
+    });
+    mockSteps.push({
+      id: `${mock.id}_s${String(stepNum).padStart(2, '0')}_w${idx + 1}`,
+      stepNumber: stepNum++,
+      type: 'interactive_question',
+      title: `Yazma ${idx + 1}/2 · Kamida ${q.minWords} so‘z (${q.points} ball)`,
+      titleRu: `Yazma ${idx + 1}/2 · Минимум ${q.minWords} слов (${q.points} баллов)`,
+      content: 'Turk tilida to‘liq va izchil matn yozing, so‘ng namuna javob va rubrika mezonlari bilan solishtiring.',
+      contentRu: 'Напишите связный текст на турецком языке, затем сравните с образцом и отметьте критерии рубрики.',
+      interactiveQuestion: q,
+    });
+  });
+
+  mockSteps.push({
+    id: `${mock.id}_s${String(stepNum).padStart(2, '0')}_speaking_intro`,
+    stepNumber: stepNum++,
+    type: 'concept',
+    title: '4-bo‘lim · Konuşma (Gapirish — 1 mustaqil + 7 interaktiv · 15 daqiqa)',
+    titleRu: 'Раздел 4 · Konuşma (Говорение — 1 самостоятельное + 7 интерактивных · 15 минут)',
+    content: 'Avval 1 ta mustaqil monolog (Bağımsız konuşma, 10 ball), so‘ng 7 ta interaktiv suhbat savoli (Karşılıklı konuşma, 15 ball). Minimal o‘tish chegarasi: 16 / 25 ball.',
+    contentRu: 'Сначала 1 самостоятельный монолог (Bağımsız konuşma, 10 баллов), затем 7 интерактивных вопросов (Karşılıklı konuşma, 15 баллов). Минимальный порог: 16 / 25 баллов.',
+  });
+  const speakingTasks = [mock.sections.speaking.independent, ...mock.sections.speaking.interactive];
+  speakingTasks.forEach((rawTask, idx) => {
+    const q = normalizeQuestion(rawTask, {
+      lessonSkillId: mockSkillId,
+      cefrLevel: rawTask.cefrLevel || (idx === 0 ? 'C1' : 'B2'),
+      overrideSkillDomain: 'speaking',
+    });
+    mockSteps.push({
+      id: `${mock.id}_s${String(stepNum).padStart(2, '0')}_sp${idx}`,
+      stepNumber: stepNum++,
+      type: 'interactive_question',
+      title: idx === 0
+        ? 'Konuşma · Bağımsız konuşma (Mustaqil monolog · 10 ball)'
+        : `Konuşma · Karşılıklı konuşma (${idx}/7)`,
+      titleRu: idx === 0
+        ? 'Konuşma · Bağımsız konuşma (Самостоятельный монолог · 10 баллов)'
+        : `Konuşma · Karşılıklı konuşma (${idx}/7)`,
+      content: 'Avval ovoz chiqarib turkcha gapiring, so‘ng asosiy javobingizni yozib rubrika bo‘yicha tekshiring.',
+      contentRu: 'Сначала произнесите ответ вслух по-турецки, затем запишите его и проверьте по критериям рубрики.',
+      interactiveQuestion: q,
+    });
+  });
+
+  mockSteps.push({
+    id: `${mock.id}_s${String(stepNum).padStart(2, '0')}_summary`,
+    stepNumber: stepNum++,
+    type: 'concept',
+    title: 'Yakuniy natija · TYS (2026-11-23) 4 ko‘nikma tahlili',
+    titleRu: 'Итоги · Диагностика TYS (2026-11-23) по 4 навыкам',
+    content: 'Quyida har bir bo‘lim bo‘yicha natijangiz (Okuma, Dinleme, Yazma, Konuşma) va minimal chegaralar tekshiruvi keltirilgan.',
+    contentRu: 'Ниже представлены ваши результаты по всем 4 разделам (Okuma, Dinleme, Yazma, Konuşma) и проверка минимальных порогов.',
+  });
+
+  const mockReinf = normalizeQuestion(mock.reinforcement, {
+    lessonSkillId: mockSkillId,
+    cefrLevel: 'C1',
+    overrideSkillDomain: 'tys',
+  });
+
+  allLessons.push({
+    id: mock.id,
+    courseId,
+    skillId: mockSkillId,
+    skillDomain: 'tys',
+    cefrLevel: 'C1',
+    moduleId: mod.moduleId,
+    prerequisites: prevNodeId ? [prevNodeId] : [],
+    title: mock.title,
+    titleRu: mock.titleRu,
+    estimatedMinutes: 180,
+    summary: mock.summary,
+    summaryRu: mock.summaryRu,
+    officialCefrDisclaimerUz:
+      'Chiziqli taxminiy shkala (rasmiy MTT/Rasch kalibrlash emas). Yunus Emre Enstitüsü rasmiy TYS sertifikatini bermaydi.',
+    officialCefrDisclaimerRu:
+      'Линейная оценочная шкала (не официальная калибровка MTT/Rasch). Не заменяет официальный сертификат TYS (Yunus Emre Enstitüsü).',
+    steps: mockSteps,
+    reinforcementExercise: mockReinf,
+    requiresMastery: false,
+    turkishContent: {
+      cefrLevel: 'C1',
+      moduleId: mod.moduleId,
+      moduleTitle: mod.title,
+      moduleTitleRu: mod.titleRu,
+      reviewStatus: 'published',
+      ...resolveEditorial(mock.id),
+      tysExam: {
+        officialFormatDate: '2026-11-23',
+        totalMinutes: 180,
+      },
+    },
+  });
+
+  const cpNodeId = `node_${mock.id.replace(/^lesson_/, '')}`;
+  roadmapNodes.push({
+    id: cpNodeId,
+    courseId,
+    skillId: mockSkillId,
+    skillDomain: 'tys',
+    cefrLevel: 'C1',
+    moduleId: mod.moduleId,
+    moduleTitle: mod.title,
+    moduleTitleRu: mod.titleRu,
+    title: mock.title,
+    titleRu: mock.titleRu,
+    description: mock.summary,
+    descriptionRu: mock.summaryRu,
+    prerequisites: prevNodeId ? [prevNodeId] : [],
+    requiredScore: 80,
+    status: 'locked',
+    isReinforcement: false,
+    targetLessonId: mock.id,
+    estimatedMinutes: 180,
+    order: nodeOrder++,
+  });
+  prevNodeId = cpNodeId;
+}
+
+modules.forEach((mod, modIdx) => {
   mod.lessons.forEach((rawLesson, lessonIdx) => {
     if (rawLesson.reviewStatus !== 'published') {
       fail(`Lesson ${rawLesson.id} reviewStatus must be 'published' (got ${rawLesson.reviewStatus})`);
@@ -412,6 +710,7 @@ for (const mod of modules) {
 
     const speakAudio = mediaManifest.audio?.[`${rawLesson.dialogueAudioId}_speak`]?.source;
     const slowAudio = mediaManifest.audio?.[`${rawLesson.dialogueAudioId}_slow`]?.source;
+    const vocabAudio = mediaManifest.audio?.[`${rawLesson.dialogueAudioId}_vocab`]?.source;
 
     const dialogueGlossUz = rawLesson.dialogueLines.map((l) => `${l.speaker}: ${l.tr} — ${l.uz}`).join('\n');
     const dialogueGlossRu = rawLesson.dialogueLines.map((l) => `${l.speaker}: ${l.tr} — ${l.ru}`).join('\n');
@@ -440,132 +739,219 @@ for (const mod of modules) {
       return cardObj;
     });
 
+    const listenQ = rawLesson.listeningQuestion
+      ? normalizeQuestion(rawLesson.listeningQuestion, {
+          lessonSkillId: rawLesson.skillId,
+          cefrLevel: rawLesson.cefrLevel,
+          overrideSkillDomain: 'listening',
+        })
+      : null;
     const readingQ = normalizeQuestion(rawLesson.reading.question, { lessonSkillId: rawLesson.skillId, cefrLevel: rawLesson.cefrLevel });
+    const readingFollowUps = Array.isArray(rawLesson.reading.followUpQuestions)
+      ? rawLesson.reading.followUpQuestions.map((fq) =>
+          normalizeQuestion(fq, {
+            lessonSkillId: rawLesson.skillId,
+            cefrLevel: rawLesson.cefrLevel,
+            overrideSkillDomain: 'reading',
+          }),
+        )
+      : [];
     const writingQ = normalizeQuestion(rawLesson.writing.question, { lessonSkillId: rawLesson.skillId, cefrLevel: rawLesson.cefrLevel });
+    const writingFreeQ = rawLesson.writing.freePrompt
+      ? normalizeQuestion(rawLesson.writing.freePrompt, {
+          lessonSkillId: rawLesson.skillId,
+          cefrLevel: rawLesson.cefrLevel,
+          overrideSkillDomain: 'writing',
+        })
+      : null;
     const trapQ = normalizeQuestion(rawLesson.uzbekTrap.question, { lessonSkillId: rawLesson.skillId, cefrLevel: rawLesson.cefrLevel });
     const masteryQs = rawLesson.masteryQuestions.map((mq) =>
       normalizeQuestion(mq, { lessonSkillId: rawLesson.skillId, cefrLevel: rawLesson.cefrLevel }),
     );
     const reinfQ = normalizeQuestion(rawLesson.reinforcement, { lessonSkillId: rawLesson.skillId, cefrLevel: rawLesson.cefrLevel });
 
-    const steps = [
-      {
-        id: `${rawLesson.id}_s01_see`,
-        stepNumber: 1,
-        type: 'visual_example',
-        title: `1. SEE · ${rawLesson.episodeTitle}`,
-        titleRu: `1. SEE · ${rawLesson.titleRu}`,
-        subtitle: `CEFR ${rawLesson.cefrLevel} · Maqsad`,
-        subtitleRu: `CEFR ${rawLesson.cefrLevel} · Цель`,
-        content: `${rawLesson.hookUz}\n\n🎯 Dars maqsadi: ${rawLesson.canDoUz}`,
-        contentRu: `${rawLesson.hookRu}\n\n🎯 Цель урока: ${rawLesson.canDoRu}`,
-        highlightNotes: [rawLesson.canDoUz, rawLesson.culturalNoteUz],
-        highlightNotesRu: [rawLesson.canDoRu, rawLesson.culturalNoteRu],
-        media: moduleVideo || sceneImg,
-      },
-      {
-        id: `${rawLesson.id}_s02_listen`,
-        stepNumber: 2,
-        type: 'audio_simulation',
-        title: '2. LISTEN · Jonli turkcha dialog va talaffuz',
-        titleRu: '2. LISTEN · Живой турецкий диалог и произношение',
-        subtitle: 'Tabiiy tezlikda tinglang va har bir qatorni solishtiring',
-        subtitleRu: 'Слушайте в естественном темпе и сверяйте перевод',
-        content: dialogueGlossUz,
-        contentRu: dialogueGlossRu,
-        media: dialogueAudio,
-      },
-      {
-        id: `${rawLesson.id}_s03_carousel`,
-        stepNumber: 3,
-        type: 'concept',
-        title: '3. UNDERSTAND · Rangli karusel kartalari',
-        titleRu: '3. UNDERSTAND · Интерактивная карусель',
-        subtitle: 'Lug‘at, 15 soniyalik qoida, O‘zbekcha qiyos va Yalancı Eş Değer',
-        subtitleRu: 'Словарь, правило за 15 секунд и сравнение с узбекским',
-        content: 'Kartochkalarni surib yoki tugmalar bilan o‘tib, har bir qoida va xato tuzoqlarini ko‘rib chiqing.',
-        contentRu: 'Пролистайте карточки, чтобы разобрать слова, правила и ловушки переноса.',
-        turkishCarousel: rawLesson.carousel,
-      },
-      {
-        id: `${rawLesson.id}_s04_grammar_lab`,
-        stepNumber: 4,
-        type: 'visual_example',
-        title: '4. UNDERSTAND · Qo‘shimchalar vizualizatori',
-        titleRu: '4. UNDERSTAND · Визуализатор аффиксов',
-        subtitle: 'O‘zak + qo‘shimchalar zanjirini qadamma-qadam yig‘ing',
-        subtitleRu: 'Соберите цепочку аффиксов шаг за шагом',
-        content: 'Har bir qo‘shimchani bosib unlilar uyg‘unligi va ma’no o‘zgarishini jonli kuzating, so‘ng kichik mashqni bajaring.',
-        contentRu: 'Нажимайте на аффиксы, чтобы наблюдать гармонию гласных, затем выполните мини-проверку.',
-        turkishGrammarLab: rawLesson.grammarLab,
-      },
-      {
-        id: `${rawLesson.id}_s05_speak`,
-        stepNumber: 5,
-        type: 'concept',
-        title: '5. SPEAK · Gapirish va Shadowing studiyasi',
-        titleRu: '5. SPEAK · Студия речи и шадоуинга',
-        subtitle: rawLesson.speaking.scenario,
-        subtitleRu: rawLesson.speaking.scenarioRu || rawLesson.speaking.scenario,
-        content: 'Avval 1.0× va 0.75× tezlikda tinglab ovoz chiqarib takrorlang, so‘ng suhbatdoshga turkcha javob bering.',
-        contentRu: 'Прослушайте в темпе 1.0× и 0.75×, повторите вслух и ответьте собеседнику по-турецки.',
-        turkishSpeaking: {
-          ...rawLesson.speaking,
-          ...(speakAudio ? { audioSrc: speakAudio } : {}),
-          ...(slowAudio ? { slowAudioSrc: slowAudio } : {}),
-        },
-      },
-      {
-        id: `${rawLesson.id}_s06_read`,
-        stepNumber: 6,
+    const hasExpansionExtras = Boolean(
+      listenQ || readingFollowUps.length > 0 || writingFreeQ || (Array.isArray(rawLesson.vocabBank) && rawLesson.vocabBank.length > 0),
+    );
+
+    const steps = [];
+    const pushStep = (stepObj) => {
+      const { id, ...rest } = stepObj;
+      steps.push({ id, stepNumber: steps.length + 1, ...rest });
+    };
+
+    pushStep({
+      id: `${rawLesson.id}_s01_see`,
+      type: 'visual_example',
+      title: `1. SEE · ${rawLesson.episodeTitle}`,
+      titleRu: `1. SEE · ${rawLesson.titleRu}`,
+      subtitle: `CEFR ${rawLesson.cefrLevel} · Maqsad`,
+      subtitleRu: `CEFR ${rawLesson.cefrLevel} · Цель`,
+      content: `${rawLesson.hookUz}\n\n🎯 Dars maqsadi: ${rawLesson.canDoUz}`,
+      contentRu: `${rawLesson.hookRu}\n\n🎯 Цель урока: ${rawLesson.canDoRu}`,
+      highlightNotes: [rawLesson.canDoUz, rawLesson.culturalNoteUz],
+      highlightNotesRu: [rawLesson.canDoRu, rawLesson.culturalNoteRu],
+      media: moduleVideo || sceneImg,
+    });
+
+    pushStep({
+      id: `${rawLesson.id}_s02_listen`,
+      type: 'audio_simulation',
+      title: '2. LISTEN · Jonli turkcha dialog va talaffuz',
+      titleRu: '2. LISTEN · Живой турецкий диалог и произношение',
+      subtitle: 'Tabiiy tezlikda tinglang va har bir qatorni solishtiring',
+      subtitleRu: 'Слушайте в естественном темпе и сверяйте перевод',
+      content: dialogueGlossUz,
+      contentRu: dialogueGlossRu,
+      media: dialogueAudio,
+    });
+
+    if (listenQ) {
+      pushStep({
+        id: `${rawLesson.id}_s02b_listen_check`,
         type: 'interactive_question',
-        title: `6. READ · ${rawLesson.reading.title}`,
-        titleRu: `6. READ · ${rawLesson.reading.titleRu || rawLesson.reading.title}`,
+        title: '2b. LISTEN · Tinglab tushunish tekshiruvi',
+        titleRu: '2b. LISTEN · Проверка аудирования',
+        content: 'Yuqoridagi dialog mazmuniga tayangan holda savolga javob bering.',
+        contentRu: 'Ответьте на вопрос по содержанию прослушанного диалога.',
+        interactiveQuestion: listenQ,
+      });
+    }
+
+    pushStep({
+      id: `${rawLesson.id}_s03_carousel`,
+      type: 'concept',
+      title: '3. UNDERSTAND · Rangli karusel kartalari',
+      titleRu: '3. UNDERSTAND · Интерактивная карусель',
+      subtitle: 'Lug‘at, 15 soniyalik qoida, O‘zbekcha qiyos va Yalancı Eş Değer',
+      subtitleRu: 'Словарь, правило за 15 секунд и сравнение с узбекским',
+      content: 'Kartochkalarni surib yoki tugmalar bilan o‘tib, har bir qoida va xato tuzoqlarini ko‘rib chiqing.',
+      contentRu: 'Пролистайте карточки, чтобы разобрать слова, правила и ловушки переноса.',
+      turkishCarousel: rawLesson.carousel,
+    });
+
+    pushStep({
+      id: `${rawLesson.id}_s04_grammar_lab`,
+      type: 'visual_example',
+      title: '4. UNDERSTAND · Qo‘shimchalar vizualizatori',
+      titleRu: '4. UNDERSTAND · Визуализатор аффиксов',
+      subtitle: 'O‘zak + qo‘shimchalar zanjirini qadamma-qadam yig‘ing',
+      subtitleRu: 'Соберите цепочку аффиксов шаг за шагом',
+      content: 'Har bir qo‘shimchani bosib unlilar uyg‘unligi va ma’no o‘zgarishini jonli kuzating, so‘ng kichik mashqni bajaring.',
+      contentRu: 'Нажимайте на аффиксы, чтобы наблюдать гармонию гласных, затем выполните мини-проверку.',
+      turkishGrammarLab: rawLesson.grammarLab,
+    });
+
+    pushStep({
+      id: `${rawLesson.id}_s05_speak`,
+      type: 'concept',
+      title: '5. SPEAK · Gapirish va Shadowing studiyasi',
+      titleRu: '5. SPEAK · Студия речи и шадоуинга',
+      subtitle: rawLesson.speaking.scenario,
+      subtitleRu: rawLesson.speaking.scenarioRu || rawLesson.speaking.scenario,
+      content: 'Avval 1.0× va 0.75× tezlikda tinglab ovoz chiqarib takrorlang, so‘ng suhbatdoshga turkcha javob bering.',
+      contentRu: 'Прослушайте в темпе 1.0× и 0.75×, повторите вслух и ответьте собеседнику по-турецки.',
+      turkishSpeaking: {
+        ...rawLesson.speaking,
+        ...(speakAudio ? { audioSrc: speakAudio } : {}),
+        ...(slowAudio ? { slowAudioSrc: slowAudio } : {}),
+      },
+    });
+
+    pushStep({
+      id: `${rawLesson.id}_s06_read`,
+      type: 'interactive_question',
+      title: `6. READ · ${rawLesson.reading.title}`,
+      titleRu: `6. READ · ${rawLesson.reading.titleRu || rawLesson.reading.title}`,
+      content: rawLesson.reading.passageTr,
+      contentRu: rawLesson.reading.passageTr,
+      interactiveQuestion: readingQ,
+    });
+
+    readingFollowUps.forEach((fq, idx) => {
+      const label = idx === 0 ? '6b' : `6${String.fromCharCode(98 + idx)}`;
+      pushStep({
+        id: `${rawLesson.id}_s0${label}_read`,
+        type: 'interactive_question',
+        title: `${label}. READ · ${rawLesson.reading.title} (${idx + 2}/${readingFollowUps.length + 1})`,
+        titleRu: `${label}. READ · ${rawLesson.reading.titleRu || rawLesson.reading.title} (${idx + 2}/${readingFollowUps.length + 1})`,
         content: rawLesson.reading.passageTr,
         contentRu: rawLesson.reading.passageTr,
-        interactiveQuestion: readingQ,
-      },
-      {
-        id: `${rawLesson.id}_s07_write`,
-        stepNumber: 7,
+        interactiveQuestion: fq,
+      });
+    });
+
+    pushStep({
+      id: `${rawLesson.id}_s07_write`,
+      type: 'interactive_question',
+      title: '7. WRITE · Faol turkcha yozish mashqi',
+      titleRu: '7. WRITE · Активная письменная практика',
+      content: 'Turkcha harflar (ç, ğ, ı, İ, ö, ş, ü) va so‘z tartibiga e’tibor berib javob tuzing.',
+      contentRu: 'Обратите внимание на турецкие буквы (ç, ğ, ı, İ, ö, ş, ü) и порядок слов.',
+      interactiveQuestion: writingQ,
+    });
+
+    if (writingFreeQ) {
+      pushStep({
+        id: `${rawLesson.id}_s07b_write_free`,
         type: 'interactive_question',
-        title: '7. WRITE · Faol turkcha yozish mashqi',
-        titleRu: '7. WRITE · Активная письменная практика',
-        content: 'Turkcha harflar (ç, ğ, ı, İ, ö, ş, ü) va so‘z tartibiga e’tibor berib javob tuzing.',
-        contentRu: 'Обратите внимание на турецкие буквы (ç, ğ, ı, İ, ö, ş, ü) и порядок слов.',
-        interactiveQuestion: writingQ,
-      },
-      {
-        id: `${rawLesson.id}_s08_practice`,
-        stepNumber: 8,
-        type: 'interactive_question',
-        title: '8. PRACTICE · O‘zbekcha L1 xatolarini tuzatish',
-        titleRu: '8. PRACTICE · Работа с типичными ошибками переноса',
-        content: 'O‘zbek tilidan ko‘chadigan tipik xato yoki yalancı eş değer tuzog‘ini aniqlang.',
-        contentRu: 'Найдите и исправьте типичную ошибку переноса или ложного друга переводчика.',
-        interactiveQuestion: trapQ,
-      },
-      {
-        id: `${rawLesson.id}_s09_remember`,
-        stepNumber: 9,
-        type: 'flashcard',
-        title: '9. REMEMBER · Vizual va audio flashcardlar (SRS)',
-        titleRu: '9. REMEMBER · Визуальные и аудио-карточки (SRS)',
-        content: 'Har bir so‘zni eshiting, tarjimasini tekshiring va «Eslab qoldim» yoki «Yana mashq qilaman» bilan SRS jadvaliga kiriting.',
-        contentRu: 'Прослушайте слова, проверьте значения и отметьте в системе интервального повторения.',
-        flashcards,
-      },
-      ...masteryQs.map((mq, idx) => ({
+        title: '7b. WRITE · Mustaqil turkcha yozuv',
+        titleRu: '7b. WRITE · Самостоятельное письмо на турецком',
+        content: 'Kamida talab qilingan so‘z sonida bog‘liq turkcha matn yozing va rubrika bo‘yicha tekshiring.',
+        contentRu: 'Напишите связный текст на турецком не короче требуемого объёма и проверьте себя по рубрике.',
+        interactiveQuestion: writingFreeQ,
+      });
+    }
+
+    pushStep({
+      id: `${rawLesson.id}_s08_practice`,
+      type: 'interactive_question',
+      title: '8. PRACTICE · O‘zbekcha L1 xatolarini tuzatish',
+      titleRu: '8. PRACTICE · Работа с типичными ошибками переноса',
+      content: 'O‘zbek tilidan ko‘chadigan tipik xato yoki yalancı eş değer tuzog‘ini aniqlang.',
+      contentRu: 'Найдите и исправьте типичную ошибку переноса или ложного друга переводчика.',
+      interactiveQuestion: trapQ,
+    });
+
+    pushStep({
+      id: `${rawLesson.id}_s09_remember`,
+      type: 'flashcard',
+      title: '9. REMEMBER · Vizual va audio flashcardlar (SRS)',
+      titleRu: '9. REMEMBER · Визуальные и аудио-карточки (SRS)',
+      content: 'Har bir so‘zni eshiting, tarjimasini tekshiring va «Eslab qoldim» yoki «Yana mashq qilaman» bilan SRS jadvaliga kiriting.',
+      contentRu: 'Прослушайте слова, проверьте значения и отметьте в системе интервального повторения.',
+      flashcards,
+    });
+
+    if (Array.isArray(rawLesson.vocabBank) && rawLesson.vocabBank.length > 0) {
+      pushStep({
+        id: `${rawLesson.id}_s09b_vocab_bank`,
+        type: 'concept',
+        title: `9b. Lug‘at banki (${rawLesson.vocabBank.length} ta birlik)`,
+        titleRu: `9b. Словарный банк (${rawLesson.vocabBank.length} единиц)`,
+        subtitle: 'Mavzular bo‘yicha qidirish, misol gaplar va umumiy talaffuz audiosi',
+        subtitleRu: 'Поиск по темам, примеры предложений и общее аудио произношения',
+        content: 'Darsdagi barcha maqsadli so‘z va iboralarni qidiring, o‘zbekcha/ruscha ma’nolari va misol gaplarini ko‘ring.',
+        contentRu: 'Ищите целевые слова и выражения урока, изучайте переводы и примеры употребления.',
+        turkishVocabBank: {
+          ...(vocabAudio ? { audioSrc: vocabAudio } : {}),
+          items: rawLesson.vocabBank,
+        },
+      });
+    }
+
+    masteryQs.forEach((mq, idx) => {
+      const displayNum = hasExpansionExtras ? steps.length + 1 : 10 + idx;
+      pushStep({
         id: `${rawLesson.id}_s${10 + idx}_master`,
-        stepNumber: 10 + idx,
         type: 'interactive_question',
-        title: `${10 + idx}. MASTER · Yakuniy tekshiruv (${idx + 1}/${masteryQs.length})`,
-        titleRu: `${10 + idx}. MASTER · Итоговая проверка (${idx + 1}/${masteryQs.length})`,
+        title: `${displayNum}. MASTER · Yakuniy tekshiruv (${idx + 1}/${masteryQs.length})`,
+        titleRu: `${displayNum}. MASTER · Итоговая проверка (${idx + 1}/${masteryQs.length})`,
         content: 'Dars davomida o‘rgangan muloqot, lug‘at va grammatikani mustaqil qo‘llang.',
         contentRu: 'Примените изученные диалоги, лексику и грамматику самостоятельно.',
         interactiveQuestion: mq,
-      })),
-    ];
+      });
+    });
 
     const lessonObj = {
       id: rawLesson.id,
@@ -632,277 +1018,30 @@ for (const mod of modules) {
     prevNodeId = nodeId;
   });
 
-  // Attach this module's level exit assessment or full 180-min TYS Mock right after its lessons
+  // Attach TYS full mocks after tr_tys (mock#1) or any expansion TYS module declaring mockFile (mock#2, mock#3)
   if (mod.moduleId === 'tr_tys') {
-    const mock = tysMockRaw;
-    if (seenLessonIds.has(mock.id)) fail(`Duplicate TYS mock id: ${mock.id}`);
-    seenLessonIds.add(mock.id);
-    const mockSkillId = mock.skillId || 'skill_tr_speaking';
-    if (!VALID_SKILL_IDS.has(mockSkillId)) fail(`${mock.id}: invalid skillId ${mockSkillId}`);
-
-    const mockSceneImg = getImageMedia(
-      mock.sceneVisualId || 'scene_tys_exam',
-      mock.title,
-      mock.titleRu,
-      'TYS B2–C1 imtihon zaliga tayyorgarlik',
-      'Подготовка к экзамену TYS B2–C1',
-    );
-
-    const mockSteps = [];
-    let stepNum = 1;
-
-    // 1. Exam overview step with official 2026-11-23 structure & thresholds
-    mockSteps.push({
-      id: `${mock.id}_s${String(stepNum).padStart(2, '0')}_intro`,
-      stepNumber: stepNum++,
-      type: 'visual_example',
-      title: '1. Rasmiy TYS (2026-11-23) tuzilmasi va baholash qoidalari',
-      titleRu: '1. Официальная структура TYS (2026-11-23) и правила оценивания',
-      subtitle: 'Jami 180 daqiqa · 80 topshiriq · 4 bo‘lim × 25 ball',
-      subtitleRu: 'Всего 180 минут · 80 заданий · 4 раздела × 25 баллов',
-      content: [
-        mock.summary,
-        '',
-        'Rasmiy Yunus Emre Enstitüsü (2026-11-23) bo‘lim tuzilmasi va minimal chegaralar:',
-        '• Okuma (O‘qish): 40 savol · 60 daqiqa · 25 ball · minimal baraj ≥ 8',
-        '• Dinleme (Tinglash): 30 savol · 45 daqiqa · 25 ball · minimal baraj ≥ 6',
-        '• Yazma (Yozish): 2 topshiriq (≥125 so‘z va ≥200 so‘z) · 60 daqiqa · 25 ball · minimal baraj ≥ 16',
-        '• Konuşma (Gapirish): 1 mustaqil + 7 interaktiv savol · 15 daqiqa · 25 ball · minimal baraj ≥ 16',
-        '',
-        'Sertifikat chegaralari: B2 = 46–69 ball VA barcha 4 minimal chegara bajarilgan; C1 = 70–100 ball VA barcha 4 minimal chegara bajarilgan. Istalgan bo‘lim minimumdan past bo‘lsa, umumiy balldan qat’i nazar TYS darajasi berilmaydi.',
-        'Muhim eslatma: BilimYo‘l chiziqli taxminiy shkala ishlatadi (rasmiy MTT/Rasch kalibrlash emas); Yazma va Konuşma o‘zini baholash asosida hisoblanadi.',
-      ].join('\n'),
-      contentRu: [
-        mock.summaryRu,
-        '',
-        'Официальная структура разделов TYS (Yunus Emre Enstitüsü, 2026-11-23) и минимальные пороги:',
-        '• Okuma (Чтение): 40 вопросов · 60 минут · 25 баллов · минимум ≥ 8',
-        '• Dinleme (Аудирование): 30 вопросов · 45 минут · 25 баллов · минимум ≥ 6',
-        '• Yazma (Письмо): 2 задания (≥125 и ≥200 слов) · 60 минут · 25 баллов · минимум ≥ 16',
-        '• Konuşma (Говорение): 1 самостоятельное + 7 интерактивных · 15 минут · 25 баллов · минимум ≥ 16',
-        '',
-        'Уровни: B2 = 46–69 баллов И выполнение всех 4 минимумов; C1 = 70–100 баллов И выполнение всех 4 минимумов. Если хотя бы один навык ниже минимума, уровень TYS не присваивается независимо от общей суммы.',
-        'Примечание: BilimYo‘l использует линейную оценочную шкалу (не официальную калибровку MTT/Rasch); Yazma и Konuşma рассчитываются по самооценке.',
-      ].join('\n'),
-      media: mockSceneImg,
-    });
-
-    // 2. Reading Section (40 questions across 8 passages)
-    mockSteps.push({
-      id: `${mock.id}_s${String(stepNum).padStart(2, '0')}_reading_intro`,
-      stepNumber: stepNum++,
-      type: 'concept',
-      title: '1-bo‘lim · Okuma (O‘qib tushunish — 40 savol · 60 daqiqa)',
-      titleRu: 'Раздел 1 · Okuma (Чтение — 40 вопросов · 60 минут)',
-      content: '8 ta original B2–C1 matn va har bir matn bo‘yicha 5 tadan jami 40 ta savol. Minimal o‘tish chegarasi: 8 / 25 ball.',
-      contentRu: '8 оригинальных текстов B2–C1 и по 5 вопросов к каждому (всего 40 вопросов). Минимальный порог: 8 / 25 баллов.',
-    });
-    let rIndex = 1;
-    for (const passage of mock.sections.reading.passages) {
-      const snippet = `${passage.titleTr}\n\n${passage.textTr}`;
-      for (const rawQ of passage.questions) {
-        const q = normalizeQuestion(rawQ, {
-          lessonSkillId: mockSkillId,
-          cefrLevel: rawQ.cefrLevel || 'B2',
-          overrideSkillDomain: 'reading',
-          overrideContextSnippet: snippet,
-        });
-        mockSteps.push({
-          id: `${mock.id}_s${String(stepNum).padStart(2, '0')}_r${String(rIndex).padStart(2, '0')}`,
-          stepNumber: stepNum++,
-          type: 'interactive_question',
-          title: `Okuma ${rIndex}/40 · ${passage.titleTr}`,
-          titleRu: `Okuma ${rIndex}/40 · ${passage.titleTr}`,
-          content: 'Matnni diqqat bilan o‘qing va savolga eng aniq javobni tanlang.',
-          contentRu: 'Внимательно прочитайте текст и выберите наиболее точный ответ.',
-          interactiveQuestion: q,
-        });
-        rIndex += 1;
-      }
+    compileTysMock(tysMockRaw, mod);
+    return;
+  }
+  if (mod.mockFile) {
+    const extraMockPath = path.join(contentDir, mod.mockFile);
+    if (!fs.existsSync(extraMockPath)) {
+      fail(`Module ${mod.moduleId} references missing mockFile: ${extraMockPath}`);
     }
-
-    // 3. Listening Section (30 questions across 10 multi-speaker clips)
-    mockSteps.push({
-      id: `${mock.id}_s${String(stepNum).padStart(2, '0')}_listening_intro`,
-      stepNumber: stepNum++,
-      type: 'concept',
-      title: '2-bo‘lim · Dinleme (Tinglab tushunish — 30 savol · 45 daqiqa)',
-      titleRu: 'Раздел 2 · Dinleme (Аудирование — 30 вопросов · 45 минут)',
-      content: '10 ta tabiiy turkcha audio yozuv va jami 30 ta savol. Minimal o‘tish chegarasi: 6 / 25 ball.',
-      contentRu: '10 естественных аудиозаписей на турецком и всего 30 вопросов. Минимальный порог: 6 / 25 баллов.',
-    });
-    let lIndex = 1;
-    for (const clip of mock.sections.listening.clips) {
-      const clipId = clip.audioId || clip.id;
-      const clipMedia = getAudioMedia(
-        clipId,
-        `Dinleme · ${clip.titleTr}`,
-        `Аудирование · ${clip.titleRu || clip.titleTr}`,
-        clip.lines,
-        'scene_tys_exam',
-        clip.titleTr,
-      );
-      for (const rawQ of clip.questions) {
-        const q = normalizeQuestion(rawQ, {
-          lessonSkillId: mockSkillId,
-          cefrLevel: rawQ.cefrLevel || 'B2',
-          overrideSkillDomain: 'listening',
-          media: clipMedia,
-        });
-        mockSteps.push({
-          id: `${mock.id}_s${String(stepNum).padStart(2, '0')}_l${String(lIndex).padStart(2, '0')}`,
-          stepNumber: stepNum++,
-          type: 'interactive_question',
-          title: `Dinleme ${lIndex}/30 · ${clip.titleTr}`,
-          titleRu: `Dinleme ${lIndex}/30 · ${clip.titleRu || clip.titleTr}`,
-          content: 'Audio yozuvni tinglang va eshitgan ma’lumotga tayangan holda to‘g‘ri variantni belgilang.',
-          contentRu: 'Прослушайте аудиозапись и выберите правильный вариант на основе услышанного.',
-          interactiveQuestion: q,
-        });
-        lIndex += 1;
-      }
-    }
-
-    // 4. Writing Section (2 tasks: >=125w / 10pt & >=200w / 15pt)
-    mockSteps.push({
-      id: `${mock.id}_s${String(stepNum).padStart(2, '0')}_writing_intro`,
-      stepNumber: stepNum++,
-      type: 'concept',
-      title: '3-bo‘lim · Yazma (Yozish — 2 topshiriq · 60 daqiqa)',
-      titleRu: 'Раздел 3 · Yazma (Письмо — 2 задания · 60 минут)',
-      content: '1-topshiriq: kamida 125 so‘z (10 ball, rasmiy murojaat/dilekçe). 2-topshiriq: kamida 200 so‘z (15 ball, akademik esse). Minimal o‘tish chegarasi: 16 / 25 ball. So‘z soni minimumdan kam bo‘lsa topshiriq qabul qilinmaydi.',
-      contentRu: 'Задание 1: минимум 125 слов (10 баллов, официальное обращение). Задание 2: минимум 200 слов (15 баллов, академическое эссе). Минимальный порог: 16 / 25 баллов.',
-    });
-    mock.sections.writing.tasks.forEach((rawTask, idx) => {
-      const q = normalizeQuestion(rawTask, {
-        lessonSkillId: mockSkillId,
-        cefrLevel: rawTask.cefrLevel || (idx === 0 ? 'B2' : 'C1'),
-        overrideSkillDomain: 'writing',
-      });
-      mockSteps.push({
-        id: `${mock.id}_s${String(stepNum).padStart(2, '0')}_w${idx + 1}`,
-        stepNumber: stepNum++,
-        type: 'interactive_question',
-        title: `Yazma ${idx + 1}/2 · Kamida ${q.minWords} so‘z (${q.points} ball)`,
-        titleRu: `Yazma ${idx + 1}/2 · Минимум ${q.minWords} слов (${q.points} баллов)`,
-        content: 'Turk tilida to‘liq va izchil matn yozing, so‘ng namuna javob va rubrika mezonlari bilan solishtiring.',
-        contentRu: 'Напишите связный текст на турецком языке, затем сравните с образцом и отметьте критерии рубрики.',
-        interactiveQuestion: q,
-      });
-    });
-
-    // 5. Speaking Section (1 Independent + 7 Interactive)
-    mockSteps.push({
-      id: `${mock.id}_s${String(stepNum).padStart(2, '0')}_speaking_intro`,
-      stepNumber: stepNum++,
-      type: 'concept',
-      title: '4-bo‘lim · Konuşma (Gapirish — 1 mustaqil + 7 interaktiv · 15 daqiqa)',
-      titleRu: 'Раздел 4 · Konuşma (Говорение — 1 самостоятельное + 7 интерактивных · 15 минут)',
-      content: 'Avval 1 ta mustaqil monolog (Bağımsız konuşma, 10 ball), so‘ng 7 ta interaktiv suhbat savoli (Karşılıklı konuşma, 15 ball). Minimal o‘tish chegarasi: 16 / 25 ball.',
-      contentRu: 'Сначала 1 самостоятельный монолог (Bağımsız konuşma, 10 баллов), затем 7 интерактивных вопросов (Karşılıklı konuşma, 15 баллов). Минимальный порог: 16 / 25 баллов.',
-    });
-    const speakingTasks = [mock.sections.speaking.independent, ...mock.sections.speaking.interactive];
-    speakingTasks.forEach((rawTask, idx) => {
-      const q = normalizeQuestion(rawTask, {
-        lessonSkillId: mockSkillId,
-        cefrLevel: rawTask.cefrLevel || (idx === 0 ? 'C1' : 'B2'),
-        overrideSkillDomain: 'speaking',
-      });
-      mockSteps.push({
-        id: `${mock.id}_s${String(stepNum).padStart(2, '0')}_sp${idx}`,
-        stepNumber: stepNum++,
-        type: 'interactive_question',
-        title: idx === 0
-          ? 'Konuşma · Bağımsız konuşma (Mustaqil monolog · 10 ball)'
-          : `Konuşma · Karşılıklı konuşma (${idx}/7)`,
-        titleRu: idx === 0
-          ? 'Konuşma · Bağımsız konuşma (Самостоятельный монолог · 10 баллов)'
-          : `Konuşma · Karşılıklı konuşma (${idx}/7)`,
-        content: 'Avval ovoz chiqarib turkcha gapiring, so‘ng asosiy javobingizni yozib rubrika bo‘yicha tekshiring.',
-        contentRu: 'Сначала произнесите ответ вслух по-турецки, затем запишите его и проверьте по критериям рубрики.',
-        interactiveQuestion: q,
-      });
-    });
-
-    // 6. Final TYS summary step
-    mockSteps.push({
-      id: `${mock.id}_s${String(stepNum).padStart(2, '0')}_summary`,
-      stepNumber: stepNum++,
-      type: 'concept',
-      title: 'Yakuniy natija · TYS (2026-11-23) 4 ko‘nikma tahlili',
-      titleRu: 'Итоги · Диагностика TYS (2026-11-23) по 4 навыкам',
-      content: 'Quyida har bir bo‘lim bo‘yicha natijangiz (Okuma, Dinleme, Yazma, Konuşma) va minimal chegaralar tekshiruvi keltirilgan.',
-      contentRu: 'Ниже представлены ваши результаты по всем 4 разделам (Okuma, Dinleme, Yazma, Konuşma) и проверка минимальных порогов.',
-    });
-
-    const mockReinf = normalizeQuestion(mock.reinforcement, {
-      lessonSkillId: mockSkillId,
-      cefrLevel: 'C1',
-      overrideSkillDomain: 'tys',
-    });
-
-    allLessons.push({
-      id: mock.id,
-      courseId,
-      skillId: mockSkillId,
-      skillDomain: 'tys',
-      cefrLevel: 'C1',
-      moduleId: mod.moduleId,
-      prerequisites: prevNodeId ? [prevNodeId] : [],
-      title: mock.title,
-      titleRu: mock.titleRu,
-      estimatedMinutes: 180,
-      summary: mock.summary,
-      summaryRu: mock.summaryRu,
-      officialCefrDisclaimerUz:
-        'Chiziqli taxminiy shkala (rasmiy MTT/Rasch kalibrlash emas). Yunus Emre Enstitüsü rasmiy TYS sertifikatini bermaydi.',
-      officialCefrDisclaimerRu:
-        'Линейная оценочная шкала (не официальная калибровка MTT/Rasch). Не заменяет официальный сертификат TYS (Yunus Emre Enstitüsü).',
-      steps: mockSteps,
-      reinforcementExercise: mockReinf,
-      requiresMastery: false,
-      turkishContent: {
-        cefrLevel: 'C1',
-        moduleId: mod.moduleId,
-        moduleTitle: mod.title,
-        moduleTitleRu: mod.titleRu,
-        reviewStatus: 'published',
-        ...resolveEditorial(mock.id),
-        tysExam: {
-          officialFormatDate: '2026-11-23',
-          totalMinutes: 180,
-        },
-      },
-    });
-
-    const cpNodeId = `node_${mock.id.replace(/^lesson_/, '')}`;
-    roadmapNodes.push({
-      id: cpNodeId,
-      courseId,
-      skillId: mockSkillId,
-      skillDomain: 'tys',
-      cefrLevel: 'C1',
-      moduleId: mod.moduleId,
-      moduleTitle: mod.title,
-      moduleTitleRu: mod.titleRu,
-      title: mock.title,
-      titleRu: mock.titleRu,
-      description: mock.summary,
-      descriptionRu: mock.summaryRu,
-      prerequisites: prevNodeId ? [prevNodeId] : [],
-      requiredScore: 80,
-      status: 'locked',
-      isReinforcement: false,
-      targetLessonId: mock.id,
-      estimatedMinutes: 180,
-      order: nodeOrder++,
-    });
-    prevNodeId = cpNodeId;
-    continue;
+    const extraMockRaw = JSON.parse(fs.readFileSync(extraMockPath, 'utf8'));
+    compileTysMock(extraMockRaw, mod);
+    return;
   }
 
-  const checkpoint = (assessmentsRaw.moduleCheckpoints ?? []).find((c) => c.moduleId === mod.moduleId);
-  if (!checkpoint) fail(`Missing checkpoint for module ${mod.moduleId}`);
+  // Attach CEFR level exit checkpoint ONLY after the LAST loaded module of that CEFR level
+  if (lastModuleIdxByCefr.get(mod.cefrLevel) !== modIdx) {
+    return;
+  }
+
+  const checkpoint = (assessmentsRaw.moduleCheckpoints ?? []).find(
+    (c) => c.cefrLevel === mod.cefrLevel || c.moduleId === mod.moduleId,
+  );
+  if (!checkpoint) fail(`Missing checkpoint for CEFR level ${mod.cefrLevel} (module ${mod.moduleId})`);
   if (seenLessonIds.has(checkpoint.id)) fail(`Duplicate checkpoint id: ${checkpoint.id}`);
   seenLessonIds.add(checkpoint.id);
 
@@ -964,7 +1103,7 @@ for (const mod of modules) {
     skillId: checkpoint.skillId,
     skillDomain: 'reading',
     cefrLevel: checkpoint.cefrLevel,
-    moduleId: mod.moduleId,
+    moduleId: checkpoint.moduleId,
     prerequisites: prevNodeId ? [prevNodeId] : [],
     title: checkpoint.title,
     titleRu: checkpoint.titleRu,
@@ -980,7 +1119,7 @@ for (const mod of modules) {
     requiresMastery: false,
     turkishContent: {
       cefrLevel: checkpoint.cefrLevel,
-      moduleId: mod.moduleId,
+      moduleId: checkpoint.moduleId,
       moduleTitle: mod.title,
       moduleTitleRu: mod.titleRu,
       reviewStatus: 'published',
@@ -995,7 +1134,7 @@ for (const mod of modules) {
     skillId: checkpoint.skillId,
     skillDomain: 'reading',
     cefrLevel: checkpoint.cefrLevel,
-    moduleId: mod.moduleId,
+    moduleId: checkpoint.moduleId,
     moduleTitle: mod.title,
     moduleTitleRu: mod.titleRu,
     title: checkpoint.title,
@@ -1011,7 +1150,7 @@ for (const mod of modules) {
     order: nodeOrder++,
   });
   prevNodeId = cpNodeId;
-}
+});
 
 // Placement Questions (18 expert-estimated A1–C1 items across all 6 skills; not empirically calibrated)
 const placementQuestions = placementRaw.map((raw) => {
@@ -1081,7 +1220,7 @@ fs.writeFileSync(
 fs.writeFileSync(path.join(contentDir, 'flashcards.json'), `${JSON.stringify(flashcardEntries, null, 2)}\n`, 'utf8');
 fs.writeFileSync(path.join(contentDir, 'placement-questions.json'), `${JSON.stringify(placementQuestions, null, 2)}\n`, 'utf8');
 
-// Flutter generated payload (zero provenance, full offline playability)
+// Flutter generated payload split into <= 2.5 MB part files (zero provenance)
 const mobilePayload = JSON.stringify({
   course: courseMeta,
   skills: SKILLS,
@@ -1093,24 +1232,60 @@ const mobilePayload = JSON.stringify({
 if (mobilePayload.includes("'''") || mobilePayload.includes('\r') || mobilePayload.includes('\n')) {
   fail('Mobile Dart raw string contains disallowed delimiter characters');
 }
+
+const mobileDatasourcesDir = path.join(root, 'mobile', 'lib', 'data', 'datasources');
+for (const existing of fs.readdirSync(mobileDatasourcesDir)) {
+  if (/^turkish_curriculum_part\d+\.g\.dart$/.test(existing)) {
+    fs.rmSync(path.join(mobileDatasourcesDir, existing), { force: true });
+  }
+}
+
+const MAX_DART_PART_CHARS = 2_500_000;
+const dartParts = [];
+let cursor = 0;
+while (cursor < mobilePayload.length) {
+  let end = Math.min(cursor + MAX_DART_PART_CHARS, mobilePayload.length);
+  // Never end a raw triple-quoted Dart literal on a single quote or split a surrogate pair
+  while (end > cursor + 1 && (mobilePayload[end - 1] === "'" || (mobilePayload.charCodeAt(end - 1) >= 0xd800 && mobilePayload.charCodeAt(end - 1) <= 0xdbff))) {
+    end -= 1;
+  }
+  dartParts.push(mobilePayload.slice(cursor, end));
+  cursor = end;
+}
+
+dartParts.forEach((chunk, idx) => {
+  const num = idx + 1;
+  fs.writeFileSync(
+    path.join(mobileDatasourcesDir, `turkish_curriculum_part${num}.g.dart`),
+    `// Generated by scripts/prepare-turkish.mjs (part ${num}/${dartParts.length}). Do not edit manually.\nconst String turkishCurriculumJsonPart${num} = r'''${chunk}''';\n`,
+    'utf8',
+  );
+});
+
+const barrelLines = [
+  '// Generated by scripts/prepare-turkish.mjs. Do not edit manually.',
+  ...dartParts.map((_, idx) => `import 'turkish_curriculum_part${idx + 1}.g.dart';`),
+  '',
+  'final String turkishCurriculumJson = <String>[',
+  ...dartParts.map((_, idx) => `  turkishCurriculumJsonPart${idx + 1},`),
+  '].join();',
+  '',
+];
 fs.writeFileSync(
-  path.join(root, 'mobile', 'lib', 'data', 'datasources', 'turkish_curriculum.g.dart'),
-  `// Generated by scripts/prepare-turkish.mjs. Do not edit manually.\nconst turkishCurriculumJson = r'''${mobilePayload}''';\n`,
+  path.join(mobileDatasourcesDir, 'turkish_curriculum.g.dart'),
+  barrelLines.join('\n'),
   'utf8',
 );
 
 // Additive, idempotent PostgreSQL migrations (split cleanly into <600KB parts)
-const skillRowsSql = SKILLS.map(
-  (s) =>
-    `(${sqlLiteral(s.id)}, ${sqlLiteral(courseId)}, ${sqlLiteral(s.name)}, ${sqlLiteral(s.code)}, ${sqlLiteral(s.description)}, ${s.order}, ${sqlLiteral(s.iconName)})`,
-).join(',\n  ');
-
 const formatLessonRow = (l) =>
   `(${sqlLiteral(l.id)}, ${sqlLiteral(courseId)}, ${sqlLiteral(l.skillId)}, ${sqlLiteral(l.title)}, ${sqlLiteral(l.titleRu ?? null)}, ${sqlLiteral(l.summary)}, ${sqlLiteral(l.summaryRu ?? null)}, ${l.estimatedMinutes}, ${sqlJsonb(l.steps)}, ${sqlJsonb(l.reinforcementExercise)}, ${l.turkishContent ? sqlJsonb(l.turkishContent) : 'NULL'}, true, false)`;
 
+const isCheckpointOrMockId = (lessonId) => lessonId.endsWith('_99') || lessonId.includes('tys_mock');
+
 const roadmapRowsSql = roadmapNodes.map(
   (n) =>
-    `(${sqlLiteral(n.id)}, ${sqlLiteral(courseId)}, ${sqlLiteral(n.skillId)}, ${sqlLiteral(n.title)}, ${sqlLiteral(n.titleRu ?? null)}, ${sqlLiteral(n.description)}, ${sqlLiteral(n.descriptionRu ?? null)}, ${sqlJsonb(n.prerequisites)}, ${n.requiredScore}, false, ${sqlLiteral(n.targetLessonId)}, ${n.estimatedMinutes}, ${n.order}, true, ${sqlLiteral(n.moduleId ?? null)}, ${sqlLiteral(n.moduleTitle ?? null)}, ${sqlLiteral(n.canDoObjective ?? null)}, ${sqlLiteral(n.targetLessonId.endsWith('_99') ? 'checkpoint' : 'lesson')}, ${n.targetLessonId.endsWith('_99') ? 'true' : 'false'})`,
+    `(${sqlLiteral(n.id)}, ${sqlLiteral(courseId)}, ${sqlLiteral(n.skillId)}, ${sqlLiteral(n.title)}, ${sqlLiteral(n.titleRu ?? null)}, ${sqlLiteral(n.description)}, ${sqlLiteral(n.descriptionRu ?? null)}, ${sqlJsonb(n.prerequisites)}, ${n.requiredScore}, false, ${sqlLiteral(n.targetLessonId)}, ${n.estimatedMinutes}, ${n.order}, true, ${sqlLiteral(n.moduleId ?? null)}, ${sqlLiteral(n.moduleTitle ?? null)}, ${sqlLiteral(n.canDoObjective ?? null)}, ${sqlLiteral(isCheckpointOrMockId(n.targetLessonId) ? 'checkpoint' : 'lesson')}, ${isCheckpointOrMockId(n.targetLessonId) ? 'true' : 'false'})`,
 ).join(',\n  ');
 
 const placementRowsSql = placementQuestions.map(
@@ -1118,504 +1293,11 @@ const placementRowsSql = placementQuestions.map(
     `(${sqlLiteral(q.id)}, ${sqlLiteral(courseId)}, ${sqlLiteral(q.skillId)}, ${sqlLiteral(q.text)}, ${sqlLiteral(q.contextSnippet ?? null)}, ${sqlJsonb(q.options)}, ${q.correctIndex ?? 0}, ${sqlLiteral(q.difficulty)}, ${sqlLiteral(q.explanation)}, NULL, ${sqlLiteral(q.media?.transcript ?? null)}, ${sqlLiteral(q.media ? 'Emel & Ahmet' : null)}, true)`,
 ).join(',\n  ');
 
-const schemaAndRpcsSql = `-- BilimYo‘l Turkish Language Experience (CEFR A1–C2 + TYS B2–C1)
--- Part 1/4: Additive schema, course/skills/placement metadata, learner_lessons view & RPCs.
--- Preserves all existing courses, learner profiles, and progress.
+const buildExpansionRpcsSql = () => `-- BilimYo‘l Turkish Curriculum Expansion — Additive RPC Update
+-- Generalizes TYS Mock completion gate to any lesson where turkish_content ? 'tysExam'
+-- and adds lesson_tr_c2_01 to Turkish placement bypass.
+-- Frozen migrations (2026121912*, 20261219140000*, 202612191401*) are never modified.
 
-ALTER TABLE public.lessons
-  ADD COLUMN IF NOT EXISTS computer_content JSONB,
-  ADD COLUMN IF NOT EXISTS physics_content JSONB,
-  ADD COLUMN IF NOT EXISTS turkish_content JSONB;
-
-ALTER TABLE public.roadmap_nodes
-  ADD COLUMN IF NOT EXISTS module_id TEXT,
-  ADD COLUMN IF NOT EXISTS module_title TEXT,
-  ADD COLUMN IF NOT EXISTS can_do_objective TEXT,
-  ADD COLUMN IF NOT EXISTS node_kind TEXT,
-  ADD COLUMN IF NOT EXISTS is_checkpoint BOOLEAN DEFAULT false;
-
-INSERT INTO public.courses (
-  id, title, subject, description, icon_name, primary_color_hex, secondary_color_hex,
-  total_students_estimate, is_active, starter_lesson_id, foundation_lesson_ids
-) VALUES (
-  ${sqlLiteral(courseId)},
-  ${sqlLiteral(courseMeta.title)},
-  'turkish',
-  ${sqlLiteral(courseMeta.description)},
-  'languages',
-  ${sqlLiteral(courseMeta.primaryColor)},
-  ${sqlLiteral(courseMeta.secondaryColor)},
-  0,
-  true,
-  NULL,
-  ARRAY['lesson_tr_a1_01', 'lesson_tr_a1_02']::text[]
-)
-ON CONFLICT (id) DO UPDATE SET
-  title = EXCLUDED.title,
-  subject = EXCLUDED.subject,
-  description = EXCLUDED.description,
-  icon_name = EXCLUDED.icon_name,
-  primary_color_hex = EXCLUDED.primary_color_hex,
-  secondary_color_hex = EXCLUDED.secondary_color_hex,
-  is_active = true,
-  foundation_lesson_ids = EXCLUDED.foundation_lesson_ids;
-
-INSERT INTO public.skills (id, course_id, name, code, description, order_index, icon_name)
-VALUES
-  ${skillRowsSql}
-ON CONFLICT (id) DO UPDATE SET
-  course_id = EXCLUDED.course_id,
-  name = EXCLUDED.name,
-  code = EXCLUDED.code,
-  description = EXCLUDED.description,
-  order_index = EXCLUDED.order_index,
-  icon_name = EXCLUDED.icon_name;
-
-INSERT INTO public.questions (
-  id, course_id, skill_id, text, context_snippet, options, correct_index,
-  difficulty, explanation, formula_latex, audio_sim_text, audio_sim_speaker, is_placement
-)
-VALUES
-  ${placementRowsSql}
-ON CONFLICT (id) DO UPDATE SET
-  course_id = EXCLUDED.course_id,
-  skill_id = EXCLUDED.skill_id,
-  text = EXCLUDED.text,
-  context_snippet = EXCLUDED.context_snippet,
-  options = EXCLUDED.options,
-  correct_index = EXCLUDED.correct_index,
-  difficulty = EXCLUDED.difficulty,
-  explanation = EXCLUDED.explanation,
-  audio_sim_text = EXCLUDED.audio_sim_text,
-  audio_sim_speaker = EXCLUDED.audio_sim_speaker,
-  is_placement = true;
-
--- Strip acceptedAnswers alongside existing answer keys in learner-visible JSON
-CREATE OR REPLACE FUNCTION public.sanitize_learner_content(p_value jsonb)
-RETURNS jsonb
-LANGUAGE plpgsql
-IMMUTABLE
-SET search_path TO 'public', 'pg_temp'
-AS $$
-BEGIN
-  IF jsonb_typeof(p_value) = 'object' THEN
-    RETURN COALESCE((SELECT jsonb_object_agg(key, public.sanitize_learner_content(value))
-      FROM jsonb_each(p_value)
-      WHERE key NOT IN (
-        'correct_index', 'correctIndex', 'correct_option', 'correctOption',
-        'correct_option_id', 'correctOptionId', 'correct_answer', 'correctAnswer',
-        'answer_index', 'answerIndex', 'answer',
-        'acceptedAnswers', 'accepted_answers',
-        'explanation', 'explanationRu', 'explanation_ru',
-        'explanations', 'explanationsRu', 'explanations_ru',
-        'mistakeFeedbackByOption', 'mistake_feedback_by_option', 'provenance'
-      )), '{}'::jsonb);
-  ELSIF jsonb_typeof(p_value) = 'array' THEN
-    RETURN COALESCE((SELECT jsonb_agg(public.sanitize_learner_content(value) ORDER BY ordinal)
-      FROM jsonb_array_elements(p_value) WITH ORDINALITY AS item(value, ordinal)), '[]'::jsonb);
-  END IF;
-  RETURN p_value;
-END;
-$$;
-
--- Append turkish_content as column 18 preserving columns 1..17 identically
-CREATE OR REPLACE VIEW public.learner_lessons AS
-SELECT l.id, l.course_id, l.skill_id, l.title, l.summary, l.estimated_minutes,
-  CASE WHEN gate.is_locked THEN '[]'::jsonb ELSE public.sanitize_learner_content(l.steps) END AS steps,
-  CASE WHEN NOT gate.is_locked THEN public.sanitize_learner_content(l.reinforcement_exercise) END AS reinforcement_exercise,
-  l.is_published, l.is_archived, l.created_at, l.updated_at, gate.is_locked, l.title_ru, l.summary_ru,
-  CASE WHEN NOT gate.is_locked THEN public.sanitize_learner_content(l.computer_content) END AS computer_content,
-  CASE WHEN NOT gate.is_locked THEN public.sanitize_learner_content(l.physics_content) END AS physics_content,
-  CASE WHEN NOT gate.is_locked THEN public.sanitize_learner_content(l.turkish_content) END AS turkish_content
-FROM public.lessons l
-CROSS JOIN LATERAL (SELECT l.course_id = 'course_math_01' AND NOT public.can_open_math_lesson(l.id) AS is_locked OFFSET 0) gate
-WHERE l.is_published AND NOT l.is_archived;
-
--- Helper for Turkish-aware text normalization (İ -> i, I -> ı)
-CREATE OR REPLACE FUNCTION bilimyol_private.normalize_answer_text(p_text text, p_course_id text)
-RETURNS text
-LANGUAGE plpgsql
-IMMUTABLE
-SET search_path = ''
-AS $$
-DECLARE
-  v text := COALESCE(p_text, '');
-BEGIN
-  v := btrim(v);
-  v := replace(v, ',', ' ');
-  v := translate(v, E'\\u2019\\u2018\\u0060\\u00B4\\u02BB\\u02BC', repeat('''', 6));
-  IF p_course_id = 'course_turkish_01' THEN
-    v := replace(replace(v, 'İ', 'i'), 'I', 'ı');
-  END IF;
-  v := lower(v);
-  v := replace(v, E'\\u0307', '');
-  v := regexp_replace(v, '\\s+', ' ', 'g');
-  v := regexp_replace(v, '[\\s.,!?;]+$', '', 'g');
-  RETURN btrim(v);
-END;
-$$;
-
--- Extend server-side answer grading for rich lesson question types (fill_blank, text_input, word_match, sentence_order, speaking_prompt, writing_prompt)
-CREATE OR REPLACE FUNCTION bilimyol_private.submit_answer_attempt(
-  p_user_id uuid,
-  p_course_id text,
-  p_skill_id text,
-  p_lesson_id text,
-  p_question_id text,
-  p_selected_index integer,
-  p_selected_text text,
-  p_idempotency_key text DEFAULT NULL::text
-)
-RETURNS jsonb
-LANGUAGE plpgsql
-SECURITY DEFINER
-SET search_path TO 'public', 'pg_temp'
-AS $$
-DECLARE
-  v_caller_uid UUID;
-  v_existing_id UUID;
-  v_existing_is_correct BOOLEAN;
-  v_question_course TEXT;
-  v_question_skill TEXT;
-  v_correct_index INT;
-  v_explanation TEXT;
-  v_options JSONB;
-  v_question_json JSONB;
-  v_qtype TEXT;
-  v_eval_mode TEXT;
-  v_norm_input TEXT;
-  v_parsed_json JSONB;
-  v_is_correct BOOLEAN := false;
-  v_unique_total INT;
-  v_unique_correct INT;
-  v_new_skill_score INT;
-  v_overall_score INT := 0;
-  v_mastery_level TEXT;
-  v_xp_delta INT := 0;
-  v_total_xp INT := 0;
-  v_award JSONB;
-  v_eff_idempotency TEXT;
-  v_today DATE;
-BEGIN
-  v_caller_uid := auth.uid();
-  IF v_caller_uid IS NULL THEN
-    RAISE EXCEPTION 'Xavfsizlik qoidasi: javob topshirish uchun autentifikatsiya talab qilinadi.'
-      USING ERRCODE = '42501';
-  END IF;
-
-  IF p_user_id IS DISTINCT FROM v_caller_uid THEN
-    RAISE EXCEPTION 'Xavfsizlik qoidasi: boshqa foydalanuvchi nomidan javob topshirish taqiqlanadi.'
-      USING ERRCODE = '42501';
-  END IF;
-
-  v_today := (now() AT TIME ZONE 'Asia/Tashkent')::date;
-  IF NULLIF(btrim(p_course_id), '') IS NULL OR NULLIF(btrim(p_skill_id), '') IS NULL
-     OR NULLIF(btrim(p_lesson_id), '') IS NULL OR NULLIF(btrim(p_question_id), '') IS NULL
-     OR p_selected_index IS NULL OR p_selected_index < 0 THEN
-    RAISE EXCEPTION 'Javob konteksti yoki indeksi noto‘g‘ri.' USING ERRCODE = '22023';
-  END IF;
-
-  PERFORM pg_advisory_xact_lock(hashtextextended('learning:' || p_user_id::TEXT, 0));
-  v_eff_idempotency := COALESCE(p_idempotency_key, p_lesson_id || ':' || p_question_id || ':' || p_selected_index::text);
-  PERFORM pg_advisory_xact_lock(hashtextextended(p_user_id::TEXT || ':' || v_eff_idempotency, 0));
-
-  SELECT id, is_correct
-  INTO v_existing_id, v_existing_is_correct
-  FROM public.answer_attempts
-  WHERE user_id = p_user_id AND idempotency_key = v_eff_idempotency
-  LIMIT 1;
-
-  IF v_existing_id IS NOT NULL THEN
-    IF EXISTS (
-      SELECT 1 FROM public.answer_attempts WHERE id = v_existing_id
-        AND (course_id IS DISTINCT FROM p_course_id OR skill_id IS DISTINCT FROM p_skill_id
-          OR lesson_id IS DISTINCT FROM p_lesson_id OR question_id IS DISTINCT FROM p_question_id
-          OR selected_index IS DISTINCT FROM p_selected_index)
-    ) THEN
-      RAISE EXCEPTION 'Idempotency kaliti boshqa javob uchun ishlatilgan.' USING ERRCODE = '22023';
-    END IF;
-    SELECT COALESCE(score, 50) INTO v_new_skill_score
-    FROM public.learner_skill_scores
-    WHERE user_id = p_user_id AND course_id = p_course_id AND skill_id = p_skill_id;
-
-    SELECT COALESCE(ROUND(AVG(score)), 50) INTO v_overall_score
-    FROM public.learner_skill_scores
-    WHERE user_id = p_user_id AND course_id = p_course_id;
-
-    SELECT COALESCE(xp, 0) INTO v_total_xp
-    FROM public.gamification_profiles
-    WHERE user_id = p_user_id;
-
-    SELECT explanation INTO v_explanation
-    FROM public.questions WHERE id = p_question_id;
-
-    RETURN jsonb_build_object(
-      'is_correct', v_existing_is_correct,
-      'explanation', COALESCE(v_explanation, 'Javob avval qayd etilgan.'),
-      'new_skill_score', COALESCE(v_new_skill_score, 50),
-      'overall_score', COALESCE(v_overall_score, 50),
-      'xp_awarded', 0,
-      'total_xp', v_total_xp,
-      'already_processed', true
-    );
-  END IF;
-
-  -- Authoritative lookup
-  SELECT course_id, skill_id, correct_index, explanation, options
-  INTO v_question_course, v_question_skill, v_correct_index, v_explanation, v_options
-  FROM public.questions
-  WHERE id = p_question_id;
-
-  IF v_question_course IS NULL THEN
-    SELECT gl.course_id, gl.skill_id,
-           COALESCE(elem->>'correct_index', elem->>'correctIndex')::INT,
-           elem->>'explanation',
-           elem->'options',
-           elem
-    INTO v_question_course, v_question_skill, v_correct_index, v_explanation, v_options, v_question_json
-    FROM public.generated_lessons gl,
-         jsonb_array_elements(
-           CASE WHEN jsonb_typeof(gl.questions) = 'array' THEN gl.questions ELSE '[]'::jsonb END
-         ) AS elem
-    WHERE elem->>'id' = p_question_id
-    LIMIT 1;
-  END IF;
-
-  IF v_question_course IS NULL THEN
-    SELECT l.course_id, l.skill_id,
-           COALESCE(nested.question_elem->>'correct_index', nested.question_elem->>'correctIndex')::INT,
-           nested.question_elem->>'explanation',
-           nested.question_elem->'options',
-           nested.question_elem
-    INTO v_question_course, v_question_skill, v_correct_index, v_explanation, v_options, v_question_json
-    FROM public.lessons l,
-         jsonb_array_elements(
-           CASE WHEN jsonb_typeof(l.steps) = 'array' THEN l.steps ELSE '[]'::jsonb END
-         ) AS step_elem,
-         LATERAL (
-           SELECT COALESCE(step_elem->'interactiveQuestion', step_elem->'interactive_question') AS question_elem
-         ) nested
-    WHERE jsonb_typeof(nested.question_elem) = 'object'
-      AND nested.question_elem->>'id' = p_question_id
-    LIMIT 1;
-  END IF;
-
-  IF v_question_course IS NULL THEN
-    SELECT l.course_id, l.skill_id,
-           COALESCE(l.reinforcement_exercise->>'correct_index', l.reinforcement_exercise->>'correctIndex')::INT,
-           l.reinforcement_exercise->>'explanation',
-           l.reinforcement_exercise->'options',
-           l.reinforcement_exercise
-    INTO v_question_course, v_question_skill, v_correct_index, v_explanation, v_options, v_question_json
-    FROM public.lessons l
-    WHERE jsonb_typeof(l.reinforcement_exercise) = 'object'
-      AND l.reinforcement_exercise->>'id' = p_question_id
-    LIMIT 1;
-  END IF;
-
-  v_qtype := COALESCE(v_question_json->>'questionType', v_question_json->>'question_type', 'multiple_choice');
-  v_eval_mode := COALESCE(v_question_json->>'evaluationMode', v_question_json->>'evaluation_mode', 'deterministic');
-
-  IF v_question_course IS NULL THEN
-    v_is_correct := false;
-    v_explanation := 'Savol server bazasida topilmadi. Xavfsizlik yuzasidan noto‘g‘ri deb belgilandi.';
-  ELSIF v_question_course <> p_course_id OR v_question_skill <> p_skill_id THEN
-    RAISE EXCEPTION 'Savol kurs yoki ko‘nikma kontekstiga mos emas.' USING ERRCODE = '22023';
-  ELSIF v_correct_index IS NOT NULL THEN
-    IF v_options IS NULL
-       OR p_selected_index IS NULL
-       OR p_selected_index < 0
-       OR p_selected_index >= jsonb_array_length(v_options) THEN
-      RAISE EXCEPTION 'Tanlangan javob indeksi noto‘g‘ri.' USING ERRCODE = '22023';
-    END IF;
-    v_is_correct := (p_selected_index = v_correct_index);
-  ELSIF v_qtype IN ('fill_blank', 'text_input') AND jsonb_typeof(COALESCE(v_question_json->'acceptedAnswers', v_question_json->'accepted_answers')) = 'array' THEN
-    v_norm_input := bilimyol_private.normalize_answer_text(p_selected_text, p_course_id);
-    v_is_correct := v_norm_input <> '' AND EXISTS (
-      SELECT 1
-      FROM jsonb_array_elements_text(COALESCE(v_question_json->'acceptedAnswers', v_question_json->'accepted_answers')) AS cand(val)
-      WHERE bilimyol_private.normalize_answer_text(cand.val, p_course_id) = v_norm_input
-    );
-  ELSIF v_qtype = 'word_match' AND jsonb_typeof(COALESCE(v_question_json->'matchPairs', v_question_json->'match_pairs')) = 'array' THEN
-    BEGIN
-      v_parsed_json := p_selected_text::jsonb;
-    EXCEPTION WHEN others THEN
-      v_parsed_json := '{}'::jsonb;
-    END;
-    v_is_correct := jsonb_typeof(v_parsed_json) = 'object' AND NOT EXISTS (
-      SELECT 1
-      FROM jsonb_array_elements(COALESCE(v_question_json->'matchPairs', v_question_json->'match_pairs')) AS pair(elem)
-      WHERE COALESCE(v_parsed_json->>(pair.elem->>'id'), '') <> (pair.elem->>'id')
-        AND bilimyol_private.normalize_answer_text(v_parsed_json->>(pair.elem->>'id'), p_course_id)
-            IS DISTINCT FROM bilimyol_private.normalize_answer_text(pair.elem->>'right', p_course_id)
-    );
-  ELSIF v_qtype = 'sentence_order' AND jsonb_typeof(COALESCE(v_question_json->'orderedTokens', v_question_json->'ordered_tokens')) = 'array' THEN
-    BEGIN
-      v_parsed_json := p_selected_text::jsonb;
-    EXCEPTION WHEN others THEN
-      v_parsed_json := '[]'::jsonb;
-    END;
-    IF jsonb_typeof(v_parsed_json) = 'array' THEN
-      SELECT bilimyol_private.normalize_answer_text(string_agg(val, ' ' ORDER BY ord), p_course_id)
-      INTO v_norm_input
-      FROM jsonb_array_elements_text(v_parsed_json) WITH ORDINALITY AS t(val, ord);
-    ELSE
-      v_norm_input := bilimyol_private.normalize_answer_text(p_selected_text, p_course_id);
-    END IF;
-    v_is_correct := v_norm_input <> '' AND (
-      v_norm_input = (
-        SELECT bilimyol_private.normalize_answer_text(string_agg(val, ' ' ORDER BY ord), p_course_id)
-        FROM jsonb_array_elements_text(COALESCE(v_question_json->'orderedTokens', v_question_json->'ordered_tokens')) WITH ORDINALITY AS t(val, ord)
-      )
-      OR (
-        jsonb_typeof(COALESCE(v_question_json->'acceptedAnswers', v_question_json->'accepted_answers')) = 'array'
-        AND EXISTS (
-          SELECT 1
-          FROM jsonb_array_elements_text(COALESCE(v_question_json->'acceptedAnswers', v_question_json->'accepted_answers')) AS cand(val)
-          WHERE bilimyol_private.normalize_answer_text(cand.val, p_course_id) = v_norm_input
-        )
-      )
-    );
-  ELSIF v_eval_mode = 'self_assessed' OR v_qtype IN ('speaking_prompt', 'writing_prompt') THEN
-    DECLARE
-      v_resp_text TEXT;
-      v_min_words INT := COALESCE((v_question_json->>'minWords')::INT, (v_question_json->>'min_words')::INT, 0);
-      v_word_count INT := 0;
-    BEGIN
-      BEGIN
-        v_parsed_json := p_selected_text::jsonb;
-        v_resp_text := COALESCE(v_parsed_json->>'response', p_selected_text, '');
-      EXCEPTION WHEN others THEN
-        v_resp_text := COALESCE(p_selected_text, '');
-      END;
-      IF v_min_words > 0 THEN
-        SELECT COUNT(*) INTO v_word_count
-        FROM regexp_split_to_table(btrim(v_resp_text), '\\s+') AS tok
-        WHERE tok ~ '[[:alnum:]]';
-        v_is_correct := (v_word_count >= v_min_words);
-      ELSE
-        v_is_correct := length(btrim(v_resp_text)) >= 3;
-      END IF;
-    END;
-  ELSE
-    v_is_correct := false;
-    v_explanation := 'Savol server bazasida noto‘g‘ri sozlangan.';
-  END IF;
-
-  INSERT INTO public.answer_attempts (
-    user_id, course_id, skill_id, lesson_id, question_id,
-    selected_index, selected_answer, is_correct, idempotency_key, created_at
-  )
-  VALUES (
-    p_user_id, p_course_id, p_skill_id, p_lesson_id, p_question_id,
-    p_selected_index, p_selected_text, v_is_correct, v_eff_idempotency, now()
-  );
-
-  SELECT COUNT(*), COUNT(*) FILTER (WHERE is_correct = true)
-  INTO v_unique_total, v_unique_correct
-  FROM (
-    SELECT DISTINCT ON (question_id) question_id, is_correct
-    FROM public.answer_attempts
-    WHERE user_id = p_user_id AND course_id = p_course_id AND skill_id = p_skill_id
-    ORDER BY question_id, created_at DESC, id DESC
-  ) latest;
-
-  IF v_unique_total > 0 THEN
-    v_new_skill_score := ROUND((v_unique_correct::NUMERIC / v_unique_total::NUMERIC) * 100);
-  ELSE
-    v_new_skill_score := CASE WHEN v_is_correct THEN 100 ELSE 0 END;
-  END IF;
-
-  v_new_skill_score := GREATEST(0, LEAST(100, v_new_skill_score));
-
-  SELECT GREATEST(v_new_skill_score, COALESCE(MAX(after_score), 0))
-  INTO v_new_skill_score FROM public.reinforcement_attempts
-  WHERE user_id = p_user_id AND course_id = p_course_id AND skill_id = p_skill_id AND is_correct;
-
-  IF v_new_skill_score < 40 THEN
-    v_mastery_level := 'needs_remediation';
-  ELSIF v_new_skill_score < 60 THEN
-    v_mastery_level := 'developing';
-  ELSIF v_new_skill_score < 80 THEN
-    v_mastery_level := 'proficient';
-  ELSE
-    v_mastery_level := 'mastered';
-  END IF;
-
-  INSERT INTO public.learner_skill_scores (
-    user_id, course_id, skill_id, score, mastery_level, attempt_count, last_updated
-  )
-  VALUES (
-    p_user_id, p_course_id, p_skill_id, v_new_skill_score, v_mastery_level, v_unique_total, now()
-  )
-  ON CONFLICT (user_id, course_id, skill_id) DO UPDATE SET
-    score = EXCLUDED.score,
-    mastery_level = EXCLUDED.mastery_level,
-    attempt_count = EXCLUDED.attempt_count,
-    last_updated = now();
-
-  SELECT COALESCE(ROUND(AVG(score)), v_new_skill_score)
-  INTO v_overall_score
-  FROM public.learner_skill_scores
-  WHERE user_id = p_user_id AND course_id = p_course_id;
-
-  IF v_is_correct THEN
-    v_award := public.award_xp(2, 'answer_correct_' || p_question_id);
-    v_xp_delta := CASE WHEN (v_award->>'awarded')::BOOLEAN THEN 2 ELSE 0 END;
-  ELSE
-    v_xp_delta := 0;
-  END IF;
-
-  INSERT INTO public.gamification_profiles (user_id, xp, streak_days, last_activity_date, updated_at)
-  VALUES (p_user_id, 0, 1, v_today, now())
-  ON CONFLICT (user_id) DO UPDATE SET
-    streak_days = CASE
-      WHEN gamification_profiles.last_activity_date = v_today
-        THEN GREATEST(gamification_profiles.streak_days, 1)
-      WHEN gamification_profiles.last_activity_date = (v_today - INTERVAL '1 day')
-        THEN gamification_profiles.streak_days + 1
-      ELSE 1
-    END,
-    last_activity_date = v_today,
-    updated_at = now();
-
-  SELECT xp INTO v_total_xp
-  FROM public.gamification_profiles
-  WHERE user_id = p_user_id;
-
-  INSERT INTO public.daily_learning_stats (
-    user_id, activity_date, questions_answered, correct_answers,
-    accuracy_percent, xp_earned, overall_score, updated_at
-  )
-  VALUES (
-    p_user_id, v_today, 1,
-    (CASE WHEN v_is_correct THEN 1 ELSE 0 END),
-    (CASE WHEN v_is_correct THEN 100 ELSE 0 END),
-    v_xp_delta, v_overall_score, now()
-  )
-  ON CONFLICT (user_id, activity_date) DO UPDATE SET
-    questions_answered = daily_learning_stats.questions_answered + 1,
-    correct_answers = daily_learning_stats.correct_answers + (CASE WHEN v_is_correct THEN 1 ELSE 0 END),
-    accuracy_percent = ROUND(((daily_learning_stats.correct_answers + (CASE WHEN v_is_correct THEN 1 ELSE 0 END))::NUMERIC / (daily_learning_stats.questions_answered + 1)::NUMERIC) * 100),
-    xp_earned = daily_learning_stats.xp_earned + v_xp_delta,
-    overall_score = v_overall_score,
-    updated_at = now();
-
-  RETURN jsonb_build_object(
-    'is_correct', v_is_correct,
-    'explanation', COALESCE(v_explanation, 'To‘g‘ri yechim.'),
-    'new_skill_score', v_new_skill_score,
-    'overall_score', v_overall_score,
-    'xp_awarded', v_xp_delta,
-    'total_xp', v_total_xp,
-    'total_attempts', v_unique_total,
-    'correct_attempts', v_unique_correct,
-    'already_processed', false
-  );
-END;
-$$;
-
--- Include course_turkish_01 in the prerequisite + 80% accuracy completion gate
 CREATE OR REPLACE FUNCTION public.complete_lesson(p_lesson_id TEXT, p_course_id TEXT)
 RETURNS JSONB LANGUAGE plpgsql SECURITY DEFINER SET search_path = ''
 AS $$
@@ -1624,6 +1306,7 @@ DECLARE
   v_course TEXT;
   v_skill TEXT;
   v_questions TEXT[];
+  v_is_tys_mock BOOLEAN := false;
   v_question TEXT;
   v_total INT;
   v_correct INT;
@@ -1645,7 +1328,8 @@ BEGIN
       SELECT COALESCE(step->'interactiveQuestion', step->'interactive_question')->>'id'
       FROM jsonb_array_elements(lesson.steps) AS item(step)
       WHERE NULLIF(COALESCE(step->'interactiveQuestion', step->'interactive_question')->>'id', '') IS NOT NULL
-    ) INTO v_course, v_skill, v_questions
+    ), COALESCE((lesson.turkish_content ? 'tysExam'), false)
+    INTO v_course, v_skill, v_questions, v_is_tys_mock
     FROM public.lessons lesson WHERE lesson.id = p_lesson_id
       AND lesson.course_id = p_course_id AND lesson.is_published AND NOT lesson.is_archived;
     IF v_course IS DISTINCT FROM p_course_id OR COALESCE(cardinality(v_questions), 0) = 0 THEN
@@ -1653,7 +1337,7 @@ BEGIN
     END IF;
     IF NOT (
       p_course_id = 'course_turkish_01'
-      AND p_lesson_id IN ('lesson_tr_a2_01', 'lesson_tr_b1_01', 'lesson_tr_b2_01', 'lesson_tr_c1_01')
+      AND p_lesson_id IN ('lesson_tr_a2_01', 'lesson_tr_b1_01', 'lesson_tr_b2_01', 'lesson_tr_c1_01', 'lesson_tr_c2_01')
       AND EXISTS (
         SELECT 1 FROM public.placement_attempts pa
         WHERE pa.user_id = v_uid AND pa.course_id = 'course_turkish_01'
@@ -1671,7 +1355,7 @@ BEGIN
           )
         )
     ) THEN RAISE EXCEPTION 'Avval oldingi darslarni yakunlang.' USING ERRCODE = '42501'; END IF;
-    IF p_lesson_id = 'lesson_tr_tys_99' THEN
+    IF v_is_tys_mock THEN
       -- Full 180-min TYS Mock completes once every interactive question has been attempted
       -- (even if objective MCQs were missed so learners see their full 4-section TYS breakdown)
       -- AND every writing/speaking task with minWords has a passing latest attempt.
@@ -1758,22 +1442,9 @@ GRANT EXECUTE ON FUNCTION public.complete_lesson(TEXT, TEXT) TO authenticated, s
 NOTIFY pgrst, 'reload schema';
 `;
 
-const buildQualityRpcsSql = () => {
-  // Extract only the two updated RPC functions + REVOKE/GRANT + NOTIFY from schemaAndRpcsSql
-  const startMarker = '-- Extend server-side answer grading';
-  const startIdx = schemaAndRpcsSql.indexOf(startMarker);
-  if (startIdx < 0) fail('Could not locate RPC definitions in prepare-turkish.mjs');
-  return `-- BilimYo‘l Turkish Quality Hardening — Additive RPC Updates
--- Updates submit_answer_attempt (minWords enforcement on self-assessed writing/speaking)
--- and complete_lesson (full 180-min lesson_tr_tys_99 completion gate).
--- Never modifies already-applied 20261219120000..120300 migrations.
-
-${schemaAndRpcsSql.slice(startIdx)}`;
-};
-
-const buildContentV2BatchSql = (partNum, totalParts, slice, isLastPart = false) => `-- BilimYo‘l Turkish Quality Hardening — Content Refresh v2
--- Lesson upsert batch ${partNum}/${totalParts} (${slice.length} lessons)
-INSERT INTO public.lessons (
+const buildExpansionBatchSql = (partNum, totalParts, slice, isLastPart = false) => `-- BilimYo‘l Turkish Curriculum Expansion — Idempotent Content Upsert
+-- Batch ${partNum}/${totalParts} (${slice.length} new/updated lessons)
+${slice.length > 0 ? `INSERT INTO public.lessons (
   id, course_id, skill_id, title, title_ru, summary, summary_ru, estimated_minutes,
   steps, reinforcement_exercise, turkish_content, is_published, is_archived
 )
@@ -1792,7 +1463,7 @@ ON CONFLICT (id) DO UPDATE SET
   turkish_content = EXCLUDED.turkish_content,
   is_published = true,
   is_archived = false,
-  updated_at = now();
+  updated_at = now();` : '-- No changed lesson rows in this metadata-only batch.'}
 ${isLastPart ? `
 UPDATE public.courses
 SET
@@ -1849,26 +1520,47 @@ ON CONFLICT (id) DO UPDATE SET
 NOTIFY pgrst, 'reload schema';
 ` : ''}`;
 
-// Emit ONLY NEW additive migrations (20261219140000_* and 2026121914010N_*); NEVER touch 2026121912*
+// Compute changed/new lessons vs frozen Production baseline 47692bb
+let baselineLessonsById = new Map();
+try {
+  const baselineJson = execFileSync('git', ['show', '47692bb:content/turkish/published.json'], {
+    cwd: root,
+    encoding: 'utf8',
+    maxBuffer: 32 * 1024 * 1024,
+  });
+  const baselinePublished = JSON.parse(baselineJson);
+  for (const bl of baselinePublished.lessons ?? []) {
+    baselineLessonsById.set(bl.id, JSON.stringify(bl));
+  }
+} catch {
+  baselineLessonsById = new Map();
+}
+
+const changedOrNewLessons = allLessons.filter(
+  (l) => baselineLessonsById.get(l.id) !== JSON.stringify(l),
+);
+
+// Emit ONLY NEW expansion migrations (20261220100000_* and 202612201001NN_*).
+// NEVER touch already-applied 2026121912*, 20261219140000*, or 202612191401* migrations!
 const migDir = path.join(root, 'supabase', 'migrations');
 for (const existing of fs.readdirSync(migDir)) {
-  if (/^202612191401\d\d_turkish_content_v2_part\d+\.sql$/.test(existing)) {
+  if (/^202612201001\d\d_turkish_expansion_part\d+\.sql$/.test(existing)) {
     fs.rmSync(path.join(migDir, existing), { force: true });
   }
 }
 
 fs.writeFileSync(
-  path.join(migDir, '20261219140000_turkish_quality_rpcs.sql'),
-  buildQualityRpcsSql(),
+  path.join(migDir, '20261220100000_turkish_expansion_rpcs.sql'),
+  buildExpansionRpcsSql(),
   'utf8',
 );
 
-// Split lessons dynamically by byte size so every migration stays strictly < 700 KB (target <= 520 KB)
+// Split new/changed lessons dynamically by byte size so every migration stays strictly < 700 KB (target <= 520 KB)
 const MAX_BATCH_BYTES = 520 * 1024;
 const lessonBatches = [];
 let currentBatch = [];
 let currentBytes = 0;
-for (const lesson of allLessons) {
+for (const lesson of changedOrNewLessons) {
   const rowBytes = Buffer.byteLength(formatLessonRow(lesson), 'utf8');
   if (currentBatch.length > 0 && currentBytes + rowBytes > MAX_BATCH_BYTES) {
     lessonBatches.push(currentBatch);
@@ -1880,18 +1572,22 @@ for (const lesson of allLessons) {
 }
 if (currentBatch.length > 0) lessonBatches.push(currentBatch);
 
-lessonBatches.forEach((slice, idx) => {
-  const partNum = idx + 1;
-  const isLast = idx === lessonBatches.length - 1;
-  const stamp = `202612191401${String(idx).padStart(2, '0')}`;
-  const filename = `${stamp}_turkish_content_v2_part${partNum}.sql`;
-  const sql = buildContentV2BatchSql(partNum, lessonBatches.length, slice, isLast);
-  if (Buffer.byteLength(sql, 'utf8') >= 700 * 1024) {
-    fail(`Generated migration ${filename} exceeds 700 KB (${Buffer.byteLength(sql, 'utf8')} bytes)`);
-  }
-  fs.writeFileSync(path.join(migDir, filename), sql, 'utf8');
-});
+// Always emit at least 1 metadata/roadmap sync batch when there are new/changed lessons or roadmap/placement changes
+if (lessonBatches.length > 0) {
+  lessonBatches.forEach((slice, idx) => {
+    const partNum = idx + 1;
+    const isLast = idx === lessonBatches.length - 1;
+    const stamp = `202612201001${String(idx).padStart(2, '0')}`;
+    const filename = `${stamp}_turkish_expansion_part${partNum}.sql`;
+    const sql = buildExpansionBatchSql(partNum, lessonBatches.length, slice, isLast);
+    if (Buffer.byteLength(sql, 'utf8') >= 700 * 1024) {
+      fail(`Generated migration ${filename} exceeds 700 KB (${Buffer.byteLength(sql, 'utf8')} bytes)`);
+    }
+    fs.writeFileSync(path.join(migDir, filename), sql, 'utf8');
+  });
+}
 
+const assessmentCount = allLessons.filter((l) => isCheckpointOrMockId(l.id)).length;
 console.log(
-  `Turk tili tizimi kompilyatsiya qilindi: ${modules.length} modul, ${allLessons.length} ta dars (${allLessons.length - 7} o‘quv + 7 daraja/TYS sinovi), ${flashcardEntries.length} ta flashcard, ${placementQuestions.length} ta diagnostika savoli (jami ${seenQuestionIds.size} ta noyob savol), ${lessonBatches.length} ta v2 SQL batch.`,
+  `Turk tili tizimi kompilyatsiya qilindi: ${modules.length} modul, ${allLessons.length} ta dars (${allLessons.length - assessmentCount} o‘quv + ${assessmentCount} daraja/TYS sinovi), ${flashcardEntries.length} ta flashcard, ${placementQuestions.length} ta diagnostika savoli (jami ${seenQuestionIds.size} ta noyob savol), ${dartParts.length} ta Dart part, ${lessonBatches.length} ta expansion SQL batch (${changedOrNewLessons.length} ta yangi/yangilangan dars).`,
 );

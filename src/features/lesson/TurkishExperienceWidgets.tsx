@@ -15,6 +15,7 @@ import {
   PenTool,
   Play,
   RotateCcw,
+  Search,
   ShieldCheck,
   Sparkles,
   Square,
@@ -26,6 +27,7 @@ import type {
   TurkishEditorialStatus,
   TurkishGrammarLab,
   TurkishSpeakingActivity,
+  TurkishVocabBank,
 } from '@/domain/entities/Lesson';
 import { normalizeTurkishFreeText } from '@/domain/entities/Question';
 import {
@@ -1068,6 +1070,201 @@ export const TurkishTysReadinessCard: React.FC<{
           ? 'Оценочный результат по линейной шкале (не официальная калибровка MTT/Rasch); Yazma и Konuşma рассчитаны на основе самооценки. Не заменяет официальный сертификат Türkçe Yeterlik Sınavı (Yunus Emre Enstitüsü, 2026-11-23).'
           : 'Taxminiy chiziqli shkala (rasmiy MTT/Rasch kalibrlash emas); Yazma va Konuşma o‘zini baholash asosida hisoblangan. Yunus Emre Enstitüsü rasmiy TYS sertifikatini almashtirmaydi (2026-11-23 yo‘riqnoma chegaralari asosida).'}
       </p>
+    </section>
+  );
+};
+
+/* -------------------------------------------------------------------------- */
+/* 5. Turkish Lesson Vocab Bank (searchable, topic-grouped, list audio)       */
+/* -------------------------------------------------------------------------- */
+export const TurkishVocabBankPanel: React.FC<{
+  bank: TurkishVocabBank;
+  language: UiLanguage;
+}> = ({ bank, language }) => {
+  const isRu = language === 'ru';
+  const [query, setQuery] = useState('');
+  const [playingAudio, setPlayingAudio] = useState(false);
+  const [audioError, setAudioError] = useState<string | null>(null);
+  const audioRef = useRef<HTMLAudioElement | null>(null);
+
+  useEffect(() => {
+    return () => {
+      if (audioRef.current) {
+        audioRef.current.pause();
+        audioRef.current = null;
+      }
+    };
+  }, []);
+
+  const filteredItems = useMemo(() => {
+    const norm = query.trim().toLowerCase();
+    if (!norm) return bank.items;
+    return bank.items.filter((item) => {
+      const haystack = [
+        item.lemma,
+        item.pos,
+        item.uz,
+        item.ru,
+        item.topic,
+        item.exampleTr,
+      ]
+        .join(' ')
+        .toLowerCase();
+      return haystack.includes(norm);
+    });
+  }, [bank.items, query]);
+
+  const groupedByTopic = useMemo(() => {
+    const map = new Map<string, typeof filteredItems>();
+    for (const item of filteredItems) {
+      const key = item.topic || (isRu ? 'Основная лексика' : 'Asosiy lug‘at');
+      const list = map.get(key) ?? [];
+      list.push(item);
+      map.set(key, list);
+    }
+    return [...map.entries()];
+  }, [filteredItems, isRu]);
+
+  const toggleListAudio = () => {
+    if (!bank.audioSrc) return;
+    setAudioError(null);
+    if (playingAudio && audioRef.current) {
+      audioRef.current.pause();
+      setPlayingAudio(false);
+      return;
+    }
+    if (!audioRef.current || audioRef.current.src !== bank.audioSrc) {
+      const el = new Audio(bank.audioSrc);
+      el.onended = () => setPlayingAudio(false);
+      el.onerror = () => {
+        setPlayingAudio(false);
+        setAudioError(
+          isRu
+            ? 'Не удалось воспроизвести аудио списка слов.'
+            : 'Lug‘at ro‘yxati audiosini ijro etib bo‘lmadi.',
+        );
+      };
+      audioRef.current = el;
+    }
+    audioRef.current.currentTime = 0;
+    setPlayingAudio(true);
+    void audioRef.current.play().catch(() => {
+      setPlayingAudio(false);
+      setAudioError(
+        isRu
+          ? 'Не удалось воспроизвести аудио списка слов.'
+          : 'Lug‘at ro‘yxati audiosini ijro etib bo‘lmadi.',
+      );
+    });
+  };
+
+  return (
+    <section
+      aria-label={isRu ? 'Словарный банк урока' : 'Dars lug‘at banki'}
+      data-testid="turkish-vocab-bank"
+      className="space-y-4 rounded-2xl border border-amber-500/30 bg-gradient-to-br from-amber-500/[0.06] via-paper to-indigo-500/[0.04] p-4 shadow-[var(--surface-shadow)] sm:p-5"
+    >
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div className="flex flex-wrap items-center gap-2">
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-500/15 px-3 py-1 text-xs font-extrabold text-amber-700 dark:text-amber-300">
+            <Sparkles className="size-3.5" aria-hidden="true" />
+            {isRu ? 'Словарный банк' : 'Lug‘at banki'}
+          </span>
+          <span
+            data-testid="turkish-vocab-count"
+            className="font-mono text-xs font-bold text-slatefine"
+          >
+            {filteredItems.length} / {bank.items.length}
+          </span>
+        </div>
+
+        {bank.audioSrc && (
+          <Button
+            variant={playingAudio ? 'danger' : 'outline'}
+            size="sm"
+            onClick={toggleListAudio}
+            leftIcon={
+              playingAudio ? (
+                <Square className="size-3.5" />
+              ) : (
+                <Volume2 className="size-4" />
+              )
+            }
+          >
+            {playingAudio
+              ? (isRu ? 'Остановить аудио' : 'Audioni to‘xtatish')
+              : (isRu ? 'Прослушать все слова' : 'Barcha so‘zlarni tinglash')}
+          </Button>
+        )}
+      </div>
+
+      {audioError && (
+        <p role="alert" className="rounded-xl border border-rose-500/30 bg-rose-500/10 px-3 py-2 text-xs font-semibold text-rose-700 dark:text-rose-300">
+          {audioError}
+        </p>
+      )}
+
+      <div className="relative">
+        <Search className="pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-slatefine" aria-hidden="true" />
+        <input
+          type="search"
+          data-testid="turkish-vocab-search"
+          value={query}
+          onChange={(e) => setQuery(e.target.value)}
+          placeholder={
+            isRu
+              ? 'Поиск по турецкому слову, переводу или теме…'
+              : 'Turkcha so‘z, tarjima yoki mavzu bo‘yicha qidirish…'
+          }
+          className="w-full rounded-xl border border-hairline bg-paper py-2.5 pl-9 pr-3 text-sm text-ink placeholder:text-slatefine focus:border-amber-500 focus:outline-none focus:ring-2 focus:ring-amber-500/20"
+        />
+      </div>
+
+      {groupedByTopic.length === 0 ? (
+        <p className="rounded-xl border border-hairline bg-paper p-4 text-center text-xs font-semibold text-slatefine">
+          {isRu ? 'Подходящие слова не найдены.' : 'Mos so‘zlar topilmadi.'}
+        </p>
+      ) : (
+        <div className="space-y-4">
+          {groupedByTopic.map(([topic, items]) => (
+            <div key={topic} className="space-y-2">
+              <div className="flex items-center justify-between gap-2">
+                <h4 className="text-xs font-extrabold uppercase tracking-wide text-indigo-700 dark:text-indigo-300">
+                  {topic}
+                </h4>
+                <span className="font-mono text-[11px] font-bold text-slatefine">
+                  {items.length}
+                </span>
+              </div>
+              <div className="grid gap-2 sm:grid-cols-2">
+                {items.map((item) => (
+                  <div
+                    key={item.id}
+                    data-testid="turkish-vocab-row"
+                    className="rounded-xl border border-hairline bg-paper p-3 transition-colors hover:border-amber-500/40"
+                  >
+                    <div className="flex flex-wrap items-baseline justify-between gap-1.5">
+                      <span className="text-sm font-black text-ink">{item.lemma}</span>
+                      <span className="rounded-full bg-indigo-500/10 px-2 py-0.5 font-mono text-[10px] font-bold text-indigo-700 dark:text-indigo-300">
+                        {item.pos}
+                      </span>
+                    </div>
+                    <p className="mt-1 text-xs font-semibold text-graphite">
+                      {isRu ? item.ru : item.uz}
+                    </p>
+                    <p className="mt-1.5 text-xs italic text-ink/90">
+                      “{item.exampleTr}”
+                    </p>
+                    <p className="mt-0.5 text-[11px] text-slatefine">
+                      {isRu ? item.exampleRu : item.exampleUz}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+      )}
     </section>
   );
 };

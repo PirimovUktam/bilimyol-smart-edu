@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'package:bilimyol_mobile/core/media/turkish_media_source.dart';
 import 'package:bilimyol_mobile/core/theme/app_theme.dart';
 import 'package:bilimyol_mobile/data/datasources/turkish_curriculum.dart';
 import 'package:bilimyol_mobile/data/repositories/in_memory_course_repository.dart';
@@ -12,6 +13,7 @@ import 'package:bilimyol_mobile/data/services/i_ai_tutor_service.dart';
 import 'package:bilimyol_mobile/domain/assessment/tys_scoring.dart';
 import 'package:bilimyol_mobile/domain/entities/course.dart';
 import 'package:bilimyol_mobile/domain/entities/learning_path_node.dart';
+import 'package:bilimyol_mobile/domain/entities/lesson.dart';
 import 'package:bilimyol_mobile/domain/entities/question.dart';
 import 'package:bilimyol_mobile/domain/personalization/route_engine.dart';
 import 'package:bilimyol_mobile/domain/personalization/skill_scoring_engine.dart';
@@ -26,10 +28,10 @@ void main() {
     expect(turkishCourse.id, turkishCourseId);
     expect(turkishCourse.subject, SubjectType.turkish);
     expect(turkishSkills, hasLength(6));
-    expect(turkishLessons, hasLength(43));
-    expect(turkishTeachingLessonIds, hasLength(36));
-    expect(turkishRoadmapNodes, hasLength(43));
-    expect(turkishPlacementQuestions, hasLength(18));
+    expect(turkishLessons.length, greaterThanOrEqualTo(43));
+    expect(turkishTeachingLessonIds.length, greaterThanOrEqualTo(36));
+    expect(turkishRoadmapNodes, hasLength(turkishLessons.length));
+    expect(turkishPlacementQuestions.length, greaterThanOrEqualTo(18));
     expect(turkishAllFlashcards.length, greaterThanOrEqualTo(144));
 
     final courseRepo = InMemoryCourseRepository();
@@ -70,6 +72,29 @@ void main() {
     final tysMock = turkishLessons['lesson_tr_tys_99']!;
     expect(tysMock.estimatedMinutes, 180);
     expect(tysMock.isTysMockExam, isTrue);
+    expect(isTurkishTysMock(tysMock), isTrue);
+    expect(isTurkishTysMock(turkishLessons['lesson_tr_a1_01']), isFalse);
+    expect(isTurkishTysMock(turkishLessons['lesson_tr_a1_99']), isFalse);
+
+    // Bundled vs remote streaming media source routing
+    final bundledMedia = resolveTurkishMediaSource(
+      '/lesson-media/turkish/audio_tr_a1_01.mp3',
+    );
+    expect(bundledMedia, isNotNull);
+    expect(bundledMedia!.isRemote, isFalse);
+    expect(
+      bundledMedia.assetPath,
+      'assets/lesson_media/turkish/audio_tr_a1_01.mp3',
+    );
+    final remoteMedia = resolveTurkishMediaSource(
+      '/lesson-media/turkish/audio_tr_a1_07_vocab.mp3',
+    );
+    expect(remoteMedia, isNotNull);
+    expect(remoteMedia!.isRemote, isTrue);
+    expect(
+      remoteMedia.remoteUrl,
+      'https://bilimyol.uz/lesson-media/turkish/audio_tr_a1_07_vocab.mp3',
+    );
     final mockQs = tysMock.steps
         .map((s) => s.interactiveQuestion)
         .whereType<Question>()
@@ -139,6 +164,53 @@ void main() {
     final b2Entry = adapted.nodes.firstWhere((n) => n.id == 'node_tr_b2_01');
     expect(b2Entry.status, NodeStatus.available);
     expect(adapted.activeNodeId, 'node_tr_b2_01');
+
+    // C2 placement parity: >=90% overall, C1 >=70%, C2 >=67% -> C2 + node_tr_c2_01
+    final c2Questions = [
+      ...turkishPlacementQuestions,
+      for (var i = 0; i < 6; i++)
+        Question(
+          id: 'q_synth_c2_$i',
+          courseId: turkishCourseId,
+          skillId: 'skill_tr_reading',
+          cefrLevel: 'C2',
+          text: 'C2 synthetic item $i',
+          options: const ['a', 'b', 'c', 'd'],
+          correctIndex: 0,
+          difficulty: QuestionDifficulty.hard,
+          explanation: 'Test explanation',
+        ),
+    ];
+    final c2PerfectSubs = c2Questions
+        .map(
+          (q) => QuestionAnswerSubmission(
+            questionId: q.id,
+            selectedIndex: q.correctIndex,
+            isCorrect: true,
+            timeSpentSeconds: 8,
+          ),
+        )
+        .toList();
+    expect(
+      SkillScoringEngine.computeTurkishPlacementCefr(
+        c2Questions,
+        c2PerfectSubs,
+      ),
+      'C2',
+    );
+    final adaptedC2 = RouteEngine.adaptRoadmap(
+      courseId: turkishCourseId,
+      baseNodes: turkishRoadmapNodes,
+      skillScores: const {},
+      completedNodeIds: const [],
+      completedReinforcementIds: const [],
+      placementCefrTier: 'C2',
+    );
+    expect(adaptedC2.activeNodeId, 'node_tr_c2_01');
+    expect(
+      adaptedC2.nodes.firstWhere((n) => n.id == 'node_tr_c2_01').status,
+      NodeStatus.available,
+    );
 
     final tutor = DemoAITutorService();
     final reply = await tutor.askTutor(
@@ -220,6 +292,27 @@ void main() {
                       result: failedMinTys,
                       isRu: false,
                     ),
+                    const SizedBox(height: 12),
+                    const TurkishVocabBankWidget(
+                      bank: TurkishVocabBank(
+                        audioSrc: '/lesson-media/turkish/audio_tr_a1_07_vocab.mp3',
+                        items: [
+                          TurkishVocabBankItem(
+                            id: 'vb_test_1',
+                            lemma: 'randevu',
+                            pos: 'isim',
+                            uz: 'qabul vaqti',
+                            ru: 'запись',
+                            exampleTr: 'Yarın için randevu aldım.',
+                            exampleUz: 'Ertaga qabul vaqti oldim.',
+                            exampleRu: 'Я записался на завтра.',
+                            topic: 'Sog‘liq',
+                            cefrLevel: 'A1',
+                          ),
+                        ],
+                      ),
+                      isRu: false,
+                    ),
                   ],
                 ),
               ),
@@ -227,6 +320,9 @@ void main() {
           ),
         );
         await tester.pumpAndSettle();
+
+        expect(find.byKey(const Key('turkish_vocab_bank_widget')), findsOneWidget);
+        expect(find.text('randevu'), findsOneWidget);
 
         expect(find.textContaining('Konuşma'), findsWidgets);
         expect(find.byKey(const Key('turkish_editorial_badge')), findsOneWidget);

@@ -774,6 +774,16 @@ class _InteractiveLessonScreenState
                           ),
                           const SizedBox(height: 16),
                         ],
+                        if (currentStep.turkishVocabBank != null) ...[
+                          TurkishVocabBankWidget(
+                            key: ValueKey(
+                              'turkish_vocab_${lesson.id}_${currentStep.id}',
+                            ),
+                            bank: currentStep.turkishVocabBank!,
+                            isRu: lang == 'ru',
+                          ),
+                          const SizedBox(height: 16),
+                        ],
 
                         // Visual model: Math function graph
                         if (currentStep.visualModelData?.type ==
@@ -887,12 +897,12 @@ class _InteractiveLessonScreenState
                           ((q.isSelfAssessed &&
                                   lessonState.answerResult!.isCorrect) ||
                               (!q.isSelfAssessed &&
-                                  lesson.id == 'lesson_tr_tys_99') ||
+                                  isTurkishTysMock(lesson)) ||
                               (lesson.requiresMastery &&
                                   lesson.alternateExercise == null));
                       final wrongRevealNonMastery =
                           !lesson.requiresMastery &&
-                          lesson.id != 'lesson_tr_tys_99' &&
+                          !isTurkishTysMock(lesson) &&
                           lessonState.answerResult != null &&
                           !lessonState.answerResult!.isCorrect;
                       final quizCtaDisabled =
@@ -2423,7 +2433,7 @@ class _InteractiveLessonScreenState
         .whereType<Question>()
         .toList(growable: false);
 
-    if (lesson.id == 'lesson_tr_tys_99') {
+    if (isTurkishTysMock(lesson)) {
       final readingQs = questions
           .where((q) => q.skillDomain == 'reading')
           .toList(growable: false);

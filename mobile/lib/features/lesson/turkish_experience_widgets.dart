@@ -3,11 +3,11 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:just_audio/just_audio.dart';
 
+import '../../core/media/turkish_media_source.dart';
 import '../../core/theme/app_semantic_colors.dart';
 import '../../core/widgets/app_card.dart';
 import '../../domain/assessment/tys_scoring.dart';
 import '../../domain/entities/lesson.dart';
-import '../../domain/entities/lesson_media.dart';
 import '../../domain/entities/question.dart';
 
 class TurkishDomainPill extends StatelessWidget {
@@ -573,6 +573,7 @@ class _TurkishSpeakingStudioWidgetState
   final TextEditingController _controller = TextEditingController();
   bool _showModels = false;
   bool _playing = false;
+  String? _audioNotice;
 
   @override
   void dispose() {
@@ -585,18 +586,31 @@ class _TurkishSpeakingStudioWidgetState
     final rawSrc = slow
         ? (widget.activity.slowAudioSrc ?? widget.activity.audioSrc)
         : widget.activity.audioSrc;
-    final asset = LessonMedia.resolveAssetPath(rawSrc);
-    if (asset == null) return;
+    final resolved = resolveTurkishMediaSource(rawSrc);
+    if (resolved == null) return;
     try {
       _player ??= AudioPlayer();
-      setState(() => _playing = true);
-      await _player!.setAsset(asset);
+      setState(() {
+        _playing = true;
+        _audioNotice = null;
+      });
+      if (resolved.isRemote) {
+        await _player!.setUrl(resolved.remoteUrl!);
+      } else {
+        await _player!.setAsset(resolved.assetPath!);
+      }
       await _player!.setSpeed(
         slow && widget.activity.slowAudioSrc == null ? 0.75 : 1.0,
       );
       await _player!.play();
     } catch (_) {
-      // Ignore asset playback failures in headless tests.
+      if (mounted && resolved.isRemote) {
+        setState(() {
+          _audioNotice = widget.isRu
+              ? 'Это аудио загружается через интернет.'
+              : 'Bu audio internet orqali yuklanadi.';
+        });
+      }
     } finally {
       if (mounted) setState(() => _playing = false);
     }
@@ -727,6 +741,16 @@ class _TurkishSpeakingStudioWidgetState
                       ),
                     ],
                   ),
+                  if (_audioNotice != null) ...[
+                    const SizedBox(height: 8),
+                    Text(
+                      _audioNotice!,
+                      style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                        color: c.warning,
+                        fontWeight: FontWeight.w700,
+                      ),
+                    ),
+                  ],
                 ],
               ],
             ),
@@ -1156,6 +1180,300 @@ class TurkishTysResultCardWidget extends StatelessWidget {
               height: 1.35,
             ),
           ),
+        ],
+      ),
+    );
+  }
+}
+
+class TurkishVocabBankWidget extends StatefulWidget {
+  const TurkishVocabBankWidget({
+    super.key,
+    required this.bank,
+    required this.isRu,
+  });
+
+  final TurkishVocabBank bank;
+  final bool isRu;
+
+  @override
+  State<TurkishVocabBankWidget> createState() => _TurkishVocabBankWidgetState();
+}
+
+class _TurkishVocabBankWidgetState extends State<TurkishVocabBankWidget> {
+  final TextEditingController _searchController = TextEditingController();
+  AudioPlayer? _player;
+  String _query = '';
+  bool _playing = false;
+  String? _audioNotice;
+
+  @override
+  void dispose() {
+    unawaited(_player?.dispose());
+    _searchController.dispose();
+    super.dispose();
+  }
+
+  Future<void> _toggleListAudio() async {
+    final resolved = resolveTurkishMediaSource(widget.bank.audioSrc);
+    if (resolved == null) return;
+    if (_playing) {
+      await _player?.stop();
+      if (mounted) setState(() => _playing = false);
+      return;
+    }
+    try {
+      _player ??= AudioPlayer();
+      setState(() {
+        _playing = true;
+        _audioNotice = null;
+      });
+      if (resolved.isRemote) {
+        await _player!.setUrl(resolved.remoteUrl!);
+      } else {
+        await _player!.setAsset(resolved.assetPath!);
+      }
+      await _player!.play();
+    } catch (_) {
+      if (mounted) {
+        setState(() {
+          _audioNotice = widget.isRu
+              ? 'Это аудио загружается через интернет.'
+              : 'Bu audio internet orqali yuklanadi.';
+        });
+      }
+    } finally {
+      if (mounted) setState(() => _playing = false);
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final c = AppSemanticColors.of(context);
+    final isRu = widget.isRu;
+    final norm = _query.trim().toLowerCase();
+    final filtered = norm.isEmpty
+        ? widget.bank.items
+        : widget.bank.items
+              .where(
+                (item) => [
+                  item.lemma,
+                  item.pos,
+                  item.uz,
+                  item.ru,
+                  item.topic,
+                  item.exampleTr,
+                ].join(' ').toLowerCase().contains(norm),
+              )
+              .toList(growable: false);
+
+    final grouped = <String, List<TurkishVocabBankItem>>{};
+    for (final item in filtered) {
+      final topic = item.topic.isNotEmpty
+          ? item.topic
+          : (isRu ? 'Основная лексика' : 'Asosiy lug‘at');
+      grouped.putIfAbsent(topic, () => <TurkishVocabBankItem>[]).add(item);
+    }
+
+    return AppCard(
+      key: const Key('turkish_vocab_bank_widget'),
+      padding: const EdgeInsets.all(16),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Wrap(
+            spacing: 8,
+            runSpacing: 8,
+            alignment: WrapAlignment.spaceBetween,
+            crossAxisAlignment: WrapCrossAlignment.center,
+            children: [
+              Wrap(
+                spacing: 8,
+                runSpacing: 6,
+                crossAxisAlignment: WrapCrossAlignment.center,
+                children: [
+                  Container(
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 10,
+                      vertical: 4,
+                    ),
+                    decoration: BoxDecoration(
+                      color: const Color(0xFFD97706).withValues(alpha: 0.14),
+                      borderRadius: BorderRadius.circular(999),
+                    ),
+                    child: Text(
+                      isRu ? 'Словарный банк' : 'Lug‘at banki',
+                      style: Theme.of(context).textTheme.labelSmall?.copyWith(
+                        color: const Color(0xFFB45309),
+                        fontWeight: FontWeight.w800,
+                      ),
+                    ),
+                  ),
+                  Text(
+                    '${filtered.length} / ${widget.bank.items.length}',
+                    key: const Key('turkish_vocab_count'),
+                    style: Theme.of(context).textTheme.labelSmall?.copyWith(
+                      fontFamily: 'monospace',
+                      color: c.slatefine,
+                      fontWeight: FontWeight.w700,
+                    ),
+                  ),
+                ],
+              ),
+              if (widget.bank.audioSrc != null)
+                OutlinedButton.icon(
+                  onPressed: _toggleListAudio,
+                  icon: Icon(
+                    _playing ? Icons.stop_rounded : Icons.volume_up_rounded,
+                    size: 16,
+                  ),
+                  label: Text(
+                    _playing
+                        ? (isRu ? 'Остановить' : 'To‘xtatish')
+                        : (isRu ? 'Слушать список' : 'Barcha so‘zlar'),
+                  ),
+                ),
+            ],
+          ),
+          if (_audioNotice != null) ...[
+            const SizedBox(height: 8),
+            Text(
+              _audioNotice!,
+              key: const Key('turkish_vocab_audio_notice'),
+              style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                color: c.warning,
+                fontWeight: FontWeight.w700,
+              ),
+            ),
+          ],
+          const SizedBox(height: 12),
+          TextField(
+            key: const Key('turkish_vocab_search_input'),
+            controller: _searchController,
+            onChanged: (val) => setState(() => _query = val),
+            decoration: InputDecoration(
+              prefixIcon: const Icon(Icons.search_rounded, size: 18),
+              hintText: isRu
+                  ? 'Поиск по слову, переводу или теме…'
+                  : 'So‘z, tarjima yoki mavzu bo‘yicha qidirish…',
+              filled: true,
+              fillColor: c.subtle,
+              contentPadding: const EdgeInsets.symmetric(
+                horizontal: 12,
+                vertical: 10,
+              ),
+              border: OutlineInputBorder(
+                borderRadius: BorderRadius.circular(12),
+                borderSide: BorderSide(color: c.hairline),
+              ),
+              enabledBorder: OutlineInputBorder(
+                borderRadius: BorderRadius.circular(12),
+                borderSide: BorderSide(color: c.hairline),
+              ),
+            ),
+          ),
+          const SizedBox(height: 12),
+          if (grouped.isEmpty)
+            Text(
+              isRu ? 'Подходящие слова не найдены.' : 'Mos so‘zlar topilmadi.',
+              style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                color: c.slatefine,
+              ),
+            )
+          else
+            ...grouped.entries.map(
+              (entry) => Padding(
+                padding: const EdgeInsets.only(bottom: 12),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    Text(
+                      '${entry.key} (${entry.value.length})',
+                      style: Theme.of(context).textTheme.labelMedium?.copyWith(
+                        color: c.brand,
+                        fontWeight: FontWeight.w800,
+                      ),
+                    ),
+                    const SizedBox(height: 6),
+                    ...entry.value.map(
+                      (item) => Container(
+                        margin: const EdgeInsets.only(bottom: 8),
+                        padding: const EdgeInsets.all(10),
+                        decoration: BoxDecoration(
+                          color: c.paper,
+                          borderRadius: BorderRadius.circular(12),
+                          border: Border.all(color: c.hairline),
+                        ),
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Wrap(
+                              spacing: 8,
+                              runSpacing: 4,
+                              crossAxisAlignment: WrapCrossAlignment.center,
+                              children: [
+                                Text(
+                                  item.lemma,
+                                  style: Theme.of(context).textTheme.bodyMedium
+                                      ?.copyWith(
+                                        fontWeight: FontWeight.w900,
+                                        color: c.ink,
+                                      ),
+                                ),
+                                Container(
+                                  padding: const EdgeInsets.symmetric(
+                                    horizontal: 7,
+                                    vertical: 2,
+                                  ),
+                                  decoration: BoxDecoration(
+                                    color: c.brand.withValues(alpha: 0.12),
+                                    borderRadius: BorderRadius.circular(999),
+                                  ),
+                                  child: Text(
+                                    item.pos,
+                                    style: Theme.of(context)
+                                        .textTheme
+                                        .labelSmall
+                                        ?.copyWith(
+                                          fontFamily: 'monospace',
+                                          color: c.brand,
+                                          fontWeight: FontWeight.w700,
+                                        ),
+                                  ),
+                                ),
+                              ],
+                            ),
+                            const SizedBox(height: 4),
+                            Text(
+                              isRu ? item.ru : item.uz,
+                              style: Theme.of(context).textTheme.bodySmall
+                                  ?.copyWith(
+                                    fontWeight: FontWeight.w600,
+                                    color: c.graphite,
+                                  ),
+                            ),
+                            const SizedBox(height: 4),
+                            Text(
+                              '“${item.exampleTr}”',
+                              style: Theme.of(context).textTheme.bodySmall
+                                  ?.copyWith(
+                                    fontStyle: FontStyle.italic,
+                                    color: c.ink,
+                                  ),
+                            ),
+                            Text(
+                              isRu ? item.exampleRu : item.exampleUz,
+                              style: Theme.of(context).textTheme.labelSmall
+                                  ?.copyWith(color: c.slatefine),
+                            ),
+                          ],
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
         ],
       ),
     );

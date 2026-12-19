@@ -1999,7 +1999,7 @@ class LessonSessionNotifier extends StateNotifier<LessonSessionState> {
             state.completedComputerActivityStepIds.containsAll(
               requiredComputerActivities,
             ));
-    final isTysMock = lesson.id == 'lesson_tr_tys_99';
+    final isTysMock = isTurkishTysMock(lesson);
     final requiredQuestions = lesson.steps
         .map((step) => step.interactiveQuestion)
         .whereType<Question>()
