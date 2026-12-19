@@ -1,0 +1,1379 @@
+{
+  "id": "lesson_tr_c1_23",
+  "skillId": "skill_tr_reading",
+  "skillDomain": "reading",
+  "cefrLevel": "C1",
+  "estimatedMinutes": 32,
+  "episodeTitle": "23-qism · Madaniyat festivalida esse tahlili: xotira, zamonaviylik va muallif ovozi",
+  "title": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+  "titleRu": "Анализ современных турецких эссе и культурологических текстов",
+  "summary": "Zamonaviy turk esse janri (deneme türü), madaniy va jamoaviy xotira (kültürel / kolektif bellek), an’ana va modernizatsiya tarangligi (kültürel süreklilik, kültürel kopuş, kültürel melezlik), shahar makoni va periferiya (kent yaşamı, mekân, taşra), intertekstuallik (metinlerarasılık), badiiy obraz va ramzlar (imge, simge, çağrışım) hamda tanqidiy masofa (eleştirel mesafe) bilan ko‘p qatlamli mutolaa usullari.",
+  "summaryRu": "Жанр современного турецкого эссе (deneme türü), культурная и коллективная память, напряжение между традицией и модернизацией (преемственность, разрыв, гибридность), городское пространство и провинция (mekân, taşra), интертекстуальность, образы, символы и многослойное критическое чтение.",
+  "canDoUz": "Zamonaviy turk esselari va madaniyatshunoslik matnlarida muallifning samimiy suhbat ohangi (sohbet havası) ostiga yashiringan tanqidiy masofa (eleştirel mesafe), intertekstual havolalar (metinlerarasılık), ramzlar (simge) va madaniy xotira qatlamlarini tahlil qila olaman; kundalik hayot va makon haqida C1 darajasida mulohazali esse yoza olaman.",
+  "canDoRu": "Могу анализировать в современных турецких эссе и культурологических текстах скрытую критическую дистанцию, интертекстуальность, символику и пласты культурной памяти за доверительной беседной интонацией; умею писать рефлексивное эссе уровня C1 о пространстве и культуре.",
+  "sceneVisualId": "scene_cultural_festival",
+  "sceneVisualAltUz": "Istanbul madaniyat va adabiyot festivalining ochiq davra suhbati sahnasida adabiyot professori, zamonaviy turk esseisti, madaniy xotira tadqiqotchisi va qiyosiy estetika tanqidchisi turk esselari hamda madaniyatshunoslik matnlarini muhokama qilmoqda.",
+  "sceneVisualAltRu": "На открытой дискуссионной площадке Стамбульского фестиваля литературы и культуры профессор литературы, современный эссеист, исследователь культурной памяти и критик обсуждают турецкую эссеистику и культурологию.",
+  "hookUz": "Turk adabiyotida «deneme» deganda sinov testi emas, balki Montaigne ruhidan boshlanib Ahmet Hamdi Tanpınar, Sabahattin Eyüboğlu va Cemil Meriç qalamida kamolga yetgan eng nufuzli adabiy-falsafiy janr — **esse** tushuniladi! Bu matnlarda muallif sizga buyruq bermaydi, dars ham o‘tmaydi; go‘yo qahva ustida samimiy suhbatlashayotgandek, eski mahalla, parom iskala tovushlari va unutilgan kitoblar orqali butun bir jamiyatning madaniy xotirasini ochib beradi. Bugun madaniyat festivalida Nilüfer, Cem, İrem va Burak bilan 57 ta nozik madaniyatshunoslik tushunchasi orqali zamonaviy turk esselarining ko‘p qatlamli olamiga kiramiz!",
+  "hookRu": "В турецкой литературе слово «deneme» означает не пробный экзамен, а престижнейший литературно-философский жанр **эссе**, выросший из традиции Монтеня и обретший неповторимый голос у Ахмета Хамди Танпынара, Сабахаттина Эюбоглу и Джемиля Мерича. Автор здесь не поучает, а ведёт доверительную беседу, раскрывая через образы старого квартала и повседневности пласты культурной памяти. Сегодня на фестивале культуры вместе с Нилюфер, Джемом, Ирем и Бураком разберём 57 ключевых понятий современной эссеистики и культурологии!",
+  "dialogueAudioId": "audio_tr_c1_23",
+  "dialogueLines": [
+    {
+      "speaker": "Nilüfer",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "İstanbul Kültür Festivali'ndeki söyleşimize hoş geldiniz, sevgili konuklar. Bugün çağdaş Türk denemesi ile kültür araştırmaları metinlerinin nasıl katmanlı bir okuma biçimi gerektirdiğini konuşacağız. Cem Bey, bir denemeci olarak sorayım: Deneme türünü akademik makaleden ya da günlük gazete yazısından ayıran temel özellik sizce nedir?",
+      "uz": "Istanbul Madaniyat festivalidagi davra suhbatimizga xush kelibsiz, aziz mehmonlar. Bugun zamonaviy turk essesi va madaniyatshunoslik matnlari qanday ko‘p qatlamli mutolaa usulini talab qilishini muhokama qilamiz. Cem bey, esseist sifatida sizdan so‘ray: esse janrini akademik maqola yoki kundalik gazeta maqolasidan ajratib turuvchi asosiy xususiyat sizningcha nima?",
+      "ru": "Добро пожаловать на нашу встречу на Стамбульском фестивале культуры, дорогие гости. Сегодня мы обсудим, какого многослойного прочтения требуют современное турецкое эссе и культурологические тексты. Джем-бей, спрошу вас как эссеиста: что, на ваш взгляд, отличает жанр эссе от академической статьи и газетной заметки?"
+    },
+    {
+      "speaker": "Cem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok teşekkür ederim, Nilüfer Hanım. Akademik makale bir savı kesin kanıtlarla ispatlamaya çalışır; oysa deneme türü, kesin hüküm vermekten ziyade okuru bir sorgulama yolculuğuna davet eder. Denemeci kendi öznelliğini saklamaz; içtenlik ve sohbet havası içinde gündelik hayatın sıradan bir ayrıntısından — söz gelimi eski bir sahaf pasajından ya da sabah vapurundan — yola çıkarak derin bir anlam evreni kurar.",
+      "uz": "Katta rahmat, Nilüfer xonim. Akademik maqola bir da’voni qat’iy dalillar bilan isbotlashga urinadi; vaholanki esse janri uzil-kesil hukm chiqarishdan ko‘ra o‘quvchini tanqidiy mushohada safariga chorlaydi. Esseist o‘z subyektivligini yashirmaydi; samimiylik va suhbat ohangi ichida kundalik hayotning oddiy bir tafsilotidan — masalan, eski bukinist rastasidan yoki tonggi paromdan — yo‘lga chiqib, teran ma’no olamini quradi.",
+      "ru": "Большое спасибо, Нилюфер-ханым. Академическая статья стремится строго доказать тезис, тогда как эссе вместо вынесения окончательного вердикта приглашает читателя в путь размышления. Эссеист не скрывает субъективности: в доверительной беседной интонации он отталкивается от простой детали повседневности — старого букинистического пассажа или утреннего парома — и выстраивает глубокий смысловой универсум."
+    },
+    {
+      "speaker": "İrem",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Cem Bey'in sözünü ettiği o gündelik mekânlar aslında kültürel bellek açısından birer canlı arşiv işlevi görüyor. Ahmet Hamdi Tanpınar'ın «Beş Şehir»inden bugüne Türk aydınları ve düşünürleri, kent yaşamındaki dönüşümü anlatırken yalnızca binaları değil, bir toplumun zihniyet ve beğeni değişimini okuyorlar. İşte tam bu noktada kültürel süreklilik ile kültürel kopuş arasındaki gerilim ortaya çıkıyor.",
+      "uz": "Cem bey tilga olgan o‘sha kundalik makonlar aslida madaniy xotira nuqtayi nazaridan tirik arxiv vazifasini bajaradi. Ahmet Hamdi Tanpınar ning «Besh shahar» asaridan bugungacha turk ziyolilari va mutafakkirlari shahar hayotidagi o‘zgarishni tasvirlar ekan, faqat binolarni emas, bir jamiyatning mentaliteti va estetik dididagi o‘zgarishni o‘qiydilar. Xuddi mana shu nuqtada madaniy davomiylik bilan madaniy uzilish o‘rtasidagi taranglik yuzaga chiqadi.",
+      "ru": "Упомянутые Джем-беем повседневные пространства на деле служат живыми архивами культурной памяти. Со времён «Пяти городов» Ахмета Хамди Танпынара турецкие интеллектуалы и мыслители, описывая перемены в городской жизни, прочитывают не просто архитектуру, а сдвиги менталитета и эстетического вкуса общества. Именно здесь обнажается напряжение между культурной преемственностью и культурным разрывом."
+    },
+    {
+      "speaker": "Burak",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Karşılaştırmalı edebiyat açısından bakınca Özbek okurların bu metinlerle kurduğu bağ gerçekten çok güçlü, İrem Hanım. Zira gelenek ile çağdaşlık, modernleşme ile kimlik arayışı arasındaki denge her iki kültürün de ortak meselesi. Ancak C1 düzeyinde bir okur şu ince ayrıma dikkat etmelidir: Çağdaş Türk denemesi geçmişe yalnızca kör bir nostalji ve hüzünle bakmaz; aynı zamanda güçlü bir eleştirel mesafe de kurar.",
+      "uz": "Qiyosiy adabiyotshunoslik nuqtayi nazaridan qaraganda, o‘zbek o‘quvchilarining bu matnlar bilan qurgan bog‘i chindan ham juda kuchli, İrem xonim. Zero an’ana bilan zamonaviylik, modernizatsiya bilan o‘zlikni izlash o‘rtasidagi muvozanat har ikki madaniyatning mushtarak masalasidir. Biroq C1 darajasidagi o‘quvchi mana bu nozik farqqa diqqat qilishi kerak: zamonaviy turk essesi o‘tmishga faqat ko‘r-ko‘rona nostalgiya va mahzunlik bilan qaramaydi; shu bilan birga kuchli tanqidiy masofa ham quradi.",
+      "ru": "С точки зрения сравнительного литературоведения связь узбекских читателей с этими текстами очень глубока, Ирем-ханым. Ведь баланс между традицией и современностью, модернизацией и поиском идентичности — общая тема обеих культур. Но читатель уровня C1 должен учитывать тонкий нюанс: современное турецкое эссе смотрит на прошлое не только со слепой ностальгией и меланхолией, но и выстраивает сильную критическую дистанцию."
+    },
+    {
+      "speaker": "Nilüfer",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Bu «eleştirel mesafe» kavramını biraz açalım lütfen. Zira öğrenciler bazen samimiyet ve izlenimci üslubu görünce metinde hiç kuramsal derinlik olmadığını sanabiliyorlar. Oysa satır aralarında yoğun bir metinlerarasılık ve simgesel dil işliyor, değil mi?",
+      "uz": "Ushbu «tanqidiy masofa» tushunchasini biroz ochib bering, iltimos. Zero talabalar ba’zan samimiyat va impressionistik uslubni ko‘rib, matnda hech qanday nazariy chuqurlik yo‘q deb o‘ylab qolishlari mumkin. Vaholanki satrlar orasida zich intertekstuallik va ramziy til ishlaydi, shunday emasmi?",
+      "ru": "Раскройте, пожалуйста, подробнее это понятие «критическая дистанция». Студенты порой, видя душевность и импрессионистический слог, ошибочно думают, что в тексте нет теоретической глубины, хотя между строк работает плотная интертекстуальность и символический язык, не так ли?"
+    },
+    {
+      "speaker": "İrem",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Kesinlikle, Nilüfer Hocam. Usta bir denemeci tek bir paragrafta hem bir divan şairinin dizesine gönderme yapar hem de çağdaş popüler kültürden bir imgeyle çağrışım kurar. Örneğin eski bir saat kulesi yalnızca zamanı gösteren bir nesne değildir; batılılaşma sürecindeki kültürel melezliğin ve zamana yetişme telaşının simgesel göstergesine dönüşür. Bu katmanları çözmek için sözlük anlamının ötesinde yorumlama gerekir.",
+      "uz": "Mutlaqo, Nilüfer ustoz. Mohir esseist bitta xatboshining o‘zida ham devon shoirining misrasiga ishora qiladi, ham zamonaviy ommaviy madaniyatdan olingan obraz bilan assotsiatsiya quradi. Masalan, eski soat minorasi faqat vaqtni ko‘rsatuvchi buyum emas; g‘arblashuv jarayonidagi madaniy gibridlik va vaqtga yetib olish shoshqaloqligining ramziy belgisiga aylanadi. Bu qatlamlarni yechish uchun lug‘aviy ma’nodan tashqari teran talqin lozim.",
+      "ru": "Совершенно верно, Нилюфер-ходжа. Опытный эссеист в одном абзаце может отсылать и к строке диванного поэта, и к образу современной массовой культуры. Например, старая часовая башня — не просто прибор для измерения времени, а символический знак культурной гибридности в эпоху вестернизации. Чтобы расшифровать эти пласты, требуется интерпретация глубже словарного значения."
+    },
+    {
+      "speaker": "Cem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Bir de yalnızca büyük kentlere hapsolmamak gerektiğini ekleyeyim. Son yirmi yılda Türk denemeciliği taşra ve çevre kültürü üzerine olağanüstü bir bakış derinliği geliştirdi. Taşra artık yalnızca İstanbul'dan uzak bir coğrafya olarak değil, kendi duyuş biçimi, sessizliği ve kültürel aktarım kanalları olan özgün bir mekân olarak okunuyor. Bence bu, hem estetik hem de sosyolojik açıdan büyük bir kazanım.",
+      "uz": "Yana faqat yirik shaharlar bilan cheklanib qolmaslik kerakligini qo‘shib o‘tay. So‘nggi yigirma yilda turk essechiligi viloyat (`taşra`) va periferiya madaniyati borasida favqulodda nigoh teranligini rivojlantirdi. `Taşra` endi faqat Istanbuldan uzoq jo‘g‘rofiya sifatida emas, o‘z his etish tarzi, sukunati va madaniy meros uzatish kanallariga ega betakror makon sifatida o‘qilmoqda. Menimcha, bu ham estetik, ham sotsiologik jihatdan ulkan yutuq.",
+      "ru": "Добавлю, что нельзя замыкаться только на мегаполисах. За последние двадцать лет турецкая эссеистика обрела исключительную глубину взгляда на провинцию (`taşra`) и периферийную культуру. Провинция прочитывается уже не просто как удалённая от Стамбула география, а как самобытное пространство со своим мироощущением и каналами культурной передачи."
+    },
+    {
+      "speaker": "Burak",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Taşra sözcüğünün kendisi bile çeviride dikkat gerektiriyor, Cem Bey. Özbekçedeki «dışarı» anlamını taşıyan eş kökenli sözcükle ses benzerliği yüzünden öğrenciler «taşra»yı bazen düz dış mekân sanabiliyor; hâlbuki Türk kültür çalışmalarında taşra, başkent ve metropol dışındaki tüm eyalet ve çevre kültürünü kapsayan yüklü bir kavramdır. Benzer biçimde «aydın» da parlak anlamında değil, topluma yön veren entelektüel ve münevver kişi demektir.",
+      "uz": "`Taşra` so‘zining o‘zi ham tarjimada ehtiyotkorlik talab qiladi, Cem bey. O‘zbekchadagi «tashqari» so‘zi bilan tovush o‘xshashligi tufayli talabalar `taşra` ni ba’zan oddiy tashqi joy deb o‘ylashadi; holbuki turk madaniyatshunosligida `taşra` — poytaxt va metropollardan tashqaridagi barcha viloyat va periferiya madaniyatini qamrab oluvchi serma’no tushunchadir. Xuddi shunday, `aydın` ham yorug‘ ma’nosida emas, jamiyatga yo‘nalish beruvchi ziyoli va intellektual shaxs demakdir.",
+      "ru": "Даже само слово «taşra» требует осторожности при переводе, Джем-бей. Из-за созвучия с узбекским «tashqari» студенты порой принимают его за «наружное пространство», хотя в турецкой культурологии «taşra» — ёмкое понятие провинции и периферии за пределами мегаполисов. Точно так же «aydın» означает не просто «светлый», а просвещённого интеллигента."
+    },
+    {
+      "speaker": "Nilüfer",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Peki bir deneme metnini incelerken kurgusal anlatı ile düşünsel metin arasındaki sınırı nasıl çiziyorsunuz? Zira çağdaş denemede imgelem ve edebî duyarlık neredeyse bir öykü kadar güçlü olabiliyor.",
+      "uz": "Xo‘sh, esse matnini tahlil qilayotganda badiiy to‘qima hikoya (`kurgusal anlatı`) bilan falsafiy-mushohadali matn o‘rtasidagi chegarani qanday chizasiz? Zero zamonaviy esseda badiiy tasavvur (`imgelem`) va adabiy sezgirlik deyarli hikoyadagidek kuchli bo‘lishi mumkin.",
+      "ru": "А как при анализе эссе провести границу между художественным вымыслом (`kurgusal anlatı`) и философским размышлением? Ведь в современном эссе воображение и художественная чуткость порой не уступают рассказу."
+    },
+    {
+      "speaker": "Cem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok yerinde bir soru. Öyküde yazar kurgusal karakterlerin arkasına gizlenir; denemede ise yazarın kendi özgün sesi ve dünya görüşü doğrudan sahnededir. İmgelem ve benzetmeler gerçeği süslemek için değil, okurun alışıldık kalıplarını sarsıp yeni bir farkındalık uyandırmak için kullanılır.",
+      "uz": "Juda o‘rinli savol. Hikoyada muallif badiiy to‘qima qahramonlar ortiga yashirinadi; esseda esa muallifning o‘z betakror ovozi va dunyoqarashi bevosita sahnada turadi. Badiiy tasavvur va tashbehlar voqelikni bezash uchun emas, o‘quvchining odatiy qoliplarini larzaga solib, yangi anglash uyg‘otish uchun qo‘llanadi.",
+      "ru": "Очень точный вопрос. В рассказе автор скрывается за вымышленными персонажами, а в эссе его собственный голос и мировоззрение находятся прямо на сцене. Воображение и метафоры служат не украшению, а разрушению привычных шаблонов читателя."
+    },
+    {
+      "speaker": "İrem",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Üstelik iyi bir kültür eleştirisi, popüler kültür ile yüksek sanat arasında kibirli bir duvar örmez; kolektif belleğin izlerini hem klasik bir romanda hem de bir mahalle şarkısında aynı eleştirel titizlikle arar.",
+      "uz": "Ustiga-ustak, yaxshi madaniy tanqid ommaviy madaniyat bilan yuksak san’at o‘rtasida takabbur devor tiklamaydi; jamoaviy xotira izlarini ham klassik romanda, ham bir mahalla qo‘shig‘ida bir xil tanqidiy sinchkovlik bilan izlaydi.",
+      "ru": "Более того, сильная культурная критика не возводит высокомерной стены между популярной культурой и высоким искусством: она с равной вдумчивостью ищет следы коллективной памяти и в классическом романе, и в дворовой песне."
+    },
+    {
+      "speaker": "Nilüfer",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Bu verimli söyleşi için hepinize yürekten teşekkür ediyorum. Umarım dinleyicilerimiz çağdaş Türk denemelerini okurken hem o sıcak sohbet havasını tadacak hem de metnin altındaki kültürel katmanları berrak bir eleştirel gözle çözümleyebilecektir.",
+      "uz": "Ushbu sermahsul davra suhbati uchun barchangizga chin dildan rahmat aytaman. Umid qilamanki, tinglovchilarimiz zamonaviy turk esselarini mutolaa qilar ekan, ham o‘sha iliq suhbat ohangidan zavq oladilar, ham matn ostidagi madaniy qatlamlarni tiniq tanqidiy nigoh bilan yecha oladilar.",
+      "ru": "Сердечно благодарю всех за эту плодотворную беседу. Надеюсь, наши слушатели, читая современные турецкие эссе, смогут и насладиться их живой беседной интонацией, и ясно расшифровать глубинные культурные пласты текста."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_c1_23_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Madaniyat festivalidagi davra suhbatida Cem esse janrini (`deneme türü`) akademik maqola va badiiy hikoyadan qanday ajratib ko‘rsatdi?",
+    "textRu": "Как Джем разграничил жанр эссе (`deneme türü`), академическую статью и художественный рассказ на фестивальной дискуссии?",
+    "options": [
+      "Akademik maqola bir da’voni qat’iy isbotlashga urinadi, hikoyada muallif to‘qima qahramonlar ortiga yashirinadi; esseda esa muallifning o‘z subyektiv ovozi samimiy suhbat ohangida bevosita sahnada turadi va o‘quvchini mushohada safariga chorlaydi",
+      "Esse faqat qat’iy statistik dalillarga asoslanadi va unda muallif o‘z shaxsiy nuqtayi nazarini mutlaqo yashirishi shart",
+      "Esse va hikoya o‘rtasida hech qanday farq yo‘q, chunki ikkalasida ham muallif faqat to‘qima qahramonlar tilidan gapiradi",
+      "Esse faqat yirik poytaxt arxitekturasi haqida yoziladi va viloyat (`taşra`) madaniyatini mavzu qilib olmaydi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cem 2-replikada essening akademik maqoladan farqini (qat’iy hukm o‘rniga mushohada va samimiy subyektivlik), 10-replikada esa hikoyadan farqini (hikoyada qahramon ortiga yashirinish, esseda muallif ovozining bevosita sahnada turishi) aniq izohlaydi.",
+    "explanationRu": "Во второй реплике Джем противопоставляет эссе академической статье (приглашение к размышлению и субъективность вместо строгого доказательства), а в десятой — рассказу (в эссе на сцене напрямую звучит голос самого автора).",
+    "explanations": [
+      "To‘g‘ri! Har ikki qiyos — akademik maqola bilan ham, badiiy hikoya bilan ham — Cemning fikrlariga 100% mos.",
+      "Aksincha, esseda muallif o‘z subyektivligini (`öznelliğini`) yashirmaydi.",
+      "Cem hikoyada muallif to‘qima qahramonlar ortiga yashirinishini, esseda esa bevosita o‘z ovozi bilan chiqishini aniq ajratdi.",
+      "7-replikada Cem so‘nggi yigirma yilda turk essechiligi aynan `taşra` va periferiya madaniyati borasida chuqur nigoh shakllantirganini ta’kidladi."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Türk Denemesi · C1",
+      "badgeRu": "Турецкое эссе · C1",
+      "title": "«Deneme» — sinov emas, turk tafakkurining eng nafis adabiy-falsafiy janri",
+      "titleRu": "«Deneme» — не экзамен, а тончайший литературно-философский жанр эссе",
+      "turkishText": "deneme türü · denemeci · sohbet havası · içtenlik · öznellik · özgün ses · sorgulama · eleştirel mesafe",
+      "pronunciation": "«İspatlamaya değil, okurla birlikte düşünmeye ve yerleşik kalıpları sorgulamaya çağıran tür!»",
+      "uzExplanation": "Zamonaviy turk essesi (Nurullah Ataç, Ahmet Hamdi Tanpınar, Sabahattin Eyüboğlu, Cemil Meriç, Salah Birsel an’anasi) tashqaridan yengil, samimiy suhbatdek (`sohbet havası`, `içtenlik`) ko‘rinsa-da, ostida teran falsafiy mushohada (`sorgulama`) va `eleştirel mesafe` yotadi. C1 o‘quvchi essening ham estetik ohangini, ham yashirin madaniy tezisini baravar ko‘ra olishi kerak.",
+      "ruExplanation": "Современное турецкое эссе за видимой лёгкостью и доверительной интонацией (`sohbet havası`, `içtenlik`) скрывает глубокую рефлексию (`sorgulama`) и критическую дистанцию (`eleştirel mesafe`). Читатель C1 должен считывать и эстетический тон, и скрытый культурный тезис."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Ko‘p Qatlamli Tahlil · 4 Mezon",
+      "badgeRu": "Многослойный анализ · 4 оси",
+      "title": "Madaniyatshunoslik matnini C1 darajada tahlil qilishning 4 qatlami",
+      "titleRu": "4 уровня анализа культурологического текста на уровне C1",
+      "turkishText": "1. Mekân & Bellek (kent yaşamı, taşra, kültürel bellek)  |  2. Tarihî Gerilim (süreklilik ↔ kopuş ↔ melezlik)  |  3. İmge & Gönderge (simge, çağrışım, metinlerarasılık)  |  4. Duruş (nostalji ↔ eleştirel mesafe)",
+      "pronunciation": "«Yüzeydeki gündelik nesne → alt katmandaki toplumsal zihniyet ve kültürel kod!»",
+      "uzExplanation": "1) **Makon va xotira**: kundalik makon (`sahaf`, `vapur`, `kıraathane`, `taşra`) qanday `kolektif bellek` ni tashiydi? 2) **Tarixiy taranglik**: matn `kültürel süreklilik`, `kopuş` yoki `melezlik` dan qaysi birini ko‘rsatmoqda? 3) **Obraz va havola**: qaysi `simge`, `imge` va `metinlerarasılık` qo‘llangan? 4) **Muallif pozitsiyasi**: matn shunchaki `nostalji` ga berilyaptimi yoki `eleştirel mesafe` saqlayaptimi?",
+      "ruExplanation": "1) **Пространство и память**: какую коллективную память хранит повседневное место? 2) **Историческое напряжение**: преемственность, разрыв или гибридность? 3) **Образ и интертекст**: какие символы, ассоциации и культурные отсылки работают? 4) **Позиция автора**: чистая ностальгия или критическая дистанция?"
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Madaniy Xotira Leksikasi",
+      "badgeRu": "Лексика культурной памяти",
+      "title": "An’ana, zamonaviylik va madaniy o‘zgarish atamalari",
+      "titleRu": "Термины традиции, современности и культурных сдвигов",
+      "turkishText": "kültürel bellek · kültürel aktarım · kültürel süreklilik · kültürel kopuş · kültürel melezlik · batılılaşma · modernleşme · kimlik arayışı · zihniyet",
+      "pronunciation": "[me-lez-LİK · zih-ni-YET · kül-tü-REL sü-rek-li-lik · ko-PUŞ]",
+      "uzExplanation": "`Kültürel süreklilik` — tarixiy merosning uzluksiz davom etishi; `kültürel kopuş` — keskin tarixiy uzilish; `kültürel melezlik` — an’anaviy va zamonaviy shakllarning yangi gibrid qorishmasi; `zihniyet` — jamiyatning chuqur tafakkur tarzi va mentaliteti; `batılılaşma` (g‘arblashuv) har doim ham chuqur `modernleşme` (ichki zamonaviylashuv) bilan teng emas.",
+      "ruExplanation": "`Kültürel süreklilik` — культурная преемственность; `kültürel kopuş` — разрыв; `kültürel melezlik` — культурная гибридность; `zihniyet` — менталитет; `batılılaşma` (вестернизация) в турецкой критике часто отличают от органической `modernleşme`."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Adabiy Poetika & Makon",
+      "badgeRu": "Поэтика и культурное пространство",
+      "title": "Matn ichidagi obrazlar, qatlamlar va makon sotsiologiyasi",
+      "titleRu": "Образность, многослойность текста и социология пространства",
+      "turkishText": "metinlerarasılık · gönderge · çağrışım · simge · imge · imgelem · katmanlı · anlam evreni · mekân · taşra · çevre kültürü · popüler kültür",
+      "pronunciation": "[me-KÂ:N · TAŞ-ra · me-tin-ler-a-ra-sı-LIK · im-ge-LEM · gön-der-GE]",
+      "uzExplanation": "`Metinlerarasılık` — bir matnning boshqa adabiy/tarixiy matnlar bilan yashirin muloqoti; `gönderge` — ishora qilinayotgan tashqi voqelik; `imge` — badiiy obraz, `imgelem` — ijodiy tasavvur olami; `mekân` (TDK: `â` bilan!) — madaniy ma’no yuklangan fazo; `taşra` va `çevre kültürü` — poytaxtdan tashqaridagi boy viloyat madaniyati.",
+      "ruExplanation": "`Metinlerarasılık` — интертекстуальность; `gönderge` — референт; `imge` — художественный образ, `imgelem` — воображение; `mekân` (по TDK с циркумфлексом `â`!) — культурно осмысленное пространство; `taşra` — провинция."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Janr Farqi",
+      "badgeRu": "Узбекский ↔ Турецкий · Жанровое различие",
+      "title": "«Deneme» ni faqat «test/sinov» deb emas, «adabiy esse» sifatida tanib oling!",
+      "titleRu": "Не сводите «deneme» к «пробному тесту» — в литературе это жанр эссе!",
+      "turkishText": "deneme sınavı  ≠  edebî deneme / deneme türü  |  akademik makale  |  eleştirel inceleme",
+      "pronunciation": "Esse uslubi = sohbet havası + öznellik + eleştirel mesafe (quruq buyruqboz ma’ruza emas!)",
+      "uzExplanation": "O‘zbek o‘quvchilari «deneme» so‘zini ko‘pincha abituriyentlikdagi `deneme sınavı` (sinov testi) bilan bog‘lab qo‘yishadi. Adabiyot va madaniyatshunoslikda esa `deneme` — nufuzli **esse** janridir. Yana bir muhim jihat: turkcha esse yozganda quruq targ‘ibot yoki darslik ohangidan qochib, aniq kundalik detaldan umuminsoniy mushohadaga ko‘tariladigan `sohbet havası` va `eleştirel mesafe` ni uyg‘unlashtiring.",
+      "ruExplanation": "Учащиеся часто ассоциируют «deneme» лишь с пробным тестом (`deneme sınavı`), упуская его главное литературное значение — жанр эссе. При написании эссе избегайте сухого дидактизма: сочетайте живую интонацию (`sohbet havası`) с критической дистанцией (`eleştirel mesafe`).",
+      "wrongUzbekTransfer": "Ünlü yazarın yeni denemesini çok beğendim; demek ki çok zor bir sınav hazırlamış. (❌)",
+      "naturalTurkish": "Ünlü yazarın yeni deneme kitabını çok beğendim; kent belleğini incelikli bir eleştirel mesafeyle işlemiş."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Madaniyatshunoslik!",
+      "badgeRu": "Ложные друзья · Культурология!",
+      "title": "aydın (ziyoli) ≠ oydin (yorug‘)!  taşra (viloyat/periferiya) ≠ tashqari!  kurgu (badiiy to‘qima) ≠ qurilish!",
+      "titleRu": "aydın (интеллигент) ≠ светлый; taşra (провинция) ≠ снаружи; kurgu (вымысел/монтаж) ≠ стройка!",
+      "turkishText": "Türk aydınları  |  açık / berrak  |  taşra kültürü  |  dışarı  |  kurgusal anlatı  |  inşaat / yapı",
+      "pronunciation": "[ay-DIN = ziyoli/intellektual · TAŞ-ra = viloyat/periferiya · kur-gu-SAL = badiiy to‘qima]",
+      "uzExplanation": "1) `Aydın` — o‘zbekcha «oydin (= ravshan, yorug‘)» emas, madaniyat va tafakkurda jamiyatga ta’sir ko‘rsatuvchi **ziyoli, ma’rifatparvar intellektual** (`Cumhuriyet dönemi aydınları`)! 2) `Taşra` — «tashqari» (`dışarı`) emas, poytaxt va yirik metropollardan tashqaridagi **viloyat, chekka hudud madaniyati**! 3) `Kurgu / kurgusal` — «qurilish» (`inşaat`) emas, adabiyot va kinodagi **badiiy to‘qima, syujet qurilishi** (`kurgusal evren`)!",
+      "ruExplanation": "1) `Aydın` — не просто «светлый» (`açık / aydınlık`), а интеллигент, просвещённый деятель. 2) `Taşra` — не «снаружи» (`dışarı`), а провинция и периферийная культура. 3) `Kurgu / kurgusal` — не «стройка» (`inşaat`), а художественный вымысел, выстроенный сюжет или монтаж.",
+      "wrongUzbekTransfer": "Bu oydin bir şehir ve taşrasında, yani binanın dışında yeni bir kurgu inşa ediyorlar. (❌)",
+      "naturalTurkish": "Cumhuriyet dönemi aydınları, taşra yaşamını yalnızca kurgusal öykülerde değil denemelerde de derinlemesine incelemiştir."
+    }
+  ],
+  "grammarLab": {
+    "title": "Madaniyatshunoslik atamasi zanjiri: metin → metinler → metinlerarası → metinlerarasılık → metinlerarasılığın",
+    "titleRu": "Словообразовательная цепочка термина: metin → metinler → metinlerarası → metinlerarasılık → metinlerarasılığın",
+    "root": "metin",
+    "rootMeaningUz": "matn (shuningdek sifat: matonatli)",
+    "rootMeaningRu": "текст (также прил.: стойкий)",
+    "harmonyType": "2-way + 4-way + birleşik yapı (ara+sı) + ünsüz yumuşaması (k → ğ)",
+    "chain": [
+      {
+        "suffix": "-ler",
+        "surfaceForm": "metinler",
+        "triggerVowel": "i (ince) → -ler (çoğul)",
+        "ruleNoteUz": "Ingichka «i» unlisidan so‘ng ko‘plik `-ler` qo‘shiladi (diqqat: `metni` da unli tushadi, lekin undoshli `-ler` oldida tushmaydi: `metinler`).",
+        "ruleNoteRu": "После мягкой «i» присоединяется `-ler` (беглая «i» выпадает перед гласной в `metni`, но сохраняется перед согласной в `metinler`).",
+        "meaningUz": "matnlar",
+        "meaningRu": "тексты"
+      },
+      {
+        "suffix": "+ arası",
+        "surfaceForm": "metinlerarası",
+        "triggerVowel": "ara + s + -ı (belirtisiz ad tamlaması kalıplaşması)",
+        "ruleNoteUz": "`metinler` va `arası` qo‘shilib bitta atama sifatiga aylanadi: «matnlararo» (TDK: birleşik yoziladi!).",
+        "ruleNoteRu": "Сложение `metinler` + `arası` образует единое терминологическое прилагательное «межтекстовый» (пишется слитно по TDK).",
+        "meaningUz": "matnlararo, intertekstual",
+        "meaningRu": "межтекстовый, интертекстуальный"
+      },
+      {
+        "suffix": "-lık",
+        "surfaceForm": "metinlerarasılık",
+        "triggerVowel": "ı (kalın, düz) → -lık (soyut ad yapım eki)",
+        "ruleNoteUz": "Oxirgi unli qalin «ı» bo‘lgani uchun mavhum ot yasovchi `-lık` qo‘shilib «intertekstuallik» ilmiy atamasini yaratadi.",
+        "ruleNoteRu": "По гармонии с твёрдой «ı» аффикс `-lık` образует абстрактный научный термин «интертекстуальность».",
+        "meaningUz": "intertekstuallik, matnlararo aloqadorlik",
+        "meaningRu": "интертекстуальность"
+      },
+      {
+        "suffix": "-ın (k → ğ)",
+        "surfaceForm": "metinlerarasılığın",
+        "triggerVowel": "ı (kalın, düz) + k → ğ (ünsüz yumuşaması)",
+        "ruleNoteUz": "Unli bilan boshlanuvchi qaratqich kelishigi `-ın` oldida oxirgi «k» undoshi «ğ» ga yumshaydi: «intertekstuallikning».",
+        "ruleNoteRu": "Перед гласной родительного падежа `-ın` конечная «k» озвончается в «ğ»: «интертекстуальности».",
+        "meaningUz": "intertekstuallikning",
+        "meaningRu": "интертекстуальности (род. п.)"
+      }
+    ],
+    "challengePromptUz": "Esseistning o‘tmishga ko‘r-ko‘rona sog‘inch bilan emas, xolis va tanqidiy nigoh bilan yondashishini ifodalovchi gapda qaysi tamlama to‘g‘ri?",
+    "challengePromptRu": "Какое словосочетание точно передаёт идею объективного, критического взгляда на прошлое без слепой сентиментальности?",
+    "challengeStem": "Yazar geçmişe kör bir nostaljiyle değil, bilinçli bir ___ yaklaşmaktadır.",
+    "challengeOptions": [
+      "eleştirel mesafeyle",
+      "kurgusal inşaatla",
+      "gündelik taşrayla",
+      "simgesel sınavla"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "O‘tmishga nisbatan ongli va xolis tahliliy pozitsiyani aynan `eleştirel mesafe` (`eleştirel mesafeyle yaklaşmak`) atamasi ifodalaydi.",
+    "explanationRu": "Осознанную аналитическую позицию по отношению к прошлому передаёт именно термин `eleştirel mesafe` (`eleştirel mesafeyle yaklaşmak`)."
+  },
+  "speaking": {
+    "scenario": "Adabiyot klubida zamonaviy turk essesi ustida madaniy xotira, makon va tanqidiy masofa haqida chiqish qilish",
+    "scenarioRu": "Выступление в литературном клубе с разбором культурной памяти, пространства и критической дистанции в современном турецком эссе",
+    "targetPhrase": "Bu deneme ilk bakışta geçmişe yönelik hüzünlü bir nostalji gibi okunuyor; hâlbuki metnin alt katmanında modernleşme sürecindeki kültürel melezliği sorgulayan güçlü bir eleştirel mesafe yer alıyor.",
+    "pronunciationGuide": "[bu de-ne-ME ilk ba-kış-ta geç-mi-ŞE yö-ne-lik hü-zün-lü bir nos-tal-Jİ gi-bi o-ku-NU-yor · HÂL-bu-ki met-nin alt kat-ma-nın-da mo-dern-leş-me sü-re-cin-de-ki kül-tü-rel me-lez-li-Yİ sor-gu-la-yan güç-lü bir e-leş-ti-REL me-sa:-fe yer a-LI-yor]",
+    "meaningUz": "Bu esse ilk qarashda o‘tmishga qaratilgan mahzun nostalgiyadek o‘qiladi; holbuki matnning ostki qatlamida modernizatsiya jarayonidagi madaniy gibridlikni savol ostiga oluvchi kuchli tanqidiy masofa yotadi.",
+    "meaningRu": "На первый взгляд это эссе читается как печальная ностальгия по прошлому; однако в глубинном пласте текста заложена сильная критическая дистанция, осмысляющая культурную гибридность эпохи модернизации.",
+    "roleplayPromptTr": "Okuma kulübümüzdeki bir katılımcı şöyle dedi: «Bu denemede yazar sadece eski İstanbul kahvehanelerini özleyip duruyor, günümüz toplumuna dair ciddi bir analizi yok.» Katılımcıya nezaketle yanıt verip metindeki kültürel bellek, simge ve eleştirel mesafe katmanlarını nasıl savunursunuz?",
+    "roleplayPromptUz": "Mutolaa klubimizdagi bir ishtirokchi shunday dedi: «Bu esseda muallif faqat eski Istanbul qahvaxonalarini sog‘inib o‘tiribdi, bugungi jamiyatga oid jiddiy tahlili yo‘q.» Ishtirokchiga nazokat bilan javob berib, matndagi madaniy xotira, ramz va tanqidiy masofa qatlamlarini qanday himoya qilasiz?",
+    "roleplayPromptRu": "Участник книжного клуба заявил: «В этом эссе автор лишь тоскует по старым стамбульским кофейням и не даёт серьёзного анализа современного общества». Вежливо возразите, раскрыв пласты культурной памяти, символики и критической дистанции.",
+    "modelReplies": [
+      "İlk okunuşta öyle hissetmeniz çok doğal. Çünkü yazar sohbet havasını ve hüzün tonunu bilinçli biçimde öne çıkarıyor. Ne var ki dikkatle baktığımızda eski kahvehaneler burada yalnızca nostaljik bir dekor değil, kamusal sohbet kültürünün ve kültürel sürekliliğin simgesidir. Yazar, günümüzün hızlı kent yaşamıyla bu mekânı karşılaştırarak derin bir eleştirel mesafe kuruyor.",
+      "Gözleminiz önemli bir noktaya değiniyor; ancak ben bu metni salt bir geçmişe özlem yazısı olarak görmüyorum. Dikkat ederseniz yazar eski mekânları kusursuzlaştırmıyor, aksine gelenek ile çağdaşlık arasındaki gerilimi ve kültürel melezliği ince bir metinlerarasılıkla sorguluyor. İşte deneme türünün gücü de tam bu katmanlı anlam evreninden geliyor."
+    ],
+    "tipsUz": [
+      "Adabiy-madaniy muhokamada suhbatdosh fikrini keskin inkor qilmay, «İlk okunuşta öyle hissetmeniz çok doğal; ne var ki...» yoki «Gözleminiz önemli bir noktaya değiniyor; ancak...» kabi C1 yumshatish qoliplaridan foydalaning.",
+      "«Mekân» so‘zidagi cho‘ziq «â» ([me-KÂ:N]) hamda «kültürel melezlik», «metinlerarasılık» atamalarining ravon bo‘g‘in ritmini aniq talaffuz qiling."
+    ],
+    "tipsRu": [
+      "В литературной полемике смягчайте возражение формулами «İlk okunuşta öyle hissetmeniz çok doğal; ne var ki...» или «Gözleminiz önemli bir noktaya değiniyor; ancak...».",
+      "Чётко произносите долгое «â» в слове «mekân» [ме-КЯ:Н] и плавно артикулируйте сложные термины `metinlerarasılık`, `kültürel melezlik`."
+    ]
+  },
+  "reading": {
+    "title": "Kentin Gündelik Belleğinde İki Zaman: Çağdaş Türk Denemesinde Mekân, Hüzün ve Kültürel Süreklilik",
+    "titleRu": "Два времени в повседневной памяти города: пространство, печаль и культурная преемственность в современном турецком эссе",
+    "passageTr": "Çağdaş Türk edebiyatında deneme türü, dışarıdan bakıldığında yumuşak bir sohbet havası ve kişisel bir içtenlik taşısa da aslında bir toplumun zihniyet tarihini en hassas biçimde kayda geçiren düşünsel aynalardan biridir. Akademik incelemelerin çoğu kez soğuk kavram şemaları içinde dondurduğu kültürel dönüşümleri, usta bir denemeci gündelik hayatın en sıradan ayrıntıları üzerinden yeniden canlandırır. Ahmet Hamdi Tanpınar'ın klasikleşen şehir yazılarından Sabahattin Eyüboğlu'nun Anadolu kültürünü kucaklayan metinlerine, Cemil Meriç'in yoğun felsefi sorgulamalarından günümüz denemecilerinin kent ve taşra gözlemlerine uzanan bu gelenek, okuru hazır cevaplara değil katmanlı bir okuma biçimine davet eder.\n\nBu geleneğin merkezinde duran temel kavramlardan biri kültürel bellektir. Modernleşme ve batılılaşma süreçlerinin hızlandığı dönemlerde yalnızca mimari dokular değil, insanların zamana, sese ve estetik beğeniye dair duyuş biçimleri de köklü bir sarsıntı geçirir. Çağdaş Türk denemesinde eski bir vapur iskelesi, kapanmakta olan bir sahaf pasajı ya da taşradaki sessiz bir istasyon binası sıradan birer coğrafi gönderge değildir; her biri kolektif belleğin katmanlarını barındıran simgesel birer mekândır. Bu mekânlar üzerinden yazar, kültürel süreklilik ile kültürel kopuş arasındaki ince çatlağı görünür kılar. Ancak nitelikli bir denemeciyi yüzeysel bir nostalji yazarından ayıran en belirgin özellik, geçmişe özlem duyarken bile eleştirel mesafeyi elden bırakmamasıdır. Zira geçmişi kusursuz bir altın çağ gibi yüceltmek düşünceyi uyuşturur; hâlbuki gerçek bir aydın, geleneği de çağdaşlığı da aynı cesur sorgulamadan geçirir.\n\nÇağdaş kültür eleştirisinin son on yıllarda keşfettiği bir diğer verimli alan, kültürel melezlik ile taşra-merkez ilişkisidir. Uzun süre yalnızca büyük kentlerin — özellikle İstanbul'un — hüzün estetiği üzerinden kurgulanan anlam evreni, günümüzde taşra ve çevre kültürünün özgün seslerini de içine alacak biçimde genişlemiştir. Popüler kültürün hızla yayıldığı dijital çağda taşra artık unutulmuş, durağan bir kenar bölge olarak değil; geleneksel kültürel aktarım ile küresel çağdaşlığın çarpıştığı dinamik bir kimlik arayışı sahnesi olarak yorumlanmaktadır. Bu dönüşüm, edebî öznelliği dar bir kişisel günlüğün sınırlarından kurtarıp geniş bir toplumsal bakış derinliğine ulaştırır.\n\nBiçem açısından bakıldığında, çağdaş Türk denemesinin gücü izlenimci duyarlık ile bilinçli metinlerarasılık arasındaki dengeden doğar. Yazar tek bir paragrafta hem klasik edebiyatın eski bir imgesini çağrıştırabilir hem de gündelik kent yaşamından çarpıcı bir gözlemle kurgusal anlatılara yaklaşan bir imgelem kurabilir. Özellikle deneyimli düşünürler ve kültür tarihçileri, yüksek edebî beğeni ile gündelik popüler kültür imgelerini yan yana getirerek yerleşik hiyerarşileri sarsar; böylece sıradan bir mahalle kahvehanesi ya da unutulmuş bir plak kaydı, bütün bir dönemin dünya görüşünü açığa vuran zengin bir yorumlama alanına dönüşür. Bu metinlerde kişisel samimiyet hiçbir zaman gevşek bir sohbetçiliğe savrulmaz; aksine her benzetme, her tarihî gönderme ve her suskunluk, okurun zihninde yeni sorular uyandırmak üzere titizlikle dokunur.\n\nOkur için buradaki asıl sınav, metnin sıcak samimiyetine kapılıp satır aralarındaki ironiyi, tarihsel göndermeleri ve dünya görüşü çatışmalarını gözden kaçırmamaktır. Yüzeydeki akıcı anlatı çoğu kez derin bir kültürel gerilimi örter; oysaki dikkatli bir çözümleme, yazarın hangi geleneksel değerleri sahiplendiğini ve hangilerine eleştirel bir şerh düştüğünü berrak biçimde ortaya çıkarır. C1 düzeyinde bir okuma pratiği, denemeyi hem estetik haz veren bir söz sanatı hem de bir toplumun belleğini, kırılmalarını ve sürekliliğini çözümleyen çok katmanlı bir kültür belgesi olarak kavrayabildiği ölçüde olgunlaşır.",
+    "question": {
+      "id": "q_tr_c1_23_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Maqolaning ikkinchi xatboshisiga ko‘ra, yuqori saviyali esseistni yuzaki nostalgiya muallifidan ajratib turuvchi eng muhim mezon nima?",
+      "textRu": "Каков, согласно второму абзацу статьи, главный критерий, отличающий сильного эссеиста от автора поверхностной ностальгии?",
+      "options": [
+        "O‘tmishga sog‘inch his qilgan holda ham tanqidiy masofani (`eleştirel mesafe`) yo‘qotmasligi; o‘tmishni nuqsonsiz oltin davr deb ko‘klarga ko‘tarmay, an’anani ham, zamonaviylikni ham jasur tanqidiy mushohadadan o‘tkazishi",
+        "Tarixiy makon va eski bino obrazlaridan butunlay voz kechib, faqat statistik jadvallar bilan cheklanishi",
+        "O‘tmishdagi barcha an’analarni mutlaqo bekorga chiqarib, faqat g‘arblashuvni shartsiz yoqlashi",
+        "Hech qachon shaxsiy his-tuyg‘u va badiiy ramzlardan foydalanmay, faqat qonunchilik uslubida yozishi"
+      ],
+      "correctIndex": 0,
+      "explanation": "2-xatboshida «nitelikli bir denemeciyi yüzeysel bir nostalji yazarından ayıran en belirgin özellik, geçmişe özlem duyarken bile eleştirel mesafeyi elden bırakmamasıdır... gerçek bir aydın, geleneği de çağdaşlığı da aynı cesur sorgulamadan geçirir» deb ochiq ko‘rsatilgan.",
+      "explanationRu": "Во втором абзаце прямо сказано: качественного эссеиста отличает сохранение критической дистанции даже при тоске по прошлому и смелое осмысление как традиции, так и современности.",
+      "explanations": [
+        "To‘g‘ri! `eleştirel mesafe` va ham an’anani, ham zamonaviylikni tanqidiy mushohadadan o‘tkazish aynan shu farqni belgilaydi.",
+        "Matnda eski iskalalar, bukinist rastalari va stansiya binolari jamoaviy xotiraning ramziy makonlari sifatida muhim o‘rin tutishi aytilgan.",
+        "Muallif bir tomonlama g‘arblashuvni ham, ko‘r-ko‘rona o‘tmishparastlikni ham rad etadi.",
+        "Esse janri aksincha `içtenlik`, `duyarlık` va `simge` lardan faol foydalanadi."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_c1_23_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Uchinchi xatboshida zamonaviy turk madaniy tanqidida `taşra` (viloyat/periferiya) talqini so‘nggi o‘n yilliklarda qanday o‘zgargani qayd etilgan?",
+        "textRu": "Как, согласно третьему абзацу, изменилась интерпретация провинции (`taşra`) в современной турецкой культурной критике за последние десятилетия?",
+        "options": [
+          "`Taşra` endi unutilgan, turg‘un chekka hudud emas, balki an’anaviy madaniy meros uzatish bilan global zamonaviylik to‘qnashadigan dinamik o‘zlikni izlash sahnasi sifatida talqin qilinmoqda",
+          "`Taşra` zamonaviy turk esselaridan butunlay yo‘qolib, o‘rnini faqat Istanbul mahzunligi egallagan",
+          "`Taşra` raqamli davrda ommaviy madaniyat ta’siridan mutlaqo xoli bo‘lgan izolyatsiyalangan orol sifatida tasvirlanmoqda",
+          "`Taşra` mavzusi esse janrini tor shaxsiy kundalik darajasiga tushirib qo‘ygan"
+        ],
+        "correctIndex": 0,
+        "explanation": "3-xatboshida `taşra` endi turg‘un chekka hudud emas, «geleneksel kültürel aktarım ile küresel çağdaşlığın çarpıştığı dinamik bir kimlik arayışı sahnesi» sifatida talqin etilayotgani ta’kidlangan.",
+        "explanationRu": "В третьем абзаце отмечено, что провинция (`taşra`) сегодня осмысляется не как застывшая окраина, а как динамичная сцена поиска идентичности, где сталкиваются традиция и глобальная современность.",
+        "explanations": [
+          "To‘g‘ri! Uchinchi xatboshining markaziy tezisi aniq ifodalangan.",
+          "Aksincha, matnda esse olami faqat Istanbul bilan cheklanmay, `taşra` va `çevre kültürü` ni ham qamrab kengaygani yozilgan.",
+          "Raqamli davrda ommaviy madaniyat tez tarqalib, aynan an’ana bilan to‘qnashuv hosil qilishi ko‘rsatilgan.",
+          "Aksincha, bu burilish adabiy subyektivlikni tor shaxsiy kundalik chegarasidan olib chiqib, keng ijtimoiy nigoh teranligiga ko‘targan."
+        ]
+      },
+      {
+        "id": "q_tr_c1_23_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Beshinchi xatboshiga ko‘ra, zamonaviy turk esselarini mutolaa qilayotgan C1 o‘quvchi uchun asosiy sinov nima?",
+        "textRu": "В чём, согласно пятому абзацу, заключается главное испытание для читателя уровня C1 при чтении современного турецкого эссе?",
+        "options": [
+          "Matnning iliq samimiyatiga aldanib qolmay, satrlar orasidagi kinoya, tarixiy havolalar (`gönderge`) va dunyoqarash to‘qnashuvlarini ilg‘ay olish hamda esseni ko‘p qatlamli madaniyat hujjati sifatida anglash",
+          "Essedagi barcha badiiy obraz va assotsiatsiyalarni olib tashlab, matnni qisqa statistik xulosaga aylantirish",
+          "Muallifning har bir fikriga tanqidiy tekshiruvsiz to‘liq qo‘shilish",
+          "Faqat klassik devon adabiyotini o‘qib, kundalik shahar hayotiga oid kuzatuvlarni e’tiborsiz qoldirish"
+        ],
+        "correctIndex": 0,
+        "explanation": "5-xatboshida «Okur için buradaki asıl sınav, metnin sıcak samimiyetine kapılıp satır aralarındaki ironiyi, tarihsel göndermeleri ve dünya görüşü çatışmalarını gözden kaçırmamaktır» deyilgan.",
+        "explanationRu": "В пятом абзаце указано: главное испытание — не поддаться обманчивой простоте задушевного тона и уловить иронию, исторические отсылки и столкновение мировоззрений между строк.",
+        "explanations": [
+          "To‘g‘ri! Samimiy sirt ostidagi kinoya, tarixiy havolalar va madaniy qatlamlarni yechish C1 mutolaasining o‘zagi.",
+          "Matn aksincha badiiy obraz (`imge`) va estetik zavqni madaniy tahlil bilan birga anglashni talab qiladi.",
+          "C1 mutolaasi passiv rozilik emas, faol tanqidiy talqin (`yorumlama`) talab qiladi.",
+          "Zamonaviy esse klassik obrazlar bilan kundalik shahar kuzatuvlarini uyg‘unlashtiradi."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_c1_23_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "hard",
+      "text": "Bir adabiy yoki madaniyatshunoslik matnining boshqa tarixiy-adabiy matnlar bilan yashirin muloqot va ishoralar tizimi («intertekstuallik») turk tilida qanday yagona qo‘shma atama bilan ataladi?",
+      "textRu": "Каким единым сложным термином в турецком литературоведении обозначается «интертекстуальность» (диалог и система отсылок между текстами)?",
+      "blankTemplate": "Yazarın tek bir paragrafta hem klasik bir dizeye hem de modern bir romana gönderme yapması, metindeki yoğun ___ dokusunu gösterir.",
+      "acceptedAnswers": [
+        "metinlerarasılık",
+        "Metinlerarasılık"
+      ],
+      "explanation": "Turk adabiyotshunosligi va madaniyatshunosligida «intertekstuallik» TDK qoidasiga ko‘ra qo‘shib yoziladigan yagona atama bilan beriladi: `metinlerarasılık`.",
+      "explanationRu": "В турецком литературоведении термин «интертекстуальность» пишется слитно по нормам TDK: `metinlerarasılık`.",
+      "wrongFeedback": "«metinler + arası + -lık» tarkibidan yasalgan va qo‘shib yoziladigan aniq ilmiy atamani yozing: metinlerarasılık.",
+      "wrongFeedbackRu": "Впишите слитный научный термин от «metinler + arası + -lık»: metinlerarasılık."
+    },
+    "freePrompt": {
+      "id": "q_tr_c1_23_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 200,
+      "text": "«Bir Mekânın Belleği: Gündelik Hayatta Gelenek ve Çağdaşlık» mavzusida kamida 200 so‘zlik C1 darajadagi zamonaviy turkcha esse (`deneme`) yozing. Essengizda: 1) shahringizdagi yoki viloyatingizdagi (`kent yaşamı` / `taşra`) aniq bir kundalik makondan (masalan, eski bozor, choyxona, kitob rastasi, ko‘prik yoki bekat) yo‘lga chiqing; 2) `kültürel bellek`, `kültürel süreklilik`, `kültürel melezlik`, `nostalji` va `eleştirel mesafe` tushunchalarini tabiiy suhbat ohangida (`sohbet havası`) uyg‘unlashtiring; 3) TDK imlosiga (`mekân`, `hâlâ`, `hâlbuki`, `tarihî`, `edebî`, nuqtali vergul) qat’iy amal qiling.",
+      "textRu": "Напишите современное турецкое эссе (`deneme`) объёмом не менее 200 слов на тему «Bir Mekânın Belleği: Gündelik Hayatta Gelenek ve Çağdaşlık». Оттолкнитесь от конкретного повседневного места в городе или провинции, органично свяжите `kültürel bellek`, `kültürel süreklilik`, `kültürel melezlik`, `nostalji` и `eleştirel mesafe` в живой беседной интонации и соблюдайте орфографию TDK.",
+      "contextSnippet": "Esse oqimi: 1) Kundalik aniq makon obrazi va `çağrışım` → 2) `kültürel bellek` hamda `süreklilik` / `melezlik` tahlili → 3) `nostalji` dan `eleştirel mesafe` ga ko‘tariluvchi xulosa.",
+      "sampleResponse": "Her kentin sessiz ama ısrarlı bir belleği vardır; yeter ki acele adımlarımızı biraz yavaşlatıp gündelik hayatın kıyısında kalmış mekânlara kulak verelim. Benim için bu belleğin en berrak aynası, taşra ile büyük kent kültürünün iç içe geçtiği eski sahaf çarşısıdır. Sabahın erken saatlerinde raflara dizilen sararmış ciltlerin kokusu, dışarıdaki hızlı tramvay uğultusuna karışır; tam da o eşikte gelenek ile çağdaşlık yan yana nefes alır. Her ziyaret, insanda hem kişisel bir çağrışım zinciri hem de farklı dönemlerin seslerini duyuran bir sohbet havası uyandırır.\n\nİlk bakışta böyle bir mekân okura yalnızca romantik bir geçmişe özlem ve ince bir hüzün fısıldıyor gibidir. Hâlbuki dikkatli bir gözle bakıldığında bu pasaj, kuru bir nostalji müzesi değil, canlı bir kültürel süreklilik ve kültürel melezlik laboratuvarıdır. Aynı tezgâhta yüzyıllık bir divan şerhinin hemen yanında çağdaş kent sosyolojisi üzerine yeni yayımlanmış bir deneme durur; genç bir öğrenci dijital ekranında aradığı bir göndermeyi buradaki eski bir ansiklopedinin dipnotunda doğrular. Böylece kültürel aktarım keskin bir kopuşa yenilmeden yeni biçimler üretir ve farklı kuşakların estetik beğenisi aynı çatı altında diyalog kurar.\n\nElbette eski mekânları yüceltirken eleştirel mesafeyi yitirmemek gerekir. Geçmişin her alışkanlığını kusursuz saymak, bugünün yaratıcı imgelemini daraltır; oysaki asıl mesele kolektif belleği dondurmadan geleceğe taşıyabilmektir. Tarihî bir çarşının ya da mahalle kıraathanesinin gerçek değeri, sadece eski zamanları hatırlatmasında değil, bize bugün kim olduğumuzu, hangi edebî duyarlıkla yaşadığımızı ve hangi zihniyetle yarını kurduğumuzu yeniden sordurmasındadır.",
+      "rubricCriteria": [
+        {
+          "id": "c1_23_w_c1",
+          "labelUz": "Kamida 200 ta turkcha so‘z hamda quruq ma’ruza emas, chinakam zamonaviy esse (`deneme`) ohangi (`sohbet havası`, `içtenlik`)",
+          "labelRu": "Минимум 200 турецких слов и подлинная эссеистическая интонация (`sohbet havası`, `içtenlik`) вместо сухого доклада"
+        },
+        {
+          "id": "c1_23_w_c2",
+          "labelUz": "Aniq kundalik makon obrazidan `kültürel bellek`, `kültürel süreklilik` va `kültürel melezlik` tahliliga ko‘tarilgan",
+          "labelRu": "От конкретного повседневного места выполнен переход к анализу `kültürel bellek`, `kültürel süreklilik` и `kültürel melezlik`"
+        },
+        {
+          "id": "c1_23_w_c3",
+          "labelUz": "Yuzaki `nostalji` bilan ongli `eleştirel mesafe` o‘rtasidagi muvozanat aniq ifodalangan",
+          "labelRu": "Ясно выражен баланс между поверхностной ностальгией и осознанной критической дистанцией (`eleştirel mesafe`)"
+        },
+        {
+          "id": "c1_23_w_c4",
+          "labelUz": "TDK imlosi (`mekân`, `hâlbuki`, `tarihî`, `oysaki`, nuqtali vergul) va badiiy obrazlilik xatosiz qo‘llangan",
+          "labelRu": "Безошибочно соблюдены нормы TDK (`mekân`, `hâlbuki`, `tarihî`, `oysaki`, точка с запятой) и образная выразительность"
+        }
+      ],
+      "explanation": "Namunaviy esse 220 dan ortiq so‘zdan iborat bo‘lib, eski bukinist bozori makonidan madaniy xotira, madaniy gibridlik va tanqidiy masofa mushohadasiga tabiiy ko‘tarilgan.",
+      "explanationRu": "Образец эссе объёмом свыше 220 слов естественно восходит от образа старого букинистического пассажа к размышлению о культурной памяти, гибридности и критической дистанции."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_c1_23_trap",
+      "skillDomain": "reading",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek talaba turk madaniyatshunoslik matnidagi `deneme`, `aydın`, `taşra` va `kurgusal` so‘zlarini noto‘g‘ri tushunib, «Yozuvchining yangi essesi viloyat madaniyati va ziyolilarning dunyoqarashini badiiy to‘qimasiz tahlil qiladi» gapini xato tuzdi. To‘g‘ri turkcha jumlani tanlang:",
+      "textRu": "Ученик перепутал значения `deneme`, `aydın`, `taşra` и `kurgusal` при передаче смысла «Новое эссе писателя анализирует провинциальную культуру и мировоззрение интеллигенции без художественного вымысла». Выберите верный турецкий вариант:",
+      "sentenceWithError": "Yazarın yeni sınavı dışarı kültürünü ve aydınlık kişilerin dünya görüşünü inşaat anlatısına başvurmadan çözümlüyor.",
+      "options": [
+        "Yazarın yeni denemesi, taşra kültürünü ve aydınların dünya görüşünü kurgusal anlatıya başvurmadan çözümlüyor.",
+        "Yazarın yeni sınavı, taşra kültürünü ve aydınlıkların dünya görüşünü kurgusal inşaata başvurmadan çözümlüyor.",
+        "Yazarın yeni denemesi, dışarı kültürünü ve parlak kişilerin dünya görüşünü kurgu yapısına başvurmadan çözümlüyor.",
+        "Yazarın yeni fıkrası, dışarıdaki kültürü ve oydin kişilerin zihniyetini inşaat anlatısına başvurmadan çözümlüyor."
+      ],
+      "correctIndex": 0,
+      "explanation": "Esse = `deneme`, viloyat/periferiya madaniyati = `taşra kültürü`, ziyolilar = `aydınlar`, badiiy to‘qima hikoya = `kurgusal anlatı`.",
+      "explanationRu": "Эссе — `deneme`, провинциальная культура — `taşra kültürü`, интеллигенция — `aydınlar`, художественный вымысел — `kurgusal anlatı`.",
+      "explanations": [
+        "To‘g‘ri! Barcha to‘rtta madaniyatshunoslik atamasi benuqson va aniq qo‘llangan.",
+        "`sınav` (imtihon), `aydınlık` (yorug‘lik) va `inşaat` (qurilish) yalancı eş değer xatolaridir.",
+        "`dışarı` (tashqari) va `parlak kişiler` (yorqin odamlar) madaniy terminologiyaga mos emas.",
+        "`oydin` o‘zbekcha so‘z, `inşaat` esa badiiy to‘qima emas."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_c1_23_001",
+      "lemma": "deneme türü",
+      "pos": "tamlama",
+      "uz": "esse janri, erkin badiiy-falsafiy mushohada janri",
+      "ru": "жанр эссе",
+      "exampleTr": "Cumhuriyet dönemi Türk edebiyatında deneme türü bireysel gözlem ile düşünsel derinliği bir araya getirmiştir.",
+      "exampleUz": "Respublika davri turk adabiyotida esse janri shaxsiy kuzatuv bilan tafakkur teranligini birlashtirgan.",
+      "exampleRu": "В турецкой литературе республиканского периода жанр эссе объединил личное наблюдение с глубиной мысли.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_002",
+      "lemma": "denemeci",
+      "pos": "isim",
+      "uz": "esseist, esse muallifi",
+      "ru": "эссеист",
+      "exampleTr": "Usta bir denemeci kesin yargılar dayatmak yerine okuru birlikte düşünmeye davet eder.",
+      "exampleUz": "Mohir esseist qat’iy hukmlar o‘tkazish o‘rniga o‘quvchini birgalikda fikrlashga chorlaydi.",
+      "exampleRu": "Опытный эссеист не навязывает категоричных суждений, а приглашает читателя поразмышлять вместе.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_003",
+      "lemma": "kültürel bellek",
+      "pos": "tamlama",
+      "uz": "madaniy xotira",
+      "ru": "культурная память",
+      "exampleTr": "Tarihî kahvehaneler ve sahaflar kentin kültürel belleğini kuşaktan kuşağa taşıyan canlı mekânlardır.",
+      "exampleUz": "Tarixiy qahvaxonalar va bukinist do‘konlari shaharning madaniy xotirasini avloddan avlodga eltuvchi jonli makonlardir.",
+      "exampleRu": "Исторические кофейни и букинистические лавки — живые пространства, передающие культурную память города из поколения в поколение.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_004",
+      "lemma": "kolektif bellek",
+      "pos": "tamlama",
+      "uz": "jamoaviy xotira",
+      "ru": "коллективная память",
+      "exampleTr": "Deneme yazarı kişisel anılarından yola çıkarak toplumun kolektif belleğindeki kırılmaları inceliyor.",
+      "exampleUz": "Esse muallifi shaxsiy xotiralaridan kelib chiqib, jamiyatning jamoaviy xotirasidagi burilishlarni tahlil qiladi.",
+      "exampleRu": "Отталкиваясь от личных воспоминаний, автор эссе исследует переломные точки в коллективной памяти общества.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_005",
+      "lemma": "gündelik hayat",
+      "pos": "tamlama",
+      "uz": "kundalik hayot, maishiy turmush",
+      "ru": "повседневная жизнь",
+      "exampleTr": "Kültür araştırmaları yalnızca büyük sanat eserlerini değil gündelik hayat pratiklerini de merkeze alır.",
+      "exampleUz": "Madaniyatshunoslik nafaqat yirik san’at asarlarini, balki kundalik hayot amaliyotlarini ham markazga qo‘yadi.",
+      "exampleRu": "Культурные исследования ставят в центр внимания не только великие произведения искусства, но и практики повседневной жизни.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_006",
+      "lemma": "entelektüel",
+      "pos": "sıfat",
+      "uz": "intellektual, ziyoli, tafakkurga oid",
+      "ru": "интеллектуальный",
+      "exampleTr": "Yazarın geniş entelektüel birikimi metindeki tarihî göndermelerin doğallığından hemen anlaşılıyor.",
+      "exampleUz": "Muallifning keng intellektual salohiyati matndagi tarixiy ishoralarning tabiiyligidan darhol seziladi.",
+      "exampleRu": "Широкий интеллектуальный кругозор автора сразу чувствуется по естественности исторических отсылок в тексте.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_007",
+      "lemma": "aydın",
+      "pos": "isim",
+      "uz": "ziyoli, ma’rifatparvar shaxs",
+      "ru": "интеллигент, просвещённый деятель",
+      "exampleTr": "Yirminci yüzyıl Türk edebiyatında aydın ile halk arasındaki gerilim sıkça işlenen bir izlektir.",
+      "exampleUz": "Yigirmanchi asr turk adabiyotida ziyoli va xalq o‘rtasidagi ziddiyat tez-tez yoritiladigan mavzudir.",
+      "exampleRu": "В турецкой литературе двадцатого века напряжение между интеллигенцией и народом является часто разрабатываемой темой.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_008",
+      "lemma": "düşünür",
+      "pos": "isim",
+      "uz": "mutafakkir, faylasuf-yozuvchi",
+      "ru": "мыслитель",
+      "exampleTr": "Çağdaş düşünürler hız kültürünün insanın zaman algısını kökten dönüştürdüğünü savunmaktadır.",
+      "exampleUz": "Zamonaviy mutafakkirlar tezlik madaniyati insonning vaqt idrokini tubdan o‘zgartirayotganini ta’kidlaydilar.",
+      "exampleRu": "Современные мыслители утверждают, что культура спешки коренным образом меняет человеческое восприятие времени.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_009",
+      "lemma": "estetik",
+      "pos": "sıfat",
+      "uz": "estetik, go‘zallik va didga oid",
+      "ru": "эстетический",
+      "exampleTr": "Makale kent mimarisindeki hızlı dönüşümün estetik ölçütleri nasıl aşındırdığını ele alıyor.",
+      "exampleUz": "Maqola shahar me’morchiligidagi tezkor o‘zgarish estetik mezonlarni qay tarzda yemirayotganini tahlil qiladi.",
+      "exampleRu": "Статья рассматривает, как быстрая трансформация городской архитектуры размывает эстетические критерии.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_010",
+      "lemma": "beğeni",
+      "pos": "isim",
+      "uz": "did, estetik zavq",
+      "ru": "вкус, эстетическое предпочтение",
+      "exampleTr": "Toplumsal beğeni kalıpları dönemin ekonomik koşulları ve medya alışkanlıklarıyla birlikte evrilir.",
+      "exampleUz": "Ijtimoiy did andozalari davrning iqtisodiy sharoitlari va media odatlari bilan birga o‘zgarib boradi.",
+      "exampleRu": "Общественные стандарты вкуса эволюционируют вместе с экономическими условиями эпохи и медиапривычками.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_011",
+      "lemma": "zihniyet",
+      "pos": "isim",
+      "uz": "mentalitet, tafakkur tarzi",
+      "ru": "менталитет, склад ума",
+      "exampleTr": "Bir dönemin zihniyet dünyasını kavramak için yalnızca resmî tarihe değil edebî metinlere de bakmak gerekir.",
+      "exampleUz": "Bir davrning tafakkur olamini anglash uchun faqat rasmiy tarixga emas, badiiy matnlarga ham qarash lozim.",
+      "exampleRu": "Чтобы понять менталитет эпохи, нужно обращаться не только к официальной истории, но и к литературным текстам.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_012",
+      "lemma": "dünya görüşü",
+      "pos": "tamlama",
+      "uz": "dunyoqarash",
+      "ru": "мировоззрение",
+      "exampleTr": "Yazarın seçtiği metaforlar satır aralarında onun dünya görüşünü belirgin biçimde yansıtır.",
+      "exampleUz": "Muallif tanlagan metaforalar satrlar orasida uning dunyoqarashini yaqqol aks ettiradi.",
+      "exampleRu": "Выбранные автором метафоры между строк отчётливо отражают его мировоззрение.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_013",
+      "lemma": "bakış derinliği",
+      "pos": "tamlama",
+      "uz": "nigoh teranligi, tahlil chuqurligi",
+      "ru": "глубина взгляда, проницательность",
+      "exampleTr": "Tanpınar'ın şehir yazıları sıradan gezi notlarını aşan benzersiz bir bakış derinliğine sahiptir.",
+      "exampleUz": "Tanpinarning shahar haqidagi bitiklari oddiy sayohat qaydlaridan oshib tushadigan betakror nigoh teranligiga ega.",
+      "exampleRu": "Городские очерки Танпынара обладают уникальной глубиной взгляда, выходящей далеко за рамки обычных путевых заметок.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_014",
+      "lemma": "duyarlık",
+      "pos": "isim",
+      "uz": "nozik his-tuyg‘u, estetik sezgirlik",
+      "ru": "тонкое чутьё, художественная восприимчивость",
+      "exampleTr": "Metin modern insanın kalabalık içinde büyüyen yalnızlığına incelikli bir duyarlıkla yaklaşıyor.",
+      "exampleUz": "Matn zamonaviy insonning olomon ichida kattalashib borayotgan yolg‘izligiga nozik sezgirlik bilan yondashadi.",
+      "exampleRu": "Текст с тонкой художественной восприимчивостью подходит к теме одиночества современного человека в толпе.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_015",
+      "lemma": "duyuş",
+      "pos": "isim",
+      "uz": "his etish tarzi, badiiy idrok",
+      "ru": "мироощущение, способ чувствования",
+      "exampleTr": "Her kuşağın kenti algılama ve anlatma biçimi kendine özgü bir duyuş taşır.",
+      "exampleUz": "Har bir avlodning shaharni idrok etish va tasvirlash usuli o‘ziga xos hissiy idrokka ega.",
+      "exampleRu": "У каждого поколения свой способ воспринимать и описывать город, несущий особое мироощущение.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_016",
+      "lemma": "hüzün",
+      "pos": "isim",
+      "uz": "mahzunlik, nafis qayg‘u",
+      "ru": "светлая печаль, меланхолия",
+      "exampleTr": "Orhan Pamuk'un İstanbul anlatısında hüzün kişisel bir duygudan çok ortak bir kent hâli olarak betimlenir.",
+      "exampleUz": "O‘rxon Pamukning Istanbul tasvirida mahzunlik shaxsiy tuyg‘udan ko‘ra umumiy shahar ruhiyati sifatida gavdalanadi.",
+      "exampleRu": "В описании Стамбула у Орхана Памука печаль изображается не столько как личное чувство, сколько как общее состояние города.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_017",
+      "lemma": "nostalji",
+      "pos": "isim",
+      "uz": "nostalgiya, o‘tmishni qo‘msash",
+      "ru": "ностальгия",
+      "exampleTr": "Kültür eleştirmenleri yapay nostaljinin bugünün sorunlarını perdelemek için kullanıldığına dikkat çekiyor.",
+      "exampleUz": "Madaniyat tanqidchilari sun’iy nostalgiya bugungi muammolarni pardalash uchun qo‘llanayotganiga e’tibor qaratadilar.",
+      "exampleRu": "Культурные критики обращают внимание на то, что искусственная ностальгия используется для маскировки проблем настоящего.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_018",
+      "lemma": "geçmişe özlem",
+      "pos": "tamlama",
+      "uz": "o‘tmishga sog‘inch",
+      "ru": "тоска по прошлому",
+      "exampleTr": "Hızlı kentsel değişim dönemlerinde geçmişe özlem edebî eserlerde daha belirgin biçimde hissedilir.",
+      "exampleUz": "Tezkor shahar o‘zgarishlari davrida o‘tmishga sog‘inch badiiy asarlarda yanada yaqqolroq seziladi.",
+      "exampleRu": "В периоды быстрых городских перемен тоска по прошлому ощущается в литературных произведениях особенно отчётливо.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_019",
+      "lemma": "gelenek",
+      "pos": "isim",
+      "uz": "an’ana, udum",
+      "ru": "традиция",
+      "exampleTr": "Gelenek donmuş bir kalıp olarak değil yaşayan ve kendini yenileyen bir kaynak olarak okunmalıdır.",
+      "exampleUz": "An’anani qotib qolgan qolip sifatida emas, yashayotgan va o‘zini yangilab turuvchi manba sifatida o‘qish kerak.",
+      "exampleRu": "Традицию следует воспринимать не как застывший шаблон, а как живой и самообновляющийся источник.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_020",
+      "lemma": "geleneksel",
+      "pos": "sıfat",
+      "uz": "an’anaviy",
+      "ru": "традиционный",
+      "exampleTr": "Deneme geleneksel mahalle dayanışması ile modern apartman yaşamını çarpıcı örneklerle karşılaştırıyor.",
+      "exampleUz": "Esse an’anaviy mahalla hamjihatligi bilan zamonaviy ko‘p qavatli uy hayotini yorqin misollar bilan qiyoslaydi.",
+      "exampleRu": "Эссе с помощью ярких примеров сопоставляет традиционную соседскую солидарность и современную жизнь в многоэтажках.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_021",
+      "lemma": "çağdaş",
+      "pos": "sıfat",
+      "uz": "zamonaviy, zamondosh",
+      "ru": "современный",
+      "exampleTr": "Çağdaş Türk denemesi dijitalleşmenin bireysel yalnızlık üzerindeki etkilerini sıkça sorgulamaktadır.",
+      "exampleUz": "Zamonaviy turk essesi raqamlashtirishning shaxsiy yolg‘izlikka ta’sirini tez-tez mushohada qilmoqda.",
+      "exampleRu": "Современное турецкое эссе часто осмысляет влияние цифровизации на личное одиночество.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_022",
+      "lemma": "çağdaşlık",
+      "pos": "isim",
+      "uz": "zamonaviylik, hozirgi zamon ruhiga hamohanglik",
+      "ru": "современность, созвучие эпохе",
+      "exampleTr": "Yazar çağdaşlık kavramını yalnızca dış görünüşe indirgeyen yüzeysel yaklaşımları eleştiriyor.",
+      "exampleUz": "Muallif zamonaviylik tushunchasini faqat tashqi ko‘rinishga bog‘lab qo‘yadigan yuzaki yondashuvlarni tanqid qiladi.",
+      "exampleRu": "Автор критикует поверхностные подходы, сводящие понятие современности лишь к внешнему виду.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_023",
+      "lemma": "batılılaşma",
+      "pos": "isim",
+      "uz": "g‘arblashuv, G‘arb madaniy andozalarini o‘zlashtirish",
+      "ru": "вестернизация",
+      "exampleTr": "Tanzimat romanlarından bugüne batılılaşma serüveni Türk kültür eleştirisinin temel tartışma alanlarından biridir.",
+      "exampleUz": "Tanzimat romanlaridan bugungacha g‘arblashuv tajribasi turk madaniyat tanqidining asosiy bahs maydonlaridan biridir.",
+      "exampleRu": "От романов эпохи Танзимата до наших дней опыт вестернизации остаётся одной из ключевых тем турецкой культурной критики.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_024",
+      "lemma": "modernleşme",
+      "pos": "isim",
+      "uz": "modernizatsiya, zamonaviylashuv",
+      "ru": "модернизация",
+      "exampleTr": "Kültür tarihçileri modernleşme sürecinin her toplumda farklı ritim ve biçimlerde yaşandığını vurgular.",
+      "exampleUz": "Madaniyat tarixchilari zamonaviylashuv jarayoni har bir jamiyatda turlicha sur’at va shakllarda kechishini ta’kidlaydilar.",
+      "exampleRu": "Историки культуры подчёркивают, что процесс модернизации в каждом обществе протекает в своём темпе и в своих формах.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_025",
+      "lemma": "kültürel aktarım",
+      "pos": "tamlama",
+      "uz": "madaniy meros uzatish, madaniy transfer",
+      "ru": "культурная передача, трансляция культуры",
+      "exampleTr": "Sözlü anlatı geleneği yazılı kaynakların kısıtlı olduğu dönemlerde kültürel aktarımın ana taşıyıcısı olmuştur.",
+      "exampleUz": "Og‘zaki hikoyachilik an’anasi yozma manbalar cheklangan davrlarda madaniy meros uzatishning asosiy tayanchi bo‘lgan.",
+      "exampleRu": "Традиция устного повествования была главным носителем культурной передачи в эпохи ограниченного числа письменных источников.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_026",
+      "lemma": "kültürel melezlik",
+      "pos": "tamlama",
+      "uz": "madaniy gibridlik, madaniyatlar tutashuvi",
+      "ru": "культурная гибридность",
+      "exampleTr": "Göç hareketleriyle şekillenen büyük kentler kültürel melezliğin en üretken laboratuvarlarına dönüşmüştür.",
+      "exampleUz": "Migratsiya jarayonlari ta’sirida shakllangan yirik shaharlar madaniy gibridlikning eng sermahsul laboratoriyalariga aylangan.",
+      "exampleRu": "Крупные города, сформированные миграциями, превратились в самые продуктивные лаборатории культурной гибридности.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_027",
+      "lemma": "kültürel kopuş",
+      "pos": "tamlama",
+      "uz": "madaniy uzilish",
+      "ru": "культурный разрыв",
+      "exampleTr": "Bazı eleştirmenler kuşaklar arasındaki dil değişimini derin bir kültürel kopuş işareti olarak yorumluyor.",
+      "exampleUz": "Ayrim tanqidchilar avlodlar o‘rtasidagi til o‘zgarishini chuqur madaniy uzilish belgisi sifatida talqin qiladilar.",
+      "exampleRu": "Некоторые критики трактуют языковые сдвиги между поколениями как признак глубокого культурного разрыва.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_028",
+      "lemma": "kültürel süreklilik",
+      "pos": "tamlama",
+      "uz": "madaniy davomiylik, tarixiy izchillik",
+      "ru": "культурная преемственность",
+      "exampleTr": "Mutfak alışkanlıkları ve müzikal hafıza yüzyıllar boyunca kültürel sürekliliği canlı tutmuştur.",
+      "exampleUz": "Oshxona an’analari va musiqiy xotira asrlar davomida madaniy davomiylikni tirik saqlab kelgan.",
+      "exampleRu": "Кулинарные традиции и музыкальная память на протяжении веков поддерживали живую культурную преемственность.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_029",
+      "lemma": "kimlik arayışı",
+      "pos": "tamlama",
+      "uz": "o‘zlikni izlash, identiklik qidiruvi",
+      "ru": "поиск идентичности",
+      "exampleTr": "Anlatıcı iki farklı coğrafya arasında büyüyen bireyin kimlik arayışını sade bir dille aktarıyor.",
+      "exampleUz": "Hikoyachi ikki xil geografik makon oralig‘ida ulg‘aygan insonning o‘zlikni izlash jarayonini sodda tilda tasvirlaydi.",
+      "exampleRu": "Повествователь простым языком описывает поиск идентичности человеком, выросшим между двумя географическими пространствами.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_030",
+      "lemma": "özgün ses",
+      "pos": "tamlama",
+      "uz": "betakror mualliflik ovozi",
+      "ru": "самобытный авторский голос",
+      "exampleTr": "Yazar kalıplaşmış kuram dilinden sıyrılarak çağdaş denemede çarpıcı bir özgün ses yakalamıştır.",
+      "exampleUz": "Muallif qoliplashgan nazariy tildan chiqib, zamonaviy esseda yorqin va betakror ovoz topa olgan.",
+      "exampleRu": "Освободившись от шаблонного теоретического языка, автор обрёл яркий и самобытный голос в современной эссеистике.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_031",
+      "lemma": "içtenlik",
+      "pos": "isim",
+      "uz": "samimiylik, dildan yozilganlik",
+      "ru": "искренность, задушевность",
+      "exampleTr": "Denemeyi akademik makaleden ayıran en belirgin nitelik yazarın okurla kurduğu içtenliktir.",
+      "exampleUz": "Esseni akademik maqoladan ajratib turadigan eng yaqqol xususiyat muallifning o‘quvchi bilan o‘rnatgan samimiyligidir.",
+      "exampleRu": "Главное свойство, отличающее эссе от академической статьи, — искренность, которую автор выстраивает с читателем.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_032",
+      "lemma": "samimiyet",
+      "pos": "isim",
+      "uz": "samimiyat, ochiqko‘ngillilik",
+      "ru": "искренность, душевная открытость",
+      "exampleTr": "Metindeki samimiyet okurun en çetrefilli felsefi meselelere bile merakla yaklaşmasını sağlıyor.",
+      "exampleUz": "Matndagi samimiyat o‘quvchining eng murakkab falsafiy masalalarga ham qiziqish bilan yondashishini ta’minlaydi.",
+      "exampleRu": "Искренность текста помогает читателю с интересом подходить даже к самым сложным философским вопросам.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_033",
+      "lemma": "sohbet havası",
+      "pos": "tamlama",
+      "uz": "suhbat ohangi, do‘stona muloqot muhiti",
+      "ru": "доверительная беседная интонация",
+      "exampleTr": "Salah Birsel'in yazıları okuyucuyu kahvehane masasına buyur eden sıcak bir sohbet havası taşır.",
+      "exampleUz": "Saloh Birselning esselari o‘quvchini qahvaxona dasturxoniga chorlaydigan iliq suhbat ohangiga ega.",
+      "exampleRu": "Очерки Салаха Бирселя проникнуты тёплой беседной интонацией, словно приглашающей читателя за столик в кофейне.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_034",
+      "lemma": "çağrışım",
+      "pos": "isim",
+      "uz": "assotsiatsiya, xayoliy bog‘lanish",
+      "ru": "ассоциация",
+      "exampleTr": "Eski bir vapur düdüğü yazarın zihninde çocukluk yazlarına uzanan zengin çağrışımlar uyandırıyor.",
+      "exampleUz": "Qadimgi paroxod gudogi muallif ongida bolalik yozlariga eltuvchi boy assotsiatsiyalarni uyg‘otadi.",
+      "exampleRu": "Гудок старого парома пробуждает в сознании автора богатые ассоциации, уходящие в детское лето.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_035",
+      "lemma": "çağrışım yapmak",
+      "pos": "fiil",
+      "uz": "assotsiatsiya uyg‘otmoq, yodga solmoq",
+      "ru": "вызывать ассоциацию, напоминать",
+      "exampleTr": "Sözcüklerin yalnızca sözlük anlamı değil, okurun zihninde nasıl bir çağrışım yaptığı da önem taşır.",
+      "exampleUz": "So‘zlarning faqat lug‘aviy ma’nosi emas, o‘quvchi ongida qanday assotsiatsiya uyg‘otishi ham muhim ahamiyatga ega.",
+      "exampleRu": "Важно не только словарное значение слов, но и то, какую ассоциацию они вызывают в сознании читателя.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_036",
+      "lemma": "metinlerarasılık",
+      "pos": "isim",
+      "uz": "intertekstuallik, matnlararo aloqadorlik",
+      "ru": "интертекстуальность",
+      "exampleTr": "Romandaki gizli şiir göndermeleri güçlü bir metinlerarasılık ağı örerek anlamı genişletiyor.",
+      "exampleUz": "Romandagi yashirin she’riy ishoralar kuchli intertekstuallik tarmog‘ini to‘qib, ma’noni kengaytiradi.",
+      "exampleRu": "Скрытые поэтические отсылки в романе сплетают плотную сеть интертекстуальности, расширяя смысл.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_037",
+      "lemma": "gönderge",
+      "pos": "isim",
+      "uz": "referent, belgi ishora qiladigan tashqi voqelik",
+      "ru": "референт, обозначаемый объект",
+      "exampleTr": "Gösterge bilimi çözümlemesinde bir ifadenin kültürel göndergesini bilmek doğru yorumun anahtarıdır.",
+      "exampleUz": "Semiotik tahlilda bir iboraning madaniy referentini bilish to‘g‘ri talqinning kalitidir.",
+      "exampleRu": "В семиотическом анализе знание культурного референта выражения служит ключом к верному толкованию.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_038",
+      "lemma": "simge",
+      "pos": "isim",
+      "uz": "ramz, timsol",
+      "ru": "символ",
+      "exampleTr": "Denemede saat kulesi yalnızca mimari bir yapı değil modern zaman disiplininin simgesi olarak okunuyor.",
+      "exampleUz": "Esseda soat minorasi faqat me’moriy inshoot emas, zamonaviy vaqt intizomining ramzi sifatida talqin etiladi.",
+      "exampleRu": "В эссе часовая башня прочитывается не просто как архитектурное сооружение, а как символ современной дисциплины времени.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_039",
+      "lemma": "simgesel",
+      "pos": "sıfat",
+      "uz": "ramziy, simvolik",
+      "ru": "символический",
+      "exampleTr": "Kamusal meydanlar tarih boyunca toplumsal buluşmaların simgesel sahnesi işlevini görmüştür.",
+      "exampleUz": "Jamoat maydonlari tarix davomida ijtimoiy uchrashuvlarning ramziy sahnasi vazifasini o‘tagan.",
+      "exampleRu": "Общественные площади на протяжении истории служили символической сценой социальных встреч.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_040",
+      "lemma": "imge",
+      "pos": "isim",
+      "uz": "badiiy obraz, tasavvur manzarasi",
+      "ru": "художественный образ",
+      "exampleTr": "Yazar sisli Boğaz sabahını kentin belirsiz geleceğini anlatan kalıcı bir imgeye dönüştürmüş.",
+      "exampleUz": "Muallif tumanli Bosfor tongini shaharning noaniq kelajagini ifodalovchi boqiy obrazga aylantirgan.",
+      "exampleRu": "Автор превратил туманное утро на Босфоре в стойкий образ, передающий неопределённое будущее города.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_041",
+      "lemma": "imgelem",
+      "pos": "isim",
+      "uz": "badiiy tasavvur, xayolot olami",
+      "ru": "воображение, художественная фантазия",
+      "exampleTr": "Edebiyat okurun imgelemini harekete geçirerek başka yaşam biçimlerini içeriden anlamasına yardım eder.",
+      "exampleUz": "Adabiyot o‘quvchi tasavvurini harakatga keltirib, boshqa hayot tarzlarini ichkaridan anglashiga yordam beradi.",
+      "exampleRu": "Литература приводит в движение воображение читателя, помогая ему изнутри понять иные уклады жизни.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_042",
+      "lemma": "kurgusal",
+      "pos": "sıfat",
+      "uz": "badiiy to‘qima, fiksional",
+      "ru": "вымышленный, художественно сконструированный",
+      "exampleTr": "Bazı çağdaş denemeler otobiyografik gerçeklik ile kurgusal anlatı arasındaki sınırı bilinçli olarak belirsizleştirir.",
+      "exampleUz": "Ayrim zamonaviy esselar avtobiografik voqelik bilan badiiy to‘qima o‘rtasidagi chegarani ongli ravishda xiralashtiradi.",
+      "exampleRu": "Некоторые современные эссе намеренно размывают границу между автобиографической реальностью и вымышленным повествованием.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_043",
+      "lemma": "izlenimci",
+      "pos": "sıfat",
+      "uz": "impressionistik, taassurotlarga asoslangan",
+      "ru": "импрессионистический",
+      "exampleTr": "Yazar katı bir kuramsal çerçeve yerine izlenimci bir gözlem diliyle semtin ruhunu yakalıyor.",
+      "exampleUz": "Muallif qat’iy nazariy qolip o‘rniga taassurotli kuzatuv tili orqali mahalla ruhini ilg‘ab oladi.",
+      "exampleRu": "Вместо жёсткой теоретической рамки автор улавливает дух квартала языком импрессионистического наблюдения.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_044",
+      "lemma": "öznellik",
+      "pos": "isim",
+      "uz": "subyektivlik, muallif shaxsiy nuqtayi nazari",
+      "ru": "субъективность",
+      "exampleTr": "Deneme türünde öznellik bir eksiklik değil metne karakter kazandıran kurucu bir ilkedir.",
+      "exampleUz": "Esse janrida subyektivlik kamchilik emas, matnga xarakter baxsh etuvchi asosiy tamoyildir.",
+      "exampleRu": "В жанре эссе субъективность — не недостаток, а основополагающий принцип, придающий тексту характер.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_045",
+      "lemma": "derinlik",
+      "pos": "isim",
+      "uz": "teranlik, ma’no chuqurligi",
+      "ru": "глубина",
+      "exampleTr": "Kısa ve yalın görünen bu deneme ikinci okumada şaşırtıcı bir felsefi derinlik sunuyor.",
+      "exampleUz": "Qisqa va sodda ko‘ringan bu esse ikkinchi mutolaada kishini hayratga soladigan falsafiy teranlik ochib beradi.",
+      "exampleRu": "Это короткое и на вид простое эссе при повторном чтении открывает удивительную философскую глубину.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_046",
+      "lemma": "katman",
+      "pos": "isim",
+      "uz": "qatlam, matnning ma’no qavati",
+      "ru": "слой, смысловой пласт",
+      "exampleTr": "Kültürel metinler yüzeydeki öykünün altında tarihî ve toplumsal katmanlar barındırır.",
+      "exampleUz": "Madaniy matnlar tashqi hikoya ostida tarixiy va ijtimoiy ma’no qatlamlarini saqlaydi.",
+      "exampleRu": "Культурные тексты скрывают под внешним сюжетом исторические и социальные смысловые пласты.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_047",
+      "lemma": "katmanlı",
+      "pos": "sıfat",
+      "uz": "ko‘p qatlamli, serma’no",
+      "ru": "многослойный",
+      "exampleTr": "Anadolu kentlerinin katmanlı mimari geçmişi çağdaş kültür incelemelerinde verimli bir inceleme alanıdır.",
+      "exampleUz": "Anadolu shaharlarining ko‘p qatlamli me’moriy o‘tmishi zamonaviy madaniyatshunoslik tadqiqotlari uchun boy maydondir.",
+      "exampleRu": "Многослойное архитектурное прошлое городов Анатолии служит плодотворной областью современных культурных исследований.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_048",
+      "lemma": "okuma biçimi",
+      "pos": "tamlama",
+      "uz": "mutolaa va talqin usuli",
+      "ru": "способ прочтения, манера интерпретации",
+      "exampleTr": "Aynı klasik yapıt farklı dönemlerin okuma biçimleriyle bambaşka sorulara yanıt verebilir.",
+      "exampleUz": "Ayni bir mumtoz asar turli davrlarning mutolaa usullari orqali butunlay boshqa savollarga javob bera oladi.",
+      "exampleRu": "Одно и то же классическое произведение при разных способах прочтения в разные эпохи отвечает на совершенно новые вопросы.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_049",
+      "lemma": "yorumlama",
+      "pos": "isim",
+      "uz": "talqin etish, interpretatsiya",
+      "ru": "интерпретация, толкование",
+      "exampleTr": "Metin çözümlemesinde aşırı serbest yorumlama yazarın bağlamından kopma riskini doğurur.",
+      "exampleUz": "Matn tahlilida haddan ortiq erkin talqin qilish muallif kontekstidan uzilib qolish xavfini keltirib chiqaradi.",
+      "exampleRu": "В анализе текста чрезмерно вольная интерпретация порождает риск оторваться от контекста автора.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_050",
+      "lemma": "anlam evreni",
+      "pos": "tamlama",
+      "uz": "ma’no olami, semantik makon",
+      "ru": "смысловая вселенная, универсум значений",
+      "exampleTr": "Bir yazarın yapıtlarını bütün olarak okumak onun kurduğu anlam evrenini tanımamızı kolaylaştırır.",
+      "exampleUz": "Bir yozuvchining asarlarini yaxlit holda o‘qish u yaratgan ma’no olamini anglashimizni osonlashtiradi.",
+      "exampleRu": "Чтение произведений писателя в совокупности облегчает знакомство с созданной им смысловой вселенной.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_051",
+      "lemma": "sorgulama",
+      "pos": "isim",
+      "uz": "tanqidiy mushohada yuritish, savol ostiga olish",
+      "ru": "критическое осмысление, постановка под вопрос",
+      "exampleTr": "Deneme boyunca süren eleştirel sorgulama okuru alışılmış kalıpları yeniden düşünmeye yöneltiyor.",
+      "exampleUz": "Esse davomida uzluksiz kechadigan tanqidiy mushohada o‘quvchini odatiy qoliplarni qayta o‘ylashga undaydi.",
+      "exampleRu": "Проходящее через всё эссе критическое осмысление побуждает читателя пересмотреть привычные стереотипы.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_052",
+      "lemma": "eleştirel mesafe",
+      "pos": "tamlama",
+      "uz": "tanqidiy masofa, xolis nigoh",
+      "ru": "критическая дистанция",
+      "exampleTr": "İçinde yaşadığımız popüler kültürü çözümleyebilmek için ona karşı eleştirel mesafe geliştirmeliyiz.",
+      "exampleUz": "O‘zimiz ichida yashayotgan ommaviy madaniyatni tahlil qila olish uchun unga nisbatan tanqidiy masofa saqlay olishimiz kerak.",
+      "exampleRu": "Чтобы анализировать популярную культуру, в которой мы живём, необходимо выработать к ней критическую дистанцию.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_053",
+      "lemma": "kent yaşamı",
+      "pos": "tamlama",
+      "uz": "shahar hayoti",
+      "ru": "городская жизнь",
+      "exampleTr": "Modern kent yaşamı bireye geniş özgürlük alanları sunarken komşuluk ilişkilerini de seyrekleştiriyor.",
+      "exampleUz": "Zamonaviy shahar hayoti shaxsga keng erkinlik makonini taqdim etar ekan, qo‘shnichilik rishtalarini ham siyraklashtirmoqda.",
+      "exampleRu": "Современная городская жизнь даёт личности простор свободы, но одновременно ослабляет соседские связи.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_054",
+      "lemma": "mekân",
+      "pos": "isim",
+      "uz": "makon, joy, madaniy fazo",
+      "ru": "пространство, место",
+      "exampleTr": "Kültür kuramcıları mekânın yalnızca fiziksel bir çevre değil toplumsal ilişkilerin ürünü olduğunu vurgular.",
+      "exampleUz": "Madaniyat nazariyotchilari makon faqat jismoniy muhit emas, ijtimoiy munosabatlar mahsuli ekanini ta’kidlaydilar.",
+      "exampleRu": "Теоретики культуры подчёркивают, что пространство — не просто физическая среда, а продукт социальных отношений.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_055",
+      "lemma": "taşra",
+      "pos": "isim",
+      "uz": "chekka hudud, viloyat (poytaxtdan tashqari madaniy makon)",
+      "ru": "провинция, периферия",
+      "exampleTr": "Türk sineması ve edebiyatında taşra sık sık bekleyiş ve içe kapanma duygularıyla birlikte anılır.",
+      "exampleUz": "Turk kinosi va adabiyotida chekka viloyat tez-tez kutish va o‘z qobig‘iga o‘ralish tuyg‘ulari bilan yonma-yon tilga olinadi.",
+      "exampleRu": "В турецком кино и литературе провинция часто связывается с мотивами ожидания и внутренней замкнутости.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_056",
+      "lemma": "çevre kültürü",
+      "pos": "tamlama",
+      "uz": "periferiya (markazdan tashqari) madaniyati",
+      "ru": "периферийная культура",
+      "exampleTr": "Son yıllardaki sergiler merkez kadar çevre kültürünün ürettiği özgün estetiği de görünür kılıyor.",
+      "exampleUz": "So‘nggi yillardagi ko‘rgazmalar markaz bilan bir qatorda periferiya madaniyati yaratgan o‘ziga xos estetikani ham ko‘zga ko‘rinarli qilmoqda.",
+      "exampleRu": "Выставки последних лет делают видимой самобытную эстетику не только центра, но и периферийной культуры.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_23_057",
+      "lemma": "popüler kültür",
+      "pos": "tamlama",
+      "uz": "ommaviy madaniyat",
+      "ru": "популярная (массовая) культура",
+      "exampleTr": "Popüler kültür ürünlerini küçümsemeden incelemek toplumun güncel kaygılarını okumaya yardımcı olur.",
+      "exampleUz": "Ommaviy madaniyat mahsulotlarini kamsitmasdan o‘rganish jamiyatning dolzarb xavotirlarini anglashga yordam beradi.",
+      "exampleRu": "Изучение явлений популярной культуры без пренебрежения помогает прочесть актуальные тревоги общества.",
+      "topic": "Zamonaviy turk esselari va madaniyatshunoslik matnlarini tahlil qilish",
+      "cefrLevel": "C1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_c1_23_1",
+      "front": "Deneme türü",
+      "ipa": "[de-ne-ME tü-rü]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Esse janri (erkin badiiy-falsafiy mushohada janri)",
+      "backRu": "Жанр эссе (свободное литературно-философское размышление)",
+      "example": "Deneme türü, kesin hükümler vermek yerine okuru içten bir sohbet havasıyla düşünmeye davet eder.",
+      "exampleUz": "Esse janri qat’iy hukmlar chiqarish o‘rniga o‘quvchini samimiy suhbat ohangi bilan fikrlashga chorlaydi.",
+      "exampleRu": "Жанр эссе вместо категоричных суждений приглашает читателя к размышлению в доверительной беседной интонации."
+    },
+    {
+      "id": "fc_tr_c1_23_2",
+      "front": "Kültürel bellek",
+      "ipa": "[kül-tü-REL bel-lek]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Madaniy xotira (avlodlar osha saqlanuvchi ramz, matn va makon xotirasi)",
+      "backRu": "Культурная память",
+      "example": "Tarihî çarşılar ve eski sahaf pasajları kentin kültürel belleğini ayakta tutan canlı mekânlardır.",
+      "exampleUz": "Tarixiy bozorlar va eski bukinist rastalari shaharning madaniy xotirasini tirik saqlovchi makonlardir.",
+      "exampleRu": "Исторические базары и старые букинистические пассажи — живые пространства, поддерживающие культурную память города."
+    },
+    {
+      "id": "fc_tr_c1_23_3",
+      "front": "Aydın",
+      "ipa": "[ay-DIN]",
+      "partOfSpeech": "isim",
+      "backUz": "Ziyoli, ma’rifatparvar intellektual (O‘z. «oydin = yorug‘» emas!)",
+      "backRu": "Интеллигент, просвещённый деятель, интеллектуал",
+      "example": "Gerçek bir aydın, geleneği de çağdaşlığı da eleştirel bir gözle sorgulayabilen kişidir.",
+      "exampleUz": "Haqiqiy ziyoli an’anani ham, zamonaviylikni ham tanqidiy nigoh bilan mushohada eta oladigan shaxsdir.",
+      "exampleRu": "Подлинный интеллигент способен критически осмыслять как традицию, так и современность."
+    },
+    {
+      "id": "fc_tr_c1_23_4",
+      "front": "Kültürel melezlik",
+      "ipa": "[kül-tü-REL me-lez-lik]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Madaniy gibridlik, turli madaniy qatlamlarning yangi uyg‘unlashuvi",
+      "backRu": "Культурная гибридность",
+      "example": "Çağdaş kent yaşamında geleneksel sohbet kültürü ile dijital çağın ritmi ilginç bir kültürel melezlik yaratıyor.",
+      "exampleUz": "Zamonaviy shahar hayotida an’anaviy suhbat madaniyati bilan raqamli davr ritmi qiziq madaniy gibridlik yaratmoqda.",
+      "exampleRu": "В современной городской жизни традиционная культура общения и ритм цифровой эпохи создают своеобразную культурную гибридность."
+    },
+    {
+      "id": "fc_tr_c1_23_5",
+      "front": "Metinlerarasılık",
+      "ipa": "[me-tin-ler-a-ra-sı-LIK]",
+      "partOfSpeech": "isim",
+      "backUz": "Intertekstuallik, bir matnning boshqa matnlar bilan ishoraviy aloqadorligi",
+      "backRu": "Интертекстуальность",
+      "example": "Usta denemeciler metinlerarasılık yoluyla klasik edebiyat dizelerini çağdaş kültür eleştirisiyle buluşturur.",
+      "exampleUz": "Mohir esseistlar intertekstuallik orqali klassik adabiyot misralarini zamonaviy madaniy tanqid bilan tutashtiradi.",
+      "exampleRu": "Опытные эссеисты через интертекстуальность соединяют строки классической литературы с современной культурной критикой."
+    },
+    {
+      "id": "fc_tr_c1_23_6",
+      "front": "İmgelem",
+      "ipa": "[im-ge-LEM]",
+      "partOfSpeech": "isim",
+      "backUz": "Badiiy tasavvur, ijodiy xayolot olami",
+      "backRu": "Воображение, художественная фантазия",
+      "example": "Güçlü bir imgelem, sıradan bir sokak gözlemini evrensel bir düşünce yazısına dönüştürebilir.",
+      "exampleUz": "Kuchli badiiy tasavvur oddiy bir ko‘cha kuzatuvini umuminsoniy mushohada asariga aylantira oladi.",
+      "exampleRu": "Сильное воображение способно превратить обычное уличное наблюдение в глубокое философское эссе."
+    },
+    {
+      "id": "fc_tr_c1_23_7",
+      "front": "Eleştirel mesafe",
+      "ipa": "[e-leş-ti-REL me-sa:-fe]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Tanqidiy masofa, hissiyotga berilmay xolis baholash pozitsiyasi",
+      "backRu": "Критическая дистанция",
+      "example": "Nitelikli bir kültür eleştirisi, geçmişe duyulan özleme rağmen eleştirel mesafeyi daima korur.",
+      "exampleUz": "Sifatli madaniy tanqid o‘tmishga sog‘inchga qaramay tanqidiy masofani doimo saqlab qoladi.",
+      "exampleRu": "Качественная культурная критика всегда сохраняет критическую дистанцию, несмотря на тоску по прошлому."
+    },
+    {
+      "id": "fc_tr_c1_23_8",
+      "front": "Taşra",
+      "ipa": "[TAŞ-ra]",
+      "partOfSpeech": "isim",
+      "backUz": "Viloyat, poytaxt va metropollardan tashqaridagi chekka hudud madaniyati («tashqari» emas!)",
+      "backRu": "Провинция, периферия (за пределами столицы и мегаполисов)",
+      "example": "Son dönem Türk denemeleri taşra yaşamını durağan bir kenar bölge değil, dinamik bir kültür alanı olarak ele alıyor.",
+      "exampleUz": "So‘nggi davr turk esselari viloyat hayotini turg‘un chekka hudud emas, dinamik madaniy makon sifatida ko‘rib chiqmoqda.",
+      "exampleRu": "Современные турецкие эссе рассматривают провинциальную жизнь не как застывшую окраину, а как динамичное культурное пространство."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_c1_23_m1",
+      "skillDomain": "reading",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Yüksek Lisans Öğrencisi: Tanpınar ve çağdaş denemeciler üzerine yazdığım incelemede, bu yazarların geçmişi kusursuz bir altın çağ olarak görüp modernleşmeyi bütünüyle reddettiğini savunacağım. Bu tez sizce sağlam mı?",
+        "Danışman Profesör: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Ilmiy rahbarning zamonaviy turk essesi va madaniy xotira haqidagi eng chuqur va muvozanatli javobini tanlang:",
+      "textRu": "Выберите наиболее точный и взвешенный ответ научного руководителя о природе современного турецкого эссе:",
+      "options": [
+        "Bu tez fazla tek yanlı kalır. Çünkü o yazarlar geçmişe özlem ve hüzün duysalar da kör bir nostaljiye kapılmaz, eleştirel mesafeyi koruyarak gelenek ile çağdaşlık arasındaki kültürel süreklilik ve melezliği sorgularlar.",
+        "Kesinlikle sağlam bir tez. Zira Türk deneme geleneği yalnızca geçmişi övmek için kurulmuştur ve eleştirel sorgulamaya yer vermez.",
+        "Bunu bir deneme olarak değil, yalnızca taşradaki binaların fiziksel ölçülerini gösteren teknik bir rapor olarak yazmalısınız.",
+        "Modernleşme ile gelenek arasında hiçbir gerilim bulunmadığı için konuyu tamamen değiştirmeniz gerekir."
+      ],
+      "correctIndex": 0,
+      "explanation": "Tanpınar va zamonaviy turk esseistlari ko‘r-ko‘rona nostalgiya emas, `eleştirel mesafe`, `kültürel süreklilik` va `kültürel melezlik` muvozanatini tadqiq etadilar.",
+      "explanationRu": "Танпынар и современные турецкие эссеисты не впадают в слепую ностальгию, а сохраняют `eleştirel mesafe`, исследуя `kültürel süreklilik` и `kültürel melezlik`.",
+      "explanations": [
+        "To‘g‘ri! Tezisning biryoqlamaligini yumshoq ko‘rsatib, `eleştirel mesafe`, `süreklilik` va `melezlik` tushunchalari bilan to‘g‘ri yo‘naltiradi.",
+        "Turk esse an’anasi tanqidiy mushohadaga (`sorgulama`) asoslanadi, faqat maqtovga emas.",
+        "Adabiyotshunoslik tadqiqoti binolarning texnik o‘lchoviga tushirilmaydi.",
+        "An’ana va modernizatsiya o‘rtasidagi taranglik aynan zamonaviy turk esselarining markaziy mavzusidir."
+      ]
+    },
+    {
+      "id": "q_tr_c1_23_m2",
+      "skillDomain": "reading",
+      "questionType": "word_match",
+      "difficulty": "hard",
+      "text": "Zamonaviy turk essesi va madaniyatshunoslik tahliliga oid to‘rtta atamani aniq ta’rifi bilan juftlang:",
+      "textRu": "Сопоставьте четыре культурологических и литературоведческих термина с их точными определениями:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "kültürel kopuş",
+          "right": "Tarixiy-madaniy meros bilan keskin uzilish va uzluksizlikning buzilishi"
+        },
+        {
+          "id": "p2",
+          "left": "kültürel melezlik",
+          "right": "An’anaviy va zamonaviy madaniy shakllarning tutashib yangi gibrid qatlam yaratishi"
+        },
+        {
+          "id": "p3",
+          "left": "metinlerarasılık",
+          "right": "Bir matnning boshqa adabiy va tarixiy matnlarga yashirin yoki ochiq havolalar bilan bog‘lanishi"
+        },
+        {
+          "id": "p4",
+          "left": "eleştirel mesafe",
+          "right": "Hissiyot va nostalgiyaga berilmay, madaniy hodisani xolis va tanqidiy baholay olish pozitsiyasi"
+        }
+      ],
+      "explanation": "Har to‘rtala madaniyatshunoslik atamasi o‘zining ilmiy ta’rifiga aniq moslashtirildi.",
+      "explanationRu": "Все четыре культурологических термина точно соотнесены с их научными определениями."
+    },
+    {
+      "id": "q_tr_c1_23_m3",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Quyidagi zamonaviy turk essesi parchasida qaysi madaniy-estetik fikr satrlar orasidan anglashiladi? «Her yeni alışveriş merkezi açıldığında mahallenin eski kitapçısı biraz daha küçülüyor; oysa biz hâlâ telefonlarımızda eski sokak fotoğraflarını beğenerek belleğimizi koruduğumuzu sanıyoruz.»",
+      "textRu": "Какая скрытая культурно-критическая мысль читается между строк в этом отрывке? «Her yeni alışveriş merkezi açıldığında mahallenin eski kitapçısı biraz daha küçülüyor; oysa biz hâlâ telefonlarımızda eski sokak fotoğraflarını beğenerek belleğimizi koruduğumuzu sanıyoruz.»",
+      "options": [
+        "Raqamli nostalgiya (eski suratlarni layk bosish) jonli madaniy makonlarni saqlab qolishning o‘rnini bosa olmaydi; muallif zamonaviy iste’mol madaniyati va yuzaki xotira tuyg‘usini kinoyali tanqid qilmoqda",
+        "Muallif eski kitob do‘konlari yopilishini va ularning o‘rnini faqat ijtimoiy tarmoqdagi suratlar egallashini qizg‘in qo‘llab-quvvatlamoqda",
+        "Parchada faqat yangi savdo markazlarining arxitektura afzalliklari maqtalgan",
+        "Muallif mahalladagi eski kitob do‘koni hech qanday madaniy qiymatga ega emasligini ta’kidlamoqda"
+      ],
+      "correctIndex": 0,
+      "explanation": "`oysa biz hâlâ ... koruduğumuzu sanıyoruz` («holbuki biz hanuz ... saqlayapmiz deb o‘ylaymiz») iborasi yuzaki raqamli nostalgiyaga nisbatan kuchli `eleştirel mesafe` va `örtük` kinoyani ifodalaydi.",
+      "explanationRu": "Оборот `oysa biz hâlâ ... koruduğumuzu sanıyoruz` выражает тонкую иронию и критическую дистанцию по отношению к поверхностной цифровой ностальгии.",
+      "explanations": [
+        "To‘g‘ri! Muallif tirik madaniy makonlarning yo‘qolishi bilan yuzaki raqamli nostalgiya o‘rtasidagi ziddiyatni nozik tanqid qilmoqda.",
+        "«sanıyoruz» (o‘ylayapmiz / chalg‘iyapmiz) fe’li muallifning bu holatni ma’qullamayotganini yaqqol ko‘rsatadi.",
+        "Savdo markazlari ijobiy emas, mahalla kitobxonasi qisqarishiga sababchi kontrast sifatida keltirilgan.",
+        "Aksincha, eski kitob do‘koni jonli madaniy xotira ramzi sifatida himoya qilinmoqda."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_c1_23_reinf",
+    "skillDomain": "reading",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Kundalik makon», «ziyoli», «viloyat/periferiya madaniyati» va «badiiy to‘qima» tushunchalari turk madaniyatshunosligida qaysi qatorda TDK imlosiga muvofiq 100% to‘g‘ri berilgan?",
+    "textRu": "Закрепление: в каком ряду на 100% верно и по нормам TDK даны турецкие термины для «повседневное пространство», «интеллигент», «провинциальная культура» и «художественный вымысел»?",
+    "options": [
+      "gündelik mekân · aydın · taşra kültürü · kurgusal anlatı",
+      "gündelik mekan · aydınlık · dışarı kültürü · inşaat anlatısı",
+      "günlük sınav · oydin · çevre dışarı · yapısal fıkra",
+      "gündelik mekân · memur · taşra sınavı · kurgusal sanayi"
+    ],
+    "correctIndex": 0,
+    "explanation": "TDK imlosiga ko‘ra `mekân` (â bilan!), ziyoli = `aydın`, viloyat madaniyati = `taşra kültürü`, badiiy to‘qima hikoya = `kurgusal anlatı`.",
+    "explanationRu": "По нормам TDK пишется `mekân` (с циркумфлексом `â`), интеллигент — `aydın`, провинциальная культура — `taşra kültürü`, художественный вымысел — `kurgusal anlatı`.",
+    "explanations": [
+      "To‘g‘ri! Ham to‘rtta madaniyatshunoslik atamasi, ham `mekân` dagi TDK belgisi benuqson.",
+      "`mekan` (â tushib qolgan), `aydınlık` (yorug‘lik), `dışarı` (tashqari) va `inşaat` (qurilish) xato.",
+      "`oydin` o‘zbekcha, `sınav` esa imtihon.",
+      "`memur` (davlat xizmatchisi) va `sanayi` (sanoat) bu tushunchalarga mos emas."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "aydın",
+      "turkishMeaningUz": "ziyoli, ma’rifatparvar intellektual shaxs (yorug‘/ravshan = aydınlık / açık)",
+      "turkishMeaningRu": "интеллигент, просвещённый мыслитель (а не просто «светлый»)",
+      "uzbekLookalike": "oydin",
+      "uzbekMeaning": "yorug‘, ravshan, aniq (TR: aydınlık, açık, berrak)",
+      "exampleTr": "Cumhuriyet dönemi aydınları, modernleşme ile kültürel süreklilik arasında özgün bir sentez aramışlardır."
+    },
+    {
+      "turkish": "taşra",
+      "turkishMeaningUz": "poytaxt va yirik metropollardan tashqaridagi viloyat, periferiya madaniyati",
+      "turkishMeaningRu": "провинция, периферия за пределами мегаполисов",
+      "uzbekLookalike": "tashqari",
+      "uzbekMeaning": "binoning yoki joyning tashqi tomoni (TR: dışarı)",
+      "exampleTr": "Çağdaş Türk denemesi taşra yaşamını küçümsemek yerine onun özgün duyuş biçimini anlamaya yöneliyor."
+    },
+    {
+      "turkish": "kurgusal",
+      "turkishMeaningUz": "badiiy to‘qima, xayoliy syujetga asoslangan (fiksional)",
+      "turkishMeaningRu": "вымышленный, художественно сконструированный (фикциональный)",
+      "uzbekLookalike": "qurilma / qurilish",
+      "uzbekMeaning": "bino inshooti yoki texnik mexanizm (TR: yapı, inşaat, düzenek)",
+      "exampleTr": "Deneme yazarı kurgusal kahramanların arkasına saklanmaz; okurla doğrudan kendi sesiyle konuşur."
+    }
+  ],
+  "coversAuditGaps": [
+    "C1 Turkish literary essay (deneme türü) and cultural studies reading: analyzing cultural memory (kültürel bellek), continuity vs rupture vs hybridity (süreklilik, kopuş, melezlik), urban space (mekân) vs province (taşra), intertextuality (metinlerarasılık), and critical distance (eleştirel mesafe)",
+    "Preventing Uzbek-Turkish cultural-studies false friends (deneme/sınav, aydın/oydin, taşra/tashqari, kurgusal/qurilish) and mastering TDK precision orthography (mekân, tarihî, edebî, hâlbuki)"
+  ],
+  "culturalNoteUz": "Turkiyada «deneme» janri XX asrning eng nufuzli adabiy maydonlaridan biri hisoblanadi: Ahmet Hamdi Tanpınar ning «Beş Şehir» (Anqara, Erzurum, Ko‘nya, Bursa, Istanbul), Sabahattin Eyüboğlu ning «Mavi ve Kara» hamda Cemil Meriç ning «Bu Ülke» asarlari har bir turk ziyolisining kutubxonasidan o‘rin olgan va universitet kirish hamda TYS yuqori daraja matnlariga tez-tez manba bo‘ladi.",
+  "culturalNoteRu": "В Турции жанр эссе (`deneme`) — одна из самых престижных ветвей национальной литературы: «Пять городов» Ахмета Хамди Танпынара, «Синее и чёрное» Сабахаттина Эюбоглу и «Эта страна» Джемиля Мерича входят в базовый интеллектуальный канон и часто служат ориентиром для текстов высокого уровня TYS.",
+  "reviewStatus": "published"
+}

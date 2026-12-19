@@ -143,6 +143,14 @@
     "lesson_tr_c1_19",
     "lesson_tr_c1_20",
     "lesson_tr_c1_21",
+    "lesson_tr_c1_22",
+    "lesson_tr_c1_23",
+    "lesson_tr_c1_24",
+    "lesson_tr_c1_25",
+    "lesson_tr_c1_26",
+    "lesson_tr_c1_27",
+    "lesson_tr_c1_28",
+    "lesson_tr_c1_29",
     "lesson_tr_c1_99",
     "lesson_tr_c2_01",
     "lesson_tr_c2_02",
@@ -216,5 +224,5 @@
       "iconName": "PenTool"
     }
   ],
-  "moduleCount": 19
+  "moduleCount": 20
 }

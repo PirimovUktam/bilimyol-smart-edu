@@ -1,0 +1,1385 @@
+{
+  "id": "lesson_tr_c1_22",
+  "skillId": "skill_tr_grammar",
+  "skillDomain": "grammar",
+  "cefrLevel": "C1",
+  "estimatedMinutes": 32,
+  "episodeTitle": "22-qism · Sintaktik ustaxona: devrik cümle, urg‘u ko‘chirish va tematik fokus",
+  "title": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+  "titleRu": "Инверсия (devrik cümle), смещение ударения и тематический фокус",
+  "summary": "Turk sintaksisida to‘g‘ri tartibli gap (düz cümle) va inversiyali gap (devrik tümce) o‘rtasidagi funksional chegara, axborot tuzilmasi (eski bilgi / yeni bilgi), kesimdan oldingi fokus pozitsiyasi (yüklem öncesi), kesimdan keyingi fonlashtirish (yüklem sonrası), topikalizatsiya (konulaştırma), ajratma gaplar (ayrık cümle), ziddiyatli fokus (karşıt odak) va prosodik ohang (bürünsel ipuçları).",
+  "summaryRu": "Функциональная граница между прямым порядком слов (düz cümle) и инверсией (devrik tümce) в турецком синтаксисе, информационная структура (данное и новое), предсказуемостный фокус (yüklem öncesi), постпредикатное фонирование (yüklem sonrası), топикализация (konulaştırma), расщеплённые предложения (ayrık cümle), контрастивный фокус и просодические маркеры.",
+  "canDoUz": "Turk tilida gap bo‘laklari tartibini (öge sıralaması) axborot tuzilmasi va kommunikativ maqsadga ko‘ra ongli o‘zgartira olaman; yangi axborotni kesimdan oldingi fokus nuqtasiga (yüklem öncesi) joylashtira, ma’lum qismni kesimdan keyinga o‘tkaza, ajratma gaplar (ayrık cümle) va devrik tümcelar orqali badiiy-publitsistik ta’sirchanlik hamda rasmiy aniqlik o‘rtasida muvozanat saqlay olaman.",
+  "canDoRu": "Могу осознанно варьировать порядок членов предложения в турецком языке в соответствии с информационной структурой высказывания; выносить новую информацию в предсказуемостный фокус, фонировать известные элементы после сказуемого, строить расщеплённые и инвертированные предложения, соблюдая границы регистров.",
+  "sceneVisualId": "scene_library_research",
+  "sceneVisualAltUz": "Universitet tadqiqot kutubxonasining o‘quv zalida sintaksis tilshunosi, adabiy uslubshunos, fonetika-prosodika mutaxassisi va qiyosiy turkolog turk matnlaridagi inversiya va fokus mexanizmlarini tahlil qilmoqda.",
+  "sceneVisualAltRu": "В читальном зале университетской исследовательской библиотеки лингвист-синтаксист, стилист, специалист по просодии и тюрколог-компаративист анализируют механизмы инверсии и фокуса в турецких текстах.",
+  "hookUz": "Birgina turkcha gapda so‘zlarning o‘rnini almashtiring — ma’no qanday keskin burilishiga qarang: «Bu raporu dün ben imzaladım» («Men imzoladim, boshqasi emas!»), «Ben bu raporu dün imzaladım» («Kecha imzoladim, bugun emas!»), «İmzaladım ben o raporu dün!» («Xavotir olmang, kecha imzolab bo‘lganman!»). Ko‘pchilik «devrik cümle» ni xato deb o‘ylaydi; holbuki turk tilida bu — eng nozik uslubiy qurol! Bugun tadqiqot kutubxonasida Selin, Kerem, Defne va Tarık bilan sintaktik fokus hamda inversiya san’atini mukammal o‘zlashtiramiz.",
+  "hookRu": "Переставьте слова в одной турецкой фразе — и смысл резко сменит акцент: «Bu raporu dün ben imzaladım» («Подписал именно я»), «Ben bu raporu dün imzaladım» («Подписал именно вчера»), «İmzaladım ben o raporu dün!» («Да подписал я его вчера!»). Многие ошибочно считают инверсию нарушением нормы, хотя в турецком это тончайший стилистический инструмент. Сегодня в научной библиотеке вместе с Селин, Керемом, Дефне и Тарыком разберём синтаксический фокус и искусство инверсии.",
+  "dialogueAudioId": "audio_tr_c1_22",
+  "dialogueLines": [
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Değerli meslektaşlarım, araştırma kütüphanemizdeki söz dizimi seminerine hoş geldiniz. Bugün ileri düzey öğrencilerin en sık tereddüt ettiği konuyu ele alıyoruz: Türkçede devrik tümce, öge sıralaması ve bilgi yapısı. Kerem Bey, özellikle edebî metinlerde devrikliği hâlâ bir dil kusuru gibi gören geleneksel yaklaşıma siz nasıl bakıyorsunuz?",
+      "uz": "Hurmatli hamkasblarim, tadqiqot kutubxonamizdagi sintaksis seminariga xush kelibsiz. Bugun yuqori daraja talabalari eng ko‘p ikkilanadigan mavzuni ko‘rib chiqamiz: turk tilida inversiyali gap, bo‘laklar tartibi va axborot tuzilmasi. Kerem bey, ayniqsa badiiy matnlarda inversiyani hanuz til nuqsoni deb ko‘ruvchi an’anaviy yondashuvga siz qanday qaraysiz?",
+      "ru": "Уважаемые коллеги, добро пожаловать на семинар по синтаксису в нашей исследовательской библиотеке. Сегодня мы разбираем тему, в которой чаще всего сомневаются студенты продвинутого уровня: инверсия, порядок слов и информационная структура в турецком языке. Керем-бей, как вы относитесь к традиционному взгляду, который до сих пор считает инверсию языковым изъяном?"
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Teşekkür ederim, Selin Hocam. Açıkçası devrik tümceyi kural ihlali saymak Türkçenin kendi tarihsel zenginliğini görmezden gelmektir. Dede Korkut anlatılarından halk türkülerine, oradan Nurullah Ataç'ın denemelerine uzanan güçlü bir gelenek var. Ataç'ın savunduğu gibi, art arda dizilen tekdüze düz cümleler metnin ritmini ağırlaştırır; oysaki yerinde kurulan bir devrik cümle yazıya konuşma dilinin doğallığını, akışkanlığını ve çarpıcı bir şiirselliği kazandırır.",
+      "uz": "Rahmat, Selin ustoz. Ochig‘ini aytsam, inversiyali gapni qoidabuzarlik sanash turk tilining o‘z tarixiy boyligini inkor etishdir. «Dada Qo‘rqut» dostonlaridan xalq qo‘shiqlarigacha, u yerdan Nurullah Ataç esselarigacha cho‘zilgan qudratli an’ana bor. Ataç ta’kidlaganidek, ketma-ket tizilgan bir xil qolipli to‘g‘ri tartibli gaplar matn ritmini og‘irlashtiradi; vaholanki o‘rnida tuzilgan inversiyali gap yozuvga jonli nutqning tabiiyligini, ravonligini va yorqin she’riyatini bag‘ishlaydi.",
+      "ru": "Благодарю, Селин-ходжа. Откровенно говоря, считать инверсию нарушением правил — значит игнорировать историческое богатство самого турецкого языка. Существует мощная традиция от эпоса «Деде Коркут» и народных песен до эссе Нуруллаха Атача. Как отстаивал Атач, вереница однообразных предложений с прямым порядком слов утяжеляет ритм текста, тогда как уместная инверсия придаёт письму естественность, плавность и яркую поэтичность."
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Kerem Bey'in üslup vurgusuna bütünüyle katılıyorum; üstelik dil bilimi açısından bu özgürlük rastgele değil, son derece sıkı bir bilgi yapısı kuralına bağlıdır. Türkçede ekler dil bilgisel görevleri açıkça taşıdığı için ögeler yer değiştirebilir ama her konumun ayrı bir işlevi vardır: Cümle başı konulaştırma, yani eski bilginin çerçevesi içindir; yüklem öncesi konum ise yeni bilgiyi ve cümle vurgusunu taşıyan asıl odak noktasıdır.",
+      "uz": "Kerem beyning uslubiy ta’kidiga to‘liq qo‘shilaman; ustiga-ustak, tilshunoslik nuqtayi nazaridan bu erkinlik tasodifiy emas, nihoyatda qat’iy axborot tuzilmasi qoidasiga bo‘ysunadi. Turk tilida qo‘shimchalar grammatik vazifalarni aniq ko‘rsatgani uchun bo‘laklar o‘rin almashishi mumkin, ammo har bir pozitsiyaning alohida funksiyasi bor: gap boshi topikalizatsiya, ya’ni ma’lum axborot doirasi uchundir; kesimdan oldingi o‘rin esa yangi axborot va gap urg‘usini tashuvchi asosiy fokus nuqtasidir.",
+      "ru": "Я полностью согласна со стилистическим аргументом Керем-бея; более того, с лингвистической точки зрения эта свобода не хаотична, а подчинена строгим законам информационной структуры. Поскольку аффиксы в турецком чётко маркируют роли, члены предложения могут перемещаться, но у каждой позиции своя функция: начало предложения служит топикализации известной информации, а позиция перед сказуемым — это главный фокус для новой информации и фразового ударения."
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "İşte karşılaştırmalı Türkoloji açısından en can alıcı nokta burada başlıyor, Defne Hanım. Özbekçede de temel diziliş özne-nesne-yüklem biçimindedir ve vurgu yüklem öncesine kayar. Ne var ki C1 düzeyindeki Özbek öğrenciler bazen iki uç hataya düşüyor: Ya akademik metinde devrik cümleden bütünüyle korkup tekdüze kalıplar kuruyorlar ya da yeni ve odaklanması gereken bir ögeyi yanlışlıkla yüklem sonrasına atarak cümlenin iletişim mantığını bozuyorlar.",
+      "uz": "Mana qiyosiy turkologiya nuqtayi nazaridan eng hal qiluvchi nuqta shu yerda boshlanadi, Defne xonim. O‘zbek tilida ham asosiy tartib ega-to‘ldiruvchi-kesim shaklida va urg‘u kesimdan oldinga tushadi. Biroq C1 darajasidagi o‘zbek talabalar ba’zan ikki qutbli xatoga yo‘l qo‘yishadi: yo akademik matnda inversiyali gapdan butunlay cho‘chib bir xil qoliplar tuzishadi, yoki aksincha, yangi va urg‘ulanishi shart bo‘lgan bo‘lakni adashib kesimdan keyinga o‘tkazib, gapning kommunikativ mantiqini buzib qo‘yishadi.",
+      "ru": "Именно здесь, Дефне-ханым, начинается самый важный момент с точки зрения сравнительной тюркологии. В узбекском базовый порядок тоже SOV и акцент тяготеет к предсказуемостной позиции. Однако студенты уровня C1 иногда впадают в две крайности: либо вовсе избегают инверсии, делая текст монотонным, либо ошибочно выносят новую, фокусную информацию после сказуемого, нарушая коммуникативную логику фразы."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Bu ikinci hatayı somut bir örnekle açalım lütfen, Tarık Bey. Yüklem sonrası alana hangi ögeler yerleştirilebilir, hangileri kesinlikle yerleştirilemez?",
+      "uz": "Ushbu ikkinchi xatoni aniq bir misol bilan ochib bering, iltimos, Tarık bey. Kesimdan keyingi hududga qaysi bo‘laklarni joylashtirish mumkin, qaysilarini esa mutlaqo joylashtirib bo‘lmaydi?",
+      "ru": "Давайте раскроем эту вторую ошибку на конкретном примере, Тарык-бей. Какие члены предложения можно помещать после сказуемого, а какие категорически нельзя?"
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Memnuniyetle. Diyelim ki kütüphanede beklenen eski bir makaleden zaten söz ediyoruz; o zaman «Buldum sonunda aradığımız o makaleyi!» diyebiliriz. Çünkü «aradığımız o makale» artık eski bilgidir ve yüklem sonrasında arka planda kalabilir. Buna karşılık, muhataba ilk kez verdiğimiz belirsiz bir yeni nesneyi ya da «kim, ne, nerede» gibi soru sözcüklerini yüklemin arkasına atmak Türkçede doğal değildir; yani «Geldi kim?» yerine daima «Kim geldi?» demeliyiz.",
+      "uz": "Mamnuniyat bilan. Aytaylik, kutubxonada kutilayotgan eski bir maqola haqida allaqachon gaplashyapmiz; shunda «Buldum sonunda aradığımız o makaleyi!» («Nihoyat o‘sha qidirgan maqolamizni topdim!») deyishimiz mumkin. Chunki «qidirgan maqolamiz» endi ma’lum axborot va kesimdan keyin orqa planda qolishi mumkin. Aksincha, suhbatdoshga ilk bor berilayotgan noaniq yangi to‘ldiruvchini yoki «kim, ne, nerede» kabi so‘roq so‘zlarini kesim ortiga surish turk tilida tabiiy emas; ya’ni «Geldi kim?» emas, doim «Kim geldi?» deyishimiz lozim.",
+      "ru": "С удовольствием. Допустим, мы уже обсуждаем давно разыскиваемую статью; тогда вполне естественно сказать: «Buldum sonunda aradığımız o makaleyi!», потому что «та самая статья» — уже известная информация и может отойти на задний план после сказуемого. Напротив, выносить за сказуемое неопределённое новое дополнение или вопросительные слова «kim, ne, nerede» в турецком неестественно: вместо «Geldi kim?» всегда следует говорить «Kim geldi?»."
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Bir de prosodik, yani bürünsel katmanı eklemeliyiz. Sözel anlatımda odaklama yalnızca sözcük sırasıyla değil, ezgi düşüşü ve durak işaretiyle de desteklenir. Yüklem sonrası alana taşınan ögelerde ses perdesi belirgin biçimde alçalır; buna karşın yüklem öncesindeki odak noktası yüksek perdeyle belirginlik kazanır. Üstelik bir cümlede iki farklı ögeyi aynı anda vurgulamaya çalışmak odağı dağıtır.",
+      "uz": "Yana prosodik, ya’ni ohang-intonatsiya qatlamini ham qo‘shishimiz kerak. Og‘zaki bayonda fokuslash faqat so‘z tartibi bilan emas, ohang pasayishi va pauza chegarasi bilan ham quvvatlanadi. Kesimdan keyingi hududga ko‘chirilgan bo‘laklarda ovoz balandligi yaqqol pasayadi; aksincha, kesimdan oldingi fokus nuqtasi yuqori ohang bilan yaqqollik kasb etadi. Boz ustiga, bir gapda ikki xil bo‘lakni bir vaqtda urg‘ulashga urinish fokusni sochib yuboradi.",
+      "ru": "Стоит добавить и просодический уровень. В устной речи фокусирование поддерживается не только порядком слов, но и мелодическим спадом и паузами. Элементы после сказуемого произносятся с заметным понижением тона, тогда как фокус перед сказуемым выделяется более высоким тоном. Более того, попытка одновременно подчеркнуть два разных элемента в одной фразе размывает фокус."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Peki karşıt odak kurmak ve bir iddiayı tartışma ortamında keskinleştirmek istediğimizde hangi gelişmiş söz dizimsel araçlara başvuruyoruz?",
+      "uz": "Xo‘sh, ziddiyatli fokus yaratish va bahs muhitida bir da’voni keskinlashtirishni istaganimizda qaysi rivojlangan sintaktik vositalarga murojaat qilamiz?",
+      "ru": "А к каким продвинутым синтаксическим средствам мы прибегаем, когда нужно создать контрастивный фокус и заострить тезис в дискуссии?"
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "İki temel araç öne çıkar, Selin Hocam. Birincisi, özneyi yüklem öncesine çekip pekiştirmeli karşıtlık kurmak: «Taslağı kurul değil, doğrudan genel sekreter reddetti.» İkincisi ise ayrık cümle, yani ortaçla kurulan bölünmüş yapıdır: «Tartışmayı asıl alevlendiren, raporun son paragrafındaki o muğlak ifadeydi.» Bu yapı hem merakı tırmandırır hem de akılda kalıcı bir vurgu yaratır.",
+      "uz": "Ikki asosiy vosita oldinga chiqadi, Selin ustoz. Birinchisi, egani kesimdan oldinga olib chiqib, kuchaytirilgan ziddiyat qurish: «Taslağı kurul değil, doğrudan genel sekreter reddetti.» («Loyihani kengash emas, bevosita bosh kotib rad etdi.») Ikkinchisi esa ajratma gap, ya’ni sifatdosh bilan tuziladigan kleft qurilmadir: «Tartışmayı asıl alevlendiren, raporun son paragrafındaki o muğlak ifadeydi.» Bu tuzilma ham qiziqishni oshiradi, ham esda qolarli urg‘u yaratadi.",
+      "ru": "На первый план выходят два инструмента, Селин-ходжа. Первый — перенос подлежащего перед сказуемым с контрастным усилением: «Taslağı kurul değil, doğrudan genel sekreter reddetti». Второй — расщеплённое предложение на основе причастия: «Tartışmayı asıl alevlendiren, raporun son paragrafındaki o muğlak ifadeydi». Такая конструкция и усиливает интригу, и создаёт запоминающийся акцент."
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Ayrıca metin türü ve dil düzeyi ayrımını da unutmamak gerekir. Resmî yönetmeliklerde, mahkeme kararlarında ve hukuki sözleşmelerde nesnelliği korumak için kurallı düz cümle esastır. Buna karşın deneme, köşe yazısı, söyleşi ve etkili hitabet metinlerinde bilinçli yineleme ile dengeli bir devrik cümle seçimi anlatım gücünü ve duygusal yükü olağanüstü yükseltir.",
+      "uz": "Shuningdek, matn turi va til registri farqini ham unutmaslik lozim. Rasmiy nizomlar, sud qarorlari va huquqiy shartnomalarda xolislikni saqlash uchun to‘g‘ri tartibli gap asosiy qoidadir. Aksincha, esse, publitsistik maqola, suhbat va ta’sirchan notiqlik matnlarida ongli takror bilan me’yorli inversiyali gap tanlovi ifoda kuchi va emotsional yukni favqulodda oshiradi.",
+      "ru": "Нельзя забывать и о границе жанров и регистров. В официальных регламентах, судебных решениях и договорах ради объективности базовым остаётся прямой порядок слов. Напротив, в эссе, колумнистике, интервью и ораторской речи осознанный повтор и дозированная инверсия резко повышают выразительную силу и эмоциональную нагрузку."
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Küçük bir pratik ölçü önereyim: Bir metni yazdıktan sonra yüksek sesle okuyun. Eğer yüklemi başa ya da ortaya çektiğinizde dinleyicinin nefesi ve dikkati tam istediğiniz kavrama kilitleniyorsa o devrik yapı yerini bulmuştur; aksi hâlde yapay bir süslemeye dönüşür.",
+      "uz": "Kichik bir amaliy mezon taklif qilay: matnni yozib bo‘lgach, ovoz chiqarib o‘qing. Agar kesimni boshga yoki o‘rtaga olganingizda tinglovchining nafasi va diqqati aynan siz istagan tushunchaga qadalayotgan bo‘lsa, o‘sha inversiyali qurilma o‘rnini topgan; aks holda sun’iy bezakka aylanib qoladi.",
+      "ru": "Предложу простой практический критерий: прочтите написанный текст вслух. Если при выносе сказуемого в начало или середину внимание слушателя точно фиксируется на нужном понятии, инверсия удалась; в противном случае она превращается в искусственное украшательство."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok isabetli bir kapanış oldu. Özetle, Türkçede söz dizimsel esneklik başıboşluk değil; bilgi yapısı, bürünsel ezgi ve üslup bilinciyle yönetilen incelikli bir anlam mimarisidir. Değerli katkılarınız için hepinize teşekkür ediyorum.",
+      "uz": "Juda o‘rinli yakun bo‘ldi. Xulosa qilib aytganda, turk tilidagi sintaktik moslashuvchanlik tartibsizlik emas; axborot tuzilmasi, prosodik ohang va uslubiy ong bilan boshqariladigan nafis ma’no me’morchiligidir. Qimmatli hissalaringiz uchun barchangizga rahmat aytaman.",
+      "ru": "Прекрасное заключение. Подводя итог: синтаксическая гибкость турецкого языка — это не произвол, а тонкая архитектура смысла, управляемая информационной структурой, просодией и чувством стиля. Благодарю всех за ценный вклад."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_c1_22_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Kutubxona seminarida Tarık kesimdan keyingi hududga (`yüklem sonrası`) qaysi bo‘laklarni joylashtirish mumkinligi va qaysilarini joylashtirib bo‘lmasligi haqida qanday qoidani tushuntirdi?",
+    "textRu": "Какое правило о постпредикатной позиции (`yüklem sonrası`) объяснил Тарык на библиотечном семинаре?",
+    "options": [
+      "Kesimdan keyinga faqat avvaldan ma’lum, fonlashtirilgan eski axborot (`eski bilgi`) o‘tkazilishi mumkin; suhbatdoshga ilk bor berilayotgan noaniq yangi to‘ldiruvchi hamda «kim, ne, nerede» kabi so‘roq so‘zlarini kesim ortiga surish tabiiy emas",
+      "Kesimdan keyinga har doim so‘roq so‘zlari va eng muhim yangi axborot joylashtiriladi, ma’lum ega esa faqat gap o‘rtasida qoladi",
+      "Turk tilida inversiyali gap faqat she’riyatda joiz bo‘lib, og‘zaki nutq va esselarda har qanday bo‘lakni kesimdan keyinga o‘tkazish grammatik xato sanaladi",
+      "Kesimdan keyingi bo‘laklarda ovoz balandligi keskin ko‘tariladi va u gapning yagona ziddiyatli fokus nuqtasiga aylanadi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tarık 6-replikada «aradığımız o makale» kabi avvaldan ma’lum axborot kesimdan keyin orqa planda qolishi mumkinligini, ammo yangi noaniq to‘ldiruvchi va so‘roq so‘zlarini (`*Geldi kim?`) kesim ortiga qo‘yib bo‘lmasligini aniq tushuntiradi.",
+    "explanationRu": "В шестой реплике Тарык разъясняет, что в позицию после сказуемого выносится только данная, уже известная информация (`eski bilgi`), тогда как новое неопределённое дополнение и вопросительные слова (`*Geldi kim?`) туда ставить неестественно.",
+    "explanations": [
+      "To‘g‘ri! Kesimdan keyingi pozitsiya fonlashtirilgan `eski bilgi` uchun; yangi noaniq axborot va so‘roq so‘zlari esa `yüklem öncesi` da qoladi.",
+      "Bu axborot tuzilmasi qoidasiga mutlaqo teskari: yangi axborot va so‘roq so‘zlari kesimdan oldinda keladi.",
+      "Kerem ham, Tarık ham inversiya og‘zaki nutq va esselarda qonuniy hamda samarali uslubiy vosita ekanini ta’kidlashdi.",
+      "Defne aksincha kesimdan keyingi bo‘laklarda ovoz balandligi pasayishini (`ses perdesi alçalır`) aytdi."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Axborot Tuzilmasi · C1",
+      "badgeRu": "Информационная структура · C1",
+      "title": "Turk gapining 3 kommunikativ zonasi: Mavzu → Fokus → Fon",
+      "titleRu": "3 коммуникативные зоны турецкого предложения: Тема → Фокус → Фон",
+      "turkishText": "[Cümle başı: Konulaştırma / Eski bilgi]  +  [Yüklem öncesi: ODAK / Yeni bilgi]  +  [Yüklem]  +  [Yüklem sonrası: Arka plan / Eklemleme]",
+      "pronunciation": "«Ögeler eklerle bağlı olduğu için yer değiştirir ama her konumun anlam görevi ayrıdır!»",
+      "uzExplanation": "Turk tilida qo‘shimchalar bo‘lak vazifasini aniq belgilagani bois so‘z tartibi mexanik emas, pragmatik maqsadga xizmat qiladi: 1) **Gap boshi (`konulaştırma`)** — gap nima haqidaligini belgilaydi; 2) **Kesimdan oldingi o‘rin (`yüklem öncesi`)** — eng kuchli `cümle vurgusu` va `yeni bilgi` markazi; 3) **Kesimdan keyingi o‘rin (`yüklem sonrası`)** — avvaldan ma’lum qismni orqa planga surish (`arka plana atmak`) yoki hissiy-she’riy ohang berish.",
+      "ruExplanation": "Благодаря падежным аффиксам порядок слов в турецком управляется прагматикой: 1) **Начало предложения (`konulaştırma`)** задаёт тему; 2) **Позиция перед сказуемым (`yüklem öncesi`)** несёт главный фокус и новую информацию; 3) **Позиция после сказуемого (`yüklem sonrası`)** фонирует данную информацию или создаёт экспрессивно-разговорную мелодику."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Urg‘u Ko‘chirish · 4 Minimal Juftlik",
+      "badgeRu": "Смещение фокуса · 4 варианта",
+      "title": "Bir xil so‘zlar, 4 xil fokus: kesim oldiga nima kelsa, urg‘u o‘shanda!",
+      "titleRu": "Одни и те же слова — 4 разных фокуса: акцент всегда перед сказуемым",
+      "turkishText": "Bu raporu dün arşivde BEN buldum.  |  Ben bu raporu arşivde DÜN buldum.  |  Ben dün bu raporu ARŞİVDE buldum.  |  BULDUM sonunda o raporu!",
+      "pronunciation": "Yüklem öncesi = yüksek perde (fokus)  ·  Yüklem sonrası = alçak perde (arka plan)",
+      "uzExplanation": "Fe’l kesimli gapda asosiy urg‘u kesimdan darhol oldingi bo‘lakka tushadi: `BEN buldum` (men topdim, boshqasi emas), `DÜN buldum` (kecha topdim, bugun emas), `ARŞİVDE buldum` (arxivda topdim). Agar kesimning o‘zi gap boshiga chiqsa (`BULDUM sonunda o raporu!`), urg‘u harakatning amalga oshganiga qaratiladi, kesimdan keyingi ma’lum bo‘lak esa past ohangda aytiladi.",
+      "ruExplanation": "В глагольном предложении главный акцент падает на элемент непосредственно перед сказуемым (`BEN buldum`, `DÜN buldum`, `ARŞİVDE buldum`). При выносе сказуемого в начало (`BULDUM sonunda o raporu!`) фокус смещается на сам факт действия, а известная часть после него произносится с понижением тона."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Ayrık Cümle · Karşıt Odak",
+      "badgeRu": "Расщеплённое предложение · Контраст",
+      "title": "Ajratma gap (`ayrık cümle`) va ziddiyatli fokus (`karşıt odak`)",
+      "titleRu": "Расщеплённые конструкции (`ayrık cümle`) и контрастивный фокус",
+      "turkishText": "Tartışmayı alevlendiren, tam da bu cümleydi.  |  Kararı imzalayan kurul değil, doğrudan genel müdürdü.  |  Asıl mesele süre değil, ölçüt belirsizliğiydi.",
+      "pronunciation": "[-An / -dIk ortaç + fokus + ek-fiil] — eng kuchli akademik-ritorik urg‘u qolipi!",
+      "uzExplanation": "C1 bahslarida va esse tahlilida bitta dalilni keskin ajratib ko‘rsatish uchun **ajratma gap (`ayrık cümle`)** tuziladi: ma’lum voqea `-An / -dIk` sifatdoshi bilan gap boshiga olinadi, asosiy fokus esa gap oxiridagi ot kesimga ko‘chiriladi (`... alevlendiren, tam da bu cümleydi`). Ziddiyatli fokus (`karşıt odak`) esa `... değil, ...` juftligi bilan yanada o‘tkirlashadi.",
+      "ruExplanation": "Чтобы предельно заострить тезис в полемике уровня C1, используется расщеплённая конструкция (`ayrık cümle`): известная часть оформляется причастием на `-An / -dIk` в начале, а фокус выносится в именное сказуемое в конце (`... alevlendiren, tam da bu cümleydi`)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Uslub va Registr Chegarasi",
+      "badgeRu": "Стиль и границы регистров",
+      "title": "Qayerda `düz cümle`, qayerda `devrik tümce`?",
+      "titleRu": "Где уместна `düz cümle`, а где — `devrik tümce`?",
+      "turkishText": "düz cümle (mevzuat, rapor, sözleşme)  ↔  devrik tümce · ahenk · ritim · akışkanlık · duygusal yük · şiirsellik (deneme, hitabet, söyleşi)",
+      "pronunciation": "[a:-HENK · bü-rün-SEL · çar-pı-cı-LIK · a-kış-kan-LIK]",
+      "uzExplanation": "Qonun matnlari, ilmiy metodologiya va rasmiy hisobotlarda xolis aniqlik uchun `düz cümle` ustuvor. Biroq zamonaviy turk essesi (Nurullah Ataç an’anasi), publitsistik kolonkalar va ta’sirchan nutqlarda o‘lchovli `devriklik`, `yineleme` va `bürünsel` pauzalar matnga `ahenk`, `doğallık` va `etki gücü` beradi.",
+      "ruExplanation": "В нормативных актах, договорах и научных отчётах доминирует прямой порядок (`düz cümle`). В эссе, колумнистике и ораторской речи дозированная инверсия (`devriklik`), стилистический повтор (`yineleme`) и просодические паузы создают гармонию (`ahenk`), естественность и силу воздействия."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Fokus Qoidasi",
+      "badgeRu": "Узбекский ↔ Турецкий · Правило фокуса",
+      "title": "Yangi noaniq axborot va so‘roq so‘zini kesimdan keyinga surmang!",
+      "titleRu": "Не выносите новую неопределённую информацию и вопросительные слова за сказуемое!",
+      "turkishText": "Dün kütüphanede çok önemli bir belge buldum.  |  Bu öneriyi toplantıda kim savundu?  |  Buldum sonunda o aradığımız belgeyi!",
+      "pronunciation": "Yangi + noaniq (`bir belge`, `kim`) = FAQAT yüklem öncesi! Ma’lum (`o belgeyi`) = yüklem sonrası mumkin.",
+      "uzExplanation": "O‘zbek va turk tillari sintaktik jihatdan yaqin bo‘lsa-da, rus yoki ingliz tili ta’sirida o‘quvchilar ba’zan noaniq yangi to‘ldiruvchini kesimdan keyinga o‘tkazib yuborishadi (`*Buldum dün bir yeni makale`). Turk tilida kesimdan keyinga faqat tinglovchiga avvaldan tanish, aniqlik ko‘rsatkichli (`o belgeyi`, `bu raporu`) bo‘laklar o‘tishi mumkin; yangi noaniq bo‘laklar va so‘roq so‘zlari esa kesimdan oldinda turishi shart.",
+      "ruExplanation": "Под влиянием русского или английского порядка слов учащиеся нередко ставят неопределённое новое дополнение после сказуемого (`*Buldum dün bir yeni makale`). В турецком за сказуемое выносятся лишь известные, определённые элементы (`o belgeyi`), тогда как новое неопределённое дополнение и вопросительные слова обязаны стоять до сказуемого.",
+      "wrongUzbekTransfer": "Dün arşivde buldum çok ilginç bir belge ve sordu bana kim yazdı onu? (❌)",
+      "naturalTurkish": "Dün arşivde çok ilginç bir belge buldum; herkes de onu kimin yazdığını sordu."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Matn va Uslub!",
+      "badgeRu": "Ложные друзья · Текст и стиль!",
+      "title": "sıra (tartib/navbat/parta) ≠ sira (aslo)!  fıkra (latifa/kolonka/band) ≠ fikr!  sanat ≠ sanoat!",
+      "titleRu": "sıra (порядок/очередь/парта) ≠ узб. sira (вовсе); fıkra (анекдот/колонка/пункт) ≠ мысль; sanat ≠ промышленность!",
+      "turkishText": "öge sıralaması  |  asla  |  gazete fıkrası  |  fikir  |  söz sanatı  |  sanayi",
+      "pronunciation": "[sı-RA = tartib/navbat · as-LA: = sira/aslo · fık-RA = kolonka/latifa/band · sa-NAT = san’at]",
+      "uzExplanation": "1) Turkcha `sıra` — ketma-ketlik, navbat (`öge sıralaması`), maktab partasi yoki lahza (`o sırada`); o‘zbekcha «sira (= aslo, hech ham)» ning turkchasi esa `asla` yoki `hiç`! 2) Turkcha `fıkra` — «fikr» (`fikir / düşünce`) emas, balki hajviy latifa, gazetadagi qisqa publitsistik maqola yoki qonun moddasi bandi! 3) Turkcha `sanat` — nafis san’at (`söz sanatı`); «sanoat» esa `sanayi`!",
+      "ruExplanation": "1) Турецкое `sıra` — порядок, очередь, парта (`öge sıralaması`), а узбекское «sira» (вовсе, никогда) соответствует `asla / hiç`. 2) `Fıkra` — не «мысль» (`fikir`), а анекдот, газетная колонка или пункт статьи закона. 3) `Sanat` — искусство, тогда как промышленность — `sanayi`.",
+      "wrongUzbekTransfer": "Bu fıkrayı sira anlamadım; dil sanatı yerine sanayi kurallarını yazmışsınız. (❌)",
+      "naturalTurkish": "Bu fikri asla hafife almadım; ancak gazete fıkrasında dil sanatının inceliklerini ustalıkla işlemişsiniz."
+    }
+  ],
+  "grammarLab": {
+    "title": "Sintaktik atama zanjiri: konu → konulaş → konulaştır → konulaştırma → konulaştırmanın",
+    "titleRu": "Цепочка синтаксического термина: konu → konulaş → konulaştır → konulaştırma → konulaştırmanın",
+    "root": "konu",
+    "rootMeaningUz": "mavzu, tema",
+    "rootMeaningRu": "тема, предмет речи",
+    "harmonyType": "2-way + 4-way + ünsüz benzeşmesi (ş → t) + kaynaştırma (n)",
+    "chain": [
+      {
+        "suffix": "-laş",
+        "surfaceForm": "konulaş",
+        "triggerVowel": "u (kalın) → -laş (isimden oluş fiili)",
+        "ruleNoteUz": "Qalin «u» unlisidan keyin `-laş` qo‘shilib «mavzuga aylanmoq» fe’lini hosil qiladi.",
+        "ruleNoteRu": "После твёрдой «u» суффикс `-laş` образует глагол «становиться темой».",
+        "meaningUz": "mavzuga aylanmoq",
+        "meaningRu": "становиться темой"
+      },
+      {
+        "suffix": "-tır",
+        "surfaceForm": "konulaştır",
+        "triggerVowel": "a (kalın, düz) + sert ünsüz «ş» → -tır (ettirgen)",
+        "ruleNoteUz": "Jarangsiz «ş» undoshidan keyin orttirma `-dır` jarangsizlashib `-tır` shaklini oladi: «mavzuga aylantirmoq, topikalizatsiya qilmoq».",
+        "ruleNoteRu": "После глухой «ş» понудительный суффикс `-dır` оглушается в `-tır`: «топикализировать, выносить в позицию темы».",
+        "meaningUz": "topikalizatsiya qilmoq, gap boshida mavzu qilib ajratmoq",
+        "meaningRu": "топикализировать, выносить в тему"
+      },
+      {
+        "suffix": "-ma",
+        "surfaceForm": "konulaştırma",
+        "triggerVowel": "ı (kalın) → -ma (isim-fiil)",
+        "ruleNoteUz": "Harakat nomi qo‘shimchasi `-ma` qo‘shilib tilshunoslik atamasi — «topikalizatsiya» ni hosil qiladi.",
+        "ruleNoteRu": "Отглагольный аффикс `-ma` образует лингвистический термин «топикализация».",
+        "meaningUz": "topikalizatsiya (gap boshiga mavzu olib chiqish)",
+        "meaningRu": "топикализация"
+      },
+      {
+        "suffix": "-nın",
+        "surfaceForm": "konulaştırmanın",
+        "triggerVowel": "a (kalın, düz, ünlüyle biter) → n + -ın (tamlayan)",
+        "ruleNoteUz": "Unli bilan tugagan atamaga «n» bog‘lovchi undoshi orqali qaratqich kelishigi `-nın` ulanadi: «topikalizatsiyaning».",
+        "ruleNoteRu": "К основе на гласную через «n» присоединяется родительный падеж `-nın`: «топикализации».",
+        "meaningUz": "topikalizatsiyaning",
+        "meaningRu": "топикализации (род. п.)"
+      }
+    ],
+    "challengePromptUz": "«Suhbatda hamma biladigan ma’ruzani **kecha emas, ikki kun oldin** topshirganimizni» keskin urg‘ulash uchun qaysi bo‘laklar tartibi eng to‘g‘ri?",
+    "challengePromptRu": "Какой порядок слов точнее всего выделяет контрастивный фокус «сдали не вчера, а два дня назад»?",
+    "challengeStem": "Raporu dün değil, ___ teslim ettik.",
+    "challengeOptions": [
+      "iki gün önce",
+      "teslim iki gün önce",
+      "raporu iki gün önce",
+      "kim iki gün önce"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "Ziddiyatli fokus (`dün değil, iki gün önce`) bevosita kesim (`teslim ettik`) oldidagi `yüklem öncesi` pozitsiyasiga qo‘yilganda eng aniq urg‘u beradi.",
+    "explanationRu": "Контрастивный фокус (`dün değil, iki gün önce`) ставится непосредственно перед сказуемым (`teslim ettik`) в предсказуемостной позиции."
+  },
+  "speaking": {
+    "scenario": "Tahririyat yig‘ilishida matndagi urg‘u nuqtasi va inversiyali yakuniy gapni uslubiy jihatdan asoslash",
+    "scenarioRu": "Стилистическое обоснование смещения фокуса и инвертированной концовки на редакционной планёрке",
+    "targetPhrase": "Resmî raporda nesnelliği korumak için düz cümle kurmalıyız; ancak kapanış denemesinde vurguyu özneye çekip ölçülü bir devrik tümceyle metnin etki gücünü keskinleştirebiliriz.",
+    "pronunciationGuide": "[res-Mİ: ra-por-da nes-nel-li-Yİ ko-ru-mak i-çin DÜZ cüm-le kur-ma-LI-yız · AN-cak ka-pa-nış de-ne-me-sin-de vur-gu-yu öz-ne-YE çe-kip öl-çü-lü bir dev-RİK tüm-cey-le met-nin et-Kİ gü-cü-nü kes-kin-leş-ti-re-bi-Lİ-riz]",
+    "meaningUz": "Rasmiy hisobotda xolislikni saqlash uchun to‘g‘ri tartibli gap tuzishimiz lozim; biroq yakuniy esseda urg‘uni egaga ko‘chirib, me’yorli inversiyali gap orqali matnning ta’sir quvvatini keskinlashtira olamiz.",
+    "meaningRu": "В официальном отчёте для сохранения объективности следует использовать прямой порядок слов; однако в заключительном эссе мы можем перенести акцент на подлежащее и усилить выразительность текста дозированной инверсией.",
+    "roleplayPromptTr": "Dergimizin edebiyat editörü, yazdığınız denemedeki iki devrik cümleyi «dil bilgisi kuralına aykırı» diyerek düz cümleye çevirmek istiyor. Yazar olarak bilgi yapısı, odak noktası ve ahenk açısından bu bilinçli tercihinizi nazik ama ikna edici biçimde nasıl savunursunuz?",
+    "roleplayPromptUz": "Jurnalimizning adabiy muharriri siz yozgan essedagi ikkita inversiyali gapni «grammatika qoidasiga zid» deb to‘g‘ri tartibli gapga aylantirmoqchi. Muallif sifatida axborot tuzilmasi, fokus nuqtasi va ohangdorlik nuqtayi nazaridan ushbu ongli tanlovingizni muloyim, ammo ishonarli tarzda qanday himoya qilasiz?",
+    "roleplayPromptRu": "Литературный редактор журнала хочет переделать два инвертированных предложения в вашем эссе в прямой порядок, назвав их «нарушением грамматики». Как автор, вежливо, но убедительно защитите свой осознанный выбор с позиций информационной структуры, фокуса и благозвучия.",
+    "modelReplies": [
+      "Öneriniz için teşekkür ederim; elbette akademik bir yönetmelik yazıyor olsaydık baştan sona düz cümle kullanırdık. Ancak bu metin bir deneme ve o iki cümlede yüklemden sonra bıraktığım ögeler zaten paragrafın başında verilmiş eski bilgidir. Yüklemi ortaya çekerek hem asıl odak noktasını belirginleştirdim hem de metne konuşma dilinin ahengini ve akışkanlığını kattım.",
+      "Hassasiyetinizi anlıyorum; ne var ki Türkçede devriklik bir hata değil, Nurullah Ataç'tan beri deneme türünün köklü bir anlatım aracıdır. İzninizle bu iki cümleyi birlikte yüksek sesle okuyalım: Kurallı hâle getirdiğimizde duygusal yük ve ritim zayıflıyor; oysaki mevcut diziliş okurun dikkatini tam istediğimiz kavrama kilitliyor."
+    ],
+    "tipsUz": [
+      "Og‘zaki taqdimotda `yüklem öncesi` dagi fokus so‘zini ovoz balandligini biroz oshirib, `yüklem sonrası` dagi eski axborotni esa pastroq ohangda va tezroq talaffuz qiling (`bürünsel` qarama-qarshilik!).",
+      "Muharrir bilan bahsda diplomatik yumshatish qoliplarini («Hassasiyetinizi anlıyorum; ne var ki...», «İzninizle yüksek sesle okuyalım...») ishlating."
+    ],
+    "tipsRu": [
+      "В устной речи интонационно поднимайте тон на слове в фокусе (`yüklem öncesi`) и понижайте на постпредикатном фоне (`yüklem sonrası`).",
+      "При споре с редактором применяйте дипломатичные формулы смягчения («Hassasiyetinizi anlıyorum; ne var ki...», «İzninizle...»)."
+    ]
+  },
+  "reading": {
+    "title": "Türkçe Söz Diziminde Özgürlük ve Disiplin: Devrik Tümce, Bilgi Yapısı ve Odaklanma Sanatı",
+    "titleRu": "Свобода и дисциплина в турецком синтаксисе: инверсия, информационная структура и искусство фокусирования",
+    "passageTr": "Türkçe söz dizimini ileri düzeyde kavramaya çalışan pek çok araştırmacı ve öğrenci, ilk bakışta çelişkili görünen bir gerçekle yüzleşir: Bir yanda dil bilgisi kitaplarının titizlikle öğrettiği kurallı özne-nesne-yüklem dizilişi, öte yanda gündelik konuşmadan çağdaş deneme ve şiire dek uzanan son derece canlı bir devrik tümce geleneği vardır. Oysa yakından bakıldığında bu iki eğilim arasında bir çatışma değil, incelikli bir iş bölümü bulunur. Türkçenin sondan eklemeli yapısı, her ögenin cümle içindeki görevini durum ve iyelik ekleriyle açıkça işaretlediği için sözcükler anlam bulanıklığına yol açmadan yer değiştirebilir; ancak bu söz dizimsel esneklik asla gelişigüzel bir serbestlik değildir. Tam tersine, öge sıralamasındaki her küçük değişiklik, cümlenin bilgi yapısını, odak noktasını ve okur üzerindeki duygusal etkisini köklü biçimde dönüştürür.\n\nModern dil biliminin bilgi yapısı kuramı, Türkçe tümceyi üç temel iletişim alanına ayırarak bu mimariyi berraklaştırır. Birinci alan, cümlenin sol kenarında yer alan konulaştırma bölgesidir; konuşmacı veya yazar, söylemin çerçevesini belirleyen ve muhatabın zihninde hâlihazırda var olan eski bilgiyi genellikle bu konuma yerleştirir. İkinci ve iletişimsel açıdan en yüklü alan, yüklem öncesi konumdur: Dinleyicinin ilk kez duyduğu yeni bilgi, cevap bekleyen soru sözcükleri ve karşıt odak taşıyan ögeler bu noktaya çekildiğinde en güçlü cümle vurgusunu kazanır. Örneğin aynı dört sözcükle kurulan «Tutanakları dün komisyon inceledi» cümlesinde odak incelemeyi yapan organdayken «Komisyon tutanakları dün inceledi» dizilişinde zaman bilgisi ön plana çıkar. Üçüncü alan ise yüklem sonrası bölgedir; burada yer alan ögeler iletişimsel değer bakımından bilinçli olarak arka plana atılır. Bu nedenle konuşmada zaten bilinen bir özne ya da belirli bir nesne yüklemin arkasına bırakılabilir; hâlbuki henüz tanımlanmamış belirsiz bir yeni nesneyi veya bir soru sözcüğünü yüklem sonrasına taşımak Türkçenin doğal söz dizimsel sezgisiyle bağdaşmaz.\n\nOdaklama yalnızca öge yer değiştirmesiyle sınırlı değildir; bürünsel ögeler ile ayrık cümle yapıları da bu sistemin ayrılmaz parçalarıdır. Konuşma dilinde yüklem öncesindeki odak noktası yüksek ezgi ve belirgin bir vurguyla yükselirken yüklem sonrası alana eklenen açıklamalar alçak bir tonda ve kısa bir durak işareti sonrasında aktarılır. Yazı dilinde ses tonunun yokluğunu telafi etmek isteyen usta yazarlar ise ortaçlara dayanan ayrık cümlelere ve pekiştirmeli karşıt odaklara başvururlar. Söz gelimi «Krizi büyüten şey bütçe daralması değil, kurumlar arasındaki eş güdüm eksikliğiydi» tümcesi, okurun dikkatini adım adım son ögeye yönlendirerek hem mantıksal belirginliği hem de akılda kalıcılığı keskinleştirir.\n\nTürk edebiyat tarihinde devrik tümce tartışmasının dönüm noktası, yirminci yüzyılın ortasında Nurullah Ataç'ın kaleme aldığı öncü denemelerdir. Ataç, okullarda dayatılan kalıpçı kurallı dizilişin yazı dilini konuşma dilinin soluğundan kopardığını savunarak devrikliğin bilinçli bir estetik tercih olduğunu kanıtlamıştır. Gerçekten de art arda gelen onlarca uzun düz cümle metnin ritmini ağırlaştırır ve okuru yorar; buna karşılık ölçülü devrik tümceler, dengeli yinelemeler ve sürpriz yüklem başa çekmeleri anlatıma akışkanlık, ahenk ve incelikli bir şiirsellik katar. Ne var ki bu araç ancak metin türüne uygun kullanıldığında değer taşır. Resmî yönetmelikler, hukuki sözleşmeler ve teknik raporlar yoruma kapalı nesnellik gerektirdiği için düz cümle disiplinini korur; oysaki deneme, eleştiri, söyleşi ve hitabet metinlerinde bilinçli odak kaydırması, kuru bir bilgi aktarımını unutulmaz bir söyleyiş biçimine dönüştüren en güçlü anahtardır.",
+    "question": {
+      "id": "q_tr_c1_22_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Maqolaning ikkinchi xatboshisida bayon etilgan axborot tuzilmasi nazariyasiga ko‘ra, turk gapidagi uch kommunikativ hudud qaysi qatorda 100% to‘g‘ri taqsimlangan?",
+      "textRu": "В каком варианте на 100% верно распределены три коммуникативные зоны турецкого предложения согласно второму абзацу статьи?",
+      "options": [
+        "Gap boshi (`konulaştırma`) — ma’lum axborot va mavzu doirasi; kesimdan oldingi o‘rin (`yüklem öncesi`) — yangi axborot, so‘roq so‘zlari va asosiy fokus; kesimdan keyingi o‘rin (`yüklem sonrası`) — ongli ravishda orqa planga o‘tkazilgan ma’lum axborot",
+        "Gap boshi — faqat so‘roq so‘zlari; kesimdan oldingi o‘rin — fonlashtirilgan eski axborot; kesimdan keyingi o‘rin — eng kuchli ziddiyatli fokus va yangi noaniq to‘ldiruvchi",
+        "Uchala hudud ham o‘zaro to‘liq almashtirilishi mumkin, chunki turk tilida bo‘laklar tartibi ma’no va urg‘uga hech qanday ta’sir ko‘rsatmaydi",
+        "Kesimdan keyingi hudud faqat qonun va rasmiy nizomlarda ishlatiladi, gap boshi esa faqat she’riy misralarga xosdir"
+      ],
+      "correctIndex": 0,
+      "explanation": "2-xatboshida aynan shu uch hudud — gap boshida `konulaştırma` (`eski bilgi`), `yüklem öncesi` da `yeni bilgi` / so‘roq so‘zlari / `karşıt odak`, `yüklem sonrası` da esa orqa planga surilgan ma’lum bo‘laklar — aniq tizimlashtirilgan.",
+      "explanationRu": "Во втором абзаце именно так распределены зоны: начало — топикализация (`eski bilgi`), перед сказуемым — новая информация и главный фокус (`yüklem öncesi`), после сказуемого — фонирование известной информации (`yüklem sonrası`).",
+      "explanations": [
+        "To‘g‘ri! Uchala sintaktik-kommunikativ hududning vazifasi matnga 100% mos.",
+        "Bu variantda `yüklem öncesi` va `yüklem sonrası` ning vazifalari teskarisiga almashtirilgan.",
+        "1-xatboshida bo‘laklar almashinuvi tasodifiy emas, har bir kichik o‘zgarish axborot tuzilmasi va urg‘uni tubdan o‘zgartirishi aytilgan.",
+        "4-xatboshiga ko‘ra qonun va nizomlarda aksincha `düz cümle` (to‘g‘ri tartib) saqlanadi."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_c1_22_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Uchinchi xatboshiga ko‘ra, yozma matnda og‘zaki nutqdagi ovoz ohangi (`ezgi`) yo‘qligini qoplash uchun mahoratli mualliflar qanday sintaktik vositalarga murojaat qiladilar?",
+        "textRu": "К каким синтаксическим средствам, согласно третьему абзацу, прибегают опытные авторы в письменной речи, чтобы компенсировать отсутствие голосовой интонации?",
+        "options": [
+          "Sifatdoshlarga tayangan ajratma gaplar (`ayrık cümle`) hamda kuchaytirilgan ziddiyatli fokus (`pekiştirmeli karşıt odak`) qurilmalariga",
+          "Barcha gaplarni faqat bitta fe’l va ikkita ot bilan cheklash hamda sifatdoshlardan butunlay voz kechishga",
+          "Har bir so‘zdan keyin undov belgisi qo‘yib, barcha kesimlarni gap boshiga majburiy ko‘chirishga",
+          "Kelishik qo‘shimchalarini tushirib qoldirib, inglizcha so‘z tartibini to‘g‘ridan-to‘g‘ri ko‘chirishga"
+        ],
+        "correctIndex": 0,
+        "explanation": "3-xatboshida «Yazı dilinde ses tonunun yokluğunu telafi etmek isteyen usta yazarlar ise ortaçlara dayanan ayrık cümlelere ve pekiştirmeli karşıt odaklara başvururlar» deb ochiq ko‘rsatilgan.",
+        "explanationRu": "В третьем абзаце прямо указано: для компенсации отсутствия интонации на письме авторы используют расщеплённые предложения на основе причастий (`ayrık cümle`) и усиленный контрастивный фокус.",
+        "explanations": [
+          "To‘g‘ri! Sifatdoshli `ayrık cümle` va `pekiştirmeli karşıt odak` yozma matnda aniq mantiqiy urg‘u va esda qolarlilik yaratadi.",
+          "Matnda sifatdoshlardan voz kechish emas, aksincha ularga tayangan `ayrık cümle` tuzish tavsiya etiladi.",
+          "Undov belgilari bilan barcha kesimlarni boshga ko‘chirish haqida hech narsa deyilmagan.",
+          "1-xatboshida aynan kelishik va egalik qo‘shimchalari turk sintaktik erkinligining asosi ekani ta’kidlangan."
+        ]
+      },
+      {
+        "id": "q_tr_c1_22_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "To‘rtinchi xatboshida Nurullah Ataçning xizmati va inversiyali gapning janr chegaralari qanday baholangan?",
+        "textRu": "Как в четвёртом абзаце оцениваются роль Нуруллаха Атача и жанровые границы инверсии?",
+        "options": [
+          "Ataç inversiyaning ongli estetik tanlov ekanini isbotlagan; biroq bu vosita esse, tanqid, suhbat va notiqlikda samarali bo‘lsa-da, qonun, shartnoma va texnik hisobotlarda xolislik uchun `düz cümle` intizomi saqlanadi",
+          "Ataç rasmiy qonunlar va sud qarorlarida ham faqat devrik cümle ishlatishni majburiy qilib qo‘ygan",
+          "Ataç devrik cümle ni yozma tildan butunlay chiqarib tashlash tarafdori bo‘lgan",
+          "Matnga ko‘ra devrik cümle zamonaviy turk esselarida ham ritmni og‘irlashtirib o‘quvchini charchatadi"
+        ],
+        "correctIndex": 0,
+        "explanation": "4-xatboshida Ataç inversiyaning ongli estetik tanlov ekanini isbotlagani, lekin bu vosita faqat matn turiga mos kelganda qimmatli bo‘lib, rasmiy-huquqiy matnlarda `düz cümle` saqlanishi kerakligi ta’kidlangan.",
+        "explanationRu": "В четвёртом абзаце отмечено, что Атач доказал эстетическую осознанность инверсии, однако её ценность зависит от жанра: в законах и отчётах сохраняется `düz cümle`, а в эссе, критике и риторике инверсия усиливает стиль.",
+        "explanations": [
+          "To‘g‘ri! Ataçning tarixiy o‘rni ham, rasmiy va badiiy-publitsistik janrlar o‘rtasidagi chegara ham aniq aks etgan.",
+          "Matnda rasmiy nizom, shartnoma va texnik hisobotlarda aksincha `düz cümle` intizomi saqlanishi qayd etilgan.",
+          "Ataç inversiyaga qarshi emas, aksincha uning eng yirik himoyachisi va kashshofi bo‘lgan.",
+          "Ritmni og‘irlashtirib o‘quvchini charchatadigan narsa — ketma-ket keladigan uzun `düz cümle` lar ekani yozilgan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_c1_22_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "hard",
+      "text": "Ajratma gap (`ayrık cümle`), ziddiyatli fokus (`karşıt odak`), nuqtali vergul va SOMBAHÇEMİ bog‘lovchisini birlashtiruvchi C1 darajasidagi turkcha jumlani to‘g‘ri tartibda tuzing («Munozarani aslida alangalatgan narsa budjet taqchilligi emas, hisobotning yakuniy xatboshisidagi o‘sha noaniq ifoda edi; holbuki kengash a’zolari bu tafsilotni avvalboshdan orqa planga surib qo‘ygan edilar»):",
+      "textRu": "Соберите в правильном порядке предложение уровня C1 с расщеплённой конструкцией (`ayrık cümle`), контрастивным фокусом, точкой с запятой и союзом `hâlbuki`:",
+      "orderedTokens": [
+        "Tartışmayı asıl alevlendiren",
+        "bütçe daralması değil,",
+        "raporun son paragrafındaki o muğlak ifadeydi;",
+        "hâlbuki kurul üyeleri bu ayrıntıyı",
+        "baştan beri arka plana atmışlardı"
+      ],
+      "acceptedAnswers": [
+        "Tartışmayı asıl alevlendiren bütçe daralması değil, raporun son paragrafındaki o muğlak ifadeydi; hâlbuki kurul üyeleri bu ayrıntıyı baştan beri arka plana atmışlardı.",
+        "Tartışmayı asıl alevlendiren bütçe daralması değil, raporun son paragrafındaki o muğlak ifadeydi; hâlbuki kurul üyeleri bu ayrıntıyı baştan beri arka plana atmışlardı"
+      ],
+      "explanation": "Gap sifatdoshli ajratma mavzu (`Tartışmayı asıl alevlendiren`) bilan ochiladi, ziddiyatli inkor (`bütçe daralması değil,`) orqali asosiy fokus (`raporun son paragrafındaki o muğlak ifadeydi;`) keskinlashtiriladi va nuqtali verguldan so‘ng `hâlbuki` li qo‘shma qism bilan yakunlanadi.",
+      "explanationRu": "Предложение открывается причастной темой (`Tartışmayı asıl alevlendiren`), через контрастное отрицание (`bütçe daralması değil,`) выводит главный фокус (`... o muğlak ifadeydi;`) и завершается контрастной частью с `hâlbuki`.",
+      "wrongFeedback": "Avval sifatdoshli ajratma boshlanishni («Tartışmayı asıl alevlendiren»), so‘ng ziddiyatli inkorni («bütçe daralması değil,»), keyin nuqtali vergul bilan tugagan asosiy fokusni, oxirida esa «hâlbuki» li davomini joylashtiring.",
+      "wrongFeedbackRu": "Начните с причастной части («Tartışmayı asıl alevlendiren»), затем поставьте контрастное отрицание, фокусную часть с точкой с запятой и завершите оборотом с «hâlbuki»."
+    },
+    "freePrompt": {
+      "id": "q_tr_c1_22_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 200,
+      "text": "Siz universitetning yozma nutq va uslubiyat markazi uchun «Akademik ve Edebî Metinlerde Öge Sıralaması, Odaklama ve Devrik Tümce Kullanımı» mavzusida kamida 200 so‘zlik C1 darajadagi turkcha tahliliy maqola yozing. Matningizda: 1) `düz cümle` va `devrik tümce` ning janr chegaralarini solishtiring; 2) `yüklem öncesi` (yangi axborot / fokus) hamda `yüklem sonrası` (orqa planga o‘tkazilgan eski axborot) farqini aniq misollar bilan ko‘rsating; 3) matn ichida kamida bitta ongli `ayrık cümle` va bitta me’yorli `devrik tümce` qo‘llang; 4) TDK imlosiga (`hâlbuki`, `hâlâ`, `resmî`, `edebî`, nuqtali vergul) qat’iy amal qiling.",
+      "textRu": "Напишите для университетского центра письма и стилистики аналитическую статью на турецком языке (минимум 200 слов) на тему «Akademik ve Edebî Metinlerde Öge Sıralaması, Odaklama ve Devrik Tümce Kullanımı». Сопоставьте жанровые границы `düz cümle` и `devrik tümce`, на примерах раскройте различие между `yüklem öncesi` и `yüklem sonrası`, используйте хотя бы одну осознанную конструкцию `ayrık cümle` и одну дозированную `devrik tümce`, соблюдая орфографию TDK.",
+      "contextSnippet": "Tavsiya etilgan reja: 1) Sintaktik moslashuvchanlik va axborot tuzilmasi → 2) `yüklem öncesi` vs `yüklem sonrası` va `karşıt odak` → 3) Rasmiy hisobot vs badiiy esse chegarasi hamda `ayrık cümle` va `devrik tümce` misoli.",
+      "sampleResponse": "Türkçede öge sıralaması, ileri düzey yazarların metin üzerindeki anlam hâkimiyetini belirleyen en incelikli söz dizimsel araçtır. Pek çok öğrenci kurallı düz cümleyi tek geçerli ölçüt sanır; hâlbuki sondan eklemeli dil yapısı sayesinde ögelerin yer değiştirmesi bir kural ihlali değil, bilgi yapısını yöneten bilinçli bir tercihtir. Bir tümcenin iletişim gücünü belirleyen temel unsur, hangi bilginin eski hangisinin yeni olduğunu doğru konumlandırmaktır.\n\nTürkçe söz diziminde cümle başı konulaştırma alanıdır; okurun zihninde hâlihazırda yerleşik olan kavram burada çerçevelenir. Buna karşılık yüklem öncesi konum, yeni bilgiyi ve karşıt odağı taşıyan asıl odak noktasıdır. Söz gelimi «Raporu dün genel kurul değil, bağımsız denetçi onayladı» cümlesinde özne yüklemin hemen önüne çekilerek sorumluluk keskinleştirilmiştir. Öte yandan yüklem sonrası alan, zaten bilinen ögeleri arka plana atmak için ayrılmıştır; bu yüzden belirsiz yeni bir nesneyi veya bir soru sözcüğünü yüklemin arkasına bırakmak metnin doğallığını zedeler.\n\nMetin türü de bu seçimde belirleyici rol oynar. Resmî yönetmelikler, mahkeme kararları ve teknik raporlar yoruma kapalı nesnellik gerektirdiğinden düz cümle disiplinini korur. Ne var ki edebî deneme, köşe yazısı ve hitabet metinlerinde durum farklıdır: Okurun zihninde kalıcı bir iz bırakan şey, kuru bilgi yığını değil ritim ile ahengin birleştiği özgün bir söyleyiş biçimidir. Unutmamak gerekir ki yerinde kurulan bir devrik tümce, donuk bir paragrafa anında canlılık katar; yaşar o cümle okurun hafızasında uzun yıllar boyunca. Dolayısıyla C1 düzeyindeki bir yazar, hem kurallı söz diziminin berraklığına hem de devrikliğin ölçülü anlatım gücüne aynı ustalıkla hâkim olmalıdır.",
+      "rubricCriteria": [
+        {
+          "id": "c1_22_w_c1",
+          "labelUz": "Kamida 200 ta turkcha so‘z, C1 uslubiyat tahlili registri va aniq uch qismli tuzilma",
+          "labelRu": "Минимум 200 турецких слов, регистр стилистического анализа C1 и чёткая трёхчастная структура"
+        },
+        {
+          "id": "c1_22_w_c2",
+          "labelUz": "`konulaştırma`, `yüklem öncesi` (yangi axborot / fokus) va `yüklem sonrası` (eski axborotni orqa planga surish) aniq misollar bilan tushuntirilgan",
+          "labelRu": "Чётко объяснены и проиллюстрированы `konulaştırma`, `yüklem öncesi` и `yüklem sonrası`"
+        },
+        {
+          "id": "c1_22_w_c3",
+          "labelUz": "Matnda kamida bitta tabiiy `ayrık cümle` va bitta o‘rinli `devrik tümce` hamda `düz cümle` janr chegarasi ko‘rsatilgan",
+          "labelRu": "В тексте органично употреблены `ayrık cümle` и дозированная `devrik tümce`, разграничены жанры"
+        },
+        {
+          "id": "c1_22_w_c4",
+          "labelUz": "TDK imlosi (`hâlbuki`, `hâlihazırda`, `resmî`, `edebî`, `hâkim`, nuqtali vergul) xatosiz qo‘llangan",
+          "labelRu": "Безошибочно соблюдены нормы TDK (`hâlbuki`, `resmî`, `edebî`, `hâkim`, точка с запятой)"
+        }
+      ],
+      "explanation": "Namunaviy matn 230 dan ortiq so‘zdan iborat bo‘lib, axborot tuzilmasining uch zonasini, `karşıt odak`, `ayrık cümle` («Okurun zihninde kalıcı bir iz bırakan şey...») hamda o‘rinli `devrik tümce` («yaşar o cümle okurun hafızasında uzun yıllar boyunca») ni ham nazariy, ham amaliy jihatdan namoyish etgan.",
+      "explanationRu": "Образец объёмом более 230 слов раскрывает три зоны информационной структуры и на практике демонстрирует контрастивный фокус, `ayrık cümle` и уместную `devrik tümce`."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_c1_22_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek talaba turk tilida inversiyali gap tuzaman deb yangi noaniq to‘ldiruvchini (`yeni bir çalışma`) va so‘roq so‘zini (`kim`) kesimdan keyinga o‘tkazib yubordi. Axborot tuzilmasi va fokus qoidasiga to‘liq mos to‘g‘ri turkcha variantni tanlang:",
+      "textRu": "Ученик попытался построить инверсию, но ошибочно вынес неопределённое новое дополнение (`yeni bir çalışma`) и вопросительное слово (`kim`) после сказуемого. Выберите верный вариант:",
+      "sentenceWithError": "Dün kütüphanede inceledim yeni bir çalışma ama hâlâ bilmiyoruz bunu önerdi kim?",
+      "options": [
+        "Dün kütüphanede yeni bir çalışma inceledim ama bunu kimin önerdiğini hâlâ bilmiyoruz.",
+        "Dün kütüphanede inceledim yeni bir çalışma ama hâlâ bilmiyoruz önerdi kim bunu?",
+        "Yeni bir çalışma dün kütüphanede inceledim ama bilmiyoruz hâlâ kim önerdi bunu?",
+        "Dün inceledim kütüphanede yeni bir çalışma ama bunu önerdi kim hâlâ bilmiyoruz."
+      ],
+      "correctIndex": 0,
+      "explanation": "Yangi noaniq to‘ldiruvchi (`yeni bir çalışma`) kesim (`inceledim`) dan oldin kelishi shart; o‘zlashtirma so‘roq qismi esa turk sintaksisida sifatdoshli nominalizatsiya bilan (`bunu kimin önerdiğini`) beriladi.",
+      "explanationRu": "Новое неопределённое дополнение (`yeni bir çalışma`) должно стоять непосредственно перед сказуемым (`inceledim`), а косвенный вопрос в турецком оформляется причастной номинализацией (`bunu kimin önerdiğini`).",
+      "explanations": [
+        "To‘g‘ri! Yangi to‘ldiruvchi `yüklem öncesi` da, bilvosita so‘roq esa to‘g‘ri nominalizatsiya bilan qurilgan.",
+        "Ikkala xato ham saqlanib qolgan: yangi noaniq obyekt ham, so‘roq so‘zi ham kesimdan keyinda turibdi.",
+        "Noaniq to‘ldiruvchi `yeni bir çalışma` gap boshiga emas, kesim oldiga qo‘yilishi kerak va ikkinchi qism kalkalangan.",
+        "Kesimdan keyinga noaniq obyekt va so‘roq so‘zini qo‘yish turk axborot tuzilmasini buzadi."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_c1_22_001",
+      "lemma": "devrik tümce",
+      "pos": "tamlama",
+      "uz": "inversiyali gap, kesimi oxirda kelmaydigan gap",
+      "ru": "инвертированное предложение (со сказуемым не в конце)",
+      "exampleTr": "Usta denemeciler anlatıma canlılık kazandırmak amacıyla sıkça devrik tümce kurarlar.",
+      "exampleUz": "Mohir esseistlar bayonga jonlilik bag‘ishlash maqsadida tez-tez inversiyali gap tuzadilar.",
+      "exampleRu": "Опытные эссеисты часто строят инвертированные предложения, чтобы придать изложению живость.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_002",
+      "lemma": "düz cümle",
+      "pos": "tamlama",
+      "uz": "to‘g‘ri tartibli gap (kesimi oxirida keladigan gap)",
+      "ru": "предложение с прямым порядком слов",
+      "exampleTr": "Resmî raporlarda nesnel tonu korumak için çoğunlukla düz cümle tercih edilir.",
+      "exampleUz": "Rasmiy hisobotlarda xolis ohangni saqlash uchun ko‘pincha to‘g‘ri tartibli gap tanlanadi.",
+      "exampleRu": "В официальных отчётах для сохранения объективного тона обычно предпочитают предложения с прямым порядком слов.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_003",
+      "lemma": "devriklik",
+      "pos": "isim",
+      "uz": "inversiya hodisasi, gap bo‘laklari tartibining o‘zgarishi",
+      "ru": "инверсионность, инверсия порядка слов",
+      "exampleTr": "Türkçede devriklik bir dil kusuru değil bilinçli bir biçem aracıdır.",
+      "exampleUz": "Turk tilida inversiya til nuqsoni emas, ongli uslubiy vositadir.",
+      "exampleRu": "В турецком языке инверсия — это не языковой изъян, а осознанное стилистическое средство.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_004",
+      "lemma": "öge sıralaması",
+      "pos": "tamlama",
+      "uz": "gap bo‘laklari ketma-ketligi",
+      "ru": "порядок членов предложения",
+      "exampleTr": "Aynı sözcüklerle kurulan iki cümle öge sıralaması değiştiğinde bambaşka anlamlar kazanır.",
+      "exampleUz": "Bir xil so‘zlardan tuzilgan ikki gap bo‘laklar ketma-ketligi o‘zgarganda butunlay boshqa ma’nolar kasb etadi.",
+      "exampleRu": "Два предложения из одних и тех же слов приобретают совершенно разные оттенки смысла при изменении порядка членов.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_005",
+      "lemma": "söz dizimsel",
+      "pos": "sıfat",
+      "uz": "sintaktik, gap tuzilishiga oid",
+      "ru": "синтаксический",
+      "exampleTr": "Konuşmacının söz dizimsel esnekliği dinleyicinin dikkatini her an canlı tuttu.",
+      "exampleUz": "Notiqning sintaktik moslashuvchanligi tinglovchi diqqatini har lahzada jonli tutdi.",
+      "exampleRu": "Синтаксическая гибкость оратора постоянно удерживала внимание слушателей.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_006",
+      "lemma": "odak",
+      "pos": "isim",
+      "uz": "fokus, diqqat va ma’no markazi",
+      "ru": "фокус, смысловой центр",
+      "exampleTr": "Bu soruda odak eylemin kendisi değil eylemi gerçekleştiren kişidir.",
+      "exampleUz": "Bu savolda fokus harakatning o‘zi emas, balki harakatni bajargan shaxsdir.",
+      "exampleRu": "В этом вопросе фокус приходится не на само действие, а на лицо, его совершившее.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_007",
+      "lemma": "odak noktası",
+      "pos": "tamlama",
+      "uz": "asosiy fokus nuqtasi, diqqat markazi",
+      "ru": "точка фокуса, центр внимания",
+      "exampleTr": "Zarf tümlecini yüklemin hemen önüne getirerek zaman bilgisini cümlenin odak noktası hâline getirdik.",
+      "exampleUz": "Holni kesimdan darhol oldinga keltirib, vaqt ma’lumotini gapning asosiy fokus nuqtasiga aylantirdik.",
+      "exampleRu": "Поставив обстоятельство прямо перед сказуемым, мы сделали указание времени центром внимания предложения.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_008",
+      "lemma": "odaklama",
+      "pos": "isim",
+      "uz": "fokuslash, ma’lum bo‘lakni urg‘u markaziga olib chiqish",
+      "ru": "фокусирование, смысловое выделение",
+      "exampleTr": "Türkçede odaklama hem sözcük sırasıyla hem de tonlama değişiklikleriyle sağlanır.",
+      "exampleUz": "Turk tilida fokuslash ham so‘z tartibi, ham intonatsiya o‘zgarishlari orqali ta’minlanadi.",
+      "exampleRu": "В турецком языке фокусирование обеспечивается как порядком слов, так и изменением интонации.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_009",
+      "lemma": "odaklamak",
+      "pos": "fiil",
+      "uz": "fokuslamoq, diqqatni aniq bir bo‘lakka qaratmoq",
+      "ru": "фокусировать, направлять внимание",
+      "exampleTr": "Yazar okurun zihnini tek bir ayrıntıya odaklamak için tümceyi beklenmedik bir yerde kesti.",
+      "exampleUz": "Muallif o‘quvchi ongini yagona tafsilotga fokuslash uchun gapni kutilmagan joyda uzdi.",
+      "exampleRu": "Автор оборвал фразу в неожиданном месте, чтобы сфокусировать внимание читателя на одной детали.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_010",
+      "lemma": "ön plana çıkarmak",
+      "pos": "deyim",
+      "uz": "oldingi planga olib chiqmoq, alohida ajratib ko‘rsatmoq",
+      "ru": "выдвигать на первый план",
+      "exampleTr": "Özneyi yüklemden hemen önce kullanarak kimin sorumlu olduğunu ön plana çıkardık.",
+      "exampleUz": "Egani kesimdan darhol oldin qo‘llab, kim mas’ul ekanini oldingi planga olib chiqdik.",
+      "exampleRu": "Поместив подлежащее непосредственно перед сказуемым, мы выдвинули на первый план того, кто несёт ответственность.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_011",
+      "lemma": "ön plana çıkmak",
+      "pos": "deyim",
+      "uz": "oldingi planga chiqmoq, yaqqol ko‘zga tashlanmoq",
+      "ru": "выходить на первый план",
+      "exampleTr": "Şiirsel anlatımda dil bilgisel kurallardan çok ses uyumu ön plana çıkar.",
+      "exampleUz": "She’riy bayonda grammatik qoidalardan ko‘ra tovush uyg‘unligi oldingi planga chiqadi.",
+      "exampleRu": "В поэтическом изложении на первый план выходит не столько строгий порядок слов, сколько созвучие.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_012",
+      "lemma": "arka plana atmak",
+      "pos": "deyim",
+      "uz": "ikkinchi planga surib qo‘ymoq, soyaga o‘tkazmoq",
+      "ru": "отодвигать на задний план",
+      "exampleTr": "Zaten bilinen özneyi yüklemin arkasına alarak onu bilinçli biçimde arka plana attı.",
+      "exampleUz": "Avvaldan ma’lum egani kesim ortiga o‘tkazib, uni ongli ravishda ikkinchi planga surdi.",
+      "exampleRu": "Перенеся уже известное подлежащее за сказуемое, он сознательно отодвинул его на задний план.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_013",
+      "lemma": "arka planda kalmak",
+      "pos": "deyim",
+      "uz": "orqa planda qolmoq, ikkinchi darajali bo‘lib qolmoq",
+      "ru": "оставаться на заднем плане",
+      "exampleTr": "Devrik yapıda yüklemden sonra gelen ögeler iletişimsel değer açısından arka planda kalır.",
+      "exampleUz": "Inversiyali qurilmada kesimdan keyin kelgan bo‘laklar kommunikativ qiymat jihatidan orqa planda qoladi.",
+      "exampleRu": "В инвертированной конструкции элементы после сказуемого остаются на заднем плане по коммуникативной значимости.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_014",
+      "lemma": "yüklem öncesi",
+      "pos": "tamlama",
+      "uz": "kesimdan oldingi pozitsiya (tabiiy urg‘u o‘rni)",
+      "ru": "предсказуемостная позиция (позиция перед сказуемым)",
+      "exampleTr": "Türkçe söz diziminde yüklem öncesi konum yeni ve önemli bilgiyi taşımak için ayrılmıştır.",
+      "exampleUz": "Turk sintaksisida kesimdan oldingi o‘rin yangi va muhim axborotni tashish uchun ajratilgan.",
+      "exampleRu": "В турецком синтаксисе позиция непосредственно перед сказуемым отведена для новой и важной информации.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_015",
+      "lemma": "yüklem sonrası",
+      "pos": "tamlama",
+      "uz": "kesimdan keyingi pozitsiya (izoh yoki eslatma o‘rni)",
+      "ru": "постпредикатная позиция (позиция после сказуемого)",
+      "exampleTr": "Yüklem sonrası alana yerleştirilen ögeler genellikle konuşmada sonradan eklenen açıklamaları yansıtır.",
+      "exampleUz": "Kesimdan keyingi hududga joylashtirilgan bo‘laklar odatda nutqda keyinroq qo‘shilgan izohlarni aks ettiradi.",
+      "exampleRu": "Элементы в позиции после сказуемого обычно отражают уточнения, добавляемые по ходу речи.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_016",
+      "lemma": "cümle vurgusu",
+      "pos": "tamlama",
+      "uz": "gap urg‘usi, frazaviy urg‘u",
+      "ru": "фразовое ударение, логическое ударение предложения",
+      "exampleTr": "Doğru cümle vurgusu kurulmadığında dinleyici konuşmacının asıl niyetini yanlış anlayabilir.",
+      "exampleUz": "To‘g‘ri gap urg‘usi qo‘yilmaganda tinglovchi notiqning asl maqsadini noto‘g‘ri tushunishi mumkin.",
+      "exampleRu": "Если логическое ударение в предложении расставлено неверно, слушатель может неправильно понять намерение говорящего.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_017",
+      "lemma": "sözcük vurgusu",
+      "pos": "tamlama",
+      "uz": "so‘z urg‘usi",
+      "ru": "словесное ударение",
+      "exampleTr": "Yer adları ile bazı ekler Türkçede alışılmış sözcük vurgusu kuralının dışına çıkar.",
+      "exampleUz": "Joy nomlari va ayrim qo‘shimchalar turk tilida odatiy so‘z urg‘usi qoidasidan chetga chiqadi.",
+      "exampleRu": "Топонимы и некоторые аффиксы в турецком языке отклоняются от стандартного правила словесного ударения.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_018",
+      "lemma": "ezgi",
+      "pos": "isim",
+      "uz": "intonatsion ohang, nutq melodiyasi",
+      "ru": "интонационный рисунок, мелодика речи",
+      "exampleTr": "Devrik cümleler konuşmaya özgü doğal bir ezgi taşıdığı için okura yakınlık hissi verir.",
+      "exampleUz": "Inversiyali gaplar jonli nutqqa xos tabiiy ohangga ega bo‘lgani uchun o‘quvchida yaqinlik hissini uyg‘otadi.",
+      "exampleRu": "Поскольку инвертированные предложения несут естественную мелодику живой речи, они создают у читателя ощущение близости.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_019",
+      "lemma": "bürünsel",
+      "pos": "sıfat",
+      "uz": "prosodik, ohang va urg‘uga oid",
+      "ru": "просодический, интонационно-ритмический",
+      "exampleTr": "Araştırma vurgu kaydırmanın yalnızca söz dizimsel değil bürünsel ipuçlarıyla da desteklendiğini gösterdi.",
+      "exampleUz": "Tadqiqot urg‘u ko‘chirish nafaqat sintaktik, balki prosodik ishoralar bilan ham qo‘llab-quvvatlanishini ko‘rsatdi.",
+      "exampleRu": "Исследование показало, что смещение фокуса поддерживается не только синтаксическими, но и просодическими сигналами.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_020",
+      "lemma": "durak işareti",
+      "pos": "tamlama",
+      "uz": "pauza belgisi, to‘xtam nuqtasi",
+      "ru": "знак паузы, интонационная граница",
+      "exampleTr": "Metni sesli okurken durak işareti koyduğunuz her nokta anlam sınırını belirginleştirir.",
+      "exampleUz": "Matnni ovoz chiqarib o‘qiyotganda pauza qo‘ygan har bir nuqtangiz ma’no chegarasini yaqqollashtiradi.",
+      "exampleRu": "При чтении текста вслух каждая точка, где вы делаете паузу, проясняет смысловую границу.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_021",
+      "lemma": "bilgi yapısı",
+      "pos": "tamlama",
+      "uz": "axborot tuzilmasi (ma’lum va yangi axborot taqsimoti)",
+      "ru": "информационная структура высказывания",
+      "exampleTr": "Dil bilimciler cümle içi öge hareketlerini çoğunlukla bilgi yapısı kuramıyla açıklarlar.",
+      "exampleUz": "Tilshunoslar gap ichidagi bo‘laklar siljishini ko‘pincha axborot tuzilmasi nazariyasi bilan izohlaydilar.",
+      "exampleRu": "Лингвисты чаще всего объясняют перестановки членов предложения теорией информационной структуры.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_022",
+      "lemma": "eski bilgi",
+      "pos": "tamlama",
+      "uz": "ma’lum axborot (tema, suhbatdoshga avvaldan tanish qism)",
+      "ru": "данная (известная) информация, тема",
+      "exampleTr": "Söylemde daha önce geçen eski bilgi genellikle cümle başında ya da yüklem sonrasında yer alır.",
+      "exampleUz": "Nutqda avval tilga olingan ma’lum axborot odatda gap boshida yoki kesimdan keyin joylashadi.",
+      "exampleRu": "Известная информация, уже упоминавшаяся в дискурсе, обычно располагается в начале предложения или после сказуемого.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_023",
+      "lemma": "yeni bilgi",
+      "pos": "tamlama",
+      "uz": "yangi axborot (rema, gapda ilk bor berilayotgan xabar)",
+      "ru": "новая информация, рема",
+      "exampleTr": "Dinleyicinin ilk kez duyduğu yeni bilgi Türkçede yükleme en yakın konuma taşınır.",
+      "exampleUz": "Tinglovchi ilk bor eshitayotgan yangi axborot turk tilida kesimga eng yaqin pozitsiyaga ko‘chiriladi.",
+      "exampleRu": "Новая информация, которую слушатель слышит впервые, в турецком языке перемещается максимально близко к сказуемому.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_024",
+      "lemma": "tematik yapı",
+      "pos": "tamlama",
+      "uz": "tematik tuzilma, mavzu va izoh uyg‘unligi",
+      "ru": "тематическая структура",
+      "exampleTr": "Paragrafın tematik yapısı tutarlı kurulduğunda okur fikirler arasındaki bağı zahmetsizce izler.",
+      "exampleUz": "Xatboshining tematik tuzilmasi izchil qurilganda o‘quvchi fikrlar orasidagi bog‘liqlikni qiynalmasdan kuzatadi.",
+      "exampleRu": "Когда тематическая структура абзаца выстроена последовательно, читатель без труда прослеживает связь между идеями.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_025",
+      "lemma": "konulaştırma",
+      "pos": "isim",
+      "uz": "topikalizatsiya, bo‘lakni gap mavzusi sifatida boshga olib chiqish",
+      "ru": "топикализация",
+      "exampleTr": "Belirtili nesneyi cümle başına çekerek yaptığımız konulaştırma metindeki geçişi pürüzsüzleştirdi.",
+      "exampleUz": "Tushum kelishigidagi to‘ldiruvchini gap boshiga tortish orqali qilgan topikalizatsiyamiz matndagi o‘tishni ravonlashtirdi.",
+      "exampleRu": "Топикализация, выполненная выносом прямого дополнения в начало предложения, сделала переход в тексте плавным.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_026",
+      "lemma": "konulaştırmak",
+      "pos": "fiil",
+      "uz": "topikalizatsiya qilmoq, bo‘lakni gap boshida mavzu qilib ajratmoq",
+      "ru": "топикализировать, выносить в позицию темы",
+      "exampleTr": "Yazar İstanbul'u konulaştırmak için her paragrafa kentin farklı bir semtini anarak başlıyor.",
+      "exampleUz": "Muallif Istanbulni asosiy mavzuga aylantirish uchun har bir xatboshini shaharning boshqa bir mahallasini tilga olib boshlaydi.",
+      "exampleRu": "Чтобы сделать Стамбул темой высказывания, автор начинает каждый абзац с упоминания нового квартала города.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_027",
+      "lemma": "ayrık cümle",
+      "pos": "tamlama",
+      "uz": "ajratma (kleft) qurilmali gap (masalan: «Buni aytgan u edi»)",
+      "ru": "расщеплённое (клефтовое) предложение",
+      "exampleTr": "«Tartışmayı alevlendiren tam da bu cümleydi» örneği Türkçede tipik bir ayrık cümle yapısıdır.",
+      "exampleUz": "«Bahsni alangalatgan aynan mana shu gap edi» misoli turk tilidagi tipik ajratma (kleft) gap qurilmasidir.",
+      "exampleRu": "Пример «Именно эта фраза разожгла спор» представляет собой типичную для турецкого языка расщеплённую конструкцию.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_028",
+      "lemma": "diziliş",
+      "pos": "isim",
+      "uz": "joylashuv tartibi, qatorlanish",
+      "ru": "расположение, последовательность элементов",
+      "exampleTr": "Klasik özne-nesne-yüklem dizilişi edebî metinlerde estetik gerekçelerle sıkça bozulur.",
+      "exampleUz": "Klassik ega-to‘ldiruvchi-kesim joylashuv tartibi badiiy matnlarda estetik sabablarga ko‘ra tez-tez o‘zgartiriladi.",
+      "exampleRu": "Классическое расположение «подлежащее — дополнение — сказуемое» в художественных текстах часто нарушается ради эстетического эффекта.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_029",
+      "lemma": "yer değiştirmek",
+      "pos": "fiil",
+      "uz": "o‘rin almashmoq, joyini o‘zgartirmoq",
+      "ru": "меняться местами, перемещаться",
+      "exampleTr": "Türkçede ekler görevleri açıkça gösterdiği için cümle ögeleri anlam bozulmadan yer değiştirebilir.",
+      "exampleUz": "Turk tilida qo‘shimchalar vazifani aniq ko‘rsatgani uchun gap bo‘laklari ma’no buzilmasdan o‘rin almashishi mumkin.",
+      "exampleRu": "Поскольку в турецком языке аффиксы чётко маркируют синтаксические роли, члены предложения могут меняться местами без потери смысла.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_030",
+      "lemma": "başa çekmek",
+      "pos": "deyim",
+      "uz": "gap boshiga olib chiqmoq, oldinga tortmoq",
+      "ru": "выносить в начало (предложения)",
+      "exampleTr": "Konuşmacı aciliyeti hissettirmek için yüklemi başa çekerek çarpıcı bir giriş yaptı.",
+      "exampleUz": "Notiq shoshilinchlikni his qildirish uchun kesimni gap boshiga olib chiqib, ta’sirchan kirish qildi.",
+      "exampleRu": "Чтобы передать срочность, оратор вынес сказуемое в начало и сделал яркое вступление.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_031",
+      "lemma": "sona bırakmak",
+      "pos": "deyim",
+      "uz": "oxiriga qoldirmoq, kesimdan keyinga o‘tkazmoq",
+      "ru": "оставлять напоследок, относить в конец",
+      "exampleTr": "Asıl sürprizi sona bırakmak yerine konuşmanın hemen başında paylaşmayı seçti.",
+      "exampleUz": "Asosiy kutilmagan yangilikni oxiriga qoldirish o‘rniga nutqning boshidanoq ulashishni tanladi.",
+      "exampleRu": "Вместо того чтобы оставлять главную неожиданность напоследок, он решил поделиться ею в самом начале речи.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_032",
+      "lemma": "keskinleştirmek",
+      "pos": "fiil",
+      "uz": "keskinlashtirmoq, urg‘u va ziddiyatni kuchaytirmoq",
+      "ru": "обострять, делать более резким и отчётливым",
+      "exampleTr": "İki zıt kavramı art arda sıralamak cümledeki karşıtlık duygusunu keskinleştirir.",
+      "exampleUz": "Ikki zid tushunchani ketma-ket keltirish gapdagi qarama-qarshilik tuyg‘usini keskinlashtiradi.",
+      "exampleRu": "Постановка двух противоположных понятий рядом обостряет ощущение контраста в предложении.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_033",
+      "lemma": "pekiştirmeli",
+      "pos": "sıfat",
+      "uz": "kuchaytirilgan, ta’kidlangan",
+      "ru": "усиленный, эмфатический",
+      "exampleTr": "Özel bağlaçlarla desteklenen pekiştirmeli yapılar tartışma metinlerinde ikna gücünü artırır.",
+      "exampleUz": "Maxsus bog‘lovchilar bilan quvvatlangan ta’kidli qurilmalar bahs matnlarida ishontirish kuchini oshiradi.",
+      "exampleRu": "Эмфатические конструкции, усиленные особыми союзами, повышают убедительность в полемических текстах.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_034",
+      "lemma": "anlatım gücü",
+      "pos": "tamlama",
+      "uz": "ifoda kuchi, badiiy ta’sirchanlik quvvati",
+      "ru": "выразительная сила, экспрессивность",
+      "exampleTr": "Yerinde kullanılan bir devrik cümle uzun açıklamalardan çok daha yüksek bir anlatım gücü taşır.",
+      "exampleUz": "O‘rnida qo‘llangan bitta inversiyali gap uzun izohlardan ko‘ra ancha yuqori ifoda kuchiga ega bo‘ladi.",
+      "exampleRu": "Уместно употреблённое инвертированное предложение обладает гораздо большей выразительной силой, чем длинные объяснения.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_035",
+      "lemma": "etki gücü",
+      "pos": "tamlama",
+      "uz": "ta’sir quvvati, tinglovchiga o‘tkazadigan ta’sir darajasi",
+      "ru": "сила воздействия",
+      "exampleTr": "Kapanış cümlesinde yüklemi ortaya almak konuşmanın duygusal etki gücünü iki katına çıkardı.",
+      "exampleUz": "Yakuniy gapda kesimni o‘rtaga olish nutqning hissiy ta’sir quvvatini ikki barobar oshirdi.",
+      "exampleRu": "Перенос сказуемого в середину заключительной фразы удвоил силу эмоционального воздействия речи.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_036",
+      "lemma": "duygusal yük",
+      "pos": "tamlama",
+      "uz": "emotsional yuk, hissiy bo‘yoq",
+      "ru": "эмоциональная нагрузка",
+      "exampleTr": "Aynı bilgiyi aktaran iki yapıdan devrik olanı belirgin biçimde daha ağır bir duygusal yük taşır.",
+      "exampleUz": "Bir xil axborotni beruvchi ikki qurilmadan inversiyali turi yaqqol ko‘proq emotsional yuk tashiydi.",
+      "exampleRu": "Из двух конструкций с одинаковой информацией инвертированная несёт заметно более сильную эмоциональную нагрузку.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_037",
+      "lemma": "ahenk",
+      "pos": "isim",
+      "uz": "ohangdorlik, uyg‘unlik, garmoniya",
+      "ru": "гармония, благозвучие, стройность",
+      "exampleTr": "Kısa ve uzun tümcelerin dengeli dağılımı metne kulakta hoş tınlayan bir ahenk kazandırır.",
+      "exampleUz": "Qisqa va uzun gaplarning muvozanatli taqsimoti matnga quloqqa yoqimli eshitiladigan ohangdorlik beradi.",
+      "exampleRu": "Сбалансированное чередование коротких и длинных фраз придаёт тексту приятное для слуха благозвучие.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_038",
+      "lemma": "ahenkli",
+      "pos": "sıfat",
+      "uz": "ohangdor, uyg‘un, ravon",
+      "ru": "гармоничный, благозвучный",
+      "exampleTr": "Ses tekrarlarından kaçınıp öge sırasını çeşitlendirdiğinizde çok daha ahenkli bir üslup elde edersiniz.",
+      "exampleUz": "Tovush takrorlaridan qochib, bo‘laklar tartibini xilma-xillashtirganingizda ancha ohangdor uslubga erishasiz.",
+      "exampleRu": "Избегая звуковых повторов и варьируя порядок слов, вы достигаете гораздо более гармоничного стиля.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_039",
+      "lemma": "ritim",
+      "pos": "isim",
+      "uz": "ritm, nutq maromi",
+      "ru": "ритм",
+      "exampleTr": "Art arda gelen tekdüze kurallı cümleler yazının ritmini ağırlaştırarak okuru yorabilir.",
+      "exampleUz": "Ketma-ket kelgan bir xil qolipli to‘g‘ri tartibli gaplar matn ritmini og‘irlashtirib, o‘quvchini charchatishi mumkin.",
+      "exampleRu": "Идущие подряд однообразные предложения с прямым порядком слов замедляют ритм текста и утомляют читателя.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_040",
+      "lemma": "akışkanlık",
+      "pos": "isim",
+      "uz": "ravonlik, silliq oquvchanlik",
+      "ru": "плавность, текучесть речи",
+      "exampleTr": "Bilinçli vurgu geçişleri konuşmaya doğal bir akışkanlık ve rahatlık katar.",
+      "exampleUz": "Ongli urg‘u o‘tishlari nutqqa tabiiy ravonlik va yengillik qo‘shadi.",
+      "exampleRu": "Осознанные переходы ударения придают речи естественную плавность и лёгкость.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_041",
+      "lemma": "yineleme",
+      "pos": "isim",
+      "uz": "takror, uslubiy takrorlash",
+      "ru": "повтор, стилистический рефрен",
+      "exampleTr": "Cümle başında yapılan bilinçli yineleme temel tezi dinleyicinin hafızasına kazır.",
+      "exampleUz": "Gap boshida qilingan ongli takror asosiy tezisni tinglovchi xotirasiga muhrlaydi.",
+      "exampleRu": "Намеренный повтор в начале предложений прочно закрепляет основной тезис в памяти слушателя.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_042",
+      "lemma": "yinelemek",
+      "pos": "fiil",
+      "uz": "takrorlamoq, qaytadan urg‘ulab aytmoq",
+      "ru": "повторять, вновь подчёркивать",
+      "exampleTr": "Hatip en kritik çağrısını farklı bir öge dizilimiyle üç kez yineledi.",
+      "exampleUz": "Notiq eng muhim da’vatini turlicha bo‘lak tartibi bilan uch marta takrorladi.",
+      "exampleRu": "Оратор трижды повторил свой главный призыв, каждый раз меняя порядок членов предложения.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_043",
+      "lemma": "karşıt odak",
+      "pos": "tamlama",
+      "uz": "ziddiyatli fokus (qarama-qarshi qo‘yish orqali urg‘ulash)",
+      "ru": "контрастивный фокус",
+      "exampleTr": "«Kitabı ben değil, kardeşim seçti» cümlesinde güçlü bir karşıt odak kurulmuştur.",
+      "exampleUz": "«Kitobni men emas, ukam tanladi» gapida kuchli ziddiyatli fokus yaratilgan.",
+      "exampleRu": "В предложении «Книгу выбрал не я, а мой брат» выстроен сильный контрастивный фокус.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_044",
+      "lemma": "bilinçli tercih",
+      "pos": "tamlama",
+      "uz": "ongli uslubiy tanlov",
+      "ru": "осознанный выбор",
+      "exampleTr": "Ataç'ın denemelerindeki devrik cümleler rastlantı değil son derece bilinçli bir tercihtir.",
+      "exampleUz": "Otach esselaridagi inversiyali gaplar tasodif emas, nihoyatda ongli tanlovdir.",
+      "exampleRu": "Инвертированные предложения в эссе Атача — не случайность, а предельно осознанный выбор.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_045",
+      "lemma": "doğallık",
+      "pos": "isim",
+      "uz": "tabiiylik, jonli nutqqa xos erkinlik",
+      "ru": "естественность, непринуждённость",
+      "exampleTr": "Ölçülü kullanılan devrik yapılar yazılı metne konuşma dilinin doğallığını taşır.",
+      "exampleUz": "Me’yorida qo‘llangan inversiyali qurilmalar yozma matnga so‘zlashuv tilining tabiiyligini olib kiradi.",
+      "exampleRu": "Умеренно используемые инвертированные конструкции привносят в письменный текст естественность устной речи.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_046",
+      "lemma": "konuşma dili",
+      "pos": "tamlama",
+      "uz": "jonli so‘zlashuv tili",
+      "ru": "разговорный язык, устная речь",
+      "exampleTr": "Konuşma dilinde dinleyiciye çabuk ulaşmak için önemli ögeler sıklıkla başa alınır.",
+      "exampleUz": "Jonli so‘zlashuv tilida tinglovchiga tez yetib borish uchun muhim bo‘laklar tez-tez gap boshiga olinadi.",
+      "exampleRu": "В разговорной речи важные элементы часто выносятся в начало, чтобы быстрее донести мысль до собеседника.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_047",
+      "lemma": "yazı dili",
+      "pos": "tamlama",
+      "uz": "adabiy yozma til",
+      "ru": "письменный литературный язык",
+      "exampleTr": "Klasik yazı dili kurallı söz dizimine yaslanırken çağdaş deneme dili bu sınırı esnetir.",
+      "exampleUz": "Klassik yozma til to‘g‘ri tartibli sintaksisga tayansa, zamonaviy esse tili bu chegarani kengaytiradi.",
+      "exampleRu": "Тогда как классический письменный язык опирается на прямой синтаксис, современный язык эссе раздвигает эти границы.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_048",
+      "lemma": "şiirsel",
+      "pos": "sıfat",
+      "uz": "she’riy, poetik",
+      "ru": "поэтический, поэтичный",
+      "exampleTr": "Yüklemi cümlenin ortasına yerleştirmek düz yazıya incelikli bir şiirsel hava verir.",
+      "exampleUz": "Kesimni gap o‘rtasiga joylashtirish nasrga nafis she’riy ruh baxsh etadi.",
+      "exampleRu": "Помещение сказуемого в середину предложения придаёт прозе тонкую поэтическую интонацию.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_049",
+      "lemma": "şiirsellik",
+      "pos": "isim",
+      "uz": "she’riyat, poetik ohangdorlik",
+      "ru": "поэтичность",
+      "exampleTr": "Metindeki şiirsellik süslü sıfatlardan ziyade özenli ritim ve devrik tümcelerden doğuyor.",
+      "exampleUz": "Matndagi poetik ohangdorlik dabdabali sifatlardan ko‘ra nozik ritm va inversiyali gaplardan tug‘iladi.",
+      "exampleRu": "Поэтичность текста рождается не столько из вычурных эпитетов, сколько из выверенного ритма и инверсии.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_050",
+      "lemma": "dize",
+      "pos": "isim",
+      "uz": "misra, she’r satri",
+      "ru": "стихотворная строка",
+      "exampleTr": "Şair uyak düzenini korumak ve özlem duygusunu büyütmek için her dizede devrik yapıya başvurdu.",
+      "exampleUz": "Shoir qofiya tartibini saqlash va sog‘inch tuyg‘usini kuchaytirish uchun har misrada inversiyaga murojaat qildi.",
+      "exampleRu": "Чтобы сохранить рифму и усилить чувство тоски, поэт использовал инверсию в каждой строке.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_051",
+      "lemma": "söyleyiş",
+      "pos": "isim",
+      "uz": "ifoda tarzi, talaffuz va bayon usuli",
+      "ru": "манера речи, произношение, слог",
+      "exampleTr": "Yazarın kendine özgü söyleyişi en sıradan gözlemleri bile unutulmaz kılıyor.",
+      "exampleUz": "Muallifning o‘ziga xos ifoda tarzi eng oddiy kuzatuvlarni ham unutilmas qiladi.",
+      "exampleRu": "Своеобразный слог автора делает незабываемыми даже самые обыденные наблюдения.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_052",
+      "lemma": "söyleyiş biçimi",
+      "pos": "tamlama",
+      "uz": "ifodalash usuli, nutqiy bayon shakli",
+      "ru": "способ выражения, манера изложения",
+      "exampleTr": "Aynı görüş yumuşak bir söyleyiş biçimiyle aktarıldığında muhatapta savunma tepkisi doğurmaz.",
+      "exampleUz": "Bir xil fikr yumshoq ifoda usuli bilan yetkazilganda suhbatdoshda mudofaa reaksiyasini uyg‘otmaydi.",
+      "exampleRu": "Та же самая мысль, поданная в мягкой манере изложения, не вызывает у собеседника защитной реакции.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_053",
+      "lemma": "çarpıcı",
+      "pos": "sıfat",
+      "uz": "ta’sirchan, kishini rom etadigan, yorqin",
+      "ru": "поразительный, яркий, впечатляющий",
+      "exampleTr": "Açılış paragrafında seçilen çarpıcı vurgu okurun metni sonuna dek izlemesini sağladı.",
+      "exampleUz": "Kirish xatboshisida tanlangan yorqin urg‘u o‘quvchining matnni oxirigacha kuzatishini ta’minladi.",
+      "exampleRu": "Яркий смысловой акцент во вводном абзаце заставил читателя дочитать текст до конца.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_054",
+      "lemma": "çarpıcılık",
+      "pos": "isim",
+      "uz": "yorqinlik, o‘tkir ta’sirchanlik",
+      "ru": "яркость, эффектность, выразительность",
+      "exampleTr": "Sözcüklerin beklenmedik dizilimi konuşmanın çarpıcılığını artırırken anlam netliğini korumalıdır.",
+      "exampleUz": "So‘zlarning kutilmagan tartibi nutqning ta’sirchanligini oshirishi bilan birga ma’no aniqligini ham saqlashi kerak.",
+      "exampleRu": "Неожиданный порядок слов должен усиливать эффектность речи, сохраняя при этом ясность смысла.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_055",
+      "lemma": "akılda kalıcı",
+      "pos": "sıfat",
+      "uz": "esda qolarli, xotirada muhrlanib qoladigan",
+      "ru": "запоминающийся",
+      "exampleTr": "Konuşmayı kısa ve akılda kalıcı bir devrik cümleyle bitirmek dinleyicide güçlü bir iz bırakır.",
+      "exampleUz": "Nutqni qisqa va esda qolarli inversiyali gap bilan yakunlash tinglovchida kuchli taassurot qoldiradi.",
+      "exampleRu": "Завершение речи короткой и запоминающейся инвертированной фразой оставляет у слушателя сильное впечатление.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_056",
+      "lemma": "belirginlik",
+      "pos": "isim",
+      "uz": "yaqqollik, ajralib turish darajasi",
+      "ru": "выраженность, отчётливость, выделенность",
+      "exampleTr": "Cümlede birden fazla ögeyi aynı anda vurgulamaya çalışmak odak noktasının belirginliğini zedeler.",
+      "exampleUz": "Gapda bir nechta bo‘lakni bir vaqtda urg‘ulashga urinish fokus nuqtasining yaqqolligiga putur yetkazadi.",
+      "exampleRu": "Попытка одновременно выделить несколько членов предложения снижает отчётливость смыслового фокуса.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_22_057",
+      "lemma": "eklemleme",
+      "pos": "isim",
+      "uz": "bog‘lab biriktirish, sintaktik ulash",
+      "ru": "сочленение, синтаксическое присоединение",
+      "exampleTr": "Yüklem sonrasında yapılan eklemleme konuşmacının düşüncesini anlık olarak zenginleştirmesine imkân tanır.",
+      "exampleUz": "Kesimdan keyin qilinadigan qo‘shimcha ulash notiqqa o‘z fikrini shu zahoti boyitish imkonini beradi.",
+      "exampleRu": "Присоединение уточнений после сказуемого позволяет говорящему мгновенно обогащать мысль по ходу речи.",
+      "topic": "Inversiya (devrik cümle), urg‘u ko‘chirish va tematik fokus",
+      "cefrLevel": "C1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_c1_22_1",
+      "front": "Devrik tümce",
+      "ipa": "[dev-RİK tüm-ce]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Inversiyali gap (kesimi oxirda kelmaydigan gap)",
+      "backRu": "Инвертированное предложение (со сказуемым не в конце)",
+      "example": "Usta denemeciler metne konuşma dilinin doğallığını katmak için ölçülü biçimde devrik tümce kurarlar.",
+      "exampleUz": "Mohir esseistlar matnga jonli nutq tabiiyligini qo‘shish uchun me’yorida inversiyali gap tuzadilar.",
+      "exampleRu": "Опытные эссеисты дозированно используют инвертированные предложения, чтобы придать тексту естественность живой речи."
+    },
+    {
+      "id": "fc_tr_c1_22_2",
+      "front": "Öge sıralaması",
+      "ipa": "[ö-GE sı-ra-la-ma-sı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Gap bo‘laklari tartibi / ketma-ketligi",
+      "backRu": "Порядок членов предложения",
+      "example": "Aynı sözcüklerden oluşan iki tümce, öge sıralaması değiştiğinde bambaşka bir odak noktası kazanır.",
+      "exampleUz": "Bir xil so‘zlardan iborat ikki gap bo‘laklar tartibi o‘zgarganda mutlaqo boshqa fokus nuqtasini oladi.",
+      "exampleRu": "Два предложения из одних и тех же слов при смене порядка членов приобретают совершенно иной смысловой фокус."
+    },
+    {
+      "id": "fc_tr_c1_22_3",
+      "front": "Yüklem öncesi",
+      "ipa": "[yük-LEM ön-ce-si]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Kesimdan oldingi pozitsiya (tabiiy urg‘u va yangi axborot o‘rni)",
+      "backRu": "Предсказуемостная позиция (позиция фокуса перед сказуемым)",
+      "example": "Türkçe söz diziminde yeni bilgi ve soru sözcükleri en güçlü vurguyu yüklem öncesi konumda alır.",
+      "exampleUz": "Turk sintaksisida yangi axborot va so‘roq so‘zlari eng kuchli urg‘uni kesimdan oldingi pozitsiyada oladi.",
+      "exampleRu": "В турецком синтаксисе новая информация и вопросительные слова получают сильнейшее ударение в предсказуемостной позиции."
+    },
+    {
+      "id": "fc_tr_c1_22_4",
+      "front": "Konulaştırma",
+      "ipa": "[ko-nu-laş-tır-MA]",
+      "partOfSpeech": "isim",
+      "backUz": "Topikalizatsiya (bo‘lakni gap boshiga mavzu sifatida olib chiqish)",
+      "backRu": "Топикализация (вынесение элемента в начало как темы)",
+      "example": "Belirli nesneyi cümle başına çekerek yaptığımız konulaştırma paragraflar arası geçişi belirgin biçimde rahatlattı.",
+      "exampleUz": "Aniq to‘ldiruvchini gap boshiga tortish orqali qilgan topikalizatsiyamiz xatboshilararo o‘tishni sezilarli yengillashtirdi.",
+      "exampleRu": "Топикализация за счёт выноса определённого дополнения в начало фразы заметно смягчила переход между абзацами."
+    },
+    {
+      "id": "fc_tr_c1_22_5",
+      "front": "Ayrık cümle",
+      "ipa": "[ay-RIK cüm-le]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Ajratma (kleft) gap qurilmasi (masalan: «Buni aytgan u edi»)",
+      "backRu": "Расщеплённое (клефтовое) предложение",
+      "example": "«Tartışmayı asıl başlatan tam da bu rapordu» tümcesi Türkçede etkili bir ayrık cümle örneğidir.",
+      "exampleUz": "«Bahsni aslida boshlab bergan aynan mana shu hisobot edi» jumlasi turk tilidagi ta’sirchan ajratma gap namunasidir.",
+      "exampleRu": "Фраза «Именно этот отчёт на деле положил начало спору» служит ярким примером расщеплённого предложения в турецком."
+    },
+    {
+      "id": "fc_tr_c1_22_6",
+      "front": "Bürünsel",
+      "ipa": "[bü-rün-SEL]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Prosodik (intonatsiya, urg‘u, ohang va pauzaga oid)",
+      "backRu": "Просодический (интонационно-ритмический)",
+      "example": "Sözel odaklama yalnızca öge sırasıyla değil, perde yükselişi ve durak gibi bürünsel ipuçlarıyla da kurulur.",
+      "exampleUz": "Og‘zaki fokuslash nafaqat bo‘laklar tartibi, balki ovoz ko‘tarilishi va pauza kabi prosodik ishoralar bilan ham quriladi.",
+      "exampleRu": "Устное фокусирование опирается не только на порядок слов, но и на просодические сигналы — повышение тона и паузы."
+    },
+    {
+      "id": "fc_tr_c1_22_7",
+      "front": "Karşıt odak",
+      "ipa": "[kar-ŞIT o-dak]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Ziddiyatli fokus (qarama-qarshi qo‘yish orqali keskin urg‘ulash)",
+      "backRu": "Контрастивный фокус",
+      "example": "«Öneriyi sekreterya değil, doğrudan komisyon başkanı sundu» tümcesinde net bir karşıt odak kurulmuştur.",
+      "exampleUz": "«Taklifni kotibiyat emas, bevosita komissiya raisi kiritdi» gapida aniq ziddiyatli fokus yaratilgan.",
+      "exampleRu": "В предложении «Предложение внёс не секретариат, а лично председатель комиссии» создан чёткий контрастивный фокус."
+    },
+    {
+      "id": "fc_tr_c1_22_8",
+      "front": "Ahenk",
+      "ipa": "[a:-HENK]",
+      "partOfSpeech": "isim",
+      "backUz": "Ohangdorlik, garmoniya, uslubiy uyg‘unlik",
+      "backRu": "Гармония, благозвучие, стройность слога",
+      "example": "Kurallı ve devrik tümcelerin dengeli kullanımı deneme metnine kulakta hoş tınlayan bir ahenk kazandırır.",
+      "exampleUz": "To‘g‘ri tartibli va inversiyali gaplarning muvozanatli qo‘llanishi esse matniga quloqqa yoqimli ohangdorlik beradi.",
+      "exampleRu": "Сбалансированное чередование прямого и инвертированного порядка слов придаёт эссе приятное благозвучие."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_c1_22_m1",
+      "skillDomain": "grammar",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Editör: Bu cümlede «bütçeyi kimin onayladığını» değil, «onayın tam olarak ne zaman verildiğini» ön plana çıkarmak istiyorum. Şu anki metin: «Bütçeyi dün mali komisyon onayladı.» Bunu nasıl değiştireyim?",
+        "Dil Uzmanı: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Urg‘uni komissiyadan vaqt (`dün`) bo‘lagiga ko‘chirish bo‘yicha tilshunosning eng aniq va qoidaga muvofiq javobini tanlang:",
+      "textRu": "Выберите точный ответ лингвиста о том, как перенести фокус с комиссии на обстоятельство времени (`dün`):",
+      "options": [
+        "Zaman bilgisini yüklem öncesi odak noktasına çekin: «Mali komisyon bütçeyi dün onayladı.» Böylece «dün» ögesi doğrudan cümle vurgusunu alır.",
+        "Zaman zarfını yüklemin arkasına atın: «Mali komisyon bütçeyi onayladı dün.» Böylece «dün» en yüksek vurguyu kazanır.",
+        "Yüklemi en başa alın: «Onayladı bütçeyi dün mali komisyon.» Çünkü Türkçede yeni bilgi yalnızca cümle sonunda vurgulanır.",
+        "Sırayı değiştirmeyin. Çünkü Türkçede öge sıralaması değişse bile odak daima cümle başındaki ilk sözcükte kalır."
+      ],
+      "correctIndex": 0,
+      "explanation": "Asl gapda `yüklem öncesi` da `mali komisyon` turgani uchun urg‘u egada edi. Vaqtni (`dün`) fokusga olish uchun uni bevosita `onayladı` oldiga olib kelish kerak: «Mali komisyon bütçeyi dün onayladı.»",
+      "explanationRu": "В исходной фразе перед сказуемым стояла `mali komisyon`. Чтобы перенести фокус на время (`dün`), его нужно поставить прямо перед `onayladı`: «Mali komisyon bütçeyi dün onayladı.»",
+      "explanations": [
+        "To‘g‘ri! `dün` bo‘lagi kesim oldidagi fokus nuqtasiga ko‘chirildi.",
+        "Kesimdan keyingi pozitsiya (`onayladı dün`) aksincha vaqt ma’lumotini orqa planga tushiradi.",
+        "Yangi axborot gap oxirida (kesimdan keyin) emas, kesimdan oldinda urg‘ulanadi.",
+        "Gap boshi asosiy fokus emas, `konulaştırma` (mavzu) o‘rnidir."
+      ]
+    },
+    {
+      "id": "q_tr_c1_22_m2",
+      "skillDomain": "grammar",
+      "questionType": "word_match",
+      "difficulty": "hard",
+      "text": "Turk sintaksisi va axborot tuzilmasiga oid to‘rtta atamani ularning aniq ta’rifi bilan juftlang:",
+      "textRu": "Сопоставьте четыре термина турецкого синтаксиса и информационной структуры с их точными определениями:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "konulaştırma",
+          "right": "Ma’lum axborotni gap mavzusi sifatida chap chekkaga (gap boshiga) olib chiqish"
+        },
+        {
+          "id": "p2",
+          "left": "yüklem öncesi",
+          "right": "Yangi axborot, so‘roq so‘zlari va gap urg‘usi joylashadigan asosiy fokus pozitsiyasi"
+        },
+        {
+          "id": "p3",
+          "left": "yüklem sonrası",
+          "right": "Avvaldan tanish bo‘lakni orqa planga surish yoki nutqiy izoh qo‘shish hududi"
+        },
+        {
+          "id": "p4",
+          "left": "ayrık cümle",
+          "right": "Sifatdosh yordamida ma’lum qismni ajratib, asosiy fokusni ot kesimda keskinlashtiruvchi kleft qurilma"
+        }
+      ],
+      "explanation": "Barcha to‘rtta C1 sintaksis atamasi o‘zining funksional-pragmatik ta’rifi bilan to‘g‘ri juftlandi.",
+      "explanationRu": "Все четыре синтаксических термина уровня C1 точно соотнесены с их прагматическими определениями."
+    },
+    {
+      "id": "q_tr_c1_22_m3",
+      "skillDomain": "grammar",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Quyidagi to‘rtta turkcha gapdan qaysi birida **ajratma gap (`ayrık cümle`)** hamda **ziddiyatli fokus (`karşıt odak`)** birgalikda, tabiiy va TDK imlosiga muvofiq qo‘llangan?",
+      "textRu": "В каком из четырёх турецких предложений расщеплённая конструкция (`ayrık cümle`) и контрастивный фокус (`karşıt odak`) применены вместе естественно и по нормам TDK?",
+      "options": [
+        "Kurulun kararını geciktiren unsur teknik eksiklik değil, taraflar arasındaki güven bunalımıydı.",
+        "Geciktirdi kararını kurulun bir yeni eksiklik ve kimse bilmiyor neden oldu bu?",
+        "Kurulun kararını geciktiren unsur teknik eksikliktı; çünki güven bunalımı değildi.",
+        "Teknik eksiklik geciktirdi kurulun kararını değil, taraflar arası bir güven."
+      ],
+      "correctIndex": 0,
+      "explanation": "`Kurulun kararını geciktiren unsur` (sifatdoshli ajratma mavzu) + `teknik eksiklik değil, taraflar arasındaki güven bunalımıydı` (ziddiyatli fokus + ot kesim) benuqson `ayrık cümle` va `karşıt odak` namunasidir.",
+      "explanationRu": "«Kurulun kararını geciktiren unsur teknik eksiklik değil, taraflar arasındaki güven bunalımıydı» безупречно сочетает `ayrık cümle` и `karşıt odak` по нормам TDK.",
+      "explanations": [
+        "To‘g‘ri! Ham `ayrık cümle`, ham `karşıt odak`, ham TDK imlosi mukammal.",
+        "Kesimdan keyinga yangi noaniq obyekt (`bir yeni eksiklik`) qo‘yilgan va so‘z tartibi g‘ayritabiiy.",
+        "`eksikliktı` (unli uyg‘unligi buzilgan: `eksiklikti`) va `çünki` (TDK: `çünkü`) imlo xatolari bor.",
+        "`değil` ning sintaktik o‘rni va gap tuzilishi buzilgan."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_c1_22_reinf",
+    "skillDomain": "grammar",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Bu gazeta kolonkasi/latifasida ilgari surilgan fikrni aslo yengil sanamadik» ma’nosini beruvchi va `fıkra / fikir`, `sıra / asla` tuzoqlaridan xoli to‘g‘ri turkcha gap qaysi?",
+    "textRu": "Закрепление: выберите верную турецкую фразу без ловушек `fıkra / fikir` и `sıra / asla` со значением «Мы вовсе не отнеслись легкомысленно к мысли, высказанной в этой газетной колонке»:",
+    "options": [
+      "Bu gazete fıkrasında ileri sürülen fikri asla hafife almadık.",
+      "Bu gazete fikrinde ileri sürülen fıkrayı sira hafife almadık.",
+      "Bu gazete sanayisinde ileri sürülen fıkrayı sıra hafife almadık.",
+      "Bu gazete fıkrasında ileri sürülen fikri sıra hafife almadık."
+    ],
+    "correctIndex": 0,
+    "explanation": "Gazetadagi qisqa publitsistik maqola = `gazete fıkrası`, g‘oya/mulohaza = `fikir`, «aslo / sira» esa turkchada `asla` (`sıra` = navbat/tartib!).",
+    "explanationRu": "Газетная колонка — `gazete fıkrası`, мысль — `fikir`, а «вовсе, никогда» — `asla` (`sıra` означает «порядок, очередь»).",
+    "explanations": [
+      "To‘g‘ri! Barcha uchala so‘z (`fıkra`, `fikir`, `asla`) aniq turkcha ma’nosida ishlatilgan.",
+      "`fikir` va `fıkra` o‘rni almashgan, `sira` esa turkcha «aslo» ma’nosini bermaydi.",
+      "`sanayi` (sanoat) va `sıra` (navbat/tartib) bu kontekstga butunlay noto‘g‘ri.",
+      "`sıra` turk tilida «aslo» emas, «tartib/navbat» demakdir."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "sıra",
+      "turkishMeaningUz": "tartib, ketma-ketlik, navbat, maktab partasi («aslo» = asla / hiç!)",
+      "turkishMeaningRu": "порядок, очередь, школьная парта (а узб. «sira» = «вовсе» -> TR: asla / hiç)",
+      "uzbekLookalike": "sira",
+      "uzbekMeaning": "aslo, hech ham, zinhor (TR: asla, hiç)",
+      "exampleTr": "Öge sıralaması bozulduğunda cümledeki vurgu asla istenen noktada kalmaz."
+    },
+    {
+      "turkish": "fıkra",
+      "turkishMeaningUz": "1) hajviy latifa; 2) gazetadagi qisqa publitsistik maqola (kolonka); 3) qonun moddasi bandi",
+      "turkishMeaningRu": "1) анекдот; 2) короткая газетная колонка; 3) пункт статьи закона",
+      "uzbekLookalike": "fikr",
+      "uzbekMeaning": "o‘y, mulohaza, g‘oya (TR: fikir, düşünce)",
+      "exampleTr": "Yazar bugünkü gazete fıkrasında devrik tümcelerle son derece çarpıcı bir fikir savundu."
+    },
+    {
+      "turkish": "sanat",
+      "turkishMeaningUz": "nafis san’at, badiiy mahorat (söz sanatı, edebiyat sanatı)",
+      "turkishMeaningRu": "искусство, художественное мастерство",
+      "uzbekLookalike": "sanoat",
+      "uzbekMeaning": "ishlab chiqarish industriyasi (TR: sanayi)",
+      "exampleTr": "Söz dizimsel odaklama bir dil sanatıdır; sanayi terimleriyle karıştırılmamalıdır."
+    }
+  ],
+  "coversAuditGaps": [
+    "Turkish C1 word-order pragmatics and information structure: topicalization (konulaştırma), pre-verbal focus (yüklem öncesi), post-verbal backgrounding constraints (yüklem sonrası), contrastive focus (karşıt odak), and participial clefts (ayrık cümle)",
+    "Register boundaries and stylistic mastery of inversion (devrik tümce vs düz cümle) alongside prosodic focus cues (bürünsel ipuçları) and Uzbek-Turkish discourse false friends (sıra/asla, fıkra/fikir, sanat/sanayi)"
+  ],
+  "culturalNoteUz": "Turk adabiyotida «devrik cümle» atrofida 1940–1950-yillarda mashhur bahs kechgan: tanqidchi va esseist Nurullah Ataç jonli nutq ohangini yozuvga olib kirish uchun inversiyali gaplarni dadil qo‘llab, zamonaviy turk esse uslubiga asos solgan. Bugungi kunda ham Turkiya gazeta kolonkalarida va adabiy esselarda o‘rinli devrik cümle yuksak did belgisi sanaladi, ammo rasmiy qonunchilik va sud qarorlarida qat’iy düz cümle saqlanadi.",
+  "culturalNoteRu": "В турецкой литературе 1940–1950-х годов вокруг инверсии (`devrik cümle`) развернулась знаменитая полемика: критик и эссеист Нуруллах Атач смело внедрил живую интонацию устной речи в прозу, заложив основы современного турецкого эссе. Сегодня уместная инверсия считается признаком тонкого стиля в эссеистике и колумнистике, тогда как в законодательстве и судопроизводстве сохраняется строгий прямой порядок слов.",
+  "reviewStatus": "published"
+}

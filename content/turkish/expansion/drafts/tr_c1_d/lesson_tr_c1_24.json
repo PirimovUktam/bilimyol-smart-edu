@@ -1,0 +1,1367 @@
+{
+  "id": "lesson_tr_c1_24",
+  "skillId": "skill_tr_listening",
+  "skillDomain": "listening",
+  "cefrLevel": "C1",
+  "estimatedMinutes": 32,
+  "episodeTitle": "24-qism · Jonli efir studiyasi: tezkor suhbat, madaniy kodlar va ko‘p spikerli intervyu",
+  "title": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+  "titleRu": "Аудирование быстрой живой речи, культурных отсылок и многоголосого интервью",
+  "summary": "Tezkor ko‘p spikerli (çok konuşmacılı) jonli efir va podkast suhbatlarida nutq navbati almashinuvi (sıra değişimi), ovozlarning ustma-ust tushishi (üst üste binme, söz çakışması), tezkor talaffuz qisqarishlari (ses yutma, hece düşmesi, kaynaşmış söyleyiş), diskurs markerlari (hani, yani, valla, şimdi şöyle, bak orası öyle), turk madaniy nutq qoliplari (estağfurullah, eyvallah, aşk olsun, hay hay, helal olsun, var olasın), hazil-kinoya (espri, nükte, takılmak, laf sokmak, söz dokundurmak) hamda yashirin tanqid (örtük eleştiri) va keskin savollar (çapraz soru) ni ilg‘ash.",
+  "summaryRu": "Восприятие на слух быстрых многоголосых (çok konuşmacılı) интервью и подкастов: смена реплик и их наложение, беглая фонетическая редукция (ses yutma, kaynaşmış söyleyiş), дискурсивные маркеры (hani, yani, valla, bak orası öyle), культурные формулы (estağfurullah, eyvallah, aşk olsun, hay hay, helal olsun), ирония, подколы (laf sokmak, söz dokundurmak), скрытая критика (örtük eleştiri) и перекрёстные вопросы.",
+  "canDoUz": "3–4 spiker tezkor maromda va navbat talashib gapiradigan jonli turk intervyu va podkastlarida qisqargan talaffuzni (kaynaşmış söyleyiş), diskurs markerlari orqali fikr burilishini (bak orası öyle → tutum değişikliği), turk madaniy iboralarining haqiqiy pragmatik ma’nosini (aşk olsun, estağfurullah, eyvallah) hamda satr ostidagi yashirin tanqidni (örtük eleştiri) birinchi eshitishda aniq ajrata olaman.",
+  "canDoRu": "Могу с первого прослушивания расшифровывать беглую слитную речь в быстрых интервью с 3–4 спикерами, улавливать смену позиции по дискурсивным маркерам (bak orası öyle), понимать подлинную прагматику культурных формул (aşk olsun, estağfurullah, eyvallah) и распознавать скрытую критику (örtük eleştiri).",
+  "sceneVisualId": "scene_news_studio",
+  "sceneVisualAltUz": "Kechki jonli efir telestudiyasida boshlovchi, ssenariynavis-satirik, media sotsiologi va tajribali radio jurnalisti tezkor maromda, hazil-mutoyiba va keskin savollar bilan ko‘p spikerli intervyu olib bormoqda.",
+  "sceneVisualAltRu": "В студии вечернего прямого эфира ведущая, сценарист-сатирик, медиасоциолог и опытный радиожурналист ведут оживлённое многоголосое интервью с шутками, перекрёстными вопросами и сменой позиций.",
+  "hookUz": "Kitobiy ma’ruzalarni bemalol tushunasiz, lekin turk podkasti yoki jonli efir shousini yoqqaningizda 4 kishi bir-birining gapini bo‘lib «Aşk olsun, bak orası öyle ama valla şimdi şöyle...» deb tezkor kulishib ketganda bir lahza to‘xtab qolasizmi? Aynan shu bosqich B2 bilan C1 tinglab tushunish o‘rtasidagi haqiqiy ko‘prikdir! Bugun jonli efir studiyasida Deniz, Mert, Ece va Sinan ishtirokidagi qizg‘in ko‘p spikerli intervyuda 56 ta jonli suhbat va madaniy kod sirini ochamiz!",
+  "hookRu": "Вы легко понимаете учебные лекции, но стоит включить живое турецкое ток-шоу или подкаст, где четверо перебивают друг друга фразами «Aşk olsun, bak orası öyle ama valla şimdi şöyle...» — и нить разговора ускользает? Именно здесь пролегает настоящий рубеж между B2 и C1! Сегодня в студии прямого эфира вместе с Дениз, Мертом, Эдже и Синаном расшифруем 56 маркеров беглой речи и культурных кодов!",
+  "dialogueAudioId": "audio_tr_c1_24",
+  "dialogueLines": [
+    {
+      "speaker": "Deniz",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "İyi akşamlar sevgili izleyiciler, canlı yayın stüdyomuza hoş geldiniz! Bu akşam çok konuşmacılı hızlı bir medya sohbetimiz var: Senarist Mert Bey, medya sosyoloğu Ece Hanım ve duayen radyocu Sinan Bey konuğumuz. Kolay gelsin deyip hemen ilk çapraz soruyla başlayalım: Yeni nesil dijital diziler sahiden televizyon kültürünü bitirdi mi, yoksa sadece biçim mi değiştiriyor?",
+      "uz": "Xayrli kech aziz tomoshabinlar, jonli efir studiyamizga xush kelibsiz! Bugun kechqurun ko‘p spikerli tezkor media suhbatimiz bor: ssenariynavis Mert bey, media sotsiologi Ece xonim va ustoz radio jurnalisti Sinan bey mehmonimiz. «Kolay gelsin» deb darhol birinchi keskin savol bilan boshlaylik: yangi avlod raqamli seriallari chindan ham televideniye madaniyatini tugatdimi yoki shunchaki shaklini o‘zgartiryaptimi?",
+      "ru": "Добрый вечер, дорогие зрители, добро пожаловать в студию прямого эфира! Сегодня у нас быстрая многоголосая медиабеседа: в гостях сценарист Мерт-бей, медиасоциолог Эдже-ханым и мэтр радио Синан-бей. Начнём сразу с перекрёстного вопроса: цифровые сериалы нового поколения действительно похоронили телевидение или лишь меняют его формат?"
+    },
+    {
+      "speaker": "Mert",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Valla Deniz Hanım, şimdi şöyle: Hani doksanların o bütün aileyi ekran başına kilitleyen mahalle dizileri vardı ya, bugün onların yerini kırk dakikalık yoğun dijital yapımlar aldı. Sinan Abi de bana kızmasın ama iki saatlik klasik televizyon temposuna yeni kuşak artık beş dakika bile dayanamıyor; yani ekranın ritmi kökten değişti!",
+      "uz": "Rosti, Deniz xonim, qarang, gap bunday: boyagi 90-yillarning butun oilani ekran oldiga mixlab qo‘yadigan mahalla seriallari bor edi-ku, bugun ularning o‘rnini qirq daqiqalik zich raqamli loyihalar egalladi. Sinan aka ham mendan xafa bo‘lmasin-ku, lekin ikki soatlik klassik televideniye maromiga yangi avlod endi besh daqiqa ham chiday olmaydi; ya’ni ekran ritmi tubdan o‘zgardi!",
+      "ru": "Честно говоря, Дениз-ханым, дело вот в чём: помните те самые семейные квартальные сериалы девяностых? Сегодня их вытеснили плотные сорокаминутные цифровые проекты. Пусть Синан-аби не обижается, но двухчасовой темп классического ТВ новое поколение и пяти минут не выдержит — ритм экрана изменился в корне!"
+    },
+    {
+      "speaker": "Sinan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Aşk olsun Mert, niye kızayım canım! Bak orası öyle, süreler kısaldı, eyvallah ama dur bir dakika! Televizyonun ortak hafıza kurma gücü hâlâ bambaşka. Dijital platformda herkes kendi kulaklığıyla ayrı bir köşede izliyor; hâlbuki ertesi sabah vapurda tanımadığın biriyle aynı sahneye gülüp nükte yapabilmek ancak ortak yayın kültürüyle mümkün oluyor.",
+      "uz": "Uyat-ey Mert, nega xafa bo‘lay, azizim! Mana bu tomoni to‘g‘ri, davomiylik qisqardi, xo‘p deyman; lekin bir daqiqa to‘xta! Televideniyening umumiy xotira yaratish quvvati hanuz boshqacha. Raqamli platformada hamma o‘z quloqchini bilan alohida burchakda ko‘radi; holbuki ertasiga tongda paromda notanish kishi bilan bitta sahnaga kulib lutf aytisha olish faqat umumiy efir madaniyati bilan mumkin bo‘ladi.",
+      "ru": "Ну что ты, Мерт, с чего бы мне обижаться! В этом ты прав, хронометраж сократился, принимается — но постой минутку! Сила телевидения в создании общей памяти по-прежнему уникальна. На платформах каждый смотрит в наушниках в своём углу, тогда как на следующее утро посмеяться над общей сценой с незнакомцем на пароме позволяет только единая эфирная культура."
+    },
+    {
+      "speaker": "Ece",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Kusura bakmayın Sinan Bey, lafınızı kestim ama tam bu noktada veriler çok ilginç bir şey söylüyor! Aynen öyle, ortak hafıza biçim değiştiriyor ama yok olmuyor. Bugün o vapur sohbeti sosyal medyadaki canlı yorum akışına taşındı. Yalnız burada Mert Bey'e küçük bir söz dokundurayım: Dijital platformlar kısa sürede derinlik vadediyor ama bazıları üç sezon boyunca daldan dala atlayıp hiçbir soruyu çözmüyor!",
+      "uz": "Ma’zur tutasiz Sinan bey, gapingizni bo‘ldim, lekin aynan shu nuqtada ma’lumotlar juda qiziq narsani ko‘rsatmoqda! Xuddi shunday, umumiy xotira shaklini o‘zgartiryapti, lekin yo‘qolayotgani yo‘q. Bugun o‘sha parom suhbati ijtimoiy tarmoqlardagi jonli izohlar oqimiga ko‘chdi. Faqat shu yerda Mert beyga kichik bir kinoyali ishora qilib o‘tay: raqamli platformalar qisqa vaqtda teranlik va’da qiladi, ammo ayrimlari uch fasl davomida bir mavzudan ikkinchisiga sakrab hech bir savolni yechmaydi!",
+      "ru": "Простите, Синан-бей, что перебила, но именно тут данные говорят нечто любопытное! Именно так: общая память меняет форму, но не исчезает — та самая беседа на пароме просто переехала в живые комментарии в соцсетях. Но сделаю лёгкую шпильку в адрес Мерт-бея: цифровые платформы обещают глубину за короткий срок, а некоторые три сезона перескакивают с темы на тему, ничего не решая!"
+    },
+    {
+      "speaker": "Mert",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Ooo, Ece Hanım canlı yayında resmen laf soktu, helal olsun! Kıvrak zekânıza şapka çıkarıyorum, şaka yollu da olsa satır arası mesajı aldım. Ama haksızlık etmeyelim: Biz senaristler de bazen yapım şirketlerinin hız baskısı yüzünden nefes alamıyoruz; yani bütün faturayı yazarlara kesmek pek adil olmaz.",
+      "uz": "Ooh, Ece xonim jonli efirda rostdan ham chaqib oldilar, qoyil! Tezkor zakovatingizga tan beraman, hazil aralash bo‘lsa-da satr ostidagi xabarni tushundim. Lekin adolatsizlik qilmaylik: biz ssenariynavislar ham ba’zan prodyuserlik shirkatlarining tezlik bosimi tufayli nafas ololmay qolamiz; ya’ni butun aybni mualliflarga yuklash unchalik adolatli bo‘lmaydi.",
+      "ru": "Ого, Эдже-ханым в прямом эфире прямо-таки подколола, браво! Снимаю шляпу перед вашим живым умом, хоть и в шутку, но скрытый посыл я уловил. Только давайте без несправедливости: мы, сценаристы, тоже порой задыхаемся под прессом сроков от студий, так что вешать всю вину на авторов нечестно."
+    },
+    {
+      "speaker": "Deniz",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Harika bir atışma yakaladık ama sohbet fazla hararetlenmeden havayı biraz yumuşatalım ve konuyu toparlayalım. Ece Hanım, bu hızlı konuşma sırasında izleyicilerimizin — özellikle Türkçeyi ileri düzeyde öğrenenlerin — en çok zorlandığı noktaya gelelim: Çok konuşmacılı stüdyo söyleşilerinde söz çakışması ve hızlı tempo anlamayı nasıl etkiliyor?",
+      "uz": "Ajoyib jonli tortishuv tutdik, lekin suhbat haddan tashqari qizib ketmasidan muhitni biroz yumshataylik va mavzuni jamlaylik. Ece xonim, mana shu tezkor suhbat chog‘ida tomoshabinlarimiz — ayniqsa turk tilini yuqori darajada o‘rganayotganlar — eng ko‘p qiynaladigan nuqtaga o‘taylik: ko‘p spikerli studiya suhbatlarida so‘z to‘qnashuvi va tezkor marom tushunishga qanday ta’sir qiladi?",
+      "ru": "Отличная словесная перепалка вышла, но пока спор не накалился, смягчим атмосферу и соберём тему воедино. Эдже-ханым, перейдём к тому, что больше всего затрудняет слушателей, особенно изучающих турецкий на высоком уровне: как в многоголосых студийных интервью перехлёст реплик и быстрый темп влияют на понимание?"
+    },
+    {
+      "speaker": "Ece",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Kesinlikle katılıyorum, bu tam bir C1 eşiği. Kitapta «ne yapıyorsun» ya da «geleceğim» diye okunan yapılar, doğal hızlı tempoda ses yutma ve hece düşmesiyle kaynaşmış söyleyişe dönüşür. Üstelik sıra değişimi olurken konuşmacılar «hani», «yani», «şimdi şöyle» gibi söylem belirleyicileri ve kısa onay sesleriyle akışı yönetir; bunları yalnızca dolgu sözcük sanan dinleyici asıl tutum değişikliğini kaçırır.",
+      "uz": "Mutlaqo qo‘shilaman, bu aynan C1 ostonasidir. Kitobda «ne yapıyorsun» yoki «geleceğim» deb o‘qiladigan shakllar tabiiy tezkor maromda tovush yutish va bo‘g‘in tushishi bilan qo‘shilib qisqargan talaffuzga aylanadi. Ustiga-ustak, nutq navbati almashayotganda spikerlar «hani», «yani», «şimdi şöyle» kabi diskurs markerlari va qisqa ma’qullash tovushlari bilan oqimni boshqaradi; ularni faqat bo‘sh to‘ldiruvchi so‘z deb o‘ylagan tinglovchi asl pozitsiya o‘zgarishini boy beradi.",
+      "ru": "Полностью согласна, это настоящий порог C1. Конструкции вроде «ne yapıyorsun» или «geleceğim» в живом быстром темпе из-за редукции звуков и выпадения слогов превращаются в слитное произношение. К тому же при смене реплик спикеры управляют беседой через дискурсивные маркеры «hani», «yani», «şimdi şöyle» и краткие сигналы подтверждения; тот, кто считает их пустыми словами-паразитами, упускает смену позиции."
+    },
+    {
+      "speaker": "Sinan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Bir de kültürel kodlar meselesi var, Deniz Hanım. Az önce ben Mert'e «aşk olsun» dedim; sözcükleri tek tek çeviren biri bunu romantik bir sevgi temennisi sanabilir! Oysa bizim ortak hafızamızda «aşk olsun», dostça bir sitemdir. Aynı biçimde biri övgüde bulunduğunda «estağfurullah» demek tevazudur; «eyvallah», «sağ olasın» ve «var olasın» ise sıcak bir saygı ve kabul işaretidir.",
+      "uz": "Yana madaniy kodlar masalasi bor, Deniz xonim. Boya men Mertga «aşk olsun» dedim; so‘zlarni bitta-bitta tarjima qilgan kishi buni romantik sevgi tilagi deb o‘ylashi mumkin! Holbuki bizning umumiy xotiramizda «aşk olsun» — do‘stona gina-kuduratdir. Xuddi shunday, birov maqtov aytganda «estağfurullah» deyish kamtarlikdir; «eyvallah», «sağ olasın» va «var olasın» esa iliq hurmat va rozilik belgisidir.",
+      "ru": "Есть ещё вопрос культурных кодов, Дениз-ханым. Только что я сказал Мерту «aşk olsun»: переводя пословно, можно принять это за романтическое пожелание любви! А в нашей общей культурной памяти это дружеский упрёк. Так же ответ «estağfurullah» на похвалу — знак скромности, а «eyvallah», «sağ olasın» и «var olasın» — тёплое выражение уважения и согласия."
+    },
+    {
+      "speaker": "Deniz",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Sinan Bey, kırk yıllık yayıncılık birikiminizle stüdyomuzun gerilimini bir çırpıda düşürdünüz; gerçekten çok değerli bir saptamaydı!",
+      "uz": "Sinan bey, qirq yillik jurnalistlik tajribangiz bilan studiyamiz tarangligini bir zumda yumshatdingiz; rostdan ham juda qimmatli kuzatuv bo‘ldi!",
+      "ru": "Синан-бей, вашим сорокалетним опытом в эфире вы мгновенно разрядили обстановку в студии; это было по-настоящему ценное наблюдение!"
+    },
+    {
+      "speaker": "Sinan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Estağfurullah Deniz Hanım, o sizin inceliğiniz; var olasınız! Zaten canlı yayında hafif takılmalar ve gülüşmeler olmazsa program kuru bir bildiriye döner.",
+      "uz": "Arzimaydi Deniz xonim, bu sizning nazokatingiz; bor bo‘ling! Zotan jonli efirda yengil hazillashuvlar va kulishishlar bo‘lmasa, dastur quruq bayonotga aylanib qoladi.",
+      "ru": "Что вы, Дениз-ханым, это ваша любезность, благодарю от души! Ведь без лёгких подшучиваний и общего смеха прямой эфир превратился бы в сухое коммюнике."
+    },
+    {
+      "speaker": "Mert",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Aynen öyle Sinan Abi, ağzına sağlık! Bu arada program çıkışı bir kahve içip yeni dizi fikrini konuşalım derseniz hay hay, hemen gelirim!",
+      "uz": "Xuddi shunday Sinan aka, og‘zingizga salomatlik! Aytgancha, dasturdan chiqib bir qahva ichib yangi serial g‘oyasini gaplashaylik desangiz — bajonidil, darhol boraman!",
+      "ru": "Именно так, Синан-аби, золотые слова! Кстати, если после эфира предложите выпить кофе и обсудить идею нового сериала — с удовольствием, я сразу готов!"
+    },
+    {
+      "speaker": "Deniz",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "İşte canlı sohbetin tüm renklerini bir arada yaşadık: Örtük eleştiri, anlık tepki, nükteli atışma ve sıcacık kültürel göndermeler. Katılımınız için hepinize çok teşekkür ediyor, izleyicilerimize iyi akşamlar diliyorum!",
+      "uz": "Mana jonli suhbatning barcha ranglarini bir joyda boshdan kechirdik: yashirin tanqid, tezkor munosabat, lutfkor bahs va samimiy madaniy ishoralar. Ishtirokingiz uchun barchangizga katta rahmat aytib, tomoshabinlarimizga xayrli kech tilayman!",
+      "ru": "Вот мы и увидели всю палитру живой беседы: скрытую критику, мгновенную реакцию, остроумную перепалку и тёплые культурные отсылки. Благодарю всех за участие и желаю зрителям доброго вечера!"
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_c1_24_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Jonli efir studiyasidagi suhbatda Sinan «Bak orası öyle, süreler kısaldı, eyvallah ama dur bir dakika!» deganida va Ece Mertga qarata uch faslli raqamli seriallar haqida gapirganida qanday pragmatik harakatlar sodir bo‘ldi?",
+    "textRu": "Какие прагматические ходы совершили Синан фразой «Bak orası öyle, süreler kısaldı, eyvallah ama dur bir dakika!» и Эдже, упомянув трёхсезонные цифровые сериалы?",
+    "options": [
+      "Sinan qisman ma’qullab e’tirozga o‘tdi (`tutum değişikliği`: televideniyening umumiy xotira kuchini himoya qildi); Ece esa Mertga qaratilgan kinoyali yashirin tanqid (`söz dokundurmak` / `örtük eleştiri`) bildirdi",
+      "Sinan Mertning fikriga 100% qo‘shilib televideniye tugaganini tan oldi; Ece esa barcha raqamli seriallarni nuqsonsiz deb maqtadi",
+      "Sinan Mertdan jiddiy xafa bo‘lib studiyani tark etdi; Ece esa faqat ob-havo va parom jadvalini tushuntirdi",
+      "Sinan Mertga romantik tilak bildirdi; Ece esa boshlovchining savolini rad etdi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sinan `Bak orası öyle` orqali vaqt qisqarganini qisman tan olib, darhol qarshi dalilga (`ama dur bir dakika! Televizyonun ortak hafıza kurma gücü hâlâ bambaşka`) o‘tadi; Ece esa «Mert Bey'e küçük bir söz dokundurayım...» deb uch fasl davomida hech bir savolni yechmaydigan seriallar haqida kinoyali `örtük eleştiri` aytadi.",
+    "explanationRu": "Синан через «Bak orası öyle» делает частичную уступку и сразу переходит к контраргументу в защиту общей памяти телевидения; Эдже адресует Мерту ироничную шпильку (`söz dokundurmak`) о сериалах, которые три сезона не решают ни одного вопроса.",
+    "explanations": [
+      "To‘g‘ri! Ham Sinanning qisman rozilikdan e’tirozga burilishi, ham Ecening Mertga qaratgan kinoyali tanqidi aniq ilg‘angan.",
+      "Sinan televideniye tugaganini inkor qiladi, Ece esa raqamli seriallarning sust syujetini tanqid qiladi.",
+      "Sinan `Aşk olsun, niye kızayım` deb xafa emasligini hazil bilan aytgan va studiyada qolgan.",
+      "`Aşk olsun` romantik tilak emas, do‘stona gina undovidir."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Ko‘p Spikerli Jonli Nutq · C1",
+      "badgeRu": "Живая многоголосая речь · C1",
+      "title": "Tezkor jonli intervyuni tinglashda 4 ta yashirin kalit",
+      "titleRu": "4 скрытых ключа к пониманию быстрого многоголосого интервью",
+      "turkishText": "1. Kaynaşmış söyleyiş  |  2. Sıra değişimi & söz çakışması  |  3. Söylem belirleyicileri (tutum değişikliği)  |  4. Kültürel kodlar & örtük eleştiri",
+      "pronunciation": "«Harf-harf emas, ohang burilishi + diskurs markeri + madaniy kod orqali tinglang!»",
+      "uzExplanation": "C1 tinglab tushunishda muammo so‘z bilmaslikda emas, balki 4 hodisaning bir paytda kelishida: 1) tezkor nutqdagi `ses yutma` va `hece düşmesi`; 2) 3–4 spiker orasida `üst üste binme` va `lafını kestim`; 3) `bak orası öyle`, `şimdi şöyle`, `hani` kabi fikr yo‘nalishini o‘zgartiruvchi markerlar; 4) `aşk olsun`, `estağfurullah`, `söz dokundurmak` kabi madaniy kodlar.",
+      "ruExplanation": "Трудность аудирования на C1 кроется в одновременном действии четырёх факторов: беглая редукция звуков, наложение реплик, дискурсивные маркеры смены позиции (`bak orası öyle`, `şimdi şöyle`, `hani`) и культурные коды с подтекстом (`aşk olsun`, `estağfurullah`, `söz dokundurmak`)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Tezkor Fonetika · Quloq Mashqi",
+      "badgeRu": "Беглая фонетика · Тренировка слуха",
+      "title": "`Ses yutma`, `hece düşmesi` va `kaynaşmış söyleyiş` (Faqat og‘zaki nutqda!)",
+      "titleRu": "Редукция звуков и слитное произношение в быстрой устной речи",
+      "turkishText": "ne yapıyorsun → [na:pıyosun]  |  geleceğim → [gelicem]  |  gideceğiz → [gidicez]  |  değil mi → [di mi]  |  bir şey → [bi şey]  |  ne haber → [naber]",
+      "pronunciation": "DIQQAT: Yozuvda doim to‘liq TDK imlosi (`ne yapıyorsun`, `geleceğim`, `değil mi`) yoziladi!",
+      "uzExplanation": "Jonli turk nutqida `ğ` ning tushishi, `-(y)acak` dagi unli-undosh qisqarishi va `-yor` dagi `r` ning kuchsizlanishi juda keng tarqalgan. Quloq bu `kaynaşmış söyleyiş` ni darhol standart shaklga (`geleceğim`, `ne yapıyorsun`, `değil mi`) o‘gira olishi shart; ammo rasmiy yozuvda aslo qisqartirib yozilmaydi!",
+      "ruExplanation": "В быстрой турецкой речи регулярно редуцируются `ğ`, слоги в `-(y)acak` и конечное `r` в `-yor`. Слух C1 обязан мгновенно декодировать `[gelicem]` как `geleceğim`, а `[di mi]` как `değil mi`, сохраняя на письме строгую норму TDK."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Diskurs Markerlar & Navbat",
+      "badgeRu": "Дискурсивные маркеры и смена реплик",
+      "title": "Fikr burilishi (`tutum değişikliği`) va suhbat boshqaruvi iboralari",
+      "titleRu": "Маркеры смены позиции и управления ходом дискуссии",
+      "turkishText": "hani · yani · valla · şimdi şöyle · aynen öyle · kesinlikle katılıyorum · bak orası öyle · dur bir dakika · lafını kestim · konuyu toparlamak · daldan dala atlamak",
+      "pronunciation": "«Bak orası öyle...» = QISMAN ROZILIK → ortidan albatta E’TIROZ (`ama / ne var ki`) keladi!",
+      "uzExplanation": "`Hani` — suhbatdosh bilan mushtarak xotiraga murojaat («boyagi bilasiz-ku»); `şimdi şöyle` — tizimli izoh boshlash; `aynen öyle` — kuchli `onay sesi`; `bak orası öyle` — C1 imtihonlarining eng mashhur tuzog‘i: spiker avval qisman qo‘shilib, darhol e’tiroz kiritadi (`tutum değişikliği`)! `Lafını kestim` — uzr so‘rab so‘zga qo‘shilish; `konuyu toparlamak` — suhbatni yakuniy xulosaga yig‘ish.",
+      "ruExplanation": "`Hani` апеллирует к общей памяти; `şimdi şöyle` вводит развёрнутое пояснение; `bak orası öyle` — классический маркер частичной уступки перед возражением (`tutum değişikliği`); `lafını kestim` вежливо извиняется за перебивание; `konuyu toparlamak` подводит итог."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Madaniy Kodlar & Kinoya Shkalasi",
+      "badgeRu": "Культурные коды и шкала иронии",
+      "title": "Hazildan achchiq kinoyagacha hamda turk odob formulalari",
+      "titleRu": "От дружеской шутки к колкому намёку и формулы турецкого этикета",
+      "turkishText": "hay hay · eyvallah · estağfurullah · kolay gelsin · helal olsun · aşk olsun · sağ olasın · var olasın  ||  takılmak → espri / nükte → söz dokundurmak → laf sokmak",
+      "pronunciation": "Yumshoq → Keskin: `takılmak` (do‘stona hazil) → `söz dokundurmak` (bilvosita ishora) → `laf sokmak` (achchiq chaqish)!",
+      "uzExplanation": "Turk jonli nutqida yumshoq hazil (`takılmak`, `şaka yollu`, `nükte`) bilan yashirin tanqid (`söz dokundurmak`, `örtük eleştiri`) va keskin chaqish (`laf sokmak`) orasidagi ohang farqini ajratish juda muhim. Odob formulalari esa muhitni yumshatadi (`havayı yumuşatmak`): `hay hay` (bajonidil), `helal olsun` (qoyil/ofarin), `eyvallah` (rahmat/qabul), `var olasın` (bor bo‘ling).",
+      "ruExplanation": "Важно различать оттенки от дружеского подтрунивания (`takılmak`, `nükte`) до колкого намёка (`söz dokundurmak`, `örtük eleştiri`) и язвительной шпильки (`laf sokmak`). Этикетные формулы (`hay hay`, `helal olsun`, `eyvallah`, `var olasın`) смягчают атмосферу беседы."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Pragmatik Tuzoq!",
+      "badgeRu": "Узбекский ↔ Турецкий · Прагматическая ловушка!",
+      "title": "«Bak orası öyle» — to‘liq rozilik emas; «Aşk olsun» — sevgi tilagi emas!",
+      "titleRu": "«Bak orası öyle» — не полное согласие; «Aşk olsun» — не пожелание любви!",
+      "turkishText": "Bak orası öyle, bütçe arttı ama verimlilik düştü.  |  Aşk olsun, İstanbul'a gelip beni aramadın mı?",
+      "pronunciation": "«Bak orası öyle» → keyin qarshi fikr kelishini kuting!  «Aşk olsun» → «Uyat-ey, shunday ham qiladimi!»",
+      "uzExplanation": "TYS va C1 tinglash testlarida o‘zbek talabalar ko‘pincha ikkita joyda chalg‘ishadi: 1) Spiker «Bak orası öyle, haklısın...» desa, uni «to‘liq qo‘shildi» deb belgilab qo‘yishadi — holbuki keyingi gapda asosiy pozitsiya e’tirozga buriladi! 2) «Aşk olsun!» iborasini so‘zma-so‘z «muhabbat bo‘lsin» deb tushunishadi — aslida u yaqin do‘st yoki hamkasbga bildiriladigan samimiy gina-kudurat («Uyat-ey, qoyil qolmadim!»).",
+      "ruExplanation": "На экзаменах C1 и TYS встречаются две частые ловушки: 1) «Bak orası öyle» принимают за полное согласие, упуская последующее возражение; 2) «Aşk olsun!» переводят буквально как «да будет любовь», тогда как это дружеский упрёк («Ну как ты мог!»).",
+      "wrongUzbekTransfer": "Konuşmacı «aşk olsun» diyerek romantik bir iyi dilek sundu ve «bak orası öyle» diyerek teze tamamen katıldı. (❌)",
+      "naturalTurkish": "Konuşmacı «aşk olsun» diyerek dostça sitem etti; ardından «bak orası öyle» ifadesiyle kısmi onay verip asıl eleştirisine geçti."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Jonli Nutq!",
+      "badgeRu": "Ложные друзья · Живая речь!",
+      "title": "estağfurullah (arzimaydi!) ≠ faqat tavba!  takılmak (hazillashish) ≠ osilish!  hararet (bahs qizishi) ≠ harorat!",
+      "titleRu": "estağfurullah (не стоит благодарности!) ≠ только покаяние; takılmak (подтрунивать) ≠ цепляться; hararet (накал спора) ≠ температура!",
+      "turkishText": "Estağfurullah, ne demek!  |  Sana şaka yollu takıldım.  |  Tartışma hararetlendi.  |  Hava sıcaklığı",
+      "pronunciation": "[es-ta:-fu-rul-LAH = arzimaydi · ta-kıl-MAK = hazillashish/vaqt o‘tkazish · ha-ra:-RET = qizish/taranglik]",
+      "uzExplanation": "1) O‘zbekchada «astag‘firulloh» asosan tavba yoki hayrat undovi; turk jonli nutqida esa `estağfurullah` maqtov yoki uzrga eng nazokatli **kamtarlik javobi** («Arzimaydi, xijolat bo‘lmang, bu nima deganingiz!»). 2) `Takılmak` jonli suhbatda «sana takıldım» = «senga do‘stona hazil qildim», «arkadaşlarla takılıyoruz» = «do‘stlar bilan birga vaqt o‘tkazyapmiz». 3) `Hararet` (`hararetlenmek`) — bahs qizishi yoki dvigatel qizib ketishi; ob-havo/tana harorati esa `sıcaklık` yoki `ateş`!",
+      "ruExplanation": "1) `Estağfurullah` в турецком быту — прежде всего вежливый скромный ответ на похвалу или извинение («Не стоит, что вы!»). 2) `Takılmak` в разговорной речи означает «дружески подшучивать» или «проводить время». 3) `Hararetlenmek` — накаляться (о споре), тогда как температура воздуха — `sıcaklık`.",
+      "wrongUzbekTransfer": "Övgüye «estağfurullah» dedi, demek ki çok korktu; ayrıca stüdyonun sıcaklığı değil, tartışmanın sıcaklığı hararetlendi. (❌)",
+      "naturalTurkish": "Konuk övgüye tevazula «estağfurullah» diye karşılık verdi; stüdyodaki tartışma hararetlenince moderatör nükteli bir espriyle havayı yumuşattı."
+    }
+  ],
+  "grammarLab": {
+    "title": "Jonli pragmatika fe’l zanjiri: dokun → dokundur → dokundurma → dokundurmalar → dokundurmalarının",
+    "titleRu": "Цепочка прагматического глагола: dokun → dokundur → dokundurma → dokundurmalar → dokundurmalarının",
+    "root": "dokun",
+    "rootMeaningUz": "tegmoq, daxl qilmoq",
+    "rootMeaningRu": "касаться, задевать",
+    "harmonyType": "2-way + 4-way + ettirgen (-dur) + kaynaştırma (n)",
+    "chain": [
+      {
+        "suffix": "-dur",
+        "surfaceForm": "dokundur",
+        "triggerVowel": "u (kalın, yuvarlak) → -dur (ettirgen / mecazi anlam)",
+        "ruleNoteUz": "Orttirma `-dur` qo‘shilib `söz dokundurmak` deyimida «bilvosita kinoyali ishora qilib o‘tmoq» ko‘chma ma’nosini yaratadi.",
+        "ruleNoteRu": "Понудительный суффикс `-dur` в идиоме `söz dokundurmak` формирует переносное значение «делать колкий намёк, задевать косвенно».",
+        "meaningUz": "kinoya bilan ishora qilib o‘tmoq",
+        "meaningRu": "делать колкий намёк"
+      },
+      {
+        "suffix": "-ma",
+        "surfaceForm": "dokundurma",
+        "triggerVowel": "u (kalın) → -ma (isim-fiil / kalıplaşmış ad)",
+        "ruleNoteUz": "Harakat nomi `-ma` qo‘shilib «kinoyali ishora, yashirin piching» otini yasaydi.",
+        "ruleNoteRu": "Аффикс `-ma` образует существительное «колкий намёк, шпилька, аллюзия».",
+        "meaningUz": "kinoyali ishora, yashirin piching",
+        "meaningRu": "колкий намёк, шпилька"
+      },
+      {
+        "suffix": "-lar",
+        "surfaceForm": "dokundurmalar",
+        "triggerVowel": "a (kalın) → -lar (çoğul)",
+        "ruleNoteUz": "Qalin «a» unlisidan keyin ko‘plik `-lar` qo‘shiladi: «kinoyali ishoralar».",
+        "ruleNoteRu": "После твёрдой «a» присоединяется аффикс множественного числа `-lar`: «колкие намёки».",
+        "meaningUz": "kinoyali ishoralar",
+        "meaningRu": "колкие намёки"
+      },
+      {
+        "suffix": "-ı + -nın",
+        "surfaceForm": "dokundurmalarının",
+        "triggerVowel": "a (kalın, düz) → -ı (3. iyelik) + n + -ın (tamlayan)",
+        "ruleNoteUz": "3-shaxs egalik (`-ı`) va «n» bog‘lovchi undoshi orqali qaratqich kelishigi (`-nın`) ulanadi: «(uning) kinoyali ishoralarining».",
+        "ruleNoteRu": "Аффикс принадлежности 3-го лица (`-ı`) и родительный падеж через «n» (`-nın`): «его/её колких намёков».",
+        "meaningUz": "(uning) kinoyali ishoralarining",
+        "meaningRu": "его/её колких намёков (род. п.)"
+      }
+    ],
+    "challengePromptUz": "Jonli efirda spiker suhbatdoshining fikriga qisman qo‘shilib, darhol qarshi dalilga o‘tmoqchi (`tutum değişikliği`). Qaysi tabiiy turkcha diskurs iborasi bu burilishni eng aniq boshlaydi?",
+    "challengePromptRu": "В прямом эфире спикер хочет частично согласиться с оппонентом и сразу перейти к возражению (`tutum değişikliği`). Какая естественная турецкая фраза точнее всего открывает этот поворот?",
+    "challengeStem": "___, veriler hızlı bir artışı gösteriyor; ne var ki bu artışın kalıcı olduğu henüz kanıtlanmadı.",
+    "challengeOptions": [
+      "Bak orası öyle",
+      "Aşk olsun",
+      "Kolay gelsin",
+      "Estağfurullah"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "`Bak orası öyle` jonli turk suhbatida avval bir jihatni ma’qullab, ortidan `ama / ne var ki` bilan asosiy e’tirozga o‘tishning klassik diskurs markeridir.",
+    "explanationRu": "`Bak orası öyle` — классический дискурсивный маркер частичной уступки, за которой следует возражение через `ama / ne var ki`."
+  },
+  "speaking": {
+    "scenario": "Ko‘p spikerli jonli podkastda uzr so‘rab so‘zga qo‘shilish, qisman rozilikdan e’tirozga o‘tish va hazil bilan muhitni yumshatish",
+    "scenarioRu": "Вежливое вступление в многоголосый подкаст, переход от частичной уступки к контраргументу и разрядка обстановки шуткой",
+    "targetPhrase": "Kusura bakmayın, lafınızı kestim ama bak orası öyle; dijital hız arttı, eyvallah; ne var ki ortak kültürel hafızayı besleyen derin sohbet kültürünü gözden çıkarmamalıyız.",
+    "pronunciationGuide": "[ku-su-RA bak-ma-yın · la-fı-nı-ZI kes-tim a-ma BAK o-ra-sı öy-le · di-ji-TAL hız art-tı ey-val-LAH · ne VAR ki or-tak kül-tü-rel ha:-fı-za-yı bes-le-yen de-RİN soh-bet kül-tü-rü-nü göz-den çı-KAR-ma-ma-lı-yız]",
+    "meaningUz": "Ma’zur tutasiz, gapingizni bo‘ldim, lekin mana bu tomoni to‘g‘ri: raqamli tezlik oshdi, xo‘p deyman; biroq umumiy madaniy xotirani oziqlantiruvchi teran suhbat madaniyatidan voz kechmasligimiz kerak.",
+    "meaningRu": "Простите, что перебил, но в этом вы правы: цифровая скорость выросла, согласен; однако нельзя отказываться от культуры глубокой беседы, питающей общую культурную память.",
+    "roleplayPromptTr": "Canlı bir kültür podcast'inde iki konuk hararetli bir atışmaya girdi; biri diğerine şaka yollu laf soktu ve sohbet daldan dala atlamaya başladı. Moderatör olarak nazikçe araya girip havayı nasıl yumuşatır, konuyu toparlar ve yeni bir çapraz soru sorarsınız?",
+    "roleplayPromptUz": "Jonli madaniyat podkastida ikki mehmon qizg‘in bahsga kirishib ketdi; biri ikkinchisiga hazil aralash achchiq luqma otdi va suhbat bir mavzudan ikkinchisiga sakray boshladi. Moderator sifatida nazokat bilan oraga kirib muhitni qanday yumshatasiz, mavzuni jamlaysiz va yangi keskin savol berasiz?",
+    "roleplayPromptRu": "В живом культурном подкасте двое гостей втянулись в горячую перепалку, один пустил шпильку, и беседа начала перескакивать с темы на тему. Как модератор, вежливо вмешайтесь, смягчите атмосферу, верните тему в русло и задайте новый перекрёстный вопрос.",
+    "modelReplies": [
+      "Durun bir dakika, lafınızı kestim ama bu kıvrak atışma dinleyicilerimizi çok keyiflendirdi; helal olsun ikinize de! Şimdi şöyle yapalım, fazla daldan dala atlamadan konuyu toparlayalım: İkiniz de hızın arttığında hemfikirsiniz, peki kalite ölçütümüzü ne belirleyecek?",
+      "Aşk olsun arkadaşlar, kahveler soğumadan gerilimi biraz düşürelim! Bak orası öyle, iki görüşte de güçlü paylar var; eyvallah. İzninizle buradan izleyicilerimizin merak ettiği şu çapraz soruya geçeyim: Dijital platformlar bu eleştirilere sizce nasıl yanıt verecek?"
+    ],
+    "tipsUz": [
+      "Jonli efirda so‘zga qo‘shilayotganda qisqa pauza va tabassumli ohang bilan «Lafınızı kestim ama...» yoki «Durun bir dakika...» deb boshlang; so‘ng `havayı yumuşatmak` uchun `helal olsun` yoki `eyvallah` kabi samimiy madaniy kodlarni ishlating.",
+      "«Bak orası öyle» ni aytganda bir oz ko‘tariluvchi ohang, «ne var ki...» dan keyin esa vazmin va qat’iy tempga o‘ting."
+    ],
+    "tipsRu": [
+      "Вступая в оживлённую дискуссию, начинайте с вежливого «Lafınızı kestim ama...» или «Durun bir dakika...», а затем смягчайте тон формулами «helal olsun» или «eyvallah».",
+      "Произносите «Bak orası öyle» с лёгким восходящим тоном уступки, переходя к уверенному и ровному темпу после «ne var ki...»."
+    ]
+  },
+  "reading": {
+    "title": "Canlı Yayın Stüdyosunda Sözün Hızı: Çok Konuşmacılı Türkçede Bürünsel İpuçları, Kültürel Kodlar ve Örtük Eleştiri",
+    "titleRu": "Скорость слова в студии прямого эфира: просодические сигналы, культурные коды и скрытая критика в многоголосой турецкой речи",
+    "passageTr": "İleri düzeyde Türkçe öğrenen pek çok katılımcı, akademik makaleleri rahatlıkla okuyabildiği ve yavaş tempolu tek kişilik dersleri sorunsuz izleyebildiği hâlde, üç ya da dört kişinin katıldığı canlı bir televizyon söyleşisini veya doğaçlama bir kültür podcast'ini dinlerken beklenmedik bir duvarla karşılaşır. Bu zorluğun sebebi neredeyse hiçbir zaman yalnızca bilinmeyen sözcük sayısı değildir. Asıl mesele, çok konuşmacılı doğal Türkçenin aynı anda dört farklı katmanda işlemesidir: Hızlı tempoya bağlı ses değişimleri, konuşma sırası mücadelesi, söylem belirleyicilerinin taşıdığı tutum değişiklikleri ve ancak ortak kültürel hafızayla çözülebilen satır arası göndermeler.\n\nİlk katman, canlı konuşmanın fonetik dokusudur. Kitaplarda tam biçimiyle yazılı olan sözcükler, hızlı tempo içinde ses yutma ve hece düşmesi sonucunda kaynaşmış söyleyişe uğrar. Söz gelimi «ne yapıyorsun», «geleceğim» ya da «değil mi» gibi sık kullanılan yapılar, stüdyo sohbetinin akışı içinde birkaç heceye sıkışarak dinleyicinin kulağına beklenenden çok daha kısa ulaşır. Buna üst üste binme, ses kayması ve söz çakışması da eklendiğinde, dinleyici her sözcüğü tek tek ayıklamaya çalışırsa konuşmanın ana omurgasını kaçırır. Başarılı bir C1 dinleyicisi, tekil seslere takılmak yerine konuşmacı profillerini ses tonu, vurgu ve ritim üzerinden ayrıştırır; «dur bir dakika», «lafını kestim» veya «şimdi şöyle» gibi sıra değişimi işaretlerini duyduğunda yeni bir argümanın başladığını anında sezer.\n\nİkinci kritik katman, çoğu kez gereksiz dolgu sözcük sanılan söylem belirleyicileridir. Oysa «hani», «yani», «valla» ve kısa onay sesleri rastgele kullanılmaz. «Hani» dinleyiciyi ortak bir hafıza karesine davet eder; «aynen öyle» ve «kesinlikle katılıyorum» konuşmacıya güven veren onay sesleridir; «şimdi şöyle» ise dağınık bir soruya düzenli bir çerçeve kurulduğunu haber verir. Ancak sınavlarda ve gerçek tartışmalarda en sık yanlış yorumlanan ifade «bak orası öyle» kalıbıdır. Bu ifadeyi duyan acemi bir dinleyici, konuşmacının karşı tarafa bütünüyle katıldığını sanabilir; hâlbuki «bak orası öyle» neredeyse her zaman kısmi bir kabulün ardından gelecek güçlü bir tutum değişikliğinin ve karşı argümanın habercisidir. Üstelik konukların anlık tepkileri ve stüdyodaki kısa gülüşmeler de sözün ne zaman ciddileşip ne zaman alaycı bir tona kaydığını gösteren hayati ipuçlarıdır.\n\nÜçüncü ve belki de en incelikli katman, kültürel kodlar ile mizah-eleştiri ölçeğidir. Türk konuşma kültüründe «aşk olsun», «estağfurullah», «eyvallah», «hay hay», «kolay gelsin», «helal olsun», «sağ olasın» ve «var olasın» gibi kalıplar sözlük anlamlarının çok ötesinde toplumsal işlevler üstlenir. Örneğin övgü karşısında söylenen «estağfurullah» tevazuyu, dostça bir sitemi dile getiren «aşk olsun» ise yakınlığı gösterir; bunları düz anlamıyla çevirmek iletişimin ruhunu bütünüyle çarpıtır. Benzer biçimde, bir stüdyo atışmasında kimin yalnızca şaka yollu takıldığını, kimin zarif bir nükteyle havayı yumuşattığını, kiminse dışarıdan laf atmak yerine söz dokundurarak ya da laf sokarak örtük eleştiri yönelttiğini anlamak yüksek bir pragmatik duyarlık ister. Tartışma hararetlendiğinde deneyimli bir moderatörün kıvrak zekâ ve yerli yerinde bir espriyle gerilimi düşürüp daldan dala atlayan sohbetin ardından konuyu toparlayarak çapraz bir soruya bağlaması, canlı Türkçenin ne denli çok boyutlu bir iletişim sanatı olduğunu gösterir. Bu dört katmanı eş zamanlı çözebilen bir dinleyici, artık yalnızca kelimeleri değil, konuşmanın ardındaki gerçek niyeti, mizah dengesini ve kültürel anlam evrenini de berrak biçimde kavrar.",
+    "question": {
+      "id": "q_tr_c1_24_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Maqolaning birinchi va ikkinchi xatboshilariga ko‘ra, ko‘p spikerli jonli turk suhbatini tinglayotganda C1 darajasidagi muvaffaqiyatli tinglovchi qanday strategiyani qo‘llaydi?",
+      "textRu": "Какую стратегию, согласно первому и второму абзацам, применяет успешный слушатель уровня C1 при прослушивании быстрой многоголосой турецкой речи?",
+      "options": [
+        "Har bir tovushni alohida ajratib olishga yopishib qolmay, ovoz ohangi va ritm orqali spiker profillarini farqlaydi hamda «dur bir dakika», «lafını kestim», «şimdi şöyle» kabi navbat almashish belgilaridan yangi argument boshlanishini darhol ilg‘aydi",
+        "Faqat kitobdagi to‘liq yozma shakllarni kutib o‘tiradi va tezkor talaffuz qisqarishlari boshlanganda tinglashni to‘xtatadi",
+        "Diskurs markerlari va ma’qullash tovushlarini butunlay e’tiborsiz qoldirib, faqat notanish ilmiy atamalarni yozib oladi",
+        "Spikerlarning ovozlari ustma-ust tushganda faqat birinchi spikerning ilk jumlasini yodlab qolish bilan cheklanadi"
+      ],
+      "correctIndex": 0,
+      "explanation": "2-xatboshida «Başarılı bir C1 dinleyicisi, tekil seslere takılmak yerine konuşmacı profillerini ses tonu ve ritim üzerinden ayrıştırır; ... sıra değişimi işaretlerini duyduğunda yeni bir argümanın başladığını anında sezer» deb ochiq ko‘rsatilgan.",
+      "explanationRu": "Во втором абзаце прямо указано: успешный слушатель C1 не застревает на отдельных звуках, а различает профили спикеров по тону и ритму и мгновенно считывает маркеры смены реплик (`dur bir dakika`, `lafını kestim`, `şimdi şöyle`).",
+      "explanations": [
+        "To‘g‘ri! Matndagi C1 tinglash strategiyasi barcha asosiy elementlari bilan aniq aks etgan.",
+        "Matnda tezkor nutqda `ses yutma` va `kaynaşmış söyleyiş` muqarrar ekani va ularni dekodlash zarurligi yozilgan.",
+        "3-xatboshida diskurs markerlarini bo‘sh so‘z deb e’tiborsiz qoldirish eng katta xato ekani ta’kidlangan.",
+        "Matnda faqat birinchi spiker bilan cheklanish emas, ko‘p qatlamli oqimni parallel kuzatish tavsiya etilgan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_c1_24_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Uchinchi xatboshiga ko‘ra, imtihonlar va haqiqiy bahslarda eng ko‘p noto‘g‘ri talqin qilinadigan ibora qaysi va uning asl funksiyasi nimadan iborat?",
+        "textRu": "Какое выражение, согласно третьему абзацу, чаще всего истолковывают неверно на экзаменах и в реальных дискуссиях, и какова его подлинная функция?",
+        "options": [
+          "«Bak orası öyle» — u to‘liq rozilik emas, deyarli har doim qisman ma’qullashdan so‘ng keladigan kuchli pozitsiya o‘zgarishi (`tutum değişikliği`) va qarshi argumentning darakchisidir",
+          "«Hani» — u har doim suhbatni to‘xtatish va keskin norozilik bildirish uchun ishlatiladi",
+          "«Aynen öyle» — u suhbatdoshning fikrini qat’iyan inkor etish belgisidir",
+          "«Valla» — u faqat rasmiy sud bayonnomalarida qo‘llanadigan huquqiy atamadir"
+        ],
+        "correctIndex": 0,
+        "explanation": "3-xatboshida «en sık yanlış yorumlanan ifade «bak orası öyle» kalıbıdır... neredeyse her zaman kısmi bir kabulün ardından gelecek güçlü bir tutum değişikliğinin ve karşı argümanın habercisidir» deyilgan.",
+        "explanationRu": "В третьем абзаце отмечено: чаще всего неверно толкуют «bak orası öyle», хотя это почти всегда предвестник смены позиции (`tutum değişikliği`) и контраргумента после частичной уступки.",
+        "explanations": [
+          "To‘g‘ri! «Bak orası öyle» ning qisman ma’qullash → qarshi dalil funksiyasi matnga 100% mos.",
+          "`Hani` tinglovchini mushtarak xotira sahnasiga chorlash uchun ishlatiladi.",
+          "`Aynen öyle` inkor emas, kuchli ma’qullash (`onay sesi`) belgisidir.",
+          "`Valla` rasmiy sud atamasi emas, samimiy jonli nutq ta’kid undovidir."
+        ]
+      },
+      {
+        "id": "q_tr_c1_24_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "To‘rtinchi xatboshiga ko‘ra, bahs qizib ketganda (`hararetlendiğinde`) tajribali moderator suhbatni qanday boshqaradi?",
+        "textRu": "Как, согласно четвёртому абзацу, опытный модератор управляет беседой, когда спор накаляется (`hararetlendiğinde`)?",
+        "options": [
+          "Hozirjavob zakovat va o‘rinli hazil (`kıvrak zekâ ve yerli yerinde bir espri`) bilan taranglikni yumshatib, bir mavzudan ikkinchisiga sakrab ketgan suhbatni yana jamlaydi (`konuyu toparlamak`) va keskin aniqlashtiruvchi savolga (`çapraz soru`) bog‘laydi",
+          "Barcha mehmonlarga achchiq luqma otib (`laf sokmak`), bahsni yanada keskinlashtiradi",
+          "Madaniy qoliplar va hazilni taqiqlab, faqat oldindan yozilgan quruq bayonotni o‘qib beradi",
+          "Efirni muddatidan oldin to‘xtatib, savol-javob qismini bekor qiladi"
+        ],
+        "correctIndex": 0,
+        "explanation": "4-xatboshida «Tartışma hararetlendiğinde deneyimli bir moderatörün kıvrak zekâ ve yerli yerinde bir espriyle gerilimi düşürüp daldan dala atlayan sohbetin ardından konuyu toparlayarak çapraz bir soruya bağlaması...» deb aniq bayon etilgan.",
+        "explanationRu": "В четвёртом абзаце указано: при накале спора опытный модератор разряжает обстановку удачной шуткой, собирает разбредающуюся беседу воедино и переводит её к перекрёстному вопросу.",
+        "explanations": [
+          "To‘g‘ri! Moderatorning har uchala qadami — hazil bilan yumshatish, mavzuni jamlash va `çapraz soru` ga bog‘lash — aniq ko‘rsatilgan.",
+          "Moderator taranglikni oshirmaydi, aksincha `gerilimi düşürür` (pasaytiradi).",
+          "Matnda madaniy kodlar va hazil jonli turk nutqining ajralmas qismi ekani ta’kidlangan.",
+          "Efirni to‘xtatish haqida matnda hech narsa deyilmagan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_c1_24_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "hard",
+      "text": "Jonli efirda boshlovchi mehmonning tajribasini samimiy maqtaganida, turk madaniy odobiga ko‘ra mehmon kamtarlik bilan («Arzimaydi, xijolat bo‘lmang, bu sizning nazokatingiz!») qaysi yagona so‘z bilan javob qaytaradi?",
+      "textRu": "Каким одним словом в турецком речевом этикете гость скромно отвечает на искреннюю похвалу ведущего («Что вы, не стоит, это ваша любезность!»)?",
+      "blankTemplate": "— Sinan Bey, kırk yıllık yayıncılık birikiminizle programa olağanüstü bir derinlik kattınız!\n— ___, Deniz Hanım, o sizin inceliğiniz; var olasınız!",
+      "acceptedAnswers": [
+        "Estağfurullah",
+        "estağfurullah"
+      ],
+      "explanation": "Turk suhbat madaniyatida maqtov yoki uzrga eng nozik kamtarlik javobi — `Estağfurullah` («Arzimaydi, bu sizning nazokatingiz!»).",
+      "explanationRu": "В турецком речевом этикете наиболее тонкий и естественный скромный ответ на похвалу или извинение — `Estağfurullah`.",
+      "wrongFeedback": "O‘zbek tilidagi «astag‘firulloh» bilan ildizdosh, ammo turkchada maqtovga kamtarlik javobi («Arzimaydi!») bo‘lib keluvchi so‘zni aniq TDK imlosida yozing: Estağfurullah.",
+      "wrongFeedbackRu": "Впишите формулу скромности в точной орфографии TDK: Estağfurullah."
+    },
+    "freePrompt": {
+      "id": "q_tr_c1_24_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 200,
+      "text": "Siz media tahlilchisi sifatida bugungi 4 spikerli jonli efir intervyusi haqida «Çok Konuşmacılı Canlı Yayında İletişim Dinamikleri, Kültürel Kodlar ve Örtük Eleştiri Değerlendirmesi» mavzusida kamida 200 so‘zlik C1 darajadagi turkcha tahliliy hisobot yozing. Hisobotingizda: 1) ko‘p spikerli studiyada `hızlı tempo`, `kaynaşmış söyleyiş`, `sıra değişimi` va `söz çakışması` qanday boshqarilganini baholang; 2) `bak orası öyle`, `hani`, `şimdi şöyle` kabi diskurs markerlari orqali `tutum değişikliği` qayerda yuz berganini ko‘rsating; 3) `aşk olsun`, `estağfurullah`, `eyvallah` kabi madaniy kodlar hamda `söz dokundurmak` / `laf sokmak` / `havayı yumuşatmak` jarayonlarini aniq izohlang; 4) TDK imlosiga (`hâlâ`, `hâlbuki`, `kıvrak zekâ`, nuqtali vergul) amal qiling.",
+      "textRu": "Как медиааналитик напишите аналитический отчёт на турецком языке (минимум 200 слов) по итогам многоголосого прямого эфира на тему «Çok Konuşmacılı Canlı Yayında İletişim Dinamikleri, Kültürel Kodlar ve Örtük Eleştiri Değerlendirmesi». Оцените управление темпом, перехлёстом реплик и сменой хода, покажите смену позиции через дискурсивные маркеры (`bak orası öyle`, `hani`, `şimdi şöyle`), разберите культурные формулы (`aşk olsun`, `estağfurullah`, `eyvallah`), скрытую критику и разрядку напряжения, соблюдая нормы TDK.",
+      "contextSnippet": "Hisobot tuzilmasi: 1) Ko‘p spikerli suhbat ritmi va navbat almashinuvi → 2) Diskurs markerlari va pozitsiya burilishi (`bak orası öyle`) → 3) Madaniy kodlar, kinoya (`söz dokundurmak`) va moderatorning muhitni yumshatish mahorati.",
+      "sampleResponse": "Dün akşam yayınlanan çok konuşmacılı kültür ve medya söyleşisi, çağdaş Türkçenin canlı yayın dinamiklerini çözümlemek bakımından son derece verimli bir örnek sundu. Dört farklı konuşmacı profilinin bir araya geldiği stüdyoda hızlı tempo, yer yer söz çakışması ve doğal kaynaşmış söyleyiş gözlemlendi; ancak moderatörün dengeli yönlendirmesi sayesinde akış hiçbir aşamada kopmadı. Konukların «lafını kestim ama» ve «dur bir dakika» gibi nezaketli sıra değişimi işaretlerini ve kısa onay seslerini kullanması, hararetli bir tartışmanın yapıcı çerçevede kalmasını sağladı.\n\nİçerik düzeyinde en dikkat çekici unsur, söylem belirleyicilerinin taşıdığı tutum değişiklikleriydi. Özellikle deneyimli radyocunun «bak orası öyle, eyvallah» diyerek dijital sürelere kısmi onay verdikten hemen sonra televizyonun ortak hafıza gücünü savunması, dinleyiciler açısından önemli bir satır arası mesaj oluşturdu. Benzer biçimde, sosyoloğun «hani» ve «şimdi şöyle» açılışlarıyla verilere geçmesi, ardından senariste yönelttiği incelikli söz dokundurma ve örtük eleştiri, stüdyodaki entelektüel canlılığı belirgin biçimde artırdı; senaristin şaka yollu anlık tepkisi ise gerilimin gereksiz yere büyümesini önledi.\n\nProgramın iletişim başarısında kültürel kodlar da kilit rol oynadı. «Aşk olsun» ifadesinin dostça bir sitem, övgü karşısındaki «estağfurullah» yanıtının ise zarif bir tevazu göstergesi olarak kullanılması, atışma anlarında bile sıcaklığı ve karşılıklı saygıyı korudu. Tartışma kısa süreliğine hararetlenip sohbet daldan dala atlama eğilimi gösterdiğinde, moderatörün kıvrak zekâ ve nükteli bir espriyle havayı yumuşatıp gerilimi düşürmesi, ardından konuyu toparlayarak yeni bir çapraz soruya bağlaması, nitelikli canlı yayıncılık açısından örnek bir performans ortaya koydu.",
+      "rubricCriteria": [
+        {
+          "id": "c1_24_w_c1",
+          "labelUz": "Kamida 200 ta turkcha so‘z hamda media-tahlil hisobotiga xos xolis, aniq C1 akademik-publitsistik uslub",
+          "labelRu": "Минимум 200 турецких слов и точный аналитический стиль медиаотчёта уровня C1"
+        },
+        {
+          "id": "c1_24_w_c2",
+          "labelUz": "`hızlı tempo`, `söz çakışması`, `sıra değişimi` va `kaynaşmış söyleyiş` dinamikasi izohlangan",
+          "labelRu": "Проанализированы `hızlı tempo`, `söz çakışması`, `sıra değişimi` и `kaynaşmış söyleyiş`"
+        },
+        {
+          "id": "c1_24_w_c3",
+          "labelUz": "`bak orası öyle` orqali `tutum değişikliği`, `söz dokundurmak / örtük eleştiri` hamda `aşk olsun / estağfurullah / eyvallah` madaniy kodlari aniq tahlil qilingan",
+          "labelRu": "Раскрыты смена позиции через `bak orası öyle`, скрытая критика (`örtük eleştiri`) и культурные коды (`aşk olsun`, `estağfurullah`, `eyvallah`)"
+        },
+        {
+          "id": "c1_24_w_c4",
+          "labelUz": "TDK imlosi (`kıvrak zekâ`, nuqtali vergul, bog‘lovchilar) hamda zich nominalizatsiya tuzilmalari xatosiz qo‘llangan",
+          "labelRu": "Безошибочно соблюдены нормы TDK (`kıvrak zekâ`, точка с запятой) и сложный синтаксис C1"
+        }
+      ],
+      "explanation": "Namunaviy media-tahlil hisoboti 220 dan ortiq so‘zdan iborat bo‘lib, ko‘p spikerli jonli efirdagi fonetik, pragmatik va madaniy qatlamlarni izchil tizimda baholab bergan.",
+      "explanationRu": "Образец медиаотчёта объёмом свыше 220 слов системно анализирует фонетический, прагматический и культурный уровни многоголосого прямого эфира."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_c1_24_trap",
+      "skillDomain": "listening",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek talaba turk podkastidagi `aşk olsun`, `estağfurullah`, `takılmak` va `hararetlenmek` so‘zlarini noto‘g‘ri tushunib quyidagi tahlil jumlasini xato yozdi. Barcha to‘rtta madaniy-pragmatik ma’no to‘g‘ri talqin qilingan variantni tanlang:",
+      "textRu": "Ученик неверно истолковал разговорные и культурные выражения `aşk olsun`, `estağfurullah`, `takılmak` и `hararetlenmek` из турецкого подкаста. Выберите вариант с верной трактовкой всех четырёх единиц:",
+      "sentenceWithError": "Konuk «aşk olsun» diyerek sevgi diledi, övgüye korktuğu için «estağfurullah» dedi, arkadaşına fiziken takıldı ve stüdyonun oda sıcaklığı hararetlendi.",
+      "options": [
+        "Konuk «aşk olsun» diyerek dostça sitem etti, övgüye tevazula «estağfurullah» dedi, arkadaşına şaka yollu takıldı ve tartışma bir an hararetlendi.",
+        "Konuk «aşk olsun» diyerek romantik dilekte bulundu, övgüye tevazula «estağfurullah» dedi, arkadaşına şaka yollu takıldı ve oda sıcaklığı hararetlendi.",
+        "Konuk «aşk olsun» diyerek dostça sitem etti, övgüden korktuğu için «estağfurullah» dedi, arkadaşına takıldı ve tartışma hararetlendi.",
+        "Konuk «aşk olsun» diyerek sertçe hakaret etti, övgüyü reddedip «eyvallah» dedi ve stüdyonun hava sıcaklığı hararetlendi."
+      ],
+      "correctIndex": 0,
+      "explanation": "`Aşk olsun` = do‘stona gina (`dostça sitem`), `estağfurullah` = kamtarlik javobi (`tevazu`), `şaka yollu takılmak` = do‘stona hazillashish, `tartışmanın hararetlenmesi` esa bahs qizib ketishidir.",
+      "explanationRu": "`Aşk olsun` — дружеский упрёк, `estağfurullah` — скромный ответ на похвалу, `şaka yollu takılmak` — дружеское подшучивание, `tartışmanın hararetlenmesi` — накал спора.",
+      "explanations": [
+        "To‘g‘ri! Barcha to‘rtta jonli nutq va madaniy kod xatosi benuqson tuzatilgan.",
+        "`Aşk olsun` romantik tilak emas, `oda sıcaklığı hararetlendi` esa noto‘g‘ri birikma (harorat = `sıcaklık arttı`).",
+        "Maqtovga `estağfurullah` qo‘rquvdan emas, kamtarlik (`tevazu`) yuzasidan aytiladi.",
+        "`Aşk olsun` qattiq haqorat emas, `eyvallah` ham rad etish emas, iliq rozilik/minnatdorlikdir."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_c1_24_001",
+      "lemma": "çok konuşmacılı",
+      "pos": "sıfat",
+      "uz": "ko‘p spikerli, bir necha so‘zlovchi qatnashadigan",
+      "ru": "многоголосый, с несколькими спикерами",
+      "exampleTr": "Çok konuşmacılı bir radyo tartışmasını takip ederken her katılımcının ses rengini hızla ayırt etmek gerekir.",
+      "exampleUz": "Ko‘p spikerli radio bahsini kuzatayotganda har bir ishtirokchining ovoz tusini tez farqlash zarur.",
+      "exampleRu": "Слушая радиодискуссию с несколькими спикерами, необходимо быстро различать тембр голоса каждого участника.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_002",
+      "lemma": "konuşma sırası",
+      "pos": "tamlama",
+      "uz": "suhbatda gapirish navbati",
+      "ru": "очерёдность реплик в беседе",
+      "exampleTr": "Canlı yayında konuşma sırası hızla el değiştirdiğinden moderatör zaman zaman akışı düzenlemek zorunda kaldı.",
+      "exampleUz": "Jonli efirda gapirish navbati tez-tez almashib turgani uchun moderator vaqti-vaqti bilan jarayonni tartibga solishga majbur bo‘ldi.",
+      "exampleRu": "Поскольку в прямом эфире очерёдность реплик быстро менялась, модератору приходилось периодически регулировать ход беседы.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_003",
+      "lemma": "sıra değişimi",
+      "pos": "tamlama",
+      "uz": "nutq navbati almashinuvi",
+      "ru": "смена говорящего (в диалоге)",
+      "exampleTr": "Doğal söyleşilerde sıra değişimi çoğu zaman bakış ve kısa bir nefes aralığıyla sezdirilir.",
+      "exampleUz": "Tabiiy suhbatlarda nutq navbati almashinuvi ko‘pincha nigoh va qisqa nafas pauzasi bilan sezdiriladi.",
+      "exampleRu": "В естественной беседе смена говорящего чаще всего сигнализируется взглядом и короткой паузой на вдохе.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_004",
+      "lemma": "üst üste binme",
+      "pos": "tamlama",
+      "uz": "ovozlarning ustma-ust tushishi",
+      "ru": "наложение реплик друг на друга",
+      "exampleTr": "Tartışmanın en ateşli anlarında seslerin üst üste binmesi dinleyicinin ayrıntıları yakalamasını zorlaştırdı.",
+      "exampleUz": "Bahsning eng qizg‘in lahzalarida ovozlarning ustma-ust tushishi tinglovchiga tafsilotlarni ilg‘ashni qiyinlashtirdi.",
+      "exampleRu": "В самые острые моменты дискуссии наложение голосов затрудняло слушателю улавливание деталей.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_005",
+      "lemma": "söz çakışması",
+      "pos": "tamlama",
+      "uz": "ikki spiker nutqining bir paytda to‘qnashishi",
+      "ru": "одновременное говорение, перехлёст реплик",
+      "exampleTr": "Söz çakışması yaşandığında deneyimli konuklardan biri gülümseyerek diğerine yol verdi.",
+      "exampleUz": "Ikki spiker gapi bir paytda to‘qnashganda tajribali mehmonlardan biri tabassum bilan ikkinchisiga navbat berdi.",
+      "exampleRu": "Когда возник перехлёст реплик, один из опытных гостей с улыбкой уступил слово собеседнику.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_006",
+      "lemma": "hızlı tempo",
+      "pos": "tamlama",
+      "uz": "tezkor suhbat maromi",
+      "ru": "быстрый темп речи",
+      "exampleTr": "İleri düzey dinleme becerisi kazanmak için hızlı tempolu günlük sohbet kayıtlarıyla düzenli pratik yapılmalıdır.",
+      "exampleUz": "Yuqori darajadagi tinglash ko‘nikmasini egallash uchun tezkor kundalik suhbat yozuvlari bilan muntazam mashq qilish kerak.",
+      "exampleRu": "Для развития навыков аудирования высокого уровня следует регулярно практиковаться на записях живых бесед в быстром темпе.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_007",
+      "lemma": "ses yutma",
+      "pos": "tamlama",
+      "uz": "tezkor nutqda tovushlarni tushirib aytish (reduksiya)",
+      "ru": "редукция (проглатывание) звуков в беглой речи",
+      "exampleTr": "Günlük konuşmada görülen ses yutma olgusu nedeniyle bazı fiil ekleri yazıdaki biçiminden farklı duyulur.",
+      "exampleUz": "Kundalik nutqda uchraydigan tovush yutish hodisasi tufayli ayrim fe’l qo‘shimchalari yozuvdagidan boshqacha eshitiladi.",
+      "exampleRu": "Из-за редукции звуков в повседневной речи некоторые глагольные аффиксы звучат иначе, чем пишутся.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_008",
+      "lemma": "hece düşmesi",
+      "pos": "tamlama",
+      "uz": "bo‘g‘in tushishi (tezkor jonli nutqda)",
+      "ru": "выпадение слога в быстрой речи",
+      "exampleTr": "Spiker heyecanla anlatırken oluşan hece düşmesi bağlamı bilen ana dili konuşucularında anlam kaybına yol açmaz.",
+      "exampleUz": "Spiker hayajon bilan so‘zlayotganda yuz bergan bo‘g‘in tushishi kontekstni biluvchi ona tili sohiblarida ma’no yo‘qolishiga olib kelmaydi.",
+      "exampleRu": "Выпадение слогов в эмоциональной речи диктора не вызывает потери смысла у носителей языка, знающих контекст.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_009",
+      "lemma": "kaynaşmış söyleyiş",
+      "pos": "tamlama",
+      "uz": "so‘zlarning qo‘shilib qisqargan talaffuzi",
+      "ru": "слитное разговорное произношение",
+      "exampleTr": "Sokak röportajlarında sıkça duyulan kaynaşmış söyleyiş örneklerini tanımak doğal konuşmayı anlamayı hızlandırır.",
+      "exampleUz": "Ko‘cha intervyularida tez-tez eshitiladigan qo‘shilib talaffuz qilish namunalarini tanish tabiiy nutqni tushunishni tezlashtiradi.",
+      "exampleRu": "Узнавание примеров слитного разговорного произношения в уличных интервью ускоряет понимание живой речи.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_010",
+      "lemma": "dolgu sözcük",
+      "pos": "tamlama",
+      "uz": "nutq to‘ldiruvchi so‘z (masalan: yani, şey)",
+      "ru": "слово-заполнитель паузы",
+      "exampleTr": "Konuk doğru kavramı ararken birkaç dolgu sözcük kullandıktan sonra esas fikrini netleştirdi.",
+      "exampleUz": "Mehmon aniq tushunchani izlayotganda bir nechta to‘ldiruvchi so‘z ishlatib, so‘ng asosiy fikrini tiniqlashtirdi.",
+      "exampleRu": "Подбирая точное понятие, гость произнёс несколько слов-заполнителей, а затем чётко сформулировал главную мысль.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_011",
+      "lemma": "söylem belirleyicisi",
+      "pos": "tamlama",
+      "uz": "diskurs markeri, suhbat yo‘nalishini ko‘rsatuvchi birlik",
+      "ru": "дискурсивный маркер",
+      "exampleTr": "Canlı sohbette her söylem belirleyicisi konuşmacının onay, çekince ya da konu değişikliği niyetini ele verir.",
+      "exampleUz": "Jonli suhbatda har bir diskurs markeri so‘zlovchining ma’qullash, ikkilanish yoki mavzuni o‘zgartirish niyatini bildirib turadi.",
+      "exampleRu": "В живой беседе каждый дискурсивный маркер выдаёт намерение говорящего: согласие, сомнение или смену темы.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_012",
+      "lemma": "hani",
+      "pos": "edat",
+      "uz": "boyagi, o‘sha bilasiz-ku (umumiy xotiraga ishora yuklamasi)",
+      "ru": "ну помнишь, тот самый (частица апелляции к общей памяти)",
+      "exampleTr": "Hani geçen yıl İzmir'de izlediğimiz o belgesel vardı ya, bugünkü tartışma tam ona benziyor.",
+      "exampleUz": "O‘tgan yili Izmirda ko‘rgan o‘sha hujjatli film bor edi-ku, bugungi bahs xuddi o‘shanga o‘xshayapti.",
+      "exampleRu": "Помнишь тот документальный фильм, который мы смотрели в прошлом году в Измире? Сегодняшняя дискуссия точь-в-точь похожа на него.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_013",
+      "lemma": "yani",
+      "pos": "bağlaç",
+      "uz": "ya’ni, demakki, boshqacha aytganda",
+      "ru": "то есть, значит, словом",
+      "exampleTr": "Sektörde büyük bir dönüşüm yaşanıyor, yani eski alışkanlıklarla bu rekabette ayakta kalmak artık güç.",
+      "exampleUz": "Sohada katta o‘zgarish yuz bermoqda, ya’ni eski odatlar bilan bu raqobatda bardosh berish endi mushkul.",
+      "exampleRu": "В отрасли происходит крупная трансформация, то есть со старыми привычками выдержать эту конкуренцию уже трудно.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_014",
+      "lemma": "valla",
+      "pos": "ünlem",
+      "uz": "rosti, ochig‘ini aytsam (samimiy ta’kid undovi)",
+      "ru": "честно говоря, ей-богу (разговорное усиление)",
+      "exampleTr": "Valla bu soruyu bu kadar açık yüreklilikle yanıtlayacağını yayından önce hiç tahmin etmezdim.",
+      "exampleUz": "Rosti, efirdan oldin bu savolga shu qadar ochiq ko‘ngil bilan javob berishini sira kutmagan edim.",
+      "exampleRu": "Честно говоря, до эфира я никак не ожидал, что он ответит на этот вопрос настолько откровенно.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_015",
+      "lemma": "hay hay",
+      "pos": "ünlem",
+      "uz": "bajonidil, albatta, marhamat",
+      "ru": "с удовольствием, конечно, непременно",
+      "exampleTr": "Sunucu program sonrası bir kahve eşliğinde konuşmayı sürdürmeyi önerince konuklar hay hay diyerek sevindi.",
+      "exampleUz": "Boshlovchi ko‘rsatuvdan keyin bir finjon qahva ustida suhbatni davom ettirishni taklif qilgach, mehmonlar «bajonidil» deb quvonishdi.",
+      "exampleRu": "Когда ведущий предложил продолжить беседу после эфира за чашкой кофе, гости с радостью ответили: «С удовольствием!»",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_016",
+      "lemma": "eyvallah",
+      "pos": "ünlem",
+      "uz": "rahmat, xo‘p bo‘ladi, minnatdorman (samimiy madaniy ibora)",
+      "ru": "спасибо, принято, благодарю (неформально-уважительно)",
+      "exampleTr": "Usta müzisyen eleştiriyi olgunlukla dinledikten sonra gülümseyip eyvallah diyerek söze girdi.",
+      "exampleUz": "Mohir musiqachi tanqidni bosiqlik bilan tinglagach, jilmayib «rahmat, qabul» deya so‘z boshladi.",
+      "exampleRu": "Опытный музыкант спокойно выслушал критику, улыбнулся и вступил в разговор со словом «благодарю».",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_017",
+      "lemma": "estağfurullah",
+      "pos": "ünlem",
+      "uz": "arzimaydi, xijolat bo‘lmang (kamtarlik javobi)",
+      "ru": "не стоит благодарности, что вы (формула скромности)",
+      "exampleTr": "Genç yönetmen kendisine yöneltilen yoğun övgüler karşısında mahcup bir tebessümle estağfurullah dedi.",
+      "exampleUz": "Yosh rejissyor o‘ziga bildirilgan samimiy maqtovlarga uyalchan tabassum bilan «arzimaydi, xijolat qilmang» deya javob qaytardi.",
+      "exampleRu": "Молодой режиссёр на щедрые похвалы в свой адрес со скромной улыбкой ответил: «Что вы, не стоит».",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_018",
+      "lemma": "kolay gelsin",
+      "pos": "ifade",
+      "uz": "hormang, ishingiz unumli bo‘lsin",
+      "ru": "Бог в помощь, лёгкой работы",
+      "exampleTr": "Stüdyo ekibine kolay gelsin diyerek selam veren konuk yayına sıcak bir enerjiyle başladı.",
+      "exampleUz": "Studiya jamoasiga «hormanglar» deb salom bergan mehmon efirni iliq kayfiyat bilan boshladi.",
+      "exampleRu": "Поприветствовав студийную команду пожеланием лёгкой работы, гость начал эфир с тёплой энергией.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_019",
+      "lemma": "helal olsun",
+      "pos": "ifade",
+      "uz": "qoyil, ofarin, haloling bo‘lsin",
+      "ru": "браво, молодец, снимаю шляпу",
+      "exampleTr": "Sıfırdan kurdukları kooperatifin hikâyesini dinleyen herkes ekibe helal olsun diyerek alkış tuttu.",
+      "exampleUz": "Noldan barpo qilgan kooperativ hikoyasini tinglagan hamma jamoaga «ofarin» deb qarsak chaldi.",
+      "exampleRu": "Все, кто выслушал историю созданного с нуля кооператива, зааплодировали команде со словами «браво».",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_020",
+      "lemma": "aşk olsun",
+      "pos": "ünlem",
+      "uz": "uyat-ey, shunday ham qiladimi (do‘stona gina undovi)",
+      "ru": "да как ты мог, ну и ну (дружеский упрёк)",
+      "exampleTr": "Eski dostunu yıllar sonra yayında görünce «Bir telefon bile etmedin, aşk olsun!» diye takıldı.",
+      "exampleUz": "Eski do‘stini yillar o‘tib efirda ko‘rgach, «bir qo‘ng‘iroq ham qilmading-a, uyat-ey» deb hazillashdi.",
+      "exampleRu": "Увидев старого друга в эфире спустя годы, он в шутку упрекнул его: «Даже не позвонил, ну как тебе не стыдно!»",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_021",
+      "lemma": "sağ olasın",
+      "pos": "ifade",
+      "uz": "salomat bo‘ling, rahmat",
+      "ru": "будь здоров, большое спасибо",
+      "exampleTr": "Kapanışta sunucunun samimi sorularına teşekkür eden şair sağ olasın diyerek mikrofonu bıraktı.",
+      "exampleUz": "Yakunida boshlovchining samimiy savollariga minnatdorlik bildirgan shoir «salomat bo‘l» deb mikrofonni qo‘ydi.",
+      "exampleRu": "В конце поэт поблагодарил ведущего за искренние вопросы, сказал «будь здоров, спасибо» и отложил микрофон.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_022",
+      "lemma": "var olasın",
+      "pos": "ifade",
+      "uz": "bor bo‘ling, rahmat (chuqur hurmat ifodasi)",
+      "ru": "благодарю от души, долгих лет",
+      "exampleTr": "Zorlu saha çalışmasını destekleyen gönüllülere dönüp var olasın diyerek minnettarlığını dile getirdi.",
+      "exampleUz": "Mashaqqatli dala tadqiqotini qo‘llagan ko‘ngillilarga yuzlanib, «bor bo‘ling» deya minnatdorligini izhor etdi.",
+      "exampleRu": "Обратившись к волонтёрам, поддержавшим трудную полевую работу, он от души поблагодарил их словами «долгих лет тебе».",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_023",
+      "lemma": "kültürel gönderme",
+      "pos": "tamlama",
+      "uz": "madaniy ishora, milliy kontekstga havola",
+      "ru": "культурная отсылка, аллюзия",
+      "exampleTr": "Konukların Yeşilçam filmlerine yaptığı kültürel göndermeler stüdyoda anında kahkaha kopardı.",
+      "exampleUz": "Mehmonlarning Yeshilcham filmlariga qilgan madaniy ishoralari studiyada shu zahoti kulgi uyg‘otdi.",
+      "exampleRu": "Культурные отсылки гостей к фильмам Ешилчам мгновенно вызвали смех в студии.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_024",
+      "lemma": "ortak hafıza",
+      "pos": "tamlama",
+      "uz": "umumiy xotira, bir jamiyatga tanish tajriba qatlami",
+      "ru": "общая память, общий культурный фонд",
+      "exampleTr": "İki yazarın yarım bıraktığı cümleleri birbirinin tamamlaması paylaştıkları ortak hafızayı gösteriyordu.",
+      "exampleUz": "Ikki yozuvchining yarim qolgan gaplarini bir-biri to‘ldirib ketishi ular o‘rtasidagi umumiy xotirani ko‘rsatib turardi.",
+      "exampleRu": "То, как два писателя подхватывали недосказанные фразы друг друга, выдавало их общую культурную память.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_025",
+      "lemma": "espri",
+      "pos": "isim",
+      "uz": "hazil, zakovatli mutoyiba",
+      "ru": "шутка, острота",
+      "exampleTr": "Konuşmacının tam gerilim yükselirken yaptığı ince espri masadaki herkesin yüzünü güldürdü.",
+      "exampleUz": "Notiq aynan taranglik kuchaygan paytda aytgan nozik hazil davradagi barchaning yuziga tabassum yugurtirdi.",
+      "exampleRu": "Тонкая шутка, отпущенная спикером в момент нарастания напряжения, вызвала улыбки у всех за столом.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_026",
+      "lemma": "espri yapmak",
+      "pos": "fiil",
+      "uz": "hazil qilmoq, mutoyiba aytmoq",
+      "ru": "шутить, острить",
+      "exampleTr": "Kendi unutkanlığıyla ilgili espri yaparak canlı yayındaki aksaklığı zarifçe geçiştirdi.",
+      "exampleUz": "O‘zining unutuvchanligi ustidan hazil qilib, jonli efirdagi kichik noqulaylikni nafis tarzda bartaraf etdi.",
+      "exampleRu": "Пошутив над собственной забывчивостью, он изящно сгладил неловкость в прямом эфире.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_027",
+      "lemma": "nükte",
+      "pos": "isim",
+      "uz": "nozik lutf, teran ma’noli hazil",
+      "ru": "остроумное замечание, тонкая шутка",
+      "exampleTr": "Söyleşideki edebî nükteleri yakalamak için yalnızca sözcükleri değil konuşmacının tonunu da izlemek şarttır.",
+      "exampleUz": "Suhbatdagi adabiy lutflarni ilg‘ash uchun faqat so‘zlarni emas, notiq ohangini ham kuzatish shart.",
+      "exampleRu": "Чтобы уловить литературные остроты в интервью, необходимо следить не только за словами, но и за интонацией говорящего.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_028",
+      "lemma": "nükteli",
+      "pos": "sıfat",
+      "uz": "lutfkor, nozik hazilga boy",
+      "ru": "остроумный, с тонким юмором",
+      "exampleTr": "Konuğun zor soruları nükteli yanıtlarla karşılaması söyleşiye büyük bir keyif kattı.",
+      "exampleUz": "Mehmonning qiyin savollarni nozik hazilomuz javoblar bilan qarshilashi suhbatga katta zavq bag‘ishladi.",
+      "exampleRu": "То, как гость отвечал на сложные вопросы остроумными репликами, сделало беседу по-настоящему увлекательной.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_029",
+      "lemma": "şaka yollu",
+      "pos": "zarf",
+      "uz": "hazil aralash, hazilga yo‘yib",
+      "ru": "в шутку, полушутя",
+      "exampleTr": "Program sunucusu şaka yollu sitem etse de arkasında ciddi bir gözlem yatıyordu.",
+      "exampleUz": "Dastur boshlovchisi hazilga yo‘yib gina qilgan bo‘lsa-da, zamirida jiddiy kuzatuv yotar edi.",
+      "exampleRu": "Хотя ведущий программы упрекнул гостя полушутя, за его словами стояло серьёзное наблюдение.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_030",
+      "lemma": "takılmak",
+      "pos": "fiil",
+      "uz": "do‘stona hazillashib tegajoqlik qilmoq",
+      "ru": "подтрунивать, дружески подшучивать",
+      "exampleTr": "İki meslektaş yıllardır süren dostluklarının rahatlığıyla yayın boyunca birbirine takıldı.",
+      "exampleUz": "Ikki hamkasb yillar davomida shakllangan do‘stlik erkinligi bilan efir davomida bir-biriga hazil qilib o‘tirdi.",
+      "exampleRu": "Двое коллег с лёгкостью многолетней дружбы весь эфир дружески подтрунивали друг над другом.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_031",
+      "lemma": "laf atmak",
+      "pos": "deyim",
+      "uz": "suhbat orasida luqma tashlamoq, gap qistirmoq",
+      "ru": "бросать реплику с места, поддевать словом",
+      "exampleTr": "Oturumun ortasında yan masadan laf atan katılımcı tartışmanın seyrini beklenmedik biçimde değiştirdi.",
+      "exampleUz": "Yig‘ilish o‘rtasida yon stoldan luqma tashlagan ishtirokchi bahs yo‘nalishini kutilmaganda o‘zgartirib yubordi.",
+      "exampleRu": "Участник, бросивший реплику с соседнего стола посреди сессии, неожиданно изменил ход дискуссии.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_032",
+      "lemma": "laf sokmak",
+      "pos": "deyim",
+      "uz": "kinoya bilan chaqib olmoq, achchiq luqma otmoq",
+      "ru": "подколоть, пустить язвительную шпильку",
+      "exampleTr": "Rakibine kibarca laf sokan yorumcu sesini hiç yükseltmeden stüdyoda büyük etki yarattı.",
+      "exampleUz": "Raqibini muloyim ohangda chaqib olgan sharhlovchi ovozini sira ko‘tarmasdan studiyada kuchli taassurot uyg‘otdi.",
+      "exampleRu": "Вежливо подколов оппонента, комментатор, ничуть не повышая голоса, произвёл в студии сильный эффект.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_033",
+      "lemma": "söz dokundurmak",
+      "pos": "deyim",
+      "uz": "bilvosita ishora qilib o‘tmoq, kinoya bilan tanqid qilmoq",
+      "ru": "намекать с подтекстом, делать колкий намёк",
+      "exampleTr": "İsim vermeden karar vericilere söz dokundurması dikkatli dinleyicilerin gözünden kaçmadı.",
+      "exampleUz": "Ism aytmasdan qaror qabul qiluvchilarga kinoya bilan gap qistirib o‘tishi sinchkov tinglovchilar nazaridan chetda qolmadi.",
+      "exampleRu": "Его колкий намёк в адрес лиц, принимающих решения, без упоминания имён не ускользнул от внимательных слушателей.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_034",
+      "lemma": "atışma",
+      "pos": "isim",
+      "uz": "tezkor so‘z tortishuvi, jonli bahs",
+      "ru": "словесная перепалка, живой обмен репликами",
+      "exampleTr": "İki eleştirmen arasındaki kısa sözlü atışma programın en çok paylaşılan bölümüne dönüştü.",
+      "exampleUz": "Ikki tanqidchi o‘rtasidagi qisqa so‘z tortishuvi ko‘rsatuvning eng ko‘p ulashilgan lavhasiga aylandi.",
+      "exampleRu": "Короткая словесная перепалка двух критиков превратилась в самый обсуждаемый фрагмент передачи.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_035",
+      "lemma": "hararetlenmek",
+      "pos": "fiil",
+      "uz": "bahs qizib ketmoq, hissiyot kuchaymoq",
+      "ru": "накаляться, разгораться (о споре)",
+      "exampleTr": "Konu bütçe önceliklerine gelince sohbet bir anda hararetlendi ve konuşma hızı belirgin biçimde arttı.",
+      "exampleUz": "Mavzu budjet ustuvorliklariga kelganda suhbat birdan qizib ketdi va gapirish sur’ati yaqqol oshdi.",
+      "exampleRu": "Как только речь зашла о бюджетных приоритетах, беседа мгновенно накалилась и темп речи заметно ускорился.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_036",
+      "lemma": "gerilimi düşürmek",
+      "pos": "deyim",
+      "uz": "taranglikni yumshatmoq, vaziyatni tinchlantirmoq",
+      "ru": "разряжать обстановку, снижать напряжение",
+      "exampleTr": "Moderatör reklam arası öncesinde sıcak bir anı anlatarak stüdyodaki gerilimi ustalıkla düşürdü.",
+      "exampleUz": "Moderator reklama tanaffusidan oldin iliq bir xotirani so‘zlab, studiyadagi taranglikni mohirlik bilan pasaytirdi.",
+      "exampleRu": "Перед рекламной паузой модератор рассказал тёплую историю и мастерски разрядил обстановку в студии.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_037",
+      "lemma": "havayı yumuşatmak",
+      "pos": "deyim",
+      "uz": "suhbat muhitini yumshatmoq",
+      "ru": "смягчать атмосферу",
+      "exampleTr": "Sert eleştirinin ardından yapılan küçük bir övgü masadaki gergin havayı anında yumuşattı.",
+      "exampleUz": "Keskin tanqiddan so‘ng aytilgan kichik bir e’tirof davradagi tarang muhitni darhol yumshatdi.",
+      "exampleRu": "Небольшой комплимент после резкой критики мгновенно смягчил напряжённую атмосферу за столом.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_038",
+      "lemma": "kıvrak zekâ",
+      "pos": "tamlama",
+      "uz": "tezkor zakovat, hozirjavoblik",
+      "ru": "живой ум, находчивость",
+      "exampleTr": "Beklenmedik sorulara saniyeler içinde tutarlı karşılıklar vermesi konuğun kıvrak zekâsını ortaya koydu.",
+      "exampleUz": "Kutilmagan savollarga soniyalar ichida mantiqli javoblar qaytarishi mehmonning tezkor zakovatini ko‘rsatdi.",
+      "exampleRu": "Способность за секунды давать точные ответы на неожиданные вопросы продемонстрировала живой ум гостя.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_039",
+      "lemma": "anlık tepki",
+      "pos": "tamlama",
+      "uz": "tezkor munosabat, lahzalik reaksiya",
+      "ru": "мгновенная реакция",
+      "exampleTr": "Çok konuşmacılı bir yayında katılımcıların anlık tepkileri gizli uzlaşı ya da kırgınlıkları ele verir.",
+      "exampleUz": "Ko‘p spikerli efirda ishtirokchilarning lahzalik reaksiyalari yashirin kelishuv yoki ranjishlarni oshkor qiladi.",
+      "exampleRu": "В многоголосом эфире мгновенные реакции участников выдают скрытое согласие или обиду.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_040",
+      "lemma": "onay sesi",
+      "pos": "tamlama",
+      "uz": "tinglovchining ma’qullash tovushi (suhbatdoshni qo‘llovchi qisqa reaksiya)",
+      "ru": "сигнал подтверждения слушателя (бэкченнелинг)",
+      "exampleTr": "Sunucunun konuşma boyunca verdiği kısa onay sesleri konuğun hikâyesini kesintisiz sürdürmesini destekledi.",
+      "exampleUz": "Boshlovchining suhbat davomida bildirgan qisqa ma’qullash tovushlari mehmonning hikoyasini uzluksiz davom ettirishiga ko‘maklashdi.",
+      "exampleRu": "Короткие сигналы подтверждения от ведущего поддерживали гостя, позволяя ему непрерывно вести рассказ.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_041",
+      "lemma": "aynen öyle",
+      "pos": "ifade",
+      "uz": "xuddi shunday, aynan to‘g‘ri",
+      "ru": "именно так, совершенно верно",
+      "exampleTr": "Diğer uzman bu tespiti duyar duymaz başını sallayarak aynen öyle diye destek verdi.",
+      "exampleUz": "Ikkinchi mutaxassis bu xulosani eshitishi bilanoq bosh irg‘ab, «aynan shunday» deya qo‘llab-quvvatladi.",
+      "exampleRu": "Едва услышав этот вывод, второй эксперт закивал и поддержал его словами «именно так».",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_042",
+      "lemma": "kesinlikle katılıyorum",
+      "pos": "ifade",
+      "uz": "mutlaqo qo‘shilaman",
+      "ru": "полностью согласен",
+      "exampleTr": "Konuk arkadaşının veri güvenliği uyarısına kesinlikle katılıyorum diyerek ek bir örnek paylaştı.",
+      "exampleUz": "Mehmon hamkasbining ma’lumot xavfsizligi haqidagi ogohlantirishiga «mutlaqo qo‘shilaman» deb qo‘shimcha misol keltirdi.",
+      "exampleRu": "Гость ответил «полностью согласен» на предупреждение коллеги о безопасности данных и привёл дополнительный пример.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_043",
+      "lemma": "bak orası öyle",
+      "pos": "ifade",
+      "uz": "mana bu tomoni to‘g‘ri (qisman ma’qullab e’tirozga o‘tish)",
+      "ru": "ну в этом ты прав (частичное согласие перед возражением)",
+      "exampleTr": "Sözcü rakibinin gerekçesini dinleyip «Bak orası öyle ama uygulama aşaması bambaşka» dedi.",
+      "exampleUz": "Notiq raqibining dalilini tinglab, «mana bu tomoni to‘g‘ri, biroq amaliyot bosqichi butunlay boshqa» dedi.",
+      "exampleRu": "Выслушав довод оппонента, спикер сказал: «В этом ты прав, но этап реализации совсем другое дело».",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_044",
+      "lemma": "şimdi şöyle",
+      "pos": "ifade",
+      "uz": "qarang, gap bunday (suhbatda izoh boshlash iborasi)",
+      "ru": "дело вот в чём, смотрите (ввод объяснения)",
+      "exampleTr": "Konuk karmaşık istatistiği sadeleştirmek için gülümseyerek şimdi şöyle diye açıklamaya başladı.",
+      "exampleUz": "Mehmon murakkab statistikani soddalashtirish uchun jilmayib, «qarang, gap bunday» deya tushuntirishni boshladi.",
+      "exampleRu": "Чтобы упростить сложную статистику, гость улыбнулся и начал объяснение со слов «дело вот в чём».",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_045",
+      "lemma": "dur bir dakika",
+      "pos": "ifade",
+      "uz": "bir daqiqa to‘xta (suhbatda fikrni to‘xtatib aniqlashtirish)",
+      "ru": "подожди минутку, постой-ка",
+      "exampleTr": "Yanlış aktarılan tarihi düzeltmek isteyen tarihçi heyecanla dur bir dakika diyerek araya girdi.",
+      "exampleUz": "Noto‘g‘ri aytilgan sanani tuzatmoqchi bo‘lgan tarixchi hayajon bilan «bir daqiqa to‘xtang» deya gapga qo‘shildi.",
+      "exampleRu": "Желая исправить неверно названную дату, историк взволнованно вмешался: «Подождите минутку!»",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_046",
+      "lemma": "lafını kestim",
+      "pos": "ifade",
+      "uz": "gapingni bo‘ldim (uzr so‘rab so‘zga qo‘shilish)",
+      "ru": "извини, я тебя перебил",
+      "exampleTr": "«Kusura bakma, lafını kestim ama bu rakam geçen yılın verisine ait» diyerek nazikçe düzeltti.",
+      "exampleUz": "«Uzr, gapingni bo‘ldim, lekin bu raqam o‘tgan yilgi ma’lumotga tegishli» deya muloyimlik bilan tuzatdi.",
+      "exampleRu": "Он вежливо поправил: «Извини, что перебил, но эта цифра относится к прошлогодним данным».",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_047",
+      "lemma": "konuyu toparlamak",
+      "pos": "deyim",
+      "uz": "mavzuni jamlamoq, suhbatni xulosaga olib kelmoq",
+      "ru": "подвести итог теме, собрать разговор воедино",
+      "exampleTr": "Yayın süresi dolmak üzereyken moderatör üç konuğun da görüşlerini özetleyerek konuyu toparladı.",
+      "exampleUz": "Efir vaqti tugay deganda moderator uch mehmonning ham fikrlarini jamlab, mavzuga yakun yasadi.",
+      "exampleRu": "Когда эфирное время подходило к концу, модератор обобщил мнения всех трёх гостей и подвёл итог теме.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_048",
+      "lemma": "daldan dala atlamak",
+      "pos": "deyim",
+      "uz": "bir mavzudan ikkinchisiga sakrab o‘tmoq",
+      "ru": "перескакивать с одной темы на другую",
+      "exampleTr": "Doğal sohbette konuşmacılar daldan dala atlasa da temel düşünce hattını izlemek önem taşır.",
+      "exampleUz": "Tabiiy suhbatda so‘zlovchilar bir mavzudan ikkinchisiga sakrab o‘tsa-da, asosiy fikr chizig‘ini kuzatish muhim.",
+      "exampleRu": "Даже когда собеседники в живом разговоре перескакивают с темы на тему, важно удерживать основную линию мысли.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_049",
+      "lemma": "gülüşme",
+      "pos": "isim",
+      "uz": "birgalikda kulishish, davra kulgisi",
+      "ru": "общий смех, смешки",
+      "exampleTr": "Kaydın ortasındaki kısa gülüşme konukların aslında eski bir şakaya gönderme yaptığını belli ediyor.",
+      "exampleUz": "Yozuv o‘rtasidagi qisqa kulishish mehmonlar aslida eski bir hazilga ishora qilganini ko‘rsatib turibdi.",
+      "exampleRu": "Короткий общий смех в середине записи выдаёт, что гости сослались на давнюю шутку.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_050",
+      "lemma": "ses kayması",
+      "pos": "tamlama",
+      "uz": "ovoz va nutq oqimi ko‘chishi",
+      "ru": "переключение голосового потока",
+      "exampleTr": "Dört kişilik söyleşide ani ses kayması olduğunda not alırken her görüşü doğru konuşmacıya bağlamak gerekir.",
+      "exampleUz": "To‘rt kishilik suhbatda kutilmaganda ovoz almashganda qayd olayotib har bir fikrni to‘g‘ri spikerga bog‘lash kerak.",
+      "exampleRu": "При внезапном переключении голосов в беседе четырёх человек важно в заметках соотносить каждую мысль с нужным спикером.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_051",
+      "lemma": "konuşmacı profili",
+      "pos": "tamlama",
+      "uz": "spiker qiyofasi, so‘zlovchining ijtimoiy-nutqiy xususiyati",
+      "ru": "профиль говорящего",
+      "exampleTr": "Kullandığı terimler ve üslup düzeyi dinleyiciye her katılımcının konuşmacı profili hakkında ipucu verir.",
+      "exampleUz": "Qo‘llagan atamalari va uslub darajasi tinglovchiga har bir ishtirokchining nutqiy qiyofasi haqida ishora beradi.",
+      "exampleRu": "Используемые термины и уровень стиля дают слушателю представление о профиле каждого участника.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_052",
+      "lemma": "tutum değişikliği",
+      "pos": "tamlama",
+      "uz": "munosabat va pozitsiya o‘zgarishi",
+      "ru": "смена позиции, изменение отношения",
+      "exampleTr": "Röportajın ikinci yarısında konuğun sesindeki tutum değişikliği sorudan rahatsız olduğunu açıkça hissettirdi.",
+      "exampleUz": "Intervyuning ikkinchi yarmida mehmon ovozidagi munosabat o‘zgarishi savoldan noqulaylik sezganini yaqqol bildirdi.",
+      "exampleRu": "Изменение интонации и позиции гостя во второй половине интервью ясно дало понять, что вопрос его задел.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_053",
+      "lemma": "satır arası mesaj",
+      "pos": "tamlama",
+      "uz": "ochiq aytilmagan, zamiridagi xabar",
+      "ru": "скрытый посыл между строк",
+      "exampleTr": "Diplomatik yanıtların ardındaki satır arası mesajı çözmek ileri düzey dinleme becerisinin temel göstergesidir.",
+      "exampleUz": "Diplomatik javoblar ortidagi yashirin xabarni anglash yuqori darajadagi tinglash mahoratining asosiy ko‘rsatkichidir.",
+      "exampleRu": "Умение считывать скрытый посыл за дипломатичными ответами — главный показатель высокого уровня аудирования.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_054",
+      "lemma": "örtük eleştiri",
+      "pos": "tamlama",
+      "uz": "yashirin (bilvosita) tanqid",
+      "ru": "скрытая (косвенная) критика",
+      "exampleTr": "Yönetmen meslektaşını doğrudan suçlamadan zarif bir örtük eleştiri yöneltti.",
+      "exampleUz": "Rejissyor hamkasbini to‘g‘ridan-to‘g‘ri ayblamasdan nozik bilvosita tanqid yo‘lladi.",
+      "exampleRu": "Режиссёр высказал тонкую скрытую критику, не обвиняя коллегу напрямую.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_055",
+      "lemma": "çapraz soru",
+      "pos": "tamlama",
+      "uz": "keskin aniqlashtiruvchi savol (intervyuda)",
+      "ru": "перекрёстный (проверочный) вопрос",
+      "exampleTr": "Gazetecinin ardışık çapraz soruları karşısında sözcü önceki açıklamasını revize etmek zorunda kaldı.",
+      "exampleUz": "Jurnalistning ketma-ket aniqlashtiruvchi savollari qarshisida matbuot kotibi avvalgi bayonotiga tuzatish kiritishga majbur bo‘ldi.",
+      "exampleRu": "Под натиском перекрёстных вопросов журналиста представитель был вынужден скорректировать прежнее заявление.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_24_056",
+      "lemma": "kültürel kod",
+      "pos": "tamlama",
+      "uz": "madaniy kod, muayyan jamiyatga xos ramz va qadriyatlar tizimi",
+      "ru": "культурный код",
+      "exampleTr": "Bir toplumun mizah anlayışını kavrayabilmek için gündelik söylemdeki kültürel kodları tanımak gerekir.",
+      "exampleUz": "Bir jamiyatning hazil-mutoyiba madaniyatini anglash uchun kundalik nutqdagi madaniy kodlarni bilish lozim.",
+      "exampleRu": "Чтобы понимать юмор общества, необходимо знать культурные коды, действующие в повседневной речи.",
+      "topic": "Tezkor tabiiy suhbat, madaniy ishoralar va ko‘p spikerli intervyuni tinglash",
+      "cefrLevel": "C1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_c1_24_1",
+      "front": "Söylem belirleyicisi",
+      "ipa": "[söy-LEM be-lir-le-yi-ci-si]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Diskurs markeri (suhbat yo‘nalishi va munosabatni ko‘rsatuvchi birlik: hani, yani, şimdi şöyle)",
+      "backRu": "Дискурсивный маркер (единица управления диалогом: hani, yani, şimdi şöyle)",
+      "example": "«Hani», «yani» ve «şimdi şöyle» gibi söylem belirleyicileri canlı sohbette konunun yönünü ve konuşmacının tutumunu işaret eder.",
+      "exampleUz": "«Hani», «yani» va «şimdi şöyle» kabi diskurs markerlari jonli suhbatda mavzu yo‘nalishi va spiker pozitsiyasini ko‘rsatadi.",
+      "exampleRu": "Дискурсивные маркеры вроде «hani», «yani» и «şimdi şöyle» указывают направление темы и позицию говорящего."
+    },
+    {
+      "id": "fc_tr_c1_24_2",
+      "front": "Kaynaşmış söyleyiş",
+      "ipa": "[kay-naş-MIŞ söy-le-yiş]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Tezkor jonli nutqda so‘zlarning qo‘shilib qisqargan talaffuzi (masalan, geleceğim → [gelicem])",
+      "backRu": "Слитное разговорное произношение с редукцией звуков в быстрой речи",
+      "example": "Hızlı tempoda ortaya çıkan kaynaşmış söyleyişi çözebilmek, C1 dinleme yetkinliğinin temel göstergesidir.",
+      "exampleUz": "Tezkor maromda yuzaga keladigan qo‘shilib qisqargan talaffuzni anglay olish C1 tinglash kompetensiyasining asosiy ko‘rsatkichidir.",
+      "exampleRu": "Умение расшифровывать слитное произношение в быстром темпе — ключевой показатель аудирования уровня C1."
+    },
+    {
+      "id": "fc_tr_c1_24_3",
+      "front": "Estağfurullah",
+      "ipa": "[es-ta:-fu-rul-LAH]",
+      "partOfSpeech": "ünlem",
+      "backUz": "Arzimaydi, xijolat bo‘lmang (maqtov yoki uzrga kamtarlik javobi!)",
+      "backRu": "Что вы, не стоит благодарности (формула скромности в ответ на похвалу или извинение)",
+      "example": "Sunucunun övgüsüne duayen konuk tevazula «Estağfurullah, o sizin inceliğiniz» diye yanıt verdi.",
+      "exampleUz": "Boshlovchining maqtoviga ustoz mehmon kamtarlik bilan «Arzimaydi, bu sizning nazokatingiz» deb javob berdi.",
+      "exampleRu": "На похвалу ведущего опытный гость скромно ответил: «Что вы, это ваша любезность»."
+    },
+    {
+      "id": "fc_tr_c1_24_4",
+      "front": "Aşk olsun",
+      "ipa": "[AŞK ol-sun]",
+      "partOfSpeech": "ünlem",
+      "backUz": "Uyat-ey, shunday ham qiladimi! (do‘stona gina undovi — sevgi tilagi emas!)",
+      "backRu": "Да как ты мог, ну и ну (дружеский упрёк, не буквальное пожелание любви!)",
+      "example": "Aşk olsun, bunca yıllık dostuz, bu şakaya hiç alınır mıyım!",
+      "exampleUz": "Uyat-ey, shuncha yillik do‘stmiz, bu hazildan hech xafa bo‘lamanmi!",
+      "exampleRu": "Ну что ты, мы столько лет дружим, разве я обижусь на такую шутку!"
+    },
+    {
+      "id": "fc_tr_c1_24_5",
+      "front": "Bak orası öyle",
+      "ipa": "[bak O-ra-sı öy-le]",
+      "partOfSpeech": "ifade",
+      "backUz": "Mana bu tomoni to‘g‘ri-yu... (qisman ma’qullab, ortidan e’tirozga o‘tish iborasi!)",
+      "backRu": "Ну в этом ты прав, однако... (частичное согласие перед возражением)",
+      "example": "Bak orası öyle, dijital erişim hızlandı; ne var ki içerik derinliği aynı ölçüde artmadı.",
+      "exampleUz": "Mana bu tomoni to‘g‘ri, raqamli kirish tezlashdi; biroq kontent teranligi shu darajada oshmadi.",
+      "exampleRu": "В этом ты прав, цифровой доступ ускорился; однако глубина контента не выросла в той же мере."
+    },
+    {
+      "id": "fc_tr_c1_24_6",
+      "front": "Söz dokundurmak",
+      "ipa": "[söz do-kun-dur-MAK]",
+      "partOfSpeech": "deyim",
+      "backUz": "Bilvosita kinoyali ishora qilib o‘tmoq, piching bilan tanqid qilmoq",
+      "backRu": "Делать колкий намёк, задевать косвенной критикой",
+      "example": "Konuk, doğrudan isim vermeden yapım şirketlerinin aceleciliğine ustaca söz dokundurdu.",
+      "exampleUz": "Mehmon to‘g‘ridan-to‘g‘ri nomini aytmay, prodyuserlik shirkatlarining shoshqaloqligiga mohirona piching qilib o‘tdi.",
+      "exampleRu": "Не называя имён напрямую, гость искусно уколол продюсерские компании за спешку."
+    },
+    {
+      "id": "fc_tr_c1_24_7",
+      "front": "Örtük eleştiri",
+      "ipa": "[ör-TÜK e-leş-ti-ri]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Yashirin (bilvosita, satr ostidagi) tanqid",
+      "backRu": "Скрытая (косвенная) критика",
+      "example": "Canlı yayında açıkça kavga etmek yerine espri kisvesine bürünmüş örtük eleştiri sıkça kullanılır.",
+      "exampleUz": "Jonli efirda ochiq janjallashish o‘rniga hazil libosiga o‘ralgan yashirin tanqid tez-tez qo‘llanadi.",
+      "exampleRu": "В прямом эфире вместо открытого конфликта нередко используют скрытую критику, облечённую в шутку."
+    },
+    {
+      "id": "fc_tr_c1_24_8",
+      "front": "Çapraz soru",
+      "ipa": "[çap-RAZ so-ru]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Keskin aniqlashtiruvchi (tekshiruvchi) savol",
+      "backRu": "Перекрёстный (проверочный, уточняющий) вопрос",
+      "example": "Moderatör, konukların çelişen iddialarını netleştirmek için art arda iki çapraz soru yöneltti.",
+      "exampleUz": "Moderator mehmonlarning zid da’volarini aniqlashtirish uchun ketma-ket ikkita keskin tekshiruvchi savol berdi.",
+      "exampleRu": "Модератор задал подряд два перекрёстных вопроса, чтобы прояснить противоречивые тезисы гостей."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_c1_24_m1",
+      "skillDomain": "listening",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Sunucu: Hocam, yeni kitabınızla genç araştırmacılara müthiş bir ufuk açtınız; bu arada süremiz doluyor ama bir sonraki programda da sizi ağırlamak isteriz!",
+        "Konuk: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Mehmonning maqtovga kamtarlik (`estağfurullah`) va keyingi dastur taklifiga samimiy rozilik (`hay hay`, `var olasınız`) bilan javob beruvchi eng tabiiy turkcha replikasini tanlang:",
+      "textRu": "Выберите самую естественную турецкую реплику гостя со скромным ответом на похвалу (`estağfurullah`) и тёплым согласием на приглашение (`hay hay`, `var olasınız`):",
+      "options": [
+        "Estağfurullah, o sizin güzel bakışınız; yeni program için hay hay, memnuniyetle gelirim, var olasınız!",
+        "Aşk olsun, beni neden övdünüz; sonraki programa daldan dala atlayarak kesinlikle gelmem!",
+        "Laf soktunuz ama bak orası öyle; ne var ki stüdyo çok hararetlendi, kolay gelsin!",
+        "Helal olsun bana, gerçekten çok büyük bir iş başardım; lafınızı kestim ama görüşmeyelim!"
+      ],
+      "correctIndex": 0,
+      "explanation": "Turk suhbat madaniyatida maqtovga `Estağfurullah, o sizin güzel bakışınız`, taklifga `hay hay, memnuniyetle`, minnatdorlikka esa `var olasınız` mukammal mos tushadi.",
+      "explanationRu": "В турецком этикете на похвалу отвечают «Estağfurullah, o sizin güzel bakışınız», на приглашение — «hay hay, memnuniyetle», а в знак признательности — «var olasınız».",
+      "explanations": [
+        "To‘g‘ri! Barcha uchala madaniy qolip (`estağfurullah`, `hay hay`, `var olasınız`) kontekstga 100% tabiiy o‘tirgan.",
+        "`Aşk olsun` maqtovga kamtarlik javobi emas, do‘stona gina; taklifni rad etish esa kontekstga zid.",
+        "Boshlovchi maqtov aytgan, piching (`laf sokmak`) qilmagan.",
+        "O‘zini maqtash (`helal olsun bana`) turk kamtarlik odobiga mutlaqo zid."
+      ]
+    },
+    {
+      "id": "q_tr_c1_24_m2",
+      "skillDomain": "listening",
+      "questionType": "word_match",
+      "difficulty": "hard",
+      "text": "Jonli ko‘p spikerli turk intervyularidagi to‘rtta iborani ularning aniq pragmatik vazifasi bilan juftlang:",
+      "textRu": "Сопоставьте четыре разговорно-дискурсивных выражения из живых турецких интервью с их точной прагматической функцией:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "bak orası öyle",
+          "right": "Qisman ma’qullab, darhol qarshi dalil va pozitsiya burilishiga o‘tish"
+        },
+        {
+          "id": "p2",
+          "left": "aşk olsun",
+          "right": "Yaqin suhbatdoshga samimiy, hazil aralash do‘stona gina bildirish"
+        },
+        {
+          "id": "p3",
+          "left": "söz dokundurmak",
+          "right": "Ochiq ayblamay, bilvosita kinoyali ishora orqali yashirin tanqid qilish"
+        },
+        {
+          "id": "p4",
+          "left": "konuyu toparlamak",
+          "right": "Chalg‘ib ketgan bahsni qayta asosiy o‘zanga yig‘ib xulosaga olib kelish"
+        }
+      ],
+      "explanation": "Har to‘rtala jonli muloqot va pragmatika iborasi o‘z funksiyasiga aniq moslashtirildi.",
+      "explanationRu": "Все четыре разговорно-прагматических выражения точно соотнесены со своими функциями."
+    },
+    {
+      "id": "q_tr_c1_24_m3",
+      "skillDomain": "listening",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Jonli radio podkastida spiker: «Şimdi şöyle: Hani geçen yıl bütün masrafları yarıya indireceğiz demişlerdi ya, eyvallah, niyetleri güzeldi ama gel gör ki bugün bütçe iki katına çıktı!» dedi. Spikerning ohangi va yashirin xabari (`satır arası mesaj`) qaysi qatorda eng aniq ifodalangan?",
+      "textRu": "В живом радиоподкасте спикер говорит: «Şimdi şöyle: Hani geçen yıl bütün masrafları yarıya indireceğiz demişlerdi ya, eyvallah, niyetleri güzeldi ama gel gör ki bugün bütçe iki katına çıktı!» Какой вариант точнее всего передаёт тон и скрытый посыл?",
+      "options": [
+        "Spiker `hani` orqali tinglovchilarga o‘tgan yilgi va’dani eslatib, `eyvallah` bilan qisman yumshoq kirish qilmoqda, so‘ng `ama gel gör ki` orqali va’da bilan amaldagi natija o‘rtasidagi keskin ziddiyatni kinoyali tanqid qilmoqda",
+        "Spiker o‘tgan yilgi budjet boshqaruvini chin dildan maqtab, xarajatlar ikki barobar kamayganini ta’kidlamoqda",
+        "Spiker o‘tgan yilgi va’dani unutib qo‘ygani uchun tinglovchilardan yordam so‘ramoqda",
+        "Spiker bahsdan chiqib ketayotganini e’lon qilib, xayrlashish iborasini aytmoqda"
+      ],
+      "correctIndex": 0,
+      "explanation": "`Hani ... demişlerdi ya` (umumiy xotiraga murojaat) + `eyvallah, niyetleri güzeldi` (qisman yumshatish) + `ama gel gör ki` (achchiq haqiqatga burilish) = klassik C1 kinoyali `örtük eleştiri` tuzilmasi.",
+      "explanationRu": "Связка `hani ... demişlerdi ya` (отсылка к общей памяти) + `eyvallah, niyetleri güzeldi` (уступка) + `ama gel gör ki` (резкий контраст с реальностью) строит классическую ироничную критику.",
+      "explanations": [
+        "To‘g‘ri! Diskurs markerlari ketma-ketligi (`şimdi şöyle` → `hani` → `eyvallah` → `ama gel gör ki`) va kinoyali tanqid 100% aniq ochilgan.",
+        "Xarajatlar yarmiga kamaymagan, aksincha budjet ikki barobar oshib ketgan (`iki katına çıktı`).",
+        "`Hani` unutish emas, balki tinglovchilar ham biladigan umumiy faktni eslatish markeridir.",
+        "`Eyvallah` bu yerda xayrlashuv emas, qisman tan olish («mayli, niyatlari yaxshi edi») vazifasida kelgan."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_c1_24_reinf",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: Jonli turk suhbatidagi 4 ta madaniy iboraning (`kolay gelsin`, `helal olsun`, `hay hay`, `var olasın`) eng aniq o‘zbekcha ekvivalentlari qaysi qatorda berilgan?",
+    "textRu": "Закрепление: в каком ряду даны наиболее точные эквиваленты для четырёх турецких разговорно-культурных формул (`kolay gelsin`, `helal olsun`, `hay hay`, `var olasın`)?",
+    "options": [
+      "Hormang / ishingiz unumli bo‘lsin · Qoyil / ofarin · Bajonidil / albatta · Bor bo‘ling / chuqur rahmat",
+      "Xayrli tun · Uyat-ey · Aslo yo‘q · Kechirasiz",
+      "Bir daqiqa to‘xta · Gapingni bo‘ldim · Bilvosita piching · Bahs qizidi",
+      "Tezroq gapiring · Shoshilmang · Sevgi bo‘lsin · Xafa bo‘ldim"
+    ],
+    "correctIndex": 0,
+    "explanation": "`Kolay gelsin` = hormang, `helal olsun` = qoyil/ofarin, `hay hay` = bajonidil/albatta, `var olasın` = bor bo‘ling (samimiy hurmat va minnatdorlik).",
+    "explanationRu": "`Kolay gelsin` — Бог в помощь / лёгкой работы; `helal olsun` — браво / молодец; `hay hay` — с удовольствием / конечно; `var olasın` — благодарю от души.",
+    "explanations": [
+      "To‘g‘ri! Barcha to‘rtta madaniy formula aniq o‘zbekcha muqobillari bilan moslangan.",
+      "«Uyat-ey» = `aşk olsun`, «kechirasiz» = `kusura bakmayın`.",
+      "Bu qatorda `dur bir dakika`, `lafını kestim`, `söz dokundurmak`, `hararetlenmek` ma’nolari berilgan.",
+      "Bu qatordagi tarjimalar iboralarning haqiqiy ma’nosiga mos kelmaydi."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "aşk olsun",
+      "turkishMeaningUz": "uyat-ey, shunday ham qiladimi! (yaqin kishiga do‘stona gina undovi)",
+      "turkishMeaningRu": "да как ты мог, ну и ну! (дружеский упрёк, не романтическое пожелание)",
+      "uzbekLookalike": "ishq bo‘lsin (so‘zma-so‘z tarjima)",
+      "uzbekMeaning": "muhabbat/sevgi bo‘lsin (so‘zma-so‘z talqin qilish pragmatik xatodir!)",
+      "exampleTr": "Aşk olsun Mert, eski dostlar arasında böyle küçük bir eleştiriye alınır mıyım hiç!"
+    },
+    {
+      "turkish": "estağfurullah",
+      "turkishMeaningUz": "arzimaydi, xijolat bo‘lmang, bu sizning nazokatingiz (maqtov yoki uzrga kamtarlik javobi)",
+      "turkishMeaningRu": "не стоит благодарности, что вы (вежливый скромный ответ на похвалу или извинение)",
+      "uzbekLookalike": "astag‘firulloh",
+      "uzbekMeaning": "asosan tavba, hayrat yoki qo‘rquv undovi (TR da kundalik kamtarlik javobi kengroq!)",
+      "exampleTr": "Dinleyicilerin övgüsüne tevazula «Estağfurullah, görevimizi yaptık» diye karşılık verdi."
+    },
+    {
+      "turkish": "hararetlenmek",
+      "turkishMeaningUz": "bahs-munozara qizib ketmoq, hissiyot taranglashmoq (havo harorati = sıcaklık!)",
+      "turkishMeaningRu": "накаляться, разгораться (о споре; температура воздуха — sıcaklık)",
+      "uzbekLookalike": "harorat",
+      "uzbekMeaning": "ob-havo yoki tana harorati, temperatura (TR: sıcaklık / ateş)",
+      "exampleTr": "Stüdyodaki tartışma hararetlenince moderatör ince bir nükteyle gerilimi düşürdü."
+    }
+  ],
+  "coversAuditGaps": [
+    "C1 rapid multi-speaker Turkish listening comprehension: decoding fast-speech reductions (ses yutma, hece düşmesi, kaynaşmış söyleyiş), turn-taking and overlap markers (sıra değişimi, söz çakışması, lafını kestim), and attitude-shift discourse pivots (bak orası öyle, hani, şimdi şöyle)",
+    "Turkish conversational pragmatics and cultural speech formulas (estağfurullah, eyvallah, aşk olsun, hay hay, helal olsun, kolay gelsin, var olasın) alongside distinguishing banter (takılmak, nükte) from veiled criticism (söz dokundurmak, laf sokmak, örtük eleştiri)"
+  ],
+  "culturalNoteUz": "Turkiya jonli efir suhbatlari, radio dasturlari va do‘stona bahslarida keskin fikr bildirishdan oldin va keyin «eyvallah», «estağfurullah», «aşk olsun», «var olasın» kabi asriy odob formulalari qo‘llanadi. Ular bahs nechog‘lik qizib ketmasin (`hararetlenmek`), shaxsiy hurmat va samimiyat chegarasi saqlanib qolishini ta’minlaydi — shuning uchun bu kodlarni to‘g‘ri ilg‘ash C1 madaniy kompetensiyaning ajralmas qismidir.",
+  "culturalNoteRu": "В турецких прямых эфирах, радиопередачах и дружеских дебатах острые аргументы постоянно обрамляются вековыми этикетными формулами («eyvallah», «estağfurullah», «aşk olsun», «var olasın»). Они сохраняют атмосферу взаимного уважения даже в разгар спора, поэтому их точное понимание — обязательная часть культурной компетенции уровня C1.",
+  "reviewStatus": "published"
+}

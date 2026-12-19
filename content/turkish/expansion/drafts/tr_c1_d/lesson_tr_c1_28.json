@@ -1,0 +1,1367 @@
+{
+  "id": "lesson_tr_c1_28",
+  "skillId": "skill_tr_vocab",
+  "skillDomain": "vocab",
+  "cefrLevel": "C1",
+  "estimatedMinutes": 32,
+  "episodeTitle": "28-qism · Registr laboratoriyasi: sinonimlar shkalasi va uslubiy aniqlik",
+  "title": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+  "titleRu": "Шкала синонимов и выбор речевого регистра (разговорный, нейтральный, высокий официальный)",
+  "summary": "Turk tilida bir ma’no maydonidagi leksik qatlamlar (og‘zaki — neytral — yuksak rasmiy) o‘rtasidagi uslubiy farqlar, `üslup uyumu` (registr izchilligi) qoidalari, 56 ta C1 darajali sinonim va rasmiy-kitobiy birikmalar (`elzem`, `kâfi`, `aşikâr`, `müphem`, `mufassal`, `muhtasar`, `mütemadiyen`, `külliyen`, `katiyen`, `imtina etmek`, `vakıf olmak`, `bertaraf etmek`, `nihayete erdirmek`, `vuku bulmak`, `cuk oturmak`, `savsaklamak`) hamda rasmiy boshqaruv kelishiklari.",
+  "summaryRu": "Стилистические различия между разговорным, нейтральным и высоким официальным пластами лексики в турецком языке, принцип стилистической согласованности (`üslup uyumu`), 56 синонимов и книжных выражений уровня C1 (`elzem`, `kâfi`, `aşikâr`, `müphem`, `mufassal`, `muhtasar`, `mütemadiyen`, `külliyen`, `katiyen`, `imtina etmek`, `vakıf olmak`, `bertaraf etmek`, `nihayete erdirmek`, `vuku bulmak`, `cuk oturmak`, `savsaklamak`) и их падежное управление.",
+  "canDoUz": "Nutq vaziyati, auditoriya va janr talabiga ko‘ra og‘zaki (`günlük dil`), neytral (`yansız ifade`) hamda yuksak rasmiy (`yüksek üslup`) sinonimlar shkalasidan aniq registrdagi so‘zni tanlay olaman; bitta matn ichida uslubiy nomuvofiqlikdan qochib, rasmiy-huquqiy va akademik yozishmalarda kelishik boshqaruviga rioya qilgan holda izchil ifoda qura olaman.",
+  "canDoRu": "Могу осознанно подбирать лексику по шкале регистров — от разговорного и нейтрального до высокого официального — с учётом жанра и аудитории, соблюдать стилистическую однородность (`üslup uyumu`) и точное падежное управление в деловой и академической переписке.",
+  "sceneVisualId": "scene_modern_office",
+  "sceneVisualAltUz": "Zamonaviy korporativ ofis majlislar zalida kommunikatsiya direktori, huquqiy maslahatchi, uslub muharriri va tilshunos rasmiy hisobotdagi registr va sinonimlar tanlovini tahlil qilmoqda.",
+  "sceneVisualAltRu": "В переговорной современного офиса директор по коммуникациям, юрисконсульт, стилистический редактор и лингвист разбирают выбор регистров и синонимов в официальном отчёте.",
+  "hookUz": "Tasavvur qiling: yirik xalqaro kompaniya kengashiga taqdim etiladigan rasmiy hisobotda «Mevzuyu kurcalayınca patlak veren aksaklıklar yüzünden işleri savsakladığımız aşikâr ama yeni önlemler cuk oturduğu için süreci nihayete erdireceğiz» degan jumla turibdi! Bitta gapda bozorcha og‘zaki iboralar (`kurcalamak`, `patlak vermek`, `savsaklamak`, `cuk oturmak`) bilan yuksak devonxona uslubi (`aşikâr`, `nihayete erdirmek`) to‘qnashib, jiddiy hujjatning obro‘siga putur yetkazdi. Bugun zamonaviy ofis tahririyatida Defne, Kerem, Selin va Tarık bilan sinonimlar shkalasi hamda registr aniqligi san’atini egallaymiz!",
+  "hookRu": "Представьте: в официальном отчёте для совета директоров встречается фраза «Mevzuyu kurcalayınca patlak veren aksaklıklar yüzünden işleri savsakladığımız aşikâr ama yeni önlemler cuk oturduğu için süreci nihayete erdireceğiz»! В одном предложении столкнулись разговорные обороты (`kurcalamak`, `patlak vermek`, `savsaklamak`, `cuk oturmak`) и высокая канцелярская лексика (`aşikâr`, `nihayete erdirmek`), подрывая авторитет документа. Сегодня в современном офисе вместе с Дефне, Керемом, Селин и Тарыком освоим шкалу синонимов и искусство точного выбора регистра!",
+  "dialogueAudioId": "audio_tr_c1_28",
+  "dialogueLines": [
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Günaydın arkadaşlar, kurumsal iletişim ve üslup değerlendirme toplantımıza hoş geldiniz. Yönetim kuruluna sunulacak kriz raporu taslağını inceledim; içerik güçlü olmakla birlikte sözcük düzeyinde ciddi bir üslup uyumu sorunu göze çarpıyor. Selin, editör gözüyle ilk izlenimini paylaşır mısın?",
+      "uz": "Xayrli tong do‘stlar, korporativ kommunikatsiya va uslubni baholash yig‘ilishimizga xush kelibsiz. Boshqaruv kengashiga taqdim etiladigan inqiroz hisoboti qoralamasini ko‘rib chiqdim; mazmun kuchli bo‘lsa-da, so‘z tanlash darajasida jiddiy uslubiy nomuvofiqlik ko‘zga tashlanmoqda. Selin, muharrir nigohi bilan ilk taassurotingni ulashasanmi?",
+      "ru": "Доброе утро, коллеги, добро пожаловать на совещание по корпоративной коммуникации и стилистике. Я изучила черновик антикризисного отчёта для правления: при сильном содержании на лексическом уровне заметно серьёзное нарушение стилистической согласованности. Селин, поделишься первым впечатлением редактора?"
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Memnuniyetle, Defne Hanım. Taslakta günlük dil ile yüksek üslup aynı cümle içinde birbirine karışmış görünüyor. Örneğin metinde bir yandan «kâfi», «elzem» ve «aşikâr» gibi ağırbaşlı sıfatlar kullanılırken hemen sonraki satırda «mevzuyu kurcalayınca sorun patlak verdi» ya da «çözüm cuk oturdu» gibi sohbet diline ait ifadeler yer alıyor. Oysaki resmî bir metinde bağlama uygunluk ve tutarlı bir anlam tonu her şeyden önce gelir.",
+      "uz": "Bajonidil, Defne xonim. Qoralamada kundalik maishiy til bilan yuksak uslub bitta gap ichida aralashib ketgandek ko‘rinadi. Masalan, matnda bir tomondan «kâfi», «elzem» va «aşikâr» kabi salmoqli sifatlar qo‘llangan bo‘lsa, darhol keyingi satrda «mevzuyu kurcalayınca sorun patlak verdi» yoki «çözüm cuk oturdu» kabi suhbat tiliga xos iboralar uchraydi. Vaholanki rasmiy matnda kontekstga moslik va izchil ma’no ohangi hamma narsadan ustun turadi.",
+      "ru": "С удовольствием, Дефне-ханым. В черновике обиходный язык и высокий стиль смешаны в пределах одной фразы. С одной стороны, встречаются строгие прилагательные «kâfi», «elzem» и «aşikâr», а строкой ниже — разговорные обороты вроде «mevzuyu kurcalayınca sorun patlak verdi» или «çözüm cuk oturdu». Между тем в официальном тексте уместность и единый смысловой тон превыше всего."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Hukuki açıdan bakıldığında bu savrukluk yalnızca estetik bir kusur değil, ciddi bir bağlayıcılık riski de doğuruyor. Mesela raporda «tedarikçi işi savsakladı, sorularımızı geçiştirdi» denilmiş. Hukuk dilinde bunun yerine «yüklenici sözleşmesel yükümlülüklerini ihmal etmiş, mufassal bilgi sunmaktan imtina etmiştir» dememiz zaruridir. Zira «savsaklamak» ve «geçiştirmek» öznel yargı taşırken «imtina etmek» yasal sorumluluğu net biçimde tanımlar.",
+      "uz": "Huquqiy jihatdan qaralganda bu palapartishlik nafaqat estetik nuqson, balki jiddiy majburiy kuch xavfini ham keltirib chiqaradi. Masalan, hisobotda «tedarikçi işi savsakladı, sorularımızı geçiştirdi» deyilgan. Huquq tilida buning o‘rniga «yüklenici sözleşmesel yükümlülüklerini ihmal etmiş, mufassal bilgi sunmaktan imtina etmiştir» deyishimiz zarurdir. Chunki «savsaklamak» va «geçiştirmek» subyektiv baho tashisa, «imtina etmek» qonuniy javobgarlikni aniq belgilaydi.",
+      "ru": "С юридической точки зрения такая небрежность — не просто эстетический изъян, а риск для правовой точности. Например, в отчёте написано «tedarikçi işi savsakladı, sorularımızı geçiştirdi». В юридическом регистре необходимо писать «yüklenici sözleşmesel yükümlülüklerini ihmal etmiş, mufassal bilgi sunmaktan imtina etmiştir», поскольку «savsaklamak» и «geçiştirmek» звучат субъективно, а «imtina etmek» точно фиксирует правовую ответственность."
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Kerem Bey'in örneği Türkçedeki anlamdaş ölçeğini fevkalade güzel özetliyor. Türkçede neredeyse her temel kavram üçlü bir dil düzeyi merdiveni oluşturur: Söz gelimi konuşma dilinde «laf», yansız ifadede «söz», yüksek üslupta ise «kelam» deriz. Aynı şekilde, gündelik «mevzu» resmî belgelerde «husus»a; «ölçüt» akademik ve hukuki metinlerde «kıstas»a; «ilişki» ise kurumsal yazışmalarda çoğu zaman «münasebet»e evrilir.",
+      "uz": "Kerem beyning misoli turk tilidagi sinonimlar shkalasini favqulodda go‘zal umumlashtirib berdi. Turk tilida deyarli har bir asosiy tushuncha uch pog‘onali til darajasi zinapoyasini hosil qiladi: masalan, so‘zlashuv tilida «laf», neytral ifodada «söz», yuksak uslubda esa «kelam» deymiz. Xuddi shunday, kundalik «mevzu» rasmiy hujjatlarda «husus»ga; «ölçüt» akademik va huquqiy matnlarda «kıstas»ga; «ilişki» esa korporativ yozishmalarda ko‘pincha «münasebet»ga aylanadi.",
+      "ru": "Пример Керем-бея превосходно иллюстрирует синонимическую шкалу в турецком языке. Почти каждое базовое понятие образует трёхступенчатую лестницу регистров: в разговорной речи — «laf», в нейтральной — «söz», в высоком стиле — «kelam». Точно так же повседневное «mevzu» в официальных документах переходит в «husus», «ölçüt» — в «kıstas», а «ilişki» в деловой переписке часто сменяется на «münasebet»."
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Peki her yansız sözcüğü zorla eski ve ağdalı bir resmî karşılıkla değiştirmek de ayrı bir hata sayılmaz mı? Yönetim kurulu üyeleri mufassal teknik ekleri okuyor ama yönetici özetinin muhtasar ve anlaşılır olmasını bekliyor.",
+      "uz": "Xo‘sh, har bir neytral so‘zni majburan eskirgan va murakkab rasmiy muqobilga almashtirish ham alohida xato sanalmaydimi? Boshqaruv kengashi a’zolari batafsil texnik ilovalarni o‘qiydi, ammo rahbarlik xulosasi ixcham va tushunarli bo‘lishini kutadi.",
+      "ru": "Но разве насильственная замена каждого нейтрального слова на архаичный канцеляризм — не другая крайность? Члены правления читают подробные технические приложения, но от резюме ждут сжатости и ясности."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Kesinlikle öyle, Defne Hanım; yapay ağdalılık okuru metinden soğutur. Asıl maharet, yalnızca nüans gerektiğinde yüksek üsluba başvurmaktır. Mesela «müphem» sözcüğü sıradan bir «belirsiz»den daha teknik bir hukuki muğlaklık bildirir; «mütemadiyen» yalnızca «sürekli» değil, usandırıcı bir kesintisizlik vurgusu taşır; «külliyen» ve «katiyen» ise yalın bir «tamamen» ya da «asla»dan çok daha kesin bir reddiyedir.",
+      "uz": "Mutlaqo shunday, Defne xonim; sun’iy dabdabadorlik o‘quvchini matndan sovitadi. Asl mahorat — faqat nozik ma’no farqi talab etilganda yuksak uslubga murojaat qilishdir. Masalan, «müphem» so‘zi oddiy «belirsiz»dan ko‘ra texnikroq huquqiy noaniqlikni bildiradi; «mütemadiyen» shunchaki «sürekli» emas, charchatuvchi uzluksizlik urg‘usini tashiydi; «külliyen» va «katiyen» esa oddiy «tamamen» yoki «asla»dan ancha qat’iy rad etishdir.",
+      "ru": "Абсолютно верно, Дефне-ханым: искусственная вычурность отталкивает читателя. Подлинное мастерство состоит в обращении к высокому стилю лишь ради точного смыслового оттенка. Например, «müphem» передаёт более строгую правовую неясность, чем «belirsiz»; «mütemadiyen» подчёркивает изматывающую непрерывность; а «külliyen» и «katiyen» звучат значительно категоричнее простых «tamamen» и «asla»."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Fiil seçiminde de aynı titizliği gözetmek elzemdir. Günlük dilde «bir göz attım» ya da «şöyle bir kurcaladım» diyebiliriz; ancak denetim raporunda «müşahede ettik», «tüm ayrıntılara vakıf olduk» ve «ortaya çıkan riskleri bertaraf ettik» yapıları kullanılır. Ayrıca bir kararın kurum ilkeleriyle uyuştuğunu belirtirken «cuk oturdu» değil, «ilkelerimizle tam olarak bağdaştı» veya «yeni mevzuata intibak etti» demek gerekir.",
+      "uz": "Fe’l tanlashda ham xuddi shu sinchkovlikka rioya qilish o‘ta zarurdir. Kundalik tilda «bir göz attım» yoki «şöyle bir kurcaladım» deyishimiz mumkin; biroq audit hisobotida «müşahede ettik», «tüm ayrıntılara vakıf olduk» va «ortaya çıkan riskleri bertaraf ettik» qurilmalari qo‘llanadi. Shuningdek, qarorning muassasa tamoyillari bilan uyg‘unligini aytganda «cuk oturdu» emas, «ilkelerimizle tam olarak bağdaştı» yoki «yeni mevzuata intibak etti» deyish lozim.",
+      "ru": "Та же строгость критически важна и в выборе глаголов. В быту допустимо сказать «bir göz attım» или «kurcaladım», но в аудиторском отчёте используются «müşahede ettik», «tüm ayrıntılara vakıf olduk» и «riskleri bertaraf ettik». А говоря о соответствии решения принципам компании, вместо «cuk oturdu» следует писать «ilkelerimizle bağdaştı» или «yeni mevzuata intibak etti»."
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Bir de bu yüksek düzeyli fiillerin hal eki yönetimini unutmayalım. Çünkü yabancı öğrenciler kadar ana dili konuşurları da burada hata yapabiliyor. Örneğin bir konuyu eksiksiz bilmek «konuya vakıf olmak», bir şeye değer veya sebep yüklemek «buna büyük önem atfetmek», bir orana denk düşmek «yüzde ona tekabül etmek», kaçınmak ise «açıklama yapmaktan imtina etmek» biçiminde kurulur. Keza görüş belirtmek için «izhar etmek», delil sıralamak için «serdetmek», anmak için de «zikretmek» kullanılır.",
+      "uz": "Yana bu yuksak registrli fe’llarning kelishik boshqaruvini ham unutmaylik; chunki xorijiy talabalar qatori ona tili egalari ham shu yerda xato qilib qo‘yishadi. Masalan, bir mavzuni mukammal bilish «konuya vakıf olmak», biror narsaga ahamiyat yoki sabab bog‘lash «buna büyük önem atfetmek», bir ulushga to‘g‘ri kelish «yüzde ona tekabül etmek», bosh tortish esa «açıklama yapmaktan imtina etmek» shaklida tuziladi. Shuningdek, fikr bildirish uchun «izhar etmek», dalil keltirish uchun «serdetmek», tilga olish uchun esa «zikretmek» qo‘llanadi.",
+      "ru": "Не забудем и о падежном управлении этих высокорегистровых глаголов, где ошибаются не только иностранцы, но и носители. Например: «konuya vakıf olmak» (дательный падеж), «buna büyük önem atfetmek» (дательный), «yüzde ona tekabül etmek» (дательный), «açıklama yapmaktan imtina etmek» (исходный). А для выражения позиции, приведения доводов и упоминания служат соответственно «izhar etmek», «serdetmek» и «zikretmek»."
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Peki krizin çıkış anını ve ekipteki çabaları anlatırken hangi karşılıkları seçelim? Taslakta «kriz patlak verince çabalarımız boşa gitti sandık ama ekip harika çalıştı» yazıyordu.",
+      "uz": "Xo‘sh, inqiroz boshlangan lahza va jamoadagi sa’y-harakatlarni bayon qilganda qaysi muqobillarni tanlaylik? Qoralamada «kriz patlak verince çabalarımız boşa gitti sandık ama ekip harika çalıştı» deb yozilgan edi.",
+      "ru": "А какие эквиваленты подберём для описания начала кризиса и усилий команды? В черновике было «kriz patlak verince çabalarımız boşa gitti sandık ama ekip harika çalıştı»."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Şöyle dönüştürebiliriz: «Krizin vuku bulmasıyla birlikte ilk girişimlerimizin beyhude kaldığı telakki edilse de paydaşlarla istişare ederek yürüttüğümüz süreç takdire şayan bir başarıyla nihayete erdirilmiştir.» Bakın, «patlak vermek» yerine «vuku bulmak», «boşa gitmek» yerine «beyhude kalmak», «sanmak» yerine «telakki edilmek», «harika» yerine de «takdire şayan» gelince tüm cümle aynı yüksek eksene oturdu.",
+      "uz": "Bunday o‘zgartirishimiz mumkin: «Krizin vuku bulmasıyla birlikte ilk girişimlerimizin beyhude kaldığı telakki edilse de paydaşlarla istişare ederek yürüttüğümüz süreç takdire şayan bir başarıyla nihayete erdirilmiştir.» Qarang, «patlak vermek» o‘rniga «vuku bulmak», «boşa gitmek» o‘rniga «beyhude kalmak», «sanmak» o‘rniga «telakki edilmek», «harika» o‘rniga esa «takdire şayan» kelgach, butun gap yagona yuksak o‘qqa tushdi.",
+      "ru": "Можно переформулировать так: «Krizin vuku bulmasıyla birlikte ilk girişimlerimizin beyhude kaldığı telakki edilse de paydaşlarla istişare ederek yürüttüğümüz süreç takdire şayan bir başarıyla nihayete erdirilmiştir.» Видите: замены «patlak vermek» → «vuku bulmak», «boşa gitmek» → «beyhude kalmak», «sanmak» → «telakki edilmek» и «harika» → «takdire şayan» выровняли всю фразу по единой высокой оси."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Son derece dengeli oldu. Yalnızca şu hususu da ekleyelim: Eğer bir öneriyi nazikçe reddettiğimizi belirtiyorsak yansız «geri çevirmek» yerine hukuk metninde «reddetmek» ya da «uygun addetmemek», bir çözüm öneriyorsak da «salık vermek» ifadeleri müstesna bir diplomatik incelik katar. Böylece kimseyi kırmadan kurumun kararlılığını açıkça ortaya koymuş oluruz.",
+      "uz": "Nihoyatda muvozanatli chiqdi. Faqat mana bu jihatni ham qo‘shib qo‘yaylik: agar bir taklifni muloyim rad etganimizni bildirsak, neytral «geri çevirmek» o‘rniga huquq matnida «reddetmek» yoki «uygun addetmemek», yechim tavsiya qilayotgan bo‘lsak esa «salık vermek» iboralari istisnoiy diplomatik nafislik baxsh etadi. Shu tariqa hech kimni ranjitmasdan muassasaning qat’iyatini ochiq namoyon qilgan bo‘lamiz.",
+      "ru": "Получилось исключительно сбалансированно. Добавим лишь один нюанс: при вежливом отказе вместо нейтрального «geri çevirmek» в правовом тексте уместны «reddetmek» или «uygun addetmemek», а при рекомендации решения — «salık vermek», что придаёт тексту дипломатическую тонкость без ущерба для твёрдости позиции."
+    },
+    {
+      "speaker": "Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Mükemmel! Mademki tüm üslup kıstaslarımızda mutabık kaldık, şimdi taslağın tamamını bu çerçevede gözden geçirip yarına kadar nihayete erdirelim. Değerli katkılarınız için hepinize teşekkür ederim.",
+      "uz": "Ajoyib! Modomiki barcha uslubiy mezonlarimizda yakdil kelishuvga erishdik, endi qoralamaning to‘liq matnini shu doirada qayta ko‘rib chiqib, ertagacha yakuniga yetkazaylik. Qimmatli hissalaringiz uchun barchangizga rahmat aytaman.",
+      "ru": "Превосходно! Раз мы согласовали все стилистические критерии, переработаем весь черновик в этих рамках и завершим его к завтрашнему дню. Благодарю всех за ценный вклад."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_c1_28_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Korporativ tahririyat yig‘ilishida Selin va Kerem hisobot qoralamasidagi qaysi ikki asosiy uslubiy xatoni tanqid qildilar va qanday yechim taklif etdilar?",
+    "textRu": "Какие две главные стилистические ошибки в черновике отчёта подвергли критике Селин и Керем и какое решение они предложили?",
+    "options": [
+      "Qoralamada og‘zaki iboralar (`kurcalamak`, `patlak vermek`, `savsaklamak`, `cuk oturmak`) yuksak rasmiy sifatlar (`kâfi`, `elzem`, `aşikâr`) bilan aralashib ketgani; ular subyektiv og‘zaki fe’llar o‘rniga huquqiy aniqlik beruvchi yuksak registrli muqobillarni (`imtina etmek`, `vuku bulmak`, `bağdaşmak`, `bertaraf etmek`) faqat zarur ma’no nozikligi uchun izchil qo‘llashni taklif etdilar",
+      "Qoralamada juda ko‘p raqam va grafik ishlatilgani; ular barcha neytral turkcha so‘zlarni istisnosiz eskirgan arabcha-forscha so‘zlarga almashtirishni talab qildilar",
+      "Hisobotda faqat inglizcha atamalar ishlatilgani; ular butun hujjatni samimiy og‘zaki suhbat ohangida («laf», «mevzu», «geçiştirmek») qayta yozishni maslahat berdilar",
+      "Kerem «imtina etmek» va «vakıf olmak» fe’llarini rasmiy hujjatlarda umuman qo‘llamaslikni, chunki ularning kelishik boshqaruvi noaniq ekanini ta’kidladi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Selin bitta matnda `günlük dil` (`kurcalamak`, `patlak vermek`, `cuk oturmak`) bilan `yüksek üslup` (`kâfi`, `elzem`, `aşikâr`) aralashib `üslup uyumu` buzilganini aytadi va sun’iy dabdabadorlikdan ham ogohlantiradi; Kerem esa `savsaklamak / geçiştirmek` kabi subyektiv og‘zaki fe’llar o‘rniga huquqiy aniqlik beruvchi `ihmal etmek`, `imtina etmek`, `bağdaşmak`, `bertaraf etmek` fe’llarini tanlashni asoslaydi.",
+    "explanationRu": "Селин критикует смешение обиходных выражений (`kurcalamak`, `patlak vermek`, `cuk oturmak`) с высокой лексикой (`kâfi`, `elzem`, `aşikâr`), предупреждая при этом против искусственной вычурности; Керем обосновывает замену субъективных разговорных глаголов на юридически точные `ihmal etmek`, `imtina etmek`, `bağdaşmak`, `bertaraf etmek`.",
+    "explanations": [
+      "To‘g‘ri! Ham uslubiy nomuvofiqlik muammosi, ham huquqiy-uslubiy jihatdan muvozanatli yechim aniq aks ettirilgan.",
+      "Selin 6-replikada aynan sun’iy dabdabadorlik (`yapay ağdalılık`) o‘quvchini matndan sovitishini aytib, har bir neytral so‘zni majburan almashtirishga qarshi chiqadi.",
+      "Yig‘ilishda inglizcha atamalar emas, turk tilining o‘zidagi registr to‘qnashuvi muhokama qilindi; og‘zaki ohang esa boshqaruv kengashi hisoboti uchun nomaqbul deb topildi.",
+      "Aksincha, Kerem va Tarık «konuya vakıf olmak» va «bilgi sunmaktan imtina etmek» fe’llarini rasmiy hisobot uchun zarur deb ko‘rsatib, ularning aniq kelishik boshqaruvini tushuntirdilar."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "3 Pog‘onali Registr · C1",
+      "badgeRu": "3 ступени регистра · C1",
+      "title": "Sinonimlar shkalasi: og‘zaki → neytral → yuksak rasmiy",
+      "titleRu": "Шкала синонимов: разговорный → нейтральный → высокий официальный",
+      "turkishText": "laf → söz → kelam  |  mevzu → konu → husus  |  cuk oturmak → örtüşmek → bağdaşmak  |  patlak vermek → meydana gelmek → vuku bulmak",
+      "pronunciation": "«Üslup uyumu» = bir matn ichida yagona registr o‘qini saqlash!",
+      "uzExplanation": "C1 darajasida so‘z bilishning mezoni faqat lug‘aviy ma’noni bilish emas, balki uning `dil düzeyi` (registr darajasi) va `anlam tonu` (semantik bo‘yog‘i)ni aniq his qilishdir. Masalan, do‘stona suhbatda `mevzu`, `laf`, `cuk oturmak` tabiiy eshitilsa, rasmiy bayonot va ilmiy maqolada `husus`, `kelam`, `bağdaşmak`, `vuku bulmak` talab etiladi.",
+      "ruExplanation": "На уровне C1 владение словом означает не только знание денотата, но и точное чувство регистра (`dil düzeyi`) и смыслового оттенка (`anlam tonu`). Разговорные `mevzu`, `laf`, `cuk oturmak` естественны в беседе, но в официальных и научных текстах требуются `husus`, `kelam`, `bağdaşmak`, `vuku bulmak`."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Kelishik Boshqaruvi · C1",
+      "badgeRu": "Падежное управление · C1",
+      "title": "Yuksak rasmiy fe’llarning qat’iy kelishik boshqaruvi",
+      "titleRu": "Строгое падежное управление глаголов высокого регистра",
+      "turkishText": "-e vakıf olmak · -e atfetmek · -e tekabül etmek · -e intibak etmek · -den imtina etmek · ile istişare etmek · -i bertaraf etmek · -i serdetmek",
+      "pronunciation": "konuya vakıf olmak · açıklamadan imtina etmek · paydaşlarla istişare etmek",
+      "uzExplanation": "Yuksak registrli qo‘shma fe’llar qat’iy kelishik talab qiladi: **-e (yo‘nalish)**: `mevzuata vakıf olmak` (mukammal bilmoq), `önem atfetmek` (ahamiyat bermoq), `yüzde ona tekabül etmek` (to‘g‘ri kelmoq), `yeni düzene intibak etmek` (moslashmoq); **-den (chiqish)**: `yorum yapmaktan imtina etmek` (tiyilmoq); **ile**: `uzmanlarla istişare etmek` (kengashmoq); **-i (tushum)**: `riski bertaraf etmek`, `delilleri serdetmek`, `görüşünü izhar etmek`, `adını zikretmek`, `süreci nihayete erdirmek`.",
+      "ruExplanation": "Глаголы высокого стиля требуют точного управления: **дательный (-e)**: `konuya vakıf olmak`, `önem atfetmek`, `orana tekabül etmek`, `koşullara intibak etmek`; **исходный (-den)**: `bilgi vermekten imtina etmek`; **послелог ile**: `taraflarla istişare etmek`; **винительный (-i)**: `riski bertaraf etmek`, `gerekçe serdetmek`, `irade izhar etmek`, `adını zikretmek`."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Sifat va Ravishlar Shkalasi",
+      "badgeRu": "Шкала прилагательных и наречий",
+      "title": "Rasmiy-akademik matnlarning 15 ta oltin sifat va ravishi",
+      "titleRu": "15 ключевых прилагательных и наречий высокого регистра",
+      "turkishText": "kâfi · elzem · zaruri · aşikâr · müphem · mufassal · muhtasar · müstesna · fevkalade · beyhude · nafile · mütemadiyen · külliyen · katiyen · takdire şayan",
+      "pronunciation": "[KÂ:-fi: · el-ZEM · za-ru:-Rİ: · a:-şi-KÂ:R · müp-HEM · mu-fas-SAL · muh-ta-SAR · mü-te-ma:-Dİ-yen · kül-Lİ-yen]",
+      "uzExplanation": "Neytral → Yuksak rasmiy juftliklar: `yeterli` → `kâfi`, `çok gerekli` → `elzem`, `zorunlu` → `zaruri`, `açık` → `aşikâr`, `belirsiz` → `müphem`, `ayrıntılı` → `mufassal`, `kısa ve öz` → `muhtasar`, `istisnai` → `müstesna`, `olağanüstü iyi` → `fevkalade`, `boşuna` → `nafile / beyhude`, `sürekli` → `mütemadiyen`, `tamamen` → `külliyen`, `asla` → `katiyen`, `övgüye değer` → `takdire şayan`. E’tibor bering: TDK imlosida `kâfi` va `aşikâr` da uzaytirish belgisi (`â`) shart!",
+      "ruExplanation": "Пары «нейтральный → высокий»: `yeterli` → `kâfi`, `çok gerekli` → `elzem`, `zorunlu` → `zaruri`, `açık` → `aşikâr`, `belirsiz` → `müphem`, `ayrıntılı` → `mufassal`, `kısa ve öz` → `muhtasar`, `boşuna` → `nafile / beyhude`, `sürekli` → `mütemadiyen`, `tamamen` → `külliyen`, `asla` → `katiyen`, `övgüye değer` → `takdire şayan`. По нормам TDK в `kâfi` и `aşikâr` обязателен циркумфлекс `â`."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Fe’l va Iboralar Shkalasi",
+      "badgeRu": "Шкала глаголов и оборотов",
+      "title": "Og‘zaki iboralardan yuksak diplomatik predikatlargacha",
+      "titleRu": "От разговорных оборотов к высоким дипломатическим предикатам",
+      "turkishText": "göz atmak / kurcalamak → müşahede etmek  |  savsaklamak / geçiştirmek → ihmal etmek / imtina etmek  |  geri çevirmek → uygun addetmemek  |  önermek → salık vermek  |  sanmak → telakki etmek",
+      "pronunciation": "[mü-şa:-he-DE · id-RAK · SER-det-mek · te-lak-Kİ: · AD-det-mek · sa-LIK ver-mek]",
+      "uzExplanation": "`Göz atmak` (ko‘z yugurtirmoq) va `kurcalamak` (titkilamoq) og‘zaki-neytral qatlamga, `müşahede etmek` (mushohada qilmoq) va `idrak etmek` (teran anglamoq) yuksak qatlamga tegishli. `Savsaklamak` (paysalga solmoq) va `geçiştirmek` (yuzaki o‘tkazib yubormoq) tanqidiy og‘zaki ton beradi; rasmiy hujjatda esa `ihmal etmek` yoki `imtina etmek` qo‘llanadi. `Addetmek` (hisoblamoq), `telakki etmek` (deb bilmoq) va `salık vermek` (tavsiya qilmoq) diplomatik salmoq beradi.",
+      "ruExplanation": "`Göz atmak` и `kurcalamak` принадлежат разговорно-нейтральному слою, а `müşahede etmek` и `idrak etmek` — высокому. Критически окрашенные `savsaklamak` (отлынивать) и `geçiştirmek` (отделываться отговоркой) в деловых документах заменяются на `ihmal etmek` или `imtina etmek`; дипломатическую весомость придают `addetmek`, `telakki etmek` и `salık vermek`."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Registr Izchilligi",
+      "badgeRu": "Узбекский ↔ Турецкий · Единство регистра",
+      "title": "Bitta gapda ikki xil registrni aralashtirmang (`üslup uyumu`)!",
+      "titleRu": "Не смешивайте разные регистры в одном предложении (`üslup uyumu`)!",
+      "turkishText": "mevzu (günlük) → husus (resmî)  |  patlak vermek (söyleşisel) → vuku bulmak (resmî)  |  cuk oturmak (günlük) → bağdaşmak (resmî)",
+      "pronunciation": "«Har bir so‘z o‘z janri va qo‘shni so‘zlari bilan uyg‘unlashishi shart!»",
+      "uzExplanation": "O‘zbek tilida «mavzu», «munosabat», «kifoya», «oshkora» so‘zlari ham kundalik, ham rasmiy nutqda keng qo‘llanavergani sababli o‘zbek talabalar turkchada registr chegarasini sezmay qolishadi. Natijada bitta rasmiy hisobotda `mevzu`, `savsaklamak`, `cuk oturmak` kabi og‘zaki unsurlarni `elzem`, `mufassal`, `nihayete erdirmek` bilan aralashtirishadi. Turk tahririyat me’yorida bu eng qo‘pol C1 uslubiy nuqson sanaladi!",
+      "ruExplanation": "Поскольку в узбекском слова вроде «mavzu» или «munosabat» свободно употребляются и в быту, и в официозе, учащиеся нередко смешивают в турецком официальном документе разговорные `mevzu`, `savsaklamak`, `cuk oturmak` с высокими `elzem`, `mufassal`, `nihayete erdirmek`, грубо нарушая `üslup uyumu`.",
+      "wrongUzbekTransfer": "Bu mevzuyu kurcalayınca krizin neden patlak verdiği aşikâr oldu; öneriniz de ilkelerimize cuk oturduğu için süreci nihayete erdireceğiz. (❌)",
+      "naturalTurkish": "Bu hususu derinlemesine incelediğimizde krizin hangi nedenlerle vuku bulduğu aşikâr oldu; öneriniz ilkelerimizle tam olarak bağdaştığı için süreci nihayete erdireceğiz."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Registr & Ma’no Tuzog‘i!",
+      "badgeRu": "Ложные друзья · Ловушки регистра и смысла!",
+      "title": "fevkalade ≠ xavfli favqulodda!  kıstas ≠ qasos!  münasebet ≠ shaxsiy fikr!",
+      "titleRu": "fevkalade ≠ чрезвычайная опасность! kıstas ≠ месть! münasebet ≠ личное мнение!",
+      "turkishText": "fevkalade başarılı  |  olağanüstü hâl  |  objektif kıstas  |  hukuki münasebet  |  kişisel tutum",
+      "pronunciation": "[fev-ka-LA:-de = nihoyatda ajoyib · kıs-TAS = mezon · mü-na:-se-BET = rasmiy aloqa/bahona]",
+      "uzExplanation": "1) O‘zbekchada «favqulodda» ko‘pincha xavfli/shoshilinch vaziyatni (`favqulodda holat`) bildiradi; turkchada esa `fevkalade` asosan **ijobiy yuksak baho** («nihoyatda ajoyib, mislsiz»: `fevkalade başarılı`) bo‘lib, «favqulodda holat» = `olağanüstü hâl`, «shoshilinch» = `acil`! 2) `Kıstas` — mezon, kriteriy (`ölçüt`); o‘zbekcha «qasos» esa turkchada `intikam` yoki `kısas`! 3) `Münasebet` rasmiy bog‘liqlik va `bu münasebetle` («shu munosabat bilan») qolipida keladi; «masalaga munosabat bildirish» esa `tutum / yaklaşım / görüş bildirmek`!",
+      "ruExplanation": "1) В узбекском «favqulodda» чаще означает экстренный/аварийный, тогда как турецкое `fevkalade` имеет преимущественно **высокую положительную оценку** («превосходный, исключительный»), а ЧП — `olağanüstü hâl`. 2) `Kıstas` — критерий (`ölçüt`), тогда как «месть/возмездие» — `intikam / kısas`. 3) `Münasebet` — официальная связь или повод (`bu münasebetle`), а «отношение/позиция по вопросу» — `tutum / yaklaşım`.",
+      "wrongUzbekTransfer": "Fevkalade yangın durumunda itfaiye ekibi olaya münasebet bildirdi ve yeni kıstas aldı. (❌)",
+      "naturalTurkish": "Acil yangın durumunda itfaiye ekibi fevkalade hızlı müdahale etti; kurul ise yeni güvenlik kıstasları belirledi."
+    }
+  ],
+  "grammarLab": {
+    "title": "Yuksak registrli fe’ldan zich nominalizatsiyagacha: bağ → bağdaş → bağdaşma → bağdaşmadığı",
+    "titleRu": "От глагола высокого регистра к плотной номинализации: bağ → bağdaş → bağdaşma → bağdaşmadığı",
+    "root": "bağ",
+    "rootMeaningUz": "bog‘, rishta, aloqa",
+    "rootMeaningRu": "связь, узел, узы",
+    "harmonyType": "2-way + 4-way + ünsüz yumuşaması (k → ğ)",
+    "chain": [
+      {
+        "suffix": "-daş",
+        "surfaceForm": "bağdaş",
+        "triggerVowel": "a (kalın) → -daş (isimden fiil / ortaklık)",
+        "ruleNoteUz": "`Bağ` otiga `-daş` qo‘shimchasi qo‘shilib «bir-biriga uyg‘un kelmoq, mos tushmoq» (`bağdaşmak`) neytral-rasmiy fe’l negizini yasaydi (`cuk oturmak` ning rasmiy muqobili).",
+        "ruleNoteRu": "К корню `bağ` присоединяется `-daş`, образуя глагольную основу нейтрально-официального регистра `bağdaşmak` («согласовываться, соответствовать»).",
+        "meaningUz": "uyg‘unlashmoq, mos tushmoq",
+        "meaningRu": "согласовываться, гармонировать"
+      },
+      {
+        "suffix": "-ma",
+        "surfaceForm": "bağdaşma",
+        "triggerVowel": "a (kalın) → -ma (olumsuzluk eki)",
+        "ruleNoteUz": "Qalin «a» unlisiga mos ravishda `-ma` inkor qo‘shimchasi ulanib «uyg‘un kelmaslik» negizini hosil qiladi.",
+        "ruleNoteRu": "По гармонии с твёрдой «a» аффикс отрицания `-ma` образует отрицательную основу «не согласовываться».",
+        "meaningUz": "uyg‘un kelmaslik, zid tushish",
+        "meaningRu": "не согласовываться, противоречить"
+      },
+      {
+        "suffix": "-dık",
+        "surfaceForm": "bağdaşmadık",
+        "triggerVowel": "a (kalın, düz) → -dık (sıfat-fiil / isimleştirme)",
+        "ruleNoteUz": "C1 rasmiy-huquqiy bayonda ergash gapni bitta ixcham nominal guruhga yig‘ish uchun `-dık` sifatdosh-nominalizator qo‘shiladi.",
+        "ruleNoteRu": "Для сворачивания придаточного предложения в плотную номинализацию уровня C1 добавляется причастный аффикс `-dık`.",
+        "meaningUz": "uyg‘un kelmagan(lik)",
+        "meaningRu": "несоответствующий / то, что не согласуется"
+      },
+      {
+        "suffix": "-ı (k → ğ)",
+        "surfaceForm": "bağdaşmadığı",
+        "triggerVowel": "ı (kalın, düz) + 3. tekil iyelik → k > ğ yumuşaması",
+        "ruleNoteUz": "3-shaxs egalik `-ı` qo‘shilganda `k → ğ` yumshashi yuz beradi: «(taklifning rasmiy mezonlar bilan) uyg‘un kelmaganligi / uyg‘un kelmasligi» (`bağdaşmadığı aşikârdır`).",
+        "ruleNoteRu": "При добавлении аффикса 3-го лица `-ı` происходит озвончение `k → ğ`: `bağdaşmadığı` («то, что не согласуется с критериями»).",
+        "meaningUz": "(uning) uyg‘un kelmasligi",
+        "meaningRu": "его несоответствие / то, что оно не согласуется"
+      }
+    ],
+    "challengePromptUz": "«Komissiya a’zolari rasmiy tekshiruv tugamasdan turib taxminiy bayonot berishdan o‘zlarini tiymoqdalar» gapida ham yuksak registrga, ham `-den` chiqish kelishigi boshqaruviga 100% mos fe’lni tanlang:",
+    "challengePromptRu": "Выберите глагол высокого регистра, одновременно соответствующий смыслу и управлению исходным падежом (`-den`) в предложении «Члены комиссии воздерживаются от спекулятивных заявлений до завершения проверки»:",
+    "challengeStem": "Komisyon üyeleri, resmî inceleme tamamlanmadan spekülatif açıklamalarda bulunmaktan ___ etmektedirler.",
+    "challengeOptions": [
+      "imtina",
+      "intibak",
+      "istişare",
+      "izhar"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "`İmtina etmek` aynan `-den` chiqish kelishigini boshqaradi va «o‘zini tiymoq, bosh tortmoq» degan yuksak rasmiy ma’noni beradi. `İntibak etmek` (`-e` — moslashmoq), `istişare etmek` (`ile` — kengashmoq), `izhar etmek` (`-i` — ochiq bildirmoq) esa ham ma’no, ham kelishik jihatidan mos kelmaydi.",
+    "explanationRu": "`İmtina etmek` («воздерживаться») управляет исходным падежом `-den`; `intibak etmek` требует `-e`, `istişare etmek` — `ile`, а `izhar etmek` — `-i`."
+  },
+  "speaking": {
+    "scenario": "Boshqaruv kengashi hisoboti tahririda registr nomuvofiqligini asoslab tuzatish tavsiyasini berish",
+    "scenarioRu": "Аргументированная рекомендация по устранению стилевых сбоев при редактуре отчёта для правления",
+    "targetPhrase": "Raporun yüksek üslup uyumu açısından, «mevzuyu kurcalamak» ve «patlak vermek» gibi günlük ifadelerden imtina ederek «hususu tetkik etmek» ile «vuku bulmak» karşılıklarını seçmemiz elzemdir.",
+    "pronunciationGuide": "[ra-po-RUN yük-SEK üs-LUP u-yu-mu a-çı-sın-dan · mev-zu:-YU kur-ca-la-mak ve pat-LAK ver-mek gi-bi gün-LÜK i-fa:-de-ler-den im-ti-NA: e-de-rek hu-su:-SU tet-KİK et-mek i-le vu-KU: bul-mak kar-şı-lık-la-rı-nı seç-me-MİZ el-ZEM-dir]",
+    "meaningUz": "Hisobotning yuksak uslubiy uyg‘unligi nuqtayi nazaridan «mevzuyu kurcalamak» va «patlak vermek» kabi kundalik iboralardan tiyilib, «hususu tetkik etmek» hamda «vuku bulmak» muqobillarini tanlashimiz o‘ta zarurdir.",
+    "meaningRu": "Ради соблюдения высокого стиля отчёта нам крайне необходимо воздержаться от разговорных оборотов вроде «mevzuyu kurcalamak» и «patlak vermek», выбрав вместо них «hususu tetkik etmek» и «vuku bulmak».",
+    "roleplayPromptTr": "Taslak raporda «Bütçe açığı patlak verince eski planın cuk oturmadığı ortaya çıktı, artık bu lafı uzatmak boşa» yazmışız; yönetim kuruluna sunmadan önce bu cümleyi resmî ve diplomatik bir dil düzeyine nasıl yükseltirsiniz?",
+    "roleplayPromptUz": "Qoralama hisobotda «Bütçe açığı patlak verince eski planın cuk oturmadığı ortaya çıktı, artık bu lafı uzatmak boşa» deb yozib qo‘yibmiz; boshqaruv kengashiga topshirishdan avval bu jumlani rasmiy va diplomatik registrga qanday ko‘tarasiz?",
+    "roleplayPromptRu": "В черновике мы написали «Bütçe açığı patlak verince eski planın cuk oturmadığı ortaya çıktı, artık bu lafı uzatmak boşa»; как вы переведёте эту фразу в официальный и дипломатичный регистр перед подачей правлению?",
+    "modelReplies": [
+      "Yönetim kuruluna sunulacak metinde üslup uyumunu korumak elzemdir; bu cümleyi «Bütçe açığının vuku bulmasıyla mevcut planın kurumsal kıstaslarımızla bağdaşmadığı aşikâr hâle gelmiştir; dolayısıyla bu hususta beyhude tartışmalardan imtina ederek yeni düzenlemeyi süratle nihayete erdirmeliyiz» biçiminde yeniden kaleme almayı salık veririm.",
+      "Söz konusu ifadeler günlük dile ait olduğu için resmî ağırlığı zedeliyor; bunun yerine «Bütçe dengesizliğinin baş göstermesi üzerine önceki yaklaşımın stratejik hedeflerimizle örtüşmediği müşahede edilmiştir; ilgili paydaşlarla istişare ederek riskleri bertaraf etmemiz zaruridir» dememiz çok daha uygun olacaktır."
+    ],
+    "tipsUz": [
+      "Yuksak registrli arabcha-forscha o‘zlashmalarda uzun unlilarga va urg‘uga e’tibor bering: `kâfi` [KÂ:-fi:], `aşikâr` [a:-şi-KÂ:R], `imtina` [im-ti-NA:], `vuku` [vu-KU:], `mütemadiyen` [mü-te-ma:-Dİ-yen].",
+      "Nutqingizda har bir so‘zni arxaiklashtirmang: 2–3 ta aniq yuksak tayanch fe’l yoki sifat (`elzem`, `bağdaşmak`, `imtina etmek`, `bertaraf etmek`) butun jumlaga tabiiy C1 diplomatik salmoq beradi."
+    ],
+    "tipsRu": [
+      "В лексике высокого регистра следите за долготой гласных и ударением: `kâfi` [КЯ:-фи:], `aşikâr` [а:-ши-КЯ:Р], `imtina` [им-ти-НА:], `vuku` [ву-КУ:], `mütemadiyen` [мю-те-ма:-ДИ-ен].",
+      "Избегайте искусственной архаизации каждого слова: двух-трёх точных опорных предикатов или прилагательных (`elzem`, `bağdaşmak`, `imtina etmek`, `bertaraf etmek`) достаточно для естественного дипломатического тона C1."
+    ]
+  },
+  "reading": {
+    "title": "Sözcük Seçiminin Görünmez Mimarisi: Kurumsal ve Akademik Yazışmalarda Üslup Uyumu",
+    "titleRu": "Невидимая архитектура выбора слов: согласованность регистра в деловой и академической переписке",
+    "passageTr": "Her dilde olduğu gibi Türkçede de bir düşüncenin hangi sözcüklerle dile getirildiği, en az düşüncenin içeriği kadar belirleyicidir. Recaizade Mahmut Ekrem'in edebiyat belleğimize yerleştirdiği «Üslub-ı beyan ayniyle insandır» özdeyişi, bugün yalnızca sanat yapıtları için değil, hukuk belgeleri, diplomatik notalar ve kurumsal strateji raporları için de geçerliliğini korumaktadır. Zira aynı nesnel gerçeği aktaran iki cümle, seçilen dil düzeyi ve anlam tonu değiştiğinde okurda bambaşka bir kurumsal güven ya da ciddiyetsizlik algısı doğurabilir. İleri düzey bir yazar için temel kıstas, yalnızca sözcüklerin sözlük anlamlarına vakıf olmak değil; o sözcüklerin hangi iletişim bağlamına tekabül ettiğini ve komşu ifadelerle nasıl bir üslup uyumu kurduğunu idrak etmektir.\n\nTürkçe söz varlığının tarihsel katmanlaşması, yazarlara son derece zengin bir anlamdaş ölçeği sunar. Günlük dilde son derece doğal ve canlı tınlayan «laf», «mevzu», «göz atmak», «kurcalamak», «savsaklamak», «geçiştirmek», «patlak vermek» veya «cuk oturmak» gibi ifade ve deyimler, samimi sohbetlere sıcaklık katar. Buna karşılık aynı kavramların yansız ifade ekseninde «söz», «konu», «incelemek», «ihmal etmek», «meydana gelmek» ve «örtüşmek» biçiminde dengelendiği; yüksek üslup düzleminde ise «kelam», «husus», «müşahede etmek», «imtina etmek», «vuku bulmak» ve «bağdaşmak» düzeyine yükseldiği görülür. Ne var ki ileri düzey dil öğrenicilerinin ve hatta aceleyle kalem oynatan pek çok profesyonelin sıkça düştüğü tuzak, bu üç katmanı tek bir paragraf içinde rastgele harmanlamaktır. Söz gelimi bir yönetim kurulu tutanağında «Kriz patlak verince yüklenicinin yükümlülüklerini savsakladığı aşikâr hâle gelmiş; ancak yeni önlemler mevzuata cuk oturduğu için süreç nihayete erdirilmiştir» türünden bir anlatım, bağlama uygunluk ilkesini ağır biçimde zedeler. Çünkü cümle boyunca kurulan resmî otorite, tek bir sohbet deyimiyle aniden kırılır.\n\nÖte yandan üslup disiplinini yalnızca eski ya da ağdalı sözcük yığmak biçiminde telakki etmek de en az günlük dil kayması kadar sakıncalıdır. Denilebilir ki günümüz Türkçesinde en başarılı akademik ve idari metinler, yansız ifadeyi omurga olarak koruyup yüksek üsluba yalnızca semantik kesinlik gerektiğinde başvuran metinlerdir. Örneğin bir metinde «müphem» sıfatını tercih etmek, sıradan bir «belirsiz» sözcüğünden daha keskin bir hukuki yorum boşluğuna işaret eder. Benzer biçimde «mufassal» ile «muhtasar» karşıtlığı, bir raporun hem ayrıntılı teknik eklerini hem de kısa ve öz yönetici özetini tek hamlede tanımlamaya imkân verir. «Kâfi», «elzem», «zaruri», «müstesna» ve «fevkalade» sıfatları ile «mütemadiyen», «külliyen» ve «katiyen» zarfları da yerli yerinde kullanıldığında anlatıma ölçülü bir ağırlık kazandırır; oysaki gereksiz yere art arda sıralandığında metni ağırlaştırarak okurun dikkatini dağıtır.\n\nYüksek düzeyli resmî yazışmalarda dikkat edilmesi gereken bir diğer kritik boyut, fiillerin hal eki yönetimi ve diplomatik yumuşatma işlevidir. Kurumsal müzakerelerde bir talebi doğrudan reddetmek yerine «uygun addetmemek» veya «geri çevirmek zorunda kalmak»; bir politikayı dayatmak yerine paydaşlarla «istişare etmek» ve makul bir yaklaşımı «salık vermek» karşılıklı münasebeti korur. Keza delillerini nesnel biçimde «serdetmek», önceki kararları «zikretmek», kurumsal iradeyi açıkça «izhar etmek», herhangi bir faktöre abartılı pay «atfetmekten» kaçınmak ve riskleri önceden «bertaraf etmek», olgun bir kurumsal söylemin temel taşlarıdır. İlk bakışta beyhude veya nafile görünen bu ince sözcük seçimleri, aslında kriz anlarında hukuki yorum farklarını önleyerek takdire şayan bir iletişim netliği sağlar.\n\nSonuç olarak, yeni bir mesleki alana intibak etmek isteyen her araştırmacı, hukukçu ya da yönetici için sözcük düzeyi bilinci lüks değil elzem bir yetkinliktir. Mademki dil, düşüncenin yalnızca taşıyıcısı değil aynı zamanda biçimlendiricisidir; o hâlde her metni kaleme almadan önce muhatabın kimliğini, belgenin hukuki niteliğini ve hedeflenen anlam tonunu titizlikle belirlemek gerekir. Unutulmamalıdır ki gerçek ustalık, en nadir sözcüğü bilmekte değil, en doğru sözcüğü tam yerine koyabilmekte yatar.",
+    "question": {
+      "id": "q_tr_c1_28_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Maqola muallifining 2- va 3-xatboshilardagi asosiy tezisiga ko‘ra, zamonaviy turk akademik va ma’muriy matnlarida ideal registr strategiyasi qanday bo‘lishi lozim?",
+      "textRu": "Согласно основному тезису 2-го и 3-го абзацев статьи, какой должна быть идеальная стратегия выбора регистра в современных турецких академических и деловых текстах?",
+      "options": [
+        "Neytral ifodani (`yansız ifade`) matnning asosiy tayanchi sifatida saqlab, yuksak uslubga faqat aniq semantik va huquqiy noziklik talab etilganda murojaat qilish hamda bir xatboshida og‘zaki va rasmiy qatlamlarni aralashtirmaslik",
+        "Hujjatning rasmiy obro‘sini maksimal darajaga chiqarish uchun har bir neytral turkcha so‘zni istisnosiz eski arab-fors muqobillari bilan almashtirish",
+        "O‘quvchini charchatmaslik maqsadida boshqaruv kengashi bayonnomalarida ham «cuk oturmak», «patlak vermek» va «savsaklamak» kabi jonli og‘zaki iboralarni keng qo‘llash",
+        "Rasmiy hisobotlarda «mufassal» va «muhtasar» kabi qarama-qarshi juftliklardan butunlay voz kechib, faqat qisqa sodda gaplar bilan cheklanish"
+      ],
+      "correctIndex": 0,
+      "explanation": "Muallif 2-xatboshida bitta matnda og‘zaki va yuksak registrlarni aralashtirishni tanqid qiladi, 3-xatboshida esa sun’iy dabdabadorlikni ham rad etib, eng muvaffaqiyatli matnlar `yansız ifade` ni umurtqa qilib olib, yuksak uslubga faqat semantik aniqlik zarur bo‘lganda murojaat qilishini ta’kidlaydi.",
+      "explanationRu": "Во 2-м абзаце автор критикует смешение разговорного и высокого слоёв, а в 3-м отвергает искусственную вычурность, утверждая, что лучшие тексты опираются на нейтральный каркас и обращаются к высокому стилю лишь ради смысловой точности.",
+      "explanations": [
+        "To‘g‘ri! Muallifning ham og‘zaki siljishga, ham sun’iy og‘irlashtirishga qarshi muvozanatli C1 tezisi aniq ifodalangan.",
+        "3-xatboshida aynan «eski ya da ağdalı sözcük yığmak» eng kamida og‘zaki siljish kabi zararli ekani ta’kidlangan.",
+        "2-xatboshida kengash bayonnomasida «cuk oturmak», «patlak vermek», «savsaklamak» ishlatish rasmiy nufuzni darhol sindirishi ko‘rsatilgan.",
+        "3-xatboshida aksincha «mufassal» va «muhtasar» ziddiyati texnik ilova va rahbarlik xulosasini bir urinishda aniq farqlashga imkon berishi ijobiy baholangan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_c1_28_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "4-xatboshiga ko‘ra, rasmiy muzokaralarda o‘zaro munosabatlarni buzmasdan qat’iy va diplomatik pozitsiya bildirish uchun qaysi ifodalar tavsiya etiladi?",
+        "textRu": "Какие выражения, согласно 4-му абзацу, рекомендуются на официальных переговорах для дипломатичной и твёрдой позиции без ущерба для отношений?",
+        "options": [
+          "To‘g‘ridan-to‘g‘ri keskin rad etish o‘rniga «uygun addetmemek» yoki «geri çevirmek zorunda kalmak»; siyosatni majburlab o‘tkazish o‘rniga manfaatdor tomonlar bilan «istişare etmek» va maqbul yondashuvni «salık vermek»",
+          "Muzokara vaqtini tejash uchun qarshi tomonning barcha dalillarini «külliyen beyhude» deb atash va yuzaki javob bilan «geçiştirmek»",
+          "Rasmiy dalillarni «kurcalamak» orqali fosh etish va qaror loyihasini «lafı uzatmadan» yakka tartibda imzolash",
+          "Har qanday muammoga eng katta aybni bitta omilga «atfetmek» va rasmiy bayonot berishdan butunlay «imtina etmek»"
+        ],
+        "correctIndex": 0,
+        "explanation": "4-xatboshida diplomatik yumshatish (`diplomatik yumuşatma`) vositalari sifatida aynan `uygun addetmemek`, `geri çevirmek zorunda kalmak`, `istişare etmek` va `salık vermek` ko‘rsatilgan.",
+        "explanationRu": "В 4-м абзаце в качестве средств дипломатического смягчения названы `uygun addetmemek`, `geri çevirmek zorunda kalmak`, `istişare etmek` и `salık vermek`.",
+        "explanations": [
+          "To‘g‘ri! 4-xatboshidagi barcha diplomatik yumshatish vositalari matnga to‘liq mos holda berilgan.",
+          "Matnda `geçiştirmek` og‘zaki va nomaqbul shakl sifatida tanqid qilingan.",
+          "`Kurcalamak` va `laf` kundalik og‘zaki qatlamga oid bo‘lib, rasmiy muzokara uslubiga zid.",
+          "Matnda aksincha biror omilga mubolag‘ali ulush bog‘lashdan (`abartılı pay atfetmekten`) tiyilish lozimligi aytilgan."
+        ]
+      },
+      {
+        "id": "q_tr_c1_28_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Maqolaning yakuniy xatboshisida haqiqiy til ustozligi (`gerçek ustalık`) qanday ta’riflangan?",
+        "textRu": "Как в заключительном абзаце статьи определяется подлинное языковое мастерство (`gerçek ustalık`)?",
+        "options": [
+          "Eng kamyob va murakkab so‘zni yoddan bilishda emas, balki eng to‘g‘ri so‘zni muhatab, hujjat turi va ma’no ohangiga mos ravishda aynan o‘z o‘rniga qo‘ya olishda",
+          "Har bir ilmiy va korporativ hujjatda iloji boricha ko‘proq adabiy maqollar va qadimiy hikmatlar keltirishda",
+          "Kundalik so‘zlashuv tilidagi barcha deyimlarni rasmiy lug‘atlardan butunlay chiqarib tashlashda",
+          "Faqat huquqshunoslar va diplomatlar tushunadigan yopiq terminologiyadan foydalanishda"
+        ],
+        "correctIndex": 0,
+        "explanation": "Oxirgi jumlada «gerçek ustalık, en nadir sözcüğü bilmekte değil, en doğru sözcüğü tam yerine koyabilmekte yatar» deb xulosa qilinadi.",
+        "explanationRu": "Заключительная фраза подчёркивает: подлинное мастерство заключается не в знании самого редкого слова, а в умении поставить самое точное слово на своё место.",
+        "explanations": [
+          "To‘g‘ri! Oxirgi xatboshidagi xulosa va kontekstual aniqlik mezonlari to‘liq aks ettirilgan.",
+          "Maqolada faqat kirishda bitta hikmat keltirilgan, maqollar ko‘pligi mezon qilib olinmagan.",
+          "2-xatboshida kundalik deyimlar samimiy suhbatlarga harorat berishi tan olingan, ular chiqarib tashlanmaydi.",
+          "3-xatboshida o‘quvchini chalg‘itadigan sun’iy murakkablik tanqid qilingan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_c1_28_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "hard",
+      "text": "Rasmiy hujjatda «bosh tortmoq, o‘zini tiymoq» ma’nosini beruvchi va `-den` chiqish kelishigini boshqaruvchi yuksak registrli so‘zni yozing:",
+      "textRu": "Впишите слово высокого регистра со значением «воздерживаться, уклоняться», управляющее исходным падежом `-den`:",
+      "blankTemplate": "Denetim kurulu, mufassal teknik rapor yayımlanmadan önce kamuoyuna müphem ve spekülatif açıklamalar yapmaktan ___ etmektedir.",
+      "acceptedAnswers": [
+        "imtina",
+        "İmtina"
+      ],
+      "explanation": "Yuksak rasmiy registrda `-den kaçınmak` ning aniq muqobili `-den imtina etmek` («o‘zini tiymoq, bosh tortmoq») dir.",
+      "explanationRu": "В высоком официальном регистре точным эквивалентом `-den kaçınmak` выступает `-den imtina etmek` («воздерживаться»).",
+      "wrongFeedback": "«Kaçınmak» ning `-den` kelishigini boshqaruvchi yuksak rasmiy muqobili `imtina` (imtina etmek) so‘zidir.",
+      "wrongFeedbackRu": "Высокий официальный эквивалент «kaçınmak» с управлением `-den` — `imtina` (imtina etmek)."
+    },
+    "freePrompt": {
+      "id": "q_tr_c1_28_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 200,
+      "text": "Siz xalqaro kompaniyaning katta kommunikatsiya va uslub muharririsiz. Hamkasbingiz yozgan og‘zaki ohangdagi qoralamani («Tedarik zincirinde yeni bir aksaklık patlak verdi, eski firma işi savsakladı, sorularımızı geçiştirdi; şimdi uzmanlarla konuşup yeni planı cuk oturtmamız lazım») boshqaruv kengashiga mo‘ljallangan kamida 200 so‘zlik C1 darajadagi yuksak rasmiy tahliliy hisobot (`Kurumsal Süreç Değerlendirme Raporu`) tarzida qayta yozing. Matningizda kamida 8 ta dars leksikasidan (`husus`, `kıstas`, `elzem`, `zaruri`, `aşikâr`, `müphem`, `mufassal`, `muhtasar`, `mütemadiyen`, `imtina etmek`, `vakıf olmak`, `istişare etmek`, `bertaraf etmek`, `vuku bulmak`, `bağdaşmak`, `nihayete erdirmek`, `salık vermek`) foydalaning va yagona rasmiy registr (`üslup uyumu`) hamda TDK imlosiga amal qiling.",
+      "textRu": "Вы старший редактор по корпоративным коммуникациям. Перепишите разговорный черновик коллеги («Tedarik zincirinde yeni bir aksaklık patlak verdi, eski firma işi savsakladı, sorularımızı geçiştirdi; şimdi uzmanlarla konuşup yeni planı cuk oturtmamız lazım») в официальный аналитический отчёт для правления (`Kurumsal Süreç Değerlendirme Raporu`) объёмом не менее 200 слов на турецком языке уровня C1. Используйте не менее 8 единиц лексики урока (`husus`, `kıstas`, `elzem`, `zaruri`, `aşikâr`, `müphem`, `mufassal`, `muhtasar`, `mütemadiyen`, `imtina etmek`, `vakıf olmak`, `istişare etmek`, `bertaraf etmek`, `vuku bulmak`, `bağdaşmak`, `nihayete erdirmek`, `salık vermek`), соблюдая единство стиля (`üslup uyumu`) и нормы TDK.",
+      "contextSnippet": "Hisobot tuzilmasi: 1) Mavzu va muhtasar xulosa (`husus`, `vuku bulmak`) → 2) Sabablar va huquqiy-texnik baho (`mütemadiyen`, `imtina etmek`, `müphem`, `aşikâr`) → 3) Tuzatish choralari va tavsiyalar (`istişare etmek`, `kıstas`, `bağdaşmak`, `bertaraf etmek`, `elzem`, `nihayete erdirmek`).",
+      "sampleResponse": "Sayın Yönetim Kurulu Üyeleri, bu muhtasar değerlendirme raporu, geçtiğimiz ay bölgesel tedarik zincirimizde vuku bulan operasyonel aksaklıkları incelemek ve kurumsal sürekliliğimizi güvence altına alacak önlemleri arz etmek amacıyla kaleme alınmıştır. Mufassal denetim eklerimizde de belgelendiği üzere, mevcut durumun salt geçici bir gecikmeden ibaret olmadığı aşikârdır; dolayısıyla konuya bütüncül bir yaklaşımla eğilmek elzem hâle gelmiştir.\n\nİlgili hususta yürütülen ön incelemede, eski yüklenici firmanın sözleşmeden doğan teslimat takvimini mütemadiyen ihmal ettiği ve teknik ekibimizin yazılı taleplerine açık yanıt vermekten imtina ettiği müşahede edilmiştir. Firma tarafından son aşamada iletilen açıklamalar ise son derece müphem kaldığından, kurumsal şeffaflık ve kalite güvencesi kıstaslarımızla katiyen bağdaşmamaktadır. Mevcut sözleşme çerçevesinde yalnızca iyi niyet beklentisiyle süreci sürdürmenin beyhude olacağı değerlendirilmiş; bu münasebetle tüm risk faktörlerine eksiksiz biçimde vakıf olan hukuk, finans ve lojistik birimlerimizle ivedilikle istişare edilmiştir.\n\nGerçekleştirilen çok yönlü değerlendirmeler neticesinde, tedarik kaynaklarının çeşitlendirilmesi ve yeni aday firmaların nesnel performans ölçütlerine göre yeniden sınıflandırılması zaruri görülmüştür. İkinci çeyrek sonuna kadar alternatif iş ortaklarının dijital takip sistemimize intibak etmesini sağlamak, olası sevkiyat kesintilerini kaynağında bertaraf etmek ve benzeri itibar kayıplarını önlemek amacıyla aşamalı bir geçiş protokolü uygulamaya konulmasını salık veriyoruz. Mevcut sözleşmenin fesih koşullarına ilişkin hukuki gerekçeler ekli dosyada ayrıntılarıyla zikredilmiş olup tüm birimlerimizin bu hususta ortak hareket etmesi önem arz etmektedir. Kurulumuzun onayını müteakip ilgili birimlerimizle tam bir eş güdüm içinde hareket ederek yeniden yapılandırma sürecini planlanan takvim dâhilinde başarıyla nihayete erdireceğimizi saygıyla bilgilerinize sunarız.",
+      "rubricCriteria": [
+        {
+          "id": "c1_28_w_c1",
+          "labelUz": "Kamida 200 ta turkcha so‘z hamda boshqaruv kengashi hisobotiga xos izchil rasmiy registr (`üslup uyumu`)",
+          "labelRu": "Минимум 200 турецких слов и последовательный официальный регистр отчёта для правления (`üslup uyumu`)"
+        },
+        {
+          "id": "c1_28_w_c2",
+          "labelUz": "Og‘zaki qoralamadagi barcha past registrli iboralar (`patlak vermek`, `savsaklamak`, `geçiştirmek`, `cuk oturmak`) yuksak rasmiy muqobillarga to‘liq aylantirilgan",
+          "labelRu": "Все разговорные выражения черновика (`patlak vermek`, `savsaklamak`, `geçiştirmek`, `cuk oturmak`) заменены точными официальными эквивалентами"
+        },
+        {
+          "id": "c1_28_w_c3",
+          "labelUz": "Kamida 8 ta dars leksikasi aniq kelishik boshqaruvi bilan (`-e vakıf olmak`, `-den imtina etmek`, `ile istişare etmek`, `-e intibak etmek`, `-i bertaraf etmek`) qo‘llangan",
+          "labelRu": "Употреблено не менее 8 единиц лексики урока с верным падежным управлением (`-e vakıf olmak`, `-den imtina etmek`, `ile istişare etmek`, `-e intibak etmek`, `-i bertaraf etmek`)"
+        },
+        {
+          "id": "c1_28_w_c4",
+          "labelUz": "TDK imlosi (`aşikâr`, `dâhilinde`, nuqtali vergul) hamda diplomatik yumshatish (`arz etmek`, `salık vermek`, `saygıyla bilgilerinize sunarız`) to‘g‘ri bajarilgan",
+          "labelRu": "Соблюдены орфография TDK (`aşikâr`, `dâhilinde`, точка с запятой) и дипломатические формулы"
+        }
+      ],
+      "explanation": "Namunaviy hisobot 225 dan ortiq so‘zdan iborat bo‘lib, qoralamadagi barcha og‘zaki iboralarni yagona yuksak rasmiy registrga o‘tkazgan, kelishik boshqaruvi (`-den imtina etmek`, `-e vakıf olmak`, `-e intibak etmek`, `ile istişare etmek`) va TDK imlosiga benuqson amal qilgan.",
+      "explanationRu": "Образец отчёта объёмом свыше 225 слов полностью переводит разговорный черновик в единый высокий официальный регистр с точным падежным управлением и орфографией TDK."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_c1_28_trap",
+      "skillDomain": "vocab",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek talaba rasmiy korporativ hisobot yozishda bitta jumlada og‘zaki iboralarni yuksak uslub bilan aralashtirdi hamda `fevkalade` va `imtina etmek` boshqaruvida xatoga yo‘l qo‘ydi. Barcha registr va boshqaruv xatolari to‘g‘ri tuzatilgan rasmiy jumlani tanlang:",
+      "textRu": "При написании официального отчёта студент смешал разговорные обороты с высоким стилем и допустил ошибки в слове `fevkalade` и управлении `imtina etmek`. Выберите полностью исправленный официальный вариант:",
+      "sentenceWithError": "Fevkalade bir kriz patlak verince eski firma sorumluluklarını savsakladı ve mufassal rapor vermeyi imtina etti; yeni plan ise kıstaslarımıza cuk oturdu.",
+      "options": [
+        "Olağanüstü bir kriz vuku bulunca eski firma sorumluluklarını ihmal etti ve mufassal rapor vermekten imtina etti; yeni plan ise kıstaslarımızla tam olarak bağdaştı.",
+        "Fevkalade bir kriz vuku bulunca eski firma sorumluluklarını savsakladı ve mufassal rapor vermeyi imtina etti; yeni plan ise kıstaslarımızla bağdaştı.",
+        "Olağanüstü bir kriz patlak verince eski firma sorumluluklarını ihmal etti ve mufassal rapor vermekten imtina etti; yeni plan ise kıstaslarımıza cuk oturdu.",
+        "Olağanüstü bir kriz vuku bulunca eski firma sorumluluklarını ihmal etti ve mufassal rapor vermeye imtina etti; yeni plan ise kıstaslarımızı külliyen geçiştirdi."
+      ],
+      "correctIndex": 0,
+      "explanation": "To‘rtta tuzatish: 1) xavfli/favqulodda inqiroz = `olağanüstü kriz` (`fevkalade` asosan ijobiy «ajoyib» bahosi); 2) `patlak verince` → `vuku bulunca` va `savsakladı` → `ihmal etti`; 3) `imtina etmek` tushum (`-i`) yoki yo‘nalish (`-e`) emas, chiqish (`-den`) kelishigini boshqaradi: `rapor vermekten imtina etti`; 4) `cuk oturdu` → `kıstaslarımızla tam olarak bağdaştı`.",
+      "explanationRu": "Четыре исправления: 1) чрезвычайный кризис — `olağanüstü kriz` (а не позитивное `fevkalade`); 2) `patlak vermek / savsaklamak` → `vuku bulmak / ihmal etmek`; 3) `imtina etmek` требует исходного падежа (`rapor vermekten imtina etti`); 4) разговорное `cuk oturmak` → `kıstaslarımızla bağdaştı`.",
+      "explanations": [
+        "To‘g‘ri! Barcha registr to‘qnashuvlari, `olağanüstü` tanlovi va `-den imtina etmek` boshqaruvi benuqson tuzatilgan.",
+        "`Fevkalade kriz` (ijobiy sifat + salbiy ot!), og‘zaki `savsakladı` va noto‘g‘ri tushum kelishigi (`vermeyi imtina etti`) saqlanib qolgan.",
+        "Og‘zaki `patlak verince` va `cuk oturdu` rasmiy hisobot uslubiga mos emas.",
+        "`Vermeye imtina etti` boshqaruv xatosi va `kıstaslarımızı geçiştirdi` ma’no hamda registr jihatidan xato."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_c1_28_001",
+      "lemma": "dil düzeyi",
+      "pos": "tamlama",
+      "uz": "nutq registri, tilning uslubiy darajasi",
+      "ru": "речевой регистр, стилистический уровень языка",
+      "exampleTr": "Aynı düşünce arkadaş sohbetinde başka, resmî bir dilekçede ise bambaşka bir dil düzeyiyle aktarılır.",
+      "exampleUz": "Bir xil fikr do‘stlar davrasida boshqa, rasmiy arizada esa butunlay boshqa nutq registri bilan ifodalanadi.",
+      "exampleRu": "Одна и та же мысль в дружеской беседе и в официальном заявлении передаётся в совершенно разных речевых регистрах.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_002",
+      "lemma": "anlamdaş",
+      "pos": "sıfat",
+      "uz": "ma’nodosh, sinonim",
+      "ru": "синонимичный, равнозначный",
+      "exampleTr": "Anlamdaş görünen iki sözcük çoğu zaman kullanım bağlamı ve duygusal yük bakımından birbirinden ayrılır.",
+      "exampleUz": "Ma’nodosh ko‘ringan ikki so‘z ko‘pincha qo‘llanish konteksti va hissiy bo‘yog‘i jihatidan bir-biridan farqlanadi.",
+      "exampleRu": "Два на первый взгляд синонимичных слова нередко различаются контекстом употребления и эмоциональной окраской.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_003",
+      "lemma": "anlam tonu",
+      "pos": "tamlama",
+      "uz": "ma’no tuslanishi, semantik jilo",
+      "ru": "смысловой оттенок",
+      "exampleTr": "Sözcük seçiminde küçük bir anlam tonu farkı bile diplomatik bir metnin tüm etkisini değiştirebilir.",
+      "exampleUz": "So‘z tanlashda kichik bir ma’no tuslanishi farqi ham diplomatik matnning butun ta’sirini o‘zgartirib yuborishi mumkin.",
+      "exampleRu": "В выборе слова даже тонкий смысловой оттенок способен изменить весь эффект дипломатического текста.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_004",
+      "lemma": "sözcük düzeyi",
+      "pos": "tamlama",
+      "uz": "leksik registr darajasi",
+      "ru": "лексический уровень (регистр лексики)",
+      "exampleTr": "Akademik bir makalenin ortasında argo kullanmak sözcük düzeyinde rahatsız edici bir kırılma yaratır.",
+      "exampleUz": "Akademik maqola o‘rtasida argo ishlatish leksik darajada noqulay uzilish hosil qiladi.",
+      "exampleRu": "Использование сленга посреди научной статьи создаёт резкий диссонанс на лексическом уровне.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_005",
+      "lemma": "günlük dil",
+      "pos": "tamlama",
+      "uz": "kundalik maishiy til",
+      "ru": "повседневный (обиходный) язык",
+      "exampleTr": "Günlük dilde son derece doğal duyulan birçok ifade kurumsal yazışmalarda aşırı samimi kaçabilir.",
+      "exampleUz": "Kundalik tilda nihoyatda tabiiy eshitiladigan ko‘plab iboralar idoraviy yozishmalarda haddan ortiq erkin tuyulishi mumkin.",
+      "exampleRu": "Многие выражения, совершенно естественные в обиходной речи, в деловой переписке могут показаться излишне фамильярными.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_006",
+      "lemma": "yüksek üslup",
+      "pos": "tamlama",
+      "uz": "yuksak rasmiy-kitobiy uslub",
+      "ru": "высокий (торжественно-книжный) стиль",
+      "exampleTr": "Tören konuşmalarında ve hukuk metinlerinde ağırlığı korumak için yüksek üslup unsurlarına başvurulur.",
+      "exampleUz": "Tantanali nutqlarda va huquqiy matnlarda salobatni saqlash uchun yuksak uslub unsurlariga murojaat qilinadi.",
+      "exampleRu": "В торжественных речах и юридических текстах для придания весомости обращаются к элементам высокого стиля.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_007",
+      "lemma": "yansız ifade",
+      "pos": "tamlama",
+      "uz": "neytral ibora, hissiy bo‘yoqsiz ifoda",
+      "ru": "нейтральное выражение",
+      "exampleTr": "Haber metninde duygusal yargıdan kaçınmak için olabildiğince yansız ifadeler tercih edilmiştir.",
+      "exampleUz": "Xabar matnida hissiy bahodan qochish uchun imkon qadar neytral iboralar tanlangan.",
+      "exampleRu": "Чтобы избежать эмоциональной оценки в новостном тексте, были выбраны максимально нейтральные выражения.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_008",
+      "lemma": "resmî karşılık",
+      "pos": "tamlama",
+      "uz": "rasmiy muqobil (ekvivalent)",
+      "ru": "официальный эквивалент",
+      "exampleTr": "C1 düzeyinde bir yazar her günlük fiilin akademik ya da bürokratik alandaki resmî karşılığını tanımalıdır.",
+      "exampleUz": "C1 darajasidagi muallif har bir kundalik fe’lning akademik yoki rasmiy sohadagi muqobilini bilishi kerak.",
+      "exampleRu": "Пишущий на уровне C1 должен знать официальный эквивалент каждого повседневного глагола в научной и деловой сфере.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_009",
+      "lemma": "bağlama uygunluk",
+      "pos": "tamlama",
+      "uz": "kontekstga moslik, registr uyg‘unligi",
+      "ru": "уместность в контексте",
+      "exampleTr": "Sözcük seçerken yalnızca sözlük anlamı değil muhatap ve ortam açısından bağlama uygunluk da gözetilmelidir.",
+      "exampleUz": "So‘z tanlashda faqat lug‘aviy ma’no emas, suhbatdosh va vaziyat jihatidan kontekstga moslik ham hisobga olinishi shart.",
+      "exampleRu": "При выборе слова необходимо учитывать не только словарное значение, но и уместность в контексте с учётом адресата и ситуации.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_010",
+      "lemma": "üslup uyumu",
+      "pos": "tamlama",
+      "uz": "uslubiy uyg‘unlik (registr izchilligi)",
+      "ru": "стилистическая согласованность",
+      "exampleTr": "Metin boyunca tutarlı bir üslup uyumu kurmak için aşırı ağdalı sözcüklerle gündelik deyimleri karıştırmamak gerekir.",
+      "exampleUz": "Matn davomida izchil uslubiy uyg‘unlik yaratish uchun o‘ta kitobiy so‘zlarni kundalik iboralar bilan aralashtirmaslik kerak.",
+      "exampleRu": "Для поддержания стилистической согласованности в тексте не следует смешивать высокопарные книжные слова с просторечными оборотами.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_011",
+      "lemma": "laf",
+      "pos": "isim",
+      "uz": "gap, so‘z (og‘zaki registr; neytral: söz, yuksak: kelam)",
+      "ru": "разговор, слова, болтовня (разговорный регистр)",
+      "exampleTr": "Samimi sohbetlerde sıkça kullanılan laf sözcüğü resmî bir tutanakta yerini söz ya da beyan kavramlarına bırakır.",
+      "exampleUz": "Samimiy suhbatlarda tez-tez qo‘llanadigan «laf» so‘zi rasmiy bayonnomada o‘rnini «söz» yoki «beyan» tushunchalariga bo‘shatadi.",
+      "exampleRu": "Слово «laf», привычное в дружеской беседе, в официальном протоколе уступает место словам «söz» или «beyan».",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_012",
+      "lemma": "kelam",
+      "pos": "isim",
+      "uz": "kalom, salmoqli so‘z (yuksak adabiy registr)",
+      "ru": "слово, изречение, речь (высокий книжный регистр)",
+      "exampleTr": "Usta hatip salondaki sessizlik içinde iki kelam ederek tartışmanın tüm düğümünü çözdü.",
+      "exampleUz": "Mohir notiq zaldagi sukunat ichida ikki og‘iz salmoqli kalom aytib, bahsning butun tugunini yechdi.",
+      "exampleRu": "Опытный оратор, произнеся в тишине зала пару весомых слов, распутал весь узел спора.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_013",
+      "lemma": "mevzu",
+      "pos": "isim",
+      "uz": "mavzu, masala (og‘zaki-neytral registr; rasmiy: husus)",
+      "ru": "тема, вопрос, дело (разговорно-нейтральный регистр)",
+      "exampleTr": "Toplantı arasında bu mevzuyu hızlıca konuştuk ancak resmî gündeme henüz taşımadık.",
+      "exampleUz": "Majlis tanaffusida bu masalani tezda gaplashib oldik, biroq rasmiy kun tartibiga hali kiritmadik.",
+      "exampleRu": "В перерыве совещания мы бегло обсудили этот вопрос, но в официальную повестку его ещё не внесли.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_014",
+      "lemma": "husus",
+      "pos": "isim",
+      "uz": "masala, jihat, band (rasmiy registr)",
+      "ru": "вопрос, обстоятельство, пункт (официальный регистр)",
+      "exampleTr": "Sözleşmenin yenilenmesi sürecinde özellikle dikkat edilmesi gereken iki temel husus bulunmaktadır.",
+      "exampleUz": "Shartnomani yangilash jarayonida alohida e’tibor qaratilishi lozim bo‘lgan ikki asosiy masala mavjud.",
+      "exampleRu": "В процессе продления договора есть два ключевых пункта, требующих особого внимания.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_015",
+      "lemma": "kıstas",
+      "pos": "isim",
+      "uz": "mezon, kriteriy (rasmiy-kitobiy; neytral: ölçüt)",
+      "ru": "критерий, мерило (официально-книжный регистр)",
+      "exampleTr": "Başvuruların değerlendirilmesinde nesnel bilimsel kıstasların esas alınacağı kurul tarafından duyuruldu.",
+      "exampleUz": "Arizalarni baholashda xolis ilmiy mezonlar asos qilib olinishi kengash tomonidan e’lon qilindi.",
+      "exampleRu": "Комиссия объявила, что при оценке заявок будут применяться объективные научные критерии.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_016",
+      "lemma": "münasebet",
+      "pos": "isim",
+      "uz": "munosabat, aloqa, bog‘liqlik (rasmiy; neytral: ilişki)",
+      "ru": "отношение, связь, повод (официальный регистр)",
+      "exampleTr": "İki kurum arasındaki uzun soluklu münasebet ortak araştırma protokolleriyle daha da pekişmiştir.",
+      "exampleUz": "Ikki muassasa o‘rtasidagi uzoq muddatli munosabat qo‘shma tadqiqot protokollari bilan yanada mustahkamlandi.",
+      "exampleRu": "Долгосрочные отношения между двумя учреждениями ещё больше укрепились благодаря совместным исследовательским протоколам.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_017",
+      "lemma": "kâfi",
+      "pos": "sıfat",
+      "uz": "yetarli, kifoya (yuksak rasmiy; neytral: yeterli)",
+      "ru": "достаточный (высокий книжный регистр)",
+      "exampleTr": "Mevcut teknik veriler nihai kararın alınması için tek başına kâfi görülmemiştir.",
+      "exampleUz": "Mavjud texnik ma’lumotlar yakuniy qaror qabul qilish uchun yolg‘iz o‘zi kifoya deb topilmadi.",
+      "exampleRu": "Имеющиеся технические данные сами по себе не были признаны достаточными для принятия окончательного решения.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_018",
+      "lemma": "elzem",
+      "pos": "sıfat",
+      "uz": "o‘ta zarur, beqiyos muhim (yuksak rasmiy; neytral: çok gerekli)",
+      "ru": "крайне необходимый, насущный (высокий регистр)",
+      "exampleTr": "Kurumsal hafızanın korunması açısından tüm dijital belgelerin düzenli yedeklenmesi elzemdir.",
+      "exampleUz": "Tashkiliy xotirani asrash nuqtayi nazaridan barcha raqamli hujjatlarni muntazam zaxiralash o‘ta zarurdir.",
+      "exampleRu": "Для сохранения институциональной памяти регулярное резервное копирование всех цифровых документов крайне необходимо.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_019",
+      "lemma": "zaruri",
+      "pos": "sıfat",
+      "uz": "zaruriy, majburiy (rasmiy; neytral: zorunlu)",
+      "ru": "необходимый, обязательный, вынужденный (официальный регистр)",
+      "exampleTr": "Bütçe kısıtı nedeniyle yalnızca zaruri altyapı harcamalarına öncelik verilmesi kararlaştırıldı.",
+      "exampleUz": "Budjet cheklovi sababli faqat zaruriy infratuzilma xarajatlariga ustuvorlik berishga qaror qilindi.",
+      "exampleRu": "Из-за бюджетных ограничений было решено отдать приоритет исключительно необходимым инфраструктурным расходам.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_020",
+      "lemma": "aşikâr",
+      "pos": "sıfat",
+      "uz": "ochiq-oydin, yaqqol (yuksak; neytral: açık)",
+      "ru": "очевидный, явный (высокий регистр)",
+      "exampleTr": "Yeni yönetmeliğin saha uygulamalarında ciddi bir rahatlama sağladığı artık aşikârdır.",
+      "exampleUz": "Yangi nizom amaliyotda jiddiy yengillik yaratgani endi ochiq-oydin ko‘rinib turibdi.",
+      "exampleRu": "Теперь уже очевидно, что новый регламент значительно облегчил практическую работу на местах.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_021",
+      "lemma": "müphem",
+      "pos": "sıfat",
+      "uz": "mavhum, noaniq (yuksak rasmiy; neytral: belirsiz)",
+      "ru": "неопределённый, смутный, расплывчатый (высокий регистр)",
+      "exampleTr": "Hukuki metinlerde müphem ifadelere yer verilmesi ileride yorum uyuşmazlıklarına kapı aralar.",
+      "exampleUz": "Huquqiy matnlarda mavhum iboralarga yo‘l qo‘yilishi kelgusida talqin nizolariga eshik ochadi.",
+      "exampleRu": "Наличие расплывчатых формулировок в юридических текстах в дальнейшем открывает путь к спорам о толковании.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_022",
+      "lemma": "mufassal",
+      "pos": "sıfat",
+      "uz": "mufassal, batafsil (yuksak rasmiy; neytral: ayrıntılı)",
+      "ru": "подробный, обстоятельный (высокий регистр)",
+      "exampleTr": "Denetim komisyonu konuyla ilgili mufassal bir inceleme raporunu gelecek hafta meclise sunacak.",
+      "exampleUz": "Taftish komissiyasi masala yuzasidan mufassal tekshiruv hisobotini kelgusi hafta kengashga taqdim etadi.",
+      "exampleRu": "Ревизионная комиссия представит совету на следующей неделе обстоятельный отчёт о проверке.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_023",
+      "lemma": "muhtasar",
+      "pos": "sıfat",
+      "uz": "muxtasar, ixcham (yuksak rasmiy; neytral: kısa ve öz)",
+      "ru": "краткий, сжатый, конспективный (высокий регистр)",
+      "exampleTr": "Yönetim kurulu toplantısı için iki yüz sayfalık dosyadan muhtasar bir özet çıkarıldı.",
+      "exampleUz": "Boshqaruv kengashi majlisi uchun ikki yuz sahifalik hujjatdan muxtasar qisqartma tayyorlandi.",
+      "exampleRu": "Для заседания совета директоров из двухсотстраничного досье подготовили сжатую выжимку.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_024",
+      "lemma": "müstesna",
+      "pos": "sıfat",
+      "uz": "istisnoiy, alohida, nodir (yuksak registr)",
+      "ru": "исключительный, особенный (высокий регистр)",
+      "exampleTr": "Bu el yazması koleksiyonumuzun en müstesna parçalarından biri olarak özel iklimlendirme altında korunuyor.",
+      "exampleUz": "Bu qo‘lyozma to‘plamimizning eng nodir namunalaridan biri sifatida maxsus iqlim sharoitida saqlanmoqda.",
+      "exampleRu": "Эта рукопись хранится в особом микроклимате как один из самых исключительных экспонатов нашей коллекции.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_025",
+      "lemma": "fevkalade",
+      "pos": "sıfat",
+      "uz": "favqulodda, nihoyatda ajoyib (yuksak registr)",
+      "ru": "чрезвычайный, превосходный, выдающийся (высокий регистр)",
+      "exampleTr": "Genç kemancının konser performansı müzik eleştirmenlerince fevkalade olarak nitelendirildi.",
+      "exampleUz": "Yosh skripkachining konsert ijrosi musiqa tanqidchilari tomonidan favqulodda yuksak deb baholandi.",
+      "exampleRu": "Концертное выступление молодого скрипача музыкальные критики охарактеризовали как превосходное.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_026",
+      "lemma": "beyhude",
+      "pos": "sıfat",
+      "uz": "behuda, besamar (yuksak adabiy; neytral: boşuna)",
+      "ru": "тщетный, напрасный (высокий книжный регистр)",
+      "exampleTr": "Köklü yapısal sorunları geçici yamalarla çözmeye çalışmak beyhude bir çabadan öteye geçemez.",
+      "exampleUz": "Tub tizimli muammolarni vaqtinchalik yamoqlar bilan hal etishga urinish behuda harakatdan nariga o‘tmaydi.",
+      "exampleRu": "Попытка решить глубинные структурные проблемы временными заплатками — не более чем тщетное усилие.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_027",
+      "lemma": "nafile",
+      "pos": "sıfat",
+      "uz": "befoyda, bekorga (og‘zaki-adabiy registr)",
+      "ru": "бесполезный, напрасный (разговорно-литературный регистр)",
+      "exampleTr": "Onu bu kararından vazgeçirmek için saatlerce dil döktük ama tüm çabamız nafile çıktı.",
+      "exampleUz": "Uni bu qaroridan qaytarish uchun soatlab tushuntirdik, biroq barcha urinishimiz befoyda bo‘lib chiqdi.",
+      "exampleRu": "Мы часами уговаривали его отказаться от этого решения, но все наши старания оказались напрасны.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_028",
+      "lemma": "mütemadiyen",
+      "pos": "zarf",
+      "uz": "muttasil, uzluksiz (yuksak rasmiy; neytral: sürekli)",
+      "ru": "непрестанно, постоянно (высокий регистр)",
+      "exampleTr": "Bölgedeki su kaynaklarının niteliği laboratuvar uzmanlarınca mütemadiyen izlenmektedir.",
+      "exampleUz": "Hududdagi suv manbalarining sifati laboratoriya mutaxassislari tomonidan muttasil nazorat qilinmoqda.",
+      "exampleRu": "Качество водных ресурсов региона непрестанно отслеживается специалистами лаборатории.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_029",
+      "lemma": "külliyen",
+      "pos": "zarf",
+      "uz": "butunlay, tamoman (rasmiy/ta’kidli; neytral: tamamen)",
+      "ru": "всецело, полностью, начисто (официально-эмфатический регистр)",
+      "exampleTr": "Yeni arkeolojik bulgular önceki tarihleme varsayımını külliyen geçersiz kılmıştır.",
+      "exampleUz": "Yangi arxeologik topilmalar avvalgi davrlashtirish farazini tamoman asossizga chiqardi.",
+      "exampleRu": "Новые археологические находки полностью опровергли прежнюю гипотезу датировки.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_030",
+      "lemma": "katiyen",
+      "pos": "zarf",
+      "uz": "qat’iyan, aslo (rasmiy; og‘zaki: asla / hiç)",
+      "ru": "категорически, ни в коем случае (официальный регистр)",
+      "exampleTr": "Bilimsel veri güvenliğinden ve etik ilkelerden katiyen ödün verilmeyecektir.",
+      "exampleUz": "Ilmiy ma’lumotlar xavfsizligi va axloqiy tamoyillardan qat’iyan chekinilmaydi.",
+      "exampleRu": "В вопросах безопасности научных данных и этических принципов категорически не допускается никаких уступок.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_031",
+      "lemma": "takdire şayan",
+      "pos": "ifade",
+      "uz": "tahsinga sazovor (yuksak rasmiy; neytral: övgüye değer)",
+      "ru": "достойный восхищения и похвалы (высокий регистр)",
+      "exampleTr": "Gönüllü ekiplerin afet bölgesindeki özverili koordinasyonu her kesimce takdire şayan bulundu.",
+      "exampleUz": "Ko‘ngilli guruhlarning ofat hududidagi fidokorona hamjihatligi barcha tomonidan tahsinga sazovor deb topildi.",
+      "exampleRu": "Самоотверженная координация волонтёрских групп в зоне бедствия была признана всеми достойной высокой похвалы.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_032",
+      "lemma": "göz atmak",
+      "pos": "deyim",
+      "uz": "ko‘z yugurtirmoq (og‘zaki-neytral; rasmiy: tetkik etmek)",
+      "ru": "пробежать глазами, мельком просмотреть (разговорно-нейтральный)",
+      "exampleTr": "Toplantıya girmeden önce özet rapora hızlıca göz atıp kritik rakamları not aldım.",
+      "exampleUz": "Majlisga kirishdan oldin qisqa hisobotga tezda ko‘z yugurtirib, muhim raqamlarni yozib oldim.",
+      "exampleRu": "Перед началом совещания я быстро пробежал глазами сводный отчёт и выписал ключевые цифры.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_033",
+      "lemma": "kurcalamak",
+      "pos": "fiil",
+      "uz": "titkilamoq, kavlashtirmoq (og‘zaki; rasmiy: derinlemesine incelemek)",
+      "ru": "ковыряться, дотошно раскапывать (разговорный регистр)",
+      "exampleTr": "Kapanmış bir tartışmayı yeniden kurcalamak yerine önümüzdeki projeye odaklanmamız daha sağlıklı olur.",
+      "exampleUz": "Yopilgan bahsni qaytadan kavlashtirish o‘rniga oldimizdagi loyihaga e’tibor qaratishimiz foydaliroq bo‘ladi.",
+      "exampleRu": "Вместо того чтобы снова ворошить закрытый спор, разумнее сосредоточиться на предстоящем проекте.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_034",
+      "lemma": "müşahede etmek",
+      "pos": "fiil",
+      "uz": "mushohada qilmoq, kuzatmoq (yuksak rasmiy; neytral: gözlemlemek)",
+      "ru": "наблюдать, констатировать (высокий официальный регистр)",
+      "exampleTr": "Son çeyrekte tüketici tercihlerinde belirgin bir yönelim değişikliği müşahede edilmektedir.",
+      "exampleUz": "So‘nggi chorakda iste’molchi tanlovlarida yaqqol yo‘nalish o‘zgarishi mushohada etilmoqda.",
+      "exampleRu": "В последнем квартале наблюдается отчётливое изменение предпочтений потребителей.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_035",
+      "lemma": "idrak etmek",
+      "pos": "fiil",
+      "uz": "teran anglamoq, idrok etmoq (yuksak; neytral: kavramak)",
+      "ru": "постигать, глубоко осознавать (высокий регистр)",
+      "exampleTr": "İklim krizinin ekonomik boyutunu tam anlamıyla idrak etmek için küresel tedarik zincirlerine bakmak gerekir.",
+      "exampleUz": "Iqlim inqirozining iqtisodiy ko‘lamini to‘la idrok etish uchun global ta’minot zanjirlariga nazar solish lozim.",
+      "exampleRu": "Чтобы в полной мере осознать экономический масштаб климатического кризиса, нужно взглянуть на глобальные цепочки поставок.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_036",
+      "lemma": "vakıf olmak",
+      "pos": "fiil",
+      "uz": "mukammal xabardor bo‘lmoq, voqif bo‘lmoq (yuksak rasmiy)",
+      "ru": "быть глубоко осведомлённым, владеть предметом (высокий регистр)",
+      "exampleTr": "Mevzuatın tüm ayrıntılarına vakıf olan danışmanımız riskli maddeleri ilk okumada fark etti.",
+      "exampleUz": "Qonunchilikning barcha tafsilotlaridan voqif bo‘lgan maslahatchimiz xatarli bandlarni ilk o‘qishdayoq payqadi.",
+      "exampleRu": "Наш консультант, досконально владеющий всеми тонкостями законодательства, заметил рискованные пункты с первого прочтения.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_037",
+      "lemma": "izhar etmek",
+      "pos": "fiil",
+      "uz": "ochiq bildirmoq, izhor qilmoq (yuksak rasmiy)",
+      "ru": "выражать, изъявлять, проявлять (высокий регистр)",
+      "exampleTr": "Heyet başkanı ortak kültür mirasının korunması yönündeki kararlılığını tören konuşmasında açıkça izhar etti.",
+      "exampleUz": "Delegatsiya rahbari umumiy madaniy merosni asrash borasidagi qat’iyatini tantanali nutqida ochiq izhor etdi.",
+      "exampleRu": "Глава делегации в торжественной речи ясно выразил решимость сохранять общее культурное наследие.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_038",
+      "lemma": "zikretmek",
+      "pos": "fiil",
+      "uz": "tilga olmoq, zikr etmoq (yuksak rasmiy; neytral: anmak / değinmek)",
+      "ru": "упоминать, называть (высокий официальный регистр)",
+      "exampleTr": "Raporda daha önce zikredilen teknik engellerin çoğu yeni yazılım güncellemesiyle aşılmıştır.",
+      "exampleUz": "Hisobotda avval zikr etilgan texnik to‘siqlarning aksariyati yangi dasturiy yangilanish bilan bartaraf etildi.",
+      "exampleRu": "Большинство технических преград, упомянутых ранее в отчёте, преодолено благодаря новому обновлению программы.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_039",
+      "lemma": "serdetmek",
+      "pos": "fiil",
+      "uz": "dalil va fikrni bayon qilmoq (yuksak rasmiy)",
+      "ru": "излагать доводы, приводить аргументы (высокий регистр)",
+      "exampleTr": "Konuşmacı savını desteklemek amacıyla tarihsel belgelerden derlediği son derece çarpıcı deliller serdetti.",
+      "exampleUz": "Notiq o‘z tezisini quvvatlash maqsadida tarixiy hujjatlardan to‘plangan nihoyatda yorqin dalillarni bayon qildi.",
+      "exampleRu": "В поддержку своего тезиса оратор привёл весьма впечатляющие доводы, собранные из исторических документов.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_040",
+      "lemma": "istişare etmek",
+      "pos": "fiil",
+      "uz": "maslahatlashmoq, kengashmoq (rasmiy; neytral: danışmak)",
+      "ru": "проводить консультации, совещаться (официальный регистр)",
+      "exampleTr": "Bakanlık taslak yönetmeliği yayımlamadan önce meslek odalarıyla kapsamlı biçimde istişare etti.",
+      "exampleUz": "Vazirlik nizom loyihasini e’lon qilishdan oldin kasbiy palatalar bilan keng ko‘lamda maslahatlashdi.",
+      "exampleRu": "Перед публикацией проекта регламента министерство провело обстоятельные консультации с профессиональными палатами.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_041",
+      "lemma": "salık vermek",
+      "pos": "deyim",
+      "uz": "tavsiya qilmoq, maslahat bermoq (adabiy-rasmiy)",
+      "ru": "рекомендовать, настоятельно советовать (книжно-официальный)",
+      "exampleTr": "Klinik rehber kronik yorgunluk yaşayan bireylere düzenli uyku ve dengeli beslenme alışkanlığını salık vermektedir.",
+      "exampleUz": "Klinik qo‘llanma surunkali charchoqdan aziyat chekayotgan kishilarga muntazam uyqu va muvozanatli ovqatlanishni tavsiya etadi.",
+      "exampleRu": "Клиническое руководство рекомендует людям с хронической усталостью наладить регулярный сон и сбалансированное питание.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_042",
+      "lemma": "geri çevirmek",
+      "pos": "deyim",
+      "uz": "rad etmoq, qaytarmoq (neytral; rasmiy: reddetmek)",
+      "ru": "отклонить, вежливо отказать (нейтральный регистр)",
+      "exampleTr": "Yoğun çalışma takvimi nedeniyle kendisine iletilen konferans davetini nezaketle geri çevirdi.",
+      "exampleUz": "Tig‘iz ish jadvali sababli o‘ziga yuborilgan konferensiya taklifini muloyimlik bilan rad etdi.",
+      "exampleRu": "Из-за плотного рабочего графика он вежливо отклонил поступившее приглашение на конференцию.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_043",
+      "lemma": "imtina etmek",
+      "pos": "fiil",
+      "uz": "o‘zini tiymoq, bosh tortmoq (yuksak rasmiy; neytral: kaçınmak)",
+      "ru": "воздерживаться, уклоняться (высокий официальный регистр)",
+      "exampleTr": "Soruşturma tamamlanmadan kesin hüküm bildirmekten imtina etmesi hukuki titizliğini ortaya koydu.",
+      "exampleUz": "Tekshiruv tugamasdan qat’iy hukm aytishdan o‘zini tiyishi uning huquqiy sinchkovligini ko‘rsatdi.",
+      "exampleRu": "Его воздержание от вынесения окончательных оценок до завершения проверки показало юридическую аккуратность.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_044",
+      "lemma": "addetmek",
+      "pos": "fiil",
+      "uz": "hisoblamoq, sanamoq (yuksak rasmiy; neytral: saymak)",
+      "ru": "считать, расценивать как (высокий официальный регистр)",
+      "exampleTr": "Kurul üyesi bu bilimsel iş birliğini bölge gençliği için büyük bir kazanım addettiğini belirtti.",
+      "exampleUz": "Kengash a’zosi ushbu ilmiy hamkorlikni mintaqa yoshlari uchun katta yutuq deb hisoblashini bildirdi.",
+      "exampleRu": "Член совета отметил, что расценивает это научное сотрудничество как большое достижение для молодёжи региона.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_045",
+      "lemma": "atfetmek",
+      "pos": "fiil",
+      "uz": "nisbat bermoq, ahamiyat yoki sabab bog‘lamoq (yuksak rasmiy)",
+      "ru": "приписывать, придавать значение (высокий регистр)",
+      "exampleTr": "Tarihçi yalnızca tek bir belgeye bu denli büyük bir anlam atfetmenin bilimsel açıdan sakıncalı olduğunu söyledi.",
+      "exampleUz": "Tarixchi faqat bitta hujjatga bunday katta ma’no yuklash ilmiy jihatdan xavfli ekanini aytdi.",
+      "exampleRu": "Историк отметил, что придавать столь огромное значение одному-единственному документу научно неоправданно.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_046",
+      "lemma": "telakki etmek",
+      "pos": "fiil",
+      "uz": "deb bilmoq, qabul qilmoq (yuksak rasmiy; neytral: algılamak)",
+      "ru": "воспринимать, трактовать как (высокий регистр)",
+      "exampleTr": "Kurum çalışanların önerilerini bir eleştiri değil gelişim fırsatı olarak telakki etmektedir.",
+      "exampleUz": "Muassasa xodimlar takliflarini tanqid emas, rivojlanish imkoniyati sifatida qabul qiladi.",
+      "exampleRu": "Организация воспринимает предложения сотрудников не как критику, а как возможность для развития.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_047",
+      "lemma": "tekabül etmek",
+      "pos": "fiil",
+      "uz": "to‘g‘ri kelmoq, muvofiq kelmoq (rasmiy; neytral: karşılık gelmek)",
+      "ru": "соответствовать, приходиться на (официальный регистр)",
+      "exampleTr": "Araştırma ve geliştirme bütçesi bu yıl toplam kamu harcamalarının yaklaşık yüzde üçüne tekabül etmektedir.",
+      "exampleUz": "Ilmiy tadqiqot va ishlanmalar budjeti bu yil jami davlat xarajatlarining qariyb uch foiziga to‘g‘ri keladi.",
+      "exampleRu": "Бюджет на исследования и разработки в этом году соответствует примерно трём процентам всех государственных расходов.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_048",
+      "lemma": "bağdaşmak",
+      "pos": "fiil",
+      "uz": "uyg‘unlashmoq, mos tushmoq (neytral-rasmiy)",
+      "ru": "сочетаться, быть совместимым (нейтрально-официальный)",
+      "exampleTr": "Kaynak göstermeden alıntı yapmak hiçbir koşulda akademik dürüstlük ilkeleriyle bağdaşmaz.",
+      "exampleUz": "Manba ko‘rsatmasdan iqtibos keltirish hech qanday sharoitda akademik halollik tamoyillariga to‘g‘ri kelmaydi.",
+      "exampleRu": "Цитирование без указания источника ни при каких обстоятельствах несовместимо с принципами академической добросовестности.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_049",
+      "lemma": "cuk oturmak",
+      "pos": "deyim",
+      "uz": "quyib qo‘ygandek mos tushmoq (og‘zaki; rasmiy: tam olarak örtüşmek)",
+      "ru": "сесть как влитой, идеально подойти (разговорный регистр)",
+      "exampleTr": "Konuşmanın sonundaki örnek konuya cuk oturdu ancak aynı deyimi resmî raporda kullanmamak gerekir.",
+      "exampleUz": "Nutq oxiridagi misol mavzuga quyib qo‘ygandek mos tushdi, biroq shu iborani rasmiy hisobotda ishlatmaslik kerak.",
+      "exampleRu": "Пример в конце речи подошёл идеально, но в официальном отчёте такую разговорную идиому лучше не употреблять.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_050",
+      "lemma": "intibak etmek",
+      "pos": "fiil",
+      "uz": "moslashmoq, ko‘nikmoq (yuksak rasmiy; neytral: uyum sağlamak)",
+      "ru": "адаптироваться, приспосабливаться (высокий регистр)",
+      "exampleTr": "Yeni mezunların iş dünyasının değişen hızına kısa sürede intibak etmesi için mentorluk programı başlatıldı.",
+      "exampleUz": "Yangi bitiruvchilarning mehnat bozorining o‘zgaruvchan sur’atiga tez moslashishi uchun mentorlik dasturi yo‘lga qo‘yildi.",
+      "exampleRu": "Для быстрой адаптации выпускников к меняющемуся темпу рынка труда была запущена программа наставничества.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_051",
+      "lemma": "vuku bulmak",
+      "pos": "fiil",
+      "uz": "yuz bermoq, sodir bo‘lmoq (yuksak rasmiy; neytral: meydana gelmek)",
+      "ru": "произойти, иметь место (высокий официальный регистр)",
+      "exampleTr": "Gece saatlerinde vuku bulan teknik arıza nöbetçi mühendislerin müdahalesiyle şafaktan önce giderildi.",
+      "exampleUz": "Tungi soatlarda yuz bergan texnik nosozlik navbatchi muhandislar aralashuvi bilan tonggacha bartaraf etildi.",
+      "exampleRu": "Техническая неполадка, имевшая место в ночные часы, была устранена дежурными инженерами до рассвета.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_052",
+      "lemma": "patlak vermek",
+      "pos": "deyim",
+      "uz": "birdan avj olib chiqmoq (og‘zaki/publitsistik; rasmiy: baş göstermek)",
+      "ru": "разразиться, вспыхнуть (разговорно-публицистический)",
+      "exampleTr": "Tedarik krizi tam ihracat sezonunun başında patlak verince şirketler alternatif rotalara yöneldi.",
+      "exampleUz": "Ta’minot inqirozi aynan eksport mavsumi boshida avj olib chiqqach, kompaniyalar muqobil yo‘nalishlarga yuzlandi.",
+      "exampleRu": "Когда кризис поставок разразился в самом начале экспортного сезона, компании перешли на альтернативные маршруты.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_053",
+      "lemma": "bertaraf etmek",
+      "pos": "fiil",
+      "uz": "bartaraf etmoq, yo‘qqa chiqarmoq (yuksak rasmiy; neytral: gidermek)",
+      "ru": "устранить, ликвидировать, нейтрализовать (высокий регистр)",
+      "exampleTr": "Alınan önleyici tedbirler sayesinde olası güvenlik açıkları henüz büyümeden bertaraf edildi.",
+      "exampleUz": "Ko‘rilgan oldini oluvchi choralar tufayli ehtimoliy xavfsizlik bo‘shliqlari kuchaymasidanoq bartaraf etildi.",
+      "exampleRu": "Благодаря превентивным мерам потенциальные уязвимости безопасности были устранены ещё до того, как разрослись.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_054",
+      "lemma": "savsaklamak",
+      "pos": "fiil",
+      "uz": "paysalga solmoq, e’tiborsiz qoldirmoq (og‘zaki; rasmiy: ihmal etmek)",
+      "ru": "затягивать, отлынивать, спускать на тормозах (разговорный)",
+      "exampleTr": "Küçük bakım işlemlerini savsaklamak uzun vadede çok daha yüksek onarım maliyetlerine yol açar.",
+      "exampleUz": "Kichik ta’mir ishlarini paysalga solish uzoq muddatda ancha katta ta’mirlash xarajatlariga olib keladi.",
+      "exampleRu": "Пренебрегать мелким техобслуживанием в долгосрочной перспективе ведёт к гораздо более высоким расходам на ремонт.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_055",
+      "lemma": "geçiştirmek",
+      "pos": "fiil",
+      "uz": "yuzaki javob bilan o‘tkazib yubormoq (og‘zaki-neytral)",
+      "ru": "отмахнуться, отделаться поверхностным ответом",
+      "exampleTr": "Basın toplantısında bütçeye dair soruyu genel sözlerle geçiştirmesi gazetecilerin dikkatinden kaçmadı.",
+      "exampleUz": "Matbuot anjumanida budjetga oid savolni umumiy gaplar bilan o‘tkazib yuborishi jurnalistlar e’tiboridan chetda qolmadi.",
+      "exampleRu": "То, что на пресс-конференции он отделался общими фразами от вопроса о бюджете, не ускользнуло от журналистов.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_28_056",
+      "lemma": "nihayete erdirmek",
+      "pos": "deyim",
+      "uz": "yakuniga yetkazmoq, tugallamoq (yuksak rasmiy; neytral: bitirmek)",
+      "ru": "довести до завершения, благополучно завершить (высокий регистр)",
+      "exampleTr": "Taraflar altı aydır süren teknik görüşmeleri ortak bir mutabakat metniyle nihayete erdirdi.",
+      "exampleUz": "Tomonlar olti oydan beri davom etayotgan texnik muzokaralarni umumiy kelishuv matni bilan yakuniga yetkazdilar.",
+      "exampleRu": "Стороны довели до завершения полугодовые технические переговоры подписанием совместного меморандума.",
+      "topic": "Sinonimlar shkalasi va registr tanlash (og‘zaki vs neytral vs yuksak rasmiy)",
+      "cefrLevel": "C1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_c1_28_1",
+      "front": "Dil düzeyi",
+      "ipa": "[DİL dü-ze-yi]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Nutq registri, tilning vaziyat va janrga ko‘ra uslubiy darajasi",
+      "backRu": "Речевой регистр, стилистический уровень языка",
+      "example": "Aynı düşüncenin farklı bir dil düzeyi içinde yeniden kurulması okurun algısını doğrudan değiştirir.",
+      "exampleUz": "Bir xil fikrning boshqa nutq registrida qayta qurilishi o‘quvchi idrokini bevosita o‘zgartiradi.",
+      "exampleRu": "Перестройка той же мысли в ином речевом регистре напрямую меняет восприятие читателя."
+    },
+    {
+      "id": "fc_tr_c1_28_2",
+      "front": "Elzem",
+      "ipa": "[el-ZEM]",
+      "partOfSpeech": "sıfat",
+      "backUz": "O‘ta zarur, beqiyos muhim (yuksak rasmiy; neytral: çok gerekli)",
+      "backRu": "Крайне необходимый, насущный (высокий регистр)",
+      "example": "Kurumsal belgelerde terminoloji birliğinin korunması hukuki netlik açısından elzemdir.",
+      "exampleUz": "Korporativ hujjatlarda terminologiya birligini saqlash huquqiy aniqlik nuqtayi nazaridan o‘ta zarurdir.",
+      "exampleRu": "Сохранение терминологического единства в корпоративных документах крайне необходимо для юридической ясности."
+    },
+    {
+      "id": "fc_tr_c1_28_3",
+      "front": "Müphem",
+      "ipa": "[müp-HEM]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Mavhum, noaniq (yuksak rasmiy; neytral: belirsiz)",
+      "backRu": "Неопределённый, смутный, расплывчатый (высокий регистр)",
+      "example": "Sözleşmedeki müphem ifadeler taraflar arasında gereksiz yorum uyuşmazlıklarına yol açabilir.",
+      "exampleUz": "Shartnomadagi mavhum iboralar taraflar o‘rtasida ortiqcha talqin kelishmovchiliklariga olib kelishi mumkin.",
+      "exampleRu": "Расплывчатые формулировки в договоре могут вызвать ненужные споры о толковании между сторонами."
+    },
+    {
+      "id": "fc_tr_c1_28_4",
+      "front": "Mufassal",
+      "ipa": "[mu-fas-SAL]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Mufassal, batafsil (yuksak rasmiy; neytral: ayrıntılı; antonim: muhtasar)",
+      "backRu": "Подробный, обстоятельный (высокий регистр; антоним: muhtasar)",
+      "example": "Denetim komisyonu teknik bulgularını içeren mufassal bir raporu yönetim kuruluna sundu.",
+      "exampleUz": "Audit komissiyasi texnik natijalarni o‘z ichiga olgan batafsil hisobotni boshqaruv kengashiga taqdim etdi.",
+      "exampleRu": "Ревизионная комиссия представила правлению обстоятельный отчёт с техническими выводами."
+    },
+    {
+      "id": "fc_tr_c1_28_5",
+      "front": "Mütemadiyen",
+      "ipa": "[mü-te-ma:-Dİ-yen]",
+      "partOfSpeech": "zarf",
+      "backUz": "Muttasil, tinimsiz, uzluksiz (yuksak rasmiy; neytral: sürekli)",
+      "backRu": "Непрестанно, постоянно (высокий регистр)",
+      "example": "Yüklenicinin teslimat takvimini mütemadiyen ertelemesi projenin bütçesini olumsuz etkiledi.",
+      "exampleUz": "Pudratchining yetkazib berish jadvalini muttasil kechiktirishi loyiha budjetiga salbiy ta’sir ko‘rsatdi.",
+      "exampleRu": "Непрестанное откладывание графика поставок подрядчиком негативно сказалось на бюджете проекта."
+    },
+    {
+      "id": "fc_tr_c1_28_6",
+      "front": "İmtina etmek",
+      "ipa": "[im-ti-NA: et-mek]",
+      "partOfSpeech": "fiil",
+      "backUz": "O‘zini tiymoq, bosh tortmoq (`-den` bilan; yuksak rasmiy; neytral: kaçınmak)",
+      "backRu": "Воздерживаться, уклоняться (управляет `-den`; высокий регистр)",
+      "example": "Resmî süreç sonuçlanmadan spekülatif yorum yapmaktan imtina etmemiz gerekir.",
+      "exampleUz": "Rasmiy jarayon yakunlanmasdan turib taxminiy sharh berishdan o‘zimizni tiyishimiz lozim.",
+      "exampleRu": "Нам следует воздерживаться от спекулятивных комментариев до завершения официальной процедуры."
+    },
+    {
+      "id": "fc_tr_c1_28_7",
+      "front": "Vakıf olmak",
+      "ipa": "[VA:-kıf ol-mak]",
+      "partOfSpeech": "fiil",
+      "backUz": "Mukammal xabardor bo‘lmoq, chuqur bilmoq (`-e` bilan; yuksak rasmiy)",
+      "backRu": "Быть глубоко осведомлённым, владеть предметом (управляет `-e`; высокий регистр)",
+      "example": "Müzakereye katılacak heyetin hem yerel mevzuata hem de uluslararası teamüllere vakıf olması şarttır.",
+      "exampleUz": "Muzokarada qatnashadigan delegatsiya ham mahalliy qonunchilikdan, ham xalqaro amaliyotdan mukammal xabardor bo‘lishi shart.",
+      "exampleRu": "Делегация на переговорах обязана в совершенстве владеть как местным законодательством, так и международной практикой."
+    },
+    {
+      "id": "fc_tr_c1_28_8",
+      "front": "Bertaraf etmek",
+      "ipa": "[ber-ta-RAF et-mek]",
+      "partOfSpeech": "fiil",
+      "backUz": "Bartaraf etmoq, yo‘qqa chiqarmoq (`-i` bilan; yuksak rasmiy; neytral: gidermek)",
+      "backRu": "Устранить, ликвидировать, нейтрализовать (высокий регистр)",
+      "example": "Erken uyarı mekanizması sayesinde tedarik zincirindeki tıkanıklığı büyümeden bertaraf ettik.",
+      "exampleUz": "Erta ogohlantirish mexanizmi tufayli ta’minot zanjiridagi to‘siqni kattalashmasidan bartaraf etdik.",
+      "exampleRu": "Благодаря механизму раннего предупреждения мы устранили затор в цепи поставок до его разрастания."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_c1_28_m1",
+      "skillDomain": "vocab",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Genç Uzman: Basın bülteni taslağına «Sorunu kurcalayınca aksaklıkların neden patlak verdiği belli oldu, ekibimiz de harika bir iş çıkarıp meseleyi kapattı» yazdım; kurumsal dil düzeyine uygun mu?",
+        "Baş Editör: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Bosh muharrirning registr nomuvofiqligini aniqlab, to‘liq yuksak rasmiy muqobil taklif qiluvchi eng to‘g‘ri javobini tanlang:",
+      "textRu": "Выберите ответ главного редактора, точно выявляющий сбой регистра и предлагающий корректный официальный вариант:",
+      "options": [
+        "İfadeler günlük konuşma tonunda kalmış; kurumsal bülten için «Hususu derinlemesine tetkik ettiğimizde aksaklıkların hangi sebeplerle vuku bulduğu aşikâr hâle geldi; ekibimiz takdire şayan bir çabayla riski bertaraf ederek süreci nihayete erdirdi» dememiz gerekir.",
+        "Oldukça resmî bir üslup yakalamışsınız; yalnızca «harika» yerine «nafile» ve «meseleyi kapattı» yerine «mevzuyu savsakladı» yazmanız kâfi olacaktır.",
+        "«Patlak vermek» ve «kurcalamak» yüksek hukuk dilinin en saygın terimleridir. Fakat «belli oldu» yerine mutlaka «müphem kaldı» yazmalısınız.",
+        "Bültenin daha samimi görünmesi için «ekibimiz» yerine «lafı uzatmadan cuk oturttuk» ifadesini eklerseniz yönetim kurulu memnun kalacaktır."
+      ],
+      "correctIndex": 0,
+      "explanation": "Rasmiy matbuot xabarnomasida `kurcalamak` → `tetkik etmek`, `patlak vermek` → `vuku bulmak`, `belli oldu` → `aşikâr hâle geldi`, `harika` → `takdire şayan`, `meseleyi kapattı` → `riski bertaraf ederek süreci nihayete erdirdi` registriga ko‘tarilishi lozim.",
+      "explanationRu": "В официальном пресс-релизе `kurcalamak` заменяется на `tetkik etmek`, `patlak vermek` — на `vuku bulmak`, `belli oldu` — на `aşikâr hâle geldi`, `harika` — на `takdire şayan`, а `meseleyi kapattı` — на `süreci nihayete erdirdi`.",
+      "explanations": [
+        "To‘g‘ri! Barcha og‘zaki iboralar yagona yuksak korporativ registrga aniq o‘girilgan.",
+        "`Nafile` («befoyda») va `savsakladı` («paysalga soldi») ma’noni mutlaqo teskarisiga o‘zgartirib yuboradi.",
+        "`Patlak vermek` va `kurcalamak` yuksak huquq atamasi emas; `müphem kaldı` esa «aniq bo‘ldi» ning aksidir.",
+        "`Lafı uzatmadan cuk oturttuk` rasmiy korporativ bayonot uchun nomaqbul og‘zaki uslub."
+      ]
+    },
+    {
+      "id": "q_tr_c1_28_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "medium",
+      "text": "Quyidagi to‘rtta neytral ifodani ularga mos keladigan yuksak rasmiy (`yüksek üslup`) muqobillari bilan juftlang:",
+      "textRu": "Сопоставьте четыре нейтральных выражения с их точными эквивалентами высокого регистра (`yüksek üslup`):",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "kısa ve öz",
+          "right": "muhtasar"
+        },
+        {
+          "id": "p2",
+          "left": "tamamen, bütünüyle",
+          "right": "külliyen"
+        },
+        {
+          "id": "p3",
+          "left": "ölçüt, değerlendirme standardı",
+          "right": "kıstas"
+        },
+        {
+          "id": "p4",
+          "left": "tavsiye etmek, önermek",
+          "right": "salık vermek"
+        }
+      ],
+      "explanation": "Neytral → yuksak rasmiy juftliklar: `kısa ve öz` = `muhtasar`, `tamamen` = `külliyen`, `ölçüt` = `kıstas`, `önermek` = `salık vermek`.",
+      "explanationRu": "Пары «нейтральный → высокий»: `kısa ve öz` = `muhtasar`, `tamamen` = `külliyen`, `ölçüt` = `kıstas`, `önermek` = `salık vermek`."
+    },
+    {
+      "id": "q_tr_c1_28_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Quyidagi rasmiy gapda bo‘sh qoldirilgan o‘rinlarga ham ma’no, ham kelishik boshqaruvi jihatidan 100% mos keladigan fe’llar juftligini tanlang: «Uzman heyet, bütçenin yüzde on beşine ___ ek harcamaları gerekçeleriyle birlikte ___ yönetim kurulunun onayına sundu.»",
+      "textRu": "Выберите пару глаголов, на 100% верную по смыслу и падежному управлению: «Uzman heyet, bütçenin yüzde on beşine ___ ek harcamaları gerekçeleriyle birlikte ___ yönetim kurulunun onayına sundu.»",
+      "options": [
+        "atfeden · serdederek",
+        "tekabül eden · zikrederek",
+        "imtina eden · intibak ederek",
+        "vakıf olan · bertaraf ederek"
+      ],
+      "correctIndex": 1,
+      "explanation": "Birinchi bo‘shliq `-e` yo‘nalish kelishigidan keyin «(budjetning o‘n besh foiziga) to‘g‘ri keladigan, teng keladigan» ma’nosidagi `tekabül eden` ni, ikkinchi bo‘shliq esa qo‘shimcha xarajatlarni asoslari bilan birga «qayd etib, tilga olib» ma’nosidagi `zikrederek` ni talab qiladi.",
+      "explanationRu": "После дательного падежа `yüzde on beşine` требуется `tekabül eden` («соответствующие 15% бюджета»), а во второй позиции — `zikrederek` («упомянув вместе с обоснованиями»).",
+      "explanations": [
+        "`Atfetmek` foiz ulushiga teng kelishni emas, biror omilga ahamiyat yoki sabab nisbat berishni anglatadi.",
+        "To‘g‘ri! «Bütçenin yüzde on beşine tekabül eden ek harcamaları gerekçeleriyle birlikte zikrederek...» ham sintaktik, ham uslubiy jihatdan benuqson.",
+        "`İmtina etmek` `-den` kelishigini boshqaradi, `intibak etmek` esa «moslashmoq» ma’nosida bo‘lib kontekstga to‘g‘ri kelmaydi.",
+        "Qo‘shimcha xarajatlar budjetning 15 foiziga «vakıf olan» (xabardor) bo‘la olmaydi; `bertaraf ederek` esa «yo‘q qilib» ma’nosi bilan gap mantiqini buzadi."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_c1_28_reinf",
+    "skillDomain": "vocab",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: Quyidagi sinonim uchliklarining qaysi birida «og‘zaki → neytral → yuksak rasmiy» tartibi barcha uchala qatorda ham to‘g‘ri saqlangan?",
+    "textRu": "Закрепление: в каком варианте во всех трёх рядах верно выдержан порядок «разговорный → нейтральный → высокий официальный»?",
+    "options": [
+      "laf → söz → kelam  |  patlak vermek → meydana gelmek → vuku bulmak  |  cuk oturmak → örtüşmek → bağdaşmak",
+      "kelam → laf → söz  |  vuku bulmak → patlak vermek → meydana gelmek  |  bağdaşmak → cuk oturmak → örtüşmek",
+      "mevzu → husus → laf  |  savsaklamak → bertaraf etmek → ihmal etmek  |  müphem → belirsiz → aşikâr",
+      "göz atmak → müşahede etmek → kurcalamak  |  kâfi → yeterli → elzem  |  nafile → beyhude → müstesna"
+    ],
+    "correctIndex": 0,
+    "explanation": "Har uchala zanjirda ham chapdan o‘ngga registr izchil ko‘tariladi: `laf → söz → kelam`, `patlak vermek → meydana gelmek → vuku bulmak`, `cuk oturmak → örtüşmek → bağdaşmak`.",
+    "explanationRu": "Во всех трёх цепочках регистр последовательно повышается слева направо: `laf → söz → kelam`, `patlak vermek → meydana gelmek → vuku bulmak`, `cuk oturmak → örtüşmek → bağdaşmak`.",
+    "explanations": [
+      "To‘g‘ri! Uchala sinonim zanjiri ham og‘zaki → neytral → yuksak rasmiy pog‘onasiga 100% mos.",
+      "Bu yerda yuksak rasmiy so‘zlar (`kelam`, `vuku bulmak`, `bağdaşmak`) boshiga o‘tib, tartib aralashib ketgan.",
+      "`Savsaklamak` va `bertaraf etmek` sinonim emas; `müphem` va `aşikâr` esa antonimdir.",
+      "`Kurcalamak` yuksak rasmiy emas, og‘zaki fe’l; `kâfi` (yetarli) va `elzem` (o‘ta zarur) ham bir xil ma’no emas."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "fevkalade",
+      "turkishMeaningUz": "nihoyatda ajoyib, mislsiz, a’lo darajada (asosan ijobiy yuksak baho; xavfli favqulodda holat = olağanüstü hâl / acil)",
+      "turkishMeaningRu": "превосходный, выдающийся, исключительно хороший (чрезвычайное положение — olağanüstü hâl)",
+      "uzbekLookalike": "favqulodda",
+      "uzbekMeaning": "kutilmagan, xavfli, shoshilinch holat (masalan, favqulodda vaziyatlar vazirligi)",
+      "exampleTr": "Tiyatro topluluğu dün gece fevkalade bir performans sergiledi; oysa deprem sonrası olağanüstü hâl ilan edildi."
+    },
+    {
+      "turkish": "kıstas",
+      "turkishMeaningUz": "mezon, kriteriy, baholash andozasi (neytral: ölçüt)",
+      "turkishMeaningRu": "критерий, мерило оценки (нейтр. ölçüt)",
+      "uzbekLookalike": "qasos",
+      "uzbekMeaning": "o‘ch olish, intiqom (TR: intikam / kısas)",
+      "exampleTr": "Akademik jürinin tek nesnel kıstası, araştırmanın yöntemsel tutarlılığı ve özgünlüğüdür."
+    },
+    {
+      "turkish": "münasebet",
+      "turkishMeaningUz": "rasmiy aloqa, bog‘liqlik yoki sabab/bahona (`bu münasebetle` = shu munosabat bilan; shaxsiy fikr/pozitsiya = tutum / yaklaşım)",
+      "turkishMeaningRu": "официальная связь, повод (`bu münasebetle`); личная позиция или мнение — `tutum / yaklaşım`",
+      "uzbekLookalike": "munosabat",
+      "uzbekMeaning": "har qanday kundalik aloqa hamda biror masalaga shaxsiy fikr-qarash (TR: ilişki / tutum)",
+      "exampleTr": "Bu münasebetle tüm katılımcılara teşekkür eder, komisyonun konuya ilişkin olumlu tutumunu paylaşmak isteriz."
+    }
+  ],
+  "coversAuditGaps": [
+    "C1 Turkish synonym gradation and three-tier register calibration (colloquial günlük dil vs neutral yansız ifade vs high official yüksek üslup) with stylistic coherence (üslup uyumu)",
+    "Strict case government of high-register Turkish compound predicates (-e vakıf olmak, -e atfetmek, -e tekabül etmek, -e intibak etmek, -den imtina etmek, ile istişare etmek, -i bertaraf etmek) and avoidance of artificial hyper-formalization"
+  ],
+  "culturalNoteUz": "Turkiyada davlat muassasalari, oliy sudlar, diplomatiya va yirik korporatsiyalar yozishmalarida «üslup uyumu» nafaqat til savodxonligi, balki muassasaviy hurmat va vakolat belgisi hisoblanadi. Ayni paytda TDK (Türk Dil Kurumu) zamonaviy matnlarda tushunarli neytral turkcha (`ölçüt`, `ayrıntılı`, `gidermek`) bilan nozik huquqiy-uslubiy ma’no beruvchi yuksak atamalar (`kıstas`, `mufassal`, `bertaraf etmek`, `imtina etmek`) o‘rtasida ongli muvozanat saqlashni tavsiya etadi.",
+  "culturalNoteRu": "В государственных органах, судах, дипломатии и крупных корпорациях Турции соблюдение «üslup uyumu» воспринимается не только как языковая грамотность, но и как знак институционального уважения. При этом TDK рекомендует осознанный баланс между ясной нейтральной лексикой (`ölçüt`, `ayrıntılı`, `gidermek`) и терминами высокого регистра (`kıstas`, `mufassal`, `bertaraf etmek`, `imtina etmek`), вводимыми ради смысловой и юридической точности.",
+  "reviewStatus": "published"
+}

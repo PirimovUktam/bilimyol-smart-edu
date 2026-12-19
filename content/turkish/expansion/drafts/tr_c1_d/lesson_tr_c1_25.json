@@ -1,0 +1,1365 @@
+{
+  "id": "lesson_tr_c1_25",
+  "skillId": "skill_tr_vocab",
+  "skillDomain": "vocab",
+  "cefrLevel": "C1",
+  "estimatedMinutes": 32,
+  "episodeTitle": "25-qism · Folklor festivalida turk maqollari (atasözleri) va obrazli iboralar",
+  "title": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+  "titleRu": "Система высокочастотных турецких пословиц (atasözleri) и образных идиом",
+  "summary": "Turk tilidagi yuqori chastotali maqollar (`atasözü`), obrazli iboralar (`deyim`) va aforizmlar (`özdeyiş`) o‘rtasidagi tarkibiy-pragmatik farqlar, maqollarning so‘z almashtirilmaslik qoidasi, iboralarning shaxs va zamonda tuslanishi, hamda C1 darajadagi akademik, ishchan va madaniy nutqda o‘zbekcha kalkalarsiz tabiiy qo‘llash.",
+  "summaryRu": "Структурно-прагматические различия между турецкими пословицами (`atasözü`), идиомами (`deyim`) и афоризмами (`özdeyiş`), принцип лексической неизменяемости пословиц, грамматическое спряжение фразеологизмов и их естественное употребление на уровне C1 без узбекских калек.",
+  "canDoUz": "Turk tilidagi keng tarqalgan maqollar (`atasözleri`) va obrazli iboralarni (`deyimler`) nutqiy vaziyatga mos holda aniq tanlay olaman; iboralarni shaxs, egalik va zamonda xatosiz tuslay olaman hamda o‘zbekcha frazeologik kalkalardan qochib C1 darajasida tabiiy fikr yurita olaman.",
+  "canDoRu": "Могу точно подбирать высокочастотные турецкие пословицы (`atasözleri`) и идиомы (`deyimler`) под речевую ситуацию, безошибочно изменять фразеологизмы по лицам и временам и избегать дословных калек с узбекского на уровне C1.",
+  "sceneVisualId": "scene_cultural_festival",
+  "sceneVisualAltUz": "Anadolu madaniyati va og‘zaki merosi festivalining ochiq havodagi sahnasida moderator, folklor olimi, qiyosiy turkiyshunos va adabiy muharrir turk maqollari hamda iboralari tizimini muhokama qilmoqda.",
+  "sceneVisualAltRu": "На открытой площадке фестиваля анатолийской устной культуры ведущая, фольклорист, специалист по сравнительной тюркологии и литературный редактор обсуждают систему турецких пословиц и идиом.",
+  "hookUz": "Tasavvur qiling: muhim loyiha muhokamasida hamkasbingiz quruq va’dalar berayotganlarga qarata «Lafla peynir gemisi yürümez; taşıma su ile değirmen dönmez» dedi, boshqa biri esa «Çizmeyi aşmadan önce durup düşünelim, sonra baltayı taşa vurmayalım» deya qo‘shimcha qildi. Turk tilining haqiqiy C1 ruhi aynan mana shu maqol (`atasözü`) va obrazli iboralarda (`deyim`) yashaydi! Bugun Anadolu madaniyati festivalida Ebru, professor Tarık, Zeynep va Okan bilan ularning ichki mexanizmini ochamiz.",
+  "hookRu": "Представьте: на важной встрече коллега говорит о пустых обещаниях «Lafla peynir gemisi yürümez; taşıma su ile değirmen dönmez», а другой добавляет «Çizmeyi aşmadan önce durup düşünelim, sonra baltayı taşa vurmayalım». Подлинное владение турецким на уровне C1 проявляется именно в системе пословиц (`atasözü`) и идиом (`deyim`). Сегодня на культурном фестивале вместе с Эбру, профессором Тарыком, Зейнеп и Оканом разберём их внутреннюю логику!",
+  "dialogueAudioId": "audio_tr_c1_25",
+  "dialogueLines": [
+    {
+      "speaker": "Ebru",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Anadolu Sözlü Kültür Festivali'nin bu özel oturumuna hepiniz hoş geldiniz. Bugün halk bilimi uzmanı Prof. Dr. Tarık Bey, karşılaştırmalı Türk lehçeleri araştırmacısı Zeynep Hanım ve edebiyat editörü Okan Bey ile yüksek frekanslı atasözleri ile deyimlerin güncel Türkçe içindeki işlevini irdeleyeceğiz. Tarık Hocam, konuşmamıza temel ayrımla başlayalım: Bir atasözünü bir deyimden ve bir özdeyişten ayıran en kesin çizgi nedir?",
+      "uz": "Anadolu og‘zaki madaniyat festivalining ushbu maxsus yig‘ilishiga barchangiz xush kelibsiz. Bugun folklor olimi prof. dr. Tarık bey, qiyosiy turkiy tillar tadqiqotchisi Zeynep xonim va adabiy muharrir Okan bey bilan yuqori chastotali maqollar va iboralarning zamonaviy turk tilidagi vazifasini tahlil qilamiz. Tarık ustoz, suhbatimizni asosiy farqdan boshlaylik: maqolni ibora va aforizmdan ajratib turuvchi eng aniq chegara nima?",
+      "ru": "Добро пожаловать на специальную сессию Фестиваля анатолийской устной культуры. Сегодня вместе с фольклористом проф. Тарыком-беем, исследователем сравнительной тюркологии Зейнеп-ханым и литературным редактором Оканом-беем мы рассмотрим роль высокочастотных пословиц и идиом в современном турецком языке. Профессор Тарык, начнём с базового разграничения: где проходит самая чёткая граница между пословицей, идиомой и афоризмом?"
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Teşekkür ederim, Ebru Hanım. Bu ayrımı şöyle özetlemek daha isabetli olabilir: Atasözü, kimin söylediği bilinmeyen, yüzyılların süzgecinden geçerek kalıplaşmış, genellikle geniş zaman ya da emir kipiyle genel bir yargı ve öğüt veren tam bir cümledir; örneğin «Taşıma su ile değirmen dönmez» veya «Ayağını yorganına göre uzat» gibi. Özdeyiş ise söyleyeni kesin olarak bilinen veciz sözdür; deyim ise kural koymaz, anlık bir durumu yahut duyguyu çarpıcı bir imgeyle betimler.",
+      "uz": "Rahmat, Ebru xonim. Bu farqni quyidagicha umumlashtirish to‘g‘riroq bo‘lardi: maqol (`atasözü`) — muallifi noma’lum, asrlar elagidan o‘tib qoliplashgan, odatda hozirgi-kelasi zamon yoki buyruq maylida umumiy hukm va pand beruvchi tugal gapdir; masalan, «Taşıma su ile değirmen dönmez» yoki «Ayağını yorganına göre uzat» kabi. Aforizm (`özdeyiş`) esa aytuvchisi aniq ma’lum hikmatli so‘zdir; ibora (`deyim`) esa qoida qo‘ymaydi, balki oniy holat yoki tuyg‘uni ta’sirchan obraz bilan tasvirlaydi.",
+      "ru": "Благодарю, Эбру-ханым. Это различие точнее всего сформулировать так: пословица (`atasözü`) — это анонимное, отшлифованное веками устойчивое предложение, обычно в аористе или повелительном наклонении, выражающее общее суждение или совет, как «Taşıma su ile değirmen dönmez» или «Ayağını yorganına göre uzat». У афоризма (`özdeyiş`) автор известен; идиома же (`deyim`) не формулирует наставлений, а образно описывает конкретную ситуацию или эмоцию."
+    },
+    {
+      "speaker": "Zeynep",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Tarık Hocamın vurgusuna dil bilgisel bir gözlem de eklemek isterim. İleri düzey öğrencilerin, özellikle Özbekçe konuşanların sıkça şaşırdığı nokta atasözlerindeki sözcük değiştirilemezlik ilkesidir. Söz gelimi «Sakla samanı, gelir zamanı» yerine «Koru samanı, gelir vakti» dediğiniz anda kalıp tüm büyüsünü yitirir; hâlbuki deyimler mastar hâlinde sözlükte yer alsa da cümle içinde özneye, iyeliğe ve zamana göre esnekçe çekimlenir.",
+      "uz": "Tarık ustozning ta’kidiga grammatik bir kuzatuvni ham qo‘shmoqchiman. Yuqori bosqich talabalari, ayniqsa o‘zbek tilida so‘zlashuvchilar ko‘p adashadigan nuqta maqollardagi so‘z almashtirilmaslik qoidasidir. Masalan, «Sakla samanı, gelir zamanı» o‘rniga «Koru samanı, gelir vakti» deganingiz zahoti qolip butun jozibasini yo‘qotadi; holbuki iboralar lug‘atda masdar shaklida tursa-da, gap ichida ega, egalik va zamonga ko‘ra moslashuvchan tuslanadi.",
+      "ru": "К словам профессора Тарыка добавлю грамматическое наблюдение. Продвинутых изучающих, особенно носителей узбекского языка, часто подводит принцип лексической неизменяемости пословиц. Если вместо «Sakla samanı, gelir zamanı» сказать «Koru samanı, gelir vakti», устойчивая формула теряет всю силу; между тем идиомы, хотя и фиксируются в словаре в инфинитиве, в речи гибко изменяются по лицам, притяжательности и временам."
+    },
+    {
+      "speaker": "Okan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Çeviri ve editörlük masasında bunun somut örneklerini her gün görüyoruz. Geçen hafta bir deneme taslağında yazar «bütün ekip çizmeyi aştığı için proje yöneticisinin küplere bindiğini, sonunda baltayı taşa vurduklarını» anlatıyordu. Çevirmen bu ifadeleri kelimesi kelimesine aktarmaya kalkışsa okur hiçbir şey anlamazdı. Çünkü «çizmeyi aşmak» yetki sınırını geçmek, «baltayı taşa vurmak» ise farkında olmadan pot kırmak demektir.",
+      "uz": "Tarjima va tahrir stolida buning yaqqol misollarini har kuni ko‘ramiz. O‘tgan hafta bir esse qo‘lyozmasida muallif butun jamoa haddidan oshgani (`çizmeyi aştığı`) bois loyiha rahbari qattiq tutaqib ketgani (`küplere bindiği`) va oxirida qovun tushirib qo‘yishganini (`baltayı taşa vurdukları`) tasvirlayotgan edi. Tarjimon bu iboralarni so‘zma-so‘z o‘girishga urinsa, o‘quvchi hech narsani tushunmasdi; chunki «çizmeyi aşmak» vakolat chegarasidan chiqish, «baltayı taşa vurmak» esa bilmay noo‘rin gapirib qo‘yish demakdir.",
+      "ru": "За редакторским и переводческим столом мы сталкиваемся с этим ежедневно. На прошлой неделе в рукописи эссе автор описывал, как команда перешла границы полномочий (`çizmeyi aştı`), руководитель пришёл в ярость (`küplere bindi`), а в итоге они допустили неловкий промах (`baltayı taşa vurdular`). При дословном переводе читатель ничего бы не понял."
+    },
+    {
+      "speaker": "Ebru",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Peki kurumsal toplantılarda, akademik tartışmalarda ya da köşe yazılarında bu atasözleri ile deyimler fazla gündelik kaçmaz mı? Hangi örnekler üst düzey söylemde gerçekten ikna gücünü yükseltir?",
+      "uz": "Xo‘sh, korporativ majlislarda, akademik bahslarda yoki publitsistik kolonkalarda bu maqollar va iboralar haddan tashqari kundalik tuyulmaydimi? Qaysi misollar yuqori registrli nutqda ishontirish kuchini chindan ham oshiradi?",
+      "ru": "Но не звучат ли пословицы и идиомы слишком разговорно на деловых совещаниях, в академических спорах или в аналитических колонках? Какие примеры действительно усиливают убедительность в высоком регистре?"
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Tam tersine, yerinde kullanılan bir atasözü sayfalarca açıklamanın yapamayacağı bir ikna ekonomisi sağlar. Bir kurum yalnızca dış destekle ayakta kalmaya çalışıyorsa «Taşıma su ile değirmen dönmez» demek sorunu tek vuruşta özetler. Aynı biçimde somut plan olmadan büyük vaatler sıralandığında «Lafla peynir gemisi yürümez», gerçekler örtbas edilmek istendiğinde ise «Güneş balçıkla sıvanmaz» demek akademik ve diplomatik metinlerde bile son derece seçkin durur.",
+      "uz": "Mutlaqo aksincha, o‘rnida qo‘llangan bitta maqol sahifalab tushuntirish bera olmaydigan ishontirish ixchamligini yaratadi. Agar bir muassasa faqat tashqi yordam bilan oyoqda turishga urinsa, «Taşıma su ile değirmen dönmez» deyish muammoni bir zarbada umumlashtiradi. Xuddi shunday, aniq rejasiz balandparvoz va’dalar tizilganda «Lafla peynir gemisi yürümez», haqiqat yashirilmoqchi bo‘lganda esa «Güneş balçıkla sıvanmaz» deyish hatto akademik va diplomatik matnlarda ham nihoyatda nafis yangraydi.",
+      "ru": "Напротив, уместно приведённая пословица обеспечивает такую экономию аргументации, которой не добиться страницами объяснений. Если организация держится лишь на внешних вливаниях, фраза «Taşıma su ile değirmen dönmez» схватывает суть одним штрихом. Точно так же против пустых обещаний прекрасно работает «Lafla peynir gemisi yürümez», а против попыток скрыть правду — «Güneş balçıkla sıvanmaz», что звучит достойно даже в дипломатической и академической среде."
+    },
+    {
+      "speaker": "Zeynep",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Karşılaştırmalı Türkoloji açısından bakıldığında çok ilginç bir tablo çıkıyor. «Ne ekersen onu biçersin», «Ayağını yorganına göre uzat» ve «Dost acı söyler» gibi ortak atasözlerimiz hem Özbekçede hem Türkçede neredeyse bire bir örtüşüyor. Buna karşılık aynı fikri bambaşka imgelerle kuranlar da var: Özbekçede boğulan kişi çöp ya da samana sarılırken Türkçede «Denize düşen yılana sarılır» denir; yine gereksiz yere bahane üretenler için «bin dereden su getirmek», sonuçsuz çaba için de «akıntıya kürek çekmek» kullanılır.",
+      "uz": "Qiyosiy turkiyshunoslik nuqtayi nazaridan qaraganda juda qiziq manzara namoyon bo‘ladi. «Ne ekersen onu biçersin», «Ayağını yorganına göre uzat» va «Dost acı söyler» kabi mushtarak maqollarimiz ham o‘zbek, ham turk tilida deyarli birma-bir mos keladi. Bunga qarshi, ayni bir fikrni butunlay boshqa obrazlar bilan quradiganlari ham bor: o‘zbek tilida cho‘kayotgan odam xasga yopishsa, turk tilida «Denize düşen yılana sarılır» deyiladi; shuningdek, noo‘rin bahonalar to‘qiydiganlar uchun «bin dereden su getirmek», besamar urinish uchun esa «akıntıya kürek çekmek» qo‘llaniladi.",
+      "ru": "С точки зрения сравнительной тюркологии открывается любопытная картина. Общие пословицы вроде «Ne ekersen onu biçersin», «Ayağını yorganına göre uzat» и «Dost acı söyler» почти дословно совпадают в узбекском и турецком. Однако есть и образные расхождения: там, где по-узбекски утопающий хватается за соломинку, по-турецки говорят «Denize düşen yılana sarılır»; для бесконечных отговорок используется «bin dereden su getirmek», а для напрасных усилий — «akıntıya kürek çekmek»."
+    },
+    {
+      "speaker": "Okan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Bir de tarihî arka planı bilinmeden tam kavranamayan deyimler var. Örneğin «pabucu dama atılmak» ifadesi, Osmanlı Ahilik teşkilatında kusurlu ayakkabı diken ustanın ürününün ibret olsun diye çatıya atılması geleneğinden doğmuştur; bugün ise eski bir yöntemin ya da kişinin önemini yitirmesi anlamında sıkça karşımıza çıkar. Yine «söz gümüşse sükût altındır» atasözündeki «sükût» sözcüğünün düzeltme işaretiyle yazılması, TDK ölçütleri bakımından titizlik gerektirir.",
+      "uz": "Yana tarixiy zamini bilinmasdan to‘liq anglanmaydigan iboralar ham bor. Masalan, «pabucu dama atılmak» iborasi Usmonli Axilik hunarmandchilik uyushmasida sifatsiz poyabzal tikkan ustaning mahsuloti boshqalarga ibrat bo‘lsin deb tomga uloqtirilishi an’anasidan tug‘ilgan; bugun esa eski usul yoki shaxsning qadrini yo‘qotishi ma’nosida tez-tez uchraydi. Shuningdek, «söz gümüşse sükût altındır» maqolidagi «sükût» so‘zining sirkumfleks (`û`) bilan yozilishi TDK mezonlari jihatidan sinchkovlik talab qiladi.",
+      "ru": "Есть и идиомы, которые невозможно глубоко понять без исторического фона. Так, выражение «pabucu dama atılmak» восходит к традиции османского ремесленного братства Ахи, когда бракованную обувь мастера закидывали на крышу в назидание другим; сегодня оно означает утрату былого значения и вытеснение новым. А написание слова «sükût» с циркумфлексом в пословице «söz gümüşse sükût altındır» требует точности по нормам TDK."
+    },
+    {
+      "speaker": "Ebru",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Duygusal yoğunluğu yüksek deyimler de konuşmada çok güçlü bir renk katıyor. Peki gerilimin tırmandığı bir anda dinleyiciyi kırmadan durumu aktarmak için hangileri daha ölçülü kabul edilir?",
+      "uz": "Hissiy yuklamasi baland iboralar ham nutqqa kuchli bo‘yoq beradi. Xo‘sh, keskinlik kuchaygan lahzada tinglovchini ranjitmasdan vaziyatni ifodalash uchun ularning qaysilari vazminroq sanaladi?",
+      "ru": "Эмоционально насыщенные идиомы тоже придают речи выразительность. Какие из них считаются более взвешенными, когда нужно описать напряжённый момент, не задевая собеседника?"
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Örneğin sabrın son sınırına gelindiğini anlatırken «bıçak kemiğe dayandı» veya «canına tak etti» ifadeleri durumu doğrudan kişinin karakterine saldırmadan somutlaştırır. Bir kişinin derin üzüntüsünü «ağzını bıçak açmıyor» yahut «içi kan ağlıyor» biçiminde aktarmak da son derece inceliklidir; oysaki aceleyle panikleyen bir ekibi betimlerken «etekleri tutuştu» demek hem görsel hem de nazik bir eleştiri sunar.",
+      "uz": "Masalan, sabrning so‘nggi chegarasiga yetilganini ifodalashda «bıçak kemiğe dayandı» yoki «canına tak etti» iboralari inson shaxsiyatiga hujum qilmasdan vaziyatni yaqqollashtiradi. Bir kishining chuqur iztirobini «ağzını bıçak açmıyor» yoki «içi kan ağlıyor» tarzida yetkazish ham nihoyatda nozikdir; vaholanki sarosimaga tushib shoshilib qolgan jamoani tasvirlashda «etekleri tutuştu» deyish ham obrazli, ham bosiq tanqid beradi.",
+      "ru": "Например, чтобы передать предел терпения без перехода на личности, отлично подходят «bıçak kemiğe dayandı» или «canına tak etti». Глубокую печаль деликатно выражают «ağzını bıçak açmıyor» и «içi kan ağlıyor»; а для команды, охваченной панической суетой, оборот «etekleri tutuştu» даёт яркую, но тактичную оценку."
+    },
+    {
+      "speaker": "Zeynep",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Ayrıca bağlama uygun olmayan yerde deyim yığmak da ters etki yapar; âdeta mevcut soruna tuz biber ekmek gibi anlatımı ağırlaştırır. Mademki amacımız doğal ve akıcı bir C1 Türkçesi kurmak, her metinde bir ya da iki hedef atasözünü yerli yerinde kullanmak ve «işleyen demir pas tutmaz» ilkesiyle bunları canlı konuşmada düzenli pekiştirmek en sağlıklı yoldur.",
+      "uz": "Bundan tashqari, kontekstga nomuvofiq joyda iboralarni qalashtirib tashlash ham teskari ta’sir qiladi; xuddi mavjud muammoga yaraga tuz sepgandek (`tuz biber ekmek`) bayonni og‘irlashtiradi. Modomiki maqsadimiz tabiiy va ravon C1 turk tilini egallash ekan, har bir matnda bitta yoki ikkita maqsadli maqolni o‘z o‘rnida qo‘llash va «işleyen demir pas tutmaz» tamoyili bilan ularni jonli nutqda muntazam mustahkamlash eng sog‘lom yo‘ldir.",
+      "ru": "Кроме того, неуместное нагромождение идиом даёт обратный эффект — словно сыплешь соль на рану (`tuz biber ekmek`), перегружая речь. Раз наша цель — естественный турецкий уровня C1, лучше всего точно включать одну-две формулы в текст и регулярно закреплять их в живой речи по принципу «işleyen demir pas tutmaz»."
+    },
+    {
+      "speaker": "Ebru",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Bu verimli ve ufuk açıcı sohbet için üç konuğumuza da yürekten teşekkür ediyorum. Görüldüğü üzere, «akıl akıldan üstündür» diyerek hem tarihî kökleri hem de güncel kullanım inceliklerini birlikte düşünmek, Türkçenin söz varlığına derinlik kazandırıyor.",
+      "uz": "Ushbu samarali va ufq ochuvchi suhbat uchun uchala mehmonimizga ham chin dildan rahmat aytaman. Ko‘rinib turganidek, «akıl akıldan üstündür» deya ham tarixiy ildizlarni, ham zamonaviy qo‘llanish nozikliklarini birgalikda mulohaza qilish turk tilining lug‘at boyligiga teranlik baxsh etadi.",
+      "ru": "Сердечно благодарю всех трёх гостей за содержательную беседу. Как видим, следуя принципу «akıl akıldan üstündür», совместное осмысление исторических корней и современных оттенков употребления придаёт нашему турецкому подлинную глубину."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_c1_25_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Festival panelidagi chiqishlarga ko‘ra, professor Tarık maqolni (`atasözü`) iboradan (`deyim`) qaysi belgi bilan ajratdi va Okan «pabucu dama atılmak» iborasining tarixiy kelib chiqishini qanday izohladi?",
+    "textRu": "По какому признаку профессор Тарык отделил пословицу (`atasözü`) от идиомы (`deyim`), и как Окан объяснил историческое происхождение идиомы «pabucu dama atılmak»?",
+    "options": [
+      "Tarıkka ko‘ra maqol qisqa masdar shaklida keladi, ibora esa doim buyruq maylida bo‘ladi; Okan esa bu iborani dengizchilar an’anasiga bog‘ladi",
+      "Tarıkka ko‘ra maqol anonim va umumiy hukm/pand beruvchi tugal gap bo‘lsa, ibora qoida qo‘ymay oniy holatni obrazli tasvirlaydi; Okan esa iborani Usmonli Axilik uyushmasida sifatsiz poyabzalning tomga uloqtirilishi an’anasiga bog‘ladi",
+      "Tarıkka ko‘ra maqolning muallifi aniq bilinadi, aforizm esa anonim bo‘ladi; Okan esa iboraning zamonaviy matnlarda mutlaqo ishlatilmasligini ta’kidladi",
+      "Tarıkka ko‘ra maqol so‘zlarini sinonimlar bilan erkin almashtirish mumkin; Okan esa «pabucu dama atılmak» iborasi faqat yangi lavozimga ko‘tarilish ma’nosini berishini aytdi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tarık 2-replikada maqol anonim, qoliplashgan va umumiy hukm/o‘git beruvchi tugal gap ekanini, ibora esa oniy holat yoki tuyg‘uni obrazli tasvirlashini tushuntiradi; Okan 8-replikada «pabucu dama atılmak» Usmonli Axilik tashkilotida sifatsiz mahsulot tikkan ustaning poyabzali tomga uloqtirilishi an’anasidan kelib chiqib, bugun qadrsizlanish ma’nosini berishini aytadi.",
+    "explanationRu": "Профессор Тарык поясняет, что пословица — анонимное законченное суждение-наставление, а идиома образно описывает конкретное состояние; Окан связывает «pabucu dama atılmak» с традицией османского братства Ахи закидывать на крышу бракованную обувь мастера.",
+    "explanations": [
+      "Aksincha: masdar shaklida lug‘atda turadigan — `deyim`, umumiy hukm/buyruq maylida keladigan esa `atasözü`; ibora dengizchilikka emas, Axilik uyushmasiga borib taqaladi.",
+      "To‘g‘ri! Har ikki mutaxassisning tushuntirishi paneldagi fikrlarga to‘liq mos.",
+      "Muallifi aniq bilinadigani `özdeyiş` (aforizm), anonim bo‘ladigani esa `atasözü` dir.",
+      "Zeynep 3-replikada maqolda so‘z almashtirilmaslik qoidasini ta’kidlagan; «pabucu dama atılmak» ko‘tarilish emas, aksincha qadrini yo‘qotish ma’nosini bildiradi."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Uch Qatlamli Tizim · C1",
+      "badgeRu": "Трёхслойная система · C1",
+      "title": "Atasözü · Deyim · Özdeyiş: tarkib va vazifa chegarasi",
+      "titleRu": "Atasözü · Deyim · Özdeyiş: структурная и функциональная граница",
+      "turkishText": "Atasözü: Taşıma su ile değirmen dönmez.  |  Deyim: Akıntıya kürek çekmek  |  Özdeyiş: Söyleyeni belli veciz söz",
+      "pronunciation": "[a-TA-sö-zü · de-YİM · öz-de-YİŞ]",
+      "uzExplanation": "1) `Atasözü` (maqol): muallifi noma’lum, tugal gap, odatda `-r/-maz` (geniş zaman) yoki buyruq maylida umumiy hayotiy hukm va maslahat beradi. 2) `Deyim` (ibora): qoida qo‘ymaydi, kamida ikki so‘zdan iborat bo‘lib, muayyan holat yoki hissiyotni obrazli ifodalaydi va nutqda tuslanadi. 3) `Özdeyiş` (aforizm): muallifi aniq ma’lum bo‘lgan hikmatli fikr.",
+      "ruExplanation": "1) `Atasözü` (пословица): анонимное законченное предложение с обобщённым суждением или советом. 2) `Deyim` (идиома): образное выражение для конкретной ситуации или эмоции, изменяемое в речи. 3) `Özdeyiş` (афоризм): крылатое изречение известного автора."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Maqollar Sintaksisi · Qat’iy Qoida",
+      "badgeRu": "Синтаксис пословиц · Строгое правило",
+      "title": "So‘z almashtirilmaslik tamoyili (`kalıplaşma`) va geniş zaman",
+      "titleRu": "Принцип лексической неизменяемости (`kalıplaşma`) и аорист",
+      "turkishText": "Sakla samanı, gelir zamanı.  |  İşleyen demir pas tutmaz.  |  Güneş balçıkla sıvanmaz.  |  Söz gümüşse sükût altındır.",
+      "pronunciation": "[sak-LA sa-ma-nı ge-LİR za-ma-nı · söz gü-MÜŞ-se sü-KÛ:T al-TIN-dır]",
+      "uzExplanation": "Turk maqollaridagi so‘zlarni hatto yaqin sinonim bilan ham almashtirib bo‘lmaydi: «Ak akçe kara gün içindir» ni «Beyaz para siyah gün içindir» deb bo‘lmaydi! Maqollar ko‘pincha abadiy haqiqatni ifodalovchi `geniş zaman` (`dönmez`, `yürümez`, `tutmaz`, `sıvanmaz`) yoki buyruq mayli (`uzat`, `bırakma`, `sakla`) bilan tuziladi; `sükût` so‘zida TDK bo‘yicha `û` sirkumfleksi saqlanadi.",
+      "ruExplanation": "В турецких пословицах нельзя заменять слова даже точными синонимами: вместо «Ak akçe kara gün içindir» недопустимо сказать «Beyaz para siyah gün içindir». Обычно они строятся в аористе (`dönmez`, `yürümez`, `sıvanmaz`) или повелительном наклонении (`uzat`, `bırakma`), а в слове `sükût` сохраняется циркумфлекс `û`."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Iboralarning Tuslanishi",
+      "badgeRu": "Спряжение идиом",
+      "title": "Deyimlarni gapda egalik, shaxs va zamonga moslashtirish",
+      "titleRu": "Грамматическая адаптация идиом по лицу, притяжательности и времени",
+      "turkishText": "etekleri tutuşmak → eteklerimiz tutuştu  |  pabucu dama atılmak → pabucu dama atıldı  |  ağzını bıçak açmamak → ağzını bıçak açmıyordu",
+      "pronunciation": "[e-tek-le-ri-MİZ tu-tuş-tu · pa-bu-CU da-ma a-tıl-dı · a:-zı-NI bı-çak AÇ-mı-yor-du]",
+      "uzExplanation": "Lug‘atda `deyim` lar masdar (`-mak/-mek`) va 3-shaxs egaligi bilan beriladi, lekin jonli gapda ular ega va zamonga qarab o‘zgaradi: `kabuğuna çekilmek` → `kabuğuma çekildim`; `burnunun dikine gitmek` → `burnunuzun dikine gitmeyin`; `bağrına taş basmak` → `bağrımıza taş bastık`. E’tibor bering: `ağzını bıçak açmamak` faqat inkor shaklda, `dili tutulmak` esa ko‘pincha o‘tgan zamonda (`dilim tutuldu`) ishlatiladi.",
+      "ruExplanation": "В словаре идиомы приводятся в инфинитиве и с притяжательностью 3-го лица, но в предложении гибко согласуются: `kabuğuna çekilmek` → `kabuğuma çekildim`, `burnunun dikine gitmek` → `burnunuzun dikine gitmeyin`, `bağrına taş basmak` → `bağrımıza taş bastık`."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Yuqori Registrli Xazina",
+      "badgeRu": "Идиомы высокого регистра",
+      "title": "Akademik, ishchan va madaniy nutqda eng faol 10 birlik",
+      "titleRu": "10 самых востребованных пословиц и идиом для C1-дискурса",
+      "turkishText": "lafla peynir gemisi yürümez · taşıma su ile değirmen dönmez · akıntıya kürek çekmek · baltayı taşa vurmak · bin dereden su getirmek · çizmeyi aşmak · pabucu dama atılmak · bıçak kemiğe dayanmak · ipleri koparmak · tuz biber ekmek",
+      "pronunciation": "[laf-LA pey-nir ge-mi-si yü-rü-MEZ · bin de-re-DEN su ge-tir-mek · çiz-me-Yİ aş-mak]",
+      "uzExplanation": "`Lafla peynir gemisi yürümez` — quruq gap bilan ish bitmaydi; `taşıma su ile değirmen dönmez` — tashqi ko‘mak bilan doimiy tizim yurmaydi; `akıntıya kürek çekmek` — besamar urinmoq; `bin dereden su getirmek` — ming bahona topib gapni aylantirmoq; `çizmeyi aşmak` — vakolat chegarasidan oshmoq; `ipleri koparmak` — munosabatga uzil-kesil nuqta qo‘ymoq.",
+      "ruExplanation": "`Lafla peynir gemisi yürümez` — одними словами делу не поможешь; `taşıma su ile değirmen dönmez` — на привозной воде мельница не крутится (нужен внутренний ресурс); `akıntıya kürek çekmek` — грести против течения; `bin dereden su getirmek` — придумывать тысячу отговорок; `çizmeyi aşmak` — переходить границы полномочий."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Obrazlar Mosligi",
+      "badgeRu": "Узбекский ↔ Турецкий · Образные соответствия",
+      "title": "So‘zma-so‘z kalka qilmang: o‘zbekcha iboraning asl turkcha ekvivalenti!",
+      "titleRu": "Без дословных калек: точные турецкие эквиваленты узбекских образов",
+      "turkishText": "denize düşen yılana sarılır  |  baltayı taşa vurmak  |  sabreden derviş muradına ermiş  |  tuz biber ekmek  |  diken üstünde oturmak",
+      "pronunciation": "«Qovun tushirmoq» → baltayı taşa vurmak  |  «Cho‘kayotgan xasga yopishadi» → denize düşen yılana sarılır",
+      "uzExplanation": "O‘zbek tilidagi «qovun tushirmoq» turk tilida `kavun düşürmek` EMAS, balki `baltayı taşa vurmak` (yoki `pot kırmak`)! «Cho‘kayotgan xasga yopishadi» → `denize düşen yılana sarılır`; «igna ustida o‘tirgandek» → `diken üstünde oturmak`; «yaraga tuz sepmoq» → `tuz biber ekmek`; «sabr tagi sariq oltin» → `sabreden derviş muradına ermiş`; «qo‘l qo‘ldan ustun» → `el elden üstündür`.",
+      "ruExplanation": "Узбекскому «qovun tushirmoq» (ляпнуть не к месту) соответствует `baltayı taşa vurmak`; «утопающий хватается за соломинку» — `denize düşen yılana sarılır`; «как на иголках» — `diken üstünde oturmak`; «сыпать соль на рану» — `tuz biber ekmek`.",
+      "wrongUzbekTransfer": "Toplantıda kavun düşürünce bütün ekibin sabır kâsesi taştı, yaraya tuz serpti. (❌)",
+      "naturalTurkish": "Toplantıda baltayı taşa vurunca yöneticinin canına tak etti; bu sözleri zaten gergin ortama tuz biber ekti."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Frazeologiya Tuzog‘i!",
+      "badgeRu": "Ложные друзья · Ловушка фразеологии!",
+      "title": "çizme («etik») ≠ chizma!  deyim («ibora») ≠ «deyman» fe’li!",
+      "titleRu": "çizme («сапог») ≠ узб. chizma (чертёж/линия); deyim («идиома») ≠ глагол!",
+      "turkishText": "çizmeyi aşmak (= yetki sınırını aşmak)  |  çizgi (= hat, sınır)  |  deyim (= kalıplaşmış mecazlı ifade)  |  atasözü (= anonim öğüt cümlesi)",
+      "pronunciation": "[çiz-me-Yİ aş-mak = haddidan oshmoq · de-YİM = ibora]",
+      "uzExplanation": "1) O‘zbek tilida `chizma` — chizilgan shakl yoki chiziq (`TR: çizim / çizgi`). Turk tilidagi `çizme` esa «etik» degani! `Çizmeyi aşmak` iborasi qadimgi rassom Apelles rivoyatidan («etikdo‘z etikdan yuqorisiga aralashmasin!») kelib chiqib, «o‘z vakolati va haddidan oshmoq» ma’nosini beradi. 2) `Deyim` o‘zbekcha «deyman» fe’li emas, balki tilshunoslikda «ibora / frazeologizm» otidir.",
+      "ruExplanation": "1) В узбекском `chizma` — чертёж или линия (`TR: çizim / çizgi`), а в турецком `çizme` — это «сапог»! Идиома `çizmeyi aşmak` восходит к античной притче о сапожнике («не суди выше сапога») и означает «переходить границы компетенции». 2) `Deyim` — существительное «идиома, фразеологизм».",
+      "wrongUzbekTransfer": "Mimar bu yeni çizmede çok güzel deyimler çizdi, ama çizgiden aştı. (❌)",
+      "naturalTurkish": "Yazar bu denemesinde çok yerinde deyimler kullandı; ancak eleştirisinde çizmeyi aşmamaya özellikle dikkat etti."
+    }
+  ],
+  "grammarLab": {
+    "title": "Frazeologik turg‘unlik zanjiri: kalıp → kalıplaş → kalıplaşmış → kalıplaşmışlık → kalıplaşmışlığından",
+    "titleRu": "Цепочка фразеологической устойчивости: kalıp → kalıplaş → kalıplaşmış → kalıplaşmışlık → kalıplaşmışlığından",
+    "root": "kalıp",
+    "rootMeaningUz": "qolip, turg‘un shakl",
+    "rootMeaningRu": "форма, устойчивый шаблон",
+    "harmonyType": "2-way + 4-way + ünsüz yumuşaması (k→ğ) + zamir n'si",
+    "chain": [
+      {
+        "suffix": "-laş",
+        "surfaceForm": "kalıplaş",
+        "triggerVowel": "ı (kalın) → -laş (isimden fiil)",
+        "ruleNoteUz": "Qalin «ı» unlisidan keyin «-laş» qo‘shilib «turg‘un shaklga kirmoq, qoliplashmoq» fe’lini yasaydi.",
+        "ruleNoteRu": "После твёрдой «ı» суффикс «-laş» образует глагол «становиться устойчивым, клишироваться».",
+        "meaningUz": "qoliplashmoq, turg‘unlashmoq",
+        "meaningRu": "становиться устойчивым, закрепляться"
+      },
+      {
+        "suffix": "-mış",
+        "surfaceForm": "kalıplaşmış",
+        "triggerVowel": "a (kalın, düz) → -mış (sıfat-fiil)",
+        "ruleNoteUz": "«-mış» sifatdoshi «turg‘unlashgan, qoliplashgan» sifatini hosil qiladi (`kalıplaşmış ifade`).",
+        "ruleNoteRu": "Причастный суффикс «-mış» образует определение «устойчивый, фразеологизированный».",
+        "meaningUz": "qoliplashgan, turg‘un",
+        "meaningRu": "устойчивый, закрепившийся"
+      },
+      {
+        "suffix": "-lık",
+        "surfaceForm": "kalıplaşmışlık",
+        "triggerVowel": "ı (kalın, düz) → -lık (soyut isim)",
+        "ruleNoteUz": "«-lık» mavhum ot yasovchi qo‘shimchasi maqolning «qoliplashganlik» xususiyatini ifodalaydi.",
+        "ruleNoteRu": "Суффикс «-lık» образует абстрактное существительное «устойчивость (формы)».",
+        "meaningUz": "qoliplashganlik, turg‘unlik",
+        "meaningRu": "устойчивость, неизменяемость формы"
+      },
+      {
+        "suffix": "-ı + -ndan",
+        "surfaceForm": "kalıplaşmışlığından",
+        "triggerVowel": "k → ğ (yumuşama) + -ı (3. tekil iyelik) + n (zamir n'si) + -dan",
+        "ruleNoteUz": "Egalik «-ı» oldidan «k» undoshi «ğ» ga yumshaydi; chiqish kelishigi «-dan» oldidan 3-shaxs «n» tovushi qo‘shiladi («uning qoliplashganligidan»).",
+        "ruleNoteRu": "Перед аффиксом «-ı» согласный «k» озвончается в «ğ», а перед исходным падежом «-dan» вставляется местоименное «n» («из-за его устойчивости»).",
+        "meaningUz": "uning qoliplashganligidan / turg‘unligidan",
+        "meaningRu": "из-за его устойчивости"
+      }
+    ],
+    "challengePromptUz": "Quyidagi C1 darajadagi rasmiy-tahliliy jumlada ikki obrazli iboraning ham ma’no, ham grammatik tuslanish jihatidan eng to‘g‘ri juftligini tanlang:",
+    "challengePromptRu": "Выберите пару идиом, наиболее точную по смыслу и грамматическому согласованию в предложении уровня C1:",
+    "challengeStem": "Uzun süredir gerçekçi bir bütçe oluşturmadan yalnızca sunum hazırlamak ___ farksızdı; üstelik denetçilerin sorularına ___ yerine somut veriler sunmamız gerekiyordu.",
+    "challengeOptions": [
+      "akıntıya kürek çekmekten ... bin dereden su getirmek",
+      "kulağını çınlatmaktan ... saçını süpürge etmek",
+      "pabucu dama atılmaktan ... gözünü budaktan sakınmamak",
+      "kabuğuna çekilmekten ... bağrına taş basmak"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "Real budjetsiz faqat taqdimot tayyorlash — besamar urinish (`akıntıya kürek çekmekten farksız`), auditorlar savollariga ming xil bahona to‘qish esa — `bin dereden su getirmek` iborasiga 100% mos keladi.",
+    "explanationRu": "Подготовка одних презентаций без реального бюджета — напрасный труд (`akıntıya kürek çekmekten farksız`), а попытка уйти от вопросов проверяющих множеством отговорок — `bin dereden su getirmek`."
+  },
+  "speaking": {
+    "scenario": "Madaniy festival yoki akademik davra suhbatida dolzarb muammoni turk maqoli va obrazli iborasi bilan lo‘nda baholash",
+    "scenarioRu": "Лаконичная оценка актуальной проблемы с использованием турецкой пословицы и идиомы на культурной или академической панели",
+    "targetPhrase": "Açık konuşmak gerekirse yerel üretim kapasitesi güçlendirilmeden sürekli dış desteğe bel bağlamak taşıma su ile değirmen döndürmeye çalışmaktır; bu noktada bin dereden su getirmek yerine kalıcı bir yol haritası çizmeliyiz.",
+    "pronunciationGuide": "[a-ÇIK ko-nuş-mak ge-re-kir-se · ye-REL ü-re-tim ka-pa-si-te-si güç-len-di-ril-me-den sü-rek-li dış des-te-ye bel ba:-la-mak ta-şı-MA su i-le de-yir-men dön-dür-me-ye ça-lış-MAK-tır · bu nok-ta-da bin de-re-DEN su ge-tir-mek ye-ri-ne ka-lı-CI bir yol ha-ri-ta-sı çiz-me-Lİ-yiz]",
+    "meaningUz": "Ochiq aytganda, mahalliy ishlab chiqarish salohiyati kuchaytirilmasdan doimiy tashqi ko‘makka tayanish tashib kelingan suv bilan tegirmon aylantirishga urinishdir; bu o‘rinda ming bahona izlash o‘rniga barqaror yo‘l xaritasini tuzishimiz lozim.",
+    "meaningRu": "Говоря откровенно, постоянно полагаться на внешнюю поддержку без укрепления собственных мощностей — значит пытаться крутить мельницу привозной водой; вместо тысячи отговорок нам нужна устойчивая дорожная карта.",
+    "roleplayPromptTr": "Bir üniversite panelinde moderatör size soruyor: «Yeni kurulan öğrenci girişimi aylardır sosyal medyada büyük vaatler veriyor ama henüz çalışan bir prototip çıkarmadı; eleştirilince de sorumluluğu sürekli dış koşullara yüklüyorlar. Bu durumu Türk atasözleri ve deyimleriyle ölçülü, yapıcı bir C1 diliyle nasıl değerlendirirsiniz?»",
+    "roleplayPromptUz": "Universitet panelida moderator sizdan so‘rayapti: «Yangi tashkil etilgan talabalar startapi oylardan beri ijtimoiy tarmoqlarda katta va’dalar beryapti, biroq hali ishlaydigan prototip chiqarmadi; tanqid qilinganda esa aybni doim tashqi sharoitlarga yuklayapti. Bu holatni turk maqollari va iboralari bilan vazmin, konstruktiv C1 tilida qanday baholaysiz?»",
+    "roleplayPromptRu": "На университетской панели модератор спрашивает вас: «Студенческий стартап месяцами раздаёт громкие обещания в соцсетях, но прототипа всё ещё нет, а в ответ на критику команда винит внешние обстоятельства. Как бы вы взвешенно оценили эту ситуацию на уровне C1 с помощью турецких пословиц и идиом?»",
+    "modelReplies": [
+      "Genç girişimcilerin heyecanını elbette takdir ediyorum; ancak hepimizin bildiği gibi lafla peynir gemisi yürümez. Eleştiriler karşısında bin dereden su getirmek yahut burnunun dikine gitmek yerine, «akıl akıldan üstündür» anlayışıyla deneyimli mentorların görüşlerine kulak verip somut bir prototip üretmeleri gerekir.",
+      "İlk aşamada zorlanmak doğaldır. Zira dikensiz gül olmaz. Ne var ki yalnızca tanıtım yaparak ayakta kalmaya çalışmak akıntıya kürek çekmekten farksızdır; ekip bugünün işini yarına bırakmadan, ayağını yorganına göre uzatarak küçük ama çalışan bir ürün ortaya koyarsa kısa sürede güven kazanacaktır."
+    ],
+    "tipsUz": [
+      "Maqolni keltirishdan oldin «hepimizin bildiği gibi», «atalarımızın dediği üzere» yoki «... anlayışıyla» kabi yumshoq kirish ishlatish akademik ohangni saqlaydi.",
+      "Iboralarni haddan tashqari zich yig‘mang: 2–3 daqiqalik chiqishda ikkita aniq maqol va bitta-ikkita obrazli ibora eng ta’sirli me’yor hisoblanadi."
+    ],
+    "tipsRu": [
+      "Вводите пословицы мягкими связками вроде «hepimizin bildiği gibi» или «... anlayışıyla», чтобы сохранить академическую интонацию.",
+      "Не перегружайте речь фразеологизмами: на 2–3-минутное выступление оптимальны одна-две точные пословицы и пара выразительных идиом."
+    ]
+  },
+  "reading": {
+    "title": "Anadolu Sözlü Kültüründe Atasözleri, Deyimler ve Anlam Katmanları",
+    "titleRu": "Пословицы, идиомы и смысловые пласты в анатолийской речевой культуре",
+    "passageTr": "Bir dilin yalnızca sözlük birimlerinden ve dil bilgisel kurallarından ibaret olmadığını en berrak biçimde gösteren alan, o dilin yüzyıllar boyunca damıttığı atasözleri ve deyimler dizgesidir. Türkçede bu sözlü kültür hazinesi üç belirgin katmana ayrılır: söyleyeni belirsiz olan, genel bir yaşam ilkesi yahut öğüt bildiren atasözleri; yazarı ya da konuşmacısı tarihî belgelerle bilinen özdeyişler; bir kural koymak yerine belirli bir durumu, ruh hâlini ya da tutumu çarpıcı bir imgeyle somutlaştıran deyimler. İleri düzey bir dil kullanıcısının, özellikle akademik tartışmalarda, kurumsal raporlarda ve nitelikli denemelerde bu üç katmanı hem anlam derinliği hem de söz dizimsel davranış bakımından ayırt edebilmesi büyük önem taşır. Zira her bir birim söylemde farklı bir ikna yükü üstlenir.\n\nAtasözlerinin en ayırt edici yapısal özelliği, sözcük dizilişlerinin ve seçilen kelimelerin donmuş biçimde korunmasıdır. «Sakla samanı, gelir zamanı», «Ak akçe kara gün içindir» veya «Komşu komşunun külüne muhtaçtır» örneklerinde görüldüğü üzere, bu kalıplardaki tek bir sözcüğü yakın anlamlısıyla değiştirmek bile ifadenin yerleşik otoritesini ve ses ritmini zedeler. Çoğu atasözü, zamandan bağımsız geçerliliği vurgulamak amacıyla geniş zamanla («Taşıma su ile değirmen dönmez», «Güneş balçıkla sıvanmaz», «İşleyen demir pas tutmaz», «Yalancının mumu yatsıya kadar yanar») yahut doğrudan deneyim aktaran emir kipiyle («Ayağını yorganına göre uzat», «Bugünün işini yarına bırakma») kurulur. Üstelik bu ifadeler sıklıkla iki anlam katmanı taşır: Yüzeydeki somut doğa ya da gündelik yaşam sahnesinin ardında, kurumsal yönetimden kişisel etiğe kadar uzanan evrensel bir ilke gizlidir. Söz gelimi «Lafla peynir gemisi yürümez» atasözü, yalnızca gündelik sohbetlerde değil, somut eylem planından yoksun projeleri eleştiren ekonomi yazılarında da sıkça başvurulan seçkin bir değerlendirme aracıdır; aynı şekilde «El elden üstündür» ve «Dost acı söyler» yargıları da mesleki olgunluğun veciz ölçütleri sayılır.\n\nDeyimler ise atasözlerinin aksine hüküm bildirmez; bir olayın yarattığı duygusal gerilimi ya da davranış biçimini konuşmanın akışına göre çekimlenerek betimler. Sözlükte mastar biçiminde kaydedilen «akıntıya kürek çekmek», «bin dereden su getirmek», «çizmeyi aşmak», «damarına basmak» veya «baltayı taşa vurmak» gibi kalıplar, cümle içinde özneye, zamana ve iyelik eklerine uyarlanarak büyük bir esneklik kazanır. Bazı deyimlerin gerçek derinliği ise ancak tarihî ve toplumsal arka planları bilindiğinde açığa çıkar. Osmanlı esnaf örgütlenmesi olan Ahilik geleneğinde, standartlara aykırı ürün üreten ayakkabıcının yaptığı pabuçların halkın görebileceği biçimde dükkân çatısına atılması, «pabucu dama atılmak» deyimine kaynaklık etmiştir; bugün bu ifade, bir kişinin ya da yöntemin yeni gelişmeler karşısında gözden düşmesini zarifçe anlatır. Benzer biçimde, aşırı telaşı «etekleri tutuşmak», sessiz ve ağır kederi «ağzını bıçak açmamak», «bağrına taş basmak» ve «içi kan ağlamak», sabrın tükenmesini ise «bıçak kemiğe dayanmak» imgeleriyle aktarmak anlatıma güçlü bir görsellik ve duygusal incelik kazandırır.\n\nÖte yandan üst düzey yazılı ve sözlü iletişimde atasözleri ile deyimlerin ölçüsüz yahut bağlamdan kopuk kullanılması, hedeflenen etkiyi zayıflatabilir ve metni yapay bir gösterişe sürükleyebilir; hâlbuki stratejik bir geçiş noktasında, söz gelimi bir tartışmanın tıkandığı anda «Söz gümüşse sükût altındır», «Sabreden derviş muradına ermiş» yahut «Akıl akıldan üstündür» diyerek ortak zemini hatırlatmak, konuşmacının kültürel yetkinliğini ve üslup hâkimiyetini doğrudan ortaya koyar. Kısacası Türkçenin atasözü ve deyim evrenine hâkim olmak, ezberlenmiş süslü kalıplar sergilemek değil, toplumsal hafızanın ince duyarlılıklarını doğru anda, doğru ölçüde ve doğru tonda harekete geçirebilme becerisidir.",
+    "question": {
+      "id": "q_tr_c1_25_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Matnning ikkinchi xatboshisiga ko‘ra, turk maqollarining (`atasözleri`) ikki asosiy strukturaviy-semantik xususiyati nimada namoyon bo‘ladi?",
+      "textRu": "В чём, согласно второму абзацу текста, проявляются две главные структурно-семантические особенности турецких пословиц (`atasözleri`)?",
+      "options": [
+        "Ular faqat tarixiy mualliflar tomonidan yoziladi va har bir suhbatda so‘zlarini erkin sinonimlar bilan almashtirish tavsiya etiladi",
+        "Ularning so‘z tarkibi va tartibi qotib qolgan (sinonim bilan ham almashtirib bo‘lmaydi) hamda ular sirtqi kundalik obraz ortida keng qamrovli umumiy tamoyilni tashiydi",
+        "Ular faqat o‘tgan zamonda tuslanadi va zamonaviy iqtisodiyot yoki boshqaruv matnlarida qo‘llanilishi uslubiy xato sanaladi",
+        "Ular hech qachon buyruq maylida uchramaydi va faqat yakka shaxsning hissiy holatini tasvirlaydi"
+      ],
+      "correctIndex": 1,
+      "explanation": "2-xatboshida maqollarning so‘z tarkibi qotib qolgani (hatto yaqin sinonim bilan almashtirish uning ritmi va nufuzini buzishi) hamda yuzaki hayotiy sahna ortida keng qamrovli umumiy tamoyil yashiringani ta’kidlangan.",
+      "explanationRu": "Во втором абзаце подчёркнуты две черты: застывший лексический состав (даже синонимическая замена разрушает формулу) и двуслойность смысла (за бытовым образом скрыт универсальный принцип).",
+      "explanations": [
+        "Muallifi ma’lum bo‘ladigani `özdeyiş`; maqolda so‘z almashtirish qolipni buzadi.",
+        "To‘g‘ri! Ham `donmuş biçim` (qotib qolgan tarkib), ham ikki ma’no qatlami 2-xatboshida ochiq tushuntirilgan.",
+        "Matnda aksincha «Lafla peynir gemisi yürümez» iqtisodiyot maqolalarida ham nufuzli vosita ekani aytilgan.",
+        "Maqollar buyruq maylida ham keladi («Ayağını yorganına göre uzat», «Bugünün işini yarına bırakma»)."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_c1_25_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Uchinchi xatboshida «pabucu dama atılmak» iborasi nima maqsadda misol qilib keltirilgan?",
+        "textRu": "С какой целью в третьем абзаце приведён пример идиомы «pabucu dama atılmak»?",
+        "options": [
+          "Ayrim iboralarning asl ma’no teranligi faqat ularning tarixiy va ijtimoiy kelib chiqishini (masalan, Usmonli Axilik an’anasini) bilganda to‘liq ochilishini ko‘rsatish uchun",
+          "Hunarmandchilikka oid barcha iboralar zamonaviy turk tilida eskirib iste’moldan chiqqanini isbotlash uchun",
+          "Iboralar hech qachon egalik va zamon qo‘shimchalarini qabul qilmasligini ko‘rsatish uchun",
+          "Faqat salbiy ma’noli iboralar maqolga aylana olishini asoslash uchun"
+        ],
+        "correctIndex": 0,
+        "explanation": "Matnda «Bazı deyimlerin gerçek derinliği ise ancak tarihî ve toplumsal arka planları bilindiğinde açığa çıkar» deya Axilik uyushmasi an’anasi va bugungi ko‘chma ma’nosi bog‘lab tushuntirilgan.",
+        "explanationRu": "В тексте прямо сказано, что подлинная глубина некоторых идиом раскрывается лишь при знании их историко-социального фона (традиция братства Ахи).",
+        "explanations": [
+          "To‘g‘ri! Tarixiy-ijtimoiy zamin (`Ahilik geleneği`) iboraning bugungi ma’nosini chuqur anglash kaliti sifatida keltirilgan.",
+          "Aksincha, matnda «bugün bu ifade ... zarifçe anlatır» deb faol qo‘llanishi ta’kidlangan.",
+          "Matnda iboralar ega, zamon va egalikka ko‘ra moslashuvchan tuslanishi aytilgan.",
+          "Matnda iboralarning maqolga aylanishi haqida bunday da’vo yo‘q."
+        ]
+      },
+      {
+        "id": "q_tr_c1_25_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "To‘rtinchi xatboshiga ko‘ra, yuqori darajali muloqotda maqol va iboralarni chinakam egallash nimani anglatadi?",
+        "textRu": "Что, согласно четвёртому абзацу, означает подлинное владение пословицами и идиомами в речи высокого уровня?",
+        "options": [
+          "Har bir xatboshida iloji boricha ko‘proq yodlangan bezakli iboralarni ketma-ket ishlatishni",
+          "Yodlangan chiroyli qoliplarni ko‘z-ko‘z qilishni emas, balki ijtimoiy xotiraning nozik ma’nolarini kerakli pallada va munosib ohangda me’yor bilan qo‘llay olishni",
+          "Rasmiy muhokamalarda maqol va iboralardan butunlay voz kechib, faqat terminlar bilan gapirishni",
+          "Faqat bitta maqolni barcha vaziyatlarga moslashtirib qo‘llashni"
+        ],
+        "correctIndex": 1,
+        "explanation": "Yakuniy xatboshida muallif o‘lchovsiz qo‘llash ta’sirni susaytirishini, haqiqiy mahorat esa «ezberlenmiş süslü kalıplar sergilemek değil, toplumsal hafızanın ince duyarlılıklarını doğru anda ve doğru tonda harekete geçirebilme becerisi» ekanini ta’kidlaydi.",
+        "explanationRu": "В заключительном абзаце автор подчёркивает, что подлинное мастерство — это не демонстрация заученных украшений, а умение активировать оттенки культурной памяти в нужный момент и в верном тоне.",
+        "explanations": [
+          "Matnda aksincha «ölçüsüz yahut bağlamdan kopuk kullanılması hedeflenen etkiyi zayıflatabilir» deb ogohlantirilgan.",
+          "To‘g‘ri! Yakuniy xulosa aynan vaqt, ohang va me’yor uyg‘unligiga qaratilgan.",
+          "Matn strategik nuqtada qo‘llangan maqol madaniy yetuklikni ko‘rsatishini ta’kidlaydi.",
+          "Matnda turli vaziyatlar uchun turli maqol va iboralar mos kelishi ko‘rsatilgan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_c1_25_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "hard",
+      "text": "Maqol, SOMBAHÇEMİ bog‘lovchisi (`hâlbuki`), nuqtali vergul va tuslangan iborani o‘z ichiga olgan C1 darajasidagi turkcha jumlani to‘g‘ri tartibda tuzing («Ma’lumki, quruq gap bilan pishloq kemasi yurmaydi; holbuki aniq bir reja tuzmasdan ming xil bahona keltirib, oqimga qarshi eshkak eshishda davom etyapmiz»):",
+      "textRu": "Составьте предложение уровня C1 с пословицей, союзом `hâlbuki`, точкой с запятой и спрягаемыми идиомами в верном порядке:",
+      "orderedTokens": [
+        "Bilindiği üzere",
+        "lafla peynir gemisi yürümez;",
+        "hâlbuki somut bir plan kurmadan",
+        "bin dereden su getirip",
+        "akıntıya kürek çekmeyi sürdürüyoruz"
+      ],
+      "acceptedAnswers": [
+        "Bilindiği üzere lafla peynir gemisi yürümez; hâlbuki somut bir plan kurmadan bin dereden su getirip akıntıya kürek çekmeyi sürdürüyoruz.",
+        "Bilindiği üzere lafla peynir gemisi yürümez; hâlbuki somut bir plan kurmadan bin dereden su getirip akıntıya kürek çekmeyi sürdürüyoruz"
+      ],
+      "explanation": "Gap kirish iborasi (`Bilindiği üzere`) + o‘zgarmas maqol va nuqtali vergul (`lafla peynir gemisi yürümez;`) + ziddiyat bog‘lovchisi (`hâlbuki`) + ravishdoshli ibora (`bin dereden su getirip`) + harakat nomi shaklida tuslangan ibora (`akıntıya kürek çekmeyi sürdürüyoruz`) tartibida tuziladi.",
+      "explanationRu": "Предложение строится по цепочке: вводный оборот (`Bilindiği üzere`) + неизменяемая пословица с точкой с запятой (`lafla peynir gemisi yürümez;`) + союз `hâlbuki` + деепричастная идиома (`bin dereden su getirip`) + финитная группа (`akıntıya kürek çekmeyi sürdürüyoruz`).",
+      "wrongFeedback": "Avval kirish iborasi («Bilindiği üzere») va nuqtali vergul bilan tugagan maqolni («lafla peynir gemisi yürümez;»), so‘ngra «hâlbuki» bilan boshlanuvchi ziddiyat qismini joylashtiring.",
+      "wrongFeedbackRu": "Начните с вводного оборота («Bilindiği üzere») и пословицы с точкой с запятой («lafla peynir gemisi yürümez;»), затем поставьте контрастную часть с «hâlbuki»."
+    },
+    "freePrompt": {
+      "id": "q_tr_c1_25_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 200,
+      "text": "«Zamonaviy ta’lim va kasbiy hayotda qadimiy turk maqollari hamda obrazli iboralari hanuz dolzarbmi?» mavzusida kamida 200 so‘zlik C1 darajadagi turkcha tahliliy esse yozing. Matningizda: 1) kamida uchta turk maqolini (`taşıma su ile değirmen dönmez`, `lafla peynir gemisi yürümez`, `işleyen demir pas tutmaz`, `akıl akıldan üstündür`, `söz gümüşse sükût altındır`, `ayağını yorganına göre uzat` dan tanlab) so‘z tarkibini o‘zgartirmasdan tabiiy kontekstda ishlating; 2) kamida uchta obrazli iborani (`akıntıya kürek çekmek`, `pabucu dama atılmak`, `çizmeyi aşmak`, `bin dereden su getirmek`, `baltayı taşa vurmak`, `altından kalkmak`) gapga mos ravishda tuslab qo‘llang; 3) TDK imlo qoidalariga (`hâlâ`, `hâlbuki`, `sükût`, nuqtali vergul) rioya qiling.",
+      "textRu": "Напишите аналитическое эссе уровня C1 на турецком языке объёмом не менее 200 слов на тему: «Сохраняют ли традиционные турецкие пословицы и идиомы актуальность в современном образовании и профессиональной среде?». Используйте: 1) не менее трёх пословиц в их неизменной форме (`taşıma su ile değirmen dönmez`, `lafla peynir gemisi yürümez`, `işleyen demir pas tutmaz`, `akıl akıldan üstündür`, `söz gümüşse sükût altındır`, `ayağını yorganına göre uzat`); 2) не менее трёх грамматически спрягаемых идиом (`akıntıya kürek çekmek`, `pabucu dama atılmak`, `çizmeyi aşmak`, `bin dereden su getirmek`, `baltayı taşa vurmak`, `altından kalkmak`); 3) соблюдайте нормы TDK (`hâlâ`, `hâlbuki`, `sükût`, точка с запятой).",
+      "contextSnippet": "Esse rejasi: 1) Zamonaviy dunyoda maqol-iboralarning o‘rni → 2) Kasbiy va akademik muhitda maqollarning amaliy kuchi → 3) Iboralarni me’yor va did bilan qo‘llash bo‘yicha xulosa.",
+      "sampleResponse": "Hızlı teknolojik dönüşümün her alanı yeniden biçimlendirdiği çağımızda, geleneksel atasözlerinin ve deyimlerin iş dünyasında ya da akademik çevrelerde pabucunun dama atıldığını öne süren görüşlere sıkça rastlanmaktadır. Oysaki kurumsal kültürün gündelik sorunlarına yakından bakıldığında, yüzyılların deneyimini damıtan bu söz varlığının hâlâ son derece canlı bir rehberlik sunduğu görülür. Zira değişen araçlar ne denli gelişmiş olursa olsun, insan davranışının temel dinamikleri ve ekip çalışmasının ilkeleri kolay kolay değişmez.\n\nÖrneğin kendi özgün uzmanlığını geliştirmeden yalnızca dış danışmanlık hizmetlerine bel bağlayan bir kurumun uzun vadede başarılı olması güçtür; bu yapısal zaafı «Taşıma su ile değirmen dönmez» atasözünden daha veciz anlatacak pek az bilimsel tanım vardır. Benzer biçimde, somut çıktılar üretmeksizin yalnızca görkemli hedefler sıralayan ekiplere «Lafla peynir gemisi yürümez» gerçeğini hatırlatmak, toplantıların rotasını hızla somut eylemlere çevirir. Zorlu bir projenin altından kalkmak isteyen liderlerin ise «Akıl akıldan üstündür» ilkesiyle ortak zekâya kulak vermesi şarttır; hâlbuki eleştiriler karşısında bin dereden su getirip kendi bildiğinde ısrar etmek, çoğu zaman akıntıya kürek çekmekten başka bir sonuç doğurmaz.\n\nKuşkusuz iletişimde dengeyi korumak da büyük önem taşır. Tartışmaların alevlendiği anlarda çizmeyi aşmadan önce durup «Söz gümüşse sükût altındır» ölçüsünü hatırlamak, istemeden baltayı taşa vurmayı önler. Kişisel gelişim açısından bakıldığında ise «İşleyen demir pas tutmaz» sözü, yaşam boyu öğrenmenin en yalın özetidir. Sonuç olarak, atasözleri ve deyimler geçmişe ait nostaljik süsler değil; yerinde ve ölçülü kullanıldığında modern profesyonel iletişime derinlik, ikna gücü ve kültürel zarafet kazandıran yaşayan araçlardır.",
+      "rubricCriteria": [
+        {
+          "id": "c1_25_w_c1",
+          "labelUz": "Kamida 200 ta turkcha so‘z va kirish–asosiy qism–xulosa mantiqiga ega tahliliy C1 uslubi",
+          "labelRu": "Минимум 200 турецких слов и связная аналитическая структура (введение — аргументация — вывод)"
+        },
+        {
+          "id": "c1_25_w_c2",
+          "labelUz": "Kamida uchta turk maqoli (`atasözü`) so‘z tarkibini o‘zgartirmasdan mazmunga mos kontekstda qo‘llangan",
+          "labelRu": "Не менее трёх пословиц употреблены в точном неизменном виде и уместном контексте"
+        },
+        {
+          "id": "c1_25_w_c3",
+          "labelUz": "Kamida uchta obrazli ibora (`deyim`) shaxs, egalik yoki zamonda grammatik xatosiz tuslab ishlatilgan",
+          "labelRu": "Не менее трёх идиом грамматически корректно согласованы в контексте"
+        },
+        {
+          "id": "c1_25_w_c4",
+          "labelUz": "TDK imlo mezonlari (`hâlâ`, `hâlbuki`, `oysaki`, `sükût`, nuqtali vergul) bexato qo‘llangan",
+          "labelRu": "Безупречно соблюдены нормы орфографии TDK (`hâlâ`, `hâlbuki`, `oysaki`, `sükût`, точка с запятой)"
+        }
+      ],
+      "explanation": "Namunaviy esse 225 dan ortiq so‘zdan iborat bo‘lib, beshta maqol (`Taşıma su ile değirmen dönmez`, `Lafla peynir gemisi yürümez`, `Akıl akıldan üstündür`, `Söz gümüşse sükût altındır`, `İşleyen demir pas tutmaz`) va oltita tuslangan iborani (`pabucunun dama atıldığı`, `altından kalkmak`, `bin dereden su getirip`, `akıntıya kürek çekmekten`, `çizmeyi aşmadan`, `baltayı taşa vurmayı`) TDK mezonlari bilan uyg‘unlashtirgan.",
+      "explanationRu": "Образец эссе объёмом более 225 слов органично объединяет пять неизменяемых пословиц и шесть спрягаемых идиом с безупречной орфографией TDK."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_c1_25_trap",
+      "skillDomain": "vocab",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "Quyidagi jumlada o‘zbekcha frazeologik kalka va maqol tarkibini buzish oqibatida uchta jiddiy xato («çizgiden aşarak», «kavun düşürdü», «suya düşen samana sarılır») yuzaga kelgan. Barcha xatolari asl turkcha ibora va maqol bilan to‘g‘ri tuzatilgan variantni tanlang:",
+      "textRu": "В предложении допущены три грубые ошибки из-за узбекских калек и искажения пословицы («çizgiden aşarak», «kavun düşürdü», «suya düşen samana sarılır»). Выберите вариант с подлинной турецкой фразеологией:",
+      "sentenceWithError": "Konuşmacı çizgiden aşarak toplantıda kavun düşürdü; çaresiz kalınca da «suya düşen samana sarılır» diyerek zayıf bir bahane buldu.",
+      "options": [
+        "Konuşmacı çizmeyi aşarak toplantıda baltayı taşa vurdu; çaresiz kalınca da «denize düşen yılana sarılır» diyerek zayıf bir bahane buldu.",
+        "Konuşmacı çizgiden aşarak toplantıda baltayı taşa vurdu; çaresiz kalınca da «suya düşen yılana sarılır» diyerek zayıf bir bahane buldu.",
+        "Konuşmacı çizmeyi aşarak toplantıda kavun düşürdü; çaresiz kalınca da «denize düşen yılana sarılır» diyerek zayıf bir bahane buldu.",
+        "Konuşmacı çizmeyi aşarak toplantıda baltayı taşa vurdu; çaresiz kalınca da «denize düşen samana sarılır» diyerek zayıf bir bahane buldu."
+      ],
+      "correctIndex": 0,
+      "explanation": "1) Haddidan oshmoq = `çizmeyi aşmak` (`çizgiden aşmak` emas); 2) qovun tushirmoq / noo‘rin gapirib qo‘ymoq = `baltayı taşa vurmak` (`kavun düşürmek` emas); 3) turkcha qoliplashgan maqol — `denize düşen yılana sarılır` (so‘zlarni `suya` yoki `samana` deb almashtirib bo‘lmaydi!).",
+      "explanationRu": "1) Переходить границы = `çizmeyi aşmak`; 2) допустить неловкую оплошность = `baltayı taşa vurmak`; 3) неизменяемая турецкая пословица — `denize düşen yılana sarılır`.",
+      "explanations": [
+        "To‘g‘ri! Uchala frazeologik birlik ham turk tilining asl qolipiga 100% mos.",
+        "`çizgiden aşarak` va `suya düşen` qoliplarni buzgan.",
+        "`kavun düşürdü` — o‘zbekcha «qovun tushirmoq» ning noto‘g‘ri kalkasi.",
+        "Maqolda `yılana` so‘zini `samana` bilan almashtirish `kalıplaşma` qoidasini buzadi."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_c1_25_001",
+      "lemma": "atasözü",
+      "pos": "isim",
+      "uz": "maqol, xalq hikmati",
+      "ru": "пословица",
+      "exampleTr": "Her atasözü yüzyıllar boyu süzülen toplumsal deneyimi tek bir özlü yargıda yoğunlaştırır.",
+      "exampleUz": "Har bir maqol asrlar davomida sayqallangan ijtimoiy tajribani bitta lo‘nda hukmda jamlaydi.",
+      "exampleRu": "Каждая пословица концентрирует вековой общественный опыт в одном лаконичном суждении.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_002",
+      "lemma": "deyim",
+      "pos": "isim",
+      "uz": "ibora, frazeologizm",
+      "ru": "фразеологизм, идиома",
+      "exampleTr": "Yerinde kullanılan bir deyim soyut bir duyguyu somut bir görsel sahneye dönüştürür.",
+      "exampleUz": "O‘rnida qo‘llangan ibora mavhum tuyg‘uni jonli tasviriy manzaraga aylantiradi.",
+      "exampleRu": "Уместно употреблённая идиома превращает отвлечённое чувство в живую зримую картину.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_003",
+      "lemma": "özdeyiş",
+      "pos": "isim",
+      "uz": "aforizm, hikmatli so‘z",
+      "ru": "афоризм, крылатое изречение",
+      "exampleTr": "Atasözü anonim bir halk ürünüdür; oysa özdeyiş belirli bir düşünürün ya da yazarın imzasını taşır.",
+      "exampleUz": "Maqol xalq ijodi mahsulidir, aforizm esa muayyan mutafakkir yoki yozuvchi nomi bilan bog‘liq bo‘ladi.",
+      "exampleRu": "Пословица является анонимным народным творением, тогда как афоризм принадлежит конкретному мыслителю или писателю.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_004",
+      "lemma": "sakla samanı, gelir zamanı",
+      "pos": "ifade",
+      "uz": "somonni asra, bir kun kerak bo‘ladi (hech narsani isrof qilma)",
+      "ru": "береги солому — придёт её время (всё в хозяйстве пригодится)",
+      "exampleTr": "Arşiv sorumlusu eski belgeleri atmayı reddederek «sakla samanı, gelir zamanı» atasözünü hatırlattı.",
+      "exampleUz": "Arxiv mas’uli eski hujjatlarni tashlab yuborishga rozi bo‘lmay, «somonni asra, bir kun kerak bo‘ladi» maqolini eslatdi.",
+      "exampleRu": "Сотрудник архива отказался выбрасывать старые документы, напомнив пословицу о том, что всему приходит своё время.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_005",
+      "lemma": "acele işe şeytan karışır",
+      "pos": "ifade",
+      "uz": "shoshilgan ishga shayton aralashadi (shoshqaloqlik xatoga yetaklaydi)",
+      "ru": "поспешишь — людей насмешишь (в спешное дело вмешивается чёрт)",
+      "exampleTr": "Son kontrolü yapmadan sözleşmeyi imzalamayalım çünkü acele işe şeytan karışır.",
+      "exampleUz": "Oxirgi tekshiruvsiz shartnomaga imzo chekmaylik, zero shoshilgan ishga shayton aralashadi.",
+      "exampleRu": "Не будем подписывать договор без финальной проверки, ведь в спешное дело всегда вмешивается ошибка.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_006",
+      "lemma": "ağaç yaşken eğilir",
+      "pos": "ifade",
+      "uz": "daraxt yoshligida egiladi (tarbiya bolalikdan beriladi)",
+      "ru": "дерево гнётся, пока молодо (воспитывать нужно с детства)",
+      "exampleTr": "Eğitimciler okuma alışkanlığının ilkokul çağında kazandırılması gerektiğini ağaç yaşken eğilir diyerek vurguluyor.",
+      "exampleUz": "Pedagoglar kitobxonlik odatini boshlang‘ich sinfdan singdirish kerakligini «daraxt yoshligida egiladi» deya ta’kidlaydilar.",
+      "exampleRu": "Педагоги подчёркивают необходимость прививать привычку к чтению в начальной школе пословицей «дерево гнётся, пока молодо».",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_007",
+      "lemma": "ak akçe kara gün içindir",
+      "pos": "ifade",
+      "uz": "oq tanga qora kun uchundir (jamg‘arma og‘ir kunda asqotadi)",
+      "ru": "белая монета — на чёрный день",
+      "exampleTr": "Belirsiz dönemlere karşı kenara kaynak ayıran aileler ak akçe kara gün içindir ilkesiyle hareket eder.",
+      "exampleUz": "Noaniq davrlarga tayyorgarlik sifatida jamg‘arma yig‘adigan oilalar «oq tanga qora kun uchundir» tamoyili bilan ish tutadi.",
+      "exampleRu": "Семьи, откладывающие сбережения на случай нестабильности, следуют правилу «белая монета — на чёрный день».",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_008",
+      "lemma": "akıl akıldan üstündür",
+      "pos": "ifade",
+      "uz": "aql aqldan ustundir (maslahat bilan ish tutish afzal)",
+      "ru": "ум ума выше (одна голова хорошо, а две лучше)",
+      "exampleTr": "Projeyi son hâline getirmeden ekibin görüşünü alalım zira akıl akıldan üstündür.",
+      "exampleUz": "Loyihani yakunlashdan oldin jamoa fikrini olaylik, chunki aql aqldan ustundir.",
+      "exampleRu": "Перед финализацией проекта спросим мнение команды, ведь одна голова хорошо, а две лучше.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_009",
+      "lemma": "aslan yattığı yerden belli olur",
+      "pos": "ifade",
+      "uz": "arslon yotgan joyidan bilinadi (inson tartibi va muhitidan taniladi)",
+      "ru": "льва узнают по его логову (о человеке судят по порядку вокруг него)",
+      "exampleTr": "Atölyenin düzenini ve temizliğini gören ustabaşı aslan yattığı yerden belli olur diyerek ekibi kutladı.",
+      "exampleUz": "Ustaxonaning tartibi va ozodaligini ko‘rgan bosh usta «arslon yotgan joyidan bilinadi» deb jamoani olqishladi.",
+      "exampleRu": "Увидев порядок и чистоту в мастерской, старший мастер похвалил команду пословицей «льва узнают по его логову».",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_010",
+      "lemma": "ayağını yorganına göre uzat",
+      "pos": "ifade",
+      "uz": "ko‘rpangga qarab oyoq uzat (daromadga yarasha xarajat qil)",
+      "ru": "по одёжке протягивай ножки",
+      "exampleTr": "Ekonomistler yüksek borçlanma riskine karşı hem bireylere hem kurumlara ayağını yorganına göre uzat uyarısını yapıyor.",
+      "exampleUz": "Iqtisodchilar ortiqcha qarz xavfiga qarshi ham shaxslarni, ham muassasalarni «ko‘rpangga qarab oyoq uzat» deya ogohlantirmoqda.",
+      "exampleRu": "Экономисты предостерегают и граждан, и компании от чрезмерных долгов пословицей «по одёжке протягивай ножки».",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_011",
+      "lemma": "bakarsan bağ, bakmazsan dağ olur",
+      "pos": "ifade",
+      "uz": "qarasang bog‘, qaramasang tog‘ bo‘ladi (parvarish va e’tibor samarasi)",
+      "ru": "ухаживаешь — будет сад, забросишь — зарастёт бурьяном",
+      "exampleTr": "Yabancı dil bilgisi de düzenli pratik ister; «bakarsan bağ, bakmazsan dağ olur» sözü bu gerçeği özetler.",
+      "exampleUz": "Xorijiy til bilimi ham muntazam mashq talab qiladi; «qarasang bog‘, qaramasang tog‘ bo‘ladi» maqoli bu haqiqatni lo‘nda ifodalaydi.",
+      "exampleRu": "Знание иностранного языка тоже требует регулярной практики: ухаживаешь — будет сад, забросишь — одичает.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_012",
+      "lemma": "bir elin nesi var, iki elin sesi var",
+      "pos": "ifade",
+      "uz": "bir qo‘ldan nima chiqadi, ikki qo‘ldan sado chiqadi (hamjihatlik kuchi)",
+      "ru": "одна рука бессильна, две руки громко хлопают (сила в единстве)",
+      "exampleTr": "Farklı üniversitelerin ortak proje yürütmesi «bir elin nesi var, iki elin sesi var» anlayışının çağdaş bir örneğidir.",
+      "exampleUz": "Turli universitetlarning qo‘shma loyiha yuritishi «bir qo‘ldan nima chiqadi, ikki qo‘ldan sado chiqadi» hikmatining zamonaviy namunasidir.",
+      "exampleRu": "Совместный проект разных университетов — современный пример пословицы о силе объединения усилий.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_013",
+      "lemma": "bugünün işini yarına bırakma",
+      "pos": "ifade",
+      "uz": "bugungi ishni ertaga qo‘yma",
+      "ru": "не откладывай на завтра то, что можно сделать сегодня",
+      "exampleTr": "Zaman yönetiminde erteleme alışkanlığını yenmenin ilk adımı bugünün işini yarına bırakma kuralını benimsemektir.",
+      "exampleUz": "Vaqtni boshqarishda kechiktirish odatini yengishning ilk qadami «bugungi ishni ertaga qo‘yma» qoidasini o‘zlashtirishdir.",
+      "exampleRu": "Первый шаг к преодолению прокрастинации в тайм-менеджменте — усвоить правило не откладывать сегодняшнее дело на завтра.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_014",
+      "lemma": "denize düşen yılana sarılır",
+      "pos": "ifade",
+      "uz": "dengizga cho‘kkan ilonga yopishadi (noiloj qolgan har choraga osiladi)",
+      "ru": "утопающий хватается за соломинку (букв. упавший в море обнимает змею)",
+      "exampleTr": "Kriz anında ağır şartlı anlaşmayı kabul eden işletme için denize düşen yılana sarılır benzetmesi yapıldı.",
+      "exampleUz": "Inqiroz paytida og‘ir shartli bitimga rozi bo‘lgan korxona haqida «dengizga cho‘kkan ilonga yopishadi» deya o‘xshatish qilindi.",
+      "exampleRu": "О предприятии, принявшем в кризис кабальные условия, сказали: «Утопающий хватается и за змею».",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_015",
+      "lemma": "dikensiz gül olmaz",
+      "pos": "ifade",
+      "uz": "tikansiz gul bo‘lmaydi (har go‘zal narsaning mashaqqati bor)",
+      "ru": "нет розы без шипов",
+      "exampleTr": "Her yeni fırsat beraberinde belirli sorumluluklar getirir çünkü dikensiz gül olmaz.",
+      "exampleUz": "Har bir yangi imkoniyat o‘zi bilan muayyan mas’uliyatlarni ham olib keladi, zero tikansiz gul bo‘lmaydi.",
+      "exampleRu": "Каждая новая возможность приносит с собой определённые трудности, ведь не бывает розы без шипов.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_016",
+      "lemma": "dost acı söyler",
+      "pos": "ifade",
+      "uz": "do‘st achitib gapiradi (chin do‘st haqiqatni yashirmaydi)",
+      "ru": "друг говорит горькую правду",
+      "exampleTr": "Taslağındaki zayıf noktaları açıkça belirtmem seni üzmesin; unutma ki dost acı söyler.",
+      "exampleUz": "Qoralamangdagi zaif jihatlarni ochiq aytganim seni ranjitmasin; unutma, do‘st achitib gapiradi.",
+      "exampleRu": "Пусть тебя не обижает, что я прямо указал на слабые места в черновике; помни, что друг говорит горькую правду.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_017",
+      "lemma": "el elden üstündür",
+      "pos": "ifade",
+      "uz": "qo‘l qo‘ldan ustundir (har ustadan zo‘rroq usta bor)",
+      "ru": "на всякого мастера найдётся мастер получше",
+      "exampleTr": "Alanında ne kadar ilerlersen ilerle öğrenmeyi bırakma zira el elden üstündür.",
+      "exampleUz": "Sohangda qanchalik ilgarilama, o‘rganishdan to‘xtama, chunki qo‘l qo‘ldan ustundir.",
+      "exampleRu": "Как бы далеко ты ни продвинулся в своей области, не переставай учиться, ведь всегда найдётся мастер сильнее.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_018",
+      "lemma": "emeksiz yemek olmaz",
+      "pos": "ifade",
+      "uz": "mehnatsiz ovqat bo‘lmaydi (mashaqqatsiz natija yo‘q)",
+      "ru": "без труда не вытащишь и рыбку из пруда (букв. без труда нет еды)",
+      "exampleTr": "Yüksek bir dil yeterliliğine ulaşmak sabırlı bir disiplin gerektirir; emeksiz yemek olmaz.",
+      "exampleUz": "Yuqori til malakasiga erishish sabrli intizomni talab etadi; mehnatsiz natija bo‘lmaydi.",
+      "exampleRu": "Достижение высокого уровня владения языком требует терпеливой дисциплины: без труда нет плодов.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_019",
+      "lemma": "güneş balçıkla sıvanmaz",
+      "pos": "ifade",
+      "uz": "quyoshni loy bilan suvab bo‘lmaydi (haqiqatni yashirib bo‘lmaydi)",
+      "ru": "солнце глиной не замажешь (правду не скроешь)",
+      "exampleTr": "Bağımsız veriler tüm çıplaklığıyla ortadayken gerçeği gizlemek imkânsızdır çünkü güneş balçıkla sıvanmaz.",
+      "exampleUz": "Mustaqil ma’lumotlar ochiq-oydin turganda haqiqatni yashirish imkonsiz, zero quyoshni loy bilan suvab bo‘lmaydi.",
+      "exampleRu": "Когда независимые данные очевидны, скрыть правду невозможно, ведь солнце глиной не замажешь.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_020",
+      "lemma": "gülü seven dikenine katlanır",
+      "pos": "ifade",
+      "uz": "gulni sevgan tikaniga chidaydi",
+      "ru": "любишь кататься — люби и саночки возить (любишь розу — терпи шипы)",
+      "exampleTr": "Akademik araştırma uzun ve yorucu geceler gerektiriyor ancak gülü seven dikenine katlanır.",
+      "exampleUz": "Akademik tadqiqot uzun va mashaqqatli tunlarni talab qiladi, biroq gulni sevgan tikaniga chidaydi.",
+      "exampleRu": "Академическое исследование требует долгих и утомительных ночей, но кто любит розу, тот терпит и её шипы.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_021",
+      "lemma": "her işte bir hayır vardır",
+      "pos": "ifade",
+      "uz": "har ishda bir xayr bor",
+      "ru": "всё, что ни делается, — к лучшему",
+      "exampleTr": "İlk başvurusunun reddedilmesi onu çok daha uygun bir bursa yönlendirdi; gerçekten de her işte bir hayır vardır.",
+      "exampleUz": "Ilk arizasi rad etilishi uni ancha mosroq stipendiyaga yo‘naltirdi; chindan ham har ishda bir xayr bor.",
+      "exampleRu": "Отказ по первой заявке привёл его к гораздо более подходящей стипендии — поистине, всё к лучшему.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_022",
+      "lemma": "işleyen demir pas tutmaz",
+      "pos": "ifade",
+      "uz": "ishlagan temir zang bosmaydi (doimiy mashg‘ulot insonni charxlaydi)",
+      "ru": "рабочее железо не ржавеет",
+      "exampleTr": "Emekli olduktan sonra da çeviri yapmayı sürdüren profesör işleyen demir pas tutmaz diyerek gülümsedi.",
+      "exampleUz": "Nafaqaga chiqqandan keyin ham tarjima qilishda davom etayotgan professor «ishlagan temir zang bosmaydi» deb tabassum qildi.",
+      "exampleRu": "Профессор, продолжавший заниматься переводами и на пенсии, улыбнулся и сказал: «Рабочее железо не ржавеет».",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_023",
+      "lemma": "komşu komşunun külüne muhtaçtır",
+      "pos": "ifade",
+      "uz": "qo‘shni qo‘shnining kuliga ham muhtojdir",
+      "ru": "сосед нуждается даже в золе соседа (люди нужны друг другу)",
+      "exampleTr": "Anadolu kültüründe dayanışma ruhunu en iyi anlatan sözlerden biri komşu komşunun külüne muhtaçtır atasözüdür.",
+      "exampleUz": "Anadolu madaniyatida hamjihatlik ruhini eng yaxshi ifodalovchi hikmatlardan biri «qo‘shni qo‘shnining kuliga muhtojdir» maqolidir.",
+      "exampleRu": "Дух взаимовыручки в анатолийской культуре лучше всего передаёт пословица «сосед нуждается даже в золе соседа».",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_024",
+      "lemma": "lafla peynir gemisi yürümez",
+      "pos": "ifade",
+      "uz": "quruq gap bilan pishloq kemasi yurmaydi (quruq va’da bilan ish bitmaydi)",
+      "ru": "одними словами сырный корабль не поплывёт (словами делу не поможешь)",
+      "exampleTr": "Toplantıda somut bir eylem takvimi belirleyelim çünkü lafla peynir gemisi yürümez.",
+      "exampleUz": "Yig‘ilishda aniq harakat jadvalini belgilaylik, chunki quruq gap bilan ish bitmaydi.",
+      "exampleRu": "Давайте утвердим на совещании конкретный график действий, ведь одними словами дела не сдвинешь.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_025",
+      "lemma": "ne ekersen onu biçersin",
+      "pos": "ifade",
+      "uz": "nima eksang shuni o‘rasan",
+      "ru": "что посеешь, то и пожнёшь",
+      "exampleTr": "Eğitime yapılan uzun vadeli yatırımlar gelecek kuşaklarda karşılığını bulur; ne ekersen onu biçersin.",
+      "exampleUz": "Ta’limga kiritilgan uzoq muddatli sarmoyalar kelgusi avlodlarda samarasini beradi; nima eksang shuni o‘rasan.",
+      "exampleRu": "Долгосрочные вложения в образование окупаются в будущих поколениях: что посеешь, то и пожнёшь.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_026",
+      "lemma": "sabreden derviş muradına ermiş",
+      "pos": "ifade",
+      "uz": "sabr qilgan darvish murodiga yetgan (sabr tagi sariq oltin)",
+      "ru": "терпеливый дервиш достиг своей цели (терпение и труд всё перетрут)",
+      "exampleTr": "Yıllarca süren arşiv araştırması sonunda kayıp el yazmasını bulunca sabreden derviş muradına ermiş dedi.",
+      "exampleUz": "Yillar davom etgan arxiv izlanishi yakunida yo‘qolgan qo‘lyozmani topgach, «sabr qilgan darvish murodiga yetgan» dedi.",
+      "exampleRu": "Отыскав потерянную рукопись после многолетней работы в архивах, он произнёс: «Терпеливый дервиш достиг цели».",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_027",
+      "lemma": "söz gümüşse sükût altındır",
+      "pos": "ifade",
+      "uz": "so‘z kumush bo‘lsa, sukut oltindir",
+      "ru": "слово — серебро, молчание — золото",
+      "exampleTr": "Öfkeyle verilen tepkiler kırıcı sonuçlar doğurur; bazı anlarda söz gümüşse sükût altındır.",
+      "exampleUz": "G‘azab bilan berilgan javoblar dilni og‘rituvchi oqibatlar keltirib chiqaradi; ayrim damlarda so‘z kumush bo‘lsa, sukut oltindir.",
+      "exampleRu": "Ответы в гневе приводят к болезненным последствиям; порой слово — серебро, а молчание — золото.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_028",
+      "lemma": "taşıma su ile değirmen dönmez",
+      "pos": "ifade",
+      "uz": "tashib kelingan suv bilan tegirmon aylanmaydi (doimiy ish uchun ichki manba kerak)",
+      "ru": "на приносной воде мельница не крутится (чужими силами дело не построишь)",
+      "exampleTr": "Kurum kendi uzmanlarını yetiştirmeli yoksa taşıma su ile değirmen dönmez.",
+      "exampleUz": "Muassasa o‘z mutaxassislarini tayyorlashi kerak, aks holda tashib kelingan suv bilan tegirmon aylanmaydi.",
+      "exampleRu": "Организации нужно растить собственных специалистов, иначе на приносной воде мельница не завертится.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_029",
+      "lemma": "tatlı dil yılanı deliğinden çıkarır",
+      "pos": "ifade",
+      "uz": "shirin so‘z ilonni inidan chiqaradi",
+      "ru": "ласковое слово и змею из норы выманит",
+      "exampleTr": "En zorlu müzakerelerde bile nezaketi korumak gerekir çünkü tatlı dil yılanı deliğinden çıkarır.",
+      "exampleUz": "Eng murakkab muzokaralarda ham xushmuomalalikni saqlash zarur, zero shirin so‘z ilonni inidan chiqaradi.",
+      "exampleRu": "Даже в самых сложных переговорах важно сохранять вежливость, ведь ласковое слово и змею из норы выманит.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_030",
+      "lemma": "üzüm üzüme baka baka kararır",
+      "pos": "ifade",
+      "uz": "uzum uzumga qarab qorayadi (muhit insonga ta’sir qiladi)",
+      "ru": "виноград чернеет, глядя на виноград (с кем поведёшься, от того и наберёшься)",
+      "exampleTr": "Aynı ofiste çalışanların zamanla benzer konuşma alışkanlıkları edinmesi üzüm üzüme baka baka kararır sözünü doğruluyor.",
+      "exampleUz": "Bir idorada ishlaydiganlarning vaqt o‘tishi bilan o‘xshash nutq odatlarini o‘zlashtirishi «uzum uzumga qarab qorayadi» maqolini tasdiqlaydi.",
+      "exampleRu": "То, что коллеги в одном офисе со временем перенимают схожие речевые привычки, подтверждает пословицу «с кем поведёшься, от того и наберёшься».",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_031",
+      "lemma": "yalancının mumu yatsıya kadar yanar",
+      "pos": "ifade",
+      "uz": "yolg‘onchining shami xuftongacha yonadi (yolg‘on tez fosh bo‘ladi)",
+      "ru": "свеча лжеца горит лишь до вечерней молитвы (ложь скоро вскроется)",
+      "exampleTr": "Çarpıtılmış verilerle kurulan rapor ilk denetimde çöktü; nitekim yalancının mumu yatsıya kadar yanar.",
+      "exampleUz": "Buzib ko‘rsatilgan ma’lumotlarga tayangan hisobot ilk tekshiruvdayoq fosh bo‘ldi; darhaqiqat, yolg‘onchining shami xuftongacha yonadi.",
+      "exampleRu": "Отчёт на искажённых данных рассыпался при первой же проверке — недаром говорят, что свеча лжеца горит недолго.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_032",
+      "lemma": "ağzını bıçak açmamak",
+      "pos": "deyim",
+      "uz": "og‘zidan biror so‘z chiqmaslik, qattiq xafa bo‘lib sukut saqlamoq",
+      "ru": "слов не вытянуть, замкнуться в тяжёлом молчании",
+      "exampleTr": "Sınav sonucunu öğrendiğinden beri üzüntüden ağzını bıçak açmıyor.",
+      "exampleUz": "Imtihon natijasini bilganidan beri xafagarchilikdan og‘zidan biror so‘z chiqmayapti.",
+      "exampleRu": "С тех пор как он узнал результат экзамена, от огорчения из него и слова не вытянуть.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_033",
+      "lemma": "akıntıya kürek çekmek",
+      "pos": "deyim",
+      "uz": "oqimga qarshi eshkak eshmoq, besamar urinmoq",
+      "ru": "грести против течения, тратить силы впустую",
+      "exampleTr": "Dijital dönüşüme ayak uydurmadan eski yöntemlerde ısrar etmek artık akıntıya kürek çekmekten farksız.",
+      "exampleUz": "Raqamli o‘zgarishga moslashmay eski usullarda qattiq turib olish endi oqimga qarshi eshkak eshishdan farqsiz.",
+      "exampleRu": "Упорствовать в старых методах, игнорируя цифровую трансформацию, теперь всё равно что грести против течения.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_034",
+      "lemma": "altından kalkmak",
+      "pos": "deyim",
+      "uz": "og‘ir vazifaning uddasidan chiqmoq",
+      "ru": "справиться с тяжёлой задачей, вытянуть на себе",
+      "exampleTr": "Deneyimli ekibimiz kısa sürede teslim edilmesi gereken bu kapsamlı projenin de altından kalktı.",
+      "exampleUz": "Tajribali jamoamiz qisqa muddatda topshirilishi kerak bo‘lgan bu keng ko‘lamli loyihaning ham uddasidan chiqdi.",
+      "exampleRu": "Наша опытная команда справилась и с этим масштабным проектом, требовавшим сдачи в сжатые сроки.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_035",
+      "lemma": "ateş püskürmek",
+      "pos": "deyim",
+      "uz": "g‘azabdan o‘t sochmoq, qattiq darg‘azab bo‘lmoq",
+      "ru": "метать громы и молнии, кипеть от ярости",
+      "exampleTr": "Sözleşmedeki gizli değişikliği fark eden genel müdür toplantı boyunca âdeta ateş püskürdü.",
+      "exampleUz": "Shartnomadagi yashirin o‘zgarishni payqagan bosh direktor majlis davomida g‘azabdan o‘t sochdi.",
+      "exampleRu": "Заметив скрытую правку в договоре, генеральный директор всё совещание буквально метал громы и молнии.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_036",
+      "lemma": "ayak diremek",
+      "pos": "deyim",
+      "uz": "oyoq tirab turib olmoq, o‘jarlik bilan rad etmoq",
+      "ru": "упираться, упрямо стоять на своём",
+      "exampleTr": "Ortak çözüm önerisine rağmen eski fiyat listesinde ayak diremesi görüşmeleri uzattı.",
+      "exampleUz": "Umumiy yechim taklifiga qaramay, eski narxlar jadvalida oyoq tirab turib olishi muzokaralarni cho‘zib yubordi.",
+      "exampleRu": "Несмотря на компромиссное предложение, его упрямое нежелание отказаться от старого прайс-листа затянуло переговоры.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_037",
+      "lemma": "bağrına taş basmak",
+      "pos": "deyim",
+      "uz": "bag‘riga tosh bosmoq, og‘ir dardga bardosh bermoq",
+      "ru": "сдержать боль в сердце, стиснуть зубы и перетерпеть горе",
+      "exampleTr": "Kızını uzak bir ülkedeki üniversiteye uğurlarken bağrına taş basıp gözyaşlarını gizledi.",
+      "exampleUz": "Qizini uzoq mamlakatdagi universitetga kuzatar ekan, bag‘riga tosh bosib ko‘z yoshlarini yashirdi.",
+      "exampleRu": "Провожая дочь в университет в далёкую страну, она сдержала боль в груди и скрыла слёзы.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_038",
+      "lemma": "baltayı taşa vurmak",
+      "pos": "deyim",
+      "uz": "o‘ylamay noo‘rin gapirib qo‘ymoq, qovun tushirmoq",
+      "ru": "попасть впросак, сморозить неловкость",
+      "exampleTr": "Yönetmenin yanında filmin sonunu eleştirerek farkında olmadan baltayı taşa vurdu.",
+      "exampleUz": "Rejissyorning yonida film yakunini tanqid qilib, bilmay qovun tushirib qo‘ydi.",
+      "exampleRu": "Раскритиковав финал фильма в присутствии самого режиссёра, он сам того не ведая попал впросак.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_039",
+      "lemma": "bıçak kemiğe dayanmak",
+      "pos": "deyim",
+      "uz": "pichoq suyakka yetmoq, chidam chegaradan oshmoq",
+      "ru": "терпение лопнуло, дойти до предела",
+      "exampleTr": "Aylardır çözülmeyen gürültü sorunu yüzünden mahalle sakinleri için artık bıçak kemiğe dayandı.",
+      "exampleUz": "Oylardan beri hal etilmayotgan shovqin muammosi tufayli mahalla aholisining pichog‘i suyakka yetdi.",
+      "exampleRu": "Из-за проблемы с шумом, не решавшейся месяцами, терпение жителей квартала наконец лопнуло.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_040",
+      "lemma": "bin dereden su getirmek",
+      "pos": "deyim",
+      "uz": "ming xil bahona topmoq, gapni uzoqdan aylantirmoq",
+      "ru": "приводить тысячу отговорок, ходить вокруг да около",
+      "exampleTr": "Gecikmenin gerçek sebebini söylemek yerine bin dereden su getirerek konuyu dağıttı.",
+      "exampleUz": "Kechikishning asl sababini aytish o‘rniga ming xil bahona topib, mavzuni chalg‘itdi.",
+      "exampleRu": "Вместо того чтобы назвать истинную причину задержки, он напридумывал тысячу отговорок и увёл разговор в сторону.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_041",
+      "lemma": "burnunun dikine gitmek",
+      "pos": "deyim",
+      "uz": "o‘z bilganidan qolmaslik, maslahatga quloq solmaslik",
+      "ru": "гнуть свою линию, упрямо делать по-своему",
+      "exampleTr": "Uzmanların tüm uyarılarını kulak ardı edip burnunun dikine gitmesi şirkete pahalıya mal oldu.",
+      "exampleUz": "Mutaxassislarning barcha ogohlantirishlarini inobatga olmay o‘z bilganidan qolmasligi kompaniyaga qimmatga tushdi.",
+      "exampleRu": "Упрямое нежелание прислушаться к предупреждениям экспертов дорого обошлось компании.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_042",
+      "lemma": "canına tak etmek",
+      "pos": "deyim",
+      "uz": "jonidan to‘ymoq, sabr kosasi to‘lmoq",
+      "ru": "допечь до предела, переполнить чашу терпения",
+      "exampleTr": "Sürekli ertelenen randevular sonunda canına tak edince başka bir kurumla çalışmaya karar verdi.",
+      "exampleUz": "Tinimsiz kechiktirilayotgan uchrashuvlar oxiri jonidan to‘ydirgach, boshqa tashkilot bilan ishlashga qaror qildi.",
+      "exampleRu": "Когда постоянные переносы встреч окончательно переполнили чашу его терпения, он решил обратиться в другую организацию.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_043",
+      "lemma": "çizmeyi aşmak",
+      "pos": "deyim",
+      "uz": "haddidan oshmoq, vakolati doirasidan chetga chiqmoq",
+      "ru": "переходить границы дозволенного, зарываться",
+      "exampleTr": "Eleştiri elbette özgürdür ancak kişisel hakarete varan ifadelerle çizmeyi aşmamak gerekir.",
+      "exampleUz": "Tanqid albatta erkin, biroq shaxsiy haqoratga yetib boradigan iboralar bilan haddidan oshmaslik kerak.",
+      "exampleRu": "Критика, конечно, свободна, но нельзя переходить границы дозволенного, опускаясь до личных оскорблений.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_044",
+      "lemma": "damarına basmak",
+      "pos": "deyim",
+      "uz": "nozik joyiga tegmoq, g‘ashiga tegmoq",
+      "ru": "наступать на больную мозоль, задевать за живое",
+      "exampleTr": "Tartışmada rakibinin damarına basan sorular sorması görüşmenin tonunu bir anda sertleştirdi.",
+      "exampleUz": "Bahsda raqibining nozik joyiga tegadigan savollar berishi muzokara ohangini birdan keskinlashtirdi.",
+      "exampleRu": "Вопросы, задевавшие оппонента за живое, в один миг сделали тон дискуссии резким.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_045",
+      "lemma": "diken üstünde oturmak",
+      "pos": "deyim",
+      "uz": "igna ustida o‘tirgandek bezovta bo‘lmoq",
+      "ru": "сидеть как на иголках",
+      "exampleTr": "Jürinin nihai kararını açıklamasını beklerken tüm adaylar âdeta diken üstünde oturuyordu.",
+      "exampleUz": "Hakamlar hay’atining yakuniy qarorini kutayotganda barcha nomzodlar go‘yo igna ustida o‘tirgandek edilar.",
+      "exampleRu": "В ожидании окончательного решения жюри все кандидаты буквально сидели как на иголках.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_046",
+      "lemma": "dili tutulmak",
+      "pos": "deyim",
+      "uz": "tili kalimaga kelmay qolmoq, hayratdan so‘zlay olmay qolmoq",
+      "ru": "потерять дар речи, онеметь от изумления",
+      "exampleTr": "Yıllardır kayıp sanılan tablonun salona getirildiğini görünce sanat tarihçisinin dili tutuldu.",
+      "exampleUz": "Yillar davomida yo‘qolgan deb hisoblangan rasm zalga olib kirilganini ko‘rgach, san’atshunosning tili kalimaga kelmay qoldi.",
+      "exampleRu": "Увидев, как в зал вносят картину, годами считавшуюся утраченной, искусствовед потерял дар речи.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_047",
+      "lemma": "etekleri tutuşmak",
+      "pos": "deyim",
+      "uz": "qattiq sarosimaga tushib shoshib qolmoq",
+      "ru": "забегать в панике, всполошиться",
+      "exampleTr": "Müfettişlerin yarın sabah geleceği haberini alınca eksik dosyaları tamamlamak için herkesin etekleri tutuştu.",
+      "exampleUz": "Taftishchilar ertaga ertalab kelishi haqidagi xabarni eshitgach, kamchilikli hujjatlarni tugatish uchun hamma sarosimaga tushib qoldi.",
+      "exampleRu": "Узнав, что инспекторы приедут завтра утром, все в панике бросились доделывать недостающие документы.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_048",
+      "lemma": "gözünü budaktan sakınmamak",
+      "pos": "deyim",
+      "uz": "hech narsadan tap tortmaslik, dovyurak bo‘lmoq",
+      "ru": "ничего не бояться, быть безрассудно смелым",
+      "exampleTr": "Araştırmacı gazeteci kamu yararı söz konusu olduğunda gözünü budaktan sakınmadan zor konuların üstüne gider.",
+      "exampleUz": "Tadqiqotchi jurnalist jamoatchilik manfaati gapirilganda hech narsadan tap tortmay murakkab mavzularga dadil kirishadi.",
+      "exampleRu": "Когда речь идёт об общественных интересах, журналист-расследователь бесстрашно берётся за самые сложные темы.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_049",
+      "lemma": "içi kan ağlamak",
+      "pos": "deyim",
+      "uz": "ichidan qon yig‘lamoq, qattiq iztirob chekmoq",
+      "ru": "сердце кровью обливается, глубоко страдать в душе",
+      "exampleTr": "Tarihî konağın bakımsızlıktan yıkılmaya yüz tuttuğunu gören mimarın içi kan ağlıyordu.",
+      "exampleUz": "Tarixiy koshonaning qarovsizlikdan nurab borayotganini ko‘rgan me’morning ichi qon yig‘lardi.",
+      "exampleRu": "У архитектора сердце кровью обливалось при виде того, как исторический особняк разрушается от запустения.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_050",
+      "lemma": "ipleri koparmak",
+      "pos": "deyim",
+      "uz": "barcha rishtalarni uzmoq, munosabatga nuqta qo‘ymoq",
+      "ru": "порвать все связи, сжечь мосты в отношениях",
+      "exampleTr": "Tek bir anlaşmazlık yüzünden uzun yıllara dayanan iş ortaklığında ipleri koparmak akılcı olmaz.",
+      "exampleUz": "Bitta kelishmovchilik sababli ko‘p yillik hamkorlik rishtalarini butunlay uzib yuborish oqilona bo‘lmaydi.",
+      "exampleRu": "Было бы неразумно из-за одного разногласия полностью рвать связи в многолетнем деловом партнёрстве.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_051",
+      "lemma": "kabuğuna çekilmek",
+      "pos": "deyim",
+      "uz": "o‘z qobig‘iga o‘ralib olmoq, odamlardan chekinmoq",
+      "ru": "уйти в свою скорлупу, замкнуться в себе",
+      "exampleTr": "Üst üste gelen haksız eleştirilerin ardından sanatçı bir süre kabuğuna çekilip yeni eserlerine odaklandı.",
+      "exampleUz": "Ketma-ket kelgan nohaq tanqidlardan so‘ng san’atkor bir muddat o‘z qobig‘iga chekinib, yangi asarlariga e’tibor qaratdi.",
+      "exampleRu": "После череды несправедливых упрёков художник на время ушёл в свою скорлупу и сосредоточился на новых работах.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_052",
+      "lemma": "kulağını çınlatmak",
+      "pos": "deyim",
+      "uz": "birovni eslab yaxshi so‘z bilan zikr qilmoq",
+      "ru": "вспоминать кого-либо добрым словом (чтобы у него зазвенело в ушах)",
+      "exampleTr": "Dün akşamki mezunlar buluşmasında seni sevgiyle anıp bolca kulağını çınlattık.",
+      "exampleUz": "Kecha oqshomgi bitiruvchilar uchrashuvida seni mehr bilan eslab, rosa qulog‘ingni jiringlatdik.",
+      "exampleRu": "На вчерашней встрече выпускников мы с теплом вспоминали тебя — наверняка у тебя звенело в ушах.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_053",
+      "lemma": "küplere binmek",
+      "pos": "deyim",
+      "uz": "qattiq tutaqib ketmoq, jazavaga tushmoq",
+      "ru": "выйти из себя, прийти в бешенство",
+      "exampleTr": "Kendisine haber verilmeden projenin iptal edildiğini öğrenince öfkeden küplere bindi.",
+      "exampleUz": "O‘ziga xabar berilmasdan loyiha bekor qilinganini bilgach, g‘azabdan qattiq tutaqib ketdi.",
+      "exampleRu": "Узнав, что проект отменили без его ведома, он вышел из себя от возмущения.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_054",
+      "lemma": "pabucu dama atılmak",
+      "pos": "deyim",
+      "uz": "e’tibordan qolmoq, o‘rnini yangisi egallab qadrsizlanmoq",
+      "ru": "быть оттеснённым на второй план, утратить прежнее значение",
+      "exampleTr": "Yeni nesil çeviri araçları çıkınca eski tek dilli sözlüklerin pabucu neredeyse dama atıldı.",
+      "exampleUz": "Yangi avlod tarjima vositalari chiqqach, eski bir tilli lug‘atlar deyarli e’tibordan qoldi.",
+      "exampleRu": "С появлением переводческих инструментов нового поколения прежние одноязычные словари почти утратили прежнюю популярность.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_055",
+      "lemma": "saçını süpürge etmek",
+      "pos": "deyim",
+      "uz": "bor kuchini fido qilib xizmat qilmoq",
+      "ru": "посвятить себя без остатка, выбиваться из сил ради других",
+      "exampleTr": "Yıllarca çocuklarının iyi bir eğitim alması için saçını süpürge eden annenin fedakârlığı unutulmaz.",
+      "exampleUz": "Yillar davomida farzandlarining yaxshi ta’lim olishi uchun bor kuchini fido qilgan onaning zahmati unutilmasdir.",
+      "exampleRu": "Самоотверженность матери, годами не жалевшей себя ради хорошего образования детей, невозможно забыть.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_c1_25_056",
+      "lemma": "tuz biber ekmek",
+      "pos": "deyim",
+      "uz": "yaraga tuz sepgandek vaziyatni yanada og‘irlashtirmoq",
+      "ru": "сыпать соль на рану, подливать масла в огонь",
+      "exampleTr": "Zaten gergin olan görüşmeye bir de zamansız suçlamalar eklenmesi soruna tuz biber ekti.",
+      "exampleUz": "Shundoq ham tarang kechayotgan uchrashuvga bemavrid ayblovlarning qo‘shilishi muammoni yanada og‘irlashtirdi.",
+      "exampleRu": "Несвоевременные обвинения, прозвучавшие на и без того напряжённой встрече, лишь подлили масла в огонь.",
+      "topic": "Yuqori chastotali turk maqollari (atasözleri) va obrazli iboralar tizimi",
+      "cefrLevel": "C1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_c1_25_1",
+      "front": "Atasözü",
+      "ipa": "[a-TA-sö-zü]",
+      "partOfSpeech": "isim",
+      "backUz": "Maqol, asrlar sinovidan o‘tgan anonim xalq hikmati (so‘z tarkibi o‘zgarmas)",
+      "backRu": "Пословица (анонимное устойчивое изречение с обобщённым смыслом)",
+      "example": "Her atasözü, ait olduğu toplumun yüzyıllık deneyimini birkaç sözcüğe sığdıran kalıplaşmış bir yargıdır.",
+      "exampleUz": "Har bir maqol o‘zi mansub jamiyatning asrlik tajribasini bir necha so‘zga sig‘diruvchi qoliplashgan hukmdir.",
+      "exampleRu": "Каждая пословица — это устойчивое суждение, вмещающее вековой опыт общества в несколько слов."
+    },
+    {
+      "id": "fc_tr_c1_25_2",
+      "front": "Özdeyiş",
+      "ipa": "[öz-de-YİŞ]",
+      "partOfSpeech": "isim",
+      "backUz": "Aforizm, muallifi aniq ma’lum bo‘lgan hikmatli so‘z (vecize)",
+      "backRu": "Афоризм, крылатое изречение с известным автором",
+      "example": "Söyleyeni kesin olarak bilinen bir özdeyişi, anonim halk ürünü olan atasözüyle karıştırmamak gerekir.",
+      "exampleUz": "Muallifi aniq ma’lum aforizmni anonim xalq ijodi mahsuli bo‘lgan maqol bilan aralashtirmaslik kerak.",
+      "exampleRu": "Не следует путать афоризм с известным автором с анонимной народной пословицей."
+    },
+    {
+      "id": "fc_tr_c1_25_3",
+      "front": "Lafla peynir gemisi yürümez",
+      "ipa": "[laf-LA pey-nir ge-mi-si yü-rü-MEZ]",
+      "partOfSpeech": "ifade",
+      "backUz": "Quruq gap bilan pishloq kemasi yurmaydi (quruq va’da bilan ish bitmaydi)",
+      "backRu": "Одними словами делу не поможешь (букв. словами сырный корабль не поплывёт)",
+      "example": "Artık somut bir takvim oluşturmalıyız; hepimiz biliyoruz ki lafla peynir gemisi yürümez.",
+      "exampleUz": "Endi aniq taqvim tuzishimiz kerak; hammamiz bilamizki, quruq gap bilan ish bitmaydi.",
+      "exampleRu": "Пора составить конкретный график: все мы знаем, что одними словами делу не поможешь."
+    },
+    {
+      "id": "fc_tr_c1_25_4",
+      "front": "Taşıma su ile değirmen dönmez",
+      "ipa": "[ta-şı-MA su i-le de-yir-men dön-MEZ]",
+      "partOfSpeech": "ifade",
+      "backUz": "Tashib kelingan suv bilan tegirmon aylanmaydi (doimiy natija uchun ichki manba shart)",
+      "backRu": "На привозной воде мельница не крутится (для устойчивого дела нужен собственный ресурс)",
+      "example": "Kurum kendi uzman kadrosunu yetiştirmezse dış destekle ayakta kalamaz. Çünkü taşıma su ile değirmen dönmez.",
+      "exampleUz": "Muassasa o‘z mutaxassis kadrlarini yetishtirmasa, tashqi yordam bilan oyoqda turolmaydi; chunki tashib kelingan suv bilan tegirmon aylanmaydi.",
+      "exampleRu": "Если организация не вырастит собственные кадры, внешняя помощь её не спасёт: на привозной воде мельница не крутится."
+    },
+    {
+      "id": "fc_tr_c1_25_5",
+      "front": "Söz gümüşse sükût altındır",
+      "ipa": "[söz gü-MÜŞ-se sü-KÛ:T al-TIN-dır]",
+      "partOfSpeech": "ifade",
+      "backUz": "So‘z kumush bo‘lsa, sukut oltindir (o‘rnida jim turish hikmati)",
+      "backRu": "Слово — серебро, молчание — золото",
+      "example": "Öfkenin yükseldiği kritik müzakerelerde «söz gümüşse sükût altındır» ölçüsünü gözetmek büyük kayıpları önler.",
+      "exampleUz": "G‘azab ko‘tarilgan hal qiluvchi muzokaralarda «so‘z kumush bo‘lsa, sukut oltindir» me’yorini saqlash katta yo‘qotishlarning oldini oladi.",
+      "exampleRu": "На напряжённых переговорах соблюдение принципа «слово — серебро, молчание — золото» помогает избежать серьёзных потерь."
+    },
+    {
+      "id": "fc_tr_c1_25_6",
+      "front": "Akıntıya kürek çekmek",
+      "ipa": "[a-kın-tı-YA kü-rek çek-mek]",
+      "partOfSpeech": "deyim",
+      "backUz": "Oqimga qarshi eshkak eshmoq, natija bermaydigan ishga besamar urinmoq",
+      "backRu": "Грести против течения, тратить силы впустую",
+      "example": "Pazarın yeni beklentilerini görmezden gelerek eski yöntemde diretmenin akıntıya kürek çekmekten farkı yok.",
+      "exampleUz": "Bozorning yangi talablarini inobatga olmay eski usulda qaysarlik qilishning oqimga qarshi eshkak eshishdan farqi yo‘q.",
+      "exampleRu": "Игнорировать новые требования рынка и держаться за старый метод — всё равно что грести против течения."
+    },
+    {
+      "id": "fc_tr_c1_25_7",
+      "front": "Baltayı taşa vurmak",
+      "ipa": "[bal-ta-YI ta-şa vur-mak]",
+      "partOfSpeech": "deyim",
+      "backUz": "O‘ylamay noo‘rin gapirib qo‘ymoq, noqulay ahvolga tushmoq (qovun tushirmoq)",
+      "backRu": "Допустить бестактность, сказать что-то крайне неуместное (попасть впросак)",
+      "example": "Konuğun yeni ayrıldığı kurum hakkında dikkatsizce konuşunca farkında olmadan baltayı taşa vurdu.",
+      "exampleUz": "Mehmon yaqinda tark etgan muassasa haqida ehtiyotsizlik bilan gapirib, beixtiyor noqulay vaziyatga tushib qoldi.",
+      "exampleRu": "Неосторожно заговорив о ведомстве, из которого гость недавно ушёл, он сам того не желая попал впросак."
+    },
+    {
+      "id": "fc_tr_c1_25_8",
+      "front": "Pabucu dama atılmak",
+      "ipa": "[pa-bu-CU da-ma a-tıl-mak]",
+      "partOfSpeech": "deyim",
+      "backUz": "O‘rnini yangisi egallab qadrsizlanmoq, e’tibordan chetda qolmoq",
+      "backRu": "Утратить прежнее значение, быть оттеснённым на второй план",
+      "example": "Yapay zekâ destekli yeni yazılım devreye girince yıllardır kullanılan eski raporlama aracının pabucu dama atıldı.",
+      "exampleUz": "Sun’iy intellektli yangi dastur ishga tushgach, yillardan beri qo‘llanib kelgan eski hisobot vositasi e’tibordan qoldi.",
+      "exampleRu": "С запуском новой программы на базе ИИ прежний инструмент отчётности оказался полностью вытеснен."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_c1_25_m1",
+      "skillDomain": "vocab",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Yönetici: Rakip firmaların yeni teknolojisine karşı biz hâlâ eski yöntemle devam etmekte ayak diriyoruz; ekip ise her toplantıda yeni mazeretler üretiyor. Durumu nasıl görüyorsun?",
+        "Danışman: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Maslahatchining vaziyatga C1 darajasida ham mazmunan, ham usluban eng mos tushadigan maqol va iborali javobini tanlang:",
+      "textRu": "Выберите ответ консультанта уровня C1, наиболее точный по смыслу и стилистике с использованием пословиц и идиом:",
+      "options": [
+        "Açıkçası eski yöntemde ısrar etmek akıntıya kürek çekmek olur; bin dereden su getirmek yerine «akıl akıldan üstündür» diyerek ekiple gerçekçi bir dönüşüm planı hazırlayalım.",
+        "Hiç endişelenmeyin, eteklerimiz tutuştuğu için her toplantıda baltayı taşa vurmaya devam edersek kulağımızı çınlatmış oluruz.",
+        "Güneş balçıkla sıvanmaz ama biz de kabuğumuza çekilip ipleri tamamen koparırsak bugünün işini yarına bırakmış olmayız.",
+        "Ağzımızı bıçak açmadığına göre «sakla samanı, gelir zamanı» diyerek bütün eski makineleri bir odaya kilitleyip bekleyelim."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-javob muammoning ikki jihatiga ham aniq uradi: eskirgan usulda o‘jarlik qilish = `akıntıya kürek çekmek`, bahonalar to‘qish = `bin dereden su getirmek`, hamkorlikda yechim izlash = `akıl akıldan üstündür`.",
+      "explanationRu": "Первый ответ точно соответствует обеим частям реплики: упорство в устаревшем методе (`akıntıya kürek çekmek`), отговорки (`bin dereden su getirmek`) и коллективный поиск решения (`akıl akıldan üstündür`).",
+      "explanations": [
+        "To‘g‘ri! Barcha uchala frazeologik birlik vaziyatga 100% mos va konstruktiv C1 ohangida.",
+        "`baltayı taşa vurmak` (noo‘rin gapirish) va `kulağını çınlatmak` (yaxshi so‘z bilan eslash) bu kontekstga mutlaqo zid.",
+        "`kabuğuna çekilmek` va `ipleri koparmak` muammoni hal qilish emas, aksincha aloqani uzishdir.",
+        "`ağzını bıçak açmamak` (xafalikdan gapirmaslik) va vaziyatni kutish strategik yechim emas."
+      ]
+    },
+    {
+      "id": "q_tr_c1_25_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "medium",
+      "text": "To‘rtta yuqori chastotali turk obrazli iborasini uning aniq ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте четыре высокочастотные турецкие идиомы с их точным значением:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "ağzını bıçak açmamak",
+          "right": "Qattiq xafa bo‘lib yoki iztirob chekib biror so‘z ham aytmaslik"
+        },
+        {
+          "id": "p2",
+          "left": "etekleri tutuşmak",
+          "right": "Kutilmagan vaziyatda qattiq sarosimaga tushib shoshib qolmoq"
+        },
+        {
+          "id": "p3",
+          "left": "bıçak kemiğe dayanmak",
+          "right": "Sabr-toqat eng oxirgi chegaraga yetib, chidab bo‘lmaydigan holatga kelmoq"
+        },
+        {
+          "id": "p4",
+          "left": "gözünü budaktan sakınmamak",
+          "right": "Xavf-xatardan mutlaqo tap tortmay, jasorat bilan harakat qilmoq"
+        }
+      ],
+      "explanation": "Har to‘rtala deyim o‘zining zamonaviy turk tilidagi aniq ko‘chma ma’nosiga moslashtirildi.",
+      "explanationRu": "Все четыре идиомы точно соотнесены с их значением в современном турецком языке."
+    },
+    {
+      "id": "q_tr_c1_25_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Quyidagi vaziyatlarning qaysi birida keltirilgan turk maqoli (`atasözü`) ma’no jihatidan NOTO‘G‘RI (nomuvofiq) qo‘llangan?",
+      "textRu": "В какой из следующих ситуаций турецкая пословица (`atasözü`) употреблена НЕУМЕСТНО (не соответствует смыслу)?",
+      "options": [
+        "Yolg‘on ma’lumot tarqatgan tashkilot bir hafta o‘tmay fosh bo‘lgach: «Yalancının mumu yatsıya kadar yanar.»",
+        "Hamma tanqidlarga qaramay haqiqatni yashirib bo‘lmasligini ta’kidlab: «Güneş balçıkla sıvanmaz.»",
+        "Jamoa a’zolari birlashib og‘ir loyihani muvaffaqiyatli yakunlagach: «Bir elin nesi var, iki elin sesi var.»",
+        "Daromadidan ancha ortiq qarz olib hashamatli xarajat qilgan kishini maqtab: «Ayağını yorganına göre uzat.»"
+      ],
+      "correctIndex": 3,
+      "explanation": "«Ayağını yorganına göre uzat» daromadga yarasha tejab sarflashni uqtiradi; shuning uchun daromadidan ortiq qarz olib isrof qilgan kishini MAQTASH uchun emas, balki tanbeh berish uchun ishlatiladi.",
+      "explanationRu": "Пословица «Ayağını yorganına göre uzat» призывает жить по средствам и не может использоваться для похвалы человеку, тратящему сверх доходов.",
+      "explanations": [
+        "Yolg‘on tez fosh bo‘lishiga «Yalancının mumu yatsıya kadar yanar» to‘liq mos keladi.",
+        "Haqiqatni yashirib bo‘lmasligiga «Güneş balçıkla sıvanmaz» 100% mos.",
+        "Hamjihatlik samarasiga «Bir elin nesi var, iki elin sesi var» to‘liq mos.",
+        "To‘g‘ri! (Nomuvofiq holat): «Ko‘rpangga qarab oyoq uzat» isrofni maqtashga emas, tejamkorlikka chaqiradi."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_c1_25_reinf",
+    "skillDomain": "vocab",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Kutilmagan texnik nosozlik allaqachon tarang bo‘lib turgan muzokaralarni yanada og‘irlashtirdi va tomonlar butun aloqani uzib qo‘ydi» mazmunini eng aniq beruvchi turkcha iboralar juftligi qaysi?",
+    "textRu": "Закрепление: какая пара турецких идиом точнее всего передаёт смысл «Неожиданная техническая неполадка ещё сильнее усугубила напряжённые переговоры, и стороны окончательно разорвали все отношения»?",
+    "options": [
+      "kulağını çınlattı ... saçını süpürge etti",
+      "tuz biber ekti ... ipleri kopardı",
+      "bağrına taş bastı ... kabuğuna çekildi",
+      "dili tutuldu ... küplere bindi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tarang vaziyatni yanada og‘irlashtirmoq = `tuz biber ekmek` (`tuz biber ekti`); barcha rishtalarni uzmoq = `ipleri koparmak` (`ipleri kopardı`).",
+    "explanationRu": "Усугубить напряжённую ситуацию («подсыпать соли на рану») = `tuz biber ekmek`; порвать все связи = `ipleri koparmak`.",
+    "explanations": [
+      "`kulağını çınlatmak` (yaxshi eslash) va `saçını süpürge etmek` (fidokorona xizmat qilish) bu mazmunga zid.",
+      "To‘g‘ri! «tuz biber ekti» (yaraga tuz sepdi) va «ipleri kopardı» (rishtalarni uzdi) ayni ma’noni beradi.",
+      "`bağrına taş basmak` (dardga chidash) va `kabuğuna çekilmek` (o‘z qobig‘iga o‘ralish) rishtalarni uzish ma’nosini to‘liq bermaydi.",
+      "`dili tutulmak` hayratdan gapira olmay qolishni bildiradi."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "çizme",
+      "turkishMeaningUz": "etik (poyabzal); «çizmeyi aşmak» iborasida — o‘z vakolati va haddidan oshmoq",
+      "turkishMeaningRu": "сапог; в идиоме «çizmeyi aşmak» — выходить за пределы своей компетенции",
+      "uzbekLookalike": "chizma",
+      "uzbekMeaning": "chizilgan tasvir, loyiha chizmasi (TR: çizim, kroki, çizgi)",
+      "exampleTr": "Eleştiri elbette yararlıdır; ancak yetki alanımızın dışına çıkarak çizmeyi aşmamaya özen göstermeliyiz."
+    },
+    {
+      "turkish": "deyim",
+      "turkishMeaningUz": "ibora, frazeologizm (ot so‘z turkumi)",
+      "turkishMeaningRu": "идиома, фразеологизм (существительное)",
+      "uzbekLookalike": "deyim / deyman",
+      "uzbekMeaning": "«aytaman / deyman» fe’li (TR: derim, diyeyim)",
+      "exampleTr": "Bu romanda Anadolu halk kültüründen seçilmiş pek çok canlı deyim yer alıyor."
+    }
+  ],
+  "coversAuditGaps": [
+    "High-frequency C1 Turkish proverbs (atasözleri) and figurative idioms (deyimler): structural immutability vs grammatical inflection, register appropriateness, and historical-cultural roots (Ahilik tradition)",
+    "Cross-Turkic Uzbek-Turkish phraseological contrast preventing literal calques (kavun düşürmek vs baltayı taşa vurmak; çizgiden aşmak vs çizmeyi aşmak; samana sarılmak vs yılana sarılmak) and false friends (çizme, deyim)"
+  ],
+  "culturalNoteUz": "Turk tilshunosligida maqollar (`atasözleri`) va iboralar (`deyimler`) milliy xotiraning eng muhim qatlami sanaladi; Ömer Asım Aksoyning «Atasözleri ve Deyimler Sözlüğü» bu sohada asosiy manba hisoblanadi. Ayniqsa Usmonli hunarmandchilik uyushmasi — Axilik (`Ahilik`) an’anasidan qolgan «pabucu dama atılmak» kabi iboralar hamda «söz gümüşse sükût altındır» singari hikmatlar bugungi akademik va diplomatik muloqotda ham yuksak madaniyat belgisi sifatida qadrlanadi.",
+  "culturalNoteRu": "В турецком языкознании пословицы (`atasözleri`) и идиомы (`deyimler`) считаются ядром культурной памяти, а классическим сводом служит словарь Омера Асыма Аксоя. Выражения с историческими корнями, такие как «pabucu dama atılmak» (из ремесленной традиции Ахи) и «söz gümüşse sükût altındır», высоко ценятся и в современной академической и дипломатической речи.",
+  "reviewStatus": "published"
+}
