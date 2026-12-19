@@ -33,12 +33,18 @@
 - **Natija (`vite build` 3.69s):** Monolit `693.96 KiB` gzip `turkish-*.js` butunlay yo‘qoldi; `roadmap-index` `15.42 KiB` gzip, `flashcards_A1` `14.33 KiB` gzip (`A2`–`C2` `4–8 KiB` gzip), har bir modul alohida kichik chunkda yuklanadi.
 - **Testlar:** `npm run typecheck`, `oxlint`, `vitest` (`81/81` fayl · `566/566` test, jumladan `TurkishLazyLoading.test.ts`), `16/16` QA darvozalari muvaffaqiyatli o‘tdi.
 
+### 3. Batch 1 — A1–A2 Kengaytmasi (`tr_a1_c`, `tr_a2_b`, `tr_a2_c`) — YAKUNLANDI
+- **Commitlar:** `1cef369` (`tr_a1_c`: 8 dars, 220 lug‘at), `89829f3` (`tr_a2_b`: 8 dars, 240 lug‘at), `798e9bd` (`tr_a2_c`: 8 dars, 260 lug‘at).
+- **Joriy jami ko‘rsatkichlar:** `11` modul (`7` core + `4` kengaytma), `75` dars (`68` o‘quv + `7` sinov), `745` noyob savol (`141` rich), `400` flashcard, `900` yangi unikal kengaytma lug‘ati (`+ 139` core = `1 039`, `0` dublikat), `689` media fayl (`305` bundled + `384` masofaviy MP3), `75/75` `humanReviewStatus: "pending"` (`totalAiFindingsFixed: 451`).
+- **Barqarorlik yaxshilanishi:** `prepare-turkish-media.mjs` ichidagi `synthesizeClip()` ga 5 urinishli eksponensial qayta urinish (retry) va 60s timeout qo‘shildi.
+- **Batch 1 Yakuniy QA:** `16/16` QA darvozasi, Web (`typecheck`, `oxlint`, `vitest 81/81 · 566/566`, `vite build 4.58s`) va Flutter (`flutter analyze --no-pub` 0 xato, `flutter test --no-pub` `+588 ~2`) 100% muvaffaqiyatli o‘tdi.
+
 ---
 
 ## Rejalashtirilgan keyingi bosqichlar
 
 - [x] **2-bosqich:** Web CEFR darajasi va modul bo‘yicha `lazy loading` + `code splitting`
-- [ ] **Batch 1 (A1–A2):** `tr_a1_c` (8L, 220V), `tr_a2_b` (8L, 240V), `tr_a2_c` (8L, 260V)
+- [x] **Batch 1 (A1–A2):** `tr_a1_c` (8L, 220V), `tr_a2_b` (8L, 240V), `tr_a2_c` (8L, 260V)
 - [ ] **Batch 2 (B1–B2):** `tr_b1_b` (8L, 280V), `tr_b1_c` (8L, 320V), `tr_b1_d` (6L, 350V), `tr_b2_b` (8L, 320V), `tr_b2_c` (8L, 380V), `tr_b2_d` (6L, 350V)
 - [ ] **Batch 3 (C1–C2):** `tr_c1_b` (8L, 400V), `tr_c1_c` (8L, 450V), `tr_c1_d` (8L, 450V), `tr_c1_e` (6L, 500V), `tr_c2_b` (8L, 500V), `tr_c2_c` (8L, 600V), `tr_c2_d` (8L, 600V), `tr_c2_e` (6L, 800V)
 - [ ] **Batch 4 (TYS va baholash):** `tr_tys_b` (4L + Mock #2, 120V), `tr_tys_c` (4L + Mock #3, 120V), `placement.json` (18 → 36 savol, A1–C2), `assessments.json` produktiv topshiriqlar
