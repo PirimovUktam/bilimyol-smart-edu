@@ -8,15 +8,15 @@ const contentDir = path.join(root, 'content', 'turkish');
 const args = process.argv.slice(2);
 const modIdx = args.indexOf('--module');
 const fileIdx = args.indexOf('--file');
-if (modIdx < 0 || fileIdx < 0 || !args[modIdx + 1] || !args[fileIdx + 1]) {
-  console.error('Usage: node scripts/sync-turkish-editorial.mjs --module <moduleId> --file <mXX_yy.json>');
+const assessmentsMode = args.includes('--assessments');
+
+if (!assessmentsMode && (modIdx < 0 || fileIdx < 0 || !args[modIdx + 1] || !args[fileIdx + 1])) {
+  console.error(
+    'Usage: node scripts/sync-turkish-editorial.mjs --module <moduleId> --file <mXX_yy.json> | --assessments',
+  );
   process.exit(1);
 }
-const moduleId = args[modIdx + 1];
-const moduleFile = args[fileIdx + 1];
 
-const auditPath = path.join(contentDir, 'review', `ai-audit-${moduleId}.json`);
-const modPath = path.join(contentDir, moduleFile);
 const edPath = path.join(contentDir, 'editorial-status.json');
 const csvPath = path.join(contentDir, 'review', 'expert-review-sheet.csv');
 
@@ -56,19 +56,55 @@ function csvCell(val) {
   return /[",\r\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
 }
 
+const moduleId = assessmentsMode ? 'assessments_upgrade' : args[modIdx + 1];
+const auditPath = path.join(contentDir, 'review', `ai-audit-${moduleId}.json`);
 const audit = JSON.parse(fs.readFileSync(auditPath, 'utf8'));
-const mod = JSON.parse(fs.readFileSync(modPath, 'utf8'));
 const ed = JSON.parse(fs.readFileSync(edPath, 'utf8'));
 
 if (!ed.lessons || typeof ed.lessons !== 'object') {
   ed.lessons = {};
 }
 
-for (const lesson of mod.lessons ?? []) {
-  const rec = audit.lessons?.[lesson.id];
-  if (!rec) throw new Error(`Missing audit entry for ${lesson.id} in ${auditPath}`);
+const syncTargets = [];
+if (assessmentsMode) {
+  const assessments = JSON.parse(fs.readFileSync(path.join(contentDir, 'assessments.json'), 'utf8'));
+  for (const cp of assessments.moduleCheckpoints ?? []) {
+    if (audit.lessons?.[cp.id]) {
+      syncTargets.push({ id: cp.id, cefrLevel: cp.cefrLevel || 'A1', title: cp.title });
+    }
+  }
+  if (typeof audit.placementFindingsFixed === 'number') {
+    ed.placementAiFindingsFixed = Math.max(ed.placementAiFindingsFixed || 0, audit.placementFindingsFixed);
+  }
+} else {
+  const moduleFile = args[fileIdx + 1];
+  const modPath = path.join(contentDir, moduleFile);
+  const mod = JSON.parse(fs.readFileSync(modPath, 'utf8'));
+  for (const lesson of mod.lessons ?? []) {
+    syncTargets.push({
+      id: lesson.id,
+      cefrLevel: lesson.cefrLevel || mod.cefrLevel || 'A1',
+      title: lesson.title,
+    });
+  }
+  if (mod.mockFile) {
+    const mockPath = path.join(contentDir, mod.mockFile);
+    if (fs.existsSync(mockPath)) {
+      const mockObj = JSON.parse(fs.readFileSync(mockPath, 'utf8'));
+      syncTargets.push({
+        id: mockObj.id,
+        cefrLevel: mockObj.cefrLevel || 'C1',
+        title: mockObj.title,
+      });
+    }
+  }
+}
 
-  const existing = ed.lessons[lesson.id];
+for (const target of syncTargets) {
+  const rec = audit.lessons?.[target.id];
+  if (!rec) throw new Error(`Missing audit entry for ${target.id} in ${auditPath}`);
+
+  const existing = ed.lessons[target.id];
   const hasRealHumanApproval =
     existing?.humanReviewStatus === 'approved' &&
     typeof existing.humanReviewer === 'string' &&
@@ -76,10 +112,13 @@ for (const lesson of mod.lessons ?? []) {
     typeof existing.humanReviewedAt === 'string' &&
     existing.humanReviewedAt.trim().length > 0;
 
-  ed.lessons[lesson.id] = {
+  const baseFindings = assessmentsMode && existing?.aiFindingsFixed ? existing.aiFindingsFixed : 0;
+  const newFindings = Number.isInteger(rec.findingsFixed) ? rec.findingsFixed : 0;
+
+  ed.lessons[target.id] = {
     aiQaStatus: rec.aiQaStatus === 'passed' ? 'passed' : 'pending',
     aiQaVersion: audit.aiQaVersion || 'turkish-expansion-ai-qa-2026-12-20',
-    aiFindingsFixed: Number.isInteger(rec.findingsFixed) ? rec.findingsFixed : 0,
+    aiFindingsFixed: assessmentsMode ? Math.max(baseFindings, newFindings) : newFindings,
     humanReviewStatus: hasRealHumanApproval ? 'approved' : 'pending',
     humanReviewer: hasRealHumanApproval ? existing.humanReviewer.trim() : null,
     humanReviewedAt: hasRealHumanApproval ? existing.humanReviewedAt.trim() : null,
@@ -100,17 +139,20 @@ fs.writeFileSync(edPath, `${JSON.stringify(ed, null, 2)}\n`, 'utf8');
 const rawCsv = fs.readFileSync(csvPath, 'utf8');
 const rawLines = rawCsv.trimEnd().split(/\r?\n/);
 const header = rawLines[0] || 'lessonId,cefrLevel,title,aiFindingsFixed,humanReviewStatus,reviewer,reviewedAt,notes';
-const rows = rawLines.slice(1).filter((ln) => ln.trim().length > 0).map((ln) => {
-  const cols = parseCsvLine(ln);
-  while (cols.length < 8) cols.push('');
-  return cols.slice(0, 8);
-});
+const rows = rawLines
+  .slice(1)
+  .filter((ln) => ln.trim().length > 0)
+  .map((ln) => {
+    const cols = parseCsvLine(ln);
+    while (cols.length < 8) cols.push('');
+    return cols.slice(0, 8);
+  });
 const rowIndexByLessonId = new Map(rows.map((cols, idx) => [cols[0], idx]));
 
-for (const lesson of mod.lessons ?? []) {
-  const rec = audit.lessons[lesson.id];
-  const findingsFixed = String(Number.isInteger(rec.findingsFixed) ? rec.findingsFixed : 0);
-  const existingIdx = rowIndexByLessonId.get(lesson.id);
+for (const target of syncTargets) {
+  const syncedEntry = ed.lessons[target.id];
+  const findingsFixed = String(syncedEntry.aiFindingsFixed || 0);
+  const existingIdx = rowIndexByLessonId.get(target.id);
 
   if (existingIdx !== undefined) {
     const existingRow = rows[existingIdx];
@@ -119,9 +161,9 @@ for (const lesson of mod.lessons ?? []) {
       existingRow[5].trim().length > 0 &&
       existingRow[6].trim().length > 0;
     rows[existingIdx] = [
-      lesson.id,
-      lesson.cefrLevel,
-      lesson.title,
+      target.id,
+      target.cefrLevel,
+      target.title,
       findingsFixed,
       hasRealApproval ? 'approved' : 'pending',
       hasRealApproval ? existingRow[5].trim() : '',
@@ -129,17 +171,8 @@ for (const lesson of mod.lessons ?? []) {
       existingRow[7] ?? '',
     ];
   } else {
-    rowIndexByLessonId.set(lesson.id, rows.length);
-    rows.push([
-      lesson.id,
-      lesson.cefrLevel,
-      lesson.title,
-      findingsFixed,
-      'pending',
-      '',
-      '',
-      '',
-    ]);
+    rowIndexByLessonId.set(target.id, rows.length);
+    rows.push([target.id, target.cefrLevel, target.title, findingsFixed, 'pending', '', '', '']);
   }
 }
 
@@ -149,6 +182,7 @@ fs.writeFileSync(csvPath, `${outLines.join('\n')}\n`, 'utf8');
 console.log(
   JSON.stringify({
     moduleId,
+    syncedCount: syncTargets.length,
     totalLessons: ed.totalLessons,
     humanApprovedCount: ed.humanApprovedCount,
     humanPendingCount: ed.humanPendingCount,
