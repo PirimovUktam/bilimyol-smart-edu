@@ -1,0 +1,1374 @@
+{
+  "id": "lesson_tr_b1_27",
+  "skillId": "skill_tr_writing",
+  "skillDomain": "writing",
+  "cefrLevel": "B1",
+  "estimatedMinutes": 25,
+  "episodeTitle": "27-qism · Muammo, sabab va yechim: 120+ so‘zlik bog‘liq maqola ustaxonasi",
+  "title": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+  "titleRu": "Написание связной статьи (120+ слов) по структуре «проблема — причина — решение»",
+  "summary": "Giriş–gelişme–sonuç me’moriyati, sabab–natija bog‘lovchi iboralari (öncelikle, ilk olarak, ikinci olarak, bunun sonucunda, dolayısıyla, sonuç itibarıyla, kısacası), muammo manbaini ifodalovchi fe’llar (kaynaklanmak, tetiklemek, beraberinde getirmek, sonuç doğurmak), majhul va zarurat modallari bilan real yechim takliflari hamda TDK imlo va tinish belgilari tahriri.",
+  "summaryRu": "Архитектура статьи (введение — основная часть — заключение), связующие выражения причины и следствия (öncelikle, ilk olarak, ikinci olarak, bunun sonucunda, dolayısıyla, sonuç itibarıyla, kısacası), глаголы анализа причин (kaynaklanmak, tetiklemek, beraberinde getirmek), формулировка реалистичных решений с пассивом и модальностью долженствования, а также правка орфографии и пунктуации.",
+  "canDoUz": "Dolzarb ijtimoiy yoki shahar muammosi haqida kirish, sabab–yechim rivoji va xulosa xatboshilaridan iborat, bog‘lovchi iboralar hamda B1 sifatdosh-ravishdoshlari bilan izchil bog‘langan 120+ so‘zlik turkcha maqola yoza va tahrirlay olaman.",
+  "canDoRu": "Могу написать и отредактировать связную турецкую статью объёмом от 120 слов об актуальной социальной или городской проблеме, чётко структурируя введение, причины, осуществимые решения и заключение с использованием союзов и причастно-деепричастных конструкций B1.",
+  "sceneVisualId": "scene_problem_solution",
+  "sceneVisualAltUz": "Yozuv ustaxonasida ustoz va ikki talabaning doskadagi muammo–sabab–yechim sxemasi yonida 120+ so‘zlik maqola qoralamasini muhokama qilayotgan sahnasi.",
+  "sceneVisualAltRu": "Преподаватель и двое студентов в мастерской письма обсуждают черновик статьи на 120+ слов у доски со схемой «проблема — причина — решение».",
+  "hookUz": "120 so‘zlik turkcha maqola yozishda eng katta qiyinchilik nima? Ko‘pchilik fikrini bir-biridan uzilib qolgan qisqa gaplar bilan yozadi yoki xulosa xatboshisida kutilmaganda yangi mavzu ochib yuboradi! Ushbu yozuv ustaxonasida Selma ustoz, Kerem va Dilara bilan birga qoralama tuzish, sabab va yechimni mantiqiy ko‘priklar bilan ulash hamda maqolani professional tahrir qilish sirlarini o‘zlashtiramiz.",
+  "hookRu": "В чём главная трудность при написании статьи на 120+ слов на турецком? Часто текст распадается на разрозненные короткие фразы или в заключении внезапно появляется новая тема! В этой мастерской вместе с преподавателем Сельмой, Керемом и Диларой мы освоим составление плана, логические связки причин и решений и финальную редактуру.",
+  "dialogueAudioId": "audio_tr_b1_27",
+  "dialogueLines": [
+    {
+      "speaker": "Selma",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Merhaba arkadaşlar! Bugünkü yazma atölyemizde geçen hafta hazırladığınız sorun-neden-çözüm makalelerinin ilk taslaklarını birlikte gözden geçireceğiz. Kerem, senin metninle başlayalım mı?",
+      "uz": "Salom, do‘stlar! Bugungi yozuv ustaxonamizda o‘tgan hafta tayyorlagan muammo–sabab–yechim maqolalaringizning ilk qoralamalarini birga ko‘rib chiqamiz. Kerem, sening matningdan boshlaylikmi?",
+      "ru": "Здравствуйте, друзья! На сегодняшнем занятии мастерской письма мы вместе разберём первые черновики ваших статей «проблема — причина — решение», подготовленных на прошлой неделе. Керем, начнём с твоего текста?"
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Memnuniyetle, hocam! Büyük şehirlerde artan trafik yoğunluğu üzerine yüz elli kelimelik bir makale yazmıştım. Giriş paragrafında sorunun günlük yaşam üzerindeki olumsuz etkisini anlattım ama gelişme bölümünün akışı içime tam sinmedi.",
+      "uz": "Bajonidil, ustoz! Yirik shaharlarda ortib borayotgan tirbandlik haqida bir yuz ellik so‘zlik maqola yozgan edim. Kirish xatboshisida muammoning kundalik hayotga salbiy ta’sirini bayon qildim, lekin asosiy qismning izchilligi ko‘nglimga to‘liq o‘tirmadi.",
+      "ru": "С удовольствием, учитель! Я написал статью на сто пятьдесят слов о растущих пробках в мегаполисах. Во вводном абзаце я описал негативное влияние проблемы на повседневную жизнь, но связность основной части мне самому не совсем нравится."
+    },
+    {
+      "speaker": "Dilara",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Kerem, taslağını az önce okurken ben de bir ayrıntıyı fark ettim. Nedenleri sıralamışsın ama aralarına bağlantı ifadesi koymadığın için cümleler birbirinden kopuk duruyor; «ilk olarak» ve «dolayısıyla» gibi geçişler eklersen tutarlılık hemen güçlenir.",
+      "uz": "Kerem, qoralamangni boya o‘qiyotganimda men ham bir jihatni payqadim. Sabablarni sanagansan, ammo orasiga bog‘lovchi ibora qo‘ymaganing uchun gaplar bir-biridan uzilib qolgandek turibdi; «ilk olarak» va «dolayısıyla» kabi o‘tishlarni qo‘shsang, izchillik darhol kuchayadi.",
+      "ru": "Керем, когда я только что читала твой черновик, я тоже заметила одну деталь. Ты перечислил причины, но не вставил между ними связующие выражения, поэтому предложения выглядят разрозненными; если добавить переходы вроде «ilk olarak» и «dolayısıyla», логическая связность сразу усилится."
+    },
+    {
+      "speaker": "Selma",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Dilara çok yerinde bir tespit yaptı. Ayrıca sorunun kökenini açıklarken yalnızca «trafik çok kötü» demek yetmez; yoğunluğun herkesin aynı saatte özel araçla yola çıkmasından kaynaklandığını günlük hayattan bir durumla örnekleyerek açıklığa kavuşturmalısın.",
+      "uz": "Dilara juda o‘rinli xulosa qildi. Bundan tashqari, muammoning ildizini tushuntirayotganda faqat «tirbandlik juda yomon» deyish yetarli emas; zichlik hammaning bir vaqtda shaxsiy mashinada yo‘lga chiqishidan kelib chiqishini kundalik hayotdan bir misol bilan oydinlashtirishing kerak.",
+      "ru": "Дилара сделала очень точное замечание. Кроме того, объясняя корень проблемы, недостаточно просто сказать, что пробки ужасны; нужно прояснить на примере из повседневной жизни, что заторы возникают из-за того, что все выезжают в одно время на личных машинах."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Haklısınız, hocam. Geçen ay belediye sözcüsü yeni bisiklet yolları için bütçeden ek kaynak ayrılacağını söylemişti; gelişme bölümünde bu gelişmeye de değinip toplu taşıma altyapısına yatırım yapılmasını önersem daha inandırıcı olur mu?",
+      "uz": "Haqsiz, ustoz. O‘tgan oy shahar hokimiyati matbuot kotibi yangi velosiped yo‘laklari uchun budjetdan qo‘shimcha mablag‘ ajratilishini aytgan edi; asosiy qismda shu yangilikni ham tilga olib, jamoat transporti infratuzilmasiga sarmoya kiritishni taklif qilsam ishonarliroq bo‘ladimi?",
+      "ru": "Вы правы, учитель. В прошлом месяце пресс-секретарь муниципалитета сказал, что из бюджета выделят дополнительные средства на новые велодорожки; если я упомяну об этом в основной части и предложу инвестировать в инфраструктуру общественного транспорта, статья станет убедительнее?"
+    },
+    {
+      "speaker": "Selma",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Kesinlikle! İyi bir çözüm önerisi hem uygulanabilir hem de kalıcı olmalıdır. Tek seferlik indirimler sadece geçici bir rahatlama sağlar; oysa sürücüleri toplu taşımaya teşvik etmek ve park kurallarını düzenli denetlemek çok daha etkili sonuç doğurur.",
+      "uz": "Albatta! Yaxshi yechim taklifi ham amalga oshirish mumkin bo‘lgan, ham barqaror bo‘lishi kerak. Bir martalik chegirmalar faqat vaqtinchalik yengillik beradi; vaholanki, haydovchilarni jamoat transportiga rag‘batlantirish va to‘xtash qoidalarini muntazam nazorat qilish ancha samarali natija beradi.",
+      "ru": "Безусловно! Хорошее решение должно быть и осуществимым, и долгосрочным. Разовые скидки дают лишь временное облегчение, тогда как стимулирование перехода на общественный транспорт и регулярный контроль правил парковки приносят гораздо более действенный результат."
+    },
+    {
+      "speaker": "Dilara",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Hocam, ben de kendi makalemin sonuç paragrafında biraz zorlanmıştım. Yeni bir fikir ekleseydim yazının bütünlüğü bozulurdu, değil mi? O yüzden «kısacası» ve «sonuç itibarıyla» ifadeleriyle temel önerilerimi toparlayıp metni umutlu bir cümleyle sonuçlandırdım.",
+      "uz": "Ustoz, men ham o‘z maqolamning xulosa xatboshisida biroz qiynalgan edim. Yangi fikr qo‘shganimda edi, matnning yaxlitligi buzilardi, shunday emasmi? Shu bois «kısacası» va «sonuç itibarıyla» iboralari bilan asosiy takliflarimni jamlab, matnni umidli gap bilan yakunladim.",
+      "ru": "Учитель, я тоже немного затруднялась с заключительным абзацем своей статьи. Если бы я добавила новую идею, нарушилась бы целостность текста, верно? Поэтому я обобщила главные предложения с помощью «kısacası» и «sonuç itibarıyla» и завершила текст обнадёживающей фразой."
+    },
+    {
+      "speaker": "Selma",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Aferin, Dilara, en doğru yaklaşım budur! Sonuç paragrafı asla yeni bir tartışma başlatmamalı, aksine okuyucuya net bir özet sunmalıdır. İkinize de son bir hatırlatma: Metni teslim etmeden önce yazım ve noktalama kurallarını mutlaka kontrol edin.",
+      "uz": "Barakalla Dilara, eng to‘g‘ri yondashuv shu! Xulosa xatboshisi aslo yangi bahs ochmasligi, aksincha o‘quvchiga aniq xulosa berishi kerak. Ikkalangizga ham oxirgi eslatma: matnni topshirishdan oldin imlo va tinish belgilari qoidalarini albatta tekshiring.",
+      "ru": "Молодец, Дилара, это самый верный подход! Заключительный абзац никогда не должен открывать новую дискуссию — он должен давать читателю чёткий итог. И последнее напоминание обоим: перед сдачей текста обязательно проверьте орфографию и пунктуацию."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Özellikle bağlaç olan «de» ile bulunma eki olan «-de» sıkça karışıyor olmalı; az önce kendi taslağımda iki yerde bitişik yazdığımı fark ettim. Şimdi paragraf sırasını yeniden düzenleyip bütün cümleleri baştan sona okuyacağım.",
+      "uz": "Ayniqsa bog‘lovchi «de» bilan o‘rin-payt qo‘shimchasi «-de» tez-tez adashtirilayotgan bo‘lsa kerak; hozirgina o‘z qoralamamda ikki joyda qo‘shib yozganimni payqadim. Hozir xatboshilar tartibini qayta tahrirlab, barcha gaplarni boshidan oxirigacha o‘qib chiqaman.",
+      "ru": "Наверное, чаще всего путают союз «de» и местный падеж «-de»; я только что заметил в своём черновике два места, где написал их слитно. Сейчас я заново упорядочу абзацы и перечитаю все предложения от начала до конца."
+    },
+    {
+      "speaker": "Dilara",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Harika fikir, Kerem! İstersen on dakika sonra taslaklarımızı değiştirip birbirimizin metnini birlikte inceleyelim; böylece gözden kaçan küçük hataları kolayca yakalayıp makalelerimizi kusursuz hâle getirebiliriz.",
+      "uz": "Ajoyib fikr, Kerem! Xohlasang, o‘n daqiqadan keyin qoralamalarimizni almashib, bir-birimizning matnimizni birga tekshiraylik; shunda e’tibordan chetda qolgan kichik xatolarni osongina topib, maqolalarimizni mukammal holatga keltira olamiz.",
+      "ru": "Отличная идея, Керем! Если хочешь, через десять минут обменяемся черновиками и проверим тексты друг друга; так мы легко заметим упущенные мелкие ошибки и доведём статьи до совершенства."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_b1_27_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Yozuv ustaxonasidagi suhbatga ko‘ra Dilara va Selma ustoz Keremning maqola qoralamasini yaxshilash uchun qaysi kamchiliklarni ko‘rsatib o‘tdi?",
+    "textRu": "Согласно беседе в мастерской письма, какие недостатки в черновике Керема указали Дилара и преподаватель Сельма?",
+    "options": [
+      "Kirish xatboshisi haddan tashqari uzun va maqola so‘z soni 100 tadan kam",
+      "Sabablar orasida bog‘lovchi iboralar yetishmaydi va muammo ildizi hayotiy misol bilan oydinlashtirilmagan",
+      "Xulosa xatboshisida uchta yangi mavzu ochilgan va jamoat transporti umuman tilga olinmagan",
+      "Maqolada faqat o‘tgan zamon fe’llari ishlatilgan va tinish belgilari umuman qo‘yilmagan"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dilara sabablar orasiga «ilk olarak» va «dolayısıyla» kabi bog‘lovchi iboralar qo‘yishni, Selma ustoz esa muammoning ildizini kundalik hayotdan misol bilan («örnekleyerek açıklığa kavuşturmalısın») oydinlashtirishni tavsiya qiladi.",
+    "explanationRu": "Дилара советует добавить между причинами связующие слова («ilk olarak», «dolayısıyla»), а преподаватель Сельма — прояснить корень проблемы конкретным примером из повседневной жизни.",
+    "explanations": [
+      "Kerem maqolasi 150 so‘zlik ekanini aytgan, kirish xatboshisi uzunligi tanqid qilinmagan.",
+      "To‘g‘ri! Aynan bog‘lovchi iboralar yetishmasligi va sababni hayotiy misol bilan oydinlashtirish zarurligi ta’kidlangan.",
+      "Xulosa xatboshisida yangi fikr ochish xavfi haqida Dilara o‘z maqolasi misolida so‘ragan.",
+      "Suhbatda faqat o‘tgan zamon ishlatilgani emas, balki bog‘lovchi «de» imlosi tilga olingan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "3 bosqichli arxitektura · 120+ so‘z",
+      "badgeRu": "3-ступенчатая архитектура · 120+ слов",
+      "title": "Muammo–sabab–yechim maqolasining oltin sxemasi",
+      "titleRu": "Золотая схема статьи «проблема — причина — решение»",
+      "turkishText": "Giriş paragrafı (25–30) → Gelişme bölümü: Nedenler + Çözüm önerileri (70–90) → Sonuç paragrafı (25–30)",
+      "pronunciation": "Har bir xatboshi = 1 ta aniq vazifa · Yozishdan oldin 5 daqiqalik «taslak»!",
+      "uzExplanation": "120+ so‘zlik izchil maqola tasodifiy gaplardan emas, aniq rejadan («taslak») tug‘iladi: 1) «Giriş paragrafı» da dolzarb muammo tanishtiriladi; 2) «Gelişme bölümü» da avval 2 ta asosiy sabab misol bilan ochiladi, so‘ng 2 ta real yechim taklif etiladi; 3) «Sonuç paragrafı» da yangi mavzu ochmasdan asosiy xulosa jamlanadi.",
+      "ruExplanation": "Связная статья на 120+ слов строится по плану («taslak»): 1) «Giriş paragrafı» вводит актуальную проблему; 2) «Gelişme bölümü» раскрывает 2 причины с примерами и 2 осуществимых решения; 3) «Sonuç paragrafı» подводит итог без новых тем."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Mantiqiy ko‘priklar · Akış",
+      "badgeRu": "Логические связки · Akış",
+      "title": "Xatboshilarni bog‘lovchi asosiy iboralar (Bağlantı ifadeleri)",
+      "titleRu": "Ключевые связующие выражения между абзацами",
+      "turkishText": "öncelikle · ilk olarak · ikinci olarak  |  bunun sonucunda · dolayısıyla  |  sonuç itibarıyla · kısacası · genel olarak",
+      "pronunciation": "[ön-ce-LİK-le · do-la-yı-SIY-la · so-NUÇ i-ti-ba-RIY-la · kı-SA-ca-sı]",
+      "uzExplanation": "Tartiblash uchun «öncelikle, ilk olarak, ikinci olarak»; sabab–oqibat ko‘prigi uchun «bunun sonucunda, dolayısıyla»; umumlashtirish va yakunlash uchun esa «genel olarak, kısacası, sonuç itibarıyla» ishlatiladi. Aynan shu iboralar «tutarlılık» (izchillik) va «akış» (oqim) yaratadi.",
+      "ruExplanation": "Для порядка аргументов используйте «öncelikle, ilk olarak, ikinci olarak»; для следствия — «bunun sonucunda, dolayısıyla»; для вывода — «genel olarak, kısacası, sonuç itibarıyla». Они формируют связность («akış») и логичность («tutarlılık»)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Sabab va yechim formulalari · B1",
+      "badgeRu": "Формулы причин и решений · B1",
+      "title": "Sababni fe’l bilan, yechimni majhul + zarurat bilan ifodalash",
+      "titleRu": "Причины через глаголы, решения через пассив и -malı",
+      "turkishText": "-dan kaynaklanmak · -yı tetiklemek · beraberinde getirmek  |  -ılmalı / -ilmeli · -ması gerekir · -sa ... azalır",
+      "pronunciation": "«denetlenmeli · teşvik edilmeli · kaynak ayrılmalı · bilinçlendirilmelidir»",
+      "uzExplanation": "Sabab xatboshisida «...dan kaynaklanıyor» (kelib chiqadi), «...yı tetikliyor» (qo‘zg‘atadi), «beraberinde getiriyor» (olib keladi) fe’llari matnni jonlantiradi. Yechim xatboshisida esa shaxssiz akademik uslub uchun majhul + zarurat («teşvik edilmeli», «denetlenmeli», «önlem alınmalıdır») va shart natijasi («denetlerse ... azalır») qo‘llanadi.",
+      "ruExplanation": "В абзаце о причинах используйте «-dan kaynaklanmak», «tetiklemek», «beraberinde getirmek». Для решений в нейтрально-аналитическом стиле естественны пассив + долженствование («teşvik edilmeli», «denetlenmeli», «önlem alınmalıdır») и условие («denetlerse ... iyileşir»)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Maqola lug‘ati · B1",
+      "badgeRu": "Лексика статьи · B1",
+      "title": "Muammo, sabab, chora va tahrir so‘zlari",
+      "titleRu": "Слова для проблемы, причин, мер и редактуры",
+      "turkishText": "temel neden · başlıca etken · köken  |  uygulanabilir · kalıcı · geçici · etkili  |  altyapı · yatırım · denetim · gözden geçirmek",
+      "pronunciation": "[te-MEL ne-den · uy-gu-la-na-bi-LİR · ka-lı-CI · ALT-ya-pı · ya-tı-RIM · de-ne-TİM]",
+      "uzExplanation": "Takliflaringizni baholashda sifat juftliklaridan unumli foydalaning: «geçici rahatlama» (vaqtinchalik yengillik) vs «kalıcı ve uygulanabilir çözüm» (barqaror va real yechim); «olumsuz etki» vs «olumlu etki». Topshirishdan oldin esa «gözden geçirmek, düzenlemek, yazım ve noktalama» bosqichini o‘tkazib yubormang!",
+      "ruExplanation": "Контрастные прилагательные делают анализ точным: «geçici» (временный) против «kalıcı ve uygulanabilir» (долгосрочный и осуществимый); «olumsuz etki» против «olumlu etki». В конце обязательно проверьте текст: «gözden geçirmek», «yazım» и «noktalama»."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Imlo va sintaksis",
+      "badgeRu": "Узбекский ↔ Турецкий · Орфография и синтаксис",
+      "title": "«de/da» bog‘lovchisi, «yazım» va «-dan kaynaklanmak» boshqaruvi",
+      "titleRu": "Союз «de/da», слово «yazım» и управление «-dan kaynaklanmak»",
+      "turkishText": "Sorun da büyüyor. (ayrı!)  |  Şehirde trafik artıyor. (bitişik!)  |  ...dan kaynaklanıyor.",
+      "pronunciation": "Bog‘lovchi «de/da» = doim alohida! · «yazım» = imlo, «yazı» = matn/yozuv!",
+      "uzExplanation": "1) O‘zbek tilida «ham» alohida so‘z bo‘lgani uchun o‘quvchilar turkcha «de/da» ni ham ba’zan oldingi so‘zga qo‘shib yozib yuborishadi: ma’no «ham» bo‘lsa doim ALOHIDA («belediye de», «sorun da»), o‘rin-payt bo‘lsa QO‘SHIB («şehirde») yoziladi. 2) «kaynaklanmak» fe’li doim chiqish kelishigi (-dan/-den) talab qiladi: «ihmalden kaynaklanıyor».",
+      "ruExplanation": "1) Союз «de/da» («тоже/и») всегда пишется раздельно («belediye de»), а местный падеж «-de/-da» — слитно («şehirde»). 2) Глагол «kaynaklanmak» строго управляет исходным падежом «-dan/-den». 3) «yazım» — орфография, а «yazı» — текст/письмо.",
+      "wrongUzbekTransfer": "Bu sorunda plansız tüketime kaynaklanıyor. (❌)",
+      "naturalTurkish": "Bu sorun da plansız tüketimden kaynaklanıyor."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Maqola tuzoqlari!",
+      "badgeRu": "Ложный друг · Ловушки в статьях!",
+      "title": "teşvik ≠ tashvish!  kalıcı ≠ qolib ketuvchi!  sorun ≠ savol!",
+      "titleRu": "teşvik — поощрение (НЕ тревога!), kalıcı — долгосрочный, sorun — проблема!",
+      "turkishText": "teşvik etmek  |  endişe · kaygı  |  kalıcı çözüm  |  sorun ≠ soru",
+      "pronunciation": "[teş-VİK et-mek ≠ tashvish · ka-lı-CI = barqaror/doimiy · so-RUN ≠ so-RU]",
+      "uzExplanation": "O‘zbek o‘quvchilari maqolada «tashvish» demoqchi bo‘lib «teşvik» yozib qo‘yishadi — aslida «teşvik etmek» rag‘batlantirmoq degani («tashvish» = «endişe / kaygı»). Shuningdek, «kalıcı» salbiy «qolib ketuvchi» emas, ijobiy «doimiy, barqaror» ma’nosini beradi; «sorun» — muammo, «soru» — savol!",
+      "ruExplanation": "«teşvik etmek» означает «поощрять, стимулировать», а узбекское «tashvish» (тревога) по-турецки — «endişe / kaygı». «kalıcı» — «устойчивый, долгосрочный», а «sorun» — «проблема» (в отличие от «soru» — «вопрос»).",
+      "wrongUzbekTransfer": "Bu trafik sorusu herkeste büyük teşvik yaratıyor. (❌)",
+      "naturalTurkish": "Bu trafik sorunu herkeste büyük endişe yaratıyor; bu yüzden toplu taşıma teşvik edilmeli."
+    }
+  ],
+  "grammarLab": {
+    "title": "Yechim sifati va nominalizatsiya zanjiri: uygula → uygulan → uygulanabil → uygulanabilir → uygulanabilirlik",
+    "titleRu": "Цепочка образования прилагательного и существительного решения: uygula → uygulan → uygulanabil → uygulanabilir → uygulanabilirlik",
+    "root": "uygula",
+    "rootMeaningUz": "tatbiq etmoq, qo‘llamoq",
+    "rootMeaningRu": "применять, внедрять",
+    "harmonyType": "2-way + 4-way",
+    "chain": [
+      {
+        "suffix": "-n",
+        "surfaceForm": "uygulan",
+        "triggerVowel": "a (ünlü sonrası edilgen)",
+        "ruleNoteUz": "Unli bilan tugagan «uygula-» fe’liga majhul nisbat (edilgen) qo‘shimchasi «-n» shaklida ulanadi: «tatbiq etilmoq».",
+        "ruleNoteRu": "К глаголу на гласную «uygula-» пассивный залог присоединяется в форме «-n»: «применяться».",
+        "meaningUz": "tatbiq etilmoq, amalga oshirilmoq",
+        "meaningRu": "применяться, осуществляться"
+      },
+      {
+        "suffix": "-abil",
+        "surfaceForm": "uygulanabil",
+        "triggerVowel": "a (kalın) → -abil",
+        "ruleNoteUz": "Imkoniyat qo‘shimchasi «-abil» qo‘shilib «amalga oshirilishi mumkin bo‘lmoq» ma’nosini beradi.",
+        "ruleNoteRu": "Аффикс возможности «-abil» добавляет значение «мочь быть осуществлённым».",
+        "meaningUz": "amalga oshirilishi mumkin bo‘lmoq",
+        "meaningRu": "быть осуществимым"
+      },
+      {
+        "suffix": "-ir",
+        "surfaceForm": "uygulanabilir",
+        "triggerVowel": "i (ince, düz) → -ir",
+        "ruleNoteUz": "Hozirgi-kelasi sifatdosh «-ir» ulanib, ot oldidan aniqlovchi bo‘lib keladigan «uygulanabilir öneri» (real taklif) sifatini yaratadi.",
+        "ruleNoteRu": "Причастный аффикс «-ir» превращает основу в прилагательное-определение: «uygulanabilir öneri» (осуществимое предложение).",
+        "meaningUz": "amalga oshirish mumkin bo‘lgan, real",
+        "meaningRu": "осуществимый, применимый на практике"
+      },
+      {
+        "suffix": "-lik",
+        "surfaceForm": "uygulanabilirlik",
+        "triggerVowel": "i (ince, düz) → -lik",
+        "ruleNoteUz": "Mavhum ot yasovchi «-lik» qo‘shilib tahliliy maqolalarda ishlatiladigan «amaliy bajariluvchanlik» otini hosil qiladi.",
+        "ruleNoteRu": "Суффикс «-lik» образует отвлечённое существительное «реализуемость, применимость».",
+        "meaningUz": "amaliy tatbiq etilish imkoniyati",
+        "meaningRu": "осуществимость, практическая применимость"
+      }
+    ],
+    "challengePromptUz": "«Shahar hokimiyati tomonidan velosipeddan foydalanish rag‘batlantirilishi kerak» gapida majhul + zarurat shakli qaysi?",
+    "challengePromptRu": "Выберите верную форму пассива с долженствованием для предложения «Использование велосипедов должно поощряться муниципалитетом»:",
+    "challengeStem": "Belediye tarafından bisiklet kullanımı ___ (teşvik et- + edilgen + -meli)",
+    "challengeOptions": [
+      "teşvik edilmeli",
+      "teşvik etmeli",
+      "teşvik edilseydi",
+      "teşvik edilmiş"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "«belediye tarafından» majhul (edilgen) tuzilmani talab qiladi: «et-» → «edil-» + zarurat «-meli» → «teşvik edilmeli».",
+    "explanationRu": "Конструкция «belediye tarafından» требует пассивного залога «edil-» с аффиксом долженствования «-meli»: «teşvik edilmeli»."
+  },
+  "speaking": {
+    "scenario": "Yozuv ustaxonasida 120+ so‘zlik maqolangizning muammo–sabab–yechim rejasini bir daqiqada og‘zaki taqdim etish",
+    "scenarioRu": "Минутная устная презентация плана статьи «проблема — причина — решение» в мастерской письма",
+    "targetPhrase": "Öncelikle şehir içi trafik yoğunluğunun temel nedenlerini günlük hayattan örnekleyerek açıklayacağım; bunun sonucunda uygulanabilir ve kalıcı iki çözüm önerisi sunup yazıyı kısa bir özetle sonuçlandıracağım.",
+    "pronunciationGuide": "[ön-ce-LİK-le şe-HİR i-çi tra-FİK yo-un-lu-u-nun te-MEL ne-den-le-ri-ni gün-LÜK ha-yat-tan ör-nek-le-YE-rek a-çık-la-ya-CA-ım · bu-NUN so-nu-cun-DA uy-gu-la-na-bi-LİR ve ka-lı-CI i-Kİ çö-ZÜM ö-ne-ri-si su-NUP ya-zı-YI kı-SA bir ö-ZET-le so-nuç-lan-dı-ra-CA-ım]",
+    "meaningUz": "Eng avvalo shahar ichidagi tirbandlikning asosiy sabablarini kundalik hayotdan misollar keltirib tushuntiraman; buning natijasida amalga oshirish mumkin bo‘lgan va barqaror ikkita yechim taklifini berib, maqolani qisqa xulosa bilan yakunlayman.",
+    "meaningRu": "Прежде всего я объясню основные причины городских пробок на примерах из повседневной жизни; в результате предложу два осуществимых и долгосрочных решения и завершу статью кратким итогом.",
+    "roleplayPromptTr": "Yazacağın sorun-neden-çözüm makalesi için hangi güncel konuyu seçtin? Giriş, gelişme ve sonuç paragraflarında sırasıyla nelerden bahsedeceksin?",
+    "roleplayPromptUz": "Yozmoqchi bo‘lgan muammo–sabab–yechim maqolang uchun qaysi dolzarb mavzuni tanlading? Kirish, asosiy qism va xulosa xatboshilarida navbat bilan nimalar haqida so‘z yuritasan?",
+    "roleplayPromptRu": "Какую актуальную тему ты выбрал для статьи «проблема — причина — решение»? О чём ты последовательно расскажешь во введении, основной части и заключении?",
+    "modelReplies": [
+      "Gençler arasında artan ekran bağımlılığı üzerine yazmayı planlıyorum. Giriş paragrafında bu alışkanlığın uyku kalitesi üzerindeki olumsuz etkisini tanıtacağım; gelişme bölümünde ilk olarak bildirimlerin dikkati bölmesini, ikinci olarak ise düzenli spor ve okul seminerleriyle gençlerin nasıl bilinçlendirilebileceğini ele alacağım.",
+      "Ben büyük şehirlerdeki su israfını seçtim. Öncelikle eski şebeke borularından ve plansız tüketimden kaynaklanan temel nedenleri örnekleyeceğim; dolayısıyla altyapı yatırımı ve okullarda tasarruf eğitimi gibi iki kalıcı çözüm önerisi sunup sonuç itibarıyla ortak sorumluluğu vurgulayacağım."
+    ],
+    "tipsUz": [
+      "Og‘zaki reja aytayotganda «öncelikle, ilk olarak, ikinci olarak, dolayısıyla, sonuç itibarıyla» iboralaridan keyin qisqa pauza qilsangiz, nutqingiz ancha ravon va tartibli eshitiladi.",
+      "«kaynaklandığını» [kay-nak-lan-dı-ı-nı] va «açıklığa kavuşturmak» kabi uzun birikmalarda «ğ» tovushini cho‘zib yumshoq talaffuz qiling."
+    ],
+    "tipsRu": [
+      "Делайте короткую паузу после связующих слов «öncelikle, ilk olarak, ikinci olarak, dolayısıyla, sonuç itibarıyla» — речь сразу станет чёткой и структурированной.",
+      "В длинных выражениях вроде «kaynaklandığını» и «açıklığa kavuşturmak» произносите «ğ» мягко, слегка удлиняя предшествующий гласный."
+    ]
+  },
+  "reading": {
+    "title": "Yirik shaharlarda oziq-ovqat isrofi: asosiy sabablar va barqaror yechim takliflari",
+    "titleRu": "Пищевые отходы в мегаполисах: основные причины и долгосрочные решения",
+    "passageTr": "Son yıllarda büyük şehirlerde yaşam temposu hızlandıkça gıda israfı hem ekonomik hem de çevresel açıdan son derece ciddi ve yaygın bir sorun hâline gelmiştir. Araştırmacılar her gün tonlarca taze sebzenin, ekmeğin ve pişmiş yemeğin tüketilmeden çöpe atıldığını belirtmektedir. Bu durum yalnızca aile bütçelerini zorlamakla kalmamakta, aynı zamanda su ve enerji kaynaklarının boşa harcanmasını da beraberinde getirmektedir.\n\nBu sorunun kökenine indiğimizde başlıca iki temel neden öne çıkmaktadır. İlk olarak, plansız alışveriş alışkanlığı ve indirim kampanyalarının cazibesi tüketicilerin ihtiyaçlarından çok daha fazla ürün almasını tetiklemektedir. Buzdolabında unutulan gıdalar kısa sürede bozulmakta; bunun sonucunda yenilebilir durumdaki pek çok ürün değerlendirilemeden atılmaktadır. İkinci olarak, restoran ve yemekhanelerde standart porsiyonların gereğinden büyük tutulması ile depolama zincirindeki aksaklıklar kayıpları belirgin biçimde artırmaktadır. Dolayısıyla sorunun hem bireysel alışkanlıklardan hem de kurumsal eksikliklerden kaynaklandığını söylemek mümkündür.\n\nGıda israfını azaltmak için geçici kampanyalar yerine uygulanabilir ve kalıcı önlemler alınmalıdır. Öncelikle belediyeler ve okullar ortak projelerle vatandaşları doğru saklama yöntemleri ve haftalık alışveriş listesi hazırlama konusunda bilinçlendirmelidir. Ayrıca yerel yönetimler fazla gıdayı ihtiyaç sahipleriyle paylaşan dijital platformlara kaynak ayırıp bu girişimleri teşvik edebilir. Restoranların küçük porsiyon seçenekleri sunması ve gıda depolarının düzenli olarak denetlenmesi de atık miktarını hızla azaltacak etkili adımlardır.\n\nSonuç itibarıyla gıda israfı ihmal edildiğinde ağır ekonomik ve ekolojik sonuçlar doğuran küresel bir meseledir. Kısacası, bireylerin bilinçli alışveriş yapması ile kurumların düzenli denetim ve altyapı yatırımlarını birleştirmesi sayesinde bu sorun önemli ölçüde hafifletilebilir. Herkes kendi mutfağından başlayarak küçük bir adım atarsa geleceğimiz için büyük bir olumlu etki yaratabiliriz.",
+    "question": {
+      "id": "q_tr_b1_27_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Maqolaning ikkinchi xatboshisiga ko‘ra yirik shaharlarda oziq-ovqat isrofining ikkita asosiy sababi nima?",
+      "textRu": "Согласно второму абзацу статьи, какие две основные причины лежат в основе проблемы пищевых отходов в мегаполисах?",
+      "options": [
+        "Yangi do‘konlar sonining kamayishi va mahsulot narxlarining haddan tashqari arzonligi",
+        "Rejasiz xarid odati (ortiqcha mahsulot olish) hamda restoran porsiyalarining me’yordan kattaligi va saqlash zanjiridagi uzilishlar",
+        "Faqat fuqarolarning uyda ovqat pishirmasligi va jamoat transporti yetishmasligi",
+        "Qishloq xo‘jaligi mahsulotlarining yetarli yetishtirilmasligi va sovutkichlarning qimmatligi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ikkinchi xatboshida «İlk olarak, plansız alışveriş alışkanlığı...» va «İkinci olarak, restoran ve yemekhanelerde standart porsiyonların gereğinden büyük tutulması ile depolama zincirindeki aksaklıklar...» aniq sabablar sifatida ko‘rsatilgan.",
+      "explanationRu": "Во втором абзаце чётко названы две причины: незапланированные покупки («plansız alışveriş») и чрезмерно большие стандартные порции в заведениях вместе со сбоями хранения.",
+      "explanations": [
+        "Matnda do‘konlar soni kamayishi yoki arzonlik sabab sifatida tilga olinmagan.",
+        "To‘g‘ri! Ham shaxsiy odatlar (plansız alışveriş), ham tashkiliy kamchiliklar (katta porsiyalar va saqlashdagi uzilishlar) aynan ko‘rsatilgan.",
+        "Jamoat transporti bu maqola mavzusi emas.",
+        "Matnda yetishmovchilik emas, aksincha ortiqcha sotib olib isrof qilish muammosi tahlil qilingan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_b1_27_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Uchinchi xatboshida muallif oziq-ovqat isrofiga qarshi qaysi chora-tadbirlarni real va barqaror («uygulanabilir ve kalıcı») yechim sifatida taklif etadi?",
+        "textRu": "Какие меры в третьем абзаце автор предлагает как осуществимые и долгосрочные («uygulanabilir ve kalıcı») решения?",
+        "options": [
+          "Faqat bir martalik chegirma aksiyalarini ko‘paytirish va restoranlarni yopish",
+          "Oziq-ovqat mahsulotlariga qat’iy kvota joriy etib, barcha supermarketlarni yopish",
+          "Aholini xabardor qilish, ortiqcha oziq-ovqatni ulashuvchi raqamli platformalarni rag‘batlantirish, kichik porsiya tanlovi va omborlarni muntazam nazorat qilish",
+          "Shaharlarda yangi sovutkich zavodlari qurish va faqat quruq oziq-ovqat sotish"
+        ],
+        "correctIndex": 2,
+        "explanation": "Uchinchi xatboshida fuqarolarni xabardor qilish («bilinçlendirmelidir»), raqamli platformalarga mablag‘ ajratib rag‘batlantirish («kaynak ayırıp teşvik edebilir»), kichik porsiyalar taklif etish va omborlarni muntazam tekshirish («düzenli olarak denetlenmesi») sanab o‘tilgan.",
+        "explanationRu": "В третьем абзаце предложены просвещение граждан, поддержка цифровых платформ обмена едой, опция малых порций и регулярный контроль складов.",
+        "explanations": [
+          "Muallif aksincha vaqtinchalik («geçici») aksiyalar yetarli emasligini ta’kidlaydi.",
+          "Supermarketlarni yopish yoki kvota haqida matnda hech narsa deyilmagan.",
+          "To‘g‘ri! Ushbu to‘rtta amaliy chora uchinchi xatboshida ketma-ket bayon etilgan.",
+          "Sovutkich zavodlari yoki faqat quruq oziq-ovqat sotish matnda mavjud emas."
+        ]
+      },
+      {
+        "id": "q_tr_b1_27_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Maqola tuzilmasi va bog‘lovchi iboralariga ko‘ra to‘rtinchi xatboshi («Sonuç itibarıyla... Kısacası...») qanday vazifani bajaradi?",
+        "textRu": "Какую роль в структуре статьи выполняет четвёртый абзац, начинающийся с «Sonuç itibarıyla...» и «Kısacası...»?",
+        "options": [
+          "Yangi muammo — suv transporti narxlarini muhokama qilishni boshlaydi",
+          "Yangi mavzu ochmasdan, asosiy xulosani qisqa jamlaydi va yakuniy umidli chaqiriq bilan maqolani tugatadi",
+          "Birinchi xatboshidagi dalillarni inkor etib, muammo jiddiy emasligini isbotlaydi",
+          "Faqat restoran egalariga qaratilgan statistik jadval keltiradi"
+        ],
+        "correctIndex": 1,
+        "explanation": "To‘rtinchi xatboshi klassik «sonuç paragrafı» bo‘lib, «Sonuç itibarıyla» va «Kısacası» iboralari bilan shaxsiy va tashkiliy choralarni jamlaydi hamda «Herkes kendi mutfağından başlayarak...» degan umidli chaqiriq bilan yakunlaydi.",
+        "explanationRu": "Четвёртый абзац — образцовое заключение: через «Sonuç itibarıyla» и «Kısacası» он обобщает личные и институциональные меры и завершает текст обнадёживающим призывом.",
+        "explanations": [
+          "Xulosa xatboshisida hech qanday yangi mavzu kiritilmagan.",
+          "To‘g‘ri! Bu namunaviy «sonuç paragrafı»ning aynan o‘zi: umumlashtirish + umidli yakun.",
+          "Muallif muammoning jiddiy ekanini yana bir bor tasdiqlaydi, inkor etmaydi.",
+          "Matnda statistik jadval mavjud emas."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_b1_27_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "medium",
+      "text": "Muammo–sabab maqolasidagi gapda «kaynaklanmak» fe’lini hozirgi zamon 3-shaxs birlik (-ıyor) shaklida yozing («...dan kelib chiqmoqda»):",
+      "textRu": "Впишите глагол «kaynaklanmak» в форме 3-го лица ед. ч. настоящего времени (-ıyor) в предложении из статьи о причинах проблемы:",
+      "blankTemplate": "Büyük şehirlerdeki sabah trafiği büyük ölçüde herkesin aynı saatte özel araçla yola çıkmasından ___ (kaynaklan- + -ıyor).",
+      "acceptedAnswers": [
+        "kaynaklanıyor",
+        "Kaynaklanıyor"
+      ],
+      "explanation": "«kaynaklan-» o‘zagining oxirgi unlisi qalin va lablanmagan «a» bo‘lgani uchun hozirgi zamon qo‘shimchasi «-ıyor» shaklida qo‘shiladi: «kaynaklanıyor».",
+      "explanationRu": "Последняя гласная основы «kaynaklan-» — твёрдая негубная «a», поэтому добавляется «-ıyor»: «kaynaklanıyor».",
+      "wrongFeedback": "«kaynaklan-» fe’liga 4-yo‘nalishli unli uyg‘unligida «-ıyor» qo‘shing: kaynaklanıyor.",
+      "wrongFeedbackRu": "Присоедините к «kaynaklan-» аффикс настоящего времени «-ıyor»: kaynaklanıyor."
+    },
+    "freePrompt": {
+      "id": "q_tr_b1_27_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 120,
+      "text": "Quyidagi ikki dolzarb mavzudan birini tanlab, kamida 120 so‘zlik turkcha muammo–sabab–yechim maqolasi yozing: (A) Yoshlar orasida ekran oldida haddan ortiq vaqt o‘tkazish va uyqu buzilishi, YOKI (B) Yirik shaharlarda transport tirbandligi va havo ifloslanishi. Maqolada 3–4 aniq xatboshi (giriş, sabablar, yechim takliflari, sonuç), kamida 5 ta bog‘lovchi ibora (öncelikle, ilk olarak, ikinci olarak, bunun sonucunda, dolayısıyla, sonuç itibarıyla / kısacası), kamida 2 ta sabab fe’li (kaynaklanmak, tetiklemek, beraberinde getirmek) hamda majhul + zarurat (-ılmalı/-ilmeli) shaklida kamida 2 ta real yechim taklifi bo‘lsin.",
+      "textRu": "Выберите одну из двух актуальных тем и напишите связную турецкую статью не менее 120 слов по структуре «проблема — причина — решение»: (A) чрезмерное экранное время среди молодёжи и нарушение сна ИЛИ (B) городские пробки и загрязнение воздуха. Включите 3–4 чётких абзаца, минимум 5 связующих выражений, минимум 2 глагола причины (kaynaklanmak, tetiklemek, beraberinde getirmek) и минимум 2 реалистичных решения в пассиве с -malı.",
+      "contextSnippet": "Tuzilma qolipi: Son yıllarda ... ciddi bir sorun hâline gelmiştir. | İlk olarak ... kaynaklanmaktadır; bunun sonucunda ... | İkinci olarak ... | Öncelikle ... teşvik edilmeli ve ... denetlenmelidir. | Sonuç itibarıyla / Kısacası ...",
+      "sampleResponse": "Son yıllarda gençler arasında ekran başında uzun saatler geçirmek hem akademik başarıyı hem de uyku düzenini olumsuz etkileyen yaygın bir sorun hâline gelmiştir. Pek çok öğrenci gece geç saatlere kadar telefon kullandığı için sabahları yorgun uyanmakta ve derslerine odaklanmakta zorlanmaktadır.\n\nBu durumun başlıca iki temel nedeni bulunmaktadır. İlk olarak, sosyal medya uygulamalarındaki sürekli bildirimler ve kısa videolar gençlerin dikkatini hızla dağıtarak ekran süresinin artmasını tetiklemektedir. İkinci olarak, şehirlerde ücretsiz spor ve sanat alanlarının yetersiz olması boş zamanların evde telefon karşısında geçirilmesine yol açmaktadır. Bunun sonucunda gençlerde hem kronik yorgunluk hem de sosyal içe kapanma gibi ciddi sorunlar ortaya çıkmaktadır.\n\nKalıcı bir iyileşme sağlamak için uygulanabilir önlemler alınmalıdır. Öncelikle okullarda dijital denge seminerleri düzenlenerek öğrenciler bilinçlendirilmelidir. Ayrıca belediyeler gençlik merkezlerine ve spor kulüplerine daha fazla kaynak ayırarak ekran dışı etkinlikleri teşvik etmelidir. Aileler de akşam saatlerinde ortak ekransız zaman kuralları koyarsa olumlu etki kısa sürede görülecektir.\n\nSonuç itibarıyla aşırı ekran kullanımı yalnızca bireysel bir alışkanlık değil, ortak çaba gerektiren toplumsal bir meseledir. Kısacası, eğitim ve güçlü sosyal altyapı sayesinde gençlerimizi daha sağlıklı ve üretken bir geleceğe hazırlayabiliriz.",
+      "rubricCriteria": [
+        {
+          "id": "b1_27_w_c1",
+          "labelUz": "Matn kamida 120 ta tabiiy turkcha so‘zdan iborat va aniq giriş – sabablar – yechimlar – sonuç xatboshilariga ajratilgan",
+          "labelRu": "Объём не менее 120 турецких слов, чёткое деление на введение, причины, решения и заключение"
+        },
+        {
+          "id": "b1_27_w_c2",
+          "labelUz": "Kamida 5 ta bog‘lovchi ibora (öncelikle, ilk olarak, ikinci olarak, bunun sonucunda, dolayısıyla, sonuç itibarıyla, kısacası) mantiqiy o‘rnida ishlatilgan",
+          "labelRu": "Уместно употреблены минимум 5 логических связок (öncelikle, ilk olarak, ikinci olarak, bunun sonucunda, dolayısıyla, sonuç itibarıyla, kısacası)"
+        },
+        {
+          "id": "b1_27_w_c3",
+          "labelUz": "Sabablar (-dan kaynaklanmak, tetiklemek, beraberinde getirmek) va real yechimlar (majhul + -malı/-meli, teşvik etmek, bilinçlendirmek, kaynak ayırmak) aniq ifodalangan",
+          "labelRu": "Причины и осуществимые решения сформулированы с целевой лексикой и пассивно-модальными конструкциями B1"
+        },
+        {
+          "id": "b1_27_w_c4",
+          "labelUz": "Turkcha imlo («de/da» bog‘lovchisi alohida, to‘g‘ri tinish belgilari) va xulosa xatboshisida yangi mavzu ochmaslik talabi bajarilgan",
+          "labelRu": "Соблюдены орфография (раздельное «de/da», пунктуация) и правило отсутствия новых тем в заключении"
+        }
+      ],
+      "explanation": "Namunaviy 170+ so‘zlik maqolada to‘rt xatboshili mantiqiy oqim, barcha asosiy bog‘lovchi iboralar, sabab fe’llari, majhul-zarurat yechimlari va to‘g‘ri «de» imlosi mukammal jamlangan.",
+      "explanationRu": "Образец статьи (170+ слов) демонстрирует четырёхабзацную структуру, логические связки, глаголы причины, пассивно-модальные решения и точную орфографию."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_b1_27_trap",
+      "skillDomain": "writing",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek talaba maqolada «Tirbandlik muammosi fuqarolarda katta tashvish uyg‘otmoqda; shu bois mahalliy hokimiyatlar jamoat transportini rag‘batlantirishi kerak» gapini yozishda uchta soxta ekvivalent tuzog‘iga («soru/sorun», «teşvik/endişe») tushib qoldi. Barcha xatolari tuzatilgan to‘g‘ri turkcha gapni tanlang:",
+      "textRu": "Ученик допустил три ошибки ложных друзей («soru/sorun», «teşvik/endişe») при написании фразы «Проблема пробок вызывает у граждан большую тревогу; поэтому местные власти должны поощрять общественный транспорт». Выберите полностью верный вариант:",
+      "sentenceWithError": "Trafik sorusu vatandaşlarda büyük bir teşvik yaratıyor; bu yüzden yerel yönetimler toplu taşımayı kaygı etmelidir.",
+      "options": [
+        "Trafik sorusu vatandaşlarda büyük bir endişe yaratıyor; bu yüzden yerel yönetimler toplu taşımayı teşvik etmelidir.",
+        "Trafik sorunu vatandaşlarda büyük bir teşvik yaratıyor; bu yüzden yerel yönetimler toplu taşımayı endişe etmelidir.",
+        "Trafik sorunu vatandaşlarda büyük bir endişe yaratıyor; bu yüzden yerel yönetimler toplu taşımayı teşvik etmelidir.",
+        "Trafik sorunu vatandaşlarda büyük bir kaygı yaratıyor; bu yüzden yerel yönetimler toplu taşımayı soru etmelidir."
+      ],
+      "correctIndex": 2,
+      "explanation": "«muammo» = «sorun» (soru — savol!), «tashvish/xavotir» = «endişe / kaygı» (teşvik emas!), «rag‘batlantirmoq» = «teşvik etmek»dir.",
+      "explanationRu": "«проблема» = «sorun» (а не «soru» — вопрос), «тревога» = «endişe / kaygı», а «поощрять» = «teşvik etmek».",
+      "explanations": [
+        "Bu variantda «trafik sorusu» («tirbandlik savoli») xatosi hali ham tuzatilmagan.",
+        "«teşvik yaratıyor» va «endişe etmelidir» ma’nolari teskari almashtirib qo‘yilgan.",
+        "To‘g‘ri! «trafik sorunu», «endişe yaratıyor» va «teşvik etmelidir» uchala tuzoqni ham aniq tuzatadi.",
+        "«soru etmelidir» turk tilida bunday ma’noda ishlatilmaydi."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_b1_27_001",
+      "lemma": "makale",
+      "pos": "isim",
+      "uz": "maqola",
+      "ru": "статья",
+      "exampleTr": "B1 düzeyinde düzenli bir makale yazarken her paragrafın tek bir ana fikre odaklanmasına dikkat etmeliyiz.",
+      "exampleUz": "B1 darajasida tartibli maqola yozayotganda har bir xatboshi bitta asosiy g‘oyaga qaratilishiga e’tibor berishimiz kerak.",
+      "exampleRu": "При написании связной статьи уровня B1 следует следить за тем, чтобы каждый абзац был посвящён одной главной мысли.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_002",
+      "lemma": "paragraf",
+      "pos": "isim",
+      "uz": "xatboshi, abzas",
+      "ru": "абзац",
+      "exampleTr": "Sorunu tanıttıktan sonra nedenleri ayrı bir paragraf içinde sıralamak okuyucunun metni takip etmesini kolaylaştırır.",
+      "exampleUz": "Muammoni tanishtirgandan so‘ng sabablarni alohida xatboshida sanash o‘quvchiga matnni kuzatishni osonlashtiradi.",
+      "exampleRu": "Перечисление причин в отдельном абзаце после постановки проблемы облегчает читателю восприятие текста.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_003",
+      "lemma": "giriş paragrafı",
+      "pos": "tamlama",
+      "uz": "kirish xatboshisi",
+      "ru": "вводный абзац",
+      "exampleTr": "Etkili bir giriş paragrafı güncel sorunun önemini kısaca açıklar ve okuyucunun dikkatini hemen çeker.",
+      "exampleUz": "Ta’sirli kirish xatboshisi dolzarb muammoning ahamiyatini qisqacha tushuntiradi va o‘quvchi e’tiborini darhol tortadi.",
+      "exampleRu": "Удачный вводный абзац кратко объясняет значимость актуальной проблемы и сразу привлекает внимание читателя.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_004",
+      "lemma": "gelişme bölümü",
+      "pos": "tamlama",
+      "uz": "asosiy qism (insho yoki maqolada)",
+      "ru": "основная часть (статьи, сочинения)",
+      "exampleTr": "Yazının gelişme bölümünde önce trafik yoğunluğunun sebeplerini, sonra uygulanabilir çözüm önerilerini ele aldım.",
+      "exampleUz": "Maqolaning asosiy qismida avval yo‘l tirbandligining sabablarini, so‘ngra amalga oshirish mumkin bo‘lgan yechim takliflarini yoritdim.",
+      "exampleRu": "В основной части статьи я сначала разобрал причины пробок, а затем изложил осуществимые предложения по решению.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_005",
+      "lemma": "sonuç paragrafı",
+      "pos": "tamlama",
+      "uz": "xulosa xatboshisi",
+      "ru": "заключительный абзац",
+      "exampleTr": "Sonuç paragrafında yeni bir konu açmak yerine temel önerileri kısa ve güçlü cümlelerle toparlamak gerekir.",
+      "exampleUz": "Xulosa xatboshisida yangi mavzu ochish o‘rniga asosiy takliflarni qisqa va ta’sirli gaplar bilan jamlash lozim.",
+      "exampleRu": "В заключительном абзаце вместо ввода новой темы нужно кратко и выразительно подытожить основные предложения.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_006",
+      "lemma": "taslak",
+      "pos": "isim",
+      "uz": "qoralama, dastlabki reja",
+      "ru": "черновик, набросок плана",
+      "exampleTr": "Yazmaya başlamadan önce beş dakikada küçük bir taslak çıkarmak yüz yirmi kelimelik akıcı bir metin kurmayı kolaylaştırır.",
+      "exampleUz": "Yozishni boshlashdan oldin besh daqiqada kichik qoralama tuzib olish yuz yigirma so‘zlik ravon matn qurishni osonlashtiradi.",
+      "exampleRu": "Составление краткого наброска за пять минут до начала письма помогает легко выстроить связный текст на сто двадцать слов.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_007",
+      "lemma": "akış",
+      "pos": "isim",
+      "uz": "bayon izchilligi, matn oqimi",
+      "ru": "связность, плавность изложения",
+      "exampleTr": "Uygun geçiş ifadeleri kullanmak cümleler arasındaki mantıksal akışı belirgin biçimde güçlendirir.",
+      "exampleUz": "O‘rinli bog‘lovchi iboralardan foydalanish gaplar o‘rtasidagi mantiqiy izchillikni sezilarli kuchaytiradi.",
+      "exampleRu": "Использование уместных слов-связок заметно усиливает логическую связность между предложениями.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_008",
+      "lemma": "tutarlı",
+      "pos": "sıfat",
+      "uz": "izchil, mantiqan uyg‘un",
+      "ru": "последовательный, логичный, связный",
+      "exampleTr": "Yazar tüm makale boyunca aynı bakış açısını koruyarak son derece tutarlı bir değerlendirme yaptı.",
+      "exampleUz": "Muallif butun maqola davomida bir xil nuqtayi nazarni saqlab nihoyatda izchil tahlil qildi.",
+      "exampleRu": "На протяжении всей статьи автор придерживался единой позиции и дал весьма последовательную оценку.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_009",
+      "lemma": "tutarlılık",
+      "pos": "isim",
+      "uz": "izchillik, mantiqiy muvofiqlik",
+      "ru": "последовательность, логическая связность",
+      "exampleTr": "Yazma sınavlarında kelime çeşitliliği kadar paragraflar arasındaki anlam tutarlılığı da yüksek puan kazandırır.",
+      "exampleUz": "Yozma imtihonlarda so‘z boyligi qatori xatboshilar o‘rtasidagi ma’no izchilligi ham yuqori ball keltiradi.",
+      "exampleRu": "На письменных экзаменах логическая связность между абзацами приносит высокие баллы наравне с разнообразием лексики.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_010",
+      "lemma": "bütünlük",
+      "pos": "isim",
+      "uz": "yaxlitlik, butunlik",
+      "ru": "целостность, единство",
+      "exampleTr": "Konuyla ilgisiz örnekleri metinden çıkarınca yazının anlatım bütünlüğü hemen göze çarpmaya başladı.",
+      "exampleUz": "Mavzuga aloqasiz misollarni matndan chiqarib tashlagach, inshoning bayon yaxlitligi darhol ko‘zga tashlana boshladi.",
+      "exampleRu": "Когда из текста убрали не относящиеся к теме примеры, сразу стала заметна целостность изложения.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_011",
+      "lemma": "bağlantı ifadesi",
+      "pos": "tamlama",
+      "uz": "bog‘lovchi ibora, o‘tish iborasi",
+      "ru": "связующее выражение, слово-связка",
+      "exampleTr": "«Öncelikle» ve «dolayısıyla» gibi her bağlantı ifadesi cümleye net bir mantıksal ilişki kazandırır.",
+      "exampleUz": "«Öncelikle» va «dolayısıyla» kabi har bir bog‘lovchi ibora gapga aniq mantiqiy aloqa bag‘ishlaydi.",
+      "exampleRu": "Каждое связующее выражение вроде «öncelikle» и «dolayısıyla» придаёт предложению чёткую логическую связь.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_012",
+      "lemma": "ilk olarak",
+      "pos": "zarf",
+      "uz": "birinchidan, avvalo",
+      "ru": "во-первых, прежде всего",
+      "exampleTr": "Su israfını azaltmak için ilk olarak eski şebeke borularının yenilenmesi gerektiğini düşünüyorum.",
+      "exampleUz": "Suv isrofini kamaytirish uchun birinchidan eski quvur tarmoqlarini yangilash kerak deb hisoblayman.",
+      "exampleRu": "Я считаю, что для сокращения потерь воды, во-первых, необходимо обновить старые водопроводные трубы.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_013",
+      "lemma": "ikinci olarak",
+      "pos": "zarf",
+      "uz": "ikkinchidan",
+      "ru": "во-вторых",
+      "exampleTr": "İkinci olarak, okullarda çocuklara küçük yaştan itibaren tasarruf bilinci kazandırılmalıdır.",
+      "exampleUz": "Ikkinchidan, maktablarda bolalarga kichik yoshdan boshlab tejamkorlik ongini shakllantirish lozim.",
+      "exampleRu": "Во-вторых, в школах детям с раннего возраста следует прививать культуру бережного отношения к ресурсам.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_014",
+      "lemma": "öncelikle",
+      "pos": "zarf",
+      "uz": "eng avvalo, birinchi navbatda",
+      "ru": "прежде всего, в первую очередь",
+      "exampleTr": "Kalıcı bir çözüm üretmek istiyorsak öncelikle sorunun temel nedenlerini doğru tespit etmeliyiz.",
+      "exampleUz": "Barqaror yechim yaratmoqchi bo‘lsak, eng avvalo muammoning asosiy sabablarini to‘g‘ri aniqlashimiz kerak.",
+      "exampleRu": "Если мы хотим найти долгосрочное решение, прежде всего нужно правильно определить основные причины проблемы.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_015",
+      "lemma": "bunun sonucunda",
+      "pos": "ifade",
+      "uz": "buning natijasida",
+      "ru": "в результате этого, вследствие этого",
+      "exampleTr": "Şehir merkezinde otopark sayısı yetersiz kalıyor; bunun sonucunda ara sokaklarda trafik sık sık kilitleniyor.",
+      "exampleUz": "Shahar markazida avtoturargohlar soni yetishmayapti; buning natijasida ichki ko‘chalarda tirbandlik tez-tez yuzaga kelmoqda.",
+      "exampleRu": "В центре города не хватает парковочных мест; в результате этого на переулках часто образуются заторы.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_016",
+      "lemma": "dolayısıyla",
+      "pos": "bağlaç",
+      "uz": "binobarin, shu sababli",
+      "ru": "следовательно, поэтому",
+      "exampleTr": "Ekran başında uzun saatler geçirmek uyku kalitesini bozar; dolayısıyla ertesi gün ders başarısı düşer.",
+      "exampleUz": "Ekran qarshisida uzoq soatlab o‘tirish uyqu sifatini buzadi; shu sababli ertasi kuni dars samaradorligi pasayadi.",
+      "exampleRu": "Долгие часы перед экраном ухудшают качество сна; следовательно, на следующий день падает успеваемость.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_017",
+      "lemma": "sonuç itibarıyla",
+      "pos": "ifade",
+      "uz": "yakuniy natijada, pirovardida",
+      "ru": "в конечном счёте, в итоге",
+      "exampleTr": "Sonuç itibarıyla hem bireylerin hem de yerel yönetimlerin ortak hareket etmesi bu sorunu kökten çözecektir.",
+      "exampleUz": "Yakuniy natijada ham fuqarolar, ham mahalliy hokimiyatlarning birgalikda harakat qilishi bu muammoni tubdan hal etadi.",
+      "exampleRu": "В конечном счёте совместные действия граждан и местных властей помогут радикально решить эту проблему.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_018",
+      "lemma": "kısacası",
+      "pos": "zarf",
+      "uz": "qisqasi, muxtasar aytganda",
+      "ru": "короче говоря, одним словом",
+      "exampleTr": "Kısacası, sağlıklı beslenme ve düzenli yürüyüş büyük şehir stresini azaltmanın en ucuz yoludur.",
+      "exampleUz": "Qisqasi, sog‘lom ovqatlanish va muntazam piyoda yurish katta shahar stressini kamaytirishning eng arzon yo‘lidir.",
+      "exampleRu": "Короче говоря, здоровое питание и регулярная ходьба — самый доступный способ снизить стресс большого города.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_019",
+      "lemma": "genel olarak",
+      "pos": "zarf",
+      "uz": "umuman olganda",
+      "ru": "в целом, вообще говоря",
+      "exampleTr": "Genel olarak değerlendirildiğinde yeni geri dönüşüm projesi mahalle sakinleri tarafından olumlu karşılandı.",
+      "exampleUz": "Umuman olganda baholanganda, yangi qayta ishlash loyihasi mahalla aholisi tomonidan ijobiy kutib olindi.",
+      "exampleRu": "Если оценивать в целом, новый проект по переработке отходов был положительно встречен жителями района.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_020",
+      "lemma": "özellikle",
+      "pos": "zarf",
+      "uz": "ayniqsa, xususan",
+      "ru": "особенно, в частности",
+      "exampleTr": "Gürültü kirliliği özellikle hastane ve okul çevrelerinde yaşayan insanları olumsuz etkiliyor.",
+      "exampleUz": "Shovqin ifloslanishi ayniqsa shifoxona va maktab atrofida yashovchi insonlarga salbiy ta’sir ko‘rsatmoqda.",
+      "exampleRu": "Шумовое загрязнение особенно негативно сказывается на людях, живущих рядом с больницами и школами.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_021",
+      "lemma": "başlıca",
+      "pos": "sıfat",
+      "uz": "asosiy, bosh, eng muhim",
+      "ru": "основной, главный",
+      "exampleTr": "Hava kirliliğinin başlıca sebepleri arasında eski araçların yoğun kullanımı ve sanayi dumanı yer alır.",
+      "exampleUz": "Havo ifloslanishining asosiy sabablari qatorida eski avtomobillardan ko‘p foydalanish va sanoat tutuni turadi.",
+      "exampleRu": "К основным причинам загрязнения воздуха относятся активное использование старых машин и промышленные выбросы.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_022",
+      "lemma": "temel neden",
+      "pos": "tamlama",
+      "uz": "asosiy sabab, tub sabab",
+      "ru": "основная причина, первопричина",
+      "exampleTr": "Gençlerin kitap okuma süresinin düşmesinin temel nedeni sosyal medya bildirimlerinin dikkati sıkça bölmesidir.",
+      "exampleUz": "Yoshlarning kitob o‘qish vaqti qisqarishining asosiy sababi ijtimoiy tarmoq bildirishnomalari diqqatni tez-tez bo‘lishidir.",
+      "exampleRu": "Основной причиной сокращения времени чтения у молодёжи являются частые уведомления из соцсетей, отвлекающие внимание.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_023",
+      "lemma": "etken",
+      "pos": "isim",
+      "uz": "omil, ta’sir etuvchi sabab",
+      "ru": "фактор, действующая причина",
+      "exampleTr": "Beslenme düzensizliği ve hareketsiz yaşam kronik yorgunluğu artıran en önemli iki etkendir.",
+      "exampleUz": "Tartibsiz ovqatlanish va kamharakat hayot surunkali charchoqni kuchaytiruvchi eng muhim ikki omildir.",
+      "exampleRu": "Нерегулярное питание и малоподвижный образ жизни — два важнейших фактора, усиливающих хроническую усталость.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_024",
+      "lemma": "faktör",
+      "pos": "isim",
+      "uz": "omil, faktor",
+      "ru": "фактор",
+      "exampleTr": "Büyük şehirlerde kira fiyatlarının artmasında nüfus yoğunluğu ve ulaşım kolaylığı gibi pek çok faktör rol oynar.",
+      "exampleUz": "Yirik shaharlarda ijara narxlari oshishida aholi zichligi va transport qulayligi kabi ko‘plab omillar rol o‘ynaydi.",
+      "exampleRu": "В росте цен на аренду в мегаполисах играет роль множество факторов, таких как плотность населения и транспортная доступность.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_025",
+      "lemma": "köken",
+      "pos": "isim",
+      "uz": "ildiz, kelib chiqish manbai",
+      "ru": "корень, исток, происхождение",
+      "exampleTr": "Sorunun kökenine inmeden yapılan geçici düzenlemeler birkaç ay sonra yeniden aynı şikâyetleri doğurur.",
+      "exampleUz": "Muammoning ildiziga yetmasdan qilingan vaqtinchalik tuzatishlar bir necha oydan keyin yana o‘sha shikoyatlarni keltirib chiqaradi.",
+      "exampleRu": "Временные меры без устранения корня проблемы уже через несколько месяцев вновь порождают те же жалобы.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_026",
+      "lemma": "kaynaklanmak",
+      "pos": "fiil",
+      "uz": "kelib chiqmoq, ...dan sabab bo‘lmoq",
+      "ru": "проистекать, возникать вследствие",
+      "exampleTr": "Yaz aylarındaki elektrik kesintileri çoğunlukla eski dağıtım hatlarının aşırı yüklenmesinden kaynaklanıyor.",
+      "exampleUz": "Yoz oylaridagi elektr uzilishlari ko‘pincha eski taqsimlash tarmoqlarining haddan ortiq yuklanishidan kelib chiqadi.",
+      "exampleRu": "Летние перебои с электричеством в основном возникают из-за перегрузки старых распределительных сетей.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_027",
+      "lemma": "tetiklemek",
+      "pos": "fiil",
+      "uz": "qo‘zg‘atmoq, turtki bermoq, avj oldirmoq",
+      "ru": "провоцировать, запускать, вызывать",
+      "exampleTr": "Plansız tüketim alışkanlığı hem bütçe açığını hem de gereksiz atık üretimini tetikliyor.",
+      "exampleUz": "Rejasiz iste’mol odati ham budjet taqchilligini, ham keraksiz chiqindi ko‘payishini avj oldirmoqda.",
+      "exampleRu": "Стихийное потребление провоцирует как нехватку бюджета, так и образование лишних отходов.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_028",
+      "lemma": "beraberinde getirmek",
+      "pos": "fiil",
+      "uz": "o‘zi bilan olib kelmoq, keltirib chiqarmoq",
+      "ru": "влечь за собой, приносить с собой",
+      "exampleTr": "Hızlı nüfus artışı yeni iş olanaklarının yanında konut ve altyapı sorunlarını da beraberinde getiriyor.",
+      "exampleUz": "Aholining tez o‘sishi yangi ish imkoniyatlari bilan birga uy-joy va infratuzilma muammolarini ham o‘zi bilan olib kelmoqda.",
+      "exampleRu": "Быстрый рост населения помимо новых рабочих мест влечёт за собой проблемы жилья и инфраструктуры.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_029",
+      "lemma": "olumsuz etki",
+      "pos": "tamlama",
+      "uz": "salbiy ta’sir",
+      "ru": "негативное влияние, отрицательный эффект",
+      "exampleTr": "Plastik ambalajların doğaya bırakılması deniz canlıları üzerinde uzun yıllar süren olumsuz etki yaratıyor.",
+      "exampleUz": "Plastik qadoqlarning tabiatga tashlanishi dengiz jonzotlariga uzoq yillar davom etadigan salbiy ta’sir ko‘rsatadi.",
+      "exampleRu": "Выброс пластиковой упаковки в природу оказывает многолетнее негативное влияние на морских обитателей.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_030",
+      "lemma": "olumlu etki",
+      "pos": "tamlama",
+      "uz": "ijobiy ta’sir",
+      "ru": "положительное влияние, позитивный эффект",
+      "exampleTr": "Şehir parklarının genişletilmesi mahalle sakinlerinin ruh sağlığı üzerinde çok güçlü bir olumlu etki bırakıyor.",
+      "exampleUz": "Shahar bog‘larining kengaytirilishi mahalla aholisining ruhiy salomatligiga juda kuchli ijobiy ta’sir ko‘rsatadi.",
+      "exampleRu": "Расширение городских парков оказывает очень сильное положительное влияние на психологическое состояние жителей.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_031",
+      "lemma": "etki",
+      "pos": "isim",
+      "uz": "ta’sir, samara",
+      "ru": "влияние, воздействие, эффект",
+      "exampleTr": "Yeni uygulanan hız sınırının kazaları azaltmadaki etkisi altı ay sonra hazırlanan raporda açıkça görüldü.",
+      "exampleUz": "Yangi joriy etilgan tezlik cheklovining avariyalarni kamaytirishdagi ta’siri olti oydan keyingi hisobotda yaqqol ko‘rindi.",
+      "exampleRu": "Эффект нового ограничения скорости на снижение аварийности отчётливо проявился в отчёте спустя полгода.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_032",
+      "lemma": "sonuç doğurmak",
+      "pos": "fiil",
+      "uz": "oqibat keltirib chiqarmoq",
+      "ru": "порождать последствия, приводить к результату",
+      "exampleTr": "Yetersiz uyku ve aşırı kafein tüketimi uzun vadede ciddi sağlık sorunları gibi ağır sonuçlar doğurabilir.",
+      "exampleUz": "Yetarlicha uxlamaslik va haddan tashqari kofein iste’moli uzoq muddatda jiddiy sog‘liq muammolari kabi og‘ir oqibatlarga olib kelishi mumkin.",
+      "exampleRu": "Недосыпание и чрезмерное потребление кофеина в долгосрочной перспективе могут породить тяжёлые последствия для здоровья.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_033",
+      "lemma": "ciddi",
+      "pos": "sıfat",
+      "uz": "jiddiy, salmoqli",
+      "ru": "серьёзный",
+      "exampleTr": "Su kaynaklarının hızla azalması artık ertelenemeyecek kadar ciddi bir küresel sorun hâline geldi.",
+      "exampleUz": "Suv zaxiralarining tez kamayishi endi kechiktirib bo‘lmaydigan darajada jiddiy global muammoga aylandi.",
+      "exampleRu": "Быстрое сокращение водных ресурсов стало настолько серьёзной глобальной проблемой, что её уже нельзя откладывать.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_034",
+      "lemma": "yaygın",
+      "pos": "sıfat",
+      "uz": "keng tarqalgan, ommalashgan",
+      "ru": "распространённый, повсеместный",
+      "exampleTr": "Gençler arasında gece geç saatlere kadar telefon kullanmak son yıllarda oldukça yaygın bir alışkanlığa dönüştü.",
+      "exampleUz": "Yoshlar orasida tungi kech soatlargacha telefondan foydalanish so‘nggi yillarda ancha keng tarqalgan odatga aylandi.",
+      "exampleRu": "Использование телефона до поздней ночи за последние годы стало среди молодёжи весьма распространённой привычкой.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_035",
+      "lemma": "artmak",
+      "pos": "fiil",
+      "uz": "ortmoq, ko‘paymoq, oshmoq",
+      "ru": "расти, увеличиваться",
+      "exampleTr": "Büyük şehirlerde özel araç sayısı her yıl hızla arttığı için mevcut yollar trafiği taşımakta zorlanıyor.",
+      "exampleUz": "Yirik shaharlarda shaxsiy avtomobillar soni har yili tez ortayotgani sababli mavjud yo‘llar oqimni ko‘tarishga qiynalmoqda.",
+      "exampleRu": "Поскольку число личных автомобилей в крупных городах стремительно растёт каждый год, существующие дороги не справляются с потоком.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_036",
+      "lemma": "azalmak",
+      "pos": "fiil",
+      "uz": "kamaymoq, pasaymoq",
+      "ru": "уменьшаться, сокращаться",
+      "exampleTr": "Elektrikli otobüslerin devreye girmesiyle birlikte şehir merkezindeki egzoz gazı oranı gözle görülür biçimde azaldı.",
+      "exampleUz": "Elektrobuslar yo‘lga qo‘yilishi bilan shahar markazidagi chiqindi gaz miqdori ko‘zga ko‘rinarli darajada kamaydi.",
+      "exampleRu": "С запуском электробусов уровень выхлопных газов в центре города заметно уменьшился.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_037",
+      "lemma": "çözüm önerisi",
+      "pos": "tamlama",
+      "uz": "yechim taklifi",
+      "ru": "предложение по решению",
+      "exampleTr": "İyi bir makale yalnızca eksikleri sıralamakla kalmaz, aynı zamanda gerçekçi en az iki çözüm önerisi sunar.",
+      "exampleUz": "Yaxshi maqola faqat kamchiliklarni sanash bilan cheklanmaydi, balki kamida ikkita amaliy yechim taklifini ham beradi.",
+      "exampleRu": "Хорошая статья не ограничивается перечислением проблем, а предлагает как минимум два реалистичных пути решения.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_038",
+      "lemma": "öneri",
+      "pos": "isim",
+      "uz": "taklif, tavsiya",
+      "ru": "предложение, рекомендация",
+      "exampleTr": "Mahalle toplantısında sunulan ücretsiz bisiklet parkı önerisi tüm katılımcılar tarafından alkışla desteklendi.",
+      "exampleUz": "Mahalla yig‘ilishida ilgari surilgan bepul velosiped turargohi taklifi barcha ishtirokchilar tomonidan qo‘llab-quvvatlandi.",
+      "exampleRu": "Предложение о бесплатной велопарковке, выдвинутое на собрании района, было встречено аплодисментами всех участников.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_039",
+      "lemma": "adım atmak",
+      "pos": "fiil",
+      "uz": "qadam tashlamoq, amaliy chora boshlamoq",
+      "ru": "предпринимать шаг, начинать действовать",
+      "exampleTr": "İklim krizine karşı somut adım atmak için belediyeler binalarda enerji tasarrufu standartlarını yeniliyor.",
+      "exampleUz": "Iqlim inqiroziga qarshi aniq qadam tashlash uchun shahar hokimiyatlari binolarda energiya tejash standartlarini yangilamoqda.",
+      "exampleRu": "Чтобы предпринять конкретный шаг против климатического кризиса, муниципалитеты обновляют стандарты энергосбережения в зданиях.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_040",
+      "lemma": "önlem almak",
+      "pos": "fiil",
+      "uz": "chora ko‘rmoq, oldindan tadbir olmoq",
+      "ru": "принимать меры предосторожности",
+      "exampleTr": "Sel baskınları yaşanmadan önce yağmur suyu kanallarını temizleyip gerekli önlemleri almak hayati önem taşır.",
+      "exampleUz": "Sel toshqinlari yuz berishidan oldin yomg‘ir suvi ariqlarini tozalab zarur choralarni ko‘rish hayotiy ahamiyatga ega.",
+      "exampleRu": "Крайне важно заранее очищать ливневые каналы и принимать необходимые меры до возникновения наводнений.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_041",
+      "lemma": "uygulanabilir",
+      "pos": "sıfat",
+      "uz": "amalga oshirish mumkin bo‘lgan, real",
+      "ru": "осуществимый, применимый на практике",
+      "exampleTr": "Makalede bütçeye uygun ve kısa sürede hayata geçirilebilecek uygulanabilir öneriler yazmaya çalıştım.",
+      "exampleUz": "Maqolada budjetga mos va qisqa muddatda joriy etish mumkin bo‘lgan real takliflarni yozishga harakat qildim.",
+      "exampleRu": "В статье я постарался написать осуществимые предложения, соответствующие бюджету и реализуемые за короткий срок.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_042",
+      "lemma": "kalıcı",
+      "pos": "sıfat",
+      "uz": "doimiy, barqaror, uzoq muddatli",
+      "ru": "постоянный, долгосрочный, устойчивый",
+      "exampleTr": "Gıda israfına kalıcı bir çözüm bulmak için restoranların porsiyon planlamasını gözden geçirmesi gerekiyor.",
+      "exampleUz": "Oziq-ovqat isrofiga barqaror yechim topish uchun restoranlar porsiya rejalashtirishini qayta ko‘rib chiqishi kerak.",
+      "exampleRu": "Чтобы найти долгосрочное решение проблемы пищевых отходов, ресторанам необходимо пересмотреть планирование порций.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_043",
+      "lemma": "geçici",
+      "pos": "sıfat",
+      "uz": "vaqtinchalik",
+      "ru": "временный",
+      "exampleTr": "Tek seferlik indirimler sadece geçici bir rahatlama sağlar; asıl ihtiyaç uzun vadeli fiyat istikrarıdır.",
+      "exampleUz": "Bir martalik chegirmalar faqat vaqtinchalik yengillik beradi; asosiy ehtiyoj uzoq muddatli narx barqarorligidir.",
+      "exampleRu": "Разовые скидки дают лишь временное облегчение; настоящая потребность — долгосрочная стабильность цен.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_044",
+      "lemma": "etkili",
+      "pos": "sıfat",
+      "uz": "samarali, ta’sirchan",
+      "ru": "эффективный, действенный",
+      "exampleTr": "Toplu taşımayı hızlandırmak ve ücretleri düşürmek trafiği hafifletmenin en etkili yöntemlerinden biridir.",
+      "exampleUz": "Jamoat transportini tezlashtirish va yo‘lkirani pasaytirish tirbandlikni yengillashtirishning eng samarali usullaridan biridir.",
+      "exampleRu": "Ускорение общественного транспорта и снижение тарифов — один из самых эффективных способов разгрузить дороги.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_045",
+      "lemma": "bilinçlendirmek",
+      "pos": "fiil",
+      "uz": "xabardor qilmoq, ekologik/huquqiy ongini oshirmoq",
+      "ru": "просвещать, повышать осведомлённость",
+      "exampleTr": "Kamu spotları ve okul seminerleri aracılığıyla vatandaşları enerji tasarrufu konusunda bilinçlendirmek mümkündür.",
+      "exampleUz": "Ijtimoiy roliklar va maktab seminarlari orqali fuqarolarning energiya tejash borasidagi xabardorligini oshirish mumkin.",
+      "exampleRu": "С помощью социальной рекламы и школьных семинаров можно просвещать граждан по вопросам энергосбережения.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_046",
+      "lemma": "teşvik etmek",
+      "pos": "fiil",
+      "uz": "rag‘batlantirmoq, undamoq",
+      "ru": "поощрять, стимулировать",
+      "exampleTr": "Devlet desteğiyle bisiklet kullanımını teşvik etmek hem çevreyi korur hem de toplum sağlığını güçlendirir.",
+      "exampleUz": "Davlat ko‘magi bilan velosipeddan foydalanishni rag‘batlantirish ham tabiatni asraydi, ham aholi salomatligini mustahkamlaydi.",
+      "exampleRu": "Стимулирование использования велосипедов при государственной поддержке защищает природу и укрепляет здоровье общества.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_047",
+      "lemma": "denetim",
+      "pos": "isim",
+      "uz": "nazorat, tekshiruv",
+      "ru": "контроль, надзор, инспекция",
+      "exampleTr": "Gıda güvenliğini sağlamak için üretim tesislerinde düzenli ve şeffaf denetim yapılması şarttır.",
+      "exampleUz": "Oziq-ovqat xavfsizligini ta’minlash uchun ishlab chiqarish korxonalarida muntazam va shaffof nazorat o‘tkazish shart.",
+      "exampleRu": "Для обеспечения безопасности продуктов необходим регулярный и прозрачный контроль на производственных предприятиях.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_048",
+      "lemma": "denetlemek",
+      "pos": "fiil",
+      "uz": "nazorat qilmoq, tekshirmoq",
+      "ru": "контролировать, проверять, инспектировать",
+      "exampleTr": "Belediye zabıtası semt pazarlarındaki fiyat etiketlerini ve terazi ayarlarını her hafta düzenli olarak denetliyor.",
+      "exampleUz": "Shahar nazorat xizmati mahalla bozorlaridagi narx yorliqlari va tarozi sozligini har hafta muntazam tekshiradi.",
+      "exampleRu": "Муниципальная инспекция каждую неделю регулярно проверяет ценники и точность весов на районных рынках.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_049",
+      "lemma": "altyapı",
+      "pos": "isim",
+      "uz": "infratuzilma",
+      "ru": "инфраструктура",
+      "exampleTr": "Hızlı internet ve güvenli ulaşım altyapısı güçlendirildiğinde küçük şehirler de çekim merkezi hâline gelir.",
+      "exampleUz": "Tezkor internet va xavfsiz transport infratuzilmasi kuchaytirilganda kichik shaharlar ham jozibador markazga aylanadi.",
+      "exampleRu": "Когда укрепляется инфраструктура быстрого интернета и безопасного транспорта, малые города тоже становятся привлекательными центрами.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_050",
+      "lemma": "yatırım",
+      "pos": "isim",
+      "uz": "sarmoya, investitsiya",
+      "ru": "инвестиция, капиталовложение",
+      "exampleTr": "Eğitim teknolojilerine yapılan her uzun vadeli yatırım ülkenin gelecekteki üretkenliğini doğrudan artırır.",
+      "exampleUz": "Ta’lim texnologiyalariga kiritilgan har bir uzoq muddatli sarmoya mamlakatning kelajakdagi unumdorligini bevosita oshiradi.",
+      "exampleRu": "Каждая долгосрочная инвестиция в образовательные технологии напрямую повышает будущую продуктивность страны.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_051",
+      "lemma": "kaynak ayırmak",
+      "pos": "fiil",
+      "uz": "mablag‘/resurs ajratmoq",
+      "ru": "выделять ресурсы (средства)",
+      "exampleTr": "Belediye gelecek yılın bütçesinde çocuk kütüphaneleri ve spor alanları için daha fazla kaynak ayırmayı planlıyor.",
+      "exampleUz": "Shahar hokimiyati kelasi yil budjetida bolalar kutubxonalari va sport maydonchalari uchun ko‘proq mablag‘ ajratishni rejalashtirmoqda.",
+      "exampleRu": "В бюджете на следующий год муниципалитет планирует выделить больше средств на детские библиотеки и спортивные площадки.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_052",
+      "lemma": "örneklemek",
+      "pos": "fiil",
+      "uz": "misol keltirmoq, misol bilan izohlamoq",
+      "ru": "иллюстрировать примерами, приводить пример",
+      "exampleTr": "Soyut bir iddiayı günlük yaşamdan somut bir olayla örneklemek yazının inandırıcılığını hemen yükseltir.",
+      "exampleUz": "Mavhum fikrni kundalik hayotdan aniq voqea bilan misollash maqolaning ishonarliligini darhol oshiradi.",
+      "exampleRu": "Подкрепление абстрактного тезиса конкретным примером из повседневной жизни сразу повышает убедительность статьи.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_053",
+      "lemma": "açıklığa kavuşturmak",
+      "pos": "fiil",
+      "uz": "oydinlashtirmoq, aniqlik kiritmoq",
+      "ru": "прояснять, вносить ясность",
+      "exampleTr": "Gelişme paragrafında iki kavram arasındaki farkı kısa bir tanımla açıklığa kavuşturmak okuyucuya büyük kolaylık sağlar.",
+      "exampleUz": "Asosiy xatboshida ikki tushuncha o‘rtasidagi farqni qisqa ta’rif bilan oydinlashtirish o‘quvchiga katta qulaylik yaratadi.",
+      "exampleRu": "Прояснение разницы между двумя понятиями с помощью краткого определения в основном абзаце очень помогает читателю.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_054",
+      "lemma": "gözden geçirmek",
+      "pos": "fiil",
+      "uz": "qayta ko‘rib chiqmoq, tekshirib chiqmoq",
+      "ru": "пересматривать, проверять, просматривать заново",
+      "exampleTr": "Makaleyi teslim etmeden önce son beş dakikada tüm cümleleri baştan sona gözden geçirmeyi alışkanlık edindim.",
+      "exampleUz": "Maqolani topshirishdan oldin oxirgi besh daqiqada barcha gaplarni boshidan oxirigacha qayta ko‘rib chiqishni odat qildim.",
+      "exampleRu": "Я взял за привычку в последние пять минут перед сдачей статьи заново проверять все предложения от начала до конца.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_055",
+      "lemma": "noktalama",
+      "pos": "isim",
+      "uz": "tinish belgilari, punktuatsiya",
+      "ru": "пунктуация",
+      "exampleTr": "Doğru noktalama işaretleri uzun cümlelerde anlam karışıklığını önler ve yazının okunabilirliğini artırır.",
+      "exampleUz": "To‘g‘ri tinish belgilari uzun gaplarda ma’no chalkashligining oldini oladi va matnning o‘qilishini yaxshilaydi.",
+      "exampleRu": "Правильная пунктуация предотвращает двусмысленность в длинных предложениях и улучшает читаемость текста.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_056",
+      "lemma": "yazım",
+      "pos": "isim",
+      "uz": "imlo, to‘g‘ri yozish qoidasi",
+      "ru": "правописание, орфография",
+      "exampleTr": "«De» ve «ki» bağlaçlarının ayrı yazılması Türkçede en sık dikkat edilmesi gereken yazım kurallarından biridir.",
+      "exampleUz": "«De» va «ki» bog‘lovchilarining alohida yozilishi turk tilida eng ko‘p e’tibor berish kerak bo‘lgan imlo qoidalaridan biridir.",
+      "exampleRu": "Раздельное написание союзов «de» и «ki» — одно из важнейших правил орфографии в турецком языке.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_057",
+      "lemma": "düzenlemek",
+      "pos": "fiil",
+      "uz": "tartibga solmoq, tahrirlamoq",
+      "ru": "упорядочивать, редактировать, организовывать",
+      "exampleTr": "İlk taslağı bitirdikten sonra tekrarlanan kelimeleri çıkarıp paragraf sırasını yeniden düzenledim.",
+      "exampleUz": "Birinchi qoralamani tugatgach, takrorlangan so‘zlarni olib tashlab xatboshilar tartibini qayta tahrirladim.",
+      "exampleRu": "Закончив первый черновик, я убрал повторяющиеся слова и заново упорядочил последовательность абзацев.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_27_058",
+      "lemma": "sonuçlandırmak",
+      "pos": "fiil",
+      "uz": "yakunlamoq, nihoyasiga yetkazmoq",
+      "ru": "завершать, доводить до конца",
+      "exampleTr": "Yazıyı umut veren bir çağrıyla sonuçlandırmak okuyucunun zihninde kalıcı bir etki bırakır.",
+      "exampleUz": "Maqolani umid baxsh etuvchi chaqiriq bilan yakunlash o‘quvchi ongida unutilmas taassurot qoldiradi.",
+      "exampleRu": "Завершение статьи обнадёживающим призывом оставляет устойчивое впечатление в сознании читателя.",
+      "topic": "Muammo–sabab–yechim tuzilmasidagi 120+ so‘zlik bog‘liq maqola yozish",
+      "cefrLevel": "B1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_b1_27_1",
+      "front": "Taslak",
+      "ipa": "[tas-LAK]",
+      "partOfSpeech": "isim",
+      "backUz": "Qoralama, dastlabki reja",
+      "backRu": "Черновик, набросок плана",
+      "example": "Makaleye başlamadan önce beş dakikalık bir taslak çıkarmak akışı korumanızı kolaylaştırır.",
+      "exampleUz": "Maqolani boshlashdan oldin besh daqiqalik qoralama tuzib olish bayon izchilligini saqlashni osonlashtiradi.",
+      "exampleRu": "Составление пятиминутного наброска до начала статьи облегчает сохранение связности изложения."
+    },
+    {
+      "id": "fc_tr_b1_27_2",
+      "front": "Tutarlılık",
+      "ipa": "[tu-tar-lı-LIK]",
+      "partOfSpeech": "isim",
+      "backUz": "Izchillik, mantiqiy muvofiqlik",
+      "backRu": "Последовательность, логическая связность",
+      "example": "Bağlantı ifadelerini doğru seçmek paragraflar arasındaki anlam tutarlılığını belirgin biçimde güçlendirir.",
+      "exampleUz": "Bog‘lovchi iboralarni to‘g‘ri tanlash xatboshilar o‘rtasidagi ma’no izchilligini sezilarli kuchaytiradi.",
+      "exampleRu": "Правильный выбор слов-связок заметно усиливает смысловую последовательность между абзацами."
+    },
+    {
+      "id": "fc_tr_b1_27_3",
+      "front": "Dolayısıyla",
+      "ipa": "[do-la-yı-SIY-la]",
+      "partOfSpeech": "bağlaç",
+      "backUz": "Binobarin, shu sababli, natijada",
+      "backRu": "Следовательно, поэтому",
+      "example": "Otobüs seferleri seyrekleşiyor; dolayısıyla sabah saatlerinde özel araç kullanımı hızla artıyor.",
+      "exampleUz": "Avtobus qatnovlari siyraklashmoqda; shu sababli tonggi soatlarda shaxsiy avtomobillardan foydalanish tez ortmoqda.",
+      "exampleRu": "Автобусы ходят реже; следовательно, в утренние часы стремительно растёт число личных машин."
+    },
+    {
+      "id": "fc_tr_b1_27_4",
+      "front": "Kaynaklanmak",
+      "ipa": "[kay-nak-lan-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "...dan kelib chiqmoq, ...dan sabab bo‘lmoq",
+      "backRu": "Проистекать из, возникать вследствие",
+      "example": "Evlerdeki gıda israfının büyük bölümü plansız alışveriş yapmaktan kaynaklanıyor.",
+      "exampleUz": "Uylardagi oziq-ovqat isrofining katta qismi rejasiz xarid qilishdan kelib chiqadi.",
+      "exampleRu": "Большая часть пищевых отходов дома возникает из-за незапланированных покупок."
+    },
+    {
+      "id": "fc_tr_b1_27_5",
+      "front": "Tetiklemek",
+      "ipa": "[te-tik-le-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Qo‘zg‘atmoq, turtki bermoq, avj oldirmoq",
+      "backRu": "Провоцировать, запускать, вызывать",
+      "example": "Gereksiz indirim bildirimleri gençler arasında plansız tüketimi tetikliyor.",
+      "exampleUz": "Keraksiz chegirma bildirishnomalari yoshlar orasida rejasiz iste’molni avj oldirmoqda.",
+      "exampleRu": "Лишние уведомления о скидках провоцируют стихийное потребление среди молодёжи."
+    },
+    {
+      "id": "fc_tr_b1_27_6",
+      "front": "Uygulanabilir",
+      "ipa": "[uy-gu-la-na-bi-LİR]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Amalga oshirish mumkin bo‘lgan, real",
+      "backRu": "Осуществимый, применимый на практике",
+      "example": "Gelişme bölümünde bütçeye uygun ve kısa sürede hayata geçirilebilecek uygulanabilir öneriler sundum.",
+      "exampleUz": "Asosiy qismda budjetga mos va qisqa muddatda joriy etilishi mumkin bo‘lgan real takliflar berdim.",
+      "exampleRu": "В основной части я предложил осуществимые меры, соответствующие бюджету и реализуемые за короткий срок."
+    },
+    {
+      "id": "fc_tr_b1_27_7",
+      "front": "Kalıcı",
+      "ipa": "[ka-lı-CI]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Barqaror, doimiy, uzoq muddatli",
+      "backRu": "Долгосрочный, устойчивый, постоянный",
+      "example": "Geçici indirimler yerine altyapı yatırımlarıyla kalıcı bir çözüm üretmek gerekiyor.",
+      "exampleUz": "Vaqtinchalik chegirmalar o‘rniga infratuzilma sarmoyalari bilan barqaror yechim yaratish zarur.",
+      "exampleRu": "Вместо временных скидок нужно вырабатывать долгосрочное решение за счёт инвестиций в инфраструктуру."
+    },
+    {
+      "id": "fc_tr_b1_27_8",
+      "front": "Teşvik etmek",
+      "ipa": "[teş-VİK et-mek]",
+      "partOfSpeech": "fiil",
+      "backUz": "Rag‘batlantirmoq, undamoq («tashvish» emas!)",
+      "backRu": "Поощрять, стимулировать (не «тревога»!)",
+      "example": "Güvenli bisiklet yolları yapmak şehir halkını çevreci ulaşıma teşvik eder.",
+      "exampleUz": "Xavfsiz velosiped yo‘laklari qurish shahar aholisini ekologik transportga rag‘batlantiradi.",
+      "exampleRu": "Строительство безопасных велодорожек поощряет горожан пользоваться экологичным транспортом."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_b1_27_m1",
+      "skillDomain": "writing",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Emir: Su israfı hakkındaki makalemin giriş ve gelişme bölümleri hazır ama sonuç paragrafında yeni bir konu olan hava kirliliğini de eklesem mi diye düşünüyorum.",
+        "Zeynep: ___"
+      ],
+      "difficulty": "medium",
+      "text": "Maqolaning yaxlitligi («bütünlük») va xulosa xatboshisi qoidalariga ko‘ra Zeynepning eng to‘g‘ri va professional maslahati qaysi?",
+      "textRu": "Какой совет Зейнеп наиболее точно соответствует правилам целостности текста («bütünlük») и написания заключения?",
+      "options": [
+        "Harika fikir, sonuç paragrafına en az iki yeni sorun daha eklersen kelime sayısı hızla artar.",
+        "Bence yeni bir konu açma, yoksa yazının bütünlüğü bozulur; bunun yerine sonuç itibarıyla ve kısacası ifadeleriyle temel önerilerini toparlayıp metni gözden geçir.",
+        "Sonuç paragrafını tamamen sil ve sadece giriş paragrafını iki kez tekrarla.",
+        "Hava kirliliği yerine bu sorunun sadece geçici bir şaka olduğunu yazıp noktalama işaretlerini kaldır."
+      ],
+      "correctIndex": 1,
+      "explanation": "Xulosa xatboshisida yangi mavzu ochilsa «bütünlük» (yaxlitlik) buziladi; «sonuç itibarıyla / kısacası» bilan asosiy takliflarni jamlash va matnni qayta ko‘rib chiqish («gözden geçirmek») eng to‘g‘ri usuldir.",
+      "explanationRu": "Ввод новой темы в заключении нарушает целостность («bütünlük»); нужно подытожить главные предложения через «sonuç itibarıyla / kısacası» и перепроверить текст.",
+      "explanations": [
+        "Xulosada yangi muammolar ochish so‘z sonini oshirsa-da, maqola yaxlitligini buzadi.",
+        "To‘g‘ri! Yangi mavzu ochmaslik, «sonuç itibarıyla / kısacası» bilan jamlash va qayta tekshirish eng aniq yozuv standartidir.",
+        "Xulosani o‘chirish yoki kirishni takrorlash maqola me’moriyatini izdan chiqaradi.",
+        "Tinish belgilarini olib tashlash va mavzuni masxaralash akademik uslubga butunlay zid."
+      ]
+    },
+    {
+      "id": "q_tr_b1_27_m2",
+      "skillDomain": "writing",
+      "questionType": "word_match",
+      "difficulty": "easy",
+      "text": "Muammo–sabab–yechim maqolasidagi bog‘lovchi iboralar va fe’llarni ularning aniq o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте связующие выражения и глаголы статьи «проблема — причина — решение» с их точными значениями:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "öncelikle",
+          "right": "eng avvalo, birinchi navbatda"
+        },
+        {
+          "id": "p2",
+          "left": "bunun sonucunda",
+          "right": "buning natijasida"
+        },
+        {
+          "id": "p3",
+          "left": "beraberinde getirmek",
+          "right": "o‘zi bilan olib kelmoq, keltirib chiqarmoq"
+        },
+        {
+          "id": "p4",
+          "left": "gözden geçirmek",
+          "right": "qayta ko‘rib chiqmoq, tekshirib chiqmoq"
+        }
+      ],
+      "explanation": "öncelikle = eng avvalo, bunun sonucunda = buning natijasida, beraberinde getirmek = o‘zi bilan olib kelmoq, gözden geçirmek = qayta ko‘rib chiqmoq.",
+      "explanationRu": "öncelikle — прежде всего, bunun sonucunda — в результате этого, beraberinde getirmek — влечь за собой, gözden geçirmek — пересматривать/перепроверять."
+    },
+    {
+      "id": "q_tr_b1_27_m3",
+      "skillDomain": "writing",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Sabablar xatboshisidan yechimlar xatboshisiga o‘tishda imlo («de/da» bog‘lovchisi), grammatika va mantiqiy izchillik jihatidan ENG TO‘G‘RI tuzilgan gap qaysi?",
+      "textRu": "Какое переходное предложение от абзаца причин к абзацу решений безупречно по орфографии (союз «de/da»), грамматике и логике?",
+      "options": [
+        "Bu sorun plansız yapılaşmaya kaynaklanıyor; dolayısıyla belediyede geçici önlemler almalı.",
+        "Bu sorunda plansız yapılaşmadan kaynaklanıyor çünkü yeni parklara kaynak ayrılmalı.",
+        "Bu sorun plansız yapılaşmadan kaynaklanıyor; dolayısıyla yerel yönetimler de altyapı yatırımlarını artırarak kalıcı önlemler almalıdır.",
+        "Bu soru plansız yapılaşmadan kaynaklanıyor; kısacası kimse hiç bir denetim yapmamalıdır."
+      ],
+      "correctIndex": 2,
+      "explanation": "«-dan kaynaklanmak» chiqish kelishigi to‘g‘ri, «dolayısıyla» sabab–yechim ko‘prigini yaratadi, bog‘lovchi «de» alohida («yerel yönetimler de») yozilgan va «kalıcı önlemler almalıdır» mantiqan izchil.",
+      "explanationRu": "Верное управление «-dan kaynaklanmak», точная связка «dolayısıyla», раздельное написание союза «de» («yerel yönetimler de») и логичное решение «kalıcı önlemler almalıdır».",
+      "explanations": [
+        "«yapılaşmaya kaynaklanıyor» (-ya emas, -dan kerak) va «belediyede» (bog‘lovchi «de» alohida yozilishi shart) xato.",
+        "«Bu sorunda» da bog‘lovchi «da» qo‘shilib qolgan va «çünkü» o‘rniga natija bog‘lovchisi kerak.",
+        "To‘g‘ri! Kelishik boshqaruvi, bog‘lovchi «de» imlosi va mantiqiy o‘tish mukammal.",
+        "«soru» (savol) xato, «hiç bir» qo‘shib («hiçbir») yoziladi va mazmun mantiqqa zid."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_b1_27_reinf",
+    "skillDomain": "writing",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Vakolatli organlar zavod filtrlarini muntazam nazorat qilsa va ekologik ishlab chiqarishga mablag‘ ajratib rag‘batlantirsa, havo sifati barqaror tarzda yaxshilanadi» gapining eng aniq turkcha ifodasi qaysi?",
+    "textRu": "Закрепление: выберите наиболее точный турецкий перевод фразы «Если уполномоченные органы будут регулярно проверять фильтры заводов и, выделяя средства, поощрять экологичное производство, качество воздуха устойчиво улучшится»:",
+    "options": [
+      "Yetkili kurumlar fabrika filtrelerini düzenli denetler ve çevreci üretime kaynak ayırıp bu alanı teşvik ederse hava kalitesi kalıcı biçimde iyileşir.",
+      "Yetkili kurumlar fabrika filtrelerini geçici taslak yaparsa ve çevreci üretime endişe ederse hava kalitesi azalır.",
+      "Yetkili kurumlar fabrika filtrelerini noktalama yaparsa ve çevreci üretime soru ayırırsa hava kalitesi tetiklenir.",
+      "Yetkili kurumlar fabrika filtrelerini gözden kaçırırsa ve çevreci üretimi engellerse hava kalitesi kalıcı biçimde iyileşir."
+    ],
+    "correctIndex": 0,
+    "explanation": "«muntazam nazorat qilsa» = «düzenli denetlerse», «mablag‘ ajratib rag‘batlantirsa» = «kaynak ayırıp teşvik ederse», «barqaror tarzda» = «kalıcı biçimde».",
+    "explanationRu": "«düzenli denetlerse» (регулярно проверять), «kaynak ayırıp teşvik ederse» (выделяя средства, поощрять), «kalıcı biçimde» (устойчиво/долгосрочно).",
+    "explanations": [
+      "To‘g‘ri! Barcha kalit atamalar va shart mayli mantiqiy uyg‘unlikda berilgan.",
+      "«taslak» (qoralama) va «endişe etmek» (xavotirlanmoq) bu ma’noga mos emas.",
+      "«noktalama» (tinish belgilari) va «soru» (savol) ma’no jihatidan butunlay begona.",
+      "«gözden kaçırmak» (e’tibordan qochirish) va «engellemek» (to‘sqinlik qilish) teskari ma’no beradi."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "teşvik etmek",
+      "turkishMeaningUz": "rag‘batlantirmoq, undamoq, qo‘llab-quvvatlamoq",
+      "turkishMeaningRu": "поощрять, стимулировать",
+      "uzbekLookalike": "tashvish",
+      "uzbekMeaning": "xavotir, g‘am-tashvish (TR: endişe / kaygı)",
+      "exampleTr": "Belediye ücretsiz park alanları açarak bisiklet kullanımını teşvik ediyor."
+    },
+    {
+      "turkish": "kalıcı",
+      "turkishMeaningUz": "barqaror, doimiy, uzoq muddatli",
+      "turkishMeaningRu": "долгосрочный, устойчивый, постоянный",
+      "uzbekLookalike": "qoluvchi",
+      "uzbekMeaning": "ortda qoladigan, qolib ketadigan (TR: geride kalan)",
+      "exampleTr": "Trafik sorununa geçici değil, altyapı yatırımlarıyla kalıcı bir çözüm bulmalıyız."
+    },
+    {
+      "turkish": "sorun",
+      "turkishMeaningUz": "muammo, hal qilinishi zarur masala",
+      "turkishMeaningRu": "проблема, затруднение",
+      "uzbekLookalike": "so‘rov / savol",
+      "uzbekMeaning": "savol, so‘rov (TR: soru / talep)",
+      "exampleTr": "Makalede önce çevre sorununu tanımladık, ardından iki temel soruya yanıt aradık."
+    }
+  ],
+  "coversAuditGaps": [
+    "Structured 120+ word B1 problem–cause–solution article composition (giriş paragrafı, gelişme bölümü, sonuç paragrafı)",
+    "Logical discourse cohesion markers (öncelikle, ilk olarak, ikinci olarak, bunun sonucunda, dolayısıyla, sonuç itibarıyla, kısacası) and causal verb government (-dan kaynaklanmak, tetiklemek, beraberinde getirmek)",
+    "Self-editing workflow with Turkish orthography and punctuation checks (yazım, noktalama, separate de/da conjunction, passive + necessity solution modals)"
+  ],
+  "culturalNoteUz": "Turkiya maktablari, universitetlari va gazeta ustunlarida («köşe yazısı») «giriş–gelişme–sonuç» uch bosqichli kompozitsiya madaniyati juda qadrlanadi. TYS va B1 yozma baholashlarida uzun va murakkab so‘zlardan ko‘ra fikrning izchilligi («tutarlılık»), bog‘lovchi iboralarning tabiiy qo‘llanishi hamda «de/ki» bog‘lovchilarining TDK qoidalariga muvofiq alohida yozilishi yuqori baholanadi.",
+  "culturalNoteRu": "В турецких школах, университетах и публицистических колонках («köşe yazısı») высоко ценится чёткая трёхчастная композиция «giriş–gelişme–sonuç». На письменных экзаменах B1 и TYS важнее редких слов оцениваются логическая связность («tutarlılık»), естественные слова-связки и соблюдение правил орфографии TDK (включая раздельное написание союзов «de» и «ki»).",
+  "reviewStatus": "published"
+}

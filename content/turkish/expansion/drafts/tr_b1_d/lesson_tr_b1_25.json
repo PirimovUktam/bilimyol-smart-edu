@@ -1,0 +1,1358 @@
+{
+  "id": "lesson_tr_b1_25",
+  "skillId": "skill_tr_reading",
+  "skillDomain": "reading",
+  "cefrLevel": "B1",
+  "estimatedMinutes": 25,
+  "episodeTitle": "25-qism · Akademik seminar: ikki nuqtayi nazar va ijtimoiy matnlar tahlili",
+  "title": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+  "titleRu": "Анализ текстов с двумя противоположными точками зрения на социальные явления",
+  "summary": "Shaharlashuv, ijtimoiy tarmoqlar va iste’mol odatlari haqidagi ikki qarama-qarshi matnni qiyoslash; asosiy tezis (sav), dalil (argüman), obyektiv va subyektiv hukmlarni (nesnel/öznel) ajratish hamda ziddiyat bog‘lovchilarini (bir yandan ... diğer yandan, buna karşın, bununla birlikte, kaldı ki) B1 darajasida qo‘llash.",
+  "summaryRu": "Сопоставление двух противоположных текстов об урбанизации, соцсетях и потребительских привычках; различение тезиса (sav), аргумента (argüman), объективных и субъективных суждений (nesnel/öznel) и употребление противительных союзов (bir yandan ... diğer yandan, buna karşın, bununla birlikte, kaldı ki) на уровне B1.",
+  "canDoUz": "Ijtimoiy mavzudagi ikki qarama-qarshi nuqtayi nazarli turkcha matnni o‘qib, mualliflarning asosiy tezisi va dalillarini solishtira olaman, obyektiv ma’lumotni shaxsiy bahodan ajrata olaman hamda muvozanatli tahlil yozib, fikrimni dalillay olaman.",
+  "canDoRu": "Могу читать турецкие тексты с двумя противоположными точками зрения на общественные темы, сравнивать тезисы и доводы авторов, отличать объективные факты от оценочных суждений и писать взвешенный аналитический разбор.",
+  "sceneVisualId": "scene_academic_seminar",
+  "sceneVisualAltUz": "Universitet seminar xonasida o‘qituvchi va talabalarning ijtimoiy mavzudagi ikki qarama-qarshi maqolani muhokama qilayotgan holati.",
+  "sceneVisualAltRu": "Преподаватель и студенты в университетской аудитории обсуждают две статьи с противоположными взглядами на социальные явления.",
+  "hookUz": "Bitta ijtimoiy hodisa — masalan, tezkor shaharlashuv yoki ijtimoiy tarmoqlar — haqida ikki muallif bir-biriga butkul zid maqola yozganida kimga ishonish kerak? Bu darsda universitet seminari muhitida qarama-qarshi matnlarni tanqidiy tahlil qilishni, obyektiv dalilni subyektiv bahodan ajratishni hamda «buna karşın», «bununla birlikte», «kaldı ki» kabi kuchli B1 bog‘lovchilari bilan muvozanatli xulosa chiqarishni o‘rganamiz!",
+  "hookRu": "Кому верить, когда два автора пишут прямо противоположные статьи об одном и том же явлении — например, быстрой урбанизации или соцсетях? На университетском семинаре научимся критически сопоставлять полярные тексты, отделять объективные факты от субъективных оценок и строить взвешенные выводы с помощью союзов «buna karşın», «bununla birlikte» и «kaldı ki»!",
+  "dialogueAudioId": "audio_tr_b1_25",
+  "dialogueLines": [
+    {
+      "speaker": "Berna Hoca",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Günaydın arkadaşlar! Bugünkü seminerde hızlı kentleşme ve dijital tüketim alışkanlıkları üzerine yazılmış iki karşıt makaleyi değerlendireceğiz. Önce ilk metnin temel savını kim özetlemek ister?",
+      "uz": "Xayrli tong, do‘stlar! Bugungi seminarda tezkor shaharlashuv va raqamli iste’mol odatlari haqida yozilgan ikki qarama-qarshi maqolani tahlil qilamiz. Avval birinchi matnning asosiy tezisini kim qisqacha aytib bermoqchi?",
+      "ru": "Доброе утро, друзья! На сегодняшнем семинаре мы разберём две противоположные статьи о быстрой урбанизации и цифровых потребительских привычках. Кто хочет сначала кратко изложить основной тезис первого текста?"
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Ben başlayabilirim, hocam. Birinci yazar, köyden kente göçün genç bireylere daha nitelikli eğitim ve iş olanakları sunduğunu savunuyor. Üstelik bu görüşünü son on yılın istihdam verileriyle desteklediği için argümanları oldukça nesnel görünüyor.",
+      "uz": "Men boshlashim mumkin, ustoz. Birinchi muallif qishloqdan shaharga ko‘chish yosh shaxslarga sifatliroq ta’lim va ish imkoniyatlari berishini himoya qiladi. Buning ustiga, u bu qarashini so‘nggi o‘n yillik bandlik ma’lumotlari bilan mustahkamlagani uchun dalillari ancha obyektiv ko‘rinadi.",
+      "ru": "Я могу начать, преподаватель. Первый автор утверждает, что миграция из села в город открывает молодёжи более качественные возможности для учёбы и работы. К тому же он подкрепляет свою позицию статистикой занятости за последние десять лет, поэтому его доводы выглядят весьма объективно."
+    },
+    {
+      "speaker": "Elif",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Kerem'in özetine katılıyorum; buna karşın ikinci makale aynı verilere tamamen farklı bir perspektiften yaklaşıyor. İkinci yazar, plansız büyümenin gelir eşitsizliğini derinleştirdiğini ve mahalle dayanışmasını zayıflattığını ileri sürüyor.",
+      "uz": "Keremning xulosasiga qo‘shilaman; bunga qarshi o‘laroq ikkinchi maqola ayni ma’lumotlarga butunlay boshqa nuqtayi nazardan yondashadi. Ikkinchi muallif rejasiz kengayish daromadlar tengsizligini chuqurlashtirayotganini va mahalla birdamligini zaiflashtirayotganini ilgari suradi.",
+      "ru": "Я согласна с обзором Керема; однако вторая статья подходит к тем же данным с совершенно иной точки зрения. Второй автор утверждает, что стихийный рост углубляет неравенство доходов и ослабляет соседскую солидарность."
+    },
+    {
+      "speaker": "Berna Hoca",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok güzel bir karşılaştırma oldu. Peki iki metni eleştirel bir gözle okuduğunuzda hangisinde öznel değer yargıları daha ağır basıyordu? Bir çelişki fark ettiniz mi?",
+      "uz": "Juda yaxshi qiyoslash bo‘ldi. Xo‘sh, ikkala matnni tanqidiy nazar bilan o‘qiganingizda qaysi birida subyektiv baholar ko‘proq ustunlik qildi? Biror ziddiyat sezdingizmi?",
+      "ru": "Отличное сравнение. А когда вы читали оба текста критически, в каком из них преобладали субъективные оценочные суждения? Заметили ли вы какое-либо противоречие?"
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Açıkçası ben başta ikinci makaleye biraz ön yargılı yaklaşmıştım ama kira artışlarını gösteren tabloyu inceleyince yazara belli ölçüde hak verdim. Yine de sosyal medyanın kuşak farkını büyüttüğü iddiası bana biraz yüzeysel geldi çünkü somut bir dayanağı yoktu.",
+      "uz": "Ochig‘i, men boshida ikkinchi maqolaga biroz oldindan salbiy munosabat bilan yondashgan edim, lekin ijara narxlari oshishini ko‘rsatuvchi jadvalni ko‘rib chiqqach muallifni ma’lum darajada haq deb topdim. Shunga qaramay, ijtimoiy tarmoq avlodlar farqini kattalashtiradi degan da’vo menga biroz yuzaki tuyuldi, chunki uning aniq asosi yo‘q edi.",
+      "ru": "Честно говоря, сначала я отнёсся ко второй статье немного предвзято, но, изучив таблицу роста арендной платы, отчасти признал правоту автора. И всё же утверждение, что соцсети усиливают разрыв поколений, показалось мне поверхностным, поскольку у него не было конкретного основания."
+    },
+    {
+      "speaker": "Elif",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Ben o noktada senden biraz farklı düşünüyorum, Kerem. İlk yazar dijital alışkanlıkların hayatı kolaylaştırdığını söylüyor; bununla birlikte kendi verdiği anket sonuçlarıyla çelişen bir cümle kurmuş. Kaldı ki tek bir araştırmaya bakarak bütün toplumu genellemek doğru olmaz.",
+      "uz": "Men bu nuqtada sendan biroz boshqacha fikrlayman, Kerem. Birinchi muallif raqamli odatlar hayotni osonlashtirishini aytadi; shu bilan birga u o‘zi keltirgan so‘rovnoma natijalariga zid keladigan gap tuzgan. Qolaversa, bitta tadqiqotga qarab butun jamiyat haqida umumiy xulosa chiqarish to‘g‘ri bo‘lmaydi.",
+      "ru": "В этом вопросе я думаю немного иначе, Керем. Первый автор говорит, что цифровые привычки упрощают жизнь; вместе с тем он допустил фразу, противоречащую его же результатам опроса. К тому же неверно обобщать выводы на всё общество по одному исследованию."
+    },
+    {
+      "speaker": "Berna Hoca",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Harika bir tespit, Elif! Eğer yazarlar yalnızca kendi savlarını destekleyici örnekleri seçerse metin taraflı hâle gelir. Oysa sorgulayıcı bir okur, karşıt argümanların ne ölçüde geçerli olduğunu da tartmalıdır.",
+      "uz": "Ajoyib kuzatuv, Elif! Agar mualliflar faqat o‘z tezislarini tasdiqlovchi misollarni tanlasalar, matn biryoqlama bo‘lib qoladi. Holbuki sinchkov o‘quvchi qarama-qarshi dalillar qay darajada asosli ekanini ham taroziga solishi lozim.",
+      "ru": "Прекрасное наблюдение, Элиф! Если авторы отбирают лишь примеры, подтверждающие их собственный тезис, текст становится предвзятым. Вдумчивый же читатель должен взвешивать, насколько весомы и противоположные аргументы."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Gerçekten de ikimiz bazı ayrıntılarda anlaşamasak da büyük şehirlerin fırsatlarını korurken yaşam kalitesini dengelemek gerektiği konusunda aynı fikirdeyiz. Söz gelimi yeşil alanları artırmak ve toplu taşımayı güçlendirmek her iki tarafın kaygısını azaltabilir.",
+      "uz": "Rostdan ham ikkalamiz ayrim tafsilotlarda kelisha olmasak-da, yirik shaharlar imkoniyatlarini saqlagan holda hayot sifatini muvozanatlashtirish zarurligi borasida hamfikrmiz. Aytaylik, yashil hududlarni ko‘paytirish va jamoat transportini kuchaytirish har ikki tomonning xavotirini kamaytirishi mumkin.",
+      "ru": "Действительно, хотя мы расходимся в некоторых деталях, мы едины во мнении, что нужно сохранять возможности мегаполисов и при этом балансировать качество жизни. Скажем, расширение зелёных зон и развитие общественного транспорта могут снизить тревоги обеих сторон."
+    },
+    {
+      "speaker": "Elif",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Kesinlikle! Bu öneri bana çok makul göründü. Ayrıca kamuoyunda çevre ve tüketim konusunda farkındalık oluşturan sivil projeler de hem bireysel sorumluluğu hem de toplumsal hoşgörüyü güçlendirebilir.",
+      "uz": "Albatta! Bu taklif menga juda maqbul tuyuldi. Shuningdek, jamoatchilik fikrida atrof-muhit va iste’mol borasida xabardorlik uyg‘otuvchi fuqarolik loyihalari ham shaxsiy mas’uliyatni, ham ijtimoiy bag‘rikenglikni kuchaytirishi mumkin.",
+      "ru": "Безусловно! Это предложение кажется мне очень разумным. Кроме того, общественные проекты, формирующие осознанность в вопросах экологии и потребления, способны укрепить как личную ответственность, так и общественную терпимость."
+    },
+    {
+      "speaker": "Berna Hoca",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "İşte tarafsız metin analizi tam olarak budur: bir görüşü hemen benimsemek ya da çürütmek yerine iki tarafın güçlü ve zayıf yönlerini birlikte görmek. Haftaya bu iki perspektifi karşılaştıran kısa bir değerlendirme yazısı bekliyorum.",
+      "uz": "Mana, xolis matn tahlili aynan shudir: biror fikrni darhol qabul qilish yoki rad etish o‘rniga har ikki tomonning kuchli va zaif jihatlarini birgalikda ko‘rish. Kelasi haftaga ushbu ikki nuqtayi nazarni qiyoslovchi qisqa tahliliy matn kutaman.",
+      "ru": "Вот что такое беспристрастный анализ текста: вместо того чтобы сразу принимать или опровергать точку зрения, видеть вместе сильные и слабые стороны обеих позиций. К следующей неделе жду короткий сравнительный разбор этих двух перспектив."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_b1_25_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Seminardagi muhokamaga ko‘ra Kerem va Elif nima borasida boshqacha fikrlashadi va oxir-oqibat qaysi nuqtada hamfikr bo‘lishadi?",
+    "textRu": "В чём Керем и Элиф расходятся в ходе семинара и в каком вопросе они в итоге приходят к единому мнению?",
+    "options": [
+      "Ular birinchi maqola butunlay xolis degan fikrda bahslashadi; oxirida qishloqdan shaharga ko‘chishni taqiqlash kerakligiga kelishadi",
+      "Kerem birinchi maqolani ancha obyektiv deb biladi va ikkinchisidagi ijtimoiy tarmoq da’vosini yuzaki hisoblaydi, Elif esa birinchi matnda ham ziddiyat borligini aytadi; oxirida ular shahar imkoniyatlari bilan hayot sifatini muvozanatlashtirish zarurligi borasida hamfikr bo‘lishadi",
+      "Elif ikkala maqolani ham butunlay rad etadi; oxirida ular ijara narxlari jadvalini qayta hisoblashga kelishib olishadi",
+      "Kerem ikkinchi maqolaga umuman qo‘shilmaydi; oxirida ular faqat fuqarolik loyihalarini yopish kerak degan xulosaga kelishadi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kerem birinchi matn dalillarini «nesnel» deb baholab, ikkinchi matndagi ijtimoiy tarmoq iddaosini «yüzeysel» deydi; Elif esa birinchi muallifda o‘z anketasi bilan ziddiyat borligini ko‘rsatadi. Oxirida ikkalasi ham «fırsatları korurken yaşam kalitesini dengelemek» nuqtasida hamfikr bo‘ladi.",
+    "explanationRu": "Керем считает первый текст довольно объективным, а довод второго о соцсетях — поверхностным; Элиф указывает на противоречие и у первого автора. В итоге оба сходятся на необходимости сбалансировать возможности города и качество жизни.",
+    "explanations": [
+      "Seminarda hech kim ko‘chishni taqiqlashni taklif qilmagan.",
+      "To‘g‘ri! Har ikki talabaning farqli baholari ham, yakuniy umumiy nuqtasi («yaşam kalitesini dengelemek») ham dialogda aniq keltirilgan.",
+      "Elif ikkala maqolani rad etmaydi, aksincha ikkinchisining nuqtayi nazarini ham tahlil qiladi.",
+      "Kerem ijara jadvalini ko‘rgach ikkinchi muallifga qisman haq beradi («belli ölçüde hak verdim»)."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Matn tahlili xaritasi · B1",
+      "badgeRu": "Карта анализа текста · B1",
+      "title": "Ikki nuqtayi nazarli matnni tahlil qilishning 4 ustuni",
+      "titleRu": "4 опоры критического анализа полярных текстов",
+      "turkishText": "temel sav · destekleyici argüman · somut dayanak · karşıt görüş",
+      "pronunciation": "[te-MEL sav · des-tek-le-yi-Cİ ar-gü-MAN · so-MUT da-ya-NAK · kar-ŞIT gö-RÜŞ]",
+      "uzExplanation": "Ikki qarama-qarshi matnni o‘qiganda avval har bir muallifning asosiy tezisini («sav»), uni qo‘llab-quvvatlovchi dalillarini («argüman / dayanak») va boshqa matn bilan qayerda to‘qnashishini («çelişki / karşıt görüş») ajratib oling.",
+      "ruExplanation": "Читая два противоположных текста, сначала выделите главный тезис («sav») каждого автора, его доводы и опору («argüman / dayanak»), а затем найдите точки столкновения («çelişki / karşıt görüş»)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Ziddiyat bog‘lovchilari · B1",
+      "badgeRu": "Союзы противопоставления · B1",
+      "title": "Qarama-qarshi fikrlarni bog‘lovchi asosiy vositalar",
+      "titleRu": "Ключевые связки для сопоставления и противопоставления",
+      "turkishText": "bir yandan ... diğer yandan  |  buna karşın  |  buna rağmen  |  bununla birlikte  |  diğer taraftan  |  kaldı ki",
+      "pronunciation": "[bir yan-DAN ... di-ER yan-DAN · bu-NA kar-ŞIN · bu-NUN-la bir-lik-TE · kal-DI ki]",
+      "uzExplanation": "«bir yandan ... diğer yandan» bir hodisaning ikki tomonini yonma-yon qo‘yadi; «buna karşın» aniq qarama-qarshi pozitsiyaga o‘tadi; «bununla birlikte» va «buna rağmen» oldingi fikrni inkor etmay, muhim cheklovni qo‘shadi; «kaldı ki» va «üstelik» dalilni kuchaytiradi.",
+      "ruExplanation": "«bir yandan ... diğer yandan» сопоставляет две стороны явления; «buna karşın» вводит прямой контраст; «bununla birlikte» и «buna rağmen» добавляют оговорку; «kaldı ki» и «üstelik» усиливают аргумент."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Dolaylı anlatım · Muallif fikrini bayon etish",
+      "badgeRu": "Косвенная речь · Передача позиции автора",
+      "title": "Muallif nimani ilgari surmoqda? (-dığını / -acağını + fe’l)",
+      "titleRu": "Что утверждает автор? (-dığını / -acağını + глагол)",
+      "turkishText": "Yazar, göçün fırsat sunduğunu savunuyor.  |  İkinci metin, eşitsizliğin artacağını ileri sürüyor.",
+      "pronunciation": "Ega (-ın) + fe’l + -dık/-acak + egalik + -nı + savunmak / eleştirmek / çürütmek",
+      "uzExplanation": "Matnlarni tahlil qilganda to‘g‘ridan-to‘g‘ri ko‘chirish o‘rniga sifatdoshli o‘zlashtirma gap ishlating: «savunuyor» (himoya qiladi), «ileri sürüyor» (ilgari suradi), «eleştiriyor» (tanqid qiladi), «çürütüyor» (rad etadi), «çeliştiğini belirtiyor» (zid kelishini ta’kidlaydi).",
+      "ruExplanation": "В аналитических текстах вместо дословных цитат используют косвенную речь с причастиями -dık/-acak: «sunduğunu savunuyor», «artacağını ileri sürüyor», «çeliştiğini belirtiyor»."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Obyektiv vs Subyektiv",
+      "badgeRu": "Объективное vs Субъективное",
+      "title": "Fakt va shaxsiy bahoni ajratuvchi kalit so‘zlar",
+      "titleRu": "Ключевая лексика для оценки достоверности текста",
+      "turkishText": "nesnel ↔ öznel  |  tarafsız ↔ taraflı  |  ön yargı  |  değer yargısı  |  geçerli ↔ yüzeysel  |  makul",
+      "pronunciation": "[nes-NEL · öz-NEL · ta-raf-SIZ · ÖN yar-gı · de-ER yar-gı-sı · ge-çer-Lİ · yü-zey-SEL]",
+      "uzExplanation": "Raqam va tadqiqot bilan tekshiriladigan gap — «nesnel» (obyektiv), «eng zo‘r / juda yomon» kabi shaxsiy munosabat — «öznel değer yargısı» (subyektiv baho). Xolis matn «tarafsız», biryoqlama matn «taraflı», asosli dalil «geçerli», sayoz dalil esa «yüzeysel» deyiladi.",
+      "ruExplanation": "Проверяемые факты — «nesnel», личные оценки — «öznel değer yargısı». Беспристрастный текст — «tarafsız», пристрастный — «taraflı», веский довод — «geçerli», поверхностный — «yüzeysel»."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Kelishik boshqaruvi",
+      "badgeRu": "Узбекский ↔ Турецкий · Управление падежами",
+      "title": "«katılmamak» va «hak vermek» jo‘nalish kelishigini (-a/-e) talab qiladi!",
+      "titleRu": "«katılmamak» и «hak vermek» требуют дательного падежа (-a/-e)!",
+      "turkishText": "Bu görüşe katılmıyorum.  |  İkinci yazara hak veriyorum.  |  Rakamlar raporla çelişiyor.",
+      "pronunciation": "görüş-E katılmak (bilan emas!) · yazar-A hak vermek (-ni emas!) · rapor-LA çelişmek",
+      "uzExplanation": "O‘zbek tilida «bu fikrga qo‘shilmayman» yoki «bu fikr bilan kelishmayman», «muallifni haq deb topaman» deymiz. Turk tilida «katılmak» har doim «-a/-e» bilan («görüşe katılmıyorum»), «hak vermek» ham «-a/-e» bilan («yazara hak veriyorum»), «çelişmek» esa «ile / -(y)la» bilan («verilerle çelişiyor») ishlatiladi!",
+      "ruExplanation": "В турецком «katılmak» и «hak vermek» всегда управляют дательным падежом (-a/-e): «bu görüşe katılmıyorum», «yazara hak veriyorum», а «çelişmek» требует послелога ile/-(y)la: «verilerle çelişiyor».",
+      "wrongUzbekTransfer": "Bu görüşle katılmıyorum ama ikinci yazarı hak veriyorum. (❌)",
+      "naturalTurkish": "Bu görüşe katılmıyorum ama ikinci yazara hak veriyorum."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Akademik tuzoq!",
+      "badgeRu": "Ложный друг · Академическая ловушка!",
+      "title": "toplum ≠ to‘plam · tartışmak ≠ janjallashmoq!",
+      "titleRu": "toplum — общество (НЕ сборник), tartışmak — обсуждать (НЕ ссориться)!",
+      "turkishText": "toplum  |  derleme · koleksiyon  |  tartışmak  |  kavga etmek",
+      "pronunciation": "[top-LUM = jamiyat · tar-tış-MAK = munozara/muhokama qilmoq]",
+      "uzExplanation": "O‘zbek tilida «to‘plam» — majmua yoki kitoblar yig‘indisi; turk tilida esa «toplum» — jamiyat (masalan, «toplumsal sorun» = ijtimoiy muammo). Shuningdek, «tartışmak» har doim janjal emas: akademik muhitda «iki makaleyi tartıştık» — «ikki maqolani muhokama qildik» degani!",
+      "ruExplanation": "Узбекское «to‘plam» (сборник, коллекция) созвучно турецкому «toplum», которое означает «общество». А глагол «tartışmak» в академической среде означает нейтральное «обсуждать, дискутировать», а не обязательно «ссориться».",
+      "wrongUzbekTransfer": "Kütüphaneden güzel bir makale toplumu aldım ve arkadaşlarla kavga ettik. (❌)",
+      "naturalTurkish": "Kütüphaneden güzel bir makale derlemesi aldım ve bu toplumsal konuyu arkadaşlarla tartıştık."
+    }
+  ],
+  "grammarLab": {
+    "title": "Dolaylı anlatım sifatdoshi zanjiri: savun → savunduk → savunduğu → savunduğunu",
+    "titleRu": "Цепочка причастия в косвенной речи: savun → savunduk → savunduğu → savunduğunu",
+    "root": "savun",
+    "rootMeaningUz": "himoya qilmoq, (fikrni) ilgari surmoq",
+    "rootMeaningRu": "отстаивать, защищать (позицию)",
+    "harmonyType": "4-way",
+    "chain": [
+      {
+        "suffix": "-duk",
+        "surfaceForm": "savunduk",
+        "triggerVowel": "u (kalın, yuvarlak)",
+        "ruleNoteUz": "«savun-» o‘zagining oxirgi unlisi qalin va lablangan «u» bo‘lgani uchun «-dık» sifatdoshi 4-yo‘nalishli uyg‘unlikda «-duk» shaklini oladi.",
+        "ruleNoteRu": "Из-за твёрдой губной гласной «u» в корне «savun-» причастие «-dık» принимает форму «-duk» по 4-сторонней гармонии.",
+        "meaningUz": "ilgari surgan (sifatdosh asosi)",
+        "meaningRu": "отстаиваемый / отстаивавший (основа)"
+      },
+      {
+        "suffix": "-u (k → ğ)",
+        "surfaceForm": "savunduğu",
+        "triggerVowel": "u (kalın, yuvarlak) + ünsüz yumuşaması",
+        "ruleNoteUz": "3-shaxs birlik egalik qo‘shimchasi «-u» unli bilan boshlangani uchun oxirgi «k» undoshi «ğ» ga yumshaydi: «yazarın savunduğu görüş».",
+        "ruleNoteRu": "Перед гласным притяжательного аффикса 3-го лица «-u» конечная «k» озвончается в «ğ»: «savunduğu».",
+        "meaningUz": "u himoya qilayotgan / ilgari surgan",
+        "meaningRu": "то, что он/она отстаивает"
+      },
+      {
+        "suffix": "-nu",
+        "surfaceForm": "savunduğunu",
+        "triggerVowel": "u (kalın, yuvarlak) + n kaynaştırma",
+        "ruleNoteUz": "3-shaxs egalikdan keyin tushum kelishigi «-u» oldidan «n» birlashtiruvchi undoshi kelib, dolaylı anlatım to‘ldiruvchisini hosil qiladi.",
+        "ruleNoteRu": "После притяжательного аффикса 3-го лица перед винительным падежом «-u» вставляется буферная «n».",
+        "meaningUz": "ilgari surayotganini (kimdir aytdi/ko‘rsatdi)",
+        "meaningRu": "что он/она отстаивает (винительный падеж)"
+      }
+    ],
+    "challengePromptUz": "«Elif birinchi maqola o‘z ma’lumotlari bilan zid kelayotganini ta’kidladi» gapida «çeliş-» fe’lining to‘g‘ri dolaylı anlatım shakli qaysi?",
+    "challengePromptRu": "Выберите верную форму косвенной речи от глагола «çeliş-» для фразы «Элиф указала, что первая статья противоречит собственным данным»:",
+    "challengeStem": "Elif, ilk makalenin kendi verileriyle ___ belirtti. (çeliş- + -dık + -ı + -nı)",
+    "challengeOptions": [
+      "çelişdiğini",
+      "çeliştiğini",
+      "çelişdığını",
+      "çeliştığını"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "«çeliş-» jarangsiz «ş» undoshi bilan tugaydi («fıstıkçı şahap» → «d» harfi «t» ga o‘tadi), oxirgi unlisi ingichka «i» («-tiğ-»), so‘ng egalik «-i» va tushum «-ni» ulanadi: «çeliştiğini».",
+    "explanationRu": "После глухой «ş» согласная «d» оглушается в «t», мягкая «i» требует «-tiğ-», затем «k → ğ» и «-ini»: «çeliştiğini»."
+  },
+  "speaking": {
+    "scenario": "Universitet seminarida ikki qarama-qarshi maqolani qiyoslab, o‘zingizning muvozanatli nuqtayi nazaringizni og‘zaki himoya qilish",
+    "scenarioRu": "Устное сравнение двух противоположных статей и обоснование взвешенной позиции на университетском семинаре",
+    "targetPhrase": "Birinci yazarın ekonomik argümanlarına belli ölçüde hak veriyorum; buna karşın ikinci metnin dikkat çektiği eşitsizlik ve toplumsal dayanışma kaygısını da göz ardı edemeyiz.",
+    "pronunciationGuide": "[bi-rin-Cİ ya-za-rın e-ko-no-MİK ar-gü-man-la-rı-na bel-Lİ öl-çü-de hak ve-Rİ-yo-rum · bu-NA kar-ŞIN i-kin-Cİ met-nin dik-KAT çek-ti-i e-şit-siz-LİK ve top-lum-SAL da-ya-nış-MA kay-gı-sı-nı da göz ar-DI e-DE-me-yiz]",
+    "meaningUz": "Birinchi muallifning iqtisodiy dalillarini ma’lum darajada haq deb topaman; bunga qarshi o‘laroq ikkinchi matn e’tibor qaratgan tengsizlik va ijtimoiy birdamlik xavotirini ham nazardan chetda qoldirolmaymiz.",
+    "meaningRu": "Я отчасти признаю правоту экономических доводов первого автора; однако мы не можем игнорировать и тревогу второго текста по поводу неравенства и социальной солидарности.",
+    "roleplayPromptTr": "Okuduğumuz iki makale sosyal medyanın gençler üzerindeki etkisi konusunda tamamen zıt görüşler savunuyor. Sence hangi yazarın argümanları daha ikna edici ve neden?",
+    "roleplayPromptUz": "Biz o‘qigan ikki maqola ijtimoiy tarmoqlarning yoshlarga ta’siri haqida butkul zid fikrlarni himoya qiladi. Seningcha qaysi muallifning dalillari ishontiruvchiroq va nima uchun?",
+    "roleplayPromptRu": "Две прочитанные нами статьи отстаивают полярные взгляды на влияние соцсетей на молодёжь. Чьи аргументы, по-твоему, убедительнее и почему?",
+    "modelReplies": [
+      "Bana kalırsa her iki metnin de geçerli yanları var. İlk yazar sosyal medyanın bilgiye erişimi hızlandırdığını somut örneklerle kanıtlıyor; bununla birlikte ikinci yazarın dikkat süresinin kısalması hakkındaki uyarısı da oldukça makul.",
+      "Ben tamamen tek bir tarafa katılmıyorum çünkü birinci makale biraz taraflı görünüyor. İkinci yazarın anket verilerine dayanan nesnel yaklaşımı beni daha çok ikna etti; kaldı ki dijital alışkanlıkları bilinçli biçimde dengelemek gerekiyor."
+    ],
+    "tipsUz": [
+      "Qarshi fikr bildirganda keskin «yanlışsın» o‘rniga «belli ölçüde hak veriyorum; buna karşın ...» yoki «bu noktada biraz farklı düşünüyorum» kabi diplomatik B1 kirishlaridan foydalaning.",
+      "Fikringizni «örneğin», «söz gelimi», «kaldı ki» bog‘lovchilari bilan misol yoki dalilga bog‘lang — bu javobingizni yuzaki bahodan xolis tahlilga olib chiqadi."
+    ],
+    "tipsRu": [
+      "Вместо резкого «yanlışsın» используйте дипломатичные формулы B1: «belli ölçüde hak veriyorum; buna karşın...» или «bu noktada biraz farklı düşünüyorum».",
+      "Подкрепляйте тезис связками «örneğin», «söz gelimi», «kaldı ki», чтобы ответ звучал аналитически, а не поверхностно."
+    ]
+  },
+  "reading": {
+    "title": "Yirik shaharlarda tezkor shaharlashuv va raqamli iste’mol: ikki qarama-qarshi nuqtayi nazar",
+    "titleRu": "Быстрая урбанизация и цифровое потребление в мегаполисах: две противоположные точки зрения",
+    "passageTr": "Son yirmi yılda hızlanan kentleşme ve çevrim içi tüketim alışkanlıkları, kamuoyunda sık sık iki zıt perspektiften tartışılmaktadır. İlk yaklaşımı temsil eden ekonomist Hakan Arslan'a göre büyük şehirler, özellikle genç bireyler için vazgeçilmez bir gelişim alanıdır. Arslan, son on yılda yeni kurulan teknoloji şirketlerinin yüzde yetmişinin metropollerde toplandığını belirterek köyden kente göçün eğitimde ve istihdamda güçlü fırsatlar doğurduğunu savunuyor. Ayrıca çevrim içi alışveriş uygulamalarının tüketicilere fiyat karşılaştırma imkânı sunduğunu, bu sayede hem zaman hem bütçe tasarrufu sağlandığını ileri sürüyor. Arslan'ın yazısındaki bu bölüm, resmî istatistiklere dayandığı için oldukça nesnel bir çerçeve çiziyor.\n\nBuna karşın kent sosyoloğu Meral Kaya, aynı gelişmelere çok daha eleştirel bir gözle bakıyor. Kaya, büyük şehirlerdeki hızlı nüfus artışının konut fiyatlarını yükselterek gelir eşitsizliğini büyüttüğünü ve yeşil alanları hızla daralttığını vurguluyor. Bununla birlikte dijital alışverişin bir yandan konfor sağladığını, diğer yandan küçük mahalle esnafını ayakta kalmakta zorladığını hatırlatıyor. Kaldı ki Kaya'ya göre büyük kentler artık «insanların birbirine tamamen yabancılaştığı soğuk duvarlar» hâline gelmiştir. İlk cümleleri belediye raporlarıyla desteklenmesine rağmen bu son ifade, kanıtlanabilir bir veriden çok yazarın kişisel değer yargısını yansıtmaktadır.\n\nSorgulayıcı bir okur, bu iki karşıt metni okurken herhangi bir görüşü ön yargıyla reddetmek ya da tek taraflı biçimde benimsemek yerine her iki tarafın geçerli dayanaklarını ayıklamalıdır. Söz gelimi Arslan'ın ekonomik verileri kentleşmenin sunduğu dinamizmi açıkça göstermektedir; öte yandan Kaya'nın toplumsal dayanışma ve yaşam maliyeti konusundaki uyarıları da göz ardı edilemeyecek kadar makuldür. Dolayısıyla mesele büyük şehirleri tamamen övmek ya da çürütmek değil, ekonomik canlılıkla sosyal adaleti dengeleyecek kalıcı çözümler üretebilmektir.",
+    "question": {
+      "id": "q_tr_b1_25_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Maqolaga ko‘ra iqtisodchi Hakan Arslan va sotsiolog Meral Kaya nuqtayi nazarlari o‘rtasidagi asosiy qarama-qarshilik nimada?",
+      "textRu": "В чём заключается главное противоречие между позициями экономиста Хакана Арслана и социолога Мераль Кая?",
+      "options": [
+        "Arslan kichik shaharlarda yashash arzonligini himoya qiladi, Kaya esa faqat onlayn xarid foydasini ta’kidlaydi",
+        "Arslan yirik shaharlar va onlayn savdo ta’lim, bandlik hamda tejamkorlik imkoniyatlari berishini ilgari sursa, Kaya buning uy-joy qimmatlashishi, tengsizlik va mahalla savdogarlariga zarar yetkazishini tanqid qiladi",
+        "Ikkala muallif ham qishloqdan shaharga ko‘chishni to‘xtatish va texnologiya kompaniyalarini yopish tarafdori",
+        "Arslan ijtimoiy birdamlikni ustun qo‘yadi, Kaya esa faqat so‘nggi o‘n yillik bandlik statistikasiga tayanadi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Birinchi xatboshida Arslan shaharlarning bandlik, ta’lim va onlayn savdodagi tejamkorlik ustunligini himoya qiladi; ikkinchi xatboshida Kaya konut (uy-joy) narxlari, daromad tengsizligi va kichik mahalla tadbirkorlari qiynalayotganini tanqid qiladi.",
+      "explanationRu": "Арслан подчёркивает возможности мегаполисов в образовании, занятости и экономии при онлайн-покупках, тогда как Кая критикует рост цен на жильё, неравенство и трудности для малых районных торговцев.",
+      "explanations": [
+        "Bu variantda mualliflarning tezislari matnga zid tarzda o‘zgartirilgan.",
+        "To‘g‘ri! Har ikki muallifning asosiy tezisi va dalillari aniq qarama-qarshi qo‘yilgan.",
+        "Hech bir muallif texnologiya kompaniyalarini yopishni talab qilmagan.",
+        "Bandlik va texnologiya kompaniyalari statistikasini Kaya emas, Arslan keltirgan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_b1_25_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Matn muallifi Meral Kayaning qaysi ifodasini obyektiv dalil emas, balki shaxsiy qadriyat bahosi («öznel değer yargısı») sifatida ajratib ko‘rsatgan?",
+        "textRu": "Какое высказывание Мераль Кая автор текста выделяет как субъективное оценочное суждение («öznel değer yargısı»), а не проверяемый факт?",
+        "options": [
+          "Yirik shaharlar «odamlar bir-biriga butunlay begonalashgan sovuq devorlar» ga aylangan degan ifodani",
+          "So‘nggi o‘n yilda yangi texnologiya kompaniyalarining yetmish foizi megapolislarda to‘plangani haqidagi faktni",
+          "Shahar hokimiyati hisobotlaridagi yashil hududlar va uy-joy narxlari ma’lumotlarini",
+          "Onlayn ilovalar narxlarni solishtirish imkonini berishi haqidagi gapni"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ikkinchi xatboshi oxirida «insanların birbirine tamamen yabancılaştığı soğuk duvarlar» iborasi haqida «kanıtlanabilir bir veriden çok yazarın kişisel değer yargısını yansıtmaktadır» deyilgan.",
+        "explanationRu": "В конце второго абзаца именно метафора «холодных стен, где люди полностью отчуждены друг от друга» названа личным оценочным суждением автора.",
+        "explanations": [
+          "To‘g‘ri! Matnda aynan shu obrazli hukm shaxsiy baho («kişisel değer yargısı») ekani ochiq ko‘rsatilgan.",
+          "Bu Arslan keltirgan rasmiy statistik ma’lumot bo‘lib, matnda «nesnel» deb baholangan.",
+          "Belediye hisobotlariga tayangan qism matnda dalil bilan mustahkamlangan qism sifatida ajratilgan.",
+          "Bu Arslanning birinchi xatboshidagi iqtisodiy dalilidir."
+        ]
+      },
+      {
+        "id": "q_tr_b1_25_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Uchinchi xatboshiga ko‘ra sinchkov o‘quvchi («sorgulayıcı okur») bunday ikki qarama-qarshi matnga qanday yondashishi kerak?",
+        "textRu": "Как, согласно третьему абзацу, вдумчивый читатель («sorgulayıcı okur») должен подходить к двум таким противоположным текстам?",
+        "options": [
+          "Faqat raqam keltirgan birinchi muallifni to‘liq qabul qilib, ikkinchi maqolani e’tiborsiz qoldirishi kerak",
+          "Ikkala maqolani ham butunlay rad etib, hech qanday xulosa chiqarmasligi kerak",
+          "Oldindan salbiy munosabat yoki biryoqlamalikdan qochib, har ikki tomonning asosli dalillarini ajratib olishi va muvozanatli yechim izlashga e’tibor qaratishi kerak",
+          "Faqat eng hissiyotli va keskin iboralar ishlatilgan matnga ishonishi kerak"
+        ],
+        "correctIndex": 2,
+        "explanation": "Uchinchi xatboshida sinchkov o‘quvchi «ön yargıyla reddetmek ya da tek taraflı biçimde benimsemek yerine her iki tarafın geçerli dayanaklarını ayıklamalı» va «ekonomik canlılıkla sosyal adaleti dengeleyecek» yechimlarni ko‘rishi kerakligi aytiladi.",
+        "explanationRu": "В третьем абзаце подчёркивается: читатель должен избегать предвзятости и односторонности, выделять веские доводы обеих сторон и искать сбалансированные решения.",
+        "explanations": [
+          "Matn biryoqlama qabul qilishni («tek taraflı biçimde benimsemek») aynan rad etadi.",
+          "Matn ikkala tomonni ham «çürütmek» emas, ularning asosli tomonlarini ajratib olishni tavsiya qiladi.",
+          "To‘g‘ri! Bu uchinchi xatboshidagi xolis va muvozanatli tahlil tamoyiliga 100% mos keladi.",
+          "Hissiyotli iboralar obyektiv dalil emas, balki subyektiv baho sifatida ehtiyotkorlik bilan tekshiriladi."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_b1_25_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "medium",
+      "text": "«Bu fikrga qo‘shilmayman» ma’nosini berish uchun «katılmamak» fe’lini hozirgi zamon 1-shaxs birlikda («Ben») yozing:",
+      "textRu": "Допишите глагол «katılmamak» в настоящем времени 1-го лица ед. ч. («Ben») для фразы «Я не согласен с этим мнением»:",
+      "blankTemplate": "İlk yazarın sunduğu ekonomik verilere saygı duyuyorum ancak sosyal medyanın dayanışmayı tamamen yok ettiği görüşüne ___.",
+      "acceptedAnswers": [
+        "katılmıyorum",
+        "Katılmıyorum"
+      ],
+      "explanation": "«katıl-» + inkor «-ma-» + «-yor» (unli torayishi: a → ı) + «-um» → «katılmıyorum». Diqqat: «görüşe» jo‘nalish kelishigi bilan keladi.",
+      "explanationRu": "«katıl-» + отрицание «-ma-» + «-yor» (сужение гласной a → ı) + «-um» → «katılmıyorum».",
+      "wrongFeedback": "«katıl-» + «-mı-» + «-yor» + «-um» shaklini qo‘llang: katılmıyorum.",
+      "wrongFeedbackRu": "Используйте форму с сужением гласной перед -yor: katılmıyorum."
+    },
+    "freePrompt": {
+      "id": "q_tr_b1_25_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 100,
+      "text": "Ijtimoiy mavzulardan biri (masalan, maktablarda smartfon cheklovi, onlayn xaridning mahalla do‘konlariga ta’siri yoki katta shaharlarga ko‘chish) bo‘yicha ikki qarama-qarshi nuqtayi nazarni qiyoslovchi kamida 100 so‘zlik turkcha tahliliy matn yozing. Matnda ikkala tomonning tezisi va dalillarini «bir yandan ... diğer yandan», «buna karşın», «bununla birlikte», «kaldı ki» kabi bog‘lovchilar hamda «nesnel / öznel», «sav / argüman» lug‘ati bilan xolis tahlil qilib, o‘zingizning muvozanatli xulosangizni bering.",
+      "textRu": "Напишите аналитический текст на турецком не короче 100 слов, сопоставляя две противоположные точки зрения на одну социальную тему (например, ограничение смартфонов в школах, влияние онлайн-покупок на малые магазины или переезд в мегаполис). Используйте связки «bir yandan ... diğer yandan», «buna karşın», «bununla birlikte», «kaldı ki» и лексику урока («nesnel / öznel», «sav / argüman»), завершив текст взвешенным выводом.",
+      "contextSnippet": "Yordamchi qoliplar: Bu tartışmalı konu kamuoyunda iki farklı perspektiften ele alınıyor. | İlk görüşe göre ... | Buna karşın karşıt taraf ... | Bununla birlikte her iki savın da geçerli yönleri var ...",
+      "sampleResponse": "Okullarda akıllı telefon kullanımının sınırlandırılması, son yıllarda kamuoyunda iki karşıt perspektiften tartışılan önemli bir toplumsal konudur. Birinci görüşü savunan eğitimciler, ders sırasında telefonların kapalı tutulmasının öğrencilerin odaklanma süresini belirgin biçimde artırdığını ileri sürüyor. Üstelik bu sav, çeşitli okullarda yapılan anket ve başarı ölçümlerine dayandığı için oldukça nesnel bir argüman sunuyor. Buna karşın farklı düşünen bazı veliler ve uzmanlar, yasakçı bir yaklaşımın öğrencilere dijital sorumluluk kazandırmayacağını savunarak bu uygulamayı eleştiriyor. Onlara göre akıllı cihazlar, doğru yönlendirildiğinde araştırma ve yabancı dil pratiği için yararlı bir araca dönüşebilir; kaldı ki acil durumlarda ailelerin çocuklarına hızla ulaşabilmesi gerekir. İki tarafın dayanaklarını ön yargısız biçimde karşılaştırdığımızda her iki görüşün de geçerli yönler taşıdığını görebiliriz. Bir yandan sınıf içinde dikkati korumak şarttır, diğer yandan gençlerde bilinçli teknoloji farkındalığı geliştirmek gerekir. Bununla birlikte mutlak bir yasak yerine ders saatlerinde telefon dolabı kullanıp teneffüslerde kontrollü erişim sağlamak bana çok daha makul ve dengeleyici bir çözüm gibi görünüyor.",
+      "rubricCriteria": [
+        {
+          "id": "b1_25_w_c1",
+          "labelUz": "Matn kamida 100 ta tabiiy turkcha so‘zdan iborat bo‘lib, bitta ijtimoiy mavzuni ikki qarama-qarshi nuqtayi nazardan izchil yoritgan",
+          "labelRu": "Текст содержит минимум 100 турецких слов и последовательно рассматривает одну социальную тему с двух противоположных сторон"
+        },
+        {
+          "id": "b1_25_w_c2",
+          "labelUz": "Kamida 3 ta ziddiyat va dalillash bog‘lovchisi («bir yandan ... diğer yandan», «buna karşın», «bununla birlikte», «kaldı ki», «üstelik») o‘rinli qo‘llangan",
+          "labelRu": "Уместно употреблены минимум 3 связки противопоставления и аргументации («bir yandan ... diğer yandan», «buna karşın», «bununla birlikte», «kaldı ki», «üstelik»)"
+        },
+        {
+          "id": "b1_25_w_c3",
+          "labelUz": "Dars lug‘atidagi tahlil atamalari («sav», «argüman», «dayanak», «nesnel/öznel», «ön yargısız», «geçerli», «makul») va dolaylı anlatım (-dığını savunmak/ileri sürmek) to‘g‘ri ishlatilgan",
+          "labelRu": "Грамотно использованы термины анализа («sav», «argüman», «dayanak», «nesnel/öznel», «ön yargısız», «geçerli», «makul») и косвенная речь"
+        },
+        {
+          "id": "b1_25_w_c4",
+          "labelUz": "Yakunida biryoqlama bahodan qochib, har ikki tomonni hisobga olgan muvozanatli xulosa chiqarilgan",
+          "labelRu": "В заключении дан взвешенный, непредвзятый вывод, учитывающий доводы обеих сторон"
+        }
+      ],
+      "explanation": "Namunaviy matnda ikki qarama-qarshi nuqtayi nazar xolis bayon qilingan, dolaylı anlatım va B1 ziddiyat bog‘lovchilari tabiiy birlashtirilgan hamda muvozanatli yechim taklif etilgan.",
+      "explanationRu": "В образце беспристрастно представлены обе позиции, естественно использованы косвенная речь и противительные союзы B1, а в финале предложен сбалансированный вывод."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_b1_25_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "medium",
+      "text": "O‘zbek talaba «Birinchi muallifning fikriga qo‘shilmayman, lekin ikkinchi notiqni haq deb topaman» gapida kelishik qo‘shimchalarini o‘zbekcha qolipdan ko‘chirib xato qildi. To‘g‘ri turkcha gapni tanlang:",
+      "textRu": "Ученик допустил ошибки в падежном управлении из-за кальки с узбекского в предложении «Я не согласен с мнением первого автора, но признаю правоту второго оратора». Выберите правильный турецкий вариант:",
+      "sentenceWithError": "İlk yazarın görüşüyle katılmıyorum ama ikinci konuşmacıyı hak veriyorum.",
+      "options": [
+        "İlk yazarın görüşüne katılmıyorum ama ikinci konuşmacıyı hak veriyorum.",
+        "İlk yazarın görüşüyle katılmıyorum ama ikinci konuşmacıya hak veriyorum.",
+        "İlk yazarın görüşüne katılmıyorum ama ikinci konuşmacıya hak veriyorum.",
+        "İlk yazarın görüşünden katılmıyorum ama ikinci konuşmacıda hak veriyorum."
+      ],
+      "correctIndex": 2,
+      "explanation": "Turk tilida «bir görüşe katılmamak» ham, «birine hak vermek» ham qat’iy ravishda jo‘nalish kelishigini (-a/-e) talab qiladi: «görüşüne katılmıyorum» va «konuşmacıya hak veriyorum».",
+      "explanationRu": "В турецком оба глагола требуют дательного падежа (-a/-e): «görüşüne katılmıyorum» и «konuşmacıya hak veriyorum».",
+      "explanations": [
+        "«görüşüne» to‘g‘ri, ammo «konuşmacıyı» tushum kelishigi noto‘g‘ri — «konuşmacıya» bo‘lishi shart.",
+        "«konuşmacıya» to‘g‘ri, lekin «görüşüyle» (ile) emas, «görüşüne» kerak.",
+        "To‘g‘ri! Ikkala fe’l ham o‘zining haqiqiy turkcha jo‘nalish kelishigi bilan («görüşüne», «konuşmacıya») berilgan.",
+        "Chiqish (-den) va o‘rin-payt (-da) kelishiklari bu fe’llarga mos kelmaydi."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_b1_25_001",
+      "lemma": "toplumsal",
+      "pos": "sıfat",
+      "uz": "ijtimoiy, jamiyatga oid",
+      "ru": "общественный, социальный",
+      "exampleTr": "Bu makale şehirleşme ve gençlik göçü gibi iki önemli toplumsal meseleyi farklı açılardan inceliyor.",
+      "exampleUz": "Ushbu maqola shaharlashuv va yoshlar migratsiyasi kabi ikki muhim ijtimoiy masalani turli tomonlardan tahlil qiladi.",
+      "exampleRu": "Эта статья рассматривает с разных сторон две важные социальные проблемы: урбанизацию и миграцию молодёжи.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_002",
+      "lemma": "toplum",
+      "pos": "isim",
+      "uz": "jamiyat",
+      "ru": "общество",
+      "exampleTr": "Hızlı teknolojik dönüşüm modern toplumda komşuluk ilişkilerini ve günlük alışkanlıkları derinden değiştiriyor.",
+      "exampleUz": "Tezkor texnologik o‘zgarish zamonaviy jamiyatda qo‘shnichilik munosabatlari va kundalik odatlarni chuqur o‘zgartirmoqda.",
+      "exampleRu": "Стремительные технологические перемены глубоко меняют соседские отношения и повседневные привычки в современном обществе.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_003",
+      "lemma": "birey",
+      "pos": "isim",
+      "uz": "shaxs, individ",
+      "ru": "личность, индивид",
+      "exampleTr": "Birinci yazar eğitim reformunun her bireyin özgür düşünme kapasitesini güçlendirmesi gerektiğini vurguluyor.",
+      "exampleUz": "Birinchi muallif ta’lim islohoti har bir shaxsning erkin fikrlash qobiliyatini kuchaytirishi kerakligini ta’kidlaydi.",
+      "exampleRu": "Первый автор подчёркивает, что реформа образования должна укреплять способность каждой личности мыслить свободно.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_004",
+      "lemma": "bireysel",
+      "pos": "sıfat",
+      "uz": "shaxsiy, individual",
+      "ru": "индивидуальный, личный",
+      "exampleTr": "Bazı uzmanlara göre çevre kirliliğini azaltmak için bireysel çabalar tek başına yeterli değildir.",
+      "exampleUz": "Ayrim mutaxassislar fikricha, atrof-muhit ifloslanishini kamaytirish uchun shaxsiy urinishlarning o‘zi yetarli emas.",
+      "exampleRu": "По мнению некоторых экспертов, одних лишь индивидуальных усилий недостаточно для снижения загрязнения окружающей среды.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_005",
+      "lemma": "görüş",
+      "pos": "isim",
+      "uz": "fikr, qarash, mulohaza",
+      "ru": "мнение, взгляд, точка зрения",
+      "exampleTr": "Okuduğumuz iki metin de dijital eğitimin geleceği hakkında birbirinden oldukça farklı görüşler sunuyor.",
+      "exampleUz": "Biz o‘qigan har ikki matn ham raqamli ta’lim kelajagi haqida bir-biridan ancha farq qiluvchi qarashlarni taqdim etadi.",
+      "exampleRu": "Оба прочитанных нами текста представляют весьма разные взгляды на будущее цифрового образования.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_006",
+      "lemma": "perspektif",
+      "pos": "isim",
+      "uz": "nuqtayi nazar, istiqbolli qarash",
+      "ru": "перспектива, ракурс, точка зрения",
+      "exampleTr": "Bir olayı yalnızca tek bir perspektiften değerlendirmek bizi önemli gerçekleri gözden kaçırmaya sürükler.",
+      "exampleUz": "Bir hodisani faqat bitta nuqtayi nazardan baholash bizni muhim haqiqatlarni nazardan qochirishga olib keladi.",
+      "exampleRu": "Оценка события только с одной точки зрения приводит к тому, что мы упускаем важные факты.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_007",
+      "lemma": "sav",
+      "pos": "isim",
+      "uz": "tezis, asosiy da’vo",
+      "ru": "тезис, утверждение",
+      "exampleTr": "Yazarın temel savı büyük şehirlerdeki yaşam maliyetinin gençleri küçük kasabalara yönelttiğidir.",
+      "exampleUz": "Muallifning asosiy tezisi shundaki, yirik shaharlardagi yashash xarajatlari yoshlarni kichik shaharchalarga yo‘naltirmoqda.",
+      "exampleRu": "Основной тезис автора заключается в том, что стоимость жизни в мегаполисах подталкивает молодёжь к переезду в малые города.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_008",
+      "lemma": "argüman",
+      "pos": "isim",
+      "uz": "dalil, argument",
+      "ru": "аргумент, довод",
+      "exampleTr": "İkinci makaledeki ekonomik argümanlar güncel istatistiklerle desteklendiği için okuyucuyu daha çok etkiliyor.",
+      "exampleUz": "Ikkinchi maqoladagi iqtisodiy dalillar dolzarb statistika bilan mustahkamlangani uchun o‘quvchiga kuchliroq ta’sir qiladi.",
+      "exampleRu": "Экономические аргументы во второй статье подкреплены свежей статистикой, поэтому сильнее убеждают читателя.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_009",
+      "lemma": "dayanak",
+      "pos": "isim",
+      "uz": "asos, tayanch dalil",
+      "ru": "основание, опора (доказательная)",
+      "exampleTr": "Herhangi bir iddiayı kabul etmeden önce o düşüncenin somut bir dayanağı olup olmadığına bakmalıyız.",
+      "exampleUz": "Biror da’voni qabul qilishdan oldin o‘sha fikrning aniq asosi bor-yo‘qligiga qarashimiz kerak.",
+      "exampleRu": "Прежде чем принимать какое-либо утверждение, следует проверить, есть ли у этой мысли конкретное основание.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_010",
+      "lemma": "destekleyici",
+      "pos": "sıfat",
+      "uz": "qo‘llab-quvvatlovchi, tasdiqlovchi",
+      "ru": "поддерживающий, подтверждающий",
+      "exampleTr": "Yazar görüşünü güçlendirmek amacıyla üç farklı ülkeden destekleyici araştırma verileri paylaştı.",
+      "exampleUz": "Muallif o‘z fikrini mustahkamlash maqsadida uch xil mamlakatdan tasdiqlovchi tadqiqot ma’lumotlarini keltirdi.",
+      "exampleRu": "Чтобы усилить свою позицию, автор привёл подтверждающие данные исследований из трёх разных стран.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_011",
+      "lemma": "karşıt",
+      "pos": "sıfat",
+      "uz": "qarama-qarshi, zid",
+      "ru": "противоположный, противоположно направленный",
+      "exampleTr": "Sınıfta iki karşıt düşünceyi saygıyla dinleyip ortak noktaları bulmak hepimize yeni bir bakış kazandırdı.",
+      "exampleUz": "Sinfda ikki qarama-qarshi fikrni hurmat bilan tinglab umumiy nuqtalarni topish barchamizga yangi qarash berdi.",
+      "exampleRu": "Уважительное выслушивание двух противоположных мнений в классе и поиск общих точек дали всем нам новый взгляд.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_012",
+      "lemma": "zıt",
+      "pos": "sıfat",
+      "uz": "teskari, butkul zid",
+      "ru": "противоположный, полярный",
+      "exampleTr": "Aynı anket sonuçlarına bakarak iki yorumcunun birbirine tamamen zıt çıkarımlar yapması dikkat çekiciydi.",
+      "exampleUz": "Ayni bir so‘rovnoma natijalariga qarab ikki sharhlovchining bir-biriga butkul zid xulosalar chiqarishi diqqatga sazovor edi.",
+      "exampleRu": "Было примечательно, что два комментатора, глядя на результаты одного и того же опроса, сделали прямо противоположные выводы.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_013",
+      "lemma": "çelişki",
+      "pos": "isim",
+      "uz": "ziddiyat, qarama-qarshilik",
+      "ru": "противоречие",
+      "exampleTr": "Metnin girişindeki iddia ile sonuç bölümündeki örnek arasında belirgin bir mantık çelişkisi göze çarpıyor.",
+      "exampleUz": "Matn kirishidagi da’vo bilan xulosa qismidagi misol o‘rtasida yaqqol mantiqiy ziddiyat ko‘zga tashlanadi.",
+      "exampleRu": "Между утверждением во вступлении текста и примером в заключении бросается в глаза явное логическое противоречие.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_014",
+      "lemma": "çelişmek",
+      "pos": "fiil",
+      "uz": "zid kelmoq, qarama-qarshi bo‘lmoq",
+      "ru": "противоречить",
+      "exampleTr": "İlk konuşmacının verdiği rakamlar resmî belediye raporundaki verilerle doğrudan çelişiyor.",
+      "exampleUz": "Birinchi notiq keltirgan raqamlar rasmiy shahar hokimiyati hisobotidagi ma’lumotlar bilan bevosita zid kelmoqda.",
+      "exampleRu": "Цифры, приведённые первым докладчиком, прямо противоречат данным официального отчёта муниципалитета.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_015",
+      "lemma": "taraf",
+      "pos": "isim",
+      "uz": "tomon, taraf",
+      "ru": "сторона (в споре, вопросе)",
+      "exampleTr": "Sağlıklı bir karar verebilmek için tartışmanın her iki tarafını da ön yargısız biçimde dinlemek şarttır.",
+      "exampleUz": "To‘g‘ri qaror qabul qila olish uchun bahsning har ikki tomonini ham xolis tarzda tinglash shart.",
+      "exampleRu": "Чтобы принять взвешенное решение, необходимо непредвзято выслушать обе стороны спора.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_016",
+      "lemma": "taraflı",
+      "pos": "sıfat",
+      "uz": "biryoqlama, tarafkash",
+      "ru": "предвзятый, пристрастный",
+      "exampleTr": "Sadece olumlu yönleri öne çıkaran bu haber metni okuyucular tarafından oldukça taraflı bulundu.",
+      "exampleUz": "Faqat ijobiy jihatlarni bo‘rttirib ko‘rsatgan ushbu xabar matni o‘quvchilar tomonidan ancha biryoqlama deb baholandi.",
+      "exampleRu": "Читатели сочли эту новостную заметку, выделяющую только плюсы, весьма предвзятой.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_017",
+      "lemma": "tarafsız",
+      "pos": "sıfat",
+      "uz": "xolis, betaraf",
+      "ru": "нейтральный, беспристрастный",
+      "exampleTr": "İyi bir araştırmacı konuyu ele alırken kişisel duygularını bir kenara bırakıp tarafsız bir dil kullanır.",
+      "exampleUz": "Yaxshi tadqiqotchi mavzuni yoritishda shaxsiy his-tuyg‘ularini chetga surib xolis tildan foydalanadi.",
+      "exampleRu": "Хороший исследователь, рассматривая тему, откладывает личные эмоции в сторону и использует беспристрастный язык.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_018",
+      "lemma": "nesnel",
+      "pos": "sıfat",
+      "uz": "obyektiv, dalillarga asoslangan",
+      "ru": "объективный",
+      "exampleTr": "İstatistiklere ve gözlemlere dayanan nesnel ifadeler bilimsel metinlerin güvenilirliğini artırır.",
+      "exampleUz": "Statistika va kuzatuvlarga tayanadigan obyektiv iboralar ilmiy matnlarning ishonchliligini oshiradi.",
+      "exampleRu": "Объективные формулировки, опирающиеся на статистику и наблюдения, повышают надёжность научных текстов.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_019",
+      "lemma": "öznel",
+      "pos": "sıfat",
+      "uz": "subyektiv, shaxsiy bahoga oid",
+      "ru": "субъективный",
+      "exampleTr": "«Bu şehir dünyanın en huzurlu yeridir» cümlesi kişiden kişiye değişebilen öznel bir yargıdır.",
+      "exampleUz": "«Bu shahar dunyodagi eng osoyishta joydir» degan gap kishidan kishiga o‘zgaradigan subyektiv hukmdir.",
+      "exampleRu": "Предложение «Этот город — самое спокойное место в мире» является субъективным суждением, которое зависит от человека.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_020",
+      "lemma": "ön yargı",
+      "pos": "tamlama",
+      "uz": "xurofot, oldindan shakllangan salbiy fikr",
+      "ru": "предубеждение, предрассудок",
+      "exampleTr": "Farklı kültürleri yakından tanımak insanlar arasındaki kalıplaşmış ön yargıları kırmanın en güzel yoludur.",
+      "exampleUz": "Turli madaniyatlarni yaqindan bilish odamlar o‘rtasidagi qotib qolgan noto‘g‘ri qarashlarni sindirishning eng yaxshi yo‘lidir.",
+      "exampleRu": "Близкое знакомство с разными культурами — лучший способ разрушить устоявшиеся предубеждения между людьми.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_021",
+      "lemma": "ön yargılı",
+      "pos": "sıfat",
+      "uz": "oldindan salbiy munosabatli, xolis bo‘lmagan",
+      "ru": "предвзятый, полный предубеждений",
+      "exampleTr": "Yeni eğitim yöntemlerine karşı ön yargılı davranmak yerine önce uygulama sonuçlarını görmek gerekir.",
+      "exampleUz": "Yangi ta’lim usullariga nisbatan oldindan salbiy munosabatda bo‘lish o‘rniga avval amaliy natijalarni ko‘rish kerak.",
+      "exampleRu": "Вместо того чтобы предвзято относиться к новым методам обучения, сначала нужно посмотреть на результаты их применения.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_022",
+      "lemma": "ikna etmek",
+      "pos": "fiil",
+      "uz": "ishontirmoq",
+      "ru": "убеждать, уговаривать",
+      "exampleTr": "Yazar güçlü örnekler kullanarak okuyucuyu toplu taşımaya yatırım yapılması gerektiğine ikna etmeye çalışıyor.",
+      "exampleUz": "Muallif kuchli misollar keltirib o‘quvchini jamoat transportiga sarmoya kiritish zarurligiga ishontirishga harakat qiladi.",
+      "exampleRu": "Используя веские примеры, автор старается убедить читателя в необходимости инвестировать в общественный транспорт.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_023",
+      "lemma": "ikna olmak",
+      "pos": "fiil",
+      "uz": "ishonmoq, qanoat hosil qilmoq",
+      "ru": "убеждаться, соглашаться с доводами",
+      "exampleTr": "Başta bu projeye şüpheyle yaklaşmıştım ama ayrıntılı maliyet tablosunu görünce tamamen ikna oldum.",
+      "exampleUz": "Boshida bu loyihaga shubha bilan qaragan edim, ammo batafsil xarajatlar jadvalini ko‘rgach butunlay ishondim.",
+      "exampleRu": "Сначала я отнёсся к этому проекту со скепсисом, но, увидев подробную смету расходов, полностью убедился.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_024",
+      "lemma": "eleştirmek",
+      "pos": "fiil",
+      "uz": "tanqid qilmoq",
+      "ru": "критиковать",
+      "exampleTr": "Makalenin ikinci yazarı plansız kentleşmenin tarihî dokuya zarar vermesini sert bir dille eleştiriyor.",
+      "exampleUz": "Maqolaning ikkinchi muallifi rejasiz shaharlashuvning tarixiy muhitga zarar yetkazishini keskin tilda tanqid qiladi.",
+      "exampleRu": "Второй автор статьи резко критикует стихийную урбанизацию за вред, наносимый историческому облику города.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_025",
+      "lemma": "eleştirel",
+      "pos": "sıfat",
+      "uz": "tanqidiy",
+      "ru": "критический",
+      "exampleTr": "Haberleri ve sosyal medya paylaşımlarını eleştirel bir gözle okumak yanlış bilgiye kanmamızı engeller.",
+      "exampleUz": "Yangiliklar va ijtimoiy tarmoq postlarini tanqidiy nazar bilan o‘qish noto‘g‘ri axborotga aldanishimizning oldini oladi.",
+      "exampleRu": "Критическое чтение новостей и публикаций в соцсетях защищает нас от доверия ложной информации.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_026",
+      "lemma": "sorgulayıcı",
+      "pos": "sıfat",
+      "uz": "savol ostiga oluvchi, sinchkov",
+      "ru": "пытливый, склонный к критическому осмыслению",
+      "exampleTr": "Üniversite eğitimi öğrencilere bilgiyi ezberlemek yerine sorgulayıcı bir okuma alışkanlığı kazandırmalıdır.",
+      "exampleUz": "Universitet ta’limi talabalarga bilimni yodlash o‘rniga sinchkov va tahliliy o‘qish odatini shakllantirishi lozim.",
+      "exampleRu": "Университетское образование должно прививать студентам привычку к вдумчивому осмыслению вместо механического заучивания.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_027",
+      "lemma": "benimsemek",
+      "pos": "fiil",
+      "uz": "qabul qilmoq, o‘zlashtirmoq, ma’qullamoq",
+      "ru": "принимать, усваивать, разделять (взгляд)",
+      "exampleTr": "Genç kuşak tüketimi azaltıp paylaşım ekonomisini benimseyerek daha sade bir yaşam kurmaya yöneliyor.",
+      "exampleUz": "Yosh avlod iste’molni kamaytirib almashish iqtisodiyotini qabul qilgan holda soddaroq hayot tarziga intilmoqda.",
+      "exampleRu": "Молодое поколение, сокращая потребление и принимая экономику совместного пользования, стремится к более простой жизни.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_028",
+      "lemma": "çürütmek",
+      "pos": "fiil",
+      "uz": "rad etmoq, puchga chiqarmoq (dalilni)",
+      "ru": "опровергать (довод, теорию)",
+      "exampleTr": "Sosyolog somut saha verileriyle uzaktan eğitimin sosyalleşmeyi tamamen yok ettiği iddiasını çürüttü.",
+      "exampleUz": "Sotsiolog aniq dala ma’lumotlari bilan masofaviy ta’lim ijtimoiylashuvni butunlay yo‘q qiladi degan da’voni rad etdi.",
+      "exampleRu": "Социолог с помощью конкретных полевых данных опроверг утверждение о том, что дистанционное обучение полностью разрушает социализацию.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_029",
+      "lemma": "hak vermek",
+      "pos": "fiil",
+      "uz": "haq deb topmoq, fikriga qo‘shilmoq",
+      "ru": "признавать правоту, соглашаться",
+      "exampleTr": "Çiftçilerin artan maliyetlerle ilgili kaygılarını dinleyince onlara bu konuda tamamen hak verdim.",
+      "exampleUz": "Fermerlarning oshayotgan xarajatlar borasidagi xavotirlarini tinglagach, bu masalada ularni butunlay haq deb topdim.",
+      "exampleRu": "Выслушав опасения фермеров по поводу растущих расходов, я полностью признал их правоту в этом вопросе.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_030",
+      "lemma": "katılmamak",
+      "pos": "fiil",
+      "uz": "qo‘shilmaslik (fikrga)",
+      "ru": "не соглашаться (с мнением)",
+      "exampleTr": "Komisyondaki iki üye, yeni otopark düzenlemesine dair bu öneriye katılmadıklarını toplantıda açıkça belirtti.",
+      "exampleUz": "Komissiyadagi ikki a’zo yangi avtoturargoh tartibiga oid ushbu taklifga qo‘shilmasliklarini yig‘ilishda ochiq bildirdi.",
+      "exampleRu": "Двое членов комиссии открыто заявили на заседании, что не согласны с этим предложением по новому порядку парковки.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_031",
+      "lemma": "aynı fikirde olmak",
+      "pos": "ifade",
+      "uz": "hamfikr bo‘lmoq, bir xil fikrda bo‘lmoq",
+      "ru": "быть одного мнения, сходиться во взглядах",
+      "exampleTr": "İki uzman yöntem konusunda farklı düşünse de gençlerin desteklenmesi gerektiği noktasında aynı fikirde.",
+      "exampleUz": "Ikki mutaxassis usul masalasida turlicha fikrlasa-da, yoshlarni qo‘llab-quvvatlash zarurligi borasida hamfikrdir.",
+      "exampleRu": "Хотя два эксперта расходятся во взглядах на методы, в вопросе необходимости поддержки молодёжи они одного мнения.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_032",
+      "lemma": "farklı düşünmek",
+      "pos": "fiil",
+      "uz": "boshqacha fikrlamoq",
+      "ru": "думать иначе, придерживаться иного мнения",
+      "exampleTr": "Bu konuda arkadaşlarımdan biraz farklı düşünüyorum ve karar verirken uzun vadeli etkileri önemsiyorum.",
+      "exampleUz": "Bu masalada do‘stlarimdan biroz boshqacha fikrlayman va qaror qabul qilishda uzoq muddatli ta’sirlarga ahamiyat beraman.",
+      "exampleRu": "В этом вопросе я думаю немного иначе, чем мои друзья, и при принятии решений придаю значение долгосрочным последствиям.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_033",
+      "lemma": "bir yandan ... diğer yandan",
+      "pos": "bağlaç",
+      "uz": "bir tomondan ..., ikkinchi tomondan ...",
+      "ru": "с одной стороны ..., с другой стороны ...",
+      "exampleTr": "Uzaktan eğitim bir yandan farklı şehirlerdeki öğrencilere eşit erişim sunuyor, diğer yandan sınıf içi sosyal etkileşimi azaltabiliyor.",
+      "exampleUz": "Masofaviy ta’lim bir tomondan turli shaharlardagi talabalarga teng imkoniyat beradi, ikkinchi tomondan sinf ichidagi jonli muloqotni kamaytirishi mumkin.",
+      "exampleRu": "Дистанционное обучение, с одной стороны, даёт равный доступ студентам из разных городов, а с другой — может снижать живое общение в аудитории.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_034",
+      "lemma": "buna rağmen",
+      "pos": "bağlaç",
+      "uz": "shunga qaramay",
+      "ru": "несмотря на это",
+      "exampleTr": "Büyük şehirlerde yaşam giderleri hızla yükseliyor; buna rağmen gençlerin çoğu fırsatlar için buraya taşınıyor.",
+      "exampleUz": "Yirik shaharlarda yashash xarajatlari tez oshmoqda, shunga qaramay yoshlarning aksariyati imkoniyatlar uchun shu yerga ko‘chib keladi.",
+      "exampleRu": "Расходы на жизнь в мегаполисах быстро растут, и несмотря на это большинство молодых людей переезжают сюда ради возможностей.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_035",
+      "lemma": "buna karşın",
+      "pos": "bağlaç",
+      "uz": "bunga qarshi o‘laroq, biroq",
+      "ru": "вопреки этому, в противоположность этому",
+      "exampleTr": "İlk metin yapay zekânın yeni meslekler doğuracağını savunuyor; buna karşın ikinci metin iş kaybı riskine dikkat çekiyor.",
+      "exampleUz": "Birinchi matn sun’iy intellekt yangi kasblar yaratishini himoya qiladi, bunga qarshi o‘laroq ikkinchi matn ish o‘rinlari yo‘qolishi xavfiga e’tibor qaratadi.",
+      "exampleRu": "Первый текст утверждает, что искусственный интеллект создаст новые профессии, тогда как второй обращает внимание на риск потери рабочих мест.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_036",
+      "lemma": "bununla birlikte",
+      "pos": "bağlaç",
+      "uz": "shu bilan birga, shunga qaramasdan",
+      "ru": "вместе с тем, тем не менее",
+      "exampleTr": "Evden çalışmak esneklik kazandırıyor; bununla birlikte ekip içi yüz yüze iletişimi azaltabiliyor.",
+      "exampleUz": "Uydan ishlash moslashuvchanlik beradi, shu bilan birga jamoa ichidagi yuzma-yuz muloqotni kamaytirishi mumkin.",
+      "exampleRu": "Работа из дома даёт гибкость, вместе с тем она может сокращать личное общение внутри команды.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_037",
+      "lemma": "diğer taraftan",
+      "pos": "bağlaç",
+      "uz": "boshqa tomondan",
+      "ru": "с другой стороны",
+      "exampleTr": "Turizm bölge ekonomisini canlandırıyor; diğer taraftan doğal alanlar üzerinde yoğun bir baskı oluşturuyor.",
+      "exampleUz": "Turizm hudud iqtisodiyotini jonlantiradi, boshqa tomondan tabiiy maskanlarga kuchli bosim o‘tkazadi.",
+      "exampleRu": "Туризм оживляет экономику региона; с другой стороны, он создаёт сильную нагрузку на природные территории.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_038",
+      "lemma": "kaldı ki",
+      "pos": "bağlaç",
+      "uz": "qolaversa, buning ustiga",
+      "ru": "к тому же, тем более что",
+      "exampleTr": "Bu yasak tek başına trafiği çözemez; kaldı ki toplu taşıma seferleri henüz yeterince sık değildir.",
+      "exampleUz": "Bu taqiqning o‘zi tirbandlikni hal qilolmaydi, qolaversa jamoat transporti qatnovlari hali yetarlicha tez-tez emas.",
+      "exampleRu": "Этот запрет сам по себе не решит проблему пробок, к тому же общественный транспорт пока ходит недостаточно часто.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_039",
+      "lemma": "üstelik",
+      "pos": "bağlaç",
+      "uz": "buning ustiga, tag‘in",
+      "ru": "к тому же, вдобавок, более того",
+      "exampleTr": "Bisiklet yolları hava kirliliğini azaltıyor; üstelik şehir sakinlerinin günlük hareketliliğini de artırıyor.",
+      "exampleUz": "Velosiped yo‘laklari havo ifloslanishini kamaytiradi, buning ustiga shahar aholisining kundalik harakatchanligini ham oshiradi.",
+      "exampleRu": "Велодорожки снижают загрязнение воздуха, к тому же они повышают ежедневную физическую активность горожан.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_040",
+      "lemma": "ayrıca",
+      "pos": "bağlaç",
+      "uz": "shuningdek, bundan tashqari",
+      "ru": "кроме того, также",
+      "exampleTr": "Mahalle kütüphaneleri öğrencilere sessiz çalışma alanı sunar; ayrıca kültürel etkinliklere ev sahipliği yapar.",
+      "exampleUz": "Mahalla kutubxonalari talabalarga sokin o‘qish joyini taqdim etadi, shuningdek madaniy tadbirlarga mezbonlik qiladi.",
+      "exampleRu": "Районные библиотеки предоставляют студентам тихое место для учёбы, а также принимают культурные мероприятия.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_041",
+      "lemma": "örneğin",
+      "pos": "zarf",
+      "uz": "masalan, misol uchun",
+      "ru": "например",
+      "exampleTr": "Bazı Avrupa şehirleri, örneğin Kopenhag ve Amsterdam, ulaşım planlamasında bisikleti merkeze alıyor.",
+      "exampleUz": "Ayrim Yevropa shaharlari, masalan Kopengagen va Amsterdam transport rejalashtirishda velosipedni markazga qo‘yadi.",
+      "exampleRu": "Некоторые европейские города, например Копенгаген и Амстердам, ставят велосипед в центр транспортного планирования.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_042",
+      "lemma": "söz gelimi",
+      "pos": "ifade",
+      "uz": "aytaylik, masalan",
+      "ru": "скажем, к примеру",
+      "exampleTr": "Dijital alışkanlıklar yaşa göre değişiyor; söz gelimi gençler haberleri daha çok kısa videolardan takip ediyor.",
+      "exampleUz": "Raqamli odatlar yoshga qarab o‘zgaradi, aytaylik yoshlar yangiliklarni ko‘proq qisqa videolardan kuzatadi.",
+      "exampleRu": "Цифровые привычки различаются по возрасту: скажем, молодёжь чаще следит за новостями через короткие видео.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_043",
+      "lemma": "kentleşme",
+      "pos": "isim",
+      "uz": "urbanizatsiya, shaharlashuv",
+      "ru": "урбанизация",
+      "exampleTr": "Hızlı kentleşme bir yandan eğitim ve sağlık hizmetlerine erişimi kolaylaştırıyor, diğer yandan yeşil alanları daraltıyor.",
+      "exampleUz": "Tezkor shaharlashuv bir tomondan ta’lim va tibbiy xizmatlarga kirishni osonlashtirsa, ikkinchi tomondan yashil hududlarni toraytiradi.",
+      "exampleRu": "Быстрая урбанизация, с одной стороны, упрощает доступ к образованию и медицине, а с другой — сокращает зелёные зоны.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_044",
+      "lemma": "göç",
+      "pos": "isim",
+      "uz": "migratsiya, ko‘chish",
+      "ru": "миграция, переселение",
+      "exampleTr": "Köyden kente göç konusu hem ekonomik fırsatlar hem de kültürel değişim bakımından sıkça tartışılır.",
+      "exampleUz": "Qishloqdan shaharga ko‘chish masalasi ham iqtisodiy imkoniyatlar, ham madaniy o‘zgarish jihatidan tez-tez muhokama qilinadi.",
+      "exampleRu": "Тема миграции из села в город часто обсуждается как с точки зрения экономических возможностей, так и культурных перемен.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_045",
+      "lemma": "eşitsizlik",
+      "pos": "isim",
+      "uz": "tengsizlik",
+      "ru": "неравенство",
+      "exampleTr": "Eğitimde fırsat eşitsizliğini azaltmak için kırsal bölgelerdeki okullara hızlı internet sağlanması savunuluyor.",
+      "exampleUz": "Ta’limdagi imkoniyatlar tengsizligini kamaytirish uchun qishloq maktablarini tezkor internet bilan ta’minlash taklif etilmoqda.",
+      "exampleRu": "Чтобы сократить неравенство возможностей в образовании, предлагают обеспечить сельские школы быстрым интернетом.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_046",
+      "lemma": "dayanışma",
+      "pos": "isim",
+      "uz": "birdamlik, hamjihatlik",
+      "ru": "солидарность, взаимопомощь",
+      "exampleTr": "Zor dönemlerde mahalle halkının gösterdiği toplumsal dayanışma sorunların çok daha hızlı aşılmasını sağladı.",
+      "exampleUz": "Og‘ir damlarda mahalla ahlining ko‘rsatgan ijtimoiy birdamligi muammolarni ancha tez yengishga yordam berdi.",
+      "exampleRu": "Общественная солидарность, проявленная жителями района в трудный период, позволила гораздо быстрее преодолеть проблемы.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_047",
+      "lemma": "hoşgörü",
+      "pos": "isim",
+      "uz": "bag‘rikenglik, tolerantlik",
+      "ru": "терпимость, толерантность",
+      "exampleTr": "Farklı görüşlere sahip insanların bir arada huzurla yaşayabilmesi karşılıklı hoşgörü kültürüne bağlıdır.",
+      "exampleUz": "Turli qarashlarga ega odamlarning birga tinch yashay olishi o‘zaro bag‘rikenglik madaniyatiga bog‘liq.",
+      "exampleRu": "Способность людей с разными взглядами мирно жить вместе зависит от культуры взаимной терпимости.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_048",
+      "lemma": "farkındalık",
+      "pos": "isim",
+      "uz": "xabardorlik, anglab yetish",
+      "ru": "осознанность, осведомлённость",
+      "exampleTr": "Gıda israfını önlemeye yönelik kampanyalar genç tüketiciler arasında yüksek bir farkındalık oluşturdu.",
+      "exampleUz": "Oziq-ovqat isrofining oldini olishga qaratilgan aksiyalar yosh iste’molchilar orasida yuqori xabardorlik uyg‘otdi.",
+      "exampleRu": "Кампании по предотвращению пищевых отходов сформировали высокую осознанность среди молодых потребителей.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_049",
+      "lemma": "tüketim alışkanlığı",
+      "pos": "tamlama",
+      "uz": "iste’mol odati",
+      "ru": "потребительская привычка",
+      "exampleTr": "İndirim reklamlarının toplumun tüketim alışkanlığını nasıl etkilediği her iki makalede de farklı yorumlanıyor.",
+      "exampleUz": "Chegirma reklamalarining jamiyat iste’mol odatiga qanday ta’sir qilishi har ikki maqolada turlicha talqin etiladi.",
+      "exampleRu": "То, как реклама скидок влияет на потребительские привычки общества, в обеих статьях толкуется по-разному.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_050",
+      "lemma": "sosyal medya",
+      "pos": "tamlama",
+      "uz": "ijtimoiy tarmoq",
+      "ru": "социальные сети",
+      "exampleTr": "Sosyal medya bilgiye hızlı ulaşmayı sağlarken aynı zamanda dikkat süresini kısalttığı gerekçesiyle eleştiriliyor.",
+      "exampleUz": "Ijtimoiy tarmoq ma’lumotga tez yetishishni ta’minlasa-da, diqqat davomiyligini qisqartirishi sababli tanqid qilinmoqda.",
+      "exampleRu": "Социальные сети обеспечивают быстрый доступ к информации, но одновременно подвергаются критике за сокращение концентрации внимания.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_051",
+      "lemma": "kuşak farkı",
+      "pos": "tamlama",
+      "uz": "avlodlar farqi",
+      "ru": "разрыв поколений",
+      "exampleTr": "İş hayatında iletişim tarzları söz konusu olduğunda kuşak farkı sık sık yanlış anlaşılmalara neden olabiliyor.",
+      "exampleUz": "Ish hayotida muloqot uslublari haqida gap ketganda avlodlar farqi tez-tez tushunmovchiliklarga sabab bo‘lishi mumkin.",
+      "exampleRu": "Когда речь заходит о стиле общения на работе, разрыв поколений нередко приводит к недопониманию.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_052",
+      "lemma": "kamuoyu",
+      "pos": "isim",
+      "uz": "jamoatchilik fikri",
+      "ru": "общественное мнение",
+      "exampleTr": "Yeni park düzenlemesi kamuoyunda iki farklı görüş doğurduğu için belediye vatandaş anketi başlattı.",
+      "exampleUz": "Yangi bog‘ rejasi jamoatchilik fikrida ikki xil qarash uyg‘otgani uchun shahar hokimiyati fuqarolar so‘rovnomasini boshladi.",
+      "exampleRu": "Поскольку проект нового парка вызвал в общественном мнении два разных взгляда, муниципалитет запустил опрос жителей.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_053",
+      "lemma": "dengelemek",
+      "pos": "fiil",
+      "uz": "muvozanatlashtirmoq",
+      "ru": "уравновешивать, балансировать",
+      "exampleTr": "Ekonomik büyüme ile doğayı koruma hedefini dengelemek bugünün en önemli politik tartışmalarından biridir.",
+      "exampleUz": "Iqtisodiy o‘sish bilan tabiatni asrash maqsadini muvozanatlashtirish bugunning eng muhim siyosiy bahslaridan biridir.",
+      "exampleRu": "Уравновесить экономический рост и задачу охраны природы — одна из главных дискуссий современности.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_054",
+      "lemma": "değer yargısı",
+      "pos": "tamlama",
+      "uz": "qadriyat bahosi, axloqiy mezon",
+      "ru": "оценочное суждение, ценностная установка",
+      "exampleTr": "Metin analizi yaparken kanıtlanabilir gerçekler ile yazarın kişisel değer yargısını birbirinden ayırmalıyız.",
+      "exampleUz": "Matn tahlili qilayotganda isbotlanadigan dalillar bilan muallifning shaxsiy bahosini bir-biridan ajratishimiz lozim.",
+      "exampleRu": "При анализе текста необходимо отделять проверяемые факты от личных оценочных суждений автора.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_055",
+      "lemma": "tartışmalı",
+      "pos": "sıfat",
+      "uz": "bahsli, munozarali",
+      "ru": "спорный, дискуссионный",
+      "exampleTr": "Okullarda akıllı telefon kullanımının tamamen yasaklanması veliler ve öğretmenler arasında hâlâ tartışmalı bir konudur.",
+      "exampleUz": "Maktablarda smartfondan foydalanishni butunlay taqiqlash ota-onalar va o‘qituvchilar o‘rtasida hanuz munozarali mavzudir.",
+      "exampleRu": "Полный запрет смартфонов в школах до сих пор остаётся спорной темой среди родителей и учителей.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_056",
+      "lemma": "makul",
+      "pos": "sıfat",
+      "uz": "o‘rinli, maqbul, mantiqqa muvofiq",
+      "ru": "разумный, приемлемый, обоснованный",
+      "exampleTr": "Her iki tarafın önerilerini karşılaştırdıktan sonra orta yolu bulan bu plan bana oldukça makul göründü.",
+      "exampleUz": "Har ikki tomonning takliflarini solishtirgach, o‘rtacha yo‘lni topgan ushbu reja menga ancha maqbul tuyuldi.",
+      "exampleRu": "Сравнив предложения обеих сторон, я счёл этот компромиссный план вполне разумным.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_057",
+      "lemma": "geçerli",
+      "pos": "sıfat",
+      "uz": "asosli, o‘rinli, amalda kuchga ega",
+      "ru": "веский, действительный, обоснованный",
+      "exampleTr": "İkinci konuşmacı kendi görüşünü desteklemek için uluslararası raporlara dayanan geçerli bir neden ortaya koydu.",
+      "exampleUz": "Ikkinchi spiker o‘z fikrini qo‘llab-quvvatlash uchun xalqaro hisobotlarga asoslangan asosli sabab keltirdi.",
+      "exampleRu": "Второй оратор привёл вескую причину, основанную на международных отчётах, в поддержку своей позиции.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_25_058",
+      "lemma": "yüzeysel",
+      "pos": "sıfat",
+      "uz": "yuzaki, chuqur bo‘lmagan",
+      "ru": "поверхностный",
+      "exampleTr": "Karmaşık bir toplumsal soruna yalnızca yüzeysel çözümler üretmek kalıcı bir iyileşme sağlamaz.",
+      "exampleUz": "Murakkab ijtimoiy muammoga faqat yuzaki yechimlar taklif etish barqaror yaxshilanish bermaydi.",
+      "exampleRu": "Предлагать лишь поверхностные решения для сложной социальной проблемы не принесёт устойчивого улучшения.",
+      "topic": "Ijtimoiy hodisalar haqida ikki qarama-qarshi nuqtayi nazarli matnlarni tahlil qilish",
+      "cefrLevel": "B1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_b1_25_1",
+      "front": "Sav",
+      "ipa": "[sav]",
+      "partOfSpeech": "isim",
+      "backUz": "Tezis, asosiy da’vo (maqola yoki nutqda ilgari surilgan fikr)",
+      "backRu": "Тезис, основное утверждение",
+      "example": "Makalenin giriş paragrafında yazarın temel savı açıkça ortaya konuyor.",
+      "exampleUz": "Maqolaning kirish xatboshisida muallifning asosiy tezisi ochiq bayon etilgan.",
+      "exampleRu": "Во вводном абзаце статьи чётко изложен основной тезис автора."
+    },
+    {
+      "id": "fc_tr_b1_25_2",
+      "front": "Argüman",
+      "ipa": "[ar-gü-MAN]",
+      "partOfSpeech": "isim",
+      "backUz": "Dalil, argument",
+      "backRu": "Аргумент, довод",
+      "example": "İki konuşmacı da kendi görüşünü istatistiklere dayanan argümanlarla güçlendirdi.",
+      "exampleUz": "Har ikki notiq ham o‘z fikrini statistikaga tayangan dalillar bilan mustahkamladi.",
+      "exampleRu": "Оба докладчика подкрепили свои взгляды аргументами, основанными на статистике."
+    },
+    {
+      "id": "fc_tr_b1_25_3",
+      "front": "Çelişki",
+      "ipa": "[çe-liş-Kİ]",
+      "partOfSpeech": "isim",
+      "backUz": "Ziddiyat, qarama-qarshilik",
+      "backRu": "Противоречие",
+      "example": "İlk metindeki iddia ile son tablodaki veriler arasında belirgin bir çelişki var.",
+      "exampleUz": "Birinchi matndagi da’vo bilan oxirgi jadvaldagi ma’lumotlar o‘rtasida yaqqol ziddiyat bor.",
+      "exampleRu": "Между утверждением в первом тексте и данными в последней таблице есть явное противоречие."
+    },
+    {
+      "id": "fc_tr_b1_25_4",
+      "front": "Nesnel",
+      "ipa": "[nes-NEL]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Obyektiv, tekshiriladigan dalillarga asoslangan",
+      "backRu": "Объективный",
+      "example": "Bilimsel bir raporda kişisel beğeniler yerine nesnel ölçümlere yer verilir.",
+      "exampleUz": "Ilmiy hisobotda shaxsiy yoqtirishlar o‘rniga obyektiv o‘lchovlarga o‘rin beriladi.",
+      "exampleRu": "В научном отчёте вместо личных предпочтений приводятся объективные измерения."
+    },
+    {
+      "id": "fc_tr_b1_25_5",
+      "front": "Öznel",
+      "ipa": "[öz-NEL]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Subyektiv, shaxsiy baho va hissiyotga oid",
+      "backRu": "Субъективный",
+      "example": "«Bu roman yılın en etkileyici kitabıdır» cümlesi tamamen öznel bir değerlendirmedir.",
+      "exampleUz": "«Bu roman yilning eng ta’sirli kitobidir» gapi butunlay subyektiv bahodir.",
+      "exampleRu": "Фраза «Этот роман — самая впечатляющая книга года» является полностью субъективной оценкой."
+    },
+    {
+      "id": "fc_tr_b1_25_6",
+      "front": "Ön yargı",
+      "ipa": "[ÖN yar-gı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Oldindan shakllangan salbiy fikr, xurofot",
+      "backRu": "Предубеждение, предрассудок",
+      "example": "Karşıt bir metni okurken ön yargı taşımadan yazarın dayanaklarını anlamaya çalışmalıyız.",
+      "exampleUz": "Qarama-qarshi matnni o‘qiyotganda oldindan salbiy fikrsiz muallifning asoslarini tushunishga harakat qilishimiz kerak.",
+      "exampleRu": "Читая противоположный текст, нужно без предубеждения постараться понять основания автора."
+    },
+    {
+      "id": "fc_tr_b1_25_7",
+      "front": "Çürütmek",
+      "ipa": "[çü-rüt-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Dalilni rad etmoq, puchga chiqarmoq",
+      "backRu": "Опровергать (довод, утверждение)",
+      "example": "Araştırmacı, yeni saha verileriyle eski teorinin temel iddiasını başarıyla çürüttü.",
+      "exampleUz": "Tadqiqotchi yangi dala ma’lumotlari bilan eski nazariyaning asosiy da’vosini muvaffaqiyatli rad etdi.",
+      "exampleRu": "Исследователь с помощью новых полевых данных успешно опроверг главный тезис старой теории."
+    },
+    {
+      "id": "fc_tr_b1_25_8",
+      "front": "Buna karşın",
+      "ipa": "[bu-NA kar-ŞIN]",
+      "partOfSpeech": "bağlaç",
+      "backUz": "Bunga qarshi o‘laroq, biroq",
+      "backRu": "Вопреки этому, тогда как, в противоположность этому",
+      "example": "Birinci makale hızlı kentleşmeyi destekliyor; buna karşın ikinci makale sosyal risklere dikkat çekiyor.",
+      "exampleUz": "Birinchi maqola tezkor shaharlashuvni qo‘llab-quvvatlaydi; bunga qarshi o‘laroq ikkinchi maqola ijtimoiy xavflarga e’tibor qaratadi.",
+      "exampleRu": "Первая статья поддерживает быструю урбанизацию; тогда как вторая обращает внимание на социальные риски."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_b1_25_m1",
+      "skillDomain": "reading",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Derya: Bence ikinci makale çok haklı, büyük şehirlerin insanlara hiçbir faydası kalmadı.",
+        "Murat: ___"
+      ],
+      "difficulty": "medium",
+      "text": "Seminar muhokamasida Deryaning keskin fikriga diplomatik, xolis va B1 bog‘lovchilari bilan javob beruvchi eng o‘rinli replikani tanlang:",
+      "textRu": "Выберите наиболее дипломатичную, взвешенную реплику уровня B1 в ответ на категоричное заявление Дерьи на семинаре:",
+      "options": [
+        "Tamamen yanlış düşünüyorsun, sen hiç makale okumamışsın.",
+        "Yaşam maliyetinin arttığı konusunda sana hak veriyorum; buna karşın büyük şehirlerin eğitim ve istihdam açısından sunduğu somut fırsatları da göz ardı edemeyiz.",
+        "Bence de bütün şehirler soğuk duvarlardır, başka hiçbir argüman geçerli değil.",
+        "İlk yazarın görüşüyle katılmıyorum ve ikinci yazarın toplumunu çok beğendim."
+      ],
+      "correctIndex": 1,
+      "explanation": "Murat avval Deryaning o‘rinli xavotirini tan oladi («sana hak veriyorum»), so‘ng «buna karşın» bilan ikkinchi tomonning obyektiv dalillarini keltirib muvozanat o‘rnatadi.",
+      "explanationRu": "Мурат сначала признаёт справедливую часть довода («sana hak veriyorum»), а затем через «buna karşın» уравновешивает её конкретными фактами другой стороны.",
+      "explanations": [
+        "Bu javob akademik munozara madaniyatiga zid va hech qanday dalil keltirmaydi.",
+        "To‘g‘ri! Ham xushmuomala qisman rozilik, ham «buna karşın» bilan asosli qarshi dalil mukammal berilgan.",
+        "Bu javob shaxsiy bahoni («öznel değer yargısı») umumlashtirib, biryoqlamalikni kuchaytiradi.",
+        "«görüşüyle katılmıyorum» (kelishik xatosi) va «toplum» («derleme» ma’nosida soxta do‘st xatosi) noto‘g‘ri ishlatilgan."
+      ]
+    },
+    {
+      "id": "q_tr_b1_25_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "easy",
+      "text": "Qiyosiy matn tahliliga oid turkcha atamalarni ularning aniq o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте турецкие термины сравнительного анализа текста с их точными значениями:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "çürütmek",
+          "right": "dalil yoki iddaoni rad etmoq"
+        },
+        {
+          "id": "p2",
+          "left": "dayanak",
+          "right": "tayanch asos, isbot manbai"
+        },
+        {
+          "id": "p3",
+          "left": "kaldı ki",
+          "right": "qolaversa, buning ustiga"
+        },
+        {
+          "id": "p4",
+          "left": "yüzeysel",
+          "right": "yuzaki, chuqur bo‘lmagan"
+        }
+      ],
+      "explanation": "çürütmek = rad etmoq, dayanak = asos/tayanch dalil, kaldı ki = qolaversa, yüzeysel = yuzaki.",
+      "explanationRu": "çürütmek — опровергать, dayanak — основание, kaldı ki — к тому же, yüzeysel — поверхностный."
+    },
+    {
+      "id": "q_tr_b1_25_m3",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Quyidagi to‘rtta jumladan qaysi biri «öznel değer yargısı» (subyektiv baho) emas, balki «nesnel» (obyektiv) ma’lumotga misol bo‘la oladi?",
+      "textRu": "Какое из четырёх предложений является объективным фактом («nesnel»), а не субъективным оценочным суждением («öznel değer yargısı»)?",
+      "options": [
+        "Büyük şehirler insan ruhunu yoran en sıkıcı yerleşim yerleridir.",
+        "Sosyal medya genç kuşağın bütün güzel alışkanlıklarını mahvetmiştir.",
+        "Belediyenin 2025 raporuna göre şehir merkezindeki bisiklet yolları son üç yılda kırk kilometre uzatılmıştır.",
+        "Küçük kasabalarda yaşamak her birey için tartışmasız en huzurlu seçenektir."
+      ],
+      "correctIndex": 2,
+      "explanation": "Uchinchi variant aniq manbaga («Belediyenin 2025 raporuna göre») va tekshiriladigan raqamga («kırk kilometre») tayanadi, qolgan uchtasi esa shaxsiy baho va hissiy umumlashtirishdir.",
+      "explanationRu": "Третий вариант опирается на конкретный источник и проверяемую цифру, тогда как остальные три выражают субъективные оценки.",
+      "explanations": [
+        "«en sıkıcı» — kishidan kishiga o‘zgaradigan subyektiv baho.",
+        "«bütün güzel alışkanlıklarını mahvetmiştir» — tekshirilmagan keskin umumlashtirish.",
+        "To‘g‘ri! Rasmiy hisobot va aniq o‘lchovga tayangan obyektiv («nesnel») jumla.",
+        "«tartışmasız en huzurlu seçenek» — shaxsiy qadriyat bahosi («değer yargısı»)."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_b1_25_reinf",
+    "skillDomain": "reading",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Onlayn xarid bir tomondan vaqt tejaydi, ikkinchi tomondan mahalla do‘konlarini qiynaydi; qolaversa, ortiqcha qadoqlash atrof-muhitga zarar yetkazadi» ma’nosini eng tabiiy beruvchi turkcha gap qaysi?",
+    "textRu": "Закрепление: какое турецкое предложение наиболее точно и естественно передаёт мысль «Онлайн-покупки, с одной стороны, экономят время, а с другой — усложняют жизнь малым магазинам; к тому же лишняя упаковка вредит природе»?",
+    "options": [
+      "Çevrim içi alışveriş bir yandan zaman kazandırıyor, diğer yandan mahalle esnafını zorluyor; kaldı ki aşırı ambalaj çevreye zarar veriyor.",
+      "Çevrim içi alışveriş buna rağmen zaman kazandırıyor, söz gelimi mahalle esnafını zorluyor; örneğin aşırı ambalaj çevreye zarar veriyor.",
+      "Çevrim içi alışveriş ayrıca zaman kazandırıyor, bu yüzden mahalle esnafını zorluyor ancak aşırı ambalaj çevreye fayda veriyor.",
+      "Çevrim içi alışveriş üstelik zaman kazandırıyor, aynı fikirde mahalle esnafını zorluyor; buna karşın aşırı ambalaj çevreye zarar veriyor."
+    ],
+    "correctIndex": 0,
+    "explanation": "«bir yandan ... diğer yandan» (bir tomondan ... ikkinchi tomondan) qarama-qarshi jihatlarni yonma-yon qo‘yadi, «kaldı ki» esa qo‘shimcha kuchli dalilni («qolaversa») kiritadi.",
+    "explanationRu": "Конструкция «bir yandan ... diğer yandan» сопоставляет две стороны, а «kaldı ki» («к тому же») добавляет усиливающий аргумент.",
+    "explanations": [
+      "To‘g‘ri! Barcha uchta bog‘lovchi («bir yandan», «diğer yandan», «kaldı ki») mantiqiy aloqaga 100% mos.",
+      "«buna rağmen», «söz gelimi» va «örneğin» bu yerda mantiqiy ziddiyat va qo‘shimcha dalil vazifasini bajarmaydi.",
+      "«bu yüzden» va «fayda veriyor» gap ma’nosini buzadi.",
+      "«aynı fikirde» bog‘lovchi emas va gap tarkibiga sintaktik jihatdan tushmaydi."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "toplum",
+      "turkishMeaningUz": "jamiyat (ijtimoiy tuzilma)",
+      "turkishMeaningRu": "общество",
+      "uzbekLookalike": "to‘plam",
+      "uzbekMeaning": "majmua, yig‘indi, kolleksiya (TR: derleme / koleksiyon)",
+      "exampleTr": "Hızlı kentleşme modern toplumda komşuluk bağlarını ve günlük alışkanlıkları değiştiriyor."
+    },
+    {
+      "turkish": "tartışmak",
+      "turkishMeaningUz": "muhokama qilmoq, ilmiy/ijtimoiy munozara qilmoq (har doim janjal emas)",
+      "turkishMeaningRu": "обсуждать, вести дискуссию (не обязательно ссориться)",
+      "uzbekLookalike": "tortishmoq",
+      "uzbekMeaning": "janjallashmoq, bahslashib qolmoq (TR: kavga etmek / atışmak)",
+      "exampleTr": "Seminerde iki karşıt makalenin argümanlarını saygı çerçevesinde uzun uzun tartıştık."
+    }
+  ],
+  "coversAuditGaps": [
+    "Comparative reading of two-perspective Turkish texts on social phenomena (urbanization, migration, digital consumption, solidarity) with explicit thesis/argument/evidence tracking",
+    "Distinguishing verifiable objective data (nesnel dayanak) from subjective value judgments (öznel değer yargısı) and textual bias (taraflı/tarafsız)",
+    "B1 contrastive and additive discourse linkers (bir yandan ... diğer yandan, buna karşın, bununla birlikte, diğer taraftan, kaldı ki, üstelik) and indirect reporting (-dığını savunmak/eleştirmek/çürütmek)",
+    "Uzbek-Turkish case-government and lexical interference remediation (görüşe katılmamak, birine hak vermek, toplum ≠ to‘plam, tartışmak ≠ janjallashmoq)"
+  ],
+  "culturalNoteUz": "Turkiya universitetlari va ommaviy axborot vositalarida «açık oturum» (ochiq davra suhbati) va «karşıt görüş» ruknlari juda keng tarqalgan. Munozarada fikrga qo‘shilmaslikni qo‘pol rad etish o‘rniga «Saygı duyuyorum ama şu noktada farklı düşünüyorum» yoki «Kısmen hak veriyorum, bununla birlikte...» qoliplari bilan ifodalash yuksak bahs madaniyati belgisi hisoblanadi.",
+  "culturalNoteRu": "В турецких университетах и СМИ широко распространены форматы открытых дискуссий («açık oturum») и рубрики с противоположными мнениями. Признаком высокой культуры спора считается вежливое несогласие с помощью оборотов вроде «Saygı duyuyorum ama şu noktada farklı düşünüyorum» или «Kısmen hak veriyorum, bununla birlikte...».",
+  "reviewStatus": "published"
+}

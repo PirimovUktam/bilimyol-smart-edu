@@ -1,0 +1,1378 @@
+{
+  "id": "lesson_tr_b1_24",
+  "skillId": "skill_tr_listening",
+  "skillDomain": "listening",
+  "cefrLevel": "B1",
+  "estimatedMinutes": 25,
+  "episodeTitle": "24-qism · Radio studiyasida jonli efir: yangiliklar, podkast va ko‘p spikerli suhbat",
+  "title": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+  "titleRu": "Аудирование радионовостей, подкастов и многоголосых бесед",
+  "summary": "Radio va podkast efiri lug‘ati (canlı yayın, yayın akışı, haber bülteni, son dakika haberi, manşet, söyleşi, röportaj), ko‘p spikerli suhbat boshqaruvi iboralari (söz almak, sözü devretmek, araya girmek, konudan sapmak, konuya dönmek, sözü uzatmadan, özetle) hamda B1 faol tinglash strategiyalari (ana fikir, ayrıntı, not almak, vurgu, tonlama, konuşma hızı, dikkat kesilmek, kulak kabartmak).",
+  "summaryRu": "Лексика радио и подкастов (canlı yayın, yayın akışı, haber bülteni, son dakika haberi, manşet, söyleşi, röportaj), маркеры управления многоголосой беседой (söz almak, sözü devretmek, araya girmek, konudan sapmak, konuya dönmek, sözü uzatmadan, özetle) и стратегии активного аудирования B1 (ana fikir, ayrıntı, not almak, vurgu, tonlama, konuşma hızı, dikkat kesilmek, kulak kabartmak).",
+  "canDoUz": "Turk tilidagi radio yangiliklari, podkast sonlari va 3–4 spikerli jonli studiya muhokamalarida asosiy g‘oya (ana fikir) va muhim tafsilotlarni (ayrıntı) ajrata olaman, so‘z navbati o‘zgarishi, intonatsiya va o‘zlashtirma xabarlarni (-dığını/-acağını bildirdi) ilg‘ay olaman.",
+  "canDoRu": "Могу выделять главную мысль (ana fikir) и ключевые детали (ayrıntı) в турецких радионовостях, подкастах и студийных беседах с 3–4 участниками, отслеживать смену говорящих, интонацию и передачу новостей в косвенной речи (-dığını/-acağını bildirdi).",
+  "sceneVisualId": "scene_news_studio",
+  "sceneVisualAltUz": "Zamonaviy radio va podkast studiyasida mikrofonlar va quloqchinlar bilan jonli efir olib borayotgan boshlovchi va mehmonlar.",
+  "sceneVisualAltRu": "Ведущая и гости в современной радио- и подкаст-студии с микрофонами и наушниками ведут прямой эфир.",
+  "hookUz": "Bir spikerli sekin matnni tushunish osonroq, lekin jonli radio efirida muxbir telefon orqali tezkor xabar berib, studiyada ikki mehmon navbatma-navbat bahsga kirishganda quloq ko‘pincha adashib qoladi! Ushbu darsda Istanbul radio studiyasining jonli efiriga qo‘shilib, 4 xil ovozni farqlash, «sözü devretmek / araya girmek / özetle» kabi ishoralarni ilg‘ash va har bir so‘zni bilmasdan ham «ana fikir» hamda «ayrıntı»ni tutib olishni o‘rganamiz.",
+  "hookRu": "Понимать медленный монолог одного диктора проще, но когда в прямом эфире корреспондент передаёт срочную новость по телефону, а двое гостей в студии перебивают друг друга, слух легко теряется! В этом уроке вы попадёте в стамбульскую радиостудию, научитесь различать 4 голоса, улавливать маркеры смены темы и выделять главную мысль и детали.",
+  "dialogueAudioId": "audio_tr_b1_24",
+  "dialogueLines": [
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "İyi akşamlar, sevgili dinleyiciler! Kent Radyo canlı yayınına hoş geldiniz. Sözü uzatmadan akşamki haber bültenimiz için sahadaki muhabirimiz Kerem'e bağlanıyoruz.",
+      "uz": "Xayrli kech, aziz tinglovchilar! Kent Radio jonli efiriga xush kelibsiz. Gapni cho‘zmasdan kechki yangiliklar dasturimiz uchun voqea joyidagi muxbirimiz Kerem bilan bog‘lanamiz.",
+      "ru": "Добрый вечер, дорогие слушатели! Добро пожаловать в прямой эфир Kent Radio. Не затягивая вступление, для вечернего выпуска новостей мы подключаемся к нашему корреспонденту на месте событий Керему."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Teşekkürler, Selin! Metro istasyonunun önündeki arka plan sesi biraz yüksek ama önemli bir son dakika haberi aktarmak istiyorum: Yetkililer, yeni raylı hattın pazartesi sabahı hizmete açılacağını bildirdi.",
+      "uz": "Rahmat, Selin! Metro bekati oldidagi fon shovqini biroz baland, ammo muhim tezkor yangilikni yetkazmoqchiman: mas’ullar yangi temiryo‘l liniyasi dushanba tongida ishga tushirilishini ma’lum qildi.",
+      "ru": "Спасибо, Селин! Фоновый шум у станции метро немного громкий, но хочу передать важную экстренную новость: власти сообщили, что новая рельсовая линия откроется в понедельник утром."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Hatta hafif bir parazit olsa da sesin gayet net geldi, Kerem, eline sağlık! Şimdi stüdyodaki konuklarımızla haftalık medya söyleşimize geçiyoruz: Yapımcı Deniz ve dil eğitimcisi Hakan bizimle.",
+      "uz": "Aloqada yengil xalaqit bo‘lsa-da, ovozing ancha tiniq eshitildi, Kerem, rahmat! Endi studiyadagi mehmonlarimiz bilan haftalik media suhbatimizga o‘tamiz: prodyuser Deniz va til o‘qituvchisi Hakan biz bilan.",
+      "ru": "Хотя на линии были лёгкие помехи, тебя было отлично слышно, Керем, спасибо! А теперь переходим к нашей еженедельной беседе о медиа с гостями в студии: с нами продюсер Дениз и преподаватель языка Хакан."
+    },
+    {
+      "speaker": "Deniz",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Hoş bulduk, Selin! İlk sözü ben alarak dijital yayıncılıktaki hızlı artışa değinmek istiyorum. Son üç yılda kültürel podcast kanallarına abone olan gençlerin sayısı iki katına çıkmış.",
+      "uz": "Xush ko‘rdik, Selin! Men birinchi bo‘lib so‘z olib, raqamli efir sohasidagi tezkor o‘sishga to‘xtalmoqchiman. So‘nggi uch yilda madaniy podkast kanallariga obuna bo‘lgan yoshlar soni ikki baravar ortgan emish.",
+      "ru": "Рада быть здесь, Селин! Я возьму слово первой и хочу коснуться стремительного роста цифрового вещания. Говорят, за последние три года число молодых подписчиков культурных подкастов удвоилось."
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Kusura bakma, Deniz, burada kısaca araya girmek istiyorum. Öğrencilerim de her sabah kulaklıklarını takıp hem radyo yayınlarını hem de güncel söyleşileri dinliyorlar çünkü doğal diksiyon ve farklı aksanlara alışmak başka türlü zor.",
+      "uz": "Uzr, Deniz, shu yerda qisqacha suhbatga qo‘shilmoqchiman. Talabalarim ham har tong quloqchinlarini taqib, ham radio eshittirishlarini, ham dolzarb suhbatlarni tinglashadi; chunki tabiiy diksiya va turli aksentlarga o‘rganish boshqacha yo‘l bilan qiyin.",
+      "ru": "Прости, Дениз, хочу ненадолго вмешаться. Мои студенты тоже каждое утро надевают наушники и слушают как радиопередачи, так и актуальные беседы, потому что иначе трудно привыкнуть к живой дикции и разным акцентам."
+    },
+    {
+      "speaker": "Deniz",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Çok haklısın, Hakan! Üstelik biz stüdyoda mikrofon düzenine ve ses kalitesine çok dikkat ediyoruz; eskiden ev kaydında mikrofonları doğru ayarlamasaydık dinleyici on dakikadan fazla dayanamazdı. Aklıma gelmişken, geçen hafta yeni bir stüdyo kahvesi denedik, tadı harikaydı!",
+      "uz": "Juda haqsan, Hakan! Ustiga-ustak, biz studiyada mikrofon sozlamasi va ovoz sifatiga juda e’tibor beramiz; ilgari uy yozuvida mikrofonlarni to‘g‘ri sozlamaganimizda edi, tinglovchi o‘n daqiqadan ortiq chiday olmasdi. Esimda turganda aytay, o‘tgan hafta yangi studiya qahvasini tatib ko‘rdik, ta’mi zo‘r ekan!",
+      "ru": "Ты совершенно прав, Хакан! К тому же в студии мы уделяем большое внимание настройке микрофонов и качеству звука: раньше, если при домашней записи мы плохо выставляли микрофоны, слушатель не выдерживал и десяти минут. Кстати, на прошлой неделе мы попробовали новый студийный кофе, вкус был потрясающий!"
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Kahve tarifini reklam arasında alalım, Deniz; konudan sapmadan yeniden asıl konuya dönelim! Hakan Bey, yabancı dil öğrenen bir dinleyici çok konuşmacılı bir yayında nelere dikkat etmeli?",
+      "uz": "Qahva retseptini reklama tanaffusida olamiz, Deniz, mavzudan chetlashmasdan yana asosiy mavzuga qaytaylik! Hakan bey, xorijiy til o‘rganayotgan tinglovchi ko‘p spikerli efirda nimalarga e’tibor berishi kerak?",
+      "ru": "Рецепт кофе возьмём во время рекламной паузы, Дениз, а сейчас вернёмся к основной теме, не отклоняясь! Хакан-бей, на что должен обращать внимание слушатель, изучающий иностранный язык, при прослушивании передачи с несколькими спикерами?"
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Öncelikle her kelimeye takılmadan konuşmanın ana fikrini yakalamaya çalışmalılar. İlk dinlemede konuşma hızı fazla gelirse panik yapmasınlar; ikinci dinlemede tarih, yer ve sayı gibi ayrıntıları kısa anahtar kelimelerle not almak mucize yaratır.",
+      "uz": "Avvalo har bir so‘zga to‘xtab qolmasdan, nutqning asosiy g‘oyasini ilg‘ab olishga harakat qilishlari kerak. Birinchi tinglashda nutq sur’ati tez tuyulsa vahimaga tushmasinlar; ikkinchi tinglashda sana, joy va raqam kabi tafsilotlarni qisqa kalit so‘zlar bilan yozib borish mo‘jiza yaratadi.",
+      "ru": "Прежде всего нужно стараться уловить главную мысль, не застревая на каждом слове. Если при первом прослушивании темп речи кажется быстрым, не стоит паниковать: при повторном прослушивании запись дат, мест и чисел короткими ключевыми словами творит чудеса."
+    },
+    {
+      "speaker": "Deniz",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Bir de ses tonu, vurgu ve tonlama büyük ipucu verir. Bazen konuşmacı cümlenin tonlamasıyla bir öneriye katılıp katılmadığını hemen belli eder. Şimdi kapanış için sözü Selin'e devrediyorum.",
+      "uz": "Yana ovoz ohangi, urg‘u va intonatsiya katta ishora beradi. Ba’zan so‘zlovchi gapning intonatsiyasi bilan biror taklifga qo‘shilishi yoki qo‘shilmasligini darhol bildirib qo‘yadi. Endi yakun uchun so‘zni Selinga topshiraman.",
+      "ru": "А ещё огромную подсказку дают тон голоса, смысловое ударение и интонация. Иногда говорящий одной интонацией сразу даёт понять, согласен ли он с предложением. А теперь для завершения передачи я передаю слово Селин."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Özetle, kapanış sözü olarak şunu söyleyebilirim: Düzenli dinleme ve not alma alışkanlığı herkesin kulağını hızla geliştirir. Kısa bir reklam arasından sonra yayın akışımızın devamında günün gazete manşetleriyle yeniden karşınızda olacağız!",
+      "uz": "Xulosa qilib, yakunlovchi so‘z sifatida shuni ayta olaman: muntazam tinglash va qayd olish odati har kimning qulog‘ini tez rivojlantiradi. Qisqa reklama tanaffusidan so‘ng efir dasturimiz davomida kunning gazeta bosh sarlavhalari bilan yana huzuringizda bo‘lamiz!",
+      "ru": "Подводя итог, в заключительном слове могу сказать: регулярное слушание и ведение заметок быстро тренируют слух каждого. После короткой рекламной паузы в продолжении нашей сетки вещания мы снова вернёмся к вам с обзором главных газетных заголовков дня!"
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_b1_24_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Kent Radio jonli efiriga ko‘ra muxbir Kerem qanday tezkor xabarni yetkazdi va reklama tanaffusidan keyin efir dasturida nima bo‘ladi?",
+    "textRu": "Какую срочную новость передал корреспондент Керем в прямом эфире Kent Radio и что выйдет в эфир после рекламной паузы?",
+    "options": [
+      "Kerem metro liniyasi yopilishini aytdi; reklama tanaffusidan keyin qahva retsepti beriladi",
+      "Kerem yangi temiryo‘l liniyasi dushanba tongida ochilishini bildirdi; reklama tanaffusidan keyin kunning gazeta bosh sarlavhalari o‘qiladi",
+      "Kerem ob-havo yomonlashishini xabar qildi; reklama tanaffusidan keyin musiqa tanlovi boshlanadi",
+      "Kerem podkast kanallari kamayganini aytdi; reklama tanaffusidan keyin efir yakunlanadi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kerem «yeni raylı hattın pazartesi sabahı hizmete açılacağını bildirdi», Selin esa yakunda «kısa bir reklam arasından sonra yayın akışımızın devamında günün gazete manşetleriyle yeniden karşınızda olacağız» deydi.",
+    "explanationRu": "Керем сообщил об открытии новой рельсовой линии в понедельник утром, а Селин объявила, что после рекламной паузы последует обзор главных газетных заголовков дня («günün gazete manşetleri»).",
+    "explanations": [
+      "Liniya yopilishi emas, ochilishi aytilgan; qahva haqida esa Selin hazillashib tanaffusda gaplashamiz degan, efirda retsept berilmaydi.",
+      "To‘g‘ri! Har ikki ma’lumot (yangi liniyaning dushanba tongida ochilishi va tanaffusdan so‘ng gazeta bosh sarlavhalari) efirda aniq aytilgan.",
+      "Ob-havo yoki musiqa tanlovi haqida efirda gapirilmagan.",
+      "Deniz podkast obunachilari kamayganini emas, ikki baravar ortganini aytgan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Efir va podkast olami",
+      "badgeRu": "Мир радиоэфира и подкастов",
+      "title": "Radio studiyasi va yangiliklar dasturi lug‘ati",
+      "titleRu": "Ключевая лексика радиостудии и выпуска новостей",
+      "turkishText": "canlı yayın · yayın akışı · haber bülteni · son dakika haberi · sunucu · spiker · muhabir · konuk · dinleyici",
+      "pronunciation": "[can-LI ya-yın · ha-BER bül-te-ni · su-nu-CU · mu-ha-BİR · ko-NUK]",
+      "uzExplanation": "«sunucu» — suhbat yoki podkast boshlovchisi, «spiker» — yangiliklar diktori, «muhabir» — voqea joyidan bog‘lanuvchi muxbir, «konuk» — efir mehmoni, «yayın akışı» esa dasturlar jadvalidir.",
+      "ruExplanation": "«sunucu» — ведущий программы, «spiker» — диктор новостей, «muhabir» — корреспондент с места событий, «konuk» — гость эфира, «yayın akışı» — сетка вещания."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Yangiliklar tili · Dolaylı anlatım",
+      "badgeRu": "Язык новостей · Косвенная речь",
+      "title": "Muxbir va diktor nutqida «-dığını / -acağını bildirdi»",
+      "titleRu": "Конструкция «-dığını / -acağını bildirdi» в новостных сводках",
+      "turkishText": "Hattın pazartesi açılacağını bildirdi.  |  Ses kalitesinin arttığını açıkladı.  |  Bilgiyi doğruladığını aktardı.",
+      "pronunciation": "O‘tgan/hozirgi xabar → -dığını · Kelajak xabar → -acağını + bildirdi/duyurdu/aktardı",
+      "uzExplanation": "Turk radio yangiliklarida xabarlar deyarli har doim qaratqich kelishigi (-ın) + sifatdosh (-dığını / -acağını) + «bildirdi / duyurdu / açıkladı / aktardı» qolipida beriladi. Bu qolipni quloqqa singdirish B1 tinglashda asosiy kalitdir!",
+      "ruExplanation": "В турецких радионовостях почти все сообщения строятся через родительный падеж (-ın) + причастие (-dığını / -acağını) + «bildirdi / duyurdu / açıkladı / aktardı». Умение быстро узнавать эту модель — ключ к аудированию на уровне B1."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Ko‘p spikerli suhbat ishoralari",
+      "badgeRu": "Маркеры многоголосой беседы",
+      "title": "Spikerlar almashinuvi va mavzuni boshqarish iboralari",
+      "titleRu": "Фразы смены говорящего и управления темой",
+      "turkishText": "söz almak · sözü devretmek · sözü uzatmadan · araya girmek · konudan sapmak · konuya dönmek · özetle · kısaca · devamında",
+      "pronunciation": "[SÖZ al-mak · sö-ZÜ dev-ret-mek · a-ra-YA gir-mek · ko-nu-DAN sap-mak · ö-ZET-le]",
+      "uzExplanation": "Ko‘p spikerli podkastda «araya girmek» boshqa kishi so‘z qo‘shayotganini, «konudan sapmak / konuya dönmek» mavzu burilishini, «özetle / kısaca» esa xulosa va asosiy fikr aytilishini oldindan signal beradi!",
+      "ruExplanation": "В многоголосом подкасте «araya girmek» сигнализирует о реплике другого спикера, «konudan sapmak / konuya dönmek» — о возврате к теме, а «özetle / kısaca» — о том, что сейчас прозвучит главный вывод."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Faol tinglash strategiyalari",
+      "badgeRu": "Стратегии активного аудирования",
+      "title": "Ovoz, intonatsiya va ma’lumotni ilg‘ash vositalari",
+      "titleRu": "Звук, интонация и инструменты захвата смысла",
+      "turkishText": "ana fikir · ayrıntı · not almak · dikkat kesilmek · kulak kabartmak · ses tonu · vurgu · tonlama · konuşma hızı · arka plan sesi · parazit",
+      "pronunciation": "[a-NA fi-kir · ay-rın-TI · dik-KAT ke-sil-mek · ku-LAK ka-bart-mak · ton-la-MA]",
+      "uzExplanation": "1-tinglashda «ana fikir» (asosiy g‘oya) va «tonlama / vurgu» (ohang va urg‘u)ni tuting; 2-tinglashda esa «dikkat kesilmek» (butun diqqatni jamlash) orqali sana, joy, son kabi «ayrıntı»larni «not almak» bilan yozib boring.",
+      "ruExplanation": "При первом прослушивании ловите «ana fikir» (главную мысль) и «tonlama / vurgu» (интонацию и ударение), а при втором — сосредоточьтесь («dikkat kesilmek») и фиксируйте детали («ayrıntı») с помощью «not almak»."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · O‘ta muhim juftlik!",
+      "badgeRu": "Узбекский ↔ Турецкий · Важнейшая пара!",
+      "title": "«dinlemek» (tinglamoq) ≠ «dinlenmek» (dam olmoq)!",
+      "titleRu": "«dinlemek» (слушать) ≠ «dinlenmek» (отдыхать)!",
+      "turkishText": "Radyo dinliyorum.  |  İşten sonra biraz dinleniyorum.  |  Haberleri can kulağıyla dinledik.",
+      "pronunciation": "din-le-MEK = tinglamoq · din-len-MEK = dam olmoq (birgina «n» harfi!)",
+      "uzExplanation": "O‘zbek tilida «tinglamoq» va «dam olmoq» butunlay boshqa so‘zlar, turk tilida esa bitta «n» harfi ma’noni tubdan o‘zgartiradi: «dinlemek» — tinglamoq, «dinlenmek» — dam olmoq! Talabalar ko‘pincha «Podcast dinleniyorum» deb xato qiladi; to‘g‘risi: «Podcast dinliyorum».",
+      "ruExplanation": "В турецком одна буква «n» полностью меняет значение глагола: «dinlemek» — слушать («Radyo dinliyorum»), а «dinlenmek» — отдыхать («Evde biraz dinleniyorum»). Никогда не говорите «Podcast dinleniyorum»!",
+      "wrongUzbekTransfer": "Her sabah metroda kulaklıkla Türkçe radyo dinleniyorum. (❌)",
+      "naturalTurkish": "Her sabah metroda kulaklıkla Türkçe radyo dinliyorum, akşamları da evde dinleniyorum."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Media tuzog‘i!",
+      "badgeRu": "Ложный друг · Медиа-ловушка!",
+      "title": "«başlık» ≠ boshliq (rahbar)!",
+      "titleRu": "«başlık» — заголовок, а НЕ «начальник»!",
+      "turkishText": "haber başlığı · bölüm başlığı · manşet  |  müdür · yönetici · şef",
+      "pronunciation": "[baş-LIK = sarlavha · man-ŞET = bosh sarlavha · mü-DÜR / yö-ne-ti-Cİ = boshliq]",
+      "uzExplanation": "O‘zbek tilida «boshliq» deganda idora yoki bo‘lim rahbari tushuniladi. Turk tilida esa «başlık» — maqola, xabar yoki podkast epizodining sarlavhasi («bölüm başlığı», «haber başlığı»)! «Boshliq / rahbar» uchun turk tilida «müdür», «yönetici» yoki «şef» ishlatiladi.",
+      "ruExplanation": "В узбекском «boshliq» — начальник, руководитель, однако в турецком «başlık» означает «заголовок / название выпуска» («bölüm başlığı»). Для «начальник» в турецком используются слова «müdür», «yönetici» или «şef».",
+      "wrongUzbekTransfer": "Radyonun başlığı bugün yeni bir programa izin verdi. (❌)",
+      "naturalTurkish": "Radyonun yöneticisi bugün yeni bir programa onay verdi; bölüm başlığı ise çok ilgi çekiciydi."
+    }
+  ],
+  "grammarLab": {
+    "title": "Yangiliklar xabar zanjiri: yayın → yayınla → yayınlan → yayınlanacağını",
+    "titleRu": "Цепочка новостного сообщения: yayın → yayınla → yayınlan → yayınlanacağını",
+    "root": "yayın",
+    "rootMeaningUz": "efir, eshittirish, nashr",
+    "rootMeaningRu": "вещание, эфир, выпуск",
+    "harmonyType": "4-way",
+    "chain": [
+      {
+        "suffix": "-la",
+        "surfaceForm": "yayınla",
+        "triggerVowel": "ı (kalın)",
+        "ruleNoteUz": "«yayın» otiga qalin «-la» fe’l yasovchisi qo‘shilib «efirga uzatmoq / nashr etmoq» fe’li hosil bo‘ladi.",
+        "ruleNoteRu": "К существительному «yayın» добавляется глаголообразующий аффикс «-la»: транслировать, выпускать.",
+        "meaningUz": "efirga uzatmoq",
+        "meaningRu": "транслировать, публиковать"
+      },
+      {
+        "suffix": "-n",
+        "surfaceForm": "yayınlan",
+        "triggerVowel": "a (kalın · ünlüyle biten gövde → -n)",
+        "ruleNoteUz": "Unli bilan tugagan fe’lga «-n» majhul nisbat qo‘shimchasi ulanib «efirga uzatilmoq» ma’nosini beradi.",
+        "ruleNoteRu": "К основе на гласную крепится страдательный аффикс «-n»: выходить в эфир, транслироваться.",
+        "meaningUz": "efirga uzatilmoq",
+        "meaningRu": "выходить в эфир, транслироваться"
+      },
+      {
+        "suffix": "-acak + -ı + -nı (k→ğ)",
+        "surfaceForm": "yayınlanacağını",
+        "triggerVowel": "a (kalın) + ünsüz yumuşaması",
+        "ruleNoteUz": "Kelajak sifatdoshi «-acak» + 3-shaxs egalik «-ı» (k→ğ yumshash) + «n» + tushum kelishigi «-ı» o‘zlashtirma xabar shaklini yasaydi.",
+        "ruleNoteRu": "Причастие будущего времени «-acak» + притяжательный «-ı» (k→ğ) + «n» + винительный «-ı» образуют форму косвенной речи.",
+        "meaningUz": "efirga uzatilishini",
+        "meaningRu": "что будет транслироваться (вин. п.)"
+      }
+    ],
+    "challengePromptUz": "«Boshlovchi yangi sonning soat sakkizda efirga uzatilishini e’lon qildi» gapida majhul o‘zlashtirma shaklini tanlang:",
+    "challengePromptRu": "Выберите верную страдательную форму косвенной речи в предложении «Ведущий объявил, что новый выпуск выйдет в эфир в восемь часов»:",
+    "challengeStem": "Sunucu yeni bölümün saat sekizde ___ duyurdu (yayınlan- + -acak + -ı + -nı)",
+    "challengeOptions": [
+      "yayınlanacakını",
+      "yayınlanacağını",
+      "yayınlayacağını",
+      "yayınlanacağı"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "«yeni bölüm» o‘zi uzatmaydi, balki uzatiladi (majhul: «yayınlan-»); «-acak» + «-ı» da «k→ğ» yumshaydi va «duyurdu» tushum kelishigini («-nı») talab qiladi: «yayınlanacağını».",
+    "explanationRu": "Выпуск транслируется (страдательный залог «yayınlan-»), «k» переходит в «ğ», а глагол «duyurdu» требует винительного падежа: «yayınlanacağını»."
+  },
+  "speaking": {
+    "scenario": "Radio yoki podkast studiyasida moderator sifatida mavzuga qaytish, fikrni xulosalash va so‘zni keyingi spikerga topshirish",
+    "scenarioRu": "Роль ведущего в радио- или подкаст-студии: возвращение к теме, краткое резюме и передача слова следующему спикеру",
+    "targetPhrase": "Konudan sapmadan asıl sorumuza dönelim; özetle, düzenli haber bülteni dinlemek hem ana fikri hem de ince ayrıntıları yakalama becerimizi geliştiriyor. Şimdi sözü konuğumuza devrediyorum.",
+    "pronunciationGuide": "[ko-nu-DAN SAP-ma-dan a-SIL so-ru-mu-za dö-ne-LİM · ö-ZET-le dü-zen-Lİ ha-BER bül-te-ni din-le-MEK hem a-NA fik-ri hem de in-CE ay-rın-tı-la-rı ya-ka-la-MA be-ce-ri-mi-zi ge-liş-ti-Rİ-yor · ŞİM-di sö-ZÜ ko-nu-u-mu-za dev-re-Dİ-yo-rum]",
+    "meaningUz": "Mavzudan chetlashmasdan asosiy savolimizga qaytaylik; xulosa qilib aytganda, muntazam yangiliklar dasturini tinglash ham asosiy g‘oyani, ham nozik tafsilotlarni ilg‘ash ko‘nikmamizni rivojlantiradi. Endi so‘zni mehmonimizga topshiraman.",
+    "meaningRu": "Давайте вернёмся к главному вопросу, не отклоняясь от темы: вкратце, регулярное прослушивание выпусков новостей развивает умение улавливать и главную мысль, и тонкие детали. Теперь передаю слово нашему гостю.",
+    "roleplayPromptTr": "Türkçe radyo veya podcast dinlerken konuşma hızı yüksek gelirse ne yapıyorsun? Çok konuşmacılı bir programı takip etmek için hangi yöntemleri önerirsin?",
+    "roleplayPromptUz": "Turkcha radio yoki podkast tinglayotganingda nutq sur’ati tez tuyulsa nima qilasan? Ko‘p spikerli dasturni kuzatib borish uchun qaysi usullarni tavsiya qilasan?",
+    "roleplayPromptRu": "Что ты делаешь, если темп речи в турецком радио или подкасте кажется слишком быстрым? Какие приёмы ты посоветуешь для понимания программ с несколькими спикерами?",
+    "modelReplies": [
+      "İlk dinlemede konuşma hızı yüksek gelse bile kaydı durdurmadan ana fikri anlamaya çalışıyorum. Sonra ikinci kez dinlerken önemli tarih ve isimleri not alıyorum; sunucunun «özetle» ya da «konuya dönelim» gibi ipuçlarına özellikle kulak kabartıyorum.",
+      "Ben her sabah kulaklığımla kısa bir haber bülteni ve kültür söyleşisi dinliyorum. Arka plan sesi ya da hafif parazit olsa bile konuşmacıların ses tonu ve tonlaması bana cümlenin duygusunu hemen hissettiriyor."
+    ],
+    "tipsUz": [
+      "«dinlemek» (tinglamoq) va «dinlenmek» (dam olmoq) ni gapirayotganda aniq ajrating: «radyo dinliyorum» / «evde dinleniyorum».",
+      "«özetle», «kısaca», «sözü uzatmadan» kabi kirish so‘zlaridan keyin qisqa nafas pauzasi qilsangiz, nutqingiz xuddi professional boshlovchinikidek eshitiladi."
+    ],
+    "tipsRu": [
+      "Чётко различайте в речи «dinlemek» (слушать) и «dinlenmek» (отдыхать): «radyo dinliyorum», но «evde dinleniyorum».",
+      "Делайте короткую смысловую паузу после вводных маркеров «özetle», «kısaca», «sözü uzatmadan» — это придаст речи звучание профессионального ведущего."
+    ]
+  },
+  "reading": {
+    "title": "Radio yangiliklari, podkastlar va ko‘p spikerli suhbatlarda B1 faol tinglash san’ati",
+    "titleRu": "Искусство активного аудирования на уровне B1: радионовости, подкасты и многоголосые беседы",
+    "passageTr": "Orta düzeyde Türkçe öğrenen birçok kişi, tek bir öğretmenin yavaşça okuduğu ders metinlerini kolaylıkla anladığını ancak gerçek bir radyo yayını ya da çok konuşmacılı bir podcast açtığında zorlandığını söyler. Bunun temel nedeni, canlı yayın ve söyleşi ortamlarında konuşma hızının artması, spiker ile konukların zaman zaman araya girmesi ve sokak röportajlarında arka plan sesi ya da hafif parazit bulunmasıdır. Oysa doğru dinleme stratejileri benimsendiğinde haber bülteni ve kültür programları, Türkçeye doğal biçimde maruz kalmanın en zengin kaynağına dönüşür.\n\nEtkili bir dinleyici, kaydı başlattığı anda her sözcüğü tek tek çevirmeye çalışmak yerine önce konuşmanın ana fikrini belirler. Örneğin, bir sabah programında sunucu kısa bir açılış konuşması yapıp günün gazete manşetlerini sıralarken «son dakika haberi», «devamında» ve «özetle» gibi geçiş ifadeleri dinleyiciye yol haritası sunar. İkinci dinlemede ise tam tersine dikkat kesilmek ve saat, şehir, oran veya kişi adı gibi ayrıntıları kısa kısaltmalarla not almak gerekir. Ayrıca konuşmacının diksiyonu, farklı bölgelere özgü aksanı, vurgu noktaları ve cümle sonundaki tonlaması, metinde açıkça söylenmeyen tutumları bile ortaya çıkarır; mesela bir konuk nazik kelimeler kullansa da ses tonundan öneriye çekinceli yaklaştığı sezilebilir.\n\nÇok konuşmacılı tartışma programlarında dinleyicinin yönünü kaybetmemesi için rol dağılımını izlemesi büyük kolaylık sağlar. Moderatör genelde «sözü uzatmadan», «konudan sapmadan yeniden konuya dönelim» ya da «kısa bir reklam arasından sonra devam edeceğiz» kalıplarıyla akışı yönetir; konuklar ise «söz almak» ve «sözü devretmek» ifadeleriyle sırayı paylaşır. İlginizi çeken iki güvenilir basın veya medya kanalına ücretsiz abone olmak, bölüm başlığı merak uyandıran haftalık bir ses kaydını yürürken kulaklıkla takip etmek ve duyduğunuz haberleri «muhabir yeni hattın açılacağını bildirdi» gibi cümlelerle kendi kendinize özetlemek, birkaç ay içinde dinleme öz güveninizi belirgin ölçüde yükseltecektir.",
+    "question": {
+      "id": "q_tr_b1_24_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Maqolaning birinchi xatboshisiga ko‘ra B1 talabalar nega haqiqiy radio yoki ko‘p spikerli podkastni tinglaganda dars matniga qaraganda ko‘proq qiynaladi?",
+      "textRu": "Почему, согласно первому абзацу статьи, студентам уровня B1 сложнее понимать настоящее радио или многоголосый подкаст по сравнению с учебным текстом?",
+      "options": [
+        "Chunki radio efirlarida faqat ilmiy atamalar ishlatiladi",
+        "Chunki jonli efirda nutq sur’ati oshadi, spikerlar oraga tushadi va ko‘cha reportajlarida fon shovqini yoki yengil xalaqit bo‘ladi",
+        "Chunki podkastlarga obuna bo‘lish har doim juda qimmat turadi",
+        "Chunki diktorlar gazeta bosh sarlavhalarini hech qachon o‘qimaydi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Birinchi xatboshida «konuşma hızının artması, spiker ile konukların zaman zaman araya girmesi ve sokak röportajlarında arka plan sesi ya da hafif parazit bulunması» asosiy sabablar sifatida ko‘rsatilgan.",
+      "explanationRu": "В первом абзаце указаны три причины: высокий темп речи, перебивание/вмешательство спикеров и фоновый шум или помехи в уличных репортажах.",
+      "explanations": [
+        "Matnda radio efirida faqat ilmiy atamalar ishlatilishi haqida gap yo‘q.",
+        "To‘g‘ri! Nutq sur’ati, spikerlarning oraga tushishi va fon shovqini/parazit birinchi xatboshida aniq sanab o‘tilgan.",
+        "Uchinchi xatboshida aksincha, kanallarga bepul obuna bo‘lish («ücretsiz abone olmak») mumkinligi aytilgan.",
+        "Ikkinchi xatboshida boshlovchi gazeta bosh sarlavhalarini («manşet») o‘qishi misol qilib keltirilgan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_b1_24_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "medium",
+        "text": "Ikkinchi xatboshiga ko‘ra birinchi va ikkinchi tinglash o‘rtasidagi asosiy vazifa farqi nimada?",
+        "textRu": "В чём главное различие задач между первым и вторым прослушиванием согласно второму абзацу?",
+        "options": [
+          "Birinchi tinglashda faqat raqamlarni yodlash, ikkinchi tinglashda esa quloqchinni yechib qo‘yish kerak",
+          "Birinchi tinglashda har so‘zni tarjima qilmasdan asosiy g‘oyani («ana fikir») aniqlash, ikkinchi tinglashda esa diqqatni jamlab vaqt, joy va foiz kabi tafsilotlarni («ayrıntı») qayd etish kerak",
+          "Birinchi tinglashda barcha so‘zlarni lug‘atdan qidirish, ikkinchi tinglashda esa intonatsiyaga e’tibor bermaslik kerak",
+          "Birinchi tinglash faqat musiqa uchun, ikkinchi tinglash esa faqat reklama tanaffusi uchun kerak"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ikkinchi xatboshida birinchi tinglashda «her sözcüğü tek tek çevirmeye çalışmak yerine önce konuşmanın ana fikrini belirler», ikkinchi tinglashda esa «dikkat kesilmek ve saat, şehir, oran veya kişi adı gibi ayrıntıları kısa kısaltmalarla not almak gerekir» deyilgan.",
+        "explanationRu": "При первом прослушивании важно определить главную мысль («ana fikir»), а при втором — сосредоточиться и записать детали («ayrıntı»): время, города, цифры, имена.",
+        "explanations": [
+          "Raqamlarni yodlash birinchi emas, ikkinchi tinglashda «not almak» bilan amalga oshiriladi.",
+          "To‘g‘ri! «ana fikir» (1-bosqich) → «ayrıntı + not almak» (2-bosqich) strategiyasi matndan aniq olingan.",
+          "Matn aynan har so‘zni tarjima qilmaslikni va intonatsiyaga alohida e’tibor berishni maslahat beradi.",
+          "Musiqa va reklama tanaffusi tinglash bosqichlari emas."
+        ]
+      },
+      {
+        "id": "q_tr_b1_24_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Maqolaga ko‘ra mehmon muloyim so‘zlarni ishlatsa ham, uning taklifga ikkilanib qarayotganini tinglovchi nimadan sezib olishi mumkin?",
+        "textRu": "По чему, согласно статье, слушатель может догадаться, что гость относится к предложению с сомнением, даже если использует вежливые слова?",
+        "options": [
+          "Efir dasturi jadvali va reklama tanaffusining uzunligidan",
+          "Ovoz ohangi («ses tonu»), urg‘u («vurgu») va gap oxiridagi intonatsiyadan («tonlama»)",
+          "Podkast kanalining obunachilar sonidan",
+          "Studiyadagi mikrofonning rangidan"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ikkinchi xatboshida «vurgu noktaları ve cümle sonundaki tonlaması, metinde açıkça söylenmeyen tutumları bile ortaya çıkarır; mesela bir konuk nazik kelimeler kullansa da ses tonundan öneriye çekinceli yaklaştığı sezilebilir» deyilgan.",
+        "explanationRu": "Во втором абзаце подчёркивается, что ударение, интонация и тон голоса выдают скрытое отношение говорящего даже при вежливых формулировках.",
+        "explanations": [
+          "Efir jadvali yoki reklama davomiyligi mehmonning ichki munosabatini ko‘rsatmaydi.",
+          "To‘g‘ri! «ses tonu», «vurgu» va «tonlama» yashirin munosabatni ochib beruvchi vositalar sifatida ko‘rsatilgan.",
+          "Obunachilar soni kanal mashhurligini ko‘rsatadi, mehmon munosabatini emas.",
+          "Mikrofon rangi matnda umuman tilga olinmagan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_b1_24_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "medium",
+      "text": "So‘zlarni to‘g‘ri turkcha tartibda joylashtiring («Muxbir yangi metro liniyasi kelasi hafta ochilishini ma’lum qildi»):",
+      "textRu": "Расставьте слова в верном турецком порядке («Корреспондент сообщил, что новая линия метро откроется на следующей неделе»):",
+      "orderedTokens": [
+        "Muhabir",
+        "yeni",
+        "metro",
+        "hattının",
+        "gelecek",
+        "hafta",
+        "açılacağını",
+        "bildirdi"
+      ],
+      "acceptedAnswers": [
+        "Muhabir yeni metro hattının gelecek hafta açılacağını bildirdi",
+        "Muhabir yeni metro hattının gelecek hafta açılacağını bildirdi."
+      ],
+      "explanation": "Ega («Muhabir») + ichki xabar egasi («yeni metro hattının») + payt holi («gelecek hafta») + majhul o‘zlashtirma kesim («açılacağını») + xabar fe’li («bildirdi») — klassik turkcha yangiliklar sintaksisi.",
+      "explanationRu": "Подлежащее («Muhabir») + субъект новости в родительном падеже («yeni metro hattının») + время («gelecek hafta») + причастие («açılacağını») + глагол сообщения («bildirdi»).",
+      "wrongFeedback": "Gapni «Muhabir» bilan boshlab, «yeni metro hattının gelecek hafta açılacağını» qismini «bildirdi» fe’lidan oldin joylashtiring.",
+      "wrongFeedbackRu": "Начните с «Muhabir», затем поместите «yeni metro hattının gelecek hafta açılacağını» и завершите глаголом «bildirdi»."
+    },
+    "freePrompt": {
+      "id": "q_tr_b1_24_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 100,
+      "text": "Yaqinda tinglagan (yoki tasavvur qilgan) turkcha radio dasturi yoki ko‘p spikerli podkast soni haqida kamida 100 so‘zlik turkcha sharh yozing. Matnda darsdagi kamida 6 ta atamani (masalan, «canlı yayın», «sunucu», «konuk», «bölüm başlığı», «ana fikir», «ayrıntı», «ses kalitesi», «konuşma hızı», «tonlama», «not almak», «sözü devretmek», «özetle») hamda kamida bitta o‘zlashtirma xabar gapini («-dığını / -acağını bildirdi / açıkladı») qo‘llang.",
+      "textRu": "Напишите обзор-отзыв не короче 100 слов на турецком языке о турецкой радиопередаче или многоголосом подкасте, который вы недавно слушали (или представляете себе). Используйте минимум 6 терминов урока («canlı yayın», «sunucu», «konuk», «bölüm başlığı», «ana fikir», «ayrıntı», «ses kalitesi», «konuşma hızı», «tonlama», «not almak», «sözü devretmek», «özetle») и хотя бы одно предложение с косвенной речью («-dığını / -acağını bildirdi / açıkladı»).",
+      "contextSnippet": "Yordamchi qoliplar: Geçen akşam kulaklığımla dinlediğim ... | Bölüm başlığı ilgimi çektiği için ... | Sunucu önce ... sonra sözü konuğa devretti ... | Uzman konuşmasında ... açıkladı ... | Özetle bu yayın ...",
+      "sampleResponse": "Geçen akşam yürüyüş yaparken kulaklığımla çok keyifli bir Türkçe kültür ve bilim podcast bölümü dinledim. Bölüm başlığı şehir yaşamında sürdürülebilir ulaşım üzerine olduğu için hemen kanala ücretsiz abone oldum. Stüdyoda kaydedilen bu söyleşinin ses kalitesi son derece berraktı ve hiç parazit yoktu. Programın sunucusu kısa bir açılış konuşması yaptıktan sonra sözü uzatmadan iki uzman konuğa devretti. İlk konuk konuşma hızı biraz yüksek olsa da sakin ses tonu ve net diksiyonu sayesinde kolay anlaşılıyordu; büyük şehirlerde bisiklet yollarının önümüzdeki iki yıl içinde genişletileceğini açıkladı. İkinci konuk araya girip belediyenin yeni metro projesine dair çarpıcı ayrıntılar paylaştı. Konuşma kısa bir an konudan sapsa da sunucu gülümseyerek herkesi yeniden ana fikre döndürdü. Ben ikinci dinlemede tarih ve oranları not alarak dikkat kesildim. Özetle, hem güncel medya dilini hem de doğal tonlamayı öğrenmek isteyen herkese bu yayını gönül rahatlığıyla öneririm.",
+      "rubricCriteria": [
+        {
+          "id": "b1_24_w_c1",
+          "labelUz": "Sharh kamida 100 ta tabiiy turkcha so‘zdan iborat bo‘lib, dastur mazmuni, ovoz sifati va tinglash tajribasini izchil yoritgan",
+          "labelRu": "Отзыв содержит не менее 100 естественных турецких слов и последовательно раскрывает содержание, качество звука и опыт слушания"
+        },
+        {
+          "id": "b1_24_w_c2",
+          "labelUz": "Darsdagi kamida 6 ta radio/podkast va tinglash strategiyasi atamasi aniq ma’noda ishlatilgan",
+          "labelRu": "Минимум 6 терминов урока по радио, подкастам и стратегиям аудирования употреблены точно"
+        },
+        {
+          "id": "b1_24_w_c3",
+          "labelUz": "Kamida bitta o‘zlashtirma xabar qolipi (-dığını / -acağını bildirdi / açıkladı) hamda B1 ravishdoshlari (-dıktan sonra, -arak, -sa da) to‘g‘ri qo‘llangan",
+          "labelRu": "Верно использована минимум одна конструкция косвенной речи (-dığını / -acağını) и деепричастия B1 (-dıktan sonra, -arak, -sa da)"
+        },
+        {
+          "id": "b1_24_w_c4",
+          "labelUz": "«dinlemek / dinlenmek» va «başlık / yönetici» farqlarida xatoga yo‘l qo‘yilmagan",
+          "labelRu": "Соблюдены различия «dinlemek / dinlenmek» и «başlık / yönetici» без смысловых ошибок"
+        }
+      ],
+      "explanation": "Namunaviy sharh 135+ so‘zdan iborat bo‘lib, podkast epizodini «bölüm başlığı», «ses kalitesi», «sözü devretmek», «araya girmek», «ayrıntı», «ana fikir», «not almak» va o‘zlashtirma xabar («genişletileceğini açıkladı») bilan jonli tahlil qiladi.",
+      "explanationRu": "Образец объёмом свыше 135 слов живо описывает выпуск подкаста с опорой на ключевую лексику урока и косвенную речь («genişletileceğini açıkladı»)."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_b1_24_trap",
+      "skillDomain": "listening",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek talaba «Har tong podkast tinglayapman; kecha kanal rahbari yangi epizod sarlavhasini tasdiqladi» gapida «dinlemek/dinlenmek» va «başlık/yönetici» juftliklarini almashtirib yubordi. To‘g‘ri turkcha gapni tanlang:",
+      "textRu": "Ученик перепутал пары «dinlemek/dinlenmek» и «başlık/yönetici» во фразе «Каждое утро я слушаю подкаст; вчера руководитель канала утвердил название нового выпуска». Выберите верный турецкий вариант:",
+      "sentenceWithError": "Her sabah podcast dinleniyorum; dün kanalın başlığı yeni bölüm yöneticisini onayladı.",
+      "options": [
+        "Her sabah podcast dinliyorum; dün kanalın başlığı yeni bölüm başlığını onayladı.",
+        "Her sabah podcast dinleniyorum; dün kanalın yöneticisi yeni bölüm başlığını onayladı.",
+        "Her sabah podcast dinliyorum; dün kanalın yöneticisi yeni bölüm başlığını onayladı.",
+        "Her sabah podcast dinliyorum; dün kanalın başlığı yeni bölümünü dinlendi."
+      ],
+      "correctIndex": 2,
+      "explanation": "Tinglamoq = «dinlemek» («dinliyorum», chunki «dinleniyorum» = dam olyapman); kanal rahbari = «kanalın yöneticisi», epizod sarlavhasi esa = «bölüm başlığı»dir.",
+      "explanationRu": "Слушать — «dinliyorum» (а не «dinleniyorum» — отдыхаю), руководитель канала — «kanalın yöneticisi», заголовок выпуска — «bölüm başlığı».",
+      "explanations": [
+        "Bu variantda «kanalın başlığı» (kanalning sarlavhasi) rahbar o‘rnida noto‘g‘ri qolib ketgan.",
+        "«podcast dinleniyorum» — «podkast dam olyapman» degan kulgili xatodir.",
+        "To‘g‘ri! «podcast dinliyorum», «kanalın yöneticisi» va «yeni bölüm başlığını» barcha xatolarni aniq tuzatadi.",
+        "Ham «kanalın başlığı», ham «dinlendi» (dam oldi) xato qo‘llangan."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_b1_24_001",
+      "lemma": "radyo",
+      "pos": "isim",
+      "uz": "radio",
+      "ru": "радио",
+      "exampleTr": "Sabahları işe giderken arabada mutlaka haber radyosu dinleyerek gündemden haberdar oluyorum.",
+      "exampleUz": "Ertalab ishga ketayotganda mashinada albatta yangiliklar radiosini tinglab kun tartibidan xabardor bo‘laman.",
+      "exampleRu": "По утрам по дороге на работу я обязательно слушаю новостное радио в машине, чтобы быть в курсе событий.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_002",
+      "lemma": "yayın",
+      "pos": "isim",
+      "uz": "efir, eshittirish, nashr",
+      "ru": "вещание, эфир, трансляция",
+      "exampleTr": "Hafta sonları kültür ve sanat üzerine hazırlanan bu radyo yayını her yaştan dinleyicinin ilgisini çekiyor.",
+      "exampleUz": "Dam olish kunlari madaniyat va san’at haqida tayyorlanadigan ushbu radio eshittirishi barcha yoshdagi tinglovchilarning qiziqishini tortadi.",
+      "exampleRu": "Эта радиопередача о культуре и искусстве, выходящая по выходным, привлекает слушателей всех возрастов.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_003",
+      "lemma": "canlı yayın",
+      "pos": "tamlama",
+      "uz": "jonli efir",
+      "ru": "прямой эфир",
+      "exampleTr": "Saat sekizdeki canlı yayında üç farklı uzman şehir içi ulaşım projelerini dinleyicilerle birlikte tartıştı.",
+      "exampleUz": "Soat sakkizdagi jonli efirda uch nafar mutaxassis shahar ichidagi transport loyihalarini tinglovchilar bilan birga muhokama qildi.",
+      "exampleRu": "В прямом эфире в восемь часов трое разных экспертов обсудили со слушателями проекты городского транспорта.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_004",
+      "lemma": "yayın akışı",
+      "pos": "tamlama",
+      "uz": "efir dasturi, ko‘rsatuvlar jadvali",
+      "ru": "сетка вещания, программа передач",
+      "exampleTr": "Kanalın internet sitesindeki yayın akışına bakıp sevdiğim bilim programının saatini not ettim.",
+      "exampleUz": "Kanalning veb-saytidagi efir jadvaliga qarab sevimli ilm-fan dasturimning vaqtini yozib qo‘ydim.",
+      "exampleRu": "Я посмотрел сетку вещания на сайте канала и записал время выхода моей любимой научной передачи.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_005",
+      "lemma": "yayınlamak",
+      "pos": "fiil",
+      "uz": "efirga uzatmoq, chop etmoq",
+      "ru": "транслировать, выпускать в эфир, публиковать",
+      "exampleTr": "Ekip her çarşamba akşamı Türkçe öğrenenler için yeni bir kültür bölümü yayınlıyor.",
+      "exampleUz": "Jamoa har chorshanba oqshomi turk tilini o‘rganuvchilar uchun yangi madaniyat sonini efirga uzatadi.",
+      "exampleRu": "Каждый вечер среды команда выпускает новый выпуск о культуре для изучающих турецкий язык.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_006",
+      "lemma": "sunucu",
+      "pos": "isim",
+      "uz": "boshlovchi",
+      "ru": "ведущий (передачи, подкаста)",
+      "exampleTr": "Programın sunucusu konuklarına sırayla soru yönelterek sohbetin dengeli ilerlemesini sağladı.",
+      "exampleUz": "Dastur boshlovchisi mehmonlariga navbat bilan savol berib suhbatning muvozanatli davom etishini ta’minladi.",
+      "exampleRu": "Ведущий программы по очереди задавал вопросы гостям и обеспечил сбалансированный ход беседы.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_007",
+      "lemma": "spiker",
+      "pos": "isim",
+      "uz": "diktor, suxandon",
+      "ru": "диктор",
+      "exampleTr": "Haber spikeri bülteni o kadar anlaşılır ve akıcı okudu ki hiçbir cümleyi kaçırmadım.",
+      "exampleUz": "Yangiliklar diktori dasturni shu qadar tushunarli va ravon o‘qidiki, birorta ham gapni o‘tkazib yubormadim.",
+      "exampleRu": "Диктор новостей прочитал выпуск настолько понятно и плавно, что я не пропустил ни одного предложения.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_008",
+      "lemma": "muhabir",
+      "pos": "isim",
+      "uz": "muxbir, reportyor",
+      "ru": "корреспондент, репортёр",
+      "exampleTr": "Kitap fuarından canlı yayın yapan muhabir, açılış gününde elliden fazla yazarın okurlarla buluşacağını duyurdu.",
+      "exampleUz": "Kitob yarmarkasidan jonli efir olib borgan muxbir ochilish kunida ellikdan ortiq yozuvchi kitobxonlar bilan uchrashishini e’lon qildi.",
+      "exampleRu": "Корреспондент, ведущий прямой эфир с книжной ярмарки, объявил, что в день открытия более пятидесяти писателей встретятся с читателями.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_009",
+      "lemma": "konuk",
+      "pos": "isim",
+      "uz": "mehmon (dastur yoki efirdagi)",
+      "ru": "гость (передачи, эфира)",
+      "exampleTr": "Bu haftaki yayınımızın konuğu gençlere kariyer tavsiyeleri veren deneyimli bir psikologdu.",
+      "exampleUz": "Bu haftagi eshittirishimizning mehmoni yoshlarga karyera maslahatlari beruvchi tajribali psixolog edi.",
+      "exampleRu": "Гостем нашего выпуска на этой неделе был опытный психолог, дающий карьерные советы молодёжи.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_010",
+      "lemma": "dinleyici",
+      "pos": "isim",
+      "uz": "tinglovchi",
+      "ru": "слушатель",
+      "exampleTr": "Yayının ikinci yarısında dinleyicilerden gelen mesajlar ve sorular stüdyoda tek tek yanıtlandı.",
+      "exampleUz": "Efirning ikkinchi yarmida tinglovchilardan kelgan xabarlar va savollarga studiyada birma-bir javob berildi.",
+      "exampleRu": "Во второй половине эфира в студии поочерёдно ответили на сообщения и вопросы слушателей.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_011",
+      "lemma": "abone",
+      "pos": "isim",
+      "uz": "obunachi",
+      "ru": "подписчик, абонент",
+      "exampleTr": "Tarih ve edebiyat konularını işleyen bu sesli kanal kısa sürede elli binden fazla aboneye ulaştı.",
+      "exampleUz": "Tarix va adabiyot mavzularini yorituvchi ushbu audio kanal qisqa vaqtda ellik mingdan ortiq obunachiga yetdi.",
+      "exampleRu": "Этот аудиоканал, посвящённый истории и литературе, за короткое время набрал более пятидесяти тысяч подписчиков.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_012",
+      "lemma": "abone olmak",
+      "pos": "fiil",
+      "uz": "obuna bo‘lmoq",
+      "ru": "подписываться",
+      "exampleTr": "Yeni bölümler yüklendiğinde anında bildirim almak için bu eğitim kanalına ücretsiz abone oldum.",
+      "exampleUz": "Yangi qismlar yuklanganda darhol bildirishnoma olish uchun ushbu ta’lim kanaliga bepul obuna bo‘ldim.",
+      "exampleRu": "Я бесплатно подписался на этот образовательный канал, чтобы сразу получать уведомления о новых выпусках.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_013",
+      "lemma": "bölüm başlığı",
+      "pos": "tamlama",
+      "uz": "epizod/son sarlavhasi",
+      "ru": "название выпуска, заголовок эпизода",
+      "exampleTr": "Bölüm başlığı ilgimi çektiği için yürüyüşe çıkarken bu kırk dakikalık sohbeti açıp dinledim.",
+      "exampleUz": "Epizod sarlavhasi e’tiborimni tortgani uchun sayrga chiqayotganda ushbu qirq daqiqalik suhbatni qo‘yib tingladim.",
+      "exampleRu": "Поскольку название выпуска меня заинтересовало, выходя на прогулку, я включил и послушал эту сорокаминутную беседу.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_014",
+      "lemma": "haber bülteni",
+      "pos": "tamlama",
+      "uz": "yangiliklar dasturi, axborot byulleteni",
+      "ru": "выпуск новостей",
+      "exampleTr": "Saat başı yayınlanan kısa haber bülteni gün içindeki başlıca gelişmeleri beş dakikada özetliyor.",
+      "exampleUz": "Har soat boshida efirga uzatiladigan qisqa yangiliklar dasturi kun davomidagi asosiy voqealarni besh daqiqada xulosa qiladi.",
+      "exampleRu": "Короткий выпуск новостей, выходящий каждый час, за пять минут подводит итоги главных событий дня.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_015",
+      "lemma": "son dakika haberi",
+      "pos": "tamlama",
+      "uz": "tezkor yangilik, so‘nggi daqiqa xabari",
+      "ru": "экстренная новость, новость последнего часа",
+      "exampleTr": "Müzik yayını aniden kesildi ve spiker kar yağışıyla ilgili bir son dakika haberi duyurdu.",
+      "exampleUz": "Musiqa efiri birdan to‘xtadi va diktor qor yog‘ishi bilan bog‘liq tezkor yangilikni e’lon qildi.",
+      "exampleRu": "Музыкальный эфир внезапно прервался, и диктор объявил экстренную новость о снегопаде.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_016",
+      "lemma": "manşet",
+      "pos": "isim",
+      "uz": "bosh sarlavha (gazeta yoki xabarda)",
+      "ru": "главный заголовок, шапка новости",
+      "exampleTr": "Sabah programında sunucular önce günün öne çıkan gazete manşetlerini sırayla değerlendirdi.",
+      "exampleUz": "Tonggi dasturda boshlovchilar avval kunning diqqatga sazovor gazeta bosh sarlavhalarini ketma-ket tahlil qildi.",
+      "exampleRu": "В утренней передаче ведущие сначала по очереди разобрали главные газетные заголовки дня.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_017",
+      "lemma": "başlık",
+      "pos": "isim",
+      "uz": "sarlavha",
+      "ru": "заголовок, тема",
+      "exampleTr": "Haberin sadece başlığını okuyup yorum yapmak yerine metnin tamamını dinlemek çok daha doğrudur.",
+      "exampleUz": "Xabarning faqat sarlavhasini o‘qib izoh yozish o‘rniga matnni to‘liq tinglash ancha to‘g‘ridir.",
+      "exampleRu": "Гораздо правильнее прослушать материал целиком, чем комментировать новость, прочитав только заголовок.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_018",
+      "lemma": "röportaj",
+      "pos": "isim",
+      "uz": "intervyu, reportaj",
+      "ru": "интервью, репортаж",
+      "exampleTr": "Ünlü yönetmenle yapılan bu uzun röportajda yeni filmin çekim aşamaları ayrıntılarıyla anlatıldı.",
+      "exampleUz": "Mashhur rejissyor bilan o‘tkazilgan ushbu uzoq intervyuda yangi filmni suratga olish bosqichlari batafsil so‘zlab berildi.",
+      "exampleRu": "В этом подробном интервью с известным режиссёром в деталях рассказали об этапах съёмок нового фильма.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_019",
+      "lemma": "söyleşi",
+      "pos": "isim",
+      "uz": "erkin suhbat, ijodiy muloqot",
+      "ru": "беседа, непринуждённое интервью",
+      "exampleTr": "Kitap fuarında düzenlenen söyleşide iki yazar genç okuyucularla samimi bir ortamda sohbet etti.",
+      "exampleUz": "Kitob yarmarkasida o‘tkazilgan suhbatda ikki yozuvchi yosh kitobxonlar bilan samimiy muhitda muloqot qildi.",
+      "exampleRu": "На беседе, организованной на книжной ярмарке, два писателя пообщались с юными читателями в тёплой обстановке.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_020",
+      "lemma": "program",
+      "pos": "isim",
+      "uz": "dastur, ko‘rsatuv, eshittirish",
+      "ru": "программа, передача",
+      "exampleTr": "Bu akşamki tartışma programında dijital okuryazarlık ve gençlerin medya alışkanlıkları ele alınacak.",
+      "exampleUz": "Bugun kechqurungi bahs dasturida raqamli savodxonlik va yoshlarning media odatlari muhokama qilinadi.",
+      "exampleRu": "В сегодняшней дискуссионной передаче будут обсуждаться цифровая грамотность и медиапривычки молодёжи.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_021",
+      "lemma": "kanal",
+      "pos": "isim",
+      "uz": "kanal",
+      "ru": "канал",
+      "exampleTr": "Türkçe dinleme pratiği yapmak için her gün düzenli olarak iki farklı haber kanalını takip ediyorum.",
+      "exampleUz": "Turk tilida tinglab tushunish mashqini qilish uchun har kuni muntazam ravishda ikki xil yangiliklar kanalini kuzataman.",
+      "exampleRu": "Для практики аудирования на турецком я каждый день регулярно слежу за двумя разными новостными каналами.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_022",
+      "lemma": "frekans",
+      "pos": "isim",
+      "uz": "chastota (radio to‘lqini)",
+      "ru": "частота (радиоволны)",
+      "exampleTr": "Şehir dışına çıkınca radyo frekansı zayıfladı ama uygulamadan internet üzerinden dinlemeye devam ettik.",
+      "exampleUz": "Shahar tashqarisiga chiqqach radio chastotasi sustlashdi, ammo ilova orqali internetdan tinglashda davom etdik.",
+      "exampleRu": "За городом радиочастота ослабла, но мы продолжили слушать эфир через приложение по интернету.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_023",
+      "lemma": "stüdyo",
+      "pos": "isim",
+      "uz": "studiya",
+      "ru": "студия",
+      "exampleTr": "Ses yalıtımı güçlü bir stüdyoda kayıt alındığı için konuşmacıların sesi son derece berrak duyuluyor.",
+      "exampleUz": "Ovoz izolyatsiyasi kuchli studiyada yozib olingani uchun so‘zlovchilarning ovozi nihoyatda tiniq eshitiladi.",
+      "exampleRu": "Поскольку запись велась в студии с хорошей звукоизоляцией, голоса выступающих звучат предельно чисто.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_024",
+      "lemma": "mikrofon",
+      "pos": "isim",
+      "uz": "mikrofon",
+      "ru": "микрофон",
+      "exampleTr": "Konuk konuşmaya başlamadan önce ses teknisyeni mikrofonun yüksekliğini masaya göre ayarladı.",
+      "exampleUz": "Mehmon gapirishni boshlashidan oldin ovoz muhandisi mikrofon balandligini stolga moslab sozladi.",
+      "exampleRu": "Прежде чем гость начал говорить, звукоинженер отрегулировал высоту микрофона на столе.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_025",
+      "lemma": "kulaklık",
+      "pos": "isim",
+      "uz": "quloqchin",
+      "ru": "наушники",
+      "exampleTr": "Gürültülü metroda yabancı dil kayıtlarını daha net duymak için kulaklığımı mutlaka yanımda taşıyorum.",
+      "exampleUz": "Shovqinli metroda xorijiy til audioyozuvlarini aniqroq eshitish uchun quloqchinimni albatta yonimda olib yuraman.",
+      "exampleRu": "Чтобы чётче слышать записи на иностранном языке в шумном метро, я обязательно ношу с собой наушники.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_026",
+      "lemma": "ses kaydı",
+      "pos": "tamlama",
+      "uz": "audioyozuv, ovoz yozuvi",
+      "ru": "аудиозапись",
+      "exampleTr": "Canlı yayını kaçıranlar programın tam ses kaydını ertesi gün arşive girerek dinleyebilirler.",
+      "exampleUz": "Jonli efirni o‘tkazib yuborganlar dasturning to‘liq audioyozuvini ertasi kuni arxivga kirib tinglashlari mumkin.",
+      "exampleRu": "Те, кто пропустил прямой эфир, могут на следующий день прослушать полную аудиозапись передачи в архиве.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_027",
+      "lemma": "ses kalitesi",
+      "pos": "tamlama",
+      "uz": "ovoz sifati",
+      "ru": "качество звука",
+      "exampleTr": "Yeni mikrofon seti alındıktan sonra haftalık bölümümüzün ses kalitesi belirgin biçimde iyileşti.",
+      "exampleUz": "Yangi mikrofon to‘plami olingandan so‘ng haftalik sonimizning ovoz sifati sezilarli darajada yaxshilandi.",
+      "exampleRu": "После покупки нового комплекта микрофонов качество звука нашего еженедельного выпуска заметно улучшилось.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_028",
+      "lemma": "arka plan sesi",
+      "pos": "tamlama",
+      "uz": "fon shovqini, orqa fon tovushi",
+      "ru": "фоновый шум, звук на заднем плане",
+      "exampleTr": "Meydanda yapılan sokak röportajında arka plan sesi yüksek olduğu için bazı kelimeleri zor seçtim.",
+      "exampleUz": "Maydonda olingan ko‘cha intervyusida fon shovqini baland bo‘lgani uchun ayrim so‘zlarni qiyinchilik bilan ajratdim.",
+      "exampleRu": "В уличном интервью, записанном на площади, фоновый шум был громким, поэтому некоторые слова было трудно разобрать.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_029",
+      "lemma": "parazit",
+      "pos": "isim",
+      "uz": "aloqa shovqini, efir xalaqiti",
+      "ru": "помехи (в радиоэфире, связи)",
+      "exampleTr": "Telefon bağlantısında hafif bir parazit oluşunca sunucu soruyu konuk için kısaca tekrarladı.",
+      "exampleUz": "Telefon aloqasida biroz xalaqit yuzaga kelgach, boshlovchi savolni mehmon uchun qisqacha takrorladi.",
+      "exampleRu": "Когда при телефонном соединении возникли лёгкие помехи, ведущий кратко повторил вопрос для гостя.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_030",
+      "lemma": "ses tonu",
+      "pos": "tamlama",
+      "uz": "ovoz ohangi, ton",
+      "ru": "тон голоса",
+      "exampleTr": "Konuşmacının sakin ve güven veren ses tonu zor bir konuyu bile kolayca takip etmemizi sağladı.",
+      "exampleUz": "Notiqning bosiq va ishonch uyg‘otuvchi ovoz ohangi murakkab mavzuni ham oson kuzatib borishimizga yordam berdi.",
+      "exampleRu": "Спокойный и внушающий доверие тон голоса спикера помог нам легко следить даже за сложной темой.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_031",
+      "lemma": "vurgu",
+      "pos": "isim",
+      "uz": "urg‘u",
+      "ru": "ударение, смысловой акцент",
+      "exampleTr": "Türkçede cümle içindeki vurgu hangi bilginin daha önemli olduğunu dinleyiciye hemen hissettirir.",
+      "exampleUz": "Turk tilida gap ichidagi urg‘u qaysi ma’lumot muhimroq ekanini tinglovchiga darhol sezdiradi.",
+      "exampleRu": "В турецком языке смысловое ударение в предложении сразу даёт слушателю понять, какая информация наиболее важна.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_032",
+      "lemma": "tonlama",
+      "pos": "isim",
+      "uz": "intonatsiya, ohangdorlik",
+      "ru": "интонация",
+      "exampleTr": "Konuğun son cümledeki tonlamasından bu öneriye pek sıcak bakmadığını kolaylıkla anladım.",
+      "exampleUz": "Mehmonning oxirgi gapdagi intonatsiyasidan bu taklifga uncha iliq qaramaganini osongina tushundim.",
+      "exampleRu": "По интонации гостя в последнем предложении я легко понял, что он не слишком благосклонно отнёсся к этому предложению.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_033",
+      "lemma": "konuşma hızı",
+      "pos": "tamlama",
+      "uz": "nutq sur’ati, gapirish tezligi",
+      "ru": "темп речи",
+      "exampleTr": "İlk dinlemede konuşma hızı biraz yüksek gelirse oynatıcıdan hızı hafifçe düşürerek tekrar dinleyebilirsin.",
+      "exampleUz": "Birinchi tinglashda nutq sur’ati biroz tez tuyulsa, pleyerdan tezlikni sal pasaytirib qayta tinglashing mumkin.",
+      "exampleRu": "Если при первом прослушивании темп речи кажется высоким, можно слегка замедлить запись в плеере и послушать снова.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_034",
+      "lemma": "diksiyon",
+      "pos": "isim",
+      "uz": "diksiya, aniq va ravon talaffuz",
+      "ru": "дикция",
+      "exampleTr": "Radyo yayıncılığına hazırlanan gençler her gün nefes egzersizleri yaparak diksiyonlarını geliştiriyor.",
+      "exampleUz": "Radio boshlovchiligiga tayyorlanayotgan yoshlar har kuni nafas mashqlari bajarib diksiyalarini rivojlantiradi.",
+      "exampleRu": "Молодые люди, готовящиеся к работе на радио, каждый день выполняют дыхательные упражнения для улучшения дикции.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_035",
+      "lemma": "aksan",
+      "pos": "isim",
+      "uz": "aksent, talaffuz xususiyati",
+      "ru": "акцент",
+      "exampleTr": "Farklı bölgelerden katılan konuşmacıları dinlemek kulağımızın değişik aksanlara alışmasını hızlandırır.",
+      "exampleUz": "Turli hududlardan qatnashgan so‘zlovchilarni tinglash qulog‘imizning har xil aksentlarga o‘rganishini tezlashtiradi.",
+      "exampleRu": "Прослушивание спикеров из разных регионов помогает нашему слуху быстрее привыкнуть к различным акцентам.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_036",
+      "lemma": "ara vermek",
+      "pos": "fiil",
+      "uz": "tanaffus qilmoq, qisqa to‘xtamoq",
+      "ru": "делать перерыв, прерываться",
+      "exampleTr": "Saat başındaki haber özetinin ardından müzik eşliğinde beş dakika ara verip sohbete devam edeceğiz.",
+      "exampleUz": "Soat boshidagi yangiliklar xulosasidan keyin musiqa hamrohligida besh daqiqa tanaffus qilib suhbatni davom ettiramiz.",
+      "exampleRu": "После обзора новостей в начале часа мы сделаем пятиминутный музыкальный перерыв и продолжим беседу.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_037",
+      "lemma": "reklam arası",
+      "pos": "tamlama",
+      "uz": "reklama tanaffusi",
+      "ru": "рекламная пауза",
+      "exampleTr": "Kısa bir reklam arasından sonra ikinci konuğumuzun proje deneyimini dinlemeye geçeceğiz.",
+      "exampleUz": "Qisqa reklama tanaffusidan so‘ng ikkinchi mehmonimizning loyiha tajribasini tinglashga o‘tamiz.",
+      "exampleRu": "После короткой рекламной паузы мы перейдём к рассказу нашего второго гостя о его опыте в проекте.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_038",
+      "lemma": "devamında",
+      "pos": "zarf",
+      "uz": "davomida, shundan so‘ng",
+      "ru": "далее, в продолжение",
+      "exampleTr": "Ekonomi haberlerinin devamında hafta sonu beklenen hava durumu hakkında bilgi verildi.",
+      "exampleUz": "Iqtisodiyot yangiliklari davomida dam olish kunlari kutilayotgan ob-havo haqida ma’lumot berildi.",
+      "exampleRu": "В продолжение экономических новостей сообщили прогноз погоды на предстоящие выходные.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_039",
+      "lemma": "özetle",
+      "pos": "zarf",
+      "uz": "xulosa qilib aytganda, muxtasar",
+      "ru": "вкратце, подводя итог",
+      "exampleTr": "Özetle, her iki konuk da düzenli okuma alışkanlığının küçük yaşta kazanılması gerektiğini savundu.",
+      "exampleUz": "Xulosa qilib aytganda, har ikki mehmon ham muntazam mutolaa odati kichik yoshdan shakllanishi kerakligini ta’kidladi.",
+      "exampleRu": "Подводя итог, оба гостя отметили, что привычку к регулярному чтению нужно прививать с раннего возраста.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_040",
+      "lemma": "kısaca",
+      "pos": "zarf",
+      "uz": "qisqacha",
+      "ru": "кратко, в двух словах",
+      "exampleTr": "Yayın süresi daraldığı için sunucu son konuğundan temel önerisini kısaca paylaşmasını istedi.",
+      "exampleUz": "Efir vaqti qisqarib borayotgani uchun boshlovchi oxirgi mehmonidan asosiy taklifini qisqacha bayon qilishini so‘radi.",
+      "exampleRu": "Поскольку эфирное время подходило к концу, ведущий попросил последнего гостя кратко изложить своё главное предложение.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_041",
+      "lemma": "söz almak",
+      "pos": "fiil",
+      "uz": "so‘z olmoq, nutq so‘zlash navbatini olmoq",
+      "ru": "брать слово, вступать в разговор",
+      "exampleTr": "Tartışmanın ortasında üçüncü konuşmacı el kaldırarak söz aldı ve farklı bir örnek sundu.",
+      "exampleUz": "Muhokamaning o‘rtasida uchinchi spiker qo‘l ko‘tarib so‘z oldi va boshqacha misol keltirdi.",
+      "exampleRu": "В середине дискуссии третий участник поднял руку, взял слово и привёл иной пример.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_042",
+      "lemma": "sözü devretmek",
+      "pos": "fiil",
+      "uz": "so‘z navbatini boshqasiga bermoq",
+      "ru": "передавать слово другому",
+      "exampleTr": "İstatistikleri aktardıktan sonra değerlendirme yapması için sözü yanındaki araştırmacıya devretti.",
+      "exampleUz": "Statistikani aytib o‘tgandan keyin baholash berishi uchun so‘zni yonidagi tadqiqotchiga topshirdi.",
+      "exampleRu": "Изложив статистику, он передал слово сидящему рядом исследователю для комментария.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_043",
+      "lemma": "sözü uzatmadan",
+      "pos": "ifade",
+      "uz": "gapni cho‘zmasdan",
+      "ru": "не затягивая речь, без лишних слов",
+      "exampleTr": "Sözü uzatmadan bugünkü bölümümüzün en çok merak edilen sorusuna geçmek istiyorum.",
+      "exampleUz": "Gapni cho‘zmasdan bugungi sonimizning eng ko‘p qiziqtirayotgan savoliga o‘tmoqchiman.",
+      "exampleRu": "Не затягивая вступление, я хочу перейти к самому интересному вопросу сегодняшнего выпуска.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_044",
+      "lemma": "konuya dönmek",
+      "pos": "fiil",
+      "uz": "mavzuga qaytmoq",
+      "ru": "возвращаться к теме",
+      "exampleTr": "Kısa bir gülüşmenin ardından moderatör ve konuklar gülümseyerek yeniden asıl konuya döndü.",
+      "exampleUz": "Qisqa kulgidan keyin moderator va mehmonlar tabassum bilan yana asosiy mavzuga qaytdi.",
+      "exampleRu": "После короткого смеха модератор и гости с улыбкой вновь вернулись к основной теме разговора.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_045",
+      "lemma": "konudan sapmak",
+      "pos": "fiil",
+      "uz": "mavzudan chetlashmoq",
+      "ru": "отклоняться от темы",
+      "exampleTr": "Çok konuşmacılı sohbetlerde zaman zaman konudan sapmamak için ana başlığı akılda tutmak gerekir.",
+      "exampleUz": "Ko‘p spikerli suhbatlarda ba’zan mavzudan chetlashmaslik uchun asosiy mavzuni yodda tutish lozim.",
+      "exampleRu": "В беседах с несколькими участниками нужно держать в уме главную тему, чтобы иногда не отклоняться от неё.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_046",
+      "lemma": "araya girmek",
+      "pos": "fiil",
+      "uz": "suhbatga qo‘shilmoq, oraga tushmoq",
+      "ru": "вмешиваться в разговор, вставлять реплику",
+      "exampleTr": "İki uzman heyecanla konuşurken sunucu nazikçe araya girip dinleyiciden gelen bir soruyu okudu.",
+      "exampleUz": "Ikki mutaxassis qizg‘in gaplashayotganida boshlovchi muloyimlik bilan suhbatga qo‘shilib tinglovchidan kelgan savolni o‘qidi.",
+      "exampleRu": "Пока два эксперта увлечённо спорили, ведущий вежливо вмешался и зачитал вопрос от слушателя.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_047",
+      "lemma": "not almak",
+      "pos": "fiil",
+      "uz": "qayd qilib bormoq, yozib olmoq",
+      "ru": "делать заметки, записывать",
+      "exampleTr": "Uzun ses kayıtlarını dinlerken anahtar kelimeleri not almak soruları yanıtlamayı çok kolaylaştırır.",
+      "exampleUz": "Uzun audioyozuvlarni tinglayotganda kalit so‘zlarni qayd qilib borish savollarga javob berishni ancha osonlashtiradi.",
+      "exampleRu": "Записывать ключевые слова во время прослушивания длинных аудиозаписей значительно облегчает ответы на вопросы.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_048",
+      "lemma": "dikkat kesilmek",
+      "pos": "deyim",
+      "uz": "butun diqqatini jamlamoq, diqqat bilan tinglamoq",
+      "ru": "превратиться в слух, предельно сосредоточиться",
+      "exampleTr": "Sunucu sınav tarihlerinin açıklandığını söyleyince odadaki bütün öğrenciler bir anda dikkat kesildi.",
+      "exampleUz": "Boshlovchi imtihon sanalari e’lon qilinganini aytgach, xonadagi barcha talabalar bir zumda butun diqqatini jamladi.",
+      "exampleRu": "Когда ведущий сказал, что объявлены даты экзаменов, все студенты в комнате мгновенно насторожились и прислушались.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_049",
+      "lemma": "kulak kabartmak",
+      "pos": "deyim",
+      "uz": "quloq tutmoq, sinchiklab eshitmoq",
+      "ru": "навострить уши, внимательно прислушаться",
+      "exampleTr": "Radyodan kendi şehrimle ilgili bir haber duyunca hemen sesi açıp dikkatlice kulak kabarttım.",
+      "exampleUz": "Radiodan o‘z shahrim haqida xabar eshitgach, darhol ovozini ko‘tarib sinchiklab quloq tutdim.",
+      "exampleRu": "Услышав по радио новость о своём городе, я сразу прибавил громкость и внимательно прислушался.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_050",
+      "lemma": "ana fikir",
+      "pos": "tamlama",
+      "uz": "asosiy g‘oya, bosh fikr",
+      "ru": "главная мысль, основная идея",
+      "exampleTr": "Her kelimeyi tek tek bilmesen bile konuşmanın ana fikrini bağlamdan çıkarabilmen B1 düzeyinde yeterlidir.",
+      "exampleUz": "Har bir so‘zni bitta-bitta bilmasang ham, nutqning asosiy g‘oyasini kontekstdan chiqara olishing B1 darajasida yetarlidir.",
+      "exampleRu": "Даже если ты не знаешь каждое отдельное слово, на уровне B1 достаточно уметь понять главную мысль речи из контекста.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_051",
+      "lemma": "ayrıntı",
+      "pos": "isim",
+      "uz": "tafsilot, detal",
+      "ru": "подробность, деталь",
+      "exampleTr": "İkinci dinlemede saat, yer ve sayı gibi önemli ayrıntıları yakalamaya odaklanmak çok işe yarar.",
+      "exampleUz": "Ikkinchi tinglashda soat, joy va raqam kabi muhim tafsilotlarni ilg‘ab olishga e’tibor qaratish juda foyda beradi.",
+      "exampleRu": "При втором прослушивании очень полезно сосредоточиться на таких важных деталях, как время, место и цифры.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_052",
+      "lemma": "ayrıntılı",
+      "pos": "sıfat",
+      "uz": "batafsil, mufassal",
+      "ru": "подробный, детальный",
+      "exampleTr": "Akşam bülteninde yeni metro hattının açılış takvimi hakkında oldukça ayrıntılı bilgi paylaşıldı.",
+      "exampleUz": "Kechki yangiliklarda yangi metro liniyasining ochilish jadvali haqida ancha batafsil ma’lumot berildi.",
+      "exampleRu": "В вечернем выпуске новостей поделились весьма подробной информацией о графике открытия новой линии метро.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_053",
+      "lemma": "podcast",
+      "pos": "isim",
+      "uz": "podkast, internet audio dasturi",
+      "ru": "подкаст",
+      "exampleTr": "Haftada üç gün Türkçe kültür ve bilim üzerine hazırlanan bir podcast dinleyerek kelime dağarcığımı genişletiyorum.",
+      "exampleUz": "Haftada uch kun turk madaniyati va ilm-faniga oid podkast tinglab so‘z boyligimni kengaytiraman.",
+      "exampleRu": "Три раза в неделю я слушаю подкаст о турецкой культуре и науке, расширяя свой словарный запас.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_054",
+      "lemma": "güncel",
+      "pos": "sıfat",
+      "uz": "dolzarb, eng so‘nggi",
+      "ru": "актуальный, свежий, современный",
+      "exampleTr": "Bu program her hafta eğitimden çevreye kadar birçok güncel konuyu uzman konuklarla masaya yatırıyor.",
+      "exampleUz": "Ushbu dastur har hafta ta’limdan ekologiyagacha ko‘plab dolzarb mavzularni mutaxassis mehmonlar bilan tahlil qiladi.",
+      "exampleRu": "Эта передача каждую неделю разбирает с приглашёнными экспертами множество актуальных тем от образования до экологии.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_055",
+      "lemma": "basın",
+      "pos": "isim",
+      "uz": "matbuot",
+      "ru": "пресса, печать",
+      "exampleTr": "Ulusal basın organları festivalin açılış törenine ve genç sanatçıların ödüllerine geniş yer verdi.",
+      "exampleUz": "Milliy matbuot nashrlari festivalning ochilish marosimi va yosh san’atkorlarning mukofotlariga keng o‘rin ajratdi.",
+      "exampleRu": "Национальная пресса уделила широкое внимание церемонии открытия фестиваля и наградам молодых деятелей искусства.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_056",
+      "lemma": "medya",
+      "pos": "isim",
+      "uz": "ommaviy axborot vositalari, media",
+      "ru": "медиа, средства массовой информации",
+      "exampleTr": "Geleneksel radyo yayınları dijital medya platformlarıyla birleşerek daha geniş kitlelere ulaşmaya başladı.",
+      "exampleUz": "An’anaviy radio eshittirishlari raqamli media platformalari bilan birlashib yanada keng auditoriyaga yetib bora boshladi.",
+      "exampleRu": "Традиционное радиовещание, объединившись с цифровыми медиаплатформами, стало охватывать более широкую аудиторию.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_057",
+      "lemma": "haberci",
+      "pos": "isim",
+      "uz": "jurnalist, xabarchi",
+      "ru": "журналист, репортёр новостей",
+      "exampleTr": "Deneyimli haberci bilgiyi dinleyicilere aktarmadan önce mutlaka iki ayrı kaynaktan doğruladığını anlattı.",
+      "exampleUz": "Tajribali jurnalist ma’lumotni tinglovchilarga yetkazishdan oldin albatta ikki alohida manbadan tekshirishini aytdi.",
+      "exampleRu": "Опытный журналист рассказал, что перед передачей информации слушателям он обязательно проверяет её по двум разным источникам.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_058",
+      "lemma": "açılış konuşması",
+      "pos": "tamlama",
+      "uz": "kirish nutqi, ochilish so‘zi",
+      "ru": "вступительная речь",
+      "exampleTr": "Sunucu kısa bir açılış konuşması yaparak bugünkü konukları ve tartışılacak başlıkları tanıttı.",
+      "exampleUz": "Boshlovchi qisqa kirish nutqi so‘zlab bugungi mehmonlarni va muhokama qilinadigan mavzularni tanishtirdi.",
+      "exampleRu": "Ведущий произнёс короткую вступительную речь и представил сегодняшних гостей и темы для обсуждения.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    },
+    {
+      "id": "vb_tr_b1_24_059",
+      "lemma": "kapanış sözü",
+      "pos": "tamlama",
+      "uz": "yakunlovchi so‘z, xotima nutqi",
+      "ru": "заключительное слово",
+      "exampleTr": "Programın son dakikalarında her konuğa kapanış sözü olarak dinleyicilere bir mesaj bırakma hakkı tanındı.",
+      "exampleUz": "Dasturning so‘nggi daqiqalarida har bir mehmonga yakunlovchi so‘z sifatida tinglovchilarga tilak bildirish imkoni berildi.",
+      "exampleRu": "В последние минуты передачи каждому гостю дали возможность сказать заключительное слово и обратиться к слушателям.",
+      "topic": "Radio yangiliklari, podkast va ko‘p spikerli suhbatlarni tinglash",
+      "cefrLevel": "B1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_b1_24_1",
+      "front": "Canlı yayın",
+      "ipa": "[can-LI ya-yın]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Jonli efir",
+      "backRu": "Прямой эфир",
+      "example": "Saat sekizdeki canlı yayında iki uzman şehir ulaşımını tartıştı.",
+      "exampleUz": "Soat sakkizdagi jonli efirda ikki mutaxassis shahar transportini muhokama qildi.",
+      "exampleRu": "В прямом эфире в восемь часов два эксперта обсудили городской транспорт."
+    },
+    {
+      "id": "fc_tr_b1_24_2",
+      "front": "Haber bülteni",
+      "ipa": "[ha-BER bül-te-ni]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Yangiliklar dasturi, axborot byulleteni",
+      "backRu": "Выпуск новостей",
+      "example": "Her saat başı yayınlanan haber bülteni günün gelişmelerini beş dakikada özetliyor.",
+      "exampleUz": "Har soat boshida efirga uzatiladigan yangiliklar dasturi kun voqealarini besh daqiqada xulosa qiladi.",
+      "exampleRu": "Выпуск новостей, выходящий каждый час, за пять минут подводит итоги событий дня."
+    },
+    {
+      "id": "fc_tr_b1_24_3",
+      "front": "Başlık",
+      "ipa": "[baş-LIK]",
+      "partOfSpeech": "isim",
+      "backUz": "Sarlavha («boshliq / rahbar» emas!)",
+      "backRu": "Заголовок, тема (не «начальник»!)",
+      "example": "Haberin sadece başlığına bakıp karar vermek yerine yayının tamamını dinlemelisin.",
+      "exampleUz": "Xabarning faqat sarlavhasiga qarab xulosa chiqarish o‘rniga eshittirishni to‘liq tinglashing kerak.",
+      "exampleRu": "Вместо того чтобы судить по одному заголовку новости, нужно прослушать выпуск целиком."
+    },
+    {
+      "id": "fc_tr_b1_24_4",
+      "front": "Söyleşi",
+      "ipa": "[söy-le-Şİ]",
+      "partOfSpeech": "isim",
+      "backUz": "Erkin suhbat, ijodiy muloqot",
+      "backRu": "Беседа, непринуждённое интервью",
+      "example": "Stüdyoda iki yazarla gerçekleştirilen söyleşi dinleyicilerden büyük ilgi gördü.",
+      "exampleUz": "Studiyada ikki yozuvchi bilan o‘tkazilgan erkin suhbat tinglovchilarda katta qiziqish uyg‘otdi.",
+      "exampleRu": "Беседа с двумя писателями в студии вызвала большой интерес у слушателей."
+    },
+    {
+      "id": "fc_tr_b1_24_5",
+      "front": "Tonlama",
+      "ipa": "[ton-la-MA]",
+      "partOfSpeech": "isim",
+      "backUz": "Intonatsiya, ohangdorlik",
+      "backRu": "Интонация",
+      "example": "Konuşmacının son cümledeki tonlaması bu fikre pek sıcak bakmadığını hissettirdi.",
+      "exampleUz": "So‘zlovchining oxirgi gapdagi intonatsiyasi bu fikrga uncha iliq qaramaganini sezdirdi.",
+      "exampleRu": "Интонация спикера в последнем предложении дала понять, что он не слишком поддерживает эту идею."
+    },
+    {
+      "id": "fc_tr_b1_24_6",
+      "front": "Sözü devretmek",
+      "ipa": "[sö-ZÜ dev-ret-mek]",
+      "partOfSpeech": "fiil",
+      "backUz": "So‘z navbatini boshqasiga bermoq",
+      "backRu": "Передавать слово другому",
+      "example": "Verileri paylaştıktan sonra yorum yapması için sözü diğer konuğa devretti.",
+      "exampleUz": "Ma’lumotlarni ulashgandan so‘ng fikr bildirishi uchun so‘zni boshqa mehmonga topshirdi.",
+      "exampleRu": "Поделившись данными, он передал слово другому гостю для комментария."
+    },
+    {
+      "id": "fc_tr_b1_24_7",
+      "front": "Dikkat kesilmek",
+      "ipa": "[dik-KAT ke-sil-mek]",
+      "partOfSpeech": "deyim",
+      "backUz": "Butun diqqatini jamlamoq, diqqat bilan tinglamoq",
+      "backRu": "Превратиться в слух, предельно сосредоточиться",
+      "example": "Spiker sınav tarihlerinin açıklandığını duyurunca sınıftaki herkes dikkat kesildi.",
+      "exampleUz": "Diktor imtihon sanalari e’lon qilinganini aytgach, sinfdagi hamma butun diqqatini jamladi.",
+      "exampleRu": "Когда диктор объявил о публикации дат экзаменов, все в классе превратились в слух."
+    },
+    {
+      "id": "fc_tr_b1_24_8",
+      "front": "Ana fikir",
+      "ipa": "[a-NA fi-kir]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Asosiy g‘oya, bosh fikr",
+      "backRu": "Главная мысль, основная идея",
+      "example": "İlk dinlemede her kelimeyi bilmesen bile konuşmanın ana fikrini yakalamak yeterlidir.",
+      "exampleUz": "Birinchi tinglashda har bir so‘zni bilmasang ham, nutqning asosiy g‘oyasini tutib olish yetarlidir.",
+      "exampleRu": "При первом прослушивании достаточно уловить главную мысль речи, даже если не знаешь каждого слова."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_b1_24_m1",
+      "skillDomain": "listening",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Konuk 1: ...bir de geçen yaz gittiğimiz o küçük sahil kasabasındaki dondurma gerçekten harikaydı, mutlaka denemelisiniz!",
+        "Sunucu: ___"
+      ],
+      "difficulty": "medium",
+      "text": "Jonli radio suhbatida mehmon mavzudan chetlashib ketganda boshlovchining eng muloyim va professional javobini tanlang:",
+      "textRu": "Выберите самую вежливую и профессиональную реплику ведущего, когда гость в прямом эфире отклонился от темы:",
+      "options": [
+        "Yayın akışı çok kötü, hemen mikrofonları kapatıp stüdyodan çıkıyoruz!",
+        "Harika bir öneri, bunu reklam arasında mutlaka konuşalım; şimdi zamanımız daraldığı için konudan sapmadan yeniden asıl konumuza dönelim ve sözü diğer konuğumuza devredelim.",
+        "Dinleyicilerimiz hiç dikkat kesilmediği için parazit sesini biraz daha açalım.",
+        "Başlık bugün ofiste yok, bu yüzden haber bülteni hiç yayınlanmayacak."
+      ],
+      "correctIndex": 1,
+      "explanation": "Professional boshlovchi mehmonni ranjitmasdan «reklam arasında konuşalım» deydi va «konudan sapmadan yeniden asıl konumuza dönelim» hamda «sözü devredelim» iboralari bilan efirni boshqaradi.",
+      "explanationRu": "Профессиональный ведущий тактично переносит личную тему на рекламную паузу и возвращает беседу в русло фразами «konudan sapmadan yeniden asıl konumuza dönelim» и «sözü devredelim».",
+      "explanations": [
+        "Jonli efirda mehmonga qo‘pol munosabatda bo‘lib studiyani tark etish professional emas.",
+        "To‘g‘ri! Muloyim burilish, reklama tanaffusiga ishora va so‘zni keyingi mehmonga topshirish mukammal radio uslubidir.",
+        "Efir xalaqiti («parazit»)ni ataylab ko‘tarish ma’nosiz.",
+        "«Başlık» rahbar emas, sarlavha degani — bu soxta ekvivalent xatosi."
+      ]
+    },
+    {
+      "id": "q_tr_b1_24_m2",
+      "skillDomain": "listening",
+      "questionType": "word_match",
+      "difficulty": "easy",
+      "text": "Radio efiri va faol tinglash iboralarini ularning aniq o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте выражения радиоэфира и активного аудирования с их точными значениями:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "kulak kabartmak",
+          "right": "quloq tutmoq, sinchiklab eshitmoq"
+        },
+        {
+          "id": "p2",
+          "left": "araya girmek",
+          "right": "suhbatga qo‘shilmoq, oraga tushmoq"
+        },
+        {
+          "id": "p3",
+          "left": "yayın akışı",
+          "right": "efir dasturi, ko‘rsatuvlar jadvali"
+        },
+        {
+          "id": "p4",
+          "left": "son dakika haberi",
+          "right": "tezkor yangilik, so‘nggi daqiqa xabari"
+        }
+      ],
+      "explanation": "kulak kabartmak = quloq tutmoq, araya girmek = oraga tushmoq/suhbatga qo‘shilmoq, yayın akışı = efir jadvali, son dakika haberi = tezkor yangilik.",
+      "explanationRu": "kulak kabartmak — внимательно прислушаться, araya girmek — вмешаться в разговор, yayın akışı — сетка вещания, son dakika haberi — экстренная новость."
+    },
+    {
+      "id": "q_tr_b1_24_m3",
+      "skillDomain": "listening",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "«Olay yerinden canlı bağlanan haberci, trafik yoğunluğunun öğleden sonra azalacağını ancak sürücülerin yine de dikkatli olması gerektiğini aktardı» gapining aniq o‘zbekcha tarjimasi qaysi?",
+      "textRu": "Какой перевод предложения «Olay yerinden canlı bağlanan haberci, trafik yoğunluğunun öğleden sonra azalacağını ancak sürücülerin yine de dikkatli olması gerektiğini aktardı» является точным?",
+      "options": [
+        "Voqea joyidan jonli bog‘langan jurnalist yo‘l tirbandligi tushdan keyin kamayishini, ammo haydovchilar baribir ehtiyot bo‘lishi kerakligini yetkazdi",
+        "Studiyada dam olayotgan boshliq yo‘l tirbandligi kechqurun ortishini va metro yopilishini aytdi",
+        "Voqea joyidan qaytgan tinglovchi reklama tanaffusi tushdan keyin boshlanishini yozib oldi",
+        "Jonli efirga obuna bo‘lgan mehmon yo‘l tirbandligi butunlay tugaganini qisqacha e’lon qildi"
+      ],
+      "correctIndex": 0,
+      "explanation": "«olay yerinden canlı bağlanan haberci» = voqea joyidan jonli bog‘langan jurnalist, «azalacağını» = kamayishini, «dikkatli olması gerektiğini aktardı» = ehtiyot bo‘lishi kerakligini yetkazdi.",
+      "explanationRu": "«olay yerinden canlı bağlanan haberci» — журналист в прямом включении с места событий, «azalacağını» — что снизится, «dikkatli olması gerektiğini aktardı» — передал, что нужно быть осторожными.",
+      "explanations": [
+        "To‘g‘ri! Barcha sifatdosh va o‘zlashtirma xabar qismlari («bağlanan», «azalacağını», «gerektiğini aktardı») aniq tarjima qilingan.",
+        "«haberci» boshliq emas, «azalacağını» esa ortishini emas, kamayishini bildiradi.",
+        "Matnda tinglovchi yoki reklama tanaffusi haqida gap yo‘q.",
+        "Tirbandlik butunlay tugagani emas, tushdan keyin kamayishi aytilgan."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_b1_24_reinf",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Ko‘p spikerli podkastni tinglayotganda boshlovchi „Özetle...“ degan zahoti butun diqqatingizni jamlab asosiy xulosani yozib olishingiz kerak» fikrini eng aniq ifodalaydigan ikki turkcha ibora qaysi?",
+    "textRu": "Закрепление: какая пара турецких выражений наиболее точно передаёт совет «Как только в подкасте ведущий произносит „Özetle...“, нужно предельно сосредоточиться и записать главный вывод»?",
+    "options": [
+      "konudan sapmak · ara vermek",
+      "dikkat kesilmek · not almak",
+      "reklam arası · parazit yapmak",
+      "sözü uzatmak · arka plan sesi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Butun diqqatini jamlamoq — «dikkat kesilmek», yozib olmoq/qayd qilmoq esa — «not almak»dir.",
+    "explanationRu": "Предельно сосредоточиться — «dikkat kesilmek», делать заметки/записывать — «not almak».",
+    "explanations": [
+      "«konudan sapmak» — mavzudan chetlashmoq, «ara vermek» — tanaffus qilmoq.",
+      "To‘g‘ri! «dikkat kesilmek» va «not almak» faol tinglashning asosiy ikki harakatidir.",
+      "«reklam arası» va «parazit» efir hodisalari, tinglovchi harakati emas.",
+      "«sözü uzatmak» — gapni cho‘zmoq, «arka plan sesi» — fon shovqinidir."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "başlık",
+      "turkishMeaningUz": "sarlavha, epizod nomi, mavzu",
+      "turkishMeaningRu": "заголовок, название выпуска",
+      "uzbekLookalike": "boshliq",
+      "uzbekMeaning": "rahbar, mudir, boshliq (TR: müdür / yönetici / şef)",
+      "exampleTr": "Podcast dinlemeden önce bölüm başlığına ve kısa özetine mutlaka göz atarım."
+    },
+    {
+      "turkish": "dinlenmek",
+      "turkishMeaningUz": "dam olmoq, hordiq chiqarmoq",
+      "turkishMeaningRu": "отдыхать, переводить дух",
+      "uzbekLookalike": "tinglamoq (TR: dinlemek)",
+      "uzbekMeaning": "quloq solmoq, eshitmoq (TR: dinlemek — bitta «n» harfisiz!)",
+      "exampleTr": "Yorucu bir iş gününün ardından koltukta biraz dinlenirken sakin bir radyo yayını dinliyorum."
+    }
+  ],
+  "coversAuditGaps": [
+    "Multi-speaker Turkish radio news, podcast, and studio discussion listening comprehension (4 distinct prosodic voices, turn-taking markers, and live broadcast transitions)",
+    "News-reporting indirect speech syntax (-dığını/-acağını bildirdi/duyurdu/aktardı) and active listening methodology (ana fikir vs ayrıntı, not almak, tonlama/vurgu)",
+    "Media-context Uzbek-Turkish traps and near-homophones (başlık vs yönetici/boshliq, dinlemek vs dinlenmek)"
+  ],
+  "culturalNoteUz": "Turkiyada radio madaniyati hali ham juda jonli: TRT Radyo 1, TRT Haber Radyo hamda mustaqil madaniyat-ilm-fan podkastlari Istanbul va Anqara tirbandliklarida millionlab haydovchi va yo‘lovchilarning kundalik hamrohidir. Efirda boshlovchi muxbirga «Eline sağlık» yoki «Teşekkürler, kolay gelsin» deyishi samimiy kasbiy odob belgisidir.",
+  "culturalNoteRu": "В Турции радиокультура остаётся очень живой: TRT Radyo 1, новостные радиостанции и независимые культурно-научные подкасты ежедневно сопровождают миллионы водителей и пассажиров в пробках Стамбула и Анкары. В эфире ведущие нередко благодарят корреспондентов тёплыми фразами «Eline sağlık» или «Kolay gelsin».",
+  "reviewStatus": "published"
+}
