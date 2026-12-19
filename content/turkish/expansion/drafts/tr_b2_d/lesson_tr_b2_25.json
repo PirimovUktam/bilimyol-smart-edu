@@ -1,0 +1,1392 @@
+{
+  "id": "lesson_tr_b2_25",
+  "skillId": "skill_tr_reading",
+  "skillDomain": "reading",
+  "cefrLevel": "B2",
+  "estimatedMinutes": 28,
+  "episodeTitle": "25-qism · Tadqiqot markazida: statistik jadvallar va ilmiy xulosalarni o‘qish",
+  "title": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+  "titleRu": "Чтение аналитических текстов, основанных на статистических таблицах и выводах исследований",
+  "summary": "Statistik jadval (çapraz tablo, satır, sütun, dipnot) va tadqiqot hisobotlarini tanqidiy o‘qish, tanlanma va metodologiya atamalari (örneklem, evren, nitel/nicel araştırma, karma yöntem, boylamsal/kesitsel çalışma, kontrol/deney grubu), o‘lchov ko‘rsatkichlari (ortalama, medyan, standart sapma, güven aralığı, istatistiksel anlamlılık, doğru/ters orantı), korelasyon va nedensellik farqi hamda xatolik manbalarini (seçim yanlılığı, ölçüm hatası, eksik veri, aykırı değer, sınırlılık) aniqlash.",
+  "summaryRu": "Критическое чтение статистических таблиц (çapraz tablo, satır, sütun, dipnot) и исследовательских отчётов, терминология выборки и методологии (örneklem, evren, nitel/nicel araştırma, karma yöntem, boylamsal/kesitsel çalışma, kontrol/deney grubu), статистические показатели (ortalama, medyan, standart sapma, güven aralığı, istatistiksel anlamlılık, doğru/ters orantı), разграничение корреляции и причинности, а также выявление источников смещения (seçim yanlılığı, ölçüm hatası, eksik veri, aykırı değer, sınırlılık).",
+  "canDoUz": "Statistik jadvallar, metodologiya bo‘limi va satr osti izohlariga (dipnot) tayangan B2 darajasidagi tahliliy matnlarni tanqidiy o‘qiy olaman, korelasyon bilan nedensellik hamda ortalama bilan medyan farqini ajratib, tanlanma cheklovlari va og‘ishmalarni asosli baholay olaman.",
+  "canDoRu": "Могу критически читать аналитические тексты уровня B2 со статистическими таблицами, методологией и сносками, различать корреляцию и причинность, среднее и медиану, а также аргументированно оценивать ограничения выборки и смещения в данных.",
+  "sceneVisualId": "scene_finance_economy",
+  "sceneVisualAltUz": "Iqtisodiy tadqiqot markazida direktor, katta statistik va iqtisodiy jurnalist ekrandagi kesishma jadval va uy xo‘jaliklari jamg‘arma hisobotini tahlil qilmoqda.",
+  "sceneVisualAltRu": "В центре экономических исследований директор, старший статистик и экономический журналист анализируют на экране перекрёстную таблицу и отчёт о сбережениях домохозяйств.",
+  "hookUz": "Yangiliklarda «so‘rovnomada 70 foiz ishtirokchi tasdiqladi» degan sarlavhani ko‘rganingizda darhol ishonasizmi? Yoki avval «örneklem büyüklüğü» qancha, «seçim yanlılığı» bormi, «ortalama» ni «aykırı değer» lar buzib yubormaganmi va bu shunchaki «korelasyon» mi yoki haqiqiy «nedensellik» mi deb tekshirasizmi? Bugun tadqiqot markazida Selin, Hakan va Ebru bilan statistik jadvallar hamda ilmiy hisobotlarni B2 darajasida tanqidiy o‘qishni o‘rganamiz!",
+  "hookRu": "Когда в новостях пишут «70% опрошенных подтвердили», верите ли вы заголовку сразу — или сперва проверяете объём выборки (örneklem büyüklüğü), ошибку отбора (seçim yanlılığı), влияние выбросов (aykırı değer) на среднее (ortalama) и отличие корреляции от причинности? Сегодня в исследовательском центре с Селин, Хаканом и Эбру научимся критически читать статистические таблицы и научные отчёты на уровне B2!",
+  "dialogueAudioId": "audio_tr_b2_25",
+  "dialogueLines": [
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Günaydın, arkadaşlar; üç yıldır sürdürdüğümüz Hane Halkı Tasarruf ve Dijital Harcama Raporu'nu yarın kamuoyuyla paylaşmadan önce son kez tahlil etmek için toplandık. Hakan, saha araştırmasından gelen tüm ham verileri bağımsız denetçilere doğrulattırdık; veri tabanı artık son hâlini aldı mı?",
+      "uz": "Xayrli tong, do‘stlar; uch yildan beri olib borayotganimiz Uy xo‘jaliklari jamg‘armasi va raqamli xarajatlar hisobotini ertaga jamoatchilikka taqdim etishdan avval so‘nggi bor tahlil qilish uchun yig‘ildik. Hakan, dala tadqiqotidan kelgan barcha xom ma’lumotlarni mustaqil auditorlarga tasdiqlattirdik; ma’lumotlar bazasi endi yakuniy holatga keldimi?",
+      "ru": "Доброе утро, коллеги; мы собрались, чтобы в последний раз разобрать наш трёхлетний Отчёт о сбережениях и цифровых расходах домохозяйств перед завтрашней публикацией. Хакан, мы поручили независимым аудиторам перепроверить все сырые данные полевого исследования — база данных уже приняла окончательный вид?"
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Evet, Selin Hanım; on sekiz ilden dört bin sekiz yüz haneyi kapsayan örneklem büyüklüğümüz ulusal evren üzerinde yüksek bir temsil gücü sunuyor. Eksik veri içeren yüz on iki anketi kurallara uygun biçimde ayıkladık, açık uçlu yanıtları da iki ayrı ekibe kodlattırdık ve çapraz tabloları uzmanlara yeniden incelettirdik.",
+      "uz": "Ha, Selin xonim; o‘n sakkiz viloyatdan to‘rt ming sakkiz yuzta uy xo‘jaligini qamrab olgan tanlanma hajmimiz milliy bosh to‘plam bo‘yicha yuqori reprezentativlik bermoqda. Yetishmayotgan ma’lumotga ega yuz o‘n ikkita so‘rovnomani qoidalarga muvofiq ajratib tashladik, ochiq javoblarni esa ikki alohida guruhga kodlattirdik va kesishma jadvallarni mutaxassislarga qayta tekshirtirdik.",
+      "ru": "Да, Селин-ханым; объём выборки в четыре тысячи восемьсот домохозяйств из восемнадцати провинций обеспечивает высокую репрезентативность для национальной генеральной совокупности. Мы корректно исключили сто двенадцать анкет с пропущенными данными, отдали открытые ответы на кодирование двум отдельным командам и заново проверили перекрёстные таблицы у экспертов."
+    },
+    {
+      "speaker": "Ebru",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Ekonomi basını açısından çok güçlü bir metodoloji olmuş; özellikle yalnızca anlık bir kesitsel çalışma yerine aynı haneleri üç yıl izleyen boylamsal çalışma kurmanız ve nicel araştırma ile nitel araştırmayı karma yöntem altında birleştirmeniz literatür taramasıyla tam olarak örtüşüyor.",
+      "uz": "Iqtisodiy matbuot nuqtayi nazaridan juda kuchli metodologiya bo‘libdi; ayniqsa bir lahzalik kesim tadqiqoti o‘rniga xuddi o‘sha oilalarni uch yil kuzatuvchi longityud tadqiqot tuzganingiz hamda miqdoriy va sifat tadqiqotini aralash usul ostida birlashtirganingiz ilmiy adabiyotlar sharhi bilan to‘liq mos kelmoqda.",
+      "ru": "С точки зрения деловой прессы это очень сильная методология; особенно то, что вместо одномоментного поперечного среза вы выстроили лонгитюдное исследование тех же семей за три года и объединили количественный и качественный подходы в смешанный метод — это полностью согласуется с обзором литературы."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Teşekkürler, Ebru; ne var ki basın bülteninde özellikle bir noktayı çok dikkatli irdelemek gerekiyor. Çapraz tablonun üçüncü sütununa bakıldığında hanelerin ortalama tasarruf oranı yüzde on dört virgül sekiz görünüyor; oysaki aynı dağılımın medyan değeri yalnızca yüzde dokuz virgül ikide kalıyor.",
+      "uz": "Rahmat, Ebru; biroq press-relizda ayniqsa bir jihatni juda sinchiklab ko‘rib chiqish kerak. Kesishma jadvalning uchinchi ustuniga qaralganda uy xo‘jaliklarining o‘rtacha jamg‘arma darajasi o‘n to‘rt butun sakkiz foiz ko‘rinmoqda; vaholanki, xuddi o‘sha taqsimotning mediana qiymati atigi to‘qqiz butun ikki foizda qolmoqda.",
+      "ru": "Спасибо, Эбру; однако в пресс-релизе нужно особенно внимательно разобрать один момент. Если посмотреть на третий столбец перекрёстной таблицы, средний уровень сбережений домохозяйств составляет четырнадцать целых восемь десятых процента, тогда как медиана того же распределения — всего девять целых две десятых процента."
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Aradaki beş virgül altı puanlık bu sapma tamamen en üst yüzdelik dilimdeki aykırı değerlerden kaynaklanıyor. Üst gelir grubundaki küçük bir azınlık ortalamayı yukarı çekiyor ve standart sapmayı altı virgül dört puana çıkarıyor. Dipnotlar okunmadan ve medyan dikkate alınmadan tablo yorumlandığı takdirde toplumun gerçek tasarruf gücü olduğundan yüksek sanılır.",
+      "uz": "Oradagi besh butun olti punktlik bu og‘ish butunlay eng yuqori foizli ulushdagi anomal qiymatlardan kelib chiqmoqda. Yuqori daromadli guruhdagi kichik qatlam o‘rtacha qiymatni yuqoriga tortmoqda va standart og‘ishni olti butun to‘rt punktga chiqarmoqda. Satr osti izohlari o‘qilmasdan va mediana hisobga olinmasdan jadval sharhlangan taqdirda jamiyatning haqiqiy jamg‘arma quvvati aslidan yuqori deb o‘ylanadi.",
+      "ru": "Это отклонение в пять целых шесть десятых пункта целиком вызвано выбросами в верхнем процентиле. Небольшая группа с очень высокими доходами тянет среднее вверх и доводит стандартное отклонение до шести целых четырёх десятых пункта. Если трактовать таблицу без чтения сносок и учёта медианы, реальная сберегательная способность населения покажется завышенной."
+    },
+    {
+      "speaker": "Ebru",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Çok haklısınız; okurlar genellikle yalnızca satır sonundaki ortalamaya odaklanıyor. Peki bütçe uygulaması kullanımı ile düzenli birikim arasındaki o yüksek korelasyon katsayısını doğrudan bir neden-sonuç bağı gibi yazabilir miyiz?",
+      "uz": "Juda haqsiz; o‘quvchilar ko‘pincha faqat qator oxiridagi o‘rtacha qiymatga e’tibor qaratishadi. Xo‘sh, byudjet ilovasidan foydalanish bilan muntazam jamg‘arma o‘rtasidagi o‘sha yuqori korrelyatsiya koeffitsiyentini bevosita sabab-oqibat bog‘lanishi sifatida yoza olamizmi?",
+      "ru": "Вы совершенно правы; читатели обычно смотрят только на среднее в конце строки. А можем ли мы подать этот высокий коэффициент корреляции между использованием бюджетных приложений и регулярными накоплениями как прямую причинно-следственную связь?"
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Kesinlikle hayır, Ebru; korelasyon ile nedensellik hiçbir zaman birbirine karıştırılmamalıdır. Uygulamayı indiren haneler zaten baştan finansal disiplini yüksek bireyler olabilir. Veriye dayanılmadan kesin nedensellik iddia edilirse çalışmanın bilimsel geçerliliği ve tekrarlanabilirliği ağır yara alır.",
+      "uz": "Aslo yo‘q, Ebru; korrelyatsiya bilan sababiyat hech qachon bir-biri bilan chalkashtirilmasligi kerak. Ilovani yuklab olgan oilalar shundoq ham avvalboshdan moliyaviy intizomi yuqori shaxslar bo‘lishi mumkin. Dalilga tayanilmasdan qat’iy sababiyat da’vo qilinsa, tadqiqotning ilmiy validligi va qayta takrorlanuvchanligi jiddiy zarar ko‘radi.",
+      "ru": "Ни в коем случае, Эбру; корреляцию и причинность никогда нельзя путать. Семьи, скачавшие приложение, изначально могли обладать более высокой финансовой дисциплиной. Если заявлять о строгой причинности без опоры на данные, научная валидность и воспроизводимость работы серьёзно пострадают."
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Buna karşılık nedenselliği sınamak için ayrı bir deney grubu ve kontrol grubu oluşturduk. Rastgele seçilen altı yüz haneye altı ay boyunca düzenli bütçe danışmanlığı verilirken kontrol grubunda mevcut alışkanlıklar korundu. Bağımsız değişken olan bu danışmanlık programı, bağımlı değişken sayılan aylık birikim oranında yüzde doksan beş güven aralığında dört virgül altı puanlık istatistiksel anlamlılık düzeyinde net bir fark üretti.",
+      "uz": "Bunga javoban sababiyatni sinash uchun alohida tajriba guruhi va nazorat guruhi tuzdik. Tasodifiy tanlangan olti yuzta oilaga olti oy davomida muntazam budjet maslahati berilgan bir paytda nazorat guruhida mavjud odatlar saqlab qolindi. Mustaqil o‘zgaruvchi bo‘lgan ushbu maslahat dasturi bog‘liq o‘zgaruvchi sanaluvchi oylik jamg‘arma ulushida to‘qson besh foiz ishonch oralig‘ida to‘rt butun olti punktlik statistik ahamiyatga ega sezilarli farq berdi.",
+      "ru": "Зато для проверки причинности мы сформировали отдельные экспериментальную и контрольную группы. Шестистам случайно отобранным семьям шесть месяцев оказывали регулярное бюджетное консультирование, тогда как в контрольной группе привычки не менялись. Независимая переменная — эта программа — дала статистически значимое различие в четыре целых шесть десятых пункта по зависимой переменной (доле сбережений) при девяносто пятипроцентном доверительном интервале."
+    },
+    {
+      "speaker": "Ebru",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "İşte bu haberin asıl omurgasını oluşturur! Ayrıca finansal okuryazarlık endeksi ile düzenli tasarruf arasında güçlü bir doğru orantı, plansız küçük dijital abonelikler ile acil durum fonu arasında ise belirgin bir ters orantı gördüm. Bu bulgular araştırma sorumuzun merkezine oturuyor.",
+      "uz": "Ana shu maqolaning asosiy tayanch ustuni bo‘ladi! Qolaversa, moliyaviy savodxonlik indeksi bilan muntazam jamg‘arma o‘rtasida kuchli to‘g‘ri proporsionallik, rejasiz mayda raqamli obunalar bilan favqulodda zaxira fondi o‘rtasida esa yaqqol teskari proporsionallik ko‘rdim. Bu xulosalar tadqiqot savolimizning markaziga tushmoqda.",
+      "ru": "Вот это и составит главный стержень статьи! К тому же я заметила сильную прямую пропорциональность между индексом финансовой грамотности и регулярными накоплениями и явную обратную пропорциональность между стихийными мелкими цифровыми подписками и резервным фондом. Эти находки попадают прямо в центр нашего исследовательского вопроса."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Her ne kadar sonuçlarımız güçlü olsa da metodoloji bölümündeki sınırlılık başlığını şeffaf biçimde öne çıkarmak zorundayız. Özellikle ilk aşamada yalnızca çevrim içi yürütülen pilot ankette yaşlı nüfus yeterince temsil edilmediği için seçim yanlılığı riski doğmuştu.",
+      "uz": "Natijalarimiz kuchli bo‘lsa-da, metodologiya bo‘limidagi cheklovlar sarlavhasini shaffof tarzda ko‘rsatishimiz shart. Ayniqsa dastlabki bosqichda faqat onlayn o‘tkazilgan sinov so‘rovnomasida keksa aholi yetarlicha qamrab olinmagani uchun tanlashdagi noxolislik xavfi yuzaga kelgan edi.",
+      "ru": "Хотя наши результаты убедительны, мы обязаны прозрачно вынести на первый план раздел об ограничениях в методологии. В частности, на пилотном этапе, проведённом только онлайн, пожилое население было представлено недостаточно, что создало риск ошибки отбора."
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Doğru; o yanlılığı gidermek amacıyla yüz yüze görüşmelerle örneklemi yeniden sınıflandırmak ve standart bir ölçek üzerinden ölçüm hatasını yüzde birin altına çekmek zorunda kaldık. Yine de kırsal kesimdeki nakit harcamaların kendi beyanına dayanması hâlâ küçük bir sınırlılık olarak dipnotta belirtiliyor.",
+      "uz": "To‘g‘ri; o‘sha og‘ishmani bartaraf etish maqsadida yuzma-yuz suhbatlar orqali tanlanmani qayta tasniflash va yagona shkala asosida o‘lchash xatoligini bir foizdan pastga tushirishga majbur bo‘ldik. Shunday bo‘lsa-da, qishloq hududlaridagi naqd xarajatlar shaxsiy ma’lumotga tayanishi hamon kichik cheklov sifatida satr osti izohida ko‘rsatilgan.",
+      "ru": "Верно; чтобы устранить это смещение, пришлось переклассифицировать выборку с помощью очных интервью и по единой шкале снизить погрешность измерения ниже одного процента. Тем не менее опора на самоотчёт по наличным расходам в сельской местности всё ещё указана в сноске как небольшое ограничение."
+    },
+    {
+      "speaker": "Ebru",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Sınırlılıkları saklamak yerine açıkça yazmak raporun inandırıcılığını artırır zira bilinçli okur artık yalnızca parlak yüzdelere değil, verinin nasıl toplandığına da bakıyor. Yarınki analiz yazısında çapraz tabloyu ve dipnotları adım adım açıklayacağım.",
+      "uz": "Cheklovlarni yashirish o‘rniga ochiq yozish hisobotning ishonarliligini oshiradi, zero ongli o‘quvchi endi faqat yaltiroq foizlarga emas, ma’lumot qanday yig‘ilganiga ham qaraydi. Ertangi tahliliy maqolada kesishma jadval va satr osti izohlarini bosqichma-bosqich tushuntiraman.",
+      "ru": "Открытое указание ограничений вместо их сокрытия лишь усиливает доверие к отчёту, ведь вдумчивый читатель смотрит уже не только на эффектные проценты, но и на то, как собирались данные. В завтрашней аналитической статье я пошагово разберу перекрёстную таблицу и сноски."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_b2_25_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Tadqiqot markazidagi yig‘ilishga ko‘ra o‘rtacha jamg‘arma (14,8%) bilan mediana (9,2%) o‘rtasidagi tafovut nimadan kelib chiqqan va sababiyatni («nedensellik») isbotlash uchun nima qilingan?",
+    "textRu": "Согласно совещанию в исследовательском центре, чем вызван разрыв между средним (14,8%) и медианой (9,2%) и как была проверена причинность («nedensellik»)?",
+    "options": [
+      "Tafovut eng yuqori foizli ulushdagi anomal qiymatlardan («aykırı değer») kelib chiqqan; sababiyatni tekshirish uchun esa 600 oiladan iborat tajriba va nazorat guruhlari tuzilib, 95% ishonch oralig‘ida 4,6 punktlik statistik ahamiyatli farq olingan",
+      "Tafovut onlayn so‘rovnomada 112 ta oilaning daromadi yashirilganidan kelib chiqqan; sababiyat esa faqat budjet ilovasi bilan yuqori korrelyatsiya orqali tasdiqlangan",
+      "Mediana ko‘rsatkichi (14,8%) o‘rtachadan (9,2%) yuqori chiqqan, chunki qishloq joylarda barcha xarajatlar raqamli tizimda avtomatik qayd etilgan",
+      "Tadqiqot faqat bir kunlik kesim («kesitsel çalışma») asosida o‘tkazilgani uchun tajriba va nazorat guruhlari umuman tashkil etilmagan"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hakan 5,6 punktlik og‘ish eng yuqori foizli ulushdagi «aykırı değer» lar tufayli ekanini tushuntiradi; Selin korrelyatsiya bilan «nedensellik»ni aralashtirmaslikni aytadi; Hakan esa 600 oilada 6 oylik «deney grubu / kontrol grubu» tajribasi 95% «güven aralığı» da 4,6 punktlik «istatistiksel anlamlılık» darajasidagi farq berganini tasdiqlaydi.",
+    "explanationRu": "Хакан объясняет разрыв в 5,6 пункта выбросами («aykırı değer») в верхнем процентиле; для проверки причинности созданы экспериментальная и контрольная группы (600 семей), давшие статистически значимое различие в 4,6 пункта при доверительном интервале 95%.",
+    "explanations": [
+      "To‘g‘ri! Anomal qiymatlar tufayli «ortalama» yuqoriga tortilgan; «nedensellik» esa «deney grubu» va «kontrol grubu» orqali 95% ishonch oralig‘ida (+4,6 punkt) sinovdan o‘tkazilgan.",
+      "Selin aynan korrelyatsiya tekshiruvisiz sababiyatni isbotlamasligini qat’iy rad etgan; 112 ta «eksik veri»li anketa esa tahlildan chiqarilgan.",
+      "Aksincha, o‘rtacha 14,8%, mediana esa 9,2%; qishloq joylardagi naqd xarajatlar esa shaxsiy bayonga tayanishi «sınırlılık» deb qayd etilgan.",
+      "Tadqiqot 3 yillik «boylamsal çalışma» bo‘lib, alohida 600 oilalik tajriba va nazorat guruhlari tuzilgan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Tadqiqot arxitekturasi · B2",
+      "badgeRu": "Архитектура исследования · B2",
+      "title": "Statistik hisobotni o‘qishda avval nimani tekshirasiz?",
+      "titleRu": "Что проверять в первую очередь при чтении статистического отчёта?",
+      "turkishText": "evren · örneklem · örneklem büyüklüğü · temsil gücü  |  nicel araştırma · nitel araştırma · karma yöntem  |  boylamsal çalışma · kesitsel çalışma",
+      "pronunciation": "[ör-nek-LEM · tem-SİL gü-cü · boy-lam-SAL ça-lış-ma · ke-sit-SEL ça-lış-ma]",
+      "uzExplanation": "Tahliliy matnning birinchi xatboshisidayoq tadqiqot ko‘lamini baholang: «evren» — o‘rganilayotgan butun aholi/bosh to‘plam, «örneklem» — undan tanlab olingan guruh. «örneklem büyüklüğü» yetarli va «temsil gücü» yuqori bo‘lmasa, natijani butun jamiyatga tatbiq etib bo‘lmaydi. «nicel araştırma» (raqamli/statistik), «nitel araştırma» (intervyu/kuzatuv), ikkalasi birga esa «karma yöntem»; uzoq yillik kuzatuv «boylamsal çalışma», bir paytdagi kesim esa «kesitsel çalışma» dir.",
+      "ruExplanation": "С первого абзаца оценивайте масштаб исследования: «evren» — генеральная совокупность, «örneklem» — выборка, «temsil gücü» — репрезентативность. «nicel araştırma» — количественное, «nitel araştırma» — качественное, их синтез — «karma yöntem»; многолетнее наблюдение — «boylamsal çalışma», одномоментный срез — «kesitsel çalışma»."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Tahliliy sintaksis · B2",
+      "badgeRu": "Аналитический синтаксис · B2",
+      "title": "Shaxssiz majhul, ikki karra orttirma va shartli cheklovlar",
+      "titleRu": "Безличный пассив, двойной каузатив и условные ограничители",
+      "turkishText": "Çapraz tabloya bakıldığında ... görülmektedir.  |  Veriye dayanılmadan kesin sonuca varılamaz.  |  Ham verileri uzmanlara doğrulattırdık.  |  Aykırı değerler ayıklandığı takdirde ...",
+      "pronunciation": "«-dığında görülür · -madan varılamaz · -t-tır- (ikki karra orttirma) · -dığı takdirde»",
+      "uzExplanation": "Ilmiy-iqtisodiy matnlarda shaxs ko‘rsatilmaydigan shaxssiz majhul («bakıldığında görülmektedir», «veriye dayanılmadan varılamaz») xolislik ohangini beradi. Tadqiqot boshqaruvida esa uchinchi tomon orqali tekshirtirish ikki karra orttirma («ham verileri denetçilere doğrulattırmak», «yanıtları uzmanlara kodlattırmak», «tabloları incelettirmek») bilan ifodalanadi. «ne var ki», «oysaki», «buna karşılık» va «-dığı takdirde» qarama-qarshi ma’lumotlarni bog‘laydi.",
+      "ruExplanation": "В научных и экономических обзорах безличный пассив («bakıldığında görülmektedir», «veriye dayanılmadan varılamaz») создаёт объективный тон. Привлечение внешних экспертов передаётся двойным каузативом («doğrulattırmak», «kodlattırmak», «incelettirmek»), а контрасты и условия — связками «ne var ki», «oysaki», «buna karşılık» и «-dığı takdirde»."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Jadval va o‘lchov lug‘ati · B2",
+      "badgeRu": "Словарь таблиц и измерений · B2",
+      "title": "Jadval tuzilmasi va markaziy ko‘rsatkichlar: ortalama ≠ medyan",
+      "titleRu": "Структура таблицы и меры центральной тенденции: ortalama ≠ medyan",
+      "turkishText": "çapraz tablo · satır · sütun · dipnot  |  ortalama · medyan · standart sapma · dağılım · yüzdelik dilim · güven aralığı · istatistiksel anlamlılık · katsayı · endeks · ölçek",
+      "pronunciation": "[çap-RAZ tab-lo · dip-NOT · med-YAN · stan-DART sap-ma · gü-VEN a-ra-lı-ı]",
+      "uzExplanation": "«çapraz tablo» da «satır» (gorizontal qator) va «sütun» (vertikal ustun) kesishadi; metodologik izohlar esa «dipnot» da yashiringan bo‘ladi. «ortalama» — arifmetik o‘rtacha, «medyan» esa tartiblangan qatorning o‘rtasidagi qiymatdir: o‘ta boy yoki o‘ta katta «aykırı değer» lar «ortalama» ni buzadi, lekin «medyan» ga ta’sir qilmaydi! «standart sapma» tarqoqlikni, «güven aralığı» va «istatistiksel anlamlılık» esa farqning tasodifiy emasligini ko‘rsatadi.",
+      "ruExplanation": "В перекрёстной таблице («çapraz tablo») пересекаются строки («satır») и столбцы («sütun»), а оговорки прячутся в сносках («dipnot»). «ortalama» чувствительно к выбросам («aykırı değer»), тогда как «medyan» отражает типичное значение распределения; «standart sapma» показывает разброс, а «güven aralığı» и «istatistiksel anlamlılık» подтверждают неслучайность вывода."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Tanqidiy tahlil · Sababiyat va xatoliklar",
+      "badgeRu": "Критический анализ · Причинность и ошибки",
+      "title": "Korelasyon ≠ Nedensellik va ma’lumotdagi 5 ta yashirin tuzoq",
+      "titleRu": "Korelasyon ≠ Nedensellik и 5 скрытых ловушек в данных",
+      "turkishText": "bağımsız değişken · bağımlı değişken · deney grubu · kontrol grubu  |  doğru orantı · ters orantı  |  yanlılık · seçim yanlılığı · ölçüm hatası · eksik veri · aykırı değer · sınırlılık",
+      "pronunciation": "[ko-re-las-YON · ne-den-sel-LİK · se-ÇİM yan-lı-lı-ı · ay-kı-RI de-yer]",
+      "uzExplanation": "Ikki ko‘rsatkichning birga oshishi («doğru orantı») yoki teskari harakatlanishi («ters orantı») faqat «korelasyon» dir; haqiqiy «nedensellik» ni isbotlash uchun «bağımsız değişken» ta’siri «deney grubu» va «kontrol grubu» da tekshiriladi. Tanqidiy o‘quvchi har doim «seçim yanlılığı» (masalan, faqat internet foydalanuvchilarini so‘rash), «ölçüm hatası», «eksik veri», «aykırı değer» hamda muallif tan olgan «sınırlılık» larni tekshiradi.",
+      "ruExplanation": "Совместный рост («doğru orantı») или обратная связь («ters orantı») говорят лишь о корреляции («korelasyon»); причинность («nedensellik») проверяют через независимую и зависимую переменные («bağımsız/bağımlı değişken») в экспериментальной и контрольной группах. Критический читатель всегда ищет «seçim yanlılığı», «ölçüm hatası», «eksik veri», «aykırı değer» и «sınırlılık»."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Ilmiy boshqaruv",
+      "badgeRu": "Узбекский ↔ Турецкий · Научное управление",
+      "title": "«veriye dayanmak» (-a), «bulgularla örtüşmek» (-la) va «irdelemek» (-ı)",
+      "titleRu": "Управление «veriye dayanmak» (-a), «bulgularla örtüşmek» (-la) и «irdelemek» (-ı)",
+      "turkishText": "ham veriye dayanmak (-a)  |  literatür taramasıyla örtüşmek (-la)  |  çapraz tabloyu tahlil etmek / irdelemek (-ı)  |  anlamlı fark üretmek",
+      "pronunciation": "«veriye» (-a) · «taramasıyla» (-la) · «tabloyu» (-ı)!",
+      "uzExplanation": "O‘zbek tilidagi «ma’lumotlarga tayanmoq» turk tilida ham jo‘nalish kelishigi bilan «veriye dayanmak» bo‘ladi (lekin ba’zilar «*veriyi dayanmak» deb xato qiladi). «Adabiyot sharhi bilan mos kelmoq» — «literatür taramasıyla örtüşmek» (-la, ❌ «-a örtüşmek» emas!). Shuningdek, chuqur tahlil uchun «tahlil etmek» va «irdelemek» to‘g‘ridan-to‘g‘ri tushum kelishigi (-ı) ni boshqaradi.",
+      "ruExplanation": "В турецком научном стиле строго закреплено управление: «veriye dayanmak» (+ дат. п. -a), «literatür taramasıyla örtüşmek» (+ послелог ile/-la, а не -a!), «çapraz tabloyu tahlil etmek / irdelemek» (+ вин. п. -ı). Соблюдение этих падежей избавляет текст от калек.",
+      "wrongUzbekTransfer": "Bu rapor ham veriyi dayanıyor ve önceki literatüre örtüşüyor. (❌)",
+      "naturalTurkish": "Bu rapor doğrulanmış ham veriye dayanıyor ve önceki literatür taramasıyla örtüşüyor."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Tadqiqot va statistika!",
+      "badgeRu": "Ложные друзья · Исследования и статистика!",
+      "title": "tablo ≠ elektron ekran!  anket ≠ kadrlar varaqasi!  bulgu ≠ belgi!",
+      "titleRu": "tablo — таблица/картина, anket — опросник, bulgu — научный вывод (НЕ симптом/знак)!",
+      "turkishText": "çapraz tablo  |  saha anketi  |  araştırma bulgusu  |  elektronik pano  |  kişisel bilgi formu  |  belirti",
+      "pronunciation": "[tab-LO = jadval / kartina · an-KET = so‘rovnoma · bul-GU = topilgan dalil]",
+      "uzExplanation": "1) O‘zbek tilida «tablo» deganda ko‘pincha aeroport yoki stadiondagi elektron ekran («elektronik pano») tushuniladi; turkcha tahliliy matnda esa «tablo» — qator va ustunlardan iborat statistik jadval («çapraz tablo») yoki umumiy manzaradir! 2) O‘zbekcha «anketa» ko‘pincha kadrlar bo‘limidagi shaxsiy varaqani («kişisel bilgi formu») anglatsa, turkcha «anket» — sotsiologik va statistik so‘rovnomadir. 3) «bulgu» («bulmak» — topmoq fe’lidan) o‘zbekcha «belgi» («belirti/işaret») emas, balki tadqiqotda aniqlangan ilmiy dalil va xulosadir!",
+      "ruExplanation": "1) В узбекском «tablo» чаще обозначает электронное табло, а в турецкой аналитике «tablo» — статистическая таблица («çapraz tablo») или общая картина. 2) Тур. «anket» — социологический/статистический опросник, а не кадровая анкета сотрудника («kişisel bilgi formu»). 3) «bulgu» (от «bulmak» — находить) означает научный вывод/факт, а не «знак/признак» («belgi» → тур. «belirti/işaret»).",
+      "wrongUzbekTransfer": "İstasyondaki elektronik tabloda bir iş anketi doldurup hastalığın bulgusunu çizdik. (❌)",
+      "naturalTurkish": "Saha anketinden elde edilen verileri çapraz tabloda sınıflandırıp temel araştırma bulgularını irdeledik."
+    }
+  ],
+  "grammarLab": {
+    "title": "Ikki karra orttirma + majhul nominalizatsiya zanjiri: doğrula → doğrulat → doğrulattır → doğrulattırıl → doğrulattırılması",
+    "titleRu": "Цепочка двойного каузатива и пассивной номинализации: doğrula → doğrulat → doğrulattır → doğrulattırıl → doğrulattırılması",
+    "root": "doğrula",
+    "rootMeaningUz": "tasdiqlamoq, to‘g‘riligini tekshirib isbotlamoq",
+    "rootMeaningRu": "подтверждать, верифицировать",
+    "harmonyType": "2-way + 4-way + benzeşme",
+    "chain": [
+      {
+        "suffix": "-t",
+        "surfaceForm": "doğrulat",
+        "triggerVowel": "a (unli bilan tugagan ko‘p bo‘g‘inli asos) → -t",
+        "ruleNoteUz": "Unli bilan tugagan ko‘p bo‘g‘inli fe’lga 1-bosqich orttirma «-t» qo‘shilib «tasdiqlatmoq» ma’nosini beradi.",
+        "ruleNoteRu": "К многосложной основе на гласный добавляется каузатив «-t» — «дать на подтверждение».",
+        "meaningUz": "tasdiqlatmoq (kimgadir)",
+        "meaningRu": "поручать подтвердить"
+      },
+      {
+        "suffix": "-tır",
+        "surfaceForm": "doğrulattır",
+        "triggerVowel": "a (kalın, düz) + jarangsiz «t» → -tır (benzeşme)",
+        "ruleNoteUz": "Ikki karra orttirma uchun jarangsiz «t» dan keyin «d→t» uyg‘unligi bilan «-tır» qo‘shiladi: uchinchi mustaqil tomon orqali qayta tekshirtirib tasdiqlattirmoq.",
+        "ruleNoteRu": "Для двойного каузатива после глухой «t» по ассимиляции добавляется «-tır»: организовать независимую перепроверку через третью сторону.",
+        "meaningUz": "mustaqil ekspertlarga tasdiqlattirmoq",
+        "meaningRu": "поручить перепроверить и верифицировать"
+      },
+      {
+        "suffix": "-ıl",
+        "surfaceForm": "doğrulattırıl",
+        "triggerVowel": "ı (kalın, düz) → -ıl (majhul nisbat)",
+        "ruleNoteUz": "«-ıl» majhul qo‘shimchasi rasmiy tadqiqot hisobotida harakatni bajaruvchidan ko‘ra jarayonga urg‘u beradi.",
+        "ruleNoteRu": "Пассивный аффикс «-ıl» переносит фокус академического текста на саму процедуру проверки.",
+        "meaningUz": "ekspertlar orqali tasdiqlattirilmoq",
+        "meaningRu": "быть отданным на верификацию"
+      },
+      {
+        "suffix": "-ma + -sı",
+        "surfaceForm": "doğrulattırılması",
+        "triggerVowel": "ı (kalın) → -ma (harakat nomi) + -sı (3-shaxs egalik)",
+        "ruleNoteUz": "«-ma» harakat nomi va «-sı» egalik qo‘shimchasi bilan zich akademik birikma («ham verilerin uzmanlara doğrulattırılması») hosil bo‘ladi.",
+        "ruleNoteRu": "Отглагольное имя «-ma» и аффикс принадлежности «-sı» образуют академический оборот «ham verilerin uzmanlara doğrulattırılması».",
+        "meaningUz": "(xom ma’lumotlarning mutaxassislarga) tasdiqlattirilishi",
+        "meaningRu": "верификация (сырых данных у специалистов)"
+      }
+    ],
+    "challengePromptUz": "B2 tadqiqot matniga grammatik va mantiqiy jihatdan to‘liq mos keladigan shartli bog‘lama va shaxssiz majhul yakunini tanlang:",
+    "challengePromptRu": "Выберите грамматически и логически точное завершение научного утверждения с условной связкой и безличным пассивом:",
+    "challengeStem": "Ham verilerdeki aykırı değerler ve eksik veriler dipnotta açıkça belirtilmediği takdirde, çapraz tablodan sağlıklı bir ___.",
+    "challengeOptions": [
+      "sonuca varılamaz",
+      "sonuca gelemezler",
+      "nedenselliği kabul ederler",
+      "korelasyona örtüşülemez"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "Ergash gap majhul nisbatda («belirtilmediği takdirde») bo‘lgani uchun bosh kesim ham shaxssiz majhul va to‘g‘ri kollokatsiya bilan «sonuca varılamaz» shaklida yakunlanishi shart.",
+    "explanationRu": "Придаточная часть стоит в пассиве («belirtilmediği takdirde»), поэтому главное сказуемое также должно быть в безличном пассиве с верной коллокацией «sonuca varılamaz»."
+  },
+  "speaking": {
+    "scenario": "Iqtisodiy forumda e’lon qilingan so‘rovnoma xulosalarini metodologiya va jadval ko‘rsatkichlari asosida tanqidiy sharhlash",
+    "scenarioRu": "Критический комментарий к результатам опубликованного опроса на экономическом форуме на основе методологии и табличных показателей",
+    "targetPhrase": "Her ne kadar tablodaki ortalama değer umut verici görünse de aykırı değerler nedeniyle medyan belirgin biçimde daha düşüktür; dolayısıyla dipnotlar irdelenmeden sağlıklı bir sonuca varılamaz.",
+    "pronunciationGuide": "[her NE ka-dar tab-lo-da-Kİ or-ta-la-MA de-yer u-MUT ve-ri-ci gö-RÜN-se de · ay-kı-RI de-yer-ler ne-de-NİY-le med-YAN be-lir-GİN bi-çim-de DA-ha dü-ŞÜK-tür · do-la-yı-SIY-la dip-not-LAR ir-de-LEN-me-den sa:-lık-LI bir so-nu-CA va-rı-la-MAZ]",
+    "meaningUz": "Garchi jadvaldagi o‘rtacha qiymat umidbaxsh ko‘rinsa-da, anomal qiymatlar tufayli mediana sezilarli darajada pastroqdir; binobarin, satr osti izohlari sinchiklab tekshirilmasdan asosli xulosaga kelib bo‘lmaydi.",
+    "meaningRu": "Хотя среднее значение в таблице выглядит обнадёживающим, из-за выбросов медиана заметно ниже; следовательно, без детального разбора сносок невозможно прийти к надёжному выводу.",
+    "roleplayPromptTr": "Geçen hafta yalnızca çevrim içi yürütülen iki yüz kişilik bir ankette, bütçe uygulaması kullananların daha fazla tasarruf ettiği çıktı. Bu bulguyu kesin bir nedensellik kanıtı olarak haberleştirmeli miyiz?",
+    "roleplayPromptUz": "O‘tgan hafta faqat onlayn o‘tkazilgan 200 kishilik so‘rovnomada budjet ilovasidan foydalanuvchilar ko‘proq jamg‘arma qilishi chiqdi. Bu natijani qat’iy sababiyat dalili sifatida xabar qilib chiqarishimiz kerakmi?",
+    "roleplayPromptRu": "На прошлой неделе онлайн-опрос 200 человек показал, что пользователи бюджетных приложений копят больше. Стоит ли публиковать этот вывод как строгое доказательство причинности?",
+    "modelReplies": [
+      "Kesinlikle hayır zira iki yüz kişilik çevrim içi bir örneklem ulusal evren üzerinde yeterli temsil gücü taşımaz ve ciddi bir seçim yanlılığı barındırır. Üstelik bu veri yalnızca bir korelasyon gösterir; kontrol ve deney grubu kurulmadığı takdirde nedensellikten söz edilemez.",
+      "Bu bulguyu manşete taşımadan önce metodolojiyi ve olası aykırı değerleri dikkatle irdelemek gerekir. Yalnızca kesitsel bir ankete dayanılarak neden-sonuç ilişkisi kurulamaz; bunun yerine verinin sınırlılıklarını açıkça belirtip karma yöntemli bir boylamsal çalışma beklemek en doğrusudur."
+    ],
+    "tipsUz": [
+      "«her ne kadar ... görünse de» va «dolayısıyla» dan keyin qisqa mantiqiy pauza qiling; «korelasyon» va «nedensellik» qarama-qarshiligida har ikkala atamani aniq urg‘u bilan ajrating.",
+      "«dipnotlar irdelenmeden» va «aykırı değerler» birikmalarida tovushlarni yutib yubormay, «ğ» ni oldingi unlini yumshoq cho‘zish orqali talaffuz qiling."
+    ],
+    "tipsRu": [
+      "Делайте короткую смысловую паузу после «görünse de» и «dolayısıyla», интонационно противопоставляя «korelasyon» и «nedensellik».",
+      "В сочетаниях «aykırı değerler» и «dipnotlar irdelenmeden» чётко выговаривайте согласные, мягко удлиняя гласную перед «ğ»."
+    ]
+  },
+  "reading": {
+    "title": "Hane Halkı Tasarruf Alışkanlıklarında Veriye Dayalı Okuma: Medyan, Çapraz Tablolar ve Nedensellik Sınavı",
+    "titleRu": "Чтение данных о сбережениях домохозяйств: медиана, перекрёстные таблицы и проверка причинности",
+    "passageTr": "Ekonomi ve toplum politikalarına yön veren araştırma raporlarını doğru yorumlayabilmek, yalnızca manşete taşınan birkaç yüzdelik rakamı ezberlemekle değil, verinin arkasındaki metodolojiyi ve sınırlılıkları sistemli biçimde irdelemekle mümkündür. Ekonomik Araştırmalar Enstitüsü tarafından 2026 yılında yayımlanan ve on sekiz ilde dört bin sekiz yüz haneyi üç yıl boyunca izleyen boylamsal çalışma, bu yaklaşımın somut bir örneğini sunmaktadır. Anlık fotoğraf çekmekle yetinen kesitsel çalışmalardan farklı olarak bu projede nicel araştırma anketleri ile derinlemesine mülakatlara dayanan nitel araştırma birleştirilmiş, böylece güçlü bir karma yöntem oluşturulmuştur. Saha araştırmasından elde edilen tüm ham veriler önce merkezi bir veri tabanı içinde sınıflandırılmış, eksik veri barındıran yüz on iki form çıkarılmış, açık uçlu yanıtlar ise bağımsız iki ekibe kodlattırılıp üçüncü bir kurula doğrulattırılmıştır.\n\nRaporun merkezinde yer alan çapraz tablo, hanelerin gelir dilimleri ile aylık tasarruf oranlarını satır ve sütunlar hâlinde karşılaştırmaktadır. İlk bakışta tüm örneklem için hesaplanan ortalama tasarruf oranı yüzde on dört virgül sekiz olarak dikkat çekmektedir; ne var ki aynı dağılımın medyan değeri yalnızca yüzde dokuz virgül ikidir. Aradaki beş virgül altı puanlık sapmanın temel nedeni, en üst yüzdelik dilimdeki yüksek gelirli hanelerin oluşturduğu aykırı değerlerdir. Bu uç gözlemler ortalamayı belirgin biçimde yukarı çekerken standart sapmayı da altı virgül dört puana yükseltmektedir. Dolayısıyla yalnızca ortalamaya bakılarak toplum genelindeki tasarruf eğilimi değerlendirildiği takdirde gerçeği yansıtmayan iyimser bir tablo ortaya çıkar.\n\nÇalışmanın ikinci önemli katkısı, korelasyon ile nedensellik arasındaki çizgiyi titizlikle korumasındadır. İlk analizlerde bütçe takip uygulaması kullanan hanelerle düzenli birikim arasında yüksek bir korelasyon katsayısı saptanmış, ayrıca finansal okuryazarlık endeksi ile tasarruf oranı arasında güçlü bir doğru orantı, plansız dijital abonelikler ile acil durum fonu arasında ise belirgin bir ters orantı görülmüştür. Oysaki bu istatistiksel birliktelik tek başına uygulamanın tasarrufu artırdığını kanıtlamaz. Nedenselliği sınamak amacıyla rastgele atanan altı yüz hane deney grubu ve kontrol grubu olarak ikiye ayrılmış; bağımsız değişken olan altı aylık bütçe danışmanlığı, bağımlı değişken olan aylık tasarruf oranında yüzde doksan beş güven aralığında dört virgül altı puanlık istatistiksel anlamlılık sınırını aşan belirgin bir fark ortaya koymuştur.\n\nBuna karşılık rapor, bulgularının uluslararası literatür taramasıyla örtüştüğünü vurgularken dipnotlarda iki önemli sınırlılığı da dürüstçe paylaşmaktadır. İlk pilot aşamada yalnızca çevrim içi yapılan anketin altmış beş yaş üstü yurttaşları dışarıda bırakarak seçim yanlılığı ürettiği fark edilmiş, bu yüzden saha aşamasında yüz yüze görüşmeler eklenerek örneklem büyüklüğünün ulusal evren üzerindeki temsil gücü onarılmış ve standart ölçek kullanılarak ölçüm hatası yüzde birin altına indirilmiştir. Buna rağmen kırsal hanelerdeki nakit harcamaların kişisel beyana dayanması hâlâ küçük bir belirsizlik payı bırakmaktadır. Her ne kadar geçerlilik ve tekrarlanabilirlik ölçütleri yüksek olsa da uzmanlar, çapraz tabloların her zaman dipnotlarla birlikte tahlil edilmesi gerektiği uyarısında bulunmaktadır.",
+    "question": {
+      "id": "q_tr_b2_25_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "Matnga ko‘ra uy xo‘jaliklarining o‘rtacha jamg‘arma darajasi (14,8%) bilan mediana (9,2%) o‘rtasida 5,6 punktlik og‘ish («sapma») paydo bo‘lishining asosiy sababi nima?",
+      "textRu": "Согласно тексту, в чём основная причина отклонения в 5,6 пункта между средним уровнем сбережений (14,8%) и медианой (9,2%)?",
+      "options": [
+        "Eng yuqori foizli daromad guruhidagi oilalarning anomal qiymatlari («aykırı değer») o‘rtacha ko‘rsatkichni yuqoriga tortib, standart og‘ishni 6,4 punktga chiqargan",
+        "Tadqiqotchilar 112 ta to‘liq to‘ldirilmagan so‘rovnomani ma’lumotlar bazasidan o‘chirmay tahlilga kiritib yuborgan",
+        "Tadqiqot faqat bir kunlik kesim («kesitsel çalışma») bo‘lgani uchun qishloq oilalari umuman qamrab olinmagan",
+        "Moliyaviy savodxonlik indeksi bilan muntazam jamg‘arma o‘rtasida kuchli teskari proporsionallik («ters orantı») mavjud bo‘lgan"
+      ],
+      "correctIndex": 0,
+      "explanation": "2-xatboshida 5,6 punktlik og‘ishning («sapma») asosiy sababi eng yuqori foizli ulushdagi yuqori daromadli oilalar hosil qilgan «aykırı değer» lar ekani, ular «ortalama» ni yuqoriga tortib «standart sapma» ni 6,4 punktga oshirgani aniq bayon etilgan.",
+      "explanationRu": "Во втором абзаце прямо указано, что отклонение в 5,6 пункта вызвано выбросами («aykırı değer») в верхнем доходном процентиле, которые тянут среднее вверх и повышают стандартное отклонение до 6,4 пункта.",
+      "explanations": [
+        "To‘g‘ri! «aykırı değer» lar o‘rtachani 14,8% ga ko‘targan, mediana esa 9,2% da qolgan.",
+        "1-xatboshida «eksik veri barındıran yüz on iki form çıkarılmış» (chiqarib tashlangan) deyilgan.",
+        "Tadqiqot kesitsel emas, 18 viloyatda 3 yil davom etgan «boylamsal çalışma» dir.",
+        "3-xatboshiga ko‘ra moliyaviy savodxonlik bilan jamg‘arma o‘rtasida «ters orantı» emas, «doğru orantı» mavjud."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_b2_25_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Mualliflar «korelasyon» va «nedensellik» chegarasini ajratish uchun qanday tajriba o‘tkazgan va unda mustaqil hamda bog‘liq o‘zgaruvchilar nima bo‘lgan?",
+        "textRu": "Какой эксперимент провели авторы для разграничения «korelasyon» и «nedensellik» и что выступило независимой и зависимой переменными?",
+        "options": [
+          "Faqat budjet ilovasini yuklab olgan oilalarni taqqoslab, yuqori korrelyatsiya koeffitsiyentini sababiyat dalili deb e’lon qilgan",
+          "Tasodifiy ajratilgan 600 oilada tajriba va nazorat guruhlari tuzilgan: mustaqil o‘zgaruvchi — 6 oylik budjet maslahati, bog‘liq o‘zgaruvchi — oylik jamg‘arma ulushi (95% ishonch oralig‘ida +4,6 punkt farq)",
+          "Nazorat guruhiga budjet maslahati berilgan, tajriba guruhidan esa barcha raqamli obunalar majburan bekor qilingan",
+          "O‘n sakkiz viloyatdagi barcha oilalarning daromadlari tenglashtirilib, standart og‘ish nolga tushirilgan"
+        ],
+        "correctIndex": 1,
+        "explanation": "3-xatboshida 600 ta oila tasodifiy «deney grubu» va «kontrol grubu» ga ajratilgani; «bağımsız değişken» = 6 oylik budjet maslahati, «bağımlı değişken» = oylik jamg‘arma ulushi ekani va 95% ishonch oralig‘ida 4,6 punktlik «istatistiksel anlamlılık» chegarasidan oshgan farq chiqqani ko‘rsatilgan.",
+        "explanationRu": "В третьем абзаце описано случайное распределение 600 семей на экспериментальную и контрольную группы: независимая переменная — шестимесячное бюджетное консультирование, зависимая — доля ежемесячных сбережений (+4,6 пункта при ДИ 95%).",
+        "explanations": [
+          "Matnda korrelyatsiyaning o‘zi sababiyatni isbotlamasligi («tek başına ... kanıtlamaz») qat’iy ta’kidlangan.",
+          "To‘g‘ri! Tajriba va nazorat guruhi, mustaqil va bog‘liq o‘zgaruvchilar hamda 95% ishonch oralig‘idagi +4,6 punkt farq matnga 100% mos.",
+          "Maslahat nazorat guruhiga emas, tajriba guruhiga berilgan; raqamli obunalar majburan bekor qilinmagan.",
+          "Matnda daromadlarni tenglashtirish yoki standart og‘ishni nolga tushirish haqida gap yo‘q."
+        ]
+      },
+      {
+        "id": "q_tr_b2_25_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Hisobotning satr osti izohlarida («dipnot») qaysi metodologik cheklov va tuzatish chorasi ochiq bayon etilgan?",
+        "textRu": "Какое методологическое ограничение и какая корректирующая мера открыто раскрыты в сносках («dipnot») отчёта?",
+        "options": [
+          "Barcha natijalar xalqaro ilmiy adabiyotlarga zid chiqqani uchun kesishma jadval hisobotdan olib tashlangan",
+          "Dastlabki onlayn so‘rovnoma 65 yoshdan kattalarni chetda qoldirib «seçim yanlılığı» tug‘dirgani bois yuzma-yuz suhbatlar qo‘shilib o‘lchash xatoligi 1% dan pastga tushirilgan; biroq qishloqdagi naqd xarajatlar shaxsiy bayonga tayanishi kichik cheklov sifatida qolgan",
+          "O‘lchash xatoligi 6,4% gacha oshgani sababli tadqiqotning validligi va takrorlanuvchanligi butunlay rad etilgan",
+          "Faqat yoshlar qatlamini o‘rganish maqsadida keksa fuqarolar ongli ravishda bosh to‘plamdan chiqarib yuborilgan"
+        ],
+        "correctIndex": 1,
+        "explanation": "4-xatboshida ilk onlayn pilotda 65+ yoshlilar chetda qolib «seçim yanlılığı» yuzaga kelgani, shu bois yuzma-yuz suhbatlar qo‘shilib «temsil gücü» tiklangani va «ölçüm hatası» 1% dan pastga tushirilgani, qishloq naqd xarajatlari esa shaxsiy bayonga tayanishi «sınırlılık» ekani aytilgan.",
+        "explanationRu": "В четвёртом абзаце указано: на пилотном онлайн-этапе выявилось смещение отбора (выпали люди 65+), его исправили очными интервью и снизили погрешность ниже 1%, а самоотчёт по сельским наличным расходам остался небольшим ограничением.",
+        "explanations": [
+          "Aksincha, bulgular xalqaro adabiyotlar sharhi bilan «örtüştüğü» (mos kelgani) aytilgan.",
+          "To‘g‘ri! Ham «seçim yanlılığı» ning tuzatilishi, ham qishloqdagi naqd xarajatlar bo‘yicha qolgan kichik cheklov matnga aniq mos.",
+          "6,4 punkt — o‘lchash xatoligi emas, standart og‘ish; «ölçüm hatası» esa 1% dan pastga tushirilgan.",
+          "Keksa fuqarolar ongli ravishda chiqarilmagan, aksincha xatolik aniqlangach yuzma-yuz suhbatlar bilan qayta qamrab olingan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_b2_25_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "medium",
+      "text": "Statistik xulosadagi bo‘sh joyga «sabab-oqibat bog‘liqligi» ma’nosini beruvchi aniq turkcha B2 tadqiqot atamasini (birlik, bosh kelishikda) yozing:",
+      "textRu": "Впишите в пропуск точный турецкий исследовательский термин уровня B2 со значением «причинность, причинно-следственная связь» (в ед. ч., им. п.):",
+      "blankTemplate": "İki değişken arasında güçlü bir korelasyon saptanması, tek başına doğrudan bir ___ ilişkisi bulunduğunu kanıtlamaz.",
+      "acceptedAnswers": [
+        "nedensellik",
+        "Nedensellik"
+      ],
+      "explanation": "Statistik tahlilda «korelasyon» (o‘zaro bog‘liqlik) bilan qat’iy qarama-qarshi qo‘yiladigan sababiyat atamasi — «nedensellik» («nedensellik ilişkisi»).",
+      "explanationRu": "Термин, строго противопоставляемый «korelasyon» в статистическом анализе, — «nedensellik» («nedensellik ilişkisi»).",
+      "wrongFeedback": "«neden» (sabab) o‘zagidan yasalgan «nedensellik» atamasini yozing.",
+      "wrongFeedbackRu": "Введите термин «nedensellik», образованный от основы «neden» (причина)."
+    },
+    "freePrompt": {
+      "id": "q_tr_b2_25_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 150,
+      "text": "Kamida 150 so‘zlik turkcha tanqidiy tadqiqot taqrizi («Bir Araştırma Raporunu Veriye Dayalı Okuma ve Eleştirel Değerlendirme») yozing. Tasavvur qiling: bir portal faqat onlayn 300 kishilik so‘rovnoma asosida «masofaviy ishlovchilarning o‘rtacha maoshi 35% yuqori, demak uydan ishlash daromadni oshiradi» deb xabar berdi. Shu xabarni B2 statistik terminologiyasi bilan tahlil qiling: 1) tanlanma va xolislik («örneklem büyüklüğü», «evren», «temsil gücü», «seçim yanlılığı», «sınırlılık»); 2) jadval va o‘lchovlar («çapraz tablo», «ortalama» vs «medyan», «aykırı değer», «standart sapma», «dipnot»); 3) sababiyat sinovi («korelasyon», «nedensellik», «bağımsız/bağımlı değişken», «deney/kontrol grubu») hamda B2 bog‘lovchilari («her ne kadar ... -sa da», «ne var ki», «oysaki», «buna karşılık», «-dığı takdirde»).",
+      "textRu": "Напишите на турецком языке критическую рецензию на исследование («Bir Araştırma Raporunu Veriye Dayalı Okuma ve Eleştirel Değerlendirme») объёмом не менее 150 слов. Представьте: портал по итогам онлайн-опроса 300 человек заявил, что «средняя зарплата удалёнщиков на 35% выше, значит, удалённая работа повышает доход». Разберите это заявление с терминологией B2: 1) выборка и смещение («örneklem büyüklüğü», «evren», «temsil gücü», «seçim yanlılığı», «sınırlılık»); 2) таблицы и меры («çapraz tablo», «ortalama» vs «medyan», «aykırı değer», «standart sapma», «dipnot»); 3) причинность («korelasyon», «nedensellik», «bağımsız/bağımlı değişken», «deney/kontrol grubu») и союзы B2.",
+      "contextSnippet": "Qolip: Her ne kadar üç yüz kişilik bu çevrim içi anket çarpıcı bir ortalama sunsa da ... | Ne var ki yalnızca internet kullanıcılarına ulaşılması ciddi bir seçim yanlılığı ... | Ayrıca çapraz tablonun dipnotlarında medyan ve aykırı değerler ... | Oysaki yüksek bir korelasyon doğrudan nedensellik ... | Veriler ... doğrulattırıldığı takdirde ...",
+      "sampleResponse": "Her ne kadar yalnızca çevrim içi üç yüz kişiyle yürütülen bu anket, uzaktan çalışanların ortalama gelirinin yüzde otuz beş daha yüksek olduğunu öne sürerek çarpıcı bir manşet sunsa da bulgular metodoloji açısından ciddi soru işaretleri taşımaktadır. Öncelikle bu ölçekte bir örneklem büyüklüğü, tüm iş gücü evreni üzerinde yeterli temsil gücü sağlamaz. Üstelik yalnızca dijital platformlara erişimi olan katılımcılara ulaşılması belirgin bir seçim yanlılığı doğurur; ne var ki haber metninde bu temel sınırlılık hiç irdelenmemiştir.\n\nİkinci kritik sorun, dağılımın yalnızca ortalama üzerinden sunulmasıdır. Teknoloji ve finans sektöründeki birkaç çok yüksek maaşlı aykırı değer, ortalamayı yukarı çekerek standart sapmayı yapay biçimde büyütebilir; oysaki gelir karşılaştırmalarında çapraz tablonun satır ve sütunlarında medyan değerin ve dipnotların da açıkça yer alması gerekir. Eksik verilerin nasıl ayıklandığı ve ham verilerin bağımsız uzmanlara doğrulattırılıp doğrulattırılmadığı bilinmeden ölçüm hatası düzeyi değerlendirilemez.\n\nSon olarak, uzaktan çalışma ile yüksek gelir arasında saptanan korelasyon tek başına bir nedensellik kanıtı değildir. Zira gelir farkı, çalışma biçiminden değil kıdem ve sektör gibi başka bir bağımsız değişkenden kaynaklanıyor olabilir. Buna karşılık benzer nitelikteki çalışanlar deney grubu ve kontrol grubu olarak karşılaştırıldığı ve boylamsal bir çalışma yürütüldüğü takdirde, yüzde doksan beş güven aralığında istatistiksel anlamlılık taşıyan güvenilir bir sonuca varılabilir.",
+      "rubricCriteria": [
+        {
+          "id": "b2_25_w_c1",
+          "labelUz": "Kamida 150 ta turkcha so‘z va uch qismli tanqidiy tuzilma (tanlanma/xolislik → ortalama/medyan/jadval → korelasyon/nedensellik va tavsiya)",
+          "labelRu": "Не менее 150 турецких слов и трёхчастная структура анализа (выборка/смещение → среднее/медиана/таблица → корреляция/причинность и вывод)"
+        },
+        {
+          "id": "b2_25_w_c2",
+          "labelUz": "Tanlanma va metodologiya atamalari («örneklem büyüklüğü», «evren», «temsil gücü», «seçim yanlılığı», «sınırlılık») kontekstga to‘g‘ri kiritilgan",
+          "labelRu": "Корректно применены термины выборки и методологии («örneklem büyüklüğü», «evren», «temsil gücü», «seçim yanlılığı», «sınırlılık»)"
+        },
+        {
+          "id": "b2_25_w_c3",
+          "labelUz": "«ortalama» vs «medyan», «aykırı değer», «çapraz tablo» va «korelasyon» vs «nedensellik» farqlari aniq dalillangan",
+          "labelRu": "Чётко аргументированы различия «ortalama» vs «medyan», «aykırı değer», «çapraz tablo» и «korelasyon» vs «nedensellik»"
+        },
+        {
+          "id": "b2_25_w_c4",
+          "labelUz": "B2 bog‘lovchilari («her ne kadar ... -sa da», «ne var ki», «oysaki», «buna karşılık», «-dığı takdirde») hamda shaxssiz majhul yoki ikki karra orttirma shakllar xatosiz qo‘llangan",
+          "labelRu": "Безошибочно использованы союзы B2, а также формы безличного пассива или двойного каузатива"
+        }
+      ],
+      "explanation": "Namunaviy taqrizda 190 dan ortiq turkcha so‘z ichida tanlanma cheklovi, anomal qiymatlarning o‘rtachaga ta’siri, korrelyatsiya va sababiyat farqi, ikki karra orttirma («doğrulattırılıp»), shaxssiz majhul («değerlendirilemez», «varılabilir») hamda barcha B2 bog‘lovchilari uyg‘un qo‘llangan.",
+      "explanationRu": "Образец рецензии (более 190 слов) органично сочетает критику выборки, разбор влияния выбросов на среднее, разграничение корреляции и причинности, двойной каузатив, безличный пассив и союзы уровня B2."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_b2_25_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek talaba tadqiqot xulosasida «dayanmak» va «örtüşmek» fe’llarining kelishik boshqaruvini hamda «sonuca varmak» kollokatsiyasini noto‘g‘ri qo‘lladi. Barcha uchta xatoni to‘g‘ri tuzatgan turkcha gapni tanlang:",
+      "textRu": "В исследовательском выводе учащийся допустил ошибки в падежном управлении «dayanmak» и «örtüşmek» и в коллокации «sonuca varmak». Выберите полностью верный турецкий вариант:",
+      "sentenceWithError": "Araştırmacılar, ham veriyi dayanarak ulaştıkları bulguların uluslararası literatür taramasına örtüştüğü sonucuna geldiler.",
+      "options": [
+        "Araştırmacılar, ham veriye dayanarak ulaştıkları bulguların uluslararası literatür taramasına örtüştüğü sonucuna vardılar.",
+        "Araştırmacılar, ham veriye dayanarak ulaştıkları bulguların uluslararası literatür taramasıyla örtüştüğü sonucuna vardılar.",
+        "Araştırmacılar, ham veriyi dayanarak ulaştıkları bulguların uluslararası literatür taramasıyla örtüştüğü sonucuna vardılar.",
+        "Araştırmacılar, ham veriden dayanarak ulaştıkları bulguların uluslararası literatür taramasıyla örtüştüğü sonucuna geldiler."
+      ],
+      "correctIndex": 1,
+      "explanation": "Tabiiy B2 turk tilida: «ham veriye dayanmak» (-a jo‘nalish kelishigi), «literatür taramasıyla örtüşmek» (-la vosita ko‘makchisi) va «sonuca varmak» («sonuca gelmek» kalkasi emas!) qo‘llanadi.",
+      "explanationRu": "В естественном турецком языке уровня B2 требуются: «ham veriye dayanmak» (-a), «literatür taramasıyla örtüşmek» (-la) и «sonuca varmak» (вместо кальки «sonuca gelmek»).",
+      "explanations": [
+        "«ham veriye dayanarak» va «sonuca vardılar» to‘g‘ri, lekin «literatür taramasına örtüştüğü» xato («taramasıyla örtüştüğü» kerak).",
+        "To‘g‘ri! Uchala xato ham («veriye dayanarak», «taramasıyla örtüştüğü», «sonuca vardılar») to‘liq va aniq tuzatilgan.",
+        "«taramasıyla örtüştüğü» va «sonuca vardılar» to‘g‘ri, ammo «ham veriyi dayanarak» xato («veriye» bo‘lishi shart).",
+        "«veriden dayanarak» ham, «sonuca geldiler» kalkasi ham noto‘g‘ri."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_b2_25_001",
+      "lemma": "örneklem",
+      "pos": "isim",
+      "uz": "tanlanma (tadqiqotda o‘rganiladigan guruh)",
+      "ru": "выборка (статистическая)",
+      "exampleTr": "Araştırma sonuçlarının ülke genelini yansıtabilmesi için farklı yaş gruplarından rastgele bir örneklem seçildi.",
+      "exampleUz": "Tadqiqot natijalari butun mamlakat holatini aks ettira olishi uchun turli yosh guruhlaridan tasodifiy tanlanma shakllantirildi.",
+      "exampleRu": "Чтобы результаты исследования отражали ситуацию по всей стране, была сформирована случайная выборка из разных возрастных групп.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_002",
+      "lemma": "evren",
+      "pos": "isim",
+      "uz": "bosh to‘plam (statistikada barcha obyektlar majmuyi)",
+      "ru": "генеральная совокупность (в статистике)",
+      "exampleTr": "Bu çalışmanın evrenini Türkiye'deki devlet üniversitelerinde öğrenim gören tüm lisans öğrencileri oluşturmaktadır.",
+      "exampleUz": "Ushbu tadqiqotning bosh to‘plamini Turkiyadagi davlat universitetlarida tahsil olayotgan barcha bakalavr talabalari tashkil etadi.",
+      "exampleRu": "Генеральную совокупность данного исследования составляют все студенты бакалавриата государственных университетов Турции.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_003",
+      "lemma": "anket",
+      "pos": "isim",
+      "uz": "so‘rovnoma, anketa",
+      "ru": "анкета, опрос",
+      "exampleTr": "Üç bin katılımcıyla yürütülen çevrim içi anket, uzaktan çalışma memnuniyetinin sektörlere göre değiştiğini ortaya koydu.",
+      "exampleUz": "Uch ming ishtirokchi bilan o‘tkazilgan onlayn so‘rovnoma masofaviy ishdan qoniqish darajasi sohalarga qarab farqlanishini ko‘rsatdi.",
+      "exampleRu": "Онлайн-опрос с участием трёх тысяч респондентов показал, что удовлетворённость удалённой работой различается по отраслям.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_004",
+      "lemma": "saha araştırması",
+      "pos": "tamlama",
+      "uz": "dala tadqiqoti, amaliy joyida o‘rganish",
+      "ru": "полевое исследование",
+      "exampleTr": "Araştırma ekibi, kırsal kesimdeki su tüketimini ölçmek amacıyla altı ay süren kapsamlı bir saha araştırması yürüttü.",
+      "exampleUz": "Tadqiqot guruhi qishloq hududlaridagi suv iste’molini o‘lchash maqsadida olti oy davom etgan keng ko‘lamli dala tadqiqotini olib bordi.",
+      "exampleRu": "Исследовательская группа провела шестимесячное полевое исследование для измерения потребления воды в сельской местности.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_005",
+      "lemma": "nitel araştırma",
+      "pos": "tamlama",
+      "uz": "sifat tadqiqoti (intervyu va kuzatuvga asoslangan)",
+      "ru": "качественное исследование",
+      "exampleTr": "Derinlemesine görüşmelere dayanan nitel araştırma, göçmen ailelerin uyum deneyimlerini ayrıntılı biçimde anlamayı sağladı.",
+      "exampleUz": "Chuqurlashtirilgan suhbatlarga asoslangan sifat tadqiqoti muhojir oilalarning moslashuv tajribasini batafsil anglash imkonini berdi.",
+      "exampleRu": "Качественное исследование, основанное на глубинных интервью, позволило детально понять опыт адаптации семей мигрантов.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_006",
+      "lemma": "nicel araştırma",
+      "pos": "tamlama",
+      "uz": "miqdoriy tadqiqot (raqamli va statistik tahlil)",
+      "ru": "количественное исследование",
+      "exampleTr": "Geniş veri setleri üzerinde yapılan nicel araştırma, yaş grupları arasındaki dijital bankacılık kullanım farkını sayısal olarak belirledi.",
+      "exampleUz": "Katta ma’lumotlar to‘plamida o‘tkazilgan miqdoriy tadqiqot yosh guruhlari o‘rtasidagi raqamli bank xizmatidan foydalanish farqini raqamlarda aniqladi.",
+      "exampleRu": "Количественное исследование на больших массивах данных численно определило разницу в использовании цифрового банкинга между возрастными группами.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_007",
+      "lemma": "karma yöntem",
+      "pos": "tamlama",
+      "uz": "aralash tadqiqot usuli (sifat va miqdoriy yondashuv birga)",
+      "ru": "смешанный метод (исследования)",
+      "exampleTr": "Hem anket verilerini hem de odak grup görüşmelerini birleştiren karma yöntem, sorunun çok boyutlu incelenmesine olanak tanıdı.",
+      "exampleUz": "Ham so‘rovnoma ma’lumotlarini, ham fokus-guruh suhbatlarini birlashtirgan aralash usul muammoni ko‘p qirrali o‘rganishga imkon berdi.",
+      "exampleRu": "Смешанный метод, объединивший данные анкетирования и интервью фокус-групп, позволил всесторонне изучить проблему.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_008",
+      "lemma": "boylamsal çalışma",
+      "pos": "tamlama",
+      "uz": "longityud tadqiqot (bir guruhni uzoq yillar kuzatish)",
+      "ru": "лонгитюдное (долгосрочное) исследование",
+      "exampleTr": "Aynı öğrencileri on yıl boyunca takip eden boylamsal çalışma, erken okuma alışkanlığının üniversite başarısına etkisini kanıtladı.",
+      "exampleUz": "Ayni bir o‘quvchilarni o‘n yil davomida kuzatib borgan longityud tadqiqot erta kitobxonlik odatining universitetdagi muvaffaqiyatga ta’sirini isbotladi.",
+      "exampleRu": "Лонгитюдное исследование, наблюдавшее за одними и теми же учениками десять лет, доказало влияние ранней привычки к чтению на успехи в вузе.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_009",
+      "lemma": "kesitsel çalışma",
+      "pos": "tamlama",
+      "uz": "bir lahzalik kesim tadqiqoti (kross-seksional)",
+      "ru": "поперечное (одномоментное) исследование",
+      "exampleTr": "Belirli bir tarihteki mevcut durumu hızla ölçen kesitsel çalışma, zaman içindeki değişimi göstermek için tek başına yeterli değildir.",
+      "exampleUz": "Muayyan sanadagi mavjud holatni tez o‘lchaydigan bir lahzalik kesim tadqiqoti vaqt davomidagi o‘zgarishni ko‘rsatish uchun yolg‘iz o‘zi yetarli emas.",
+      "exampleRu": "Поперечное исследование, быстро фиксирующее текущую картину на определённую дату, само по себе недостаточно для отражения динамики во времени.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_010",
+      "lemma": "kontrol grubu",
+      "pos": "tamlama",
+      "uz": "nazorat guruhi (tajribada ta’sir berilmaydigan guruh)",
+      "ru": "контрольная группа",
+      "exampleTr": "Yeni öğretim yönteminin etkisini sağlıklı biçimde kıyaslamak için deney grubunun yanında bir de kontrol grubu oluşturuldu.",
+      "exampleUz": "Yangi o‘qitish usulining ta’sirini aniq taqqoslash uchun tajriba guruhi bilan birga nazorat guruhi ham tuzildi.",
+      "exampleRu": "Для корректного сравнения эффекта нового метода обучения наряду с экспериментальной группой была сформирована контрольная группа.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_011",
+      "lemma": "deney grubu",
+      "pos": "tamlama",
+      "uz": "tajriba guruhi, eksperimental guruh",
+      "ru": "экспериментальная группа",
+      "exampleTr": "Altı haftalık etkileşimli uygulama sonunda deney grubunun puan ortalaması başlangıç düzeyine göre yüzde on sekiz arttı.",
+      "exampleUz": "Olti haftalik interaktiv mashg‘ulot yakunida tajriba guruhining o‘rtacha bali dastlabki darajaga nisbatan o‘n sakkiz foizga oshdi.",
+      "exampleRu": "По завершении шестинедельной интерактивной программы средний балл экспериментальной группы вырос на восемнадцать процентов по сравнению с исходным.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_012",
+      "lemma": "değişken",
+      "pos": "isim",
+      "uz": "o‘zgaruvchi (statistik ko‘rsatkich)",
+      "ru": "переменная (в статистике)",
+      "exampleTr": "Tüketim harcamalarını etkileyen gelir, yaş ve eğitim düzeyi gibi değişkenler tabloda ayrı sütunlar hâlinde sunulmuştur.",
+      "exampleUz": "Iste’mol xarajatlariga ta’sir qiluvchi daromad, yosh va ta’lim darajasi kabi o‘zgaruvchilar jadvalda alohida ustunlar ko‘rinishida berilgan.",
+      "exampleRu": "Такие переменные, как доход, возраст и уровень образования, влияющие на потребительские расходы, представлены в таблице отдельными столбцами.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_013",
+      "lemma": "bağımsız değişken",
+      "pos": "tamlama",
+      "uz": "mustaqil o‘zgaruvchi (sabab omili)",
+      "ru": "независимая переменная",
+      "exampleTr": "Bu deneyde günlük uyku süresi bağımsız değişken olarak belirlenmiş ve tepki hızı üzerindeki etkisi ölçülmüştür.",
+      "exampleUz": "Ushbu tajribada kunlik uyqu davomiyligi mustaqil o‘zgaruvchi sifatida belgilangan va reaksiya tezligiga ta’siri o‘lchangan.",
+      "exampleRu": "В этом эксперименте продолжительность ежедневного сна была определена как независимая переменная и измерялось её влияние на скорость реакции.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_014",
+      "lemma": "bağımlı değişken",
+      "pos": "tamlama",
+      "uz": "bog‘liq o‘zgaruvchi (natija ko‘rsatkichi)",
+      "ru": "зависимая переменная",
+      "exampleTr": "Çalışmada öğrencilerin dönem sonu okuma puanları bağımlı değişken olarak incelenmiştir.",
+      "exampleUz": "Tadqiqotda talabalarning semestr yakunidagi o‘qish ballari bog‘liq o‘zgaruvchi sifatida tahlil qilingan.",
+      "exampleRu": "В исследовании итоговые баллы студентов по чтению в конце семестра рассматривались как зависимая переменная.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_015",
+      "lemma": "korelasyon",
+      "pos": "isim",
+      "uz": "korrelyatsiya, o‘zaro bog‘liqlik",
+      "ru": "корреляция, взаимосвязь",
+      "exampleTr": "İki veri dizisi arasında yüksek korelasyon bulunması, birinin diğerine doğrudan neden olduğu anlamına her zaman gelmez.",
+      "exampleUz": "Ikki ma’lumot qatori o‘rtasida yuqori korrelyatsiya aniqlanishi ularning biri ikkinchisiga bevosita sabab bo‘lganini har doim ham anglatmaydi.",
+      "exampleRu": "Наличие высокой корреляции между двумя рядами данных не всегда означает, что один напрямую является причиной другого.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_016",
+      "lemma": "nedensellik",
+      "pos": "isim",
+      "uz": "sababiyat, sabab-oqibat bog‘liqligi",
+      "ru": "причинность, причинно-следственная связь",
+      "exampleTr": "Analitik metinlerde yalnızca eş zamanlı artışı göstermek yerine nedensellik ilişkisini deneysel verilerle kanıtlamak gerekir.",
+      "exampleUz": "Tahliliy matnlarda faqat bir vaqtdagi o‘sishni ko‘rsatish o‘rniga sababiyat bog‘liqligini tajriba ma’lumotlari bilan isbotlash zarur.",
+      "exampleRu": "В аналитических текстах вместо простого указания на одновременный рост необходимо доказывать причинность экспериментальными данными.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_017",
+      "lemma": "istatistiksel anlamlılık",
+      "pos": "tamlama",
+      "uz": "statistik ahamiyatlilik",
+      "ru": "статистическая значимость",
+      "exampleTr": "İki grup arasındaki küçük puan farkının rastlantısal olmadığını göstermek için istatistiksel anlamlılık testi uygulandı.",
+      "exampleUz": "Ikki guruh o‘rtasidagi kichik ball farqi tasodifiy emasligini ko‘rsatish uchun statistik ahamiyatlilik testi qo‘llandi.",
+      "exampleRu": "Чтобы показать, что небольшая разница в баллах между двумя группами не случайна, был проведён тест на статистическую значимость.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_018",
+      "lemma": "güven aralığı",
+      "pos": "tamlama",
+      "uz": "ishonch oralig‘i (statistik baholashda)",
+      "ru": "доверительный интервал",
+      "exampleTr": "Raporda açıklanan yüzde altmış iki oranının yüzde doksan beş güven aralığında üç puanlık sapma payı bulunuyor.",
+      "exampleUz": "Hisobotda e’lon qilingan oltmish ikki foizlik ko‘rsatkichning to‘qson besh foizlik ishonch oralig‘ida uch bandlik chetlanish ehtimoli mavjud.",
+      "exampleRu": "Объявленный в отчёте показатель шестьдесят два процента имеет погрешность в три пункта при девяностопятипроцентном доверительном интервале.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_019",
+      "lemma": "standart sapma",
+      "pos": "tamlama",
+      "uz": "standart og‘ish, o‘rtachadan chetlanish",
+      "ru": "стандартное отклонение",
+      "exampleTr": "Sınav sonuçlarındaki yüksek standart sapma, öğrenci puanlarının ortalama etrafında değil geniş bir aralıkta dağıldığını gösteriyor.",
+      "exampleUz": "Imtihon natijalaridagi yuqori standart og‘ish o‘quvchilar ballari o‘rtacha qiymat atrofida emas, balki keng oraliqda tarqalganini ko‘rsatadi.",
+      "exampleRu": "Высокое стандартное отклонение результатов экзамена указывает на то, что баллы учеников распределены в широком диапазоне, а не вокруг среднего.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_020",
+      "lemma": "ortalama",
+      "pos": "isim",
+      "uz": "o‘rtacha qiymat",
+      "ru": "среднее значение",
+      "exampleTr": "Beş yıllık verilere bakıldığında kentteki kişi başı yıllık elektrik tüketimi ulusal ortalamanın biraz altında kalıyor.",
+      "exampleUz": "Besh yillik ma’lumotlarga qaralganda shahardagi jon boshiga yillik elektr iste’moli milliy o‘rtacha ko‘rsatkichdan biroz past qolmoqda.",
+      "exampleRu": "Судя по пятилетним данным, годовое потребление электроэнергии на душу населения в городе остаётся чуть ниже среднего по стране.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_021",
+      "lemma": "medyan",
+      "pos": "isim",
+      "uz": "mediana (tartiblangan qatorning o‘rta qiymati)",
+      "ru": "медиана",
+      "exampleTr": "Gelir dağılımında çok yüksek birkaç maaş ortalamayı yükselttiği için uzmanlar medyan değerini esas almayı tercih ediyor.",
+      "exampleUz": "Daromad taqsimotida bir nechta juda yuqori maosh o‘rtacha qiymatni ko‘tarib yuborgani uchun mutaxassislar mediana ko‘rsatkichiga tayanishni afzal ko‘radi.",
+      "exampleRu": "Поскольку несколько сверхвысоких зарплат завышают среднее, в анализе доходов специалисты предпочитают ориентироваться на медиану.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_022",
+      "lemma": "dağılım",
+      "pos": "isim",
+      "uz": "taqsimot, tarqalish",
+      "ru": "распределение",
+      "exampleTr": "Tablodaki bölgesel dağılım incelendiğinde araştırma harcamalarının büyük bölümünün üç metropolde yoğunlaştığı görülüyor.",
+      "exampleUz": "Jadvaldagi hududiy taqsimot o‘rganilganda tadqiqot xarajatlarining katta qismi uchta yirik shaharda jamlangani ko‘rinadi.",
+      "exampleRu": "При изучении регионального распределения в таблице видно, что основная часть расходов на исследования сосредоточена в трёх мегаполисах.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_023",
+      "lemma": "yüzdelik dilim",
+      "pos": "tamlama",
+      "uz": "foizli ulush, protsentil",
+      "ru": "процентиль, процентная доля",
+      "exampleTr": "Ulusal sınavda en üst yüzde beşlik dilime giren adaylar yabancı dil hazırlık bursuna hak kazandı.",
+      "exampleUz": "Milliy imtihonda eng yuqori besh foizlik ulushga kirgan nomzodlar xorijiy til tayyorlov stipendiyasini qo‘lga kiritdi.",
+      "exampleRu": "Кандидаты, вошедшие в верхний пятипроцентный процентиль национального экзамена, получили право на стипендию языковой подготовки.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_024",
+      "lemma": "oran",
+      "pos": "isim",
+      "uz": "nisbat, foiz ko‘rsatkichi, daraja",
+      "ru": "доля, соотношение, коэффициент",
+      "exampleTr": "Son on yılda kadınların mühendislik fakültelerindeki mezuniyet oranı kayda değer bir artış gösterdi.",
+      "exampleUz": "So‘nggi o‘n yilda ayollarning muhandislik fakultetlarini bitirish ulushi sezilarli darajada o‘sish ko‘rsatdi.",
+      "exampleRu": "За последнее десятилетие доля женщин среди выпускников инженерных факультетов показала заметный рост.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_025",
+      "lemma": "orantı",
+      "pos": "isim",
+      "uz": "proporsiya, mutanosiblik",
+      "ru": "пропорция, соразмерность",
+      "exampleTr": "Bütçe kalemleri arasındaki orantı bozulduğunda altyapı yatırımları için ayrılan pay hızla daralır.",
+      "exampleUz": "Byudjet moddalari o‘rtasidagi mutanosiblik buzilganda infratuzilma sarmoyalari uchun ajratilgan ulush tez qisqaradi.",
+      "exampleRu": "Когда нарушается пропорция между статьями бюджета, доля, выделяемая на инфраструктурные инвестиции, быстро сокращается.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_026",
+      "lemma": "katsayı",
+      "pos": "isim",
+      "uz": "koeffitsiyent",
+      "ru": "коэффициент",
+      "exampleTr": "Farklı alanların puan hesaplamasında uygulanan katsayı değişiklikleri öğrencilerin tercih sıralamasını doğrudan etkiliyor.",
+      "exampleUz": "Turli yo‘nalishlar ballarini hisoblashda qo‘llanadigan koeffitsiyent o‘zgarishlari abituriyentlarning tanlov tartibiga bevosita ta’sir qiladi.",
+      "exampleRu": "Изменения коэффициентов, применяемых при подсчёте баллов по разным направлениям, напрямую влияют на выбор абитуриентов.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_027",
+      "lemma": "endeks",
+      "pos": "isim",
+      "uz": "indeks, jamlanma ko‘rsatkich",
+      "ru": "индекс",
+      "exampleTr": "İnsani gelişme endeksi; eğitim süresi, yaşam beklentisi ve kişi başı gelir gibi temel ölçütleri bir arada değerlendirir.",
+      "exampleUz": "Inson taraqqiyoti indeksi ta’lim davomiyligi, o‘rtacha umr ko‘rish va jon boshiga daromad kabi asosiy mezonlarni birgalikda baholaydi.",
+      "exampleRu": "Индекс человеческого развития комплексно оценивает продолжительность обучения, ожидаемую продолжительность жизни и доход на душу населения.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_028",
+      "lemma": "ölçek",
+      "pos": "isim",
+      "uz": "shkala, o‘lchov darajasi; miqyos",
+      "ru": "шкала; масштаб",
+      "exampleTr": "Katılımcıların hizmet memnuniyeti birden beşe kadar derecelendirilen standart bir tutum ölçeğiyle ölçüldü.",
+      "exampleUz": "Ishtirokchilarning xizmatdan qoniqishi birdan beshgacha baholanadigan standart munosabat shkalasi yordamida o‘lchandi.",
+      "exampleRu": "Удовлетворённость участников обслуживанием измерялась по стандартной шкале оценок от одного до пяти.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_029",
+      "lemma": "geçerlilik",
+      "pos": "isim",
+      "uz": "validlik, ilmiy o‘lchovning haqqoniyligi",
+      "ru": "валидность, достоверность (измерения)",
+      "exampleTr": "Bir testin yalnızca ezber bilgisini değil gerçek dil becerisini ölçebilmesi, onun bilimsel geçerliliğini belirler.",
+      "exampleUz": "Testning faqat yodlangan bilimni emas, balki haqiqiy til ko‘nikmasini o‘lchay olishi uning ilmiy validligini belgilaydi.",
+      "exampleRu": "Способность теста измерять реальное владение языком, а не механическое заучивание, определяет его научную валидность.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_030",
+      "lemma": "tekrarlanabilirlik",
+      "pos": "isim",
+      "uz": "qayta takrorlanuvchanlik (ilmiy tajribada)",
+      "ru": "воспроизводимость (научного результата)",
+      "exampleTr": "Farklı laboratuvarlarda aynı sonuçlara ulaşılabilmesi, deneysel bulguların tekrarlanabilirliğini ve güvenini pekiştirir.",
+      "exampleUz": "Turli laboratoriyalarda ayni natijalarga erishilishi tajriba xulosalarining qayta takrorlanuvchanligi va ishonchliligini mustahkamlaydi.",
+      "exampleRu": "Получение аналогичных результатов в разных лабораториях укрепляет воспроизводимость и надёжность экспериментальных выводов.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_031",
+      "lemma": "örneklem büyüklüğü",
+      "pos": "tamlama",
+      "uz": "tanlanma hajmi (ishtirokchilar soni)",
+      "ru": "объём выборки",
+      "exampleTr": "Örneklem büyüklüğü çok dar tutulduğunda elde edilen yüzdeler toplumun geneli için yanıltıcı sonuçlar verebilir.",
+      "exampleUz": "Tanlanma hajmi juda kichik olinganda qo‘lga kiritilgan foizlar butun jamiyat uchun chalg‘ituvchi natija berishi mumkin.",
+      "exampleRu": "Если объём выборки слишком мал, полученные проценты могут дать искажённое представление обо всём обществе.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_032",
+      "lemma": "temsil gücü",
+      "pos": "tamlama",
+      "uz": "reprezentativlik, umumiylikni aks ettirish kuchi",
+      "ru": "репрезентативность",
+      "exampleTr": "Yalnızca tek bir ilçede yapılan anketin büyükşehir genelini yansıtma konusunda temsil gücü sınırlıdır.",
+      "exampleUz": "Faqat bitta tumanda o‘tkazilgan so‘rovnomaning butun yirik shaharni aks ettirish borasidagi reprezentativligi cheklangan.",
+      "exampleRu": "Репрезентативность опроса, проведённого только в одном районе, ограничена в отношении всего мегаполиса.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_033",
+      "lemma": "yanlılık",
+      "pos": "isim",
+      "uz": "xolislikdan chetlanish, og‘ishma (bias)",
+      "ru": "предвзятость, смещение (в данных)",
+      "exampleTr": "Anket sorularının yönlendirici ifadelerle yazılması, katılımcı yanıtlarında sistematik bir yanlılık oluşturur.",
+      "exampleUz": "So‘rovnoma savollarining yo‘naltiruvchi iboralar bilan yozilishi ishtirokchilar javoblarida tizimli og‘ishmani yuzaga keltiradi.",
+      "exampleRu": "Формулировка вопросов анкеты в наводящем ключе создаёт систематическое смещение в ответах респондентов.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_034",
+      "lemma": "seçim yanlılığı",
+      "pos": "tamlama",
+      "uz": "tanlashdagi noxolislik (selection bias)",
+      "ru": "ошибка отбора, смещение выборки",
+      "exampleTr": "İnternet erişimi olmayan kesimleri dışarıda bırakan çevrim içi anketlerde seçim yanlılığı riski oldukça yüksektir.",
+      "exampleUz": "Internetga kirish imkoni bo‘lmagan qatlamlarni chetda qoldiradigan onlayn so‘rovnomalarda tanlash xatoligi xavfi ancha yuqori.",
+      "exampleRu": "В онлайн-опросах, исключающих группы без доступа к интернету, риск смещения выборки весьма высок.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_035",
+      "lemma": "ölçüm hatası",
+      "pos": "tamlama",
+      "uz": "o‘lchash xatoligi",
+      "ru": "погрешность измерения",
+      "exampleTr": "Saha görevlilerine önceden verilen eğitim, anket formlarının doldurulması sırasında oluşabilecek ölçüm hatasını en aza indirdi.",
+      "exampleUz": "Dala xodimlariga o‘tkazilgan dastlabki trening so‘rovnoma varaqalarini to‘ldirishda yuzaga kelishi mumkin bo‘lgan o‘lchash xatoligini minimal darajaga tushirdi.",
+      "exampleRu": "Предварительное обучение интервьюеров свело к минимуму погрешность измерения при заполнении анкет.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_036",
+      "lemma": "eksik veri",
+      "pos": "tamlama",
+      "uz": "yetishmayotgan ma’lumot, bo‘sh qolgan qiymat",
+      "ru": "пропущенные данные",
+      "exampleTr": "Gelir sorusunu boş bırakan katılımcılar yüzünden oluşan eksik veriler istatistiksel analiz öncesinde titizlikle temizlendi.",
+      "exampleUz": "Daromad savolini bo‘sh qoldirgan ishtirokchilar sabab yuzaga kelgan yetishmayotgan ma’lumotlar statistik tahlildan oldin sinchiklab tozalandi.",
+      "exampleRu": "Пропущенные данные, возникшие из-за участников, оставивших вопрос о доходе без ответа, были тщательно очищены до статистического анализа.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_037",
+      "lemma": "aykırı değer",
+      "pos": "tamlama",
+      "uz": "chetdagi anomal qiymat (outlier)",
+      "ru": "выброс, аномальное значение",
+      "exampleTr": "Veri setindeki tek bir aykırı değer bile sınıfın not ortalamasını gerçek düzeyinden oldukça uzaklaştırabilir.",
+      "exampleUz": "Ma’lumotlar to‘plamidagi bitta anomal qiymat ham sinfning o‘rtacha bahosini haqiqiy darajadan ancha uzoqlashtirib yuborishi mumkin.",
+      "exampleRu": "Даже один выброс в наборе данных способен заметно исказить средний балл класса относительно реального уровня.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_038",
+      "lemma": "ham veri",
+      "pos": "tamlama",
+      "uz": "ishlov berilmagan dastlabki ma’lumot",
+      "ru": "сырые (необработанные) данные",
+      "exampleTr": "Anketlerden toplanan ham veriler sınıflandırılıp kodlanmadan anlamlı bir karşılaştırma tablosu üretilemez.",
+      "exampleUz": "So‘rovnomalardan yig‘ilgan dastlabki ma’lumotlar tasniflanib kodlanmasdan mazmunli taqqoslash jadvalini tuzib bo‘lmaydi.",
+      "exampleRu": "Без классификации и кодирования сырых данных, собранных из анкет, невозможно составить содержательную сравнительную таблицу.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_039",
+      "lemma": "veri toplama",
+      "pos": "tamlama",
+      "uz": "ma’lumot yig‘ish jarayoni",
+      "ru": "сбор данных",
+      "exampleTr": "Etik kurul onayı alındıktan sonra üç üniversitede eş zamanlı olarak veri toplama aşamasına geçildi.",
+      "exampleUz": "Etika qo‘mitasining roziligi olingach, uchta universitetda bir vaqtning o‘zida ma’lumot yig‘ish bosqichiga o‘tildi.",
+      "exampleRu": "После получения одобрения этического комитета в трёх университетах одновременно перешли к этапу сбора данных.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_040",
+      "lemma": "veri tabanı",
+      "pos": "tamlama",
+      "uz": "ma’lumotlar bazasi",
+      "ru": "база данных",
+      "exampleTr": "Araştırmacılar, son yirmi yılın istihdam istatistiklerine kamu kurumunun açık veri tabanı üzerinden erişti.",
+      "exampleUz": "Tadqiqotchilar so‘nggi yigirma yillik bandlik statistikalariga davlat idorasining ochiq ma’lumotlar bazasi orqali kirdi.",
+      "exampleRu": "Исследователи получили доступ к статистике занятости за последние двадцать лет через открытую базу данных государственного ведомства.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_041",
+      "lemma": "sınıflandırmak",
+      "pos": "fiil",
+      "uz": "tasniflamoq, guruhlarga ajratmoq",
+      "ru": "классифицировать, группировать",
+      "exampleTr": "Açık uçlu anket yanıtlarını temalarına göre sınıflandırmak, rapordaki temel eğilimleri görmeyi kolaylaştırdı.",
+      "exampleUz": "Ochiq savollarga berilgan javoblarni mavzular bo‘yicha tasniflash hisobotdagi asosiy tendensiyalarni ko‘rishni osonlashtirdi.",
+      "exampleRu": "Классификация ответов на открытые вопросы по темам облегчила выявление основных тенденций в отчёте.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_042",
+      "lemma": "kodlamak",
+      "pos": "fiil",
+      "uz": "kodlamoq, shartli belgilarga o‘tkazmoq",
+      "ru": "кодировать (данные)",
+      "exampleTr": "İki bağımsız araştırmacı, görüşme dökümlerini ayrı ayrı kodlayarak yorum tutarlılığını kontrol etti.",
+      "exampleUz": "Ikki mustaqil tadqiqotchi suhbat stenogrammalarini alohida-alohida kodlab, talqin izchilligini tekshirdi.",
+      "exampleRu": "Два независимых исследователя раздельно закодировали расшифровки интервью, чтобы проверить согласованность интерпретации.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_043",
+      "lemma": "çapraz tablo",
+      "pos": "tamlama",
+      "uz": "kesishma jadval (ikki ko‘rsatkichni bog‘lovchi jadval)",
+      "ru": "перекрёстная таблица (таблица сопряжённости)",
+      "exampleTr": "Eğitim düzeyi ile kitap okuma sıklığını birlikte gösteren çapraz tablo, çarpıcı bir ilişkiyi gözler önüne seriyor.",
+      "exampleUz": "Ta’lim darajasi bilan kitob o‘qish chastotasini birga ko‘rsatuvchi kesishma jadval hayratlanarli bog‘liqlikni namoyon etmoqda.",
+      "exampleRu": "Перекрёстная таблица, сопоставляющая уровень образования и частоту чтения книг, наглядно раскрывает впечатляющую взаимосвязь.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_044",
+      "lemma": "satır",
+      "pos": "isim",
+      "uz": "qator (jadvallarda gorizontal qator)",
+      "ru": "строка (в таблице или тексте)",
+      "exampleTr": "Tablonun en altındaki toplam satırı, beş bölgedeki yıllık enerji tasarrufunun kümülatif değerini vermektedir.",
+      "exampleUz": "Jadvalning eng pastidagi jami qatori beshta hududdagi yillik energiya tejamkorligining umumiy qiymatini beradi.",
+      "exampleRu": "Итоговая строка в самом низу таблицы показывает суммарную годовую экономию энергии по пяти регионам.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_045",
+      "lemma": "sütun",
+      "pos": "isim",
+      "uz": "ustun (jadvallarda vertikal ustun)",
+      "ru": "столбец, колонка",
+      "exampleTr": "Sağdaki üçüncü sütun, önceki yıla kıyasla kaydedilen yüzdelik değişim oranlarını net biçimde sıralıyor.",
+      "exampleUz": "O‘ng tomondagi uchinchi ustun o‘tgan yilga nisbatan qayd etilgan foizli o‘zgarish ko‘rsatkichlarini aniq tartibda ko‘rsatadi.",
+      "exampleRu": "Третий столбец справа чётко перечисляет процентные темпы изменений по сравнению с предыдущим годом.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_046",
+      "lemma": "dipnot",
+      "pos": "isim",
+      "uz": "havola, satr osti izohi",
+      "ru": "сноска, примечание внизу страницы",
+      "exampleTr": "Tablonun altındaki dipnot, 2021 verilerinin geçici tahmin niteliği taşıdığını okura hatırlatmaktadır.",
+      "exampleUz": "Jadval ostidagi havola 2021-yil ma’lumotlari dastlabki taxmin xususiyatiga ega ekanini o‘quvchiga eslatib turadi.",
+      "exampleRu": "Сноска под таблицей напоминает читателю, что данные за 2021 год носят предварительный оценочный характер.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_047",
+      "lemma": "metodoloji",
+      "pos": "isim",
+      "uz": "metodologiya, tadqiqot uslubiyati",
+      "ru": "методология",
+      "exampleTr": "Makalenin metodoloji bölümünde katılımcıların nasıl seçildiği ve verilerin hangi yazılımla çözümlendiği açıklanıyor.",
+      "exampleUz": "Maqolaning metodologiya bo‘limida ishtirokchilar qanday tanlangani va ma’lumotlar qaysi dasturda tahlil qilingani izohlanadi.",
+      "exampleRu": "В разделе методологии статьи объясняется, как отбирались участники и с помощью какой программы анализировались данные.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_048",
+      "lemma": "literatür taraması",
+      "pos": "tamlama",
+      "uz": "ilmiy adabiyotlar sharhi / tahlili",
+      "ru": "обзор литературы",
+      "exampleTr": "Kapsamlı bir literatür taraması yapmak, aynı konuda daha önce hangi soruların yanıtlandığını görmeyi sağlar.",
+      "exampleUz": "Keng qamrovli ilmiy adabiyotlar tahlilini o‘tkazish ayni mavzuda avval qaysi savollarga javob berilganini ko‘rish imkonini beradi.",
+      "exampleRu": "Подробный обзор литературы позволяет увидеть, на какие вопросы по данной теме уже были даны ответы ранее.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_049",
+      "lemma": "araştırma sorusu",
+      "pos": "tamlama",
+      "uz": "tadqiqot savoli",
+      "ru": "исследовательский вопрос",
+      "exampleTr": "Net ve odaklanmış bir araştırma sorusu belirlemek, toplanacak verilerin sınırlarını doğru çizmek için şarttır.",
+      "exampleUz": "Aniq va maqsadga yo‘naltirilgan tadqiqot savolini belgilash yig‘iladigan ma’lumotlar chegarasini to‘g‘ri chizish uchun zarur.",
+      "exampleRu": "Чёткая и сфокусированная формулировка исследовательского вопроса необходима для правильного определения границ собираемых данных.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_050",
+      "lemma": "sınırlılık",
+      "pos": "isim",
+      "uz": "cheklov, tadqiqot doirasidagi cheklanganlik",
+      "ru": "ограничение (исследования)",
+      "exampleTr": "Yazarlar, çalışmanın yalnızca büyük şehirleri kapsamasını sonuç bölümünde dürüstçe bir sınırlılık olarak belirtti.",
+      "exampleUz": "Mualliflar tadqiqotning faqat yirik shaharlarni qamrab olganini xulosa bo‘limida xolisona cheklov sifatida qayd etdi.",
+      "exampleRu": "В заключительном разделе авторы честно указали в качестве ограничения то, что исследование охватывало лишь крупные города.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_051",
+      "lemma": "veriye dayanmak",
+      "pos": "fiil",
+      "uz": "ma’lumotlarga tayanmoq, dalilga asoslanmoq",
+      "ru": "опираться на данные",
+      "exampleTr": "Kişisel izlenimler yerine güncel istatistiksel veriye dayanan politikalar, toplumsal sorunları çözmede çok daha başarılı olur.",
+      "exampleUz": "Shaxsiy taassurotlar o‘rniga dolzarb statistik ma’lumotlarga tayanadigan siyosat ijtimoiy muammolarni hal qilishda ancha samarali bo‘ladi.",
+      "exampleRu": "Политика, опирающаяся на актуальные статистические данные вместо личных впечатлений, гораздо успешнее решает социальные задачи.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_052",
+      "lemma": "anlamlı fark",
+      "pos": "tamlama",
+      "uz": "sezilarli / statistik jihatdan muhim farq",
+      "ru": "значимое различие",
+      "exampleTr": "Analiz sonuçları, yüz yüze ve hibrit grupların başarı ortalamaları arasında istatistiksel açıdan anlamlı bir fark olmadığını gösterdi.",
+      "exampleUz": "Tahlil natijalari an’anaviy va gibrid guruhlarning o‘rtacha natijalari o‘rtasida statistik jihatdan sezilarli farq yo‘qligini ko‘rsatdi.",
+      "exampleRu": "Результаты анализа показали отсутствие статистически значимого различия в средней успеваемости очной и гибридной групп.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_053",
+      "lemma": "ters orantı",
+      "pos": "tamlama",
+      "uz": "teskari proporsionallik",
+      "ru": "обратная пропорциональность",
+      "exampleTr": "Araştırma bulguları, günlük ekran süresi ile gece uyku kalitesi arasında belirgin bir ters orantı bulunduğunu doğruluyor.",
+      "exampleUz": "Tadqiqot natijalari kunlik ekran vaqti bilan tungi uyqu sifati o‘rtasida aniq teskari proporsionallik borligini tasdiqlaydi.",
+      "exampleRu": "Выводы исследования подтверждают наличие выраженной обратной пропорциональности между экранным временем и качеством ночного сна.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_054",
+      "lemma": "doğru orantı",
+      "pos": "tamlama",
+      "uz": "to‘g‘ri proporsionallik",
+      "ru": "прямая пропорциональность",
+      "exampleTr": "Tablodaki rakamlar, düzenli spor yapma sıklığı ile genel sağlık memnuniyeti arasında güçlü bir doğru orantı olduğunu gösteriyor.",
+      "exampleUz": "Jadvaldagi raqamlar muntazam sport bilan shug‘ullanish chastotasi va umumiy salomatlikdan qoniqish o‘rtasida kuchli to‘g‘ri proporsionallik borligini ko‘rsatadi.",
+      "exampleRu": "Цифры в таблице демонстрируют сильную прямую пропорциональность между регулярностью занятий спортом и удовлетворённостью здоровьем.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_055",
+      "lemma": "sapma",
+      "pos": "isim",
+      "uz": "og‘ish, kutilgan ko‘rsatkichdan chetlanish",
+      "ru": "отклонение",
+      "exampleTr": "Beklenen yıllık büyüme hedefinden yaşanan beş puanlık sapma, enerji maliyetlerindeki beklenmedik artışla açıklandı.",
+      "exampleUz": "Kutilgan yillik o‘sish maqsadidan yuzaga kelgan besh bandlik og‘ish energiya xarajatlarining kutilmaganda oshishi bilan izohlandi.",
+      "exampleRu": "Отклонение на пять пунктов от планового годового показателя роста объяснили неожиданным скачком цен на энергоносители.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_056",
+      "lemma": "örtüşmek",
+      "pos": "fiil",
+      "uz": "mos kelmoq, ustma-ust tushmoq",
+      "ru": "совпадать, согласовываться, пересекаться",
+      "exampleTr": "Yeni saha çalışmasının verileri, önceki yıl yayımlanan uluslararası raporun temel sonuçlarıyla büyük ölçüde örtüşüyor.",
+      "exampleUz": "Yangi dala tadqiqoti ma’lumotlari o‘tgan yili e’lon qilingan xalqaro hisobotning asosiy xulosalari bilan katta darajada mos keladi.",
+      "exampleRu": "Данные нового полевого исследования в значительной степени совпадают с ключевыми выводами прошлогоднего международного отчёта.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_057",
+      "lemma": "tahlil etmek",
+      "pos": "fiil",
+      "uz": "tahlil qilmoq, chuqur tahlildan o‘tkazmoq",
+      "ru": "анализировать, подвергать разбору",
+      "exampleTr": "Ekonomistler, enflasyon rakamlarını yalnızca tek bir aya bakarak değil on iki aylık eğilimleri tahlil ederek yorumlar.",
+      "exampleUz": "Iqtisodchilar inflyatsiya raqamlarini faqat bir oyga qarab emas, balki o‘n ikki oylik tendensiyalarni tahlil qilib sharhlaydi.",
+      "exampleRu": "Экономисты интерпретируют данные по инфляции, анализируя двенадцатимесячную динамику, а не показатели одного месяца.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_25_058",
+      "lemma": "irdelemek",
+      "pos": "fiil",
+      "uz": "sinchiklab tekshirmoq, chuqur tadqiq qilmoq",
+      "ru": "тщательно разбирать, детально исследовать",
+      "exampleTr": "Bu makale, genç işsizliğinin arkasındaki yapısal etkenleri güncel istihdam tabloları ışığında ayrıntılı biçimde irdeliyor.",
+      "exampleUz": "Ushbu maqola yoshlar ishsizligi ortidagi tarkibiy omillarni dolzarb bandlik jadvallari asosida batafsil tadqiq qiladi.",
+      "exampleRu": "В этой статье подробно исследуются структурные факторы молодёжной безработицы в свете актуальных таблиц занятости.",
+      "topic": "Statistik jadval va tadqiqot xulosalariga tayangan tahliliy matn o‘qish",
+      "cefrLevel": "B2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_b2_25_1",
+      "front": "Örneklem",
+      "ipa": "[ör-nek-LEM]",
+      "partOfSpeech": "isim",
+      "backUz": "Tanlanma (bosh to‘plamdan tadqiqot uchun tanlab olingan guruh)",
+      "backRu": "Выборка (статистическая)",
+      "example": "On sekiz ilden seçilen dört bin sekiz yüz hanelik örneklem, ulusal evren üzerinde yüksek bir temsil gücü sunuyor.",
+      "exampleUz": "O‘n sakkiz viloyatdan tanlangan to‘rt ming sakkiz yuz oilalik tanlanma milliy bosh to‘plam bo‘yicha yuqori reprezentativlik beradi.",
+      "exampleRu": "Выборка из четырёх тысяч восьмисот семей из восемнадцати провинций обеспечивает высокую репрезентативность для генеральной совокупности."
+    },
+    {
+      "id": "fc_tr_b2_25_2",
+      "front": "Korelasyon",
+      "ipa": "[ko-re-las-YON]",
+      "partOfSpeech": "isim",
+      "backUz": "Korrelyatsiya, ikki ko‘rsatkich o‘rtasidagi o‘zaro statistik bog‘liqlik",
+      "backRu": "Корреляция, статистическая взаимосвязь",
+      "example": "İki değişken arasında güçlü bir korelasyon bulunması, birinin diğerine doğrudan neden olduğu anlamına gelmez.",
+      "exampleUz": "Ikki o‘zgaruvchi o‘rtasida kuchli korrelyatsiya bo‘lishi biri ikkinchisiga bevosita sabab bo‘lganini anglatmaydi.",
+      "exampleRu": "Наличие сильной корреляции между двумя переменными не означает, что одна напрямую вызывает другую."
+    },
+    {
+      "id": "fc_tr_b2_25_3",
+      "front": "Nedensellik",
+      "ipa": "[ne-den-sel-LİK]",
+      "partOfSpeech": "isim",
+      "backUz": "Sababiyat, sabab-oqibat bog‘liqligi",
+      "backRu": "Причинность, причинно-следственная связь",
+      "example": "Araştırma ekibi, nedensellik ilişkisini sınamak için rastgele atanan deney ve kontrol grupları oluşturdu.",
+      "exampleUz": "Tadqiqot jamoasi sabab-oqibat bog‘liqligini sinash uchun tasodifiy ajratilgan tajriba va nazorat guruhlarini tuzdi.",
+      "exampleRu": "Исследовательская группа создала случайные экспериментальную и контрольную группы для проверки причинной связи."
+    },
+    {
+      "id": "fc_tr_b2_25_4",
+      "front": "Çapraz tablo",
+      "ipa": "[çap-RAZ tab-lo]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Kesishma jadval (ikki yoki undan ortiq o‘zgaruvchini qator va ustunlarda bog‘lovchi jadval)",
+      "backRu": "Перекрёстная таблица (таблица сопряжённости)",
+      "example": "Çapraz tablonun satır ve sütunları dikkatle incelendiğinde gelir grupları arasındaki fark açıkça görülür.",
+      "exampleUz": "Kesishma jadvalning qator va ustunlari diqqat bilan ko‘rilganda daromad guruhlari o‘rtasidagi farq yaqqol ko‘rinadi.",
+      "exampleRu": "При внимательном изучении строк и столбцов перекрёстной таблицы разница между доходными группами становится очевидной."
+    },
+    {
+      "id": "fc_tr_b2_25_5",
+      "front": "Aykırı değer",
+      "ipa": "[ay-kı-RI de-yer]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Chetdagi anomal qiymat (o‘rtachani buzib yuboruvchi keskin farqli qiymat)",
+      "backRu": "Выброс, аномальное значение (outlier)",
+      "example": "En üst gelir dilimindeki birkaç aykırı değer, dağılımın ortalamasını medyandan beş puan yukarı çekti.",
+      "exampleUz": "Eng yuqori daromad ulushidagi bir nechta anomal qiymat taqsimot o‘rtachasini medianadan besh punkt yuqoriga tortdi.",
+      "exampleRu": "Несколько выбросов в верхнем доходном сегменте сдвинули среднее распределения на пять пунктов выше медианы."
+    },
+    {
+      "id": "fc_tr_b2_25_6",
+      "front": "Seçim yanlılığı",
+      "ipa": "[se-ÇİM yan-lı-lı-ı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Tanlashdagi noxolislik / og‘ishma (selection bias)",
+      "backRu": "Ошибка отбора, смещение выборки",
+      "example": "Yalnızca çevrim içi yürütülen anketlerde yaşlı nüfusun dışarıda kalması ciddi bir seçim yanlılığı yaratır.",
+      "exampleUz": "Faqat onlayn o‘tkaziladigan so‘rovnomalarda keksa aholining chetda qolishi jiddiy tanlash noxolisligini keltirib chiqaradi.",
+      "exampleRu": "Исключение пожилого населения в исключительно онлайн-опросах создаёт серьёзную ошибку отбора."
+    },
+    {
+      "id": "fc_tr_b2_25_7",
+      "front": "Örtüşmek",
+      "ipa": "[ör-tüş-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Mos kelmoq, ustma-ust tushmoq (-la bilan boshqariladi)",
+      "backRu": "Совпадать, согласовываться (+ с послелогом ile/-la)",
+      "example": "Üç yıllık boylamsal çalışmanın temel bulguları, uluslararası literatür taramasıyla büyük ölçüde örtüşmektedir.",
+      "exampleUz": "Uch yillik longityud tadqiqotning asosiy xulosalari xalqaro ilmiy adabiyotlar sharhi bilan katta darajada mos kelmoqda.",
+      "exampleRu": "Основные выводы трёхлетнего лонгитюдного исследования в значительной степени согласуются с международным обзором литературы."
+    },
+    {
+      "id": "fc_tr_b2_25_8",
+      "front": "İrdelemek",
+      "ipa": "[ir-de-le-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Sinchiklab tekshirmoq, chuqur va mayda tafsilotlarigacha tadqiq qilmoq",
+      "backRu": "Тщательно разбирать, детально исследовать",
+      "example": "Raporu yayımlamadan önce tüm dipnotları ve metodolojik sınırlılıkları bağımsız uzmanlarla birlikte irdeledik.",
+      "exampleUz": "Hisobotni e’lon qilishdan oldin barcha satr osti izohlari va metodologik cheklovlarni mustaqil mutaxassislar bilan birga sinchiklab tekshirdik.",
+      "exampleRu": "Перед публикацией отчёта мы вместе с независимыми экспертами детально разобрали все сноски и методологические ограничения."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_b2_25_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Gazeteci: Sadece üniversite öğrencilerine gönderilen iki yüz elli kişilik çevrim içi ankette her gün kahve içenlerin ortalama geliri daha yüksek çıktı. Demek ki kahve tüketimi geliri doğrudan artırıyor, bunu hemen manşete çekelim!",
+        "İstatistik Uzmanı: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Statistika mutaxassisining «seçim yanlılığı», «temsil gücü» va «korelasyon / nedensellik» farqini aniq tushuntiruvchi eng asosli B2 javobini tanlang:",
+      "textRu": "Выберите наиболее аргументированный ответ статистика уровня B2, точно объясняющий смещение отбора, репрезентативность и разницу между корреляцией и причинностью:",
+      "options": [
+        "Acele etmeyelim; yalnızca öğrencilere ulaşan bu örneklem hem seçim yanlılığı taşıyor hem de ulusal evreni temsil etmiyor. Üstelik bu veri ancak bir korelasyon gösterebilir; kontrol grubu ve medyan analizi olmadan nedensellik iddia edilemez.",
+        "Harika bir manşet olur; zaten iki yüz elli kişilik anket bütün evrenin kesin ölçüm hatasını sıfırlar ve korelasyon her zaman nedensellik demektir.",
+        "Dipnotları tamamen silelim ki okurların kafası karışmasın; aykırı değerler ne kadar çoksa ortalama o kadar güvenilir olur.",
+        "Kesitsel çalışmalar her zaman boylamsal çalışmalardan daha güçlüdür, o yüzden tek bir ankete bakarak kesin yasa çıkarabiliriz."
+      ],
+      "correctIndex": 0,
+      "explanation": "Mutaxassis uchta asosiy statistik xatoni fosh etadi: 1) faqat talabalar = «seçim yanlılığı» va «temsil gücü» yetishmasligi; 2) «korelasyon ≠ nedensellik»; 3) «kontrol grubu» va «medyan» tahlilisiz qat’iy da’vo qilib bo‘lmaydi.",
+      "explanationRu": "Эксперт указывает на три ключевые ошибки: смещение отбора («seçim yanlılığı»), отсутствие репрезентативности («temsil gücü») и подмену корреляции причинностью без контрольной группы и анализа медианы.",
+      "explanations": [
+        "To‘g‘ri! Barcha metodologik e’tirozlar ilmiy va B2 registriga mukammal mos.",
+        "250 kishilik onlayn talabalar so‘rovnomasi xatolikni nolga tushirmaydi, korrelyatsiya esa sababiyat degani emas.",
+        "Satr osti izohlarini («dipnot») o‘chirish va anomal qiymatlarga tayanish tahlilni buzadi.",
+        "Uzoq muddatli «boylamsal çalışma» va nazorat guruhi sababiyatni sinashda bir lahzalik kesim («kesitsel») so‘rovnomasidan kuchliroqdir."
+      ]
+    },
+    {
+      "id": "q_tr_b2_25_m2",
+      "skillDomain": "reading",
+      "questionType": "word_match",
+      "difficulty": "medium",
+      "text": "Statistik hisobot va metodologiya atamalarini ularning aniq o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте термины статистических отчётов и методологии с их точными значениями:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "boylamsal çalışma",
+          "right": "bir xil guruhni uzoq vaqt davomida takroran kuzatib boruvchi tadqiqot"
+        },
+        {
+          "id": "p2",
+          "left": "aykırı değer",
+          "right": "umumiy taqsimotdan keskin ajralib, o‘rtachani siljituvchi anomal qiymat"
+        },
+        {
+          "id": "p3",
+          "left": "çapraz tablo",
+          "right": "ikki ko‘rsatkichni qator va ustunlar kesishmasida qiyoslovchi jadval"
+        },
+        {
+          "id": "p4",
+          "left": "tekrarlanabilirlik",
+          "right": "xuddi shu metodologiya bilan mustaqil tadqiqotda o‘xshash natija olish imkoniyati"
+        }
+      ],
+      "explanation": "«boylamsal çalışma» = uzoq muddatli kuzatuv tadqiqoti, «aykırı değer» = anomal qiymat, «çapraz tablo» = kesishma jadval, «tekrarlanabilirlik» = qayta takrorlanuvchanlik.",
+      "explanationRu": "boylamsal çalışma — лонгитюдное исследование, aykırı değer — выброс, çapraz tablo — перекрёстная таблица, tekrarlanabilirlik — воспроизводимость."
+    },
+    {
+      "id": "q_tr_b2_25_m3",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "«Tablo», «anket» va «bulgu» so‘zlari haqiqiy turkcha ilmiy-tahliliy ma’nosida qaysi gapda 100% TO‘G‘RI qo‘llangan?",
+      "textRu": "В каком предложении слова «tablo», «anket» и «bulgu» употреблены в своих истинных турецких аналитических значениях?",
+      "options": [
+        "Saha anketinden elde edilen veriler çapraz tabloda sınıflandırıldı ve temel araştırma bulguları dipnotlarla birlikte yayımlandı.",
+        "Havaalanındaki uçuş anketine bakıp elektronik tabloda ateşimizin bulgusunu ölçtük.",
+        "Yeni işe girerken insan kaynaklarına iki sayfalık bir çapraz tablo verip duvardaki bulguyu seyrettik.",
+        "Sokak röportajında herkesin kişisel öz geçmiş anketini stadyum tablosuna yansıtarak semptom bulgusu çizdik."
+      ],
+      "correctIndex": 0,
+      "explanation": "«saha anketi» = dala so‘rovnomasi, «çapraz tablo» = kesishma statistik jadval, «araştırma bulguları» = tadqiqotda aniqlangan ilmiy dalillar/xulosalar.",
+      "explanationRu": "«saha anketi» — полевой опрос, «çapraz tablo» — перекрёстная таблица, «araştırma bulguları» — научные выводы исследования.",
+      "explanations": [
+        "To‘g‘ri! Uchala so‘z ham (anket, tablo, bulgu) haqiqiy turkcha tahliliy ma’nosida qo‘llangan.",
+        "Aeroportdagi parvoz ekrani «elektronik pano» deyiladi; «uçuş anketi» va «ateşin bulgusu» ma’nosiz.",
+        "Ishga kirishdagi shaxsiy varaq «kişisel bilgi formu» deyiladi, «çapraz tablo» emas.",
+        "Stadion ekrani «elektronik pano», kasallik alomati esa «belirti» dir."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_b2_25_reinf",
+    "skillDomain": "reading",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Rejasiz xarajatlar bilan jamg‘arma o‘rtasida teskari proporsionallik, moliyaviy savodxonlik bilan esa to‘g‘ri proporsionallik bor; biroq satr osti izohlari o‘rganilmagan taqdirda jadvaldagi cheklovlar ko‘zdan qochishi mumkin» gapining eng aniq turkcha ifodasi qaysi?",
+    "textRu": "Закрепление: выберите наиболее точный турецкий перевод фразы «Между незапланированными расходами и сбережениями наблюдается обратная пропорциональность, а с финансовой грамотностью — прямая; однако если не изучить сноски, ограничения таблицы можно упустить»:",
+    "options": [
+      "Plansız harcamalarla tasarruf arasında ters orantı, finansal okuryazarlıkla ise doğru orantı vardır; ne var ki dipnotlar incelenmediği takdirde tablodaki sınırlılıklar gözden kaçabilir.",
+      "Plansız harcamalarla tasarruf arasında doğru orantı, finansal okuryazarlıkla ise ters orantı vardır çünkü dipnotlar incelenirse seçim yanlılığı artar.",
+      "Plansız harcamalarla tasarruf arasında aykırı değer, finansal okuryazarlıkla ise eksik veri vardır; oysaki satırlar silindiği takdirde geçerlilik yükselir.",
+      "Plansız harcamalarla tasarruf arasında ölçüm hatası, finansal okuryazarlıkla ise kesitsel çalışma vardır; buna karşılık evren küçüldükçe temsil gücü artar."
+    ],
+    "correctIndex": 0,
+    "explanation": "«ters orantı» (teskari proporsionallik), «doğru orantı» (to‘g‘ri proporsionallik), «ne var ki» (biroq), «dipnotlar incelenmediği takdirde» (satr osti izohlari o‘rganilmagan taqdirda) va «sınırlılıklar» (cheklovlar) asl ma’noga 100% mos.",
+    "explanationRu": "Все ключевые термины и связки («ters orantı», «doğru orantı», «ne var ki», «dipnotlar incelenmediği takdirde», «sınırlılıklar») переданы абсолютно точно.",
+    "explanations": [
+      "To‘g‘ri! Barcha statistik atamalar va B2 bog‘lovchilari mazmunga mukammal mos keladi.",
+      "«doğru orantı» va «ters orantı» o‘rinlari almashtirib yuborilgan, ikkinchi qism ham mantiqan zid.",
+      "«aykırı değer» va «eksik veri» proporsionallik tushunchasini bermaydi.",
+      "«ölçüm hatası» va «kesitsel çalışma» berilgan mazmunga mos emas."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "tablo",
+      "turkishMeaningUz": "statistik jadval (çapraz tablo); rassomlik kartinasi; umumiy manzara",
+      "turkishMeaningRu": "статистическая таблица; картина; общая картина",
+      "uzbekLookalike": "tablo",
+      "uzbekMeaning": "aeroport/stadiondagi elektron axborot ekrani (TR: elektronik pano / ekran)",
+      "exampleTr": "Rapordaki çapraz tablo, gelir dilimlerine göre tasarruf oranlarını satır ve sütunlarda karşılaştırıyor."
+    },
+    {
+      "turkish": "anket",
+      "turkishMeaningUz": "sotsiologik va statistik so‘rovnoma",
+      "turkishMeaningRu": "социологический или статистический опрос, анкета-опросник",
+      "uzbekLookalike": "anketa",
+      "uzbekMeaning": "ko‘pincha ishga kirishdagi shaxsiy ma’lumotnoma varaqasi (TR: kişisel bilgi formu / öz geçmiş)",
+      "exampleTr": "On sekiz ilde yürütülen saha anketine dört bin sekiz yüz hane katıldı."
+    },
+    {
+      "turkish": "bulgu",
+      "turkishMeaningUz": "ilmiy tadqiqotda aniqlangan dalil, xulosa («bulmak» fe’lidan)",
+      "turkishMeaningRu": "научный вывод, установленный исследованием факт",
+      "uzbekLookalike": "belgi",
+      "uzbekMeaning": "alomat, nishona, simptom (TR: belirti / işaret)",
+      "exampleTr": "Boylamsal çalışmanın temel bulguları uluslararası literatür taramasıyla örtüşüyor."
+    }
+  ],
+  "coversAuditGaps": [
+    "Critical reading of B2 Turkish analytical reports backed by cross-tabulations (çapraz tablo, satır, sütun, dipnot) and methodological disclosures (sınırlılık, seçim yanlılığı, ölçüm hatası)",
+    "Distinguishing statistical measures and inference concepts (ortalama vs medyan, standart sapma, aykırı değer, güven aralığı, istatistiksel anlamlılık, korelasyon vs nedensellik, deney/kontrol grubu)",
+    "B2 academic reading syntax combining impersonal passive (veriye dayanılmadan varılamaz), double causatives (doğrulattırmak, kodlattırmak, incelettirmek), and concessive/conditional discourse connectors"
+  ],
+  "culturalNoteUz": "Turkiyada iqtisodiy va ijtimoiy tahlil matbuotida TÜİK (Türkiye İstatistik Kurumu), universitet tadqiqot markazlari va mustaqil observatoriyalarning hisobotlari keng muhokama qilinadi. Bunday maqolalarda «çapraz tablo» dan keyin albatta «metodoloji notu» va «dipnot» qismlarini o‘qish odati bor; tajribali turk o‘quvchilari «ortalama» bilan «medyan» farqini tekshirmasdan sarlavhadagi raqamlarga shoshilib xulosa chiqarmaydi.",
+  "culturalNoteRu": "В турецкой экономической и аналитической прессе широко обсуждаются отчёты TÜİK (Института статистики Турции), университетских центров и независимых обсерваторий. При чтении таких публикаций принято обязательно сверять «metodoloji notu» и «dipnot», а также сопоставлять «ortalama» и «medyan», прежде чем доверять цифрам в заголовке.",
+  "reviewStatus": "published"
+}

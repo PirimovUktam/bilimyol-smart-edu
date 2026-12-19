@@ -20336,6 +20336,1494 @@
     }
   },
   {
+    "lessonId": "lesson_tr_b2_23",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_23_1",
+      "front": "Hâkim",
+      "backUz": "Sudya (shahar hokimi EMAS! Shahar hokimi = belediye başkanı)",
+      "backRu": "Судья (НЕ мэр! Мэр — belediye başkanı)",
+      "ipa": "[HA:-kim]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "B2",
+      "example": "Hâkim, duruşmada her iki tarafın bilirkişi raporlarını dinledikten sonra gerekçeli hükmünü açıkladı.",
+      "exampleUz": "Sudya sud majlisida har ikki tomonning ekspertiza hisobotlarini tinglagach, asoslangan hukmini e’lon qildi.",
+      "exampleRu": "Выслушав на заседании экспертные заключения обеих сторон, судья огласил мотивированное решение.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_23_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_legal_office.png",
+      "alt": "Huquq idorasida jamoat manfaatini himoya qiluvchi advokat, mahalla raisi (muhtar) va fuqarolik uyushmasi vakilining shaharsozlik rejasi va sud hujjatlari ustidagi maslahat yig‘ilishi.",
+      "altRu": "Рабочая встреча адвоката, старосты квартала (мухтара) и координатора общественной ассоциации в юридическом офисе над градостроительным планом и судебными документами.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_23",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_23_2",
+      "front": "Savcı",
+      "backUz": "Prokuror (sovchi EMAS! Sovchi = görücü / dünür)",
+      "backRu": "Прокурор (НЕ сват! Сват — görücü / dünür)",
+      "ipa": "[sav-CI]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "B2",
+      "example": "Cumhuriyet savcısı, ruhsatsız yıkım şikâyeti üzerine kapsamlı bir soruşturma başlattı.",
+      "exampleUz": "Respublika prokurori ruxsatsiz buzish shikoyati yuzasidan keng ko‘lamli tergov boshladi.",
+      "exampleRu": "Прокурор республики начал масштабное расследование по жалобе на несанкционированный снос.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_23_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_legal_office.png",
+      "alt": "Huquq idorasida jamoat manfaatini himoya qiluvchi advokat, mahalla raisi (muhtar) va fuqarolik uyushmasi vakilining shaharsozlik rejasi va sud hujjatlari ustidagi maslahat yig‘ilishi.",
+      "altRu": "Рабочая встреча адвоката, старосты квартала (мухтара) и координатора общественной ассоциации в юридическом офисе над градостроительным планом и судебными документами.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_23",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_23_3",
+      "front": "Temyiz",
+      "backUz": "Kassatsiya, yuqori sud instansiyasiga shikoyat qilish",
+      "backRu": "Кассация, обжалование в вышестоящем суде",
+      "ipa": "[tem-YİZ]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "B2",
+      "example": "Yerel mahkemenin kararını hukuka aykırı bulan avukatlar, yasal süre içinde temyiz başvurusunda bulundu.",
+      "exampleUz": "Mahalliy sud qarorini qonunga zid deb topgan advokatlar qonuniy muddat ichida kassatsiya shikoyati kiritdi.",
+      "exampleRu": "Адвокаты, посчитавшие решение местного суда неправомерным, в установленный срок подали кассационную жалобу.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_23_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_legal_office.png",
+      "alt": "Huquq idorasida jamoat manfaatini himoya qiluvchi advokat, mahalla raisi (muhtar) va fuqarolik uyushmasi vakilining shaharsozlik rejasi va sud hujjatlari ustidagi maslahat yig‘ilishi.",
+      "altRu": "Рабочая встреча адвоката, старосты квартала (мухтара) и координатора общественной ассоциации в юридическом офисе над градостроительным планом и судебными документами.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_23",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_23_4",
+      "front": "Yaptırım",
+      "backUz": "Sanksiya, ma’muriy yoki huquqiy jazo chorasi",
+      "backRu": "Санкция, мера юридического или административного воздействия",
+      "ipa": "[yap-tı-RIM]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "B2",
+      "example": "İmar kurallarını ihlal eden firmalara caydırıcı idari yaptırım uygulanması kararlaştırıldı.",
+      "exampleUz": "Shaharsozlik qoidalarini buzgan firmalarga ta’sirchan ma’muriy jazo chorasi qo‘llanishi belgilandi.",
+      "exampleRu": "Было решено применять строгие административные санкции к компаниям, нарушающим нормы застройки.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_23_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_legal_office.png",
+      "alt": "Huquq idorasida jamoat manfaatini himoya qiluvchi advokat, mahalla raisi (muhtar) va fuqarolik uyushmasi vakilining shaharsozlik rejasi va sud hujjatlari ustidagi maslahat yig‘ilishi.",
+      "altRu": "Рабочая встреча адвоката, старосты квартала (мухтара) и координатора общественной ассоциации в юридическом офисе над градостроительным планом и судебными документами.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_23",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_23_5",
+      "front": "Bilgi edinme hakkı",
+      "backUz": "Axborot olish huquqi (davlat va munitsipal idoralardan rasmiy ma’lumot so‘rash)",
+      "backRu": "Право на получение официальной информации от госорганов",
+      "ipa": "[bil-Gİ e-din-me hak-kı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "B2",
+      "example": "Yurttaşlar, bilgi edinme hakkı kapsamında belediyenin ihale ve harcama kayıtlarını talep edebilir.",
+      "exampleUz": "Fuqarolar axborot olish huquqi doirasida munitsipalitetning tender va xarajat qaydlarini talab qilishi mumkin.",
+      "exampleRu": "В рамках права на получение информации граждане могут запрашивать данные о тендерах и расходах муниципалитета.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_23_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_legal_office.png",
+      "alt": "Huquq idorasida jamoat manfaatini himoya qiluvchi advokat, mahalla raisi (muhtar) va fuqarolik uyushmasi vakilining shaharsozlik rejasi va sud hujjatlari ustidagi maslahat yig‘ilishi.",
+      "altRu": "Рабочая встреча адвоката, старосты квартала (мухтара) и координатора общественной ассоциации в юридическом офисе над градостроительным планом и судебными документами.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_23",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_23_6",
+      "front": "Kamu yararı",
+      "backUz": "Jamiyat manfaati, umumxalq manfaati",
+      "backRu": "Общественное благо, публичный интерес",
+      "ipa": "[ka-MU ya-ra-rı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "B2",
+      "example": "Yeni imar planı hazırlanırken kısa vadeli ticari kazanç yerine uzun vadeli kamu yararı gözetilmelidir.",
+      "exampleUz": "Yangi shaharsozlik rejasi tuzilayotganda qisqa muddatli tijoriy foyda o‘rniga uzoq muddatli jamiyat manfaati ko‘zlanishi lozim.",
+      "exampleRu": "При разработке нового плана застройки следует учитывать долгосрочное общественное благо, а не краткосрочную коммерческую выгоду.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_23_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_legal_office.png",
+      "alt": "Huquq idorasida jamoat manfaatini himoya qiluvchi advokat, mahalla raisi (muhtar) va fuqarolik uyushmasi vakilining shaharsozlik rejasi va sud hujjatlari ustidagi maslahat yig‘ilishi.",
+      "altRu": "Рабочая встреча адвоката, старосты квартала (мухтара) и координатора общественной ассоциации в юридическом офисе над градостроительным планом и судебными документами.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_23",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_23_7",
+      "front": "Kentsel dönüşüm",
+      "backUz": "Shahar renovatsiyasi, eskirgan uy-joy va mavzelarni qayta qurish",
+      "backRu": "Городская реновация, обновление ветхой застройки",
+      "ipa": "[kent-SEL dö-nü-şüm]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "B2",
+      "example": "Depreme dayanıksız mahallelerde yürütülen kentsel dönüşüm, sakinlerin katılımıyla planlandığında güven kazanır.",
+      "exampleUz": "Zilzilaga chidamsiz mahallalarda olib borilayotgan shahar renovatsiyasi aholining ishtiroki bilan rejalashtirilganda ishonch qozonadi.",
+      "exampleRu": "Городская реновация в сейсмически уязвимых кварталах вызывает доверие, когда планируется с участием жителей.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_23_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_legal_office.png",
+      "alt": "Huquq idorasida jamoat manfaatini himoya qiluvchi advokat, mahalla raisi (muhtar) va fuqarolik uyushmasi vakilining shaharsozlik rejasi va sud hujjatlari ustidagi maslahat yig‘ilishi.",
+      "altRu": "Рабочая встреча адвоката, старосты квартала (мухтара) и координатора общественной ассоциации в юридическом офисе над градостроительным планом и судебными документами.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_23",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_23_8",
+      "front": "Kamulaştırma",
+      "backUz": "Davlat/jamoat ehtiyojlari uchun tovon to‘lab olib qo‘yish, ekspropriatsiya",
+      "backRu": "Экспроприация, изъятие недвижимости для общественных нужд с компенсацией",
+      "ipa": "[ka-mu-laş-tır-MA]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "B2",
+      "example": "Yeni tramvay hattının geçeceği parseller için gerçek piyasa değeri üzerinden kamulaştırma bedeli ödenecek.",
+      "exampleUz": "Yangi tramvay yo‘li o‘tadigan yer uchastkalari uchun haqiqiy bozor qiymati asosida ekspropriatsiya tovoni to‘lanadi.",
+      "exampleRu": "За участки по маршруту новой трамвайной линии будет выплачена компенсация за изъятие по реальной рыночной стоимости.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_23_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_legal_office.png",
+      "alt": "Huquq idorasida jamoat manfaatini himoya qiluvchi advokat, mahalla raisi (muhtar) va fuqarolik uyushmasi vakilining shaharsozlik rejasi va sud hujjatlari ustidagi maslahat yig‘ilishi.",
+      "altRu": "Рабочая встреча адвоката, старосты квартала (мухтара) и координатора общественной ассоциации в юридическом офисе над градостроительным планом и судебными документами.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_24",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_24_1",
+      "front": "Bilişsel yük",
+      "backUz": "Kognitiv yuklama, aqliy zo‘riqish (qisqa muddatli xotiraga tushadigan yuk)",
+      "backRu": "Когнитивная нагрузка (нагрузка на рабочую/кратковременную память)",
+      "ipa": "[bi-liş-SEL yük]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "B2",
+      "example": "Bir derste gereğinden fazla soyut kural vermek, öğrencilerin bilişsel yükünü artırarak anlamayı zorlaştırır.",
+      "exampleUz": "Bir darsda haddan tashqari ko‘p mavhum qoida berish o‘quvchilarning kognitiv yuklamasini oshirib, tushunishni qiyinlashtiradi.",
+      "exampleRu": "Подача избыточного числа абстрактных правил за один урок повышает когнитивную нагрузку учеников и затрудняет понимание.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_24_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitetning katta ma’ruza zalida (amfida) psixologiya professori, magistrant va pedagogika fakulteti talabasining kognitiv yuklama hamda faol ta’lim grafigi bo‘yicha interaktiv ma’ruza va savol-javob mashg‘uloti.",
+      "altRu": "Интерактивная лекция и сессия вопросов и ответов в университетском амфитеатре: профессор психологии, магистрант и студентка факультета педагогики обсуждают графики когнитивной нагрузки и активного обучения.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_24",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_24_2",
+      "front": "Güdülenme",
+      "backUz": "Motivatsiya, harakatga undovchi ichki kuch",
+      "backRu": "Мотивация, внутреннее побуждение к действию",
+      "ipa": "[gü-dü-len-ME]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "B2",
+      "example": "Konunun gerçek hayatla bağını gören öğrencilerde derse yönelik güdülenme belirgin biçimde yükselir.",
+      "exampleUz": "Mavzuning real hayot bilan bog‘liqligini ko‘rgan o‘quvchilarda darsga bo‘lgan motivatsiya yaqqol ortadi.",
+      "exampleRu": "У учащихся, видящих связь темы с реальной жизнью, мотивация к учёбе заметно возрастает.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_24_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitetning katta ma’ruza zalida (amfida) psixologiya professori, magistrant va pedagogika fakulteti talabasining kognitiv yuklama hamda faol ta’lim grafigi bo‘yicha interaktiv ma’ruza va savol-javob mashg‘uloti.",
+      "altRu": "Интерактивная лекция и сессия вопросов и ответов в университетском амфитеатре: профессор психологии, магистрант и студентка факультета педагогики обсуждают графики когнитивной нагрузки и активного обучения.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_24",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_24_3",
+      "front": "Öz yeterlilik",
+      "backUz": "O‘z kuchiga va qobiliyatiga ishonch (self-efficacy)",
+      "backRu": "Самоэффективность, вера в собственные способности справиться с задачей",
+      "ipa": "[öz ye-ter-li-LİK]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "B2",
+      "example": "Küçük hedefleri başarıyla tamamlamak, öğrencinin akademik öz yeterlilik inancını adım adım güçlendirir.",
+      "exampleUz": "Kichik maqsadlarni muvaffaqiyatli bajarish o‘quvchining akademik imkoniyatlariga bo‘lgan ishonchini bosqichma-bosqich mustahkamlaydi.",
+      "exampleRu": "Успешное выполнение небольших шагов постепенно укрепляет веру ученика в собственную академическую эффективность.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_24_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitetning katta ma’ruza zalida (amfida) psixologiya professori, magistrant va pedagogika fakulteti talabasining kognitiv yuklama hamda faol ta’lim grafigi bo‘yicha interaktiv ma’ruza va savol-javob mashg‘uloti.",
+      "altRu": "Интерактивная лекция и сессия вопросов и ответов в университетском амфитеатре: профессор психологии, магистрант и студентка факультета педагогики обсуждают графики когнитивной нагрузки и активного обучения.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_24",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_24_4",
+      "front": "Bilişsel çelişki",
+      "backUz": "Kognitiv dissonans (bilim/e’tiqod bilan amaliy xulq o‘rtasidagi ziddiyat)",
+      "backRu": "Когнитивный диссонанс (внутренний конфликт между убеждением и действием)",
+      "ipa": "[bi-liş-SEL çe-liş-ki]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "B2",
+      "example": "Düzenli çalışmanın önemini bildiği hâlde ödevini sürekli erteleyen öğrenci yoğun bir bilişsel çelişki yaşar.",
+      "exampleUz": "Muntazam o‘qishning muhimligini bilgani holda vazifasini doim keyinga suradigan talaba kuchli kognitiv dissonansni boshdan kechiradi.",
+      "exampleRu": "Студент, знающий о важности регулярных занятий, но постоянно откладывающий задания, испытывает сильный когнитивный диссонанс.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_24_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitetning katta ma’ruza zalida (amfida) psixologiya professori, magistrant va pedagogika fakulteti talabasining kognitiv yuklama hamda faol ta’lim grafigi bo‘yicha interaktiv ma’ruza va savol-javob mashg‘uloti.",
+      "altRu": "Интерактивная лекция и сессия вопросов и ответов в университетском амфитеатре: профессор психологии, магистрант и студентка факультета педагогики обсуждают графики когнитивной нагрузки и активного обучения.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_24",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_24_5",
+      "front": "Performans kaygısı",
+      "backUz": "Natija ko‘rsatish / imtihon xavotiri («qayg‘u / g‘am» EMAS!)",
+      "backRu": "Тревога перед оценкой / выступлением (НЕ «горе / печаль»!)",
+      "ipa": "[per-for-MANS kay-gı-sı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "B2",
+      "example": "Yüksek performans kaygısı yaşayan öğrenciler, bildikleri konuları bile sınav anında hatırlamakta güçlük çekebilir.",
+      "exampleUz": "Yuqori imtihon xavotirini boshdan kechiruvchi talabalar bilgan mavzularini ham imtihon paytida eslashda qiynalishi mumkin.",
+      "exampleRu": "Студенты с высокой тревогой перед оценкой могут испытывать трудности с припоминанием даже хорошо знакомых тем на экзамене.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_24_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitetning katta ma’ruza zalida (amfida) psixologiya professori, magistrant va pedagogika fakulteti talabasining kognitiv yuklama hamda faol ta’lim grafigi bo‘yicha interaktiv ma’ruza va savol-javob mashg‘uloti.",
+      "altRu": "Интерактивная лекция и сессия вопросов и ответов в университетском амфитеатре: профессор психологии, магистрант и студентка факультета педагогики обсуждают графики когнитивной нагрузки и активного обучения.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_24",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_24_6",
+      "front": "Erteleme davranışı",
+      "backUz": "Ishni keyinga surish odati, prokrastinatsiya («erta bajarish» EMAS!)",
+      "backRu": "Прокрастинация, привычка откладывать дела на потом (НЕ «рано»!)",
+      "ipa": "[er-te-le-ME dav-ra-nı-şı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "B2",
+      "example": "Araştırmalar, erteleme davranışının çoğu zaman tembellikten değil hata yapma korkusundan doğduğunu gösteriyor.",
+      "exampleUz": "Tadqiqotlar ishni keyinga surish odati ko‘pincha dangasalikdan emas, balki xato qilish qo‘rquvidan kelib chiqishini ko‘rsatmoqda.",
+      "exampleRu": "Исследования показывают, что прокрастинация чаще всего возникает не из-за лени, а из-за страха ошибиться.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_24_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitetning katta ma’ruza zalida (amfida) psixologiya professori, magistrant va pedagogika fakulteti talabasining kognitiv yuklama hamda faol ta’lim grafigi bo‘yicha interaktiv ma’ruza va savol-javob mashg‘uloti.",
+      "altRu": "Интерактивная лекция и сессия вопросов и ответов в университетском амфитеатре: профессор психологии, магистрант и студентка факультета педагогики обсуждают графики когнитивной нагрузки и активного обучения.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_24",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_24_7",
+      "front": "Rehberlik",
+      "backUz": "Psixologik-pedagogik maslahat va yo‘naltirish xizmati («rahbarlik» EMAS!)",
+      "backRu": "Психолого-педагогическое сопровождение и консультирование (НЕ руководство!)",
+      "ipa": "[reh-ber-LİK]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "B2",
+      "example": "Üniversitenin rehberlik merkezi, sınav kaygısı yaşayan öğrencilere ücretsiz bireysel görüşmeler sunuyor.",
+      "exampleUz": "Universitetning psixologik maslahat markazi imtihon xavotiri bor talabalarga bepul individual uchrashuvlar taklif qiladi.",
+      "exampleRu": "Университетский центр психологического сопровождения предлагает студентам с экзаменационной тревогой бесплатные индивидуальные консультации.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_24_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitetning katta ma’ruza zalida (amfida) psixologiya professori, magistrant va pedagogika fakulteti talabasining kognitiv yuklama hamda faol ta’lim grafigi bo‘yicha interaktiv ma’ruza va savol-javob mashg‘uloti.",
+      "altRu": "Интерактивная лекция и сессия вопросов и ответов в университетском амфитеатре: профессор психологии, магистрант и студентка факультета педагогики обсуждают графики когнитивной нагрузки и активного обучения.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_24",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_24_8",
+      "front": "Anlamlandırmak",
+      "backUz": "Mazmunini anglamoq, oldingi bilimlar bilan bog‘lab tushunmoq",
+      "backRu": "Осмысливать, придавать смысл через связь с опытом",
+      "ipa": "[an-lam-lan-dır-MAK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "B2",
+      "example": "Öğrenciler karmaşık kuramları günlük örneklerle anlamlandırdığında kalıcı öğrenme kendiliğinden gerçekleşir.",
+      "exampleUz": "Talabalar murakkab nazariyalarni kundalik misollar bilan mazmunan anglaganda mustahkam o‘zlashtirish o‘z-o‘zidan yuz beradi.",
+      "exampleRu": "Когда студенты осмысливают сложные теории через повседневные примеры, прочное усвоение происходит естественно.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_24_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitetning katta ma’ruza zalida (amfida) psixologiya professori, magistrant va pedagogika fakulteti talabasining kognitiv yuklama hamda faol ta’lim grafigi bo‘yicha interaktiv ma’ruza va savol-javob mashg‘uloti.",
+      "altRu": "Интерактивная лекция и сессия вопросов и ответов в университетском амфитеатре: профессор психологии, магистрант и студентка факультета педагогики обсуждают графики когнитивной нагрузки и активного обучения.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_25",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_25_1",
+      "front": "Örneklem",
+      "backUz": "Tanlanma (bosh to‘plamdan tadqiqot uchun tanlab olingan guruh)",
+      "backRu": "Выборка (статистическая)",
+      "ipa": "[ör-nek-LEM]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "B2",
+      "example": "On sekiz ilden seçilen dört bin sekiz yüz hanelik örneklem, ulusal evren üzerinde yüksek bir temsil gücü sunuyor.",
+      "exampleUz": "O‘n sakkiz viloyatdan tanlangan to‘rt ming sakkiz yuz oilalik tanlanma milliy bosh to‘plam bo‘yicha yuqori reprezentativlik beradi.",
+      "exampleRu": "Выборка из четырёх тысяч восьмисот семей из восемнадцати провинций обеспечивает высокую репрезентативность для генеральной совокупности.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_25_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_finance_economy.png",
+      "alt": "Iqtisodiy tadqiqot markazida direktor, katta statistik va iqtisodiy jurnalist ekrandagi kesishma jadval va uy xo‘jaliklari jamg‘arma hisobotini tahlil qilmoqda.",
+      "altRu": "В центре экономических исследований директор, старший статистик и экономический журналист анализируют на экране перекрёстную таблицу и отчёт о сбережениях домохозяйств.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_25",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_25_2",
+      "front": "Korelasyon",
+      "backUz": "Korrelyatsiya, ikki ko‘rsatkich o‘rtasidagi o‘zaro statistik bog‘liqlik",
+      "backRu": "Корреляция, статистическая взаимосвязь",
+      "ipa": "[ko-re-las-YON]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "B2",
+      "example": "İki değişken arasında güçlü bir korelasyon bulunması, birinin diğerine doğrudan neden olduğu anlamına gelmez.",
+      "exampleUz": "Ikki o‘zgaruvchi o‘rtasida kuchli korrelyatsiya bo‘lishi biri ikkinchisiga bevosita sabab bo‘lganini anglatmaydi.",
+      "exampleRu": "Наличие сильной корреляции между двумя переменными не означает, что одна напрямую вызывает другую.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_25_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_finance_economy.png",
+      "alt": "Iqtisodiy tadqiqot markazida direktor, katta statistik va iqtisodiy jurnalist ekrandagi kesishma jadval va uy xo‘jaliklari jamg‘arma hisobotini tahlil qilmoqda.",
+      "altRu": "В центре экономических исследований директор, старший статистик и экономический журналист анализируют на экране перекрёстную таблицу и отчёт о сбережениях домохозяйств.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_25",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_25_3",
+      "front": "Nedensellik",
+      "backUz": "Sababiyat, sabab-oqibat bog‘liqligi",
+      "backRu": "Причинность, причинно-следственная связь",
+      "ipa": "[ne-den-sel-LİK]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "B2",
+      "example": "Araştırma ekibi, nedensellik ilişkisini sınamak için rastgele atanan deney ve kontrol grupları oluşturdu.",
+      "exampleUz": "Tadqiqot jamoasi sabab-oqibat bog‘liqligini sinash uchun tasodifiy ajratilgan tajriba va nazorat guruhlarini tuzdi.",
+      "exampleRu": "Исследовательская группа создала случайные экспериментальную и контрольную группы для проверки причинной связи.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_25_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_finance_economy.png",
+      "alt": "Iqtisodiy tadqiqot markazida direktor, katta statistik va iqtisodiy jurnalist ekrandagi kesishma jadval va uy xo‘jaliklari jamg‘arma hisobotini tahlil qilmoqda.",
+      "altRu": "В центре экономических исследований директор, старший статистик и экономический журналист анализируют на экране перекрёстную таблицу и отчёт о сбережениях домохозяйств.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_25",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_25_4",
+      "front": "Çapraz tablo",
+      "backUz": "Kesishma jadval (ikki yoki undan ortiq o‘zgaruvchini qator va ustunlarda bog‘lovchi jadval)",
+      "backRu": "Перекрёстная таблица (таблица сопряжённости)",
+      "ipa": "[çap-RAZ tab-lo]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "B2",
+      "example": "Çapraz tablonun satır ve sütunları dikkatle incelendiğinde gelir grupları arasındaki fark açıkça görülür.",
+      "exampleUz": "Kesishma jadvalning qator va ustunlari diqqat bilan ko‘rilganda daromad guruhlari o‘rtasidagi farq yaqqol ko‘rinadi.",
+      "exampleRu": "При внимательном изучении строк и столбцов перекрёстной таблицы разница между доходными группами становится очевидной.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_25_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_finance_economy.png",
+      "alt": "Iqtisodiy tadqiqot markazida direktor, katta statistik va iqtisodiy jurnalist ekrandagi kesishma jadval va uy xo‘jaliklari jamg‘arma hisobotini tahlil qilmoqda.",
+      "altRu": "В центре экономических исследований директор, старший статистик и экономический журналист анализируют на экране перекрёстную таблицу и отчёт о сбережениях домохозяйств.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_25",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_25_5",
+      "front": "Aykırı değer",
+      "backUz": "Chetdagi anomal qiymat (o‘rtachani buzib yuboruvchi keskin farqli qiymat)",
+      "backRu": "Выброс, аномальное значение (outlier)",
+      "ipa": "[ay-kı-RI de-yer]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "B2",
+      "example": "En üst gelir dilimindeki birkaç aykırı değer, dağılımın ortalamasını medyandan beş puan yukarı çekti.",
+      "exampleUz": "Eng yuqori daromad ulushidagi bir nechta anomal qiymat taqsimot o‘rtachasini medianadan besh punkt yuqoriga tortdi.",
+      "exampleRu": "Несколько выбросов в верхнем доходном сегменте сдвинули среднее распределения на пять пунктов выше медианы.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_25_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_finance_economy.png",
+      "alt": "Iqtisodiy tadqiqot markazida direktor, katta statistik va iqtisodiy jurnalist ekrandagi kesishma jadval va uy xo‘jaliklari jamg‘arma hisobotini tahlil qilmoqda.",
+      "altRu": "В центре экономических исследований директор, старший статистик и экономический журналист анализируют на экране перекрёстную таблицу и отчёт о сбережениях домохозяйств.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_25",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_25_6",
+      "front": "Seçim yanlılığı",
+      "backUz": "Tanlashdagi noxolislik / og‘ishma (selection bias)",
+      "backRu": "Ошибка отбора, смещение выборки",
+      "ipa": "[se-ÇİM yan-lı-lı-ı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "B2",
+      "example": "Yalnızca çevrim içi yürütülen anketlerde yaşlı nüfusun dışarıda kalması ciddi bir seçim yanlılığı yaratır.",
+      "exampleUz": "Faqat onlayn o‘tkaziladigan so‘rovnomalarda keksa aholining chetda qolishi jiddiy tanlash noxolisligini keltirib chiqaradi.",
+      "exampleRu": "Исключение пожилого населения в исключительно онлайн-опросах создаёт серьёзную ошибку отбора.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_25_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_finance_economy.png",
+      "alt": "Iqtisodiy tadqiqot markazida direktor, katta statistik va iqtisodiy jurnalist ekrandagi kesishma jadval va uy xo‘jaliklari jamg‘arma hisobotini tahlil qilmoqda.",
+      "altRu": "В центре экономических исследований директор, старший статистик и экономический журналист анализируют на экране перекрёстную таблицу и отчёт о сбережениях домохозяйств.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_25",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_25_7",
+      "front": "Örtüşmek",
+      "backUz": "Mos kelmoq, ustma-ust tushmoq (-la bilan boshqariladi)",
+      "backRu": "Совпадать, согласовываться (+ с послелогом ile/-la)",
+      "ipa": "[ör-tüş-MEK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "B2",
+      "example": "Üç yıllık boylamsal çalışmanın temel bulguları, uluslararası literatür taramasıyla büyük ölçüde örtüşmektedir.",
+      "exampleUz": "Uch yillik longityud tadqiqotning asosiy xulosalari xalqaro ilmiy adabiyotlar sharhi bilan katta darajada mos kelmoqda.",
+      "exampleRu": "Основные выводы трёхлетнего лонгитюдного исследования в значительной степени согласуются с международным обзором литературы.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_25_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_finance_economy.png",
+      "alt": "Iqtisodiy tadqiqot markazida direktor, katta statistik va iqtisodiy jurnalist ekrandagi kesishma jadval va uy xo‘jaliklari jamg‘arma hisobotini tahlil qilmoqda.",
+      "altRu": "В центре экономических исследований директор, старший статистик и экономический журналист анализируют на экране перекрёстную таблицу и отчёт о сбережениях домохозяйств.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_25",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_25_8",
+      "front": "İrdelemek",
+      "backUz": "Sinchiklab tekshirmoq, chuqur va mayda tafsilotlarigacha tadqiq qilmoq",
+      "backRu": "Тщательно разбирать, детально исследовать",
+      "ipa": "[ir-de-le-MEK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "B2",
+      "example": "Raporu yayımlamadan önce tüm dipnotları ve metodolojik sınırlılıkları bağımsız uzmanlarla birlikte irdeledik.",
+      "exampleUz": "Hisobotni e’lon qilishdan oldin barcha satr osti izohlari va metodologik cheklovlarni mustaqil mutaxassislar bilan birga sinchiklab tekshirdik.",
+      "exampleRu": "Перед публикацией отчёта мы вместе с независимыми экспертами детально разобрали все сноски и методологические ограничения.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_25_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_finance_economy.png",
+      "alt": "Iqtisodiy tadqiqot markazida direktor, katta statistik va iqtisodiy jurnalist ekrandagi kesishma jadval va uy xo‘jaliklari jamg‘arma hisobotini tahlil qilmoqda.",
+      "altRu": "В центре экономических исследований директор, старший статистик и экономический журналист анализируют на экране перекрёстную таблицу и отчёт о сбережениях домохозяйств.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_26",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_26_1",
+      "front": "Pasta grafiği",
+      "backUz": "Doiraviy diagramma (umumiy hajmni foizli sektor — dilimlarga bo‘lib ko‘rsatuvchi grafik)",
+      "backRu": "Круговая диаграмма",
+      "ipa": "[pas-TA gra-fi-yi]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "B2",
+      "example": "2026 yılı pasta grafiğinde yüzde kırk altılık dilimle güneş enerjisi açık ara ilk sırada yer alıyor.",
+      "exampleUz": "2026-yilgi doiraviy diagrammada qirq olti foizlik sektor bilan quyosh energiyasi yaqqol birinchi o‘rinda turibdi.",
+      "exampleRu": "На круговой диаграмме 2026 года солнечная энергия с сектором в сорок шесть процентов уверенно занимает первое место.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_26_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_finance_economy.png",
+      "alt": "Iqtisodiy tahlil ofisida bosh iqtisodchi, vizualizatsiya rahbari, tahlilchi va muharrir devor ekranidagi chiziqli, ustunli va doiraviy energiya investitsiyalari grafiklarini muhokama qilmoqda.",
+      "altRu": "В офисе экономического анализа главный экономист, руководитель по визуализации, аналитик и редактор обсуждают на экране линейный, столбчатый и круговой графики инвестиций в энергетику.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_26",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_26_2",
+      "front": "Yıllık bazda",
+      "backUz": "Yillik hisobda, yilma-yil (o‘tgan yilning shu davriga nisbatan)",
+      "backRu": "В годовом исчислении, год к году",
+      "ipa": "[yıl-LIK baz-da]",
+      "partOfSpeech": "zarf",
+      "cefrLevel": "B2",
+      "example": "Temiz enerji yatırımları 2023 sonunda yıllık bazda yüzde yirmi sekiz büyüyerek yeni bir ivme kazandı.",
+      "exampleUz": "Toza energiya investitsiyalari 2023-yil oxirida yillik hisobda yigirma sakkiz foiz o‘sib yangi sur’at oldi.",
+      "exampleRu": "Инвестиции в чистую энергию в конце 2023 года выросли на двадцать восемь процентов в годовом исчислении, набрав новый темп.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_26_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_finance_economy.png",
+      "alt": "Iqtisodiy tahlil ofisida bosh iqtisodchi, vizualizatsiya rahbari, tahlilchi va muharrir devor ekranidagi chiziqli, ustunli va doiraviy energiya investitsiyalari grafiklarini muhokama qilmoqda.",
+      "altRu": "В офисе экономического анализа главный экономист, руководитель по визуализации, аналитик и редактор обсуждают на экране линейный, столбчатый и круговой графики инвестиций в энергетику.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_26",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_26_3",
+      "front": "Sıçrama yapmak",
+      "backUz": "Keskin sakrash qilmoq, ko‘rsatkich birdan yuqoriga oshib ketmoq",
+      "backRu": "Совершить скачок, резко подскочить",
+      "ipa": "[sıç-ra-MA yap-mak]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "B2",
+      "example": "Teşvik paketinin açıklanmasıyla birlikte elektrikli araç satışları tek çeyrekte belirgin bir sıçrama yaptı.",
+      "exampleUz": "Rag‘batlantirish paketi e’lon qilinishi bilan elektromobil savdosi bir chorakning o‘zida keskin sakrash qildi.",
+      "exampleRu": "С объявлением пакета стимулов продажи электромобилей за один квартал совершили заметный скачок.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_26_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_finance_economy.png",
+      "alt": "Iqtisodiy tahlil ofisida bosh iqtisodchi, vizualizatsiya rahbari, tahlilchi va muharrir devor ekranidagi chiziqli, ustunli va doiraviy energiya investitsiyalari grafiklarini muhokama qilmoqda.",
+      "altRu": "В офисе экономического анализа главный экономист, руководитель по визуализации, аналитик и редактор обсуждают на экране линейный, столбчатый и круговой графики инвестиций в энергетику.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_26",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_26_4",
+      "front": "Yatay seyretmek",
+      "backUz": "Gorizontal tekis chiziqda qolmoq (sezilarli o‘sish yoki pasayishsiz davom etmoq)",
+      "backRu": "Двигаться горизонтально, сохраняться на плато",
+      "ipa": "[ya-TAY sey-ret-mek]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "B2",
+      "example": "Toplam yatırım tutarı 2021 ve 2022 boyunca üç virgül iki milyar dolar civarında yatay seyretti.",
+      "exampleUz": "Jami investitsiya hajmi 2021 va 2022-yillar davomida uch butun ikki milliard dollar atrofida tekis chiziqda qoldi.",
+      "exampleRu": "Общий объём инвестиций в 2021 и 2022 годах сохранялся на плато около трёх целых двух десятых миллиарда долларов.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_26_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_finance_economy.png",
+      "alt": "Iqtisodiy tahlil ofisida bosh iqtisodchi, vizualizatsiya rahbari, tahlilchi va muharrir devor ekranidagi chiziqli, ustunli va doiraviy energiya investitsiyalari grafiklarini muhokama qilmoqda.",
+      "altRu": "В офисе экономического анализа главный экономист, руководитель по визуализации, аналитик и редактор обсуждают на экране линейный, столбчатый и круговой графики инвестиций в энергетику.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_26",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_26_5",
+      "front": "Kırılma noktası",
+      "backUz": "Burilish nuqtasi, grafik yo‘nalishini tubdan o‘zgartirgan chegara",
+      "backRu": "Переломный момент, точка перелома",
+      "ipa": "[kı-rıl-MA nok-ta-sı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "B2",
+      "example": "Çizgi grafiğindeki asıl kırılma noktası, yeni enerji teşvik yasasının yürürlüğe girdiği 2023 yılı oldu.",
+      "exampleUz": "Chiziqli grafikdagi asosiy burilish nuqtasi yangi energiya rag‘batlantirish qonuni kuchga kirgan 2023-yil bo‘ldi.",
+      "exampleRu": "Главной точкой перелома на линейном графике стал 2023 год, когда вступил в силу новый закон о стимулах.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_26_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_finance_economy.png",
+      "alt": "Iqtisodiy tahlil ofisida bosh iqtisodchi, vizualizatsiya rahbari, tahlilchi va muharrir devor ekranidagi chiziqli, ustunli va doiraviy energiya investitsiyalari grafiklarini muhokama qilmoqda.",
+      "altRu": "В офисе экономического анализа главный экономист, руководитель по визуализации, аналитик и редактор обсуждают на экране линейный, столбчатый и круговой графики инвестиций в энергетику.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_26",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_26_6",
+      "front": "Makas açılmak",
+      "backUz": "Ikki ko‘rsatkich o‘rtasidagi tafovut tobora kengaymoq",
+      "backRu": "Увеличиваться (о разрыве между двумя показателями)",
+      "ipa": "[ma-KAS a-çıl-mak]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "B2",
+      "example": "Temiz enerji zirveye çıkarken fosil yakıt projeleri daraldı ve iki sektör arasındaki makas hızla açıldı.",
+      "exampleUz": "Toza energiya cho‘qqiga chiqayotgan bir paytda qazilma yoqilg‘i loyihalari qisqardi va ikki sektor o‘rtasidagi tafovut tez kengaydi.",
+      "exampleRu": "Пока чистая энергия шла к пику, проекты ископаемого топлива сокращались, и разрыв между двумя секторами быстро вырос.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_26_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_finance_economy.png",
+      "alt": "Iqtisodiy tahlil ofisida bosh iqtisodchi, vizualizatsiya rahbari, tahlilchi va muharrir devor ekranidagi chiziqli, ustunli va doiraviy energiya investitsiyalari grafiklarini muhokama qilmoqda.",
+      "altRu": "В офисе экономического анализа главный экономист, руководитель по визуализации, аналитик и редактор обсуждают на экране линейный, столбчатый и круговой графики инвестиций в энергетику.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_26",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_26_7",
+      "front": "Aslan payı",
+      "backUz": "Sher ulushi, taqsimotdagi eng yirik va yetakchi qism",
+      "backRu": "Львиная доля, наибольшая часть",
+      "ipa": "[as-LAN pa-yı]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "B2",
+      "example": "2026 yılı dijital ödeme dağılımında yüzde elli ikilik oranla temassız kartlar aslan payını aldı.",
+      "exampleUz": "2026-yilgi raqamli to‘lovlar taqsimotida ellik ikki foizlik ko‘rsatkich bilan kontaktsiz kartalar sher ulushini oldi.",
+      "exampleRu": "В распределении цифровых платежей 2026 года бесконтактные карты с долей пятьдесят два процента заняли львиную долю.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_26_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_finance_economy.png",
+      "alt": "Iqtisodiy tahlil ofisida bosh iqtisodchi, vizualizatsiya rahbari, tahlilchi va muharrir devor ekranidagi chiziqli, ustunli va doiraviy energiya investitsiyalari grafiklarini muhokama qilmoqda.",
+      "altRu": "В офисе экономического анализа главный экономист, руководитель по визуализации, аналитик и редактор обсуждают на экране линейный, столбчатый и круговой графики инвестиций в энергетику.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_26",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_26_8",
+      "front": "Kademeli olarak",
+      "backUz": "Bosqichma-bosqich, asta-sekin va izchil tarzda",
+      "backRu": "Постепенно, поэтапно",
+      "ipa": "[ka-de-me-Lİ o-la-rak]",
+      "partOfSpeech": "zarf",
+      "cefrLevel": "B2",
+      "example": "İletim hatlarının yenilenmesiyle birlikte Anadolu kentlerindeki bölgesel yatırımlar kademeli olarak toparlandı.",
+      "exampleUz": "Elektr uzatish tarmoqlari yangilanishi bilan Onado‘li shaharlaridagi hududiy investitsiyalar bosqichma-bosqich tiklandi.",
+      "exampleRu": "По мере обновления линий электропередачи региональные инвестиции в городах Анатолии постепенно восстановились.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_26_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_finance_economy.png",
+      "alt": "Iqtisodiy tahlil ofisida bosh iqtisodchi, vizualizatsiya rahbari, tahlilchi va muharrir devor ekranidagi chiziqli, ustunli va doiraviy energiya investitsiyalari grafiklarini muhokama qilmoqda.",
+      "altRu": "В офисе экономического анализа главный экономист, руководитель по визуализации, аналитик и редактор обсуждают на экране линейный, столбчатый и круговой графики инвестиций в энергетику.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_27",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_27_1",
+      "front": "Akış planı",
+      "backUz": "Taqdimot bosqichlari rejasi",
+      "backRu": "План выступления, структура подачи",
+      "ipa": "[a-KIŞ pla-nı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "B2",
+      "example": "On beş dakikalık sunum için hazırladığımız akış planı giriş, bulgular ve soru-cevap bölümlerinden oluşuyor.",
+      "exampleUz": "O‘n besh daqiqalik taqdimot uchun tayyorlagan rejamiz kirish, natijalar va savol-javob bo‘limlaridan iborat.",
+      "exampleRu": "Наш план пятнадцатиминутной презентации состоит из вступления, результатов и блока вопросов и ответов.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_27_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_workplace_meeting.png",
+      "alt": "Zamonaviy korporativ majlislar zalida ma’ruzachi katta ekrandagi jarayon sxemasi va grafik ustida taqdimot o‘tkazmoqda, moderator va hamkasblar savol-javobda faol ishtirok etmoqda.",
+      "altRu": "В современном конференц-зале докладчик проводит презентацию у большого экрана со схемой процесса и графиком, а модератор и коллеги активно участвуют в сессии вопросов и ответов.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_27",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_27_2",
+      "front": "Çerçeve çizmek",
+      "backUz": "Mavzu chegarasini va kontekstini belgilab bermoq",
+      "backRu": "Очертить рамки темы, задать контекст",
+      "ipa": "[çer-çe-VE çiz-mek]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "B2",
+      "example": "Ayrıntılı tablolara geçmeden önce ilk iki dakikada konunun genel çerçevesini çizmek istiyorum.",
+      "exampleUz": "Batafsil jadvallarga o‘tishdan oldin dastlabki ikki daqiqada mavzuning umumiy doirasini belgilab bermoqchiman.",
+      "exampleRu": "Прежде чем перейти к подробным таблицам, за первые две минуты я хочу очертить общие рамки темы.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_27_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_workplace_meeting.png",
+      "alt": "Zamonaviy korporativ majlislar zalida ma’ruzachi katta ekrandagi jarayon sxemasi va grafik ustida taqdimot o‘tkazmoqda, moderator va hamkasblar savol-javobda faol ishtirok etmoqda.",
+      "altRu": "В современном конференц-зале докладчик проводит презентацию у большого экрана со схемой процесса и графиком, а модератор и коллеги активно участвуют в сессии вопросов и ответов.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_27",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_27_3",
+      "front": "Şemada görüldüğü üzere",
+      "backUz": "Sxemada ko‘rsatilganidek / ko‘rinib turganidek",
+      "backRu": "Как видно на схеме",
+      "ipa": "[şe-ma-DA gö-rül-dü-YÜ ü-ze-RE]",
+      "partOfSpeech": "ifade",
+      "cefrLevel": "B2",
+      "example": "Şemada görüldüğü üzere başvuru dosyası üç aşamalı denetimden geçerek onaylanmaktadır.",
+      "exampleUz": "Sxemada ko‘rsatilganidek, ariza hujjati uch bosqichli tekshiruvdan o‘tib tasdiqlanadi.",
+      "exampleRu": "Как видно на схеме, заявка утверждается после прохождения трёхступенчатой проверки.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_27_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_workplace_meeting.png",
+      "alt": "Zamonaviy korporativ majlislar zalida ma’ruzachi katta ekrandagi jarayon sxemasi va grafik ustida taqdimot o‘tkazmoqda, moderator va hamkasblar savol-javobda faol ishtirok etmoqda.",
+      "altRu": "В современном конференц-зале докладчик проводит презентацию у большого экрана со схемой процесса и графиком, а модератор и коллеги активно участвуют в сессии вопросов и ответов.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_27",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_27_4",
+      "front": "Görselleştirmek",
+      "backUz": "Vizuallashtirmoq, grafik/tasvir ko‘rinishiga keltirmoq",
+      "backRu": "Визуализировать",
+      "ipa": "[gör-sel-leş-tir-MEK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "B2",
+      "example": "Bölgesel iklim verilerini etkileşimli haritalarla görselleştirmek, izleyicilerin uzun vadeli eğilimi anında görmesini sağlar.",
+      "exampleUz": "Hududiy iqlim ma’lumotlarini interaktiv xaritalar bilan vizuallashtirish tinglovchilarning uzoq muddatli tendensiyani darhol ko‘rishini ta’minlaydi.",
+      "exampleRu": "Визуализация региональных климатических данных с помощью интерактивных карт позволяет слушателям сразу увидеть долгосрочный тренд.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_27_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_workplace_meeting.png",
+      "alt": "Zamonaviy korporativ majlislar zalida ma’ruzachi katta ekrandagi jarayon sxemasi va grafik ustida taqdimot o‘tkazmoqda, moderator va hamkasblar savol-javobda faol ishtirok etmoqda.",
+      "altRu": "В современном конференц-зале докладчик проводит презентацию у большого экрана со схемой процесса и графиком, а модератор и коллеги активно участвуют в сессии вопросов и ответов.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_27",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_27_5",
+      "front": "Sahne hâkimiyeti",
+      "backUz": "Sahnani va auditoriyani ishonchli boshqarish mahorati",
+      "backRu": "Уверенное владение сценой и аудиторией",
+      "ipa": "[sah-NE ha:-ki-mi-ye-ti]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "B2",
+      "example": "Kürsünün arkasına saklanmadan salona dönük konuşmak, güçlü bir sahne hâkimiyeti göstergesidir.",
+      "exampleUz": "Minbar ortiga yashirinmasdan zalga yuzlanib gapirish kuchli sahna mahorati belgisidir.",
+      "exampleRu": "Выступление лицом к залу, не прячась за трибуной, — признак уверенного владения сценой.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_27_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_workplace_meeting.png",
+      "alt": "Zamonaviy korporativ majlislar zalida ma’ruzachi katta ekrandagi jarayon sxemasi va grafik ustida taqdimot o‘tkazmoqda, moderator va hamkasblar savol-javobda faol ishtirok etmoqda.",
+      "altRu": "В современном конференц-зале докладчик проводит презентацию у большого экрана со схемой процесса и графиком, а модератор и коллеги активно участвуют в сессии вопросов и ответов.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_27",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_27_6",
+      "front": "Es vermek",
+      "backUz": "Nutq orasida qisqa ongli pauza olmoq («es/xotira bermoq» emas!)",
+      "backRu": "Сделать короткую выразительную паузу в речи",
+      "ipa": "[ES ver-mek]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "B2",
+      "example": "Önemli bir istatistikten hemen sonra iki saniyelik es vermek, bilginin akılda kalmasını güçlendirir.",
+      "exampleUz": "Muhim statistikadan darhol keyin ikki soniyalik pauza qilish ma’lumotning esda qolishini kuchaytiradi.",
+      "exampleRu": "Двухсекундная пауза сразу после важной статистики усиливает запоминаемость информации.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_27_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_workplace_meeting.png",
+      "alt": "Zamonaviy korporativ majlislar zalida ma’ruzachi katta ekrandagi jarayon sxemasi va grafik ustida taqdimot o‘tkazmoqda, moderator va hamkasblar savol-javobda faol ishtirok etmoqda.",
+      "altRu": "В современном конференц-зале докладчик проводит презентацию у большого экрана со схемой процесса и графиком, а модератор и коллеги активно участвуют в сессии вопросов и ответов.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_27",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_27_7",
+      "front": "Soruyu yinelemek",
+      "backUz": "Savolni butun zal eshitishi uchun takrorlamoq",
+      "backRu": "Повторить вопрос (для всей аудитории)",
+      "ipa": "[so-ru-YU yi-ne-le-mek]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "B2",
+      "example": "Arka sıradaki katılımcıların da duyabilmesi için konuşmacı yanıtlamadan önce mikrofonda soruyu yineledi.",
+      "exampleUz": "Orqa qatordagi ishtirokchilar ham eshitishi uchun ma’ruzachi javob berishdan oldin mikrofonda savolni takrorladi.",
+      "exampleRu": "Чтобы участники в задних рядах тоже слышали, спикер перед ответом повторил вопрос в микрофон.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_27_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_workplace_meeting.png",
+      "alt": "Zamonaviy korporativ majlislar zalida ma’ruzachi katta ekrandagi jarayon sxemasi va grafik ustida taqdimot o‘tkazmoqda, moderator va hamkasblar savol-javobda faol ishtirok etmoqda.",
+      "altRu": "В современном конференц-зале докладчик проводит презентацию у большого экрана со схемой процесса и графиком, а модератор и коллеги активно участвуют в сессии вопросов и ответов.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_27",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_27_8",
+      "front": "Kapsam dışında",
+      "backUz": "Loyiha yoki taqdimot doirasidan tashqarida",
+      "backRu": "Вне рамок (исследования / презентации)",
+      "ipa": "[kap-SAM dı-şın-da]",
+      "partOfSpeech": "ifade",
+      "cefrLevel": "B2",
+      "example": "Uluslararası vergi düzenlemeleri bugünkü pilot çalışmamızın kapsamı dışında kalmaktadır.",
+      "exampleUz": "Xalqaro soliq qoidalari bugungi tajriba tadqiqotimiz doirasidan tashqarida qolmoqda.",
+      "exampleRu": "Международное налоговое регулирование остаётся за рамками нашего сегодняшнего пилотного проекта.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_27_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_workplace_meeting.png",
+      "alt": "Zamonaviy korporativ majlislar zalida ma’ruzachi katta ekrandagi jarayon sxemasi va grafik ustida taqdimot o‘tkazmoqda, moderator va hamkasblar savol-javobda faol ishtirok etmoqda.",
+      "altRu": "В современном конференц-зале докладчик проводит презентацию у большого экрана со схемой процесса и графиком, а модератор и коллеги активно участвуют в сессии вопросов и ответов.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_28",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_28_1",
+      "front": "Edilgen anlatım",
+      "backUz": "Majhul nisbatli bayon (ilmiy-xolis uslubning asosi)",
+      "backRu": "Страдательный (пассивный) стиль изложения",
+      "ipa": "[e-dil-GEN an-la-tım]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "B2",
+      "example": "Bilimsel raporlarda nesnelliği korumak için birinci şahıs yerine genellikle edilgen anlatım tercih edilir.",
+      "exampleUz": "Ilmiy hisobotlarda xolislikni saqlash uchun birinchi shaxs o‘rniga odatda majhul nisbatli bayon afzal ko‘riladi.",
+      "exampleRu": "В научных отчётах для сохранения объективности вместо первого лица обычно предпочитают пассивное изложение.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_28_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_tys_exam.png",
+      "alt": "TYS imtihoniga va magistraturaga tayyorgarlik markazida professor hamda ikki nafar tadqiqotchi-talaba akademik maqola tahlili va TYS baholash mezonlari jadvalini ko‘rib chiqmoqda.",
+      "altRu": "В центре подготовки к экзамену TYS и магистратуре профессор и двое студентов-исследователей разбирают научную статью и таблицу критериев оценивания TYS.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_28",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_28_2",
+      "front": "Kavramlaştırma",
+      "backUz": "Konseptuallashtirish, tushuncha shaklida umumlashtirish",
+      "backRu": "Концептуализация",
+      "ipa": "[kav-ram-laş-tır-MA]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "B2",
+      "example": "Saha gözlemlerini kuramsal bir çerçeveye oturtmak güçlü bir kavramlaştırma becerisi gerektirir.",
+      "exampleUz": "Amaliy kuzatuvlarni nazariy doiraga solish kuchli konseptuallashtirish mahoratini talab qiladi.",
+      "exampleRu": "Помещение полевых наблюдений в теоретические рамки требует сильного навыка концептуализации.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_28_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_tys_exam.png",
+      "alt": "TYS imtihoniga va magistraturaga tayyorgarlik markazida professor hamda ikki nafar tadqiqotchi-talaba akademik maqola tahlili va TYS baholash mezonlari jadvalini ko‘rib chiqmoqda.",
+      "altRu": "В центре подготовки к экзамену TYS и магистратуре профессор и двое студентов-исследователей разбирают научную статью и таблицу критериев оценивания TYS.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_28",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_28_3",
+      "front": "Metin içi atıf",
+      "backUz": "Matn ichidagi ilmiy havola (masalan, muallif va yil)",
+      "backRu": "Внутритекстовая библиографическая ссылка",
+      "ipa": "[me-TİN i-çi a-tıf]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "B2",
+      "example": "Her dolaylı alıntının sonunda yazarın soyadı ve yayın yılıyla metin içi atıf gösterilmelidir.",
+      "exampleUz": "Har bir bilvosita iqtibos oxirida muallif familiyasi va nashr yili bilan matn ichidagi havola ko‘rsatilishi kerak.",
+      "exampleRu": "В конце каждого косвенного цитирования должна стоять внутритекстовая ссылка с фамилией автора и годом публикации.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_28_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_tys_exam.png",
+      "alt": "TYS imtihoniga va magistraturaga tayyorgarlik markazida professor hamda ikki nafar tadqiqotchi-talaba akademik maqola tahlili va TYS baholash mezonlari jadvalini ko‘rib chiqmoqda.",
+      "altRu": "В центре подготовки к экзамену TYS и магистратуре профессор и двое студентов-исследователей разбирают научную статью и таблицу критериев оценивания TYS.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_28",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_28_4",
+      "front": "Dolaylı alıntı",
+      "backUz": "Bilvosita iqtibos (manba fikrini o‘z so‘zlari bilan havolali berish)",
+      "backRu": "Косвенное цитирование",
+      "ipa": "[do-lay-LI a-lın-tı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "B2",
+      "example": "Kaynak metni kendi sözcükleriyle özetleyip atıf veren öğrenci, dolaylı alıntı tekniğini doğru uygulamış olur.",
+      "exampleUz": "Manba matnini o‘z so‘zlari bilan xulosalab havola bergan talaba bilvosita iqtibos usulini to‘g‘ri qo‘llagan bo‘ladi.",
+      "exampleRu": "Студент, пересказавший источник своими словами со ссылкой, грамотно применяет косвенное цитирование.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_28_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_tys_exam.png",
+      "alt": "TYS imtihoniga va magistraturaga tayyorgarlik markazida professor hamda ikki nafar tadqiqotchi-talaba akademik maqola tahlili va TYS baholash mezonlari jadvalini ko‘rib chiqmoqda.",
+      "altRu": "В центре подготовки к экзамену TYS и магистратуре профессор и двое студентов-исследователей разбирают научную статью и таблицу критериев оценивания TYS.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_28",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_28_5",
+      "front": "Hakem değerlendirmesi",
+      "backUz": "Ilmiy taqrizchilar bahosi / retsenziyalash (peer review; «hokim» emas!)",
+      "backRu": "Научное рецензирование (peer review)",
+      "ipa": "[ha-KEM de-yer-len-dir-me-si]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "B2",
+      "example": "Dergiye gönderilen her çalışma, yayımlanmadan önce iki bağımsız uzmanın hakem değerlendirmesinden geçer.",
+      "exampleUz": "Jurnalga yuborilgan har bir tadqiqot chop etilishidan oldin ikki mustaqil mutaxassisning taqrizidan o‘tadi.",
+      "exampleRu": "Каждая работа, поданная в журнал, перед публикацией проходит рецензирование двумя независимыми экспертами.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_28_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_tys_exam.png",
+      "alt": "TYS imtihoniga va magistraturaga tayyorgarlik markazida professor hamda ikki nafar tadqiqotchi-talaba akademik maqola tahlili va TYS baholash mezonlari jadvalini ko‘rib chiqmoqda.",
+      "altRu": "В центре подготовки к экзамену TYS и магистратуре профессор и двое студентов-исследователей разбирают научную статью и таблицу критериев оценивания TYS.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_28",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_28_6",
+      "front": "İsimleştirme",
+      "backUz": "Otlashtirish (fe’l va ergash gapni ot birikmasiga aylantirish)",
+      "backRu": "Номинализация, субстантивация",
+      "ipa": "[i-sim-leş-tir-ME]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "B2",
+      "example": "İsimleştirme ekleri sayesinde birden fazla yargı tek bir yoğun akademik cümlede birleştirilebilir.",
+      "exampleUz": "Otlashtirish qo‘shimchalari yordamida bir nechta hukm bitta ixcham akademik gapda birlashtirilishi mumkin.",
+      "exampleRu": "С помощью аффиксов номинализации несколько суждений можно объединить в одном ёмком академическом предложении.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_28_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_tys_exam.png",
+      "alt": "TYS imtihoniga va magistraturaga tayyorgarlik markazida professor hamda ikki nafar tadqiqotchi-talaba akademik maqola tahlili va TYS baholash mezonlari jadvalini ko‘rib chiqmoqda.",
+      "altRu": "В центре подготовки к экзамену TYS и магистратуре профессор и двое студентов-исследователей разбирают научную статью и таблицу критериев оценивания TYS.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_28",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_28_7",
+      "front": "Baraj puanı",
+      "backUz": "Minimal o‘tish bali (TYS ning har bir bo‘limi uchun majburiy chegara)",
+      "backRu": "Проходной / минимальный пороговый балл",
+      "ipa": "[ba-RAJ pu-a-nı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "B2",
+      "example": "Konuşma veya yazma oturumundan birinde baraj puanının altında kalan adaylar sonraki sınav döneminde yeniden başvuru yapar.",
+      "exampleUz": "Gapirish yoki yozish sessiyalaridan birida minimal o‘tish balidan past olgan nomzodlar keyingi imtihon mavsumida qayta ariza topshiradi.",
+      "exampleRu": "Кандидаты, набравшие ниже порогового балла в устной или письменной части, подают заявку повторно в следующем экзаменационном периоде.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_28_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_tys_exam.png",
+      "alt": "TYS imtihoniga va magistraturaga tayyorgarlik markazida professor hamda ikki nafar tadqiqotchi-talaba akademik maqola tahlili va TYS baholash mezonlari jadvalini ko‘rib chiqmoqda.",
+      "altRu": "В центре подготовки к экзамену TYS и магистратуре профессор и двое студентов-исследователей разбирают научную статью и таблицу критериев оценивания TYS.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_b2_28",
+    "moduleId": "tr_b2_d",
+    "cefrLevel": "B2",
+    "card": {
+      "id": "fc_tr_b2_28_8",
+      "front": "Çeldirici",
+      "backUz": "Chalg‘ituvchi test varianti (distraktor)",
+      "backRu": "Дистрактор, отвлекающий вариант ответа",
+      "ipa": "[çel-di-ri-Cİ]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "B2",
+      "example": "Güçlü çeldiriciler metindeki kelimeleri içerdiği hâlde anlamı tersine çevirerek dikkatsiz adayları yanıltır.",
+      "exampleUz": "Kuchli chalg‘ituvchi variantlar matndagi so‘zlarni o‘z ichiga olsa-da, ma’noni teskarisiga burib e’tiborsiz nomzodlarni adashtiradi.",
+      "exampleRu": "Сильные дистракторы используют слова из текста, но искажают смысл, вводя в заблуждение невнимательных кандидатов.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_b2_28_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_tys_exam.png",
+      "alt": "TYS imtihoniga va magistraturaga tayyorgarlik markazida professor hamda ikki nafar tadqiqotchi-talaba akademik maqola tahlili va TYS baholash mezonlari jadvalini ko‘rib chiqmoqda.",
+      "altRu": "В центре подготовки к экзамену TYS и магистратуре профессор и двое студентов-исследователей разбирают научную статью и таблицу критериев оценивания TYS.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
     "lessonId": "lesson_tr_c1_01",
     "moduleId": "tr_c1",
     "cefrLevel": "C1",

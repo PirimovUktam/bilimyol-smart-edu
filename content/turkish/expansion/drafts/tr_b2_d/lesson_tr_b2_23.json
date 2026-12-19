@@ -1,0 +1,1426 @@
+{
+  "id": "lesson_tr_b2_23",
+  "skillId": "skill_tr_vocab",
+  "skillDomain": "vocab",
+  "cefrLevel": "B2",
+  "estimatedMinutes": 28,
+  "episodeTitle": "23-qism · Huquq idorasida: fuqarolik jamiyati, adliya va shahar boshqaruvi",
+  "title": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+  "titleRu": "Лексика права, гражданского общества и городского управления",
+  "summary": "Konstitutsiyaviy va sud-huquq terminologiyasi (anayasa, yargı, mahkeme, savcı, hâkim, dava açmak, davacı, sanık, tanık, beraat, mahkûmiyet, temyiz, yaptırım, tazminat, noter, suç duyurusu), inson huquqlari va fuqarolik jamiyati (hukuk devleti, ifade özgürlüğü, bilgi edinme hakkı, sosyal adalet, ayrımcılık, sivil toplum, dernek, vakıf, sendika, gönüllülük, imza kampanyası, halk oylaması) hamda shahar boshqaruvi (belediye meclisi, yerel yönetim, muhtar, kent konseyi, kentsel dönüşüm, imar planı, ruhsat, kamulaştırma, zabıta, engelsiz erişim, kamusal alan).",
+  "summaryRu": "Конституционная и судебно-правовая терминология (anayasa, yargı, mahkeme, savcı, hâkim, dava açmak, davacı, sanık, tanık, beraat, mahkûmiyet, temyiz, yaptırım, tazminat, noter, suç duyurusu), права человека и гражданское общество (hukuk devleti, ifade özgürlüğü, bilgi edinme hakkı, sosyal adalet, ayrımcılık, sivil toplum, dernek, vakıf, sendika, gönüllülük, imza kampanyası, halk oylaması), а также городское управление (belediye meclisi, yerel yönetim, muhtar, kent konseyi, kentsel dönüşüm, imar planı, ruhsat, kamulaştırma, zabıta, engelsiz erişim, kamusal alan).",
+  "canDoUz": "Huquqiy jarayonlar, fuqarolik huquqlari, jamoat tashkilotlari faoliyati hamda shahar boshqaruvi va renovatsiya masalalarini B2 darajasidagi aniq turkcha terminologiya, rasmiy bog‘lovchilar va dalilli statistik ko‘rsatkichlar bilan tushunib, og‘zaki va yozma bahslarda ishonchli ifoda eta olaman.",
+  "canDoRu": "Могу понимать и уверенно обсуждать в устной и письменной форме правовые процедуры, гражданские права, работу НКО, а также вопросы городского управления и реновации с точной турецкой терминологией уровня B2, официальными союзами и анализом статистических данных.",
+  "sceneVisualId": "scene_legal_office",
+  "sceneVisualAltUz": "Huquq idorasida jamoat manfaatini himoya qiluvchi advokat, mahalla raisi (muhtar) va fuqarolik uyushmasi vakilining shaharsozlik rejasi va sud hujjatlari ustidagi maslahat yig‘ilishi.",
+  "sceneVisualAltRu": "Рабочая встреча адвоката, старосты квартала (мухтара) и координатора общественной ассоциации в юридическом офисе над градостроительным планом и судебными документами.",
+  "hookUz": "Tasavvur qiling: mahallangizdagi yashil bog‘ o‘rniga ruxsatsiz savdo majmuasi qurish rejalashtirilmoqda. Turkiyada bunday vaziyatda kim kimga murojaat qiladi — «belediye meclisi»gami, «muhtar»gami, «kent konseyi»gami yoki «idare mahkemesi»gami? Va ehtiyot bo‘ling: turk tilida «hâkim» shahar hokimi emas, «savcı» esa sovchi emas! Bugun huquq idorasida Avukat Leyla, Muhtar Kemal va Ceren bilan fuqarolik huquqi hamda shahar boshqaruvining 59 ta muhim B2 atamasini jonli amaliyotda egallaymiz.",
+  "hookRu": "Представьте: на месте районного парка собираются построить торговый центр в обход общественного мнения. Куда в Турции обращаются граждане — в «belediye meclisi», к «muhtar», в «kent konseyi» или в суд? И будьте внимательны: турецкое «hâkim» — это не мэр, а «savcı» — не сват! Сегодня в юридическом офисе с адвокатом Лейлой, мухтаром Кемалем и Джерен освоим 59 ключевых терминов B2 из сферы права, гражданского общества и городского управления.",
+  "dialogueAudioId": "audio_tr_b2_23",
+  "dialogueLines": [
+    {
+      "speaker": "Leyla",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Hoş geldiniz, Kemal Bey ve Ceren Hanım; dosyamızı birlikte inceleyelim. Belediye meclisinin geçen hafta askıya çıkardığı yeni imar planının mahalledeki tarihî parkı ticari parsele dönüştürdüğünü gösteren teknik raporu dün teslim aldım.",
+      "uz": "Xush kelibsiz Kemal bey, Ceren xonim; ish hujjatlarimizni birgalikda ko‘rib chiqaylik. Shahar kengashi o‘tgan hafta ommaviy e’longa qo‘ygan yangi shaharsozlik bosh rejasi mahalladagi tarixiy bog‘ni tijoriy yer uchastkasiga aylantirayotganini ko‘rsatuvchi texnik hisobotni kecha qabul qilib oldim.",
+      "ru": "Добро пожаловать, Кемаль-бей, Джерен-ханым; давайте вместе изучим материалы дела. Вчера я получила технический отчёт, показывающий, что новый градостроительный план, обнародованный муниципальным советом на прошлой неделе, переводит исторический парк квартала в коммерческую зону."
+    },
+    {
+      "speaker": "Kemal",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Teşekkürler, Avukat Hanım; muhtar olarak kırk yıldır bu semti temsil ediyorum ve kent konseyinin yayımladığı son anket verilerini de yanımda getirdim. Verilere göre mahalle seçmenlerinin yüzde yetmiş sekizi depreme dayanıksız binalar için kentsel dönüşümü destekliyor; ne var ki yüzde altmış dördü ortak kamusal alanın daraltılmasına kesinlikle karşı çıkıyor.",
+      "uz": "Rahmat, advokat xonim; mahalla raisi sifatida qirq yildan beri bu tumanni ifoda etib kelaman va shahar jamoat kengashi e’lon qilgan so‘nggi so‘rovnoma ma’lumotlarini ham o‘zim bilan olib keldim. Ma’lumotlarga ko‘ra, mahalla saylovchilarining yetmish sakkiz foizi zilzilaga chidamsiz binolar uchun shahar renovatsiyasini qo‘llab-quvvatlaydi; biroq oltmish to‘rt foizi umumiy jamoat makonining toraytirilishiga qat’iyan qarshi chiqmoqda.",
+      "ru": "Спасибо, госпожа адвокат; как мухтар я представляю этот район уже сорок лет и принёс последние данные опроса городского общественного совета. Согласно данным, семьдесят восемь процентов избирателей квартала поддерживают реновацию сейсмически неустойчивых зданий, однако шестьдесят четыре процента категорически против сокращения общего общественного пространства."
+    },
+    {
+      "speaker": "Ceren",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Üstelik bizim çevre derneği ile eğitim vakfı, gönüllülük esasıyla on günde on dört bin iki yüz imzalık bir imza kampanyası yürüttü. Oysaki belediye yetkilileri, kamu yararını gözeten bu talebi görmezden gelip yapı ruhsatı sürecini hızlandırmak istiyor.",
+      "uz": "Qolaversa, bizning ekologiya uyushmasi va ta’lim jamg‘armasi ko‘ngillilik asosida o‘n kunda o‘n to‘rt ming ikki yuz imzolik imzo to‘plash kampaniyasini o‘tkazdi. Vaholanki, munitsipalitet rasmiylari jamiyat manfaatini ko‘zlagan bu talabni e’tiborsiz qoldirib, qurilish ruxsatnomasi jarayonini tezlashtirmoqchi.",
+      "ru": "Более того, наша экологическая ассоциация вместе с образовательным фондом на волонтёрских началах за десять дней собрала четырнадцать тысяч двести подписей. Тогда как муниципальные чиновники, игнорируя это требование в интересах общественного блага, стремятся ускорить выдачу разрешения на строительство."
+    },
+    {
+      "speaker": "Leyla",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Bir hukuk devletinde idarenin tüm kararları anayasa ve kanun çerçevesinde yargı denetimine tabidir. Her ne kadar yerel yönetim yeni bir imar planı hazırlasa da askıdaki plana otuz gün içinde resmî olarak itiraz edilir; talebimiz reddedildiği takdirde idare mahkemesinde hemen yürütmeyi durdurma talepli dava açarız.",
+      "uz": "Huquqiy davlatda ijro hokimiyatining barcha qarorlari konstitutsiya va qonun doirasida sud nazoratiga bo‘ysunadi. Mahalliy boshqaruv yangi shaharsozlik rejasi tayyorlagan bo‘lsa-da, ommaviy e’longa qo‘yilgan rejaga o‘ttiz kun ichida rasman e’tiroz bildiriladi; talabimiz rad etilgan taqdirda ma’muriy sudda darhol ijroni to‘xtatish talabi bilan da’vo kiritamiz.",
+      "ru": "В правовом государстве все решения администрации подлежат судебному контролю в рамках конституции и закона. Хотя местные власти и подготовили новый градостроительный план, в течение тридцати дней на обнародованный план подаётся официальное возражение; в случае отказа мы немедленно подадим иск в административный суд с требованием приостановить исполнение."
+    },
+    {
+      "speaker": "Kemal",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Peki mahalle sakinlerinin kamulaştırma bedelleri ve çevresel etki belgeleri neden hâlâ paylaşılmadı? Geçen hafta bilgi edinme hakkı kapsamında dilekçe verdik; buna karşılık bize yalnızca genel bir özet gönderildi ve asıl ihale belgeleri gizli tutuldu.",
+      "uz": "Xo‘sh, mahalla aholisining davlat ehtiyojiga olish kompensatsiya qiymatlari va ekologik ta’sir hujjatlari nima uchun haligacha ulashilmadi? O‘tgan hafta axborot olish huquqi doirasida ariza topshirdik; bunga javoban bizga faqat umumiy xulosa yuborildi va asosiy tender hujjatlari sir saqlandi.",
+      "ru": "А почему жителям до сих пор не предоставили расчёты компенсаций при экспроприации и документы об экологическом воздействии? На прошлой неделе мы подали запрос в рамках права на получение информации, однако в ответ нам прислали лишь общую сводку, скрыв основные тендерные документы."
+    },
+    {
+      "speaker": "Leyla",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Bilgi edinme hakkının keyfî biçimde kısıtlanması açık bir hak ihlali oluşturur. Bu yüzden tüm teknik bilirkişi raporlarını bağımsız mimarlara yeniden incelettirip noter kanalıyla onaylattırdık; mahkemede davacı sıfatıyla bu belgeleri hâkime sunduğumuzda idare ek açıklama yapmak zorunda kalacaktır.",
+      "uz": "Axborot olish huquqining o‘zboshimchalik bilan cheklanishi ochiq huquq buzilishidir. Shu bois barcha texnik ekspertiza hisobotlarini mustaqil me’morlarga qayta tekshirtirib, notarius orqali tasdiqlattirdik; sudda da’vogar sifatida ushbu hujjatlarni sudyaga taqdim etganimizda ma’muriyat qo‘shimcha izoh berishga majbur bo‘ladi.",
+      "ru": "Произвольное ограничение права на получение информации представляет собой прямое нарушение прав. Поэтому мы отдали все технические экспертные отчёты на повторную проверку независимым архитекторам и заверили их через нотариуса; когда мы в качестве истца представим их судье, администрация будет обязана дать разъяснения."
+    },
+    {
+      "speaker": "Ceren",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Ayrıca saha incelememizde bir başka kritik tablo ortaya çıktı: projede planlanan yirmi yaya geçidinin yüzde otuz beşinde tekerlekli sandalye rampası ve sesli uyarı bulunmuyor. Yani engelsiz erişim standartlarına uyulmamış, bu da eşitlik ve sosyal adalet ilkelerine aykırı bir ayrımcılık yaratıyor.",
+      "uz": "Bundan tashqari, joyida o‘tkazgan tekshiruvimizda yana bir muhim manzara yuzaga chiqdi: loyihada rejalashtirilgan yigirmata piyodalar o‘tish joyining o‘ttiz besh foizida nogironlar aravachasi pandusi va ovozli ogohlantiruvchi mavjud emas. Ya’ni to‘siqsiz kirish standartlariga rioya qilinmagan, bu esa tenglik va ijtimoiy adolat tamoyillariga zid kamsitishni keltirib chiqarmoqda.",
+      "ru": "Кроме того, наша полевая проверка выявила ещё одну критическую картину: на тридцати пяти процентах из двадцати запланированных пешеходных переходов отсутствуют пандусы для колясок и звуковые сигналы. То есть не соблюдены стандарты безбарьерной среды, что создаёт дискриминацию, противоречащую принципам равенства и социальной справедливости."
+    },
+    {
+      "speaker": "Kemal",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Dahası, dün sabah yüklenici firmanın ruhsat kesinleşmeden parkın kenarına yasa dışı biçimde iş makinesi soktuğunu gören üç tanık bana haber verdi. Zabıta ekiplerini çağırdık, tutanak tutuldu; peki bu yasa dışı girişim için savcılığa suç duyurusunda bulunmak mümkün mü?",
+      "uz": "Bundan ham muhimi, kecha ertalab pudratchi firma ruxsatnoma uzil-kesil tasdiqlanmasdan bog‘ chetiga noqonuniy tarzda qurilish texnikasini olib kirganini ko‘rgan uch nafar guvoh menga xabar berdi. Munitsipal nazorat guruhlarini chaqirdik, bayonnoma tuzildi; xo‘sh, bu noqonuniy urinish yuzasidan prokuraturaga jinoyat haqida ariza topshirish mumkinmi?",
+      "ru": "Более того, вчера утром трое свидетелей сообщили мне, что подрядчик до окончательного утверждения разрешения незаконно завёл строительную технику на край парка. Мы вызвали муниципальную инспекцию, составили протокол; а можно ли подать по этому незаконному действию заявление о преступлении в прокуратуру?"
+    },
+    {
+      "speaker": "Leyla",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Kesinlikle mümkün; zabıta tutanağı ve tanık beyanları eklendiğinde Cumhuriyet savcısı kamu malına zarar verilmesi iddiasıyla soruşturma başlatır ve firmaya ağır idari yaptırım uygulanır. Eğer yargılama sonunda sorumlular hakkında mahkûmiyet hükmü verilirse zarar gören park alanı için tazminat da talep edilir; elbette her sanık karar kesinleşinceye kadar savunma ve temyiz hakkına sahiptir.",
+      "uz": "Albatta mumkin; munitsipal nazorat bayonnomasi va guvohlarning ko‘rsatmalari ilova qilinganda, Respublika prokurori jamoat mulkiga zarar yetkazilgani da’vosi bilan tergov boshlaydi va firmaga og‘ir ma’muriy jazo chorasi qo‘llanadi. Agar sud yakunida aybdorlar bo‘yicha ayblov hukmi chiqarilsa, zarar ko‘rgan bog‘ hududi uchun tovon puli ham talab qilinadi; albatta, har bir ayblanuvchi qaror kuchga kirguniga qadar himoya va kassatsiya shikoyati kiritish huquqiga ega.",
+      "ru": "Безусловно возможно; при приобщении протокола муниципальной инспекции и показаний свидетелей прокурор республики начнёт расследование по факту порчи общественного имущества, а к компании применят строгие административные санкции. Если по итогам суда будет вынесен обвинительный приговор, можно потребовать и компенсацию за ущерб парку; разумеется, каждый обвиняемый до вступления решения в силу имеет право на защиту и кассационное обжалование."
+    },
+    {
+      "speaker": "Ceren",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Yargı yoluna başvurmak kadar sivil toplum dayanışmasını büyütmek de önem taşıyor. Belediye çalışanlarının bağlı olduğu sendika da ifade özgürlüğü ve şeffaf yönetim çağrımıza destek verdi; yerel gazetecilerle ortak bir bilgilendirme toplantısı düzenleyip kent sakinlerine haklarını anlatacağız.",
+      "uz": "Sud yo‘liga murojaat qilish qanchalik muhim bo‘lsa, fuqarolik jamiyati birdamligini kengaytirish ham shunchalik ahamiyatli. Munitsipalitet xodimlari a’zo bo‘lgan kasaba uyushmasi ham fikr bildirish erkinligi va shaffof boshqaruv chaqirig‘imizni qo‘llab-quvvatladi; mahalliy jurnalistlar bilan qo‘shma axborot uchrashuvi o‘tkazib, shahar aholisiga o‘z huquqlarini tushuntiramiz.",
+      "ru": "Не менее важно, чем обращение в суд, расширять солидарность гражданского общества. Профсоюз работников муниципалитета тоже поддержал наш призыв к свободе выражения мнений и прозрачному управлению; мы проведём совместную информационную встречу с местными журналистами и разъясним жителям их права."
+    },
+    {
+      "speaker": "Kemal",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok isabetli olur zira vatandaşlık bilinci yalnızca beş yılda bir sandıkta oy kullanmakla sınırlı değildir. Kent konseyinde önerdiğimiz gibi mahalle parkının geleceği için yerel bir halk oylaması yapıldığı takdirde hem yurttaşların yönetime güveni artar hem de kimse adalet duygusundan kopmaz.",
+      "uz": "Juda o‘rinli bo‘ladi, zero fuqarolik ongi faqat besh yilda bir saylov qutisida ovoz berish bilan cheklanmaydi. Shahar jamoat kengashida taklif qilganimizdek, mahalla bog‘ining kelajagi bo‘yicha mahalliy xalq ovoz berishi o‘tkazilgan taqdirda ham fuqarolarning boshqaruvga ishonchi ortadi, ham hech kim adolat tuyg‘usidan uzilib qolmaydi.",
+      "ru": "Это будет очень уместно, ибо гражданская сознательность не ограничивается голосованием на участке раз в пять лет. Если, как мы предложили в городском общественном совете, провести местное народное голосование о будущем районного парка, то и доверие граждан к управлению возрастёт, и никто не утратит чувства справедливости."
+    },
+    {
+      "speaker": "Leyla",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Tamamen katılıyorum; güçlü bir sivil toplum ile tarafsız yargı yan yana durduğunda insan hakları kâğıt üzerinde kalmaz. Yarın sabah hem idare mahkemesine dilekçemizi verelim hem de savcılığa suç duyurusunu eksiksiz teslim edelim.",
+      "uz": "To‘liq qo‘shilaman; kuchli fuqarolik jamiyati bilan xolis sud hokimiyati yonma-yon turganda inson huquqlari qog‘ozda qolib ketmaydi. Ertaga ertalab ham ma’muriy sudga arizamizni topshiraylik, ham prokuraturaga jinoyat haqidagi xabarnomani to‘liq taqdim etaylik.",
+      "ru": "Полностью согласна: когда сильное гражданское общество и беспристрастное правосудие стоят плечом к плечу, права человека не остаются на бумаге. Завтра утром подадим исковое заявление в административный суд и передадим полный пакет документов о правонарушении в прокуратуру."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_b2_23_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Huquq idorasidagi suhbat va «kent konseyi» ma’lumotlariga ko‘ra mahalla aholisining pozitsiyasi hamda jamoaning keyingi huquqiy qadamlari nimalardan iborat?",
+    "textRu": "Какова позиция жителей квартала согласно данным городского общественного совета и какие дальнейшие правовые шаги наметила команда в ходе встречи?",
+    "options": [
+      "Saylovchilarning 78% i zilzilaga chidamsiz uylar renovatsiyasini qo‘llasa-da, 64% i jamoat makoni toraytirilishiga qarshi; jamoa ma’muriy sudga da’vo kiritadi va ruxsatsiz texnika kiritilgani uchun prokuraturaga «suç duyurusu» topshiradi",
+      "Saylovchilarning 78% i har qanday renovatsiyaga qarshi bo‘lgani uchun advokat Leyla sudga murojaat qilishdan voz kechib, faqat besh yildan keyingi saylovni kutishni tavsiya qildi",
+      "Munitsipalitet barcha tender hujjatlarini to‘liq ochiqlagan va yigirmata o‘tish joyining barchasida «engelsiz erişim» standartlarini to‘liq bajargan",
+      "Munitsipal nazorat xodimlari («zabıta») bayonnoma tuzishdan bosh tortgani sababli «dernek» va «vakıf» 14 200 imzolik kampaniyani to‘xtatishga qaror qildi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Muhtar Kemal 78% saylovchilar zilzilaga chidamsiz binolar renovatsiyasini qo‘llashini, lekin 64% i jamoat makonining qisqarishiga qarshiligini aytadi; Leyla esa ma’muriy sudga da’vo kiritish («dava açarız») va ruxsatsiz texnika kiritilgani bo‘yicha «zabıta» bayonnomasi hamda 3 guvoh bilan prokuraturaga «suç duyurusu» topshirishini bildiradi.",
+    "explanationRu": "Мухтар Кемаль сообщает, что 78% поддерживают реновацию ветхого жилья, но 64% против сокращения общественного пространства; Лейла планирует подать иск в административный суд и заявление о правонарушении в прокуратуру с протоколом инспекции и показаниями трёх свидетелей.",
+    "explanations": [
+      "To‘g‘ri! 78% / 64% statistik farq ham, sudga da’vo hamda prokuraturaga «suç duyurusu» qadamlari ham dialogga 100% mos.",
+      "78% aynan renovatsiyani qo‘llaydi, qarshi bo‘lgan 64% esa jamoat bog‘ining toraytirilishiga qarshi; Leyla esa ertaga ertalab sud va prokuraturaga murojaat qiladi.",
+      "Aksincha, tender hujjatlari yashirilgan va 20 ta o‘tish joyining 35% ida (7 tasida) pandus hamda ovozli ogohlantirish yo‘q.",
+      "«Zabıta» bayonnoma tuzgan («tutanak tutuldu»), «dernek» va «vakıf» esa 14 200 imzo to‘plab harakatni kengaytirmoqda."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Adliya va sud jarayoni · B2",
+      "badgeRu": "Правосудие и судебный процесс · B2",
+      "title": "Sud jarayoni bosqichlari: anayasa → dava açmak → hüküm → temyiz",
+      "titleRu": "Этапы судебного процесса: от конституции до кассации",
+      "turkishText": "anayasa · yasa / kanun · yargı · mahkeme · savcı · hâkim · davacı · sanık · tanık · beraat · mahkûmiyet · temyiz · tazminat · yaptırım · noter",
+      "pronunciation": "[a-NA-ya-sa · sav-CI · HA:-kim · be-ra-AT · mah-ku:-mi-YET · tem-YİZ · yap-tı-RIM]",
+      "uzExplanation": "Turk huquq tizimida rol va bosqichlarni aniq ajrating: jinoyat gumonida prokuror («savcı») tergov boshlaydi («suç duyurusu» asosida), sudya («hâkim») dalil va guvohlarni («tanık») tinglab hukm («hüküm») chiqaradi — aybsiz topilsa «beraat», aybdor topilsa «mahkûmiyet». Fuqarolik yoki ma’muriy nizoda esa da’vogar («davacı») «dava açar», zarar uchun «tazminat» talab qiladi, qarordan norozi tomon yuqori sudga «temyiz» kiritadi.",
+      "ruExplanation": "Различайте ключевые роли турецкой юстиции: прокурор («savcı») ведёт расследование по заявлению («suç duyurusu»), судья («hâkim») выслушивает свидетелей («tanık») и выносит приговор («hüküm»): оправдание («beraat») или осуждение («mahkûmiyet»). В гражданском/административном споре истец («davacı») подаёт иск («dava açmak»), требует компенсацию («tazminat») или подаёт кассацию («temyiz»)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Huquqiy uslub grammatikasi · B2",
+      "badgeRu": "Грамматика правового регистра · B2",
+      "title": "Shaxssiz majhul, ikki karra orttirma va rasmiy bog‘lovchilar",
+      "titleRu": "Безличный пассив, двойной каузатив и официальные союзы",
+      "turkishText": "Askıdaki plana otuz gün içinde itiraz edilir.  |  Belgeleri notere onaylattırdık.  |  ... reddedildiği takdirde ...  |  ne var ki · oysaki · buna karşılık",
+      "pronunciation": "[i-ti-RAZ e-di-lir · o-nay-lat-tır-DIK · red-de-dil-di-Yİ tak-dir-DE]",
+      "uzExplanation": "Huquq va ma’muriy hujjatlarda norma ifodalash uchun shaxssiz majhul («itiraz edilir», «karar alınmaz», «uyulur»), vakolatli mutaxassis orqali bajarishda ikki karra orttirma («mimarlara incelettirmek», «notere onaylattırmak»), shart va ziddiyatda esa yuqori registrli bog‘lovchilar («-dığı takdirde» = bo‘lgan taqdirda, «ne var ki» = biroq, «oysaki» = vaholanki, «buna karşılık» = bunga javoban) qo‘llanadi.",
+      "ruExplanation": "В правовой речи нормы оформляются безличным пассивом («itiraz edilir», «uyulur»), поручение специалисту — двойным каузативом («notere onaylattırmak», «mimarlara incelettirmek»), а условия и контрасты — союзами высокого регистра («-dığı takdirde», «ne var ki», «oysaki», «buna karşılık»)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Inson huquqlari va fuqarolik jamiyati",
+      "badgeRu": "Права человека и гражданское общество",
+      "title": "Hukuk devleti, sivil toplum va faol fuqarolik",
+      "titleRu": "Правовое государство, гражданское общество и активная гражданственность",
+      "turkishText": "hukuk devleti · insan hakları · ifade özgürlüğü · bilgi edinme hakkı · hak ihlali · sosyal adalet · ayrımcılık · dernek · vakıf · sendika · gönüllülük · yurttaş · imza kampanyası · halk oylaması",
+      "pronunciation": "[hu-KUK dev-le-ti · bil-Gİ e-din-me hak-kı · si-VİL top-lum · yurt-TAŞ]",
+      "uzExplanation": "Fuqarolik jamiyatining («sivil toplum») uch asosiy tuzilmasini farqlang: «dernek» — a’zolikka asoslangan jamoat uyushmasi; «vakıf» — muayyan ijtimoiy maqsad uchun mulk/mablag‘ ajratilgan jamg‘arma; «sendika» — ishchi va xodimlar huquqini himoya qiluvchi kasaba uyushmasi. Faol fuqaro («yurttaş») faqat saylovda «oy kullanmak» bilan cheklanmay, «bilgi edinme hakkı», «imza kampanyası» va «gönüllülük» orqali «kamu yararı»ni himoya qiladi.",
+      "ruExplanation": "Различайте три опоры гражданского общества («sivil toplum»): «dernek» (общественное объединение на основе членства), «vakıf» (фонд с целевым капиталом) и «sendika» (профсоюз). Активный гражданин («yurttaş») не только голосует («oy kullanmak»), но и защищает общественное благо («kamu yararı») через «bilgi edinme hakkı», «imza kampanyası» и «gönüllülük»."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Shahar boshqaruvi · Mahalliy hokimiyat",
+      "badgeRu": "Городское управление · Местные власти",
+      "title": "Belediye, muhtar, kent konseyi va kentsel dönüşüm",
+      "titleRu": "Муниципалитет, мухтар, городской совет и реновация",
+      "turkishText": "belediye · belediye meclisi · yerel yönetim · muhtar · kent konseyi · kentsel dönüşüm · imar planı · ruhsat · kamulaştırma · zabıta · engelsiz erişim · kamusal alan · kamu yararı",
+      "pronunciation": "[be-le-di-YE · muh-TAR · i-MAR pla-nı · ka-mu-laş-tır-MA · ZA:-bı-ta]",
+      "uzExplanation": "Turkiyada shahar boshqaruvi ko‘p bo‘g‘inlidir: «belediye» (munitsipalitet) va saylangan «belediye meclisi» (shahar kengashi) «imar planı» (qurilish rejasi), «ruhsat» (rasmiy ruxsatnoma) va «kentsel dönüşüm» (renovatsiya) qarorlarini qabul qiladi; «muhtar» mahalla darajasidagi saylangan vakil, «kent konseyi» fuqarolik maslahat maydoni, «zabıta» esa munitsipal nazorat xizmatidir. Davlat ehtiyoji uchun mulkni tovon to‘lab olish «kamulaştırma» deyiladi.",
+      "ruExplanation": "Городское управление в Турции многоуровневое: «belediye» (мэрия) и «belediye meclisi» (городской совет) утверждают «imar planı», выдают «ruhsat» и ведут «kentsel dönüşüm»; «muhtar» — выборный староста квартала, «kent konseyi» — общественный совет, «zabıta» — муниципальная инспекция, а изъятие недвижимости с компенсацией для нужд города называется «kamulaştırma»."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Huquqiy kollokatsiyalar",
+      "badgeRu": "Узбекский ↔ Турецкий · Правовые коллокации",
+      "title": "«dava açmak», «oy kullanmak» va «suç duyurusunda bulunmak»",
+      "titleRu": "Точные юридические глаголы вместо калек с узбекского",
+      "turkishText": "dava açmak · oy kullanmak · suç duyurusunda bulunmak · yaptırım uygulamak · temyiz başvurusunda bulunmak",
+      "pronunciation": "Huquqiy atamalar o‘zining qat’iy rasmiy fe’llari bilan keladi!",
+      "uzExplanation": "O‘zbek tilida «sudga da’vo bermoq / kiritmoq», «ovoz bermoq», «jinoyat haqida ariza bermoq» deymiz. Turkcha rasmiy-huquqiy nutqda esa «mahkemede dava açmak», «sandıkta oy kullanmak», «savcılığa suç duyurusunda bulunmak», «idari yaptırım uygulamak» va «beraat / mahkûmiyet kararı vermek» qat’iy me’yordir; bundan tashqari «mahkemede» (-da) dava açılır, «savcılığa» (-a) suç duyurusunda bulunulur!",
+      "ruExplanation": "В турецкой юридической речи закреплены строгие глагольные сочетания: «mahkemede dava açmak» (подать иск в суд), «oy kullanmak» (проголосовать на выборах), «savcılığa suç duyurusunda bulunmak» (подать заявление о преступлении в прокуратуру), «yaptırım uygulamak» (применить санкции). Обратите внимание и на падежи: «mahkemede dava açmak», но «savcılığa suç duyurusunda bulunmak».",
+      "wrongUzbekTransfer": "Mahalle sakinleri mahkemeye dava verdiler ve savcılıktan suç haberi bildirdiler. (❌)",
+      "naturalTurkish": "Mahalle sakinleri idare mahkemesinde dava açtılar ve savcılığa suç duyurusunda bulundular."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Huquq tuzoqlari!",
+      "badgeRu": "Ложные друзья · Право и город!",
+      "title": "hâkim ≠ hokim!  savcı ≠ sovchi!  zabıta ≠ zobit!",
+      "titleRu": "hâkim — судья (НЕ мэр!), savcı — прокурор, zabıta — муниципальный инспектор!",
+      "turkishText": "hâkim · belediye başkanı · vali  |  savcı · görücü  |  zabıta · subay",
+      "pronunciation": "[HA:-kim = sudya · sav-CI = prokuror · ZA:-bı-ta = shahar nazoratchisi]",
+      "uzExplanation": "O‘zbek o‘quvchilari uchun eng xavfli uch huquqiy soxta do‘st: 1) «hâkim» — shahar/viloyat hokimi EMAS, balki sudya! Shahar hokimi = «belediye başkanı», viloyat hokimi = «vali». 2) «savcı» — nikoh sovchisi EMAS, balki prokuror! Sovchi = «görücü / dünür». 3) «zabıta» — harbiy zobit EMAS, balki munitsipalitetning bozor, qurilish va tartib nazoratchisidir; harbiy zobit = «subay»!",
+      "ruExplanation": "Три опасных ложных друга для узбекоязычных учащихся: 1) «hâkim» — это судья, а НЕ мэр/хоким (мэр — «belediye başkanı», губернатор — «vali»); 2) «savcı» — прокурор, а НЕ сват (сват — «görücü»); 3) «zabıta» — муниципальная инспекция, а НЕ военный офицер (офицер — «subay»).",
+      "wrongUzbekTransfer": "Şehrin hâkimi zabıta subaylarını gönderdi, akşam da savcı kızı istemeye geldi. (❌)",
+      "naturalTurkish": "Belediye başkanı zabıta ekiplerini gönderdi; ruhsatsız yıkım üzerine savcı soruşturma başlattı ve hâkim yürütmeyi durdurdu."
+    }
+  ],
+  "grammarLab": {
+    "title": "Huquqiy-ma’muriy so‘z yasalish zanjiri: kamu → kamulaş → kamulaştır → kamulaştırıl → kamulaştırılma → kamulaştırılması",
+    "titleRu": "Словообразовательная цепочка в правовом языке: kamu → kamulaş → kamulaştır → kamulaştırıl → kamulaştırılma → kamulaştırılması",
+    "root": "kamu",
+    "rootMeaningUz": "jamiyat, umumxalq, davlat-jamoat sohasi",
+    "rootMeaningRu": "общество, публичная сфера",
+    "harmonyType": "2-way + 4-way",
+    "chain": [
+      {
+        "suffix": "-laş",
+        "surfaceForm": "kamulaş",
+        "triggerVowel": "u (kalın) → -laş (otdan fe’l yasovchi)",
+        "ruleNoteUz": "«kamu» otiga qalin «-laş» qo‘shilib, «umumxalq/davlat mulkiga aylanmoq» o‘timsiz fe’lini yasaydi.",
+        "ruleNoteRu": "К основе «kamu» присоединяется аффикс «-laş», образуя непереходный глагол «становиться общественным/государственным».",
+        "meaningUz": "davlat/jamoat mulkiga aylanmoq",
+        "meaningRu": "становиться государственным / общественным"
+      },
+      {
+        "suffix": "-tır",
+        "surfaceForm": "kamulaştır",
+        "triggerVowel": "a (kalın, düz) + ş (sert ünsüz) → -tır (orttirma)",
+        "ruleNoteUz": "Jarangsiz «ş» undoshidan keyin «d → t» moslashuvi bilan «-tır» orttirma nisbat qo‘shilib, «davlat ehtiyoji uchun olib qo‘ymoq» ma’nosini beradi.",
+        "ruleNoteRu": "После глухого «ş» по правилу оглушения добавляется каузатив «-tır»: «экспроприировать для общественных нужд».",
+        "meaningUz": "davlat ehtiyoji uchun olib qo‘ymoq (ekspropriatsiya qilmoq)",
+        "meaningRu": "экспроприировать, изымать для общественных нужд"
+      },
+      {
+        "suffix": "-ıl",
+        "surfaceForm": "kamulaştırıl",
+        "triggerVowel": "ı (kalın, düz) → -ıl (majhul nisbat)",
+        "ruleNoteUz": "Qalin «ı» unlisidan keyin «-ıl» majhul qo‘shimchasi qo‘shilib, «davlat ehtiyoji uchun olinmoq» shaklini hosil qiladi.",
+        "ruleNoteRu": "Пассивный аффикс «-ıl» образует форму «подвергаться изъятию / быть экспроприированным».",
+        "meaningUz": "davlat ehtiyoji uchun olib qo‘yilmoq",
+        "meaningRu": "изыматься для общественных нужд (страд. залог)"
+      },
+      {
+        "suffix": "-ma",
+        "surfaceForm": "kamulaştırılma",
+        "triggerVowel": "ı (kalın) → -ma (harakat nomi)",
+        "ruleNoteUz": "«-ma» harakat nomi fe’lni rasmiy-huquqiy jarayon otiga aylantiradi.",
+        "ruleNoteRu": "Отглагольный аффикс «-ma» превращает пассивную основу в официальное существительное процесса.",
+        "meaningUz": "davlat ehtiyoji uchun olib qo‘yilish",
+        "meaningRu": "изъятие, экспроприация (как процесс в пассиве)"
+      },
+      {
+        "suffix": "-sı",
+        "surfaceForm": "kamulaştırılması",
+        "triggerVowel": "a (kalın, düz) + unli → -sı (3-shaxs egalik)",
+        "ruleNoteUz": "«-sı» egalik qo‘shimchasi «taşınmazların kamu yararı gerekçesiyle kamulaştırılması» kabi zich huquqiy nominalizatsiyani tugallaydi.",
+        "ruleNoteRu": "Притяжательный аффикс «-sı» замыкает юридическую номинализацию («taşınmazların kamulaştırılması»).",
+        "meaningUz": "uning (mulkning) davlat ehtiyoji uchun olinishi",
+        "meaningRu": "его экспроприация (изъятие имущества)"
+      }
+    ],
+    "challengePromptUz": "Rasmiy-huquqiy shart va majhul ma’no talablariga to‘liq mos keladigan variantni tanlang:",
+    "challengePromptRu": "Выберите вариант, полностью соответствующий нормам официального правового стиля и условной конструкции:",
+    "challengeStem": "Yeni imar planı askı süresinde kamu yararını açıkça zedelediği gerekçesiyle itiraza konu ___, idare mahkemesince yürütmenin durdurulması yoluna gidilir.",
+    "challengeOptions": [
+      "edildiği takdirde",
+      "ettiği için",
+      "olmasıyla birlikte",
+      "yapılmadığı hâlde"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "«itiraza konu edilmek» (e’tiroz predmetiga aylantirilmoq) majhul tuzilmasi «-dığı takdirde» rasmiy shart bog‘lamasi bilan birikib, «e’tiroz bildirilgan taqdirda sud ijroni to‘xtatish yo‘liga boradi» normativ ma’nosini beradi.",
+    "explanationRu": "Пассивная конструкция «itiraza konu edilmek» в сочетании с официальным условным союзом «-dığı takdirde» («в случае если станет предметом возражения») точно соответствует правовому регистру."
+  },
+  "speaking": {
+    "scenario": "Shahar jamoat kengashi (kent konseyi) yig‘ilishida mahalla bog‘ini himoya qilish, to‘siqsiz muhit va shaffoflik talabini ilgari surish",
+    "scenarioRu": "Выступление на заседании городского общественного совета (kent konseyi) в защиту районного парка, безбарьерной среды и прозрачности",
+    "targetPhrase": "Her ne kadar kentsel dönüşüm zorunlu olsa da kamu yararı gözetilmediği ve engelsiz erişim sağlanmadığı takdirde yeni imar planına karşı idare mahkemesinde dava açacağız.",
+    "pronunciationGuide": "[her NE ka-dar kent-SEL dö-nü-şüm zo-run-LU OL-sa da ka-MU ya-ra-rı gö-ze-TİL-me-di-yi ve en-gel-SİZ e-ri-şim sa:-LAN-ma-dı-ı tak-dir-DE ye-Nİ i-MAR pla-nı-na kar-ŞI i-da-RE mah-ke-me-sin-de da-VA a-ça-CA-ız]",
+    "meaningUz": "Shahar renovatsiyasi zarur bo‘lsa-da, jamiyat manfaati ko‘zlanmagan va to‘siqsiz kirish imkoniyati ta’minlanmagan taqdirda yangi shaharsozlik rejasiga qarshi ma’muriy sudga da’vo kiritamiz.",
+    "meaningRu": "Хотя городская реновация и необходима, в случае если не будут учтены общественное благо и безбарьерный доступ, мы подадим иск в административный суд против нового градостроительного плана.",
+    "roleplayPromptTr": "Kent konseyi toplantısında söz sizde: mahallenizdeki yeni imar planı ve kamusal alanların korunması konusunda belediye meclisine hangi hukuki ve toplumsal önerileri sunarsınız?",
+    "roleplayPromptUz": "Shahar jamoat kengashi yig‘ilishida so‘z sizda: mahallangizdagi yangi shaharsozlik rejasi va jamoat makonlarini asrash borasida shahar kengashiga qanday huquqiy va ijtimoiy takliflar kiritasiz?",
+    "roleplayPromptRu": "Вам слово на заседании городского общественного совета: какие правовые и общественные предложения вы внесёте в муниципальный совет относительно нового плана застройки и защиты общественных пространств?",
+    "modelReplies": [
+      "Öncelikle bilgi edinme hakkı çerçevesinde tüm kamulaştırma ve imar raporlarının açıkça yayımlanmasını talep ediyoruz. Ne var ki yurttaşların katılımı sağlanmadan ruhsat verildiği takdirde, dernekler ve muhtarlarla birlikte yargı yoluna başvurup dava açmak zorunda kalacağız.",
+      "Depreme dayanıklı konutlar için kentsel dönüşümü destekliyoruz; buna karşılık ortak kamusal alanların daraltılması sosyal adalet ve kamu yararı ilkesiyle bağdaşmaz. Engelsiz erişim standartları güvence altına alınarak yerel bir halk oylaması düzenlenmesini öneriyoruz."
+    ],
+    "tipsUz": [
+      "«hâkim» [HA:-kim] so‘zida cho‘ziq «â» ni birinchi bo‘g‘inda urg‘u bilan, «kamu yararı» [ka-MU ya-ra-rı] izofasida birinchi komponentni, «kamulaştırma» [ka-mu-laş-tır-MA] da esa oxirgi bo‘g‘inni aniq urg‘ulang.",
+      "Rasmiy yig‘ilishda shaxsiy ayblov o‘rniga shaxssiz majhul («gözetilir», «sağlanır», «itiraz edilir») va «kamu yararı / hukuk devleti» tayanch iboralarini qo‘llash nutqingizga huquqiy salobat beradi."
+    ],
+    "tipsRu": [
+      "Соблюдайте долгое ударное «â» в первом слоге слова «hâkim» [ХА:-ким], ударение на первом слове в изафете «kamu yararı» [ка-МУ я-ра-ры] и конечное ударение в «kamulaştırma».",
+      "В официальном выступлении используйте безличный пассив («gözetilir», «sağlanır», «itiraz edilir») и опорные понятия «kamu yararı» / «hukuk devleti» — это придаёт речи убедительный юридический вес."
+    ]
+  },
+  "reading": {
+    "title": "Hukuk Devleti ve Katılımcı Kent Yönetişimi: İmar Planlarından Yargı Denetimine",
+    "titleRu": "Правовое государство и партисипативное городское управление: от планов застройки до судебного контроля",
+    "passageTr": "Büyük kentlerde hızla artan nüfus ve deprem riski, yerel yönetimleri kapsamlı kentsel dönüşüm projeleri geliştirmeye yöneltmektedir. Kent Yönetişimi Araştırma Enstitüsünün 2026 yılında on sekiz büyükşehir belediyesini kapsayan karşılaştırmalı raporuna göre, son beş yılda onaylanan yeni imar planlarının sayısı yüzde otuz dokuz artmış; buna karşılık planlama aşamasında mahalle sakinlerinin görüşüne doğrudan başvurulan projelerin oranı yalnızca yüzde yirmi yedi düzeyinde kalmıştır. Raporda, yurttaşların karar alma mekanizmalarından dışlandığı kentlerde idare mahkemelerinde açılan imar davalarının üç yıl içinde yüzde elli iki yükseldiği açıkça ortaya konmaktadır.\n\nBir hukuk devletinde anayasa ve yürürlükteki kanunlar, idarenin tüm işlem ve eylemlerini bağımsız yargı denetimine tabi kılar. Her ne kadar belediye meclisi kent adına yeni imar düzenlemeleri yapma ve çalışma ruhsatı verme yetkisine sahip olsa da bu yetki sınırsız değildir; her düzenlemede üstün kamu yararının gözetilmesi zorunludur. Mevzuat uyarınca askıya çıkarılan imar planına otuz gün içinde yazılı olarak itiraz edilir; yerel yönetim bu başvuruyu reddettiği takdirde davacı yurttaşlar veya çevre dernekleri yürütmenin durdurulması istemiyle dava açabilir. Nitekim birçok örnekte mahkeme hâkimi, teknik dosyaları bağımsız üniversite kürsülerine yeniden incelettirip bilirkişi raporlarını noter onaylı belgelerle karşılaştırdıktan sonra kamu yararına aykırı bulunan hükümleri iptal etmiştir. Karardan memnun kalmayan taraf için üst mahkemede temyiz yolu da daima açıktır.\n\nNe var ki hak arama mücadelesi yalnızca mahkeme salonlarıyla sınırlı kalmamaktadır. Güçlü bir sivil toplum ekosisteminde dernekler, vakıflar ve sendikalar, gönüllülük temelinde bir araya gelerek bilgi edinme hakkı aracılığıyla kamulaştırma bedellerini, ruhsat koşullarını ve çevresel etki belgelerini yakından takip eder. Özellikle kamusal alanların korunması ve tüm kent yapılarında engelsiz erişim standartlarının eksiksiz uygulanması, eşitlik ile sosyal adalet ilkelerinin somut göstergesidir. Oysaki denetim zayıfladığında ve yasa dışı yapılaşmaya karşı zabıta birimlerince zamanında yaptırım uygulanmadığında ağır hak ihlalleri doğmakta; böyle durumlarda Cumhuriyet savcısına yapılan suç duyurusu üzerine soruşturma başlatılıp sorumlular yargılanmaktadır.\n\nBuna karşılık kent konseyi toplantılarını düzenli işleten, muhtarları planlama masasına dahil eden ve kritik meydan düzenlemelerinde yerel halk oylaması yöntemine başvuran belediyelerde uyuşmazlık oranı belirgin biçimde düşmektedir. İfade özgürlüğünün güvence altına alındığı, ayrımcılığın önlendiği ve vatandaşlık bilincinin yalnızca seçim gününde oy kullanmaktan ibaret görülmediği kentlerde adalet duygusu güçlenmekte; böylece hem güvenli konut dönüşümü hem de yaşanabilir kamusal yaşam bir arada kalıcı biçimde inşa edilmektedir.",
+    "question": {
+      "id": "q_tr_b2_23_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "medium",
+      "text": "«Kent Yönetişimi Araştırma Enstitüsü»ning 2026-yilgi 18 ta yirik shahar bo‘yicha hisobotida qanday statistik nomutanosiblik va uning oqibati qayd etilgan?",
+      "textRu": "Какая статистическая диспропорция и её последствие зафиксированы в отчёте Института городского управления (2026) по 18 мегаполисам?",
+      "options": [
+        "Yangi shaharsozlik rejalari («imar planı») 39% ga oshgan bo‘lsa-da, aholining fikri so‘ralgan loyihalar atigi 27% ni tashkil etgan; oqibatda ma’muriy sudlardagi qurilish da’volari uch yilda 52% ga ko‘paygan",
+        "Mahalla aholisining fikri 52% loyihada inobatga olingan, shu bois sud da’volari 39% ga kamaygan",
+        "18 ta yirik shaharda so‘nggi besh yilda yangi shaharsozlik rejalari 27% ga qisqargan va sud nazorati bekor qilingan",
+        "Hisobotda faqat kichik qishloq tumanlari o‘rganilib, zilzila xavfi mavjud emasligi qayd etilgan"
+      ],
+      "correctIndex": 0,
+      "explanation": "1-xatboshida yangi «imar planı» soni 39% ga oshgani, biroq aholi fikri olingan loyihalar atigi 27% ekani va fuqarolar qaror qabul qilishdan chetlatilgan shaharlarda 3 yilda qurilish da’volari 52% ga ko‘tarilgani yozilgan.",
+      "explanationRu": "В первом абзаце указано: число новых планов застройки выросло на 39%, участие жителей составило лишь 27%, а иски в административные суды за три года выросли на 52%.",
+      "explanations": [
+        "To‘g‘ri! 39%, 27% va 52% ko‘rsatkichlari hamda sabab-oqibat aloqasi matnga aniq mos.",
+        "Matnda sud da’volari kamaymagan, aksincha 52% ga oshgan.",
+        "Shaharsozlik rejalari 27% ga qisqarmagan, aksincha 39% ga oshgan; sud nazorati esa bekor qilinmagan.",
+        "Tadqiqot 18 ta yirik shahar munitsipalitetini («büyükşehir belediyesi») qamrab olgan va zilzila xavfini bosh sabablardan biri sifatida ko‘rsatgan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_b2_23_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning 2-xatboshisiga ko‘ra, «belediye meclisi»ning imar rejasi ustidan huquqiy nazorat qanday bosqichlarda amalga oshiriladi?",
+        "textRu": "Согласно второму абзацу, из каких этапов состоит правовой контроль над градостроительным планом муниципального совета?",
+        "options": [
+          "E’longa qo‘yilgan rejaga 30 kun ichida yozma e’tiroz bildiriladi; rad etilsa da’vo kiritiladi, sudya mustaqil ekspertizadan so‘ng jamoat manfaatiga zid bandlarni bekor qilishi mumkin va yuqori sudga «temyiz» yo‘li ochiq",
+          "«Belediye meclisi» qarori mutlaq yakuniy bo‘lib, unga na e’tiroz bildirish, na «temyiz» kiritish mumkin",
+          "Rejaga faqat 90 kundan keyin og‘zaki shikoyat qilinadi va qarorni faqat «zabıta» xodimlari bekor qiladi",
+          "Sudya hujjatlarni ekspertizaga yubormasdan to‘g‘ridan-to‘g‘ri barcha renovatsiya loyihalarini taqiqlaydi"
+        ],
+        "correctIndex": 0,
+        "explanation": "2-xatboshida 30 kunlik e’tiroz muddati («otuz gün içinde yazılı olarak itiraz edilir»), rad etilganda da’vo ochish («dava açabilir»), sudyaning mustaqil universitet kafedralariga tekshirtirib bekor qilishi va «temyiz» huquqi izchil bayon etilgan.",
+        "explanationRu": "Во втором абзаце описана полная процедура: письменное возражение в 30-дневный срок, иск при отказе, независимая экспертиза и отмена положений судьёй, а также право на кассацию («temyiz»).",
+        "explanations": [
+          "To‘g‘ri! Barcha to‘rt bosqich (30 kunlik e’tiroz → da’vo → ekspertiza va sudya qarori → «temyiz») matndan aniq olingan.",
+          "Matnda mahalliy kengash vakolati cheksiz emasligi («bu yetki sınırsız değildir») va sud nazoratiga bo‘ysunishi ta’kidlangan.",
+          "Muddat 30 kun va yozma tartibda; bekor qilish vakolati «zabıta»ga emas, sudga tegishli.",
+          "Sudya aynan mustaqil universitet kafedralariga tekshirtirib, notarial hujjatlar bilan qiyoslagach qaror chiqaradi."
+        ]
+      },
+      {
+        "id": "q_tr_b2_23_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning 3- va 4-xatboshilariga ko‘ra qaysi shaharlarda huquqiy nizolar sezilarli kamaymoqda va buning asosiy omillari nima?",
+        "textRu": "Согласно третьему и четвёртому абзацам, в каких городах уровень правовых споров заметно снижается и за счёт каких факторов?",
+        "options": [
+          "«Kent konseyi» yig‘ilishlarini muntazam o‘tkazadigan, «muhtar»larni rejalashtirishga qo‘shadigan, muhim maydonlarda «halk oylaması» o‘tkazadigan hamda fuqarolik ongi faqat saylov kuni bilan cheklanmaydigan shaharlarda",
+          "«Dernek», «vakıf» va «sendika»larning faoliyatini cheklab, axborot olish huquqini to‘xtatib qo‘ygan shaharlarda",
+          "«Zabıta» nazoratini butunlay bekor qilib, ruxsatsiz qurilishlarga jarima solmaydigan shaharlarda",
+          "«Engelsiz erişim» standartlaridan voz kechib, barcha bog‘larni tijoriy markazlarga aylantirgan shaharlarda"
+        ],
+        "correctIndex": 0,
+        "explanation": "4-xatboshida «kent konseyi» yig‘ilishlarini muntazam yuritish, «muhtar»larni jalb etish, mahalliy «halk oylaması» o‘tkazish, «ifade özgürlüğü»ni kafolatlash va fuqarolik ongini faqat saylovda «oy kullanmak» bilan cheklamaslik nizolarni keskin kamaytirishi qayd etilgan.",
+        "explanationRu": "В четвёртом абзаце показано, что регулярные заседания kent konseyi, участие мухтаров, местные народные голосования и активная гражданственность заметно снижают уровень конфликтов.",
+        "explanations": [
+          "To‘g‘ri! Ishtirokchi boshqaruvning barcha asosiy omillari matnga to‘liq mos.",
+          "Matnda aksincha kuchli «sivil toplum» («dernek», «vakıf», «sendika») va «bilgi edinme hakkı» ijobiy kafolat sifatida ko‘rsatilgan.",
+          "Nazorat susayib «yaptırım» qo‘llanmaganda og‘ir «hak ihlalleri» yuzaga kelishi 3-xatboshida aytilgan.",
+          "«Engelsiz erişim» va «kamusal alan»larni asrash ijtimoiy adolatning asosiy belgisi sifatida keltirilgan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_b2_23_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "medium",
+      "text": "So‘zlarni B2 rasmiy-huquqiy gap tartibida joylashtiring («Munitsipalitet axborot olish huquqi doirasidagi murojaatni rad etgan taqdirda, fuqarolar sudga da’vo kiritishi mumkin»):",
+      "textRu": "Расставьте слова в порядке официального юридического предложения уровня B2 («В случае если муниципалитет отклонит обращение в рамках права на информацию, граждане могут подать иск в суд»):",
+      "orderedTokens": [
+        "Belediye",
+        "bilgi",
+        "edinme",
+        "hakkı",
+        "kapsamındaki",
+        "başvuruyu",
+        "reddettiği",
+        "takdirde",
+        "yurttaşlar",
+        "mahkemede",
+        "dava",
+        "açabilir"
+      ],
+      "acceptedAnswers": [
+        "Belediye bilgi edinme hakkı kapsamındaki başvuruyu reddettiği takdirde yurttaşlar mahkemede dava açabilir",
+        "Belediye bilgi edinme hakkı kapsamındaki başvuruyu reddettiği takdirde yurttaşlar mahkemede dava açabilir."
+      ],
+      "explanation": "Shart ergash gapi («Belediye bilgi edinme hakkı kapsamındaki başvuruyu reddettiği takdirde») + bosh gap egasi va o‘rin-payt to‘ldiruvchisi («yurttaşlar mahkemede») + huquqiy kollokatsiya («dava açabilir»).",
+      "explanationRu": "Условная клауза («Belediye bilgi edinme hakkı kapsamındaki başvuruyu reddettiği takdirde») + подлежащее и обстоятельство места («yurttaşlar mahkemede») + юридическая коллокация («dava açabilir»).",
+      "wrongFeedback": "Avval «Belediye bilgi edinme hakkı kapsamındaki başvuruyu reddettiği takdirde» shart qismini, keyin «yurttaşlar mahkemede dava açabilir» bosh gapini qo‘ying.",
+      "wrongFeedbackRu": "Сначала соберите условную часть «Belediye bilgi edinme hakkı kapsamındaki başvuruyu reddettiği takdirde», затем главное предложение «yurttaşlar mahkemede dava açabilir»."
+    },
+    "freePrompt": {
+      "id": "q_tr_b2_23_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 150,
+      "text": "Shahar jamoat kengashi (`kent konseyi`) yoki shahar kengashi (`belediye meclisi`) nomiga kamida 150 so‘zlik rasmiy fuqarolik fikr-mulohaza xati («Katılımcı Kentsel Dönüşüm ve Kamusal Alan Görüş Raporu») yozing. Matnda quyidagilarni tabiiy birlashtiring: 1) kamida 6 ta dars atamasi (`imar planı`, `kentsel dönüşüm`, `kamu yararı`, `bilgi edinme hakkı`, `engelsiz erişim`, `kamusal alan`, `belediye meclisi`, `sivil toplum`, `hukuk devleti`, `dava açmak`, `halk oylaması`); 2) kamida bitta shaxssiz majhul (`itiraz edilir / gözetilir / uyulur`) va bitta ikki karra orttirma (`incelettirilmek / onaylattırılmak`); 3) B2 bog‘lovchilari (`her ne kadar ... -sa da`, `ne var ki`, `oysaki`, `buna karşılık`, `-dığı takdirde`) va kamida bitta aniq raqamli kuzatuv.",
+      "textRu": "Напишите официальное гражданское заключение («Katılımcı Kentsel Dönüşüm ve Kamusal Alan Görüş Raporu») в адрес городского общественного совета (`kent konseyi`) или муниципального совета (`belediye meclisi`) объёмом не менее 150 слов на турецком языке. Включите: 1) минимум 6 терминов урока (`imar planı`, `kentsel dönüşüm`, `kamu yararı`, `bilgi edinme hakkı`, `engelsiz erişim`, `kamusal alan`, `hukuk devleti`, `halk oylaması`); 2) минимум один безличный пассив и один двойной каузатив; 3) союзы B2 (`her ne kadar ... -sa da`, `ne var ki`, `oysaki`, `buna karşılık`, `-dığı takdirde`) и хотя бы один числовой факт.",
+      "contextSnippet": "Qolip: Sayın Kent Konseyi Üyeleri, belediye meclisinin askıya çıkardığı yeni imar planı hakkında ... | Her ne kadar kentsel dönüşüm zorunlu olsa da ... | Ne var ki ... | Oysaki bilgi edinme hakkı çerçevesinde ... | Buna karşılık ... sağlandığı takdirde ...",
+      "sampleResponse": "Sayın Kent Konseyi ve Belediye Meclisi Üyeleri, mahallemizde askıya çıkarılan yeni imar planı hakkında çevre derneği, yerel vakıf temsilcileri ve muhtarlığımız adına ortak hukuki görüşümüzü sunuyoruz. Her ne kadar depreme dayanıksız eski yapıların yenilenmesi için kentsel dönüşüm ertelenemez bir zorunluluk olsa da hazırlanan taslakta kamu yararı ilkesinin yeterince gözetilmediği görülmektedir. Kent ölçeğinde yürüttüğümüz ankette seçmenlerin yüzde yetmiş altısının güvenli konut yenilemesini desteklediği saptanmış; ne var ki yüzde altmış ikisinin mahalle parkı gibi ortak kamusal alanların daraltılmasına açıkça karşı çıktığı belirlenmiştir.\n\nOysaki bir hukuk devletinde anayasa ve kanunlar uyarınca yurttaşların bilgi edinme hakkı kısıtlanamaz; kamulaştırma bedelleri ile teknik raporlar şeffaf biçimde paylaşılır. Bu nedenle tarafımızca hazırlanan bilirkişi dosyaları bağımsız uzmanlara yeniden incelettirilip noter aracılığıyla onaylattırılmıştır. Ayrıca projedeki yeni kaldırımların ve kültür merkezi girişlerinin önemli bir bölümünde engelsiz erişim standartlarına uyulmaması, eşitlik ve sosyal adalet bakımından kabul edilemez bir eksikliktir. Zabıta birimlerince ruhsatsız ve yasa dışı girişimlere zamanında yaptırım uygulanmadığı takdirde, davacı yurttaşlar olarak idare mahkemesinde dava açmak zorunda kalacağımızı bildiririz. Buna karşılık sivil toplum örgütlerinin, sendikaların ve mahalle sakinlerinin görüşleriyle revize edilen bir plan yerel halk oylaması ile onaylanırsa kentimizde gerçek anlamda adalet ve kalıcı toplumsal uzlaşma sağlanacaktır.",
+      "rubricCriteria": [
+        {
+          "id": "b2_23_w_c1",
+          "labelUz": "Kamida 150 ta turkcha so‘z va rasmiy fuqarolik hisoboti tuzilmasi (murojaat → statistik holat → huquqiy asos → amaliy yechim)",
+          "labelRu": "Минимум 150 турецких слов и структура официального гражданского заключения (обращение → данные → правовая база → решение)"
+        },
+        {
+          "id": "b2_23_w_c2",
+          "labelUz": "Kamida 6 ta dars atamasi (`imar planı`, `kamu yararı`, `bilgi edinme hakkı`, `engelsiz erişim`, `kamulaştırma`, `halk oylaması` va b.) aniq qo‘llangan",
+          "labelRu": "Точно употреблено не менее 6 терминов урока из области права и городского управления"
+        },
+        {
+          "id": "b2_23_w_c3",
+          "labelUz": "Shaxssiz majhul (`paylaşılır`, `uyulmaması`), ikki karra orttirma (`incelettirilip`, `onaylattırılmıştır`) va to‘g‘ri huquqiy kollokatsiya (`dava açmak`) ishlatilgan",
+          "labelRu": "Использованы безличный пассив, двойной каузатив и верные юридические коллокации (`dava açmak`, `yaptırım uygulamak`)"
+        },
+        {
+          "id": "b2_23_w_c4",
+          "labelUz": "B2 bog‘lovchilari (`her ne kadar ... -sa da`, `ne var ki`, `oysaki`, `buna karşılık`, `-dığı takdirde`) va raqamli dalil uyg‘un kiritilgan",
+          "labelRu": "Органично включены союзы уровня B2 и конкретные числовые данные"
+        }
+      ],
+      "explanation": "Namunaviy matnda 185 dan ortiq turkcha so‘z ichida statistik ko‘rsatkichlar (76% vs 62%), huquq va shahar boshqaruvi atamalari, ikki karra orttirma («incelettirilip», «onaylattırılmıştır»), shaxssiz majhul («paylaşılır») hamda barcha B2 bog‘lovchilari aniq va rasmiy uslubda jamlangan.",
+      "explanationRu": "В образце объёмом более 185 слов естественно объединены числовые данные, терминология права и городского управления, двойной каузатив, безличный пассив и союзы уровня B2."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_b2_23_trap",
+      "skillDomain": "vocab",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek talaba «Shahar hokimi bog‘ni yopgach, fuqarolar imzo kampaniyasi boshlab ma’muriy sudga da’vo kiritdilar va prokuraturaga jinoyat haqida ariza topshirdilar» gapini turkchaga o‘girishda soxta do‘st va huquqiy kollokatsiya xatolariga yo‘l qo‘ydi. To‘g‘ri turkcha variantni tanlang:",
+      "textRu": "Учащийся допустил ошибки ложных друзей и юридических коллокаций при переводе фразы «После того как мэр закрыл парк, граждане начали сбор подписей, подали иск в административный суд и заявление о правонарушении в прокуратуру». Выберите верный турецкий вариант:",
+      "sentenceWithError": "Şehrin hâkimi parkı kapatınca yurttaşlar imza kampanyası yaptıktan sonra mahkemeye dava verdiler ve zabıta subaylarına suç haberi bildirdiler.",
+      "options": [
+        "Belediye başkanı parkı kapatınca yurttaşlar imza kampanyası başlattıktan sonra idare mahkemesinde dava açtılar ve savcılığa suç duyurusunda bulundular.",
+        "Şehrin hâkimi parkı kapatınca yurttaşlar imza kampanyası başlattıktan sonra idare mahkemesinde dava açtılar ve görücüye suç duyurusunda bulundular.",
+        "Belediye başkanı parkı kapatınca yurttaşlar imza kampanyası kurduktan sonra idare mahkemesine dava verdiler ve savcılıktan suç duyurusu aldılar.",
+        "Vali hâkimi parkı kapatınca seçmenler halk oylaması keserek mahkemede beraat açtılar ve zabıtaya tazminat bildirdiler."
+      ],
+      "correctIndex": 0,
+      "explanation": "1) Shahar hokimi = «belediye başkanı» («hâkim» = sudya!); 2) «imza kampanyası başlatmak»; 3) «mahkemede dava açmak» (-da + açmak); 4) «savcılığa suç duyurusunda bulunmak» (prokuraturaga ariza kiritish).",
+      "explanationRu": "1) Мэр города — «belediye başkanı» (а «hâkim» — судья); 2) «imza kampanyası başlatmak»; 3) «mahkemede dava açmak»; 4) «savcılığa suç duyurusunda bulunmak».",
+      "explanations": [
+        "To‘g‘ri! «belediye başkanı», «imza kampanyası başlatmak», «mahkemede dava açmak» va «savcılığa suç duyurusunda bulunmak» 100% to‘g‘ri.",
+        "«şehrin hâkimi» (sudya ma’nosida xato) va «görücü» (sovchi!) soxta do‘st xatolari qolgan.",
+        "«dava vermek» va «suç duyurusu almak» noto‘g‘ri kollokatsiyalar.",
+        "«vali hâkimi», «halk oylaması kesmek» va «beraat açmak» butunlay g‘ayritabiiy va ma’nosiz."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_b2_23_001",
+      "lemma": "anayasa",
+      "pos": "isim",
+      "uz": "konstitutsiya, asosiy qonun",
+      "ru": "конституция, основной закон",
+      "exampleTr": "Anayasa, tüm yurttaşların temel hak ve özgürlüklerini güvence altına alan en üst hukuk metnidir.",
+      "exampleUz": "Konstitutsiya barcha fuqarolarning asosiy huquq va erkinliklarini kafolatlaydigan eng oliy huquqiy hujjatdir.",
+      "exampleRu": "Конституция является высшим правовым актом, гарантирующим основные права и свободы всех граждан.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_002",
+      "lemma": "yasa",
+      "pos": "isim",
+      "uz": "qonun",
+      "ru": "закон",
+      "exampleTr": "Mecliste kabul edilen yeni yasa, çevreyi kirleten tesislere ağır idari yaptırımlar öngörüyor.",
+      "exampleUz": "Parlamentda qabul qilingan yangi qonun atrof-muhitni ifloslantiruvchi korxonalarga og‘ir ma’muriy jazo choralarini nazarda tutadi.",
+      "exampleRu": "Новый закон, принятый парламентом, предусматривает строгие административные санкции для предприятий, загрязняющих окружающую среду.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_003",
+      "lemma": "kanun",
+      "pos": "isim",
+      "uz": "qonun, qonun hujjati",
+      "ru": "закон, законодательный акт",
+      "exampleTr": "Kanun önünde herkesin eşit olması, demokratik bir toplumun vazgeçilmez ilkelerinden biridir.",
+      "exampleUz": "Qonun oldida barchaning teng bo‘lishi demokratik jamiyatning ajralmas tamoyillaridan biridir.",
+      "exampleRu": "Равенство всех перед законом — один из неотъемлемых принципов демократического общества.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_004",
+      "lemma": "yargı",
+      "pos": "isim",
+      "uz": "sud hokimiyati, adliya; hukm",
+      "ru": "судебная власть, правосудие",
+      "exampleTr": "Bağımsız ve tarafsız yargı sistemi, yurttaşların adalete olan güvenini doğrudan güçlendirir.",
+      "exampleUz": "Mustaqil va xolis sud tizimi fuqarolarning adolatga bo‘lgan ishonchini bevosita mustahkamlaydi.",
+      "exampleRu": "Независимая и беспристрастная судебная система напрямую укрепляет доверие граждан к правосудию.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_005",
+      "lemma": "mahkeme",
+      "pos": "isim",
+      "uz": "sud",
+      "ru": "суд",
+      "exampleTr": "Mahkeme, tarafların sunduğu tüm belgeleri inceledikten sonra nihai kararını gelecek ay açıklayacak.",
+      "exampleUz": "Sud tomonlar taqdim etgan barcha hujjatlarni ko‘rib chiqqandan so‘ng yakuniy qarorini kelasi oyda e’lon qiladi.",
+      "exampleRu": "Суд огласит окончательное решение в следующем месяце после изучения всех документов, представленных сторонами.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_006",
+      "lemma": "savcı",
+      "pos": "isim",
+      "uz": "prokuror",
+      "ru": "прокурор",
+      "exampleTr": "Cumhuriyet savcısı, kamu kaynaklarının usulsüz kullanıldığı iddiasıyla kapsamlı bir soruşturma başlattı.",
+      "exampleUz": "Respublika prokurori davlat mablag‘laridan noqonuniy foydalanilgani haqidagi da’vo yuzasidan keng ko‘lamli tergov boshladi.",
+      "exampleRu": "Прокурор республики начал масштабное расследование по обвинению в неправомерном использовании государственных средств.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_007",
+      "lemma": "hâkim",
+      "pos": "isim",
+      "uz": "sudya",
+      "ru": "судья",
+      "exampleTr": "Hâkim, duruşma sırasında tanıkların ifadelerini dikkatle dinledi ve ek delil toplanmasına karar verdi.",
+      "exampleUz": "Sudya sud majlisi davomida guvohlarning ko‘rsatmalarini diqqat bilan tingladi va qo‘shimcha dalillar to‘plash haqida qaror chiqardi.",
+      "exampleRu": "Судья внимательно выслушал показания свидетелей в ходе заседания и постановил собрать дополнительные доказательства.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_008",
+      "lemma": "dava",
+      "pos": "isim",
+      "uz": "da’vo, sud ishi",
+      "ru": "иск, судебное дело",
+      "exampleTr": "Kiracı ile ev sahibi arasındaki anlaşmazlık çözülmediği için konu sonunda hukuk mahkemesinde bir davaya dönüştü.",
+      "exampleUz": "Ijarachi va uy egasi o‘rtasidagi kelishmovchilik hal bo‘lmagani uchun masala oxir-oqibat fuqarolik sudidagi da’voga aylandi.",
+      "exampleRu": "Поскольку спор между арендатором и владельцем жилья не разрешился, дело в итоге переросло в судебный иск.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_009",
+      "lemma": "dava açmak",
+      "pos": "fiil",
+      "uz": "sudga da’vo kiritmoq, sudga bermoq",
+      "ru": "подать иск в суд, возбудить дело",
+      "exampleTr": "Haksız yere işten çıkarıldığını düşünen çalışan, bir ay içinde iş mahkemesinde dava açtı.",
+      "exampleUz": "Nohaqlik bilan ishdan bo‘shatilganini hisoblagan xodim bir oy ichida mehnat sudiga da’vo kiritdi.",
+      "exampleRu": "Сотрудник, посчитавший своё увольнение несправедливым, в течение месяца подал иск в суд по трудовым спорам.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_010",
+      "lemma": "davacı",
+      "pos": "isim",
+      "uz": "da’vogar",
+      "ru": "истец",
+      "exampleTr": "Davacı taraf, sözleşmedeki yükümlülüklerin yerine getirilmediğini kanıtlamak için resmî yazışmaları sundu.",
+      "exampleUz": "Da’vogar tomon shartnomadagi majburiyatlar bajarilmaganini isbotlash uchun rasmiy yozishmalarni taqdim etdi.",
+      "exampleRu": "Истец представил официальную переписку, чтобы доказать невыполнение обязательств по договору.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_011",
+      "lemma": "sanık",
+      "pos": "isim",
+      "uz": "ayblanuvchi, sudlanuvchi",
+      "ru": "обвиняемый, подсудимый",
+      "exampleTr": "Suçluluğu kesinleşinceye kadar her sanık masumiyet karinesinden yararlanma hakkına sahiptir.",
+      "exampleUz": "Aybi uzil-kesil isbotlanmaguncha har bir ayblanuvchi aybsizlik prezumpsiyasidan foydalanish huquqiga ega.",
+      "exampleRu": "До окончательного доказательства вины каждый обвиняемый имеет право на презумпцию невиновности.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_012",
+      "lemma": "tanık",
+      "pos": "isim",
+      "uz": "guvoh",
+      "ru": "свидетель",
+      "exampleTr": "Olay anında caddede bulunan iki tanık, kazanın nasıl meydana geldiğini mahkemeye ayrıntılı biçimde anlattı.",
+      "exampleUz": "Hodisa paytida ko‘chada bo‘lgan ikki guvoh avariya qanday sodir bo‘lganini sudga batafsil so‘zlab berdi.",
+      "exampleRu": "Двое свидетелей, находившихся на улице в момент происшествия, подробно рассказали суду, как произошла авария.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_013",
+      "lemma": "beraat",
+      "pos": "isim",
+      "uz": "oqlanish, aybsiz deb topilish",
+      "ru": "оправдание (судебное), оправдательный приговор",
+      "exampleTr": "Yeterli ve inandırıcı delil bulunmadığı için mahkeme sanık hakkında beraat kararı verdi.",
+      "exampleUz": "Yetarli va ishonarli dalillar topilmagani sababli sud ayblanuvchi bo‘yicha oqlov hukmini chiqardi.",
+      "exampleRu": "Из-за отсутствия достаточных и убедительных доказательств суд вынес оправдательный приговор в отношении подсудимого.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_014",
+      "lemma": "mahkûmiyet",
+      "pos": "isim",
+      "uz": "hukm qilinish, sudlanganlik",
+      "ru": "обвинительный приговор, осуждение",
+      "exampleTr": "Uzun süren yargılamanın sonunda verilen mahkûmiyet kararı, avukatlar tarafından üst mahkemeye taşındı.",
+      "exampleUz": "Uzoq davom etgan sud jarayoni yakunida chiqarilgan ayblov hukmi advokatlar tomonidan yuqori sudga oshirildi.",
+      "exampleRu": "Обвинительный приговор, вынесенный по итогам длительного разбирательства, был обжалован адвокатами в вышестоящем суде.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_015",
+      "lemma": "temyiz",
+      "pos": "isim",
+      "uz": "kassatsiya, yuqori sudga shikoyat qilish",
+      "ru": "кассация, обжалование в вышестоящей инстанции",
+      "exampleTr": "Yerel mahkemenin kararını hukuka aykırı bulan savunma ekibi, iki hafta içinde temyiz başvurusunda bulundu.",
+      "exampleUz": "Mahalliy sud qarorini qonunga zid deb topgan himoya jamoasi ikki hafta ichida kassatsiya shikoyati kiritdi.",
+      "exampleRu": "Защита, посчитавшая решение местного суда неправомерным, в течение двух недель подала кассационную жалобу.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_016",
+      "lemma": "hukuk devleti",
+      "pos": "tamlama",
+      "uz": "huquqiy davlat",
+      "ru": "правовое государство",
+      "exampleTr": "Hukuk devletinde idarenin tüm eylem ve işlemleri yargı denetimine tabidir.",
+      "exampleUz": "Huquqiy davlatda ijro hokimiyatining barcha harakat va qarorlari sud nazoratiga bo‘ysunadi.",
+      "exampleRu": "В правовом государстве все действия и решения администрации подлежат судебному контролю.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_017",
+      "lemma": "hukuki",
+      "pos": "sıfat",
+      "uz": "huquqiy, yuridik",
+      "ru": "правовой, юридический",
+      "exampleTr": "Yeni kira sözleşmesini imzalamadan önce maddeleri bir uzmana gösterip hukuki görüş almak en doğrusudur.",
+      "exampleUz": "Yangi ijara shartnomasini imzolashdan oldin bandlarni mutaxassisga ko‘rsatib huquqiy maslahat olish eng to‘g‘risidir.",
+      "exampleRu": "Перед подписанием нового договора аренды разумнее всего показать пункты специалисту и получить юридическое заключение.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_018",
+      "lemma": "yasal",
+      "pos": "sıfat",
+      "uz": "qonuniy, qonunga muvofiq",
+      "ru": "законный, легальный",
+      "exampleTr": "Tüketicilerin ayıplı ürün için on dört gün içinde iade talep etme konusunda yasal hakkı vardır.",
+      "exampleUz": "Iste’molchilarning nuqsonli mahsulotni o‘n to‘rt kun ichida qaytarishni talab qilish bo‘yicha qonuniy huquqi bor.",
+      "exampleRu": "Потребители имеют законное право потребовать возврат бракованного товара в течение четырнадцати дней.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_019",
+      "lemma": "yasa dışı",
+      "pos": "sıfat",
+      "uz": "noqonuniy, qonunga xilof",
+      "ru": "незаконный, нелегальный",
+      "exampleTr": "Kıyı şeridinde izinsiz yapılan yasa dışı yapıların yıkımı için belediye ekipleri çalışma başlattı.",
+      "exampleUz": "Sohil bo‘yida ruxsatsiz qurilgan noqonuniy inshootlarni buzish uchun hokimiyat xodimlari ish boshladi.",
+      "exampleRu": "Муниципальные службы приступили к сносу незаконных построек, возведённых без разрешения в прибрежной зоне.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_020",
+      "lemma": "suç",
+      "pos": "isim",
+      "uz": "jinoyat, huquqbuzarlik",
+      "ru": "преступление, правонарушение",
+      "exampleTr": "Kişisel verilerin izinsiz paylaşılması, Türk Ceza Kanunu kapsamında ciddi bir suç sayılmaktadır.",
+      "exampleUz": "Shaxsiy ma’lumotlarni ruxsatsiz tarqatish Turk Jinoyat kodeksi doirasida og‘ir jinoyat hisoblanadi.",
+      "exampleRu": "Несанкционированное распространение персональных данных считается серьёзным преступлением согласно Уголовному кодексу Турции.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_021",
+      "lemma": "suç duyurusu",
+      "pos": "tamlama",
+      "uz": "jinoyat haqida ariza / xabar berish",
+      "ru": "заявление о преступлении",
+      "exampleTr": "Çevre dernekleri, dereye kimyasal atık bırakan fabrika hakkında savcılığa suç duyurusunda bulundu.",
+      "exampleUz": "Ekologiya uyushmalari daryoga kimyoviy chiqindi tashlagan zavod ustidan prokuraturaga jinoyat haqida ariza topshirdi.",
+      "exampleRu": "Экологические ассоциации подали в прокуратуру заявление о преступлении против завода, сбрасывавшего химические отходы в реку.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_022",
+      "lemma": "yaptırım",
+      "pos": "isim",
+      "uz": "sanksiya, jazo chorasi",
+      "ru": "санкция, мера воздействия",
+      "exampleTr": "Trafik kurallarını tekrar tekrar ihlal eden sürücülere yönelik yaptırımlar yeni düzenlemeyle ağırlaştırıldı.",
+      "exampleUz": "Yo‘l harakati qoidalarini qayta-qayta buzgan haydovchilarga nisbatan jazo choralari yangi tartib bilan kuchaytirildi.",
+      "exampleRu": "Новым постановлением ужесточены санкции в отношении водителей, неоднократно нарушающих правила дорожного движения.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_023",
+      "lemma": "tazminat",
+      "pos": "isim",
+      "uz": "tovon puli, kompensatsiya",
+      "ru": "компенсация, возмещение ущерба",
+      "exampleTr": "İş kazasında zarar gören teknisyene maddi ve manevi tazminat ödenmesine hükmedildi.",
+      "exampleUz": "Ishlab chiqarishdagi baxtsiz hodisada jabrlangan texnikka moddiy va ma’naviy tovon puli to‘lanishi belgilandi.",
+      "exampleRu": "Было постановлено выплатить материальную и моральную компенсацию технику, пострадавшему при несчастном случае на производстве.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_024",
+      "lemma": "noter",
+      "pos": "isim",
+      "uz": "notarius, notarial idora",
+      "ru": "нотариус, нотариальная контора",
+      "exampleTr": "Yurt dışından alınan diplomanın tercümesi ancak noter onayından geçtikten sonra resmî işlemde kabul edilir.",
+      "exampleUz": "Xorijdan olingan diplom tarjimasi faqat notarius tasdig‘idan o‘tgandan so‘ng rasmiy jarayonlarda qabul qilinadi.",
+      "exampleRu": "Перевод диплома, полученного за рубежом, принимается для официальных процедур только после нотариального заверения.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_025",
+      "lemma": "yargılamak",
+      "pos": "fiil",
+      "uz": "sud qilmoq, hukm chiqarmoq",
+      "ru": "судить, вести судебное разбирательство",
+      "exampleTr": "Bağımsız mahkemeler, kişileri yalnızca yürürlükteki yasalara ve somut kanıtlara dayanarak yargılar.",
+      "exampleUz": "Mustaqil sudlar shaxslarni faqat amaldagi qonunlar va aniq dalillarga tayangan holda sud qiladi.",
+      "exampleRu": "Независимые суды судят граждан исключительно на основании действующих законов и конкретных доказательств.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_026",
+      "lemma": "hüküm",
+      "pos": "isim",
+      "uz": "hukm, qaror; qonun qoidasi",
+      "ru": "приговор, судебное решение; положение закона",
+      "exampleTr": "Sözleşmenin yedinci maddesindeki hüküm, her iki tarafın gizlilik sorumluluğunu açıkça tanımlıyor.",
+      "exampleUz": "Shartnomaning yettinchi moddasidagi qoida har ikki tomonning maxfiylik majburiyatini aniq belgilab beradi.",
+      "exampleRu": "Положение седьмой статьи договора чётко определяет обязательства обеих сторон по соблюдению конфиденциальности.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_027",
+      "lemma": "hak ihlali",
+      "pos": "tamlama",
+      "uz": "huquq buzilishi",
+      "ru": "нарушение прав",
+      "exampleTr": "Bağımsız gözlemciler, hazırladıkları yıllık raporda kentteki barınma sorunlarına bağlı hak ihlallerine dikkat çekti.",
+      "exampleUz": "Mustaqil kuzatuvchilar tayyorlagan yillik hisobotda shahardagi uy-joy muammolari bilan bog‘liq huquq buzilishlariga e’tibor qaratildi.",
+      "exampleRu": "Независимые наблюдатели в своём ежегодном докладе обратили внимание на нарушения прав, связанные с жилищными проблемами в городе.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_028",
+      "lemma": "insan hakları",
+      "pos": "tamlama",
+      "uz": "inson huquqlari",
+      "ru": "права человека",
+      "exampleTr": "Uluslararası sözleşmeler, insan haklarının hiçbir ayrım gözetilmeksizin korunmasını zorunlu kılar.",
+      "exampleUz": "Xalqaro konvensiyalar inson huquqlarini hech qanday kamsitishsiz himoya qilishni majburiy etib belgilaydi.",
+      "exampleRu": "Международные конвенции обязывают защищать права человека без какой-либо дискриминации.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_029",
+      "lemma": "ifade özgürlüğü",
+      "pos": "tamlama",
+      "uz": "so‘z va fikr bildirish erkinligi",
+      "ru": "свобода выражения мнений",
+      "exampleTr": "İfade özgürlüğü, bireylerin barışçıl biçimde düşüncelerini dile getirebilmesini ve eleştiri yapabilmesini güvenceye alır.",
+      "exampleUz": "Fikr bildirish erkinligi shaxslarning o‘z qarashlarini tinch yo‘l bilan ifoda etishi va tanqid qila olishini kafolatlaydi.",
+      "exampleRu": "Свобода выражения мнений гарантирует гражданам возможность мирно высказывать свои взгляды и выступать с критикой.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_030",
+      "lemma": "eşitlik",
+      "pos": "isim",
+      "uz": "tenglik, barobarlik",
+      "ru": "равенство, равноправие",
+      "exampleTr": "Eğitimde fırsat eşitliği sağlanmadıkça kırsal bölgelerdeki gençlerin üniversiteye erişimi zorlaşır.",
+      "exampleUz": "Ta’limda imkoniyatlar tengligi ta’minlanmaguncha qishloq hududlaridagi yoshlarning universitetga kirishi qiyinlashadi.",
+      "exampleRu": "Пока не обеспечено равенство возможностей в образовании, доступ молодёжи из сельских районов к университетам остаётся затруднённым.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_031",
+      "lemma": "adalet",
+      "pos": "isim",
+      "uz": "adolat",
+      "ru": "справедливость, правосудие",
+      "exampleTr": "Geciken adalet, mağdurların hak arama sürecindeki inancını zedeler ve toplumsal huzuru olumsuz etkiler.",
+      "exampleUz": "Kechiktirilgan adolat jabrlanuvchilarning o‘z huquqini himoya qilish jarayoniga ishonchini susaytiradi va ijtimoiy osoyishtalikka salbiy ta’sir qiladi.",
+      "exampleRu": "Запоздалое правосудие подрывает веру пострадавших в защиту своих прав и негативно сказывается на общественном спокойствии.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_032",
+      "lemma": "sosyal adalet",
+      "pos": "tamlama",
+      "uz": "ijtimoiy adolat",
+      "ru": "социальная справедливость",
+      "exampleTr": "Gelir dağılımındaki uçurumu azaltmak, sosyal adalet politikalarının temel hedefleri arasında yer alır.",
+      "exampleUz": "Daromadlar taqsimotidagi tafovutni kamaytirish ijtimoiy adolat siyosatining asosiy maqsadlari qatoriga kiradi.",
+      "exampleRu": "Сокращение разрыва в распределении доходов входит в число ключевых целей политики социальной справедливости.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_033",
+      "lemma": "ayrımcılık",
+      "pos": "isim",
+      "uz": "kamsitish, diskriminatsiya",
+      "ru": "дискриминация",
+      "exampleTr": "İş ilanlarında yaş veya cinsiyet temelinde ayrımcılık yapılması yasalarla kesin biçimde yasaklanmıştır.",
+      "exampleUz": "Ish e’lonlarida yosh yoki jins bo‘yicha kamsitishga yo‘l qo‘yish qonun bilan qat’iyan taqiqlangan.",
+      "exampleRu": "Дискриминация по признаку возраста или пола в объявлениях о вакансиях строго запрещена законом.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_034",
+      "lemma": "bilgi edinme hakkı",
+      "pos": "tamlama",
+      "uz": "axborot olish huquqi",
+      "ru": "право на получение информации",
+      "exampleTr": "Yurttaşlar, bilgi edinme hakkı çerçevesinde belediyenin yıllık harcama kalemlerini resmî olarak sorgulayabilir.",
+      "exampleUz": "Fuqarolar axborot olish huquqi doirasida shahar hokimiyatining yillik xarajat moddalari yuzasidan rasmiy so‘rov yuborishi mumkin.",
+      "exampleRu": "В рамках права на получение информации граждане могут официально запрашивать сведения о ежегодных статьях расходов муниципалитета.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_035",
+      "lemma": "sivil toplum",
+      "pos": "tamlama",
+      "uz": "fuqarolik jamiyati",
+      "ru": "гражданское общество",
+      "exampleTr": "Güçlü bir sivil toplum, yerel sorunların görünür kılınmasında ve kalıcı çözümler üretilmesinde köprü görevi görür.",
+      "exampleUz": "Kuchli fuqarolik jamiyati mahalliy muammolarni ko‘rsatib berish va barqaror yechimlar topishda ko‘prik vazifasini bajaradi.",
+      "exampleRu": "Сильное гражданское общество служит связующим звеном в выявлении локальных проблем и выработке устойчивых решений.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_036",
+      "lemma": "dernek",
+      "pos": "isim",
+      "uz": "uyushma, jamoat tashkiloti",
+      "ru": "ассоциация, общественное объединение",
+      "exampleTr": "Mahalledeki tarihî evleri korumak amacıyla kurulan dernek, hafta sonları ücretsiz rehberli yürüyüşler düzenliyor.",
+      "exampleUz": "Mahalladagi tarixiy uylarni asrash maqsadida tashkil etilgan uyushma dam olish kunlari bepul ekskursiyalar uyushtiradi.",
+      "exampleRu": "Ассоциация, созданная для сохранения исторических домов в квартале, по выходным проводит бесплатные экскурсии с гидом.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_037",
+      "lemma": "vakıf",
+      "pos": "isim",
+      "uz": "jamg‘arma, vaqf",
+      "ru": "фонд (благотворительный / общественный)",
+      "exampleTr": "Eğitim alanında faaliyet gösteren bu vakıf, her yıl yüzlerce başarılı üniversite öğrencisine burs sağlıyor.",
+      "exampleUz": "Ta’lim sohasida faoliyat yurituvchi ushbu jamg‘arma har yili yuzlab iqtidorli universitet talabalariga stipendiya ajratadi.",
+      "exampleRu": "Этот фонд, работающий в сфере образования, ежегодно предоставляет стипендии сотням успешных студентов университетов.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_038",
+      "lemma": "sendika",
+      "pos": "isim",
+      "uz": "kasaba uyushmasi",
+      "ru": "профсоюз",
+      "exampleTr": "İşçilerin çalışma koşullarını iyileştirmek için kurulan sendika, işverenle toplu sözleşme görüşmelerine başladı.",
+      "exampleUz": "Ishchilarning mehnat sharoitlarini yaxshilash uchun tuzilgan kasaba uyushmasi ish beruvchi bilan jamoa shartnomasi muzokaralarini boshladi.",
+      "exampleRu": "Профсоюз, созданный для улучшения условий труда рабочих, начал переговоры с работодателем о коллективном договоре.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_039",
+      "lemma": "gönüllülük",
+      "pos": "isim",
+      "uz": "ko‘ngillilik, volontyorlik",
+      "ru": "волонтёрство, добровольчество",
+      "exampleTr": "Gençler arasında gönüllülük kültürünün yaygınlaşması, afet dönemlerinde toplumsal dayanışmayı önemli ölçüde artırıyor.",
+      "exampleUz": "Yoshlar orasida ko‘ngillilik madaniyatining keng tarqalishi ofat davrlarida ijtimoiy birdamlikni sezilarli darajada oshiradi.",
+      "exampleRu": "Распространение культуры волонтёрства среди молодёжи заметно усиливает общественную солидарность в периоды стихийных бедствий.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_040",
+      "lemma": "yurttaş",
+      "pos": "isim",
+      "uz": "fuqaro, vatandosh",
+      "ru": "гражданин",
+      "exampleTr": "Aktif yurttaşlar, yalnızca seçim günlerinde değil yıl boyunca kentin karar alma süreçlerine katkı sunar.",
+      "exampleUz": "Faol fuqarolar faqat saylov kunlaridagina emas, balki yil davomida shaharning qaror qabul qilish jarayonlariga hissa qo‘shadi.",
+      "exampleRu": "Активные граждане вносят вклад в процессы принятия городских решений не только в дни выборов, но и в течение всего года.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_041",
+      "lemma": "vatandaşlık",
+      "pos": "isim",
+      "uz": "fuqarolik",
+      "ru": "гражданство",
+      "exampleTr": "Vatandaşlık bilinci, haklarını bilmenin yanında ortak yaşam kurallarına saygı göstermeyi de gerektirir.",
+      "exampleUz": "Fuqarolik ongi o‘z huquqlarini bilish bilan birga umumiy yashash qoidalariga hurmat ko‘rsatishni ham talab qiladi.",
+      "exampleRu": "Гражданская сознательность требует не только знания своих прав, но и уважения общих правил общежития.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_042",
+      "lemma": "seçmen",
+      "pos": "isim",
+      "uz": "saylovchi",
+      "ru": "избиратель",
+      "exampleTr": "Yerel seçimler öncesinde seçmenler, adayların ulaşım ve çevre projelerini karşılaştırarak karar veriyor.",
+      "exampleUz": "Mahalliy saylovlar arafasida saylovchilar nomzodlarning transport va ekologiya loyihalarini taqqoslab qaror qabul qiladi.",
+      "exampleRu": "Накануне местных выборов избиратели принимают решение, сравнивая транспортные и экологические проекты кандидатов.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_043",
+      "lemma": "oy kullanmak",
+      "pos": "fiil",
+      "uz": "ovoz bermoq, saylovda qatnashmoq",
+      "ru": "голосовать, отдать голос",
+      "exampleTr": "On sekiz yaşını dolduran her yurttaş, kimlik belgesiyle kayıtlı olduğu sandıkta oy kullanabilir.",
+      "exampleUz": "O‘n sakkiz yoshga to‘lgan har bir fuqaro shaxsini tasdiqlovchi hujjat bilan ro‘yxatga olingan saylov uchastkasida ovoz berishi mumkin.",
+      "exampleRu": "Каждый гражданин, достигший восемнадцати лет, может проголосовать на своём участке при предъявлении удостоверения личности.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_044",
+      "lemma": "temsil etmek",
+      "pos": "fiil",
+      "uz": "vakillik qilmoq, ifoda etmoq",
+      "ru": "представлять (чьи-либо интересы)",
+      "exampleTr": "Belediye meclisine seçilen üyeler, farklı mahallelerin ihtiyaçlarını kent yönetiminde temsil eder.",
+      "exampleUz": "Shahar kengashiga saylangan a’zolar turli mahallalarning ehtiyojlarini shahar boshqaruvida ifoda etadi.",
+      "exampleRu": "Члены, избранные в муниципальный совет, представляют потребности разных районов в городском управлении.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_045",
+      "lemma": "imza kampanyası",
+      "pos": "tamlama",
+      "uz": "imzo to‘plash kampaniyasi",
+      "ru": "кампания по сбору подписей, петиция",
+      "exampleTr": "Tarihî parkın otoparka dönüştürülmesini önlemek isteyen semt sakinleri geniş çaplı bir imza kampanyası başlattı.",
+      "exampleUz": "Tarixiy bog‘ning avtoturargohga aylantirilishining oldini olmoqchi bo‘lgan tuman aholisi keng ko‘lamli imzo to‘plash kampaniyasini boshladi.",
+      "exampleRu": "Жители района, стремясь предотвратить превращение исторического парка в парковку, запустили масштабную кампанию по сбору подписей.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_046",
+      "lemma": "halk oylaması",
+      "pos": "tamlama",
+      "uz": "referendum, umumxalq ovoz berishi",
+      "ru": "референдум, всенародное голосование",
+      "exampleTr": "Kentin merkez meydanının nasıl yenileneceğine karar vermek amacıyla yerel bir halk oylaması düzenlendi.",
+      "exampleUz": "Shaharning markaziy maydonini qanday yangilash haqida qaror qabul qilish maqsadida mahalliy xalq ovoz berishi o‘tkazildi.",
+      "exampleRu": "Для решения вопроса о реконструкции центральной площади города было проведено местное народное голосование.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_047",
+      "lemma": "kamu yararı",
+      "pos": "tamlama",
+      "uz": "jamiyat manfaati, umumxalq manfaati",
+      "ru": "общественное благо, общественный интерес",
+      "exampleTr": "Şehir planlamasında bireysel çıkarların değil uzun vadeli kamu yararının gözetilmesi gerekir.",
+      "exampleUz": "Shaharsozlikda shaxsiy manfaatlar emas, balki uzoq muddatli jamiyat manfaati ko‘zda tutilishi lozim.",
+      "exampleRu": "В городском планировании следует руководствоваться не частными интересами, а долгосрочным общественным благом.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_048",
+      "lemma": "belediye",
+      "pos": "isim",
+      "uz": "shahar hokimiyati, munitsipalitet",
+      "ru": "муниципалитет, мэрия",
+      "exampleTr": "Belediye, kış aylarında yaşlı ve yalnız yaşayan sakinler için ücretsiz sıcak yemek dağıtımını genişletti.",
+      "exampleUz": "Munitsipalitet qish oylarida keksa va yolg‘iz yashovchi fuqarolar uchun bepul issiq ovqat tarqatishni kengaytirdi.",
+      "exampleRu": "Муниципалитет расширил программу бесплатной раздачи горячего питания для пожилых и одиноких жителей в зимние месяцы.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_049",
+      "lemma": "belediye meclisi",
+      "pos": "tamlama",
+      "uz": "shahar kengashi, munitsipal kengash",
+      "ru": "муниципальный совет, городской совет",
+      "exampleTr": "Belediye meclisi, önümüzdeki yılın toplu taşıma tarifelerini ve bisiklet yolu bütçesini oy çokluğuyla onayladı.",
+      "exampleUz": "Shahar kengashi kelasi yilgi jamoat transporti tariflari va velosiped yo‘lagi byudjetini ko‘pchilik ovoz bilan tasdiqladi.",
+      "exampleRu": "Муниципальный совет большинством голосов утвердил тарифы на общественный транспорт и бюджет на велодорожки на следующий год.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_050",
+      "lemma": "yerel yönetim",
+      "pos": "tamlama",
+      "uz": "mahalliy boshqaruv, mahalliy hokimiyat",
+      "ru": "местное самоуправление, местные власти",
+      "exampleTr": "Yerel yönetimler, halkın gündelik ihtiyaçlarına en hızlı ve doğrudan yanıt verebilen idari birimlerdir.",
+      "exampleUz": "Mahalliy boshqaruv organlari aholining kundalik ehtiyojlariga eng tez va bevosita javob bera oladigan ma’muriy tuzilmalardir.",
+      "exampleRu": "Органы местного самоуправления — это административные структуры, способные быстрее и прямее всего откликаться на повседневные нужды населения.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_051",
+      "lemma": "muhtar",
+      "pos": "isim",
+      "uz": "mahalla raisi, oqsoqol",
+      "ru": "староста квартала (мухтар)",
+      "exampleTr": "Mahalledeki sokak lambalarının arızalandığını bildirmek üzere sakinler ilk olarak muhtara başvurdu.",
+      "exampleUz": "Mahalladagi ko‘cha chiroqlari ishdan chiqqanini ma’lum qilish uchun aholi dastlab mahalla raisiga murojaat qildi.",
+      "exampleRu": "Чтобы сообщить о неисправности уличных фонарей в квартале, жители прежде всего обратились к старосте.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_052",
+      "lemma": "kent konseyi",
+      "pos": "tamlama",
+      "uz": "shahar jamoat kengashi",
+      "ru": "городской общественный совет",
+      "exampleTr": "Kent konseyi toplantısında sivil toplum temsilcileri ve akademisyenler sürdürülebilir ulaşım önerilerini sundu.",
+      "exampleUz": "Shahar jamoat kengashi yig‘ilishida fuqarolik jamiyati vakillari va olimlar barqaror transport bo‘yicha takliflarini taqdim etdi.",
+      "exampleRu": "На заседании городского общественного совета представители гражданского общества и учёные представили предложения по устойчивому транспорту.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_053",
+      "lemma": "kentsel dönüşüm",
+      "pos": "tamlama",
+      "uz": "shahar renovatsiyasi, shaharni qayta qurish",
+      "ru": "реновация городской застройки, городская трансформация",
+      "exampleTr": "Depreme dayanıksız eski binaların yenilenmesi amacıyla başlatılan kentsel dönüşüm projesi mahalle sakinleriyle birlikte planlanıyor.",
+      "exampleUz": "Zilzilaga chidamsiz eski binolarni yangilash maqsadida boshlangan shahar renovatsiyasi loyihasi mahalla aholisi bilan birgalikda rejalashtirilmoqda.",
+      "exampleRu": "Проект городской реновации, запущенный для обновления сейсмически неустойчивых зданий, планируется совместно с жителями квартала.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_054",
+      "lemma": "imar planı",
+      "pos": "tamlama",
+      "uz": "shaharsozlik bosh rejasi, qurilish rejasi",
+      "ru": "градостроительный план, план застройки",
+      "exampleTr": "Yeni imar planı askıya çıkarıldıktan sonra vatandaşlara otuz gün boyunca itiraz etme olanağı tanındı.",
+      "exampleUz": "Yangi shaharsozlik rejasi ommaviy e’longa qo‘yilgach, fuqarolarga o‘ttiz kun davomida e’tiroz bildirish imkoniyati berildi.",
+      "exampleRu": "После публичного обнародования нового градостроительного плана гражданам предоставили тридцать дней для подачи возражений.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_055",
+      "lemma": "ruhsat",
+      "pos": "isim",
+      "uz": "litsenziya, rasmiy ruxsatnoma",
+      "ru": "лицензия, официальное разрешение",
+      "exampleTr": "Yeni bir kafe veya lokanta açabilmek için belediyeden iş yeri açma ve çalışma ruhsatı almak zorunludur.",
+      "exampleUz": "Yangi kafe yoki restoran ochish uchun munitsipalitetdan faoliyat yuritish ruxsatnomasini olish majburiydir.",
+      "exampleRu": "Чтобы открыть новое кафе или ресторан, необходимо получить в муниципалитете официальное разрешение на ведение деятельности.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_056",
+      "lemma": "kamulaştırma",
+      "pos": "isim",
+      "uz": "davlat ehtiyojlari uchun olib qo‘yish, ekspropriatsiya",
+      "ru": "экспроприация, изъятие собственности для государственных нужд",
+      "exampleTr": "Yeni metro hattının geçeceği güzergâhtaki taşınmazlar için gerçek değer üzerinden kamulaştırma bedeli ödenecek.",
+      "exampleUz": "Yangi metro liniyasi o‘tadigan yo‘nalishdagi ko‘chmas mulklar uchun bozor qiymati asosida kompensatsiya to‘lanib davlat ehtiyojiga olinadi.",
+      "exampleRu": "За недвижимость на маршруте новой линии метро будет выплачена компенсация за изъятие по реальной рыночной стоимости.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_057",
+      "lemma": "zabıta",
+      "pos": "isim",
+      "uz": "munitsipal nazorat xizmati, shahar nazoratchisi",
+      "ru": "муниципальная полиция, городская инспекция",
+      "exampleTr": "Zabıta ekipleri, pazar yerlerinde fiyat etiketlerini ve terazi doğruluğunu düzenli olarak denetliyor.",
+      "exampleUz": "Munitsipal nazorat guruhlari bozorlarda narx yorliqlari va tarozilarning to‘g‘riligini muntazam tekshirib boradi.",
+      "exampleRu": "Сотрудники муниципальной инспекции регулярно проверяют ценники и точность весов на рынках.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_058",
+      "lemma": "engelsiz erişim",
+      "pos": "tamlama",
+      "uz": "to‘siqsiz kirish imkoniyati (nogironlar uchun qulay muhit)",
+      "ru": "безбарьерный доступ, доступная среда",
+      "exampleTr": "Yeni inşa edilen tüm kültür merkezlerinde tekerlekli sandalye rampaları ve sesli yönlendirmelerle engelsiz erişim sağlanıyor.",
+      "exampleUz": "Yangi qurilayotgan barcha madaniyat markazlarida nogironlar aravachasi panduslari va ovozli yo‘naltiruvchilar orqali to‘siqsiz muhit yaratilmoqda.",
+      "exampleRu": "Во всех новых культурных центрах обеспечивается безбарьерная среда с пандусами для колясок и звуковой навигацией.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    },
+    {
+      "id": "vb_tr_b2_23_059",
+      "lemma": "kamusal alan",
+      "pos": "tamlama",
+      "uz": "jamoat makoni, umumfoydalanish hududi",
+      "ru": "общественное пространство",
+      "exampleTr": "Parklar, meydanlar ve halk kütüphaneleri, kent sakinlerinin bir araya geldiği canlı kamusal alanlardır.",
+      "exampleUz": "Bog‘lar, maydonlar va ommaviy kutubxonalar shahar aholisi bir joyga to‘planadigan jonli jamoat makonlaridir.",
+      "exampleRu": "Парки, площади и публичные библиотеки — это живые общественные пространства, где встречаются горожане.",
+      "topic": "Huquq, fuqarolik jamiyati va shahar boshqaruvi leksikasi",
+      "cefrLevel": "B2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_b2_23_1",
+      "front": "Hâkim",
+      "ipa": "[HA:-kim]",
+      "partOfSpeech": "isim",
+      "backUz": "Sudya (shahar hokimi EMAS! Shahar hokimi = belediye başkanı)",
+      "backRu": "Судья (НЕ мэр! Мэр — belediye başkanı)",
+      "example": "Hâkim, duruşmada her iki tarafın bilirkişi raporlarını dinledikten sonra gerekçeli hükmünü açıkladı.",
+      "exampleUz": "Sudya sud majlisida har ikki tomonning ekspertiza hisobotlarini tinglagach, asoslangan hukmini e’lon qildi.",
+      "exampleRu": "Выслушав на заседании экспертные заключения обеих сторон, судья огласил мотивированное решение."
+    },
+    {
+      "id": "fc_tr_b2_23_2",
+      "front": "Savcı",
+      "ipa": "[sav-CI]",
+      "partOfSpeech": "isim",
+      "backUz": "Prokuror (sovchi EMAS! Sovchi = görücü / dünür)",
+      "backRu": "Прокурор (НЕ сват! Сват — görücü / dünür)",
+      "example": "Cumhuriyet savcısı, ruhsatsız yıkım şikâyeti üzerine kapsamlı bir soruşturma başlattı.",
+      "exampleUz": "Respublika prokurori ruxsatsiz buzish shikoyati yuzasidan keng ko‘lamli tergov boshladi.",
+      "exampleRu": "Прокурор республики начал масштабное расследование по жалобе на несанкционированный снос."
+    },
+    {
+      "id": "fc_tr_b2_23_3",
+      "front": "Temyiz",
+      "ipa": "[tem-YİZ]",
+      "partOfSpeech": "isim",
+      "backUz": "Kassatsiya, yuqori sud instansiyasiga shikoyat qilish",
+      "backRu": "Кассация, обжалование в вышестоящем суде",
+      "example": "Yerel mahkemenin kararını hukuka aykırı bulan avukatlar, yasal süre içinde temyiz başvurusunda bulundu.",
+      "exampleUz": "Mahalliy sud qarorini qonunga zid deb topgan advokatlar qonuniy muddat ichida kassatsiya shikoyati kiritdi.",
+      "exampleRu": "Адвокаты, посчитавшие решение местного суда неправомерным, в установленный срок подали кассационную жалобу."
+    },
+    {
+      "id": "fc_tr_b2_23_4",
+      "front": "Yaptırım",
+      "ipa": "[yap-tı-RIM]",
+      "partOfSpeech": "isim",
+      "backUz": "Sanksiya, ma’muriy yoki huquqiy jazo chorasi",
+      "backRu": "Санкция, мера юридического или административного воздействия",
+      "example": "İmar kurallarını ihlal eden firmalara caydırıcı idari yaptırım uygulanması kararlaştırıldı.",
+      "exampleUz": "Shaharsozlik qoidalarini buzgan firmalarga ta’sirchan ma’muriy jazo chorasi qo‘llanishi belgilandi.",
+      "exampleRu": "Было решено применять строгие административные санкции к компаниям, нарушающим нормы застройки."
+    },
+    {
+      "id": "fc_tr_b2_23_5",
+      "front": "Bilgi edinme hakkı",
+      "ipa": "[bil-Gİ e-din-me hak-kı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Axborot olish huquqi (davlat va munitsipal idoralardan rasmiy ma’lumot so‘rash)",
+      "backRu": "Право на получение официальной информации от госорганов",
+      "example": "Yurttaşlar, bilgi edinme hakkı kapsamında belediyenin ihale ve harcama kayıtlarını talep edebilir.",
+      "exampleUz": "Fuqarolar axborot olish huquqi doirasida munitsipalitetning tender va xarajat qaydlarini talab qilishi mumkin.",
+      "exampleRu": "В рамках права на получение информации граждане могут запрашивать данные о тендерах и расходах муниципалитета."
+    },
+    {
+      "id": "fc_tr_b2_23_6",
+      "front": "Kamu yararı",
+      "ipa": "[ka-MU ya-ra-rı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Jamiyat manfaati, umumxalq manfaati",
+      "backRu": "Общественное благо, публичный интерес",
+      "example": "Yeni imar planı hazırlanırken kısa vadeli ticari kazanç yerine uzun vadeli kamu yararı gözetilmelidir.",
+      "exampleUz": "Yangi shaharsozlik rejasi tuzilayotganda qisqa muddatli tijoriy foyda o‘rniga uzoq muddatli jamiyat manfaati ko‘zlanishi lozim.",
+      "exampleRu": "При разработке нового плана застройки следует учитывать долгосрочное общественное благо, а не краткосрочную коммерческую выгоду."
+    },
+    {
+      "id": "fc_tr_b2_23_7",
+      "front": "Kentsel dönüşüm",
+      "ipa": "[kent-SEL dö-nü-şüm]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Shahar renovatsiyasi, eskirgan uy-joy va mavzelarni qayta qurish",
+      "backRu": "Городская реновация, обновление ветхой застройки",
+      "example": "Depreme dayanıksız mahallelerde yürütülen kentsel dönüşüm, sakinlerin katılımıyla planlandığında güven kazanır.",
+      "exampleUz": "Zilzilaga chidamsiz mahallalarda olib borilayotgan shahar renovatsiyasi aholining ishtiroki bilan rejalashtirilganda ishonch qozonadi.",
+      "exampleRu": "Городская реновация в сейсмически уязвимых кварталах вызывает доверие, когда планируется с участием жителей."
+    },
+    {
+      "id": "fc_tr_b2_23_8",
+      "front": "Kamulaştırma",
+      "ipa": "[ka-mu-laş-tır-MA]",
+      "partOfSpeech": "isim",
+      "backUz": "Davlat/jamoat ehtiyojlari uchun tovon to‘lab olib qo‘yish, ekspropriatsiya",
+      "backRu": "Экспроприация, изъятие недвижимости для общественных нужд с компенсацией",
+      "example": "Yeni tramvay hattının geçeceği parseller için gerçek piyasa değeri üzerinden kamulaştırma bedeli ödenecek.",
+      "exampleUz": "Yangi tramvay yo‘li o‘tadigan yer uchastkalari uchun haqiqiy bozor qiymati asosida ekspropriatsiya tovoni to‘lanadi.",
+      "exampleRu": "За участки по маршруту новой трамвайной линии будет выплачена компенсация за изъятие по реальной рыночной стоимости."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_b2_23_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Kemal: Yüklenici firma mahkeme kararı beklenmeden park duvarını yıktı; üstelik belediye kamulaştırma belgelerini bize göstermiyor. Bu durumda hangi hukuki yolu izlemeliyiz?",
+        "Leyla: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Advokat Leylaning vaziyatga huquqiy jihatdan eng aniq va B2 uslubida javob beruvchi jumlasini tanlang:",
+      "textRu": "Выберите юридически наиболее точный ответ адвоката Лейлы на уровне B2:",
+      "options": [
+        "Öncelikle bilgi edinme hakkı kapsamında resmî başvuru yapıp belgeleri talep edelim; talebimiz reddedildiği takdirde idare mahkemesinde dava açar, ruhsatsız yıkım için de zabıta tutanağıyla savcılığa suç duyurusunda bulunuruz.",
+        "Hemen belediye zabıtasına beraat kararı verdirelim, ardından tanıklara ağır yaptırım ödeyelim ki temyiz iptal edilsin.",
+        "İmar planına itiraz etmek yasa dışı bir suçtur; o yüzden dernek ve vakıfları kapatıp sadece beş yıl sonraki seçimi beklemeliyiz.",
+        "Şehrin hâkimi zaten kararını verdiği için ne kent konseyine ne de savcıya başvurmak hukuk devletinde mümkün değildir."
+      ],
+      "correctIndex": 0,
+      "explanation": "Leyla uch aniq huquqiy mexanizmni to‘g‘ri tartibda taklif qiladi: «bilgi edinme hakkı» bo‘yicha murojaat, rad etilgan taqdirda «idare mahkemesinde dava açmak» va ruxsatsiz buzish bo‘yicha «savcılığa suç duyurusunda bulunmak».",
+      "explanationRu": "Лейла грамотно выстраивает правовые шаги: официальный запрос по праву на информацию, иск в административный суд в случае отказа и заявление о правонарушении в прокуратуру с протоколом инспекции.",
+      "explanations": [
+        "To‘g‘ri! Barcha huquqiy vositalar, kollokatsiyalar va «-dığı takdirde» tuzilmasi mukammal qo‘llangan.",
+        "«Zabıta» beraat hukmi chiqarmaydi, guvohlarga esa jazo to‘lanmaydi.",
+        "Imar planiga 30 kun ichida e’tiroz bildirish jinoyat emas, qonuniy huquqdir.",
+        "Huquqiy davlatda barcha ma’muriy qarorlar sud nazoratiga bo‘ysunadi; bundan tashqari «hâkim» shahar hokimi emas."
+      ]
+    },
+    {
+      "id": "q_tr_b2_23_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "medium",
+      "text": "Huquq va shahar boshqaruviga oid turkcha atamalarni ularning aniq o‘zbekcha ma’nosi bilan juftlang:",
+      "textRu": "Сопоставьте турецкие термины права и городского управления с их точными значениями:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "beraat",
+          "right": "sud tomonidan aybsiz deb topilish, oqlov hukmi"
+        },
+        {
+          "id": "p2",
+          "left": "mahkûmiyet",
+          "right": "sud tomonidan aybdor deb topilib jazoga hukm qilinish"
+        },
+        {
+          "id": "p3",
+          "left": "zabıta",
+          "right": "munitsipalitetning bozor, qurilish va jamoat tartibini nazorat qiluvchi xizmati"
+        },
+        {
+          "id": "p4",
+          "left": "muhtar",
+          "right": "mahalla aholisi tomonidan saylanadigan mahalla raisi, oqsoqol"
+        }
+      ],
+      "explanation": "«beraat» = oqlanish, «mahkûmiyet» = ayblov hukmi / sudlanganlik, «zabıta» = munitsipal nazorat xizmati, «muhtar» = mahalla raisi.",
+      "explanationRu": "beraat — оправдание, mahkûmiyet — обвинительный приговор, zabıta — муниципальная инспекция, muhtar — староста квартала."
+    },
+    {
+      "id": "q_tr_b2_23_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "«Hâkim», «savcı» va «zabıta» so‘zlari haqiqiy turkcha ma’nosida qaysi gapda 100% TO‘G‘RI qo‘llangan?",
+      "textRu": "В каком предложении слова «hâkim», «savcı» и «zabıta» употреблены в их истинных турецких значениях?",
+      "options": [
+        "Zabıta ekibinin ruhsatsız inşaat hakkında tuttuğu belge üzerine savcı soruşturma açtı, dosyayı inceleyen hâkim ise yürütmeyi durdurma kararı verdi.",
+        "Şehrin hâkimi zabıta ordusuyla sınırı korudu, akşam da savcı gelip genç çiftin düğün tarihini kararlaştırdı.",
+        "Hâkim yeni belediye bütçesini onayladıktan sonra savcı kızı istemek için komşu mahalleye gitti ve zabıta komutanı onu uğurladı.",
+        "Mahalle zabıtası mahkeme salonunda hâkimlere maaş dağıttı ve savcıları pazar yerindeki terazileri ölçmeye gönderdi."
+      ],
+      "correctIndex": 0,
+      "explanation": "«zabıta» — ruxsatsiz qurilish ustidan bayonnoma tuzuvchi munitsipal nazorat; «savcı» — tergov ochuvchi prokuror; «hâkim» — ish hujjatlarini ko‘rib qaror chiqaruvchi sudya.",
+      "explanationRu": "«zabıta» составляет протокол о незаконном строительстве, «savcı» (прокурор) возбуждает расследование, а «hâkim» (судья) выносит судебное решение.",
+      "explanations": [
+        "To‘g‘ri! Uchala atama ham haqiqiy turkcha huquqiy-ma’muriy vazifasiga aniq mos.",
+        "«hâkim» shahar hokimi emas, «zabıta» armiya emas, «savcı» esa sovchi emas.",
+        "Bu gapda «hâkim» (hokim), «savcı» (sovchi) va «zabıta» (harbiy zobit) uchala soxta do‘st tuzog‘iga tushilgan.",
+        "Vakolatlar butunlay chalkashtirilgan: «zabıta» sudyalarga maosh bermaydi, prokuror esa bozor tarozisini o‘lchamaydi."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_b2_23_reinf",
+    "skillDomain": "vocab",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Shahar renovatsiyasi zarur bo‘lsa-da, jamoat makoni toraytirilgan va to‘siqsiz kirish ta’minlanmagan taqdirda fuqarolik jamiyati imzo kampaniyasi boshlab ma’muriy sudda da’vo kiritadi» gapining eng aniq B2 turkcha ifodasi qaysi?",
+    "textRu": "Закрепление: выберите наиболее точный турецкий перевод уровня B2 для фразы «Хотя городская реновация необходима, в случае сокращения общественного пространства и необеспечения безбарьерного доступа гражданское общество начнёт сбор подписей и подаст иск в суд»:",
+    "options": [
+      "Her ne kadar kentsel dönüşüm gerekli olsa da kamusal alan daraltıldığı ve engelsiz erişim sağlanmadığı takdirde, sivil toplum imza kampanyası başlatıp idare mahkemesinde dava açacaktır.",
+      "Her ne kadar kamulaştırma yasak olsa da halk oylaması kesildiği takdirde, sendika suç duyurusu bozup belediye hâkimine tazminat verecektir.",
+      "Kentsel dönüşüm beraat ettiği için engelsiz erişim ayrımcılık oluşturur ve seçmenler sandıkta temyiz kullanarak ruhsat kiralayacaktır.",
+      "Ne var ki imar planı tanık dinlemediği hâlde dernekler notere mahkûmiyet verip zabıtadan vatandaşlık isteyecektir."
+    ],
+    "correctIndex": 0,
+    "explanation": "«her ne kadar ... olsa da» (zarur bo‘lsa-da), «kentsel dönüşüm», «kamusal alan», «engelsiz erişim», «-dığı takdirde», «sivil toplum», «imza kampanyası başlatmak» va «idare mahkemesinde dava açmak» berilgan ma’noga 100% mos.",
+    "explanationRu": "Все ключевые термины («kentsel dönüşüm», «kamusal alan», «engelsiz erişim», «sivil toplum», «imza kampanyası başlatmak», «dava açmak») и союзы («her ne kadar ... olsa da», «-dığı takdirde») идеально соответствуют смыслу.",
+    "explanations": [
+      "To‘g‘ri! Barcha atamalar, huquqiy kollokatsiyalar va B2 bog‘lovchilari mukammal tanlangan.",
+      "«halk oylaması kesmek», «suç duyurusu bozmak» va «belediye hâkimi» xato hamda ma’nosiz birikmalar.",
+      "«beraat etmek», «temyiz kullanmak» va «ruhsat kiralamak» butunlay boshqa ma’noli va xato kollokatsiyalar.",
+      "«notere mahkûmiyet vermek» va «zabıtadan vatandaşlık istemek» mantiqsiz."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "hâkim",
+      "turkishMeaningUz": "sudya (mahkamada hukm chiqaruvchi shaxs)",
+      "turkishMeaningRu": "судья",
+      "uzbekLookalike": "hokim",
+      "uzbekMeaning": "shahar yoki viloyat rahbari (TR: belediye başkanı / vali)",
+      "exampleTr": "İdare mahkemesindeki hâkim, yeni imar planının kamu yararına aykırı olduğuna hükmetti."
+    },
+    {
+      "turkish": "savcı",
+      "turkishMeaningUz": "prokuror (davlat ayblovchisi va tergov rahbari)",
+      "turkishMeaningRu": "прокурор",
+      "uzbekLookalike": "sovchi",
+      "uzbekMeaning": "nikoh uchun qiz so‘rab boruvchi vakil (TR: görücü / dünür)",
+      "exampleTr": "Cumhuriyet savcısı, çevre derneklerinin suç duyurusu üzerine soruşturma başlattı."
+    },
+    {
+      "turkish": "zabıta",
+      "turkishMeaningUz": "munitsipal nazorat xizmati (shahar hokimiyati nazoratchisi)",
+      "turkishMeaningRu": "муниципальная полиция / городская инспекция",
+      "uzbekLookalike": "zobit",
+      "uzbekMeaning": "harbiy ofitser (TR: subay)",
+      "exampleTr": "Zabıta ekipleri, pazar yerindeki etiketleri ve ruhsatsız inşaat faaliyetlerini düzenli olarak denetler."
+    }
+  ],
+  "coversAuditGaps": [
+    "B2 constitutional, judicial, and administrative-law lexicon (anayasa, yargı, mahkeme, savcı, hâkim, davacı, sanık, tanık, beraat, mahkûmiyet, temyiz, yaptırım, tazminat, noter, suç duyurusu, hukuk devleti)",
+    "Civil society, human rights, and municipal governance vocabulary (sivil toplum, dernek, vakıf, sendika, gönüllülük, bilgi edinme hakkı, imza kampanyası, halk oylaması, belediye meclisi, muhtar, kent konseyi, kentsel dönüşüm, imar planı, ruhsat, kamulaştırma, zabıta, engelsiz erişim, kamusal alan, kamu yararı)",
+    "Eliminating high-frequency Uzbek↔Turkish legal-civic false friends (hâkim ≠ hokim, savcı ≠ sovchi, zabıta ≠ zobit) and L1 collocation calques (dava açmak, oy kullanmak, suç duyurusunda bulunmak)"
+  ],
+  "culturalNoteUz": "Turkiyada shahar boshqaruvi tizimida uchta muhim fuqarolik instituti ajralib turadi: birinchisi — to‘g‘ridan-to‘g‘ri mahalla aholisi saylaydigan «muhtar» (mahalla idorasi — «muhtarlık»); ikkinchisi — fuqarolik jamiyati, universitetlar va kasb birlashmalarini munitsipalitet bilan bir stolga yig‘adigan maslahat organi «kent konseyi»; uchinchisi — «4982 sayılı Bilgi Edinme Hakkı Kanunu» va CİMER orqali har bir fuqaroning davlat hamda shahar idoralaridan rasmiy javob olish huquqidir.",
+  "culturalNoteRu": "В системе городского управления Турции выделяются три значимых гражданских института: выборный староста квартала «muhtar» (управа — «muhtarlık»), общественно-консультативный совет «kent konseyi», объединяющий НКО, вузы и профессиональные палаты с мэрией, а также закреплённое Законом № 4982 право граждан на получение официальной информации («Bilgi Edinme Hakkı») и подачу обращений через платформу CİMER.",
+  "reviewStatus": "published"
+}
