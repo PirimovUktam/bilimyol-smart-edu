@@ -28396,6 +28396,1494 @@
     }
   },
   {
+    "lessonId": "lesson_tr_c1_30",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_30_1",
+      "front": "Nöroplastisite",
+      "backUz": "Neyroplastiklik (miyaning tajriba va o‘rganish ta’sirida yangi sinaptik bog‘lanishlar qurish qobiliyati)",
+      "backRu": "Нейропластичность (способность мозга перестраивать синаптические связи)",
+      "ipa": "[nö-ro-plas-ti-si-TE]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C1",
+      "example": "Düzenli öğrenme ve fiziksel hareket, ileri yaşlarda bile beynin nöroplastisite kapasitesini canlı tutar.",
+      "exampleUz": "Muntazam o‘rganish va jismoniy harakat keksa yoshda ham miyaning neyroplastiklik salohiyatini jonli saqlaydi.",
+      "exampleRu": "Регулярное обучение и физическая активность поддерживают нейропластичность мозга даже в зрелом возрасте.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_30_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_hospital_clinic.png",
+      "alt": "Universitet tadqiqot klinikasi anjuman zalida moderator, neyrofan olimi, epidemiologiya mutaxassisi va ichki kasalliklar shifokori jamoat salomatligi hamda miya tadqiqotlari bo‘yicha davra suhbati o‘tkazmoqda.",
+      "altRu": "В конференц-зале университетской исследовательской клиники модератор, нейробиолог, эпидемиолог и врач-терапевт проводят круглый стол по общественному здравоохранению и исследованиям мозга.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_30",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_30_2",
+      "front": "Sirkadiyen ritim",
+      "backUz": "Sirkadiy ritm (24 soatlik biologik soat va uyqu-uyg‘oqlik tartibi)",
+      "backRu": "Циркадный ритм (биологические часы организма)",
+      "ipa": "[sir-ka-di-YEN ri-tim]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Gece geç saatlere dek parlak ekrana bakmak, sirkadiyen ritmi bozarak uyku kalitesini düşürür.",
+      "exampleUz": "Tunda kechgacha yorug‘ ekranga qarash sirkadiy ritmni buzib, uyqu sifatini pasaytiradi.",
+      "exampleRu": "Просмотр яркого экрана допоздна нарушает циркадный ритм и снижает качество сна.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_30_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_hospital_clinic.png",
+      "alt": "Universitet tadqiqot klinikasi anjuman zalida moderator, neyrofan olimi, epidemiologiya mutaxassisi va ichki kasalliklar shifokori jamoat salomatligi hamda miya tadqiqotlari bo‘yicha davra suhbati o‘tkazmoqda.",
+      "altRu": "В конференц-зале университетской исследовательской клиники модератор, нейробиолог, эпидемиолог и врач-терапевт проводят круглый стол по общественному здравоохранению и исследованиям мозга.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_30",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_30_3",
+      "front": "Bilişsel esneklik",
+      "backUz": "Kognitiv moslashuvchanlik (o‘zgaruvchan sharoitda fikrlash strategiyasini tez almashtira olish)",
+      "backRu": "Когнитивная гибкость",
+      "ipa": "[bi-liş-SEL es-nek-lik]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Birden fazla dil öğrenmek, ön beyin ağlarını güçlendirerek bilişsel esnekliği belirgin biçimde artırır.",
+      "exampleUz": "Bir nechta til o‘rganish oldingi miya tarmoqlarini mustahkamlab, kognitiv moslashuvchanlikni sezilarli oshiradi.",
+      "exampleRu": "Изучение нескольких языков укрепляет сети переднего мозга и заметно повышает когнитивную гибкость.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_30_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_hospital_clinic.png",
+      "alt": "Universitet tadqiqot klinikasi anjuman zalida moderator, neyrofan olimi, epidemiologiya mutaxassisi va ichki kasalliklar shifokori jamoat salomatligi hamda miya tadqiqotlari bo‘yicha davra suhbati o‘tkazmoqda.",
+      "altRu": "В конференц-зале университетской исследовательской клиники модератор, нейробиолог, эпидемиолог и врач-терапевт проводят круглый стол по общественному здравоохранению и исследованиям мозга.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_30",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_30_4",
+      "front": "Biyobelirteç",
+      "backUz": "Biomarker, biologik ko‘rsatkich (kasallikni erta bosqichda o‘lchab ko‘rsatuvchi belgi)",
+      "backRu": "Биомаркер (измеримый биологический индикатор)",
+      "ipa": "[bi-yo-be-lir-TEÇ]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C1",
+      "example": "Kanda saptanan yeni bir biyobelirteç, nörodejeneratif hastalıkların erken teşhisinde umut veriyor.",
+      "exampleUz": "Qonda aniqlangan yangi biomarker neyrodegenerativ kasalliklarni erta tashxislashda umid uyg‘otmoqda.",
+      "exampleRu": "Новый биомаркер, определяемый в крови, открывает перспективы ранней диагностики нейродегенеративных болезней.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_30_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_hospital_clinic.png",
+      "alt": "Universitet tadqiqot klinikasi anjuman zalida moderator, neyrofan olimi, epidemiologiya mutaxassisi va ichki kasalliklar shifokori jamoat salomatligi hamda miya tadqiqotlari bo‘yicha davra suhbati o‘tkazmoqda.",
+      "altRu": "В конференц-зале университетской исследовательской клиники модератор, нейробиолог, эпидемиолог и врач-терапевт проводят круглый стол по общественному здравоохранению и исследованиям мозга.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_30",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_30_5",
+      "front": "Antibiyotik direnci",
+      "backUz": "Antibiotiklarga chidamlilik (bakteriyalarning dori ta’siriga javob bermay qo‘yishi)",
+      "backRu": "Антибиотикорезистентность (устойчивость бактерий к антибиотикам)",
+      "ipa": "[an-ti-bi-yo-TİK di-ren-ci]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Hekim reçetesi olmadan gereksiz ilaç kullanmak, küresel ölçekte antibiyotik direncini hızlandırıyor.",
+      "exampleUz": "Shifokor retseptisiz keraksiz dori ichish global miqyosda antibiotiklarga chidamlilikni tezlashtirmoqda.",
+      "exampleRu": "Беспорядочный приём препаратов без рецепта врача ускоряет рост антибиотикорезистентности во всём мире.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_30_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_hospital_clinic.png",
+      "alt": "Universitet tadqiqot klinikasi anjuman zalida moderator, neyrofan olimi, epidemiologiya mutaxassisi va ichki kasalliklar shifokori jamoat salomatligi hamda miya tadqiqotlari bo‘yicha davra suhbati o‘tkazmoqda.",
+      "altRu": "В конференц-зале университетской исследовательской клиники модератор, нейробиолог, эпидемиолог и врач-терапевт проводят круглый стол по общественному здравоохранению и исследованиям мозга.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_30",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_30_6",
+      "front": "Koruyucu hekimlik",
+      "backUz": "Profilaktik tibbiyot (kasallik boshlanishidan oldin uning oldini olishga qaratilgan tibbiy tizim)",
+      "backRu": "Профилактическая медицина",
+      "ipa": "[ko-ru-yu-CU he-kim-lik]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Koruyucu hekimlik uygulamaları sayesinde birçok kronik rahatsızlık hastaneye yatış gerekmeden önlenebilir.",
+      "exampleUz": "Profilaktik tibbiyot amaliyotlari tufayli ko‘plab surunkali xastaliklar shifoxonaga yotqizmasdanoq oldini olinishi mumkin.",
+      "exampleRu": "Благодаря мерам профилактической медицины многие хронические заболевания можно предупредить без госпитализации.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_30_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_hospital_clinic.png",
+      "alt": "Universitet tadqiqot klinikasi anjuman zalida moderator, neyrofan olimi, epidemiologiya mutaxassisi va ichki kasalliklar shifokori jamoat salomatligi hamda miya tadqiqotlari bo‘yicha davra suhbati o‘tkazmoqda.",
+      "altRu": "В конференц-зале университетской исследовательской клиники модератор, нейробиолог, эпидемиолог и врач-терапевт проводят круглый стол по общественному здравоохранению и исследованиям мозга.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_30",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_30_7",
+      "front": "Sağlık okuryazarlığı",
+      "backUz": "Tibbiy savodxonlik (sog‘liq haqidagi ilmiy ma’lumotni tushunib, to‘g‘ri qaror qabul qilish malakasi)",
+      "backRu": "Медицинская грамотность",
+      "ipa": "[sa:-LIK o-kur-ya-zar-lı-ı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Toplumda sağlık okuryazarlığı yükseldikçe kanıtsız tedavi iddialarının etkisi belirgin biçimde azalır.",
+      "exampleUz": "Jamiyatda tibbiy savodxonlik oshgani sayin isbotsiz davolash da’volarining ta’siri sezilarli kamayadi.",
+      "exampleRu": "По мере роста медицинской грамотности населения влияние недоказанных методов лечения заметно ослабевает.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_30_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_hospital_clinic.png",
+      "alt": "Universitet tadqiqot klinikasi anjuman zalida moderator, neyrofan olimi, epidemiologiya mutaxassisi va ichki kasalliklar shifokori jamoat salomatligi hamda miya tadqiqotlari bo‘yicha davra suhbati o‘tkazmoqda.",
+      "altRu": "В конференц-зале университетской исследовательской клиники модератор, нейробиолог, эпидемиолог и врач-терапевт проводят круглый стол по общественному здравоохранению и исследованиям мозга.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_30",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_30_8",
+      "front": "Nüksetmek",
+      "backUz": "Qaytalanmoq (tuzalgandek ko‘ringan kasallikning qaytadan qo‘zishi; TDK bo‘yicha qo‘shib yoziladi)",
+      "backRu": "Рецидивировать, возвращаться (о болезни; пишется слитно)",
+      "ipa": "[NÜK-set-mek]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "C1",
+      "example": "Tedavi protokolü yarım bırakıldığında kronik iltihap birkaç ay içinde daha şiddetli biçimde nüksedebilir.",
+      "exampleUz": "Davolash protokoli yarim yo‘lda tashlab qo‘yilganda surunkali yallig‘lanish bir necha oy ichida yanada kuchliroq qaytalanishi mumkin.",
+      "exampleRu": "При преждевременном прекращении протокола лечения хроническое воспаление может тяжело рецидивировать спустя несколько месяцев.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_30_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_hospital_clinic.png",
+      "alt": "Universitet tadqiqot klinikasi anjuman zalida moderator, neyrofan olimi, epidemiologiya mutaxassisi va ichki kasalliklar shifokori jamoat salomatligi hamda miya tadqiqotlari bo‘yicha davra suhbati o‘tkazmoqda.",
+      "altRu": "В конференц-зале университетской исследовательской клиники модератор, нейробиолог, эпидемиолог и врач-терапевт проводят круглый стол по общественному здравоохранению и исследованиям мозга.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_31",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_31_1",
+      "front": "Külliye",
+      "backUz": "Kulliya (markazda masjid va atrofida madrasa, kutubxona, shifoxona, maqbara kabilarni jamlagan me’moriy majmua)",
+      "backRu": "Кюллие (архитектурно-общественный комплекс вокруг мечети)",
+      "ipa": "[kül-li-YE]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C1",
+      "example": "Süleymaniye Külliyesi, caminin etrafındaki medreseleri ve şifahanesiyle klasik Osmanlı şehirciliğinin zirvesidir.",
+      "exampleUz": "Sulaymoniya kulliyasi masjid atrofidagi madrasalari va shifoxonasi bilan klassik Usmonli shaharsozligining cho‘qqisidir.",
+      "exampleRu": "Комплекс Сулеймание с окружающими мечеть медресе и больницей является вершиной классического османского градостроительства.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_31_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Madaniy meros festivali doirasidagi me’morchilik va san’at tarixi simpoziumida kurator, restavratsiya me’mori, arxeolog va san’atshunos tarixiy binolar loyihalari hamda ko‘rgazma katalogini muhokama qilmoqda.",
+      "altRu": "На симпозиуме по архитектуре и истории искусства в рамках культурного фестиваля куратор, архитектор-реставратор, археолог и искусствовед обсуждают чертежи исторических сооружений и каталог выставки.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_31",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_31_2",
+      "front": "Taç kapı",
+      "backUz": "Peshtoq, muhtasham bezakli bosh darvoza (ayniqsa Saljuqiy va klassik sharq me’morchiligida)",
+      "backRu": "Монументальный портал (парадный входной портал)",
+      "ipa": "[TAÇ ka-pı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Divriği Ulu Camii'nin taş oymacılığıyla bezeli taç kapısı, UNESCO dünya mirasının en özgün örneklerindendir.",
+      "exampleUz": "Divrig‘i Ulug‘ masjidining tosh o‘ymakorligi bilan bezalgan peshtoqi UNESCO jahon merosining eng noyob namunalaridandir.",
+      "exampleRu": "Резной каменный портал Большой мечети в Дивриги — один из уникальнейших памятников Всемирного наследия ЮНЕСКО.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_31_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Madaniy meros festivali doirasidagi me’morchilik va san’at tarixi simpoziumida kurator, restavratsiya me’mori, arxeolog va san’atshunos tarixiy binolar loyihalari hamda ko‘rgazma katalogini muhokama qilmoqda.",
+      "altRu": "На симпозиуме по архитектуре и истории искусства в рамках культурного фестиваля куратор, архитектор-реставратор, археолог и искусствовед обсуждают чертежи исторических сооружений и каталог выставки.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_31",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_31_3",
+      "front": "Kâgir",
+      "backUz": "Tosh yoki g‘ishtdan qurilgan (mustahkam devorli inshoot; TDK da `â` bilan yoziladi)",
+      "backRu": "Каменный, кирпичный (о капитальной постройке; пишется с `â`)",
+      "ipa": "[kâ:-GİR]",
+      "partOfSpeech": "sıfat",
+      "cefrLevel": "C1",
+      "example": "On dokuzuncu yüzyıldan kalma kâgir konak, taşıyıcı sistemi güçlendirilerek kent arşivine dönüştürüldü.",
+      "exampleUz": "O‘n to‘qqizinchi asrdan qolgan tosh-g‘ishtli qo‘rg‘on uy ko‘taruvchi tizimi mustahkamlanib, shahar arxiviga aylantirildi.",
+      "exampleRu": "Каменный особняк XIX века после укрепления несущей системы был преобразован в городской архив.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_31_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Madaniy meros festivali doirasidagi me’morchilik va san’at tarixi simpoziumida kurator, restavratsiya me’mori, arxeolog va san’atshunos tarixiy binolar loyihalari hamda ko‘rgazma katalogini muhokama qilmoqda.",
+      "altRu": "На симпозиуме по архитектуре и истории искусства в рамках культурного фестиваля куратор, архитектор-реставратор, археолог и искусствовед обсуждают чертежи исторических сооружений и каталог выставки.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_31",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_31_4",
+      "front": "Mekân kurgusu",
+      "backUz": "Makon kompozitsiyasi (binodagi ichki va tashqi bo‘shliqlar, yorug‘lik hamda harakat o‘qlarining rejalashtirilishi)",
+      "backRu": "Пространственная композиция, организация архитектурного пространства",
+      "ipa": "[me-KÂN kur-gu-su]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Mimar Sinan'ın eserlerindeki mekân kurgusu, doğal aydınlatmayı ve akustiği tek bir bütünde birleştirir.",
+      "exampleUz": "Me’mor Sinon asarlaridagi makon kompozitsiyasi tabiiy yoritish va akustikani yagona butunlikda birlashtiradi.",
+      "exampleRu": "Пространственная композиция в творениях Мимара Синана объединяет естественное освещение и акустику в единое целое.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_31_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Madaniy meros festivali doirasidagi me’morchilik va san’at tarixi simpoziumida kurator, restavratsiya me’mori, arxeolog va san’atshunos tarixiy binolar loyihalari hamda ko‘rgazma katalogini muhokama qilmoqda.",
+      "altRu": "На симпозиуме по архитектуре и истории искусства в рамках культурного фестиваля куратор, архитектор-реставратор, археолог и искусствовед обсуждают чертежи исторических сооружений и каталог выставки.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_31",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_31_5",
+      "front": "Sit alanı",
+      "backUz": "Muhofaza qilinadigan tarixiy, arxeologik yoki tabiiy hudud (maxsus qurilish cheklovi amal qiladigan zona)",
+      "backRu": "Охранная зона (историческая, археологическая или природная)",
+      "ipa": "[SİT a-la-nı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Arkeolojik sit alanı ilan edilen bölgede koruma kurulunun izni olmadan hiçbir kazı veya inşaat yapılamaz.",
+      "exampleUz": "Arxeologik muhofaza hududi deb e’lon qilingan mintaqada muhofaza kengashi ruxsatisiz hech qanday qazishma yoki qurilish olib borilmaydi.",
+      "exampleRu": "В зоне, объявленной археологической охранной территорией, без разрешения совета по охране запрещены любые строительные работы.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_31_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Madaniy meros festivali doirasidagi me’morchilik va san’at tarixi simpoziumida kurator, restavratsiya me’mori, arxeolog va san’atshunos tarixiy binolar loyihalari hamda ko‘rgazma katalogini muhokama qilmoqda.",
+      "altRu": "На симпозиуме по архитектуре и истории искусства в рамках культурного фестиваля куратор, архитектор-реставратор, археолог и искусствовед обсуждают чертежи исторических сооружений и каталог выставки.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_31",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_31_6",
+      "front": "Yeniden işlevlendirme",
+      "backUz": "Qayta funksiyalash (tarixiy binoni asl qiyofasini saqlagan holda yangi madaniy yoki jamoat vazifasiga moslashtirish)",
+      "backRu": "Адаптивное повторное использование (исторических сооружений)",
+      "ipa": "[YE-ni-den iş-lev-len-dir-me]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C1",
+      "example": "Tarihî bedestenin kültür merkezine dönüştürülmesi, aslına uygun yeniden işlevlendirmenin başarılı bir örneği oldu.",
+      "exampleUz": "Tarixiy timning madaniyat markaziga aylantirilishi asliga mos qayta funksiyalashning muvaffaqiyatli namunasi bo‘ldi.",
+      "exampleRu": "Превращение исторического бедестена в культурный центр стало удачным примером бережного адаптивного использования.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_31_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Madaniy meros festivali doirasidagi me’morchilik va san’at tarixi simpoziumida kurator, restavratsiya me’mori, arxeolog va san’atshunos tarixiy binolar loyihalari hamda ko‘rgazma katalogini muhokama qilmoqda.",
+      "altRu": "На симпозиуме по архитектуре и истории искусства в рамках культурного фестиваля куратор, архитектор-реставратор, археолог и искусствовед обсуждают чертежи исторических сооружений и каталог выставки.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_31",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_31_7",
+      "front": "İkonografi",
+      "backUz": "Ikonografiya (san’at asaridagi ramzlar, timsollar va tarixiy-mavzuviy qatlamlarni talqin qiluvchi fan)",
+      "backRu": "Иконография (изучение и толкование символов и сюжетов в искусстве)",
+      "ipa": "[i-ko-nog-ra-Fİ]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C1",
+      "example": "Küratör, sergi kataloğunda Bizans mozaikleri ile Selçuklu kabartmalarının ikonografi bakımından karşılaştırmasını yaptı.",
+      "exampleUz": "Kurator ko‘rgazma katalogida Vizantiya mozaikalari bilan Saljuqiy relyeflarining ikonografik qiyosini amalga oshirdi.",
+      "exampleRu": "В каталоге выставки куратор сопоставил византийские мозаики и сельджукские рельефы с точки зрения иконографии.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_31_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Madaniy meros festivali doirasidagi me’morchilik va san’at tarixi simpoziumida kurator, restavratsiya me’mori, arxeolog va san’atshunos tarixiy binolar loyihalari hamda ko‘rgazma katalogini muhokama qilmoqda.",
+      "altRu": "На симпозиуме по архитектуре и истории искусства в рамках культурного фестиваля куратор, архитектор-реставратор, археолог и искусствовед обсуждают чертежи исторических сооружений и каталог выставки.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_31",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_31_8",
+      "front": "Bireşim",
+      "backUz": "Badiiy-madaniy sintez (turli an’ana, uslub va texnikalarning uyg‘unlashib yangi yaxlitlik hosil qilishi)",
+      "backRu": "Синтез (художественный, культурный, стилевой)",
+      "ipa": "[bi-re-ŞİM]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C1",
+      "example": "Anadolu mimarisi, Orta Asya, İslam ve Akdeniz yapı geleneklerinin özgün bir bireşimini yansıtır.",
+      "exampleUz": "Onado‘li me’morchiligi Markaziy Osiyo, Islom va O‘rta yer dengizi qurilish an’analarining o‘ziga xos sintezini aks ettiradi.",
+      "exampleRu": "Архитектура Анатолии отражает самобытный синтез строительных традиций Центральной Азии, исламского мира и Средиземноморья.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_31_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Madaniy meros festivali doirasidagi me’morchilik va san’at tarixi simpoziumida kurator, restavratsiya me’mori, arxeolog va san’atshunos tarixiy binolar loyihalari hamda ko‘rgazma katalogini muhokama qilmoqda.",
+      "altRu": "На симпозиуме по архитектуре и истории искусства в рамках культурного фестиваля куратор, архитектор-реставратор, археолог и искусствовед обсуждают чертежи исторических сооружений и каталог выставки.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_32",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_32_1",
+      "front": "Maslahatgüzar",
+      "backUz": "Muvaqqat ishlar vakili (elchi bo‘lmaganda elchixonaga rahbarlik qiluvchi diplomat; «maslahatchi» emas!)",
+      "backRu": "Поверенный в делах (временный глава посольства; не путать с «советником»!)",
+      "ipa": "[mas-la-hat-gü-ZA:R]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C1",
+      "example": "Dışişleri Bakanlığı, tek taraflı açıklamaların ardından komşu ülkenin maslahatgüzarını bakanlığa çağırdı.",
+      "exampleUz": "Tashqi ishlar vazirligi bir tomonlama bayonotlardan so‘ng qo‘shni mamlakatning muvaqqat ishlar vakilini vazirlikka chaqirtirdi.",
+      "exampleRu": "МИД вызвал поверенного в делах соседней страны после односторонних заявлений.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_32_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Televizion yangiliklar va diplomatik tahlil studiyasida matbuot kotibi, ikki nafar xalqaro muxbir hamda iste’fodagi elchi jonli efirda tashqi siyosat brifingini muhokama qilmoqda.",
+      "altRu": "В студии новостного канала пресс-секретарь, два международных корреспондента и посол в отставке в прямом эфире обсуждают и расшифровывают дипломатический брифинг.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_32",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_32_2",
+      "front": "Mütekabiliyet",
+      "backUz": "O‘zaro teng munosabat (retsiproklik — diplomatiyada mutanosib javob choralari tamoyili)",
+      "backRu": "Взаимность (дипломатический принцип соразмерных ответных мер)",
+      "ipa": "[mü-te-ka:-bi-li-YET]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C1",
+      "example": "Bakanlık, vize kısıtlamalarına karşı uluslararası hukukta yerleşik mütekabiliyet esasına göre adım atılacağını duyurdu.",
+      "exampleUz": "Vazirlik viza cheklovlariga javoban xalqaro huquqda qaror topgan o‘zaro teng munosabat tamoyili asosida chora ko‘rilishini e’lon qildi.",
+      "exampleRu": "Министерство объявило, что в ответ на визовые ограничения примет меры по принципу взаимности.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_32_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Televizion yangiliklar va diplomatik tahlil studiyasida matbuot kotibi, ikki nafar xalqaro muxbir hamda iste’fodagi elchi jonli efirda tashqi siyosat brifingini muhokama qilmoqda.",
+      "altRu": "В студии новостного канала пресс-секретарь, два международных корреспондента и посол в отставке в прямом эфире обсуждают и расшифровывают дипломатический брифинг.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_32",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_32_3",
+      "front": "Diplomatik nota",
+      "backUz": "Diplomatik nota (davlatlar o‘rtasidagi rasmiy yozma murojaat yoki e’tiroz hujjati)",
+      "backRu": "Дипломатическая нота (официальное письменное обращение или протест между государствами)",
+      "ipa": "[dip-lo-ma-TİK no-ta]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Sınır ihlalinin tespit edilmesi üzerine ilgili büyükelçiliğe resmî bir diplomatik nota iletildi.",
+      "exampleUz": "Chegara buzilishi aniqlangach, tegishli elchixonaga rasmiy diplomatik nota topshirildi.",
+      "exampleRu": "После фиксации нарушения границы соответствующему посольству была вручена официальная дипломатическая нота.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_32_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Televizion yangiliklar va diplomatik tahlil studiyasida matbuot kotibi, ikki nafar xalqaro muxbir hamda iste’fodagi elchi jonli efirda tashqi siyosat brifingini muhokama qilmoqda.",
+      "altRu": "В студии новостного канала пресс-секретарь, два международных корреспондента и посол в отставке в прямом эфире обсуждают и расшифровывают дипломатический брифинг.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_32",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_32_4",
+      "front": "Mutabakat zaptı",
+      "backUz": "Anglashuv memorandumi (siyosiy niyat va hamkorlik doirasi; majburiy `antlaşma` dan farq qiladi)",
+      "backRu": "Меморандум о взаимопонимании (рамки сотрудничества, в отличие от обязывающего договора)",
+      "ipa": "[mu-ta:-ba-KAT zap-tı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Zirve sonunda enerji güvenliği ve ticaret koridoru alanında kapsamlı bir mutabakat zaptı imzalandı.",
+      "exampleUz": "Sammit yakunida energetika xavfsizligi va savdo yo‘lagi sohasida keng qamrovli anglashuv memorandumi imzolandi.",
+      "exampleRu": "По итогам саммита был подписан всеобъемлющий меморандум о взаимопонимании в сфере энергетики и торговых коридоров.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_32_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Televizion yangiliklar va diplomatik tahlil studiyasida matbuot kotibi, ikki nafar xalqaro muxbir hamda iste’fodagi elchi jonli efirda tashqi siyosat brifingini muhokama qilmoqda.",
+      "altRu": "В студии новостного канала пресс-секретарь, два международных корреспондента и посол в отставке в прямом эфире обсуждают и расшифровывают дипломатический брифинг.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_32",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_32_5",
+      "front": "Ara buluculuk",
+      "backUz": "Vositachilik, mediatsiya (TDK imlosiga ko‘ra ajratib yoziladi!)",
+      "backRu": "Посредничество, медиация (по орфографии TDK пишется раздельно)",
+      "ipa": "[a-RA bu-lu-cu-luk]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C1",
+      "example": "Tarafsız bir ev sahibi ülkenin yürüttüğü ara buluculuk girişimi sayesinde ateşkes görüşmeleri yeniden başladı.",
+      "exampleUz": "Betaraf mezbon mamlakat olib borgan vositachilik tashabbusi tufayli sulh muzokaralari qayta boshlandi.",
+      "exampleRu": "Благодаря посреднической инициативе нейтральной принимающей страны возобновились переговоры о прекращении огня.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_32_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Televizion yangiliklar va diplomatik tahlil studiyasida matbuot kotibi, ikki nafar xalqaro muxbir hamda iste’fodagi elchi jonli efirda tashqi siyosat brifingini muhokama qilmoqda.",
+      "altRu": "В студии новостного канала пресс-секретарь, два международных корреспондента и посол в отставке в прямом эфире обсуждают и расшифровывают дипломатический брифинг.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_32",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_32_6",
+      "front": "İtidal çağrısı",
+      "backUz": "Bosiqlik va vazminlikka da’vat (`itidal` — adolat emas, vazminlik!)",
+      "backRu": "Призыв к сдержанности (не путать `itidal` со справедливостью)",
+      "ipa": "[i:-ti-DA:L ça:-rı-sı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Bölgesel gerilimin kontrolden çıkmaması için uluslararası toplum tüm taraflara acil itidal çağrısı yaptı.",
+      "exampleUz": "Mintaqaviy keskinlik nazoratdan chiqib ketmasligi uchun xalqaro hamjamiyat barcha tomonlarni zudlik bilan vazminlikka chaqirdi.",
+      "exampleRu": "Чтобы региональная напряжённость не вышла из-под контроля, международное сообщество выступило с призывом к сдержанности.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_32_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Televizion yangiliklar va diplomatik tahlil studiyasida matbuot kotibi, ikki nafar xalqaro muxbir hamda iste’fodagi elchi jonli efirda tashqi siyosat brifingini muhokama qilmoqda.",
+      "altRu": "В студии новостного канала пресс-секретарь, два международных корреспондента и посол в отставке в прямом эфире обсуждают и расшифровывают дипломатический брифинг.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_32",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_32_7",
+      "front": "Çekimser kalmak",
+      "backUz": "Ovoz berishda betaraf qolmoq (`*çekimser etmek` emas, doim `kalmak` bilan!)",
+      "backRu": "Воздержаться при голосовании (строго с глаголом `kalmak`)",
+      "ipa": "[çe-kim-SER kal-mak]",
+      "partOfSpeech": "ifade",
+      "cefrLevel": "C1",
+      "example": "Güvenlik Konseyindeki oylamada üç geçici üye tasarıya doğrudan karşı çıkmak yerine çekimser kaldı.",
+      "exampleUz": "Xavfsizlik Kengashidagi ovoz berishda uchta muvaqqat a’zo loyihaga ochiq qarshi chiqish o‘rniga betaraf qoldi.",
+      "exampleRu": "На голосовании в Совете Безопасности три непостоянных члена воздержались вместо прямого голосования против.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_32_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Televizion yangiliklar va diplomatik tahlil studiyasida matbuot kotibi, ikki nafar xalqaro muxbir hamda iste’fodagi elchi jonli efirda tashqi siyosat brifingini muhokama qilmoqda.",
+      "altRu": "В студии новостного канала пресс-секретарь, два международных корреспондента и посол в отставке в прямом эфире обсуждают и расшифровывают дипломатический брифинг.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_32",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_32_8",
+      "front": "Arka kapı diplomasisi",
+      "backUz": "Parda orti diplomatiyasi (matbuotga oshkor qilinmaydigan maxfiy muzokaralar)",
+      "backRu": "Закулисная дипломатия (непубличные переговоры для снятия кризиса)",
+      "ipa": "[ar-KA ka-pı dip-lo-ma-si-si]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Kameralar önünde sert demeçler verilse de arka kapı diplomasisi sayesinde insani yardım koridoru açılabildi.",
+      "exampleUz": "Kameralar oldida keskin bayonotlar berilsa-da, parda orti diplomatiyasi tufayli insonparvarlik yordami yo‘lagi ochila oldi.",
+      "exampleRu": "Несмотря на жёсткие заявления перед камерами, благодаря закулисной дипломатии удалось открыть гуманитарный коридор.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_32_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Televizion yangiliklar va diplomatik tahlil studiyasida matbuot kotibi, ikki nafar xalqaro muxbir hamda iste’fodagi elchi jonli efirda tashqi siyosat brifingini muhokama qilmoqda.",
+      "altRu": "В студии новостного канала пресс-секретарь, два международных корреспондента и посол в отставке в прямом эфире обсуждают и расшифровывают дипломатический брифинг.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_33",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_33_1",
+      "front": "Ret gerekçesi",
+      "backUz": "Rad etish asosi (sababi — shaffof va hujjatga tayangan ma’muriy asos)",
+      "backRu": "Основание для отказа (прозрачная мотивировка решения)",
+      "ipa": "[RET ge-rek-çe-si]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "İdari hukuk gereğince her olumsuz yanıtta başvuru sahibinin denetleyebileceği açık bir ret gerekçesi yer almalıdır.",
+      "exampleUz": "Ma’muriy huquq talabiga ko‘ra har bir salbiy javobda ariza egasi tekshira oladigan ochiq rad etish asosi ko‘rsatilishi lozim.",
+      "exampleRu": "По административному праву каждый отказ должен содержать ясное основание, которое заявитель может проверить.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_33_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_legal_office.png",
+      "alt": "Huquqiy maslahat ofisida ma’muriy huquq advokati, doktora tadqiqotchisi, korporativ huquq maslahatchisi va katta huquqiy maslahatchi rasmiy rad qarori hamda apellyatsiya arizasi loyihasini ko‘rib chiqmoqda.",
+      "altRu": "В юридическом офисе адвокат по административному праву, докторант-заявитель, корпоративный юрист и старший правовой советник разбирают официальное решение об отказе и проект апелляционного заявления.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_33",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_33_2",
+      "front": "İtiraz dilekçesi",
+      "backUz": "E’tiroz (apellyatsiya) arizasi — rasmiy qaror ustidan asoslangan yozma murojaat",
+      "backRu": "Апелляционное заявление, письменное возражение на официальное решение",
+      "ipa": "[i:-ti-RA:Z di-lek-çe-si]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Somut karşı delillerle desteklenen itiraz dilekçesi yasal süre içinde değerlendirme komisyonuna teslim edildi.",
+      "exampleUz": "Aniq qarshi dalillar bilan quvvatlangan e’tiroz arizasi qonuniy muddat ichida baholash komissiyasiga topshirildi.",
+      "exampleRu": "Апелляционное заявление, подкреплённое конкретными контрдоводами, было подано в оценочную комиссию в законный срок.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_33_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_legal_office.png",
+      "alt": "Huquqiy maslahat ofisida ma’muriy huquq advokati, doktora tadqiqotchisi, korporativ huquq maslahatchisi va katta huquqiy maslahatchi rasmiy rad qarori hamda apellyatsiya arizasi loyihasini ko‘rib chiqmoqda.",
+      "altRu": "В юридическом офисе адвокат по административному праву, докторант-заявитель, корпоративный юрист и старший правовой советник разбирают официальное решение об отказе и проект апелляционного заявления.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_33",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_33_3",
+      "front": "Tebliğ tarihi",
+      "backUz": "Rasmiy topshirilgan (bildirilgan) sana — e’tiroz muddati aynan shu kundan hisoblanadi",
+      "backRu": "Дата официального вручения / уведомления (от неё исчисляется срок обжалования)",
+      "ipa": "[teb-Lİ: ta:-ri-hi]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "On beş günlük itiraz süresi kararın yazıldığı gün değil, tebliğ tarihi itibarıyla işlemeye başlar.",
+      "exampleUz": "O‘n besh kunlik e’tiroz bildirish muddati qaror yozilgan kundan emas, rasmiy topshirilgan sanadan boshlab hisoblanadi.",
+      "exampleRu": "Пятнадцатидневный срок обжалования исчисляется не со дня вынесения решения, а с даты официального вручения.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_33_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_legal_office.png",
+      "alt": "Huquqiy maslahat ofisida ma’muriy huquq advokati, doktora tadqiqotchisi, korporativ huquq maslahatchisi va katta huquqiy maslahatchi rasmiy rad qarori hamda apellyatsiya arizasi loyihasini ko‘rib chiqmoqda.",
+      "altRu": "В юридическом офисе адвокат по административному праву, докторант-заявитель, корпоративный юрист и старший правовой советник разбирают официальное решение об отказе и проект апелляционного заявления.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_33",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_33_4",
+      "front": "Maddi hata",
+      "backUz": "Faktik / texnik xato (ball hisoblash, ism yoki hujjat qaydidagi obyektiv xato; «moliyaviy zarar» emas!)",
+      "backRu": "Фактическая / техническая ошибка (ошибка подсчёта или записи, а не финансовый убыток)",
+      "ipa": "[mad-Dİ: ha-ta:]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Puan çizelgesindeki toplama yanlışının açık bir maddi hata olduğu tespit edilince karar hızla düzeltildi.",
+      "exampleUz": "Ballar jadvalidagi qo‘shish xatosi ochiq-oydin faktik xato ekani aniqlangach, qaror tezda tuzatildi.",
+      "exampleRu": "После выявления явной фактической ошибки при сложении баллов в таблице решение было оперативно исправлено.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_33_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_legal_office.png",
+      "alt": "Huquqiy maslahat ofisida ma’muriy huquq advokati, doktora tadqiqotchisi, korporativ huquq maslahatchisi va katta huquqiy maslahatchi rasmiy rad qarori hamda apellyatsiya arizasi loyihasini ko‘rib chiqmoqda.",
+      "altRu": "В юридическом офисе адвокат по административному праву, докторант-заявитель, корпоративный юрист и старший правовой советник разбирают официальное решение об отказе и проект апелляционного заявления.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_33",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_33_5",
+      "front": "Hakkaniyet ilkesi",
+      "backUz": "Adolat va insof tamoyili (barcha arizachilarga xolis va adolatli yondashuv)",
+      "backRu": "Принцип справедливости и добросовестности",
+      "ipa": "[hak-ka:-ni-YET il-ke-si]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Eşit koşullardaki adaylardan yalnızca birinin belgesini kapsam dışı bırakmak hakkaniyet ilkesiyle bağdaşmaz.",
+      "exampleUz": "Teng sharoitdagi nomzodlardan faqat birining hujjatini qamrovdan chetda qoldirish adolat tamoyiliga zid keladi.",
+      "exampleRu": "Исключать документ лишь одного из кандидатов в равных условиях несовместимо с принципом справедливости.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_33_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_legal_office.png",
+      "alt": "Huquqiy maslahat ofisida ma’muriy huquq advokati, doktora tadqiqotchisi, korporativ huquq maslahatchisi va katta huquqiy maslahatchi rasmiy rad qarori hamda apellyatsiya arizasi loyihasini ko‘rib chiqmoqda.",
+      "altRu": "В юридическом офисе адвокат по административному праву, докторант-заявитель, корпоративный юрист и старший правовой советник разбирают официальное решение об отказе и проект апелляционного заявления.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_33",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_33_6",
+      "front": "Yürütmenin durdurulması",
+      "backUz": "Ijroni to‘xtatib turish (sud yakuniy qarorgacha qoplab bo‘lmas zararni oldini olish chorasi)",
+      "backRu": "Приостановление исполнения решения (обеспечительная мера в административном суде)",
+      "ipa": "[yü-rüt-me-NİN dur-du-rul-ma-sı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Akademik kayıt hakkının kaybolmaması için telafisi güç zarar gerekçesiyle yürütmenin durdurulması talep edildi.",
+      "exampleUz": "Akademik ro‘yxatga olish huquqi yo‘qotilmasligi uchun qoplab bo‘lmas zarar asosi bilan ijroni to‘xtatib turish so‘raldi.",
+      "exampleRu": "Чтобы не утратить право на зачисление, было подано ходатайство о приостановлении исполнения решения ввиду трудновосполнимого ущерба.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_33_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_legal_office.png",
+      "alt": "Huquqiy maslahat ofisida ma’muriy huquq advokati, doktora tadqiqotchisi, korporativ huquq maslahatchisi va katta huquqiy maslahatchi rasmiy rad qarori hamda apellyatsiya arizasi loyihasini ko‘rib chiqmoqda.",
+      "altRu": "В юридическом офисе адвокат по административному праву, докторант-заявитель, корпоративный юрист и старший правовой советник разбирают официальное решение об отказе и проект апелляционного заявления.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_33",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_33_7",
+      "front": "Onaylı suret",
+      "backUz": "Tasdiqlangan nusxa (`suret` — fotosurat emas, hujjat nusxasi!)",
+      "backRu": "Заверенная копия документа (`suret` — копия, а не фотография!)",
+      "ipa": "[o-nay-LI su:-ret]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "İtiraz dilekçesinin ekler listesine diploma ve dil belgesinin onaylı sureti eklendi.",
+      "exampleUz": "E’tiroz arizasining ilovalar ro‘yxatiga diplom va til sertifikatining tasdiqlangan nusxasi kiritildi.",
+      "exampleRu": "В перечень приложений к апелляционному заявлению были включены заверенные копии диплома и языкового сертификата.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_33_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_legal_office.png",
+      "alt": "Huquqiy maslahat ofisida ma’muriy huquq advokati, doktora tadqiqotchisi, korporativ huquq maslahatchisi va katta huquqiy maslahatchi rasmiy rad qarori hamda apellyatsiya arizasi loyihasini ko‘rib chiqmoqda.",
+      "altRu": "В юридическом офисе адвокат по административному праву, докторант-заявитель, корпоративный юрист и старший правовой советник разбирают официальное решение об отказе и проект апелляционного заявления.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_33",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_33_8",
+      "front": "Tashih etmek",
+      "backUz": "Rasman tuzatmoq, xatoni to‘g‘rilamoq (ma’muriy qayd yoki qarordagi nuqsonni)",
+      "backRu": "Официально исправлять, вносить корректировку (в запись или решение)",
+      "ipa": "[tas-Hİ:H et-mek]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "C1",
+      "example": "Komisyon, resmî kayıtlardaki puan hesaplama yanlışını tashih ederek adayın sıralamasını güncelledi.",
+      "exampleUz": "Komissiya rasmiy qaydlardagi ball hisoblash xatosini rasman tuzatib, nomzodning reyting o‘rnini yangiladi.",
+      "exampleRu": "Комиссия официально исправила ошибку подсчёта баллов в реестре и обновила рейтинг кандидата.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_33_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_legal_office.png",
+      "alt": "Huquqiy maslahat ofisida ma’muriy huquq advokati, doktora tadqiqotchisi, korporativ huquq maslahatchisi va katta huquqiy maslahatchi rasmiy rad qarori hamda apellyatsiya arizasi loyihasini ko‘rib chiqmoqda.",
+      "altRu": "В юридическом офисе адвокат по административному праву, докторант-заявитель, корпоративный юрист и старший правовой советник разбирают официальное решение об отказе и проект апелляционного заявления.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_34",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_34_1",
+      "front": "Moderatörlük",
+      "backUz": "Moderatorlik, davra suhbati va ekspert panelini boshqarish san’ati",
+      "backRu": "Модерация, искусство ведения дискуссии и экспертной панели",
+      "ipa": "[mo-de-ra-tör-LÜK]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C1",
+      "example": "Usta bir moderatörlük konuşmacıların görüşlerini gölgelemek yerine tartışmanın derinleşmesine alan açar.",
+      "exampleUz": "Mohir moderatorlik ma’ruzachilar fikrini soya ostida qoldirish o‘rniga munozara chuqurlashishi uchun maydon yaratadi.",
+      "exampleRu": "Искусная модерация не заслоняет мнения спикеров, а создаёт пространство для углубления дискуссии.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_34_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet seminar zalida moderator hamda huquq, ta’lim va fuqarolik jamiyati sohasidagi ekspertlar davra suhbatida mikrofon va tahliliy qaydlar bilan bahs olib bormoqda.",
+      "altRu": "В университетском семинарском зале модератор и эксперты в области права, образования и гражданского общества ведут панельную дискуссию за круглым столом.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_34",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_34_2",
+      "front": "Eşit söz hakkı",
+      "backUz": "Teng so‘z huquqi (barcha ekspertlarga adolatli vaqt va imkon berish)",
+      "backRu": "Равное право голоса для всех участников дискуссии",
+      "ipa": "[e-ŞİT söz hak-kı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "İyi bir oturum başkanı kıdem farkı gözetmeksizin masadaki her uzmana eşit söz hakkı tanımaya özen gösterir.",
+      "exampleUz": "Yaxshi sessiya raisi lavozim farqiga qaramasdan davradagi har bir ekspertga teng so‘z huquqi berishga intiladi.",
+      "exampleRu": "Хороший председатель сессии стремится предоставить равное право голоса каждому эксперту независимо от статуса.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_34_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet seminar zalida moderator hamda huquq, ta’lim va fuqarolik jamiyati sohasidagi ekspertlar davra suhbatida mikrofon va tahliliy qaydlar bilan bahs olib bormoqda.",
+      "altRu": "В университетском семинарском зале модератор и эксперты в области права, образования и гражданского общества ведут панельную дискуссию за круглым столом.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_34",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_34_3",
+      "front": "Nazikçe bölmek",
+      "backUz": "Xushmuomalalik bilan so‘zni bo‘lmoq (ranjitmasdan reglamentga qaytarish)",
+      "backRu": "Вежливо прервать спикера, не обидев его",
+      "ipa": "[na:-ZİK-çe böl-mek]",
+      "partOfSpeech": "ifade",
+      "cefrLevel": "C1",
+      "example": "Süresini hayli aşan konuşmacıyı incitmeden nazikçe bölmek moderatörlük sanatının en ince becerilerindendir.",
+      "exampleUz": "Vaqtidan ancha o‘tib ketgan ma’ruzachini ranjitmasdan xushmuomalalik bilan bo‘lish moderatorlik san’atining eng nozik mahoratlaridandir.",
+      "exampleRu": "Умение вежливо и без обиды прервать спикера, превысившего регламент, относится к тончайшим навыкам модерации.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_34_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet seminar zalida moderator hamda huquq, ta’lim va fuqarolik jamiyati sohasidagi ekspertlar davra suhbatida mikrofon va tahliliy qaydlar bilan bahs olib bormoqda.",
+      "altRu": "В университетском семинарском зале модератор и эксперты в области права, образования и гражданского общества ведут панельную дискуссию за круглым столом.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_34",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_34_4",
+      "front": "Yanıt hakkı tanımak",
+      "backUz": "Javob qaytarish huquqini bermoq (tanqid qilingan tomonga qisqa imkoniyat)",
+      "backRu": "Предоставить право на ответную реплику",
+      "ipa": "[ya-NIT hak-kı ta-nı-mak]",
+      "partOfSpeech": "ifade",
+      "cefrLevel": "C1",
+      "example": "Kurumunun politikaları doğrudan eleştirilen paneliste moderatör iki dakikalık kısa bir yanıt hakkı tanıdı.",
+      "exampleUz": "Muassasasi siyosati bevosita tanqid qilingan panelistga moderator ikki daqiqalik qisqa javob qaytarish huquqini berdi.",
+      "exampleRu": "Участнику панели, чья организация подверглась прямой критике, модератор предоставил двухминутное право на ответ.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_34_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet seminar zalida moderator hamda huquq, ta’lim va fuqarolik jamiyati sohasidagi ekspertlar davra suhbatida mikrofon va tahliliy qaydlar bilan bahs olib bormoqda.",
+      "altRu": "В университетском семинарском зале модератор и эксперты в области права, образования и гражданского общества ведут панельную дискуссию за круглым столом.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_34",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_34_5",
+      "front": "Tansiyonu düşürmek",
+      "backUz": "Bahsdagi keskinlik va taranglikni pasaytirmoq (de-eskalatsiya)",
+      "backRu": "Снизить накал и напряжённость в дискуссии",
+      "ipa": "[tan-si-yo-NU dü-şür-mek]",
+      "partOfSpeech": "ifade",
+      "cefrLevel": "C1",
+      "example": "Seslerin yükseldiği anda moderatör ortak hedefi hatırlatan ince bir espriyle salondaki tansiyonu hızla düşürdü.",
+      "exampleUz": "Ovozlar ko‘tarilgan lahzada moderator umumiy maqsadni eslatuvchi nozik hazil bilan zaldagi keskinlikni tezda pasaytirdi.",
+      "exampleRu": "В момент, когда голоса повысились, модератор тонкой шуткой об общей цели быстро снизил накал в зале.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_34_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet seminar zalida moderator hamda huquq, ta’lim va fuqarolik jamiyati sohasidagi ekspertlar davra suhbatida mikrofon va tahliliy qaydlar bilan bahs olib bormoqda.",
+      "altRu": "В университетском семинарском зале модератор и эксперты в области права, образования и гражданского общества ведут панельную дискуссию за круглым столом.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_34",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_34_6",
+      "front": "Tematik özetleme",
+      "backUz": "Mavzular kesimida umumlashtirish (xronologik takror o‘rniga tizimli sintez)",
+      "backRu": "Тематическое резюмирование (синтез по ключевым темам вместо пересказа)",
+      "ipa": "[te-ma-TİK ö-zet-le-me]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Konuşmacıları sırayla tekrarlamak yerine bulguları başlıklar hâlinde toplayan tematik özetleme dinleyici üzerinde çok daha kalıcı iz bırakır.",
+      "exampleUz": "Notiqlar so‘zini birma-bir takrorlash o‘rniga xulosalarni mavzular bo‘yicha jamlaydigan tematik umumlashtirish tinglovchida ancha chuqur iz qoldiradi.",
+      "exampleRu": "Тематическое резюмирование по ключевым блокам вместо поочерёдного пересказа спикеров оставляет у аудитории более прочное впечатление.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_34_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet seminar zalida moderator hamda huquq, ta’lim va fuqarolik jamiyati sohasidagi ekspertlar davra suhbatida mikrofon va tahliliy qaydlar bilan bahs olib bormoqda.",
+      "altRu": "В университетском семинарском зале модератор и эксперты в области права, образования и гражданского общества ведут панельную дискуссию за круглым столом.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_34",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_34_7",
+      "front": "Mutabık kalınan hususlar",
+      "backUz": "Yakdil kelishilgan jihatlar (panel konsensusiga erishilgan bandlar)",
+      "backRu": "Согласованные положения, пункты консенсуса",
+      "ipa": "[mu-ta:-BIK ka-lı-nan hu-sus-lar]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Moderatör tartışma sonunda mutabık kalınan hususları yüksek sesle okuyarak tüm heyetin onayını aldı.",
+      "exampleUz": "Moderator munozara oxirida yakdil kelishilgan jihatlarni ovoz chiqarib o‘qib, butun delegatsiyaning roziligini oldi.",
+      "exampleRu": "В конце дискуссии модератор зачитал вслух согласованные положения и получил одобрение всей коллегии.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_34_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet seminar zalida moderator hamda huquq, ta’lim va fuqarolik jamiyati sohasidagi ekspertlar davra suhbatida mikrofon va tahliliy qaydlar bilan bahs olib bormoqda.",
+      "altRu": "В университетском семинарском зале модератор и эксперты в области права, образования и гражданского общества ведут панельную дискуссию за круглым столом.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_34",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_34_8",
+      "front": "Ortak akıl",
+      "backUz": "Jamoaviy aql, ko‘p tomonlama bahsda shakllangan kollektiv tafakkur",
+      "backRu": "Коллективный разум, выработанный в многостороннем диалоге",
+      "ipa": "[or-TAK a-kıl]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Karmaşık toplumsal meseleler tek bir uzmanın reçetesiyle değil, çok disiplinli masalarda üretilen ortak akıl ile çözülebilir.",
+      "exampleUz": "Murakkab ijtimoiy masalalar bitta mutaxassis retsepti bilan emas, ko‘p tarmoqli davralarda yaratiladigan jamoaviy aql bilan hal etilishi mumkin.",
+      "exampleRu": "Сложные общественные задачи решаются не рецептом одного эксперта, а коллективным разумом междисциплинарных круглых столов.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_34_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet seminar zalida moderator hamda huquq, ta’lim va fuqarolik jamiyati sohasidagi ekspertlar davra suhbatida mikrofon va tahliliy qaydlar bilan bahs olib bormoqda.",
+      "altRu": "В университетском семинарском зале модератор и эксперты в области права, образования и гражданского общества ведут панельную дискуссию за круглым столом.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_35",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_35_1",
+      "front": "Bütünleşik beceri",
+      "backUz": "Integratsiyalashgan ko‘nikma (o‘qish, tinglash, yozish va gapirishni bir jarayonda uyg‘unlashtirish)",
+      "backRu": "Интегрированный навык (объединение чтения, аудирования, письма и говорения в единой задаче)",
+      "ipa": "[bü-tün-le-ŞİK be-ce-ri]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "C1 düzeyindeki akademik görevler okuma, dinleme, yazma ve konuşmayı tek süreçte birleştiren bütünleşik beceri performansı gerektirir.",
+      "exampleUz": "C1 darajasidagi akademik topshiriqlar o‘qish, tinglash, yozish va gapirishni bitta jarayonda birlashtiruvchi integratsiyalashgan ko‘nikma namoyishini talab qiladi.",
+      "exampleRu": "Академические задания уровня C1 требуют интегрированного навыка, объединяющего чтение, аудирование, письмо и говорение.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_35_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet ma’ruza zalida professorlar va magistratura talabalari ko‘p manbali ilmiy matnlar, tinglash qaydlarining qiyosiy jadvali va sintez esse loyihasini tahlil qilmoqda.",
+      "altRu": "В университетской лекционной аудитории преподаватели и магистранты разбирают многоисточниковый синтез текстов, конспекты аудирования и проект итогового эссе C1.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_35",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_35_2",
+      "front": "Kaynak karşılaştırması",
+      "backUz": "Manbalarni qiyoslash (o‘xshash va ziddiyatli dalillarni tizimli taqqoslash)",
+      "backRu": "Сопоставление источников (систематическое сравнение совпадающих и расходящихся аргументов)",
+      "ipa": "[kay-NAK kar-şı-laş-tır-ma-sı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Sentez yazısına başlamadan önce yapılan sistematik kaynak karşılaştırması örtüşen ve ayrışan argümanları netleştirir.",
+      "exampleUz": "Sintez yozishni boshlashdan oldin o‘tkazilgan tizimli manbalarni qiyoslash mos keluvchi va farqlanuvchi dalillarni aniqlashtiradi.",
+      "exampleRu": "Систематическое сопоставление источников перед написанием синтеза проясняет совпадающие и расходящиеся аргументы.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_35_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet ma’ruza zalida professorlar va magistratura talabalari ko‘p manbali ilmiy matnlar, tinglash qaydlarining qiyosiy jadvali va sintez esse loyihasini tahlil qilmoqda.",
+      "altRu": "В университетской лекционной аудитории преподаватели и магистранты разбирают многоисточниковый синтез текстов, конспекты аудирования и проект итогового эссе C1.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_35",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_35_3",
+      "front": "Eleştirel dinleme",
+      "backUz": "Tanqidiy tinglash (notiq nima degani bilan birga nima chetda qoldirganini ham payqash)",
+      "backRu": "Критическое аудирование (внимание не только к сказанному, но и к опущенным аргументам)",
+      "ipa": "[e-leş-ti-REL din-le-me]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Eleştirel dinleme konuşmacının yalnızca ne söylediğini değil, hangi kanıtları dışarıda bıraktığını da fark etmeyi içerir.",
+      "exampleUz": "Tanqidiy tinglash notiqning nafaqat nima deganini, balki qaysi dalillarni chetda qoldirganini ham payqashni o‘z ichiga oladi.",
+      "exampleRu": "Критическое аудирование предполагает внимание не только к словам спикера, но и к тому, какие доказательства он умалчивает.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_35_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet ma’ruza zalida professorlar va magistratura talabalari ko‘p manbali ilmiy matnlar, tinglash qaydlarining qiyosiy jadvali va sintez esse loyihasini tahlil qilmoqda.",
+      "altRu": "В университетской лекционной аудитории преподаватели и магистранты разбирают многоисточниковый синтез текстов, конспекты аудирования и проект итогового эссе C1.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_35",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_35_4",
+      "front": "Sentez makalesi",
+      "backUz": "Sintez maqola / tahliliy esse (ko‘p manbani yangi tahliliy o‘q atrofida birlashtiruvchi matn)",
+      "backRu": "Синтетическая статья / эссе-синтез (объединение нескольких источников вокруг новой аналитической рамки)",
+      "ipa": "[sen-TEZ ma-ka:-le-si]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Nitelikli bir sentez makalesi kaynakları art arda özetlemek yerine yeni bir analitik çerçeve etrafında yeniden örgütler.",
+      "exampleUz": "Sifatli sintez maqola manbalarni ketma-ket hikoya qilish o‘rniga ularni yangi tahliliy asos atrofida qayta tashkil etadi.",
+      "exampleRu": "Качественная синтетическая статья не пересказывает источники подряд, а перестраивает их вокруг новой аналитической рамки.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_35_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet ma’ruza zalida professorlar va magistratura talabalari ko‘p manbali ilmiy matnlar, tinglash qaydlarining qiyosiy jadvali va sintez esse loyihasini tahlil qilmoqda.",
+      "altRu": "В университетской лекционной аудитории преподаватели и магистранты разбирают многоисточниковый синтез текстов, конспекты аудирования и проект итогового эссе C1.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_35",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_35_5",
+      "front": "Açımlayarak aktarmak",
+      "backUz": "O‘z so‘zi bilan sintaksisni qayta qurib ifodalab yetkazmoq (parafraz)",
+      "backRu": "Передавать смысл через перефразирование с перестройкой синтаксиса",
+      "ipa": "[a-çım-la-YA-rak ak-tar-mak]",
+      "partOfSpeech": "ifade",
+      "cefrLevel": "C1",
+      "example": "Kaynak metnin cümle yapısını bütünüyle değiştirip anlamı koruyarak açımlayarak aktarmak intihal riskini ortadan kaldırır.",
+      "exampleUz": "Manba matnining gap tuzilishini to‘liq o‘zgartirib, ma’noni saqlagan holda qayta ifodalab yetkazish plagiat xavfini bartaraf etadi.",
+      "exampleRu": "Передача смысла через перефразирование с полной перестройкой синтаксиса исходного текста исключает риск плагиата.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_35_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet ma’ruza zalida professorlar va magistratura talabalari ko‘p manbali ilmiy matnlar, tinglash qaydlarining qiyosiy jadvali va sintez esse loyihasini tahlil qilmoqda.",
+      "altRu": "В университетской лекционной аудитории преподаватели и магистранты разбирают многоисточниковый синтез текстов, конспекты аудирования и проект итогового эссе C1.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_35",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_35_6",
+      "front": "Akademik ihtiyat",
+      "backUz": "Akademik ehtiyotkorlik (kategorik hukmlardan saqlanib, qat’iylik darajasini o‘lchab ifodalash / hedging)",
+      "backRu": "Академическая осторожность (хеджирование, отказ от абсолютных обобщений)",
+      "ipa": "[a-ka-de-MİK ih-ti-ya:t]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Sınırlı bir örneklemden elde edilen sonuçları yorumlarken akademik ihtiyat gereği mutlak genellemelerden kaçınılmalıdır.",
+      "exampleUz": "Cheklangan tanlanmadan olingan natijalarni talqin qilishda akademik ehtiyotkorlik taqozosiga ko‘ra mutlaq umumlashtirishlardan tiyilish kerak.",
+      "exampleRu": "При интерпретации данных ограниченной выборки академическая осторожность требует избегать абсолютных обобщений.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_35_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet ma’ruza zalida professorlar va magistratura talabalari ko‘p manbali ilmiy matnlar, tinglash qaydlarining qiyosiy jadvali va sintez esse loyihasini tahlil qilmoqda.",
+      "altRu": "В университетской лекционной аудитории преподаватели и магистранты разбирают многоисточниковый синтез текстов, конспекты аудирования и проект итогового эссе C1.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_35",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_35_7",
+      "front": "Anlatım duruluğu",
+      "backUz": "Bayonning tiniqligi va ravshanligi (ortiqcha so‘z hamda chigal takrorlardan xolilik)",
+      "backRu": "Ясность и чистота изложения (отсутствие словесного мусора и лишних повторов)",
+      "ipa": "[an-la-TIM du-ru-lu-u]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "İç içe geçmiş aşırı uzun tümceleri sadeleştirmek akademik metinlerdeki anlatım duruluğunu belirgin biçimde yükseltir.",
+      "exampleUz": "Bir-biriga chirmashib ketgan o‘ta uzun gaplarni soddalashtirish akademik matnlardagi bayon tiniqligini sezilarli oshiradi.",
+      "exampleRu": "Упрощение чрезмерно громоздких сложных предложений заметно повышает ясность и чистоту изложения в научных текстах.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_35_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet ma’ruza zalida professorlar va magistratura talabalari ko‘p manbali ilmiy matnlar, tinglash qaydlarining qiyosiy jadvali va sintez esse loyihasini tahlil qilmoqda.",
+      "altRu": "В университетской лекционной аудитории преподаватели и магистранты разбирают многоисточниковый синтез текстов, конспекты аудирования и проект итогового эссе C1.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c1_35",
+    "moduleId": "tr_c1_e",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_c1_35_8",
+      "front": "Dil sezgisi",
+      "backUz": "Til sezgisi (ko‘p asl matn va muloqot orqali shakllangan tabiiy so‘z birikmasi intuitsiyasi)",
+      "backRu": "Языковое чутьё, интуиция естественной сочетаемости",
+      "ipa": "[DİL sez-gi-si]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Yüzlerce özgün metinle temas eden öğrencide zamanla hangi eşdizimin doğal durduğunu anında fark eden güçlü bir dil sezgisi gelişir.",
+      "exampleUz": "Yuzlab asl matnlar bilan ishlagan talabada vaqt o‘tishi bilan qaysi so‘z birikmasi tabiiy yangrashini darhol payqovchi kuchli til sezgisi rivojlanadi.",
+      "exampleRu": "У студента, работающего с сотнями аутентичных текстов, со временем формируется тонкое языковое чутьё на естественную сочетаемость.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c1_35_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet ma’ruza zalida professorlar va magistratura talabalari ko‘p manbali ilmiy matnlar, tinglash qaydlarining qiyosiy jadvali va sintez esse loyihasini tahlil qilmoqda.",
+      "altRu": "В университетской лекционной аудитории преподаватели и магистранты разбирают многоисточниковый синтез текстов, конспекты аудирования и проект итогового эссе C1.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
     "lessonId": "lesson_tr_c2_01",
     "moduleId": "tr_c2",
     "cefrLevel": "C2",
