@@ -220,7 +220,7 @@
       ],
       "introduction": "Telefoningizga “hisobingiz bir soatda yopiladi, shu havolaga kiring” degan SMS keldi. Shoshiltirish sizni tekshirmasdan bosishga undaydi; biz xabarni xavfsiz tekshiramiz.",
       "explanation": [
-        "Phishing — firibgar o‘zini bank, maktab, yetkazib beruvchi yoki tanish odamdek ko‘rsatib, parol, pul yoki shaxsiy ma’lumot olishga urinadigan usul. Xabar email, SMS, qo‘ng‘iroq, ijtimoiy tarmoq yoki QR kod orqali kelishi mumkin.",
+        "Phishing: firibgar o‘zini bank, maktab, yetkazib beruvchi yoki tanish odamdek ko‘rsatib, parol, pul yoki shaxsiy ma’lumot olishga urinadigan usul. Xabar email, SMS, qo‘ng‘iroq, ijtimoiy tarmoq yoki QR kod orqali kelishi mumkin.",
         "Belgilar: kutilmagan shoshilinch tahdid, sovrin va’dasi, notanish yuboruvchi, domen imlosidagi farq, parol yoki MFA kodini so‘rash, kutilmagan fayl yoki to‘lov talabi. Bitta belgi o‘zi xatni firibgar deb isbotlamasligi mumkin, lekin tekshirishga sabab bo‘ladi.",
         "Havolani bosmasdan rasmiy manzilni brauzerga o‘zingiz kiriting yoki xizmatning tanish raqami orqali bog‘laning. Xabarni tashkilotning report/junk funksiyasi yoki IT mas’uliga yuboring. Agar ma’lumot kiritib qo‘ygan bo‘lsangiz, qurilmangizda rasmiy saytdan parolni yangilang, MFA ni tekshiring va moliyaviy ma’lumot bo‘lsa bankka darhol xabar bering."
       ],
@@ -633,7 +633,7 @@
       "explanation": [
         "Antivirus zararli dasturlarni topish va bloklashga yordam beradi. Windows 11 dagi Windows Security/Microsoft Defender ko‘plab qurilmalarda ichki himoyani beradi; menyu va boshqaruv tashkilot siyosatiga qarab farq qilishi mumkin. Antivirus barcha firibgarlik yoki xatoni to‘xtatmaydi, shuning uchun ehtiyotkor xatti-harakat ham zarur.",
         "Windows va dastur yangilanishlari xavfsizlik tuzatishlari va barqarorlik yaxshilanishlarini olib kelishi mumkin. Windows Update holatini Settings dan ko‘ring. Yangilash vaqtida quvvat va internet kerak bo‘lishi mumkin; noutbukni quvvatga ulang, ishni saqlang va noma’lum “update” havolasini bosmang.",
-        "Backup — asl fayldan alohida saqlangan nusxa; asl disk buzilsa yoki fayl xato o‘chsa tiklashga yordam beradi. Muhim hujjatni ruxsatli bulutga yoki tashqi diskka nusxalang. Bulut sinxronlash o‘chirishni ham tarqatishi mumkin, shuning uchun versiya tarixi yoki alohida nusxani tekshiring. Zaxira borligini bilish uchun vaqti-vaqti bilan faylni ochib ko‘ring."
+        "Backup: asl fayldan alohida saqlangan nusxa; asl disk buzilsa yoki fayl xato o‘chsa tiklashga yordam beradi. Muhim hujjatni ruxsatli bulutga yoki tashqi diskka nusxalang. Bulut sinxronlash o‘chirishni ham tarqatishi mumkin, shuning uchun versiya tarixi yoki alohida nusxani tekshiring. Zaxira borligini bilish uchun vaqti-vaqti bilan faylni ochib ko‘ring."
       ],
       "terms": [
         {
@@ -837,8 +837,8 @@
       ],
       "introduction": "AI yordamchisi “2026-yilgi stipendiya muddati 31-dekabr” dedi, ammo havola ko‘rsatmadi. Bu javobni asos qilib hujjat topshirish xavfli; avval AI matnini dalil bilan tekshiramiz.",
       "explanation": [
-        "Internet etiketi — xabar va munozarada boshqalarga hurmat bilan muomala qilish. Fikrga javob bering, odamni haqorat qilmang; kinoya yoki katta harflar noto‘g‘ri talqin qilinishi mumkin. Guruhga yozishdan oldin kim o‘qishini va xabar ulashishga ruxsatingiz borligini o‘ylang.",
-        "Raqamli iz — post, rasm, izoh va ulashilgan fayllarning vaqt o‘tib ham qolishi mumkin bo‘lgan izi. “Faqat do‘stlar ko‘radi” sozlamasi ham skrinshot yoki qayta ulashishni to‘liq to‘xtatmaydi. Boshqa odamning rasmi yoki telefonini ruxsatsiz joylamang; keyin o‘chirish ham nusxalarni yo‘q qilmaydi.",
+        "Internet etiketi: xabar va munozarada boshqalarga hurmat bilan muomala qilish. Fikrga javob bering, odamni haqorat qilmang; kinoya yoki katta harflar noto‘g‘ri talqin qilinishi mumkin. Guruhga yozishdan oldin kim o‘qishini va xabar ulashishga ruxsatingiz borligini o‘ylang.",
+        "Raqamli iz: post, rasm, izoh va ulashilgan fayllarning vaqt o‘tib ham qolishi mumkin bo‘lgan izi. “Faqat do‘stlar ko‘radi” sozlamasi ham skrinshot yoki qayta ulashishni to‘liq to‘xtatmaydi. Boshqa odamning rasmi yoki telefonini ruxsatsiz joylamang; keyin o‘chirish ham nusxalarni yo‘q qilmaydi.",
         "Generativ AI foydali qoralama yoki izoh beradi, lekin ba’zan ishonchli ohangda noto‘g‘ri fakt, sana yoki mavjud bo‘lmagan manbani chiqarishi mumkin. Muhim javobni rasmiy birlamchi manbada mustaqil tekshiring, hujjat sanasi va hisob-kitobni solishtiring. AI ga parol, bank rekviziti, pasport yoki boshqa birovning maxfiy ma’lumotini kiritmang. O‘qish topshirig‘ida AI dan foydalanish qoidalariga amal qilib, AI yaratgan ishni o‘zingizniki deb ko‘rsatmang."
       ],
       "terms": [

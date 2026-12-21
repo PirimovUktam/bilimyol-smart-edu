@@ -411,8 +411,8 @@
       ],
       "introduction": "Siz matn terasiz, ekranda ko‘rasiz va uni faylga saqlaysiz. Bu ishni faqat klaviatura yoki faqat dastur bajarmaydi: jismoniy qismlar va dasturlar hamkorlik qiladi.",
       "explanation": [
-        "Hardware — ushlash yoki ko‘rish mumkin bo‘lgan kompyuter qismlari: monitor, klaviatura, protsessor, xotira va kabellar. Qurilmaning qaysi vazifani bajarishini nomidan emas, ishlatib ko‘rish orqali ham bilib olasiz.",
-        "Software — kompyuterga nima qilishni aytadigan dasturiy ko‘rsatmalar. Windows operatsion tizimi qurilma, fayl va ilovalarning ishini muvofiqlashtiradi. Matn muharriri esa hujjat yaratish kabi aniq vazifaga xizmat qiladi.",
+        "Hardware: ushlash yoki ko‘rish mumkin bo‘lgan kompyuter qismlari, masalan monitor, klaviatura, protsessor, xotira va kabellar. Qurilmaning qaysi vazifani bajarishini nomidan emas, ishlatib ko‘rish orqali ham bilib olasiz.",
+        "Software: kompyuterga nima qilishni aytadigan dasturiy ko‘rsatmalar. Windows operatsion tizimi qurilma, fayl va ilovalarning ishini muvofiqlashtiradi. Matn muharriri esa hujjat yaratish kabi aniq vazifaga xizmat qiladi.",
         "Masalan, klaviatura harfni kiritadi, Windows kiritishni faol ilovaga yetkazadi, matn muharriri harfni hujjatda ko‘rsatadi, monitor uni chiqaradi. Dastur ishlashi uchun hardware kerak; hardwaredan foydalanish esa dastur ko‘rsatmalari bilan osonlashadi."
       ],
       "terms": [
@@ -580,7 +580,7 @@
         }
       ],
       "summary": [
-        "Hardware — jismoniy qurilmalar; software — dastur va ko‘rsatmalar.",
+        "Hardware: jismoniy qurilmalar; software: dastur va ko‘rsatmalar.",
         "Windows operatsion tizim sifatida ilovalar va qurilmalarni muvofiqlashtiradi."
       ],
       "commonMistakes": [

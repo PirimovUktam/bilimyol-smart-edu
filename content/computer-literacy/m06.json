@@ -14,7 +14,7 @@
       ],
       "introduction": "Uyda telefon Wi-Fi ga ulangan, lekin sayt ochilmayapti. Bu holatda Wi-Fi belgisi internetning o‘zi ishlayotganini kafolatlamaydi. Ulanishning qaysi qismi uzilganini bosqichma-bosqich ajratamiz.",
       "explanation": [
-        "Internet — dunyodagi ko‘plab tarmoqlarni bog‘lab, qurilmalar o‘rtasida ma’lumot almashishga imkon beradigan aloqa tizimi. Saytni ochganingizda so‘rov qurilmangizdan tarmoq orqali xizmat ko‘rsatuvchi kompyuterga boradi, javob esa qaytadi.",
+        "Internet: dunyodagi ko‘plab tarmoqlarni bog‘lab, qurilmalar o‘rtasida ma’lumot almashishga imkon beradigan aloqa tizimi. Saytni ochganingizda so‘rov qurilmangizdan tarmoq orqali xizmat ko‘rsatuvchi kompyuterga boradi, javob esa qaytadi.",
         "Wi-Fi qurilmangizni yaqin atrofdagi routerga simsiz ulaydi. Router uy ichidagi telefon, noutbuk va boshqa qurilmalar uchun tarmoqni boshqaradi. Modem yoki optik terminal provayder tarmog‘i bilan aloqani ta’minlashi mumkin; ayrim qurilmalarda modem va router bitta qutida bo‘ladi.",
         "Wi-Fi ga ulangan bo‘lish internetga chiqish bor degani emas. Router provayder tarmog‘idan uzilgan, xizmat vaqtincha ishlamayotgan yoki faqat bitta qurilmada muammo bo‘lishi mumkin. Avval boshqa sayt yoki boshqa qurilmani tekshiring, keyin Wi-Fi ni o‘chirib-yoqing; routerdagi simlarni tortmang va sozlamani o‘zgartirishdan oldin tarmoq egasidan so‘rang."
       ],
@@ -219,8 +219,8 @@
       ],
       "introduction": "Onlayn darsga kirish uchun Chrome belgisini bosdingiz. Brauzer saytni ko‘rsatadi; sayt va Google qidiruvi esa brauzerning o‘zi emas. Ularni ajratib olsak, kerakli oynani tez topamiz.",
       "explanation": [
-        "Brauzer — veb-sahifalarni ochib ko‘rsatadigan dastur. Microsoft Edge, Google Chrome va Mozilla Firefox keng tarqalgan brauzerlardir. Windows bilan Edge kelishi Chrome yoki Firefox hamma kompyuterda o‘rnatilgan degani emas.",
-        "Yuqoridagi manzil satriga sayt manzilini yozishingiz yoki qidiruv so‘zini kiritishingiz mumkin. Tab — bitta brauzer oynasidagi alohida sahifa. Tablar ko‘paysa, sarlavha yoki belgi orqali kerakli sahifani tanlang; yangi tabni Ctrl+T bilan ochish mumkin.",
+        "Brauzer: veb-sahifalarni ochib ko‘rsatadigan dastur. Microsoft Edge, Google Chrome va Mozilla Firefox keng tarqalgan brauzerlardir. Windows bilan Edge kelishi Chrome yoki Firefox hamma kompyuterda o‘rnatilgan degani emas.",
+        "Yuqoridagi manzil satriga sayt manzilini yozishingiz yoki qidiruv so‘zini kiritishingiz mumkin. Tab: bitta brauzer oynasidagi alohida sahifa. Tablar ko‘paysa, sarlavha yoki belgi orqali kerakli sahifani tanlang; yangi tabni Ctrl+T bilan ochish mumkin.",
         "Orqaga va oldinga tugmalari hozirgi tabning ko‘rgan sahifalari bo‘ylab yuradi. Yangilash sahifani qayta so‘raydi; u saqlanmagan shaklni yubormasligi mumkin. Umumiy kompyuterda akkauntdan chiqish va brauzerni yopish muhim, chunki tabni yopishning o‘zi har doim akkauntdan chiqarmaydi."
       ],
       "terms": [
@@ -425,7 +425,7 @@
       ],
       "introduction": "Siz bank xizmatiga kirmoqchisiz, qidiruvda o‘xshash nomli bir nechta natija chiqdi. Natija sarlavhasiga qarab bosishdan oldin haqiqiy manzilni tekshirish odatini mashq qilamiz.",
       "explanation": [
-        "URL — veb-sahifaning manzili. Masalan, https://www.example.uz/yangiliklar ichida https aloqa usuli, www.example.uz esa domen, /yangiliklar sahifaning yo‘liga o‘xshaydi. Domenning asosiy nomini diqqat bilan o‘qing; qo‘shimcha harf yoki boshqa domen firibgar nusxani yashirishi mumkin.",
+        "URL: veb-sahifaning manzili. Masalan, https://www.example.uz/yangiliklar ichida https aloqa usuli, www.example.uz esa domen, /yangiliklar sahifaning yo‘liga o‘xshaydi. Domenning asosiy nomini diqqat bilan o‘qing; qo‘shimcha harf yoki boshqa domen firibgar nusxani yashirishi mumkin.",
         "Google kabi qidiruv tizimi siz kiritgan so‘zlarga mos sahifalarni tartiblaydi. Natijaning tepasida “Ad” yoki “Sponsored” deb belgilangan reklama bo‘lishi mumkin. Reklama avtomatik ravishda firibgarlik degani emas, lekin u organik natijadan farq qiladi; rasmiy xizmatni qidirganda manzilni mustaqil tekshiring.",
         "HTTPS brauzer bilan sayt orasidagi aloqani shifrlashga yordam beradi va aloqa o‘zgartirilmaganini tekshiradi. U sayt egasining ishonchli ekanini kafolatlamaydi: firibgar sayt ham HTTPS ishlatishi mumkin. Maxfiy ma’lumot kiritishdan oldin domenni rasmiy hujjat yoki ishonchli manbadan solishtiring."
       ],
@@ -479,10 +479,10 @@
         "kind": "diagram",
         "title": "URL ning qismlari",
         "labels": [
-          "https:// — aloqa protokoli",
-          "example.uz — ro‘yxatdan o‘tgan domen; portal.example.uz — xost",
-          "/darslar/1 — sahifa yo‘li",
-          "Reklama — pulli natija belgisi"
+          "https://: aloqa protokoli",
+          "example.uz: ro‘yxatdan o‘tgan domen; portal.example.uz: xost",
+          "/darslar/1: sahifa yo‘li",
+          "Reklama: pulli natija belgisi"
         ],
         "caption": "Shifrlangan aloqa foydali, ammo siz kiritayotgan domen baribir to‘g‘ri ekanini alohida tekshiring."
       },
@@ -835,7 +835,7 @@
       ],
       "introduction": "O‘qituvchi topshiriqni PDF qilib yubordi; siz uni kompyuterda saqlab, keyin portalga javob yuklashingiz kerak. Bu ikki amal qarama-qarshi yo‘nalishda ketadi va ikkalasida ham faylni tekshirish muhim.",
       "explanation": [
-        "Yuklab olish (download) — internetdagi manbadan faylni o‘z qurilmangizga olish. Yuklash (upload) — qurilmangizdagi faylni sayt yoki bulut xizmatiga yuborish. Yuklab olingan fayl ko‘pincha Downloads papkasida paydo bo‘ladi, ammo brauzer sozlamasi yoki tanlangan joy buni o‘zgartirishi mumkin.",
+        "Yuklab olish (download): internetdagi manbadan faylni o‘z qurilmangizga olish. Yuklash (upload): qurilmangizdagi faylni sayt yoki bulut xizmatiga yuborish. Yuklab olingan fayl ko‘pincha Downloads papkasida paydo bo‘ladi, ammo brauzer sozlamasi yoki tanlangan joy buni o‘zgartirishi mumkin.",
         "Faylni qidiruvdagi tasodifiy havoladan emas, ishlab chiqaruvchi yoki tashkilotning rasmiy saytidan oling. Yuklashdan oldin domen, fayl nomi, turi va nima uchun kerakligini tekshiring. Hujjatlar uchun PDF, DOCX yoki XLSX bo‘lishi mumkin; noma’lum .exe dasturini ochmang, chunki u kompyuterda buyruqlar bajarishi mumkin.",
         "Yuklash oynasida tanlangan fayl nomi va qabul qiluvchi saytni tekshiring. Pasport, tibbiy ma’lumot yoki ish hujjatini ruxsatsiz saytga yuklamang. Fayl yuborilgach, sayt tasdiq xabari yoki fayl nomini ko‘rsatganini ko‘ring; umumiy kompyuterda nusxani qoldirmang."
       ],
@@ -895,7 +895,7 @@
           "Upload: qurilma → xizmat",
           "Qabul qiluvchini tekshirish"
         ],
-        "caption": "Fayl manbasi va qabul qiluvchi — ikkala yo‘nalishda ham xavfsizlik qarorining muhim qismi."
+        "caption": "Fayl manbasi va qabul qiluvchi: ikkala yo‘nalishda ham xavfsizlik qarorining muhim qismi."
       },
       "activity": {
         "kind": "browser",

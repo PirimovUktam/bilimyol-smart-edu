@@ -14,7 +14,7 @@
       ],
       "introduction": "Siz ona tili fanidan insho yozishingiz kerak, ammo kompyuterda Word belgisi ko‘rinmayapti. Hujjat tayyorlashning bir nechta qonuniy yo‘li bor; avval qaysi dastur mavjudligini va saqlash joyini aniqlaymiz.",
       "explanation": [
-        "Word — matnli hujjat yaratish dasturi; Google Docs brauzer orqali ishlaydigan muqobil, LibreOffice Writer esa kompyuterga o‘rnatiladigan bepul, ochiq manbali muqobildir. Word desktop versiyasi odatda tegishli litsenziya yoki Microsoft 365 obunasini talab qiladi. Microsoft Word for the web ayrim asosiy vazifalarni bepul Microsoft account bilan beradi; ayrim imkoniyatlar reja va hisob turiga bog‘liq.",
+        "Word: matnli hujjat yaratish dasturi; Google Docs brauzer orqali ishlaydigan muqobil, LibreOffice Writer esa kompyuterga o‘rnatiladigan bepul, ochiq manbali muqobildir. Word desktop versiyasi odatda tegishli litsenziya yoki Microsoft 365 obunasini talab qiladi. Microsoft Word for the web ayrim asosiy vazifalarni bepul Microsoft account bilan beradi; ayrim imkoniyatlar reja va hisob turiga bog‘liq.",
         "Google Docs shaxsiy Google account bilan ishlatilishi mumkin; maktab yoki ish tashkiloti alohida Google Workspace rejasini boshqarishi mumkin. Foydalanuvchi shartlari, saqlash hajmi va tashkilot siyosati farq qiladi. Dastur “aktivator”ini yoki buzilgan nusxasini yuklamang; o‘qituvchi yoki administrator bergan qonuniy litsenziyadan foydalaning.",
         "Bo‘sh hujjat ochgach, sarlavha va matnni kiriting. Save/Сохранить yoki Ctrl+S bilan faylga nom va joy tanlang, masalan Documents/Maktab/Insho.docx. DOCX ko‘p muharrirlar orasida almashishga yordam beradi, PDF esa ko‘rinishni saqlab tarqatish uchun qulay; format almashganda maketni qayta tekshiring."
       ],
@@ -635,7 +635,7 @@
       ],
       "introduction": "Oilaviy xarajatlar qog‘ozda yozilgani uchun oy oxirida jami topish qiyin. Elektron jadval ma’lumotni kataklarga tartiblaydi va keyin hisoblashga tayyorlaydi.",
       "explanation": [
-        "Elektron jadval qator va ustunlardan iborat. Ustunlar harf bilan (A, B, C), qatorlar raqam bilan (1, 2, 3) belgilanadi. A1 birinchi ustun va birinchi qator kesishgan katakdir. Katak — bitta qiymat yoki formula kiritiladigan joy.",
+        "Elektron jadval qator va ustunlardan iborat. Ustunlar harf bilan (A, B, C), qatorlar raqam bilan (1, 2, 3) belgilanadi. A1 birinchi ustun va birinchi qator kesishgan katakdir. Katak: bitta qiymat yoki formula kiritiladigan joy.",
         "Jadvalni avval sarlavhalardan boshlang: Sana, Kategoriya, Izoh, Summa (so‘m). Har bir qator bitta yozuvni ifodalasin. Masalan, “08.12.2026 | Yo‘l kira | Avtobus | 5 000”. Bir ustunda sanalarni sana, summalarni son sifatida izchil kiriting.",
         "Katakka raqam o‘rniga “besh ming so‘m” kabi matn kiritilsa, summa yig‘indisiga qo‘shilmasligi mumkin. Ko‘rinish uchun katak formatini Currency/Валюта qilib o‘zgartiring, qiymatning o‘zini matnga aylantirmang. Ishni .xlsx yoki xizmatning o‘z formatida saqlang; CSV oddiy qiymatlarni saqlaydi, ammo ba’zi format va bir nechta varaqlarni saqlamasligi mumkin."
       ],
@@ -693,7 +693,7 @@
           "B ustuni: Kategoriya",
           "C ustuni: Izoh",
           "D ustuni: Summa (so‘m)",
-          "D3 — ustun D, qator 3"
+          "D3: ustun D, qator 3"
         ],
         "caption": "Har bir qator bitta xarajat. Birinchi qator sarlavhalari keyin saralash va filtrlashni tushunarli qiladi."
       },
@@ -842,7 +842,7 @@
       "introduction": "Beshta xarajatni kalkulyatorda alohida qo‘shish o‘rniga jadvalning o‘zi jami va o‘rtachani hisoblay oladi. Formula qiymatlarga bog‘langan bo‘lsa, raqam o‘zgarganda natija ham yangilanadi.",
       "explanation": [
         "Formula tenglik belgisi (=) bilan boshlanadi. Masalan, =B2+B3 ikkita katakni qo‘shadi. SUM funksiyasi =SUM(B2:B6) ko‘rinishida B2 dan B6 gacha bo‘lgan kataklar diapazonini yig‘adi. Ikki nuqta diapazon boshlanishi va oxirini bildiradi.",
-        "AVERAGE diapazondagi raqamlarning o‘rtachasini hisoblaydi: =AVERAGE(B2:B6). Bo‘sh katak va matn kiritilgan kataklar odatiy holatda hisobga boshqacha ta’sir qiladi; formula natijasini kutilgan son bilan taqqoslab ko‘ring. Bu oddiy o‘rtacha qiymat, og‘irliklangan o‘rtacha emas.",
+        "AVERAGE diapazondagi raqamlarning o‘rtachasini hisoblaydi: =AVERAGE(B2:B6). AVERAGE bo‘sh va matnli kataklarni hisobga olmaydi, faqat raqamlarning o‘rtachasini oladi; nol kiritilgan katak esa hisobga kiradi. Formula natijasini kutilgan son bilan taqqoslab ko‘ring. Bu oddiy o‘rtacha qiymat, og‘irliklangan o‘rtacha emas.",
         "Funksiya nomi dastur tili va hudud sozlamasiga qarab mahalliy nomda ko‘rinishi mumkin: ingliz Excel da SUM, AVERAGE; rus lokalizatsiyasida ko‘pincha СУММ, СРЗНАЧ. Argument ajratgichi ham sozlamaga qarab vergul yoki nuqta-vergul bo‘lishi mumkin. Xatolik chiqsa, formula tili, qavs, diapazon va katak turi to‘g‘riligini tekshiring."
       ],
       "terms": [
@@ -919,7 +919,7 @@
       ],
       "assignment": {
         "instructions": [
-          "Oylik xarajat jadvaliga 5–8 ta xayoliy summa kiriting.",
+          "Oylik xarajat jadvaliga 5-8 ta xayoliy summa kiriting.",
           "Jami va o‘rtacha qiymatni alohida formulalar bilan hisoblang.",
           "Bitta qiymatni o‘zgartirib, natija avtomatik yangilanganini tekshiring."
         ],
@@ -1257,7 +1257,7 @@
       ],
       "introduction": "Siz Navro‘z an’analari haqida sinfga 3 daqiqalik taqdimot qilasiz. Slaydlar gapirishingizga yordam berishi kerak; ular uzun inshoni ekranga ko‘chirish uchun emas.",
       "explanation": [
-        "Yaxshi taqdimot avval auditoriya va maqsadni aniqlaydi: tinglovchi nimani eslab qolishi kerak? Uch daqiqalik mavzuga kirish, 2–3 asosiy fikr va yakun yetishi mumkin. Har bir slaydda bitta asosiy xabar bo‘lsin; umumiy slayd soni vazifa va nutq vaqtiga bog‘liq.",
+        "Yaxshi taqdimot avval auditoriya va maqsadni aniqlaydi: tinglovchi nimani eslab qolishi kerak? Uch daqiqalik mavzuga kirish, 2-3 asosiy fikr va yakun yetishi mumkin. Har bir slaydda bitta asosiy xabar bo‘lsin; umumiy slayd soni vazifa va nutq vaqtiga bog‘liq.",
         "Matnni qisqa qiling: sarlavha va bir nechta tayanch ibora, qolganini og‘zaki izohlang. Matn bilan fon kontrasti yetarli bo‘lsin, mayda yozuv va bezakli animatsiya diqqatni chalg‘itadi. Rasm yoki diagramma fikrni tushuntirsin, manbasi ko‘rsatilishi kerak.",
         "Slayd-shouni boshidan yoki joriy slayddan boshlash mumkin; prezentatsiya paytida o‘qituvchi boshqaruvi va qurilma sozlamasi farqlanishi mumkin. Taqdimotni .pptx sifatida tahrir uchun saqlang; agar ko‘rish kifoya bo‘lsa, topshiriq ruxsat etsa PDF eksport qiling. Boshqa kompyuterda shrift va video kabi elementlar boshqacha ko‘rinishi mumkin, shuning uchun oldindan ko‘ring."
       ],
@@ -1335,7 +1335,7 @@
       ],
       "assignment": {
         "instructions": [
-          "Navro‘z yoki o‘qish mavzusida 5–7 slaydli taqdimot yarating.",
+          "Navro‘z yoki o‘qish mavzusida 5-7 slaydli taqdimot yarating.",
           "Sarlavha, 3 asosiy fikr, dalil yoki mos rasm va yakun kiriting.",
           "Slayd-shouni sinab, faylni .pptx sifatida saqlang."
         ],

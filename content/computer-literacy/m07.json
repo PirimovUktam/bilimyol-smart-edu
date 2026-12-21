@@ -14,7 +14,7 @@
       ],
       "introduction": "O‘qituvchi topshiriqni email bilan yuborganini aytdi. Siz xatni qayerdan topish va kerakli xabarni qanday tanishni bilishingiz kerak; email manzili noto‘g‘ri bo‘lsa, xabar boshqa kishiga borishi mumkin.",
       "explanation": [
-        "Email — internet orqali yuboriladigan elektron xat. Manzilda odatda foydalanuvchi nomi, @ belgisi va domen bo‘ladi: dilnoza@example.uz. @ belgisidan oldingi qismni va domenni to‘g‘ri yozish muhim; bitta harf xatosi boshqa manzilga olib borishi mumkin.",
+        "Email: internet orqali yuboriladigan elektron xat. Manzilda odatda foydalanuvchi nomi, @ belgisi va domen bo‘ladi: dilnoza@example.uz. @ belgisidan oldingi qismni va domenni to‘g‘ri yozish muhim; bitta harf xatosi boshqa manzilga olib borishi mumkin.",
         "Pochta xizmatida Inbox/Входящие kelgan xatlar, Sent/Отправленные yuborilganlar, Drafts/Черновики tugallanmagan xatlar, Spam/Спам esa xizmat shubhali deb belgilagan xatlar uchun ishlatiladi. Spam filtri xato qilishi mumkin; kutilgan xat ko‘rinmasa, spamni ehtiyotkorlik bilan ko‘ring.",
         "Xatning ko‘rinadigan ismiga qarab yuboruvchini tasdiqlab bo‘lmaydi. Manzilning domenini va nima so‘rayotganini tekshiring. Parol, tasdiqlash kodi yoki pulni shoshiltirib so‘rash xavf belgisi. Kutilmagan xatni ichidagi telefon yoki havola orqali tekshirmang; tanish rasmiy kanalni o‘zingiz oching."
       ],
@@ -220,8 +220,8 @@
       ],
       "introduction": "O‘qituvchiga topshiriqni kechikish sababini tushuntirib, muddat so‘ramoqchisiz. Qisqa va hurmatli xat oluvchiga vaziyatni tez tushunishga yordam beradi.",
       "explanation": [
-        "Yaxshi email mavzusi xat nima haqida ekanini qisqa aytadi: “Matematika topshirig‘i — 8-B, Dilnoza”. Matnda salomlashuv, maqsad, kerakli tafsilot va muloyim yakun bo‘ladi. Bitta xatda bitta asosiy vazifa bo‘lsin.",
-        "To — asosiy qabul qiluvchi, Cc — boshqalarga ochiq nusxa, Bcc — boshqa qabul qiluvchilar manzilini o‘zaro ko‘rsatmasdan nusxa yuborish uchun. Bcc ni maxfiylik ehtiyoji bo‘lsa va tashkilot qoidasi ruxsat etsa ishlating; bu yashirin nazorat uchun emas.",
+        "Yaxshi email mavzusi xat nima haqida ekanini qisqa aytadi: “Matematika topshirig‘i: 8-B, Dilnoza”. Matnda salomlashuv, maqsad, kerakli tafsilot va muloyim yakun bo‘ladi. Bitta xatda bitta asosiy vazifa bo‘lsin.",
+        "To: asosiy qabul qiluvchi, Cc: boshqalarga ochiq nusxa, Bcc: boshqa qabul qiluvchilar manzilini o‘zaro ko‘rsatmasdan nusxa yuborish uchun. Bcc ni maxfiylik ehtiyoji bo‘lsa va tashkilot qoidasi ruxsat etsa ishlating; bu yashirin nazorat uchun emas.",
         "Yuborish tugmasi xatni darhol jo‘natishi mumkin. Avval oluvchi manzilini, ayniqsa avtomatik to‘ldirish tanlovini, mavzuni, ohangni, imlo va ilovani tekshiring. Xato yuborsangiz, xizmatda qisqa “undo send” muddati bo‘lishi mumkin, lekin bunga tayanmang."
       ],
       "terms": [
@@ -313,7 +313,7 @@
           "id": "q_lesson_computer_07_02_01",
           "prompt": "O‘qituvchiga topshiriq bo‘yicha xat yuborasiz. Qaysi mavzu eng foydali?",
           "options": [
-            "Tarix loyihasi — muddat bo‘yicha savol",
+            "Tarix loyihasi: muddat bo‘yicha savol",
             "Salom",
             "Tez oching!!!",
             "Bo‘sh qoldirish"
@@ -631,7 +631,7 @@
       ],
       "introduction": "Guruh loyihasiga uch kishi turli joydan hissa qo‘shishi kerak. Faylni emailda qayta-qayta yuborish o‘rniga bir nusxada hamkorlik qilish mumkin, ammo ruxsat darajasi ehtiyotkor tanlanadi.",
       "explanation": [
-        "Bulut xotira — fayllar internet xizmatida saqlanadigan joy. Google Drive kabi xizmat faylga turli qurilmadan kirishga va hamkorlikka yordam beradi. Internet bo‘lmasa, xizmatdagi onlayn nusxaga kira olmasligingiz mumkin; ayrim xizmatlar offline rejimni alohida yoqishni talab qiladi.",
+        "Bulut xotira: fayllar internet xizmatida saqlanadigan joy. Google Drive kabi xizmat faylga turli qurilmadan kirishga va hamkorlikka yordam beradi. Internet bo‘lmasa, xizmatdagi onlayn nusxaga kira olmasligingiz mumkin; ayrim xizmatlar offline rejimni alohida yoqishni talab qiladi.",
         "Ulashish ruxsatlari odatda Viewer ko‘rish, Commenter izoh qoldirish, Editor tahrirlash imkonini beradi. Eng kam kerakli huquqni bering: hujjatni faqat ko‘rishi kerak odamga Editor bermang. Link access sozlamasi barcha internet foydalanuvchilariga ochilishi mumkin, shuning uchun “restricted” yoki aniq odamlarni tanlang.",
         "Bir nechta odam bir hujjatda ishlaganda izoh va versiyalar foydali. Fayl egasi ruxsatni keyin tekshirishi, o‘zgartirishi yoki olib tashlashi mumkin. Bulutga saqlashning o‘zi to‘liq zaxira kafolati emas; muhim fayl uchun xizmat siyosati va tashkilot zaxira qoidalariga amal qiling."
       ],

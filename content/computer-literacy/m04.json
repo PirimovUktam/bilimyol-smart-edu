@@ -15,8 +15,8 @@
       ],
       "introduction": "Siz o‘tgan haftadagi topshiriqni topmoqchisiz, lekin Downloads ichida ko‘p fayl bor. Fayl va papka farqini tushunish hujjatni yo‘qotib qo‘ymaslikka yordam beradi.",
       "explanation": [
-        "Fayl — nomi bor saqlangan ma’lumot. Hujjat, rasm, musiqa va jadval fayl bo‘lishi mumkin. Faylni nomi va belgisi bilan taniysiz; uning turi ko‘pincha nom oxiridagi kengaytmada ko‘rsatiladi.",
-        "Papka — fayllarni va boshqa papkalarni tartib bilan saqlaydigan joy. Uni javon bo‘limiga o‘xshatish mumkin. Papka ichida yana papka yaratish mumkin, ammo nomlarni sodda va mazmunli tanlash topishni osonlashtiradi.",
+        "Fayl: nomi bor saqlangan ma’lumot. Hujjat, rasm, musiqa va jadval fayl bo‘lishi mumkin. Faylni nomi va belgisi bilan taniysiz; uning turi ko‘pincha nom oxiridagi kengaytmada ko‘rsatiladi.",
+        "Papka: fayllarni va boshqa papkalarni tartib bilan saqlaydigan joy. Uni javon bo‘limiga o‘xshatish mumkin. Papka ichida yana papka yaratish mumkin, ammo nomlarni sodda va mazmunli tanlash topishni osonlashtiradi.",
         "Fayl joylashuvi uning qaysi disk va papkada ekanini bildiradi, masalan Documents\\Maktab\\Tarix. Xuddi bir xil nomli fayllar boshqa papkalarda bo‘lishi mumkin. Faylni boshqa joyga saqlash uning ichidagi matnni emas, joylashuvini o‘zgartiradi."
       ],
       "terms": [
@@ -156,7 +156,7 @@
             "Ikki fayl albatta bitta hujjat",
             "Papka fayl nomini avtomatik o‘chiradi",
             "Fayl nomlari turli papkalarda takrorlanishi mumkin",
-            "Windows har doim bir xil adni butun kompyuterda taqiqlaydi"
+            "Windows butun kompyuterda bir xil nomni taqiqlaydi"
           ],
           "correctIndex": 2,
           "explanations": [
@@ -415,7 +415,7 @@
       ],
       "introduction": "Siz yangi loyiha boshladingiz, lekin nomlanmagan faylni keyin topish qiyin bo‘ladi. Tushunarli nom va to‘g‘ri papka ishni tartibga soladi.",
       "explanation": [
-        "File Explorerda manzilni tanlang. Windows 11da New > Folder (Создать > Папку), Windows 10da Home > New folder (Главная > Создать папку) yoki bo‘sh joyda right-click > New > Folder (правый щелчок > Создать > Папку) orqali papka yaratiladi. Ctrl+Shift+N ham yangi papka yaratadi. Oynadagi tugmalar versiya va ko‘rinishga qarab farq qilishi mumkin.",
+        "File Explorerda manzilni tanlang. Papka yaratish uchun Windows 11da New > Folder (Создать > Папку), Windows 10da Home > New folder (Главная > Создать папку) ni bosing. Yana bir yo‘l: bo‘sh joyda right-click > New > Folder (правый щелчок > Создать > Папку). Ctrl+Shift+N ham yangi papka yaratadi. Oynadagi tugmalar versiya va ko‘rinishga qarab farq qilishi mumkin.",
         "Fayl yoki papkani tanlab F2 bosing, yangi nom kiriting va Enter bosing. Nomga fan yoki mavzu va sana kabi foydali ma’lumotni qo‘shing. Kengaytmani ko‘rinib turgan bo‘lsa, .docx kabi oxirgi qismni tasodifan o‘zgartirmang.",
         "Nusxa olish uchun Ctrl+C, yangi joyda Ctrl+V bosing; asl fayl qoladi. Ko‘chirish uchun Ctrl+X, keyin Ctrl+V; asl fayl yangi joyga o‘tadi. Fayl bir xil papkada turgan bo‘lsa, nom ziddiyatida Replace yoki Keep both kabi tanlovni o‘qib chiqing."
       ],
@@ -616,7 +616,7 @@
       ],
       "introduction": "Siz tasodifan kerakli loyiha faylini o‘chirdingiz. Recycle Bin qachon yordam berishini va qachon unga tayanib bo‘lmasligini bilish muhim.",
       "explanation": [
-        "Oddiy Delete orqali o‘chirilgan ko‘p mahalliy fayllar Recycle Bin (Windows 11) yoki Recycle Bin (Windows 10) ichiga o‘tadi. Faylni o‘chirishdan oldin nomini va qaysi papkadaligini tekshiring. Fayl katta, tashqi yoki tarmoq joyida bo‘lsa, xatti-harakat boshqacha bo‘lishi mumkin.",
+        "Oddiy Delete orqali o‘chirilgan ko‘p mahalliy fayllar Recycle Bin (Savat) ichiga o‘tadi. Faylni o‘chirishdan oldin nomini va qaysi papkadaligini tekshiring. Fayl katta, tashqi yoki tarmoq joyida bo‘lsa, xatti-harakat boshqacha bo‘lishi mumkin.",
         "Tiklash uchun Recycle Binni ochib, kerakli faylni tanlang va Restore buyrug‘ini bosing. Fayl odatda oldingi joyiga qaytadi; agar oldingi joy o‘chirilgan yoki mavjud bo‘lmasa, qaytarish muvaffaqiyatsiz bo‘lishi mumkin. Tiklangach File Explorerda joyini tekshiring.",
         "Recycle Bin bo‘shatilgach faylni oddiy Restore orqali qaytarib bo‘lmaydi. Shift+Delete kabi doimiy o‘chirish usullaridan boshlovchi ehtiyot bo‘lsin. Muhim ish uchun Recycle Bin yagona zaxira emas; alohida nusxa kerak bo‘lishi mumkin."
       ],
@@ -818,7 +818,7 @@
       "introduction": "Ustoz bir nechta suratni bitta arxivda yuborishni so‘radi, muhim fayllarni esa fleshkaga saqlamoqchisiz. Fayl turi va nusxaning holatini tekshirish ma’lumotni yo‘qotmaslikka yordam beradi.",
       "explanation": [
         "Kengaytma fayl nomining oxiridagi tur belgisi: .docx hujjat, .xlsx jadval, .pdf hujjat almashish nusxasi, .jpg yoki .png rasm, .zip esa arxiv bo‘lishi mumkin. Windows 11 File Explorerda View > Show > File name extensions, Windows 10da View tab > File name extensions orqali ko‘rsatish mumkin.",
-        "ZIP bir nechta fayl yoki papkani bitta arxivga jamlaydi va ko‘pincha hajmni kichraytiradi. U parol bilan himoyalangan bo‘ladi degani emas. Windows 11 versiyasiga qarab right-click > Compress to ZIP file yoki Show more options > Send to > Compressed (zipped) folder; Windows 10da odatda Send to > Compressed (zipped) folderni tanlang. Ochishda Extract all yoki Extract buyrug‘idan foydalaning.",
+        "ZIP bir nechta fayl yoki papkani bitta arxivga jamlaydi va ko‘pincha hajmni kichraytiradi. U parol bilan himoyalangan bo‘ladi degani emas. Arxivlash uchun faylni right-click qiling. Windows 11 versiyasiga qarab Compress to ZIP file yoki Show more options > Send to > Compressed (zipped) folder ni tanlang; Windows 10da odatda Send to > Compressed (zipped) folder bor. Ochishda Extract all yoki Extract buyrug‘idan foydalaning.",
         "USB fleshka tashqi saqlash joyi, zaxira esa alohida nusxa. Ko‘chirish tugaganini, fayl ochilishini va kerakli hamma narsa nusxalanganini tekshiring. Windows taskbaridagi Safely Remove Hardware and Eject Media yoki qurilmaga mos Eject amali bilan chiqarish xavfsizroq. Cloud sync o‘zgarishni boshqa joyga ham tarqatishi mumkin, shuning uchun sync har doim mustaqil backup degani emas."
       ],
       "terms": [
