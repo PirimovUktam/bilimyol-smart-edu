@@ -16,7 +16,11 @@ interface LoginViewProps {
 
 export function LoginView({ onNavigateRegister, onNavigateForgotPassword }: LoginViewProps) {
   const { t } = useTranslation();
-  const { signIn, setDemoUser } = useAuth();
+  const auth = useAuth() as ReturnType<typeof useAuth> & {
+    suspendedMessage?: string | null;
+    clearSuspendedMessage?: () => void;
+  };
+  const { signIn, setDemoUser, suspendedMessage, clearSuspendedMessage } = auth;
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -25,6 +29,7 @@ export function LoginView({ onNavigateRegister, onNavigateForgotPassword }: Logi
   const submit = async (event: FormEvent) => {
     event.preventDefault();
     setError(null);
+    clearSuspendedMessage?.();
     setIsSubmitting(true);
     try {
       const result = await signIn(email.trim(), password);
@@ -36,11 +41,17 @@ export function LoginView({ onNavigateRegister, onNavigateForgotPassword }: Logi
     }
   };
 
+  const alertMessage = suspendedMessage
+    ? suspendedMessage
+    : error
+    ? displayError(error, t)
+    : null;
+
   return (
     <AuthLayout title={t('auth.welcome')} subtitle={t('auth.loginDescription')}>
       <form onSubmit={submit} className="space-y-4">
-        {error && <p role="alert" className="flex items-start gap-2 rounded-xl border border-coral/20 bg-rose-50 p-3 text-sm text-coral">
-          <AlertCircle aria-hidden="true" className="mt-0.5 size-4 shrink-0" />{displayError(error, t)}
+        {alertMessage && <p role="alert" data-testid={suspendedMessage ? 'suspended-account-alert' : 'login-error-alert'} className="flex items-start gap-2 rounded-xl border border-coral/20 bg-rose-50 p-3 text-sm text-coral">
+          <AlertCircle aria-hidden="true" className="mt-0.5 size-4 shrink-0" />{alertMessage}
         </p>}
         {!isSupabaseConfigured && (
           <p className="rounded-xl bg-sand p-3 text-sm text-slatefine">{t('auth.unavailable')}</p>
@@ -48,7 +59,10 @@ export function LoginView({ onNavigateRegister, onNavigateForgotPassword }: Logi
         <div>
           <label htmlFor="login-email" className="mb-1.5 block text-sm font-bold">{t('auth.email')}</label>
           <input id="login-email" className="form-input px-3.5" type="email" required autoComplete="email"
-            placeholder={t('auth.emailPlaceholder')} value={email} onChange={(event) => setEmail(event.target.value)} />
+            placeholder={t('auth.emailPlaceholder')} value={email} onChange={(event) => {
+              setEmail(event.target.value);
+              clearSuspendedMessage?.();
+            }} />
         </div>
         <div>
           <div className="mb-1.5 flex flex-wrap items-center justify-between gap-2">
@@ -57,7 +71,10 @@ export function LoginView({ onNavigateRegister, onNavigateForgotPassword }: Logi
               onClick={onNavigateForgotPassword}>{t('auth.forgot')}</button>
           </div>
           <PasswordInput id="login-password" required autoComplete="current-password" placeholder={t('auth.passwordPlaceholder')}
-            value={password} onChange={(event) => setPassword(event.target.value)} />
+            value={password} onChange={(event) => {
+              setPassword(event.target.value);
+              clearSuspendedMessage?.();
+            }} />
         </div>
         <Button type="submit" size="lg" className="w-full" isLoading={isSubmitting}
           rightIcon={<ArrowRight aria-hidden="true" className="size-4" />}>{t('auth.login')}</Button>

@@ -39,6 +39,7 @@ import { foundationLessons, hasStartedCourse, pendingFoundationLesson } from '@/
 import { AdaptiveCycleEngine } from '@/domain/personalization/AdaptiveCycleEngine';
 import { RecommendationEngine } from '@/domain/personalization/RecommendationEngine';
 import { AdaptiveCyclePanel } from '@/features/adaptive/AdaptiveCyclePanel';
+import { StudentGroupAssignments } from '@/features/assignments/StudentGroupAssignments';
 import { FlashcardDeck } from '@/features/lesson/FlashcardDeck';
 import { StudyPlanPreview } from '@/features/onboarding/StudyPlanPreview';
 import { useStudyPlan } from '@/features/onboarding/useStudyPlan';
@@ -882,6 +883,14 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
               {t('path.masteryPolicy', { items: policy.mastery.requiredItems, score: policy.requiredScore })}
             </p>
           )}
+
+          <StudentGroupAssignments
+            courseId={courseId}
+            completedLessonIds={profile?.completedLessonIds ?? []}
+            onOpenAssignment={(assignment) => {
+              if (assignment.lessonId) onStartLesson(assignment.lessonId);
+            }}
+          />
 
           {adaptiveCycle && adaptiveRec && (
             <AdaptiveCyclePanel

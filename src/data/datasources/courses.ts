@@ -5,6 +5,7 @@ import { ENGLISH_ALL_LESSONS_ORDER } from './english';
 import { COMPUTER_LITERACY_COURSE, COMPUTER_LITERACY_SKILLS } from './computerLiteracyCatalog';
 import { PHYSICS_COURSE } from './physicsCatalog';
 import { TURKISH_COURSE } from './turkishCatalog';
+import { MATH_ALL_LESSON_IDS, MATH_ALL_SKILL_IDS } from './mathCatalog';
 
 export const SEED_COURSES: Course[] = [
   {
@@ -15,8 +16,8 @@ export const SEED_COURSES: Course[] = [
     iconName: 'Calculator',
     primaryColor: '#2563EB',
     secondaryColor: '#3B82F6',
-    skills: ['skill_math_algebra', 'skill_math_equations', 'skill_math_functions', 'skill_math_graphs'],
-    lessons: ['lesson_math_algebra_01', 'lesson_math_equations_01', 'lesson_math_functions_01', 'lesson_math_functions_02', 'lesson_math_functions_03', 'lesson_math_starter', 'lesson_math_foundation_02'],
+    skills: MATH_ALL_SKILL_IDS,
+    lessons: MATH_ALL_LESSON_IDS,
     starterLessonId: 'lesson_math_starter',
     foundationLessonIds: ['lesson_math_starter', 'lesson_math_foundation_02'],
     totalStudentsEstimate: 1420,

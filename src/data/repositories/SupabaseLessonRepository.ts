@@ -102,6 +102,9 @@ const sanitizeQuestion = (raw: any, courseId: string, skillId: string): Question
     audioSimText: raw.audioSimText || raw.audio_sim_text || undefined,
     audioSimSpeaker: raw.audioSimSpeaker || raw.audio_sim_speaker || undefined,
     options: Array.isArray(raw.options) ? raw.options.map((text: string) => updatedCourseText(text, courseId)) : [],
+    ...(Array.isArray(raw.optionsRu || raw.options_ru)
+      ? { optionsRu: (raw.optionsRu || raw.options_ru).filter((item: unknown): item is string => typeof item === 'string') }
+      : {}),
     ...(typeof (raw.blankTemplate || raw.blank_template) === 'string'
       ? { blankTemplate: raw.blankTemplate || raw.blank_template }
       : {}),
@@ -338,6 +341,11 @@ export function mapLearnerLesson(row: any): Lesson {
     ...(alternateExercise ? { alternateExercise } : {}),
     isAiGenerated: Boolean(row.generation_model && row.generation_model !== 'deterministic-fallback'),
     isDeterministicFallback: row.generation_model === 'deterministic-fallback',
+    ...((() => {
+      const src = row.translation_source ?? row.translationSource ?? row.metadata?.translationSource;
+      return src === 'ai' || src === 'human' ? { translationSource: src as 'human' | 'ai' } : {};
+    })()),
+    ...(row.metadata && typeof row.metadata === 'object' ? { metadata: row.metadata } : {}),
   };
 }
 

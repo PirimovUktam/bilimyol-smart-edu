@@ -26,6 +26,7 @@ const subjects: Record<Course['subject'], { icon: LucideIcon; tone: string; cate
   english: { icon: Languages, tone: 'bg-sand text-brand-dark', get category() { return t('courses.foreign'); } },
   it: { icon: Monitor, tone: 'bg-sand text-brand-dark', get category() { return t('shell.computerLiteracy'); } },
   logic: { icon: Brain, tone: 'bg-sand text-brand-dark', get category() { return t('shell.thinking'); } },
+  physics: { icon: Atom, tone: 'bg-sand text-brand-dark', get category() { return t('courses.science'); } },
   other: { icon: BookOpen, tone: 'bg-sand text-brand-dark', get category() { return t('courses.general'); } },
 };
 

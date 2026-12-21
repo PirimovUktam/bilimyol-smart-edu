@@ -226,7 +226,7 @@ export function Navbar({ currentView, onNavigate }: NavbarProps) {
         <div
           role="dialog"
           aria-label={t('dashboard.premiumNotice')}
-          className="fade-up fixed right-4 bottom-20 z-50 max-w-sm rounded-2xl border border-hairline bg-paper p-4 text-ink shadow-[0_20px_50px_rgba(4,6,22,0.85)] backdrop-blur-xl lg:top-6 lg:right-6 lg:bottom-auto"
+          className="fade-up fixed right-4 bottom-20 z-50 max-w-sm rounded-2xl border border-hairline bg-paper p-4 text-ink shadow-[0_20px_50px_rgba(4,6,22,0.85)] backdrop-blur-xl lg:bottom-6 lg:right-6 lg:top-auto"
         >
           <div className="flex items-start gap-3">
             <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-gradient-to-br from-amber-400/25 to-purple-500/25 text-amber-300 ring-1 ring-amber-400/35">

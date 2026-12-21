@@ -51,6 +51,32 @@ for (const [courseId, qList] of Object.entries(PLACEMENT_QUESTIONS)) {
   }
 }
 
+const validateAndNormalizeChoiceQuestion = <T extends Partial<Question>>(
+  question: T,
+  label: string,
+): T & { correctIndex: number } => {
+  const options = Array.isArray(question.options) ? question.options : [];
+  const qType = question.questionType ?? 'multiple_choice';
+  const isChoice =
+    qType === 'multiple_choice' ||
+    qType === 'error_correction' ||
+    qType === 'conversation_completion';
+  if (!isChoice) {
+    return {
+      ...question,
+      correctIndex: typeof question.correctIndex === 'number' ? question.correctIndex : 0,
+    };
+  }
+  if (options.length < 2) {
+    throw new Error(`${label}: kamida 2 ta javob varianti kerak.`);
+  }
+  const idx = question.correctIndex === undefined ? 0 : question.correctIndex;
+  if (!Number.isInteger(idx) || idx < 0 || idx >= options.length) {
+    throw new Error(`${label}: töğri javob indeksi (0..${options.length - 1}) oraligida bölişi şart.`);
+  }
+  return { ...question, correctIndex: idx };
+};
+
 export class AdminContentService {
   // =========================================================================
   // 1. COURSES MANAGEMENT (FANLAR)
@@ -252,31 +278,67 @@ export class AdminContentService {
 
   async saveLesson(lesson: Partial<AdminLessonRecord>): Promise<AdminLessonRecord> {
     const id = lesson.id || `lesson_${Date.now()}`;
+    const courseId = lesson.courseId || 'course_math_01';
+    const skillId = lesson.skillId || 'skill_math_functions';
+    const rawSteps = lesson.steps ?? [
+      {
+        id: `step_${Date.now()}_1`,
+        stepNumber: 1,
+        type: 'concept' as const,
+        title: 'Asosiy tuşunça',
+        content: 'Darsning nazariy qismi...',
+      },
+    ];
+    const normalizedSteps = rawSteps.map((step, index) => ({
+      ...step,
+      id: step.id || `step_${id}_${index + 1}`,
+      stepNumber: index + 1,
+      ...(step.interactiveQuestion
+        ? {
+            interactiveQuestion: validateAndNormalizeChoiceQuestion(
+              {
+                ...step.interactiveQuestion,
+                courseId: step.interactiveQuestion.courseId || courseId,
+                skillId: step.interactiveQuestion.skillId || skillId,
+              },
+              `${index + 1}-qadam savoli`,
+            ) as Question,
+          }
+        : {}),
+    }));
+    const rawReinforcement =
+      lesson.reinforcementExercise !== undefined
+        ? lesson.reinforcementExercise
+        : {
+            id: `q_reinf_${id}`,
+            courseId,
+            skillId,
+            text: 'Mavzuni töliq özlaştirdingizmi?',
+            options: ['Ha, töliq', 'Qisman', 'Yana takrorlaş kerak', 'Boşqatdan'],
+            correctIndex: 0,
+            difficulty: 'medium' as const,
+            explanation: 'Mustahkamlaş savoli',
+          };
+    const normalizedReinforcement = rawReinforcement
+      ? (validateAndNormalizeChoiceQuestion(
+          {
+            ...rawReinforcement,
+            courseId: rawReinforcement.courseId || courseId,
+            skillId: rawReinforcement.skillId || skillId,
+          },
+          'Mustahkamlaş savoli',
+        ) as Question)
+      : null;
+
     const newLesson: AdminLessonRecord = {
       id,
-      courseId: lesson.courseId || 'course_math_01',
-      skillId: lesson.skillId || 'skill_math_functions',
+      courseId,
+      skillId,
       title: lesson.title || 'Yangi Dars',
       estimatedMinutes: lesson.estimatedMinutes || 15,
       summary: lesson.summary || '',
-      steps: lesson.steps ?? [
-        {
-          id: `step_${Date.now()}_1`,
-          stepNumber: 1,
-          type: 'concept',
-          title: 'Asosiy tuşunça',
-          content: 'Darsning nazariy qismi...',
-        },
-      ],
-      reinforcementExercise: lesson.reinforcementExercise !== undefined ? lesson.reinforcementExercise : {
-        id: `q_reinf_${id}`,
-        courseId: lesson.courseId || 'course_math_01',
-        skillId: lesson.skillId || 'skill_math_functions',
-        text: 'Mavzuni töliq özlaştirdingizmi?',
-        options: ['Ha, töliq', 'Qisman', 'Yana takrorlaş kerak', 'Boşqatdan'],
-        difficulty: 'medium',
-        explanation: 'Mustahkamlaş savoli',
-      },
+      steps: normalizedSteps,
+      reinforcementExercise: normalizedReinforcement,
       isPublished: lesson.isPublished ?? true,
       isArchived: lesson.isArchived ?? false,
       updatedAt: new Date().toISOString(),
@@ -375,13 +437,24 @@ export class AdminContentService {
 
   async saveQuestion(question: Partial<AdminQuestionRecord>): Promise<AdminQuestionRecord> {
     const id = question.id || `q_${Date.now()}`;
+    const options = question.options && question.options.length >= 2
+      ? question.options
+      : ['Variant 1', 'Variant 2', 'Variant 3', 'Variant 4'];
+    const validated = validateAndNormalizeChoiceQuestion(
+      {
+        ...question,
+        options,
+        correctIndex: question.correctIndex === undefined ? 0 : question.correctIndex,
+      },
+      'Savol',
+    );
     const newQuestion: AdminQuestionRecord = {
       id,
       courseId: question.courseId || 'course_math_01',
       skillId: question.skillId || 'skill_math_algebra',
       text: question.text || 'Savol matni',
-      options: question.options && question.options.length === 4 ? question.options : ['Variant 1', 'Variant 2', 'Variant 3', 'Variant 4'],
-      correctIndex: typeof question.correctIndex === 'number' ? question.correctIndex : 0,
+      options,
+      correctIndex: validated.correctIndex,
       difficulty: question.difficulty || 'medium',
       explanation: question.explanation || 'Pedagogik tuşuntiriş va töğri yeçim.',
       formulaLatex: question.formulaLatex || undefined,

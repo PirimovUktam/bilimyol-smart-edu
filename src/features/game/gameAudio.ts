@@ -93,6 +93,13 @@ export function stopRunnerSounds(): void {
   lastMoveAt = -Infinity;
 }
 
+export function suspendRunnerAudio(): void {
+  stopRunnerSounds();
+  if (audioContext && audioContext.state === "running") {
+    void audioContext.suspend().catch(() => {});
+  }
+}
+
 export function setRunnerSoundEnabled(value: boolean): void {
   loaded = true;
   enabled = value;

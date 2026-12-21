@@ -104,6 +104,13 @@ function deterministicPermute<T>(items: T[], seedKey: string): T[] {
   return copy;
 }
 
+function formatLearnerStepTitle(rawTitle: string): string {
+  const cleaned = rawTitle
+    .replace(/^\s*(?:\d+\.\s*)?(?:SEE|LISTEN|UNDERSTAND|SPEAK|READ|WRITE|PRACTICE|REMEMBER|MASTER)\s*[·•:\-–—]\s*/i, '')
+    .trim();
+  return cleaned || rawTitle;
+}
+
 interface InteractiveLessonViewProps {
   lessonId: string;
   onFinish: () => void;
@@ -318,15 +325,26 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
   const localizedLessonTitle = (language === 'ru' && currentLesson.titleRu) ? currentLesson.titleRu : currentLesson.title;
   const localizedLessonSummary = (language === 'ru' && currentLesson.summaryRu) ? currentLesson.summaryRu : currentLesson.summary;
   // Preserve T3-03 exact step-2 heading match on lesson_eng_listening_01
-  const localizedStepTitle = currentStep.id === 'eng_list_step_2'
+  const rawStepTitle = currentStep.id === 'eng_list_step_2'
     ? currentStep.title
     : (language === 'ru' && currentStep.titleRu) ? currentStep.titleRu : currentStep.title;
+  const localizedStepTitle = currentStep.id === 'eng_list_step_2'
+    ? rawStepTitle
+    : formatLearnerStepTitle(rawStepTitle);
   const localizedStepSubtitle = (language === 'ru' && currentStep.subtitleRu) ? currentStep.subtitleRu : currentStep.subtitle;
   const localizedStepContent = (language === 'ru' && currentStep.contentRu) ? currentStep.contentRu : currentStep.content;
   const localizedHighlights = (language === 'ru' && currentStep.highlightNotesRu) ? currentStep.highlightNotesRu : currentStep.highlightNotes;
   const localizedQuestionText = interactiveQ
     ? ((language === 'ru' && interactiveQ.textRu) ? interactiveQ.textRu : interactiveQ.text)
     : '';
+  const localizedOptions = interactiveQ
+    ? (language === 'ru' && Array.isArray((interactiveQ as { optionsRu?: string[] }).optionsRu) &&
+        (interactiveQ as { optionsRu?: string[] }).optionsRu!.length === interactiveQ.options.length
+        ? (interactiveQ as { optionsRu?: string[] }).optionsRu!
+        : interactiveQ.options)
+    : [];
+  const lessonTranslationSource = currentLesson.translationSource ?? currentLesson.metadata?.translationSource;
+  const showRuAiTranslationBadge = language === 'ru' && lessonTranslationSource === 'ai';
 
   // Answer reveal: after submission we always show which option was correct and
   // (on a mistake) which option the learner picked, so feedback is never blind.
@@ -368,12 +386,12 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     setSelectedMatchLeft(pairId);
   };
 
-  const handleSelectMatchRight = (rightPairId: string) => {
+  const handleSelectMatchRight = (rightValue: string) => {
     if (isEvaluatingAnswer || hasSubmittedCurrent) return;
     setLocalInputError(null);
     if (!selectedMatchLeft) {
       // Allow clicking an already-matched right item to clear it
-      const owner = Object.entries(matchedPairs).find(([, r]) => r === rightPairId)?.[0];
+      const owner = Object.entries(matchedPairs).find(([, r]) => r === rightValue)?.[0];
       if (owner) {
         const next = { ...matchedPairs };
         delete next[owner];
@@ -384,9 +402,9 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
     const next = { ...matchedPairs };
     // Remove previous assignment of this right item to keep 1:1 pairing
     for (const [k, v] of Object.entries(next)) {
-      if (v === rightPairId) delete next[k];
+      if (v === rightValue) delete next[k];
     }
-    next[selectedMatchLeft] = rightPairId;
+    next[selectedMatchLeft] = rightValue;
     setMatchedPairs(next);
     setSelectedMatchLeft(null);
   };
@@ -558,7 +576,16 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
 
       <PageHeader title={localizedLessonTitle} eyebrow={activeCourse.title}
         description={localizedLessonSummary === localizedStepContent ? undefined : localizedLessonSummary}
-        action={<div className="flex flex-wrap gap-2">
+        action={<div className="flex flex-wrap items-center gap-2">
+          {showRuAiTranslationBadge && (
+            <span
+              data-testid="ai-translation-badge"
+              className="inline-flex items-center gap-1.5 rounded-full border border-indigo-500/30 bg-indigo-500/10 px-3 py-1 text-xs font-bold text-indigo-700 dark:text-indigo-300"
+            >
+              <Sparkles aria-hidden="true" className="size-3.5" />
+              AI-перевод
+            </span>
+          )}
           {supportsComputerLessonNavigation && previousLessonId && onStartLesson && <Button variant="outline" size="sm" onClick={() => onStartLesson(previousLessonId)}
             leftIcon={<ArrowLeft aria-hidden="true" className="size-4" />} className="min-h-11">Oldingi dars</Button>}
           {canOpenNextComputerLesson && nextLessonId && onStartLesson && <Button variant="primary" size="sm" onClick={() => onStartLesson(nextLessonId)}
@@ -583,7 +610,9 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
       {currentLesson.physicsContent && currentStepIndex === 0 && currentLesson.physicsContent.objectives.length > 0 && (
         <section className="space-y-3 rounded-2xl border border-hairline bg-paper p-4 sm:p-5" aria-labelledby="physics-lesson-objectives">
           <div className="space-y-1">
-            <span className="highlight">PHENOMENON → EXPERIMENT → MASTER · {currentLesson.physicsContent.moduleTitle}</span>
+            <span className="highlight">
+              {language === 'ru' ? 'Явление → Эксперимент → Мастерство' : 'Hodisa → Tajriba → Özlaştiriş'} · {currentLesson.physicsContent.moduleTitle}
+            </span>
             <h2 id="physics-lesson-objectives" className="heading text-base font-extrabold text-ink">Darsning o‘quv maqsadlari</h2>
           </div>
           <ul className="space-y-1.5 text-sm text-graphite">
@@ -687,7 +716,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                 </span>
                 {localizedStepSubtitle && (
                   <span className="font-mono text-xs text-slatefine font-medium">
-                    // {localizedStepSubtitle}
+                    · {localizedStepSubtitle}
                   </span>
                 )}
               </div>
@@ -799,7 +828,9 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
             )}
 
             {/* Step Visual Graph (if any) */}
-            {currentStep.visualModelData?.type === 'function_graph' && <MathFunctionGraph />}
+            {currentStep.visualModelData?.type === 'function_graph' && (
+              <MathFunctionGraph visualModelData={currentStep.visualModelData} />
+            )}
 
             {/* Step Audio Simulator (if any) */}
             {!currentStep.media && currentStep.visualModelData?.type === 'audio_wave' && (
@@ -981,8 +1012,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                         </span>
                         {interactiveQ.matchPairs.map((pair) => {
                           const isSelectedLeft = selectedMatchLeft === pair.id;
-                          const assignedRightId = matchedPairs[pair.id];
-                          const assignedPair = interactiveQ.matchPairs?.find((p) => p.id === assignedRightId);
+                          const assignedRight = matchedPairs[pair.id];
                           return (
                             <button
                               key={pair.id}
@@ -995,15 +1025,15 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                               className={`flex min-h-11 w-full cursor-pointer items-center justify-between gap-2 rounded-xl border px-3.5 py-2.5 text-left text-sm font-bold transition-colors ${
                                 isSelectedLeft
                                   ? 'border-brand bg-brand/15 text-brand-dark ring-2 ring-brand/30'
-                                  : assignedPair
+                                  : assignedRight
                                   ? 'border-mint/40 bg-mint/10 text-ink'
                                   : 'border-hairline bg-paper text-ink hover:bg-sand'
                               }`}
                             >
                               <span>{pair.left}</span>
-                              {assignedPair && (
+                              {assignedRight && (
                                 <span className="rounded-full bg-sand px-2 py-0.5 text-xs font-semibold text-brand-dark">
-                                  {assignedPair.right}
+                                  {assignedRight}
                                 </span>
                               )}
                             </button>
@@ -1016,7 +1046,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                           {t('lesson.wordMatchRight')}
                         </span>
                         {shuffledRightPairs.map((pair) => {
-                          const isUsed = Object.values(matchedPairs).includes(pair.id);
+                          const isUsed = Object.values(matchedPairs).includes(pair.right);
                           return (
                             <button
                               key={pair.id}
@@ -1025,7 +1055,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                               data-pair-id={pair.id}
                               aria-pressed={isUsed}
                               disabled={isEvaluatingAnswer || hasSubmittedCurrent}
-                              onClick={() => handleSelectMatchRight(pair.id)}
+                              onClick={() => handleSelectMatchRight(pair.right)}
                               className={`flex min-h-11 w-full cursor-pointer items-center justify-between gap-2 rounded-xl border px-3.5 py-2.5 text-left text-sm font-semibold transition-colors ${
                                 isUsed
                                   ? 'border-brand/40 bg-sand text-brand-dark'
@@ -1179,9 +1209,13 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
 
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                       {interactiveQ.options.map((opt, idx) => {
+                        const displayOpt = localizedOptions[idx] ?? opt;
                         const isSelected = pickedOption === idx;
                         const letter = String.fromCharCode(65 + idx);
-                        const isCorrectOption = revealAnswers && revealedCorrectOption !== '' && opt === revealedCorrectOption;
+                        const isCorrectOption =
+                          revealAnswers &&
+                          revealedCorrectOption !== '' &&
+                          (opt === revealedCorrectOption || displayOpt === revealedCorrectOption);
                         const isWrongPick = revealAnswers && isSelected && lastAnswerResult?.isCorrect === false;
 
                         const optionTone = isCorrectOption
@@ -1216,7 +1250,7 @@ export const InteractiveLessonView: React.FC<InteractiveLessonViewProps> = ({
                               >
                                 {letter}
                               </span>
-                              {opt !== letter && <span className="font-mono font-bold text-ink text-sm">{opt}</span>}
+                              {displayOpt !== letter && <span className="font-mono font-bold text-ink text-sm">{displayOpt}</span>}
                             </div>
                             {isCorrectOption ? (
                               <span className="font-mono text-[10px] font-bold px-2 py-0.5 rounded bg-mint/15 text-ink border border-mint/30 shrink-0 uppercase tracking-wider flex items-center gap-1">
