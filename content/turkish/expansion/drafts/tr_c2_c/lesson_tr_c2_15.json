@@ -1,0 +1,1620 @@
+{
+  "id": "lesson_tr_c2_15",
+  "skillId": "skill_tr_listening",
+  "skillDomain": "listening",
+  "cefrLevel": "C2",
+  "estimatedMinutes": 35,
+  "episodeTitle": "15-qism · Xalqaro ilmiy kongress: ochilish ma’ruzasi va o‘tkir jonli savol-javob sessiyasini tinglash",
+  "title": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+  "titleRu": "Аудирование академического доклада на конференции и острой сессии вопросов и ответов",
+  "summary": "Xalqaro ilmiy kongressdagi `açılış bildirisi` va o‘tkir `canlı soru-cevap` sessiyasini C2 darajasida tinglab tahlil qilish; 4 spikerli jonli munozarada `vurgu değişimi`, `tonlama ipucu`, `ses bükümü`, `konuşmacı çekincesi` (hedging), `doğrudan` vs `örtük itiraz`, `yöntemsel / kuramsal / ampirik itiraz`, `sıkıştırıcı soru` ni `savunmacı refleks` siz qarshilash (`eleştiriyi göğüslemek`, `soruyu bölmek`, `soğukkanlı yanıt`, `kürsü hâkimiyeti`), öztürkçe vs arab-fors konferensiya dubletlari (`bildiri / tebliğ`, `oturum / celse`, `sav / iddia`) hamda 250+ so‘zlik ekspert tinglash-tahlil hisoboti yozish.",
+  "summaryRu": "Аудирование пленарного доклада (`açılış bildirisi`) и острой сессии вопросов и ответов (`canlı soru-cevap`) на уровне C2: распознавание `vurgu değişimi`, `tonlama ipucu`, `konuşmacı çekincesi` (хеджирования), `doğrudan` и `örtük itiraz`, стратегий спокойного ответа без `savunmacı refleks`, стилистических дублетов (`bildiri / tebliğ`, `oturum / celse`) и аналитический отчёт от 250 слов.",
+  "canDoUz": "Tez sur’atli akademik konferensiya ma’ruzasi va 3–4 spikerli o‘tkir savol-javob sessiyasini real vaqtda tahlil qila olaman (`anında çözümleme`); ma’ruzachining asosiy tezisini (`anahtar savı yakalamak`), `konuşmacı çekincesi`, `parantez içi açıklama`, `örtük itiraz` va kinoyali intonatsiya ishoralarini (`tonlama ipucu`) ilg‘ab, `savunmacı tutum` ga tushmay `akademik nezaket` doirasida 250+ so‘zlik tahliliy mulohaza yoza olaman.",
+  "canDoRu": "Могу в реальном времени анализировать быстрый академический доклад и острую многоголосую сессию вопросов и ответов, считывать ключевой тезис, оговорки докладчика, скрытые возражения и интонационные сигналы, а также писать аналитический разбор объёмом от 250 слов.",
+  "sceneVisualId": "scene_academic_seminar",
+  "sceneVisualAltUz": "Xalqaro ijtimoiy fanlar kongressining katta zalida sessiya raisi, minbardagi asosiy ma’ruzachi, rasmiy munozarachi va zaldan o‘tkir savol berayotgan olim ishtirokida jonli savol-javob bo‘lib o‘tmoqda.",
+  "sceneVisualAltRu": "В большом зале международного конгресса социальных наук проходит живая сессия вопросов и ответов с участием модератора, пленарного докладчика, оппонента и слушателя из зала.",
+  "hookUz": "Akademik konferensiyaning eng hayajonli qismi ko‘pincha slaydlar tugagach boshlanadi: zalda mikrofon uzatiladi va bir olim muloyim tabassum ortiga yashiringan o‘tkir `örtük itiraz` yo‘llaydi! Bugun Xalqaro Ijtimoiy Fanlar Kongressida Prof. Dr. Nilüfer, Prof. Dr. Alper, Dr. Burcu va Doç. Dr. Emre ishtirokidagi jonli `tartışma oturumu` ni tinglab, `kürsü hâkimiyeti`, `tonlama ipucu` va `soğukkanlı yanıt` san’atini egallaymiz.",
+  "hookRu": "Самое напряжённое на научной конференции начинается после последнего слайда: в зале берут микрофон и за вежливой улыбкой звучит острое скрытое возражение (`örtük itiraz`)! Разберём живую дискуссию с Нилюфер, Альпером, Бурджу и Эмре, освоив интонационные сигналы и искусство выдержанного ответа.",
+  "dialogueAudioId": "audio_tr_c2_15",
+  "dialogueLines": [
+    {
+      "speaker": "Nilüfer",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Değerli katılımcılar, Uluslararası Sosyal Bilimler Kongresinin açılış bildirisi için Prof. Dr. Alper Bey'e teşekkür ediyoruz. Süre kısıtlamasını gözeterek tam zamanında bitirdiniz, hocam. Şimdi on beş dakikalık canlı soru-cevap ve tartışma oturumuna geçiyoruz; ilk söz sırasını çağrılı tartışmacımız Dr. Burcu Hanım'a veriyorum.",
+      "uz": "Hurmatli ishtirokchilar, Xalqaro Ijtimoiy Fanlar Kongressining ochilish ma’ruzasi (`açılış bildirisi`) uchun Prof. Dr. Alper beyga minnatdorlik bildiramiz. Vaqt chekloviga (`süre kısıtlaması`) rioya qilib, roppa-rosa o‘z vaqtida yakunladingiz, ustoz. Endi o‘n besh daqiqalik jonli savol-javob va munozara sessiyasiga o‘tamiz; ilk so‘z navbatini taklifli munozarachimiz Dr. Burcu xonimga beraman.",
+      "ru": "Уважаемые участники, благодарим профессора Альпер-бея за пленарный доклад. Вы точно уложились в регламент. Переходим к пятнадцатиминутной живой сессии вопросов и ответов; первое слово передаю нашему приглашённому оппоненту доктору Бурджу-ханым."
+    },
+    {
+      "speaker": "Burcu",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Teşekkür ederim, Nilüfer Hocam. Alper Hocam, görsel veri sunumunuz ve sunum akışınız son derece berraktı; ancak bildiri özetinizde de sezinlediğim iki temel noktada yöntemsel itirazımı paylaşmak isterim. Örneklem grubunu yalnızca üç büyük kentteki üniversite mezunlarıyla sınırlamanız, bütün Türkiye için genellenebilir bir sonuç üretme iddianızı ampirik açıdan zayıflatmıyor mu?",
+      "uz": "Rahmat, Nilüfer ustoz. Alper ustoz, ma’lumotlarni vizual taqdim etishingiz (`görsel veri sunumu`) va taqdimot mantig‘ingiz (`sunum akışı`) nihoyatda tiniq edi; biroq ma’ruza tezisingizda (`bildiri özeti`) ham sezilgan ikki asosiy nuqtada metodologik e’tirozimni (`yöntemsel itiraz`) bildirmoqchiman. Tanlanma guruhini faqat uchta yirik shahardagi universitet bitiruvchilari bilan cheklashingiz butun Turkiya uchun umumlashtiriladigan natija olish da’vongizni empirik jihatdan zaiflashtirmayaptimi?",
+      "ru": "Благодарю, профессор Нилюфер. Профессор Альпер, ваша визуальная подача и логика доклада были предельно ясны, однако я хотела бы высказать методологическое возражение по двум пунктам, замеченным ещё в тезисах. Разве ограничение выборки выпускниками вузов трёх мегаполисов не ослабляет эмпирически претензию на обобщение для всей страны?"
+    },
+    {
+      "speaker": "Alper",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Bu son derece yerinde ve yapıcı itiraz için teşekkür ederim, Burcu Hocam; soruyu bütünüyle sahipleniyorum. İzninizle sorunuzu iki parçaya bölerek yanıtlayayım. Öncelikle, sunumun ikinci bölümünde parantez içi bir açıklama olarak düşmeye çalıştığım konuşmacı çekincemi burada daha belirgin kılmam gerekiyor: Bulgularımız ülke geneline dair kesin bir yasa değil, büyük kentli genç profesyonellerin eğilimine dönük bir öncü haritadır.",
+      "uz": "Bu nihoyatda o‘rinli va konstruktiv e’tiroz uchun rahmat, Burcu ustoz; savolning ahamiyatini to‘liq e’tirof etaman (`soruyu sahipleniyorum`). Ijozatingiz bilan savolingizni ikki qismga bo‘lib javob beray. Avvalo, taqdimotning ikkinchi qismida yo‘l-yo‘lakay izoh (`parantez içi açıklama`) tarzida aytib o‘tishga uringan ehtiyotkor shartimni (`konuşmacı çekincesi`) shu yerda aniqroq ta’kidlashim kerak: xulosalarimiz butun mamlakat uchun qat’iy qonun emas, balki yirik shaharlardagi yosh mutaxassislar moyilligiga qaratilgan dastlabki xaritadir.",
+      "ru": "Благодарю за это уместное и конструктивное возражение, доктор Бурджу; я полностью принимаю значимость вопроса. Позвольте разбить ответ на две части. Прежде всего мне стоит чётче обозначить ту оговорку, которую я сделал вскользь во второй части доклада: наши выводы — не универсальный закон для всей страны, а пилотная карта тенденций среди молодых профессионалов мегаполисов."
+    },
+    {
+      "speaker": "Alper",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "İkinci olarak, ampirik itirazınızın haklı payını tam metin bildirimizde de açıkça kaydedeceğiz. Zaten gelecek dönem Anadolu'daki dört taşra kentini kapsayan paralel veri toplama aşamasına başlıyoruz; o veriler eklendiğinde modelimizin kuramsal kapsamı çok daha dengeli bir zemine oturacaktır.",
+      "uz": "Ikkinchidan, empirik e’tirozingizning haqli jihatini to‘liq matnli ma’ruzamizda (`tam metin bildiri`) ham ochiq qayd etamiz. Zero kelgusi bosqichda Onado‘lidagi to‘rtta viloyat shahrini qamrab oluvchi parallel ma’lumot yig‘ish jarayonini boshlayapmiz; o‘sha ma’lumotlar qo‘shilgach, modelimizning nazariy qamrovi ancha muvozanatli zaminga o‘rnashadi.",
+      "ru": "Во-вторых, справедливую часть вашего эмпирического возражения мы прямо зафиксируем в полном тексте доклада. В следующем цикле мы запускаем параллельный сбор данных в четырёх провинциальных городах Анатолии, что уравновесит теоретический охват модели."
+    },
+    {
+      "speaker": "Nilüfer",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Kısa ve öz yanıtınız için sağ olun, Alper Hocam. Salondan çok sayıda el kalktığını görüyorum; arka sıradaki Doç. Dr. Emre Bey mikrofonu devralabilir mi? Lütfen süreyi aşmamaya özen gösterelim.",
+      "uz": "Qisqa va lo‘nda javobingiz uchun rahmat, Alper ustoz. Zaldan ko‘plab qo‘llar ko‘tarilganini ko‘ryapman; orqa qatordagi Doç. Dr. Emre bey mikrofonni qo‘lga ola oladimi (`mikrofonu devralabilir mi`)? Iltimos, belgilangan vaqtdan oshib ketmaslikka (`süreyi aşmamaya`) harakat qilaylik.",
+      "ru": "Спасибо за краткий и содержательный ответ, профессор Альпер. Вижу много рук в зале; доцент Эмре-бей в заднем ряду, возьмите, пожалуйста, микрофон. Прошу не превышать регламент."
+    },
+    {
+      "speaker": "Emre",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Elbette, hocam. Alper Bey'in hitabeti ve kürsü hâkimiyeti gerçekten hayranlık uyandırıcı; insan dinlerken neredeyse yirmi yıllık eski kuramsal çerçevelerin yepyeni bir keşifmiş gibi parlatıldığına inanası geliyor! Fakat merak ediyorum: Kuramsal itirazımı saklamadan sorayım, yeni diye sunduğunuz bu modelin 2005 tarihli klasik çalışmalardan somut farkı tam olarak nedir, yoksa yalnızca terimleri mi yenilediniz?",
+      "uz": "Albatta, ustoz. Alper beyning notiqligi va minbar mahorati (`kürsü hâkimiyeti`) rostdan ham hayratlanarli; odam tinglab turib, qariyb yigirma yillik eski nazariy qoliplar yap-yangi kashfiyotdek yaltiratib ko‘rsatilayotganiga ishonib qolay deydi! Biroq qiziqyapman: nazariy e’tirozimni yashirmay so‘ray, yangi deb taqdim etgan ushbu modelingizning 2005-yilgi klassik tadqiqotlardan aniq farqi aynan nimada, yoki faqat atamalarni yangiladingizmi?",
+      "ru": "Разумеется. Ораторское мастерство и уверенность Альпер-бея за трибуной поистине восхищают — слушая, почти веришь, что старые теоретические рамки двадцатилетней давности отполированы как новейшее открытие! Но позвольте спросить прямо: в чём конкретное отличие вашей «новой» модели от классических работ 2005 года, или вы лишь обновили термины?"
+    },
+    {
+      "speaker": "Nilüfer",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Emre Bey, keskin kuramsal sorunuz tartışmayı derinleştirecektir; ancak akademik nezaket ve mesleki saygı çerçevesinde tonumuzu dengeleyerek ilerleyelim, olur mu? Buyurun, Alper Hocam.",
+      "uz": "Emre bey, o‘tkir nazariy savolingiz munozarani chuqurlashtiradi; biroq akademik odob (`akademik nezaket`) va kasbiy hurmat doirasida ohangimizni muvozanatlab (`tonumuzu dengeleyerek`) davom etaylik, xo‘pmi? Marhamat, Alper ustoz.",
+      "ru": "Эмре-бей, ваш острый теоретический вопрос углубит дискуссию, однако давайте сохранять академическую корректность и равновесие тона, хорошо? Пожалуйста, профессор Альпер."
+    },
+    {
+      "speaker": "Alper",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Hiç sorun değil, Nilüfer Hocam; bilimsel tartışma kültürü bu tür sıkıştırıcı sorularla olgunlaşır. Emre Bey'in sorusunu netleştirmek isterim: 2005 tarihli o değerli çalışmaları reddetmiyoruz, bilakis onlara omuz veriyoruz. Ancak arada iki yapısal fark var: Birincisi, o dönemdeki modeller dijital ağ etkileşimini dışsal bir değişken sayıyordu; biz ise onu nedensel çekirdeğin içine yerleştiriyoruz. İkincisi, veri setimiz boylamsal nitelikte olduğu için tek anlık fotoğraf yerine beş yıllık dönüşüm eğrisini ölçüyor.",
+      "uz": "Hechqisi yo‘q, Nilüfer ustoz; ilmiy munozara madaniyati aynan shunday qistovchi savollar (`sıkıştırıcı sorular`) bilan pishib yetiladi. Emre beyning savolini aniqlashtirib o‘tmoqchiman: biz 2005-yilgi o‘sha qimmatli tadqiqotlarni inkor etmayapmiz, aksincha ularga tayanamiz. Biroq o‘rtada ikki tarkibiy farq bor: birinchidan, o‘sha davrdagi modellar raqamli tarmoq o‘zaro ta’sirini tashqi o‘zgaruvchi deb hisoblardi; biz esa uni sababiy yadro ichiga joylashtiryapmiz. Ikkinchidan, ma’lumotlar to‘plamimiz longityud xususiyatga ega bo‘lgani uchun bir lahzalik surat o‘rniga besh yillik o‘zgarish egri chizig‘ini o‘lchaydi.",
+      "ru": "Никаких проблем, профессор Нилюфер; культура научной дискуссии и закаляется такими острыми вопросами. Уточню ответ для Эмре-бея: мы не отвергаем ценные работы 2005 года, а опираемся на них. Но есть два структурных отличия: во-первых, цифровые сетевые взаимодействия у нас встроены в причинное ядро, а не вынесены вовне; во-вторых, лонгитюдные данные фиксируют пятилетнюю траекторию изменений, а не разовый срез."
+    },
+    {
+      "speaker": "Burcu",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Araya kısa bir ara değerlendirme eklememe izin verirseniz Alper Hocamın bu soğukkanlı yanıtı salondaki tartışmayı alevlendirmek yerine yatıştırdı. Nitekim eleştiriyi savunmacı bir reflekse kapılmadan göğüslemek ve yanıtı maddeler hâlinde yapılandırmak, hem anahtar savı görünür kılıyor hem de konu dışına kaymayı önlüyor.",
+      "uz": "Oraga qisqa oraliq baho (`ara değerlendirme`) qo‘shishimga ruxsat bersangiz, Alper ustozning ushbu vazmin javobi (`soğukkanlı yanıt`) zaldagi bahsni qizdirish o‘rniga tinchitdi (`yatıştırdı`). Chindan ham, tanqidni himoyalanish refleksiga (`savunmacı refleks`) berilmasdan mardonavor qarshilash (`göğüslemek`) va javobni bandlarga ajratib tuzish (`yapılandırmak`) ham asosiy tezisni yaqqol ko‘rsatadi, ham mavzudan chetga og‘ishning oldini oladi.",
+      "ru": "Позвольте краткую промежуточную ремарку: хладнокровный ответ профессора Альпера не разжёг, а разрядил дискуссию в зале. Умение встретить критику без оборонительного рефлекса и структурировать ответ по пунктам проясняет ключевой тезис и не даёт уйти от темы."
+    },
+    {
+      "speaker": "Emre",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Hakkını teslim edeyim, boylamsal veri ayrımı tatmin ediciydi; yine de üslubum biraz kırıcı duyulduysa kusuruma bakmayın. Ancak kapalı uçlu bir ek sorum olacak: Modelin katsayıları, bildiri kitabında açık kaynak olarak yayımlanacak mı?",
+      "uz": "Tan berishim kerak, longityud ma’lumot farqi qoniqarli bo‘ldi; shunga qaramay ohangim biroz ranjituvchi (`kırıcı`) eshitilgan bo‘lsa, ma’zur tuting. Biroq bitta yopiq (`kapalı uçlu`) qo‘shimcha savolim bor: model koeffitsiyentlari konferensiya materiallari to‘plamida (`bildiri kitabı`) ochiq manba sifatida nashr etiladimi?",
+      "ru": "Отдам должное, разграничение по лонгитюдным данным убедительно; прошу извинить, если мой тон прозвучал резковато. Но задам один закрытый дополнительный вопрос: будут ли коэффициенты модели опубликованы в сборнике материалов в открытом доступе?"
+    },
+    {
+      "speaker": "Alper",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Evet, kesinlikle yayımlanacak; tüm istatistik ekleri ve kod defterini kongre bildiri kitabının dijital ekine koyuyoruz. Hatta oturum sonrası görüşmede kahve eşliğinde veri kodlamamızı birlikte incelemekten büyük memnuniyet duyarım.",
+      "uz": "Ha, albatta nashr etiladi; barcha statistik ilovalar va kodlash daftarini kongress materiallari to‘plamining raqamli ilovasiga joylayapmiz. Hatto sessiyadan keyingi norasmiy suhbatda (`oturum sonrası görüşme`) qahva ustida ma’lumotlarni kodlashimizni birgalikda ko‘rib chiqishdan katta mamnuniyat tuyaman.",
+      "ru": "Да, непременно будут опубликованы; все статистические приложения и кодбук мы разместим в цифровом приложении к сборнику. Более того, я с удовольствием рассмотрю нашу кодировку данных вместе с вами за кофе после сессии."
+    },
+    {
+      "speaker": "Nilüfer",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "İşte gerçek bir akademik tartışma kültürü! Bir de dilimize yansıyan o ince katmanlara bakınız: Eskiden «tebliğ», «celse», «zabıt» derdik; bugün kongrelerde «bildiri», «oturum», «oturum tutanağı» ve «sav» gibi duru Türkçe karşılıklar baskın. Yine de her iki kuşağın dilini aynı anda kavramak, eleştirel dinleyici olmanın temel koşuludur.",
+      "uz": "Mana haqiqiy akademik munozara madaniyati! Yana tilimizda aks etayotgan o‘sha nozik qatlamlarga e’tibor bering: ilgari `tebliğ`, `celse`, `zabıt` der edik; bugun kongresslarda `bildiri`, `oturum`, `oturum tutanağı` va `sav` kabi tiniq turkcha muqobillar ustun. Shunga qaramay, har ikki avlod tilini bir vaqtda anglay olish tanqidiy tinglovchi bo‘lishning asosiy shartidir.",
+      "ru": "Вот подлинная культура научной дискуссии! Обратите внимание и на смену языковых пластов: раньше говорили `tebliğ`, `celse`, `zabıt`, а сегодня преобладают чистые турецкие термины `bildiri`, `oturum`, `oturum tutanağı`, `sav`. И всё же критический слушатель должен свободно понимать оба пласта."
+    },
+    {
+      "speaker": "Burcu",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Kesinlikle! Özellikle aktarım hızı yükseldiğinde ve konuşmacı bölüm geçişi yaparken yalnızca kelimeleri değil, vurgu değişimini, ses bükümünü ve ince tonlama ipuçlarını yakalayan dinleyici notları almak anında çözümleme becerisini olağanüstü güçlendiriyor.",
+      "uz": "Albatta! Ayniqsa bayon tezligi (`aktarım hızı`) oshganda va ma’ruzachi bo‘limdan bo‘limga o‘tayotganda (`bölüm geçişi`) faqat so‘zlarni emas, urg‘u o‘zgarishini (`vurgu değişimi`), ovoz modulyatsiyasini (`ses bükümü`) va nozik intonatsion ishoralarni (`tonlama ipucu`) ilg‘aydigan tinglash qaydnomalarini (`dinleme notları`) olish real vaqtda tahlil qilish (`anında çözümleme`) mahoratini beqiyos kuchaytiradi.",
+      "ru": "Безусловно! Особенно когда темп речи растёт и докладчик переходит между разделами, конспект, фиксирующий смену ударения, модуляцию голоса и интонационные сигналы, многократно усиливает навык мгновенного анализа."
+    },
+    {
+      "speaker": "Nilüfer",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Zaman sınırımızın sonuna geldik; izleyici etkileşimi son derece verimliydi. Hızlandırılmış bir özetle oturumu toparlamak gerekirse paralel oturumlar yirmi dakika sonra başlayacak. Katkılarınız için hepinize teşekkür ediyorum.",
+      "uz": "Vaqt chegaramiz (`zaman sınırı`) nihoyasiga yetdi; auditoriya bilan jonli muloqot (`izleyici etkileşimi`) nihoyatda samarali bo‘ldi. Tezlashtirilgan qisqa xulosa (`hızlandırılmış özet`) bilan sessiyani yakunlaydigan bo‘lsak (`oturumu toparlamak`), parallel sessiyalar yigirma daqiqadan so‘ng boshlanadi. Hissalaringiz uchun barchangizga rahmat.",
+      "ru": "Наше время истекло; взаимодействие с аудиторией было чрезвычайно плодотворным. Если подвести краткий итог и закрыть сессию, параллельные секции начнутся через двадцать минут. Благодарю всех за участие."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_c2_15_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Xalqaro kongressdagi jonli savol-javob sessiyasida Prof. Dr. Alper Dr. Burcu va Doç. Dr. Emrening o‘tkir e’tirozlariga qanday strategiya bilan javob qaytardi?",
+    "textRu": "Какой стратегией воспользовался профессор Альпер, отвечая на острые возражения доктора Бурджу и доцента Эмре на сессии вопросов и ответов?",
+    "options": [
+      "U ikkala e’tirozni ham `savunmacı refleks` bilan rad etdi, tadqiqoti butun Turkiya uchun mutlaq qonun ekanini aytdi va statistik ma’lumotlarni nashr etishdan bosh tortdi",
+      "U Burcuning metodologik e’tirozini to‘liq tan olib (`soruyu sahiplenmek`) savolni ikkiga bo‘ldi, o‘zining ehtiyotkor shartini (`konuşmacı çekincesi`) aniqlashtirdi va Onado‘lidagi to‘rtta shaharda qo‘shimcha ma’lumot yig‘ilishini aytdi; Emrening kinoyali nazariy savoliga esa vazminlik bilan 2005-yilgi ishlardan ikki tarkibiy farqni (raqamli o‘zaro ta’sirning sababiy yadroda ekani va besh yillik longityud ma’lumotlar) sanab, kodlarni ochiq nashr etishga va’da berdi",
+      "U Nilüferdan Emrening mikrofonini o‘chirishni talab qildi va vaqt tugaganini bahona qilib savollarga javob bermadi",
+      "U 2005-yilgi klassik tadqiqotlarni butunlay eskirgan deb inkor etib, faqat `paralel oturum` da javob berishini bildirdi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Alper 3–4-replikalarda Burcuning savolini qabul qilib ikkiga bo‘ldi (`konuşmacı çekincesi` + Onado‘lidagi 4 shahar), 8- va 11-replikalarda esa Emrening kinoyali hujumiga `soğukkanlı yanıt` bilan 2 tarkibiy farqni ko‘rsatdi hamda ma’lumotlarni `bildiri kitabı` da ochiq e’lon qilishini bildirdi.",
+    "explanationRu": "Альпер принял методологическое возражение Бурджу, разбил ответ на две части и уточнил оговорку, а на иронический выпад Эмре ответил хладнокровно, назвав два структурных отличия и пообещав открыть код и коэффициенты.",
+    "explanations": [
+      "Aksincha: Alper `savunmacı refleks` ko‘rsatmadi, xulosasi mutlaq qonun emasligini aytdi va barcha kodlarni ochiq nashr etishini tasdiqladi.",
+      "To‘g‘ri! Ma’ruzachining ham metodologik, ham keskin nazariy savollarga vazmin va tuzilmaviy yondashuvi to‘liq aks etgan.",
+      "Nilüfer faqat ohangni muvozanatlashni so‘radi, Alper esa «hiç sorun değil» deya savolga batafsil javob qaytardi.",
+      "Alper 2005-yilgi tadqiqotlarni rad etmasligini (`reddetmiyoruz, bilakis onlara omuz veriyoruz`) aniq ta’kidladi."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Konferensiya Tinglash · 4 Intonatsion Signal",
+      "badgeRu": "Аудирование доклада · 4 интонационных сигнала",
+      "title": "Vurgu değişimi · Tonlama ipucu · Konuşmacı çekincesi · Parantez içi açıklama",
+      "titleRu": "Vurgu değişimi · Tonlama ipucu · Konuşmacı çekincesi · Parantez içi açıklama",
+      "turkishText": "anahtar savı yakalamak | vurgu değişimi | ses bükümü | konuşmacı çekincesi | parantez içi açıklama",
+      "pronunciation": "[vur-GU de-i-şi-mi · ton-la-MA i-pu-cu · ko-nuş-ma-CI çe-kin-ce-si]",
+      "uzExplanation": "C2 darajasida ilmiy ma’ruzani tinglash so‘zma-so‘z yozib olish emas, balki 4 ta akustik-pragmatik signalni ilg‘ashdir: 1) **Bölüm geçişi** (`Şimdi ikinci eksene geçelim`); 2) **Vurgu değişimi** (asosiy tezisni ajratib ko‘rsatish); 3) **Konuşmacı çekincesi** (hedging: `her ne kadar ... görünse de`, `elimizdeki veriler şimdilik ... işaret ediyor`); 4) **Parantez içi açıklama** (ovoz pasayib, tezroq aytiladigan qo‘shimcha sharh).",
+      "ruExplanation": "Аудирование научного доклада на C2 строится на распознавании 4 сигналов: 1) переходов между разделами (`bölüm geçişi`), 2) смены акцента (`vurgu değişimi`), 3) оговорок докладчика (`konuşmacı çekincesi`), 4) попутных ремарок со снижением тембра (`parantez içi açıklama`)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Savol-Javob Sintaksisi · Hujumni Yuvish San’ati",
+      "badgeRu": "Синтаксис Q&A · Искусство ответа на острую критику",
+      "title": "O‘tkir va kinoyali e’tirozlarni sovuqqonlik bilan tuzilmalash qoliplari",
+      "titleRu": "Конструкции для хладнокровного и структурированного ответа на острую критику",
+      "turkishText": "Sorunuzu iki parçaya bölerek yanıtlayayım... | ... reddetmiyoruz, bilakis ... | Hakkını teslim edeyim, ancak...",
+      "pronunciation": "soruyu sahiplenmek → soruyu bölmek → yanıtı yapılandırmak → tonu dengelemek",
+      "uzExplanation": "Akademik bahsda `savunmacı refleks` («Yanlış anladınız!») o‘rniga C2 notiq quyidagi yumshatuvchi-tuzilmaviy formulalarni qo‘llaydi: `Bu son derece yerinde bir yöntem sorusu; izninizle iki eksende yanıtlayayım` (savolni qabul qilish va bo‘lish), `X'i göz ardı ediyor değiliz; bilakis...` (inkor + konstruktiv burilish), `Bu çekincenizin haklı payını teslim etmekle birlikte...` (qisman rozilik + dalil).",
+      "ruExplanation": "Вместо оборонительного «Вы не так поняли!» спикер уровня C2 использует формулы: `İzninizle sorunuzu iki parçaya bölerek yanıtlayayım`, `X'i reddediyor değiliz, bilakis...`, `Bu itirazın haklı payını teslim etmekle birlikte...`."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "E’tiroz Turlari · Q&A Tipologiyasi",
+      "badgeRu": "Типология возражений на конференции",
+      "title": "Doğrudan / Örtük · Yöntemsel / Kuramsal / Ampirik itiraz",
+      "titleRu": "Doğrudan / Örtük · Yöntemsel / Kuramsal / Ampirik itiraz",
+      "turkishText": "doğrudan itiraz · örtük itiraz · yöntemsel itiraz · kuramsal itiraz · ampirik itiraz · sıkıştırıcı soru · açık / kapalı uçlu soru",
+      "pronunciation": "[ör-TÜK i-ti-raz · yön-tem-SEL · ku-ram-SAL · am-pi-RİK · sı-kış-tı-rı-CI so-ru]",
+      "uzExplanation": "• **Örtük itiraz**: tashqi ko‘rinishdan maqtovga o‘ralgan, lekin intonatsiya (`ses bükümü`) orqali tanqid qiluvchi e’tiroz («Hitabetiniz hayranlık uyandırıcı, neredeyse eski kuramın yeni olduğuna inanası geliyor insanın!»). • **Yöntemsel itiraz**: tanlanma, o‘lchov yoki dizaynga e’tiroz. • **Kuramsal itiraz**: nazariy asos va yangilik darajasiga e’tiroz. • **Ampirik itiraz**: ma’lumotlarning haqiqiy dalillarga mosligiga e’tiroz.",
+      "ruExplanation": "• `örtük itiraz` — скрытое возражение, замаскированное под похвалу и выдаваемое интонацией (`ses bükümü`). • `yöntemsel` — методологическое, `kuramsal` — теоретическое, `ampirik` — эмпирическое возражение. • `açık uçlu` vs `kapalı uçlu soru`."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Uslubiy Dubletlar · Öztürkçe ↔ Klassik Kongress Tili",
+      "badgeRu": "Стилистические дублеты · Язык конференций",
+      "title": "Kongress nutqida zamonaviy va an’anaviy akademik juftliklar",
+      "titleRu": "Современные и классические академические дублеты на конгрессах",
+      "turkishText": "bildiri / tebliğ · oturum / celse · tutanak / zabıt · özet / hülasa · sav / iddia · yanıt / cevap · çekince / ihtirazi kayıt",
+      "pronunciation": "[bil-di-Rİ / teb-Lİ: · o-tu-RUM / cel-SE · çe-kin-CE / ih-ti-ra-Zİ: ka-yıt]",
+      "uzExplanation": "Turkiya universitetlari kongresslarida zamonaviy `öztürkçe` qatlami (`açılış bildirisi`, `paralel oturum`, `oturum tutanağı`, `anahtar sav`, `soğukkanlı yanıt`, `konuşmacı çekincesi`) standart sanaladi. Shu bilan birga, katta avlod professorlari va tarix/huquq/adabiyot kongresslarida `tebliğ sunmak`, `celse başkanı`, `ihtirazi kayıt düşmek`, `müdahale`, `nezaket` kabi klassik atamalar ham jonli qo‘llanadi.",
+      "ruExplanation": "На современных турецких конгрессах преобладают термины `öztürkçe` (`bildiri`, `oturum`, `tutanağı`, `sav`, `çekince`), но в устах старшего поколения профессоров и гуманитариев живо звучат и классические пары (`tebliğ`, `celse`, `zabıt`, `ihtirazi kayıt`)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Kongress Nutqi Kalkalari",
+      "badgeRu": "Узбекский ↔ Турецкий · Ловушки речи на конференциях",
+      "title": "«Ma’ruza qilmoq» = «bildiri sunmak», «sessiyani yakunlamoq» = «oturumu toparlamak»!",
+      "titleRu": "«Выступить с докладом» = «bildiri sunmak», а НЕ «rapor yapmak»!",
+      "turkishText": "açılış bildirisi sunmak  |  söz sırası almak  |  süreyi aşmak  |  oturumu toparlamak",
+      "pronunciation": "bildiri sunmak · mikrofonu devralmak · eleştiriyi göğüslemek · itirazı karşılamak",
+      "uzExplanation": "O‘zbek tilidan tarjima qilinganda o‘rganuvchilar konferensiya nutqida «doklad qilish» ni `rapor yapmak`, «so‘z olish» ni `kelime almak`, «vaqtdan o‘tib ketish» ni `vakitten geçmek` deb kalka qilishadi. Turk akademik muhitida qat’iy idiomatik kollokatsiyalar qo‘llanadi: `bildiri sunmak`, `söz sırası almak`, `mikrofonu devralmak`, `süreyi aşmak`, `itirazı karşılamak`, `konu dışına kaymak`, `oturumu toparlamak`!",
+      "ruExplanation": "Избегайте калек вроде «rapor yapmak» или «kelime almak»: в турецкой академической речи приняты устойчивые коллокации `bildiri sunmak`, `söz sırası almak`, `mikrofonu devralmak`, `süreyi aşmak`, `itirazı karşılamak`, `oturumu toparlamak`.",
+      "wrongUzbekTransfer": "Kongrede rapor yaptım, sonra salondan kelime alan hoca vakitten geçti ve itirazı tutamadım. (❌)",
+      "naturalTurkish": "Kongrede çağrılı bildiri sundum; ardından salondan söz sırası alan meslektaş süreyi aştı ama yönelttiği itirazı soğukkanlılıkla karşıladım."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Akademik Kongress!",
+      "badgeRu": "Ложные друзья · Научная конференция!",
+      "title": "bildiri ≠ oddiy e’lon! · oturum ≠ o‘tirish/bazm! · göğüslemek ≠ maqtanmoq!",
+      "titleRu": "bildiri ≠ бытовое объявление! · oturum ≠ посиделки! · göğüslemek ≠ хвастаться!",
+      "turkishText": "tam metin bildiri | paralel oturum | eleştiriyi göğüslemek | soruyu sahiplenmek",
+      "pronunciation": "[bil-di-Rİ = ilmiy ma’ruza · o-tu-RUM = rasmiy sessiya · gö-üs-le-MEK = mardonavor dosh bermoq]",
+      "uzExplanation": "1) O‘zbekcha «bildirishnoma / e’lon» turkchada `duyuru` yoki `bildirim` dir; `bildiri` esa konferensiyadagi ilmiy ma’ruza (`bildiri özeti`, `bildiri kitabı`) yoki rasmiy bayonotdir! 2) `oturum` — norasmiy «o‘tirish» emas, balki konferensiya, parlament yoki sudning rasmiy sessiyasi (`paralel oturum`, `oturum tutanağı`). 3) `eleştiriyi göğüslemek` — «ko‘krak kerib maqtanmoq» (`böbürlenmek`) emas, balki tanqid zarbasiga vazminlik va matonat bilan dosh bermoq!",
+      "ruExplanation": "1) `bildiri` на конференции — научный доклад (не бытовое объявление `duyuru`). 2) `oturum` — официальная сессия/заседание (не дружеские посиделки). 3) `eleştiriyi göğüslemek` — стойко и спокойно принять на себя удар критики, а не «выпячивать грудь от гордости».",
+      "wrongUzbekTransfer": "Duyuru kitabında oturuşumun özetini okudular, ben de eleştirilere böbürlenerek cevap verdim. (❌)",
+      "naturalTurkish": "Bildiri kitabında oturumumuzun özetini incelediler, ben de salondan gelen eleştirileri soğukkanlılıkla göğüsledim."
+    }
+  ],
+  "grammarLab": {
+    "title": "Akademik javob fe’li zanjiri: yap → yapı → yapıla → yapılandır → yapılandırmak",
+    "titleRu": "Словообразовательная цепочка академического глагола: yap → yapı → yapıla → yapılandır → yapılandırmak",
+    "root": "yap",
+    "rootMeaningUz": "qilmoq, qurmoq",
+    "rootMeaningRu": "делать, строить",
+    "harmonyType": "4-way (-ı) + 2-way (-la) + o‘zlik/orttirma (-n + -dır) + masdar (-mak)",
+    "chain": [
+      {
+        "suffix": "-ı",
+        "surfaceForm": "yapı",
+        "triggerVowel": "a (kalın, düz) → -ı",
+        "ruleNoteUz": "Fe’ldan ot yasovchi `-ı` qo‘shimchasi bilan `yapı` (tuzilma, struktura) oti yasaladi (`yanıtın yapısı`).",
+        "ruleNoteRu": "Отглагольный суффикс `-ı` образует существительное `yapı` («структура, построение»).",
+        "meaningUz": "tuzilma, struktura",
+        "meaningRu": "структура"
+      },
+      {
+        "suffix": "-la + -n",
+        "surfaceForm": "yapılan",
+        "triggerVowel": "ı (kalın) → -la + -n (o‘zlik-qaytim)",
+        "ruleNoteUz": "Otdan fe’l yasovchi `-la` va `-n` qo‘shilib `yapılanmak` (tuzilmaga ega bo‘lmoq, shakllanmoq) o‘timsiz fe’lini yasaydi.",
+        "ruleNoteRu": "Суффиксы `-la + -n` образуют непереходный глагол `yapılanmak` («структурироваться, обретать форму»).",
+        "meaningUz": "tuzilmaga kirmoq, shakllanmoq",
+        "meaningRu": "структурироваться"
+      },
+      {
+        "suffix": "-dır",
+        "surfaceForm": "yapılandır",
+        "triggerVowel": "a (kalın, düz) + jarangli n → -dır (orttirma nisbat)",
+        "ruleNoteUz": "Jarangli `n` undoshidan keyin `-dır` orttirma qo‘shimchasi ulanib, «mantiqiy tuzilmaga solmoq, tartibga keltirmoq» (`yanıtı yapılandırmak`) o‘timli fe’lini yasaydi.",
+        "ruleNoteRu": "После звонкого `n` понудительный суффикс `-dır` даёт переходный глагол `yapılandırmak` («структурировать»).",
+        "meaningUz": "tuzilmaga solmoq, strukturalamoq",
+        "meaningRu": "структурировать"
+      },
+      {
+        "suffix": "-mak",
+        "surfaceForm": "yapılandırmak",
+        "triggerVowel": "ı (kalın) → -mak (masdar)",
+        "ruleNoteUz": "Qalin unli uyg‘unligida `-mak` ulanadi: `çetin bir soruda yanıtı maddeler hâlinde yapılandırmak`.",
+        "ruleNoteRu": "Инфинитив `-mak` после твёрдой гласной: `yanıtı yapılandırmak` («структурировать ответ»).",
+        "meaningUz": "tuzilmaga solmoq (masdar)",
+        "meaningRu": "структурировать (инфинитив)"
+      }
+    ],
+    "challengePromptUz": "«Mushkul savol oldida himoyalanish refleksiga berilmasdan javobni mantiqiy tuzilmaga solish va tanqidga mardonavor dosh berish minbar mahoratining asosidir» gapiga to‘liq mos juftlikni tanlang:",
+    "challengePromptRu": "Выберите морфологически и идиоматически верную пару для фразы «Перед острым вопросом структурировать ответ без оборонительного рефлекса и стойко встретить критику — основа владения трибуной»:",
+    "challengeStem": "Çetin bir soru karşısında savunmacı reflekse kapılmadan yanıtı mantıksal olarak ___ ve salondan gelen eleştiriyi ___ kürsü hâkimiyetinin temelidir.",
+    "challengeOptions": [
+      "yapılandırmak · göğüslemek",
+      "yapılandırmak · böbürlenmek",
+      "yapılantırmak · göğüslemek",
+      "yapılanmak · tutmak"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "Jarangli `n` dan keyin `-dır` (`yapılandırmak`, `-tır` emas!), tanqid zarbasiga sovuqqonlik bilan dosh berish esa `eleştiriyi göğüslemek` iborasidir (`böbürlenmek` — maqtanmoq!).",
+    "explanationRu": "После звонкого `n` требуется `-dır` (`yapılandırmak`), а «стойко принять критику» — идиома `eleştiriyi göğüslemek`."
+  },
+  "speaking": {
+    "scenario": "Xalqaro akademik kongressdagi jonli savol-javob sessiyasida zaldan kelgan o‘tkir, kinoyali metodologik e’tirozga `savunmacı refleks` siz va yuksak `akademik nezaket` bilan javob qaytarish",
+    "scenarioRu": "Спокойный и структурированный ответ уровня C2 на острое, ироничное методологическое возражение из зала во время научной конференции",
+    "targetPhrase": "Bu keskin yöntemsel itiraz için teşekkür ederim; izninizle sorunuzu iki parçaya bölerek ve verilerimizin çekincelerini açıkça belirterek yanıtımı yapılandırayım.",
+    "pronunciationGuide": "[bu kes-KİN yön-tem-SEL i:-ti-raz i-çin te-şek-KÜR e-de-rim · iz-ni-NİZ-le so-ru-nu-ZU i-ki par-ça-YA bö-LE-rek ve ve-ri-le-ri-mi-ZİN çe-kin-ce-le-ri-Nİ a-ÇIK-ça be-lir-TE-rek ya-nı-tı-MI ya-pı-lan-dı-RA-yım]",
+    "meaningUz": "Ushbu o‘tkir metodologik e’tiroz uchun tashakkur bildiraman; ijozatingiz bilan savolingizni ikki qismga bo‘lib va ma’lumotlarimizning ehtiyotkor shartlarini ochiq ko‘rsatgan holda javobimni mantiqiy tuzilmaga solay.",
+    "meaningRu": "Благодарю за это острое методологическое возражение; позвольте структурировать ответ, разбив ваш вопрос на две части и прямо обозначив ограничения наших данных.",
+    "roleplayPromptTr": "Sunumunuz çok akıcıydı hocam; ancak dürüst olayım: Örneklem çapınız bu kadar sınırlıyken sonuçlarınızı yeni bir kuramsal atılım diye sunmanız bana biraz iddialı geldi. Bu ampirik itirazı nasıl karşılıyorsunuz?",
+    "roleplayPromptUz": "Taqdimotingiz juda ravon bo‘ldi, ustoz, lekin ochiq aytay: tanlanma ko‘lamingiz bunchalik cheklangan ekan, natijalaringizni yangi nazariy yutuq deb taqdim etishingiz menga biroz balandparvoz tuyuldi. Bu empirik e’tirozga qanday javob berasiz?",
+    "roleplayPromptRu": "Ваш доклад был очень гладким, профессор, но скажу честно: при столь ограниченной выборке подавать результаты как новый теоретический прорыв кажется мне слишком смелым. Как вы ответите на это эмпирическое возражение?",
+    "modelReplies": [
+      "Eleştirel geri bildiriminiz için çok teşekkür ederim; örneklem sınırına dair bu yapıcı itirazı bütünüyle sahipleniyorum. Konuşmamda parantez içi bir açıklama olarak değindiğim konuşmacı çekincemi burada netleştirmek isterim: Amacımız evrensel bir yasa ilan etmek değil, boylamsal bir pilot model önermekti. İkinci aşamada taşra örneklemini de ekleyerek tam metin bildirimizde bu boşluğu kapatmayı planlıyoruz.",
+      "Haklı bir ampirik hassasiyete dokundunuz; izninizle sorunuzu iki boyutta yanıtlayayım. Kuramsal yenilik iddiamız örneklem büyüklüğünden değil, daha önceki modellerin dışarıda bıraktığı değişkeni nedensel çekirdeğe almamızdan kaynaklanıyor. Buna karşılık genelleme sınırını daha ihtiyatlı çizmemiz gerektiği yönündeki uyarınızı not aldım; oturum sonrası görüşmede veri setimizi birlikte incelemekten memnuniyet duyarım."
+    ],
+    "tipsUz": [
+      "Kinoyali yoki qistovchi savolga duch kelganda 2 soniya nafas rostlab, avval savolning ilmiy qimmatini e’tirof eting (`soruyu sahiplenmek`), so‘ng 1-2-3 tarzida javobni tuzilmalang (`yanıtı yapılandırmak`).",
+      "O‘zingizning ehtiyotkor shartlaringizni (`konuşmacı çekincesi`) tan olish zaiflik emas, aksincha yuksak `kürsü hâkimiyeti` va ilmiy halollik belgisidir."
+    ],
+    "tipsRu": [
+      "При ироничном или провокационном вопросе сделайте короткую паузу, признайте научную ценность вопроса (`soruyu sahiplenmek`) и структурируйте ответ по пунктам (`yanıtı yapılandırmak`).",
+      "Честное обозначение границ своего исследования (`konuşmacı çekincesi`) — не слабость, а признак высокой `kürsü hâkimiyeti`."
+    ]
+  },
+  "reading": {
+    "title": "Kürsünün İnce İpi: Akademik Konferans Bildirisini Dinlemek ve Keskin Soru-Cevap Oturumunu Çözümlemek",
+    "titleRu": "Тонкая нить трибуны: аудирование научного доклада и разбор острой сессии вопросов и ответов",
+    "passageTr": "Uluslararası bir bilimsel kongrenin büyük salonuna adım attığınızda, kâğıt üzerindeki akademik makale ile kürsüden canlı aktarılan açılış bildirisi arasındaki derin farkı ilk dakikalarda hissedersiniz. Yazılı bir tam metin bildiriyi okurken zorlu bir paragrafa geri dönüp cümleyi yeniden kurabilirsiniz; oysa aktarım hızı yüksek, süre kısıtlaması sıkı bir çağrılı bildiride ya da paralel oturumda her şey tek bir akış hâlinde ve gerçek zamanlı olarak gerçekleşir. Bu nedenle C2 düzeyinde eleştirel dinleyici olmak, konuşmacının ağzından çıkan bütün sözcükleri mekanik biçimde deftere geçirmek değil, anında çözümleme yaparak anahtar savı yakalamak, bölüm geçişlerini sezmek ve sözcüklerin ardındaki ince pragmatik katmanları okumaktır. Dinleme notları, konuşmanın ham dökümü değil, argümanın omurgasını, görsel veri sunumu ile sözlü yorum arasındaki gerilimleri ve konuşmacı çekincelerini işaretleyen canlı bir harita olmalıdır.\n\nDeneyimli bir dinleyici, konferans konuşmasını yalnızca sözcük düzleminde değil, prozodik ipuçları üzerinden de takip eder. Ana konuşmacı sunum akışı içinde temel savına ulaştığında genellikle aktarım hızını milimetrik biçimde yavaşlatır ve belirgin bir vurgu değişimiyle dinleyicinin dikkatini o noktaya kilitler. Buna karşılık ara bir metodolojik sınırı ya da olasılık payını dile getirirken ses bükümü hafifçe alçalır; çoğu zaman «bu ayrıntıyı parantez içi bir açıklama olarak düşeyim» ya da «elimizdeki veri şimdilik yalnızca şu eğilime işaret ediyor» gibi zarif bir konuşmacı çekincesi devreye girer. Tam da bu yumuşatılmış ara cümleler, birazdan başlayacak canlı soru-cevap oturumunun en sıcak çatışma noktalarını önceden haber veren tonlama ipuçlarıdır. Süreyi aşmak üzere olan bir konuşmacı hızlandırılmış özete geçtiğinde ise neyi dışarıda bıraktığı, neyi son slayta sıkıştırdığı eleştirel dinleyici için ayrı bir çözümleme verisi sunar. Aynı biçimde kongre bildirisinde kullanılan terim katmanları da dinleyiciye ince ipuçları verir: Kimi deneyimli araştırmacılar klasik alışkanlıkla «tebliğ», «celse», «zabıt» ya da «ihtirazi kayıt» sözcüklerini yeğlerken çağdaş akademik kuşak «bildiri», «oturum», «oturum tutanağı» ve «konuşmacı çekincesi» gibi duru öztürkçe karşılıkları öne çıkarır. Her iki kayıt düzeyini canlı akış içinde eş zamanlı çözümleyebilmek, üst düzey akademik dinlemenin ayrılmaz bir parçasıdır.\n\nAsıl akademik sınav, oturum başkanının mikrofonu salona açması ve tartışmacının söz sırası almasıyla başlar. Kongrelerde soru yağmuru nadiren tek tip olur; katılımcı sorusu kimi zaman yalnızca bilgi isteyen açık uçlu ya da kapalı uçlu bir soru iken çoğu zaman keskin bir eleştirel itiraz biçimine bürünür. Doğrudan itirazda dinleyici yöntemsel itirazını, kuramsal itirazını ya da ampirik itirazını açık seçik dile getirir; örneğin örneklem çapının yetersizliğini ya da nedensel bağın zayıflığını net sorularla sınar. Buna karşılık örtük itiraz çok daha incelikli bir dinleme becerisi gerektirir: Salondan gelen eleştiri dış görünüşte abartılı bir övgüyle başlayabilir, ancak seçilen sıfatlardaki ince ironi ve ses bükümündeki hafif düşüş, konuşmacının özgünlük iddiasına yöneltilmiş sıkıştırıcı bir soruyu ele verir. Tam burada kırıcı üslup ile yapıcı itiraz arasındaki çizgiyi korumak, hem oturum başkanının tonu dengeleme ustalığına hem de salondaki bilimsel tartışma kültürüne bağlıdır.\n\nKürsüdeki konuşmacının kürsü hâkimiyeti, alkış anında değil, beklenmedik bir çetin soru ve dinleyici müdahalesi karşısında sınanır. En yaygın tuzak, salondan yükselen her eleştiriyi kişisel bir saldırı gibi algılayıp savunmacı tutuma ve ani bir savunmacı reflekse kapılmaktır. Oysa savunmacı bir tepki tartışmayı derinleştirmek yerine gereksiz yere alevlendirir, üstelik konuşmacının anahtar savından koparak eksenden sapmasına ve konu dışına kaymasına yol açar. Bunun tam karşısında olgun akademik nezaket stratejisi yer alır: Eleştiriyi soğukkanlılıkla göğüslemek, soruyu sahiplenmek, gerekirse muğlak noktaları nazikçe soruyu netleştirerek açmak ve çok katmanlı bir itirazı karşılamak için soruyu bölerek yanıtı maddeler hâlinde yapılandırmak. Hazırcevaplık burada rakibi susturan keskin bir alaycılık değil, mesleki saygıyı koruyarak kısa ve öz yanıtla özü kavrayabilme becerisidir.\n\nSon olarak oturum başkanının zaman sınırını gözeterek yaptığı ara değerlendirme ve tartışmayı yatıştıran son dokunuş, kongrenin kurumsal belleğini belirler. Mikrofonu devralan her katılımcının katkısı oturum tutanağına ve ileride yayımlanacak kongre bildiri kitabına yeni bir eleştirel katman ekler. Çoğu zaman en verimli bilimsel iş birlikleri ise resmî oturum toparlandıktan sonra, salonun dışındaki oturum sonrası görüşmede doğar. Zira kürsüdeki sert kuramsal itiraz, akademik nezaket ve mesleki saygı içinde karşılandığında bir düşmanlığa değil, yeni araştırmaların ortak başlangıç noktasına dönüşür. Bu çok sesli izleyici etkileşimini bütün nüanslarıyla duyabilmek, bir dili yalnızca anlamak değil, o dilin en üst entelektüel topluluğuna eşit bir özne olarak katılabilmek demektir.",
+    "question": {
+      "id": "q_tr_c2_15_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Matnning 2-xatboshisiga ko‘ra, konferensiya ma’ruzasidagi `parantez içi açıklama` va `konuşmacı çekincesi` nima uchun tanqidiy tinglovchi uchun alohida ahamiyatga ega?",
+      "textRu": "Почему `parantez içi açıklama` и `konuşmacı çekincesi` имеют особое значение для критического слушателя согласно 2-му абзацу текста?",
+      "options": [
+        "Chunki ular ma’ruzaning ahamiyatsiz qismlari bo‘lib, tinglash qaydnomalaridan butunlay chiqarib tashlanishi lozim",
+        "Chunki bu yumshatilgan kiritma jumlalar va ovoz tovlanishidagi pasayishlar birozdan so‘ng boshlanadigan jonli savol-javob sessiyasining eng qaynoq bahs nuqtalaridan oldindan darak beruvchi `tonlama ipucu` laridir",
+        "Chunki ular faqat vaqtdan oshib ketgan ma’ruzachilarning xatolarini yashirish uchun ishlatiladi",
+        "Chunki ular ma’ruzachining `bildiri kitabı` da qatnashmasligini bildiradi"
+      ],
+      "correctIndex": 1,
+      "explanation": "2-xatboshida aynan shunday ko‘rsatilgan: `Tam da bu yumuşatılmış ara cümleler, birazdan başlayacak canlı soru-cevap oturumunun en sıcak çatışma noktalarını önceden haber veren tonlama ipuçlarıdır.`",
+      "explanationRu": "Во 2-м абзаце сказано: именно эти смягчённые вставные фразы и оговорки служат интонационными подсказками, заранее указывающими на самые острые точки грядущей дискуссии Q&A.",
+      "explanations": [
+        "Aksincha, matn bu kiritmalarni e’tiborsiz qoldirmaslikni, balki asosiy tahlil ishorasi sifatida tutib olishni ta’kidlaydi.",
+        "To‘g‘ri! Yumshatilgan shartlar va ovoz pasayishi Q&A dagi eng bahsli nuqtalardan oldindan darak beradi.",
+        "Vaqtdan oshib ketish holati alohida — `hızlandırılmış özet` orqali nimaning chetda qolganini tahlil qilish sifatida keltirilgan.",
+        "Matnda `bildiri kitabı` da qatnashmaslik haqida hech qanday gap yo‘q."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_c2_15_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Muallif 3- va 4-xatboshilarda `örtük itiraz` ni aniqlash hamda `savunmacı refleks` ning salbiy oqibatlarini qanday tushuntiradi?",
+        "textRu": "Как автор в 3-м и 4-м абзацах объясняет распознавание `örtük itiraz` и негативные последствия `savunmacı refleks`?",
+        "options": [
+          "`Örtük itiraz` doimo qo‘pol so‘zlar bilan aytiladi, `savunmacı refleks` esa ma’ruzachining minbar mahoratini kuchaytiradi",
+          "`Örtük itiraz` tashqi ko‘rinishdan bo‘rttirib maqtash bilan boshlanishi mumkin, lekin sifatlardagi nozik kinoya va ovoz tovlanishidagi yengil pasayish orqali fosh bo‘ladi; `savunmacı refleks` esa bahsni chuqurlashtirish o‘rniga qizdirib yuboradi hamda ma’ruzachini asosiy tezisidan og‘dirib (`eksenden sapma`) mavzudan chetga chiqarib qo‘yadi",
+          "`Örtük itiraz` faqat yopiq savol shaklida bo‘ladi, `savunmacı refleks` esa bahsni tinchitishga xizmat qiladi",
+          "Har ikkisi ham faqat `oturum tutanağı` ni qisqartirish uchun ishlatiladi"
+        ],
+        "correctIndex": 1,
+        "explanation": "3-xatboshida `örtük itiraz` ning maqtovga o‘ralgan kinoya va `ses bükümü` orqali bilinishi, 4-xatboshida esa `savunmacı refleks` ning bahsni qizdirib, ma’ruzachini `eksenden sapma` va `konu dışına kayma` ga yetaklashi aniq yoritilgan.",
+        "explanationRu": "В 3-м абзаце описано скрытое возражение за чрезмерной похвалой и падением интонации, а в 4-м — как оборонительный рефлекс накаляет спор и уводит докладчика от основного тезиса.",
+        "explanations": [
+          "Matn aynan buning aksini aytadi: `örtük itiraz` tashqi ko‘rinishdan maqtovga o‘ralishi mumkin, `savunmacı refleks` esa tuzoqdir.",
+          "To‘g‘ri! Ikkala hodisaning ham pragmatik belgilari va oqibatlari matndan aniq keltirilgan.",
+          "`Örtük itiraz` yopiq savol bilan cheklanmaydi, `savunmacı refleks` esa bahsni tinchitmaydi, aksincha qizdiradi (`alevlendirir`).",
+          "Matnda bunday texnik maqsad haqida gap bormaydi."
+        ]
+      },
+      {
+        "id": "q_tr_c2_15_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnga ko‘ra, akademik bahsda haqiqiy `hazırcevaplık` nimani anglatadi va nima uchun `oturum sonrası görüşme` muhim deb baholanadi?",
+        "textRu": "Что, согласно тексту, означает подлинная `hazırcevaplık` в академической дискуссии и почему важна `oturum sonrası görüşme`?",
+        "options": [
+          "`Hazırcevaplık` raqibni keskin istehzo bilan og‘zini yopishdir; `oturum sonrası görüşme` esa rasmiy sessiya tugagani uchun ahamiyatsizdir",
+          "`Hazırcevaplık` raqibni kamsituvchi kinoya emas, balki kasbiy hurmatni saqlagan holda qisqa va lo‘nda javob bilan masalaning mohiyatini tutib ola bilishdir; `oturum sonrası görüşme` esa minbardagi keskin e’tiroz akademik odob bilan qarshilangach, yangi ilmiy hamkorliklarning boshlanish nuqtasiga aylanadigan eng samarali maydondir",
+          "`Hazırcevaplık` savolni eshitmasdan tez gapirish, `oturum sonrası görüşme` esa faqat `paralel oturum` ni bekor qilish uchun yig‘ilishdir",
+          "Matnda `hazırcevaplık` ilmiy muhitda mutlaqo nomaqbul fazilat sifatida tanqid qilinadi"
+        ],
+        "correctIndex": 1,
+        "explanation": "4-xatboshida `Hazırcevaplık burada rakibi susturan keskin bir alaycılık değil, mesleki saygıyı koruyarak kısa ve öz yanıtla özü kavrayabilme becerisidir`, 5-xatboshida esa `oturum sonrası görüşme` eng samarali ilmiy hamkorliklar tug‘iladigan nuqta sifatida ta’riflangan.",
+        "explanationRu": "В 4-м абзаце находчивость определена как умение кратко и по сути ответить с сохранением профессионального уважения, а в 5-м кулуарное общение после сессии названо источником самых плодотворных научных сотрудничеств.",
+        "explanations": [
+          "Muallif aynan `rakibi susturan keskin bir alaycılık değil` deb bu tushunchani rad etadi.",
+          "To‘g‘ri! Ikkala tushunchaning akademik madaniyatdagi asl ma’nosi matn asosida aniq ifodalangan.",
+          "Tez gapirish va sessiyani bekor qilish haqida matnda hech narsa yo‘q.",
+          "Aksincha, `hazırcevaplık` kasbiy hurmat bilan uyg‘unlashganda yuksak mahorat sifatida ta’riflanadi."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_c2_15_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "hard",
+      "text": "Akademik konferensiya va jonli savol-javob madaniyatiga oid ushbu C2 jumlani to‘g‘ri sintaktik tartibda yig‘ing («Zaldan kelgan o‘tkir metodologik e’tirozga himoyalanish refleksiga berilmasdan vazminlik bilan dosh berib, savolni qismlarga ajratib javobni mantiqiy tuzilmaga solish akademik munozara madaniyatida minbar mahoratining eng yorqin ko‘rsatkichidir»):",
+      "textRu": "Соберите предложение уровня C2 о культуре научной дискуссии и владении трибуной в правильном синтаксическом порядке:",
+      "orderedTokens": [
+        "Salondan gelen çetin bir yöntemsel itirazı",
+        "savunmacı bir reflekse kapılmadan soğukkanlılıkla göğüsleyip",
+        "soruyu bölerek yanıtı mantıksal bir bütünlük içinde yapılandırmak,",
+        "akademik tartışma kültüründe",
+        "kürsü hâkimiyetinin en belirgin göstergesidir"
+      ],
+      "acceptedAnswers": [
+        "Salondan gelen çetin bir yöntemsel itirazı savunmacı bir reflekse kapılmadan soğukkanlılıkla göğüsleyip soruyu bölerek yanıtı mantıksal bir bütünlük içinde yapılandırmak, akademik tartışma kültüründe kürsü hâkimiyetinin en belirgin göstergesidir.",
+        "Salondan gelen çetin bir yöntemsel itirazı savunmacı bir reflekse kapılmadan soğukkanlılıkla göğüsleyip soruyu bölerek yanıtı mantıksal bir bütünlük içinde yapılandırmak, akademik tartışma kültüründe kürsü hâkimiyetinin en belirgin göstergesidir"
+      ],
+      "explanation": "Avval tushum kelishigidagi to‘ldiruvchi (`Salondan gelen çetin bir yöntemsel itirazı`), so‘ng ravishdoshli harakat (`savunmacı bir reflekse kapılmadan soğukkanlılıkla göğüsleyip`), masdarli ega (`soruyu bölerek yanıtı ... yapılandırmak,`), soha ko‘rsatkichi (`akademik tartışma kültüründe`) va ot kesim (`kürsü hâkimiyetinin en belirgin göstergesidir`) keladi.",
+      "explanationRu": "Порядок: прямое дополнение → деепричастный оборот (`... göğüsleyip`) → инфинитивное подлежащее (`... yapılandırmak,`) → обстоятельство сферы (`akademik tartışma kültüründe`) → именное сказуемое (`... göstergesidir`).",
+      "wrongFeedback": "Tartib: 1) «Salondan gelen çetin bir yöntemsel itirazı» → 2) «savunmacı bir reflekse kapılmadan soğukkanlılıkla göğüsleyip» → 3) «soruyu bölerek yanıtı mantıksal bir bütünlük içinde yapılandırmak,» → 4) «akademik tartışma kültüründe» → 5) «kürsü hâkimiyetinin en belirgin göstergesidir».",
+      "wrongFeedbackRu": "Порядок: 1) «Salondan gelen çetin bir yöntemsel itirazı» → 2) «savunmacı bir reflekse kapılmadan soğukkanlılıkla göğüsleyip» → 3) «soruyu bölerek yanıtı mantıksal bir bütünlük içinde yapılandırmak,» → 4) «akademik tartışma kültüründe» → 5) «kürsü hâkimiyetinin en belirgin göstergesidir»."
+    },
+    "freePrompt": {
+      "id": "q_tr_c2_15_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 250,
+      "text": "«Xalqaro ilmiy kongressda samarali `eleştirel dinleyici` bo‘lish hamda minbarda o‘tkir `canlı soru-cevap` sessiyasini muvaffaqiyatli boshqarish uchun qanday tinglash va ritorik strategiyalar zarur?» mavzusida kamida 250 so‘zlik C2 darajasidagi tahliliy akademik maqola/hisobot yozing. Matningizda: 1) `anahtar savı yakalamak`, `vurgu değişimi`, `tonlama ipucu`, `konuşmacı çekincesi` va `dinleme notları` ning tinglashdagi o‘rnini ochib bering; 2) `doğrudan itiraz` bilan `örtük itiraz` hamda `yöntemsel / kuramsal / ampirik itiraz` turlarini qiyoslang; 3) `savunmacı refleks` ga tushmay `eleştiriyi göğüslemek`, `soruyu sahiplenmek`, `soruyu bölmek`, `yanıtı yapılandırmak`, `akademik nezaket` va `kürsü hâkimiyeti` tamoyillarini asoslang; 4) `bildiri / tebliğ`, `oturum / celse` kabi uslubiy dubletlarni to‘g‘ri qo‘llab, o‘zbekcha kalkalardan xoli yozing.",
+      "textRu": "Напишите аналитический академический текст уровня C2 (не менее 250 слов) о том, какие стратегии аудирования и риторики нужны для роли `eleştirel dinleyici` и успешного проведения острой сессии `canlı soru-cevap` на международной конференции. Раскройте роль `vurgu değişimi`, `tonlama ipucu`, `konuşmacı çekincesi`, сопоставьте `doğrudan` и `örtük itiraz`, а также стратегии `eleştiriyi göğüslemek`, `soruyu bölmek` и `kürsü hâkimiyeti` без калек.",
+      "contextSnippet": "Yordamchi akademik tayanchlar: «anında çözümleme ve dinleme notları» · «parantez içi açıklamalar ve konuşmacı çekincesi» · «doğrudan itiraz ile örtük itiraz arasındaki ince sınır» · «savunmacı reflekse kapılmadan yanıtı yapılandırmak»",
+      "sampleResponse": "Uluslararası bir bilimsel kongrede açılış bildirisini ya da yoğun tempolu bir paralel oturumu üst düzeyde izlemek, pasif bir duyma eyleminden çok bilinçli bir anında çözümleme sürecidir. Aktarım hızı yüksek ve süre kısıtlaması dar olan akademik sunumlarda eleştirel dinleyici, her cümleyi eksiksiz yazmaya çalışmak yerine yapılandırılmış dinleme notları aracılığıyla anahtar savı yakalamaya odaklanır. Bu noktada bölüm geçişleri, görsel veri sunumu ile sözlü yorum arasındaki uyum ve özellikle prozodik sinyaller belirleyici rol oynar. Konuşmacının kritik bir tezde yavaşlayarak yaptığı vurgu değişimi kadar, ses bükümünü alçaltıp parantez içi açıklama biçiminde dile getirdiği konuşmacı çekinceleri de son derece kıymetlidir. Zira bu tonlama ipuçları, araştırmanın en kırılgan sınırlarını ve birazdan alevlenebilecek tartışma eksenlerini önceden ele verir.\n\nCanlı soru-cevap aşamasına geçildiğinde ise dinleme ve konuşma becerileri tek bir sınavda birleşir. Salondan gelen eleştiriler her zaman aynı biçimde ortaya çıkmaz: Doğrudan itiraz, yöntemsel itirazı, kuramsal itirazı ya da ampirik itirazı açık bir dille masaya koyar; örtük itiraz ise çoğu kez nezaket kalıplarının ya da abartılı bir övgünün arkasına gizlenmiş sıkıştırıcı bir soru olarak belirir. Kırıcı üsluba kayan bir dinleyici müdahalesi karşısında konuşmacının düşebileceği en büyük tuzak, ani bir savunmacı reflekse kapılarak tartışmayı kişiselleştirmek ve konu dışına kaymaktır.\n\nGerçek kürsü hâkimiyeti, tam da bu gerilimli anlarda ortaya çıkar. Yetkin bir konuşmacı, eleştiriyi soğukkanlılıkla göğüsler, soruyu sahiplenerek mesleki saygıyı korur, belirsiz noktaları kısaca soruyu netleştirerek açar ve karmaşık soruları bölerek yanıtını maddeler hâlinde yapılandırır. Oturum başkanının zaman sınırını gözeterek tonu dengelemesi ve hızlandırılmış bir özetle oturumu toparlaması da sağlıklı bilimsel tartışma kültürünü pekiştirir. Böylece kürsüde yöneltilen keskin bir itiraz, savunmacı bir çatışmaya değil, oturum sonrası görüşmede olgunlaşan yeni akademik ortaklıklara kapı aralar.",
+      "rubricCriteria": [
+        {
+          "id": "c2_15_w_c1",
+          "labelUz": "Kamida 250 ta tabiiy akademik turkcha so‘z, aniq kompozitsion tuzilma va yuksak C2 registr saqlangan",
+          "labelRu": "Минимум 250 естественных академических турецких слов, чёткая композиция и высокий регистр C2"
+        },
+        {
+          "id": "c2_15_w_c2",
+          "labelUz": "Tinglash signallari (`vurgu değişimi`, `ses bükümü`, `tonlama ipucu`, `konuşmacı çekincesi`, `parantez içi açıklama`) chuqur tahlil qilingan",
+          "labelRu": "Глубоко проанализированы сигналы аудирования (`vurgu değişimi`, `ses bükümü`, `tonlama ipucu`, `konuşmacı çekincesi`)"
+        },
+        {
+          "id": "c2_15_w_c3",
+          "labelUz": "`Doğrudan / örtük itiraz`, `yöntemsel / kuramsal / ampirik itiraz` hamda `eleştiriyi göğüslemek`, `soruyu bölmek`, `kürsü hâkimiyeti` strategiyalari bog‘langan",
+          "labelRu": "Увязаны типы возражений (`doğrudan / örtük`, `yöntemsel / kuramsal / ampirik`) со стратегиями ответа (`eleştiriyi göğüslemek`, `soruyu bölmek`)"
+        },
+        {
+          "id": "c2_15_w_c4",
+          "labelUz": "O‘zbekcha konferensiya kalkalari (`rapor yapmak`, `kelime almak`, `duyuru kitabı`, `oturuş`) mutlaqo uchramaydi",
+          "labelRu": "Полностью отсутствуют кальки из узбекского (`rapor yapmak`, `kelime almak`, `duyuru kitabı`)"
+        }
+      ],
+      "explanation": "Namunaviy akademik tahlil (260+ so‘z) konferensiya tinglashning prozodik-pragmatik signallarini, ochiq va yashirin e’tirozlar tipologiyasini hamda `savunmacı refleks` siz `kürsü hâkimiyeti` strategiyasini tabiiy C2 turk tilida yoritib beradi.",
+      "explanationRu": "Образцовый текст (260+ слов) раскрывает просодические сигналы научного аудирования, типологию возражений и стратегию `kürsü hâkimiyeti` без оборонительного рефлекса на естественном академическом турецком языке."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_c2_15_trap",
+      "skillDomain": "listening",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek doktorant xalqaro kongress haqidagi hisobotida «Ochilish ma’ruzasini taqdim etgan professor zaldan so‘z navbatini olgan hamkasbining metodologik e’tirozini sovuqqonlik bilan qarshiladi, vaqtdan oshib ketmay sessiyani yakunladi» gapida to‘rtta L1 kalka va yalancı eş değer xatosiga yo‘l qo‘ydi. Mutlaqo to‘g‘ri akademik turkcha variantni tanlang:",
+      "textRu": "Докторант допустил четыре ошибки калькирования и ложных друзей в отчёте о научной конференции. Выберите академически безупречный вариант на турецком языке:",
+      "sentenceWithError": "Açılış duyurusu yapan profesör, salondan kelime sırası alan meslektaşının yöntemsel itirazına böbürlenerek cevap verdi ve vakitten geçmeden oturuşu kapattı.",
+      "options": [
+        "Açılış bildirisi sunan profesör, salondan söz sırası alan meslektaşının yöntemsel itirazını soğukkanlılıkla karşıladı ve süreyi aşmadan oturumu toparladı.",
+        "Açılış duyurusu sunan profesör, salondan kelime sırası alan meslektaşının yöntemsel itirazını böbürlenerek göğüsledi ve süreyi geçmeden oturuşu toparladı.",
+        "Açılış bildirisi yapan profesör, salondan soru sırası kapan meslektaşının yöntemsel sorusunu savunmacı refleksle karşıladı ve vakitten aşmadan celseyi kırdı.",
+        "Açılış raporu sunan profesör, salondan söz sırası alan meslektaşının yöntemsel itirazından konu dışına kaydı ve süreyi aşarak oturumu toparladı."
+      ],
+      "correctIndex": 0,
+      "explanation": "1) «Ochilish ma’ruzasini taqdim etgan» = `açılış bildirisi sunan` (`duyuru` — oddiy e’lon!); 2) «So‘z navbatini olgan» = `söz sırası alan` (`kelime sırası` — kalka!); 3) «E’tirozni sovuqqonlik bilan qarshiladi» = `itirazını soğukkanlılıkla karşıladı` (`böbürlenerek` — maqtanib!); 4) «Vaqtdan oshib ketmay sessiyani yakunladi» = `süreyi aşmadan oturumu toparladı` (`oturuş` — o‘tirish holati!).",
+      "explanationRu": "Точные академические коллокации: `açılış bildirisi sunan`, `söz sırası alan`, `itirazını soğukkanlılıkla karşıladı`, `süreyi aşmadan oturumu toparladı`.",
+      "explanations": [
+        "To‘g‘ri! Barcha to‘rtta konferensiya kollokatsiyasi va terminlari benuqson qo‘llangan.",
+        "`Duyuru`, `kelime sırası`, `böbürlenerek` va `oturuş` hanuz kalka va yalancı eş değer xatolarini saqlab qolgan.",
+        "`Savunmacı refleksle` asl mazmunga zid, `vakitten aşmadan` va `celseyi kırdı` esa g‘ayritabiiy birikmalardir.",
+        "`Açılış raporu`, `konu dışına kaydı` va `süreyi aşarak` asl mazmunni butunlay buzgan."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_c2_15_001",
+      "lemma": "açılış bildirisi",
+      "pos": "tamlama",
+      "uz": "ochilish ma’ruzasi (konferensiyani boshlab beruvchi bosh ilmiy chiqish)",
+      "ru": "вступительный доклад (пленарный)",
+      "exampleTr": "Sempozyumun açılış bildirisi, son on yılda yapay zekâ destekli metin çözümlemesinde yaşanan yöntemsel dönüşümü geniş bir çerçevede özetledi.",
+      "exampleUz": "Simpoziumning ochilish ma’ruzasi so‘nggi o‘n yilda sun’iy intellekt yordamidagi matn tahlilida ro‘y bergan metodologik o‘zgarishni keng doirada umumlashtirdi.",
+      "exampleRu": "Вступительный доклад симпозиума в широком контексте обобщил методологический сдвиг в анализе текстов с помощью искусственного интеллекта за последнее десятилетие.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_002",
+      "lemma": "çağrılı bildiri",
+      "pos": "tamlama",
+      "uz": "taklifli ma’ruza (tashkiliy qo‘mita taklifi bilan o‘qiladigan maxsus ma’ruza)",
+      "ru": "приглашённый доклад",
+      "exampleTr": "Kongre düzenleme kurulunun davetiyle sunulan çağrılı bildiri, disiplinler arası tartışma oturumlarına yön veren ana ekseni oluşturdu.",
+      "exampleUz": "Kongress tashkiliy qo‘mitasi taklifiga ko‘ra taqdim etilgan maxsus ma’ruza fanlararo muhokama sessiyalariga yo‘nalish beruvchi bosh o‘qni tashkil etdi.",
+      "exampleRu": "Приглашённый доклад, представленный по инициативе оргкомитета конгресса, задал главную ось междисциплинарных дискуссий.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_003",
+      "lemma": "ana konuşmacı",
+      "pos": "tamlama",
+      "uz": "asosiy ma’ruzachi (keynote speaker)",
+      "ru": "ключевой докладчик",
+      "exampleTr": "Ana konuşmacı, kırk dakikalık sunumunun ardından salondan yöneltilen son derece keskin kuramsal soruları ustalıkla karşıladı.",
+      "exampleUz": "Asosiy ma’ruzachi qirq daqiqalik chiqishidan so‘ng zaldan yo‘llangan o‘ta o‘tkir nazariy savollarga mahorat bilan javob qaytardi.",
+      "exampleRu": "После сорокаминутного выступления ключевой докладчик мастерски ответил на крайне острые теоретические вопросы из зала.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_004",
+      "lemma": "paralel oturum",
+      "pos": "tamlama",
+      "uz": "parallel sessiya (bir vaqtda turli zallarda o‘tadigan sho‘ba yig‘ilishi)",
+      "ru": "параллельная секция (сессия)",
+      "exampleTr": "Üç farklı salonda eş zamanlı yürütülen paralel oturumlarda genç araştırmacılar alan çalışması bulgularını sundular.",
+      "exampleUz": "Uchta turli zalda bir vaqtning o‘zida o‘tkazilgan parallel sessiyalarda yosh tadqiqotchilar dala tadqiqoti natijalarini taqdim etdilar.",
+      "exampleRu": "На параллельных секциях, проходивших одновременно в трёх залах, молодые исследователи представили результаты полевых исследований.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_005",
+      "lemma": "tartışmacı",
+      "pos": "isim",
+      "uz": "munozarachi, diskussant (ma’ruzani tahlil qilib tanqidiy mulohaza bildiruvchi olim)",
+      "ru": "дискуссант, оппонент в дискуссии",
+      "exampleTr": "Oturumdaki tartışmacı, üç bildirinin ortak kuramsal zayıflığını tek bir çarpıcı soruyla görünür hâle getirdi.",
+      "exampleUz": "Sessiyadagi munozarachi uchta ma’ruzaning umumiy nazariy zaifligini bitta ta’sirchan savol bilan yaqqol ko‘rsatib berdi.",
+      "exampleRu": "Дискуссант на сессии одним точным вопросом высветил общую теоретическую слабость трёх докладов.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_006",
+      "lemma": "oturum tutanağı",
+      "pos": "tamlama",
+      "uz": "sessiya bayonnomasi",
+      "ru": "протокол заседания (сессии)",
+      "exampleTr": "Soru-cevap bölümünde dile getirilen tüm yöntemsel çekinceler, kurul raporuna eklenmek üzere oturum tutanağına işlendi.",
+      "exampleUz": "Savol-javob qismida bildirilgan barcha metodologik e’tirozlar kengash hisobotiga ilova qilish uchun sessiya bayonnomasiga kiritildi.",
+      "exampleRu": "Все методологические оговорки, прозвучавшие в ходе вопросов и ответов, были внесены в протокол заседания для приложения к отчёту комиссии.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_007",
+      "lemma": "bildiri özeti",
+      "pos": "tamlama",
+      "uz": "ma’ruza tezisi (qisqa annotatsiya)",
+      "ru": "тезисы доклада, аннотация",
+      "exampleTr": "Dinleyiciler, sunuma girmeden önce el kitabındaki bildiri özetini inceleyerek konuşmacının ana hipotezini önceden kavramıştı.",
+      "exampleUz": "Tinglovchilar taqdimotga kirishdan avval dastur kitobchasidagi ma’ruza tezisini ko‘rib chiqib, ma’ruzachining asosiy farazini oldindan anglab olishgan edi.",
+      "exampleRu": "Ещё до начала выступления слушатели ознакомились с тезисами доклада в сборнике и заранее уловили основную гипотезу докладчика.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_008",
+      "lemma": "tam metin bildiri",
+      "pos": "tamlama",
+      "uz": "to‘liq matnli ma’ruza",
+      "ru": "полный текст доклада",
+      "exampleTr": "Sözlü sunumda zaman darlığı yüzünden atlanan ek regresyon tablolarının tam metin bildiride yayımlanacağı duyuruldu.",
+      "exampleUz": "Og‘zaki chiqishda vaqt tig‘izligi sababli tashlab ketilgan qo‘shimcha regressiya jadvallari to‘liq matnli ma’ruzada chop etilishi e’lon qilindi.",
+      "exampleRu": "Было объявлено, что дополнительные таблицы регрессии, пропущенные в устном докладе из-за нехватки времени, выйдут в полном тексте доклада.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_009",
+      "lemma": "bildiri kitabı",
+      "pos": "tamlama",
+      "uz": "konferensiya materiallari to‘plami",
+      "ru": "сборник материалов конференции",
+      "exampleTr": "Hakem değerlendirmesinden geçen tüm çalışmalar, konferansın ardından uluslararası indeksli bildiri kitabında okurla buluştu.",
+      "exampleUz": "Taqrizdan muvaffaqiyatli o‘tgan barcha ishlar konferensiyadan so‘ng xalqaro indekslangan ma’ruzalar to‘plamida o‘quvchilarga taqdim etildi.",
+      "exampleRu": "Все прошедшие рецензирование работы после конференции вышли в сборнике материалов, индексируемом в международных базах.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_010",
+      "lemma": "kongre bildirisi",
+      "pos": "tamlama",
+      "uz": "kongress ma’ruzasi",
+      "ru": "доклад на конгрессе",
+      "exampleTr": "Dinlediğimiz kongre bildirisi, veriye dayalı argümanlarıyla önceki oturumda savunulan kuramsal modeli doğrudan sorgulamaktaydı.",
+      "exampleUz": "Biz tinglagan kongress ma’ruzasi dalillarga tayangan argumentlari bilan avvalgi sessiyada ilgari surilgan nazariy modelni bevosita shubha ostiga oldi.",
+      "exampleRu": "Прослушанный нами доклад на конгрессе своими основанными на данных аргументами напрямую ставил под сомнение теоретическую модель из предыдущей сессии.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_011",
+      "lemma": "sunum akışı",
+      "pos": "tamlama",
+      "uz": "taqdimot mantig‘i va ketma-ketligi",
+      "ru": "ход (логика) презентации",
+      "exampleTr": "Dinleyicinin dikkatini canlı tutabilmek için sunum akışı, sorundan bulguya ve kuramsal yoruma doğru kesintisiz ilerlemelidir.",
+      "exampleUz": "Tinglovchi e’tiborini jonli ushlab turish uchun taqdimot ketma-ketligi muammodan natijaga va nazariy talqinga tomon uzluksiz borishi lozim.",
+      "exampleRu": "Чтобы удерживать внимание аудитории, ход презентации должен непрерывно вести от проблемы к результатам и их теоретической интерпретации.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_012",
+      "lemma": "görsel veri sunumu",
+      "pos": "tamlama",
+      "uz": "ma’lumotlarni vizual taqdim etish",
+      "ru": "визуальная подача данных",
+      "exampleTr": "Aşırı karmaşık grafikler yerine sade bir görsel veri sunumu tercih edildiğinde dinleyiciler eğilim kırılmasını anında yakalayabilir.",
+      "exampleUz": "Haddan ortiq murakkab grafiklar o‘rniga sodda vizual ma’lumot taqdimoti tanlanganda tinglovchilar tendensiya burilishini darhol ilg‘ay oladi.",
+      "exampleRu": "Когда вместо перегруженных графиков выбирается ясная визуальная подача данных, слушатели мгновенно улавливают перелом тенденции.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_013",
+      "lemma": "dinleyici tepkisi",
+      "pos": "tamlama",
+      "uz": "tinglovchilar reaksiyasi (munosabati)",
+      "ru": "реакция аудитории",
+      "exampleTr": "Konuşmacı tartışmalı bir veri paylaştığı anda salondan yükselen mırıltılar, ani bir dinleyici tepkisinin habercisiydi.",
+      "exampleUz": "Ma’ruzachi bahsli ma’lumotni o‘rtoqlashgan zahoti zaldan ko‘tarilgan shivir-shivirlar keskin tinglovchi reaksiyasidan darak berdi.",
+      "exampleRu": "В тот момент, когда докладчик привёл спорные данные, прокатившийся по залу ропот стал предвестником острой реакции аудитории.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_014",
+      "lemma": "katılımcı sorusu",
+      "pos": "tamlama",
+      "uz": "ishtirokchi savoli",
+      "ru": "вопрос участника",
+      "exampleTr": "Arka sıradan yöneltilen tek bir katılımcı sorusu, sunumda üstü kapalı geçilen örneklem sorununu tartışmanın merkezine taşıdı.",
+      "exampleUz": "Orqa qatordan berilgan bitta ishtirokchi savoli taqdimotda bilinar-bilinmas o‘tib ketilgan tanlama muammosini bahs markaziga olib chiqdi.",
+      "exampleRu": "Один вопрос участника из заднего ряда вывел в центр дискуссии проблему выборки, вскользь затронутую в докладе.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_015",
+      "lemma": "sözlü müdahale",
+      "pos": "tamlama",
+      "uz": "og‘zaki aralashuv (replika yoki izoh bilan suhbatga qo‘shilish)",
+      "ru": "устная реплика, вмешательство в дискуссию",
+      "exampleTr": "Oturum başkanı, sunumun bütünlüğünü bozan zamansız bir sözlü müdahaleyi nezaketle durdurarak soru-cevap kısmına erteledi.",
+      "exampleUz": "Sessiya raisi taqdimot yaxlitligini buzgan bemavrid og‘zaki aralashuvni odob bilan to‘xtatib, savol-javob qismiga qoldirdi.",
+      "exampleRu": "Председатель сессии вежливо остановил несвоевременную устную реплику, нарушавшую цельность доклада, и перенёс её на время вопросов.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_016",
+      "lemma": "tartışma oturumu",
+      "pos": "tamlama",
+      "uz": "munozara sessiyasi",
+      "ru": "дискуссионная сессия",
+      "exampleTr": "Günün kapanışında düzenlenen tartışma oturumu, farklı ekollerden gelen uzmanların tezlerini yüz yüze sınamasına olanak tanıdı.",
+      "exampleUz": "Kun yakunida o‘tkazilgan munozara sessiyasi turli ilmiy maktablardan kelgan mutaxassislarga o‘z tezislarini yuzma-yuz sinash imkonini berdi.",
+      "exampleRu": "Состоявшаяся в завершение дня дискуссионная сессия позволила представителям разных школ напрямую проверить свои тезисы в споре.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_017",
+      "lemma": "soru yağmuru",
+      "pos": "tamlama",
+      "uz": "savollar yomg‘iri (ketma-ket yog‘ilgan ko‘plab o‘tkir savollar)",
+      "ru": "шквал вопросов",
+      "exampleTr": "Veri setinin kamuoyuna açık olmadığı anlaşılınca konuşmacı salondan gelen yoğun bir soru yağmuruna tutuldu.",
+      "exampleUz": "Ma’lumotlar bazasi ochiq emasligi ma’lum bo‘lgach, ma’ruzachi zaldan yog‘ilgan keskin savollar yomg‘iri ostida qoldi.",
+      "exampleRu": "Как только выяснилось, что массив данных не опубликован, на докладчика обрушился шквал вопросов из зала.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_018",
+      "lemma": "çetin soru",
+      "pos": "tamlama",
+      "uz": "mushkul, o‘tkir savol",
+      "ru": "каверзный, сложный вопрос",
+      "exampleTr": "Deneyimli akademisyen, en çetin soruyu bile kısa bir duraklamanın ardından soğukkanlı ve yapılandırılmış bir yanıta dönüştürebildi.",
+      "exampleUz": "Tajribali olim eng mushkul savolni ham qisqa pauzadan so‘ng vazmin va tizimli javobga aylantira oldi.",
+      "exampleRu": "Опытный учёный сумел после короткой паузы дать хладнокровный и структурированный ответ даже на самый сложный вопрос.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_019",
+      "lemma": "sıkıştırıcı soru",
+      "pos": "tamlama",
+      "uz": "tang ahvolga soluvchi, qistovchi savol",
+      "ru": "припирающий к стенке, острый вопрос",
+      "exampleTr": "Dinleyici kitlesindeki uzmanlardan biri, modelin dış geçerliğini hedef alan sıkıştırıcı bir soruyla konuşmacıyı sınadı.",
+      "exampleUz": "Tinglovchilar orasidagi mutaxassislardan biri modelning tashqi validligini nishonga olgan qistovchi savol bilan ma’ruzachini sinadi.",
+      "exampleRu": "Один из специалистов в аудитории проверил докладчика острым вопросом, бьющим по внешней валидности модели.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_020",
+      "lemma": "açık uçlu soru",
+      "pos": "tamlama",
+      "uz": "ochiq savol (keng tahliliy javob talab qiluvchi savol)",
+      "ru": "открытый вопрос",
+      "exampleTr": "Konuşmacının ufkunu açan açık uçlu bir soru, dar bir teknik ayrıntı yerine bulgunun kuramsal sonuçlarını tartışmaya taşıdı.",
+      "exampleUz": "Ma’ruzachi dunyoqarashini kengaytiruvchi ochiq savol tor texnik tafsilot o‘rniga natijaning nazariy oqibatlarini muhokamaga olib chiqdi.",
+      "exampleRu": "Открытый вопрос, расширяющий перспективу докладчика, перевёл разговор с узкой технической детали на теоретические следствия выводов.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_021",
+      "lemma": "kapalı uçlu soru",
+      "pos": "tamlama",
+      "uz": "yopiq savol (qisqa va aniq «ha/yo‘q» yoki konkret fakt talab qiluvchi savol)",
+      "ru": "закрытый вопрос",
+      "exampleTr": "Tartışmacı, kaçamak yanıtlara fırsat vermemek için kasıtlı olarak tek bir veri noktasına odaklı kapalı uçlu bir soru sordu.",
+      "exampleUz": "Munozarachi qochirim javoblarga imkon qoldirmaslik uchun ataylab yagona ma’lumot nuqtasiga qaratilgan yopiq savol berdi.",
+      "exampleRu": "Чтобы не оставить пространства для уклончивых ответов, дискуссант намеренно задал закрытый вопрос по одному конкретному показателю.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_022",
+      "lemma": "eleştirel itiraz",
+      "pos": "tamlama",
+      "uz": "tanqidiy e’tiroz",
+      "ru": "критическое возражение",
+      "exampleTr": "Salondan gelen her eleştirel itirazı dikkatle not alan araştırmacı, makalesini dergiye göndermeden önce iki önemli açığı kapattı.",
+      "exampleUz": "Zaldan tushgan har bir tanqidiy e’tirozni sinchiklab yozib olgan tadqiqotchi maqolasini jurnalga yuborishdan avval ikki muhim kamchilikni bartaraf etdi.",
+      "exampleRu": "Тщательно записав каждое критическое возражение из зала, исследователь устранил два серьёзных пробела до отправки статьи в журнал.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_023",
+      "lemma": "doğrudan itiraz",
+      "pos": "tamlama",
+      "uz": "ochiq, to‘g‘ridan-to‘g‘ri e’tiroz",
+      "ru": "прямое возражение",
+      "exampleTr": "Kıdemli profesör, dolaylı nezaket ifadelerine sığınmaksızın temel varsayımın hatalı olduğunu belirterek doğrudan itiraz yöneltti.",
+      "exampleUz": "Tajribali professor bilvosita mulozamat iboralariga o‘tirmasdan, asosiy faraz xato ekanini aytib to‘g‘ridan-to‘g‘ri e’tiroz bildirdi.",
+      "exampleRu": "Опытный профессор, не прибегая к обинякам вежливости, заявил об ошибочности базовой посылки и выдвинул прямое возражение.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_024",
+      "lemma": "örtük itiraz",
+      "pos": "tamlama",
+      "uz": "yashirin, parda ortidagi e’tiroz",
+      "ru": "скрытое (имплицитное) возражение",
+      "exampleTr": "Akademik dinlemede incelikli bir soru cümlesinin arkasına gizlenmiş örtük itirazı sezmek, ileri düzey pragmatika becerisi ister.",
+      "exampleUz": "Akademik tinglashda nazokatli savol gapi ortiga yashirilgan pinhona e’tirozni ilg‘ash yuqori darajali pragmatika mahoratini talab qiladi.",
+      "exampleRu": "Уловить в академическом аудировании скрытое возражение, замаскированное под вежливый вопрос, требует высокого уровня прагматической компетенции.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_025",
+      "lemma": "yöntemsel itiraz",
+      "pos": "tamlama",
+      "uz": "metodologik e’tiroz",
+      "ru": "методологическое возражение",
+      "exampleTr": "Kontrol grubunun eşleştirilme biçimine yöneltilen yöntemsel itiraz, araştırmacıyı istatistiksel sağlamlık testlerini ekrana yansıtmaya yöneltti.",
+      "exampleUz": "Nazorat guruhini saralash usuliga qaratilgan metodologik e’tiroz tadqiqotchini statistik barqarorlik sinovlarini ekranga chiqarishga undadi.",
+      "exampleRu": "Методологическое возражение по поводу формирования контрольной группы побудило исследователя вывести на экран тесты статистической устойчивости.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_026",
+      "lemma": "kuramsal itiraz",
+      "pos": "tamlama",
+      "uz": "nazariy e’tiroz",
+      "ru": "теоретическое возражение",
+      "exampleTr": "Kuramsal itiraz, sunulan sayısal bulgulardan çok o bulguların hangi kavramsal modelle açıklandığını hedef almaktaydı.",
+      "exampleUz": "Nazariy e’tiroz keltirilgan raqamli natijalardan ko‘ra o‘sha natijalar qaysi konseptual model bilan izohlanganini nishonga olgan edi.",
+      "exampleRu": "Теоретическое возражение было направлено не столько против самих численных данных, сколько против концептуальной модели их объяснения.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_027",
+      "lemma": "ampirik itiraz",
+      "pos": "tamlama",
+      "uz": "empirik e’tiroz (amaliy dalil va ma’lumotlarga tayangan qarshi fikr)",
+      "ru": "эмпирическое возражение",
+      "exampleTr": "Başka bir ülkede yürütülen güncel saha verilerini paylaşan katılımcı, konuşmacının genellemesine güçlü bir ampirik itiraz sundu.",
+      "exampleUz": "Boshqa mamlakatda o‘tkazilgan yangi dala ma’lumotlarini keltirgan ishtirokchi ma’ruzachining umumlashtirishiga kuchli empirik e’tiroz bildirdi.",
+      "exampleRu": "Участник, приведший свежие полевые данные из другой страны, выдвинул весомое эмпирическое возражение против обобщения докладчика.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_028",
+      "lemma": "mikrofonu devralmak",
+      "pos": "fiil",
+      "uz": "mikrofonni qo‘lga olmoq (navbatdagi so‘zlovchi sifatida nutqni boshlamoq)",
+      "ru": "взять микрофон, перенять слово",
+      "exampleTr": "Oturum başkanının kısa takdiminin ardından mikrofonu devralan araştırmacı, doğrudan temel araştırma sorusunu yansıtarak söze girdi.",
+      "exampleUz": "Sessiya raisining qisqa tanishtiruvidan so‘ng mikrofonni qo‘lga olgan tadqiqotchi bevosita asosiy tadqiqot savolini ekranga chiqarib so‘z boshladi.",
+      "exampleRu": "Взяв микрофон после краткого представления председателя, исследователь сразу вывел на экран главный исследовательский вопрос.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_029",
+      "lemma": "söz sırası almak",
+      "pos": "fiil",
+      "uz": "so‘z navbatini olmoq",
+      "ru": "записаться на выступление, получить очередь высказаться",
+      "exampleTr": "Salonun ön bölümünde el kaldırıp söz sırası alan genç akademisyen, metodolojiye ilişkin iki ardışık soru yöneltti.",
+      "exampleUz": "Zalning old qismida qo‘l ko‘tarib so‘z navbatini olgan yosh olim metodologiyaga oid ketma-ket ikkita savol berdi.",
+      "exampleRu": "Молодой учёный, поднявший руку в первом ряду и получивший очередь высказаться, задал два последовательных вопроса о методологии.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_030",
+      "lemma": "oturumu toparlamak",
+      "pos": "fiil",
+      "uz": "sessiyani yakunlab umumlashtirmoq",
+      "ru": "подвести итог сессии",
+      "exampleTr": "Kalan beş dakikada oturumu toparlamak isteyen başkan, farklı görüşlerin kesiştiği üç ortak ekseni kısaca hatırlattı.",
+      "exampleUz": "Qolgan besh daqiqada sessiyani yakunlamoqchi bo‘lgan rais turli qarashlar kesishgan uchta umumiy yo‘nalishni qisqacha eslatib o‘tdi.",
+      "exampleRu": "Стремясь подвести итог сессии за оставшиеся пять минут, председатель кратко напомнил о трёх общих линиях пересечения разных позиций.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_031",
+      "lemma": "süreyi aşmak",
+      "pos": "fiil",
+      "uz": "ajratilgan vaqtdan oshib ketmoq",
+      "ru": "превысить регламент (отведённое время)",
+      "exampleTr": "Kuramsal girişi gereğinden fazla uzatınca süreyi aşan konuşmacı, asıl bulgularını hızla özetlemek zorunda kaldı.",
+      "exampleUz": "Nazariy kirishni me’yoridan ortiq cho‘zib yuborib vaqtdan oshib ketgan ma’ruzachi asosiy natijalarini shoshilinch umumlashtirishga majbur bo‘ldi.",
+      "exampleRu": "Затянув теоретическое введение и превысив регламент, докладчик был вынужден спешно пересказывать главные результаты.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_032",
+      "lemma": "süre kısıtlaması",
+      "pos": "tamlama",
+      "uz": "vaqt cheklovi, reglament",
+      "ru": "ограничение по времени, регламент",
+      "exampleTr": "Sıkı bir süre kısıtlaması altında yapılan uluslararası panellerde her konuşmacının ana savını ilk üç dakikada netleştirmesi beklenir.",
+      "exampleUz": "Qat’iy vaqt cheklovi ostida o‘tadigan xalqaro panellarda har bir ma’ruzachi bosh tezisini ilk uch daqiqada aniq bayon etishi kutiladi.",
+      "exampleRu": "На международных панелях со строгим ограничением по времени от каждого докладчика ждут чёткой формулировки главного тезиса в первые три минуты.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_033",
+      "lemma": "zaman sınırı",
+      "pos": "tamlama",
+      "uz": "vaqt chegarasi",
+      "ru": "временной предел, лимит времени",
+      "exampleTr": "Moderatör, her soru için doksan saniyelik zaman sınırı koyarak tek bir katılımcının tartışmayı tekelleştirmesini engelledi.",
+      "exampleUz": "Moderator har bir savol uchun to‘qson soniyalik vaqt chegarasi belgilab, bitta ishtirokchining bahsni yakkalab olishining oldini oldi.",
+      "exampleRu": "Установив лимит времени в девяносто секунд на каждый вопрос, модератор не позволил одному участнику монополизировать дискуссию.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_034",
+      "lemma": "hızlandırılmış özet",
+      "pos": "tamlama",
+      "uz": "tezlashtirilgan qisqa xulosa",
+      "ru": "ускоренное резюме",
+      "exampleTr": "Süre uyarı kartı kalktığında konuşmacı son üç slaytı atlayarak dinleyicilere net bir hızlandırılmış özet sundu.",
+      "exampleUz": "Vaqt ogohlantirish kartochkasi ko‘tarilganda ma’ruzachi oxirgi uch slaydni o‘tkazib yuborib, tinglovchilarga aniq tezlashtirilgan xulosa taqdim etdi.",
+      "exampleRu": "Когда подняли карточку с предупреждением о времени, докладчик пропустил три последних слайда и дал аудитории чёткое ускоренное резюме.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_035",
+      "lemma": "canlı soru-cevap",
+      "pos": "tamlama",
+      "uz": "jonli savol-javob",
+      "ru": "живая сессия вопросов и ответов",
+      "exampleTr": "Önceden yazılı gönderilen soruların yanında açılan canlı soru-cevap bölümü, oturuma gerçek bir entelektüel dinamizm kazandırdı.",
+      "exampleUz": "Oldindan yozma yuborilgan savollar qatorida ochilgan jonli savol-javob bo‘limi sessiyaga haqiqiy intellektual jo‘shqinlik baxsh etdi.",
+      "exampleRu": "Открытая наряду с заранее присланными вопросами живая сессия вопросов и ответов придала заседанию подлинную интеллектуальную динамику.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_036",
+      "lemma": "dinleyici müdahalesi",
+      "pos": "tamlama",
+      "uz": "tinglovchi aralashuvi",
+      "ru": "вмешательство слушателя",
+      "exampleTr": "Beklenmedik bir dinleyici müdahalesi, sunumda yalnızca dipnot düzeyinde kalan bir tarihsel belgenin önemini bir anda öne çıkardı.",
+      "exampleUz": "Kutilmagan tinglovchi aralashuvi taqdimotda faqat izoh darajasida tilga olingan tarixiy hujjatning ahamiyatini bir zumda oldingi planga chiqardi.",
+      "exampleRu": "Неожиданное вмешательство слушателя мгновенно выдвинуло на первый план значимость исторического документа, упомянутого лишь в сноске.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_037",
+      "lemma": "salondan gelen eleştiri",
+      "pos": "tamlama",
+      "uz": "zaldan kelgan tanqid",
+      "ru": "критика из зала",
+      "exampleTr": "Konuşmacı, salondan gelen eleştiriyi kişisel bir saldırı gibi algılamak yerine çalışmasını olgunlaştıran bir katkı olarak selamladı.",
+      "exampleUz": "Ma’ruzachi zaldan kelgan tanqidni shaxsiy hujum deb qabul qilish o‘rniga ishini kamolga yetkazuvchi hissa sifatida kutib oldi.",
+      "exampleRu": "Вместо того чтобы воспринимать критику из зала как личный выпад, докладчик приветствовал её как вклад, совершенствующий его работу.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_038",
+      "lemma": "eleştiriyi göğüslemek",
+      "pos": "deyim",
+      "uz": "tanqidga mardonavor dosh bermoq (vazminlik bilan qarshi turmoq)",
+      "ru": "стойко выдержать критику",
+      "exampleTr": "İstatistiksel modelin zayıf yönlerine yönelen sert eleştiriyi göğüslemek için güçlü bir kuramsal hazırlık ve veri hâkimiyeti gerekir.",
+      "exampleUz": "Statistik modelning zaif tomonlariga qaratilgan keskin tanqidga dosh berish uchun kuchli nazariy tayyorgarlik va ma’lumotlarni mukammal bilish talab etiladi.",
+      "exampleRu": "Чтобы стойко выдержать жёсткую критику слабых сторон статистической модели, требуются серьёзная теоретическая подготовка и безупречное владение данными.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_039",
+      "lemma": "itirazı karşılamak",
+      "pos": "fiil",
+      "uz": "e’tirozga asosli javob bermoq (uni bartaraf etmoq)",
+      "ru": "парировать (ответить на) возражение",
+      "exampleTr": "Araştırmacı, karşılaştırmalı ek bir tablo açarak örneklem yanlılığına dair itirazı verilerle ikna edici biçimde karşıladı.",
+      "exampleUz": "Tadqiqotchi qo‘shimcha qiyosiy jadvalni ochib, tanlama og‘ishiga oid e’tirozga dalillar bilan ishonarli javob berdi.",
+      "exampleRu": "Открыв дополнительную сравнительную таблицу, исследователь убедительно парировал данными возражение о смещении выборки.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_040",
+      "lemma": "soruyu sahiplenmek",
+      "pos": "fiil",
+      "uz": "savolning ahamiyatini tan olib unga jiddiy yondashmoq",
+      "ru": "принять вопрос всерьёз, признать его значимость",
+      "exampleTr": "Konuşmacının soruyu sahiplenip kendi sınırlılıklarını açık yüreklilikle paylaşması, salondaki güven iklimini belirgin biçimde artırdı.",
+      "exampleUz": "Ma’ruzachining savolni jiddiy qabul qilib o‘z cheklovlarini ochiq-oydin tan olishi zaldagi ishonch muhitini sezilarli kuchaytirdi.",
+      "exampleRu": "То, что докладчик принял вопрос всерьёз и откровенно обозначил собственные ограничения, заметно укрепило атмосферу доверия в зале.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_041",
+      "lemma": "soruyu bölmek",
+      "pos": "fiil",
+      "uz": "murakkab savolni qismlarga ajratib javob bermoq",
+      "ru": "разбить вопрос на части",
+      "exampleTr": "Aynı anda üç ayrı boyuta değinen uzun müdahale karşısında konuşmacı, soruyu bölerek her parçaya ayrı açıklık getirdi.",
+      "exampleUz": "Bir vaqtning o‘zida uchta alohida jihatga daxldor uzun savol qarshisida ma’ruzachi uni qismlarga bo‘lib, har biriga alohida aniqlik kiritdi.",
+      "exampleRu": "Столкнувшись с длинным вопросом, затрагивающим сразу три аспекта, докладчик разбил его на части и отдельно прояснил каждый пункт.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_042",
+      "lemma": "soruyu netleştirmek",
+      "pos": "fiil",
+      "uz": "savolni aniqlashtirmoq",
+      "ru": "уточнить вопрос",
+      "exampleTr": "Yanlış bir eksene kaymamak için yanıta başlamadan önce kısa bir teyit cümlesiyle soruyu netleştirmek her zaman en güvenli yoldur.",
+      "exampleUz": "Noto‘g‘ri yo‘nalishga og‘ib ketmaslik uchun javobni boshlashdan avval qisqa tasdiqlovchi gap bilan savolni aniqlashtirib olish eng ishonchli yo‘ldir.",
+      "exampleRu": "Чтобы не уйти в сторону, всегда надёжнее перед ответом уточнить вопрос короткой переспрашивающей фразой.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_043",
+      "lemma": "yanıtı yapılandırmak",
+      "pos": "fiil",
+      "uz": "javobni mantiqiy tuzilmaga solmoq",
+      "ru": "структурировать ответ",
+      "exampleTr": "Önce ana hükmü verip ardından iki somut kanıtla yanıtı yapılandırmak, yoğun bir salonda mesajın dağılmasını önler.",
+      "exampleUz": "Avval asosiy xulosani aytib, so‘ngra ikkita aniq dalil bilan javobni tuzilmaga solish gavjum zalda fikrning sochilib ketishini oldini oladi.",
+      "exampleRu": "Структурирование ответа по схеме «сначала главный тезис, затем два конкретных аргумента» не даёт мысли рассеяться в переполненном зале.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_044",
+      "lemma": "kısa ve öz yanıt",
+      "pos": "tamlama",
+      "uz": "qisqa va lo‘nda javob",
+      "ru": "краткий и содержательный ответ",
+      "exampleTr": "Oturumun son dakikalarında verilen kısa ve öz yanıt, gereksiz dolambaçlara girmeden dinleyicinin temel merakını tam olarak giderdi.",
+      "exampleUz": "Sessiyaning so‘nggi daqiqalarida berilgan qisqa va lo‘nda javob ortiqcha cho‘zmasdan tinglovchining asosiy qiziqishini to‘liq qondirdi.",
+      "exampleRu": "Краткий и содержательный ответ в последние минуты сессии без лишних отступлений полностью удовлетворил главный интерес слушателя.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_045",
+      "lemma": "konu dışına kaymak",
+      "pos": "fiil",
+      "uz": "mavzudan chetga og‘ib ketmoq",
+      "ru": "уклониться от темы, уйти в сторону",
+      "exampleTr": "Tarihsel bir anekdot yüzünden tartışma konu dışına kaymaya başlayınca başkan sözü yeniden ana kuramsal çerçeveye çekti.",
+      "exampleUz": "Tarixiy bir voqea sababli bahs mavzudan chetga og‘a boshlaganda rais suhbatni yana asosiy nazariy doiraga qaytardi.",
+      "exampleRu": "Когда дискуссия из-за исторического отступления начала уклоняться от темы, председатель вернул разговор в основное теоретическое русло.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_046",
+      "lemma": "eksenden sapmak",
+      "pos": "fiil",
+      "uz": "asosiy o‘qdan (yo‘nalishdan) og‘moq",
+      "ru": "отклониться от основной линии",
+      "exampleTr": "İleri düzey dinleyiciler, konuşmacının ne zaman eksenden saptığını ve ne zaman asıl argümana geri döndüğünü geçiş işaretlerinden anlar.",
+      "exampleUz": "Yuqori darajali tinglovchilar ma’ruzachi qachon asosiy yo‘nalishdan og‘ganini va qachon bosh dalilga qaytganini o‘tish ishoralaridan bilib oladi.",
+      "exampleRu": "Продвинутые слушатели по дискурсивным маркерам легко определяют, когда докладчик отклонился от основной линии и когда вернулся к главному аргументу.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_047",
+      "lemma": "tartışmayı derinleştirmek",
+      "pos": "fiil",
+      "uz": "munozarani chuqurlashtirmoq",
+      "ru": "углубить дискуссию",
+      "exampleTr": "Yüzeysel yargıları bir kenara bırakıp kavramsal ayrımlara odaklanan soru, oturumdaki tartışmayı kayda değer biçimde derinleştirdi.",
+      "exampleUz": "Yuzaki baholarni chetga surib konseptual farqlarga e’tibor qaratgan savol sessiyadagi munozarani sezilarli darajada chuqurlashtirdi.",
+      "exampleRu": "Вопрос, оставивший в стороне поверхностные оценки и сосредоточенный на концептуальных различиях, заметно углубил дискуссию на сессии.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_048",
+      "lemma": "tartışmayı alevlendirmek",
+      "pos": "fiil",
+      "uz": "bahsni qizdirmoq, keskinlashtirmoq",
+      "ru": "разжечь (накалить) дискуссию",
+      "exampleTr": "İki rakip araştırma grubunun çelişen verilerini art arda göstermesi, salondaki kuramsal tartışmayı bir anda alevlendirdi.",
+      "exampleUz": "Ikki raqib tadqiqot guruhining bir-biriga zid ma’lumotlarini ketma-ket ko‘rsatishi zaldagi nazariy bahsni bir zumda qizdirib yubordi.",
+      "exampleRu": "Последовательная демонстрация противоречивых данных двух конкурирующих исследовательских групп мгновенно накалила теоретический спор в зале.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_049",
+      "lemma": "tartışmayı yatıştırmak",
+      "pos": "fiil",
+      "uz": "keskinlashgan bahsni yumshatmoq, tinchitmoq",
+      "ru": "разрядить (успокоить) дискуссию",
+      "exampleTr": "Seslerin yükseldiği gergin bir anda oturum başkanı ortak metodolojik zemini vurgulayarak tartışmayı ustaca yatıştırdı.",
+      "exampleUz": "Ovozlar balandlashgan tarang lahzada sessiya raisi umumiy metodologik zaminni ta’kidlab bahsni mahorat bilan yumshatdi.",
+      "exampleRu": "В напряжённый момент, когда зазвучали повышенные тона, председатель мастерски разрядил дискуссию, подчеркнув общую методологическую базу.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_050",
+      "lemma": "tonu dengelemek",
+      "pos": "fiil",
+      "uz": "nutq ohangini muvozanatga keltirmoq",
+      "ru": "уравновесить тон",
+      "exampleTr": "Sert bir kuramsal eleştiri yöneltirken bile mesleki saygı ifadeleriyle tonu dengelemek, verimli akademik diyalogun ön koşuludur.",
+      "exampleUz": "Keskin nazariy tanqid bildirayotganda ham kasbiy hurmat iboralari bilan ohangni muvozanatga keltirish samarali akademik muloqotning dastlabki shartidir.",
+      "exampleRu": "Умение уравновесить тон выражениями профессионального уважения даже при жёсткой теоретической критике — непременное условие плодотворного диалога.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_051",
+      "lemma": "akademik nezaket",
+      "pos": "tamlama",
+      "uz": "akademik odob va nazokat",
+      "ru": "академическая вежливость (корректность)",
+      "exampleTr": "Fikir ayrılıklarının en keskin olduğu anlarda dahi akademik nezaket sınırlarını korumak, bilimsel topluluğun ortak erdemidir.",
+      "exampleUz": "Fikrlar tafovuti eng keskin bo‘lgan lahzalarda ham akademik odob chegaralarini saqlash ilmiy jamoaning umumiy fazilatidir.",
+      "exampleRu": "Соблюдение границ академической корректности даже в моменты самых острых разногласий является общей добродетелью научного сообщества.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_052",
+      "lemma": "mesleki saygı",
+      "pos": "tamlama",
+      "uz": "kasbiy hurmat",
+      "ru": "профессиональное уважение",
+      "exampleTr": "Konuşmacının rakip ekolün öncü çalışmalarına mesleki saygı çerçevesinde atıf yapması, dinleyiciler üzerinde olumlu bir izlenim bıraktı.",
+      "exampleUz": "Ma’ruzachining raqib maktabning peshqadam tadqiqotlariga kasbiy hurmat doirasida havola berishi tinglovchilarda ijobiy taassurot qoldirdi.",
+      "exampleRu": "То, что докладчик с профессиональным уважением сослался на пионерские труды конкурирующей школы, произвело на аудиторию благоприятное впечатление.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_053",
+      "lemma": "eleştirel geri bildirim",
+      "pos": "tamlama",
+      "uz": "tanqidiy fikr-mulohaza (qayta aloqa)",
+      "ru": "критическая обратная связь",
+      "exampleTr": "Konferans ortamının en değerli kazancı, henüz yayımlanmamış bir taslağa alanında yetkin meslektaşlardan anında eleştirel geri bildirim alabilmektir.",
+      "exampleUz": "Konferensiya muhitining eng qimmatli yutug‘i hali chop etilmagan qoralamaga soha bilimdoni bo‘lgan hamkasblardan darhol tanqidiy fikr-mulohaza olishdir.",
+      "exampleRu": "Главнейшая ценность конференции состоит в возможности мгновенно получить критическую обратную связь по неопубликованной рукописи от компетентных коллег.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_054",
+      "lemma": "yapıcı itiraz",
+      "pos": "tamlama",
+      "uz": "konstruktiv (bunyodkor) e’tiroz",
+      "ru": "конструктивное возражение",
+      "exampleTr": "Eksikliği belirtmekle kalmayıp alternatif bir ölçüm öneren her yapıcı itiraz, bilimsel üretimi ileri taşır.",
+      "exampleUz": "Kamchilikni ko‘rsatish bilan cheklanmay, muqobil o‘lchov taklif etuvchi har bir konstruktiv e’tiroz ilmiy natijani olg‘a siljitadi.",
+      "exampleRu": "Каждое конструктивное возражение, не только указывающее на пробел, но и предлагающее альтернативный способ измерения, двигает науку вперёд.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_055",
+      "lemma": "kırıcı üslup",
+      "pos": "tamlama",
+      "uz": "ranjituvchi, qo‘pol ohang va uslub",
+      "ru": "обидный, резкий тон (стиль)",
+      "exampleTr": "İçerik bakımından haklı bile olsa kırıcı üslup taşıyan müdahaleler, akademik tartışmanın odak noktasını kişiselleştirerek zedeler.",
+      "exampleUz": "Mazmunan haq bo‘lsa ham ranjituvchi uslubdagi aralashuvlar akademik munozaraning asosiy nuqtasini shaxsiylashtirib zarar yetkazadi.",
+      "exampleRu": "Даже справедливые по сути замечания, высказанные в обидном тоне, переводят научную полемику на личности и подрывают её смысл.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_056",
+      "lemma": "savunmacı tutum",
+      "pos": "tamlama",
+      "uz": "himoyalanuvchi (tanqidni qabul qilmaydigan) pozitsiya",
+      "ru": "оборонительная позиция",
+      "exampleTr": "Sorulan her soruyu tehdit olarak görüp savunmacı tutuma bürünmek, konuşmacının haklı argümanlarının dahi ikna gücünü zayıflatır.",
+      "exampleUz": "Har bir savolni tahdid deb bilib himoyalanuvchi pozitsiyaga o‘tib olish ma’ruzachining hatto haqli dalillarining ham ishontirish kuchini susaytiradi.",
+      "exampleRu": "Восприятие любого вопроса как угрозы и уход в оборонительную позицию ослабляют убедительность даже самых сильных доводов докладчика.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_057",
+      "lemma": "savunmacı refleks",
+      "pos": "tamlama",
+      "uz": "himoyalanish refleksi (tanqidga avtomatik keskin munosabat)",
+      "ru": "оборонительный рефлекс",
+      "exampleTr": "Zorlu bir soru karşısında ilk saniyede beliren savunmacı refleksi bastırıp önce dikkatle dinlemek, akademik olgunluğun göstergesidir.",
+      "exampleUz": "Qiyin savol qarshisida ilk soniyada uyg‘onadigan himoyalanish refleksini bosib avval diqqat bilan tinglash akademik yetuklik belgisidir.",
+      "exampleRu": "Умение подавить мгновенный оборонительный рефлекс перед сложным вопросом и сначала внимательно выслушать — признак академической зрелости.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_058",
+      "lemma": "soğukkanlı yanıt",
+      "pos": "tamlama",
+      "uz": "vazmin, sovuqqon javob",
+      "ru": "хладнокровный ответ",
+      "exampleTr": "Kışkırtıcı bir yoruma rağmen verilen ölçülü ve soğukkanlı yanıt, salondaki tüm dikkati yeniden bilimsel kanıtlara çevirdi.",
+      "exampleUz": "Gijgijlovchi izohga qaramay berilgan o‘lchovli va vazmin javob zaldagi butun e’tiborni yana ilmiy dalillarga qaratdi.",
+      "exampleRu": "Сдержанный и хладнокровный ответ вопреки провокационной реплике вернул внимание всей аудитории к научным доказательствам.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_059",
+      "lemma": "hazırcevaplık",
+      "pos": "isim",
+      "uz": "hozirjavoblik",
+      "ru": "находчивость в ответах, остроумие",
+      "exampleTr": "Konuşmacının yüksek hazırcevaplığı, oturumun en gergin anında hem mizahi bir rahatlama sağladı hem de temel tezi güçlendirdi.",
+      "exampleUz": "Ma’ruzachining yuksak hozirjavobligi sessiyaning eng tarang lahzasida ham yengil hazil orqali yumshatish berdi, ham asosiy tezisni mustahkamladi.",
+      "exampleRu": "Блестящая находчивость докладчика в самый напряжённый момент сессии одновременно разрядила обстановку лёгким юмором и укрепила основной тезис.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_060",
+      "lemma": "anında çözümleme",
+      "pos": "tamlama",
+      "uz": "bir zumda (real vaqtda) tahlil qilish",
+      "ru": "мгновенный анализ (в реальном времени)",
+      "exampleTr": "Hızlı konuşulan bir konferans sunumunda dinleyici, ana sav ile tali örnekleri ayırabilmek için anında çözümleme yapmak zorundadır.",
+      "exampleUz": "Tez sur’atda o‘qiladigan konferensiya ma’ruzasida tinglovchi asosiy tezisni ikkinchi darajali misollardan ajratish uchun bir zumda tahlil qilishi kerak.",
+      "exampleRu": "На быстром конференционном докладе слушатель вынужден вести мгновенный анализ, чтобы отличать главный тезис от второстепенных примеров.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_061",
+      "lemma": "dinleme notları",
+      "pos": "tamlama",
+      "uz": "tinglash qaydnomalari (konspektlar)",
+      "ru": "конспект прослушанного, заметки при аудировании",
+      "exampleTr": "İyi düzenlenmiş dinleme notları, sunumun bitiminde karmaşık soruları eksiksiz ve kaynaklara dayanarak kurgulamayı kolaylaştırır.",
+      "exampleUz": "Yaxshi tartiblangan tinglash qaydlari taqdimot yakunida murakkab savollarni to‘liq va dalillarga tayanib tuzishni osonlashtiradi.",
+      "exampleRu": "Хорошо структурированные заметки при аудировании помогают в конце доклада точно и аргументированно сформулировать сложные вопросы.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_062",
+      "lemma": "anahtar savı yakalamak",
+      "pos": "fiil",
+      "uz": "asosiy tezisni ilg‘ab olmoq",
+      "ru": "уловить ключевой тезис",
+      "exampleTr": "Yoğun terimlerle örülü kırk dakikalık bir bildiride dinleyicinin ilk hedefi, yan ayrıntılara boğulmadan anahtar savı yakalamaktır.",
+      "exampleUz": "Zich atamalar bilan to‘qilgan qirq daqiqalik ma’ruzada tinglovchining birinchi maqsadi ikkilamchi tafsilotlarga cho‘kmasdan asosiy tezisni ilg‘ab olishdir.",
+      "exampleRu": "В сорокаминутном докладе, насыщенном терминами, первая задача слушателя — не утонуть в деталях и уловить ключевой тезис.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_063",
+      "lemma": "vurgu değişimi",
+      "pos": "tamlama",
+      "uz": "urg‘u o‘zgarishi (ma’ruzachining diqqat markazini ko‘chirishi)",
+      "ru": "смена акцента (ударения)",
+      "exampleTr": "Konuşmacının sesindeki hafif vurgu değişimi, önceki literatüre katılır gibi görünürken aslında köklü bir ayrım yapacağını haber veriyordu.",
+      "exampleUz": "Ma’ruzachi ovozidagi yengil urg‘u o‘zgarishi avvalgi adabiyotlarga qo‘shilgandek ko‘rinsa-da, aslida tub farq keltirmoqchi ekanidan darak berardi.",
+      "exampleRu": "Лёгкая смена акцента в голосе докладчика выдавала, что за внешним согласием с прежней литературой последует принципиальное размежевание.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_064",
+      "lemma": "tonlama ipucu",
+      "pos": "tamlama",
+      "uz": "intonatsion ishora",
+      "ru": "интонационная подсказка",
+      "exampleTr": "Yüksek düzey dinleme becerisi, sözcüklerin düz anlamının ötesinde konuşmacının kuşkusunu veya ironisini ele veren tonlama ipucunu da okur.",
+      "exampleUz": "Yuqori darajali tinglash mahorati so‘zlarning to‘g‘ridan-to‘g‘ri ma’nosidan tashqari ma’ruzachining shubhasi yoki kinoyasini fosh etuvchi intonatsion ishorani ham o‘qiydi.",
+      "exampleRu": "Высокий уровень аудирования позволяет считывать не только буквальный смысл слов, но и интонационные подсказки, выдающие сомнение или иронию говорящего.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_065",
+      "lemma": "ses bükümü",
+      "pos": "tamlama",
+      "uz": "ovoz tovlanishi, modulyatsiya",
+      "ru": "интонационный перелив, модуляция голоса",
+      "exampleTr": "Hatibin kilit bir itirazı aktarırken yaptığı ince ses bükümü, o görüşe mesafeli durduğunu tek bir ek sözcük kullanmadan hissettirdi.",
+      "exampleUz": "Notiq muhim bir e’tirozni keltirar ekan, ovozidagi nozik tovlanish o‘sha fikrdan masofa saqlayotganini bitta ham qo‘shimcha so‘zsiz sezdirib qo‘ydi.",
+      "exampleRu": "Тонкая модуляция голоса оратора при цитировании ключевого возражения без единого лишнего слова дала понять его дистанцию к этой позиции.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_066",
+      "lemma": "konuşmacı çekincesi",
+      "pos": "tamlama",
+      "uz": "ma’ruzachining ehtiyotkor sharti (hedging)",
+      "ru": "оговорка докладчика",
+      "exampleTr": "Dinleyiciler, kesin bir yasa bildirimi ile verilerin sınırını gösteren konuşmacı çekincesini birbirinden ayırt edebilmelidir.",
+      "exampleUz": "Tinglovchilar qat’iy qonuniyat bayonoti bilan ma’lumotlar chegarasini ko‘rsatuvchi ma’ruzachi ehtiyotkor shartini bir-biridan ajrata bilishi lozim.",
+      "exampleRu": "Слушатели должны уметь отличать категорическое утверждение от оговорки докладчика, указывающей на пределы данных.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_067",
+      "lemma": "parantez içi açıklama",
+      "pos": "tamlama",
+      "uz": "yo‘l-yo‘lakay (qavs ichidagi kabi) kiritma izoh",
+      "ru": "попутное пояснение, ремарка в скобках",
+      "exampleTr": "Konuşmacı, kuramsal akışı kesmeden hızlı bir parantez içi açıklamayla yabancı kökenli terimin Türkçe karşılığını dinleyicilere anımsattı.",
+      "exampleUz": "Ma’ruzachi nazariy oqimni uzmasdan tezkor kiritma izoh bilan chet el atamasining turkcha muqobilini tinglovchilarga eslatib o‘tdi.",
+      "exampleRu": "Не прерывая хода теоретического изложения, докладчик попутным пояснением напомнил слушателям турецкий эквивалент заимствованного термина.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_068",
+      "lemma": "ara değerlendirme",
+      "pos": "tamlama",
+      "uz": "oraliq baholash va xulosa",
+      "ru": "промежуточная оценка (подведение итогов)",
+      "exampleTr": "Her ana bölümün sonunda yapılan kısa ara değerlendirme, yoğun kuramsal içeriği dinleyenlerin zihinsel yükünü hafifletir.",
+      "exampleUz": "Har bir asosiy bo‘lim oxirida qilinadigan qisqa oraliq xulosa zich nazariy mazmunni tinglayotganlarning aqliy yukini yengillashtiradi.",
+      "exampleRu": "Краткое промежуточное подведение итогов в конце каждого раздела снижает когнитивную нагрузку на слушателей при плотном теоретическом материале.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_069",
+      "lemma": "izleyici etkileşimi",
+      "pos": "tamlama",
+      "uz": "auditoriya bilan jonli muloqot (interaksiya)",
+      "ru": "взаимодействие с аудиторией",
+      "exampleTr": "Sadece metinden okunan tekdüze sunumların aksine, güçlü bir izleyici etkileşimi kuran oturumlar akılda çok daha kalıcı izler bırakır.",
+      "exampleUz": "Faqat matndan o‘qiladigan bir xil tusdagi taqdimotlardan farqli o‘laroq, auditoriya bilan kuchli muloqot o‘rnatadigan sessiyalar xotirada ancha chuqur iz qoldiradi.",
+      "exampleRu": "В отличие от монотонного чтения по бумаге, сессии с живым взаимодействием с аудиторией оставляют гораздо более прочный след в памяти.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_070",
+      "lemma": "oturum sonrası görüşme",
+      "pos": "tamlama",
+      "uz": "sessiyadan keyingi norasmiy ilmiy muloqot",
+      "ru": "обсуждение после сессии (в кулуарах)",
+      "exampleTr": "Süre darlığı nedeniyle salonda yanıtlanamayan iki teknik ayrıntı, kahve molasındaki oturum sonrası görüşmede çözüme kavuşturuldu.",
+      "exampleUz": "Vaqt tig‘izligi sababli zalda javob berilmay qolgan ikki texnik tafsilot tanaffusdagi sessiyadan keyingi muloqotda hal qilindi.",
+      "exampleRu": "Две технические детали, оставшиеся без ответа в зале из-за нехватки времени, были прояснены в кулуарном обсуждении после сессии.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_071",
+      "lemma": "bilimsel tartışma kültürü",
+      "pos": "tamlama",
+      "uz": "ilmiy munozara madaniyati",
+      "ru": "культура научной дискуссии",
+      "exampleTr": "Sağlıklı bir bilimsel tartışma kültürü, kişileri değil, fikirleri hedef alan ve kanıta dayalı eleştiriyi teşvik eden bir iklim yaratır.",
+      "exampleUz": "Sog‘lom ilmiy munozara madaniyati shaxslarni emas, g‘oyalarni nishonga oladigan va dalillarga tayangan tanqidni rag‘batlantiradigan muhit yaratadi.",
+      "exampleRu": "Здоровая культура научной дискуссии формирует среду, в которой критикуют идеи, а не людей, и поощряют аргументированную полемику.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_072",
+      "lemma": "eleştirel dinleyici",
+      "pos": "tamlama",
+      "uz": "tanqidiy tinglovchi",
+      "ru": "критический слушатель",
+      "exampleTr": "Eleştirel dinleyici, konuşmacının coşkulu retoriğine kapılmadan ileri sürülen her nedensel bağın hangi kanıta yaslandığını zihninde tartar.",
+      "exampleUz": "Tanqidiy tinglovchi ma’ruzachining jo‘shqin ritorikasiga berilib ketmasdan, ilgari surilgan har bir sabab-oqibat bog‘lanishi qaysi dalilga tayanishini ongli taroziga soladi.",
+      "exampleRu": "Критический слушатель, не поддаваясь на пылкую риторику докладчика, мысленно взвешивает, какими доказательствами подкреплена каждая причинная связь.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_073",
+      "lemma": "aktarım hızı",
+      "pos": "tamlama",
+      "uz": "bayon etish (nutq uzatish) tezligi",
+      "ru": "темп изложения (подачи материала)",
+      "exampleTr": "Konuşmacı yoğun veri tablolarına geçtiğinde aktarım hızını bilinçli biçimde düşürerek dinleyicilere işleme payı bıraktı.",
+      "exampleUz": "Ma’ruzachi zich ma’lumotlar jadvallariga o‘tganda bayon tezligini ongli ravishda pasaytirib, tinglovchilarga hazm qilish uchun imkon berdi.",
+      "exampleRu": "Перейдя к насыщенным таблицам с данными, докладчик осознанно снизил темп изложения, дав аудитории время на осмысление.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_074",
+      "lemma": "bölüm geçişi",
+      "pos": "tamlama",
+      "uz": "bo‘limlararo o‘tish (nutqning bir qismidan ikkinchisiga ko‘chish)",
+      "ru": "переход между разделами",
+      "exampleTr": "Açık söylem işaretçileriyle belirginleştirilen her bölüm geçişi, uzun bir akademik konferans kaydını takip etmeyi kolaylaştırır.",
+      "exampleUz": "Aniq diskurs markerlari bilan ajratib ko‘rsatilgan har bir bo‘limlararo o‘tish uzun akademik konferensiya yozuvini kuzatib borishni yengillashtiradi.",
+      "exampleRu": "Каждый переход между разделами, обозначенный чёткими дискурсивными маркерами, облегчает восприятие длинной записи научной конференции.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_15_075",
+      "lemma": "kürsü hâkimiyeti",
+      "pos": "tamlama",
+      "uz": "minbar mahorati (ma’ruzachining auditoriya va nutqni to‘liq boshqara olishi)",
+      "ru": "уверенное владение трибуной (аудиторией)",
+      "exampleTr": "Güçlü kürsü hâkimiyeti sayesinde konuşmacı, teknik aksaklık yaşandığı anda bile notlara bakmadan tartışmayı akıcı biçimde sürdürdü.",
+      "exampleUz": "Kuchli minbar mahorati tufayli ma’ruzachi texnik nosozlik yuz bergan lahzada ham qaydlariga qaramasdan muhokamani ravon davom ettirdi.",
+      "exampleRu": "Благодаря уверенному владению трибуной докладчик даже в момент технической неполадки свободно продолжил изложение без опоры на записи.",
+      "topic": "Akademik konferensiya ma’ruzasi va o‘tkir savol-javob sessiyasini tinglash",
+      "cefrLevel": "C2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_c2_15_1",
+      "front": "Açılış bildirisi",
+      "ipa": "[a-çı-LIŞ bil-di-ri-si]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Ochilish ma’ruzasi (kongress yoki simpoziumning bosh plenar ma’ruzasi; klassik dubleti: açılış tebliği)",
+      "backRu": "Пленарный (вступительный) доклад на конференции",
+      "example": "Kongrenin açılış bildirisi, veri odaklı sosyal bilim araştırmalarındaki yöntem dönüşümünü ele aldı.",
+      "exampleUz": "Kongressning ochilish ma’ruzasi ma’lumotlarga tayangan ijtimoiy fan tadqiqotlaridagi metodologik burilishni yoritdi.",
+      "exampleRu": "Пленарный доклад конгресса был посвящён методологическому повороту в социальных исследованиях, основанных на данных."
+    },
+    {
+      "id": "fc_tr_c2_15_2",
+      "front": "Sıkıştırıcı soru",
+      "ipa": "[sı-kış-tı-rı-CI so-ru]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Tang ahvolga soluvchi, qistovchi o‘tkir savol (ma’ruzachining zaif nuqtasini nishonga oluvchi savol)",
+      "backRu": "Каверзный, прижимающий к стенке острый вопрос",
+      "example": "Ana konuşmacı, salondan gelen en sıkıştırıcı soruyu bile savunmacı reflekse kapılmadan maddeler hâlinde yanıtladı.",
+      "exampleUz": "Asosiy ma’ruzachi zaldan kelgan eng qistovchi savolga ham himoyalanish refleksiga berilmasdan bandma-band javob qaytardi.",
+      "exampleRu": "Основной докладчик ответил по пунктам даже на самый каверзный вопрос из зала, не поддаваясь оборонительному рефлексу."
+    },
+    {
+      "id": "fc_tr_c2_15_3",
+      "front": "Örtük itiraz",
+      "ipa": "[ör-TÜK i:-ti-raz]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Yashirin, parda ortidagi e’tiroz (ko‘pincha muloyim maqtov va nozik intonatsiya ortiga yashiringan tanqid)",
+      "backRu": "Скрытое, завуалированное возражение",
+      "example": "Eleştirel dinleyici, övgüyle başlayan sorunun satır aralarındaki örtük itirazı tonlama ipucundan hemen sezdi.",
+      "exampleUz": "Tanqidiy tinglovchi maqtov bilan boshlangan savolning satrlar orasidagi yashirin e’tirozini intonatsion ishoradan darhol ilg‘adi.",
+      "exampleRu": "Критический слушатель по интонационной подсказке сразу уловил скрытое возражение между строк вопроса, начатого с похвалы."
+    },
+    {
+      "id": "fc_tr_c2_15_4",
+      "front": "Eleştiriyi göğüslemek",
+      "ipa": "[e-leş-ti-ri-Yİ gö-üs-le-mek]",
+      "partOfSpeech": "deyim",
+      "backUz": "Tanqidga mardonavor va vazminlik bilan dosh bermoq (uni shaxsiy hujumga aylantirmay qabul qilmoq)",
+      "backRu": "Стойко и хладнокровно встретить (принять на себя) критику",
+      "example": "Genç akademisyen, oturumdaki sert ampirik eleştiriyi soğukkanlılıkla göğüsleyerek salondakilerin mesleki saygısını kazandı.",
+      "exampleUz": "Yosh olim sessiyadagi keskin empirik tanqidga vazminlik bilan dosh berib, zaldagilarning kasbiy hurmatini qozondi.",
+      "exampleRu": "Молодой учёный хладнокровно выдержал жёсткую эмпирическую критику на сессии и снискал профессиональное уважение зала."
+    },
+    {
+      "id": "fc_tr_c2_15_5",
+      "front": "Savunmacı refleks",
+      "ipa": "[sa-vun-ma-CI ref-leks]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Himoyalanish refleksi (tanqidga avtomatik ravishda keskin va o‘zini oqlovchi munosabat bildirish)",
+      "backRu": "Оборонительный рефлекс",
+      "example": "Soru-cevap oturumunda savunmacı refleks göstermek, tartışmayı derinleştirmek yerine gereksiz yere alevlendirir.",
+      "exampleUz": "Savol-javob sessiyasida himoyalanish refleksini ko‘rsatish munozarani chuqurlashtirish o‘rniga behuda keskinlashtirib yuboradi.",
+      "exampleRu": "Проявление оборонительного рефлекса на сессии Q&A не углубляет, а лишь напрасно накаляет дискуссию."
+    },
+    {
+      "id": "fc_tr_c2_15_6",
+      "front": "Hazırcevaplık",
+      "ipa": "[ha:-zır-ce-vap-LIK]",
+      "partOfSpeech": "isim",
+      "backUz": "Hozirjavoblik (akademik bahsda kasbiy hurmatni saqlagan holda tez va aniq javob topa olish mahorati)",
+      "backRu": "Находчивость в ответах, остроумие",
+      "example": "Akademik hazırcevaplık, rakibi alaya almak değil, kısa ve öz yanıtla tartışmanın özüne doğrudan dokunabilmektir.",
+      "exampleUz": "Akademik hozirjavoblik raqibni masxara qilish emas, qisqa va lo‘nda javob bilan bahsning mag‘ziga to‘g‘ridan-to‘g‘ri tegib o‘ta olishdir.",
+      "exampleRu": "Академическая находчивость — это не насмешка над оппонентом, а умение кратким и точным ответом попасть в самую суть спора."
+    },
+    {
+      "id": "fc_tr_c2_15_7",
+      "front": "Konuşmacı çekincesi",
+      "ipa": "[ko-nuş-ma-CI çe-kin-ce-si]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Ma’ruzachining ehtiyotkor sharti (hedging — xulosaning cheklangan doirasini oldindan ko‘rsatish)",
+      "backRu": "Оговорка докладчика (академическое хеджирование)",
+      "example": "Sunum sırasında dile getirilen her konuşmacı çekincesi, deneyimli dinleyiciye çalışmanın yöntem sınırlarını açıkça gösterir.",
+      "exampleUz": "Taqdimot chog‘ida aytilgan har bir ehtiyotkor shart tajribali tinglovchiga tadqiqotning metodologik chegaralarini yaqqol ko‘rsatib beradi.",
+      "exampleRu": "Каждая оговорка докладчика в ходе презентации ясно показывает опытному слушателю методологические границы исследования."
+    },
+    {
+      "id": "fc_tr_c2_15_8",
+      "front": "Kürsü hâkimiyeti",
+      "ipa": "[kür-SÜ ha:-ki-mi-ye-ti]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Minbar mahorati (ma’ruzachining auditoriya, vaqt va o‘tkir bahsni sovuqqonlik bilan boshqara olishi)",
+      "backRu": "Уверенное владение трибуной и аудиторией",
+      "example": "Zaman sınırına sadık kalarak çetin soruları dinginlikle yöneten konuşmacı, yüksek bir kürsü hâkimiyeti sergiledi.",
+      "exampleUz": "Vaqt chegarasiga amal qilgan holda mushkul savollarni vazminlik bilan boshqargan ma’ruzachi yuksak minbar mahoratini namoyish etdi.",
+      "exampleRu": "Соблюдая регламент и спокойно управляя трудными вопросами, докладчик продемонстрировал высокое владение трибуной."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_c2_15_m1",
+      "skillDomain": "listening",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Salondan Dinleyici: Hocam, sunumunuzun görsel tasarımı göz kamaştırıcıydı doğrusu; ancak 2010'larda yapılmış çalışmalarla neredeyse aynı bulguları yepyeni bir kavramsal kırılma gibi sunmanız biraz abartılı değil mi?",
+        "Ana Konuşmacı: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Kinoyaga o‘ralgan ushbu `örtük itiraz` ga `savunmacı refleks` siz, `akademik nezaket` va `yanıtı yapılandırmak` tamoyillariga eng mos C2 ma’ruzachi javobini tanlang:",
+      "textRu": "Выберите ответ докладчика уровня C2, наилучшим образом сочетающий `akademik nezaket`, отсутствие `savunmacı refleks` и `yanıtı yapılandırmak` в ответ на это скрытое возражение:",
+      "options": [
+        "Belli ki sunumun ikinci yarısını dikkatle dinlememişsiniz; yoksa böyle haksız ve kırıcı bir eleştiri yöneltmezdiniz!",
+        "Bu önemli kuramsal soru için teşekkür ederim; 2010'lardaki öncü çalışmalarla sürekliliğimizi açıkça teslim ediyoruz. Ancak izninizle iki somut farkı netleştireyim: Öncelikle boylamsal veri setimiz beş yıllık değişimi ölçüyor, ikinci olarak da yeni değişkeni nedensel çekirdeğe dâhil ediyoruz.",
+        "Haklısınız, zaten süremiz de bitti; bu yüzden başka soru almadan hemen paralel oturuma geçelim.",
+        "Görsel tasarımımı beğenmenize sevindim; kuramsal ayrıntılar zaten dinleyicileri sıktığı için onlara hiç girmeyi düşünmüyorum."
+      ],
+      "correctIndex": 1,
+      "explanation": "2-variantda ma’ruzachi kinoyaga berilmay savolning nazariy qiymatini e’tirof etadi (`soruyu sahiplenmek`), avvalgi ishlarni hurmat bilan tan oladi va 2 bandda (`yanıtı yapılandırmak`) o‘ziga xos farqni vazmin tushuntiradi.",
+      "explanationRu": "Во втором варианте докладчик сохраняет хладнокровие, признаёт преемственность с прошлыми работами и структурированно перечисляет два конкретных отличия.",
+      "explanations": [
+        "Bu odatiy `savunmacı refleks` va `kırıcı üslup` bo‘lib, bahsni keskinlashtirib yuboradi.",
+        "To‘g‘ri! Akademik odob, savolni e’tirof etish va ikki bandli mantiqiy javob namunasidir.",
+        "Savoldan qochish (`konu dışına kaymak` / sessiyani shoshilinch yopish) minbar mahoratiga zid.",
+        "Nazariy asosni rad etib hazilga burib yuborish ilmiy munozara madaniyatiga mos kelmaydi."
+      ]
+    },
+    {
+      "id": "q_tr_c2_15_m2",
+      "skillDomain": "listening",
+      "questionType": "word_match",
+      "difficulty": "hard",
+      "text": "Akademik konferensiya va jonli savol-javob sessiyasiga oid to‘rtta C2 atamani ularning aniq ta’riflari bilan juftlang:",
+      "textRu": "Соотнесите четыре термина уровня C2 из практики научных конференций с их точными определениями:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "konuşmacı çekincesi",
+          "right": "Ma’ruzachining o‘z xulosalari qaysi chegaralar ichida o‘rinli ekanini ehtiyotkorlik bilan qayd etishi (hedging)"
+        },
+        {
+          "id": "p2",
+          "left": "parantez içi açıklama",
+          "right": "Asosiy tezis oqimi ichida ovoz biroz pasayib, yo‘l-yo‘lakay beriladigan qo‘shimcha izoh va ogohlantirish"
+        },
+        {
+          "id": "p3",
+          "left": "soruyu sahiplenmek",
+          "right": "Tanqidiy savoldan qochmasdan uning ilmiy ahamiyatini ochiq tan olib, jiddiy javob berishga kirishish"
+        },
+        {
+          "id": "p4",
+          "left": "tonu dengelemek",
+          "right": "Keskinlashgan bahsda moderator yoki ma’ruzachining ohangni yana akademik odob va xotirjamlikka qaytarishi"
+        }
+      ],
+      "explanation": "`Konuşmacı çekincesi` — ehtiyotkor shart; `parantez içi açıklama` — yo‘l-yo‘lakay kiritma izoh; `soruyu sahiplenmek` — savol ahamiyatini tan olish; `tonu dengelemek` — nutq ohangini muvozanatlash.",
+      "explanationRu": "Точные соответствия: `konuşmacı çekincesi` (оговорка докладчика), `parantez içi açıklama` (попутная ремарка), `soruyu sahiplenmek` (принять значимость вопроса), `tonu dengelemek` (уравновесить тон)."
+    },
+    {
+      "id": "q_tr_c2_15_m3",
+      "skillDomain": "listening",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Tinglovchi konferensiya ma’ruzasida «Bu noktada şunu eklemeden geçmeyeyim: Örneklemimiz yalnızca üç büyük kentle sınırlı olduğundan, sonuçlarımızı bütün ülke geneline doğrudan teşmil etmekten şimdilik kaçınıyoruz» jumlasini eshitdi. Bu jumla qaysi tinglash tahlili birliklariga aniq misol bo‘ladi?",
+      "textRu": "Слушатель услышал в докладе фразу с оговоркой о границах выборки трёх мегаполисов и отказе от прямого обобщения на всю страну. Каким аналитическим категориям аудирования точно соответствует эта реплика?",
+      "options": [
+        "`Kırıcı üslup` va `savunmacı refleks` — chunki ma’ruzachi auditoriyani ayblamoqda",
+        "`Parantez içi açıklama` va `konuşmacı çekincesi` — chunki ma’ruzachi yo‘l-yo‘lakay izoh bilan o‘z tadqiqotining metodologik chegarasini oldindan ehtiyotkorlik bilan belgilab qo‘ymoqda",
+        "`Hızlandırılmış özet` va `oturumu toparlamak` — chunki ma’ruzachi parallel sessiyani yakunlamoqda",
+        "`Konu dışına kaymak` va `eksenden sapmak` — chunki tanlanma chegarasi ilmiy ma’ruzaga aloqador emas"
+      ],
+      "correctIndex": 1,
+      "explanation": "«Bu noktada şunu eklemeden geçmeyeyim» — `parantez içi açıklama`, «sonuçlarımızı ... teşmil etmekten şimdilik kaçınıyoruz» esa klassik `konuşmacı çekincesi` (hedging) dir.",
+      "explanationRu": "Фраза «Bu noktada şunu eklemeden geçmeyeyim» — попутная ремарка (`parantez içi açıklama`), а «... şimdilik kaçınıyoruz» — классическая оговорка докладчика (`konuşmacı çekincesi`).",
+      "explanations": [
+        "Jumlada hech qanday qo‘pollik yoki himoyalanish refleksi yo‘q, aksincha ilmiy halollik bor.",
+        "To‘g‘ri! Yo‘l-yo‘lakay izoh va ehtiyotkor metodologik shart (`konuşmacı çekincesi`) aniq topilgan.",
+        "Bu yakunlovchi xulosa emas, taqdimot ichidagi metodologik aniqlashtirishdir.",
+        "Tanlanma chegarasini aytish mavzudan og‘ish emas, aksincha akademik mas’uliyat belgisi."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_c2_15_reinf",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Mustahkamlash: «Sessiya raisi bahsni qizdirish o‘rniga tinchitish uchun ohangni muvozanatladi va ma’ruzachiga vaqt chegarasini eslatib, tezlashtirilgan xulosa bilan sessiyani yakunlashni so‘radi» fikrining eng tabiiy C2 turkcha ifodasi qaysi?",
+    "textRu": "Закрепление: выберите наиболее естественное выражение уровня C2 на турецком для фразы «Председатель сессии уравновесил тон, чтобы разрядить, а не накалить дискуссию, напомнил докладчику о лимите времени и попросил завершить сессию кратким ускоренным итогом»:",
+    "options": [
+      "Oturum başkanı, tartışmayı alevlendirmek yerine yatıştırmak için tonu dengeledi ve konuşmacıya zaman sınırını hatırlatarak hızlandırılmış bir özetle oturumu toparlamasını istedi.",
+      "Oturuş müdürü, tartışmayı büyütmek yerine kırmak için sesi düşürdü ve konuşmacıya vakit çizgisini söyleyerek hızlı duyuruyla celseyi bozdu.",
+      "Tartışmacı, soru yağmurunu alevlendirmek için mikrofonu devraldı ve konu dışına kayarak bildiri kitabını kapattı.",
+      "Oturum başkanı, savunmacı refleksle eleştiriyi reddetti ve konuşmacıya süreyi aşmasını önererek paralel oturumu iptal etti."
+    ],
+    "correctIndex": 0,
+    "explanation": "«Bahsni qizdirish o‘rniga tinchitish» = `tartışmayı alevlendirmek yerine yatıştırmak`, «ohangni muvozanatladi» = `tonu dengeledi`, «vaqt chegarasi» = `zaman sınırı`, «tezlashtirilgan xulosa bilan sessiyani yakunlash» = `hızlandırılmış bir özetle oturumu toparlamak`.",
+    "explanationRu": "Точные академические соответствия: `tartışmayı alevlendirmek yerine yatıştırmak`, `tonu dengeledi`, `zaman sınırı`, `hızlandırılmış bir özetle oturumu toparlamak`.",
+    "explanations": [
+      "To‘g‘ri! Barcha konferensiya kollokatsiyalari va uslubiy birliklar mukammal qo‘llangan.",
+      "`Oturuş müdürü`, `vakit çizgisi`, `hızlı duyuru` va `celseyi bozdu` qo‘pol kalkalardir.",
+      "Subyekt (`tartışmacı`) va harakatlar asl mazmunga mutlaqo zid.",
+      "`Savunmacı refleks`, `süreyi aşmasını önererek` va `iptal etti` asl mazmunga zid."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "bildiri",
+      "turkishMeaningUz": "akademik konferensiya ma’ruzasi (`açılış bildirisi`, `tam metin bildiri`, `bildiri kitabı`) yoki rasmiy bayonot",
+      "turkishMeaningRu": "научный доклад на конференции или официальное заявление",
+      "uzbekLookalike": "bildirishnoma",
+      "uzbekMeaning": "oddiy xabarnoma, e’lon (TR: duyuru / bildirim)",
+      "exampleTr": "Uluslararası kongrede sunduğu çağrılı bildiri, yıl sonunda yayımlanacak bildiri kitabında tam metin olarak yer alacak."
+    },
+    {
+      "turkish": "oturum",
+      "turkishMeaningUz": "konferensiya, parlament yoki sudning rasmiy sessiyasi (`paralel oturum`, `tartışma oturumu`, `oturum tutanağı`)",
+      "turkishMeaningRu": "официальная сессия, заседание (конференции, парламента, суда)",
+      "uzbekLookalike": "o‘tirish",
+      "uzbekMeaning": "norasmiy yig‘in, bazm yoki o‘tirish holati (TR: buluşma / oturuş)",
+      "exampleTr": "Oturum başkanı, salondan gelen soruları toparlayarak tartışma oturumunu tam zamanında tamamladı."
+    },
+    {
+      "turkish": "göğüslemek (eleştiriyi göğüslemek)",
+      "turkishMeaningUz": "tanqid yoki qiyinchilik zarbasiga mardonavor, vazminlik bilan dosh bermoq",
+      "turkishMeaningRu": "стойко и хладнокровно принять на себя удар критики или трудности",
+      "uzbekLookalike": "ko‘krak kermoq (maqtanmoq)",
+      "uzbekMeaning": "gerdaymoq, maqtanmoq (TR: böbürlenmek — `göğüslemek` esa vazmin chidashdir!)",
+      "exampleTr": "Konuşmacı, salondan yükselen keskin ampirik eleştirileri soğukkanlılıkla göğüsleyerek büyük takdir topladı."
+    }
+  ],
+  "coversAuditGaps": [
+    "C2 high-speed academic conference keynote and live 4-speaker Q&A listening comprehension (açılış bildirisi, paralel oturum, doğrudan vs örtük itiraz, yöntemsel/kuramsal/ampirik itiraz)",
+    "Prosodic and pragmatic signal decoding in Turkish academic speech (vurgu değişimi, ses bükümü, tonlama ipucu, konuşmacı çekincesi / hedging, parantez içi açıklama, bölüm geçişi)",
+    "Mastery of diplomatic Q&A response strategies (eleştiriyi göğüslemek, soruyu sahiplenmek, soruyu bölmek, yanıtı yapılandırmak, tonu dengelemek, kürsü hâkimiyeti) and elimination of Uzbek conference calques (bildiri/duyuru, oturum/oturuş, göğüslemek/böbürlenmek)"
+  ],
+  "culturalNoteUz": "Turkiya universitetlari va ilmiy kongresslarida (masalan, xalqaro ijtimoiy fanlar va filologiya simpoziumlarida) `akademik nezaket` o‘ziga xos muloqot madaniyatiga ega: eng o‘tkir `yöntemsel` yoki `kuramsal itiraz` ham ko‘pincha «Hocam, bu ufuk açıcı sunumunuz için çok teşekkür ederim; izninizle küçük bir çekincemi paylaşmak isterim...» kabi muloyim kirish bilan boshlanadi. Shuning uchun C2 tinglovchi tashqi mulozamat ortidagi haqiqiy tanqidiy yukni `tonlama ipucu` va `ses bükümü` orqali darhol ilg‘ay olishi zarur.",
+  "culturalNoteRu": "На турецких научных конгрессах и университетских симпозиумах `akademik nezaket` обладает особой прагматикой: даже самое острое методологическое возражение нередко начинается с вежливого «Hocam, ufuk açıcı sunumunuz için teşekkür ederim; küçük bir çekincemi paylaşmak isterim...». Поэтому слушатель уровня C2 должен безошибочно считывать подлинную критическую остроту по интонации (`tonlama ipucu`) и модуляции голоса (`ses bükümü`).",
+  "reviewStatus": "published"
+}

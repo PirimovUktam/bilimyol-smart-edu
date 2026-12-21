@@ -1,0 +1,1595 @@
+{
+  "id": "lesson_tr_c2_18",
+  "skillId": "skill_tr_grammar",
+  "skillDomain": "grammar",
+  "cefrLevel": "C2",
+  "estimatedMinutes": 35,
+  "episodeTitle": "18-qism · Huquqiy idorada murakkab inkor, cheklov va istisno tuzilmalari",
+  "title": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+  "titleRu": "Сложные конструкции отрицания, ограничения и исключения (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+  "summary": "Huquqiy, konstitutsiyaviy va akademik turkchada murakkab kuchaytirilgan inkor (`değil ... bile`, `ne var ki ... bile`, `değil mi ki`, `hiçbir surette`, `hiçbir koşulda`, `zerre kadar`, `söz konusu bile değil`, `yanından bile geçmemek`, `olsa olsa`, `ne mümkün`), `-maksızın / -meksizin` rasmiy ravishdosh tizimi (`olmaksızın`, `ayrım gözetmeksizin`, `halel getirmeksizin`, `ödün vermeksizin`, `bakılmaksızın`, `dikkate alınmaksızın`), qat’iy cheklovlar (`salt`, `sırf`, `münhasır kalmak`, `ibaret olmak`, `tahdidî`, `aşmamak kaydıyla`, `geçmemek üzere`, `kayıtsız şartsız`) hamda istisno va huquqni saqlab qolish (`dışında kalmak`, `kapsam dışı kalmak`, `hariç tutulmak`, `ihtirazi kayıtla`, `saklı tutmak`, `mahfuz tutmak`).",
+  "summaryRu": "Сложные конструкции усиленного отрицания (`değil ... bile`, `ne var ki ... bile`, `değil mi ki`, `hiçbir surette`, `söz konusu bile değil`, `olsa olsa`, `ne mümkün`), официально-книжные деепричастия на `-maksızın/-meksizin` (`halel getirmeksizin`, `ayrım gözetmeksizin`, `ödün vermeksizin`, `bakılmaksızın`), строгие ограничения (`salt`, `münhasır kalmak`, `tahdidî`, `aşmamak kaydıyla`, `geçmemek üzere`) и оговорки об исключении (`dışında kalmak`, `hariç tutulmak`, `ihtirazi kayıtla`, `saklı/mahfuz tutmak`).",
+  "canDoUz": "Huquqiy shartnomalar, konstitutsiyaviy sharhlar va ilmiy polemikalarda `değil ... bile`, `ne var ki ... bile`, `-maksızın`, `dışında kalmak`, `tahdidî`, `ihtirazi kayıtla` va `mahfuz tutmak` kabi murakkab inkor, cheklov va istisno tuzilmalarini bitta ham ikki ma’nolilik qoldirmasdan tahlil qila va yoza olaman.",
+  "canDoRu": "Умею точно анализировать и строить сложные юридические и академические конструкции отрицания, ограничения и исключения (`değil ... bile`, `ne var ki ... bile`, `-maksızın`, `dışında kalmak`, `tahdidî`, `ihtirazi kayıtla`, `mahfuz tutmak`) без малейшей двусмысленности.",
+  "sceneVisualId": "scene_legal_office",
+  "sceneVisualAltUz": "Huquqiy idoraning kengash xonasida konstitutsiyaviy huquq advokati, huquq falsafasi professori, shartnoma yuristlari va arbitraj mutaxassisi xalqaro shartnoma loyihasidagi cheklov hamda istisno bandlarini tahrir qilmoqda.",
+  "sceneVisualAltRu": "В конференц-зале юридической фирмы адвокат по конституционному праву, профессор права, юрист по договорам и специалист по арбитражу редактируют ограничительные и исключительные оговорки контракта.",
+  "hookUz": "Xalqaro shartnoma yoki qonun moddasida bittagina `tahdidî` ro‘yxat noaniq yozilsa, bitta `ihtirazi kayıt` tushib qolsa yoki `değil ... bile` tartibi chalg‘isa, butun kafolat bandi `hükümsüz` bo‘lib qolishi mumkin! Istanbuldagi nufuzli huquqiy idorada Av. Nilüfer, Prof. Dr. Cemal, shartnoma yuristi Ece va arbitraj mutaxassisi Kaan bilan turk tilining eng o‘tkir inkor, cheklov va istisno sintaksisini amaliy matn ustida o‘rganamiz.",
+  "hookRu": "В юридическом договоре или норме закона одна неточная оговорка (`ihtirazi kayıt`), смещённый порядок `değil ... bile` или размытый `tahdidî` перечень способны сделать всю статью недействительной (`hükümsüz`)! В стамбульском юридическом офисе вместе с адв. Нилюфер, проф. Джемалем, Эдже и Кааном освоим самый острый синтаксис отрицания, ограничения и исключения турецкого языка.",
+  "dialogueAudioId": "audio_tr_c2_18",
+  "dialogueLines": [
+    {
+      "speaker": "Av. Nilüfer",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Arkadaşlar, karşı tarafın gönderdiği taslak sözleşmenin sorumluluk maddesini satır satır inceledim; açık konuşayım, bu metin değil uluslararası tahkim standartlarını karşılamak, temel hukuk güvenliğinin yanından bile geçmiyor! Bir tek muğlak cümleyle tüm tazminat güvencemizi fiilen hükümsüz kılmaya çalışmışlar.",
+      "uz": "Do‘stlar, qarshi taraf yuborgan shartnoma loyihasining javobgarlik moddasini satrma-satr o‘rgandim; ochig‘ini aytay, bu matn nafaqat xalqaro arbitraj standartlariga javob berish, hatto asosiy huquqiy xavfsizlikning yaqiniga ham yo‘lamaydi! Bittagina noaniq jumla bilan butun tovon kafolatimizni amalda kuchsiz qilib qo‘yishga urinishibdi.",
+      "ru": "Коллеги, я построчно изучила статью об ответственности в проекте контракта от другой стороны; скажу прямо: этот текст не то что не отвечает стандартам международного арбитража — он даже близко не подходит к базовой правовой определённости! Одной размытой фразой они пытаются фактически обнулить все наши гарантии."
+    },
+    {
+      "speaker": "Kaan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Kesinlikle, Nilüfer Hanım! Özellikle yedinci fıkrada «mücbir sebep hâlleri» açık uçlu bırakılmış; oysa istisnai durumların tahdidî ve sınırlı sayıda sayılması gerekir. Yoksa yarın öbür gün sıradan bir tedarik gecikmesini bile istisna teşkil etmekle niteleyip yükümlülükten sıyrılmaya kalkarlar — ki böyle bir yorum bizim açımızdan söz konusu bile değil!",
+      "uz": "Mutlaqo, Nilüfer xonim! Ayniqsa yettinchi bandda «fors-major holatlari» ochiq qoldirilgan; vaholanki istisnoli holatlar qat’iy cheklangan (`tahdidî`) va cheklangan miqdorda sanalishi shart. Aks holda ertaga oddiy yetkazib berish kechikishini ham istisno tashkil etadi deb baholab majburiyatdan qochishga urinishadi — bunday talqin haqida esa biz uchun gap bo‘lishi ham mumkin emas!",
+      "ru": "Абсолютно верно, Нилюфер-ханым! В седьмом пункте форс-мажор оставлен открытым, хотя исключительные обстоятельства должны быть перечислены исчерпывающе (`tahdidî`) и в ограниченном числе. Иначе завтра они объявят исключением обычную задержку поставки — а о таком толковании для нас даже речи быть не может!"
+    },
+    {
+      "speaker": "Ece",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Beni asıl kaygılandıran bir sonraki tümce oldu: «Tarafların veri güvenliği tedbirleri yürürlükteki yönetmelikle sınırlı kalır» demişler. Yani şirket, salt asgari düzeyde bir kâğıt üstü denetimden ibaret olmakla yetinip uluslararası gizlilik ilkelerinin dışında kalmak istiyor. Bu ifade, veri koruma standartlarını dar anlamda yorumlayıp fiilen kapsam dışı kalmak anlamına gelir.",
+      "uz": "Meni eng tashvishlantirgani keyingi jumla bo‘ldi: «Taraflarning ma’lumotlar xavfsizligi choralari amaldagi nizom bilan cheklanib qoladi» deyishibdi. Ya’ni kompaniya faqatgina minimal darajadagi qog‘ozdagi tekshiruvdan iborat bo‘lish bilan kifoyalanib, xalqaro maxfiylik tamoyillaridan tashqarida qolmoqchi. Bu ibora ma’lumotlarni himoyalash standartlarini tor ma’noda talqin qilib amalda qamrovdan chetda qolishni anglatadi.",
+      "ru": "Меня ещё больше встревожила следующая фраза: «Меры защиты данных сторон ограничиваются действующим регламентом». То есть компания хочет ограничиться сугубо минимальной бумажной проверкой и остаться вне международных стандартов конфиденциальности, истолковав защиту данных в узком смысле."
+    },
+    {
+      "speaker": "Prof. Dr. Cemal",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok ince yakalamışsın Ece. Hukuk dilinde «ibaret olmak», «münhasır kalmak» ve «öteye geçmemek» gibi kısıtlayıcı yapılar masum görünür ama ağır sonuçlar doğurur. Ne var ki karşı tarafın avukatları bile bu maddenin anayasal veri güvenliği ilkelerine halel getirmeksizin uygulanamayacağını biliyor. Zira temel haklar hiçbir surette idari bir yönetmelikle daraltılamaz ve hiçe sayılamaz.",
+      "uz": "Juda nozik ilg‘absan, Ece. Huquq tilida `ibaret olmak`, `münhasır kalmak` va `öteye geçmemek` kabi cheklovchi tuzilmalar begunohdek ko‘rinadi, ammo og‘ir oqibatlar keltirib chiqaradi. Biroq qarshi taraf advokatlari hatto o‘zlari ham bu moddani konstitutsiyaviy ma’lumotlar xavfsizligi tamoyillariga putur yetkazmasdan qo‘llab bo‘lmasligini bilishadi; zero asosiy huquqlar hech qanday suratda ma’muriy nizom bilan toraytirilishi va oyoqosti qilinishi mumkin emas.",
+      "ru": "Очень тонко подмечено, Эдже. В юридическом языке ограничительные конструкции вроде `ibaret olmak`, `münhasır kalmak` и `öteye geçmemek` кажутся безобидными, но несут тяжёлые последствия. Однако даже адвокаты другой стороны знают, что эту норму нельзя применить без ущерба (`halel getirmeksizin`) для конституционных принципов: основные права ни при каких обстоятельствах нельзя сужать регламентом и попирать."
+    },
+    {
+      "speaker": "Av. Nilüfer",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "O hâlde şu cümleyi tereddüde mahal bırakmayacak ve şüpheye yer bırakmayacak biçimde yeniden yazalım: «Taraflar, milliyet ve statü ayrımı gözetmeksizin, kişisel verilerin korunmasına ilişkin uluslararası yükümlülüklere halel getirmeksizin ve hizmet sürekliliğini aksatmaksızın azami ölçüde teknik tedbir almakla yükümlüdür.» Nasıl duruyor, Cemal Hocam?",
+      "uz": "Unday bo‘lsa ushbu jumlani ikkilanishga ham, shubhaga ham zarracha o‘rin qoldirmaydigan tarzda qayta yozaylik: «Taraflar millat va maqom farqiga qaramasdan, shaxsiy ma’lumotlarni himoyalashga oid xalqaro majburiyatlarga putur yetkazmasdan va xizmat uzluksizligini buzmasdan maksimal darajada texnik choralar ko‘rishga majburdir.» Qanday jaranglayapti, Cemal ustoz?",
+      "ru": "Тогда перепишем эту фразу так, чтобы не оставить ни малейшего повода для колебаний и сомнений: «Стороны без каких-либо различий по гражданству и статусу, без ущерба для международных обязательств по защите данных и без сбоев в непрерывности сервиса обязаны принимать технические меры в максимальной степени». Как звучит, Джемаль-ходжа?"
+    },
+    {
+      "speaker": "Prof. Dr. Cemal",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Jilet gibi keskin! Üç ardışık «-maksızın / -meksizin» zarf-fiili metne muazzam bir normatif ağırlık kazandırdı. Yalnız bir ayrıntıyı unutmayalım: «yazılı onay olmaksızın» derken fiil köküne bağlıyız; genç hukukçular bazen ad kökenli sözcüklere doğrudan ek takıp yanlış türetmeler yapıyor, hâlbuki «olmaksızın», «bakılmaksızın» ve «dikkate alınmaksızın» mutlaka fiil tabanından kurulur.",
+      "uz": "Ustara tig‘idek o‘tkir! Ketma-ket uchta `-maksızın / -meksizin` ravishdoshi matnga ulkan normativ salobat baxsh etdi. Faqat bitta tafsilotni unutmaylik: `yazılı onay olmaksızın` deganimizda fe’l o‘zagiga bog‘liqmiz; yosh yuristlar ba’zan ot o‘zakli so‘zlarga bevosita qo‘shimcha ulab xato yasama qilib qo‘yishadi, vaholanki `olmaksızın`, `bakılmaksızın` va `dikkate alınmaksızın` albatta fe’l negizidan tuziladi.",
+      "ru": "Остро как бритва! Три последовательных деепричастия на `-maksızın/-meksizin` придали тексту мощный нормативный вес. Только не забудем деталь: в `yazılı onay olmaksızın` аффикс крепится к глаголу — молодые юристы порой ошибочно лепят его к имени, хотя `olmaksızın`, `bakılmaksızın` и `dikkate alınmaksızın` строятся строго от глагольных основ."
+    },
+    {
+      "speaker": "Kaan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Bir de karşı tarafın geçen toplantıdaki savunması beni epey güldürdü: «Bu madde sırf teknik bakım içindir, tazminatla uzaktan yakından ilgisi yok» dediler. Değil mi ki sözleşmeye bağlayıcı bir istisna koydunuz, yarın mahkemede niyetinizin iyi olduğunu ileri sürmeniz en iyi ihtimalle zayıf bir temenni olur, olsa olsa duruşmayı uzatır; tazminat talebini boşa çıkarmanın önüne geçmek ne mümkün!",
+      "uz": "Yana qarshi tarafning o‘tgan majlisdagi himoyasi meni ancha kuldirdi: «Bu modda faqat texnik xizmat uchun, tovon bilan na uzoqdan, na yaqindan aloqasi yo‘q» deyishdi. Modomiki (`değil mi ki`) shartnomaga majburiy istisno kiritdingiz, ertaga sudda niyatingiz yaxshi bo‘lganini aytishingiz eng yaxshi holatda kuchsiz istak bo‘ladi, nari borsa sudni cho‘zadi; tovon da’vosini puchga chiqarishning oldini olish qayda (`ne mümkün`)!",
+      "ru": "А ещё меня изрядно повеселила их защита на прошлой встрече: мол, пункт сугубо для техобслуживания и не имеет ни малейшего отношения к убыткам. Раз уж (`değil mi ki`) вы внесли обязательное исключение, ссылки на добрые намерения в суде в лучшем случае останутся слабым пожеланием, самое большее затянут процесс — куда там уберечься от обнуления иска!"
+    },
+    {
+      "speaker": "Ece",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Tam da bu yüzden ödeme ve süre sınırlarını da netleştirdim: «Müvekkil, önceden yazılı bildirim olmaksızın ve otuz iş gününü aşmamak kaydıyla, toplam tavan tutarı geçmemek üzere kısmi askıya alma uygulayabilir; ancak fikrî mülkiyet hakları bu düzenlemeden istisnasız hariç tutulur ve hiçbir koşulda devre konu edilemez.»",
+      "uz": "Aynan shuning uchun to‘lov va muddat chegaralarini ham aniqlashtirdim: «Mijoz oldindan yozma xabarnomasiz va o‘ttiz ish kunidan oshmaslik sharti bilan, umumiy yuqori chegaradan oshirmaslik sharti bilan qisman to‘xtatib turishni qo‘llashi mumkin; biroq intellektual mulk huquqlari ushbu tartibdan istisnosiz chetda qoldiriladi va hech qanday sharoitda o‘tkazish predmeti bo‘la olmaydi.»",
+      "ru": "Поэтому я уточнила и пределы сроков и сумм: «Клиент без предварительного письменного уведомления и при условии непревышения тридцати рабочих дней, не превышая общего лимита, может применить частичную приостановку; однако права интеллектуальной собственности без исключения выводятся из-под этой нормы и ни при каких условиях не подлежат передаче»."
+    },
+    {
+      "speaker": "Av. Nilüfer",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Mükemmel! Ek olarak, şu iki klasik teminatı da mutlaka koyalım: «İşbu mutabakat, tarafların kanundan doğan dava ve rücu haklarını saklı tutar; önceki sözleşmelerden kaynaklanan kazanılmış haklar her hâlükârda mahfuz tutulmuştur.» Zira mali gerekçeler bir yana bırakıldığında dahi, temel hukuki güvencelerden ödün vermeksizin ilerlemek zorundayız.",
+      "uz": "Ajoyib! Qo‘shimcha sifatida mana bu ikki klassik kafolatni ham albatta kiritaylik: «Ushbu kelishuv taraflarning qonundan kelib chiqadigan da’vo va regress huquqlarini o‘zida saqlab qoladi; avvalgi shartnomalardan kelib chiqqan qo‘lga kiritilgan huquqlar har qanday holatda daxlsiz saqlangan.» Zero moliyaviy sabablar bir chetga surib qo‘yilganda ham, asosiy huquqiy kafolatlardan yon bermasdan oldinga yurishga majburmiz.",
+      "ru": "Великолепно! Добавим и две классические гарантии: «Настоящее соглашение оставляет за сторонами (`saklı tutar`) вытекающие из закона права иска и регресса; приобретённые права по прежним договорам в любом случае сохранены неприкосновенными (`mahfuz tutulmuştur`)». Ведь даже если оставить финансовые доводы в стороне, мы обязаны действовать, не поступаясь базовыми правовыми гарантиями."
+    },
+    {
+      "speaker": "Prof. Dr. Cemal",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Bir de şuna dikkat: Karşı taraf metni bugün imzalamamız için baskı yapıyorsa çekince koyduğumuz maddeleri kayıtsız şartsız kabul etmiş görünmemek adına imzamızı açık bir ihtirazi kayıtla atmamız gerekir. Böylece ileride doğabilecek uyuşmazlıklarda itiraz hakkımızı ortadan kaldırmalarına olanak tanımamış, kötü niyetli yorumlara geçit vermemiş oluruz.",
+      "uz": "Yana shunga e’tibor bering: agar qarshi taraf matnni bugun imzolashimiz uchun bosim o‘tkazayotgan bo‘lsa, e’tiroz bildirgan moddalarimizni so‘zsiz qabul qilgandek ko‘rinmaslik uchun imzomizni ochiq alohida shart-cheklov (`ihtirazi kayıtla`) bilan qo‘yishimiz zarur. Shunda kelajakdagi nizolarda e’tiroz huquqimizni yo‘qqa chiqarishlariga imkon bermagan, g‘arazli talqinlarga yo‘l qo‘ymagan bo‘lamiz.",
+      "ru": "И ещё одно: если другая сторона торопит с подписанием сегодня, чтобы не выглядеть безоговорочно принявшими спорные пункты, нам нужно подписать документ с прямой оговоркой (`ihtirazi kayıtla`). Так мы не дадим им лишить нас права на возражение и поставим заслон недобросовестным толкованиям."
+    },
+    {
+      "speaker": "Kaan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Haklısınız hocam; bu riskler ne hafife alınabilir ne de göz ardı edilebilir. Yadsınamayacak biçimde görüyoruz ki hukukta tek bir belirsiz sınır, inkâr edilemez zararlar doğurur ve çoğu zaman telafiyi olanaksız kılar. Bizim zerre kadar boşluk bırakmaya niyetimiz yok; bu konuda duraksamaksızın geri bildirimimizi iletelim.",
+      "uz": "Haqsiz, ustoz; bu xatarlarga na yengil-yelpi qarab bo‘ladi, na e’tibordan chetda qoldirib bo‘ladi. Inkor etib bo‘lmaydigan tarzda ko‘rib turibmizki, huquqda bittagina noaniq chegara rad qilib bo‘lmas zararlar keltirib chiqaradi va ko‘pincha qoplashni imkonsiz qilib qo‘yadi. Zarracha ham bo‘shliq qoldirish niyatimiz yo‘q; bu borada ikkilanmasdan javobimizni yetkazaylik.",
+      "ru": "Вы правы, профессор: эти риски нельзя ни недооценивать, ни игнорировать. Мы неоспоримо видим, что одна размытая граница в праве порождает несомненный ущерб и нередко делает возмещение невозможным. У нас нет ни малейшего намерения оставлять лазейки — без колебаний направим им нашу редакцию."
+    },
+    {
+      "speaker": "Ece",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Ayrıca geniş anlamda tüm iştirakleri kapsayan ama bağımsız denetçileri ayrı tutan istisna tablosunu da ekledim; böylece hiçbir alt yüklenici hesaba katılmaksızın dışarıda bırakılmamış olacak, yetki paylaşımı da küçümsenemez bir berraklığa kavuşacak.",
+      "uz": "Shuningdek keng ma’noda barcha sho‘ba korxonalarni qamrab oluvchi, ammo mustaqil auditorlarni alohida ajratib qo‘yuvchi istisno jadvalini ham kiritdim; shunda birorta subpudratchi hisobga olinmasdan tashqarida qoldirilmaydi, vakolat taqsimoti ham past baholab bo‘lmas aniqlikka erishadi.",
+      "ru": "Я также добавила таблицу исключений, охватывающую в широком смысле все аффилированные структуры, но выделяющую особо независимых аудиторов; так ни один субподрядчик не выпадет без учёта, а распределение полномочий станет предельно прозрачным."
+    },
+    {
+      "speaker": "Av. Nilüfer",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Harika bir ekip çalışması oldu; her şeye karşın uzlaşma kapısını kapatmadan ama ilkelerimizden asla ve hiçbir biçimde ödün vermeksizin bu revize metni bugün karşı tarafa gönderiyoruz.",
+      "uz": "Ajoyib jamoaviy ish bo‘ldi; barcha to‘siqlarga qaramasdan kelishuv eshigini yopmay, ammo tamoyillarimizdan aslo va hech qanday tarzda yon bermasdan ushbu qayta ishlangan matnni bugun qarshi tarafga jo‘natamiz.",
+      "ru": "Отличная командная работа: несмотря ни на что, не закрывая дверь для компромисса, но ни в коем случае не поступаясь принципами, отправляем обновлённую редакцию сегодня."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_c2_18_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Huquqiy idoradagi shartnoma tahriri yig‘ilishida Ece va Prof. Dr. Cemal qarshi taraf loyihasidagi qaysi yashirin xatarni aniqladilar hamda Av. Nilüfer uni qanday normativ tuzilma bilan tuzatdi?",
+    "textRu": "Какую скрытую угрозу в проекте договора выявили Эдже и проф. Джемаль и с помощью какой нормативной конструкции её устранила адв. Нилюфер?",
+    "options": [
+      "Ece `yönetmelikle sınırlı kalır` bandi kompaniyani faqat `asgari düzeyde` tekshiruv bilan kifoyalanib xalqaro tamoyillardan `kapsam dışı` qoldirishini aniqladi; Cemal konstitutsiyaviy huquqlarga `halel getirmeksizin` va `ihtirazi kayıtla` imzo qo‘yish zarurligini aytdi; Nilüfer esa ketma-ket uchta `-maksızın` (`ayrım gözetmeksizin`, `halel getirmeksizin`, `aksatmaksızın`) va `saklı/mahfuz tutmak` kafolatlarini kiritdi",
+      "Ece `mücbir sebep` ro‘yxatini ochiq qoldirish kompaniyaga foyda keltirishini aytdi; Cemal `-maksızın` qo‘shimchasini ot o‘zaklariga bevosita ulashni maslahat berdi; Nilüfer barcha moddalarni `kayıtsız şartsız` imzolashga qaror qildi",
+      "Ece intellektual mulk huquqlarini qisman to‘xtatish bandiga qo‘shishni taklif qildi; Cemal ma’muriy nizom konstitutsiyaviy tamoyillardan ustun turishini ta’kidladi; Nilüfer esa muzokaralarni butunlay to‘xtatdi",
+      "Ece barcha mustaqil auditorlarni ham asosiy javobgarlikka majburan kiritdi; Cemal `ihtirazi kayıt` shartnomani avtomatik bekor qilishini aytdi; Nilüfer esa `değil ... bile` iborasini shartnoma matniga kiritdi"
+    ],
+    "correctIndex": 0,
+    "explanation": "3–5 va 9–10-replikalarda Ece `sınırlı kalır` orqali `kapsam dışı kalmak` xavfini ochadi, Cemal `halel getirmeksizin`, `-maksızın` faqat fe’lga ulanishi va `ihtirazi kayıtla` imzo qo‘yishni tushuntiradi, Nilüfer esa uchta `-maksızın` va `saklı / mahfuz tutmak` bilan kafolat bandini yozadi.",
+    "explanationRu": "В репликах 3–5 и 9–10 Эдже выявляет лазейку `sınırlı kalır / kapsam dışı kalmak`, Джемаль разъясняет `halel getirmeksizin` и `ihtirazi kayıtla`, а Нилюфер фиксирует три деепричастия на `-maksızın` и оговорки `saklı / mahfuz tutmak`.",
+    "explanations": [
+      "To‘g‘ri! Uchala yuristning tahlili va aniq grammatik-huquqiy yechimlari dialogga 100% mos.",
+      "Kaan `mücbir sebep`ning `tahdidî` bo‘lishini talab qildi, Cemal otga `-maksızın` ulashni XATO deb ogohlantirdi, va ular `kayıtsız şartsız` emas `ihtirazi kayıtla` imzolashni rejalashtirdi.",
+      "Ece 8-replikada intellektual mulkni `istisnasız hariç tutulur` deb himoyaladi; Cemal esa nizom asosiy huquqlarni toraytirolmasligini aytdi.",
+      "Ece 12-replikada mustaqil auditorlarni `ayrı tutan` jadval tuzdi; `ihtirazi kayıt` esa shartnomani bekor qilmaydi, e’tiroz huquqini saqlab qoladi."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Kuchaytirilgan Inkor va Ziddiyat Arxitekturasi",
+      "badgeRu": "Усиленное отрицание и противительная эскалация",
+      "title": "`değil X, Y bile` · `ne var ki ... bile` · `değil mi ki` · `olsa olsa` · `ne mümkün`",
+      "titleRu": "`değil X, Y bile` · `ne var ki ... bile` · `değil mi ki` · `olsa olsa` · `ne mümkün`",
+      "turkishText": "Değil uluslararası standardı karşılamak, temel kuralın yanından bile geçmiyor  |  Ne var ki bu kanıt bile yetmedi  |  Değil mi ki imza attınız...  |  Olsa olsa süreci uzatır",
+      "pronunciation": "Kattaroq harakat (`değil + -mak`) → eng kichik/oddiy daraja (`... bile` + INKOR FE’L!)",
+      "uzExplanation": "C2 darajasida oddiy `değil` o‘rniga o‘tkir ritorik-mantiqiy pog‘onalar ishlaydi: 1) **`değil [katta ish], [kichik ish] bile + inkor`**: «u yoqda tursin, hatto ... ham emas»; 2) **`ne var ki ... bile`**: «biroq hatto ... ham» (kuchli ziddiyat + ekstremal misol); 3) **`değil mi ki ...`**: «modomiki ..., shunday ekan ...» (keskin mantiqiy asoslash); 4) **`olsa olsa`** («nari borsa, ko‘pi bilan» — ta’sirni kichraytirib cheklash) va **`ne mümkün`** («qayda!, mutlaqo imkonsiz» — ritorik inkor).",
+      "ruExplanation": "Высокорегистровые конструкции эскалации: 1) **`değil [большее], [меньшее] bile + отрицание`** («не то что..., даже... не»); 2) **`ne var ki ... bile`** («однако даже...»); 3) **`değil mi ki`** («раз уж, коль скоро»); 4) **`olsa olsa`** («самое большее, от силы») и риторическое отрицание **`ne mümkün`** («куда там!»)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Rasmiy Ravishdosh · -maksızın / -meksizin",
+      "badgeRu": "Официально-книжное деепричастие · -maksızın / -meksizin",
+      "title": "`-maksızın / -meksizin` tizimi va huquqiy-akademik qoliplar",
+      "titleRu": "Система деепричастий на `-maksızın / -meksizin` в праве и науке",
+      "turkishText": "olmaksızın · ayrım gözetmeksizin · halel getirmeksizin · aksatmaksızın · bakılmaksızın · dikkate alınmaksızın · hesaba katılmaksızın · zarar vermeksizin · ödün vermeksizin · duraksamaksızın",
+      "pronunciation": "Qalin unli (`a/ı/o/u`) → `-maksızın` · Ingichka unli (`e/i/ö/ü`) → `-meksizin` · FAQAT FE’LGA!",
+      "uzExplanation": "`-madan / -meden` ning eng yuksak rasmiy, huquqiy va ilmiy jufti **`-maksızın / -meksizin`** dir (2-yo‘nalishli unli uyg‘unligi!). Muhim sintaktik qoidalar: 1) U faqat **fe’l o‘zagiga** qo‘shiladi — ot bilan ishlatilganda albatta **`olmaksızın`** qo‘yiladi (`yazılı onay olmaksızın`, `*onaymaksızın` ❌); 2) Majhul negizlar bilan yuksak shaxssiz shart beradi (`statüsüne bakılmaksızın`, `itirazlar dikkate alınmaksızın`, `dış etkenler hesaba katılmaksızın`); 3) Kelishik talabi: `-e halel getirmeksizin`, `-e zarar vermeksizin`, `-den ödün vermeksizin`.",
+      "ruExplanation": "**`-maksızın / -meksizin`** — книжно-правовой коррелят `-madan / -meden` (гармония на 2). Правила: 1) присоединяется строго к глагольной основе; с существительными требуется **`olmaksızın`** (`onay olmaksızın`); 2) с пассивом образует безличные ограничители (`bakılmaksızın`, `dikkate alınmaksızın`, `hesaba katılmaksızın`); 3) управление: `-e halel getirmeksizin`, `-e zarar vermeksizin`, `-den ödün vermeksizin`."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Qat’iy Cheklov va Chegara Tuzilmalari",
+      "badgeRu": "Конструкции строгого ограничения и предела",
+      "title": "`salt / sırf` · `-e münhasır kalmak` · `-den ibaret olmak` · `tahdidî` · `aşmamak kaydıyla`",
+      "titleRu": "`salt / sırf` · `-e münhasır kalmak` · `-den ibaret olmak` · `tahdidî` · `aşmamak kaydıyla`",
+      "turkishText": "salt / sırf  |  -e münhasır kalmak  |  -den ibaret olmak  |  -den öteye geçmemek  |  -i aşmamak kaydıyla  |  -i geçmemek üzere  |  tahdidî (sınırlı sayıda)",
+      "pronunciation": "«Oshmaslik sharti bilan»: `[tushum kelishigi -i] + aşmamak kaydıyla / geçmemek üzere`!",
+      "uzExplanation": "• **Yolg‘iz cheklash**: `salt` (yuqori ilmiy-huquqiy «sof, faqatgina») va `sırf` («aynan shu sababdan, yolg‘iz»). • **Cheklovchi kesimlar**: `-e münhasır kalmak` («faqat ... bilan cheklanib qolmoq»), `-den ibaret olmak` («faqat ...dan iborat bo‘lmoq»), `-den öteye geçmemek / ötesine geçememek` («... chegarasidan nariga o‘ta olmaslik»). • **Yuqori chegara sharti**: `otuz günü aşmamak kaydıyla`, `tavan tutarı geçmemek üzere`, `azami ölçüde` vs `asgari düzeyde`, `en iyi ihtimalle`. • **`tahdidî`**: huquqda ro‘yxat mutlaqo yopiq, qiyos (analogiya) bilan kengaytirib bo‘lmaydigan (`sınırlı sayıda`) ekanini bildiradi!",
+      "ruExplanation": "• **`salt / sırf`** («исключительно, сугубо»). • Ограничительные предикаты: `-e münhasır kalmak`, `-den ibaret olmak`, `-den öteye geçmemek`. • Верхний предел: `-i aşmamak kaydıyla`, `-i geçmemek üzere`, `azami ölçüde / asgari düzeyde`, `en iyi ihtimalle`. • **`tahdidî`** — юридический термин для исчерпывающего, закрытого перечня (`sınırlı sayıda`)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Istisno, Qamrovdan Chiqarish va Ikki Karra Inkor",
+      "badgeRu": "Исключение, оговорки и двойное отрицание",
+      "title": "`dışında kalmak` · `hariç tutulmak` · `ihtirazi kayıtla` · `saklı/mahfuz tutmak` · `yadsınamayacak`",
+      "titleRu": "`dışında kalmak` · `hariç tutulmak` · `ihtirazi kayıtla` · `saklı/mahfuz tutmak` · `yadsınamayacak`",
+      "turkishText": "dışında kalmak · kapsam dışı kalmak · hariç tutulmak · ayrı tutmak · bir yana bırakıldığında · saklı tutmak · mahfuz tutmak · ihtirazi kayıtla  |  yadsınamayacak · inkâr edilemez · göz ardı edilemez · hafife alınamaz · küçümsenemez",
+      "pronunciation": "[ih-ti-ra:-Zİ ka-yıt · mah-FUZ tut-mak · yad-sı-NA-ma-ya-cak]",
+      "uzExplanation": "• **Istisno va qamrov**: `kapsam dışı kalmak / dışında kalmak` (qamrovdan tashqarida qolmoq), `hariç tutulmak` (istisno qilinmoq), `dışarıda bırakmak` (tashqarida qoldirmoq), `ayrı tutmak` (alohida ajratmoq), `bir yana bırakıldığında` (bir chetga surilganda). • **Huquqni saqlab qolish**: `saklı tutmak` (o‘zida saqlab qolmoq), `mahfuz tutmak` (daxlsiz saqlamoq), `ihtirazi kayıtla` (e’tiroz/da’vo huquqini saqlagan holda shartli rozilik). • **Kuchli litota (ikki karra inkor)**: `yadsınamayacak biçimde`, `inkâr edilemez`, `göz ardı edilemez`, `hafife alınamaz`, `küçümsenemez` — qat’iy tasdiqning eng nufuzli akademik usuli!",
+      "ruExplanation": "• Исключение из охвата: `dışında kalmak`, `kapsam dışı kalmak`, `hariç tutulmak`, `dışarıda bırakmak`, `ayrı tutmak`, `bir yana bırakıldığında`. • Сохранение права: `saklı tutmak`, `mahfuz tutmak`, `ihtirazi kayıtla` (под оговоркой). • Усиление через двойное отрицание (литота): `yadsınamayacak biçimde`, `inkâr edilemez`, `göz ardı edilemez`, `hafife alınamaz`, `küçümsenemez`."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Inkor Qutbiyligi va Tartib Tuzoqlari",
+      "badgeRu": "Узбекский ↔ Турецкий · Отрицательная полярность и порядок слов",
+      "title": "`hiçbir surette` + INKOR FE’L · `değil X, Y bile` tartibi · `-e halel` vs `-den ödün`",
+      "titleRu": "`hiçbir surette` + отрицательный глагол · порядок `değil X, Y bile` · управление",
+      "turkishText": "Hiçbir surette kabul edilemez  |  Değil tazminat ödemek, özür bile dilemedi  |  Haklara halel getirmeksizin  |  İlkelerden ödün vermeksizin",
+      "pronunciation": "3 oltin qoida: 1) `hiçbir surette / asla / zerre kadar` → MAJBURIY INKOR! 2) `değil [katta], [kichik] bile`! 3) `-e halel / -den ödün`!",
+      "uzExplanation": "O‘zbek tilidan tarjimada eng ko‘p uchraydigan 3 ta C2 grammatik tuzoq: 1) **Tartib xatosi**: `değil` dan keyin har doim **kattaroq / murakkabroq** narsa, `bile` dan oldin esa **eng oddiy / minimal** narsa keladi (`Değil uluslararası standart, temel kural bile uygulanmadı` ✅; `*Değil temel kural, uluslararası standart bile` ❌ mantiqni buzadi!). 2) **Inkor qutbiyligi**: `hiçbir surette`, `hiçbir koşulda`, `asla`, `zerre kadar` va `yanından bile` dan keyin fe’l **mutlaqo inkor** shaklda bo‘lishi shart (`hiçbir surette geçersizdir` ❌ → `hiçbir surette geçerli değildir / kabul edilemez` ✅). 3) **Kelishiklar**: `halel getirmeksizin` (`-e`), `münhasır kalmak` (`-e`), ammo `ödün vermeksizin` (`-den`), `ibaret olmak` (`-den`), `hariç tutulmak` (`-den`).",
+      "ruExplanation": "Три главные ловушки C2: 1) В `değil X, Y bile` сначала идёт **большее**, затем **меньшее** (`Değil tazminat ödemek, özür bile dilemedi`); 2) Отрицательные интенсификаторы (`hiçbir surette`, `hiçbir koşulda`, `asla`, `zerre kadar`) требуют **строго отрицательного сказуемого**; 3) Падежи: `-e halel getirmeksizin`, `-e münhasır kalmak`, но `-den ödün vermeksizin`, `-den ibaret olmak`.",
+      "wrongUzbekTransfer": "Bu madde hiçbir surette geçersizdir; zaten değil temel kural, uluslararası anlaşma bile onaymaksızın ilkeleri ödün vermeksizin uygulanır. (❌)",
+      "naturalTurkish": "Bu madde hiçbir surette geçerli değildir; kaldı ki değil uluslararası anlaşma, temel yönetmelik bile yazılı onay olmaksızın ve ilkelerden ödün vermeksizin uygulanamaz."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Huquqiy Cheklov Atamalari!",
+      "badgeRu": "Ложные друзья · Правовые термины ограничения!",
+      "title": "`salt` (faqatgina) ≠ bo‘sh/tuz · `kayıt` (huquqiy shart) ≠ yozuv · `mahfuz` (daxlsiz huquq)!",
+      "titleRu": "`salt` (исключительно) · `kayıt` (оговорка/условие) · `mahfuz` (зарезервированное право)!",
+      "turkishText": "Salt hukuki gerekçe  |  İhtirazi kayıtla imzalamak ve aşmamak kaydıyla  |  Kazanılmış hakları mahfuzdur",
+      "pronunciation": "[SALT = faqatgina/sof · ih-ti-ra:-Zİ ka-yıt = e’tiroz sharti · mah-FUZ = daxlsiz saqlangan]",
+      "uzExplanation": "1) **`salt`**: o‘zbekcha «salt (chavandoz/yuksiz)» yoki inglizcha «salt (tuz)» bilan adashtirmang — yuqori turkchada **`salt`** = **«faqatgina, sof, yolg‘iz»** (`salt ekonomik açıdan`, `salt şeklî bir denetim`). 2) **`kayıt`**: kundalik «ro‘yxatga olish / ovoz yozuvi»dan tashqari huquqiy turkchada **`kayıt`** aynan **«shart, cheklov, istisno qaydi»**ni bildiradi (`kayıtsız şartsız` = shartsiz, `aşmamak kaydıyla` = oshmaslik sharti bilan, `ihtirazi kayıtla` = e’tiroz huquqini saqlagan shart bilan). 3) **`mahfuz`**: «yoddan biluvchi (hofiz)» emas, huquqda **«cheklovdan mustasno qilib daxlsiz saqlangan huquq»** (`mahfuz tutmak`, `bütün hakları mahfuzdur`).",
+      "ruExplanation": "1) **`salt`** в высоком турецком означает «исключительно, сугубо, чисто» (не «соль» и не узб. «налегке»). 2) **`kayıt`** в праве — не только «запись/регистрация», но и «условие, оговорка» (`kayıtsız şartsız`, `aşmamak kaydıyla`, `ihtirazi kayıtla`). 3) **`mahfuz`** в праве — «сохранённый неприкосновенным, зарезервированный» (`hakları mahfuzdur`).",
+      "wrongUzbekTransfer": "Sözleşmeyi kayıt altına almadan salt atlı gibi imzaladı, hafız hakları da unutuldu. (❌)",
+      "naturalTurkish": "Sözleşmeyi ihtirazi kayıt koymadan ve salt yüzeysel bir incelemeyle imzaladığında, kanundan doğan mahfuz haklarını riske atmış oldu."
+    }
+  ],
+  "grammarLab": {
+    "title": "Huquqiy Cheklovsizlik Zanjiri: sınırla → sınırlan → sınırlandır → sınırlandırıl → sınırlandırılmaksızın",
+    "titleRu": "Морфологическая цепочка правового ограничения: sınırla → sınırlan → sınırlandır → sınırlandırıl → sınırlandırılmaksızın",
+    "root": "sınırla",
+    "rootMeaningUz": "chegaralamoq, cheklov qo‘ymoq",
+    "rootMeaningRu": "ограничивать, устанавливать предел",
+    "harmonyType": "2-way + 4-way + dönüşlü/ettirgen + edilgen + -maksızın zarf-fiili",
+    "chain": [
+      {
+        "suffix": "-n",
+        "surfaceForm": "sınırlan",
+        "triggerVowel": "a (unlidan keyin) → -n",
+        "ruleNoteUz": "Unli bilan tugagan `sınırla-` fe’liga `-n` qo‘shilib «chegaralanmoq» negizini beradi.",
+        "ruleNoteRu": "К глаголу на гласную `sınırla-` добавляется `-n`: «ограничиваться».",
+        "meaningUz": "chegaralanmoq",
+        "meaningRu": "ограничиваться"
+      },
+      {
+        "suffix": "-dır",
+        "surfaceForm": "sınırlandır",
+        "triggerVowel": "a (kalın, düz) + n (yumuşak ünsüz) → -dır",
+        "ruleNoteUz": "Jarangli `n` va qalin `a` dan keyin `-dır` qo‘shilib rasmiy-huquqiy faol fe’lni hosil qiladi (`sınırlandırıcı` shu negizdan!).",
+        "ruleNoteRu": "После звонкого `n` и твёрдой `a` аффикс `-dır` образует официальный переходный глагол «лимитировать».",
+        "meaningUz": "rasman chegaralab qo‘ymoq",
+        "meaningRu": "лимитировать, вводить ограничения"
+      },
+      {
+        "suffix": "-ıl",
+        "surfaceForm": "sınırlandırıl",
+        "triggerVowel": "ı (kalın, düz) → -ıl (edilgen çatı)",
+        "ruleNoteUz": "Qalin `ı` dan keyin majhul nisbat `-ıl` qo‘shilib shaxssiz-normativ ma’no yaratadi: «chegaralanmoq».",
+        "ruleNoteRu": "После твёрдой `ı` пассив `-ıl` создаёт безлично-нормативную основу: «подвергаться ограничению».",
+        "meaningUz": "chegaralanmoq, cheklovga tushirilmoq",
+        "meaningRu": "подвергаться ограничению"
+      },
+      {
+        "suffix": "-maksızın",
+        "surfaceForm": "sınırlandırılmaksızın",
+        "triggerVowel": "ı (kalın) → -maksızın (rasmiy inkor ravishdoshi)",
+        "ruleNoteUz": "Oxirgi unli qalin `ı` bo‘lgani uchun 2-yo‘nalishli uyg‘unlikda **`-maksızın`** ulanadi: «hech qanday cheklov qo‘yilmasdan».",
+        "ruleNoteRu": "Поскольку последняя гласная твёрдая `ı`, по 2-сторонней гармонии присоединяется **`-maksızın`**: «без какого-либо ограничения».",
+        "meaningUz": "hech qanday tarzda chegaralanmasdan",
+        "meaningRu": "без каких бы то ни было ограничений"
+      }
+    ],
+    "challengePromptUz": "«Shaxsiy ma’lumotlarni himoyalash huquqi hech bir ma’muriy buyruq bilan chegaralanmasdan kafolatlanadi» gapida morfologik jihatdan yagona to‘g‘ri shaklni tanlang:",
+    "challengePromptRu": "Выберите морфологически верную форму для предложения «Право на защиту данных гарантируется без каких бы то ни было ограничений административными актами»:",
+    "challengeStem": "Temel hakların özü, idari düzenlemelerle keyfî biçimde ___ güvence altına alınmıştır.",
+    "challengeOptions": [
+      "sınırlandırılmeksizin",
+      "sınırlandırılmaksızın",
+      "sınırlandırmaksızın",
+      "sınırlandırılmasızın"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "Ega (`Temel hakların özü`) majhul harakat obyekti bo‘lgani uchun majhul `-ıl-`, qalin `ı` unlisidan keyin esa to‘liq **`-maksızın`** shart: `sınırlandırılmaksızın`.",
+    "explanationRu": "Подлежащее требует пассивного залога `-ıl-`, а после твёрдой `ı` используется полная форма **`-maksızın`**: `sınırlandırılmaksızın`."
+  },
+  "speaking": {
+    "scenario": "Xalqaro shartnoma muzokarasida yoki konstitutsiyaviy komissiya majlisida qarshi tarafning noaniq cheklov bandini rad etib, qat’iy istisno va huquqni saqlab qolish formulasini asoslash",
+    "scenarioRu": "Аргументированное отклонение размытой ограничительной оговорки на переговорах по контракту и формулировка строгих исключений",
+    "targetPhrase": "İstisnai durumlar tahdidî biçimde sayılmaksızın ve kazanılmış haklar mahfuz tutulmaksızın bu taslağı kayıtsız şartsız onaylamamız hiçbir surette söz konusu değildir.",
+    "pronunciationGuide": "[is-tis-na:-İ du-rum-LAR tah-di:-Dİ: bi-çim-DE sa-yıl-MAK-sı-zın · ve ka-za-nıl-MIŞ hak-LAR mah-FUZ tu-tul-MAK-sı-zın · bu tas-la-I ka-yıt-SIZ şart-SIZ o-nay-la-ma-MIZ HİÇ-bir su:-ret-TE SÖZ ko-nu-su de-İL-dir]",
+    "meaningUz": "Istisnoli holatlar qat’iy yopiq ro‘yxat shaklida sanalmasdan va qo‘lga kiritilgan huquqlar daxlsiz saqlanmasdan turib, ushbu loyihani so‘zsiz tasdiqlashimiz haqida hech qanday suratda gap ham bo‘lishi mumkin emas.",
+    "meaningRu": "Без исчерпывающего перечисления исключительных случаев и резервирования приобретённых прав о нашем безоговорочном одобрении этого проекта ни при каких обстоятельствах не может быть и речи.",
+    "roleplayPromptTr": "Karşı tarafın baş hukuk müşaviri olarak soruyorum: Sözleşmeye genel bir «mücbir sebep» istisnası koyduk ve mali sınırları yönetmeliğe bıraktık; neden bu metni ek şartlar öne sürmeden imzalamıyorsunuz?",
+    "roleplayPromptUz": "Qarshi tarafning bosh huquq maslahatchisi sifatida so‘rayman: shartnomaga umumiy «fors-major» istisnosini kiritdik va moliyaviy chegaralarni nizomga qoldirdik; nima uchun ushbu matnni qo‘shimcha shartlar qo‘ymasdan imzolamayapsiz?",
+    "roleplayPromptRu": "Как главный юрисконсульт другой стороны спрашиваю: мы внесли общую оговорку о форс-мажоре и отдали финансовые лимиты на откуп регламенту — почему вы отказываетесь подписывать без дополнительных условий?",
+    "modelReplies": [
+      "Açıkçası mevcut taslak, değil uluslararası tahkim güvencelerini karşılamak, temel öngörülebilirlik ilkesinin yanından bile geçmiyor. Mücbir sebep hâlleri tahdidî ve sınırlı sayıda belirlenmedikçe, sıradan işletme aksaklıklarının bile istisna teşkil etmesinin önünü açmış olursunuz. Bu nedenle, tarafların kanundan doğan haklarına halel getirmeksizin, azami tavan tutarı aşmamak kaydıyla açık bir istisna listesi eklenmedikçe ve itiraz hakkımız saklı tutulmadıkça metni kayıtsız şartsız imzalamamız hiçbir koşulda mümkün değildir.",
+      "İyi niyetli yaklaşımınız bir yana bırakıldığında dahi, muğlak sınırlandırıcı ifadeler uyuşmazlık anında temel yükümlülükleri fiilen hükümsüz kılar. Bizler iş birliğinden kaçınmıyoruz; ancak fikrî mülkiyet hakları kapsam dışı bırakılmaksızın ve önceki kazanılmış haklarımız mahfuz tutulmaksızın imza atarsak, olsa olsa ileride telafisi olanaksız bir hukuki boşluğu onaylamış oluruz. Süreç acilse metni ancak açık bir ihtirazi kayıtla değerlendirebiliriz."
+    ],
+    "tipsUz": [
+      "Muzokarada `değil ... bile`, `hiçbir surette / hiçbir koşulda`, `-maksızın` va `ihtirazi kayıtla` tuzilmalarini bitta izchil huquqiy pozitsiyaga birlashtiring.",
+      "Qarshi tarafga shaxsiy hujum qilmasdan (`İyi niyetli yaklaşımınız bir yana bırakıldığında dahi`), e’tirozni qat’iy matn aniqligiga (`tereddüde mahal bırakmamak`) yo‘naltiring."
+    ],
+    "tipsRu": [
+      "Объедините в единую аргументацию `değil ... bile`, `hiçbir surette`, `-maksızın` и `ihtirazi kayıtla`.",
+      "Смягчайте межличностный тон формулой `iyi niyetiniz bir yana bırakıldığında dahi`, сохраняя юридическую жёсткость требований."
+    ]
+  },
+  "reading": {
+    "title": "Hukuk ve Bilim Dilinde Sınır Çizmenin Sanatı: Olumsuzlama, Kısıtlama ve İstisna Mimarisi",
+    "titleRu": "Искусство проведения границ в языке права и науки: архитектура отрицания, ограничения и исключения",
+    "passageTr": "Bir hukuk metnini yahut yüksek düzeyli bir bilimsel incelemeyi sıradan bir düzyazıdan ayıran en belirgin özellik, çoğu zaman neyi savunduğu değil, neyi kesin biçimde dışladığı ve hangi sınırlar içinde geçerli kaldığıdır. Geniş ve coşkulu olumlu hükümler ilk bakışta ikna edici görünse de uygulama anında yorum çatlaklarına kapı aralar; oysa ustalıkla örülmüş olumsuzlama, kısıtlama ve istisna yapıları, metni tereddüde mahal bırakmayacak ve şüpheye yer bırakmayacak bir zırhla kuşatır. Bir kuralın dar anlamda mı yoksa geniş anlamda mı uygulanacağı netleştirilmediğinde, onu kayıtsız şartsız kabul etmekle belirli bir koşula bağlamak arasındaki uçurum kapanmaz. Zira hukuk sisteminde sınırları gevşek bırakılmış tek bir madde, yalnızca kendi hedefini boşa çıkarmakla kalmaz; kimi zaman bağlantılı bütün bir düzenlemeyi fiilen hükümsüz kılar ve taraflar arasındaki öngörülebilirlik dengesini temelinden sarsar.\n\nTürkçenin C2 düzeyindeki en keskin söylemsel araçları, derecelendirilmiş olumsuzlama ve karşıtlık yapılarında kendini gösterir. Örneğin «değil ... bile» kalıbı, konuşmacının büyük ve iddialı bir eşiği dışlayıp hemen ardından en mütevazı asgari beklentinin dahi gerçekleşmediğini vurgulamasına imkân verir: «Bu tasarı, değil anayasal ölçülülük ilkesini karşılamak, idari şeffaflığın yanından bile geçmiyor.» Benzer biçimde «ne var ki ... bile» yapısı, güçlü bir karşıtlığın içine en beklenmedik direnç noktasını yerleştirir; «değil mi ki» bağlacı ise kesin kabul edilen bir öncülden kaçınılmaz bir mantıksal sonuca sıçrar. Kesin ret gerektiğinde dil; asla, hiçbir surette, hiçbir koşulda ve hiçbir biçimde zarflarıyla mutlak bir set örer, zerre kadar esneme payı tanımaz ve tartışılan ihtimali «söz konusu bile değil» yahut «uzaktan yakından ilgisi olmamak» ifadeleriyle gündemden düşürür. Buna karşılık bir argümanın zayıflığını ölçülü bir ironiyle küçültmek gerektiğinde «en iyi ihtimalle» ve «olsa olsa» devreye girer; imkânsızlığı retorik bir vurguyla mühürlemek içinse «ne mümkün» ünlemi kullanılır. Tüm bu engellere karşı sürdürülen kararlılık ise «her şeye karşın» zarfıyla dile getirilir.\n\nNormatif ve akademik metinlerdeki bu kesinlik mimarisinin bel kemiğini ise «-maksızın / -meksizin» zarf-fiilleri oluşturur. Gündelik dildeki «-madan / -meden» ekinin yüksek kayıtlı karşılığı olan bu yapı, bir eylemin yahut yükümlülüğün hangi ön koşuldan bağımsız olarak veya hangi değere zarar vermeden yürütüleceğini belirler. «Yazılı onay olmaksızın», «ayrım gözetmeksizin», «kazanılmış haklara halel getirmeksizin», «hizmet sürekliliğini aksatmaksızın», «kişisel çıkar gözetmeksizin» ve «statüsüne bakılmaksızın» gibi yerleşik dizimler, hukuk diline eşsiz bir yoğunluk kazandırır. Aynı biçimde bilimsel çözümlemelerde «dışsal değişkenler dikkate alınmaksızın» yahut «ölçüm hatası hesaba katılmaksızın» yapılan genellemeler eleştirilir; kamusal sorumluluk metinlerinde ise «çevreye zarar vermeksizin», «etik ilkelerden ödün vermeksizin» ve «duraksamaksızın» ifadeleri tavizsiz bir standart koyar. Bu standartları destekleyen ikinci eksen, çift olumsuzlamaya dayalı güçlü vurgulardır: Temel ilkelerin yadsınamayacak biçimde bağlayıcı, doğuracağı sonuçların inkâr edilemez, göz ardı edilemez, hafife alınamaz ve küçümsenemez olduğu belirtilir; bunları yok saymak ya da hiçe saymak isteyen girişimlere olanak tanımamak, geçit vermemek ve hukuka aykırı fiilleri ortadan kaldırmak hedeflenir. Zira nitelikli bir denetim yüzeysel incelemeyle yetinmemek ve suiistimali olanaksız kılmak zorundadır. Ayrıca bu yüksek yoğunluklu dizimlerde ad kökenli sözcüklerin doğrudan ek almayıp «olmaksızın» fiiline bağlanması, metnin hem dil bilgisel doğruluğunu hem de yargısal bağlayıcılığını pekiştirir.\n\nNihayetinde metnin gerçek gücü, kısıtlayıcı ve sınırlandırıcı hükümlerle istisna alanlarının cerrahi bir titizlikle dengelenmesinde yatar. «Salt» ve «sırf» zarfları kapsamı tek bir nedene daraltırken «münhasır kalmak», «sınırlı kalmak», «ibaret olmak», «öteye geçmemek» ve «ötesine geçememek» fiilleri bir yetkinin yahut etkinin ulaşamadığı tavanı işaretler. Özellikle hukukta istisnai durumların açık uçlu değil, tahdidî yani sınırlı sayıda belirlenmesi hayati önem taşır; böylece üst sınırlar «otuz günü aşmamak kaydıyla» yahut «belirlenen tutarı geçmemek üzere» formülleriyle azami ölçüde netleştirilir ve belirsizlik asgari düzeyde tutulur. Genel kuralın dışında kalmak, kapsam dışı kalmak, istisnasız uygulanmak, belirli kişilerin hariç tutulması, bazı kalemlerin dışarıda bırakılması veya ayrı tutulması ve ikincil etkenlerin bir yana bırakıldığında nasıl sonuç doğuracağı açıkça kaydedilir. Üstelik taraflar, bir anlaşmayı tamamen reddetmek yerine olası hak kaybına karşı imzalarını ihtirazi kayıtla atarak ya da kanundan doğan yetkilerini saklı tutmak ve mahfuz tutmak suretiyle gelecekteki uyuşmazlıklara karşı sarsılmaz bir hukuki kalkan kurarlar. Böylece istisna teşkil etmek artık keyfî bir kaçış kapısı olmaktan çıkar; hem hukuk güvenliğinin hem de bilimsel tutarlılığın en ince ölçüsüne dönüşür ve karmaşık uyuşmazlıklarda adil yorumun sınır taşını belirler.",
+    "question": {
+      "id": "q_tr_c2_18_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Matnning 1- va 2-xatboshilariga ko‘ra `değil ... bile`, `olsa olsa` va `ne mümkün` tuzilmalari huquqiy-akademik nutqda qanday aniq vazifalarni bajaradi?",
+      "textRu": "Какие точные функции выполняют конструкции `değil ... bile`, `olsa olsa` и `ne mümkün` в юридическом и научном стиле согласно 1-му и 2-му абзацам?",
+      "options": [
+        "`Değil ... bile` avval yuqori da’voni inkor etib, ortidan eng quyi minimal talab ham bajarilmaganini keskin ko‘rsatadi; `olsa olsa` raqib dalilining ta’sirini o‘lchovli kinoya bilan eng quyi chegaraga cheklaydi; `ne mümkün` esa imkonsizlikni ritorik urg‘u bilan muhrlaydi",
+        "`Değil ... bile` faqat ikki ijobiy shartni qo‘shish uchun ishlatiladi; `olsa olsa` natijani maksimal darajaga ko‘taradi; `ne mümkün` esa rasmiy shartnomada ruxsat beruvchi modal fe’ldir",
+        "Uchala tuzilma ham faqat kundalik og‘zaki nutqqa xos bo‘lib, C2 huquqiy va akademik bahslarda `tereddüde mahal bırakmamak` maqsadida ulardan foydalanilmaydi",
+        "`Değil ... bile` va `değil mi ki` aynan bir xil ma’nodagi sinonimlar bo‘lib, har ikkisi faqat shartnomaning amal qilish muddatini ko‘rsatadi"
+      ],
+      "correctIndex": 0,
+      "explanation": "2-xatboshida har uchala birlik aniq ta’riflangan: `değil ... bile` (katta mezonni rad etib eng kamtalab darajani ham inkor qilish), `olsa olsa` (argument ta’sirini o‘lchovli kinoya bilan kichraytirish), `ne mümkün` (imkonsizlikni ritorik urg‘u bilan muhrlash).",
+      "explanationRu": "Во 2-м абзаце даны точные определения всех трёх конструкций: эскалация отрицания (`değil ... bile`), ироничное умаление до предела (`olsa olsa`) и риторическое отрицание невозможности (`ne mümkün`).",
+      "explanations": [
+        "To‘g‘ri! Uchala murakkab inkor va cheklov tuzilmasining pragmatik vazifasi matnga 100% mos.",
+        "Har uchala ta’rif teskari berilgan (`değil ... bile` inkor qiladi, `olsa olsa` kichraytiradi, `ne mümkün` ruxsat emas, qat’iy inkor!).",
+        "Matn ularni aynan «Türkçenin C2 düzeyindeki en keskin söylemsel araçları» deb baholaydi.",
+        "`Değil mi ki` «modomiki, shunday ekan» degan asoslash bog‘lovchisi bo‘lib, `değil ... bile` bilan sinonim emas."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_c2_18_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning 3-xatboshisida `-maksızın / -meksizin` ravishdoshlari hamda ikki karra inkor (`yadsınamayacak`, `göz ardı edilemez`, `küçümsenemez`) qanday funksional birlikda tasvirlangan?",
+        "textRu": "В каком функциональном единстве описаны деепричастия на `-maksızın/-meksizin` и двойное отрицание (`yadsınamayacak`, `göz ardı edilemez`, `küçümsenemez`) в 3-м абзаце?",
+        "options": [
+          "`-maksızın/-meksizin` `-madan/-meden`ning yuqori registrli jufti sifatida qaysi shartdan mustaqil yoki qaysi qiymatga ziyon yetkazmay harakat qilinishini (`halel getirmeksizin`, `ödün vermeksizin`, `bakılmaksızın`) ko‘rsatadi; ikki karra inkorlar (`yadsınamayacak`, `inkâr edilemez`, `hafife alınamaz`) esa bu me’yorlarning rad etib bo‘lmas majburiyligini kuchaytiradi",
+          "`-maksızın/-meksizin` shartnoma shartlarini yumshatish uchun, `yadsınamayacak` va `küçümsenemez` esa mavzuga nisbatan ikkilanish va shubhani bildirish uchun qo‘llanadi",
+          "`-maksızın` faqat ilmiy maqolalarda, `-meksizin` esa faqat huquqiy hujjatlarda ishlatiladi; ikki karra inkorlar esa mantiqiy xato hisoblanadi",
+          "`Yok saymak` va `hiçe saymak` qonuniy istisno yaratishning ijobiy usullari sifatida tavsiya etiladi"
+        ],
+        "correctIndex": 0,
+        "explanation": "3-xatboshida `-maksızın/-meksizin` normativ aniqlikning umurtqasi (`halel getirmeksizin`, `ayrım gözetmeksizin`, `ödün vermeksizin`), ikki karra inkorlar (`yadsınamayacak`, `inkâr edilemez`, `göz ardı edilemez`, `hafife alınamaz`, `küçümsenemez`) esa murosasiz standartni mustahkamlovchi ikkinchi o‘q sifatida ko‘rsatilgan.",
+        "explanationRu": "В 3-м абзаце `-maksızın/-meksizin` задаёт безусловный нормативный стандарт, а двойное отрицание (`yadsınamayacak`, `göz ardı edilemez`, `küçümsenemez`) выступает вторым стержнем неоспоримого усиления.",
+        "explanations": [
+          "To‘g‘ri! 3-xatboshidagi har ikki sintaktik o‘qning vazifasi benuqson aks ettirilgan.",
+          "Bu tuzilmalar shubha yoki yumshatish emas, aksincha murosasiz qat’iylik va rad etib bo‘lmas tasdiq beradi.",
+          "`-maksızın` va `-meksizin` janr bo‘yicha emas, 2-yo‘nalishli unli uyg‘unligi (qalin vs ingichka) bo‘yicha tanlanadi.",
+          "`Yok saymak` va `hiçe saymak` huquqiy me’yorlarni mensimaslik bo‘lib, ularga `geçit vermemek` kerakligi aytilgan."
+        ]
+      },
+      {
+        "id": "q_tr_c2_18_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning 4-xatboshisiga ko‘ra huquqiy matnda `tahdidî`, `ihtirazi kayıtla` va `saklı / mahfuz tutmak` tushunchalarining strategik ahamiyati nimada?",
+        "textRu": "В чём заключается стратегическое значение понятий `tahdidî`, `ihtirazi kayıtla` и `saklı / mahfuz tutmak` согласно 4-му абзацу текста?",
+        "options": [
+          "`Tahdidî` istisnolar ro‘yxatini qat’iy yopiq va kengaytirib bo‘lmaydigan qilib chegaralaydi; `ihtirazi kayıtla` imzolash kelishuvni butunlay rad etmasdan e’tiroz huquqini saqlab qoladi; `saklı / mahfuz tutmak` esa qonuniy huquqlarni kelajakdagi nizolardan himoyalab, istisnoni o‘zboshimcha qochish eshigi emas, adolat o‘lchoviga aylantiradi",
+          "`Tahdidî` istisno ro‘yxatini istagancha kengaytirishga ruxsat beradi; `ihtirazi kayıtla` esa barcha huquqlardan voz kechishni anglatadi",
+          "`Saklı tutmak` va `mahfuz tutmak` shartnoma matnini suddan yashirish usuli bo‘lib, `aşmamak kaydıyla` cheklovini bekor qiladi",
+          "`Salt` va `sırf` kabi cheklovlar istisnolarni butunlay taqiqlagani uchun `kapsam dışı kalmak` tushunchasi huquqda qo‘llanmaydi"
+        ],
+        "correctIndex": 0,
+        "explanation": "4-xatboshida `tahdidî` = sınırlı sayıda (qat’iy yopiq ro‘yxat), `ihtirazi kayıtla` = kelishuvni rad etmay huquq yo‘qotishdan himoyalanish, `saklı/mahfuz tutmak` = qonuniy vakolatni kelajakdagi nizolarga qarshi qalqon qilish ekani aniq bayon qilingan.",
+        "explanationRu": "В 4-м абзаце показано, как `tahdidî` закрывает список исключений, `ihtirazi kayıtla` защищает право на возражение без срыва сделки, а `saklı / mahfuz tutmak` создаёт правовой щит.",
+        "explanations": [
+          "To‘g‘ri! Uchala huquqiy mexanizmning strategik vazifasi va matnning yakuniy xulosasi 100% mos.",
+          "`Tahdidî` kengaytirishga emas, qat’iy cheklashga xizmat qiladi; `ihtirazi kayıtla` huquqdan voz kechmaydi, uni saqlab qoladi.",
+          "`Saklı/mahfuz tutmak` yashirish emas, huquqni daxlsiz saqlab qolish (`rezervatsiya`) demakdir.",
+          "Matnda `kapsam dışı kalmak` va `hariç tutulmak` huquqiy istisno arxitekturasining asosiy elementlari sifatida berilgan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_c2_18_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "hard",
+      "text": "Huquqiy moddada «qo‘lga kiritilgan huquqlarga putur yetkazmasdan» rasmiy iborasini (`halel ___`) `-mAksIzIn` ravishdoshi bilan to‘ldiruvchi aniq shaklni yozing:",
+      "textRu": "Впишите точную форму официального деепричастия на `-mAksIzIn` для юридической формулы «без ущерба для приобретённых прав» (`halel ___`):",
+      "blankTemplate": "İşbu düzenleme, tarafların önceki sözleşmelerden doğan kazanılmış haklarına halel ___ yürürlüğe girecektir.",
+      "acceptedAnswers": [
+        "getirmeksizin",
+        "Getirmeksizin"
+      ],
+      "explanation": "`getir-` fe’lining oxirgi unlisi ingichka `i` bo‘lgani uchun `-meksizin` ulanadi: `haklarına halel getirmeksizin` («huquqlariga putur yetkazmasdan»).",
+      "explanationRu": "Глагол `getir-` оканчивается на мягкую гласную `i`, поэтому присоединяется `-meksizin`: `halel getirmeksizin`.",
+      "wrongFeedback": "`getir-` ingichka unlili fe’l bo‘lgani uchun `-meksizin` qo‘shiladi: `getirmeksizin`.",
+      "wrongFeedbackRu": "Глагол `getir-` имеет мягкую гласную, поэтому требуется `-meksizin`: `getirmeksizin`."
+    },
+    "freePrompt": {
+      "id": "q_tr_c2_18_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 250,
+      "text": "C2 huquqiy-tahliliy eslatma / sharh (kamida 250 so‘z): «Huquqiy va akademik matnda noaniq istisno qoidaning o‘zini kuchsiz qiladi» (`Hukuk ve bilim metninde muğlak bir istisna, kuralın kendisini hükümsüz kılar`) mavzusida yuqori rasmiy-tahliliy matn yozing. Matningizda quyidagilardan har birini tabiiy va xatosiz qo‘llang: 1) `değil ... bile`, `ne var ki ... bile`, `değil mi ki` hamda `hiçbir surette / hiçbir koşulda` + majburiy inkor fe’li; 2) Kamida to‘rtta `-maksızın / -meksizin` tuzilmasi (`olmaksızın`, `ayrım gözetmeksizin`, `halel getirmeksizin`, `ödün vermeksizin`, `bakılmaksızın`, `dikkate alınmaksızın`); 3) `salt / sırf`, `münhasır kalmak / ibaret olmak`, `tahdidî`, `aşmamak kaydıyla / geçmemek üzere`, `kapsam dışı kalmak / hariç tutulmak`, `ihtirazi kayıtla` hamda `saklı / mahfuz tutmak`.",
+      "textRu": "Юридико-аналитическая записка уровня C2 (не менее 250 слов) на тему «Размытое исключение в правовом и научном тексте делает недействительным само правило». Органично используйте: 1) `değil ... bile`, `ne var ki ... bile`, `değil mi ki`, `hiçbir surette / koşulda` + отрицательное сказуемое; 2) не менее четырёх деепричастий на `-maksızın / -meksizin`; 3) `salt`, `münhasır kalmak / ibaret olmak`, `tahdidî`, `aşmamak kaydıyla / geçmemek üzere`, `kapsam dışı kalmak / hariç tutulmak`, `ihtirazi kayıtla` и `saklı / mahfuz tutmak`.",
+      "contextSnippet": "Tuzilma: 1) Kirish: noaniq istisnoning qoidani `hükümsüz` qilishi (`değil ... bile`, `tereddüde mahal bırakmamak`) → 2) `-maksızın/-meksizin` me’yoriy qalqoni (`olmaksızın`, `ayrım gözetmeksizin`, `halel getirmeksizin`, `ödün vermeksizin`) va ikki karra inkor (`yadsınamayacak`, `göz ardı edilemez`) → 3) `tahdidî` ro‘yxat, `aşmamak kaydıyla`, `hariç tutulmak`, `ihtirazi kayıtla` va `mahfuz tutmak` → 4) `her şeye karşın` yakuniy tamoyil.",
+      "sampleResponse": "Hukuki düzenlemeler ile yüksek düzeyli akademik metinlerde dilin kesinliği, çoğu zaman olumlu ilkelerin görkeminden çok olumsuzlama, kısıtlama ve istisna sınırlarının ne denli berrak çizildiğiyle ölçülür. Zira sınırları gevşek bırakılmış bir istisna maddesi, değil uluslararası sözleşme güvencelerini korumak, temel hukuk güvenliği ilkesinin yanından bile geçmez; aksine, kuralın bütün bağlayıcılığını fiilen hükümsüz kılar. Yadsınamayacak biçimde görüldüğü üzere, bir yükümlülüğün kapsamını dar anlamda mı yoksa geniş anlamda mı yorumlayacağımız tereddüde mahal bırakmayacak biçimde belirlenmedikçe, ortaya çıkacak uyuşmazlıklar hafife alınamaz ve göz ardı edilemez zararlar doğurur.\n\nBu nedenle çağdaş normatif yazım, görev ve sorumlulukları «-maksızın / -meksizin» yapılarıyla sarsılmaz bir çerçeveye oturtur. Söz gelimi kişisel verilerin korunmasına ilişkin bir protokol, tarafların statüsüne bakılmaksızın, milliyet ayrımı gözetmeksizin, anayasal güvencelere halel getirmeksizin ve güvenlik standartlarından ödün vermeksizin uygulanmak zorundadır. Önceden yazılı onay olmaksızın yapılan herhangi bir yetki devri hiçbir surette geçerli sayılamaz ve hiçbir koşulda meşru bir savunma gerekçesi oluşturamaz; ne var ki iyi niyet beyanları bile açık bir sözleşme hükmünün yerini tutamaz. Değil mi ki taraflar bağlayıcı bir metnin altına imza atmaktadır, sonradan ileri sürülecek sözlü temenniler en iyi ihtimalle zayıf bir yorum olarak kalır, olsa olsa yargı sürecini uzatır.\n\nDolayısıyla kısıtlayıcı hükümler ile istisnalar cerrahi bir dengeyle yazılmalıdır. Sorumluluk, salt şeklî bir denetimden ibaret olmakla ya da tek bir yönetmeliğe münhasır kalmakla sınırlandırılamaz; istisnai durumlar mutlaka tahdidî ve sınırlı sayıda sayılmalıdır. Süre ve tutar sınırları «otuz iş gününü aşmamak kaydıyla» ve «tavan bedeli geçmemek üzere» formülleriyle azami ölçüde netleştirilmeli; temel haklar istisnasız her türlü keyfî kısıtlamadan hariç tutulmalı ve kapsam dışı bırakılmamalıdır. Nihayetinde, çekince duyulan maddelerde imzanın açık bir ihtirazi kayıtla atılması ve kanundan doğan hakların saklı ve mahfuz tutulması, her şeye karşın adaleti güvenceye alan en güvenilir yöntemdir.",
+      "rubricCriteria": [
+        {
+          "id": "c2_18_w_c1",
+          "labelUz": "Kamida 250 ta nashr darajasidagi turkcha so‘z; `değil ... bile`, `ne var ki ... bile`, `değil mi ki` va `hiçbir surette/koşulda` + majburiy inkor fe’li xatosiz ishlatilgan",
+          "labelRu": "Минимум 250 слов высокого регистра; безошибочно применены `değil ... bile`, `ne var ki ... bile`, `değil mi ki` и отрицательная полярность"
+        },
+        {
+          "id": "c2_18_w_c2",
+          "labelUz": "Kamida to‘rtta `-maksızın / -meksizin` ravishdoshi faqat fe’l o‘zaklarida to‘g‘ri unli uyg‘unligi va kelishik boshqaruvi (`-e halel`, `-den ödün`) bilan qo‘llangan",
+          "labelRu": "Верно употреблены минимум 4 деепричастия на `-maksızın/-meksizin` с правильной гармонией и падежным управлением"
+        },
+        {
+          "id": "c2_18_w_c3",
+          "labelUz": "`salt`, `ibaret olmak / münhasır kalmak`, `tahdidî`, `aşmamak kaydıyla`, `hariç tutulmak`, `ihtirazi kayıtla` va `mahfuz tutmak` aniq huquqiy ma’nosida ishlatilgan",
+          "labelRu": "Точно в юридическом значении употреблены `salt`, `tahdidî`, `aşmamak kaydıyla`, `hariç tutulmak`, `ihtirazi kayıtla` и `mahfuz tutmak`"
+        },
+        {
+          "id": "c2_18_w_c4",
+          "labelUz": "O‘zbekcha sintaktik kalkalar va inkor qutbiyligi xatolaridan butkul xoli, TDK imlosi benuqson",
+          "labelRu": "Полное отсутствие калек и ошибок отрицательной полярности, безупречная орфография TDK"
+        }
+      ],
+      "explanation": "Namunaviy matn 270+ so‘zdan iborat bo‘lib, murakkab inkor, `-maksızın/-meksizin` tizimi, ikki karra inkor, `tahdidî` cheklov, `ihtirazi kayıtla` va `mahfuz tutmak` kabi barcha C2 tuzilmalarini benuqson namoyish etadi.",
+      "explanationRu": "Образец объёмом более 270 слов безупречно объединяет усиленное отрицание, систему `-maksızın/-meksizin`, двойное отрицание, `tahdidî`, `ihtirazi kayıtla` и `mahfuz tutmak`."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_c2_18_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek yurist-talaba huquqiy bandda to‘rtta tipik C2 tuzog‘iga tushdi: `değil ... bile` tartibining teskariligi, `hiçbir surette` bilan tasdiq fe’li (`*geçersizdir`), otga `-maksızın` ulash (`*onaymaksızın`) va `ödün vermek` fe’lining xato kelishigi (`*ilkeleri ödün vermeksizin`). Yagona benuqson tuzatishni tanlang:",
+      "textRu": "Студент допустил четыре ошибки C2: перевёрнутый порядок `değil ... bile`, утвердительное сказуемое при `hiçbir surette`, `*onaymaksızın` от имени и неверный падеж `*ilkeleri ödün vermeksizin`. Выберите единственно верное исправление:",
+      "sentenceWithError": "Değil temel kurallara uymak, uluslararası sözleşmeye bile yazılı onaymaksızın ilkeleri ödün vermeksizin yapılan devir hiçbir surette geçersizdir.",
+      "options": [
+        "Yazılı onay olmaksızın ve temel ilkelerden ödün vermeksizin yapılamayacak bu devir, değil uluslararası sözleşmeye uymak, iç yönetmeliğin yanından bile geçmediğinden hiçbir surette geçerli değildir.",
+        "Değil iç yönetmeliğe uymak, uluslararası sözleşmeye bile yazılı onay olmaksızın ve ilkelerden ödün vermeksizin yapılan devir hiçbir surette geçersizdir.",
+        "Yazılı onaymaksızın ve temel ilkelerden ödün vermeksizin yapılan bu devir, değil uluslararası sözleşmeye uymak, iç yönetmeliğe bile uymadığından hiçbir surette geçerli değildir.",
+        "Yazılı onay olmaksızın ve temel ilkelere ödün vermeksizin yapılan bu devir, değil uluslararası sözleşmeye uymak, iç yönetmeliğe bile uyduğundan hiçbir surette geçerlidir."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variantda barcha to‘rt xato bartaraf etilgan: `yazılı onay olmaksızın` (fe’l negizi!), `temel ilkelerden ödün vermeksizin` (`-den`), `değil [katta: uluslararası sözleşme], [kichik: iç yönetmelik] bile` va `hiçbir surette geçerli değildir` (majburiy inkor!).",
+      "explanationRu": "В 1-м варианте устранены все 4 ошибки: `onay olmaksızın`, `ilkelerden ödün vermeksizin`, верная градация `değil ... bile` и строгое отрицание `hiçbir surette geçerli değildir`.",
+      "explanations": [
+        "To‘g‘ri! Barcha 4 ta C2 grammatik qoida benuqson bajarilgan.",
+        "`değil [kichik], [katta] bile` tartibi teskari va `hiçbir surette geçersizdir` inkor qutbiyligini buzadi (`geçerli değildir` shart!).",
+        "Ot o‘zagiga to‘g‘ridan-to‘g‘ri qo‘shilgan `*onaymaksızın` grammatik jihatdan xato (`onay olmaksızın` bo‘lishi kerak).",
+        "`ilkelere ödün vermeksizin` kelishik xatosi (`ilkelerden`), `bile uyduğundan` va `hiçbir surette geçerlidir` esa inkor qoidasiga zid."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_c2_18_001",
+      "lemma": "değil ... bile",
+      "pos": "bağlaç",
+      "uz": "nafaqat ..., hatto ... ham emas (kuchaytirilgan inkor-qiyos tuzilmasi)",
+      "ru": "не то что ..., даже ... не",
+      "exampleTr": "Bu kadar dar bir örneklemle kesin bir yasa çıkarmak değil, ihtiyatlı bir eğilim öngörüsü yapmak bile metodolojik açıdan risklidir.",
+      "exampleUz": "Bunchalik tor tanlama bilan qat’iy qonuniyat chiqarish u yoqda tursin, hatto ehtiyotkor tendensiya bashorati qilish ham metodologik jihatdan xatarlidir.",
+      "exampleRu": "При столь узкой выборке не то что вывести строгий закон, даже построить осторожный прогноз тенденции методологически рискованно.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_002",
+      "lemma": "dışında kalmak",
+      "pos": "fiil",
+      "uz": "tashqarisida qolmoq, qamrab olinmaslik (chegaradan chetda bo‘lmoq)",
+      "ru": "оставаться за пределами (вне охвата)",
+      "exampleTr": "Tarihsel arşivlerin kısıtlılığı nedeniyle kırsal ağızlardaki pek çok yerel terim bu derlemin doğrudan inceleme alanının dışında kalmıştır.",
+      "exampleUz": "Tarixiy arxivlarning cheklanganligi bois qishloq shevalaridagi ko‘plab mahalliy atamalar ushbu korpusning bevosita tahlil doirasidan tashqarida qolgan.",
+      "exampleRu": "Из-за ограниченности исторических архивов многие локальные термины сельских говоров остались за пределами прямого анализа данного корпуса.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_003",
+      "lemma": "olmaksızın",
+      "pos": "zarf",
+      "uz": "-siz, bo‘lmasdan (biror shart yoki omil ishtirokisiz)",
+      "ru": "без, при отсутствии (чего-либо)",
+      "exampleTr": "Yeterli ampirik destek olmaksızın ileri sürülen iddialı kuramsal genellemeler, hakem değerlendirmesinden geçmekte her zaman zorlanır.",
+      "exampleUz": "Yetarli empirik tayanch bo‘lmasdan ilgari surilgan balandparvoz nazariy umumlashtirishlar taqrizdan o‘tishda hamisha qiynaladi.",
+      "exampleRu": "Смелые теоретические обобщения, выдвинутые без достаточной эмпирической опоры, неизменно встречают трудности при рецензировании.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_004",
+      "lemma": "ayrım gözetmeksizin",
+      "pos": "zarf",
+      "uz": "hech qanday farqlashsiz (barchaga mutlaqo teng munosabatda)",
+      "ru": "без каких-либо различий (дискриминации)",
+      "exampleTr": "Anayasal eşitlik ilkesi, kamu hizmetlerinin köken ve inanç ayrımı gözetmeksizin tüm yurttaşlara aynı standartta sunulmasını emreder.",
+      "exampleUz": "Konstitutsiyaviy tenglik tamoyili davlat xizmatlari kelib chiqish va e’tiqodidan qat’i nazar barcha fuqarolarga bir xil standartda ko‘rsatilishini buyuradi.",
+      "exampleRu": "Конституционный принцип равенства предписывает оказывать публичные услуги всем гражданам по единому стандарту без каких-либо различий.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_005",
+      "lemma": "halel getirmeksizin",
+      "pos": "zarf",
+      "uz": "putur yetkazmasdan, daxl qilmasdan (huquqiy va akademik rasmiy ibora)",
+      "ru": "без ущерба (для чего-либо)",
+      "exampleTr": "Tarafların sözleşmeden doğan mevcut haklarına halel getirmeksizin ek protokolün uygulanma takvimi karşılıklı onayla altı ay uzatılmıştır.",
+      "exampleUz": "Taraflarning shartnomadan kelib chiqadigan mavjud huquqlariga putur yetkazmasdan, qo‘shimcha bayonnoma ijro muddati o‘zaro rozilik bilan olti oyga uzaytirildi.",
+      "exampleRu": "Без ущерба для действующих договорных прав сторон график реализации дополнительного протокола продлён на шесть месяцев по взаимному согласию.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_006",
+      "lemma": "aksatmaksızın",
+      "pos": "zarf",
+      "uz": "uzib qo‘ymasdan, kechiktirmasdan (izchil davom ettirib)",
+      "ru": "без сбоев, неукоснительно, бесперебойно",
+      "exampleTr": "Kurum, geçiş dönemindeki teknik yenileme çalışmaları sırasında kamu hizmetlerini aksatmaksızın yürütmeyi başarmıştır.",
+      "exampleUz": "Muassasa o‘tish davridagi texnik yangilash ishlari mobaynida davlat xizmatlarini uzib qo‘ymasdan davom ettirishga erishdi.",
+      "exampleRu": "Учреждение сумело бесперебойно обеспечивать государственные услуги даже в период технической модернизации.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_007",
+      "lemma": "gözetmeksizin",
+      "pos": "zarf",
+      "uz": "hisobga olmasdan, e’tibor qilmasdan",
+      "ru": "не принимая во внимание, безотносительно к",
+      "exampleTr": "Kısa vadeli mali kazanç gözetmeksizin temel bilim araştırmalarına fon ayırmak, ülkelerin uzun dönemli yenilik gücünü besler.",
+      "exampleUz": "Qisqa muddatli moliyaviy foydani ko‘zlamasdan fundamental fan tadqiqotlariga mablag‘ ajratish mamlakatlarning uzoq muddatli innovatsion quvvatini oziqlantiradi.",
+      "exampleRu": "Финансирование фундаментальной науки безотносительно к краткосрочной коммерческой выгоде питает долгосрочный инновационный потенциал стран.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_008",
+      "lemma": "bakılmaksızın",
+      "pos": "zarf",
+      "uz": "-ga qaramasdan, qat’i nazar",
+      "ru": "невзирая на, независимо от",
+      "exampleTr": "Burs başvuruları, adayların mezun oldukları kurumun itibarına bakılmaksızın yalnızca kör değerlendirme puanlarına göre sıralanmıştır.",
+      "exampleUz": "Stipendiya arizalari nomzodlar bitirgan muassasa nufuziga qaramasdan faqat anonim baholash ballari bo‘yicha tartiblangan.",
+      "exampleRu": "Заявки на стипендию ранжировались исключительно по баллам слепой оценки, независимо от престижа оконченного вуза.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_009",
+      "lemma": "dikkate alınmaksızın",
+      "pos": "zarf",
+      "uz": "inobatga olinmasdan, e’tiborga olinmay",
+      "ru": "без учёта (чего-либо)",
+      "exampleTr": "Mevsimsel etmenler dikkate alınmaksızın yapılan aylık işsizlik kıyaslamaları, politika yapıcıları yanlış teşhislere sürükleyebilir.",
+      "exampleUz": "Mavsumiy omillar inobatga olinmasdan o‘tkazilgan oylik ishsizlik taqqoslashlari siyosat belgilovchilarni noto‘g‘ri xulosalarga yetaklashi mumkin.",
+      "exampleRu": "Ежемесячные сопоставления безработицы без учёта сезонных факторов способны привести лиц, принимающих решения, к неверным выводам.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_010",
+      "lemma": "hesaba katılmaksızın",
+      "pos": "zarf",
+      "uz": "hisobga olinmasdan (tahlildan chetda qoldirilib)",
+      "ru": "без принятия в расчёт",
+      "exampleTr": "Sosyoekonomik arka plan hesaba katılmaksızın salt sınav ortalamalarıyla okul başarısı ölçmek yanıltıcı sonuçlar doğurur.",
+      "exampleUz": "Ijtimoiy-iqtisodiy muhit hisobga olinmasdan faqat imtihon o‘rtacha ballari bilan maktab muvaffaqiyatini o‘lchash chalg‘ituvchi natijalar beradi.",
+      "exampleRu": "Оценка успешности школ исключительно по средним баллам экзаменов без принятия в расчёт социально-экономического фона даёт искажённую картину.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_011",
+      "lemma": "zarar vermeksizin",
+      "pos": "zarf",
+      "uz": "zarar yetkazmasdan, ziyon keltirmay",
+      "ru": "не нанося вреда (ущерба)",
+      "exampleTr": "Tarihî yapının özgün taş dokusuna zarar vermeksizin uygulanan yeni yalıtım tekniği, uluslararası koruma kurullarından tam not aldı.",
+      "exampleUz": "Tarixiy binoning asl tosh qatlamiga zarar yetkazmasdan qo‘llanilgan yangi izolyatsiya usuli xalqaro muhofaza kengashlaridan yuqori baho oldi.",
+      "exampleRu": "Новая технология изоляции, применённая без нанесения ущерба подлинной каменной кладке памятника, получила высшую оценку международных комиссий.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_012",
+      "lemma": "ödün vermeksizin",
+      "pos": "zarf",
+      "uz": "yon bermasdan, murosa qilmasdan (tamoyil yoki sifatdan chekinmay)",
+      "ru": "не поступаясь (принципами, качеством)",
+      "exampleTr": "Yayın kurulu, akademik titizlikten ödün vermeksizin metinlerin daha geniş bir okur çevresine ulaşmasını sağlayacak bir dil politikası izliyor.",
+      "exampleUz": "Tahririyat kengashi akademik puxtalikdan chekinmasdan matnlarning kengroq o‘quvchilar doirasiga yetib borishini ta’minlovchi til siyosatini yuritmoqda.",
+      "exampleRu": "Редколлегия проводит языковую политику, расширяющую круг читателей, не поступаясь при этом академической строгостью.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_013",
+      "lemma": "duraksamaksızın",
+      "pos": "zarf",
+      "uz": "ikkilanmasdan, to‘xtalmasdan",
+      "ru": "без колебаний, не мешкая",
+      "exampleTr": "Deney protokolünde ciddi bir etik sapma saptandığında kurul, çalışmayı duraksamaksızın askıya alma yetkisini kullandı.",
+      "exampleUz": "Tajriba bayonnomasida jiddiy axloqiy og‘ish aniqlanganda qo‘mita tadqiqotni ikkilanmasdan to‘xtatib turish vakolatini qo‘lladi.",
+      "exampleRu": "Обнаружив серьёзное этическое нарушение в протоколе эксперимента, комиссия без колебаний воспользовалась правом приостановить исследование.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_014",
+      "lemma": "asla",
+      "pos": "zarf",
+      "uz": "aslo, hech qachon (qat’iy inkor ravishi)",
+      "ru": "никогда, никоим образом",
+      "exampleTr": "İstatistiksel korelasyon, güçlü bir kuramsal mekanizma ve kontrollü testle desteklenmedikçe asla doğrudan nedensellik kanıtı sayılamaz.",
+      "exampleUz": "Statistik korrelyatsiya kuchli nazariy mexanizm va nazoratli sinov bilan tasdiqlanmaguncha aslo bevosita sababiylik dalili hisoblanmaydi.",
+      "exampleRu": "Статистическая корреляция никогда не может считаться прямым доказательством причинности без опоры на теоретический механизм и контролируемую проверку.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_015",
+      "lemma": "hiçbir surette",
+      "pos": "zarf",
+      "uz": "hech qanday suratda, mutlaqo (rasmiy-huquqiy qat’iy inkor)",
+      "ru": "ни при каких обстоятельствах, ни в коем случае",
+      "exampleTr": "Sözleşmenin gizlilik maddesi uyarınca katılımcı kimlikleri üçüncü taraflarla hiçbir surette paylaşılamaz ve ticari amaçla işlenemez.",
+      "exampleUz": "Shartnomaning maxfiylik bandiga binoan ishtirokchilarning shaxsiy ma’lumotlari uchinchi shaxslar bilan hech qanday suratda ulashilishi va tijoriy maqsadda ishlatilishi mumkin emas.",
+      "exampleRu": "Согласно пункту о конфиденциальности, личные данные участников ни при каких обстоятельствах не подлежат передаче третьим лицам и коммерческой обработке.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_016",
+      "lemma": "hiçbir koşulda",
+      "pos": "zarf",
+      "uz": "hech qanday sharoitda (istisnosiz inkor)",
+      "ru": "ни при каких условиях",
+      "exampleTr": "Anayasanın çekirdek hakları arasında yer alan işkence yasağı, olağanüstü hâl dönemlerinde dahi hiçbir koşulda askıya alınamaz.",
+      "exampleUz": "Konstitutsiyaning asosiy huquqlari sirasiga kiruvchi qiynoq taqiqi favqulodda holat davrlarida ham hech qanday sharoitda to‘xtatib qo‘yilishi mumkin emas.",
+      "exampleRu": "Входящий в ядро конституционных прав запрет пыток ни при каких условиях не может быть приостановлен даже в период чрезвычайного положения.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_017",
+      "lemma": "hiçbir biçimde",
+      "pos": "zarf",
+      "uz": "hech qanday tarzda",
+      "ru": "никоим образом, ни в какой форме",
+      "exampleTr": "Elde edilen kısmi bulgular, eğitim sisteminin tamamında köklü bir başarısızlık yaşandığı sonucunu hiçbir biçimde haklı çıkarmamaktadır.",
+      "exampleUz": "Olingan qisman natijalar butun ta’lim tizimida tub muvaffaqiyatsizlik ro‘y bergani haqidagi xulosani hech qanday tarzda oqlamaydi.",
+      "exampleRu": "Полученные частные данные никоим образом не оправдывают вывода о системном провале всего образования.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_018",
+      "lemma": "zerre kadar",
+      "pos": "zarf",
+      "uz": "zarracha ham (kuchaytirilgan inkorda: zarracha shubha/ta’sir yo‘q)",
+      "ru": "ни капли, ни в малейшей степени",
+      "exampleTr": "Bağımsız denetim raporunu inceleyen komisyon üyelerinin zihninde mali kayıtların doğruluğu hakkında zerre kadar kuşku kalmadı.",
+      "exampleUz": "Mustaqil audit hisobotini ko‘rib chiqqan komissiya a’zolari ongida moliyaviy yozuvlarning to‘g‘riligi borasida zarracha ham shubha qolmadi.",
+      "exampleRu": "После изучения независимого аудиторского отчёта у членов комиссии не осталось ни капли сомнения в достоверности финансовой отчётности.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_019",
+      "lemma": "söz konusu bile değil",
+      "pos": "ifade",
+      "uz": "gap bo‘lishi ham mumkin emas (mutlaqo istisno qilingan holat)",
+      "ru": "об этом даже речи не идёт",
+      "exampleTr": "Etik kurul onayı alınmamış bir klinik araştırmanın saygın bir tıp dergisinde yayımlanması söz konusu bile değildir.",
+      "exampleUz": "Etika qo‘mitasi ruxsati olinmagan klinik tadqiqotning nufuzli tibbiyot jurnalida chop etilishi haqida gap bo‘lishi ham mumkin emas.",
+      "exampleRu": "О публикации в авторитетном медицинском журнале клинического исследования без одобрения этического комитета даже речи не идёт.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_020",
+      "lemma": "yanından bile geçmemek",
+      "pos": "deyim",
+      "uz": "yaqiniga ham yo‘lamaslik (talab darajasidan mutlaqo yiroq bo‘lmoq)",
+      "ru": "даже близко не подходить (к уровню, стандарту)",
+      "exampleTr": "Hızlıca derlenen bu rapor, uluslararası karşılaştırmalı çalışmaların gerektirdiği yöntemsel titizliğin yanından bile geçmiyor.",
+      "exampleUz": "Shoshilinch tuzilgan bu hisobot xalqaro qiyosiy tadqiqotlar talab qiladigan metodologik puxtalikning yaqiniga ham yo‘lamaydi.",
+      "exampleRu": "Этот наспех составленный отчёт даже близко не подходит к методологической строгости международных сравнительных исследований.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_021",
+      "lemma": "uzaktan yakından ilgisi olmamak",
+      "pos": "deyim",
+      "uz": "hech qanday aloqasi bo‘lmaslik (na uzoqdan, na yaqindan bog‘liq emaslik)",
+      "ru": "не иметь ни малейшего отношения",
+      "exampleTr": "Basında yer alan spekülatif iddiaların komisyonun yayımladığı resmî teknik bulgularla uzaktan yakından ilgisi yoktur.",
+      "exampleUz": "Matbuotda tarqalgan shov-shuvli da’volarning komissiya e’lon qilgan rasmiy texnik xulosalar bilan hech qanday aloqasi yo‘q.",
+      "exampleRu": "Спекулятивные утверждения в прессе не имеют ни малейшего отношения к официальным техническим выводам комиссии.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_022",
+      "lemma": "imkân dâhilinde olmamak",
+      "pos": "ifade",
+      "uz": "imkon doirasida bo‘lmaslik, imkonsiz bo‘lmoq",
+      "ru": "не представляться возможным",
+      "exampleTr": "Mevcut bütçe kısıtları altında tüm laboratuvar cihazlarının aynı mali yılda yenilenmesi ne yazık ki imkân dâhilinde değildir.",
+      "exampleUz": "Mavjud budjet cheklovlari sharoitida barcha laboratoriya jihozlarini bitta moliya yilida yangilash, afsuski, imkon doirasida emas.",
+      "exampleRu": "При нынешних бюджетных ограничениях обновление всего лабораторного оборудования в одном финансовом году, к сожалению, не представляется возможным.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_023",
+      "lemma": "olanaksız kılmak",
+      "pos": "fiil",
+      "uz": "imkonsiz qilib qo‘ymoq",
+      "ru": "делать невозможным",
+      "exampleTr": "Farklı yıllarda değiştirilen ölçüm tanımları, iki dönem arasındaki gelir dağılımını doğrudan kıyaslamayı olanaksız kılmaktadır.",
+      "exampleUz": "Turli yillarda o‘zgartirilgan o‘lchov mezonlari ikki davr o‘rtasidagi daromad taqsimotini bevosita qiyoslashni imkonsiz qilib qo‘ymoqda.",
+      "exampleRu": "Изменявшиеся в разные годы определения показателей делают невозможным прямое сопоставление распределения доходов за два периода.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_024",
+      "lemma": "olanak tanımamak",
+      "pos": "fiil",
+      "uz": "imkon bermaslik, yo‘l qo‘ymaslik",
+      "ru": "не давать возможности, исключать",
+      "exampleTr": "Anayasanın açık lafzı, hak arama yolunu idari genelgelerle daraltan yorumlara hiçbir surette olanak tanımamaktadır.",
+      "exampleUz": "Konstitutsiyaning ochiq matni huquqiy himoyalanish yo‘lini ma’muriy yo‘riqnomalar bilan toraytiruvchi talqinlarga hech qanday imkon bermaydi.",
+      "exampleRu": "Прямой текст конституции не даёт ни малейшей возможности для толкований, сужающих право на защиту административными циркулярами.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_025",
+      "lemma": "geçit vermemek",
+      "pos": "deyim",
+      "uz": "yo‘l bermaslik, to‘siq qo‘ymoq",
+      "ru": "не пропускать, ставить заслон",
+      "exampleTr": "Çok aşamalı kör hakemlik sistemi, veri manipülasyonuna ve yöntemsel savrukluğa geçit vermeyen sıkı bir denetim ağı işlevi görür.",
+      "exampleUz": "Ko‘p bosqichli anonim taqriz tizimi ma’lumot manipulyatsiyasi va metodologik beparvolikka yo‘l bermaydigan qat’iy nazorat tarmog‘i vazifasini bajaradi.",
+      "exampleRu": "Многоступенчатая система слепого рецензирования служит жёстким фильтром, не пропускающим манипуляцию данными и методологическую небрежность.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_026",
+      "lemma": "şüpheye yer bırakmamak",
+      "pos": "deyim",
+      "uz": "shubhaga o‘rin qoldirmaslik",
+      "ru": "не оставлять места для сомнений",
+      "exampleTr": "Üç bağımsız laboratuvarda yinelenen tutarlı ölçümler, yeni aşının koruyuculuk düzeyi konusunda şüpheye yer bırakmamıştır.",
+      "exampleUz": "Uchta mustaqil laboratoriyada takrorlangan izchil o‘lchovlar yangi vaksinaning himoya darajasi borasida shubhaga o‘rin qoldirmadi.",
+      "exampleRu": "Согласованные измерения, повторённые в трёх независимых лабораториях, не оставили места для сомнений в эффективности новой вакцины.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_027",
+      "lemma": "tereddüde mahal bırakmamak",
+      "pos": "ifade",
+      "uz": "ikkilanishga mutlaqo o‘rin qoldirmaslik (yuqori rasmiy uslub)",
+      "ru": "не оставлять ни малейшего повода для колебаний",
+      "exampleTr": "Yasa maddesinin son hâli, uygulayıcı kurumlar arasında yetki çatışması doğmasına tereddüde mahal bırakmayacak açıklıkta kaleme alınmıştır.",
+      "exampleUz": "Qonun moddasining yakuniy tahriri ijrochi idoralar o‘rtasida vakolat ziddiyati tug‘ilishida ikkilanishga o‘rin qoldirmaydigan aniqlikda yozilgan.",
+      "exampleRu": "Окончательная редакция статьи закона составлена с ясностью, не оставляющей повода для колебаний и споров о компетенции между ведомствами.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_028",
+      "lemma": "yadsınamayacak biçimde",
+      "pos": "zarf",
+      "uz": "inkor etib bo‘lmaydigan tarzda",
+      "ru": "неоспоримым образом, неопровержимо",
+      "exampleTr": "Son yirmi yılın demografik göstergeleri, kentlere yönelik iç göçün bölgesel gelir farklarıyla yadsınamayacak biçimde bağlantılı olduğunu kanıtlıyor.",
+      "exampleUz": "So‘nggi yigirma yillik demografik ko‘rsatkichlar shaharlarga ichki migratsiya hududiy daromad tafovuti bilan inkor etib bo‘lmaydigan tarzda bog‘liqligini isbotlaydi.",
+      "exampleRu": "Демографические показатели последних двадцати лет неоспоримо доказывают связь внутренней миграции в города с региональным разрывом доходов.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_029",
+      "lemma": "inkâr edilemez",
+      "pos": "sıfat",
+      "uz": "inkor etib bo‘lmaydigan, rad qilib bo‘lmas",
+      "ru": "неоспоримый, неопровержимый",
+      "exampleTr": "Dijitalleşmenin bilgiye erişimi demokratikleştirdiği inkâr edilemez bir gerçektir; ancak bu dönüşüm yeni eşitsizlik biçimleri de doğurmaktadır.",
+      "exampleUz": "Raqamlashtirish bilimga kirishni demokratlashtirgani inkor etib bo‘lmas haqiqatdir, biroq bu o‘zgarish yangi tengsizlik shakllarini ham tug‘dirmoqda.",
+      "exampleRu": "То, что цифровизация демократизировала доступ к знаниям, — неоспоримый факт, однако она же порождает новые формы неравенства.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_030",
+      "lemma": "göz ardı edilemez",
+      "pos": "sıfat",
+      "uz": "e’tibordan chetda qoldirib bo‘lmaydigan",
+      "ru": "не подлежащий игнорированию, весомый",
+      "exampleTr": "Politika tasarımı yapılırken yerel kültürel dinamikler, istatistiksel modellerde görünmese bile göz ardı edilemez bir ağırlık taşır.",
+      "exampleUz": "Siyosat ishlab chiqilayotganda mahalliy madaniy omillar statistik modellarda ko‘rinmasa ham e’tibordan chetda qoldirib bo‘lmas salmoqqa ega.",
+      "exampleRu": "При разработке политики локальная культурная динамика имеет весомое значение, которое нельзя игнорировать, даже если она не видна в статистике.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_031",
+      "lemma": "hafife alınamaz",
+      "pos": "sıfat",
+      "uz": "yengil-yelpi qarab bo‘lmaydigan, jiddiy",
+      "ru": "недопустимо недооцениваемый, серьёзный",
+      "exampleTr": "Kritik altyapılara yönelik siber saldırıların ekonomik maliyeti, artık hiçbir kurum tarafından hafife alınamaz bir boyuta ulaşmıştır.",
+      "exampleUz": "Muhim infratuzilmalarga qaratilgan kiberhujumlarning iqtisodiy zarari endi hech bir muassasa yengil qaray olmaydigan ko‘lamga yetdi.",
+      "exampleRu": "Экономический ущерб от кибератак на критическую инфраструктуру достиг масштабов, которые больше не может недооценивать ни один институт.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_032",
+      "lemma": "küçümsenemez",
+      "pos": "sıfat",
+      "uz": "kamsitib (past baholab) bo‘lmaydigan, salmoqli",
+      "ru": "немаловажный, который нельзя преуменьшать",
+      "exampleTr": "Erken çocukluk dönemindeki dil etkileşiminin ileriki akademik başarı üzerindeki küçümsenemez payı pek çok boylamsal çalışmada doğrulanmıştır.",
+      "exampleUz": "Erta bolalik davridagi til muloqotining keyingi akademik muvaffaqiyatdagi kamsitib bo‘lmas ulushi ko‘plab uzoq muddatli tadqiqotlarda tasdiqlangan.",
+      "exampleRu": "Немаловажный вклад раннего языкового взаимодействия в будущие академические успехи подтверждён множеством лонгитюдных исследований.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_033",
+      "lemma": "yok saymak",
+      "pos": "fiil",
+      "uz": "yo‘qdek ko‘rmoq, mutlaqo tan olmaslik",
+      "ru": "игнорировать, не признавать существования",
+      "exampleTr": "Rakip kuramın açıkladığı ampirik verileri yok saymak yerine onları kapsayacak daha geniş bir sentez geliştirmek bilimsel açıdan daha dürüsttür.",
+      "exampleUz": "Raqib nazariya izohlagan empirik ma’lumotlarni yo‘qdek ko‘rish o‘rniga ularni qamrab oluvchi kengroq sintez yaratish ilmiy jihatdan halolroqdir.",
+      "exampleRu": "Вместо того чтобы игнорировать эмпирические данные конкурирующей теории, научно честнее выработать более широкий синтез, охватывающий и их.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_034",
+      "lemma": "hiçe saymak",
+      "pos": "deyim",
+      "uz": "mensimaslik, oyoqosti qilmoq (qoidani yoki huquqni pisand qilmaslik)",
+      "ru": "ни во что не ставить, попирать",
+      "exampleTr": "Bilimsel etik ilkelerini hiçe sayarak veri üzerinde oynama yapan çalışmalar, ortaya çıktığında yazarın tüm akademik itibarını sarsar.",
+      "exampleUz": "Ilmiy etika tamoyillarini mensimay ma’lumotlarni soxtalashtirgan ishlar fosh bo‘lganda muallifning butun akademik obro‘siga putur yetkazadi.",
+      "exampleRu": "Исследования, попирающие научную этику ради подтасовки данных, при разоблачении разрушают всю академическую репутацию автора.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_035",
+      "lemma": "hükümsüz kılmak",
+      "pos": "fiil",
+      "uz": "kuchsiz (o‘z kuchini yo‘qotgan) qilib qo‘ymoq",
+      "ru": "лишать юридической силы, аннулировать",
+      "exampleTr": "Yüksek yargı kararı, yetki aşımıyla düzenlenmiş idari yaptırım hükmünü başlangıcından itibaren tamamen hükümsüz kıldı.",
+      "exampleUz": "Oliy sud qarori vakolatdan chetga chiqib chiqarilgan ma’muriy jazo qoidasini boshidan boshlab to‘liq kuchsiz qilib qo‘ydi.",
+      "exampleRu": "Решение высшего суда полностью лишило силы с момента принятия административную санкцию, изданную с превышением полномочий.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_036",
+      "lemma": "boşa çıkarmak",
+      "pos": "fiil",
+      "uz": "puchga chiqarmoq, asossiz ekanini ko‘rsatmoq",
+      "ru": "сводить на нет, опровергать (ожидания, гипотезу)",
+      "exampleTr": "Kontrol deneylerinden gelen yeni ölçümler, son on yıldır neredeyse kesin gözüyle bakılan eski varsayımı tamamen boşa çıkardı.",
+      "exampleUz": "Nazorat tajribalaridan olingan yangi o‘lchovlar so‘nggi o‘n yilda deyarli shubhasiz sanalgan eski farazni tamoman puchga chiqardi.",
+      "exampleRu": "Новые данные контрольных экспериментов полностью опровергли прежнее предположение, считавшееся почти бесспорным последнее десятилетие.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_037",
+      "lemma": "ortadan kaldırmak",
+      "pos": "fiil",
+      "uz": "bartaraf etmoq, tag-tomiri bilan yo‘q qilmoq",
+      "ru": "устранять, ликвидировать",
+      "exampleTr": "Yeni yönerge, başvuruların değerlendirilmesinde kurumlar arasında doğan yorum farklılıklarını büyük ölçüde ortadan kaldırmayı hedefliyor.",
+      "exampleUz": "Yangi yo‘riqnoma arizalarni baholashda muassasalar o‘rtasida yuzaga keladigan talqin farqlarini katta darajada bartaraf etishni ko‘zlaydi.",
+      "exampleRu": "Новая директива нацелена на то, чтобы в значительной мере устранить расхождения в толковании заявок между ведомствами.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_038",
+      "lemma": "salt",
+      "pos": "zarf",
+      "uz": "sof, faqatgina, yolg‘iz (cheklovchi yuqori uslub ravish-sifati)",
+      "ru": "исключительно, сугубо, чисто",
+      "exampleTr": "Hukuki metinlerin çevirisi salt sözcük eşleştirme işi değil, iki ayrı yargı geleneği arasında kavramsal köprü kurma sanatıdır.",
+      "exampleUz": "Huquqiy matnlar tarjimasi faqat so‘zlarni moslashtirish ishi emas, balki ikki alohida sudlov an’anasi o‘rtasida konseptual ko‘prik qurish san’atidir.",
+      "exampleRu": "Перевод юридических текстов — это не сугубо механический подбор слов, а искусство наведения концептуальных мостов между двумя правовыми традициями.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_039",
+      "lemma": "sırf",
+      "pos": "zarf",
+      "uz": "faqat, aynan shu sababdan, yolg‘iz (cheklovchi zarf)",
+      "ru": "исключительно, ради одного лишь",
+      "exampleTr": "Sırf sayısal verilerin kolay ölçülmesi nedeniyle nitel boyutların tümüyle dışlanması, toplumsal olgunun anlamını fakirleştirir.",
+      "exampleUz": "Faqat raqamli ma’lumotlarni o‘lchash osonligi uchungina sifat jihatlarining butunlay chiqarib tashlanishi ijtimoiy hodisa mazmunini qashshoqlashtiradi.",
+      "exampleRu": "Полное исключение качественных аспектов исключительно из-за удобства измерения чисел обедняет понимание социального явления.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_040",
+      "lemma": "münhasır kalmak",
+      "pos": "fiil",
+      "uz": "faqat bitta soha yoki guruh bilan cheklanib qolmoq",
+      "ru": "ограничиваться исключительно (чем-либо)",
+      "exampleTr": "Başlangıçta yalnızca bilişim uzmanlarına münhasır kalan veri etiği tartışması, bugün hukuktan tıbba tüm alanları kuşatmaktadır.",
+      "exampleUz": "Avvaliga faqat axborot texnologiyalari mutaxassislari doirasi bilan cheklanib qolgan ma’lumot etikasi bahsi bugun huquqdan tibbiyotgacha barcha sohalarni qamrab olmoqda.",
+      "exampleRu": "Дискуссия об этике данных, поначалу ограничивавшаяся исключительно ИТ-специалистами, сегодня охватывает все сферы — от права до медицины.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_041",
+      "lemma": "sınırlı kalmak",
+      "pos": "fiil",
+      "uz": "cheklanib qolmoq (kengaymasdan ma’lum doirada qolish)",
+      "ru": "оставаться ограниченным",
+      "exampleTr": "İyileşme göstergeleri yalnızca büyük metropollerle sınırlı kalmış, kırsal ilçelerde anlamlı bir gelir artışı henüz gözlenmemiştir.",
+      "exampleUz": "Yaxshilanish ko‘rsatkichlari faqat yirik metropoliya shaharlari bilan cheklanib qolgan, qishloq tumanlarida sezilarli daromad o‘sishi hali kuzatilmagan.",
+      "exampleRu": "Показатели улучшения остались ограниченными крупными мегаполисами, тогда как в сельских районах заметного роста доходов пока не наблюдается.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_042",
+      "lemma": "ibaret olmak",
+      "pos": "fiil",
+      "uz": "faqat shundan iborat bo‘lmoq (cheklovchi bog‘lama fe’l)",
+      "ru": "состоять исключительно из, сводиться лишь к",
+      "exampleTr": "Akademik okuryazarlık, yabancı terimleri ezberlemekten ibaret olmayıp kanıt zincirini eleştirel gözle sınama becerisini içerir.",
+      "exampleUz": "Akademik savodxonlik xorijiy atamalarni yodlashdan iborat bo‘lmay, dalil zanjirini tanqidiy ko‘z bilan tekshirish ko‘nikmasini o‘z ichiga oladi.",
+      "exampleRu": "Академическая грамотность не сводится к заучиванию терминов, а включает умение критически проверять цепочку доказательств.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_043",
+      "lemma": "öteye geçmemek",
+      "pos": "fiil",
+      "uz": "nariga o‘tmaslik (ma’lum darajadan yuqoriga ko‘tarilmaslik)",
+      "ru": "не идти дальше, не выходить за рамки",
+      "exampleTr": "Uygulama takvimi ve bütçe kaynağı tanımlanmadığı sürece bu strateji belgesi iyi niyetli bir temenniden öteye geçmeyecektir.",
+      "exampleUz": "Ijro jadvali va moliyaviy manba belgilanmaguncha bu strategiya hujjati ezgu niyatli tilakdan nariga o‘tmaydi.",
+      "exampleRu": "Пока не определены график реализации и источники финансирования, эта стратегия не пойдёт дальше благого пожелания.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_044",
+      "lemma": "ötesine geçememek",
+      "pos": "fiil",
+      "uz": "chegarasidan o‘ta olmaslik",
+      "ru": "не суметь выйти за пределы",
+      "exampleTr": "Yazar, mevcut kaynakları ustalıkla özetlemiş; ancak kendi özgün kuramsal çerçevesini kuramadığı için betimleme düzeyinin ötesine geçememiştir.",
+      "exampleUz": "Muallif mavjud manbalarni mahorat bilan umumlashtirgan, biroq o‘z original nazariy tizimini qura olmagani uchun tavsif darajasidan o‘ta olmagan.",
+      "exampleRu": "Автор умело обобщил имеющиеся источники, но, не выстроив собственной теоретической рамки, не смог выйти за пределы описательности.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_045",
+      "lemma": "dar anlamda",
+      "pos": "zarf",
+      "uz": "tor ma’noda",
+      "ru": "в узком смысле",
+      "exampleTr": "Dar anlamda diplomasi yalnızca devletler arasındaki resmî müzakereleri ifade eder; oysa çağdaş yaklaşımlar kültürel etkileşimi de kapsar.",
+      "exampleUz": "Tor ma’noda diplomatiya faqat davlatlararo rasmiy muzokaralarni anglatadi, holbuki zamonaviy yondashuvlar madaniy aloqalarni ham qamrab oladi.",
+      "exampleRu": "В узком смысле дипломатия означает лишь официальные межгосударственные переговоры, тогда как современные подходы включают и культурный обмен.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_046",
+      "lemma": "geniş anlamda",
+      "pos": "zarf",
+      "uz": "keng ma’noda",
+      "ru": "в широком смысле",
+      "exampleTr": "Geniş anlamda okuryazarlık, yalnızca basılı metni çözmeyi değil, görsel ve dijital enformasyonu eleştirel süzgeçten geçirmeyi de anlatır.",
+      "exampleUz": "Keng ma’noda savodxonlik faqat bosma matnni o‘qishni emas, balki vizual va raqamli axborotni tanqidiy saralashni ham anglatadi.",
+      "exampleRu": "В широком смысле грамотность означает не только чтение печатного текста, но и критическую оценку визуальной и цифровой информации.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_047",
+      "lemma": "kayıtsız şartsız",
+      "pos": "zarf",
+      "uz": "so‘zsiz, hech qanday shartsiz",
+      "ru": "безоговорочно, безусловно",
+      "exampleTr": "Bilimsel topluluk hiçbir otoritenin görüşünü kayıtsız şartsız kabul etmez, her iddiayı yeniden sınanabilir kanıtlara tabi tutar.",
+      "exampleUz": "Ilmiy hamjamiyat hech bir nufuzli shaxs fikrini so‘zsiz qabul qilmaydi, balki har bir da’voni qayta tekshiriladigan dalillar sinovidan o‘tkazadi.",
+      "exampleRu": "Научное сообщество не принимает мнение ни одного авторитета безоговорочно, подвергая каждое утверждение проверке воспроизводимыми фактами.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_048",
+      "lemma": "koşula bağlamak",
+      "pos": "fiil",
+      "uz": "shartga bog‘lamoq (bajarilishini muayyan shart bilan cheklamoq)",
+      "ru": "обусловливать, ставить в зависимость от условия",
+      "exampleTr": "Fon sağlayıcı kuruluş, ikinci taksitin aktarımını ara denetim raporunun zamanında teslim edilmesi koşuluna bağlamıştır.",
+      "exampleUz": "Grant ajratuvchi tashkilot ikkinchi bosqich mablag‘ini o‘tkazishni oraliq audit hisobotining o‘z vaqtida topshirilishi shartiga bog‘lagan.",
+      "exampleRu": "Грантодатель обусловил перечисление второго транша своевременной сдачей промежуточного аудиторского отчёта.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_049",
+      "lemma": "kısıtlayıcı",
+      "pos": "sıfat",
+      "uz": "cheklovchi, toraytiruvchi",
+      "ru": "ограничительный, ограничивающий",
+      "exampleTr": "Aşırı kısıtlayıcı lisans şartları, açık veri ekosisteminde bağımsız araştırmacıların ikincil analiz yapmasını zorlaştırmaktadır.",
+      "exampleUz": "Haddan tashqari cheklovchi litsenziya shartlari ochiq ma’lumotlar muhitida mustaqil tadqiqotchilarning ikkilamchi tahlil o‘tkazishini qiyinlashtirmoqda.",
+      "exampleRu": "Чрезмерно ограничительные условия лицензий затрудняют независимым исследователям вторичный анализ в экосистеме открытых данных.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_050",
+      "lemma": "sınırlandırıcı",
+      "pos": "sıfat",
+      "uz": "chegaralovchi, chegaralab qo‘yuvchi",
+      "ru": "лимитирующий, ограничивающий",
+      "exampleTr": "Hukuki yorumda özgürlüklere yönelik sınırlandırıcı hükümler hiçbir zaman kıyas yoluyla genişletilemez.",
+      "exampleUz": "Huquqiy talqinda erkinliklarga qaratilgan chegaralovchi normalar hech qachon analogiya yo‘li bilan kengaytirilishi mumkin emas.",
+      "exampleRu": "В юридическом толковании ограничивающие свободы положения ни при каких условиях не могут расширяться по аналогии.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_051",
+      "lemma": "tahdidî",
+      "pos": "sıfat",
+      "uz": "qat’iy cheklangan (ro‘yxati to‘liq va kengaytirib bo‘lmaydigan, huquqiy atama)",
+      "ru": "исчерпывающий, ограничительный (о перечне в праве)",
+      "exampleTr": "Kanunda sayılan fesih nedenleri örnek niteliğinde değil, tahdidî olduğu için listede yer almayan bir gerekçeyle sözleşme sonlandırılamaz.",
+      "exampleUz": "Qonunda sanab o‘tilgan bekor qilish sabablari namuna emas, qat’iy cheklangan ro‘yxat bo‘lgani uchun unda ko‘rsatilmagan asos bilan shartnoma tugatilmaydi.",
+      "exampleRu": "Поскольку перечень оснований расторжения в законе носит исчерпывающий, а не примерный характер, договор нельзя расторгнуть по иной причине.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_052",
+      "lemma": "sınırlı sayıda",
+      "pos": "zarf",
+      "uz": "cheklangan miqdorda (soni chegaralangan)",
+      "ru": "в ограниченном количестве (числе)",
+      "exampleTr": "Arşivde bu döneme ait yalnızca sınırlı sayıda birincil belge korunduğu için genellemeler büyük bir ihtiyatla yapılmalıdır.",
+      "exampleUz": "Arxivda ushbu davrga oid faqat cheklangan miqdorda birlamchi hujjat saqlanib qolgani bois umumlashtirishlar katta ehtiyotkorlik bilan qilinishi lozim.",
+      "exampleRu": "Поскольку в архиве сохранилось лишь ограниченное число первоисточников той эпохи, обобщения следует делать с большой осторожностью.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_053",
+      "lemma": "azami ölçüde",
+      "pos": "zarf",
+      "uz": "maksimal darajada",
+      "ru": "в максимальной степени",
+      "exampleTr": "Veri toplama protokolü, katılımcıların günlük iş akışını etkilemeyecek ve gizlilik riskini azami ölçüde düşürecek biçimde tasarlanmıştır.",
+      "exampleUz": "Ma’lumot yig‘ish bayonnomasi ishtirokchilarning kundalik ish tartibiga ta’sir qilmaydigan va maxfiylik xavfini maksimal darajada kamaytiradigan tarzda tuzilgan.",
+      "exampleRu": "Протокол сбора данных разработан так, чтобы не нарушать рабочий ритм участников и в максимальной степени снизить риск утечки конфиденциальности.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_054",
+      "lemma": "asgari düzeyde",
+      "pos": "zarf",
+      "uz": "minimal (eng quyi) darajada",
+      "ru": "на минимальном уровне",
+      "exampleTr": "Yeni düzenleme, küçük işletmeler üzerindeki bürokratik bildirim yükünü asgari düzeyde tutmayı amaçlayan sadeleştirilmiş formlar getiriyor.",
+      "exampleUz": "Yangi tartibot kichik korxonalar zimmasidagi byurokratik hisobot yukini minimal darajada ushlab turishni ko‘zlovchi soddalashtirilgan shakllarni joriy etmoqda.",
+      "exampleRu": "Новое регулирование вводит упрощённые формы, призванные удерживать бюрократическую нагрузку на малый бизнес на минимальном уровне.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_055",
+      "lemma": "en iyi ihtimalle",
+      "pos": "zarf",
+      "uz": "eng yaxshi holatda (ehtimolning yuqori chegarasini cheklab ko‘rsatish)",
+      "ru": "в лучшем случае",
+      "exampleTr": "Yapısal reformlar geciktirildiği sürece geçici vergi indirimleri en iyi ihtimalle kısa soluklu bir rahatlama sağlayabilir.",
+      "exampleUz": "Tuzilmaviy islohotlar kechiktirilar ekan, vaqtinchalik soliq yengilliklari eng yaxshi holatda qisqa muddatli yengillik bera oladi.",
+      "exampleRu": "Пока структурные реформы откладываются, временные налоговые льготы в лучшем случае дадут кратковременную передышку.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_056",
+      "lemma": "aşmamak kaydıyla",
+      "pos": "ifade",
+      "uz": "oshmaslik sharti bilan (yuqori chegara belgilovchi shartli cheklov)",
+      "ru": "при условии непревышения",
+      "exampleTr": "Başvuru dosyasına eklenen açıklamalar, toplam üç bin sözcük sınırını aşmamak kaydıyla dipnot ve tablo içerebilir.",
+      "exampleUz": "Ariza hujjatiga ilova qilingan izohlar jami uch ming so‘z chegarasidan oshmaslik sharti bilan havola va jadvallarni o‘z ichiga olishi mumkin.",
+      "exampleRu": "Пояснения к заявке могут включать сноски и таблицы при условии непревышения общего лимита в три тысячи слов.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_057",
+      "lemma": "geçmemek üzere",
+      "pos": "ifade",
+      "uz": "oshirmaslik sharti bilan (muddat yoki miqdoriy chegarani belgilash)",
+      "ru": "не более чем, не превышая",
+      "exampleTr": "Sözleşme, tarafların yazılı mutabakatı hâlinde toplam iki yılı geçmemek üzere birer yıllık dilimler hâlinde uzatılabilir.",
+      "exampleUz": "Shartnoma taraflarning yozma roziligi bilan jami ikki yildan oshmaslik sharti bilan bir yillik bosqichlarda uzaytirilishi mumkin.",
+      "exampleRu": "По письменному согласию сторон договор может продлеваться годовыми периодами, но в общей сложности не более чем на два года.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_058",
+      "lemma": "ihtirazi kayıt",
+      "pos": "tamlama",
+      "uz": "alohida shart-cheklov (rozilik bildirayotganda huquq yoki e’tirozni saqlab qolish qaydi)",
+      "ru": "оговорка (с сохранением права на возражение)",
+      "exampleTr": "Heyet, sonuç metnini onaylarken üçüncü maddedeki tanım kapsamına yönelik açık bir ihtirazi kayıt düşmeyi ihmal etmedi.",
+      "exampleUz": "Delegatsiya yakuniy matnni ma’qullar ekan, uchinchi moddadagi ta’rif doirasiga nisbatan aniq shart-e’tiroz qaydini kiritishni unutmadi.",
+      "exampleRu": "Одобряя итоговый текст, делегация не преминула внести явную оговорку относительно объёма определения в третьей статье.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_059",
+      "lemma": "ihtirazi kayıtla",
+      "pos": "zarf",
+      "uz": "alohida shart-e’tiroz bilan (o‘z huquqini saqlab qolgan holda)",
+      "ru": "с оговоркой (сохраняя право оспорить)",
+      "exampleTr": "Şirket, hukuki itiraz hakkını saklı tutmak amacıyla vergi tahakkukunu süresi içinde ihtirazi kayıtla ödedi.",
+      "exampleUz": "Kompaniya huquqiy e’tiroz huquqini saqlab qolish maqsadida soliq hisob-kitobini belgilangan muddatda shartli e’tiroz qaydi bilan to‘ladi.",
+      "exampleRu": "Чтобы сохранить право на судебное обжалование, компания в установленный срок уплатила налоговое начисление с оговоркой.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_060",
+      "lemma": "istisna teşkil etmek",
+      "pos": "fiil",
+      "uz": "istisno tashkil etmoq (umumiy qoidadan chetda turuvchi alohida holat bo‘lmoq)",
+      "ru": "составлять исключение",
+      "exampleTr": "Kamu sağlığını doğrudan tehdit eden acil salgın bildirimleri, genel veri paylaşım kısıtlamaları bakımından açık bir istisna teşkil eder.",
+      "exampleUz": "Jamoat salomatligiga bevosita tahdid soluvchi favqulodda epidemiya xabarlari umumiy ma’lumot almashish cheklovlari nuqtayi nazaridan ochiq istisno tashkil etadi.",
+      "exampleRu": "Экстренные уведомления об эпидемиях, угрожающих общественному здоровью, составляют прямое исключение из общих ограничений на обмен данными.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_061",
+      "lemma": "istisnai durum",
+      "pos": "tamlama",
+      "uz": "istisnoli holat, favqulodda vaziyat",
+      "ru": "исключительный случай (обстоятельство)",
+      "exampleTr": "Genel kuralın askıya alınabilmesi için yalnızca yönetmelikte açıkça tanımlanan istisnai durumların belgelenmesi şart koşulmuştur.",
+      "exampleUz": "Umumiy qoidani to‘xtatib turish uchun faqat nizomda ochiq belgilangan istisnoli holatlarning hujjatlashtirilishi shart qilingan.",
+      "exampleRu": "Для приостановки общего правила требуется документальное подтверждение исключительно тех особых обстоятельств, которые прямо названы в регламенте.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_062",
+      "lemma": "istisnasız",
+      "pos": "zarf",
+      "uz": "istisnosiz, hech bir chekinishsiz",
+      "ru": "без исключения, поголовно",
+      "exampleTr": "Yeni şeffaflık yönergesi, kamu kaynağı kullanan tüm araştırma merkezlerine büyüklüklerine bakılmaksızın istisnasız uygulanmaktadır.",
+      "exampleUz": "Yangi shaffoflik yo‘riqnomasi davlat mablag‘idan foydalanuvchi barcha tadqiqot markazlariga ko‘lamidan qat’i nazar istisnosiz tatbiq etilmoqda.",
+      "exampleRu": "Новая директива прозрачности применяется без исключения ко всем исследовательским центрам, использующим публичное финансирование.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_063",
+      "lemma": "hariç tutulmak",
+      "pos": "fiil",
+      "uz": "istisno qilinmoq, ro‘yxatdan chiqarilmoq",
+      "ru": "быть исключённым (выведенным за рамки)",
+      "exampleTr": "Ön görüşme sırasında tutarlılık testini geçemeyen on iki anket formu, nihai istatistiksel çözümlemeden hariç tutulmuştur.",
+      "exampleUz": "Dastlabki tekshiruvda izchillik sinovidan o‘ta olmagan o‘n ikkita so‘rovnoma shakli yakuniy statistik tahlildan chiqarib tashlangan.",
+      "exampleRu": "Двенадцать анкет, не прошедших проверку на согласованность, были исключены из итогового статистического анализа.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_064",
+      "lemma": "dışarıda bırakmak",
+      "pos": "fiil",
+      "uz": "tashqarida qoldirmoq, qamrovga kiritmaslik",
+      "ru": "оставлять за скобками (вне рассмотрения)",
+      "exampleTr": "Sadece resmî istihdam kayıtlarına bakan bir model, kayıt dışı ekonomide çalışan geniş kitleleri analizden tümüyle dışarıda bırakır.",
+      "exampleUz": "Faqat rasmiy bandlik hisobiga tayanadigan model norasmiy iqtisodiyotda mehnat qiluvchi keng qatlamlarni tahlildan tashqarida qoldiradi.",
+      "exampleRu": "Модель, опирающаяся только на официальную статистику занятости, оставляет за скобками анализа обширный неформальный сектор.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_065",
+      "lemma": "kapsam dışı kalmak",
+      "pos": "fiil",
+      "uz": "qamrovdan tashqarida qolmoq",
+      "ru": "выпадать из сферы действия (охвата)",
+      "exampleTr": "Yönetmelikte yapılan son değişiklikten sonra on kişiden az çalışanı bulunan mikro atölyeler zorunlu denetim uygulamasında kapsam dışı kalmıştır.",
+      "exampleUz": "Nizomga kiritilgan so‘nggi o‘zgartirishdan keyin o‘n nafardan kam xodimli mikro ustaxonalar majburiy nazorat tartibi qamrovidan tashqarida qoldi.",
+      "exampleRu": "После последних поправок в регламент микромастерские со штатом менее десяти человек выпали из сферы обязательного контроля.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_066",
+      "lemma": "ayrı tutmak",
+      "pos": "fiil",
+      "uz": "alohida ajratib qo‘ymoq, umumiy qatordan istisno qilmoq",
+      "ru": "выделять особо, рассматривать отдельно",
+      "exampleTr": "Araştırmacı, doğrudan gözleme dayalı tarihsel kayıtları sonradan derlenmiş rivayetlerden titizlikle ayrı tutarak kaynak eleştirisi yapmıştır.",
+      "exampleUz": "Tadqiqotchi bevosita kuzatuvga asoslangan tarixiy bitiklarni keyinchalik to‘plangan rivoyatlardan sinchkovlik bilan alohida ajratib manba tanqidi o‘tkazgan.",
+      "exampleRu": "Исследователь провёл источниковедческую критику, тщательно отделив записи очевидцев от более поздних преданий.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_067",
+      "lemma": "bir yana bırakıldığında",
+      "pos": "ifade",
+      "uz": "bir chetga surib qo‘yilganda (muayyan jihatni istisno qilib qaralganda)",
+      "ru": "если оставить в стороне",
+      "exampleTr": "Üsluptaki ufak pürüzler bir yana bırakıldığında makalenin ampirik temeli ve yöntemsel katkısı son derece güçlü görünmektedir.",
+      "exampleUz": "Uslubdagi kichik kamchiliklar bir chetga surib qo‘yilganda maqolaning empirik asosi va metodologik hissasi juda kuchli ko‘rinadi.",
+      "exampleRu": "Если оставить в стороне мелкие стилистические шероховатости, эмпирическая база и методологический вклад статьи выглядят весьма весомыми.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_068",
+      "lemma": "saklı tutmak",
+      "pos": "fiil",
+      "uz": "o‘zida saqlab qolmoq (huquq yoki vakolatni istisno sifatida band qilib qo‘ymoq)",
+      "ru": "оставлять за собой (право)",
+      "exampleTr": "Yayınevi, bilimsel hata veya etik ihlal saptanması durumunda makaleyi yayından geri çekme hakkını açıkça saklı tutmaktadır.",
+      "exampleUz": "Nashriyot ilmiy xato yoki etika buzilishi aniqlangan taqdirda maqolani nashrdan qaytarib olish huquqini ochiq saqlab qoladi.",
+      "exampleRu": "Издательство прямо оставляет за собой право отозвать статью в случае выявления научной ошибки или нарушения этики.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_069",
+      "lemma": "mahfuz tutmak",
+      "pos": "fiil",
+      "uz": "daxlsiz saqlamoq (huquqiy-rasmiy tilda muayyan huquqni cheklovdan himoyalash)",
+      "ru": "сохранять неприкосновенным, резервировать (право)",
+      "exampleTr": "Uluslararası antlaşma, taraf devletlerin ulusal kültür varlıklarını koruma konusundaki egemen yetkilerini tamamen mahfuz tutmaktadır.",
+      "exampleUz": "Xalqaro shartnoma ishtirokchi davlatlarning milliy madaniy merosni muhofaza qilish borasidagi suveren vakolatlarini to‘liq daxlsiz saqlaydi.",
+      "exampleRu": "Международный договор полностью сохраняет неприкосновенными суверенные полномочия государств-участников по охране культурного наследия.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_070",
+      "lemma": "yetinmemek",
+      "pos": "fiil",
+      "uz": "kifoyalanib qolmaslik (bitta darajada to‘xtamay yanada chuqurroq borish)",
+      "ru": "не ограничиваться, не довольствоваться",
+      "exampleTr": "Çalışma, yalnızca ikincil kaynakları derlemekle yetinmeyip arşivdeki yayımlanmamış el yazmalarını da ilk kez çözümlemektedir.",
+      "exampleUz": "Tadqiqot faqat ikkilamchi manbalarni jamlash bilan kifoyalanib qolmay, arxivdagi nashr etilmagan qo‘lyozmalarni ham ilk bor tahlil qilmoqda.",
+      "exampleRu": "Исследование не ограничивается сводом вторичных источников, а впервые вводит в анализ неопубликованные архивные рукописи.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_071",
+      "lemma": "değil mi ki",
+      "pos": "bağlaç",
+      "uz": "modomiki, shunday ekan (o‘tkir ritorik-mantiqiy xulosa bog‘lovchisi)",
+      "ru": "раз уж, коль скоро",
+      "exampleTr": "Değil mi ki anayasal güvence tüm yurttaşlar için eşit konulmuştur, o hâlde hiçbir idari işlem bu çekirdek ilkeyi keyfî biçimde aşamaz.",
+      "exampleUz": "Modomiki konstitutsiyaviy kafolat barcha fuqarolar uchun teng o‘rnatilgan ekan, u holda hech bir ma’muriy hujjat ushbu o‘zak tamoyilni o‘zboshimchalik bilan chetlab o‘ta olmaydi.",
+      "exampleRu": "Коль скоро конституционная гарантия установлена одинаково для всех граждан, ни один административный акт не вправе произвольно обойти её.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_072",
+      "lemma": "olsa olsa",
+      "pos": "zarf",
+      "uz": "nari borsa, ko‘pi bilan (ta’sir yoki natijani keskin cheklab ko‘rsatish)",
+      "ru": "самое большее, от силы",
+      "exampleTr": "Veri setindeki bu zayıf korelasyon, kesin bir nedensellik kanıtı değil, olsa olsa ilerideki kontrollü deneyler için bir ön işaret sayılabilir.",
+      "exampleUz": "Ma’lumotlar to‘plamidagi bu kuchsiz korrelyatsiya qat’iy sababiylik isboti emas, nari borsa kelgusidagi nazoratli tajribalar uchun dastlabki ishora sanalishi mumkin.",
+      "exampleRu": "Эта слабая корреляция в данных служит не доказательством причинности, а самое большее предварительным ориентиром для будущих экспериментов.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_073",
+      "lemma": "ne mümkün",
+      "pos": "ifade",
+      "uz": "qayda!, buning mutlaqo iloji yo‘q (emotsional-ritorik inkor)",
+      "ru": "куда там!, разве это возможно?",
+      "exampleTr": "Yüzlerce yıllık sözlü geleneği ve lehçe inceliklerini tek bir kısa bildiride tüketmek ne mümkün; ancak ana hatlarını çizebiliriz.",
+      "exampleUz": "Yuzlab yillik og‘zaki an’ana va lahja nozikliklarini bitta qisqa ma’ruzada qamrab olishning mutlaqo iloji yo‘q, biz faqat bosh chizgilarini belgilay olamiz.",
+      "exampleRu": "Разве возможно исчерпать многовековую устную традицию и тонкости диалектов в одном кратком докладе — мы можем лишь наметить главные линии.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_074",
+      "lemma": "her şeye karşın",
+      "pos": "zarf",
+      "uz": "barcha to‘siqlarga qaramasdan (kuchli to‘siqsizlik bog‘lovchisi)",
+      "ru": "вопреки всему, несмотря ни на что",
+      "exampleTr": "Finansman daralmasına ve arşiv kısıtlarına rağmen araştırma ekibi her şeye karşın üç yıllık veri serisini eksiksiz tamamlamayı başardı.",
+      "exampleUz": "Moliyalashtirish qisqarishi va arxiv cheklovlariga qaramay, tadqiqot jamoasi barcha qiyinchiliklarga qaramasdan uch yillik ma’lumotlar qatorini to‘liq yakunladi.",
+      "exampleRu": "Несмотря на сокращение финансирования и архивные ограничения, команда вопреки всему сумела полностью завершить трёхлетний ряд данных.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_18_075",
+      "lemma": "ne var ki ... bile",
+      "pos": "bağlaç",
+      "uz": "biroq ... hatto ... ham (murakkab ziddiyat va kuchaytirilgan cheklov tuzilmasi)",
+      "ru": "однако даже ... (сложная уступительно-противительная конструкция)",
+      "exampleTr": "Modelin kestirim başarısı oldukça yüksektir; ne var ki en gelişmiş algoritmalar bile ani toplumsal kırılmaları önceden kesin biçimde öngöremez.",
+      "exampleUz": "Modelning bashorat aniqligi ancha yuqori, biroq hatto eng ilg‘or algoritmlar ham keskin ijtimoiy burilishlarni oldindan aniq bashorat qila olmaydi.",
+      "exampleRu": "Прогностическая точность модели весьма высока, однако даже самые совершенные алгоритмы не способны точно предсказать внезапные социальные переломы.",
+      "topic": "Murakkab inkor, cheklov va istisno tuzilmalari (değil ... bile, ne var ki, -maksızın, dışında kalmak)",
+      "cefrLevel": "C2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_c2_18_1",
+      "front": "Halel getirmeksizin",
+      "ipa": "[ha-LEL ge-tir-MEK-si-zin]",
+      "partOfSpeech": "zarf",
+      "backUz": "Putur yetkazmasdan, daxl qilmasdan (`-e halel getirmeksizin` — yuqori huquqiy-akademik ibora)",
+      "backRu": "Без ущерба (для чего-либо), не ущемляя (`-e halel getirmeksizin`)",
+      "example": "Yeni yasa, çalışanların önceki dönemden doğan kazanılmış haklarına halel getirmeksizin uygulanacaktır.",
+      "exampleUz": "Yangi qonun xodimlarning avvalgi davrdan kelib chiqqan qo‘lga kiritilgan huquqlariga putur yetkazmasdan qo‘llanadi.",
+      "exampleRu": "Новый закон будет применяться без ущерба для ранее приобретённых прав работников."
+    },
+    {
+      "id": "fc_tr_c2_18_2",
+      "front": "Ödün vermeksizin",
+      "ipa": "[ö-DÜN ver-MEK-si-zin]",
+      "partOfSpeech": "zarf",
+      "backUz": "Yon bermasdan, murosa qilmasdan (`-den ödün vermeksizin` — tamoyil yoki sifatdan chekinmay)",
+      "backRu": "Не поступаясь, без компромиссов (`-den ödün vermeksizin`)",
+      "example": "Bağımsız kurul, bütün siyasi baskılara karşın bilimsel tarafsızlık ilkelerinden ödün vermeksizin raporunu yayımladı.",
+      "exampleUz": "Mustaqil kengash barcha siyosiy bosimlarga qaramasdan ilmiy xolislik tamoyillaridan yon bermasdan o‘z hisobotini e’lon qildi.",
+      "exampleRu": "Независимый совет, несмотря на давление, опубликовал отчёт, не поступаясь принципами научной беспристрастности."
+    },
+    {
+      "id": "fc_tr_c2_18_3",
+      "front": "Söz konusu bile değil",
+      "ipa": "[SÖZ ko-nu-su bi-LE de-il]",
+      "partOfSpeech": "ifade",
+      "backUz": "Gap bo‘lishi ham mumkin emas (mutlaqo istisno qilingan va muhokamadan tashqari holat)",
+      "backRu": "Об этом даже речи не идёт (полное исключение возможности)",
+      "example": "Açık rıza alınmadan kişisel sağlık verilerinin üçüncü taraflarla paylaşılması söz konusu bile değil.",
+      "exampleUz": "Ochiq rozilik olinmasdan shaxsiy tibbiy ma’lumotlarni uchinchi shaxslar bilan baham ko‘rish haqida gap bo‘lishi ham mumkin emas.",
+      "exampleRu": "О передаче персональных медицинских данных третьим лицам без явного согласия даже речи не идёт."
+    },
+    {
+      "id": "fc_tr_c2_18_4",
+      "front": "Salt",
+      "ipa": "[salt]",
+      "partOfSpeech": "zarf",
+      "backUz": "Sof, faqatgina, yolg‘iz (yuqori uslub cheklovchi ravish-sifati; «tuz» yoki «bo‘sh» bilan adashtirmang!)",
+      "backRu": "Исключительно, сугубо, чисто (книжно-ограничительное наречие)",
+      "example": "Anayasal yorum, salt metnin lafzına bağlı kalarak değil, hakkın koruma amacı gözetilerek yapılmalıdır.",
+      "exampleUz": "Konstitutsiyaviy sharh faqatgina matnning harfiga bog‘lanib qolmasdan, huquqning himoya maqsadini inobatga olib qilinishi kerak.",
+      "exampleRu": "Конституционное толкование должно опираться не исключительно на букву текста, а на защитную цель самого права."
+    },
+    {
+      "id": "fc_tr_c2_18_5",
+      "front": "Münhasır kalmak",
+      "ipa": "[mün-ha-SIR kal-mak]",
+      "partOfSpeech": "fiil",
+      "backUz": "Faqat bitta soha, doira yoki guruh bilan cheklanib qolmoq (`-e münhasır kalmak`)",
+      "backRu": "Ограничиваться исключительно одной областью или кругом (`-e münhasır kalmak`)",
+      "example": "Bu yetki yalnızca olağanüstü dönemlere münhasır kalmalı, olağan idari işlemlere genişletilmemelidir.",
+      "exampleUz": "Bu vakolat faqat favqulodda davrlar bilan cheklanib qolishi, odatiy ma’muriy harakatlarga kengaytirilmasligi kerak.",
+      "exampleRu": "Это полномочие должно ограничиваться исключительно чрезвычайными периодами и не распространяться на обычную практику."
+    },
+    {
+      "id": "fc_tr_c2_18_6",
+      "front": "Tahdidî",
+      "ipa": "[tah-di:-Dİ:]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Qat’iy cheklangan, yopiq ro‘yxatli (huquqda qiyos orqali kengaytirib bo‘lmaydigan to‘liq ro‘yxat)",
+      "backRu": "Исчерпывающий, строго ограничительный (о закрытом перечне в праве)",
+      "example": "Kanunda sayılan sınırlandırma sebepleri örnekleyici değil, tahdidî olduğundan kıyas yoluyla yeni bir sebep türetilemez.",
+      "exampleUz": "Qonunda sanalgan cheklash asoslari namunaviy emas, qat’iy yopiq (`tahdidî`) bo‘lgani uchun qiyos yo‘li bilan yangi asos keltirib chiqarib bo‘lmaydi.",
+      "exampleRu": "Поскольку перечисленные в законе основания ограничения носят исчерпывающий, а не примерный характер, их нельзя расширять по аналогии."
+    },
+    {
+      "id": "fc_tr_c2_18_7",
+      "front": "İhtirazi kayıt",
+      "ipa": "[ih-ti-ra:-Zİ ka-yıt]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Alohida shart-cheklov (rozilik bildirayotganda kelajakda e’tiroz yoki da’vo qo‘zg‘ash huquqini saqlab qolish qaydi)",
+      "backRu": "Оговорка (запись о сохранении права на возражение или иск при подписании/оплате)",
+      "example": "Yüklenici firma, tutanağı ihtirazi kayıt koyarak imzaladığı için ek maliyet davası açma hakkını kaybetmedi.",
+      "exampleUz": "Pudratchi kompaniya dalolatnomani alohida shart-e’tiroz (`ihtirazi kayıt`) qo‘yib imzolagani uchun qo‘shimcha xarajat da’vosi ochish huquqini yo‘qotmadi.",
+      "exampleRu": "Поскольку подрядчик подписал акт с оговоркой (`ihtirazi kayıt`), он сохранил право предъявить иск о допрасходах."
+    },
+    {
+      "id": "fc_tr_c2_18_8",
+      "front": "Mahfuz tutmak",
+      "ipa": "[mah-FUZ tut-mak]",
+      "partOfSpeech": "fiil",
+      "backUz": "Daxlsiz saqlamoq (huquqiy-rasmiy tilda muayyan huquqni cheklovdan himoyalab band qilib qo‘ymoq)",
+      "backRu": "Сохранять неприкосновенным, резервировать право (в юридических текстах)",
+      "example": "Sözleşmenin son maddesi, tarafların fazlaya ilişkin her türlü tazminat talep hakkını mahfuz tutmaktadır.",
+      "exampleUz": "Shartnomaning so‘nggi moddasi taraflarning ortiqcha zararga oid har qanday tovon talab qilish huquqini daxlsiz saqlab qoladi.",
+      "exampleRu": "Заключительная статья договора резервирует за сторонами право требовать возмещения любых дополнительных убытков."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_c2_18_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Karşı Taraf Avukatı: Mücbir sebep listesini geniş tuttuk ki yarın öbür gün esneklik olsun; hem mali tavanı yazmasak da iyi niyetimiz ortada, bunu sorun etmezsiniz herhâlde?",
+        "Baş Hukuk Müşaviri: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Shartnoma muzokarasida noaniq istisno va ochiq qoldirilgan cheklovlarni C2 huquqiy madaniyat va aniq grammatik tuzilmalar (`tahdidî`, `aşmamak kaydıyla`, `ihtirazi kayıt`, `hiçbir surette`) bilan rad etuvchi eng kuchli javobni tanlang:",
+      "textRu": "Выберите наиболее сильный ответ юрисконсульта уровня C2 на переговорах с точным использованием `tahdidî`, `aşmamak kaydıyla`, `ihtirazi kayıt` и `hiçbir surette`:",
+      "options": [
+        "İyi niyetiniz bir yana bırakıldığında dahi, istisnai durumlar tahdidî biçimde sayılmaksızın ve tavan sorumluluk belirli bir tutarı aşmamak kaydıyla sınırlandırılmaksızın bu taslağı kayıtsız şartsız onaylamamız hiçbir surette söz konusu değildir. Zira muğlak bir istisna kuralın kendisini hükümsüz kılar.",
+        "Haklısınız, zaten değil yazılı sözleşme, iyi niyet bile mahkemede tüm kanunları ortadan kaldırmak için tek başına yeterlidir.",
+        "Mücbir sebep listesi ne kadar açık uçlu olursa o kadar iyidir. Çünkü tahdidî olmayan bir madde hiçbir surette geçersizdir.",
+        "Biz yalnızca salt sözlü beyanınızla yetiniyoruz, dolayısıyla kazanılmış haklarımızı mahfuz tutmaya veya ihtirazi kayıt koymaya hiç gerek yok."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variant barcha C2 huquqiy-grammatik vositalarni diplomatik qat’iyat bilan jamlaydi: `bir yana bırakıldığında dahi`, `tahdidî`, ikki `-maksızın`, `aşmamak kaydıyla`, `kayıtsız şartsız`, `hiçbir surette söz konusu değildir`.",
+      "explanationRu": "1-й вариант безупречно сочетает дипломатичность и юридическую точность: `bir yana bırakıldığında dahi`, `tahdidî`, `-maksızın`, `aşmamak kaydıyla` и `hiçbir surette söz konusu değildir`.",
+      "explanations": [
+        "To‘g‘ri! Ham huquqiy mantiq, ham murakkab inkor-cheklov grammatikasi 100% benuqson.",
+        "Yaxshi niyat qonun va yozma shartnomani bekor qilolmaydi; `değil ... bile` esa tasdiq fe’li bilan noto‘g‘ri tuzilgan.",
+        "Ochiq ro‘yxat xavf tug‘diradi va `hiçbir surette geçersizdir` inkor qutbiyligi qoidasini buzadi.",
+        "Yurist og‘zaki bayonot bilan kifoyalanib `mahfuz` huquqlardan voz kechishi kasbiy mantiqqa zid."
+      ]
+    },
+    {
+      "id": "q_tr_c2_18_m2",
+      "skillDomain": "grammar",
+      "questionType": "sentence_order",
+      "difficulty": "hard",
+      "text": "Huquqiy kafolat va cheklovsizlik tamoyilini ifodalovchi murakkab `-maksızın` va `hiçbir surette` jumlasini C2 sintaktik tartibda yig‘ing («Hech qanday farqlashsiz va qo‘lga kiritilgan huquqlarga putur yetkazmasdan qo‘llanishi shart bo‘lgan ushbu modda hech qanday suratda tor ma’noda cheklana olmaydi»):",
+      "textRu": "Соберите сложное юридическое предложение уровня C2 с `-maksızın` и `hiçbir surette` в правильном синтаксическом порядке:",
+      "orderedTokens": [
+        "Ayrım gözetmeksizin ve",
+        "kazanılmış haklara halel getirmeksizin",
+        "uygulanması gereken bu hüküm,",
+        "hiçbir surette",
+        "dar anlamda sınırlandırılamaz"
+      ],
+      "acceptedAnswers": [
+        "Ayrım gözetmeksizin ve kazanılmış haklara halel getirmeksizin uygulanması gereken bu hüküm, hiçbir surette dar anlamda sınırlandırılamaz.",
+        "Ayrım gözetmeksizin ve kazanılmış haklara halel getirmeksizin uygulanması gereken bu hüküm, hiçbir surette dar anlamda sınırlandırılamaz"
+      ],
+      "explanation": "Avval juft `-meksizin` ravishdoshli aniqlovchi zanjiri (`Ayrım gözetmeksizin ve kazanılmış haklara halel getirmeksizin`), so‘ng sifatdoshli ega (`uygulanması gereken bu hüküm,`), qat’iy inkor kuchaytiruvchisi (`hiçbir surette`) va imkonsiz-majhul inkor kesim (`dar anlamda sınırlandırılamaz`) keladi.",
+      "explanationRu": "Сначала парный деепричастный оборот на `-meksizin`, затем подлежащее с причастием, усилитель отрицания `hiçbir surette` и отрицательное пассивное сказуемое `sınırlandırılamaz`.",
+      "wrongFeedback": "Tartib: 1) Ayrım gözetmeksizin ve → 2) kazanılmış haklara halel getirmeksizin → 3) uygulanması gereken bu hüküm, → 4) hiçbir surette → 5) dar anlamda sınırlandırılamaz.",
+      "wrongFeedbackRu": "Порядок: 1) Ayrım gözetmeksizin ve → 2) kazanılmış haklara halel getirmeksizin → 3) uygulanması gereken bu hüküm, → 4) hiçbir surette → 5) dar anlamda sınırlandırılamaz."
+    },
+    {
+      "id": "q_tr_c2_18_m3",
+      "skillDomain": "grammar",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Quyidagi murakkab inkor va cheklov gaplaridan qaysi birida **kelishik boshqaruvi, inkor qutbiyligi va `-maksızın` yasalishi** 100% benuqson?",
+      "textRu": "В каком из сложных предложений с отрицанием и ограничением на 100% безупречны падежное управление, отрицательная полярность и форма `-maksızın`?",
+      "options": [
+        "Ne var ki bunca ayrıntılı itiraz bile komisyonun salt şeklî incelemeyle yetinmesini önleyemedi; kurul, temel güvencelere halel getirmeksizin karar alacağını belirtse de başvuruyu yasal süreyi aşmamak kaydıyla kapsam dışı bıraktı.",
+        "Ne var ki bunca ayrıntılı itiraz bile komisyonun hiçbir surette şeklî incelemeden ibaret olduğunu kanıtladı; kurul, yazılı bildirimmeksizin karar verdi.",
+        "Değil asgari şartları taşımak, üst düzey yeterlik bile aranan bu ilanda adayların kıdemini bakılmaksızın tüm itirazlar hiçbir koşulda geçersizdir.",
+        "İlkeleri ödün vermeksizin yürütülen süreçte, hukuki haklara mahfuz tutulduğu için zerre kadar tereddüt vardır."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variantda barcha qoidalar mukammal: `ne var ki ... bile + önleyemedi`, `salt şeklî incelemeyle yetinmek`, `-e halel getirmeksizin`, `-i aşmamak kaydıyla` va `kapsam dışı bırakmak`.",
+      "explanationRu": "В 1-м варианте все правила соблюдены идеально: `ne var ki ... bile + отрицание`, `salt`, `-e halel getirmeksizin`, `-i aşmamak kaydıyla` и `kapsam dışı bırakmak`.",
+      "explanations": [
+        "To‘g‘ri! Barcha grammatik boshqaruv, inkor qutbiyligi va huquqiy iboralar benuqson.",
+        "`hiçbir surette ... kanıtladı` (tasdiq fe’li bilan ❌) va otga qo‘shilgan `*bildirimmeksizin` (❌) xato.",
+        "`değil [kichik], [katta] bile` teskari, `kıdemini bakılmaksızın` (`kıdemine` bo‘lishi kerak) va `hiçbir koşulda geçersizdir` (❌) xato.",
+        "`ilkeleri ödün` (`ilkelerden`), `haklara mahfuz` (`haklar mahfuz`) va `zerre kadar tereddüt vardır` (tasdiq fe’li ❌, `yoktur` shart!)."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_c2_18_reinf",
+    "skillDomain": "grammar",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «O‘ttiz kundan oshmaslik sharti bilan qo‘llanadigan, ammo intellektual mulk huquqlarini istisnosiz qamrovdan tashqarida qoldirib, taraflarning qonuniy da’vo huquqini daxlsiz saqlab qoluvchi modda» qaysi turkcha jumlada eng aniq ifodalangan?",
+    "textRu": "Закрепление: какое турецкое предложение точнее всего передаёт статью, применяемую не более тридцати дней, выводящую интеллектуальную собственность из охвата без исключения и резервирующую законное право иска?",
+    "options": [
+      "Otuz günü aşmamak kaydıyla uygulanacak olup fikrî mülkiyet haklarını istisnasız kapsam dışı bırakan ve tarafların kanundan doğan dava hakkını mahfuz tutan madde",
+      "Otuz günden aşmamak üzere uygulanıp fikrî mülkiyet haklarına münhasır kalan ve tarafların dava hakkını hükümsüz kılan madde",
+      "Otuz günü geçmemekle birlikte tüm hakları yok sayan, hiçbir surette istisnalara geçit veren ve ihtirazi kaydı yasaklayan madde",
+      "Salt otuz günle sınırlı kalmayan, kazanılmış haklara halel getiren ve tarafları kayıtsız şartsız sorumluluktan ayrı tutan madde"
+    ],
+    "correctIndex": 0,
+    "explanation": "1-variant barcha huquqiy-grammatik elementlarni benuqson birlashtiradi: `otuz günü aşmamak kaydıyla`, `istisnasız kapsam dışı bırakan`, `dava hakkını mahfuz tutan`.",
+    "explanationRu": "1-й вариант безупречно соединяет все элементы: `otuz günü aşmamak kaydıyla`, `istisnasız kapsam dışı bırakan` и `dava hakkını mahfuz tutan`.",
+    "explanations": [
+      "To‘g‘ri! Barcha cheklov, istisno va huquqni saqlash tuzilmalari 100% aniq.",
+      "`otuz günden aşmamak` kelishik xatosi (`otuz günü`), `münhasır kalan` va `hükümsüz kılan` esa ma’noga zid.",
+      "`yok sayan`, `hiçbir surette ... veren` (tasdiq fe’li ❌) va `ihtirazi kaydı yasaklayan` teskari ma’noda.",
+      "`halel getiren` (putur yetkazuvchi) va `sınırlı kalmayan` berilgan ta’rifga butunlay zid."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "salt",
+      "turkishMeaningUz": "sof, faqatgina, yolg‘iz (yuqori uslub cheklovchi ravish-sifati)",
+      "turkishMeaningRu": "исключительно, сугубо, чисто",
+      "uzbekLookalike": "salt (yuksiz, chavandoz, yolg‘iz otliq)",
+      "uzbekMeaning": "o‘zbekchada «yuksiz/bo‘sh» (shuningdek inglizcha «tuz»); turkcha rasmiy matnda «faqatgina» ma’nosini beradi",
+      "exampleTr": "Hukuki değerlendirme, salt biçimsel ölçütlerle sınırlı kalmamalı, somut olayın bütünlüğünü kavramalıdır."
+    },
+    {
+      "turkish": "ihtirazi kayıt",
+      "turkishMeaningUz": "huquqiy e’tiroz va da’vo huquqini saqlab qolgan holda qo‘yiladigan alohida shart-cheklov",
+      "turkishMeaningRu": "правовая оговорка с сохранением права оспорить сделку или платёж",
+      "uzbekLookalike": "qayd / ro‘yxatga yozish (`kayıt`)",
+      "uzbekMeaning": "oddiy yozuv yoki registratsiya; huquqiy turkchada `kayıt` «shart, cheklov, istisno» (`aşmamak kaydıyla`, `kayıtsız şartsız`) demakdir",
+      "exampleTr": "Ödemeyi ihtirazi kayıtla gerçekleştiren şirket, fazla tahsil edilen tutarın iadesi için dava açma hakkını korudu."
+    },
+    {
+      "turkish": "mahfuz",
+      "turkishMeaningUz": "cheklovdan mustasno qilib daxlsiz saqlangan, band qilingan huquq (`mahfuz tutmak`)",
+      "turkishMeaningRu": "сохранённый неприкосновенным, зарезервированный в праве",
+      "uzbekLookalike": "hofiz / mahfuz (yoddan saqlangan)",
+      "uzbekMeaning": "xotirada saqlangan yoki qori; huquqiy turkchada rasmiy «daxlsiz saqlangan huquq» (`her hakkı mahfuzdur`)",
+      "exampleTr": "Tarafların kanundan doğan tüm tazminat ve rücu hakları işbu sözleşme uyarınca mahfuz tutulmuştur."
+    }
+  ],
+  "coversAuditGaps": [
+    "C2 complex negation, escalation, and concession syntax (değil ... bile, ne var ki ... bile, değil mi ki, hiçbir surette/koşulda polarity, olsa olsa, ne mümkün)",
+    "Formal -maksızın/-meksizin adverbial system (halel getirmeksizin, ayrım gözetmeksizin, ödün vermeksizin, bakılmaksızın), exhaustive legal restrictions (tahdidî, salt, münhasır kalmak, aşmamak kaydıyla), and carve-out reservations (kapsam dışı kalmak, ihtirazi kayıtla, mahfuz tutmak)"
+  ],
+  "culturalNoteUz": "Turkiya huquq va Konstitutsiya sudi (Anayasa Mahkemesi) qarorlarida til aniqligi asrlar davomida shakllangan klassik arabcha-usmonli atamalar (`halel getirmeksizin`, `tahdidî`, `münhasır kalmak`, `ihtirazi kayıt`, `mahfuz tutmak`, `tereddüde mahal bırakmamak`) bilan sof öztürkçe rasmiy shakllarning (`olmaksızın`, `ödün vermeksizin`, `yadsınamayacak`, `kapsam dışı kalmak`, `saklı tutmak`, `salt`) nozik uyg‘unligiga tayanadi. C2 darajasidagi o‘rganuvchi ushbu ikki qatlamni erkin o‘qib, zarur paytda aniq uslubiy muqobilini tanlay olishi shart.",
+  "culturalNoteRu": "В решениях Конституционного суда и договорной практике Турции точность речи строится на сочетании классических правовых формул (`halel getirmeksizin`, `tahdidî`, `münhasır kalmak`, `ihtirazi kayıt`, `mahfuz tutmak`) и исконно турецких нормативных эквивалентов (`ödün vermeksizin`, `yadsınamayacak`, `kapsam dışı kalmak`, `saklı tutmak`, `salt`). На уровне C2 необходимо свободно владеть обоими стилистическими пластами.",
+  "reviewStatus": "published"
+}
