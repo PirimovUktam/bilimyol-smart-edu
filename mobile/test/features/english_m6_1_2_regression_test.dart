@@ -86,7 +86,12 @@ void main() {
         await lessonNotifier.startLesson('lesson_eng_grammar_01');
         await lessonNotifier.nextStep();
         await lessonNotifier.nextStep();
-        lessonNotifier.selectOption(0);
+        final grammarQ = container
+            .read(lessonSessionNotifierProvider)
+            .lesson!
+            .steps[2]
+            .interactiveQuestion!;
+        lessonNotifier.selectOption(grammarQ.correctIndex);
         await lessonNotifier.submitInteractiveQuiz();
 
         expect(

@@ -424,7 +424,9 @@ class InMemoryLearnerRepository extends ILearnerRepository {
     required int selectedIndex,
   }) async {
     await _ensureHydrated();
-    final bank = courseId == physicsCourseId
+    final bank = courseId == computerLiteracyCourseId
+        ? computerLiteracyPlacementQuestions
+        : courseId == physicsCourseId
         ? physicsPlacementQuestions
         : courseId == turkishCourseId
         ? turkishPlacementQuestions
@@ -729,6 +731,7 @@ class InMemoryLearnerRepository extends ILearnerRepository {
     Question? question;
     for (final candidate in [
       ...placementQuestionsData.values.expand((items) => items),
+      ...computerLiteracyPlacementQuestions,
       ...physicsPlacementQuestions,
       ...turkishPlacementQuestions,
     ]) {

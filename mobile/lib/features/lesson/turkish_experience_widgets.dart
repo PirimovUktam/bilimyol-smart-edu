@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:just_audio/just_audio.dart';
 
 import '../../core/media/turkish_media_source.dart';
+import '../../core/speech/turkish_speech_engine.dart';
 import '../../core/theme/app_semantic_colors.dart';
 import '../../core/widgets/app_card.dart';
 import '../../domain/assessment/tys_scoring.dart';
@@ -552,15 +553,62 @@ class _TurkishGrammarVisualizerWidgetState
   }
 }
 
+class TurkishKeywordOverlap {
+  final int score;
+  final List<String> matchedWords;
+  final List<String> missingWords;
+
+  const TurkishKeywordOverlap({
+    required this.score,
+    required this.matchedWords,
+    required this.missingWords,
+  });
+}
+
+TurkishKeywordOverlap? computeTurkishKeywordOverlap(
+  String spoken,
+  List<String> targets,
+) {
+  final norm = normalizeTurkishTextAnswer(spoken);
+  if (norm.isEmpty) return null;
+  final spokenTokens = norm.split(' ').where((t) => t.isNotEmpty).toSet();
+  var best = const TurkishKeywordOverlap(
+    score: 0,
+    matchedWords: [],
+    missingWords: [],
+  );
+  for (final target in targets) {
+    final targetTokens = normalizeTurkishTextAnswer(
+      target,
+    ).split(' ').where((t) => t.isNotEmpty).toList();
+    if (targetTokens.isEmpty) continue;
+    final matched = targetTokens.where(spokenTokens.contains).toList();
+    final missing = targetTokens
+        .where((tok) => !spokenTokens.contains(tok))
+        .toList();
+    final pct = ((matched.length / targetTokens.length) * 100).round();
+    if (pct >= best.score) {
+      best = TurkishKeywordOverlap(
+        score: pct,
+        matchedWords: matched,
+        missingWords: missing,
+      );
+    }
+  }
+  return best;
+}
+
 class TurkishSpeakingStudioWidget extends StatefulWidget {
   const TurkishSpeakingStudioWidget({
     super.key,
     required this.activity,
     required this.isRu,
+    this.speechEngine,
   });
 
   final TurkishSpeakingActivity activity;
   final bool isRu;
+  final TurkishSpeechEngine? speechEngine;
 
   @override
   State<TurkishSpeakingStudioWidget> createState() =>
@@ -570,16 +618,146 @@ class TurkishSpeakingStudioWidget extends StatefulWidget {
 class _TurkishSpeakingStudioWidgetState
     extends State<TurkishSpeakingStudioWidget> {
   AudioPlayer? _player;
+  late final TurkishSpeechEngine _speechEngine;
+  late final bool _ownsSpeechEngine;
   final TextEditingController _controller = TextEditingController();
+  TurkishSpeechAvailability _speechAvailability =
+      TurkishSpeechAvailability.unsupported;
+  bool _isListening = false;
+  bool _cloudConsentGranted = false;
+  bool _fromSpeech = false;
   bool _showModels = false;
   bool _playing = false;
   String? _audioNotice;
+  String? _speechError;
+
+  @override
+  void initState() {
+    super.initState();
+    _ownsSpeechEngine = widget.speechEngine == null;
+    _speechEngine = widget.speechEngine ?? SpeechToTextTurkishEngine();
+    unawaited(_probeSpeechSupport());
+  }
+
+  @override
+  void didUpdateWidget(covariant TurkishSpeakingStudioWidget oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.activity != widget.activity) {
+      unawaited(_speechEngine.stopListening());
+      _controller.clear();
+      _isListening = false;
+      _fromSpeech = false;
+      _showModels = false;
+      _speechError = null;
+    }
+  }
 
   @override
   void dispose() {
     unawaited(_player?.dispose());
+    if (_ownsSpeechEngine) {
+      unawaited(_speechEngine.dispose());
+    } else {
+      unawaited(_speechEngine.stopListening());
+    }
     _controller.dispose();
     super.dispose();
+  }
+
+  Future<void> _probeSpeechSupport() async {
+    final avail = await _speechEngine.checkAvailability();
+    if (!mounted) return;
+    setState(() => _speechAvailability = avail);
+  }
+
+  Future<bool> _requestCloudSpeechConsent() async {
+    final isRu = widget.isRu;
+    final agreed = await showDialog<bool>(
+      context: context,
+      builder: (dialogCtx) => AlertDialog(
+        key: const Key('turkish_stt_cloud_consent_dialog'),
+        title: Text(
+          isRu
+              ? 'Облачное распознавание речи'
+              : 'Bulutli nutqni aniqlash roziligi',
+        ),
+        content: Text(
+          isRu
+              ? 'Локальное распознавание (on-device) tr-TR на этом устройстве недоступно. Системный сервис речи (Google / Apple) может обработать голосовой поток в облаке. BilimYo‘l не записывает, не загружает и не хранит ваши аудиозаписи. Разрешить только для этого сеанса?'
+              : 'Ushbu qurilmada tr-TR uchun qurilma içi (on-device) aniqlash mavjud emas. Tizim nutq xizmati (Google / Apple) ovoz oqimini bulutda qayta işlaşi mumkin. BilimYöl audio yozuvlaringizni yuklamaydi va saqlamaydi. Faqat şu seans uçun ruxsat berasizmi?',
+        ),
+        actions: [
+          TextButton(
+            key: const Key('turkish_stt_consent_decline'),
+            onPressed: () => Navigator.of(dialogCtx).pop(false),
+            child: Text(
+              isRu
+                  ? 'Нет, потренируюсь текстом'
+                  : 'Yöq, matn bilan maşq qilaman',
+            ),
+          ),
+          FilledButton(
+            key: const Key('turkish_stt_consent_accept'),
+            onPressed: () => Navigator.of(dialogCtx).pop(true),
+            child: Text(
+              isRu
+                  ? 'Согласен (только этот сеанс)'
+                  : 'Roziman (faqat şu seans)',
+            ),
+          ),
+        ],
+      ),
+    );
+    return agreed == true;
+  }
+
+  Future<void> _toggleSpeechCapture() async {
+    if (_isListening) {
+      await _speechEngine.stopListening();
+      if (mounted) setState(() => _isListening = false);
+      return;
+    }
+    if (!_speechAvailability.isSupported) return;
+
+    var useOnDevice = _speechAvailability.supportsOnDevice;
+    if (!useOnDevice && !_cloudConsentGranted) {
+      final consented = await _requestCloudSpeechConsent();
+      if (!mounted || !consented) return;
+      _cloudConsentGranted = true;
+    }
+
+    setState(() {
+      _speechError = null;
+      _isListening = true;
+    });
+
+    final started = await _speechEngine.startListening(
+      onDevice: useOnDevice,
+      onResult: (recognized, _) {
+        if (!mounted) return;
+        setState(() {
+          _fromSpeech = true;
+          _controller.text = recognized;
+        });
+      },
+      onError: (_) {
+        if (!mounted) return;
+        setState(() {
+          _isListening = false;
+          _speechError = widget.isRu
+              ? 'Микрофон недоступен. Повторите вслух и введите ответ ниже.'
+              : 'Mikrofon ulanmadi. Ovoz çiqarib takrorlang va javobni pastda yozib tekşiring.';
+        });
+      },
+      onDone: () {
+        if (!mounted) return;
+        setState(() => _isListening = false);
+      },
+    );
+
+    if (mounted && !started && _isListening) {
+      setState(() => _isListening = false);
+    }
   }
 
   Future<void> _play({required bool slow}) async {
@@ -616,32 +794,14 @@ class _TurkishSpeakingStudioWidgetState
     }
   }
 
-  int? _intelligibilityScore(String text) {
-    final norm = normalizeTurkishTextAnswer(text);
-    if (norm.isEmpty) return null;
-    final spoken = norm.split(' ').where((t) => t.isNotEmpty).toSet();
-    final targets = [
-      widget.activity.targetPhrase,
-      ...widget.activity.modelReplies,
-    ];
-    var best = 0;
-    for (final target in targets) {
-      final tokens = normalizeTurkishTextAnswer(
-        target,
-      ).split(' ').where((t) => t.isNotEmpty).toList();
-      if (tokens.isEmpty) continue;
-      final hits = tokens.where(spoken.contains).length;
-      final pct = ((hits / tokens.length) * 100).round();
-      if (pct > best) best = pct;
-    }
-    return best;
-  }
-
   @override
   Widget build(BuildContext context) {
     final c = AppSemanticColors.of(context);
     final a = widget.activity;
-    final score = _intelligibilityScore(_controller.text);
+    final overlap = computeTurkishKeywordOverlap(_controller.text, [
+      a.targetPhrase,
+      ...a.modelReplies,
+    ]);
 
     return AppCard(
       padding: const EdgeInsets.all(16),
@@ -654,34 +814,72 @@ class _TurkishSpeakingStudioWidgetState
         children: [
           TurkishDomainPill(domain: 'speaking', isRu: widget.isRu),
           const SizedBox(height: 8),
-          Container(
-            key: const Key('flutter_speaking_no_stt_notice'),
-            padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
-            decoration: BoxDecoration(
-              color: c.subtle,
-              borderRadius: BorderRadius.circular(10),
-              border: Border.all(color: c.hairline),
-            ),
-            child: Row(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Icon(Icons.mic_off_rounded, size: 16, color: c.slatefine),
-                const SizedBox(width: 8),
-                Expanded(
-                  child: Text(
-                    widget.isRu
-                        ? 'В мобильном приложении нет автоматического распознавания речи и оценки произношения: повторите вслух, затем запишите ответ для проверки.'
-                        : 'Mobil ilovada avtomatik nutqni aniqlash va talaffuz bahosi yo‘q: ovoz chiqarib takrorlang, so‘ng javobni yozib tekshiring.',
-                    style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                      color: c.slatefine,
-                      fontWeight: FontWeight.w600,
-                      height: 1.35,
+          if (!_speechAvailability.isSupported)
+            Container(
+              key: const Key('flutter_speaking_no_stt_notice'),
+              padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
+              decoration: BoxDecoration(
+                color: c.subtle,
+                borderRadius: BorderRadius.circular(10),
+                border: Border.all(color: c.hairline),
+              ),
+              child: Row(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Icon(Icons.mic_off_rounded, size: 16, color: c.slatefine),
+                  const SizedBox(width: 8),
+                  Expanded(
+                    child: Text(
+                      widget.isRu
+                          ? 'На этом устройстве распознавание речи недоступно: повторите вслух и запишите ответ ниже (проверка совпадения ключевых слов, не оценка произношения).'
+                          : 'Bu qurilmada nutqni aniqlash mavjud emas: ovoz çiqarib takrorlang va javobni yozib tekşiring (kalit sözlar mosligi, talaffuz bahosi emas).',
+                      style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                        color: c.slatefine,
+                        fontWeight: FontWeight.w600,
+                        height: 1.35,
+                      ),
                     ),
                   ),
-                ),
-              ],
+                ],
+              ),
+            )
+          else
+            Container(
+              key: const Key('flutter_speaking_privacy_badge'),
+              padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
+              decoration: BoxDecoration(
+                color: c.subtle,
+                borderRadius: BorderRadius.circular(10),
+                border: Border.all(color: c.hairline),
+              ),
+              child: Row(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Icon(
+                    Icons.privacy_tip_outlined,
+                    size: 16,
+                    color: c.brand,
+                  ),
+                  const SizedBox(width: 8),
+                  Expanded(
+                    child: Text(
+                      _speechAvailability.supportsOnDevice
+                          ? (widget.isRu
+                                ? 'Распознавание на устройстве (on-device) · аудио не загружается и не сохраняется · проверка совпадения ключевых слов (не оценка произношения).'
+                                : 'Qurilma içi (on-device) aniqlash · audio yuklanmaydi va saqlanmaydi · kalit sözlar mosligi maşqi (akustik talaffuz bahosi emas).')
+                          : (widget.isRu
+                                ? 'Облачное STT только с вашего согласия · BilimYo‘l не сохраняет аудио · проверка ключевых слов (не оценка произношения).'
+                                : 'Bulutli STT faqat roziligingiz bilan · BilimYöl audio saqlamaydi · kalit sözlar mosligi (akustik talaffuz bahosi emas).'),
+                      style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                        color: c.slatefine,
+                        fontWeight: FontWeight.w600,
+                        height: 1.35,
+                      ),
+                    ),
+                  ),
+                ],
+              ),
             ),
-          ),
           const SizedBox(height: 8),
           Text(
             widget.isRu ? (a.scenarioRu ?? a.scenario) : a.scenario,
@@ -780,29 +978,72 @@ class _TurkishSpeakingStudioWidgetState
                     color: c.slatefine,
                   ),
                 ),
+                if (_speechAvailability.isSupported) ...[
+                  const SizedBox(height: 10),
+                  FilledButton.icon(
+                    key: const Key('turkish_stt_mic_button'),
+                    onPressed: _toggleSpeechCapture,
+                    icon: Icon(
+                      _isListening ? Icons.stop_rounded : Icons.mic_rounded,
+                      size: 18,
+                    ),
+                    label: Text(
+                      _isListening
+                          ? (widget.isRu
+                                ? 'Остановить запись'
+                                : 'Tinglaşni töxtatiş')
+                          : (widget.isRu
+                                ? 'Говорить по-турецки (tr-TR)'
+                                : 'Turkça gapiriş (tr-TR)'),
+                    ),
+                  ),
+                ],
+                if (_speechError != null) ...[
+                  const SizedBox(height: 8),
+                  Text(
+                    _speechError!,
+                    style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                      color: c.warning,
+                      fontWeight: FontWeight.w600,
+                    ),
+                  ),
+                ],
                 const SizedBox(height: 10),
                 TextField(
                   controller: _controller,
-                  onChanged: (_) => setState(() {}),
+                  onChanged: (_) => setState(() => _fromSpeech = false),
                   decoration: InputDecoration(
                     hintText: widget.isRu
-                        ? 'Произнесите вслух и запишите ответ по-турецки…'
-                        : 'Ovoz çiqarib ayting va turkça javobingizni yozing…',
+                        ? 'Произнесите вслух или запишите ответ по-турецки…'
+                        : 'Ovoz çiqarib ayting yoki turkça javobingizni yozing…',
                     border: const OutlineInputBorder(),
                     isDense: true,
                   ),
                 ),
-                if (score != null) ...[
+                if (overlap != null) ...[
                   const SizedBox(height: 8),
                   Text(
-                    widget.isRu
-                        ? 'Совпадение ключевых слов в тексте: $score% — это не оценка произношения'
-                        : 'Yozilgan javobdagi kalit so‘zlar mosligi: $score% — bu talaffuz bahosi emas',
+                    _fromSpeech
+                        ? (widget.isRu
+                              ? 'Совпадение ключевых слов в распознанном тексте: ${overlap.score}% — это не акустическая оценка произношения'
+                              : 'Tanilgan matndagi kalit sözlar mosligi: ${overlap.score}% — bu akustik talaffuz bahosi emas')
+                        : (widget.isRu
+                              ? 'Совпадение ключевых слов в тексте: ${overlap.score}% — это не акустическая оценка произношения'
+                              : 'Yozilgan javobdagi kalit sözlar mosligi: ${overlap.score}% — bu akustik talaffuz bahosi emas'),
                     style: Theme.of(context).textTheme.bodySmall?.copyWith(
                       color: c.successText,
                       fontWeight: FontWeight.w700,
                     ),
                   ),
+                  if (overlap.missingWords.isNotEmpty) ...[
+                    const SizedBox(height: 4),
+                    Text(
+                      '${widget.isRu ? 'Попробуйте также включить' : 'Yana qöşib ayting'}: ${overlap.missingWords.take(4).join(', ')}',
+                      style: Theme.of(context).textTheme.labelSmall?.copyWith(
+                        color: c.slatefine,
+                      ),
+                    ),
+                  ],
                 ],
                 const SizedBox(height: 6),
                 Align(
@@ -1251,20 +1492,18 @@ class _TurkishVocabBankWidgetState extends State<TurkishVocabBankWidget> {
   Widget build(BuildContext context) {
     final c = AppSemanticColors.of(context);
     final isRu = widget.isRu;
-    final norm = _query.trim().toLowerCase();
+    final norm = normalizeTurkishTextAnswer(_query);
     final filtered = norm.isEmpty
         ? widget.bank.items
         : widget.bank.items
-              .where(
-                (item) => [
-                  item.lemma,
-                  item.pos,
-                  item.uz,
-                  item.ru,
-                  item.topic,
-                  item.exampleTr,
-                ].join(' ').toLowerCase().contains(norm),
-              )
+              .where((item) {
+                final trFields = normalizeTurkishTextAnswer(
+                  [item.lemma, item.pos, item.topic, item.exampleTr].join(' '),
+                );
+                if (trFields.contains(norm)) return true;
+                final otherFields = [item.uz, item.ru].join(' ').toLowerCase();
+                return otherFields.contains(norm);
+              })
               .toList(growable: false);
 
     final grouped = <String, List<TurkishVocabBankItem>>{};

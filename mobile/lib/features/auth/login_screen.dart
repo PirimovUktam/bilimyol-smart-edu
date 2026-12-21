@@ -43,7 +43,22 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
   }
 
   @override
+  void initState() {
+    super.initState();
+    _syncSuspendedNotice();
+    suspendedAccountNotice.addListener(_syncSuspendedNotice);
+  }
+
+  void _syncSuspendedNotice() {
+    final notice = suspendedAccountNotice.value;
+    if (notice != null && notice.trim().isNotEmpty && mounted) {
+      setState(() => _errorMsg = notice);
+    }
+  }
+
+  @override
   void dispose() {
+    suspendedAccountNotice.removeListener(_syncSuspendedNotice);
     _emailController.dispose();
     _passwordController.dispose();
     super.dispose();
@@ -66,6 +81,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
     }
 
     final container = ProviderScope.containerOf(context, listen: false);
+    suspendedAccountNotice.value = null;
     setState(() {
       _isLoading = true;
       _errorMsg = null;
@@ -78,6 +94,28 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
       container.invalidate(placementStateNotifierProvider);
       container.invalidate(lessonSessionNotifierProvider);
       await container.read(learnerStateNotifierProvider.notifier).loadProfile();
+
+      final profileState = container.read(learnerStateNotifierProvider);
+      final profileError = profileState.hasError ? profileState.error : null;
+      if (profileError is AccountSuspendedException) {
+        if (mounted) {
+          setState(() {
+            _isLoading = false;
+            _errorMsg = authErrorMessage(profileError, strings: s);
+          });
+        }
+        return;
+      }
+      if (suspendedAccountNotice.value != null &&
+          client.auth.currentUser == null) {
+        if (mounted) {
+          setState(() {
+            _isLoading = false;
+            _errorMsg = suspendedAccountNotice.value;
+          });
+        }
+        return;
+      }
 
       if (mounted) {
         setState(() => _isLoading = false);

@@ -349,6 +349,7 @@ Lesson _parseLesson(Map<String, dynamic> raw) {
     summaryRu: _optString(raw['summaryRu']),
     officialCefrDisclaimerUz: _optString(raw['officialCefrDisclaimerUz']),
     officialCefrDisclaimerRu: _optString(raw['officialCefrDisclaimerRu']),
+    translationSource: _optString(raw['translationSource']),
     turkishEditorial: TurkishEditorialStatus.tryParse(
       turkishContent?['editorial'],
     ),

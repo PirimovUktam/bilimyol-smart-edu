@@ -1075,6 +1075,52 @@ class AppStrings {
     'Yölçi AI bilan boğlanişda xatolik yuz berdi. Qayta urinib köring.',
     'Не удалось связаться с Yölçi AI. Попробуйте ещё раз.',
   );
+
+  // --- Staff/Teacher Panel, Ziyo Parvozi & Group Assignments ---
+  String get adminPanelAction => _t('Boşqaruv paneli', 'Панель управления');
+  String get adminPanelDesc => _t(
+    'Öqituvçi va ma’muriyat veb-kabinetini brauzerda oçiş.',
+    'Открыть веб-кабинет преподавателя и администратора.',
+  );
+  String get ziyoParvoziTitle => _t('Ziyo parvozi', 'Полёт знаний');
+  String get ziyoParvoziDesc => _t(
+    'Tezkor bilimlar öyini bilan mavzularni mustahkamlang.',
+    'Закрепляйте знания в динамичной образовательной игре.',
+  );
+  String get ziyoParvoziPlayAction => _t('Öynash', 'Играть');
+  String get externalLinkFailed => _t(
+    'Havolani oçib bölmadi. Qayta urinib köring.',
+    'Не удалось открыть ссылку. Попробуйте снова.',
+  );
+  String get groupAssignmentsPill => _t('Guruh va sinf', 'Группа и класс');
+  String get groupAssignmentsTitle =>
+      _t('Guruh topşiriqlari', 'Задания группы');
+  String get groupAssignmentsSubtitle => _t(
+    'Öqituvçingiz tomonidan biriktirilgan faol vazifalar va muddatlar.',
+    'Активные задания и сроки, назначенные вашим преподавателем.',
+  );
+  String get groupAssignmentsLoadError => _t(
+    'Guruh topşiriqlarini yuklab bölmadi. Qayta urinib köring.',
+    'Не удалось загрузить задания группы. Попробуйте снова.',
+  );
+  String get groupAssignmentsDemoEmptyTitle => _t(
+    'Namuna rejimida guruh topşiriqlari yöq',
+    'В демо-режиме заданий группы нет',
+  );
+  String get groupAssignmentsDemoEmptyBody => _t(
+    'Maktab yoki öquv markazi guruhiga qöşiliş uçun hisobingiz bilan tizimga kiring.',
+    'Войдите в свой аккаунт, чтобы видеть задания от школы или учебного центра.',
+  );
+  String get groupAssignmentsEmptyTitle =>
+      _t('Hozirça faol topşiriqlar yöq', 'Пока нет активных заданий');
+  String get groupAssignmentsEmptyBody => _t(
+    'Öqituvçingiz yangi topşiriq biriktirganda u şu yerda körinadi.',
+    'Когда преподаватель назначит новое задание, оно появится здесь.',
+  );
+  String groupAssignmentDueLabel(String formattedDate) =>
+      _t('Muddat: $formattedDate', 'Срок: $formattedDate');
+  String get groupAssignmentOpenAction =>
+      _t('Topşiriqni boşlaş', 'Открыть задание');
 }
 
 class _AppStringsDelegate extends LocalizationsDelegate<AppStrings> {

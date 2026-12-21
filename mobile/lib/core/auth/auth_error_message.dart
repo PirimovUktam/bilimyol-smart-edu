@@ -1,7 +1,31 @@
+import 'package:flutter/foundation.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import '../l10n/app_strings.dart';
 
+/// Raised when the authenticated user's profile has `account_status != 'active'`.
+class AccountSuspendedException implements Exception {
+  final String? reason;
+  const AccountSuspendedException({this.reason});
+
+  @override
+  String toString() => reason?.trim().isNotEmpty == true
+      ? 'AccountSuspendedException: $reason'
+      : 'AccountSuspendedException';
+}
+
+/// Carries a localized suspended-account notice across sign-out to LoginScreen.
+final ValueNotifier<String?> suspendedAccountNotice = ValueNotifier<String?>(
+  null,
+);
+
+String suspendedAccountMessage({bool isRu = false}) => isRu
+    ? 'Ваш аккаунт временно приостановлен. Обратитесь к администрации.'
+    : 'Hisobingiz vaqtinça töxtatilgan. Ma’muriyat bilan boğlaning.';
+
 String authErrorMessage(Object error, {AppStrings strings = AppStrings.uz}) {
+  if (error is AccountSuspendedException) {
+    return suspendedAccountMessage(isRu: strings.isRu);
+  }
   final code = error is AuthException ? error.code : null;
   final ru = strings.isRu;
   return switch (code) {

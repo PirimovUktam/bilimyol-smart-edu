@@ -361,6 +361,35 @@ class _ProfileScreenState extends ConsumerState<ProfileScreen> {
             label: s.studyPlanTitle,
             onTap: () => _open('/onboarding'),
           ),
+        _ProfileAction(
+          key: const Key('open_group_assignments_action'),
+          icon: Icons.assignment_outlined,
+          label: s.groupAssignmentsTitle,
+          onTap: () => _open('/assignments'),
+        ),
+        _ProfileAction(
+          key: const Key('open_ziyo_parvozi_action'),
+          icon: Icons.rocket_launch_rounded,
+          label: s.ziyoParvoziTitle,
+          onTap: () async {
+            final ok = await ref
+                .read(externalLinksServiceProvider)
+                .openZiyoParvozi();
+            if (!ok && mounted) _showMessage(s.externalLinkFailed);
+          },
+        ),
+        if (profile.isStaffOrTeacher)
+          _ProfileAction(
+            key: const Key('open_admin_panel_action'),
+            icon: Icons.admin_panel_settings_rounded,
+            label: s.adminPanelAction,
+            onTap: () async {
+              final ok = await ref
+                  .read(externalLinksServiceProvider)
+                  .openAdminPanel();
+              if (!ok && mounted) _showMessage(s.externalLinkFailed);
+            },
+          ),
       ],
     );
   }
@@ -595,7 +624,12 @@ class _ProfileValue extends StatelessWidget {
 }
 
 class _ProfileAction extends StatelessWidget {
-  const _ProfileAction({required this.icon, required this.label, this.onTap});
+  const _ProfileAction({
+    super.key,
+    required this.icon,
+    required this.label,
+    this.onTap,
+  });
 
   final IconData icon;
   final String label;

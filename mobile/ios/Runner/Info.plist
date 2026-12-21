@@ -12,6 +12,10 @@
 	<false/>
 	<key>FirebaseMessagingAutoInitEnabled</key>
 	<false/>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Turk tili gapiriş maşqlarida ovozingizni matnga aylantiriş uçun mikrofon ruxsati kerak. BilimYöl audio yozuvlarni yuklamaydi va saqlamaydi.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Turkça gapiriş maşqlarida kalit sözlar mosligini tekşiriş uçun qurilma içi nutqni aniqlash işlatiladi.</string>
 	<key>UIBackgroundModes</key>
 	<array>
 		<string>remote-notification</string>
