@@ -36332,6 +36332,1494 @@
     }
   },
   {
+    "lessonId": "lesson_tr_c2_29",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_29_1",
+      "front": "Kuantum dolanıklık",
+      "backUz": "Kvant chalkashligi (zarralar holatining masofadan qat’i nazar o‘zaro bog‘liqligi)",
+      "backRu": "Квантовая запутанность",
+      "ipa": "[ku-AN-tum do-la-nık-lık]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Kuantum dolanıklık, birbirinden çok uzak mesafelerdeki parçacıkların ölçüm sonuçları arasında anlık korelasyon kurulmasını açıklar.",
+      "exampleUz": "Kvant chalkashligi bir-biridan juda uzoq masofadagi zarralarning o‘lchov natijalari o‘rtasida oniy korrelyatsiya yuzaga kelishini tushuntiradi.",
+      "exampleRu": "Квантовая запутанность объясняет мгновенную корреляцию результатов измерений частиц, разделённых огромными расстояниями.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_29_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_modern_office.png",
+      "alt": "Istanbuldagi fanlararo ilg‘or tadqiqotlar va kelajakshunoslik markazida to‘rt nafar mutaxassis kvant texnologiyalari, sun’iy intellekt va sayyoraviy barqarorlik ssenariylarini muhokama qilmoqda.",
+      "altRu": "Четверо экспертов в междисциплинарном центре перспективных исследований и форсайта в Стамбуле обсуждают сценарии квантовых технологий, ИИ и планетарной устойчивости.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_29",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_29_2",
+      "front": "Olay ufku",
+      "backUz": "Hodisalar ufqi (qora tuynuk atrofida hatto yorug‘lik ham qochib chiqa olmaydigan chegara)",
+      "backRu": "Горизонт событий",
+      "ipa": "[o-LAY uf-ku]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Kütle çekim dalgası verileri, iki kara deliğin birleşmesi sırasında olay ufku çevresinde oluşan uzay-zaman bükülmelerini doğruladı.",
+      "exampleUz": "Gravitatsion to‘lqin ma’lumotlari ikki qora tuynuk qo‘shilishi chog‘ida hodisalar ufqi atrofida yuzaga keladigan fazo-vaqt egrilanishlarini tasdiqladi.",
+      "exampleRu": "Данные о гравитационных волнах подтвердили искривления пространства-времени вокруг горизонта событий при слиянии двух чёрных дыр.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_29_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_modern_office.png",
+      "alt": "Istanbuldagi fanlararo ilg‘or tadqiqotlar va kelajakshunoslik markazida to‘rt nafar mutaxassis kvant texnologiyalari, sun’iy intellekt va sayyoraviy barqarorlik ssenariylarini muhokama qilmoqda.",
+      "altRu": "Четверо экспертов в междисциплинарном центре перспективных исследований и форсайта в Стамбуле обсуждают сценарии квантовых технологий, ИИ и планетарной устойчивости.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_29",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_29_3",
+      "front": "Açıklanabilir yapay zekâ",
+      "backUz": "Tushuntiriladigan sun’iy intellekt (qaror sababini inson tushunadigan shaklda izohlay oladigan SI)",
+      "backRu": "Объяснимый искусственный интеллект (XAI)",
+      "ipa": "[a-çık-la-na-bi-LİR ya-pay ze-kâ:]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Klinik karar destek yazılımlarında açıklanabilir yapay zekâ olmadan hekimlerin algoritmik hesap verebilirlik üstlenmesi beklenemez.",
+      "exampleUz": "Klinik qarorlarni qo‘llab-quvvatlovchi dasturlarda tushuntiriladigan sun’iy intellektsiz shifokorlarning algoritmik hisobdorlikni zimmasiga olishini kutib bo‘lmaydi.",
+      "exampleRu": "В системах поддержки клинических решений без объяснимого ИИ нельзя требовать от врачей алгоритмической подотчётности.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_29_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_modern_office.png",
+      "alt": "Istanbuldagi fanlararo ilg‘or tadqiqotlar va kelajakshunoslik markazida to‘rt nafar mutaxassis kvant texnologiyalari, sun’iy intellekt va sayyoraviy barqarorlik ssenariylarini muhokama qilmoqda.",
+      "altRu": "Четверо экспертов в междисциплинарном центре перспективных исследований и форсайта в Стамбуле обсуждают сценарии квантовых технологий, ИИ и планетарной устойчивости.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_29",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_29_4",
+      "front": "Sıfır bilgi kanıtı",
+      "backUz": "Nol axborotli isbot (asosiy ma’lumotni oshkor etmasdan uning to‘g‘riligini tasdiqlash kriptografik usuli)",
+      "backRu": "Доказательство с нулевым разглашением (ZKP)",
+      "ipa": "[sı-FIR bil-gi ka-nı-tı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Sıfır bilgi kanıtı protokolleri, kullanıcının kimlik numarasını ifşa etmeden yaş şartını sağladığını doğrulamasına olanak tanır.",
+      "exampleUz": "Nol axborotli isbot protokollari foydalanuvchining shaxsiy raqamini oshkor qilmasdan yosh talabiga mos kelishini tasdiqlash imkonini beradi.",
+      "exampleRu": "Протоколы доказательства с нулевым разглашением позволяют подтвердить соответствие возрастному требованию, не раскрывая персональный номер.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_29_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_modern_office.png",
+      "alt": "Istanbuldagi fanlararo ilg‘or tadqiqotlar va kelajakshunoslik markazida to‘rt nafar mutaxassis kvant texnologiyalari, sun’iy intellekt va sayyoraviy barqarorlik ssenariylarini muhokama qilmoqda.",
+      "altRu": "Четверо экспертов в междисциплинарном центре перспективных исследований и форсайта в Стамбуле обсуждают сценарии квантовых технологий, ИИ и планетарной устойчивости.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_29",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_29_5",
+      "front": "Ufuk taraması",
+      "backUz": "Ufqni skanerlash (yangi paydo bo‘layotgan tendensiya va xavflarni erta aniqlash forsayt monitoringi)",
+      "backRu": "Сканирование горизонтов (метод раннего выявления трендов и рисков)",
+      "ipa": "[u-FUK ta-ra-ma-sı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Düzenli ufuk taraması yapan politika merkezleri, henüz zayıf sinyal aşamasındaki teknolojik kırılmaları rakiplerinden yıllar önce fark eder.",
+      "exampleUz": "Muntazam ufqni skanerlash olib boradigan tahlil markazlari hali zaif signal bosqichidagi texnologik burilishlarni raqobatchilaridan yillar avval payqaydi.",
+      "exampleRu": "Аналитические центры, регулярно проводящие сканирование горизонтов, замечают технологические сдвиги ещё на стадии слабых сигналов.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_29_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_modern_office.png",
+      "alt": "Istanbuldagi fanlararo ilg‘or tadqiqotlar va kelajakshunoslik markazida to‘rt nafar mutaxassis kvant texnologiyalari, sun’iy intellekt va sayyoraviy barqarorlik ssenariylarini muhokama qilmoqda.",
+      "altRu": "Четверо экспертов в междисциплинарном центре перспективных исследований и форсайта в Стамбуле обсуждают сценарии квантовых технологий, ИИ и планетарной устойчивости.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_29",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_29_6",
+      "front": "Siyah kuğu olayı",
+      "backUz": "«Qora oqqush» hodisasi (oldindan bashorat qilish nihoyatda qiyin, ammo ulkan oqibatli voqea)",
+      "backRu": "Событие «чёрного лебедя»",
+      "ipa": "[si-YAH ku-u o-la-yı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Küresel tedarik zincirlerini felce uğratan beklenmedik bir siyah kuğu olayı, yalnızca geçmiş verilere yaslanan statik tahmin modellerini altüst etti.",
+      "exampleUz": "Global ta’minot zanjirlarini falaj qilgan kutilmagan «qora oqqush» hodisasi faqat o‘tmish ma’lumotlariga tayangan statik bashorat modellarini ag‘dar-to‘ntar qildi.",
+      "exampleRu": "Неожиданное событие «чёрного лебедя», парализовавшее мировые цепочки поставок, опрокинуло статичные модели прогнозирования.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_29_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_modern_office.png",
+      "alt": "Istanbuldagi fanlararo ilg‘or tadqiqotlar va kelajakshunoslik markazida to‘rt nafar mutaxassis kvant texnologiyalari, sun’iy intellekt va sayyoraviy barqarorlik ssenariylarini muhokama qilmoqda.",
+      "altRu": "Четверо экспертов в междисциплинарном центре перспективных исследований и форсайта в Стамбуле обсуждают сценарии квантовых технологий, ИИ и планетарной устойчивости.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_29",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_29_7",
+      "front": "Yıkıcı yenilik",
+      "backUz": "Tubdan o‘zgartiruvchi innovatsiya (mavjud bozor modelini izdan chiqarib yangi qiymat yaratuvchi yangilik)",
+      "backRu": "Подрывная (прорывная) инновация",
+      "ipa": "[yı-kı-CI ye-ni-lik]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Düşük maliyetli enerji depolama pillerinde ortaya çıkan yıkıcı yenilik, geleneksel fosil yakıt temelli şebeke ekonomisini kökten sarstı.",
+      "exampleUz": "Arzon energiya saqlash batareyalarida paydo bo‘lgan tubdan o‘zgartiruvchi innovatsiya an’anaviy qazilma yoqilg‘iga asoslangan tarmoq iqtisodiyotini ildizidan larzaga soldi.",
+      "exampleRu": "Подрывная инновация в дешёвых системах хранения энергии в корне перестроила традиционную энергетику на ископаемом топливе.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_29_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_modern_office.png",
+      "alt": "Istanbuldagi fanlararo ilg‘or tadqiqotlar va kelajakshunoslik markazida to‘rt nafar mutaxassis kvant texnologiyalari, sun’iy intellekt va sayyoraviy barqarorlik ssenariylarini muhokama qilmoqda.",
+      "altRu": "Четверо экспертов в междисциплинарном центре перспективных исследований и форсайта в Стамбуле обсуждают сценарии квантовых технологий, ИИ и планетарной устойчивости.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_29",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_29_8",
+      "front": "Ölçeklenebilirlik",
+      "backUz": "Masshtablanuvchanlik (yuklama oshganda tizimning unumdorlikni saqlab kengayish qobiliyati)",
+      "backRu": "Масштабируемость",
+      "ipa": "[öl-çek-le-ne-bi-lir-LİK]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C2",
+      "example": "Kuantum bilişim mimarisinde gerçek ölçeklenebilirlik, kübit sayısı artarken hata toleransı oranının kontrol altında tutulabilmesine bağlıdır.",
+      "exampleUz": "Kvant hisoblash arxitekturasida haqiqiy masshtablanuvchanlik kubitlar soni oshgani sari xatolarga bardoshlilik darajasini nazoratda tuta bilishga bog‘liq.",
+      "exampleRu": "Реальная масштабируемость в квантовых вычислениях зависит от способности удерживать отказоустойчивость по мере роста числа кубитов.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_29_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_modern_office.png",
+      "alt": "Istanbuldagi fanlararo ilg‘or tadqiqotlar va kelajakshunoslik markazida to‘rt nafar mutaxassis kvant texnologiyalari, sun’iy intellekt va sayyoraviy barqarorlik ssenariylarini muhokama qilmoqda.",
+      "altRu": "Четверо экспертов в междисциплинарном центре перспективных исследований и форсайта в Стамбуле обсуждают сценарии квантовых технологий, ИИ и планетарной устойчивости.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_30",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_30_1",
+      "front": "Estetik yargı",
+      "backUz": "Estetik hukm, badiiy did va go‘zallik bahosi",
+      "backRu": "Эстетическое суждение",
+      "ipa": "[es-te-TİK yar-gı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Olgun bir estetik yargı, anlık beğeni ile tarihsel sanat kuramı bilgisini bilinçli bir eleştirel süzgeçten geçirir.",
+      "exampleUz": "Yetuk estetik hukm lahzalik yoqtirish bilan tarixiy san’at nazariyasi bilimini ongli tanqidiy elakdan o‘tkazadi.",
+      "exampleRu": "Зрелое эстетическое суждение пропускает сиюминутную симпатию и знание теории искусства через осознанный критический фильтр.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_30_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Istanbul xalqaro san’at biyennalesi va adabiyot festivali doirasidagi davra suhbatida to‘rt nafar san’atshunos, kurator, adabiy tanqidchi va rejissyor estetika hamda badiiy talqin masalalarini muhokama qilmoqda.",
+      "altRu": "На круглом столе Стамбульской биеннале искусств и литературного фестиваля эстетик, куратор, литературный критик и режиссёр обсуждают современную эстетику и теорию нарратива.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_30",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_30_2",
+      "front": "Katarsis",
+      "backUz": "Katarsis, fojiali san’at ta’sirida ruhiy poklanish va ichki yengillashish",
+      "backRu": "Катарсис (духовное очищение)",
+      "ipa": "[ka-TAR-sis]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C2",
+      "example": "Klasik tragedya izleyiciyi yoğun bir katarsis deneyimine taşırken modern epik tiyatro yabancılaştırma tekniğiyle eleştirel mesafe yaratır.",
+      "exampleUz": "Klassik tragediya tomoshabinni kuchli katarsis kechinmasiga olib chiqsa, zamonaviy epik teatr begonalashtirish usuli bilan tanqidiy masofa yaratadi.",
+      "exampleRu": "Если классическая трагедия ведёт зрителя к глубокому катарсису, то современный эпический театр создаёт критическую дистанцию через эффект отстранения.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_30_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Istanbul xalqaro san’at biyennalesi va adabiyot festivali doirasidagi davra suhbatida to‘rt nafar san’atshunos, kurator, adabiy tanqidchi va rejissyor estetika hamda badiiy talqin masalalarini muhokama qilmoqda.",
+      "altRu": "На круглом столе Стамбульской биеннале искусств и литературного фестиваля эстетик, куратор, литературный критик и режиссёр обсуждают современную эстетику и теорию нарратива.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_30",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_30_3",
+      "front": "Odaklayım",
+      "backUz": "Fokalizatsiya (voqealar kimning nigohi, ongi va idroki orqali ko‘rsatilish usuli)",
+      "backRu": "Фокализация (в нарратологии)",
+      "ipa": "[o-dak-la-YIM]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C2",
+      "example": "Romanda her bölümde değişen içsel odaklayım, aynı aile travmasının farklı belleklerde nasıl başkalaştığını ustaca sergiler.",
+      "exampleUz": "Romanda har bobda o‘zgarib turadigan ichki fokalizatsiya ayni oilaviy jarohat turli xotiralarda qanday tus olishini mahorat bilan namoyon etadi.",
+      "exampleRu": "Меняющаяся в каждой главе внутренняя фокализация мастерски показывает, как одна и та же семейная травма преломляется в разной памяти.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_30_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Istanbul xalqaro san’at biyennalesi va adabiyot festivali doirasidagi davra suhbatida to‘rt nafar san’atshunos, kurator, adabiy tanqidchi va rejissyor estetika hamda badiiy talqin masalalarini muhokama qilmoqda.",
+      "altRu": "На круглом столе Стамбульской биеннале искусств и литературного фестиваля эстетик, куратор, литературный критик и режиссёр обсуждают современную эстетику и теорию нарратива.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_30",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_30_4",
+      "front": "Yabancılaştırma tekniği",
+      "backUz": "Begonalashtirish (otstraneniye) usuli — odatiy voqelikni notanish ko‘rsatib tanqidiy fikrlashni uyg‘otish",
+      "backRu": "Эффект отстранения (очуждения)",
+      "ipa": "[ya-ban-cı-laş-tır-MA tek-ni-i]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Oyuncunun sahneden doğrudan seyirciye seslenmesi, illüzyonu kırarak yabancılaştırma tekniği aracılığıyla toplumsal sorgulamayı tetikler.",
+      "exampleUz": "Aktyorning sahnadan bevosita tomoshabinga murojaat qilishi illyuziyani sindirib, begonalashtirish usuli orqali ijtimoiy mushohadani uyg‘otadi.",
+      "exampleRu": "Прямое обращение актёра со сцены к залу разрушает иллюзию и через эффект отстранения запускает критическое осмысление.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_30_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Istanbul xalqaro san’at biyennalesi va adabiyot festivali doirasidagi davra suhbatida to‘rt nafar san’atshunos, kurator, adabiy tanqidchi va rejissyor estetika hamda badiiy talqin masalalarini muhokama qilmoqda.",
+      "altRu": "На круглом столе Стамбульской биеннале искусств и литературного фестиваля эстетик, куратор, литературный критик и режиссёр обсуждают современную эстетику и теорию нарратива.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_30",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_30_5",
+      "front": "İronik mesafe",
+      "backUz": "Kinoyaviy masofa, istehzoli badiiy uzoqlik",
+      "backRu": "Ироническая дистанция",
+      "ipa": "[i-ro-NİK me-sa-fe]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Anlatıcı ile kahraman arasında korunan ince ironik mesafe, metnin ağır bir duygusallığa savrulmasını engeller.",
+      "exampleUz": "Hikoyachi bilan qahramon o‘rtasida saqlangan nozik kinoyaviy masofa matnning og‘ir sentimentalizmga og‘ib ketishining oldini oladi.",
+      "exampleRu": "Тонкая ироническая дистанция между повествователем и героем удерживает текст от сентиментального пафоса.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_30_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Istanbul xalqaro san’at biyennalesi va adabiyot festivali doirasidagi davra suhbatida to‘rt nafar san’atshunos, kurator, adabiy tanqidchi va rejissyor estetika hamda badiiy talqin masalalarini muhokama qilmoqda.",
+      "altRu": "На круглом столе Стамбульской биеннале искусств и литературного фестиваля эстетик, куратор, литературный критик и режиссёр обсуждают современную эстетику и теорию нарратива.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_30",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_30_6",
+      "front": "Hermeneutik döngü",
+      "backUz": "Germenevtik doira (matnning qismini butun orqali, butunini esa qism orqali qayta-qayta anglash jarayoni)",
+      "backRu": "Герменевтический круг",
+      "ipa": "[her-me-nö-TİK dön-gü]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Şiirdeki tek bir karşıt imgeyi kavramak, hermeneutik döngü gereği bütün metnin metaforik örüntüsüne dönüp bakmayı zorunlu kılar.",
+      "exampleUz": "She’rdagi bitta ziddiyatli obrazni anglash germenevtik doira talabiga ko‘ra butun matnning metaforik naqshiga qaytib qarashni taqozo etadi.",
+      "exampleRu": "Понимание одного контрастного образа в стихотворении по принципу герменевтического круга требует обращения к метафорическому строю всего текста.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_30_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Istanbul xalqaro san’at biyennalesi va adabiyot festivali doirasidagi davra suhbatida to‘rt nafar san’atshunos, kurator, adabiy tanqidchi va rejissyor estetika hamda badiiy talqin masalalarini muhokama qilmoqda.",
+      "altRu": "На круглом столе Стамбульской биеннале искусств и литературного фестиваля эстетик, куратор, литературный критик и режиссёр обсуждают современную эстетику и теорию нарратива.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_30",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_30_7",
+      "front": "Palimpsest",
+      "backUz": "Palimpsest (ustma-ust yozilgan va avvalgi matn qatlamlari sezilib turadigan qo‘lyozma yoki asar)",
+      "backRu": "Палимпсест",
+      "ipa": "[pa-limp-SEST]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C2",
+      "example": "İstanbul sokaklarını divan şiiri göndermeleriyle ören roman, tarihsel bellek katmanlarının üst üste bindiği zengin bir palimpsest gibidir.",
+      "exampleUz": "Istanbul ko‘chalarini devon she’riyati ishoralari bilan to‘qigan roman tarixiy xotira qatlamlari ustma-ust mingan boy palimpsest kabidir.",
+      "exampleRu": "Роман, вплетающий в улицы Стамбула аллюзии диванной поэзии, подобен богатому палимпсесту, где наслаиваются пласты исторической памяти.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_30_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Istanbul xalqaro san’at biyennalesi va adabiyot festivali doirasidagi davra suhbatida to‘rt nafar san’atshunos, kurator, adabiy tanqidchi va rejissyor estetika hamda badiiy talqin masalalarini muhokama qilmoqda.",
+      "altRu": "На круглом столе Стамбульской биеннале искусств и литературного фестиваля эстетик, куратор, литературный критик и режиссёр обсуждают современную эстетику и теорию нарратива.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_30",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_30_8",
+      "front": "Plan sekans",
+      "backUz": "Plan-sekans (bir necha daqiqalik sahnani montaj kesishlarisiz bitta uzluksiz kadrda tasvirga olish)",
+      "backRu": "План-эпизод (съёмка одним непрерывным кадром)",
+      "ipa": "[plan se-KANS]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Yönetmenin açılış sahnesinde kullandığı altı dakikalık plan sekans, kesmesiz hareketiyle mekânın gerilimini doğrudan seyirciye geçiriyor.",
+      "exampleUz": "Rejissyorning ochilish sahnasida qo‘llagan olti daqiqalik plan-sekansi uzilishsiz harakati bilan makon tarangligini bevosita tomoshabinga o‘tkazadi.",
+      "exampleRu": "Шестиминутный план-эпизод в открывающей сцене фильма своим непрерывным движением напрямую передаёт зрителю напряжение пространства.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_30_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Istanbul xalqaro san’at biyennalesi va adabiyot festivali doirasidagi davra suhbatida to‘rt nafar san’atshunos, kurator, adabiy tanqidchi va rejissyor estetika hamda badiiy talqin masalalarini muhokama qilmoqda.",
+      "altRu": "На круглом столе Стамбульской биеннале искусств и литературного фестиваля эстетик, куратор, литературный критик и режиссёр обсуждают современную эстетику и теорию нарратива.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_31",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_31_1",
+      "front": "Varlık felsefesi",
+      "backUz": "Borliq falsafasi, ontologiya",
+      "backRu": "Философия бытия, онтология",
+      "ipa": "[var-LIK fel-se-fe-si]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Yuvarlak masanın ilk oturumunda varlık felsefesi ile çağdaş sinir bilimi arasındaki kavramsal sınırlar tartışıldı.",
+      "exampleUz": "Davra suhbatining birinchi sessiyasida borliq falsafasi bilan zamonaviy neyrofan o‘rtasidagi konseptual chegaralar muhokama qilindi.",
+      "exampleRu": "На первой сессии круглого стола обсуждались концептуальные границы между философией бытия и современной нейронаукой.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_31_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet seminar zalidagi dumaloq stol atrofida to‘rt nafar faylasuf va tadqiqotchi erkin iroda, ong muammosi va sun’iy ong mavzusida qizg‘in ilmiy-falsafiy davra suhbati olib bormoqda.",
+      "altRu": "В университетском семинарском зале за круглым столом четверо философов и исследователей ведут напряжённую научно-философскую дискуссию о свободе воли, проблеме сознания и искусственном сознании.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_31",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_31_2",
+      "front": "Belirlenimcilik",
+      "backUz": "Determinizm (barcha hodisalarning oldingi sabablar bilan qat’iy belgilanishi tamoyili)",
+      "backRu": "Детерминизм (принцип строгой причинной обусловленности всех явлений)",
+      "ipa": "[be-lir-le-nim-ci-LİK]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C2",
+      "example": "Katı belirlenimcilik ile ahlaki sorumluluk arasındaki gerilim, oturumun en canlı tartışma eksenini oluşturdu.",
+      "exampleUz": "Qat’iy determinizm bilan axloqiy mas’uliyat o‘rtasidagi taranglik sessiyaning eng jonli munozara o‘qini tashkil etdi.",
+      "exampleRu": "Напряжение между жёстким детерминизмом и моральной ответственностью стало самой живой осью дискуссии.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_31_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet seminar zalidagi dumaloq stol atrofida to‘rt nafar faylasuf va tadqiqotchi erkin iroda, ong muammosi va sun’iy ong mavzusida qizg‘in ilmiy-falsafiy davra suhbati olib bormoqda.",
+      "altRu": "В университетском семинарском зале за круглым столом четверо философов и исследователей ведут напряжённую научно-философскую дискуссию о свободе воли, проблеме сознания и искусственном сознании.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_31",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_31_3",
+      "front": "Örtük reddiye",
+      "backUz": "Yashirin (pardali) raddiya — muloyim ibora ortiga yashirilgan keskin e’tiroz",
+      "backRu": "Скрытое (косвенное) опровержение, замаскированное вежливой формой",
+      "ipa": "[ör-TÜK red-di-ye]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Konuşmacı nezaket kalıplarının arkasına gizlenen örtük reddiyeyi anında fark ederek karşı soruyla yanıt verdi.",
+      "exampleUz": "Ma’ruzachi xushmuomala qoliplar ortiga yashiringan pardali raddiyani darhol payqab, qarshi savol bilan javob qaytardi.",
+      "exampleRu": "Докладчик мгновенно распознал скрытое опровержение за вежливой формулой и ответил встречным вопросом.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_31_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet seminar zalidagi dumaloq stol atrofida to‘rt nafar faylasuf va tadqiqotchi erkin iroda, ong muammosi va sun’iy ong mavzusida qizg‘in ilmiy-falsafiy davra suhbati olib bormoqda.",
+      "altRu": "В университетском семинарском зале за круглым столом четверо философов и исследователей ведут напряжённую научно-философскую дискуссию о свободе воли, проблеме сознания и искусственном сознании.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_31",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_31_4",
+      "front": "Gizli polemik",
+      "backUz": "Yashirin polemika — nomi aytilmay olib boriladigan pardali g‘oyaviy bahs",
+      "backRu": "Скрытая полемика — неявный спор без прямого указания оппонента",
+      "ipa": "[giz-Lİ po-le-mik]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Terminoloji ayrılığı giderilmediğinde akademik eleştiriler kısa sürede verimsiz bir gizli polemiğe dönüşebilir.",
+      "exampleUz": "Atamashunoslik farqi bartaraf etilmaganda akademik tanqidlar qisqa fursatda samarasiz yashirin polemikaga aylanib ketishi mumkin.",
+      "exampleRu": "Если не устранить терминологическое расхождение, академическая критика быстро превращается в бесплодную скрытую полемику.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_31_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet seminar zalidagi dumaloq stol atrofida to‘rt nafar faylasuf va tadqiqotchi erkin iroda, ong muammosi va sun’iy ong mavzusida qizg‘in ilmiy-falsafiy davra suhbati olib bormoqda.",
+      "altRu": "В университетском семинарском зале за круглым столом четверо философов и исследователей ведут напряжённую научно-философскую дискуссию о свободе воли, проблеме сознания и искусственном сознании.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_31",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_31_5",
+      "front": "Gerekçelendirme yükü",
+      "backUz": "Asoslash majburiyati, isbotlash yuki (epistemik javobgarlik)",
+      "backRu": "Бремя обоснования (доказывания) в аргументации",
+      "ipa": "[ge-rek-çe-len-dir-ME yü-kü]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Yeni bir ontolojik varsayım ileri süren taraf, felsefi diyalogda gerekçelendirme yükünü de üstlenmek zorundadır.",
+      "exampleUz": "Yangi ontologik faraz ilgari surgan tomon falsafiy dialogda asoslash majburiyatini ham o‘z zimmasiga olishi shart.",
+      "exampleRu": "Сторона, выдвигающая новое онтологическое допущение, обязана принять на себя бремя обоснования.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_31_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet seminar zalidagi dumaloq stol atrofida to‘rt nafar faylasuf va tadqiqotchi erkin iroda, ong muammosi va sun’iy ong mavzusida qizg‘in ilmiy-falsafiy davra suhbati olib bormoqda.",
+      "altRu": "В университетском семинарском зале за круглым столом четверо философов и исследователей ведут напряжённую научно-философскую дискуссию о свободе воли, проблеме сознания и искусственном сознании.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_31",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_31_6",
+      "front": "Söz altı niyet",
+      "backUz": "So‘z ostidagi (tagma’nodagi) niyat, pragmatik ishora",
+      "backRu": "Скрытый подтекст, подразумеваемое прагматическое намерение",
+      "ipa": "[söz al-TI ni-yet]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Çok katmanlı dinleme, yalnızca açık ifadeleri değil, vurgu kaymalarındaki söz altı niyeti de sezebilmeyi gerektirir.",
+      "exampleUz": "Ko‘p qatlamli tinglash nafaqat ochiq iboralarni, balki urg‘u siljishlaridagi tagma’no niyatni ham seza olishni talab qiladi.",
+      "exampleRu": "Многоуровневое аудирование требует улавливать не только буквальный текст, но и подтекст в сдвигах акцента.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_31_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet seminar zalidagi dumaloq stol atrofida to‘rt nafar faylasuf va tadqiqotchi erkin iroda, ong muammosi va sun’iy ong mavzusida qizg‘in ilmiy-falsafiy davra suhbati olib bormoqda.",
+      "altRu": "В университетском семинарском зале за круглым столом четверо философов и исследователей ведут напряжённую научно-философскую дискуссию о свободе воли, проблеме сознания и искусственном сознании.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_31",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_31_7",
+      "front": "Duruş kayması",
+      "backUz": "Pozitsiya siljishi — kuchli dalil ta’sirida nuqtayi nazarning o‘zgarishi",
+      "backRu": "Смещение позиции — пересмотр точки зрения под влиянием веского довода",
+      "ipa": "[du-RUŞ kay-ma-sı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Sağlam bir karşı argüman karşısında küçük bir duruş kayması gösterebilmek, entelektüel tevazunun en sahici işaretidir.",
+      "exampleUz": "Mustahkam qarshi dalil oldida kichik bir pozitsiya siljishini ko‘rsata olish intellektual kamtarlikning eng chinakam belgisidir.",
+      "exampleRu": "Способность допустить смещение позиции перед лицом веского контраргумента — подлинный знак интеллектуального смирения.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_31_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet seminar zalidagi dumaloq stol atrofida to‘rt nafar faylasuf va tadqiqotchi erkin iroda, ong muammosi va sun’iy ong mavzusida qizg‘in ilmiy-falsafiy davra suhbati olib bormoqda.",
+      "altRu": "В университетском семинарском зале за круглым столом четверо философов и исследователей ведут напряжённую научно-философскую дискуссию о свободе воли, проблеме сознания и искусственном сознании.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_31",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_31_8",
+      "front": "Tartışmanın tortusu",
+      "backUz": "Munozaraning qoldig‘i (mag‘zi) — bahs tugagach xotirada qoladigan asosiy fikriy iz",
+      "backRu": "Сухой остаток дискуссии — главный интеллектуальный итог, остающийся в памяти",
+      "ipa": "[tar-tış-ma-NIN tor-tu-su]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Üç saatlik oturumdan tartışmanın tortusu olarak geriye kesin dogmalar değil, daha keskin felsefi sorular kaldı.",
+      "exampleUz": "Uch soatlik sessiyadan munozara mag‘zi sifatida ortda qat’iy dogmalar emas, yanada o‘tkirroq falsafiy savollar qoldi.",
+      "exampleRu": "Сухим остатком трёхчасовой сессии стали не застывшие догмы, а более острые философские вопросы.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_31_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Universitet seminar zalidagi dumaloq stol atrofida to‘rt nafar faylasuf va tadqiqotchi erkin iroda, ong muammosi va sun’iy ong mavzusida qizg‘in ilmiy-falsafiy davra suhbati olib bormoqda.",
+      "altRu": "В университетском семинарском зале за круглым столом четверо философов и исследователей ведут напряжённую научно-философскую дискуссию о свободе воли, проблеме сознания и искусственном сознании.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_32",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_32_1",
+      "front": "Olağan bilim",
+      "backUz": "Odatiy fan — hukmron paradigma doirasidagi kundalik ilmiy izlanish bosqichi (Kuhn)",
+      "backRu": "Нормальная наука — повседневные исследования внутри господствующей парадигмы (Кун)",
+      "ipa": "[o-la-AN bi-lim]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Kuhn'a göre olağan bilim dönemlerinde araştırmacılar temel çerçeveyi sorgulamaktan çok mevcut bulmacaları çözer.",
+      "exampleUz": "Kunga ko‘ra, odatiy fan davrlarida tadqiqotchilar asosiy doirani shubha ostiga olishdan ko‘ra mavjud jumboqlarni yechadilar.",
+      "exampleRu": "Согласно Куну, в периоды нормальной науки исследователи скорее решают текущие головоломки, чем пересматривают базовую рамку.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_32_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Universitet tadqiqot kutubxonasida to‘rt nafar olim va doktorant jadvallar, ilmiy jurnallar va metodologik xaritalar ustida qarama-qarshi ilmiy paradigmalarni sintez qilmoqda.",
+      "altRu": "В университетской исследовательской библиотеке четверо учёных и докторант сопоставляют научные журналы, графики и методологические схемы для синтеза конкурирующих парадигм.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_32",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_32_2",
+      "front": "Ortak ölçülemezlik",
+      "backUz": "O‘zaro qiyoslab bo‘lmaslik, umumiy o‘lchovga sig‘maslik (incommensurability)",
+      "backRu": "Несоизмеримость конкурирующих парадигм или теорий",
+      "ipa": "[or-TAK öl-çü-le-mez-lik]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Rakip paradigmalar aynı kavramları farklı tanımladığında aralarında kısmi bir ortak ölçülemezlik ortaya çıkar.",
+      "exampleUz": "Raqib paradigmalar bir xil tushunchalarni turlicha ta’riflaganda ular o‘rtasida qisman o‘zaro qiyoslab bo‘lmaslik yuzaga keladi.",
+      "exampleRu": "Когда конкурирующие парадигмы по-разному определяют понятия, между ними возникает частичная несоизмеримость.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_32_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Universitet tadqiqot kutubxonasida to‘rt nafar olim va doktorant jadvallar, ilmiy jurnallar va metodologik xaritalar ustida qarama-qarshi ilmiy paradigmalarni sintez qilmoqda.",
+      "altRu": "В университетской исследовательской библиотеке четверо учёных и докторант сопоставляют научные журналы, графики и методологические схемы для синтеза конкурирующих парадигм.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_32",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_32_3",
+      "front": "Sert çekirdek",
+      "backUz": "Qattiq yadro — tadqiqot dasturining rad etilmaydigan fundamental tamoyillari (Lakatos)",
+      "backRu": "Жёсткое ядро — неотменяемые базовые постулаты исследовательской программы (Лакатос)",
+      "ipa": "[sert çe-kir-DEK]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Lakatos'un modelinde araştırma programının sert çekirdeği, dışarıdaki koruyucu kuşak aracılığıyla çürütücü verilere karşı savunulur.",
+      "exampleUz": "Lakatos modelida tadqiqot dasturining qattiq yadrosi tashqi himoya kamari orqali rad etuvchi ma’lumotlardan himoyalanadi.",
+      "exampleRu": "В модели Лакатоса жёсткое ядро исследовательской программы защищено от опровержений внешним защитным поясом.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_32_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Universitet tadqiqot kutubxonasida to‘rt nafar olim va doktorant jadvallar, ilmiy jurnallar va metodologik xaritalar ustida qarama-qarshi ilmiy paradigmalarni sintez qilmoqda.",
+      "altRu": "В университетской исследовательской библиотеке четверо учёных и докторант сопоставляют научные журналы, графики и методологические схемы для синтеза конкурирующих парадигм.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_32",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_32_4",
+      "front": "Kuram yüklü gözlem",
+      "backUz": "Nazariya bilan yuklangan kuzatuv — ilmiy kuzatuvning oldingi nazariy farazlardan xoli emasligi",
+      "backRu": "Теоретически нагруженное наблюдение — зависимость научных фактов от исходной теории",
+      "ipa": "[ku-RAM yük-lü göz-lem]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Kuram yüklü gözlem ilkesi, hiçbir verinin arka plandaki kavramsal varsayımlardan bütünüyle bağımsız okunamayacağını gösterir.",
+      "exampleUz": "Nazariya bilan yuklangan kuzatuv tamoyili hech bir ma’lumotni ortidagi konseptual farazlardan mutlaqo mustaqil o‘qib bo‘lmasligini ko‘rsatadi.",
+      "exampleRu": "Принцип теоретически нагруженного наблюдения показывает, что ни одни данные не читаются вне исходных концептуальных допущений.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_32_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Universitet tadqiqot kutubxonasida to‘rt nafar olim va doktorant jadvallar, ilmiy jurnallar va metodologik xaritalar ustida qarama-qarshi ilmiy paradigmalarni sintez qilmoqda.",
+      "altRu": "В университетской исследовательской библиотеке четверо учёных и докторант сопоставляют научные журналы, графики и методологические схемы для синтеза конкурирующих парадигм.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_32",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_32_5",
+      "front": "Eksik belirlenim",
+      "backUz": "To‘liq belgilanmaganlik, empirik yetarsizlik — mavjud dalillarga bir nechta raqib nazariyaning mos kelishi",
+      "backRu": "Недоопределённость теории эмпирическими данными (underdetermination)",
+      "ipa": "[ek-SİK be-lir-le-nim]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Eksik belirlenim nedeniyle aynı ampirik veri kümesi bazen birbirinden farklı iki rakip kuramla uyumlu görünebilir.",
+      "exampleUz": "Empirik yetarsizlik sababli bir xil empirik ma’lumotlar to‘plami ba’zan bir-biridan farqli ikki raqib nazariya bilan uyg‘un ko‘rinishi mumkin.",
+      "exampleRu": "Из-за недоопределённости один и тот же массив данных порой согласуется с двумя разными конкурирующими теориями.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_32_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Universitet tadqiqot kutubxonasida to‘rt nafar olim va doktorant jadvallar, ilmiy jurnallar va metodologik xaritalar ustida qarama-qarshi ilmiy paradigmalarni sintez qilmoqda.",
+      "altRu": "В университетской исследовательской библиотеке четверо учёных и докторант сопоставляют научные журналы, графики и методологические схемы для синтеза конкурирующих парадигм.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_32",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_32_6",
+      "front": "Yayın yanlılığı",
+      "backUz": "Nashr moyilligi — jurnallarning faqat ijobiy natijalarni chop etib, salbiy/nol natijalarni chetlatishi",
+      "backRu": "Предвзятость публикаций — склонность журналов публиковать лишь положительные результаты",
+      "ipa": "[ya-YIN yan-lı-lı-ı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Yayın yanlılığı yüzünden sıfır sonuçlar çekmecede kaldıkça literatürde yapay bir uzlaşı görüntüsü oluşur.",
+      "exampleUz": "Nashr moyilligi tufayli nol natijalar tortmada qolgani sari adabiyotda sun’iy kelishuv manzarasi yuzaga keladi.",
+      "exampleRu": "Из-за предвзятости публикаций нулевые результаты остаются в столе, создавая в литературе иллюзию согласия.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_32_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Universitet tadqiqot kutubxonasida to‘rt nafar olim va doktorant jadvallar, ilmiy jurnallar va metodologik xaritalar ustida qarama-qarshi ilmiy paradigmalarni sintez qilmoqda.",
+      "altRu": "В университетской исследовательской библиотеке четверо учёных и докторант сопоставляют научные журналы, графики и методологические схемы для синтеза конкурирующих парадигм.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_32",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_32_7",
+      "front": "Çapraz sentez",
+      "backUz": "Kesishma sintez — turli ilmiy maktab va manbalarni o‘zaro uyg‘unlashtirib umumlashtirish",
+      "backRu": "Перекрёстный синтез — интеграция выводов разных школ и источников",
+      "ipa": "[çap-RAZ sen-tez]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Nicel ve nitel kanıtları birleştiren çapraz sentez, tek bir disiplinin göremediği bağlamsal örüntüleri görünür kılar.",
+      "exampleUz": "Miqdoriy va sifat dalillarini birlashtiruvchi kesishma sintez bitta fan ko‘ra olmaydigan kontekstual qonuniyatlarni yuzaga chiqaradi.",
+      "exampleRu": "Перекрёстный синтез количественных и качественных данных делает видимыми закономерности, недоступные одной дисциплине.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_32_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Universitet tadqiqot kutubxonasida to‘rt nafar olim va doktorant jadvallar, ilmiy jurnallar va metodologik xaritalar ustida qarama-qarshi ilmiy paradigmalarni sintez qilmoqda.",
+      "altRu": "В университетской исследовательской библиотеке четверо учёных и докторант сопоставляют научные журналы, графики и методологические схемы для синтеза конкурирующих парадигм.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_32",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_32_8",
+      "front": "Ekolojik yanılgı",
+      "backUz": "Ekologik xato — guruh/hudud o‘rtacha statistikasini yakka shaxsga tatbiq etish xatosi",
+      "backRu": "Экологическая ошибка — перенос агрегированных групповых закономерностей на индивидов",
+      "ipa": "[e-ko-lo-JİK ya-nıl-gı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Kent ortalamasına bakıp her mahalle sakininin aynı davranışı sergilediğini savunmak tipik bir ekolojik yanılgıdır.",
+      "exampleUz": "Shahar o‘rtacha ko‘rsatkichiga qarab har bir mahalla fuqarosini bir xil xulq-atvorli deb da’vo qilish tipik ekologik xatodir.",
+      "exampleRu": "Утверждать по среднему показателю города, что каждый житель ведёт себя одинаково, — типичная экологическая ошибка.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_32_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Universitet tadqiqot kutubxonasida to‘rt nafar olim va doktorant jadvallar, ilmiy jurnallar va metodologik xaritalar ustida qarama-qarshi ilmiy paradigmalarni sintez qilmoqda.",
+      "altRu": "В университетской исследовательской библиотеке четверо учёных и докторант сопоставляют научные журналы, графики и методологические схемы для синтеза конкурирующих парадигм.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_33",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_33_1",
+      "front": "Monografi özeti",
+      "backUz": "Monografiya xulosasi (monografiyaning asosiy tezisi, hissasi va chegaralarini jamlovchi qisqacha tahliliy bayon)",
+      "backRu": "Резюме монографии (краткий аналитический обзор тезиса, вклада и границ монографии)",
+      "ipa": "[mo-nog-ra-Fİ ö-ze-ti]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Başarılı bir monografi özeti, bölümleri tek tek sıralamak yerine yazarın ana savını ve argüman mimarisini billurlaştırır.",
+      "exampleUz": "Muvaffaqiyatli monografiya xulosasi boblarni birma-bir sanash o‘rniga muallifning asosiy tezisi va dalillar me’morchiligini tiniqlashtiradi.",
+      "exampleRu": "Удачное резюме монографии вместо пересказа глав кристаллизует основной тезис автора и архитектуру аргументации.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_33_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet doktorantura seminarida to‘rt nafar akademik va nashriyot muharriri monografiya xulosasi hamda tahliliy esse qoralamasini muhokama qilmoqda.",
+      "altRu": "Четверо исследователей и главный редактор университетского издательства обсуждают черновик резюме монографии и аналитического эссе на докторском семинаре.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_33",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_33_2",
+      "front": "Sorunsallaştırmak",
+      "backUz": "Muammolashtirmoq (odatiy deb qaralgan hodisa yoki farazni ilmiy savol va tanqidiy tahlil ostiga olmoq)",
+      "backRu": "Проблематизировать (поставить привычное допущение под научный вопрос)",
+      "ipa": "[so-run-sal-laş-tır-MAK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "C2",
+      "example": "Bu monografi, dijital arşivlerin bütünüyle tarafsız olduğu yönündeki yerleşik kabulü ilk bölümden itibaren sorunsallaştırmaktadır.",
+      "exampleUz": "Ushbu monografiya raqamli arxivlar mutlaqo xolis ekani haqidagi o‘rnashgan farazni birinchi bobdanoq muammolashtiradi.",
+      "exampleRu": "Эта монография с первой же главы проблематизирует устоявшееся представление о полной нейтральности цифровых архивов.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_33_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet doktorantura seminarida to‘rt nafar akademik va nashriyot muharriri monografiya xulosasi hamda tahliliy esse qoralamasini muhokama qilmoqda.",
+      "altRu": "Четверо исследователей и главный редактор университетского издательства обсуждают черновик резюме монографии и аналитического эссе на докторском семинаре.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_33",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_33_3",
+      "front": "Argüman mimarisi",
+      "backUz": "Dalillar me’morchiligi (tadqiqot yoki essedagi tezis, dalil, qarshi tezis va sintezning ichki mantiqiy tuzilishi)",
+      "backRu": "Архитектура аргументации (внутренняя логическая композиция доводов и разделов)",
+      "ipa": "[ar-gü-MAN mi-ma:-ri-si]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Okur rehberliği güçlü bir argüman mimarisi kurulduğunda dört yüz sayfalık çalışma tek bir düşünsel yay içinde kavranır.",
+      "exampleUz": "O‘quvchini yo‘naltiruvchi kuchli dalillar me’morchiligi qurilganda, to‘rt yuz sahifalik asar yagona fikriy yoy ichida anglanadi.",
+      "exampleRu": "При выстроенной архитектуре аргументации с ясной навигацией четырёхсотстраничный труд воспринимается как единая интеллектуальная дуга.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_33_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet doktorantura seminarida to‘rt nafar akademik va nashriyot muharriri monografiya xulosasi hamda tahliliy esse qoralamasini muhokama qilmoqda.",
+      "altRu": "Четверо исследователей и главный редактор университетского издательства обсуждают черновик резюме монографии и аналитического эссе на докторском семинаре.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_33",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_33_4",
+      "front": "Anlatım ekonomisi",
+      "backUz": "Ifoda iqtisodi (ortiqcha so‘zlardan voz kechib, eng kam vosita bilan eng chuqur va aniq ma’noni yetkazish tamoyili)",
+      "backRu": "Экономия выразительных средств (лаконичность и смысловая ёмкость научного слога)",
+      "ipa": "[an-la-TIM e-ko-no-mi-si]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Anlatım ekonomisi gözeten bir yazar, gereksiz sıfat yığınları yerine tek bir isabetli kavramla tüm paragrafı taşır.",
+      "exampleUz": "Ifoda iqtisodiga rioya qiluvchi muallif ortiqcha sifatlar uyumi o‘rniga bitta aniq tushuncha bilan butun paragrafni ko‘taradi.",
+      "exampleRu": "Автор, соблюдающий экономию выразительных средств, удерживает весь абзац одним точным понятием вместо нагромождения эпитетов.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_33_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet doktorantura seminarida to‘rt nafar akademik va nashriyot muharriri monografiya xulosasi hamda tahliliy esse qoralamasini muhokama qilmoqda.",
+      "altRu": "Четверо исследователей и главный редактор университетского издательства обсуждают черновик резюме монографии и аналитического эссе на докторском семинаре.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_33",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_33_5",
+      "front": "İhtiyatlı kesinlik",
+      "backUz": "Ehtiyotkor qat’iylik (mubolag‘ali mutlak da’volardan saqlanib, dalil doirasida ishonchli va vazmin hukm bildirish uslubi)",
+      "backRu": "Осторожная определённость (академическая уверенность в рамках доказательств без чрезмерных заявлений)",
+      "ipa": "[ih-ti-yat-LI ke-sin-lik]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Hakem kurulu, çalışmanın aşırı iddiadan kaçınarak ihtiyatlı kesinlik içinde sunduğu bulguları son derece ikna edici buldu.",
+      "exampleUz": "Taqriz hay’ati tadqiqotning haddan tashqari keskin da’vodan tiyilib ehtiyotkor qat’iylik bilan taqdim etgan natijalarini nihoyatda ishonarli deb topdi.",
+      "exampleRu": "Рецензенты нашли крайне убедительными выводы, поданные с осторожной определённостью и без чрезмерных утверждений.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_33_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet doktorantura seminarida to‘rt nafar akademik va nashriyot muharriri monografiya xulosasi hamda tahliliy esse qoralamasini muhokama qilmoqda.",
+      "altRu": "Четверо исследователей и главный редактор университетского издательства обсуждают черновик резюме монографии и аналитического эссе на докторском семинаре.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_33",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_33_6",
+      "front": "Çözümleyici deneme",
+      "backUz": "Tahliliy esse (biror ilmiy muammo yoki asarni dalil, qarshi tezis va sintez orqali chuqur tahlil qiluvchi nashr darajasidagi insho)",
+      "backRu": "Аналитическое эссе (глубокий разбор проблемы или труда с доказательствами, контраргументацией и синтезом)",
+      "ipa": "[çö-züm-le-yi-Cİ de-ne-me]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "İyi bir çözümleyici deneme, bilimsel nesnellik ile yazınsal zarafeti aynı paragraf omurgasında buluşturur.",
+      "exampleUz": "Yaxshi tahliliy esse ilmiy xolislik bilan badiiy-uslubiy nafosatni bitta paragraf umurtqasida uchrashtiradi.",
+      "exampleRu": "Хорошее аналитическое эссе соединяет научную объективность и литературное изящество в едином логическом костяке.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_33_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet doktorantura seminarida to‘rt nafar akademik va nashriyot muharriri monografiya xulosasi hamda tahliliy esse qoralamasini muhokama qilmoqda.",
+      "altRu": "Четверо исследователей и главный редактор университетского издательства обсуждают черновик резюме монографии и аналитического эссе на докторском семинаре.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_33",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_33_7",
+      "front": "Metni damıtmak",
+      "backUz": "Matnni saralamoq (qoralamani ortiqcha so‘zlardan tozalab eng mag‘izli, tiniq va yetuk shaklga keltirmoq)",
+      "backRu": "Отточить (дистиллировать) текст, очистив его до смысловой квинтэссенции",
+      "ipa": "[met-Nİ da-mıt-mak]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "C2",
+      "example": "İkinci düzeltme turunda metni damıtmak, hem gereksiz tekrarları temizledi hem de temel çıkarımı berraklaştırdı.",
+      "exampleUz": "Ikkinchi tuzatish bosqichida matnni saralash ham ortiqcha takrorlarni tozaladi, ham asosiy xulosani tiniqlashtirdi.",
+      "exampleRu": "Дистилляция текста во втором раунде правок очистила его от повторов и сделала главный вывод кристально ясным.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_33_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet doktorantura seminarida to‘rt nafar akademik va nashriyot muharriri monografiya xulosasi hamda tahliliy esse qoralamasini muhokama qilmoqda.",
+      "altRu": "Четверо исследователей и главный редактор университетского издательства обсуждают черновик резюме монографии и аналитического эссе на докторском семинаре.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_33",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_33_8",
+      "front": "Kavramsal sıkılık",
+      "backUz": "Konseptual qat’iylik va pishiqlik (atama va g‘oyalarning noaniqliksiz, mantiqiy bo‘shliqsiz qo‘llanishi)",
+      "backRu": "Концептуальная строгость (точность и непротиворечивость понятийного аппарата)",
+      "ipa": "[kav-ram-SAL sı-kı-lık]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Çalışmaya kalıcı akademik değer kazandıran şey, geniş kaynakçası kadar baştan sona koruduğu kavramsal sıkılıktır.",
+      "exampleUz": "Tadqiqotga barqaror akademik qiymat beruvchi narsa uning keng adabiyotlar ro‘yxati qadar boshidan oxirigacha saqlagan konseptual qat’iyligidir.",
+      "exampleRu": "Непреходящую научную ценность работе придаёт не только богатая библиография, но и выдержанная от начала до конца концептуальная строгость.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_33_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet doktorantura seminarida to‘rt nafar akademik va nashriyot muharriri monografiya xulosasi hamda tahliliy esse qoralamasini muhokama qilmoqda.",
+      "altRu": "Четверо исследователей и главный редактор университетского издательства обсуждают черновик резюме монографии и аналитического эссе на докторском семинаре.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_34",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_34_1",
+      "front": "Üslup çevikliği",
+      "backUz": "Uslubiy chaqqonlik (turli janr, auditoriya va vaziyatlarga mos uslubga zo‘riqishsiz tez o‘ta olish mahorati)",
+      "backRu": "Стилистическая гибкость (умение свободно переключаться между стилями в зависимости от ситуации)",
+      "ipa": "[üs-LUP çe-vik-li-i]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Yüksek bir üslup çevikliği sergileyen konuşmacı, resmî protokol dilinden samimi kulis sohbetine pürüzsüz bir geçiş yaptı.",
+      "exampleUz": "Yuksak uslubiy chaqqonlik ko‘rsatgan notiq rasmiy protokol tilidan samimiy sahna orti suhbatiga silliq o‘tdi.",
+      "exampleRu": "Оратор, проявивший высокую стилистическую гибкость, плавно перешёл от официального протокола к тёплой беседе в кулуарах.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_34_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Istanbuldagi xalqaro madaniyat va diplomatiya forumi yakunida to‘rt nafar so‘z ustasi va tadqiqotchi davra suhbatida muloqot san’atini muhokama qilmoqda.",
+      "altRu": "Четверо мастеров слова, дипломат и исследователь ведут итоговый круглый стол об искусстве общения на международном форуме в Стамбуле.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_34",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_34_2",
+      "front": "Dil düzeyi geçişi",
+      "backUz": "Til darajasi (registr) o‘tishi (rasmiy, akademik va samimiy nutq qatlamlari orasida ongli almashish)",
+      "backRu": "Переключение языкового регистра (осознанный переход между официальным, академическим и непринуждённым уровнями речи)",
+      "ipa": "[DİL dü-ze-yi ge-çi-şi]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Başarılı bir dil düzeyi geçişi, muhataba göre ayarlama yaparken konuşmacının doğal nezaketini korumasını sağlar.",
+      "exampleUz": "Muvaffaqiyatli registr o‘tishi suhbatdoshga moslashtirish chog‘ida notiqning tabiiy nazokatini saqlashini ta’minlaydi.",
+      "exampleRu": "Удачное переключение регистра позволяет подстроиться под адресата, сохранив естественную учтивость.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_34_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Istanbuldagi xalqaro madaniyat va diplomatiya forumi yakunida to‘rt nafar so‘z ustasi va tadqiqotchi davra suhbatida muloqot san’atini muhokama qilmoqda.",
+      "altRu": "Четверо мастеров слова, дипломат и исследователь ведут итоговый круглый стол об искусстве общения на международном форуме в Стамбуле.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_34",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_34_3",
+      "front": "Çabasız akıcılık",
+      "backUz": "Zo‘riqishsiz ravonlik (hech qanday tutilish va sun’iy kuchanishsiz erkin, tabiiy oqib boruvchi nutq)",
+      "backRu": "Непринуждённая, лёгкая беглость речи без видимого напряжения и запинок",
+      "ipa": "[ça-ba-SIZ a-kı-cı-lık]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Yıllarca süren okuma ve sözcük işçiliği, zamanla sahnede çabasız akıcılık ve doğal akışkanlık olarak meyve verir.",
+      "exampleUz": "Yillar davom etgan mutolaa va so‘z zargarligi vaqt o‘tib sahnada zo‘riqishsiz ravonlik va tabiiy oqim sifatida meva beradi.",
+      "exampleRu": "Годы чтения и работы со словом со временем приносят плоды в виде лёгкой беглости и естественной плавности на сцене.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_34_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Istanbuldagi xalqaro madaniyat va diplomatiya forumi yakunida to‘rt nafar so‘z ustasi va tadqiqotchi davra suhbatida muloqot san’atini muhokama qilmoqda.",
+      "altRu": "Четверо мастеров слова, дипломат и исследователь ведут итоговый круглый стол об искусстве общения на международном форуме в Стамбуле.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_34",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_34_4",
+      "front": "Zarif iğneleme",
+      "backUz": "Nafis kinoya (odob chegarasidan chiqmay va dil og‘ritmay qilingan nozik, aqlli piching)",
+      "backRu": "Изящная колкость (тонкая интеллектуальная шпилька в рамках такта и приличий)",
+      "ipa": "[za-RİF i:-ne-le-me]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Konuşmacının ölçülü bir tebessümle yönelttiği zarif iğneleme, kimseyi kırmadan tartışmadaki çelişkiyi açığa çıkardı.",
+      "exampleUz": "Notiqning me’yorli tabassum bilan yo‘llagan nafis kinoyasi hech kimning dilini og‘ritmasdan bahsdagi ziddiyatni ochib qo‘ydi.",
+      "exampleRu": "Изящная колкость, поданная оратором с мягкой улыбкой, никого не обидев, обнажила противоречие в споре.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_34_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Istanbuldagi xalqaro madaniyat va diplomatiya forumi yakunida to‘rt nafar so‘z ustasi va tadqiqotchi davra suhbatida muloqot san’atini muhokama qilmoqda.",
+      "altRu": "Четверо мастеров слова, дипломат и исследователь ведут итоговый круглый стол об искусстве общения на международном форуме в Стамбуле.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_34",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_34_5",
+      "front": "Suskunluğu kullanmak",
+      "backUz": "Sukutdan unumli foydalanmoq (jimlik va ongli pauzani ma’noli, ta’sirchan muloqot vositasiga aylantirmoq)",
+      "backRu": "Умело использовать молчание (превращать осознанную паузу в выразительный инструмент речи)",
+      "ipa": "[sus-kun-lu-U kul-lan-mak]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "C2",
+      "example": "Kriz anında hemen söze atılmak yerine suskunluğu kullanmak, salondaki gerginliği bir anda düşürür.",
+      "exampleUz": "Tang paytda darhol gapga tashlanish o‘rniga sukutdan foydalanish zaldagi taranglikni bir lahzada tushiradi.",
+      "exampleRu": "Умение использовать молчание в кризисный момент вместо поспешного ответа мгновенно снижает напряжение в зале.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_34_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Istanbuldagi xalqaro madaniyat va diplomatiya forumi yakunida to‘rt nafar so‘z ustasi va tadqiqotchi davra suhbatida muloqot san’atini muhokama qilmoqda.",
+      "altRu": "Четверо мастеров слова, дипломат и исследователь ведут итоговый круглый стол об искусстве общения на международном форуме в Стамбуле.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_34",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_34_6",
+      "front": "Tatlıya bağlamak",
+      "backUz": "Yaxshilik va murosa bilan yakunlamoq (kelishmovchilik yoki tortishuvni tinch, o‘zaro rozilik bilan hal qilmoq)",
+      "backRu": "Уладить полюбовно, свести спор к мирному и доброжелательному согласию",
+      "ipa": "[tat-lı-YA ba:-la-mak]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "C2",
+      "example": "Büyükelçinin kırmadan eleştiren yapıcı yaklaşımı sayesinde iki saatlik gergin oturum kısa sürede tatlıya bağlandı.",
+      "exampleUz": "Elchining dil og‘ritmaydigan bunyodkor yondashuvi tufayli ikki soatlik tarang majlis qisqa vaqtda murosa bilan yakunlandi.",
+      "exampleRu": "Благодаря конструктивной и тактичной позиции посла двухчасовое напряжённое заседание удалось быстро уладить полюбовно.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_34_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Istanbuldagi xalqaro madaniyat va diplomatiya forumi yakunida to‘rt nafar so‘z ustasi va tadqiqotchi davra suhbatida muloqot san’atini muhokama qilmoqda.",
+      "altRu": "Четверо мастеров слова, дипломат и исследователь ведут итоговый круглый стол об искусстве общения на международном форуме в Стамбуле.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_34",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_34_7",
+      "front": "Vakar",
+      "backUz": "Viqor (vazmin salobat, og‘ir-bosiq qadr-qimmat va munosib tutum)",
+      "backRu": "Достоинство, степенность, спокойная величавость в манере держаться и говорить",
+      "ipa": "[va-KAR]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C2",
+      "example": "Sert eleştirileri öfkeye kapılmadan derin bir vakar ve olgunlukla karşılaması salonda büyük saygı uyandırdı.",
+      "exampleUz": "Keskin tanqidlarni g‘azabga berilmasdan teran viqor va yetuklik bilan qarshi olishi zalda katta hurmat uyg‘otdi.",
+      "exampleRu": "То, с каким достоинством и зрелостью она встретила резкую критику, не поддаваясь гневу, вызвало в зале глубокое уважение.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_34_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Istanbuldagi xalqaro madaniyat va diplomatiya forumi yakunida to‘rt nafar so‘z ustasi va tadqiqotchi davra suhbatida muloqot san’atini muhokama qilmoqda.",
+      "altRu": "Четверо мастеров слова, дипломат и исследователь ведут итоговый круглый стол об искусстве общения на международном форуме в Стамбуле.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_34",
+    "moduleId": "tr_c2_e",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_34_8",
+      "front": "Dilin ruhunu kavramak",
+      "backUz": "Tilning ruhini anglamoq (tilning ichki mantig‘i, ohangi, nozik ishoralari va madaniy qalbini chuqur his etmoq)",
+      "backRu": "Постичь дух языка (глубоко прочувствовать внутреннюю логику, музыку и культурную душу языка)",
+      "ipa": "[di-LİN ru:-hu-nu kav-ra-mak]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "C2",
+      "example": "Sözlük karşılıklarını aşıp deyimlerin duygu tonunu hissetmeye başladığınızda dilin ruhunu kavramak gerçek olur.",
+      "exampleUz": "Lug‘at muqobillaridan oshib, iboralarning hissiy ohangini his eta boshlaganingizda tilning ruhini anglash haqiqatga aylanadi.",
+      "exampleRu": "Когда вы выходите за пределы словарных эквивалентов и чувствуете эмоциональный тон идиом, постижение духа языка становится реальностью.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_34_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Istanbuldagi xalqaro madaniyat va diplomatiya forumi yakunida to‘rt nafar so‘z ustasi va tadqiqotchi davra suhbatida muloqot san’atini muhokama qilmoqda.",
+      "altRu": "Четверо мастеров слова, дипломат и исследователь ведут итоговый круглый стол об искусстве общения на международном форуме в Стамбуле.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
     "lessonId": "lesson_tr_tys_01",
     "moduleId": "tr_tys",
     "cefrLevel": "C1",

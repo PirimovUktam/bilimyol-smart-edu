@@ -1,0 +1,227 @@
+{
+  "moduleId": "tr_c2_e",
+  "aiQaVersion": "turkish-expansion-ai-qa-2026-12-21",
+  "auditedAt": "2026-12-21",
+  "humanReviewStatus": "pending",
+  "humanReviewNote": "Independent AI editorial pass complete; native Turkish human linguist sign-off remains pending.",
+  "totalLessonsAudited": 6,
+  "totalFindingsFixed": 30,
+  "lessons": {
+    "lesson_tr_c2_29": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 5,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "masteryQuestions[1].text, masteryQuestions[1].textRu (q_tr_c2_29_m2)",
+          "issue": "Prompt asked learners to match terms from futurology, biotechnology, and cryptography («kriptografiyaga oid» / «и криптографии»), although none of the four matchPairs («zayıf sinyal», «çift kullanımlı teknoloji», «biyouyumluluk», «dijital ikiz») pertains to cryptography.",
+          "fix": "Updated both prompts to «ilg‘or muhandislikka oid» / «и передовой инженерии» matching the actual dual-use and digital-twin items."
+        },
+        {
+          "severity": "moderate",
+          "field": "grammarLab.chain[1].ruleNoteRu",
+          "issue": "Morphologically contradictory label «Отглагольно-отымённый суффикс» for denominal verb-forming suffix «-le» attached to noun root «ölçek».",
+          "fix": "Corrected to «Отымённый глаголообразующий суффикс»."
+        },
+        {
+          "severity": "moderate",
+          "field": "uzbekTrap.question, masteryQuestions[0] (explanation, explanationRu)",
+          "issue": "Positional option references («1-variantda» / «В 1-м варианте») become factually wrong after deterministic MCQ shuffling in prepare-turkish.mjs.",
+          "fix": "Replaced with position-agnostic phrasing («To‘g‘ri variantda» / «В верном варианте»)."
+        },
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[1,3,4,6,10].tr, speaking.targetPhrase, speaking.modelReplies[1], reading.passageTr, writing.freePrompt.sampleResponse, vocabBank[11,15,39,42,52,57,65,82,83,98,106,124,127]",
+          "issue": "TDK orthography, syntax, punctuation, and Uzbek gloss errors: joined/misspelled terms («arayüzler» → «ara yüzler», «mikroskobik» → «mikroskopik», «mikro yerçekimi» → «mikro yer çekimi»), missing circumflexes («Merkezî», «askerî»), semicolons before «oysa» and «zira», commas after single converbs/conditionals, missing commas after «değil» and «kalmaz», syntactic fusion «denetimine açık kaynak kodlu yazılımlar», Uzbek verb infinitive «kibertiymoq» for noun lemma «siber caydırıcılık», and «nuqtai» («nuqtayi»).",
+          "fix": "Corrected all TDK spellings, circumflexes, punctuation, syntax («denetimine olanak tanıyan açık kaynak kodlu yazılımlar»), and Uzbek glosses («kibertiyish», «nuqtayi nazaridan»), and synced vocab/tr_c2_e.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "writing.freePrompt.explanation, writing.freePrompt.explanationRu, carousel[3].pronunciation, speaking.pronunciationGuide, flashcards[2,5].ipa",
+          "issue": "Word-count overstatement claimed «310+» words whereas sampleResponse has 299 words (passes >=250), plus pronounced «ğ» in «si-YAH ku-ğu o-la-yı», missing vowel length on «ze-KÂ», and double primary stress in flashcards[2].ipa.",
+          "fix": "Updated word-count claims to «295+» and standardized pronunciation guides («si-YAH ku-u o-la-yı», «ya-pay ze-KÂ:», «[a-çık-la-na-bi-LİR ya-pay ze-kâ:]»)."
+        }
+      ]
+    },
+    "lesson_tr_c2_30": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 5,
+      "findings": [
+        {
+          "severity": "critical",
+          "field": "writing.question.text (q_tr_c2_30_write)",
+          "issue": "Direct answer spoiler revealed «(`palimpsest`)» verbatim inside the fill_blank prompt and erroneously asked for «ikkinchi kalit so‘zni» despite the template having only one blank.",
+          "fix": "Rewrote prompt to clue the concept («oldingi davrlarning xotira qatlamlari ustma-ust saqlangan ko‘p qatlamli matn») without disclosing the target answer."
+        },
+        {
+          "severity": "moderate",
+          "field": "uzbekTrap.question, masteryQuestions[0,2] (explanation, explanationRu)",
+          "issue": "Positional option references («1-variantda», «1-qatorda», «В 1-м варианте», «В 1-м ряду») break under deterministic MCQ option shuffling.",
+          "fix": "Replaced with position-agnostic phrasing («To‘g‘ri variantda», «To‘g‘ri qatorda», «В верном варианте», «В верном ряду»)."
+        },
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[6,7,11,12], speaking.targetPhrase, reading.passageTr, reading.followUpQuestions[0], writing.question.blankTemplate, writing.freePrompt.sampleResponse, flashcards[1].example, masteryQuestions[0], falseFriends[1].exampleTr, vocabBank[2,3,6,12,18,24,25,29,32,35,52,63,70,72,82,84,90,103,109,127]",
+          "issue": "TDK consonant softening, capitalization, compound, circumflex, and punctuation violations: unsoftened «diyaloga»/«diyalogun» («diyaloğa»/«diyaloğun»), lowercase epoch and title «Antik çağ»/«Fuzuli'nin ünlü su kasidesinde» («Antik Çağ'»/«Fuzulî'nin ünlü Su Kasidesi'nde»), non-TDK spellings («tersyüz», «bilinçdışının», «metinlerarası» including lemma vb_tr_c2_30_053, «disiplinlerarası», «anti-estetik», «yeraltı», «öğeler»), missing circumflexes («edebî», «resmî», «Tarihî»), semicolons before «zira»/«ama»/«ancak», commas after single converbs/conditionals, and missing commas after «değil»/«kalmaz».",
+          "fix": "Corrected all TDK spellings, softening, capitalization, circumflexes, and punctuation across all lesson sections and vocabBank (updating lemma vb_tr_c2_30_053 to «metinler arası gönderme» with 0 registry collisions), and synced vocab/tr_c2_e.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "writing.freePrompt.explanation, writing.freePrompt.explanationRu, carousel[5].pronunciation, speaking.pronunciationGuide",
+          "issue": "Word-count overstatement claimed «325+» words whereas sampleResponse has 319 words (passes >=250), plus pronounced «ğ» in «ha:-mi-li-ği» and missing vowel-length markers in «u-ru-na» and «me-sa-fey-le».",
+          "fix": "Updated word-count claims to «315+» and corrected pronunciation guides («ha:-mi-li-i», «u:-ru-na», «me-sa:-FEY-le»)."
+        },
+        {
+          "severity": "minor",
+          "field": "carousel[0].uzExplanation, vocabBank[116].uz, vocabBank[116].exampleUz (vb_tr_c2_30_117)",
+          "issue": "Non-standard Uzbek orthography «faciaviy» («fojiaviy») and «biyenale»/«biyenalesi» («biyennale»/«biyennalesi»).",
+          "fix": "Corrected Uzbek spellings in carousel[0] and vocabBank[116] and synced vocab/tr_c2_e.json."
+        }
+      ]
+    },
+    "lesson_tr_c2_31": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 5,
+      "findings": [
+        {
+          "severity": "critical",
+          "field": "dialogueLines[12].ru",
+          "issue": "Omitted translation: the final sentence of dialogueLines[12].tr («Kimse karşı tarafı susturmaya çalışmadı; aksine, herkes fikir değiştirmeye açıklık gösterdi.») was completely missing from dialogueLines[12].ru.",
+          "fix": "Appended the complete Russian translation restoring full TR/UZ/RU semantic parity."
+        },
+        {
+          "severity": "moderate",
+          "field": "masteryQuestions[0] (explanation, explanationRu)",
+          "issue": "Positional option references («1-variant» / «1-й вариант») break under deterministic MCQ shuffling.",
+          "fix": "Replaced with position-agnostic phrasing («To‘g‘ri variant» / «Верный вариант»)."
+        },
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[0,1,4,6,8,9,12].tr, carousel[4].wrongUzbekTransfer, speaking.roleplayPromptTr, speaking.modelReplies[1], reading.passageTr, writing.freePrompt.sampleResponse, uzbekTrap.question.options[3], flashcards[0].example, masteryQuestions[0].dialogueContext[0], vocabBank[3,4,22,53,73,76,86,93,102,117,123,124,128]",
+          "issue": "TDK orthography and punctuation violations: joined «sinirbilim» («sinir bilimi») and «sözdizimsel» («söz dizimsel»), typo «müdahele» («müdahale»), unsoftened «diyalogun» («diyaloğun»), semicolons/commas before «ancak»/«zira»/«oysa», commas after single converbs/conditionals, and missing commas after «; aksine,» and contrastive «değil,».",
+          "fix": "Corrected all TDK spellings, softening, and punctuation across all affected fields and synced vocab/tr_c2_e.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "writing.freePrompt.explanation, writing.freePrompt.explanationRu, speaking.pronunciationGuide",
+          "issue": "Word-count overstatement claimed «310+» words whereas sampleResponse has 297 words (passes >=250), plus five Turkish prosodic stress errors («is-te-MEM», «an-cak», «bu-ra-DA», «ay-NI», «kul-la-nı-yo-ruz»).",
+          "fix": "Updated word-count claims to «295+» and corrected stress notation («is-TE-mem», «AN-cak», «BU-ra-da», «AY-nı», «kul-la-NI-yo-ruz»)."
+        },
+        {
+          "severity": "minor",
+          "field": "vocabBank[24].exampleUz (vb_tr_c2_31_025)",
+          "issue": "Non-standard Uzbek spelling «illuziya» instead of standard «illyuziya».",
+          "fix": "Corrected to «illyuziya» and synced vocab/tr_c2_e.json."
+        }
+      ]
+    },
+    "lesson_tr_c2_32": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 5,
+      "findings": [
+        {
+          "severity": "critical",
+          "field": "masteryQuestions[1] (q_tr_c2_32_m2)",
+          "issue": "Sentence-order placement spoilers: orderedTokens attached a trailing period to «kurabilir.» and a comma to «araştırmacı,», telegraphing token positions.",
+          "fix": "Removed punctuation from orderedTokens, included all four punctuated/unpunctuated variants in acceptedAnswers, and aligned wrongFeedback/wrongFeedbackRu."
+        },
+        {
+          "severity": "moderate",
+          "field": "reading.followUpQuestions[1].explanation (q_tr_c2_32_read3), masteryQuestions[0] (explanation, explanationRu)",
+          "issue": "Factual count mismatch claimed «5 mezon» whereas paragraph 5 of reading.passageTr enumerates 6 criteria (açıklama gücü, öngörü gücü, kuramsal tutumluluk, basitlik ilkesi, uyum yeteneği, kapsam genişliği), plus positional «1-variant» / «1-й вариант» references in masteryQuestions[0].",
+          "fix": "Updated criterion count to «6 mezon» and replaced positional references with «To‘g‘ri variant» / «Верный вариант»."
+        },
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[1,5,7].tr, speaking.roleplayPromptTr, reading.passageTr, writing.freePrompt.sampleResponse, vocabBank[2,6,18,55,57,59,72,73,106,128]",
+          "issue": "TDK punctuation and compound errors: semicolon before «fakat», commas after single converbs/conditionals, hyphenated «Meta-analiz» («Meta analiz»), and missing commas after «; aksine,», contrastive «değil,», parenthetical «, yani», and parallel clause «çöküş işareti, diğerince».",
+          "fix": "Corrected all TDK punctuation and spelling across all affected fields and synced vocab/tr_c2_e.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "writing.freePrompt.explanation, writing.freePrompt.explanationRu, carousel[2].pronunciation, speaking.pronunciationGuide, flashcards[0,1,3,5].ipa",
+          "issue": "Word-count overstatement claimed «310+» words whereas sampleResponse has 287 words (passes >=250), plus Turkish syllabification, silent-«ğ», and double-stress errors («ek-o-lo-JİK», «kör-ü-kö-rü-NE», «yan-lı-lı-ğı», «in-di-ği-miz-de», «fark-lı-lı-ğın-dan», «do-ğan», «o-la-ĞAN», and dual capitals in flashcards[1,3]).",
+          "fix": "Updated word-count claims to «285+» and standardized Turkish CV syllabification, silent-«ğ» vowel notation, and compound stress across carousel, speaking, and flashcards."
+        },
+        {
+          "severity": "minor",
+          "field": "dialogueLines[2,10].uz, vocabBank[89,105].exampleUz",
+          "issue": "Awkward Turkish infinitive calques in Uzbek translations («birincil veriye inmek qilib», «varsayımları açığa vurmak ishini bajaraman», «ikincil yorumu sorgulamak qilib», «yeniden analiz etmekka») and unhyphenated «to‘g‘ridan to‘g‘ri».",
+          "fix": "Smoothed dialogueLines[2,10].uz into natural Uzbek with parenthetical Turkish terms, hyphenated «to‘g‘ridan-to‘g‘ri», and synced vocab/tr_c2_e.json."
+        }
+      ]
+    },
+    "lesson_tr_c2_33": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 4,
+      "findings": [
+        {
+          "severity": "critical",
+          "field": "dialogueLines[9].ru, culturalNoteRu",
+          "issue": "Mixed-script encoding error: Cyrillic letter «ө» (U+04E9) was embedded inside Latin word «өztürkçe» in two Russian fields.",
+          "fix": "Replaced both occurrences with proper Latin «Öztürkçe»."
+        },
+        {
+          "severity": "moderate",
+          "field": "masteryQuestions[2].text (q_tr_c2_33_m3), uzbekTrap.question, masteryQuestions[0,2] (explanation, explanationRu)",
+          "issue": "Prompt inaccurately wrote «Quyidagi ikki variantdan» for a 4-option MCQ, and uzbekTrap / masteryQuestions[0,2] explanations used positional «1-variantda» / «1-variant» / «В 1-м варианте» / «1-й вариант» references.",
+          "fix": "Changed prompt to «Quyidagi to‘rt variantdan» and updated all explanations to position-agnostic phrasing."
+        },
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[2,3,5,7,9,10,11].tr, speaking.roleplayPromptTr, speaking.modelReplies[0,1], reading.passageTr, writing.freePrompt.sampleResponse, flashcards[2].example, masteryQuestions[0].options[1], vocabBank[1,7,9,13,18,27,29,35,39,46,48,55,73,76,89,94,95,98,99,101,105,117]",
+          "issue": "TDK orthography, capitalization, circumflex, and punctuation violations: joined/lowercase forms («özgüvenli» → «öz güvenli», «öztürkçe» → «Öztürkçe», «tarihyazımının» → «tarih yazımının»), missing circumflex («resmî»), lowercase finite clause after colon («: yerel dayanışma»), commas/semicolons before «ama»/«ancak»/«meğer»/«oysa»/«zira», commas after single/final converbs and conditionals, and missing commas after contrastive «değil», «; aksine,», «; bununla birlikte,», and coordinated predicates.",
+          "fix": "Corrected all TDK spellings, capitalization, circumflexes, and punctuation across all sections and vocabBank, and synced vocab/tr_c2_e.json."
+        },
+        {
+          "severity": "minor",
+          "field": "reading.question.explanations[3], reading.followUpQuestions[0].explanation, reading.followUpQuestions[0].explanations[1], vocabBank[73].uz, speaking.pronunciationGuide",
+          "issue": "Turkish word «mutlakçı» leaked 3 times into Uzbek prose, inline Turkish examples in vocabBank[73].uz lacked backtick delimiting, and speaking.pronunciationGuide had malformed mixed-case stress «ki-ta-Bın».",
+          "fix": "Replaced Uzbek leaks with «mutlaqlashtiruvchi», wrapped Turkish examples in backticks (synced vocab/tr_c2_e.json), and corrected stress notation to «ki-ta-BIN»."
+        }
+      ]
+    },
+    "lesson_tr_c2_34": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 6,
+      "findings": [
+        {
+          "severity": "critical",
+          "field": "writing.question.text, writing.question.textRu (q_tr_c2_34_write)",
+          "issue": "Direct answer spoiler revealed both «sadede» and «dönelim» verbatim in the Uzbek fill_blank prompt (and «sadede dönmek» in Russian).",
+          "fix": "Revised both prompts to clue base noun «sadet» (dative with softening) + «dönmek» (1st-person plural optative) without revealing the inflected answer."
+        },
+        {
+          "severity": "critical",
+          "field": "reinforcement.explanationRu (q_tr_c2_34_reinf)",
+          "issue": "Missing Russian translation: field contained zero Cyrillic text and listed only raw Turkish terms.",
+          "fix": "Added accurate Russian glosses for all three C2 terms."
+        },
+        {
+          "severity": "moderate",
+          "field": "vocabBank[62].exampleTr (vb_tr_c2_34_063)",
+          "issue": "Internal false-friend contradiction used «Mülakatta» for a journalist's press interview despite carousel[5] and falseFriends[1] explicitly teaching «mülakat» = job interview vs «röportaj / söyleşi» = press interview.",
+          "fix": "Changed «Mülakatta» to «Röportajda» and synced vocab/tr_c2_e.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "uzbekTrap.question, masteryQuestions[0,2] (explanation, explanationRu)",
+          "issue": "Positional option references («1-variantda» / «1-variant» / «В 1-м варианте» / «1-й вариант») break under deterministic MCQ shuffling.",
+          "fix": "Replaced with position-agnostic phrasing («To‘g‘ri variantda» / «To‘g‘ri variant» / «В верном варианте» / «Верный вариант»)."
+        },
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[1,2,3,7,8].tr, carousel[4].naturalTurkish, reading.passageTr, flashcards[6].example, vocabBank[0,12,23,27,51,54,126]",
+          "issue": "Awkward modifier placement «büyük bir sözün ağırlığı» in dialogueLines[2].tr and reading.passageTr, non-TDK spellings («dilbilimsel» → «dil bilimsel», «özgüvenli» → «öz güvenli», «öztürkçe» → «Öztürkçe»), missing circumflexes («resmî» / «Resmî» in 4 vocabBank items), semicolons before «zira»/«meğer»/«ancak»/«ama»/«oysa», and single converb commas.",
+          "fix": "Refined both «sözün ağırlığını taşımak» clauses to idiomatic C2 Turkish, fixed all TDK spellings, circumflexes, and punctuation across all sections, and synced vocab/tr_c2_e.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "writing.freePrompt.explanation, writing.freePrompt.explanationRu, speaking.pronunciationGuide, carousel[2].pronunciation, vocabBank[44].exampleRu",
+          "issue": "Word-count overstatement claimed «330+» words whereas sampleResponse has 278 words (passes >=260), lexical stress error «ge-LİN» («bride») instead of imperative «GE-lin» («come!»), missing circumflex in «er-ka:n» («er-kâ:n»), and Russian orthography error «за считанные минуты» («за считаные минуты»).",
+          "fix": "Updated word-count claims to «275+», corrected pronunciation guides («GE-lin», «er-kâ:n»), fixed Russian spelling, and synced vocab/tr_c2_e.json."
+        }
+      ]
+    }
+  }
+}
