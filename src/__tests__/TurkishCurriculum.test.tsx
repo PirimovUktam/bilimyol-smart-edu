@@ -1,13 +1,15 @@
+import fs from 'node:fs';
+import path from 'node:path';
 import React from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { beforeEach, describe, expect, it } from 'vitest';
-import learnerJson from '../../content/turkish/learner.json';
+import type { Lesson, LessonFlashcard } from '@/domain/entities/Lesson';
+import type { LearningPathNode } from '@/domain/entities/LearningPathNode';
+import type { CefrLevelId } from '@/domain/entities/Question';
 import { InMemoryCourseRepository } from '@/data/repositories/InMemoryCourseRepository';
 import { InMemoryLessonRepository } from '@/data/repositories/InMemoryLessonRepository';
 import { InMemoryLearnerRepository } from '@/data/repositories/InMemoryLearnerRepository';
-import { TURKISH_LESSONS, TURKISH_ROADMAP } from '@/data/datasources/turkish';
 import { TURKISH_COURSE, TURKISH_SKILLS, estimateTurkishTysBand } from '@/data/datasources/turkishCatalog';
-import { TURKISH_ALL_FLASHCARD_ENTRIES } from '@/data/datasources/turkishFlashcards';
 import { TURKISH_PLACEMENT_QUESTIONS } from '@/data/datasources/turkishPlacement';
 import { DemoAITutorService } from '@/data/services/DemoAITutorService';
 import { matchesAcceptedAnswer, normalizeTurkishFreeText } from '@/domain/entities/Question';
@@ -32,6 +34,19 @@ import {
 } from '@/features/lesson/TurkishExperienceWidgets';
 import { computeTysResult } from '@/domain/assessment/tysScoring';
 import { hasPassedRequiredQuestions } from '@/app/store/useLessonStore';
+
+const turkishContentDir = path.resolve(process.cwd(), 'content', 'turkish');
+const publishedTurkish = JSON.parse(
+  fs.readFileSync(path.join(turkishContentDir, 'published.json'), 'utf8'),
+) as { lessons: Lesson[]; roadmap: LearningPathNode[] };
+const TURKISH_LESSONS: Record<string, Lesson> = Object.fromEntries(
+  publishedTurkish.lessons.map((lesson) => [lesson.id, lesson]),
+);
+const TURKISH_ROADMAP: LearningPathNode[] = publishedTurkish.roadmap;
+const TURKISH_ALL_FLASHCARD_ENTRIES = JSON.parse(
+  fs.readFileSync(path.join(turkishContentDir, 'flashcards.json'), 'utf8'),
+) as Array<{ lessonId: string; moduleId: string; cefrLevel: CefrLevelId; card: LessonFlashcard }>;
+const learnerJsonText = fs.readFileSync(path.join(turkishContentDir, 'learner.json'), 'utf8');
 
 describe('BilimYo‘l Turkish Language Experience (CEFR A1–C2 + TYS B2–C1)', () => {
   let courseRepo: InMemoryCourseRepository;
@@ -105,10 +120,9 @@ describe('BilimYo‘l Turkish Language Experience (CEFR A1–C2 + TYS B2–C1)',
     }
 
     // Learner-safe payload must never leak answer keys or provenance
-    const serializedLearner = JSON.stringify(learnerJson);
-    expect(serializedLearner).not.toContain('"correctIndex"');
-    expect(serializedLearner).not.toContain('"acceptedAnswers"');
-    expect(serializedLearner).not.toContain('"provenance"');
+    expect(learnerJsonText).not.toContain('"correctIndex"');
+    expect(learnerJsonText).not.toContain('"acceptedAnswers"');
+    expect(learnerJsonText).not.toContain('"provenance"');
   }, 30_000);
 
   it('normalizes Turkish İ/i and I/ı accurately and exempts course_turkish_01 from Uzbek spelling rewrites', () => {

@@ -1,6 +1,9 @@
+import fs from 'node:fs';
+import path from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { TURKISH_LESSONS, TURKISH_ROADMAP } from '@/data/datasources/turkish';
-import { TURKISH_ALL_FLASHCARD_ENTRIES } from '@/data/datasources/turkishFlashcards';
+import type { Lesson, LessonFlashcard } from '@/domain/entities/Lesson';
+import type { LearningPathNode } from '@/domain/entities/LearningPathNode';
+import type { CefrLevelId } from '@/domain/entities/Question';
 import {
   inferTurkishCefrLevelFromLessonId,
   loadTurkishFlashcardsForLevels,
@@ -11,6 +14,18 @@ import {
   loadTurkishRoadmap,
   loadTurkishRoadmapIndex,
 } from '@/data/datasources/turkishLazy';
+
+const turkishContentDir = path.resolve(process.cwd(), 'content', 'turkish');
+const publishedTurkish = JSON.parse(
+  fs.readFileSync(path.join(turkishContentDir, 'published.json'), 'utf8'),
+) as { lessons: Lesson[]; roadmap: LearningPathNode[] };
+const TURKISH_LESSONS: Record<string, Lesson> = Object.fromEntries(
+  publishedTurkish.lessons.map((lesson) => [lesson.id, lesson]),
+);
+const TURKISH_ROADMAP: LearningPathNode[] = publishedTurkish.roadmap;
+const TURKISH_ALL_FLASHCARD_ENTRIES = JSON.parse(
+  fs.readFileSync(path.join(turkishContentDir, 'flashcards.json'), 'utf8'),
+) as Array<{ lessonId: string; moduleId: string; cefrLevel: CefrLevelId; card: LessonFlashcard }>;
 
 describe('Turkish CEFR-level & module-level lazy loading', () => {
   it('loads lightweight roadmap index without requiring monolithic curriculum payload', async () => {
