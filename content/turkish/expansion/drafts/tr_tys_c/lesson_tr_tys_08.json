@@ -1,0 +1,1054 @@
+{
+  "id": "lesson_tr_tys_08",
+  "skillId": "skill_tr_writing",
+  "skillDomain": "writing",
+  "cefrLevel": "C1",
+  "estimatedMinutes": 30,
+  "episodeTitle": "8-qism · TYS Yazma 2-topshiriq ustaxonasi: 200+ so‘zlik C1 akademik esse",
+  "title": "TYS Yazma 2-topshiriq ustaxonasi: 200+ so‘zlik C1 akademik esseda tezis, bog‘lamalar va L1 xatolar tahlili",
+  "titleRu": "Мастерская TYS Yazma (Задание 2): тезис, связки и разбор ошибок L1 в академическом эссе C1 от 200 слов",
+  "summary": "Yunus Emre Enstitüsü 2026-11-23 TYS formatiga (jami 180 daq; Yazma 60 daq, 25 ball, baraj ≥16/25; 2-topshiriq ~40 daq, ≥200 so‘z, 15/25 ball) mos C1 argumentativ esse ustaxonasi: 4 abzatsli kompozitsiya (`sav cümlesi`, `gelişme paragrafı`, `karşı sav`, `kapanış cümlesi`), yuqori registrli bog‘lamalar (`her ne kadar`, `halbuki`, `buna ek olarak`, `tam aksine`, `dahası`, `bütün bunlar ışığında`) hamda o‘zbek tilidan salbiy interferensiya (`ana dili aktarımı`, `çeviri kokmak`, `tamlama yanlışlığı`, `söz dizimi hatası`) klinikasi.",
+  "summaryRu": "Мастерская 2-го задания TYS Yazma по формату Yunus Emre Enstitüsü 2026-11-23 (всего 180 мин; Yazma 60 мин, 25 б., порог ≥16/25; Задание 2 — ~40 мин, ≥200 слов, 15/25 б.): 4-абзацная структура (`sav cümlesi`, `gelişme paragrafı`, `karşı sav`, `kapanış cümlesi`), академические связки (`her ne kadar`, `halbuki`, `bütün bunlar ışığında`) и разбор отрицательного переноса из узбекского (`ana dili aktarımı`, `çeviri kokmak`, `tamlama yanlışlığı`).",
+  "canDoUz": "TYS Yazma 2-topshirig‘ida 40 daqiqa ichida kamida 200 so‘zlik 4 abzatsli C1 akademik esse tuzib, aniq tezis (`sav cümlesi`) ilgari sura olaman, qarshi nuqtayi nazarni (`karşı sav`) xolis dalillar bilan rad eta olaman hamda o‘zbek tilidan keladigan sintaktik kalka va izofa xatolarini yakuniy tahrirda bartaraf eta olaman.",
+  "canDoRu": "Могу за 40 минут написать 4-абзацное академическое эссе уровня C1 объёмом не менее 200 слов с чётким тезисом (`sav cümlesi`), опровержением контраргумента (`karşı sav`), точными связками и без синтаксических калек и ошибок в изафетах из-за переноса L1.",
+  "sceneVisualId": "scene_tys_exam",
+  "sceneVisualAltUz": "TYS Yazma 2-topshiriq ustaxonasida ustozlar va C1 nomzodlar 200+ so‘zlik akademik esse qoralamasini, bog‘lamalar jadvalini va L1 interferensiya tuzatishlarini tahlil qilmoqda.",
+  "sceneVisualAltRu": "На мастерской 2-го задания TYS Yazma преподаватели и кандидаты уровня C1 разбирают черновик академического эссе на 200+ слов, таблицу связок и исправление ошибок переноса L1.",
+  "hookUz": "TYS 2. Oturumda 2-topshiriq (≥200 so‘z, ~40 daqiqa) Yazma bo‘limidagi 25 ballning 15 ballini — ya’ni 60% vaznini belgilaydi! B2 (46–69) va C1 (70–100) o‘rtasidagi chegarani ko‘pincha aynan shu esse hamda 16/25 baraji hal qiladi. Biroq o‘zbekzabon nomzodlar fikr boy bo‘lsa ham «çeviri kokmak», `tamlama yanlışlığı` va dalilsiz qolgan umumiy gaplar tufayli C1 bandiga chiqa olmaydi. Bugun Prof. Dr. Leyla, Dr. Kaan, Zümra va Ferhat bilan 200+ so‘zlik mukammal C1 esse me’morchiligini bosqichma-bosqich quramiz!",
+  "hookRu": "Во 2-й сессии TYS 2-е задание (≥200 слов, ~40 минут) даёт 15 из 25 баллов раздела Yazma! Границу между B2 (46–69) и C1 (70–100) при обязательном пороге ≥16/25 чаще всего определяет именно это эссе. Из-за калек (`çeviri kokmak`), ошибок в изафетах и нехватки контраргументов многие теряют заветные баллы. Вместе с проф. Лейлой, д-ром Кааном, Зюмрой и Ферхатом выстроим безупречное академическое эссе C1!",
+  "dialogueAudioId": "audio_tr_tys_08",
+  "dialogueLines": [
+    {
+      "speaker": "Prof. Dr. Leyla",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "TYS Yazma ikinci görev atölyesine hoş geldiniz. Yunus Emre Enstitüsünün 2026-11-23 sınav çerçevesinde yüz seksen dakikalık toplam sürenin altmış dakikası Yazmaya ayrılıyor ve yirmi beş puanın on beşini bu iki yüz sözcüklük akademik deneme oluşturuyor. Yazma barajının en az on altı puan olduğunu hatırlayınca bu görevin ağırlığı kendiliğinden ortaya çıkıyor.",
+      "uz": "TYS Yazma ikkinchi topshiriq ustaxonasiga xush kelibsiz. Yunus Emre Enstitüsü ning 2026-11-23 imtihon doirasida jami 180 daqiqalik vaqtning 60 daqiqasi Yazma ga ajratiladi va 25 ballning 15 ballini aynan shu 200 so‘zlik akademik esse tashkil qiladi. Yazma baraji kamida 16 ball ekanini eslasak, ushbu topshiriqning salmog‘i o‘z-o‘zidan ayon bo‘ladi.",
+      "ru": "Добро пожаловать на мастерскую второго задания TYS Yazma. В формате Yunus Emre Enstitüsü от 2026-11-23 из 180 минут экзамена 60 отводятся на письмо, и 15 из 25 баллов приносит академическое эссе от 200 слов. С учётом обязательного порога 16 баллов вес этого задания очевиден."
+    },
+    {
+      "speaker": "Dr. Kaan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Üstelik C1 bandı olan yetmiş ila yüz puan aralığına yükselmek için yalnızca kelime sınırını doldurmak yetmiyor. Okuma sekiz, Dinleme altı, Yazma on altı ve Konuşma on altı barajlarını aşmanın yanında, yazınızın dört paragraflı disiplinli bir planla kurgulanması ve her iddianın somut gerekçeyle temellendirilmesi gerekiyor.",
+      "uz": "Boz ustiga, C1 oralig‘i bo‘lgan 70–100 ballga chiqish uchun shunchaki so‘z chegarasini to‘ldirish yetmaydi. Okuma 8, Dinleme 6, Yazma 16 va Konuşma 16 barajlaridan o‘tish bilan birga, matningiz to‘rt abzatsli intizomli reja bilan tuzilishi va har bir da’vo aniq dalil bilan asoslanishi lozim.",
+      "ru": "Более того, для выхода на C1 (70–100 баллов) недостаточно просто набрать двести слов. Помимо порогов 8/6/16/16, текст должен быть выстроен по дисциплинированному 4-абзацному плану с обоснованием каждого довода."
+    },
+    {
+      "speaker": "Aday Zümra",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Hocam, ben kırk dakikam varken zaman kaybederim korkusuyla taslak yapmadan hemen yazmaya başlıyorum. Ama ikinci paragrafa gelince aynı düşünceyi farklı sözcüklerle döndürüp durduğumu fark ediyorum ve anlatım bütünlüğü dağılıyor.",
+      "uz": "Ustoz, men qirq daqiqam bor paytda vaqt yo‘qotaman deb qo‘rqib qoralama tuzmasdan darhol yozishga kirishaman. Lekin ikkinchi abzatsga kelganda bitta fikrni boshqa so‘zlar bilan aylantiraverayotganimni sezaman va bayon yaxlitligi buziladi.",
+      "ru": "Профессор, я боюсь потерять время из сорока минут и начинаю писать без плана. Но ко второму абзацу замечаю, что кручу одну и ту же мысль разными словами, и цельность изложения распадается."
+    },
+    {
+      "speaker": "Prof. Dr. Leyla",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Tam da bu yüzden ilk beş dakikayı kurgulamaya ayırmak zaman kaybı değil, en kârlı yatırımdır, Zümra. Kâğıdın kenarına tek satırda sav cümleni, birinci gelişme paragrafı için ana gerekçe ile destekleyici örneğini, ikinci gelişme paragrafı için de karşı savı ve onu çürütecek yanıtını not et. Böylece düşünce silsilesi son cümleye kadar kopmaz.",
+      "uz": "Aynan shuning uchun dastlabki besh daqiqani kompozitsion loyihalashga ajratish vaqt yo‘qotish emas, eng foydali sarmoyadir, Zümra. Varaq chetiga bir satrda tezis gapingni, birinchi rivojlantirish abzatsi uchun asosiy dalil va tasdiqlovchi misolingni, ikkinchi rivojlantirish abzatsi uchun esa qarshi tezis hamda uni rad etuvchi javobingni belgilab ol. Shunda fikrlar zanjiri oxirgi gapgacha uzilmaydi.",
+      "ru": "Именно поэтому первые пять минут на планирование — не потеря времени, а лучшая инвестиция, Зюмра. Запиши на полях тезис, главный аргумент с примером для второго абзаца и контраргумент с опровержением для третьего. Тогда цепочка рассуждений не оборвётся до самого конца."
+    },
+    {
+      "speaker": "Aday Ferhat",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Peki Kaan Hocam, karşı sava yer vermek kendi görüşümüzü zayıflatmaz mı? Geçen denemede yalnızca kendi tarafımı savundum, yine de değerlendirme notunda argümanım tek yönlü ve kısmen desteksiz kalmış denildi.",
+      "uz": "Xo‘sh, Kaan ustoz, qarshi tezisga o‘rin berish o‘z fikrimizni susaytirmaydimi? O‘tgan sinovda faqat o‘z tomonimni himoya qildim, baribir baholash izohida argumentim bir yoqlama va qisman dalilsiz qolgan deyildi.",
+      "ru": "А разве упоминание контраргумента не ослабляет нашу собственную позицию, Каан-ходжа? На прошлом пробнике я защищал только свою сторону, но в отзыве написали, что аргументация однобока и местами бездоказательна."
+    },
+    {
+      "speaker": "Dr. Kaan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Tam aksine, Ferhat! Karşıt görüşün en makul yanını «her ne kadar ... -sa da» yapısıyla teslim edip ardından nesnel verilerle karşıt görüşü çürütmek, akademik tartışmada yazarın elini güçlendirir. Üstelik bu hamle, metne yalnızca B2 düzeyinde görülen düz sıralama yerine gerçek bir C1 derinliği kazandırır.",
+      "uz": "Buning mutlaqo teskarisi, Ferhat! Qarshi fikrning eng ma’qul jihatini «her ne kadar ... -sa da» tuzilmasi bilan tan olib, ortidan xolis dalillar bilan qarshi fikrni rad etish akademik bahsda muallifning mavqeyini kuchaytiradi. Boz ustiga, bu usul matnga B2 darajasidagi oddiy sanab o‘tish o‘rniga haqiqiy C1 teranligini beradi.",
+      "ru": "Как раз наоборот, Ферхат! Признать разумную часть оппозиции через конструкцию «her ne kadar ... -sa da», а затем объективно опровергнуть её — это усиливает позицию автора и выводит текст с линейного B2 на глубокий C1."
+    },
+    {
+      "speaker": "Aday Zümra",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Bağlaç seçimi konusunda da bir şey sormak istiyorum. Ben neredeyse her paragrafta «ama, çünkü, bu yüzden» kullanıyorum. C1 akademik biçem için bunların yerine hangi geçiş ifadelerini yerleştirmeliyim?",
+      "uz": "Bog‘lovchi tanlash borasida ham bir narsa so‘ramoqchiman. Men deyarli har bir abzatsda «ama, çünkü, bu yüzden» ishlatyapman. C1 akademik uslubi uchun ularning o‘rniga qaysi o‘tish iboralarini qo‘yishim kerak?",
+      "ru": "Хочу спросить и про выбор связок. Я почти в каждом абзаце использую «ama, çünkü, bu yüzden». Какие переходы лучше поставить вместо них для академического стиля C1?"
+    },
+    {
+      "speaker": "Prof. Dr. Leyla",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Ek bilgi eklerken «buna ek olarak» ve «dahası», beklenmedik bir çelişkiyi vurgularken «halbuki», bağlamı çerçevelerken «bu çerçevede» ve «göz önünde bulundurulduğunda» ifadeleri metnin ritmini anında yükseltir. Sonuç paragrafını ise girişteki savı aynen kopyalamadan «bütün bunlar ışığında» diye açıp ufuk açıcı bir kapanış cümlesiyle perçinlemelisin.",
+      "uz": "Qo‘shimcha dalil kiritishda «buna ek olarak» va «dahası», kutilmagan ziddiyatni ta’kidlashda «halbuki», kontekstni belgilashda «bu çerçevede» va «göz önünde bulundurulduğunda» iboralari matn maromini darhol yuksaltadi. Xulosa abzatsini esa kirishdagi tezisni so‘zma-so‘z ko‘chirmay «bütün bunlar ışığında» bilan ochib, keng istiqbolli yakunlovchi gap bilan mustahkamlashing kerak.",
+      "ru": "Для добавления доводов отлично работают «buna ek olarak» и «dahası», для контраста — «halbuki», для рамки — «bu çerçevede» и «göz önünde bulundurulduğunda». А заключение открывай через «bütün bunlar ışığında» без дословного повтора введения и закрепляй сильной финальной фразой."
+    },
+    {
+      "speaker": "Aday Ferhat",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Hocam, Özbekçe ana dili konuşuru olarak dil bilgisi kurallarını bilmeme rağmen bazı cümlelerim için «doğru ama çeviri kokuyor» yorumu alıyorum. En sık hangi olumsuz aktarım tuzaklarına düşüyoruz?",
+      "uz": "Ustoz, o‘zbek tili ona tili sohibi sifatida grammatika qoidalarini bilsam ham, ayrim gaplarim uchun «to‘g‘ri, lekin tarjima hidi kelib turibdi» degan izoh olyapman. Biz eng ko‘p qaysi salbiy interferensiya tuzoqlariga tushamiz?",
+      "ru": "Преподаватель, как носитель узбекского я знаю правила грамматики, но на некоторые мои фразы пишут: «верно, но отдаёт переводом». В какие ловушки отрицательного переноса мы попадаем чаще всего?"
+    },
+    {
+      "speaker": "Dr. Kaan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Üç belirgin ana dili aktarımı görüyoruz, Ferhat. İlki, «düşünüyorum ki teknoloji eğitimi değiştiriyor» gibi ki bağlaçlı söz dizimi hatası; doğal akademik Türkçede «teknolojinin eğitimi dönüştürdüğü düşünülmektedir» deriz. İkincisi, fiillerde yanlış durum eki kullanımı: örneğin «soruna etkilemek» değil, «sorunu etkilemek». Üçüncüsü de tamlama yanlışlığı ve zamir belirsizliğinden doğan anlam bulanıklığıdır.",
+      "uz": "Uchta yaqqol ona tili transferini ko‘ramiz, Ferhat. Birinchisi — «düşünüyorum ki teknoloji eğitimi değiştiriyor» kabi `ki` bog‘lovchili sintaktik kalka; tabiiy akademik turkchada «teknolojinin eğitimi dönüştürdüğü düşünülmektedir» deymiz. Ikkinchisi — fe’llarda noto‘g‘ri kelishik qo‘shimchasi: masalan «soruna etkilemek» emas, «sorunu etkilemek». Uchinchisi esa izofa xatosi va olmosh noaniqligidan tug‘iladigan ma’no xiraligidir.",
+      "ru": "Мы видим три явных типа переноса из L1, Ферхат. Первый — калька с союзом «ki» вместо естественной номинализации на «-dığı». Второй — неверное падежное управление, например «soruna etkilemek» вместо «sorunu etkilemek». Третий — ошибки в изафетах (`tamlama yanlışlığı`) и смысловая нечёткость из-за неясных местоимений."
+    },
+    {
+      "speaker": "Aday Zümra",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Tamlama yanlışlığına somut bir örnek verir misiniz? «Ekonomi ve toplumsal sorunlar» yazmak gerçekten puan kaybettirir mi?",
+      "uz": "So‘z birikmasi xatosiga aniq misol keltira olasizmi? «Ekonomi ve toplumsal sorunlar» deb yozish rostdan ham ball yo‘qotishga olib keladimi?",
+      "ru": "Приведёте конкретный пример ошибки в изафете? Неужели фраза «Ekonomi ve toplumsal sorunlar» действительно стоит баллов?"
+    },
+    {
+      "speaker": "Prof. Dr. Leyla",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Evet. Çünkü «ekonomi» isim, «toplumsal» ise sıfattır; ikisi aynı tamlanana bağlanınca «ekonomi sorunlar» gibi bozuk bir yapı çıkar. Doğrusu «ekonomik ve toplumsal sorunlar» ya da «ekonomi sorunları ve toplumsal meseleler» olmalıdır. Yazının son beş dakikasını bu kontroller için ayırırsanız ekseriyetle son dakikada kaçan bu pürüzleri yakalar, C1 düzeyini güvenle perçinlersiniz.",
+      "uz": "Ha, chunki «ekonomi» — ot, «toplumsal» esa — sifat; ikkalasi bitta qaralmishga bog‘langanda «ekonomi sorunlar» kabi buzilgan birikma chiqadi. To‘g‘risi «ekonomik ve toplumsal sorunlar» yoki «ekonomi sorunları ve toplumsal meseleler» bo‘lishi kerak. Yozuvning oxirgi besh daqiqasini shu tekshiruvlarga ajratsangiz, aksariyat hollarda oxirgi daqiqada ko‘zdan qochadigan bu nuqsonlarni tutib, C1 darajasini ishonchli mustahkamlaysiz.",
+      "ru": "Да, ведь «ekonomi» — существительное, а «toplumsal» — прилагательное, и при общем определяемом возникает искажение «ekonomi sorunlar». Верно: «ekonomik ve toplumsal sorunlar». Если оставить последние пять минут на проверку, вы поймаете эти погрешности и надёжно закрепите уровень C1."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_tys_08_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "TYS Yazma 2-topshiriq ustaxonasidagi dialogga ko‘ra, Dr. Kaan va Prof. Dr. Leyla 200+ so‘zlik C1 esseda o‘zbekzabon nomzodlar qaysi asosiy xatolardan saqlanishi va qaysi strategiyani qo‘llashi kerakligini ta’kidladilar?",
+    "textRu": "Каких главных ошибок следует избегать узбекоязычным кандидатам и какую стратегию применять в эссе на 200+ слов по словам д-ра Каана и проф. Лейлы?",
+    "options": [
+      "Dastlabki 5 daqiqada 4 abzatsli reja (`sav cümlesi`, `destekleyici örnek`, `karşı sav` va raddiya) tuzish, `her ne kadar ... -sa da` bilan qarshi fikrni dalil bilan rad etish, hamda `ki` kalkasi, fe’l kelishik xatosi (`soruna etkilemek`) va `tamlama yanlışlığı` ni oxirgi 5 daqiqada tahrirlash",
+      "Qirq daqiqa ichida vaqt yo‘qotmaslik uchun reja tuzmay darhol yozishni boshlash va o‘z tezisini susaytirmaslik uchun qarshi fikrni umuman tilga olmaslik",
+      "Har abzatsda «ama, çünkü, bu yüzden» bog‘lovchilarini takrorlash hamda «ekonomi ve toplumsal sorunlar» ko‘rinishidagi qisqa izofalardan foydalanish",
+      "Kirish qismidagi tezis gapini yakunlovchi abzatsda so‘zma-so‘z takrorlab, 125 so‘z yozish bilan cheklanish"
+    ],
+    "correctIndex": 0,
+    "explanation": "Prof. Dr. Leyla dastlabki 5 daqiqada reja tuzishni, `tamlama yanlışlığı` (`ekonomik ve toplumsal sorunlar`) ni oxirgi 5 daqiqada tekshirishni; Dr. Kaan esa `karşı sav` ni `her ne kadar ... -sa da` bilan kiritib rad etishni hamda `ki` kalkasi va `sorunu etkilemek` kabi L1 xatolaridan qochishni aniq tushuntirdi.",
+    "explanationRu": "Проф. Лейла подчеркнула 5-минутное планирование и финальную проверку `tamlama yanlışlığı`, а д-р Каан — введение и опровержение контраргумента через `her ne kadar ... -sa da` и устранение калек с `ki` и падежных ошибок.",
+    "explanations": [
+      "To‘g‘ri! Ustaxonadagi barcha strategik ustunlar — 5 daqiqa rejalash, `karşı sav` raddiyasi, L1 interferensiya tuzatishi va 5 daqiqa yakuniy tahrir — to‘liq jamlangan.",
+      "Prof. Dr. Leyla rejasiz boshlashni noto‘g‘ri dedi, Dr. Kaan esa qarshi tezisni rad etish muallif mavqeyini kuchaytirishini («elini güçlendirir») ta’kidladi.",
+      "Ikkala ustoz ham «ama, çünkü» takrori o‘rniga C1 bog‘lamalarini tanlashni va «ekonomi ve toplumsal sorunlar» `tamlama yanlışlığı` ekanini qayd etdi.",
+      "2-topshiriq kamida 200 so‘z talab qiladi va yakuniy gap kirish tezisini so‘zma-so‘z takrorlamasligi kerak."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "TYS Yazma 2-topshiriq · 40 daq · ≥200 so‘z",
+      "badgeRu": "TYS Yazma Задание 2 · 40 мин · ≥200 слов",
+      "title": "4 abzatsli C1 esse arxitekturasi va 5+30+5 vaqt formulasi",
+      "titleRu": "4-абзацная архитектура эссе C1 и формула времени 5+30+5",
+      "turkishText": "1) Giriş + Sav Cümlesi (45-55 kelime) → 2) Gelişme 1: Ana Gerekçe + Destekleyici Örnek (70-80 kelime) → 3) Gelişme 2: Karşı Sav + Çürütme (65-75 kelime) → 4) Sonuç + Kapanış Cümlesi (40-50 kelime)",
+      "pronunciation": "YEE 2026-11-23 (180 dk): Okuma >=8 · Dinleme >=6 · Yazma >=16 (Görev 2: 15/25 puan) · Konuşma >=16 | B2: 46-69 · C1: 70-100",
+      "uzExplanation": "Rasmiy 2026-11-23 YEE TYS formatida 2-topshiriq 60 daqiqalik Yazma sessiyasining ~40 daqiqasini va 25 balldan 15 ballini egallaydi (majburiy baraj Yazma ≥16/25). 200 so‘zlik quyi chegarani xavfsiz bosib o‘tish uchun **225–260 so‘z** ni ko‘zlang: 5 daqiqa qoralama reja (`kurgulamak`), 30 daqiqa 4 abzatsda yozish, 5 daqiqa L1 xatolari va imlo tahriri!",
+      "ruExplanation": "В формате YEE TYS (2026-11-23) 2-е задание занимает ~40 из 60 минут Yazma и приносит 15 из 25 баллов (порог Yazma ≥16/25). Цельтесь в **225–260 слов** по формуле **5 мин план (`kurgulamak`) + 30 мин 4 абзаца + 5 мин редактура**."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "C1 Akademik Bog‘lamalar · Koheziya",
+      "badgeRu": "Академические связки C1 · Когезия",
+      "title": "«Ama / Çünkü / Bu yüzden» o‘rniga C1 `düşünce silsilesi` vositalari",
+      "titleRu": "Средства логической связности C1 вместо «ama / çünkü / bu yüzden»",
+      "turkishText": "Her ne kadar ... -sa da  |  halbuki  |  buna ek olarak  |  dahası  |  tam aksine  |  bu çerçevede  |  göz önünde bulundurulduğunda  |  bütün bunlar ışığında  |  kuşkusuz ki",
+      "pronunciation": "[her NE ka-dar ... -sa da · HAL-bu-ki · bu-NA ek o-la-rak · bü-TÜN bun-lar ı-şı-ın-da]",
+      "uzExplanation": "Har bir bog‘lamaning o‘z sintaktik vazifasi bor:\n• **To‘siqsizlik + raddiya**: `Her ne kadar ... -sA dA` («Garchi ... bo‘lsa-da» — ikki qismli qolip, oxirida `da/de` alohida yoziladi!).\n• **Kutilmagan ziddiyat**: `halbuki` (holbuki) va `tam aksine` (aksincha).\n• **Dalilni kuchaytirish**: `buna ek olarak` va `dahası` (buning ustiga).\n• **Kontekst va shart**: `bu çerçevede`, `... göz önünde bulundurulduğunda`.\n• **Xulosa ochish**: `bütün bunlar ışığında` + `kuşkusuz ki`.",
+      "ruExplanation": "• **Уступка + контраргумент**: `Her ne kadar ... -sA dA` (частица `da/de` пишется раздельно).\n• **Контраст**: `halbuki`, `tam aksine`.\n• **Усиление аргумента**: `buna ek olarak`, `dahası`.\n• **Контекст**: `bu çerçevede`, `göz önünde bulundurulduğunda`.\n• **Итог**: `bütün bunlar ışığında`, `kuşkusuz ki`."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Argumentatsiya Leksikasi · C1",
+      "badgeRu": "Лексика аргументации · C1",
+      "title": "Tezisni asoslash, qarshi fikrni rad etish va `akademik biçem`",
+      "titleRu": "Обоснование тезиса, опровержение и академический стиль",
+      "turkishText": "sav cümlesi · savını temellendirmek · destekleyici örnek · karşı sav · karşıt görüşü çürütmek · perçinlemek · anlatım bütünlüğü · elini güçlendirmek",
+      "pronunciation": "[sa-vı-NI te-mel-len-dir-mek · kar-ŞIT gö-rü-şü çü-rüt-mek · per-çin-le-MEK]",
+      "uzExplanation": "C1 esseda baholovchi shaxsiy hissiyotni («Bence çok kötü!») emas, **`akademik biçem`** ni (majhul nisbat `-Il- / -In-`, nominalizatsiya `-DIğI / -mAsI`, ehtiyotkor modal qoliplar) izlaydi. Har bir `gelişme paragrafı` da bitta da’voni `savını temellendirmek` + bitta `destekleyici örnek` bilan mustahkamlang (`perçinlemek`), shunda argumentingiz `desteksiz kalmak` xavfidan qutuladi.",
+      "ruExplanation": "На C1 экзаменатор оценивает `akademik biçem` (пассивные и отглагольные конструкции, объективность вместо «Bence»). В каждом абзаце основной части подкрепляйте довод (`savını temellendirmek`) одним конкретным примером (`destekleyici örnek`), избегая бездоказательности (`desteksiz kalmak`)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Tahlil va Tahrir · 3 Sintaktik Xato",
+      "badgeRu": "Редактура · 3 синтаксические ошибки",
+      "title": "`Tamlama yanlışlığı`, `anlam bulanıklığı` va `söz dizimi hatası` tuzatish",
+      "titleRu": "Исправление `tamlama yanlışlığı`, `anlam bulanıklığı` и `söz dizimi hatası`",
+      "turkishText": "ekonomik ve toplumsal sorunlar (✓)  |  verilerin güvenilir olduğu görülmektedir (✓)  |  kurumun politikası (✓)",
+      "pronunciation": "Oxirgi 5 daqiqada 3 narsani tekshiring: 1) Tamlama · 2) Zamir (o/bu) · 3) Ki/de/da!",
+      "uzExplanation": "1) **`Tamlama yanlışlığı`**: ot va sifatni bitta qaralmishga qo‘shmang (`ekonomi ve toplumsal sorunlar` ❌ → `ekonomik ve toplumsal sorunlar` ✓; `kamu ve özel okullar` ❌ → `kamu okulları ve özel okullar` ✓).\n2) **`Anlam bulanıklığı`**: «Öğrenciler öğretmenlerle tartıştı ancak onlar ikna olmadı» — kim ko‘nmadi? Olmosh o‘rniga aniq otni yozing (`ancak öğrenciler ikna olmadı`).\n3) **`Söz dizimi hatası`**: ko‘makchi va ergash gapni kesim oldida to‘g‘ri tartibda joylashtiring.",
+      "ruExplanation": "1) **`Tamlama yanlışlığı`**: не соединяйте существительное и прилагательное при одном определяемом (`ekonomik ve toplumsal sorunlar` ✓).\n2) **`Anlam bulanıklığı`**: избегайте двусмысленных местоимений «onlar/o», называя субъект прямо.\n3) **`Söz dizimi hatası`**: выдерживайте естественный порядок придаточных перед сказуемым."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · L1 Interferensiya Klinikasi",
+      "badgeRu": "Узбекский ↔ Турецкий · Клиника переноса L1",
+      "title": "`Çeviri kokmak` dan qutulish: `ki` kalkasi va fe’l kelishik boshqaruvi!",
+      "titleRu": "Избавляемся от `çeviri kokmak`: кальки с `ki` и управление глаголов!",
+      "turkishText": "Teknolojinin öğrenme biçimlerini kökten dönüştürdüğü görülmektedir.  |  Bu politika gençleri olumlu etkilemektedir.",
+      "pronunciation": "O‘zbekcha «-ki ...» → Turkcha «-DIğI / -mAsI»! · «-ga ta’sir qilmoq» → «-I etkilemek»!",
+      "uzExplanation": "O‘zbekzabon C1 nomzodlarda **`ana dili aktarımı`** (ona tili transferi) va **`olumsuz aktarım`** asosan 3 shaklda yuzaga chiqadi:\n1) O‘zbekcha «O‘ylaymanki, bu usul foydali» → `Düşünüyorum ki bu yöntem faydalıdır` (`çeviri kokmak` ❌) → **`Bu yöntemin verimli olduğu düşünülmektedir`** (✓).\n2) O‘zbekcha «muammoga ta’sir qilmoq / qatnashmoq» → `soruna etkilemek` ❌ → **`sorunu etkilemek`** (✓, tushum `-I`!); `toplantıda katılmak` ❌ → **`toplantıya katılmak`** (✓, jo‘nalish `-A`!).\n3) O‘zbekcha «o‘qituvchi tomonidan aytilgan» kalkasini haddan ortiq takrorlash o‘rniga ixcham majhul sifatdosh (`vurgulanan`, `savunulan`) qo‘llang.",
+      "ruExplanation": "Три главные зоны `olumsuz aktarım` из узбекского: 1) кальки с `ki` (`Düşünüyorum ki...`) заменяйте отглагольными оборотами `-DIğI`; 2) проверяйте управление (`etkilemek` + винительный `-I`, `katılmak` + дательный `-A`); 3) не злоупотребляйте конструкцией `tarafından` там, где естественно пассивное причастие.",
+      "wrongUzbekTransfer": "Düşünüyorum ki bu karar ekonomi ve toplumsal sorunlara kötü etkileyecek ama ben katılıyorum bu fikri. (❌)",
+      "naturalTurkish": "Bu kararın ekonomik ve toplumsal sorunları olumsuz etkileyeceği düşünülmektedir. Ancak ben söz konusu yaklaşıma belirli koşullar altında katılıyorum."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Akademik Essedagi 3 Tuzoq!",
+      "badgeRu": "Ложные друзья · 3 ловушки академического эссе!",
+      "title": "aktarmak ≠ ag‘darmoq! · çürütmek ≠ chiritmoq! · destek ≠ asbob dastasi!",
+      "titleRu": "aktarmak (переносить/передавать) · çürütmek (опровергать) · destek (аргументативная опора)",
+      "turkishText": "ana dili aktarımı  |  karşıt görüşü çürütmek  |  destekleyici örnek  |  desteksiz kalmak",
+      "pronunciation": "[ak-tar-MAK · çü-rüt-MEK · des-tek-le-yi-Cİ ör-nek]",
+      "uzExplanation": "1) **`aktarmak` / `aktarım`**: o‘zbekcha «ag‘darmoq» (yiqitmoq, to‘kmoq) emas! Turk akademik tilida **ko‘chirish, yetkazish, transfer qilish** (`ana dili aktarımı` = ona tili transferi, `düşüncesini aktarmak` = fikrini yetkazmoq).\n2) **`çürütmek`**: o‘zbekcha «chiritmoq» (meva yoki yog‘och chirishi) bilan bir o‘zakda bo‘lsa-da, akademik esseda **`karşıt görüşü çürütmek`** = qarshi fikrni **dalillar bilan rad etmoq, asossizligini isbotlamoq**!\n3) **`destek`**: o‘zbekcha «dastak» (bolta/ketmon dastasi yoki bahona) emas; turkchada **`destek` / `destekleyici örnek` / `desteksiz kalmak`** = **qo‘llab-quvvatlovchi tayanch, daliliy asos**!",
+      "ruExplanation": "1) **`aktarmak / aktarım`** — не «опрокидывать» (узб. ag‘darmoq), а «передавать, переносить» (`ana dili aktarımı`). 2) **`çürütmek`** в эссе — не «гноить», а «опровергать довод» (`karşıt görüşü çürütmek`). 3) **`destek`** — не «рукоятка» (узб. dastak), а «поддержка, аргументативная опора» (`destekleyici örnek`).",
+      "wrongUzbekTransfer": "Yazar masayı aktardı ve rakibinin elmasını çürüttü, dastak da kırıldı. (❌)",
+      "naturalTurkish": "Yazar tezini açıkça aktarmış, karşıt görüşü güncel verilerle çürütmüş ve savını destekleyici örneklerle perçinlemiştir."
+    }
+  ],
+  "grammarLab": {
+    "title": "Akademik majhul zarurat zanjiri: temel → temellen → temellendir → temellendiril → temellendirilmelidir",
+    "titleRu": "Цепочка академической пассивной модальности: temel → temellen → temellendir → temellendiril → temellendirilmelidir",
+    "root": "temel",
+    "rootMeaningUz": "asos, poydevor",
+    "rootMeaningRu": "основа, фундамент",
+    "harmonyType": "2-way + 4-way + çatı (ettirgen + edilgen) + gereklilik",
+    "chain": [
+      {
+        "suffix": "-len (isimden fiil)",
+        "surfaceForm": "temellenmek",
+        "triggerVowel": "e (ince) → -len",
+        "ruleNoteUz": "«Temel» otiga ingichka «e» unlisi sababli `-len` qo‘shilib «asoslanmoq, negiz topmoq» fe’lini yasaydi.",
+        "ruleNoteRu": "К существительному «temel» после мягкой «e» присоединяется `-len`: «получать основу, опираться».",
+        "meaningUz": "asoslanmoq, negizga ega bo‘lmoq",
+        "meaningRu": "получать основу, опираться"
+      },
+      {
+        "suffix": "-dir (ettirgen çatı)",
+        "surfaceForm": "temellendirmek",
+        "triggerVowel": "e (ince, düz) + n (yumuşak) → -dir",
+        "ruleNoteUz": "Orttirma nisbat `-dir` bilan «tezisini dalillar bilan asoslamoq» (`savını temellendirmek`) faol akademik fe’li hosil bo‘ladi.",
+        "ruleNoteRu": "Понудительный аффикс `-dir` образует активный академический глагол «обосновывать (тезис)».",
+        "meaningUz": "dalillar bilan asoslamoq",
+        "meaningRu": "обосновывать аргументами"
+      },
+      {
+        "suffix": "-il (edilgen çatı)",
+        "surfaceForm": "temellendirilmek",
+        "triggerVowel": "i (ince, düz) → -il",
+        "ruleNoteUz": "Majhul nisbat `-il` C1 `akademik biçem` ning asosiy quroli bo‘lib, subyektiv «Ben» o‘rniga xolis ilmiy bayon yaratadi.",
+        "ruleNoteRu": "Страдательный залог `-il` — основа объективного `akademik biçem` уровня C1 без личного «Ben».",
+        "meaningUz": "dalillar bilan asoslanmoq (xolis uslub)",
+        "meaningRu": "обосновываться (объективный стиль)"
+      },
+      {
+        "suffix": "-meli + -dir (gereklilik + bildirme)",
+        "surfaceForm": "temellendirilmelidir",
+        "triggerVowel": "i (ince) → -meli → -dir",
+        "ruleNoteUz": "Zarurat mayli `-meli` va rasmiy bildirma `-dir` birlashib C1 essedagi eng ta’sirli tavsiya va xulosa kesimini beradi.",
+        "ruleNoteRu": "Модальность долженствования `-meli` + академическое `-dir` формируют образцовое сказуемое вывода на C1.",
+        "meaningUz": "dalillar bilan asoslanishi lozimdir",
+        "meaningRu": "должно быть обосновано"
+      }
+    ],
+    "challengePromptUz": "«Akademik esseda ilgari surilgan har bir da’vo aniq misol bilan asoslanishi lozimdir, aks holda argument dalilsiz qoladi» gapida C1 `akademik biçem` ga 100% mos keluvchi shaklni tanlang:",
+    "challengePromptRu": "Выберите форму, на 100% соответствующую академическому стилю C1 в предложении «Каждый выдвинутый в эссе тезис должен быть обоснован конкретным примером, иначе аргумент останется бездоказательным»:",
+    "challengeStem": "Akademik bir denemede öne sürülen her sav somut bir örnekle ___; aksi hâlde argüman ___.",
+    "challengeOptions": [
+      "temellendirilmelidir · desteksiz kalır",
+      "temellendirmelidir · desteksiz kalmaktadırlar",
+      "temellendirilmalıdir · desteksiz yapar",
+      "temellendirilmiş · desteksiz tutar"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "Ega «her sav» (har bir da’vo) harakatni o‘zi bajarmaydi, balki asoslanadi — shuning uchun majhul zarurat `temellendirilmelidir` va «dalilsiz qolmoq» iborasi `desteksiz kalır` to‘g‘ri!",
+    "explanationRu": "Подлежащее «her sav» требует пассива долженствования `temellendirilmelidir` (с гармонией на мягкую i/e), а устойчивый оборот «остаться бездоказательным» — `desteksiz kalır`."
+  },
+  "speaking": {
+    "scenario": "TYS Yazma 2-topshiriq (≥200 so‘z) uchun 5 daqiqalik rejalashtirishda tezis, dalil va qarshi tezis raddiyasini og‘zaki sinovdan o‘tkazish",
+    "scenarioRu": "Устная обкатка тезиса, аргумента и опровержения контраргумента за 5 минут планирования перед эссе TYS Yazma (Задание 2)",
+    "targetPhrase": "Her ne kadar yapay zekâ araçları bilgiye erişimi hızlandırsa da eleştirel düşünmenin yerini tutamaz; bu çerçevede üniversite müfredatları yeniden kurgulanmalıdır.",
+    "pronunciationGuide": "[her NE ka-dar ya-PAY ze-KA a-raç-la-rı hız-lan-dır-SA da · bu çer-çe-ve-DE ye-ni-den kur-gu-lan-ma-LI-dır]",
+    "meaningUz": "Garchi sun’iy intellekt vositalari axborotga kirishni tezlashtirsa-da, tanqidiy fikrlashning o‘rnini bosa olmaydi; ushbu doirada universitet o‘quv dasturlari qayta loyihalanishi lozimdir.",
+    "meaningRu": "Хотя инструменты искусственного интеллекта ускоряют доступ к информации, они не могут заменить критическое мышление; в этом контексте университетские программы должны быть перестроены.",
+    "roleplayPromptTr": "TYS Yazma ikinci görevde şöyle bir başlık geldi: «Uzaktan çalışma modeli verimliliği artırıyor mu yoksa kurumsal bağlılığı zayıflatıyor mu?» Yazmaya başlamadan önce sav cümlenizi, karşı savı çürütme stratejinizi ve kapanış fikrinizi üç dört C1 cümlesiyle sözlü kurgular mısınız?",
+    "roleplayPromptUz": "TYS Yazma ikkinchi topshirig‘ida shunday mavzu tushdi: «Masofaviy ish modeli samaradorlikni oshiryaptimi yoki korporativ sadoqatni susaytiryaptimi?» Yozishdan oldin tezis gapingizni, qarshi tezisni rad etish strategiyangizni va yakunlovchi fikringizni 3–4 ta C1 gapida og‘zaki rejalashtirasizmi?",
+    "roleplayPromptRu": "Во втором задании TYS Yazma попалась тема: «Повышает ли удалённая работа продуктивность или ослабляет корпоративную вовлечённость?» Сформулируйте устно в 3–4 фразах C1 ваш тезис, опровержение контраргумента и идею заключения.",
+    "modelReplies": [
+      "Giriş paragrafında sav cümlemi net biçimde kurarım: Kuşkusuz ki uzaktan çalışma esneklik sağlar ancak sürdürülebilir verimlilik yalnızca hibrit bir modelle mümkündür. İkinci gelişme paragrafında «Her ne kadar tam uzaktan model ofis giderlerini düşürse de ekip içi yaratıcı etkileşimi aşındırmaktadır» diyerek karşıt görüşü çürütür, kapanışta ise «Bütün bunlar ışığında, esneklik ile yüz yüze iş birliğini dengeleyen yapılar geleceğin standardı olacaktır» cümlesiyle savımı perçinlerim.",
+      "İlk aşamada uzun yolculuk sürelerinin azalmasının çalışan odağını artırdığını destekleyici bir şirket örneğiyle temellendiririm. Ardından «yalnızlık ve iletişim kopukluğu» yönündeki karşı savı ele alıp düzenli yüz yüze atölyelerle bu riskin yönetilebileceğini gösteririm; böylece tek yönlü bir iddia yerine dengeli bir düşünce silsilesi sunmuş olurum."
+    ],
+    "tipsUz": [
+      "«Her ne kadar ... -sA dA» qolipini gapirganda va yozganda ikkinchi qismdagi `da/de` ning alohida yozilishini va oldidan vergul qo‘yilmasligini yodda tuting.",
+      "Og‘zaki rejalashtirishda «Bence» o‘rniga `kuşkusuz ki`, `bu çerçevede`, `göz önünde bulundurulduğunda`, `bütün bunlar ışığında` kabi C1 akademik iboralarini mashq qiling."
+    ],
+    "tipsRu": [
+      "В конструкции «Her ne kadar ... -sA dA» помните, что `da/de` пишется раздельно, а запятая перед ней не ставится.",
+      "Заменяйте разговорное «Bence» академическими связками `kuşkusuz ki`, `bu çerçevede`, `göz önünde bulundurulduğunda`, `bütün bunlar ışığında`."
+    ]
+  },
+  "reading": {
+    "title": "İki Yüz Sözcükte C1 Düzeyine Çıkmak: TYS Yazma 2. Görevde Sav, Bağlaç ve Ana Dili Aktarımı Çözümlemesi",
+    "titleRu": "Выход на уровень C1 за двести слов: разбор тезиса, связок и переноса L1 во 2-м задании TYS Yazma",
+    "passageTr": "Yunus Emre Enstitüsünün 2026-11-23 tarihli sınav düzeninde yüz seksen dakikalık TYS maratonunun belirleyici aşamalarından biri, Yazma oturumunun ikinci görevidir. Altmış dakikalık Yazma oturumundan en az on altı puanlık barajı aşmak ve genel toplamda C1 bandına, yani yetmiş ila yüz puan aralığına yerleşmek isteyen adayların bu görevde yaklaşık kırk dakika içinde en az iki yüz sözcüklük tutarlı bir tartışma metni üretmesi gerekir. Ne var ki deneme sınavı değerlendirmeleri, dil bilgisi kurallarını teorik olarak bilen pek çok adayın altmış ila altmış sekiz puanlık B2 bandında takılıp kaldığını göstermektedir. Bunun temel nedeni, metnin yüzeysel uzunluğundan ziyade yapısal kurgu, düşünce silsilesi ve akademik biçem eksikliğidir.\n\nÖrneğin «Yapay zekâ araçları üniversite eğitiminde eleştirel düşünmeyi zayıflatıyor mu yoksa destekliyor mu?» konusunu ele alan tipik bir B2 yazısı, genellikle net bir sav cümlesi kurmadan genel ifadelerle başlar ve her paragrafta «ama, çünkü, bence» gibi dar geçiş sözcüklerini yineler. Üstelik bu metinlerde karşı sava hiç yer verilmediği için yazarın iddiası tek yönlü ve desteksiz kalır. Buna karşılık yüksek puanlı bir C1 denemesi, daha ilk beş dakikada dört paragraflı bir omurga olarak kurgulanır. Giriş paragrafı tartışmayı çerçeveleyip açık bir sav cümlesiyle kapanır. Birinci gelişme paragrafı tek bir ana gerekçeye odaklanır ve bu gerekçeyi üniversite seminerlerinden ya da araştırma süreçlerinden seçilen somut bir destekleyici örnekle perçinler. İkinci gelişme paragrafında ise yazar, «her ne kadar yapay zekâ bilgi taramasını hızlandırsa da» biçiminde karşıt görüşün makul yönünü teslim eder; ardından «halbuki» veya «tam aksine» bağlaçlarıyla bu aracın denetimsiz kullanımının kaynak sorgulama becerisini körelttiğini göstererek karşıt görüşü çürütür. Böyle bir yaklaşım, okur gözünde yazarın elini güçlendirir.\n\nÖzbekçe konuşan adayların C1 eşiğinde özellikle dikkat etmesi gereken bir başka boyut da ana dili aktarımıdır. İki dilin yakın akrabalığı büyük bir avantaj sunsa da acele yazım sırasında ortaya çıkan olumsuz aktarım, metnin doğal Türkçeden uzaklaşıp çeviri kokmasına yol açar. «Düşünüyorum ki bu sistem öğrencilere etkileyecek» gibi ki bağlaçlı söz dizimi hataları, yanlış durum eki seçimleri, «ekonomi ve toplumsal sorunlar» örneğindeki tamlama yanlışlığı ve zamir göndermesinin belirsizleştiği anlam bulanıklığı ekseriyetle son dakikalardaki plansız eklemelerden kaynaklanır. Bütün bunlar ışığında, ilk beş dakikada taslak kurgulamak ve son beş dakikayı ana dili aktarımı denetimine ayırmak, anlatım bütünlüğünü koruyarak C1 başarısını güvenceye almanın en etkili yoludur.",
+    "question": {
+      "id": "q_tr_tys_08_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Matnga ko‘ra grammatika qoidalarini nazariy biladigan ko‘plab nomzodlarning TYS Yazma 2-topshirig‘ida 60–68 ballik B2 oralig‘ida qolib ketishining asosiy sababi nima?",
+      "textRu": "В чём, согласно тексту, главная причина того, что многие кандидаты, знающие грамматику теоретически, застревают в диапазоне B2 (60–68 баллов)?",
+      "options": [
+        "Matnning shunchaki uzunligi emas, balki kompozitsion qurilish (`yapısal kurgu`), izchil fikrlar zanjiri (`düşünce silsilesi`), akademik uslub (`akademik biçem`) va qarshi tezis raddiyasining yetishmasligi",
+        "Nomzodlarning Yazma sessiyasida 40 daqiqa o‘rniga atigi 10 daqiqa vaqtga ega bo‘lishi",
+        "2-topshiriqda 200 so‘zdan ortiq yozishning rasmiy yo‘riqnomada taqiqlanganligi",
+        "O‘zbek va turk tillari o‘rtasida hech qanday grammatik o‘xshashlik mavjud emasligi"
+      ],
+      "correctIndex": 0,
+      "explanation": "1-abzatsda «Bunun temel nedeni, metnin yüzeysel uzunluğundan ziyade yapısal kurgu, düşünce silsilesi ve akademik biçem eksikliğidir» va 2-abzatsda `karşı sav` yo‘qligi sababli dalilning bir yoqlama va `desteksiz` qolishi ta’kidlangan.",
+      "explanationRu": "В 1-м и 2-м абзацах прямо указано: причина не в объёме, а в нехватке структурного построения, логической цепочки, академического стиля и работы с контраргументом.",
+      "explanations": [
+        "To‘g‘ri! Matndagi asosiy sabab — tuzilma, fikrlar zanjiri, akademik uslub va qarshi tezis tahlilining yetishmasligi.",
+        "2-topshiriqqa taxminan 40 daqiqa ajratilishi matn boshida aniq yozilgan.",
+        "200 so‘z yuqori chegara emas, minimal quyi chegaradir («en az iki yüz sözcüklük»).",
+        "Matn 3-abzatsda ikki tilning yaqin qarindoshligi katta ustunlik berishini, biroq shoshilganda `olumsuz aktarım` yuzaga kelishini aytadi."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_tys_08_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning 2-abzatsiga ko‘ra C1 darajasidagi esse ikkinchi rivojlantirish abzatsida muallif mavqeyini qanday kuchaytiradi (`elini güçlendirir`)?",
+        "textRu": "Как, согласно 2-му абзацу текста, эссе уровня C1 усиливает позицию автора во втором абзаце основной части?",
+        "options": [
+          "Qarshi fikrning ma’qul jihatini `her ne kadar ... -sa da` bilan tan olib, ortidan `halbuki` yoki `tam aksine` bog‘lovchilari orqali nazoratsiz qo‘llanishning xatarini ko‘rsatib qarshi fikrni rad etadi",
+          "Qarshi nuqtayi nazarni butunlay inkor etib, uni matnda umuman tilga olmaydi",
+          "Kirishdagi tezis gapini har abzatsda bir xil so‘zlar bilan qayta yozib chiqadi",
+          "Faqat shaxsiy his-tuyg‘ular va «bence, ama, çünkü» iboralariga tayanadi"
+        ],
+        "correctIndex": 0,
+        "explanation": "2-abzatsda muallif «her ne kadar ... -sa da» bilan qarshi fikrning ma’qul tomonini tan olib, so‘ng «halbuki / tam aksine» orqali uni rad etishi (`karşıt görüşü çürütür`) va bu uning mavqeyini kuchaytirishi (`elini güçlendirir`) bayon etilgan.",
+        "explanationRu": "Во 2-м абзаце описана связка уступки (`her ne kadar ... -sa da`) и последующего опровержения через `halbuki` или `tam aksine`.",
+        "explanations": [
+          "To‘g‘ri! Qarshi tezisni e’tirof etish va uni asosli rad etish C1 argumentatsiyasining eng kuchli usulidir.",
+          "Matnda qarshi fikrga o‘rin bermaslik aynan B2 esselarining zaif tomoni deb ko‘rsatilgan.",
+          "Takrorlash fikrlar zanjirini zaiflashtiradi, kuchaytirmaydi.",
+          "«Bence, ama, çünkü» takrori B2 xususiyati sifatida tanqid qilingan."
+        ]
+      },
+      {
+        "id": "q_tr_tys_08_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning 3-abzatsidan quyidagi xulosalardan qaysi birini chiqarib BO‘LMAYDI (`çıkarılamaz`)?",
+        "textRu": "Какой из следующих выводов НЕЛЬЗЯ сделать (`çıkarılamaz`) из 3-го абзаца текста?",
+        "options": [
+          "O‘zbek va turk tillarining yaqin qarindoshligi ba’zan shoshilinch yozuvda salbiy interferensiyaga sabab bo‘lishi mumkin",
+          "«Ekonomi ve toplumsal sorunlar» ifodasi ot va sifatning bir qaralmishga noto‘g‘ri bog‘lanishidan kelib chiqqan `tamlama yanlışlığı` namunasidir",
+          "Oxirgi besh daqiqada shoshilib yangi fikrlar qo‘shish ko‘pincha sintaktik va ma’noviy xatolarni keltirib chiqaradi",
+          "O‘zbekzabon nomzodlar C1 darajasiga chiqish uchun o‘z ona tilini butunlay unutib, qoralama reja tuzmasdan yozishlari shart"
+        ],
+        "correctIndex": 3,
+        "explanation": "3-abzatsda ikki til qarindoshligi «büyük bir avantaj» ekani, oxirgi 5 daqiqa esa rejasiz qo‘shimchalar o‘rniga L1 tekshiruviga va dastlabki 5 daqiqa taslak tuzishga ajratilishi lozimligi aytilgan; ona tilini unutish yoki rejasiz yozish haqida gap yo‘q!",
+        "explanationRu": "В 3-м абзаце родство языков названо большим преимуществом, а 5-минутное планирование и финальная проверка — ключом к C1; тезиса о «забвении родного языка и письме без плана» в тексте нет.",
+        "explanations": [
+          "Matnda «yakın akrabalığı büyük bir avantaj sunsa da acele yazım sırasında ortaya çıkan olumsuz aktarım» deb aynan shu fikr berilgan.",
+          "Matnda «ekonomi ve toplumsal sorunlar» aynan `tamlama yanlışlığı` misoli sifatida keltirilgan.",
+          "Matnda xatolar «ekseriyetle son dakikalardaki plansız eklemelerden kaynaklanır» deb ko‘rsatilgan.",
+          "To‘g‘ri (`çıkarılamaz`)! Matn aksincha qarindoshlikni ustunlik deb baholaydi va 5 daqiqalik reja tuzishni tavsiya qiladi."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_tys_08_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "hard",
+      "text": "C1 akademik esseda «Garchi raqamli vositalar tezkorlik bersa-da, chuqur mutolaa o‘rnini bosa olmaydi» to‘siqsizlik bog‘lovchisining birinchi uch so‘zini («Garchi ...» ma’nosida) yozing:",
+      "textRu": "Впишите уступительный союз из трёх слов («Хотя и...») для академического эссе уровня C1:",
+      "blankTemplate": "___ dijital araçlar hız kazandırsa da derin okuma alışkanlığının yerini bütünüyle tutamaz.",
+      "acceptedAnswers": [
+        "Her ne kadar",
+        "her ne kadar",
+        "Her ne kadar dijital araçlar hız kazandırsa da derin okuma alışkanlığının yerini bütünüyle tutamaz.",
+        "Her ne kadar dijital araçlar hız kazandırsa da derin okuma alışkanlığının yerini bütünüyle tutamaz"
+      ],
+      "explanation": "`Her ne kadar ... -sA dA` — C1 akademik esseda qarshi tezisni (`karşı sav`) e’tirof etib, ortidan asosiy fikr bilan rad etishda qo‘llanadigan eng nufuzli to‘siqsizlik qolipidir.",
+      "explanationRu": "`Her ne kadar ... -sA dA` — образцовая уступительная конструкция C1 для введения и последующего опровержения контраргумента.",
+      "wrongFeedback": "«... -sa da» bilan juftlikda ishlaydigan uch so‘zli C1 bog‘lovchisini yozing (`Her ne kadar`).",
+      "wrongFeedbackRu": "Впишите трёхсловный уступительный союз, парный с «-sa da» (`Her ne kadar`)."
+    },
+    "freePrompt": {
+      "id": "q_tr_tys_08_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 200,
+      "text": "TYS 2. Oturum · 2-topshiriq (40 daqiqa, ≥200 so‘z, 15/25 ball): «Zamonaviy universitetlarda sun’iy intellekt vositalaridan foydalanish talabalarning tanqidiy fikrlash va ilmiy yozuv ko‘nikmalariga ijobiy ta’sir ko‘rsatadimi yoki ularni susaytiradimi?» mavzusida 4 abzatsli C1 akademik esse yozing. 1) Kirish + aniq `sav cümlesi`; 2) 1-rivojlantirish abzatsi (`destekleyici örnek` bilan); 3) 2-rivojlantirish abzatsi (`karşı sav` + `her ne kadar ... -sa da` / `halbuki` bilan rad etish); 4) Xulosa (`bütün bunlar ışığında` + `kapanış cümlesi`). O‘zbek tilidan `ki` kalkasi va `tamlama yanlışlığı` ga yo‘l qo‘ymang!",
+      "textRu": "TYS 2-я сессия · Задание 2 (40 мин, ≥200 слов, 15/25 баллов): напишите 4-абзацное академическое эссе уровня C1 на тему «Помогают ли инструменты искусственного интеллекта в современных университетах развитию критического мышления и академического письма или ослабляют их?». Обязательно: чёткий `sav cümlesi`, `destekleyici örnek`, `karşı sav` с опровержением (`her ne kadar ... -sa da` / `halbuki`), заключение (`bütün bunlar ışığında`) без калек L1.",
+      "contextSnippet": "4 abzatsli C1 esse rejasi (maqsad: 230–270 so‘z):\n• 1-abzats (Kirish, ~50 so‘z): Muammoning dolzarbligi + aniq `sav cümlesi`.\n• 2-abzats (Rivojlantirish 1, ~75 so‘z): Asosiy dalil + universitet muhitidan aniq `destekleyici örnek` + `buna ek olarak / dahası`.\n• 3-abzats (Rivojlantirish 2, ~75 so‘z): `Her ne kadar ... -sa da` orqali `karşı sav` + `halbuki / tam aksine` bilan raddiya.\n• 4-abzats (Xulosa, ~50 so‘z): `Bütün bunlar ışığında` + tezisni takrorlamay umumlashtiruvchi `kapanış cümlesi`.",
+      "sampleResponse": "Dijital dönüşümün yükseköğretim kurumlarına hızla yerleşmesiyle birlikte yapay zekâ tabanlı yazım ve araştırma araçları, akademik dünyanın en hararetli tartışma konularından biri hâline gelmiştir. Kimi eğitimciler bu teknolojilerin öğrenme sürecini derinleştirdiğini öne sürerken bir başka kesim öğrenci özgünlüğünün zedelendiğinden kaygı duymaktadır. Uzun vadeli pedagojik sonuçlar göz önünde bulundurulduğunda yapay zekâ araçlarının eleştirel düşünmeyi kendiliğinden zayıflatmadığı; aksine, bilinçli bir eğitim politikasıyla desteklendiğinde akademik yazım becerisini güçlendirebileceği görülmektedir.\n\nÖncelikle, bu araçlar doğru yönlendirildiğinde öğrencinin metin kurgulama ve kaynak tarama aşamalarındaki mekanik yükünü hafifletmektedir. Örneğin bir lisans seminerinde kaynakça düzenlemesini ve ilk taslaktaki yazım denetimini dijital yardımcılarla hızlandıran öğrenci, zihinsel enerjisini kavramlar arası ilişki kurmaya ve savını tutarlı gerekçelerle temellendirmeye ayırabilmektedir. Buna ek olarak farklı bakış açılarını karşılaştırmak için alternatif sorular üreten uygulamalar, öğrencinin kendi metnindeki mantık boşluklarını erken aşamada fark etmesini kolaylaştırır; dahası, yabancı dilde akademik üretim yapan araştırmacılara üslup çeşitliliği kazandırır.\n\nÖte yandan, her ne kadar yapay zekânın hazır metin üretme kolaylığı bazı öğrencileri tembelliğe ve yüzeysel bilgi tüketimine yöneltse de bu risk teknolojinin kendisinden değil, denetimsiz kullanım ve eski değerlendirme yöntemlerinden kaynaklanmaktadır. Halbuki üniversiteler yalnızca nihai ödev metnine değil, araştırma sürecine, sözlü savunmaya ve kaynak doğrulama adımlarına odaklanan bir ölçme anlayışı benimsediğinde bu olumsuzluk büyük ölçüde aşılabilir. Tam aksine, yasakçı bir tutum öğrencileri gizli ve bilinçsiz kullanıma iterek eleştirel farkındalığı daha da azaltır.\n\nBütün bunlar ışığında, yükseköğretimde belirleyici olan unsur yapay zekâ araçlarının varlığı değil, onların hangi akademik ilkeler çerçevesinde öğretim sürecine katıldığıdır. Kuşkusuz ki teknolojiyi yasaklamak yerine etik kullanım ve kaynak sorgulama becerisini müfredatın merkezine yerleştiren üniversiteler, hem bağımsız düşünen hem de çağın araçlarına hâkim mezunlar yetiştirecektir.",
+      "rubricCriteria": [
+        {
+          "id": "tys_08_w_c1",
+          "labelUz": "Hajm va 4 abzatsli kompozitsiya: kamida 200 so‘z (maqsad 225–270 so‘z); Kirishda aniq `sav cümlesi`, ikkita mustaqil `gelişme paragrafı` va takrorsiz `kapanış cümlesi` mavjud",
+          "labelRu": "Объём и 4-абзацная композиция: минимум 200 слов (цель 225–270); чёткий `sav cümlesi`, два развитых основных абзаца и нешаблонный итог"
+        },
+        {
+          "id": "tys_08_w_c2",
+          "labelUz": "Dalillash va qarshi tezis raddiyasi: kamida bitta aniq `destekleyici örnek` keltirilgan hamda `karşı sav` xolis e’tirof etilib, mantiqiy asoslar bilan rad etilgan (`karşıt görüşü çürütmek`)",
+          "labelRu": "Аргументация и контраргумент: приведён конкретный `destekleyici örnek`, а `karşı sav` корректно признан и опровергнут (`karşıt görüşü çürütmek`)"
+        },
+        {
+          "id": "tys_08_w_c3",
+          "labelUz": "C1 akademik bog‘lamalar va uslub (`akademik biçem`): «ama/çünkü/bence» takrori o‘rniga `her ne kadar ... -sa da`, `halbuki`, `buna ek olarak`, `dahası`, `tam aksine`, `bütün bunlar ışığında` kabi vositalar va xolis majhul/nominalizatsiya qo‘llangan",
+          "labelRu": "Академические связки и стиль C1: применены `her ne kadar ... -sa da`, `halbuki`, `buna ek olarak`, `dahası`, `tam aksine`, `bütün bunlar ışığında` и объективные обороты"
+        },
+        {
+          "id": "tys_08_w_c4",
+          "labelUz": "L1 interferensiyadan xolilik va TDK imlosi: o‘zbekcha `ki` kalkasi, fe’l kelishik xatosi (`-I etkilemek`), `tamlama yanlışlığı` hamda `anlam bulanıklığı` uchramaydi; `de/da`, `ki` va tinish belgilari to‘g‘ri",
+          "labelRu": "Отсутствие переноса L1 и орфография TDK: нет калек с `ki`, ошибок управления, `tamlama yanlışlığı` и `anlam bulanıklığı`; пунктуация и `de/da` безошибочны"
+        }
+      ],
+      "explanation": "Namunaviy esse 257 so‘zdan iborat bo‘lib, 4 abzatsda aniq tezis (`sav cümlesi`), universitet seminari misoli (`destekleyici örnek`), `her ne kadar ... -sa da` + `halbuki` + `tam aksine` orqali qarshi fikr raddiyasi hamda `bütün bunlar ışığında` yakunini L1 xatolarisiz C1 akademik uslubida jamlaydi.",
+      "explanationRu": "Образец (257 слов) выдержан в 4-абзацной структуре с ясным тезисом, конкретным примером, уступкой и опровержением контраргумента (`her ne kadar ... -sa da`, `halbuki`, `tam aksine`) и сильным выводом без калек L1."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_tys_08_trap",
+      "skillDomain": "writing",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbekzabon nomzod TYS C1 essesida `ki` kalkasi, `tamlama yanlışlığı` va `etkilemek` fe’li kelishik boshqaruvida 3 ta L1 interferensiya xatosiga yo‘l qo‘ydi. Tabiiy C1 akademik turkchasiga 100% mos variantni tanlang:",
+      "textRu": "Узбекоязычный кандидат допустил в эссе C1 три ошибки переноса L1 (калька с `ki`, `tamlama yanlışlığı` и падеж при `etkilemek`). Выберите безупречный вариант уровня C1:",
+      "sentenceWithError": "Düşünüyorum ki bu yeni karar ekonomi ve toplumsal gelişmelere doğrudan etkileyecektir.",
+      "options": [
+        "Bu yeni kararın ekonomik ve toplumsal gelişmeleri doğrudan etkileyeceği düşünülmektedir.",
+        "Düşünüyorum ki bu yeni karar ekonomik ve toplumsal gelişmelere doğrudan etkileyecektir.",
+        "Bu yeni kararın ekonomi ve toplumsal gelişmeleri doğrudan etkileyeceği düşünülmektedir.",
+        "Bu yeni karar ekonomik ve toplumsal gelişmelerden doğrudan etkileyecek düşünülmektedir."
+      ],
+      "correctIndex": 0,
+      "explanation": "1) `Düşünüyorum ki ...` kalkasi o‘rniga xolis nominalizatsiya + majhul: `... etkileyeceği düşünülmektedir`; 2) `ekonomi ve toplumsal gelişmeler` `tamlama yanlışlığı` bo‘lib, ikkala aniqlovchi sifat bo‘lishi shart: `ekonomik ve toplumsal gelişmeler`; 3) `etkilemek` tushum kelishigini (`-I`) talab qiladi: `gelişmeleri etkileyeceği`!",
+      "explanationRu": "1) Вместо кальки `Düşünüyorum ki` — номинализация + пассив `... etkileyeceği düşünülmektedir`; 2) исправлена ошибка `tamlama yanlışlığı`: `ekonomik ve toplumsal gelişmeleri`; 3) глагол `etkilemek` требует винительного падежа `-I`.",
+      "explanations": [
+        "To‘g‘ri! Uchala L1 interferensiya tuzog‘i (`ki` kalkasi, `tamlama yanlışlığı` va `-I etkilemek`) mukammal tuzatilgan.",
+        "`Düşünüyorum ki` kalkasi saqlanib qolgan va `gelişmelere etkileyecektir` jo‘nalish kelishigi xatodir.",
+        "`ekonomi ve toplumsal gelişmeleri` birikmasida ot (`ekonomi`) va sifat (`toplumsal`) bir qaralmishga noto‘g‘ri bog‘langan (`tamlama yanlışlığı`).",
+        "`gelişmelerden etkileyecek` (chiqish kelishigi) va `etkileyecek düşünülmektedir` (`-ceği` tushib qolgan) sintaktik xatodir."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_tys_08_001",
+      "lemma": "sav cümlesi",
+      "pos": "tamlama",
+      "uz": "tezis gapi (essening asosiy da’vosini ifodalovchi markaziy gap)",
+      "ru": "тезисное предложение (главный тезис эссе)",
+      "exampleTr": "Giriş paragrafının sonunda yer alan net bir sav cümlesi, okura yazının hangi eksende ilerleyeceğini baştan gösterir.",
+      "exampleUz": "Kirish abzatsining oxirida keltirilgan aniq tezis gapi o‘quvchiga matn qaysi yo‘nalishda rivojlanishini boshidanoq ko‘rsatib beradi.",
+      "exampleRu": "Чёткое тезисное предложение в конце вводного абзаца с самого начала показывает читателю, в каком направлении будет развиваться текст.",
+      "topic": "TYS Yazma 2-topshiriq ustaxonasi: 200+ so‘zlik C1 akademik esseda tezis, bog‘lamalar va L1 xatolar tahlili",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_08_002",
+      "lemma": "gelişme paragrafı",
+      "pos": "tamlama",
+      "uz": "rivojlantirish abzatsi (dalil, izoh va misollar joylashadigan asosiy qism)",
+      "ru": "абзац основной части (развития аргумента)",
+      "exampleTr": "Her gelişme paragrafı tek bir ana gerekçeye odaklanmalı ve somut bir örnekle desteklenmelidir.",
+      "exampleUz": "Har bir rivojlantirish abzatsi bitta asosiy dalilga qaratilishi va aniq misol bilan quvvatlanishi kerak.",
+      "exampleRu": "Каждый абзац основной части должен сосредоточиваться на одном главном аргументе и подкрепляться конкретным примером.",
+      "topic": "TYS Yazma 2-topshiriq ustaxonasi: 200+ so‘zlik C1 akademik esseda tezis, bog‘lamalar va L1 xatolar tahlili",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_08_003",
+      "lemma": "kapanış cümlesi",
+      "pos": "tamlama",
+      "uz": "yakunlovchi gap (esse yoki abzatsni mantiqan xulosalovchi gap)",
+      "ru": "заключительное предложение",
+      "exampleTr": "Güçlü bir kapanış cümlesi, girişteki savı aynen tekrarlamak yerine tartışmayı geniş bir perspektife bağlar.",
+      "exampleUz": "Kuchli yakunlovchi gap kirishdagi tezisni so‘zma-so‘z takrorlash o‘rniga bahsni kengroq istiqbolga bog‘laydi.",
+      "exampleRu": "Сильное заключительное предложение не повторяет дословно вводный тезис, а выводит рассуждение на более широкую перспективу.",
+      "topic": "TYS Yazma 2-topshiriq ustaxonasi: 200+ so‘zlik C1 akademik esseda tezis, bog‘lamalar va L1 xatolar tahlili",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_08_004",
+      "lemma": "karşı sav",
+      "pos": "tamlama",
+      "uz": "qarshi tezis, ziddiyatli nuqtayi nazar (antitez)",
+      "ru": "контраргумент, антитезис",
+      "exampleTr": "Akademik bir yazıda karşı sava yer verip onu nesnel ölçütlerle yanıtlamak, metnin inandırıcılığını belirgin biçimde artırır.",
+      "exampleUz": "Akademik matnda qarshi tezisga o‘rin berib, unga xolis mezonlar bilan javob qaytarish matnning ishonarliligini sezilarli oshiradi.",
+      "exampleRu": "Упоминание контраргумента в академическом тексте и объективный ответ на него заметно повышают убедительность работы.",
+      "topic": "TYS Yazma 2-topshiriq ustaxonasi: 200+ so‘zlik C1 akademik esseda tezis, bog‘lamalar va L1 xatolar tahlili",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_08_005",
+      "lemma": "savını temellendirmek",
+      "pos": "fiil",
+      "uz": "o‘z tezisini dalillar bilan asoslamoq",
+      "ru": "обосновывать свой тезис",
+      "exampleTr": "TYS Yazma ikinci görevde yüksek puan almak için yalnızca görüş bildirmek yetmez, savını tutarlı gerekçelerle temellendirmek gerekir.",
+      "exampleUz": "TYS Yazma ikkinchi topshirig‘ida yuqori ball olish uchun shunchaki fikr bildirish yetmaydi, tezisni izchil dalillar bilan asoslash lozim.",
+      "exampleRu": "Чтобы получить высокий балл во втором задании TYS Yazma, недостаточно просто высказать мнение — необходимо обосновать свой тезис последовательными доводами.",
+      "topic": "TYS Yazma 2-topshiriq ustaxonasi: 200+ so‘zlik C1 akademik esseda tezis, bog‘lamalar va L1 xatolar tahlili",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_08_006",
+      "lemma": "karşıt görüşü çürütmek",
+      "pos": "fiil",
+      "uz": "qarshi fikrni dalillar orqali rad etmoq",
+      "ru": "опровергать противоположную точку зрения",
+      "exampleTr": "Yazar, uzaktan eğitimin verimsiz olduğuna dair karşıt görüşü güncel araştırma verileriyle çürütmeyi başarmış.",
+      "exampleUz": "Muallif masofaviy ta’lim samarasiz ekani haqidagi qarshi fikrni zamonaviy tadqiqot ma’lumotlari bilan rad etishga muvaffaq bo‘lgan.",
+      "exampleRu": "Автору удалось опровергнуть противоположную точку зрения о неэффективности дистанционного обучения с помощью данных современных исследований.",
+      "topic": "TYS Yazma 2-topshiriq ustaxonasi: 200+ so‘zlik C1 akademik esseda tezis, bog‘lamalar va L1 xatolar tahlili",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_08_007",
+      "lemma": "perçinlemek",
+      "pos": "fiil",
+      "uz": "mustahkamlamoq, qo‘shimcha dalil bilan yanada qat’iylashtirmoq",
+      "ru": "закреплять, усиливать, подкреплять (довод)",
+      "exampleTr": "İkinci paragrafta verilen somut belediye uygulaması, yazarın sürdürülebilir ulaşım hakkındaki önerisini iyice perçinliyor.",
+      "exampleUz": "Ikkinchi abzatsda keltirilgan aniq shahar hokimiyati tajribasi muallifning barqaror transport haqidagi taklifini yanada mustahkamlaydi.",
+      "exampleRu": "Конкретный пример муниципальной практики во втором абзаце ещё прочнее закрепляет предложение автора об устойчивом транспорте.",
+      "topic": "TYS Yazma 2-topshiriq ustaxonasi: 200+ so‘zlik C1 akademik esseda tezis, bog‘lamalar va L1 xatolar tahlili",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_08_008",
+      "lemma": "kurgulamak",
+      "pos": "fiil",
+      "uz": "mantiqan tuzmoq, kompozitsion loyihalamoq",
+      "ru": "выстраивать, конструировать (текст, композицию)",
+      "exampleTr": "İki yüz sözcüklük bir denemeyi yazmaya başlamadan önce beş dakika ayırıp paragraf düzenini kurgulamak büyük avantaj sağlar.",
+      "exampleUz": "Ikki yuz so‘zlik esseni yozishdan oldin besh daqiqa ajratib abzatslar tartibini mantiqan tuzib chiqish katta ustunlik beradi.",
+      "exampleRu": "Выделить пять минут перед написанием эссе на двести слов, чтобы продумать и выстроить структуру абзацев, даёт большое преимущество.",
+      "topic": "TYS Yazma 2-topshiriq ustaxonasi: 200+ so‘zlik C1 akademik esseda tezis, bog‘lamalar va L1 xatolar tahlili",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_08_009",
+      "lemma": "destekleyici örnek",
+      "pos": "tamlama",
+      "uz": "tasdiqlovchi misol, tezisni quvvatlovchi namuna",
+      "ru": "подтверждающий пример",
+      "exampleTr": "Soyut bir iddiayı toplum yaşamından seçilen tek bir destekleyici örnekle somutlaştırmak, okurun metne ikna olmasını kolaylaştırır.",
+      "exampleUz": "Mavhum da’voni jamiyat hayotidan tanlangan bitta tasdiqlovchi misol bilan oydinlashtirish o‘quvchining fikrga ishonishini osonlashtiradi.",
+      "exampleRu": "Конкретизация абстрактного утверждения одним подтверждающим примером из общественной жизни облегчает убеждение читателя.",
+      "topic": "TYS Yazma 2-topshiriq ustaxonasi: 200+ so‘zlik C1 akademik esseda tezis, bog‘lamalar va L1 xatolar tahlili",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_08_010",
+      "lemma": "düşünce silsilesi",
+      "pos": "tamlama",
+      "uz": "fikrlar zanjiri, uzluksiz mantiqiy izchillik",
+      "ru": "цепочка рассуждений, логическая последовательность мыслей",
+      "exampleTr": "Bağlaçların yerinde kullanılması, bir cümleden diğerine uzanan düşünce silsilesinin kesintiye uğramasını engeller.",
+      "exampleUz": "Bog‘lovchilarning o‘z o‘rnida qo‘llanishi bir gapdan keyingisiga o‘tuvchi fikrlar zanjiri uzilib qolishining oldini oladi.",
+      "exampleRu": "Уместное использование связок предотвращает разрыв цепочки рассуждений при переходе от одного предложения к другому.",
+      "topic": "TYS Yazma 2-topshiriq ustaxonasi: 200+ so‘zlik C1 akademik esseda tezis, bog‘lamalar va L1 xatolar tahlili",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_08_011",
+      "lemma": "anlatım bütünlüğü",
+      "pos": "tamlama",
+      "uz": "bayon yaxlitligi, mazmuniy va uslubiy birlik",
+      "ru": "цельность изложения",
+      "exampleTr": "Konuyla ilgisiz ek bilgiler paragrafa eklendiğinde metnin anlatım bütünlüğü zedelenir ve değerlendirici puan kırabilir.",
+      "exampleUz": "Mavzuga aloqasiz qo‘shimcha ma’lumotlar abzatsga kiritilganda matnning bayon yaxlitligi buziladi va baholovchi ball pasaytirishi mumkin.",
+      "exampleRu": "Когда в абзац добавляются не относящиеся к теме сведения, нарушается цельность изложения, и экзаменатор может снизить балл.",
+      "topic": "TYS Yazma 2-topshiriq ustaxonasi: 200+ so‘zlik C1 akademik esseda tezis, bog‘lamalar va L1 xatolar tahlili",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_08_012",
+      "lemma": "akademik biçem",
+      "pos": "tamlama",
+      "uz": "akademik uslub (rasmiy, xolis va ilmiy bayon tarzi)",
+      "ru": "академический стиль",
+      "exampleTr": "Gündelik konuşma kalıplarından kaçınıp edilgen yapılar ve nesnel ifadeler seçmek, metne akademik biçem kazandırır.",
+      "exampleUz": "Kundalik og‘zaki qoliplardan qochib, majhul nisbat tuzilmalari va xolis ifodalarni tanlash matnga akademik uslub baxsh etadi.",
+      "exampleRu": "Отказ от разговорных клише в пользу пассивных конструкций и объективных формулировок придаёт тексту академический стиль.",
+      "topic": "TYS Yazma 2-topshiriq ustaxonasi: 200+ so‘zlik C1 akademik esseda tezis, bog‘lamalar va L1 xatolar tahlili",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_08_013",
+      "lemma": "her ne kadar",
+      "pos": "bağlaç",
+      "uz": "garchi ... bo‘lsa-da, qanchalik ... bo‘lmasin (to‘siqsizlik bog‘lovchisi)",
+      "ru": "хотя и, как бы ни (уступительный союз)",
+      "exampleTr": "Her ne kadar yapay zekâ araçları bilgiye erişimi hızlandırsa da eleştirel düşünme becerisinin yerini bütünüyle tutamaz.",
+      "exampleUz": "Garchi sun’iy intellekt vositalari axborotga kirishni tezlashtirsa-da, tanqidiy fikrlash ko‘nikmasining o‘rnini butunlay bosa olmaydi.",
+      "exampleRu": "Хотя инструменты искусственного интеллекта ускоряют доступ к информации, они не способны полностью заменить навык критического мышления.",
+      "topic": "TYS Yazma 2-topshiriq ustaxonasi: 200+ so‘zlik C1 akademik esseda tezis, bog‘lamalar va L1 xatolar tahlili",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_08_014",
+      "lemma": "halbuki",
+      "pos": "bağlaç",
+      "uz": "holbuki, vaholanki (kutilmagan qarama-qarshilik bog‘lovchisi)",
+      "ru": "между тем, тогда как, однако",
+      "exampleTr": "Birçok aday yalnızca uzun cümleler kurarak yüksek not alacağını düşünür. Halbuki açıklık ve doğruluk karmaşıklıktan daha önemlidir.",
+      "exampleUz": "Ko‘plab nomzodlar faqat uzun gaplar tuzish orqali yuqori baho olishini o‘ylaydi; holbuki aniqlik va to‘g‘rilik murakkablikdan muhimroqdir.",
+      "exampleRu": "Многие кандидаты полагают, что получат высокий балл одними лишь длинными фразами, тогда как ясность и точность важнее сложности.",
+      "topic": "TYS Yazma 2-topshiriq ustaxonasi: 200+ so‘zlik C1 akademik esseda tezis, bog‘lamalar va L1 xatolar tahlili",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_08_015",
+      "lemma": "buna ek olarak",
+      "pos": "ifade",
+      "uz": "bunga qo‘shimcha ravishda, bundan tashqari",
+      "ru": "в дополнение к этому, кроме того",
+      "exampleTr": "Toplu taşıma yatırımları trafik yoğunluğunu azaltır; buna ek olarak kent merkezindeki hava kalitesini de iyileştirir.",
+      "exampleUz": "Jamoat transportiga kiritilgan sarmoyalar tirbandlikni kamaytiradi; bunga qo‘shimcha ravishda shahar markazidagi havo sifatini ham yaxshilaydi.",
+      "exampleRu": "Инвестиции в общественный транспорт снижают плотность трафика; в дополнение к этому они улучшают качество воздуха в центре города.",
+      "topic": "TYS Yazma 2-topshiriq ustaxonasi: 200+ so‘zlik C1 akademik esseda tezis, bog‘lamalar va L1 xatolar tahlili",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_08_016",
+      "lemma": "tam aksine",
+      "pos": "ifade",
+      "uz": "buning mutlaqo teskarisiga, aksincha",
+      "ru": "напротив, как раз наоборот",
+      "exampleTr": "Teknolojik dönüşüm okuma kültürünü yok etmedi; tam aksine, farklı biçimlerde bilgi tüketimini yaygınlaştırdı.",
+      "exampleUz": "Texnologik o‘zgarish mutolaa madaniyatini yo‘q qilmadi; aksincha, turli shakllarda axborot iste’molini kengaytirdi.",
+      "exampleRu": "Технологическая трансформация не уничтожила культуру чтения; напротив, она расширила потребление информации в новых форматах.",
+      "topic": "TYS Yazma 2-topshiriq ustaxonasi: 200+ so‘zlik C1 akademik esseda tezis, bog‘lamalar va L1 xatolar tahlili",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_08_017",
+      "lemma": "bu çerçevede",
+      "pos": "ifade",
+      "uz": "ushbu doirada, shu nuqtayi nazardan kelib chiqib",
+      "ru": "в этих рамках, в данном контексте",
+      "exampleTr": "Genç işsizliği yalnızca ekonomik değil, toplumsal bir meseledir; bu çerçevede mesleki eğitim politikaları yeniden ele alınmalıdır.",
+      "exampleUz": "Yoshlar ishsizligi nafaqat iqtisodiy, balki ijtimoiy masaladir; ushbu doirada kasb-hunar ta’limi siyosati qayta ko‘rib chiqilishi lozim.",
+      "exampleRu": "Молодёжная безработица — проблема не только экономическая, но и социальная; в этом контексте политику профобразования следует пересмотреть.",
+      "topic": "TYS Yazma 2-topshiriq ustaxonasi: 200+ so‘zlik C1 akademik esseda tezis, bog‘lamalar va L1 xatolar tahlili",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_08_018",
+      "lemma": "göz önünde bulundurulduğunda",
+      "pos": "ifade",
+      "uz": "e’tiborga olinganda, hisobga olingan taqdirda",
+      "ru": "если принять во внимание, с учётом того, что",
+      "exampleTr": "Uzun vadeli çevresel maliyetler göz önünde bulundurulduğunda yenilenebilir enerjiye geçiş ertelenemez bir zorunluluktur.",
+      "exampleUz": "Uzoq muddatli ekologik xarajatlar e’tiborga olinganda qayta tiklanuvchi energiyaga o‘tish kechiktirib bo‘lmaydigan zaruratdir.",
+      "exampleRu": "Если принять во внимание долгосрочные экологические издержки, переход к возобновляемой энергетике является неотложной необходимостью.",
+      "topic": "TYS Yazma 2-topshiriq ustaxonasi: 200+ so‘zlik C1 akademik esseda tezis, bog‘lamalar va L1 xatolar tahlili",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_08_019",
+      "lemma": "bütün bunlar ışığında",
+      "pos": "ifade",
+      "uz": "bularning barchasi nuqtayi nazaridan (xulosa abzatsi bog‘lamasi)",
+      "ru": "в свете всего вышесказанного",
+      "exampleTr": "Bütün bunlar ışığında, üniversite müfredatlarının uygulamalı projelerle desteklenmesi kaçınılmaz görünmektedir.",
+      "exampleUz": "Bularning barchasi nuqtayi nazaridan, universitet o‘quv dasturlarini amaliy loyihalar bilan boyitish muqarrar ko‘rinmoqda.",
+      "exampleRu": "В свете всего вышесказанного дополнение университетских программ прикладными проектами представляется неизбежным.",
+      "topic": "TYS Yazma 2-topshiriq ustaxonasi: 200+ so‘zlik C1 akademik esseda tezis, bog‘lamalar va L1 xatolar tahlili",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_08_020",
+      "lemma": "kuşkusuz ki",
+      "pos": "ifade",
+      "uz": "shubhasizki, hech shubha yo‘qki",
+      "ru": "несомненно, вне всякого сомнения",
+      "exampleTr": "Kuşkusuz ki dil öğreniminde düzenli okuma alışkanlığı, sözcük dağarcığını geliştirmenin en etkili yollarından biridir.",
+      "exampleUz": "Shubhasizki, til o‘rganishda muntazam mutolaa odati lug‘at boyligini oshirishning eng samarali yo‘llaridan biridir.",
+      "exampleRu": "Несомненно, привычка к регулярному чтению — один из самых эффективных способов расширения словарного запаса при изучении языка.",
+      "topic": "TYS Yazma 2-topshiriq ustaxonasi: 200+ so‘zlik C1 akademik esseda tezis, bog‘lamalar va L1 xatolar tahlili",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_08_021",
+      "lemma": "dahası",
+      "pos": "zarf",
+      "uz": "buning ustiga, bundan ham muhimi (dalilni kuchaytiruvchi bog‘lama)",
+      "ru": "более того, сверх того",
+      "exampleTr": "Esnek çalışma modeli çalışan memnuniyetini artırıyor; dahası, şirketlerin ofis giderlerini ciddi biçimde düşürüyor.",
+      "exampleUz": "Moslashuvchan ish tartibi xodimlar qoniqishini oshiradi; buning ustiga, kompaniyalarning ofis xarajatlarini jiddiy qisqartiradi.",
+      "exampleRu": "Гибкий график повышает удовлетворённость сотрудников; более того, он существенно снижает офисные расходы компаний.",
+      "topic": "TYS Yazma 2-topshiriq ustaxonasi: 200+ so‘zlik C1 akademik esseda tezis, bog‘lamalar va L1 xatolar tahlili",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_08_022",
+      "lemma": "ekseriyetle",
+      "pos": "zarf",
+      "uz": "aksariyat hollarda, ko‘pincha",
+      "ru": "преимущественно, в большинстве случаев",
+      "exampleTr": "İki yüz sözcük üstü akademik metinlerdeki hatalar ekseriyetle son dakikada yapılan acele eklemelerden kaynaklanır.",
+      "exampleUz": "Ikki yuz so‘zdan ortiq akademik matnlardagi xatolar aksariyat hollarda oxirgi daqiqada shoshilib qo‘shilgan qismlardan kelib chiqadi.",
+      "exampleRu": "Ошибки в академических текстах объёмом свыше двухсот слов преимущественно возникают из-за поспешных правок в последнюю минуту.",
+      "topic": "TYS Yazma 2-topshiriq ustaxonasi: 200+ so‘zlik C1 akademik esseda tezis, bog‘lamalar va L1 xatolar tahlili",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_08_023",
+      "lemma": "ana dili aktarımı",
+      "pos": "tamlama",
+      "uz": "ona tili transferi (L1 qoidalarining turk tiliga ko‘chishi)",
+      "ru": "перенос из родного языка (трансфер L1)",
+      "exampleTr": "Özbekçe bilen adaylar, yakın akraba dillerin yarattığı ana dili aktarımı yüzünden fiil çekimlerinde ve hâl eklerinde ince hatalar yapabiliyor.",
+      "exampleUz": "O‘zbek tilini biladigan nomzodlar yaqin qarindosh tillar yuzaga keltiradigan ona tili transferi sababli fe’l tuslanishi va kelishik qo‘shimchalarida nozik xatolarga yo‘l qo‘yishi mumkin.",
+      "exampleRu": "Кандидаты, владеющие узбекским, из-за переноса из родственного родного языка нередко допускают тонкие ошибки в глагольных формах и падежах.",
+      "topic": "TYS Yazma 2-topshiriq ustaxonasi: 200+ so‘zlik C1 akademik esseda tezis, bog‘lamalar va L1 xatolar tahlili",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_08_024",
+      "lemma": "olumsuz aktarım",
+      "pos": "tamlama",
+      "uz": "salbiy interferensiya (ona tilidan noto‘g‘ri qoida ko‘chirish)",
+      "ru": "отрицательный перенос (интерференция)",
+      "exampleTr": "Türkçede farklı bir durum eki isteyen fiile ana dilindeki eki getirmek, tipik bir olumsuz aktarım örneğidir.",
+      "exampleUz": "Turk tilida boshqa kelishik qo‘shimchasini talab qiladigan fe’lga ona tilidagi qo‘shimchani qo‘yish tipik salbiy interferensiya namunasidir.",
+      "exampleRu": "Использование падежного аффикса из родного языка с турецким глаголом, требующим иного управления, является типичным примером отрицательного переноса.",
+      "topic": "TYS Yazma 2-topshiriq ustaxonasi: 200+ so‘zlik C1 akademik esseda tezis, bog‘lamalar va L1 xatolar tahlili",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_08_025",
+      "lemma": "çeviri kokmak",
+      "pos": "deyim",
+      "uz": "tarjima hidi kelib turmoq (sun’iy kalka bo‘lib eshitilmoq)",
+      "ru": "отдавать переводом, звучать как неестественная калька",
+      "exampleTr": "Her ne kadar dil bilgisi açısından doğru görünse de bazı cümleler doğal Türkçe deyimlerden uzak olduğu için çeviri kokuyor.",
+      "exampleUz": "Garchi grammatik jihatdan to‘g‘ri ko‘rinsa-da, ayrim gaplar tabiiy turkcha iboralardan yiroqligi uchun tarjima hidi kelib turadi.",
+      "exampleRu": "Хотя грамматически они кажутся верными, некоторые предложения далеки от естественной турецкой идиоматики и отдают переводом.",
+      "topic": "TYS Yazma 2-topshiriq ustaxonasi: 200+ so‘zlik C1 akademik esseda tezis, bog‘lamalar va L1 xatolar tahlili",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_08_026",
+      "lemma": "söz dizimi hatası",
+      "pos": "tamlama",
+      "uz": "sintaktik xato, gapda so‘z tartibi buzilishi",
+      "ru": "синтаксическая ошибка, нарушение порядка слов",
+      "exampleTr": "Yan tümcelerin yanlış yere yerleştirilmesi, özellikle uzun akademik cümlelerde ciddi bir söz dizimi hatası doğurabilir.",
+      "exampleUz": "Ergash gap bo‘laklarining noto‘g‘ri o‘ringa joylashtirilishi, ayniqsa uzun akademik gaplarda jiddiy sintaktik xato keltirib chiqarishi mumkin.",
+      "exampleRu": "Неправильное расположение придаточных оборотов, особенно в длинных академических фразах, может породить серьёзную синтаксическую ошибку.",
+      "topic": "TYS Yazma 2-topshiriq ustaxonasi: 200+ so‘zlik C1 akademik esseda tezis, bog‘lamalar va L1 xatolar tahlili",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_08_027",
+      "lemma": "anlam bulanıklığı",
+      "pos": "tamlama",
+      "uz": "ma’no xiraligi, gap mazmunining noaniq chiqishi",
+      "ru": "смысловая нечёткость, размытость значения",
+      "exampleTr": "Zamirlerin hangi isme gönderme yaptığı açık değilse paragrafta kaçınılmaz olarak anlam bulanıklığı ortaya çıkar.",
+      "exampleUz": "Olmoshlar qaysi otga ishora qilayotgani aniq bo‘lmasa, abzatsda muqarrar ravishda ma’no xiraligi yuzaga keladi.",
+      "exampleRu": "Если неясно, к какому существительному относятся местоимения, в абзаце неизбежно возникает смысловая нечёткость.",
+      "topic": "TYS Yazma 2-topshiriq ustaxonasi: 200+ so‘zlik C1 akademik esseda tezis, bog‘lamalar va L1 xatolar tahlili",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_08_028",
+      "lemma": "tamlama yanlışlığı",
+      "pos": "tamlama",
+      "uz": "so‘z birikmasi (izofa) tuzishdagi xato",
+      "ru": "ошибка в изафетной конструкции (словосочетании)",
+      "exampleTr": "Aynı tamlanana bağlanan iki farklı sıfatın uyumsuzluğu, yazılı anlatımda sık rastlanan bir tamlama yanlışlığı oluşturur.",
+      "exampleUz": "Bitta qaralmishga bog‘langan ikki xil sifatning mos kelmasligi yozma nutqda tez-tez uchraydigan so‘z birikmasi xatosini keltirib chiqaradi.",
+      "exampleRu": "Несогласованность двух разных определений при одном определяемом слове создаёт распространённую в письменной речи ошибку в словосочетании.",
+      "topic": "TYS Yazma 2-topshiriq ustaxonasi: 200+ so‘zlik C1 akademik esseda tezis, bog‘lamalar va L1 xatolar tahlili",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_08_029",
+      "lemma": "desteksiz kalmak",
+      "pos": "deyim",
+      "uz": "dalilsiz qolmoq, isbotsiz bo‘lib qolmoq",
+      "ru": "оставаться бездоказательным, не подкреплённым аргументами",
+      "exampleTr": "Girişte iddialı bir sav ortaya atıp gelişme bölümünde hiçbir örnek vermemek, bütün argümanın desteksiz kalmasına yol açar.",
+      "exampleUz": "Kirish qismida katta da’vo ilgari surib, rivojlantirish qismida birorta misol keltirmaslik butun argumentning dalilsiz qolishiga olib keladi.",
+      "exampleRu": "Выдвинуть смелый тезис во введении и не привести ни одного примера в основной части означает оставить всю аргументацию бездоказательной.",
+      "topic": "TYS Yazma 2-topshiriq ustaxonasi: 200+ so‘zlik C1 akademik esseda tezis, bog‘lamalar va L1 xatolar tahlili",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_08_030",
+      "lemma": "elini güçlendirmek",
+      "pos": "deyim",
+      "uz": "mavqeyini kuchaytirmoq, dalil va pozitsiyasini mustahkamlamoq",
+      "ru": "усиливать свою позицию, добавлять весомых козырей",
+      "exampleTr": "Karşıt görüşün en güçlü yanını önceden teslim edip ardından sınırlarını göstermek, tartışmada yazarın elini güçlendirir.",
+      "exampleUz": "Qarshi fikrning eng kuchli jihatini avvaldan tan olib, so‘ng uning cheklovlarini ko‘rsatish bahsda muallifning mavqeyini kuchaytiradi.",
+      "exampleRu": "Признание сильной стороны оппонента с последующим указанием на её ограничения заметно усиливает позицию автора в дискуссии.",
+      "topic": "TYS Yazma 2-topshiriq ustaxonasi: 200+ so‘zlik C1 akademik esseda tezis, bog‘lamalar va L1 xatolar tahlili",
+      "cefrLevel": "C1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_tys_08_1",
+      "front": "Sav cümlesi",
+      "ipa": "[SAV cüm-le-si]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Tezis gapi (essening asosiy da’vosini ifodalovchi markaziy gap)",
+      "backRu": "Тезисное предложение (главный тезис эссе)",
+      "example": "Giriş paragrafının sonunda yer alan net bir sav cümlesi, okura yazının hangi eksende ilerleyeceğini baştan gösterir.",
+      "exampleUz": "Kirish abzatsining oxirida keltirilgan aniq tezis gapi o‘quvchiga matn qaysi yo‘nalishda rivojlanishini boshidanoq ko‘rsatib beradi.",
+      "exampleRu": "Чёткое тезисное предложение в конце вводного абзаца с самого начала показывает читателю, в каком направлении будет развиваться текст."
+    },
+    {
+      "id": "fc_tr_tys_08_2",
+      "front": "Savını temellendirmek",
+      "ipa": "[sa-vı-NI te-mel-len-dir-mek]",
+      "partOfSpeech": "fiil",
+      "backUz": "O‘z tezisini izchil dalillar bilan asoslamoq",
+      "backRu": "Обосновывать свой тезис последовательными доводами",
+      "example": "TYS Yazma ikinci görevde yüksek puan almak için yalnızca görüş bildirmek yetmez, savını tutarlı gerekçelerle temellendirmek gerekir.",
+      "exampleUz": "TYS Yazma ikkinchi topshirig‘ida yuqori ball olish uchun shunchaki fikr bildirish yetmaydi, tezisni izchil dalillar bilan asoslash lozim.",
+      "exampleRu": "Чтобы получить высокий балл во втором задании TYS Yazma, недостаточно просто высказать мнение — необходимо обосновать тезис доводами."
+    },
+    {
+      "id": "fc_tr_tys_08_3",
+      "front": "Karşıt görüşü çürütmek",
+      "ipa": "[kar-ŞIT gö-rü-şü çü-rüt-mek]",
+      "partOfSpeech": "fiil",
+      "backUz": "Qarshi fikrni dalillar orqali rad etmoq",
+      "backRu": "Опровергать противоположную точку зрения",
+      "example": "Yazar, uzaktan eğitimin verimsiz olduğuna dair karşıt görüşü güncel araştırma verileriyle çürütmeyi başarmış.",
+      "exampleUz": "Muallif masofaviy ta’lim samarasiz ekani haqidagi qarshi fikrni zamonaviy tadqiqot ma’lumotlari bilan rad etishga muvaffaq bo‘lgan.",
+      "exampleRu": "Автору удалось опровергнуть точку зрения о неэффективности дистанционного обучения с помощью данных современных исследований."
+    },
+    {
+      "id": "fc_tr_tys_08_4",
+      "front": "Düşünce silsilesi",
+      "ipa": "[dü-şün-CE sil-si-le-si]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Fikrlar zanjiri, uzluksiz mantiqiy izchillik",
+      "backRu": "Цепочка рассуждений, логическая последовательность мыслей",
+      "example": "Bağlaçların yerinde kullanılması, bir cümleden diğerine uzanan düşünce silsilesinin kesintiye uğramasını engeller.",
+      "exampleUz": "Bog‘lovchilarning o‘z o‘rnida qo‘llanishi bir gapdan keyingisiga o‘tuvchi fikrlar zanjiri uzilib qolishining oldini oladi.",
+      "exampleRu": "Уместное использование связок предотвращает разрыв цепочки рассуждений при переходе от одного предложения к другому."
+    },
+    {
+      "id": "fc_tr_tys_08_5",
+      "front": "Her ne kadar",
+      "ipa": "[her NE ka-dar]",
+      "partOfSpeech": "bağlaç",
+      "backUz": "Garchi ... bo‘lsa-da, qanchalik ... bo‘lmasin (to‘siqsizlik bog‘lovchisi)",
+      "backRu": "Хотя и, как бы ни (уступительный союз)",
+      "example": "Her ne kadar yapay zekâ araçları bilgiye erişimi hızlandırsa da eleştirel düşünme becerisinin yerini bütünüyle tutamaz.",
+      "exampleUz": "Garchi sun’iy intellekt vositalari axborotga kirishni tezlashtirsa-da, tanqidiy fikrlash ko‘nikmasining o‘rnini butunlay bosa olmaydi.",
+      "exampleRu": "Хотя инструменты искусственного интеллекта ускоряют доступ к информации, они не способны полностью заменить критическое мышление."
+    },
+    {
+      "id": "fc_tr_tys_08_6",
+      "front": "Bütün bunlar ışığında",
+      "ipa": "[bü-TÜN bun-lar ı-şı-ın-da]",
+      "partOfSpeech": "ifade",
+      "backUz": "Bularning barchasi nuqtayi nazaridan (xulosa abzatsi bog‘lamasi)",
+      "backRu": "В свете всего вышесказанного",
+      "example": "Bütün bunlar ışığında, üniversite müfredatlarının uygulamalı projelerle desteklenmesi kaçınılmaz görünmektedir.",
+      "exampleUz": "Bularning barchasi nuqtayi nazaridan, universitet o‘quv dasturlarini amaliy loyihalar bilan boyitish muqarrar ko‘rinmoqda.",
+      "exampleRu": "В свете всего вышесказанного дополнение университетских программ прикладными проектами представляется неизбежным."
+    },
+    {
+      "id": "fc_tr_tys_08_7",
+      "front": "Ana dili aktarımı",
+      "ipa": "[a-NA di-li ak-ta-rı-mı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Ona tili transferi (L1 qoidalarining turk tiliga ko‘chishi)",
+      "backRu": "Перенос из родного языка (трансфер L1)",
+      "example": "Özbekçe bilen adaylar, yakın akraba dillerin yarattığı ana dili aktarımı yüzünden fiil çekimlerinde ve hâl eklerinde ince hatalar yapabiliyor.",
+      "exampleUz": "O‘zbek tilini biladigan nomzodlar yaqin qarindosh tillar yuzaga keltiradigan ona tili transferi sababli fe’l tuslanishi va kelishik qo‘shimchalarida nozik xatolarga yo‘l qo‘yishi mumkin.",
+      "exampleRu": "Кандидаты, владеющие узбекским, из-за переноса из родного языка нередко допускают тонкие ошибки в глагольных формах и падежах."
+    },
+    {
+      "id": "fc_tr_tys_08_8",
+      "front": "Çeviri kokmak",
+      "ipa": "[çe-vi-Rİ kok-mak]",
+      "partOfSpeech": "deyim",
+      "backUz": "Tarjima hidi kelib turmoq (sun’iy kalka bo‘lib eshitilmoq)",
+      "backRu": "Отдавать переводом, звучать как неестественная калька",
+      "example": "Her ne kadar dil bilgisi açısından doğru görünse de bazı cümleler doğal Türkçe deyimlerden uzak olduğu için çeviri kokuyor.",
+      "exampleUz": "Garchi grammatik jihatdan to‘g‘ri ko‘rinsa-da, ayrim gaplar tabiiy turkcha iboralardan yiroqligi uchun tarjima hidi kelib turadi.",
+      "exampleRu": "Хотя грамматически они кажутся верными, некоторые предложения далеки от естественной турецкой идиоматики и отдают переводом."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_tys_08_m1",
+      "skillDomain": "writing",
+      "questionType": "word_match",
+      "difficulty": "hard",
+      "text": "C1 akademik esseda qo‘llanadigan to‘rtta bog‘lama va iborani ularning aniq mantiqiy vazifasi bilan juftlang:",
+      "textRu": "Соотнесите четыре академические связки уровня C1 с их точной логической функцией в эссе:",
+      "matchPairs": [
+        {
+          "left": "Her ne kadar ... -sa da",
+          "right": "Qarshi fikrning ma’qul jihatini e’tirof etib, ortidan asosiy raddiyaga o‘tish"
+        },
+        {
+          "left": "Halbuki",
+          "right": "Oldingi umumiy tasavvurga kutilmagan keskin qarama-qarshilik qo‘yish"
+        },
+        {
+          "left": "Dahası",
+          "right": "Keltirilgan dalilni undan ham salmoqliroq ikkinchi asos bilan kuchaytirish"
+        },
+        {
+          "left": "Bütün bunlar ışığında",
+          "right": "Yakuniy abzatsda barcha dalillarni yagona keng xulosaga birlashtirish"
+        }
+      ],
+      "explanation": "Har bir C1 bog‘lamani o‘z mantiqiy vazifasiga ko‘ra joylashtirish `düşünce silsilesi` ni uzluksiz qiladi va «ama / çünkü» takroridan xalos etadi.",
+      "explanationRu": "Употребление каждой связки C1 строго по её логической функции делает `düşünce silsilesi` бесшовной и избавляет текст от повторов «ama / çünkü»."
+    },
+    {
+      "id": "q_tr_tys_08_m2",
+      "skillDomain": "writing",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Quyidagi akademik esse gaplaridan qaysi biri `tamlama yanlışlığı` VA `anlam bulanıklığı` dan butunlay xoli bo‘lib, C1 `akademik biçem` mezoniga 100% javob beradi?",
+      "textRu": "Какое из предложений для академического эссе полностью свободно от `tamlama yanlışlığı` и `anlam bulanıklığı` и отвечает стандарту `akademik biçem` C1?",
+      "options": [
+        "Kültürel ve ekonomik yatırımların uzun vadede toplumsal uyumu güçlendirdiği, kapsamlı saha verileriyle açıkça ortaya konulmaktadır.",
+        "Kültür ve ekonomik yatırımların uzun vadede toplumsal uyumu güçlendirdiği, onlar tarafından açıklanmaktadır.",
+        "Bence kamu ve özel okullar arasında fark vardır çünkü onlar buna çok para harcıyor.",
+        "Eğitim ve psikolojik desteklerin gençlere doğrudan etkilemesi gerektiğini düşünüyorum ki bu çok önemlidir."
+      ],
+      "correctIndex": 0,
+      "explanation": "To‘g‘ri variantda ikkala aniqlovchi sifat (`kültürel ve ekonomik yatırımlar` — izofa benuqson!), noaniq olmosh yo‘q (`kapsamlı saha verileriyle`), xolis majhul kesim (`ortaya konulmaktadır`) — mukammal C1!",
+      "explanationRu": "В верном варианте оба определения однородны (`kültürel ve ekonomik yatırımlar`), нет двусмысленных местоимений и выдержан объективный пассив (`ortaya konulmaktadır`).",
+      "explanations": [
+        "To‘g‘ri! Ham izofa muvofiqligi (`kültürel ve ekonomik`), ham aniq ega, ham xolis C1 akademik uslubi benuqson.",
+        "`Kültür ve ekonomik yatırımlar` (`tamlama yanlışlığı`) va kim ekani noaniq «onlar» (`anlam bulanıklığı`) xatodir.",
+        "`Kamu ve özel okullar` (`tamlama yanlışlığı`), «Bence» (norasmiy) va noaniq «onlar» (`anlam bulanıklığı`) bor.",
+        "`Eğitim ve psikolojik destekler` (`tamlama yanlışlığı`), `gençlere etkilemesi` (kelishik xatosi) va `düşünüyorum ki` kalkasi mavjud."
+      ]
+    },
+    {
+      "id": "q_tr_tys_08_m3",
+      "skillDomain": "writing",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Aday Ferhat: TYS Yazma 2. görevde 200 sözcük sınırını aşmak için aklıma gelen beş farklı konuyu aynı paragrafa sıkıştırdım, ayrıca karşıt görüşe hiç yer vermedim. Puanım neden B2 bandında kaldı?",
+        "Prof. Dr. Leyla: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Prof. Dr. Leylaning C1 esse mezonlariga (`anlatım bütünlüğü`, `savını temellendirmek`, `karşıt görüşü çürütmek`) 100% mos tahliliy javobini tanlang:",
+      "textRu": "Выберите аналитический ответ проф. Лейлы, точно опирающийся на критерии эссе C1 (`anlatım bütünlüğü`, `savını temellendirmek`, `karşıt görüşü çürütmek`):",
+      "options": [
+        "Beş ayrı konuyu tek paragrafa yığmak anlatım bütünlüğünü bozar ve her iddianın desteksiz kalmasına yol açar. Oysa her gelişme paragrafında tek bir gerekçeyi destekleyici örnekle perçinleyip ardından karşı savı çürütmen gerekir.",
+        "Bunun nedeni iki yüz sözcük sınırını aşmış olmandır; ikinci görevde en fazla yüz yirmi beş sözcük yazıp kısa kesmelisin.",
+        "Karşıt görüşe yer vermemek aslında çok doğru bir tercihtir; yalnızca daha fazla ünlem işareti ve günlük deyim eklemen yeterliydi.",
+        "Sınavda beş dakikalık taslak kurgulamak yerine cümle sayısını artırıp aynı sav cümlesini her paragrafta aynen tekrarlamalıydın."
+      ],
+      "correctIndex": 0,
+      "explanation": "Bitta abzatsga 5 mavzuni tiqish `anlatım bütünlüğü` ni buzadi va da’volarni `desteksiz` qoldiradi; C1 yechimi — har abzatsda 1 asosiy dalil + `destekleyici örnek` va 2-rivojlantirishda `karşı sav` raddiyasi!",
+      "explanationRu": "Смешение пяти тем разрушает `anlatım bütünlüğü` и оставляет доводы бездоказательными; решение уровня C1 — один аргумент с примером на абзац плюс опровержение контраргумента.",
+      "explanations": [
+        "To‘g‘ri! Barcha uch C1 tamoyili — `anlatım bütünlüğü`, `destekleyici örnek` va `karşı sav` raddiyasi — aniq ko‘rsatilgan.",
+        "2-topshiriq kamida 200 so‘z talab qiladi (125 so‘z — 1-topshiriq minimumi).",
+        "Qarshi fikrga o‘rin bermaslik dalilni bir yoqlama qiladi, undovlar va og‘zaki iboralar esa `akademik biçem` ga zid.",
+        "Tezisni so‘zma-so‘z takrorlash va rejasiz yozish B2 chegarasida qolib ketishga sabab bo‘ladi."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_tys_08_reinf",
+    "skillDomain": "writing",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Mustahkamlash: TYS Yazma 2-topshirig‘ida (200+ so‘z) shahar transporti mavzusidagi xulosa abzatsini kirishdagi tezisni so‘zma-so‘z takrorlamay, C1 darajasida eng ta’sirli ochib beruvchi `kapanış cümlesi` qaysi?",
+    "textRu": "Закрепление: какое заключительное предложение (`kapanış cümlesi`) уровня C1 лучше всего открывает вывод эссе о городском транспорте без дословного повтора введения?",
+    "options": [
+      "Bütün bunlar ışığında, kent içi ulaşımda kalıcı rahatlama sağlamak yalnızca yolları genişletmekle değil, çevreci toplu taşıma ağlarını bütüncül bir planla güçlendirmekle mümkündür.",
+      "Sonuç olarak başta da söylediğim gibi şehir içi trafik çok kötüdür ve bence mutlaka çözülmelidir.",
+      "Düşünüyorum ki bu yüzden trafik ve ekonomik sorunlara hemen yeni yollar etkilemelidir.",
+      "Kısacası araba sayısı çok arttı, otobüsler de kalabalık oldu ama ileride her şey daha güzel olacaktır."
+    ],
+    "correctIndex": 0,
+    "explanation": "To‘g‘ri variant `Bütün bunlar ışığında` xulosa bog‘lamasini, `yalnızca ... değil, ...` muvozanatli C1 sintaksisini va tezisni keng istiqbolga bog‘lovchi xolis akademik uslubni mukammal birlashtiradi.",
+    "explanationRu": "Верный вариант сочетает итоговую связку `Bütün bunlar ışığında`, сбалансированный синтаксис `yalnızca ... değil` и перспективный академический вывод.",
+    "explanations": [
+      "To‘g‘ri! Takrorsiz, xolis va strategik istiqbol ochuvchi haqiqiy C1 `kapanış cümlesi`.",
+      "«Başta da söylediğim gibi» va «bence çok kötüdür» B1/B2 og‘zaki uslubidir.",
+      "`Düşünüyorum ki` kalkasi, `trafik ve ekonomik sorunlar` (`tamlama yanlışlığı`) va `-a etkilemek` kelishik xatosi bor.",
+      "«Her şey daha güzel olacaktır» dalilsiz va umumiy (`sığ`) yakundir."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "aktarmak",
+      "turkishMeaningUz": "fikr, ma’lumot yoki til qoidasini ko‘chirmoq, yetkazmoq, transfer qilmoq (`ana dili aktarımı`)",
+      "turkishMeaningRu": "передавать, переносить (мысль, языковое явление — `ana dili aktarımı`)",
+      "uzbekLookalike": "ag‘darmoq",
+      "uzbekMeaning": "yiqitmoq, to‘kib yubormoq, ostin-ustun qilmoq (TR: `devirmek / dökmek`)",
+      "exampleTr": "Aday, savını akıcı biçimde aktarmış ancak ana dili aktarımı kaynaklı birkaç hâl eki hatası yapmıştır."
+    },
+    {
+      "turkish": "çürütmek",
+      "turkishMeaningUz": "akademik bahsda qarshi fikr yoki da’voni dalillar bilan rad etmoq (`karşıt görüşü çürütmek`)",
+      "turkishMeaningRu": "опровергать довод, доказывать несостоятельность контраргумента (`karşıt görüşü çürütmek`)",
+      "uzbekLookalike": "chiritmoq",
+      "uzbekMeaning": "moddiy narsani (meva, yog‘och) buzib chiritmoq (turkchada bu ma’nosi ham bor, lekin esseda «rad etmoq»dir)",
+      "exampleTr": "İkinci gelişme paragrafında karşıt görüşü nesnel istatistiklerle çürütmek, denemenin ikna gücünü belirgin biçimde artırır."
+    },
+    {
+      "turkish": "destek",
+      "turkishMeaningUz": "qo‘llab-quvvatlash, argument va daliliy tayanch (`destekleyici örnek`, `desteksiz kalmak`)",
+      "turkishMeaningRu": "поддержка, аргументативная опора (`destekleyici örnek`, `desteksiz kalmak`)",
+      "uzbekLookalike": "dastak",
+      "uzbekMeaning": "asbob tutqichi/dastasi yoki bahona (TR: `sap / bahane`)",
+      "exampleTr": "Somut bir destekleyici örnek sunulmadığında en iddialı sav cümlesi bile desteksiz kalabilir."
+    }
+  ],
+  "coversAuditGaps": [
+    "TYS Yazma Task 2 (≥200 words, ~40 min, 15/25 pts; mandatory ≥16/25 Yazma threshold under YEE 2026-11-23 180-min exam format) complete 4-paragraph argumentative essay architecture (sav cümlesi, gelişme paragrafı + destekleyici örnek, karşı sav + refutation, kapanış cümlesi)",
+    "High-register C1 discourse connectors (her ne kadar ... -sa da, halbuki, buna ek olarak, dahası, tam aksine, bu çerçevede, göz önünde bulundurulduğunda, bütün bunlar ışığında, kuşkusuz ki) replacing repetitive B2 linkers",
+    "Uzbek-to-Turkish L1 negative-transfer clinic (ana dili aktarımı / olumsuz aktarım / çeviri kokmak) targeting ki-clause calques, verb case government (-I etkilemek, -A katılmak), tamlama yanlışlığı, and pronoun-reference ambiguity (anlam bulanıklığı)"
+  ],
+  "culturalNoteUz": "TYS 2. Oturumda 1-topshiriqqa 20 daqiqa, 2-topshiriq (200+ so‘z esse) ga esa 40 daqiqa ajrating: 5 daqiqa chetga qisqa 4 abzatsli reja yozish oxirgi daqiqadagi shoshilish va `anlatım bütünlüğü` buzilishining oldini oladi. Muhim eslatma: BilimYo‘l TYS darslari Yunus Emre Enstitüsü ning 2026-11-23 imtihon formatiga (180 daqiqa; barajlar: Okuma ≥8, Dinleme ≥6, Yazma ≥16, Konuşma ≥16; B2 46–69, C1 70–100) muvofiq mustaqil tayyorgarlik uchun yaratilgan bo‘lib, rasmiy YEE sertifikati yoki empirik MTT/Rasch o‘lchovi o‘rnini bosmaydi.",
+  "culturalNoteRu": "Во 2-й сессии TYS отводите 20 минут на 1-е задание и 40 минут на эссе от 200 слов: 5 минут на 4-абзацный план предотвращают повторы и потерю цельности в конце. Примечание: материалы BilimYo‘l созданы для самостоятельной подготовки по формату Yunus Emre Enstitüsü (2026-11-23, 180 мин, пороги 8/6/16/16; B2 46–69, C1 70–100) и не заменяют официальную сертификацию YEE или эмпирическую шкалу MTT/Rasch.",
+  "reviewStatus": "published"
+}

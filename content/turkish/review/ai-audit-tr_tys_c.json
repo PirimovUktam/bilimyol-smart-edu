@@ -1,0 +1,155 @@
+{
+  "moduleId": "tr_tys_c",
+  "aiQaVersion": "turkish-expansion-ai-qa-2026-12-21",
+  "auditedAt": "2026-12-21",
+  "humanReviewStatus": "pending",
+  "humanReviewNote": "Independent AI editorial pass complete; native Turkish human linguist sign-off remains pending.",
+  "totalLessonsAudited": 5,
+  "totalFindingsFixed": 19,
+  "lessons": {
+    "lesson_tr_tys_08": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 3,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "masteryQuestions[1] (q_tr_tys_08_m2: explanation, explanationRu), reinforcement (q_tr_tys_08_reinf: explanation, explanationRu)",
+          "issue": "Positional option references («1-variant» / «2-variant» / «1-й вариант» / «2-й вариант») become factually incorrect after deterministic MCQ option shuffling in prepare-turkish.mjs.",
+          "fix": "Replaced with position-agnostic phrasing («To‘g‘ri variant» / «Верный вариант»)."
+        },
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[9,11].tr, carousel[3].uzExplanation, carousel[4] (wrongUzbekTransfer, naturalTurkish), speaking (roleplayPromptTr, modelReplies[0]), reading.passageTr, writing.freePrompt.sampleResponse, vocabBank[13,16].exampleTr, masteryQuestions[2].options[0] (q_tr_tys_08_m3), reinforcement.options[3] (q_tr_tys_08_reinf)",
+          "issue": "TDK punctuation violations: commas and semicolons before «ama»/«ancak»/«çünkü»/«oysa», single converb/participle commas («bulundurulduğunda,», «Buna ek olarak,»), and missing comma after «; aksine,».",
+          "fix": "Corrected all TDK punctuation across lesson sections and vocabBank, and synced vocab/tr_tys_c.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "carousel[1].pronunciation, carousel[5].pronunciation",
+          "issue": "Misplaced Turkish lexical stress in pronunciation guides («hal-BU-ki» instead of initial-stress «HAL-bu-ki», and «des-TEK-le-yi-ci» instead of final-stress «des-tek-le-yi-Cİ»).",
+          "fix": "Corrected both pronunciation guides to standard Turkish lexical stress."
+        }
+      ]
+    },
+    "lesson_tr_tys_09": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 3,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "reading.followUpQuestions[1] (q_tr_tys_09_read3: explanation, explanationRu), masteryQuestions[1] (q_tr_tys_09_m2: explanation, explanationRu)",
+          "issue": "Positional option references («3-variant» / «1-variant» / «3-й вариант» / «1-й вариант») break under deterministic MCQ option shuffling.",
+          "fix": "Replaced with position-agnostic phrasing across Uzbek and Russian explanations."
+        },
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[10].tr, reading.passageTr, writing.freePrompt.sampleResponse, masteryQuestions[2].options[1] (q_tr_tys_09_m3)",
+          "issue": "TDK punctuation violations: single converb/participle commas («Son olarak,», «bakıldığında,») and commas before «ancak» and «çünkü» («, ancak», «Evet, çünkü»).",
+          "fix": "Removed converb commas, replaced «, ancak» with «, yalnızca», and split «Evet, çünkü» into «Evet. Çünkü»."
+        },
+        {
+          "severity": "minor",
+          "field": "reinforcement.explanations[0] (q_tr_tys_09_reinf)",
+          "issue": "Uzbek spelling typo «Istezholi» instead of standard Uzbek «Istehzoli».",
+          "fix": "Corrected spelling to «Istehzoli»."
+        }
+      ]
+    },
+    "lesson_tr_tys_10": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 3,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "speaking.modelReplies[1], reading.passageTr, vocabBank[23].exampleTr, flashcards[6].example",
+          "issue": "TDK punctuation violations: single converb/participle commas («bakıldığında,», «alınmadan,») and missing comma after contrastive «değil» in vocabBank and synced flashcard example.",
+          "fix": "Corrected all four Turkish punctuation instances and synced vocab/tr_tys_c.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[5].tr",
+          "issue": "Redundant Turkish coordination «ve ... ise» in dialogue turn.",
+          "fix": "Revised to natural Turkish coordination without redundant «ve ... ise»."
+        },
+        {
+          "severity": "minor",
+          "field": "grammarLab.chain[3].ruleNoteUz",
+          "issue": "Undelimited inline Turkish grammatical term «belirtme hâli» inside Uzbek explanation prose.",
+          "fix": "Wrapped inline Turkish term in backticks (`belirtme hâli`)."
+        }
+      ]
+    },
+    "lesson_tr_tys_11": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 5,
+      "findings": [
+        {
+          "severity": "critical",
+          "field": "writing.question (q_tr_tys_11_write: text, textRu, acceptedAnswers)",
+          "issue": "Fill-in-the-blank answer key accepted ungrammatical Turkish forms («toplantıya, sınav sonucunu» committing iyelik eki düşmesi / missing possessive on «sonucu», and «toplantısına, sınav sonucu» missing accusative «-nu»), while prompt lacked explicit izafet and case cues.",
+          "fix": "Clarified Uzbek and Russian prompt cues and restricted acceptedAnswers strictly to grammatical Turkish forms."
+        },
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[2].tr, speaking.modelReplies[0], reading.passageTr, masteryQuestions[2].options[0] (q_tr_tys_11_m3), vocabBank[25].exampleTr",
+          "issue": "TDK punctuation violations: semicolons/commas before «oysa» and «ancak», single participle comma («bakıldığında,»), and missing comma after contrastive «değil» in vocabBank[25].",
+          "fix": "Corrected all TDK punctuation across lesson fields and vocabBank, and synced vocab/tr_tys_c.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "flashcards[3].ipa (fc_tr_tys_11_4)",
+          "issue": "Multiple primary stress capitals in compound flashcard IPA guide («[de-re-ce-Lİ pu-an-la-MA a-nah-ta-rı]»).",
+          "fix": "Standardized to single primary compound phrasal stress («[de-re-ce-Lİ pu-an-la-ma a-nah-ta-rı]»)."
+        },
+        {
+          "severity": "minor",
+          "field": "writing.freePrompt (q_tr_tys_11_write_free: explanation, explanationRu)",
+          "issue": "Imprecise word-count label «155+» whereas sampleResponse contains exactly 155 words.",
+          "fix": "Updated Uzbek and Russian explanations to state exact 155 words."
+        },
+        {
+          "severity": "minor",
+          "field": "vocabBank[14].uz",
+          "issue": "Undelimited inline Turkish grammatical terms («yönelme», «belirtme») inside Uzbek gloss.",
+          "fix": "Wrapped inline Turkish terms in backticks (`yönelme` `-A` va `belirtme` `-I`) and synced vocab/tr_tys_c.json."
+        }
+      ]
+    },
+    "lesson_tr_tys_mock_03": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 5,
+      "findings": [
+        {
+          "severity": "critical",
+          "field": "summary, summaryRu, sections.reading, sections.listening (questions), sections.writing (rubric/explanations), sections.speaking (rubric/explanations), reinforcement",
+          "issue": "Verbose reading passages, MCQ stems/options, and multi-replicated feedback fields (5x explanationRu and 2x explanations/options via permuteMcq) projected the compiled lesson_tr_tys_mock_03 plus final roadmap/placement migration batch to ~830.9 KB, exceeding prepare-turkish.mjs's hard 700 KB (716,800 B) SQL migration ceiling.",
+          "fix": "Tightened summary/summaryRu, all 8 reading passages (preserving 4-paragraph structure, every fact/metaphor, and all 40 answer proofs), all 40 reading MCQs, all 30 listening MCQs, writing/speaking rubrics and explanations, and reinforcement without altering any audio transcript line (clips[].lines[].tr) or writing/speaking sampleResponse word counts (w1=205w >= 125w, w2=291w >= 200w, s0=162w), reducing compiled row size to ~393.4 KB and projected final SQL migration to ~696.7 KB (~20.1 KB margin below 700 KB)."
+        },
+        {
+          "severity": "moderate",
+          "field": "sections.reading.passages[2,6,7] (textTr, questions), sections.listening.clips[3,7,9] (titleTr, lines[].tr, questions)",
+          "issue": "TDK compound-word spelling errors: «demiryolu»/«demiryolları» («demir yolu»/«demir yolları» x4), «sualtı» («su altı» x5), «morötesi» («mor ötesi» x2), «düzyazı» («düz yazı» x2), «sözdizimsel» («söz dizimsel» x2), «eşgüdümlü» («eş güdümlü»), and «kayıp-kaçak» («kayıp kaçak» x3).",
+          "fix": "Corrected all compound spellings across Reading and Listening passages, dialogue lines, titles, and options to TDK orthography."
+        },
+        {
+          "severity": "moderate",
+          "field": "sections.reading.passages[0,3,4], q_tr_tys_m3_r09.options[3], sections.listening.clips[0,2,5,7,8,9].lines[].tr, sections.writing.tasks[0,1], sections.speaking.independent, sections.speaking.interactive[3,6]",
+          "issue": "TDK punctuation violations across all four exam sections: commas and semicolons before «ama»/«çünkü»/«ancak»/«fakat»/«oysa», single converb commas, and missing commas after contrastive «değil,».",
+          "fix": "Corrected all TDK punctuation across Reading, Listening, Writing, and Speaking while preserving all speaker turns and exam answer keys."
+        },
+        {
+          "severity": "minor",
+          "field": "q_tr_tys_m3_r15, q_tr_tys_m3_r27, q_tr_tys_m3_r32, q_tr_tys_m3_w1, q_tr_tys_m3_s0, q_tr_tys_m3_s6",
+          "issue": "Turkish lexical leaks and Uzbek orthography issues inside Uzbek explanations and rubrics («Altyapı» → «Infratuzilma», «kılavuz» → «yo‘riqnoma», «jüri» → «hakamlar hay’ati», «atölyalari» → «ustaxonalari», «to‘g‘ridan to‘g‘ri» → «to‘g‘ridan-to‘g‘ri», plus undelimited inline Turkish terms «yerlileştirme»/«yabancılaştırma» and «alın lobu»).",
+          "fix": "Replaced Turkish leaks with natural Uzbek equivalents, hyphenated «to‘g‘ridan-to‘g‘ri», and backtick-delimited inline Turkish terms."
+        },
+        {
+          "severity": "minor",
+          "field": "sections.listening.clips[5] (lines[3].uz, q_tr_tys_m3_l17), sections.listening.clips[9] (q_tr_tys_m3_l29)",
+          "issue": "Turkish dotted capital «İ» embedded in Uzbek proper-name references («İrem», «İlker»).",
+          "fix": "Standardized to standard Latin «I» («Irem», «Ilker») across Uzbek text fields."
+        }
+      ]
+    }
+  }
+}

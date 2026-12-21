@@ -201,7 +201,12 @@
     "lesson_tr_tys_05",
     "lesson_tr_tys_06",
     "lesson_tr_tys_07",
-    "lesson_tr_tys_mock_02"
+    "lesson_tr_tys_mock_02",
+    "lesson_tr_tys_08",
+    "lesson_tr_tys_09",
+    "lesson_tr_tys_10",
+    "lesson_tr_tys_11",
+    "lesson_tr_tys_mock_03"
   ],
   "starterLessonId": "lesson_tr_a1_01",
   "foundationLessonIds": [
@@ -265,5 +270,5 @@
       "iconName": "PenTool"
     }
   ],
-  "moduleCount": 26
+  "moduleCount": 27
 }
