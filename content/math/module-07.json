@@ -1,12 +1,15 @@
 {
   "courseId": "course_math_01",
+  "moduleTitleRu": "Основы планиметрии и геометрия фигур",
   "roadmapOrderStart": 116,
   "skills": [
     {
       "id": "skill_math_geometry",
       "name": "Geometriya",
+      "nameRu": "Геометрия",
       "code": "MATH_GEO",
       "description": "Burchaklar, uchburchaklar, Pifagor teoremasi, yuza, to‘rtburchaklar va aylana.",
+      "descriptionRu": "Углы, треугольники, теорема Пифагора, площадь, четырёхугольники и окружность.",
       "order": 8,
       "icon": "change_history"
     }
@@ -16,52 +19,116 @@
       "id": "lesson_math_angles_01",
       "node": "node_math_angles",
       "skill": "skill_math_geometry",
+      "translationSource": "ai",
       "title": "Burchaklar: qo‘shni va vertikal",
+      "titleRu": "Углы: смежные и вертикальные",
       "summary": "Qo‘shni burchaklar yig‘indisi 180°, vertikal burchaklar esa o‘zaro teng.",
+      "summaryRu": "Сумма смежных углов равна 180°, а вертикальные углы равны между собой.",
       "minutes": 9,
       "hook": "Ochiq qaychining ikki tig‘i orasidagi burchak tig‘ni ochgan sari kattalashadi. Ikki to‘g‘ri chiziq kesishganda esa to‘rtta burchak hosil bo‘ladi. Ular orasida qanday bog‘lanish bor? Buni qo‘shni va vertikal burchaklar orqali aniqlaymiz.",
+      "hookRu": "Угол между лезвиями раскрытых ножниц увеличивается по мере их раскрытия. При пересечении двух прямых образуются четыре угла. Какая между ними связь? Это определяют свойства смежных и вертикальных углов.",
       "rule": "Qo‘shni burchaklar umumiy uch va umumiy tomonga ega, qolgan ikki tomoni esa bitta to‘g‘ri chiziqni tashkil qiladi. Shuning uchun ularning yig‘indisi 180°: α + β = 180° (α, β — qo‘shni burchaklar). Vertikal burchaklar ikki to‘g‘ri chiziq kesishishidan hosil bo‘ladi va o‘zaro teng: α = γ. To‘liq aylanish 360°.",
+      "ruleRu": "Смежные углы имеют общую вершину и общую сторону, а две другие стороны лежат на одной прямой. Поэтому их сумма равна 180°: α + β = 180° (α, β — смежные углы). Вертикальные углы образуются при пересечении двух прямых и равны друг другу: α = γ. Полный оборот составляет 360°.",
       "example": "Ikki to‘g‘ri chiziq kesishganda bitta burchak 40° bo‘lsin. 1) Qo‘shnisi: 180° − 40° = 140°. 2) Vertikali 40° burchak qarshisida yotadi: 40°. Tekshirish: 40° + 140° = 180°, demak hisob to‘g‘ri.",
+      "exampleRu": "Пусть при пересечении двух прямых один из углов равен 40°. 1) Смежный с ним угол: 180° − 40° = 140°. 2) Вертикальный угол лежит напротив угла 40° и равен 40°. Проверка: 40° + 140° = 180°, расчёт верный.",
       "guided": "Burchaklardan biri 65° bo‘lsin. Qo‘shnisi: 180° − 65° = 115°. Vertikali esa 65° ga teng. Xato: qo‘shni va vertikal burchaklarni aralashtirish; qo‘shnilarning yig‘indisi 180° bo‘ladi, vertikallar esa o‘zaro teng, ularni qo‘shish shart emas. Maslahat: chizmada har bir juftlik bitta to‘g‘ri chiziqda yotishini belgilab tekshiring.",
+      "guidedRu": "Пусть один из углов равен 65°. Смежный с ним: 180° − 65° = 115°. Вертикальный ему угол равен 65°. Ошибка: путать смежные и вертикальные углы; сумма смежных равна 180°, а вертикальные равны между собой и складывать их не нужно. Совет: отмечайте на чертеже пары углов, лежащих на одной прямой.",
       "recall": "Qo‘shni: α + β = 180°. Vertikal: α = γ. To‘liq aylanish 360°.",
+      "recallRu": "Смежные углы: α + β = 180°. Вертикальные углы: α = γ. Полный оборот — 360°.",
       "finish": "Burchaklar bilan ishlashni o‘rgandingiz, endi keyingi darsda uchburchak burchaklari yig‘indisiga o‘tamiz.",
+      "finishRu": "Вы научились работать со смежными и вертикальными углами, а на следующем уроке перейдём к сумме углов треугольника.",
       "checks": [
         {
           "text": "40° ga qo‘shni burchak nechchi gradus bo‘ladi?",
-          "options": ["140°", "40°", "60°"],
+          "textRu": "Сколько градусов составляет угол, смежный с углом 40°?",
+          "options": [
+            "140°",
+            "40°",
+            "60°"
+          ],
+          "optionsRu": [
+            "140°",
+            "40°",
+            "60°"
+          ],
           "correctIndex": 0,
           "explanation": "Qo‘shni burchaklar yig‘indisi 180°, shuning uchun 180° − 40° = 140°.",
+          "explanationRu": "Сумма смежных углов равна 180°, поэтому 180° − 40° = 140°.",
           "checkpoint": "application",
           "verify": "n(answer.replace('°', '')) === 180 - 40"
         },
         {
           "text": "65° ga qo‘shni burchak nechchi gradus?",
-          "options": ["115°", "65°", "25°"],
+          "textRu": "Сколько градусов составляет угол, смежный с углом 65°?",
+          "options": [
+            "115°",
+            "65°",
+            "25°"
+          ],
+          "optionsRu": [
+            "115°",
+            "65°",
+            "25°"
+          ],
           "correctIndex": 0,
           "explanation": "Qo‘shni burchaklar 180° ni to‘ldiradi: 180° − 65° = 115°.",
+          "explanationRu": "Смежные углы в сумме дают 180°: 180° − 65° = 115°.",
           "checkpoint": "application",
           "verify": "n(answer.replace('°', '')) === 180 - 65"
         },
         {
           "text": "Ikki to‘g‘ri chiziq kesishganda bitta burchak 30° bo‘lsa, unga vertikal burchak nechchi gradus?",
-          "options": ["30°", "150°", "60°"],
+          "textRu": "При пересечении двух прямых один угол равен 30°. Сколько градусов составляет вертикальный ему угол?",
+          "options": [
+            "30°",
+            "150°",
+            "60°"
+          ],
+          "optionsRu": [
+            "30°",
+            "150°",
+            "60°"
+          ],
           "correctIndex": 0,
           "explanation": "Vertikal burchaklar o‘zaro teng, shuning uchun javob ham 30°.",
+          "explanationRu": "Вертикальные углы равны между собой, поэтому ответ тоже 30°.",
           "checkpoint": "application",
           "verify": "n(answer.replace('°', '')) === 30"
         },
         {
           "text": "Qo‘shni burchaklar yig‘indisi nechchi gradus?",
-          "options": ["180°", "90°", "360°"],
+          "textRu": "Чему равна сумма смежных углов в градусах?",
+          "options": [
+            "180°",
+            "90°",
+            "360°"
+          ],
+          "optionsRu": [
+            "180°",
+            "90°",
+            "360°"
+          ],
           "correctIndex": 0,
           "explanation": "Ular yoyilgan burchakni (to‘g‘ri chiziqni) to‘ldiradi: 180°.",
+          "explanationRu": "Вместе они образуют развёрнутый угол (прямую линию): 180°.",
           "checkpoint": "retrieval"
         },
         {
           "text": "Vertikal burchaklar haqida nima to‘g‘ri?",
-          "options": ["O‘zaro teng", "Yig‘indisi 180°", "Har doim 90°"],
+          "textRu": "Что верно для вертикальных углов?",
+          "options": [
+            "O‘zaro teng",
+            "Yig‘indisi 180°",
+            "Har doim 90°"
+          ],
+          "optionsRu": [
+            "Равны друг другу",
+            "Их сумма равна 180°",
+            "Всегда равны 90°"
+          ],
           "correctIndex": 0,
           "explanation": "Ikki to‘g‘ri chiziq kesishishidan hosil bo‘lgan vertikal burchaklar teng.",
+          "explanationRu": "Вертикальные углы, образованные при пересечении двух прямых, равны.",
           "checkpoint": "retrieval"
         }
       ]
@@ -70,52 +137,116 @@
       "id": "lesson_math_triangle_angles_01",
       "node": "node_math_triangle_angles",
       "skill": "skill_math_geometry",
+      "translationSource": "ai",
       "title": "Uchburchak burchaklari",
+      "titleRu": "Углы треугольника",
       "summary": "Ichki burchaklar yig‘indisi 180° va tashqi burchak qoidasi.",
+      "summaryRu": "Сумма внутренних углов равна 180° и теорема о внешнем угле.",
       "minutes": 9,
       "hook": "Har qanday uchburchakni yirtib, uch burchagini bitta nuqta atrofida yig‘sangiz, to‘g‘ri chiziq hosil bo‘ladi. Demak, uch burchak birgalikda 180° ni beradi. Uchburchak burchaklari va tashqi burchak shu xossaga asoslanadi.",
+      "hookRu": "Если оторвать три угла любого треугольника и сложить их вокруг одной точки, получится прямая линия. Значит, три угла вместе дают 180°. На этом свойстве основаны правила внутренних и внешних углов треугольника.",
       "rule": "Uchburchakning ichki burchaklari yig‘indisi 180°: α + β + γ = 180°, bunda α, β, γ — uchburchakning ichki burchaklari. Tashqi burchak — uchburchak tomonini davom ettirishdan hosil bo‘lgan, qo‘shni ichki burchak bilan 180° ni tashkil qiluvchi burchak. U qo‘shni bo‘lmagan ikki ichki burchak yig‘indisiga teng: δ = α + β.",
+      "ruleRu": "Сумма внутренних углов треугольника равна 180°: α + β + γ = 180°, где α, β, γ — внутренние углы треугольника. Внешний угол образуется при продолжении стороны треугольника и вместе со смежным внутренним углом составляет 180°. Он равен сумме двух не смежных с ним внутренних углов: δ = α + β.",
       "example": "Ichki burchaklari 50° va 60° bo‘lgan uchburchakni ko‘raylik. 1) Uchinchi ichki burchak: 180° − 50° − 60° = 70°. 2) 70° ga tashqi burchak: 180° − 70° = 110°. Tekshirish: 50° + 60° = 110°, ya’ni tashqi burchak qoidasi bilan mos.",
+      "exampleRu": "Рассмотрим треугольник с внутренними углами 50° и 60°. 1) Третий внутренний угол: 180° − 50° − 60° = 70°. 2) Внешний угол при угле 70°: 180° − 70° = 110°. Проверка: 50° + 60° = 110° — совпадает с теоремой о внешнем угле.",
       "guided": "Teng tomonli uchburchakda barcha ichki burchaklar teng: har biri 180° ÷ 3 = 60°. Xato: uchinchi burchakni topishda 180° dan faqat bitta burchakni ayirish; ikkala ma’lum burchakni ham ayirish kerak. Maslahat: javobni topgach, uch burchak yig‘indisi 180° chiqishini tekshirib ko‘ring.",
+      "guidedRu": "В равностороннем треугольнике все внутренние углы равны: каждый составляет 180° ÷ 3 = 60°. Ошибка: при поиске третьего угла вычесть из 180° только один угол; вычитать нужно оба известных угла. Совет: найдя ответ, обязательно проверьте, равна ли сумма всех трёх углов 180°.",
       "recall": "α + β + γ = 180°. Tashqi burchak = qo‘shni bo‘lmagan ikki ichki burchak yig‘indisi.",
+      "recallRu": "α + β + γ = 180°. Внешний угол равен сумме двух не смежных с ним внутренних углов.",
       "finish": "Uchburchak burchaklarini o‘rgandingiz, keyingi darsda Pifagor teoremasiga o‘tamiz.",
+      "finishRu": "Вы изучили углы треугольника, а на следующем уроке перейдём к теореме Пифагора.",
       "checks": [
         {
           "text": "Uchburchakning ikki burchagi 50° va 60°. Uchinchisi nechchi gradus?",
-          "options": ["70°", "80°", "110°"],
+          "textRu": "Два угла треугольника равны 50° и 60°. Сколько градусов составляет третий угол?",
+          "options": [
+            "70°",
+            "80°",
+            "110°"
+          ],
+          "optionsRu": [
+            "70°",
+            "80°",
+            "110°"
+          ],
           "correctIndex": 0,
           "explanation": "Uch burchak yig‘indisi 180°: 180° − 50° − 60° = 70°.",
+          "explanationRu": "Сумма углов треугольника равна 180°: 180° − 50° − 60° = 70°.",
           "checkpoint": "application",
           "verify": "n(answer.replace('°', '')) === 180 - 50 - 60"
         },
         {
           "text": "Teng tomonli uchburchakning har bir burchagi nechchi gradus?",
-          "options": ["60°", "90°", "45°"],
+          "textRu": "Сколько градусов составляет каждый угол равностороннего треугольника?",
+          "options": [
+            "60°",
+            "90°",
+            "45°"
+          ],
+          "optionsRu": [
+            "60°",
+            "90°",
+            "45°"
+          ],
           "correctIndex": 0,
           "explanation": "Uch burchak teng va yig‘indisi 180°: 180° ÷ 3 = 60°.",
+          "explanationRu": "Все три угла равны, а их сумма 180°: 180° ÷ 3 = 60°.",
           "checkpoint": "application",
           "verify": "n(answer.replace('°', '')) === 180 / 3"
         },
         {
           "text": "Ichki burchaklari 40° va 80° bo‘lgan uchburchakning uchinchisiga tashqi burchak nechchi gradus?",
-          "options": ["120°", "60°", "140°"],
+          "textRu": "Два внутренних угла треугольника равны 40° и 80°. Сколько градусов составляет внешний угол при третьей вершине?",
+          "options": [
+            "120°",
+            "60°",
+            "140°"
+          ],
+          "optionsRu": [
+            "120°",
+            "60°",
+            "140°"
+          ],
           "correctIndex": 0,
           "explanation": "Tashqi burchak qo‘shni bo‘lmagan ikki ichki burchak yig‘indisi: 40° + 80° = 120°.",
+          "explanationRu": "Внешний угол равен сумме двух не смежных с ним внутренних углов: 40° + 80° = 120°.",
           "checkpoint": "application",
           "verify": "n(answer.replace('°', '')) === 40 + 80"
         },
         {
           "text": "Uchburchak ichki burchaklari yig‘indisi nechchi gradus?",
-          "options": ["180°", "360°", "90°"],
+          "textRu": "Чему равна сумма внутренних углов треугольника?",
+          "options": [
+            "180°",
+            "360°",
+            "90°"
+          ],
+          "optionsRu": [
+            "180°",
+            "360°",
+            "90°"
+          ],
           "correctIndex": 0,
           "explanation": "Har qanday uchburchakda α + β + γ = 180°.",
+          "explanationRu": "В любом треугольнике α + β + γ = 180°.",
           "checkpoint": "retrieval"
         },
         {
           "text": "Tashqi burchak nimaga teng?",
-          "options": ["Qo‘shni bo‘lmagan ikki ichki burchak yig‘indisiga", "Ichki burchakning yarmiga", "Har doim 90° ga"],
+          "textRu": "Чему равен внешний угол треугольника?",
+          "options": [
+            "Qo‘shni bo‘lmagan ikki ichki burchak yig‘indisiga",
+            "Ichki burchakning yarmiga",
+            "Har doim 90° ga"
+          ],
+          "optionsRu": [
+            "Сумме двух не смежных с ним внутренних углов",
+            "Половине внутреннего угла",
+            "Всегда 90°"
+          ],
           "correctIndex": 0,
           "explanation": "Tashqi burchak = 180° − qo‘shni ichki = qolgan ikki ichki yig‘indisi.",
+          "explanationRu": "Внешний угол = 180° − смежный внутренний = сумма двух других внутренних углов.",
           "checkpoint": "retrieval"
         }
       ]
@@ -124,52 +255,116 @@
       "id": "lesson_math_pythagoras_01",
       "node": "node_math_pythagoras",
       "skill": "skill_math_geometry",
+      "translationSource": "ai",
       "title": "Pifagor teoremasi",
+      "titleRu": "Теорема Пифагора",
       "summary": "To‘g‘ri burchakli uchburchakda a² + b² = c².",
+      "summaryRu": "В прямоугольном треугольнике a² + b² = c².",
       "minutes": 9,
       "hook": "Narvon devorga suyalganda devor, pol va narvon to‘g‘ri burchakli uchburchak hosil qiladi. Agar devor balandligi va pol ustidagi masofa ma’lum bo‘lsa, narvon qancha uzun bo‘lishi kerak? Pifagor teoremasi shu savolga javob beradi.",
+      "hookRu": "Приставленная к стене лестница образует со стеной и полом прямоугольный треугольник. Если известны высота на стене и расстояние по полу, какой длины должна быть лестница? На этот вопрос отвечает теорема Пифагора.",
       "rule": "To‘g‘ri burchakli uchburchakda katetlar kvadratlari yig‘indisi gipotenuza kvadratiga teng: a² + b² = c². Bu yerda a va b — to‘g‘ri burchakni hosil qiluvchi katetlar, c — to‘g‘ri burchak qarshisidagi eng uzun tomon, gipotenuza.",
+      "ruleRu": "В прямоугольном треугольнике сумма квадратов катетов равна квадрату гипотенузы: a² + b² = c². Здесь a и b — катеты, образующие прямой угол, а c — гипотенуза, самая длинная сторона, лежащая напротив прямого угла.",
       "example": "Eng sodda holat: katetlar 3 va 4. c² = 3² + 4² = 9 + 16 = 25, demak c = 5. Teskari masala: gipotenuza 13, bitta katet 5 bo‘lsa, b² = 13² − 5² = 169 − 25 = 144, b = 12. Tekshirish: 5² + 12² = 25 + 144 = 169 = 13².",
+      "exampleRu": "Простейший случай: катеты 3 и 4. Тогда c² = 3² + 4² = 9 + 16 = 25, значит c = 5. Обратная задача: гипотенуза 13, один катет 5, тогда b² = 13² − 5² = 169 − 25 = 144, откуда b = 12. Проверка: 5² + 12² = 25 + 144 = 169 = 13².",
       "guided": "Katetlar 6 va 8: c = √(6² + 8²) = √(36 + 64) = √100 = 10. Xato: gipotenuza bilan katetni almashtirib, noma’lum katetni topishda ham kvadratlarni qo‘shish; gipotenuza har doim eng uzun tomon, shuning uchun undan katet kvadratini ayirish kerak. Maslahat: natijani kvadratga ko‘tarib, teorema qanoatlanishini tekshiring.",
+      "guidedRu": "Катеты равны 6 и 8: c = √(6² + 8²) = √(36 + 64) = √100 = 10. Ошибка: перепутать гипотенузу с катетом и складывать квадраты при поиске неизвестного катета; гипотенуза всегда самая длинная сторона, поэтому из её квадрата нужно вычитать квадрат известного катета. Совет: возведите результат в квадрат и проверьте выполнение теоремы.",
       "recall": "a² + b² = c², c — gipotenuza, to‘g‘ri burchak qarshisida yotadi.",
+      "recallRu": "a² + b² = c², где c — гипотенуза, лежащая напротив прямого угла.",
       "finish": "Pifagor teoremasini o‘rgandingiz, keyingi darsda uchburchak yuzasini hisoblaymiz.",
+      "finishRu": "Вы изучили теорему Пифагора, а на следующем уроке научимся вычислять площадь треугольника.",
       "checks": [
         {
           "text": "Katetlari 3 va 4 bo‘lgan to‘g‘ri burchakli uchburchakning gipotenuzasi nechchi?",
-          "options": ["5", "7", "12"],
+          "textRu": "Чему равна гипотенуза прямоугольного треугольника с катетами 3 и 4?",
+          "options": [
+            "5",
+            "7",
+            "12"
+          ],
+          "optionsRu": [
+            "5",
+            "7",
+            "12"
+          ],
           "correctIndex": 0,
           "explanation": "c = √(3² + 4²) = √25 = 5.",
+          "explanationRu": "По теореме Пифагора: c = √(3² + 4²) = √25 = 5.",
           "checkpoint": "application",
           "verify": "n(answer) === Math.sqrt(3 ** 2 + 4 ** 2)"
         },
         {
           "text": "Gipotenuzasi 13, bir kateti 5. Ikkinchi katet nechchi?",
-          "options": ["12", "8", "√13"],
+          "textRu": "Гипотенуза равна 13, один из катетов — 5. Чему равен второй катет?",
+          "options": [
+            "12",
+            "8",
+            "√13"
+          ],
+          "optionsRu": [
+            "12",
+            "8",
+            "√13"
+          ],
           "correctIndex": 0,
           "explanation": "b = √(13² − 5²) = √144 = 12.",
+          "explanationRu": "По теореме Пифагора: b = √(13² − 5²) = √144 = 12.",
           "checkpoint": "application",
           "verify": "n(answer) === Math.sqrt(13 ** 2 - 5 ** 2)"
         },
         {
           "text": "Katetlari 6 va 8 bo‘lgan to‘g‘ri burchakli uchburchakning gipotenuzasi nechchi?",
-          "options": ["10", "14", "48"],
+          "textRu": "Чему равна гипотенуза прямоугольного треугольника с катетами 6 и 8?",
+          "options": [
+            "10",
+            "14",
+            "48"
+          ],
+          "optionsRu": [
+            "10",
+            "14",
+            "48"
+          ],
           "correctIndex": 0,
           "explanation": "c = √(6² + 8²) = √100 = 10.",
+          "explanationRu": "По теореме Пифагора: c = √(6² + 8²) = √100 = 10.",
           "checkpoint": "application",
           "verify": "n(answer) === Math.sqrt(6 ** 2 + 8 ** 2)"
         },
         {
           "text": "To‘g‘ri burchakli uchburchakda gipotenuza qaysi tomon?",
-          "options": ["To‘g‘ri burchak qarshisidagi", "Eng qisqa tomon", "To‘g‘ri burchakni hosil qiluvchi tomon"],
+          "textRu": "Какая сторона называется гипотенузой в прямоугольном треугольнике?",
+          "options": [
+            "To‘g‘ri burchak qarshisidagi",
+            "Eng qisqa tomon",
+            "To‘g‘ri burchakni hosil qiluvchi tomon"
+          ],
+          "optionsRu": [
+            "Сторона напротив прямого угла",
+            "Самая короткая сторона",
+            "Сторона, образующая прямой угол"
+          ],
           "correctIndex": 0,
           "explanation": "Gipotenuza to‘g‘ri burchak qarshisida yotadi va eng uzun tomondir.",
+          "explanationRu": "Гипотенуза лежит напротив прямого угла и является самой длинной стороной.",
           "checkpoint": "retrieval"
         },
         {
           "text": "Pifagor teoremasi qaysi formula bilan yoziladi?",
-          "options": ["a² + b² = c²", "a + b = c", "a · b = c²"],
+          "textRu": "Какой формулой записывается теорема Пифагора?",
+          "options": [
+            "a² + b² = c²",
+            "a + b = c",
+            "a · b = c²"
+          ],
+          "optionsRu": [
+            "a² + b² = c²",
+            "a + b = c",
+            "a · b = c²"
+          ],
           "correctIndex": 0,
           "explanation": "Katetlar kvadratlari yig‘indisi gipotenuza kvadratiga teng: a² + b² = c².",
+          "explanationRu": "Сумма квадратов катетов равна квадрату гипотенузы: a² + b² = c².",
           "checkpoint": "retrieval"
         }
       ]
@@ -178,52 +373,116 @@
       "id": "lesson_math_triangle_area_01",
       "node": "node_math_triangle_area",
       "skill": "skill_math_geometry",
+      "translationSource": "ai",
       "title": "Uchburchak yuzasi",
+      "titleRu": "Площадь треугольника",
       "summary": "S = ½ · asos · balandlik va to‘g‘ri burchakli holat.",
+      "summaryRu": "Формула S = ½ · основание · высота и случай прямоугольного треугольника.",
       "minutes": 9,
       "hook": "Bir xil uchburchakdan ikkitasini birlashtirsangiz parallelogram hosil bo‘ladi. Shuning uchun uchburchak yuzasi mos to‘rtburchakning yarmi: S = ½ · asos · balandlik.",
+      "hookRu": "Если сложить два одинаковых треугольника, получится параллелограмм. Поэтому площадь треугольника равна половине площади соответствующего параллелограмма: S = ½ · основание · высота.",
       "rule": "Uchburchak yuzasi: S = ½ · a · h, bunda a — asos, h — asosga tushirilgan balandlik. To‘g‘ri burchakli uchburchakda S = ½ · katet₁ · katet₂.",
+      "ruleRu": "Площадь треугольника: S = ½ · a · h, где a — основание, h — высота, проведённая к этому основанию. Для прямоугольного треугольника: S = ½ · катет₁ · катет₂.",
       "example": "Asos 8, balandlik 5: S = ½ × 8 × 5 = 20. Katetlari 3 va 4: S = ½ × 3 × 4 = 6.",
+      "exampleRu": "Основание 8, высота 5: S = ½ × 8 × 5 = 20. Катеты прямоугольного треугольника 3 и 4: S = ½ × 3 × 4 = 6.",
       "guided": "Asos 10, yuza 25 bo‘lsa balandlik: h = 2S ÷ a = 50 ÷ 10 = 5. Xato: ½ ni unutish; balandlik asosga perpendikulyar bo‘lishi kerak.",
+      "guidedRu": "Если основание равно 10, а площадь — 25, то высота: h = 2S ÷ a = 50 ÷ 10 = 5. Ошибка: забыть множитель ½; высота обязательно должна быть перпендикулярна основанию.",
       "recall": "S = ½ · a · h. To‘g‘ri burchakli: S = ½ · katet₁ · katet₂.",
+      "recallRu": "S = ½ · a · h. Для прямоугольного треугольника: S = ½ · катет₁ · катет₂.",
       "finish": "Uchburchak yuzasini o‘rgandingiz. Keyingi dars to‘rtburchak va kvadrat.",
+      "finishRu": "Вы научились вычислять площадь треугольника. На следующем уроке разберём прямоугольник и квадрат.",
       "checks": [
         {
           "text": "Asosi 8, balandligi 5 bo‘lgan uchburchak yuzasi nechchi?",
-          "options": ["20", "40", "13"],
+          "textRu": "Чему равна площадь треугольника с основанием 8 и высотой 5?",
+          "options": [
+            "20",
+            "40",
+            "13"
+          ],
+          "optionsRu": [
+            "20",
+            "40",
+            "13"
+          ],
           "correctIndex": 0,
           "explanation": "S = ½ × 8 × 5 = 20.",
+          "explanationRu": "По формуле площади треугольника: S = ½ × 8 × 5 = 20.",
           "checkpoint": "application",
           "verify": "n(answer) === 8 * 5 / 2"
         },
         {
           "text": "Katetlari 3 va 4 bo‘lgan to‘g‘ri burchakli uchburchak yuzasi nechchi?",
-          "options": ["6", "12", "7"],
+          "textRu": "Чему равна площадь прямоугольного треугольника с катетами 3 и 4?",
+          "options": [
+            "6",
+            "12",
+            "7"
+          ],
+          "optionsRu": [
+            "6",
+            "12",
+            "7"
+          ],
           "correctIndex": 0,
           "explanation": "S = ½ × 3 × 4 = 6.",
+          "explanationRu": "Половина произведения катетов: S = ½ × 3 × 4 = 6.",
           "checkpoint": "application",
           "verify": "n(answer) === 3 * 4 / 2"
         },
         {
           "text": "Asosi 10, yuzasi 25 bo‘lgan uchburchakning balandligi nechchi?",
-          "options": ["5", "2,5", "15"],
+          "textRu": "Основание треугольника равно 10, а площадь — 25. Чему равна его высота?",
+          "options": [
+            "5",
+            "2,5",
+            "15"
+          ],
+          "optionsRu": [
+            "5",
+            "2,5",
+            "15"
+          ],
           "correctIndex": 0,
           "explanation": "h = 2S ÷ a = 50 ÷ 10 = 5.",
+          "explanationRu": "Выразим высоту из формулы площади: h = 2S ÷ a = 50 ÷ 10 = 5.",
           "checkpoint": "application",
           "verify": "n(answer) === 2 * 25 / 10"
         },
         {
           "text": "Uchburchak yuzasi qaysi formula bilan topiladi?",
-          "options": ["½ · asos · balandlik", "asos · balandlik", "asos + balandlik"],
+          "textRu": "По какой формуле вычисляется площадь треугольника?",
+          "options": [
+            "½ · asos · balandlik",
+            "asos · balandlik",
+            "asos + balandlik"
+          ],
+          "optionsRu": [
+            "½ · основание · высота",
+            "основание · высота",
+            "основание + высота"
+          ],
           "correctIndex": 0,
           "explanation": "Uchburchak parallelogramning yarmi: S = ½ · a · h.",
+          "explanationRu": "Треугольник составляет половину параллелограмма: S = ½ · a · h.",
           "checkpoint": "retrieval"
         },
         {
           "text": "Balandlik qanday tomon bo‘lishi kerak?",
-          "options": ["Asosga perpendikulyar", "Asosga parallel", "Asosning yarmiga teng"],
+          "textRu": "Как должна располагаться высота относительно основания?",
+          "options": [
+            "Asosga perpendikulyar",
+            "Asosga parallel",
+            "Asosning yarmiga teng"
+          ],
+          "optionsRu": [
+            "Перпендикулярно основанию",
+            "Параллельно основанию",
+            "Быть равной половине основания"
+          ],
           "correctIndex": 0,
           "explanation": "Balandlik asosga perpendikulyar tushiriladi; aks holda formula ishlamaydi.",
+          "explanationRu": "Высота опускается перпендикулярно основанию, иначе формула не работает.",
           "checkpoint": "retrieval"
         }
       ]
@@ -232,52 +491,116 @@
       "id": "lesson_math_quadrilaterals_01",
       "node": "node_math_quadrilaterals",
       "skill": "skill_math_geometry",
+      "translationSource": "ai",
       "title": "To‘rtburchak va kvadrat",
+      "titleRu": "Прямоугольник и квадрат",
       "summary": "Perimetr va yuza formulalari.",
+      "summaryRu": "Формулы периметра и площади.",
       "minutes": 9,
       "hook": "Xona polining bo‘yasi: eni va bo‘yini bilsangiz, kerakli bo‘yoq miqdorini yuza bo‘yicha hisoblaysiz. Devor bo‘ylab material esa perimetr bo‘yicha olinadi.",
+      "hookRu": "Покраска пола в комнате: зная ширину и длину, вы рассчитываете расход краски по площади. А материал вдоль стен вычисляется по периметру.",
       "rule": "To‘rtburchak: P = 2(a + b), S = a · b. Kvadrat: P = 4a, S = a². Yuza kvadrat birliklarda, perimetr chiziqli birliklarda o‘lchanadi.",
+      "ruleRu": "Прямоугольник: P = 2(a + b), S = a · b. Квадрат: P = 4a, S = a². Площадь измеряется в квадратных единицах, а периметр — в линейных единицах.",
       "example": "To‘rtburchak 5 × 3: S = 15, P = 2 × (5 + 3) = 16. Kvadrat tomon 6: S = 36, P = 24.",
+      "exampleRu": "Прямоугольник 5 × 3: S = 15, P = 2 × (5 + 3) = 16. Квадрат со стороной 6: S = 36, P = 24.",
       "guided": "To‘rtburchak yuzasi 24, eni 4 bo‘lsa bo‘yi: 24 ÷ 4 = 6, perimetri: 2 × (4 + 6) = 20. Xato: perimetrda faqat ikki tomonni qo‘shish; to‘rtburchakda qarama-qarshi tomonlar juft-juft teng.",
+      "guidedRu": "Если площадь прямоугольника равна 24, а ширина — 4, то длина равна 24 ÷ 4 = 6, а периметр — 2 × (4 + 6) = 20. Ошибка: сложить при поиске периметра только две стороны; у прямоугольника противоположные стороны попарно равны.",
       "recall": "To‘rtburchak: P = 2(a + b), S = ab. Kvadrat: P = 4a, S = a².",
+      "recallRu": "Прямоугольник: P = 2(a + b), S = ab. Квадрат: P = 4a, S = a².",
       "finish": "To‘rtburchak va kvadratni o‘rgandingiz. Keyingi dars aylana.",
+      "finishRu": "Вы изучили прямоугольник и квадрат. На следующем уроке разберём окружность и круг.",
       "checks": [
         {
           "text": "Tomonlari 5 va 3 bo‘lgan to‘rtburchak yuzasi nechchi?",
-          "options": ["15", "16", "8"],
+          "textRu": "Чему равна площадь прямоугольника со сторонами 5 и 3?",
+          "options": [
+            "15",
+            "16",
+            "8"
+          ],
+          "optionsRu": [
+            "15",
+            "16",
+            "8"
+          ],
           "correctIndex": 0,
           "explanation": "S = 5 × 3 = 15.",
+          "explanationRu": "Площадь прямоугольника: S = 5 × 3 = 15.",
           "checkpoint": "application",
           "verify": "n(answer) === 5 * 3"
         },
         {
           "text": "Tomonlari 5 va 3 bo‘lgan to‘rtburchak perimetri nechchi?",
-          "options": ["16", "15", "8"],
+          "textRu": "Чему равен периметр прямоугольника со сторонами 5 и 3?",
+          "options": [
+            "16",
+            "15",
+            "8"
+          ],
+          "optionsRu": [
+            "16",
+            "15",
+            "8"
+          ],
           "correctIndex": 0,
           "explanation": "P = 2 × (5 + 3) = 16.",
+          "explanationRu": "Периметр прямоугольника: P = 2 × (5 + 3) = 16.",
           "checkpoint": "application",
           "verify": "n(answer) === 2 * (5 + 3)"
         },
         {
           "text": "Tomoni 6 bo‘lgan kvadrat yuzasi nechchi?",
-          "options": ["36", "24", "12"],
+          "textRu": "Чему равна площадь квадрата со стороной 6?",
+          "options": [
+            "36",
+            "24",
+            "12"
+          ],
+          "optionsRu": [
+            "36",
+            "24",
+            "12"
+          ],
           "correctIndex": 0,
           "explanation": "S = a² = 6² = 36.",
+          "explanationRu": "Площадь квадрата: S = a² = 6² = 36.",
           "checkpoint": "application",
           "verify": "n(answer) === 6 ** 2"
         },
         {
           "text": "Kvadrat perimetri qaysi formula bilan topiladi?",
-          "options": ["4a", "a²", "2a"],
+          "textRu": "По какой формуле находится периметр квадрата?",
+          "options": [
+            "4a",
+            "a²",
+            "2a"
+          ],
+          "optionsRu": [
+            "4a",
+            "a²",
+            "2a"
+          ],
           "correctIndex": 0,
           "explanation": "Kvadratning to‘rt tomoni teng: P = 4a.",
+          "explanationRu": "У квадрата все четыре стороны равны: P = 4a.",
           "checkpoint": "retrieval"
         },
         {
           "text": "To‘rtburchak yuzasi qaysi formula bilan topiladi?",
-          "options": ["a · b", "2(a + b)", "a + b"],
+          "textRu": "По какой формуле находится площадь прямоугольника?",
+          "options": [
+            "a · b",
+            "2(a + b)",
+            "a + b"
+          ],
+          "optionsRu": [
+            "a · b",
+            "2(a + b)",
+            "a + b"
+          ],
           "correctIndex": 0,
           "explanation": "Yuza eni va bo‘yi ko‘paytmasi: S = ab.",
+          "explanationRu": "Площадь равна произведению ширины и длины: S = ab.",
           "checkpoint": "retrieval"
         }
       ]
@@ -286,52 +609,116 @@
       "id": "lesson_math_circle_01",
       "node": "node_math_circle",
       "skill": "skill_math_geometry",
+      "translationSource": "ai",
       "title": "Aylana: uzunlik va yuza",
+      "titleRu": "Окружность и круг: длина и площадь",
       "summary": "C = 2πr va S = πr² formulalari.",
+      "summaryRu": "Формулы C = 2πr и S = πr².",
       "minutes": 9,
       "hook": "G‘ildirak bir marta to‘liq aylanganda qancha yo‘l bosadi? Bu aylana uzunligi. Uning egallagan yuzasi esa aylana yuzasi. Ikkalasi ham radius orqali hisoblanadi.",
+      "hookRu": "Какое расстояние проходит колесо за один полный оборот? Это длина окружности. А область, которую оно занимает внутри, — площадь круга. Обе величины вычисляются через радиус.",
       "rule": "Aylana uzunligi: C = 2πr = πd. Doira yuzasi: S = πr². Bu yerda r — radius, d = 2r — diametr.",
+      "ruleRu": "Длина окружности: C = 2πr = πd. Площадь круга: S = πr². Здесь r — радиус, а d = 2r — диаметр.",
       "example": "r = 5: C = 2π × 5 = 10π, S = π × 5² = 25π. d = 10 bo‘lsa C = πd = 10π.",
+      "exampleRu": "При r = 5: C = 2π × 5 = 10π, S = π × 5² = 25π. Если d = 10, то C = πd = 10π.",
       "guided": "r = 3: C = 2π · 3 = 6π, S = π · 3² = 9π. Xato: uzunlikda r ni kvadratga ko‘tarish yoki yuzada 2 ni qo‘shish. Nega? C - aylanani bir marta aylanishdagi chiziq uzunligi (radiusga bir marta bog‘liq), S - ichidagi yuza (radiusga ikki marta, ya’ni r · r ko‘rinishida bog‘liq). Shuning uchun C da r, S da r² ishlatiladi.",
+      "guidedRu": "При r = 3: C = 2π · 3 = 6π, S = π · 3² = 9π. Ошибка: возвести r в квадрат в формуле длины или умножить на 2 в формуле площади. Почему? C — это длина линии при одном обходе окружности (зависит от радиуса в первой степени), а S — площадь внутри (зависит от радиуса во второй степени, как r · r). Поэтому в C стоит r, а в S — r².",
       "recall": "Aylana uzunligi C = 2πr = πd, doira yuzasi S = πr².",
+      "recallRu": "Длина окружности C = 2πr = πd, площадь круга S = πr².",
       "finish": "Aylanani o‘rgandingiz. Bu modul yakunlandi; keyingi modulda trigonometriya asoslariga o‘tamiz.",
+      "finishRu": "Вы изучили окружность и круг. Этот модуль завершён; в следующем модуле переходим к основам тригонометрии.",
       "checks": [
         {
           "text": "Radiusi 5 bo‘lgan aylana uzunligi nechchi?",
-          "options": ["10π", "5π", "25π"],
+          "textRu": "Чему равна длина окружности с радиусом 5?",
+          "options": [
+            "10π",
+            "5π",
+            "25π"
+          ],
+          "optionsRu": [
+            "10π",
+            "5π",
+            "25π"
+          ],
           "correctIndex": 0,
           "explanation": "C = 2πr = 2π × 5 = 10π.",
+          "explanationRu": "По формуле длины окружности: C = 2πr = 2π × 5 = 10π.",
           "checkpoint": "application",
           "verify": "n(answer.replace('π', '')) === 2 * 5"
         },
         {
           "text": "Radiusi 3 bo‘lgan doira yuzasi nechchi?",
-          "options": ["9π", "6π", "3π"],
+          "textRu": "Чему равна площадь круга с радиусом 3?",
+          "options": [
+            "9π",
+            "6π",
+            "3π"
+          ],
+          "optionsRu": [
+            "9π",
+            "6π",
+            "3π"
+          ],
           "correctIndex": 0,
           "explanation": "S = πr² = π × 3² = 9π.",
+          "explanationRu": "По формуле площади круга: S = πr² = π × 3² = 9π.",
           "checkpoint": "application",
           "verify": "n(answer.replace('π', '')) === 3 ** 2"
         },
         {
           "text": "Diametri 10 bo‘lgan aylana uzunligi nechchi?",
-          "options": ["10π", "5π", "20π"],
+          "textRu": "Чему равна длина окружности с диаметром 10?",
+          "options": [
+            "10π",
+            "5π",
+            "20π"
+          ],
+          "optionsRu": [
+            "10π",
+            "5π",
+            "20π"
+          ],
           "correctIndex": 0,
           "explanation": "C = πd = 10π.",
+          "explanationRu": "Через диаметр длина окружности равна: C = πd = 10π.",
           "checkpoint": "application",
           "verify": "n(answer.replace('π', '')) === 10"
         },
         {
           "text": "Aylana uzunligi qaysi formula bilan topiladi?",
-          "options": ["2πr", "πr²", "πr"],
+          "textRu": "По какой формуле вычисляется длина окружности?",
+          "options": [
+            "2πr",
+            "πr²",
+            "πr"
+          ],
+          "optionsRu": [
+            "2πr",
+            "πr²",
+            "πr"
+          ],
           "correctIndex": 0,
           "explanation": "C = 2πr, yoki diametr orqali C = πd.",
+          "explanationRu": "C = 2πr, или через диаметр C = πd.",
           "checkpoint": "retrieval"
         },
         {
           "text": "Doira yuzasi qaysi formula bilan topiladi?",
-          "options": ["πr²", "2πr", "2r"],
+          "textRu": "По какой формуле вычисляется площадь круга?",
+          "options": [
+            "πr²",
+            "2πr",
+            "2r"
+          ],
+          "optionsRu": [
+            "πr²",
+            "2πr",
+            "2r"
+          ],
           "correctIndex": 0,
           "explanation": "S = πr²: radius kvadrati π ga ko‘paytiriladi.",
+          "explanationRu": "S = πr²: квадрат радиуса умножается на π.",
           "checkpoint": "retrieval"
         }
       ]

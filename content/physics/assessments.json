@@ -5,9 +5,17 @@
         "tier": "beginner",
         "difficulty": "easy",
         "prompt": "Bosim birligi 1 paskal (1 Pa = 1 N/m²) ning asosiy SI birliklari orqali to‘g‘ri o‘lchamlik ifodasini toping.",
+        "promptRu": "Найдите правильное выражение размерности единицы давления 1 паскаль (1 Pa = 1 N/m²) через основные единицы СИ.",
         "answer": "kg · m⁻¹ · s⁻²",
+        "answerRu": "kg · m⁻¹ · s⁻²",
         "why": "1 Pa = 1 N / m² = (kg·m·s⁻²) / m² = kg·m⁻¹·s⁻².",
+        "whyRu": "Из определения паскаля: 1 Pa = 1 N / m² = (kg·m·s⁻²) / m² = kg·m⁻¹·s⁻².",
         "wrong": [
+          "kg · m · s⁻²",
+          "kg · m² · s⁻²",
+          "kg · m⁻² · s⁻¹"
+        ],
+        "wrongRu": [
           "kg · m · s⁻²",
           "kg · m² · s⁻²",
           "kg · m⁻² · s⁻¹"
@@ -16,15 +24,28 @@
           "kg·m·s⁻² — bosim emas, kuch birligi nyutonning o‘lchamligi.",
           "kg·m²·s⁻² — ish va energiya birligi joulning o‘lchamligi.",
           "Sekund va metr darajalari kuch ta’rifiga mos emas."
+        ],
+        "wrongWhyRu": [
+          "kg·m·s⁻² — размерность не давления, а единицы силы ньютона.",
+          "kg·m²·s⁻² — размерность единицы работы и энергии джоуля.",
+          "Степени секунды и метра не соответствуют определению силы."
         ]
       },
       {
         "tier": "intermediate",
         "difficulty": "medium",
         "prompt": "Silindrik menzurka shkalasida yonma-yon yozilgan 20 mL va 40 mL belgilari orasida 10 ta teng bo‘linma (oraliq) bor. Menzurkaning bo‘linma qiymati c va asbob absolyut noaniqligi ΔV = c/2 ni toping.",
+        "promptRu": "Между соседними подписанными штрихами 20 mL и 40 mL на шкале цилиндрической мензурки имеется 10 равных делений (промежутков). Найдите цену деления c мензурки и абсолютную инструментальную погрешность ΔV = c/2.",
         "answer": "c = 2 mL ; ΔV = 1 mL",
+        "answerRu": "c = 2 mL ; ΔV = 1 mL",
         "why": "Bo‘linma qiymati c = (40 − 20) / 10 = 2 mL; standart asbob noaniqligi uning yarmi ΔV = 2 / 2 = 1 mL.",
+        "whyRu": "Цена деления c = (40 − 20) / 10 = 2 mL; стандартная приборная погрешность равна её половине ΔV = 2 / 2 = 1 mL.",
         "wrong": [
+          "c = 4 mL ; ΔV = 2 mL",
+          "c = 2 mL ; ΔV = 2 mL",
+          "c = 6 mL ; ΔV = 3 mL"
+        ],
+        "wrongRu": [
           "c = 4 mL ; ΔV = 2 mL",
           "c = 2 mL ; ΔV = 2 mL",
           "c = 6 mL ; ΔV = 3 mL"
@@ -33,32 +54,58 @@
           "20 mL farq 10 o‘rniga 5 ga bo‘linganda 4 mL chiqadi.",
           "ΔV = c/2 shartiga ko‘ra absolyut noaniqlik 2 mL emas, 1 mL bo‘ladi.",
           "(40 + 20) / 10 qo‘shish amali bo‘linma qiymati qoidasiga zid."
+        ],
+        "wrongWhyRu": [
+          "4 mL получается при делении разности 20 mL на 5 вместо 10.",
+          "По условию ΔV = c/2 абсолютная погрешность равна 1 mL, а не 2 mL.",
+          "Сложение (40 + 20) / 10 противоречит правилу определения цены деления."
         ]
       },
       {
         "tier": "advanced",
         "difficulty": "medium",
         "prompt": "Sayyoh tekis maydonda avval shimolga 900 m, so‘ngra keskin burilib sharqqa 1200 m yurdi. Uning bosib o‘tgan yo‘li ko‘chish vektori modulidan necha marta katta?",
+        "promptRu": "Турист прошёл по ровной местности сначала 900 m на север, а затем резко повернул и прошёл 1200 m на восток. Во сколько раз пройденный им путь больше модуля вектора перемещения?",
         "answer": "1,4 marta",
+        "answerRu": "1,4 раза",
         "why": "Yo‘l s = 900 + 1200 = 2100 m. Shimol va sharq o‘zaro tik bo‘lgani uchun ko‘chish moduli |Δr⃗| = √(900² + 1200²) = 1500 m. Nisbat: 2100 / 1500 = 1,4 marta.",
+        "whyRu": "Путь s = 900 + 1200 = 2100 m. Так как направления на север и восток взаимно перпендикулярны, модуль перемещения |Δr⃗| = √(900² + 1200²) = 1500 m. Отношение: 2100 / 1500 = 1,4 раза.",
         "wrong": [
           "1,0 marta",
           "1,75 marta",
           "1,96 marta"
         ],
+        "wrongRu": [
+          "1,0 раза",
+          "1,75 раза",
+          "1,96 раза"
+        ],
         "wrongWhy": [
           "Traektoriya burilgani sababli yo‘l va ko‘chish teng bo‘lmaydi.",
           "2100 / 1200 = 1,75 ko‘chish o‘rniga faqat sharqiy katetga bo‘lishdan chiqadi.",
           "1,4² = 1,96 nisbatni kvadratga oshirishdan hosil bo‘ladi."
+        ],
+        "wrongWhyRu": [
+          "Из-за поворота траектории путь и перемещение не равны.",
+          "2100 / 1200 = 1,75 получается при делении на восточный катет вместо модуля перемещения.",
+          "1,4² = 1,96 возникает при возведении отношения в квадрат."
         ]
       },
       {
         "tier": "national_certificate",
         "difficulty": "hard",
         "prompt": "OX o‘qi bo‘ylab harakatlanayotgan moddiy nuqtaning tezlik proyeksiyasi dastlabki 4 s davomida v_x = +6 m/s, keyingi 6 s davomida esa v_x = −2 m/s o‘zgarmas bo‘ldi. Jami 10 s ichidagi ko‘chish proyeksiyasi Δx va bosib o‘tilgan yo‘l s ni toping.",
+        "promptRu": "Проекция скорости материальной точки, движущейся вдоль оси OX, в течение первых 4 s была постоянной и равной v_x = +6 m/s, а в течение следующих 6 s — v_x = −2 m/s. Найдите проекцию перемещения Δx и пройденный путь s за все 10 s.",
         "answer": "Δx = 12 m ; s = 36 m",
+        "answerRu": "Δx = 12 m ; s = 36 m",
         "why": "Δx = 6·4 + (−2)·6 = 24 − 12 = 12 m; yo‘l esa modullar yig‘indisi: s = |24| + |−12| = 36 m.",
+        "whyRu": "Δx = 6·4 + (−2)·6 = 24 − 12 = 12 m; путь равен сумме модулей: s = |24| + |−12| = 36 m.",
         "wrong": [
+          "Δx = 36 m ; s = 36 m",
+          "Δx = 12 m ; s = 12 m",
+          "Δx = 4 m ; s = 28 m"
+        ],
+        "wrongRu": [
           "Δx = 36 m ; s = 36 m",
           "Δx = 12 m ; s = 12 m",
           "Δx = 4 m ; s = 28 m"
@@ -67,15 +114,28 @@
           "Ikkinchi bosqichda v_x < 0 (orqaga qaytish) bo‘lgani uchun ko‘chish kamayadi.",
           "Orqaga yurilganda bosib o‘tilgan yo‘l kamaymaydi, qo‘shiladi.",
           "Vaqt oraliqlari (4 s va 6 s) almashtirib yuborilgan."
+        ],
+        "wrongWhyRu": [
+          "На втором участке v_x < 0 (движение назад), поэтому проекция перемещения уменьшается.",
+          "При движении обратно пройденный путь не уменьшается, а складывается.",
+          "Промежутки времени (4 s и 6 s) перепутаны местами."
         ]
       },
       {
         "tier": "aplus_challenge",
         "difficulty": "hard",
         "prompt": "Bir nuqtaga ta’sir etayotgan F₁ = 7 N va F₂ = 8 N kuch vektorlari orasidagi burchak θ = 60° ga teng. Ularning teng ta’sir etuvchi (natijaviy) kuchi modulini toping.",
+        "promptRu": "Угол между векторами сил F₁ = 7 N и F₂ = 8 N, приложенными к одной точке, равен θ = 60°. Найдите модуль их равнодействующей (результирующей) силы.",
         "answer": "13 N",
+        "answerRu": "13 N",
         "why": "Kosinuslar teoremasidan: R = √(7² + 8² + 2·7·8·cos60°) = √(49 + 64 + 56) = √169 = 13 N.",
+        "whyRu": "По теореме косинусов: R = √(7² + 8² + 2·7·8·cos60°) = √(49 + 64 + 56) = √169 = 13 N.",
         "wrong": [
+          "15 N",
+          "7,55 N",
+          "10,63 N"
+        ],
+        "wrongRu": [
           "15 N",
           "7,55 N",
           "10,63 N"
@@ -84,6 +144,11 @@
           "15 N = 7 + 8 faqat burchak θ = 0° (bir yo‘nalishda) bo‘lganda chiqadi.",
           "√(49 + 64 − 56) = √57 ≈ 7,55 N vektorlar ayirmasi formulasiga tegishli (yoki θ = 120°).",
           "√(49 + 64) ≈ 10,63 N θ = 90° to‘g‘ri burchakka mos keladi."
+        ],
+        "wrongWhyRu": [
+          "15 N = 7 + 8 получается только при угле θ = 0° (в одном направлении).",
+          "√(49 + 64 − 56) = √57 ≈ 7,55 N относится к формуле разности векторов (или углу θ = 120°).",
+          "√(49 + 64) ≈ 10,63 N соответствует прямому углу θ = 90°."
         ]
       }
     ],
@@ -92,9 +157,17 @@
         "tier": "beginner",
         "difficulty": "easy",
         "prompt": "Tinch holatdan o‘zgarmas a = 2,5 m/s² tezlanish bilan to‘g‘ri chiziqli qo‘zg‘algan avtomobil dastlabki 6 soniyada necha metr masofani bosib o‘tadi?",
+        "promptRu": "Автомобиль тронулся с места прямолинейно с постоянным ускорением a = 2,5 m/s². Какое расстояние (в метрах) он пройдёт за первые 6 секунд?",
         "answer": "45 m",
+        "answerRu": "45 m",
         "why": "v₀ = 0 bo‘lgani uchun s = ½·a·t² = 0,5 · 2,5 · 6² = 1,25 · 36 = 45 m.",
+        "whyRu": "Поскольку v₀ = 0, s = ½·a·t² = 0,5 · 2,5 · 6² = 1,25 · 36 = 45 m.",
         "wrong": [
+          "90 m",
+          "15 m",
+          "30 m"
+        ],
+        "wrongRu": [
           "90 m",
           "15 m",
           "30 m"
@@ -103,15 +176,28 @@
           "90 m = a·t² — ½ koeffitsiyenti tushirib qoldirilganda chiqadi.",
           "15 m/s = a·t — bu 6-soniya oxiridagi oniy tezlik, masofa emas.",
           "Vaqtni kvadratga ko‘tarmay 2·15 olingan."
+        ],
+        "wrongWhyRu": [
+          "90 m = a·t² — получается, если опустить коэффициент ½.",
+          "15 m/s = a·t — это мгновенная скорость в конце 6-й секунды, а не путь.",
+          "Время не возведено в квадрат и взято 2·15."
         ]
       },
       {
         "tier": "intermediate",
         "difficulty": "medium",
         "prompt": "Gorizontal polda turgan m = 4 kg massali yukni a = 1,5 m/s² tezlanish bilan tortib ketish uchun unga gorizontal yo‘nalishda necha nyuton kuch bilan ta’sir etish kerak? Sirpanish ishqalanish koeffitsiyenti μ = 0,25 (g = 10 m/s²).",
+        "promptRu": "Какую горизонтальную силу (в ньютонах) нужно приложить к грузу массой m = 4 kg, стоящему на горизонтальном полу, чтобы сдвинуть и тянуть его с ускорением a = 1,5 m/s²? Коэффициент трения скольжения μ = 0,25 (g = 10 m/s²).",
         "answer": "16 N",
+        "answerRu": "16 N",
         "why": "Ishqalanish kuchi f = μmg = 0,25 · 4 · 10 = 10 N. Nyutonning II qonunidan F − f = ma ⇒ F = 4·1,5 + 10 = 16 N.",
+        "whyRu": "Сила трения f = μmg = 0,25 · 4 · 10 = 10 N. По второму закону Ньютона F − f = ma ⇒ F = 4·1,5 + 10 = 16 N.",
         "wrong": [
+          "6 N",
+          "10 N",
+          "4 N"
+        ],
+        "wrongRu": [
           "6 N",
           "10 N",
           "4 N"
@@ -120,15 +206,28 @@
           "6 N = ma — bu natijaviy kuch, unga ishqalanish kuchi 10 N ni qo‘shish kerak.",
           "10 N faqat yukni tekis (a = 0) sudrash uchun yetarli bo‘ladi.",
           "10 − 6 = 4 N ishqalanish kuchini qo‘shish o‘rniga ayirishdan chiqadi."
+        ],
+        "wrongWhyRu": [
+          "6 N = ma — это равнодействующая сила; к ней нужно прибавить силу трения 10 N.",
+          "10 N достаточно лишь для равномерного (a = 0) перемещения груза.",
+          "10 − 6 = 4 N получается при вычитании силы трения вместо сложения."
         ]
       },
       {
         "tier": "advanced",
         "difficulty": "medium",
         "prompt": "Havo qarshiligisiz boshlang‘ich tezliksiz erkin tushayotgan jism harakatining OXIRGI 1 soniyasida 35 m masofani bosib yerga tushdi (g = 10 m/s²). Jism qanday dastlabki H balandlikdan tushgan?",
+        "promptRu": "Свободно падающее без начальной скорости и сопротивления воздуха тело за ПОСЛЕДНЮЮ 1 секунду своего движения прошло 35 m и упало на землю (g = 10 m/s²). С какой начальной высоты H падало тело?",
         "answer": "80 m",
+        "answerRu": "80 m",
         "why": "t-chi soniyadagi yo‘l s_t = (g/2)·(2t − 1) = 5·(2t − 1) = 35 ⇒ 2t − 1 = 7 ⇒ t = 4 s. Umumiy balandlik H = ½·10·4² = 80 m.",
+        "whyRu": "Путь за t-ю секунду s_t = (g/2)·(2t − 1) = 5·(2t − 1) = 35 ⇒ 2t − 1 = 7 ⇒ t = 4 s. Полная высота H = ½·10·4² = 80 m.",
         "wrong": [
+          "45 m",
+          "125 m",
+          "70 m"
+        ],
+        "wrongRu": [
           "45 m",
           "125 m",
           "70 m"
@@ -137,15 +236,28 @@
           "45 m t = 3 s tushish vaqtiga mos keladi (oxirgi soniyada 25 m bo‘lardi).",
           "125 m t = 5 s tushish vaqtiga mos keladi (oxirgi soniyada 45 m bo‘lardi).",
           "35 m ni oddiy ikkiga ko‘paytirish tekis tezlanuvchan qonunga mos emas."
+        ],
+        "wrongWhyRu": [
+          "45 m соответствует времени падения t = 3 s (за последнюю секунду было бы 25 m).",
+          "125 m соответствует времени падения t = 5 s (за последнюю секунду было бы 45 m).",
+          "Простое удвоение 35 m не соответствует закону равноускоренного падения."
         ]
       },
       {
         "tier": "national_certificate",
         "difficulty": "hard",
         "prompt": "Silliq gorizontal sirtda v₁ = 4 m/s tezlik bilan harakatlanayotgan m₁ = 3 kg massali plastilin sharcha tinch turgan m₂ = 1 kg massali plastilin sharchaga markaziy urilib yopishib qoldi. To‘qnashuvda ajralgan ichki issiqlik miqdori Q ni toping.",
+        "promptRu": "Пластилиновый шарик массой m₁ = 3 kg, движущийся по гладкой горизонтальной поверхности со скоростью v₁ = 4 m/s, центрально столкнулся с покоящимся пластилиновым шариком массой m₂ = 1 kg и слипся с ним. Найдите количество выделившейся при столкновении внутренней теплоты Q.",
         "answer": "6 J",
+        "answerRu": "6 J",
         "why": "Impuls saqlanishidan umumiy tezlik u = (3·4) / (3 + 1) = 3 m/s. E_k0 = ½·3·4² = 24 J; E_k1 = ½·(3+1)·3² = 18 J. Ajralgan issiqlik Q = 24 − 18 = 6 J.",
+        "whyRu": "Из сохранения импульса общая скорость u = (3·4) / (3 + 1) = 3 m/s. E_k0 = ½·3·4² = 24 J; E_k1 = ½·(3+1)·3² = 18 J. Выделившаяся теплота Q = 24 − 18 = 6 J.",
         "wrong": [
+          "24 J",
+          "18 J",
+          "12 J"
+        ],
+        "wrongRu": [
           "24 J",
           "18 J",
           "12 J"
@@ -154,23 +266,41 @@
           "24 J to‘qnashuvdan oldingi kinetik energiya; u to‘liq yo‘qolmaydi, chunki juftlik harakatda davom etadi!",
           "18 J to‘qnashuvdan keyin saqlanib qolgan mexanik energiyadir.",
           "Massalarni teng deb olib yarmi yo‘qoladi deyish bu yerda o‘rinli emas (m₁ ≠ m₂)."
+        ],
+        "wrongWhyRu": [
+          "24 J — кинетическая энергия до удара; она не теряется полностью, так как слипшиеся шарики продолжают движение!",
+          "18 J — механическая энергия, сохранившаяся после столкновения.",
+          "Предположение о потере половины энергии здесь неверно, так как массы не равны (m₁ ≠ m₂)."
         ]
       },
       {
         "tier": "aplus_challenge",
         "difficulty": "hard",
         "prompt": "Ideal gidravlik pressning kichik porsheni yuzasi S₁ = 5 sm², katta porsheni yuzasi esa S₂ = 100 sm² ga teng. Kichik porshen F₁ = 150 N kuch bilan h₁ = 20 sm pastga tushirilganda katta porshen ko‘tara oladigan maksimal yuk F₂ va uning ko‘tarilish balandligi h₂ ni toping.",
+        "promptRu": "Площадь малого поршня идеального гидравлического пресса равна S₁ = 5 см², а площадь большого поршня S₂ = 100 см². Найдите максимальную силу F₂, которую может поднять большой поршень, и высоту его подъёма h₂, если малый поршень опустили вниз на h₁ = 20 см силой F₁ = 150 N.",
         "answer": "F₂ = 3000 N ; h₂ = 1 sm",
+        "answerRu": "F₂ = 3000 N ; h₂ = 1 см",
         "why": "Kuchdan yutuq S₂ / S₁ = 100 / 5 = 20 marta: F₂ = 150 · 20 = 3000 N. Suyuqlik hajmi saqlanishidan (mexanika oltin qoidasi!) masofadan 20 marta yutqaziladi: h₂ = 20 sm / 20 = 1 sm.",
+        "whyRu": "Выигрыш в силе S₂ / S₁ = 100 / 5 = 20 раз: F₂ = 150 · 20 = 3000 N. Из сохранения объёма жидкости («золотое правило» механики!) проигрыш в расстоянии в 20 раз: h₂ = 20 см / 20 = 1 см.",
         "wrong": [
           "F₂ = 3000 N ; h₂ = 20 sm",
           "F₂ = 750 N ; h₂ = 4 sm",
           "F₂ = 3000 N ; h₂ = 400 sm"
         ],
+        "wrongRu": [
+          "F₂ = 3000 N ; h₂ = 20 см",
+          "F₂ = 750 N ; h₂ = 4 см",
+          "F₂ = 3000 N ; h₂ = 400 см"
+        ],
         "wrongWhy": [
           "h₂ = 20 sm bo‘lsa ishdan 20 marta yutuq chiqib, energiya saqlanish qonuni buzilardi!",
           "Yuzalar nisbati 20 o‘rniga 5 deb olingan.",
           "Katta porshen masofadan ko‘paymaydi, S₁/S₂ nisbatda kamroq ko‘tariladi."
+        ],
+        "wrongWhyRu": [
+          "При h₂ = 20 см получился бы выигрыш в работе в 20 раз, что нарушает закон сохранения энергии!",
+          "Отношение площадей принято равным 5 вместо 20.",
+          "Большой поршень не выигрывает в расстоянии, а поднимается меньше в отношении S₁/S₂."
         ]
       }
     ],
@@ -179,26 +309,47 @@
         "tier": "beginner",
         "difficulty": "easy",
         "prompt": "Germetik yopiq o‘zgarmas hajmli ballondagi (V = const) ideal gazning harorati 27 °C dan 127 °C gacha qizdirildi. Gazning bosimi necha marta ortadi?",
+        "promptRu": "Идеальный газ в герметично закрытом баллоне постоянного объёма (V = const) нагрели от 27 °C до 127 °C. Во сколько раз увеличится давление газа?",
         "answer": "4/3 marta",
+        "answerRu": "4/3 раза",
         "why": "Kelvinga o‘tkazamiz: T₁ = 27 + 273 = 300 K, T₂ = 127 + 273 = 400 K. Sharl qonunidan p₂ / p₁ = T₂ / T₁ = 400 / 300 = 4/3 marta.",
+        "whyRu": "Переводим в кельвины: T₁ = 27 + 273 = 300 K, T₂ = 127 + 273 = 400 K. По закону Шарля p₂ / p₁ = T₂ / T₁ = 400 / 300 = 4/3 раза.",
         "wrong": [
           "4,7 marta",
           "2 marta",
           "3/4 marta"
         ],
+        "wrongRu": [
+          "4,7 раза",
+          "2 раза",
+          "3/4 раза"
+        ],
         "wrongWhy": [
           "127 / 27 ≈ 4,7 — Selsiy haroratlarini nisbatga qo‘yish gaz qonunlarida qo‘pol xatoga olib boradi!",
           "100 K ortish 300 K ga nisbatan 2 marta emas, 1/3 qismga o‘sishdir.",
           "Qizdirilganda izoxorik bosim kamaymaydi, ortadi."
+        ],
+        "wrongWhyRu": [
+          "127 / 27 ≈ 4,7 — подстановка температур в градусах Цельсия в газовые законы приводит к грубой ошибке!",
+          "Рост на 100 K от 300 K — это увеличение на 1/3, а не в 2 раза.",
+          "При нагревании изохорное давление растёт, а не уменьшается."
         ]
       },
       {
         "tier": "intermediate",
         "difficulty": "medium",
         "prompt": "Sig‘imi V = 8,31 litr bo‘lgan ballonda T = 300 K haroratda ν = 2 mol ideal gaz saqlanmoqda. Gazning bosimini kilopaskalda (kPa) toping (R = 8,31 J/(mol·K)).",
+        "promptRu": "В баллоне вместимостью V = 8,31 литра при температуре T = 300 K находится ν = 2 mol идеального газа. Найдите давление газа в килопаскалях (kPa) (R = 8,31 J/(mol·K)).",
         "answer": "600 kPa",
+        "answerRu": "600 kPa",
         "why": "V = 8,31 L = 8,31·10⁻³ m³. Mendeleyev–Klapeyron tenglamasidan p = νRT / V = (2 · 8,31 · 300) / (8,31·10⁻³) = 600·10³ Pa = 600 kPa.",
+        "whyRu": "V = 8,31 L = 8,31·10⁻³ m³. Из уравнения Менделеева–Клапейрона p = νRT / V = (2 · 8,31 · 300) / (8,31·10⁻³) = 600·10³ Pa = 600 kPa.",
         "wrong": [
+          "0,6 kPa",
+          "60 kPa",
+          "300 kPa"
+        ],
+        "wrongRu": [
           "0,6 kPa",
           "60 kPa",
           "300 kPa"
@@ -207,15 +358,28 @@
           "Litrni kub metrga (10⁻³ m³) o‘tkazmaslik ming barobar kichik bosim beradi.",
           "O‘nlik daraja o‘tkazishda 10⁻² olingan.",
           "Modda miqdori ν = 2 mol ko‘paytirilmay qolgan."
+        ],
+        "wrongWhyRu": [
+          "Отсутствие перевода литров в кубические метры (10⁻³ m³) занижает давление в тысячу раз.",
+          "При переводе порядка допущена ошибка (взято 10⁻² вместо 10⁻³).",
+          "Не учтён множитель количества вещества ν = 2 mol."
         ]
       },
       {
         "tier": "advanced",
         "difficulty": "medium",
         "prompt": "Issiqlikdan izolyatsiyalangan idishda harorati 80 °C bo‘lgan 2 kg issiq suv bilan harorati 20 °C bo‘lgan 4 kg sovuq suv aralashtirildi. Aralashmaning muvozanat haroratini toping.",
+        "promptRu": "В теплоизолированном сосуде смешали 2 kg горячей воды при температуре 80 °C с 4 kg холодной воды при температуре 20 °C. Найдите установившуюся равновесную температуру смеси.",
         "answer": "40 °C",
+        "answerRu": "40 °C",
         "why": "Bir xil modda uchun c qisqaradi: θ = (m₁t₁ + m₂t₂) / (m₁ + m₂) = (2·80 + 4·20) / (2 + 4) = 240 / 6 = 40 °C.",
+        "whyRu": "Для одного и того же вещества удельная теплоёмкость c сокращается: θ = (m₁t₁ + m₂t₂) / (m₁ + m₂) = (2·80 + 4·20) / (2 + 4) = 240 / 6 = 40 °C.",
         "wrong": [
+          "50 °C",
+          "60 °C",
+          "30 °C"
+        ],
+        "wrongRu": [
           "50 °C",
           "60 °C",
           "30 °C"
@@ -224,15 +388,28 @@
           "50 °C = (80 + 20)/2 — massalar teng bo‘lgandagina o‘rtacha arifmetik chiqadi, bu yerda sovuq suv 2 marta ko‘p!",
           "60 °C issiq suv massasi 4 kg, sovuq suv 2 kg bo‘lganda chiqardi.",
           "Sovuq suv massasiga haddan ortiq vazn berilgan."
+        ],
+        "wrongWhyRu": [
+          "50 °C = (80 + 20)/2 — среднее арифметическое верно лишь при равных массах, а здесь холодной воды в 2 раза больше!",
+          "60 °C получилось бы при 4 kg горячей и 2 kg холодной воды.",
+          "Массе холодной воды придан завышенный вес."
         ]
       },
       {
         "tier": "national_certificate",
         "difficulty": "hard",
         "prompt": "Miqdori ν = 3 mol bo‘lgan bir atomli ideal gaz o‘zgarmas hajmda (V = const) ΔT = 40 K ga qizdirildi. Ushbu jarayonda gazga tashqaridan berilgan issiqlik miqdorini toping (R = 8,31 J/(mol·K)).",
+        "promptRu": "Одноатомный идеальный газ количеством ν = 3 mol нагрели на ΔT = 40 K при постоянном объёме (V = const). Найдите количество теплоты, сообщённое газу извне в этом процессе (R = 8,31 J/(mol·K)).",
         "answer": "1495,8 J",
+        "answerRu": "1495,8 J",
         "why": "Izoxorik jarayonda gaz ish bajarmaydi (A = 0), demak Q = ΔU = (3/2)νRΔT = 1,5 · 3 · 8,31 · 40 = 180 · 8,31 = 1495,8 J.",
+        "whyRu": "В изохорном процессе газ работы не совершает (A = 0), поэтому Q = ΔU = (3/2)νRΔT = 1,5 · 3 · 8,31 · 40 = 180 · 8,31 = 1495,8 J.",
         "wrong": [
+          "2493,0 J",
+          "997,2 J",
+          "498,6 J"
+        ],
+        "wrongRu": [
           "2493,0 J",
           "997,2 J",
           "498,6 J"
@@ -241,15 +418,28 @@
           "2493,0 J = (5/2)νRΔT — bu izobarik jarayondagi issiqlik miqdori (izoxorikda ish nolga teng!).",
           "997,2 J = νRΔT — 3/2 erkinlik darajasi koeffitsiyenti qoldirib ketilgan.",
           "498,6 J faqat 1 mol gaz uchun hisoblangan qiymat."
+        ],
+        "wrongWhyRu": [
+          "2493,0 J = (5/2)νRΔT — это теплота в изобарном процессе (в изохорном работа равна нулю!).",
+          "997,2 J = νRΔT — пропущен коэффициент степеней свободы 3/2.",
+          "498,6 J — значение, рассчитанное только для 1 mol газа."
         ]
       },
       {
         "tier": "aplus_challenge",
         "difficulty": "hard",
         "prompt": "Ideal Karno issiqlik mashinasi har bir siklda isitkichdan Q₁ = 100 kJ issiqlik oladi. Agar isitkichning absolyut harorati sovitkichning absolyut haroratidan 2,5 marta yuqori bo‘lsa (T₁ = 2,5·T₂), mashina bir siklda necha kilojoul foydali ish bajaradi?",
+        "promptRu": "Идеальная тепловая машина Карно в каждом цикле получает от нагревателя количество теплоты Q₁ = 100 kJ. Если абсолютная температура нагревателя в 2,5 раза выше абсолютной температуры холодильника (T₁ = 2,5·T₂), какую полезную работу (в килоджоулях) совершает машина за один цикл?",
         "answer": "60 kJ",
+        "answerRu": "60 kJ",
         "why": "Karno FIKi η = 1 − T₂ / T₁ = 1 − 1 / 2,5 = 1 − 0,4 = 0,6 (60%). Bajarilgan ish A = η · Q₁ = 0,6 · 100 kJ = 60 kJ.",
+        "whyRu": "КПД цикла Карно η = 1 − T₂ / T₁ = 1 − 1 / 2,5 = 1 − 0,4 = 0,6 (60%). Совершённая работа A = η · Q₁ = 0,6 · 100 kJ = 60 kJ.",
         "wrong": [
+          "40 kJ",
+          "75 kJ",
+          "25 kJ"
+        ],
+        "wrongRu": [
           "40 kJ",
           "75 kJ",
           "25 kJ"
@@ -258,6 +448,11 @@
           "40 kJ — sovitkichga berib yuborilgan Q₂ = Q₁ − A issiqlik miqdori.",
           "75 kJ T₁ = 4T₂ nisbatdagina chiqardi.",
           "100 / 4 taqsimoti Karno formulasiga mos emas."
+        ],
+        "wrongWhyRu": [
+          "40 kJ — количество теплоты Q₂ = Q₁ − A, отданное холодильнику.",
+          "75 kJ получилось бы только при отношении T₁ = 4T₂.",
+          "Деление 100 / 4 не соответствует формуле Карно."
         ]
       }
     ],
@@ -266,9 +461,17 @@
         "tier": "beginner",
         "difficulty": "easy",
         "prompt": "Qarshiligi R = 24 Ω bo‘lgan rezistorga U = 12 V o‘zgarmas kuchlanish ulanganda 1 daqiqa vaqt davomida rezistor ko‘ndalang kesimidan qancha elektr zaryadi oqib o‘tadi?",
+        "promptRu": "Какой электрический заряд пройдёт через поперечное сечение резистора сопротивлением R = 24 Ω за 1 минуту при подключении к нему постоянного напряжения U = 12 V?",
         "answer": "30 C",
+        "answerRu": "30 C",
         "why": "Tok kuchi I = U / R = 12 / 24 = 0,5 A. Vaqt t = 60 s. Zaryad q = I · t = 0,5 A · 60 s = 30 C.",
+        "whyRu": "Сила тока I = U / R = 12 / 24 = 0,5 A. Время t = 60 s. Заряд q = I · t = 0,5 A · 60 s = 30 C.",
         "wrong": [
+          "0,5 C",
+          "120 C",
+          "2 C"
+        ],
+        "wrongRu": [
           "0,5 C",
           "120 C",
           "2 C"
@@ -277,15 +480,28 @@
           "0,5 C daqiqani sekundga (60 s) o‘tkazmay t = 1 olinganda chiqadi.",
           "I = R/U = 2 A deb teskari bo‘linganda 2 · 60 = 120 C chiqadi.",
           "Vaqtga ko‘paytirmasdan R / U olingan."
+        ],
+        "wrongWhyRu": [
+          "0,5 C получается, если не перевести минуту в секунды (60 s) и подставить t = 1.",
+          "При ошибочном обратном делении I = R/U = 2 A получается 2 · 60 = 120 C.",
+          "Вычислено лишь R / U без умножения на время."
         ]
       },
       {
         "tier": "intermediate",
         "difficulty": "medium",
         "prompt": "Sig‘imlari C₁ = 4 μF va C₂ = 12 μF bo‘lgan ikkita zaryadlanmagan kondensator o‘zaro KETMA-KET ulanib, U = 80 V o‘zgarmas kuchlanish manbaiga ulandi. C₁ kondensator qoplamasidagi zaryadni toping.",
+        "promptRu": "Два незаряженных конденсатора ёмкостями C₁ = 4 μF и C₂ = 12 μF соединили ПОСЛЕДОВАТЕЛЬНО и подключили к источнику постоянного напряжения U = 80 V. Найдите заряд на обкладке конденсатора C₁.",
         "answer": "0,24 mC",
+        "answerRu": "0,24 mC",
         "why": "Ketma-ket ulashda C_um = (4·12)/(4 + 12) = 3 μF va barcha kondensatorlarda zaryad bir xil: q₁ = q₂ = C_um · U = 3·10⁻⁶ · 80 = 240 μC = 0,24 mC.",
+        "whyRu": "При последовательном соединении C_общ = (4·12)/(4 + 12) = 3 μF, и заряды всех конденсаторов равны: q₁ = q₂ = C_общ · U = 3·10⁻⁶ · 80 = 240 μC = 0,24 mC.",
         "wrong": [
+          "0,32 mC",
+          "1,28 mC",
+          "0,96 mC"
+        ],
+        "wrongRu": [
           "0,32 mC",
           "1,28 mC",
           "0,96 mC"
@@ -294,15 +510,28 @@
           "0,32 mC = C₁·U — butun 80 V kuchlanish yolg‘iz C₁ ga tushmaydi (C₁ ga 60 V, C₂ ga 20 V taqsimlanadi!).",
           "1,28 mC = (C₁ + C₂)·U parallel ulash formulasidan chiqadi.",
           "0,96 mC = C₂·U yakka ikkinchi kondensator zaryadiga to‘g‘ri keladi."
+        ],
+        "wrongWhyRu": [
+          "0,32 mC = C₁·U — всё напряжение 80 V не приходится на один C₁ (на C₁ падает 60 V, на C₂ — 20 V!).",
+          "1,28 mC = (C₁ + C₂)·U получается по формуле параллельного соединения.",
+          "0,96 mC = C₂·U соответствует заряду одиночного второго конденсатора."
         ]
       },
       {
         "tier": "advanced",
         "difficulty": "medium",
         "prompt": "EYuKi ℰ = 18 V va ichki qarshiligi r = 1 Ω bo‘lgan tok manbaiga o‘zaro parallel ulangan ikkita bir xil R₁ = R₂ = 10 Ω rezistor ulandi. Manbadan chiqayotgan umumiy tok kuchini toping.",
+        "promptRu": "К источнику тока с ЭДС ℰ = 18 V и внутренним сопротивлением r = 1 Ω подключили два одинаковых резистора R₁ = R₂ = 10 Ω, соединённых параллельно. Найдите общую силу тока, выходящего из источника.",
         "answer": "3,0 A",
+        "answerRu": "3,0 A",
         "why": "Parallel guruh qarshiligi R_tash = 10 / 2 = 5 Ω. To‘la zanjir uchun Om qonunidan I = ℰ / (R_tash + r) = 18 / (5 + 1) = 3,0 A.",
+        "whyRu": "Сопротивление параллельного участка R_внеш = 10 / 2 = 5 Ω. По закону Ома для полной цепи I = ℰ / (R_внеш + r) = 18 / (5 + 1) = 3,0 A.",
         "wrong": [
+          "3,6 A",
+          "0,86 A",
+          "1,64 A"
+        ],
+        "wrongRu": [
           "3,6 A",
           "0,86 A",
           "1,64 A"
@@ -311,15 +540,28 @@
           "3,6 A = 18 / 5 — manbaning ichki qarshiligi r = 1 Ω inobatga olinmay qolgan.",
           "0,86 A = 18 / (20 + 1) — rezistorlar parallel emas, ketma-ket deb olingan.",
           "18 / (10 + 1) = 1,64 A — bitta tarmoq olingan."
+        ],
+        "wrongWhyRu": [
+          "3,6 A = 18 / 5 — не учтено внутреннее сопротивление источника r = 1 Ω.",
+          "0,86 A = 18 / (20 + 1) — резисторы ошибочно посчитаны как последовательные вместо параллельных.",
+          "18 / (10 + 1) = 1,64 A — учтена лишь одна ветвь."
         ]
       },
       {
         "tier": "national_certificate",
         "difficulty": "hard",
         "prompt": "Induksiyasi B = 0,2 T bo‘lgan bir jinsli magnit maydonga induksiya chiziqlariga tik ravishda v = 4·10⁶ m/s tezlik bilan uchib kirgan α-zarraga (q = 3,2·10⁻¹⁹ C) ta’sir etuvchi Lorens kuchini toping.",
+        "promptRu": "Найдите силу Лоренца, действующую на α-частицу (q = 3,2·10⁻¹⁹ C), влетевшую со скоростью v = 4·10⁶ m/s перпендикулярно линиям индукции в однородное магнитное поле с индукцией B = 0,2 T.",
         "answer": "2,56 · 10⁻¹³ N",
+        "answerRu": "2,56 · 10⁻¹³ N",
         "why": "F_L = q · v · B · sin90° = 3,2·10⁻¹⁹ · 4·10⁶ · 0,2 · 1 = 2,56·10⁻¹³ N.",
+        "whyRu": "Сила Лоренца: F_L = q · v · B · sin90° = 3,2·10⁻¹⁹ · 4·10⁶ · 0,2 · 1 = 2,56·10⁻¹³ N.",
         "wrong": [
+          "1,28 · 10⁻¹³ N",
+          "2,56 · 10⁻¹² N",
+          "6,40 · 10⁻¹³ N"
+        ],
+        "wrongRu": [
           "1,28 · 10⁻¹³ N",
           "2,56 · 10⁻¹² N",
           "6,40 · 10⁻¹³ N"
@@ -328,15 +570,28 @@
           "1,28·10⁻¹³ N — α-zarra zaryadi 2e o‘rniga bitta elementar zaryad e = 1,6·10⁻¹⁹ C olinganda chiqadi!",
           "O‘nlik daraja hisobida 0,2 ni 2 deb olishdan 10⁻¹² tartibi chiqadi.",
           "B = 0,2 T o‘rniga 0,5 T ko‘paytirilganda 6,4·10⁻¹³ N chiqadi."
+        ],
+        "wrongWhyRu": [
+          "1,28·10⁻¹³ N получается, если вместо заряда α-частицы 2e взять один элементарный заряд e = 1,6·10⁻¹⁹ C!",
+          "Порядок 10⁻¹² возникает из-за ошибки при умножении на 0,2 вместо 2.",
+          "6,4·10⁻¹³ N получается при умножении на 0,5 T вместо B = 0,2 T."
         ]
       },
       {
         "tier": "aplus_challenge",
         "difficulty": "hard",
         "prompt": "O‘zgarmas tok manbaiga avval R₁ = 2 Ω rezistor, keyin esa R₂ = 8 Ω rezistor ulanganda har ikki holda tashqi rezistorda AYNAN BIR XIL foydali elektr quvvati ajraldi (P₁ = P₂). Manbaning ichki qarshiligi r necha Ω ga teng?",
+        "promptRu": "К источнику постоянного тока подключали сначала резистор R₁ = 2 Ω, а затем резистор R₂ = 8 Ω, и в обоих случаях на внешнем резисторе выделялась ТОЧНО ОДИНАКОВАЯ полезная электрическая мощность (P₁ = P₂). Чему равно внутреннее сопротивление источника r (в омах)?",
         "answer": "4 Ω",
+        "answerRu": "4 Ω",
         "why": "ℰ²R₁ / (R₁ + r)² = ℰ²R₂ / (R₂ + r)² ⇒ √2·(8 + r) = √8·(2 + r) ⇒ 8 + r = 2(2 + r) ⇒ r = √(R₁·R₂) = √(2·8) = 4 Ω!",
+        "whyRu": "Приравнивая мощности: ℰ²R₁ / (R₁ + r)² = ℰ²R₂ / (R₂ + r)² ⇒ √2·(8 + r) = √8·(2 + r) ⇒ 8 + r = 2(2 + r) ⇒ r = √(R₁·R₂) = √(2·8) = 4 Ω!",
         "wrong": [
+          "5 Ω",
+          "3 Ω",
+          "6 Ω"
+        ],
+        "wrongRu": [
           "5 Ω",
           "3 Ω",
           "6 Ω"
@@ -345,6 +600,11 @@
           "5 Ω = (2 + 8)/2 — bu yerda arifmetik o‘rtacha emas, geometrik o‘rtacha r = √(R₁R₂) ishlaydi!",
           "(8 − 2)/2 = 3 Ω tenglikni qanoatlantirmaydi.",
           "8 − 2 = 6 Ω ayirmada P₁ va P₂ teng chiqmaydi."
+        ],
+        "wrongWhyRu": [
+          "5 Ω = (2 + 8)/2 — здесь работает не среднее арифметическое, а среднее геометрическое r = √(R₁R₂)!",
+          "(8 − 2)/2 = 3 Ω не удовлетворяет условию равенства мощностей.",
+          "При разности 8 − 2 = 6 Ω мощности P₁ и P₂ не равны."
         ]
       }
     ],
@@ -353,26 +613,47 @@
         "tier": "beginner",
         "difficulty": "easy",
         "prompt": "Tebranish davri T = 0,02 s bo‘lgan elastik plastinaning tebranish chastotasini toping va u inson eshitadigan tovush sohasiga (16 Hz – 20 000 Hz) kiradimi?",
+        "promptRu": "Найдите частоту колебаний упругой пластины с периодом колебаний T = 0,02 s и определите, попадает ли она в диапазон звуков, слышимых человеком (16 Hz – 20 000 Hz).",
         "answer": "50 Hz — ha, eshitiladigan past chastotali tovush",
+        "answerRu": "50 Hz — да, слышимый низкочастотный звук",
         "why": "f = 1 / T = 1 / 0,02 s = 50 Hz; 16 Hz ≤ 50 Hz ≤ 20 000 Hz bo‘lgani uchun inson qulog‘iga eshitiladi.",
+        "whyRu": "f = 1 / T = 1 / 0,02 s = 50 Hz; поскольку 16 Hz ≤ 50 Hz ≤ 20 000 Hz, звук слышим человеческим ухом.",
         "wrong": [
           "5 Hz — yo‘q, infratovush",
           "500 Hz — ha, eshitiladigan tovush",
           "20 000 Hz — ultratovush chegarasi"
         ],
+        "wrongRu": [
+          "5 Hz — нет, инфразвук",
+          "500 Hz — да, слышимый звук",
+          "20 000 Hz — граница ультразвука"
+        ],
         "wrongWhy": [
           "5 Hz T = 0,2 s davrga mos keladi.",
           "500 Hz T = 0,002 s davrga mos keladi.",
           "0,02 s ni 1 / 20 000 s bilan adashtirib bo‘lmaydi."
+        ],
+        "wrongWhyRu": [
+          "5 Hz соответствует периоду T = 0,2 s.",
+          "500 Hz соответствует периоду T = 0,002 s.",
+          "Нельзя путать 0,02 s с 1 / 20 000 s."
         ]
       },
       {
         "tier": "intermediate",
         "difficulty": "medium",
         "prompt": "Bir joyda tebranayotgan ikkita matematik mayatnik iplarining uzunligi l₁ = 25 sm va l₂ = 100 sm ga teng. Ularning tebranish CHASTOTALARI nisbati f₁ / f₂ ni toping.",
+        "promptRu": "Длины нитей двух математических маятников, колеблющихся в одном месте, равны l₁ = 25 см и l₂ = 100 см. Найдите отношение их ЧАСТОТ колебаний f₁ / f₂.",
         "answer": "2",
+        "answerRu": "2",
         "why": "Davrlar nisbati T₁ / T₂ = √(l₁ / l₂) = √(25 / 100) = 1/2. Chastota davrga teskari bo‘lgani uchun f₁ / f₂ = T₂ / T₁ = 2!",
+        "whyRu": "Отношение периодов T₁ / T₂ = √(l₁ / l₂) = √(25 / 100) = 1/2. Поскольку частота обратна периоду, f₁ / f₂ = T₂ / T₁ = 2!",
         "wrong": [
+          "0,5",
+          "4",
+          "0,25"
+        ],
+        "wrongRu": [
           "0,5",
           "4",
           "0,25"
@@ -381,15 +662,28 @@
           "0,5 — bu davrlar nisbati T₁ / T₂, qisqa mayatnikning chastotasi esa kattaroq bo‘ladi!",
           "Uzunliklar nisbati ildiz ostida qatnashgani uchun 4 emas, 2 chiqadi.",
           "0,25 = l₁ / l₂ uzunliklar nisbatining o‘zidir."
+        ],
+        "wrongWhyRu": [
+          "0,5 — это отношение периодов T₁ / T₂, а частота более короткого маятника больше!",
+          "Так как отношение длин стоит под квадратным корнем, получается 2, а не 4.",
+          "0,25 = l₁ / l₂ — само отношение длин."
         ]
       },
       {
         "tier": "advanced",
         "difficulty": "medium",
         "prompt": "Moddiy nuqta x(t) = 0,1·sin(10t) (m) qonun bo‘yicha garmonik tebranmoqda. Jismning maksimal tezligi v_max va maksimal tezlanishi a_max ni toping.",
+        "promptRu": "Материальная точка совершает гармонические колебания по закону x(t) = 0,1·sin(10t) (m). Найдите максимальную скорость v_max и максимальное ускорение a_max тела.",
         "answer": "v_max = 1 m/s ; a_max = 10 m/s²",
+        "answerRu": "v_max = 1 m/s ; a_max = 10 m/s²",
         "why": "Tenglamadan A = 0,1 m va ω = 10 rad/s. v_max = ωA = 10 · 0,1 = 1 m/s; a_max = ω²A = 100 · 0,1 = 10 m/s².",
+        "whyRu": "Из уравнения A = 0,1 m и ω = 10 rad/s. v_max = ωA = 10 · 0,1 = 1 m/s; a_max = ω²A = 100 · 0,1 = 10 m/s².",
         "wrong": [
+          "v_max = 10 m/s ; a_max = 100 m/s²",
+          "v_max = 1 m/s ; a_max = 1 m/s²",
+          "v_max = 0,1 m/s ; a_max = 10 m/s²"
+        ],
+        "wrongRu": [
           "v_max = 10 m/s ; a_max = 100 m/s²",
           "v_max = 1 m/s ; a_max = 1 m/s²",
           "v_max = 0,1 m/s ; a_max = 10 m/s²"
@@ -398,32 +692,58 @@
           "A = 0,1 m ko‘paytuvchisi e’tiborga olinmay faqat ω va ω² yozilgan.",
           "Tezlanishda ω ni kvadratga ko‘tarish zarur (ω²A = 100·0,1 = 10 m/s²).",
           "Tezlik amplitudasi A emas, ω·A ga teng."
+        ],
+        "wrongWhyRu": [
+          "Записаны только ω и ω² без умножения на амплитуду A = 0,1 m.",
+          "Для ускорения ω необходимо возвести в квадрат (ω²A = 100·0,1 = 10 m/s²).",
+          "Амплитуда скорости равна ω·A, а не A."
         ]
       },
       {
         "tier": "national_certificate",
         "difficulty": "hard",
         "prompt": "Radiopriyomnikning kirish LC konturidagi o‘zgaruvchan kondensator sig‘imi C_min = 50 pF dan C_max = 450 pF gacha o‘zgaradi (L = const). Kontur sozlanadigan radioto‘lqin uzunligi necha marta o‘zgaradi (λ_max / λ_min)?",
+        "promptRu": "Ёмкость переменного конденсатора во входном LC-контуре радиоприёмника изменяется от C_min = 50 pF до C_max = 450 pF (L = const). Во сколько раз изменяется длина радиоволны, на которую настраивается контур (λ_max / λ_min)?",
         "answer": "3 marta",
+        "answerRu": "3 раза",
         "why": "λ = c·T = 2πc√(LC) bo‘lgani sababli λ_max / λ_min = √(C_max / C_min) = √(450 / 50) = √9 = 3 marta.",
+        "whyRu": "Поскольку λ = c·T = 2πc√(LC), отношение λ_max / λ_min = √(C_max / C_min) = √(450 / 50) = √9 = 3 раза.",
         "wrong": [
           "9 marta",
           "81 marta",
           "4,5 marta"
         ],
+        "wrongRu": [
+          "9 раз",
+          "81 раз",
+          "4,5 раза"
+        ],
         "wrongWhy": [
           "9 = C_max / C_min — Tomson formulasidagi kvadrat ildiz olinmay qolgan.",
           "Kvadrat ildiz olish o‘rniga kvadratga oshirilgan.",
           "9 ni ikkiga bo‘lish kvadrat ildiz o‘rnini bosa olmaydi."
+        ],
+        "wrongWhyRu": [
+          "9 = C_max / C_min — не извлечён квадратный корень из формулы Томсона.",
+          "Вместо извлечения квадратного корня число возведено в квадрат.",
+          "Деление 9 пополам не заменяет извлечение квадратного корня."
         ]
       },
       {
         "tier": "aplus_challenge",
         "difficulty": "hard",
         "prompt": "Chuqur quduq og‘zidan kichik tosh boshlang‘ich tezliksiz qo‘yib yuborildi. Tosh qo‘yib yuborilgan lahzadan Δt = 4,25 s o‘tgach quduq tubidagi suvga urilish tovushi yuqorida eshitildi. Havoda tovush tezligi v = 320 m/s va g = 10 m/s² bo‘lsa, quduq chuqurligi H ni toping.",
+        "promptRu": "От края глубокого колодца отпустили без начальной скорости небольшой камень. Через Δt = 4,25 s после этого наверху услышали звук удара камня о воду на дне колодца. Найдите глубину колодца H, если скорость звука в воздухе v = 320 m/s и g = 10 m/s².",
         "answer": "80 m",
+        "answerRu": "80 m",
         "why": "Umumiy vaqt Δt = √(2H/g) + H/v = √(H/5) + H/320 = 4,25 s. H = 80 m uchun: tosh tushish vaqti t₁ = √(160/10) = 4,00 s, tovush chiqish vaqti t₂ = 80 / 320 = 0,25 s, yig‘indisi 4,00 + 0,25 = 4,25 s!",
+        "whyRu": "Общее время Δt = √(2H/g) + H/v = √(H/5) + H/320 = 4,25 s. При H = 80 m: время падения камня t₁ = √(160/10) = 4,00 s, время подъёма звука t₂ = 80 / 320 = 0,25 s, сумма 4,00 + 0,25 = 4,25 s!",
         "wrong": [
+          "90,3 m",
+          "45 m",
+          "680 m"
+        ],
+        "wrongRu": [
           "90,3 m",
           "45 m",
           "680 m"
@@ -432,6 +752,11 @@
           "90,3 m = ½·10·(4,25)² — tovushning qaytib chiqishiga ham vaqt ketgani inobatga olinmagan!",
           "H = 45 m da t₁ = 3 s va t₂ ≈ 0,14 s bo‘lib, jami 3,14 s chiqardi.",
           "680 m exolot formulasidek v·Δt/2 qo‘llashdan chiqadi (tosh tovush tezligida tushmaydi, erkin tushadi!)."
+        ],
+        "wrongWhyRu": [
+          "90,3 m = ½·10·(4,25)² — не учтено время распространения звука обратно вверх!",
+          "При H = 45 m получаем t₁ = 3 s и t₂ ≈ 0,14 s, в сумме 3,14 s.",
+          "680 m получается по формуле эхолота v·Δt/2 (камень падает свободно, а не со скоростью звука!)."
         ]
       }
     ],
@@ -440,26 +765,47 @@
         "tier": "beginner",
         "difficulty": "easy",
         "prompt": "Shifokor retseptida ko‘zoynak optik kuchi D = −5 dptr deb yozilgan. Bu qanday linza va uning fokus masofasi F nimaga teng?",
+        "promptRu": "В рецепте врача указана оптическая сила очков D = −5 дптр. Какая это линза и чему равно её фокусное расстояние F?",
         "answer": "Sochuvchi linza ; F = −20 sm",
+        "answerRu": "Рассеивающая линза ; F = −20 см",
         "why": "D < 0 bo‘lgani uchun sochuvchi linza (yaqindan ko‘rarlik uchun); F = 1 / D = 1 / (−5) m = −0,20 m = −20 sm.",
+        "whyRu": "Поскольку D < 0, это рассеивающая линза (при близорукости); F = 1 / D = 1 / (−5) m = −0,20 m = −20 см.",
         "wrong": [
           "Yig‘uvchi linza ; F = +20 sm",
           "Sochuvchi linza ; F = −5 sm",
           "Sochuvchi linza ; F = −50 sm"
         ],
+        "wrongRu": [
+          "Собирающая линза ; F = +20 см",
+          "Рассеивающая линза ; F = −5 см",
+          "Рассеивающая линза ; F = −50 см"
+        ],
         "wrongWhy": [
           "Yig‘uvchi linzaning optik kuchi musbat (+5 dptr) bo‘ladi.",
           "F fokus masofasi D ning o‘ziga teng emas, 100 sm / (−5) = −20 sm.",
           "−50 sm D = −2 dptr optik kuchga mos keladi."
+        ],
+        "wrongWhyRu": [
+          "У собирающей линзы оптическая сила положительная (+5 дптр).",
+          "Фокусное расстояние F не равно самому D, а равно 100 см / (−5) = −20 см.",
+          "−50 см соответствует оптической силе D = −2 дптр."
         ]
       },
       {
         "tier": "intermediate",
         "difficulty": "medium",
         "prompt": "Yorug‘lik nuri birinchi muhitdan ikkinchi muhitga o‘tayotganda tushish burchagi α = 60°, sinish burchagi esa γ = 30° bo‘ldi. Ikkinchi muhitning birinchi muhitga nisbatan nisbiy sindirish ko‘rsatkichi n₂₁ = n₂ / n₁ ni toping.",
+        "promptRu": "При переходе светового луча из первой среды во вторую угол падения составил α = 60°, а угол преломления γ = 30°. Найдите относительный показатель преломления второй среды относительно первой n₂₁ = n₂ / n₁.",
         "answer": "√3 ≈ 1,73",
+        "answerRu": "√3 ≈ 1,73",
         "why": "Snell qonunidan n₂ / n₁ = sinα / sinγ = sin60° / sin30° = (√3 / 2) / (1 / 2) = √3 ≈ 1,73.",
+        "whyRu": "По закону Снеллиуса n₂ / n₁ = sinα / sinγ = sin60° / sin30° = (√3 / 2) / (1 / 2) = √3 ≈ 1,73.",
         "wrong": [
+          "2,0",
+          "1 / √3 ≈ 0,58",
+          "1,5"
+        ],
+        "wrongRu": [
           "2,0",
           "1 / √3 ≈ 0,58",
           "1,5"
@@ -468,32 +814,58 @@
           "2,0 = 60° / 30° — Snell qonunida burchaklarning o‘zi emas, ularning SINUSLARI nisbati olinadi!",
           "1 / √3 teskari n₁ / n₂ nisbatiga teng.",
           "1,5 shishaning taqribiy ko‘rsatkichi bo‘lib, 60° va 30° shartiga mos emas."
+        ],
+        "wrongWhyRu": [
+          "2,0 = 60° / 30° — в законе Снеллиуса берётся отношение СИНУСОВ углов, а не самих углов!",
+          "1 / √3 — это обратное отношение n₁ / n₂.",
+          "1,5 — приближённый показатель стекла, не соответствующий углам 60° и 30°."
         ]
       },
       {
         "tier": "advanced",
         "difficulty": "medium",
         "prompt": "Fokus masofasi F = 10 sm bo‘lgan yig‘uvchi linzadan buyumni qanday d masofaga joylashtirganda ekranda 4 marta kattalashgan (Γ = 4) HAQIQIY tasvir hosil bo‘ladi?",
+        "promptRu": "На каком расстоянии d от собирающей линзы с фокусным расстоянием F = 10 см нужно расположить предмет, чтобы на экране получилось увеличенное в 4 раза (Γ = 4) ДЕЙСТВИТЕЛЬНОЕ изображение?",
         "answer": "12,5 sm",
+        "answerRu": "12,5 см",
         "why": "Haqiqiy tasvir (ekranda) bo‘lgani uchun f = +4d. Linza tenglamasidan 1/10 = 1/d + 1/(4d) = 5/(4d) ⇒ 4d = 50 ⇒ d = 12,5 sm.",
+        "whyRu": "Так как изображение действительное (на экране), f = +4d. Из формулы линзы 1/10 = 1/d + 1/(4d) = 5/(4d) ⇒ 4d = 50 ⇒ d = 12,5 см.",
         "wrong": [
           "7,5 sm",
           "40 sm",
           "15 sm"
         ],
+        "wrongRu": [
+          "7,5 см",
+          "40 см",
+          "15 см"
+        ],
         "wrongWhy": [
           "7,5 sm da f = −30 sm (Γ = 4) MAVHUM tasvir hosil bo‘ladi — u ekranga tushmaydi!",
           "40 sm = 4F da tasvir kattalashgan emas, 3 marta kichraygan chiqadi.",
           "d = 15 sm da f = 30 sm va Γ = 2 bo‘ladi."
+        ],
+        "wrongWhyRu": [
+          "При 7,5 см получается f = −30 см (Γ = 4) — МНИМОЕ изображение, его нельзя получить на экране!",
+          "При 40 см = 4F изображение будет не увеличенным, а уменьшенным в 3 раза.",
+          "При d = 15 см получается f = 30 см и Γ = 2."
         ]
       },
       {
         "tier": "national_certificate",
         "difficulty": "hard",
         "prompt": "Chiziqli qutblangan yorug‘lik dastasi ideal analizatordan o‘tganda uning intensivligi 4 marta kamaydi (I = I₀ / 4). Tushuvchi nurning qutblanish tekisligi bilan analizator o‘tkazish o‘qi orasidagi o‘tkir burchak θ ni toping.",
+        "promptRu": "При прохождении линейно поляризованного пучка света через идеальный анализатор его интенсивность уменьшилась в 4 раза (I = I₀ / 4). Найдите острый угол θ между плоскостью поляризации падающего луча и осью пропускания анализатора.",
         "answer": "60°",
+        "answerRu": "60°",
         "why": "Malyus qonuniga ko‘ra I / I₀ = cos²θ = 1/4 ⇒ cosθ = 1/2 ⇒ θ = 60°.",
+        "whyRu": "По закону Малюса I / I₀ = cos²θ = 1/4 ⇒ cosθ = 1/2 ⇒ θ = 60°.",
         "wrong": [
+          "75,5°",
+          "30°",
+          "45°"
+        ],
+        "wrongRu": [
           "75,5°",
           "30°",
           "45°"
@@ -502,15 +874,28 @@
           "arccos(1/4) ≈ 75,5° — Malyus qonunidagi kvadrat darajani unutib cosθ = 1/4 deb olishdan chiqadi.",
           "30° da cos²30° = 3/4 bo‘lib, intensivlik atigi 25% ga kamayadi.",
           "45° da cos²45° = 1/2 bo‘lib, intensivlik 2 marta kamayadi."
+        ],
+        "wrongWhyRu": [
+          "arccos(1/4) ≈ 75,5° — получается, если забыть квадрат в законе Малюса и принять cosθ = 1/4.",
+          "При 30° имеем cos²30° = 3/4, и интенсивность падает лишь на 25%.",
+          "При 45° имеем cos²45° = 1/2, и интенсивность уменьшается в 2 раза."
         ]
       },
       {
         "tier": "aplus_challenge",
         "difficulty": "hard",
         "prompt": "Difraksion panjaraga normal ravishda tushayotgan monoxromatik yorug‘lik uchun 2-tartibli difraksion maksimum sin(φ₂) = 0,45 yo‘nalishda kuzatildi. Ushbu panjarada berilgan nur uchun kuzatilishi mumkin bo‘lgan ENG YUQORI maksimum tartibi k_max nechaga teng?",
+        "promptRu": "Для монохроматического света, падающего нормально на дифракционную решётку, дифракционный максимум 2-го порядка наблюдается в направлении sin(φ₂) = 0,45. Чему равен НАИБОЛЬШИЙ порядок максимума k_max, который можно наблюдать с этой решёткой для данного излучения?",
         "answer": "4",
+        "answerRu": "4",
         "why": "d·sinφ₂ = 2λ ⇒ d / λ = 2 / 0,45 = 4,44. sinφ_k ≤ 1 shartidan k_max = ⌊d / λ⌋ = ⌊4,44⌋ = 4.",
+        "whyRu": "d·sinφ₂ = 2λ ⇒ d / λ = 2 / 0,45 = 4,44. Из условия sinφ_k ≤ 1 находим k_max = ⌊d / λ⌋ = ⌊4,44⌋ = 4.",
         "wrong": [
+          "5",
+          "9",
+          "2"
+        ],
+        "wrongRu": [
           "5",
           "9",
           "2"
@@ -519,6 +904,11 @@
           "k = 5 uchun sinφ₅ = 5 · 0,225 = 1,125 > 1 bo‘lib qoladi — 5-tartib mavjud emas!",
           "9 ta — bu barcha (chap, markaz va o‘ng) maksimumlarning jami soni N = 2k_max + 1, eng yuqori tartib k_max emas!",
           "sinφ₃ = 0,675 va sinφ₄ = 0,90 ≤ 1 bo‘lgani uchun 3- va 4-tartiblar ham aniq kuzatiladi."
+        ],
+        "wrongWhyRu": [
+          "Для k = 5 получается sinφ₅ = 5 · 0,225 = 1,125 > 1 — 5-й порядок не существует!",
+          "9 — это общее число всех максимумов (слева, в центре и справа) N = 2k_max + 1, а не наибольший порядок k_max!",
+          "Поскольку sinφ₃ = 0,675 и sinφ₄ = 0,90 ≤ 1, 3-й и 4-й порядки также чётко наблюдаются."
         ]
       }
     ],
@@ -527,26 +917,47 @@
         "tier": "beginner",
         "difficulty": "easy",
         "prompt": "Jismning harakatini aniq hisoblash uchun qanday sharoitda klassik Nyuton mexanikasi o‘rniga Eynshteynning relyativistik mexanikasini qo‘llash shart bo‘ladi?",
+        "promptRu": "При каком условии для точного расчёта движения тела необходимо применять релятивистскую механику Эйнштейна вместо классической механики Ньютона?",
         "answer": "Jism tezligi vakuumdagi yorug‘lik tezligi c = 3·10⁸ m/s ga yaqin (taqqoslanadigan) bo‘lganda",
+        "answerRu": "Когда скорость тела близка (сопоставима) со скоростью света в вакууме c = 3·10⁸ m/s",
         "why": "v ≪ c da Lorens faktori γ ≈ 1 bo‘lib klassik mexanika ishlaydi; v ~ c ga yaqinlashganda esa γ > 1 relyativistik effektlar hal qiluvchi ahamiyat kasb etadi.",
+        "whyRu": "При v ≪ c фактор Лоренца γ ≈ 1, и работает классическая механика; при приближении v ~ c релятивистские эффекты (γ > 1) становятся определяющими.",
         "wrong": [
           "Jism tezligi havodagi tovush tezligi 340 m/s dan oshishi bilanoq",
           "Faqat jism mutlaq vakuumda erkin tushayotgan har qanday tezlikda",
           "Faqat massasi 1000 tonnadan katta bo‘lgan yirik jismlarda"
         ],
+        "wrongRu": [
+          "Как только скорость тела превышает скорость звука в воздухе 340 m/s",
+          "Только при свободном падении тела в абсолютном вакууме с любой скоростью",
+          "Только для крупных тел массой более 1000 тонн"
+        ],
         "wrongWhy": [
           "Tovush tezligi 340 m/s yorug‘lik tezligidan ~900 000 marta kichik — bu to‘liq klassik mexanika sohasi!",
           "Past tezlikda vakuumdagi erkin tushish ham oddiy Nyuton qonunlariga bo‘ysunadi.",
           "Relyativistik chegara jism massasining kattaligiga emas, v/c tezlik nisbatiga bog‘liq."
+        ],
+        "wrongWhyRu": [
+          "Скорость звука 340 m/s примерно в 900 000 раз меньше скорости света — это целиком область классической механики!",
+          "При малых скоростях свободное падение в вакууме подчиняется обычным законам Ньютона.",
+          "Релятивистская граница определяется не величиной массы тела, а отношением скоростей v/c."
         ]
       },
       {
         "tier": "intermediate",
         "difficulty": "medium",
         "prompt": "Nobarqaror elementar zarrachaning o‘z xususiy sanoq sistemasidagi yashash vaqti Δt₀ = 1,5 μs ga teng. Agar zarracha laboratoriyaga nisbatan Lorens faktori γ = 4 bo‘lgan tezlikda uchsa, laboratoriya soatlari bo‘yicha u qancha vaqt yashaydi?",
+        "promptRu": "Время жизни нестабильной элементарной частицы в её собственной системе отсчёта равно Δt₀ = 1,5 μs. Сколько времени она проживёт по лабораторным часам, если движется относительно лаборатории со скоростью, соответствующей фактору Лоренца γ = 4?",
         "answer": "6,0 μs",
+        "answerRu": "6,0 μs",
         "why": "Vaqtning relyativistik sekinlashish qonuniga ko‘ra Δt = γ · Δt₀ = 4 · 1,5 μs = 6,0 μs.",
+        "whyRu": "По закону релятивистского замедления времени Δt = γ · Δt₀ = 4 · 1,5 μs = 6,0 μs.",
         "wrong": [
+          "0,375 μs",
+          "1,5 μs",
+          "24,0 μs"
+        ],
+        "wrongRu": [
           "0,375 μs",
           "1,5 μs",
           "24,0 μs"
@@ -555,15 +966,28 @@
           "0,375 = 1,5 / 4 — bo‘lish amali uzunlik qisqarishida ishlatiladi, laboratoriya vaqti esa uzayadi!",
           "γ = 4 > 1 bo‘lgani uchun vaqt o‘zgarmay qolmaydi.",
           "γ² = 16 ga ko‘paytirish xato."
+        ],
+        "wrongWhyRu": [
+          "0,375 = 1,5 / 4 — деление используется для сокращения длины, тогда как лабораторное время удлиняется!",
+          "Поскольку γ = 4 > 1, время жизни не остаётся прежним.",
+          "Умножение на γ² = 16 ошибочно."
         ]
       },
       {
         "tier": "advanced",
         "difficulty": "medium",
         "prompt": "Koinotdagi stansiyaga nisbatan qarama-qarshi tomonlardan bir to‘g‘ri chiziq bo‘ylab v₁ = 0,6c va v₂ = 0,6c tezliklar bilan yaqinlashayotgan ikki kosmik kemaning bir-biriga nisbatan relyativistik tezligini toping.",
+        "promptRu": "Два космических корабля сближаются по одной прямой навстречу друг другу со скоростями v₁ = 0,6c и v₂ = 0,6c относительно космической станции. Найдите их релятивистскую скорость друг относительно друга.",
         "answer": "(15 / 17) · c ≈ 0,882 c",
+        "answerRu": "(15 / 17) · c ≈ 0,882 c",
         "why": "Tezliklarni relyativistik qo‘shish qonuni: u = (0,6c + 0,6c) / (1 + 0,6·0,6) = 1,2c / 1,36 = (120 / 136)c = (15 / 17)c ≈ 0,882c < c.",
+        "whyRu": "По релятивистскому закону сложения скоростей: u = (0,6c + 0,6c) / (1 + 0,6·0,6) = 1,2c / 1,36 = (120 / 136)c = (15 / 17)c ≈ 0,882c < c.",
         "wrong": [
+          "1,2 c",
+          "0,6 c",
+          "0,96 c"
+        ],
+        "wrongRu": [
           "1,2 c",
           "0,6 c",
           "0,96 c"
@@ -572,15 +996,28 @@
           "1,2c > c Galiley formulasi natijasi bo‘lib, bir kemaning ikkinchisiga nisbatan tezligi hech qachon c dan osha olmaydi!",
           "Ikki kema qarama-qarshi harakatlangani sababli nisbiy tezlik 0,6c dan katta bo‘ladi.",
           "Maxrajda 1 + 0,36 o‘rniga 1,25 olinganda 0,96c chiqadi."
+        ],
+        "wrongWhyRu": [
+          "1,2c > c — результат формулы Галилея; относительная скорость кораблей никогда не может превысить c!",
+          "Поскольку корабли движутся навстречу друг другу, относительная скорость больше 0,6c.",
+          "0,96c получается при ошибочной подстановке 1,25 вместо 1 + 0,36 в знаменатель."
         ]
       },
       {
         "tier": "national_certificate",
         "difficulty": "hard",
         "prompt": "Tezlatkichdagi zarrachaning relyativistik kinetik energiyasi uning tinchlikdagi energiyasidan 3 marta katta bo‘ldi (E_k = 3E₀). Zarrachaning tezligi v ni toping.",
+        "promptRu": "Релятивистская кинетическая энергия частицы в ускорителе оказалась в 3 раза больше её энергии покоя (E_k = 3E₀). Найдите скорость частицы v.",
         "answer": "(√15 / 4) · c ≈ 0,968 c",
+        "answerRu": "(√15 / 4) · c ≈ 0,968 c",
         "why": "E_k = (γ − 1)E₀ = 3E₀ ⇒ γ = 4 ⇒ √(1 − v²/c²) = 1/4 ⇒ 1 − v²/c² = 1/16 ⇒ v²/c² = 15/16 ⇒ v = (√15 / 4)c.",
+        "whyRu": "По релятивистской формуле: E_k = (γ − 1)E₀ = 3E₀ ⇒ γ = 4 ⇒ √(1 − v²/c²) = 1/4 ⇒ 1 − v²/c² = 1/16 ⇒ v²/c² = 15/16 ⇒ v = (√15 / 4)c.",
         "wrong": [
+          "(√8 / 3) · c ≈ 0,943 c",
+          "(√3 / 2) · c ≈ 0,866 c",
+          "0,75 c"
+        ],
+        "wrongRu": [
           "(√8 / 3) · c ≈ 0,943 c",
           "(√3 / 2) · c ≈ 0,866 c",
           "0,75 c"
@@ -589,15 +1026,28 @@
           "√8 / 3 · c γ = 3 (ya’ni E_k = 2E₀, to‘la energiya E = 3E₀) holatiga mos keladi!",
           "(√3 / 2)c γ = 2 (E_k = E₀) holatiga mos keladi.",
           "1 − 1/4 = 0,75 deb kvadrat va ildiz olinmay qolgan."
+        ],
+        "wrongWhyRu": [
+          "√8 / 3 · c соответствует γ = 3 (то есть E_k = 2E₀, полная энергия E = 3E₀)!",
+          "(√3 / 2)c соответствует γ = 2 (E_k = E₀).",
+          "0,75 = 1 − 1/4 получено без возведения в квадрат и извлечения корня."
         ]
       },
       {
         "tier": "aplus_challenge",
         "difficulty": "hard",
         "prompt": "Tinch holatdagi xususiy uzunligi l₀ = 36 m bo‘lgan kosmik zond qo‘zg‘almas lazer detektori oldidan o‘z o‘qi bo‘ylab v = (12/13)c tezlik bilan uchib o‘tdi. Detektor soati bo‘yicha zondning old uchidan orqa uchigacha o‘tib ketishi necha nanosekund davom etdi? (c = 3·10⁸ m/s)",
+        "promptRu": "Космический зонд собственной длиной в покое l₀ = 36 m пролетел вдоль своей оси мимо неподвижного лазерного детектора со скоростью v = (12/13)c. Сколько наносекунд длился пролёт зонда от его носа до хвоста по часам детектора? (c = 3·10⁸ m/s)",
         "answer": "50 ns",
+        "answerRu": "50 ns",
         "why": "Detektor sistemasida zond uzunligi qisqaradi: l = 36 · √(1 − (12/13)²) = 36 · (5/13) = 180/13 m. Tezlik v = (12/13)·3·10⁸ = (36/13)·10⁸ m/s. Vaqt Δt = l / v = (180/13) / ((36/13)·10⁸) = 5·10⁻⁸ s = 50 ns!",
+        "whyRu": "В системе детектора длина зонда сокращается: l = 36 · √(1 − (12/13)²) = 36 · (5/13) = 180/13 m. Скорость v = (12/13)·3·10⁸ = (36/13)·10⁸ m/s. Время Δt = l / v = (180/13) / ((36/13)·10⁸) = 5·10⁻⁸ s = 50 ns!",
         "wrong": [
+          "130 ns",
+          "120 ns",
+          "46,2 ns"
+        ],
+        "wrongRu": [
           "130 ns",
           "120 ns",
           "46,2 ns"
@@ -606,6 +1056,11 @@
           "130 ns = l₀ / v — zond uzunligining Lorens qisqarishi (5/13 marta!) hisobga olinmay xususiy 36 m bo‘linganda chiqadi!",
           "120 ns = 36 / (3·10⁸) — zond tezligi c deb va qisqarishsiz olingan.",
           "Ko‘paytirish va bo‘lishda 12/13 hamda 5/13 o‘rni aralashtirilganda chiqadi."
+        ],
+        "wrongWhyRu": [
+          "130 ns = l₀ / v — получается, если не учесть лоренцево сокращение длины зонда (в 5/13 раза!) и делить собственную длину 36 m!",
+          "120 ns = 36 / (3·10⁸) — скорость принята равной c и без сокращения длины.",
+          "46,2 ns получается при перестановке дробей 12/13 и 5/13 при умножении и делении."
         ]
       }
     ],
@@ -614,26 +1069,47 @@
         "tier": "beginner",
         "difficulty": "easy",
         "prompt": "Uyg‘ongan radioaktiv atom yadrosi γ-kvant (gamma-foton) nurlatganda yadroning tartib raqami Z va massa soni A qanday o‘zgaradi?",
+        "promptRu": "Как изменяются порядковый номер Z и массовое число A возбуждённого радиоактивного атомного ядра при испускании им γ-кванта (гамма-фотона)?",
         "answer": "Z ham, A ham o‘zgarmaydi",
+        "answerRu": "Ни Z, ни A не изменяются",
         "why": "Gamma-kvant elektr zaryadiga ham (Z = 0), barion massa soniga ham (A = 0) ega bo‘lmagan yuqori energiyali fotondir — yadro faqat uyg‘ongan holatdan pastroq energiyali holatga o‘tadi.",
+        "whyRu": "Гамма-квант — высокоэнергетический фотон, не имеющий ни электрического заряда (Z = 0), ни барионного массового числа (A = 0): ядро просто переходит из возбуждённого состояния в более низкое энергетическое состояние.",
         "wrong": [
           "Z 1 taga ortadi, A o‘zgarmaydi",
           "Z 2 taga kamayadi, A 4 taga kamayadi",
           "Z o‘zgarmaydi, A 1 taga kamayadi"
         ],
+        "wrongRu": [
+          "Z увеличивается на 1, A не изменяется",
+          "Z уменьшается на 2, A уменьшается на 4",
+          "Z не изменяется, A уменьшается на 1"
+        ],
         "wrongWhy": [
           "Z → Z + 1 va A → A elektronli β⁻-yemirilish qoidasidir.",
           "Z → Z − 2 va A → A − 4 α-yemirilish qoidasidir.",
           "A → A − 1 neytron ajralib chiqqandagina yuz beradi, γ-fotonda emas."
+        ],
+        "wrongWhyRu": [
+          "Z → Z + 1 и A → A — правило электронного β⁻-распада.",
+          "Z → Z − 2 и A → A − 4 — правило α-распада.",
+          "A → A − 1 происходит только при испускании нейтрона, а не γ-фотона."
         ]
       },
       {
         "tier": "intermediate",
         "difficulty": "medium",
         "prompt": "Chastotasi f = 8·10¹⁴ Hz bo‘lgan ultrabinafsha yorug‘lik fotonining energiyasini SI birligida (joulda) toping (Plank doimiysi h = 6,6·10⁻³⁴ J·s).",
+        "promptRu": "Найдите энергию фотона ультрафиолетового света с частотой f = 8·10¹⁴ Hz в единицах СИ (джоулях) (постоянная Планка h = 6,6·10⁻³⁴ J·s).",
         "answer": "5,28 · 10⁻¹⁹ J",
+        "answerRu": "5,28 · 10⁻¹⁹ J",
         "why": "E = h · f = 6,6·10⁻³⁴ J·s · 8·10¹⁴ s⁻¹ = 52,8·10⁻²⁰ J = 5,28·10⁻¹⁹ J.",
+        "whyRu": "По формуле Планка: E = h · f = 6,6·10⁻³⁴ J·s · 8·10¹⁴ s⁻¹ = 52,8·10⁻²⁰ J = 5,28·10⁻¹⁹ J.",
         "wrong": [
+          "5,28 · 10⁻²⁰ J",
+          "8,25 · 10⁻⁴⁹ J",
+          "1,76 · 10⁻²⁷ J"
+        ],
+        "wrongRu": [
           "5,28 · 10⁻²⁰ J",
           "8,25 · 10⁻⁴⁹ J",
           "1,76 · 10⁻²⁷ J"
@@ -642,15 +1118,28 @@
           "52,8·10⁻²⁰ J ni ilmiy shaklga o‘tkazishda daraja −19 o‘rniga −20 qoldirilgan.",
           "h / f bo‘lish amali bajarilgan.",
           "c = 3·10⁸ m/s ga bo‘lib foton impulsi tartibiga o‘tib ketilgan."
+        ],
+        "wrongWhyRu": [
+          "При переводе 52,8·10⁻²⁰ J в стандартный вид степень ошибочно оставлена −20 вместо −19.",
+          "Выполнено деление h / f вместо умножения.",
+          "Выполнено лишнее деление на c = 3·10⁸ m/s, что даёт порядок импульса фотона."
         ]
       },
       {
         "tier": "advanced",
         "difficulty": "medium",
         "prompt": "Elektronning chiqish ishi A_ch = 1,8 eV bo‘lgan metall katodga to‘lqin uzunligi λ = 248 nm bo‘lgan ultrabinafsha nur tushmoqda. Fotoelektronlarni to‘liq to‘xtatuvchi tormozlovchi kuchlanish U_t ni toping (h·c ≈ 1240 eV·nm).",
+        "promptRu": "На металлический катод с работой выхода электрона A_вых = 1,8 eV падает ультрафиолетовое излучение длиной волны λ = 248 nm. Найдите запирающее напряжение U_з, полностью останавливающее фотоэлектроны (h·c ≈ 1240 eV·nm).",
         "answer": "3,2 V",
+        "answerRu": "3,2 V",
         "why": "Foton energiyasi E_γ = 1240 / 248 = 5,0 eV. Eynshteyn tenglamasidan eU_t = 5,0 − 1,8 = 3,2 eV ⇒ U_t = 3,2 V.",
+        "whyRu": "Энергия фотона E_γ = 1240 / 248 = 5,0 eV. Из уравнения Эйнштейна eU_з = 5,0 − 1,8 = 3,2 eV ⇒ U_з = 3,2 V.",
         "wrong": [
+          "5,0 V",
+          "6,8 V",
+          "1,8 V"
+        ],
+        "wrongRu": [
           "5,0 V",
           "6,8 V",
           "1,8 V"
@@ -659,40 +1148,71 @@
           "5,0 V chiqish ishi A_ch = 1,8 eV ayirilmasdan qolganda chiqadi.",
           "5,0 + 1,8 = 6,8 V chiqish ishini ayirish o‘rniga qo‘shishdan chiqadi.",
           "1,8 V metall chiqish ishiga mos ekvivalent potensiallar farqidir."
+        ],
+        "wrongWhyRu": [
+          "5,0 V получается, если не вычесть работу выхода A_вых = 1,8 eV.",
+          "5,0 + 1,8 = 6,8 V возникает при сложении работы выхода вместо вычитания.",
+          "1,8 V — разность потенциалов, эквивалентная самой работе выхода металла."
         ]
       },
       {
         "tier": "national_certificate",
         "difficulty": "hard",
         "prompt": "Bor nazariyasiga ko‘ra vodorod atomidagi elektron 4-statsionar orbitadan 2-statsionar orbitaga o‘tganda uning orbita radiusi (r) va orbitadagi chiziqli tezligi (v) qanday o‘zgaradi?",
+        "promptRu": "Согласно теории Бора, как изменятся радиус орбиты (r) и линейная скорость на орбите (v) электрона в атоме водорода при его переходе с 4-й стационарной орбиты на 2-ю?",
         "answer": "Radiusi 4 marta kamayadi, chiziqli tezligi 2 marta ortadi",
+        "answerRu": "Радиус уменьшится в 4 раза, линейная скорость увеличится в 2 раза",
         "why": "r_n = r₁·n² bo‘lgani uchun r₂ / r₄ = 4 / 16 = 1/4 (4 marta kamayadi); v_n = v₁ / n bo‘lgani uchun v₂ / v₄ = 4 / 2 = 2 (yadroga yaqinlashganda elektron 2 marta tezroq aylanadi!).",
+        "whyRu": "Поскольку r_n = r₁·n², отношение r₂ / r₄ = 4 / 16 = 1/4 (уменьшается в 4 раза); так как v_n = v₁ / n, имеем v₂ / v₄ = 4 / 2 = 2 (при приближении к ядру электрон вращается в 2 раза быстрее!).",
         "wrong": [
           "Radiusi 2 marta kamayadi, chiziqli tezligi 2 marta kamayadi",
           "Radiusi 4 marta kamayadi, chiziqli tezligi 4 marta ortadi",
           "Radiusi 4 marta kamayadi, chiziqli tezligi 2 marta kamayadi"
         ],
+        "wrongRu": [
+          "Радиус уменьшится в 2 раза, линейная скорость уменьшится в 2 раза",
+          "Радиус уменьшится в 4 раза, линейная скорость увеличится в 4 раза",
+          "Радиус уменьшится в 4 раза, линейная скорость уменьшится в 2 раза"
+        ],
         "wrongWhy": [
           "Radius n² ga proporsional va quyi orbitada Kulon tortishishi kuchliroq bo‘lgani uchun tezlik ortadi.",
           "Tezlik n² ga emas, 1/n ning birinchi darajasiga proporsional (mvr = nħ dan v = nħ/(mr₁n²) ~ 1/n).",
           "Quyi orbitaga tushganda elektron tezligi kamaymaydi, aksincha ortadi."
+        ],
+        "wrongWhyRu": [
+          "Радиус пропорционален n², а на более низкой орбите кулоновское притяжение сильнее, поэтому скорость растёт.",
+          "Скорость пропорциональна первой степени 1/n, а не 1/n² (из mvr = nħ следует v = nħ/(mr₁n²) ~ 1/n).",
+          "При переходе на более низкую орбиту скорость электрона не уменьшается, а наоборот возрастает."
         ]
       },
       {
         "tier": "aplus_challenge",
         "difficulty": "hard",
         "prompt": "Radioaktiv preparatning aktivligi 24 soat davomida 8 marta kamaydi. Dastlabki kuzatuv boshlangan paytdan jami 40 soat o‘tganda preparatdagi boshlang‘ich radioaktiv yadrolarning necha foizi YEMIRILGAN bo‘ladi?",
+        "promptRu": "Активность радиоактивного препарата за 24 часа уменьшилась в 8 раз. Сколько процентов исходных радиоактивных ядер в препарате РАСПАДЁТСЯ спустя всего 40 часов с момента начала наблюдений?",
         "answer": "96,875 % (31/32 qismi)",
+        "answerRu": "96,875 % (31/32 часть)",
         "why": "2^(24 / T_½) = 8 = 2³ ⇒ yarim yemirilish davri T_½ = 24 / 3 = 8 soat. 40 soatda k = 40 / 8 = 5 ta yarim davr o‘tadi: qolgan ulush 1/2⁵ = 1/32 = 3,125%, yemirilgan ulush esa 1 − 1/32 = 31/32 = 96,875%!",
+        "whyRu": "2^(24 / T_½) = 8 = 2³ ⇒ период полураспада T_½ = 24 / 3 = 8 часов. За 40 часов проходит k = 40 / 8 = 5 полупериодов: оставшаяся доля 1/2⁵ = 1/32 = 3,125%, а распавшаяся доля 1 − 1/32 = 31/32 = 96,875%!",
         "wrong": [
           "3,125 % (1/32 qismi)",
           "93,75 % (15/16 qismi)",
           "87,5 % (7/8 qismi)"
         ],
+        "wrongRu": [
+          "3,125 % (1/32 часть)",
+          "93,75 % (15/16 часть)",
+          "87,5 % (7/8 часть)"
+        ],
         "wrongWhy": [
           "3,125% — bu 40 soatdan keyin yemirilmasdan QOLGAN yadrolar ulushi!",
           "93,75% = 15/16 — 4 ta yarim davrga (32 soatga) to‘g‘ri keladi.",
           "87,5% = 7/8 — dastlabki 24 soatdagi yemirilgan ulush."
+        ],
+        "wrongWhyRu": [
+          "3,125% — это доля ядер, ОСТАВШИХСЯ нераспавшимися через 40 часов!",
+          "93,75% = 15/16 соответствует 4 периодам полураспада (32 часам).",
+          "87,5% = 7/8 — доля, распавшаяся за первые 24 часа."
         ]
       }
     ]
@@ -703,9 +1223,17 @@
       "tier": "intermediate",
       "difficulty": "medium",
       "prompt": "Butun olam tortishish qonuni F = G·m₁m₂ / r² dagi gravitatsiya doimiysi G ning Xalqaro birliklar tizimi (SI) asosiy birliklaridagi o‘lchamligini toping.",
+      "promptRu": "Найдите размерность гравитационной постоянной G из закона всемирного тяготения F = G·m₁m₂ / r² в основных единицах Международной системы единиц (СИ).",
       "answer": "m³ · kg⁻¹ · s⁻²",
+      "answerRu": "m³ · kg⁻¹ · s⁻²",
       "why": "G = F·r² / (m₁m₂) ⇒ [G] = (kg·m·s⁻² · m²) / kg² = m³·kg⁻¹·s⁻².",
+      "whyRu": "Выражаем G из закона тяготения: G = F·r² / (m₁m₂) ⇒ [G] = (kg·m·s⁻² · m²) / kg² = m³·kg⁻¹·s⁻².",
       "wrong": [
+        "m² · kg⁻² · s⁻²",
+        "m³ · kg · s⁻²",
+        "m · kg⁻¹ · s⁻²"
+      ],
+      "wrongRu": [
         "m² · kg⁻² · s⁻²",
         "m³ · kg · s⁻²",
         "m · kg⁻¹ · s⁻²"
@@ -714,6 +1242,11 @@
         "Nyuton tarkibidagi kg·m dan foydalanilmagan.",
         "Maxrajdagi kg² bilan suratdagi kg qisqarganda kg⁻¹ bo‘lishi shart.",
         "r² ning m² ko‘paytmasi inobatga olinmagan."
+      ],
+      "wrongWhyRu": [
+        "Не учтены множители kg·m, входящие в определение ньютона.",
+        "После сокращения kg в числителе и kg² в знаменателе обязательно должно остаться kg⁻¹.",
+        "Не учтён множитель m² от r²."
       ]
     },
     {
@@ -721,9 +1254,17 @@
       "tier": "national_certificate",
       "difficulty": "hard",
       "prompt": "To‘g‘ri to‘rtburchak shaklidagi plastinaning bo‘yi a = (20,0 ± 0,2) sm va eni b = (10,0 ± 0,2) sm aniqlikda o‘lchandi. Plastina yuzasi S = a·b ni bilvosita hisoblashdagi nisbiy noaniqlik ε_S ni toping.",
+      "promptRu": "Длина прямоугольной пластины измерена как a = (20,0 ± 0,2) см, а ширина как b = (10,0 ± 0,2) см. Найдите относительную погрешность ε_S косвенного вычисления площади пластины S = a·b.",
       "answer": "3 %",
+      "answerRu": "3 %",
       "why": "Ko‘paytmada nisbiy noaniqliklar qo‘shiladi: ε_a = (0,2 / 20,0)·100% = 1%; ε_b = (0,2 / 10,0)·100% = 2%. Demak ε_S = ε_a + ε_b = 1% + 2% = 3%.",
+      "whyRu": "При умножении относительные погрешности складываются: ε_a = (0,2 / 20,0)·100% = 1%; ε_b = (0,2 / 10,0)·100% = 2%. Значит ε_S = ε_a + ε_b = 1% + 2% = 3%.",
       "wrong": [
+        "2 %",
+        "0,4 %",
+        "1,5 %"
+      ],
+      "wrongRu": [
         "2 %",
         "0,4 %",
         "1,5 %"
@@ -732,6 +1273,11 @@
         "Faqat bitta tomonning nisbiy noaniqligi olingan.",
         "Absolyut noaniqliklar 0,2 + 0,2 = 0,4 sm ni to‘g‘ridan-to‘g‘ri foiz deb yozib bo‘lmaydi.",
         "Ko‘paytmada nisbiy noaniqliklarning o‘rtachasi emas, yig‘indisi olinadi."
+      ],
+      "wrongWhyRu": [
+        "Учтена относительная погрешность только одной стороны.",
+        "Сумму абсолютных погрешностей 0,2 + 0,2 = 0,4 см нельзя напрямую записывать как проценты.",
+        "При произведении берётся сумма относительных погрешностей, а не их среднее значение."
       ]
     },
     {
@@ -739,9 +1285,17 @@
       "tier": "advanced",
       "difficulty": "medium",
       "prompt": "Arqon bilan tortilayotgan chanaga gorizontga α = 37° burchak ostida yo‘nalgan F = 50 N kuch ta’sir etmoqda (sin 37° = 0,6; cos 37° = 0,8). Ushbu kuchning gorizontal tortuvchi F_x va vertikal ko‘taruvchi F_y tashkil etuvchilarini toping.",
+      "promptRu": "На санки, которые тянут за верёвку, действует сила F = 50 N под углом α = 37° к горизонту (sin 37° = 0,6; cos 37° = 0,8). Найдите горизонтальную тянущую F_x и вертикальную поднимающую F_y составляющие этой силы.",
       "answer": "F_x = 40 N ; F_y = 30 N",
+      "answerRu": "F_x = 40 N ; F_y = 30 N",
       "why": "Gorizontal o‘q α = 37° burchakka yopishgan: F_x = F·cos 37° = 50 · 0,8 = 40 N; vertikal o‘q esa qarshida yotadi: F_y = F·sin 37° = 50 · 0,6 = 30 N (Pifagor: 40² + 30² = 50²).",
+      "whyRu": "Горизонтальная ось прилежит к углу α = 37°: F_x = F·cos 37° = 50 · 0,8 = 40 N; вертикальная ось противолежит углу: F_y = F·sin 37° = 50 · 0,6 = 30 N (теорема Пифагора: 40² + 30² = 50²).",
       "wrong": [
+        "F_x = 30 N ; F_y = 40 N",
+        "F_x = 25 N ; F_y = 25 N",
+        "F_x = 40 N ; F_y = 10 N"
+      ],
+      "wrongRu": [
         "F_x = 30 N ; F_y = 40 N",
         "F_x = 25 N ; F_y = 25 N",
         "F_x = 40 N ; F_y = 10 N"
@@ -750,6 +1304,11 @@
         "cos 37° va sin 37° o‘rni almashtirib qo‘yilgan.",
         "Kuch gorizontal va vertikal o‘qlarga teng ikkiga bo‘linmaydi (α ≠ 45°, va hatto 45° da ham 35,4 N dan bo‘ladi!).",
         "Vertikal tashkil etuvchi F − F_x = 50 − 40 = 10 N deb chiziqli ayirish orqali topilmaydi!"
+      ],
+      "wrongWhyRu": [
+        "cos 37° и sin 37° перепутаны местами.",
+        "Сила не делится поровну между осями (α ≠ 45°, да и при 45° составляющие равны по 35,4 N!).",
+        "Вертикальную составляющую нельзя находить линейным вычитанием F − F_x = 50 − 40 = 10 N!"
       ]
     },
     {
@@ -757,9 +1316,17 @@
       "tier": "national_certificate",
       "difficulty": "hard",
       "prompt": "Yerdan gorizontga α = 30° burchak ostida otilgan jismning parvoz traektoriyasi eng yuqori cho‘qqisidagi kinetik energiyasi boshlang‘ich kinetik energiyasining necha foizini tashkil etadi? (Havo qarshiligi yo‘q)",
+      "promptRu": "Сколько процентов от начальной кинетической энергии составляет кинетическая энергия тела, брошенного с земли под углом α = 30° к горизонту, в наивысшей точке его траектории полёта? (Сопротивлением воздуха пренебречь)",
       "answer": "75 %",
+      "answerRu": "75 %",
       "why": "Cho‘qqida vertikal tezlik v_y = 0 bo‘lib, faqat gorizontal tezlik qoladi: v_min = v₀·cos30° = (√3 / 2)v₀. Demak E_k,min / E_k0 = cos²30° = 3/4 = 75% (qolgan 25% potensial energiyaga o‘tgan!).",
+      "whyRu": "В верхней точке вертикальная скорость v_y = 0, остаётся только горизонтальная: v_min = v₀·cos30° = (√3 / 2)v₀. Значит E_k,min / E_k0 = cos²30° = 3/4 = 75% (остальные 25% перешли в потенциальную энергию!).",
       "wrong": [
+        "0 %",
+        "25 %",
+        "86,6 %"
+      ],
+      "wrongRu": [
         "0 %",
         "25 %",
         "86,6 %"
@@ -768,6 +1335,11 @@
         "0% faqat vertikal yuqoriga (α = 90°) otilgan jism cho‘qqisida bo‘ladi; qiya otilganda v_x ≠ 0 saqlanadi!",
         "25% = sin²30° — bu cho‘qqidagi POTENSIAL energiya E_p ulushi, kinetik energiya emas!",
         "86,6% = cos30° — tezlik nisbati kvadratga ko‘tarilmagan."
+      ],
+      "wrongWhyRu": [
+        "0% бывает лишь в вершине при броске вертикально вверх (α = 90°); при броске под углом сохраняется v_x ≠ 0!",
+        "25% = sin²30° — это доля ПОТЕНЦИАЛЬНОЙ энергии E_p в вершине, а не кинетической!",
+        "86,6% = cos30° — отношение скоростей не возведено в квадрат."
       ]
     },
     {
@@ -775,9 +1347,17 @@
       "tier": "advanced",
       "difficulty": "medium",
       "prompt": "Silliq gorizontal stolda vaznsiz cho‘zilmas ip bilan bog‘langan m₁ = 2 kg va m₂ = 3 kg massali ikkita brusok turibdi. Oldingi m₂ brusokka gorizontal F = 25 N tortish kuchi qo‘yilsa, brusoklarni bog‘lovchi ipning taranglik kuchi T ni toping.",
+      "promptRu": "На гладком горизонтальном столе стоят два бруска массами m₁ = 2 kg и m₂ = 3 kg, связанные невесомой нерастяжимой нитью. К переднему бруску m₂ приложена горизонтальная тянущая сила F = 25 N. Найдите силу натяжения T соединяющей их нити.",
       "answer": "10 N",
+      "answerRu": "10 N",
       "why": "Tizimning umumiy tezlanishi a = F / (m₁ + m₂) = 25 / (2 + 3) = 5 m/s². Orqadagi m₁ = 2 kg brusokni faqat ip tortayotgani uchun T = m₁ · a = 2 · 5 = 10 N!",
+      "whyRu": "Общее ускорение системы a = F / (m₁ + m₂) = 25 / (2 + 3) = 5 m/s². Задний брусок m₁ = 2 kg тянет только нить, поэтому T = m₁ · a = 2 · 5 = 10 N!",
       "wrong": [
+        "25 N",
+        "15 N",
+        "12,5 N"
+      ],
+      "wrongRu": [
         "25 N",
         "15 N",
         "12,5 N"
@@ -786,6 +1366,11 @@
         "25 N butun tizimga qo‘yilgan tashqi kuch; uning bir qismi m₂ ni tezlatishga sarflanadi.",
         "15 N = m₂·a — bu m₂ brusokka ta’sir etuvchi natijaviy kuch (F − T), ip tarangligi emas.",
         "Massalar teng bo‘lmagani uchun kuch teng ikkiga bo‘linmaydi."
+      ],
+      "wrongWhyRu": [
+        "25 N — внешняя сила, приложенная ко всей системе; часть её идёт на разгон m₂.",
+        "15 N = m₂·a — равнодействующая сила на брусок m₂ (F − T), а не натяжение нити.",
+        "Поскольку массы не равны, сила не делится ровно пополам."
       ]
     },
     {
@@ -793,9 +1378,17 @@
       "tier": "aplus_challenge",
       "difficulty": "hard",
       "prompt": "Yer sirti yaqinidagi past aylanma orbitada uchayotgan birinchi sun’iy yo‘ldoshning chiziqli tezligi v₁ = 8 km/s ga teng (Yer radiusi R). Yer sirtidan h = 3R balandlikdagi aylana orbitada harakatlanayotgan ikkinchi sun’iy yo‘ldoshning orbital tezligi v ni toping.",
+      "promptRu": "Линейная скорость первого искусственного спутника на низкой круговой орбите вблизи поверхности Земли равна v₁ = 8 km/s (радиус Земли R). Найдите орбитальную скорость v второго спутника на круговой орбите на высоте h = 3R над поверхностью Земли.",
       "answer": "4 km/s",
+      "answerRu": "4 km/s",
       "why": "Markazdan masofa r = R + h = R + 3R = 4R (3R emas, 4R!). Orbital tezlik v = √(GM / r) = v₁·√(R / r) = 8 · √(1 / 4) = 8 / 2 = 4 km/s.",
+      "whyRu": "Расстояние до центра Земли r = R + h = R + 3R = 4R (именно 4R, а не 3R!). Орбитальная скорость v = √(GM / r) = v₁·√(R / r) = 8 · √(1 / 4) = 8 / 2 = 4 km/s.",
       "wrong": [
+        "2 km/s",
+        "4,62 km/s",
+        "1 km/s"
+      ],
+      "wrongRu": [
         "2 km/s",
         "4,62 km/s",
         "1 km/s"
@@ -804,6 +1397,11 @@
         "2 km/s = 8 / 4 — ildiz olinmasdan R / (4R) ga to‘g‘ridan-to‘g‘ri ko‘paytirilganda chiqadi.",
         "4,62 km/s = 8 / √3 — Yer markazigacha masofa r = R + 3R = 4R o‘rniga faqat balandlik h = 3R olinganda chiqadi!",
         "1 km/s = 8 / 2³ — masofa nisbati noto‘g‘ri darajaga oshirilgan."
+      ],
+      "wrongWhyRu": [
+        "2 km/s = 8 / 4 — умножение выполнено напрямую на R / (4R) без извлечения корня.",
+        "4,62 km/s = 8 / √3 — вместо расстояния до центра Земли r = R + 3R = 4R взята только высота h = 3R!",
+        "1 km/s = 8 / 2³ — отношение расстояний возведено в неверную степень."
       ]
     },
     {
@@ -811,17 +1409,30 @@
       "tier": "advanced",
       "difficulty": "medium",
       "prompt": "Yopiq idishdagi o‘zgarmas massali ideal gaz 1→2 izoxorik qizdirishda bosimi 3 marta oshirildi, so‘ngra 2→3 izotermik kengayishda hajmi 2 marta oshirildi. Yakuniy p₃ bosim boshlang‘ich p₁ bosimdan necha marta katta?",
+      "promptRu": "Давление идеального газа постоянной массы в закрытом сосуде при изохорном нагревании 1→2 увеличили в 3 раза, а затем при изотермическом расширении 2→3 его объём увеличили в 2 раза. Во сколько раз конечное давление p₃ больше начального давления p₁?",
       "answer": "1,5 marta",
+      "answerRu": "1,5 раза",
       "why": "1→2 da p₂ = 3p₁. 2→3 izotermik jarayonda Boyl–Mariott qonunidan p₃·(2V₂) = p₂·V₂ ⇒ p₃ = p₂ / 2 = 3p₁ / 2 = 1,5p₁.",
+      "whyRu": "На участке 1→2: p₂ = 3p₁. При изотермическом процессе 2→3 по закону Бойля–Мариотта p₃·(2V₂) = p₂·V₂ ⇒ p₃ = p₂ / 2 = 3p₁ / 2 = 1,5p₁.",
       "wrong": [
         "6 marta",
         "3 marta",
         "0,67 marta"
       ],
+      "wrongRu": [
+        "6 раз",
+        "3 раза",
+        "0,67 раза"
+      ],
       "wrongWhy": [
         "Izotermik kengayishda hajm 2 marta oshganda bosim 2 marta ko‘paymaydi, 2 marta kamayadi.",
         "Ikkinchi jarayondagi bosim kamayishi hisobga olinmagan.",
         "2 / 3 teskari nisbat olingan."
+      ],
+      "wrongWhyRu": [
+        "При изотермическом расширении в 2 раза давление не растёт в 2 раза, а уменьшается в 2 раза.",
+        "Не учтено падение давления во втором процессе.",
+        "Взято обратное отношение 2 / 3."
       ]
     },
     {
@@ -829,9 +1440,17 @@
       "tier": "aplus_challenge",
       "difficulty": "hard",
       "prompt": "Miqdori ν = 2 mol bo‘lgan bir atomli ideal gaz o‘zgarmas bosim ostida (p = const) kengayib, harorati ΔT = 50 K ga ko‘tarildi. Ushbu jarayonda gazga berilgan jami issiqlik miqdori Q ni toping (R = 8,31 J/(mol·K)).",
+      "promptRu": "Одноатомный идеальный газ количеством ν = 2 mol расширился при постоянном давлении (p = const), и его температура повысилась на ΔT = 50 K. Найдите полное количество теплоты Q, переданное газу в этом процессе (R = 8,31 J/(mol·K)).",
       "answer": "2077,5 J",
+      "answerRu": "2077,5 J",
       "why": "Bir atomli gaz uchun izobarik jarayonda ΔU = (3/2)νRΔT va A = νRΔT, demak Q = ΔU + A = (5/2)νRΔT = 2,5 · 2 · 8,31 · 50 = 250 · 8,31 = 2077,5 J.",
+      "whyRu": "Для одноатомного газа в изобарном процессе ΔU = (3/2)νRΔT и A = νRΔT, значит Q = ΔU + A = (5/2)νRΔT = 2,5 · 2 · 8,31 · 50 = 250 · 8,31 = 2077,5 J.",
       "wrong": [
+        "1246,5 J",
+        "831,0 J",
+        "2908,5 J"
+      ],
+      "wrongRu": [
         "1246,5 J",
         "831,0 J",
         "2908,5 J"
@@ -840,6 +1459,11 @@
         "1246,5 J = (3/2)νRΔT — bu faqat ichki energiya o‘zgarishi ΔU, gaz bajargan A = 831 J ish qo‘shilmagan!",
         "831,0 J = νRΔT — bu faqat gazning tashqi kuchlarga qarshi bajargan ishi A.",
         "2908,5 J = (7/2)νRΔT ikki atomli gaz formulasiga tegishli."
+      ],
+      "wrongWhyRu": [
+        "1246,5 J = (3/2)νRΔT — это только изменение внутренней энергии ΔU без учёта работы газа A = 831 J!",
+        "831,0 J = νRΔT — это только работа A, совершённая газом против внешних сил.",
+        "2908,5 J = (7/2)νRΔT относится к формуле для двухатомного газа."
       ]
     },
     {
@@ -847,9 +1471,17 @@
       "tier": "national_certificate",
       "difficulty": "hard",
       "prompt": "Uzunligi l₀ = 3 m va ko‘ndalang kesim yuzi S = 15 mm² bo‘lgan po‘lat simga (Yung moduli E = 200 GPa) F = 1,8 kN cho‘zuvchi kuch qo‘yildi. Elastik deformatsiya chegarasida simdagi mexanik kuchlanish σ va absolyut uzayish Δl ni toping.",
+      "promptRu": "К стальной проволоке длиной l₀ = 3 m и площадью поперечного сечения S = 15 mm² (модуль Юнга E = 200 GPa) приложили растягивающую силу F = 1,8 kN. В пределах упругой деформации найдите механическое напряжение σ и абсолютное удлинение Δl проволоки.",
       "answer": "σ = 120 MPa ; Δl = 1,8 mm",
+      "answerRu": "σ = 120 MPa ; Δl = 1,8 mm",
       "why": "Mexanik kuchlanish σ = F / S = 1800 N / (15·10⁻⁶ m²) = 120·10⁶ Pa = 120 MPa. Guk qonunidan Δl = (σ / E)·l₀ = (120·10⁶ / 200·10⁹) · 3 m = 0,6·10⁻³ · 3 m = 1,8·10⁻³ m = 1,8 mm.",
+      "whyRu": "Механическое напряжение σ = F / S = 1800 N / (15·10⁻⁶ m²) = 120·10⁶ Pa = 120 MPa. По закону Гука Δl = (σ / E)·l₀ = (120·10⁶ / 200·10⁹) · 3 m = 0,6·10⁻³ · 3 m = 1,8·10⁻³ m = 1,8 mm.",
       "wrong": [
+        "σ = 120 MPa ; Δl = 0,6 mm",
+        "σ = 12 MPa ; Δl = 1,8 mm",
+        "σ = 120 MPa ; Δl = 18 mm"
+      ],
+      "wrongRu": [
         "σ = 120 MPa ; Δl = 0,6 mm",
         "σ = 12 MPa ; Δl = 1,8 mm",
         "σ = 120 MPa ; Δl = 18 mm"
@@ -858,6 +1490,11 @@
         "0,6·10⁻³ — bu nisbiy uzayish ε, uni sim uzunligi l₀ = 3 m ga ko‘paytirish shart!",
         "1800 / 15 = 120 bo‘lib, o‘nlik daraja kamaytirilganda 12 MPa chiqadi.",
         "GPa (10⁹ Pa) va MPa (10⁶ Pa) darajalari nisbatida 10⁻² olinganda 18 mm chiqadi."
+      ],
+      "wrongWhyRu": [
+        "0,6·10⁻³ — это относительное удлинение ε; его обязательно нужно умножить на длину проволоки l₀ = 3 m!",
+        "1800 / 15 = 120; 12 MPa получается из-за потери десятичного разряда.",
+        "18 mm возникает из-за ошибки в отношении порядков GPa (10⁹ Pa) и MPa (10⁶ Pa), если взять 10⁻²."
       ]
     },
     {
@@ -865,9 +1502,17 @@
       "tier": "aplus_challenge",
       "difficulty": "hard",
       "prompt": "Sig‘imi C₁ = 6 μF bo‘lgan kondensator U₀ = 100 V kuchlanishgacha zaryadlanib tok manbaidan uzildi va zaryadlanmagan C₂ = 4 μF sig‘imli kondensatorga PARALLEL ulandi. Tizimda qaror topgan yakuniy kuchlanish U ni toping.",
+      "promptRu": "Конденсатор ёмкостью C₁ = 6 μF зарядили до напряжения U₀ = 100 V, отключили от источника тока и соединили ПАРАЛЛЕЛЬНО с незаряженным конденсатором ёмкостью C₂ = 4 μF. Найдите установившееся в системе конечное напряжение U.",
       "answer": "60 V",
+      "answerRu": "60 V",
       "why": "Boshlang‘ich zaryad q₀ = C₁U₀ = 600 μC saqlanadi. Parallel ulangach umumiy sig‘im C_um = C₁ + C₂ = 10 μF bo‘ladi, demak umumiy kuchlanish U = q₀ / (C₁ + C₂) = 600 / 10 = 60 V!",
+      "whyRu": "Начальный заряд q₀ = C₁U₀ = 600 μC сохраняется. После параллельного соединения общая ёмкость C_общ = C₁ + C₂ = 10 μF, следовательно общее напряжение U = q₀ / (C₁ + C₂) = 600 / 10 = 60 V!",
       "wrong": [
+        "100 V",
+        "50 V",
+        "40 V"
+      ],
+      "wrongRu": [
         "100 V",
         "50 V",
         "40 V"
@@ -876,6 +1521,11 @@
         "Kondensator manbadan uzilgani uchun zaryad bir qismi C₂ ga oqib o‘tadi va kuchlanish 100 V bo‘lib qolmaydi.",
         "50 V faqat ikkala kondensator sig‘imi o‘zaro teng (C₁ = C₂) bo‘lgandagina chiqadi.",
         "40 V = C₂/(C₁+C₂)·U₀ nisbatda C₁ va C₂ o‘rni almashib ketgan."
+      ],
+      "wrongWhyRu": [
+        "Так как конденсатор отключён от источника, часть заряда перетекает на C₂ и напряжение не остаётся 100 V.",
+        "50 V получается только при равенстве ёмкостей обоих конденсаторов (C₁ = C₂).",
+        "40 V = C₂/(C₁+C₂)·U₀ — в отношении перепутаны местами C₁ и C₂."
       ]
     },
     {
@@ -883,9 +1533,17 @@
       "tier": "national_certificate",
       "difficulty": "hard",
       "prompt": "Tomoni a = 10 sm bo‘lgan kvadrat shakldagi N = 50 o‘ramli yassi sim ramka induksiyasi B = 0,8 T bo‘lgan bir jinsli magnit maydonda induksiya chiziqlariga tik holatdan parallel holatgacha Δt = 0,02 s ichida burildi. Ramkada hosil bo‘lgan o‘rtacha induksiya EYuKini toping.",
+      "promptRu": "Плоская квадратная проволочная рамка со стороной a = 10 см, содержащая N = 50 витков, в однородном магнитном поле с индукцией B = 0,8 T повернулась за Δt = 0,02 s из положения перпендикулярно линиям индукции в положение параллельно им. Найдите среднюю ЭДС индукции, возникшую в рамке.",
       "answer": "20 V",
+      "answerRu": "20 V",
       "why": "Yuza S = (0,1 m)² = 0,01 m². Dastlabki oqim Φ₁ = B·S = 0,008 Wb, oxirgi oqim Φ₂ = 0. Faradey qonunidan ℰ_o‘rt = N·|ΔΦ| / Δt = 50 · 0,008 / 0,02 = 0,4 / 0,02 = 20 V.",
+      "whyRu": "Площадь S = (0,1 m)² = 0,01 m². Начальный поток Φ₁ = B·S = 0,008 Wb, конечный Φ₂ = 0. По закону Фарадея ℰ_ср = N·|ΔΦ| / Δt = 50 · 0,008 / 0,02 = 0,4 / 0,02 = 20 V.",
       "wrong": [
+        "0,4 V",
+        "200 V",
+        "4 V"
+      ],
+      "wrongRu": [
         "0,4 V",
         "200 V",
         "4 V"
@@ -894,6 +1552,11 @@
         "0,4 V o‘ramlar soni N = 50 ko‘paytirilmaganda (yoki Δt ga bo‘linmaganda) chiqadi.",
         "a = 10 sm yuzasini 0,1 m² deb olish o‘n barobar katta 200 V beradi.",
         "Δt = 0,02 s o‘rniga 0,1 s bo‘linganda 4 V chiqadi."
+      ],
+      "wrongWhyRu": [
+        "0,4 V получается, если не умножить на число витков N = 50 (или не разделить на Δt).",
+        "Ошибочное принятие площади квадрата со стороной a = 10 см равной 0,1 m² завышает ответ в 10 раз (200 V).",
+        "4 V получается при делении на 0,1 s вместо Δt = 0,02 s."
       ]
     },
     {
@@ -901,9 +1564,17 @@
       "tier": "national_certificate",
       "difficulty": "hard",
       "prompt": "Ideal pasaytiruvchi transformatorning birlamchi chulg‘ami U₁ = 200 V o‘zgaruvchan kuchlanish tarmog‘iga ulangan, o‘ramlar soni nisbati N₁ / N₂ = 4 ga teng. Ikkilamchi chulg‘amga aktiv qarshiligi R = 6 Ω va induktiv qarshiligi X_L = 8 Ω bo‘lgan g‘altak ulansa, ikkilamchi chulg‘amdagi effektiv tok kuchi I₂ ni toping.",
+      "promptRu": "Первичная обмотка идеального понижающего трансформатора подключена к сети переменного напряжения U₁ = 200 V, отношение числа витков N₁ / N₂ = 4. Найдите действующую силу тока I₂ во вторичной обмотке, если к ней подключена катушка с активным сопротивлением R = 6 Ω и индуктивным сопротивлением X_L = 8 Ω.",
       "answer": "5 A",
+      "answerRu": "5 A",
       "why": "Ikkilamchi kuchlanish U₂ = U₁ · (N₂ / N₁) = 200 / 4 = 50 V. G‘altakning to‘la impedansi Z = √(R² + X_L²) = √(6² + 8²) = 10 Ω. Effektiv tok I₂ = U₂ / Z = 50 V / 10 Ω = 5 A.",
+      "whyRu": "Вторичное напряжение U₂ = U₁ · (N₂ / N₁) = 200 / 4 = 50 V. Полное сопротивление (импеданс) катушки Z = √(R² + X_L²) = √(6² + 8²) = 10 Ω. Действующий ток I₂ = U₂ / Z = 50 V / 10 Ω = 5 A.",
       "wrong": [
+        "3,57 A",
+        "8,33 A",
+        "20 A"
+      ],
+      "wrongRu": [
         "3,57 A",
         "8,33 A",
         "20 A"
@@ -912,6 +1583,11 @@
         "3,57 A = 50 / (6 + 8) — aktiv va induktiv qarshiliklarni Pifagor o‘rniga oddiy algebraik (14 Ω) qo‘shishdan chiqadi!",
         "8,33 A = 50 / 6 — induktiv qarshilik X_L = 8 Ω e’tiborga olinmaganda chiqadi.",
         "20 A = 200 / 10 — transformator kuchlanishni 4 marta pasaytirgani inobatga olinmagan."
+      ],
+      "wrongWhyRu": [
+        "3,57 A = 50 / (6 + 8) — активное и индуктивное сопротивления сложены алгебраически (14 Ω) вместо сложения по Пифагору!",
+        "8,33 A = 50 / 6 — не учтено индуктивное сопротивление X_L = 8 Ω.",
+        "20 A = 200 / 10 — не учтено, что трансформатор понижает напряжение в 4 раза."
       ]
     },
     {
@@ -919,17 +1595,30 @@
       "tier": "intermediate",
       "difficulty": "medium",
       "prompt": "Bir joyda kichik tebranishlar bajarayotgan birinchi matematik mayatnik 12 soniyada 6 ta to‘la tebranish, ikkinchisi esa xuddi shu vaqtda 12 ta to‘la tebranish bajardi. Birinchi mayatnik ipi ikkinchisinikidan necha marta uzun?",
+      "promptRu": "Первый математический маятник, совершающий малые колебания в данном месте, за 12 секунд сделал 6 полных колебаний, а второй за то же время — 12 полных колебаний. Во сколько раз нить первого маятника длиннее нити второго?",
       "answer": "4 marta",
+      "answerRu": "4 раза",
       "why": "T₁ = 12 / 6 = 2 s, T₂ = 12 / 12 = 1 s ⇒ T₁ / T₂ = 2. T = 2π√(l/g) formulasidan l₁ / l₂ = (T₁ / T₂)² = 2² = 4 marta.",
+      "whyRu": "T₁ = 12 / 6 = 2 s, T₂ = 12 / 12 = 1 s ⇒ T₁ / T₂ = 2. Из формулы T = 2π√(l/g) получаем l₁ / l₂ = (T₁ / T₂)² = 2² = 4 раза.",
       "wrong": [
         "2 marta",
         "0,25 marta",
         "16 marta"
       ],
+      "wrongRu": [
+        "2 раза",
+        "0,25 раза",
+        "16 раз"
+      ],
       "wrongWhy": [
         "Davr √l ga proporsional bo‘lgani uchun davr 2 marta farq qilsa, uzunlik 2² = 4 marta farq qiladi.",
         "Sezilarli sekin tebranayotgan birinchi mayatnikning ipi qisqaroq emas, uzunroq bo‘ladi.",
         "2⁴ = 16 ortiqcha kvadratga oshirish natijasidir."
+      ],
+      "wrongWhyRu": [
+        "Так как период пропорционален √l, при отличии периодов в 2 раза длины отличаются в 2² = 4 раза.",
+        "У первого маятника, колеблющегося заметно медленнее, нить длиннее, а не короче.",
+        "2⁴ = 16 — результат лишнего возведения в квадрат."
       ]
     },
     {
@@ -937,9 +1626,17 @@
       "tier": "national_certificate",
       "difficulty": "hard",
       "prompt": "Ideal LC tebranish konturidagi maksimal tok kuchi I_m = 0,2 A, kondensator qoplamasidagi maksimal zaryad esa q_m = 4 μC ga teng. Ushbu kontur rezonansda qabul qiladigan elektromagnit to‘lqinning vakuumdagi to‘lqin uzunligini toping (c = 3·10⁸ m/s, π ≈ 3,14).",
+      "promptRu": "В идеальном колебательном LC-контуре максимальная сила тока равна I_m = 0,2 A, а максимальный заряд на обкладке конденсатора q_m = 4 μC. Найдите длину электромагнитной волны в вакууме, принимаемой этим контуром в резонансе (c = 3·10⁸ m/s, π ≈ 3,14).",
       "answer": "37,68 km",
+      "answerRu": "37,68 km",
       "why": "I_m = ω·q_m ⇒ ω = 0,2 / (4·10⁻⁶) = 5·10⁴ rad/s. Davr T = 2π / ω, to‘lqin uzunligi λ = c·T = (3·10⁸ · 6,28) / (5·10⁴) = 6000 · 6,28 = 37 680 m = 37,68 km.",
+      "whyRu": "I_m = ω·q_m ⇒ ω = 0,2 / (4·10⁻⁶) = 5·10⁴ rad/s. Период T = 2π / ω, длина волны λ = c·T = (3·10⁸ · 6,28) / (5·10⁴) = 6000 · 6,28 = 37 680 m = 37,68 km.",
       "wrong": [
+        "6,00 km",
+        "18,84 km",
+        "3,77 km"
+      ],
+      "wrongRu": [
         "6,00 km",
         "18,84 km",
         "3,77 km"
@@ -948,6 +1645,11 @@
         "6,00 km = c / ω — siklik chastota ω va chiziqli chastota f = ω/(2π) orasidagi 2π ko‘paytuvchisi qoldirib ketilgan!",
         "2π o‘rniga π ko‘paytirilganda 18,84 km chiqadi.",
         "O‘nlik daraja 10⁴ o‘rniga 10⁵ ga bo‘lingan."
+      ],
+      "wrongWhyRu": [
+        "6,00 km = c / ω — пропущен множитель 2π между циклической частотой ω и линейной частотой f = ω/(2π)!",
+        "18,84 km получается при умножении на π вместо 2π.",
+        "Десятичный порядок разделён на 10⁵ вместо 10⁴."
       ]
     },
     {
@@ -955,9 +1657,17 @@
       "tier": "advanced",
       "difficulty": "medium",
       "prompt": "Tinch turgan lift shiftiga osilgan matematik mayatnikning kichik tebranishlar davri T₀ = 1,8 s ga teng. Lift a = 5,625 m/s² o‘zgarmas tezlanish bilan vertikal YUQORIGA ko‘tarila boshlaganda mayatnikning tebranish davri T necha soniya bo‘ladi? (g = 10 m/s²)",
+      "promptRu": "Период малых колебаний математического маятника, подвешенного к потолку неподвижного лифта, равен T₀ = 1,8 s. Чему станет равен период колебаний маятника T (в секундах), когда лифт начнёт подниматься вертикально ВВЕРХ с постоянным ускорением a = 5,625 m/s²? (g = 10 m/s²)",
       "answer": "1,44 s",
+      "answerRu": "1,44 s",
       "why": "Lift a = 5,625 m/s² tezlanish bilan yuqoriga ko‘tarilganda effektiv og‘irlik tezlanishi g_eff = g + a = 10 + 5,625 = 15,625 m/s². T / T₀ = √(g / g_eff) = √(10 / 15,625) = √(16 / 25) = 4 / 5 = 0,8. Demak T = 0,8 · 1,8 s = 1,44 s!",
+      "whyRu": "При подъёме лифта вверх с ускорением a = 5,625 m/s² эффективное ускорение тяжести g_эфф = g + a = 10 + 5,625 = 15,625 m/s². T / T₀ = √(g / g_эфф) = √(10 / 15,625) = √(16 / 25) = 4 / 5 = 0,8. Значит T = 0,8 · 1,8 s = 1,44 s!",
       "wrong": [
+        "2,25 s",
+        "1,80 s",
+        "1,15 s"
+      ],
+      "wrongRu": [
         "2,25 s",
         "1,80 s",
         "1,15 s"
@@ -966,6 +1676,11 @@
         "2,25 s = 1,8 / 0,8 — yuqoriga tezlanishda mayatnik sekinlashmaydi, aksincha tezroq tebranib davri QISQARADI!",
         "1,80 s faqat lift tekis (a = 0) harakatlanganda saqlanib qoladi (prujinali mayatnikdagina davr o‘zgarmasdi!).",
         "1,15 s = 1,8 · (10 / 15,625) — kvadrat ildiz olinmasdan to‘g‘ridan-to‘g‘ri ko‘paytirilganda chiqadi."
+      ],
+      "wrongWhyRu": [
+        "2,25 s = 1,8 / 0,8 — при ускорении вверх маятник не замедляется, а наоборот колеблется быстрее и период УМЕНЬШАЕТСЯ!",
+        "1,80 s сохраняется только при равномерном движении лифта (a = 0) (неизменным оставался бы период пружинного маятника!).",
+        "1,15 s = 1,8 · (10 / 15,625) — умножение выполнено напрямую без извлечения квадратного корня."
       ]
     },
     {
@@ -973,17 +1688,30 @@
       "tier": "intermediate",
       "difficulty": "medium",
       "prompt": "Yig‘uvchi yupqa linzadan d = 15 sm masofada turgan shamning aniq haqiqiy tasviri linza ortida f = 30 sm masofadagi ekranda hosil bo‘ldi. Linzaning optik kuchi D ni toping.",
+      "promptRu": "Чёткое действительное изображение свечи, стоящей на расстоянии d = 15 см от тонкой собирающей линзы, получилось на экране на расстоянии f = 30 см за линзой. Найдите оптическую силу D линзы.",
       "answer": "+10 dptr",
+      "answerRu": "+10 дптр",
       "why": "Metrda d = 0,15 m va f = 0,30 m. D = 1/F = 1/d + 1/f = 1/0,15 + 1/0,30 = (2 + 1) / 0,30 = 3 / 0,30 = +10 dptr.",
+      "whyRu": "В метрах d = 0,15 m и f = 0,30 m. D = 1/F = 1/d + 1/f = 1/0,15 + 1/0,30 = (2 + 1) / 0,30 = 3 / 0,30 = +10 дптр.",
       "wrong": [
         "+0,1 dptr",
         "+3,33 dptr",
         "+6,67 dptr"
       ],
+      "wrongRu": [
+        "+0,1 дптр",
+        "+3,33 дптр",
+        "+6,67 дптр"
+      ],
       "wrongWhy": [
         "+0,1 sm⁻¹ santimetrda hisoblangan qiymat (F = 10 sm), dioptriya uchun metrda olish shart!",
         "+3,33 dptr = 1/0,15 − 1/0,30 — haqiqiy tasvirda kasrlar ayirilmaydi, qo‘shiladi.",
         "+6,67 dptr faqat 1/d hadining o‘zi."
+      ],
+      "wrongWhyRu": [
+        "+0,1 см⁻¹ — значение, вычисленное в сантиметрах (F = 10 см); для диоптрий расстояния нужно переводить в метры!",
+        "+3,33 дптр = 1/0,15 − 1/0,30 — при действительном изображении дроби складываются, а не вычитаются.",
+        "+6,67 дптр — только одно слагаемое 1/d."
       ]
     },
     {
@@ -991,9 +1719,17 @@
       "tier": "national_certificate",
       "difficulty": "hard",
       "prompt": "Optik hodisalar va ularning muhandislikdagi tatbiqi o‘rtasidagi to‘g‘ri moslikni aniqlang: 1) To‘la ichki qaytish; 2) Yupqa parda interferensiyasi; 3) Yorug‘likning qutblanishi. A) Fotoapparat obyektivlaridagi aks qaytarishni kamaytiruvchi («yorituvchi») qatlam; B) Optik tolali yuqori tezlikli internet liniyasi; C) Suyuq kristall (LCD) ekranlar va yaltirashga qarshi ko‘zoynaklar.",
+      "promptRu": "Установите правильное соответствие между оптическими явлениями и их инженерными применениями: 1) Полное внутреннее отражение; 2) Интерференция в тонких плёнках; 3) Поляризация света. A) Просветляющее покрытие на объективах фотоаппаратов, уменьшающее отражение; B) Высокоскоростные волоконно-оптические линии интернета; C) Жидкокристаллические (LCD) экраны и антибликовые очки.",
       "answer": "1-B, 2-A, 3-C",
+      "answerRu": "1-B, 2-A, 3-C",
       "why": "Optik tola to‘la ichki qaytish (1-B), obyektivdagi λ/4 qoplama yupqa parda interferension so‘ndirishi (2-A), LCD displey va baliqchi ko‘zoynagi esa qutblanish (3-C) asosida ishlaydi.",
+      "whyRu": "Оптоволокно работает на полном внутреннем отражении (1-B), покрытие толщиной λ/4 на объективах — на интерференционном гашении в тонких плёнках (2-A), а LCD-дисплеи и поляризационные очки — на поляризации света (3-C).",
       "wrong": [
+        "1-A, 2-B, 3-C",
+        "1-B, 2-C, 3-A",
+        "1-C, 2-A, 3-B"
+      ],
+      "wrongRu": [
         "1-A, 2-B, 3-C",
         "1-B, 2-C, 3-A",
         "1-C, 2-A, 3-B"
@@ -1002,6 +1738,11 @@
         "Optik tolada interferensiya emas, o‘zak-qobiq chegarasida to‘la ichki qaytish ishlatiladi.",
         "LCD ekranlarda yupqa parda emas, kesishtirilgan polyaroidlar ishlaydi.",
         "To‘la ichki qaytish va qutblanish tatbiqlari almashtirib yuborilgan."
+      ],
+      "wrongWhyRu": [
+        "В оптоволокне используется полное внутреннее отражение на границе сердцевина–оболочка, а не интерференция.",
+        "В LCD-экранах работают скрещённые поляроиды, а не тонкие плёнки.",
+        "Применения полного внутреннего отражения и поляризации перепутаны местами."
       ]
     },
     {
@@ -1009,17 +1750,30 @@
       "tier": "advanced",
       "difficulty": "medium",
       "prompt": "Egrilik radiusi R = 30 sm bo‘lgan botiq sferik ko‘zgudan d = 10 sm masofada balandligi h = 3 sm bo‘lgan buyum joylashgan. Hosil bo‘lgan tasvirning turi, ko‘zgugacha masofasi |f| va balandligi H ni aniqlang.",
+      "promptRu": "Предмет высотой h = 3 см расположен на расстоянии d = 10 см от вогнутого сферического зеркала с радиусом кривизны R = 30 см. Определите тип полученного изображения, расстояние до зеркала |f| и высоту изображения H.",
       "answer": "Mavhum, to‘g‘ri ; |f| = 30 sm ; H = 9 sm",
+      "answerRu": "Мнимое, прямое ; |f| = 30 см ; H = 9 см",
       "why": "Botiq ko‘zgu fokusi F = R / 2 = +15 sm. Buyum fokus ichida (d = 10 sm < 15 sm): 1/f = 1/15 − 1/10 = (2 − 3)/30 = −1/30 ⇒ f = −30 sm (ko‘zgu ortida mavhum, to‘g‘ri!). Kattalashtirish Γ = |−30| / 10 = 3 ⇒ H = 3 · 3 sm = 9 sm.",
+      "whyRu": "Фокус вогнутого зеркала F = R / 2 = +15 см. Предмет внутри фокуса (d = 10 см < 15 см): 1/f = 1/15 − 1/10 = (2 − 3)/30 = −1/30 ⇒ f = −30 см (за зеркалом — мнимое, прямое!). Увеличение Γ = |−30| / 10 = 3 ⇒ H = 3 · 3 см = 9 см.",
       "wrong": [
         "Haqiqiy, teskari ; |f| = 6 sm ; H = 1,8 sm",
         "Mavhum, to‘g‘ri ; |f| = 15 sm ; H = 4,5 sm",
         "Haqiqiy, teskari ; |f| = 30 sm ; H = 9 sm"
       ],
+      "wrongRu": [
+        "Действительное, перевёрнутое ; |f| = 6 см ; H = 1,8 см",
+        "Мнимое, прямое ; |f| = 15 см ; H = 4,5 см",
+        "Действительное, перевёрнутое ; |f| = 30 см ; H = 9 см"
+      ],
       "wrongWhy": [
         "6 sm qavariq ko‘zgu (F = −15 sm: 1/f = −1/15 − 1/10 = −5/30) uchun chiqadigan kichraygan tasvirdir.",
         "15 sm egrilik radiusi R = 30 sm ni fokus masofasi F deb ishlatishdan (1/30 − 1/10 = −2/30) kelib chiqadi!",
         "d < F bo‘lganda qaytgan nurlar ko‘zgu oldida tarqalib ketadi, ularning davomi ko‘zgu ortida MAVHUM to‘g‘ri tasvir beradi."
+      ],
+      "wrongWhyRu": [
+        "6 см — уменьшенное изображение, получаемое в выпуклом зеркале (F = −15 см: 1/f = −1/15 − 1/10 = −5/30).",
+        "15 см возникает при подстановке радиуса кривизны R = 30 см вместо фокусного расстояния F (1/30 − 1/10 = −2/30)!",
+        "При d < F отражённые лучи расходятся перед зеркалом, и их продолжения дают за зеркалом МНИМОЕ прямое изображение."
       ]
     },
     {
@@ -1027,17 +1781,30 @@
       "tier": "national_certificate",
       "difficulty": "hard",
       "prompt": "Orbital stansiyaga nisbatan v = 0,8c o‘zgarmas tezlikda uchayotgan avtomatik zond stansiyadan L₀ = 24 yorug‘lik daqiqasi masofadagi nishonga yo‘naldi (masofa stansiya sanoq sistemasida o‘lchangan). Zondning O‘Z BORT SOATI bo‘yicha ushbu parvoz necha daqiqa davom etadi?",
+      "promptRu": "Автоматический зонд, летящий с постоянной скоростью v = 0,8c относительно орбитальной станции, направился к цели на расстоянии L₀ = 24 световых минут от станции (расстояние измерено в системе отсчёта станции). Сколько минут продлится этот полёт по СОБСТВЕННЫМ БОРТОВЫМ ЧАСАМ зонда?",
       "answer": "18 daqiqa",
+      "answerRu": "18 минут",
       "why": "Stansiya soati bo‘yicha parvoz Δt = L₀ / v = 24 / 0,8 = 30 daqiqa davom etadi. Zond bortidagi xususiy vaqt esa Δt₀ = Δt·√(1 − 0,8²) = 30 · 0,6 = 18 daqiqa! (Zond sistemasida masofa L = 24·0,6 = 14,4 yorug‘lik daqiqasiga qisqaradi: 14,4 / 0,8 = 18 daqiqa!)",
+      "whyRu": "По часам станции полёт длится Δt = L₀ / v = 24 / 0,8 = 30 минут. Собственное время на борту зонда равно Δt₀ = Δt·√(1 − 0,8²) = 30 · 0,6 = 18 минут! (В системе зонда расстояние сокращается до L = 24·0,6 = 14,4 световых минут: 14,4 / 0,8 = 18 минут!)",
       "wrong": [
         "30 daqiqa",
         "50 daqiqa",
         "14,4 daqiqa"
       ],
+      "wrongRu": [
+        "30 минут",
+        "50 минут",
+        "14,4 минуты"
+      ],
       "wrongWhy": [
         "30 daqiqa — stansiyadagi qo‘zg‘almas kuzatuvchi soati ko‘rsatgan vaqt, zond bort soati emas.",
         "50 daqiqa = 30 / 0,6 — xususiy vaqtni topishda ko‘paytirish o‘rniga bo‘lib yuborilgan.",
         "14,4 — zond sistemasidagi qisqargan masofa (yorug‘lik daqiqasida), uni yana 0,8c ga bo‘lish kerak."
+      ],
+      "wrongWhyRu": [
+        "30 минут — время по часам неподвижного наблюдателя на станции, а не по бортовым часам зонда.",
+        "50 минут = 30 / 0,6 — при нахождении собственного времени выполнено деление вместо умножения.",
+        "14,4 — сокращённое расстояние в системе зонда (в световых минутах); его нужно ещё разделить на 0,8c."
       ]
     },
     {
@@ -1045,9 +1812,17 @@
       "tier": "advanced",
       "difficulty": "medium",
       "prompt": "Zarracha qanday v tezlik bilan harakatlanganda uning relyativistik kinetik energiyasi tinchlikdagi energiyasining choragiga teng bo‘ladi (E_k = 0,25·mc²)?",
+      "promptRu": "С какой скоростью v должна двигаться частица, чтобы её релятивистская кинетическая энергия равнялась четверти её энергии покоя (E_k = 0,25·mc²)?",
       "answer": "0,6 c",
+      "answerRu": "0,6 c",
       "why": "E_k = (γ − 1)mc² = 0,25·mc² ⇒ γ = 1,25 = 5/4 ⇒ √(1 − v²/c²) = 4/5 = 0,8 ⇒ v/c = √(1 − 0,64) = 0,6 ⇒ v = 0,6c.",
+      "whyRu": "Из релятивистской формулы энергии: E_k = (γ − 1)mc² = 0,25·mc² ⇒ γ = 1,25 = 5/4 ⇒ √(1 − v²/c²) = 4/5 = 0,8 ⇒ v/c = √(1 − 0,64) = 0,6 ⇒ v = 0,6c.",
       "wrong": [
+        "0,707 c",
+        "0,5 c",
+        "0,8 c"
+      ],
+      "wrongRu": [
         "0,707 c",
         "0,5 c",
         "0,8 c"
@@ -1056,6 +1831,11 @@
         "0,707c = c/√2 klassik ½mv² = 0,25mc² tenglamadan chiqadi (relyativistik tezlikda klassik formula yaramaydi!).",
         "v = 0,5c da γ ≈ 1,155 va E_k ≈ 0,155·mc² bo‘ladi.",
         "v = 0,8c da γ = 5/3 va E_k = (2/3)mc² ≈ 0,67·mc² chiqadi."
+      ],
+      "wrongWhyRu": [
+        "0,707c = c/√2 следует из классического уравнения ½mv² = 0,25mc² (при релятивистских скоростях классическая формула неприменима!).",
+        "При v = 0,5c получаем γ ≈ 1,155 и E_k ≈ 0,155·mc².",
+        "При v = 0,8c получаем γ = 5/3 и E_k = (2/3)mc² ≈ 0,67·mc²."
       ]
     },
     {
@@ -1063,9 +1843,17 @@
       "tier": "aplus_challenge",
       "difficulty": "hard",
       "prompt": "Relyativistik zarrachaning tinchlikdagi energiyasi E₀ = m·c² = 5 MeV, uning impuls bilan yorug‘lik tezligi ko‘paytmasi esa p·c = 12 MeV ga teng. Zarrachaning to‘la relyativistik energiyasi E va kinetik energiyasi E_k ni toping.",
+      "promptRu": "Энергия покоя релятивистской частицы равна E₀ = m·c² = 5 MeV, а произведение её импульса на скорость света равно p·c = 12 MeV. Найдите полную релятивистскую энергию E и кинетическую энергию E_k частицы.",
       "answer": "E = 13 MeV ; E_k = 8 MeV",
+      "answerRu": "E = 13 MeV ; E_k = 8 MeV",
       "why": "Energiya-impuls invariantidan (5–12–13 Pifagor uchligi!): E = √(E₀² + (pc)²) = √(5² + 12²) = √(25 + 144) = 13 MeV. Kinetik energiya esa E_k = E − E₀ = 13 − 5 = 8 MeV!",
+      "whyRu": "Из инварианта энергия–импульс (пифагорова тройка 5–12–13!): E = √(E₀² + (pc)²) = √(5² + 12²) = √(25 + 144) = 13 MeV. Кинетическая энергия E_k = E − E₀ = 13 − 5 = 8 MeV!",
       "wrong": [
+        "E = 17 MeV ; E_k = 12 MeV",
+        "E = 13 MeV ; E_k = 13 MeV",
+        "E = 19,4 MeV ; E_k = 14,4 MeV"
+      ],
+      "wrongRu": [
         "E = 17 MeV ; E_k = 12 MeV",
         "E = 13 MeV ; E_k = 13 MeV",
         "E = 19,4 MeV ; E_k = 14,4 MeV"
@@ -1074,6 +1862,11 @@
         "E₀ va pc chiziqli emas, kvadratlar yig‘indisi ildizi E = √(E₀² + (pc)²) orqali qo‘shiladi!",
         "To‘la energiya E = 13 MeV tarkibida E₀ = 5 MeV tinchlik energiyasi bor, kinetik energiyani topish uchun uni ayirish shart!",
         "14,4 MeV = (pc)² / (2E₀) = 144 / 10 — bu faqat pc ≪ E₀ da ishlaydigan klassik formula, relyativistik sohada yaramaydi!"
+      ],
+      "wrongWhyRu": [
+        "E₀ и pc складываются не линейно, а как корень из суммы квадратов E = √(E₀² + (pc)²) !",
+        "В полную энергию E = 13 MeV входит энергия покоя E₀ = 5 MeV; чтобы найти кинетическую энергию, её нужно вычесть!",
+        "14,4 MeV = (pc)² / (2E₀) = 144 / 10 — классическая формула, верная только при pc ≪ E₀ и неприменимая в релятивистской области!"
       ]
     },
     {
@@ -1081,9 +1874,17 @@
       "tier": "aplus_challenge",
       "difficulty": "hard",
       "prompt": "Chiqish ishi A_ch = 2,2 eV bo‘lgan katodga energiyasi E_γ = 7,2 eV bo‘lgan monoxromatik fotonlar tushmoqda. Uchib chiqqan eng tez fotoelektronlar induksiyasi B = 1,5 mT bo‘lgan bir jinsli magnit maydonga induksiya chiziqlariga tik ravishda kirsa, qanday R radiusli aylana chizadi? (e = 1,6·10⁻¹⁹ C, m_e = 9·10⁻³¹ kg)",
+      "promptRu": "На катод с работой выхода A_вых = 2,2 eV падают монохроматические фотоны с энергией E_γ = 7,2 eV. По окружности какого радиуса R будут двигаться самые быстрые вылетевшие фотоэлектроны, влетев перпендикулярно линиям индукции в однородное магнитное поле с индукцией B = 1,5 mT? (e = 1,6·10⁻¹⁹ C, m_e = 9·10⁻³¹ kg)",
       "answer": "5 mm",
+      "answerRu": "5 mm",
       "why": "Eynshteyn tenglamasidan E_k,max = 7,2 − 2,2 = 5,0 eV = 8,0·10⁻¹⁹ J. Impuls p = √(2·m_e·E_k,max) = √(2 · 9·10⁻³¹ · 8·10⁻¹⁹) = √(144·10⁻⁵⁰) = 12·10⁻²⁵ kg·m/s. Siklotron radiusi R = p / (eB) = (12·10⁻²⁵) / (1,6·10⁻¹⁹ · 1,5·10⁻³) = 12·10⁻²⁵ / (2,4·10⁻²²) = 5·10⁻³ m = 5 mm!",
+      "whyRu": "Из уравнения Эйнштейна E_k,max = 7,2 − 2,2 = 5,0 eV = 8,0·10⁻¹⁹ J. Импульс p = √(2·m_e·E_k,max) = √(2 · 9·10⁻³¹ · 8·10⁻¹⁹) = √(144·10⁻⁵⁰) = 12·10⁻²⁵ kg·m/s. Циклотронный радиус R = p / (eB) = (12·10⁻²⁵) / (1,6·10⁻¹⁹ · 1,5·10⁻³) = 12·10⁻²⁵ / (2,4·10⁻²²) = 5·10⁻³ m = 5 mm!",
       "wrong": [
+        "10 mm",
+        "2,5 mm",
+        "50 mm"
+      ],
+      "wrongRu": [
         "10 mm",
         "2,5 mm",
         "50 mm"
@@ -1092,6 +1893,11 @@
         "p = √(2mE_k) dagi 2 ko‘paytuvchisi ikki marta qo‘llanganda yoki B yarmiga olinganda 10 mm chiqadi.",
         "2m_e·E_k da 2 tushirib qoldirilganda kichikroq radius chiqadi.",
         "1,5 mT ni 1,5·10⁻⁴ T deb o‘tkazish o‘n barobar katta 50 mm beradi."
+      ],
+      "wrongWhyRu": [
+        "10 mm получается при двукратном учёте множителя 2 в p = √(2mE_k) или уменьшении B вдвое.",
+        "Меньший радиус возникает, если пропустить множитель 2 в 2m_e·E_k.",
+        "Ошибочный перевод 1,5 mT как 1,5·10⁻⁴ T завышает ответ в 10 раз (50 mm)."
       ]
     },
     {
@@ -1099,9 +1905,17 @@
       "tier": "aplus_challenge",
       "difficulty": "hard",
       "prompt": "Bitta uran ²³⁵₉₂U yadrosi bo‘linganda E₁ = 200 MeV energiya ajralib chiqadi. Massasi m = 2,35 g bo‘lgan sof uran-235 izotopidagi barcha yadrolar to‘liq bo‘linganda necha gigajoul (1 GJ = 10⁹ J) energiya ajraladi? (1 eV = 1,6·10⁻¹⁹ J, N_A = 6·10²³ mol⁻¹)",
+      "promptRu": "При делении одного ядра урана ²³⁵₉₂U выделяется энергия E₁ = 200 MeV. Сколько гигаджоулей (1 GJ = 10⁹ J) энергии выделится при полном делении всех ядер в m = 2,35 g чистого изотопа урана-235? (1 eV = 1,6·10⁻¹⁹ J, N_A = 6·10²³ mol⁻¹)",
       "answer": "192 GJ",
+      "answerRu": "192 GJ",
       "why": "Modda miqdori ν = 2,35 g / (235 g/mol) = 0,01 mol. Yadrolar soni N = ν·N_A = 6·10²¹ ta. Bitta yadro energiyasi E₁ = 2·10⁸ · 1,6·10⁻¹⁹ = 3,2·10⁻¹¹ J. Jami energiya E = 6·10²¹ · 3,2·10⁻¹¹ = 19,2·10¹⁰ J = 192·10⁹ J = 192 GJ!",
+      "whyRu": "Количество вещества ν = 2,35 g / (235 g/mol) = 0,01 mol. Число ядер N = ν·N_A = 6·10²¹. Энергия одного ядра E₁ = 2·10⁸ · 1,6·10⁻¹⁹ = 3,2·10⁻¹¹ J. Полная энергия E = 6·10²¹ · 3,2·10⁻¹¹ = 19,2·10¹⁰ J = 192·10⁹ J = 192 GJ!",
       "wrong": [
+        "19,2 GJ",
+        "1920 GJ",
+        "32 GJ"
+      ],
+      "wrongRu": [
         "19,2 GJ",
         "1920 GJ",
         "32 GJ"
@@ -1110,6 +1924,11 @@
         "200 MeV ni 2·10⁷ eV deb olish o‘n barobar kam 19,2 GJ beradi.",
         "2,35 g ni 0,1 mol deb olish o‘n barobar ortiq 1920 GJ beradi.",
         "Avogadro sonidagi 6 ko‘paytuvchisi tushirib qoldirilganda 32 GJ chiqadi."
+      ],
+      "wrongWhyRu": [
+        "Ошибочный перевод 200 MeV как 2·10⁷ eV даёт в 10 раз меньшее значение 19,2 GJ.",
+        "Ошибочное принятие 2,35 g за 0,1 mol даёт в 10 раз большее значение 1920 GJ.",
+        "32 GJ получается, если пропустить множитель 6 в числе Авогадро."
       ]
     },
     {
@@ -1117,9 +1936,17 @@
       "tier": "national_certificate",
       "difficulty": "hard",
       "prompt": "Dastlab tinch turgan deyteriy va tritiy yadrolari ²₁H + ³₁H → ⁴₂He + ¹₀n termoyadro sinteziga kirishib, Q = 17,5 MeV umumiy kinetik energiya ajraldi. Alfa-zarra va neytron massalari nisbatini m_α / m_n = 4 deb olib, uchib chiqqan NEYTRONNING kinetik energiyasi E_k(n) ni toping.",
+      "promptRu": "Первоначально покоившиеся ядра дейтерия и трития вступили в реакцию термоядерного синтеза ²₁H + ³₁H → ⁴₂He + ¹₀n с выделением общей кинетической энергии Q = 17,5 MeV. Приняв отношение масс альфа-частицы и нейтрона m_α / m_n = 4, найдите кинетическую энергию вылетевшего НЕЙТРОНА E_k(n).",
       "answer": "14,0 MeV",
+      "answerRu": "14,0 MeV",
       "why": "Boshlang‘ich impuls nol bo‘lgani uchun p_n = p_α = p. Kinetik energiya E_k = p² / (2m) zarra massasiga TESKARI proporsional: E_k(n) / E_k(α) = m_α / m_n = 4. Demak neytron jami energiyaning 4 / (4 + 1) = 4/5 qismini oladi: E_k(n) = (4/5) · 17,5 = 14,0 MeV (α-zarra esa 3,5 MeV oladi!).",
+      "whyRu": "Так как начальный импульс равен нулю, p_n = p_α = p. Кинетическая энергия E_k = p² / (2m) ОБРАТНО пропорциональна массе частицы: E_k(n) / E_k(α) = m_α / m_n = 4. Значит нейтрон получает 4 / (4 + 1) = 4/5 всей энергии: E_k(n) = (4/5) · 17,5 = 14,0 MeV (а α-частица получает 3,5 MeV!).",
       "wrong": [
+        "3,5 MeV",
+        "8,75 MeV",
+        "13,125 MeV"
+      ],
+      "wrongRu": [
         "3,5 MeV",
         "8,75 MeV",
         "13,125 MeV"
@@ -1128,6 +1955,11 @@
         "3,5 MeV = (1/5)·17,5 MeV — bu og‘irroq alfa-zarraning kinetik energiyasi; yengil neytron ko‘proq energiya olib uchadi!",
         "8,75 MeV massalar farq qilgani sababli energiyani teng ikkiga bo‘lib bo‘lmasligini e’tiborsiz qoldiradi.",
         "13,125 MeV = (3/4)·17,5 — nisbatda yig‘indi 4 + 1 = 5 o‘rniga 4 ga bo‘lingan."
+      ],
+      "wrongWhyRu": [
+        "3,5 MeV = (1/5)·17,5 MeV — это кинетическая энергия более тяжёлой альфа-частицы; лёгкий нейтрон уносит большую часть энергии!",
+        "8,75 MeV не учитывает различие масс, из-за которого энергия не делится ровно пополам.",
+        "13,125 MeV = (3/4)·17,5 — в отношении выполнено деление на 4 вместо суммы 4 + 1 = 5."
       ]
     }
   ]

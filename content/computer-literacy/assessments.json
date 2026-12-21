@@ -1,93 +1,1848 @@
 {
   "modules": {
     "computer_m00": [
-      {"prompt":"Kutubxona kompyuterida ariza tayyorladingiz va ertaga davom etasiz. Qaysi tartib xavfsiz?","answer":"Hujjatni o‘zingizga ruxsat berilgan joyga saqlab, fayl nomi va manzilini tekshirish","why":"Saqlangan faylni topib davom ettirasiz, umumiy qurilmada qoladigan nusxani nazorat qilasiz.","wrong":["Hujjatni ochiq qoldirib, ekranni o‘chirish","Har ehtimolga qarshi parolni hujjat ichiga yozish","Faylni tasodifiy papkaga saqlash"],"wrongWhy":["Ochiq ishni boshqa odam ko‘rishi yoki yopib yuborishi mumkin.","Parolni hujjatga yozish hisobingizni xavfga qo‘yadi.","Manzilsiz saqlangan faylni ertaga topish qiyin bo‘ladi."]},
-      {"prompt":"Monitor quvvat chirog‘i yonadi, lekin ekran qora. Avval qaysi xavfsiz tekshiruvni bajarasiz?","answer":"Monitorning tanlangan kirish manbasi va video kabeli mahkam ulanganini ko‘rish","why":"Manba yoki bo‘sh kabel tasvir yo‘qligining odatiy va xavfsiz tekshiruvlaridir.","wrong":["Monitor qopqog‘ini ochib, ichki simlarni tortish","Tizim blokini darhol zavod sozlamasiga qaytarish","Ekranga kuchli bosish"],"wrongWhy":["Qurilma ichini ochish elektr va jihozga zarar xavfini tug‘diradi.","Zavod sozlamasi monitor tasviriga aloqasiz va ma’lumot yo‘qotishi mumkin.","Bosish displeyni shikastlashi mumkin."]},
-      {"prompt":"Yangi foydalanuvchi katta topshiriqdan cho‘chiyapti. Qaysi boshlash rejasi unga ko‘proq yordam beradi?","answer":"Vazifani kichik qadamlarga ajratib, birinchi kerakli amalni bajarish","why":"Kichik qadam vazifani boshqariladigan qiladi va natijani tekshirishga imkon beradi.","wrong":["Barcha dasturlarni birdan ochib, qaysi biri kerakligini keyin ko‘rish","Tushunmagan oynalarni ketma-ket yopish","Topshiriqni boshlamasdan qurilmani qayta-qayta o‘chirish"],"wrongWhy":["Ko‘p oynani birdan ochish chalkashlikni oshiradi.","Oynalarni tekshirmasdan yopish kerakli ishni yo‘qotishi mumkin.","Qayta-qayta o‘chirish vazifani rejalashtirmaydi va ishni uzadi."]},
-      {"prompt":"Yordamchi sizdan noutbuk parolini yuborishni so‘radi. Vazifani bajarishi uchun parol shart emas. Nima qilasiz?","answer":"Parolni bermasdan, muammoni tavsiflab, ruxsat berilgan yordam yo‘lidan foydalanish","why":"Muammo haqida ma’lumot berish yordam beradi; parol esa shaxsiy hisobga kirish imkonini beradi.","wrong":["Yordamchiga parolni vaqtincha yuborish","Parolni umumiy hujjatga yozib qo‘yish","Parolni ochiq ekranda ko‘rsatib, yordamchini kutish"],"wrongWhy":["Vaqtincha yuborilgan parol ham hisobni boshqaga ochadi.","Umumiy hujjatdagi parolni boshqalar ko‘rishi yoki ko‘chirishi mumkin.","Ekrandagi parolni yaqin atrofdagilar ko‘rib qolishi mumkin."]},
-      {"prompt":"Ish tayyor, ammo topshirishdan oldin nimani tekshirish foydali?","answer":"Fayl to‘g‘ri joyga saqlanganini va qayta ochilishini tekshirish","why":"Qayta ochish fayl nomi, manzili va saqlanishi to‘g‘ri ekanini tasdiqlaydi.","wrong":["Faqat oynani minimallashtirish","Hujjatni tekshirmasdan nomini o‘zgartirish","Kompyuter ishlayotgan bo‘lsa, saqlash shart emas deb hisoblash"],"wrongWhy":["Minimallashtirish faylni saqlamaydi.","Nomini o‘zgartirish tarkib to‘g‘ri saqlanganini ko‘rsatmaydi.","Ishlayotgan qurilma saqlanmagan o‘zgarishlarni avtomatik himoya qilmaydi."]}
+      {
+        "prompt": "Kutubxona kompyuterida ariza tayyorladingiz va ertaga davom etasiz. Qaysi tartib xavfsiz?",
+        "promptRu": "Вы подготовили заявление на компьютере в библиотеке и продолжите завтра. Какой порядок действий безопасен?",
+        "answer": "Hujjatni o‘zingizga ruxsat berilgan joyga saqlab, fayl nomi va manzilini tekshirish",
+        "answerRu": "Сохранить документ в разрешённом вам месте и проверить имя и расположение файла",
+        "why": "Saqlangan faylni topib davom ettirasiz, umumiy qurilmada qoladigan nusxani nazorat qilasiz.",
+        "whyRu": "Так вы легко найдёте файл для продолжения и будете контролировать копию на общем устройстве.",
+        "wrong": [
+          "Hujjatni ochiq qoldirib, ekranni o‘chirish",
+          "Har ehtimolga qarshi parolni hujjat ichiga yozish",
+          "Faylni tasodifiy papkaga saqlash"
+        ],
+        "wrongRu": [
+          "Оставить документ открытым и просто выключить экран",
+          "На всякий случай вписать пароль внутрь документа",
+          "Сохранить файл в случайную папку"
+        ],
+        "wrongWhy": [
+          "Ochiq ishni boshqa odam ko‘rishi yoki yopib yuborishi mumkin.",
+          "Parolni hujjatga yozish hisobingizni xavfga qo‘yadi.",
+          "Manzilsiz saqlangan faylni ertaga topish qiyin bo‘ladi."
+        ],
+        "wrongWhyRu": [
+          "Открытую работу может увидеть или закрыть другой человек.",
+          "Запись пароля в документ ставит вашу учётную запись под угрозу.",
+          "Без знания папки завтра будет трудно найти сохранённый файл."
+        ]
+      },
+      {
+        "prompt": "Monitor quvvat chirog‘i yonadi, lekin ekran qora. Avval qaysi xavfsiz tekshiruvni bajarasiz?",
+        "promptRu": "Индикатор питания монитора горит, но экран чёрный. Какую безопасную проверку сделать в первую очередь?",
+        "answer": "Monitorning tanlangan kirish manbasi va video kabeli mahkam ulanganini ko‘rish",
+        "answerRu": "Проверить выбранный источник сигнала на мониторе и плотность подключения видеокабеля",
+        "why": "Manba yoki bo‘sh kabel tasvir yo‘qligining odatiy va xavfsiz tekshiruvlaridir.",
+        "whyRu": "Неверный вход или отошедший кабель — частые причины отсутствия изображения, и их безопасно проверить.",
+        "wrong": [
+          "Monitor qopqog‘ini ochib, ichki simlarni tortish",
+          "Tizim blokini darhol zavod sozlamasiga qaytarish",
+          "Ekranga kuchli bosish"
+        ],
+        "wrongRu": [
+          "Вскрыть крышку монитора и подёргать внутренние провода",
+          "Сразу сбросить системный блок к заводским настройкам",
+          "Сильно надавить на экран"
+        ],
+        "wrongWhy": [
+          "Qurilma ichini ochish elektr va jihozga zarar xavfini tug‘diradi.",
+          "Zavod sozlamasi monitor tasviriga aloqasiz va ma’lumot yo‘qotishi mumkin.",
+          "Bosish displeyni shikastlashi mumkin."
+        ],
+        "wrongWhyRu": [
+          "Вскрытие устройства опасно поражением током и поломкой техники.",
+          "Заводской сброс не связан с сигналом монитора и может стереть данные.",
+          "Сильное нажатие способно повредить матрицу дисплея."
+        ]
+      },
+      {
+        "prompt": "Yangi foydalanuvchi katta topshiriqdan cho‘chiyapti. Qaysi boshlash rejasi unga ko‘proq yordam beradi?",
+        "promptRu": "Новый пользователь боится большой задачи. Какой план начала поможет ему лучше всего?",
+        "answer": "Vazifani kichik qadamlarga ajratib, birinchi kerakli amalni bajarish",
+        "answerRu": "Разбить задачу на небольшие шаги и выполнить первое нужное действие",
+        "why": "Kichik qadam vazifani boshqariladigan qiladi va natijani tekshirishga imkon beradi.",
+        "whyRu": "Небольшие шаги делают работу управляемой и позволяют проверять каждый промежуточный результат.",
+        "wrong": [
+          "Barcha dasturlarni birdan ochib, qaysi biri kerakligini keyin ko‘rish",
+          "Tushunmagan oynalarni ketma-ket yopish",
+          "Topshiriqni boshlamasdan qurilmani qayta-qayta o‘chirish"
+        ],
+        "wrongRu": [
+          "Открыть сразу все программы и потом разбираться, какая нужна",
+          "Закрывать подряд все незнакомые окна",
+          "Многократно перезагружать устройство, не начиная работу"
+        ],
+        "wrongWhy": [
+          "Ko‘p oynani birdan ochish chalkashlikni oshiradi.",
+          "Oynalarni tekshirmasdan yopish kerakli ishni yo‘qotishi mumkin.",
+          "Qayta-qayta o‘chirish vazifani rejalashtirmaydi va ishni uzadi."
+        ],
+        "wrongWhyRu": [
+          "Множество одновременно открытых окон только усиливает путаницу.",
+          "Закрытие окон без проверки может уничтожить нужную работу.",
+          "Постоянные перезагрузки не помогают спланировать задачу и прерывают процесс."
+        ]
+      },
+      {
+        "prompt": "Yordamchi sizdan noutbuk parolini yuborishni so‘radi. Vazifani bajarishi uchun parol shart emas. Nima qilasiz?",
+        "promptRu": "Помощник попросил прислать пароль от ноутбука, хотя для выполнения задачи пароль не нужен. Как поступить?",
+        "answer": "Parolni bermasdan, muammoni tavsiflab, ruxsat berilgan yordam yo‘lidan foydalanish",
+        "answerRu": "Не передавать пароль, а описать проблему и воспользоваться разрешённым способом помощи",
+        "why": "Muammo haqida ma’lumot berish yordam beradi; parol esa shaxsiy hisobga kirish imkonini beradi.",
+        "whyRu": "Описание неполадки помогает её решить, тогда как пароль открывает доступ к вашему личному аккаунту.",
+        "wrong": [
+          "Yordamchiga parolni vaqtincha yuborish",
+          "Parolni umumiy hujjatga yozib qo‘yish",
+          "Parolni ochiq ekranda ko‘rsatib, yordamchini kutish"
+        ],
+        "wrongRu": [
+          "Отправить помощнику пароль «на время»",
+          "Записать пароль в общий документ",
+          "Вывести пароль на открытый экран и ждать помощника"
+        ],
+        "wrongWhy": [
+          "Vaqtincha yuborilgan parol ham hisobni boshqaga ochadi.",
+          "Umumiy hujjatdagi parolni boshqalar ko‘rishi yoki ko‘chirishi mumkin.",
+          "Ekrandagi parolni yaqin atrofdagilar ko‘rib qolishi mumkin."
+        ],
+        "wrongWhyRu": [
+          "Даже временно переданный пароль открывает учётную запись постороннему.",
+          "Пароль в общем документе смогут увидеть или скопировать другие.",
+          "Открытый на экране пароль могут подсмотреть окружающие."
+        ]
+      },
+      {
+        "prompt": "Ish tayyor, ammo topshirishdan oldin nimani tekshirish foydali?",
+        "promptRu": "Работа готова — что полезно проверить перед сдачей?",
+        "answer": "Fayl to‘g‘ri joyga saqlanganini va qayta ochilishini tekshirish",
+        "answerRu": "Убедиться, что файл сохранён в нужном месте и корректно открывается повторно",
+        "why": "Qayta ochish fayl nomi, manzili va saqlanishi to‘g‘ri ekanini tasdiqlaydi.",
+        "whyRu": "Повторное открытие подтверждает правильность имени, расположения и сохранность файла.",
+        "wrong": [
+          "Faqat oynani minimallashtirish",
+          "Hujjatni tekshirmasdan nomini o‘zgartirish",
+          "Kompyuter ishlayotgan bo‘lsa, saqlash shart emas deb hisoblash"
+        ],
+        "wrongRu": [
+          "Просто свернуть окно программы",
+          "Переименовать документ без проверки",
+          "Решить, что сохранять не нужно, пока компьютер включён"
+        ],
+        "wrongWhy": [
+          "Minimallashtirish faylni saqlamaydi.",
+          "Nomini o‘zgartirish tarkib to‘g‘ri saqlanganini ko‘rsatmaydi.",
+          "Ishlayotgan qurilma saqlanmagan o‘zgarishlarni avtomatik himoya qilmaydi."
+        ],
+        "wrongWhyRu": [
+          "Сворачивание окна не сохраняет файл.",
+          "Переименование не подтверждает, что содержимое сохранилось правильно.",
+          "Включённый компьютер не гарантирует сохранность несохранённых правок."
+        ]
+      }
     ],
     "computer_m01": [
-      {"prompt":"Sizga kompyuterda ishlash kerak, lekin uni tez-tez turli xonalarga olib borasiz. Qaysi qurilma mos?","answer":"Batareyasi va ekrani ichiga o‘rnatilgan noutbuk","why":"Noutbuk ko‘chirish uchun mo‘ljallangan va alohida monitor talab qilmaydi.","wrong":["Doimiy stolga o‘rnatiladigan tizim bloki va alohida monitor","Faqat ish stoli monitori","Tarmoq routeri"],"wrongWhy":["Stol kompyuterini ko‘chirish qiyin va ko‘p qismlari bor.","Monitorning o‘zi dastur ishlatmaydi.","Router qurilmalarni tarmoqqa ulaydi, kompyuter o‘rnini bosmaydi."]},
-      {"prompt":"Noutbuk yoqiladi, biroq tasvir televizorda ko‘rinmaydi. Qaysi tekshiruvdan boshlaysiz?","answer":"Televizorda noutbuk ulangan HDMI kirishini tanlab, kabelni tekshirish","why":"To‘g‘ri kirish manbasi va mustahkam ulanish tashqi ekranga tasvir uzatish uchun kerak.","wrong":["Televizor ekranini ochib, plata ulanishlarini tekshirish","Noutbukdagi fayllarni o‘chirib tashlash","Karnay ovozini oshirish"],"wrongWhy":["Televizorni ochish xavfsiz emas va odatiy muammoni bartaraf etmaydi.","Fayllarni o‘chirish video ulanishiga ta’sir qilmaydi.","Ovoz balandligi tasvir manbasini tanlamaydi."]},
-      {"prompt":"Bir nechta ilova ochilganda kompyuter sekinlashadi, lekin hujjatlar diskda saqlanib turibdi. Qaysi qism ochiq ishlar uchun vaqtincha joy beradi?","answer":"RAM","why":"RAM ishlayotgan ilovalar va ularning faol ma’lumotlarini vaqtincha ushlab turadi.","wrong":["SSD yoki HDD","Monitor","Klaviatura"],"wrongWhy":["SSD/HDD fayllarni uzoq muddat saqlaydi; u RAM vazifasini bajarmaydi.","Monitor tasvirni ko‘rsatadi, ish ma’lumotlarini vaqtincha saqlamaydi.","Klaviatura matn va buyruq kiritadi."]},
-      {"prompt":"Rasmni qog‘ozga chiqarish kerak. Kompyuterda qaysi qo‘shimcha qurilma kerak bo‘ladi?","answer":"Printer","why":"Printer elektron hujjat yoki tasvirni qog‘ozga chiqaradi.","wrong":["Veb-kamera","Mikrofon","Router"],"wrongWhy":["Veb-kamera tasvirni kompyuterga kiritadi.","Mikrofon tovushni kiritadi.","Router tarmoq ulanishini ta’minlaydi."]},
-      {"prompt":"Sichqoncha USB portga ulangan, lekin kursor qimirlamayapti. Qaysi tekshiruv xavfsiz?","answer":"Sichqoncha ulagichini qayta mahkam ulab, boshqa USB portni sinash","why":"Port yoki bo‘sh ulagichni tekshirish oddiy va qurilmani ochishni talab qilmaydi.","wrong":["Tizim blokini ochib, plata ustidagi barcha kabellarni uzish","Ekranni bosib kursorni surish","Sichqonchani qattiq urish"],"wrongWhy":["Ichki kabellarni uzish yangi nosozlik yoki elektr xavfini keltirib chiqaradi.","Oddiy ekran sichqoncha boshqaruvini qabul qilmaydi.","Urilish qurilmani buzishi mumkin."]}
+      {
+        "prompt": "Sizga kompyuterda ishlash kerak, lekin uni tez-tez turli xonalarga olib borasiz. Qaysi qurilma mos?",
+        "promptRu": "Вам нужен компьютер для работы, который придётся часто переносить между разными комнатами. Какое устройство подойдёт?",
+        "answer": "Batareyasi va ekrani ichiga o‘rnatilgan noutbuk",
+        "answerRu": "Ноутбук со встроенным экраном и аккумулятором",
+        "why": "Noutbuk ko‘chirish uchun mo‘ljallangan va alohida monitor talab qilmaydi.",
+        "whyRu": "Ноутбук создан для переноски и не требует отдельного внешнего монитора.",
+        "wrong": [
+          "Doimiy stolga o‘rnatiladigan tizim bloki va alohida monitor",
+          "Faqat ish stoli monitori",
+          "Tarmoq routeri"
+        ],
+        "wrongRu": [
+          "Стационарный системный блок с отдельным монитором",
+          "Только настольный монитор",
+          "Сетевой роутер"
+        ],
+        "wrongWhy": [
+          "Stol kompyuterini ko‘chirish qiyin va ko‘p qismlari bor.",
+          "Monitorning o‘zi dastur ishlatmaydi.",
+          "Router qurilmalarni tarmoqqa ulaydi, kompyuter o‘rnini bosmaydi."
+        ],
+        "wrongWhyRu": [
+          "Настольный компьютер состоит из нескольких частей и неудобен для переноски.",
+          "Сам по себе монитор не запускает программы.",
+          "Роутер подключает устройства к сети, а не заменяет компьютер."
+        ]
+      },
+      {
+        "prompt": "Noutbuk yoqiladi, biroq tasvir televizorda ko‘rinmaydi. Qaysi tekshiruvdan boshlaysiz?",
+        "promptRu": "Ноутбук включается, но изображения на телевизоре нет. С какой проверки вы начнёте?",
+        "answer": "Televizorda noutbuk ulangan HDMI kirishini tanlab, kabelni tekshirish",
+        "answerRu": "Выбрать на телевизоре вход HDMI, к которому подключён ноутбук, и проверить кабель",
+        "why": "To‘g‘ri kirish manbasi va mustahkam ulanish tashqi ekranga tasvir uzatish uchun kerak.",
+        "whyRu": "Для передачи изображения на внешний экран важны правильно выбранный вход и надёжное подключение кабеля.",
+        "wrong": [
+          "Televizor ekranini ochib, plata ulanishlarini tekshirish",
+          "Noutbukdagi fayllarni o‘chirib tashlash",
+          "Karnay ovozini oshirish"
+        ],
+        "wrongRu": [
+          "Разобрать корпус телевизора и проверить контакты на плате",
+          "Удалить файлы на ноутбуке",
+          "Увеличить громкость динамиков"
+        ],
+        "wrongWhy": [
+          "Televizorni ochish xavfsiz emas va odatiy muammoni bartaraf etmaydi.",
+          "Fayllarni o‘chirish video ulanishiga ta’sir qilmaydi.",
+          "Ovoz balandligi tasvir manbasini tanlamaydi."
+        ],
+        "wrongWhyRu": [
+          "Разборка телевизора опасна и не нужна для обычной настройки подключения.",
+          "Удаление файлов не влияет на передачу видеосигнала.",
+          "Громкость звука не выбирает источник изображения."
+        ]
+      },
+      {
+        "prompt": "Bir nechta ilova ochilganda kompyuter sekinlashadi, lekin hujjatlar diskda saqlanib turibdi. Qaysi qism ochiq ishlar uchun vaqtincha joy beradi?",
+        "promptRu": "При открытии нескольких приложений компьютер замедляется, но документы остаются на диске. Какой компонент временно хранит данные открытых программ?",
+        "answer": "RAM",
+        "answerRu": "RAM (оперативная память)",
+        "why": "RAM ishlayotgan ilovalar va ularning faol ma’lumotlarini vaqtincha ushlab turadi.",
+        "whyRu": "RAM временно хранит запущенные программы и их активные рабочие данные.",
+        "wrong": [
+          "SSD yoki HDD",
+          "Monitor",
+          "Klaviatura"
+        ],
+        "wrongRu": [
+          "SSD или HDD",
+          "Монитор",
+          "Клавиатура"
+        ],
+        "wrongWhy": [
+          "SSD/HDD fayllarni uzoq muddat saqlaydi; u RAM vazifasini bajarmaydi.",
+          "Monitor tasvirni ko‘rsatadi, ish ma’lumotlarini vaqtincha saqlamaydi.",
+          "Klaviatura matn va buyruq kiritadi."
+        ],
+        "wrongWhyRu": [
+          "SSD и HDD служат для долговременного хранения файлов и не заменяют RAM.",
+          "Монитор отображает картинку, но не хранит рабочие данные программ.",
+          "Клавиатура предназначена для ввода текста и команд."
+        ]
+      },
+      {
+        "prompt": "Rasmni qog‘ozga chiqarish kerak. Kompyuterda qaysi qo‘shimcha qurilma kerak bo‘ladi?",
+        "promptRu": "Нужно распечатать изображение на бумаге. Какое дополнительное устройство понадобится?",
+        "answer": "Printer",
+        "answerRu": "Принтер",
+        "why": "Printer elektron hujjat yoki tasvirni qog‘ozga chiqaradi.",
+        "whyRu": "Принтер выводит электронные документы и изображения на бумагу.",
+        "wrong": [
+          "Veb-kamera",
+          "Mikrofon",
+          "Router"
+        ],
+        "wrongRu": [
+          "Веб-камера",
+          "Микрофон",
+          "Роутер"
+        ],
+        "wrongWhy": [
+          "Veb-kamera tasvirni kompyuterga kiritadi.",
+          "Mikrofon tovushni kiritadi.",
+          "Router tarmoq ulanishini ta’minlaydi."
+        ],
+        "wrongWhyRu": [
+          "Веб-камера вводит изображение в компьютер.",
+          "Микрофон предназначен для ввода звука.",
+          "Роутер обеспечивает сетевое подключение."
+        ]
+      },
+      {
+        "prompt": "Sichqoncha USB portga ulangan, lekin kursor qimirlamayapti. Qaysi tekshiruv xavfsiz?",
+        "promptRu": "Мышь подключена к USB-порту, но курсор не двигается. Какая проверка безопасна?",
+        "answer": "Sichqoncha ulagichini qayta mahkam ulab, boshqa USB portni sinash",
+        "answerRu": "Плотно переподключить разъём мыши и попробовать другой USB-порт",
+        "why": "Port yoki bo‘sh ulagichni tekshirish oddiy va qurilmani ochishni talab qilmaydi.",
+        "whyRu": "Проверка порта и разъёма проста и не требует вскрытия компьютера.",
+        "wrong": [
+          "Tizim blokini ochib, plata ustidagi barcha kabellarni uzish",
+          "Ekranni bosib kursorni surish",
+          "Sichqonchani qattiq urish"
+        ],
+        "wrongRu": [
+          "Открыть системный блок и отключить все кабели на материнской плате",
+          "Двигать курсор нажатиями на обычный экран",
+          "Сильно постучать мышью по столу"
+        ],
+        "wrongWhy": [
+          "Ichki kabellarni uzish yangi nosozlik yoki elektr xavfini keltirib chiqaradi.",
+          "Oddiy ekran sichqoncha boshqaruvini qabul qilmaydi.",
+          "Urilish qurilmani buzishi mumkin."
+        ],
+        "wrongWhyRu": [
+          "Отключение внутренних кабелей грозит новыми поломками и риском удара током.",
+          "Обычный несенсорный экран не заменяет управление мышью.",
+          "Удары могут сломать устройство."
+        ]
+      }
     ],
     "computer_m02": [
-      {"prompt":"Faylni belgilab, uni ochmasdan nomini o‘zgartirmoqchisiz. Qaysi amal mos?","answer":"Faylni bir marta tanlab, kontekst menyusidan Rename ni tanlash","why":"Bir marta bosish obyektni tanlaydi; Rename buyruği nomni tahrirlashga imkon beradi.","wrong":["Faylni ikki marta bosib ochish","Faylni papkaga sudrab ko‘chirish","Sichqoncha g‘ildiragini bosib turish"],"wrongWhy":["Ikki marta bosish ko‘pincha faylni ochadi.","Sudrash faylni ko‘chiradi, nomini tahrirlamaydi.","G‘ildirakni bosish odatda nomni o‘zgartirishni boshlamaydi."]},
-      {"prompt":"Stol ustidagi hujjatni Hujjatlar papkasiga ko‘chirmoqchisiz. Qaysi amal to‘g‘ri bajarilganini tekshirib beradi?","answer":"Faylni Hujjatlar papkasiga sudrab tashlab, keyin papkani ochib fayl borligini ko‘rish","why":"Sudrash ko‘chirishni bajaradi; papkani ochib tekshirish natijani tasdiqlaydi.","wrong":["Fayl nomini o‘qib, papkaga tegmaslik","Faylni ikki marta bosib ochish","Papka oynasini yopishdan oldin faylni belgilash"],"wrongWhy":["Nomini o‘qish fayl joylashuvini o‘zgartirmaydi.","Ochish faylni ko‘chirib joylamaydi.","Belgilashning o‘zi faylni papkaga olib bormaydi."]},
-      {"prompt":"Siz hujjatdagi noto‘g‘ri jumlani almashtiryapsiz. Qaysi ketma-ketlik boshqa matnni o‘chirish xavfini kamaytiradi?","answer":"Avval jumlani belgilang, so‘ng yangi jumlani kiriting","why":"Belgilangan qism almashtiriladi; tasodifan boshqa matn o‘chib ketmaydi.","wrong":["Kursor qayerdaligini tekshirmay butun jumlani yozishni boshlash","Backspace ni uzoq bosib, keyin yangi matn yozish","Ctrl+A ni bosib, darhol yozish"],"wrongWhy":["Kursor boshqa joyda bo‘lsa, matn noto‘g‘ri joyga qo‘shiladi.","Backspace ortiqcha belgilarni ham o‘chirib yuborishi mumkin.","Ctrl+A butun hujjatni belgilashi mumkin."]},
-      {"prompt":"Klaviatura tilini almashtirgach, ayrim belgilar kutilmagan joyda chiqyapti. Nima qilish kerak?","answer":"Kiritish tili va klaviatura joylashuvini tekshirib, keraklisini tanlash","why":"Faol joylashuv belgilarning qaysi tugmaga mos kelishini belgilaydi.","wrong":["Matn shriftini kattalashtirish","Monitor aniqligini o‘zgartirish","Fayl kengaytmasini almashtirish"],"wrongWhy":["Shrift belgilar joylashuvini o‘zgartirmaydi.","Ekran aniqligi terilayotgan belgiga ta’sir qilmaydi.","Kengaytma fayl turini ko‘rsatadi, klaviatura tilini emas."]},
-      {"prompt":"Umumiy kompyuterda hisobingizga kirish parolini kiritish kerak. Qaysi odat xavfsizroq?","answer":"Parolni klaviaturadan kiritib, umumiy clipboardga nusxalamaslik","why":"Parol clipboard tarixida yoki keyingi foydalanuvchiga ko‘rinib qolmaydi.","wrong":["Parolni vaqtincha matn hujjatida yozib qo‘yish","Parolni clipboardga nusxalab, ish tugagach ham qoldirish","Parolni brauzer manzil satriga kiritish"],"wrongWhy":["Umumiy hujjatdagi maxfiy matnni boshqalar ko‘rishi mumkin.","Clipboard keyin ham maxfiy ma’lumotni saqlab qolishi mumkin.","Manzil satri parol kiritish uchun mo‘ljallanmagan va tarixda qolishi mumkin."]}
+      {
+        "prompt": "Faylni belgilab, uni ochmasdan nomini o‘zgartirmoqchisiz. Qaysi amal mos?",
+        "promptRu": "Вы хотите переименовать файл, не открывая его. Какое действие подходит?",
+        "answer": "Faylni bir marta tanlab, kontekst menyusidan Rename ni tanlash",
+        "answerRu": "Выделить файл одним щелчком и выбрать Rename в контекстном меню",
+        "why": "Bir marta bosish obyektni tanlaydi; Rename buyruği nomni tahrirlashga imkon beradi.",
+        "whyRu": "Один щелчок выделяет объект, а команда Rename позволяет изменить имя.",
+        "wrong": [
+          "Faylni ikki marta bosib ochish",
+          "Faylni papkaga sudrab ko‘chirish",
+          "Sichqoncha g‘ildiragini bosib turish"
+        ],
+        "wrongRu": [
+          "Дважды щёлкнуть по файлу, чтобы открыть его",
+          "Перетащить файл в другую папку",
+          "Удерживать колёсико мыши"
+        ],
+        "wrongWhy": [
+          "Ikki marta bosish ko‘pincha faylni ochadi.",
+          "Sudrash faylni ko‘chiradi, nomini tahrirlamaydi.",
+          "G‘ildirakni bosish odatda nomni o‘zgartirishni boshlamaydi."
+        ],
+        "wrongWhyRu": [
+          "Двойной щелчок обычно открывает файл.",
+          "Перетаскивание перемещает файл, а не переименовывает его.",
+          "Нажатие колёсика не запускает переименование."
+        ]
+      },
+      {
+        "prompt": "Stol ustidagi hujjatni Hujjatlar papkasiga ko‘chirmoqchisiz. Qaysi amal to‘g‘ri bajarilganini tekshirib beradi?",
+        "promptRu": "Нужно перенести документ с рабочего стола в папку «Документы». Какое действие позволит также убедиться в результате?",
+        "answer": "Faylni Hujjatlar papkasiga sudrab tashlab, keyin papkani ochib fayl borligini ko‘rish",
+        "answerRu": "Перетащить файл в папку «Документы», затем открыть папку и убедиться, что файл там",
+        "why": "Sudrash ko‘chirishni bajaradi; papkani ochib tekshirish natijani tasdiqlaydi.",
+        "whyRu": "Перетаскивание перемещает файл, а открытие папки подтверждает успех.",
+        "wrong": [
+          "Fayl nomini o‘qib, papkaga tegmaslik",
+          "Faylni ikki marta bosib ochish",
+          "Papka oynasini yopishdan oldin faylni belgilash"
+        ],
+        "wrongRu": [
+          "Прочитать имя файла и не трогать папку",
+          "Открыть файл двойным щелчком",
+          "Просто выделить файл перед закрытием окна"
+        ],
+        "wrongWhy": [
+          "Nomini o‘qish fayl joylashuvini o‘zgartirmaydi.",
+          "Ochish faylni ko‘chirib joylamaydi.",
+          "Belgilashning o‘zi faylni papkaga olib bormaydi."
+        ],
+        "wrongWhyRu": [
+          "Чтение имени не меняет расположение файла.",
+          "Открытие файла не перемещает его в другую папку.",
+          "Одно лишь выделение не переносит файл."
+        ]
+      },
+      {
+        "prompt": "Siz hujjatdagi noto‘g‘ri jumlani almashtiryapsiz. Qaysi ketma-ketlik boshqa matnni o‘chirish xavfini kamaytiradi?",
+        "promptRu": "Вы заменяете ошибочное предложение в документе. Какой порядок снизит риск случайно стереть другой текст?",
+        "answer": "Avval jumlani belgilang, so‘ng yangi jumlani kiriting",
+        "answerRu": "Сначала выделить нужное предложение, затем ввести новое",
+        "why": "Belgilangan qism almashtiriladi; tasodifan boshqa matn o‘chib ketmaydi.",
+        "whyRu": "Заменится ровно выделенный фрагмент, не затрагивая остальной текст.",
+        "wrong": [
+          "Kursor qayerdaligini tekshirmay butun jumlani yozishni boshlash",
+          "Backspace ni uzoq bosib, keyin yangi matn yozish",
+          "Ctrl+A ni bosib, darhol yozish"
+        ],
+        "wrongRu": [
+          "Начать печатать, не проверив положение курсора",
+          "Долго удерживать Backspace, а затем набрать новый текст",
+          "Нажать Ctrl+A и сразу начать печатать"
+        ],
+        "wrongWhy": [
+          "Kursor boshqa joyda bo‘lsa, matn noto‘g‘ri joyga qo‘shiladi.",
+          "Backspace ortiqcha belgilarni ham o‘chirib yuborishi mumkin.",
+          "Ctrl+A butun hujjatni belgilashi mumkin."
+        ],
+        "wrongWhyRu": [
+          "Если курсор стоит в другом месте, текст вставится не туда.",
+          "Удержание Backspace легко сотрёт лишние символы.",
+          "Ctrl+A выделяет весь документ целиком."
+        ]
+      },
+      {
+        "prompt": "Klaviatura tilini almashtirgach, ayrim belgilar kutilmagan joyda chiqyapti. Nima qilish kerak?",
+        "promptRu": "После переключения языка клавиатуры некоторые символы печатаются не на тех клавишах. Что нужно сделать?",
+        "answer": "Kiritish tili va klaviatura joylashuvini tekshirib, keraklisini tanlash",
+        "answerRu": "Проверить язык ввода и раскладку клавиатуры и выбрать нужную",
+        "why": "Faol joylashuv belgilarning qaysi tugmaga mos kelishini belgilaydi.",
+        "whyRu": "Активная раскладка определяет, какие символы соответствуют клавишам.",
+        "wrong": [
+          "Matn shriftini kattalashtirish",
+          "Monitor aniqligini o‘zgartirish",
+          "Fayl kengaytmasini almashtirish"
+        ],
+        "wrongRu": [
+          "Увеличить размер шрифта текста",
+          "Изменить разрешение монитора",
+          "Поменять расширение файла"
+        ],
+        "wrongWhy": [
+          "Shrift belgilar joylashuvini o‘zgartirmaydi.",
+          "Ekran aniqligi terilayotgan belgiga ta’sir qilmaydi.",
+          "Kengaytma fayl turini ko‘rsatadi, klaviatura tilini emas."
+        ],
+        "wrongWhyRu": [
+          "Шрифт не меняет раскладку символов.",
+          "Разрешение экрана не влияет на вводимые символы.",
+          "Расширение определяет тип файла, а не язык клавиатуры."
+        ]
+      },
+      {
+        "prompt": "Umumiy kompyuterda hisobingizga kirish parolini kiritish kerak. Qaysi odat xavfsizroq?",
+        "promptRu": "На общем компьютере нужно ввести пароль от своего аккаунта. Какая привычка безопаснее?",
+        "answer": "Parolni klaviaturadan kiritib, umumiy clipboardga nusxalamaslik",
+        "answerRu": "Ввести пароль с клавиатуры и не копировать его в общий буфер обмена (clipboard)",
+        "why": "Parol clipboard tarixida yoki keyingi foydalanuvchiga ko‘rinib qolmaydi.",
+        "whyRu": "Так пароль не останется в истории буфера обмена для следующего пользователя.",
+        "wrong": [
+          "Parolni vaqtincha matn hujjatida yozib qo‘yish",
+          "Parolni clipboardga nusxalab, ish tugagach ham qoldirish",
+          "Parolni brauzer manzil satriga kiritish"
+        ],
+        "wrongRu": [
+          "Временно записать пароль в текстовом документе",
+          "Скопировать пароль в буфер обмена и оставить там после завершения работы",
+          "Ввести пароль в адресную строку браузера"
+        ],
+        "wrongWhy": [
+          "Umumiy hujjatdagi maxfiy matnni boshqalar ko‘rishi mumkin.",
+          "Clipboard keyin ham maxfiy ma’lumotni saqlab qolishi mumkin.",
+          "Manzil satri parol kiritish uchun mo‘ljallanmagan va tarixda qolishi mumkin."
+        ],
+        "wrongWhyRu": [
+          "Текст в документе на общем компьютере могут увидеть посторонние.",
+          "Буфер обмена может сохранить секретный текст и после ухода.",
+          "Адресная строка не предназначена для паролей и сохраняет историю."
+        ]
+      }
     ],
     "computer_m03": [
-      {"prompt":"Brauzer va hujjat oynasi ochiq. Brauzerga tez qaytish uchun qaysi amal qulay?","answer":"Alt+Tab orqali ochiq oynalar orasidan brauzerni tanlash","why":"Alt+Tab oynalar almashuvini ochadi.","wrong":["Windows+L bilan ekran qulflash","Ctrl+S bilan hujjatni saqlash","Caps Lock ni bosish"],"wrongWhy":["Windows+L ish joyini qulflaydi, brauzerga o‘tmaydi.","Ctrl+S hujjatni saqlaydi, oynani almashtirmaydi.","Caps Lock harf holatini o‘zgartiradi."]},
-      {"prompt":"Settings ilovasini ochib, ekran sozlamasini topishingiz kerak. Qaysi boshlanish mos?","answer":"Windows+I ni bosib Settings ni ochish","why":"Windows+I Windows sozlamalarini ochadi; keyin System va Display ni tanlash mumkin.","wrong":["Ctrl+C ni bosib, menyuni kutish","Recycle Bin ni ochish","Alt+F4 ni bosish"],"wrongWhy":["Ctrl+C tanlangan matn yoki faylni nusxalaydi.","Recycle Bin o‘chirilgan fayllarni boshqaradi.","Alt+F4 faol oynani yopadi."]},
-      {"prompt":"Umumiy noutbukdan bir necha daqiqaga turib ketasiz, ish ochiq qolishi kerak. Qaysi amal mos?","answer":"Windows+L bilan ekran va hisobni qulflash","why":"Qulflash sessiyani saqlaydi va ekranga ruxsatsiz kirishni to‘sadi.","wrong":["Sign out qilib barcha ilovalarni yopish","Shut down qilib qurilmani o‘chirish","Brauzer oynasini minimallashtirib ketish"],"wrongWhy":["Sign out ochiq sessiyani tugatadi; qisqa tanaffus uchun ortiqcha.","Shut down barcha ishni tugatib qurilmani o‘chiradi.","Minimallashtirish hisobni himoya qilmaydi."]},
-      {"prompt":"Windows 11 da ikki oynani yonma-yon joylamoqchisiz. Qaysi usulni sinash mumkin?","answer":"Maximize tugmasi ustida turib, Snap Layouts maketini tanlash","why":"Ko‘p Windows 11 qurilmalarida bu oynani tayyor joylashuvga qo‘yadi.","wrong":["Oynalarni yopib qayta ochish","Taskbar belgilarini o‘chirib tashlash","Ekran yorqinligini kamaytirish"],"wrongWhy":["Oynalarni qayta ochish yonma-yon tartiblamaydi.","Taskbar belgilari oynalarni joylashga aloqasiz.","Yorqinlik ko‘rinishni o‘zgartiradi, oynalar joyini emas."]},
-      {"prompt":"Ilovani tez topish uchun vazifalar paneliga mahkamlash kerak, fayllar esa saqlanishi kerak. Qaysi buyruqni tanlaysiz?","answer":"Ilova uchun Pin to taskbar ni tanlash","why":"Mahkamlash ilovaga tezkor yorliq qo‘shadi va fayllarni o‘chirmaydi.","wrong":["Uninstall ni tanlash","Fayllarni Recycle Bin ga yuborish","Taskbar ni butunlay yashirish"],"wrongWhy":["Uninstall dasturni olib tashlashi mumkin.","Fayllarni Savatga yuborish ularni ko‘chirish/o‘chirishdir.","Taskbar ni yashirish ilova yorlig‘ini mahkamlamaydi."]}
+      {
+        "prompt": "Brauzer va hujjat oynasi ochiq. Brauzerga tez qaytish uchun qaysi amal qulay?",
+        "promptRu": "Открыты окна браузера и документа. Как быстрее переключиться обратно в браузер?",
+        "answer": "Alt+Tab orqali ochiq oynalar orasidan brauzerni tanlash",
+        "answerRu": "Выбрать браузер среди открытых окон с помощью Alt+Tab",
+        "why": "Alt+Tab oynalar almashuvini ochadi.",
+        "whyRu": "Сочетание Alt+Tab открывает быстрый переключатель между окнами.",
+        "wrong": [
+          "Windows+L bilan ekran qulflash",
+          "Ctrl+S bilan hujjatni saqlash",
+          "Caps Lock ni bosish"
+        ],
+        "wrongRu": [
+          "Заблокировать экран с помощью Windows+L",
+          "Сохранить документ с помощью Ctrl+S",
+          "Нажать Caps Lock"
+        ],
+        "wrongWhy": [
+          "Windows+L ish joyini qulflaydi, brauzerga o‘tmaydi.",
+          "Ctrl+S hujjatni saqlaydi, oynani almashtirmaydi.",
+          "Caps Lock harf holatini o‘zgartiradi."
+        ],
+        "wrongWhyRu": [
+          "Windows+L блокирует компьютер, а не переключает на браузер.",
+          "Ctrl+S сохраняет файл, но не меняет активное окно.",
+          "Caps Lock лишь переключает регистр букв."
+        ]
+      },
+      {
+        "prompt": "Settings ilovasini ochib, ekran sozlamasini topishingiz kerak. Qaysi boshlanish mos?",
+        "promptRu": "Нужно открыть приложение Settings и перейти к настройкам экрана. С чего удобнее начать?",
+        "answer": "Windows+I ni bosib Settings ni ochish",
+        "answerRu": "Нажать Windows+I, чтобы открыть Settings",
+        "why": "Windows+I Windows sozlamalarini ochadi; keyin System va Display ni tanlash mumkin.",
+        "whyRu": "Windows+I сразу открывает настройки Windows, откуда можно перейти в System → Display.",
+        "wrong": [
+          "Ctrl+C ni bosib, menyuni kutish",
+          "Recycle Bin ni ochish",
+          "Alt+F4 ni bosish"
+        ],
+        "wrongRu": [
+          "Нажать Ctrl+C и ждать меню",
+          "Открыть Recycle Bin",
+          "Нажать Alt+F4"
+        ],
+        "wrongWhy": [
+          "Ctrl+C tanlangan matn yoki faylni nusxalaydi.",
+          "Recycle Bin o‘chirilgan fayllarni boshqaradi.",
+          "Alt+F4 faol oynani yopadi."
+        ],
+        "wrongWhyRu": [
+          "Ctrl+C копирует выделенный текст или файл.",
+          "Recycle Bin (Корзина) хранит удалённые файлы.",
+          "Alt+F4 закрывает текущее окно."
+        ]
+      },
+      {
+        "prompt": "Umumiy noutbukdan bir necha daqiqaga turib ketasiz, ish ochiq qolishi kerak. Qaysi amal mos?",
+        "promptRu": "Вы отходите от общего ноутбука на несколько минут, но открытая работа должна сохраниться. Какое действие подходит?",
+        "answer": "Windows+L bilan ekran va hisobni qulflash",
+        "answerRu": "Заблокировать экран и учётную запись сочетанием Windows+L",
+        "why": "Qulflash sessiyani saqlaydi va ekranga ruxsatsiz kirishni to‘sadi.",
+        "whyRu": "Блокировка сохраняет открытую сессию и не пускает посторонних к экрану.",
+        "wrong": [
+          "Sign out qilib barcha ilovalarni yopish",
+          "Shut down qilib qurilmani o‘chirish",
+          "Brauzer oynasini minimallashtirib ketish"
+        ],
+        "wrongRu": [
+          "Выполнить Sign out, закрыв все приложения",
+          "Выполнить Shut down и выключить устройство",
+          "Просто свернуть окно браузера и уйти"
+        ],
+        "wrongWhy": [
+          "Sign out ochiq sessiyani tugatadi; qisqa tanaffus uchun ortiqcha.",
+          "Shut down barcha ishni tugatib qurilmani o‘chiradi.",
+          "Minimallashtirish hisobni himoya qilmaydi."
+        ],
+        "wrongWhyRu": [
+          "Sign out завершает сессию — для короткого перерыва это лишнее.",
+          "Shut down полностью закрывает работу и выключает компьютер.",
+          "Сворачивание окна не защищает учётную запись."
+        ]
+      },
+      {
+        "prompt": "Windows 11 da ikki oynani yonma-yon joylamoqchisiz. Qaysi usulni sinash mumkin?",
+        "promptRu": "В Windows 11 нужно разместить два окна рядом друг с другом. Какой способ можно использовать?",
+        "answer": "Maximize tugmasi ustida turib, Snap Layouts maketini tanlash",
+        "answerRu": "Навести курсор на кнопку Maximize и выбрать макет в Snap Layouts",
+        "why": "Ko‘p Windows 11 qurilmalarida bu oynani tayyor joylashuvga qo‘yadi.",
+        "whyRu": "На большинстве устройств Windows 11 это мгновенно расставляет окна по готовой сетке.",
+        "wrong": [
+          "Oynalarni yopib qayta ochish",
+          "Taskbar belgilarini o‘chirib tashlash",
+          "Ekran yorqinligini kamaytirish"
+        ],
+        "wrongRu": [
+          "Закрыть и снова открыть оба окна",
+          "Удалить значки с панели задач (Taskbar)",
+          "Уменьшить яркость экрана"
+        ],
+        "wrongWhy": [
+          "Oynalarni qayta ochish yonma-yon tartiblamaydi.",
+          "Taskbar belgilari oynalarni joylashga aloqasiz.",
+          "Yorqinlik ko‘rinishni o‘zgartiradi, oynalar joyini emas."
+        ],
+        "wrongWhyRu": [
+          "Повторное открытие не расставляет окна рядом.",
+          "Значки на Taskbar не отвечают за размещение окон рядом.",
+          "Яркость влияет только на подсветку, а не на расположение окон."
+        ]
+      },
+      {
+        "prompt": "Ilovani tez topish uchun vazifalar paneliga mahkamlash kerak, fayllar esa saqlanishi kerak. Qaysi buyruqni tanlaysiz?",
+        "promptRu": "Нужно закрепить приложение на панели задач для быстрого доступа, не трогая файлы. Какую команду выбрать?",
+        "answer": "Ilova uchun Pin to taskbar ni tanlash",
+        "answerRu": "Выбрать Pin to taskbar для этого приложения",
+        "why": "Mahkamlash ilovaga tezkor yorliq qo‘shadi va fayllarni o‘chirmaydi.",
+        "whyRu": "Закрепление добавляет быстрый ярлык и никак не удаляет файлы.",
+        "wrong": [
+          "Uninstall ni tanlash",
+          "Fayllarni Recycle Bin ga yuborish",
+          "Taskbar ni butunlay yashirish"
+        ],
+        "wrongRu": [
+          "Выбрать Uninstall",
+          "Отправить файлы в Recycle Bin",
+          "Полностью скрыть Taskbar"
+        ],
+        "wrongWhy": [
+          "Uninstall dasturni olib tashlashi mumkin.",
+          "Fayllarni Savatga yuborish ularni ko‘chirish/o‘chirishdir.",
+          "Taskbar ni yashirish ilova yorlig‘ini mahkamlamaydi."
+        ],
+        "wrongWhyRu": [
+          "Uninstall удаляет саму программу.",
+          "Отправка в Корзину перемещает или удаляет файлы.",
+          "Скрытие панели задач не закрепляет ярлык приложения."
+        ]
+      }
     ],
     "computer_m04": [
-      {"prompt":"Hisobotlar uchun alohida joy kerak. Keyingi oy ham topish oson bo‘lishi uchun qaysi ishni qilasiz?","answer":"Documents ichida aniq nomli loyiha papkasi yaratish","why":"Aniq nom va barqaror manzil fayllarni keyin topishga yordam beradi.","wrong":["Barcha faylni Desktop ga tartibsiz tashlash","Bitta fayl ustiga boshqalarini saqlab borish","Fayllarni Downloads papkasida nomsiz qoldirish"],"wrongWhy":["Ish stolida fayllar ko‘payganda topish qiyinlashadi.","Bir fayl ustiga yozish oldingi ishni yo‘qotishi mumkin.","Downloads vaqtinchalik yuklamalar bilan aralashib ketishi mumkin."]},
-      {"prompt":"Fayl nomi hisobot.docx.exe bo‘lib ko‘rinyapti, yuboruvchi esa uni Word hujjati dedi. Nima qilasiz?","answer":"Kengaytmani ko‘rsatib, fayl turi va manbasini tekshirmaguncha ochmaslik","why":"Oxirgi .exe dastur bajarishi mumkin; hujjatga o‘xshash nom xavfsizlikni kafolatlamaydi.","wrong":["Fayl nomini .docx qilib qayta nomlab ochish","Noma’lum manbadan kelgani uchun administrator bo‘lib ishga tushirish","Faqat fayl hajmiga qarab xavfsiz deb hisoblash"],"wrongWhy":["Nomini o‘zgartirish fayl ichidagi kodni xavfsiz qilmaydi.","Administrator huquqi zararli dasturga ko‘proq imkon beradi.","Hajm faylning ishonchli ekanini tasdiqlamaydi."]},
-      {"prompt":"Noto‘g‘ri hujjatni tasodifan o‘chirdingiz; Savat hali bo‘shatilmagan. Qaysi yo‘l bilan tiklaysiz?","answer":"Recycle Bin ni ochib, faylni tanlab Restore qilish","why":"Restore faylni odatda oldingi manziliga qaytaradi.","wrong":["Yangi bo‘sh fayl yaratib, eski nomini berish","Recycle Bin ni darhol bo‘shatish","Diskdagi barcha papkalarni ko‘chirib tashlash"],"wrongWhy":["Yangi faylda o‘chirilgan mazmun bo‘lmaydi.","Savatni bo‘shatish tiklash imkonini kamaytiradi.","Barcha papkani ko‘chirish ma’lumotlarni yo‘qotishi yoki tartibni buzishi mumkin."]},
-      {"prompt":"Bir nechta hujjatni bitta arxiv qilib yuborish kerak. Qaysi usul to‘g‘ri?","answer":"Kerakli fayllarni tanlab, ZIP arxiv yaratib, arxivni tekshirish","why":"ZIP bir nechta faylni bitta ko‘chiriladigan paketga jamlaydi.","wrong":["Fayl kengaytmalarini .zip deb qo‘lda almashtirish","Har bir faylni skrinshot qilib yuborish","Fayllarni Savatga tashlab, Savatni yuborish"],"wrongWhy":["Kengaytmani qayta nomlash faylni haqiqiy ZIP arxiviga aylantirmaydi.","Skrinshotlar tahrirlanadigan asl fayllarning o‘rnini bosa olmaydi.","Savat vaqtinchalik o‘chirish joyi, ulashish formati emas."]},
-      {"prompt":"Loyiha kompyuter buzilishida yo‘qolmasin. Qaysi zaxira odati foydali?","answer":"Nusxani alohida tasdiqlangan disk yoki bulutga saqlab, qayta ochib tekshirish","why":"Boshqa joydagi tekshirilgan nusxa qurilma yo‘qolsa ham ishni saqlaydi.","wrong":["Yagona nusxani o‘sha kompyuterning Desktop ida qoldirish","Faylni boshqa nom bilan shu papkaga nusxalash","Faqat papkani yaratib, ichiga fayl qo‘ymaslik"],"wrongWhy":["Qurilma buzilsa, Desktop dagi yagona nusxa ham yo‘qolishi mumkin.","Shu diskdagi ikkinchi nusxa qurilma nosozligidan himoya qilmaydi.","Bo‘sh papka ma’lumotni zaxiralamaydi."]}
+      {
+        "prompt": "Hisobotlar uchun alohida joy kerak. Keyingi oy ham topish oson bo‘lishi uchun qaysi ishni qilasiz?",
+        "promptRu": "Для отчётов нужно отдельное место, чтобы легко находить их и в следующем месяце. Что лучше сделать?",
+        "answer": "Documents ichida aniq nomli loyiha papkasi yaratish",
+        "answerRu": "Создать внутри Documents папку проекта с понятным названием",
+        "why": "Aniq nom va barqaror manzil fayllarni keyin topishga yordam beradi.",
+        "whyRu": "Чёткое имя и постоянное расположение помогают быстро находить файлы позже.",
+        "wrong": [
+          "Barcha faylni Desktop ga tartibsiz tashlash",
+          "Bitta fayl ustiga boshqalarini saqlab borish",
+          "Fayllarni Downloads papkasida nomsiz qoldirish"
+        ],
+        "wrongRu": [
+          "Сваливать все файлы в беспорядке на Desktop",
+          "Перезаписывать новые отчёты поверх одного и того же файла",
+          "Оставлять безымянные файлы в папке Downloads"
+        ],
+        "wrongWhy": [
+          "Ish stolida fayllar ko‘payganda topish qiyinlashadi.",
+          "Bir fayl ustiga yozish oldingi ishni yo‘qotishi mumkin.",
+          "Downloads vaqtinchalik yuklamalar bilan aralashib ketishi mumkin."
+        ],
+        "wrongWhyRu": [
+          "Когда файлов на рабочем столе много, нужный трудно найти.",
+          "Перезапись поверх одного файла стирает предыдущую работу.",
+          "В Downloads файлы быстро смешиваются с временными загрузками."
+        ]
+      },
+      {
+        "prompt": "Fayl nomi hisobot.docx.exe bo‘lib ko‘rinyapti, yuboruvchi esa uni Word hujjati dedi. Nima qilasiz?",
+        "promptRu": "Файл называется hisobot.docx.exe, а отправитель утверждает, что это документ Word. Как вы поступите?",
+        "answer": "Kengaytmani ko‘rsatib, fayl turi va manbasini tekshirmaguncha ochmaslik",
+        "answerRu": "Показать расширения и не открывать файл, пока не проверены его реальный тип и источник",
+        "why": "Oxirgi .exe dastur bajarishi mumkin; hujjatga o‘xshash nom xavfsizlikni kafolatlamaydi.",
+        "whyRu": "Последнее расширение .exe означает исполняемую программу; похожее на документ имя не гарантирует безопасность.",
+        "wrong": [
+          "Fayl nomini .docx qilib qayta nomlab ochish",
+          "Noma’lum manbadan kelgani uchun administrator bo‘lib ishga tushirish",
+          "Faqat fayl hajmiga qarab xavfsiz deb hisoblash"
+        ],
+        "wrongRu": [
+          "Переименовать в .docx и открыть",
+          "Запустить от имени администратора из-за неизвестного источника",
+          "Счесть безопасным только по размеру файла"
+        ],
+        "wrongWhy": [
+          "Nomini o‘zgartirish fayl ichidagi kodni xavfsiz qilmaydi.",
+          "Administrator huquqi zararli dasturga ko‘proq imkon beradi.",
+          "Hajm faylning ishonchli ekanini tasdiqlamaydi."
+        ],
+        "wrongWhyRu": [
+          "Переименование не обезвреживает исполняемый код внутри файла.",
+          "Права администратора дают вредоносной программе ещё больше возможностей.",
+          "Размер файла не доказывает его безопасность."
+        ]
+      },
+      {
+        "prompt": "Noto‘g‘ri hujjatni tasodifan o‘chirdingiz; Savat hali bo‘shatilmagan. Qaysi yo‘l bilan tiklaysiz?",
+        "promptRu": "Вы случайно удалили нужный документ; Корзина ещё не очищалась. Как его вернуть?",
+        "answer": "Recycle Bin ni ochib, faylni tanlab Restore qilish",
+        "answerRu": "Открыть Recycle Bin, выделить файл и выбрать Restore",
+        "why": "Restore faylni odatda oldingi manziliga qaytaradi.",
+        "whyRu": "Команда Restore обычно возвращает файл на его прежнее место.",
+        "wrong": [
+          "Yangi bo‘sh fayl yaratib, eski nomini berish",
+          "Recycle Bin ni darhol bo‘shatish",
+          "Diskdagi barcha papkalarni ko‘chirib tashlash"
+        ],
+        "wrongRu": [
+          "Создать новый пустой файл с таким же именем",
+          "Немедленно очистить Recycle Bin",
+          "Переместить все папки на диске"
+        ],
+        "wrongWhy": [
+          "Yangi faylda o‘chirilgan mazmun bo‘lmaydi.",
+          "Savatni bo‘shatish tiklash imkonini kamaytiradi.",
+          "Barcha papkani ko‘chirish ma’lumotlarni yo‘qotishi yoki tartibni buzishi mumkin."
+        ],
+        "wrongWhyRu": [
+          "В новом файле не будет удалённого содержимого.",
+          "Очистка Корзины лишает простого способа восстановления.",
+          "Перемещение всех папок нарушит порядок и может привести к потерям."
+        ]
+      },
+      {
+        "prompt": "Bir nechta hujjatni bitta arxiv qilib yuborish kerak. Qaysi usul to‘g‘ri?",
+        "promptRu": "Нужно отправить несколько документов одним архивом. Какой способ правильный?",
+        "answer": "Kerakli fayllarni tanlab, ZIP arxiv yaratib, arxivni tekshirish",
+        "answerRu": "Выделить нужные файлы, создать ZIP-архив и проверить его содержимое",
+        "why": "ZIP bir nechta faylni bitta ko‘chiriladigan paketga jamlaydi.",
+        "whyRu": "ZIP объединяет несколько файлов в один удобный для пересылки пакет.",
+        "wrong": [
+          "Fayl kengaytmalarini .zip deb qo‘lda almashtirish",
+          "Har bir faylni skrinshot qilib yuborish",
+          "Fayllarni Savatga tashlab, Savatni yuborish"
+        ],
+        "wrongRu": [
+          "Вручную дописать файлам расширение .zip",
+          "Сделать скриншоты каждого файла и отправить их",
+          "Сложить файлы в Корзину и отправить Корзину"
+        ],
+        "wrongWhy": [
+          "Kengaytmani qayta nomlash faylni haqiqiy ZIP arxiviga aylantirmaydi.",
+          "Skrinshotlar tahrirlanadigan asl fayllarning o‘rnini bosa olmaydi.",
+          "Savat vaqtinchalik o‘chirish joyi, ulashish formati emas."
+        ],
+        "wrongWhyRu": [
+          "Смена расширения вручную не превращает файлы в настоящий ZIP-архив.",
+          "Скриншоты не заменяют исходные редактируемые документы.",
+          "Корзина — место для удалённых файлов, а не формат отправки."
+        ]
+      },
+      {
+        "prompt": "Loyiha kompyuter buzilishida yo‘qolmasin. Qaysi zaxira odati foydali?",
+        "promptRu": "Нужно защитить проект от потери при поломке компьютера. Какая привычка резервного копирования полезна?",
+        "answer": "Nusxani alohida tasdiqlangan disk yoki bulutga saqlab, qayta ochib tekshirish",
+        "answerRu": "Сохранить копию на отдельном проверенном диске или в облаке и проверить её повторным открытием",
+        "why": "Boshqa joydagi tekshirilgan nusxa qurilma yo‘qolsa ham ishni saqlaydi.",
+        "whyRu": "Проверенная копия в другом месте сохранит работу даже при поломке устройства.",
+        "wrong": [
+          "Yagona nusxani o‘sha kompyuterning Desktop ida qoldirish",
+          "Faylni boshqa nom bilan shu papkaga nusxalash",
+          "Faqat papkani yaratib, ichiga fayl qo‘ymaslik"
+        ],
+        "wrongRu": [
+          "Хранить единственную копию на Desktop этого компьютера",
+          "Скопировать файл под другим именем в ту же папку",
+          "Создать пустую папку без файлов внутри"
+        ],
+        "wrongWhy": [
+          "Qurilma buzilsa, Desktop dagi yagona nusxa ham yo‘qolishi mumkin.",
+          "Shu diskdagi ikkinchi nusxa qurilma nosozligidan himoya qilmaydi.",
+          "Bo‘sh papka ma’lumotni zaxiralamaydi."
+        ],
+        "wrongWhyRu": [
+          "При поломке компьютера единственная копия на рабочем столе пропадёт.",
+          "Вторая копия на том же диске не спасёт при выходе диска из строя.",
+          "Пустая папка не хранит резервную копию данных."
+        ]
+      }
     ],
     "computer_m05": [
-      {"prompt":"Sizga hujjat muharriri kerak. Qidiruvda uchinchi tomonning noma’lum yuklash sayti chiqdi. Qaysi manbani tanlaysiz?","answer":"Dastur ishlab chiqaruvchisining rasmiy sayti yoki tasdiqlangan do‘kon","why":"Rasmiy manba dastur nomi va yuklamaning kelib chiqishini tekshirishga yordam beradi.","wrong":["Reklamadagi o‘xshash nomli yuklash tugmasi","Noma’lum fayl almashish sahifasi","Yuboruvchi noma’lum email biriktirmasi"],"wrongWhy":["Reklama tugmasi boshqa dastur yoki soxta yuklamaga olib borishi mumkin.","Noma’lum almashish sahifasida fayl o‘zgartirilgan bo‘lishi mumkin.","Email biriktirmasi zararli fayl bo‘lishi mumkin."]},
-      {"prompt":"Veb-sayt hujjatni tahrirlash imkonini beryapti, qurilmaga dastur o‘rnatish shart emas. Qaysi yo‘lni tanlaysiz?","answer":"Tashkilot ruxsat bergan bo‘lsa, brauzerdagi hujjat xizmatidan foydalanish","why":"Veb-ilova brauzerda ishlaydi; mahalliy o‘rnatish majburiy emas.","wrong":["Brauzer ishlashi uchun har qanday .exe faylni yuklab olish","Xizmat ishlashi uchun admin parolini berish","Manzilni tekshirmasdan brauzer ogohlantirishini chetlab o‘tish"],"wrongWhy":["Noma’lum .exe dasturni o‘rnatib, zarar yetkazishi mumkin.","Veb-hujjatga kirish admin parolini talab qilmasligi kerak.","Ogohlantirishni chetlab o‘tish fishing yoki xavfli saytga olib kelishi mumkin."]},
-      {"prompt":"Ilova o‘rnatish paytida kamera va kontaktlarga ruxsat so‘raydi, lekin vazifasi matn tahrirlash. Nima qilasiz?","answer":"Ruxsat so‘rovini rad etib, nima uchun kerakligini rasmiy manbadan tekshirish","why":"So‘ralgan ruxsat ilovaning vazifasiga mos emas; avval sababini aniqlash kerak.","wrong":["Barcha ruxsatni avtomatik tasdiqlash","Ilovani noma’lum administrator hisobi bilan ishga tushirish","Ruxsatlarni o‘qimasdan keyingi tugmasini bosish"],"wrongWhy":["Keraksiz ruxsat kontakt yoki kameraga ortiqcha kirish beradi.","Noma’lum administrator hisobi xavfni oshiradi.","Ruxsat matnini tekshirmaslik ma’lumotni keraksiz ulashishi mumkin."]},
-      {"prompt":"Dastur bozori ilovaning yangilanishini taklif qildi; muallif va versiya mos ko‘rinadi. Keyingi qadam?","answer":"Rasmiy do‘kondagi versiya va ruxsatlarni tekshirib, yangilashni o‘rnatish","why":"Rasmiy yangilanishdagi versiyani ko‘rib, keyin o‘rnatish xavfsizroq.","wrong":["Yangilanish faylini noma’lum saytdan qidirish","Hamma ogohlantirishni o‘chirib tashlash","Yangilashdan oldin himoya dasturini o‘chirish"],"wrongWhy":["Noma’lum manbada soxta yangilanish bo‘lishi mumkin.","Ogohlantirishlar xavf haqida foydali ma’lumot beradi.","Himoyani o‘chirish zararli faylni yashirishi mumkin."]},
-      {"prompt":"DOCX fayllar har safar noma’lum ilovada ochilyapti. Qaysi sozlama kerak?","answer":"Settings ichidan .docx uchun tasdiqlangan standart ilovani tanlash","why":"Standart ilova kengaytmaga qarab faylni qaysi dasturda ochishni belgilaydi.","wrong":["Faylni .exe deb qayta nomlash","Recycle Bin ni bo‘shatish","Wi-Fi parolini almashtirish"],"wrongWhy":[".exe kengaytmasi dasturni bajarishga urinadi, hujjatni ochish usulini tuzatmaydi.","Savatda standart ilova sozlamasi saqlanmaydi.","Wi-Fi paroli fayl turiga mos dasturni belgilamaydi."]}
+      {
+        "prompt": "Sizga hujjat muharriri kerak. Qidiruvda uchinchi tomonning noma’lum yuklash sayti chiqdi. Qaysi manbani tanlaysiz?",
+        "promptRu": "Вам нужен текстовый редактор, и в поиске попался незнакомый сторонний сайт загрузок. Какой источник выбрать?",
+        "answer": "Dastur ishlab chiqaruvchisining rasmiy sayti yoki tasdiqlangan do‘kon",
+        "answerRu": "Официальный сайт разработчика программы или проверенный магазин приложений",
+        "why": "Rasmiy manba dastur nomi va yuklamaning kelib chiqishini tekshirishga yordam beradi.",
+        "whyRu": "Официальный источник позволяет убедиться в подлинности программы и её происхождении.",
+        "wrong": [
+          "Reklamadagi o‘xshash nomli yuklash tugmasi",
+          "Noma’lum fayl almashish sahifasi",
+          "Yuboruvchi noma’lum email biriktirmasi"
+        ],
+        "wrongRu": [
+          "Кнопку скачивания с похожим названием в рекламном блоке",
+          "Неизвестную страницу файлообменника",
+          "Вложение из письма от неизвестного отправителя"
+        ],
+        "wrongWhy": [
+          "Reklama tugmasi boshqa dastur yoki soxta yuklamaga olib borishi mumkin.",
+          "Noma’lum almashish sahifasida fayl o‘zgartirilgan bo‘lishi mumkin.",
+          "Email biriktirmasi zararli fayl bo‘lishi mumkin."
+        ],
+        "wrongWhyRu": [
+          "Рекламная кнопка может вести на другую программу или поддельный установщик.",
+          "На неизвестном файлообменнике файл мог быть изменён.",
+          "Вложение в письме может оказаться вредоносным."
+        ]
+      },
+      {
+        "prompt": "Veb-sayt hujjatni tahrirlash imkonini beryapti, qurilmaga dastur o‘rnatish shart emas. Qaysi yo‘lni tanlaysiz?",
+        "promptRu": "Веб-сайт позволяет редактировать документы прямо в браузере без установки программы. Как лучше поступить?",
+        "answer": "Tashkilot ruxsat bergan bo‘lsa, brauzerdagi hujjat xizmatidan foydalanish",
+        "answerRu": "Если организация разрешает, пользоваться веб-сервисом для документов в браузере",
+        "why": "Veb-ilova brauzerda ishlaydi; mahalliy o‘rnatish majburiy emas.",
+        "whyRu": "Веб-приложение работает прямо в браузере и не требует локальной установки.",
+        "wrong": [
+          "Brauzer ishlashi uchun har qanday .exe faylni yuklab olish",
+          "Xizmat ishlashi uchun admin parolini berish",
+          "Manzilni tekshirmasdan brauzer ogohlantirishini chetlab o‘tish"
+        ],
+        "wrongRu": [
+          "Скачать любой файл .exe, чтобы браузер «лучше работал»",
+          "Передать пароль администратора для доступа к сервису",
+          "Обойти предупреждение браузера, не проверяя адрес"
+        ],
+        "wrongWhy": [
+          "Noma’lum .exe dasturni o‘rnatib, zarar yetkazishi mumkin.",
+          "Veb-hujjatga kirish admin parolini talab qilmasligi kerak.",
+          "Ogohlantirishni chetlab o‘tish fishing yoki xavfli saytga olib kelishi mumkin."
+        ],
+        "wrongWhyRu": [
+          "Неизвестный .exe может установить вредоносное ПО.",
+          "Для работы с веб-документом не требуется пароль администратора.",
+          "Обход предупреждений может привести на фишинговый или опасный сайт."
+        ]
+      },
+      {
+        "prompt": "Ilova o‘rnatish paytida kamera va kontaktlarga ruxsat so‘raydi, lekin vazifasi matn tahrirlash. Nima qilasiz?",
+        "promptRu": "При установке приложение просит доступ к камере и контактам, хотя оно предназначено только для редактирования текста. Что сделать?",
+        "answer": "Ruxsat so‘rovini rad etib, nima uchun kerakligini rasmiy manbadan tekshirish",
+        "answerRu": "Отклонить запрос разрешения и проверить по официальному источнику, зачем оно нужно",
+        "why": "So‘ralgan ruxsat ilovaning vazifasiga mos emas; avval sababini aniqlash kerak.",
+        "whyRu": "Запрошенные права не соответствуют задаче приложения — сначала нужно выяснить причину.",
+        "wrong": [
+          "Barcha ruxsatni avtomatik tasdiqlash",
+          "Ilovani noma’lum administrator hisobi bilan ishga tushirish",
+          "Ruxsatlarni o‘qimasdan keyingi tugmasini bosish"
+        ],
+        "wrongRu": [
+          "Автоматически разрешить всё",
+          "Запустить приложение под неизвестной учётной записью администратора",
+          "Нажимать «Далее», не читая список разрешений"
+        ],
+        "wrongWhy": [
+          "Keraksiz ruxsat kontakt yoki kameraga ortiqcha kirish beradi.",
+          "Noma’lum administrator hisobi xavfni oshiradi.",
+          "Ruxsat matnini tekshirmaslik ma’lumotni keraksiz ulashishi mumkin."
+        ],
+        "wrongWhyRu": [
+          "Лишние разрешения дают избыточный доступ к камере и контактам.",
+          "Неизвестная учётная запись администратора повышает риск.",
+          "Игнорирование текста разрешений может привести к утечке данных."
+        ]
+      },
+      {
+        "prompt": "Dastur bozori ilovaning yangilanishini taklif qildi; muallif va versiya mos ko‘rinadi. Keyingi qadam?",
+        "promptRu": "Официальный магазин приложений предложил обновление программы; разработчик и версия выглядят корректно. Следующий шаг?",
+        "answer": "Rasmiy do‘kondagi versiya va ruxsatlarni tekshirib, yangilashni o‘rnatish",
+        "answerRu": "Проверить версию и разрешения в официальном магазине и установить обновление",
+        "why": "Rasmiy yangilanishdagi versiyani ko‘rib, keyin o‘rnatish xavfsizroq.",
+        "whyRu": "Проверка версии в официальном магазине делает установку обновления безопаснее.",
+        "wrong": [
+          "Yangilanish faylini noma’lum saytdan qidirish",
+          "Hamma ogohlantirishni o‘chirib tashlash",
+          "Yangilashdan oldin himoya dasturini o‘chirish"
+        ],
+        "wrongRu": [
+          "Поискать файл обновления на неизвестном сайте",
+          "Отключить все предупреждения безопасности",
+          "Отключить антивирус перед обновлением"
+        ],
+        "wrongWhy": [
+          "Noma’lum manbada soxta yangilanish bo‘lishi mumkin.",
+          "Ogohlantirishlar xavf haqida foydali ma’lumot beradi.",
+          "Himoyani o‘chirish zararli faylni yashirishi mumkin."
+        ],
+        "wrongWhyRu": [
+          "На посторонних сайтах часто попадаются поддельные обновления.",
+          "Предупреждения помогают вовремя заметить угрозу.",
+          "Отключение защиты может пропустить вредоносный файл."
+        ]
+      },
+      {
+        "prompt": "DOCX fayllar har safar noma’lum ilovada ochilyapti. Qaysi sozlama kerak?",
+        "promptRu": "Файлы DOCX каждый раз открываются в неподходящей программе. Какую настройку нужно изменить?",
+        "answer": "Settings ichidan .docx uchun tasdiqlangan standart ilovani tanlash",
+        "answerRu": "Выбрать в Settings проверенное приложение по умолчанию для .docx",
+        "why": "Standart ilova kengaytmaga qarab faylni qaysi dasturda ochishni belgilaydi.",
+        "whyRu": "Настройка приложения по умолчанию определяет, какая программа открывает выбранное расширение.",
+        "wrong": [
+          "Faylni .exe deb qayta nomlash",
+          "Recycle Bin ni bo‘shatish",
+          "Wi-Fi parolini almashtirish"
+        ],
+        "wrongRu": [
+          "Переименовать файл в .exe",
+          "Очистить Recycle Bin",
+          "Сменить пароль от Wi-Fi"
+        ],
+        "wrongWhy": [
+          ".exe kengaytmasi dasturni bajarishga urinadi, hujjatni ochish usulini tuzatmaydi.",
+          "Savatda standart ilova sozlamasi saqlanmaydi.",
+          "Wi-Fi paroli fayl turiga mos dasturni belgilamaydi."
+        ],
+        "wrongWhyRu": [
+          "Расширение .exe запускает файл как программу и не исправит открытие документа.",
+          "Корзина не хранит привязки приложений по умолчанию.",
+          "Пароль Wi-Fi не связан с выбором программы для файлов."
+        ]
+      }
     ],
     "computer_m06": [
-      {"prompt":"Xabar sizni `https://login.example.uz.verify-account.test` ga yo‘naltirdi. Qaysi qism ro‘yxatdan o‘tgan domen?","answer":"verify-account.test","why":"Xost nomining eng o‘ngdagi ro‘yxatdan o‘tgan domeni verify-account.test; example.uz undan oldingi subdomen bo‘lagi.","wrong":["example.uz","login","https"],"wrongWhy":["example.uz URL ichida bor, ammo ro‘yxatdan o‘tgan domen emas.","login — xostning subdomen bo‘lagi.","https aloqa protokoli, domen emas."]},
-      {"prompt":"Qidiruvda “rasmiy yuklab olish” deb belgilangan natija chiqdi, ammo domen notanish. Nima qilasiz?","answer":"Havolani ochmasdan, ishlab chiqaruvchining tanish rasmiy manzilini o‘zingiz topish","why":"Reklama yoki noma’lum domen rasmiy ko‘rinsa ham soxta bo‘lishi mumkin.","wrong":["Natijaning birinchi bo‘lgani uchun bosish","Qidiruvdagi reklama belgisi xavfsizlik tasdig‘i deb hisoblash","Faylni yuklab olib, keyin manbasini tekshirish"],"wrongWhy":["Reyting qidiruv natijasining ishonchliligini kafolatlamaydi.","Reklama faqat pulli joylashuvni bildiradi, rasmiylikni emas.","Noma’lum faylni oldin yuklab olish keraksiz xavf tug‘diradi."]},
-      {"prompt":"Brauzer sertifikat ogohlantirishi bank sahifasiga o‘xshash manzilda chiqdi. Keyingi amal?","answer":"Ogohlantirishni chetlab o‘tmay, sahifani yopib, tashkilotning rasmiy manzilini tekshirish","why":"Sertifikat xatosi ulanish yoki manzil xavfsizligini tasdiqlashga to‘sqinlik qiladi.","wrong":["Parolni kiritib, muammo yo‘q deb kutish","Ogohlantirishni o‘chirib, karta ma’lumotini yuborish","Sahifaning logotipiga qarab ishonish"],"wrongWhy":["Parolni ogohlantirishli sahifaga kiritish hisobni xavfga qo‘yadi.","Ogohlantirishni chetlab o‘tish xavfsiz ulanishni kafolatlamaydi.","Logotipni ko‘chirish oson, u manzilni tekshirmaydi."]},
-      {"prompt":"Ustoz sizga topshiriq faylini yuborishni so‘radi. Fayl sizning kompyuteringizda, topshiriq esa bulutda. Qaysi amal yuklash hisoblanadi?","answer":"Kompyuterdagi faylni bulut xizmati oynasiga tanlab yuborish","why":"Qurilmadan internet xizmatiga yuborish upload — yuklash hisoblanadi.","wrong":["Bulutdan faylni kompyuterga saqlash","Brauzerda yangi tab ochish","Manzil satriga qidiruv so‘zi yozish"],"wrongWhy":["Bulutdan qurilmaga olish download — yuklab olish.","Tab ochish fayl uzatmaydi.","Qidiruv so‘zi yozish faylni bulutga yubormaydi."]},
-      {"prompt":"Dars uchun PDF yuklab olish tugmasi bosilganda noma’lum `.exe` fayl chiqdi. Nima qilasiz?","answer":"Yuklab olishni bekor qilib, manba va fayl turini rasmiy sahifada tekshirish","why":"PDF vazifasi .exe faylni talab qilmaydi; kutilmagan tur xavf belgisi.","wrong":["Faylni darhol ishga tushirish","Fayl nomini .pdf qilib qayta yozish","Himoya dasturini vaqtincha o‘chirish"],"wrongWhy":[".exe kod ishga tushiradi va noma’lum manbada xavfli bo‘lishi mumkin.","Nomini o‘zgartirish fayl tarkibini PDF ga aylantirmaydi.","Himoyani o‘chirish xavfli dasturni ishga tushirish ehtimolini oshiradi."]}
+      {
+        "prompt": "Xabar sizni `https://login.example.uz.verify-account.test` ga yo‘naltirdi. Qaysi qism ro‘yxatdan o‘tgan domen?",
+        "promptRu": "Сообщение перенаправило вас на `https://login.example.uz.verify-account.test`. Какая часть является зарегистрированным доменом?",
+        "answer": "verify-account.test",
+        "answerRu": "verify-account.test",
+        "why": "Xost nomining eng o‘ngdagi ro‘yxatdan o‘tgan domeni verify-account.test; example.uz undan oldingi subdomen bo‘lagi.",
+        "whyRu": "Самый правый зарегистрированный домен в имени хоста — verify-account.test, а example.uz здесь лишь часть поддомена.",
+        "wrong": [
+          "example.uz",
+          "login",
+          "https"
+        ],
+        "wrongRu": [
+          "example.uz",
+          "login",
+          "https"
+        ],
+        "wrongWhy": [
+          "example.uz URL ichida bor, ammo ro‘yxatdan o‘tgan domen emas.",
+          "login — xostning subdomen bo‘lagi.",
+          "https aloqa protokoli, domen emas."
+        ],
+        "wrongWhyRu": [
+          "example.uz присутствует в адресе, но здесь это не зарегистрированный домен.",
+          "login — это лишь часть поддомена хоста.",
+          "https — протокол связи, а не домен."
+        ]
+      },
+      {
+        "prompt": "Qidiruvda “rasmiy yuklab olish” deb belgilangan natija chiqdi, ammo domen notanish. Nima qilasiz?",
+        "promptRu": "В поиске выпал результат с подписью «официальная загрузка», но домен незнакомый. Как вы поступите?",
+        "answer": "Havolani ochmasdan, ishlab chiqaruvchining tanish rasmiy manzilini o‘zingiz topish",
+        "answerRu": "Не открывать ссылку и самостоятельно найти знакомый официальный адрес производителя",
+        "why": "Reklama yoki noma’lum domen rasmiy ko‘rinsa ham soxta bo‘lishi mumkin.",
+        "whyRu": "Рекламный или незнакомый домен может оказаться поддельным, даже если выглядит «официально».",
+        "wrong": [
+          "Natijaning birinchi bo‘lgani uchun bosish",
+          "Qidiruvdagi reklama belgisi xavfsizlik tasdig‘i deb hisoblash",
+          "Faylni yuklab olib, keyin manbasini tekshirish"
+        ],
+        "wrongRu": [
+          "Нажать, потому что результат первый в списке",
+          "Считать пометку рекламы гарантией безопасности",
+          "Сначала скачать файл, а источник проверить потом"
+        ],
+        "wrongWhy": [
+          "Reyting qidiruv natijasining ishonchliligini kafolatlamaydi.",
+          "Reklama faqat pulli joylashuvni bildiradi, rasmiylikni emas.",
+          "Noma’lum faylni oldin yuklab olish keraksiz xavf tug‘diradi."
+        ],
+        "wrongWhyRu": [
+          "Первая строка выдачи не гарантирует надёжность сайта.",
+          "Пометка рекламы означает платное размещение, а не официальность.",
+          "Предварительное скачивание сомнительного файла создаёт лишний риск."
+        ]
+      },
+      {
+        "prompt": "Brauzer sertifikat ogohlantirishi bank sahifasiga o‘xshash manzilda chiqdi. Keyingi amal?",
+        "promptRu": "На странице, похожей на сайт банка, появилось предупреждение браузера о сертификате. Ваши действия?",
+        "answer": "Ogohlantirishni chetlab o‘tmay, sahifani yopib, tashkilotning rasmiy manzilini tekshirish",
+        "answerRu": "Не обходить предупреждение, закрыть страницу и проверить официальный адрес организации",
+        "why": "Sertifikat xatosi ulanish yoki manzil xavfsizligini tasdiqlashga to‘sqinlik qiladi.",
+        "whyRu": "Ошибка сертификата не позволяет подтвердить подлинность адреса и безопасность соединения.",
+        "wrong": [
+          "Parolni kiritib, muammo yo‘q deb kutish",
+          "Ogohlantirishni o‘chirib, karta ma’lumotini yuborish",
+          "Sahifaning logotipiga qarab ishonish"
+        ],
+        "wrongRu": [
+          "Ввести пароль и надеяться, что всё обойдётся",
+          "Отключить предупреждение и отправить данные карты",
+          "Довериться странице из-за знакомого логотипа"
+        ],
+        "wrongWhy": [
+          "Parolni ogohlantirishli sahifaga kiritish hisobni xavfga qo‘yadi.",
+          "Ogohlantirishni chetlab o‘tish xavfsiz ulanishni kafolatlamaydi.",
+          "Logotipni ko‘chirish oson, u manzilni tekshirmaydi."
+        ],
+        "wrongWhyRu": [
+          "Ввод пароля при ошибке сертификата ставит аккаунт под удар.",
+          "Обход предупреждения не делает соединение защищённым.",
+          "Логотип легко скопировать — он не проверяет адрес."
+        ]
+      },
+      {
+        "prompt": "Ustoz sizga topshiriq faylini yuborishni so‘radi. Fayl sizning kompyuteringizda, topshiriq esa bulutda. Qaysi amal yuklash hisoblanadi?",
+        "promptRu": "Учитель попросил отправить файл задания. Файл лежит на вашем компьютере, а сдача идёт в облако. Какое действие называется загрузкой (upload)?",
+        "answer": "Kompyuterdagi faylni bulut xizmati oynasiga tanlab yuborish",
+        "answerRu": "Выбрать файл на компьютере и отправить его в окно облачного сервиса",
+        "why": "Qurilmadan internet xizmatiga yuborish upload — yuklash hisoblanadi.",
+        "whyRu": "Передача файла с устройства в интернет-сервис — это upload (загрузка).",
+        "wrong": [
+          "Bulutdan faylni kompyuterga saqlash",
+          "Brauzerda yangi tab ochish",
+          "Manzil satriga qidiruv so‘zi yozish"
+        ],
+        "wrongRu": [
+          "Сохранить файл из облака на компьютер",
+          "Открыть новую вкладку в браузере",
+          "Написать поисковый запрос в адресной строке"
+        ],
+        "wrongWhy": [
+          "Bulutdan qurilmaga olish download — yuklab olish.",
+          "Tab ochish fayl uzatmaydi.",
+          "Qidiruv so‘zi yozish faylni bulutga yubormaydi."
+        ],
+        "wrongWhyRu": [
+          "Получение файла из облака на устройство — это download (скачивание).",
+          "Открытие вкладки не передаёт файлы.",
+          "Поисковый запрос не загружает файл в облако."
+        ]
+      },
+      {
+        "prompt": "Dars uchun PDF yuklab olish tugmasi bosilganda noma’lum `.exe` fayl chiqdi. Nima qilasiz?",
+        "promptRu": "При нажатии кнопки скачивания учебного PDF начал загружаться неизвестный файл `.exe`. Как поступить?",
+        "answer": "Yuklab olishni bekor qilib, manba va fayl turini rasmiy sahifada tekshirish",
+        "answerRu": "Отменить загрузку и проверить источник и тип файла на официальной странице",
+        "why": "PDF vazifasi .exe faylni talab qilmaydi; kutilmagan tur xavf belgisi.",
+        "whyRu": "Для PDF-документа не нужен файл .exe; неожиданный тип файла — тревожный признак.",
+        "wrong": [
+          "Faylni darhol ishga tushirish",
+          "Fayl nomini .pdf qilib qayta yozish",
+          "Himoya dasturini vaqtincha o‘chirish"
+        ],
+        "wrongRu": [
+          "Сразу запустить скачанный файл",
+          "Переименовать расширение файла в .pdf",
+          "Временно отключить защитную программу"
+        ],
+        "wrongWhy": [
+          ".exe kod ishga tushiradi va noma’lum manbada xavfli bo‘lishi mumkin.",
+          "Nomini o‘zgartirish fayl tarkibini PDF ga aylantirmaydi.",
+          "Himoyani o‘chirish xavfli dasturni ishga tushirish ehtimolini oshiradi."
+        ],
+        "wrongWhyRu": [
+          "Файл .exe запускает программный код и из неизвестного источника опасен.",
+          "Переименование не превращает программу в PDF-документ.",
+          "Отключение защиты повышает риск запуска вредоносного ПО."
+        ]
+      }
     ],
     "computer_m07": [
-      {"prompt":"E’lonni butun sinfga yuborasiz, ammo oluvchilar bir-birining email manzilini ko‘rmasin. Qaysi maydon mos?","answer":"BCC","why":"BCC oluvchilar manzillarini boshqa oluvchilardan yashiradi.","wrong":["To","CC","Subject"],"wrongWhy":["To dagi manzillar odatda barcha oluvchilarga ko‘rinadi.","CC dagi manzillar ham barcha oluvchilarga ko‘rinadi.","Subject xat mavzusi, oluvchilar ro‘yxati emas."]},
-      {"prompt":"Bulutdagi hujjatni guruhdosh faqat o‘qishi kerak, tahrirlashi shart emas. Qaysi ruxsatni bering?","answer":"Viewer yoki faqat ko‘rish ruxsati","why":"Viewer faylni o‘qishga imkon beradi va mazmunni tahrirlash huquqini bermaydi.","wrong":["Editor yoki tahrirlovchi","Anyone with link: Editor","Owner yoki egalik huquqini berish"],"wrongWhy":["Editor hujjatni o‘zgartirishga ruxsat beradi.","Havolaga ega har kim tahrirlashi mumkin bo‘lib qoladi.","Egalikni topshirish fayl boshqaruvini ham beradi."]},
-      {"prompt":"Emailga hisobotni biriktirmoqchisiz. Yuborishdan oldin qanday tekshiruv foydali?","answer":"Biriktirilgan fayl nomini va kerakli so‘nggi versiya ekanini tekshirish","why":"Fayl nomi va versiyani tekshirish noto‘g‘ri hujjat yuborilishining oldini oladi.","wrong":["Biriktirma ochilmasidan turib xatni yuborish","Fayl nomi o‘xshash bo‘lgani uchun tekshirmaslik","Email mavzusini bo‘sh qoldirib, ikkita eski nusxani yuborish"],"wrongWhy":["Noto‘g‘ri yoki bo‘sh biriktirma yuborilishi mumkin.","O‘xshash nomlar turli versiyalarni yashirishi mumkin.","Bir nechta eski nusxa oluvchini chalg‘itadi."]},
-      {"prompt":"Sinfdoshingiz jadvalni izohlashi kerak, lekin formulalarni o‘zgartirmasligi kerak. Bulutda qanday sozlaysiz?","answer":"Izoh berish ruxsatini tanlab, havola faqat sinfdoshga ochilishini tekshirish","why":"Izoh ruxsati fikr bildirishga imkon beradi; cheklangan ulashish faylni himoya qiladi.","wrong":["Editor ruxsati berib, havolani hammaga yuborish","Parolni xatga qo‘shib, anyone link ochish","Tahrirlash mumkin bo‘lgan havolani ijtimoiy tarmoqqa joylash"],"wrongWhy":["Editor formulalarni o‘zgartirish imkonini beradi, keng havola esa ortiqcha odamlarni qamrab oladi.","Havolani hammaga ochish va parolni xatda yuborish xavfsiz emas.","Ommaviy havola faylni noma’lum foydalanuvchilarga ochishi mumkin."]},
-      {"prompt":"Maktab nomidan to‘lovni bugun qilishni so‘ragan email keldi. Manzil biroz farq qiladi va ilova ochishni talab qiladi. Nima qilasiz?","answer":"Ilovani ochmay, maktab bilan avvaldan ma’lum rasmiy telefon yoki kanal orqali tekshirish","why":"Alohida ishonchli kanal yuboruvchini tekshiradi va ilovani ochish xavfini chetlab o‘tadi.","wrong":["Yuboruvchiga email orqali parol va karta raqamini yuborish","Muddat qisqa bo‘lgani uchun ilovani ishga tushirish","Faqat ko‘rinadigan ismga qarab xatni haqiqiy deb hisoblash"],"wrongWhy":["Email orqali maxfiy karta yoki parol yubormaslik kerak.","Shoshilinchlik fishing xabarlarida tez-tez ishlatiladigan bosim usuli.","Ko‘rinadigan ismni soxtalashtirish mumkin; manzil ham tekshirilishi kerak."]}
+      {
+        "prompt": "E’lonni butun sinfga yuborasiz, ammo oluvchilar bir-birining email manzilini ko‘rmasin. Qaysi maydon mos?",
+        "promptRu": "Вы рассылаете объявление всему классу так, чтобы получатели не видели адреса электронной почты друг друга. Какое поле выбрать?",
+        "answer": "BCC",
+        "answerRu": "BCC (Скрытая копия)",
+        "why": "BCC oluvchilar manzillarini boshqa oluvchilardan yashiradi.",
+        "whyRu": "Поле BCC скрывает адреса получателей от остальных адресатов.",
+        "wrong": [
+          "To",
+          "CC",
+          "Subject"
+        ],
+        "wrongRu": [
+          "To (Кому)",
+          "CC (Копия)",
+          "Subject (Тема)"
+        ],
+        "wrongWhy": [
+          "To dagi manzillar odatda barcha oluvchilarga ko‘rinadi.",
+          "CC dagi manzillar ham barcha oluvchilarga ko‘rinadi.",
+          "Subject xat mavzusi, oluvchilar ro‘yxati emas."
+        ],
+        "wrongWhyRu": [
+          "Адреса в поле To обычно видны всем получателям.",
+          "Адреса в поле CC также видны всем получателям.",
+          "Subject — это тема письма, а не список получателей."
+        ]
+      },
+      {
+        "prompt": "Bulutdagi hujjatni guruhdosh faqat o‘qishi kerak, tahrirlashi shart emas. Qaysi ruxsatni bering?",
+        "promptRu": "Одногруппнику нужно только прочитать документ в облаке, без права редактирования. Какие права выдать?",
+        "answer": "Viewer yoki faqat ko‘rish ruxsati",
+        "answerRu": "Viewer (только просмотр)",
+        "why": "Viewer faylni o‘qishga imkon beradi va mazmunni tahrirlash huquqini bermaydi.",
+        "whyRu": "Права Viewer позволяют читать документ, не разрешая вносить изменения.",
+        "wrong": [
+          "Editor yoki tahrirlovchi",
+          "Anyone with link: Editor",
+          "Owner yoki egalik huquqini berish"
+        ],
+        "wrongRu": [
+          "Editor (редактор)",
+          "Anyone with link: Editor (редактирование для всех по ссылке)",
+          "Передать права Owner (владельца)"
+        ],
+        "wrongWhy": [
+          "Editor hujjatni o‘zgartirishga ruxsat beradi.",
+          "Havolaga ega har kim tahrirlashi mumkin bo‘lib qoladi.",
+          "Egalikni topshirish fayl boshqaruvini ham beradi."
+        ],
+        "wrongWhyRu": [
+          "Editor разрешает менять содержимое документа.",
+          "Так редактировать файл сможет любой обладатель ссылки.",
+          "Передача владения отдаёт полный контроль над файлом."
+        ]
+      },
+      {
+        "prompt": "Emailga hisobotni biriktirmoqchisiz. Yuborishdan oldin qanday tekshiruv foydali?",
+        "promptRu": "Вы прикрепляете отчёт к электронному письму. Какая проверка полезна перед отправкой?",
+        "answer": "Biriktirilgan fayl nomini va kerakli so‘nggi versiya ekanini tekshirish",
+        "answerRu": "Проверить имя прикреплённого файла и убедиться, что это нужная актуальная версия",
+        "why": "Fayl nomi va versiyani tekshirish noto‘g‘ri hujjat yuborilishining oldini oladi.",
+        "whyRu": "Проверка имени и версии предотвращает отправку ошибочного или устаревшего документа.",
+        "wrong": [
+          "Biriktirma ochilmasidan turib xatni yuborish",
+          "Fayl nomi o‘xshash bo‘lgani uchun tekshirmaslik",
+          "Email mavzusini bo‘sh qoldirib, ikkita eski nusxani yuborish"
+        ],
+        "wrongRu": [
+          "Отправить письмо, не проверив вложение",
+          "Не проверять файл, раз название похожее",
+          "Оставить тему пустой и прикрепить две старые копии"
+        ],
+        "wrongWhy": [
+          "Noto‘g‘ri yoki bo‘sh biriktirma yuborilishi mumkin.",
+          "O‘xshash nomlar turli versiyalarni yashirishi mumkin.",
+          "Bir nechta eski nusxa oluvchini chalg‘itadi."
+        ],
+        "wrongWhyRu": [
+          "Можно случайно отправить пустой или чужой файл.",
+          "Похожие названия часто скрывают разные версии документа.",
+          "Несколько старых копий только запутают получателя."
+        ]
+      },
+      {
+        "prompt": "Sinfdoshingiz jadvalni izohlashi kerak, lekin formulalarni o‘zgartirmasligi kerak. Bulutda qanday sozlaysiz?",
+        "promptRu": "Одноклассник должен прокомментировать таблицу в облаке, не изменяя формулы. Как настроить доступ?",
+        "answer": "Izoh berish ruxsatini tanlab, havola faqat sinfdoshga ochilishini tekshirish",
+        "answerRu": "Выбрать права комментирования и убедиться, что доступ открыт только этому однокласснику",
+        "why": "Izoh ruxsati fikr bildirishga imkon beradi; cheklangan ulashish faylni himoya qiladi.",
+        "whyRu": "Права Commenter позволяют оставлять замечания, а ограниченный доступ защищает файл.",
+        "wrong": [
+          "Editor ruxsati berib, havolani hammaga yuborish",
+          "Parolni xatga qo‘shib, anyone link ochish",
+          "Tahrirlash mumkin bo‘lgan havolani ijtimoiy tarmoqqa joylash"
+        ],
+        "wrongRu": [
+          "Дать права Editor и разослать ссылку всем",
+          "Вписать пароль в письмо и включить открытую ссылку для всех",
+          "Выложить ссылку с правом редактирования в соцсети"
+        ],
+        "wrongWhy": [
+          "Editor formulalarni o‘zgartirish imkonini beradi, keng havola esa ortiqcha odamlarni qamrab oladi.",
+          "Havolani hammaga ochish va parolni xatda yuborish xavfsiz emas.",
+          "Ommaviy havola faylni noma’lum foydalanuvchilarga ochishi mumkin."
+        ],
+        "wrongWhyRu": [
+          "Editor позволяет менять формулы, а открытая ссылка даёт доступ посторонним.",
+          "Открытый доступ для всех и пересылка пароля в письме небезопасны.",
+          "Публичная ссылка откроет документ неизвестным пользователям."
+        ]
+      },
+      {
+        "prompt": "Maktab nomidan to‘lovni bugun qilishni so‘ragan email keldi. Manzil biroz farq qiladi va ilova ochishni talab qiladi. Nima qilasiz?",
+        "promptRu": "От имени школы пришло письмо с требованием срочно оплатить взнос сегодня; адрес чуть отличается и просят открыть вложение. Ваши действия?",
+        "answer": "Ilovani ochmay, maktab bilan avvaldan ma’lum rasmiy telefon yoki kanal orqali tekshirish",
+        "answerRu": "Не открывать вложение и проверить информацию со школой по заранее известному официальному телефону или каналу",
+        "why": "Alohida ishonchli kanal yuboruvchini tekshiradi va ilovani ochish xavfini chetlab o‘tadi.",
+        "whyRu": "Отдельный проверенный канал позволяет подтвердить отправителя без риска от открытия вложения.",
+        "wrong": [
+          "Yuboruvchiga email orqali parol va karta raqamini yuborish",
+          "Muddat qisqa bo‘lgani uchun ilovani ishga tushirish",
+          "Faqat ko‘rinadigan ismga qarab xatni haqiqiy deb hisoblash"
+        ],
+        "wrongRu": [
+          "Отправить в ответ пароль и номер карты по почте",
+          "Запустить вложение из-за короткого срока",
+          "Счесть письмо настоящим только по отображаемому имени"
+        ],
+        "wrongWhy": [
+          "Email orqali maxfiy karta yoki parol yubormaslik kerak.",
+          "Shoshilinchlik fishing xabarlarida tez-tez ishlatiladigan bosim usuli.",
+          "Ko‘rinadigan ismni soxtalashtirish mumkin; manzil ham tekshirilishi kerak."
+        ],
+        "wrongWhyRu": [
+          "Нельзя отправлять пароли и реквизиты карт по электронной почте.",
+          "Давление срочностью — типичный приём фишинговых писем.",
+          "Отображаемое имя легко подделать; нужно проверять полный адрес и источник."
+        ]
+      }
     ],
     "computer_m08": [
-      {"prompt":"Xarajat jadvalida bir summa o‘zgarganda jami ham yangilanishi kerak. Qaysi yechim mos?","answer":"Jami katagiga SUM formulasi kiritish","why":"Formula katak qiymatlari o‘zgarganda jami natijani qayta hisoblaydi.","wrong":["Jami sonini qo‘lda yozib, izoh qo‘shish","Kataklarni rang bilan belgilash","Jadvalni PDF qilib, ichidagi sonni tahrirlash"],"wrongWhy":["Qo‘lda yozilgan natija manba qiymat o‘zgarganda yangilanmaydi.","Rang ma’lumotni hisoblamaydi.","PDF odatda jadval formulalarini qayta hisoblash uchun mo‘ljallanmagan."]},
-      {"prompt":"Jadvaldagi ismlar alifbo bo‘yicha saralanishi kerak. Qaysi tanlov ma’lumotlarni birga saqlaydi?","answer":"Butun jadval qatorlarini tanlab, ism ustuni bo‘yicha sort qilish","why":"Butun qatorlar birga saralansa, ismga tegishli boshqa qiymatlar joyida qoladi.","wrong":["Faqat ism ustunini saralab, boshqa ustunlarga tegmaslik","Kataklarni bittalab qo‘lda ko‘chirish","Jadvalni rasmga aylantirib tartiblash"],"wrongWhy":["Faqat bir ustunni saralash qatorlardagi bog‘liq ma’lumotni aralashtirib yuboradi.","Qo‘lda ko‘chirish xatolar va qatorlar mos kelmasligi xavfini oshiradi.","Rasmda jadval qiymatlarini saralab bo‘lmaydi."]},
-      {"prompt":"Taqdimot bitta slaydda juda ko‘p matn ko‘rsatyapti. Tomoshabin asosiy fikrni tez tushunishi uchun nima qilasiz?","answer":"Asosiy fikrni qisqa sarlavha va bir necha o‘qiladigan bandga ajratish","why":"Kam va tartibli matn auditoriyaga gapni tez ilg‘ashga yordam beradi.","wrong":["Barcha matnni kichik shriftga siqish","Har satrni turli rangga bo‘yash","Izoh va misollarni bir slaydga qo‘shib, to‘liq o‘qib berish"],"wrongWhy":["Juda kichik matnni uzoqdan o‘qish qiyin.","Ko‘p rang diqqatni asosiy mazmundan chalg‘itishi mumkin.","Haddan ortiq matn auditoriya o‘qishini va tinglashini qiyinlashtiradi."]},
-      {"prompt":"Hujjatning barcha bo‘lim sarlavhalari bir xil ko‘rinishda bo‘lishi kerak. Qaysi usul yaxshiroq?","answer":"Word dagi Heading uslubini bo‘lim sarlavhalariga qo‘llash","why":"Heading uslublari bir xil ko‘rinish va navigatsiya tuzilishini saqlaydi.","wrong":["Har bir sarlavhani alohida qo‘lda qalin qilish","Matn orasiga ko‘p bo‘sh qator qo‘shish","Barcha sarlavhani oddiy matn sifatida qoldirish"],"wrongWhy":["Qo‘lda formatlash sarlavhalar orasida nomuvofiqlik keltiradi.","Bo‘sh qator sarlavha darajasini ko‘rsatmaydi.","Oddiy matn navigatsiya va tuzilmani belgilamaydi."]},
-      {"prompt":"DOCX ni PDF ga eksport qildingiz. Yuborishdan oldin qaysi tekshiruv kerak?","answer":"PDF ni ochib, sahifa uzilishi, matn va barcha kerakli ma’lumotni ko‘rish","why":"Eksportdan keyin format yoki sahifa joylashuvi o‘zgarishi mumkin.","wrong":["Faqat PDF fayl nomini tekshirish","DOCX ni tekshirib, PDF ni ochmaslik","PDF ni tekshirmasdan asl hujjatni o‘chirish"],"wrongWhy":["Nom fayl tarkibi to‘g‘ri ekanini ko‘rsatmaydi.","Eksport paytidagi format xatosi DOCX da ko‘rinmasligi mumkin.","Yagona tekshirilgan asl nusxani erta o‘chirish ishni yo‘qotishi mumkin."]}
+      {
+        "prompt": "Xarajat jadvalida bir summa o‘zgarganda jami ham yangilanishi kerak. Qaysi yechim mos?",
+        "promptRu": "Нужно, чтобы при изменении одной суммы в таблице расходов итог пересчитывался автоматически. Какое решение подходит?",
+        "answer": "Jami katagiga SUM formulasi kiritish",
+        "answerRu": "Ввести в итоговую ячейку формулу SUM",
+        "why": "Formula katak qiymatlari o‘zgarganda jami natijani qayta hisoblaydi.",
+        "whyRu": "Формула автоматически пересчитывает итог при изменении значений в ячейках.",
+        "wrong": [
+          "Jami sonini qo‘lda yozib, izoh qo‘shish",
+          "Kataklarni rang bilan belgilash",
+          "Jadvalni PDF qilib, ichidagi sonni tahrirlash"
+        ],
+        "wrongRu": [
+          "Вписать итог вручную и добавить комментарий",
+          "Выделить ячейки цветом",
+          "Экспортировать таблицу в PDF и править число там"
+        ],
+        "wrongWhy": [
+          "Qo‘lda yozilgan natija manba qiymat o‘zgarganda yangilanmaydi.",
+          "Rang ma’lumotni hisoblamaydi.",
+          "PDF odatda jadval formulalarini qayta hisoblash uchun mo‘ljallanmagan."
+        ],
+        "wrongWhyRu": [
+          "Введённое вручную число не обновится при изменении данных.",
+          "Цвет заливки не выполняет расчёты.",
+          "PDF не предназначен для автоматического пересчёта табличных формул."
+        ]
+      },
+      {
+        "prompt": "Jadvaldagi ismlar alifbo bo‘yicha saralanishi kerak. Qaysi tanlov ma’lumotlarni birga saqlaydi?",
+        "promptRu": "Нужно отсортировать имена в таблице по алфавиту, не перепутав остальные данные. Как сделать правильно?",
+        "answer": "Butun jadval qatorlarini tanlab, ism ustuni bo‘yicha sort qilish",
+        "answerRu": "Выделить все строки таблицы целиком и отсортировать по столбцу с именами",
+        "why": "Butun qatorlar birga saralansa, ismga tegishli boshqa qiymatlar joyida qoladi.",
+        "whyRu": "При сортировке строк целиком остальные значения остаются привязанными к своим именам.",
+        "wrong": [
+          "Faqat ism ustunini saralab, boshqa ustunlarga tegmaslik",
+          "Kataklarni bittalab qo‘lda ko‘chirish",
+          "Jadvalni rasmga aylantirib tartiblash"
+        ],
+        "wrongRu": [
+          "Отсортировать только столбец имён, не трогая остальные столбцы",
+          "Вручную переставлять ячейки по одной",
+          "Превратить таблицу в картинку и упорядочивать её"
+        ],
+        "wrongWhy": [
+          "Faqat bir ustunni saralash qatorlardagi bog‘liq ma’lumotni aralashtirib yuboradi.",
+          "Qo‘lda ko‘chirish xatolar va qatorlar mos kelmasligi xavfini oshiradi.",
+          "Rasmda jadval qiymatlarini saralab bo‘lmaydi."
+        ],
+        "wrongWhyRu": [
+          "Сортировка одного столбца перемешает связанные данные в строках.",
+          "Ручная перестановка повышает риск ошибок и рассогласования строк.",
+          "На изображении нельзя сортировать табличные значения."
+        ]
+      },
+      {
+        "prompt": "Taqdimot bitta slaydda juda ko‘p matn ko‘rsatyapti. Tomoshabin asosiy fikrni tez tushunishi uchun nima qilasiz?",
+        "promptRu": "На одном слайде презентации слишком много текста. Как помочь зрителям быстро понять главную мысль?",
+        "answer": "Asosiy fikrni qisqa sarlavha va bir necha o‘qiladigan bandga ajratish",
+        "answerRu": "Вынести суть в короткий заголовок и несколько легко читаемых пунктов",
+        "why": "Kam va tartibli matn auditoriyaga gapni tez ilg‘ashga yordam beradi.",
+        "whyRu": "Краткий и структурированный текст помогает аудитории сразу уловить главное.",
+        "wrong": [
+          "Barcha matnni kichik shriftga siqish",
+          "Har satrni turli rangga bo‘yash",
+          "Izoh va misollarni bir slaydga qo‘shib, to‘liq o‘qib berish"
+        ],
+        "wrongRu": [
+          "Сжать весь текст в очень мелкий шрифт",
+          "Раскрасить каждую строку в свой цвет",
+          "Добавить на слайд ещё больше примеров и читать его целиком"
+        ],
+        "wrongWhy": [
+          "Juda kichik matnni uzoqdan o‘qish qiyin.",
+          "Ko‘p rang diqqatni asosiy mazmundan chalg‘itishi mumkin.",
+          "Haddan ortiq matn auditoriya o‘qishini va tinglashini qiyinlashtiradi."
+        ],
+        "wrongWhyRu": [
+          "Мелкий текст плохо читается с расстояния.",
+          "Избыток цветов отвлекает от сути.",
+          "Перегруженный слайд мешает зрителям и читать, и слушать выступающего."
+        ]
+      },
+      {
+        "prompt": "Hujjatning barcha bo‘lim sarlavhalari bir xil ko‘rinishda bo‘lishi kerak. Qaysi usul yaxshiroq?",
+        "promptRu": "Все заголовки разделов документа должны выглядеть одинаково. Какой способ лучше?",
+        "answer": "Word dagi Heading uslubini bo‘lim sarlavhalariga qo‘llash",
+        "answerRu": "Применить стиль Heading в Word к заголовкам разделов",
+        "why": "Heading uslublari bir xil ko‘rinish va navigatsiya tuzilishini saqlaydi.",
+        "whyRu": "Стили Heading обеспечивают единообразный вид и удобную структуру навигации.",
+        "wrong": [
+          "Har bir sarlavhani alohida qo‘lda qalin qilish",
+          "Matn orasiga ko‘p bo‘sh qator qo‘shish",
+          "Barcha sarlavhani oddiy matn sifatida qoldirish"
+        ],
+        "wrongRu": [
+          "Каждый раз вручную делать заголовки жирными по отдельности",
+          "Вставить между абзацами много пустых строк",
+          "Оставить все заголовки как обычный текст"
+        ],
+        "wrongWhy": [
+          "Qo‘lda formatlash sarlavhalar orasida nomuvofiqlik keltiradi.",
+          "Bo‘sh qator sarlavha darajasini ko‘rsatmaydi.",
+          "Oddiy matn navigatsiya va tuzilmani belgilamaydi."
+        ],
+        "wrongWhyRu": [
+          "Ручное форматирование часто приводит к несогласованности.",
+          "Пустые строки не задают уровень заголовка.",
+          "Обычный текст не формирует структуру навигации."
+        ]
+      },
+      {
+        "prompt": "DOCX ni PDF ga eksport qildingiz. Yuborishdan oldin qaysi tekshiruv kerak?",
+        "promptRu": "Вы экспортировали DOCX в PDF. Какую проверку нужно сделать перед отправкой?",
+        "answer": "PDF ni ochib, sahifa uzilishi, matn va barcha kerakli ma’lumotni ko‘rish",
+        "answerRu": "Открыть PDF и проверить разрывы страниц, текст и наличие всех нужных данных",
+        "why": "Eksportdan keyin format yoki sahifa joylashuvi o‘zgarishi mumkin.",
+        "whyRu": "После экспорта разметка или переносы страниц могут сдвинуться.",
+        "wrong": [
+          "Faqat PDF fayl nomini tekshirish",
+          "DOCX ni tekshirib, PDF ni ochmaslik",
+          "PDF ni tekshirmasdan asl hujjatni o‘chirish"
+        ],
+        "wrongRu": [
+          "Проверить только имя файла PDF",
+          "Проверить DOCX, но не открывать сам PDF",
+          "Удалить исходный документ, не проверив PDF"
+        ],
+        "wrongWhy": [
+          "Nom fayl tarkibi to‘g‘ri ekanini ko‘rsatmaydi.",
+          "Eksport paytidagi format xatosi DOCX da ko‘rinmasligi mumkin.",
+          "Yagona tekshirilgan asl nusxani erta o‘chirish ishni yo‘qotishi mumkin."
+        ],
+        "wrongWhyRu": [
+          "Имя файла не доказывает корректность его содержимого.",
+          "Ошибка экспорта может не быть видна в исходном DOCX.",
+          "Раннее удаление единственного исходника грозит потерей работы."
+        ]
+      }
     ],
     "computer_m09": [
-      {"prompt":"Login paytida siz boshlamagan MFA tasdiqlash so‘rovi chiqdi. Qanday javob berasiz?","answer":"So‘rovni rad etib, hisob parolini xavfsiz qurilmadan almashtirish va faol sessiyalarni tekshirish","why":"Kutilmagan MFA so‘rovi boshqa odam login urinishini ko‘rsatishi mumkin.","wrong":["So‘rovni tasdiqlab, kim kirganini keyin ko‘rish","MFA ni butunlay o‘chirib qo‘yish","Tasdiqlash kodini emailda yuboruvchiga qaytarish"],"wrongWhy":["Tasdiqlash begona loginni davom ettirishi mumkin.","MFA ni o‘chirish hisob himoyasini pasaytiradi.","Kodni boshqaga berish himoyani chetlab o‘tishga yordam beradi."]},
-      {"prompt":"Siz ikki saytga kirishda bir xil parol ishlatganingizni sezdingiz. Qaysi tuzatish xavfsizroq?","answer":"Har bir hisob uchun alohida kuchli parol yaratib, ishonchli password managerda saqlash","why":"Alohida parol bir sayt buzilganda boshqa hisoblarni himoya qiladi.","wrong":["Barcha hisobda shu parolga bitta raqam qo‘shish","Parollarni umumiy matn faylida saqlash","Yangi parolni email qoralamasiga yozish"],"wrongWhy":["O‘xshash parollar birga taxmin qilinishi mumkin.","Umumiy matn fayli ochiq qolishi yoki ko‘chirilishi mumkin.","Email hisobiga kirgan kishi qoralamadagi parollarni ko‘rishi mumkin."]},
-      {"prompt":"Ommaviy Wi-Fi tarmog‘ida sahifa hisobingizga kirish so‘rayapti va manzil noto‘g‘ri ko‘rinadi. Nima qilasiz?","answer":"Kirish ma’lumotini kiritmay, rasmiy manzilni tekshirib, imkon bo‘lsa ishonchli tarmoqqa o‘tish","why":"Noto‘g‘ri manzil va ochiq tarmoq hisob ma’lumotini tutib olish xavfini oshiradi.","wrong":["Barcha sayt parollarini ketma-ket sinash","Brauzer ogohlantirishini chetlab o‘tish","Tarmoq nomi mashhur joy nomida ekaniga ishonish"],"wrongWhy":["Ko‘p urinish hisobni bloklashi va hisob ma’lumotini oshkor qilishi mumkin.","Ogohlantirishni chetlab o‘tish ulanishni xavfsiz qilmaydi.","Tarmoq nomini istalgan odam qo‘yishi mumkin."]},
-      {"prompt":"Fayllar shubhali tarzda nomi o‘zgardi va ochilmayapti. Qaysi harakat zarar kengayishidan saqlaydi?","answer":"Qurilmani tarmoqdan uzib, tashkilot IT mutaxassisiga xabar berish","why":"Tarmoqdan uzish tarqalish ehtimolini kamaytiradi; mutaxassislar rasmiy tiklash rejasini boshqaradi.","wrong":["Noma’lum to‘lov saytiga karta ma’lumotini yuborish","Zaxira diskni ulab barcha faylni ustidan yozish","Tasodifiy antivirusni yuklab, admin sifatida ishga tushirish"],"wrongWhy":["To‘lov qilish ma’lumotni qaytarmasligi va moliyaviy zarar keltirishi mumkin.","Ulangan zaxirani zararli jarayon ham o‘zgartirishi mumkin.","Noma’lum dastur vaziyatni yomonlashtirishi mumkin."]},
-      {"prompt":"Kompyuterni bir necha daqiqaga qarovsiz qoldirasiz. Ochiq ish saqlangan va sessiya davom etishi kerak. Qaysi amal mos?","answer":"Ekranni qulflash","why":"Qulflash ochiq ishni qoldiradi va hisobga kirishni to‘sadi.","wrong":["Parolni monitor yoniga yozib ketish","Hisobni ochiq holda qoldirish","Brauzer tarixini ko‘rib, o‘sha holatda ketish"],"wrongWhy":["Parolni yonida qoldirish hisobga kirishni osonlashtiradi.","Ochiq hisobdagi fayl va xizmatlarga boshqalar kira oladi.","Tarixni ko‘rish ekranni yoki hisobni qulflamaydi."]}
+      {
+        "prompt": "Login paytida siz boshlamagan MFA tasdiqlash so‘rovi chiqdi. Qanday javob berasiz?",
+        "promptRu": "Пришёл запрос подтверждения MFA, который вы не начинали. Как ответить?",
+        "answer": "So‘rovni rad etib, hisob parolini xavfsiz qurilmadan almashtirish va faol sessiyalarni tekshirish",
+        "answerRu": "Отклонить запрос, сменить пароль с надёжного устройства и проверить активные сессии",
+        "why": "Kutilmagan MFA so‘rovi boshqa odam login urinishini ko‘rsatishi mumkin.",
+        "whyRu": "Неожиданный запрос MFA может означать попытку чужого входа с вашим паролем.",
+        "wrong": [
+          "So‘rovni tasdiqlab, kim kirganini keyin ko‘rish",
+          "MFA ni butunlay o‘chirib qo‘yish",
+          "Tasdiqlash kodini emailda yuboruvchiga qaytarish"
+        ],
+        "wrongRu": [
+          "Одобрить запрос и потом посмотреть, кто зашёл",
+          "Полностью отключить MFA",
+          "Отправить код подтверждения отправителю по почте"
+        ],
+        "wrongWhy": [
+          "Tasdiqlash begona loginni davom ettirishi mumkin.",
+          "MFA ni o‘chirish hisob himoyasini pasaytiradi.",
+          "Kodni boshqaga berish himoyani chetlab o‘tishga yordam beradi."
+        ],
+        "wrongWhyRu": [
+          "Одобрение пустит злоумышленника в ваш аккаунт.",
+          "Отключение MFA ослабит защиту учётной записи.",
+          "Передача кода помогает обойти защиту."
+        ]
+      },
+      {
+        "prompt": "Siz ikki saytga kirishda bir xil parol ishlatganingizni sezdingiz. Qaysi tuzatish xavfsizroq?",
+        "promptRu": "Вы заметили, что используете один и тот же пароль на двух сайтах. Какое исправление безопаснее?",
+        "answer": "Har bir hisob uchun alohida kuchli parol yaratib, ishonchli password managerda saqlash",
+        "answerRu": "Создать отдельный надёжный пароль для каждого аккаунта и хранить их в проверенном менеджере паролей",
+        "why": "Alohida parol bir sayt buzilganda boshqa hisoblarni himoya qiladi.",
+        "whyRu": "Уникальные пароли защищают остальные аккаунты при утечке на одном сайте.",
+        "wrong": [
+          "Barcha hisobda shu parolga bitta raqam qo‘shish",
+          "Parollarni umumiy matn faylida saqlash",
+          "Yangi parolni email qoralamasiga yozish"
+        ],
+        "wrongRu": [
+          "Просто добавить к тому же паролю одну цифру везде",
+          "Сохранить пароли в общем текстовом файле",
+          "Записать новый пароль в черновике электронной почты"
+        ],
+        "wrongWhy": [
+          "O‘xshash parollar birga taxmin qilinishi mumkin.",
+          "Umumiy matn fayli ochiq qolishi yoki ko‘chirilishi mumkin.",
+          "Email hisobiga kirgan kishi qoralamadagi parollarni ko‘rishi mumkin."
+        ],
+        "wrongWhyRu": [
+          "Похожие пароли легко подобрать по шаблону.",
+          "Общий текстовый файл могут открыть или скопировать.",
+          "Любой, кто получит доступ к почте, увидит пароли в черновиках."
+        ]
+      },
+      {
+        "prompt": "Ommaviy Wi-Fi tarmog‘ida sahifa hisobingizga kirish so‘rayapti va manzil noto‘g‘ri ko‘rinadi. Nima qilasiz?",
+        "promptRu": "В общественной сети Wi-Fi страница требует входа в аккаунт, но адрес выглядит неправильно. Ваши действия?",
+        "answer": "Kirish ma’lumotini kiritmay, rasmiy manzilni tekshirib, imkon bo‘lsa ishonchli tarmoqqa o‘tish",
+        "answerRu": "Не вводить данные входа, проверить официальный адрес и по возможности перейти на надёжную сеть",
+        "why": "Noto‘g‘ri manzil va ochiq tarmoq hisob ma’lumotini tutib olish xavfini oshiradi.",
+        "whyRu": "Неверный адрес и открытая сеть повышают риск перехвата данных аккаунта.",
+        "wrong": [
+          "Barcha sayt parollarini ketma-ket sinash",
+          "Brauzer ogohlantirishini chetlab o‘tish",
+          "Tarmoq nomi mashhur joy nomida ekaniga ishonish"
+        ],
+        "wrongRu": [
+          "Перепробовать подряд пароли от всех сайтов",
+          "Проигнорировать предупреждение браузера",
+          "Довериться сети, потому что она называется как популярное место"
+        ],
+        "wrongWhy": [
+          "Ko‘p urinish hisobni bloklashi va hisob ma’lumotini oshkor qilishi mumkin.",
+          "Ogohlantirishni chetlab o‘tish ulanishni xavfsiz qilmaydi.",
+          "Tarmoq nomini istalgan odam qo‘yishi mumkin."
+        ],
+        "wrongWhyRu": [
+          "Множество попыток может заблокировать аккаунт и раскрыть пароли.",
+          "Обход предупреждения не делает подключение безопасным.",
+          "Любой злоумышленник может задать сети знакомое название."
+        ]
+      },
+      {
+        "prompt": "Fayllar shubhali tarzda nomi o‘zgardi va ochilmayapti. Qaysi harakat zarar kengayishidan saqlaydi?",
+        "promptRu": "Имена файлов на компьютере подозрительно изменились и они перестали открываться. Какое действие ограничит ущерб?",
+        "answer": "Qurilmani tarmoqdan uzib, tashkilot IT mutaxassisiga xabar berish",
+        "answerRu": "Отключить устройство от сети и сообщить IT-специалисту организации",
+        "why": "Tarmoqdan uzish tarqalish ehtimolini kamaytiradi; mutaxassislar rasmiy tiklash rejasini boshqaradi.",
+        "whyRu": "Отключение от сети снижает риск распространения угрозы, а специалисты применят официальный план восстановления.",
+        "wrong": [
+          "Noma’lum to‘lov saytiga karta ma’lumotini yuborish",
+          "Zaxira diskni ulab barcha faylni ustidan yozish",
+          "Tasodifiy antivirusni yuklab, admin sifatida ishga tushirish"
+        ],
+        "wrongRu": [
+          "Отправить данные банковской карты на неизвестный сайт оплаты",
+          "Подключить резервный диск и перезаписать все файлы",
+          "Скачать случайный антивирус и запустить его с правами администратора"
+        ],
+        "wrongWhy": [
+          "To‘lov qilish ma’lumotni qaytarmasligi va moliyaviy zarar keltirishi mumkin.",
+          "Ulangan zaxirani zararli jarayon ham o‘zgartirishi mumkin.",
+          "Noma’lum dastur vaziyatni yomonlashtirishi mumkin."
+        ],
+        "wrongWhyRu": [
+          "Оплата выкупа не гарантирует возврат файлов и ведёт к финансовым потерям.",
+          "Вредоносный процесс может повредить и подключённую резервную копию.",
+          "Случайная неизвестная программа способна усугубить ситуацию."
+        ]
+      },
+      {
+        "prompt": "Kompyuterni bir necha daqiqaga qarovsiz qoldirasiz. Ochiq ish saqlangan va sessiya davom etishi kerak. Qaysi amal mos?",
+        "promptRu": "Вы оставляете компьютер без присмотра на несколько минут; работа сохранена и сессия должна остаться открытой. Что сделать?",
+        "answer": "Ekranni qulflash",
+        "answerRu": "Заблокировать экран",
+        "why": "Qulflash ochiq ishni qoldiradi va hisobga kirishni to‘sadi.",
+        "whyRu": "Блокировка сохраняет открытую работу и не даёт посторонним доступа к учётной записи.",
+        "wrong": [
+          "Parolni monitor yoniga yozib ketish",
+          "Hisobni ochiq holda qoldirish",
+          "Brauzer tarixini ko‘rib, o‘sha holatda ketish"
+        ],
+        "wrongRu": [
+          "Оставить записанный пароль рядом с монитором",
+          "Оставить аккаунт открытым",
+          "Открыть историю браузера и уйти"
+        ],
+        "wrongWhy": [
+          "Parolni yonida qoldirish hisobga kirishni osonlashtiradi.",
+          "Ochiq hisobdagi fayl va xizmatlarga boshqalar kira oladi.",
+          "Tarixni ko‘rish ekranni yoki hisobni qulflamaydi."
+        ],
+        "wrongWhyRu": [
+          "Записанный рядом пароль облегчает чужой вход.",
+          "Через открытую учётную запись посторонние увидят файлы и сервисы.",
+          "Просмотр истории не блокирует экран и аккаунт."
+        ]
+      }
     ],
     "computer_m10": [
-      {"prompt":"Kompyuter sekinlashdi va bir nechta hujjat ochiq. Qaysi birinchi qadam ma’lumotni asraydi?","answer":"Ishni saqlab, ishlamayotgan ortiqcha ilovalarni odatiy usulda yopish","why":"Saqlash kiritilgan o‘zgarishlarni himoya qiladi; ortiqcha ilovalarni yopish yukni kamaytiradi.","wrong":["Quvvat tugmasini ushlab, majburan o‘chirish","Tizim papkalarini o‘chirish","Noma’lum RAM tozalagich o‘rnatish"],"wrongWhy":["Majburiy o‘chirish saqlanmagan ma’lumotni yo‘qotishi mumkin.","Tizim papkalarini o‘chirish Windows yoki ilovalarni buzishi mumkin.","Noma’lum tozalagich zararli bo‘lishi yoki ma’lumotga tegishi mumkin."]},
-      {"prompt":"Wi-Fi belgisi ulangan, ammo sahifalar ochilmayapti. Qaysi tekshiruvlar xavfsiz tartibga yaqin?","answer":"Boshqa ishonchli saytda ulanishni sinab, Wi-Fi ni uzib-ulash va mas’ul routerini tekshirish","why":"Bu qadamlar tarmoq muammosini ajratadi va noma’lum sozlamani o‘zgartirmaydi.","wrong":["Wi-Fi parolini ommaviy chatga yuborish","Router simlarini elektr ulangan paytda ochish","Barcha tarmoq himoya sozlamasini o‘chirish"],"wrongWhy":["Parolni ommaviy ulashish begonalarga tarmoqqa kirish beradi.","Router ichini ochish elektr va jihoz xavfini tug‘diradi.","Himoyani o‘chirish qurilmani keraksiz xavfga qo‘yadi."]},
-      {"prompt":"Printer hujjatni chiqarmayapti, navbatda eski ishlar turibdi. Qaysi qadamni avval tekshirasiz?","answer":"To‘g‘ri printerni tanlab, qog‘oz, ulanish va navbatdagi to‘xtab qolgan ishni tekshirish","why":"Tanlangan printer va navbat holati chop etishdagi odatiy sabablardir.","wrong":["Windows papkalarini o‘chirib bo‘sh joy ochish","Printerni qayta-qayta rozetkadan uzish","Hujjatni ko‘rmasdan o‘n marta yuborish"],"wrongWhy":["Windows papkalarini o‘chirish xavfli va navbatni tuzatmaydi.","Qayta-qayta uzish spooler yoki qurilmaga ziyon yetkazishi mumkin.","Takror yuborish navbatni yanada to‘ldiradi."]},
-      {"prompt":"Video darsda ovoz yo‘q. Quloqchin ulangan bo‘lishi mumkin. Qaysi tartib mos?","answer":"Mute va balandlikni, so‘ng Windows Sound dagi Output device ni tekshirish","why":"Ovoz mute qilingan yoki boshqa chiqish qurilmasiga yo‘naltirilgan bo‘lishi mumkin.","wrong":["Hujjatni PDF ga eksport qilish","Tizim blokini ochib ovoz kartasini olish","Brauzer tarixini tozalash"],"wrongWhy":["PDF eksporti ovoz chiqishini sozlamaydi.","Qurilmani ochish xavfli va birinchi tekshiruv emas.","Tarixni tozalash audio chiqish yo‘lini o‘zgartirmaydi."]},
-      {"prompt":"Mahalla tadbiri loyihasi tugadi: hujjat, jadval, taqdimot va PDF tayyor. Umumiy kompyuterdan chiqishdan oldin nima qilasiz?","answer":"Tasdiqlangan joyda fayllarni qayta ochib tekshirib, keraksiz mahalliy nusxalarni olib tashlab, hisobdan chiqish","why":"Tekshirilgan nusxa saqlanadi, umumiy qurilmadagi shaxsiy qoldiqlar va ochiq sessiya tozalanadi.","wrong":["Yakuniy fayllarni Desktop da qoldirib, hisobni ochiq qoldirish","Faqat taqdimot nomini tekshirib, barcha faylni o‘chirish","Hamma faylni ochiq ulashish havolasiga joylash"],"wrongWhy":["Ochiq Desktop va sessiya boshqa foydalanuvchiga fayl yoki hisobni ko‘rsatadi.","Tekshirilmagan o‘chirish deliverables ni yo‘qotishi mumkin.","Ommaviy havola shaxsiy hujjatlarni keraksiz tarqatishi mumkin."]}
+      {
+        "prompt": "Kompyuter sekinlashdi va bir nechta hujjat ochiq. Qaysi birinchi qadam ma’lumotni asraydi?",
+        "promptRu": "Компьютер замедлился при нескольких открытых документах. Какой первый шаг сбережёт ваши данные?",
+        "answer": "Ishni saqlab, ishlamayotgan ortiqcha ilovalarni odatiy usulda yopish",
+        "answerRu": "Сохранить работу и обычным способом закрыть лишние неиспользуемые приложения",
+        "why": "Saqlash kiritilgan o‘zgarishlarni himoya qiladi; ortiqcha ilovalarni yopish yukni kamaytiradi.",
+        "whyRu": "Сохранение защищает внесённые правки, а закрытие лишних программ снижает нагрузку.",
+        "wrong": [
+          "Quvvat tugmasini ushlab, majburan o‘chirish",
+          "Tizim papkalarini o‘chirish",
+          "Noma’lum RAM tozalagich o‘rnatish"
+        ],
+        "wrongRu": [
+          "Удерживать кнопку питания для принудительного выключения",
+          "Удалить системные папки",
+          "Установить неизвестный «очиститель RAM»"
+        ],
+        "wrongWhy": [
+          "Majburiy o‘chirish saqlanmagan ma’lumotni yo‘qotishi mumkin.",
+          "Tizim papkalarini o‘chirish Windows yoki ilovalarni buzishi mumkin.",
+          "Noma’lum tozalagich zararli bo‘lishi yoki ma’lumotga tegishi mumkin."
+        ],
+        "wrongWhyRu": [
+          "Принудительное выключение может уничтожить несохранённые данные.",
+          "Удаление системных папок способно сломать Windows и программы.",
+          "Неизвестный очиститель может оказаться вредоносным."
+        ]
+      },
+      {
+        "prompt": "Wi-Fi belgisi ulangan, ammo sahifalar ochilmayapti. Qaysi tekshiruvlar xavfsiz tartibga yaqin?",
+        "promptRu": "Значок Wi-Fi показывает подключение, но сайты не открываются. Какая последовательность проверок наиболее безопасна?",
+        "answer": "Boshqa ishonchli saytda ulanishni sinab, Wi-Fi ni uzib-ulash va mas’ul routerini tekshirish",
+        "answerRu": "Проверить другой надёжный сайт, переподключить Wi-Fi и обратиться к владельцу роутера для проверки",
+        "why": "Bu qadamlar tarmoq muammosini ajratadi va noma’lum sozlamani o‘zgartirmaydi.",
+        "whyRu": "Эти шаги локализуют сетевую неполадку, не нарушая системные настройки.",
+        "wrong": [
+          "Wi-Fi parolini ommaviy chatga yuborish",
+          "Router simlarini elektr ulangan paytda ochish",
+          "Barcha tarmoq himoya sozlamasini o‘chirish"
+        ],
+        "wrongRu": [
+          "Отправить пароль от Wi-Fi в общий чат",
+          "Вскрыть включённый в розетку роутер и проверить провода",
+          "Отключить все настройки сетевой защиты"
+        ],
+        "wrongWhy": [
+          "Parolni ommaviy ulashish begonalarga tarmoqqa kirish beradi.",
+          "Router ichini ochish elektr va jihoz xavfini tug‘diradi.",
+          "Himoyani o‘chirish qurilmani keraksiz xavfga qo‘yadi."
+        ],
+        "wrongWhyRu": [
+          "Публикация пароля откроет сеть посторонним.",
+          "Вскрытие включённого роутера опасно ударом тока и поломкой.",
+          "Отключение защиты подвергает устройство лишнему риску."
+        ]
+      },
+      {
+        "prompt": "Printer hujjatni chiqarmayapti, navbatda eski ishlar turibdi. Qaysi qadamni avval tekshirasiz?",
+        "promptRu": "Принтер не печатает документ, а в очереди висят старые задания. Что проверить в первую очередь?",
+        "answer": "To‘g‘ri printerni tanlab, qog‘oz, ulanish va navbatdagi to‘xtab qolgan ishni tekshirish",
+        "answerRu": "Убедиться в выборе правильного принтера, проверить бумагу, подключение и зависшие задания в очереди",
+        "why": "Tanlangan printer va navbat holati chop etishdagi odatiy sabablardir.",
+        "whyRu": "Неверный принтер, отсутствие бумаги или застрявшая очередь — самые частые причины проблем с печатью.",
+        "wrong": [
+          "Windows papkalarini o‘chirib bo‘sh joy ochish",
+          "Printerni qayta-qayta rozetkadan uzish",
+          "Hujjatni ko‘rmasdan o‘n marta yuborish"
+        ],
+        "wrongRu": [
+          "Удалить папки Windows для освобождения места",
+          "Многократно выдёргивать принтер из розетки",
+          "Отправить документ на печать ещё десять раз подряд"
+        ],
+        "wrongWhy": [
+          "Windows papkalarini o‘chirish xavfli va navbatni tuzatmaydi.",
+          "Qayta-qayta uzish spooler yoki qurilmaga ziyon yetkazishi mumkin.",
+          "Takror yuborish navbatni yanada to‘ldiradi."
+        ],
+        "wrongWhyRu": [
+          "Удаление системных папок опасно и не очищает очередь печати.",
+          "Постоянное выдёргивание из сети может повредить устройство или спулер печати.",
+          "Повторная отправка только сильнее забьёт очередь."
+        ]
+      },
+      {
+        "prompt": "Video darsda ovoz yo‘q. Quloqchin ulangan bo‘lishi mumkin. Qaysi tartib mos?",
+        "promptRu": "В видеоуроке нет звука; возможно, подключены наушники. Какой порядок проверки подходит?",
+        "answer": "Mute va balandlikni, so‘ng Windows Sound dagi Output device ni tekshirish",
+        "answerRu": "Проверить Mute и громкость, а затем Output device в разделе Sound настроек Windows",
+        "why": "Ovoz mute qilingan yoki boshqa chiqish qurilmasiga yo‘naltirilgan bo‘lishi mumkin.",
+        "whyRu": "Звук может быть отключён кнопкой Mute или направлен на другое устройство вывода.",
+        "wrong": [
+          "Hujjatni PDF ga eksport qilish",
+          "Tizim blokini ochib ovoz kartasini olish",
+          "Brauzer tarixini tozalash"
+        ],
+        "wrongRu": [
+          "Экспортировать документ в PDF",
+          "Разобрать системный блок и вынуть звуковую карту",
+          "Очистить историю браузера"
+        ],
+        "wrongWhy": [
+          "PDF eksporti ovoz chiqishini sozlamaydi.",
+          "Qurilmani ochish xavfli va birinchi tekshiruv emas.",
+          "Tarixni tozalash audio chiqish yo‘lini o‘zgartirmaydi."
+        ],
+        "wrongWhyRu": [
+          "Экспорт в PDF никак не настраивает вывод звука.",
+          "Вскрытие компьютера небезопасно и не является первичной проверкой.",
+          "Очистка истории не меняет устройство вывода звука."
+        ]
+      },
+      {
+        "prompt": "Mahalla tadbiri loyihasi tugadi: hujjat, jadval, taqdimot va PDF tayyor. Umumiy kompyuterdan chiqishdan oldin nima qilasiz?",
+        "promptRu": "Проект мероприятия завершён: готовы документ, таблица, презентация и PDF. Что сделать перед уходом с общего компьютера?",
+        "answer": "Tasdiqlangan joyda fayllarni qayta ochib tekshirib, keraksiz mahalliy nusxalarni olib tashlab, hisobdan chiqish",
+        "answerRu": "Повторно открыть и проверить файлы в одобренном хранилище, убрать лишние локальные копии и выйти из аккаунта",
+        "why": "Tekshirilgan nusxa saqlanadi, umumiy qurilmadagi shaxsiy qoldiqlar va ochiq sessiya tozalanadi.",
+        "whyRu": "Так итоговые файлы будут надёжно сохранены, а на общем устройстве не останутся личные копии и открытая сессия.",
+        "wrong": [
+          "Yakuniy fayllarni Desktop da qoldirib, hisobni ochiq qoldirish",
+          "Faqat taqdimot nomini tekshirib, barcha faylni o‘chirish",
+          "Hamma faylni ochiq ulashish havolasiga joylash"
+        ],
+        "wrongRu": [
+          "Оставить итоговые файлы на Desktop и не выходить из аккаунта",
+          "Проверить только имя презентации и удалить все файлы",
+          "Загрузить все файлы по открытой общедоступной ссылке"
+        ],
+        "wrongWhy": [
+          "Ochiq Desktop va sessiya boshqa foydalanuvchiga fayl yoki hisobni ko‘rsatadi.",
+          "Tekshirilmagan o‘chirish deliverables ni yo‘qotishi mumkin.",
+          "Ommaviy havola shaxsiy hujjatlarni keraksiz tarqatishi mumkin."
+        ],
+        "wrongWhyRu": [
+          "Файлы на рабочем столе и открытый аккаунт будут доступны следующему пользователю.",
+          "Удаление без проверки может уничтожить результаты проекта.",
+          "Открытая ссылка может лишний раз распространить личные документы."
+        ]
+      }
     ]
   },
   "final": [
-    {"prompt":"Siz ikki kunlik loyiha uchun fayl tayyorlaysiz va ertaga qaytasiz. Qaysi amallar papka va versiyani keyin topishni osonlashtiradi?","answer":"Loyihaga aniq papka yaratib, mazmunli nom bilan saqlab, qayta ochib tekshirish","why":"Papka, mazmunli nom va qayta ochish faylning joyi va holatini tasdiqlaydi.","wrong":["Hammasini Downloads ga aralashtirib saqlash","Faqat Desktop dagi bitta nusxani ishlatish","Fayllarni nomini tekshirmasdan emailga biriktirish"],"wrongWhy":["Downloads ichida turli manbalar aralashadi va topish qiyinlashadi.","Yagona qurilmadagi nusxa nosozlikda yo‘qolishi mumkin.","Noto‘g‘ri versiya yoki fayl yuborilishi mumkin."]},
-    {"prompt":"Hisobot jadvalida qatorlar va formulalar bor. Ismlarni tartiblashda jami noto‘g‘ri bo‘lib qolmasin. Qanday saralaysiz?","answer":"Butun jadval qatorlarini ism ustuni bo‘yicha saralash","why":"Qatorlar birga siljiydi va har bir yozuvning boshqa ustunlari mos qoladi.","wrong":["Faqat ism ustunini saralash","Jami katakni qo‘lda o‘zgartirish","Jadvalni skrinshotga aylantirish"],"wrongWhy":["Faqat bitta ustunni saralash qatorlardagi moslikni buzishi mumkin.","Qo‘lda jami o‘zgartirish formulani yangilamaydi.","Skrinshotda saralash yoki hisoblash imkoni yo‘q."]},
-    {"prompt":"Sizga tanish tashkilot nomidan noodatiy to‘lov xati keldi. Manzil bitta harf bilan farq qiladi va muddat shoshiltiryapti. Qaysi javob xavfsiz?","answer":"Havolani bosmay, oldindan ma’lum rasmiy telefon yoki sayt orqali tashkilotga murojaat qilish","why":"Mustaqil kanal yuboruvchini tekshiradi; xatdagi manzilga tayanmaysiz.","wrong":["Havolani ochib, hisob parolini kiritib ko‘rish","Ilovani yuklab, yuboruvchiga javob yuborish","Ko‘rinadigan logo va ismga ishonish"],"wrongWhy":["Soxta sahifaga parol berib qo‘yishingiz mumkin.","Noma’lum ilova qurilmaga zarar yetkazishi mumkin.","Logo va ismni soxtalashtirish oson."]},
-    {"prompt":"Bulutdagi e’lonni ustoz izohlaydi, sinfdoshlar ko‘radi, lekin faqat siz tahrirlaysiz. Qaysi ulashish tartibi mos?","answer":"Ustozga Commenter, guruhga Viewer, havolani faqat kerakli odamlarga berish","why":"Ruxsatlar vazifaga mos va havola auditoriyasi cheklangan bo‘ladi.","wrong":["Barchaga Editor, Anyone with link","Ustozga Owner va guruhga Editor","Hujjatni parolni ilova qilib yuborish"],"wrongWhy":["Barcha oluvchilar faylni o‘zgartirishi mumkin.","Egalik va tahrir huquqi so‘ralganidan ortiq.","Parolni shu fayl yonida yuborish xavfsizlikni kuchaytirmaydi."]},
-    {"prompt":"Sizga kelgan PDF ko‘rinishidagi fayl `taklif.pdf.exe` deb tugaydi. Qaysi ish to‘g‘ri?","answer":"Uni ishga tushirmasdan, yuboruvchini va rasmiy manbani tekshirish","why":"Oxirgi .exe bajariladigan faylni ko‘rsatadi; ko‘rinadigan .pdf qismi xavfsizlik bermaydi.","wrong":["Oxirgi .exe ni nomidan o‘chirib, keyin ochish","Ma’mur huquqida ishga tushirish","Kengaytma ko‘rinmasin deb Explorer sozlamasini o‘zgartirish"],"wrongWhy":["Nomini o‘zgartirish faylni PDF ga aylantirmaydi.","Ma’mur huquqi zararli kodga ko‘proq vakolat beradi.","Kengaytmani yashirish fayl turini aniqlashni qiyinlashtiradi."]},
-    {"prompt":"Ommaviy kompyuterda dars hisobi bilan ishladingiz. Tanaffusga chiqasiz, lekin dars ochiq qolishi kerak. Qaysi amal mos?","answer":"Ekranni qulflab, qaytgach o‘zingiz autentifikatsiyadan o‘tish","why":"Qulflash sessiyani qoldiradi va begonalarning ekrandan foydalanishiga to‘sqinlik qiladi.","wrong":["Parolni qog‘ozda klaviatura yonida qoldirish","Hisobni ochiq qoldirish","Faqat brauzerni minimallashtirish"],"wrongWhy":["Qog‘ozdagi parol hisobni ochib berishi mumkin.","Ochiq hisobdagi ma’lumot va xabarlar ko‘rinib qoladi.","Minimallashtirish hisobni qulflamaydi."]},
-    {"prompt":"Saqlanmagan hujjat ochiq, Windows esa yangilanish uchun restart so‘rayapti. Nima qilasiz?","answer":"Hujjatni saqlab, yangilanishni ishga tushirish uchun quvvatni tekshirib, ko‘rsatmaga amal qilish","why":"Saqlash ishingizni himoya qiladi; quvvat va ko‘rsatmani tekshirish yangilanishni uzmaslikka yordam beradi.","wrong":["Yangilanish o‘rnatilayotganda quvvatni uzish","Restart so‘rovini majburan qayta-qayta bosish","Windows Update papkasini qo‘lda o‘chirish"],"wrongWhy":["Quvvatni uzish yangilanishni buzishi mumkin.","Takroriy buyruqlar jarayonni uzib, xatoga sabab bo‘lishi mumkin.","Tizim fayllarini qo‘lda o‘chirish Windowsga zarar yetkazishi mumkin."]},
-    {"prompt":"Taqdimot PDF ga eksport qilindi. Bir sahifada matn kesilgandek ko‘rinyapti. Nima qilasiz?","answer":"PDF ni ochib sahifa joylashuvini tekshirib, manba taqdimotni tuzatib, qayta eksport qilish","why":"Eksport natijasini tekshirish kesilgan matnni topsa, asl faylda tuzatishga imkon beradi.","wrong":["PDF nomini o‘zgartirib yuborish","Faqat PPTX faylni ko‘rib, PDF ni tekshirmaslik","Kesilgan sahifani yashirib, hamma faylni yuborish"],"wrongWhy":["Nom o‘zgarishi kesilgan matnni tuzatmaydi.","PDF eksportida manbada ko‘rinmagan joylashuv xatosi bo‘lishi mumkin.","Kerakli ma’lumotni yashirish deliverable sifatini pasaytiradi."]},
-    {"prompt":"Noutbukda ovoz yo‘q, Bluetooth quloqchin ulangan. Qaysi tekshiruvni avval bajarasiz?","answer":"Mute va balandlikni, keyin Settings dagi Output device ni tekshirish","why":"Ovoz boshqa chiqish qurilmasiga yo‘naltirilgan bo‘lishi yoki mute bo‘lishi mumkin.","wrong":["Brauzer tarixini tozalash","Bluetooth qurilmasini ko‘rmasdan Windows ni qayta o‘rnatish","Karnay ichidagi simni sug‘urib tekshirish"],"wrongWhy":["Tarix audio chiqish qurilmasini o‘zgartirmaydi.","Qayta o‘rnatish ortiqcha va ma’lumotni yo‘qotishi mumkin.","Qurilmani ochish xavfli; avval sozlamalarni ko‘ring."]},
-    {"prompt":"Loyiha tugadi va fayllar tasdiqlangan bulut joyida qayta ochilib tekshirildi. Kutubxona kompyuteridan ketishdan oldin yana nima qilasiz?","answer":"Faqat shaxsiy keraksiz mahalliy nusxalarni olib tashlab, akkauntdan chiqish","why":"Natija saqlanganini tekshirgandan keyin mahalliy nusxani nazorat qilib, ochiq hisobni yopasiz.","wrong":["Tasdiqlangan bulut fayllarini ham butunlay o‘chirish","Akkauntni ochiq qoldirib, fayllarni Desktop da qoldirish","Barcha papkani Savatga tashlash"],"wrongWhy":["Tekshirilgan yakuniy nusxani o‘chirish ishni yo‘qotadi.","Ochiq hisob boshqa foydalanuvchiga fayl va shaxsiy ma’lumotni ko‘rsatadi.","Barcha papkani o‘chirish kerakli ishni yo‘qotishi mumkin."]}
+    {
+      "prompt": "Siz ikki kunlik loyiha uchun fayl tayyorlaysiz va ertaga qaytasiz. Qaysi amallar papka va versiyani keyin topishni osonlashtiradi?",
+      "promptRu": "Вы готовите файлы для двухдневного проекта и вернётесь к ним завтра. Какие действия облегчат поиск нужной папки и версии?",
+      "answer": "Loyihaga aniq papka yaratib, mazmunli nom bilan saqlab, qayta ochib tekshirish",
+      "answerRu": "Создать отдельную папку для проекта, сохранить файлы с осмысленными именами и проверить повторным открытием",
+      "why": "Papka, mazmunli nom va qayta ochish faylning joyi va holatini tasdiqlaydi.",
+      "whyRu": "Папка, понятное имя и повторное открытие подтверждают местоположение и сохранность работы.",
+      "wrong": [
+        "Hammasini Downloads ga aralashtirib saqlash",
+        "Faqat Desktop dagi bitta nusxani ishlatish",
+        "Fayllarni nomini tekshirmasdan emailga biriktirish"
+      ],
+      "wrongRu": [
+        "Сложить всё вперемешку в папку Downloads",
+        "Работать только с одной копией на Desktop",
+        "Прикреплять файлы к письму, не проверяя их названия"
+      ],
+      "wrongWhy": [
+        "Downloads ichida turli manbalar aralashadi va topish qiyinlashadi.",
+        "Yagona qurilmadagi nusxa nosozlikda yo‘qolishi mumkin.",
+        "Noto‘g‘ri versiya yoki fayl yuborilishi mumkin."
+      ],
+      "wrongWhyRu": [
+        "В Downloads файлы из разных источников легко теряются.",
+        "Единственная локальная копия может пропасть при сбое устройства.",
+        "Без проверки имён легко отправить старую или неверную версию."
+      ]
+    },
+    {
+      "prompt": "Hisobot jadvalida qatorlar va formulalar bor. Ismlarni tartiblashda jami noto‘g‘ri bo‘lib qolmasin. Qanday saralaysiz?",
+      "promptRu": "В отчётной таблице есть строки и формулы. Как отсортировать имена, чтобы итоги не сломались?",
+      "answer": "Butun jadval qatorlarini ism ustuni bo‘yicha saralash",
+      "answerRu": "Сортировать все строки таблицы целиком по столбцу с именами",
+      "why": "Qatorlar birga siljiydi va har bir yozuvning boshqa ustunlari mos qoladi.",
+      "whyRu": "Строки перемещаются вместе, сохраняя правильное соответствие между всеми столбцами каждой записи.",
+      "wrong": [
+        "Faqat ism ustunini saralash",
+        "Jami katakni qo‘lda o‘zgartirish",
+        "Jadvalni skrinshotga aylantirish"
+      ],
+      "wrongRu": [
+        "Отсортировать только столбец с именами",
+        "Исправить итоговую ячейку вручную",
+        "Сделать скриншот таблицы"
+      ],
+      "wrongWhy": [
+        "Faqat bitta ustunni saralash qatorlardagi moslikni buzishi mumkin.",
+        "Qo‘lda jami o‘zgartirish formulani yangilamaydi.",
+        "Skrinshotda saralash yoki hisoblash imkoni yo‘q."
+      ],
+      "wrongWhyRu": [
+        "Сортировка одного столбца нарушит соответствие данных в строках.",
+        "Ручное изменение итога не обновляет формулу.",
+        "На скриншоте невозможно сортировать данные или вести расчёты."
+      ]
+    },
+    {
+      "prompt": "Sizga tanish tashkilot nomidan noodatiy to‘lov xati keldi. Manzil bitta harf bilan farq qiladi va muddat shoshiltiryapti. Qaysi javob xavfsiz?",
+      "promptRu": "От имени знакомой организации пришло необычное письмо с требованием оплаты; адрес отличается на одну букву, а срок поджимает. Какой ответ безопасен?",
+      "answer": "Havolani bosmay, oldindan ma’lum rasmiy telefon yoki sayt orqali tashkilotga murojaat qilish",
+      "answerRu": "Не нажимать на ссылку и связаться с организацией по заранее известному официальному телефону или сайту",
+      "why": "Mustaqil kanal yuboruvchini tekshiradi; xatdagi manzilga tayanmaysiz.",
+      "whyRu": "Независимый официальный канал проверяет отправителя без опоры на подозрительное письмо.",
+      "wrong": [
+        "Havolani ochib, hisob parolini kiritib ko‘rish",
+        "Ilovani yuklab, yuboruvchiga javob yuborish",
+        "Ko‘rinadigan logo va ismga ishonish"
+      ],
+      "wrongRu": [
+        "Открыть ссылку и попробовать ввести пароль от аккаунта",
+        "Скачать вложение и написать ответ отправителю",
+        "Довериться отображаемому логотипу и имени"
+      ],
+      "wrongWhy": [
+        "Soxta sahifaga parol berib qo‘yishingiz mumkin.",
+        "Noma’lum ilova qurilmaga zarar yetkazishi mumkin.",
+        "Logo va ismni soxtalashtirish oson."
+      ],
+      "wrongWhyRu": [
+        "На поддельной странице можно передать пароль мошенникам.",
+        "Незнакомое вложение способно заразить устройство.",
+        "Логотип и отображаемое имя легко подделать."
+      ]
+    },
+    {
+      "prompt": "Bulutdagi e’lonni ustoz izohlaydi, sinfdoshlar ko‘radi, lekin faqat siz tahrirlaysiz. Qaysi ulashish tartibi mos?",
+      "promptRu": "Объявление в облаке должен комментировать учитель, просматривать одноклассники, а редактировать только вы. Какая схема доступа подходит?",
+      "answer": "Ustozga Commenter, guruhga Viewer, havolani faqat kerakli odamlarga berish",
+      "answerRu": "Назначить учителю Commenter, группе — Viewer, а ссылку открыть только нужным людям",
+      "why": "Ruxsatlar vazifaga mos va havola auditoriyasi cheklangan bo‘ladi.",
+      "whyRu": "Права точно соответствуют задачам, а круг доступа ограничен.",
+      "wrong": [
+        "Barchaga Editor, Anyone with link",
+        "Ustozga Owner va guruhga Editor",
+        "Hujjatni parolni ilova qilib yuborish"
+      ],
+      "wrongRu": [
+        "Выдать всем Editor и включить Anyone with link",
+        "Назначить учителю Owner, а группе — Editor",
+        "Отправить документ вместе с паролем во вложении"
+      ],
+      "wrongWhy": [
+        "Barcha oluvchilar faylni o‘zgartirishi mumkin.",
+        "Egalik va tahrir huquqi so‘ralganidan ortiq.",
+        "Parolni shu fayl yonida yuborish xavfsizlikni kuchaytirmaydi."
+      ],
+      "wrongWhyRu": [
+        "Тогда любой получатель сможет изменять документ.",
+        "Права владения и редактирования здесь избыточны.",
+        "Передача пароля рядом с файлом не повышает безопасность."
+      ]
+    },
+    {
+      "prompt": "Sizga kelgan PDF ko‘rinishidagi fayl `taklif.pdf.exe` deb tugaydi. Qaysi ish to‘g‘ri?",
+      "promptRu": "Присланный якобы PDF-файл имеет имя `taklif.pdf.exe`. Как правильно поступить?",
+      "answer": "Uni ishga tushirmasdan, yuboruvchini va rasmiy manbani tekshirish",
+      "answerRu": "Не запускать файл и проверить отправителя и официальный источник",
+      "why": "Oxirgi .exe bajariladigan faylni ko‘rsatadi; ko‘rinadigan .pdf qismi xavfsizlik bermaydi.",
+      "whyRu": "Конечное расширение .exe указывает на исполняемый файл; видимая часть .pdf не делает его безопасным.",
+      "wrong": [
+        "Oxirgi .exe ni nomidan o‘chirib, keyin ochish",
+        "Ma’mur huquqida ishga tushirish",
+        "Kengaytma ko‘rinmasin deb Explorer sozlamasini o‘zgartirish"
+      ],
+      "wrongRu": [
+        "Убрать в конце .exe из имени и открыть файл",
+        "Запустить файл с правами администратора",
+        "Изменить настройки Explorer, чтобы скрыть расширения"
+      ],
+      "wrongWhy": [
+        "Nomini o‘zgartirish faylni PDF ga aylantirmaydi.",
+        "Ma’mur huquqi zararli kodga ko‘proq vakolat beradi.",
+        "Kengaytmani yashirish fayl turini aniqlashni qiyinlashtiradi."
+      ],
+      "wrongWhyRu": [
+        "Переименование не превращает исполняемый файл в PDF.",
+        "Права администратора дадут вредоносному коду больше полномочий.",
+        "Скрытие расширений лишь мешает распознать настоящий тип файла."
+      ]
+    },
+    {
+      "prompt": "Ommaviy kompyuterda dars hisobi bilan ishladingiz. Tanaffusga chiqasiz, lekin dars ochiq qolishi kerak. Qaysi amal mos?",
+      "promptRu": "Вы занимались в учебном аккаунте на общем компьютере и уходите на короткий перерыв, но урок должен остаться открытым. Что сделать?",
+      "answer": "Ekranni qulflab, qaytgach o‘zingiz autentifikatsiyadan o‘tish",
+      "answerRu": "Заблокировать экран и после возвращения снова пройти аутентификацию самостоятельно",
+      "why": "Qulflash sessiyani qoldiradi va begonalarning ekrandan foydalanishiga to‘sqinlik qiladi.",
+      "whyRu": "Блокировка сохраняет открытую сессию и не даёт посторонним воспользоваться экраном.",
+      "wrong": [
+        "Parolni qog‘ozda klaviatura yonida qoldirish",
+        "Hisobni ochiq qoldirish",
+        "Faqat brauzerni minimallashtirish"
+      ],
+      "wrongRu": [
+        "Оставить пароль на листке рядом с клавиатурой",
+        "Оставить учётную запись открытой",
+        "Просто свернуть браузер"
+      ],
+      "wrongWhy": [
+        "Qog‘ozdagi parol hisobni ochib berishi mumkin.",
+        "Ochiq hisobdagi ma’lumot va xabarlar ko‘rinib qoladi.",
+        "Minimallashtirish hisobni qulflamaydi."
+      ],
+      "wrongWhyRu": [
+        "Пароль на листке откроет доступ к вашему аккаунту.",
+        "В открытом аккаунте видны личные данные и сообщения.",
+        "Сворачивание браузера не блокирует учётную запись."
+      ]
+    },
+    {
+      "prompt": "Saqlanmagan hujjat ochiq, Windows esa yangilanish uchun restart so‘rayapti. Nima qilasiz?",
+      "promptRu": "Открыт несохранённый документ, а Windows просит перезагрузку для установки обновления. Ваши действия?",
+      "answer": "Hujjatni saqlab, yangilanishni ishga tushirish uchun quvvatni tekshirib, ko‘rsatmaga amal qilish",
+      "answerRu": "Сохранить документ, проверить питание перед запуском обновления и следовать инструкциям",
+      "why": "Saqlash ishingizni himoya qiladi; quvvat va ko‘rsatmani tekshirish yangilanishni uzmaslikka yordam beradi.",
+      "whyRu": "Сохранение бережёт работу, а проверка питания помогает завершить обновление без сбоев.",
+      "wrong": [
+        "Yangilanish o‘rnatilayotganda quvvatni uzish",
+        "Restart so‘rovini majburan qayta-qayta bosish",
+        "Windows Update papkasini qo‘lda o‘chirish"
+      ],
+      "wrongRu": [
+        "Отключить питание во время установки обновления",
+        "Многократно принудительно нажимать запрос перезагрузки",
+        "Вручную удалить папку Windows Update"
+      ],
+      "wrongWhy": [
+        "Quvvatni uzish yangilanishni buzishi mumkin.",
+        "Takroriy buyruqlar jarayonni uzib, xatoga sabab bo‘lishi mumkin.",
+        "Tizim fayllarini qo‘lda o‘chirish Windowsga zarar yetkazishi mumkin."
+      ],
+      "wrongWhyRu": [
+        "Отключение питания может повредить обновление.",
+        "Повторные принудительные команды способны прервать процесс и вызвать ошибку.",
+        "Ручное удаление системных файлов опасно для Windows."
+      ]
+    },
+    {
+      "prompt": "Taqdimot PDF ga eksport qilindi. Bir sahifada matn kesilgandek ko‘rinyapti. Nima qilasiz?",
+      "promptRu": "Презентация экспортирована в PDF, и на одной странице текст выглядит обрезанным. Как поступить?",
+      "answer": "PDF ni ochib sahifa joylashuvini tekshirib, manba taqdimotni tuzatib, qayta eksport qilish",
+      "answerRu": "Открыть PDF для проверки разметки, исправить исходную презентацию и выполнить экспорт заново",
+      "why": "Eksport natijasini tekshirish kesilgan matnni topsa, asl faylda tuzatishga imkon beradi.",
+      "whyRu": "Просмотр PDF помогает найти обрезанный текст и корректно исправить его в исходном файле.",
+      "wrong": [
+        "PDF nomini o‘zgartirib yuborish",
+        "Faqat PPTX faylni ko‘rib, PDF ni tekshirmaslik",
+        "Kesilgan sahifani yashirib, hamma faylni yuborish"
+      ],
+      "wrongRu": [
+        "Переименовать PDF и отправить как есть",
+        "Посмотреть только файл PPTX, не проверяя PDF",
+        "Скрыть обрезанную страницу и отправить остальные файлы"
+      ],
+      "wrongWhy": [
+        "Nom o‘zgarishi kesilgan matnni tuzatmaydi.",
+        "PDF eksportida manbada ko‘rinmagan joylashuv xatosi bo‘lishi mumkin.",
+        "Kerakli ma’lumotni yashirish deliverable sifatini pasaytiradi."
+      ],
+      "wrongWhyRu": [
+        "Смена имени не исправляет обрезанный текст.",
+        "Ошибка вёрстки при экспорте может не проявляться в PPTX.",
+        "Скрытие важной страницы снижает качество итоговой работы."
+      ]
+    },
+    {
+      "prompt": "Noutbukda ovoz yo‘q, Bluetooth quloqchin ulangan. Qaysi tekshiruvni avval bajarasiz?",
+      "promptRu": "На ноутбуке нет звука, при этом подключены Bluetooth-наушники. Что проверить в первую очередь?",
+      "answer": "Mute va balandlikni, keyin Settings dagi Output device ni tekshirish",
+      "answerRu": "Проверить Mute и громкость, а затем Output device в Settings",
+      "why": "Ovoz boshqa chiqish qurilmasiga yo‘naltirilgan bo‘lishi yoki mute bo‘lishi mumkin.",
+      "whyRu": "Звук может быть выключен кнопкой Mute или уходить на другое устройство вывода.",
+      "wrong": [
+        "Brauzer tarixini tozalash",
+        "Bluetooth qurilmasini ko‘rmasdan Windows ni qayta o‘rnatish",
+        "Karnay ichidagi simni sug‘urib tekshirish"
+      ],
+      "wrongRu": [
+        "Очистить историю браузера",
+        "Переустановить Windows, не проверив Bluetooth-устройство",
+        "Вытащить провода внутри динамика для осмотра"
+      ],
+      "wrongWhy": [
+        "Tarix audio chiqish qurilmasini o‘zgartirmaydi.",
+        "Qayta o‘rnatish ortiqcha va ma’lumotni yo‘qotishi mumkin.",
+        "Qurilmani ochish xavfli; avval sozlamalarni ko‘ring."
+      ],
+      "wrongWhyRu": [
+        "История браузера не управляет устройством вывода звука.",
+        "Переустановка системы избыточна и грозит потерей данных.",
+        "Вскрытие устройства опасно — сначала всегда проверяйте настройки."
+      ]
+    },
+    {
+      "prompt": "Loyiha tugadi va fayllar tasdiqlangan bulut joyida qayta ochilib tekshirildi. Kutubxona kompyuteridan ketishdan oldin yana nima qilasiz?",
+      "promptRu": "Проект завершён, файлы проверены повторным открытием в одобренном облачном хранилище. Что ещё нужно сделать перед уходом с компьютера в библиотеке?",
+      "answer": "Faqat shaxsiy keraksiz mahalliy nusxalarni olib tashlab, akkauntdan chiqish",
+      "answerRu": "Убрать лишние личные локальные копии и выйти из учётной записи",
+      "why": "Natija saqlanganini tekshirgandan keyin mahalliy nusxani nazorat qilib, ochiq hisobni yopasiz.",
+      "whyRu": "После проверки сохранности результата нужно очистить локальные следы и закрыть открытую сессию.",
+      "wrong": [
+        "Tasdiqlangan bulut fayllarini ham butunlay o‘chirish",
+        "Akkauntni ochiq qoldirib, fayllarni Desktop da qoldirish",
+        "Barcha papkani Savatga tashlash"
+      ],
+      "wrongRu": [
+        "Навсегда удалить также проверенные файлы в облаке",
+        "Оставить аккаунт открытым, а файлы на Desktop",
+        "Отправить в Корзину все папки компьютера"
+      ],
+      "wrongWhy": [
+        "Tekshirilgan yakuniy nusxani o‘chirish ishni yo‘qotadi.",
+        "Ochiq hisob boshqa foydalanuvchiga fayl va shaxsiy ma’lumotni ko‘rsatadi.",
+        "Barcha papkani o‘chirish kerakli ishni yo‘qotishi mumkin."
+      ],
+      "wrongWhyRu": [
+        "Удаление проверенной итоговой копии уничтожит результат работы.",
+        "Открытый аккаунт и файлы на рабочем столе раскроют личные данные посторонним.",
+        "Удаление всех папок может затронуть нужные системные или чужие файлы."
+      ]
+    }
   ]
 }

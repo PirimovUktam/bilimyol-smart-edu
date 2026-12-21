@@ -30,10 +30,10 @@
               "text": "«Anadolu'nun Yaban Hayatı Koridorları» parçasında asıl vurgulanmak istenen düşünce hangisidir?",
               "textRu": "Главная мысль текста о коридорах дикой природы Анатолии?",
               "options": [
-                "Anadolu'daki tüm otoyolların trafiğe kapatılması yaban hayatını korumada tek yoldur.",
-                "Ekolojik köprüler yalnızca Marmara ve Batı Karadeniz ormanlarında olumlu sonuç verir.",
+                "Anadolu'daki tüm büyük otoyolların araç trafiğine tamamen kapatılması yaban hayatını korumada tek geçerli yoldur.",
+                "Yaban hayatı için kurulan ekolojik köprüler yalnızca Marmara ve Batı Karadeniz ormanlarında olumlu sonuç verir.",
                 "Koridorlar yol planlamasının başından ekolojik bağlantılılık ve kırsal katılımla kurgulandığında kalıcı koruma sağlar.",
-                "İdari para cezalarını artırmak köylülerin yaban hayvanlarına tepkisini tek başına bitirir."
+                "Merkezî idari para cezalarını artırmak kırsaldaki köylülerin yaban hayvanlarına tepkisini tek başına sona erdirir."
               ],
               "correctIndex": 2,
               "explanation": "Yovvoyi tabiat yo‘laklari loyiha boshidan ekologik bog‘liqlik va qishloq hamkorligi bilan rejalashtirilganda barqaror samara beradi.",
@@ -102,10 +102,10 @@
               "text": "«Yaban Hayatı Koridorları» parçasında geçidin «ekolojik bir tuzağa» dönüşmesiyle anlatılmak istenen nedir?",
               "textRu": "Что означает превращение перехода в «экологическую ловушку»?",
               "options": [
-                "Köprüdeki bitkilerin kuruyarak yakındaki tarım arazilerine zarar vermesi",
+                "Ekolojik köprüdeki yerel bitkilerin yazın kuruyarak yakındaki tarım arazilerine ağır zarar vermesi",
                 "Koruma amaçlı yapının hayvanları kaçak avcılık, sanayi veya çitsiz bahçe gibi tehlikelere yönlendirmesi",
-                "Fotokapan cihazlarının hayvanları ürküterek göç yollarından uzaklaştırması",
-                "Yüksek bakım maliyeti yüzünden belediyelerin yol projelerini yarım bırakması"
+                "Geçitlere kurulan fotokapan cihazlarının yaban hayvanlarını ürküterek göç yollarından uzaklaştırması",
+                "Yüksek yıllık bakım maliyeti yüzünden belediyelerin otoyol ve geçit projelerini yarım bırakması"
               ],
               "correctIndex": 1,
               "explanation": "3-xatboshida noto‘g‘ri joylashgan o‘tish hayvonlarni panjarasiz bog‘, sanoat yoki brakonyerlik xavfiga olib chiqishi «ekolojik tuzak» deyilgan.",
@@ -126,10 +126,10 @@
               "text": "«Yaban Hayatı Koridorları» parçasının üçüncü paragrafındaki karşılaştırmadan hangi yargıya ulaşılabilir?",
               "textRu": "Какой вывод следует из сопоставления в третьем абзаце текста о коридорах?",
               "options": [
-                "Yaban hayatını korumada yalnızca katı ceza yasaları yeterli güvence sağlar.",
-                "Köy sakinlerinin izlemeye katılması bilimsel verilerin güvenirliğini düşürür.",
+                "Anadolu'da yaban hayatını korumada yalnızca katı ceza yasaları ve ağır yaptırımlar yeterli güvence sağlar.",
+                "Kırsaldaki köy sakinlerinin izleme çalışmalarına katılması bilimsel saha verilerinin güvenirliğini düşürür.",
                 "Yerel halkın zararını gözeten ve onu sürece ortak eden önlemler, merkezî yaptırımlardan daha etkilidir.",
-                "Tarımsal üretim bölgelerinde hiçbir yaban hayatı koridoru planlanmamalıdır."
+                "Yoğun tarımsal üretim yapılan kırsal bölgelerde hiçbir yaban hayatı koridoru ya da geçit planlanmamalıdır."
               ],
               "correctIndex": 2,
               "explanation": "3-xatboshida chorva zararini qoplash, cho‘pon itlari va aholi ishtiroki markaziy jarimalardan samaraliroq ekani ko‘rsatilgan.",
@@ -157,10 +157,10 @@
               "text": "«Derin Uyku ve Bellek Pekiştirme» parçasının ana düşüncesi hangisidir?",
               "textRu": "Основная мысль текста о глубоком сне и памяти?",
               "options": [
-                "Yoğun çalışma dönemlerinde kafein desteğiyle uykuyu azaltmak performansı korur.",
+                "Yoğun çalışma ve sınav dönemlerinde düzenli kafein desteğiyle uyku süresini azaltmak zihinsel performansı korur.",
                 "Uyku bellek pekiştirme ve yenilenme için aktif süreçtir; bilişsel dayanıklılık için düzenli uyku korunmalıdır.",
-                "Yalnızca REM evresini uzatmak yavaş dalga uykusu eksikliğini tamamen telafi eder.",
-                "Hafta içi uyku eksikliği hafta sonu birkaç saat fazla uyununca tamamen silinir."
+                "Gece boyunca yalnızca REM evresini uzatmak derin yavaş dalga uykusu eksikliğini her koşulda tamamen telafi eder.",
+                "Hafta içi biriken kronik uyku eksikliği hafta sonu birkaç saat fazla uyununca ertesi gün tamamen ortadan silinir."
               ],
               "correctIndex": 1,
               "explanation": "Uyqu passiv bo‘shliq emas, xotirani mustahkamlovchi faol jarayon bo‘lib, uning tartibini asrash kognitiv barqarorlik garovidir.",
@@ -181,9 +181,9 @@
               "text": "«Derin Uyku» parçasına göre yavaş dalga uykusu ile REM döngüleri arasındaki iş bölümü nasıldır?",
               "textRu": "Как распределены функции между медленноволновым сном и REM?",
               "options": [
-                "Yavaş dalga uykusu duygusal anıları silerken REM yalnızca kas onarımını yürütür.",
-                "Her iki evre aynı işlevi görür ve yalnızca süresine göre adlandırılır.",
-                "REM gece başında artıkları temizlerken yavaş dalga sabah yaratıcılığı artırır.",
+                "Derin yavaş dalga uykusu duygusal anıları tamamen silerken REM evresi yalnızca bedensel kas onarımını yürütür.",
+                "Yavaş dalga ve REM evreleri gece boyu aynı biyolojik işlevi görür ve yalnızca sürelerine göre ayrı adlandırılır.",
+                "REM evresi gecenin başında metabolik artıkları temizlerken yavaş dalga uykusu sabaha doğru yaratıcılığı artırır.",
                 "Yavaş dalga bellek aktarımı ve metabolik temizliği, REM ise duygusal bağlamı ve yaratıcı çağrışımları destekler."
               ],
               "correctIndex": 3,
@@ -284,9 +284,9 @@
               "text": "«Kentsel Su Yönetimi ve Sünger Şehirler» parçasında asıl savunulan görüş hangisidir?",
               "textRu": "Какая позиция отстаивается в тексте о городском управлении водой?",
               "options": [
-                "Kuraklık tehdidini aşmanın tek yolu uzak havzalarda büyük barajlar kurmaktır.",
-                "Sünger şehir uygulamaları yalnızca sık sel yaşayan kıyı kentlerine uygundur.",
-                "Şebeke borularını yenilemek hanelerin su tüketim alışkanlığını değiştirmeye gerek bırakmaz.",
+                "Büyüyen kentlerde kuraklık tehdidini aşmanın tek kalıcı yolu uzak su havzalarında sürekli büyük barajlar kurmaktır.",
+                "Geçirgen yüzeyli sünger şehir uygulamaları yalnızca sık taşkın ve sel yaşayan nemli kıyı kentlerine uygundur.",
+                "Eski içme suyu şebeke borularını yenilemek hanelerin günlük su tüketim alışkanlığını değiştirmeye gerek bırakmaz.",
                 "Kentsel su güvenliği arz artışı yerine kayıp kaçak önleme, sünger şehir tasarımı ve adil yönetimle sağlanır."
               ],
               "correctIndex": 3,
@@ -308,10 +308,10 @@
               "text": "«Kentsel Su Yönetimi» parçasına göre şebekelerdeki su kayıplarını azaltmak için ne yapılmaktadır?",
               "textRu": "Какие меры снижают потери питьевой воды в сетях?",
               "options": [
-                "Arıtma tesislerini kapatıp yalnızca çatı sarnıçlarına geçmek",
+                "Mevcut kentsel arıtma tesislerini tamamen kapatıp yalnızca evsel çatı sarnıçlarıyla su sağlamaya geçmek",
                 "Şebekeyi izlenebilir basınç bölgelerine ayırmak, akustik sızıntı sensörleri kurmak ve boruları yenilemek",
-                "Yaz aylarında gece yarısından sabaha kadar tüm mahallelerde suyu kesmek",
-                "Parklardaki yeşil alanları gözeneksiz taş kaplamalarla değiştirmek"
+                "Kurak yaz aylarında gece yarısından sabaha kadar tüm kent mahallelerinde içme suyunu planlı biçimde kesmek",
+                "Mahalle parklarındaki yeşil toprak alanları su geçirmeyen gözeneksiz taş kaplamalarla bütünüyle değiştirmek"
               ],
               "correctIndex": 1,
               "explanation": "2-xatboshida bosim zonalari, akustik sizish datchiklari va ustuvor quvurlarni yangilash aniq ko‘rsatilgan.",
@@ -357,9 +357,9 @@
               "textRu": "Что означает метафора «невидимой плотины» в тексте о воде?",
               "options": [
                 "Şebeke sızıntılarını önleyip yeni baraj kurmadan ve vadileri sular altında bırakmadan büyük su kazanılması",
-                "Kentin dışındaki yer altı mağaralarına gizli beton su depoları inşa edilmesi",
-                "Baraj göllerinde buharlaşmayı azaltmak için yüzeyin şeffaf panellerle örtülmesi",
-                "Yağmur bahçelerinin yalnızca yer altındaki kapalı kanallara bağlanması"
+                "Büyük kentlerin dışındaki doğal yer altı mağaralarına gözlerden uzak gizli beton su depoları inşa edilmesi",
+                "Kurak bölgelerdeki baraj göllerinde buharlaşmayı azaltmak için su yüzeyinin şeffaf panellerle örtülmesi",
+                "Parklardaki geçirgen yağmur bahçelerinin yalnızca yer altındaki derin kapalı beton kanallara bağlanması"
               ],
               "correctIndex": 0,
               "explanation": "2-xatboshida sizishlarni to‘xtatib, vodiylarni cho‘ktirmay millionlab kub metr suv saqlash yangi to‘g‘onga qiyoslangan.",
@@ -380,9 +380,9 @@
               "text": "«Kentsel Su Yönetimi» parçasının son paragrafı önceki altyapı yatırımlarına hangi tamamlayıcıyı ekler?",
               "textRu": "Какое дополнение к инфраструктурным мерам вносит последний абзац текста о воде?",
               "options": [
-                "Altyapı yenilemelerinin pahalı olduğu için tamamen ertelenmesi gerektiğini savunur.",
-                "Sünger şehir uygulamalarının yalnızca özel şirketlerce yürütülmesini önerir.",
-                "Kayıp kaçak oranlarının gizlenmesinin tüketici paniğini önleyeceğini belirtir.",
+                "Yüksek maliyetli şebeke altyapı yenilemelerinin kamu bütçesini zorladığı için tamamen ertelenmesi gerektiğini savunur.",
+                "Geçirgen kaldırım ve sünger şehir uygulamalarının belediyeler yerine yalnızca özel şirketlerce yürütülmesini önerir.",
+                "Aylık şebeke kayıp kaçak oranlarının halktan gizlenmesinin kuraklık dönemlerinde tüketici paniğini önleyeceğini belirtir.",
                 "Teknik yatırımların adil tarifeler, şeffaf raporlama ve yapı standartlarıyla desteklenmesi gerektiğini vurgular."
               ],
               "correctIndex": 3,
@@ -412,9 +412,9 @@
               "textRu": "Главная мысль текста о цифровом кураторстве в музеях?",
               "options": [
                 "Üç boyutlu dijital arşivleme, açık standartlar ve tarihsel bağlamla fiziksel müzenin yerini almadan koruma ve erişimi derinleştirir.",
-                "Müzelerin tüm fiziki depoları kapatıp eserleri yalnızca sanal sergilemesi en ekonomik çözümdür.",
-                "Lazer tarama ve fotogrametri restorasyon uzmanlarına ihtiyacı sona erdirmiştir.",
-                "Ziyaretçi ilgisi için sanal müzelerde yoğun animasyon ve ses efekti kullanılmalıdır."
+                "Çağdaş müzelerin tüm fiziki eser depolarını tamamen kapatıp koleksiyonları yalnızca sanal ekranlarda sergilemesi en ekonomik çözümdür.",
+                "Yüksek çözünürlüklü lazer tarama ve fotogrametri teknolojileri, müzelerdeki konservasyon ve restorasyon uzmanlarına ihtiyacı sona erdirmiştir.",
+                "Genç ziyaretçilerin ilgisini canlı tutabilmek için sanal müze sunumlarında mutlaka yoğun animasyonlar ve yüksek ses efektleri kullanılmalıdır."
               ],
               "correctIndex": 0,
               "explanation": "3D raqamli arxivlash ochiq standartlar va tarixiy kontekst bilan jonli muzeyni siqib chiqarmay saqlash va ochiqlikni kuchaytiradi.",
@@ -435,10 +435,10 @@
               "text": "«Dijital Küratörlük» parçasına göre yüksek duyarlılıklı üç boyutlu modeller uzmanlara hangi imkânı sunar?",
               "textRu": "Какую возможность точные 3D-модели дают реставраторам?",
               "options": [
-                "Eski yazıtları başka dillere otomatik çevirerek yeni tarih kuramları üretmeyi",
-                "Depo iklimlendirmesini devre dışı bırakarak enerji maliyetini sıfırlamayı",
+                "Eski taş yazıtları başka dillere otomatik çevirerek kesin yeni tarih kuramları üretmeyi",
+                "Müze depolarındaki hassas iklimlendirme sistemini devre dışı bırakıp enerji maliyetini sıfırlamayı",
                 "Yüzey aşınmasını izlemeyi ve esere dokunmadan geri döndürülebilir onarım senaryolarını sınamayı",
-                "Kırılan eserlerin özgün parçalarını tamamen yenileriyle değiştirmeyi"
+                "Kazılarda kırılan antik eserlerin özgün taş parçalarını tamamen çağdaş yenileriyle değiştirmeyi"
               ],
               "correctIndex": 2,
               "explanation": "2-xatboshida modellar yemirilishni kuzatish va asl asarga tegmay ta’mirlash ssenariylarini sinash imkonini berishi yozilgan.",
@@ -538,10 +538,10 @@
               "text": "«Döngüsel Tekstil Ekonomisi» parçasında asıl vurgulanmak istenen düşünce hangisidir?",
               "textRu": "Главная мысль текста о циркулярной текстильной экономике?",
               "options": [
-                "Plastik şişelerin tişörte dönüştürülmesi tekstil atığı sorununu kökten çözmüştür.",
-                "Karışım kumaşların mekanik parçalanması her zaman yeni iplik için yeterlidir.",
+                "Kullanılmış plastik içecek şişelerinin spor tişörtlere dönüştürülmesi küresel tekstil atığı sorununu kökten çözmüştür.",
+                "Pamuk ve sentetik karışım kumaşların mekanik olarak parçalanması her zaman kaliteli yeni giysi ipliği için yeterlidir.",
                 "Gerçek döngüsel tekstil sürdürülebilir tasarıma, ileri lif ayrıştırmaya, üretici sorumluluğuna ve bilinçli tüketime dayanır.",
-                "Bağış kutularındaki giysilerin tamamı doğrudan giyilebilir hâlde ulaşır."
+                "Sokaklardaki bağış kutularına bırakılan kullanılmış giysilerin tamamı ihtiyaç sahiplerine doğrudan giyilebilir hâlde ulaşır."
               ],
               "correctIndex": 2,
               "explanation": "Haqiqiy siklik to‘qimachilik bir tolali dizayn, ilg‘or ajratish, ishlab chiqaruvchi mas’uliyati va ongli iste’mol birligiga tayanadi.",
@@ -563,9 +563,9 @@
               "textRu": "Почему смесовые ткани мешают механической переработке текстиля?",
               "options": [
                 "Mekanik parçalayıcılar sıkı örülmüş lifleri ayıramadığı gibi selüloz liflerini iplik yapılamayacak kadar kısalttığı için",
-                "Karışım kumaşlar yalnızca pahalı giysilerde kullanılıp toplama hacmi küçük kaldığı için",
-                "Pamuk ve polyester ürünlerin dijital ürün pasaportuna kaydı yasaklandığı için",
-                "Sentetik polimerler parçalama sırasında yüksek ısıyla makineleri bozduğu için"
+                "Karışım kumaşlar yalnızca çok pahalı lüks giysilerde kullanıldığı için yıllık geri toplama hacmi küçük kaldığı için",
+                "Pamuk ve polyester karışımı ürünlerin uluslararası dijital ürün pasaportuna kaydedilmesi yasayla yasaklandığı için",
+                "İçerideki sentetik polimerler mekanik parçalama sırasında yüksek ısıyla eriyip fabrika makinelerini bozduğu için"
               ],
               "correctIndex": 0,
               "explanation": "2-xatboshida mexanik maydalagichlar aralash tolalarni ajrata olmasligi va sellyuloza tolasini yaroqsiz qisqartirishi yozilgan.",
@@ -610,9 +610,9 @@
               "text": "«Döngüsel Tekstil» parçasındaki «yeşil badana» eleştirisi hangi uygulamaya yöneliktir?",
               "textRu": "Против какой практики направлена критика «зелёного камуфляжа»?",
               "options": [
-                "Fabrikaların atık su arıtma tesislerini güneş enerjisiyle çalıştırmasına",
-                "Tüketicilerin yırtılan giysilerini terzide onartıp uzun yıllar kullanmasına",
-                "Üreticilerin kolay sökülebilen standart düğme ve fermuar tasarımına geçmesine",
+                "Büyük tekstil fabrikalarının atık su arıtma tesislerini çatılarına kurdukları güneş enerjisiyle çalıştırmasına",
+                "Bilinçli tüketicilerin yırtılan veya eskiyen giysilerini mahalle terzisinde onartıp uzun yıllar kullanmasına",
+                "Giyim üreticilerinin geri dönüşümde kolay sökülebilen tek tip standart düğme ve fermuar tasarımına geçmesine",
                 "Markaların aşırı üretimi sürdürürken plastik şişeleri dönüştürülmesi zor giysilere çevirip çevre dostu sunmasına"
               ],
               "correctIndex": 3,
@@ -635,9 +635,9 @@
               "textRu": "Чем отличается «даунсайклинг» от «переработки волокна в волокно»?",
               "options": [
                 "Aşağı dönüşüm atığı düşük değerli ürünlere indirgerken liften life geri dönüşüm yeni giysi ipliği hedefler.",
-                "Aşağı dönüşüm yalnızca sentetik kumaşlarda, liften life yalnızca yünde uygulanır.",
-                "Aşağı dönüşüm tasarım masasında, liften life ise bağış kutularında başlar.",
-                "Aşağı dönüşüm kimyasal çözücü isterken liften life hiç enerji harcamaz."
+                "Aşağı dönüşüm yalnızca sentetik polyester kumaşlarda, liften life geri dönüşüm ise yalnızca saf yünde uygulanır.",
+                "Aşağı dönüşüm markanın ilk tasarım masasında, liften life geri dönüşüm ise sokaktaki bağış kutularında başlar.",
+                "Aşağı dönüşüm pahalı kimyasal çözücüler isterken liften life geri dönüşüm süreçte neredeyse hiç enerji harcamaz."
               ],
               "correctIndex": 0,
               "explanation": "1-xatboshida «aşağı dönüşüm» past sifatli kigiz/lattaga tushishi, 2-xatboshida «liften life» esa qayta ip olishga qaratilgani ko‘rsatilgan.",
@@ -665,10 +665,10 @@
               "text": "«İki Dillilik ve Bilişsel Esneklik» parçasında asıl vurgulanmak istenen düşünce hangisidir?",
               "textRu": "Главная мысль текста о двуязычии и когнитивной гибкости?",
               "options": [
-                "İki dilli her çocuk koşullar ne olursa olsun tüm zekâ testlerinde üstün çıkar.",
+                "İki dilli büyüyen her çocuk, toplumsal ve eğitsel koşullar ne olursa olsun istisnasız tüm zekâ testlerinde üstün sonuç çıkarır.",
                 "İki dillilik zihinsel karmaşa yaratmaz; abartıdan uzak, etkin kullanım ve okuryazarlık desteğiyle bilişsel ve kültürel kazanım sunar.",
-                "Okul başarısı için çocuklar ilkokula dek yalnızca tek bir dil duymalıdır.",
-                "Bilişsel rezerv katkısı yalnızca yetişkinlikte öğrenilen dillerde geçerlidir."
+                "Akademik okul başarısının zedelenmemesi için çocuklar ilkokul çağına dek ev ortamında yalnızca tek bir dil duymalıdır.",
+                "İlerleyen yaşlarda gözlenen bilişsel rezerv katkısı yalnızca yetişkinlik döneminde kurslarda öğrenilen yabancı dillerde geçerlidir."
               ],
               "correctIndex": 1,
               "explanation": "Ikki tillilik chalkashlik yaratmaydi, lekin «super kuch» deb bo‘rttirmasdan faol foydalanish va savodxonlik bilan foyda beradi.",
@@ -689,9 +689,9 @@
               "text": "«İki Dillilik» parçasına göre beyin, konuşma sırasında yürütücü işlevleri nasıl çalıştırır?",
               "textRu": "Как мозг тренирует исполнительные функции при двуязычной речи?",
               "options": [
-                "Kullanılmayan dili kapatıp yalnızca tek dilin bellek merkezini etkinleştirerek",
-                "İki dilin sözcüklerini tek karma dil bilgisi kuralında birleştirerek",
-                "Konuşma hızını yavaşlatıp görsel bellek alanlarını devre dışı bırakarak",
+                "O an kullanılmayan ikinci dili tamamen kapatıp yalnızca tek dilin bellek merkezini etkinleştirerek",
+                "İki farklı dilin tüm sözcüklerini ve eklerini tek bir karma dil bilgisi kuralında birleştirerek",
+                "Günlük konuşma hızını bilinçli biçimde yavaşlatıp görsel bellek alanlarını geçici devre dışı bırakarak",
                 "Eş zamanlı etkin iki dilden hedef sözcüğü seçerken diğer dilin çağrışımlarını alın lobuyla bastırarak"
               ],
               "correctIndex": 3,
@@ -738,9 +738,9 @@
               "textRu": "Что означает образ «тихой умственной тренировки»?",
               "options": [
                 "Günlük konuşma boyunca iki dil arasında sürekli seçim ve bastırma yaparak dikkat ağlarını çalıştırmayı",
-                "Çocukların sınıfta sessiz okuma saatlerinde iki dilli sözlük ezberlemesini",
-                "Yaşlıların bellek kaybını önlemek için sessizce bulmaca çözmesini",
-                "Araştırmacıların laboratuvar testlerini sessiz odalarda ekranla uygulamasını"
+                "İlkokul çocuklarının sınıftaki sessiz okuma saatlerinde her gün kalın iki dilli sözlük ezberlemesini",
+                "İleri yaştaki bireylerin bellek kaybını önlemek için her akşam sessizce sözcük bulmacası çözmesini",
+                "Dil bilimi araştırmacılarının laboratuvar testlerini sessiz odalarda dokunmatik ekranla uygulamasını"
               ],
               "correctIndex": 0,
               "explanation": "2-xatboshida kundalik nutqda ikki til orasida uzluksiz tanlash va bostirish orqali diqqat tarmoqlari chiniqishi shunday atalgan.",
@@ -792,9 +792,9 @@
               "text": "«Edebî Çeviride Ses ve Ritim» parçasında asıl vurgulanmak istenen düşünce hangisidir?",
               "textRu": "Главная мысль текста о голосе и ритме в художественном переводе?",
               "options": [
-                "Sinir ağlı yazılımlar yakında tüm şiir ve romanlarda insan çevirmenlerin yerini alacaktır.",
-                "Edebî çeviride anlaşılırlık için kaynak kültürün tüm izlerini silmek en doğru yoldur.",
-                "Teknik kılavuzlar ile çok sesli romanların çeviri süreçleri birbirinin aynısıdır.",
+                "Sinir ağlı makine çevirisi yazılımları çok yakında tüm şiir ve romanlarda insan çevirmenlerin yerini tamamen alacaktır.",
+                "Edebî çeviride okur anlaşılırlığı sağlamak için kaynak kültürün tüm tarihsel izlerini metinden silmek en doğru yoldur.",
+                "Standart teknik kullanım kılavuzları ile çok sesli edebî romanların çeviri süreçleri ve ölçütleri birbirinin aynısıdır.",
                 "Edebî çeviri sözlük karşılıklarının ötesinde ses, ritim ve kültürel dengeyi yorumlayarak kuran insani bir zanaattır."
               ],
               "correctIndex": 3,
@@ -816,10 +816,10 @@
               "text": "«Edebî Çeviri» parçasına göre aşırı yerlileştirme ile aşırı yabancılaştırma neye yol açar?",
               "textRu": "К чему ведут чрезмерные доместикация и форенизация в переводе?",
               "options": [
-                "Her ikisi de basım süresini uzatarak yayınevlerinin maliyetini artırır.",
+                "Her iki çeviri yaklaşımı da yalnızca matbaa basım süresini uzatarak yayınevlerinin yıllık üretim maliyetini belirgin artırır.",
                 "Aşırı yerlileştirme kaynak kültürün dokusunu silerken aşırı yabancılaştırma kaskatı aktarmalar ve dipnotlarla akışı koparır.",
-                "Aşırı yerlileştirme dipnotları çoğaltırken aşırı yabancılaştırma mizahı güçlendirir.",
-                "Her ikisi yalnızca şiirde görülür ve roman çevirisinde sorun oluşturmaz."
+                "Aşırı yerlileştirme sayfa altındaki açıklayıcı dipnotları çoğaltırken aşırı yabancılaştırma metindeki gündelik mizahı güçlendirir.",
+                "Her iki çeviri uç noktası yalnızca ölçülü şiir çevirilerinde görülür ve uzun roman çevirisinde neredeyse hiç sorun oluşturmaz."
               ],
               "correctIndex": 1,
               "explanation": "2-xatboshida haddan tashqari `yerlileştirme` manba madaniyatini o‘chirishi, `yabancılaştırma` esa kalka va izohlar bilan oqimni uzishi ko‘rsatilgan.",
@@ -864,10 +864,10 @@
               "text": "«Edebî Çeviri» parçasında makine çevirisinin üslubu «ortalama bir düz yazıya» çevirmesinde eleştirilen mekanizma nedir?",
               "textRu": "Какой механизм машинного перевода критикуется за «усреднённую прозу»?",
               "options": [
-                "Algoritmaların metinlerdeki tüm noktalama işaretlerini rastgele silmesi",
-                "Yazılımların yalnızca on dokuzuncu yüzyıl sözlükleriyle eğitilmesi",
+                "Çeviri algoritmalarının edebî metinlerdeki tüm geleneksel noktalama işaretlerini rastgele biçimde silmesi",
+                "Güncel çeviri yazılımlarının yalnızca on dokuzuncu yüzyıldan kalma eski sözlüklerle sınırlı eğitilmesi",
                 "İstatistiksel olarak en olası ifadeyi seçme eğiliminin özgün ve aykırı anlatıcı sesini tekdüzeleştirmesi",
-                "Makine çevirisinin kaynak metni kısaltmak için uzun paragrafları atlaması"
+                "Otomatik makine çevirisinin kaynak metni yapay biçimde kısaltmak için uzun tasvir paragraflarını atlaması"
               ],
               "correctIndex": 2,
               "explanation": "3-xatboshida eng ehtimoli yuqori iborani tanlash algoritmi hikoyachining betakror ovozini tekislab ruhsiz nasrga aylantirishi tanqid qilingan.",
@@ -888,10 +888,10 @@
               "text": "«Edebî Çeviri» sonunda çevirmenin çelliste benzetilmesi hangi iki yönü vurgular?",
               "textRu": "Какие две стороны подчёркивает сравнение переводчика с виолончелистом?",
               "options": [
-                "Yüksek hızda üretim yapmayı ve her eseri kısa özete indirmeyi",
+                "Çok yüksek hızda metin üretimi yapmayı ve her uzun edebî eseri kısa özete indirmeyi",
                 "Kaynak yapıtın mimarisine sadakati ve onu yeni dilde canlı yeniden yorumlama özgürlüğünü",
-                "Sadece müzik temalı romanların çevrilebilirliğini ve şiirin çevrilemezliğini",
-                "Çevirmenin yazardan bağımsız yeni bir olay örgüsü kurma hakkını"
+                "Sadece müzik temalı romanların başarıyla çevrilebilirliğini ve şiirin çevrilemezliğini",
+                "Edebî çevirmenin asıl yazardan tamamen bağımsız yeni bir olay örgüsü kurma özgürlüğünü"
               ],
               "correctIndex": 1,
               "explanation": "4-xatboshida chellist qiyosi bastakor me’morchiligiga sodiqlik va asarga yangi tilda jonli nafas berish erkinligini birlashtiradi.",
@@ -920,9 +920,9 @@
               "textRu": "Главная мысль текста о модернизации железных дорог?",
               "options": [
                 "Etkili modernizasyon yalnızca yüksek hızlı hatlara değil; yük-sinyalizasyon iyileştirmelerine, yerel aktarmaya ve düzenli bakıma dayanır.",
-                "Orta mesafede demir yolunun tek üstünlüğü biletlerin hava yolundan ucuz olmasıdır.",
-                "Sanayi bölgelerinin limanlara bağlanması için tüm kara yollarının kapatılması şarttır.",
-                "Kent çeperindeki büyük garlar toplu taşıma olmasa da yolcu talebini kendiliğinden artırır."
+                "Orta mesafeli şehirler arası yolculukta demir yolu ulaşımının tek kayda değer üstünlüğü biletlerin hava yolundan ucuz olmasıdır.",
+                "İç bölgelerdeki sanayi merkezlerinin kıyı limanlarına verimli bağlanması için tüm mevcut kara yollarının tamamen kapatılması şarttır.",
+                "Kent çeperindeki uzak büyük garlar, düzenli yerel toplu taşıma bağlantısı olmasa da günlük yolcu talebini kendiliğinden hızla artırır."
               ],
               "correctIndex": 0,
               "explanation": "Temiryo‘l modernizatsiyasi tezyurar liniyalardan tashqari yuk-signalizatsiya, mahalliy almashinuv va muntazam texnik xizmatga tayanadi.",
@@ -943,9 +943,9 @@
               "text": "«Demir Yolu Modernizasyonu» parçasına göre sanayi bölgelerinin limanlara çok modlu bağlanması hangi ikili yararı sağlar?",
               "textRu": "Какую двойную пользу даёт мультимодальная связь промзон с портами?",
               "options": [
-                "Yüksek hızlı trenlerin gece yük taşımasını önler ve bilet gelirini ikiye katlar.",
-                "Liman gümrük kontrollerini kaldırarak deniz taşımacılığını yarıya indirir.",
-                "Kamyon üreticilerinin elektrikli otobüse geçmesini hızlandırır.",
+                "Yüksek hızlı yolcu trenlerinin gece ağır yük taşımasını önler ve devletin yıllık bilet gelirini ikiye katlar.",
+                "Kıyı limanlarındaki uluslararası gümrük kontrollerini tamamen kaldırarak deniz taşımacılığını yarıya indirir.",
+                "Yerli ağır ticari kamyon üreticilerinin kısa sürede tamamen elektrikli şehir içi otobüse geçmesini hızlandırır.",
                 "Ağır dizel kamyonları dağlık kara yollarından çekerek yol bakım giderlerini ve trafik kazalarını eş zamanlı düşürür."
               ],
               "correctIndex": 3,
@@ -991,10 +991,10 @@
               "text": "«Demir Yolu Modernizasyonu» parçasındaki «gerçek bir omurga ağ» ifadesiyle kastedilen nedir?",
               "textRu": "Что означает образ «настоящей опорной сети» в тексте о железных дорогах?",
               "options": [
-                "Yalnızca iki büyük kenti bağlayıp ara durakları kaldıran ekspres hat",
-                "Ağır sanayi yükü taşıyan ancak yolcu kullanımına kapalı özel hat",
+                "Yalnızca iki büyük metropol kenti birbirine bağlayıp tüm ara ilçe duraklarını kaldıran kapalı ekspres hat",
+                "Sanayi bölgelerinden yalnızca ağır maden yükü taşıyan ancak yolcu kullanımına bütünüyle kapalı özel hat",
                 "Ortak kart, bölgesel besleme trenleri, bisiklet parkları ve engelsiz peronlarla yerel ulaşıma bağlı bütüncül sistem",
-                "Otoyol gişelerini istasyonların içine taşıyan ücretlendirme modeli"
+                "Şehirler arası otoyol geçiş gişelerini doğrudan tren istasyonlarının içine taşıyan ortak ücretlendirme modeli"
               ],
               "correctIndex": 2,
               "explanation": "3-xatboshida yagona karta, mintaqaviy poyezdlar, velosiped parki va to‘siqsiz platformalar bilan ulangan tizim «omurga ağ» deyilgan.",
@@ -1015,9 +1015,9 @@
               "text": "«Demir Yolu Modernizasyonu» sonunda «gösterişli açılış törenlerinin cazibesine kapılmamak» uyarısıyla eleştirilen nedir?",
               "textRu": "Какая тенденция критикуется предупреждением о «пышных церемониях открытия»?",
               "options": [
-                "Demir yolu çalışanlarının mesleki eğitim fonlarının artırılması",
-                "Eski garların tarihî dokusunu koruyarak müze ve kütüphaneye dönüştürülmesi",
-                "Yolcu güvenliği için sinyalizasyon yazılımlarının düzenli güncellenmesi",
+                "Demir yolu işletme çalışanlarının düzenli teknik ve mesleki eğitim fonlarının her yıl kademeli artırılması",
+                "Kullanım dışı eski garların tarihî mimari dokusunu koruyarak kent müzesi ve halk kütüphanesine dönüştürülmesi",
+                "Yolcu ve yük treni güvenliği için dijital sinyalizasyon yazılımlarının uzman ekiplerce düzenli güncellenmesi",
                 "Sessiz ama hayati bakım, sinyalizasyon ve bölgesel hat yatırımlarını ihmal edip vitrin projelere odaklanılması"
               ],
               "correctIndex": 3,
@@ -1409,10 +1409,10 @@
               "text": "TYS 3 · Klip 3 (1/3): Prof. Dr. Leyla Bo‘g‘ozdagi ikki qarama-qarshi oqimni qanday izohladi?",
               "textRu": "TYS 3 · Клип 3 (1/3): как проф. Лейла объяснила встречные течения Босфора?",
               "options": [
-                "Kış rüzgârının yönü her gün değişip suyu bölmesiyle",
-                "Büyük gemi pervanelerinin ters dip akıntısı üretmesiyle",
+                "Sert kış rüzgârının yönü her gün aniden değişip Boğaz suyunu ikiye bölmesiyle",
+                "Boğaz'dan geçen büyük yük gemisi pervanelerinin sürekli ters dip akıntısı üretmesiyle",
                 "Az tuzlu Karadeniz suyunun üstten güneye, yoğun Marmara suyunun dipten kuzeye akmasıyla",
-                "Kıyı akarsularının suyu yalnızca kuzeye itmesiyle"
+                "Kıyı çevresindeki küçük akarsuların taşıdığı tatlı suyu yalnızca kuzeye doğru itmesiyle"
               ],
               "correctIndex": 2,
               "explanation": "Kam sho‘r Qora dengiz suvi ustidan janubga, zich Marmara suvi tubdan shimolga oqadi.",
@@ -1433,10 +1433,10 @@
               "text": "TYS 3 · Klip 3 (2/3): Kuchli lodos Kandilli kabi burilishlarda kemalarga qanday xavf tug‘diradi?",
               "textRu": "TYS 3 · Клип 3 (2/3): чем опасен сильный лодос на поворотах вроде Кандилли?",
               "options": [
-                "Dip akıntısını durdurup Boğaz derinliğini yarıya indirir",
+                "Derin dip akıntısını tamamen durdurup Boğaz derinliğini neredeyse yarıya indirir",
                 "Üst akıntıyı yavaşlatıp ters girdaplarla dümen tepkisini aniden değiştirir",
-                "Akustik cihazların sinyallerini haftalarca keser",
-                "Karadeniz tuzluluğunu bir gecede Akdeniz düzeyine çıkarır"
+                "Kıyı istasyonlarındaki akustik ölçüm cihazlarının sinyallerini haftalarca keser",
+                "Karadeniz yüzey tuzluluğunu tek bir gecede yüksek Akdeniz düzeyine çıkarır"
               ],
               "correctIndex": 1,
               "explanation": "Kuchli lodos yuqori oqimni sekinlatib, orkoz girdoblari bilan rul javobini keskin o‘zgartiradi.",
@@ -1458,9 +1458,9 @@
               "textRu": "TYS 3 · Клип 3 (3/3): какова экологическая роль придонного течения Босфора?",
               "options": [
                 "Oksijenli suyu derin katmanlara taşıyarak derin deniz yaşamını destekler",
-                "Yüzey sıcaklığını düşürüp balıkçı yakıtını azaltır",
-                "Sadece su seviyesini dengeler ve canlılara etkisi yoktur",
-                "Ters girdapları önleyip kılavuz kaptansız geçiş sağlar"
+                "Boğaz yüzey sıcaklığını belirgin düşürüp balıkçı teknelerinin yakıtını azaltır",
+                "Sadece iki deniz arasındaki su seviyesini dengeler ve canlılara etkisi yoktur",
+                "Kıyıdaki ters girdapları tamamen önleyip kılavuz kaptansız güvenli geçiş sağlar"
               ],
               "correctIndex": 0,
               "explanation": "Tub oqimi kislorodga boy suvni Marmara chuqurliklariga yetkazib, dengiz hayotini ta’minlaydi.",
@@ -1563,9 +1563,9 @@
               "text": "TYS 3 · Klip 4 (1/3): Nihan yozda muzeylar 23:00 gacha ishlashining qaysi foydasini aytdi?",
               "textRu": "TYS 3 · Клип 4 (1/3): какую пользу от работы музеев до 23:00 отметила Нихан?",
               "options": [
-                "Bilet indirimiyle toplam gelir iki katına çıktı",
-                "Yalnızca yerli okul grupları ücretsiz kabul edildi",
-                "Gündüz personeli azaltılıp bakım masrafı sıfırlandı",
+                "Akşam uygulanan yüksek bilet indirimiyle müzenin toplam geliri iki katına çıktı",
+                "Gece saatlerinde yalnızca yerli okul grupları ören yerlerine ücretsiz kabul edildi",
+                "Gündüz vardiyasındaki güvenlik personeli azaltılıp yıllık bakım masrafı sıfırlandı",
                 "Ziyaretçilerin yüzde otuz beşi akşamı seçerek öğle yığılmasını azalttı"
               ],
               "correctIndex": 3,
@@ -1611,10 +1611,10 @@
               "text": "TYS 3 · Klip 4 (3/3): Sevgi nima uchun eski kuchli projektorlarga qarshi chiqdi?",
               "textRu": "TYS 3 · Клип 4 (3/3): почему Севги против старых мощных прожекторов?",
               "options": [
-                "Çevre konutlarda sık elektrik kesintisine yol açtıkları için",
-                "Gece fotoğraflarında parlama şikâyetine neden oldukları için",
+                "Yüksek enerji çekerek çevre konutlarda sık elektrik kesintisine yol açtıkları için",
+                "Ziyaretçilerin çektiği gece fotoğraflarında yoğun parlama şikâyetine neden oldukları için",
                 "Mor ötesi ışınla böcekleri çekip mermeri ısıtarak çatlakları hızlandırdıkları için",
-                "Yüksek ağırlıklarıyla antik sütunların temelini çökerttikleri için"
+                "Aşırı yüksek metal ağırlıklarıyla antik mermer sütunların temelini çökerttikleri için"
               ],
               "correctIndex": 2,
               "explanation": "Eski projektorlar UV nur bilan hasharotlarni tortadi va marmarni qizdirib yoriqlarni tezlashtiradi.",
@@ -1709,9 +1709,9 @@
               "textRu": "TYS 3 · Клип 5 (1/3): какое заблуждение о фильтре синего света исправил врач?",
               "options": [
                 "Mavi ışık filtreli camların çocuklarda miyop ilerlemesini tek başına durdurduğu düşüncesini",
-                "Gözlüklü çocukların açık havada spor yapmaması gerektiği inancını",
-                "Doktor muayenesi olmadan cam verilebileceği görüşünü",
-                "Basılı kitap okumanın göz numarasını sıfırladığı iddiasını"
+                "Gözlük kullanan ilkokul çocuklarının açık havada hiçbir spor yapmaması gerektiği inancını",
+                "Uzman doktor muayenesi yapılmadan doğrudan optikçiden koruyucu cam verilebileceği görüşünü",
+                "Her gün düzenli basılı kitap okumanın çocuklarda göz numarasını zamanla sıfırladığı iddiasını"
               ],
               "correctIndex": 0,
               "explanation": "Klinik tadqiqotlar ko‘k nur filtri yakka o‘zi miopiya o‘sishini to‘xtatishini ko‘rsatmaydi.",
@@ -1756,9 +1756,9 @@
               "text": "TYS 3 · Klip 5 (3/3): Bolalar ko‘z salomatligi eshittirishidan qaysi xulosani CHIQARIB BO‘LMAYDI?",
               "textRu": "TYS 3 · Клип 5 (3/3): какой вывод НЕЛЬЗЯ сделать из передачи о зрении детей?",
               "options": [
-                "Yakın çalışma ve gün ışığı eksikliği miyop riskini artırır",
-                "Yatmadan bir saat önce parlaklığı kısmak uyku düzenini korur",
-                "Ekran ile göz arasında en az kırk santimetre mesafe önerilir",
+                "Uzun yakın çalışma ve gün ışığı eksikliği çocuklarda miyop riskini artırır",
+                "Yatmadan bir saat önce ekran parlaklığını kısmak çocukların uyku düzenini korur",
+                "Okurken ekran ile göz arasında en az kırk santimetre mesafe bırakılması önerilir",
                 "Akşam parlaklığını kısmak açık hava gün ışığı ihtiyacını tamamen ortadan kaldırır"
               ],
               "correctIndex": 3,
@@ -1853,10 +1853,10 @@
               "text": "TYS 3 · Klip 6 (1/3): Nashriyot tahrir kengashiga o‘quvchilarning qaysi tanqidi sabab bo‘ldi?",
               "textRu": "TYS 3 · Клип 6 (1/3): какая критика читателей собрала редколлегию?",
               "options": [
-                "Son iki cildin ilan edilen tarihten geç yayımlanması",
+                "Bilim dizisindeki son iki cildin ilan edilen yayın tarihinden çok geç yayımlanması",
                 "Aynı kuramsal kavramın farklı bölümlerde üç ayrı Türkçe karşılıkla çevrilmesi",
-                "Kitaplardaki bilimsel grafiklerin siyah beyaz basılması",
-                "Çevirmen adlarının kapak yerine iç sayfada yer alması"
+                "Çeviri kitaplardaki bilimsel veri grafiklerinin renkli yerine siyah beyaz basılması",
+                "Kitabı çeviren çevirmen adlarının ön kapak yerine yalnızca iç sayfada yer alması"
               ],
               "correctIndex": 1,
               "explanation": "Bir xil nazariy tushuncha turli boblarda uch xil turkcha atama bilan berilgani tanqid qilindi.",
@@ -1878,9 +1878,9 @@
               "textRu": "TYS 3 · Клип 6 (2/3): что предложила Ирем для терминов с двумя вариантами?",
               "options": [
                 "Tek ana terimi sabitleyip ilk geçişte ikinci karşılığı dipnotla ve dizinde belirtmek",
-                "Her çevirmene kendi tercih ettiği terimi serbestçe kullanma hakkı vermek",
-                "Tartışmalı tüm kavramları özgün yabancı dilde bırakmak",
-                "İki karşılığı her cümlede parantez içinde tekrarlamak"
+                "Dizideki her çevirmene kendi tercih ettiği akademik terimi serbestçe kullanma hakkı vermek",
+                "Akademide tartışmalı olan tüm kuramsal kavramları hiç çevirmeden özgün yabancı dilde bırakmak",
+                "İki farklı Türkçe karşılığı metindeki her cümlede parantez içinde eksiksiz tekrarlamak"
               ],
               "correctIndex": 0,
               "explanation": "Bitta asosiy atama belgilanib, ilk sahifada ikkinchi muqobil izohda va ko‘rsatkichda beriladi.",
@@ -1901,10 +1901,10 @@
               "text": "TYS 3 · Klip 6 (3/3): Funda sahifalashdan oldin jarayonga qaysi yangi bosqichni qo‘shdi?",
               "textRu": "TYS 3 · Клип 6 (3/3): какой новый этап перед вёрсткой добавила Фунда?",
               "options": [
-                "Okur anketiyle en çok oy alan bölümün yeniden yazılmasını",
-                "Bütün dizinin tek çevirmene devredilip ekibin kapatılmasını",
+                "Çevrim içi okur anketiyle en çok eleştiri alan bölümün baştan yeniden yazılmasını",
+                "Bütün çeviri dizisinin tek bir kıdemli çevirmene devredilip ekibin kapatılmasını",
                 "Çevirmenlerin bölümleri ortak sözlüğe göre inceleyeceği on günlük çapraz okumayı",
-                "Baskı sonrasında yalnızca dijital sürümde terim düzeltilmesini"
+                "Matbaa baskısı sonrasında yalnızca dijital e-kitap sürümünde terim düzeltilmesini"
               ],
               "correctIndex": 2,
               "explanation": "Tarjimonlar bir-birining boblarini umumiy lug‘at bo‘yicha tekshiradigan 10 kunlik o‘zaro o‘qish qo‘shildi.",
@@ -2007,9 +2007,9 @@
               "text": "TYS 3 · Klip 7 (1/3): Rizeda bir xil sintetik azotli o‘g‘itlash qanday zararga olib kelgan?",
               "textRu": "TYS 3 · Клип 7 (1/3): к какому вреду привёл избыток синтетического азота в Ризе?",
               "options": [
-                "Çay fidelerini aşırı uzatıp makine hasadını engelledi",
-                "Yağış miktarını azaltıp yaz kuraklığına yol açtı",
-                "Çay tarlalarının yarısının terk edilmesine neden oldu",
+                "Genç çay fidelerini aşırı uzatıp eğimli yamaçlarda makine hasadını engelledi",
+                "Doğu Karadeniz'deki yıllık yağış miktarını azaltıp uzun yaz kuraklığına yol açtı",
+                "Bölgedeki geleneksel çay tarlalarının yarısının üreticilerce terk edilmesine neden oldu",
                 "Toprak asitliğini aşırı artırıp üst tabakayı sertleştirdi ve dereleri kirletti"
               ],
               "correctIndex": 3,
@@ -2031,10 +2031,10 @@
               "text": "TYS 3 · Klip 7 (2/3): Tuproq tahlilidan so‘ng Rize choy bog‘larida o‘g‘itlash qanday o‘zgardi?",
               "textRu": "TYS 3 · Клип 7 (2/3): как изменилось удобрение в Ризе после анализов?",
               "options": [
-                "Tüm yamaçlara yalnızca ithal sıvı gübre püskürtüldü",
+                "Tüm çay yamaçlarına analiz yapılmadan yalnızca ithal sıvı gübre püskürtüldü",
                 "Sentetik gübre yüzde otuz azaltılıp budanan dallar kompost olarak verildi",
-                "Gübre yasaklanıp bahçeler beş yıl nadasa bırakıldı",
-                "Çay sökülüp yerine başka tarım ürünlerine geçildi"
+                "Her türlü gübreleme tamamen yasaklanıp çay bahçeleri beş yıl nadasa bırakıldı",
+                "Eski çay çalıları tamamen sökülüp yerine bölgede başka tarım ürünlerine geçildi"
               ],
               "correctIndex": 1,
               "explanation": "Sintetik o‘g‘it 30% kamaytirildi va butalgan choy shoxlari kompost qilib qayta yoyildi.",
@@ -2177,9 +2177,9 @@
               "textRu": "TYS 3 · Клип 8 (2/3): какой плюс переноса железной дороги под землю назвал лектор?",
               "options": [
                 "Raylarla ayrılan kuzey ve güney mahallelerini buluşturup yaya akışını rahatlattı",
-                "Bilet ücretlerini yarıya düşürüp seferleri üçe katladı",
-                "Eski tuğla depoları yer altı istasyonuna taşıma imkânı verdi",
-                "Kent merkezindeki tüm kara yolu trafiğini yer altına indirdi"
+                "Şehirler arası tren bilet ücretlerini yarıya düşürüp günlük seferleri üçe katladı",
+                "Tarihî eski tuğla depoları yer altındaki yeni tren istasyonuna taşıma imkânı verdi",
+                "Eskişehir kent merkezindeki tüm kara yolu araç trafiğini tamamen yer altına indirdi"
               ],
               "correctIndex": 0,
               "explanation": "Yer usti relslari ajratib turgan shimol va janub mahallalari qayta bog‘lanib, piyoda harakati yengillashdi.",
@@ -2306,10 +2306,10 @@
               "text": "TYS 3 · Klip 9 (1/3): Harun jonli transport ma’lumotlarini ochishning qaysi foydasini ta’kidladi?",
               "textRu": "TYS 3 · Клип 9 (1/3): какую главную выгоду открытых данных отметил Харун?",
               "options": [
-                "Otobüs filosu bir yılda sürücüsüz araçlarla yenilendi",
+                "Belediyenin tüm otobüs filosu bir yıl içinde sürücüsüz otonom araçlarla yenilendi",
                 "Bağımsız geliştiriciler ek bütçesiz görme engelliler için sesli uygulamalar üretti",
-                "Kart ücretleri düşürülüp özel araç kullanımı yarıya indi",
-                "Tüm hatlar özel yazılım şirketlerinin yönetimine devredildi"
+                "Toplu ulaşım kart ücretleri düşürülüp kent merkezinde özel araç kullanımı yarıya indi",
+                "Belediyeye bağlı tüm toplu taşıma hatları özel yazılım şirketlerinin yönetimine devredildi"
               ],
               "correctIndex": 1,
               "explanation": "Mustaqil dasturchilar qo‘shimcha budjetsiz ko‘zi ojizlar uchun ovozli bekat ilovalari yaratdi.",
@@ -2330,10 +2330,10 @@
               "text": "TYS 3 · Klip 9 (2/3): Merve yangilanishlarni oldindan e’lon qilishni nima uchun talab qildi?",
               "textRu": "TYS 3 · Клип 9 (2/3): почему Мерве потребовала заранее уведомлять об обновлениях?",
               "options": [
-                "Verilerin ücretli abonelikle indirilmesini önlemek için",
-                "Her ay mobil mağaza lisansı almayı kolaylaştırmak için",
+                "Açık ulaşım verilerinin yalnızca ücretli abonelikle indirilmesini kalıcı önlemek için",
+                "Belediye ekiplerinin her ay mobil uygulama mağazası lisansı almasını kolaylaştırmak için",
                 "Habersiz şema değişikliklerinin üçüncü taraf uygulamaları bozmasını engellemek için",
-                "Şoförlerin güzergâh değişikliğini bir ay önceden öğrenmesi için"
+                "Otobüs şoförlerinin haftalık güzergâh değişikliğini bir ay önceden kolayca öğrenmesi için"
               ],
               "correctIndex": 2,
               "explanation": "Sxema ogohlantirishsiz o‘zgarsa uchinchi tomon ilovalari bir kechada ishdan chiqadi.",
@@ -2354,10 +2354,10 @@
               "text": "TYS 3 · Klip 9 (3/3): Ochiq ma’lumotlarda maxfiylikni himoyalash uchun Erdem qanday talab qo‘ydi?",
               "textRu": "TYS 3 · Клип 9 (3/3): какое требование приватности выдвинул юрист Эрдем?",
               "options": [
-                "Biniş istatistiklerinin yalnızca mahkeme kararıyla açılması",
+                "Toplu taşıma biniş istatistiklerinin kamuoyuna yalnızca özel mahkeme kararıyla açılması",
                 "Kart numaralarının silinip binişlerin en az on beş dakikalık dilimlerde toplulaştırılması",
-                "Yolcuların her binişte uygulamadan ayrı onay vermesi",
-                "Sadece gece boş seferlerinin portalda yayımlanması"
+                "Tüm yolcuların her otobüs binişinde mobil uygulamadan ayrı veri paylaşım onayı vermesi",
+                "Yolcu gizliliği için yalnızca gece boş geçen seferlerin açık veri portalında yayımlanması"
               ],
               "correctIndex": 1,
               "explanation": "Kunlik yo‘nalish fosh bo‘lmasligi uchun karta raqamlari o‘chiriladi va sonlar 15 daqiqalik oraliqda umumlashtiriladi.",

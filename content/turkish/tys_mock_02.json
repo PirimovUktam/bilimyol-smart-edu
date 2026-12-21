@@ -284,9 +284,9 @@
               "text": "«Onarıcı Tarım ve Ata Tohumları» parçasının ana düşüncesi hangisidir?",
               "textRu": "Какова главная мысль текста о восстановительном земледелии и исконных семенах?",
               "options": [
-                "Yüksek verimin tek yolu derin sürüm ve yapay gübreyi artırmaktır.",
-                "Yerel tohum bankaları kredi olmadan verimi ikiye katlar.",
-                "Su kaybını önlemek için tarım tamamen kıyı bölgelerine taşınmalıdır.",
+                "Tarımda yüksek verime ulaşmanın tek geçerli yolu derin sürüm yöntemini ve yapay gübre kullanımını artırmaktır.",
+                "Yerel tohum bankaları herhangi bir finansman ya da kredi desteği olmadan kısa sürede verimi iki katına çıkarır.",
+                "Kuraklık kaynaklı su kaybını önlemek için ülkedeki tüm tarımsal üretim tamamen kıyı bölgelerine taşınmalıdır.",
                 "Onarıcı tarım ve ata tohumları, küçük üreticiyi destekleyen finansman ve pazar reformuyla kalıcı olur."
               ],
               "correctIndex": 3,
@@ -308,10 +308,10 @@
               "text": "«Onarıcı Tarım» parçasına göre derin sürüm ve yüksek su tüketimli ürünler hangi sonuçlara yol açmıştır?",
               "textRu": "К каким последствиям привели глубокая вспашка и влагоёмкие культуры?",
               "options": [
-                "Kış yağışlarının artmasına ve tarlaların taşkın altında kalmasına",
+                "Kış yağışlarının olağanüstü artmasına ve geniş ekili tarlaların taşkın altında kalmasına",
                 "Organik madde azalmasına, rüzgâr erozyonuna, yer altı suyu kaybına ve obruk oluşumuna",
-                "Yerel tohumların aşırı çoğalıp makinelerin verimini düşürmesine",
-                "Örtü bitkilerinin yayılıp ana ürünlerin gelişimini engellemesine"
+                "Yerel ata tohumlarının aşırı çoğalıp modern tarım makinelerinin çalışma verimini düşürmesine",
+                "Topraktaki örtü bitkilerinin kontrolsüz yayılıp ana tarım ürünlerinin gelişimini engellemesine"
               ],
               "correctIndex": 1,
               "explanation": "1-xatboshida organik modda kamayishi, shamol eroziyasi, yerosti suvi pasayishi va o‘pqonlar (obruk) hosil bo‘lishi sanab o‘tilgan.",
@@ -356,10 +356,10 @@
               "text": "«Onarıcı Tarım» parçasında toprağı «cansız bir kimyasal ortam» gibi görmemek neyi vurgular?",
               "textRu": "Что подчёркивает отказ видеть почву как «безжизненную химическую среду»?",
               "options": [
-                "Tüm sulama sistemlerinden vazgeçilip yalnızca yağışa bağlı kalınması",
-                "Laboratuvar toprak analizlerinin gereksiz ilan edilmesi",
+                "Tüm basınçlı sulama sistemlerinden tamamen vazgeçilip yalnızca mevsimsel yağışa bağlı kalınması",
+                "Üniversitelerde yürütülen düzenli laboratuvar toprak analizlerinin tamamen gereksiz ilan edilmesi",
                 "Toprağı kimyasal yüklenen zemin değil, mikrobiyal yaşamı korunan canlı ekosistem saymak",
-                "Büyük işletmelerin kapatılıp üretimin küçük bahçelerle sınırlanması"
+                "Büyük ölçekli tarım işletmelerinin kapatılıp gıda üretiminin yalnızca küçük bahçelerle sınırlanması"
               ],
               "correctIndex": 2,
               "explanation": "2-xatboshida «cansız bir kimyasal ortam»ga qarshi «yaşayan mikrobiyal ağları koruyan» jonli ekotizim yondashuvi qo‘yilgan.",
@@ -435,10 +435,10 @@
               "text": "«Uzaktan Sağlık» parçasına göre şifreli görüntülü görüşmeler en çok hangi gruba yarar sağlar?",
               "textRu": "Какой группе пациентов видеоконсультации приносят наиболее очевидную пользу?",
               "options": [
-                "Acil cerrahi müdahale gerektiren ağır travma hastalarına",
-                "İlk kez ağır solunum sıkıntısı yaşayan çocuklara",
+                "Hastanede acil cerrahi müdahale gerektiren ağır travma ve kaza yaralanması hastalarına",
+                "İlk kez ağır solunum sıkıntısı ve yüksek ateş yaşayan küçük çocuk hastaların tanısına",
                 "Tahlil değerlendirmesi ve ilaç takibi gereken uzak yerleşimlerdeki kronik hastalara",
-                "Sağlık sorunu olmayıp hastane koridorunda beklemek istemeyen ziyaretçilere"
+                "Herhangi bir sağlık sorunu olmayıp hastane koridorunda beklemek istemeyen ziyaretçilere"
               ],
               "correctIndex": 2,
               "explanation": "1-xatboshida olis hududlardagi surunkali bemorlar (diabet, gipertoniya, tiroid) tahlil va dori dozasini kuzatishda katta foyda olishi yozilgan.",
@@ -507,9 +507,9 @@
               "text": "«Uzaktan Sağlık» parçasının sonunda destekli odalar ve güvenlik denetimlerinin birlikte anılma amacı nedir?",
               "textRu": "Зачем в конце текста одновременно упоминаются кабинеты с поддержкой и аудиты безопасности?",
               "options": [
-                "Uzaktan sağlığın kırsal ocaklarda uygulanamayacak kadar pahalı olduğunu kanıtlamak",
-                "Yaşlı bireylerin dijital sağlık sistemlerinden muaf tutulmasını savunmak",
-                "Hekim yetkilerinin yazılım mühendislerine devredilmesini istemek",
+                "Uzaktan sağlık hizmetlerinin kırsal sağlık ocaklarında uygulanamayacak kadar pahalı olduğunu kanıtlamak",
+                "Dijital becerisi sınırlı yaşlı bireylerin uzaktan sağlık sistemlerinden tamamen muaf tutulmasını savunmak",
+                "Klinik değerlendirme ve tıbbi hekim yetkilerinin zamanla yazılım mühendislerine devredilmesini istemek",
                 "Erişim kapsayıcılığı ve veri güvenliği birlikte sağlanmazsa sanal muayenenin güvenini yitireceğini göstermek"
               ],
               "correctIndex": 3,
@@ -562,9 +562,9 @@
               "text": "«Çağdaş Kütüphane» parçasına göre sosyologlar yeni kütüphaneleri neden «üçüncü mekânlar» sayar?",
               "textRu": "Почему социологи называют современные библиотеки «третьими местами»?",
               "options": [
-                "Yalnızca üç katlı olup her katta ayrı edebiyat türü sundukları için",
-                "Üç farklı toplu taşıma hattının kesişiminde yer aldıkları için",
-                "Ev ile iş arasında okurlara geçici konaklama sundukları için",
+                "Yalnızca üç katlı mimariye sahip olup her katta ayrı bir edebiyat türü sundukları için",
+                "Kent merkezindeki üç farklı toplu taşıma hattının tam kesişim noktasında yer aldıkları için",
+                "Ev ile iş yaşamı arasında okurlara ve öğrencilere ücretsiz geçici konaklama sundukları için",
                 "Ticari tüketim zorunluluğu olmadan okuyup çalışılabilen ortak kamusal alan sundukları için"
               ],
               "correctIndex": 3,
@@ -665,10 +665,10 @@
               "text": "«Dalgaların Taşıdığı İpek» parçasının ana fikri hangisidir?",
               "textRu": "Какова главная идея текста «Шёлк, несомый волнами»?",
               "options": [
-                "Orta Çağ denizcileri açık deniz seferlerini ancak on dokuzuncu yüzyılda başlatabilmiştir.",
-                "Antalya ve Sinop yalnızca yerel balıkçılık ve tersane onarımında kullanılmıştır.",
+                "Orta Çağ denizcileri uzun mesafeli açık deniz seferlerini ancak on dokuzuncu yüzyılda düzenli biçimde başlatabilmiştir.",
+                "Antalya ve Sinop gibi kıyı limanları tarih boyunca yalnızca yerel balıkçılık ve küçük tekne tersane onarımında kullanılmıştır.",
                 "Musonlu deniz İpek Yolu ve Anadolu liman-kervansaray ağı, ticaretin yanında kültür ve bilim alışverişi kurmuştur.",
-                "Selçuklu yöneticileri korsanlık yüzünden yabancı tüccarların konaklamasını yasaklamıştır."
+                "Selçuklu yöneticileri Akdeniz'deki korsanlık tehdidi yüzünden yabancı tüccarların liman kentlerinde konaklamasını yasaklamıştır."
               ],
               "correctIndex": 2,
               "explanation": "Mussonli dengiz Ipak yo‘li va Onado‘li port-karvonsaroy tizimi yirik savdo bilan birga ilmiy va madaniy almashinuv yaratgani asosiy g‘oyadir.",
@@ -690,9 +690,9 @@
               "textRu": "Что способствовало появлению многоязычных торговых кварталов в портах?",
               "options": [
                 "Muson dönüşünü bekleyen tüccar mürettebatının yabancı liman mahallelerinde aylarca konaklaması",
-                "Tersanelerin yalnızca yerel dili öğrenen kaptanlara onarım hizmeti vermesi",
-                "Orta Asya kervanlarının kuraklık yüzünden kıyı kentlerine göç etmesi",
-                "Devlet hazinesinin her tüccara limanda ücretsiz taş ev tahsis etmesi"
+                "Liman tersanelerinin yalnızca yerel dili akıcı konuşan yabancı kaptanlara onarım hizmeti vermesi",
+                "Orta Asya kara kervanlarının şiddetli kuraklık yüzünden topluca kıyı kentlerine göç etmesi",
+                "Devlet hazinesinin her yabancı deniz tüccarına liman mahallesinde ücretsiz taş ev tahsis etmesi"
               ],
               "correctIndex": 0,
               "explanation": "2-xatboshida musson shamoli o‘zgarishini kutib oylab qolish ko‘p tilli doimiy savdo mahallalarini yuzaga keltirgani yozilgan.",
@@ -762,9 +762,9 @@
               "textRu": "Какими мерами правители Анатолии укрепляли морскую торговлю?",
               "options": [
                 "Tersane, fener ve kervansaraylar kurup korsanlık ya da fırtına kaybına devlet tazminatı sağlamak",
-                "Tüccarlara tek denizcilik dili konuşma ve yerli gemi kiralama şartı koymak",
-                "Porselen ve ipek dışındaki ürünlere ağır gümrük sınırlaması getirmek",
-                "Kışın limanları kapatıp ticareti yalnızca yaz musonlarına bağlamak"
+                "Tüm yabancı tüccarlara ortak tek denizcilik dili konuşma ve yerli gemi kiralama şartı koymak",
+                "Çin porseleni ve ipek dışındaki tüm ithal ticaret ürünlerine ağır gümrük sınırlaması getirmek",
+                "Kış aylarında tüm Anadolu limanlarını kapatıp deniz ticaretini yalnızca yaz musonlarına bağlamak"
               ],
               "correctIndex": 0,
               "explanation": "3-xatboshida tersane, mayoq, karvonsaroylar qurish hamda qaroqchilik va bo‘ron zararini xazinadan qoplash aniq sanab o‘tilgan.",
@@ -816,10 +816,10 @@
               "text": "«Akustik Planlama» parçasına göre gece trafik gürültüsü uyandırmasa bile nasıl etki yapar?",
               "textRu": "Как ночной шум влияет на здоровье, даже если человек не просыпается?",
               "options": [
-                "İşitme sistemini duyarsızlaştırarak kalıcı işitme kaybını önler.",
+                "Gece boyu çalışan işitme sistemini dış uyaranlara duyarsızlaştırarak ilerleyen yaşlardaki kalıcı işitme kaybını önler.",
                 "Uykuda tetikte kalan işitme sistemi üzerinden stres hormonlarını artırıp derin uykuyu bozar ve kalp riskini yükseltir.",
-                "Yalnızca çocuklarda geçici dikkat dağınıklığına yol açıp yetişkinleri etkilemez.",
-                "Hava partiküllerini odalara çekerek alerji ataklarını tetikler."
+                "Yalnızca okul çağındaki çocuklarda geçici dikkat dağınıklığına yol açıp yetişkinlerin uyku kalitesini hiç etkilemez.",
+                "Açık pencerelerden sokaktaki ağır hava partiküllerini yatak odalarına çekerek mevsimsel alerji ataklarını tetikler."
               ],
               "correctIndex": 1,
               "explanation": "1-xatboshida eshitish tizimi uyquda ham hushyor qolishi sababli stress gormonlari oshishi, chuqur uyqu buzilishi va yurak xavfi ortishi tushuntirilgan.",
@@ -865,9 +865,9 @@
               "textRu": "Почему планировщики звукового ландшафта отвергают цель «стерильной тишины»?",
               "options": [
                 "Huzurun tüm sesleri silmekle değil, motor uğultusunu kısıp yaprak, su ve insan sesini yaşatmakla sağlandığı için",
-                "Mutlak sessizliğin ticari mağazaların müşteri trafiğini yarıya düşürdüğü için",
-                "Yalıtım malzemelerinin yaprak hışırtısını teknik olarak kesemediği için",
-                "Tramvay çanları ve fıskiyelerin zorunlu güvenlik uyarısı sayıldığı için"
+                "Kent merkezlerinde mutlak sessizlik yaratmanın ticari mağazaların günlük müşteri trafiğini yarıya düşürdüğü için",
+                "Modern akustik yalıtım malzemelerinin ağaç yapraklarının hışırtısını teknik olarak tamamen kesemediği için",
+                "Meydanlardaki tramvay çanları ve süs fıskiyelerinin belediye mevzuatında zorunlu güvenlik uyarısı sayıldığı için"
               ],
               "correctIndex": 0,
               "explanation": "2-xatboshida osoyishtalik hamma tovushni o‘chirish bilan emas, motor shovqinini bosib tabiiy va insoniy tovushlarni eshitiladigan qilish bilan yuzaga kelishi aytilgan.",
@@ -888,10 +888,10 @@
               "text": "«Akustik Planlama» parçasında bu konunun «kentsel adalet» sayılmasının temel gerekçesi nedir?",
               "textRu": "Почему автор рассматривает акустическое планирование как вопрос «городской справедливости»?",
               "options": [
-                "Park bakım vergilerinin yalnızca elektrikli otobüs kullanan semtlerden toplanması",
-                "Gürültü haritalarının yalnızca özel inşaat şirketlerine açık tutulması",
+                "Kent parklarının yıllık bakım vergilerinin yalnızca elektrikli otobüs kullanan semtlerden toplanması",
+                "Belediyelerin hazırladığı akustik gürültü haritalarının yalnızca özel inşaat şirketlerine açık tutulması",
                 "Düşük gelirli hanelerin yalıtımsız yapılarda gürültülü ana arter ve yük koridorları kıyısında yaşaması",
-                "Yüksek gelirli yurttaşların çevre yollarında hız sınırını kaldırmak istemesi"
+                "Yüksek gelirli kent sakinlerinin tüm çevre yollarında gece hız sınırını tamamen kaldırmak istemesi"
               ],
               "correctIndex": 2,
               "explanation": "3-xatboshida kam daromadli oilalar uch qavatli oyna izolyatsiyasisiz magistral va yuk yo‘laklari bo‘yida yashashi sababli sokinlik adolat masalasi ekani aytilgan.",
@@ -919,10 +919,10 @@
               "text": "«Uzun Soluklu Sesli Yayınlar» parçasında asıl vurgulanmak istenen düşünce hangisidir?",
               "textRu": "Какова главная мысль текста о продолжительных аудиопередачах?",
               "options": [
-                "Kısa videolar izleyici kaybettiği için radyo yeniden tek haber kaynağı olmuştur.",
+                "Kısa dikey videolar izleyici ilgisini hızla kaybettiği için geleneksel radyo yeniden tek haber kaynağı olmuştur.",
                 "Uzun sesli yayınlar derin tartışma sunsa da niteliklerini hazırlıklı moderasyon ve eleştirel dinlemeyle korur.",
-                "Kırk dakikayı aşan her panel bilimsel verilerin doğrulandığını kanıtlar.",
-                "Kamusal yayın arşivleri ekran yorgunluğuna karşı yalnızca metin olarak yayımlanmalıdır."
+                "Kırk dakikalık yayın süresini aşan her sohbet ve panel programı bilimsel verilerin titizlikle doğrulandığını kanıtlar.",
+                "Kamusal yayın arşivleri ekran yorgunluğunu azaltmak adına dinleyicilere yalnızca yazılı metin olarak yayımlanmalıdır."
               ],
               "correctIndex": 1,
               "explanation": "Uzoq audio panellar chuqur muloqot imkonini bersa-da, ularning qiymati puxta moderatsiya va tinglovchining tanqidiy yondashuvi bilan ta’minlanadi.",
@@ -943,9 +943,9 @@
               "text": "«Sesli Yayınlar» parçasına göre iyi yönetilen sesli panellerin TV tartışmalarına üstünlüğü nedir?",
               "textRu": "В чём преимущество модерируемых аудиопанелей перед спешными теледебатами?",
               "options": [
-                "Daha yüksek reklam geliriyle gösterişli stüdyo prodüksiyonu sağlamaları",
-                "Dinleyicilere canlı yayına bağlanıp konukların sözünü kesme hakkı vermeleri",
-                "Yalnızca akademik unvanlı uzmanlara söz vererek tartışmayı kısaltmaları",
+                "Daha yüksek ticari reklam geliriyle televizyonlardan gösterişli stüdyo prodüksiyonu sağlamaları",
+                "Dinleyicilere her an canlı yayına telefonla bağlanıp konukların sözünü kesme hakkı vermeleri",
+                "Yalnızca akademik unvanlı kıdemli uzmanlara söz vererek tartışma süresini olabildiğince kısaltmaları",
                 "Konuşmacılara iddiaları sınırlandırma, belirsizliği kabul etme ve akıl yürütmeyi açma alanı tanımaları"
               ],
               "correctIndex": 3,
@@ -991,10 +991,10 @@
               "text": "«Sesli Yayınlar» parçasında «rahat yankı odaları» ifadesiyle kastedilen tehlike nedir?",
               "textRu": "Какая опасность обозначена выражением «удобные эхо-камеры»?",
               "options": [
-                "Stüdyo yalıtımı yetersizliğinden seslerin mikrofonda çınlaması",
-                "Aynı bölümün farklı platformlarda izinsiz tekrar yayımlanması",
+                "Kayıt stüdyosundaki ses yalıtımı yetersizliğinden dolayı konuşmaların mikrofonda çınlaması",
+                "Aynı sesli yayın bölümünün farklı dijital platformlarda telif izni alınmadan tekrar yayımlanması",
                 "Karşıt görüş ve veri sınaması olmadan sunucu ile konuğun ön yargılarını karşılıklı pekiştirmesi",
-                "Dinleyicilerin kulaklıksız yüksek sesle yayın açıp komşuları rahatsız etmesi"
+                "Dinleyicilerin evlerinde kulaklıksız yüksek sesle yayın açıp duvar arkasındaki komşuları rahatsız etmesi"
               ],
               "correctIndex": 2,
               "explanation": "2-xatboshida «rahat yankı odaları» qarshi fikr va fakt tekshiruvisiz mavjud xurofotlarni o‘zaro tasdiqlash sifatida izohlangan.",
@@ -1015,9 +1015,9 @@
               "text": "Yazarın «Sesli Yayınlar» parçası boyunca sesli panellere karşı sergilediği tutum hangisidir?",
               "textRu": "Как точнее всего описать отношение автора к росту популярности аудиопанелей?",
               "options": [
-                "Sesli yayınları zararlı bir moda sayıp bütünüyle reddeden karamsarlık",
-                "Tüm uzun sohbetleri sorgusuz güvenilir ilan eden koşulsuz hayranlık",
-                "Yalnızca eski radyoyu övüp dijital platformları dışlayan tutuculuk",
+                "Uzun sesli yayınları geçici ve zararlı bir moda sayıp bütünüyle reddeden katı karamsarlık",
+                "Kırk dakikayı aşan tüm uzun sohbetleri sorgusuz güvenilir ilan eden koşulsuz hayranlık",
+                "Yalnızca geleneksel eski radyoyu övüp modern dijital sesli platformları dışlayan tutuculuk",
                 "Derin tartışma olanağını değerli bulurken yankı odalarına mesafeli duran dengeli eleştirellik"
               ],
               "correctIndex": 3,
@@ -1167,10 +1167,10 @@
               "text": "TYS 2 · Klip 1 (3/3): Yig‘ilish yakunidagi kelishuv bo‘yicha qaysi fikr to‘g‘ri?",
               "textRu": "TYS 2 · Клип 1 (3/3): какое итоговое решение приняли на совещании?",
               "options": [
-                "Karma model iptal edilip tam zamanlı ofis düzenine geçilecektir",
-                "Tüm birimler yalnızca cuma ofise gelip dört gün evden çalışacaktır",
+                "Karma çalışma modeli tamamen iptal edilip tüm şirkette tam zamanlı ofis düzenine geçilecektir",
+                "Tüm departman birimleri yalnızca cuma günleri ofise gelip haftanın dört günü evden çalışacaktır",
                 "Birimler farklı ofis günlerine ayrılacak, ilk cuma ortak atölye yapılıp üç ay izlenecektir",
-                "Yazılım tamamen uzaktan çalışacak, yalnızca operasyon ofiste kalacaktır"
+                "Yazılım ekibi yıl boyu tamamen uzaktan çalışacak, yalnızca operasyon ekibi ofiste kalacaktır"
               ],
               "correctIndex": 2,
               "explanation": "Bo‘limlar turlicha kunlarga ajratiladi, oyning 1-jumasida umumiy atelye o‘tkaziladi va 3 oy kuzatiladi.",
@@ -1264,10 +1264,10 @@
               "text": "TYS 2 · Klip 2 (1/3): Muhofaza kengashi hovliga shisha tom qurishni nima uchun rad etdi?",
               "textRu": "TYS 2 · Клип 2 (1/3): почему совет отклонил стеклянную крышу над дворами?",
               "options": [
-                "Camın kış fırtınalarına dayanamayıp kısa sürede çatlayacağı için",
-                "Projenin yıllık bakım bütçesini iki kat aştığı gerekçesiyle",
+                "Çatı camının sert kış fırtınalarına dayanamayıp çok kısa sürede çatlayıp kırılacağı için",
+                "Cam tavan projesinin hanın yıllık bakım ve restorasyon bütçesini iki kat aştığı gerekçesiyle",
                 "Yazın sera etkisiyle taşın nem dengesini bozacağı ve tarihsel silueti gölgeleyeceği için",
-                "Konserlerin açık havada kalması yasayla zorunlu kılındığı için"
+                "Kültürel konserlerin her zaman açık havada düzenlenmesi mevcut yasayla zorunlu kılındığı için"
               ],
               "correctIndex": 2,
               "explanation": "Kengash shisha qoplama yozda issiqxona effekti bilan tosh namligini buzishi va tarixiy siluetga soya solishini aytib rad etdi.",
@@ -1288,9 +1288,9 @@
               "text": "TYS 2 · Klip 2 (2/3): Hunarmandlar bilan yaratilgan jun kigiz panellari qanday xususiyatga ega?",
               "textRu": "TYS 2 · Клип 2 (2/3): каковы свойства войлочных панелей местных ремесленников?",
               "options": [
-                "Duvarlara harçla sabitlenip yankıyı bütünüyle sıfıra indirir",
-                "İthal sentetik süngerlerle kaplanarak ses yalıtımı sağlar",
-                "Yalnızca kapalı sergi odalarında çalışıp avluda etkisini yitirir",
+                "Tarihî taş duvarlara kireç harçla sabitlenip avludaki yankıyı bütünüyle sıfıra indirir",
+                "Yurt dışından ithal edilen sentetik süngerlerle kaplanarak güçlü ses yalıtımı sağlar",
+                "Yalnızca kapalı müze sergi odalarında verimli çalışıp açık avluda etkisini yitirir",
                 "Çivisiz kurulup iz bırakmadan sökülebilmekte ve yankıyı yüzde altmış azaltmaktadır"
               ],
               "correctIndex": 3,
@@ -1410,9 +1410,9 @@
               "textRu": "TYS 2 · Клип 3 (1/3): какое заблуждение о морских лугах опроверг проф. Хакан?",
               "options": [
                 "Yosun sanılsalar da köklü çiçekli bitkiler olup kara ormanlarından fazla karbon tutmaları",
-                "Derin okyanusta sanılsalar da aslında tatlı su göllerinde yetişmeleri",
-                "Yalnızca kışın fotosentez yaptıkları sanılsa da yazın hızlı büyümeleri",
-                "Balıklara zehirli sanılsalar da yalnızca kabukluları beslemeleri"
+                "Yalnızca derin okyanus tabanında sanılsalar da aslında sığ tatlı su göllerinde yetişmeleri",
+                "Yalnızca kış aylarında fotosentez yaptıkları sanılsa da aslında yazın çok hızlı büyümeleri",
+                "Kıyı balıklarına zehirli sanılsalar da yalnızca derin deniz kabuklularını beslemeleri"
               ],
               "correctIndex": 0,
               "explanation": "Ular oddiy suv o‘ti (yosun) emas, ildizli gulli o‘simlik bo‘lib quruqlik o‘rmonlaridan ko‘proq uglerod to‘playdi.",
@@ -1457,9 +1457,9 @@
               "text": "TYS 2 · Klip 3 (3/3): Prof. Dr. Hakan ko‘rfazlarni to‘liq yopish taklifini nima uchun rad etdi?",
               "textRu": "TYS 2 · Клип 3 (3/3): почему проф. Хакан отверг полное закрытие бухт?",
               "options": [
-                "Uluslararası anlaşmaların kıyı koylarında kısıtlamaya izin vermemesi",
-                "Balıkçı kooperatiflerinin bilimsel izlemeye katılmayı reddetmesi",
-                "Deniz çayırlarının tekne trafiği olmadan çoğalamaması",
+                "Uluslararası denizcilik anlaşmalarının kıyı koylarında hiçbir kısıtlamaya izin vermemesi",
+                "Bölgedeki küçük balıkçı kooperatiflerinin ortak bilimsel izlemeye katılmayı kesin reddetmesi",
+                "Akdeniz'deki deniz çayırlarının düzenli tekne trafiği ve dalga hareketi olmadan çoğalamaması",
                 "Tam yasak yerel ekonomiyi zedeleyip denetimi zorlaştırırken şamandıraların şimdiden sonuç vermesi"
               ],
               "correctIndex": 3,
@@ -1853,10 +1853,10 @@
               "text": "TYS 2 · Klip 6 (1/3): Nazlı dizel generatorlarning qaysi ikki kamchiligini aytdi?",
               "textRu": "TYS 2 · Клип 6 (1/3): какие два минуса дизельных генераторов назвала Назлы?",
               "options": [
-                "Yüksek gürültüyle şikâyet almaları ve sık arıza lambası yakmaları",
+                "Çalışırken yüksek gürültüyle komşulardan şikâyet almaları ve sık arıza lambası yakmaları",
                 "Yakıt ikmali geciktiğinde devre dışı kalmaları ve bakım masraflarının her yıl artması",
-                "Yalnızca şehir merkezinde çalışıp soğukta hiç çalışmamaları",
-                "Yedek parçalarının tek yabancı tedarikçiden üç ayda gelmesi"
+                "Yalnızca büyük şehir merkezlerinde düzenli çalışıp kış soğuğunda hiç devreye girmemeleri",
+                "Kritik yedek parçalarının yalnızca tek yabancı tedarikçiden üç ayda zorlukla gelmesi"
               ],
               "correctIndex": 1,
               "explanation": "Nazlı dizel generatorlar yoqilg‘i kechiksa to‘xtashi va texnik xizmat xarajati har yili oshishini ta’kidladi.",
@@ -1877,9 +1877,9 @@
               "text": "TYS 2 · Klip 6 (2/3): Volkan oltita omborni bir yilda yangilashga nima uchun e’tiroz bildirdi?",
               "textRu": "TYS 2 · Клип 6 (2/3): почему Волкан возразил против обновления всех шести складов сразу?",
               "options": [
-                "Panellerin kışın kırsalda yeterli elektrik üretemeyeceğini düşündüğü için",
-                "Batarya sisteminin yasal güvenlik standartlarını karşılamadığı için",
-                "Jeneratör kiralama sözleşmesi bitmeden değişimin ceza doğurması yüzünden",
+                "Güneş panellerinin kış aylarında kırsal depolarda yeterli elektrik üretemeyeceğini düşündüğü için",
+                "Önerilen lityum batarya sisteminin ulusal yasal güvenlik standartlarını henüz karşılamadığı için",
+                "Mevcut dizel jeneratör kiralama sözleşmesi bitmeden sistem değişiminin ağır ceza doğurması yüzünden",
                 "Altı deponun aynı yıl yenilenmesinin yıllık yatırım bütçesini yüzde otuz beş aşması nedeniyle"
               ],
               "correctIndex": 3,
@@ -1998,10 +1998,10 @@
               "text": "TYS 2 · Klip 7 (1/3): Barış audiokitobda teatrga xos bo‘rttirilgan ohangdan nima uchun qochish kerak dedi?",
               "textRu": "TYS 2 · Клип 7 (1/3): почему в аудиокнигах следует избегать театрального преувеличения?",
               "options": [
-                "Stüdyo mikrofonlarının yüksek sesli konuşmaları kaydedememesi yüzünden",
+                "Stüdyodaki hassas kayıt mikrofonlarının yüksek sesli dramatik konuşmaları kaydedememesi yüzünden",
                 "Kulaklıkta dinleyiciyi hızla yorduğu ve anlatıcının metnin önüne geçmemesi gerektiği için",
-                "Yayınevlerinin her karakter için ayrı oyuncu şartı koyması nedeniyle",
-                "Abartılı tonlamanın kayıt süresini iki katına çıkarması yüzünden"
+                "Büyük yayınevlerinin romandaki her bir karakter için ayrı seslendirme oyuncusu şartı koyması nedeniyle",
+                "Tiyatro tarzı abartılı tonlamanın stüdyodaki toplam kayıt süresini iki katına çıkarması yüzünden"
               ],
               "correctIndex": 1,
               "explanation": "Bo‘rttirilgan ohang quloqchinda uzoq tinglovchini tez charchatadi; hikoyachi matndan oldinga o‘tmay tiniq ritm qurishi kerak.",
@@ -2022,10 +2022,10 @@
               "text": "TYS 2 · Klip 7 (2/3): Barış jamoasi sheva va atoqli otli roman uchun qanday tayyorgarlik ko‘radi?",
               "textRu": "TYS 2 · Клип 7 (2/3): как студия готовится к записи романа с диалектизмами и именами?",
               "options": [
-                "Yerel deyimleri metinden çıkarıp standart eş anlamlılarıyla değiştirir",
-                "Bölümleri dinleyicilere canlı okuyup telaffuzu oylamayla seçer",
+                "Zor anlaşılan yerel deyimleri metinden tamamen çıkarıp standart sözlük eş anlamlılarıyla değiştirir",
+                "Hazırlanan deneme bölümlerini dinleyicilere canlı okuyup doğru telaffuzu çevrim içi oylamayla seçer",
                 "Deyim, özel ad ve yabancı kavramlar için telaffuz kılavuzu hazırlar, gerekirse yazara danışır",
-                "Seslendirmeni o yöreye gönderip bir hafta yerel halkla görüştürür"
+                "Seslendirme sanatçısını o yöreye gönderip kayıt öncesi bir hafta boyunca yerel halkla görüştürür"
               ],
               "correctIndex": 2,
               "explanation": "Yozuvdan avval iboralar, atoqli otlar va o‘zlashmalar uchun talaffuz qo‘llanmasi tuzilib, kerak bo‘lsa muallifdan ovozli tasdiq olinadi.",
@@ -2046,9 +2046,9 @@
               "text": "TYS 2 · Klip 7 (3/3): Barış bosma kitob savdosi tushishi haqidagi xavotirga qanday javob berdi?",
               "textRu": "TYS 2 · Клип 7 (3/3): как Барыш возразил на опасения о падении продаж печатных книг?",
               "options": [
-                "Sesli kitapların yalnızca gençlerce tercih edilip basılı kitabı etkilemediğini söyledi",
-                "Basılı kitap fiyatları inerse rekabetin çözüleceğini savundu",
-                "Basılı satışların düştüğünü ama sesli gelirlerin açığı kapattığını kabul etti",
+                "Sesli kitapların yalnızca genç kuşak okurlarca tercih edilip basılı kitap pazarını hiç etkilemediğini söyledi",
+                "Yayınevleri basılı kitap etiket fiyatlarını belirgin biçimde indirirse piyasadaki rekabetin çözüleceğini savundu",
+                "Basılı kitap satışlarının ciddi biçimde düştüğünü ancak artan sesli yayın gelirlerinin açığı kapattığını kabul etti",
                 "Kitap dinlemeye alışan pek çok kişinin sevdiği yazarların basılı eserlerini de almaya başladığını belirtti"
               ],
               "correctIndex": 3,
@@ -2167,10 +2167,10 @@
               "text": "TYS 2 · Klip 8 (2/3): Ko‘chib kelganlarning uchdan biri nima uchun ikkinchi qishda shaharga qaytgan?",
               "textRu": "TYS 2 · Клип 8 (2/3): почему почти треть переехавших вернулась в город на вторую зиму?",
               "options": [
-                "Şirketlerinin uzaktan çalışma iznini aniden iptal etmesi nedeniyle",
-                "Kasaba yazlarının beklenenden çok daha serin ve yağışlı geçmesi yüzünden",
+                "Bağlı oldukları büyükşehir şirketlerinin uzaktan çalışma iznini yıl sonunda aniden iptal etmesi nedeniyle",
+                "Kıyı kasabalarında yaz mevsiminin beklediklerinden çok daha serin ve sürekli yağışlı geçmesi yüzünden",
                 "Kışın sınırlı hastane erişimi, zayıf hızlı internet ve yalnızlıkla karşılaşmaları nedeniyle",
-                "Belediyelerin yeni gelenlere ek emlak vergisi uygulaması yüzünden"
+                "İlçe belediyelerinin dışarıdan taşınan yeni sakinlere yüksek oranda ek emlak vergisi uygulaması yüzünden"
               ],
               "correctIndex": 2,
               "explanation": "Qishda ixtisoslashgan shifoxona yetishmasligi, zaif tezkor internet va ijtimoiy yolg‘izlik ularni shaharga qaytargan.",
@@ -2191,9 +2191,9 @@
               "text": "TYS 2 · Klip 8 (3/3): Doç. Dr. Sedaga ko‘ra barqaror moslashuvni ta’minlaydigan asosiy omil nima?",
               "textRu": "TYS 2 · Клип 8 (3/3): что, по словам доц. Седы, обеспечивает устойчивую адаптацию?",
               "options": [
-                "Büyükşehirden gelen diğer ailelerle ayrı sitelerde sosyal çevre kurmak",
-                "Yılın altı ayını büyükşehirde, altı ayını kasabada geçirmek",
-                "Kendi internet hattını ve güneş sistemini kurmak",
+                "Büyükşehirden taşınan diğer yeni ailelerle birlikte dışarıya kapalı ayrı sitelerde sosyal çevre kurmak",
+                "Kış aylarında büyükşehirde kalıp yılın altı ayını kentte, altı ayını ise kıyı kasabasında geçirmek",
+                "Kasaba altyapısından bağımsız biçimde kendi uydu internet hattını ve çatı güneş sistemini kurmak",
                 "Yerel üretim kooperatiflerine ve okul aile birliklerine katılarak kasaba yaşamıyla gerçek bağ kurmak"
               ],
               "correctIndex": 3,
@@ -2346,9 +2346,9 @@
               "textRu": "TYS 2 · Клип 9 (3/3): как садоводы справились со стоимостью ветровых установок?",
               "options": [
                 "Kooperatifle sekiz komşu bahçeyi kapsayan ortak sistem kurup maliyeti bölüştüler",
-                "Pervaneleri kışın belediyeden saatlik ücretle kiraladılar",
-                "Kayısı ağaçlarını kesip dona dayanıklı tahıl üretimine geçtiler",
-                "Sensörlerden vazgeçip tüm bütçeyi tek büyük bahçeye ayırdılar"
+                "Don koruma pervanelerini yalnızca kış gecelerinde ilçe belediyesinden saatlik ücretle kiraladılar",
+                "Mevcut kayısı ağaçlarını tamamen kesip soğuğa ve dona dayanıklı kuru tahıl üretimine geçtiler",
+                "Erken uyarı sensörlerinden vazgeçip tüm yatırım bütçesini tek bir büyük bahçeye ayırdılar"
               ],
               "correctIndex": 0,
               "explanation": "Kooperativ orqali sakkizta qo‘shni bog‘ni qamrab oluvchi umumiy tizim o‘rnatilib xarajat taqsimlandi.",
@@ -2451,10 +2451,10 @@
               "text": "TYS 2 · Klip 10 (1/3): Gizem yozuvlarni onlayn e’lon qilishdan oldin qaysi ikki huquqiy shartni qo‘ydi?",
               "textRu": "TYS 2 · Клип 10 (1/3): какие два правовых условия поставила Гизем перед публикацией?",
               "options": [
-                "Telif haklarının yabancı üniversitelere devri ve ücretli üyelik",
+                "Tüm sesli arşiv telif haklarının yabancı üniversitelere devri ve araştırmacılara ücretli üyelik",
                 "Hayatta olanlardan yazılı açık rıza alınması ve üçüncü kişilerin özel bilgilerinin korunması",
-                "Yalnızca elli yıldan eski kayıtların seçilip yeni görüşmelerin durdurulması",
-                "Her kaydın mahkeme heyetince dinlenip resmî damgayla onaylanması"
+                "Yalnızca elli yıldan daha eski kayıtların arşive seçilip yeni sözlü görüşmelerin durdurulması",
+                "Her bir ses kaydının yayın öncesi mahkeme heyetince dinlenip resmî damgayla onaylanması"
               ],
               "correctIndex": 1,
               "explanation": "Hayot suhbatdoshlardan yozma ochiq rozilik olish va uchinchi shaxslar maxfiy ma’lumotini himoyalash shart qilindi.",
@@ -2499,10 +2499,10 @@
               "text": "TYS 2 · Klip 10 (3/3): Prof. Dr. Cemil shevadagi yozuvlarda qidiruvni osonlashtirish uchun nima taklif qildi?",
               "textRu": "TYS 2 · Клип 10 (3/3): что предложил проф. Джемиль для поиска по диалектным записям?",
               "options": [
-                "Yerel ağızlı konuşmaları standart Türkçeye çevirip yeniden okutmak",
-                "Yerel ağızlı kayıtları yalnızca dil bilim profesörlerine açmak",
+                "Tüm yerel ağızlı konuşmaları standart edebî Türkçeye çevirip profesyonel oyunculara yeniden okutmak",
+                "Anlaşılması güç yerel ağızlı kayıtları halka kapatıp yalnızca dil bilim profesörlerine açmak",
                 "Özgün ağız dokusunu koruyup standart kavramlı tematik özet ve zaman damgalı dizin eklemek",
-                "Anahtar kelime aramasını kapatıp yalnızca tarihe göre tarama sunmak"
+                "Arşivdeki anahtar kelime aramasını tamamen kapatıp yalnızca kayıt tarihine göre tarama sunmak"
               ],
               "correctIndex": 2,
               "explanation": "Asl shevani buzmasdan, yozuv ostiga standart tushunchali mavzuli xulosa va vaqt belgili ko‘rsatkich qo‘shish tanlandi.",
@@ -2917,9 +2917,9 @@
     "textRu": "По правилам TYS (2026-11-23) при баллах Okuma 21, Dinleme 19, Konuşma 18, Yazma 15 (итого 73) и 110 словах в Yazma 1 какой итог верен?",
     "options": [
       "Sertifikat berilmaydi: jami 73 ball C1 oralig‘ida bo‘lsa ham, Yazma 16 barajidan past (15) va 1-vazifada 125 so‘z yetmagan",
-      "C1 sertifikati beriladi, chunki Okuma va Dinleme yuqori balli Yazmadagi 1 ballni qoplaydi",
-      "B2 sertifikati beriladi, chunki Yazma va Konuşma minimal chegarasi 12 ball",
-      "2-vazifa 200 so‘z bo‘lsa, 1-vazifa so‘z kamligi hisoblanmaydi va B2 beriladi"
+      "C1 sertifikati beriladi, chunki Okuma va Dinleme bo‘limlaridagi yuqori ballar Yazmadagi 1 balllik kamomadni to‘liq qoplaydi",
+      "B2 sertifikati beriladi, chunki rasmiy baholashda Yazma va Konuşma bo‘limlarining minimal o‘tish chegarasi 12 ball etib belgilangan",
+      "Agar 2-vazifa talab etilgan 200 so‘zga yetsa, 1-vazifadagi so‘z kamligi hisobga olinmaydi va nomzodga B2 sertifikati beriladi"
     ],
     "correctIndex": 0,
     "explanation": "TYS (2026-11-23) da 4 baraj majburiy: Okuma ≥8, Dinleme ≥6, Yazma ≥16, Konuşma ≥16 va Yazma 1 ≥125 / Yazma 2 ≥200 so‘z. Yazma 15 < 16 sababli 73 ball bilan ham sertifikat berilmaydi.",

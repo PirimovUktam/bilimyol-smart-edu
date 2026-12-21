@@ -51,21 +51,97 @@ export const getTargetSkillsForCourse = (allQuestions: Question[]): string[] =>
 const QUESTIONS_PER_SKILL = 2;
 let placementRequestToken: object = {};
 
+function inferLegacyEnglishPlacementQuestion(sub: QuestionAnswerSubmission & {
+  skillId?: string;
+  cefrLevel?: Question['cefrLevel'];
+  difficulty?: Question['difficulty'];
+}): Question {
+  const id = sub.questionId.toLowerCase();
+  const inferredSkill = sub.skillId
+    ?? (id.includes('vocab') ? 'skill_eng_vocab'
+      : id.includes('gram') ? 'skill_eng_grammar'
+      : id.includes('listen') ? 'skill_eng_listening'
+      : id.includes('read') ? 'skill_eng_reading'
+      : 'skill_eng_vocab');
+  const inferredDifficulty: Question['difficulty'] = sub.difficulty
+    ?? (id.includes('_b1') || id.includes('hard') || id.includes('scarce') || id.includes('past_condition') || id.includes('inference') || id.includes('change')
+      ? 'hard'
+      : id.includes('_a2') || id.includes('medium') || id.includes('place')
+      ? 'medium'
+      : 'easy');
+  const inferredCefr: Question['cefrLevel'] = sub.cefrLevel
+    ?? (inferredDifficulty === 'hard' ? 'B1' : inferredDifficulty === 'medium' ? 'A2' : 'A1');
+  return {
+    id: sub.questionId,
+    courseId: 'course_eng_01',
+    skillId: inferredSkill,
+    cefrLevel: inferredCefr,
+    difficulty: inferredDifficulty,
+    text: '',
+    options: [],
+    explanation: '',
+  };
+}
+
+async function hydrateServerPlacementQuestion(question: Question | null): Promise<Question | null> {
+  if (!question) return null;
+  const { PLACEMENT_QUESTIONS } = await import('@/data/datasources/questions');
+  const bank = PLACEMENT_QUESTIONS[question.courseId] ?? [];
+  const match = bank.find((item) => item.id === question.id);
+  if (!match) return question;
+  // Hydrate ONLY non-spoiler display/metadata fields (never correctIndex or explanation).
+  return {
+    ...question,
+    media: question.media ?? match.media,
+    cefrLevel: question.cefrLevel ?? match.cefrLevel,
+    difficulty: question.difficulty || match.difficulty,
+    textRu: question.textRu ?? match.textRu,
+    contextSnippet: question.contextSnippet ?? match.contextSnippet,
+    formulaLatex: question.formulaLatex ?? match.formulaLatex,
+    audioSimText: question.audioSimText ?? match.audioSimText,
+    audioSimSpeaker: question.audioSimSpeaker ?? match.audioSimSpeaker,
+  };
+}
+
 async function sessionState(session: PlacementSession, isCurrent: () => boolean): Promise<Partial<PlacementState>> {
   const result = session.result;
+  const hydratedQuestion = await hydrateServerPlacementQuestion(session.question);
+  if (!isCurrent()) return {};
   if (result && isCurrent()) await useLearnerStore.getState().loadProfile().catch(() => undefined);
   let learner = useLearnerStore.getState().profile;
   if (result && result.courseId === 'course_eng_01' && isCurrent()) {
     const { PLACEMENT_QUESTIONS } = await import('@/data/datasources/questions');
     if (!isCurrent()) return {};
     const engBank = PLACEMENT_QUESTIONS['course_eng_01'] ?? [];
-    const placementScores = SkillScoringEngine.computePlacementScores(result.courseId, engBank, result.submissions);
-    const overallScore = SkillScoringEngine.computeOverallScore(placementScores);
+    const knownIds = new Set(engBank.map((q) => q.id));
+    const reviewById = new Map((result.review ?? []).map((item) => [item.questionId, item]));
+    const extraQuestions: Question[] = [];
+    for (const sub of result.submissions) {
+      if (!knownIds.has(sub.questionId)) {
+        knownIds.add(sub.questionId);
+        const rev = reviewById.get(sub.questionId) as (QuestionAnswerSubmission & {
+          skillId?: string;
+          cefrLevel?: Question['cefrLevel'];
+          difficulty?: Question['difficulty'];
+        }) | undefined;
+        extraQuestions.push(inferLegacyEnglishPlacementQuestion({ ...sub, ...rev }));
+      }
+    }
+    const effectiveBank = extraQuestions.length > 0 ? [...engBank, ...extraQuestions] : engBank;
+    const computedScores = SkillScoringEngine.computePlacementScores(result.courseId, effectiveBank, result.submissions);
+    const placementScores = Object.keys(computedScores).length > 0
+      ? computedScores
+      : (learner?.scoresByCourse[result.courseId] ?? {});
+    const overallScore = Object.keys(placementScores).length > 0
+      ? SkillScoringEngine.computeOverallScore(placementScores)
+      : (result.submissions.length > 0
+        ? Math.round((result.submissions.filter((s) => s.isCorrect).length / result.submissions.length) * 100)
+        : 0);
     const placementCefr =
       result.submissions.length > 0
-        ? computeEnglishPlacementCefr(engBank, result.submissions, learner?.completedNodeIds ?? [])
+        ? computeEnglishPlacementCefr(effectiveBank, result.submissions, learner?.completedNodeIds ?? [])
         : (learner?.placementCefrByCourse?.[result.courseId] ??
-           computeEnglishPlacementCefr(engBank, result.submissions, learner?.completedNodeIds ?? []));
+           computeEnglishPlacementCefr(effectiveBank, result.submissions, learner?.completedNodeIds ?? []));
     const recommendedNodeId = getEnglishPlacementEntryNodeId(placementCefr);
     await supabaseLearnerRepository.updateProfile({
       placementScoreByCourse: { ...(learner?.placementScoreByCourse ?? {}), [result.courseId]: overallScore },
@@ -75,7 +151,7 @@ async function sessionState(session: PlacementSession, isCurrent: () => boolean)
     if (isCurrent()) await useLearnerStore.getState().loadProfile().catch(() => undefined);
     learner = useLearnerStore.getState().profile;
     return {
-      allQuestions: [], currentQuestion: session.question, questionNumber: session.number,
+      allQuestions: [], currentQuestion: hydratedQuestion, questionNumber: session.number,
       totalQuestionsToAsk: session.total, sessionId: session.id, canRetake: session.canRetake,
       submissions: result.submissions, history: [], hasFinished: true,
       assessmentResult: {
@@ -90,7 +166,7 @@ async function sessionState(session: PlacementSession, isCurrent: () => boolean)
     };
   }
   return {
-    allQuestions: [], currentQuestion: session.question, questionNumber: session.number,
+    allQuestions: [], currentQuestion: hydratedQuestion, questionNumber: session.number,
     totalQuestionsToAsk: session.total, sessionId: session.id, canRetake: session.canRetake,
     submissions: result?.submissions ?? [], history: [], hasFinished: result !== null,
     assessmentResult: result ? { ...result, computedScores: learner?.scoresByCourse[result.courseId] ?? {} } : null,

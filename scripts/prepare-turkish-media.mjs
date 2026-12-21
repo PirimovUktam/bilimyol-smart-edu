@@ -499,7 +499,14 @@ function buildSvgMarkup(def) {
 }
 
 function sha256File(filePath) {
-  return crypto.createHash('sha256').update(fs.readFileSync(filePath)).digest('hex');
+  const raw = fs.readFileSync(filePath);
+  if (filePath.endsWith('.vtt')) {
+    return crypto
+      .createHash('sha256')
+      .update(Buffer.from(raw.toString('utf8').replace(/\r\n/g, '\n'), 'utf8'))
+      .digest('hex');
+  }
+  return crypto.createHash('sha256').update(raw).digest('hex');
 }
 
 function sha256String(value) {

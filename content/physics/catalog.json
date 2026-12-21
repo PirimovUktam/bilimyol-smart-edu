@@ -18,57 +18,73 @@
     {
       "id": "skill_phys_01",
       "name": "Fizika asoslari: SI birliklari, matematik tayanch, vektorlar va grafiklar",
+      "nameRu": "Основы физики: единицы СИ, математическая база, векторы и графики",
       "code": "PHYS-01",
       "description": "Fizik kattaliklar, Xalqaro birliklar tizimi (SI), 10ⁿ darajalari, o‘lchash noaniqliklari, fizika uchun proporsiya va trigonometriya (sin, cos, tg, Pifagor), vektorlar hamda grafiklar.",
+      "descriptionRu": "Физические величины, Международная система единиц (СИ), степени 10ⁿ, погрешности измерений, пропорции и тригонометрия для физики (sin, cos, tg, теорема Пифагора), векторы и графики.",
       "order": 1
     },
     {
       "id": "skill_phys_02",
       "name": "Mexanika: kinematika, dinamika, saqlanish qonunlari, statika, gravitatsiya va suyuqliklar",
+      "nameRu": "Механика: кинематика, динамика, законы сохранения, статика, гравитация и жидкости",
       "code": "PHYS-02",
       "description": "To‘g‘ri va egri chiziqli harakat, erkin tushish, Nyuton qonunlari, ish va energiya, impuls, aylanma harakat, gravitatsiya hamda gidroaero-mexanika.",
+      "descriptionRu": "Прямолинейное и криволинейное движение, свободное падение, законы Ньютона, работа и энергия, импульс, вращательное движение, гравитация и гидроаэромеханика.",
       "order": 2
     },
     {
       "id": "skill_phys_03",
       "name": "Molekulyar fizika, gaz-suyuqlik-qattiq jismlar xossalari va Termodinamika",
+      "nameRu": "Молекулярная физика, свойства газов, жидкостей и твёрдых тел и Термодинамика",
       "code": "PHYS-03",
       "description": "Molekulyar-kinetik nazariya, modda miqdori, ideal gaz bosimi va gaz qonunlari, ichki energiya, issiqlik almashinuvi, fazaviy o‘tishlar hamda issiqlik dvigatellari.",
+      "descriptionRu": "Молекулярно-кинетическая теория, количество вещества, давление идеального газа и газовые законы, внутренняя энергия, теплообмен, фазовые переходы и тепловые двигатели.",
       "order": 3
     },
     {
       "id": "skill_phys_04",
       "name": "Elektr va magnitizm: elektrostatika, zanjirlar, turli muhitlarda tok, induksiya va o‘zgaruvchan tok",
+      "nameRu": "Электричество и магнетизм: электростатика, цепи, ток в различных средах, индукция и переменный ток",
       "code": "PHYS-04",
       "description": "Kulon qonuni, elektr maydon va kondensatorlar, Om va Kirxgof qonunlari, 5 muhitda elektr toki va Faradey elektrolizi, magnit maydon chiziqlari, elektromagnit induksiya, o‘zgaruvchan tok va transformatorlar.",
+      "descriptionRu": "Закон Кулона, электрическое поле и конденсаторы, законы Ома и Кирхгофа, электрический ток в 5 средах и электролиз Фарадея, линии магнитного поля, электромагнитная индукция, переменный ток и трансформаторы.",
       "order": 4
     },
     {
       "id": "skill_phys_05",
       "name": "Tebranishlar va to‘lqinlar",
+      "nameRu": "Колебания и волны",
       "code": "PHYS-05",
       "description": "Mexanik garmonik tebranishlar, matematik va prujinali mayatniklar, energiya aylanishi, rezonans, mexanik va tovush to‘lqinlari, LC kontur hamda elektromagnit to‘lqinlar.",
+      "descriptionRu": "Механические гармонические колебания, математический и пружинный маятники, превращение энергии, резонанс, механические и звуковые волны, LC-контур и электромагнитные волны.",
       "order": 5
     },
     {
       "id": "skill_phys_06",
       "name": "Optika: qaytish va sinish, sferik ko‘zgular, linzalar va optik asboblar, to‘lqin optikasi",
+      "nameRu": "Оптика: отражение и преломление, сферические зеркала, линзы и оптические приборы, волновая оптика",
       "code": "PHYS-06",
       "description": "Yorug‘likning qaytish va Snell sinish qonunlari, to‘la ichki qaytish, yassi va sferik ko‘zgular, yupqa linzalar va optik asboblar (lupa, mikroskop, teleskop), interferensiya, difraksiya, dispersiya va qutblanish.",
+      "descriptionRu": "Законы отражения и преломления света (закон Снеллиуса), полное внутреннее отражение, плоские и сферические зеркала, тонкие линзы и оптические приборы (лупа, микроскоп, телескоп), интерференция, дифракция, дисперсия и поляризация.",
       "order": 6
     },
     {
       "id": "skill_phys_07",
       "name": "Maxsus nisbiylik nazariyasi asoslari",
+      "nameRu": "Основы специальной теории относительности",
       "code": "PHYS-07",
       "description": "Eynshteynning nisbiylik postulatlari, yorug‘lik tezligining invariantligi, vaqt sekinlashishi, uzunlikning Lorens qisqarishi, relyativistik tezliklarni qo‘shish hamda E = mc² energiya-impuls qonuni.",
+      "descriptionRu": "Постулаты относительности Эйнштейна, инвариантность скорости света, замедление времени, лоренцево сокращение длины, релятивистское сложение скоростей и закон взаимосвязи энергии и импульса E = mc².",
       "order": 7
     },
     {
       "id": "skill_phys_08",
       "name": "Kvant fizikasi, atom, yadro reaksiyalari va termoyadro energetikasi",
+      "nameRu": "Квантовая физика, атом, ядерные реакции и термоядерная энергетика",
       "code": "PHYS-08",
       "description": "Fotonlar, fotoeffekt, yorug‘lik bosimi va Kompton effekti, de Broyl to‘lqinlari, Rezerford–Bor atom modeli, bog‘lanish energiyasi, radioaktiv yemirilish, uran zanjir reaksiyasi, yadro reaktori, termoyadro sintezi va elementar zarralar.",
+      "descriptionRu": "Фотоны, фотоэффект, давление света и эффект Комптона, волны де Бройля, атомная модель Резерфорда–Бора, энергия связи, радиоактивный распад, цепная реакция деления урана, ядерный реактор, термоядерный синтез и элементарные частицы.",
       "order": 8
     }
   ],

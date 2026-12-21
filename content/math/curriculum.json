@@ -2,6 +2,7 @@
   "courseId": "course_math_01",
   "module": 1,
   "moduleTitle": "Sonlar va asosiy amallar",
+  "moduleTitleRu": "Числа и основные действия",
   "roadmapOrderStart": 80,
   "skills": [
     {
@@ -10,7 +11,9 @@
       "code": "MATH_NUM",
       "description": "Sanoq, xona qiymati, o‘nlik kasrlar va foizni tushunish.",
       "order": -4,
-      "icon": "calculator"
+      "icon": "calculator",
+      "nameRu": "Числа и разрядное значение",
+      "descriptionRu": "Понимание счёта, разрядного значения, десятичных дробей и процентов."
     },
     {
       "id": "skill_math_fractions",
@@ -18,7 +21,9 @@
       "code": "MATH_FRAC",
       "description": "Oddiy kasrlarni o‘qish, taqqoslash va qisqartirish.",
       "order": -3,
-      "icon": "calculator"
+      "icon": "calculator",
+      "nameRu": "Дроби",
+      "descriptionRu": "Чтение, сравнение и сокращение обыкновенных дробей."
     }
   ],
   "lessons": [
@@ -38,45 +43,109 @@
       "checks": [
         {
           "text": "1, 2, 3, __, 5 ketma-ketligida bo‘sh joyga qaysi son tushadi?",
-          "options": ["4", "6", "3"],
+          "options": [
+            "4",
+            "6",
+            "3"
+          ],
           "correctIndex": 0,
           "explanation": "Har bir son oldingisidan 1 taga katta, shuning uchun bo‘sh joyda 3 + 1 = 4 turadi. Tekshirish: 4 + 1 = 5.",
           "checkpoint": "application",
-          "verify": "n(answer) === 3 + 1"
+          "verify": "n(answer) === 3 + 1",
+          "textRu": "Какое число должно стоять на месте пропуска в последовательности 1, 2, 3, __, 5?",
+          "optionsRu": [
+            "4",
+            "6",
+            "3"
+          ],
+          "explanationRu": "Каждое число на 1 больше предыдущего, поэтому на месте пропуска стоит 3 + 1 = 4. Проверка: 4 + 1 = 5."
         },
         {
           "text": "Qaysi son eng kichik: 12, 7 yoki 9?",
-          "options": ["12", "7", "9"],
+          "options": [
+            "12",
+            "7",
+            "9"
+          ],
           "correctIndex": 1,
           "explanation": "Sonlar qatorida kichik son chapda turadi: 7 < 9 < 12, demak eng kichigi 7.",
           "checkpoint": "application",
-          "verify": "n(answer) === Math.min(12, 7, 9)"
+          "verify": "n(answer) === Math.min(12, 7, 9)",
+          "textRu": "Какое число наименьшее: 12, 7 или 9?",
+          "optionsRu": [
+            "12",
+            "7",
+            "9"
+          ],
+          "explanationRu": "В числовом ряду меньшее число стоит левее: 7 < 9 < 12, значит наименьшее — 7."
         },
         {
           "text": "Sanoqda 8 dan keyingi son qaysi?",
-          "options": ["9", "7", "10"],
+          "options": [
+            "9",
+            "7",
+            "10"
+          ],
           "correctIndex": 0,
           "explanation": "Qatorda har bir son oldingisidan 1 katta, demak 8 + 1 = 9.",
           "checkpoint": "application",
-          "verify": "n(answer) === 8 + 1"
+          "verify": "n(answer) === 8 + 1",
+          "textRu": "Какое число идёт при счёте сразу после 8?",
+          "optionsRu": [
+            "9",
+            "7",
+            "10"
+          ],
+          "explanationRu": "В ряду каждое число на 1 больше предыдущего, значит 8 + 1 = 9."
         },
         {
           "text": "Natural sonlar qatoridagi eng kichik son qaysi?",
-          "options": ["0", "1", "2"],
+          "options": [
+            "0",
+            "1",
+            "2"
+          ],
           "correctIndex": 1,
           "explanation": "Sanoq 1 dan boshlanadi: 1, 2, 3, … Nol «hech narsa yo‘q» holatini bildiradi, shuning uchun natural son emas.",
           "checkpoint": "retrieval",
-          "verify": "n(answer) === 1"
+          "verify": "n(answer) === 1",
+          "textRu": "Какое число является наименьшим в ряду натуральных чисел?",
+          "optionsRu": [
+            "0",
+            "1",
+            "2"
+          ],
+          "explanationRu": "Счёт начинается с 1: 1, 2, 3, … Ноль обозначает отсутствие предметов, поэтому он не является натуральным числом."
         },
         {
           "text": "Stol ustida 5 ta olma bor. Har biriga bittadan son aytildi. Jami nechta olma sanaldi?",
-          "options": ["4", "5", "6"],
+          "options": [
+            "4",
+            "5",
+            "6"
+          ],
           "correctIndex": 1,
           "explanation": "Sanoqda har bir narsaga bitta son mos keladi: 1, 2, 3, 4, 5. Demak 5 ta olma 5 deb sanaladi.",
           "checkpoint": "retrieval",
-          "verify": "n(answer) === 5"
+          "verify": "n(answer) === 5",
+          "textRu": "На столе лежит 5 яблок. Каждому назвали по одному числу. Сколько всего яблок посчитали?",
+          "optionsRu": [
+            "4",
+            "5",
+            "6"
+          ],
+          "explanationRu": "При счёте каждому предмету соответствует одно число: 1, 2, 3, 4, 5. Значит, 5 яблок считаются как 5."
         }
-      ]
+      ],
+      "translationSource": "ai",
+      "titleRu": "Счёт и натуральные числа",
+      "summaryRu": "Счёт предметов, натуральный ряд чисел и понимание места каждого числа.",
+      "hookRu": "Вы считаете яблоки на рынке: первое яблоко, второе яблоко, третье яблоко. Каждому предмету мы называем по одному числу, и эти числа никогда не заканчиваются. С какого числа начинается ряд и почему ноль в него не входит? На эти вопросы отвечает урок о счёте и натуральных числах.",
+      "ruleRu": "Натуральные числа — это числа, используемые для счёта предметов: 1, 2, 3, 4, … Ряд начинается с 1 и продолжается бесконечно. Левый сосед каждого числа на 1 меньше него, а правый сосед — на 1 больше. Ноль не является натуральным числом: он обозначает состояние «ничего нет».",
+      "exampleRu": "На рисунке 3 ряда, в каждом ряду по 4 точки. Первый способ: 4 + 4 + 4 = 12. Второй способ: 3 × 4 = 12, так как в 3 равных группах по 4 точки. Проверка: если разделить 12 точек снова на 3 ряда, в каждом ряду получится 12 ÷ 3 = 4 точки. Счёт группами быстрее и надёжнее.",
+      "guidedRu": "Чтобы найти пропуск в последовательности, посмотрите на соседей: 1, 2, 3, __, 5. Если сделать один шаг вправо от числа 3 слева, получится 4, а затем идёт 5, значит на месте пропуска стоит 4. Ошибка: считать пропуск суммой соседних чисел (3 + 5 = 8); на самом деле в ряду каждый шаг увеличивается на единицу. Дополнительный совет: проверьте найденное число по правому соседу: 4 + 1 = 5.",
+      "recallRu": "Натуральные числа начинаются с 1: 1, 2, 3, … Каждое число на единицу больше предыдущего. Счёт группами (например, 3 × 4) уменьшает вероятность ошибки.",
+      "finishRu": "Вы освоили счёт; на следующем уроке мы увидим, как значение цифры меняется в зависимости от её места в числе."
     },
     {
       "id": "lesson_math_place_value_01",
@@ -94,42 +163,106 @@
       "checks": [
         {
           "text": "247 sonida 4 raqami qaysi xonada turadi?",
-          "options": ["birlar", "o‘nlar", "yuzlar"],
+          "options": [
+            "birlar",
+            "o‘nlar",
+            "yuzlar"
+          ],
           "correctIndex": 1,
           "explanation": "O‘ngdan chapga sanaymiz: 7 birlar, 4 o‘nlar, 2 yuzlar. Demak 4 o‘nlar xonasida, uning qiymati 40.",
-          "checkpoint": "application"
+          "checkpoint": "application",
+          "textRu": "В каком разряде стоит цифра 4 в числе 247?",
+          "optionsRu": [
+            "единицы",
+            "десятки",
+            "сотни"
+          ],
+          "explanationRu": "Считаем справа налево: 7 — единицы, 4 — десятки, 2 — сотни. Значит, 4 стоит в разряде десятков, и её значение равно 40."
         },
         {
           "text": "305 sonida yuzlar xonasidagi raqam nechta?",
-          "options": ["3", "0", "5"],
+          "options": [
+            "3",
+            "0",
+            "5"
+          ],
           "correctIndex": 0,
           "explanation": "305 ni xonalarga ajratamiz: 3 × 100 + 0 × 10 + 5. Yuzlar xonasida 3 turadi.",
-          "checkpoint": "application"
+          "checkpoint": "application",
+          "textRu": "Какая цифра стоит в разряде сотен в числе 305?",
+          "optionsRu": [
+            "3",
+            "0",
+            "5"
+          ],
+          "explanationRu": "Разложим 305 по разрядам: 3 × 100 + 0 × 10 + 5. В разряде сотен стоит 3."
         },
         {
           "text": "Qaysi son 600 + 40 + 8 yig‘indiga teng?",
-          "options": ["648", "684", "468"],
+          "options": [
+            "648",
+            "684",
+            "468"
+          ],
           "correctIndex": 0,
           "explanation": "6 yuzlik, 4 o‘nlik va 8 birlikni qo‘shamiz: 600 + 40 + 8 = 648.",
           "checkpoint": "application",
-          "verify": "n(answer) === 600 + 40 + 8"
+          "verify": "n(answer) === 600 + 40 + 8",
+          "textRu": "Какое число равно сумме 600 + 40 + 8?",
+          "optionsRu": [
+            "648",
+            "684",
+            "468"
+          ],
+          "explanationRu": "Складываем 6 сотен, 4 десятка и 8 единиц: 600 + 40 + 8 = 648."
         },
         {
           "text": "Har bir xona o‘ng qo‘shnisidan necha marta katta?",
-          "options": ["10 marta", "2 marta", "100 marta"],
+          "options": [
+            "10 marta",
+            "2 marta",
+            "100 marta"
+          ],
           "correctIndex": 0,
           "explanation": "O‘nlik sanoq tizimida 10 ta raqam bor, shuning uchun har bir xona o‘ng qo‘shnisidan 10 marta katta: 1 o‘nlik = 10 birlik.",
-          "checkpoint": "retrieval"
+          "checkpoint": "retrieval",
+          "textRu": "Во сколько раз каждый разряд больше своего правого соседа?",
+          "optionsRu": [
+            "В 10 раз",
+            "В 2 раза",
+            "В 100 раз"
+          ],
+          "explanationRu": "В десятичной системе счисления 10 цифр, поэтому каждый разряд в 10 раз больше правого соседа: 1 десяток = 10 единиц."
         },
         {
           "text": "1 minglik nechta yuzlikka teng?",
-          "options": ["10", "100", "1000"],
+          "options": [
+            "10",
+            "100",
+            "1000"
+          ],
           "correctIndex": 0,
           "explanation": "1 minglik = 1000, 1 yuzlik = 100. Har bir xona 10 marta katta bo‘lgani uchun 1000 ÷ 100 = 10 yuzlik.",
           "checkpoint": "retrieval",
-          "verify": "n(answer) === 1000 / 100"
+          "verify": "n(answer) === 1000 / 100",
+          "textRu": "Скольким сотням равна 1 тысяча?",
+          "optionsRu": [
+            "10",
+            "100",
+            "1000"
+          ],
+          "explanationRu": "1 тысяча = 1000, 1 сотня = 100. Поскольку каждый разряд в 10 раз больше предыдущего, 1000 ÷ 100 = 10 сотен."
         }
-      ]
+      ],
+      "translationSource": "ai",
+      "titleRu": "Разрядное значение и десятичная система счисления",
+      "summaryRu": "Изучение того, как значение цифры изменяется в десять раз в зависимости от её разряда.",
+      "hookRu": "Если набрать на телефоне 247 и 742, оба числа состоят из одних и тех же цифр, но вы позвоните на совершенно другой номер. Почему место цифры так важно? На этом уроке мы изучим разрядное значение и десятичную систему счисления.",
+      "ruleRu": "Каждый разряд в 10 раз больше своего правого соседа: 1 десяток = 10 единиц, 1 сотня = 10 десятков, 1 тысяча = 10 сотен. Цифра может быть от 0 до 9, а её значение зависит от того, в каком разряде она стоит. Значение числа равно сумме произведений каждой цифры на значение её разряда.",
+      "exampleRu": "Число 247 = 2 × 100 + 4 × 10 + 7 × 1 = 200 + 40 + 7. Здесь 2 обозначает сотни, 4 — десятки, 7 — единицы. В числе 305 в разряде десятков стоит 0, то есть десятков нет: 3 × 100 + 0 × 10 + 5. Проверка: 200 + 40 + 7 = 247.",
+      "guidedRu": "Чтобы определить разряд цифры, считайте справа налево: единицы, десятки, сотни. В числе 247 последняя цифра 7 — единицы, средняя 4 — десятки, первая 2 — сотни. Ошибка: считать цифру 2 в числе 247 просто «двойкой»; так как она стоит в разряде сотен, её значение равно 200. Дополнительный совет: читая большое число, называйте каждую цифру вместе с её разрядом.",
+      "recallRu": "Каждый разряд в 10 раз больше своего правого соседа. Значение числа — это сумма разрядных слагаемых: 247 = 200 + 40 + 7.",
+      "finishRu": "Вы научились читать и записывать разрядные значения; на следующем уроке эти знания понадобятся для сложения и вычитания."
     },
     {
       "id": "lesson_math_add_sub_01",
@@ -147,44 +280,108 @@
       "checks": [
         {
           "text": "38 + 24 = ?",
-          "options": ["52", "62", "64"],
+          "options": [
+            "52",
+            "62",
+            "64"
+          ],
           "correctIndex": 1,
           "explanation": "Xonalab qo‘shamiz: 30 + 20 = 50, 8 + 4 = 12, jami 50 + 12 = 62. Tekshirish: 62 − 24 = 38.",
           "checkpoint": "application",
-          "verify": "n(answer) === 38 + 24"
+          "verify": "n(answer) === 38 + 24",
+          "textRu": "Вычислите: 38 + 24 = ?",
+          "optionsRu": [
+            "52",
+            "62",
+            "64"
+          ],
+          "explanationRu": "Складываем по разрядам: 30 + 20 = 50, 8 + 4 = 12, всего 50 + 12 = 62. Проверка: 62 − 24 = 38."
         },
         {
           "text": "91 − 47 = ?",
-          "options": ["44", "54", "46"],
+          "options": [
+            "44",
+            "54",
+            "46"
+          ],
           "correctIndex": 0,
           "explanation": "Birlikdan qarz olamiz: 11 − 7 = 4. O‘nlar: 8 − 4 = 4. Natija 44. Tekshirish: 44 + 47 = 91.",
           "checkpoint": "application",
-          "verify": "n(answer) === 91 - 47"
+          "verify": "n(answer) === 91 - 47",
+          "textRu": "Вычислите: 91 − 47 = ?",
+          "optionsRu": [
+            "44",
+            "54",
+            "46"
+          ],
+          "explanationRu": "Занимаем десяток для единиц: 11 − 7 = 4. Десятки: 8 − 4 = 4. Результат 44. Проверка: 44 + 47 = 91."
         },
         {
           "text": "Bir qutida 26 ta, ikkinchisida 19 ta daftar bor. Jami nechta daftar?",
-          "options": ["35", "45", "47"],
+          "options": [
+            "35",
+            "45",
+            "47"
+          ],
           "correctIndex": 1,
           "explanation": "Jami: 26 + 19. Xonalab: 20 + 10 = 30, 6 + 9 = 15, jami 30 + 15 = 45.",
           "checkpoint": "application",
-          "verify": "n(answer) === 26 + 19"
+          "verify": "n(answer) === 26 + 19",
+          "textRu": "В одной коробке 26 тетрадей, а в другой — 19. Сколько всего тетрадей?",
+          "optionsRu": [
+            "35",
+            "45",
+            "47"
+          ],
+          "explanationRu": "Всего: 26 + 19. По разрядам: 20 + 10 = 30, 6 + 9 = 15, всего 30 + 15 = 45."
         },
         {
           "text": "Qo‘shish va ayirish o‘zaro qanday amallar?",
-          "options": ["Teskarisi (invers)", "Bir xil", "Bog‘liq emas"],
+          "options": [
+            "Teskarisi (invers)",
+            "Bir xil",
+            "Bog‘liq emas"
+          ],
           "correctIndex": 0,
           "explanation": "Qo‘shish natijasidan qo‘shiluvchini ayirsak, dastlabki son qaytadi: 5 + 3 = 8, 8 − 3 = 5. Shuning uchun ular teskari amallar.",
-          "checkpoint": "retrieval"
+          "checkpoint": "retrieval",
+          "textRu": "Какими действиями являются сложение и вычитание по отношению друг к другу?",
+          "optionsRu": [
+            "Обратными (взаимно обратными)",
+            "Одинаковыми",
+            "Несвязанными"
+          ],
+          "explanationRu": "Если из результата сложения вычесть слагаемое, вернётся исходное число: 5 + 3 = 8, 8 − 3 = 5. Поэтому это обратные действия."
         },
         {
           "text": "x + 17 = 40 bo‘lsa, x nechaga teng?",
-          "options": ["23", "27", "57"],
+          "options": [
+            "23",
+            "27",
+            "57"
+          ],
           "correctIndex": 0,
           "explanation": "Noma’lum qo‘shiluvchi = yig‘indi − ma’lum qo‘shiluvchi: 40 − 17 = 23. Tekshirish: 23 + 17 = 40.",
           "checkpoint": "retrieval",
-          "verify": "n(answer) === 40 - 17"
+          "verify": "n(answer) === 40 - 17",
+          "textRu": "Если x + 17 = 40, чему равно x?",
+          "optionsRu": [
+            "23",
+            "27",
+            "57"
+          ],
+          "explanationRu": "Неизвестное слагаемое = сумма − известное слагаемое: 40 − 17 = 23. Проверка: 23 + 17 = 40."
         }
-      ]
+      ],
+      "translationSource": "ai",
+      "titleRu": "Сложение и вычитание",
+      "summaryRu": "Объединение частей, вычитание и проверка результата обратным действием.",
+      "hookRu": "Если вы купите в магазине две вещи за 38 000 сумов и 24 000 сумов, сколько всего вы заплатите? А если потом из 91 000 сумов потратите 47 000 сумов, сколько останется? На такие вопросы отвечают сложение и вычитание, причём они проверяют друг друга.",
+      "ruleRu": "При сложении a + b = c: a и b — слагаемые, c — сумма. Обратное действие: c − b = a и c − a = b. Поэтому, чтобы найти неизвестное слагаемое, нужно вычесть из суммы известное слагаемое. При вычитании: уменьшаемое − вычитаемое = разность.",
+      "exampleRu": "Простейший случай: 3 + 2 = 5, проверка: 5 − 2 = 3. Теперь по разрядам: 27 + 15. Сначала десятки: 20 + 10 = 30, затем единицы: 7 + 5 = 12, всего 30 + 12 = 42. Проверка: 42 − 15 = 27.",
+      "guidedRu": "Вычислим 91 − 47. Из 1 нельзя вычесть 7, поэтому занимаем один десяток у 9 десятков: 11 − 7 = 4. Десятки: 8 − 4 = 4. Результат 44. Ошибка: забыть занять десяток и написать 1 − 7 = −6; занятый десяток даёт 10 единиц, поэтому 11 − 7. Проверка: 44 + 47 = 91.",
+      "recallRu": "Сложение и вычитание — обратные действия. Если из суммы вычесть одно слагаемое, получится второе слагаемое. Всегда проверяйте вычитание сложением.",
+      "finishRu": "Вы научились складывать и вычитать по разрядам; на следующем уроке перейдём к умножению и делению."
     },
     {
       "id": "lesson_math_mul_div_01",
@@ -202,45 +399,109 @@
       "checks": [
         {
           "text": "7 × 8 = ?",
-          "options": ["48", "56", "64"],
+          "options": [
+            "48",
+            "56",
+            "64"
+          ],
           "correctIndex": 1,
           "explanation": "7 × 8 = 56, chunki 8 marta 7 ni qo‘shsak 56 bo‘ladi. Tekshirish: 56 ÷ 8 = 7.",
           "checkpoint": "application",
-          "verify": "n(answer) === 7 * 8"
+          "verify": "n(answer) === 7 * 8",
+          "textRu": "Вычислите: 7 × 8 = ?",
+          "optionsRu": [
+            "48",
+            "56",
+            "64"
+          ],
+          "explanationRu": "7 × 8 = 56, так как если сложить 7 восемь раз, получится 56. Проверка: 56 ÷ 8 = 7."
         },
         {
           "text": "72 ÷ 9 = ?",
-          "options": ["8", "7", "9"],
+          "options": [
+            "8",
+            "7",
+            "9"
+          ],
           "correctIndex": 0,
           "explanation": "«Qaysi son × 9 = 72?» deb so‘raymiz: 8 × 9 = 72, demak 72 ÷ 9 = 8.",
           "checkpoint": "application",
-          "verify": "n(answer) === 72 / 9"
+          "verify": "n(answer) === 72 / 9",
+          "textRu": "Вычислите: 72 ÷ 9 = ?",
+          "optionsRu": [
+            "8",
+            "7",
+            "9"
+          ],
+          "explanationRu": "Спрашиваем: «Какое число × 9 = 72?» Получаем 8 × 9 = 72, значит 72 ÷ 9 = 8."
         },
         {
           "text": "4 ta qutida 6 tadan olma bor. Jami nechta olma?",
-          "options": ["10", "24", "20"],
+          "options": [
+            "10",
+            "24",
+            "20"
+          ],
           "correctIndex": 1,
           "explanation": "4 ta qutida 6 tadan olma: 4 × 6 = 24. Tekshirish: 6 + 6 + 6 + 6 = 24.",
           "checkpoint": "application",
-          "verify": "n(answer) === 4 * 6"
+          "verify": "n(answer) === 4 * 6",
+          "textRu": "В 4 коробках по 6 яблок. Сколько всего яблок?",
+          "optionsRu": [
+            "10",
+            "24",
+            "20"
+          ],
+          "explanationRu": "В 4 коробках по 6 яблок: 4 × 6 = 24. Проверка: 6 + 6 + 6 + 6 = 24."
         },
         {
           "text": "24 ÷ 6 = 4 bo‘lsa, qaysi ko‘paytirish to‘g‘ri?",
-          "options": ["6 × 4", "24 × 4", "6 + 4"],
+          "options": [
+            "6 × 4",
+            "24 × 4",
+            "6 + 4"
+          ],
           "correctIndex": 0,
           "explanation": "Bo‘lish ko‘paytirishning teskarisi: bo‘luvchi × bo‘linma = bo‘linuvchi. 6 × 4 = 24, demak 24 ÷ 6 = 4 to‘g‘ri.",
           "checkpoint": "retrieval",
-          "verify": "n(answer.split(' × ')[0]) * n(answer.split(' × ')[1]) === 24"
+          "verify": "n(answer.split(' × ')[0]) * n(answer.split(' × ')[1]) === 24",
+          "textRu": "Если 24 ÷ 6 = 4, какое умножение верно?",
+          "optionsRu": [
+            "6 × 4",
+            "24 × 4",
+            "6 + 4"
+          ],
+          "explanationRu": "Деление обратно умножению: делитель × частное = делимое. 6 × 4 = 24, значит 24 ÷ 6 = 4 верно."
         },
         {
           "text": "Nolni 7 ga bo‘lsak nima bo‘ladi?",
-          "options": ["0", "1", "7"],
+          "options": [
+            "0",
+            "1",
+            "7"
+          ],
           "correctIndex": 0,
           "explanation": "0 ÷ 7 = 0, chunki 7 × 0 = 0. Nolni bo‘lishda hech qanday guruhga ajratib bo‘lmaydi, natija 0.",
           "checkpoint": "retrieval",
-          "verify": "n(answer) === 0 / 7"
+          "verify": "n(answer) === 0 / 7",
+          "textRu": "Что получится, если разделить ноль на 7?",
+          "optionsRu": [
+            "0",
+            "1",
+            "7"
+          ],
+          "explanationRu": "0 ÷ 7 = 0, так как 7 × 0 = 0. При делении нуля нечего распределять по группам, результат равен 0."
         }
-      ]
+      ],
+      "translationSource": "ai",
+      "titleRu": "Умножение и деление",
+      "summaryRu": "Равные группы, повторное сложение и деление как обратное действие.",
+      "hookRu": "В каждой из 4 коробок лежит по 6 яблок. Если сложить всё подряд, получится 6 + 6 + 6 + 6, но это можно записать короче: 4 × 6 = 24. Умножение — это краткий способ повторного сложения равных групп. Деление, наоборот, разбивает общее количество на равные группы.",
+      "ruleRu": "При умножении a × b = c: a и b — множители, c — произведение. Деление — обратное действие: c ÷ b = a и c ÷ a = b. Если разделить ноль на любое натуральное число, получится 0, так как 0 × n = 0. Однако делить число на ноль нельзя: ни одно число при умножении на 0 не даст положительный результат.",
+      "exampleRu": "Простейший случай: 3 × 2 = 6, так как две тройки дают 3 + 3 = 6. Теперь больше: 6 × 4 = 24, так как четыре шестёрки дают 6 + 6 + 6 + 6 = 24. Обратное действие: 24 ÷ 4 = 6 и 24 ÷ 6 = 4. Проверка: 6 × 4 = 24, значит деление выполнено верно.",
+      "guidedRu": "Вычислим 72 ÷ 9. Спросим себя: «Какое число нужно умножить на 9, чтобы получить 72?» Получаем 8 × 9 = 72, значит 72 ÷ 9 = 8. Ошибка: не проверять результат деления; если произведение не равно делимому, ответ неверен. Проверка: 8 × 9 = 72, верно.",
+      "recallRu": "Умножение — это повторное сложение. Деление обратно умножению. Всегда проверяйте результат деления умножением.",
+      "finishRu": "Вы освоили умножение и деление; на следующем уроке перейдём к дробям."
     },
     {
       "id": "lesson_math_fractions_01",
@@ -258,43 +519,107 @@
       "checks": [
         {
           "text": "1/2 qaysi kasrga teng?",
-          "options": ["2/4", "2/3", "1/3"],
+          "options": [
+            "2/4",
+            "2/3",
+            "1/3"
+          ],
           "correctIndex": 0,
           "explanation": "Surat va maxrajni 2 ga ko‘paytiramiz: 1 × 2 = 2, 2 × 2 = 4, demak 1/2 = 2/4. Qiymat o‘zgarmaydi.",
           "checkpoint": "application",
-          "verify": "n(answer.split('/')[0]) / n(answer.split('/')[1]) === 1 / 2"
+          "verify": "n(answer.split('/')[0]) / n(answer.split('/')[1]) === 1 / 2",
+          "textRu": "Какой дроби равна дробь 1/2?",
+          "optionsRu": [
+            "2/4",
+            "2/3",
+            "1/3"
+          ],
+          "explanationRu": "Умножаем числитель и знаменатель на 2: 1 × 2 = 2, 2 × 2 = 4, значит 1/2 = 2/4. Значение не меняется."
         },
         {
           "text": "3/5 va 6/10 kasrlari haqida qaysi fikr to‘g‘ri?",
-          "options": ["3/5 katta", "Ular teng", "6/10 katta"],
+          "options": [
+            "3/5 katta",
+            "Ular teng",
+            "6/10 katta"
+          ],
           "correctIndex": 1,
           "explanation": "Ko‘ndalang ko‘paytiramiz: 3 × 10 = 30 va 5 × 6 = 30. Natijalar teng, demak 3/5 = 6/10.",
           "checkpoint": "application",
-          "verify": "3 / 5 === 6 / 10"
+          "verify": "3 / 5 === 6 / 10",
+          "textRu": "Какое утверждение о дробях 3/5 и 6/10 верно?",
+          "optionsRu": [
+            "3/5 больше",
+            "Они равны",
+            "6/10 больше"
+          ],
+          "explanationRu": "Выполняем перекрёстное умножение: 3 × 10 = 30 и 5 × 6 = 30. Результаты равны, значит 3/5 = 6/10."
         },
         {
           "text": "Bir butun 4 ta teng qismga bo‘lindi, 3 qismi bo‘yaldi. Bo‘yalgan qism qanday kasr bilan yoziladi?",
-          "options": ["3/4", "4/3", "1/4"],
+          "options": [
+            "3/4",
+            "4/3",
+            "1/4"
+          ],
           "correctIndex": 0,
           "explanation": "Jami 4 ta teng qism (maxraj), bo‘yalgan 3 ta qism (surat). Demak kasr 3/4.",
-          "checkpoint": "application"
+          "checkpoint": "application",
+          "textRu": "Целое разделили на 4 равные части, и 3 части закрасили. Какой дробью записывается закрашенная часть?",
+          "optionsRu": [
+            "3/4",
+            "4/3",
+            "1/4"
+          ],
+          "explanationRu": "Всего 4 равные части (знаменатель), закрашено 3 части (числитель). Значит, дробь равна 3/4."
         },
         {
           "text": "Kasrning maxraji nimani bildiradi?",
-          "options": ["Butun nechta teng qismga bo‘linganini", "Nechta qism olinganini", "Kasrning qiymatini"],
+          "options": [
+            "Butun nechta teng qismga bo‘linganini",
+            "Nechta qism olinganini",
+            "Kasrning qiymatini"
+          ],
           "correctIndex": 0,
           "explanation": "Maxraj pastdagi son: butun nechta teng qismga bo‘linganini ko‘rsatadi, masalan 3/4 da 4 qism. Surat esa olingan qismlar soni: 3.",
-          "checkpoint": "retrieval"
+          "checkpoint": "retrieval",
+          "textRu": "Что показывает знаменатель дроби?",
+          "optionsRu": [
+            "На сколько равных частей разделено целое",
+            "Сколько частей взято",
+            "Значение дроби"
+          ],
+          "explanationRu": "Знаменатель — это нижнее число: оно показывает, на сколько равных частей разделено целое, например 4 части в 3/4. А числитель — число взятых частей: 3."
         },
         {
           "text": "2/6 kasrini qisqartirganda nima hosil bo‘ladi?",
-          "options": ["1/3", "1/2", "2/3"],
+          "options": [
+            "1/3",
+            "1/2",
+            "2/3"
+          ],
           "correctIndex": 0,
           "explanation": "Surat va maxrajni 2 ga bo‘lamiz: 2 ÷ 2 = 1, 6 ÷ 2 = 3. Natija 1/3. Tekshirish: 1 × 6 = 2 × 3 = 6.",
           "checkpoint": "retrieval",
-          "verify": "n(answer.split('/')[0]) / n(answer.split('/')[1]) === 2 / 6"
+          "verify": "n(answer.split('/')[0]) / n(answer.split('/')[1]) === 2 / 6",
+          "textRu": "Что получится при сокращении дроби 2/6?",
+          "optionsRu": [
+            "1/3",
+            "1/2",
+            "2/3"
+          ],
+          "explanationRu": "Делим числитель и знаменатель на 2: 2 ÷ 2 = 1, 6 ÷ 2 = 3. Результат 1/3. Проверка: 1 × 6 = 2 × 3 = 6."
         }
-      ]
+      ],
+      "translationSource": "ai",
+      "titleRu": "Обыкновенные дроби",
+      "summaryRu": "Равные части целого, числитель и знаменатель, равные дроби.",
+      "hookRu": "Пиццу разделили на 8 равных кусков и съели 3 куска. Как записать одним числом, какую часть взяли? Для этого используют дробь: 3/8. На этом уроке мы научимся читать и сравнивать обыкновенные дроби.",
+      "ruleRu": "В дроби a/b (b ≠ 0): a — числитель (число взятых частей), b — знаменатель (на сколько равных частей разделено целое). Если числитель и знаменатель дроби умножить или разделить на одно и то же натуральное число, значение дроби не изменится: 1/2 = 2/4 = 4/8.",
+      "exampleRu": "Простейший случай: расширим 1/2 в 2 раза. Умножим числитель и знаменатель на 2: 1 × 2 = 2, 2 × 2 = 4, значит 1/2 = 2/4. В обратную сторону сократим 2/6 на 2: 2 ÷ 2 = 1, 6 ÷ 2 = 3, результат 1/3. Проверка: обе дроби обозначают одно и то же количество.",
+      "guidedRu": "Сравним 3/5 и 6/10. Перекрёстное умножение: 3 × 10 = 30 и 5 × 6 = 30, значит дроби равны. Ошибка: считать дроби равными только потому, что у них одинаковые числители при разных знаменателях; 1/3 и 1/6 не равны, потому что чем больше знаменатель, тем меньше каждая часть. Дополнительный совет: проверьте, сократив 6/10: 6 ÷ 2 = 3, 10 ÷ 2 = 5, то есть 3/5.",
+      "recallRu": "Знаменатель показывает, на сколько равных частей разделено целое, а числитель — сколько частей взято. Умножение или деление числителя и знаменателя на одно и то же число не меняет значения дроби.",
+      "finishRu": "Вы поняли смысл дроби и равных дробей; следующий урок посвящён десятичным дробям и процентам."
     },
     {
       "id": "lesson_math_decimals_01",
@@ -312,44 +637,108 @@
       "checks": [
         {
           "text": "0,7 soni qaysi kasrga teng?",
-          "options": ["7/10", "7/100", "1/7"],
+          "options": [
+            "7/10",
+            "7/100",
+            "1/7"
+          ],
           "correctIndex": 0,
           "explanation": "Verguldan keyingi bitta xona o‘ndan birlar: 0,7 = 7/10. Tekshirish: 7 ÷ 10 = 0,7.",
           "checkpoint": "application",
-          "verify": "0.7 === 7 / 10"
+          "verify": "0.7 === 7 / 10",
+          "textRu": "Какой обыкновенной дроби равно число 0,7?",
+          "optionsRu": [
+            "7/10",
+            "7/100",
+            "1/7"
+          ],
+          "explanationRu": "Один разряд после запятой — это десятые: 0,7 = 7/10. Проверка: 7 ÷ 10 = 0,7."
         },
         {
           "text": "2,35 sonida 3 raqami qaysi qiymatni bildiradi?",
-          "options": ["3 o‘nlik", "3 yuzlik", "3 birlik"],
+          "options": [
+            "3 o‘nlik",
+            "3 yuzlik",
+            "3 birlik"
+          ],
           "correctIndex": 0,
           "explanation": "2,35 = 2 + 3/10 + 5/100. Verguldan keyingi birinchi xona o‘ndan birlar, shuning uchun 3 = 3/10.",
-          "checkpoint": "application"
+          "checkpoint": "application",
+          "textRu": "Какое значение обозначает цифра 3 в числе 2,35?",
+          "optionsRu": [
+            "3 десятых",
+            "3 сотых",
+            "3 единицы"
+          ],
+          "explanationRu": "2,35 = 2 + 3/10 + 5/100. Первый разряд после запятой — десятые, поэтому 3 означает 3/10."
         },
         {
           "text": "50% ni o‘nlik kasrda ifodalang.",
-          "options": ["0,5", "0,05", "5"],
+          "options": [
+            "0,5",
+            "0,05",
+            "5"
+          ],
           "correctIndex": 0,
           "explanation": "50% = 50/100 = 0,5. Yuzga bo‘lish vergulni ikki xona chapga suradi: 50 → 0,50 = 0,5.",
           "checkpoint": "application",
-          "verify": "n(answer) === 50 / 100"
+          "verify": "n(answer) === 50 / 100",
+          "textRu": "Выразите 50% в виде десятичной дроби.",
+          "optionsRu": [
+            "0,5",
+            "0,05",
+            "5"
+          ],
+          "explanationRu": "50% = 50/100 = 0,5. Деление на сто переносит запятую на два разряда влево: 50 → 0,50 = 0,5."
         },
         {
           "text": "1% nimaga teng?",
-          "options": ["1/100", "1/10", "1"],
+          "options": [
+            "1/100",
+            "1/10",
+            "1"
+          ],
           "correctIndex": 0,
           "explanation": "Foiz yuzdan birlar: 1% = 1/100 = 0,01. Tekshirish: 0,01 × 100 = 1.",
           "checkpoint": "retrieval",
-          "verify": "1 / 100 === 0.01"
+          "verify": "1 / 100 === 0.01",
+          "textRu": "Чему равен 1%?",
+          "optionsRu": [
+            "1/100",
+            "1/10",
+            "1"
+          ],
+          "explanationRu": "Процент — это сотая доля: 1% = 1/100 = 0,01. Проверка: 0,01 × 100 = 1."
         },
         {
           "text": "80 sonining 25% i nechaga teng?",
-          "options": ["20", "25", "40"],
+          "options": [
+            "20",
+            "25",
+            "40"
+          ],
           "correctIndex": 0,
           "explanation": "25% = 25/100 = 0,25. 0,25 × 80 = 20. Tekshirish: 80 ning 1% i 0,8, 25 × 0,8 = 20.",
           "checkpoint": "retrieval",
-          "verify": "n(answer) === 0.25 * 80"
+          "verify": "n(answer) === 0.25 * 80",
+          "textRu": "Чему равны 25% от числа 80?",
+          "optionsRu": [
+            "20",
+            "25",
+            "40"
+          ],
+          "explanationRu": "25% = 25/100 = 0,25. 0,25 × 80 = 20. Проверка: 1% от 80 равен 0,8, а 25 × 0,8 = 20."
         }
-      ]
+      ],
+      "translationSource": "ai",
+      "titleRu": "Десятичные дроби и проценты",
+      "summaryRu": "Разряды после запятой, связь между дробью и процентом.",
+      "hookRu": "Если вы покупаете в магазине 1,5 кг яблок и 2,35 м ткани, что означает запятая в этих числах? Результаты измерений часто записывают в виде десятичных дробей. А процент означает «сотые доли»: 50% — это 50/100 целого. На этом уроке мы рассмотрим их связь.",
+      "ruleRu": "Разряды после запятой: 0,1 = 1/10 (десятые), 0,01 = 1/100 (сотые), 0,001 = 1/1000 (тысячные). Процент — это тоже сотые доли: p% = p/100. Чтобы найти p процентов от числа, умножьте число на p/100.",
+      "exampleRu": "Простейший пример: 25% = 25/100 = 0,25. Теперь найдём 25% от 80: 0,25 × 80 = 20. Проверка: 1% от 80 равен 0,8, значит 25% равны 25 × 0,8 = 20. А 50% — это половина: 80 × 0,5 = 40. Точно так же 3,45 раскладывается по разрядам как 3 + 4/10 + 5/100.",
+      "guidedRu": "Переведём 50% в десятичную дробь: 50 ÷ 100 = 0,5. Ошибка: записывать 50% как 0,05; на самом деле деление на сто переносит запятую на два разряда влево, поэтому 50 → 0,50 = 0,5. Дополнительный совет: проверяйте результат по смыслу — 50% это половина, значит должно получиться 0,5.",
+      "recallRu": "Разряды после запятой — это десятые, сотые и тысячные. Процент — это часть, делённая на сто: p% = p/100, например 25% = 0,25.",
+      "finishRu": "Вы связали десятичные дроби и проценты; в следующем модуле перейдём к задачам на проценты и отношения."
     }
   ]
 }

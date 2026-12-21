@@ -1,5 +1,6 @@
 {
   "courseId": "course_math_01",
+  "moduleTitleRu": "Квадратные уравнения, функции и неравенства",
   "roadmapOrderStart": 104,
   "skills": [],
   "lessons": [
@@ -7,52 +8,116 @@
       "id": "lesson_math_quadratic_eq_01",
       "node": "node_math_quadratic_eq",
       "skill": "skill_math_equations",
+      "translationSource": "ai",
       "title": "Kvadrat tenglama asoslari",
+      "titleRu": "Основы квадратных уравнений",
       "summary": "Ko‘paytuvchilarga ajratish va x² = a ko‘rinishidagi tenglamalar.",
+      "summaryRu": "Разложение на множители и уравнения вида x² = a.",
       "minutes": 9,
       "hook": "Kvadrat shaklidagi bog‘ning yuzi 36 m². Uning tomoni necha metr? Yuza S = a² bo‘lgani uchun a² = 36, ya’ni a = 6 (uzunlik manfiy bo‘lmaydi). Noma’lumning kvadrati qatnashgan tenglama kvadrat tenglama deyiladi; bugun ularni yechishni boshlaymiz.",
+      "hookRu": "Площадь квадратного сада равна 36 м². Чему равна длина его стороны в метрах? Поскольку площадь S = a², получаем a² = 36, то есть a = 6 (длина не может быть отрицательной). Уравнение, содержащее квадрат неизвестного, называется квадратным; сегодня мы начнём учиться их решать.",
       "rule": "Kvadrat tenglama ax² + bx + c = 0 (a ≠ 0) ko‘rinishida yoziladi; bunda a, b, c — koeffitsiyentlar, x — noma’lum. Asosiy qoida: A·B = 0 bo‘lsa, A = 0 yoki B = 0. Shuning uchun ifodani ko‘paytuvchilarga ajratish asosiy usul: x² + px + q = (x − x₁)(x − x₂), bunda x₁ va x₂ — ildizlar. x² = a (a > 0) da esa x = ±√a, ya’ni ikki ildiz bor.",
+      "ruleRu": "Квадратное уравнение записывается в виде ax² + bx + c = 0 (a ≠ 0), где a, b, c — коэффициенты, а x — неизвестное. Основное правило: если A·B = 0, то A = 0 или B = 0. Поэтому главный приём — разложение выражения на множители: x² + px + q = (x − x₁)(x − x₂), где x₁ и x₂ — корни. Для уравнения x² = a (a > 0) получаем x = ±√a, то есть два корня.",
       "example": "x² − 5x + 6 = 0. Ko‘paytmasi 6, yig‘indisi 5 bo‘lgan ikki son kerak: 2 va 3. Demak (x − 2)(x − 3) = 0, ya’ni x = 2 yoki x = 3. Tekshirish: 2² − 5 × 2 + 6 = 0 va 3² − 5 × 3 + 6 = 0.",
+      "exampleRu": "x² − 5x + 6 = 0. Нужны два числа, произведение которых равно 6, а сумма — 5: это 2 и 3. Значит, (x − 2)(x − 3) = 0, откуда x = 2 или x = 3. Проверка: 2² − 5 × 2 + 6 = 0 и 3² − 5 × 3 + 6 = 0.",
       "guided": "x² = 49 → x = 7 yoki x = −7, chunki ikkala sonning kvadrati ham 49. Xato: faqat musbat ildizni yozish; (−7)² ham 49 ga teng, shuning uchun javob to‘liq bo‘lmaydi. Maslahat: topilgan ildizlarni asl tenglamaga qo‘yib tekshiring.",
+      "guidedRu": "x² = 49 → x = 7 или x = −7, так как квадрат обоих чисел равен 49. Ошибка: записать только положительный корень; (−7)² тоже равно 49, поэтому ответ окажется неполным. Совет: подставляйте найденные корни в исходное уравнение для проверки.",
       "recall": "A·B = 0 → A = 0 yoki B = 0. x² = a (a > 0) → x = ±√a. Kvadrat tenglamaning ko‘pi bilan ikki haqiqiy ildizi bo‘ladi.",
+      "recallRu": "A·B = 0 → A = 0 или B = 0. x² = a (a > 0) → x = ±√a. Квадратное уравнение имеет не более двух действительных корней.",
       "finish": "Kvadrat tenglamaning ma’nosi va ko‘paytuvchilarga ajratishni o‘rgandingiz. Keyingi darsda diskriminant bilan ildizlar sonini bir qarashda aniqlaymiz.",
+      "finishRu": "Вы изучили суть квадратного уравнения и разложение на множители. На следующем уроке научимся мгновенно определять число корней с помощью дискриминанта.",
       "checks": [
         {
           "text": "x² = 64 tenglamaning musbat ildizi nechchi?",
-          "options": ["8", "4", "32"],
+          "textRu": "Чему равен положительный корень уравнения x² = 64?",
+          "options": [
+            "8",
+            "4",
+            "32"
+          ],
+          "optionsRu": [
+            "8",
+            "4",
+            "32"
+          ],
           "correctIndex": 0,
           "explanation": "8² = 64, demak musbat ildiz 8. Ikkinchi ildiz −8.",
+          "explanationRu": "8² = 64, значит положительный корень равен 8. Второй корень — −8.",
           "checkpoint": "application",
           "verify": "n(answer) === Math.sqrt(64)"
         },
         {
           "text": "x² − 5x + 6 = 0 tenglamaning katta ildizi nechchi?",
-          "options": ["3", "2", "6"],
+          "textRu": "Чему равен больший корень уравнения x² − 5x + 6 = 0?",
+          "options": [
+            "3",
+            "2",
+            "6"
+          ],
+          "optionsRu": [
+            "3",
+            "2",
+            "6"
+          ],
           "correctIndex": 0,
           "explanation": "(x − 2)(x − 3) = 0 → x = 2 yoki x = 3, kattasi 3.",
+          "explanationRu": "(x − 2)(x − 3) = 0 → x = 2 или x = 3, больший корень равен 3.",
           "checkpoint": "application",
           "verify": "n(answer) === (5 + Math.sqrt(25 - 24)) / 2"
         },
         {
           "text": "(x − 4)(x + 2) = 0 tenglamaning kichik ildizi nechchi?",
-          "options": ["−2", "4", "2"],
+          "textRu": "Чему равен меньший корень уравнения (x − 4)(x + 2) = 0?",
+          "options": [
+            "−2",
+            "4",
+            "2"
+          ],
+          "optionsRu": [
+            "−2",
+            "4",
+            "2"
+          ],
           "correctIndex": 0,
           "explanation": "x − 4 = 0 → x = 4; x + 2 = 0 → x = −2. Kichigi −2.",
+          "explanationRu": "x − 4 = 0 → x = 4; x + 2 = 0 → x = −2. Меньший корень равен −2.",
           "checkpoint": "application",
           "verify": "n(answer) === Math.min(4, -2)"
         },
         {
           "text": "A·B = 0 bo‘lsa, bu nimani bildiradi?",
-          "options": ["A = 0 yoki B = 0", "A = 0 va B = 0", "Faqat A = 0"],
+          "textRu": "Что означает равенство A·B = 0?",
+          "options": [
+            "A = 0 yoki B = 0",
+            "A = 0 va B = 0",
+            "Faqat A = 0"
+          ],
+          "optionsRu": [
+            "A = 0 или B = 0",
+            "A = 0 и B = 0",
+            "Только A = 0"
+          ],
           "correctIndex": 0,
           "explanation": "Ko‘paytma nol bo‘lishi uchun kamida bitta ko‘paytuvchi nol bo‘lishi kerak.",
+          "explanationRu": "Чтобы произведение равнялось нулю, хотя бы один из множителей должен быть равен нулю.",
           "checkpoint": "retrieval"
         },
         {
           "text": "Kvadrat tenglamaning haqiqiy ildizlari ko‘pi bilan nechta bo‘ladi?",
-          "options": ["2 ta", "3 ta", "1 ta"],
+          "textRu": "Какое наибольшее количество действительных корней может иметь квадратное уравнение?",
+          "options": [
+            "2 ta",
+            "3 ta",
+            "1 ta"
+          ],
+          "optionsRu": [
+            "2 корня",
+            "3 корня",
+            "1 корень"
+          ],
           "correctIndex": 0,
           "explanation": "Kvadrat tenglama ko‘pi bilan ikki haqiqiy ildizga ega bo‘ladi.",
+          "explanationRu": "Квадратное уравнение имеет не более двух действительных корней.",
           "checkpoint": "retrieval"
         }
       ]
@@ -61,52 +126,116 @@
       "id": "lesson_math_discriminant_01",
       "node": "node_math_discriminant",
       "skill": "skill_math_equations",
+      "translationSource": "ai",
       "title": "Diskriminant va ildizlar soni",
+      "titleRu": "Дискриминант и число корней",
       "summary": "D = b² − 4ac yordamida ildizlar bor-yo‘qligini aniqlash.",
+      "summaryRu": "Определение наличия и количества корней с помощью D = b² − 4ac.",
       "minutes": 9,
       "hook": "Har kvadrat tenglama ham ildizga ega emas: x² + 1 = 0 da x² = −1, kvadrat esa hech qachon manfiy bo‘lmaydi. Diskriminant ildizlar bor-yo‘qligini bir qarashda aytadi.",
+      "hookRu": "Не каждое квадратное уравнение имеет корни: в уравнении x² + 1 = 0 получаем x² = −1, а квадрат действительного числа никогда не бывает отрицательным. Дискриминант позволяет с одного взгляда узнать, есть ли корни.",
       "rule": "Diskriminant D = b² − 4ac, bunda a, b, c — ax² + bx + c = 0 tenglamaning koeffitsiyentlari. D > 0 → ikki xil haqiqiy ildiz. D = 0 → bitta ildiz (qo‘sh ildiz, ya’ni ikkala ildiz teng). D < 0 → haqiqiy ildiz yo‘q, chunki kvadrat ildiz ostida manfiy son qoladi.",
+      "ruleRu": "Дискриминант D = b² − 4ac, где a, b, c — коэффициенты уравнения ax² + bx + c = 0. При D > 0 — два различных действительных корня. При D = 0 — один корень (двойной корень, то есть оба корня совпадают). При D < 0 — действительных корней нет, так как под квадратным корнем оказывается отрицательное число.",
       "example": "x² − 6x + 9 = 0: a = 1, b = −6, c = 9, demak D = (−6)² − 4 × 1 × 9 = 36 − 36 = 0 → bitta ildiz x = 3, chunki (x − 3)² = 0. x² + x + 1 = 0: D = 1² − 4 × 1 × 1 = −3 < 0 → haqiqiy ildiz yo‘q. Tekshirish: 3² − 6 × 3 + 9 = 0.",
+      "exampleRu": "x² − 6x + 9 = 0: a = 1, b = −6, c = 9, значит D = (−6)² − 4 × 1 × 9 = 36 − 36 = 0 → один корень x = 3, поскольку (x − 3)² = 0. Для x² + x + 1 = 0: D = 1² − 4 × 1 × 1 = −3 < 0 → действительных корней нет. Проверка: 3² − 6 × 3 + 9 = 0.",
       "guided": "x² − 4x + 3 = 0: D = (−4)² − 4 × 1 × 3 = 16 − 12 = 4 > 0 → ikki ildiz. Xato: c ishorasini unutish; c manfiy bo‘lsa −4ac musbat bo‘ladi va D butunlay boshqacha chiqadi. Maslahat: avval a, b, c ni ishoralari bilan yozib oling, keyin formulaga qo‘ying.",
+      "guidedRu": "x² − 4x + 3 = 0: D = (−4)² − 4 × 1 × 3 = 16 − 12 = 4 > 0 → два корня. Ошибка: забыть знак коэффициента c; если c отрицательно, то −4ac становится положительным и значение D получается совсем другим. Совет: сначала выпишите a, b, c вместе со знаками, а затем подставляйте в формулу.",
       "recall": "D = b² − 4ac. D > 0 ikki ildiz, D = 0 bir ildiz, D < 0 ildiz yo‘q.",
+      "recallRu": "D = b² − 4ac. При D > 0 — два корня, при D = 0 — один корень, при D < 0 — корней нет.",
       "finish": "Diskriminantni hisoblashni o‘rgandingiz. Keyingi darsda ildiz formulasini qo‘llab, ildizlarning qiymatini topamiz.",
+      "finishRu": "Вы научились вычислять дискриминант. На следующем уроке применим формулу корней и найдём их точные значения.",
       "checks": [
         {
           "text": "x² − 4x + 3 = 0 tenglamada D = b² − 4ac nechaga teng?",
-          "options": ["4", "16", "−4"],
+          "textRu": "Чему равен дискриминант D = b² − 4ac для уравнения x² − 4x + 3 = 0?",
+          "options": [
+            "4",
+            "16",
+            "−4"
+          ],
+          "optionsRu": [
+            "4",
+            "16",
+            "−4"
+          ],
           "correctIndex": 0,
           "explanation": "D = (−4)² − 4 × 1 × 3 = 16 − 12 = 4.",
+          "explanationRu": "Подставим коэффициенты: D = (−4)² − 4 × 1 × 3 = 16 − 12 = 4.",
           "checkpoint": "application",
           "verify": "n(answer) === (-4) ** 2 - 4 * 1 * 3"
         },
         {
           "text": "x² + 6x + 9 = 0 tenglamada D nechaga teng?",
-          "options": ["0", "36", "9"],
+          "textRu": "Чему равен дискриминант D для уравнения x² + 6x + 9 = 0?",
+          "options": [
+            "0",
+            "36",
+            "9"
+          ],
+          "optionsRu": [
+            "0",
+            "36",
+            "9"
+          ],
           "correctIndex": 0,
           "explanation": "D = 6² − 4 × 1 × 9 = 36 − 36 = 0.",
+          "explanationRu": "Подставим коэффициенты: D = 6² − 4 × 1 × 9 = 36 − 36 = 0.",
           "checkpoint": "application",
           "verify": "n(answer) === 6 ** 2 - 4 * 1 * 9"
         },
         {
           "text": "x² + x + 1 = 0 tenglamada D nechaga teng?",
-          "options": ["−3", "3", "1"],
+          "textRu": "Чему равен дискриминант D для уравнения x² + x + 1 = 0?",
+          "options": [
+            "−3",
+            "3",
+            "1"
+          ],
+          "optionsRu": [
+            "−3",
+            "3",
+            "1"
+          ],
           "correctIndex": 0,
           "explanation": "D = 1² − 4 × 1 × 1 = 1 − 4 = −3.",
+          "explanationRu": "Подставим коэффициенты: D = 1² − 4 × 1 × 1 = 1 − 4 = −3.",
           "checkpoint": "application",
           "verify": "n(answer) === 1 ** 2 - 4 * 1 * 1"
         },
         {
           "text": "D < 0 bo‘lsa, tenglama haqida nima deyish mumkin?",
-          "options": ["Haqiqiy ildizi yo‘q", "Ikki ildizi bor", "Bitta ildizi bor"],
+          "textRu": "Что можно сказать об уравнении, если D < 0?",
+          "options": [
+            "Haqiqiy ildizi yo‘q",
+            "Ikki ildizi bor",
+            "Bitta ildizi bor"
+          ],
+          "optionsRu": [
+            "Действительных корней нет",
+            "Есть два корня",
+            "Есть один корень"
+          ],
           "correctIndex": 0,
           "explanation": "Manfiy diskriminantda kvadrat ildiz haqiqiy son bo‘lmaydi, demak haqiqiy ildiz yo‘q.",
+          "explanationRu": "При отрицательном дискриминанте квадратный корень не является действительным числом, значит действительных корней нет.",
           "checkpoint": "retrieval"
         },
         {
           "text": "D = 0 bo‘lsa, ildizlar soni qanday?",
-          "options": ["Bitta (qo‘sh ildiz)", "Ikki xil ildiz", "Ildiz yo‘q"],
+          "textRu": "Сколько корней имеет уравнение при D = 0?",
+          "options": [
+            "Bitta (qo‘sh ildiz)",
+            "Ikki xil ildiz",
+            "Ildiz yo‘q"
+          ],
+          "optionsRu": [
+            "Один (двойной корень)",
+            "Два различных корня",
+            "Нет корней"
+          ],
           "correctIndex": 0,
           "explanation": "D = 0 da ikkala ildiz formula bo‘yicha bir xil qiymat beradi: bitta qo‘sh ildiz.",
+          "explanationRu": "При D = 0 оба корня по формуле дают одинаковое значение: получается один двойной корень.",
           "checkpoint": "retrieval"
         }
       ]
@@ -115,52 +244,116 @@
       "id": "lesson_math_quadratic_formula_01",
       "node": "node_math_quadratic_formula",
       "skill": "skill_math_equations",
+      "translationSource": "ai",
       "title": "Kvadrat tenglama formulasi",
+      "titleRu": "Формула корней квадратного уравнения",
       "summary": "x = (−b ± √D)/(2a) formulasi bilan har qanday kvadrat tenglamani yechish.",
+      "summaryRu": "Решение любого квадратного уравнения по формуле x = (−b ± √D)/(2a).",
       "minutes": 9,
       "hook": "Diskriminant ildiz borligini aytdi, endi ularning qiymatini topamiz. x² − 5x + 6 = 0 ildizlari 2 va 3 edi; formula esa har qanday kvadrat tenglama uchun ishlaydi.",
+      "hookRu": "Дискриминант показал, есть ли корни, а теперь найдём их значения. У уравнения x² − 5x + 6 = 0 корни были 2 и 3; формула же работает для любого квадратного уравнения.",
       "rule": "x = (−b ± √D) / (2a), bunda D = b² − 4ac. ± belgisi ikkita variantni bildiradi: x₁ = (−b + √D)/(2a) va x₂ = (−b − √D)/(2a). Suratda −b ± √D, maxrajda esa 2a turadi.",
+      "ruleRu": "x = (−b ± √D) / (2a), где D = b² − 4ac. Знак ± обозначает два варианта: x₁ = (−b + √D)/(2a) и x₂ = (−b − √D)/(2a). В числителе стоит −b ± √D, а в знаменателе — 2a.",
       "example": "x² − 5x + 6 = 0: a = 1, b = −5, c = 6. D = (−5)² − 4 × 1 × 6 = 25 − 24 = 1, √D = 1. x = (5 ± 1)/2 → x₁ = 3, x₂ = 2. Tekshirish: 3² − 5 × 3 + 6 = 0 va 2² − 5 × 2 + 6 = 0.",
+      "exampleRu": "x² − 5x + 6 = 0: a = 1, b = −5, c = 6. D = (−5)² − 4 × 1 × 6 = 25 − 24 = 1, √D = 1. x = (5 ± 1)/2 → x₁ = 3, x₂ = 2. Проверка: 3² − 5 × 3 + 6 = 0 и 2² − 5 × 2 + 6 = 0.",
       "guided": "2x² + 3x − 2 = 0: D = 3² − 4 × 2 × (−2) = 9 + 16 = 25, √D = 5. x = (−3 ± 5)/4 → x₁ = 0,5, x₂ = −2. Tekshirish: 2 × 0,5² + 3 × 0,5 − 2 = 0. Xato: b manfiy bo‘lganda −b ishorasini yo‘qotish; b = −3 bo‘lsa −b = 3 bo‘ladi, aks holda ildizlar noto‘g‘ri chiqadi. Maslahat: avval −b ni alohida hisoblab yozing.",
+      "guidedRu": "2x² + 3x − 2 = 0: D = 3² − 4 × 2 × (−2) = 9 + 16 = 25, √D = 5. x = (−3 ± 5)/4 → x₁ = 0,5, x₂ = −2. Проверка: 2 × 0,5² + 3 × 0,5 − 2 = 0. Ошибка: потерять знак в −b при отрицательном b; если b = −3, то −b = 3, иначе корни получатся неверными. Совет: сначала отдельно вычислите и запишите −b.",
       "recall": "x = (−b ± √D)/(2a). Avval D ni hisoblang, keyin ikkala ildizni yozing va tekshiring.",
+      "recallRu": "x = (−b ± √D)/(2a). Сначала найдите D, затем запишите оба корня и выполните проверку.",
       "finish": "Ildiz formulasini qo‘lladingiz. Keyingi dars Vieta teoremasi bilan ildizlarni tez tekshiramiz.",
+      "finishRu": "Вы применили формулу корней квадратного уравнения. На следующем уроке с помощью теоремы Виета научимся быстро проверять корни.",
       "checks": [
         {
           "text": "x² − 7x + 12 = 0 tenglamaning katta ildizi nechchi?",
-          "options": ["4", "3", "12"],
+          "textRu": "Чему равен больший корень уравнения x² − 7x + 12 = 0?",
+          "options": [
+            "4",
+            "3",
+            "12"
+          ],
+          "optionsRu": [
+            "4",
+            "3",
+            "12"
+          ],
           "correctIndex": 0,
           "explanation": "D = 49 − 48 = 1. x = (7 ± 1)/2 → x₁ = 4, x₂ = 3.",
+          "explanationRu": "Дискриминант D = 49 − 48 = 1. Тогда x = (7 ± 1)/2 → x₁ = 4, x₂ = 3.",
           "checkpoint": "application",
           "verify": "n(answer) === (7 + Math.sqrt(49 - 48)) / 2"
         },
         {
           "text": "x² + 2x − 8 = 0 tenglamaning katta ildizi nechchi?",
-          "options": ["2", "−4", "4"],
+          "textRu": "Чему равен больший корень уравнения x² + 2x − 8 = 0?",
+          "options": [
+            "2",
+            "−4",
+            "4"
+          ],
+          "optionsRu": [
+            "2",
+            "−4",
+            "4"
+          ],
           "correctIndex": 0,
           "explanation": "D = 4 + 32 = 36, √D = 6. x = (−2 ± 6)/2 → x₁ = 2, x₂ = −4.",
+          "explanationRu": "Дискриминант D = 4 + 32 = 36, √D = 6. Тогда x = (−2 ± 6)/2 → x₁ = 2, x₂ = −4.",
           "checkpoint": "application",
           "verify": "n(answer) === (-2 + Math.sqrt(4 + 32)) / 2"
         },
         {
           "text": "2x² − 8 = 0 tenglamaning musbat ildizi nechchi?",
-          "options": ["2", "4", "−2"],
+          "textRu": "Чему равен положительный корень уравнения 2x² − 8 = 0?",
+          "options": [
+            "2",
+            "4",
+            "−2"
+          ],
+          "optionsRu": [
+            "2",
+            "4",
+            "−2"
+          ],
           "correctIndex": 0,
           "explanation": "2x² = 8 → x² = 4 → x = 2 yoki x = −2. Musbati 2.",
+          "explanationRu": "2x² = 8 → x² = 4 → x = 2 или x = −2. Положительный корень равен 2.",
           "checkpoint": "application",
           "verify": "n(answer) === Math.sqrt(8 / 2)"
         },
         {
           "text": "Ildiz formulasida surat qanday yoziladi?",
-          "options": ["−b ± √D", "b ± √D", "−b ± D"],
+          "textRu": "Как записывается числитель в формуле корней квадратного уравнения?",
+          "options": [
+            "−b ± √D",
+            "b ± √D",
+            "−b ± D"
+          ],
+          "optionsRu": [
+            "−b ± √D",
+            "b ± √D",
+            "−b ± D"
+          ],
           "correctIndex": 0,
           "explanation": "Suratda −b va diskriminantning kvadrat ildizi qatnashadi: −b ± √D.",
+          "explanationRu": "В числителе стоят −b и квадратный корень из дискриминанта: −b ± √D.",
           "checkpoint": "retrieval"
         },
         {
           "text": "Ildiz formulasida maxrajda nima turadi?",
-          "options": ["2a", "a", "b"],
+          "textRu": "Что стоит в знаменателе формулы корней квадратного уравнения?",
+          "options": [
+            "2a",
+            "a",
+            "b"
+          ],
+          "optionsRu": [
+            "2a",
+            "a",
+            "b"
+          ],
           "correctIndex": 0,
           "explanation": "Maxraj 2a: x = (−b ± √D)/(2a).",
+          "explanationRu": "В знаменателе стоит 2a: x = (−b ± √D)/(2a).",
           "checkpoint": "retrieval"
         }
       ]
@@ -169,52 +362,116 @@
       "id": "lesson_math_vieta_01",
       "node": "node_math_vieta",
       "skill": "skill_math_equations",
+      "translationSource": "ai",
       "title": "Vieta teoremasi",
+      "titleRu": "Теорема Виета",
       "summary": "Ildizlarning yig‘indisi va ko‘paytmasini koeffitsiyentlar orqali topish.",
+      "summaryRu": "Нахождение суммы и произведения корней через коэффициенты уравнения.",
       "minutes": 9,
       "hook": "x² − 7x + 12 = 0 ildizlari 3 va 4: yig‘indisi 7, ko‘paytmasi 12. Bu tasodif emas: ildizlarni topmasdan ham ularning yig‘indisi va ko‘paytmasini bilish mumkin.",
+      "hookRu": "У уравнения x² − 7x + 12 = 0 корни 3 и 4: их сумма равна 7, а произведение равно 12. Это не случайность: сумму и произведение корней можно узнать, даже не находя сами корни.",
       "rule": "x² + px + q = 0 uchun x₁ + x₂ = −p, x₁ · x₂ = q. Umumiy hol ax² + bx + c = 0 da x₁ + x₂ = −b/a, x₁ · x₂ = c/a. Bunda x₁ va x₂ — tenglamaning ildizlari, p, q, a, b, c esa koeffitsiyentlar.",
+      "ruleRu": "Для приведённого уравнения x² + px + q = 0 выполняются равенства x₁ + x₂ = −p и x₁ · x₂ = q. В общем случае ax² + bx + c = 0: x₁ + x₂ = −b/a и x₁ · x₂ = c/a. Здесь x₁ и x₂ — корни уравнения, а p, q, a, b, c — коэффициенты.",
       "example": "x² − 7x + 12 = 0: yig‘indi 7, ko‘paytma 12. 3 + 4 = 7 va 3 · 4 = 12, demak ildizlar 3 va 4.",
+      "exampleRu": "x² − 7x + 12 = 0: сумма равна 7, произведение равно 12. Так как 3 + 4 = 7 и 3 · 4 = 12, корни уравнения — 3 и 4.",
       "guided": "x² − 5x + 6 = 0: yig‘indi 5, ko‘paytma 6. Qaysi juftlik mos? 2 va 3: 2 + 3 = 5, 2 · 3 = 6. Xato: ishoralarni unutish; q manfiy bo‘lsa ko‘paytma manfiy, demak ildizlar har xil ishorali bo‘ladi. Maslahat: juftlikni tanlagach, yig‘indi va ko‘paytmani alohida tekshiring.",
+      "guidedRu": "x² − 5x + 6 = 0: сумма равна 5, произведение равно 6. Какая пара чисел подходит? 2 и 3: 2 + 3 = 5, 2 · 3 = 6. Ошибка: забыть о знаках; если q отрицательно, произведение отрицательно, значит корни имеют разные знаки. Совет: подобрав пару чисел, проверьте отдельно и сумму, и произведение.",
       "recall": "x₁ + x₂ = −b/a, x₁ · x₂ = c/a. x² + px + q = 0 da yig‘indi −p, ko‘paytma q.",
+      "recallRu": "x₁ + x₂ = −b/a, x₁ · x₂ = c/a. Для x² + px + q = 0 сумма равна −p, а произведение — q.",
       "finish": "Vieta teoremasi bilan ildizlarni topmasdan ham tekshirishni o‘rgandingiz. Keyingi darsda kvadrat funksiya grafigi — parabolaga o‘tamiz.",
+      "finishRu": "Вы научились проверять и подбирать корни по теореме Виета. На следующем уроке перейдём к графику квадратичной функции — параболе.",
       "checks": [
         {
           "text": "x² − 9x + 20 = 0 ildizlarining yig‘indisi nechchi?",
-          "options": ["9", "20", "−9"],
+          "textRu": "Чему равна сумма корней уравнения x² − 9x + 20 = 0?",
+          "options": [
+            "9",
+            "20",
+            "−9"
+          ],
+          "optionsRu": [
+            "9",
+            "20",
+            "−9"
+          ],
           "correctIndex": 0,
           "explanation": "Yig‘indi −p = 9 (p = −9). Ildizlar 4 va 5: 4 + 5 = 9.",
+          "explanationRu": "Сумма равна −p = 9 (так как p = −9). Корни 4 и 5: 4 + 5 = 9.",
           "checkpoint": "application",
           "verify": "n(answer) === -(-9)"
         },
         {
           "text": "x² − 9x + 20 = 0 ildizlarining ko‘paytmasi nechchi?",
-          "options": ["20", "9", "−20"],
+          "textRu": "Чему равно произведение корней уравнения x² − 9x + 20 = 0?",
+          "options": [
+            "20",
+            "9",
+            "−20"
+          ],
+          "optionsRu": [
+            "20",
+            "9",
+            "−20"
+          ],
           "correctIndex": 0,
           "explanation": "Ko‘paytma q = 20. Ildizlar 4 va 5: 4 · 5 = 20.",
+          "explanationRu": "Произведение равно q = 20. Корни 4 и 5: 4 · 5 = 20.",
           "checkpoint": "application",
           "verify": "n(answer) === 20"
         },
         {
           "text": "x² + 3x − 10 = 0 tenglamada ildizlardan biri 2. Ikkinchi ildiz nechchi?",
-          "options": ["−5", "5", "−4"],
+          "textRu": "Один из корней уравнения x² + 3x − 10 = 0 равен 2. Чему равен второй корень?",
+          "options": [
+            "−5",
+            "5",
+            "−4"
+          ],
+          "optionsRu": [
+            "−5",
+            "5",
+            "−4"
+          ],
           "correctIndex": 0,
           "explanation": "Ko‘paytma c = −10, demak ikkinchi ildiz −10 ÷ 2 = −5. Tekshirish: 2 + (−5) = −3.",
+          "explanationRu": "Произведение равно c = −10, значит второй корень равен −10 ÷ 2 = −5. Проверка: 2 + (−5) = −3.",
           "checkpoint": "application",
           "verify": "n(answer) === -10 / 2"
         },
         {
           "text": "x² + px + q = 0 da ildizlar yig‘indisi nimaga teng?",
-          "options": ["−p", "p", "q"],
+          "textRu": "Чему равна сумма корней уравнения x² + px + q = 0?",
+          "options": [
+            "−p",
+            "p",
+            "q"
+          ],
+          "optionsRu": [
+            "−p",
+            "p",
+            "q"
+          ],
           "correctIndex": 0,
           "explanation": "Vieta: x₁ + x₂ = −p, x₁ · x₂ = q.",
+          "explanationRu": "По теореме Виета: x₁ + x₂ = −p, x₁ · x₂ = q.",
           "checkpoint": "retrieval"
         },
         {
           "text": "ax² + bx + c = 0 da ildizlar ko‘paytmasi nimaga teng?",
-          "options": ["c/a", "−b/a", "b/c"],
+          "textRu": "Чему равно произведение корней уравнения ax² + bx + c = 0?",
+          "options": [
+            "c/a",
+            "−b/a",
+            "b/c"
+          ],
+          "optionsRu": [
+            "c/a",
+            "−b/a",
+            "b/c"
+          ],
           "correctIndex": 0,
           "explanation": "Vieta teoremasi: x₁ · x₂ = c/a.",
+          "explanationRu": "По теореме Виета: x₁ · x₂ = c/a.",
           "checkpoint": "retrieval"
         }
       ]
@@ -223,51 +480,115 @@
       "id": "lesson_math_parabola_01",
       "node": "node_math_parabola",
       "skill": "skill_math_functions",
+      "translationSource": "ai",
       "title": "Kvadrat funksiya va parabola",
+      "titleRu": "Квадратичная функция и парабола",
       "summary": "y = ax² + bx + c grafigi, cho‘qqi va simmetriya o‘qi.",
+      "summaryRu": "График y = ax² + bx + c, вершина параболы и ось симметрии.",
       "minutes": 9,
       "hook": "Basketbol to‘pi otilganda egri chiziq chizadi: ko‘tariladi, cho‘qqiga chiqadi, tushadi. Bu chiziq parabola: y = ax² + bx + c grafigi.",
+      "hookRu": "Брошенный баскетбольный мяч описывает в воздухе плавную кривую: поднимается, достигает вершины и опускается. Эта кривая — парабола, график функции y = ax² + bx + c.",
       "rule": "Kvadrat funksiya y = ax² + bx + c (a ≠ 0), grafigi parabola. a > 0 da shoxlar yuqoriga (eng kichik qiymat bor), a < 0 da pastga (eng katta qiymat). Cho‘qqi: x₀ = −b/(2a), y₀ = funksiyaning x₀ dagi qiymati. Simmetriya o‘qi x = x₀.",
+      "ruleRu": "Квадратичная функция имеет вид y = ax² + bx + c (a ≠ 0), её графиком является парабола. При a > 0 ветви направлены вверх (есть наименьшее значение), при a < 0 — вниз (есть наибольшее значение). Вершина: x₀ = −b/(2a), y₀ — значение функции в точке x₀. Ось симметрии — прямая x = x₀.",
       "example": "y = x² − 4x + 3. Cho‘qqi x₀ = 4/2 = 2, y₀ = 4 − 8 + 3 = −1: cho‘qqi (2, −1). x = 0 da y = 3, grafik y o‘qini (0, 3) da kesadi.",
+      "exampleRu": "y = x² − 4x + 3. Вершина: x₀ = 4/2 = 2, y₀ = 4 − 8 + 3 = −1, значит вершина находится в точке (2, −1). При x = 0 получаем y = 3: график пересекает ось y в точке (0, 3).",
       "guided": "y = x² − 4x + 3 nollari: x² − 4x + 3 = 0 → x = 1 va x = 3. Parabola x o‘qini (1, 0) va (3, 0) da kesadi, cho‘qqi esa x = 2 da, ularning o‘rtasida. Xato: cho‘qqi koordinatasini taxmin qilish; −b/(2a) formulasi ishonchli natija beradi. Maslahat: x₀ topilgach, uni funksiyaga qo‘yib y₀ ni ham hisoblang.",
+      "guidedRu": "Нули функции y = x² − 4x + 3: x² − 4x + 3 = 0 → x = 1 и x = 3. Парабола пересекает ось x в точках (1, 0) и (3, 0), а вершина при x = 2 лежит ровно посередине между ними. Ошибка: определять координаты вершины на глаз; формула −b/(2a) даёт точный результат. Совет: найдя x₀, обязательно подставьте его в функцию, чтобы вычислить y₀.",
       "recall": "y = ax² + bx + c: parabola, cho‘qqi x₀ = −b/(2a), simmetriya o‘qi x = x₀. a > 0 yuqoriga, a < 0 pastga.",
+      "recallRu": "y = ax² + bx + c: парабола, вершина x₀ = −b/(2a), ось симметрии x = x₀. При a > 0 ветви вверх, при a < 0 — вниз.",
       "finish": "Parabola xossalarini o‘rgandingiz. Keyingi darsda parabola ishorasi orqali kvadrat tengsizliklarni yechamiz.",
+      "finishRu": "Вы изучили свойства параболы. На следующем уроке научимся решать квадратные неравенства по знаку параболы.",
       "checks": [
         {
           "text": "y = x² − 6x + 5 parabola cho‘qqisining x koordinatasi nechchi?",
-          "options": ["3", "−3", "6"],
+          "textRu": "Чему равна координата x вершины параболы y = x² − 6x + 5?",
+          "options": [
+            "3",
+            "−3",
+            "6"
+          ],
+          "optionsRu": [
+            "3",
+            "−3",
+            "6"
+          ],
           "correctIndex": 0,
           "explanation": "x₀ = −b/(2a) = 6/2 = 3.",
+          "explanationRu": "По формуле вершины: x₀ = −b/(2a) = 6/2 = 3.",
           "checkpoint": "application",
           "verify": "n(answer) === 6 / 2"
         },
         {
           "text": "y = x² − 6x + 5 parabola cho‘qqisining y koordinatasi nechchi?",
-          "options": ["−4", "4", "−1"],
+          "textRu": "Чему равна координата y вершины параболы y = x² − 6x + 5?",
+          "options": [
+            "−4",
+            "4",
+            "−1"
+          ],
+          "optionsRu": [
+            "−4",
+            "4",
+            "−1"
+          ],
           "correctIndex": 0,
           "explanation": "y₀ = 3² − 6 × 3 + 5 = 9 − 18 + 5 = −4.",
+          "explanationRu": "Подставим x₀ = 3 в функцию: y₀ = 3² − 6 × 3 + 5 = 9 − 18 + 5 = −4.",
           "checkpoint": "application",
           "verify": "n(answer) === 3 ** 2 - 6 * 3 + 5"
         },
         {
           "text": "y = (x − 2)² + 1 parabola cho‘qqisi qaysi nuqtada?",
-          "options": ["(2, 1)", "(−2, 1)", "(2, −1)"],
+          "textRu": "В какой точке находится вершина параболы y = (x − 2)² + 1?",
+          "options": [
+            "(2, 1)",
+            "(−2, 1)",
+            "(2, −1)"
+          ],
+          "optionsRu": [
+            "(2, 1)",
+            "(−2, 1)",
+            "(2, −1)"
+          ],
           "correctIndex": 0,
           "explanation": "(x − 2)² eng kichik qiymati x = 2 da 0, demak cho‘qqi (2, 1).",
+          "explanationRu": "Наименьшее значение (x − 2)² равно 0 при x = 2, значит вершина находится в точке (2, 1).",
           "checkpoint": "application"
         },
         {
           "text": "a > 0 bo‘lsa parabola shoxlari qayerga yo‘nalgan?",
-          "options": ["Yuqoriga", "Pastga", "Chapga"],
+          "textRu": "Куда направлены ветви параболы, если a > 0?",
+          "options": [
+            "Yuqoriga",
+            "Pastga",
+            "Chapga"
+          ],
+          "optionsRu": [
+            "Вверх",
+            "Вниз",
+            "Влево"
+          ],
           "correctIndex": 0,
           "explanation": "Musbat a da parabola yuqoriga ochiladi va eng kichik qiymatga ega bo‘ladi.",
+          "explanationRu": "При положительном a ветви параболы направлены вверх, и функция имеет наименьшее значение.",
           "checkpoint": "retrieval"
         },
         {
           "text": "Parabola cho‘qqisining x koordinatasi qaysi formula bilan topiladi?",
-          "options": ["−b/(2a)", "b/(2a)", "−b/a"],
+          "textRu": "По какой формуле находится координата x вершины параболы?",
+          "options": [
+            "−b/(2a)",
+            "b/(2a)",
+            "−b/a"
+          ],
+          "optionsRu": [
+            "−b/(2a)",
+            "b/(2a)",
+            "−b/a"
+          ],
           "correctIndex": 0,
           "explanation": "Cho‘qqi x₀ = −b/(2a) formula bilan topiladi.",
+          "explanationRu": "Координата x вершины находится по формуле x₀ = −b/(2a).",
           "checkpoint": "retrieval"
         }
       ]
@@ -276,50 +597,114 @@
       "id": "lesson_math_quadratic_ineq_01",
       "node": "node_math_quadratic_ineq",
       "skill": "skill_math_equations",
+      "translationSource": "ai",
       "title": "Kvadrat tengsizliklar",
+      "titleRu": "Квадратные неравенства",
       "summary": "Ildizlar va parabola ishorasi orqali oraliqlarni aniqlash.",
+      "summaryRu": "Определение интервалов решения с помощью корней и знака параболы.",
       "minutes": 9,
       "hook": "To‘p qanday balandlikda darvoza ustidan o‘tadi? y = −x² + 4x ifodasi qachon musbat bo‘ladi? Kvadrat tengsizlik «qachon ifoda noldan katta yoki kichik?» degan savolga javob beradi.",
+      "hookRu": "На каком участке полёта мяч летит выше ворот? Когда выражение y = −x² + 4x положительно? Квадратное неравенство отвечает на вопрос «при каких значениях x выражение больше или меньше нуля?».",
       "rule": "ax² + bx + c > 0 (yoki < 0) ni yechish: 1) ildizlarni toping, 2) a ishorasi bo‘yicha parabola yo‘nalishini aniqlang, 3) a > 0 da ifoda ildizlar orasida manfiy, tashqarisida musbat; a < 0 da aksincha.",
+      "ruleRu": "Чтобы решить ax² + bx + c > 0 (или < 0): 1) найдите корни уравнения, 2) по знаку a определите направление ветвей параболы, 3) при a > 0 выражение отрицательно между корнями и положительно вне их; при a < 0 — наоборот.",
       "example": "x² − 5x + 6 < 0. Ildizlar 2 va 3. a = 1 > 0, demak ifoda 2 < x < 3 oraliqda manfiy. Javob: (2; 3).",
+      "exampleRu": "x² − 5x + 6 < 0. Корни: 2 и 3. Так как a = 1 > 0, выражение отрицательно на интервале 2 < x < 3. Ответ: (2; 3).",
       "guided": "x² − 4 > 0: ildizlar −2 va 2, a > 0 → ifoda ildizlar tashqarisida musbat: x < −2 yoki x > 2. Xato: oraliq ishorasini tekshirmaslik; x = 0 qo‘yib ko‘ring: −4 < 0, demak ildizlar orasidagi oraliq manfiy, javob esa tashqi oraliqlar. Maslahat: har bir oraliqdan bittadan son qo‘yib ishorani aniqlang.",
+      "guidedRu": "x² − 4 > 0: корни −2 и 2, a > 0 → выражение положительно вне корней: x < −2 или x > 2. Ошибка: не проверять знак на интервалах; подставьте x = 0: −4 < 0, значит между корнями выражение отрицательно, а ответом служат внешние интервалы. Совет: подставляйте по одному числу из каждого интервала для проверки знака.",
       "recall": "Ildizlarni toping, parabola yo‘nalishini (a ishorasi) aniqlang, oraliqlarda ishorani tekshiring.",
+      "recallRu": "Найдите корни, определите направление ветвей параболы (знак a) и проверьте знак выражения на каждом интервале.",
       "finish": "Kvadrat tengsizliklarni o‘rgandingiz. Keyingi modulda progressiyalar va ehtimollik asoslariga o‘tamiz.",
+      "finishRu": "Вы освоили квадратные неравенства. В следующем модуле перейдём к прогрессиям и основам теории вероятностей.",
       "checks": [
         {
           "text": "x² − 5x + 6 < 0 tengsizlikning yechimi qaysi oraliq?",
-          "options": ["2 < x < 3", "x < 2 yoki x > 3", "x < 3"],
+          "textRu": "Какой интервал является решением неравенства x² − 5x + 6 < 0?",
+          "options": [
+            "2 < x < 3",
+            "x < 2 yoki x > 3",
+            "x < 3"
+          ],
+          "optionsRu": [
+            "2 < x < 3",
+            "x < 2 или x > 3",
+            "x < 3"
+          ],
           "correctIndex": 0,
           "explanation": "Ildizlar 2 va 3, a > 0, demak ifoda ular orasida manfiy: (2; 3).",
+          "explanationRu": "Корни равны 2 и 3, a > 0, значит выражение отрицательно между корнями: (2; 3).",
           "checkpoint": "application"
         },
         {
           "text": "x² − 4 > 0 tengsizlikning yechimi qaysi?",
-          "options": ["x < −2 yoki x > 2", "−2 < x < 2", "x > 2"],
+          "textRu": "Каково решение неравенства x² − 4 > 0?",
+          "options": [
+            "x < −2 yoki x > 2",
+            "−2 < x < 2",
+            "x > 2"
+          ],
+          "optionsRu": [
+            "x < −2 или x > 2",
+            "−2 < x < 2",
+            "x > 2"
+          ],
           "correctIndex": 0,
           "explanation": "Ildizlar ±2, a > 0: ifoda ildizlar tashqarisida musbat.",
+          "explanationRu": "Корни равны ±2, a > 0: выражение положительно вне корней.",
           "checkpoint": "application"
         },
         {
           "text": "x² − 5x + 6 ≤ 0 tengsizlikni qanoatlantiruvchi eng kichik butun son nechchi?",
-          "options": ["2", "3", "1"],
+          "textRu": "Какое наименьшее целое число удовлетворяет неравенству x² − 5x + 6 ≤ 0?",
+          "options": [
+            "2",
+            "3",
+            "1"
+          ],
+          "optionsRu": [
+            "2",
+            "3",
+            "1"
+          ],
           "correctIndex": 0,
           "explanation": "Yechim 2 ≤ x ≤ 3, eng kichik butun son 2. Tekshirish: 4 − 10 + 6 = 0 ≤ 0.",
+          "explanationRu": "Решение: 2 ≤ x ≤ 3, наименьшее целое число — 2. Проверка: 4 − 10 + 6 = 0 ≤ 0.",
           "checkpoint": "application",
           "verify": "n(answer) ** 2 - 5 * n(answer) + 6 <= 0 && (n(answer) - 1) ** 2 - 5 * (n(answer) - 1) + 6 > 0"
         },
         {
           "text": "a > 0 bo‘lsa, ifoda ildizlar orasida qanday ishorali?",
-          "options": ["Manfiy", "Musbat", "Nolga teng"],
+          "textRu": "Какой знак имеет выражение между корнями, если a > 0?",
+          "options": [
+            "Manfiy",
+            "Musbat",
+            "Nolga teng"
+          ],
+          "optionsRu": [
+            "Отрицательный",
+            "Положительный",
+            "Равный нулю"
+          ],
           "correctIndex": 0,
           "explanation": "a > 0 da parabola yuqoriga ochiladi, ildizlar orasida grafik x o‘qidan pastda: ifoda manfiy.",
+          "explanationRu": "При a > 0 ветви параболы направлены вверх, между корнями график лежит ниже оси x, поэтому выражение отрицательно.",
           "checkpoint": "retrieval"
         },
         {
           "text": "Kvadrat tengsizlikni yechishda birinchi qadam nima?",
-          "options": ["Ildizlarni topish", "Ishorani taxmin qilish", "Parabola chizishdan voz kechish"],
+          "textRu": "Каков первый шаг при решении квадратного неравенства?",
+          "options": [
+            "Ildizlarni topish",
+            "Ishorani taxmin qilish",
+            "Parabola chizishdan voz kechish"
+          ],
+          "optionsRu": [
+            "Найти корни",
+            "Угадать знак",
+            "Отказаться от построения параболы"
+          ],
           "correctIndex": 0,
           "explanation": "Avval tenglama ildizlari topiladi, keyin oraliqlarda ishora tekshiriladi.",
+          "explanationRu": "Сначала находят корни соответствующего уравнения, а затем определяют знаки на интервалах.",
           "checkpoint": "retrieval"
         }
       ]
