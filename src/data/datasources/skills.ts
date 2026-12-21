@@ -2,11 +2,13 @@ import { Skill } from '@/domain/entities/Skill';
 import { COMPUTER_LITERACY_SKILLS } from './computerLiteracyCatalog';
 import { PHYSICS_SKILLS } from './physicsCatalog';
 import { TURKISH_SKILLS } from './turkishCatalog';
+import { MATH_MODULE_SKILLS } from './mathCatalog';
 
 export const SEED_SKILLS: Skill[] = [
   ...COMPUTER_LITERACY_SKILLS,
   ...PHYSICS_SKILLS,
   ...TURKISH_SKILLS,
+  ...MATH_MODULE_SKILLS,
   // Mathematics Skills
   {
     id: 'skill_math_algebra',

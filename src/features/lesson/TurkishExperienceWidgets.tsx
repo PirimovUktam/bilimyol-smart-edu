@@ -250,7 +250,7 @@ export const TurkishCarouselDeck: React.FC<{
               {slide.wrongUzbekTransfer && (
                 <div className="rounded-xl border border-rose-500/30 bg-rose-500/8 px-3.5 py-2.5 text-xs">
                   <span className="block font-extrabold text-rose-700 dark:text-rose-300">
-                    ❌ {isRu ? 'Частая ошибка (перенос из узбекского)' : 'Özbekçadan köçadigan xato'}
+                    ❌ {isRu ? 'Частая ошибка (перенос из узбекского)' : 'Özbek tilidan köçadigan xato'}
                   </span>
                   <span className="mt-0.5 block font-semibold text-ink">{slide.wrongUzbekTransfer}</span>
                 </div>
@@ -567,16 +567,14 @@ export const TurkishSpeakingStudio: React.FC<{
   const [isInstallingLocal, setIsInstallingLocal] = useState(false);
   const [remoteConsentGranted, setRemoteConsentGranted] = useState<boolean>(() => hasRemoteSpeechConsent());
   const [showRemoteConsentPrompt, setShowRemoteConsentPrompt] = useState(false);
+  const speechProbedRef = useRef(false);
+  const isProbingRef = useRef(false);
+  const mountedRef = useRef(true);
 
   useEffect(() => {
-    let active = true;
-    void detectTurkishSpeechSupport().then((support) => {
-      if (!active) return;
-      setHasSpeechApi(support.api);
-      setOnDeviceStatus(support.onDevice);
-    });
+    mountedRef.current = true;
     return () => {
-      active = false;
+      mountedRef.current = false;
     };
   }, []);
 
@@ -588,8 +586,19 @@ export const TurkishSpeakingStudio: React.FC<{
     setIsListening(false);
     setShowRemoteConsentPrompt(false);
     return () => {
-      audioRef.current?.pause();
-      recognitionRef.current?.stop();
+      const audio = audioRef.current;
+      if (audio) {
+        try {
+          audio.pause();
+          audio.removeAttribute('src');
+          audio.load?.();
+        } catch { /* ignore cleanup errors */ }
+        audioRef.current = null;
+      }
+      try {
+        recognitionRef.current?.stop();
+      } catch { /* ignore cleanup errors */ }
+      recognitionRef.current = null;
     };
   }, [activity]);
 
@@ -656,15 +665,40 @@ export const TurkishSpeakingStudio: React.FC<{
     }
   };
 
-  const toggleMic = () => {
+  const toggleMic = async () => {
     if (isListening) {
-      recognitionRef.current?.stop();
+      try {
+        recognitionRef.current?.stop();
+      } catch { /* ignore */ }
       setIsListening(false);
       return;
     }
+    if (isProbingRef.current) return;
+    let nextHasApi = hasSpeechApi;
+    let nextOnDevice = onDeviceStatus;
+    if (!speechProbedRef.current) {
+      isProbingRef.current = true;
+      speechProbedRef.current = true;
+      try {
+        const support = await detectTurkishSpeechSupport();
+        if (!mountedRef.current) return;
+        nextHasApi = support.api;
+        nextOnDevice = support.onDevice;
+        setHasSpeechApi(support.api);
+        setOnDeviceStatus(support.onDevice);
+      } catch {
+        if (!mountedRef.current) return;
+        nextHasApi = getSpeechRecognitionCtor() !== null;
+        nextOnDevice = 'unknown';
+        setHasSpeechApi(nextHasApi);
+        setOnDeviceStatus('unknown');
+      } finally {
+        isProbingRef.current = false;
+      }
+    }
     const decision = decideSpeechStart({
-      hasApi: hasSpeechApi,
-      onDevice: onDeviceStatus,
+      hasApi: nextHasApi,
+      onDevice: nextOnDevice,
       hasConsent: remoteConsentGranted,
     });
     if (decision === 'unsupported') return;
@@ -778,7 +812,7 @@ export const TurkishSpeakingStudio: React.FC<{
               <Button
                 variant={isListening ? 'danger' : 'primary'}
                 size="sm"
-                onClick={toggleMic}
+                onClick={() => void toggleMic()}
                 leftIcon={isListening ? <Square className="size-3.5" /> : <Mic className="size-4" />}
               >
                 {isListening
@@ -1089,8 +1123,13 @@ export const TurkishVocabBankPanel: React.FC<{
 
   useEffect(() => {
     return () => {
-      if (audioRef.current) {
-        audioRef.current.pause();
+      const audio = audioRef.current;
+      if (audio) {
+        try {
+          audio.pause();
+          audio.removeAttribute('src');
+          audio.load?.();
+        } catch { /* ignore cleanup errors */ }
         audioRef.current = null;
       }
     };

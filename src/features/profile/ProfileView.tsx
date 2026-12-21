@@ -5,7 +5,7 @@ import {
 } from 'lucide-react';
 import { useLearnerStore } from '@/app/store/useLearnerStore';
 import { useCourseStore } from '@/app/store/useCourseStore';
-import { useAuth, type UserProfile } from '@/core/context/AuthContext';
+import { isStaffRole, useAuth, type UserProfile } from '@/core/context/AuthContext';
 import { LocalizedError } from '@/core/locales/LocalizedError';
 import type { MessageKey } from '@/core/locales/messages';
 import { useTranslation } from '@/core/locales/useTranslation';
@@ -43,7 +43,7 @@ export function ProfileView({ onSignOut, onChooseSubject, onOpenLearningPlan, on
   const activeCourse = useCourseStore((state) => state.activeCourse);
 
   if (!profile) return null;
-  const isAdmin = profile.role === 'admin';
+  const isAdmin = isStaffRole(profile.role);
   const currentLearner = isDemoMode || learner?.id === profile.id ? learner : null;
   const course = currentLearner ? activeCourse : null;
 
@@ -425,7 +425,7 @@ function AccountSettings({ onSignOut, onReplayTour, onOpenHelp }: Pick<ProfileVi
   const [securityAction, setSecurityAction] = useState<'email' | 'exit' | null>(null);
   const [confirmExit, setConfirmExit] = useState(false);
   const [devicesOpen, setDevicesOpen] = useState(false);
-  const isAdmin = profile?.role === 'admin';
+  const isAdmin = isStaffRole(profile?.role);
 
   const requestRecovery = async () => {
     if (!profile?.email) return;

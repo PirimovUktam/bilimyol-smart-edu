@@ -130,6 +130,12 @@ export interface Lesson {
   isAiGenerated?: boolean;
   /** Set when AI failed and this is a deterministic demo fallback lesson. */
   isDeterministicFallback?: boolean;
+  /** Origin of localized translation (used to display AI translation disclosure in RU mode). */
+  translationSource?: 'human' | 'ai';
+  metadata?: {
+    translationSource?: 'human' | 'ai';
+    [key: string]: unknown;
+  };
   computerContent?: ComputerLessonContent;
   physicsContent?: PhysicsLessonContent;
   turkishContent?: TurkishLessonContent;

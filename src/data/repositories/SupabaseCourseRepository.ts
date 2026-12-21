@@ -14,6 +14,7 @@ const normalizeSubjectValue = (value: string): SubjectType | null => {
   if (['english', 'ingliz', 'ingliz tili'].includes(v)) return 'english';
   if (['it', 'code', 'programming', 'dasturlash'].includes(v)) return 'it';
   if (['logic', 'mantiq', 'mantiqiy', 'mantiqiy fikrlash'].includes(v)) return 'logic';
+  if (['physics', 'fizika'].includes(v)) return 'physics';
   return null;
 };
 
@@ -29,6 +30,7 @@ export function mapCourseSubject(row: { id: string; subject?: string | null }): 
   }
   const id = row.id.toLowerCase();
   if (id.includes('eng')) return 'english';
+  if (id.includes('phys') || id.includes('fizik')) return 'physics';
   if (id.includes('logic') || id.includes('mantiq')) return 'logic';
   if (id.includes('it') || id.includes('code') || id.includes('program')) return 'it';
   if (id.includes('math')) return 'mathematics';

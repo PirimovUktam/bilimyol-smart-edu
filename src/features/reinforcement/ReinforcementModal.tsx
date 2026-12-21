@@ -93,12 +93,12 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
     setSelectedMatchLeft((prev) => (prev === pairId ? null : pairId));
   };
 
-  const handleSelectMatchRight = (rightPairId: string) => {
+  const handleSelectMatchRight = (rightValue: string) => {
     if (isUpdating) return;
     setFeedbackState('answering');
     setFailureFeedback(null);
     if (!selectedMatchLeft) {
-      const owner = Object.entries(matchedPairs).find(([, r]) => r === rightPairId)?.[0];
+      const owner = Object.entries(matchedPairs).find(([, r]) => r === rightValue)?.[0];
       if (owner) {
         const next = { ...matchedPairs };
         delete next[owner];
@@ -108,9 +108,9 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
     }
     const next = { ...matchedPairs };
     for (const [k, v] of Object.entries(next)) {
-      if (v === rightPairId) delete next[k];
+      if (v === rightValue) delete next[k];
     }
-    next[selectedMatchLeft] = rightPairId;
+    next[selectedMatchLeft] = rightValue;
     setMatchedPairs(next);
     setSelectedMatchLeft(null);
   };
@@ -191,7 +191,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                   <div>
                     <div className="editorial-kicker">
                       <span>{t('assessment.remediation')}</span>
-                      <span>//</span>
+                      <span>·</span>
                       <span>{t('assessment.reinforcementTitle')}</span>
                     </div>
                     <h3 className="font-display text-xl font-bold text-ink">{t('assessment.apply')}</h3>
@@ -287,8 +287,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                       </span>
                       {question.matchPairs.map((pair) => {
                         const isSelectedLeft = selectedMatchLeft === pair.id;
-                        const assignedRightId = matchedPairs[pair.id];
-                        const assignedPair = question.matchPairs?.find((p) => p.id === assignedRightId);
+                        const assignedRight = matchedPairs[pair.id];
                         return (
                           <button
                             key={pair.id}
@@ -301,15 +300,15 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                             className={`flex min-h-11 w-full cursor-pointer items-center justify-between gap-2 rounded-xl border px-3.5 py-2.5 text-left text-sm font-bold transition-colors ${
                               isSelectedLeft
                                 ? 'border-brand bg-brand/15 text-brand-dark ring-2 ring-brand/30'
-                                : assignedPair
+                                : assignedRight
                                 ? 'border-mint/40 bg-mint/10 text-ink'
                                 : 'border-hairline bg-canvas text-ink hover:bg-sand'
                             }`}
                           >
                             <span>{pair.left}</span>
-                            {assignedPair && (
+                            {assignedRight && (
                               <span className="rounded-full bg-sand px-2 py-0.5 text-xs font-semibold text-brand-dark">
-                                {assignedPair.right}
+                                {assignedRight}
                               </span>
                             )}
                           </button>
@@ -322,7 +321,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                         {t('lesson.wordMatchRight')}
                       </span>
                       {shuffledRightPairs.map((pair) => {
-                        const isUsed = Object.values(matchedPairs).includes(pair.id);
+                        const isUsed = Object.values(matchedPairs).includes(pair.right);
                         return (
                           <button
                             key={pair.id}
@@ -331,7 +330,7 @@ export const ReinforcementModal: React.FC<ReinforcementModalProps> = ({
                             data-pair-id={pair.id}
                             aria-pressed={isUsed}
                             disabled={isUpdating}
-                            onClick={() => handleSelectMatchRight(pair.id)}
+                            onClick={() => handleSelectMatchRight(pair.right)}
                             className={`flex min-h-11 w-full cursor-pointer items-center justify-between gap-2 rounded-xl border px-3.5 py-2.5 text-left text-sm font-semibold transition-colors ${
                               isUsed
                                 ? 'border-brand/40 bg-sand text-brand-dark'

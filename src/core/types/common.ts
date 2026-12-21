@@ -1,4 +1,4 @@
-export type SubjectType = 'mathematics' | 'english' | 'it' | 'logic' | 'other';
+export type SubjectType = 'mathematics' | 'english' | 'it' | 'logic' | 'physics' | 'other';
 
 export type DifficultyLevel = 'easy' | 'medium' | 'hard';
 

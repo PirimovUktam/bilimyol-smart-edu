@@ -62,14 +62,14 @@ describe('hosted demo data plane', () => {
     const courses = await courseRepository.getAllCourses();
     expect(courses.length).toBeGreaterThan(0);
     expect(await courseRepository.getCourseById('course_math_01')).toBeTruthy();
-    expect(await courseRepository.getSkillsByCourseId('course_math_01')).toHaveLength(4);
+    expect(await courseRepository.getSkillsByCourseId('course_math_01')).toHaveLength(16);
     const [placementQuestion] = await courseRepository.getPlacementQuestions('course_math_01');
     expect(placementQuestion).toBeTruthy();
 
     const lesson = await lessonRepository.getLessonById('lesson_math_functions_01');
     expect(lesson).toBeTruthy();
     expect(await lessonRepository.getLessonByCourseAndSkill('course_math_01', 'skill_math_functions')).toBeTruthy();
-    expect(await lessonRepository.getBaseRoadmapNodes('course_math_01')).toHaveLength(4);
+    expect(await lessonRepository.getBaseRoadmapNodes('course_math_01')).toHaveLength(76);
     await lessonRepository.saveLesson({ ...lesson!, id: 'demo_runtime_lesson' });
     expect(await lessonRepository.getLessonById('demo_runtime_lesson')).toMatchObject({ id: 'demo_runtime_lesson' });
 

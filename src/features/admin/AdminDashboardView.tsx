@@ -29,6 +29,8 @@ import {
   AdminQuestionRecord,
 } from '../../data/services/AdminContentService';
 import { Course } from '../../domain/entities/Course';
+import type { LessonStep, LessonStepType } from '../../domain/entities/Lesson';
+import type { Question } from '../../domain/entities/Question';
 import { Skill } from '../../domain/entities/Skill';
 import { downloadCsv } from '@/core/utils/csv';
 
@@ -265,13 +267,115 @@ export const AdminDashboardView: React.FC<AdminDashboardViewProps> = ({ initialT
     }
   };
 
+  const buildDefaultLessonSteps = (courseId: string, skillId: string): LessonStep[] => [
+    {
+      id: `step_${Date.now()}_1`,
+      stepNumber: 1,
+      type: 'concept',
+      title: 'Asosiy tuşunça',
+      content: '',
+    },
+    {
+      id: `step_${Date.now()}_2`,
+      stepNumber: 2,
+      type: 'interactive_question',
+      title: 'Bilimni tekşiriş',
+      content: 'Töğri javobni tanlang.',
+      interactiveQuestion: {
+        id: `q_step_${Date.now()}_2`,
+        courseId,
+        skillId,
+        text: '',
+        options: ['Variant A', 'Variant B', 'Variant C', 'Variant D'],
+        correctIndex: 0,
+        difficulty: 'medium',
+        explanation: '',
+      },
+    },
+  ];
+
+  const buildDefaultReinforcement = (lessonId: string, courseId: string, skillId: string): Question => ({
+    id: `q_reinf_${lessonId}`,
+    courseId,
+    skillId,
+    text: 'Mavzuni mustahkamlaş savoli',
+    options: ['Ha, töliq', 'Qisman', 'Yana takrorlaş kerak', 'Boşqatdan'],
+    correctIndex: 0,
+    difficulty: 'medium',
+    explanation: 'Mustahkamlaş savoli',
+  });
+
   // Handlers for Lessons CMS
   const handleSaveLesson = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!lessonForm.title?.trim() || !lessonForm.skillId) return;
+    const targetCourseId = lessonForm.courseId || 'course_math_01';
+    const targetSkillId = lessonForm.skillId;
+    const steps = (lessonForm.steps ?? []).map((step, index) => {
+      if (step.type === 'interactive_question' || step.interactiveQuestion) {
+        const q = step.interactiveQuestion ?? {
+          id: `q_step_${Date.now()}_${index + 1}`,
+          courseId: targetCourseId,
+          skillId: targetSkillId,
+          text: step.title || 'Savol',
+          options: ['Variant A', 'Variant B', 'Variant C', 'Variant D'],
+          correctIndex: 0,
+          difficulty: 'medium' as const,
+          explanation: '',
+        };
+        const opts = q.options.length >= 2 ? q.options : ['Variant A', 'Variant B', 'Variant C', 'Variant D'];
+        const correctIdx = typeof q.correctIndex === 'number' ? q.correctIndex : 0;
+        if (!Number.isInteger(correctIdx) || correctIdx < 0 || correctIdx >= opts.length) {
+          throw new Error(`${index + 1}-qadam: töğri javob indeksi 0..${opts.length - 1} oraligida bölişi kerak.`);
+        }
+        return {
+          ...step,
+          stepNumber: index + 1,
+          interactiveQuestion: {
+            ...q,
+            courseId: targetCourseId,
+            skillId: targetSkillId,
+            options: opts,
+            correctIndex: correctIdx,
+          },
+        };
+      }
+      return { ...step, stepNumber: index + 1 };
+    });
+    const reinf = lessonForm.reinforcementExercise
+      ? {
+          ...lessonForm.reinforcementExercise,
+          courseId: targetCourseId,
+          skillId: targetSkillId,
+          correctIndex:
+            typeof lessonForm.reinforcementExercise.correctIndex === 'number'
+              ? lessonForm.reinforcementExercise.correctIndex
+              : 0,
+        }
+      : buildDefaultReinforcement(lessonForm.id || `lesson_${Date.now()}`, targetCourseId, targetSkillId);
+
+    if (
+      reinf &&
+      Array.isArray(reinf.options) &&
+      reinf.options.length > 0 &&
+      (!Number.isInteger(reinf.correctIndex) || reinf.correctIndex! < 0 || reinf.correctIndex! >= reinf.options.length)
+    ) {
+      setStatusMsg({
+        text: `Mustahkamlaş savolida töğri javob indeksi 0..${reinf.options.length - 1} oraligida bölişi kerak.`,
+        isError: true,
+      });
+      return;
+    }
+
     setIsSubmitting(true);
     try {
-      await adminContentService.saveLesson(lessonForm);
+      await adminContentService.saveLesson({
+        ...lessonForm,
+        courseId: targetCourseId,
+        skillId: targetSkillId,
+        steps: steps.length > 0 ? steps : buildDefaultLessonSteps(targetCourseId, targetSkillId),
+        reinforcementExercise: reinf,
+      });
       refresh();
       setShowLessonModal(false);
       setStatusMsg({ text: t('admin.lessonSaved'), isError: false });
@@ -664,15 +768,19 @@ export const AdminDashboardView: React.FC<AdminDashboardViewProps> = ({ initialT
               variant="primary"
               size="sm"
               onClick={() => {
+                const newId = `lesson_${Date.now()}`;
+                const targetCourse = selectedCourseFilter || 'course_math_01';
                 setLessonForm({
-                  id: `lesson_${Date.now()}`,
-                  courseId: selectedCourseFilter || 'course_math_01',
+                  id: newId,
+                  courseId: targetCourse,
                   skillId: '',
                   title: '',
                   summary: '',
                   estimatedMinutes: 15,
                   isPublished: true,
                   isArchived: false,
+                  steps: buildDefaultLessonSteps(targetCourse, ''),
+                  reinforcementExercise: buildDefaultReinforcement(newId, targetCourse, ''),
                 });
                 setShowLessonModal(true);
               }}
@@ -968,6 +1076,7 @@ export const AdminDashboardView: React.FC<AdminDashboardViewProps> = ({ initialT
                     <option value="english">{t('dashboard.english')}</option>
                     <option value="it">{t('admin.computerLiteracy')}</option>
                     <option value="logic">{t('admin.logic')}</option>
+                    <option value="physics">Fizika</option>
                     <option value="other">{t('admin.other')}</option>
                   </select>
                 </div>
@@ -1158,6 +1267,225 @@ export const AdminDashboardView: React.FC<AdminDashboardViewProps> = ({ initialT
                     </select>
                   </div>
                 </div>
+
+                {/* Steps & Question Editor */}
+                <div
+                  data-testid="admin-lesson-steps-editor"
+                  className="space-y-2.5 rounded-xl border border-border bg-secondary/20 p-3"
+                >
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="font-bold text-foreground">
+                      Dars qadamlari va savollar ({(lessonForm.steps ?? []).length})
+                    </span>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        const existing = lessonForm.steps ?? [];
+                        const nextNum = existing.length + 1;
+                        setLessonForm({
+                          ...lessonForm,
+                          steps: [
+                            ...existing,
+                            {
+                              id: `step_${Date.now()}_${nextNum}`,
+                              stepNumber: nextNum,
+                              type: 'concept',
+                              title: `${nextNum}-qadam`,
+                              content: '',
+                            },
+                          ],
+                        });
+                      }}
+                      className="cursor-pointer rounded-lg border border-border bg-paper px-2.5 py-1 text-[11px] font-bold text-brand hover:bg-sand"
+                    >
+                      + Qadam qöşiş
+                    </button>
+                  </div>
+
+                  <div className="max-h-72 space-y-2.5 overflow-y-auto pr-1">
+                    {(lessonForm.steps ?? []).map((step, sIdx) => {
+                      const updateStep = (patch: Partial<LessonStep>) => {
+                        const nextSteps = (lessonForm.steps ?? []).map((item, idx) =>
+                          idx === sIdx ? { ...item, ...patch } : item,
+                        );
+                        setLessonForm({ ...lessonForm, steps: nextSteps });
+                      };
+                      const ensureQuestion = (): Question =>
+                        step.interactiveQuestion ?? {
+                          id: `q_step_${Date.now()}_${sIdx + 1}`,
+                          courseId: lessonForm.courseId || 'course_math_01',
+                          skillId: lessonForm.skillId || '',
+                          text: '',
+                          options: ['Variant A', 'Variant B', 'Variant C', 'Variant D'],
+                          correctIndex: 0,
+                          difficulty: 'medium',
+                          explanation: '',
+                        };
+                      const q = step.interactiveQuestion;
+                      return (
+                        <div key={step.id || sIdx} className="space-y-2 rounded-xl border border-border bg-paper p-2.5">
+                          <div className="flex flex-wrap items-center justify-between gap-2">
+                            <span className="font-mono text-[11px] font-bold text-brand">#{sIdx + 1}</span>
+                            <select
+                              aria-label={`${sIdx + 1}-qadam turi`}
+                              value={step.type}
+                              onChange={(e) => {
+                                const nextType = e.target.value as LessonStepType;
+                                updateStep({
+                                  type: nextType,
+                                  interactiveQuestion:
+                                    nextType === 'interactive_question' ? ensureQuestion() : step.interactiveQuestion,
+                                });
+                              }}
+                              className="rounded-lg border border-border bg-secondary/50 px-2 py-1 text-[11px] outline-none"
+                            >
+                              <option value="concept">Nazariya (concept)</option>
+                              <option value="visual_example">Misol (visual_example)</option>
+                              <option value="formula">Formula (formula)</option>
+                              <option value="interactive_question">Test savoli (interactive_question)</option>
+                            </select>
+                            {(lessonForm.steps ?? []).length > 1 && (
+                              <button
+                                type="button"
+                                onClick={() => {
+                                  const nextSteps = (lessonForm.steps ?? [])
+                                    .filter((_, idx) => idx !== sIdx)
+                                    .map((item, idx) => ({ ...item, stepNumber: idx + 1 }));
+                                  setLessonForm({ ...lessonForm, steps: nextSteps });
+                                }}
+                                className="cursor-pointer rounded-lg px-2 py-0.5 text-[11px] font-bold text-coral hover:bg-coral/10"
+                              >
+                                Öçiriş
+                              </button>
+                            )}
+                          </div>
+                          <input
+                            type="text"
+                            value={step.title}
+                            onChange={(e) => updateStep({ title: e.target.value })}
+                            placeholder="Qadam sarlavhasi"
+                            className="w-full rounded-lg border border-border bg-secondary/40 px-2.5 py-1.5 outline-none font-semibold"
+                          />
+                          <textarea
+                            rows={2}
+                            value={step.content}
+                            onChange={(e) => updateStep({ content: e.target.value })}
+                            placeholder="Qadam matni..."
+                            className="w-full rounded-lg border border-border bg-secondary/40 px-2.5 py-1.5 outline-none"
+                          />
+                          {(step.type === 'interactive_question' || q) && (() => {
+                            const activeQ = ensureQuestion();
+                            const opts = activeQ.options.length >= 2 ? activeQ.options : ['Variant A', 'Variant B', 'Variant C', 'Variant D'];
+                            const activeCorrect = typeof activeQ.correctIndex === 'number' ? activeQ.correctIndex : 0;
+                            return (
+                              <div className="space-y-1.5 rounded-lg border border-brand/25 bg-sand/40 p-2">
+                                <input
+                                  type="text"
+                                  value={activeQ.text}
+                                  onChange={(e) =>
+                                    updateStep({ interactiveQuestion: { ...activeQ, text: e.target.value } })
+                                  }
+                                  placeholder="Savol matni"
+                                  className="w-full rounded-lg border border-border bg-paper px-2.5 py-1 outline-none font-semibold"
+                                />
+                                <div className="grid grid-cols-2 gap-1.5">
+                                  {opts.map((opt, optIdx) => (
+                                    <input
+                                      key={optIdx}
+                                      type="text"
+                                      value={opt}
+                                      onChange={(e) => {
+                                        const nextOpts = opts.map((v, i) => (i === optIdx ? e.target.value : v));
+                                        updateStep({ interactiveQuestion: { ...activeQ, options: nextOpts } });
+                                      }}
+                                      placeholder={`${String.fromCharCode(65 + optIdx)} variant`}
+                                      className="w-full rounded-lg border border-border bg-paper px-2 py-1 outline-none"
+                                    />
+                                  ))}
+                                </div>
+                                <div className="grid grid-cols-2 gap-1.5">
+                                  <select
+                                    aria-label={`${sIdx + 1}-qadam töğri javobi`}
+                                    value={activeCorrect}
+                                    onChange={(e) =>
+                                      updateStep({
+                                        interactiveQuestion: { ...activeQ, correctIndex: Number(e.target.value) },
+                                      })
+                                    }
+                                    className="rounded-lg border border-border bg-paper px-2 py-1 font-bold outline-none"
+                                  >
+                                    {opts.map((_, optIdx) => (
+                                      <option key={optIdx} value={optIdx}>
+                                        Töğri javob: {String.fromCharCode(65 + optIdx)} ({optIdx})
+                                      </option>
+                                    ))}
+                                  </select>
+                                  <input
+                                    type="text"
+                                    value={activeQ.explanation || ''}
+                                    onChange={(e) =>
+                                      updateStep({ interactiveQuestion: { ...activeQ, explanation: e.target.value } })
+                                    }
+                                    placeholder="Izoh"
+                                    className="w-full rounded-lg border border-border bg-paper px-2 py-1 outline-none"
+                                  />
+                                </div>
+                              </div>
+                            );
+                          })()}
+                        </div>
+                      );
+                    })}
+                  </div>
+
+                  {/* Reinforcement Exercise Editor */}
+                  {lessonForm.reinforcementExercise && (() => {
+                    const reinf = lessonForm.reinforcementExercise!;
+                    const opts = reinf.options.length >= 2 ? reinf.options : ['Ha, töliq', 'Qisman', 'Yana takrorlaş kerak', 'Boşqatdan'];
+                    const activeCorrect = typeof reinf.correctIndex === 'number' ? reinf.correctIndex : 0;
+                    const updateReinf = (patch: Partial<Question>) =>
+                      setLessonForm({ ...lessonForm, reinforcementExercise: { ...reinf, ...patch } });
+                    return (
+                      <div className="space-y-1.5 rounded-xl border border-border bg-paper p-2.5">
+                        <span className="block font-bold text-foreground">Mustahkamlaş savoli (correctIndex)</span>
+                        <input
+                          type="text"
+                          value={reinf.text}
+                          onChange={(e) => updateReinf({ text: e.target.value })}
+                          placeholder="Mustahkamlaş savoli matni"
+                          className="w-full rounded-lg border border-border bg-secondary/40 px-2.5 py-1 outline-none"
+                        />
+                        <div className="grid grid-cols-2 gap-1.5">
+                          {opts.map((opt, idx) => (
+                            <input
+                              key={idx}
+                              type="text"
+                              value={opt}
+                              onChange={(e) =>
+                                updateReinf({ options: opts.map((v, i) => (i === idx ? e.target.value : v)) })
+                              }
+                              placeholder={`${String.fromCharCode(65 + idx)} variant`}
+                              className="w-full rounded-lg border border-border bg-secondary/40 px-2 py-1 outline-none"
+                            />
+                          ))}
+                        </div>
+                        <select
+                          aria-label="Mustahkamlaş töğri javobi"
+                          value={activeCorrect}
+                          onChange={(e) => updateReinf({ correctIndex: Number(e.target.value) })}
+                          className="w-full rounded-lg border border-border bg-secondary/40 px-2 py-1 font-bold outline-none"
+                        >
+                          {opts.map((_, idx) => (
+                            <option key={idx} value={idx}>
+                              Töğri javob: {String.fromCharCode(65 + idx)} ({idx})
+                            </option>
+                          ))}
+                        </select>
+                      </div>
+                    );
+                  })()}
+                </div>
+
                 <div className="flex justify-end gap-2 pt-3">
                   <Button variant="ghost" type="button" onClick={() => setShowLessonModal(false)}>{t('courses.cancel')}</Button>
                   <Button variant="primary" type="submit" isLoading={isSubmitting}>{t('admin.saveLesson')}</Button>

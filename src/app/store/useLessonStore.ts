@@ -9,6 +9,7 @@ import { SubmitLessonAnswerUseCase, LessonAnswerResult } from '@/domain/usecases
 import { usePreferences } from '@/core/preferences/preferences';
 
 import { useLearnerStore } from '@/app/store/useLearnerStore';
+import { useRoadmapStore } from '@/app/store/useRoadmapStore';
 
 const aiService = new GeminiAITutorService();
 
@@ -103,11 +104,22 @@ export interface SelfAssessmentSnapshot {
   checkedIds: string[];
 }
 
+export const resolveLessonRequiredScore = (lessonId: string): number => {
+  const nodeScore = useRoadmapStore.getState().roadmap?.nodes.find(
+    (node) => node.targetLessonId === lessonId,
+  )?.requiredScore;
+  if (typeof nodeScore === 'number' && Number.isFinite(nodeScore) && nodeScore > 0 && nodeScore <= 100) {
+    return nodeScore;
+  }
+  return 80;
+};
+
 export const hasPassedRequiredQuestions = (
   lesson: Lesson,
   answeredQuestionIds: string[],
   attemptedQuestionIds: string[] = [],
   selfAssessmentByQuestionId: Record<string, SelfAssessmentSnapshot> = {},
+  requiredScore?: number,
 ): boolean => {
   const allowMultiSkill = isIntegratedEnglishLesson(lesson);
   if (!Array.isArray(lesson.steps) || lesson.steps.length === 0 || lesson.steps.some((step) =>
@@ -136,8 +148,12 @@ export const hasPassedRequiredQuestions = (
     lesson.courseId === 'course_physics_01' ||
     lesson.courseId === 'course_turkish_01'
   ) {
+    const thresholdPct =
+      typeof requiredScore === 'number' && Number.isFinite(requiredScore) && requiredScore > 0 && requiredScore <= 100
+        ? requiredScore
+        : resolveLessonRequiredScore(lesson.id);
     const correctCount = [...requiredIds].filter((id) => answeredQuestionIds.includes(id)).length;
-    return correctCount >= Math.ceil(requiredIds.size * 0.8);
+    return correctCount >= Math.ceil(requiredIds.size * (thresholdPct / 100));
   }
   return [...requiredIds].every((id) => hasText(id) && answeredQuestionIds.includes(id));
 };
@@ -484,11 +500,13 @@ export const useLessonStore = create<LessonState>((set, get) => ({
       });
       return;
     }
+    const requiredScorePct = resolveLessonRequiredScore(currentLesson.id);
     if (!currentLesson.requiresMastery && !hasPassedRequiredQuestions(
       currentLesson,
       get().answeredQuestionIds,
       get().attemptedQuestionIds,
       get().selfAssessmentByQuestionId,
+      requiredScorePct,
     )) {
       set({
         error:
@@ -497,7 +515,7 @@ export const useLessonStore = create<LessonState>((set, get) => ({
             : currentLesson.courseId === 'course_physics_01' ||
               currentLesson.courseId === 'course_computer_literacy_01' ||
               currentLesson.courseId === 'course_turkish_01'
-            ? 'Darsni yakunlash uchun sinov savollarining kamida 80 foiziga to‘g‘ri javob bering.'
+            ? `Darsni yakunlash uchun sinov savollarining kamida ${requiredScorePct} foiziga to‘g‘ri javob bering.`
             : 'Darsni yakunlaş uçun barça yaroqli sinov savollariga töğri javob bering. Savol yetişmasa, darsni qayta oçing.',
       });
       return;

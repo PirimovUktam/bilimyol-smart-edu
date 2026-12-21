@@ -53,7 +53,12 @@ export function LessonMediaPlayer({ media, accountId, lessonId }: {
   const [imageFailed, setImageFailed] = useState(false);
 
   const posterSrc = media.kind === 'image' ? media.source : media.posterImage;
-  const illustrationSrc = media.kind === 'image' ? media.source : media.posterImage;
+  const illustrationSrc =
+    media.kind === 'image'
+      ? media.source
+      : media.kind === 'audio'
+      ? media.posterImage
+      : undefined;
   const illustrationAlt = media.kind === 'image'
     ? (language === 'ru' ? media.altRu || media.alt : media.alt)
     : (media.posterAlt || media.title);
@@ -63,6 +68,20 @@ export function LessonMediaPlayer({ media, accountId, lessonId }: {
     setImageFailed(false);
     lastSavedBucket.current = -1;
   }, [media.source, posterSrc]);
+
+  useEffect(() => {
+    return () => {
+      const element = player.current;
+      if (!element) return;
+      try {
+        element.pause();
+        element.removeAttribute('src');
+        element.load?.();
+      } catch {
+        /* Ignore cleanup errors during rapid step navigation. */
+      }
+    };
+  }, [media.source]);
 
   const key = accountId ? 'bilimyol-media:' + JSON.stringify([accountId, lessonId, media.source]) : null;
 

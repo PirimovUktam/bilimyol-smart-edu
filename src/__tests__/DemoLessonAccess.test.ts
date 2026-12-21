@@ -12,18 +12,20 @@ describe('demo lesson access', () => {
   });
   afterEach(() => vi.unstubAllGlobals());
 
-  it('allows one lesson and revisiting it, then blocks another lesson', async () => {
+  it('allows one lesson and revisiting it, then blocks another lesson in the same course', async () => {
     const access = await import('@/core/runtime/demoLessonAccess');
-    expect(access.canStartDemoLesson('first')).toBe(true);
-    expect(access.markDemoLessonStarted('first')).toBe(true);
-    expect(access.canStartDemoLesson('first')).toBe(true);
-    expect(access.markDemoLessonStarted('second')).toBe(false);
+    expect(access.canStartDemoLesson('first', 'course_math_01')).toBe(true);
+    expect(access.markDemoLessonStarted('first', 'course_math_01')).toBe(true);
+    expect(access.canStartDemoLesson('first', 'course_math_01')).toBe(true);
+    expect(access.markDemoLessonStarted('second', 'course_math_01')).toBe(false);
   });
 
-  it('does not allow another course to restart the demo allowance', async () => {
+  it('tracks demo allowance per course so another subject opens its first lesson cleanly', async () => {
     const access = await import('@/core/runtime/demoLessonAccess');
-    access.markDemoLessonStarted('english-first');
-    expect(access.markDemoLessonStarted('computer-first')).toBe(false);
+    expect(access.markDemoLessonStarted('lesson_phys_01_01', 'course_physics_01')).toBe(true);
+    expect(access.markDemoLessonStarted('lesson_logic_starter', 'course_logic')).toBe(true);
+    expect(access.markDemoLessonStarted('lesson_computer_01_01', 'course_computer_literacy_01')).toBe(true);
+    expect(access.canStartDemoLesson('lesson_phys_01_02', 'course_physics_01')).toBe(false);
   });
 
   it('restores the allowed lesson after the module is reloaded', async () => {

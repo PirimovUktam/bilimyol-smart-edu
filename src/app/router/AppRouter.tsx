@@ -19,6 +19,7 @@ import { canStartDemoLesson, markDemoLessonStarted } from '@/core/runtime/demoLe
 import { hasStartedCourse } from '@/domain/personalization/learningStart';
 import { activeLearningTracker } from '@/core/services/ActiveLearningTracker';
 import { refreshWebPush } from '@/core/services/webPush';
+import { ArrowLeft } from 'lucide-react';
 import { Button } from '@/presentation/components/Button';
 import { CREATOR_TELEGRAM_URL } from '@/presentation/components/CreatorCredit';
 
@@ -291,16 +292,16 @@ export function AppRouter() {
   }, [tracking, courseId, trackLesson]);
 
   const startLesson = (id: string) => {
-    if (!isDemoMode || canStartDemoLesson(id)) void useLessonStore.getState().loadLesson(id);
+    if (!isDemoMode || canStartDemoLesson(id, courseId)) void useLessonStore.getState().loadLesson(id);
     navigate('lesson', id);
   };
   useEffect(() => {
-    if (isDemoMode && trackLesson) markDemoLessonStarted(trackLesson);
-  }, [isDemoMode, trackLesson]);
+    if (isDemoMode && trackLesson) markDemoLessonStarted(trackLesson, courseId);
+  }, [isDemoMode, trackLesson, courseId]);
 
   const demoLessonBlocked = Boolean(
     isDemoMode && view === 'lesson' && lessonId &&
-    !canStartDemoLesson(lessonId),
+    !canStartDemoLesson(lessonId, courseId),
   );
   const openAuthFromDemoGate = (destination: 'login' | 'register') => {
     void signOut().finally(() => {
@@ -333,6 +334,18 @@ export function AppRouter() {
               </Button>
               <Button variant="outline" onClick={() => openAuthFromDemoGate('login')}>
                 {t('auth.demoLessonGateLogin')}
+              </Button>
+            </div>
+            <div className="mt-4 flex justify-center">
+              <Button
+                variant="ghost"
+                size="sm"
+                data-testid="demo-gate-back-btn"
+                leftIcon={<ArrowLeft aria-hidden="true" className="size-4" />}
+                onClick={() => (activeCourse ? openRoadmap() : navigate('course-selection'))}
+                className="min-h-11"
+              >
+                {t('auth.demoLessonGateBack')}
               </Button>
             </div>
           </div>
@@ -386,7 +399,7 @@ export function AppRouter() {
           onNavigateAiTutor={() => navigate(hasUsableAuth ? 'ai-tutor' : 'login')}
           onNavigatePitch={() => navigate('pitch')} />;
       case 'game':
-        return <LazyCosmicRunnerView />;
+        return <LazyCosmicRunnerView onBack={() => navigate(hasUsableAuth ? home : 'welcome')} />;
       case 'login':
         return <LazyLoginView onNavigateRegister={() => navigate('register')} onNavigateForgotPassword={() => navigate('forgot-password')} />;
       case 'register':
