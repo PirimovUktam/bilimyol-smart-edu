@@ -62,24 +62,35 @@ export function computeTurkishPlacementCefr(
   const c1Acc = acc('C1', overall);
   const c2Acc = acc('C2', overall);
 
+  const order: TurkishPlacementCefrLevel[] = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+  const upToAcc = (maxTier: TurkishPlacementCefrLevel): number => {
+    const maxIdx = order.indexOf(maxTier);
+    let tierTotal = 0;
+    let tierCorrect = 0;
+    for (let i = 0; i <= maxIdx; i += 1) {
+      tierTotal += tierStats[order[i]].total;
+      tierCorrect += tierStats[order[i]].correct;
+    }
+    return tierTotal > 0 ? tierCorrect / tierTotal : overall;
+  };
+
   let placed: TurkishPlacementCefrLevel = 'A1';
   if (answered > 0) {
     if (tierStats.C2.total > 0 && overall >= 0.9 && c1Acc >= 0.7 && c2Acc >= 0.67) {
       placed = 'C2';
-    } else if (overall >= 0.88 && a1Acc >= 0.75 && b2Acc >= 0.65 && c1Acc >= 0.6) {
+    } else if (upToAcc('C1') >= 0.88 && a1Acc >= 0.75 && b2Acc >= 0.65 && c1Acc >= 0.6) {
       placed = 'C1';
-    } else if (overall >= 0.75 && a1Acc >= 0.65 && b1Acc >= 0.6 && b2Acc >= 0.5) {
+    } else if (upToAcc('B2') >= 0.75 && a1Acc >= 0.65 && b1Acc >= 0.6 && b2Acc >= 0.5) {
       placed = 'B2';
-    } else if (overall >= 0.6 && a1Acc >= 0.6 && a2Acc >= 0.5 && b1Acc >= 0.45) {
+    } else if (upToAcc('B1') >= 0.6 && a1Acc >= 0.6 && a2Acc >= 0.5 && b1Acc >= 0.45) {
       placed = 'B1';
-    } else if (overall >= 0.4 && a1Acc >= 0.5) {
+    } else if (upToAcc('A2') >= 0.5 && a1Acc >= 0.5) {
       placed = 'A2';
     } else {
       placed = 'A1';
     }
   }
 
-  const order: TurkishPlacementCefrLevel[] = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
   const atLeast = (current: TurkishPlacementCefrLevel, floor: TurkishPlacementCefrLevel) =>
     order.indexOf(current) >= order.indexOf(floor) ? current : floor;
 

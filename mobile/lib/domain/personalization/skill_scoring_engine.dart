@@ -335,9 +335,20 @@ class SkillScoringEngine {
       }
     }
 
+    const order = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
     final overall = total > 0 ? correct / total : 0.0;
     double acc(String t) =>
         (tierTotal[t] ?? 0) > 0 ? (tierCorrect[t] ?? 0) / tierTotal[t]! : overall;
+    double upToAcc(String maxTier) {
+      final maxIdx = order.indexOf(maxTier);
+      var t = 0;
+      var c = 0;
+      for (var i = 0; i <= maxIdx; i++) {
+        t += tierTotal[order[i]] ?? 0;
+        c += tierCorrect[order[i]] ?? 0;
+      }
+      return t > 0 ? c / t : overall;
+    }
 
     var placed = 'A1';
     if (total > 0) {
@@ -346,27 +357,26 @@ class SkillScoringEngine {
           acc('C1') >= 0.70 &&
           acc('C2') >= 0.67) {
         placed = 'C2';
-      } else if (overall >= 0.88 &&
+      } else if (upToAcc('C1') >= 0.88 &&
           acc('A1') >= 0.75 &&
           acc('B2') >= 0.65 &&
           acc('C1') >= 0.6) {
         placed = 'C1';
-      } else if (overall >= 0.75 &&
+      } else if (upToAcc('B2') >= 0.75 &&
           acc('A1') >= 0.65 &&
           acc('B1') >= 0.6 &&
           acc('B2') >= 0.5) {
         placed = 'B2';
-      } else if (overall >= 0.6 &&
+      } else if (upToAcc('B1') >= 0.6 &&
           acc('A1') >= 0.6 &&
           acc('A2') >= 0.5 &&
           acc('B1') >= 0.45) {
         placed = 'B1';
-      } else if (overall >= 0.4 && acc('A1') >= 0.5) {
+      } else if (upToAcc('A2') >= 0.5 && acc('A1') >= 0.5) {
         placed = 'A2';
       }
     }
 
-    const order = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
     String atLeast(String cur, String floor) =>
         order.indexOf(cur) >= order.indexOf(floor) ? cur : floor;
 

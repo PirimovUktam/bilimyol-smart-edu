@@ -21935,7 +21935,7 @@
       ],
       "title": "A1 Yakuniy Nazorat · Ilk Qadamlar va Kundalik Muloqot",
       "titleRu": "Итоговый контроль A1 · Первые шаги и повседневное общение",
-      "estimatedMinutes": 12,
+      "estimatedMinutes": 15,
       "summary": "A1 modulidagi 6 ko‘nikma (tinglash, o‘qish, grammatika, lug‘at, gapirish, yozish) bo‘yicha yakuniy tekshiruv.",
       "summaryRu": "Итоговая проверка по 6 навыкам модуля A1 (аудирование, чтение, грамматика, лексика, говорение, письмо).",
       "officialCefrDisclaimerUz": "Bu natija BilimYo‘l ichki bosqich tekshiruvi bo‘lib, rasmiy CEFR yoki TYS sertifikatini bermaydi.",
@@ -21968,8 +21968,8 @@
           "id": "lesson_tr_a1_99_s02_q",
           "stepNumber": 2,
           "type": "interactive_question",
-          "title": "2. Sinov savoli (1/6)",
-          "titleRu": "2. Задание (1/6)",
+          "title": "2. Sinov savoli (1/8)",
+          "titleRu": "2. Задание (1/8)",
           "content": "Audiodialogga ko‘ra Emel jami qancha to‘ladi va qaysi usulda to‘lov qildi?",
           "contentRu": "Сколько всего заплатила Эмель в аудиодиалоге и каким способом?",
           "interactiveQuestion": {
@@ -22009,8 +22009,8 @@
           "id": "lesson_tr_a1_99_s03_q",
           "stepNumber": 3,
           "type": "interactive_question",
-          "title": "3. Sinov savoli (2/6)",
-          "titleRu": "3. Задание (2/6)",
+          "title": "3. Sinov savoli (2/8)",
+          "titleRu": "3. Задание (2/8)",
           "content": "E’longa ko‘ra A1 turk tili darslari qaysi kunlari va qaysi xonada bo‘lib o‘tadi?",
           "contentRu": "По каким дням и в какой аудитории проходят уроки A1 согласно объявлению?",
           "interactiveQuestion": {
@@ -22037,8 +22037,8 @@
           "id": "lesson_tr_a1_99_s04_q",
           "stepNumber": 4,
           "type": "interactive_question",
-          "title": "4. Sinov savoli (3/6)",
-          "titleRu": "4. Задание (3/6)",
+          "title": "4. Sinov savoli (3/8)",
+          "titleRu": "4. Задание (3/8)",
           "content": "«Shkafda yangi daftarlar bor» gapida FıSTıKÇı ŞaHaP va 2-yo‘nalishli unli uyg‘unligi to‘g‘ri qo‘llangan variantni tanlang:",
           "contentRu": "Выберите верный вариант «В шкафу есть новые тетради» с учётом FıSTıKÇı ŞaHaP и гармонии гласных:",
           "interactiveQuestion": {
@@ -22064,8 +22064,8 @@
           "id": "lesson_tr_a1_99_s05_q",
           "stepNumber": 5,
           "type": "interactive_question",
-          "title": "5. Sinov savoli (4/6)",
-          "titleRu": "5. Задание (4/6)",
+          "title": "5. Sinov savoli (4/8)",
+          "titleRu": "5. Задание (4/8)",
           "content": "«Men har kuni universitetda uch soat dars qilaman va kechqurun uyda dam olaman» gapida qaysi fe’l juftligi eng tabiiy?",
           "contentRu": "Какая пара глаголов естественнее всего передаёт «занимаюсь в университете и отдыхаю дома»?",
           "interactiveQuestion": {
@@ -22091,8 +22091,8 @@
           "id": "lesson_tr_a1_99_s06_q",
           "stepNumber": 6,
           "type": "interactive_question",
-          "title": "6. Sinov savoli (5/6)",
-          "titleRu": "6. Задание (5/6)",
+          "title": "6. Sinov savoli (5/8)",
+          "titleRu": "6. Задание (5/8)",
           "content": "Do‘konda kassirning «Yana biror istakingiz bormi?» savoliga xushmuomala A1 javobni tanlang:",
           "contentRu": "Выберите вежливый ответ кассиру на вопрос «Желаете ли ещё что-нибудь?»:",
           "interactiveQuestion": {
@@ -22122,8 +22122,8 @@
           "id": "lesson_tr_a1_99_s07_q",
           "stepNumber": 7,
           "type": "interactive_question",
-          "title": "7. Sinov savoli (6/6)",
-          "titleRu": "7. Задание (6/6)",
+          "title": "7. Sinov savoli (6/8)",
+          "titleRu": "7. Задание (6/8)",
           "content": "«Men har kuni ertalab issiq choy ichyapman/ichaman» gapini «içmek» fe’lining -iyor (ben) shakli bilan to‘ldiring:",
           "contentRu": "Заполните пропуск формой настоящего времени (-iyor, 1-е лицо ед. ч.) от глагола «içmek»:",
           "interactiveQuestion": {
@@ -22144,11 +22144,98 @@
           }
         },
         {
-          "id": "lesson_tr_a1_99_s99_summary",
+          "id": "lesson_tr_a1_99_s08_q",
           "stepNumber": 8,
+          "type": "interactive_question",
+          "title": "8. Sinov savoli (7/8)",
+          "titleRu": "8. Задание (7/8)",
+          "content": "A1 Yakuniy yozish (kamida 30 so‘z): Turkiyalik yangi do‘stingizga o‘zingiz, yashayotgan mahallangiz va odatiy ish kuningiz haqida kamida 30 so‘zlik qisqa tanishuv xati yozing. Kasbingiz yoki o‘qishingiz, «var/yok», o‘rin kelishigi (-da/-ta) va «-iyor» zamonidan foydalaning.",
+          "contentRu": "Итоговое письмо A1 (минимум 30 слов): Напишите короткое письмо-знакомство (не менее 30 слов) новому другу из Турции о себе, своём районе и обычном буднем дне. Используйте профессию/учёбу, «var/yok», местный падеж (-da/-ta) и настоящее время «-iyor».",
+          "interactiveQuestion": {
+            "id": "q_tr_a1_99_write_prod",
+            "courseId": "course_turkish_01",
+            "skillId": "skill_tr_speaking",
+            "skillDomain": "writing",
+            "cefrLevel": "A1",
+            "text": "A1 Yakuniy yozish (kamida 30 so‘z): Turkiyalik yangi do‘stingizga o‘zingiz, yashayotgan mahallangiz va odatiy ish kuningiz haqida kamida 30 so‘zlik qisqa tanishuv xati yozing. Kasbingiz yoki o‘qishingiz, «var/yok», o‘rin kelishigi (-da/-ta) va «-iyor» zamonidan foydalaning.",
+            "textRu": "Итоговое письмо A1 (минимум 30 слов): Напишите короткое письмо-знакомство (не менее 30 слов) новому другу из Турции о себе, своём районе и обычном буднем дне. Используйте профессию/учёбу, «var/yok», местный падеж (-da/-ta) и настоящее время «-iyor».",
+            "contextSnippet": "A1 Yazma Görevi (En az 30 sözcük): Türkiye'den yeni bir arkadaşınıza kendinizi, mahallenizi ve sıradan bir gününüzü anlatan kısa bir mesaj yazınız.",
+            "questionType": "writing_prompt",
+            "evaluationMode": "self_assessed",
+            "options": [],
+            "sampleResponse": "Merhaba! Benim adım Dilnoza, yirmi iki yaşındayım ve üniversitede mimarlık okuyorum. Semerkant'ta küçük ama çok sakin bir mahallede oturuyorum. Evimizin yanında güzel bir park ve küçük bir fırın var ama büyük bir alışveriş merkezi yok. Her sabah saat 07.30'da kalkıyorum, kahvaltı yapıyorum ve otobüsle okula gidiyorum. Akşamları evde çay içiyorum, biraz Türkçe çalışıyorum ve dinleniyorum.",
+            "minWords": 30,
+            "rubricCriteria": [
+              {
+                "id": "crit_tr_a1_99_w1",
+                "labelUz": "Hajm va mazmun: kamida 30 so‘z, o‘zini tanishtirish, mahalla tasviri va kun tartibi qamrab olingan",
+                "labelRu": "Объём и содержание: не менее 30 слов, есть представление о себе, описание района и распорядка дня"
+              },
+              {
+                "id": "crit_tr_a1_99_w2",
+                "labelUz": "A1 grammatikasi: «-iyor» hozirgi zamon, «var/yok» va o‘rin kelishigi (-da/-ta) unli uyg‘unligi bilan to‘g‘ri qo‘llangan",
+                "labelRu": "Грамматика A1: верно использованы настоящее время «-iyor», «var/yok» и местный падеж (-da/-ta)"
+              },
+              {
+                "id": "crit_tr_a1_99_w3",
+                "labelUz": "Tabiiy A1 lug‘at va turkcha harflar (ç, ğ, ı, İ, ö, ş, ü) imlosi to‘g‘ri saqlangan",
+                "labelRu": "Естественная лексика A1 и верная турецкая орфография (ç, ğ, ı, İ, ö, ş, ü)"
+              }
+            ],
+            "selfAssessmentNoticeUz": "Mustaqil mashq va o‘zini baholash rubrikasi. Rasmiy TYS/CEFR sertifikatini bermaydi.",
+            "selfAssessmentNoticeRu": "Самостоятельная практика с критериями самооценки. Не заменяет официальный сертификат TYS/CEFR.",
+            "difficulty": "easy"
+          }
+        },
+        {
+          "id": "lesson_tr_a1_99_s09_q",
+          "stepNumber": 9,
+          "type": "interactive_question",
+          "title": "9. Sinov savoli (8/8)",
+          "titleRu": "9. Задание (8/8)",
+          "content": "A1 Yakuniy gapirish: Mahalladagi kichik qahvaxonada o‘zingiz va do‘stingiz uchun nonushta hamda ichimlik buyurtma qiling, jami narxini so‘rang va karta bilan to‘lashni xushmuomalalik bilan ayting.",
+          "contentRu": "Итоговое говорение A1: В небольшом районном кафе закажите завтрак и напитки для себя и друга, спросите общую сумму и вежливо попросите оплатить картой.",
+          "interactiveQuestion": {
+            "id": "q_tr_a1_99_speak_prod",
+            "courseId": "course_turkish_01",
+            "skillId": "skill_tr_speaking",
+            "skillDomain": "speaking",
+            "cefrLevel": "A1",
+            "text": "A1 Yakuniy gapirish: Mahalladagi kichik qahvaxonada o‘zingiz va do‘stingiz uchun nonushta hamda ichimlik buyurtma qiling, jami narxini so‘rang va karta bilan to‘lashni xushmuomalalik bilan ayting.",
+            "textRu": "Итоговое говорение A1: В небольшом районном кафе закажите завтрак и напитки для себя и друга, спросите общую сумму и вежливо попросите оплатить картой.",
+            "contextSnippet": "A1 Konuşma Görevi: Mahallenizdeki küçük bir kafede kendiniz ve arkadaşınız için yiyecek ve içecek sipariş ediniz, toplam fiyatı sorunuz ve kartla ödemek istediğinizi kibarca söyleyiniz.",
+            "questionType": "speaking_prompt",
+            "evaluationMode": "self_assessed",
+            "options": [],
+            "sampleResponse": "Günaydın! İki kişiyiz; iki peynirli börek, bir sade poğaça, bir fincan Türk kahvesi ve bir bardak sıcak çay alabilir miyiz? Bunlar toplam ne kadar tutuyor? Çok teşekkür ederim, kartla ödeyebilir miyim? Kolay gelsin!",
+            "rubricCriteria": [
+              {
+                "id": "crit_tr_a1_99_s1",
+                "labelUz": "Vazifa to‘liqligi: salomlashuv, 2 kishilik buyurtma, narx so‘rash va karta bilan to‘lash aytilgan",
+                "labelRu": "Полнота задачи: есть приветствие, заказ на двоих, вопрос о цене и просьба оплатить картой"
+              },
+              {
+                "id": "crit_tr_a1_99_s2",
+                "labelUz": "Xushmuomalalik: «alabilir miyiz? / ödeyebilir miyim?», «teşekkür ederim», «kolay gelsin» iboralari o‘rinli qo‘llangan",
+                "labelRu": "Вежливость: уместно использованы «alabilir miyiz? / ödeyebilir miyim?», «teşekkür ederim», «kolay gelsin»"
+              },
+              {
+                "id": "crit_tr_a1_99_s3",
+                "labelUz": "Aniq talaffuz va o‘lchov so‘zlari: «bir fincan», «bir bardak», «ne kadar tutuyor?» tabiiy aytilgan",
+                "labelRu": "Чёткое произношение и счётные слова: «bir fincan», «bir bardak», «ne kadar tutuyor?»"
+              }
+            ],
+            "selfAssessmentNoticeUz": "Mustaqil mashq va o‘zini baholash rubrikasi. Rasmiy TYS/CEFR sertifikatini bermaydi.",
+            "selfAssessmentNoticeRu": "Самостоятельная практика с критериями самооценки. Не заменяет официальный сертификат TYS/CEFR.",
+            "difficulty": "easy"
+          }
+        },
+        {
+          "id": "lesson_tr_a1_99_s99_summary",
+          "stepNumber": 10,
           "type": "concept",
-          "title": "8. CEFR A1 bosqich yakuni",
-          "titleRu": "8. Итоги этапа CEFR A1",
+          "title": "10. CEFR A1 bosqich yakuni",
+          "titleRu": "10. Итоги этапа CEFR A1",
           "content": "Quyida CEFR A1 bosqichi bo‘yicha ko‘nikmalar kesimidagi natijangiz ko‘rsatilgan. Bu ichki bosqich tekshiruvi bo‘lib, TYS sertifikat darajasini anglatmaydi.",
           "contentRu": "Ниже показана статистика по навыкам за этап CEFR A1. Это внутренняя проверка этапа (не оценка сертификата TYS)."
         }
@@ -22180,7 +22267,7 @@
         "reviewStatus": "published",
         "editorial": {
           "aiQaStatus": "passed",
-          "aiQaVersion": "turkish-ai-qa-2026-12-19",
+          "aiQaVersion": "turkish-expansion-ai-qa-2026-12-20",
           "aiFindingsFixed": 6,
           "humanReviewStatus": "pending",
           "humanReviewer": null,
@@ -45282,7 +45369,7 @@
       ],
       "title": "A2 Yakuniy Nazorat · O‘tgan va Kelasi Zamon, Kelishiklar, Sayohat",
       "titleRu": "Итоговый контроль A2 · Прошедшее и будущее время, падежи, путешествия",
-      "estimatedMinutes": 12,
+      "estimatedMinutes": 16,
       "summary": "A2 modulidagi -dı o‘tgan zamon, -(y)acak kelasi zamon, kelishiklar (-i/-e/-den), taqqoslash (daha/en) va kundalik xizmatlar bo‘yicha yakuniy test.",
       "summaryRu": "Итоговый тест модуля A2: прошедшее время (-dı), будущее (-(y)acak), падежи, сравнение и бытовые ситуации.",
       "officialCefrDisclaimerUz": "Bu natija BilimYo‘l ichki bosqich tekshiruvi bo‘lib, rasmiy CEFR yoki TYS sertifikatini bermaydi.",
@@ -45315,8 +45402,8 @@
           "id": "lesson_tr_a2_99_s02_q",
           "stepNumber": 2,
           "type": "interactive_question",
-          "title": "2. Sinov savoli (1/6)",
-          "titleRu": "2. Задание (1/6)",
+          "title": "2. Sinov savoli (1/8)",
+          "titleRu": "2. Задание (1/8)",
           "content": "Audiodialogga ko‘ra Emel nega samolyot chiptasini tanladi?",
           "contentRu": "Почему Эмель в аудиодиалоге выбрала авиабилет?",
           "interactiveQuestion": {
@@ -45356,8 +45443,8 @@
           "id": "lesson_tr_a2_99_s03_q",
           "stepNumber": 3,
           "type": "interactive_question",
-          "title": "3. Sinov savoli (2/6)",
-          "titleRu": "3. Задание (2/6)",
+          "title": "3. Sinov savoli (2/8)",
+          "titleRu": "3. Задание (2/8)",
           "content": "Poliklinika eslatmasiga ko‘ra bemor qabuldan qancha oldin kelishi va retsept bo‘yicha dorilarni necha kun ichida dorixonadan olishi kerak?",
           "contentRu": "За сколько минут до приёма нужно прийти и в течение скольких рабочих дней получить лекарство по рецепту?",
           "interactiveQuestion": {
@@ -45384,8 +45471,8 @@
           "id": "lesson_tr_a2_99_s04_q",
           "stepNumber": 4,
           "type": "interactive_question",
-          "title": "4. Sinov savoli (3/6)",
-          "titleRu": "4. Задание (3/6)",
+          "title": "4. Sinov savoli (3/8)",
+          "titleRu": "4. Задание (3/8)",
           "content": "«Kecha opamga kitob berdim, ertaga birga bog‘ga boramiz» gapida ünsüz yumuşaması (k→ğ, p→b) va zamonlar to‘g‘ri berilgan variantni tanlang:",
           "contentRu": "Выберите верный вариант «Вчера я дал сестре книгу, завтра вместе пойдём в парк»:",
           "interactiveQuestion": {
@@ -45411,8 +45498,8 @@
           "id": "lesson_tr_a2_99_s05_q",
           "stepNumber": 5,
           "type": "interactive_question",
-          "title": "5. Sinov savoli (4/6)",
-          "titleRu": "5. Задание (4/6)",
+          "title": "5. Sinov savoli (4/8)",
+          "titleRu": "5. Задание (4/8)",
           "content": "«Avtobusdan keyingi bekatda tushaman» gapida «tushmoq» uchun qaysi turkcha fe’l to‘g‘ri qo‘llanadi?",
           "contentRu": "Какой турецкий глагол используется для «выйти из автобуса» (не путать с ложным другом)?",
           "interactiveQuestion": {
@@ -45438,8 +45525,8 @@
           "id": "lesson_tr_a2_99_s06_q",
           "stepNumber": 6,
           "type": "interactive_question",
-          "title": "6. Sinov savoli (5/6)",
-          "titleRu": "6. Задание (5/6)",
+          "title": "6. Sinov savoli (5/8)",
+          "titleRu": "6. Задание (5/8)",
           "content": "Yo‘l so‘ragan sayyohga aniq A2 yo‘nalish beruvchi javobni tanlang:",
           "contentRu": "Выберите ясный ответ с указанием маршрута уровня A2:",
           "interactiveQuestion": {
@@ -45469,8 +45556,8 @@
           "id": "lesson_tr_a2_99_s07_q",
           "stepNumber": 7,
           "type": "interactive_question",
-          "title": "7. Sinov savoli (6/6)",
-          "titleRu": "7. Задание (6/6)",
+          "title": "7. Sinov savoli (6/8)",
+          "titleRu": "7. Задание (6/8)",
           "content": "«Do‘stimdan manzilni so‘radim va yangi ishni boshladim» gapidagi o‘zbekcha kelishik ko‘chishi (-dan / -ni) ni turkcha fe’l rejimiga (-e) moslab tuzating:",
           "contentRu": "Исправьте ошибки падежного управления глаголов «sormak» и «başlamak»:",
           "interactiveQuestion": {
@@ -45494,11 +45581,98 @@
           }
         },
         {
-          "id": "lesson_tr_a2_99_s99_summary",
+          "id": "lesson_tr_a2_99_s08_q",
           "stepNumber": 8,
+          "type": "interactive_question",
+          "title": "8. Sinov savoli (7/8)",
+          "titleRu": "8. Задание (7/8)",
+          "content": "A2 Yakuniy yozish (kamida 50 so‘z): Do‘stingizga o‘tgan dam olish kuni borgan shahar sayohatingiz haqida kamida 50 so‘zlik turkcha xabar yozing. O‘tgan zamon (-dı), ikki joyni qiyoslash («-dan daha» va «en»), transport hamda kelasi oy rejangizni (-(y)acak) qo‘shing.",
+          "contentRu": "Итоговое письмо A2 (минимум 50 слов): Напишите другу сообщение на турецком (не менее 50 слов) о поездке в другой город на прошлых выходных. Используйте прошедшее время (-dı), сравнение двух мест («-dan daha» и «en»), транспорт и планы на следующий месяц (-(y)acak).",
+          "interactiveQuestion": {
+            "id": "q_tr_a2_99_write_prod",
+            "courseId": "course_turkish_01",
+            "skillId": "skill_tr_grammar",
+            "skillDomain": "writing",
+            "cefrLevel": "A2",
+            "text": "A2 Yakuniy yozish (kamida 50 so‘z): Do‘stingizga o‘tgan dam olish kuni borgan shahar sayohatingiz haqida kamida 50 so‘zlik turkcha xabar yozing. O‘tgan zamon (-dı), ikki joyni qiyoslash («-dan daha» va «en»), transport hamda kelasi oy rejangizni (-(y)acak) qo‘shing.",
+            "textRu": "Итоговое письмо A2 (минимум 50 слов): Напишите другу сообщение на турецком (не менее 50 слов) о поездке в другой город на прошлых выходных. Используйте прошедшее время (-dı), сравнение двух мест («-dan daha» и «en»), транспорт и планы на следующий месяц (-(y)acak).",
+            "contextSnippet": "A2 Yazma Görevi (En az 50 sözcük): Geçen hafta sonu yaptığınız kısa bir şehir gezisini, gördüğünüz yerleri karşılaştırarak ve gelecek ayki planınızı belirterek bir arkadaşınıza yazınız.",
+            "questionType": "writing_prompt",
+            "evaluationMode": "self_assessed",
+            "options": [],
+            "sampleResponse": "Selam Emre! Geçen hafta sonu ailemle birlikte hızlı trenle Eskişehir'e gittim. Cumartesi sabahı tarihî Odunpazarı evlerini gezdik ve müzede çok güzel fotoğraflar çektik. Öğleden sonra Porsuk Çayı kenarında yürüdük; burası İstanbul'un kalabalık caddelerinden daha sakin ve çok daha ucuzdu. Akşam şehrin en meşhur lokantasında sıcak çibörek yedik. Pazar akşamı yorgun ama çok mutlu döndük. Gelecek ay tatilde Bursa'ya gideceğiz ve teleferikle Uludağ'a çıkacağız. Sen de bizimle gelmek ister misin? Görüşmek üzere!",
+            "minWords": 50,
+            "rubricCriteria": [
+              {
+                "id": "crit_tr_a2_99_w1",
+                "labelUz": "Hajm va zamonlar: kamida 50 so‘z, o‘tgan zamon (-dı) va kelasi zamon (-(y)acak) izchil qo‘llangan",
+                "labelRu": "Объём и времена: не менее 50 слов, последовательно использованы прошедшее (-dı) и будущее (-(y)acak) время"
+              },
+              {
+                "id": "crit_tr_a2_99_w2",
+                "labelUz": "Qiyoslash va kelishiklar: «-dan daha» va «en» darajalari hamda -e/-de/-den/-(y)la kelishiklari to‘g‘ri tuzilgan",
+                "labelRu": "Сравнение и падежи: верно употреблены степени «-dan daha», «en» и падежи -e/-de/-den/-(y)la"
+              },
+              {
+                "id": "crit_tr_a2_99_w3",
+                "labelUz": "Fonetik qoidalar (yumshash: gideceğiz, çıkacağız; qattiqlashuv: gittim, çektik) va TDK imlosi saqlangan",
+                "labelRu": "Соблюдены озвончение (gideceğiz, çıkacağız), оглушение (gittim, çektik) и орфография TDK"
+              }
+            ],
+            "selfAssessmentNoticeUz": "Mustaqil mashq va o‘zini baholash rubrikasi. Rasmiy TYS/CEFR sertifikatini bermaydi.",
+            "selfAssessmentNoticeRu": "Самостоятельная практика с критериями самооценки. Не заменяет официальный сертификат TYS/CEFR.",
+            "difficulty": "medium"
+          }
+        },
+        {
+          "id": "lesson_tr_a2_99_s09_q",
+          "stepNumber": 9,
+          "type": "interactive_question",
+          "title": "9. Sinov savoli (8/8)",
+          "titleRu": "9. Задание (8/8)",
+          "content": "A2 Yakuniy gapirish: Tish klinikasi qabulxonasiga qo‘ng‘iroq qilib, ertangi uchrashuvingizni boshqa kunga ko‘chirishni so‘rang: sababini o‘tgan zamonda tushuntiring, «-(y)abilir miyiz?» bilan yangi vaqt taklif qiling va minnatdorchilik bildiring.",
+          "contentRu": "Итоговое говорение A2: Позвоните в регистратуру стоматологической клиники, чтобы перенести завтрашний приём на другой день: объясните причину в прошедшем времени, предложите новое время через «-(y)abilir miyiz?» и поблагодарите.",
+          "interactiveQuestion": {
+            "id": "q_tr_a2_99_speak_prod",
+            "courseId": "course_turkish_01",
+            "skillId": "skill_tr_grammar",
+            "skillDomain": "speaking",
+            "cefrLevel": "A2",
+            "text": "A2 Yakuniy gapirish: Tish klinikasi qabulxonasiga qo‘ng‘iroq qilib, ertangi uchrashuvingizni boshqa kunga ko‘chirishni so‘rang: sababini o‘tgan zamonda tushuntiring, «-(y)abilir miyiz?» bilan yangi vaqt taklif qiling va minnatdorchilik bildiring.",
+            "textRu": "Итоговое говорение A2: Позвоните в регистратуру стоматологической клиники, чтобы перенести завтрашний приём на другой день: объясните причину в прошедшем времени, предложите новое время через «-(y)abilir miyiz?» и поблагодарите.",
+            "contextSnippet": "A2 Konuşma Görevi: Bir diş kliniğini arayıp yarınki randevunuzu başka bir güne ertelemek istediğinizi, nedenini ve yeni uygun saati kibarca anlatınız.",
+            "questionType": "speaking_prompt",
+            "evaluationMode": "self_assessed",
+            "options": [],
+            "sampleResponse": "Merhaba, iyi günler. Benim adım Timur Alimov. Yarın saat 11.00 için diş kontrolü randevum vardı ama iş yerinde önemli bir toplantım çıktı. Acaba randevumu perşembe günü saat 16.00'ya alabilir miyiz? O saat sizin için uygunsa beni o saate yazabilir misiniz? İlginiz için çok teşekkür ederim, iyi günler.",
+            "rubricCriteria": [
+              {
+                "id": "crit_tr_a2_99_s1",
+                "labelUz": "Maqsad va sabab: ism-sharif, mavjud uchrashuv vaqti va ko‘chirish sababi aniq bayon etilgan",
+                "labelRu": "Цель и причина: чётко названы имя, текущее время приёма и причина переноса"
+              },
+              {
+                "id": "crit_tr_a2_99_s2",
+                "labelUz": "Imkoniyat va xushmuomalalik: «acaba ... alabilir miyiz?», «yazabilir misiniz?» qoliplari to‘g‘ri qo‘llangan",
+                "labelRu": "Вежливая модальность: верно использованы «acaba ... alabilir miyiz?» и «yazabilir misiniz?»"
+              },
+              {
+                "id": "crit_tr_a2_99_s3",
+                "labelUz": "Aniq vaqt ifodasi va telefon odobi: salomlashuv, kun/soat kelishigi («saat 16.00'ya») va minnatdorchilik bor",
+                "labelRu": "Точное обозначение времени и телефонный этикет: приветствие, падеж времени («saat 16.00'ya») и благодарность"
+              }
+            ],
+            "selfAssessmentNoticeUz": "Mustaqil mashq va o‘zini baholash rubrikasi. Rasmiy TYS/CEFR sertifikatini bermaydi.",
+            "selfAssessmentNoticeRu": "Самостоятельная практика с критериями самооценки. Не заменяет официальный сертификат TYS/CEFR.",
+            "difficulty": "medium"
+          }
+        },
+        {
+          "id": "lesson_tr_a2_99_s99_summary",
+          "stepNumber": 10,
           "type": "concept",
-          "title": "8. CEFR A2 bosqich yakuni",
-          "titleRu": "8. Итоги этапа CEFR A2",
+          "title": "10. CEFR A2 bosqich yakuni",
+          "titleRu": "10. Итоги этапа CEFR A2",
           "content": "Quyida CEFR A2 bosqichi bo‘yicha ko‘nikmalar kesimidagi natijangiz ko‘rsatilgan. Bu ichki bosqich tekshiruvi bo‘lib, TYS sertifikat darajasini anglatmaydi.",
           "contentRu": "Ниже показана статистика по навыкам за этап CEFR A2. Это внутренняя проверка этапа (не оценка сертификата TYS)."
         }
@@ -45530,7 +45704,7 @@
         "reviewStatus": "published",
         "editorial": {
           "aiQaStatus": "passed",
-          "aiQaVersion": "turkish-ai-qa-2026-12-19",
+          "aiQaVersion": "turkish-expansion-ai-qa-2026-12-20",
           "aiFindingsFixed": 8,
           "humanReviewStatus": "pending",
           "humanReviewer": null,
@@ -48582,12 +48756,13 @@
             "skillId": "skill_tr_writing",
             "skillDomain": "writing",
             "cefrLevel": "B1",
-            "text": "Internet provayderingizga 4–5 gapdan iborat rasmiy turkcha e-mail yozing: «Sayın Yetkili» bilan boshlang, uyingizda kechadan beri internet nosozligi («internet arızası») borligini va modemni qayta yoqqaningizni ayting, ertaga tushdan keyin texnik servis randevusi so‘rang va rasmiy xayrlashing.",
-            "textRu": "Напишите официальное письмо интернет-провайдеру из 4–5 предложений: начните с «Sayın Yetkili», опишите неисправность интернета («internet arızası») со вчерашнего дня и перезагрузку модема, попросите визит мастера на завтра после обеда и завершите вежливой формулой.",
+            "text": "Internet provayderingizga kamida 80 so‘zdan iborat rasmiy turkcha e-mail yozing: «Sayın Yetkili» bilan boshlang, uyingizda kechadan beri internet nosozligi («internet arızası») borligini va modemni qayta yoqqaningizni ayting, ertaga tushdan keyin texnik servis randevusi so‘rang va rasmiy xayrlashing.",
+            "textRu": "Напишите официальное письмо интернет-провайдеру (не менее 80 слов): начните с «Sayın Yetkili», опишите неисправность интернета («internet arızası») со вчерашнего дня и перезагрузку модема, попросите визит мастера на завтра после обеда и завершите вежливой формулой.",
             "questionType": "writing_prompt",
             "evaluationMode": "self_assessed",
             "options": [],
-            "sampleResponse": "Sayın Yetkili,\nDairemizde dünden beri internet bağlantısı çalışmıyor. Modemi birkaç kez yeniden başlattım ancak internet arızası devam ediyor. Mümkünse yarın öğleden sonra için teknik servis randevusu oluşturabilir misiniz?\nYardımınız için teşekkür eder, iyi çalışmalar dilerim.\nSaygılarımla,\nSardor Karimov",
+            "sampleResponse": "Sayın Yetkili,\n\nDairemizde dünden beri internet bağlantısı hiç çalışmıyor ve hem derslerimi hem de çevrim içi işlerimi aksamadan yürütemiyorum. Modemi birkaç kez kapatıp yeniden başlattım; ayrıca tüm kabloları ve bağlantı ışıklarını tek tek kontrol ettim ancak internet arızası hâlâ devam ediyor. Sorunun en kısa sürede incelenip giderilmesi benim için büyük önem taşıyor. Mümkünse yarın öğleden sonra 14.00 ile 17.00 saatleri arasında dairemiz için bir teknik servis randevusu oluşturabilir misiniz? Abone numaram 482915 olup güncel telefon ve adres bilgilerim sisteminizde kayıtlıdır. Randevu onayını yazılı olarak bildirmenizi rica ederim.\n\nYardımınız için teşekkür eder, iyi çalışmalar dilerim.\nSaygılarımla,\nSardor Karimov",
+            "minWords": 80,
             "rubricCriteria": [
               {
                 "id": "crit_tr_b1_06_greeting",
@@ -79349,7 +79524,7 @@
       ],
       "title": "B1 Yakuniy Nazorat · Geniş Zaman, -mış Rivoyat, Modallik va Ish Hayoti",
       "titleRu": "Итоговый контроль B1 · Аорист, эвиденциальность (-mış), модальность и работа",
-      "estimatedMinutes": 12,
+      "estimatedMinutes": 18,
       "summary": "B1 modulidagi geniş zaman (-r), -mış (kuzatilmagan/eshitilgan o‘tgan zamon), -malı/-meli, -(y)abilir va bog‘lovchilar bo‘yicha kompleks tekshiruv.",
       "summaryRu": "Комплексная проверка B1: аорист (-r), косвенное прошедшее (-mış), долженствование (-malı), возможность (-(y)abilir) и союзы.",
       "officialCefrDisclaimerUz": "Bu natija BilimYo‘l ichki bosqich tekshiruvi bo‘lib, rasmiy CEFR yoki TYS sertifikatini bermaydi.",
@@ -79382,8 +79557,8 @@
           "id": "lesson_tr_b1_99_s02_q",
           "stepNumber": 2,
           "type": "interactive_question",
-          "title": "2. Sinov savoli (1/6)",
-          "titleRu": "2. Задание (1/6)",
+          "title": "2. Sinov savoli (1/8)",
+          "titleRu": "2. Задание (1/8)",
           "content": "Audiodialogda Emel nima uchun «deneyecekmiş» (-miş) shaklini ishlatdi va Ahmet qanday shartni tilga oldi?",
           "contentRu": "Почему Эмель использовала «deneyecekmiş» и какое условие упомянул Ахмет?",
           "interactiveQuestion": {
@@ -79423,8 +79598,8 @@
           "id": "lesson_tr_b1_99_s03_q",
           "stepNumber": 3,
           "type": "interactive_question",
-          "title": "3. Sinov savoli (2/6)",
-          "titleRu": "3. Задание (2/6)",
+          "title": "3. Sinov savoli (2/8)",
+          "titleRu": "3. Задание (2/8)",
           "content": "Ish e’loniga ko‘ra nomzoddan nima talab qilinadi va kompaniya qanday qulaylik taklif etadi?",
           "contentRu": "Что требуется от кандидата и какое условие предлагает компания по вакансии?",
           "interactiveQuestion": {
@@ -79451,8 +79626,8 @@
           "id": "lesson_tr_b1_99_s04_q",
           "stepNumber": 4,
           "type": "interactive_question",
-          "title": "4. Sinov savoli (3/6)",
-          "titleRu": "4. Задание (3/6)",
+          "title": "4. Sinov savoli (3/8)",
+          "titleRu": "4. Задание (3/8)",
           "content": "«Derazani biroz ochib yubora olasizmi?» (xushmuomala iltimos — Geniş Zaman savol shakli) qaysi variantda eng tabiiy?",
           "contentRu": "Какой вариант передаёт вежливую просьбу через аорист («Не могли бы вы приоткрыть окно?»)?",
           "interactiveQuestion": {
@@ -79478,8 +79653,8 @@
           "id": "lesson_tr_b1_99_s05_q",
           "stepNumber": 5,
           "type": "interactive_question",
-          "title": "5. Sinov savoli (4/6)",
-          "titleRu": "5. Задание (4/6)",
+          "title": "5. Sinov savoli (4/8)",
+          "titleRu": "5. Задание (4/8)",
           "content": "«Bu filmdagi musiqalar juda ajoyib ekan!» gapini turkchaga o‘girganda «acayip» false-friend tuzog‘idan qochilgan to‘g‘ri variant qaysi?",
           "contentRu": "Выберите верный перевод «Музыка в этом фильме замечательная!», избегая ложного друга «acayip»:",
           "interactiveQuestion": {
@@ -79505,8 +79680,8 @@
           "id": "lesson_tr_b1_99_s06_q",
           "stepNumber": 6,
           "type": "interactive_question",
-          "title": "6. Sinov savoli (5/6)",
-          "titleRu": "6. Задание (5/6)",
+          "title": "6. Sinov savoli (5/8)",
+          "titleRu": "6. Задание (5/8)",
           "content": "Hayajonlanayotgan do‘stga B1 darajasida dalda va amaliy maslahat beruvchi javobni tanlang:",
           "contentRu": "Выберите естественный совет уровня B1 взволнованному другу перед презентацией:",
           "interactiveQuestion": {
@@ -79536,8 +79711,8 @@
           "id": "lesson_tr_b1_99_s07_q",
           "stepNumber": 7,
           "type": "interactive_question",
-          "title": "7. Sinov savoli (6/6)",
-          "titleRu": "7. Задание (6/6)",
+          "title": "7. Sinov savoli (6/8)",
+          "titleRu": "7. Задание (6/8)",
           "content": "«Sog‘lom bo‘lish uchun har kuni yetarli suv ichishimiz kerak» gapini «içmek» fe’lining gereklilik (-malı/-meli, biz) shakli bilan to‘ldiring:",
           "contentRu": "Дополните предложение формой долженствования (-malı/-meli, 1-е лицо мн. ч.) от «içmek»:",
           "interactiveQuestion": {
@@ -79558,11 +79733,103 @@
           }
         },
         {
-          "id": "lesson_tr_b1_99_s99_summary",
+          "id": "lesson_tr_b1_99_s08_q",
           "stepNumber": 8,
+          "type": "interactive_question",
+          "title": "8. Sinov savoli (7/8)",
+          "titleRu": "8. Задание (7/8)",
+          "content": "B1 Yakuniy yozish (kamida 100 so‘z): «Masofaviy ish (evden çalışma) va ofisda ishlashning afzallik hamda qiyinchiliklari» mavzusida kamida 100 so‘zlik izchil turkcha fikr-mulohaza yozing. Matnda shart (-sa), zaruriyat (-malı/-meli), kamida bitta eshitilgan ma’lumot (-mış) va B1 bog‘lovchilarini (ancak, ayrıca, bu yüzden) qo‘llang.",
+          "contentRu": "Итоговое письмо B1 (минимум 100 слов): Напишите связный текст-рассуждение (не менее 100 слов) на турецком о плюсах и трудностях удалённой работы и работы в офисе. Используйте условие (-sa), долженствование (-malı/-meli), хотя бы одну форму -mış (с чужих слов) и связки B1 (ancak, ayrıca, bu yüzden).",
+          "interactiveQuestion": {
+            "id": "q_tr_b1_99_write_prod",
+            "courseId": "course_turkish_01",
+            "skillId": "skill_tr_listening",
+            "skillDomain": "writing",
+            "cefrLevel": "B1",
+            "text": "B1 Yakuniy yozish (kamida 100 so‘z): «Masofaviy ish (evden çalışma) va ofisda ishlashning afzallik hamda qiyinchiliklari» mavzusida kamida 100 so‘zlik izchil turkcha fikr-mulohaza yozing. Matnda shart (-sa), zaruriyat (-malı/-meli), kamida bitta eshitilgan ma’lumot (-mış) va B1 bog‘lovchilarini (ancak, ayrıca, bu yüzden) qo‘llang.",
+            "textRu": "Итоговое письмо B1 (минимум 100 слов): Напишите связный текст-рассуждение (не менее 100 слов) на турецком о плюсах и трудностях удалённой работы и работы в офисе. Используйте условие (-sa), долженствование (-malı/-meli), хотя бы одну форму -mış (с чужих слов) и связки B1 (ancak, ayrıca, bu yüzden).",
+            "contextSnippet": "B1 Yazma Görevi (En az 100 sözcük): Evden çalışma ile ofisten çalışma düzenini karşılaştırınız; her iki modelin avantajlarını, zorluklarını ve verimli çalışmak için kendi önerilerinizi yazınız.",
+            "questionType": "writing_prompt",
+            "evaluationMode": "self_assessed",
+            "options": [],
+            "sampleResponse": "Son yıllarda birçok şirket çalışanlarına haftanın birkaç günü evden çalışma hakkı tanıyor. Bu sistemin en büyük avantajı, trafikte kaybedilen zamanı azaltması ve çalışanlara günlerini daha esnek planlama fırsatı vermesidir. Geçen hafta bir arkadaşımdan duydum; onların şirketinde hibrit sisteme geçildikten sonra çalışanların genel memnuniyeti belirgin biçimde artmış. Ancak evde çalışmanın da bazı zorlukları bulunuyor. Örneğin iş ve dinlenme saatleri birbirine karışabiliyor; ayrıca yüz yüze iletişim azaldığı için işe yeni başlayanlar ekibe daha geç alışabiliyor. Bu yüzden eğer evden çalışıyorsak kendimize mutlaka ayrı bir çalışma masası hazırlamalı ve belirli molalar vermeliyiz. Öte yandan, haftada en az iki gün ofise gitmek takım ruhunu canlı tutar ve sorunların hızlıca çözülmesini sağlar. Kısacası, iki yöntemi dengeli biçimde birleştirmek hem verimlilik hem de sağlıklı bir yaşam düzeni için en doğru yaklaşımdır.",
+            "minWords": 100,
+            "rubricCriteria": [
+              {
+                "id": "crit_tr_b1_99_w1",
+                "labelUz": "Hajm va tuzilma: kamida 100 so‘z, afzalliklar, qiyinchiliklar va shaxsiy tavsiya izchil berilgan",
+                "labelRu": "Объём и структура: не менее 100 слов, последовательно раскрыты плюсы, трудности и личные рекомендации"
+              },
+              {
+                "id": "crit_tr_b1_99_w2",
+                "labelUz": "B1 grammatikasi: -sa shart mayli, -malı/-meli zaruriyat va -mış eshitilgan xabar to‘g‘ri qo‘llangan",
+                "labelRu": "Грамматика B1: верно использованы условие (-sa), долженствование (-malı/-meli) и эвиденциальность (-mış)"
+              },
+              {
+                "id": "crit_tr_b1_99_w3",
+                "labelUz": "Bog‘lovchilar: «ancak», «ayrıca», «bu yüzden», «öte yandan», «kısacası» fikrlarni ravon bog‘lagan",
+                "labelRu": "Логические связки: «ancak», «ayrıca», «bu yüzden», «öte yandan», «kısacası» обеспечивают плавность"
+              },
+              {
+                "id": "crit_tr_b1_99_w4",
+                "labelUz": "Leksika va imlo: «birçok», «birkaç», «yüz yüze» kabi TDK me’yorlari hamda kasbiy atamalar to‘g‘ri yozilgan",
+                "labelRu": "Лексика и орфография: соблюдены нормы TDK («birçok», «birkaç», «yüz yüze») и деловая лексика"
+              }
+            ],
+            "selfAssessmentNoticeUz": "Mustaqil mashq va o‘zini baholash rubrikasi. Rasmiy TYS/CEFR sertifikatini bermaydi.",
+            "selfAssessmentNoticeRu": "Самостоятельная практика с критериями самооценки. Не заменяет официальный сертификат TYS/CEFR.",
+            "difficulty": "medium"
+          }
+        },
+        {
+          "id": "lesson_tr_b1_99_s09_q",
+          "stepNumber": 9,
+          "type": "interactive_question",
+          "title": "9. Sinov savoli (8/8)",
+          "titleRu": "9. Задание (8/8)",
+          "content": "B1 Yakuniy gapirish: Yaqinda tomosha qilgan filmingiz, o‘qigan kitobingiz yoki qatnashgan madaniy tadbiringiz haqida do‘stingizga 1 daqiqalik izchil hikoya qilib bering: nimasi yoqdi, qaysi jihati hayratda qoldirdi va nega tavsiya qilasiz?",
+          "contentRu": "Итоговое говорение B1: Расскажите другу (примерно 1 минута) о недавно просмотренном фильме, прочитанной книге или культурном событии: что вам понравилось, что удивило и почему вы советуете это посетить.",
+          "interactiveQuestion": {
+            "id": "q_tr_b1_99_speak_prod",
+            "courseId": "course_turkish_01",
+            "skillId": "skill_tr_listening",
+            "skillDomain": "speaking",
+            "cefrLevel": "B1",
+            "text": "B1 Yakuniy gapirish: Yaqinda tomosha qilgan filmingiz, o‘qigan kitobingiz yoki qatnashgan madaniy tadbiringiz haqida do‘stingizga 1 daqiqalik izchil hikoya qilib bering: nimasi yoqdi, qaysi jihati hayratda qoldirdi va nega tavsiya qilasiz?",
+            "textRu": "Итоговое говорение B1: Расскажите другу (примерно 1 минута) о недавно просмотренном фильме, прочитанной книге или культурном событии: что вам понравилось, что удивило и почему вы советуете это посетить.",
+            "contextSnippet": "B1 Konuşma Görevi: Yakın zamanda izlediğiniz bir film, okuduğunuz bir kitap veya katıldığınız bir kültür etkinliğini arkadaşınıza anlatınız; beğendiğiniz yönleri ve neden önerdiğinizi paylaşınız.",
+            "questionType": "speaking_prompt",
+            "evaluationMode": "self_assessed",
+            "options": [],
+            "sampleResponse": "Geçen pazar şehir tiyatrosunda çok etkileyici bir oyun izledim. Oyun, küçük bir Anadolu kasabasında yaşayan bir müzik öğretmeninin hikâyesini anlatıyordu. Başta biraz uzun olur diye düşünmüştüm ama sahne tasarımı ve canlı müzikler gerçekten harikaymış; iki saat nasıl geçti hiç anlamadım. Özellikle oyuncuların doğal konuşması ve mizahi sahneleri çok hoşuma gitti. Eğer gelecek hafta sonu boş vaktin olursa mutlaka bilet almalısın; bence sen de izlerken hem çok gülecek hem de çok duygulanacaksın.",
+            "rubricCriteria": [
+              {
+                "id": "crit_tr_b1_99_s1",
+                "labelUz": "Hikoya tuzilmasi: qachon/qayerda bo‘lgani, mazmuni, taassurot va aniq tavsiya bog‘langan gaplarda aytilgan",
+                "labelRu": "Структура рассказа: указаны место/время, сюжет, впечатления и чёткая рекомендация"
+              },
+              {
+                "id": "crit_tr_b1_99_s2",
+                "labelUz": "B1 zamon va modallik: «anlatıyordu», «harikaymış», «olursa», «almalısın» tabiiy o‘rinlarda qo‘llangan",
+                "labelRu": "Времена и модальность B1: уместно употреблены «anlatıyordu», «harikaymış», «olursa», «almalısın»"
+              },
+              {
+                "id": "crit_tr_b1_99_s3",
+                "labelUz": "«Soxta do‘st» xatolaridan xoli jonli lug‘at («acayip» o‘rniga «harika») va ravon ohang saqlangan",
+                "labelRu": "Живая лексика без ложных друзей («harika» вместо «acayip») и естественная интонация"
+              }
+            ],
+            "selfAssessmentNoticeUz": "Mustaqil mashq va o‘zini baholash rubrikasi. Rasmiy TYS/CEFR sertifikatini bermaydi.",
+            "selfAssessmentNoticeRu": "Самостоятельная практика с критериями самооценки. Не заменяет официальный сертификат TYS/CEFR.",
+            "difficulty": "medium"
+          }
+        },
+        {
+          "id": "lesson_tr_b1_99_s99_summary",
+          "stepNumber": 10,
           "type": "concept",
-          "title": "8. CEFR B1 bosqich yakuni",
-          "titleRu": "8. Итоги этапа CEFR B1",
+          "title": "10. CEFR B1 bosqich yakuni",
+          "titleRu": "10. Итоги этапа CEFR B1",
           "content": "Quyida CEFR B1 bosqichi bo‘yicha ko‘nikmalar kesimidagi natijangiz ko‘rsatilgan. Bu ichki bosqich tekshiruvi bo‘lib, TYS sertifikat darajasini anglatmaydi.",
           "contentRu": "Ниже показана статистика по навыкам за этап CEFR B1. Это внутренняя проверка этапа (не оценка сертификата TYS)."
         }
@@ -79594,7 +79861,7 @@
         "reviewStatus": "published",
         "editorial": {
           "aiQaStatus": "passed",
-          "aiQaVersion": "turkish-ai-qa-2026-12-19",
+          "aiQaVersion": "turkish-expansion-ai-qa-2026-12-20",
           "aiFindingsFixed": 4,
           "humanReviewStatus": "pending",
           "humanReviewer": null,
@@ -82112,12 +82379,13 @@
             "skillId": "skill_tr_writing",
             "skillDomain": "writing",
             "cefrLevel": "B2",
-            "text": "TYS Yazma Görev 1 mashqi: 2019–2025 yillarda to‘liq ofis ishi %70 dan %42 ga pasaygan, gibrid ish esa %14 dan %43 ga oshgan. «veriler gösteriyor ki», «buna karşılık» va «öte yandan» iboralarini ishlatib, 90–120 so‘zlik turkcha grafik sharhi yozing.",
-            "textRu": "Практика TYS Yazma Görev 1: в 2019–2025 гг. полная офисная занятость снизилась с 70% до 42%, а гибридный формат вырос с 14% до 43%. Напишите комментарий к данным (90–120 слов) на турецком, используя «veriler gösteriyor ki», «buna karşılık» и «öte yandan».",
+            "text": "TYS Yazma Görev 1 mashqi: 2019–2025 yillarda to‘liq ofis ishi %70 dan %42 ga pasaygan, gibrid ish esa %14 dan %43 ga oshgan. «veriler gösteriyor ki», «buna karşılık» va «öte yandan» iboralarini ishlatib, kamida 120 so‘zlik turkcha grafik sharhi yozing.",
+            "textRu": "Практика TYS Yazma Görev 1: в 2019–2025 гг. полная офисная занятость снизилась с 70% до 42%, а гибридный формат вырос с 14% до 43%. Напишите комментарий к данным (не менее 120 слов) на турецком, используя «veriler gösteriyor ki», «buna karşılık» и «öte yandan».",
             "questionType": "writing_prompt",
             "evaluationMode": "self_assessed",
             "options": [],
-            "sampleResponse": "Veriler gösteriyor ki 2019–2025 yılları arasında çalışma modellerinde köklü bir dönüşüm yaşanmıştır. Altı yıl önce çalışanların %70'i tam zamanlı olarak ofiste görev yaparken bu oran 2025 itibarıyla %42'ye gerilemiştir. Buna karşılık, hibrit çalışma modeli %14'ten %43'e yükselerek iş dünyasında en yaygın tercih hâline gelmiştir. Bu hızlı artışın temel nedeni, kurumların hem ulaşım maliyetlerini düşürmek hem de çalışan memnuniyetini artırmak istemesidir. Öte yandan, yüz yüze iş birliğinin ve kurum kültürünün korunması açısından tamamen uzaktan çalışma tek başına yeterli görülmemektedir. Sonuç olarak hibrit model, esneklik ile ekip içi iletişimi dengelediği için önümüzdeki yıllarda da ağırlığını koruyacaktır.",
+            "sampleResponse": "Veriler gösteriyor ki 2019–2025 yılları arasında çalışma modellerinde köklü bir dönüşüm yaşanmıştır. Altı yıl önce çalışanların %70'i tam zamanlı olarak ofiste görev yaparken bu oran 2025 itibarıyla %42'ye gerilemiştir. Buna karşılık, hibrit çalışma modeli %14'ten %43'e yükselerek iş dünyasında en yaygın tercih hâline gelmiştir. Geriye kalan %15'lik kesim ise tamamen uzaktan çalışma düzeninde faaliyet göstermektedir. Bu hızlı artışın temel nedeni, kurumların hem ulaşım ve ofis giderlerini düşürmek hem de çalışan memnuniyeti ile zaman verimliliğini artırmak istemesidir. Öte yandan, yüz yüze iş birliğinin, anlık bilgi paylaşımının ve kurum kültürünün korunması açısından tamamen uzaktan çalışma pek çok sektörde tek başına yeterli görülmemektedir. Ayrıca yeni işe başlayan personelin ekibe uyum sağlaması ofis günleriyle kolaylaşmaktadır. Sonuç olarak hibrit model, esneklik ile ekip içi iletişimi dengeli biçimde birleştirdiği için önümüzdeki yıllarda da ağırlığını koruyacaktır.",
+            "minWords": 120,
             "rubricCriteria": [
               {
                 "id": "crit_tr_b2_05_1",
@@ -82693,12 +82961,13 @@
             "skillId": "skill_tr_writing",
             "skillDomain": "writing",
             "cefrLevel": "B2",
-            "text": "TYS / Kasbiy yozishma mashqi: Kompaniya kadrlar bo‘limiga (İnsan Kaynakları Müdürlüğü) yozgi amaliyot (yaz stajı) uchun rasmiy kurumsal e-posta yoki qisqa başvuru mektubu yozing (70–110 so‘z). Rasmiy murojaat, malaka/sabab, ilova («ekte») va hurmat yakunini qo‘shing.",
-            "textRu": "Практика деловой переписки: напишите официальное электронное письмо или краткое сопроводительное письмо (70–110 слов) в отдел кадров (İnsan Kaynakları Müdürlüğü) с заявкой на летнюю стажировку. Включите официальное обращение, мотивацию, упоминание вложений («ekte») и вежливое завершение.",
+            "text": "TYS / Kasbiy yozishma mashqi: Kompaniya kadrlar bo‘limiga (İnsan Kaynakları Müdürlüğü) yozgi amaliyot (yaz stajı) uchun rasmiy kurumsal e-posta yoki başvuru mektubu yozing (kamida 140 so‘z). Rasmiy murojaat, malaka/sabab, ilova («ekte») va hurmat yakunini qo‘shing.",
+            "textRu": "Практика деловой переписки: напишите официальное электронное письмо или сопроводительное письмо (не менее 140 слов) в отдел кадров (İnsan Kaynakları Müdürlüğü) с заявкой на летнюю стажировку. Включите официальное обращение, мотивацию, упоминание вложений («ekte») и вежливое завершение.",
             "questionType": "writing_prompt",
             "evaluationMode": "self_assessed",
             "options": [],
-            "sampleResponse": "Konu: 2026 Yaz Dönemi Yazılım Geliştirme Stajı Başvurusu\n\nSayın İnsan Kaynakları Yetkilisi,\n\nİstanbul Teknik Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Kurumunuzun yapay zekâ ve eğitim teknolojileri alanındaki yenilikçi projelerini yakından takip etmekte ve 2026 yaz döneminde şirketinizde zorunlu mesleki stajımı gerçekleştirmek istemekteyim.\n\nÜniversite bünyesinde yürüttüğüm web ve mobil uygulama projeleri sayesinde ekip çalışması ile çevik yazılım süreçlerinde deneyim kazandım. Güncel öz geçmişimi, transkriptimi ve niyet mektubumu ekte bilgilerinize sunuyorum.\n\nBaşvurumun değerlendirilmesi hususunda gereğinin yapılmasını saygılarımla arz eder, iyi çalışmalar dilerim.\n\nSardor Karimov",
+            "sampleResponse": "Konu: 2026 Yaz Dönemi Yazılım Geliştirme Stajı Başvurusu\n\nSayın İnsan Kaynakları Yetkilisi,\n\nİstanbul Teknik Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Kurumunuzun yapay zekâ ve eğitim teknolojileri alanındaki yenilikçi projelerini uzun süredir yakından takip etmekte ve 2026 yaz döneminde şirketinizde zorunlu mesleki stajımı gerçekleştirmek istemekteyim.\n\nÜniversite bünyesinde yürüttüğüm internet tabanlı ve mobil uygulama projeleri sayesinde ekip çalışması, veri tabanı tasarımı ile çevik yazılım süreçlerinde önemli deneyim kazandım. Özellikle son dönemde geliştirdiğimiz etkileşimli öğrenme platformunda kullanıcı arayüzü testleri, kod inceleme ve performans iyileştirme aşamalarında aktif sorumluluk üstlendim. Güçlü analitik düşünme becerimi, disiplinli çalışma alışkanlığımı ve yeni teknolojileri hızlı öğrenme isteğimi kurumunuzun dinamik mühendislik ortamında pratik katkıya dönüştürmeyi hedefliyorum.\n\nGüncel öz geçmişimi, transkriptimi, proje özetimi ve niyet mektubumu ekte bilgilerinize sunuyorum. Uygun görmeniz hâlinde yüz yüze ya da çevrim içi bir mülakata katılmaktan ve teknik çalışmalarımı paylaşmaktan memnuniyet duyarım.\n\nBaşvurumun değerlendirilmesi hususunda gereğinin yapılmasını saygılarımla arz eder, iyi çalışmalar dilerim.\n\nSardor Karimov",
+            "minWords": 140,
             "rubricCriteria": [
               {
                 "id": "crit_tr_b2_06_1",
@@ -114930,7 +115199,7 @@
       ],
       "title": "B2 Yakuniy Nazorat · Sifatdoshlar (-an/-dık), Nisbatlar va Akademik Matn",
       "titleRu": "Итоговый контроль B2 · Причастия (-an/-dık), залоги и академический текст",
-      "estimatedMinutes": 12,
+      "estimatedMinutes": 20,
       "summary": "B2 modulidagi -an/-dık/-(y)acak sifatdoshlari, majhul va orttirma nisbatlar (çatı), murakkab zamonlar (-ıyordu) hamda rasmiy shikoyat/bahs tili nazorati.",
       "summaryRu": "Проверка модуля B2: причастия (-an/-dık/-(y)acak), залоги (пассив и каузатив), сложные времена и официальный дискурс.",
       "officialCefrDisclaimerUz": "Bu natija BilimYo‘l ichki bosqich tekshiruvi bo‘lib, rasmiy CEFR yoki TYS sertifikatini bermaydi.",
@@ -114963,8 +115232,8 @@
           "id": "lesson_tr_b2_99_s02_q",
           "stepNumber": 2,
           "type": "interactive_question",
-          "title": "2. Sinov savoli (1/6)",
-          "titleRu": "2. Задание (1/6)",
+          "title": "2. Sinov savoli (1/8)",
+          "titleRu": "2. Задание (1/8)",
           "content": "Audiodialogga ko‘ra loyiha bo‘yicha qanday qaror qabul qilingan va Emel qo‘shimcha qaysi talabni ilgari surmoqchi?",
           "contentRu": "Какое решение принято по проекту в диалоге и какое дополнительное требование выдвинет Эмель?",
           "interactiveQuestion": {
@@ -115004,8 +115273,8 @@
           "id": "lesson_tr_b2_99_s03_q",
           "stepNumber": 3,
           "type": "interactive_question",
-          "title": "3. Sinov savoli (2/6)",
-          "titleRu": "3. Задание (2/6)",
+          "title": "3. Sinov savoli (2/8)",
+          "titleRu": "3. Задание (2/8)",
           "content": "Matnga ko‘ra kooperativ platformalari oldida turgan asosiy to‘siq nima?",
           "contentRu": "Какое главное препятствие стоит перед кооперативными платформами согласно тексту?",
           "interactiveQuestion": {
@@ -115032,8 +115301,8 @@
           "id": "lesson_tr_b2_99_s04_q",
           "stepNumber": 4,
           "type": "interactive_question",
-          "title": "4. Sinov savoli (3/6)",
-          "titleRu": "4. Задание (3/6)",
+          "title": "4. Sinov savoli (3/8)",
+          "titleRu": "4. Задание (3/8)",
           "content": "«Men o‘qigan maqola» va «Maqolani yozgan tadqiqotchi» birikmalarida o‘zbekcha universal «-gan» ning turkchadagi 2 xil sifatdoshga (-dık vs -an) ajralishi qaysi variantda to‘g‘ri?",
           "contentRu": "В каком варианте правильно разведены турецкие причастия -dık (объектное) и -an (субъектное)?",
           "interactiveQuestion": {
@@ -115059,8 +115328,8 @@
           "id": "lesson_tr_b2_99_s05_q",
           "stepNumber": 5,
           "type": "interactive_question",
-          "title": "5. Sinov savoli (4/6)",
-          "titleRu": "5. Задание (4/6)",
+          "title": "5. Sinov savoli (4/8)",
+          "titleRu": "5. Задание (4/8)",
           "content": "Rasmiy shikoyat xatida «Yetkazilgan mahsulot nuqsonli chiqqani uchun almashtirilishini talab qilaman» jumlasini qaysi B2 leksikasi aniq beradi?",
           "contentRu": "Какая формулировка уровня B2 точно передаёт требование замены бракованного товара?",
           "interactiveQuestion": {
@@ -115086,8 +115355,8 @@
           "id": "lesson_tr_b2_99_s06_q",
           "stepNumber": 6,
           "type": "interactive_question",
-          "title": "6. Sinov savoli (5/6)",
-          "titleRu": "6. Задание (5/6)",
+          "title": "6. Sinov savoli (5/8)",
+          "titleRu": "6. Задание (5/8)",
           "content": "Ish yig‘ilishida konstruktiv B2 taklif va sabab-oqibat tahlilini beruvchi javobni tanlang:",
           "contentRu": "Выберите конструктивный ответ уровня B2 на рабочем совещании:",
           "interactiveQuestion": {
@@ -115117,8 +115386,8 @@
           "id": "lesson_tr_b2_99_s07_q",
           "stepNumber": 7,
           "type": "interactive_question",
-          "title": "7. Sinov savoli (6/6)",
-          "titleRu": "7. Задание (6/6)",
+          "title": "7. Sinov savoli (6/8)",
+          "titleRu": "7. Задание (6/8)",
           "content": "Quyidagi gapda o‘zbekcha «-gan» ning «-an» bilan adashtirilishi va majhul nisbat xatosi bor. To‘g‘ri B2 gapni tanlang:",
           "contentRu": "Исправьте ошибку в выборе причастия и залога в предложении уровня B2:",
           "interactiveQuestion": {
@@ -115142,11 +115411,108 @@
           }
         },
         {
-          "id": "lesson_tr_b2_99_s99_summary",
+          "id": "lesson_tr_b2_99_s08_q",
           "stepNumber": 8,
+          "type": "interactive_question",
+          "title": "8. Sinov savoli (7/8)",
+          "titleRu": "8. Задание (7/8)",
+          "content": "B2 Yakuniy yozish (kamida 150 so‘z): «Shahar jamoat kutubxonalarini zamonaviy ta’lim, guruh muhokamasi va kechki mutolaa markazlariga aylantirish zarurmi?» mavzusida kamida 150 so‘zlik tuzilmali B2 tahliliy matn yozing. Matnda -an/-dık sifatdoshlari, majhul yoki orttirma nisbat hamda rasmiy bog‘lovchilarni (bunun yanı sıra, öte yandan, dolayısıyla) qo‘llang.",
+          "contentRu": "Итоговое письмо B2 (минимум 150 слов): Напишите структурированный аналитический текст уровня B2 (не менее 150 слов) на турецком: «Нужно ли преобразовывать городские публичные библиотеки в современные центры обучения, групповой работы и вечернего чтения?». Используйте причастия -an/-dık, пассивный или каузативный залог и связки (bunun yanı sıra, öte yandan, dolayısıyla).",
+          "interactiveQuestion": {
+            "id": "q_tr_b2_99_write_prod",
+            "courseId": "course_turkish_01",
+            "skillId": "skill_tr_reading",
+            "skillDomain": "writing",
+            "cefrLevel": "B2",
+            "text": "B2 Yakuniy yozish (kamida 150 so‘z): «Shahar jamoat kutubxonalarini zamonaviy ta’lim, guruh muhokamasi va kechki mutolaa markazlariga aylantirish zarurmi?» mavzusida kamida 150 so‘zlik tuzilmali B2 tahliliy matn yozing. Matnda -an/-dık sifatdoshlari, majhul yoki orttirma nisbat hamda rasmiy bog‘lovchilarni (bunun yanı sıra, öte yandan, dolayısıyla) qo‘llang.",
+            "textRu": "Итоговое письмо B2 (минимум 150 слов): Напишите структурированный аналитический текст уровня B2 (не менее 150 слов) на турецком: «Нужно ли преобразовывать городские публичные библиотеки в современные центры обучения, групповой работы и вечернего чтения?». Используйте причастия -an/-dık, пассивный или каузативный залог и связки (bunun yanı sıra, öte yandan, dolayısıyla).",
+            "contextSnippet": "B2 Yazma Görevi (En az 150 sözcük): Halk kütüphanelerinin yalnızca kitap ödünç alınan sessiz mekânlar olarak mı kalması, yoksa grup çalışmaları ve dijital kaynaklarla modern öğrenme merkezlerine mi dönüştürülmesi gerektiğini gerekçeleriyle tartışınız.",
+            "questionType": "writing_prompt",
+            "evaluationMode": "self_assessed",
+            "options": [],
+            "sampleResponse": "Dijital bilgi kaynaklarının hızla yaygınlaştığı günümüzde halk kütüphanelerinin kent yaşamındaki işlevi yeniden tartışılmaktadır. Geleneksel anlayışta yalnızca sessizce kitap okunan bu kurumların çağdaş öğrenme gereksinimlerine yanıt verebilen çok yönlü merkezlere dönüştürülmesi büyük önem taşımaktadır.\n\nÖncelikle, üniversite öğrencileri ve serbest çalışan gençler için güvenli, erişilebilir ve ücretsiz çalışma alanları bulmak giderek zorlaşmaktadır. Kütüphanelerde ses yalıtımlı grup çalışma odalarının oluşturulması, hızlı internet altyapısının sağlanması ve akşam saatlerine kadar hizmet verilmesi eğitimde fırsat eşitliğini güçlendirecektir. Bunun yanı sıra, mahalle sakinlerini bir araya getiren yazar söyleşileri, dil atölyeleri ve temel dijital okuryazarlık seminerleri düzenlendiğinde kütüphaneler yaşayan kültür odaklarına dönüşmektedir.\n\nÖte yandan, bu yeniliklerin kütüphanelerin en temel özelliği olan dingin okuma ortamını bozabileceği yönünde haklı çekinceler dile getirilmektedir. Buna karşılık, mimari planlama doğru yapıldığı takdirde iki yaklaşım birbiriyle çelişmek zorunda değildir. Örneğin üst katların mutlak sessizlik gerektiren araştırma salonlarına ayrılması, zemin katın ise topluluk etkinliklerine ve iş birliğine açık tutulması her kesimin beklentisini dengeler.\n\nDolayısıyla belediyelerin mevcut binaları kapatmak yerine kullanıcı görüşlerini dikkate alarak kademeli biçimde yeniletmesi gerekmektedir. Sonuç olarak hem dinginliği koruyan hem de modern öğrenme araçlarını sunan kütüphaneler kent kültürünü canlı tutacak ve kuşaklar arası bilgi paylaşımını kalıcı biçimde destekleyecektir.",
+            "minWords": 150,
+            "rubricCriteria": [
+              {
+                "id": "crit_tr_b2_99_w1",
+                "labelUz": "Hajm va tuzilma: kamida 150 so‘z, tezis, dalillar, qarshi fikrga muvozanatli javob va xulosa aniq ajratilgan",
+                "labelRu": "Объём и структура: не менее 150 слов, чёткие тезис, аргументы, ответ на возражение и заключение"
+              },
+              {
+                "id": "crit_tr_b2_99_w2",
+                "labelUz": "B2 sifatdoshlar va nisbatlar: -an/-dık sifatdoshlari hamda majhul/orttirma nisbat (tartışılmaktadır, yeniletmesi) aniq qo‘llangan",
+                "labelRu": "Причастия и залоги B2: точно использованы -an/-dık и пассив/каузатив (tartışılmaktadır, yeniletmesi)"
+              },
+              {
+                "id": "crit_tr_b2_99_w3",
+                "labelUz": "Diskurs bog‘lovchilari: «Öncelikle», «Bunun yanı sıra», «Öte yandan», «Buna karşılık», «Dolayısıyla» izchil ishlatilgan",
+                "labelRu": "Дискурсивные связки: последовательно применены «Öncelikle», «Bunun yanı sıra», «Öte yandan», «Dolayısıyla»"
+              },
+              {
+                "id": "crit_tr_b2_99_w4",
+                "labelUz": "Rasmiy B2 leksika va TDK imlosi («yanı sıra», «iş birliği», «bir araya») xatosiz saqlangan",
+                "labelRu": "Официальная лексика B2 и орфография TDK («yanı sıra», «iş birliği», «bir araya») без ошибок"
+              }
+            ],
+            "selfAssessmentNoticeUz": "Mustaqil mashq va o‘zini baholash rubrikasi. Rasmiy TYS/CEFR sertifikatini bermaydi.",
+            "selfAssessmentNoticeRu": "Самостоятельная практика с критериями самооценки. Не заменяет официальный сертификат TYS/CEFR.",
+            "difficulty": "hard"
+          }
+        },
+        {
+          "id": "lesson_tr_b2_99_s09_q",
+          "stepNumber": 9,
+          "type": "interactive_question",
+          "title": "9. Sinov savoli (8/8)",
+          "titleRu": "9. Задание (8/8)",
+          "content": "B2 Yakuniy gapirish: Loyiha baholash yig‘ilishida bo‘limlararo aloqa uzilishlari va muddat kechikishlari muammosiga aniq yechim taklif qiling. Asosiy sababni ayting, kamida ikki amaliy chorani majhul/orttirma nisbat bilan bayon eting va kutilayotgan natijani xulosalang.",
+          "contentRu": "Итоговое говорение B2: На проектном совещании предложите конкретное решение проблемы срывов сроков и слабой координации между отделами: назовите причину, сформулируйте минимум две практические меры с пассивом/каузативом и подведите итог.",
+          "interactiveQuestion": {
+            "id": "q_tr_b2_99_speak_prod",
+            "courseId": "course_turkish_01",
+            "skillId": "skill_tr_reading",
+            "skillDomain": "speaking",
+            "cefrLevel": "B2",
+            "text": "B2 Yakuniy gapirish: Loyiha baholash yig‘ilishida bo‘limlararo aloqa uzilishlari va muddat kechikishlari muammosiga aniq yechim taklif qiling. Asosiy sababni ayting, kamida ikki amaliy chorani majhul/orttirma nisbat bilan bayon eting va kutilayotgan natijani xulosalang.",
+            "textRu": "Итоговое говорение B2: На проектном совещании предложите конкретное решение проблемы срывов сроков и слабой координации между отделами: назовите причину, сформулируйте минимум две практические меры с пассивом/каузативом и подведите итог.",
+            "contextSnippet": "B2 Konuşma Görevi: Bir proje değerlendirme toplantısında bölümler arası iletişim kopukluğu ve teslim gecikmelerini azaltmak için uygulanabilir iki çözüm önerisi sununuz.",
+            "questionType": "speaking_prompt",
+            "evaluationMode": "self_assessed",
+            "options": [],
+            "sampleResponse": "Arkadaşlar, son iki projede yaşadığımız teslim gecikmelerinin temel nedeni ekip yetersizliği değil, bölümler arasında güncellenen görevlerin aynı kanaldan izlenmemesidir. Bu sorunu çözmek için iki somut adım atmamız gerektiğini düşünüyorum. İlk olarak her pazartesi sabahı on beş dakikalık kısa eş güdüm toplantıları yapılmalı ve haftalık öncelikler tek bir ortak tabloya kaydedilmelidir. İkinci olarak büyük teslimatlardan bir hafta önce bağımsız bir kalite kontrolü yaptırılmalı ve olası riskler erkenden ekiplere bildirilmelidir. Bu iki adım düzenli biçimde uygulandığında hem son dakika stresinin azalacağına hem de müşteri memnuniyetinin belirgin ölçüde artacağına inanıyorum.",
+            "rubricCriteria": [
+              {
+                "id": "crit_tr_b2_99_s1",
+                "labelUz": "Konstruktiv tuzilma: sabab tashxisi, ikki bosqichli yechim («İlk olarak», «İkinci olarak») va kutilayotgan foyda mavjud",
+                "labelRu": "Конструктивная структура: диагностика причины, два конкретных шага и прогнозируемый результат"
+              },
+              {
+                "id": "crit_tr_b2_99_s2",
+                "labelUz": "B2 grammatika: sifatdoshlar («yaşadığımız», «güncellenen») hamda majhul/orttirma nisbat («yapılmalı», «yaptırılmalı») aniq",
+                "labelRu": "Грамматика B2: точные причастия («yaşadığımız», «güncellenen») и залоги («yapılmalı», «yaptırılmalı»)"
+              },
+              {
+                "id": "crit_tr_b2_99_s3",
+                "labelUz": "Professional ohang: ayblovsiz, dalilli korporativ nutq («eş güdüm», «teslim gecikmesi», «kalite kontrolü»)",
+                "labelRu": "Деловой тон: без обвинений, с профессиональной лексикой («eş güdüm», «kalite kontrolü»)"
+              },
+              {
+                "id": "crit_tr_b2_99_s4",
+                "labelUz": "Ravonlik: «hem ... hem de» va «-dığında» bog‘lovchilari bilan uzluksiz, ishonchli talaffuz",
+                "labelRu": "Беглость: связная и уверенная речь с конструкциями «hem ... hem de» и «-dığında»"
+              }
+            ],
+            "selfAssessmentNoticeUz": "Mustaqil mashq va o‘zini baholash rubrikasi. Rasmiy TYS/CEFR sertifikatini bermaydi.",
+            "selfAssessmentNoticeRu": "Самостоятельная практика с критериями самооценки. Не заменяет официальный сертификат TYS/CEFR.",
+            "difficulty": "hard"
+          }
+        },
+        {
+          "id": "lesson_tr_b2_99_s99_summary",
+          "stepNumber": 10,
           "type": "concept",
-          "title": "8. CEFR B2 bosqich yakuni",
-          "titleRu": "8. Итоги этапа CEFR B2",
+          "title": "10. CEFR B2 bosqich yakuni",
+          "titleRu": "10. Итоги этапа CEFR B2",
           "content": "Quyida CEFR B2 bosqichi bo‘yicha ko‘nikmalar kesimidagi natijangiz ko‘rsatilgan. Bu ichki bosqich tekshiruvi bo‘lib, TYS sertifikat darajasini anglatmaydi.",
           "contentRu": "Ниже показана статистика по навыкам за этап CEFR B2. Это внутренняя проверка этапа (не оценка сертификата TYS)."
         }
@@ -115178,8 +115544,8 @@
         "reviewStatus": "published",
         "editorial": {
           "aiQaStatus": "passed",
-          "aiQaVersion": "turkish-ai-qa-2026-12-19",
-          "aiFindingsFixed": 3,
+          "aiQaVersion": "turkish-expansion-ai-qa-2026-12-20",
+          "aiFindingsFixed": 4,
           "humanReviewStatus": "pending",
           "humanReviewer": null,
           "humanReviewedAt": null
@@ -117710,7 +118076,8 @@
             "questionType": "writing_prompt",
             "evaluationMode": "self_assessed",
             "options": [],
-            "sampleResponse": "Son yıllarda yapay zekâ araçlarının üniversite eğitimine hızla dâhil olması, akademik dünyanın en yoğun tartışmalarından birini başlatmıştır. Bu dönüşümün öğrencilerin zihinsel bağımsızlığını zedeleyeceği yönünde ciddi kaygılar bulunsa da, söz konusu araçların bilinçli pedagojik rehberlikle kullanıldığında eleştirel düşünme becerisini zayıflatmak yerine güçlendirdiği savunulabilir.\n\nİlk olarak, yapay zekâ destekli sistemler öğrencileri mekanik bilgi taraması ve biçimsel düzenleme yükünden kurtararak üst düzey analize daha fazla zaman ayırmalarına imkân tanımaktadır. Bu bağlamda öğrenci, yalnızca bilgiyi aktaran pasif bir alıcı olmaktan çıkıp farklı kuramsal yaklaşımları karşılaştıran aktif bir araştırmacıya dönüşmektedir. Nitekim güncel yükseköğretim çalışmaları, etkileşimli geri bildirim alan öğrencilerin hipotez kurma ve veri yorumlama performanslarında belirgin bir artış yaşandığını ortaya koymaktadır.\n\nÖte yandan, bazı akademisyenler yapay zekânın hazır metin üretme özelliği nedeniyle öğrencileri kolaycılığa ittiğini ve özgün düşünme alışkanlığını körelttiğini öne sürmektedir. Her ne kadar denetimsiz kullanımın yüzeysel kopyalamaya yol açabileceği yadsınamasa da, bu karamsar yaklaşım ölçme ve değerlendirme yöntemlerinin dönüştürülebilirliğini göz ardı etmektedir. Ne var ki öğrenciden yalnızca sonuç metnini değil, yapay zekâ çıktısındaki mantıksal boşlukları ve kaynak doğruluğunu sorgulayan bir değerlendirme raporu istendiğinde, eleştirel süzgeç zorunlu olarak devreye girmektedir.\n\nSonuç olarak, sunulan gerekçeler ışığında yapay zekâ araçları kendi başına bir tehdit değil, eğitim kültürünün niteliğine göre şekillenen güçlü bir yöntemdir. Üniversitelerin bu teknolojiyi yasaklamak yerine akademik etik, kaynak doğrulama ve eleştirel sorgulama eğitimlerini müfredata dâhil etmesi, geleceğin donanımlı araştırmacılarını yetiştirmek adına en sürdürülebilir çözümdür.",
+            "sampleResponse": "Son yıllarda yapay zekâ araçlarının üniversite eğitimine hızla dâhil olması, akademik dünyanın en yoğun tartışmalarından birini başlatmıştır. Bu dönüşümün öğrencilerin zihinsel bağımsızlığını zedeleyeceği yönünde ciddi kaygılar bulunsa da söz konusu araçların bilinçli pedagojik rehberlikle kullanıldığında eleştirel düşünme becerisini zayıflatmak yerine güçlendirdiği savunulabilir.\n\nİlk olarak yapay zekâ destekli sistemler öğrencileri mekanik bilgi taraması ve biçimsel düzenleme yükünden kurtararak üst düzey analize daha fazla zaman ayırmalarına imkân tanımaktadır. Bu bağlamda öğrenci, yalnızca bilgiyi aktaran pasif bir alıcı olmaktan çıkıp farklı kuramsal yaklaşımları karşılaştıran aktif bir araştırmacıya dönüşmektedir. Nitekim güncel yükseköğretim çalışmaları, etkileşimli geri bildirim alan öğrencilerin hipotez kurma ve veri yorumlama performanslarında belirgin bir artış yaşandığını ortaya koymaktadır.\n\nÖte yandan, bazı akademisyenler yapay zekânın hazır metin üretme özelliği nedeniyle öğrencileri kolaycılığa ittiğini ve özgün düşünme alışkanlığını körelttiğini öne sürmektedir. Her ne kadar denetimsiz kullanımın yüzeysel kopyalamaya yol açabileceği yadsınamasa da bu karamsar yaklaşım ölçme ve değerlendirme yöntemlerinin dönüştürülebilirliğini göz ardı etmektedir. Ne var ki öğrenciden yalnızca sonuç metnini değil, yapay zekâ çıktısındaki mantıksal boşlukları ve kaynak doğruluğunu sorgulayan bir değerlendirme raporu istendiğinde eleştirel süzgeç zorunlu olarak devreye girmektedir.\n\nSonuç olarak sunulan gerekçeler ışığında yapay zekâ araçları kendi başına bir tehdit değil, eğitim kültürünün niteliğine göre şekillenen güçlü bir yöntemdir. Üniversitelerin bu teknolojiyi yasaklamak yerine akademik etik, kaynak doğrulama ve eleştirel sorgulama eğitimlerini müfredata dâhil etmesi, geleceğin donanımlı araştırmacılarını yetiştirmek adına en sürdürülebilir çözümdür.",
+            "minWords": 200,
             "rubricCriteria": [
               {
                 "id": "crit_tr_c1_05_1",
@@ -165937,7 +166304,7 @@
       ],
       "title": "C1 Yakuniy Nazorat · Akademik Nominalizatsiya, Ravishdoshlar va Esse",
       "titleRu": "Итоговый контроль C1 · Академическая номинализация, деепричастия и эссе",
-      "estimatedMinutes": 12,
+      "estimatedMinutes": 22,
       "summary": "C1 darajasidagi -maksızın, -dıkça, -masına rağmen, akademik nominalizatsiya (-ması/-dığı), iboralar va rasmiy nutq nazorati.",
       "summaryRu": "Проверка уровня C1: деепричастия (-maksızın, -dıkça), уступительные конструкции, академическая номинализация и идиомы.",
       "officialCefrDisclaimerUz": "Bu natija BilimYo‘l ichki bosqich tekshiruvi bo‘lib, rasmiy CEFR yoki TYS sertifikatini bermaydi.",
@@ -165970,8 +166337,8 @@
           "id": "lesson_tr_c1_99_s02_q",
           "stepNumber": 2,
           "type": "interactive_question",
-          "title": "2. Sinov savoli (1/6)",
-          "titleRu": "2. Задание (1/6)",
+          "title": "2. Sinov savoli (1/8)",
+          "titleRu": "2. Задание (1/8)",
           "content": "Audiodialogga ko‘ra Ahmetning asosiy ogohlantirishi va Emelning kelajak bashorati nimadan iborat?",
           "contentRu": "В чём заключается предупреждение Ахмета и прогноз Эмель в аудиодиалоге?",
           "interactiveQuestion": {
@@ -166011,8 +166378,8 @@
           "id": "lesson_tr_c1_99_s03_q",
           "stepNumber": 3,
           "type": "interactive_question",
-          "title": "3. Sinov savoli (2/6)",
-          "titleRu": "3. Задание (2/6)",
+          "title": "3. Sinov savoli (2/8)",
+          "titleRu": "3. Задание (2/8)",
           "content": "Akademik xulosaga ko‘ra shahar yangilash loyihalari qachon «o‘zligidan mahrum (kimliksiz)» makonlar yaratadi?",
           "contentRu": "Когда, согласно научному резюме, проекты реновации порождают «безликие» пространства?",
           "interactiveQuestion": {
@@ -166039,8 +166406,8 @@
           "id": "lesson_tr_c1_99_s04_q",
           "stepNumber": 4,
           "type": "interactive_question",
-          "title": "4. Sinov savoli (3/6)",
-          "titleRu": "4. Задание (3/6)",
+          "title": "4. Sinov savoli (3/8)",
+          "titleRu": "4. Задание (3/8)",
           "content": "«Ma’lumotlar to‘liq tekshirilmasdan turib yakuniy qaror qabul qilinmasligi kerak» gapida C1 «-maksızın/-meksizin» ravishdoshi to‘g‘ri qo‘llangan variant qaysi?",
           "contentRu": "Выберите верный вариант уровня C1 с деепричастием «-maksızın/-meksizin» («без предварительной проверки данных»):",
           "interactiveQuestion": {
@@ -166066,8 +166433,8 @@
           "id": "lesson_tr_c1_99_s05_q",
           "stepNumber": 5,
           "type": "interactive_question",
-          "title": "5. Sinov savoli (4/6)",
-          "titleRu": "5. Задание (4/6)",
+          "title": "5. Sinov savoli (4/8)",
+          "titleRu": "5. Задание (4/8)",
           "content": "«Taqdimot oldidan barcha ehtimoliy xavflarni oldindan hisoblab chiqib, muqobil reja tayyorladik» ma’nosini beruvchi C1 fe’l juftligi qaysi?",
           "contentRu": "Какая пара глаголов уровня C1 точнее всего передаёт «заранее предусмотреть риски и разработать альтернативный план»?",
           "interactiveQuestion": {
@@ -166093,8 +166460,8 @@
           "id": "lesson_tr_c1_99_s06_q",
           "stepNumber": 6,
           "type": "interactive_question",
-          "title": "6. Sinov savoli (5/6)",
-          "titleRu": "6. Задание (5/6)",
+          "title": "6. Sinov savoli (5/8)",
+          "titleRu": "6. Задание (5/8)",
           "content": "Dissertatsiya himoyasida tanqidiy savolga C1 ilmiy madaniyat bilan javob beruvchi variantni tanlang:",
           "contentRu": "Выберите академически выверенный ответ уровня C1 на критический вопрос комиссии:",
           "interactiveQuestion": {
@@ -166124,8 +166491,8 @@
           "id": "lesson_tr_c1_99_s07_q",
           "stepNumber": 7,
           "type": "interactive_question",
-          "title": "7. Sinov savoli (6/6)",
-          "titleRu": "7. Задание (6/6)",
+          "title": "7. Sinov savoli (6/8)",
+          "titleRu": "7. Задание (6/8)",
           "content": "«Tajriba ortgani sari murakkab matnlarni tahlil qilish osonlashadi» gapida «artmak» fe’liga «-gani sari» (-dıkça/-tıkça) qo‘shimchasini FıSTıKÇı ŞaHaP qoidasiga ko‘ra ulab yozing:",
           "contentRu": "Впишите форму деепричастия «по мере того как растёт» от глагола «artmak» (-dıkça/-tıkça):",
           "interactiveQuestion": {
@@ -166146,11 +166513,108 @@
           }
         },
         {
-          "id": "lesson_tr_c1_99_s99_summary",
+          "id": "lesson_tr_c1_99_s08_q",
           "stepNumber": 8,
+          "type": "interactive_question",
+          "title": "8. Sinov savoli (7/8)",
+          "titleRu": "8. Задание (7/8)",
+          "content": "C1 Yakuniy yozish (kamida 200 so‘z): «Oliy ta’limda talabalarni birinchi kursdanoq tor ixtisoslikka yo‘naltirish ma’qulmi yoki dastlabki yillarda fanlararo (disiplinler arası) keng asos berish samaraliroqmi?» mavzusida kamida 200 so‘zlik 4 xatboshili akademik esse yozing. -maksızın, -dıkça, -masına rağmen va akademik nominalizatsiyalarni izchil qo‘llang.",
+          "contentRu": "Итоговое письмо C1 (минимум 200 слов): Напишите академическое эссе уровня C1 (не менее 200 слов, 4 абзаца) на тему: «Эффективнее ли ранняя узкая специализация с первого курса или широкая междисциплинарная база в начале обучения в вузе?». Последовательно используйте -maksızın, -dıkça, -masına rağmen и академическую номинализацию.",
+          "interactiveQuestion": {
+            "id": "q_tr_c1_99_write_prod",
+            "courseId": "course_turkish_01",
+            "skillId": "skill_tr_writing",
+            "skillDomain": "writing",
+            "cefrLevel": "C1",
+            "text": "C1 Yakuniy yozish (kamida 200 so‘z): «Oliy ta’limda talabalarni birinchi kursdanoq tor ixtisoslikka yo‘naltirish ma’qulmi yoki dastlabki yillarda fanlararo (disiplinler arası) keng asos berish samaraliroqmi?» mavzusida kamida 200 so‘zlik 4 xatboshili akademik esse yozing. -maksızın, -dıkça, -masına rağmen va akademik nominalizatsiyalarni izchil qo‘llang.",
+            "textRu": "Итоговое письмо C1 (минимум 200 слов): Напишите академическое эссе уровня C1 (не менее 200 слов, 4 абзаца) на тему: «Эффективнее ли ранняя узкая специализация с первого курса или широкая междисциплинарная база в начале обучения в вузе?». Последовательно используйте -maksızın, -dıkça, -masına rağmen и академическую номинализацию.",
+            "contextSnippet": "C1 Yazma Görevi (En az 200 sözcük): Yükseköğretimde erken dönemde dar bir alana odaklanmak mı, yoksa ilk yıllarda disiplinler arası geniş bir temel edinmek mi mezunları geleceğin karmaşık sorunlarına daha iyi hazırlar? Akademik bir deneme yazınız.",
+            "questionType": "writing_prompt",
+            "evaluationMode": "self_assessed",
+            "options": [],
+            "sampleResponse": "Hızla dönüşen iş gücü piyasası ve bilimsel araştırmaların artan karmaşıklığı, yükseköğretim müfredatlarının nasıl kurgulanması gerektiği sorusunu yeniden gündeme taşımıştır. Pek çok sektörün yüksek teknik derinliğe sahip uzmanlar talep etmesine rağmen, üniversite eğitiminin ilk yıllarında disiplinler arası güçlü bir temel sunulması uzun vadede erken ve dar uzmanlaşmaya kıyasla çok daha sürdürülebilir bir akademik donanım kazandırmaktadır.\n\nİlk olarak çağdaş küresel sorunlar tek bir bilim dalının kavramsal sınırları içinde çözülemeyecek kadar çok katmanlıdır. İklim krizi, veri güvenliği veya kentsel sağlık politikaları gibi alanlar; mühendislik bilgisinin yanı sıra hukuk, iktisat ve etik muhakeme becerilerini de zorunlu kılmaktadır. Bu bağlamda öğrenci, komşu disiplinlerin yöntemlerini tanımaksızın yalnızca dar bir teknik alana hapsolduğunda alanlar arası iş birliği gerektiren gerçek yaşam problemlerini bütüncül biçimde okuyamamaktadır. Nitekim farklı fakültelerden ortak seçmeli dersler alan mezunların kariyerlerinin ilerleyen aşamalarında yeni meslek dallarına uyum sağlama hızının belirgin ölçüde yüksek olduğu gözlemlenmektedir.\n\nÖte yandan, erken uzmanlaşmayı savunan çevreler, sınırlı lisans süresinin geniş kuramsal derslerle bölünmesinin mezunların doğrudan mesleki yeterliliğini zayıflatacağını öne sürmektedir. Her ne kadar tıp veya ileri mühendislik gibi alanlarda yoğun uygulamalı eğitimin vazgeçilmez olduğu yadsınamasa da bu durum ilk iki yıldaki yöntem çeşitliliğini dışlamayı gerektirmez. Aksine, eleştirel okuma, istatistiksel düşünme ve bilim felsefesi gibi çekirdek dersler güçlendikçe öğrencinin ileri sınıflardaki teknik uzmanlaşması da derinleşmektedir.\n\nSonuç itibarıyla, yükseköğretimin temel amacı yalnızca bugünün araçlarını kullanan teknikerler değil, yarının öngörülemeyen sorunlarını çözebilecek düşünsel esnekliğe sahip uzmanlar yetiştirmektir. Geniş bir disiplinler arası temeli kademeli uzmanlaşmayla bütünleştiren dengeli müfredatlar, hem bilimsel üretkenlik hem de toplumsal gelişim açısından en isabetli yaklaşımdır.",
+            "minWords": 200,
+            "rubricCriteria": [
+              {
+                "id": "crit_tr_c1_99_w1",
+                "labelUz": "Hajm va akademik arxitektura: kamida 200 so‘z, 4 xatboshi (Giriş + Tez, Gelişme, Karşı Görüş + Çürütme, Sonuç)",
+                "labelRu": "Объём и композиция: не менее 200 слов, 4 чётких абзаца (тезис, аргументация, контраргумент с опровержением, вывод)"
+              },
+              {
+                "id": "crit_tr_c1_99_w2",
+                "labelUz": "C1 ravishdosh va nominalizatsiyalar: «talep etmesine rağmen», «tanımaksızın», «güçlendikçe» va -ması/-dığı aniq qo‘llangan",
+                "labelRu": "Синтаксис C1: точно применены «-masına rağmen», «-maksızın», «-dıkça» и академические номинализации"
+              },
+              {
+                "id": "crit_tr_c1_99_w3",
+                "labelUz": "Yuksak izchillik: «Bu bağlamda», «Nitekim», «Öte yandan», «Her ne kadar ... yadsınamasa da», «Sonuç itibarıyla»",
+                "labelRu": "Академическая связность: «Bu bağlamda», «Nitekim», «Öte yandan», «Her ne kadar ... da», «Sonuç itibarıyla»"
+              },
+              {
+                "id": "crit_tr_c1_99_w4",
+                "labelUz": "Ilmiy registr va TDK aniqligi: «disiplinler arası», «iş gücü», «iş birliği», «pek çok» xatosiz yozilgan",
+                "labelRu": "Научный регистр и точность TDK: «disiplinler arası», «iş gücü», «iş birliği», «pek çok» без ошибок"
+              }
+            ],
+            "selfAssessmentNoticeUz": "Mustaqil mashq va o‘zini baholash rubrikasi. Rasmiy TYS/CEFR sertifikatini bermaydi.",
+            "selfAssessmentNoticeRu": "Самостоятельная практика с критериями самооценки. Не заменяет официальный сертификат TYS/CEFR.",
+            "difficulty": "hard"
+          }
+        },
+        {
+          "id": "lesson_tr_c1_99_s09_q",
+          "stepNumber": 9,
+          "type": "interactive_question",
+          "title": "9. Sinov savoli (8/8)",
+          "titleRu": "9. Задание (8/8)",
+          "content": "C1 Yakuniy gapirish: Ilmiy-ommabop forumda «Qisqa formatli algoritmik media kontentning chuqur mutolaa va diqqat madaniyatiga ta’siri» mavzusida 2 daqiqalik mantiqiy og‘zaki sharh bering: tezis, sababiy tahlil, muvozanatli qarshi nuqtai nazar va amaliy taklif bilan yakunlang.",
+          "contentRu": "Итоговое говорение C1: Выступите на научно-популярном форуме с 2-минутным аналитическим комментарием о влиянии короткого алгоритмического медиаконтента на глубокое чтение и культуру внимания: тезис, причинный анализ, сбалансированная оговорка и практическое предложение.",
+          "interactiveQuestion": {
+            "id": "q_tr_c1_99_speak_prod",
+            "courseId": "course_turkish_01",
+            "skillId": "skill_tr_writing",
+            "skillDomain": "speaking",
+            "cefrLevel": "C1",
+            "text": "C1 Yakuniy gapirish: Ilmiy-ommabop forumda «Qisqa formatli algoritmik media kontentning chuqur mutolaa va diqqat madaniyatiga ta’siri» mavzusida 2 daqiqalik mantiqiy og‘zaki sharh bering: tezis, sababiy tahlil, muvozanatli qarshi nuqtai nazar va amaliy taklif bilan yakunlang.",
+            "textRu": "Итоговое говорение C1: Выступите на научно-популярном форуме с 2-минутным аналитическим комментарием о влиянии короткого алгоритмического медиаконтента на глубокое чтение и культуру внимания: тезис, причинный анализ, сбалансированная оговорка и практическое предложение.",
+            "contextSnippet": "C1 Konuşma Görevi: Bir kültür ve eğitim panelinde kısa formatlı algoritmik içeriklerin derin okuma alışkanlığına etkisini değerlendiriniz; hem riskleri hem olumlu olanakları ele alarak somut bir öneri sununuz.",
+            "questionType": "speaking_prompt",
+            "evaluationMode": "self_assessed",
+            "options": [],
+            "sampleResponse": "Değerli katılımcılar, kısa formatlı ve algoritma güdümlü dijital içeriklerin yaygınlaşması, çağdaş toplumun bilgiyle kurduğu ilişkiyi köklü biçimde dönüştürmektedir. Bu tür formatların bilgiye erişimi demokratikleştirmesine ve karmaşık konuları geniş kitlelere ilk adımda sevdirmesine rağmen, bu akışın uzun soluklu metinlere odaklanma sabrını zayıflattığı açıkça görülmektedir. Sürekli hızlı uyaranlara maruz kaldıkça zihin, derinlemesine çözümleme yerine anlık özetlere yönelmekte; bunun sonucunda eleştirel sorgulama refleksi geri planda kalmaktadır. Elbette çözümü bu platformları bütünüyle dışlamakta aramak gerçekçi değildir. Bunun yerine eğitim kurumlarının ve yayıncıların kısa içerikleri bir hedef olarak değil, okuyucuyu nitelikli kitaplara ve uzun araştırmalara yönlendiren bir eşik olarak tasarlaması gerekir. Özetle, dijital hız ile düşünsel derinlik arasında bilinçli bir denge kurabildiğimiz ölçüde sağlıklı bir okuma kültürünü koruyabiliriz.",
+            "rubricCriteria": [
+              {
+                "id": "crit_tr_c1_99_s1",
+                "labelUz": "Analitik nutq qamrovi: ijobiy jihat, kognitiv xavf, realistik ogohlantirish va aniq taklif izchil berilgan",
+                "labelRu": "Аналитический охват: раскрыты позитивный эффект, когнитивный риск, реалистичная оговорка и конкретное предложение"
+              },
+              {
+                "id": "crit_tr_c1_99_s2",
+                "labelUz": "C1 og‘zaki sintaksis: «-masına rağmen», «-dıkça», «-diğimiz ölçüde» kabi murakkab qoliplar ravon ishlatilgan",
+                "labelRu": "Синтаксис устной речи C1: бегло использованы «-masına rağmen», «-dıkça», «-diğimiz ölçüde»"
+              },
+              {
+                "id": "crit_tr_c1_99_s3",
+                "labelUz": "Akademik-ommabop leksika: «algoritma güdümlü», «uzun soluklu», «derinlemesine çözümleme», «eleştirel sorgulama»",
+                "labelRu": "Точная лексика C1: «algoritma güdümlü», «uzun soluklu», «derinlemesine çözümleme», «eleştirel sorgulama»"
+              },
+              {
+                "id": "crit_tr_c1_99_s4",
+                "labelUz": "Auditoriyaga murojaat va xulosa: «Değerli katılımcılar» kirishi va «Özetle» bilan ishonchli yakun",
+                "labelRu": "Контакт с аудиторией: уверенное вступление «Değerli katılımcılar» и чёткое резюме «Özetle»"
+              }
+            ],
+            "selfAssessmentNoticeUz": "Mustaqil mashq va o‘zini baholash rubrikasi. Rasmiy TYS/CEFR sertifikatini bermaydi.",
+            "selfAssessmentNoticeRu": "Самостоятельная практика с критериями самооценки. Не заменяет официальный сертификат TYS/CEFR.",
+            "difficulty": "hard"
+          }
+        },
+        {
+          "id": "lesson_tr_c1_99_s99_summary",
+          "stepNumber": 10,
           "type": "concept",
-          "title": "8. CEFR C1 bosqich yakuni",
-          "titleRu": "8. Итоги этапа CEFR C1",
+          "title": "10. CEFR C1 bosqich yakuni",
+          "titleRu": "10. Итоги этапа CEFR C1",
           "content": "Quyida CEFR C1 bosqichi bo‘yicha ko‘nikmalar kesimidagi natijangiz ko‘rsatilgan. Bu ichki bosqich tekshiruvi bo‘lib, TYS sertifikat darajasini anglatmaydi.",
           "contentRu": "Ниже показана статистика по навыкам за этап CEFR C1. Это внутренняя проверка этапа (не оценка сертификата TYS)."
         }
@@ -166182,8 +166646,8 @@
         "reviewStatus": "published",
         "editorial": {
           "aiQaStatus": "passed",
-          "aiQaVersion": "turkish-ai-qa-2026-12-19",
-          "aiFindingsFixed": 1,
+          "aiQaVersion": "turkish-expansion-ai-qa-2026-12-20",
+          "aiFindingsFixed": 3,
           "humanReviewStatus": "pending",
           "humanReviewer": null,
           "humanReviewedAt": null
@@ -167600,13 +168064,14 @@
             "skillId": "skill_tr_writing",
             "skillDomain": "writing",
             "cefrLevel": "C2",
-            "text": "C2 Rasmiy muzokara xati: Hamkor kompaniyaning logistika kechikishi tufayli shartnomaning 7-moddasiga (mücbir sebep va jarima chegirmasi) o‘zgartirish kiritishni taklif qiluvchi 130–160 so‘zlik diplomatik memorandum yozing.",
-            "textRu": "Письменное задание C2: напишите дипломатический меморандум (130–160 слов) с предложением скорректировать ст. 7 договора (форс-мажор и смягчение штрафов из-за логистических задержек).",
+            "text": "C2 Rasmiy muzokara xati: Hamkor kompaniyaning logistika kechikishi tufayli shartnomaning 7-moddasiga (mücbir sebep va jarima chegirmasi) o‘zgartirish kiritishni taklif qiluvchi kamida 220 so‘zlik diplomatik memorandum yozing.",
+            "textRu": "Письменное задание C2: напишите дипломатический меморандум (не менее 220 слов) с предложением скорректировать ст. 7 договора (форс-мажор и смягчение штрафов из-за логистических задержек).",
             "contextSnippet": "Kalit qoliplar: işbu sözleşme, saklı kalmak kaydıyla, mücbir sebep, karşılıklı menfaat, arz/rica ederim.",
             "questionType": "writing_prompt",
             "evaluationMode": "self_assessed",
             "options": [],
-            "sampleResponse": "Sayın Yetkili,\n\nTaraflar arasında yürürlükte bulunan işbu tedarik sözleşmesinin 7. maddesinin uygulanmasına ilişkin değerlendirmemizi ve çözüm önerimizi bilgilerinize sunarız. Son çeyrekte bölgesel gümrük geçişlerinde ve uluslararası taşımacılık koridorlarında yaşanan, her iki tarafın da kontrolü dışında gelişen gecikmeler mevcut teslimat takviminin öngörülebilirliğini olumsuz etkilemiştir.\n\nSözleşmeden doğan mevcut yasal hak ve yükümlülüklerimiz saklı kalmak kaydıyla, uzun vadeli ticari iş birliğimizin sürdürülebilirliğini güvence altına almak amacıyla ek bir protokol düzenlenmesini öneriyoruz. Bu kapsamda, yetkili resmî mercilerce belgelenmiş ve on beş iş gününü aşan sınır geçiş aksaklıklarının mücbir sebep kapsamına alınması, buna karşılık on beş güne kadar olan teknik gecikmelerde cezai şart yerine kademeli uyarı ve telafi mekanizmasının uygulanması karşılıklı menfaatlerimizi adil biçimde dengeleyecektir.\n\nÖnerimizin hukuk müşavirliğinizce değerlendirilmesini ve revize taslak metin üzerinde önümüzdeki hafta çevrim içi bir müzakere oturumu düzenlenmesini saygılarımızla arz ederiz.",
+            "sampleResponse": "Sayın Yetkili,\n\nTaraflar arasında yürürlükte bulunan işbu tedarik sözleşmesinin 7. maddesinin uygulanmasına ilişkin hukuki ve operasyonel değerlendirmemiz ile dengeli çözüm önerimizi bilgilerinize sunarız. Son çeyrekte bölgesel gümrük geçişlerinde ve uluslararası taşımacılık koridorlarında yaşanan, her iki tarafın da kontrolü dışında gelişen idari ve iklimsel gecikmeler mevcut teslimat takviminin öngörülebilirliğini olumsuz etkilemiştir. Sürecin tarafımızdan kaynaklanmayan bu dışsal etkenlerle uzaması, mevcut cezai şart hükümlerinin hakkaniyet ilkesiyle bağdaşmayacak biçimde işlemesi riskini doğurmaktadır.\n\nSözleşmeden doğan mevcut yasal hak ve yükümlülüklerimiz saklı kalmak kaydıyla, uzun vadeli ticari iş birliğimizin sürdürülebilirliğini ve tedarik zincirinin sürekliliğini güvence altına almak amacıyla ek bir protokol düzenlenmesini öneriyoruz. Bu kapsamda, yetkili resmî mercilerce belgelenmiş ve kırk sekiz saat içinde karşı tarafa yazılı olarak bildirilmiş olmak koşuluyla, on beş iş gününü aşan sınır geçiş aksaklıklarının mücbir sebep kapsamına alınması isabetli olacaktır. Buna karşılık, on beş iş gününe kadar olan teknik veya lojistik gecikmelerde doğrudan cezai şart yerine kademeli uyarı, öncelikli alternatif sevkiyat hattı ve kısmi teslimat temelli telafi mekanizmasının uygulanması karşılıklı menfaatlerimizi adil biçimde dengeleyecektir.\n\nBelirtilen geçici düzenlemenin ürün kalite standartlarını, garanti yükümlülüklerini ve mutabık kalınan ödeme takvimini hiçbir biçimde zedelemeyeceğini özellikle vurgulamak isteriz. Ayrıca ek protokolün yürürlük süresi boyunca aylık lojistik performans raporlarının şeffaf biçimde paylaşılması ve ortak erken uyarı mekanizmasının kurulması karşılıklı güveni daha da pekiştirecektir. Bu yaklaşımın olası uyuşmazlıkları daha doğmadan önleyeceğine ve kurumsal ortaklığımızı uzun vadede güçlendireceğine inanıyoruz. Önerimizin hukuk müşavirliğinizce değerlendirilmesini ve revize ek protokol taslağı üzerinde önümüzdeki hafta çevrim içi bir müzakere oturumu düzenlenmesini saygılarımızla arz ederiz.",
+            "minWords": 220,
             "rubricCriteria": [
               {
                 "id": "c2_w_register",
@@ -224841,7 +225306,7 @@
       ],
       "title": "C2 Yakuniy Nazorat · Pragmatika, Ritorika, Huquqiy Muzokara va Sintez",
       "titleRu": "Итоговый контроль C2 · Прагматика, риторика, переговоры и синтез",
-      "estimatedMinutes": 12,
+      "estimatedMinutes": 25,
       "summary": "C2 modulidagi pragmatik yuklamalar, devrik cümle, shartnoma tili va madaniyatlararo mediasiya bo‘yicha yakuniy baholash.",
       "summaryRu": "Итоговая оценка модуля C2: прагматические частицы, инверсия, язык контрактов и межкультурная медиация.",
       "officialCefrDisclaimerUz": "Bu natija BilimYo‘l ichki bosqich tekshiruvi bo‘lib, rasmiy CEFR yoki TYS sertifikatini bermaydi.",
@@ -224874,8 +225339,8 @@
           "id": "lesson_tr_c2_99_s02_q",
           "stepNumber": 2,
           "type": "interactive_question",
-          "title": "2. Sinov savoli (1/6)",
-          "titleRu": "2. Задание (1/6)",
+          "title": "2. Sinov savoli (1/8)",
+          "titleRu": "2. Задание (1/8)",
           "content": "Audiodialogga ko‘ra qarshi tomonning shubhalari aynan nima sababdan yo‘qoldi va Emel qanday yakuniy xulosa chiqardi?",
           "contentRu": "Почему в аудиодиалоге исчезли сомнения партнёров и какой итог подвела Эмель?",
           "interactiveQuestion": {
@@ -224915,8 +225380,8 @@
           "id": "lesson_tr_c2_99_s03_q",
           "stepNumber": 3,
           "type": "interactive_question",
-          "title": "3. Sinov savoli (2/6)",
-          "titleRu": "3. Задание (2/6)",
+          "title": "3. Sinov savoli (2/8)",
+          "titleRu": "3. Задание (2/8)",
           "content": "Parchadagi «Değişir kentlerin silueti, yıkılır eski yapılar» devrik tuzilmasi qanday uslubiy samara yaratmoqda?",
           "contentRu": "Какой стилистический эффект создаёт инверсия «Değişir kentlerin silueti, yıkılır eski yapılar»?",
           "interactiveQuestion": {
@@ -224943,8 +225408,8 @@
           "id": "lesson_tr_c2_99_s04_q",
           "stepNumber": 4,
           "type": "interactive_question",
-          "title": "4. Sinov savoli (3/6)",
-          "titleRu": "4. Задание (3/6)",
+          "title": "4. Sinov savoli (3/8)",
+          "titleRu": "4. Задание (3/8)",
           "content": "«Mazkur qoida bo‘yicha nizolar, tomonlarning qonuniy huquqlari saqlanib qolishi sharti bilan, hakamlik orqali hal etiladi» gapida unli tushishi va huquqiy qoliplar to‘liq to‘g‘ri berilgan variant qaysi?",
           "contentRu": "Выберите юридически и орфографически безупречный вариант уровня C2:",
           "interactiveQuestion": {
@@ -224970,8 +225435,8 @@
           "id": "lesson_tr_c2_99_s05_q",
           "stepNumber": 5,
           "type": "interactive_question",
-          "title": "5. Sinov savoli (4/6)",
-          "titleRu": "5. Задание (4/6)",
+          "title": "5. Sinov savoli (4/8)",
+          "titleRu": "5. Задание (4/8)",
           "content": "«Bu islohot iqtisodiyotni sekinlashtirmadi; ___, eksport hajmi keskin oshdi; ___ yil oxiridagi statistika ham buni tasdiqladi.» bo‘shliqlarga eng aniq C2 juftligi qaysi?",
           "contentRu": "Выберите наиболее точную пару прагматических связок C2 для двух пропусков:",
           "interactiveQuestion": {
@@ -224997,8 +225462,8 @@
           "id": "lesson_tr_c2_99_s06_q",
           "stepNumber": 6,
           "type": "interactive_question",
-          "title": "6. Sinov savoli (5/6)",
-          "titleRu": "6. Задание (5/6)",
+          "title": "6. Sinov savoli (5/8)",
+          "titleRu": "6. Задание (5/8)",
           "content": "Ikki ma’ruzachining fikrini C2 uslubida sintez qiluvchi yakuniy javobni tanlang:",
           "contentRu": "Выберите синтезирующее заключение уровня C2 для закрытия панели:",
           "interactiveQuestion": {
@@ -225028,8 +225493,8 @@
           "id": "lesson_tr_c2_99_s07_q",
           "stepNumber": 7,
           "type": "interactive_question",
-          "title": "7. Sinov savoli (6/6)",
-          "titleRu": "7. Задание (6/6)",
+          "title": "7. Sinov savoli (6/8)",
+          "titleRu": "7. Задание (6/8)",
           "content": "Yuqori idoraga (Vazirlikka) yozilgan rasmiy xatdagi 2 ta registr va false-friend xatosini (rica / kar) tuzatib to‘g‘ri variantni tanlang:",
           "contentRu": "Исправьте 2 ошибки регистра и орфографии в официальном письме в министерство:",
           "interactiveQuestion": {
@@ -225053,11 +225518,108 @@
           }
         },
         {
-          "id": "lesson_tr_c2_99_s99_summary",
+          "id": "lesson_tr_c2_99_s08_q",
           "stepNumber": 8,
+          "type": "interactive_question",
+          "title": "8. Sinov savoli (7/8)",
+          "titleRu": "8. Задание (7/8)",
+          "content": "C2 Yakuniy yozish (kamida 250 so‘z): «Avtomatlashtirilgan tarjima texnologiyalari davrida tilning badiiy nozikligi, iboralar xotirasi va madaniy tarjimonlikning o‘rni» mavzusida kamida 250 so‘zlik C2 darajasidagi tanqidiy-falsafiy esse yozing. Pragmatik bog‘lovchilar (bilakis, nitekim, kaldı ki, oysa), kamida bitta uslubiy urg‘uli sintaktik burilish va yuksak leksik aniqlikni namoyon eting.",
+          "contentRu": "Итоговое письмо C2 (минимум 250 слов): Напишите критико-философское эссе уровня C2 (не менее 250 слов) на турецком: «Художественные оттенки языка, память идиом и роль культурного перевода в эпоху автоматизированного машинного перевода». Используйте прагматические маркеры (bilakis, nitekim, kaldı ki, oysa), выразительный синтаксис и высокую лексическую точность.",
+          "interactiveQuestion": {
+            "id": "q_tr_c2_99_write_prod",
+            "courseId": "course_turkish_01",
+            "skillId": "skill_tr_vocab",
+            "skillDomain": "writing",
+            "cefrLevel": "C2",
+            "text": "C2 Yakuniy yozish (kamida 250 so‘z): «Avtomatlashtirilgan tarjima texnologiyalari davrida tilning badiiy nozikligi, iboralar xotirasi va madaniy tarjimonlikning o‘rni» mavzusida kamida 250 so‘zlik C2 darajasidagi tanqidiy-falsafiy esse yozing. Pragmatik bog‘lovchilar (bilakis, nitekim, kaldı ki, oysa), kamida bitta uslubiy urg‘uli sintaktik burilish va yuksak leksik aniqlikni namoyon eting.",
+            "textRu": "Итоговое письмо C2 (минимум 250 слов): Напишите критико-философское эссе уровня C2 (не менее 250 слов) на турецком: «Художественные оттенки языка, память идиом и роль культурного перевода в эпоху автоматизированного машинного перевода». Используйте прагматические маркеры (bilakis, nitekim, kaldı ki, oysa), выразительный синтаксис и высокую лексическую точность.",
+            "contextSnippet": "C2 Yazma Görevi (En az 250 sözcük): Otomatik çeviri sistemlerinin giderek kusursuzlaştığı bir çağda, bir dilin deyim dünyasını, ince ironisini ve kültürel belleğini aktarmada insan çevirmenliğinin ve edebî duyarlılığın neden hâlâ vazgeçilmez olduğunu derinlikli bir denemeyle çözümleyiniz.",
+            "questionType": "writing_prompt",
+            "evaluationMode": "self_assessed",
+            "options": [],
+            "sampleResponse": "Günümüzde yapay zekâ temelli çeviri sistemleri teknik belgeleri, ticari yazışmaları ve gündelik haber metinlerini şaşırtıcı bir hızla farklı dillere aktarabilmektedir. Bu olağanüstü teknolojik ilerleme, ilk bakışta diller arasındaki sınırların tümüyle silindiği ve insan çevirmenliğinin tarihsel ömrünü tamamladığı izlenimini doğurmaktadır. Oysa dil, yalnızca sözlük karşılıklarının yan yana dizildiği mekanik bir işaretler dizgesi değildir; bir toplumun yüzyıllar boyunca biriktirdiği mizahı, kederi, nezaket inceliklerini ve tarihsel göndermelerini barındıran canlı bir bellek alanıdır.\n\nYalnızca açıkça dile getirilen hükümlerde değil, bir tümcenin söylenmeden bırakılan boşluğunda gizlidir gerçek anlam. Makine çevirisi istatistiksel olasılıklara dayanarak yüzeydeki sözcükleri ustalıkla eşleştirebilir. Ne var ki bir deyimin ardındaki ince ironiyi, bir hitaptaki toplumsal mesafeyi ya da bağlama göre bambaşka bir duygu yüklenen tek bir edatın tınısını sezmekte sıkça yetersiz kalır. Nitekim Türkçede «gönül almak», «ince eleyip sık dokumak» veya sezdirim yükü bağlamdan bağlama değişen «meğer» ile «hani» gibi unsurlar, düz bir bilgi aktarımıyla karşılandığında bütün ruhsal derinliğini yitirir. Kaldı ki çeviri eylemi iki dil arasında pasif bir köprü kurmakla sınırlı değildir; bilakis, bir kültürün dünya algısını başka bir kültürün duyarlılığında incitmeden yeniden yaratma sanatıdır.\n\nBu noktada teknolojinin rolünü büsbütün reddetmek de isabetli bir tutum olmayacaktır. Otomatik araçların standartlaştırılmış ve tekrarlayıcı metinlerde sağladığı zaman kazanımı, uzman çevirmenlerin ve dil bilimcilerin edebî, hukuki ve diplomatik metinlerdeki çok katmanlı yorum çalışmalarına yoğunlaşmasına olanak tanımaktadır. Bir başka deyişle, yapay zekâ nitelikli kültürel aracılığı ortadan kaldırmamakta; aksine, yüzeysel çeviri ile yaratıcı yorum arasındaki farkı her zamankinden daha görünür kılmaktadır.\n\nSonuç olarak küresel etkileşimin hız kazandığı çağımızda dilsel çeşitliliğin ve kültürel özgünlüğün korunması, sözcüklerin yalnızca sözlük değerini değil tarihsel vicdanını da işitebilen insan duyarlılığına bağlıdır. Otomatik sistemler iletişimin kapısını aralayabilir. Ancak iki toplumun gerçekten birbirini anlamasını sağlayan kalıcı yakınlık, yalnızca incelikli bir kültürel çeviri bilinciyle inşa edilebilir.",
+            "minWords": 250,
+            "rubricCriteria": [
+              {
+                "id": "crit_tr_c2_99_w1",
+                "labelUz": "Hajm va konseptual chuqurlik: kamida 250 so‘z, ko‘p qatlamli tezis, madaniy misollar, muvozanatli sintez va falsafiy yakun",
+                "labelRu": "Объём и концептуальная глубина: не менее 250 слов, многослойный тезис, культурные примеры и взвешенный синтез"
+              },
+              {
+                "id": "crit_tr_c2_99_w2",
+                "labelUz": "Pragmatik bog‘lovchilar va ritorika: «Oysa», «Ne var ki», «Nitekim», «Kaldı ki», «bilakis», «Bir başka deyişle» va devrik urg‘u",
+                "labelRu": "Прагматика и риторика: «Oysa», «Ne var ki», «Nitekim», «Kaldı ki», «bilakis», «Bir başka deyişle» и инверсия"
+              },
+              {
+                "id": "crit_tr_c2_99_w3",
+                "labelUz": "C2 leksik noziklik: «işaretler dizgesi», «toplumsal mesafe», «tarihsel vicdan», «kültürel aracılık» kabi boy birikmalar",
+                "labelRu": "Лексическая точность C2: тонкие академические и художественные коллокации без клише"
+              },
+              {
+                "id": "crit_tr_c2_99_w4",
+                "labelUz": "Benuqson TDK imlosi: sirkumflekslar («yapay zekâ», «edebî», «hâlâ») va ajratib yozish («dil bilimcilerin», «yan yana», «ne var ki»)",
+                "labelRu": "Безупречная орфография TDK: циркумфлексы («yapay zekâ», «edebî», «hâlâ») и раздельное написание"
+              }
+            ],
+            "selfAssessmentNoticeUz": "Mustaqil mashq va o‘zini baholash rubrikasi. Rasmiy TYS/CEFR sertifikatini bermaydi.",
+            "selfAssessmentNoticeRu": "Самостоятельная практика с критериями самооценки. Не заменяет официальный сертификат TYS/CEFR.",
+            "difficulty": "hard"
+          }
+        },
+        {
+          "id": "lesson_tr_c2_99_s09_q",
+          "stepNumber": 9,
+          "type": "interactive_question",
+          "title": "9. Sinov savoli (8/8)",
+          "titleRu": "9. Задание (8/8)",
+          "content": "C2 Yakuniy gapirish: Xalqaro shahar merosi va barqaror turizm sammitining yopilishida ikki qarama-qarshi tomon — tarixiy mahallalarni qat’iy muhofaza qilish tarafdorlari hamda turizm daromadini kengaytirishni istovchi tadbirkorlar — pozitsiyalarini uyg‘unlashtiruvchi C2 darajasidagi yakuniy mediasiya nutqini so‘zlang.",
+          "contentRu": "Итоговое говорение C2: На закрытии международного саммита по городскому наследию и устойчивому туризму произнесите заключительную медиационную речь уровня C2, объединяющую две позиции — строгую охрану исторических кварталов и стремление бизнеса расширить туристические доходы.",
+          "interactiveQuestion": {
+            "id": "q_tr_c2_99_speak_prod",
+            "courseId": "course_turkish_01",
+            "skillId": "skill_tr_vocab",
+            "skillDomain": "speaking",
+            "cefrLevel": "C2",
+            "text": "C2 Yakuniy gapirish: Xalqaro shahar merosi va barqaror turizm sammitining yopilishida ikki qarama-qarshi tomon — tarixiy mahallalarni qat’iy muhofaza qilish tarafdorlari hamda turizm daromadini kengaytirishni istovchi tadbirkorlar — pozitsiyalarini uyg‘unlashtiruvchi C2 darajasidagi yakuniy mediasiya nutqini so‘zlang.",
+            "textRu": "Итоговое говорение C2: На закрытии международного саммита по городскому наследию и устойчивому туризму произнесите заключительную медиационную речь уровня C2, объединяющую две позиции — строгую охрану исторических кварталов и стремление бизнеса расширить туристические доходы.",
+            "contextSnippet": "C2 Konuşma Görevi: Tarihî kent dokusunun korunması ile turizm gelirlerinin artırılması arasında gerilim yaşayan iki paydaş grubunu ortak bir vizyonda buluşturan, incelikli ve sentezleyici bir kapanış konuşması yapınız.",
+            "questionType": "speaking_prompt",
+            "evaluationMode": "self_assessed",
+            "options": [],
+            "sampleResponse": "Saygıdeğer konuklar, gün boyunca dinlediğimiz tüm sunumlar aslında karşıt gibi görünen iki kaygının aynı temel soruda kesiştiğini gösterdi: Tarihî kentlerimizi hem bugün yaşatıp hem de geleceğe nasıl taşıyacağız? Bir yanda kültürel dokunun ticarileşme baskısı altında aşınmasından endişe eden koruma uzmanları, diğer yanda yerel esnafın ve istihdamın nefes almasını savunan sektör temsilcileri bulunuyor. Buradan hareketle, koruma ile kalkınmayı birbirini dışlayan iki kutup olarak görmek yanıltıcıdır; bilakis, özgün kimliğini yitirmiş bir kent uzun vadede ziyaretçi çekiciliğini de hızla kaybeder. Nitekim dünyada başarıya ulaşan modeller, ziyaretçi yoğunluğunu dört mevsime yayan, yerel zanaatı destekleyen ve elde edilen gelirin belirli bir payını doğrudan restorasyona aktaran dengeli yönetim anlayışına dayanmaktadır. Bir başka deyişle, ortak paydamız kısa vadeli kalabalık değil, nitelikli ve sürdürülebilir kent yaşamıdır. Bu bilinçle oluşturacağımız ortak izleme kurulunun tüm paydaşlar için kalıcı bir güven zemini kuracağına inanıyor, katkılarınız için teşekkür ediyorum.",
+            "rubricCriteria": [
+              {
+                "id": "crit_tr_c2_99_s1",
+                "labelUz": "Mediasiya va sintez: ikkala tomon xavotiri xolis ifodalangan va umumiy strategik yechim («ortak payda») shakllantirilgan",
+                "labelRu": "Медиация и синтез: беспристрастно отражены интересы обеих сторон и сформулировано общее стратегическое решение"
+              },
+              {
+                "id": "crit_tr_c2_99_s2",
+                "labelUz": "C2 pragmatik-ritorik vositalar: «Buradan hareketle», «bilakis», «Nitekim», «Bir başka deyişle» tabiiy oqimda qo‘llangan",
+                "labelRu": "Прагматика и риторика C2: естественно использованы «Buradan hareketle», «bilakis», «Nitekim», «Bir başka deyişle»"
+              },
+              {
+                "id": "crit_tr_c2_99_s3",
+                "labelUz": "Diplomatik registr va boy leksika: «kültürel doku», «birbirini dışlayan iki kutup», «dengeli yönetim», «güven zemini»",
+                "labelRu": "Дипломатический регистр: богатая терминология и выразительные метафоры без перегруженности"
+              },
+              {
+                "id": "crit_tr_c2_99_s4",
+                "labelUz": "Yuqori nutq madaniyati: ritorik savol, ravon sintaktik pauzalar va protokolda munosib yopilish iborasi",
+                "labelRu": "Высокая культура речи: риторический вопрос, выверенный ритм и безупречное протокольное завершение"
+              }
+            ],
+            "selfAssessmentNoticeUz": "Mustaqil mashq va o‘zini baholash rubrikasi. Rasmiy TYS/CEFR sertifikatini bermaydi.",
+            "selfAssessmentNoticeRu": "Самостоятельная практика с критериями самооценки. Не заменяет официальный сертификат TYS/CEFR.",
+            "difficulty": "hard"
+          }
+        },
+        {
+          "id": "lesson_tr_c2_99_s99_summary",
+          "stepNumber": 10,
           "type": "concept",
-          "title": "8. CEFR C2 bosqich yakuni",
-          "titleRu": "8. Итоги этапа CEFR C2",
+          "title": "10. CEFR C2 bosqich yakuni",
+          "titleRu": "10. Итоги этапа CEFR C2",
           "content": "Quyida CEFR C2 bosqichi bo‘yicha ko‘nikmalar kesimidagi natijangiz ko‘rsatilgan. Bu ichki bosqich tekshiruvi bo‘lib, TYS sertifikat darajasini anglatmaydi.",
           "contentRu": "Ниже показана статистика по навыкам за этап CEFR C2. Это внутренняя проверка этапа (не оценка сертификата TYS)."
         }
@@ -225089,8 +225651,8 @@
         "reviewStatus": "published",
         "editorial": {
           "aiQaStatus": "passed",
-          "aiQaVersion": "turkish-ai-qa-2026-12-19",
-          "aiFindingsFixed": 1,
+          "aiQaVersion": "turkish-expansion-ai-qa-2026-12-20",
+          "aiFindingsFixed": 4,
           "humanReviewStatus": "pending",
           "humanReviewer": null,
           "humanReviewedAt": null
@@ -225931,7 +226493,8 @@
             "questionType": "writing_prompt",
             "evaluationMode": "self_assessed",
             "options": [],
-            "sampleResponse": "Günümüzde hızla büyüyen metropollerde ulaşım politikaları, kent sakinlerinin hem bedensel sağlığını hem de gündelik zaman yönetimini doğrudan belirlemektedir. Bireysel otomobil kullanımının kademeli olarak sınırlandırılması ve buna paralel biçimde toplu taşıma ile güvenli bisiklet ağlarının yaygınlaştırılması, kısa vadede alışkanlık değişimi gerektirse de uzun vadede kent yaşam kalitesini köklü biçimde yükseltecektir.\n\nÖncelikle çevresel ve sağlık kazanımları göz ardı edilemez. Yoğun otomobil trafiği yalnızca hava kirliliğini ve gürültü düzeyini artırmakla kalmıyor, aynı zamanda hareketsiz bir kent kültürü yaratarak kronik hastalık riskini büyütüyor. Oysa raylı sistemlerin genişletilmesi ve kesintisiz bisiklet yollarının kurulması, karbon salımını belirgin ölçüde azaltırken yurttaşları günlük yaşamın doğal bir parçası olarak fiziksel etkinliğe yönlendiriyor. Nitekim Avrupa ve Türkiye'deki birçok pilot bölgede yayalaştırılan caddelerde hem hava kalitesinin iyileştiği hem de yerel esnafın cirosunun arttığı gözlemlenmiştir.\n\nÖte yandan, bu dönüşümün ekonomik verimliliği yavaşlatacağı ve özellikle merkeze uzak mahallelerde yaşayanları mağdur edeceği yönünde eleştiriler dile getirilmektedir. Her ne kadar yetersiz altyapıyla getirilen ani kısıtlamalar haklı tepkilere yol açsa da, çözüm yasakçılık değil bütüncül planlamadır. Aktarma merkezlerinin çoğaltılması, gece seferlerinin artırılması ve yaşlılar ile engelliler için erişilebilir mikromobilite seçeneklerinin sunulması bu kaygıyı büyük ölçüde ortadan kaldıracaktır.\n\nSonuç olarak, otomobil merkezli kent tasarımından insan odaklı ulaşım düzenine geçmek bir lüks değil, sürdürülebilir bir gelecek için zorunluluktur. Güçlü toplu taşıma yatırımlarıyla desteklenen kademeli düzenlemeler, kentleri daha temiz, daha güvenli ve daha yaşanabilir ortak alanlara dönüştürecektir.",
+            "sampleResponse": "Günümüzde hızla büyüyen metropollerde ulaşım politikaları, kent sakinlerinin hem bedensel sağlığını hem de gündelik zaman yönetimini doğrudan belirlemektedir. Bireysel otomobil kullanımının kademeli olarak sınırlandırılması ve buna paralel biçimde toplu taşıma ile güvenli bisiklet ağlarının yaygınlaştırılması, kısa vadede alışkanlık değişimi gerektirse de uzun vadede kent yaşam kalitesini köklü biçimde yükseltecektir.\n\nÖncelikle çevresel ve sağlık kazanımları göz ardı edilemez. Yoğun otomobil trafiği yalnızca hava kirliliğini ve gürültü düzeyini artırmakla kalmıyor, aynı zamanda hareketsiz bir kent kültürü yaratarak kronik hastalık riskini büyütüyor. Oysa raylı sistemlerin genişletilmesi ve kesintisiz bisiklet yollarının kurulması, karbon salımını belirgin ölçüde azaltırken yurttaşları günlük yaşamın doğal bir parçası olarak fiziksel etkinliğe yönlendiriyor. Nitekim Avrupa ve Türkiye'deki birçok pilot bölgede yayalaştırılan caddelerde hem hava kalitesinin iyileştiği hem de yerel esnafın cirosunun arttığı gözlemlenmiştir.\n\nÖte yandan, bu dönüşümün ekonomik verimliliği yavaşlatacağı ve özellikle merkeze uzak mahallelerde yaşayanları mağdur edeceği yönünde eleştiriler dile getirilmektedir. Her ne kadar yetersiz altyapıyla getirilen ani kısıtlamalar haklı tepkilere yol açsa da çözüm yasakçılık değil bütüncül planlamadır. Aktarma merkezlerinin çoğaltılması, gece seferlerinin artırılması ve yaşlılar ile engelliler için erişilebilir mikromobilite seçeneklerinin sunulması bu kaygıyı büyük ölçüde ortadan kaldıracaktır.\n\nSonuç olarak otomobil merkezli kent tasarımından insan odaklı ulaşım düzenine geçmek bir lüks değil, sürdürülebilir bir gelecek için zorunluluktur. Güçlü toplu taşıma yatırımlarıyla desteklenen kademeli düzenlemeler, kentleri daha temiz, daha güvenli ve daha yaşanabilir ortak alanlara dönüştürecektir.",
+            "minWords": 200,
             "rubricCriteria": [
               {
                 "id": "tys_w_volume",
@@ -246054,7 +246617,7 @@
       "status": "locked",
       "isReinforcement": false,
       "targetLessonId": "lesson_tr_a1_99",
-      "estimatedMinutes": 12,
+      "estimatedMinutes": 15,
       "order": 23
     },
     {
@@ -246605,7 +247168,7 @@
       "status": "locked",
       "isReinforcement": false,
       "targetLessonId": "lesson_tr_a2_99",
-      "estimatedMinutes": 12,
+      "estimatedMinutes": 16,
       "order": 46
     },
     {
@@ -247300,7 +247863,7 @@
       "status": "locked",
       "isReinforcement": false,
       "targetLessonId": "lesson_tr_b1_99",
-      "estimatedMinutes": 12,
+      "estimatedMinutes": 18,
       "order": 75
     },
     {
@@ -247995,7 +248558,7 @@
       "status": "locked",
       "isReinforcement": false,
       "targetLessonId": "lesson_tr_b2_99",
-      "estimatedMinutes": 12,
+      "estimatedMinutes": 20,
       "order": 104
     },
     {
@@ -248858,7 +249421,7 @@
       "status": "locked",
       "isReinforcement": false,
       "targetLessonId": "lesson_tr_c1_99",
-      "estimatedMinutes": 12,
+      "estimatedMinutes": 22,
       "order": 140
     },
     {
@@ -249697,7 +250260,7 @@
       "status": "locked",
       "isReinforcement": false,
       "targetLessonId": "lesson_tr_c2_99",
-      "estimatedMinutes": 12,
+      "estimatedMinutes": 25,
       "order": 175
     },
     {

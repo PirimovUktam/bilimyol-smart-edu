@@ -24,14 +24,32 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   setUp(() => SharedPreferences.setMockInitialValues({}));
 
-  test('turkish curriculum exposes 7 modules, 6 skills, 43 lessons, 18 placement items, and 144+ flashcards', () async {
+  test('turkish curriculum exposes 27 modules, 6 skills, 189 lessons, 36 placement items, and 144+ flashcards', () async {
     expect(turkishCourse.id, turkishCourseId);
     expect(turkishCourse.subject, SubjectType.turkish);
     expect(turkishSkills, hasLength(6));
-    expect(turkishLessons.length, greaterThanOrEqualTo(43));
+    expect(turkishLessons, hasLength(189));
     expect(turkishTeachingLessonIds.length, greaterThanOrEqualTo(36));
     expect(turkishRoadmapNodes, hasLength(turkishLessons.length));
-    expect(turkishPlacementQuestions.length, greaterThanOrEqualTo(18));
+    expect(
+      turkishRoadmapNodes.map((n) => n.moduleId).whereType<String>().toSet(),
+      hasLength(27),
+    );
+    expect(turkishPlacementQuestions, hasLength(36));
+    for (final level in ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']) {
+      expect(
+        turkishPlacementQuestions.where((q) => q.cefrLevel == level),
+        hasLength(6),
+        reason: 'CEFR $level placement items',
+      );
+    }
+    for (final skill in turkishSkills) {
+      expect(
+        turkishPlacementQuestions.where((q) => q.skillId == skill.id),
+        hasLength(6),
+        reason: 'Skill ${skill.id} placement items',
+      );
+    }
     expect(turkishAllFlashcards.length, greaterThanOrEqualTo(144));
 
     final courseRepo = InMemoryCourseRepository();
@@ -68,11 +86,44 @@ void main() {
       );
     }
 
-    // Full 180-min TYS Mock structure & editorial metadata
-    final tysMock = turkishLessons['lesson_tr_tys_99']!;
-    expect(tysMock.estimatedMinutes, 180);
-    expect(tysMock.isTysMockExam, isTrue);
-    expect(isTurkishTysMock(tysMock), isTrue);
+    // Full 180-min TYS Mock structure & editorial metadata (all 3 mocks)
+    for (final mockId in [
+      'lesson_tr_tys_99',
+      'lesson_tr_tys_mock_02',
+      'lesson_tr_tys_mock_03',
+    ]) {
+      final tysMock = turkishLessons[mockId];
+      expect(tysMock, isNotNull, reason: mockId);
+      expect(tysMock!.estimatedMinutes, 180, reason: mockId);
+      expect(tysMock.isTysMockExam, isTrue, reason: mockId);
+      expect(isTurkishTysMock(tysMock), isTrue, reason: mockId);
+
+      final mockQs = tysMock.steps
+          .map((s) => s.interactiveQuestion)
+          .whereType<Question>()
+          .toList();
+      expect(
+        mockQs.where((q) => q.skillDomain == 'reading'),
+        hasLength(40),
+        reason: mockId,
+      );
+      expect(
+        mockQs.where((q) => q.skillDomain == 'listening'),
+        hasLength(30),
+        reason: mockId,
+      );
+      final writingQs = mockQs
+          .where((q) => q.skillDomain == 'writing')
+          .toList();
+      expect(writingQs, hasLength(2), reason: mockId);
+      expect(writingQs[0].minWords, 125, reason: mockId);
+      expect(writingQs[1].minWords, 200, reason: mockId);
+      expect(
+        mockQs.where((q) => q.skillDomain == 'speaking'),
+        hasLength(8),
+        reason: mockId,
+      );
+    }
     expect(isTurkishTysMock(turkishLessons['lesson_tr_a1_01']), isFalse);
     expect(isTurkishTysMock(turkishLessons['lesson_tr_a1_99']), isFalse);
 
@@ -95,17 +146,6 @@ void main() {
       remoteMedia.remoteUrl,
       'https://bilimyol.uz/lesson-media/turkish/audio_tr_a1_07_vocab.mp3',
     );
-    final mockQs = tysMock.steps
-        .map((s) => s.interactiveQuestion)
-        .whereType<Question>()
-        .toList();
-    expect(mockQs.where((q) => q.skillDomain == 'reading'), hasLength(40));
-    expect(mockQs.where((q) => q.skillDomain == 'listening'), hasLength(30));
-    final writingQs = mockQs.where((q) => q.skillDomain == 'writing').toList();
-    expect(writingQs, hasLength(2));
-    expect(writingQs[0].minWords, 125);
-    expect(writingQs[1].minWords, 200);
-    expect(mockQs.where((q) => q.skillDomain == 'speaking'), hasLength(8));
 
     for (final lesson in turkishLessons.values) {
       expect(lesson.turkishEditorial, isNotNull, reason: lesson.id);
@@ -194,6 +234,7 @@ void main() {
     final courseRepo = InMemoryCourseRepository();
     final learnerRepo = InMemoryLearnerRepository();
     final useCase = SubmitPlacementTestUseCase(courseRepo, learnerRepo);
+    expect(turkishPlacementQuestions, hasLength(36));
     final subs = turkishPlacementQuestions
         .map(
           (q) => QuestionAnswerSubmission(
@@ -206,18 +247,38 @@ void main() {
         .toList();
 
     final result = await useCase.execute(turkishCourseId, subs);
-    expect(result.cefrLevel, 'C1');
+    expect(result.cefrLevel, 'C2');
     expect(
       SkillScoringEngine.computeTurkishPlacementCefr(
         turkishPlacementQuestions,
         subs,
       ),
-      'C1',
+      'C2',
     );
 
     final profile = await learnerRepo.getProfile();
     expect(profile.scoresByCourse[turkishCourseId], isNull);
-    expect(profile.placementCefrByCourse[turkishCourseId], 'C1');
+    expect(profile.placementCefrByCourse[turkishCourseId], 'C2');
+
+    // Failing the real C2 placement items (all A1–C1 right, C2 wrong) yields C1 (not C2)
+    final c2FailSubs = turkishPlacementQuestions
+        .map(
+          (q) => QuestionAnswerSubmission(
+            questionId: q.id,
+            selectedIndex: q.cefrLevel == 'C2'
+                ? (q.correctIndex + 1) % q.options.length
+                : q.correctIndex,
+            isCorrect: q.cefrLevel != 'C2',
+            timeSpentSeconds: 8,
+          ),
+        )
+        .toList();
+    final c2FailCefr = SkillScoringEngine.computeTurkishPlacementCefr(
+      turkishPlacementQuestions,
+      c2FailSubs,
+    );
+    expect(c2FailCefr, 'C1');
+    expect(c2FailCefr, isNot('C2'));
 
     final adapted = RouteEngine.adaptRoadmap(
       courseId: turkishCourseId,
@@ -231,39 +292,6 @@ void main() {
     expect(b2Entry.status, NodeStatus.available);
     expect(adapted.activeNodeId, 'node_tr_b2_01');
 
-    // C2 placement parity: >=90% overall, C1 >=70%, C2 >=67% -> C2 + node_tr_c2_01
-    final c2Questions = [
-      ...turkishPlacementQuestions,
-      for (var i = 0; i < 6; i++)
-        Question(
-          id: 'q_synth_c2_$i',
-          courseId: turkishCourseId,
-          skillId: 'skill_tr_reading',
-          cefrLevel: 'C2',
-          text: 'C2 synthetic item $i',
-          options: const ['a', 'b', 'c', 'd'],
-          correctIndex: 0,
-          difficulty: QuestionDifficulty.hard,
-          explanation: 'Test explanation',
-        ),
-    ];
-    final c2PerfectSubs = c2Questions
-        .map(
-          (q) => QuestionAnswerSubmission(
-            questionId: q.id,
-            selectedIndex: q.correctIndex,
-            isCorrect: true,
-            timeSpentSeconds: 8,
-          ),
-        )
-        .toList();
-    expect(
-      SkillScoringEngine.computeTurkishPlacementCefr(
-        c2Questions,
-        c2PerfectSubs,
-      ),
-      'C2',
-    );
     final adaptedC2 = RouteEngine.adaptRoadmap(
       courseId: turkishCourseId,
       baseNodes: turkishRoadmapNodes,

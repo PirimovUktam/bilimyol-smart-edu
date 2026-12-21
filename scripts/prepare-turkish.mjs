@@ -1614,11 +1614,11 @@ const changedOrNewLessons = allLessons.filter(
   (l) => baselineLessonsById.get(l.id) !== JSON.stringify(l),
 );
 
-// Emit ONLY NEW expansion migrations (20261220100000_* and 202612201001NN_*).
+// Emit ONLY NEW expansion migrations (20261220100000_* and 2026122010MMSS_turkish_expansion_partN.sql).
 // NEVER touch already-applied 2026121912*, 20261219140000*, or 202612191401* migrations!
 const migDir = path.join(root, 'supabase', 'migrations');
 for (const existing of fs.readdirSync(migDir)) {
-  if (/^202612201001\d\d_turkish_expansion_part\d+\.sql$/.test(existing)) {
+  if (/^2026122010\d{4}_turkish_expansion_part\d+\.sql$/.test(existing)) {
     fs.rmSync(path.join(migDir, existing), { force: true });
   }
 }
@@ -1646,12 +1646,27 @@ for (const lesson of changedOrNewLessons) {
 }
 if (currentBatch.length > 0) lessonBatches.push(currentBatch);
 
+// Keep roadmap + placement metadata in a dedicated final batch if appending it to the last lesson batch would approach 700 KB
+if (lessonBatches.length > 0) {
+  const probeLastSql = buildExpansionBatchSql(
+    lessonBatches.length,
+    lessonBatches.length,
+    lessonBatches[lessonBatches.length - 1],
+    true,
+  );
+  if (Buffer.byteLength(probeLastSql, 'utf8') >= 650 * 1024) {
+    lessonBatches.push([]);
+  }
+}
+
 // Always emit at least 1 metadata/roadmap sync batch when there are new/changed lessons or roadmap/placement changes
 if (lessonBatches.length > 0) {
   lessonBatches.forEach((slice, idx) => {
     const partNum = idx + 1;
     const isLast = idx === lessonBatches.length - 1;
-    const stamp = `202612201001${String(idx).padStart(2, '0')}`;
+    const mm = String(1 + Math.floor(idx / 60)).padStart(2, '0');
+    const ss = String(idx % 60).padStart(2, '0');
+    const stamp = `2026122010${mm}${ss}`;
     const filename = `${stamp}_turkish_expansion_part${partNum}.sql`;
     const sql = buildExpansionBatchSql(partNum, lessonBatches.length, slice, isLast);
     if (Buffer.byteLength(sql, 'utf8') >= 700 * 1024) {
