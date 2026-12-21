@@ -8,6 +8,7 @@ import {
   RUNNER_SECTOR_MS,
   advanceRunner,
   createRunnerState,
+  getRunnerRank,
   initialRunnerRecord,
   jumpRunner,
   moveRunner,
@@ -88,9 +89,15 @@ describe("cosmic runner game rules", () => {
     const result = advanceRunner(withItem("star", { knowledgeMask: 1 }), 40);
     expect(result.stars).toBe(1);
     expect(result.combo).toBe(1);
-    expect(result.score).toBeGreaterThan(85);
+    expect(result.score).toBeCloseTo(5.8, 5);
     expect(result.event).toBe("star");
     expect(result.items).toHaveLength(0);
+  });
+
+  it("keeps every star at five points even when a combo is active", () => {
+    const result = advanceRunner(withItem("star", { knowledgeMask: 1, combo: 4, score: 10 }), 40);
+    expect(result.combo).toBe(5);
+    expect(result.score).toBeCloseTo(15.8, 5);
   });
 
   it("opens the star fact when the first light crystal is collected", () => {
@@ -98,6 +105,7 @@ describe("cosmic runner game rules", () => {
     expect(result.knowledgeMask & 1).toBe(1);
     expect(result.insightIndex).toBe(0);
     expect(result.event).toBe("discovery");
+    expect(result.eventSource).toBe("star");
   });
 
   it("opens the planet fact when its marker is reached in the second sector", () => {
@@ -107,6 +115,7 @@ describe("cosmic runner game rules", () => {
     expect(result.knowledgeMask & 2).toBe(2);
     expect(result.insightIndex).toBe(1);
     expect(result.event).toBe("discovery");
+    expect(result.eventSource).toBe("planet");
   });
 
   it("opens the asteroid fact after jumping over one in the third sector", () => {
@@ -117,6 +126,15 @@ describe("cosmic runner game rules", () => {
     expect(result.knowledgeMask & 4).toBe(4);
     expect(result.insightIndex).toBe(2);
     expect(result.event).toBe("discovery");
+    expect(result.eventSource).toBe("dodge");
+  });
+
+  it("keeps planet collection and barrier collision as distinct audio events", () => {
+    const planet = advanceRunner(withItem("planet", { elapsedMs: RUNNER_SECTOR_MS, knowledgeMask: 2 }), 40);
+    expect(planet.event).toBe("planet");
+
+    const barrier = advanceRunner(withItem("barrier"), 40);
+    expect(barrier.event).toBe("barrier");
   });
 
   it("ignores stars in another lane and resets an interrupted collection combo", () => {
@@ -188,8 +206,11 @@ describe("cosmic runner game rules", () => {
       status: "complete",
     }, storage);
     expect(saved.saved).toBe(true);
-    expect(saved.record).toEqual({ version: 1, bestScore: 321, totalStars: 4, runsPlayed: 1 });
+    expect(saved.newRecord).toBe(true);
+    expect(saved.record).toEqual({ version: 2, bestScore: 321, totalStars: 4, runsPlayed: 1, bestCombo: 0, completedRuns: 1 });
     expect(readRunnerRecord(storage)).toEqual(saved.record);
+    const tied = saveRunnerResult({ ...startRunner(), score: 321, status: "over" }, storage);
+    expect(tied.newRecord).toBe(false);
 
     storage.setRaw("bilimyol.cosmic-runner.v1", "{invalid");
     expect(readRunnerRecord(storage)).toEqual(initialRunnerRecord());
@@ -207,5 +228,19 @@ describe("cosmic runner game rules", () => {
     };
     expect(readRunnerRecord(blocked)).toEqual(initialRunnerRecord());
     expect(saveRunnerResult(startRunner(), blocked).saved).toBe(false);
+  });
+
+  it("migrates older records and unlocks five personal star ranks", () => {
+    const storage = memory();
+    storage.setRaw("bilimyol.cosmic-runner.v1", JSON.stringify({
+      version: 1, bestScore: 700, totalStars: 12, runsPlayed: 4,
+    }));
+    expect(readRunnerRecord(storage)).toEqual({
+      version: 2, bestScore: 700, totalStars: 12, runsPlayed: 4, bestCombo: 0, completedRuns: 0,
+    });
+    expect(getRunnerRank(0)).toMatchObject({ level: 1, nextStars: 5 });
+    expect(getRunnerRank(5)).toMatchObject({ level: 2, nextStars: 15 });
+    expect(getRunnerRank(30)).toMatchObject({ level: 4, nextStars: 50 });
+    expect(getRunnerRank(50)).toMatchObject({ level: 5, nextStars: null, progressPercent: 100 });
   });
 });

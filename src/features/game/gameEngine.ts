@@ -9,7 +9,8 @@ export const RUNNER_PLAYER_HIT_AT = 0.66;
 export type RunnerStatus = "ready" | "running" | "paused" | "complete" | "over";
 export type RunnerLane = 0 | 1 | 2;
 export type RunnerItemKind = "star" | "planet" | "asteroid" | "barrier";
-export type RunnerEvent = "star" | "hit" | "dodge" | "discovery" | "sector" | null;
+export type RunnerEvent = "star" | "planet" | "hit" | "barrier" | "dodge" | "discovery" | "sector" | null;
+export type RunnerEventSource = "star" | "planet" | "asteroid" | "barrier" | "dodge" | "sector" | null;
 
 export type RunnerItem = {
   id: number;
@@ -37,14 +38,18 @@ export type RunnerState = {
   spawnInMs: number;
   nextItemId: number;
   event: RunnerEvent;
+  eventSource: RunnerEventSource;
+  eventSequence: number;
   eventMs: number;
 };
 
 export type RunnerRecord = {
-  version: 1;
+  version: 2;
   bestScore: number;
   totalStars: number;
   runsPlayed: number;
+  bestCombo: number;
+  completedRuns: number;
 };
 
 type StorageLike = Pick<Storage, "getItem" | "setItem">;
@@ -52,16 +57,49 @@ type StorageLike = Pick<Storage, "getItem" | "setItem">;
 const STORAGE_KEY = "bilimyol.cosmic-runner.v1";
 const MAX_FRAME_MS = 80;
 const ITEM_REMOVE_AT = 1.08;
-const STAR_SCORE = 85;
+const STAR_SCORE = 5;
 const DODGE_SCORE = 60;
 const MAX_RECORD_VALUE = 1_000_000_000;
 
 export const initialRunnerRecord = (): RunnerRecord => ({
-  version: 1,
+  version: 2,
   bestScore: 0,
   totalStars: 0,
   runsPlayed: 0,
+  bestCombo: 0,
+  completedRuns: 0,
 });
+
+export type RunnerRank = {
+  level: number;
+  title: string;
+  nextStars: number | null;
+  progressPercent: number;
+};
+
+const RUNNER_RANKS = [
+  { title: "Koinot sayyohi", stars: 0 },
+  { title: "Yulduz izlovchi", stars: 5 },
+  { title: "Orbita tadqiqotchisi", stars: 15 },
+  { title: "Galaktika bilimdoni", stars: 30 },
+  { title: "Ziyo sardori", stars: 50 },
+] as const;
+
+export function getRunnerRank(totalStars: number): RunnerRank {
+  let current: (typeof RUNNER_RANKS)[number] = RUNNER_RANKS[0];
+  let level = 1;
+  for (const [index, rank] of RUNNER_RANKS.entries()) {
+    if (totalStars >= rank.stars) {
+      current = rank;
+      level = index + 1;
+    }
+  }
+  const next = RUNNER_RANKS.find((rank) => rank.stars > totalStars);
+  const progressPercent = next
+    ? Math.min(100, ((totalStars - current.stars) / (next.stars - current.stars)) * 100)
+    : 100;
+  return { level, title: current.title, nextStars: next?.stars ?? null, progressPercent };
+}
 
 export const createRunnerState = (status: RunnerStatus = "ready"): RunnerState => ({
   status,
@@ -81,6 +119,8 @@ export const createRunnerState = (status: RunnerStatus = "ready"): RunnerState =
   spawnInMs: 720,
   nextItemId: 1,
   event: null,
+  eventSource: null,
+  eventSequence: 0,
   eventMs: 0,
 });
 
@@ -161,6 +201,8 @@ export function advanceRunner(
   let insightIndex = state.insightMs > dt ? state.insightIndex : null;
   let insightMs = Math.max(0, state.insightMs - dt);
   let event = state.eventMs > dt ? state.event : null;
+  let eventSource = state.eventMs > dt ? state.eventSource : null;
+  let eventSequence = state.eventSequence;
   let eventMs = Math.max(0, state.eventMs - dt);
   let spawnInMs = state.spawnInMs - dt;
   let nextItemId = state.nextItemId;
@@ -171,6 +213,8 @@ export function advanceRunner(
 
   if (previousSector !== sector) {
     event = "sector";
+    eventSource = "sector";
+    eventSequence += 1;
     eventMs = 1_900;
   }
 
@@ -191,43 +235,56 @@ export function advanceRunner(
       if (item.kind === "star" && item.lane === state.lane) {
         stars += 1;
         combo += 1;
-        score += STAR_SCORE + Math.min(combo - 1, 8) * 12;
+        score += STAR_SCORE;
         event = "star";
+        eventSource = "star";
+        eventSequence += 1;
         eventMs = 900;
         if (sector === 0 && (knowledgeMask & 1) === 0) {
           knowledgeMask |= 1;
           insightIndex = 0;
           insightMs = 5_500;
           event = "discovery";
+          eventSequence += 1;
           eventMs = 5_500;
         }
       } else if (item.kind === "planet" && item.lane === state.lane && sector === 1) {
         score += 120;
         combo += 1;
+        event = "planet";
+        eventSource = "planet";
+        eventSequence += 1;
+        eventMs = 900;
         if ((knowledgeMask & 2) === 0) {
           knowledgeMask |= 2;
           insightIndex = 1;
           insightMs = 5_500;
           event = "discovery";
+          eventSequence += 1;
           eventMs = 5_500;
         }
       } else if ((item.kind === "asteroid" || item.kind === "barrier") && item.lane === state.lane) {
         if (item.kind === "asteroid" && jumpMs > 0) {
           score += DODGE_SCORE;
           event = "dodge";
+          eventSource = "dodge";
+          eventSequence += 1;
           eventMs = 850;
           if (sector === 2 && (knowledgeMask & 4) === 0) {
             knowledgeMask |= 4;
             insightIndex = 2;
             insightMs = 5_500;
             event = "discovery";
+            eventSequence += 1;
             eventMs = 5_500;
           }
         } else if (invulnerableMs <= 0) {
           lives = Math.max(0, lives - 1);
           invulnerableMs = RUNNER_INVULNERABLE_MS;
           combo = 0;
-          event = "hit";
+          event = item.kind === "asteroid" ? "hit" : "barrier";
+          eventSource = item.kind;
+          eventSequence += 1;
           eventMs = 1_150;
         }
       } else if (item.kind === "star") {
@@ -263,6 +320,8 @@ export function advanceRunner(
     spawnInMs,
     nextItemId,
     event,
+    eventSource,
+    eventSequence,
     eventMs,
   };
 }
@@ -275,20 +334,41 @@ export function readRunnerRecord(storage?: StorageLike): RunnerRecord {
     if (!raw) return initialRunnerRecord();
     const parsed: unknown = JSON.parse(raw);
     if (!parsed || typeof parsed !== "object") return initialRunnerRecord();
-    const value = parsed as Partial<RunnerRecord>;
+    const value = parsed as {
+      version?: unknown;
+      bestScore?: unknown;
+      totalStars?: unknown;
+      runsPlayed?: unknown;
+      bestCombo?: unknown;
+      completedRuns?: unknown;
+    };
     const safeInteger = (candidate: unknown) => Number.isSafeInteger(candidate) &&
       Number(candidate) >= 0 && Number(candidate) <= MAX_RECORD_VALUE;
+    if (value.version === 1 && safeInteger(value.bestScore) && safeInteger(value.totalStars) && safeInteger(value.runsPlayed)) {
+      return {
+        version: 2,
+        bestScore: Number(value.bestScore),
+        totalStars: Number(value.totalStars),
+        runsPlayed: Number(value.runsPlayed),
+        bestCombo: 0,
+        completedRuns: 0,
+      };
+    }
     if (
-      value.version !== 1 ||
+      value.version !== 2 ||
       !safeInteger(value.bestScore) ||
       !safeInteger(value.totalStars) ||
-      !safeInteger(value.runsPlayed)
+      !safeInteger(value.runsPlayed) ||
+      !safeInteger(value.bestCombo) ||
+      !safeInteger(value.completedRuns)
     ) return initialRunnerRecord();
     return {
-      version: 1,
+      version: 2,
       bestScore: Number(value.bestScore),
       totalStars: Number(value.totalStars),
       runsPlayed: Number(value.runsPlayed),
+      bestCombo: Number(value.bestCombo),
+      completedRuns: Number(value.completedRuns),
     };
   } catch {
     return initialRunnerRecord();
@@ -298,23 +378,26 @@ export function readRunnerRecord(storage?: StorageLike): RunnerRecord {
 export function saveRunnerResult(
   state: RunnerState,
   storage?: StorageLike,
-): { record: RunnerRecord; saved: boolean } {
+): { record: RunnerRecord; saved: boolean; newRecord: boolean } {
   const previous = readRunnerRecord(storage);
   if (state.status !== "over" && state.status !== "complete") {
-    return { record: previous, saved: false };
+    return { record: previous, saved: false, newRecord: false };
   }
+  const newRecord = Math.floor(state.score) > previous.bestScore;
   const record: RunnerRecord = {
-    version: 1,
+    version: 2,
     bestScore: Math.max(previous.bestScore, Math.floor(state.score)),
     totalStars: Math.min(MAX_RECORD_VALUE, previous.totalStars + state.stars),
     runsPlayed: Math.min(MAX_RECORD_VALUE, previous.runsPlayed + 1),
+    bestCombo: Math.max(previous.bestCombo, state.combo),
+    completedRuns: Math.min(MAX_RECORD_VALUE, previous.completedRuns + (state.status === "complete" ? 1 : 0)),
   };
   try {
     const store = storage ?? (typeof window === "undefined" ? undefined : window.localStorage);
-    if (!store) return { record: previous, saved: false };
+    if (!store) return { record: previous, saved: false, newRecord };
     store.setItem(STORAGE_KEY, JSON.stringify(record));
-    return { record, saved: true };
+    return { record, saved: true, newRecord };
   } catch {
-    return { record: previous, saved: false };
+    return { record: previous, saved: false, newRecord };
   }
 }
