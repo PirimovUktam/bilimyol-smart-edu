@@ -8,7 +8,6 @@ import {
   Calculator,
   ChartNoAxesColumn,
   ChevronDown,
-  CircuitBoard,
   Clock,
   Code2,
   Compass,
@@ -50,7 +49,6 @@ import { WeeklyActivity } from '@/presentation/components/WeeklyActivity';
 
 interface DashboardViewProps {
   onOpenGame: () => void;
-  onOpenTafakkur: () => void;
   onContinueLesson: (lessonId: string) => void;
   onOpenRoadmap: () => void;
   onOpenKnowledgeMap?: () => void;
@@ -67,7 +65,6 @@ type CourseFilterTab = 'active' | 'recommended' | 'all';
 
 export function DashboardView({
   onOpenGame,
-  onOpenTafakkur,
   onContinueLesson,
   onOpenRoadmap,
   onOpenKnowledgeMap,
@@ -724,43 +721,6 @@ export function DashboardView({
               className="relative z-10 mt-5 inline-flex min-h-12 w-full shrink-0 cursor-pointer items-center justify-center gap-2 rounded-xl bg-cyan-100 px-5 text-sm font-extrabold text-[#18223a] shadow-md shadow-black/15 transition-colors hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-cyan-100 sm:mt-0 sm:w-auto"
             >
               {t('dashboard.gameStart')}
-              <ArrowRight aria-hidden="true" className="size-4" />
-            </button>
-          </section>
-
-          <section
-            aria-labelledby="tafakkur-card-heading"
-            className="fade-up relative isolate overflow-hidden rounded-2xl border border-violet-300/20 bg-gradient-to-br from-[#1f2a4d] via-[#2b2050] to-[#123c50] p-5 text-white shadow-lg shadow-indigo-950/10 sm:flex sm:items-center sm:justify-between sm:gap-6 sm:p-6"
-          >
-            <div aria-hidden="true" className="pointer-events-none absolute -top-16 -right-8 hidden size-48 rounded-full border border-violet-100/10 sm:block">
-              <span className="absolute inset-4 rounded-full border border-cyan-100/10" />
-              <CircuitBoard className="absolute top-14 right-14 size-16 text-violet-100/15" />
-            </div>
-            <div className="relative z-10 flex min-w-0 items-start gap-4">
-              <span className="grid size-12 shrink-0 place-items-center rounded-2xl border border-white/15 bg-white/10 text-violet-100 shadow-inner shadow-white/5">
-                <CircuitBoard aria-hidden="true" className="size-6" />
-              </span>
-              <div className="min-w-0">
-                <p className="inline-flex items-center gap-1.5 text-xs font-bold text-violet-100">
-                  <Sparkles aria-hidden="true" className="size-3.5" />{t('dashboard.tafakkurEyebrow')}
-                </p>
-                <h2 id="tafakkur-card-heading" className="mt-1 font-display text-xl font-extrabold tracking-tight sm:text-2xl">
-                  {t('dashboard.tafakkur')}
-                </h2>
-                <p className="mt-1.5 max-w-xl text-sm leading-relaxed text-indigo-100/90">
-                  {t('dashboard.tafakkurDescription')}
-                </p>
-                <span className="mt-3 inline-flex rounded-full border border-white/15 bg-white/5 px-3 py-1 text-xs font-semibold text-indigo-100">
-                  {t('dashboard.tafakkurMeta')}
-                </span>
-              </div>
-            </div>
-            <button
-              type="button"
-              onClick={onOpenTafakkur}
-              className="relative z-10 mt-5 inline-flex min-h-12 w-full shrink-0 cursor-pointer items-center justify-center gap-2 rounded-xl bg-violet-100 px-5 text-sm font-extrabold text-[#18223a] shadow-md shadow-black/15 transition-colors hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-violet-100 sm:mt-0 sm:w-auto"
-            >
-              {t('dashboard.tafakkurStart')}
               <ArrowRight aria-hidden="true" className="size-4" />
             </button>
           </section>
