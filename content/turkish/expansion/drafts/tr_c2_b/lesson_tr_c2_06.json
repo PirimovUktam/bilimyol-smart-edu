@@ -1,0 +1,1476 @@
+{
+  "id": "lesson_tr_c2_06",
+  "skillId": "skill_tr_listening",
+  "skillDomain": "listening",
+  "cefrLevel": "C2",
+  "estimatedMinutes": 35,
+  "episodeTitle": "6-qism · Jonli tahlil studiyasida pragmatika, bilvosita nutq aktlari, kinoya va qochirim",
+  "title": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+  "titleRu": "Прагматика, косвенные речевые акты, ирония и тонкий намёк (ima)",
+  "summary": "Turk tilida `edim bilimi` (pragmatika), nutq aktlari uchligi (`düzsöz`, `edimsöz`, `etkisöz edimi`), `dolaylı söz edimi`, `ön varsayım` (presuppozitsiya), `konuşma sezdirimi` (implikatura), `yüz koruma` va `kibar reddetme` strategiyalari, kinoya-qochirim shkalasi (`çıtlatmak`, `dokundurma`, `iğneleme`, `ince alay`, `tariz`, `sarkazm`, `yergi`), öztürkçe vs klassik uslubiy dubletlar hamda jonli studiya muloqoti.",
+  "summaryRu": "Прагматика турецкого языка (`edim bilimi`), триада речевых актов (`düzsöz`, `edimsöz`, `etkisöz`), косвенные акты, пресуппозиции (`ön varsayım`), импликатуры (`konuşma sezdirimi`), стратегии сохранения лица (`yüz koruma`), шкала иронии и намёка (`çıtlatmak`, `dokundurma`, `iğneleme`, `ince alay`, `tariz`, `sarkazm`) и стилистические дублеты.",
+  "canDoUz": "Jonli bahs-munozaralar, diplomatik bayonotlar va matbuot sharhlarida aytilmay qolgan yashirin ma’noni (`konuşma sezdirimi`, `ön varsayım`), `dolaylı söz edimi` niyatini hamda `örtmece`, `dokundurma`, `iğneleme`, `tariz`, `kuru mizah` va `müstehzi` ohangni C2 aniqligida ilg‘ab, javoban `yüz koruma` me’yorlariga mos nozik va ta’sirchan nutq tuza olaman.",
+  "canDoRu": "Могу на уровне C2 точно распознавать в живых дискуссиях и медиатекстах скрытые импликатуры (`konuşma sezdirimi`), пресуппозиции (`ön varsayım`), косвенные речевые акты и оттенки иронии (`örtmece`, `dokundurma`, `iğneleme`, `tariz`, `müstehzi`), а также выстраивать тактичную и выразительную речь в рамках стратегий `yüz koruma`.",
+  "sceneVisualId": "scene_news_studio",
+  "sceneVisualAltUz": "Zamonaviy televizion tahlil studiyasida boshlovchi, pragmatika professori, satirachi sharhlovchi va diplomatik kommunikatsiya maslahatchisi jonli efirda bilvosita nutq va kinoya mavzusini muhokama qilmoqda.",
+  "sceneVisualAltRu": "В современной телевизионной аналитической студии ведущая, профессор прагматики, колумнистка-сатирик и советник по дипломатическим коммуникациям обсуждают косвенные речевые акты и иронию.",
+  "hookUz": "Jonli efirda bir siyosatchi «Bu rapor gerçekten göz kamaştırıcı bir hayal gücüyle hazırlanmış» deganda u maqtayaptimi yoki keskin `tariz` qilyaptimi? Yoki rahbar «Bu dosyayı yarın sabah masamda görmesem şaşırırdım» deganda qanday `dolaylı söz edimi` ishlayapti? Bugun tahlil studiyasida Merve, Sinan, Ceren va Hakan bilan aytilmagan so‘zning og‘irligini, turkcha mulozamat va kinoya arxitekturasini o‘rganamiz.",
+  "hookRu": "Когда в прямом эфире политик говорит «Bu rapor gerçekten göz kamaştırıcı bir hayal gücüyle hazırlanmış», он хвалит или прибегает к едкому `tariz`? Какой `dolaylı söz edimi` скрыт за вежливой фразой руководителя? Вместе с Мерве, Синаном, Джерен и Хаканом разберём механику подтекста, прагматики и иронии в турецком языке!",
+  "dialogueAudioId": "audio_tr_c2_06",
+  "dialogueLines": [
+    {
+      "speaker": "Merve",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "«Satır Arası» programından herkese iyi akşamlar. Bugün stüdyomuzda kelimelerin sözlük anlamını değil, ağızdan çıktıkları anda taşıdıkları gizli ağırlığı konuşacağız. Sinan Hocam, edim bilimi açısından baktığımızda bir cümlenin doğrudan söylediğiyle aslında yaptığı iş arasındaki uçurum tam olarak nasıl oluşuyor?",
+      "uz": "«Satrlar orasi» dasturidan barchaga xayrli oqshom. Bugun studiyamizda so‘zlarning lug‘aviy ma’nosini emas, og‘izdan chiqqan lahzada tashidigan yashirin vaznini muhokama qilamiz. Sinan ustoz, pragmatika (`edim bilimi`) nuqtayi nazaridan qaraganda, bir gapning bevosita aytgani bilan aslida bajargan ishi o‘rtasidagi jarlik aynan qanday paydo bo‘ladi?",
+      "ru": "Добрый вечер всем зрителям программы «Между строк». Сегодня в студии мы говорим не о словарном значении слов, а об их скрытом весе в момент произнесения. Синан-ходжа, как с точки зрения прагматики (`edim bilimi`) возникает разрыв между буквальным смыслом фразы и тем действием, которое она совершает?"
+    },
+    {
+      "speaker": "Sinan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "İyi akşamlar, Merve Hanım. Edim biliminde her sözceyi üç katmanda okuruz: sözcükleri telaffuz etmek düzsöz edimi, o sözle rica, uyarı ya da reddetme gibi bir niyet yürütmek edimsöz edimi, dinleyende bıraktığı somut sonuç ise etkisöz edimidir. Bir yönetici toplantıda «Salon biraz serin değil mi?» dediğinde biçimce soru sorar ama edimsöz düzeyinde pencerenin kapatılmasını isteyen bir dolaylı söz edimi kurar.",
+      "uz": "Xayrli oqshom, Merve xonim. Pragmatikada har bir nutq birligini uch qatlamda o‘qiymiz: so‘zlarni talaffuz etish `düzsöz edimi` (lokutiv akt), o‘sha so‘z bilan iltimos, ogohlantirish yoki rad etish kabi niyatni amalga oshirish `edimsöz edimi` (illokutiv akt), tinglovchida qoldirgan real natija esa `etkisöz edimi` (perlokutiv akt) dir. Rahbar majlisda «Zal biroz salqin emasmi?» deganda shaklan savol beradi, ammo illokutiv darajada derazani yopishni talab qiluvchi bilvosita nutq akti (`dolaylı söz edimi`) quradi.",
+      "ru": "Добрый вечер, Мерве-ханым. В прагматике высказывание читается в трёх слоях: произнесение слов — локутивный акт (`düzsöz edimi`), коммуникативное намерение (просьба, упрёк, отказ) — иллокутивный (`edimsöz edimi`), а реальное воздействие на слушателя — перлокутивный (`etkisöz edimi`). Когда руководитель спрашивает «В зале не прохладно ли?», по форме это вопрос, но по сути — косвенный речевой акт с просьбой закрыть окно."
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Diplomaside ve kurumsal kriz iletişiminde bu dolaylılık bir lüks değil, zorunlu bir yüz koruma stratejisidir. Muhatabınıza açık seçik «teklifiniz yetersiz» derseniz müzakere masası dağılır. Oysa «Önerinizi büyük bir dikkatle inceledik, uygun koşullar oluştuğunda yeniden değerlendirebiliriz» dediğinizde hem kibar reddetme gerçekleşir hem de karşı tarafın itibarı incinmez.",
+      "uz": "Diplomatiyada va korporativ inqiroz kommunikatsiyasida bu bilvositalik hashamat emas, zaruriy obro‘-yuzni saqlash (`yüz koruma`) strategiyasidir. Suhbatdoshingizga ochiq-oydin «taklifingiz yetarli emas» desangiz, muzokara stoli tarqalib ketadi. Holbuki «Taklifingizni katta diqqat bilan o‘rganib chiqdik, munosib sharoit tug‘ilganda qayta ko‘rib chiqishimiz mumkin» desangiz, ham muloyim rad etish (`kibar reddetme`) amalga oshadi, ham qarshi tomonning sha’ni ranjimaydi.",
+      "ru": "В дипломатии и кризисных коммуникациях такая косвенность — не роскошь, а необходимая стратегия сохранения лица (`yüz koruma`). Скажете прямо «ваше предложение слабое» — переговоры сорваны. А фраза «Мы внимательно изучили ваше предложение и вернёмся к нему при подходящих условиях» обеспечивает вежливый отказ (`kibar reddetme`), не задевая достоинства партнёра."
+    },
+    {
+      "speaker": "Ceren",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Hakan Bey'in bu zarif diplomatik tablosuna küçük bir şerh düşeyim doğrusu. Bazen o «kibarca geçiştirmek» dediğimiz örtmece perdesi öyle kalınlaşır ki ortada ne şeffaflık kalır ne hesap verebilirlik! Geçen haftaki basın toplantısında bir sözcü ağır bütçe açığını «mali dengelerde geçici bir esneme» diye adlandırdı; ne harika bir güzel adlandırma, değil mi? Dinleyen herkes bıyık altından güldü tabii.",
+      "uz": "Hakan beyning bu nafis diplomatik manzarasiga kichik izoh qo‘shay, rosti. Ba’zan biz «muloyimlik bilan chetlab o‘tish» (`kibarca geçiştirmek`) deb ataydigan o‘sha evfemizm (`örtmece`) pardasi shunchalik qalinlashadiki, o‘rtada na shaffoflik qoladi, na hisobdorlik! O‘tgan haftadagi matbuot anjumanida bir matbuot kotibi og‘ir byudjet taqchilligini «moliyaviy muvozanatda vaqtinchalik cho‘zilish» deb atadi; qanday ajoyib evfemizm (`güzel adlandırma`), shunday emasmi? Eshitgan hamma mo‘ylov ostidan kulib qo‘ydi, albatta.",
+      "ru": "Позволю себе небольшую оговорку к изящной дипломатической картине Хакан-бея. Порой эта завеса эвфемизмов (`örtmece`) и уклончивости становится настолько плотной, что не остаётся ни прозрачности, ни ответственности! На прошлой пресс-конференции представитель назвал тяжёлый дефицит бюджета «временной гибкостью финансового баланса» — какое восхитительное благозвучное наименование, не правда ли? Все слушатели, разумеется, усмехнулись в усы."
+    },
+    {
+      "speaker": "Merve",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Ceren Hanım şu an stüdyoda canlı bir tariz örneği de sergilemiş oldu! Sinan Hocam, az önce duyduğumuz o «ne harika bir güzel adlandırma» sözünde ironinin tam olarak hangi derecesini görüyoruz? İnce alay, iğneleme, tariz ve sarkazm arasındaki çizgileri nasıl çizmeliyiz?",
+      "uz": "Ceren xonim hozirgina studiyada jonli `tariz` (maqtov shaklida teskari kinoya) namunasini ham ko‘rsatib berdi! Sinan ustoz, boyagina eshitgan o‘sha «qanday ajoyib evfemizm» so‘zida kinoyaning aynan qaysi darajasini ko‘ryapmiz? `İnce alay`, `iğneleme`, `tariz` va `sarkazm` o‘rtasidagi chegaralarni qanday chizishimiz kerak?",
+      "ru": "Джерен-ханым только что продемонстрировала в студии живой пример `tariz`! Синан-ходжа, какую именно ступень иронии мы услышали в её фразе «какое восхитительное эвфемистическое название»? Как провести границы между `ince alay`, `iğneleme`, `tariz` и `sarkazm`?"
+    },
+    {
+      "speaker": "Sinan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Bu ölçekte ses tonu ve bağlam belirleyicidir. «Çıtlatmak» en yumuşak işarettir; «dokundurmak» ise dinleyiciye üstü kapalı bir sitem yöneltmektir. «İğneleme» daha keskin, ince ama batıcı bir söz taşır. «Tariz» ise sözde övgü kılıfında tam tersini söylemektir; mesela çok geç kalan birine «Maşallah, yine herkesten erken gelmişsiniz!» demek gibi. Bu ton iyice sertleşip muhatabı aşağılamaya yöneldiğinde ise artık ince alaydan çıkıp acı alaya ya da sarkazma geçeriz.",
+      "uz": "Bu shkalada ovoz ohangi va kontekst hal qiluvchi ahamiyatga ega. `Çıtlatmak` — eng yumshoq shama; `dokundurmak` esa tinglovchiga pardalangan ta’na yo‘llashdir. `İğneleme` yanada o‘tkir, nozik lekin sanchuvchi so‘z tashiydi. `Tariz` esa soxta maqtov (`sözde övgü`) qobig‘ida aynan teskarisini aytishdir; masalan, juda kechikkan odamga «Mashalloh, yana hammadan erta kelibsiz!» deyish kabi. Bu ohang yanada keskinlashib suhbatdoshni kamsitishga qaratilganda esa endi nozik istehzodan (`ince alay`) chiqib, achchiq kinoya (`acı alay`) yoki `sarkazm` ga o‘tamiz.",
+      "ru": "На этой шкале решающую роль играют интонация и контекст. `Çıtlatmak` — самый мягкий намёк; `dokundurmak` — скрытый упрёк. `İğneleme` — более колкое, тонкое, но жалящее замечание. `Tariz` — выражение противоположного смысла под маской мнимой похвалы (`sözde övgü`), вроде «Надо же, вы снова пришли раньше всех!» в адрес опоздавшего. Когда же тон становится жёстким и оскорбительным, мы переходим от `ince alay` к `acı alay` и `sarkazm`."
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Üstelik tartışma programlarında bir başka tehlikeli silah daha var: ön varsayım. Bir sunucu konuğa «Bu hatayı neden hâlâ savunuyorsunuz?» diye sorduğunda, sorunun içinde «bu bir hatadır» yargısı tartışmasız bir gerçek gibi gizlenmiştir. Konuk soruya doğrudan yanıt verirse o ön varsayımı farkında olmadan kabul etmiş olur.",
+      "uz": "Boz ustiga, munozara dasturlarida yana bir xavfli qurol bor: presuppozitsiya (`ön varsayım`). Boshlovchi mehmonga «Bu xatoni nega hanuz himoya qilyapsiz?» deb savol berganida, savol ichida «bu xatodir» degan hukm bahssiz haqiqatdek yashirilgan bo‘ladi. Mehmon savolga to‘g‘ridan-to‘g‘ri javob bersa, o‘sha presuppozitsiyani beixtiyor tan olgan bo‘ladi.",
+      "ru": "Причём в теледебатах есть ещё одно коварное оружие — пресуппозиция (`ön varsayım`). Когда ведущий спрашивает гостя: «Почему вы до сих пор защищаете эту ошибку?», суждение «это ошибка» уже вшито внутрь вопроса как бесспорный факт. Ответив напрямую, гость невольно признаёт эту предпосылку."
+    },
+    {
+      "speaker": "Merve",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Hakan Bey şu an bana mı taş atıyor yoksa genel medya diline mi dokunduruyor, pek emin olamadım doğrusu!",
+      "uz": "Hakan bey hozir menga tosh otyaptimi (`taş atmak`) yoki umumiy media tiliga qochirim qilyaptimi (`dokundurmak`), rosti uncha amin bo‘lolmadim!",
+      "ru": "Признаться, я не вполне уверена, бросает ли Хакан-бей камень в мой огород (`taş atmak`) или просто поддевает язык СМИ в целом!"
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Estağfurullah, Merve Hanım; sözün gelişi genel bir örnek verdim. Ne derler bilirsiniz: «Kızım sana söylüyorum, gelinim sen anla.» Ama sizin programınız elbette istisna.",
+      "uz": "Astag‘firulloh, Merve xonim; gap kelganda (`sözün gelişi`) umumiy misol keltirdim. Nima deyishadi, bilasiz-ku: «Qizim senga aytaman, kelinim sen eshit.» Lekin sizning dasturingiz, albatta, bundan mustasno.",
+      "ru": "Что вы, Мерве-ханым, я привёл общий пример, к слову пришлось (`sözün gelişi`). Знаете ведь поговорку: «Доченька, говорю тебе, а ты, невестка, смекай». Но ваша передача, конечно, исключение."
+    },
+    {
+      "speaker": "Ceren",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Bakın, o meşhur atasözü tam da konuşma sezdiriminin ders kitabı niteliğinde bir örneği! Türkçedeki gündelik deyimler zaten baştan sona edimbilimsel bir laboratuvar gibi: birinin niyetini yoklamak için «ağzını aramak», muhatabı hoşnut edecek sözleri seçmek için «nabzına göre şerbet vermek», gizlice iş çevirmek için «saman altından su yürütmek» diyoruz. Her biri, söylenenin arkasındaki maksatlı alt metni tek hamlede yakalıyor.",
+      "uz": "Qarang, o‘sha mashhur maqol aynan suhbat implikaturasining (`konuşma sezdirimi`) darslik darajasidagi namunasidir! Turk tilidagi kundalik iboralar shundoq ham boshdan-oyoq pragmatik laboratoriya kabi: birovning niyatini sinab ko‘rish uchun `ağzını aramak`, suhbatdoshga yoqadigan so‘zlarni tanlash uchun `nabzına göre şerbet vermek`, pinhona fitna uyushtirish uchun `saman altından su yürütmek` deymiz. Har biri aytilgan so‘z ortidagi g‘arazli matn osti ma’nosini bir zarbada tutib oladi.",
+      "ru": "Посмотрите, эта знаменитая пословица — хрестоматийный пример разговорной импликатуры (`konuşma sezdirimi`)! Да и сама турецкая фразеология — настоящая лаборатория прагматики: выведывать намерения (`ağzını aramak`), подстраиваться лестью (`nabzına göre şerbet vermek`), действовать исподтишка (`saman altından su yürütmek`). Каждая идиома одним штрихом схватывает скрытый подтекст."
+    },
+    {
+      "speaker": "Sinan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Buna bir de dilimizin iki katmanlı üslup zenginliğini ekleyelim. Çağdaş metinlerde «örtmece», «yergi», «gülmece», «çift anlamlılık» gibi öztürkçe terimler öne çıkarken köşe yazılarında ve edebî polemiklerde hâlâ «müstehzi bir bakış», «istihzalı bir yanıt», «tariz» ya da «tevriye» gibi klasik sözcükler metne çok farklı bir zihinsel mesafe ve keskinlik katar.",
+      "uz": "Bunga tilimizning ikki qatlamli uslubiy boyligini ham qo‘shaylik. Zamonaviy matnlarda `örtmece`, `yergi`, `gülmece`, `çift anlamlılık` kabi sof turkiy atamalar oldinga chiqsa; publitsistik maqolalar va adabiy munozaralarda hanuz `müstehzi bir bakış`, `istihzalı bir yanıt`, `tariz` yoki `tevriye` kabi klassik so‘zlar matnga mutlaqo o‘zgacha aqliy masofa va o‘tkirlik qo‘shadi.",
+      "ru": "Добавим к этому двухслойное стилистическое богатство языка. В современных текстах на передний план выходят исконно тюркские термины `örtmece`, `yergi`, `gülmece`, `çift anlamlılık`, тогда как в колонках и литературной полемике классические `müstehzi`, `istihzalı`, `tariz`, `tevriye` придают высказыванию особую интеллектуальную дистанцию и остроту."
+    },
+    {
+      "speaker": "Ceren",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Öyle; mesela bir eleştirmen genç bir politikacının açıklamasını «kuru mizah» yerine «müstehzi bir yergi» diye nitelediğinde okur hemen soğuk, üstten bakan bir alay hisseder. Benzer biçimde bir öneriye yalnızca «burun kıvırmak» bile sözsüz bir küçümseme ve küçültme mesajı verir; tek kelime etmeden bile iş birliği ilkesini bozabilirsiniz.",
+      "uz": "Shunday; masalan, tanqidchi yosh siyosatchining bayonotini `kuru mizah` (jiddiy qiyofadagi quruq yumor) o‘rniga `müstehzi bir yergi` (istehzoli hajviya) deb ataganida, o‘quvchi darhol sovuq, yuqoridan qaraydigan mazaxni his qiladi. Xuddi shuningdek, bir taklifga shunchaki «burun jiyirish» (`burun kıvırmak`) ham so‘zsiz kamsitish (`küçümseme`) va qiymatini pasaytirish (`küçültme`) xabarini beradi; bir og‘iz so‘z demasdan ham hamkorlik tamoyilini (`iş birliği ilkesi`) buzishingiz mumkin.",
+      "ru": "Верно: когда критик называет заявление политика не `kuru mizah`, а `müstehzi bir yergi`, читатель сразу чувствует холодную, надменную насмешку. Точно так же один жест — скривить нос (`burun kıvırmak`) — уже передаёт невербальное пренебрежение (`küçümseme`) и нарушает принцип кооперации (`iş birliği ilkesi`)."
+    },
+    {
+      "speaker": "Hakan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Peki dinleyici bu kadar katmanlı bir dilde laf çarpıtmalara ve art niyetli imalara karşı nasıl ayakta kalabilir? Tek çare bağlam dışı alıntılara kanmamak, konuşmacının hem söz edimini hem de gizli ön varsayımını soğukkanlılıkla ayrıştırmaktır.",
+      "uz": "Xo‘sh, tinglovchi bunchalik ko‘p qatlamli tilda gapni burib talqin qilish (`laf çarpıtma`) va yomon niyatli (`art niyet`) ishoralarga qarshi qanday bardosh bera oladi? Yagona chora — kontekstdan uzilgan (`bağlam dışı`) iqtiboslarga aldanmaslik, so‘zlovchining ham nutq aktini, ham yashirin presuppozitsiyasini sovuqqonlik bilan ajrata olishdir.",
+      "ru": "А как слушателю устоять перед передергиванием слов (`laf çarpıtma`) и недобросовестными намёками? Единственный путь — не верить вырванным из контекста цитатам (`bağlam dışı`) и хладнокровно отделять речевой акт от скрытой пресуппозиции."
+    },
+    {
+      "speaker": "Merve",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Sözün özü, bir dili en üst düzeyde anlamak yalnızca söylenen kelimeleri duymak değil; o kelimelerin bağlamsal gölgesini, nezaket kalkanını ve gerektiğinde arkasındaki ince alayı da şaşmadan okuyabilmektir. Üçünüze de bu zihin açıcı sohbet için teşekkür ediyorum.",
+      "uz": "Gapning mag‘zi (`sözün özü`), bir tilni eng yuksak darajada tushunish faqat aytilgan so‘zlarni eshitish emas; o‘sha so‘zlarning kontekstual soyasini, mulozamat qalqonini va zarur o‘rinda ortidagi nozik istehzoni ham adashmay o‘qiy olishdir. Uchalangizga ham bu teran suhbat uchun rahmat aytaman.",
+      "ru": "Суть в том (`sözün özü`), что высшее владение языком — это умение слышать не только произнесённые слова, но и их контекстную тень, щит вежливости и тонкую иронию за ними. Благодарю всех троих за эту глубокую беседу."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_c2_06_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "«Satır Arası» jonli studiya muhokamasida Sinan, Hakan va Ceren `ön varsayım`, `tariz` hamda `örtmece` (evfemizm) tushunchalari borasida qaysi aniq fikrlarni ilgari surdilar?",
+    "textRu": "Какие точные положения выдвинули Синан, Хакан и Джерен в студийной дискуссии «Satır Arası» относительно `ön varsayım`, `tariz` и `örtmece`?",
+    "options": [
+      "Hakan «Bu hatayı neden hâlâ savunuyorsunuz?» savolidagi yashirin hukmni `ön varsayım` deb atadi; Sinan soxta maqtov niqobida teskarisini aytishni `tariz` deb izohladi; Ceren esa og‘ir byudjet taqchilligini «vaqtinchalik cho‘zilish» deyishni hisobdorlikni yashiruvchi ortiqcha `örtmece` (evfemizm) sifatida tanqid qildi",
+      "Sinan `tariz` bilan `çıtlatmak` ni mutlaqo bir xil yumshoq mulozamat vositasi deb ta’rifladi; Hakan esa diplomatik muzokaralarda doim ochiq-oydin keskin rad etish zarurligini aytdi",
+      "Ceren «mali dengelerde geçici bir esneme» iborasini matbuot kotibining samimiy va ochiq hisoboti sifatida maqtadi hamda `bıyık altından gülmek` ni ijobiy olqish belgisi dedi",
+      "Hakan presuppozitsiyani (`ön varsayım`) faqat adabiy she’riyatda uchraydigan usul deb atab, bahs dasturlarida unga bevosita javob qaytarish eng maqbul taktika ekanini ta’kidladi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hakan 7-replikada savol ichiga yashirilgan hukmni `ön varsayım` deb ogohlantiradi; Sinan 6-replikada `sözde övgü` qobig‘ida aksini aytishni `tariz` deb ta’riflaydi; Ceren 4-replikada byudjet taqchilligini yumshatib nomlashni ortiqcha `örtmece` va `güzel adlandırma` sifatida kinoya bilan fosh etadi.",
+    "explanationRu": "Хакан разобрал скрытое суждение внутри вопроса (`ön varsayım`), Синан определил `tariz` как обратный смысл под видом мнимой похвалы (`sözde övgü`), а Джерен иронично раскритиковала злоупотребление эвфемизмами (`örtmece`), маскирующее дефицит бюджета.",
+    "explanations": [
+      "To‘g‘ri! Uchala ekspertning studiyadagi dalillari va misollari 100% aniqlik bilan jamlangan.",
+      "Sinan `çıtlatmak` (eng yumshoq ishora) va `tariz` (soxta maqtovli teskari kinoya) ni qat’iy ajratdi; Hakan esa aksincha, `kibar reddetme` va `yüz koruma` ni himoya qildi.",
+      "Cerenning «ne harika bir güzel adlandırma» gapi haqiqiy maqtov emas, kinoyali `tariz` edi; `bıyık altından gülmek` esa ichdan istehzo qilishni anglatadi.",
+      "Hakan presuppozitsiya aynan telebahslarda xavfli qurol ekanini va unga to‘g‘ridan-to‘g‘ri javob berish yashirin hukmni tan olishga olib kelishini aytgan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Edim Bilimi · Nutq Aktlari",
+      "badgeRu": "Прагматика · Речевые акты",
+      "title": "Düzsöz · Edimsöz · Etkisöz va «Dolaylı söz edimi»",
+      "titleRu": "Düzsöz · Edimsöz · Etkisöz и косвенный речевой акт",
+      "turkishText": "düzsöz edimi (lokutiv) → edimsöz edimi (illokutiv) → etkisöz edimi (perlokutiv)",
+      "pronunciation": "[düz-SÖZ e-di-mi · e-dim-SÖZ e-di-mi · et-ki-SÖZ e-di-mi]",
+      "uzExplanation": "1) **Düzsöz edimi**: gapning lug‘aviy va grammatik aytilishi («Tuz biraz uzakta kalmış»). 2) **Edimsöz edimi**: so‘zlovchining real niyati (iltimos — «Tuzni uzatib yuboring!»). 3) **Etkisöz edimi**: tinglovchida yuzaga kelgan amaliy oqibat (tuzning uzatilishi). Shakli (darak/so‘roq) niyatidan (iltimos/buyruq/rad) farq qilsa, bu **dolaylı söz edimi** bo‘ladi.",
+      "ruExplanation": "1) **Düzsöz** — буквальное высказывание («Соль стоит далековато»). 2) **Edimsöz** — скрытое намерение (просьба передать соль). 3) **Etkisöz** — реальный эффект (собеседник передаёт соль). Несовпадение грамматической формы и намерения образует **dolaylı söz edimi**."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Presuppozitsiya & Implikatura",
+      "badgeRu": "Пресуппозиция и импликатура",
+      "title": "«Ön varsayım», «konuşma sezdirimi» va mulozamat signallari",
+      "titleRu": "«Ön varsayım», «konuşma sezdirimi» и маркеры вежливости",
+      "turkishText": "Bu yanlışı ne zaman düzelteceksiniz?  |  Mümkünse bir göz atabilir miydiniz?  |  Sözde büyük bir reform!",
+      "pronunciation": "«ne zaman düzelteceksiniz?» = «xato bor» presuppozitsiyasi! · «-abilir miydiniz?» = yuqori `yüz koruma`",
+      "uzExplanation": "• **Ön varsayım (presuppozitsiya)**: gap inkor qilinsa ham saqlanib qoladigan yashirin faraz («Bu yanlışı düzeltmedi» ham xato borligini faraz qiladi!). • **Konuşma sezdirimi (implikatura)**: `iş birliği ilkesi` ongli ravishda buzilganda (masalan, tavsiyanomada faqat «Yozuvi juda chiroyli» deyilganda) tinglovchi chiqaradigan matn osti xulosa. • **Nezaket stratejisi**: `-abilir miydiniz`, `acaba`, `sakıncası yoksa`, `mümkünse` bilan `yüz koruma` ta’minlanadi.",
+      "ruExplanation": "• **Ön varsayım** — скрытое допущение внутри вопроса или утверждения, сохраняющееся при отрицании. • **Konuşma sezdirimi** — вывод между строк при намеренном нарушении принципа кооперации (`iş birliği ilkesi`). • Формы `-abilir miydiniz`, `acaba`, `sakıncası yoksa` реализуют `yüz koruma`."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Kinoya & Qochirim Shkalasi",
+      "badgeRu": "Шкала иронии и намёка",
+      "title": "Yumshoq shamadan keskin sarkazmgacha: 7 nozik pog‘ona",
+      "titleRu": "От мягкого намёка до едкого сарказма: 7 ступеней",
+      "turkishText": "çıtlatmak → dokundurmak → iğneleme → ince alay → tariz (sözde övgü) → acı alay / sarkazm → yergi",
+      "pronunciation": "[çıt-lat-MAK · do-kun-dur-MAK · i:-ne-le-ME · ta:-RİZ · yer-Gİ]",
+      "uzExplanation": "1) `çıtlatmak`: ehtiyotkorona, yarim og‘iz shama qilmoq. 2) `dokundurmak`: bilvosita pisanda va ta’na tashlamoq. 3) `iğneleme`: nozik, lekin sanchuvchi chimchilash. 4) `ince alay`: aqlli, vazmin istehzo. 5) `tariz`: `sözde övgü` orqali aynan teskari ma’noni urish («Ne büyük bir dakiklik!»). 6) `acı alay / sarkazm`: keskin va ranjituvchi piching. 7) `yergi`: ijtimoiy-adabiy hajviya.",
+      "ruExplanation": "1) `çıtlatmak` — осторожно намекнуть. 2) `dokundurmak` — уколоть косвенным упрёком. 3) `iğneleme` — колкость. 4) `ince alay` — тонкая насмешка. 5) `tariz` — похвала навыворот (`sözde övgü`). 6) `acı alay / sarkazm` — язвительный сарказм. 7) `yergi` — сатирическое обличение."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Uslubiy Dubletlar · Öztürkçe ↔ Klassik",
+      "badgeRu": "Стилистические дублеты · Öztürkçe ↔ Классика",
+      "title": "Öztürkçe atamalar va mumtoz ritorika so‘z san’atlari",
+      "titleRu": "Исконно тюркские термины vs классическая риторика",
+      "turkishText": "örtmece / güzel adlandırma · yergi / hiciv · gülmece / mizah · ince alay / istihza · müstehzi · tevriye · cinas · tariz",
+      "pronunciation": "[ört-me-CE · yer-Gİ · gül-me-CE · is-tih-ZA: · müs-teh-Zİ: · tev-ri-YE · ci-NAS]",
+      "uzExplanation": "• `örtmece / güzel adlandırma` (evfemizm): noxush haqiqatni yumshatish (`işten çıkarmak` → `küçülmeye gitmek`). • `tevriye` (iyhom): ikki ma’noli so‘zda uzoqroq ma’noni ko‘zda tutib `çift anlamlılık` yaratish. • `cinas` (tajnis): shakldosh so‘zlar bilan `söz oyunu`. • `müstehzi` (istehzodor): sovuq va yuqoridan qaraydigan kinoyali nigoh yoki jilmayish.",
+      "ruExplanation": "• `örtmece / güzel adlandırma` — эвфемизм. • `tevriye` — игра на двусмысленности (`çift anlamlılık`), где подразумевается дальнее значение. • `cinas` — каламбур на омонимах. • `müstehzi` — язвительно-насмешливый (книжный высокий регистр)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Mulozamat & Iboralar",
+      "badgeRu": "Узбекский ↔ Турецкий · Вежливость и идиомы",
+      "title": "«Kibar reddetme» va umumiy madaniy-pragmatik maqollar",
+      "titleRu": "Вежливый отказ (`kibar reddetme`) и общие прагматические идиомы",
+      "turkishText": "Kızım sana söylüyorum, gelinim sen anla. | Bir değerlendirelim. | Ağzını aramak | Nabzına göre şerbet vermek",
+      "pronunciation": "«Bir bakalım / Değerlendirelim» ko‘p kontekstda muloyim rad etish (`kibarca geçiştirmek`) bo‘lishi mumkin!",
+      "uzExplanation": "O‘zbek va turk madaniyatlari `yüz koruma` da juda yaqin: ikkala tilda ham «Qizim senga aytaman, kelinim sen eshit» (`Kızım sana söylüyorum, gelinim sen anla`) bilvosita ogohlantirishning ramzidir. Biroq rasmiy turk tilida «Yo‘q, qilolmaymiz» deyish o‘rniga `Şu aşamada pek mümkün görünmüyor`, `İlerleyen dönemde yeniden değerlendirelim` kabi `dolambaçlı anlatım` va `kibar reddetme` qoliplarini ajrata bilish C2 pragmatik savodxonlik shartidir.",
+      "ruExplanation": "Узбекская и турецкая культуры близки в стратегиях `yüz koruma` (даже пословица «Kızım sana söylüyorum, gelinim sen anla» совпадает). В деловом турецком важно распознавать мягкие формулы отказа (`Şu aşamada pek mümkün görünmüyor`, `Bir değerlendirelim`), не принимая их за твёрдое согласие.",
+      "wrongUzbekTransfer": "Hayır, bu projeniz kötü olduğu için kabul etmiyoruz; başka zaman gelmeyin. (❌ yüz koruma buzilgan)",
+      "naturalTurkish": "Öneriniz için çok teşekkür ederiz; ancak mevcut önceliklerimiz doğrultusunda projeyi şu aşamada gündemimize alamıyoruz."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Pragmatik Tuzoqlar!",
+      "badgeRu": "Ложные друзья · Прагматические ловушки!",
+      "title": "kinaye ≠ zamonaviy kinoya! · yermek ≠ yemoq! · azımsama ≠ küçümseme!",
+      "titleRu": "kinaye ≠ ирония! · yermek ≠ есть! · azımsama ≠ презирать!",
+      "turkishText": "ironi / tariz / iğneleme (≠ kinaye) | yermek (≠ yemek) | azımsama ≠ küçümseme",
+      "pronunciation": "[ki-na:-YE = ikki ma’noli majoz · yer-MEK = keskin hajv/tanqid qilmoq · a-zım-sa-MA = miqdorini oz bilmoq]",
+      "uzExplanation": "1) O‘zbek tilida «kinoya» deganda ko‘pincha istehzo va piching tushuniladi. Zamonaviy turk tilida esa `kinaye` mumtoz adabiyotdagi **ikki ma’noli majoz** (ham asl, ham ko‘chma ma’nosi to‘g‘ri ibora, masalan «eli açık»); o‘zbekcha «kinoya / piching» uchun turkchada `ironi`, `ince alay`, `iğneleme`, `dokundurma` yoki `tariz` ishlating! 2) `yermek` — «yemoq» (`yemek`) emas, «keskin tanqid qilmoq, hajv qilmoq»! 3) `azımsama` miqdorni kam ko‘rish, `küçümseme` esa qadrini kamsitishdir.",
+      "ruExplanation": "1) В турецком `kinaye` — классический приём двупланового иносказания (прямой + переносный смысл), тогда как узбекское «kinoya» (ирония, колкость) передаётся словами `ironi`, `ince alay`, `iğneleme`, `tariz`. 2) `yermek` означает «бичевать, высмеивать, резко критиковать» (не путать с `yemek`). 3) `azımsama` — считать недостаточным по количеству, а `küçümseme` — принижать ценность.",
+      "wrongUzbekTransfer": "Yazar yeni makalesinde bürokrasiyi çok sert kinayeyle yedi ve çabamızı azımsayarak alay etti. (❌)",
+      "naturalTurkish": "Yazar yeni makalesinde bürokrasiyi keskin bir tarizle yerdi ve emeğimizi küçümseyerek müstehzi bir üslup takındı."
+    }
+  ],
+  "grammarLab": {
+    "title": "Pragmatik fe’ldan uslubiy nomga zanjir: dokun → dokundur → dokundurma → dokundurmalar → dokundurmalarıyla",
+    "titleRu": "Словообразовательная цепочка прагматического термина: dokun → dokundur → dokundurma → dokundurmalar → dokundurmalarıyla",
+    "root": "dokun",
+    "rootMeaningUz": "tegmoq, daxl qilmoq",
+    "rootMeaningRu": "касаться, задевать",
+    "harmonyType": "4-way + 2-way + çatı (ettirgen) + iyelik + araç durumu",
+    "chain": [
+      {
+        "suffix": "-dur",
+        "surfaceForm": "dokundur",
+        "triggerVowel": "u (kalın, yuvarlak) → -dur (ettirgen / orttirma nisbat)",
+        "ruleNoteUz": "Orttirma `-dur` qo‘shimchasi «tegizmoq» dan ko‘chma pragmatik ma’noga o‘tib «bilvosita qochirim qilmoq, pisanda tashlamoq» (`dokundurmak`) fe’lini yasaydi.",
+        "ruleNoteRu": "Понудительный суффикс `-dur` переводит глагол в прагматическое значение «колоть намёком, поддевать» (`dokundurmak`).",
+        "meaningUz": "qochirim qilmoq, bilvosita ta’na tashlamoq",
+        "meaningRu": "намекать с уколом, поддевать"
+      },
+      {
+        "suffix": "-ma",
+        "surfaceForm": "dokundurma",
+        "triggerVowel": "u (kalın) → -ma (kalıcı isim-fiil)",
+        "ruleNoteUz": "Harakat nomi qo‘shimchasi `-ma` turg‘un atamaga aylanib, «qochirim, kesatiq» (`dokundurma`) otini hosil qiladi.",
+        "ruleNoteRu": "Суффикс `-ma` образует устойчивое существительное `dokundurma` («колкость, шпилька, намёк»).",
+        "meaningUz": "qochirim, kesatiq",
+        "meaningRu": "намёк с подтекстом, шпилька"
+      },
+      {
+        "suffix": "-lar",
+        "surfaceForm": "dokundurmalar",
+        "triggerVowel": "a (kalın) → -lar (çoğul eki)",
+        "ruleNoteUz": "Qalin «a» unlisidan keyin ko‘plik qo‘shimchasi `-lar` qo‘shiladi: ketma-ket qilingan qochirimlar.",
+        "ruleNoteRu": "После твёрдой «a» присоединяется аффикс множественного числа `-lar`.",
+        "meaningUz": "qochirimlar, kesatiqlar",
+        "meaningRu": "намёки, колкости"
+      },
+      {
+        "suffix": "-ı + -yla",
+        "surfaceForm": "dokundurmalarıyla",
+        "triggerVowel": "a (kalın) → -ı (3. iyelik) + -(y)la (araç / ile)",
+        "ruleNoteUz": "3-shaxs egalik `-ı` va birikkan vosita ko‘makchisi `-(y)la` bilan C2 publitsistik ifoda hosil bo‘ladi: `üstü kapalı dokundurmalarıyla muhatabını köşeye sıkıştırdı`.",
+        "ruleNoteRu": "Притяжательный `-ı` и слитный послелог `-(y)la` формируют конструкцию «своими колкостями».",
+        "meaningUz": "o‘z qochirimlari bilan",
+        "meaningRu": "своими намёками / шпильками"
+      }
+    ],
+    "challengePromptUz": "«Suhbatdoshini ochiq ayblamay, pardalangan qochirimlari bilan burchakka qistirib qo‘ydi va soxta maqtovli ta’riz bilan byurokratiyani hajv qildi» gapiga eng aniq mos juftlikni tanlang:",
+    "challengePromptRu": "Выберите пару, точно соответствующую фразе «Не обвиняя собеседника напрямую, он прижал его к стене скрытыми колкостями и раскритиковал бюрократию с помощью язвительного tariz»:",
+    "challengeStem": "Muhatabını açıkça suçlamadan üstü kapalı ___ köşeye sıkıştırdı ve sözde övgü yüklü bir tarizle bürokrasiyi ___.",
+    "challengeOptions": [
+      "dokundurmalarıyla · yedi",
+      "dokunmalarıyla · yerdi",
+      "dokundurmalarıyla · yerdi",
+      "dokundurmalarıyle · yermişti"
+    ],
+    "correctOptionIndex": 2,
+    "explanationUz": "«Qochirimlari bilan» = `dokundurmalarıyla` (qalin unli uyg‘unligi `-yla`; `dokunma` jismoniy teginish!), «hajv/keskin tanqid qildi» = `yerdi` (`yermek`, «yedi» = yemoq!).",
+    "explanationRu": "«Своими колкостями» = `dokundurmalarıyla` (с твёрдым `-yla`), а «резко высмеял/раскритиковал» = `yerdi` (глагол `yermek`, не `yemek`)."
+  },
+  "speaking": {
+    "scenario": "Matbuot anjumani, ilmiy bahs yoki korporativ muzokarada presuppozitsiyani (`ön varsayım`) fosh etish va `yüz koruma` me’yorini buzmasdan diplomatik raddiya hamda nozik `kibar reddetme` berish",
+    "scenarioRu": "Участие в пресс-конференции или переговорах: вежливое разоблачение скрытой пресуппозиции (`ön varsayım`) и дипломатичный отказ (`kibar reddetme`) с соблюдением `yüz koruma`",
+    "targetPhrase": "Sorunuzun içindeki ön varsayımı paylaşmak mümkün görünmese de dile getirdiğiniz kaygıyı önemsiyoruz; mevcut takvimimiz doğrultusunda bu öneriyi şimdilik bir kenara not etmekle yetinelim.",
+    "pronunciationGuide": "[so-ru-nu-ZUN i-çin-de-Kİ ÖN var-sa-yı-mı pay-laş-MAK müm-KÜN gö-RÜN-me-se de · di-LE ge-tir-di-i-NİZ kay-gı-YI ö-nem-Sİ-yo-ruz · mev-CUT tak-vi-mi-MİZ do:-rul-tu-sun-DA bu ö-ne-ri-Yİ şim-di-LİK bir ke-na-RA NOT et-mek-le ye-ti-ne-LİM]",
+    "meaningUz": "Savolingiz ichidagi presuppozitsiyaga qo‘shilishning imkoni ko‘rinmasa-da, siz bildirgan xavotirga e’tibor beramiz; joriy jadvalimizga ko‘ra bu taklifni hozircha chetga qayd etib qo‘yish bilan kifoyalanaylik.",
+    "meaningRu": "Хотя мы и не можем разделить скрытую пресуппозицию вашего вопроса, мы ценим озвученную озабоченность; с учётом нынешнего графика ограничимся пока тем, что возьмём это предложение на заметку.",
+    "roleplayPromptTr": "Canlı yayında bir gazeteci size «Böylesine başarısız bir stratejiyi neden hâlâ savunmakta ısrar ediyorsunuz?» diye soruyor. Hem bu gizli ön varsayımı kibarca boşa çıkarıp hem de yüz koruma dengesini koruyarak nasıl yanıt verirsiniz?",
+    "roleplayPromptUz": "Jonli efirda jurnalist sizdan «Shunchalik muvaffaqiyatsiz strategiyani nega hanuz himoya qilishda qat’iyat ko‘rsatyapsiz?» deb so‘rayapti. Ham ushbu yashirin presuppozitsiyani muloyimlik bilan puchga chiqarib, ham `yüz koruma` muvozanatini saqlab qanday javob berasiz?",
+    "roleplayPromptRu": "В прямом эфире журналист спрашивает: «Почему вы до сих пор упорно защищаете столь провальную стратегию?» Как вы тактично разрушите скрытую пресуппозицию, сохранив баланс `yüz koruma`?",
+    "modelReplies": [
+      "Öncelikle sorunuzun «başarısız strateji» biçimindeki ön varsayımına katılmadığımı açık seçik belirtmek isterim. Zira son iki çeyreğin bağımsız verileri bunun tam tersini ortaya koyuyor. Elbette kamuoyundaki eleştirileri görmezden gelmiyoruz, ancak bağlam dışı yorumlar yerine somut göstergeler üzerinden konuşmak hepimiz için daha verimli olacaktır.",
+      "Sorunuzda oldukça güçlü bir değerlendirme gizli, doğrusu bunu bir başlangıç noktası olarak kabul etmem güç. Söz konusu adımları bir başarısızlık değil, uzun vadeli bir geçiş süreci olarak okuyoruz; yine de ilettiğiniz noktaları not alalım, şeffaf veri setini yayımladığımızda bu başlığı yeniden ve açık yüreklilikle tartışalım."
+    ],
+    "tipsUz": [
+      "Xavfli presuppozitsiyaga (`ön varsayım`) «Ha» yoki «Yo‘q» deb boshlamang — avval `sorunuzun içindeki ön varsayıma katılmadığımı belirtmek isterim` qolipi bilan ramkani buzib oling.",
+      "Turkcha mulozamat va nozik istehzoda ohang balandligi hal qiluvchi ahamiyatga ega: `kibar reddetme` da sokin va tushuvchi ohang, `tariz` da esa ataylab cho‘zilgan soxta urg‘u ishlatiladi."
+    ],
+    "tipsRu": [
+      "Не начинайте ответ на вопрос с ложной пресуппозицией с «Да» или «Нет» — сначала мягко снимите рамку формулой `sorunuzun içindeki ön varsayıma katılmadığımı belirtmek isterim`.",
+      "Следите за интонацией: вежливый отказ требует ровного спокойного тона, тогда как `tariz` строится на нарочито растянутом псевдовосхищении."
+    ]
+  },
+  "reading": {
+    "title": "Söylenmeyenin Ağırlığı: Türkçede Dolaylı Söz Edimleri, Nezaket Stratejileri ve İnce Alayın Mimarisi",
+    "titleRu": "Вес несказанного: косвенные речевые акты, стратегии вежливости и архитектура тонкой иронии в турецком языке",
+    "passageTr": "İnsan iletişimi, çoğu zaman dil bilgisi kitaplarının sunduğu berrak şemalardan çok daha dolambaçlı bir zeminde ilerler. Bir tümcenin sözlük anlamını bilmek, o tümcenin gerçek bir konuşma anında ne yaptığını kavramak için nadiren yeterlidir. Edim bilimi tam da bu kırılgan eşiği, yani sözcüklerin bağlam içindeki eylem gücünü inceler. Modern söz edimi kuramına göre ağızdan çıkan her ifade üç ayrı katmanda işler: sesleri ve sözcükleri düzenleyerek anlamlı bir yapı kurmak düzsöz edimidir; bu yapı aracılığıyla söz vermek, uyarmak, rica etmek ya da reddetmek edimsöz edimini oluşturur; dinleyenin zihninde veya davranışında doğan somut sonuç ise etkisöz edimidir. Bir akademisyen meslektaşına «Makalenizin kaynakça bölümü biraz daha zenginleştirilebilir sanki» dediğinde, biçimce yumuşak bir olasılık bildirse de edimsöz düzeyinde açık bir eksiklik eleştirisi yöneltir. İşte söz dizimsel biçim ile iletişim niyetinin bu bilinçli ayrışması, dolaylı söz ediminin temel mekanizmasını kurar.\n\nKonuşmacıların düşüncelerini açık seçik söylemek yerine neden dolaylı yoldan aktarmayı seçtikleri, çağdaş nezaket kuramı ve yüz koruma kavramıyla açıklanır. Her toplumsal etkileşimde taraflar hem kendi saygınlıklarını hem de muhataplarının itibarını korumaya çalışır. Doğrudan bir buyruk ya da sert bir reddiye, karşı tarafın toplumsal yüzünü tehdit eder ve iletişim köprüsünü zedeler. Bu nedenle Türkçede kibar reddetme ve kibarca geçiştirmek üzere son derece incelikli nezaket stratejileri gelişmiştir. İş dünyasında «Önerinizi büyük bir memnuniyetle not ettik, bütçe olanakları elverdiğinde size mutlaka döneriz» biçimindeki bir ifade, bağlamsal ipuçlarıyla okunduğunda çoğu kez kesin ama zarif bir hayır anlamına gelir. Benzer biçimde, nahoş bir gerçeği doğrudan adlandırmanın yaratacağı sarsıntıyı azaltmak için örtmeceye, yani güzel adlandırmaya başvurulur. Ne var ki bir kurum ağır işten çıkarmaları «insan kaynağında esnek yeniden yapılanma» diye tanımladığında, bu örtmece artık nezaket amacı taşımaktan çıkıp eleştiriyi perdeleyen maksatlı bir araca dönüşebilir.\n\nSöylenmeyen anlamın çözülmesinde bir diğer kurucu ilke, Paul Grice'ın tanımladığı iş birliği ilkesi ve bu ilkenin bilinçli olarak esnetilmesiyle doğan konuşma sezdirimidir. Normal şartlarda konuşmacıların yeterince bilgi vermesi, doğruyu söylemesi, konuya bağlı kalması ve açık olması beklenir. Fakat bir jüri üyesi, kendisinden bilimsel derinliği sorulan bir aday hakkında yalnızca «Sunum slaytlarının renk uyumu gerçekten çok zarifti» demekle yetindiğinde, nicelik ve bağıntı kuralını göz göre göre ihlal eder. Dinleyici bu boşluğu hemen bir konuşma sezdirimiyle doldurur: adayın bilimsel içeriği övülmeye değer bulunmamıştır. Aynı mekanizma, sorunun ya da tümcenin gövdesine yerleştirilen ön varsayım aracılığıyla da çalışır. «Şirketin bu yanlış kararında ısrar etmesinin ardında hangi gerekçe yatıyor?» sorusu, daha yanıt verilmeden önce kararın yanlış olduğunu tartışmasız bir veri gibi masaya sürer. Deneyimli bir konuşmacı, böyle bir ön varsayımı görmezden gelmek yerine doğrudan açığa çıkararak tartışma çerçevesini geri alır.\n\nBağlamsal gerilimin sanatsal ve eleştirel doruk noktası ise alay, kinaye ve iğneleme evreninde ortaya çıkar. Türkçede bu alan tek bir başlığa sığmayacak kadar zengin nüanslarla örülüdür. En hafif uçta bir gerçeği sezdirmek için usulca çıtlatmak ve üstü kapalı biçimde dokundurmak yer alır. Bir adım ötede, zarif bir gülümsemenin arkasına gizlenen ama hedefine şaşmadan ulaşan iğneleme ile ince alay belirir. Klasik belagat geleneğinden bugünkü köşe yazılarına uzanan tariz ise sözde övgü kılıfıyla tam tersini vurma sanatıdır; ağır bir idari ihmalin ardından «Böylesine kusursuz bir öngörüye hayran olmamak elde değil» demek, dinleyenin zihninde yüzeydeki övgü ile gerçekteki başarısızlık arasında sert bir kıvılcım çakar. Sözcüğün çift anlamlılığından yararlanan tevriye ile sesteşlik üzerine kurulu cinas da bu zihinsel oyunun incelikli kardeşleridir. Buna karşılık ton iyice katılaşıp muhatabı küçük düşürmeye ve incitmeye yöneldiğinde artık kuru mizahın ya da ince alayın zarafetinden söz edilemez; o noktada acı alay, sarkazm ve keskin bir yergi devreye girer.\n\nTürkçenin günlük deyim hazinesi, bu edimbilimsel inceliklerin yüzyıllar içinde nasıl toplumsal bir sezgiye dönüştüğünü kusursuzca belgelemektedir. Birinin gerçek niyetini belli etmeden yoklamak için «ağzını aramak», muhatabın hoşuna gidecek sözleri hesaplayarak sunmak için «nabzına göre şerbet vermek», görünürde masum durup gizlice iş çevirmek için «saman altından su yürütmek» deyimleri kullanılır. Birine dolaylı biçimde sitem edildiğinde ise «taş atmak» ya da «kızım sana söylüyorum, gelinim sen anla» sözü bütün durumu tek cümlede özetler. Aynı biçimde, bir eleştiriyi yalnızca «lafın gelişi» diyerek geçiştirmek ya da karşı tarafın sözlerini maksatlı biçimde «laf çarpıtmak» yoluyla bağlam dışı bırakmak da gündelik söylem savaşlarının tanıdık hamleleridir.\n\nÜst düzey bir dil kullanıcısı için gerçek yetkinlik, hem bu gizli katmanları yanılmadan çözebilmekte hem de kendi konuşmasında hangi aracın ne ölçüde yerli yerinde olduğunu tartabilmektedir. Çünkü bağlama uymayan bir istihzalı bakış, gereksiz bir müstehzi tavır ya da zamansız bir burun kıvırma, en haklı argümanın bile altını oyabilir. Sözün özü, dilin gerçek ustalığı yalnızca açık seçik konuşmakta değil, gerektiğinde sessizliğin, dolaylı nezaketin ve ölçülü bir ince alayın sınırlarını hassas bir teraziyle yönetebilmektedir.",
+    "question": {
+      "id": "q_tr_c2_06_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Matnning 3-xatboshisidagi hay’at a’zosining nomzod haqida faqat «Sunum slaytlarının renk uyumu gerçekten çok zarifti» deyish bilan kifoyalanishi Graysning qaysi mexanizmini ko‘rsatish uchun keltirilgan?",
+      "textRu": "Для иллюстрации какого прагматического механизма Грайса приведён пример члена жюри из 3-го абзаца, сказавшего лишь «Sunum slaytlarının renk uyumu gerçekten çok zarifti»?",
+      "options": [
+        "`İş birliği ilkesi` dagi miqdor va aloqadorlik qoidasini ataylab buzish orqali nomzodning ilmiy mazmuni zaif ekanini anglatuvchi `konuşma sezdirimi` (implikatura) hosil qilish",
+        "Nomzodning ilmiy ishini hech qanday yashirin ma’nosiz ochiq-oydin maqtovchi `düzsöz edimi` namunasi",
+        "Boshqa bir kishining nutqini ataylab teskari buruvchi `laf çarpıtmak` strategiyasi",
+        "Noxush ma’muriy qarorni yumshatuvchi `örtmece` (evfemizm) qolipi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ilmiy chuqurlik haqida so‘ralganda faqat slaydlar rangini maqtash `iş birliği ilkesi` ning miqdor va mavzuga aloqadorlik qoidasini ko‘ra-bila turib buzadi va tinglovchida «ilmiy mazmuni maqtashga arzimaydi» degan `konuşma sezdirimi` ni tug‘diradi.",
+      "explanationRu": "Похвала лишь цветовой гамме слайдов в ответ на вопрос о научной глубине намеренно нарушает максимы количества и релевантности (`iş birliği ilkesi`), порождая импликатуру (`konuşma sezdirimi`) о слабости содержания.",
+      "explanations": [
+        "To‘g‘ri! Aynan `iş birliği ilkesi` ni ongli buzish natijasida yuzaga keladigan `konuşma sezdirimi` (implikatura) tasvirlangan.",
+        "Bu yerda yuzaki maqtov ortida aniq salbiy matn osti xulosa yotibdi.",
+        "`Laf çarpıtmak` boshqa birovning gapini burib talqin qilishdir; bu misol esa implikaturaga oid.",
+        "`Örtmece` (evfemizm) 2-xatboshidagi «esnek yeniden yapılanma» misolida yoritilgan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_c2_06_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matn muallifi 2-xatboshida `örtmece` (evfemizm) ning qanday ikki xil chegarasini qarama-qarshi qo‘ygan?",
+        "textRu": "Какие две границы употребления эвфемизма (`örtmece`) противопоставляет автор во 2-м абзаце текста?",
+        "options": [
+          "Evfemizm faqat adabiy she’riyatda ishlatiladi va rasmiy tashkilotlar tilida mutlaqo uchramaydi",
+          "Bir tomondan noxush haqiqatning zarbasini yumshatuvchi mulozamat vositasi, ikkinchi tomondan esa ommaviy ishdan bo‘shatishni «esnek yeniden yapılanma» deb atab tanqidni pardalovchi g‘arazli (`maksatlı`) vosita",
+          "Evfemizm doimo suhbatdoshni kamsitish va `acı alay` yaratish uchun xizmat qiladi",
+          "Evfemizm faqat `ön varsayım` (presuppozitsiya) ni fosh etishda ishlatiladigan huquqiy usuldir"
+        ],
+        "correctIndex": 1,
+        "explanation": "2-xatboshida `örtmece` avval noxush haqiqat zarbasini yumshatuvchi mulozamat vositasi sifatida ta’riflanadi, so‘ng og‘ir ishdan bo‘shatishlarni «insan kaynağında esnek yeniden yapılanma» deyish orqali tanqidni yashiruvchi `maksatlı` vositaga aylanishi ko‘rsatiladi.",
+        "explanationRu": "Во 2-м абзаце противопоставлены тактичная смягчающая функция эвфемизма и его преднамеренное (`maksatlı`) использование институтами для маскировки массовых увольнений.",
+        "explanations": [
+          "Muallif aynan korporativ va institutsional nutqdan aniq misol keltirgan.",
+          "To‘g‘ri! Mulozamatli yumshatish bilan tanqidni pardalovchi g‘arazli manipulyatsiya o‘rtasidagi chegara aniq ko‘rsatilgan.",
+          "Evfemizm kamsitish emas, noxush narsani yumshoq atashdir.",
+          "`Ön varsayım` 3-xatboshida alohida tahlil qilingan."
+        ]
+      },
+      {
+        "id": "q_tr_c2_06_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning yakuniy 6-xatboshisiga ko‘ra, yuqori darajali til egasining eng asosiy pragmatik mahorati nimada namoyon bo‘ladi?",
+        "textRu": "В чём, согласно заключительному 6-му абзацу, проявляется высшее прагматическое мастерство носителя языка?",
+        "options": [
+          "Har qanday bahsda raqibni `sarkazm`, `müstehzi` munosabat va `burun kıvırmak` orqali darhol sukut saqlashga majbur qilishda",
+          "Barcha holatlarda faqat uzun `dolambaçlı anlatım` ishlatib, hech qachon ochiq fikr bildirmaslikda",
+          "Yashirin ma’no qatlamlarini adashmay yecha olish bilan birga, o‘z nutqida ochiqlik, sukut, bilvosita mulozamat va me’yoriy `ince alay` chegaralarini nozik tarozi bilan boshqara olishda — chunki noo‘rin kinoya hatto eng haqli argumentning ham tagini o‘yishi (`altını oymak`) mumkin",
+          "Faqat kundalik iboralardan voz kechib, barcha suhbatlarda mumtoz `cinas` va `tevriye` san’atlarini qo‘llashda"
+        ],
+        "correctIndex": 2,
+        "explanation": "6-xatboshida noo‘rin `istihzalı bakış`, keraksiz `müstehzi tavır` yoki bevakt `burun kıvırma` eng haqli dalilning ham `altını oyabilir` ekani, haqiqiy mahorat esa ochiqlik, sukut, bilvosita mulozamat va me’yoriy `ince alay` muvozanatini boshqarishda ekani ta’kidlangan.",
+        "explanationRu": "В 6-м абзаце подчёркнуто, что неуместная ирония или пренебрежение способны подорвать (`altını oymak`) даже самый сильный аргумент, а мастерство состоит в точном балансе прямоты, паузы, вежливости и дозированного `ince alay`.",
+        "explanations": [
+          "Muallif aksincha, noo‘rin `müstehzi tavır` va `burun kıvırma` eng haqli argumentga ham putur yetkazishini ogohlantirgan.",
+          "Muallif har doim aylanma gapirishni emas, kontekstga qarab ochiqlik va bilvositalik o‘rtasida tarozi saqlashni tavsiya etadi.",
+          "To‘g‘ri! Ham dekodlash, ham kontekstga mos muvozanatli qo‘llash C2 mahoratining o‘zagi sifatida berilgan.",
+          "Matnda kundalik iboralar tilning jonli pragmatik boyligi sifatida ijobiy baholangan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_c2_06_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "hard",
+      "text": "Bilvosita nutq akti, `yüz koruma` va nozik qochirimni birlashtiruvchi ushbu C2 pragmatik tahlil gapini to‘g‘ri sintaktik tartibda yig‘ing («Suhbatdoshning obro‘sini asrash maqsadida mulozamat strategiyasiga tayangan notiq ochiq-oydin rad etish o‘rniga bilvosita nutq akti orqali nozik qochirim yo‘lladi»):",
+      "textRu": "Соберите прагматическое аналитическое предложение уровня C2 с терминами `yüz koruma`, `nezaket stratejisi` и `dolaylı söz edimi` в верном синтаксическом порядке:",
+      "orderedTokens": [
+        "Muhatabının yüz koruma dengesini gözeterek",
+        "incelikli bir nezaket stratejisine yaslanan konuşmacı,",
+        "öneriyi açık seçik reddetmek yerine",
+        "dolaylı bir söz edimi aracılığıyla",
+        "üstü kapalı bir dokundurma yöneltti"
+      ],
+      "acceptedAnswers": [
+        "Muhatabının yüz koruma dengesini gözeterek incelikli bir nezaket stratejisine yaslanan konuşmacı, öneriyi açık seçik reddetmek yerine dolaylı bir söz edimi aracılığıyla üstü kapalı bir dokundurma yöneltti.",
+        "Muhatabının yüz koruma dengesini gözeterek incelikli bir nezaket stratejisine yaslanan konuşmacı, öneriyi açık seçik reddetmek yerine dolaylı bir söz edimi aracılığıyla üstü kapalı bir dokundurma yöneltti"
+      ],
+      "explanation": "Avval ravishdoshli asos (`Muhatabının yüz koruma dengesini gözeterek`), so‘ng sifatdoshli ega guruhi (`incelikli bir nezaket stratejisine yaslanan konuşmacı,`), qiyosiy inkor (`öneriyi açık seçik reddetmek yerine`), vosita ko‘makchisi (`dolaylı bir söz edimi aracılığıyla`) va nihoyat yakuniy kesim guruhi (`üstü kapalı bir dokundurma yöneltti`) joylashadi.",
+      "explanationRu": "Порядок: деепричастный оборот → распространённое подлежащее → противопоставление с `yerine` → обстоятельство средства с `aracılığıyla` → дополнение со сказуемым `yöneltti`.",
+      "wrongFeedback": "Tartib: 1) «Muhatabının yüz koruma dengesini gözeterek» → 2) «incelikli bir nezaket stratejisine yaslanan konuşmacı,» → 3) «öneriyi açık seçik reddetmek yerine» → 4) «dolaylı bir söz edimi aracılığıyla» → 5) «üstü kapalı bir dokundurma yöneltti».",
+      "wrongFeedbackRu": "Порядок: 1) «Muhatabının yüz koruma dengesini gözeterek» → 2) «incelikli bir nezaket stratejisine yaslanan konuşmacı,» → 3) «öneriyi açık seçik reddetmek yerine» → 4) «dolaylı bir söz edimi aracılığıyla» → 5) «üstü kapalı bir dokundurma yöneltti»."
+    },
+    "freePrompt": {
+      "id": "q_tr_c2_06_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 250,
+      "text": "Zamonaviy media, diplomatiya va akademik muhitda `dolaylı söz edimi`, `yüz koruma`, `örtmece` va kinoya (`ince alay`, `tariz`, `sarkazm`) qanday chegaralarda foydali, qayerda esa manipulyativ tus olishi haqida kamida 250 so‘zlik C2 tahliliy sharh yozing. Matnda: 1) `düzsöz / edimsöz / etkisöz` yoki `ön varsayım / konuşma sezdirimi` mexanizmini amaliy misol bilan tushuntiring; 2) `kibar reddetme` bilan tanqidni yashiruvchi ortiqcha `örtmece` farqini ajrating; 3) `ince alay / tariz` hamda `sarkazm` chegarasini ko‘rsating; 4) kamida bitta turkcha pragmatik iborani (`taş atmak`, `ağzını aramak`, `nabzına göre şerbet vermek`, `kızım sana söylüyorum, gelinim sen anla`) tabiiy kontekstda ishlating.",
+      "textRu": "Напишите аналитический комментарий уровня C2 (минимум 250 слов) на турецком языке о том, где `dolaylı söz edimi`, `yüz koruma`, `örtmece` и ирония (`ince alay`, `tariz`, `sarkazm`) служат тактичной коммуникации, а где превращаются в инструмент манипуляции. Включите: 1) практический пример на `ön varsayım` или `konuşma sezdirimi`; 2) границу между `kibar reddetme` и манипулятивным `örtmece`; 3) грань между `ince alay / tariz` и `sarkazm`; 4) минимум одну турецкую прагматическую идиому в естественном контексте.",
+      "contextSnippet": "Tayanch C2 atamalar: edim bilimi, dolaylı söz edimi, ön varsayım, konuşma sezdirimi, yüz koruma, kibar reddetme, örtmece, iğneleme, ince alay, tariz, sarkazm, müstehzi, sözün özü.",
+      "sampleResponse": "Çağdaş kamusal iletişimde sözcüklerin taşıdığı güç, yalnızca açık seçik dile getirilen önermelerden değil, satır aralarına yerleştirilen edimbilimsel katmanlardan doğar. Bir tartışmada ya da diplomatik görüşmede doğrudan sert bir yargı kurmak çoğu kez muhatabın savunma duvarını yükseltir; bu yüzden yüz koruma ilkesini gözeten dolaylı söz edimleri ve kibar reddetme kalıpları sağlıklı diyaloğun vazgeçilmez araçlarıdır. Söz gelimi bir hakemin «Çalışmanın kuramsal çerçevesi daha geniş bir literatürle desteklenebilir» demesi, biçimce nazik bir öneri olsa da edimsöz düzeyinde açık bir eksiklik uyarısıdır ve yazarı incitmeden metni geliştirmeye yöneltir. Ne var ki aynı dolambaçlı anlatım, şeffaflık ve hesap verebilirlik gereken anlarda kolaylıkla gerçeği perdeleyen bir araca dönüşebilir.\n\nBu sınırın en kırılgan noktası, örtmece ile manipülatif ön varsayım kullanımında görünür hâle gelir. Nahoş bir haberi yumuşatmak için başvurulan güzel adlandırma gündelik nezakette anlaşılırdır; ancak ağır bir çevre tahribatını «ekosistemde kontrollü dönüşüm» diye sunmak, kamuoyunun eleştirisini kibarca geçiştirmekten öteye geçip bilinçli bir gizleme pratiğine varır. Benzer biçimde, canlı yayında bir konuşmacının «Bu başarısız politikayı neden hâlâ savunuyorsunuz?» sorusuna gizlediği ön varsayım ya da bir başkasının sözlerini bağlam dışı bırakarak laf çarpıtması, iş birliği ilkesini temelden sarsar. Böylesi bir ortamda dinleyici, muhatabının ağzını arayan ya da nabzına göre şerbet veren söylemleri soğukkanlı bir konuşma sezdirimi süzgecinden geçirmek zorundadır.\n\nİroni cephesinde de benzer bir ölçü terazisi geçerlidir. Yerinde bir ince alay, ölçülü bir iğneleme ya da sözde övgü kılıfına bürünmüş zekice bir tariz, katılaşmış dogmaları sarsarak düşünceyi keskinleştirir; hatta kimi zaman «kızım sana söylüyorum, gelinim sen anla» inceliğiyle doğrudan çatışmaya girmeden güçlü bir uyarı yapılmasını sağlar. Fakat bu zekâ parıltısı yerini aşağılayıcı bir sarkazma, acı alaya ve üstten bakan müstehzi bir tavra bıraktığında, konuşmacı kendi haklı gerekçesinin bile altını oymuş olur. Sözün özü, yüksek düzeyli iletişim becerisi dolaylı anlatımı bir sis perdesine çevirmekte değil, nezaket ile dürüstlük arasındaki hassas dengeyi koruyabilmektedir.",
+      "rubricCriteria": [
+        {
+          "id": "c2_06_w_c1",
+          "labelUz": "Kamida 250 so‘z hajm, yuksak C2 tahliliy uslub va o‘zbekcha kalkalarsiz tabiiy turkcha sintaksis",
+          "labelRu": "Объём не менее 250 слов, высокий аналитический стиль C2 без узбекских калек"
+        },
+        {
+          "id": "c2_06_w_c2",
+          "labelUz": "`Dolaylı söz edimi`, `ön varsayım` yoki `konuşma sezdirimi` aniq va hayotiy misol bilan tahlil qilingan",
+          "labelRu": "На живом примере проанализированы `dolaylı söz edimi`, `ön varsayım` или `konuşma sezdirimi`"
+        },
+        {
+          "id": "c2_06_w_c3",
+          "labelUz": "Mulozamatli `kibar reddetme` / `yüz koruma` bilan manipulyativ `örtmece` hamda `ince alay / tariz` va `sarkazm` chegaralari ochilgan",
+          "labelRu": "Проведена грань между тактичным отказом и манипулятивным `örtmece`, а также между `ince alay / tariz` и `sarkazm`"
+        },
+        {
+          "id": "c2_06_w_c4",
+          "labelUz": "Kamida bitta turkcha pragmatik ibora tabiiy va usluban uyg‘un kontekstda qo‘llangan",
+          "labelRu": "Минимум одна турецкая прагматическая идиома употреблена естественно и стилистически точно"
+        }
+      ],
+      "explanation": "Namunaviy sharh (290+ so‘z) pragmatika nazariyasini media/akademik misollar, kinoya shkalasi va turkcha iboralar bilan C2 saviyasida uyg‘unlashtirgan.",
+      "explanationRu": "Образцовый текст (более 290 слов) органично соединяет теорию прагматики, реальные примеры, шкалу иронии и турецкую фразеологию."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_c2_06_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek tilidan to‘g‘ridan-to‘g‘ri ko‘chirish natijasida quyidagi gapda `kinaye`, `yermek` va `azımsama` atamalari noto‘g‘ri qo‘llangan. C2 turk pragmatik-uslubiy me’yoriga to‘liq mos tahrirni tanlang:",
+      "textRu": "Из-за прямого переноса из узбекского в этом предложении неверно употреблены `kinaye`, `yermek` и `azımsama`. Выберите редакцию, полностью соответствующую турецкой норме C2:",
+      "sentenceWithError": "Köşe yazarı sert bir kinayeyle bakanlığın raporunu yedi ve muhaliflerin eleştirilerini azımsayarak yüzünü koruma stratejisini bozdu.",
+      "options": [
+        "Köşe yazarı sert bir tarizle bakanlığın raporunu yerdi ve muhaliflerin eleştirilerini küçümseyerek yüz koruma dengesini bozdu.",
+        "Köşe yazarı sert bir kinayeyle bakanlığın raporunu yerdi ve muhaliflerin eleştirilerini azımsayarak yüzünü koruma dengesini bozdu.",
+        "Köşe yazarı sert bir tarizle bakanlığın raporunu yedi ve muhaliflerin eleştirilerini küçültmeyle yüz koruma dengesini bozdu.",
+        "Köşe yazarı sert bir örtmeceyle bakanlığın raporunu yedi ve muhaliflerin eleştirilerini azımsayarak yüz koruma dengesini korudu."
+      ],
+      "correctIndex": 0,
+      "explanation": "Soxta maqtovli achchiq kinoya = `tariz` (zamonaviy turkchada `kinaye` emas!), keskin hajv/qoralamoq = `yerdi` (`yermek`, `yedi` emas!), qiymatini kamsitish = `küçümseyerek` (`azımsayarak` faqat miqdor uchun!), pragmatika atamasi esa egaliksiz `yüz koruma` dir.",
+      "explanationRu": "Едкая ирония — `tariz`, резко раскритиковал — `yerdi` (глагол `yermek`, а не `yemek`), принижать значимость — `küçümseyerek` (`azımsama` относится к количеству), термин сохранения лица — `yüz koruma`.",
+      "explanations": [
+        "To‘g‘ri! Barcha to‘rtta nozik tuzoq (`tariz`, `yerdi`, `küçümseyerek`, `yüz koruma`) benuqson tuzatilgan.",
+        "`kinaye`, `azımsayarak` va `yüzünü koruma` xatolari saqlanib qolgan.",
+        "`raporunu yedi` («hisobotni yeb qo‘ydi») yalancı eş değer xatosi qolib ketgan.",
+        "`örtmece` yumshatishdir (keskin hajv emas) va `yedi` hamda `azımsayarak` xatodir."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_c2_06_001",
+      "lemma": "edim bilimi",
+      "pos": "tamlama",
+      "uz": "pragmatika (nutqning kontekst va maqsadga ko‘ra ma’nosini o‘rganuvchi fan)",
+      "ru": "прагматика (раздел языкознания)",
+      "exampleTr": "Edim bilimi, bir cümlenin sözlük anlamından ziyade belirli bir bağlamda ne tür bir eylem gerçekleştirdiğini inceler.",
+      "exampleUz": "Pragmatika gapning lug‘aviy ma’nosidan ko‘ra muayyan kontekstda qanday nutqiy harakat bajarayotganini o‘rganadi.",
+      "exampleRu": "Прагматика изучает не столько словарное значение высказывания, сколько то, какое действие оно совершает в конкретном контексте.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_002",
+      "lemma": "edimbilimsel",
+      "pos": "sıfat",
+      "uz": "pragmatik, nutq vaziyati va maqsadiga oid",
+      "ru": "прагматический (лингвистический)",
+      "exampleTr": "İleri düzey bir konuşmacı, dil bilgisinden önce edimbilimsel incelikleri sezerek muhatabın gerçek niyetini okur.",
+      "exampleUz": "Yuqori darajadagi so‘zlovchi grammatikadan avval pragmatik nozikliklarni ilg‘ab, suhbatdoshning asl niyatini anglaydi.",
+      "exampleRu": "Носитель высокого уровня прежде грамматики улавливает прагматические тонкости и считывает истинное намерение собеседника.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_003",
+      "lemma": "söz edimi",
+      "pos": "tamlama",
+      "uz": "nutq akti (so‘z aytish orqali amal bajarish)",
+      "ru": "речевой акт",
+      "exampleTr": "Resmî bir törende söylenen kabul sözü yalnızca bilgi aktarmaz; aynı zamanda hukuki sonuç doğuran bir söz edimi oluşturur.",
+      "exampleUz": "Rasmiy marosimda aytilgan rozilik so‘zi faqat axborot bermaydi; shu bilan birga huquqiy oqibat tug‘diruvchi nutq aktini hosil qiladi.",
+      "exampleRu": "Слова согласия на официальной церемонии не просто сообщают факт; они образуют речевой акт, порождающий правовые последствия.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_004",
+      "lemma": "dolaylı söz edimi",
+      "pos": "tamlama",
+      "uz": "bilvosita nutq akti (masalan, savol shaklida iltimos yoki buyruq)",
+      "ru": "косвенный речевой акт",
+      "exampleTr": "Odanın biraz serinlediğini söylemek, pencereyi kapatma ricasını kibar biçimde ileten tipik bir dolaylı söz edimidir.",
+      "exampleUz": "Xona biroz salqinlashganini aytish derazani yopish iltimosini muloyim tarzda yetkazuvchi tipik bilvosita nutq aktidir.",
+      "exampleRu": "Замечание о том, что в комнате стало прохладно, является типичным косвенным речевым актом, вежливо передающим просьбу закрыть окно.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_005",
+      "lemma": "düzsöz edimi",
+      "pos": "tamlama",
+      "uz": "lokutiv akt (gapning bevosita tovush va lug‘aviy ifodasi)",
+      "ru": "локутивный акт",
+      "exampleTr": "Dinleyici önce cümlenin sözcük anlamından oluşan düzsöz edimini algılar, ardından bağlamdaki gizli maksadı çözer.",
+      "exampleUz": "Tinglovchi avval gapning lug‘aviy ma’nosidan iborat lokutiv aktni idrok etadi, so‘ngra kontekstdagi yashirin maqsadni yechadi.",
+      "exampleRu": "Слушающий сначала воспринимает локутивный акт, складывающийся из буквального значения слов, а затем расшифровывает скрытый замысел.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_006",
+      "lemma": "edimsöz edimi",
+      "pos": "tamlama",
+      "uz": "illokutiv akt (so‘zlovchining gap orqali ko‘zlagan kommunikativ niyati)",
+      "ru": "иллокутивный акт",
+      "exampleTr": "Aynı soru tümcesi, konuşmacının tonlamasına bağlı olarak bir rica ya da örtülü bir uyarı biçiminde farklı edimsöz edimi taşıyabilir.",
+      "exampleUz": "Xuddi shu so‘roq gapi so‘zlovchining ohangiga qarab iltimos yoki pinhona ogohlantirish tarzida turlicha illokutiv akt ifodalashi mumkin.",
+      "exampleRu": "Одно и то же вопросительное предложение в зависимости от интонации говорящего может нести разный иллокутивный акт: просьбу или скрытое предупреждение.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_007",
+      "lemma": "etkisöz edimi",
+      "pos": "tamlama",
+      "uz": "perlokutiv akt (nutqning tinglovchida uyg‘otgan real ta’siri va oqibati)",
+      "ru": "перлокутивный акт",
+      "exampleTr": "İkna etmek amacıyla kurulan bir uyarının dinleyicide kaygı ya da direnç yaratması, etkisöz ediminin öngörülmezliğini gösterir.",
+      "exampleUz": "Ishontirish maqsadida aytilgan ogohlantirishning tinglovchida xavotir yoki qarshilik uyg‘otishi perlokutiv aktning oldindan bashorat qilinmasligini ko‘rsatadi.",
+      "exampleRu": "То, что предупреждение, сказанное ради убеждения, вызывает у слушателя тревогу или сопротивление, показывает непредсказуемость перлокутивного акта.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_008",
+      "lemma": "ön varsayım",
+      "pos": "tamlama",
+      "uz": "presuppozitsiya (gap ichida oldindan haqiqat deb qabul qilingan yashirin ma’lumot)",
+      "ru": "пресуппозиция",
+      "exampleTr": "Toplantıya yine geç kaldığınızı söyleyen bir cümle, daha önce de gecikmiş olduğunuz yönünde güçlü bir ön varsayım barındırır.",
+      "exampleUz": "Yig‘ilishga yana kechikkaningizni aytuvchi gap avval ham kechikkaningiz haqida kuchli presuppozitsiyani o‘z ichiga oladi.",
+      "exampleRu": "Фраза о том, что вы снова опоздали на совещание, содержит сильную пресуппозицию о ваших прежних опозданиях.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_009",
+      "lemma": "konuşma sezdirimi",
+      "pos": "tamlama",
+      "uz": "suhbat implikaturasi (ochiq aytilmay, kontekstdan chiqariladigan ma’no)",
+      "ru": "коммуникативная (разговорная) импликатура",
+      "exampleTr": "Bir adayın yalnızca el yazısının düzgün olduğunu öven tavsiye mektubu, güçlü bir olumsuz konuşma sezdirimi üretir.",
+      "exampleUz": "Nomzodning faqat husnixati chiroyliligini maqtagan tavsiyanoma kuchli salbiy suhbat implikaturasini yuzaga keltiradi.",
+      "exampleRu": "Рекомендательное письмо, хвалящее лишь аккуратный почерк кандидата, порождает сильную негативную коммуникативную импликатуру.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_010",
+      "lemma": "iş birliği ilkesi",
+      "pos": "tamlama",
+      "uz": "hamkorlik tamoyili (Grays pragmatik muloqot qoidasi)",
+      "ru": "принцип кооперации (в прагматике)",
+      "exampleTr": "İroni çoğu zaman iş birliği ilkesinin bilinçli biçimde çiğnenmesiyle doğar ve dinleyiciyi yüzey anlamın ötesine çağırır.",
+      "exampleUz": "Kinoya ko‘pincha hamkorlik tamoyilining ongli ravishda buzilishi natijasida tug‘iladi va tinglovchini yuzaki ma’nodan nariga chorlaydi.",
+      "exampleRu": "Ирония нередко возникает при намеренном нарушении принципа кооперации и побуждает слушателя выйти за пределы буквального смысла.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_011",
+      "lemma": "bağlam dışı",
+      "pos": "sıfat",
+      "uz": "kontekstdan uzilgan, vaziyatdan tashqari",
+      "ru": "вырванный из контекста, внеконтекстный",
+      "exampleTr": "Şaka yollu kurulmuş bir cümle, bağlam dışı bırakılarak alıntılandığında bambaşka ve sert bir suçlamaya dönüşebilir.",
+      "exampleUz": "Hazil tariqasida aytilgan bir jumla kontekstdan uzib iqtibos qilinganda tamoman boshqa va keskin ayblovga aylanib ketishi mumkin.",
+      "exampleRu": "Шутливо произнесённая фраза, процитированная вне контекста, способна превратиться в совершенно иное и резкое обвинение.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_012",
+      "lemma": "bağlamsal",
+      "pos": "sıfat",
+      "uz": "kontekstual, nutq sharoitiga bog‘liq",
+      "ru": "контекстуальный, контекстный",
+      "exampleTr": "Türkçedeki birçok ince nezaket kalıbı, yalnızca sözcük düzleminde değil, bağlamsal ipuçlarıyla birlikte anlam kazanır.",
+      "exampleUz": "Turk tilidagi ko‘plab nozik mulozamat qoliplari faqat so‘z sathida emas, balki kontekstual ishoralar bilan birgalikda ma’no kasb etadi.",
+      "exampleRu": "Многие тонкие формулы вежливости в турецком языке обретают смысл не на уровне отдельных слов, а вместе с контекстуальными подсказками.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_013",
+      "lemma": "yüz koruma",
+      "pos": "tamlama",
+      "uz": "obro‘-yuzni saqlash (mulozamat nazariyasida suhbatdoshni noqulay ahvolga solmaslik)",
+      "ru": "сохранение лица (в теории вежливости)",
+      "exampleTr": "Müzakere masasında doğrudan reddetmek yerine alternatif önermek, her iki taraf için de etkili bir yüz koruma mekanizmasıdır.",
+      "exampleUz": "Muzokara stolida to‘g‘ridan-to‘g‘ri rad etish o‘rniga muqobil taklif kiritish har ikki tomon uchun ham samarali yuzni saqlash mexanizmidir.",
+      "exampleRu": "Предложить альтернативу вместо прямого отказа за столом переговоров — действенный механизм сохранения лица для обеих сторон.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_014",
+      "lemma": "nezaket stratejisi",
+      "pos": "tamlama",
+      "uz": "mulozamat strategiyasi, xushmuomalalik usuli",
+      "ru": "стратегия вежливости",
+      "exampleTr": "Eleştiriyi edilgen yapılarla yumuşatmak, Türk akademik kültüründe sıkça başvurulan incelikli bir nezaket stratejisidir.",
+      "exampleUz": "Tanqidni majhul nisbat tuzilmalari bilan yumshatish turk akademik madaniyatida tez-tez qo‘llanadigan nozik mulozamat strategiyasidir.",
+      "exampleRu": "Смягчение критики с помощью пассивных конструкций — тонкая стратегия вежливости, часто применяемая в турецкой академической культуре.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_015",
+      "lemma": "kibar reddetme",
+      "pos": "tamlama",
+      "uz": "muloyim rad etish, xushmuomalalik bilan yo‘q deyish",
+      "ru": "вежливый отказ",
+      "exampleTr": "Teklifi ileride yeniden değerlendirebileceğimizi söylemek, diplomatik dilde çoğu zaman incelikli bir kibar reddetme anlamına gelir.",
+      "exampleUz": "Taklifni kelajakda qayta ko‘rib chiqishimiz mumkinligini aytish diplomatik tilda ko‘pincha nozik muloyim rad etishni anglatadi.",
+      "exampleRu": "Заявление о том, что мы сможем вернуться к предложению позже, на дипломатическом языке нередко означает деликатный вежливый отказ.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_016",
+      "lemma": "dolambaçlı",
+      "pos": "sıfat",
+      "uz": "aylanma, chigal, gapni aylantirib aytilgan",
+      "ru": "окольный, витиеватый, уклончивый",
+      "exampleTr": "Yönetici, bütçe kesintisini açıkça dile getirmek yerine dinleyicileri yoran son derece dolambaçlı ifadeler seçti.",
+      "exampleUz": "Rahbar byudjet qisqarishini ochiq aytish o‘rniga tinglovchilarni charchatadigan nihoyatda aylanma iboralarni tanladi.",
+      "exampleRu": "Вместо того чтобы прямо объявить о сокращении бюджета, руководитель выбрал крайне уклончивые и утомительные формулировки.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_017",
+      "lemma": "dolambaçlı anlatım",
+      "pos": "tamlama",
+      "uz": "aylanma bayon, fikrni bilvosita uzoqdan aylantirib ifodalash",
+      "ru": "окольное изложение, экивоки",
+      "exampleTr": "Aşırı dolambaçlı anlatım, nezaket sınırını aştığında samimiyet kaybına ve yanlış anlaşılmalara yol açabilir.",
+      "exampleUz": "Haddan tashqari aylanma bayon mulozamat chegarasidan oshsa, samimiyat yo‘qolishiga va tushunmovchiliklarga olib kelishi mumkin.",
+      "exampleRu": "Чрезмерно окольное изложение, выходя за пределы вежливости, способно привести к утрате искренности и недоразумениям.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_018",
+      "lemma": "güzel adlandırma",
+      "pos": "tamlama",
+      "uz": "evfemizm, noxush tushunchani go‘zal va yumshoq so‘z bilan atash",
+      "ru": "эвфемизм (смягчённое наименование)",
+      "exampleTr": "Ölüm yerine «son yolculuğa uğurlamak» ifadesini kullanmak, Türkçedeki güzel adlandırma geleneğinin en bilinen örneklerindendir.",
+      "exampleUz": "O‘lim o‘rniga «so‘nggi safarga kuzatmoq» iborasini qo‘llash turk tilidagi evfemizm an’anasining eng mashhur namunalaridandir.",
+      "exampleRu": "Употребление выражения «проводить в последний путь» вместо слова «смерть» — один из самых известных примеров эвфемизма в турецком языке.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_019",
+      "lemma": "örtmece",
+      "pos": "isim",
+      "uz": "evfemizm, pardalangan yumshoq atama",
+      "ru": "эвфемизм",
+      "exampleTr": "Kurumsal raporlarda işten çıkarma yerine «insan kaynağını yeniden yapılandırma» gibi bir örtmece sıkça tercih edilir.",
+      "exampleUz": "Korporativ hisobotlarda ishdan bo‘shatish o‘rniga «inson resurslarini qayta tuzish» kabi pardalangan evfemizm tez-tez qo‘llanadi.",
+      "exampleRu": "В корпоративных отчётах вместо слова «увольнение» нередко предпочитают эвфемизм вроде «реструктуризации кадровых ресурсов».",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_020",
+      "lemma": "küçültme",
+      "pos": "isim",
+      "uz": "litota, kichraytirib yumshatish (pragmatik kamtarlik yoki kinoya vositasi)",
+      "ru": "литота, намеренное преуменьшение",
+      "exampleTr": "Büyük bir krizi «ufak bir pürüz» diye nitelemek, gerilimi düşürmeyi amaçlayan bilinçli bir küçültme hamlesidir.",
+      "exampleUz": "Katta inqirozni «kichik bir g‘adir-budurlik» deb atash taranglikni pasaytirishga qaratilgan ongli kichraytirish usulidir.",
+      "exampleRu": "Назвать крупный кризис «мелкой шероховатостью» — сознательный приём преуменьшения ради снижения накала.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_021",
+      "lemma": "azımsama",
+      "pos": "isim",
+      "uz": "miqdor yoki sonni kam deb baholash («küçümseme» — qadrni kamsitishdan farqli)",
+      "ru": "считать недостаточным по количеству, недооценка объёма (в отличие от küçümseme)",
+      "exampleTr": "Projeye ayrılan bütçeyi ve süreyi «devede kulak» diye nitelendirmesi, yönetim tarafından açık bir azımsama olarak algılandı.",
+      "exampleUz": "Loyihaga ajratilgan byudjet va muddatni «tuyaning qulog‘idek arzimas» deb atashi rahbariyat tomonidan ochiq ozimsash (miqdorni kam sanash) sifatida qabul qilindi.",
+      "exampleRu": "То, что он назвал выделенный бюджет и сроки «каплей в море», было воспринято руководством как явное приуменьшение объёма.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_022",
+      "lemma": "iğneleme",
+      "pos": "isim",
+      "uz": "chimchilash, chaqish, nozik zaharxanda qochirim",
+      "ru": "подкол, колкость, шпилька",
+      "exampleTr": "Görünüşte övgü gibi duran o zarif iğneleme, salondaki tecrübeli dinleyicilerin yüzünde ince bir gülümseme bıraktı.",
+      "exampleUz": "Tashqaridan maqtovdek ko‘ringan o‘sha nafis chimchilash zaldagi tajribali tinglovchilar yuzida mayin tabassum uyg‘otdi.",
+      "exampleRu": "Эта изящная колкость, внешне похожая на похвалу, вызвала тонкую улыбку у опытных слушателей в зале.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_023",
+      "lemma": "dokundurma",
+      "pos": "isim",
+      "uz": "qochirim, kesatiq, bilvosita ta’na",
+      "ru": "намёк с подтекстом, шпилька, колкий выпад",
+      "exampleTr": "Köşe yazısının son paragrafındaki ustaca dokundurma, isim anmadan tüm okurlara kimi hedef aldığını hissettirdi.",
+      "exampleUz": "Maqolaning so‘nggi xatboshisidagi mohirona qochirim ism aytmasdan barcha o‘quvchilarga kim nazarda tutilganini sezdirib qo‘ydi.",
+      "exampleRu": "Искусный намёк в последнем абзаце колонки, не называя имён, дал всем читателям понять, в чей адрес он направлен.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_024",
+      "lemma": "dokundurmak",
+      "pos": "fiil",
+      "uz": "qochirim qilmoq, pisanda qilmoq, bilvosita ta’na tashlamoq",
+      "ru": "намекать с уколом, бросать шпильку",
+      "exampleTr": "Toplantıda kimsenin adını vermeden hazırlıksız gelenlere hafifçe dokundurdu ve gündemi hızla değiştirdi.",
+      "exampleUz": "Yig‘ilishda hech kimning ismini tilga olmay, tayyorgarliksiz kelganlarga yengilgina qochirim qildi va mavzuni tezda o‘zgartirdi.",
+      "exampleRu": "Не называя никого по имени на собрании, он мягко уколол тех, кто пришёл неподготовленным, и быстро сменил тему.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_025",
+      "lemma": "çıtlatmak",
+      "pos": "fiil",
+      "uz": "sekin shama qilmoq, bilinar-bilinmas ishora bermoq",
+      "ru": "тонко намекнуть, обмолвиться",
+      "exampleTr": "Karar henüz resmileşmediği için yeni görev dağılımını meslektaşına yalnızca üstü kapalı birkaç sözle çıtlattı.",
+      "exampleUz": "Qaror hali rasmiylashmagani sababli yangi vazifalar taqsimotini hamkasbiga atigi bir-ikki yopiq so‘z bilan shama qilib o‘tdi.",
+      "exampleRu": "Поскольку решение ещё не было оформлено официально, он лишь вскользь намекнул коллеге о новом распределении обязанностей.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_026",
+      "lemma": "üstü kapalı",
+      "pos": "sıfat",
+      "uz": "pardalangan, yashirin, ochiq aytilmagan",
+      "ru": "завуалированный, скрытый, недосказанный",
+      "exampleTr": "Bakanlığın yayımladığı üstü kapalı açıklama, diplomatik çevrelerde beklenenden çok daha sert bir uyarı olarak yorumlandı.",
+      "exampleUz": "Vazirlik e’lon qilgan pardalangan bayonot diplomatik doiralarda kutilganidan ancha keskin ogohlantirish sifatida talqin qilindi.",
+      "exampleRu": "Завуалированное заявление министерства в дипломатических кругах истолковали как куда более жёсткое предупреждение, чем ожидалось.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_027",
+      "lemma": "imada bulunmak",
+      "pos": "ifade",
+      "uz": "ishora qilmoq, shama qilmoq (rasmiy-adabiy)",
+      "ru": "делать намёк, инсинуировать",
+      "exampleTr": "Tartışmada rakibinin tarafsızlığını zedeleyecek hiçbir kanıt sunmadan yalnızca şüphe uyandıracak imada bulunmakla yetindi.",
+      "exampleUz": "Bahsda raqibining xolisligiga putur yetkazuvchi biror dalil keltirmay, faqat shubha uyg‘otuvchi shama qilish bilan cheklandi.",
+      "exampleRu": "В споре он не привёл никаких доказательств предвзятости оппонента, ограничившись намёком, сеющим сомнения.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_028",
+      "lemma": "altını oymak",
+      "pos": "deyim",
+      "uz": "ostidan kavlamoq, zimdan putur yetkazmoq",
+      "ru": "подтачивать основу, подрывать исподтишка",
+      "exampleTr": "Sürekli kinayeli sorular yönelterek bir konuşmacının güvenilirliğinin altını oymak, yapıcı tartışma etiğiyle bağdaşmaz.",
+      "exampleUz": "Doimiy kinoyali savollar berib notiqning ishonchliligiga zimdan putur yetkazish konstruktiv munozara odobiga to‘g‘ri kelmaydi.",
+      "exampleRu": "Подрывать доверие к выступающему бесконечными язвительными вопросами несовместимо с этикой конструктивной дискуссии.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_029",
+      "lemma": "ince alay",
+      "pos": "tamlama",
+      "uz": "nozik istehzo, nafis kinoya",
+      "ru": "тонкая насмешка, изящная ирония",
+      "exampleTr": "Ahmet Hamdi Tanpınar'ın Saatleri Ayarlama Enstitüsü romanı, baştan sona ustaca örülmüş bir ince alay başyapıtıdır.",
+      "exampleUz": "Ahmad Hamdi Tanpinarning «Soatlarni sozlash instituti» romani boshdan-oyoq mohirona to‘qilgan nozik istehzo durdonasidir.",
+      "exampleRu": "Роман Ахмеда Хамди Танпынара «Институт регулирования часов» — шедевр искусно выстроенной тонкой иронии.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_030",
+      "lemma": "acı alay",
+      "pos": "tamlama",
+      "uz": "achchiq kinoya, zaharxanda istehzo",
+      "ru": "горькая ирония, едкая насмешка",
+      "exampleTr": "Karakterin kendi yenilgisini gülerek anlatmasındaki acı alay, okurda kahkahadan çok derin bir hüzün uyandırır.",
+      "exampleUz": "Qahramonning o‘z mag‘lubiyatini kulib so‘zlashidagi achchiq kinoya o‘quvchida kulgidan ko‘ra chuqur mahzunlik uyg‘otadi.",
+      "exampleRu": "Горькая ирония, с которой герой со смехом рассказывает о своём поражении, вызывает у читателя скорее глубокую печаль, чем смех.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_031",
+      "lemma": "kuru mizah",
+      "pos": "tamlama",
+      "uz": "jiddiy qiyofadagi quruq yumor (o‘zi kulmay kuldiruvchi hazil)",
+      "ru": "сухой юмор (с невозмутимым видом)",
+      "exampleTr": "Sunucu, yüzündeki ciddiyeti hiç bozmadan sergilediği kuru mizahla en gergin tartışmayı bile yumuşatmayı başardı.",
+      "exampleUz": "Boshlovchi yuzidagi jiddiylikni zarracha buzmay namoyish etgan quruq yumori bilan eng tarang bahsni ham yumshata oldi.",
+      "exampleRu": "Ведущий, не теряя ни капли серьёзности, сумел сухим юмором разрядить даже самую напряжённую дискуссию.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_032",
+      "lemma": "kara mizah",
+      "pos": "tamlama",
+      "uz": "qora yumor (fojiali yoki og‘ir mavzuni achchiq kulgi bilan yoritish)",
+      "ru": "чёрный юмор",
+      "exampleTr": "Aziz Nesin'in öykülerindeki kara mizah, toplumsal aksaklıkları gülümsetirken aynı anda sert bir özeleştiriye zorlar.",
+      "exampleUz": "Aziz Nesin hikoyalaridagi qora yumor ijtimoiy nuqsonlar ustidan jilmaytirish barobarida keskin o‘z-o‘zini tanqidga undaydi.",
+      "exampleRu": "Чёрный юмор в рассказах Азиза Несина, вызывая улыбку над общественными пороками, одновременно принуждает к жёсткой самокритике.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_033",
+      "lemma": "sarkazm",
+      "pos": "isim",
+      "uz": "sarkazm, keskin va achchiq piching",
+      "ru": "сарказм",
+      "exampleTr": "İnce ironi ile yaralayıcı sarkazm arasındaki çizgiyi korumak, hem sözlü tartışmada hem de eleştiri yazılarında büyük ustalık ister.",
+      "exampleUz": "Nozik kinoya bilan dilni og‘rituvchi sarkazm o‘rtasidagi chegarani saqlash ham og‘zaki bahsda, ham tanqidiy maqolalarda katta mahorat talab qiladi.",
+      "exampleRu": "Удерживать грань между тонкой иронией и ранящим сарказмом требует большого мастерства как в устном споре, так и в критических текстах.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_034",
+      "lemma": "parodi",
+      "pos": "isim",
+      "uz": "parodiya, biror uslubni kulgili tarzda taqlid qilib fosh etish",
+      "ru": "пародия",
+      "exampleTr": "Yazar, bürokratik rapor dilini abartılı biçimde taklit ederek modern kurumların katılaşmış yapısına zekice bir parodi yöneltir.",
+      "exampleUz": "Yozuvchi byurokratik hisobot tilini bo‘rttirib taqlid qilish orqali zamonaviy muassasalarning qotib qolgan tuzilmasiga oqilona parodiya yaratadi.",
+      "exampleRu": "Утрированно имитируя язык бюрократических отчётов, автор создаёт остроумную пародию на закостенелость современных институтов.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_035",
+      "lemma": "gülmece",
+      "pos": "isim",
+      "uz": "satira, hajviyot, yumoristik adabiyot",
+      "ru": "сатира, юмористика",
+      "exampleTr": "Nitelikli gülmece, yalnızca anlık kahkaha üretmekle yetinmez; toplumun yerleşik alışkanlıklarına keskin bir ayna tutar.",
+      "exampleUz": "Sifatli hajviyot faqat lahzalik kulgi uyg‘otish bilan cheklanmaydi; jamiyatning o‘rnashib qolgan odatlariga o‘tkir ko‘zgu tutadi.",
+      "exampleRu": "Настоящая сатира не ограничивается сиюминутным смехом; она держит острое зеркало перед устоявшимися привычками общества.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_036",
+      "lemma": "yergi",
+      "pos": "isim",
+      "uz": "hajviya, keskin tanqidiy qoralama",
+      "ru": "сатирическое обличение, инвектива",
+      "exampleTr": "Divan edebiyatındaki sert yergi geleneği, çağdaş deneme ve köşe yazılarında daha dolaylı bir eleştiri üslubuna evrilmiştir.",
+      "exampleUz": "Devon adabiyotidagi keskin hajviya an’anasi zamonaviy esse va publitsistik maqolalarda yanada bilvosita tanqidiy uslubga aylangan.",
+      "exampleRu": "Традиция резкого сатирического обличения в диванной литературе эволюционировала в современной эссеистике в более косвенный стиль критики.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_037",
+      "lemma": "yermek",
+      "pos": "fiil",
+      "uz": "hajv qilmoq, keskin qoralamoq, tanqid tig‘iga olmoq",
+      "ru": "бичевать, резко порицать, высмеивать",
+      "exampleTr": "Eleştirmen, eserin zayıf kurgusunu ölçüsüz biçimde yermek yerine somut metin örnekleriyle tutarlı bir değerlendirme sundu.",
+      "exampleUz": "Tanqidchi asarning zaif syujetini me’yorsiz qoralash o‘rniga matndan aniq misollar keltirib izchil baho berdi.",
+      "exampleRu": "Вместо того чтобы огульно порицать слабую композицию произведения, критик представил последовательный разбор с опорой на текст.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_038",
+      "lemma": "taş atmak",
+      "pos": "deyim",
+      "uz": "tosh otmoq (gap bilan tegishmoq, bilvosita qochirim qilmoq)",
+      "ru": "бросать камешек в чей-либо огород",
+      "exampleTr": "Panel boyunca rakibinin eski açıklamalarına durmaksızın taş atması, tartışmanın bilimsel odağını dağıttı.",
+      "exampleUz": "Panel davomida raqibining eski bayonotlariga tinmay qochirim toshlarini otishi munozaraning ilmiy yo‘nalishini buzib yubordi.",
+      "exampleRu": "Постоянные шпильки в адрес прежних заявлений оппонента на протяжении всей панели рассеяли научный фокус дискуссии.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_039",
+      "lemma": "laf çarpıtmak",
+      "pos": "deyim",
+      "uz": "gapni burib talqin qilmoq, so‘zni teskari ma’noga tortmoq",
+      "ru": "перевирать слова, передёргивать сказанное",
+      "exampleTr": "Sağlıklı bir münazarada karşı tarafın iddiasını çürütmek meşrudur; ancak laf çarpıtmak güven zeminini bütünüyle yok eder.",
+      "exampleUz": "Sog‘lom bahsda qarshi tomon da’vosini rad etish o‘rinlidir; biroq gapni burib talqin qilish ishonch zaminini butunlay yo‘q qiladi.",
+      "exampleRu": "В здоровых дебатах опровергать тезис оппонента правомерно; однако передёргивание слов полностью разрушает почву доверия.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_040",
+      "lemma": "sözün gelişi",
+      "pos": "ifade",
+      "uz": "gap kelganda, majoziy ma’noda aytganda, shunchaki misol tariqasida",
+      "ru": "к слову сказать, фигурально выражаясь",
+      "exampleTr": "Sözün gelişi söylediğim o benzetmeyi ciddiye alıp raporun resmî gerekçesine eklemeniz doğrusu beni hayli şaşırttı.",
+      "exampleUz": "Shunchaki gap kelganda aytgan o‘sha o‘xshatishimni jiddiy qabul qilib hisobotning rasmiy asosiga kiritganingiz rosti meni ancha hayratga soldi.",
+      "exampleRu": "То, что вы восприняли всерьёз сказанное мной к слову сравнение и включили его в официальное обоснование отчёта, признаться, весьма меня удивило.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_041",
+      "lemma": "lafın gelişi",
+      "pos": "ifade",
+      "uz": "gapning o‘rni kelib, shunchaki og‘izdan chiqib ketgan tarzda",
+      "ru": "к слову, просто так к речи пришлось",
+      "exampleTr": "Duyarlı konularda lafın gelişi sarf edilen bir söz bile yanlış bir sezdirime kapı aralayabilir.",
+      "exampleUz": "Nozik mavzularda shunchaki gap orasida aytib yuborilgan bir so‘z ham noto‘g‘ri gumon va ta’vilga eshik ochishi mumkin.",
+      "exampleRu": "В деликатных темах даже фраза, обронённая просто к слову, способна породить неверную импликатуру.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_042",
+      "lemma": "maksatlı",
+      "pos": "sıfat",
+      "uz": "g‘arazli, ataylab qilingan, tagida maqsad yotgan",
+      "ru": "преднамеренный, с задней мыслью, тенденциозный",
+      "exampleTr": "Haberi tam da seçim öncesinde bu başlıkla sunmaları, okuyucuların gözünde son derece maksatlı bir yönlendirme olarak değerlendirildi.",
+      "exampleUz": "Xabarni aynan saylov arafasida bunday sarlavha bilan berishlari o‘quvchilar nazarida nihoyatda g‘arazli yo‘naltirish deb baholandi.",
+      "exampleRu": "Подача новости под таким заголовком аккурат перед выборами была расценена читателями как сугубо тенденциозная манипуляция.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_043",
+      "lemma": "art niyet",
+      "pos": "tamlama",
+      "uz": "yashirin g‘araz, yomon niyat",
+      "ru": "задняя мысль, злой умысел",
+      "exampleTr": "Sorunun üslubu biraz sert görünse de konuşmacının yaklaşımında herhangi bir art niyet aramak haksızlık olur.",
+      "exampleUz": "Savolning uslubi biroz keskin ko‘rinsa-da, so‘zlovchining yondashuvidan biror yashirin g‘araz izlash adolatsizlik bo‘ladi.",
+      "exampleRu": "Хотя формулировка вопроса кажется резковатой, было бы несправедливо искать в подходе выступающего какой-либо злой умысел.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_044",
+      "lemma": "iki anlamlı",
+      "pos": "sıfat",
+      "uz": "ikki ma’noli, tagdor, turlicha talqin qilinadigan",
+      "ru": "двусмысленный, допускающий двойное прочтение",
+      "exampleTr": "Sözleşmedeki iki anlamlı madde, taraflar arasında hem hukuki hem de diplomatik düzeyde yeni bir uyuşmazlık başlattı.",
+      "exampleUz": "Shartnomadagi ikki ma’noli band tomonlar o‘rtasida ham huquqiy, ham diplomatik darajada yangi nizoni keltirib chiqardi.",
+      "exampleRu": "Двусмысленный пункт договора породил новый спор между сторонами как на юридическом, так и на дипломатическом уровне.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_045",
+      "lemma": "çift anlamlılık",
+      "pos": "isim",
+      "uz": "ikki ma’nolilik, tagdorlik (badiiy va pragmatik effekt)",
+      "ru": "двусмысленность, двойной смысл",
+      "exampleTr": "Usta bir hiciv yazarı, çift anlamlılık aracılığıyla hem sansürden sıyrılır hem de okurla gizli bir suç ortaklığı kurar.",
+      "exampleUz": "Mohir hajv yozuvchisi ikki ma’nolilik orqali ham senzuradan o‘tadi, ham o‘quvchi bilan pinhona hamfikrlik o‘rnatadi.",
+      "exampleRu": "Мастер сатиры с помощью двойного смысла одновременно обходит цензуру и вступает с читателем в тайное соучастие.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_046",
+      "lemma": "söz oyunu",
+      "pos": "tamlama",
+      "uz": "so‘z o‘yini, kalambur",
+      "ru": "игра слов, каламбур",
+      "exampleTr": "Çevirmenlerin en çok zorlandığı anlardan biri, hedef dilde aynı tınıyı ve mizahı koruyarak bir söz oyununu yeniden kurmaktır.",
+      "exampleUz": "Tarjimonlar eng ko‘p qiynaladigan holatlardan biri maqsad tilda o‘sha ohang va hazilni saqlagan holda so‘z o‘yinini qayta yaratishdir.",
+      "exampleRu": "Одна из самых сложных задач переводчика — воссоздать игру слов на языке перевода, сохранив то же звучание и юмор.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_047",
+      "lemma": "cinas",
+      "pos": "isim",
+      "uz": "tajnis (talaffuzi bir xil, ma’nosi har xil so‘zlar san’ati)",
+      "ru": "каламбур-омоним, парономазия (джинас)",
+      "exampleTr": "Klasik şiirde ve halk manilerinde cinas, aynı ses dizisinden iki ayrı anlam dünyası doğurarak dinleyiciyi şaşırtır.",
+      "exampleUz": "Klassik she’riyat va xalq qo‘shiqlarida tajnis bir xil tovushlar tizimidan ikki xil ma’no dunyosini yaratib tinglovchini hayratga soladi.",
+      "exampleRu": "В классической поэзии и народных четверостишиях джинас удивляет слушателя, рождая два разных смысловых мира из одного звукового ряда.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_048",
+      "lemma": "tevriye",
+      "pos": "isim",
+      "uz": "iyhom (ikki ma’noli so‘zning uzoqroq ma’nosini ko‘zda tutish san’ati)",
+      "ru": "намеренная двусмысленность, игра ближнего и дальнего значений (теврие)",
+      "exampleTr": "Baki'nin ünlü dizelerindeki tevriye sanatı, ilk bakışta gündelik görünen bir sözcüğe incelikli bir ikinci anlam kazandırır.",
+      "exampleUz": "Boqiyning mashhur baytlaridagi iyhom san’ati bir qarashda oddiy ko‘ringan so‘zga nafis ikkinchi ma’no baxsh etadi.",
+      "exampleRu": "Приём теврие в знаменитых строках Баки придаёт на первый взгляд обыденному слову утончённый второй смысл.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_049",
+      "lemma": "tariz",
+      "pos": "isim",
+      "uz": "ta’riz, keskin teskari kinoya (maqtov shaklida mazax qilish)",
+      "ru": "едкая ирония, антифразис (тариз)",
+      "exampleTr": "Her işe geç kalan birine «Ne kadar da dakiksiniz!» diye seslenmek, gündelik Türkçede tariz sanatının en yalın örneğidir.",
+      "exampleUz": "Har ishga kechikadigan odamga «naqadar tartiblisiz!» deb murojaat qilish kundalik turk tilida ta’riz san’atining eng sodda namunasidir.",
+      "exampleRu": "Обратиться к вечно опаздывающему человеку со словами «до чего же вы пунктуальны» — простейший пример антифразиса в живой турецкой речи.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_050",
+      "lemma": "istihzalı",
+      "pos": "sıfat",
+      "uz": "istehzoli, masxaraomuz kinoyali",
+      "ru": "насмешливый, глумливо-ироничный",
+      "exampleTr": "Eleştirmenin istihzalı bakışı, salonda sunulan iddialı projenin aslında pek de ikna edici bulunmadığını açıkça belli etti.",
+      "exampleUz": "Tanqidchining istehzoli nigohi zalda taqdim etilgan balandparvoz loyiha aslida unchalik ishonarli topilmaganini yaqqol ko‘rsatdi.",
+      "exampleRu": "Насмешливый взгляд критика ясно выдал, что громкий проект, представленный в зале, на деле показался малоубедительным.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_051",
+      "lemma": "müstehzi",
+      "pos": "sıfat",
+      "uz": "zaharxanda, masxaralab jilmayuvchi, istehzodor",
+      "ru": "сардонический, язвительно-насмешливый",
+      "exampleTr": "Roman kahramanı, çevresindeki yapmacık övgüleri dudaklarının ucunda beliren müstehzi bir tebessümle dinliyordu.",
+      "exampleUz": "Roman qahramoni atrofidagi soxta maqtovlarni labi chetida paydo bo‘lgan zaharxanda tabassum bilan tinglab turardi.",
+      "exampleRu": "Герой романа слушал фальшивые похвалы окружающих с сардонической усмешкой на краю губ.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_052",
+      "lemma": "burun kıvırmak",
+      "pos": "deyim",
+      "uz": "burun jiyirmoq, mensimay qaramoq",
+      "ru": "воротить нос, пренебрежительно фыркать",
+      "exampleTr": "Başlangıçta genç araştırmacının yöntemine burun kıvıran jüri üyeleri, verileri görünce yaklaşımlarını gözden geçirmek zorunda kaldı.",
+      "exampleUz": "Avvaliga yosh tadqiqotchining usuliga burun jiyirib qaragan hakamlar ma’lumotlarni ko‘rgach, qarashlarini qayta ko‘rib chiqishga majbur bo‘ldi.",
+      "exampleRu": "Члены жюри, поначалу воротившие нос от метода молодого исследователя, увидев данные, были вынуждены пересмотреть свою оценку.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_053",
+      "lemma": "bıyık altından gülmek",
+      "pos": "deyim",
+      "uz": "mo‘ylov ostidan kulmoq, ichidan miyig‘ida istehzo qilmoq",
+      "ru": "усмехаться в усы, посмеиваться втихомолку",
+      "exampleTr": "Rakibinin kendi kurduğu mantık tuzağına düştüğünü fark eden konuşmacı, belli etmemeye çalışarak bıyık altından güldü.",
+      "exampleUz": "Raqibi o‘zi qo‘ygan mantiqiy tuzoqqa tushib qolganini payqagan notiq sezdirmaslikka urinib miyig‘ida kulib qo‘ydi.",
+      "exampleRu": "Заметив, что оппонент угодил в собственную логическую ловушку, оратор постарался не подать виду и усмехнулся в усы.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_054",
+      "lemma": "ağzını aramak",
+      "pos": "deyim",
+      "uz": "og‘zini poylamoq, gap olishga urinmoq",
+      "ru": "выведывать, прощупывать собеседника",
+      "exampleTr": "Komisyonun kararını önceden öğrenmek isteyen gazeteci, dolaylı sorularla katılımcıların ağzını aradı.",
+      "exampleUz": "Komissiya qarorini oldindan bilmoqchi bo‘lgan jurnalist bilvosita savollar orqali ishtirokchilardan gap olishga urindi.",
+      "exampleRu": "Журналист, желавший заранее узнать решение комиссии, окольными вопросами прощупывал участников.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_055",
+      "lemma": "nabzına göre şerbet vermek",
+      "pos": "deyim",
+      "uz": "ko‘ngliga qarab gapirmoq, xushomad bilan yoqadigan so‘z aytmoq",
+      "ru": "подстраиваться под настроение, говорить то, что хотят услышать",
+      "exampleTr": "Gerçek bir danışman, yöneticinin nabzına göre şerbet vermek yerine hoşuna gitmese bile riskleri açıkça dile getirmelidir.",
+      "exampleUz": "Haqiqiy maslahatchi rahbarning ko‘ngliga qarab yoqimli gap aytish o‘rniga unga yoqmasa ham xavflarni ochiq bayon etishi lozim.",
+      "exampleRu": "Настоящий советник должен не подыгрывать руководителю, а прямо называть риски, даже если они неприятны.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_056",
+      "lemma": "saman altından su yürütmek",
+      "pos": "deyim",
+      "uz": "somon tagidan suv yuritmoq, pinhona fitna yoki hiyla uyushtirmoq",
+      "ru": "действовать исподтишка, вести двойную игру",
+      "exampleTr": "Toplantıda herkese destek verir gibi görünüp kulislerde saman altından su yürütmek kurum içi güveni sarsar.",
+      "exampleUz": "Yig‘ilishda hammani qo‘llab-quvvatlagandek ko‘rinib, parda ortida pinhona o‘yin qilish tashkilot ichidagi ishonchga putur yetkazadi.",
+      "exampleRu": "Делать вид, что поддерживаешь всех на собрании, а в кулуарах действовать исподтишка — значит подрывать доверие внутри организации.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_057",
+      "lemma": "kızım sana söylüyorum, gelinim sen anla",
+      "pos": "ifade",
+      "uz": "qizim senga aytaman, kelinim sen eshit (klassik bilvosita murojaat maqoli)",
+      "ru": "дочка, говорю тебе, а ты, невестка, смекай (пословица о косвенном намёке)",
+      "exampleTr": "Konuşmacı başka bir kurumu eleştirir gibi yaparken aslında «kızım sana söylüyorum, gelinim sen anla» mantığıyla masadaki ortaklarına mesaj verdi.",
+      "exampleUz": "Notiq boshqa bir tashkilotni tanqid qilayotgandek ko‘rinsa-da, aslida «qizim senga aytaman, kelinim sen eshit» qabilida stoldagi hamkorlariga ishora yo‘lladi.",
+      "exampleRu": "Выступающий, делая вид, что критикует другую организацию, на деле по принципу «кошку бьют, а невестке наветки дают» обратился к сидящим за столом партнёрам.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_058",
+      "lemma": "kibarca geçiştirmek",
+      "pos": "ifade",
+      "uz": "muloyimlik bilan chetlab o‘tmoq, silliqqina javobdan qochmoq",
+      "ru": "вежливо замять, деликатно уйти от ответа",
+      "exampleTr": "Büyükelçi, hassas sınır müzakerelerine ilişkin ısrarlı soruyu ustaca bir nezaketle kibarca geçiştirdi.",
+      "exampleUz": "Elchi nozik chegara muzokaralariga oid qat’iy savolni mohirona xushmuomalalik bilan silliqqina chetlab o‘tdi.",
+      "exampleRu": "Посол с искусной любезностью вежливо обошёл настойчивый вопрос о деликатных пограничных переговорах.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_059",
+      "lemma": "görmezden gelmek",
+      "pos": "deyim",
+      "uz": "ko‘rmaganlikka olmoq, ataylab e’tiborsiz qoldirmoq",
+      "ru": "игнорировать, намеренно не замечать",
+      "exampleTr": "Karşı tarafın ince dokundurmasını görmezden gelerek sakin bir ses tonuyla asıl gündeme dönmeyi tercih etti.",
+      "exampleUz": "Qarshi tomonning nozik qochirimini ko‘rmaganlikka olib, vazmin ohangda asosiy kun tartibiga qaytishni ma’qul ko‘rdi.",
+      "exampleRu": "Проигнорировав тонкую колкость собеседника, он предпочёл спокойным тоном вернуться к основной повестке.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_060",
+      "lemma": "sözde övgü",
+      "pos": "tamlama",
+      "uz": "soxta maqtov, ichida chaqish yashiringan maqtov",
+      "ru": "мнимая похвала, двусмысленный комплимент",
+      "exampleTr": "«Bu kadar kısa sürede bu denli cesur bir tahminde bulunabilmeniz büyük başarı» cümlesi, bağlam içinde açık bir sözde övgüdür.",
+      "exampleUz": "«Shuncha qisqa vaqt ichida bunday dadil taxmin qila olganingiz katta yutuq» gapi kontekstda ochiq-oydin kinoyali soxta maqtovdir.",
+      "exampleRu": "Фраза «удивительно, как быстро вы осмелились выдвинуть столь смелую догадку» в контексте представляет собой явную мнимую похвалу.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_061",
+      "lemma": "açık seçik",
+      "pos": "zarf",
+      "uz": "ochiq-oydin, hech qanday parda va shamasiz",
+      "ru": "ясно и недвусмысленно, начистоту",
+      "exampleTr": "Dolaylı uyarılar sonuç vermeyince kurul başkanı tüm çekincelerini hiçbir imaya başvurmadan açık seçik ortaya koydu.",
+      "exampleUz": "Bilvosita ogohlantirishlar natija bermagach, kengash raisi barcha e’tirozlarini hech qanday shamasiz ochiq-oydin bayon qildi.",
+      "exampleRu": "Когда косвенные предупреждения не подействовали, председатель совета ясно и без обиняков изложил все свои возражения.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_062",
+      "lemma": "dolaylı yoldan",
+      "pos": "zarf",
+      "uz": "bilvosita yo‘l bilan, aylanma tarzda",
+      "ru": "окольным путём, косвенно",
+      "exampleTr": "Kültürel kodların baskın olduğu ortamlarda eleştiri çoğu zaman doğrudan değil, dolaylı yoldan iletilir.",
+      "exampleUz": "Madaniy kodlar ustun bo‘lgan muhitlarda tanqid ko‘pincha to‘g‘ridan-to‘g‘ri emas, bilvosita yo‘l bilan yetkaziladi.",
+      "exampleRu": "В среде с сильными культурными кодами критика нередко передаётся не напрямую, а окольным путём.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_06_063",
+      "lemma": "sözün özü",
+      "pos": "ifade",
+      "uz": "gapning mag‘zi, xulosa qilib aytganda",
+      "ru": "суть сказанного, короче говоря",
+      "exampleTr": "Sözün özü, yüksek düzey bir Türkçe kullanıcısı yalnızca söylenenleri değil, söylenmeyenlerin ağırlığını da tartabilmelidir.",
+      "exampleUz": "Gapning mag‘zi shuki, yuqori darajadagi turk tili sohibi nafaqat aytilganlarni, balki aytilmay qolganlarning salmog‘ini ham chamalay olishi kerak.",
+      "exampleRu": "Суть сказанного в том, что владеющий турецким на высшем уровне должен уметь взвешивать не только произнесённое, но и вес недосказанного.",
+      "topic": "Pragmatika, bilvosita nutq aktlari, kinoya (ironi) va qochirim (ima)",
+      "cefrLevel": "C2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_c2_06_1",
+      "front": "Dolaylı söz edimi",
+      "ipa": "[do-lay-LI söz e-di-mi]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Bilvosita nutq akti (grammatik shakli bilan kommunikativ niyati farq qiluvchi gap, masalan savol shaklida iltimos)",
+      "backRu": "Косвенный речевой акт",
+      "example": "«Pencere biraz açık kalmış» cümlesi, doğrudan emir vermeden pencereyi kapattıran klasik bir dolaylı söz edimidir.",
+      "exampleUz": "«Deraza biroz ochiq qolibdi» gapi to‘g‘ridan-to‘g‘ri buyruq bermay derazani yoptiruvchi klassik bilvosita nutq aktidir.",
+      "exampleRu": "Фраза «Окно осталось приоткрытым» — классический косвенный речевой акт, побуждающий закрыть окно без прямого приказа."
+    },
+    {
+      "id": "fc_tr_c2_06_2",
+      "front": "Ön varsayım",
+      "ipa": "[ÖN var-sa-yım]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Presuppozitsiya (gap yoki savol ichida bahssiz haqiqat sifatida yashiringan oldingi faraz)",
+      "backRu": "Пресуппозиция",
+      "example": "«Bu yanlıştan ne zaman vazgeçeceksiniz?» sorusu, tartışmasız kabul ettirilmeye çalışılan güçlü bir ön varsayım barındırır.",
+      "exampleUz": "«Bu xatodan qachon voz kechasiz?» savoli bahssiz qabul qildirishga urinilgan kuchli presuppozitsiyani o‘z ichiga oladi.",
+      "exampleRu": "Вопрос «Когда вы откажетесь от этой ошибки?» содержит сильную пресуппозицию, навязываемую как бесспорный факт."
+    },
+    {
+      "id": "fc_tr_c2_06_3",
+      "front": "Konuşma sezdirimi",
+      "ipa": "[ko-nuş-MA sez-di-ri-mi]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Suhbat implikaturasi (ochiq aytilmay, kontekst va hamkorlik tamoyilidan chiqariladigan matn osti ma’no)",
+      "backRu": "Разговорная импликатура",
+      "example": "Jürinin yalnızca adayın güzel yazısını övmesi, içeriğin zayıf olduğuna dair güçlü bir konuşma sezdirimi yaratır.",
+      "exampleUz": "Hay’atning faqat nomzodning chiroyli husnixatini maqtashi mazmun zaif ekani haqida kuchli suhbat implikaturasini yaratadi.",
+      "exampleRu": "Похвала жюри лишь за красивый почерк кандидата порождает отчётливую разговорную импликатуру о слабости содержания."
+    },
+    {
+      "id": "fc_tr_c2_06_4",
+      "front": "Örtmece",
+      "ipa": "[ört-me-CE]",
+      "partOfSpeech": "isim",
+      "backUz": "Evfemizm (noxush, qo‘pol yoki og‘ir tushunchani yumshoq va pardalangan so‘z bilan ifodalash)",
+      "backRu": "Эвфемизм",
+      "example": "Ağır işten çıkarmaları «esnek küçülme» diye adlandırmak, kurumsal iletişimde sıkça tartışılan bir örtmece örneğidir.",
+      "exampleUz": "Og‘ir ishdan bo‘shatishlarni «egiluvchan qisqarish» deb atash korporativ kommunikatsiyada tez-tez bahsga sabab bo‘ladigan evfemizm namunasidir.",
+      "exampleRu": "Наименование массовых увольнений «гибкой оптимизацией» — часто критикуемый пример корпоративного эвфемизма."
+    },
+    {
+      "id": "fc_tr_c2_06_5",
+      "front": "İğneleme",
+      "ipa": "[i:-ne-le-ME]",
+      "partOfSpeech": "isim",
+      "backUz": "Chimchilash, chaqish (tashqaridan silliq ko‘rinsa-da, nozik va sanchuvchi zaharxanda qochirim)",
+      "backRu": "Колкость, язвительный укол",
+      "example": "Toplantıda kimsenin adını anmadan yaptığı zarif iğneleme, salondaki herkesin kimi kastettiğini anlamasına yetti.",
+      "exampleUz": "Yig‘ilishda hech kimning ismini aytmay qilgan nafis chimchilashi zaldagi hamma kim ko‘zda tutilganini tushunishiga yetdi.",
+      "exampleRu": "Её тонкая колкость на совещании, произнесённая без имён, позволила всем в зале сразу понять, о ком идёт речь."
+    },
+    {
+      "id": "fc_tr_c2_06_6",
+      "front": "Dokundurmak",
+      "ipa": "[do-kun-dur-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Qochirim qilmoq, pisanda qilmoq, bilvosita ta’na tashlamoq",
+      "backRu": "Поддевать намёком, бросать косвенный упрёк",
+      "example": "Eleştirmen, yeni filmi över gibi görünürken aslında yönetmenin eski hatalarına ustalıkla dokunduruyordu.",
+      "exampleUz": "Tanqidchi yangi filmni maqtayotgandek ko‘rinar ekan, aslida rejissyorning eski xatolariga mahorat bilan qochirim qilayotgan edi.",
+      "exampleRu": "Критик, делая вид, что хвалит новый фильм, искусно поддевал старые промахи режиссёра."
+    },
+    {
+      "id": "fc_tr_c2_06_7",
+      "front": "Müstehzi",
+      "ipa": "[müs-teh-Zİ:]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Istehzodor, zaharxanda, masxaralab jilmayuvchi (yuqori adabiy-publitsistik sifat)",
+      "backRu": "Насмешливый, язвительный, ироничный",
+      "example": "Konuşmacı, eleştirilere doğrudan yanıt vermek yerine dudaklarında müstehzi bir gülümsemeyle susmayı seçti.",
+      "exampleUz": "Notiq tanqidlarga to‘g‘ridan-to‘g‘ri javob berish o‘rniga lablarida istehzodor tabassum bilan sukut saqlashni tanladi.",
+      "exampleRu": "Вместо прямого ответа на критику оратор предпочёл промолчать с язвительной усмешкой на губах."
+    },
+    {
+      "id": "fc_tr_c2_06_8",
+      "front": "Tariz",
+      "ipa": "[ta:-RİZ]",
+      "partOfSpeech": "isim",
+      "backUz": "Ta’riz, keskin teskari kinoya (soxta maqtov shaklida aynan teskari mazax/tanqid bildirish san’ati)",
+      "backRu": "Антифразис, едкая ирония под видом похвалы",
+      "example": "Toplantıya bir saat geç gelen kişiye «Ne büyük bir dakiklik!» demek, Türkçede tariz sanatının en bilinen örneğidir.",
+      "exampleUz": "Majlisga bir soat kechikib kelgan kishiga «Qanday buyuk aniqlik!» deyish turk tilida ta’riz san’atining eng mashhur namunasidir.",
+      "exampleRu": "Сказать опоздавшему на час человеку «Какая удивительная пунктуальность!» — самый известный пример приёма `tariz`."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_c2_06_m1",
+      "skillDomain": "listening",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Yönetici: Geçen ayki rapordaki gecikmeyi bir kenara bırakalım ama bu kez verilerin zamanında gelmesi hepimiz için büyük bir sürpriz olurdu doğrusu!",
+        "Proje Koordinatörü (edimbilimsel tahlil yapan gözlemciye): ___"
+      ],
+      "difficulty": "hard",
+      "text": "Rahbarning ushbu gapidagi yashirin pragmatik mexanizmni eng aniq tahlil qilib beruvchi javobni tanlang:",
+      "textRu": "Выберите реплику, наиболее точно анализирующую скрытый прагматический механизм в высказывании руководителя:",
+      "options": [
+        "Yönetici burada hiçbir eleştiri yapmıyor; yalnızca gelecek teslimatın zamanında olacağına dair içten bir güven ve takdir bildiriyor.",
+        "Yönetici ilk bölümde «gecikmeyi bir kenara bırakalım» diyerek önceki başarısızlığı ön varsayım olarak masada tutuyor, ikinci bölümde ise «büyük bir sürpriz olurdu» ifadesiyle ekibin yine gecikeceğini ima eden ince bir iğneleme ve tariz kuruyor.",
+        "Yönetici açık seçik bir örtmece kullanarak projenin tamamen iptal edildiğini kibar reddetme yoluyla duyuruyor.",
+        "Yönetici burada sesteş kelimelerle bir cinas oyunu kurarak toplantının atmosferini kuru mizahla yumuşatmaya çalışıyor."
+      ],
+      "correctIndex": 1,
+      "explanation": "«Geçen ayki gecikmeyi bir kenara bırakalım» = kechikish bo‘lganini eslatuvchi `ön varsayım`; «zamanında gelmesi büyük bir sürpriz olurdu» = «baribir yana kechiktirasizlar» degan achchiq `iğneleme / tariz` dir.",
+      "explanationRu": "Первая часть удерживает пресуппозицию о прошлом опоздании, а вторая («было бы большим сюрпризом») создаёт едкую колкость (`iğneleme / tariz`), намекая на очередную задержку.",
+      "explanations": [
+        "«Büyük bir sürpriz olurdu» samimiy ishonch emas, aksincha ishonchsizlikni bildiruvchi kinoyadir.",
+        "To‘g‘ri! Ham `ön varsayım` («geçen ayki gecikme»), ham `iğneleme / tariz` («büyük bir sürpriz olurdu») 100% aniq ochilgan.",
+        "Gapda loyihani bekor qilish yoki `kibar reddetme` yo‘q.",
+        "Gapda shakldosh so‘zlar o‘yini (`cinas`) mavjud emas."
+      ]
+    },
+    {
+      "id": "q_tr_c2_06_m2",
+      "skillDomain": "listening",
+      "questionType": "word_match",
+      "difficulty": "hard",
+      "text": "Turk tilidagi to‘rtta pragmatik iborani ularning aniq kommunikativ vazifasi bilan juftlang:",
+      "textRu": "Сопоставьте четыре турецкие прагматические идиомы с их точным коммуникативным значением:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "ağzını aramak",
+          "right": "O‘z maqsadini bildirmasdan, ayyorona savollar bilan suhbatdoshning fikr va sirini bilib olishga urinish"
+        },
+        {
+          "id": "p2",
+          "left": "nabzına göre şerbet vermek",
+          "right": "Suhbatdoshning fe’li va kayfiyatiga moslashib, unga xush yoqadigan gaplarni tanlab aytish"
+        },
+        {
+          "id": "p3",
+          "left": "saman altından su yürütmek",
+          "right": "Tashqaridan begunoh va sokin ko‘rinib, pinhona hiyla yoki fitna uyushtirish"
+        },
+        {
+          "id": "p4",
+          "left": "bıyık altından gülmek",
+          "right": "Oshkora kulmasdan, ichidan miyig‘ida bilinar-bilinmas istehzo qilib kulish"
+        }
+      ],
+      "explanation": "Har to‘rtala turkcha pragmatik ibora o‘zining nozik kommunikativ ma’nosi bilan to‘g‘ri juftlandi.",
+      "explanationRu": "Все четыре прагматические идиомы точно соотнесены со своими значениями."
+    },
+    {
+      "id": "q_tr_c2_06_m3",
+      "skillDomain": "listening",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Quyidagi vaziyatlardan qaysi birida nutq aktining `düzsöz`, `edimsöz` va `etkisöz` qatlamlari hamda `dolaylı söz edimi` eng aniq va bexato ajratib ko‘rsatilgan?",
+      "textRu": "В каком варианте наиболее точно разграничены локутивный (`düzsöz`), иллокутивный (`edimsöz`) и перлокутивный (`etkisöz`) уровни косвенного речевого акта?",
+      "options": [
+        "«Bu odada nefes almak neredeyse imkânsız» — düzsöz: xona havosi haqida darak gap; edimsöz: derazani ochishga bilvosita iltimos/undov; etkisöz: tinglovchining o‘rnidan turib derazani ochishi",
+        "«Bu odada nefes almak neredeyse imkânsız» — düzsöz: derazaning ochilishi; edimsöz: so‘zlarning talaffuzi; etkisöz: gapning grammatik darak shakli",
+        "«Pencereyi hemen kapat!» — grammatik shakli bilan niyati bir-biriga zid bo‘lgan eng klassik `dolaylı söz edimi` va `kibar reddetme` namunasi",
+        "«Sunumunuz çok uzadı» — soxta maqtov orqali teskari ma’no beruvchi `tariz` va shakldosh so‘zlarga asoslangan `cinas` namunasidir"
+      ],
+      "correctIndex": 0,
+      "explanation": "`Düzsöz` = aytilgan darak gapning yuzaki ma’nosi; `edimsöz` = yashirin kommunikativ niyat (derazani ochish iltimosi); `etkisöz` = tinglovchining real harakati (derazani ochishi).",
+      "explanationRu": "`Düzsöz` — буквальное утверждение о воздухе; `edimsöz` — косвенная просьба открыть окно; `etkisöz` — реальное действие слушателя, открывающего окно.",
+      "explanations": [
+        "To‘g‘ri! Nutq aktining uchala qatlami ham, bilvositalik (`dolaylı söz edimi`) mexanizmi ham 100% ilmiy aniqlikda berilgan.",
+        "Uchala atamaning ta’rifi o‘zaro almashtirib yuborilgan.",
+        "«Pencereyi hemen kapat!» — bilvosita emas, to‘g‘ridan-to‘g‘ri (doğrudan) buyruq aktidir.",
+        "«Sunumunuz çok uzadı» da na soxta maqtov (`tariz`), na shakldosh o‘yin (`cinas`) bor; bu ochiq tanqid."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_c2_06_reinf",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Mustahkamlash: «Ochiq-oydin tanqid qilish o‘rniga mulozamat strategiyasini saqlab, aylanma bayon bilan yumshoqqina chetlab o‘tish va nozik qochirim orqali fikrni sezdirish» ma’nosini eng aniq C2 turkchasida ifodalovchi gapni tanlang:",
+    "textRu": "Закрепление: выберите турецкое предложение уровня C2, наиболее точно передающее смысл «Вместо открытой критики сохранить стратегию вежливости, мягко обойти острый угол окольной речью и дать понять свою мысль тонким намёком»:",
+    "options": [
+      "Açık seçik eleştirmek yerine nezaket stratejisini gözeterek dolambaçlı bir anlatımla kibarca geçiştirmek ve ince bir dokundurmayla asıl mesajı sezdirmek.",
+      "Bağlam dışı eleştirmek yerine acı alayı gözeterek kaba bir sarkazmla yüz koruma ilkesini yıkmak ve laf çarpıtarak tartışmayı kesmek.",
+      "Sözün gelişi övmek yerine açık seçik bir örtmeceyle her şeyi görmezden gelmek ve burun kıvırarak cinas yapmak.",
+      "Açık seçik eleştirmek yerine müstehzi bir yergiyle muhatabı azımsamak ve saman altından su yürüterek onay almak."
+    ],
+    "correctIndex": 0,
+    "explanation": "«Ochiq-oydin» = `açık seçik`, «mulozamat strategiyasi» = `nezaket stratejisi`, «aylanma bayon» = `dolambaçlı bir anlatım`, «yumshoqqina chetlab o‘tish» = `kibarca geçiştirmek`, «nozik qochirim» = `ince bir dokundurma`.",
+    "explanationRu": "Точные соответствия: `açık seçik`, `nezaket stratejisi`, `dolambaçlı bir anlatım`, `kibarca geçiştirmek`, `ince bir dokundurma`.",
+    "explanations": [
+      "To‘g‘ri! Barcha beshta pragmatik birlik mazmun va uslub jihatidan 100% aniq.",
+      "`acı alay`, `sarkazm`, `yüz koruma ilkesini yıkmak` va `laf çarpıtmak` asl ma’noga butunlay zid.",
+      "`burun kıvırarak cinas yapmak` mantiqan va leksik jihatdan nomuvofiq.",
+      "`müstehzi yergi`, `azımsamak`, `saman altından su yürütmek` yumshoq mulozamatga zid salbiy harakatlardir."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "kinaye",
+      "turkishMeaningUz": "mumtoz adabiyotda ham haqiqiy, ham ko‘chma ma’nosi to‘g‘ri bo‘lgan majoz (zamonaviy «kinoya / piching» uchun: ironi, ince alay, iğneleme, tariz)",
+      "turkishMeaningRu": "аллюзия/иносказание с двумя верными планами (для «иронии/колкости» используйте ironi, ince alay, iğneleme, tariz)",
+      "uzbekLookalike": "kinoya",
+      "uzbekMeaning": "istehzo, piching, kesatiq (TR: ironi / ince alay / tariz / iğneleme)",
+      "exampleTr": "Yazar bu makalede doğrudan eleştiri yerine ince alay ve keskin bir tariz tercih etmiş."
+    },
+    {
+      "turkish": "yermek",
+      "turkishMeaningUz": "keskin tanqid qilmoq, hajv qilmoq, qoralamoq",
+      "turkishMeaningRu": "бичевать, резко критиковать, высмеивать",
+      "uzbekLookalike": "yemoq",
+      "uzbekMeaning": "ovqatlanmoq, iste’mol qilmoq (TR: yemek)",
+      "exampleTr": "Usta gülmece yazarı, toplumsal ikiyüzlülüğü tek bir kırıcı söz kullanmadan incelikle yerdi."
+    },
+    {
+      "turkish": "azımsama",
+      "turkishMeaningUz": "miqdor yoki sonni kam deb baholash (qadr-qiymatni kamsitish/mensimaslik esa: küçümseme!)",
+      "turkishMeaningRu": "считать недостаточным по количеству (принижать ценность — küçümseme)",
+      "uzbekLookalike": "ozimsamoq / kamsitmoq",
+      "uzbekMeaning": "qadrini pastga urish (TR: küçümsemek)",
+      "exampleTr": "Ayrılan bütçeyi azımsamak başka, ekibin emeğini küçümsemek bambaşka bir tutumdur."
+    }
+  ],
+  "coversAuditGaps": [
+    "C2 Turkish pragmatics: speech act triad (düzsöz, edimsöz, etkisöz edimi), indirect speech acts (dolaylı söz edimi), presupposition (ön varsayım), and Gricean conversational implicature (konuşma sezdirimi, iş birliği ilkesi)",
+    "Politeness theory and face-saving strategies (yüz koruma, kibar reddetme, kibarca geçiştirmek, örtmece/güzel adlandırma) contrasted with manipulative euphemisms",
+    "Full Turkish irony & satire gradation (çıtlatmak, dokundurmak, iğneleme, ince alay, tariz, tevriye, cinas, acı alay, sarkazm, yergi, müstehzi) and Uzbek-Turkish pragmatic false friends (kinaye/tariz, yermek/yemek, azımsama/küçümseme)"
+  ],
+  "culturalNoteUz": "Turk muloqot madaniyatida «incitmeden söylemek» (ranjitmasdan aytish) tamoyili markaziy o‘rin tutadi: ayniqsa ustozlar, rasmiy rahbarlar va keksa avlod bilan suhbatda to‘g‘ridan-to‘g‘ri «Hayır» deyish o‘rniga `Bir değerlendirelim`, `Aklımızda olsun`, `Şu aşamada pek uygun görünmüyor` kabi `kibar reddetme` qoliplari qo‘llanadi. Shu bilan birga, turk publitsistikasi va satira an’anasida (Aziz Nesin, Haldun Taner, Refik Halit Karay) ochiq haqoratdan ko‘ra nafis `ince alay`, `tariz` va xalq iboralari (`kızım sana söylüyorum, gelinim sen anla`, `taş atmak`) orqali tanqid qilish eng yuksak aqliy mahorat belgisi sanaladi.",
+  "culturalNoteRu": "В турецкой речевой культуре принцип «сказать, не задев» (`incitmeden söylemek`) играет центральную роль: вместо прямого «Hayır» в официальной и уважительной среде часто используют мягкие формулы отказа (`Bir değerlendirelim`, `Şu aşamada pek uygun görünmüyor`). При этом в турецкой сатирической традиции (Азиз Несин, Халдун Танер) тонкая ирония (`ince alay`), `tariz` и народные идиомы ценятся значительно выше грубого сарказма.",
+  "reviewStatus": "published"
+}

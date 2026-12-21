@@ -1,0 +1,1461 @@
+{
+  "id": "lesson_tr_c2_08",
+  "skillId": "skill_tr_vocab",
+  "skillDomain": "vocab",
+  "cefrLevel": "C2",
+  "estimatedMinutes": 35,
+  "episodeTitle": "8-qism · Nozik sinonimik farqlar va konnotativ bo‘yoqdorlik",
+  "title": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+  "titleRu": "Тонкие синонимические различия (словарь нюансов) и коннотативная окраска",
+  "summary": "Turk tilida bir xil denotativ maydondagi so‘zlarning nozik hissiy-baholovchi qatlamlari (`duygu değeri`, `düz anlam`, `değer yüklü`, `yansız`, `küçümseyici`, `yüceltici`), tarixiy ma’no siljishlari (`anlam daralması/genişlemesi/iyileşmesi/kötüleşmesi`), fe’l-atvor va hissiyot shkalalari (`gıpta/haset/kıskançlık`, `tutumlu/cimri/hasis/eli sıkı`, `sebatkâr/inatçı/dik başlı`, `gözü pek/cüretkâr/pervasız`, `keder/elem/kasvet/yeis/ıstırap/sızı`, `ferasetli/basiretli/kurnaz/cingöz`, `yalın/yavan/ağdalı/süslü`, `içerlemek/gücenmek/darılmak/küsmek`, `mütevazı/kibirli/mağrur`) hamda öztürkçe va klassik arab-fors uslubiy juftliklari.",
+  "summaryRu": "Тонкие эмоционально-оценочные пласты близких по денотации слов в турецком языке (`duygu değeri`, `düz anlam`, `değer yüklü`, `yansız`, `küçümseyici`, `yüceltici`), исторические сдвиги значения (`anlam daralması/genişlemesi/iyileşmesi/kötüleşmesi`), шкалы характеров и чувств (`gıpta/haset`, `tutumlu/cimri/hasis`, `sebatkâr/inatçı`, `ferasetli/kurnaz`, `yalın/yavan/ağdalı`, `içerlemek/gücenmek/darılmak/küsmek`, `mütevazı/mağrur/kibirli`) и стилистические дублеты.",
+  "canDoUz": "Bir xil tayanch tushunchani ifodalovchi turkcha sinonimlarning konnotativ yuklamasini, uslubiy registrini va hissiy darajasini benuqson ajrata olaman; tahrir, tarjima va adabiy-ilmiy bahslarda neytral, ulug‘lovchi yoki kamsituvchi tus beruvchi so‘zni aniq tanlab qo‘llay olaman.",
+  "canDoRu": "Умею безошибочно различать коннотативную окраску, стилистический регистр и степень интенсивности турецких синонимов; способен точно подбирать нейтральную, возвышающую или пейоративную лексику в редактуре, переводе и академической полемике.",
+  "sceneVisualId": "scene_library_research",
+  "sceneVisualAltUz": "Tarixiy tadqiqot kutubxonasining nodir lug‘atlar zalida leksikograflar va adabiyotshunos muharrirlar turkcha sinonimlarning konnotativ shkalalarini qiyoslamoqda.",
+  "sceneVisualAltRu": "В зале редких словарей исследовательской библиотеки лексикографы и литературные редакторы сопоставляют коннотативные шкалы турецких синонимов.",
+  "hookUz": "Tasavvur qiling: bir muharrir haqida «juda tejamkor» (`tutumlu`) demoqchisiz, ammo bexosdan `hasis` yoki `eli sıkı` deb yuborsangiz, maqtov bir lahzada keskin kamsitishga aylanadi! Yoki bir yozuvchining nafis soddaligini `yalın` deyish o‘rniga `yavan` desangiz, uning uslubini «tuzsiz va qashshoq» deb haqoratlagan bo‘lasiz. Bugun Istanbuldagi nodir lug‘atlar kutubxonasida Prof. Dr. Nesrin, bosh muharrir Tarık, yosh leksikograf Selin va tarjimon Kerem bilan turk tilining eng nozik «nüans sözlüğü» qatlamlariga sho‘ng‘iymiz!",
+  "hookRu": "Представьте: вы хотите похвалить редактора за бережливость (`tutumlu`), но случайно говорите `hasis` или `eli sıkı` — и комплимент мгновенно превращается в резкое осуждение! А назвав изящную простоту писателя `yavan` вместо `yalın`, вы обвините его в безвкусице и сухости. В зале редких словарей вместе с проф. Несрин, главредом Тарыком, лексикографом Селин и переводчиком Керемом погрузимся в тончайший мир турецкого словаря нюансов!",
+  "dialogueAudioId": "audio_tr_c2_08",
+  "dialogueLines": [
+    {
+      "speaker": "Prof. Dr. Nesrin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Dostlar, yeni nüans sözlüğü fasikülümüzün son taslağına hoş geldiniz. Bugün pek çok sözlüğün hâlâ «eş anlamlı» diye aynı sepete attığı kelimelerin gerçek duygu değerini ayıklayacağız. Tarık Bey, geçen hafta yayımlanan biyografi çevirisinde sizi çileden çıkaran o ünlü satırı hatırlatır mısınız?",
+      "uz": "Do‘stlar, yangi nuanslar lug‘ati jildimizning yakuniy qoralamasiga xush kelibsiz. Bugun ko‘pgina lug‘atlar hanuzgacha «sinonim» deya bitta savatga tashlaydigan so‘zlarning asl hissiy-konnotativ qiymatini saralab chiqamiz. Tarık bey, o‘tgan hafta nashr etilgan biografiya tarjimasida sizni tutaqitib yuborgan o‘sha mashhur satrni eslatib o‘tasizmi?",
+      "ru": "Друзья, добро пожаловать на обсуждение финальной вёрстки нашего нового выпуска словаря нюансов. Сегодня мы разведём истинную коннотативную окраску слов, которые многие словари до сих пор сваливают в одну корзину как «синонимы». Тарык-бей, напомните ту знаменитую строчку из прошлонедельного перевода биографии, которая вывела вас из себя?"
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Nasıl unutayım, Nesrin Hocam! Özgün metinde devlet adamının hem tutumlu hem de sebatkâr bir mizaca sahip olduğu, üstelik rakiplerinin bile ona gıpta ettiği yazılıydı. Gelgelelim genç çevirmenimiz nasıl bir sözlük kullandıysa adamı «eli sıkı, inatçı ve herkesin haset ettiği biri» diye çevirmiş! Düz anlamları yakın görünse de ortaya bütünüyle küçümseyici bir portre çıkmış.",
+      "uz": "Qanday unutay, Nesrin ustoz! Asl matnda davlat arbobining ham tejamkor, ham sabotli tabiatga ega ekani, boz ustiga raqiblari ham unga havas qilgani yozilgandi. Biroq yosh tarjimonimiz qanday lug‘at ishlatgan bo‘lsa, u kishini «qo‘li qattiq, qaysar va hamma hasad qiladigan odam» deb tarjima qilibdi! Denotativ ma’nolari yaqin ko‘rinsa-da, natijada butkul kamsituvchi portret chiqib qolgan.",
+      "ru": "Разве забудешь, Несрин-ходжа! В оригинале говорилось, что государственный деятель отличался бережливым (`tutumlu`) и стойким (`sebatkâr`) нравом и вызывал белую зависть (`gıpta`) даже у соперников. Однако молодой переводчик непонятно по какому словарю превратил его в «прижимистого (`eli sıkı`), упрямого (`inatçı`) человека, которому все злобно завидовали (`haset`)»! Прямые значения кажутся близкими, но вышел сплошь уничижительный портрет."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Doğrusu, çevirmenimiz biraz daha gayret etse «tutumlu» yerine «hasis» yazıp rahmetliyi iyice gömecekmiş! Şaka bir yana, bu örnek Türkçedeki değer yüklü ve yansız katmanların ne denli hassas olduğunu gösteriyor. «Tutumlu» açıkça yüceltici bir çağrışım taşırken «eli sıkı» gündelik dilde hafifçe alaylı, «cimri» doğrudan olumsuz, «hasis» ise neredeyse ahlaki bir yargı barındıran edebî bir itham.",
+      "uz": "To‘g‘risi, tarjimonimiz yana biroz g‘ayrat qilganida `tutumlu` o‘rniga `hasis` deb yozib, marhumni butunlay ko‘mib tashlarkan! Hazil bir chetda tursin, bu misol turk tilidagi baho yuklangan va neytral qatlamlar qanchalik nozik ekanini ko‘rsatadi. `Tutumlu` ochiq-oydin ulug‘lovchi ma’no tashisa, `eli sıkı` jonli so‘zlashuvda yengil kinoyali, `cimri` bevosita salbiy, `hasis` esa deyarli axloqiy hukm saqlovchi adabiy ayblovdir.",
+      "ru": "Право, постарайся переводчик ещё чуть-чуть, он бы вместо `tutumlu` написал `hasis` и окончательно похоронил покойного! Шутки шутками, но этот пример показывает тонкость оценочных и нейтральных пластов турецкого. `Tutumlu` несёт явно возвышающую окраску, `eli sıkı` звучит слегка иронично в разговорной речи, `cimri` прямо отрицательно, а `hasis` — это почти моральный приговор высокого стиля."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Üstelik aynı ölçek savurganlık ekseninde de işliyor. «Cömert» sözcüğünü övgüyle kullanıyoruz ama çizgi azıcık aşıldı mı «savurgan», hele kamusal bir metinde ahlaki kınama eklenince «müsrif» devreye giriyor. Bir de cesaret ailesine bakalım: «Gözü pek» dediğimizde mertçe bir yiğitlikten söz ederiz, «cüretkâr» sınırda dolaşan keskin bir atılganlıktır; oysa «pervasız» ve «gözü kara» artık ölçüsüz, sonucu tartmayan bir tehlikeyi imler.",
+      "uz": "Boz ustiga, xuddi shu shkala isrofgarchilik o‘qida ham ishlaydi. `Cömert` so‘zini maqtov bilan qo‘llaymiz; ammo chegara salgina oshilsa `savurgan`, ayniqsa ijtimoiy matnda axloqiy qoralash qo‘shilganda `müsrif` ishga tushadi. Yana jasorat oilasiga qaraylik: `gözü pek` deganimizda mardona botirlik haqida so‘zlaymiz, `cüretkâr` me’yor chegarasida yuruvchi dadil jur’atdir; vaholanki `pervasız` va `gözü kara` endi o‘lchovsiz, oqibatini chamalamaydigan xavfli qaltislikka ishora qiladi.",
+      "ru": "Причём та же шкала работает и по оси расточительности. `Cömert` — это похвала; стоит чуть переступить черту — появляется `savurgan`, а при моральном осуждении в публицистике — книжное `müsrif`. Посмотрим и на ряд смелости: `gözü pek` означает благородную отвагу, `cüretkâr` — дерзость на грани риска, тогда как `pervasız` и `gözü kara` указывают на безрассудство, не считающееся с последствиями."
+    },
+    {
+      "speaker": "Prof. Dr. Nesrin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Kerem çok hayati bir noktaya bastı: Bir sözcüğün bugünkü duygu değerini kavramak için tarihsel serüvenine de kulak kabartmak gerekir. Söz gelimi «yavuz» eski Türkçede «kötü, sert» iken zamanla anlam iyileşmesine uğrayıp «cesur, seçkin» anlamını kazanmıştır. Buna karşılık «canavar» Farsçada yansızca «canlı varlık» demekken Türkçede anlam kötüleşmesine uğramış, «oğlan» ve «erik» ise belirgin bir anlam daralması yaşamıştır.",
+      "uz": "Kerem juda muhim nuqtaga tegdi: bir so‘zning bugungi hissiy-konnotativ qiymatini anglash uchun uning tarixiy kechmishiga ham quloq tutish kerak. Masalan, `yavuz` qadimgi turkiy tilda «yomon, qattiqqo‘l» bo‘lgani holda vaqt o‘tib ma’no yuksalishiga uchrab «jasur, sara» ma’nosini olgan. Bunga qarshi o‘laroq `canavar` fors tilida betaraf «jonli mavjudot» degani holda turkchada ma’no pasayishiga uchragan, `oğlan` va `erik` esa yaqqol ma’no torayishini boshdan kechirgan.",
+      "ru": "Керем затронул важнейший момент: чтобы понять нынешнюю окраску слова, нужно видеть его исторический путь. Например, `yavuz` в древнетюркском означало «дурной, суровый», но пережило мелиорацию (`anlam iyileşmesi`) и стало означать «отважный, отменный». Напротив, `canavar` в персидском нейтрально значило «живое существо», а в турецком подверглось пейорации (`anlam kötüleşmesi`), тогда как `oğlan` и `erik` пережили сужение значения (`anlam daralması`)."
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Anlam genişlemesinin de harika örnekleri var; mesela denizcilikten çıkıp gündelik konuşmada her türlü hedefe erişmeye yayılan «yanaşmak» ya da gök biliminden sanat ve spor dünyasına yayılan «yıldız» sözcüğü gibi. Ama beni edebiyat eleştirisinde en çok büyüleyen küme, acı ve üzüntü kelimeleri. Okurlar «keder», «elem», «kasvet», «yeis», «ıstırap» ve «sızı» arasındaki farkı çoğu kez tek bir «üzüntü» kelimesine indirgeyiveriyor.",
+      "uz": "Ma’no kengayishining ham ajoyib misollari bor; masalan, dengizchilikdan chiqib jonli nutqda har qanday maqsadga yaqinlashishga yoyilgan `yanaşmak` yoki astronomiyadan san’at va sport olamiga yoyilgan `yıldız` so‘zi kabi. Biroq meni adabiy tanqidda eng ko‘p maftun etadigan guruh — og‘riq va g‘am so‘zlari. O‘quvchilar `keder`, `elem`, `kasvet`, `yeis`, `ıstırap` va `sızı` o‘rtasidagi farqni ko‘pincha bittagina `üzüntü` so‘ziga qisqartirib qo‘yishadi.",
+      "ru": "Есть прекрасные примеры и расширения значения (`anlam genişlemesi`), например `yanaşmak`, вышедшее из морской лексики в общую речь, или `yıldız`, перешедшее из астрономии в мир искусства и спорта. Но в литературной критике меня больше всего завораживает ряд слов скорби. Читатели нередко сводят `keder`, `elem`, `kasvet`, `yeis`, `ıstırap` и `sızı` к одному-единственному `üzüntü`."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Oysa her biri bambaşka bir ruhsal iklim çizer, Tarık Bey! «Sızı» ince, dinmeyen bir hatıra ağrısıdır; «keder» daha ağır ve köklü bir tasadır. «Kasvet» üzerinize çöken boğucu bir gri gökyüzü gibidir; «elem» ile «ıstırap» keskin bir ruhsal yıkımı adlandırır; «yeis» ise artık umut kapısının kapandığı o karanlık çukurdur. Yahya Kemal'in dizelerindeki hüzünlü «sızı»yı «yeis» ile değiştirseniz şiirin bütün manevi dengesi dağılır.",
+      "uz": "Vaholanki ularning har biri butunlay boshqa ruhiy iqlim chizadi, Tarık bey! `Sızı` — nozik, tinmaydigan xotira og‘rig‘i; `keder` — yanada og‘ir va ildiz otgan qayg‘u. `Kasvet` — ustingizga cho‘kadigan bo‘g‘iq kulrang osmonga o‘xshaydi; `elem` bilan `ıstırap` o‘tkir ruhiy azobni ataydi; `yeis` esa endi umid eshigi yopilgan o‘sha zimiston chohdir. Yahyo Kamol misralaridagi hazin `sızı` ni `yeis` bilan almashtirsangiz, she’rning butun ma’naviy muvozanati sochilib ketadi.",
+      "ru": "А ведь каждое из них рисует совершенно иной душевный климат, Тарык-бей! `Sızı` — тонкая, ноющая боль воспоминания; `keder` — более тяжёлая и глубокая скорбь. `Kasvet` похожа на давящее серое небо; `elem` и `ıstırap` называют острую душевную муку; а `yeis` — это уже бездна, где закрыта дверь надежды. Замени в стихах Яхьи Кемаля `sızı` на `yeis` — и весь строй стихотворения рухнет."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Kırgınlık ve öfke fiillerinde de aynı incelik var. Dün yayınevindeki toplantıda editörümüz yüksek sesle hiddetlenmedi ama bütçenin kesildiğini duyunca belli etmeden epey içerledi. Masanın öbür ucundaki eski dostu ise davete çağrılmadığı için ona gücenmiş, hatta neredeyse çocukça küsmüştü. Bakın, «içerlemek», «gücenmek», «darılmak» ve «küsmek» arasındaki basamaklar toplumsal ilişkilerin haritası gibi!",
+      "uz": "Ranjish va g‘azab fe’llarida ham xuddi shu noziklik bor. Kecha nashriyotdagi majlisda muharririmiz baland ovozda darg‘azab bo‘lmadi, lekin byudjet qisqarganini eshitgach sezdirmay ich-ichidan ancha ranjidi (`içerledi`). Stolning narigi uchidagi eski do‘sti esa taklif qilinmagani uchun undan ko‘ngli qolgan (`gücenmiş`), hatto deyarli bolalarcha arazlab gaplashmay qo‘ygandi (`küsmüştü`). Qarang, `içerlemek`, `gücenmek`, `darılmak` va `küsmek` o‘rtasidagi pog‘onalar ijtimoiy munosabatlar xaritasiga o‘xshaydi!",
+      "ru": "Та же тонкость и в глаголах обиды и гнева. Вчера на совещании в издательстве наш редактор не вспылил (`hiddetlenmedi`), но, услышав о сокращении бюджета, молча затаил глубокую обиду (`içerledi`). А его давний приятель на другом конце стола обиделся за отсутствие приглашения (`gücenmiş`) и чуть ли не по-детски перестал разговаривать (`küsmüştü`). Ступени `içerlemek` — `gücenmek` — `darılmak` — `küsmek` — настоящая карта человеческих отношений!"
+    },
+    {
+      "speaker": "Prof. Dr. Nesrin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Bir de zekâ ve üslup sıfatlarını unutmayalım. Zira konuşmacının bakış açısını en hızlı ele verenler onlardır. Bir yöneticiye «ferasetli» ve «basiretli» dediğinizde sezgisel kavrayışını ve öngörüsünü yüceltirsiniz ama «kurnaz» derseniz çıkarcı bir hesapçılık iması doğar, «cingöz» ise hafif alaycı bir sokak uyanıklığına kayar. Üslupta da «yalın» yüksek bir estetik övgüyken «yavan» tatsızlık, «ağdalı» ise yapay ve boğucu süslülük eleştirisidir.",
+      "uz": "Yana aql-zakovat va uslub sifatlarini ham unutmaylik, zero so‘zlovchining nuqtayi nazarini eng tez fosh qiluvchilar aynan shulardir. Bir rahbarga `ferasetli` va `basiretli` deganingizda uning ziyrak fahmi va uzoqqo‘rarligini ulug‘laysiz; ammo `kurnaz` desangiz manfaatparast hisob-kitob ishorasi tug‘iladi, `cingöz` esa yengil kinoyali ko‘cha chaqqonligiga og‘ib ketadi. Uslubda ham `yalın` yuksak estetik maqtov bo‘lgani holda, `yavan` — ta’msizlik, `ağdalı` esa sun’iy va bo‘g‘iq jimjimadorlik tanqididir.",
+      "ru": "Не забудем и прилагательные ума и стиля — они быстрее всего выдают позицию говорящего. Назвав руководителя `ferasetli` и `basiretli`, вы возвышаете его проницательность и дальновидность; но `kurnaz` намекает на корыстную хитрость, а `cingöz` сдвигается к ироничной житейской пронырливости. В стиле `yalın` — высшая эстетическая похвала, тогда как `yavan` — пресная скука, а `ağdalı` — упрёк в искусственной тяжеловесной вычурности."
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Öyle ki geçen gün genç bir romancı kitabına «yalın bir dil» diye övgü beklerken eleştirmenin «yavan ve kaba saba» ifadesini görünce donup kalmış, sonra da röportajda «ağdalı cümlelerle ukala görünmekten iyidir» diye çıkışmış! Eleştirmen de onu «kibirli» bulmuş; hâlbuki arkadaşları romancının aslında son derece alçak gönüllü ve mütevazı biri olduğunu söylüyor.",
+      "uz": "Shunchalikki, o‘tgan kuni yosh romannavis kitobi haqida `yalın bir dil` (nafis sodda til) degan maqtov kutib turganida tanqidchining `yavan ve kaba saba` (tuzsiz va dag‘al) iborasini ko‘rib qotib qolibdi, so‘ngra intervyuda «jimjimador jumlalar bilan bilag‘on (`ukala`) ko‘rinishdan yaxshiroqdir» deb chiqish qilibdi! Tanqidchi esa uni `kibirli` deb topibdi; vaholanki do‘stlari romannavisning aslida nihoyatda kamtarin va `mütevazı` inson ekanini aytishyapti.",
+      "ru": "Вот именно! На днях молодой романист ждал похвалы за «ясный слог» (`yalın bir dil`), а увидев у критика «пресный и грубоватый» (`yavan ve kaba saba`), буквально остолбенел (`donup kalmış`), а потом в интервью огрызнулся, что это лучше, чем казаться всезнайкой (`ukala`) с вычурными (`ağdalı`) фразами! Критик счёл его надменным (`kibirli`), хотя друзья уверяют, что он на редкость скромный (`alçak gönüllü ve mütevazı`) человек."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Bu arada «mütevazı» kelimesinin sonundaki ı harfini özellikle kırmızıyla işaretleyelim! Medyada bile o kadar sık «mütevazi» diye yazılıyor ki insanlar «paralel» anlamındaki sözcükle «alçak gönüllü» anlamındaki «mütevazı»yı birbirine karıştırıp dili bayağılaştırıyor. Bir de «mağrur» var: Bağlama göre onurlu bir vakarı da, kırıcı bir kibri de anlatabilen iki ağızlı bir bıçak gibi.",
+      "uz": "Darvoqe, `mütevazı` so‘zining oxiridagi `ı` harfini alohida qizil bilan belgilab qo‘yaylik! OAVda ham shu qadar ko‘p `mütevazi` deb yozilyaptiki, odamlar «parallel» ma’nosidagi so‘z bilan «kamtar» ma’nosidagi `mütevazı` ni chalkashtirib tilni siyqalashtirib yuborishyapti. Yana `mağrur` bor: kontekstga qarab viqorli g‘ururni ham, ko‘ngil og‘rituvchi kibrni ham ifodalay oladigan ikki damli tig‘ga o‘xshaydi.",
+      "ru": "Кстати, букву `ı` на конце `mütevazı` давайте выделим красным! Даже в СМИ так часто пишут `mütevazi`, путая «параллельный» со «скромным» (`mütevazı`), что это опошляет язык (`bayağılaştırıyor`). А ещё есть `mağrur` — словно обоюдоострый клинок: в зависимости от контекста передаёт либо благородное достоинство, либо оскорбительную гордыню."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Bakma fiilleri bile aynı incelikle ayrılıyor: Metne yalnızca «göz gezdirmek» ile satır satır incelemek, ya da birini baştan aşağı eleştirel biçimde «süzmek» ile ona tehditkâr biçimde «dik dik bakmak» arasında uçurum var. Aynı şekilde «afallamak», «hayrete düşmek» ve «donup kalmak» da şaşkınlığın şiddet ve biçem basamaklarını kusursuzca gösterir.",
+      "uz": "Qarash fe’llari ham xuddi shunday noziklik bilan ajraladi: matnga shunchaki `göz gezdirmek` (ko‘z yugurtirmoq) bilan satrma-satr o‘rganish, yoki bir kishini boshdan-oyoq baholovchan tarzda `süzmek` bilan unga tahdidona `dik dik bakmak` o‘rtasida jarlik bor. Xuddi shuningdek `afallamak`, `hayrete düşmek` va `donup kalmak` ham hayratning shiddat hamda uslub pog‘onalarini benuqson ko‘rsatadi.",
+      "ru": "Даже глаголы взгляда делятся с той же точностью: между беглым просмотром (`göz gezdirmek`) и тщательным анализом, между оценивающим взглядом с ног до головы (`süzmek`) и вызывающим пристальным взором (`dik dik bakmak`) — целая пропасть. Так же и `afallamak`, `hayrete düşmek` и `donup kalmak` выстраивают ступени интенсивности и регистра удивления."
+    },
+    {
+      "speaker": "Prof. Dr. Nesrin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Şahane bir özet oldu! Unutmayalım: Sözcüklerin zarif ve incelikli sınırlarını kaybetmek, yalnızca dilin yozlaşması değil, düşüncenin de yavanlaşması demektir. Şimdi fasiküldeki her maddeyi düz anlam, duygu değeri, biçem düzeyi ve karşıt nüanslarıyla tek tek onaylayalım.",
+      "uz": "Ajoyib xulosa bo‘ldi! Unutmaylik: so‘zlarning nafis (`zarif`) va nozik (`incelikli`) chegaralarini yo‘qotish nafaqat tilning aynishi (`yozlaşması`), balki tafakkurning ham sayozlashib ta’msizlanishi (`yavanlaşması`) demakdir. Endi jilddagi har bir maqolani denotativ ma’no, konnotativ qiymat, uslub darajasi va zid nuanslari bilan birma-bir tasdiqlaylik.",
+      "ru": "Великолепный итог! Будем помнить: утрата изящных (`zarif`) и тонких (`incelikli`) границ между словами означает не только деградацию языка (`yozlaşma`), но и оскудение мысли (`yavanlaşma`). Теперь утвердим каждую словарную статью с прямым значением, коннотацией, регистром и противопоставленными нюансами."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_c2_08_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Kutubxonadagi leksikograflar majlisida Tarık bey tilga olgan biografiya tarjimasidagi xato nimadan iborat edi va Selin bu holatni qanday tahlil qildi?",
+    "textRu": "В чём заключалась ошибка в переводе биографии, упомянутом Тарык-беем на встрече лексикографов, и как её проанализировала Селин?",
+    "options": [
+      "Tarjimon ijobiy bo‘yoqli `tutumlu`, `sebatkâr` va `gıpta` so‘zlarini salbiy-kamsituvchi `eli sıkı`, `inatçı` va `haset` ga aylantirib yuborgan; Selin esa bir ma’no o‘qida `tutumlu` (ulug‘lovchi) → `eli sıkı` (kinoyali) → `cimri` (salbiy) → `hasis` (keskin adabiy ayblov) shkalasi ishlashini ko‘rsatdi",
+      "Tarjimon barcha öztürkçe so‘zlarni klassik forscha so‘zlarga almashtirib matnni tushunarsiz qilgan; Selin esa `tutumlu` va `hasis` so‘zlari zamonaviy turkchada mutlaqo bir xil neytral ma’noda qo‘llanishini aytdi",
+      "Tarjimon davlat arbobining nutqidagi tarixiy sanalarni adashtirgan; Selin esa `yavuz` va `canavar` so‘zlari hech qachon tarixiy ma’no o‘zgarishiga uchramaganini ta’kidladi",
+      "Tarjimon asardagi `sızı` so‘zini `keder` deb o‘girgani uchun nashriyot kitobni musodara qilgan; Selin esa `mütevazi` va `mütevazı` shakllari bir-birining o‘rnini bosa olishini himoya qildi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tarık 2-replikada `tutumlu / sebatkâr / gıpta` o‘rniga `eli sıkı / inatçı / haset` qo‘llanib kamsituvchi (`küçümseyici`) portret chiqqanini aytadi; Selin 3-replikada `tutumlu` → `eli sıkı` → `cimri` → `hasis` konnotativ shkalasini izohlaydi.",
+    "explanationRu": "Во 2-й реплике Тарык рассказывает о подмене возвышающих `tutumlu / sebatkâr / gıpta` на уничижительные `eli sıkı / inatçı / haset`, а в 3-й Селин выстраивает оценочную шкалу `tutumlu` → `eli sıkı` → `cimri` → `hasis`.",
+    "explanations": [
+      "To‘g‘ri! Ham tarjimadagi konnotativ burilish, ham Selin keltirgan to‘rt pog‘onali baho shkalasi dialogga 100% mos.",
+      "Selin aksincha `tutumlu` va `hasis` ning konnotativ jihatdan tubdan farq qilishini ta’kidladi.",
+      "Tarixiy ma’no siljishini (`yavuz`, `canavar`) Prof. Dr. Nesrin tilga oldi va ular aynan melioratsiya hamda peyoratsiyaga uchraganini aytdi.",
+      "Selin 11-replikada `mütevazi` (parallel) va `mütevazı` (kamtar) ni adashtirish tilni sayozlashtirishini keskin tanqid qildi."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Nüans Sözlüğü · 4 O‘lchov",
+      "badgeRu": "Словарь нюансов · 4 измерения",
+      "title": "Mutlaq sinonim deyarli yo‘q: har so‘zda `duygu değeri` va registr bor",
+      "titleRu": "Абсолютных синонимов почти нет: у каждого слова есть `duygu değeri` и регистр",
+      "turkishText": "düz anlam (denotasyon) ≠ duygu değeri (konotasyon)  |  yüceltici ↔ yansız ↔ küçümseyici",
+      "pronunciation": "So‘z tanlash = fakt aytish + yashirin hukm chiqarish (`değer yüklü` tanlov)!",
+      "uzExplanation": "C2 darajasida lug‘at boyligi ko‘p so‘z bilish emas, bir xil tayanch ma’nodagi (`düz anlam`) so‘zlar orasidan aynan kerakli **emotsional yuklama** (`duygu değeri`), **shiddat** va **uslubiy registr**ni tanlay olishdir. Masalan: `tutumlu` (ulug‘lovchi) ↔ `eli sıkı` (yengil kinoyali so‘zlashuv) ↔ `cimri` (salbiy) ↔ `hasis` (keskin adabiy qoralash). Xuddi shu qonun `sebatkâr / azimli ↔ inatçı / dik başlı` hamda `gözü pek ↔ cüretkâr ↔ pervasız / gözü kara` uchliklarida ham ishlaydi.",
+      "ruExplanation": "На уровне C2 богатство словаря определяется умением выбрать среди близких по денотации (`düz anlam`) слов точную **эмоциональную окраску** (`duygu değeri`), интенсивность и регистр: `tutumlu` (одобрительно) ↔ `eli sıkı` (разговорно-иронично) ↔ `cimri` (негативно) ↔ `hasis` (книжно-осуждающе)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Tarixiy Semantika · 4 Siljish",
+      "badgeRu": "Историческая семантика · 4 сдвига",
+      "title": "Anlam daralması · genişlemesi · iyileşmesi · kötüleşmesi",
+      "titleRu": "Сужение, расширение, мелиорация и пейорация значения",
+      "turkishText": "anlam iyileşmesi (yavuz, emek) · anlam kötüleşmesi (canavar, ukala) · anlam daralması (oğlan, erik) · anlam genişlemesi (yanaşmak, yıldız)",
+      "pronunciation": "Konnotatsiya statik emas — tarix va madaniyat ichida evolyutsiya qiladi!",
+      "uzExplanation": "Turk tilidagi ko‘plab nozik konnotatsiyalar tarixiy ma’no siljishlari natijasidir: 1) **`Anlam iyileşmesi`** (melioratsiya): qadimgi turkiyda «yomon, qattiq» bo‘lgan `yavuz` «jasur, sara»ga, «mashaqqat/azob» bo‘lgan `emek` esa «qadrli mehnat»ga yuksalgan. 2) **`Anlam kötüleşmesi`** (peyoratsiya): «jonli mavjudot» (`canavar`) yirtqich mahluqqa, «oqillar» ko‘pligi (`ukala`) esa «bilag‘onlik qilib g‘ashga teguvchi»ga tushgan. 3) **`Anlam daralması`**: barcha mevalar (`erik`) olxo‘riga, barcha farzand (`oğlan`) o‘g‘il bolaga toraygan. 4) **`Anlam genişlemesi`**: dengizchilik atamasi (`yanaşmak`) barcha yaqinlashishga yoyilgan.",
+      "ruExplanation": "Многие турецкие коннотации объясняются историческими сдвигами: 1) **`Anlam iyileşmesi`** (мелиорация): `yavuz` («злой» → «доблестный»), `emek` («мука» → «ценный труд»); 2) **`Anlam kötüleşmesi`** (пейорация): `canavar` («живое существо» → «чудовище»), `ukala` («мудрецы» → «всезнайка-зануда»); 3) **`Anlam daralması`** (`erik`, `oğlan`); 4) **`Anlam genişlemesi`** (`yanaşmak`, `yıldız`)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Hissiyot va Xulq Shkalalari",
+      "badgeRu": "Шкалы чувств и характера",
+      "title": "G‘am, ranjish, havas va zakovatning mikro-pog‘onalari",
+      "titleRu": "Микроступени скорби, обиды, зависти и ума",
+      "turkishText": "sızı → hüzün → keder → kasvet → elem / ıstırap → yeis  |  içerlemek → gücenmek → darılmak → küsmek  |  gıpta ↔ kıskançlık ↔ haset",
+      "pronunciation": "[sı-ZI · ke-DER · kas-VET · e-LEM · ıs-tı-RAP · ye-İS · gıp-TA · ha-SET]",
+      "uzExplanation": "• **G‘am shkalasi**: `sızı` (simillagan xotira og‘rig‘i) → `keder` (og‘ir qayg‘u) → `kasvet` (yurakni siquvchi xira ruhiy zulmat) → `elem / ıstırap` (o‘tkir iztirob) → `yeis` (mutlaq umidsizlik). • **Ranjish shkalasi**: `içerlemek` (ichida sezdirmay og‘rinish) → `gücenmek` (e’tibor/hurmat yetishmay nozik ko‘ngli qolish) → `darılmak` (yaqinlar aro xafa bo‘lish) → `küsmek` (arazlab gaplashmay qo‘yish) vs `hiddetlenmek` (portlovchi g‘azab). • **Havas vs Hasad**: `gıpta` (yomon niyatsiz havas) ↔ `kıskançlık` (rashk/qizg‘anish) ↔ `haset` (ichiqoralik, birovning yutug‘ini ko‘rolmaslik).",
+      "ruExplanation": "• **Шкала скорби**: `sızı` (ноющая память) → `keder` (тяжёлая печаль) → `kasvet` (угнетающий мрак) → `elem / ıstırap` (острая мука) → `yeis` (безысходное отчаяние). • **Шкала обиды**: `içerlemek` (молчаливая обида) → `gücenmek` (деликатная обида) → `darılmak` (обидеться) → `küsmek` (перестать общаться). • **Зависть**: `gıpta` (белая) ↔ `kıskançlık` (ревность/зависть) ↔ `haset` (чёрная)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Uslub, Nigoh va Zakovat Nuanslari",
+      "badgeRu": "Нюансы стиля, взгляда и ума",
+      "title": "`yalın` vs `yavan` vs `ağdalı` · `ferasetli` vs `kurnaz` · `süzmek` vs `göz gezdirmek`",
+      "titleRu": "`yalın` vs `yavan` vs `ağdalı` · `ferasetli` vs `kurnaz` · `süzmek` vs `göz gezdirmek`",
+      "turkishText": "yalın ↔ yavan ↔ süslü ↔ ağdalı  |  ferasetli · basiretli ↔ kurnaz · cingöz  |  göz gezdirmek ↔ süzmek ↔ dik dik bakmak  |  afallamak ↔ hayrete düşmek ↔ donup kalmak",
+      "pronunciation": "[ya-LIN (nafis sodda) · ya-VAN (ta’msiz) · a:-da-LI (jimjimador) · fe-ra:-set-Lİ · ba-si:-ret-Lİ]",
+      "uzExplanation": "• **Uslub**: `yalın` (ortiqcha bezaksiz nafis tiniqlik — maqtov!) vs `yavan` (zerikarli, ruhsiz, tuzsiz — tanqid!) vs `süslü` (bezakdor) vs `ağdalı` (haddan tashqari og‘ir va sun’iy jimjimador — keskin tanqid). • **Aql-zakovat**: `ferasetli` (ziyrak, mohiyatni tez ilg‘ovchi) va `basiretli` (oqibatni uzoqdan ko‘ruvchi) ijobiy; `kurnaz` (manfaatparast ayyor) salbiy; `cingöz` (chaqqon-pishiq) jonli so‘zlashuvda yarim hazil. • **Nigoh va hayrat**: `göz gezdirmek` (yuzaki ko‘z yugurtirish), `süzmek` (boshdan-oyoq sinchiklab baholash), `dik dik bakmak` (keskin-tahdidona tikilish); `afallamak` (jonli dovdirash) < `hayrete düşmek` (salmoqli hayrat) < `donup kalmak` (karaxt shok).",
+      "ruExplanation": "• **Стиль**: `yalın` (благородная ясность) vs `yavan` (пресность) vs `süslü` (украшенный) vs `ağdalı` (тяжеловесная вычурность). • **Ум**: `ferasetli` (проницательный) и `basiretli` (дальновидный) — одобрительно; `kurnaz` (хитрый) — негативно; `cingöz` — разговорно-иронично. • **Взгляд и удивление**: `göz gezdirmek` → `süzmek` → `dik dik bakmak`; `afallamak` → `hayrete düşmek` → `donup kalmak`."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Imlo va Nuans Tuzog‘i",
+      "badgeRu": "Узбекский ↔ Турецкий · Ловушка орфографии и нюансов",
+      "title": "`mütevazı` (kamtar) ≠ `mütevazi` (parallel) · `gıpta etmek` (-e) · `içerlemek` (-e)",
+      "titleRu": "`mütevazı` (скромный) ≠ `mütevazi` (параллельный) · управление `gıpta etmek` и `içerlemek`",
+      "turkishText": "Son derece mütevazı bir bilgin  |  Başarısına gıpta ettik (haset etmedik)  |  Bu söze fena hâlde içerledi",
+      "pronunciation": "«Kamtar» = `mütevazı` (qalin `ı`!) · «Parallel» = `mütevazi` (ingichka `i`!)",
+      "uzExplanation": "O‘zbek talabalar va hatto ko‘p turk mualliflari yo‘l qo‘yadigan 3 ta nozik C2 tuzog‘i: 1) **`mütevazı` vs `mütevazi`**: arabcha *tavâzu* dan kelgan «kamtar» so‘zi qalin **`ı`** bilan (`mütevazı`), *müvâzî* dan kelgan «parallel» so‘zi esa ingichka **`i`** bilan (`mütevazi`) yoziladi! 2) **Kelishik boshqaruvi**: `gıpta etmek`, `içerlemek`, `gücenmek`, `darılmak`, `küsmek` — barchasi jo‘nalish kelishigini (`-e/-a`) talab qiladi (`Bu söze içerledi`, `Dostuna darıldı`, o‘zbekcha «do‘stidan arazladi» dan kelib `*dostundan darıldı` demang!). 3) **`mağrur`** o‘zbekcha «mag‘rur» kabi doim ijobiy emas; turkchada ko‘pincha `kibirli` ga yaqin salbiy tus ham oladi.",
+      "ruExplanation": "Три тонкие ловушки C2: 1) **`mütevazı`** (скромный, от *tevazu*, с твёрдой `ı`) vs **`mütevazi`** (параллельный, с мягкой `i`); 2) глаголы `gıpta etmek`, `içerlemek`, `gücenmek`, `darılmak`, `küsmek` управляют дательным падежом (`-e/-a`: `Dostuna gücenmiş`, а не `*dostundan`); 3) `mağrur` в турецком двусмысленно и нередко сближается с `kibirli`.",
+      "wrongUzbekTransfer": "Çok mütevazi bir yazar olduğu için eleştirmenin yavan sözünden darıldı ama başarısından haset etmedi. (❌)",
+      "naturalTurkish": "Son derece mütevazı bir yazar olmasına karşın eleştirmenin küçümseyici sözüne içerledi; yine de meslektaşlarının başarısına haset etmedi, yalnızca gıpta etti."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Nuans Tuzoqlari!",
+      "badgeRu": "Ложные друзья · Тонкие сдвиги!",
+      "title": "`süzmek` ≠ suvda suzmoq · `darılmak` ≠ toraymoq · `ukala` ≠ oqillar!",
+      "titleRu": "`süzmek` ≠ плавать · `darılmak` ≠ сужаться · `ukala` ≠ мудрецы!",
+      "turkishText": "Onu tepeden tırnağa süzdü  |  Kırıcı sözüne darıldı  |  Ukala tavırlarıyla herkesi bezdirdi",
+      "pronunciation": "[süz-MEK = boshdan-oyoq sinchiklab qaramoq · da-rıl-MAK = xafa bo‘lmoq · u-ka-LA = bilag‘onlik qiluvchi]",
+      "uzExplanation": "1) **`süzmek`**: o‘zbekcha «suzmoq» (suyuqlikni suzgichdan o‘tkazish ma’nosiga mos kelsa-da, suvda suzish = `yüzmek`) turk adabiy va jonli nutqida eng ko‘p **birovni boshdan-oyoq sinchiklab, baholovchan nigoh bilan ko‘zdan kechirmoq** ma’nosida keladi (`Misafiri tepeden tırnağa süzdü`). 2) **`darılmak`**: «toraymoq» (`daralmak`!) bilan adashtirmang — `darılmak` yaqin kishidan **ko‘ngli og‘rib xafa bo‘lmoq**dir. 3) **`ukala`**: arabcha *âkil* («oqil») ning ko‘pligi bo‘lsa-da, turkchada kuchli `anlam kötüleşmesi` ga uchrab **«o‘zini bilag‘on qilib ko‘rsatib g‘ashga teguvchi»** salbiy sifatga aylangan!",
+      "ruExplanation": "1) **`süzmek`** в речи чаще всего означает «оценивающе оглядеть с ног до головы» (а плавать — `yüzmek`); 2) **`darılmak`** — «обидеться на близкого», не путать с `daralmak` («сужаться»); 3) **`ukala`** этимологически значит «мудрецы», но в турецком пережило пейорацию и стало резким упрёком «всезнайка, умник».",
+      "wrongUzbekTransfer": "Sözcük zamanla darıldı; zaten ukala insanlar her konuyu denizde süzerek incelemelidir. (❌)",
+      "naturalTurkish": "Sözcüğün kapsamı zamanla daraldı; ferasetli araştırmacılar ise ukala bir edaya kapılmadan metni dikkatle süzmelidir."
+    }
+  ],
+  "grammarLab": {
+    "title": "Konnotativ So‘z Yasalishi va Kuchsizlantirish Zanjiri: yoz → yozlaş → yozlaştır → yozlaştırılması",
+    "titleRu": "Словообразовательная цепочка семантической деградации: yoz → yozlaş → yozlaştır → yozlaştırılması",
+    "root": "yoz",
+    "rootMeaningUz": "yovvoyi, aynigan, asl sifatini yo‘qotgan",
+    "rootMeaningRu": "дикий, выродившийся, утративший подлинность",
+    "harmonyType": "2-way + ünsüz benzeşmesi (ş+t) + edilgen + isim-fiil + iyelik",
+    "chain": [
+      {
+        "suffix": "-laş",
+        "surfaceForm": "yozlaş",
+        "triggerVowel": "o (kalın) → -laş (isimden dönüşlü/oluş fiili)",
+        "ruleNoteUz": "`yoz` qalin «o» unlisiga ega bo‘lgani uchun `-laş` qo‘shiladi: «asl mohiyatini yo‘qotib aynimoq, tanazzulga yuz tutmoq».",
+        "ruleNoteRu": "К основе `yoz` с твёрдой «o» добавляется `-laş`: «вырождаться, деградировать».",
+        "meaningUz": "aynimoq, tanazzulga yuz tutmoq",
+        "meaningRu": "вырождаться, деградировать"
+      },
+      {
+        "suffix": "-tır",
+        "surfaceForm": "yozlaştır",
+        "triggerVowel": "a (kalın, düz) + ş (sert ünsüz → d→t)",
+        "ruleNoteUz": "`yozlaş-` jarangsiz `ş` bilan tugagani uchun orttirma `-dır` jarangsizlashib **`-tır`** bo‘ladi (`*yozlaşdır` xato!).",
+        "ruleNoteRu": "После глухого `ş` понудительный аффикс `-dır` оглушается до **`-tır`** (`*yozlaşdır` — ошибка!).",
+        "meaningUz": "aynitmoq, buzib sayozlashtirmoq",
+        "meaningRu": "выхолащивать, подвергать деградации"
+      },
+      {
+        "suffix": "-ıl",
+        "surfaceForm": "yozlaştırıl",
+        "triggerVowel": "ı (kalın, düz) → -ıl (edilgen çatı)",
+        "ruleNoteUz": "Qalin lablanmagan `ı` unlisidan keyin majhul nisbat `-ıl` qo‘shiladi: «aynitilmoq».",
+        "ruleNoteRu": "После твёрдой негубной `ı` присоединяется пассивный суффикс `-ıl`: «подвергаться вырождению».",
+        "meaningUz": "aynitilmoq, qadri tushirilmoq",
+        "meaningRu": "подвергаться деградации / опошлению"
+      },
+      {
+        "suffix": "-ması",
+        "surfaceForm": "yozlaştırılması",
+        "triggerVowel": "ı (kalın) → -ma (isim-fiil) + s + ı (iyelik)",
+        "ruleNoteUz": "`-ma` harakat nomi va `s` bog‘lovchi undoshli 3-shaxs egalik `-sı` ulanib, C2 tanqidiy nominalizatsiyasini hosil qiladi: «dilin duygu değerinin yozlaştırılması».",
+        "ruleNoteRu": "Отглагольное имя `-ma` и аффикс принадлежности `-sı` образуют книжную номинализацию C2: «выхолащивание коннотативной окраски языка».",
+        "meaningUz": "(tilning) aynitilishi, buzib sayozlashtirilishi",
+        "meaningRu": "выхолащивание / деградация (языка)"
+      }
+    ],
+    "challengePromptUz": "«Nozik so‘z chegaralarining e’tiborsiz tarjimalar tufayli aynitilishi adabiy didni qashshoqlashtiradi» gapida morfologik jihatdan yagona to‘g‘ri shaklni tanlang:",
+    "challengePromptRu": "Выберите единственно верную морфологическую форму в предложении «Выхолащивание тонких словесных границ небрежными переводами обедняет литературный вкус»:",
+    "challengeStem": "İncelikli sözcük sınırlarının özensiz çevirilerle ___ edebî zevki yavanlaştırır.",
+    "challengeOptions": [
+      "yozlaşdırılması",
+      "yozlaştırılması",
+      "yozlaştırilmesi",
+      "yozlaşılması"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "`ş` dan keyin jarangsizlashish (`-tır-`), qalin unli uyg‘unligi (`-ıl-ma-sı`) va orttirma+majhul zanjiri faqat `yozlaştırılması` shaklida to‘g‘ri bajarilgan.",
+    "explanationRu": "Оглушение `d→t` после `ş`, твёрдая гармония гласных (`-ıl-ma-sı`) и цепочка «понудительный + пассив» верны только в `yozlaştırılması`."
+  },
+  "speaking": {
+    "scenario": "Nashriyot tahririyat kengashida muhim biografiya yoki esse tarjimasidagi konnotativ og‘ishlarni asoslab muhokama qilish",
+    "scenarioRu": "Аргументированный разбор коннотативных смещений в переводе биографии или эссе на редакционном совете издательства",
+    "targetPhrase": "İki sözcük düz anlam bakımından aynı kavrama işaret etse de biri yüceltici bir zarafet taşırken diğeri küçümseyici bir yargı fısıldar; bu duygu değerini gözden kaçırmak metnin tüm ruhsal dengesini zedeler.",
+    "pronunciationGuide": "[i-Kİ söz-cük DÜZ an-lam ba-kı-mın-dan AY-nı kav-ra-ma i-şa:-RET et-se de · bi-Rİ yü-cel-ti-Cİ bir za-ra:-FET ta-ŞIR-ken di-e-Rİ kü-çüm-se-yi-Cİ bir yar-GI fı-sıl-DAR · bu duy-GU de-e-ri-ni göz-DEN ka-çır-mak met-NİN tüm ruh-SAL den-ge-si-ni ze-de-LER]",
+    "meaningUz": "Ikki so‘z denotativ ma’no jihatidan bitta tushunchaga ishora qilsa-da, biri ulug‘lovchi nafosat tashigani holda ikkinchisi kamsituvchi hukmni shivirlaydi; bu emotsional-konnotativ qiymatni nazardan qochirish matnning butun ruhiy muvozanatini shikastlaydi.",
+    "meaningRu": "Хотя два слова денотативно указывают на одно понятие, одно несёт возвышающее изящество, а другое нашёптывает уничижительный приговор; упустить эту коннотацию — значит нарушить всё душевное равновесие текста.",
+    "roleplayPromptTr": "Baş editör olarak soruyorum: Çevirmen, metindeki «sebatkâr, tutumlu ve yalın üsluplu» bir düşünürü «inatçı, eli sıkı ve yavan dilli» diye aktarmış ve itirazımıza «sözlükte bunlar eş anlamlı geçiyor» diye karşılık veriyor. Yayın kurulunda bu savunmayı nüans sözlüğü mantığıyla nasıl çürütürsünüz?",
+    "roleplayPromptUz": "Bosh muharrir sifatida so‘rayman: tarjimon matndagi `sebatkâr, tutumlu ve yalın üsluplu` bir mutafakkirni `inatçı, eli sıkı ve yavan dilli` deya o‘giribdi va e’tirozimizga «lug‘atda bular sinonim sifatida berilgan» deb javob qaytaryapti. Tahrir hay’atida bu dalilni nuanslar lug‘ati mantig‘i bilan qanday rad etasiz?",
+    "roleplayPromptRu": "Как главный редактор спрашиваю вас: переводчик передал мыслителя с характеристиками `sebatkâr, tutumlu ve yalın üsluplu` как `inatçı, eli sıkı ve yavan dilli` и на возражение отвечает, что в словаре они указаны как синонимы. Как вы опровергнете этот довод на редсовете с опорой на теорию нюансов?",
+    "modelReplies": [
+      "Sözlüklerdeki eş anlamlılık yalnızca düz anlam çakışmasını gösterir; oysa edebî ve biyografik metinlerde asıl yönü belirleyen unsur sözcüğün duygu değeridir. «Sebatkâr» ilkesel bir direnci yüceltirken «inatçı» akıl dışı bir diretmeyi ima eder; «tutumlu» ölçülü bir basireti överken «eli sıkı» hafif alaylı bir cimrilik çağrıştırır; «yalın» ise estetik arınmışlık iken «yavan» düpedüz tatsızlık eleştirisidir. Bu üç tercihi birlikte değiştirmek, yazarın saygılı portresini haber vermeden küçümseyici bir karikatüre çevirmek anlamına gelir.",
+      "Çevirmenin savunması yansız sözlük tanımıyla değer yüklü bağlamı birbirine karıştırıyor. Okur «yalın» yerine «yavan» gördüğünde artık düşünürün biçemine gıpta etmez, tam tersine metni bayağılaşmış bulur. Yayınevimizin dil hassasiyeti gereği bu üç sıfatı özgün metnin yüceltici tonuna sadık kalarak düzeltmemiz, ayrıca gelecek çeviriler için bir nüans kılavuzu oluşturmamız gerekir."
+    ],
+    "tipsUz": [
+      "Tahririy bahsda `düz anlam` (lug‘aviy asos) bilan `duygu değeri` (konnotativ yuklama) ni qarama-qarshi qo‘yib, har bir juftlikni juft-juft (`... yüceltirken ... ima eder`) tahlil qiling.",
+      "Keskin haqoratga o‘tmasdan vazmin, ammo qat’iy akademik registr saqlang (`savunma ... karıştırıyor`, `metnin ruhsal dengesini zedeler`)."
+    ],
+    "tipsRu": [
+      "В редакторской дискуссии чётко разведите `düz anlam` и `duygu değeri`, разбирая каждую пару контрастно (`... yüceltirken ... ima eder`).",
+      "Сохраняйте сдержанный, но твёрдый профессиональный тон без перехода на личности (`savunma ... karıştırıyor`, `metnin ruhsal dengesini zedeler`)."
+    ]
+  },
+  "reading": {
+    "title": "Sözcüğün Görünmeyen Terazisi: Türkçede Nüans, Duygu Değeri ve Anlamın Tarihsel Göçü",
+    "titleRu": "Невидимые весы слова: нюанс, коннотация и историческая миграция значения в турецком языке",
+    "passageTr": "Bir dilde tam anlamıyla örtüşen iki sözcük aramak, aynı yaprağın ikizini bulmaya benzer: Uzaktan bakıldığında aynı daldan kopmuş gibi dururlar, ancak yakından incelendiğinde damarlarının kıvrımı, ışığı kırışı ve dokunduğu yerde bıraktığı serinlik birbirinden ayrılır. Türkçenin yüzyıllar boyunca Anadolu ağızlarından klasik divan geleneğine, modern bilim dilinden gündelik sokak konuşmasına uzanan katmanlı hafızası, söz varlığında olağanüstü zengin bir nüans ekosistemi yaratmıştır. İlk bakışta aynı kavrama işaret eden kelimeler düz anlam düzeyinde komşu olsalar da duygu değeri, toplumsal çağrışım, biçem düzeyi ve şiddet derecesi bakımından bambaşka iklimlere açılırlar. Bu görünmeyen teraziye kulak vermeyen bir yazar yahut çevirmen, yalnızca estetik inceliği kaybetmekle kalmaz; farkında olmadan metnin ahlaki ve düşünsel eksenini de ters yüz edebilir.\n\nSözcüklerin bu gizli ağırlığı en çarpıcı biçimde insan karakterini ve toplumsal tutumları betimleyen sıfat kümelerinde açığa çıkar. Söz gelimi harcama disiplini ekseninde «tutumlu» yansızın da ötesinde yüceltici bir değer taşır; ölçülü, öngörülü ve basiretli bir tutumu över. Ne var ki aynı davranışa bakan göz eleştirelleştiğinde dil hemen başka kapıları aralar: Günlük konuşmanın hafif alaylı tonunda kişi «eli sıkı» olur, daha açık bir kınamada «cimri» sıfatını alır, edebî ve ahlaki yargının en sert basamağında ise «hasis» damgasını yer. Öteki uçta da benzer bir merdiven yükselir; «cömert» sözcüğünün sıcak ve saygın parıltısı, sınır aşıldığında «savurgan» nitelemesiyle gölgelenir, kamusal bir israfı ya da sorumsuzluğu kınarken «müsrif» kelimesinin ağır yüküne dönüşür. İrade ve cesaret alanında da durum farksızdır: İlkelerine bağlı bir direnci «sebatkâr» ve «azimli» sıfatlarıyla alkışlayan dil, aynı kararlılığı meşru bulmadığında «inatçı» ya da «dik başlı» diye yaftalar; meşru ve soğukkanlı yiğitliği «gözü pek» diye yüceltirken sınırları zorlayan çıkışı «cüretkâr», ölçüyü ve sorumluluğu büsbütün yitiren atılganlığı ise «pervasız» ve «gözü kara» sözcükleriyle işaretler. Böylece tek bir sıfat seçimi bile konuşmacının değer yüklü konumunu okura sessizce fısıldar.\n\nDuygu dünyasının ve üslup eleştirisinin mikro haritasında bu ayrım daha da incelir. Başkasının başarısına karşı duyulan hayranlık yürekte iyi niyet barındırıyorsa «gıpta» adını alır; oysa hasımca bir kıskanmaya ve eksiltme arzusuna dönüştüğünde «haset» olur; «kıskançlık» ise sevgi bağından rekabete uzanan daha geniş, bağlama göre renk değiştiren bir alanı kaplar. Üzüntü sözcüklerinde de aynı mimari görülür: «Sızı» geçmişten bugüne uzanan ince bir hatıra ağrısıdır; «keder» göğse oturan ağır bir tasadır; «kasvet» mekânı ve zihni saran boğucu bir karanlıktır; «elem» ile «ıstırap» keskin bir ruhsal ya da bedensel acıyı dile getirir; «yeis» ise umudun bütünüyle çekildiği çaresizlik hâlidir. Kırgınlık ve bakış fiillerinde bile sosyal mesafe santim santim ölçülür: İncinip sesini çıkarmayan insan «içerler», beklediği inceliği göremeyen «gücenir», yakınından kırılan «darılır», iletişimi tümden kesen «küser», öfkesini patlatan ise «hiddetlenir». Aynı biçimde bir sayfaya «göz gezdirmek» yüzeysel bir hızı, birini baştan aşağı «süzmek» eleştirel bir tartışı, ona «dik dik bakmak» ise açık bir meydan okumayı bildirir; şaşkınlık da «afallamak»tan «hayrete düşmek» ve «donup kalmak» aşamalarına doğru yoğunlaşır.\n\nNe var ki sözcüklerin bugünkü konnotasyonu gökten zembille inmiş sabit bir etiket değildir; tarihsel anlam göçünün ürünüdür. Eski Türkçede «kötü, sert» demek olan «yavuz»un zamanla anlam iyileşmesine uğrayıp «cesur, seçkin» değerini kazanması, buna karşılık Farsçada yansızca «canlı varlık» anlamına gelen «canavar»ın ve Arapçada «akıllılar» demek olan «ukala»nın keskin bir anlam kötüleşmesiyle olumsuz kampa geçmesi dilin canlı tarihini gösterir. Benzer biçimde eskiden her türlü sert çekirdekli meyveyi kapsayan «erik» ile kız-erkek bütün çocukları adlandıran «oğlan» anlam daralması geçirmiş; denizcilik terimi olarak doğan «yanaşmak» ise anlam genişlemesiyle gündelik dile yayılmıştır. Bugün edebiyat eleştirisinde bir yazarın süssüz, duru ustalığına «yalın» demek büyük bir övgüyken aynı metne «yavan» demek ağır bir yergi, «ağdalı» demek ise yapay ve boğucu süslülük suçlamasıdır. Kişiliğe dair «alçak gönüllü» ve «mütevazı» sözcüklerini «mütevazi» (paralel) ile karıştırmadan, «mağrur» ile «kibirli» arasındaki o ince vakar çizgisini koruyarak kullanmak, «ferasetli» ve «basiretli» olmayı «kurnaz» ya da «cingöz» olmaktan ayırmak, dilin yozlaşmasına ve bayağılaşmasına karşı en zarif ve incelikli direniştir. Zira incelikle seçilmiş her sözcük, düşüncenin kaba saba kalıplardan kurtulup berraklaşması demektir.",
+    "question": {
+      "id": "q_tr_c2_08_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Matn muallifi 2-xatboshida `tutumlu / eli sıkı / cimri / hasis` hamda `sebatkâr / inatçı / dik başlı` qatorlari orqali tilning qanday fundamental xususiyatini isbotlaydi?",
+      "textRu": "Какое фундаментальное свойство языка автор доказывает во 2-м абзаце на примере рядов `tutumlu / eli sıkı / cimri / hasis` и `sebatkâr / inatçı / dik başlı`?",
+      "options": [
+        "Xuddi bir xil xulq-atvor yoki harakat so‘zlovchining baholovchi nuqtayi nazariga qarab ulug‘lovchi, kinoyali yoki keskin qoralovchi so‘z bilan ataladi; demak, bitta sifat tanlovi ham muallifning yashirin pozitsiyasini fosh etadi",
+        "Bu sifatlar o‘rtasidagi yagona farq ularning arabcha yoki turkcha kelib chiqishida bo‘lib, zamonaviy matnlarda ular bir-birining o‘rnida mutlaqo erkin almashinishi mumkin",
+        "Xulq-atvor sifatlari faqat og‘zaki nutqda hissiy bo‘yoq oladi, yozma va rasmiy matnlarda esa barchasi bir xil neytral denotatsiyaga qaytadi",
+        "Ijobiy va salbiy konnotatsiya faqat iqtisodiy atamalarda uchraydi, jasorat va iroda maydonida esa bunday darajalanish mavjud emas"
+      ],
+      "correctIndex": 0,
+      "explanation": "2-xatboshida bir xil xatti-harakatga qaragan nigoh o‘zgarishi bilan so‘z tanlovi o‘zgarishi va «tek bir sıfat seçimi bile konuşmacının değer yüklü konumunu okura sessizce fısıldar» degan xulosa aniq keltirilgan.",
+      "explanationRu": "Во 2-м абзаце показано, как одно и то же поведение получает одобрительную, ироничную или осуждающую номинацию в зависимости от взгляда говорящего, и делается вывод: выбор одного прилагательного выдаёт ценностную позицию автора.",
+      "explanations": [
+        "To‘g‘ri! 2-xatboshidagi asosiy tezis — bir xil xatti-harakatning baho o‘qida turlicha nomlanishi va so‘z tanlovi orqali pozitsiya fosh bo‘lishi.",
+        "Matn aksincha `duygu değeri` va registr tufayli bu so‘zlarni erkin almashtirib bo‘lmasligini ta’kidlaydi.",
+        "Matnda `hasis` va `müsrif` aynan yozma-adabiy va ijtimoiy matnlarda eng keskin axloqiy yuklama olishi ko‘rsatilgan.",
+        "2-xatboshida jasorat (`gözü pek / cüretkâr / pervasız / gözü kara`) va iroda (`sebatkâr / azimli / inatçı / dik başlı`) shkalalari ham batafsil berilgan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_c2_08_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning 3-xatboshisiga ko‘ra g‘am va ranjish so‘zlari ichida `sızı`, `yeis`, `içerlemek` va `küsmek` qaysi aniq ma’no chegaralariga ega?",
+        "textRu": "Какими точными смысловыми границами обладают `sızı`, `yeis`, `içerlemek` и `küsmek` согласно 3-му абзацу текста?",
+        "options": [
+          "`sızı` — o‘tmishdan qolgan nozik xotira og‘rig‘i; `yeis` — umid butkul so‘ngan chorasizlik; `içerlemek` — ovoz chiqarmay ichdan og‘rinish; `küsmek` — muloqotni butunlay uzib arazlash",
+          "`sızı` — keskin g‘azab portlashi; `yeis` — yengil sog‘inch; `içerlemek` — baland ovozda e’tiroz bildirish; `küsmek` — begonalarga tahdidona tikilib qarash",
+          "`sızı` va `yeis` bir xil ma’nodagi jismoniy og‘riq atamalari; `içerlemek` va `küsmek` esa faqat rasmiy huquqiy hujjatlarda ishlatiladi",
+          "`sızı` — hasadning yengil shakli; `yeis` — ijobiy havas; `içerlemek` — do‘stona hazillashish; `küsmek` — hayratdan qotib qolish"
+        ],
+        "correctIndex": 0,
+        "explanation": "3-xatboshida: `sızı` = «geçmişten bugüne uzanan ince bir hatıra ağrısı», `yeis` = «umudun bütünüyle çekildiği çaresizlik hâli», `içerlemek` = «incinip sesini çıkarmayan», `küsmek` = «iletişimi tümden kesen».",
+        "explanationRu": "В 3-м абзаце точно определены все четыре единицы: `sızı` (тонкая боль воспоминания), `yeis` (безысходное отчаяние), `içerlemek` (молчаливая внутренняя обида) и `küsmek` (полный разрыв общения).",
+        "explanations": [
+          "To‘g‘ri! To‘rtala birlikning 3-xatboshidagi mikro-ta’rifi benuqson aks ettirilgan.",
+          "G‘azab portlashi — `hiddetlenmek`, tahdidona tikilish — `dik dik bakmak`.",
+          "Matnda `sızı` nozik xotira og‘rig‘i, `yeis` esa mutlaq umidsizlik sifatida ajratilgan; `içerlemek/küsmek` kundalik va badiiy ijtimoiy munosabatlar fe’llaridir.",
+          "Havas — `gıpta`, hasad — `haset`, hayratdan qotib qolish — `donup kalmak`."
+        ]
+      },
+      {
+        "id": "q_tr_c2_08_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning 4-xatboshisida tarixiy ma’no siljishlari va zamonaviy uslub tanqidi o‘rtasida qanday yakuniy bog‘liqlik o‘rnatilgan?",
+        "textRu": "Какая итоговая связь устанавливается в 4-м абзаце между историческими сдвигами значений и современной культурой речи?",
+        "options": [
+          "Konnotatsiya tarixiy jarayon mahsuli (`yavuz` melioratsiyasi, `canavar/ukala` peyoratsiyasi) bo‘lgani bois, bugun `yalın/yavan/ağdalı`, `mütevazı/mütevazi`, `ferasetli/kurnaz` chegaralarini asrash tilning aynishi va tafakkur dag‘allashuviga qarshi eng nozik qarshilikdir",
+          "Tarixda so‘zlar doim o‘zgargani uchun bugungi adabiy tilda `mütevazı` bilan `mütevazi` yoki `yalın` bilan `yavan` o‘rtasidagi farqni saqlashga urinish samarasizdir",
+          "Faqat qadimgi turkiy ildizli so‘zlar (`erik`, `oğlan`) ma’no o‘zgarishiga uchragan, arabcha va forscha o‘zlashmalar esa ilk ma’nosini o‘zgarmasdan saqlab qolgan",
+          "Uslubda `ağdalı` va `süslü` bayon `yalın` uslubdan hamisha ustun turadi, chunki u matnning ilmiy salobatini oshiradi"
+        ],
+        "correctIndex": 0,
+        "explanation": "4-xatboshida tarixiy semantik siljishlar (`yavuz`, `canavar`, `ukala`, `erik`, `oğlan`, `yanaşmak`) tahlil qilinib, bugungi nozik so‘z chegaralarini asrash «dilin yozlaşmasına ve bayağılaşmasına karşı en zarif ve incelikli direniş» deb xulosalanadi.",
+        "explanationRu": "В 4-м абзаце историческая эволюция значений подводит к мысли, что бережное сохранение современных границ (`yalın/yavan`, `mütevazı/mütevazi`, `ferasetli/kurnaz`) — это тонкое сопротивление деградации языка и огрублению мысли.",
+        "explanations": [
+          "To‘g‘ri! 4-xatboshining mantiqiy yoyi va xulosasi aniq ifodalangan.",
+          "Muallif aksincha bu farqlarni e’tiborsiz qoldirishni tilning `yozlaşması` va `bayağılaşması` deb baholaydi.",
+          "Matnda forscha `canavar` va arabcha `ukala` ham keskin `anlam kötüleşmesi` ga uchragani aniq keltirilgan.",
+          "Matnda `yalın` katta maqtov (`büyük bir övgü`), `ağdalı` esa sun’iy va bo‘g‘iq jimjimadorlik ayblovi sifatida berilgan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_c2_08_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "hard",
+      "text": "«Parallel» ma’nosidagi `mütevazi` bilan adashtirmasdan, «kamtar, dabdabasiz» ma’nosidagi to‘g‘ri TDK imlo shaklini bo‘sh joyga yozing:",
+      "textRu": "Впишите правильную форму по орфографии TDK со значением «скромный, непритязательный» (не путая с `mütevazi` — «параллельный»):",
+      "blankTemplate": "Bunca uluslararası ödüle rağmen son derece ___ bir yaşam sürmesi genç araştırmacılarda derin bir gıpta uyandırdı.",
+      "acceptedAnswers": [
+        "mütevazı",
+        "Mütevazı"
+      ],
+      "explanation": "TDK qoidasiga ko‘ra «kamtar, alçak gönüllü» ma’nosidagi so‘z oxirida qalin **`ı`** bilan `mütevazı` yoziladi (`mütevazi` esa geometriyada «parallel» demakdir).",
+      "explanationRu": "По норме TDK слово со значением «скромный» пишется с твёрдой **`ı`** на конце — `mütevazı` (`mütevazi` означает «параллельный»).",
+      "wrongFeedback": "«Kamtar» ma’nosida oxirgi harf ingichka «i» emas, qalin «ı» bo‘ladi: `mütevazı`.",
+      "wrongFeedbackRu": "В значении «скромный» на конце пишется твёрдая «ı», а не «i»: `mütevazı`."
+    },
+    "freePrompt": {
+      "id": "q_tr_c2_08_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 250,
+      "text": "C2 nashriyot-leksikografik insho (kamida 250 so‘z): «So‘z tanlash — yashirin hukm chiqarishdir» (`Sözcük seçimi örtük bir yargıdır`) mavzusida tahliliy esse yozing. Essengizda: 1) Denotativ ma’no (`düz anlam`) bilan konnotativ qiymat (`duygu değeri`) farqini oching; 2) Kamida uchta sinonimik oilani (`tutumlu/eli sıkı/cimri/hasis`, `sebatkâr/inatçı/dik başlı`, `yalın/yavan/ağdalı`, `gıpta/haset`, `ferasetli/kurnaz`, `sızı/keder/kasvet/yeis` yoki `içerlemek/gücenmek/darılmak/küsmek`) aniq misollar bilan tahlil qiling; 3) Tarixiy ma’no siljishi (`anlam iyileşmesi/kötüleşmesi/daralması`) va `mütevazı` kabi nozik chegaralarni saqlash nima uchun tarjima hamda ommaviy diskursda hal qiluvchi ahamiyatga ega ekanini asoslang.",
+      "textRu": "Аналитическое эссе уровня C2 (не менее 250 слов) на тему «Выбор слова — скрытый приговор» (`Sözcük seçimi örtük bir yargıdır`). В тексте: 1) раскройте разницу между `düz anlam` и `duygu değeri`; 2) разберите с примерами минимум три синонимических гнезда (`tutumlu/cimri/hasis`, `sebatkâr/inatçı`, `yalın/yavan/ağdalı`, `gıpta/haset`, `ferasetli/kurnaz`, `sızı/keder/yeis` и др.); 3) обоснуйте роль исторических сдвигов значения и точности границ (`mütevazı`) для перевода и публичного дискурса.",
+      "contextSnippet": "Tuzilma: 1) Kirish: `düz anlam` vs `duygu değeri` va yashirin baho → 2) Xulq va hissiyot shkalalari tahlili (kamida 3 ta guruh) → 3) Tarixiy semantika (`anlam iyileşmesi/kötüleşmesi`) va tarjima/OAV mas’uliyati → 4) Xulosa: tilning `yozlaşması` ga qarshi `incelikli` me’yor.",
+      "sampleResponse": "Gündelik iletişimden akademik tartışmalara, haber başlıklarından edebî çevirilere kadar kullandığımız her sözcük, yalnızca nesnel bir olguyu adlandırmakla kalmaz; aynı zamanda konuşmacının o olguya yönelttiği örtük bir yargıyı da taşır. Sözlüklerde aynı düz anlam başlığı altında yan yana dizilen kelimeler, gerçek kullanım anında duygu değeri bakımından keskin biçimde ayrışır. Yansız görünen bir cümle bile, içine yerleştirilen tek bir değer yüklü sıfatla okurun zihninde yüceltici bir saygı ya da küçümseyici bir kuşku uyandırabilir.\n\nBu görünmez etki en açık biçimde kişilik ve üslup ölçeklerinde hissedilir. Kaynaklarını özenle yöneten bir yöneticiyi «tutumlu» diye tanımladığımızda onun basiretli ve ölçülü tutumunu överiz; oysa aynı kişiye gündelik alayla «eli sıkı», açık bir eleştiriyle «cimri», ağır bir ahlaki ithamla «hasis» dediğimizde ortada artık bambaşka bir portre belirir. Benzer biçimde bir yazarın fazlalıklardan arınmış duru biçemine «yalın» demek yüksek bir estetik iltifatken aynı sadeleşmeyi «yavan» diye nitelemek metni ruhsuzlukla suçlamak, süslü bir dili «ağdalı» diye etiketlemek ise yapaylık ithamında bulunmaktır. Zekâ ve duygu ekseninde de aynı incelik geçerlidir: Bir diplomatın sezgisel öngörüsünü «ferasetli» diye yüceltmekle onu çıkarcı bir «kurnaz» olarak resmetmek, ya da bir meslektaşın başarısına «gıpta» duymakla ona «haset» beslemek arasında derin bir etik uçurum vardır.\n\nÜstelik sözcüklerin bu ince yükü tarihsel bir mirasın sonucudur. Eski Türkçede olumsuz bir tınıya sahip «yavuz»un anlam iyileşmesine uğraması, buna karşılık başlangıçta yansız olan «canavar» ve «ukala»nın keskin bir anlam kötüleşmesiyle olumsuzlaşması dilin toplumsal hafızasını yansıtır. Bugün haber dilinde veya çeviride «mütevazı» ile «mütevazi»yi, «içerlemek» ile «hiddetlenmek»i ya da «sızı» ile «yeis»i birbirine karıştırmak basit bir dikkatsizlik değildir; bu gevşeklik zamanla anlatımın bayağılaşmasına ve dilin yozlaşmasına yol açar. Dolayısıyla nüans bilinci, yalnızca zarif bir üslup süsü değil, adil, berrak ve incelikli düşünmenin temel güvencesidir.",
+      "rubricCriteria": [
+        {
+          "id": "c2_08_w_c1",
+          "labelUz": "Kamida 250 ta tabiiy va yuqori registrli turkcha so‘z; `düz anlam` va `duygu değeri` ziddiyati aniq konseptual o‘qqa qo‘yilgan",
+          "labelRu": "Минимум 250 слов высокого регистра; чётко выстроена концептуальная ось `düz anlam` vs `duygu değeri`"
+        },
+        {
+          "id": "c2_08_w_c2",
+          "labelUz": "Kamida uchta sinonimik oila (xulq, uslub, zakovat yoki hissiyot) ijobiy–neytral–salbiy shkalada aniq misollar bilan tahlil qilingan",
+          "labelRu": "На конкретных примерах разобраны минимум три синонимических гнезда по оценочной шкале"
+        },
+        {
+          "id": "c2_08_w_c3",
+          "labelUz": "Tarixiy ma’no siljishlari (`anlam iyileşmesi/kötüleşmesi`) hamda tarjima/OAV mas’uliyati uzviy bog‘langan",
+          "labelRu": "Исторические сдвиги значения логически связаны с ответственностью переводчика и публичной речи"
+        },
+        {
+          "id": "c2_08_w_c4",
+          "labelUz": "TDK imlosi (`mütevazı`, `de/da`, `-ki`, `;`), kelishik boshqaruvi (`gıpta duymak`, `haset beslemek`) va C2 uslubiy tiniqlik benuqson",
+          "labelRu": "Безупречная орфография TDK (`mütevazı`, `;`), управление глаголов и стилистическая ясность уровня C2"
+        }
+      ],
+      "explanation": "Namunaviy esseda 270+ so‘zlik izchil tahlil, `tutumlu/eli sıkı/cimri/hasis`, `yalın/yavan/ağdalı`, `ferasetli/kurnaz`, `gıpta/haset` oilalari, `yavuz/canavar/ukala` tarixiy siljishlari va `mütevazı/mütevazi` imlo chegarasi yuksak C2 uslubida yoritilgan.",
+      "explanationRu": "В образцовом эссе объёмом более 270 слов разобраны синонимические шкалы, исторические сдвиги значения (`yavuz`, `canavar`, `ukala`) и граница `mütevazı/mütevazi` на уровне C2."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_c2_08_trap",
+      "skillDomain": "vocab",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek tarjimon quyidagi gapda to‘rtta nozik C2 tuzog‘iga tushdi: `mütevazi` imlosi, `yavan` vs `yalın` konnotatsiyasi, `haset` vs `gıpta` chalkashuvi va `darılmak` fe’lining chiqish kelishigi kalkasi (`*sözünden darıldı`). Yagona benuqson tuzatishni tanlang:",
+      "textRu": "Переводчик допустил четыре тонкие ошибки C2: орфографию `mütevazi`, путаницу `yavan/yalın`, `haset/gıpta` и кальку падежа `*sözünden darıldı`. Выберите единственно безупречное исправление:",
+      "sentenceWithError": "Son derece mütevazi ve yavan bir kalemi olan ustaya genç yazarlar haset ediyordu; ancak o, acımasız eleştirmenlerin sözünden hiç darılmadı.",
+      "options": [
+        "Son derece mütevazı ve yalın bir kalemi olan ustaya genç yazarlar gıpta ediyordu; ancak o, acımasız eleştirmenlerin sözüne hiç içerlemedi.",
+        "Son derece mütevazi ve yalın bir kalemi olan ustaya genç yazarlar gıpta ediyordu; ancak o, acımasız eleştirmenlerin sözünden hiç darılmadı.",
+        "Son derece mütevazı ve ağdalı bir kalemi olan ustaya genç yazarlar haset ediyordu; ancak o, acımasız eleştirmenlerin sözüne hiç darılmadı.",
+        "Son derece kibirli ve yavan bir kalemi olan ustaya genç yazarlar gıpta ediyordu; ancak o, acımasız eleştirmenlerin sözünden hiç gücenmedi."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variantda barcha 4 tuzoq tuzatilgan: `mütevazı` (kamtar, qalin `ı`), `yalın` (nafis sodda uslub), `gıpta ediyordu` (ijobiy havas) va jo‘nalish kelishigi (`sözüne hiç içerlemedi`).",
+      "explanationRu": "В 1-м варианте исправлены все 4 ошибки: `mütevazı` (скромный), `yalın` (ясный стиль), `gıpta ediyordu` (белая зависть) и дательный падеж (`sözüne`).",
+      "explanations": [
+        "To‘g‘ri! `mütevazı`, `yalın`, `gıpta etmek` va `-e içerlemek` barcha C2 me’yorlariga 100% mos.",
+        "`mütevazi` (parallel ❌) va chiqish kelishigi kalkasi `sözünden darılmadı` (`sözüne` bo‘lishi kerak) saqlanib qolgan.",
+        "`ağdalı` (sun’iy jimjimador — salbiy) va `haset` (ichiqoralik) ijobiy ustoz portretini buzadi.",
+        "`kibirli` va `yavan` keskin salbiy sifatlar, `sözünden gücenmedi` esa noto‘g‘ri kelishik boshqaruvi (`sözüne` shart)."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_c2_08_001",
+      "lemma": "duygu değeri",
+      "pos": "tamlama",
+      "uz": "emotsional-konnotativ bo‘yoq (so‘zning ijobiy yoki salbiy hissiy yuklamasi)",
+      "ru": "эмоционально-оценочная коннотация",
+      "exampleTr": "Aynı olguyu karşılayan iki sözcükten birinin olumlu diğerinin olumsuz duygu değeri taşıması, metnin tüm tonunu değiştirebilir.",
+      "exampleUz": "Bir xil hodisani ifodalovchi ikki so‘zdan biri ijobiy, ikkinchisi salbiy hissiy bo‘yoqqa ega bo‘lishi matnning butun ohangini o‘zgartirib yuborishi mumkin.",
+      "exampleRu": "То, что из двух слов для одного явления одно несёт положительную, а другое отрицательную коннотацию, способно изменить всю тональность текста.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_002",
+      "lemma": "düz anlam",
+      "pos": "tamlama",
+      "uz": "denotativ ma’no, so‘zning bevosita asosiy lug‘aviy ma’nosi",
+      "ru": "прямое (денотативное) значение",
+      "exampleTr": "Sözlükte yalnızca düz anlamlarına bakarak seçilen eş anlamlılar, bağlamdaki ince çağrışımları yakalayamadığı için yapay durur.",
+      "exampleUz": "Lug‘atda faqat to‘g‘ri lug‘aviy ma’nosiga qarab tanlangan sinonimlar kontekstdagi nozik assotsiatsiyalarni bera olmagani uchun sun’iy eshitiladi.",
+      "exampleRu": "Синонимы, подобранные в словаре лишь по прямому значению, звучат искусственно, поскольку упускают тонкие контекстные оттенки.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_003",
+      "lemma": "anlam daralması",
+      "pos": "tamlama",
+      "uz": "ma’no torayishi (so‘zning tarixiy rivojda torroq tushunchaga xoslanishi)",
+      "ru": "сужение значения слова",
+      "exampleTr": "Eskiden genel olarak meyve anlamı taşıyan «yemiş» sözcüğünün bugün daha çok kuru meyveler için kullanılması tipik bir anlam daralmasıdır.",
+      "exampleUz": "Qadimda umuman meva ma’nosini anglatgan «yemiş» so‘zining bugun ko‘proq quruq mevalarga xoslanib qolishi tipik ma’no torayishidir.",
+      "exampleRu": "То, что слово yemiş, некогда означавшее любой плод, сегодня чаще относится к сухофруктам, является типичным примером сужения значения.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_004",
+      "lemma": "anlam genişlemesi",
+      "pos": "tamlama",
+      "uz": "ma’no kengayishi (tor soha so‘zining umumiy qo‘llanishga chiqishi)",
+      "ru": "расширение значения слова",
+      "exampleTr": "Önceleri yalnızca belirli bir markayı gösteren sözcüklerin zamanla bütün ürün türünü kapsar hâle gelmesi, dilde anlam genişlemesine örnektir.",
+      "exampleUz": "Avvaliga faqat muayyan bir brendni bildirgan so‘zlarning vaqt o‘tib butun bir mahsulot turini qamrab olishi tildagi ma’no kengayishiga misoldir.",
+      "exampleRu": "Превращение слов, изначально обозначавших лишь конкретную марку, в название целого класса товаров служит примером расширения значения.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_005",
+      "lemma": "anlam iyileşmesi",
+      "pos": "tamlama",
+      "uz": "ma’no yuksalishi, melioratsiya (salbiy yoki oddiy so‘zning ijobiy tus olishi)",
+      "ru": "мелиорация (улучшение коннотации слова)",
+      "exampleTr": "Eski Türkçede kötü anlamındaki «yavuz» sıfatının zamanla yiğit ve çetin anlamına kavuşması, dil tarihindeki en ünlü anlam iyileşmesidir.",
+      "exampleUz": "Qadimgi turkiy tilda «yomon» ma’nosini bergan «yavuz» sifatining vaqt o‘tib «botir, mard» ma’nosini olishi til tarixidagi eng mashhur ma’no yuksalishidir.",
+      "exampleRu": "Переход прилагательного yavuz от древнего значения «дурной» к значению «доблестный, суровый» — самый известный пример мелиорации в истории турецкого языка.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_006",
+      "lemma": "anlam kötüleşmesi",
+      "pos": "tamlama",
+      "uz": "ma’no pasayishi, peyoratsiya (neytral so‘zning salbiy bo‘yoq olishi)",
+      "ru": "пейорация (ухудшение коннотации слова)",
+      "exampleTr": "Başlangıçta yalnızca akıllı ve bilgili kişi anlamında kullanılan «ukala» sözcüğünün bugün küçümseyici bir ton alması açık bir anlam kötüleşmesidir.",
+      "exampleUz": "Boshida faqat «oqillar, donolar» ma’nosida ishlatilgan «ukala» so‘zining bugun mensimay aytiladigan ohang olishi yaqqol ma’no pasayishidir.",
+      "exampleRu": "Приобретение словом ukala, изначально означавшим «мудрецы», пренебрежительного оттенка «всезнайка» является ярким примером пейорации.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_007",
+      "lemma": "değer yüklü",
+      "pos": "sıfat",
+      "uz": "baho yuklangan, muallif munosabatini yashirincha singdirgan",
+      "ru": "оценочно окрашенный, ценностно нагруженный",
+      "exampleTr": "Tarafsız görünmeye çalışan bir haber metninde değer yüklü sıfatlar kullanılması, okurun yargısını fark ettirmeden yönlendirir.",
+      "exampleUz": "Xolis ko‘rinishga intilgan xabar matnida baho yuklangan sifatlarning qo‘llanishi o‘quvchi fikrini sezdirmasdan yo‘naltirib qo‘yadi.",
+      "exampleRu": "Использование оценочно окрашенных прилагательных в якобы нейтральной новости незаметно направляет суждение читателя.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_008",
+      "lemma": "yansız",
+      "pos": "sıfat",
+      "uz": "neytral, hissiy va baholovchi bo‘yoqdan xoli",
+      "ru": "нейтральный, беспристрастный",
+      "exampleTr": "Akademik özetlerde ideolojik çağrışımlardan arınmış yansız terimler seçmek, tartışmayı duygusal kutuplaşmadan uzak tutar.",
+      "exampleUz": "Akademik xulosalarda mafkuraviy assotsiatsiyalardan xoli neytral atamalarni tanlash bahsni hissiy qutblashuvdan uzoq tutadi.",
+      "exampleRu": "Выбор нейтральных терминов, свободных от идеологических ассоциаций, удерживает академический обзор вдали от эмоциональной поляризации.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_009",
+      "lemma": "küçümseyici",
+      "pos": "sıfat",
+      "uz": "kamsituvchi, mensimaydigan, peyorativ",
+      "ru": "пренебрежительный, уничижительный",
+      "exampleTr": "«Sözde aydın» ifadesi, yüzeyde basit bir tamlama gibi görünse de belirgin biçimde küçümseyici bir yan anlam taşır.",
+      "exampleUz": "«Sözde aydın» (soxta ziyoli) birikmasi sirtdan oddiy aniqlovchidek ko‘rinsa-da, yaqqol kamsituvchi konnotatsiya tashiydi.",
+      "exampleRu": "Выражение sözde aydın («мнимый интеллигент»), на вид простое словосочетание, несёт отчётливо уничижительную коннотацию.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_010",
+      "lemma": "yüceltici",
+      "pos": "sıfat",
+      "uz": "ulug‘lovchi, yuksaltuvchi, ijobiy-tantanavor bo‘yoq beruvchi",
+      "ru": "возвышающий, мелиоративный",
+      "exampleTr": "Biyografi yazarı, konuyu nesnel ele almak yerine abartılı ve yüceltici bir sözcük dağarcığına kapılınca inandırıcılığını zedeledi.",
+      "exampleUz": "Biografiya muallifi mavzuni xolis yoritish o‘rniga mubolag‘ali va ulug‘lovchi leksikaga berilib ketgach, ishonarliligiga putur yetkazdi.",
+      "exampleRu": "Вместо объективного подхода биограф увлёкся чрезмерно возвышающей лексикой и тем самым подорвал доверие к тексту.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_011",
+      "lemma": "gıpta",
+      "pos": "isim",
+      "uz": "havas, ijobiy qoyil qolish («haset»dan farqli o‘laroq yomon niyatsiz)",
+      "ru": "белая зависть, восхищение (без злобы)",
+      "exampleTr": "Genç kemancının sahne hâkimiyetini kıskançlıkla değil, derin bir gıpta ve hayranlıkla izledik.",
+      "exampleUz": "Yosh skripkachining sahnadagi mahoratini hasad bilan emas, chuqur havas va hayrat bilan tomosha qildik.",
+      "exampleRu": "За сценическим мастерством юного скрипача мы наблюдали не с ревностью, а с глубоким восхищением и белой завистью.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_012",
+      "lemma": "haset",
+      "pos": "isim",
+      "uz": "hasad, ichiqoralik (birovning yutug‘ini ko‘rolmaslik; «gıpta»ning ziddi)",
+      "ru": "чёрная зависть, злобная завистливость",
+      "exampleTr": "Gıpta insanı kendini geliştirmeye yöneltirken haset, başkasının elindekini yitirmesini arzulayan yıkıcı bir duygudur.",
+      "exampleUz": "Havas insonni o‘z ustida ishlashga undasa, hasad birovning qo‘lidagini yo‘qotishini istaydigan buzuvchi tuyg‘udir.",
+      "exampleRu": "Тогда как белая зависть побуждает к саморазвитию, чёрная зависть — разрушительное чувство, желающее другому утраты.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_013",
+      "lemma": "kıskançlık",
+      "pos": "isim",
+      "uz": "rashk; qizg‘anish (munosabat yoki muvaffaqiyat borasida kengroq tushuncha)",
+      "ru": "ревность; зависть (более общее понятие)",
+      "exampleTr": "«Kıskançlık» günlük dilde hem duygusal sahiplenmeyi hem de mesleki çekememezliği kapsasa da edebî dilde «haset» çok daha ağır bir anlam taşır.",
+      "exampleUz": "«Kıskançlık» kundalik tilda ham rashkni, ham kasbiy ko‘rolmaslikni qamrasa-da, adabiy tilda «haset» ancha og‘irroq salbiy ma’no tashiydi.",
+      "exampleRu": "Хотя в повседневной речи kıskançlık охватывает и ревность, и профессиональную зависть, в литературном языке haset несёт куда более тяжёлую окраску.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_014",
+      "lemma": "tutumlu",
+      "pos": "sıfat",
+      "uz": "tejamkor, isrofdan tiyiluvchi (ijobiy konnotatsiya; «cimri»ning aksi)",
+      "ru": "бережливый, экономный (положительная окраска)",
+      "exampleTr": "Kaynaklarını akılcı biçimde yöneten tutumlu bir idareciyi cimri diye damgalamak, kavramsal incelikten yoksun bir yaklaşımdır.",
+      "exampleUz": "Resurslarini oqilona boshqaruvchi tejamkor rahbarni xasis deb tamg‘alash tushuncha nozikligini tushunmaslikdir.",
+      "exampleRu": "Клеймить скрягой бережливого управляющего, разумно распоряжающегося ресурсами, — признак нечуткости к оттенкам смысла.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_015",
+      "lemma": "cimri",
+      "pos": "sıfat",
+      "uz": "xasis, qurumsoq (zarur o‘rinda ham pul sarflashdan qochuvchi; salbiy)",
+      "ru": "скупой, жадный (отрицательная окраска)",
+      "exampleTr": "Eleştirmen, yazarın hem övgüde hem de ayrıntı paylaşımında son derece cimri davrandığını nükteli bir dille belirtti.",
+      "exampleUz": "Tanqidchi yozuvchi maqtovda ham, tafsilot ulashishda ham nihoyatda xasislik qilganini hazilomuz uslubda ta’kidladi.",
+      "exampleRu": "Критик остроумно заметил, что автор проявил крайнюю скупость как на похвалы, так и на детали.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_016",
+      "lemma": "hasis",
+      "pos": "sıfat",
+      "uz": "o‘ta xasis, pastkash darajada qurumsoq (adabiy va kuchli salbiy)",
+      "ru": "алчный, скаредный, низменно скупой",
+      "exampleTr": "Klasik romandaki hasis tüccar tipi, yalnızca parasını değil, çevresindekilere göstereceği en küçük şefkati bile esirger.",
+      "exampleUz": "Klassik romandagi o‘ta xasis savdogar obrazi nafaqat pulini, balki yaqinlariga ko‘rsatadigan eng kichik mehrini ham qizg‘anadi.",
+      "exampleRu": "Скаредный купец из классического романа жалеет не только денег, но и малейшего проявления теплоты к близким.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_017",
+      "lemma": "eli sıkı",
+      "pos": "sıfat",
+      "uz": "qo‘li qattiq, chiqimga ziqna (so‘zlashuvdagi yumshoqroq sinonim)",
+      "ru": "прижимистый, тугой на кошелёк",
+      "exampleTr": "Sohbet dilinde birine doğrudan «cimri» demek fazla kırıcı kaçabileceğinden çoğu zaman daha yumuşak olan «eli sıkı» deyimi yeğlenir.",
+      "exampleUz": "Suhbat tilida birovga to‘g‘ridan-to‘g‘ri xasis deyish qo‘pol tuyulishi mumkinligi sababli ko‘pincha yumshoqroq «qo‘li qattiq» iborasi tanlanadi.",
+      "exampleRu": "Поскольку назвать кого-то в беседе прямо скупым звучит слишком резко, часто предпочитают более мягкое выражение «прижимистый».",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_018",
+      "lemma": "cömert",
+      "pos": "sıfat",
+      "uz": "saxiy, qo‘li ochiq, bag‘ri keng (ijobiy)",
+      "ru": "щедрый, великодушный",
+      "exampleTr": "Doğa bu vadiye su ve bereket konusunda ne denli cömert davranmışsa tarih de aynı ölçüde ağır sınavlar yüklemiş.",
+      "exampleUz": "Tabiat bu vodiyga suv va baraka borasida qanchalik saxiy bo‘lgan bo‘lsa, tarix ham shu darajada og‘ir sinovlar yuklagan.",
+      "exampleRu": "Сколь щедра была природа к этой долине водой и плодородием, столь же суровые испытания выпали ей в истории.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_019",
+      "lemma": "savurgan",
+      "pos": "sıfat",
+      "uz": "isrofgarchil, pul va vaqtni sovuruvchi (salbiy)",
+      "ru": "расточительный, мотоватый",
+      "exampleTr": "Cömertlik ölçülü bir paylaşımken savurgan tutum, hem maddi imkânları hem de zamanı sorumsuzca tüketmek anlamına gelir.",
+      "exampleUz": "Saxiylik me’yorli ulashish bo‘lsa, isrofgarchilik ham moddiy imkoniyatlarni, ham vaqtni mas’uliyatsizlarcha sovurishni anglatadi.",
+      "exampleRu": "Тогда как щедрость предполагает разумную меру, расточительность означает безответственное разбазаривание и средств, и времени.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_020",
+      "lemma": "müsrif",
+      "pos": "sıfat",
+      "uz": "isrofgar, haddan oshiq sarf qiluvchi (rasmiy-adabiy va keskinroq)",
+      "ru": "расточительный, мот (книжн., с моральным осуждением)",
+      "exampleTr": "Klasik ahlak metinlerinde müsrif harcama yalnızca ekonomik bir hata değil, aynı zamanda toplumsal bir sorumsuzluk olarak kınanır.",
+      "exampleUz": "Klassik axloq matnlarida isrofgar sarf-xarajat faqat iqtisodiy xato emas, balki ijtimoiy mas’uliyatsizlik sifatida ham qoralanadi.",
+      "exampleRu": "В классических этических трактатах расточительство осуждается не только как экономический просчёт, но и как общественная безответственность.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_021",
+      "lemma": "sebatkâr",
+      "pos": "sıfat",
+      "uz": "sabotli, chidam bilan qat’iyat ko‘rsatuvchi (yuqori ijobiy)",
+      "ru": "стойкий, упорный, непоколебимый (высокий стиль)",
+      "exampleTr": "Yıllar süren arşiv taramalarından yılmayan sebatkâr araştırmacı, kayıp el yazmasının izini sonunda bulmayı başardı.",
+      "exampleUz": "Yillar davom etgan arxiv izlanishlaridan tolmagan sabotli tadqiqotchi yo‘qolgan qo‘lyozmaning izini nihoyat topishga muvaffaq bo‘ldi.",
+      "exampleRu": "Стойкий исследователь, не отступивший перед годами архивных поисков, наконец напал на след утраченной рукописи.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_022",
+      "lemma": "azimli",
+      "pos": "sıfat",
+      "uz": "qat’iyatli, maqsadga intiluvchan (ijobiy)",
+      "ru": "целеустремлённый, решительный",
+      "exampleTr": "Engeller karşısında stratejisini esnetebilen azimli bir ekip, körü körüne direten inatçı yaklaşımdan çok daha hızlı ilerler.",
+      "exampleUz": "To‘siqlar oldida strategiyasini moslashtira oladigan qat’iyatli jamoa ko‘r-ko‘rona tiranib oladigan qaysar yondashuvdan ancha tez ilgarilaydi.",
+      "exampleRu": "Целеустремлённая команда, способная гибко менять стратегию перед преградами, движется гораздо быстрее слепо упрямой.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_023",
+      "lemma": "inatçı",
+      "pos": "sıfat",
+      "uz": "qaysar, o‘jar (o‘z fikridan asossiz qaytmaydigan; odatda salbiy)",
+      "ru": "упрямый, своенравный (обычно неодобрительно)",
+      "exampleTr": "Kanıtlar aksini gösterdiği hâlde ilk savından dönmeyen inatçı tutum, bilimsel merakın değil, kırılgan bir egonun belirtisidir.",
+      "exampleUz": "Dalillar aksini ko‘rsatib tursa-da, ilk da’vosidan qaytmaydigan qaysar pozitsiya ilmiy qiziquvchanlik emas, zaif ego belgisidir.",
+      "exampleRu": "Упрямая позиция, не отступающая от прежнего тезиса вопреки фактам, говорит не о научной смелости, а об уязвимом эго.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_024",
+      "lemma": "dik başlı",
+      "pos": "sıfat",
+      "uz": "bosh egmas, o‘zboshimcha, bo‘ysunmas (vaziyatga ko‘ra isyonkor yoki salbiy)",
+      "ru": "строптивый, непокорный, своевольный",
+      "exampleTr": "Romanın dik başlı genç kahramanı, aile geleneğinin dayattığı tüm hazır rolleri reddederek kendi yolunu çizer.",
+      "exampleUz": "Romanning bo‘ysunmas yosh qahramoni oilaviy an’ana yuklagan barcha tayyor rollarni rad etib, o‘z yo‘lini chizadi.",
+      "exampleRu": "Непокорный молодой герой романа отвергает все готовые роли, навязанные семейной традицией, и прокладывает собственный путь.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_025",
+      "lemma": "gözü pek",
+      "pos": "sıfat",
+      "uz": "qo‘rqmas, yuragi baquvvat, mard (ijobiy jasorat)",
+      "ru": "бесстрашный, отважный, смелый (одобрительно)",
+      "exampleTr": "Zorlu saha koşullarında bile gerçeğin peşini bırakmayan gözü pek muhabir, meslektaşlarının derin saygısını kazandı.",
+      "exampleUz": "Og‘ir dala sharoitida ham haqiqat izidan qaytmagan qo‘rqmas muxbir hamkasblarining chuqur hurmatini qozondi.",
+      "exampleRu": "Бесстрашный корреспондент, не отступивший от истины даже в суровых полевых условиях, снискал глубокое уважение коллег.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_026",
+      "lemma": "cüretkâr",
+      "pos": "sıfat",
+      "uz": "jur’atli, dadil (ba’zan me’yor chegarasiga yaqin jasur yoki keskin)",
+      "ru": "дерзкий, смелый (балансирующий на грани риска)",
+      "exampleTr": "Yönetmenin klasik metni çağdaş bir mekâna taşıyan cüretkâr yorumu, izleyicileri iki keskin kampa böldü.",
+      "exampleUz": "Rejissyorning klassik matnni zamonaviy makonga ko‘chirgan dadil talqini tomoshabinlarni ikki keskin lagerga bo‘lib yubordi.",
+      "exampleRu": "Дерзкая трактовка режиссёра, перенёсшего классический текст в современное пространство, расколола зрителей на два лагеря.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_027",
+      "lemma": "pervasız",
+      "pos": "sıfat",
+      "uz": "beparvo-bebosh, oqibatini o‘ylamay surbetlarcha dadil (salbiy)",
+      "ru": "безрассудный, бесцеремонный, оголтелый",
+      "exampleTr": "Cesaret ile pervasız davranış arasındaki fark, atılan adımın başkalarına vereceği zararın hesaba katılıp katılmamasında yatar.",
+      "exampleUz": "Jasorat bilan oqibatsiz beboshlik o‘rtasidagi farq qo‘yilgan qadam boshqalarga keltiradigan zararni hisobga olish yoki olmaslikdadir.",
+      "exampleRu": "Различие между смелостью и безрассудством кроется в том, учитывает ли человек ущерб, который его шаг нанесёт другим.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_028",
+      "lemma": "gözü kara",
+      "pos": "sıfat",
+      "uz": "ko‘zi qora, hech narsadan tap tortmaydigan (xavfga parvosiz, ehtiyotsiz dadil)",
+      "ru": "отчаянный, сорвиголова (не считающийся с опасностью)",
+      "exampleTr": "Gözü kara yatırımcılar yüksek riskli piyasalara hızla girerken temkinli kurumlar uzun vadeli dengeleri gözetti.",
+      "exampleUz": "Hech narsadan tap tortmaydigan tavakkalchi investorlar yuqori xavfli bozorlarga tez kirib borarkan, ehtiyotkor muassasalar uzoq muddatli muvozanatni saqladi.",
+      "exampleRu": "Пока отчаянные инвесторы стремительно входили на высокорисковые рынки, осмотрительные институты блюли долгосрочный баланс.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_029",
+      "lemma": "keder",
+      "pos": "isim",
+      "uz": "qayg‘u, og‘ir g‘am («hüzün»dan chuqurroq va og‘riqliroq)",
+      "ru": "скорбь, глубокая печаль, горесть",
+      "exampleTr": "Hüzün dingin ve şiirsel bir duygu olarak yaşanabilir; oysa keder, insanın omuzlarına çöken çok daha ağır bir acıdır.",
+      "exampleUz": "Mahzunlik sokin va she’riy tuyg‘u sifatida kechishi mumkin; qayg‘u-kadar esa inson yelkasiga bosadigan ancha og‘ir darddir.",
+      "exampleRu": "Грусть может переживаться светло и поэтично; скорбь же — куда более тяжёлое бремя, ложащееся на плечи.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_030",
+      "lemma": "elem",
+      "pos": "isim",
+      "uz": "alam, qalbni tiluvchi ruhiy iztirob (yuqori adabiy uslub)",
+      "ru": "душевная мука, терзание, скорбная боль",
+      "exampleTr": "Şair, sevdiğini yitirmenin yarattığı derin elemi yüksek sesli ağıtlardan çok fısıltıya benzeyen dizelerle dile getirir.",
+      "exampleUz": "Shoir yaqinini yo‘qotishdan tug‘ilgan chuqur alamni baland faryodlardan ko‘ra shivirga o‘xshash misralar bilan ifodalaydi.",
+      "exampleRu": "Поэт выражает глубокую скорбную боль утраты не громкими причитаниями, а строками, похожими на шёпот.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_031",
+      "lemma": "kasvet",
+      "pos": "isim",
+      "uz": "bo‘g‘iq g‘amginlik, yurakni siquvchi xira ruhiy zulmat",
+      "ru": "мрачная тоска, гнетущее уныние",
+      "exampleTr": "Yağmurlu kış günlerinin dar sokaklara yaydığı kasvet, anlatının ilk sayfalarından itibaren okuru kuşatır.",
+      "exampleUz": "Yomg‘irli qish kunlarining tor ko‘chalarga yoygan bo‘g‘iq g‘amginligi hikoyaning ilk sahifalaridanoq o‘quvchini o‘rab oladi.",
+      "exampleRu": "Гнетущее уныние, разлитое дождливыми зимними днями по узким улицам, обступает читателя с первых страниц.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_032",
+      "lemma": "yeis",
+      "pos": "isim",
+      "uz": "umidsizlik, tushkunlik chohiga cho‘kish (klassik-adabiy)",
+      "ru": "отчаяние, безнадёжное уныние (книжн.)",
+      "exampleTr": "Mehmet Akif'in dizelerinde umutsuzluğa ve yeise kapılmak, bir toplumun diriliş iradesini kıran en büyük tehlike olarak anılır.",
+      "exampleUz": "Mehmet Akif misralarida umidsizlik va tushkunlikka tushish jamiyatning uyg‘onish irodasini sindiruvchi eng katta xavf sifatida tilga olinadi.",
+      "exampleRu": "В стихах Мехмета Акифа впадение в отчаяние названо главной угрозой, ломающей волю общества к возрождению.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_033",
+      "lemma": "ıstırap",
+      "pos": "isim",
+      "uz": "iztirob, o‘tkir ruhiy yoki jismoniy azob",
+      "ru": "страдание, мучение, терзание",
+      "exampleTr": "Kahramanın vicdanıyla giriştiği sessiz hesaplaşma, dışarıdan fark edilmeyen ama içten içe kemiren bir ıstıraba dönüşür.",
+      "exampleUz": "Qahramonning o‘z vijdoni bilan olib borgan sokin hisob-kitobi tashqaridan sezilmaydigan, ammo ichdan kemiradigan iztirobga aylanadi.",
+      "exampleRu": "Молчаливый спор героя с совестью перерастает в незримое извне, но изнуряющее изнутри страдание.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_034",
+      "lemma": "sızı",
+      "pos": "isim",
+      "uz": "simillagan og‘riq, yurakda qolib ketgan nozik armon izi",
+      "ru": "ноющая боль, щемящий след в душе",
+      "exampleTr": "Yıllar geçip büyük kederler dinse de eski bir şarkı duyulduğunda insanın içinde hafif bir sızı uyanır.",
+      "exampleUz": "Yillar o‘tib katta qayg‘ular bosilsa-da, eski bir qo‘shiq eshitilganda inson qalbida mayin bir og‘riq uyg‘onadi.",
+      "exampleRu": "Даже когда спустя годы утихает большое горе, при звуках старой песни в душе пробуждается лёгкая щемящая боль.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_035",
+      "lemma": "ferasetli",
+      "pos": "sıfat",
+      "uz": "farosatli, ziyrak, nozik tafsilotlardan mohiyatni tez ilg‘ovchi (yuksak ijobiy)",
+      "ru": "проницательный, чуткий, мудро-зоркий",
+      "exampleTr": "Ferasetli bir diplomat, kriz henüz yüzeye çıkmadan tarafların tonundaki en küçük kaymadan gerginliği sezer.",
+      "exampleUz": "Farosatli diplomat inqiroz hali yuzaga chiqmasdanoq tomonlar ohangidagi eng kichik o‘zgarishdan taranglikni ilg‘aydi.",
+      "exampleRu": "Проницательный дипломат улавливает напряжённость по малейшему сдвигу в интонации сторон ещё до того, как кризис выйдет наружу.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_036",
+      "lemma": "basiretli",
+      "pos": "sıfat",
+      "uz": "uzoqqo‘rar, mulohazali, oqibatni oldindan ko‘ra biluvchi (ijobiy)",
+      "ru": "дальновидный, рассудительный, осмотрительный",
+      "exampleTr": "Kısa vadeli popülist adımlar yerine kurumun geleceğini güvenceye alan basiretli kararlar her zaman daha kalıcı sonuç verir.",
+      "exampleUz": "Qisqa muddatli populist qadamlar o‘rniga muassasa kelajagini kafolatlovchi uzoqqo‘rar qarorlar doimo barqarorroq natija beradi.",
+      "exampleRu": "Дальновидные решения, защищающие будущее организации, всегда приносят более прочный плод, чем сиюминутные популистские шаги.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_037",
+      "lemma": "kurnaz",
+      "pos": "sıfat",
+      "uz": "ayyor, makkor, o‘z manfaatiga ustamon (salbiy; «ferasetli»ning aksi)",
+      "ru": "хитрый, лукавый, изворотливый",
+      "exampleTr": "Basiretli olmak doğruyu öngörmektir; oysa kurnaz davranmak başkalarının açığından yararlanarak anlık çıkar kollamaktır.",
+      "exampleUz": "Uzoqqo‘rarlik to‘g‘ri yo‘lni oldindan ko‘rishdir; ayyorlik esa boshqalarning ojiz joyidan foydalanib lahzalik manfaat ko‘zlashdir.",
+      "exampleRu": "Дальновидность — это предвидение верного пути; хитрость же — погоня за сиюминутной выгодой за счёт чужих слабостей.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_038",
+      "lemma": "cingöz",
+      "pos": "sıfat",
+      "uz": "pishiq, chaqqon-ayyor, ko‘zi pishgan (jonli so‘zlashuvda yarim hazil)",
+      "ru": "ушлый, продувной, сметливый (разг.)",
+      "exampleTr": "Pazarın bütün inceliklerini ezbere bilen cingöz esnaf, müşterinin hangi ürüne yöneldiğini ilk bakışta anlar.",
+      "exampleUz": "Bozorning barcha sir-asrorini yoddan biladigan pishiq savdogar xaridor qaysi molga qiziqqanini bir qarashda payqaydi.",
+      "exampleRu": "Ушлый торговец, знающий все тонкости рынка наперечёт, с первого взгляда понимает, к какому товару тянется покупатель.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_039",
+      "lemma": "yalın",
+      "pos": "sıfat",
+      "uz": "sodda va tiniq, ortiqcha bezaksiz, nafis soddalik (yuqori estetik ijobiy)",
+      "ru": "лаконичный, ясный, благородно простой (положит.)",
+      "exampleTr": "Usta yazarların yalın dili, görünüşteki sadeliğin ardında yıllarca süren bir arındırma ve titiz sözcük seçimi barındırır.",
+      "exampleUz": "Mohir yozuvchilarning tiniq-sodda tili tashqi soddalik ortida yillar davom etgan sayqallash va sinchkov so‘z tanlashni mujassam etadi.",
+      "exampleRu": "Ясный и лаконичный язык больших мастеров скрывает за видимой простотой годы оттачивания и кропотливого отбора слов.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_040",
+      "lemma": "yavan",
+      "pos": "sıfat",
+      "uz": "tuzsiz, zerikarli, ta’msiz va ruhan qashshoq (salbiy; «yalın»ning aksi)",
+      "ru": "пресный, безвкусный, плоский (отрицат.)",
+      "exampleTr": "Yalınlık derinliği koruyan bir duruluktur; buna karşılık yavan anlatım, bütün duygu ve imge zenginliğinden yoksun kuru bir metindir.",
+      "exampleUz": "Tiniq soddalik teranlikni saqlovchi musaffolikdir; ta’msiz bayon esa barcha tuyg‘u va obraz boyligidan mahrum quruq matndir.",
+      "exampleRu": "Лаконичность — это чистота, сберегающая глубину; напротив, пресное изложение — сухой текст, лишённый образности и чувства.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_041",
+      "lemma": "ağdalı",
+      "pos": "sıfat",
+      "uz": "og‘ir-jimjimador, haddan tashqari murakkab va sun’iy bezakli (salbiy uslub)",
+      "ru": "тяжеловесно-вычурный, напыщенный, велеречивый",
+      "exampleTr": "Eski terimleri yerli yersiz yığarak oluşturulan ağdalı üslup, düşünceyi derinleştirmek yerine okurla metin arasına duvar örer.",
+      "exampleUz": "Eski atamalarni o‘rinli-o‘rinsiz qalashtirib yaratilgan jimjimador uslub fikrni chuqurlashtirish o‘rniga o‘quvchi bilan matn orasiga devor tortadi.",
+      "exampleRu": "Тяжеловесно-вычурный стиль с неуместным нагромождением архаизмов не углубляет мысль, а возводит стену между текстом и читателем.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_042",
+      "lemma": "süslü",
+      "pos": "sıfat",
+      "uz": "bezakdor, chiroyli qilib ziynatlangan (kontekstga ko‘ra betaraf yoki biroz tanqidiy)",
+      "ru": "нарядный, цветистый, украшенный",
+      "exampleTr": "Süslü cümleler ilk anda kulağa hoş gelse de arkasında sağlam bir argüman yoksa dinleyici kısa sürede ilgisini yitirir.",
+      "exampleUz": "Bezakdor jumlalar dastlab quloqqa yoqimli eshitilsa-da, ortida pishiq dalil bo‘lmasa, tinglovchi tezda qiziqishini yo‘qotadi.",
+      "exampleRu": "Цветистые фразы поначалу ласкают слух, но без прочного аргумента за ними слушатель быстро теряет интерес.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_043",
+      "lemma": "süzmek",
+      "pos": "fiil",
+      "uz": "sinchiklab boshdan-oyoq ko‘zdan kechirmoq («bakmak»ning baholovchi nuansi)",
+      "ru": "оглядывать оценивающим взглядом, омеривать глазами",
+      "exampleTr": "Deneyimli editör, odaya giren genç yazarı birkaç saniye sessizce süzdükten sonra elindeki dosyayı yavaşça açtı.",
+      "exampleUz": "Tajribali muharrir xonaga kirgan yosh yozuvchini bir necha soniya indamay sinchiklab ko‘zdan kechirgach, qo‘lidagi jildni sekin ochdi.",
+      "exampleRu": "Опытный редактор несколько секунд молча оценивающе оглядел вошедшего молодого автора и лишь затем неспешно раскрыл папку.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_044",
+      "lemma": "göz gezdirmek",
+      "pos": "deyim",
+      "uz": "ko‘z yugurtirmoq, yuzaki tez qarab chiqmoq («incelemek»dan farqli)",
+      "ru": "пробежать глазами, бегло просмотреть",
+      "exampleTr": "Toplantıya girmeden önce elli sayfalık raporu ayrıntılı okuyamadığı için yalnızca özet bölümüne hızla göz gezdirdi.",
+      "exampleUz": "Yig‘ilishga kirishdan oldin ellik sahifalik hisobotni batafsil o‘qishga ulgurmagani uchun faqat xulosa qismiga tez ko‘z yugurtirdi.",
+      "exampleRu": "Не успев подробно прочесть пятидесятистраничный отчёт до совещания, он лишь бегло пробежал глазами резюме.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_045",
+      "lemma": "dik dik bakmak",
+      "pos": "ifade",
+      "uz": "qattiq tikilib qaramoq (norozilik, tahdid yoki sinovchan keskin nigoh)",
+      "ru": "пристально и вызывающе смотреть в упор",
+      "exampleTr": "Salondaki sessizliği bozan yersiz şakaya karşılık konuşmacı hiçbir şey demeden soru sorana dik dik baktı.",
+      "exampleUz": "Zaldagi sukunatni buzgan o‘rinsiz hazilga javoban notiq hech narsa demasdan savol beruvchiga qattiq tikilib qaradi.",
+      "exampleRu": "В ответ на неуместную шутку, нарушившую тишину зала, докладчик молча пристально посмотрел в упор на вопрошавшего.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_046",
+      "lemma": "afallamak",
+      "pos": "fiil",
+      "uz": "hang-mang bo‘lib qolmoq, esankirab dovdiramoq (jonli-ifodali hayrat)",
+      "ru": "опешить, остолбенеть от неожиданности",
+      "exampleTr": "Hiç beklemediği bir anda eski meslektaşını karşı masada görünce birkaç saniyeliğine büsbütün afalladı.",
+      "exampleUz": "Hech kutmagan paytida eski hamkasbini qarshi stolda ko‘rib qolgach, bir necha soniyaga butunlay esankirab qoldi.",
+      "exampleRu": "Увидев в самый неожиданный момент бывшего коллегу за соседним столиком, он на несколько секунд совершенно опешил.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_047",
+      "lemma": "hayrete düşmek",
+      "pos": "ifade",
+      "uz": "hayratga tushmoq, lol qolmoq (rasmiyroq va salmoqli hayrat)",
+      "ru": "прийти в изумление, поразиться",
+      "exampleTr": "Arşivde on yedinci yüzyıla ait eksiksiz bir sözlük taslağına rastlayan dil bilimciler büyük bir hayrete düştü.",
+      "exampleUz": "Arxivda o‘n yettinchi asrga oid to‘liq lug‘at qo‘lyozmasiga duch kelgan tilshunoslar qattiq hayratga tushdi.",
+      "exampleRu": "Обнаружив в архиве полный черновик словаря семнадцатого века, лингвисты пришли в глубочайшее изумление.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_048",
+      "lemma": "donup kalmak",
+      "pos": "deyim",
+      "uz": "qotib qolmoq, karaxt bo‘lib harakatdan to‘xtamoq (kuchli shok)",
+      "ru": "застыть на месте, оцепенеть",
+      "exampleTr": "Açıklanan ani istifa kararını duyunca toplantı odasındaki herkes bir anlığına olduğu yerde donup kaldı.",
+      "exampleUz": "E’lon qilingan kutilmagan iste’fo qarorini eshitgach, majlislar xonasidagi hamma bir lahza turgan joyida qotib qoldi.",
+      "exampleRu": "Услышав о внезапной отставке, все присутствующие в переговорной на мгновение застыли в оцепенении.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_049",
+      "lemma": "hiddetlenmek",
+      "pos": "fiil",
+      "uz": "g‘azabga minmoq, darg‘azab bo‘lmoq («kızmak»dan ancha kuchli va adabiy)",
+      "ru": "прийти в ярость, вспылить (высок.)",
+      "exampleTr": "Haksız suçlamalar karşısında önce sakinliğini korusa da belgelerin çarpıtıldığını görünce ister istemez hiddetlendi.",
+      "exampleUz": "Noo‘rin ayblovlar oldida avvaliga vazminligini saqlagan bo‘lsa-da, hujjatlar buzib ko‘rsatilganini ko‘rgach, beixtiyor darg‘azab bo‘ldi.",
+      "exampleRu": "Сначала он сохранял хладнокровие перед несправедливыми упрёками, но, увидев подтасовку документов, невольно пришёл в ярость.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_050",
+      "lemma": "içerlemek",
+      "pos": "fiil",
+      "uz": "ich-ichidan ranjimoq, tashqariga chiqarmay dilda og‘rinmoq",
+      "ru": "затаить обиду, болезненно воспринять в душе",
+      "exampleTr": "Emeğinin raporda anılmamasına açıkça tepki göstermedi; ancak bu vefasızlığa derinden içerlediği ses tonundan anlaşılıyordu.",
+      "exampleUz": "Mehnatining hisobotda tilga olinmaganiga ochiq e’tiroz bildirmadi; biroq bu bevafolikdan ich-ichidan qattiq ranjigani ovoz ohangidan sezilib turardi.",
+      "exampleRu": "Он не высказал открытого недовольства тем, что его труд не упомянули в отчёте; однако по тону было ясно, что в душе он глубоко уязвлён.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_051",
+      "lemma": "gücenmek",
+      "pos": "fiil",
+      "uz": "ko‘ngli qolmoq, nozik xafa bo‘lmoq (hurmat yoki e’tibor yetishmaganda)",
+      "ru": "обидеться, почувствовать себя задетым (деликатно)",
+      "exampleTr": "Lütfen sözlerime gücenmeyin; amacım emeğinizi küçümsemek değil, metnin daha güçlü çıkmasına katkıda bulunmaktır.",
+      "exampleUz": "Iltimos, so‘zlarimdan ko‘nglingiz og‘rimasin; maqsadim mehnatingizni kamsitish emas, matnning yanada kuchli chiqishiga hissa qo‘shishdir.",
+      "exampleRu": "Пожалуйста, не обижайтесь на мои слова; моя цель — не принизить ваш труд, а помочь тексту стать ещё сильнее.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_052",
+      "lemma": "darılmak",
+      "pos": "fiil",
+      "uz": "xafa bo‘lmoq, arazlamoq (yaqin kishilar orasida ko‘ngil og‘rishi)",
+      "ru": "обидеться, рассердиться (в близком кругу)",
+      "exampleTr": "«Darılmak» çoğu kez yakın ilişkilerde geçici bir kırgınlığı anlatırken «küsmek» iletişimi bütünüyle kesme noktasına işaret eder.",
+      "exampleUz": "«Darılmak» ko‘pincha yaqin munosabatlardagi o‘tkinchi xafagarchilikni bildirsa, «küsmek» muloqotni butunlay uzish darajasiga ishora qiladi.",
+      "exampleRu": "Если darılmak чаще описывает временную обиду между близкими, то küsmek указывает на полный разрыв общения.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_053",
+      "lemma": "küsmek",
+      "pos": "fiil",
+      "uz": "arazlab gaplashmay qo‘ymoq, mutlaqo yuz o‘girmoq",
+      "ru": "разобидеться и перестать общаться, надуться",
+      "exampleTr": "Eleştiriye dayanamayıp topluluğa küsmek yerine farklı görüşleri olgunlukla tartmak çok daha yapıcı bir tutumdur.",
+      "exampleUz": "Tanqidni ko‘tara olmay jamoaga arazlab gaplashmay qo‘yish o‘rniga turli qarashlarni vazminlik bilan muhokama qilish ancha konstruktiv yondashuvdir.",
+      "exampleRu": "Вместо того чтобы, не выдержав критики, обидеться и замкнуться от сообщества, куда конструктивнее зрело взвесить разные мнения.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_054",
+      "lemma": "alçak gönüllü",
+      "pos": "sıfat",
+      "uz": "kamtarin, dilkash-kamtar (o‘zini ulug‘lamaydigan, samimiy ijobiy)",
+      "ru": "скромный, смиренный, без тени высокомерия",
+      "exampleTr": "Uluslararası ödüller kazanmış olmasına karşın genç öğrencilerini eşit bir meslektaş gibi dinleyen son derece alçak gönüllü bir bilim insanıydı.",
+      "exampleUz": "Xalqaro mukofotlarga sazovor bo‘lganiga qaramay, yosh talabalarini teng hamkasbdek tinglaydigan nihoyatda kamtarin olim edi.",
+      "exampleRu": "Несмотря на международные премии, он оставался удивительно скромным учёным, слушавшим молодых студентов как равных коллег.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_055",
+      "lemma": "mütevazı",
+      "pos": "sıfat",
+      "uz": "kamtar, sodda, dabdabasiz («mütevazi» — parallel so‘zi bilan adashtirmang!)",
+      "ru": "скромный, непритязательный (не путать с mütevazi — параллельный)",
+      "exampleTr": "Büyük iddialarla değil, mütevazı bir bütçeyle yola çıkan dergi, kısa sürede ülkenin en saygın kültür platformuna dönüştü.",
+      "exampleUz": "Katta da’volar bilan emas, kamtarona byudjet bilan yo‘lga chiqqan jurnal qisqa muddatda mamlakatning eng nufuzli madaniyat maydoniga aylandi.",
+      "exampleRu": "Журнал, начавший путь без громких амбиций и со скромным бюджетом, вскоре превратился в самую авторитетную культурную площадку страны.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_056",
+      "lemma": "kibirli",
+      "pos": "sıfat",
+      "uz": "kibrli, mag‘rur-dimog‘dor, boshqalarni past ko‘ruvchi (keskin salbiy)",
+      "ru": "высокомерный, надменный, кичливый",
+      "exampleTr": "Kendine güvenen bir uzman ile muhatabını küçümseyen kibirli bir konuşmacı arasındaki fark, kullanılan üslupta derhâl hissedilir.",
+      "exampleUz": "O‘ziga ishongan mutaxassis bilan suhbatdoshini past ko‘radigan kibrli notiq o‘rtasidagi farq qo‘llangan uslubda darhol seziladi.",
+      "exampleRu": "Разница между уверенным экспертом и надменным оратором, принижающим собеседника, мгновенно ощущается в стиле речи.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_057",
+      "lemma": "mağrur",
+      "pos": "sıfat",
+      "uz": "viqorli-mag‘rur (ba’zan g‘ururli va ulug‘vor, ba’zan takabbur; ikki qirrali nuans)",
+      "ru": "горделивый, величавый; порой надменный (амбивалентный оттенок)",
+      "exampleTr": "Tarihî köprü, yüzyıllardır kentin iki yakasını birbirine bağlayan mağrur bir anıt gibi dimdik ayakta duruyor.",
+      "exampleUz": "Tarixiy ko‘prik asrlardan beri shaharning ikki qirg‘og‘ini tutashtirib turgan mag‘rur va viqorli obidadek qad rostlab turibdi.",
+      "exampleRu": "Исторический мост величественно возвышается, словно горделивый памятник, столетиями соединяющий два берега города.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_058",
+      "lemma": "ukala",
+      "pos": "sıfat",
+      "uz": "bilag‘onlik qiluvchi, o‘zini aqlli ko‘rsatib g‘ashga teguvchi (salbiy)",
+      "ru": "зазнайка, умничающий всезнайка",
+      "exampleTr": "Her tartışmada karşısındakine ders verir gibi konuşan ukala üslup, haklı bir argümanın bile ikna gücünü sıfıra indirir.",
+      "exampleUz": "Har bahsda suhbatdoshiga dars bergandek gapiradigan bilag‘onona uslub hatto haqli dalilning ham ishontirish kuchini nolga tushiradi.",
+      "exampleRu": "Поучительная манера всезнайки в любом споре сводит к нулю убедительность даже самого справедливого аргумента.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_059",
+      "lemma": "zarif",
+      "pos": "sıfat",
+      "uz": "nafis, nozik didli, nazokatli",
+      "ru": "изящный, утончённый, элегантный",
+      "exampleTr": "Yazar, sert bir toplumsal eleştiriyi bile okuru incitmeyen son derece zarif bir metaforla dile getirmeyi başarıyor.",
+      "exampleUz": "Yozuvchi hatto keskin ijtimoiy tanqidni ham o‘quvchini ranjitmaydigan nihoyatda nafis metafora bilan ifodalay oladi.",
+      "exampleRu": "Автору удаётся облечь даже острую социальную критику в удивительно изящную метафору, не ранящую читателя.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_060",
+      "lemma": "incelikli",
+      "pos": "sıfat",
+      "uz": "nozik ishlangan, tafsilot va nuansga boy",
+      "ru": "тонкий, нюансированный, деликатный",
+      "exampleTr": "Bu çeviriyi benzerlerinden ayıran temel nitelik, kaynak metindeki mizahı koruyan incelikli sözcük tercihleridir.",
+      "exampleUz": "Ushbu tarjimani o‘xshashlaridan ajratib turuvchi asosiy fazilat asl matndagi yumorni saqlab qolgan nozik so‘z tanlovlaridir.",
+      "exampleRu": "Главное достоинство этого перевода — тонкий выбор слов, сберегающий юмор исходного текста.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_061",
+      "lemma": "kaba saba",
+      "pos": "sıfat",
+      "uz": "qo‘pol-dag‘al, sayqallanmagan, noziklikdan yiroq",
+      "ru": "грубоватый, топорный, неотесанный",
+      "exampleTr": "İnce bir ironiyi kaba saba bir hakarete dönüştüren aceleci çeviri, eserin bütün estetik değerini gölgeledi.",
+      "exampleUz": "Nozik kinoyani qo‘pol haqoratga aylantirib qo‘ygan shoshma-shoshar tarjima asarning barcha estetik qiymatiga soya soldi.",
+      "exampleRu": "Поспешный перевод, превративший тонкую иронию в топорное оскорбление, затмил всю эстетическую ценность произведения.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_062",
+      "lemma": "yozlaşmak",
+      "pos": "fiil",
+      "uz": "aynish, asl mohiyatini yo‘qotib buzilmoq, tanazzulga yuz tutmoq",
+      "ru": "вырождаться, деградировать, утрачивать подлинную суть",
+      "exampleTr": "İçeriği boşaltılarak tüketim sloganına indirgenen her kavram, zamanla ilk anlamını yitirip kaçınılmaz biçimde yozlaşır.",
+      "exampleUz": "Mazmuni bo‘shatilib iste’mol shioriga tushirib qo‘yilgan har bir tushuncha vaqt o‘tib asl ma’nosini yo‘qotadi va muqarrar ayniydi.",
+      "exampleRu": "Любое понятие, выхолощенное и сведённое к рекламному слогану, со временем теряет исходный смысл и неизбежно вырождается.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_08_063",
+      "lemma": "bayağılaşmak",
+      "pos": "fiil",
+      "uz": "sayozlashib siyqasi chiqmoq, dag‘al va didsiz tus olmoq",
+      "ru": "опошляться, становиться вульгарным и тривиальным",
+      "exampleTr": "Özgün benzetmeler aşırı tekrar edildiğinde bütün etkisini kaybeder ve kısa sürede bayağılaşarak klişeye dönüşür.",
+      "exampleUz": "O‘ziga xos o‘xshatishlar haddan tashqari takrorlanganda butun ta’sirini yo‘qotadi va tezda siyqasi chiqib qolipga aylanadi.",
+      "exampleRu": "При чрезмерном повторении оригинальные сравнения теряют всякую силу и быстро опошляются, превращаясь в клише.",
+      "topic": "Nozik sinonimik farqlar (nüans sözlüğü) va konnotativ bo‘yoqdorlik",
+      "cefrLevel": "C2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_c2_08_1",
+      "front": "Duygu değeri",
+      "ipa": "[duy-GU de-e-ri]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Emotsional-konnotativ bo‘yoq (so‘zning ijobiy, salbiy yoki kinoyali hissiy yuklamasi)",
+      "backRu": "Эмоционально-оценочная коннотация слова",
+      "example": "Sözlükte aynı düz anlamı paylaşan iki kelime, bağlam içinde bambaşka bir duygu değeri taşıyabilir.",
+      "exampleUz": "Lug‘atda bir xil denotativ ma’noga ega ikki so‘z kontekst ichida butunlay boshqa hissiy-konnotativ bo‘yoq tashishi mumkin.",
+      "exampleRu": "Два слова с одинаковым прямым значением в словаре могут нести совершенно разную эмоциональную коннотацию в контексте."
+    },
+    {
+      "id": "fc_tr_c2_08_2",
+      "front": "Gıpta",
+      "ipa": "[gıp-TA]",
+      "partOfSpeech": "isim",
+      "backUz": "Havas, yomon niyatsiz ijobiy qoyil qolish («haset»ning ziddi)",
+      "backRu": "Белая зависть, светлое восхищение (в отличие от злобной `haset`)",
+      "example": "Meslektaşının başarısına haset etmek yerine ona içtenlikle gıpta etmesi olgunluğunu gösteriyordu.",
+      "exampleUz": "Hamkasbining muvaffaqiyatiga hasad qilish o‘rniga unga samimiy havas qilishi uning yetukligini ko‘rsatardi.",
+      "exampleRu": "То, что он искренне восхищался успехом коллеги вместо чёрной зависти, выдавало его зрелость."
+    },
+    {
+      "id": "fc_tr_c2_08_3",
+      "front": "Sebatkâr",
+      "ipa": "[se-bat-KÂ:R]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Sabotli, chidam va izchillik bilan qat’iyat ko‘rsatuvchi (yuksak ijobiy; «inatçı»dan farqli)",
+      "backRu": "Стойкий, упорный, непоколебимый (высокая похвала, в отличие от `inatçı`)",
+      "example": "Yıllar süren arşiv taramalarını yarıda bırakmayan sebatkâr araştırmacı nihayet kayıp el yazmasını buldu.",
+      "exampleUz": "Yillar davom etgan arxiv qidiruvlarini yarim yo‘lda tashlamagan sabotli tadqiqotchi nihoyat yo‘qolgan qo‘lyozmani topdi.",
+      "exampleRu": "Стойкий исследователь, не бросивший многолетние архивные поиски, наконец нашёл утраченную рукопись."
+    },
+    {
+      "id": "fc_tr_c2_08_4",
+      "front": "Ferasetli",
+      "ipa": "[fe-ra:-set-Lİ]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Farosatli, ziyrak, nozik belgilardan mohiyatni ilg‘ovchi (ijobiy; «kurnaz»dan farqli)",
+      "backRu": "Проницательный, тонко чувствующий суть вещей (в отличие от корыстного `kurnaz`)",
+      "example": "Ferasetli bir editör, metindeki tek bir kırık geçişten bütün bölümün kurgusal zayıflığını hemen sezer.",
+      "exampleUz": "Ziyrak muharrir matndagi bittagina uzuq o‘tishdan butun bobning kompozitsion zaifligini darhol payqaydi.",
+      "exampleRu": "Проницательный редактор по одному неудачному переходу сразу улавливает композиционную слабость всей главы."
+    },
+    {
+      "id": "fc_tr_c2_08_5",
+      "front": "Yalın",
+      "ipa": "[ya-LIN]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Sodda va tiniq, ortiqcha bezaksiz nafis soddalik (yuksak estetik maqtov; «yavan» emas!)",
+      "backRu": "Изящно простой, ясный, лишённый лишних украшений (похвала, антоним `yavan`)",
+      "example": "Yazarın süssüz ama çarpıcı yalın anlatımı, gereksiz sıfat yığınlarından çok daha derin bir etki bırakıyor.",
+      "exampleUz": "Yozuvchining bezaksiz, ammo ta’sirchan nafis sodda bayoni keraksiz sifat uyumlaridan ancha chuqurroq ta’sir qoldiradi.",
+      "exampleRu": "Ясное, лишённое украшательств повествование автора производит куда более глубокое впечатление, чем нагромождение эпитетов."
+    },
+    {
+      "id": "fc_tr_c2_08_6",
+      "front": "Ağdalı",
+      "ipa": "[a:-da-LI]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Og‘ir-jimjimador, haddan tashqari murakkab va sun’iy bezakli (salbiy uslubiy baho)",
+      "backRu": "Тяжеловесно-вычурный, искусственно перегруженный украшениями (критическая оценка стиля)",
+      "example": "Eski tamlamalarla dolu ağdalı bir dil kullanmak yerine çağdaş okura ulaşan duru bir üslup seçti.",
+      "exampleUz": "Eski tarkiblar bilan to‘la og‘ir-jimjimador til qo‘llash o‘rniga zamonaviy kitobxonga yetib boruvchi tiniq uslubni tanladi.",
+      "exampleRu": "Вместо вычурного, перегруженного архаичными оборотами языка он выбрал прозрачный слог, близкий современному читателю."
+    },
+    {
+      "id": "fc_tr_c2_08_7",
+      "front": "İçerlemek",
+      "ipa": "[i-çer-le-MEK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Ich-ichidan ranjimoq, tashqariga chiqarmay dilda og‘rinmoq (`-e içerlemek`)",
+      "backRu": "Молча затаить обиду, внутренне уязвиться (`-e içerlemek`)",
+      "example": "Toplantıda emeğinin anılmamasına dışarıdan sessiz kalsa da içten içe fena hâlde içerledi.",
+      "exampleUz": "Majlisda mehnati tilga olinmaganiga tashqaridan jim qolgan bo‘lsa-da, ich-ichidan qattiq ranjidi.",
+      "exampleRu": "Хотя внешне он смолчал, когда на совещании не упомянули его вклад, в глубине души он сильно обиделся."
+    },
+    {
+      "id": "fc_tr_c2_08_8",
+      "front": "Mütevazı",
+      "ipa": "[mü-te-va:-ZI]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Kamtar, sodda, dabdabasiz (oxirida qalin «ı»! «mütevazi» — parallel so‘zi bilan adashtirmang)",
+      "backRu": "Скромный, непритязательный (с твёрдой «ı» на конце; не путать с `mütevazi` — параллельный)",
+      "example": "Alanında uluslararası otorite olmasına rağmen öğrencileriyle her zaman son derece mütevazı bir tonda sohbet eder.",
+      "exampleUz": "O‘z sohasida xalqaro nufuzga ega bo‘lishiga qaramay, talabalari bilan doim nihoyatda kamtarona ohangda suhbatlashadi.",
+      "exampleRu": "Несмотря на международный авторитет в своей области, со студентами он всегда беседует в предельно скромном тоне."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_c2_08_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Yayın Yönetmeni: Yeni çevirmen «ferasetli ve tutumlu» devlet adamını «kurnaz ve eli sıkı» diye çevirmiş; sizce yalnızca birkaç kelime değiştiği için anlam yine de korunmuş sayılmaz mı?",
+        "Baş Editör: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Tahririyat yig‘ilishida denotativ o‘xshashlik konnotativ xatoni oqlamasligini C2 leksikografik aniqlik bilan isbotlovchi eng kuchli javobni tanlang:",
+      "textRu": "Выберите наиболее убедительный ответ главного редактора уровня C2, доказывающий, что денотативная близость не оправдывает коннотативного искажения:",
+      "options": [
+        "Kesinlikle hayır; bu iki çift düz anlam komşusu olsa da duygu değeri bakımından taban tabana zıttır: «Ferasetli» ile «tutumlu» basiretli bir erdemi yüceltirken «kurnaz» çıkarcı bir hesapçılığı, «eli sıkı» ise alaylı bir cimriliği fısıldayarak metnin tüm etik tonunu bozar.",
+        "Haklısınız çünkü sözlüklerde bu sözcükler birbirinin karşılığı olarak geçer; okur zaten bağlamdan olumlu mu olumsuz mu olduğunu kendi kendine tahmin edecektir.",
+        "Bence «eli sıkı» yerine «hasis» yazarsak daha edebî ve yüceltici bir üslup yakalamış oluruz; «kurnaz» ise her zaman «ferasetli»den daha saygın bir sıfattır.",
+        "Aslında her iki sıfat grubu da bütünüyle yansızdır; yalnızca Arapça kökenli sözcüklerin öztürkçeye çevrilmesi yeterlidir."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variant `düz anlam` vs `duygu değeri` ni aniq farqlab, `ferasetli/tutumlu` (ulug‘lovchi) bilan `kurnaz/eli sıkı` (salbiy/kinoyali) o‘rtasidagi etik-konnotativ jarlikni benuqson ochadi.",
+      "explanationRu": "1-й вариант точно противопоставляет `düz anlam` и `duygu değeri`, раскрывая этико-оценочную пропасть между `ferasetli/tutumlu` и `kurnaz/eli sıkı`.",
+      "explanations": [
+        "To‘g‘ri! C2 tahririy tahlil va konnotativ kontrast talabiga 100% mos.",
+        "Matnning baholovchi ohangini buzishni «o‘quvchi o‘zi taxmin qiladi» deb oqlash professional tahririyatga zid.",
+        "`hasis` ulug‘lovchi emas, aksincha eng keskin salbiy ayblovdir; `kurnaz` ham `ferasetli` dan hurmatliroq emas.",
+        "Bu sifatlarning birortasi neytral (`yansız`) emas — barchasi kuchli `değer yüklü` birliklardir."
+      ]
+    },
+    {
+      "id": "q_tr_c2_08_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "hard",
+      "text": "Bir xil ma’no maydonidagi nozik turkcha nuans so‘zlarini ularning aniq konnotativ ta’rifi bilan juftlang:",
+      "textRu": "Сопоставьте тонкие турецкие нюансные слова с их точными коннотативными определениями:",
+      "options": [],
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "yalın",
+          "right": "ortiqcha bezaksiz nafis soddalik (yuksak estetik maqtov)"
+        },
+        {
+          "id": "p2",
+          "left": "yavan",
+          "right": "tuzsiz, ruhsiz va zerikarli uslub (salbiy tanqid)"
+        },
+        {
+          "id": "p3",
+          "left": "ağdalı",
+          "right": "sun’iy bezakli, haddan tashqari og‘ir-jimjimador bayon"
+        },
+        {
+          "id": "p4",
+          "left": "pervasız",
+          "right": "oqibatini o‘ylamay surbetlarcha va me’yorsiz dadil (salbiy)"
+        }
+      ],
+      "explanation": "`yalın` = nafis tiniq soddalik (ijobiy), `yavan` = ta’msiz/zerikarli (salbiy), `ağdalı` = og‘ir-jimjimador (salbiy), `pervasız` = oqibatga parvosiz bebosh dadillik (salbiy).",
+      "explanationRu": "`yalın` — изящная простота, `yavan` — пресность и сухость, `ağdalı` — тяжеловесная вычурность, `pervasız` — безрассудная дерзость."
+    },
+    {
+      "id": "q_tr_c2_08_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Quyidagi tarixiy ma’no siljishi (`anlam iyileşmesi`, `anlam kötüleşmesi`, `anlam daralması`, `anlam genişlemesi`) juftliklaridan qaysi biri ilmiy-leksikografik jihatdan 100% to‘g‘ri tasniflangan?",
+      "textRu": "Какая классификация исторических сдвигов значения (`anlam iyileşmesi / kötüleşmesi / daralması / genişlemesi`) на 100% верна с лексикографической точки зрения?",
+      "options": [
+        "`yavuz` — anlam iyileşmesi; `canavar` va `ukala` — anlam kötüleşmesi; `oğlan` va `erik` — anlam daralması; `yanaşmak` — anlam genişlemesi",
+        "`canavar` — anlam iyileşmesi; `yavuz` — anlam kötüleşmesi; `yanaşmak` — anlam daralması; `erik` — anlam genişlemesi",
+        "`ukala` — anlam iyileşmesi; `emek` — anlam kötüleşmesi; `yıldız` — anlam daralması; `oğlan` — anlam genişlemesi",
+        "`erik` — anlam iyileşmesi; `yanaşmak` — anlam kötüleşmesi; `yavuz` — anlam daralması; `canavar` — anlam genişlemesi"
+      ],
+      "correctIndex": 0,
+      "explanation": "`yavuz` («yomon» → «jasur/sara»: melioratsiya), `canavar/ukala` («jonli/oqillar» → «mahluq/bilag‘on»: peyoratsiya), `oğlan/erik` (torayish), `yanaşmak` (dengizchilikdan umumiy nutqqa kengayish).",
+      "explanationRu": "`yavuz` — мелиорация, `canavar/ukala` — пейорация, `oğlan/erik` — сужение, `yanaşmak` — расширение значения.",
+      "explanations": [
+        "To‘g‘ri! To‘rtala tarixiy semantik jarayon turk tarixiy leksikologiyasiga 100% mos.",
+        "Barcha to‘rt yo‘nalish teskari almashtirib yuborilgan.",
+        "`ukala` keskin peyoratsiyaga, `emek` esa aksincha melioratsiyaga uchragan.",
+        "`erik` ma’no torayishining, `canavar` esa ma’no pasayishining klassik misolidir."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_c2_08_reinf",
+    "skillDomain": "vocab",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Kichik bir e’tiborsizlik tufayli ich-ichidan ranjigan, ammo g‘azablanmay vazminligini saqlagan; shuningdek boshqalarning yutug‘iga hasad emas, samimiy havas qiladigan inson» tasviriga qaysi turkcha gap eng nozik va aniq mos tushadi?",
+    "textRu": "Закрепление: какое турецкое предложение наиболее тонко передаёт описание человека, который молча уязвился, но не вспылил, и испытывает к успехам других белую, а не чёрную зависть?",
+    "options": [
+      "Bu inceliksiz söze içten içe içerlemesine karşın hiç hiddetlenmedi; kaldı ki başkalarının başarısına haset beslemeyen, yalnızca gıpta eden mütevazı bir insandı.",
+      "Bu inceliksiz sözden dolayı anında küstü ve dik dik bakarak donup kaldı; üstelik herkesin başarısına haset eden kurnaz ve mütevazi biriydi.",
+      "Bu kaba saba söze göz gezdirerek afalladı; zaten son derece hasis, savurgan ve ağdalı bir mizacı vardı.",
+      "Bu söze yavan bir biçimde darıldı ve pervasızca hiddetlenerek çevresindekileri tepeden tırnağa süzdü."
+    ],
+    "correctIndex": 0,
+    "explanation": "1-variantda barcha nuanslar benuqson jamlangan: `içerlemek` (ichdan ranjish), `hiddetlenmemek` (g‘azabga minmaslik), `haset beslememek / gıpta etmek` (hasadsiz havas) va `mütevazı` (kamtar).",
+    "explanationRu": "1-й вариант безупречно соединяет все нюансы: `içerlemek`, `hiddetlenmemek`, контраст `haset / gıpta` и `mütevazı`.",
+    "explanations": [
+      "To‘g‘ri! Barcha hissiy va axloqiy nuanslar aniq turkcha ekvivalentlari bilan berilgan.",
+      "`küsmek`, `dik dik bakmak`, `haset`, `kurnaz` va `mütevazi` (parallel) berilgan ta’rifga butunlay zid.",
+      "`hasis` (xasis) va `savurgan` (isrofgar) o‘zaro zid sifatlar bo‘lib, kontekstga ham tushmaydi.",
+      "`pervasızca hiddetlenmek` vazminlikka mutlaqo qarshi."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "süzmek",
+      "turkishMeaningUz": "birovni boshdan-oyoq sinchiklab, baholovchan nigoh bilan ko‘zdan kechirmoq (shuningdek suyuqlikni suzgichdan o‘tkazmoq)",
+      "turkishMeaningRu": "оценивающе оглядеть кого-либо с ног до головы (также процедить жидкость)",
+      "uzbekLookalike": "suzmoq (suvda suzmoq)",
+      "uzbekMeaning": "suvda suzmoq (TR: `yüzmek`) yoki ovqatni kosaga suzmoq (TR: `servis etmek / koymak`)",
+      "exampleTr": "Eleştirmen, salona giren genç yazarı tepeden tırnağa sessizce süzdü."
+    },
+    {
+      "turkish": "darılmak",
+      "turkishMeaningUz": "yaqin kishidan ko‘ngli og‘rib xafa bo‘lmoq, arazlamoq (`-e darılmak`)",
+      "turkishMeaningRu": "обидеться на близкого человека (`-e darılmak`)",
+      "uzbekLookalike": "toraymoq / qisqarmoq",
+      "uzbekMeaning": "tor holga kelmoq (TR: `daralmak`, masalan `anlam daralması`)",
+      "exampleTr": "Doğum gününe çağrılmadığı için eski dostuna biraz darıldı ama küsmeyecek kadar olgundu."
+    },
+    {
+      "turkish": "ukala",
+      "turkishMeaningUz": "bilag‘onlik qiluvchi, o‘zini aqlli ko‘rsatib g‘ashga teguvchi (keskin salbiy peyoratsiya)",
+      "turkishMeaningRu": "всезнайка, заносчивый умник (резкая пейорация от араб. «мудрецы»)",
+      "uzbekLookalike": "uqalo / oqillar",
+      "uzbekMeaning": "klassik adabiyotda dono, aqlli kishilar (TR ijobiy muqobili: `bilge / ferasetli`)",
+      "exampleTr": "Konuyu gerçekten bilen insanlar ukala bir edayla değil, son derece mütevazı bir üslupla konuşur."
+    }
+  ],
+  "coversAuditGaps": [
+    "C2 synonymy and connotative nuance mastery (duygu değeri vs düz anlam, evaluative scales across frugality, perseverance, courage, grief, offense, intellect, and style)",
+    "Diachronic semantic shift taxonomy (anlam iyileşmesi, kötüleşmesi, daralması, genişlemesi), orthography/register traps (mütevazı vs mütevazi), and Uzbek-Turkish C2 false-friend disambiguation (süzmek, darılmak, ukala)"
+  ],
+  "culturalNoteUz": "Turk adabiy an’anasida so‘zning nozik ta’mi va `duygu değeri` ga e’tibor XX asrda Nurullah Ataç va Ahmet Hamdi Tanpınar esselaridan boshlab zamonaviy tahririyat madaniyatigacha muhim mezon bo‘lib kelmoqda. Ayniqsa öztürkçe va klassik arab-fors juftliklari (`yalın / sade`, `savurgan / müsrif`, `alçak gönüllü / mütevazı`, `üzüntü / keder / elem / yeis`) bir-birini yo‘q qilmaydi, balki yozuvchiga har bir hissiy va uslubiy tovlanishni zargarona aniqlik bilan chizish imkonini beradi.",
+  "culturalNoteRu": "В турецкой литературной традиции чуткость к коннотации (`duygu değeri`) со времён эссе Нуруллаха Атача и Ахмеда Хамди Танпынара остаётся мерилом культуры речи. Сосуществование тюркских и классических арабо-персидских дублетов (`savurgan / müsrif`, `alçak gönüllü / mütevazı`, `üzüntü / keder / elem / yeis`) позволяет авторам и переводчикам ювелирно передавать мельчайшие оттенки мысли и стиля.",
+  "reviewStatus": "published"
+}
