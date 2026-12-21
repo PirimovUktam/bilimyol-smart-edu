@@ -53,6 +53,31 @@
 - **Joriy jami ko‘rsatkichlar:** `25` modul (`7` core + `18` kengaytma), `179` dars (`172` o‘quv + `7` sinov), `1 889` noyob savol (`453` rich), `1 232` flashcard, `7 200` yangi unikal kengaytma lug‘ati (`+ 139` core = `7 339`, `0` dublikat), `1 939` media fayl (`307` bundled + `1 632` masofaviy MP3), `10` Dart part, `54` expansion SQL batch, `179/179` `humanReviewStatus: "pending"` (`totalAiFindingsFixed: 1 040`).
 - **Batch 3 Yakuniy QA:** `16/16` QA darvozasi, Web (`typecheck`, `oxlint`, `vitest 81/81 · 566/566`, `vite build 15.51s`, `roadmap-index` `81.70 kB` gzip) va Flutter (`flutter analyze --no-pub` 0 xato, `flutter test --no-pub` barcha testlar o‘tdi) 100% muvaffaqiyatli tasdiqlandi.
 
+### 6. Batch 4 — TYS Mock #2/#3, 36-Savollik A1–C2 Placement va Produktiv Bosqich Nazorati — YAKUNLANDI
+- **Commitlar:**
+  - `f41264a`: `tr_tys_b` (`4` strategiya darsi + `lesson_tr_tys_mock_02` 180 daqiqalik 2-TYS mock, `120` unikal lug‘at, grafik/jadval Task 1 + akademik esse, `10` ta ko‘p-spiker audio).
+  - `b20e84f`: `tr_tys_c` (`4` strategiya darsi + `lesson_tr_tys_mock_03` 180 daqiqalik 3-TYS mock, `120` unikal lug‘at, B2 vs C1 chegara strategiyasi, `10` ta ko‘p-spiker audio).
+  - `9c07af1`: `placement.json` (`18 → 36` savol, aniq `6` ko‘nikma × `6` CEFR daraja `A1–C2`, `audio_tr_place_04..06`), `assessments.json` (`12` ta produktiv `writing_prompt` + `speaking_prompt` topshirig‘i `a1_99..c2_99` da), `6` ta asosiy core `writing_prompt` darsida majburiy `minWords` (`80/120/140/180/220/125`), Web (`TurkishCefrPlacement.ts`) va Flutter (`skill_scoring_engine.dart`) da C2 chiqishi va `upToAcc` tier-dilution tuzatishi.
+- **Yakuniy jamlanma ko‘rsatkichlar (`9c07af1`):** `27` modul (`7` core + `20` kengaytma), `189` dars (`180` o‘quv + `6` bosqich sinovi + `3` TYS mock), `2 169` noyob savol (`505` rich interaktiv), `1 296` flashcard, `7 440` yangi unikal kengaytma lug‘ati (`+ 139` core = `7 579`, `0` dublikat), `36` placement savoli, `2 058` media aktiv (`307` bundled + `1 751` masofaviy MP3), `10` Dart part, `62` ta `2026122010*.sql` kengaytma migratsiyasi (`< 700 KB`), `189/189` `humanReviewStatus: "pending"` (`totalAiFindingsFixed: 1 106`).
+
+### 7. 5-bosqich — Yakuniy CEFR Auditi, To‘liq QA, Staging Migratsiya va Production Chiqarish Rejasi — YAKUNLANDI
+- **CEFR qamrov qayta auditi:** `content/turkish/cefr-coverage.json` (`v2.0.0`) va `docs/turkish/CEFR_COVERAGE_AUDIT.md` (o‘zbek tilida) barcha `27` modul / `189` dars / `7 579` unikal lug‘at / `61 518` so‘z o‘qish / `573.68` daq asosiy tinglash / `162` ta `minWords` majburiy yozma vazifa / `3` ta 180 daqiqalik TYS mock / `36` ta A1–C2 placement asosida dasturiy qayta hisoblandi (`~19% → ~84%` tuzilgan mustaqil qamrov, barcha halol chegaralar va `189/189 humanReviewStatus: "pending"` ochiq qayd etilgan).
+- **UI/Responsive tuzatishlar (`src/features/roadmap/RoadmapView.tsx`):** Eskirgan `"7 modul"` sarlavhasi `"27 modul · 189 dars · 3 ta to‘liq TYS Mock"` ga yangilandi hamda Playwright aniqlagan 390px mobil ekranidagi `42px` gorizontal toshish (`break-words [overflow-wrap:anywhere]`) bartaraf etildi.
+- **Yakuniy avtomatlashtirilgan QA:**
+  - `verify-turkish-vocab-registry.mjs`: `20` kengaytma moduli, `7 440` + `139` core = `7 579` unikal lemma, `0` dublikat.
+  - `prepare-turkish-media.mjs --verify`: `2 058` media aktiv (`307` bundled + `1 751` masofaviy MP3).
+  - `verify-turkish-curriculum.mjs`: **16 / 16 QA darvozasi PASSED**; muzlatilgan `20261219*` migratsiyalarda `0` o‘zgarish.
+  - Web: `tsc -b` (`0`), `oxlint` (`0` xato), `vitest run` (`81/81` fayl · `566/566` test), `vite build` (`7.29s`, `roadmap-index` `86.54 kB` gzip).
+  - Playwright E2E: `4` viewport (`1440×900` va `390×844` × Light/Dark) `0` overflow, lazy loading (`1` modul chunki), adaptiv Placement (`1 / 12` 36-savollik bankdan), C2 darsi (`module_tr_c2_b`), TYS Mock #2 (`module_tr_tys_mock_02`) va TYS Mock #3 (`module_tr_tys_mock_03`) talab bo‘yicha yuklandi, `0` konsol/sahifa xatosi.
+  - Flutter: `flutter analyze --no-pub` (`No issues found!`), `flutter test --no-pub` (`+588 ~2: All tests passed!`).
+- **To‘liq Staging bazasi tekshiruvi (`ncidqtwzykziwcgbeyaw` — Production `jlqbenwojcgbloamfyis` ga tegilmadi):**
+  - Barcha `62` ta `2026122010*.sql` kengaytma migratsiyasi xatosiz qo‘llandi (`189` faol dars, `189` faol `roadmap_nodes`, `36` placement savoli [`6×6`], `3` ta `tysExam` [`86` qadam]).
+  - `public.learner_lessons` (`authenticated` roli bilan): `189` ko‘rinuvchi dars, `0` javob kaliti (`correctIndex`, `acceptedAnswers`, `mistakeFeedbackByOption`) yoki `provenance` sizishi.
+  - `rowsecurity = true` (`9/9` jadval); `get_advisors(security)`: `0` yangi xato/ogohlantirish (`4` oldindan mavjud lint).
+  - Qaytarilgan tranzaksiya ichida `submit_answer_attempt` (`minWords` `80w` `b1_06`, `125w`/`200w` Mock #2/#3) va `complete_lesson` (C2 placement bypass `c2_01`, `c2_99` `42501` darvozasi, TYS Mock #2/#3 `tysExam` + `minWords` nazorati) to‘liq tasdiqlandi (`ALL_STAGING_LEARNER_VIEW_AND_RPC_TESTS_PASSED`).
+  - Boshqa barcha fanlar (`course_eng_01: 6L/4N/17P`, `course_it: 4L/2N/6P`, `course_logic: 12L/12N/6P`, `course_math_01: 79L/79N/42P`) hamda foydalanuvchi jadvallari (`profiles: 2`, `lesson_progress: 2`, `answer_attempts: 30`, `placement_attempts: 1`) 100% o‘zgarmadi.
+- **Production chiqarish rejasi:** `docs/turkish/PRODUCTION_RELEASE_PLAN.md` (o‘zbek tilida, CDN-first tartibi, `62` migratsiya, tekshiruv ro‘yxati va xavfsiz rollback SQL bilan) tayyorlandi.
+
 ---
 
 ## Rejalashtirilgan keyingi bosqichlar
@@ -61,5 +86,5 @@
 - [x] **Batch 1 (A1–A2):** `tr_a1_c` (8L, 220V), `tr_a2_b` (8L, 240V), `tr_a2_c` (8L, 260V)
 - [x] **Batch 2 (B1–B2):** `tr_b1_b` (8L, 280V), `tr_b1_c` (8L, 320V), `tr_b1_d` (6L, 350V), `tr_b2_b` (8L, 320V), `tr_b2_c` (8L, 380V), `tr_b2_d` (6L, 350V)
 - [x] **Batch 3 (C1–C2):** `tr_c1_b` (8L, 400V), `tr_c1_c` (8L, 450V), `tr_c1_d` (8L, 450V), `tr_c1_e` (6L, 500V), `tr_c2_b` (8L, 500V), `tr_c2_c` (8L, 600V), `tr_c2_d` (8L, 600V), `tr_c2_e` (6L, 800V)
-- [ ] **Batch 4 (TYS va baholash):** `tr_tys_b` (4L + Mock #2, 120V), `tr_tys_c` (4L + Mock #3, 120V), `placement.json` (18 → 36 savol, A1–C2), `assessments.json` produktiv topshiriqlar
-- [ ] **5-bosqich:** Yakuniy CEFR qamrov auditi, `16/16` QA, Web/Playwright/Flutter testlar, to‘liq Staging tekshiruvi va Production chiqarish rejasi
+- [x] **Batch 4 (TYS va baholash):** `tr_tys_b` (4L + Mock #2, 120V), `tr_tys_c` (4L + Mock #3, 120V), `placement.json` (18 → 36 savol, A1–C2), `assessments.json` produktiv topshiriqlar
+- [x] **5-bosqich:** Yakuniy CEFR qamrov auditi, `16/16` QA, Web/Playwright/Flutter testlar, to‘liq Staging tekshiruvi va Production chiqarish rejasi

@@ -362,14 +362,14 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
 
           {/* (b) Middle: Title, Can-Do, Description & Progress */}
           <div className="min-w-0 space-y-2">
-            <h3 className="heading break-words text-lg font-extrabold">{localizedNodeTitle}</h3>
+            <h3 className="heading break-words [overflow-wrap:anywhere] text-lg font-extrabold">{localizedNodeTitle}</h3>
             {localizedCanDo && (
-              <p className="text-xs font-semibold text-brand-dark">
+              <p className="break-words [overflow-wrap:anywhere] text-xs font-semibold text-brand-dark">
                 {t('path.canDoLabel')}: {localizedCanDo}
               </p>
             )}
             {localizedNodeDesc && (
-              <p className="text-sm leading-relaxed text-slatefine">{localizedNodeDesc}</p>
+              <p className="break-words [overflow-wrap:anywhere] text-sm leading-relaxed text-slatefine">{localizedNodeDesc}</p>
             )}
             {!node.mastery && (isActive || node.isReinforcement || node.routeStrategy === 'targeted_practice') && (
               <div className="rounded-xl border border-brand/25 bg-sand/70 px-3 py-2 text-xs leading-relaxed text-graphite">
@@ -806,8 +806,8 @@ export function RoadmapView({ onStartLesson, onOpenKnowledgeMap, onChooseCourse,
               {isTurkishCourse && (
                 <p className="text-xs font-semibold text-rose-600 dark:text-rose-400">
                   {language === 'ru'
-                    ? 'A1–B2 базовый курс + вводные модули C1–C2 и подготовка к TYS B2–C1 · 7 модулей · Живые диалоги, карусель и студия речи'
-                    : 'A1–B2 asosiy kurs + C1–C2 kirish modullari va TYS B2–C1 tayyorgarlik · 7 modul · Jonli audio, karusel va gapirish studiyasi'}
+                    ? 'CEFR A1–C2 полный курс и подготовка к TYS B2–C1 · 27 модулей · 189 уроков · 3 полных TYS Mock · Живые диалоги, карусель и студия речи'
+                    : 'CEFR A1–C2 to‘liq kurs va TYS B2–C1 tayyorgarlik · 27 modul · 189 dars · 3 ta to‘liq TYS Mock · Jonli audio, karusel va gapirish studiyasi'}
                 </p>
               )}
               <h2 className="heading text-lg font-extrabold">
