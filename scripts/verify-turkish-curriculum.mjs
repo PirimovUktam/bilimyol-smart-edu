@@ -633,6 +633,38 @@ for (const relMig of FROZEN_MIGRATIONS) {
   }
 }
 
+// G17: Distractor length balance gate on TYS Mock MCQs & Placement MCQs (correctLen / meanDistractorLen <= 1.3)
+const MAX_CORRECT_TO_DISTRACTOR_RATIO = 1.3;
+const checkDistractorLengthBalance = (q, contextLabel) => {
+  if (!Array.isArray(q?.options) || q.options.length !== 4 || !Number.isInteger(q.correctIndex)) return;
+  if (q.correctIndex < 0 || q.correctIndex > 3) return;
+  const correctLen = String(q.options[q.correctIndex] ?? '').trim().length;
+  const distractorLens = q.options
+    .filter((_, idx) => idx !== q.correctIndex)
+    .map((opt) => String(opt ?? '').trim().length);
+  const meanDistractorLen = distractorLens.reduce((sum, n) => sum + n, 0) / distractorLens.length;
+  const ratio = meanDistractorLen > 0 ? correctLen / meanDistractorLen : Infinity;
+  assert(
+    ratio <= MAX_CORRECT_TO_DISTRACTOR_RATIO,
+    `G17 distractor length imbalance on ${contextLabel}/${q.id}: correctLen=${correctLen}, meanDistractorLen=${meanDistractorLen.toFixed(1)}, ratio=${ratio.toFixed(3)} > ${MAX_CORRECT_TO_DISTRACTOR_RATIO}`,
+  );
+};
+
+for (const tysMockLesson of tysMockLessons) {
+  for (const step of tysMockLesson.steps ?? []) {
+    if (step.interactiveQuestion) {
+      checkDistractorLengthBalance(step.interactiveQuestion, tysMockLesson.id);
+    }
+  }
+  if (tysMockLesson.reinforcementExercise) {
+    checkDistractorLengthBalance(tysMockLesson.reinforcementExercise, `${tysMockLesson.id}:reinforcement`);
+  }
+}
+
+for (const pq of placement) {
+  checkDistractorLengthBalance(pq, 'placement');
+}
+
 if (errors.length > 0) {
   console.error(`[verify-turkish-curriculum] FAILED with ${errors.length} error(s):`);
   for (const err of errors.slice(0, 40)) {
@@ -643,5 +675,5 @@ if (errors.length > 0) {
 }
 
 console.log(
-  `[verify-turkish-curriculum] PASSED ALL 16 QA GATES: ${published.modules.length} modules, ${published.lessons.length} lessons (${teachingCount} teaching + ${assessmentCount} assessments), ${seenQIds.size} unique questions (${richTypeCount} rich interactive), ${seenCardIds.size} flashcards, ${expansionVocabTotal} new vocab items, ${placement.length} placement items, ${referencedPaths.size} media assets (${bundledReferencedCount} bundled + ${remoteReferencedCount} remote-streamed).`,
+  `[verify-turkish-curriculum] PASSED ALL 17 QA GATES: ${published.modules.length} modules, ${published.lessons.length} lessons (${teachingCount} teaching + ${assessmentCount} assessments), ${seenQIds.size} unique questions (${richTypeCount} rich interactive), ${seenCardIds.size} flashcards, ${expansionVocabTotal} new vocab items, ${placement.length} placement items, ${referencedPaths.size} media assets (${bundledReferencedCount} bundled + ${remoteReferencedCount} remote-streamed).`,
 );

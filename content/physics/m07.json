@@ -1,12 +1,17 @@
 {
   "id": "phys_m07",
   "title": "Maxsus nisbiylik nazariyasi asoslari",
+  "titleRu": "Основы специальной теории относительности",
   "description": "Eynshteynning nisbiylik postulatlari, yorug‘lik tezligining invariantligi, vaqt sekinlashishi, uzunlikning Lorens qisqarishi, relyativistik tezliklarni qo‘shish hamda E = mc² energiya-impuls qonuni.",
+  "descriptionRu": "Постулаты относительности Эйнштейна, инвариантность скорости света, замедление времени, лоренцево сокращение длины, релятивистское сложение скоростей и закон взаимосвязи энергии и импульса E = mc².",
   "lessons": [
     {
       "id": "lesson_phys_07_01",
+      "translationSource": "ai",
       "title": "Eynshteyn postulatlari, vaqt sekinlashishi va uzunlikning Lorens qisqarishi",
+      "titleRu": "Постулаты Эйнштейна, замедление времени и лоренцево сокращение длины",
       "description": "Maykelson–Morli tajribasi, Maxsus nisbiylik nazariyasining ikki postulati, Lorens faktori γ, xususiy vaqt va vaqt sekinlashishi hamda bo‘ylama uzunlik qisqarishi.",
+      "descriptionRu": "Опыт Майкельсона — Морли, два постулата Специальной теории относительности, лоренц-фактор γ, собственное время и замедление времени, а также продольное сокращение длины.",
       "estimatedMinutes": 16,
       "prerequisites": [
         "lesson_phys_06_05"
@@ -16,24 +21,41 @@
         "Inersial sanoq sistemalari va Galiley nisbiylik prinsipi (lesson_phys_02_01, 02_03)",
         "Elektromagnit to‘lqinlar tezligi c = 3·10⁸ m/s (lesson_phys_05_04)"
       ],
+      "priorKnowledgeRu": [
+        "Инерциальные системы отсчёта и принцип относительности Галилея (lesson_phys_02_01, 02_03)",
+        "Скорость электромагнитных волн c = 3·10⁸ m/s (lesson_phys_05_04)"
+      ],
       "objectives": [
         "Eynshteynning ikki postulatini va vakuumdagi yorug‘lik tezligi c ning barcha inersial sanoq sistemalarida invariantligini tushuntiradi.",
         "Lorens faktori γ = 1 / √(1 − v²/c²) yordamida vaqt sekinlashishi Δt = γ·Δt₀ ni hisoblaydi.",
         "Harakat yo‘nalishidagi uzunlikning Lorens qisqarishi l = l₀ / γ va ko‘ndalang o‘lchamlar o‘zgarmasligini masalalarga tatbiq etadi."
       ],
+      "objectivesRu": [
+        "Объясняет два постулата Эйнштейна и инвариантность скорости света в вакууме c во всех инерциальных системах отсчёта.",
+        "Вычисляет замедление времени Δt = γ·Δt₀ с помощью лоренц-фактора γ = 1 / √(1 − v²/c²).",
+        "Применяет в задачах лоренцево сокращение длины в направлении движения l = l₀ / γ и неизменность поперечных размеров."
+      ],
       "phenomenon": "Yerdan 20 000 km balandlikda soatiga 14 000 km tezlikda uchib yurgan GPS sun’iy yo‘ldoshlaridagi atom soatlari har kuni Yerdagi soatlardan mikrosekundlarga farq qiladi: agar bort kompyuteri Eynshteynning nisbiylik formulalari asosida bu farqni har soniyada tuzatib turmasa, smartfoningizdagi xarita navigatsiyasi bir kunda 10 kilometrga adashib ketgan bo‘lardi! Vaqt rostdan ham hamma uchun bir xil oqmaydimi?",
+      "phenomenonRu": "Атомные часы на борту спутников GPS, вращающихся на высоте 20 000 km над Землёй со скоростью 14 000 km в час, ежедневно расходятся с земными часами на микросекунды: если бы бортовой компьютер не вносил каждую секунду поправки по формулам теории относительности Эйнштейна, навигатор в вашем смартфоне ошибался бы на 10 километров уже за одни сутки! Неужели время действительно течёт не для всех одинаково?",
       "explanation": [
         "XIX asr oxirida klassik mexanika va Maksvell elektrodinamikasi to‘qnashdi: Galiley tezliklarni qo‘shish qoidasiga ko‘ra yorug‘lik tezligi harakatdagi sistemada $c \\pm v$ bo‘lishi kerak edi, biroq 1887-yilgi o‘ta aniq **Maykelson–Morli tajribasi** yorug‘lik tezligi Yer harakatiga umuman bog‘liq emasligini ko‘rsatdi! 1905-yilda **Albert Eynshteyn** fazo va vaqt haqidagi tasavvurlarni tubdan o‘zgartirgan **Maxsus nisbiylik nazariyasi (MNN)** ning ikki postulatini e’lon qildi: **1-postulat:** barcha inersial sanoq sistemalarida tabiatning BARCHA fizik qonunlari (mexanika ham, elektrodinamika ham, optika ham) bir xil ko‘rinishda bo‘ladi; **2-postulat:** vakuumdagi yorug‘lik tezligi $c = 3 \\cdot 10^8\\text{ m/s}$ barcha inersial sanoq sistemalarida bir xil bo‘lib, manba va kuzatuvchi tezligiga bog‘liq emas hamda tabiatdagi ta’sir uzatishning eng katta chegaraviy tezligidir!",
         "Yorug‘lik tezligi invariant bo‘lsa, u holda vaqt va masofa nisbiy bo‘lishi shart! Ikki hodisa bir sistemada bir vaqtda ro‘y bersa, harakatdagi boshqa sistemada bir vaqtda ro‘y bermaydi. Asosiy ko‘paytuvchi — **Lorens faktori**: $\\gamma = \\frac{1}{\\sqrt{1 - v^2 / c^2}} \\ge 1$ (bu yerda $\\beta = v / c$). Bir nuqtada (masalan, kosmik kema kabinasidagi bitta soatda) o‘lchangan vaqt **xususiy vaqt** $\\Delta t_0$ deyiladi va u eng qisqa vaqtdir; kemaga nisbatan harakatlanayotgan tashqi kuzatuvchi soatlari esa ko‘proq vaqt o‘tganini ko‘rsatadi — **vaqt sekinlashishi**: $\\Delta t = \\gamma \\Delta t_0 = \\frac{\\Delta t_0}{\\sqrt{1 - v^2/c^2}}$ (harakatdagi soat sekinroq yuradi!).",
         "Jism o‘ziga nisbatan tinch turgan sistemada o‘lchangan uzunligi **xususiy uzunlik** $l_0$ deyiladi (u eng katta uzunlik!). Jism kuzatuvchiga nisbatan $v$ tezlikda harakatlanganda uning **faqat harakat yo‘nalishidagi (bo‘ylama)** o‘lchami $\\gamma$ marta qisqaradi — **uzunlikning Lorens qisqarishi**: $l = \\frac{l_0}{\\gamma} = l_0\\sqrt{1 - \\frac{v^2}{c^2}}$. Harakat yo‘nalishiga **perpendikulyar (ko‘ndalang)** o‘lchamlar esa mutlaqo O‘ZGARMAYDI ($b = b_0$, $h = h_0$)!"
       ],
+      "explanationRu": [
+        "В конце XIX века классическая механика и электродинамика Максвелла вступили в противоречие: по правилу сложения скоростей Галилея скорость света в движущейся системе должна была быть равна $c \\pm v$, однако сверхточный **опыт Майкельсона — Морли** 1887 года показал, что скорость света никак не зависит от движения Земли! В 1905 году **Альберт Эйнштейн** сформулировал два постулата **Специальной теории относительности (СТО)**, коренным образом изменившие представления о пространстве и времени: **1-й постулат:** во всех инерциальных системах отсчёта ВСЕ физические законы природы (механика, электродинамика, оптика) имеют одинаковый вид; **2-й постулат:** скорость света в вакууме $c = 3 \\cdot 10^8\\text{ m/s}$ одинакова во всех инерциальных системах отсчёта, не зависит от движения источника и наблюдателя и является предельной скоростью передачи взаимодействий в природе!",
+        "Если скорость света инвариантна, то время и расстояния обязаны быть относительными! Два события, происходящие одновременно в одной системе отсчёта, не одновременны в другой движущейся системе. Главный множитель — **лоренц-фактор**: $\\gamma = \\frac{1}{\\sqrt{1 - v^2 / c^2}} \\ge 1$ (где $\\beta = v / c$). Время, измеренное в одной точке пространства (например, одними часами в кабине космического корабля), называется **собственным временем** $\\Delta t_0$ и является наименьшим; часы внешнего наблюдателя, относительно которого движется корабль, показывают больший промежуток времени — **замедление времени**: $\\Delta t = \\gamma \\Delta t_0 = \\frac{\\Delta t_0}{\\sqrt{1 - v^2/c^2}}$ (движущиеся часы идут медленнее!).",
+        "Длина тела, измеренная в системе отсчёта, где оно покоится, называется **собственной длиной** $l_0$ (это наибольшая длина!). При движении тела относительно наблюдателя со скоростью $v$ его размер **только вдоль направления движения (продольный)** сокращается в $\\gamma$ раз — **лоренцево сокращение длины**: $l = \\frac{l_0}{\\gamma} = l_0\\sqrt{1 - \\frac{v^2}{c^2}}$. Размеры, **перпендикулярные направлению движения (поперечные)**, при этом абсолютно НЕ МЕНЯЮТСЯ ($b = b_0$, $h = h_0$)!"
+      ],
       "lawOriginAndLimits": "Kichik tezliklarda ($v \\ll c$, masalan, hatto $v = 10\\text{ km/s}$ kosmik raketada ham $v/c \\approx 3 \\cdot 10^{-5}$ va $\\gamma \\approx 1 + 5 \\cdot 10^{-10} \\approx 1$) Lorens almashtirishlari uzluksiz ravishda Galiley–Nyuton klassik mexanikasiga o‘tadi (**moslik prinsipi**). Maxsus nisbiylik nazariyasi inersial sanoq sistemalariga taalluqli; kuchli gravitatsiya maydonida vaqtning sekinlashishini esa Eynshteynning Umumiy nisbiylik nazariyasi (1915) tavsiflaydi.",
+      "lawOriginAndLimitsRu": "При малых скоростях ($v \\ll c$, например даже у космической ракеты со скоростью $v = 10\\text{ km/s}$ имеем $v/c \\approx 3 \\cdot 10^{-5}$ и $\\gamma \\approx 1 + 5 \\cdot 10^{-10} \\approx 1$) преобразования Лоренца непрерывно переходят в классическую механику Галилея — Ньютона (**принцип соответствия**). Специальная теория относительности относится к инерциальным системам отсчёта; замедление времени в сильном гравитационном поле описывает Общая теория относительности Эйнштейна (1915).",
       "terms": [
         {
           "term": "Lorens faktori",
           "symbol": "γ = 1/√(1 − v²/c²)",
           "siUnit": "—",
           "meaning": "Relyativistik effektlarning klassik mexanikadan farqlanish karraligini belgilovchi o‘lchamsiz ko‘paytuvchi (γ ≥ 1).",
+          "meaningRu": "Безразмерный множитель (γ ≥ 1), определяющий степень отличия релятивистских эффектов от классической механики.",
           "en": "Lorentz factor",
           "ru": "Лоренц-фактор"
         },
@@ -42,6 +64,7 @@
           "symbol": "Δt₀",
           "siUnit": "s",
           "meaning": "Hodisalar bitta nuqtasida yuz berayotgan (jism bilan birga harakatlanayotgan) sanoq sistemasidagi soat o‘lchagan vaqt.",
+          "meaningRu": "Время, измеренное часами в системе отсчёта, движущейся вместе с телом (где оба события происходят в одной точке).",
           "en": "Proper time",
           "ru": "Собственное время"
         },
@@ -50,6 +73,7 @@
           "symbol": "Δt = γ·Δt₀",
           "siUnit": "s",
           "meaning": "Harakatlanayotgan sistemadagi jarayonlar davomiyligining qo‘zg‘almas kuzatuvchiga γ marta uzunroq bo‘lib o‘lchanishi.",
+          "meaningRu": "Увеличение измеренной неподвижным наблюдателем длительности процессов в движущейся системе в γ раз.",
           "en": "Time dilation",
           "ru": "Релятивистское замедление времени"
         },
@@ -58,6 +82,7 @@
           "symbol": "l = l₀ / γ",
           "siUnit": "m",
           "meaning": "Harakatlanayotgan jismning harakat yo‘nalishi bo‘ylab uzunligining γ marta qisqarishi.",
+          "meaningRu": "Уменьшение длины движущегося тела вдоль направления его движения в γ раз.",
           "en": "Length contraction",
           "ru": "Лоренцево сокращение длины"
         }
@@ -65,119 +90,186 @@
       "formula": {
         "latex": "\\gamma = \\frac{1}{\\sqrt{1 - \\frac{v^2}{c^2}}}, \\qquad \\Delta t = \\frac{\\Delta t_0}{\\sqrt{1 - \\frac{v^2}{c^2}}} = \\gamma\\Delta t_0, \\qquad l = l_0\\sqrt{1 - \\frac{v^2}{c^2}} = \\frac{l_0}{\\gamma}",
         "description": "Lorens faktori, relyativistik vaqt sekinlashishi va bo‘ylama uzunlik qisqarishi formulalari.",
+        "descriptionRu": "Формулы лоренц-фактора, релятивистского замедления времени и продольного сокращения длины.",
         "variables": [
           {
             "symbol": "β = v / c",
-            "meaning": "Jism tezligining yorug‘lik tezligi c ga nisbatan ulushi (0 ≤ β < 1)"
+            "meaning": "Jism tezligining yorug‘lik tezligi c ga nisbatan ulushi (0 ≤ β < 1)",
+            "meaningRu": "Отношение скорости тела к скорости света c (0 ≤ β < 1)"
           },
           {
             "symbol": "β = 0,6 → γ = 1,25 ; β = 0,8 → γ = 5/3",
-            "meaning": "Pifagor uchliklari (0,6² + 0,8² = 1) yordamida eng tez hisoblanadigan qiymatlar!"
+            "meaning": "Pifagor uchliklari (0,6² + 0,8² = 1) yordamida eng tez hisoblanadigan qiymatlar!",
+            "meaningRu": "Значения, быстрее всего вычисляемые через пифагоровы тройки (0,6² + 0,8² = 1)!"
           },
           {
             "symbol": "V = V₀ / γ",
-            "meaning": "Faqat bitta (bo‘ylama) o‘lcham qisqargani uchun harakatdagi jism hajmi γ³ emas, faqat γ marta kichrayadi!"
+            "meaning": "Faqat bitta (bo‘ylama) o‘lcham qisqargani uchun harakatdagi jism hajmi γ³ emas, faqat γ marta kichrayadi!",
+            "meaningRu": "Поскольку сокращается только один (продольный) размер, объём движущегося тела уменьшается не в γ³, а лишь в γ раз!"
           }
         ]
       },
       "workedExamples": [
         {
           "title": "1-masala (Standart): Kosmik myuonlarning Yerga yetib kelishi",
+          "titleRu": "Задача 1 (Стандарт): Пролёт космических мюонов до поверхности Земли",
           "problem": "Atmosfera yuqori qatlamida hosil bo‘lgan myuon zarrachasining tinch holatdagi xususiy yashash vaqti Δt₀ = 2,4 μs ga teng. Agar myuon Yerga tomon v = 0,8c tezlik bilan uchsa, Yerdagi kuzatuvchi bo‘yicha u qancha vaqt yashaydi va qancha masofa bosib o‘tadi? (c = 3·10⁸ m/s)",
+          "problemRu": "Собственное время жизни мюона, рождённого в верхних слоях атмосферы, в состоянии покоя равно Δt₀ = 2,4 μs. Если мюон летит к Земле со скоростью v = 0,8c, сколько времени он проживёт и какое расстояние пролетит с точки зрения земного наблюдателя? (c = 3·10⁸ m/s)",
           "given": "Δt₀ = 2,4·10⁻⁶ s; v = 0,8c; c = 3·10⁸ m/s",
+          "givenRu": "Δt₀ = 2,4·10⁻⁶ s; v = 0,8c; c = 3·10⁸ m/s",
           "formulaLatex": "\\gamma = \\frac{1}{\\sqrt{1 - 0{,}8^2}}, \\qquad \\Delta t = \\gamma\\Delta t_0, \\qquad s = v\\cdot\\Delta t",
           "solutionSteps": [
             "Lorens faktorini hisoblaymiz: √(1 − 0,64) = √0,36 = 0,6, demak γ = 1 / 0,6 = 5/3.",
             "Yer sistemasidagi yashash vaqti: Δt = (5/3) · 2,4 μs = 4,0 μs.",
             "Bosib o‘tilgan masofa: s = (0,8 · 3·10⁸ m/s) · 4,0·10⁻⁶ s = 2,4·10⁸ · 4·10⁻⁶ = 960 m (klassik hisobda 576 m chiqib, myuonlar Yerga yetib kelmasligi kerak edi — ularning yetib kelishi Eynshteyn nazariyasining bevosita isbotidir!)."
           ],
-          "answer": "Δt = 4,0 μs; s = 960 m"
+          "solutionStepsRu": [
+            "Вычисляем лоренц-фактор: √(1 − 0,64) = √0,36 = 0,6, следовательно, γ = 1 / 0,6 = 5/3.",
+            "Время жизни в системе отсчёта Земли: Δt = (5/3) · 2,4 μs = 4,0 μs.",
+            "Пройденное расстояние: s = (0,8 · 3·10⁸ m/s) · 4,0·10⁻⁶ s = 2,4·10⁸ · 4·10⁻⁶ = 960 m (по классическому расчёту вышло бы 576 m, и мюоны не должны были бы долетать до Земли — их регистрация на поверхности служит прямым подтверждением теории Эйнштейна!)."
+          ],
+          "answer": "Δt = 4,0 μs; s = 960 m",
+          "answerRu": "Δt = 4,0 μs; s = 960 m"
         },
         {
           "title": "2-masala (Milliy sertifikat): Bo‘ylama va ko‘ndalang o‘lchamlar",
+          "titleRu": "Задача 2 (Национальный сертификат): Продольные и поперечные размеры",
           "problem": "Tinch holatdagi uzunligi l₀ = 100 m va diametri d₀ = 20 m bo‘lgan silindrik yulduzlararo kema kuzatuvchi yonidan o‘z o‘qi bo‘ylab v = 0,6c tezlik bilan uchib o‘tmoqda. Kuzatuvchi o‘lchaydigan kema uzunligi, diametri va hajmini toping.",
+          "problemRu": "Цилиндрический межзвёздный корабль собственной длиной l₀ = 100 m и диаметром d₀ = 20 m пролетает мимо наблюдателя вдоль своей оси со скоростью v = 0,6c. Найдите длину, диаметр и объём корабля, измеряемые наблюдателем.",
           "given": "l₀ = 100 m; d₀ = 20 m; v = 0,6c",
+          "givenRu": "l₀ = 100 m; d₀ = 20 m; v = 0,6c",
           "formulaLatex": "l = l_0\\sqrt{1 - 0{,}6^2}, \\qquad d = d_0, \\qquad V = \\frac{\\pi d^2}{4}l",
           "solutionSteps": [
             "√(1 − 0,36) = 0,8 bo‘lgani uchun bo‘ylama uzunlik: l = 100 · 0,8 = 80 m.",
             "Diametr harakatga tik (ko‘ndalang) bo‘lgani uchun o‘zgarmaydi: d = d₀ = 20 m.",
             "Hajm faqat l hisobiga 0,8 marta kichrayadi: V = π · (20² / 4) · 80 = 8000π m³ ≈ 25 120 m³."
           ],
-          "answer": "l = 80 m; d = 20 m (o‘zgarmaydi); V = 8000π m³"
+          "solutionStepsRu": [
+            "Поскольку √(1 − 0,36) = 0,8, продольная длина равна: l = 100 · 0,8 = 80 m.",
+            "Диаметр перпендикулярен направлению движения (поперечный размер), поэтому он не изменяется: d = d₀ = 20 m.",
+            "Объём уменьшается в 0,8 раза только за счёт l: V = π · (20² / 4) · 80 = 8000π m³ ≈ 25 120 m³."
+          ],
+          "answer": "l = 80 m; d = 20 m (o‘zgarmaydi); V = 8000π m³",
+          "answerRu": "l = 80 m; d = 20 m (не меняется); V = 8000π m³"
         }
       ],
       "visual": {
         "kind": "relativity",
         "simKind": "relativistic_kinematics",
         "title": "Yorug‘lik soati tajribasi, Lorens faktori γ(v/c) va bo‘ylama qisqarish",
+        "titleRu": "Опыт со световыми часами, график лоренц-фактора γ(v/c) и продольное сокращение",
         "caption": "Kema ichida vertikal borib-qaytayotgan foton tashqi kuzatuvchiga qiya zigzag chizib uzunroq yo‘l bosayotgandek ko‘rinadi; c o‘zgarmas bo‘lgani uchun Δt > Δt₀ bo‘lishi muqarrar!",
+        "captionRu": "Фотон, летающий вертикально туда-обратно внутри корабля, для внешнего наблюдателя движется по наклонному зигзагу и проходит больший путь; поскольку c неизменно, неизбежно Δt > Δt₀!",
         "altText": "Relyativistik kemadagi yorug‘lik soati foton trayektoriyasi va Lorens faktori o‘sish grafigi",
+        "altTextRu": "Траектория фотона в световых часах релятивистского корабля и график роста лоренц-фактора",
         "callouts": [
           {
             "symbol": "c = const",
             "label": "Barcha inersial sistemalarda invariant",
-            "valueHint": "c + v = c bo‘lmaydi, yorug‘lik tezligi hamisha c!"
+            "labelRu": "Инвариант во всех инерциальных системах",
+            "valueHint": "c + v = c bo‘lmaydi, yorug‘lik tezligi hamisha c!",
+            "valueHintRu": "c + v не бывает — скорость света всегда равна c!"
           },
           {
             "symbol": "Δt = γ·Δt₀ ≥ Δt₀",
             "label": "Harakatdagi soat sekinroq yuradi",
-            "valueHint": "Xususiy vaqt Δt₀ eng kichik oraliq"
+            "labelRu": "Движущиеся часы идут медленнее",
+            "valueHint": "Xususiy vaqt Δt₀ eng kichik oraliq",
+            "valueHintRu": "Собственное время Δt₀ — наименьший промежуток"
           },
           {
             "symbol": "l = l₀ / γ ≤ l₀",
             "label": "Faqat harakat yo‘nalishida qisqaradi",
-            "valueHint": "Ko‘ndalang kenglik va balandlik o‘zgarmaydi!"
+            "labelRu": "Сокращается только вдоль направления движения",
+            "valueHint": "Ko‘ndalang kenglik va balandlik o‘zgarmaydi!",
+            "valueHintRu": "Поперечные ширина и высота не меняются!"
           }
         ]
       },
       "lab": {
         "simKind": "relativistic_kinematics",
         "title": "Relyativistik yulduz kemasi: vaqt sekinlashishi va Lorens qisqarishi stendi",
+        "titleRu": "Релятивистский звездолёт: стенд замедления времени и лоренцева сокращения",
         "goal": "Tezlik ulushi β = v/c (0 dan 0,98c gacha), xususiy vaqt Δt₀ va xususiy uzunlik l₀ ni o‘zgartirib, γ(β) keskin o‘sishini tadqiq eting.",
+        "goalRu": "Изменяя отношение скоростей β = v/c (от 0 до 0,98c), собственное время Δt₀ и собственную длину l₀, исследуйте резкий рост γ(β).",
         "formulaLatex": "\\gamma = \\frac{1}{\\sqrt{1 - \\beta^2}}, \\qquad \\Delta t = \\gamma\\Delta t_0, \\qquad l = \\frac{l_0}{\\gamma}",
         "predictionPrompt": "Xususiy uzunligi l₀ = 50 m va bort soati oralig‘i Δt₀ = 10 s bo‘lgan kema tezligi β = 0,6c dan β = 0,8c ga oshirilsa, kuzatuvchi o‘lchaydigan Δt va l qanday bo‘ladi?",
+        "predictionPromptRu": "Если скорость корабля с собственной длиной l₀ = 50 m и бортовым интервалом Δt₀ = 10 s увеличить с β = 0,6c до β = 0,8c, какими станут Δt и l для внешнего наблюдателя?",
         "predictionOptions": [
           "γ = 1,67 ga chiqib, Δt = 16,67 s gacha uzayadi va l = 30,00 m gacha qisqaradi",
           "Δt = 6,00 s ga qisqaradi va l = 83,33 m ga uzayadi",
           "β < 0,9c bo‘lgani uchun Δt = 10 s va l = 50 m deyarli o‘zgarmaydi",
           "Ikkalasi ham 1,67 marta qisqaradi"
         ],
+        "predictionOptionsRu": [
+          "γ вырастет до 1,67, время Δt увеличится до 16,67 s, а длина l сократится до 30,00 m",
+          "Δt сократится до 6,00 s, а длина l увеличится до 83,33 m",
+          "Поскольку β < 0,9c, значения Δt = 10 s и l = 50 m почти не изменятся",
+          "Обе величины уменьшатся в 1,67 раза"
+        ],
         "correctPredictionIndex": 0,
         "predictionExplanation": "β = 0,8 da √(1 − 0,64) = 0,6 va γ = 1 / 0,6 ≈ 1,667. Demak Δt = 10 / 0,6 = 16,67 s va l = 50 · 0,6 = 30,00 m bo‘ladi.",
+        "predictionExplanationRu": "При β = 0,8 получаем √(1 − 0,64) = 0,6 и γ = 1 / 0,6 ≈ 1,667. Следовательно, Δt = 10 / 0,6 = 16,67 s и l = 50 · 0,6 = 30,00 m.",
         "instructions": [
           "Δt₀ = 10 s va l₀ = 50 m uchun β = 0,06c (γ ≈ 1,002 — klassik chegara!), β = 0,60c (γ = 1,25) va β = 0,80c (γ = 1,67) nuqtalarini jadvalga yozing.",
           "β = 0,98c ga olib borib γ = 5,03 ga sakrashini (10 s bort vaqti Yerda 50,25 s, 50 m kema esa 9,95 m bo‘lishini!) kuzating."
         ],
+        "instructionsRu": [
+          "Для Δt₀ = 10 s и l₀ = 50 m запишите в таблицу значения при β = 0,06c (γ ≈ 1,002 — классический предел!), β = 0,60c (γ = 1,25) и β = 0,80c (γ = 1,67).",
+          "Доведите β до 0,98c и пронаблюдайте скачок до γ = 5,03 (10 s бортового времени превращаются в 50,25 s на Земле, а 50-метровый корабль сжимается до 9,95 m!)."
+        ],
         "conclusion": "v < 0,1c sohada relyativistik tuzatish 0,5% dan kichik bo‘lib Nyuton mexanikasi a’lo darajada ishlaydi; v → c yaqinida esa γ → ∞ ga intiladi.",
+        "conclusionRu": "В области v < 0,1c релятивистская поправка меньше 0,5% и механика Ньютона работает превосходно; вблизи v → c фактор γ стремится к ∞.",
         "safetyLevel": "virtual_only",
-        "safetyNote": "Makroskopik jismlarni relyativistik tezliklargacha tezlatish ulkan energiya talab qilgani sababli bu tajribalar elementar zarrachalar tezlatkichlarida (CERN LHC) va virtual simulyatorlarda o‘tkaziladi."
+        "safetyNote": "Makroskopik jismlarni relyativistik tezliklargacha tezlatish ulkan energiya talab qilgani sababli bu tajribalar elementar zarrachalar tezlatkichlarida (CERN LHC) va virtual simulyatorlarda o‘tkaziladi.",
+        "safetyNoteRu": "Поскольку разгон макроскопических тел до релятивистских скоростей требует колоссальной энергии, такие опыты проводятся на ускорителях элементарных частиц (CERN LHC) и в виртуальных симуляторах."
       },
       "graphAnalysis": "γ(β) grafigi β = 0 dan β ≈ 0,4 gacha γ ≈ 1 gorizontal chiziqqa juda yaqin yotadi (klassik zona), β > 0,6 dan keyin esa nochiziqli egilib β = 1 (v = c) vertikal asimptota bo‘ylab cheksizlikka tik ko‘tariladi.",
+      "graphAnalysisRu": "График γ(β) от β = 0 до β ≈ 0,4 проходит очень близко к горизонтальной прямой γ ≈ 1 (классическая область), а при β > 0,6 нелинейно изгибается и вдоль вертикальной асимптоты β = 1 (v = c) круто уходит в бесконечность.",
       "practicalActivity": {
         "title": "Pifagor relyativistik jadvalini tuzish va GPS tuzatmasini baholash (Analitik)",
+        "titleRu": "Составление пифагоровой релятивистской таблицы и оценка поправки GPS (аналитический практикум)",
         "goal": "Imtihonda kalkulyatorsiz yechiladigan tayanch β → γ qiymatlarini mustaqil chiqarib jadvalga tushirish.",
+        "goalRu": "Самостоятельно вывести и свести в таблицу опорные пары β → γ, которые решаются на экзамене без калькулятора.",
         "safetyLevel": "virtual_only",
         "safetyRules": [
           "Hisoblash va simulyatsiya topshirig‘i — fizik xavf mavjud emas."
         ],
+        "safetyRulesRu": [
+          "Расчётно-симуляционное задание — физические риски отсутствуют."
+        ],
         "measuredQuantities": [
           "β = 0,6; 0,8; √3/2 ≈ 0,866; 12/13 ≈ 0,923 uchun γ qiymatlari"
+        ],
+        "measuredQuantitiesRu": [
+          "Значения γ для β = 0,6; 0,8; √3/2 ≈ 0,866; 12/13 ≈ 0,923"
         ],
         "steps": [
           "3-4-5, 5-12-13 va 1-√3-2 to‘g‘ri burchakli uchburchaklardan foydalanib β = 3/5 (0,6), β = 4/5 (0,8), β = √3/2 va β = 12/13 uchun γ = 1/√(1−β²) ni kasr ko‘rinishida toping.",
           "Olingan qiymatlarni virtual laboratoriya ko‘rsatkichlari bilan solishtirib tekshiring."
         ],
-        "expectedOutcome": "Mos ravishda γ = 5/4 (1,25), γ = 5/3 (1,67), γ = 2 va γ = 13/5 (2,6) aniq ratsional sonlari hosil bo‘ladi — Milliy sertifikat masalalarining 90% qismida aynan shu to‘rtta tezlik beriladi!"
+        "stepsRu": [
+          "Используя прямоугольные треугольники 3-4-5, 5-12-13 и 1-√3-2, найдите в виде дробей γ = 1/√(1−β²) для β = 3/5 (0,6), β = 4/5 (0,8), β = √3/2 и β = 12/13.",
+          "Сверьте полученные результаты с показаниями виртуальной лаборатории."
+        ],
+        "expectedOutcome": "Mos ravishda γ = 5/4 (1,25), γ = 5/3 (1,67), γ = 2 va γ = 13/5 (2,6) aniq ratsional sonlari hosil bo‘ladi — Milliy sertifikat masalalarining 90% qismida aynan shu to‘rtta tezlik beriladi!",
+        "expectedOutcomeRu": "Получаются точные рациональные числа γ = 5/4 (1,25), γ = 5/3 (1,67), γ = 2 и γ = 13/5 (2,6) — именно эти четыре скорости встречаются в 90% задач Национального сертификата!"
       },
       "commonMistakes": [
         "Vaqt va uzunlikda √(1 − v²/c²) ko‘paytuvchini qayerga qo‘yishni adashtirish — eslab qolish juda oson: tashqi kuzatuvchi uchun VAQT UZAYADI (Δt = Δt₀ / √... > Δt₀), UZUNLIK QISQARADI (l = l₀ · √... < l₀)!",
         "Harakatdagi kubikning hajmi V = V₀ · (1 − v²/c²)^(3/2) deb uchala tomonini qisqartirib yuborish — ko‘ndalang eni va balandligi qisqarmagani uchun hajm faqat BITTA darajada V = V₀ · √(1 − v²/c²) qisqaradi!",
         "Kema ichidagi kosmonavt o‘zining vaqti sekinlashganini va kemasi qisqarganini sezadi deb o‘ylash — 1-postulatga ko‘ra kema ichidagi kosmonavt uchun o‘z soati va kemasi mutlaqo normal, aksincha unga Yer qisqargandek ko‘rinadi!"
       ],
+      "commonMistakesRu": [
+        "Путать, куда ставить множитель √(1 − v²/c²) для времени и длины — запомнить очень легко: для внешнего наблюдателя ВРЕМЯ РАСТЯГИВАЕТСЯ (Δt = Δt₀ / √... > Δt₀), а ДЛИНА СОКРАЩАЕТСЯ (l = l₀ · √... < l₀)!",
+        "Сокращать у движущегося куба все три ребра и писать V = V₀ · (1 − v²/c²)^(3/2) — поскольку поперечные ширина и высота не меняются, объём сокращается только в ПЕРВОЙ степени: V = V₀ · √(1 − v²/c²)!",
+        "Думать, что космонавт внутри корабля заметит замедление собственных часов и сжатие своего корабля — по 1-му постулату для него его часы и корабль абсолютно нормальны, зато Земля кажется ему сплюснутой!"
+      ],
       "flashcards": [
         {
           "id": "fc_phys_07_01_01",
           "front": "Eynshteynning Maxsus nisbiylik nazariyasi ikki postulati nimadan iborat?",
+          "frontRu": "В чём заключаются два постулата Специальной теории относительности Эйнштейна?",
           "backUz": "1) Barcha inersial sanoq sistemalarida barcha fizik hodisalar bir xil qonuniyat bilan kechadi; 2) Vakuumdagi yorug‘lik tezligi c = 3·10⁸ m/s manba va kuzatuvchi harakatiga bog‘liq bo‘lmay, barcha inersial sistemalarda bir xil.",
           "backRu": "1) Все законы природы одинаковы во всех ИСО; 2) Скорость света в вакууме c одинакова во всех ИСО и не зависит от движения источника и приёмника.",
           "example": "0,9c tezlikdagi raketadan otilgan yorug‘lik nuri Yerga nisbatan ham aynan c tezlikka ega!",
@@ -187,6 +279,7 @@
         {
           "id": "fc_phys_07_01_02",
           "front": "Vaqt sekinlashishi va uzunlikning Lorens qisqarishi formulalari qanday?",
+          "frontRu": "Как записываются формулы замедления времени и лоренцева сокращения длины?",
           "backUz": "Δt = Δt₀ / √(1 − v²/c²) = γ·Δt₀ (vaqt uzayadi) va l = l₀·√(1 − v²/c²) = l₀ / γ (faqat bo‘ylama uzunlik qisqaradi, ko‘ndalang o‘lchamlar o‘zgarmaydi!).",
           "backRu": "Δt = γ·Δt₀ и l = l₀ / γ (сокращается только продольный размер, поперечные не меняются!).",
           "example": "v = √3/2 · c ≈ 0,866c da γ = 2: vaqt 2 marta sekinlashadi, uzunlik 2 marta qisqaradi.",
@@ -196,6 +289,7 @@
         {
           "id": "fc_phys_07_01_03",
           "front": "Harakatdagi jismning hajmi V va o‘rtacha zichligi ρ = m₀/V qanday o‘zgaradi? (m₀ — invariant tinchlik massasi)",
+          "frontRu": "Как изменяются объём V и средняя плотность ρ = m₀/V движущегося тела (m₀ — инвариантная масса покоя)?",
           "backUz": "Faqat bitta bo‘ylama o‘lcham qisqargani uchun hajm V = V₀ / γ = V₀·√(1 − v²/c²) marta kichrayadi!",
           "backRu": "Так как сокращается только одно измерение, объём уменьшается в γ раз: V = V₀ / γ!",
           "example": "v = 0,8c da (γ = 5/3) kubning faqat bitta qirrasi 0,6a₀ bo‘lib, hajmi 0,6V₀ ga teng bo‘ladi.",
@@ -209,7 +303,14 @@
           "tier": "beginner",
           "difficulty": "easy",
           "prompt": "Yerga tomon v = 0,7c tezlik bilan yaqinlashayotgan kosmik apparat oldinga lazer nuri yo‘naltirdi. Yerdagi qo‘zg‘almas laboratoriya asboblari ushbu lazer nurining vakuumdagi tezligini necha c ga teng deb qayd etadi?",
+          "promptRu": "Космический аппарат, приближающийся к Земле со скоростью v = 0,7c, направил вперёд лазерный луч. Какую скорость этого лазерного луча в вакууме (в долях c) зафиксируют неподвижные лабораторные приборы на Земле?",
           "options": [
+            "1,0 c",
+            "1,7 c",
+            "0,3 c",
+            "1,4 c"
+          ],
+          "optionsRu": [
             "1,0 c",
             "1,7 c",
             "0,3 c",
@@ -221,6 +322,12 @@
             "1,7 c = c + 0,7c klassik Galiley qo‘shish qoidasi bo‘lib, yorug‘lik uchun o‘rinli emas.",
             "0,3 c = c − 0,7c ham Galiley ayirmasi bo‘lib, 2-postulatga zid.",
             "2·0,7c ko‘paytma fizik asosga ega emas."
+          ],
+          "explanationsRu": [
+            "Согласно 2-му постулату Эйнштейна скорость света в вакууме не зависит от движения источника и наблюдателя и всегда равна 1,0 c.",
+            "1,7 c = c + 0,7c — классическое правило сложения скоростей Галилея, неприменимое к свету.",
+            "0,3 c = c − 0,7c — также галилеевская разность, противоречащая 2-му постулату.",
+            "Произведение 2·0,7c не имеет физического смысла."
           ]
         },
         {
@@ -228,7 +335,14 @@
           "tier": "intermediate",
           "difficulty": "medium",
           "prompt": "Tinch holatdagi xususiy uzunligi l₀ = 50 m bo‘lgan kosmik kema Yerga nisbatan o‘z bo‘ylama o‘qi yo‘nalishida v = 0,6c tezlik bilan uchmoqda. Yerdagi kuzatuvchi sanoq sistemasida kema uzunligi necha metrga teng?",
+          "promptRu": "Космический корабль собственной длиной в покое l₀ = 50 m летит относительно Земли вдоль своей продольной оси со скоростью v = 0,6c. Чему равна длина корабля в системе отсчёта земного наблюдателя (в метрах)?",
           "options": [
+            "40 m",
+            "62,5 m",
+            "30 m",
+            "32 m"
+          ],
+          "optionsRu": [
             "40 m",
             "62,5 m",
             "30 m",
@@ -240,6 +354,12 @@
             "62,5 m = 50 / 0,8 — ko‘paytirish o‘rniga bo‘lib yuborilgan (uzunlik uzaymaydi, qisqaradi!).",
             "30 m = 50 · 0,6 — bu v = 0,8c bo‘lgandagi uzunlik.",
             "32 m = 50 · 0,64 — kvadrat ildiz olinmasdan qoldirilgan."
+          ],
+          "explanationsRu": [
+            "Лоренцево сокращение: l = l₀·√(1 − 0,6²) = 50 · √0,64 = 50 · 0,8 = 40 m.",
+            "62,5 m = 50 / 0,8 — выполнено деление вместо умножения (длина не растягивается, а сокращается!).",
+            "30 m = 50 · 0,6 — это длина при скорости v = 0,8c.",
+            "32 m = 50 · 0,64 — забыто извлечение квадратного корня."
           ]
         },
         {
@@ -247,11 +367,18 @@
           "tier": "advanced",
           "difficulty": "medium",
           "prompt": "Yulduzlararo kemaning bort soatlari bo‘yicha parvoz Δt₀ = 6 yil davom etdi. Agar kema Yerga nisbatan o‘zgarmas v = 0,8c tezlik bilan harakatlangan bo‘lsa, Yer soatlari bo‘yicha necha yil o‘tgan?",
+          "promptRu": "По бортовым часам межзвёздного корабля полёт длился Δt₀ = 6 лет. Сколько лет прошло по земным часам, если корабль двигался относительно Земли с постоянной скоростью v = 0,8c?",
           "options": [
             "10 yil",
             "3,6 yil",
             "7,5 yil",
             "16,7 yil"
+          ],
+          "optionsRu": [
+            "10 лет",
+            "3,6 года",
+            "7,5 года",
+            "16,7 года"
           ],
           "correctIndex": 0,
           "explanations": [
@@ -259,6 +386,12 @@
             "3,6 yil = 6 · 0,6 — vaqt sekinlashishi o‘rniga uzunlik qisqarishi formulasi qo‘llangan.",
             "7,5 yil v = 0,6c tezlikka mos keladi (6 / 0,8).",
             "16,7 yil = 6 / 0,36 — maxrajda kvadrat ildiz olinmay qolgan."
+          ],
+          "explanationsRu": [
+            "Δt = Δt₀ / √(1 − 0,8²) = 6 / √0,36 = 6 / 0,6 = 10 лет.",
+            "3,6 года = 6 · 0,6 — вместо формулы замедления времени применена формула сокращения длины.",
+            "7,5 года соответствует скорости v = 0,6c (6 / 0,8).",
+            "16,7 года = 6 / 0,36 — в знаменателе не извлечён квадратный корень."
           ]
         },
         {
@@ -266,7 +399,14 @@
           "tier": "national_certificate",
           "difficulty": "hard",
           "prompt": "Tinch holatda tomoni a₀ = 10 m bo‘lgan yupqa kvadrat plastina o‘zining bir tomoniga parallel yo‘nalishda v = 0,8c tezlik bilan harakatlanmoqda. Qo‘zg‘almas kuzatuvchi sanoq sistemasida plastinaning yuzasi necha m² ga teng bo‘ladi?",
+          "promptRu": "Тонкая квадратная пластина со стороной в покое a₀ = 10 m движется со скоростью v = 0,8c параллельно одной из своих сторон. Чему равна площадь пластины в системе отсчёта неподвижного наблюдателя (в m²)?",
           "options": [
+            "60 m²",
+            "36 m²",
+            "100 m²",
+            "80 m²"
+          ],
+          "optionsRu": [
             "60 m²",
             "36 m²",
             "100 m²",
@@ -278,6 +418,12 @@
             "36 m² = 6 · 6 — ko‘ndalang tomon ham qisqaradi deb o‘ylash oqibati (aslida ko‘ndalang o‘lcham o‘zgarmaydi!).",
             "100 m² tinch holatdagi xususiy yuza.",
             "80 m² v = 0,6c tezlikka mos keladi."
+          ],
+          "explanationsRu": [
+            "Сокращается только сторона вдоль движения: a_x = 10 · √(1 − 0,64) = 6 m. Поперечная сторона не меняется: a_y = 10 m. Значит площадь S = 6 · 10 = 60 m²!",
+            "36 m² = 6 · 6 — ошибка из-за предположения, что поперечная сторона тоже сокращается (на самом деле поперечный размер неизменен!).",
+            "100 m² — собственная площадь в состоянии покоя.",
+            "80 m² соответствует скорости v = 0,6c."
           ]
         },
         {
@@ -285,7 +431,14 @@
           "tier": "aplus_challenge",
           "difficulty": "hard",
           "prompt": "Sterjen o‘z uzunligi bo‘ylab qanday v tezlikda harakatlanganda qo‘zg‘almas kuzatuvchiga uning uzunligi xususiy uzunligidan 2 marta qisqa (l = l₀ / 2) bo‘lib o‘lchanadi?",
+          "promptRu": "С какой скоростью v должен двигаться стержень вдоль своей длины, чтобы неподвижный наблюдатель измерил его длину в 2 раза меньше собственной (l = l₀ / 2)?",
           "options": [
+            "(√3 / 2) · c ≈ 0,866 c",
+            "0,5 c",
+            "(√2 / 2) · c ≈ 0,707 c",
+            "0,75 c"
+          ],
+          "optionsRu": [
             "(√3 / 2) · c ≈ 0,866 c",
             "0,5 c",
             "(√2 / 2) · c ≈ 0,707 c",
@@ -297,6 +450,12 @@
             "v = 0,5c da l = l₀·√0,75 ≈ 0,866·l₀ (atigi 13,4% ga qisqaradi, 2 marta emas!).",
             "v = (√2 / 2)c da l = l₀ / √2 ≈ 0,707·l₀ bo‘ladi.",
             "v²/c² = 3/4 dan ildiz olmasdan 0,75c deb yozib qo‘yilgan."
+          ],
+          "explanationsRu": [
+            "Из формулы сокращения длины: l / l₀ = √(1 − v²/c²) = 1/2 ⇒ 1 − v²/c² = 1/4 ⇒ v²/c² = 3/4 ⇒ v = (√3 / 2)·c ≈ 0,866c.",
+            "При v = 0,5c имеем l = l₀·√0,75 ≈ 0,866·l₀ (сокращение всего на 13,4%, а не в 2 раза!).",
+            "При v = (√2 / 2)c получается l = l₀ / √2 ≈ 0,707·l₀.",
+            "Из v²/c² = 3/4 не извлечён квадратный корень, из-за чего получилось 0,75c."
           ]
         }
       ],
@@ -305,7 +464,14 @@
         "tier": "beginner",
         "difficulty": "easy",
         "prompt": "Zarracha laboratoriyaga nisbatan v = 0,6c tezlik bilan harakatlanmoqda. Ushbu tezlikka mos Lorens faktori γ = 1 / √(1 − v²/c²) nimaga teng?",
+        "promptRu": "Частица движется относительно лаборатории со скоростью v = 0,6c. Чему равен соответствующий этой скорости лоренц-фактор γ = 1 / √(1 − v²/c²)?",
         "options": [
+          "1,25",
+          "0,80",
+          "1,67",
+          "1,56"
+        ],
+        "optionsRu": [
           "1,25",
           "0,80",
           "1,67",
@@ -317,13 +483,24 @@
           "0,80 = 1/γ — Lorens faktori har doim γ ≥ 1 bo‘ladi!",
           "1,67 = 5/3 — bu v = 0,8c tezlikdagi Lorens faktori.",
           "1,56 = 1 / 0,64 — kvadrat ildiz olmay bo‘lishdan chiqadi."
+        ],
+        "explanationsRu": [
+          "По формуле лоренц-фактора: γ = 1 / √(1 − 0,36) = 1 / √0,64 = 1 / 0,8 = 1,25.",
+          "0,80 = 1/γ — лоренц-фактор всегда удовлетворяет условию γ ≥ 1!",
+          "1,67 = 5/3 — это лоренц-фактор при скорости v = 0,8c.",
+          "1,56 = 1 / 0,64 — деление без извлечения квадратного корня."
         ]
       },
       "summary": [
         "Vakuumdagi yorug‘lik tezligi c = 3·10⁸ m/s barcha inersial sanoq sistemalarida o‘zgarmas va tabiatdagi maksimal signal tezligidir.",
         "Harakatdagi sanoq sistemasida vaqt Δt = γ·Δt₀ qonuni bo‘yicha sekinlashadi, bo‘ylama uzunlik esa l = l₀ / γ qonuni bo‘yicha qisqaradi (ko‘ndalang o‘lchamlar o‘zgarmaydi)."
       ],
+      "summaryRu": [
+        "Скорость света в вакууме c = 3·10⁸ m/s одинакова во всех инерциальных системах отсчёта и является максимальной скоростью передачи сигнала в природе.",
+        "В движущейся системе отсчёта время замедляется по закону Δt = γ·Δt₀, а продольная длина сокращается по закону l = l₀ / γ (поперечные размеры не изменяются)."
+      ],
       "nextStepBridge": "Agar hech bir jism c dan tez ucha olmasa, 0,99c tezlikdagi jismga doimiy kuch qo‘yib tezlatishda davom etsak berilgan energiya qayerga ketadi? Keyingi darsda relyativistik impuls va mashhur E = mc² qonunini ochamiz!",
+      "nextStepBridgeRu": "Если ни одно тело не может лететь быстрее c, куда уходит энергия, когда мы продолжаем действовать постоянной силой на тело, уже разогнанное до 0,99c? В следующем уроке откроем релятивистский импульс и знаменитый закон E = mc²!",
       "provenance": [
         "UZBMB Fizika fanidan Milliy sertifikat spetsifikatsiyasi (Maxsus nisbiylik nazariyasi postulatlari, vaqt va uzunlik nisbiyligi)",
         "OpenStax University Physics Volume 3, Chapter 5.1–5.4: Relativity of Simultaneity, Time Dilation, and Length Contraction (CC BY 4.0)"
@@ -331,8 +508,11 @@
     },
     {
       "id": "lesson_phys_07_02",
+      "translationSource": "ai",
       "title": "Relyativistik tezliklarni qo‘shish, impuls va massa-energiya bog‘lanishi (E = mc²)",
+      "titleRu": "Релятивистское сложение скоростей, импульс и взаимосвязь массы и энергии (E = mc²)",
       "description": "Tezliklarni qo‘shishning Eynshteyn qonuni, relyativistik impuls p = γmv, tinchlik va to‘la energiya E = γmc², kinetik energiya hamda E² = E₀² + (pc)² invariant uchburchagi.",
+      "descriptionRu": "Релятивистский закон сложения скоростей Эйнштейна, релятивистский импульс p = γmv, энергия покоя и полная энергия E = γmc², кинетическая энергия и инвариантный треугольник E² = E₀² + (pc)².",
       "estimatedMinutes": 17,
       "prerequisites": [
         "lesson_phys_07_01"
@@ -342,24 +522,41 @@
         "Klassik impuls p = mv va kinetik energiya E_k = ½mv² (lesson_phys_02_04–02_05)",
         "Lorens faktori γ = 1 / √(1 − v²/c²) (lesson_phys_07_01)"
       ],
+      "priorKnowledgeRu": [
+        "Классический импульс p = mv и кинетическая энергия E_k = ½mv² (lesson_phys_02_04–02_05)",
+        "Лоренц-фактор γ = 1 / √(1 − v²/c²) (lesson_phys_07_01)"
+      ],
       "objectives": [
         "Relyativistik tezliklarni qo‘shish formulasi u = (v₁ + v₂) / (1 + v₁v₂/c²) yordamida nisbiy tezlik doim c dan kichik chiqishini hisoblaydi.",
         "Relyativistik impuls p = γmv, tinchlik energiyasi E₀ = mc², to‘la energiya E = γmc² va kinetik energiya E_k = (γ − 1)mc² ni topadi.",
         "Energiya-impuls invariant munosabati E² = (mc²)² + (pc)² ni ham massali zarralar, ham massasiz foton (E = pc) uchun qo‘llaydi."
       ],
+      "objectivesRu": [
+        "Вычисляет с помощью формулы релятивистского сложения скоростей u = (v₁ + v₂) / (1 + v₁v₂/c²), что относительная скорость всегда остаётся меньше c.",
+        "Находит релятивистский импульс p = γmv, энергию покоя E₀ = mc², полную энергию E = γmc² и кинетическую энергию E_k = (γ − 1)mc².",
+        "Применяет инвариантное соотношение энергии и импульса E² = (mc²)² + (pc)² как для массивных частиц, так и для безмассового фотона (E = pc)."
+      ],
       "phenomenon": "Shveysariyadagi Katta adron kollayderida (LHC) protonlarga minglab gigaelektronvolt energiya beriladi: proton tezligi 0,99999999c ga yetadi, unga energiyani 2 marta ko‘paytirib bersangiz ham tezligi c dan oshib ketmaydi, biroq uning impulsi va to‘qnashuv qudrati ikki barobar oshadi! Mashhur E = mc² tenglama aslida nimani anglatadi?",
+      "phenomenonRu": "В Большом адронном коллайдере (LHC) в Швейцарии протонам сообщают энергию в тысячи гигаэлектронвольт: скорость протона достигает 0,99999999c, и даже если увеличить сообщаемую ему энергию вдвое, его скорость не превысит c, зато его импульс и мощь столкновения вырастут вдвое! Что же на самом деле означает знаменитое уравнение E = mc²?",
       "explanation": [
         "Lorens almashtirishlaridan **tezliklarni qo‘shishning relyativistik qonuni** kelib chiqadi: agar $K'$ sistema $K$ ga nisbatan $v_1$ tezlikda, jism esa $K'$ ga nisbatan shu o‘q bo‘ylab $v_2$ tezlikda harakatlansa, jismning $K$ ga nisbatan tezligi: $u = \\frac{v_1 + v_2}{1 + \\frac{v_1 v_2}{c^2}}$ (qarama-qarshi yo‘nalishda ishora ayiriladi). Tekshirib ko‘ring: agar $v_2 = c$ (yorug‘lik nuri) bo‘lsa, $u = \\frac{v_1 + c}{1 + v_1/c} = c$ chiqadi! Kichik tezliklarda ($v_1, v_2 \\ll c$) maxrajdagi $v_1 v_2/c^2 \\to 0$ bo‘lib oddiy Galiley formulasi $u = v_1 + v_2$ qaytib keladi.",
         "Impulsning saqlanish qonuni barcha inersial sistemalarda o‘rinli qolishi uchun $m$ tinchlik massali zarraning **relyativistik impulsi** $\\vec{p} = \\gamma m \\vec{v} = \\frac{m\\vec{v}}{\\sqrt{1 - v^2/c^2}}$ ko‘rinishiga ega bo‘ladi (zamonaviy fizikada $m$ — tezlikka bog‘liq bo‘lmagan invariant massa, tezlik oshishi bilan massa emas, $\\gamma$ orqali impuls va energiya cheksiz ortadi!).",
         "Eynshteynning eng buyuk kashfiyoti — **massa va energiyaning o‘zaro bog‘lanish qonuni**: har qanday $m$ massali tinch jism **tinchlik energiyasi** $E_0 = mc^2$ zahirasiga ega! Harakatdagi jismning **to‘la energiyasi** $E = \\gamma mc^2 = \\frac{mc^2}{\\sqrt{1 - v^2/c^2}}$, **relyativistik kinetik energiyasi** esa to‘la va tinchlik energiyalari ayirmasidir: $E_k = E - E_0 = (\\gamma - 1)mc^2$ ($v \\ll c$ da Teylor yoyilmasi $\\gamma \\approx 1 + \\frac{v^2}{2c^2}$ dan aynan $E_k \\approx \\frac{1}{2}mv^2$ chiqadi!). Energiya va impulsni bog‘lovchi oltin Pifagor tenglamasi: $E^2 = E_0^2 + (pc)^2 = (mc^2)^2 + (pc)^2$. Tinchlik massasi nol ($m = 0$) bo‘lgan yorug‘lik fotoni doimo $c$ tezlikda harakatlanadi va u uchun $E = pc$!"
       ],
+      "explanationRu": [
+        "Из преобразований Лоренца вытекает **релятивистский закон сложения скоростей**: если система $K'$ движется относительно $K$ со скоростью $v_1$, а тело движется относительно $K'$ вдоль той же оси со скоростью $v_2$, то скорость тела относительно $K$ равна: $u = \\frac{v_1 + v_2}{1 + \\frac{v_1 v_2}{c^2}}$ (при противоположных направлениях знак меняется на минус). Проверьте: если $v_2 = c$ (световой луч), получается $u = \\frac{v_1 + c}{1 + v_1/c} = c$! При малых скоростях ($v_1, v_2 \\ll c$) слагаемое $v_1 v_2/c^2 \\to 0$ в знаменателе исчезает и возвращается обычная формула Галилея $u = v_1 + v_2$.",
+        "Чтобы закон сохранения импульса оставался справедливым во всех инерциальных системах отсчёта, **релятивистский импульс** частицы с массой покоя $m$ должен иметь вид $\\vec{p} = \\gamma m \\vec{v} = \\frac{m\\vec{v}}{\\sqrt{1 - v^2/c^2}}$ (в современной физике $m$ — инвариантная масса, не зависящая от скорости; с ростом скорости неограниченно растёт не масса, а импульс и энергия через фактор $\\gamma$!).",
+        "Величайшее открытие Эйнштейна — **закон взаимосвязи массы и энергии**: любое покоящееся тело массы $m$ обладает запасом **энергии покоя** $E_0 = mc^2$! **Полная энергия** движущегося тела равна $E = \\gamma mc^2 = \\frac{mc^2}{\\sqrt{1 - v^2/c^2}}$, а **релятивистская кинетическая энергия** есть разность полной энергии и энергии покоя: $E_k = E - E_0 = (\\gamma - 1)mc^2$ (при $v \\ll c$ из разложения Тейлора $\\gamma \\approx 1 + \\frac{v^2}{2c^2}$ получается именно $E_k \\approx \\frac{1}{2}mv^2$!). Золотое пифагорово тождество, связывающее энергию и импульс: $E^2 = E_0^2 + (pc)^2 = (mc^2)^2 + (pc)^2$. Фотон света с нулевой массой покоя ($m = 0$) всегда движется со скоростью $c$, и для него $E = pc$!"
+      ],
       "lawOriginAndLimits": "Klassik kinetik energiya formulasi $E_k = \\frac{1}{2}mv^2$ ni $v > 0{,}2c$ bo‘lgan relyativistik zarrachalarga (masalan, yuqori kuchlanishda tezlatilgan elektronlarga yoki beta-zarralarga) qo‘llab bo‘lmaydi! Masalan, $v = 0{,}8c$ da klassik hisob $0{,}32mc^2$ bersa, haqiqiy relyativistik kinetik energiya $(\\frac{5}{3} - 1)mc^2 \\approx 0{,}67mc^2$ — ikki barobardan ko‘proq katta bo‘ladi!",
+      "lawOriginAndLimitsRu": "Классическую формулу кинетической энергии $E_k = \\frac{1}{2}mv^2$ нельзя применять к релятивистским частицам со скоростью $v > 0{,}2c$ (например, к электронам, разогнанным высоким напряжением, или бета-частицам)! Например, при $v = 0{,}8c$ классический расчёт даёт $0{,}32mc^2$, тогда как истинная релятивистская кинетическая энергия равна $(\\frac{5}{3} - 1)mc^2 \\approx 0{,}67mc^2$ — более чем вдвое больше!",
       "terms": [
         {
           "term": "Relyativistik tezliklarni qo‘shish",
           "symbol": "u = (v₁+v₂)/(1 + v₁v₂/c²)",
           "siUnit": "m/s",
           "meaning": "Har qanday ikki harakat qo‘shilganda ham natijaviy nisbiy tezlik yorug‘lik tezligi c dan oshmasligini ta’minlovchi kinematik qonun.",
+          "meaningRu": "Кинематический закон, гарантирующий, что при сложении любых двух движений результирующая относительная скорость не превысит скорости света c.",
           "en": "Relativistic velocity addition",
           "ru": "Релятивистское сложение скоростей"
         },
@@ -368,6 +565,7 @@
           "symbol": "p⃗ = γmv⃗",
           "siUnit": "kg·m/s",
           "meaning": "v → c da cheksizlikka intiluvchi va barcha inersial sistemalarda saqlanuvchi impuls ifodasi.",
+          "meaningRu": "Выражение импульса, стремящееся к бесконечности при v → c и сохраняющееся во всех инерциальных системах отсчёта.",
           "en": "Relativistic momentum",
           "ru": "Релятивистский импульс"
         },
@@ -376,6 +574,7 @@
           "symbol": "E₀ = mc² ; E = γmc²",
           "siUnit": "J (MeV)",
           "meaning": "Jismning tinch holatdagi ichki energiyasi hamda harakatdagi to‘la relyativistik energiyasi.",
+          "meaningRu": "Внутренняя энергия покоящегося тела и полная релятивистская энергия движущегося тела.",
           "en": "Rest energy and total energy",
           "ru": "Энергия покоя и полная энергия"
         },
@@ -384,6 +583,7 @@
           "symbol": "E² − (pc)² = (mc²)²",
           "siUnit": "J² (MeV²)",
           "meaning": "Barcha inersial sanoq sistemalarida bir xil qiymatga ega bo‘lgan relyativistik bog‘lanish.",
+          "meaningRu": "Релятивистское соотношение, имеющее одинаковое значение во всех инерциальных системах отсчёта.",
           "en": "Energy-momentum relation",
           "ru": "Инвариант энергии-импульса"
         }
@@ -391,38 +591,54 @@
       "formula": {
         "latex": "u = \\frac{v_1 + v_2}{1 + \\frac{v_1 v_2}{c^2}}, \\qquad p = \\gamma mv, \\qquad E_0 = mc^2, \\qquad E = \\gamma mc^2, \\qquad E_k = (\\gamma - 1)mc^2, \\qquad E^2 = E_0^2 + (pc)^2",
         "description": "Relyativistik tezliklarni qo‘shish, impuls va energiya formulalari.",
+        "descriptionRu": "Формулы релятивистского сложения скоростей, импульса и энергии.",
         "variables": [
           {
             "symbol": "1 eV = 1,6·10⁻¹⁹ J",
-            "meaning": "Elementar zarralar fizikasidagi energiya birligi (1 MeV = 10⁶ eV, 1 GeV = 10⁹ eV)"
+            "meaning": "Elementar zarralar fizikasidagi energiya birligi (1 MeV = 10⁶ eV, 1 GeV = 10⁹ eV)",
+            "meaningRu": "Единица энергии в физике элементарных частиц (1 MeV = 10⁶ eV, 1 GeV = 10⁹ eV)"
           },
           {
             "symbol": "p·c = β·E",
-            "meaning": "Impuls va to‘la energiya orasidagi juda qulay nisbat: v/c = (pc) / E!"
+            "meaning": "Impuls va to‘la energiya orasidagi juda qulay nisbat: v/c = (pc) / E!",
+            "meaningRu": "Очень удобное соотношение между импульсом и полной энергией: v/c = (pc) / E!"
           },
           {
             "symbol": "ΔE = Δm · c²",
-            "meaning": "Tizim energiyasi ΔE ga o‘zgarsa, uning tinchlik massasi Δm = ΔE / c² ga o‘zgaradi (yadro reaksiyalari asosi!)"
+            "meaning": "Tizim energiyasi ΔE ga o‘zgarsa, uning tinchlik massasi Δm = ΔE / c² ga o‘zgaradi (yadro reaksiyalari asosi!)",
+            "meaningRu": "При изменении энергии системы на ΔE её масса покоя меняется на Δm = ΔE / c² (основа ядерных реакций!)"
           }
         ]
       },
       "workedExamples": [
         {
           "title": "1-masala (Standart): Qarama-qarshi uchayotgan protonlarning nisbiy tezligi",
+          "titleRu": "Задача 1 (Стандарт): Относительная скорость встречных протонов",
           "problem": "Kollayder trubasida laboratoriyaga nisbatan qarama-qarshi tomondan v₁ = 0,8c va v₂ = 0,5c tezlik bilan yaqinlashayotgan ikkita protonning bir-biriga nisbatan relyativistik tezligini toping.",
+          "problemRu": "В трубе коллайдера два протона движутся навстречу друг другу со скоростями v₁ = 0,8c и v₂ = 0,5c относительно лаборатории. Найдите релятивистскую скорость сближения протонов относительно друг друга.",
           "given": "v₁ = 0,8c; v₂ = 0,5c",
+          "givenRu": "v₁ = 0,8c; v₂ = 0,5c",
           "formulaLatex": "u_{\\text{nisb}} = \\frac{v_1 + v_2}{1 + \\frac{v_1 v_2}{c^2}}",
           "solutionSteps": [
             "Klassik fizika 0,8c + 0,5c = 1,3c > c (imkonsiz!) degan bo‘lardi; relyativistik formulani qo‘llaymiz:",
             "Surat: 0,8c + 0,5c = 1,3c; maxraj: 1 + 0,8 · 0,5 = 1 + 0,4 = 1,4.",
             "Nisbiy tezlik: u_nisb = 1,3c / 1,4 = (13/14)c ≈ 0,929c < c!"
           ],
-          "answer": "u_nisb = (13/14)c ≈ 0,929c"
+          "solutionStepsRu": [
+            "Классическая физика дала бы 0,8c + 0,5c = 1,3c > c (невозможно!); применим релятивистскую формулу:",
+            "Числитель: 0,8c + 0,5c = 1,3c; знаменатель: 1 + 0,8 · 0,5 = 1 + 0,4 = 1,4.",
+            "Относительная скорость: u_отн = 1,3c / 1,4 = (13/14)c ≈ 0,929c < c!"
+          ],
+          "answer": "u_nisb = (13/14)c ≈ 0,929c",
+          "answerRu": "u_отн = (13/14)c ≈ 0,929c"
         },
         {
           "title": "2-masala (Milliy sertifikat): Zarraning to‘la, kinetik energiyasi va impulsi",
+          "titleRu": "Задача 2 (Национальный сертификат): Полная, кинетическая энергия и импульс частицы",
           "problem": "Tinchlik energiyasi E₀ = 0,5 MeV bo‘lgan zarracha v = 0,6c tezlikkacha tezlatildi. Zarrachaning to‘la energiyasi E, kinetik energiyasi E_k va pc kattaligini toping.",
+          "problemRu": "Частицу с энергией покоя E₀ = 0,5 MeV разогнали до скорости v = 0,6c. Найдите её полную энергию E, кинетическую энергию E_k и величину pc.",
           "given": "E₀ = 0,5 MeV; β = v/c = 0,6",
+          "givenRu": "E₀ = 0,5 MeV; β = v/c = 0,6",
           "formulaLatex": "\\gamma = \\frac{1}{\\sqrt{1 - \\beta^2}}, \\qquad E = \\gamma E_0, \\qquad E_k = (\\gamma - 1)E_0, \\qquad pc = \\sqrt{E^2 - E_0^2}",
           "solutionSteps": [
             "β = 0,6 uchun Lorens faktori γ = 1 / 0,8 = 1,25.",
@@ -430,82 +646,135 @@
             "Kinetik energiya: E_k = E − E₀ = 0,625 − 0,500 = 0,125 MeV.",
             "Energiya-impuls uchburchagidan: pc = √(0,625² − 0,5²) = 0,375 MeV (yoki β·E = 0,6 · 0,625 = 0,375 MeV)."
           ],
-          "answer": "E = 0,625 MeV; E_k = 0,125 MeV; p = 0,375 MeV/c"
+          "solutionStepsRu": [
+            "Для β = 0,6 лоренц-фактор равен γ = 1 / 0,8 = 1,25.",
+            "Полная энергия: E = 1,25 · 0,5 = 0,625 MeV.",
+            "Кинетическая энергия: E_k = E − E₀ = 0,625 − 0,500 = 0,125 MeV.",
+            "Из треугольника энергии-импульса: pc = √(0,625² − 0,5²) = 0,375 MeV (или β·E = 0,6 · 0,625 = 0,375 MeV)."
+          ],
+          "answer": "E = 0,625 MeV; E_k = 0,125 MeV; p = 0,375 MeV/c",
+          "answerRu": "E = 0,625 MeV; E_k = 0,125 MeV; p = 0,375 MeV/c"
         }
       ],
       "visual": {
         "kind": "relativity",
         "simKind": "relativistic_energy",
         "title": "Relyativistik kinetik energiya E_k = (γ − 1)mc² va klassik ½mv² solishtiruvi hamda E-pc-E₀ uchburchagi",
+        "titleRu": "Сравнение релятивистской кинетической энергии E_k = (γ − 1)mc² с классической ½mv² и треугольник E–pc–E₀",
         "caption": "Massali zarrani c tezlikkacha yetkazish uchun cheksiz energiya (E_k → ∞) talab etiladi — aynan shuning uchun c hech bir massali jism bosib o‘ta olmaydigan tabiiy devordir!",
+        "captionRu": "Чтобы разогнать массивную частицу до скорости c, потребовалась бы бесконечная энергия (E_k → ∞) — именно поэтому скорость c представляет собой естественный барьер, непреодолимый ни для одного тела с массой!",
         "altText": "Relyativistik va klassik kinetik energiya grafiklari hamda E, E0, pc to‘g‘ri burchakli uchburchagi",
+        "altTextRu": "Графики релятивистской и классической кинетической энергии, а также прямоугольный треугольник E, E0, pc",
         "callouts": [
           {
             "symbol": "E₀ = mc²",
             "label": "Tinchlikdagi ichki energiya",
-            "valueHint": "1 kg massada 9·10¹⁶ J energiya yashiringan!"
+            "labelRu": "Внутренняя энергия в состоянии покоя",
+            "valueHint": "1 kg massada 9·10¹⁶ J energiya yashiringan!",
+            "valueHintRu": "В 1 kg массы скрыта энергия 9·10¹⁶ J!"
           },
           {
             "symbol": "E_k = (γ − 1)mc²",
             "label": "Relyativistik kinetik energiya",
-            "valueHint": "½γmv² EMAS! Aynan (γ − 1)mc²!"
+            "labelRu": "Релятивистская кинетическая энергия",
+            "valueHint": "½γmv² EMAS! Aynan (γ − 1)mc²!",
+            "valueHintRu": "НЕ ½γmv²! Именно (γ − 1)mc²!"
           },
           {
             "symbol": "E² = E₀² + (pc)²",
             "label": "Relyativistik Pifagor teoremasi",
-            "valueHint": "Foton uchun E₀ = 0 ⇒ E = p·c"
+            "labelRu": "Релятивистская теорема Пифагора",
+            "valueHint": "Foton uchun E₀ = 0 ⇒ E = p·c",
+            "valueHintRu": "Для фотона E₀ = 0 ⇒ E = p·c"
           }
         ]
       },
       "lab": {
         "simKind": "relativistic_energy",
         "title": "Relyativistik zarrachalar tezlatkichi va energiya-impuls analizatori",
+        "titleRu": "Ускоритель релятивистских частиц и анализатор энергии-импульса",
         "goal": "Zarracha tezligi β = v/c va tinchlik energiyasi E₀ (MeV) ni boshqarib, relyativistik E_k bilan klassik ½mv² orasidagi farq qachon keskin ochilishini tekshiring.",
+        "goalRu": "Управляя скоростью частицы β = v/c и энергией покоя E₀ (MeV), проверьте, при каких скоростях расхождение между релятивистской E_k и классической ½mv² становится резким.",
         "formulaLatex": "E = \\gamma E_0, \\qquad E_k = (\\gamma - 1)E_0, \\qquad E_{k,\\text{kl}} = \\frac{1}{2}E_0\\beta^2, \\qquad pc = \\gamma\\beta E_0",
         "predictionPrompt": "Tinchlik energiyasi E₀ = 10 MeV bo‘lgan zarracha β = 0,8c tezlikda uchganda uning haqiqiy relyativistik kinetik energiyasi E_k va klassik ½mv² formula beradigan qiymat necha MeV bo‘ladi?",
+        "predictionPromptRu": "Каковы истинная релятивистская кинетическая энергия E_k и классическое приближение ½mv² (в MeV) для частицы с энергией покоя E₀ = 10 MeV, движущейся со скоростью β = 0,8c?",
         "predictionOptions": [
           "Relyativistik E_k = 6,67 MeV, klassik taqribiylik esa 3,20 MeV (2 marta farq qiladi!)",
           "Ikkalasi ham bir xil 3,20 MeV chiqadi",
           "Relyativistik E_k = 16,67 MeV, klassik esa 6,40 MeV",
           "Relyativistik E_k klassikdan kichikroq (1,60 MeV) chiqadi"
         ],
+        "predictionOptionsRu": [
+          "Релятивистская E_k = 6,67 MeV, а классическое приближение — 3,20 MeV (различие более чем в 2 раза!)",
+          "Обе формулы дают одинаковое значение 3,20 MeV",
+          "Релятивистская E_k = 16,67 MeV, классическая — 6,40 MeV",
+          "Релятивистская E_k получается меньше классической (1,60 MeV)"
+        ],
         "correctPredictionIndex": 0,
         "predictionExplanation": "β = 0,8 da γ = 5/3 ≈ 1,667. To‘la energiya E = 16,67 MeV, kinetik energiya E_k = (5/3 − 1)·10 = 6,67 MeV! Klassik ½·10·0,8² = 3,20 MeV esa ikki barobardan ko‘proq xato beradi.",
+        "predictionExplanationRu": "При β = 0,8 имеем γ = 5/3 ≈ 1,667. Полная энергия E = 16,67 MeV, а кинетическая E_k = (5/3 − 1)·10 = 6,67 MeV! Классическая формула ½·10·0,8² = 3,20 MeV занижает результат более чем вдвое.",
         "instructions": [
           "E₀ = 10 MeV da β = 0,10c, β = 0,60c, β = 0,80c va β = 0,96c nuqtalardagi E, E_k, E_k,kl va p·c qiymatlarini jadvalga kiriting.",
           "Grafikdagi ikki egri chiziq β < 0,2c da ustma-ust tushishini, β > 0,6c da esa relyativistik egri chiziq keskin yuqoriga ajralib ketishini tahlil qiling."
         ],
+        "instructionsRu": [
+          "При E₀ = 10 MeV занесите в таблицу значения E, E_k, E_k,кл и p·c для точек β = 0,10c, β = 0,60c, β = 0,80c и β = 0,96c.",
+          "Проанализируйте, как две кривые на графике совпадают при β < 0,2c и как релятивистская кривая стремительно уходит вверх при β > 0,6c."
+        ],
         "conclusion": "Zarracha tezligi c ga yaqinlashganda unga berilayotgan ish tezlikni deyarli oshirmasdan, Lorens faktori γ orqali to‘la energiya va impulsni cheksiz oshiradi.",
+        "conclusionRu": "При приближении скорости частицы к c совершаемая над ней работа почти не увеличивает скорость, но через лоренц-фактор γ неограниченно увеличивает полную энергию и импульс.",
         "safetyLevel": "virtual_only",
-        "safetyNote": "Yuqori energiyali tezlatkichlar kuchli ionlashtiruvchi sinxrotron va tormoz nurlanishi chiqargani uchun yer osti radiatsion himoyalangan tunnellarda joylashtiriladi."
+        "safetyNote": "Yuqori energiyali tezlatkichlar kuchli ionlashtiruvchi sinxrotron va tormoz nurlanishi chiqargani uchun yer osti radiatsion himoyalangan tunnellarda joylashtiriladi.",
+        "safetyNoteRu": "Высокоэнергетические ускорители порождают мощное ионизирующее синхротронное и тормозное излучение, поэтому их размещают в подземных туннелях с радиационной защитой."
       },
       "graphAnalysis": "Grafikda pastki ko‘k punktir chiziq klassik parabola E_k,kl = ½E₀β² bo‘lib β → 1 da atigi 0,5E₀ ga boradi; haqiqiy relyativistik E_k = (1/√(1−β²) − 1)E₀ egri chizig‘i esa β → 1 vertikal devoriga yaqinlashganda yuqoriga cheksizlikka tik o‘sib ketadi!",
+      "graphAnalysisRu": "Нижняя синяя пунктирная линия на графике — классическая парабола E_k,кл = ½E₀β², достигающая при β → 1 лишь 0,5E₀; истинная же релятивистская кривая E_k = (1/√(1−β²) − 1)E₀ при приближении к вертикальному барьеру β → 1 круто устремляется вверх к бесконечности!",
       "practicalActivity": {
         "title": "Quyoshning 1 soniyada nurlatadigan energiyasidan uning massa yo‘qotishini hisoblash",
+        "titleRu": "Расчёт потери массы Солнца по энергии, излучаемой им за 1 секунду",
         "goal": "E = mc² qonunini astrofizik miqyosda qo‘llab, Quyosh nurlanishining massa ekvivalentini topish.",
+        "goalRu": "Применить закон E = mc² в астрофизическом масштабе и найти массовый эквивалент солнечного излучения.",
         "safetyLevel": "virtual_only",
         "safetyRules": [
           "Nazariy-astrofizik hisoblash mashg‘uloti."
+        ],
+        "safetyRulesRu": [
+          "Теоретико-астрофизическое расчётное занятие."
         ],
         "measuredQuantities": [
           "Quyoshning nurlanish quvvati P ≈ 3,8·10²⁶ W",
           "1 soniyada nurlanishga aylangan massa Δm = ΔE / c² (kg/s)"
         ],
+        "measuredQuantitiesRu": [
+          "Мощность излучения Солнца P ≈ 3,8·10²⁶ W",
+          "Масса, превращающаяся в излучение за 1 секунду: Δm = ΔE / c² (kg/s)"
+        ],
         "steps": [
           "Quyosh har 1 soniyada koinotga ΔE = 3,8·10²⁶ J yorug‘lik va issiqlik energiyasi tarqatadi.",
           "Δm = ΔE / c² = 3,8·10²⁶ / (9·10¹⁶) ni hisoblab, Quyosh har soniyada qancha million tonna yengillashayotganini aniqlang!"
         ],
-        "expectedOutcome": "Quyosh termoyadro sintezi tufayli har soniyada Δm ≈ 4,2·10⁹ kg (4,2 million tonna!) massasini elektromagnit nurlanish energiyasiga aylantiradi (ammo Quyosh massasi 2·10³⁰ kg bo‘lgani uchun bu zaxira yana ~5 milliard yilga yetadi!)."
+        "stepsRu": [
+          "Каждую 1 секунду Солнце излучает в космос ΔE = 3,8·10²⁶ J световой и тепловой энергии.",
+          "Вычислите Δm = ΔE / c² = 3,8·10²⁶ / (9·10¹⁶) и определите, на сколько миллионов тонн Солнце становится легче каждую секунду!"
+        ],
+        "expectedOutcome": "Quyosh termoyadro sintezi tufayli har soniyada Δm ≈ 4,2·10⁹ kg (4,2 million tonna!) massasini elektromagnit nurlanish energiyasiga aylantiradi (ammo Quyosh massasi 2·10³⁰ kg bo‘lgani uchun bu zaxira yana ~5 milliard yilga yetadi!).",
+        "expectedOutcomeRu": "В результате термоядерного синтеза Солнце каждую секунду превращает в энергию электромагнитного излучения Δm ≈ 4,2·10⁹ kg (4,2 миллиона тонн!) своей массы (однако при массе Солнца 2·10³⁰ kg этого запаса хватит ещё примерно на 5 миллиардов лет!)."
       },
       "commonMistakes": [
         "Relyativistik kinetik energiyani E_k = ½·γ·m·v² deb yozib yuborish — bu MUTLAQO XATO formula! To‘g‘ri formula faqat E_k = E − E₀ = (γ − 1)mc²!",
         "Ikki kosmik kema Yerga nisbatan qarama-qarshi tomondan 0,8c va 0,8c tezlikda kelsa, bir kemaning ikkinchisiga nisbatan tezligini 1,6c deb olish — kema sanoq sistemasida u = (0,8 + 0,8)/(1 + 0,64)c = (1,6 / 1,64)c ≈ 0,976c < c bo‘ladi!",
         "«Fotonning tinchlik massasi m = 0 bo‘lsa, uning energiyasi va impulsi ham 0 bo‘ladi» deb o‘ylash — foton hech qachon tinch turmaydi (v = c) va E² = E₀² + (pc)² dan m = 0 uchun E = p·c ≠ 0 kelib chiqadi!"
       ],
+      "commonMistakesRu": [
+        "Записывать релятивистскую кинетическую энергию как E_k = ½·γ·m·v² — это АБСОЛЮТНО НЕВЕРНАЯ формула! Единственно верная формула — E_k = E − E₀ = (γ − 1)mc²!",
+        "Если два космических корабля летят навстречу друг другу со скоростями 0,8c и 0,8c относительно Земли, считать их относительную скорость равной 1,6c — в системе отсчёта корабля u = (0,8 + 0,8)/(1 + 0,64)c = (1,6 / 1,64)c ≈ 0,976c < c!",
+        "Считать, что «раз масса покоя фотона m = 0, то и его энергия с импульсом равны 0» — фотон никогда не покоится (v = c), а из E² = E₀² + (pc)² при m = 0 следует E = p·c ≠ 0!"
+      ],
       "flashcards": [
         {
           "id": "fc_phys_07_02_01",
           "front": "Relyativistik zarraning tinchlik, to‘la va kinetik energiyalari formulalari qanday?",
+          "frontRu": "Как записываются формулы энергии покоя, полной и кинетической энергии релятивистской частицы?",
           "backUz": "Tinchlik energiyasi: E₀ = mc². To‘la energiya: E = γ·mc². Kinetik energiya: E_k = E − E₀ = (γ − 1)·mc².",
           "backRu": "Энергия покоя: E₀ = mc². Полная энергия: E = γ·mc². Кинетическая энергия: E_k = E − E₀ = (γ − 1)·mc².",
           "example": "Agar E_k = E₀ bo‘lsa, E = 2E₀ ⇒ γ = 2 ⇒ v = (√3/2)c ≈ 0,866c!",
@@ -515,6 +784,7 @@
         {
           "id": "fc_phys_07_02_02",
           "front": "Relyativistik to‘la energiya E va impuls p orasidagi invariant bog‘lanish qanday?",
+          "frontRu": "Каково инвариантное соотношение между релятивистской полной энергией E и импульсом p?",
           "backUz": "E² = E₀² + (p·c)² = (mc²)² + (p·c)². Shuningdek zarracha tezligi β = v/c = (p·c) / E!",
           "backRu": "E² = E₀² + (p·c)² = (mc²)² + (p·c)². Скорость частицы β = v/c = (p·c) / E!",
           "example": "E₀ = 3 GeV va p = 4 GeV/c bo‘lsa, E = √(3² + 4²) = 5 GeV va E_k = 5 − 3 = 2 GeV!",
@@ -524,6 +794,7 @@
         {
           "id": "fc_phys_07_02_03",
           "front": "Tezliklarni qo‘shishning relyativistik qonuni qanday yoziladi?",
+          "frontRu": "Как записывается релятивистский закон сложения скоростей?",
           "backUz": "Bir yo‘nalishda (yoki qarama-qarshi yaqinlashayotgan ikki jismning bir-biriga nisbatan tezligi): u = (v₁ + v₂) / (1 + v₁v₂ / c²).",
           "backRu": "u = (v₁ + v₂) / (1 + v₁v₂ / c²). При любом сложении скоростей u ≤ c.",
           "example": "v₁ = 0,5c va v₂ = 0,5c bir yo‘nalishda qo‘shilsa u = 1,0c / 1,25 = 0,8c.",
@@ -537,7 +808,14 @@
           "tier": "beginner",
           "difficulty": "easy",
           "prompt": "Eynshteyn formulasiga binoan massasi m = 1 g bo‘lgan moddaning tinchlikdagi energiyasi E₀ = mc² necha terajoulga (1 TJ = 10¹² J) teng? (c = 3·10⁸ m/s)",
+          "promptRu": "Чему равна энергия покоя E₀ = mc² вещества массой m = 1 g по формуле Эйнштейна в тераджоулях (1 TJ = 10¹² J)? (c = 3·10⁸ m/s)",
           "options": [
+            "90 TJ",
+            "9 TJ",
+            "300 TJ",
+            "45 TJ"
+          ],
+          "optionsRu": [
             "90 TJ",
             "9 TJ",
             "300 TJ",
@@ -549,6 +827,12 @@
             "Grammni kilogrammga o‘tkazishda daraja 10⁻⁴ olinsa 9 TJ chiqadi.",
             "c² o‘rniga c ko‘paytirib daraja moslashtirilsa 3 raqami hosil bo‘ladi.",
             "½mc² deb kinetik energiyadagi ½ qo‘llanganda 45 TJ chiqadi."
+          ],
+          "explanationsRu": [
+            "Переведём массу в СИ: m = 1 g = 10⁻³ kg. Тогда E₀ = mc² = 10⁻³ · (3·10⁸)² = 9·10¹³ J = 90·10¹² J = 90 TJ.",
+            "9 TJ получается при ошибке на порядок при переводе граммов в килограммы (10⁻⁴ вместо 10⁻³).",
+            "Цифра 3 возникает при умножении на c вместо c² с подгонкой порядка.",
+            "45 TJ получается при ошибочном добавлении множителя ½ (как в классической кинетической энергии ½mv²)."
           ]
         },
         {
@@ -556,7 +840,14 @@
           "tier": "intermediate",
           "difficulty": "medium",
           "prompt": "Yerga nisbatan v₁ = 0,5c tezlik bilan uchayotgan kosmik kema harakat yo‘nalishi bo‘ylab kemaga nisbatan v₂ = 0,5c tezlikda ilmiy zond uchirdi. Zondning Yerga nisbatan tezligini toping.",
+          "promptRu": "Космический корабль, летящий относительно Земли со скоростью v₁ = 0,5c, запустил вперёд по направлению движения научный зонд со скоростью v₂ = 0,5c относительно корабля. Найдите скорость зонда относительно Земли.",
           "options": [
+            "0,8 c",
+            "1,0 c",
+            "0,75 c",
+            "0,67 c"
+          ],
+          "optionsRu": [
             "0,8 c",
             "1,0 c",
             "0,75 c",
@@ -568,6 +859,12 @@
             "1,0c klassik Galiley yig‘indisi bo‘lib, massali zond hech qachon c tezlikka erisha olmaydi.",
             "Maxrajni 1,33 deb olishdan 0,75c chiqadi.",
             "1 / 1,5 = 0,67c maxrajda 0,25 o‘rniga 0,5 qo‘shilganda chiqadi."
+          ],
+          "explanationsRu": [
+            "Релятивистский закон сложения скоростей: u = (0,5c + 0,5c) / (1 + 0,5 · 0,5) = 1,0c / 1,25 = 0,8c.",
+            "1,0c — классическая сумма по Галилею; тело с массой никогда не может достичь скорости c.",
+            "0,75c получается при ошибочном знаменателе 1,33.",
+            "1 / 1,5 = 0,67c возникает, если в знаменателе прибавить 0,5 вместо 0,25."
           ]
         },
         {
@@ -575,7 +872,14 @@
           "tier": "advanced",
           "difficulty": "medium",
           "prompt": "Harakatdagi elementar zarraning to‘la relyativistik energiyasi uning tinchlikdagi energiyasidan 2 marta katta (E = 2E₀). Zarraning relyativistik kinetik energiyasi E_k va Lorens faktori γ nimaga teng?",
+          "promptRu": "Полная релятивистская энергия движущейся элементарной частицы в 2 раза больше её энергии покоя (E = 2E₀). Чему равны релятивистская кинетическая энергия E_k частицы и лоренц-фактор γ?",
           "options": [
+            "E_k = E₀ ; γ = 2",
+            "E_k = 2E₀ ; γ = 2",
+            "E_k = 0,5E₀ ; γ = √2",
+            "E_k = 3E₀ ; γ = 4"
+          ],
+          "optionsRu": [
             "E_k = E₀ ; γ = 2",
             "E_k = 2E₀ ; γ = 2",
             "E_k = 0,5E₀ ; γ = √2",
@@ -587,6 +891,12 @@
             "2E₀ — bu zarraning kinetik emas, to‘la energiyasidir.",
             "γ = E / E₀ = 2 bo‘lib, ildiz ostiga olinmaydi.",
             "E + E₀ qo‘shib yuborish fizik ma’noga zid."
+          ],
+          "explanationsRu": [
+            "Поскольку E = γE₀ = 2E₀, имеем γ = 2. Кинетическая энергия равна E_k = E − E₀ = 2E₀ − E₀ = E₀.",
+            "2E₀ — это полная, а не кинетическая энергия частицы.",
+            "γ = E / E₀ = 2, квадратный корень извлекать не нужно.",
+            "Сложение E + E₀ противоречит физическому смыслу."
           ]
         },
         {
@@ -594,7 +904,14 @@
           "tier": "national_certificate",
           "difficulty": "hard",
           "prompt": "Tinchlik energiyasi E₀ = 10 MeV bo‘lgan zarracha v = 0,6c tezlik bilan harakatlanmoqda. Zarrachaning relyativistik kinetik energiyasini toping.",
+          "promptRu": "Частица с энергией покоя E₀ = 10 MeV движется со скоростью v = 0,6c. Найдите релятивистскую кинетическую энергию частицы.",
           "options": [
+            "2,5 MeV",
+            "1,8 MeV",
+            "12,5 MeV",
+            "8,0 MeV"
+          ],
+          "optionsRu": [
             "2,5 MeV",
             "1,8 MeV",
             "12,5 MeV",
@@ -606,6 +923,12 @@
             "1,8 MeV = ½ · 10 · 0,6² — klassik ½mv² formula bo‘lib, relyativistik tezlikda sezilarli kam qiymat beradi!",
             "12,5 MeV = γ·E₀ — bu kinetik emas, to‘la energiya E (undan E₀ = 10 MeV ni ayirish shart!).",
             "8,0 MeV = E₀ / γ ko‘paytirish o‘rniga bo‘lishdan chiqadi."
+          ],
+          "explanationsRu": [
+            "Для v = 0,6c имеем γ = 1 / √(1 − 0,36) = 1 / 0,8 = 1,25. Кинетическая энергия E_k = (γ − 1)·E₀ = (1,25 − 1) · 10 = 2,5 MeV.",
+            "1,8 MeV = ½ · 10 · 0,6² — классическая формула ½mv², заметно занижающая энергию при релятивистских скоростях!",
+            "12,5 MeV = γ·E₀ — это полная энергия E, а не кинетическая (из неё обязательно нужно вычесть E₀ = 10 MeV!).",
+            "8,0 MeV = E₀ / γ получается при делении вместо умножения."
           ]
         },
         {
@@ -613,7 +936,14 @@
           "tier": "aplus_challenge",
           "difficulty": "hard",
           "prompt": "Tezlatkichdan chiqqan zarrachaning tinchlik energiyasi E₀ = 3 GeV, relyativistik impulsi esa p = 4 GeV/c ga teng. Ushbu zarrachaning relyativistik KINETIK energiyasini toping.",
+          "promptRu": "Энергия покоя частицы, вылетевшей из ускорителя, равна E₀ = 3 GeV, а её релятивистский импульс p = 4 GeV/c. Найдите релятивистскую КИНЕТИЧЕСКУЮ энергию этой частицы.",
           "options": [
+            "2 GeV",
+            "5 GeV",
+            "7 GeV",
+            "2,67 GeV"
+          ],
+          "optionsRu": [
             "2 GeV",
             "5 GeV",
             "7 GeV",
@@ -625,6 +955,12 @@
             "5 GeV — bu zarraning TO‘LA energiyasi E, undan tinchlik energiyasi E₀ = 3 GeV ni ayirish zarur!",
             "E₀ + pc = 3 + 4 = 7 GeV to‘g‘ridan-to‘g‘ri qo‘shish Pifagor munosabatiga zid.",
             "2,67 GeV = p²/(2m) = 16 / (2·3) — klassik norelyativistik formula natijasi!"
+          ],
+          "explanationsRu": [
+            "Из инварианта энергии-импульса полная энергия: E = √(E₀² + (pc)²) = √(3² + 4²) = √25 = 5 GeV. Тогда кинетическая энергия E_k = E − E₀ = 5 − 3 = 2 GeV!",
+            "5 GeV — это ПОЛНАЯ энергия E частицы, из неё необходимо вычесть энергию покоя E₀ = 3 GeV!",
+            "Прямое сложение E₀ + pc = 3 + 4 = 7 GeV противоречит пифагорову соотношению.",
+            "2,67 GeV = p²/(2m) = 16 / (2·3) — результат классической нерелятивистской формулы!"
           ]
         }
       ],
@@ -633,11 +969,18 @@
         "tier": "intermediate",
         "difficulty": "easy",
         "prompt": "Tezligi v = 0,8c bo‘lgan m massali zarrachaning relyativistik impulsi p klassik m·v ko‘paytmadan necha marta katta?",
+        "promptRu": "Во сколько раз релятивистский импульс p частицы массы m, движущейся со скоростью v = 0,8c, больше классического произведения m·v?",
         "options": [
           "5/3 marta",
           "4/3 marta",
           "3/5 marta",
           "25/9 marta"
+        ],
+        "optionsRu": [
+          "в 5/3 раза",
+          "в 4/3 раза",
+          "в 3/5 раза",
+          "в 25/9 раза"
         ],
         "correctIndex": 0,
         "explanations": [
@@ -645,13 +988,24 @@
           "4/3 marta 0,8 / 0,6 nisbatidan hosil bo‘ladi.",
           "3/5 < 1 — relyativistik impuls klassik qiymatdan kichik bo‘lmaydi, katta bo‘ladi.",
           "25/9 = γ² kvadrat ildiz olmaslikdan chiqadi."
+        ],
+        "explanationsRu": [
+          "Поскольку p = γ·mv, отношение p / (mv) = γ = 1 / √(1 − 0,8²) = 1 / 0,6 = 5/3 раза.",
+          "4/3 получается из отношения 0,8 / 0,6.",
+          "3/5 < 1 — релятивистский импульс не меньше, а больше классического.",
+          "25/9 = γ² возникает при отсутствии квадратного корня."
         ]
       },
       "summary": [
         "Tezliklarni qo‘shishning relyativistik qonuni u = (v₁ + v₂)/(1 + v₁v₂/c²) hech bir nisbiy tezlik yorug‘lik tezligi c dan oshmasligini kafolatlaydi.",
         "To‘la energiya E = γmc², tinchlik energiyasi E₀ = mc², kinetik energiya E_k = (γ − 1)mc² hamda impuls p = γmv o‘zaro E² = E₀² + (pc)² invariant tenglama bilan bog‘langan."
       ],
+      "summaryRu": [
+        "Релятивистский закон сложения скоростей u = (v₁ + v₂)/(1 + v₁v₂/c²) гарантирует, что никакая относительная скорость не превысит скорости света c.",
+        "Полная энергия E = γmc², энергия покоя E₀ = mc², кинетическая энергия E_k = (γ − 1)mc² и импульс p = γmv связаны инвариантным уравнением E² = E₀² + (pc)²."
+      ],
       "nextStepBridge": "7-modul yakunlandi! Endi mikroolamning eng hayratlanarli sirlariga — Kvant fizikasi, Fotoeffekt, Bor atom modeli va Yadro fizikasiga (8-modul) kirib boramiz!",
+      "nextStepBridgeRu": "Модуль 7 завершён! Теперь мы погрузимся в удивительные тайны микромира — Квантовую физику, Фотоэффект, модель атома Бора и Ядерную физику (модуль 8)!",
       "provenance": [
         "UZBMB Fizika fanidan Milliy sertifikat spetsifikatsiyasi (Relyativistik tezliklarni qo‘shish, relyativistik impuls va E = mc²)",
         "OpenStax University Physics Volume 3, Chapter 5.5–5.6: Relativistic Velocity Transformation, Momentum, and Energy (CC BY 4.0)"

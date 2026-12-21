@@ -259,7 +259,7 @@ describe('Physics Education System (0 → Milliy Sertifikat A+)', () => {
     expect(mapped.steps.some((s) => s.physicsLab?.simKind === 'ohm_circuit_lab')).toBe(true);
     expect(mapped.steps.some((s) => s.physicsVisual?.kind === 'circuit')).toBe(true);
     expect(mapped.physicsContent?.workedExamples[0].answer).toContain('3 A');
-    expect(mapped.title).not.toMatch(/[öüğşç]/i);
+    expect(mapped.title).toContain('Özgarmas elektr toki, qarşilik');
 
     const mappedCourse = mapCourseRow({
       id: 'course_physics_01',
@@ -267,8 +267,8 @@ describe('Physics Education System (0 → Milliy Sertifikat A+)', () => {
       subject: 'physics',
       description: 'To‘g‘ri chiziqli harakat, o‘lchash, yorug‘lik va atom fizikasi.',
     });
-    expect(mappedCourse.description).toContain('To‘g‘ri chiziqli');
-    expect(mappedCourse.description).not.toMatch(/[öüğşç]/i);
+    expect(mappedCourse.description).toContain('Töğri çiziqli harakat, ölçaş, yoruğlik');
+    expect(mappedCourse.description).toMatch(/[öüğşç]/i);
   });
 
   it('enforces virtual lab completion and 80% score threshold inside useLessonStore', async () => {

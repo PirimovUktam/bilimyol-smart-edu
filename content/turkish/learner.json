@@ -227714,9 +227714,9 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Haberlerin doğrulama sürecini gizli tutup yalnızca kesinleşmiş kısa başlıklar paylaşarak",
-              "Okurlara gün boyu mümkün olan en fazla sayıda son dakika bildirimi göndererek",
-              "Gelişmeleri rakiplerden önce yayımlayıp olası hataları sonradan hızlıca düzelterek",
+              "Haberlerin kaynak doğrulama sürecini okurdan gizli tutup yalnızca kesinleşmiş kısa başlıkları paylaşarak",
+              "Okurlara gün boyu kesintisiz biçimde mümkün olan en fazla sayıda çarpıcı son dakika bildirimi göndererek",
+              "Gelişmeleri tüm rakiplerden önce saniyeler içinde yayımlayıp olası bilgi hatalarını sonradan hızlıca düzelterek",
               "Hız baskısı yerine titiz kaynak doğrulaması ve belirsizlikleri de gizlemeyen şeffaf bir yayın çizgisi benimseyerek"
             ],
             "difficulty": "medium"
@@ -227854,9 +227854,9 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Tokat yazmacılığı, endüstriyel fabrika baskılarını taklit etmediği sürece ekonomik olarak ayakta kalamaz.",
-              "Genç tasarımcıların geleneksel atölyelere katılması, usta-çırak ilişkisinin tamamen ortadan kalkmasına yol açmıştır.",
-              "El sanatlarının özgünlüğünü korumanın tek yolu, yüzlerce yıllık desenleri hiçbir değişiklik yapmadan tekrarlamaktır.",
+              "Tokat yazmacılığı, ucuz endüstriyel fabrika baskılarının üretim yöntemlerini taklit etmediği sürece ekonomik olarak kesinlikle ayakta kalamaz.",
+              "Genç tekstil tasarımcılarının geleneksel atölyelere katılması, köklü usta-çırak ilişkisinin ve el işçiliğinin tamamen ortadan kalkmasına yol açmıştır.",
+              "Anadolu el sanatlarının kültürel özgünlüğünü korumanın tek geçerli yolu, yüzlerce yıllık desenleri hiçbir değişiklik yapmadan tekrarlamaktır.",
               "Geleneksel el sanatları, yalnızca müzelerde saklanarak değil; el emeği ve doğal malzeme ilkelerini koruyup çağdaş kullanıma uyarlanarak yaşatılabilir."
             ],
             "difficulty": "medium"
@@ -228106,10 +228106,10 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Alışveriş davranışının zihinsel yorgunluk üzerindeki etkisinin aslında abartıldığını kanıtlamak",
+              "Alışveriş raflarındaki tüketici davranışlarının zihinsel yorgunluk üzerindeki etkisinin aslında araştırmalarda abartıldığını kanıtlamak",
               "Karar yorgunluğunun yalnızca tüketim anlarıyla sınırlı olmayıp gündelik mikro tercihlerle birikerek önemli yargıları etkilediğini somutlaştırmak",
-              "Akıllı telefon uygulamalarının yalnızca iş saatlerinde kullanılması gerektiğini savunmak",
-              "İletişim alışkanlıklarının yaş gruplarına göre nasıl farklılaştığını istatistiklerle göstermek"
+              "Akıllı telefon uygulamalarının ve dijital bildirimlerin yalnızca belirli iş saatlerinde kontrollü biçimde kullanılması gerektiğini savunmak",
+              "Günlük iletişim ve mesajlaşma alışkanlıklarının farklı yaş gruplarına göre nasıl biçimlendiğini karşılaştırmalı istatistiklerle göstermek"
             ],
             "difficulty": "hard"
           }
@@ -228135,9 +228135,9 @@
             "evaluationMode": "deterministic",
             "options": [
               "Uzaktan çalışma küçük kent ticaretini canlandırsa da kalıcı bölgesel kalkınma için konut, altyapı ve kariyer mentorluğu sorunlarına birlikte çözüm üretilmelidir.",
-              "Genç çalışanların mesleki gelişimi açısından uzaktan çalışma modellerinden tamamen vazgeçilmelidir.",
-              "Uzaktan çalışma küçük kentlerin tüm sosyal ve altyapı sorunlarını kendiliğinden gidermiştir.",
-              "Metropollerden küçük kentlere taşınmak yalnızca yaz aylarında ekonomik canlılık yaratmaktadır."
+              "Mesleğe yeni başlayan genç çalışanların sağlıklı kariyer gelişimi açısından tüm uzaktan ve karma çalışma modellerinden tamamen vazgeçilmelidir.",
+              "Uzaktan çalışma modellerinin yaygınlaşması, Anadolu'daki küçük ve orta ölçekli kentlerin tüm sosyal, ekonomik ve altyapı sorunlarını kendiliğinden gidermiştir.",
+              "Büyük metropollerden kıyı kasabalarına ve küçük kentlere taşınan çalışanlar yalnızca yaz aylarında geçici bir ekonomik canlılık yaratmaktadır."
             ],
             "difficulty": "medium"
           }
@@ -228275,9 +228275,9 @@
             "evaluationMode": "deterministic",
             "options": [
               "İkinci el kitaplardaki ölçülü kenar notlarının, okumayı yalnız bir etkinlik olmaktan çıkarıp geçmiş okurlarla sessiz ve zenginleştirici bir diyaloğa dönüştürmesi",
-              "Kitapların maddi değerini korumak için sayfaların üzerine hiçbir koşulda yazı yazılmaması gerektiği",
-              "Sahaflardan alınan eski baskıların her zaman yeni baskılardan daha güvenilir metinler sunması",
-              "Dijital kitapların yaygınlaşmasıyla birlikte basılı edebiyatın sanatsal niteliğinin hızla gerilemesi"
+              "Eski ve değerli kitapların maddi kıymetini uzun yıllar korumak için sayfaların üzerine kurşun kalemle dahi hiçbir koşulda yazı yazılmaması gerektiği",
+              "Sahaflardan satın alınan yıpranmış eski baskıların her zaman yayınevlerinin yeni ve güncel baskılarından daha güvenilir edebî metinler sunması",
+              "Dijital ekranların ve elektronik dosyaların hızla yaygınlaşmasıyla birlikte basılı edebiyatın sanatsal niteliğinin ve kültürel değerinin gerilemesi"
             ],
             "difficulty": "hard"
           }
@@ -228414,10 +228414,10 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Olumsuz sonuç veren deneylerin yayımlanması, bilimsel dergilerin akademik itibarını zedelemektedir.",
+              "Varsayımı doğrulanmayan ve olumsuz sonuç veren deneylerin akademik dergilerde yayımlanması, bilimsel yayıncılığın uzun vadeli güvenilirliğini ve itibarını zedelemektedir.",
               "Açık bilim uygulamaları yayın yanlılığına karşı araştırma güvenilirliğini güçlendirse de akademik etik, şeffaflık ile mahremiyet ve güvenlik arasında ölçülü bir denge kurmayı gerektirir.",
-              "Üniversitelerde üretilen tüm ham veriler hiçbir istisna tanınmadan anında herkesin erişimine açılmalıdır.",
-              "Etik kurulların gizlilik kaygıları nedeniyle açık bilim hareketi yalnızca doğa bilimlerinde uygulanabilir."
+              "Üniversitelerde ve araştırma merkezlerinde üretilen tüm ham veriler, kişisel gizlilik ya da doğal koruma istisnası tanınmadan anında herkesin erişimine açılmalıdır.",
+              "Etik kurulların katı gizlilik ve kimlik koruma kaygıları nedeniyle açık bilim hareketi sosyal bilimler dışında yalnızca doğa bilimlerinde eksiksiz biçimde uygulanabilir."
             ],
             "difficulty": "hard"
           }
@@ -228727,9 +228727,9 @@
             "evaluationMode": "deterministic",
             "options": [
               "Kontenjan 35 kişiyle sınırlı olduğu için müzenin resmî internet sayfasından ön kayıt yaptırmak",
-              "Dokuma bölümünde çekilen bir fotoğrafı müze hesabıyla paylaşmak",
-              "Etkinlikten bir saat önce bilet gişesinden ek ücret ödeyerek davetiye almak",
-              "Danışma masasına kimlik bırakarak sesli rehber cihazı kiralamak"
+              "Kalıcı dokuma bölümünde çekilen bir sergi fotoğrafını müzenin sosyal medya hesabıyla paylaşmak",
+              "Etkinlik başlamadan bir saat önce bilet gişesinden ek ücret ödeyerek özel davetiye almak",
+              "Girişteki danışma masasına kimlik belgesi bırakarak ücretsiz sesli rehber cihazı kiralamak"
             ],
             "difficulty": "medium",
             "media": {
@@ -228849,9 +228849,9 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Arşiv kayıtlarının güvenilir olmadığını anlayınca hepsini romandan çıkardığını",
-              "Okurların ilgisini çekmek için kronolojik bir tarih anlatımı kurmayı hedeflediğini",
-              "Gerçek kişilerin biyografilerini hiç değiştirmeden romana aktardığını",
+              "Yerel arşiv kayıtlarının yeterince güvenilir olmadığını anlayınca tüm belgeleri romanın taslağından çıkardığını",
+              "Okurların tarihsel merakını canlı tutmak için kronolojik ve belgesel bir tarih anlatımı kurmayı hedeflediğini",
+              "Eski denizci mektuplarındaki gerçek kişilerin yaşam öykülerini hiçbir değişiklik yapmadan romana aktardığını",
               "Belgeleri tarih dersi vermek için değil, karakterlerin sesini yakalamaya yarayan bir çıkış noktası olarak kullandığını"
             ],
             "difficulty": "hard",
@@ -228891,9 +228891,9 @@
             "evaluationMode": "deterministic",
             "options": [
               "İlk taslaktaki abartılı fırtına sahnesinin romanın dingin ve gerçekçi tonuyla bağdaşmaması",
-              "Okurların önceki kitabındaki hüzünlü sonu sert biçimde eleştirmesi",
-              "Yayınevi editörünün kitabı daha kısa tutmak istemesi",
-              "Tarihsel kayıtlarda o yıl Trabzon'da büyük bir fırtına yaşanmadığının ortaya çıkması"
+              "Okurların yazarın önceki kitabındaki hüzünlü finali mektuplarda sert biçimde eleştirmesi",
+              "Yayınevi editörünün baskı maliyetini düşürmek için kitabı çok daha kısa tutmak istemesi",
+              "Tarihsel kayıtlarda o yıl Trabzon limanında büyük bir fırtına yaşanmadığının ortaya çıkması"
             ],
             "difficulty": "hard",
             "media": {
@@ -228973,9 +228973,9 @@
             "evaluationMode": "deterministic",
             "options": [
               "Havaalanı ulaşımı, güvenlik kontrolü ve şehir merkezine geçişin zaman alması ile fırtınanın uçuşları da aksatabilmesi",
-              "Büyük valizlerinin uçak kabinine alınmasına izin verilmeyeceği endişesi",
-              "Sabahki panelin çevrim içi ortama alındığını görevliden öğrenmiş olması",
-              "Akşam uçağında yalnızca çok pahalı iş sınıfı biletlerinin kalmış olması"
+              "Yanlarındaki büyük valizlerin ek ücret ödenmeden uçak kabinine alınmasına izin verilmeyeceği endişesi",
+              "Yarın sabahki akademik panelin hava koşulları yüzünden çevrim içi ortama alındığını görevliden öğrenmesi",
+              "Akşamki İstanbul uçağında bütçelerini aşan yalnızca çok pahalı iş sınıfı biletlerinin kalmış olması"
             ],
             "difficulty": "medium",
             "media": {
@@ -229013,10 +229013,10 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Sabahki panele yetişemeyeceklerini düşünerek otel rezervasyonunu iptal ettiler",
+              "Sabahki panele zamanında yetişemeyeceklerini düşünerek İstanbul'daki otel rezervasyonunu iptal ettiler",
               "Aktarma süresini gözden kaçırdığını kabullenip trenle devam ederek yolculukta sunumu gözden geçirmeye karar verdiler",
-              "Uçakla gitme fikrinde diretince Emel tek başına treni beklemeye karar verdi",
-              "Bilet ücretini geri alıp gece otobüsüyle yola çıkmakta uzlaştılar"
+              "Ahmet uçakla gitme fikrinde ısrar edince Emel tek başına gar salonunda treni beklemeye karar verdi",
+              "Hızlı tren biletlerinin ücretini gişeden geri alıp gece otobüsüyle İstanbul'a yola çıkmakta uzlaştılar"
             ],
             "difficulty": "hard",
             "media": {
@@ -229095,10 +229095,10 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Sindirim organlarının yalnızca sabah saatlerinde çalışabilmesi nedeniyle",
-              "Geç saatte yemek yemenin kişiyi gece yarısı susuzlukla uyandırması nedeniyle",
+              "İnsan vücudundaki sindirim organlarının biyolojik olarak yalnızca sabah saatlerinde çalışabilmesi nedeniyle",
+              "Geç saatte tuzlu ve ağır yemek yemenin kişiyi gece yarısı şiddetli susuzlukla uyandırması nedeniyle",
               "Yatmadan iki saat önce yenilen ağır yemeklerin vücut ısısını artırarak derin uyku evresini parçalaması nedeniyle",
-              "Ağır yemeklerin içeriğinde fark edilmeyen yüksek miktarda kafein bulunması nedeniyle"
+              "Gece tüketilen ağır yemeklerin içeriğinde fark edilmeyen yüksek miktarda gizli kafein bulunması nedeniyle"
             ],
             "difficulty": "hard",
             "media": {
@@ -229218,10 +229218,10 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Otoparkın kaldırılmayacağını, yalnızca ücretli hâle getirileceğini açıklayarak",
+              "Mevcut açık otoparkın tamamen kaldırılmayacağını, yalnızca belediye tarafından ücretli hâle getirileceğini açıklayarak",
               "Araç trafiğine kapatılan benzer yaya bölgelerinde günlük yaya alışverişinin yüzde 22 arttığını gösteren verilere dayanarak",
-              "Esnafın kira giderlerinin belediye tarafından iki yıl boyunca karşılanacağını belirterek",
-              "Alışveriş merkezlerinin kent merkezindeki küçük dükkânlara zarar vermediğini savunarak"
+              "Mahalle esnafının tüm dükkân kira giderlerinin belediye bütçesinden iki yıl boyunca karşılanacağını belirterek",
+              "Yeni kurulan büyük alışveriş merkezlerinin kent merkezindeki küçük dükkânlara hiç zarar vermediğini savunarak"
             ],
             "difficulty": "hard",
             "media": {
@@ -229259,10 +229259,10 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Mahalle meclisinin hiçbir koşulda projeye onay vermeyeceğini vurguladı",
-              "Zanaat atölyelerinin tamamen iptal edilip yerine otopark yapılmasını önerdi",
+              "Mahalle meclisinin açık otopark korunmadığı sürece hiçbir koşulda sünger park projesine onay vermeyeceğini vurguladı",
+              "Planlanan geleneksel zanaat atölyelerinin tamamen iptal edilip yerine çok katlı bir otopark yapılmasını önerdi",
               "Taşkın faydasını takdir etmekle birlikte, elektrikli ücretsiz ring aracı sözünün tutulması şartıyla destek vereceklerini belirtti",
-              "Taşkın önleme planını yetersiz bularak projenin ertelenmesini istedi"
+              "Yer altı yağmur suyu havuzlarını ve taşkın önleme planını yetersiz bularak projenin süresiz ertelenmesini istedi"
             ],
             "difficulty": "hard",
             "media": {
@@ -229301,9 +229301,9 @@
             "evaluationMode": "deterministic",
             "options": [
               "Tahmin paneli yük testinden geçmediği için ay başındaki yoğunlukta ciddi sistem kesintisi yaşanabileceğinden",
-              "Müşterinin eski veri tabanının henüz yeni sunuculara aktarılmamış olmasından",
-              "Sözleşmedeki erken teslim priminin bütçe açısından yetersiz bulunmasından",
-              "Yazılım ekibinin yarısı ekim ayının ilk haftasında yıllık izinde olacağından"
+              "Müşterinin geçmiş yıllara ait eski veri tabanının henüz yeni bulut sunucularına aktarılmamış olmasından",
+              "Sözleşmede yer alan erken teslim priminin proje bütçesi ve ekip emeği açısından yetersiz bulunmasından",
+              "Yazılım geliştirme ekibinin yarısı ekim ayının ilk haftasında planlı yıllık izinde olacağından"
             ],
             "difficulty": "medium",
             "media": {
@@ -229342,9 +229342,9 @@
             "evaluationMode": "deterministic",
             "options": [
               "Temel faturalama ve raporlama modüllerini 1 Ekim'de, tahmin panelini ise üç hafta sonra teslim etmek",
-              "Dördüncü modülü sözleşmeden çıkarıp yerine ücretsiz teknik destek vermek",
-              "Tüm projenin teslim tarihini üç hafta ileri atıp tek seferde açmak",
-              "Yalnızca tahmin panelini 1 Ekim'de açıp raporlamayı gelecek çeyreğe bırakmak"
+              "Yük testinden geçmeyen dördüncü modülü sözleşmeden çıkarıp yerine ücretsiz teknik destek sağlamak",
+              "Dört modülden oluşan tüm yazılım projesinin teslim tarihini üç hafta ileri atıp tek seferde açmak",
+              "Yalnızca dördüncü tahmin panelini 1 Ekim'de canlıya alıp raporlama modülünü gelecek çeyreğe bırakmak"
             ],
             "difficulty": "medium",
             "media": {
@@ -229382,10 +229382,10 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Müşteriyle toplantıyı iptal edip sözleşmeyi yenileme kararı aldı",
-              "Test raporunu hazırlama görevini tamamen müşteri ekibine devretti",
+              "Müşteri ekibiyle yapılacak değerlendirme toplantısını iptal edip proje sözleşmesini tamamen yenileme kararı aldı",
+              "Performans ve yük testi raporunu hazırlama sorumluluğunu tümüyle müşterinin kendi teknik ekibine devretti",
               "Önce erken teslim primini korumaya odaklanırken ardından güvenilirliği ve yazılı taahhüdü öne çıkaran uzlaşmacı bir çözüme yöneldi",
-              "Teknik riskleri önemsiz görerek Ahmet'i tüm modülleri test etmeden açmaya zorladı"
+              "Ay başındaki teknik kesinti risklerini önemsiz görerek Ahmet'i tüm modülleri yük testi yapmadan açmaya zorladı"
             ],
             "difficulty": "hard",
             "media": {
@@ -229423,9 +229423,9 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Kitabın şu anda başka bir araştırmacı tarafından ödünç alınmış olması",
-              "Ahmet'in kütüphane üyelik kartının süresinin dolmuş olması",
-              "İlk baskının cilt onarımı için arşive kaldırılmış olması",
+              "İstenen ilk baskı kitabın şu anda başka bir üniversite araştırmacısı tarafından ödünç alınmış olması",
+              "Ahmet'in kütüphane üyelik kartının kullanım süresinin geçen ayın sonunda dolmuş olması",
+              "Bin dokuz yüz elli sekiz basımı kitabın cilt onarımı için kapalı arşive kaldırılmış olması",
               "Yönetmelik gereği 1965 yılı öncesindeki nadir baskıların okuma salonu dışına çıkarılamaması"
             ],
             "difficulty": "medium",
@@ -229546,10 +229546,10 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Kıyı şeridinde tuzlu deniz suyunun tarım arazilerine sızması",
-              "Bölgedeki pamuk ekim alanlarının son on yılda iki katına çıkması",
+              "Ege kıyı şeridinde yükselen tuzlu deniz suyunun çevredeki tarım arazilerine sızıp karışması",
+              "Bölgedeki pamuk ekim alanlarının son on yıl içinde plansız biçimde iki katına çıkmış olması",
               "Açık beton kanallarla yapılan geleneksel sulamada suyun neredeyse üçte birinin buharlaşması",
-              "Delta çevresindeki sanayi tesislerinin suyu doğrudan kullanması"
+              "Gediz Deltası çevresindeki büyük sanayi tesislerinin nehir suyunu doğrudan üretimde kullanması"
             ],
             "difficulty": "medium",
             "media": {
@@ -229587,9 +229587,9 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Su tüketimi yarı yarıya azalırken pamuk üretimi tamamen durduruldu",
-              "Çiftçilerin gübre masrafı sıfırlandı ancak kuş kolonileri bölgeyi terk etti",
-              "Ürün verimi iki katına çıktı ama deltaya ulaşan su miktarı değişmedi",
+              "Tarımsal su tüketimi yarı yarıya azalırken bölgedeki geleneksel pamuk üretimi tamamen durduruldu",
+              "Pamuk çiftçilerinin yıllık gübre masrafı sıfırlandı ancak göçmen kuş kolonileri bölgeyi terk etti",
+              "Tarımsal ürün verimi kısa sürede iki katına çıktı ama Gediz Deltası'na ulaşan su miktarı değişmedi",
               "Yüzde 40'a yakın su tasarrufu sağlanırken ürün verimi korundu ve kuşların yuvalama alanları toparlanmaya başladı"
             ],
             "difficulty": "hard",
@@ -229628,10 +229628,10 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Sulak alanları korumak için delta çevresindeki tüm tarımsal faaliyetler yasaklanmalıdır",
+              "Sulak alan ekosistemlerini koruyabilmek için delta çevresindeki tüm tarımsal faaliyetler yasaklanmalıdır",
               "Verimli sulama yöntemleri sayesinde tarımsal üretimi aksatmadan sulak alan ekosistemlerini canlandırmak mümkündür",
-              "Flamingolar yalnızca yapay göletlerde üreyebildikleri için doğal sazlıklar önemini yitirmiştir",
-              "Gediz Deltası'ndaki su kaybının tek nedeni küresel sıcaklık artışıdır"
+              "Flamingolar yalnızca yapay göletlerde üreyebildikleri için doğal sazlık alanlar eski önemini yitirmiştir",
+              "Gediz Deltası'nda son on yılda yaşanan tatlı su kaybının tek nedeni küresel sıcaklık artışıdır"
             ],
             "difficulty": "hard",
             "media": {
@@ -229670,9 +229670,9 @@
             "evaluationMode": "deterministic",
             "options": [
               "İstatistiksel sistemlerin Türkçe romanlardaki kültürel kinayeleri ve ince mizahı yakalayamayacağı",
-              "Akademik sunumlarda yapay zekâ verilerinin kaynak gösterilmeden kullanılması",
-              "Teknik kullanım kılavuzlarında yüzde doksan tutarlılığa bile ulaşılamaması",
-              "Çeviri yazılımlarının Türkçe dil bilgisi eklerini hiç tanıyamaması"
+              "Üniversite konferanslarında ve sunumlarda yapay zekâ verilerinin kaynak gösterilmeden kullanılması",
+              "Yapay zekâ modellerinin teknik kullanım kılavuzlarında yüzde doksan tutarlılığa bile ulaşamaması",
+              "Otomatik çeviri yazılımlarının Türkçenin sondan eklemeli dil bilgisi yapısını hiç tanıyamaması"
             ],
             "difficulty": "medium",
             "media": {
@@ -229710,10 +229710,10 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Gelecek beş yılda algoritmaların tüm kültürel deyimleri eksiksiz çözeceğini öngördü",
-              "Yalnızca deneyimsiz öğrencilerin sözlük yerine yapay zekâdan yararlanabileceğini söyledi",
+              "Gelecek beş yıl içinde çeviri algoritmalarının tüm tarihsel deyimleri ve kültürel göndermeleri eksiksiz çözeceğini öngördü",
+              "Yalnızca mesleğe yeni başlayan deneyimsiz öğrencilerin sözlük yerine yapay zekâ araçlarından yararlanabileceğini söyledi",
               "Bunu reddederek yapay zekânın terim denetimi ve taslak karşılaştırmada zaman kazandırıp üsluba odaklanmayı kolaylaştırdığını vurguladı",
-              "Edebî çevirmenlerin yapay zekâ kullanmasının etik kurallara aykırı olduğunu onayladı"
+              "Edebî metin çevirmenlerinin yapay zekâ araçlarından yararlanmasının mesleki etik kurallarına aykırı olduğunu onayladı"
             ],
             "difficulty": "hard",
             "media": {
@@ -235565,10 +235565,10 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Su kaybını önlemek için tarım tamamen kıyı bölgelerine taşınmalıdır.",
+              "Kuraklık kaynaklı su kaybını önlemek için ülkedeki tüm tarımsal üretim tamamen kıyı bölgelerine taşınmalıdır.",
               "Onarıcı tarım ve ata tohumları, küçük üreticiyi destekleyen finansman ve pazar reformuyla kalıcı olur.",
-              "Yerel tohum bankaları kredi olmadan verimi ikiye katlar.",
-              "Yüksek verimin tek yolu derin sürüm ve yapay gübreyi artırmaktır."
+              "Yerel tohum bankaları herhangi bir finansman ya da kredi desteği olmadan kısa sürede verimi iki katına çıkarır.",
+              "Tarımda yüksek verime ulaşmanın tek geçerli yolu derin sürüm yöntemini ve yapay gübre kullanımını artırmaktır."
             ],
             "difficulty": "medium"
           }
@@ -235593,10 +235593,10 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Kış yağışlarının artmasına ve tarlaların taşkın altında kalmasına",
+              "Kış yağışlarının olağanüstü artmasına ve geniş ekili tarlaların taşkın altında kalmasına",
               "Organik madde azalmasına, rüzgâr erozyonuna, yer altı suyu kaybına ve obruk oluşumuna",
-              "Yerel tohumların aşırı çoğalıp makinelerin verimini düşürmesine",
-              "Örtü bitkilerinin yayılıp ana ürünlerin gelişimini engellemesine"
+              "Yerel ata tohumlarının aşırı çoğalıp modern tarım makinelerinin çalışma verimini düşürmesine",
+              "Topraktaki örtü bitkilerinin kontrolsüz yayılıp ana tarım ürünlerinin gelişimini engellemesine"
             ],
             "difficulty": "medium"
           }
@@ -235650,9 +235650,9 @@
             "evaluationMode": "deterministic",
             "options": [
               "Toprağı kimyasal yüklenen zemin değil, mikrobiyal yaşamı korunan canlı ekosistem saymak",
-              "Büyük işletmelerin kapatılıp üretimin küçük bahçelerle sınırlanması",
-              "Tüm sulama sistemlerinden vazgeçilip yalnızca yağışa bağlı kalınması",
-              "Laboratuvar toprak analizlerinin gereksiz ilan edilmesi"
+              "Büyük ölçekli tarım işletmelerinin kapatılıp gıda üretiminin yalnızca küçük bahçelerle sınırlanması",
+              "Tüm basınçlı sulama sistemlerinden tamamen vazgeçilip yalnızca mevsimsel yağışa bağlı kalınması",
+              "Üniversitelerde yürütülen düzenli laboratuvar toprak analizlerinin tamamen gereksiz ilan edilmesi"
             ],
             "difficulty": "hard"
           }
@@ -235733,9 +235733,9 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "İlk kez ağır solunum sıkıntısı yaşayan çocuklara",
-              "Sağlık sorunu olmayıp hastane koridorunda beklemek istemeyen ziyaretçilere",
-              "Acil cerrahi müdahale gerektiren ağır travma hastalarına",
+              "İlk kez ağır solunum sıkıntısı ve yüksek ateş yaşayan küçük çocuk hastaların tanısına",
+              "Herhangi bir sağlık sorunu olmayıp hastane koridorunda beklemek istemeyen ziyaretçilere",
+              "Hastanede acil cerrahi müdahale gerektiren ağır travma ve kaza yaralanması hastalarına",
               "Tahlil değerlendirmesi ve ilaç takibi gereken uzak yerleşimlerdeki kronik hastalara"
             ],
             "difficulty": "medium"
@@ -235817,10 +235817,10 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Hekim yetkilerinin yazılım mühendislerine devredilmesini istemek",
+              "Klinik değerlendirme ve tıbbi hekim yetkilerinin zamanla yazılım mühendislerine devredilmesini istemek",
               "Erişim kapsayıcılığı ve veri güvenliği birlikte sağlanmazsa sanal muayenenin güvenini yitireceğini göstermek",
-              "Yaşlı bireylerin dijital sağlık sistemlerinden muaf tutulmasını savunmak",
-              "Uzaktan sağlığın kırsal ocaklarda uygulanamayacak kadar pahalı olduğunu kanıtlamak"
+              "Dijital becerisi sınırlı yaşlı bireylerin uzaktan sağlık sistemlerinden tamamen muaf tutulmasını savunmak",
+              "Uzaktan sağlık hizmetlerinin kırsal sağlık ocaklarında uygulanamayacak kadar pahalı olduğunu kanıtlamak"
             ],
             "difficulty": "hard"
           }
@@ -235873,10 +235873,10 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Üç farklı toplu taşıma hattının kesişiminde yer aldıkları için",
-              "Yalnızca üç katlı olup her katta ayrı edebiyat türü sundukları için",
+              "Kent merkezindeki üç farklı toplu taşıma hattının tam kesişim noktasında yer aldıkları için",
+              "Yalnızca üç katlı mimariye sahip olup her katta ayrı bir edebiyat türü sundukları için",
               "Ticari tüketim zorunluluğu olmadan okuyup çalışılabilen ortak kamusal alan sundukları için",
-              "Ev ile iş arasında okurlara geçici konaklama sundukları için"
+              "Ev ile iş yaşamı arasında okurlara ve öğrencilere ücretsiz geçici konaklama sundukları için"
             ],
             "difficulty": "medium"
           }
@@ -235985,9 +235985,9 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Antalya ve Sinop yalnızca yerel balıkçılık ve tersane onarımında kullanılmıştır.",
-              "Orta Çağ denizcileri açık deniz seferlerini ancak on dokuzuncu yüzyılda başlatabilmiştir.",
-              "Selçuklu yöneticileri korsanlık yüzünden yabancı tüccarların konaklamasını yasaklamıştır.",
+              "Antalya ve Sinop gibi kıyı limanları tarih boyunca yalnızca yerel balıkçılık ve küçük tekne tersane onarımında kullanılmıştır.",
+              "Orta Çağ denizcileri uzun mesafeli açık deniz seferlerini ancak on dokuzuncu yüzyılda düzenli biçimde başlatabilmiştir.",
+              "Selçuklu yöneticileri Akdeniz'deki korsanlık tehdidi yüzünden yabancı tüccarların liman kentlerinde konaklamasını yasaklamıştır.",
               "Musonlu deniz İpek Yolu ve Anadolu liman-kervansaray ağı, ticaretin yanında kültür ve bilim alışverişi kurmuştur."
             ],
             "difficulty": "medium"
@@ -236014,9 +236014,9 @@
             "evaluationMode": "deterministic",
             "options": [
               "Muson dönüşünü bekleyen tüccar mürettebatının yabancı liman mahallelerinde aylarca konaklaması",
-              "Orta Asya kervanlarının kuraklık yüzünden kıyı kentlerine göç etmesi",
-              "Tersanelerin yalnızca yerel dili öğrenen kaptanlara onarım hizmeti vermesi",
-              "Devlet hazinesinin her tüccara limanda ücretsiz taş ev tahsis etmesi"
+              "Orta Asya kara kervanlarının şiddetli kuraklık yüzünden topluca kıyı kentlerine göç etmesi",
+              "Liman tersanelerinin yalnızca yerel dili akıcı konuşan yabancı kaptanlara onarım hizmeti vermesi",
+              "Devlet hazinesinin her yabancı deniz tüccarına liman mahallesinde ücretsiz taş ev tahsis etmesi"
             ],
             "difficulty": "medium"
           }
@@ -236098,9 +236098,9 @@
             "evaluationMode": "deterministic",
             "options": [
               "Tersane, fener ve kervansaraylar kurup korsanlık ya da fırtına kaybına devlet tazminatı sağlamak",
-              "Porselen ve ipek dışındaki ürünlere ağır gümrük sınırlaması getirmek",
-              "Tüccarlara tek denizcilik dili konuşma ve yerli gemi kiralama şartı koymak",
-              "Kışın limanları kapatıp ticareti yalnızca yaz musonlarına bağlamak"
+              "Çin porseleni ve ipek dışındaki tüm ithal ticaret ürünlerine ağır gümrük sınırlaması getirmek",
+              "Tüm yabancı tüccarlara ortak tek denizcilik dili konuşma ve yerli gemi kiralama şartı koymak",
+              "Kış aylarında tüm Anadolu limanlarını kapatıp deniz ticaretini yalnızca yaz musonlarına bağlamak"
             ],
             "difficulty": "medium"
           }
@@ -236153,9 +236153,9 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "İşitme sistemini duyarsızlaştırarak kalıcı işitme kaybını önler.",
-              "Hava partiküllerini odalara çekerek alerji ataklarını tetikler.",
-              "Yalnızca çocuklarda geçici dikkat dağınıklığına yol açıp yetişkinleri etkilemez.",
+              "Gece boyu çalışan işitme sistemini dış uyaranlara duyarsızlaştırarak ilerleyen yaşlardaki kalıcı işitme kaybını önler.",
+              "Açık pencerelerden sokaktaki ağır hava partiküllerini yatak odalarına çekerek mevsimsel alerji ataklarını tetikler.",
+              "Yalnızca okul çağındaki çocuklarda geçici dikkat dağınıklığına yol açıp yetişkinlerin uyku kalitesini hiç etkilemez.",
               "Uykuda tetikte kalan işitme sistemi üzerinden stres hormonlarını artırıp derin uykuyu bozar ve kalp riskini yükseltir."
             ],
             "difficulty": "medium"
@@ -236210,9 +236210,9 @@
             "evaluationMode": "deterministic",
             "options": [
               "Huzurun tüm sesleri silmekle değil, motor uğultusunu kısıp yaprak, su ve insan sesini yaşatmakla sağlandığı için",
-              "Yalıtım malzemelerinin yaprak hışırtısını teknik olarak kesemediği için",
-              "Mutlak sessizliğin ticari mağazaların müşteri trafiğini yarıya düşürdüğü için",
-              "Tramvay çanları ve fıskiyelerin zorunlu güvenlik uyarısı sayıldığı için"
+              "Modern akustik yalıtım malzemelerinin ağaç yapraklarının hışırtısını teknik olarak tamamen kesemediği için",
+              "Kent merkezlerinde mutlak sessizlik yaratmanın ticari mağazaların günlük müşteri trafiğini yarıya düşürdüğü için",
+              "Meydanlardaki tramvay çanları ve süs fıskiyelerinin belediye mevzuatında zorunlu güvenlik uyarısı sayıldığı için"
             ],
             "difficulty": "hard"
           }
@@ -236237,9 +236237,9 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Gürültü haritalarının yalnızca özel inşaat şirketlerine açık tutulması",
-              "Park bakım vergilerinin yalnızca elektrikli otobüs kullanan semtlerden toplanması",
-              "Yüksek gelirli yurttaşların çevre yollarında hız sınırını kaldırmak istemesi",
+              "Belediyelerin hazırladığı akustik gürültü haritalarının yalnızca özel inşaat şirketlerine açık tutulması",
+              "Kent parklarının yıllık bakım vergilerinin yalnızca elektrikli otobüs kullanan semtlerden toplanması",
+              "Yüksek gelirli kent sakinlerinin tüm çevre yollarında gece hız sınırını tamamen kaldırmak istemesi",
               "Düşük gelirli hanelerin yalıtımsız yapılarda gürültülü ana arter ve yük koridorları kıyısında yaşaması"
             ],
             "difficulty": "medium"
@@ -236265,9 +236265,9 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Kısa videolar izleyici kaybettiği için radyo yeniden tek haber kaynağı olmuştur.",
-              "Kamusal yayın arşivleri ekran yorgunluğuna karşı yalnızca metin olarak yayımlanmalıdır.",
-              "Kırk dakikayı aşan her panel bilimsel verilerin doğrulandığını kanıtlar.",
+              "Kısa dikey videolar izleyici ilgisini hızla kaybettiği için geleneksel radyo yeniden tek haber kaynağı olmuştur.",
+              "Kamusal yayın arşivleri ekran yorgunluğunu azaltmak adına dinleyicilere yalnızca yazılı metin olarak yayımlanmalıdır.",
+              "Kırk dakikalık yayın süresini aşan her sohbet ve panel programı bilimsel verilerin titizlikle doğrulandığını kanıtlar.",
               "Uzun sesli yayınlar derin tartışma sunsa da niteliklerini hazırlıklı moderasyon ve eleştirel dinlemeyle korur."
             ],
             "difficulty": "medium"
@@ -236293,10 +236293,10 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Dinleyicilere canlı yayına bağlanıp konukların sözünü kesme hakkı vermeleri",
-              "Yalnızca akademik unvanlı uzmanlara söz vererek tartışmayı kısaltmaları",
+              "Dinleyicilere her an canlı yayına telefonla bağlanıp konukların sözünü kesme hakkı vermeleri",
+              "Yalnızca akademik unvanlı kıdemli uzmanlara söz vererek tartışma süresini olabildiğince kısaltmaları",
               "Konuşmacılara iddiaları sınırlandırma, belirsizliği kabul etme ve akıl yürütmeyi açma alanı tanımaları",
-              "Daha yüksek reklam geliriyle gösterişli stüdyo prodüksiyonu sağlamaları"
+              "Daha yüksek ticari reklam geliriyle televizyonlardan gösterişli stüdyo prodüksiyonu sağlamaları"
             ],
             "difficulty": "medium"
           }
@@ -236349,9 +236349,9 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Aynı bölümün farklı platformlarda izinsiz tekrar yayımlanması",
-              "Stüdyo yalıtımı yetersizliğinden seslerin mikrofonda çınlaması",
-              "Dinleyicilerin kulaklıksız yüksek sesle yayın açıp komşuları rahatsız etmesi",
+              "Aynı sesli yayın bölümünün farklı dijital platformlarda telif izni alınmadan tekrar yayımlanması",
+              "Kayıt stüdyosundaki ses yalıtımı yetersizliğinden dolayı konuşmaların mikrofonda çınlaması",
+              "Dinleyicilerin evlerinde kulaklıksız yüksek sesle yayın açıp duvar arkasındaki komşuları rahatsız etmesi",
               "Karşıt görüş ve veri sınaması olmadan sunucu ile konuğun ön yargılarını karşılıklı pekiştirmesi"
             ],
             "difficulty": "hard"
@@ -236378,9 +236378,9 @@
             "evaluationMode": "deterministic",
             "options": [
               "Derin tartışma olanağını değerli bulurken yankı odalarına mesafeli duran dengeli eleştirellik",
-              "Sesli yayınları zararlı bir moda sayıp bütünüyle reddeden karamsarlık",
-              "Tüm uzun sohbetleri sorgusuz güvenilir ilan eden koşulsuz hayranlık",
-              "Yalnızca eski radyoyu övüp dijital platformları dışlayan tutuculuk"
+              "Uzun sesli yayınları geçici ve zararlı bir moda sayıp bütünüyle reddeden katı karamsarlık",
+              "Kırk dakikayı aşan tüm uzun sohbetleri sorgusuz güvenilir ilan eden koşulsuz hayranlık",
+              "Yalnızca geleneksel eski radyoyu övüp modern dijital sesli platformları dışlayan tutuculuk"
             ],
             "difficulty": "hard"
           }
@@ -236495,10 +236495,10 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Karma model iptal edilip tam zamanlı ofis düzenine geçilecektir",
-              "Tüm birimler yalnızca cuma ofise gelip dört gün evden çalışacaktır",
+              "Karma çalışma modeli tamamen iptal edilip tüm şirkette tam zamanlı ofis düzenine geçilecektir",
+              "Tüm departman birimleri yalnızca cuma günleri ofise gelip haftanın dört günü evden çalışacaktır",
               "Birimler farklı ofis günlerine ayrılacak, ilk cuma ortak atölye yapılıp üç ay izlenecektir",
-              "Yazılım tamamen uzaktan çalışacak, yalnızca operasyon ofiste kalacaktır"
+              "Yazılım ekibi yıl boyu tamamen uzaktan çalışacak, yalnızca operasyon ekibi ofiste kalacaktır"
             ],
             "difficulty": "hard",
             "media": {
@@ -236536,10 +236536,10 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Projenin yıllık bakım bütçesini iki kat aştığı gerekçesiyle",
-              "Konserlerin açık havada kalması yasayla zorunlu kılındığı için",
+              "Cam tavan projesinin hanın yıllık bakım ve restorasyon bütçesini iki kat aştığı gerekçesiyle",
+              "Kültürel konserlerin her zaman açık havada düzenlenmesi mevcut yasayla zorunlu kılındığı için",
               "Yazın sera etkisiyle taşın nem dengesini bozacağı ve tarihsel silueti gölgeleyeceği için",
-              "Camın kış fırtınalarına dayanamayıp kısa sürede çatlayacağı için"
+              "Çatı camının sert kış fırtınalarına dayanamayıp çok kısa sürede çatlayıp kırılacağı için"
             ],
             "difficulty": "medium",
             "media": {
@@ -236577,10 +236577,10 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Duvarlara harçla sabitlenip yankıyı bütünüyle sıfıra indirir",
-              "Yalnızca kapalı sergi odalarında çalışıp avluda etkisini yitirir",
+              "Tarihî taş duvarlara kireç harçla sabitlenip avludaki yankıyı bütünüyle sıfıra indirir",
+              "Yalnızca kapalı müze sergi odalarında verimli çalışıp açık avluda etkisini yitirir",
               "Çivisiz kurulup iz bırakmadan sökülebilmekte ve yankıyı yüzde altmış azaltmaktadır",
-              "İthal sentetik süngerlerle kaplanarak ses yalıtımı sağlar"
+              "Yurt dışından ithal edilen sentetik süngerlerle kaplanarak güçlü ses yalıtımı sağlar"
             ],
             "difficulty": "medium",
             "media": {
@@ -236660,9 +236660,9 @@
             "evaluationMode": "deterministic",
             "options": [
               "Yosun sanılsalar da köklü çiçekli bitkiler olup kara ormanlarından fazla karbon tutmaları",
-              "Derin okyanusta sanılsalar da aslında tatlı su göllerinde yetişmeleri",
-              "Yalnızca kışın fotosentez yaptıkları sanılsa da yazın hızlı büyümeleri",
-              "Balıklara zehirli sanılsalar da yalnızca kabukluları beslemeleri"
+              "Yalnızca derin okyanus tabanında sanılsalar da aslında sığ tatlı su göllerinde yetişmeleri",
+              "Yalnızca kış aylarında fotosentez yaptıkları sanılsa da aslında yazın çok hızlı büyümeleri",
+              "Kıyı balıklarına zehirli sanılsalar da yalnızca derin deniz kabuklularını beslemeleri"
             ],
             "difficulty": "medium",
             "media": {
@@ -236741,10 +236741,10 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Uluslararası anlaşmaların kıyı koylarında kısıtlamaya izin vermemesi",
-              "Deniz çayırlarının tekne trafiği olmadan çoğalamaması",
+              "Uluslararası denizcilik anlaşmalarının kıyı koylarında hiçbir kısıtlamaya izin vermemesi",
+              "Akdeniz'deki deniz çayırlarının düzenli tekne trafiği ve dalga hareketi olmadan çoğalamaması",
               "Tam yasak yerel ekonomiyi zedeleyip denetimi zorlaştırırken şamandıraların şimdiden sonuç vermesi",
-              "Balıkçı kooperatiflerinin bilimsel izlemeye katılmayı reddetmesi"
+              "Bölgedeki küçük balıkçı kooperatiflerinin ortak bilimsel izlemeye katılmayı kesin reddetmesi"
             ],
             "difficulty": "hard",
             "media": {
@@ -237028,9 +237028,9 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Yalnızca şehir merkezinde çalışıp soğukta hiç çalışmamaları",
-              "Yedek parçalarının tek yabancı tedarikçiden üç ayda gelmesi",
-              "Yüksek gürültüyle şikâyet almaları ve sık arıza lambası yakmaları",
+              "Yalnızca büyük şehir merkezlerinde düzenli çalışıp kış soğuğunda hiç devreye girmemeleri",
+              "Kritik yedek parçalarının yalnızca tek yabancı tedarikçiden üç ayda zorlukla gelmesi",
+              "Çalışırken yüksek gürültüyle komşulardan şikâyet almaları ve sık arıza lambası yakmaları",
               "Yakıt ikmali geciktiğinde devre dışı kalmaları ve bakım masraflarının her yıl artması"
             ],
             "difficulty": "medium",
@@ -237069,10 +237069,10 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Jeneratör kiralama sözleşmesi bitmeden değişimin ceza doğurması yüzünden",
+              "Mevcut dizel jeneratör kiralama sözleşmesi bitmeden sistem değişiminin ağır ceza doğurması yüzünden",
               "Altı deponun aynı yıl yenilenmesinin yıllık yatırım bütçesini yüzde otuz beş aşması nedeniyle",
-              "Batarya sisteminin yasal güvenlik standartlarını karşılamadığı için",
-              "Panellerin kışın kırsalda yeterli elektrik üretemeyeceğini düşündüğü için"
+              "Önerilen lityum batarya sisteminin ulusal yasal güvenlik standartlarını henüz karşılamadığı için",
+              "Güneş panellerinin kış aylarında kırsal depolarda yeterli elektrik üretemeyeceğini düşündüğü için"
             ],
             "difficulty": "medium",
             "media": {
@@ -237152,9 +237152,9 @@
             "evaluationMode": "deterministic",
             "options": [
               "Kulaklıkta dinleyiciyi hızla yorduğu ve anlatıcının metnin önüne geçmemesi gerektiği için",
-              "Abartılı tonlamanın kayıt süresini iki katına çıkarması yüzünden",
-              "Stüdyo mikrofonlarının yüksek sesli konuşmaları kaydedememesi yüzünden",
-              "Yayınevlerinin her karakter için ayrı oyuncu şartı koyması nedeniyle"
+              "Tiyatro tarzı abartılı tonlamanın stüdyodaki toplam kayıt süresini iki katına çıkarması yüzünden",
+              "Stüdyodaki hassas kayıt mikrofonlarının yüksek sesli dramatik konuşmaları kaydedememesi yüzünden",
+              "Büyük yayınevlerinin romandaki her bir karakter için ayrı seslendirme oyuncusu şartı koyması nedeniyle"
             ],
             "difficulty": "medium",
             "media": {
@@ -237192,9 +237192,9 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Seslendirmeni o yöreye gönderip bir hafta yerel halkla görüştürür",
-              "Yerel deyimleri metinden çıkarıp standart eş anlamlılarıyla değiştirir",
-              "Bölümleri dinleyicilere canlı okuyup telaffuzu oylamayla seçer",
+              "Seslendirme sanatçısını o yöreye gönderip kayıt öncesi bir hafta boyunca yerel halkla görüştürür",
+              "Zor anlaşılan yerel deyimleri metinden tamamen çıkarıp standart sözlük eş anlamlılarıyla değiştirir",
+              "Hazırlanan deneme bölümlerini dinleyicilere canlı okuyup doğru telaffuzu çevrim içi oylamayla seçer",
               "Deyim, özel ad ve yabancı kavramlar için telaffuz kılavuzu hazırlar, gerekirse yazara danışır"
             ],
             "difficulty": "medium",
@@ -237233,9 +237233,9 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Basılı satışların düştüğünü ama sesli gelirlerin açığı kapattığını kabul etti",
-              "Basılı kitap fiyatları inerse rekabetin çözüleceğini savundu",
-              "Sesli kitapların yalnızca gençlerce tercih edilip basılı kitabı etkilemediğini söyledi",
+              "Basılı kitap satışlarının ciddi biçimde düştüğünü ancak artan sesli yayın gelirlerinin açığı kapattığını kabul etti",
+              "Yayınevleri basılı kitap etiket fiyatlarını belirgin biçimde indirirse piyasadaki rekabetin çözüleceğini savundu",
+              "Sesli kitapların yalnızca genç kuşak okurlarca tercih edilip basılı kitap pazarını hiç etkilemediğini söyledi",
               "Kitap dinlemeye alışan pek çok kişinin sevdiği yazarların basılı eserlerini de almaya başladığını belirtti"
             ],
             "difficulty": "hard",
@@ -237315,10 +237315,10 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Şirketlerinin uzaktan çalışma iznini aniden iptal etmesi nedeniyle",
+              "Bağlı oldukları büyükşehir şirketlerinin uzaktan çalışma iznini yıl sonunda aniden iptal etmesi nedeniyle",
               "Kışın sınırlı hastane erişimi, zayıf hızlı internet ve yalnızlıkla karşılaşmaları nedeniyle",
-              "Belediyelerin yeni gelenlere ek emlak vergisi uygulaması yüzünden",
-              "Kasaba yazlarının beklenenden çok daha serin ve yağışlı geçmesi yüzünden"
+              "İlçe belediyelerinin dışarıdan taşınan yeni sakinlere yüksek oranda ek emlak vergisi uygulaması yüzünden",
+              "Kıyı kasabalarında yaz mevsiminin beklediklerinden çok daha serin ve sürekli yağışlı geçmesi yüzünden"
             ],
             "difficulty": "medium",
             "media": {
@@ -237357,9 +237357,9 @@
             "evaluationMode": "deterministic",
             "options": [
               "Yerel üretim kooperatiflerine ve okul aile birliklerine katılarak kasaba yaşamıyla gerçek bağ kurmak",
-              "Büyükşehirden gelen diğer ailelerle ayrı sitelerde sosyal çevre kurmak",
-              "Yılın altı ayını büyükşehirde, altı ayını kasabada geçirmek",
-              "Kendi internet hattını ve güneş sistemini kurmak"
+              "Büyükşehirden taşınan diğer yeni ailelerle birlikte dışarıya kapalı ayrı sitelerde sosyal çevre kurmak",
+              "Kış aylarında büyükşehirde kalıp yılın altı ayını kentte, altı ayını ise kıyı kasabasında geçirmek",
+              "Kasaba altyapısından bağımsız biçimde kendi uydu internet hattını ve çatı güneş sistemini kurmak"
             ],
             "difficulty": "hard",
             "media": {
@@ -237480,9 +237480,9 @@
             "evaluationMode": "deterministic",
             "options": [
               "Kooperatifle sekiz komşu bahçeyi kapsayan ortak sistem kurup maliyeti bölüştüler",
-              "Sensörlerden vazgeçip tüm bütçeyi tek büyük bahçeye ayırdılar",
-              "Kayısı ağaçlarını kesip dona dayanıklı tahıl üretimine geçtiler",
-              "Pervaneleri kışın belediyeden saatlik ücretle kiraladılar"
+              "Erken uyarı sensörlerinden vazgeçip tüm yatırım bütçesini tek bir büyük bahçeye ayırdılar",
+              "Mevcut kayısı ağaçlarını tamamen kesip soğuğa ve dona dayanıklı kuru tahıl üretimine geçtiler",
+              "Don koruma pervanelerini yalnızca kış gecelerinde ilçe belediyesinden saatlik ücretle kiraladılar"
             ],
             "difficulty": "hard",
             "media": {
@@ -237521,9 +237521,9 @@
             "evaluationMode": "deterministic",
             "options": [
               "Hayatta olanlardan yazılı açık rıza alınması ve üçüncü kişilerin özel bilgilerinin korunması",
-              "Her kaydın mahkeme heyetince dinlenip resmî damgayla onaylanması",
-              "Telif haklarının yabancı üniversitelere devri ve ücretli üyelik",
-              "Yalnızca elli yıldan eski kayıtların seçilip yeni görüşmelerin durdurulması"
+              "Her bir ses kaydının yayın öncesi mahkeme heyetince dinlenip resmî damgayla onaylanması",
+              "Tüm sesli arşiv telif haklarının yabancı üniversitelere devri ve araştırmacılara ücretli üyelik",
+              "Yalnızca elli yıldan daha eski kayıtların arşive seçilip yeni sözlü görüşmelerin durdurulması"
             ],
             "difficulty": "medium",
             "media": {
@@ -237602,10 +237602,10 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Yerel ağızlı konuşmaları standart Türkçeye çevirip yeniden okutmak",
+              "Tüm yerel ağızlı konuşmaları standart edebî Türkçeye çevirip profesyonel oyunculara yeniden okutmak",
               "Özgün ağız dokusunu koruyup standart kavramlı tematik özet ve zaman damgalı dizin eklemek",
-              "Anahtar kelime aramasını kapatıp yalnızca tarihe göre tarama sunmak",
-              "Yerel ağızlı kayıtları yalnızca dil bilim profesörlerine açmak"
+              "Arşivdeki anahtar kelime aramasını tamamen kapatıp yalnızca kayıt tarihine göre tarama sunmak",
+              "Anlaşılması güç yerel ağızlı kayıtları halka kapatıp yalnızca dil bilim profesörlerine açmak"
             ],
             "difficulty": "hard",
             "media": {
@@ -238155,9 +238155,9 @@
         "questionType": "multiple_choice",
         "evaluationMode": "deterministic",
         "options": [
-          "C1 sertifikati beriladi, chunki Okuma va Dinleme yuqori balli Yazmadagi 1 ballni qoplaydi",
-          "2-vazifa 200 so‘z bo‘lsa, 1-vazifa so‘z kamligi hisoblanmaydi va B2 beriladi",
-          "B2 sertifikati beriladi, chunki Yazma va Konuşma minimal chegarasi 12 ball",
+          "C1 sertifikati beriladi, chunki Okuma va Dinleme bo‘limlaridagi yuqori ballar Yazmadagi 1 balllik kamomadni to‘liq qoplaydi",
+          "Agar 2-vazifa talab etilgan 200 so‘zga yetsa, 1-vazifadagi so‘z kamligi hisobga olinmaydi va nomzodga B2 sertifikati beriladi",
+          "B2 sertifikati beriladi, chunki rasmiy baholashda Yazma va Konuşma bo‘limlarining minimal o‘tish chegarasi 12 ball etib belgilangan",
           "Sertifikat berilmaydi: jami 73 ball C1 oralig‘ida bo‘lsa ham, Yazma 16 barajidan past (15) va 1-vazifada 125 so‘z yetmagan"
         ],
         "difficulty": "medium"
@@ -243170,9 +243170,9 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "İdari para cezalarını artırmak köylülerin yaban hayvanlarına tepkisini tek başına bitirir.",
-              "Anadolu'daki tüm otoyolların trafiğe kapatılması yaban hayatını korumada tek yoldur.",
-              "Ekolojik köprüler yalnızca Marmara ve Batı Karadeniz ormanlarında olumlu sonuç verir.",
+              "Merkezî idari para cezalarını artırmak kırsaldaki köylülerin yaban hayvanlarına tepkisini tek başına sona erdirir.",
+              "Anadolu'daki tüm büyük otoyolların araç trafiğine tamamen kapatılması yaban hayatını korumada tek geçerli yoldur.",
+              "Yaban hayatı için kurulan ekolojik köprüler yalnızca Marmara ve Batı Karadeniz ormanlarında olumlu sonuç verir.",
               "Koridorlar yol planlamasının başından ekolojik bağlantılılık ve kırsal katılımla kurgulandığında kalıcı koruma sağlar."
             ],
             "difficulty": "medium"
@@ -243254,10 +243254,10 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Fotokapan cihazlarının hayvanları ürküterek göç yollarından uzaklaştırması",
+              "Geçitlere kurulan fotokapan cihazlarının yaban hayvanlarını ürküterek göç yollarından uzaklaştırması",
               "Koruma amaçlı yapının hayvanları kaçak avcılık, sanayi veya çitsiz bahçe gibi tehlikelere yönlendirmesi",
-              "Köprüdeki bitkilerin kuruyarak yakındaki tarım arazilerine zarar vermesi",
-              "Yüksek bakım maliyeti yüzünden belediyelerin yol projelerini yarım bırakması"
+              "Ekolojik köprüdeki yerel bitkilerin yazın kuruyarak yakındaki tarım arazilerine ağır zarar vermesi",
+              "Yüksek yıllık bakım maliyeti yüzünden belediyelerin otoyol ve geçit projelerini yarım bırakması"
             ],
             "difficulty": "hard"
           }
@@ -243282,9 +243282,9 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Tarımsal üretim bölgelerinde hiçbir yaban hayatı koridoru planlanmamalıdır.",
-              "Yaban hayatını korumada yalnızca katı ceza yasaları yeterli güvence sağlar.",
-              "Köy sakinlerinin izlemeye katılması bilimsel verilerin güvenirliğini düşürür.",
+              "Yoğun tarımsal üretim yapılan kırsal bölgelerde hiçbir yaban hayatı koridoru ya da geçit planlanmamalıdır.",
+              "Anadolu'da yaban hayatını korumada yalnızca katı ceza yasaları ve ağır yaptırımlar yeterli güvence sağlar.",
+              "Kırsaldaki köy sakinlerinin izleme çalışmalarına katılması bilimsel saha verilerinin güvenirliğini düşürür.",
               "Yerel halkın zararını gözeten ve onu sürece ortak eden önlemler, merkezî yaptırımlardan daha etkilidir."
             ],
             "difficulty": "hard"
@@ -243310,9 +243310,9 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Yoğun çalışma dönemlerinde kafein desteğiyle uykuyu azaltmak performansı korur.",
-              "Hafta içi uyku eksikliği hafta sonu birkaç saat fazla uyununca tamamen silinir.",
-              "Yalnızca REM evresini uzatmak yavaş dalga uykusu eksikliğini tamamen telafi eder.",
+              "Yoğun çalışma ve sınav dönemlerinde düzenli kafein desteğiyle uyku süresini azaltmak zihinsel performansı korur.",
+              "Hafta içi biriken kronik uyku eksikliği hafta sonu birkaç saat fazla uyununca ertesi gün tamamen ortadan silinir.",
+              "Gece boyunca yalnızca REM evresini uzatmak derin yavaş dalga uykusu eksikliğini her koşulda tamamen telafi eder.",
               "Uyku bellek pekiştirme ve yenilenme için aktif süreçtir; bilişsel dayanıklılık için düzenli uyku korunmalıdır."
             ],
             "difficulty": "medium"
@@ -243338,10 +243338,10 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Her iki evre aynı işlevi görür ve yalnızca süresine göre adlandırılır.",
+              "Yavaş dalga ve REM evreleri gece boyu aynı biyolojik işlevi görür ve yalnızca sürelerine göre ayrı adlandırılır.",
               "Yavaş dalga bellek aktarımı ve metabolik temizliği, REM ise duygusal bağlamı ve yaratıcı çağrışımları destekler.",
-              "REM gece başında artıkları temizlerken yavaş dalga sabah yaratıcılığı artırır.",
-              "Yavaş dalga uykusu duygusal anıları silerken REM yalnızca kas onarımını yürütür."
+              "REM evresi gecenin başında metabolik artıkları temizlerken yavaş dalga uykusu sabaha doğru yaratıcılığı artırır.",
+              "Derin yavaş dalga uykusu duygusal anıları tamamen silerken REM evresi yalnızca bedensel kas onarımını yürütür."
             ],
             "difficulty": "medium"
           }
@@ -243450,10 +243450,10 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Kuraklık tehdidini aşmanın tek yolu uzak havzalarda büyük barajlar kurmaktır.",
+              "Büyüyen kentlerde kuraklık tehdidini aşmanın tek kalıcı yolu uzak su havzalarında sürekli büyük barajlar kurmaktır.",
               "Kentsel su güvenliği arz artışı yerine kayıp kaçak önleme, sünger şehir tasarımı ve adil yönetimle sağlanır.",
-              "Şebeke borularını yenilemek hanelerin su tüketim alışkanlığını değiştirmeye gerek bırakmaz.",
-              "Sünger şehir uygulamaları yalnızca sık sel yaşayan kıyı kentlerine uygundur."
+              "Eski içme suyu şebeke borularını yenilemek hanelerin günlük su tüketim alışkanlığını değiştirmeye gerek bırakmaz.",
+              "Geçirgen yüzeyli sünger şehir uygulamaları yalnızca sık taşkın ve sel yaşayan nemli kıyı kentlerine uygundur."
             ],
             "difficulty": "medium"
           }
@@ -243478,10 +243478,10 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Parklardaki yeşil alanları gözeneksiz taş kaplamalarla değiştirmek",
-              "Arıtma tesislerini kapatıp yalnızca çatı sarnıçlarına geçmek",
+              "Mahalle parklarındaki yeşil toprak alanları su geçirmeyen gözeneksiz taş kaplamalarla bütünüyle değiştirmek",
+              "Mevcut kentsel arıtma tesislerini tamamen kapatıp yalnızca evsel çatı sarnıçlarıyla su sağlamaya geçmek",
               "Şebekeyi izlenebilir basınç bölgelerine ayırmak, akustik sızıntı sensörleri kurmak ve boruları yenilemek",
-              "Yaz aylarında gece yarısından sabaha kadar tüm mahallelerde suyu kesmek"
+              "Kurak yaz aylarında gece yarısından sabaha kadar tüm kent mahallelerinde içme suyunu planlı biçimde kesmek"
             ],
             "difficulty": "medium"
           }
@@ -243534,9 +243534,9 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Kentin dışındaki yer altı mağaralarına gizli beton su depoları inşa edilmesi",
-              "Baraj göllerinde buharlaşmayı azaltmak için yüzeyin şeffaf panellerle örtülmesi",
-              "Yağmur bahçelerinin yalnızca yer altındaki kapalı kanallara bağlanması",
+              "Büyük kentlerin dışındaki doğal yer altı mağaralarına gözlerden uzak gizli beton su depoları inşa edilmesi",
+              "Kurak bölgelerdeki baraj göllerinde buharlaşmayı azaltmak için su yüzeyinin şeffaf panellerle örtülmesi",
+              "Parklardaki geçirgen yağmur bahçelerinin yalnızca yer altındaki derin kapalı beton kanallara bağlanması",
               "Şebeke sızıntılarını önleyip yeni baraj kurmadan ve vadileri sular altında bırakmadan büyük su kazanılması"
             ],
             "difficulty": "hard"
@@ -243562,10 +243562,10 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Altyapı yenilemelerinin pahalı olduğu için tamamen ertelenmesi gerektiğini savunur.",
+              "Yüksek maliyetli şebeke altyapı yenilemelerinin kamu bütçesini zorladığı için tamamen ertelenmesi gerektiğini savunur.",
               "Teknik yatırımların adil tarifeler, şeffaf raporlama ve yapı standartlarıyla desteklenmesi gerektiğini vurgular.",
-              "Kayıp kaçak oranlarının gizlenmesinin tüketici paniğini önleyeceğini belirtir.",
-              "Sünger şehir uygulamalarının yalnızca özel şirketlerce yürütülmesini önerir."
+              "Aylık şebeke kayıp kaçak oranlarının halktan gizlenmesinin kuraklık dönemlerinde tüketici paniğini önleyeceğini belirtir.",
+              "Geçirgen kaldırım ve sünger şehir uygulamalarının belediyeler yerine yalnızca özel şirketlerce yürütülmesini önerir."
             ],
             "difficulty": "hard"
           }
@@ -243590,10 +243590,10 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Ziyaretçi ilgisi için sanal müzelerde yoğun animasyon ve ses efekti kullanılmalıdır.",
+              "Genç ziyaretçilerin ilgisini canlı tutabilmek için sanal müze sunumlarında mutlaka yoğun animasyonlar ve yüksek ses efektleri kullanılmalıdır.",
               "Üç boyutlu dijital arşivleme, açık standartlar ve tarihsel bağlamla fiziksel müzenin yerini almadan koruma ve erişimi derinleştirir.",
-              "Müzelerin tüm fiziki depoları kapatıp eserleri yalnızca sanal sergilemesi en ekonomik çözümdür.",
-              "Lazer tarama ve fotogrametri restorasyon uzmanlarına ihtiyacı sona erdirmiştir."
+              "Çağdaş müzelerin tüm fiziki eser depolarını tamamen kapatıp koleksiyonları yalnızca sanal ekranlarda sergilemesi en ekonomik çözümdür.",
+              "Yüksek çözünürlüklü lazer tarama ve fotogrametri teknolojileri, müzelerdeki konservasyon ve restorasyon uzmanlarına ihtiyacı sona erdirmiştir."
             ],
             "difficulty": "medium"
           }
@@ -243619,9 +243619,9 @@
             "evaluationMode": "deterministic",
             "options": [
               "Yüzey aşınmasını izlemeyi ve esere dokunmadan geri döndürülebilir onarım senaryolarını sınamayı",
-              "Depo iklimlendirmesini devre dışı bırakarak enerji maliyetini sıfırlamayı",
-              "Eski yazıtları başka dillere otomatik çevirerek yeni tarih kuramları üretmeyi",
-              "Kırılan eserlerin özgün parçalarını tamamen yenileriyle değiştirmeyi"
+              "Müze depolarındaki hassas iklimlendirme sistemini devre dışı bırakıp enerji maliyetini sıfırlamayı",
+              "Eski taş yazıtları başka dillere otomatik çevirerek kesin yeni tarih kuramları üretmeyi",
+              "Kazılarda kırılan antik eserlerin özgün taş parçalarını tamamen çağdaş yenileriyle değiştirmeyi"
             ],
             "difficulty": "medium"
           }
@@ -243731,9 +243731,9 @@
             "evaluationMode": "deterministic",
             "options": [
               "Gerçek döngüsel tekstil sürdürülebilir tasarıma, ileri lif ayrıştırmaya, üretici sorumluluğuna ve bilinçli tüketime dayanır.",
-              "Bağış kutularındaki giysilerin tamamı doğrudan giyilebilir hâlde ulaşır.",
-              "Karışım kumaşların mekanik parçalanması her zaman yeni iplik için yeterlidir.",
-              "Plastik şişelerin tişörte dönüştürülmesi tekstil atığı sorununu kökten çözmüştür."
+              "Sokaklardaki bağış kutularına bırakılan kullanılmış giysilerin tamamı ihtiyaç sahiplerine doğrudan giyilebilir hâlde ulaşır.",
+              "Pamuk ve sentetik karışım kumaşların mekanik olarak parçalanması her zaman kaliteli yeni giysi ipliği için yeterlidir.",
+              "Kullanılmış plastik içecek şişelerinin spor tişörtlere dönüştürülmesi küresel tekstil atığı sorununu kökten çözmüştür."
             ],
             "difficulty": "medium"
           }
@@ -243759,9 +243759,9 @@
             "evaluationMode": "deterministic",
             "options": [
               "Mekanik parçalayıcılar sıkı örülmüş lifleri ayıramadığı gibi selüloz liflerini iplik yapılamayacak kadar kısalttığı için",
-              "Pamuk ve polyester ürünlerin dijital ürün pasaportuna kaydı yasaklandığı için",
-              "Karışım kumaşlar yalnızca pahalı giysilerde kullanılıp toplama hacmi küçük kaldığı için",
-              "Sentetik polimerler parçalama sırasında yüksek ısıyla makineleri bozduğu için"
+              "Pamuk ve polyester karışımı ürünlerin uluslararası dijital ürün pasaportuna kaydedilmesi yasayla yasaklandığı için",
+              "Karışım kumaşlar yalnızca çok pahalı lüks giysilerde kullanıldığı için yıllık geri toplama hacmi küçük kaldığı için",
+              "İçerideki sentetik polimerler mekanik parçalama sırasında yüksek ısıyla eriyip fabrika makinelerini bozduğu için"
             ],
             "difficulty": "medium"
           }
@@ -243814,10 +243814,10 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Üreticilerin kolay sökülebilen standart düğme ve fermuar tasarımına geçmesine",
+              "Giyim üreticilerinin geri dönüşümde kolay sökülebilen tek tip standart düğme ve fermuar tasarımına geçmesine",
               "Markaların aşırı üretimi sürdürürken plastik şişeleri dönüştürülmesi zor giysilere çevirip çevre dostu sunmasına",
-              "Fabrikaların atık su arıtma tesislerini güneş enerjisiyle çalıştırmasına",
-              "Tüketicilerin yırtılan giysilerini terzide onartıp uzun yıllar kullanmasına"
+              "Büyük tekstil fabrikalarının atık su arıtma tesislerini çatılarına kurdukları güneş enerjisiyle çalıştırmasına",
+              "Bilinçli tüketicilerin yırtılan veya eskiyen giysilerini mahalle terzisinde onartıp uzun yıllar kullanmasına"
             ],
             "difficulty": "hard"
           }
@@ -243842,9 +243842,9 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Aşağı dönüşüm tasarım masasında, liften life ise bağış kutularında başlar.",
-              "Aşağı dönüşüm kimyasal çözücü isterken liften life hiç enerji harcamaz.",
-              "Aşağı dönüşüm yalnızca sentetik kumaşlarda, liften life yalnızca yünde uygulanır.",
+              "Aşağı dönüşüm markanın ilk tasarım masasında, liften life geri dönüşüm ise sokaktaki bağış kutularında başlar.",
+              "Aşağı dönüşüm pahalı kimyasal çözücüler isterken liften life geri dönüşüm süreçte neredeyse hiç enerji harcamaz.",
+              "Aşağı dönüşüm yalnızca sentetik polyester kumaşlarda, liften life geri dönüşüm ise yalnızca saf yünde uygulanır.",
               "Aşağı dönüşüm atığı düşük değerli ürünlere indirgerken liften life geri dönüşüm yeni giysi ipliği hedefler."
             ],
             "difficulty": "hard"
@@ -243870,10 +243870,10 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "İki dilli her çocuk koşullar ne olursa olsun tüm zekâ testlerinde üstün çıkar.",
+              "İki dilli büyüyen her çocuk, toplumsal ve eğitsel koşullar ne olursa olsun istisnasız tüm zekâ testlerinde üstün sonuç çıkarır.",
               "İki dillilik zihinsel karmaşa yaratmaz; abartıdan uzak, etkin kullanım ve okuryazarlık desteğiyle bilişsel ve kültürel kazanım sunar.",
-              "Okul başarısı için çocuklar ilkokula dek yalnızca tek bir dil duymalıdır.",
-              "Bilişsel rezerv katkısı yalnızca yetişkinlikte öğrenilen dillerde geçerlidir."
+              "Akademik okul başarısının zedelenmemesi için çocuklar ilkokul çağına dek ev ortamında yalnızca tek bir dil duymalıdır.",
+              "İlerleyen yaşlarda gözlenen bilişsel rezerv katkısı yalnızca yetişkinlik döneminde kurslarda öğrenilen yabancı dillerde geçerlidir."
             ],
             "difficulty": "medium"
           }
@@ -243898,10 +243898,10 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "İki dilin sözcüklerini tek karma dil bilgisi kuralında birleştirerek",
-              "Kullanılmayan dili kapatıp yalnızca tek dilin bellek merkezini etkinleştirerek",
+              "İki farklı dilin tüm sözcüklerini ve eklerini tek bir karma dil bilgisi kuralında birleştirerek",
+              "O an kullanılmayan ikinci dili tamamen kapatıp yalnızca tek dilin bellek merkezini etkinleştirerek",
               "Eş zamanlı etkin iki dilden hedef sözcüğü seçerken diğer dilin çağrışımlarını alın lobuyla bastırarak",
-              "Konuşma hızını yavaşlatıp görsel bellek alanlarını devre dışı bırakarak"
+              "Günlük konuşma hızını bilinçli biçimde yavaşlatıp görsel bellek alanlarını geçici devre dışı bırakarak"
             ],
             "difficulty": "medium"
           }
@@ -243954,9 +243954,9 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Yaşlıların bellek kaybını önlemek için sessizce bulmaca çözmesini",
-              "Araştırmacıların laboratuvar testlerini sessiz odalarda ekranla uygulamasını",
-              "Çocukların sınıfta sessiz okuma saatlerinde iki dilli sözlük ezberlemesini",
+              "İleri yaştaki bireylerin bellek kaybını önlemek için her akşam sessizce sözcük bulmacası çözmesini",
+              "Dil bilimi araştırmacılarının laboratuvar testlerini sessiz odalarda dokunmatik ekranla uygulamasını",
+              "İlkokul çocuklarının sınıftaki sessiz okuma saatlerinde her gün kalın iki dilli sözlük ezberlemesini",
               "Günlük konuşma boyunca iki dil arasında sürekli seçim ve bastırma yaparak dikkat ağlarını çalıştırmayı"
             ],
             "difficulty": "hard"
@@ -244010,9 +244010,9 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Sinir ağlı yazılımlar yakında tüm şiir ve romanlarda insan çevirmenlerin yerini alacaktır.",
-              "Edebî çeviride anlaşılırlık için kaynak kültürün tüm izlerini silmek en doğru yoldur.",
-              "Teknik kılavuzlar ile çok sesli romanların çeviri süreçleri birbirinin aynısıdır.",
+              "Sinir ağlı makine çevirisi yazılımları çok yakında tüm şiir ve romanlarda insan çevirmenlerin yerini tamamen alacaktır.",
+              "Edebî çeviride okur anlaşılırlığı sağlamak için kaynak kültürün tüm tarihsel izlerini metinden silmek en doğru yoldur.",
+              "Standart teknik kullanım kılavuzları ile çok sesli edebî romanların çeviri süreçleri ve ölçütleri birbirinin aynısıdır.",
               "Edebî çeviri sözlük karşılıklarının ötesinde ses, ritim ve kültürel dengeyi yorumlayarak kuran insani bir zanaattır."
             ],
             "difficulty": "medium"
@@ -244038,10 +244038,10 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Aşırı yerlileştirme dipnotları çoğaltırken aşırı yabancılaştırma mizahı güçlendirir.",
-              "Her ikisi yalnızca şiirde görülür ve roman çevirisinde sorun oluşturmaz.",
+              "Aşırı yerlileştirme sayfa altındaki açıklayıcı dipnotları çoğaltırken aşırı yabancılaştırma metindeki gündelik mizahı güçlendirir.",
+              "Her iki çeviri uç noktası yalnızca ölçülü şiir çevirilerinde görülür ve uzun roman çevirisinde neredeyse hiç sorun oluşturmaz.",
               "Aşırı yerlileştirme kaynak kültürün dokusunu silerken aşırı yabancılaştırma kaskatı aktarmalar ve dipnotlarla akışı koparır.",
-              "Her ikisi de basım süresini uzatarak yayınevlerinin maliyetini artırır."
+              "Her iki çeviri yaklaşımı da yalnızca matbaa basım süresini uzatarak yayınevlerinin yıllık üretim maliyetini belirgin artırır."
             ],
             "difficulty": "medium"
           }
@@ -244094,9 +244094,9 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Yazılımların yalnızca on dokuzuncu yüzyıl sözlükleriyle eğitilmesi",
-              "Algoritmaların metinlerdeki tüm noktalama işaretlerini rastgele silmesi",
-              "Makine çevirisinin kaynak metni kısaltmak için uzun paragrafları atlaması",
+              "Güncel çeviri yazılımlarının yalnızca on dokuzuncu yüzyıldan kalma eski sözlüklerle sınırlı eğitilmesi",
+              "Çeviri algoritmalarının edebî metinlerdeki tüm geleneksel noktalama işaretlerini rastgele biçimde silmesi",
+              "Otomatik makine çevirisinin kaynak metni yapay biçimde kısaltmak için uzun tasvir paragraflarını atlaması",
               "İstatistiksel olarak en olası ifadeyi seçme eğiliminin özgün ve aykırı anlatıcı sesini tekdüzeleştirmesi"
             ],
             "difficulty": "hard"
@@ -244122,10 +244122,10 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Yüksek hızda üretim yapmayı ve her eseri kısa özete indirmeyi",
+              "Çok yüksek hızda metin üretimi yapmayı ve her uzun edebî eseri kısa özete indirmeyi",
               "Kaynak yapıtın mimarisine sadakati ve onu yeni dilde canlı yeniden yorumlama özgürlüğünü",
-              "Sadece müzik temalı romanların çevrilebilirliğini ve şiirin çevrilemezliğini",
-              "Çevirmenin yazardan bağımsız yeni bir olay örgüsü kurma hakkını"
+              "Sadece müzik temalı romanların başarıyla çevrilebilirliğini ve şiirin çevrilemezliğini",
+              "Edebî çevirmenin asıl yazardan tamamen bağımsız yeni bir olay örgüsü kurma özgürlüğünü"
             ],
             "difficulty": "hard"
           }
@@ -244150,9 +244150,9 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Sanayi bölgelerinin limanlara bağlanması için tüm kara yollarının kapatılması şarttır.",
-              "Kent çeperindeki büyük garlar toplu taşıma olmasa da yolcu talebini kendiliğinden artırır.",
-              "Orta mesafede demir yolunun tek üstünlüğü biletlerin hava yolundan ucuz olmasıdır.",
+              "İç bölgelerdeki sanayi merkezlerinin kıyı limanlarına verimli bağlanması için tüm mevcut kara yollarının tamamen kapatılması şarttır.",
+              "Kent çeperindeki uzak büyük garlar, düzenli yerel toplu taşıma bağlantısı olmasa da günlük yolcu talebini kendiliğinden hızla artırır.",
+              "Orta mesafeli şehirler arası yolculukta demir yolu ulaşımının tek kayda değer üstünlüğü biletlerin hava yolundan ucuz olmasıdır.",
               "Etkili modernizasyon yalnızca yüksek hızlı hatlara değil; yük-sinyalizasyon iyileştirmelerine, yerel aktarmaya ve düzenli bakıma dayanır."
             ],
             "difficulty": "medium"
@@ -244178,10 +244178,10 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Kamyon üreticilerinin elektrikli otobüse geçmesini hızlandırır.",
+              "Yerli ağır ticari kamyon üreticilerinin kısa sürede tamamen elektrikli şehir içi otobüse geçmesini hızlandırır.",
               "Ağır dizel kamyonları dağlık kara yollarından çekerek yol bakım giderlerini ve trafik kazalarını eş zamanlı düşürür.",
-              "Yüksek hızlı trenlerin gece yük taşımasını önler ve bilet gelirini ikiye katlar.",
-              "Liman gümrük kontrollerini kaldırarak deniz taşımacılığını yarıya indirir."
+              "Yüksek hızlı yolcu trenlerinin gece ağır yük taşımasını önler ve devletin yıllık bilet gelirini ikiye katlar.",
+              "Kıyı limanlarındaki uluslararası gümrük kontrollerini tamamen kaldırarak deniz taşımacılığını yarıya indirir."
             ],
             "difficulty": "medium"
           }
@@ -244234,10 +244234,10 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Yalnızca iki büyük kenti bağlayıp ara durakları kaldıran ekspres hat",
-              "Ağır sanayi yükü taşıyan ancak yolcu kullanımına kapalı özel hat",
+              "Yalnızca iki büyük metropol kenti birbirine bağlayıp tüm ara ilçe duraklarını kaldıran kapalı ekspres hat",
+              "Sanayi bölgelerinden yalnızca ağır maden yükü taşıyan ancak yolcu kullanımına bütünüyle kapalı özel hat",
               "Ortak kart, bölgesel besleme trenleri, bisiklet parkları ve engelsiz peronlarla yerel ulaşıma bağlı bütüncül sistem",
-              "Otoyol gişelerini istasyonların içine taşıyan ücretlendirme modeli"
+              "Şehirler arası otoyol geçiş gişelerini doğrudan tren istasyonlarının içine taşıyan ortak ücretlendirme modeli"
             ],
             "difficulty": "hard"
           }
@@ -244262,9 +244262,9 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Yolcu güvenliği için sinyalizasyon yazılımlarının düzenli güncellenmesi",
-              "Eski garların tarihî dokusunu koruyarak müze ve kütüphaneye dönüştürülmesi",
-              "Demir yolu çalışanlarının mesleki eğitim fonlarının artırılması",
+              "Yolcu ve yük treni güvenliği için dijital sinyalizasyon yazılımlarının uzman ekiplerce düzenli güncellenmesi",
+              "Kullanım dışı eski garların tarihî mimari dokusunu koruyarak kent müzesi ve halk kütüphanesine dönüştürülmesi",
+              "Demir yolu işletme çalışanlarının düzenli teknik ve mesleki eğitim fonlarının her yıl kademeli artırılması",
               "Sessiz ama hayati bakım, sinyalizasyon ve bölgesel hat yatırımlarını ihmal edip vitrin projelere odaklanılması"
             ],
             "difficulty": "hard"
@@ -244544,9 +244544,9 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Kıyı akarsularının suyu yalnızca kuzeye itmesiyle",
-              "Kış rüzgârının yönü her gün değişip suyu bölmesiyle",
-              "Büyük gemi pervanelerinin ters dip akıntısı üretmesiyle",
+              "Kıyı çevresindeki küçük akarsuların taşıdığı tatlı suyu yalnızca kuzeye doğru itmesiyle",
+              "Sert kış rüzgârının yönü her gün aniden değişip Boğaz suyunu ikiye bölmesiyle",
+              "Boğaz'dan geçen büyük yük gemisi pervanelerinin sürekli ters dip akıntısı üretmesiyle",
               "Az tuzlu Karadeniz suyunun üstten güneye, yoğun Marmara suyunun dipten kuzeye akmasıyla"
             ],
             "difficulty": "medium",
@@ -244585,9 +244585,9 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Dip akıntısını durdurup Boğaz derinliğini yarıya indirir",
-              "Karadeniz tuzluluğunu bir gecede Akdeniz düzeyine çıkarır",
-              "Akustik cihazların sinyallerini haftalarca keser",
+              "Derin dip akıntısını tamamen durdurup Boğaz derinliğini neredeyse yarıya indirir",
+              "Karadeniz yüzey tuzluluğunu tek bir gecede yüksek Akdeniz düzeyine çıkarır",
+              "Kıyı istasyonlarındaki akustik ölçüm cihazlarının sinyallerini haftalarca keser",
               "Üst akıntıyı yavaşlatıp ters girdaplarla dümen tepkisini aniden değiştirir"
             ],
             "difficulty": "hard",
@@ -244626,9 +244626,9 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Yüzey sıcaklığını düşürüp balıkçı yakıtını azaltır",
-              "Sadece su seviyesini dengeler ve canlılara etkisi yoktur",
-              "Ters girdapları önleyip kılavuz kaptansız geçiş sağlar",
+              "Boğaz yüzey sıcaklığını belirgin düşürüp balıkçı teknelerinin yakıtını azaltır",
+              "Sadece iki deniz arasındaki su seviyesini dengeler ve canlılara etkisi yoktur",
+              "Kıyıdaki ters girdapları tamamen önleyip kılavuz kaptansız güvenli geçiş sağlar",
               "Oksijenli suyu derin katmanlara taşıyarak derin deniz yaşamını destekler"
             ],
             "difficulty": "hard",
@@ -244667,10 +244667,10 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Yalnızca yerli okul grupları ücretsiz kabul edildi",
+              "Gece saatlerinde yalnızca yerli okul grupları ören yerlerine ücretsiz kabul edildi",
               "Ziyaretçilerin yüzde otuz beşi akşamı seçerek öğle yığılmasını azalttı",
-              "Bilet indirimiyle toplam gelir iki katına çıktı",
-              "Gündüz personeli azaltılıp bakım masrafı sıfırlandı"
+              "Akşam uygulanan yüksek bilet indirimiyle müzenin toplam geliri iki katına çıktı",
+              "Gündüz vardiyasındaki güvenlik personeli azaltılıp yıllık bakım masrafı sıfırlandı"
             ],
             "difficulty": "medium",
             "media": {
@@ -244749,10 +244749,10 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Gece fotoğraflarında parlama şikâyetine neden oldukları için",
-              "Yüksek ağırlıklarıyla antik sütunların temelini çökerttikleri için",
+              "Ziyaretçilerin çektiği gece fotoğraflarında yoğun parlama şikâyetine neden oldukları için",
+              "Aşırı yüksek metal ağırlıklarıyla antik mermer sütunların temelini çökerttikleri için",
               "Mor ötesi ışınla böcekleri çekip mermeri ısıtarak çatlakları hızlandırdıkları için",
-              "Çevre konutlarda sık elektrik kesintisine yol açtıkları için"
+              "Yüksek enerji çekerek çevre konutlarda sık elektrik kesintisine yol açtıkları için"
             ],
             "difficulty": "hard",
             "media": {
@@ -244791,9 +244791,9 @@
             "evaluationMode": "deterministic",
             "options": [
               "Mavi ışık filtreli camların çocuklarda miyop ilerlemesini tek başına durdurduğu düşüncesini",
-              "Doktor muayenesi olmadan cam verilebileceği görüşünü",
-              "Basılı kitap okumanın göz numarasını sıfırladığı iddiasını",
-              "Gözlüklü çocukların açık havada spor yapmaması gerektiği inancını"
+              "Uzman doktor muayenesi yapılmadan doğrudan optikçiden koruyucu cam verilebileceği görüşünü",
+              "Her gün düzenli basılı kitap okumanın çocuklarda göz numarasını zamanla sıfırladığı iddiasını",
+              "Gözlük kullanan ilkokul çocuklarının açık havada hiçbir spor yapmaması gerektiği inancını"
             ],
             "difficulty": "medium",
             "media": {
@@ -244872,9 +244872,9 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Yakın çalışma ve gün ışığı eksikliği miyop riskini artırır",
-              "Yatmadan bir saat önce parlaklığı kısmak uyku düzenini korur",
-              "Ekran ile göz arasında en az kırk santimetre mesafe önerilir",
+              "Uzun yakın çalışma ve gün ışığı eksikliği çocuklarda miyop riskini artırır",
+              "Yatmadan bir saat önce ekran parlaklığını kısmak çocukların uyku düzenini korur",
+              "Okurken ekran ile göz arasında en az kırk santimetre mesafe bırakılması önerilir",
               "Akşam parlaklığını kısmak açık hava gün ışığı ihtiyacını tamamen ortadan kaldırır"
             ],
             "difficulty": "hard",
@@ -244914,9 +244914,9 @@
             "evaluationMode": "deterministic",
             "options": [
               "Aynı kuramsal kavramın farklı bölümlerde üç ayrı Türkçe karşılıkla çevrilmesi",
-              "Çevirmen adlarının kapak yerine iç sayfada yer alması",
-              "Kitaplardaki bilimsel grafiklerin siyah beyaz basılması",
-              "Son iki cildin ilan edilen tarihten geç yayımlanması"
+              "Kitabı çeviren çevirmen adlarının ön kapak yerine yalnızca iç sayfada yer alması",
+              "Çeviri kitaplardaki bilimsel veri grafiklerinin renkli yerine siyah beyaz basılması",
+              "Bilim dizisindeki son iki cildin ilan edilen yayın tarihinden çok geç yayımlanması"
             ],
             "difficulty": "medium",
             "media": {
@@ -244955,9 +244955,9 @@
             "evaluationMode": "deterministic",
             "options": [
               "Tek ana terimi sabitleyip ilk geçişte ikinci karşılığı dipnotla ve dizinde belirtmek",
-              "Tartışmalı tüm kavramları özgün yabancı dilde bırakmak",
-              "İki karşılığı her cümlede parantez içinde tekrarlamak",
-              "Her çevirmene kendi tercih ettiği terimi serbestçe kullanma hakkı vermek"
+              "Akademide tartışmalı olan tüm kuramsal kavramları hiç çevirmeden özgün yabancı dilde bırakmak",
+              "İki farklı Türkçe karşılığı metindeki her cümlede parantez içinde eksiksiz tekrarlamak",
+              "Dizideki her çevirmene kendi tercih ettiği akademik terimi serbestçe kullanma hakkı vermek"
             ],
             "difficulty": "medium",
             "media": {
@@ -244995,9 +244995,9 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Baskı sonrasında yalnızca dijital sürümde terim düzeltilmesini",
-              "Okur anketiyle en çok oy alan bölümün yeniden yazılmasını",
-              "Bütün dizinin tek çevirmene devredilip ekibin kapatılmasını",
+              "Matbaa baskısı sonrasında yalnızca dijital e-kitap sürümünde terim düzeltilmesini",
+              "Çevrim içi okur anketiyle en çok eleştiri alan bölümün baştan yeniden yazılmasını",
+              "Bütün çeviri dizisinin tek bir kıdemli çevirmene devredilip ekibin kapatılmasını",
               "Çevirmenlerin bölümleri ortak sözlüğe göre inceleyeceği on günlük çapraz okumayı"
             ],
             "difficulty": "hard",
@@ -245036,9 +245036,9 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Çay tarlalarının yarısının terk edilmesine neden oldu",
-              "Yağış miktarını azaltıp yaz kuraklığına yol açtı",
-              "Çay fidelerini aşırı uzatıp makine hasadını engelledi",
+              "Bölgedeki geleneksel çay tarlalarının yarısının üreticilerce terk edilmesine neden oldu",
+              "Doğu Karadeniz'deki yıllık yağış miktarını azaltıp uzun yaz kuraklığına yol açtı",
+              "Genç çay fidelerini aşırı uzatıp eğimli yamaçlarda makine hasadını engelledi",
               "Toprak asitliğini aşırı artırıp üst tabakayı sertleştirdi ve dereleri kirletti"
             ],
             "difficulty": "medium",
@@ -245077,10 +245077,10 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Tüm yamaçlara yalnızca ithal sıvı gübre püskürtüldü",
-              "Gübre yasaklanıp bahçeler beş yıl nadasa bırakıldı",
+              "Tüm çay yamaçlarına analiz yapılmadan yalnızca ithal sıvı gübre püskürtüldü",
+              "Her türlü gübreleme tamamen yasaklanıp çay bahçeleri beş yıl nadasa bırakıldı",
               "Sentetik gübre yüzde otuz azaltılıp budanan dallar kompost olarak verildi",
-              "Çay sökülüp yerine başka tarım ürünlerine geçildi"
+              "Eski çay çalıları tamamen sökülüp yerine bölgede başka tarım ürünlerine geçildi"
             ],
             "difficulty": "medium",
             "media": {
@@ -245200,9 +245200,9 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Bilet ücretlerini yarıya düşürüp seferleri üçe katladı",
-              "Eski tuğla depoları yer altı istasyonuna taşıma imkânı verdi",
-              "Kent merkezindeki tüm kara yolu trafiğini yer altına indirdi",
+              "Şehirler arası tren bilet ücretlerini yarıya düşürüp günlük seferleri üçe katladı",
+              "Tarihî eski tuğla depoları yer altındaki yeni tren istasyonuna taşıma imkânı verdi",
+              "Eskişehir kent merkezindeki tüm kara yolu araç trafiğini tamamen yer altına indirdi",
               "Raylarla ayrılan kuzey ve güney mahallelerini buluşturup yaya akışını rahatlattı"
             ],
             "difficulty": "hard",
@@ -245283,9 +245283,9 @@
             "evaluationMode": "deterministic",
             "options": [
               "Bağımsız geliştiriciler ek bütçesiz görme engelliler için sesli uygulamalar üretti",
-              "Otobüs filosu bir yılda sürücüsüz araçlarla yenilendi",
-              "Tüm hatlar özel yazılım şirketlerinin yönetimine devredildi",
-              "Kart ücretleri düşürülüp özel araç kullanımı yarıya indi"
+              "Belediyenin tüm otobüs filosu bir yıl içinde sürücüsüz otonom araçlarla yenilendi",
+              "Belediyeye bağlı tüm toplu taşıma hatları özel yazılım şirketlerinin yönetimine devredildi",
+              "Toplu ulaşım kart ücretleri düşürülüp kent merkezinde özel araç kullanımı yarıya indi"
             ],
             "difficulty": "medium",
             "media": {
@@ -245323,10 +245323,10 @@
             "questionType": "multiple_choice",
             "evaluationMode": "deterministic",
             "options": [
-              "Verilerin ücretli abonelikle indirilmesini önlemek için",
-              "Şoförlerin güzergâh değişikliğini bir ay önceden öğrenmesi için",
+              "Açık ulaşım verilerinin yalnızca ücretli abonelikle indirilmesini kalıcı önlemek için",
+              "Otobüs şoförlerinin haftalık güzergâh değişikliğini bir ay önceden kolayca öğrenmesi için",
               "Habersiz şema değişikliklerinin üçüncü taraf uygulamaları bozmasını engellemek için",
-              "Her ay mobil mağaza lisansı almayı kolaylaştırmak için"
+              "Belediye ekiplerinin her ay mobil uygulama mağazası lisansı almasını kolaylaştırmak için"
             ],
             "difficulty": "hard",
             "media": {
@@ -245365,9 +245365,9 @@
             "evaluationMode": "deterministic",
             "options": [
               "Kart numaralarının silinip binişlerin en az on beş dakikalık dilimlerde toplulaştırılması",
-              "Yolcuların her binişte uygulamadan ayrı onay vermesi",
-              "Sadece gece boş seferlerinin portalda yayımlanması",
-              "Biniş istatistiklerinin yalnızca mahkeme kararıyla açılması"
+              "Tüm yolcuların her otobüs binişinde mobil uygulamadan ayrı veri paylaşım onayı vermesi",
+              "Yolcu gizliliği için yalnızca gece boş geçen seferlerin açık veri portalında yayımlanması",
+              "Toplu taşıma biniş istatistiklerinin kamuoyuna yalnızca özel mahkeme kararıyla açılması"
             ],
             "difficulty": "hard",
             "media": {

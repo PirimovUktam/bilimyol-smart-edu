@@ -1,4 +1,5 @@
-import { readFile, writeFile } from 'node:fs/promises';
+import { readdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
@@ -154,6 +155,7 @@ function orderedChoices(question) {
     return rest;
   };
   question.options = moveCorrect(question.options);
+  if (question.optionsRu) question.optionsRu = moveCorrect(question.optionsRu);
   question.explanations = moveCorrect(question.explanations);
   if (question.explanationsRu) question.explanationsRu = moveCorrect(question.explanationsRu);
   question.correctIndex = target;
@@ -187,9 +189,16 @@ function buildAssessmentQuestions(items, assessmentId, count) {
     const question = {
       id: `q_${assessmentId}_${String(index + 1).padStart(2, '0')}`,
       prompt,
+      ...(typeof item.promptRu === 'string' && item.promptRu.trim() ? { promptRu: item.promptRu.trim() } : {}),
       options,
+      ...(typeof item.answerRu === 'string' && Array.isArray(item.wrongRu) && item.wrongRu.length === 3
+        ? { optionsRu: [item.answerRu, ...item.wrongRu] }
+        : {}),
       correctIndex: 0,
       explanations,
+      ...(typeof item.whyRu === 'string' && Array.isArray(item.wrongWhyRu) && item.wrongWhyRu.length === 3
+        ? { explanationsRu: [item.whyRu, ...item.wrongWhyRu] }
+        : {}),
     };
     orderedChoices(question);
     return question;
@@ -201,8 +210,11 @@ const moduleAssessments = modules.map((module, moduleIndex) => {
   return {
     id,
     kind: 'unit_checkpoint',
+    translationSource: 'ai',
     title: `${moduleIndex + 1}-modul yakuniy baholashi: ${module.title}`,
+    titleRu: `Итоговая проверка модуля ${moduleIndex + 1}: ${module.titleRu ?? module.title}`,
     description: `Moduldagi ko‘nikmalarni amaliy vaziyatlarda qo‘llang. Kamida 70% to‘g‘ri javob bilan modulni yakunlang.`,
+    descriptionRu: `Примените навыки модуля в практических ситуациях. Для завершения модуля наберите не менее 70% правильных ответов.`,
     requiredScore: 70,
     estimatedMinutes: 8,
     questions: buildAssessmentQuestions(assessmentBank.modules[module.id], id, 5),
@@ -213,8 +225,11 @@ for (const [index, module] of modules.entries()) module.assessment = moduleAsses
 const finalAssessment = {
   id: 'assessment_computer_final',
   kind: 'level_assessment',
+  translationSource: 'ai',
   title: 'Kompyuter savodxonligi yakuniy baholashi',
+  titleRu: 'Итоговая оценка по компьютерной грамотности',
   description: 'Kompyuter, Windows, fayl boshqaruvi, internet, ofis va xavfsizlik ko‘nikmalarini yangi vaziyatlarda tekshiring. Kamida 80% to‘g‘ri javob bilan kursni yakunlang.',
+  descriptionRu: 'Проверьте навыки работы с компьютером, Windows, файлами, интернетом, офисными программами и цифровой безопасностью. Для завершения курса наберите не менее 80%.',
   requiredScore: 80,
   estimatedMinutes: 15,
   questions: buildAssessmentQuestions(assessmentBank.final, 'assessment_computer_final', 10),
@@ -226,6 +241,18 @@ for (const assessment of [...moduleAssessments, finalAssessment]) {
   }
 }
 manifest.finalAssessment = finalAssessment;
+
+const placementPath = path.join(contentDir, 'placement-questions.json');
+const placementQuestions = existsSync(placementPath)
+  ? JSON.parse(await readFile(placementPath, 'utf8'))
+  : [];
+if (placementQuestions.length > 0) {
+  if (placementQuestions.length !== 22) {
+    fail(`placement-questions.json da 22 ta savol kutilgan, ${placementQuestions.length} topildi.`);
+  }
+  manifest.placementQuestions = placementQuestions;
+}
+
 const learner = structuredClone(manifest);
 const stripAnswerKey = (question) => {
   const safe = { ...question };
@@ -233,6 +260,8 @@ const stripAnswerKey = (question) => {
   delete safe.explanations;
   delete safe.explanationsRu;
   delete safe.explanation;
+  delete safe.explanationRu;
+  delete safe.mistakeFeedbackByOption;
   return safe;
 };
 for (const lesson of learner.modules.flatMap((module) => module.lessons)) {
@@ -241,8 +270,14 @@ for (const lesson of learner.modules.flatMap((module) => module.lessons)) {
 for (const assessment of [...learner.modules.map((module) => module.assessment), learner.finalAssessment]) {
   assessment.questions = assessment.questions.map(stripAnswerKey);
 }
+if (Array.isArray(learner.placementQuestions)) {
+  learner.placementQuestions = learner.placementQuestions.map(stripAnswerKey);
+}
 
-function sqlString(value) { return `'${String(value ?? '').replaceAll("'", "''")}'`; }
+function sqlString(value) {
+  if (value === null || value === undefined) return 'NULL';
+  return `'${String(value).replaceAll("'", "''")}'`;
+}
 function sqlJson(value) {
   const text = JSON.stringify(value);
   if (text.includes('$computer_json$')) fail('Kontentda SQL dollar-quote chegarasi bor.');
@@ -259,33 +294,88 @@ function stepRows(module, lesson) {
     ...extra,
   });
   let stepNumber = 1;
-  const steps = [base(stepNumber++, 'concept', 'Kirish va maqsad', lesson.introduction, { highlightNotes: lesson.objectives })];
-  lesson.explanation.forEach((paragraph, index) => steps.push(base(stepNumber++, 'concept', `Asosiy tushuncha ${index + 1}`, paragraph)));
+  const steps = [base(stepNumber++, 'concept', 'Kirish va maqsad', lesson.introduction, {
+    titleRu: 'Введение и цель',
+    ...(lesson.introductionRu ? { contentRu: lesson.introductionRu } : {}),
+    highlightNotes: lesson.objectives,
+    ...(Array.isArray(lesson.objectivesRu) ? { highlightNotesRu: lesson.objectivesRu } : {}),
+  })];
+  lesson.explanation.forEach((paragraph, index) => steps.push(base(stepNumber++, 'concept', `Asosiy tushuncha ${index + 1}`, paragraph, {
+    titleRu: `Ключевое понятие ${index + 1}`,
+    ...(lesson.explanationRu?.[index] ? { contentRu: lesson.explanationRu[index] } : {}),
+  })));
   const termNotes = lesson.terms.map((term) => `${term.term}: ${term.meaning} · EN: ${term.en} · RU: ${term.ru}`);
-  steps.push(base(stepNumber++, 'concept', 'Muhim atamalar', 'Har bir yangi so‘zni o‘zingiz biladigan buyum yoki vazifa bilan bog‘lang.', { highlightNotes: termNotes }));
+  const termNotesRu = lesson.terms.map((term) => `${term.ru}: ${term.meaningRu ?? term.meaning} · EN: ${term.en} · UZ: ${term.term}`);
+  steps.push(base(stepNumber++, 'concept', 'Muhim atamalar', 'Har bir yangi so‘zni o‘zingiz biladigan buyum yoki vazifa bilan bog‘lang.', {
+    titleRu: 'Важные термины',
+    contentRu: 'Связывайте каждый новый термин с понятным предметом или повседневной задачей.',
+    highlightNotes: termNotes,
+    highlightNotesRu: termNotesRu,
+  }));
   const demoNotes = lesson.demonstration.map((step, index) => `${index + 1}. ${step.action}: ${step.detail} · ${step.en} · ${step.ru}`);
-  steps.push(base(stepNumber++, 'visual_example', 'Birga bajaramiz', 'Qadamlarni sekin bajaring. Tugma nomlari inglizcha va ruscha Windows’da boshqacha ko‘rinishi mumkin.', { highlightNotes: demoNotes }));
-  steps.push(base(stepNumber++, 'visual_example', lesson.visual.title, lesson.visual.caption, { computerVisual: lesson.visual }));
-  steps.push(base(stepNumber++, 'visual_example', 'Amaliy simulyatsiya', lesson.activity.goal, { computerActivity: lesson.activity }));
+  const demoNotesRu = lesson.demonstration.map((step, index) => `${index + 1}. ${step.actionRu ?? step.action}: ${step.detailRu ?? step.detail} · ${step.en} · ${step.ru}`);
+  steps.push(base(stepNumber++, 'visual_example', 'Birga bajaramiz', 'Qadamlarni sekin bajaring. Tugma nomlari inglizcha va ruscha Windows’da boshqacha ko‘rinishi mumkin.', {
+    titleRu: 'Выполняем вместе',
+    contentRu: 'Выполняйте шаги последовательно. Названия кнопок в английской и русской версиях Windows могут отличаться.',
+    highlightNotes: demoNotes,
+    highlightNotesRu: demoNotesRu,
+  }));
+  steps.push(base(stepNumber++, 'visual_example', lesson.visual.title, lesson.visual.caption, {
+    ...(lesson.visual.titleRu ? { titleRu: lesson.visual.titleRu } : {}),
+    ...(lesson.visual.captionRu ? { contentRu: lesson.visual.captionRu } : {}),
+    computerVisual: lesson.visual,
+  }));
+  steps.push(base(stepNumber++, 'visual_example', 'Amaliy simulyatsiya', lesson.activity.goal, {
+    titleRu: 'Практическая симуляция',
+    ...(lesson.activity.goalRu ? { contentRu: lesson.activity.goalRu } : {}),
+    computerActivity: lesson.activity,
+  }));
   for (const question of lesson.quiz) {
     const explanation = question.explanations[question.correctIndex];
+    const explanationsRu = Array.isArray(question.explanationsRu) ? question.explanationsRu : undefined;
     steps.push(base(stepNumber++, 'interactive_question', 'Bilimingizni tekshiring', 'Javobni tanlang. Xato javobdan keyin izohni o‘qib, qayta urinib ko‘ring.', {
+      titleRu: 'Проверьте знания',
+      contentRu: 'Выберите правильный ответ. Если допустили ошибку, прочитайте объяснение и попробуйте снова.',
       interactiveQuestion: {
         id: question.id,
         courseId,
         skillId: `skill_computer_${module.id.slice(-2)}`,
         text: question.prompt,
+        ...(question.promptRu ? { textRu: question.promptRu } : {}),
         options: question.options,
+        ...(Array.isArray(question.optionsRu) ? { optionsRu: question.optionsRu } : {}),
         correctIndex: question.correctIndex,
         difficulty: 'easy',
         explanation,
+        ...(explanationsRu?.[question.correctIndex] ? { explanationRu: explanationsRu[question.correctIndex] } : {}),
         explanations: question.explanations,
-        ...(question.explanationsRu ? { explanationsRu: question.explanationsRu } : {}),
+        ...(explanationsRu ? { explanationsRu } : {}),
+        mistakeFeedbackByOption: Object.fromEntries(
+          question.options.flatMap((opt, idx) =>
+            idx === question.correctIndex
+              ? []
+              : [[opt, { uz: question.explanations[idx], ru: explanationsRu?.[idx] ?? question.explanations[idx] }]],
+          ),
+        ),
       },
     }));
   }
-  steps.push(base(stepNumber++, 'visual_example', 'Amaliy topshiriq', lesson.assignment.instructions.join('\n'), { highlightNotes: lesson.assignment.criteria }));
-  steps.push(base(stepNumber++, 'concept', 'Xulosa va keyingi qadam', [...lesson.summary, `Ko‘p uchraydigan xato: ${lesson.commonMistakes.join(' ')}`, `Eslatma: ${lesson.reminder}`].join('\n'), { highlightNotes: lesson.examples }));
+  steps.push(base(stepNumber++, 'visual_example', 'Amaliy topshiriq', lesson.assignment.instructions.join('\n'), {
+    titleRu: 'Практическое задание',
+    ...(Array.isArray(lesson.assignment.instructionsRu) ? { contentRu: lesson.assignment.instructionsRu.join('\n') } : {}),
+    highlightNotes: lesson.assignment.criteria,
+    ...(Array.isArray(lesson.assignment.criteriaRu) ? { highlightNotesRu: lesson.assignment.criteriaRu } : {}),
+  }));
+  steps.push(base(stepNumber++, 'concept', 'Xulosa va keyingi qadam', [...lesson.summary, `Ko‘p uchraydigan xato: ${lesson.commonMistakes.join(' ')}`, `Eslatma: ${lesson.reminder}`].join('\n'), {
+    titleRu: 'Итоги и следующий шаг',
+    contentRu: [
+      ...(lesson.summaryRu ?? lesson.summary),
+      `Частая ошибка: ${(lesson.commonMistakesRu ?? lesson.commonMistakes).join(' ')}`,
+      `Напоминание: ${lesson.reminderRu ?? lesson.reminder}`,
+    ].join('\n'),
+    highlightNotes: lesson.examples,
+    ...(Array.isArray(lesson.examplesRu) ? { highlightNotesRu: lesson.examplesRu } : {}),
+  }));
   return steps;
 }
 
@@ -296,26 +386,41 @@ function assessmentStepRows(assessment, module, moduleIndex) {
     stepNumber: 1,
     type: 'concept',
     title: 'Baholash maqsadi',
+    titleRu: 'Цель оценки',
     content: `${assessment.description} Barcha savollarga javob bering; kamida ${assessment.requiredScore}% to‘g‘ri javob kerak.`,
+    contentRu: `${assessment.descriptionRu ?? assessment.description} Ответьте на все вопросы; необходимо не менее ${assessment.requiredScore}% правильных ответов.`,
   }];
   for (const [index, question] of assessment.questions.entries()) {
+    const explanationsRu = Array.isArray(question.explanationsRu) ? question.explanationsRu : undefined;
     steps.push({
       id: `${assessment.id}_step_${String(index + 2).padStart(2, '0')}`,
       stepNumber: index + 2,
       type: 'interactive_question',
       title: 'Amaliy baholash',
+      titleRu: 'Практическая проверка',
       content: 'Vaziyatni o‘qing, eng xavfsiz va to‘g‘ri amalni tanlang. Xato javob izohini o‘qib, qayta urinishingiz mumkin.',
+      contentRu: 'Прочитайте ситуацию и выберите наиболее безопасное и правильное действие. При ошибке изучите объяснение и попробуйте снова.',
       interactiveQuestion: {
         id: question.id,
         courseId,
         skillId,
         text: question.prompt,
+        ...(question.promptRu ? { textRu: question.promptRu } : {}),
         options: question.options,
+        ...(Array.isArray(question.optionsRu) ? { optionsRu: question.optionsRu } : {}),
         correctIndex: question.correctIndex,
         difficulty: 'easy',
         explanation: question.explanations[question.correctIndex],
+        ...(explanationsRu?.[question.correctIndex] ? { explanationRu: explanationsRu[question.correctIndex] } : {}),
         explanations: question.explanations,
-        ...(question.explanationsRu ? { explanationsRu: question.explanationsRu } : {}),
+        ...(explanationsRu ? { explanationsRu } : {}),
+        mistakeFeedbackByOption: Object.fromEntries(
+          question.options.flatMap((opt, idx) =>
+            idx === question.correctIndex
+              ? []
+              : [[opt, { uz: question.explanations[idx], ru: explanationsRu?.[idx] ?? question.explanations[idx] }]],
+          ),
+        ),
       },
     });
   }
@@ -324,17 +429,19 @@ function assessmentStepRows(assessment, module, moduleIndex) {
     stepNumber: steps.length + 1,
     type: 'concept',
     title: 'Baholash yakuni',
+    titleRu: 'Итоги оценки',
     content: 'Natijani ko‘rib chiqing. O‘tish chegarasiga yetmasangiz, modul darslarini takrorlab, baholashni qayta topshiring.',
+    contentRu: 'Просмотрите результат. Если проходной порог не достигнут, повторите уроки модуля и пройдите проверку ещё раз.',
   });
   return steps;
 }
 
 const moduleSkillRows = modules.map((module, index) => {
   const number = String(index).padStart(2, '0');
-  return `  (${sqlString(`skill_computer_${number}`)}, ${sqlString(courseId)}, ${sqlString(module.title)}, ${sqlString(`COMP-${number}`)}, ${sqlString(module.description)}, ${index + 1}, 'computer')`;
+  return `  (${sqlString(`skill_computer_${number}`)}, ${sqlString(courseId)}, ${sqlString(module.title)}, ${sqlString(module.titleRu ?? null)}, ${sqlString(`COMP-${number}`)}, ${sqlString(module.description)}, ${sqlString(module.descriptionRu ?? null)}, ${index + 1}, 'computer')`;
 });
 
-const lessonRows = modules.flatMap((module, moduleIndex) => module.lessons.map((lesson) => {
+const lessonUpsertStatements = modules.flatMap((module, moduleIndex) => module.lessons.map((lesson) => {
   const moduleNumber = String(moduleIndex).padStart(2, '0');
   const richSteps = stepRows(module, lesson);
   const questionIdsForSteps = richSteps.flatMap((step) => step.interactiveQuestion ? [step.interactiveQuestion.id] : []);
@@ -342,34 +449,129 @@ const lessonRows = modules.flatMap((module, moduleIndex) => module.lessons.map((
   const computerContent = {
     moduleId: module.id,
     moduleTitle: module.title,
+    ...(module.titleRu ? { moduleTitleRu: module.titleRu } : {}),
     description: lesson.description,
+    ...(lesson.descriptionRu ? { descriptionRu: lesson.descriptionRu } : {}),
     objectives: lesson.objectives,
+    ...(Array.isArray(lesson.objectivesRu) ? { objectivesRu: lesson.objectivesRu } : {}),
     terms: lesson.terms,
     examples: lesson.examples,
+    ...(Array.isArray(lesson.examplesRu) ? { examplesRu: lesson.examplesRu } : {}),
     assignment: lesson.assignment,
     summary: lesson.summary,
+    ...(Array.isArray(lesson.summaryRu) ? { summaryRu: lesson.summaryRu } : {}),
     commonMistakes: lesson.commonMistakes,
+    ...(Array.isArray(lesson.commonMistakesRu) ? { commonMistakesRu: lesson.commonMistakesRu } : {}),
     reminder: lesson.reminder,
+    ...(lesson.reminderRu ? { reminderRu: lesson.reminderRu } : {}),
     sources: lesson.sources,
+    translationSource: lesson.translationSource ?? 'ai',
   };
   const estimatedMinutes = lesson.estimatedMinutes;
-  return `  (${sqlString(lesson.id)}, ${sqlString(courseId)}, ${sqlString(`skill_computer_${moduleNumber}`)}, ${sqlString(lesson.title)}, ${sqlString(lesson.explanation.join(' '))}, ${estimatedMinutes}, ${sqlJson(richSteps)}, ${sqlJson(computerContent)}, true, false)`;
+  const summaryRu = Array.isArray(lesson.explanationRu) ? lesson.explanationRu.join(' ') : (lesson.descriptionRu ?? null);
+  return `INSERT INTO public.lessons
+  (id, course_id, skill_id, title, title_ru, summary, summary_ru, estimated_minutes, steps, computer_content, translation_source, is_published, is_archived)
+VALUES
+  (${sqlString(lesson.id)}, ${sqlString(courseId)}, ${sqlString(`skill_computer_${moduleNumber}`)}, ${sqlString(lesson.title)}, ${sqlString(lesson.titleRu ?? null)}, ${sqlString(lesson.explanation.join(' '))}, ${sqlString(summaryRu)}, ${estimatedMinutes}, ${sqlJson(richSteps)}, ${sqlJson(computerContent)}, ${sqlString(lesson.translationSource ?? 'ai')}, true, false)
+ON CONFLICT (id) DO UPDATE SET
+  title = EXCLUDED.title,
+  title_ru = EXCLUDED.title_ru,
+  summary = EXCLUDED.summary,
+  summary_ru = EXCLUDED.summary_ru,
+  estimated_minutes = EXCLUDED.estimated_minutes,
+  steps = EXCLUDED.steps,
+  computer_content = EXCLUDED.computer_content,
+  translation_source = EXCLUDED.translation_source,
+  is_published = true,
+  is_archived = false,
+  updated_at = now()
+WHERE public.lessons.course_id = ${sqlString(courseId)};`;
 }));
 
-const assessmentRows = [
-  ...modules.flatMap((module, moduleIndex) => {
+const assessmentUpsertStatements = [
+  ...modules.map((module, moduleIndex) => {
     const assessment = module.assessment;
     const lessonId = `lesson_computer_${module.id.slice(-2)}_99`;
     const steps = assessmentStepRows(assessment, module, moduleIndex);
     const questionCount = steps.filter((step) => step.interactiveQuestion).length;
     if (questionCount !== assessment.questions.length) fail(`${lessonId}: savollar SQL qadamlariga o‘tmadi.`);
     const moduleNumber = String(moduleIndex).padStart(2, '0');
-    return [`  (${sqlString(lessonId)}, ${sqlString(courseId)}, ${sqlString(`skill_computer_${moduleNumber}`)}, ${sqlString(assessment.title)}, ${sqlString(assessment.description)}, ${assessment.estimatedMinutes}, ${sqlJson(steps)}, ${sqlJson({ moduleId: module.id, moduleTitle: module.title, description: assessment.description, objectives: [assessment.description], terms: [], examples: [], assignment: { instructions: [], criteria: [] }, summary: [`O‘tish chegarasi: ${assessment.requiredScore}%.`], commonMistakes: [], reminder: 'Natijangiz yetarli bo‘lmasa, javob izohlarini ko‘rib, qayta urinib ko‘ring.', sources: [] })}, true, false)`];
+    const compContent = {
+      moduleId: module.id,
+      moduleTitle: module.title,
+      ...(module.titleRu ? { moduleTitleRu: module.titleRu } : {}),
+      description: assessment.description,
+      descriptionRu: assessment.descriptionRu,
+      objectives: [assessment.description],
+      objectivesRu: [assessment.descriptionRu],
+      terms: [],
+      examples: [],
+      assignment: { instructions: [], criteria: [] },
+      summary: [`O‘tish chegarasi: ${assessment.requiredScore}%.`],
+      summaryRu: [`Проходной порог: ${assessment.requiredScore}%.`],
+      commonMistakes: [],
+      reminder: 'Natijangiz yetarli bo‘lmasa, javob izohlarini ko‘rib, qayta urinib ko‘ring.',
+      reminderRu: 'Если результат недостаточный, изучите объяснения ответов и попробуйте ещё раз.',
+      sources: [],
+      translationSource: 'ai',
+    };
+    return `INSERT INTO public.lessons
+  (id, course_id, skill_id, title, title_ru, summary, summary_ru, estimated_minutes, steps, computer_content, translation_source, is_published, is_archived)
+VALUES
+  (${sqlString(lessonId)}, ${sqlString(courseId)}, ${sqlString(`skill_computer_${moduleNumber}`)}, ${sqlString(assessment.title)}, ${sqlString(assessment.titleRu)}, ${sqlString(assessment.description)}, ${sqlString(assessment.descriptionRu)}, ${assessment.estimatedMinutes}, ${sqlJson(steps)}, ${sqlJson(compContent)}, 'ai', true, false)
+ON CONFLICT (id) DO UPDATE SET
+  title = EXCLUDED.title,
+  title_ru = EXCLUDED.title_ru,
+  summary = EXCLUDED.summary,
+  summary_ru = EXCLUDED.summary_ru,
+  estimated_minutes = EXCLUDED.estimated_minutes,
+  steps = EXCLUDED.steps,
+  computer_content = EXCLUDED.computer_content,
+  translation_source = EXCLUDED.translation_source,
+  is_published = true,
+  is_archived = false,
+  updated_at = now()
+WHERE public.lessons.course_id = ${sqlString(courseId)};`;
   }),
   (() => {
     const assessment = manifest.finalAssessment;
     const steps = assessmentStepRows(assessment, modules[10], 10);
-    return `  ('lesson_computer_11_01', ${sqlString(courseId)}, 'skill_computer_10', ${sqlString(assessment.title)}, ${sqlString(assessment.description)}, ${assessment.estimatedMinutes}, ${sqlJson(steps)}, ${sqlJson({ moduleId: 'computer_m10', moduleTitle: 'Yakuniy baholash', description: assessment.description, objectives: [assessment.description], terms: [], examples: [], assignment: { instructions: [], criteria: [] }, summary: [`O‘tish chegarasi: ${assessment.requiredScore}%.`], commonMistakes: [], reminder: 'Natijangiz yetarli bo‘lmasa, takrorlab qayta urinib ko‘ring.', sources: [] })}, true, false)`;
+    const compContent = {
+      moduleId: 'computer_m10',
+      moduleTitle: 'Yakuniy baholash',
+      moduleTitleRu: 'Итоговая оценка',
+      description: assessment.description,
+      descriptionRu: assessment.descriptionRu,
+      objectives: [assessment.description],
+      objectivesRu: [assessment.descriptionRu],
+      terms: [],
+      examples: [],
+      assignment: { instructions: [], criteria: [] },
+      summary: [`O‘tish chegarasi: ${assessment.requiredScore}%.`],
+      summaryRu: [`Проходной порог: ${assessment.requiredScore}%.`],
+      commonMistakes: [],
+      reminder: 'Natijangiz yetarli bo‘lmasa, takrorlab qayta urinib ko‘ring.',
+      reminderRu: 'Если результат недостаточный, повторите материал и попробуйте снова.',
+      sources: [],
+      translationSource: 'ai',
+    };
+    return `INSERT INTO public.lessons
+  (id, course_id, skill_id, title, title_ru, summary, summary_ru, estimated_minutes, steps, computer_content, translation_source, is_published, is_archived)
+VALUES
+  ('lesson_computer_11_01', ${sqlString(courseId)}, 'skill_computer_10', ${sqlString(assessment.title)}, ${sqlString(assessment.titleRu)}, ${sqlString(assessment.description)}, ${sqlString(assessment.descriptionRu)}, ${assessment.estimatedMinutes}, ${sqlJson(steps)}, ${sqlJson(compContent)}, 'ai', true, false)
+ON CONFLICT (id) DO UPDATE SET
+  title = EXCLUDED.title,
+  title_ru = EXCLUDED.title_ru,
+  summary = EXCLUDED.summary,
+  summary_ru = EXCLUDED.summary_ru,
+  estimated_minutes = EXCLUDED.estimated_minutes,
+  steps = EXCLUDED.steps,
+  computer_content = EXCLUDED.computer_content,
+  translation_source = EXCLUDED.translation_source,
+  is_published = true,
+  is_archived = false,
+  updated_at = now()
+WHERE public.lessons.course_id = ${sqlString(courseId)};`;
   })(),
 ];
 
@@ -381,231 +583,56 @@ for (const [moduleIndex, module] of modules.entries()) {
   for (const [lessonIndex, lesson] of module.lessons.entries()) {
     const nodeId = `node_computer_${moduleNumber}_${String(lessonIndex + 1).padStart(2, '0')}`;
     const prerequisites = previousNodeId ? [previousNodeId] : [];
-    roadmapRows.push(`  (${sqlString(nodeId)}, ${sqlString(courseId)}, ${sqlString(`skill_computer_${moduleNumber}`)}, ${sqlString(lesson.title)}, ${sqlString(lesson.description)}, ${sqlString(module.id)}, ${sqlString(module.title)}, ${sqlString(lesson.objectives.join(' '))}, ${sqlJson(prerequisites)}, 80, ${lesson.estimatedMinutes}, ${sqlString(lesson.id)}, ${order}, 'lesson', false)`);
+    roadmapRows.push(`  (${sqlString(nodeId)}, ${sqlString(courseId)}, ${sqlString(`skill_computer_${moduleNumber}`)}, ${sqlString(lesson.title)}, ${sqlString(lesson.titleRu ?? null)}, ${sqlString(lesson.description)}, ${sqlString(lesson.descriptionRu ?? null)}, ${sqlString(module.id)}, ${sqlString(module.title)}, ${sqlString(module.titleRu ?? null)}, ${sqlString(lesson.objectives.join(' '))}, ${sqlString(Array.isArray(lesson.objectivesRu) ? lesson.objectivesRu.join(' ') : null)}, ${sqlJson(prerequisites)}, 80, ${lesson.estimatedMinutes}, ${sqlString(lesson.id)}, ${order}, 'lesson', false)`);
     previousNodeId = nodeId;
     order += 10;
   }
   const assessment = module.assessment;
   const checkpointNodeId = `node_computer_${moduleNumber}_checkpoint`;
   const checkpointLessonId = `lesson_computer_${module.id.slice(-2)}_99`;
-  roadmapRows.push(`  (${sqlString(checkpointNodeId)}, ${sqlString(courseId)}, ${sqlString(`skill_computer_${moduleNumber}`)}, ${sqlString(assessment.title)}, ${sqlString(assessment.description)}, ${sqlString(module.id)}, ${sqlString(module.title)}, ${sqlString(`Modul ko‘nikmalarini baholashda kamida ${assessment.requiredScore}% to‘playdi.`)}, ${sqlJson(previousNodeId ? [previousNodeId] : [])}, ${assessment.requiredScore}, ${assessment.estimatedMinutes}, ${sqlString(checkpointLessonId)}, ${order}, 'unit_checkpoint', true)`);
+  roadmapRows.push(`  (${sqlString(checkpointNodeId)}, ${sqlString(courseId)}, ${sqlString(`skill_computer_${moduleNumber}`)}, ${sqlString(assessment.title)}, ${sqlString(assessment.titleRu)}, ${sqlString(assessment.description)}, ${sqlString(assessment.descriptionRu)}, ${sqlString(module.id)}, ${sqlString(module.title)}, ${sqlString(module.titleRu ?? null)}, ${sqlString(`Modul ko‘nikmalarini baholashda kamida ${assessment.requiredScore}% to‘playdi.`)}, ${sqlString(`Набирает не менее ${assessment.requiredScore}% на контрольной работе модуля.`)}, ${sqlJson(previousNodeId ? [previousNodeId] : [])}, ${assessment.requiredScore}, ${assessment.estimatedMinutes}, ${sqlString(checkpointLessonId)}, ${order}, 'unit_checkpoint', true)`);
   previousNodeId = checkpointNodeId;
   order += 10;
 }
 const finalAssessmentRecord = manifest.finalAssessment;
-roadmapRows.push(`  ('node_computer_final_assessment', ${sqlString(courseId)}, 'skill_computer_10', ${sqlString(finalAssessmentRecord.title)}, ${sqlString(finalAssessmentRecord.description)}, 'computer_m10', 'Yakuniy baholash', ${sqlString(`Kurs bo‘yicha yakuniy baholashda kamida ${finalAssessmentRecord.requiredScore}% to‘playdi.`)}, ${sqlJson(previousNodeId ? [previousNodeId] : [])}, ${finalAssessmentRecord.requiredScore}, ${finalAssessmentRecord.estimatedMinutes}, 'lesson_computer_11_01', ${order}, 'level_assessment', true)`);
+roadmapRows.push(`  ('node_computer_final_assessment', ${sqlString(courseId)}, 'skill_computer_10', ${sqlString(finalAssessmentRecord.title)}, ${sqlString(finalAssessmentRecord.titleRu)}, ${sqlString(finalAssessmentRecord.description)}, ${sqlString(finalAssessmentRecord.descriptionRu)}, 'computer_m10', 'Yakuniy baholash', 'Итоговая оценка', ${sqlString(`Kurs bo‘yicha yakuniy baholashda kamida ${finalAssessmentRecord.requiredScore}% to‘playdi.`)}, ${sqlString(`Набирает не менее ${finalAssessmentRecord.requiredScore}% на итоговой оценке курса.`)}, ${sqlJson(previousNodeId ? [previousNodeId] : [])}, ${finalAssessmentRecord.requiredScore}, ${finalAssessmentRecord.estimatedMinutes}, 'lesson_computer_11_01', ${order}, 'level_assessment', true)`);
 
-const migration = `-- Generated by scripts/prepare-computer-literacy.mjs. Review before applying.
-BEGIN;
-
-ALTER TABLE public.lessons ADD COLUMN IF NOT EXISTS computer_content JSONB NOT NULL DEFAULT '{}'::jsonb;
-ALTER TABLE public.roadmap_nodes
-  ADD COLUMN IF NOT EXISTS module_id TEXT,
-  ADD COLUMN IF NOT EXISTS module_title TEXT,
-  ADD COLUMN IF NOT EXISTS can_do_objective TEXT,
-  ADD COLUMN IF NOT EXISTS node_kind TEXT NOT NULL DEFAULT 'lesson',
-  ADD COLUMN IF NOT EXISTS is_checkpoint BOOLEAN NOT NULL DEFAULT false;
-
-INSERT INTO public.courses
-  (id, title, subject, description, icon_name, primary_color_hex, secondary_color_hex, total_students_estimate, is_active)
-VALUES
-  (${sqlString(courseId)}, ${sqlString(manifest.course.title)}, 'it', ${sqlString(manifest.course.description)}, 'monitor', ${sqlString(manifest.course.primaryColor)}, ${sqlString(manifest.course.secondaryColor)}, 0, true)
-ON CONFLICT (id) DO UPDATE SET title = EXCLUDED.title, subject = EXCLUDED.subject,
-  description = EXCLUDED.description, icon_name = EXCLUDED.icon_name,
-  primary_color_hex = EXCLUDED.primary_color_hex, secondary_color_hex = EXCLUDED.secondary_color_hex,
-  total_students_estimate = 0, is_active = true
-WHERE public.courses.id = ${sqlString(courseId)};
-
-INSERT INTO public.skills (id, course_id, name, code, description, order_index, icon_name)
+const skillsUpsertSql = `INSERT INTO public.skills (id, course_id, name, name_ru, code, description, description_ru, order_index, icon_name)
 VALUES
 ${moduleSkillRows.join(',\n')}
-ON CONFLICT (id) DO UPDATE SET name = EXCLUDED.name, code = EXCLUDED.code,
-  description = EXCLUDED.description, order_index = EXCLUDED.order_index, icon_name = EXCLUDED.icon_name
-WHERE public.skills.course_id = ${sqlString(courseId)};
+ON CONFLICT (id) DO UPDATE SET
+  name = EXCLUDED.name,
+  name_ru = EXCLUDED.name_ru,
+  code = EXCLUDED.code,
+  description = EXCLUDED.description,
+  description_ru = EXCLUDED.description_ru,
+  order_index = EXCLUDED.order_index,
+  icon_name = EXCLUDED.icon_name
+WHERE public.skills.course_id = ${sqlString(courseId)};`;
 
-INSERT INTO public.lessons
-  (id, course_id, skill_id, title, summary, estimated_minutes, steps, computer_content, is_published, is_archived)
-VALUES
-${[...lessonRows, ...assessmentRows].join(',\n')}
-ON CONFLICT (id) DO UPDATE SET title = EXCLUDED.title, summary = EXCLUDED.summary,
-  estimated_minutes = EXCLUDED.estimated_minutes, steps = EXCLUDED.steps,
-  computer_content = EXCLUDED.computer_content, is_published = true, is_archived = false, updated_at = now()
-WHERE public.lessons.course_id = ${sqlString(courseId)};
-
-UPDATE public.courses SET starter_lesson_id = ${sqlString(manifest.course.starterLessonId)},
-  foundation_lesson_ids = ARRAY[${manifest.course.foundationLessonIds.map(sqlString).join(', ')}]::TEXT[]
-WHERE id = ${sqlString(courseId)};
-
-INSERT INTO public.roadmap_nodes
-  (id, course_id, skill_id, title, description, module_id, module_title, can_do_objective, prerequisites, required_score, estimated_minutes, target_lesson_id, order_index, node_kind, is_checkpoint)
+const roadmapUpsertSql = `INSERT INTO public.roadmap_nodes
+  (id, course_id, skill_id, title, title_ru, description, description_ru, module_id, module_title, module_title_ru, can_do_objective, can_do_objective_ru, prerequisites, required_score, estimated_minutes, target_lesson_id, order_index, node_kind, is_checkpoint)
 VALUES
 ${roadmapRows.join(',\n')}
-ON CONFLICT (id) DO UPDATE SET title = EXCLUDED.title, description = EXCLUDED.description,
-  module_id = EXCLUDED.module_id, module_title = EXCLUDED.module_title,
-  can_do_objective = EXCLUDED.can_do_objective, prerequisites = EXCLUDED.prerequisites,
-  node_kind = EXCLUDED.node_kind, is_checkpoint = EXCLUDED.is_checkpoint,
-  required_score = EXCLUDED.required_score, estimated_minutes = EXCLUDED.estimated_minutes,
-  target_lesson_id = EXCLUDED.target_lesson_id, order_index = EXCLUDED.order_index, is_active = true
-WHERE public.roadmap_nodes.course_id = ${sqlString(courseId)};
-
-CREATE OR REPLACE FUNCTION public.sanitize_learner_content(p_value JSONB)
-RETURNS JSONB LANGUAGE plpgsql IMMUTABLE SET search_path = public, pg_temp
-AS $$
-BEGIN
-  IF jsonb_typeof(p_value) = 'object' THEN
-    RETURN COALESCE((SELECT jsonb_object_agg(key, public.sanitize_learner_content(value))
-      FROM jsonb_each(p_value)
-      WHERE key NOT IN ('correct_index', 'correctIndex', 'correct_option', 'correctOption',
-        'correct_option_id', 'correctOptionId', 'correct_answer', 'correctAnswer',
-        'answer_index', 'answerIndex', 'answer', 'explanation', 'explanationRu',
-        'explanation_ru', 'explanations', 'explanationsRu', 'explanations_ru')),
-      '{}'::jsonb);
-  ELSIF jsonb_typeof(p_value) = 'array' THEN
-    RETURN COALESCE((SELECT jsonb_agg(public.sanitize_learner_content(value) ORDER BY ordinal)
-      FROM jsonb_array_elements(p_value) WITH ORDINALITY AS item(value, ordinal)), '[]'::jsonb);
-  END IF;
-  RETURN p_value;
-END;
-$$;
-
-CREATE OR REPLACE VIEW public.learner_lessons AS
-SELECT l.id, l.course_id, l.skill_id, l.title, l.summary, l.estimated_minutes,
-  CASE WHEN gate.is_locked THEN '[]'::jsonb ELSE public.sanitize_learner_content(l.steps) END AS steps,
-  CASE WHEN NOT gate.is_locked THEN public.sanitize_learner_content(l.reinforcement_exercise) END AS reinforcement_exercise,
-  l.is_published, l.is_archived, l.created_at, l.updated_at, gate.is_locked, l.title_ru, l.summary_ru,
-  CASE WHEN NOT gate.is_locked THEN public.sanitize_learner_content(l.computer_content) END AS computer_content
-FROM public.lessons l
-CROSS JOIN LATERAL (SELECT l.course_id = 'course_math_01' AND NOT public.can_open_math_lesson(l.id) AS is_locked OFFSET 0) gate
-WHERE l.is_published AND NOT l.is_archived;
-
-CREATE OR REPLACE FUNCTION public.get_mistake_feedback(p_course_id TEXT, p_skill_id TEXT, p_question_id TEXT)
-RETURNS JSONB LANGUAGE sql STABLE SECURITY DEFINER SET search_path = ''
-AS $$
-  WITH base AS (
-    SELECT public.tutor_mistake_context(auth.uid(), p_course_id, p_skill_id, p_question_id) AS feedback
-  ), selected AS (
-    SELECT COALESCE(step->'interactiveQuestion', step->'interactive_question') AS question,
-      attempt.selected_index
-    FROM public.answer_attempts attempt
-    JOIN public.lessons lesson ON lesson.id = attempt.lesson_id
-    CROSS JOIN LATERAL jsonb_array_elements(lesson.steps) AS item(step)
-    WHERE attempt.user_id = auth.uid() AND attempt.course_id = p_course_id
-      AND attempt.skill_id = p_skill_id AND attempt.question_id = p_question_id
-      AND NOT attempt.is_correct AND lesson.is_published AND NOT lesson.is_archived
-      AND COALESCE(step->'interactiveQuestion', step->'interactive_question')->>'id' = p_question_id
-    ORDER BY attempt.created_at DESC, attempt.id DESC LIMIT 1
-  )
-  SELECT CASE WHEN jsonb_typeof(selected.question->'explanations') = 'array'
-      AND selected.question->'explanations'->>selected.selected_index IS NOT NULL
-    THEN jsonb_set(base.feedback, '{explanation}', to_jsonb(selected.question->'explanations'->>selected.selected_index), true)
-    ELSE base.feedback END
-  FROM base LEFT JOIN selected ON true;
-$$;
-REVOKE ALL ON FUNCTION public.get_mistake_feedback(TEXT, TEXT, TEXT) FROM PUBLIC, anon;
-GRANT EXECUTE ON FUNCTION public.get_mistake_feedback(TEXT, TEXT, TEXT) TO authenticated;
-
-CREATE OR REPLACE FUNCTION public.complete_lesson(p_lesson_id TEXT, p_course_id TEXT)
-RETURNS JSONB LANGUAGE plpgsql SECURITY DEFINER SET search_path = ''
-AS $$
-DECLARE
-  v_uid UUID := auth.uid();
-  v_course TEXT;
-  v_skill TEXT;
-  v_questions TEXT[];
-  v_question TEXT;
-  v_total INT;
-  v_correct INT;
-  v_award JSONB;
-BEGIN
-  IF v_uid IS NULL THEN RAISE EXCEPTION 'Autentifikatsiya talab qilinadi.' USING ERRCODE = '42501'; END IF;
-  PERFORM pg_advisory_xact_lock(hashtextextended('learning:' || v_uid::TEXT, 0));
-  IF p_course_id = 'course_math_01' THEN
-    SELECT n.course_id INTO v_course FROM bilimyol_private.math_progression(v_uid) n
-    WHERE n.target_lesson_id = p_lesson_id AND n.status = 'completed';
-    IF v_course IS NULL THEN
-      IF public.can_open_math_lesson(p_lesson_id) THEN
-        RAISE EXCEPTION 'Darsni yakunlash uchun ikkala tekshiruvdagi mashqlarni bajaring va ishlangan misolni qayta ko‘ring.' USING ERRCODE = '42501';
-      END IF;
-      RAISE EXCEPTION 'Avval tayanch mavzularni o‘zlashtiring.' USING ERRCODE = '42501';
-    END IF;
-  ELSIF p_course_id = ${sqlString(courseId)} THEN
-    SELECT lesson.course_id, lesson.skill_id, ARRAY(
-      SELECT COALESCE(step->'interactiveQuestion', step->'interactive_question')->>'id'
-      FROM jsonb_array_elements(lesson.steps) AS item(step)
-      WHERE NULLIF(COALESCE(step->'interactiveQuestion', step->'interactive_question')->>'id', '') IS NOT NULL
-    ) INTO v_course, v_skill, v_questions
-    FROM public.lessons lesson WHERE lesson.id = p_lesson_id
-      AND lesson.course_id = ${sqlString(courseId)} AND lesson.is_published AND NOT lesson.is_archived;
-    IF v_course IS DISTINCT FROM p_course_id OR COALESCE(cardinality(v_questions), 0) = 0 THEN
-      RAISE EXCEPTION 'Dars kursda topilmadi yoki savollari yo‘q.' USING ERRCODE = '22023';
-    END IF;
-    IF NOT EXISTS (
-      SELECT 1 FROM public.roadmap_nodes node
-      WHERE node.course_id = v_course AND node.target_lesson_id = p_lesson_id AND node.is_active
-        AND NOT EXISTS (
-          SELECT 1 FROM jsonb_array_elements_text(COALESCE(node.prerequisites, '[]'::jsonb)) AS required(node_id)
-          WHERE NOT EXISTS (
-            SELECT 1 FROM public.roadmap_nodes prerequisite
-            JOIN public.lesson_progress progress ON progress.lesson_id = prerequisite.target_lesson_id
-              AND progress.user_id = v_uid AND progress.course_id = v_course AND progress.status = 'completed'
-            WHERE prerequisite.id = required.node_id AND prerequisite.course_id = v_course
-          )
-        )
-    ) THEN RAISE EXCEPTION 'Avval oldingi darslarni yakunlang.' USING ERRCODE = '42501'; END IF;
-    SELECT cardinality(v_questions), COUNT(*) FILTER (WHERE latest.is_correct)
-      INTO v_total, v_correct
-    FROM unnest(v_questions) AS required(question_id)
-    LEFT JOIN LATERAL (
-      SELECT attempt.is_correct FROM public.answer_attempts attempt
-      WHERE attempt.user_id = v_uid AND attempt.course_id = v_course AND attempt.skill_id = v_skill
-        AND attempt.lesson_id = p_lesson_id AND attempt.question_id = required.question_id
-      ORDER BY attempt.created_at DESC, attempt.id DESC LIMIT 1
-    ) latest ON true;
-    IF v_total IS NULL OR v_total = 0 OR v_correct < CEIL(v_total * 0.8)::INT THEN
-      RAISE EXCEPTION 'Darsni yakunlash uchun kamida 80 foiz savolga to‘g‘ri javob bering.' USING ERRCODE = '42501';
-    END IF;
-  ELSE
-    SELECT l.course_id, l.skill_id, ARRAY(
-      SELECT COALESCE(step->'interactiveQuestion', step->'interactive_question')->>'id'
-      FROM jsonb_array_elements(l.steps) AS item(step)
-      WHERE NULLIF(COALESCE(step->'interactiveQuestion', step->'interactive_question')->>'id', '') IS NOT NULL
-    ) INTO v_course, v_skill, v_questions
-    FROM public.lessons l WHERE l.id = p_lesson_id AND l.is_published AND NOT l.is_archived;
-    IF v_course IS NOT NULL AND COALESCE(cardinality(v_questions), 0) = 0 THEN
-      SELECT ARRAY[l.reinforcement_exercise->>'id'] INTO v_questions FROM public.lessons l
-      WHERE l.id = p_lesson_id AND NULLIF(l.reinforcement_exercise->>'id', '') IS NOT NULL;
-    END IF;
-    IF v_course IS NULL THEN
-      SELECT course_id, skill_id, ARRAY[questions->0->>'id'] INTO v_course, v_skill, v_questions
-      FROM public.generated_lessons WHERE id = p_lesson_id;
-    END IF;
-    IF v_course IS NULL OR v_course IS DISTINCT FROM p_course_id THEN RAISE EXCEPTION 'Dars kursda topilmadi.' USING ERRCODE = '22023'; END IF;
-    IF COALESCE(cardinality(v_questions), 0) = 0 THEN RAISE EXCEPTION 'Darsning baholanadigan savollari topilmadi.' USING ERRCODE = '22023'; END IF;
-    FOREACH v_question IN ARRAY v_questions LOOP
-      IF v_question IS NULL OR NOT COALESCE((SELECT is_correct FROM public.answer_attempts
-        WHERE user_id = v_uid AND course_id = v_course AND skill_id = v_skill
-          AND lesson_id = p_lesson_id AND question_id = v_question
-        ORDER BY created_at DESC, id DESC LIMIT 1), false) THEN
-        RAISE EXCEPTION 'Dars javoblari serverda tasdiqlanmagan.' USING ERRCODE = '42501';
-      END IF;
-    END LOOP;
-  END IF;
-  INSERT INTO public.lesson_progress (user_id, lesson_id, course_id, status, progress_percent, completed_at, updated_at)
-  VALUES (v_uid, p_lesson_id, v_course, 'completed', 100, now(), now())
-  ON CONFLICT (user_id, lesson_id) DO UPDATE SET status = 'completed', progress_percent = 100,
-    completed_at = COALESCE(public.lesson_progress.completed_at, now()), updated_at = now();
-  v_award := public.award_xp(20, 'lesson_completed_' || p_lesson_id);
-  PERFORM public.record_learning_activity();
-  RETURN jsonb_build_object('completed', true,
-    'xp_awarded', CASE WHEN (v_award->>'awarded')::BOOLEAN THEN 20 ELSE 0 END);
-END;
-$$;
-REVOKE ALL ON FUNCTION public.complete_lesson(TEXT, TEXT) FROM PUBLIC, anon, authenticated;
-GRANT EXECUTE ON FUNCTION public.complete_lesson(TEXT, TEXT) TO authenticated, service_role;
-
-NOTIFY pgrst, 'reload schema';
-COMMIT;
-`;
+ON CONFLICT (id) DO UPDATE SET
+  title = EXCLUDED.title,
+  title_ru = EXCLUDED.title_ru,
+  description = EXCLUDED.description,
+  description_ru = EXCLUDED.description_ru,
+  module_id = EXCLUDED.module_id,
+  module_title = EXCLUDED.module_title,
+  module_title_ru = EXCLUDED.module_title_ru,
+  can_do_objective = EXCLUDED.can_do_objective,
+  can_do_objective_ru = EXCLUDED.can_do_objective_ru,
+  prerequisites = EXCLUDED.prerequisites,
+  node_kind = EXCLUDED.node_kind,
+  is_checkpoint = EXCLUDED.is_checkpoint,
+  required_score = EXCLUDED.required_score,
+  estimated_minutes = EXCLUDED.estimated_minutes,
+  target_lesson_id = EXCLUDED.target_lesson_id,
+  order_index = EXCLUDED.order_index,
+  is_active = true
+WHERE public.roadmap_nodes.course_id = ${sqlString(courseId)};`;
 
 await writeFile(path.join(contentDir, 'published.json'), `${JSON.stringify(manifest, null, 2)}\n`, 'utf8');
 await writeFile(path.join(contentDir, 'learner.json'), `${JSON.stringify(learner, null, 2)}\n`, 'utf8');
@@ -614,8 +641,10 @@ const catalog = {
   skills: modules.map((module, index) => ({
     id: `skill_computer_${String(index).padStart(2, '0')}`,
     name: module.title,
+    ...(module.titleRu ? { nameRu: module.titleRu } : {}),
     code: `COMP-${String(index).padStart(2, '0')}`,
     description: module.description,
+    ...(module.descriptionRu ? { descriptionRu: module.descriptionRu } : {}),
     order: index + 1,
   })),
   lessons: modules.flatMap((module, index) => [
@@ -624,5 +653,91 @@ const catalog = {
   ]).concat('lesson_computer_11_01'),
 };
 await writeFile(path.join(contentDir, 'catalog.json'), `${JSON.stringify(catalog, null, 2)}\n`, 'utf8');
-await writeFile(path.join(root, 'supabase/migrations/20261208000100_computer_literacy_course.sql'), migration, 'utf8');
-console.log(`Tayyor: ${modules.length} modul, ${allLessons.length} dars, ${moduleAssessments.length} modul baholashi, 1 kurs baholashi, ${questionIds.size} dars savoli.`);
+
+const migDir = path.join(root, 'supabase', 'migrations');
+
+// 1. Emit additive CL placement questions migration (20261222210000_cl_placement_questions.sql)
+if (placementQuestions.length === 22) {
+  const plRows = placementQuestions.map((q) =>
+    `  (${sqlString(q.id)}, ${sqlString(courseId)}, ${sqlString(q.skillId)}, ${sqlString(q.text)}, ${sqlString(q.textRu)}, ${sqlJson(q.options)}, ${sqlJson(q.optionsRu)}, ${q.correctIndex}, ${sqlString(q.difficulty)}, ${sqlString(q.explanation)}, ${sqlString(q.explanationRu)}, ${sqlJson(q.mistakeFeedbackByOption ?? {})}, true)`,
+  );
+  const plSql = `-- Generated by scripts/prepare-computer-literacy.mjs.
+-- Additive, idempotent 22-question placement bank (11 skills x 2) for course_computer_literacy_01.
+BEGIN;
+
+INSERT INTO public.questions
+  (id, course_id, skill_id, text, text_ru, options, options_ru, correct_index, difficulty, explanation, explanation_ru, mistake_feedback_by_option, is_placement)
+VALUES
+${plRows.join(',\n')}
+ON CONFLICT (id) DO UPDATE SET
+  skill_id = EXCLUDED.skill_id,
+  text = EXCLUDED.text,
+  text_ru = EXCLUDED.text_ru,
+  options = EXCLUDED.options,
+  options_ru = EXCLUDED.options_ru,
+  correct_index = EXCLUDED.correct_index,
+  difficulty = EXCLUDED.difficulty,
+  explanation = EXCLUDED.explanation,
+  explanation_ru = EXCLUDED.explanation_ru,
+  mistake_feedback_by_option = EXCLUDED.mistake_feedback_by_option,
+  is_placement = true
+WHERE public.questions.course_id = ${sqlString(courseId)};
+
+UPDATE public.questions
+SET is_placement = false
+WHERE course_id = ${sqlString(courseId)}
+  AND is_placement = true
+  AND id NOT IN (${placementQuestions.map((q) => sqlString(q.id)).join(', ')});
+
+NOTIFY pgrst, 'reload schema';
+COMMIT;
+`;
+  if (Buffer.byteLength(plSql, 'utf8') >= 700 * 1024) fail('20261222210000_cl_placement_questions.sql exceeds 700 KB');
+  await writeFile(path.join(migDir, '20261222210000_cl_placement_questions.sql'), plSql, 'utf8');
+}
+
+// 2. Emit additive < 700 KB CL Russian update migrations (NEVER overwrite frozen 20261208000100_computer_literacy_course.sql!)
+for (const existing of await readdir(migDir)) {
+  if (/^202612225000\d{2}_cl_ru_part\d+\.sql$/.test(existing)) {
+    await rm(path.join(migDir, existing), { force: true });
+  }
+}
+
+const MAX_BATCH_BYTES = 500 * 1024;
+const allStatements = [skillsUpsertSql, ...lessonUpsertStatements, ...assessmentUpsertStatements, roadmapUpsertSql];
+const batches = [];
+let cur = [];
+let curBytes = 0;
+for (const stmt of allStatements) {
+  const bytes = Buffer.byteLength(stmt, 'utf8') + 2;
+  if (cur.length > 0 && curBytes + bytes > MAX_BATCH_BYTES) {
+    batches.push(cur);
+    cur = [];
+    curBytes = 0;
+  }
+  cur.push(stmt);
+  curBytes += bytes;
+}
+if (cur.length > 0) batches.push(cur);
+
+const emitted = [];
+for (let idx = 0; idx < batches.length; idx += 1) {
+  const partNum = idx + 1;
+  const isLast = idx === batches.length - 1;
+  const stamp = `202612225000${String(idx).padStart(2, '0')}`;
+  const filename = `${stamp}_cl_ru_part${partNum}.sql`;
+  const sql = [
+    `-- Generated by scripts/prepare-computer-literacy.mjs (part ${partNum}/${batches.length}).`,
+    '-- Additive, idempotent Russian translation update for course_computer_literacy_01 (62 lessons).',
+    'BEGIN;',
+    ...batches[idx],
+    ...(isLast ? ["NOTIFY pgrst, 'reload schema';"] : []),
+    'COMMIT;\n',
+  ].join('\n\n');
+  const bytes = Buffer.byteLength(sql, 'utf8');
+  if (bytes >= 700 * 1024) fail(`${filename} exceeds 700 KB (${bytes} bytes)`);
+  await writeFile(path.join(migDir, filename), sql, 'utf8');
+  emitted.push(`${filename} (${Math.round(bytes / 1024)} KB)`);
+}
+
+console.log(`Tayyor: ${modules.length} modul, ${allLessons.length} dars, ${moduleAssessments.length} modul baholashi, 1 kurs baholashi, ${questionIds.size} dars savoli, ${placementQuestions.length} diagnostika savoli, ${emitted.length} ta additive SQL part: ${emitted.join(', ')}.`);

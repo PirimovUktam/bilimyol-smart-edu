@@ -1,12 +1,17 @@
 {
   "id": "phys_m06",
   "title": "Optika: qaytish va sinish, sferik ko‘zgular, linzalar va optik asboblar, to‘lqin optikasi",
+  "titleRu": "Оптика: отражение и преломление, сферические зеркала, линзы и оптические приборы, волновая оптика",
   "description": "Yorug‘likning qaytish va Snell sinish qonunlari, to‘la ichki qaytish, yassi va sferik ko‘zgular, yupqa linzalar va optik asboblar (lupa, mikroskop, teleskop), interferensiya, difraksiya, dispersiya va qutblanish.",
+  "descriptionRu": "Законы отражения и преломления света (закон Снеллиуса), полное внутреннее отражение, плоские и сферические зеркала, тонкие линзы и оптические приборы (лупа, микроскоп, телескоп), интерференция, дифракция, дисперсия и поляризация.",
   "lessons": [
     {
       "id": "lesson_phys_06_01",
+      "translationSource": "ai",
       "title": "Yorug‘likning qaytish va Snell sinish qonunlari, to‘la ichki qaytish",
+      "titleRu": "Законы отражения и преломления света (закон Снеллиуса), полное внутреннее отражение",
       "description": "Geometrik optika asoslari, yassi ko‘zgu, sindirish ko‘rsatkichi n = c/v, Snell sinish qonuni, ko‘rinma chuqurlik hamda to‘la ichki qaytish va optik tolalar.",
+      "descriptionRu": "Основы геометрической оптики, плоское зеркало, показатель преломления n = c/v, закон преломления Снеллиуса, кажущаяся глубина, а также полное внутреннее отражение и оптические волокна.",
       "estimatedMinutes": 16,
       "prerequisites": [
         "lesson_phys_05_04"
@@ -16,24 +21,41 @@
         "Yorug‘likning elektromagnit to‘lqin tabiati va c = 3·10⁸ m/s (lesson_phys_05_04)",
         "Trigonometrik funksiyalar sin(α) va geometrik burchaklar"
       ],
+      "priorKnowledgeRu": [
+        "Электромагнитная волновая природа света и c = 3·10⁸ m/s (lesson_phys_05_04)",
+        "Тригонометрическая функция sin(α) и геометрические углы"
+      ],
       "objectives": [
         "Yorug‘likning qaytish qonuni (α = β) va yassi ko‘zguda simmetrik mavhum tasvir yasash qoidalarini qo‘llaydi.",
         "Absolyut va nisbiy sindirish ko‘rsatkichi n = c/v hamda Snell sinish qonuni n₁·sinα = n₂·sinγ ni hisoblaydi.",
         "Optik zichroq muhitdan optik siyrakroq muhitga o‘tishda to‘la ichki qaytish chegaraviy burchagi sin(α_cheg) = n₂/n₁ ni topadi."
       ],
+      "objectivesRu": [
+        "Применяет закон отражения света (α = β) и правила построения симметричного мнимого изображения в плоском зеркале.",
+        "Вычисляет абсолютный и относительный показатель преломления n = c/v, а также использует закон преломления Снеллиуса n₁·sinα = n₂·sinγ.",
+        "Находит предельный угол полного внутреннего отражения sin(α_пред) = n₂/n₁ при переходе света из оптически более плотной среды в оптически менее плотную."
+      ],
       "phenomenon": "Stakandagi suvga solingan qalam sirt chegarasida «singandek» ko‘rinadi, jazirama yozda asfalt yo‘lda mavjud bo‘lmagan «ko‘lmak» sarobi jimirlaydi, okean tubidan o‘tgan soch tolasi qalinligidagi shisha optik tola esa internet ma’lumotlarini yorug‘lik tezligida qit’adan qit’aga yo‘qotishsiz eltadi! Bularning barini yorug‘likning qaysi qonuni boshqaradi?",
+      "phenomenonRu": "Карандаш, опущенный в стакан с водой, кажется «сломанным» на границе поверхности; жарким летом над асфальтовой дорогой дрожит мираж несуществующей «лужи», а проложенное по дну океана стеклянное оптическое волокно толщиной с человеческий волос без потерь передаёт интернет-данные со скоростью света с континента на континент! Какой закон оптики управляет всеми этими явлениями?",
       "explanation": [
         "Bir jinsli shaffof muhitda yorug‘lik to‘g‘ri chiziq bo‘ylab tarqaladi (soya va Quyosh/Oy tutilishlari buning isboti). Ikki muhit chegarasiga tushgan yorug‘lik nuri qisman qaytadi va qisman ikkinchi muhitga sinib o‘tadi. **Qaytish qonuni:** tushuvchi nur, qaytgan nur va tushish nuqtasidan sirtga o‘tkazilgan **normal** (perpendikulyar!) bir tekislikda yotadi hamda qaytish burchagi tushish burchagiga teng: $\\beta = \\alpha$. Yassi ko‘zguda buyumning tasviri doimo **mavhum**, to‘g‘ri, o‘lchami buyumga teng va ko‘zguga nisbatan simmetrik masofada hosil bo‘ladi.",
         "Muhitning **absolyut sindirish ko‘rsatkichi** yorug‘likning vakuumdagi tezligi muhitda necha marta kamayishini ko‘rsatadi: $n = \\frac{c}{v} \\ge 1$ (havoda $n \\approx 1$, suvda $n \\approx 1{,}33 = \\frac{4}{3}$, shishada $n \\approx 1{,}5$, olmosda $n \\approx 2{,}42$). **Snell sinish qonuni:** $n_1 \\sin\\alpha = n_2 \\sin\\gamma$, yoki $\\frac{\\sin\\alpha}{\\sin\\gamma} = \\frac{n_2}{n_1} = \\frac{v_1}{v_2}$. Nur optik siyrak muhitdan optik zich muhitga ($n_2 > n_1$) o‘tganda normalga yaqinlashadi ($\\gamma < \\alpha$), aks holda ($n_2 < n_1$) normaldan uzoqlashadi ($\\gamma > \\alpha$). Tik yuqoridan qaraganda suv ostidagi jismning ko‘rinma chuqurligi $h_{\\text{ko‘r}} = \\frac{h}{n}$ ga kichrayib ko‘rinadi.",
         "Nur optik **zichroq** muhitdan optik **siyrakroq** muhitga ($n_1 > n_2$, masalan shishadan havoga) o‘tayotganda tushish burchagi ortgan sari $\\gamma$ tushish burchagidan oldinroq $90^\\circ$ ga yetadi! $\\gamma = 90^\\circ$ ga mos tushish burchagi **chegaraviy burchak** deyiladi: $\\sin\\alpha_{\\text{cheg}} = \\frac{n_2}{n_1}$ (havoga chiqishda $\\sin\\alpha_{\\text{cheg}} = \\frac{1}{n}$). Agar $\\alpha > \\alpha_{\\text{cheg}}$ bo‘lsa, nur ikkinchi muhitga umuman o‘tmay, sirtdan $100\\%$ ko‘zgudek qaytadi — **to‘la ichki qaytish**! Optik tolali internet kabellari, endoskoplar va olmosning charaqlashi aynan shu hodisaga asoslangan."
       ],
+      "explanationRu": [
+        "В однородной прозрачной среде свет распространяется прямолинейно (доказательство — образование тени и солнечные/лунные затмения). Попадая на границу раздела двух сред, световой луч частично отражается, а частично преломляется, переходя во вторую среду. **Закон отражения:** падающий луч, отражённый луч и **нормаль** (перпендикуляр!), проведённая к поверхности в точке падения, лежат в одной плоскости, причём угол отражения равен углу падения: $\\beta = \\alpha$. В плоском зеркале изображение предмета всегда **мнимое**, прямое, равное по размеру предмету и расположено симметрично относительно плоскости зеркала.",
+        "**Абсолютный показатель преломления** среды показывает, во сколько раз скорость света в данной среде меньше скорости света в вакууме: $n = \\frac{c}{v} \\ge 1$ (в воздухе $n \\approx 1$, в воде $n \\approx 1{,}33 = \\frac{4}{3}$, в стекле $n \\approx 1{,}5$, в алмазе $n \\approx 2{,}42$). **Закон преломления Снеллиуса:** $n_1 \\sin\\alpha = n_2 \\sin\\gamma$, или $\\frac{\\sin\\alpha}{\\sin\\gamma} = \\frac{n_2}{n_1} = \\frac{v_1}{v_2}$. При переходе луча из оптически менее плотной среды в оптически более плотную ($n_2 > n_1$) луч приближается к нормали ($\\gamma < \\alpha$), а в обратном случае ($n_2 < n_1$) — отклоняется от нормали ($\\gamma > \\alpha$). При наблюдении вертикально сверху кажущаяся глубина тела под водой уменьшается до $h_{\\text{вид}} = \\frac{h}{n}$.",
+        "При переходе луча из оптически **более плотной** среды в оптически **менее плотную** ($n_1 > n_2$, например из стекла в воздух) по мере увеличения угла падения угол преломления $\\gamma$ достигает $90^\\circ$ раньше угла падения! Угол падения, соответствующий $\\gamma = 90^\\circ$, называется **предельным углом полного внутреннего отражения**: $\\sin\\alpha_{\\text{пред}} = \\frac{n_2}{n_1}$ (при выходе в воздух $\\sin\\alpha_{\\text{пред}} = \\frac{1}{n}$). Если $\\alpha > \\alpha_{\\text{пред}}$, луч вообще не переходит во вторую среду, а на $100\\%$ зеркально отражается от границы раздела — это **полное внутреннее отражение**! Именно на этом явлении основаны волоконно-оптические кабели интернета, медицинские эндоскопы и яркая игра света в огранённом алмазе."
+      ],
       "lawOriginAndLimits": "Geometrik optikaning nur modeli to‘siq va tirqishlar o‘lchami yorug‘lik to‘lqin uzunligidan ancha katta ($d \\gg \\lambda \\approx 0{,}5\\ \\mu\\text{m}$) bo‘lganda o‘rinli. Shuningdek to‘la ichki qaytish FAQAT nur optik zichroq muhitdan optik siyrakroq muhitga ($n_1 > n_2$) o‘tayotgandagina yuz berishi mumkin — havodan suvga yoki shishaga tushishda hech qachon to‘la ichki qaytish bo‘lmaydi!",
+      "lawOriginAndLimitsRu": "Лучевая модель геометрической оптики справедлива, когда размеры препятствий и щелей много больше длины световой волны ($d \\gg \\lambda \\approx 0{,}5\\ \\mu\\text{m}$). Кроме того, полное внутреннее отражение может происходить ТОЛЬКО при переходе луча из оптически более плотной среды в оптически менее плотную ($n_1 > n_2$) — при падении света из воздуха в воду или стекло полное внутреннее отражение невозможно никогда!",
       "terms": [
         {
           "term": "Tushish va sinish burchaklari",
           "symbol": "α, γ",
           "siUnit": "° (rad)",
           "meaning": "Tushuvchi va singan nurlarning sirtning o‘zi bilan EMAS, balki sirtga tushish nuqtasida o‘tkazilgan NORMAL bilan hosil qilgan burchaklari.",
+          "meaningRu": "Углы, образованные падающим и преломлённым лучами НЕ с самой поверхностью, а с НОРМАЛЬЮ, проведённой к поверхности в точке падения.",
           "en": "Angles of incidence and refraction",
           "ru": "Углы падения и преломления"
         },
@@ -42,6 +64,7 @@
           "symbol": "n = c / v",
           "siUnit": "—",
           "meaning": "Vakuumdagi yorug‘lik tezligining berilgan shaffof muhitdagi fazaviy tezligiga nisbati.",
+          "meaningRu": "Отношение скорости света в вакууме к фазовой скорости света в данной прозрачной среде.",
           "en": "Refractive index",
           "ru": "Показатель преломления"
         },
@@ -50,6 +73,7 @@
           "symbol": "n₁sinα = n₂sinγ",
           "siUnit": "—",
           "meaning": "Ikki shaffof muhit chegarasida yorug‘lik nurining sinish yo‘nalishini ifodalovchi asosiy qonun.",
+          "meaningRu": "Основной закон, определяющий направление преломления светового луча на границе раздела двух прозрачных сред.",
           "en": "Snell's law",
           "ru": "Закон Снеллиуса"
         },
@@ -58,6 +82,7 @@
           "symbol": "sin(α_cheg) = n₂/n₁",
           "siUnit": "°",
           "meaning": "n₁ > n₂ shartida α > α_cheg bo‘lganda yorug‘likning ikkinchi muhitga o‘tmasdan chegaradan to‘liq qaytish hodisasi.",
+          "meaningRu": "Явление полного отражения света от границы раздела без перехода во вторую среду при выполнении условий n₁ > n₂ и α > α_пред.",
           "en": "Total internal reflection",
           "ru": "Полное внутреннее отражение"
         }
@@ -65,120 +90,188 @@
       "formula": {
         "latex": "\\alpha = \\beta, \\qquad n = \\frac{c}{v}, \\qquad n_1\\sin\\alpha = n_2\\sin\\gamma, \\qquad \\sin\\alpha_{\\text{cheg}} = \\frac{n_2}{n_1}\\;(n_1 > n_2), \\qquad h_{\\text{ko‘r}} = \\frac{h}{n}",
         "description": "Qaytish va Snell sinish qonunlari, to‘la ichki qaytish chegaraviy burchagi va ko‘rinma chuqurlik.",
+        "descriptionRu": "Законы отражения и преломления Снеллиуса, предельный угол полного внутреннего отражения и кажущаяся глубина.",
         "variables": [
           {
             "symbol": "φ = 180° − (β + γ)",
-            "meaning": "Qaytgan nur va singan nur orasidagi burchak (β = α)"
+            "meaning": "Qaytgan nur va singan nur orasidagi burchak (β = α)",
+            "meaningRu": "Угол между отражённым и преломлённым лучами (β = α)"
           },
           {
             "symbol": "δ = |α − γ|",
-            "meaning": "Singan nurning dastlabki yo‘nalishidan og‘ish burchagi"
+            "meaning": "Singan nurning dastlabki yo‘nalishidan og‘ish burchagi",
+            "meaningRu": "Угол отклонения преломлённого луча от первоначального направления"
           },
           {
             "symbol": "R = H·tan(α_cheg)",
-            "meaning": "H chuqurlikdagi nuqtaviy manbadan suyuqlik sirtida yorug‘lik chiqadigan doira radiusi"
+            "meaning": "H chuqurlikdagi nuqtaviy manbadan suyuqlik sirtida yorug‘lik chiqadigan doira radiusi",
+            "meaningRu": "Радиус светлого круга на поверхности жидкости, через который выходит свет от точечного источника на глубине H"
           }
         ]
       },
       "workedExamples": [
         {
           "title": "1-masala (Standart): Snell qonuni va qaytgan hamda singan nurlar orasidagi burchak",
+          "titleRu": "Задача 1 (Стандарт): Закон Снеллиуса и угол между отражённым и преломлённым лучами",
           "problem": "Yorug‘lik nuri havodan (n₁ = 1) sindirish ko‘rsatkichi n₂ = √3 bo‘lgan shishaga α = 60° tushish burchagi ostida tushmoqda. Sinish burchagi γ ni hamda qaytgan va singan nurlar orasidagi burchakni toping.",
+          "problemRu": "Световой луч падает из воздуха (n₁ = 1) на стекло с показателем преломления n₂ = √3 под углом падения α = 60°. Найдите угол преломления γ и угол между отражённым и преломлённым лучами.",
           "given": "n₁ = 1; n₂ = √3; α = 60°",
+          "givenRu": "n₁ = 1; n₂ = √3; α = 60°",
           "formulaLatex": "n_1\\sin\\alpha = n_2\\sin\\gamma, \\qquad \\varphi = 180^\\circ - (\\alpha + \\gamma)",
           "solutionSteps": [
             "Snell qonuniga qo‘yamiz: 1 · sin60° = √3 · sinγ ⇒ (√3 / 2) = √3 · sinγ ⇒ sinγ = 0,5 ⇒ γ = 30°.",
             "Qaytish burchagi β = α = 60°.",
             "Normal bir to‘g‘ri chiziq (180°) tashkil etgani uchun qaytgan va singan nurlar orasidagi burchak: φ = 180° − (60° + 30°) = 90°."
           ],
-          "answer": "γ = 30°; qaytgan va singan nurlar o‘zaro tik (φ = 90°)"
+          "solutionStepsRu": [
+            "Подставляем данные в закон Снеллиуса: 1 · sin60° = √3 · sinγ ⇒ (√3 / 2) = √3 · sinγ ⇒ sinγ = 0,5 ⇒ γ = 30°.",
+            "Угол отражения равен углу падения: β = α = 60°.",
+            "Поскольку нормаль образует развёрнутый угол (180°), угол между отражённым и преломлённым лучами равен: φ = 180° − (60° + 30°) = 90°."
+          ],
+          "answer": "γ = 30°; qaytgan va singan nurlar o‘zaro tik (φ = 90°)",
+          "answerRu": "γ = 30°; отражённый и преломлённый лучи взаимно перпендикулярны (φ = 90°)"
         },
         {
           "title": "2-masala (Milliy sertifikat): Optik tola va to‘la ichki qaytish",
+          "titleRu": "Задача 2 (Национальный сертификат): Оптическое волокно и полное внутреннее отражение",
           "problem": "Sindirish ko‘rsatkichi n₁ = 1,6 bo‘lgan shisha o‘zak va n₂ = 1,28 bo‘lgan qobiqdan iborat optik tolada o‘zak-qobiq chegarasida to‘la ichki qaytish yuz berishi uchun tushish burchagi qanday bo‘lishi kerak?",
+          "problemRu": "Оптическое волокно состоит из стеклянной сердцевины с показателем преломления n₁ = 1,6 и оболочки с показателем преломления n₂ = 1,28. Каким должен быть угол падения на границу сердцевина–оболочка, чтобы происходило полное внутреннее отражение?",
           "given": "n₁ = 1,6; n₂ = 1,28",
+          "givenRu": "n₁ = 1,6; n₂ = 1,28",
           "formulaLatex": "\\sin\\alpha_{\\text{cheg}} = \\frac{n_2}{n_1}",
           "solutionSteps": [
             "n₁ > n₂ sharti bajarilgan. Chegaraviy burchak sinusi: sin(α_cheg) = 1,28 / 1,6 = 0,8.",
             "Demak α_cheg = arcsin(0,8) ≈ 53°; tushish burchagi α > 53° bo‘lganda nur o‘zakdan chiqib ketmasdan to‘la ichki qaytish orqali tarqaladi."
           ],
-          "answer": "sin(α_cheg) = 0,8 (α > 53°)"
+          "solutionStepsRu": [
+            "Условие n₁ > n₂ выполняется. Синус предельного угла: sin(α_пред) = 1,28 / 1,6 = 0,8.",
+            "Следовательно, α_пред = arcsin(0,8) ≈ 53°; при углах падения α > 53° луч не выходит из сердцевины и распространяется вдоль волокна за счёт полного внутреннего отражения."
+          ],
+          "answer": "sin(α_cheg) = 0,8 (α > 53°)",
+          "answerRu": "sin(α_пред) = 0,8 (α > 53°)"
         }
       ],
       "visual": {
         "kind": "optics",
         "simKind": "snell_refraction",
         "title": "Ikki shaffof muhit chegarasida yorug‘likning qaytishi, sinishi va to‘la ichki qaytishi",
+        "titleRu": "Отражение, преломление и полное внутреннее отражение света на границе двух прозрачных сред",
         "caption": "Barcha burchaklar sirtga o‘tkazilgan punktir NORMAL chiziqdan o‘lchanadi; n₁ > n₂ bo‘lib α > α_cheg oshganda singan nur yo‘qoladi va 100% qaytish kuzatiladi.",
+        "captionRu": "Все углы отсчитываются от пунктирной НОРМАЛИ к поверхности; при n₁ > n₂ и превышении α > α_пред преломлённый луч исчезает и наблюдается 100%-е отражение.",
         "altText": "Lazer nurining ikki optik muhit chegarasida qaytishi va Snell qonuni bo‘yicha sinishi sxemasi",
+        "altTextRu": "Схема отражения и преломления лазерного луча по закону Снеллиуса на границе двух оптических сред",
         "callouts": [
           {
             "symbol": "α va γ normaldan!",
             "label": "Sirt tekisligidan emas, normaldan o‘lchanadi",
-            "valueHint": "Sirt bilan φ berilsa, α = 90° − φ olinadi!"
+            "labelRu": "Отсчитываются не от поверхности, а от нормали",
+            "valueHint": "Sirt bilan φ berilsa, α = 90° − φ olinadi!",
+            "valueHintRu": "Если дан угол φ с поверхностью, берём α = 90° − φ!"
           },
           {
             "symbol": "n₂ > n₁ → γ < α",
             "label": "Optik zichroq muhitda normalga buriladi",
-            "valueHint": "Tezlik v₂ = c / n₂ kamayadi"
+            "labelRu": "В оптически более плотной среде луч прижимается к нормали",
+            "valueHint": "Tezlik v₂ = c / n₂ kamayadi",
+            "valueHintRu": "Скорость v₂ = c / n₂ уменьшается"
           },
           {
             "symbol": "TIR: n₁ > n₂ va α > α_c",
             "label": "To‘la ichki qaytish sharti",
-            "valueHint": "Optik tolali aloqa liniyalari asosi"
+            "labelRu": "Условие полного внутреннего отражения",
+            "valueHint": "Optik tolali aloqa liniyalari asosi",
+            "valueHintRu": "Основа волоконно-оптических линий связи"
           }
         ]
       },
       "lab": {
         "simKind": "snell_refraction",
         "title": "Snell sinish qonuni va to‘la ichki qaytish lazer stendi",
+        "titleRu": "Лазерный стенд закона преломления Снеллиуса и полного внутреннего отражения",
         "goal": "Tushish burchagi α hamda n₁ va n₂ sindirish ko‘rsatkichlarini boshqarib, Snell qonuni va to‘la ichki qaytish chegaraviy burchagini tajribada toping.",
+        "goalRu": "Изменяя угол падения α и показатели преломления n₁ и n₂, экспериментально проверьте закон Снеллиуса и найдите предельный угол полного внутреннего отражения.",
         "formulaLatex": "n_1\\sin\\alpha = n_2\\sin\\gamma, \\qquad \\sin\\alpha_{\\text{cheg}} = \\frac{n_2}{n_1}",
         "predictionPrompt": "Agar lazer nuri shishadan (n₁ = 2,0) havoga (n₂ = 1,0) yo‘naltirilib, tushish burchagi α = 35° qilib o‘rnatilsa qanday hodisa kuzatiladi?",
+        "predictionPromptRu": "Если направить лазерный луч из стекла (n₁ = 2,0) в воздух (n₂ = 1,0) под углом падения α = 35°, какое явление будет наблюдаться?",
         "predictionOptions": [
           "To‘la ichki qaytish yuz beradi (nur havoga umuman o‘tmaydi, chunki α_cheg = 30°)",
           "Nur γ = 70° burchak ostida havoga sinib chiqadi",
           "Nur sinmasdan α = γ = 35° bilan to‘g‘ri o‘tib ketadi",
           "Nur normalga yaqinlashib γ = 17° burchak ostida sinadi"
         ],
+        "predictionOptionsRu": [
+          "Произойдёт полное внутреннее отражение (луч вообще не выйдет в воздух, так как α_пред = 30°)",
+          "Луч преломится и выйдет в воздух под углом γ = 70°",
+          "Луч пройдёт прямо без преломления под углом α = γ = 35°",
+          "Луч приблизится к нормали и преломится под углом γ = 17°"
+        ],
         "correctPredictionIndex": 0,
         "predictionExplanation": "n₁ = 2,0 va n₂ = 1,0 bo‘lganda sin(α_cheg) = 1/2 = 0,5 ⇒ α_cheg = 30°. Tushish burchagi 35° > 30° bo‘lgani uchun sinγ > 1 bo‘lib qoladi va to‘la ichki qaytish yuz beradi!",
+        "predictionExplanationRu": "При n₁ = 2,0 и n₂ = 1,0 получаем sin(α_пред) = 1/2 = 0,5 ⇒ α_пред = 30°. Так как угол падения 35° > 30°, формально получается sinγ > 1, поэтому происходит полное внутреннее отражение!",
         "instructions": [
           "Avval n₁ = 1,0 (havo), n₂ = 1,5 (shisha) va α = 30° holatida γ ≈ 19,5° ni jadvalga yozing.",
           "Endi n₁ = 2,0 va n₂ = 1,0 qilib o‘rnating: α ni 25° dan 35° gacha oshirib, aynan 30° chegaradan o‘tganda TIR (To‘la ichki qaytish!) yonishini kuzating."
         ],
+        "instructionsRu": [
+          "Сначала установите n₁ = 1,0 (воздух), n₂ = 1,5 (стекло) и α = 30° — запишите в таблицу угол γ ≈ 19,5°.",
+          "Затем задайте n₁ = 2,0 и n₂ = 1,0: увеличивая α от 25° до 35°, пронаблюдайте, как ровно при переходе через порог 30° загорается индикатор TIR (полное внутреннее отражение!)."
+        ],
         "conclusion": "Snell qonuni ikki muhitdagi yorug‘lik tezliklari nisbatidan kelib chiqadi; optik zich muhitdan siyrak muhitga o‘tishda α > arcsin(n₂/n₁) da to‘la ichki qaytish ro‘y beradi.",
+        "conclusionRu": "Закон Снеллиуса следует из отношения скоростей света в двух средах; при переходе из оптически более плотной среды в менее плотную при α > arcsin(n₂/n₁) наступает полное внутреннее отражение.",
         "safetyLevel": "safe_home",
-        "safetyNote": "Uyda lazer ko‘rsatkich (ukazka) bilan shisha stakandagi suvda sinishni kuzatishda lazer nurini HECH QACHON o‘zingizning yoki boshqalarning ko‘ziga (yoki ko‘zgudan ko‘zga qaytadigan yo‘nalishga) tutmang!"
+        "safetyNote": "Uyda lazer ko‘rsatkich (ukazka) bilan shisha stakandagi suvda sinishni kuzatishda lazer nurini HECH QACHON o‘zingizning yoki boshqalarning ko‘ziga (yoki ko‘zgudan ko‘zga qaytadigan yo‘nalishga) tutmang!",
+        "safetyNoteRu": "Проводя дома опыт с лазерной указкой и стаканом воды, НИКОГДА не направляйте лазерный луч в глаза себе или окружающим (в том числе по направлению отражения от зеркальных поверхностей)!"
       },
       "graphAnalysis": "n₁ < n₂ bo‘lganda γ(α) grafigi y = x bissektrisasidan pastda yotuvchi botiq egri chiziq bo‘ladi; n₁ > n₂ bo‘lganda esa grafik tik ko‘tarilib α = α_cheg nuqtada γ = 90° shiftga yetadi va undan keyin sinish to‘xtab, to‘la ichki qaytish sohasiga o‘tadi.",
+      "graphAnalysisRu": "При n₁ < n₂ график γ(α) представляет собой вогнутую кривую, лежащую ниже биссектрисы y = x; при n₁ > n₂ график круто поднимается и в точке α = α_пред достигает потолка γ = 90°, после чего преломление прекращается и начинается область полного внутреннего отражения.",
       "practicalActivity": {
         "title": "Piyola tubidagi tanga va suvning ko‘rinma chuqurligi tajribasi",
+        "titleRu": "Опыт с монетой на дне пиалы и кажущейся глубиной воды",
         "goal": "Suv quyilganda yorug‘lik sinishi tufayli ko‘rinmas joydagi tanganing «ko‘tarilib» ko‘rinib qolishini tekshirish.",
+        "goalRu": "Проверить, как из-за преломления света при наливании воды скрытая за краем пиалы монета словно «поднимается» и становится видимой.",
         "safetyLevel": "safe_home",
         "safetyRules": [
           "Sinmaydigan chinni yoki plastik piyoladan foydalaning.",
           "Suvni elektr qurilmalari yonida to‘kmang."
         ],
+        "safetyRulesRu": [
+          "Используйте небьющуюся фарфоровую или пластиковую пиалу.",
+          "Не проливайте воду вблизи электрических приборов."
+        ],
         "measuredQuantities": [
           "Piyola chuqurligi H (sm)",
           "Tanga ko‘rinmay qolgan kuzatuv burchagi va suv to‘ldirilgach tanganing qayta ko‘rinishi"
+        ],
+        "measuredQuantitiesRu": [
+          "Глубина пиалы H (см)",
+          "Угол наблюдения, при котором монета скрывается, и её повторное появление после заполнения водой"
         ],
         "steps": [
           "Bo‘sh noshaffof piyola tubiga tanga qo‘ying va tanga piyola cheti ortida ko‘rinmay qolguncha boshingizni biroz orqaga suring.",
           "Boshingizni qimirlatmagan holda piyolaga sekin toza suv quying va tanga go‘yo piyola tubi bilan birga yuqoriga ko‘tarilib ko‘rinib qolishini kuzating!"
         ],
-        "expectedOutcome": "Tangadan chiqqan nur suvdan havoga o‘tishda normaldan uzoqlashib (γ > α) ko‘zga buriladi, miya esa nurni to‘g‘ri chiziq bo‘ylab davom ettirib tangani h/n sayozroqda ko‘radi."
+        "stepsRu": [
+          "Положите монету на дно пустой непрозрачной пиалы и слегка отодвиньте голову назад, пока монета не скроется за краем пиалы.",
+          "Не меняя положения головы, медленно налейте в пиалу чистую воду и наблюдайте, как монета вместе со дном словно поднимается вверх и снова появляется в поле зрения!"
+        ],
+        "expectedOutcome": "Tangadan chiqqan nur suvdan havoga o‘tishda normaldan uzoqlashib (γ > α) ko‘zga buriladi, miya esa nurni to‘g‘ri chiziq bo‘ylab davom ettirib tangani h/n sayozroqda ko‘radi.",
+        "expectedOutcomeRu": "Лучи от монеты, выходя из воды в воздух, отклоняются от нормали (γ > α) и попадают в глаз, а мозг мысленно продолжает их по прямой, воспринимая монету на меньшей кажущейся глубине h/n."
       },
       "commonMistakes": [
         "Masalada «nur sirt tekisligi bilan 30° burchak hosil qilib tushdi» deyilsa, α = 30° deb olish — tushish burchagi NORMAL bilan o‘lchanadi, shuning uchun α = 90° − 30° = 60° bo‘ladi!",
         "Nur sirtga tik (normal bo‘ylab) tushganda «tushish burchagi 90°» deb o‘ylash — nur normal ustiga tushsa normal bilan orasi α = 0° bo‘ladi va sinmasdan (γ = 0°) o‘tib ketadi!",
         "Odam ko‘zguga 1 m yaqinlashsa tasviriga ham 1 m yaqinlashadi deyish — tasvir ham ko‘zgu ortida 1 m yaqinlashgani uchun odam va tasvir orasidagi masofa 2 m ga qisqaradi!"
       ],
+      "commonMistakesRu": [
+        "Если в задаче сказано «луч упал под углом 30° к плоскости поверхности», ошибочно брать α = 30° — угол падения отсчитывается от НОРМАЛИ, поэтому α = 90° − 30° = 60°!",
+        "Считать, что при перпендикулярном падении луча (вдоль нормали) «угол падения равен 90°» — на самом деле угол с нормалью равен α = 0°, и луч проходит без преломления (γ = 0°)!",
+        "Утверждать, что если человек приблизился к зеркалу на 1 m, то и к своему изображению он приблизился на 1 m — изображение за зеркалом тоже приблизилось на 1 m, поэтому расстояние между человеком и изображением уменьшилось на 2 m!"
+      ],
       "flashcards": [
         {
           "id": "fc_phys_06_01_01",
           "front": "Snell sinish qonuni va muhitning absolyut sindirish ko‘rsatkichi formulasi qanday?",
+          "frontRu": "Как записываются закон преломления Снеллиуса и формула абсолютного показателя преломления среды?",
           "backUz": "n = c / v va n₁·sinα = n₂·sinγ (bu yerda α va γ — sirtga o‘tkazilgan normal bilan nurlar orasidagi burchaklar!).",
           "backRu": "n = c / v и n₁·sinα = n₂·sinγ (где α и γ — углы между лучами и нормалью к поверхности!).",
           "example": "Nur sirtga tik tushsa α = 0° ⇒ γ = 0° (yo‘nalishi o‘zgarmaydi, ammo tezligi v = c/n o‘zgaradi).",
@@ -188,6 +281,7 @@
         {
           "id": "fc_phys_06_01_02",
           "front": "To‘la ichki qaytish yuz berishining IKKI sharti qaysi?",
+          "frontRu": "Каковы ДВА условия возникновения полного внутреннего отражения?",
           "backUz": "1) Nur optik zichroq muhitdan optik siyrakroq muhitga o‘tishi shart (n₁ > n₂); 2) Tushish burchagi chegaraviy burchakdan katta bo‘lishi shart: α > α_cheg, bu yerda sin(α_cheg) = n₂ / n₁.",
           "backRu": "1) Переход из оптически более плотной среды в менее плотную (n₁ > n₂); 2) α > α_пред, где sin(α_пред) = n₂ / n₁.",
           "example": "n₁ = 2 bo‘lgan shishadan havoga (n₂ = 1) o‘tishda α_cheg = 30°.",
@@ -197,6 +291,7 @@
         {
           "id": "fc_phys_06_01_03",
           "front": "Yassi ko‘zguga v tezlik bilan yaqinlashayotgan jism o‘z tasviriga qanday tezlikda yaqinlashadi?",
+          "frontRu": "С какой скоростью предмет, приближающийся к плоскому зеркалу со скоростью v, сближается со своим изображением?",
           "backUz": "2v tezlikda! Agar ko‘zguning o‘zi tinch turgan odamga u tezlikda surilsa ham, tasvir yerga nisbatan 2u tezlikda siljiydi.",
           "backRu": "Со скоростью 2v! А если само зеркало движется к неподвижному предмету со скоростью u, изображение движется со скоростью 2u.",
           "example": "Ko‘zgu φ burchakka burilsa, qaytgan nur 2φ burchakka buriladi!",
@@ -210,7 +305,14 @@
           "tier": "beginner",
           "difficulty": "easy",
           "prompt": "Yorug‘lik nuri yassi ko‘zgu sirtiga ko‘zgu tekisligi bilan 25° burchak hosil qilib tushmoqda. Tushuvchi nur bilan qaytgan nur orasidagi burchakni toping.",
+          "promptRu": "Световой луч падает на поверхность плоского зеркала под углом 25° к плоскости зеркала. Найдите угол между падающим и отражённым лучами.",
           "options": [
+            "130°",
+            "50°",
+            "65°",
+            "25°"
+          ],
+          "optionsRu": [
             "130°",
             "50°",
             "65°",
@@ -222,6 +324,12 @@
             "50° = 2 · 25° — ko‘zgu tekisligi bilan bo‘lgan burchakni tushish burchagi deb olish oqibati.",
             "65° — faqat tushish burchagi α ning o‘zi, ikkala nur orasi 2α ga teng.",
             "25° — nur va ko‘zgu sirti orasidagi burchak."
+          ],
+          "explanationsRu": [
+            "Угол падения отсчитывается от нормали: α = 90° − 25° = 65°. Угол отражения также равен β = 65°, следовательно, угол между падающим и отражённым лучами α + β = 130°.",
+            "50° = 2 · 25° получается, если принять угол с плоскостью зеркала за угол падения.",
+            "65° — это только угол падения α, а угол между двумя лучами равен 2α.",
+            "25° — это угол между падающим лучом и поверхностью зеркала."
           ]
         },
         {
@@ -229,7 +337,14 @@
           "tier": "intermediate",
           "difficulty": "medium",
           "prompt": "Yorug‘lik nuri havodan (n₁ = 1) sindirish ko‘rsatkichi n₂ = √2 bo‘lgan shaffof suyuqlik sirtiga α = 45° tushish burchagi ostida tushmoqda. Sinish burchagini toping.",
+          "promptRu": "Световой луч падает из воздуха (n₁ = 1) на поверхность прозрачной жидкости с показателем преломления n₂ = √2 под углом падения α = 45°. Найдите угол преломления.",
           "options": [
+            "30°",
+            "60°",
+            "45°",
+            "90°"
+          ],
+          "optionsRu": [
             "30°",
             "60°",
             "45°",
@@ -241,6 +356,12 @@
             "60° nur suyuqlikdan havoga 30° ostida chiqishiga to‘g‘ri keladi; zichroq muhitda γ < α bo‘lishi shart.",
             "Sindirish ko‘rsatkichlari teng bo‘lmagani uchun nur to‘g‘ri o‘tmaydi.",
             "90° faqat zich muhitdan siyrak muhitga chegaraviy burchakda tushganda bo‘ladi."
+          ],
+          "explanationsRu": [
+            "По закону Снеллиуса 1 · sin45° = √2 · sinγ ⇒ (√2 / 2) = √2 · sinγ ⇒ sinγ = 0,5 ⇒ γ = 30°.",
+            "60° соответствует выходу луча из жидкости в воздух под углом 30°; в более плотной среде обязательно γ < α.",
+            "Поскольку показатели преломления различны, луч не проходит без отклонения.",
+            "90° возникает только при падении из более плотной среды в менее плотную под предельным углом."
           ]
         },
         {
@@ -248,7 +369,14 @@
           "tier": "advanced",
           "difficulty": "medium",
           "prompt": "Sindirish ko‘rsatkichi n = 2,0 bo‘lgan maxsus optik shishadan havoga (n₀ = 1) chiquvchi nur uchun to‘la ichki qaytishning chegaraviy burchagini toping.",
+          "promptRu": "Найдите предельный угол полного внутреннего отражения для луча, выходящего из специального оптического стекла с показателем преломления n = 2,0 в воздух (n₀ = 1).",
           "options": [
+            "30°",
+            "60°",
+            "45°",
+            "15°"
+          ],
+          "optionsRu": [
             "30°",
             "60°",
             "45°",
@@ -260,6 +388,12 @@
             "60° sinus o‘rniga kosinus 0,5 olinganda hosil bo‘ladi.",
             "45° n = √2 ≈ 1,41 bo‘lgan shishaga mos keladi.",
             "30° ni ikkiga bo‘lishga asos yo‘q."
+          ],
+          "explanationsRu": [
+            "sin(α_пред) = n₀ / n = 1 / 2,0 = 0,5 ⇒ α_пред = 30°.",
+            "60° получается, если вместо синуса приравнять к 0,5 косинус.",
+            "45° соответствует стеклу с показателем преломления n = √2 ≈ 1,41.",
+            "Нет никаких оснований делить угол 30° пополам."
           ]
         },
         {
@@ -267,7 +401,14 @@
           "tier": "national_certificate",
           "difficulty": "hard",
           "prompt": "Qo‘zg‘almas vertikal yassi ko‘zguga inson v = 1,5 m/s tezlik bilan tik yaqinlashmoqda. Insonning o‘z ko‘zgudagi tasviriga nisbatan yaqinlashish tezligi necha m/s ga teng?",
+          "promptRu": "Человек перпендикулярно приближается к неподвижному вертикальному плоскому зеркалу со скоростью v = 1,5 m/s. Чему равна скорость сближения человека со своим изображением в зеркале (в m/s)?",
           "options": [
+            "3,0 m/s",
+            "1,5 m/s",
+            "0,75 m/s",
+            "0 m/s"
+          ],
+          "optionsRu": [
             "3,0 m/s",
             "1,5 m/s",
             "0,75 m/s",
@@ -279,6 +420,12 @@
             "1,5 m/s — insonning ko‘zguning o‘ziga nisbatan tezligi, tasviriga nisbatan emas.",
             "Qarama-qarshi yaqinlashishda tezliklar yarmiga bo‘linmaydi.",
             "0 m/s faqat inson ko‘zguga parallel yurganda oradagi masofa o‘zgarmasligiga mos keladi."
+          ],
+          "explanationsRu": [
+            "Изображение симметрично приближается к зеркалу навстречу со скоростью 1,5 m/s: v_отн = 1,5 + 1,5 = 3,0 m/s.",
+            "1,5 m/s — это скорость человека относительно самого зеркала, а не относительно его изображения.",
+            "При встречном сближении скорости не делятся пополам, а складываются.",
+            "0 m/s соответствует движению человека параллельно зеркалу, когда расстояние до изображения не меняется."
           ]
         },
         {
@@ -286,7 +433,14 @@
           "tier": "aplus_challenge",
           "difficulty": "hard",
           "prompt": "Chuqurligi H = 1,2 m bo‘lgan keng idish sindirish ko‘rsatkichi n = 5/3 bo‘lgan tiniq suyuqlik bilan to‘ldirilgan va idish tubi markazida nuqtaviy chiroq yoqilgan. Suyuqlik sirtidan havoga yorug‘lik nurlari chiqadigan yorug‘ doiraning radiusi R ni toping.",
+          "promptRu": "Широкий сосуд глубиной H = 1,2 m заполнен прозрачной жидкостью с показателем преломления n = 5/3, а в центре его дна включён точечный источник света. Найдите радиус R светлого круга на поверхности жидкости, через который световые лучи выходят в воздух.",
           "options": [
+            "0,9 m",
+            "1,6 m",
+            "0,72 m",
+            "1,5 m"
+          ],
+          "optionsRu": [
             "0,9 m",
             "1,6 m",
             "0,72 m",
@@ -298,6 +452,12 @@
             "1,6 m = 1,2 · (4/3) kotangensga ko‘paytirib yuborilganda chiqadi.",
             "0,72 m = H · sin(α_c) — to‘g‘ri burchakli uchburchakda qarshidagi katet R = H·tan(α_c) orqali topiladi, H·sin(α_c) emas!",
             "1,5 m = √(H² + R²) — bu manbadan doira chetigacha bo‘lgan gipotenuza uzunligi."
+          ],
+          "explanationsRu": [
+            "Для предельного угла sin(α_c) = 1 / n = 3/5, откуда cos(α_c) = 4/5 и tan(α_c) = 3/4. За пределами круга происходит полное внутреннее отражение, поэтому R = H · tan(α_c) = 1,2 · (3/4) = 0,9 m.",
+            "1,6 m = 1,2 · (4/3) получается при ошибочном умножении на котангенс.",
+            "0,72 m = H · sin(α_c) — в прямоугольном треугольнике противолежащий катет находится через R = H·tan(α_c), а не H·sin(α_c)!",
+            "1,5 m = √(H² + R²) — это длина гипотенузы от источника до края круга."
           ]
         }
       ],
@@ -306,7 +466,14 @@
         "tier": "intermediate",
         "difficulty": "easy",
         "prompt": "Haqiqiy chuqurligi h = 2,4 m bo‘lgan tinch, tiniq hovuzga tik yuqoridan qaraganda uning ko‘rinma chuqurligi necha metr bo‘lib ko‘rinadi? (Suvning sindirish ko‘rsatkichi n = 4/3)",
+        "promptRu": "Какой покажется глубина спокойного прозрачного бассейна истинной глубиной h = 2,4 m при взгляде строго вертикально сверху? (Показатель преломления воды n = 4/3)",
         "options": [
+          "1,8 m",
+          "3,2 m",
+          "2,4 m",
+          "1,6 m"
+        ],
+        "optionsRu": [
           "1,8 m",
           "3,2 m",
           "2,4 m",
@@ -318,13 +485,24 @@
           "3,2 m = h · n — suv tubi chuqurroq emas, sayozroq bo‘lib ko‘rinadi!",
           "Nurlar suv-havo chegarasida singani tufayli ko‘rinma chuqurlik haqiqiysiga teng qolmaydi.",
           "n = 1,5 (shisha) qiymati olinganda 1,6 m chiqadi."
+        ],
+        "explanationsRu": [
+          "При наблюдении вертикально сверху h_вид = h / n = 2,4 / (4/3) = 2,4 · 3 / 4 = 1,8 m.",
+          "3,2 m = h · n — дно водоёма кажется не глубже, а мельче!",
+          "Из-за преломления лучей на границе вода–воздух кажущаяся глубина не равна истинной.",
+          "1,6 m получается при использовании показателя преломления стекла n = 1,5."
         ]
       },
       "summary": [
         "Yorug‘lik qaytishida α = β va sinishida Snell qonuni n₁·sinα = n₂·sinγ bajariladi; barcha burchaklar sirt normalidan o‘lchanadi.",
         "Optik zichroq muhitdan siyrakroq muhitga (n₁ > n₂) o‘tishda α > arcsin(n₂/n₁) bo‘lganda to‘la ichki qaytish yuz beradi."
       ],
+      "summaryRu": [
+        "При отражении света выполняется α = β, а при преломлении — закон Снеллиуса n₁·sinα = n₂·sinγ; все углы отсчитываются от нормали к поверхности.",
+        "При переходе света из оптически более плотной среды в менее плотную (n₁ > n₂) при α > arcsin(n₂/n₁) происходит полное внутреннее отражение."
+      ],
       "nextStepBridge": "Yorug‘likning qaytish qonuni yassi va sferik egilgan ko‘zgu sirtlarida qanday tasvirlarni yaratadi? Keyingi darsda yassi hamda botiq va qavariq sferik ko‘zgularni o‘rganamiz!",
+      "nextStepBridgeRu": "Какие изображения создаёт закон отражения света на плоских и изогнутых сферических зеркальных поверхностях? В следующем уроке изучим плоские, вогнутые и выпуклые сферические зеркала!",
       "provenance": [
         "UZBMB Fizika fanidan Milliy sertifikat spetsifikatsiyasi (Geometrik optika: qaytish, sinish va to‘la ichki qaytish)",
         "OpenStax University Physics Volume 3, Chapter 1: The Nature of Light (CC BY 4.0)"
@@ -332,8 +510,11 @@
     },
     {
       "id": "lesson_phys_06_02",
+      "translationSource": "ai",
       "title": "Yassi va sferik ko‘zgular: fokus masofasi, ko‘zgu formulasi va nurlar yo‘li",
+      "titleRu": "Плоские и сферические зеркала: фокусное расстояние, формула зеркала и ход лучей",
       "description": "Yassi ko‘zguda simmetrik mavhum tasvir va eng kichik ko‘zgu balandligi H/2, botiq va qavariq sferik ko‘zgular, F = R/2, sferik ko‘zgu formulasi 1/F = 1/d + 1/f va chiziqli kattalashtirish.",
+      "descriptionRu": "Симметричное мнимое изображение в плоском зеркале и минимальная высота зеркала H/2, вогнутые и выпуклые сферические зеркала, F = R/2, формула сферического зеркала 1/F = 1/d + 1/f и линейное увеличение.",
       "estimatedMinutes": 17,
       "prerequisites": [
         "lesson_phys_06_01"
@@ -343,24 +524,41 @@
         "Yorug‘likning qaytish qonuni α = β (lesson_phys_06_01)",
         "O‘xshash uchburchaklar va teskari kasrli tenglamalarni yechish (lesson_phys_01_03)"
       ],
+      "priorKnowledgeRu": [
+        "Закон отражения света α = β (lesson_phys_06_01)",
+        "Подобные треугольники и решение уравнений с обратными дробями (lesson_phys_01_03)"
+      ],
       "objectives": [
         "Yassi ko‘zguda tasvirning ko‘zguga simmetrik joylashishini (|f| = d, Γ = 1), ko‘zgu v tezlikda surilganda tasvir 2v tezlikda siljishini va bo‘y-basti bilan ko‘rinish uchun h_min = H/2 shartini qo‘llaydi.",
         "Botiq (F = +R/2) va qavariq (F = −|R|/2) sferik ko‘zgularda tayanch nurlar yordamida haqiqiy hamda mavhum tasvirlarni yasaydi.",
         "Sferik ko‘zgu formulasi 1/F = 1/d + 1/f va chiziqli kattalashtirish Γ = H/h = |f|/d yordamida masalalar yechadi."
       ],
+      "objectivesRu": [
+        "Применяет свойства плоского зеркала: симметричность изображения (|f| = d, Γ = 1), смещение изображения со скоростью 2v при движении зеркала со скоростью v и условие h_min = H/2 для обзора в полный рост.",
+        "Строит действительные и мнимые изображения в вогнутых (F = +R/2) и выпуклых (F = −|R|/2) сферических зеркалах с помощью опорных лучей.",
+        "Решает задачи с помощью формулы сферического зеркала 1/F = 1/d + 1/f и формулы линейного увеличения Γ = H/h = |f|/d."
+      ],
       "phenomenon": "Avtomobilning o‘ng yon oynasiga diqqat qilganmisiz? Unda orqadagi mashinalar kichikroq, ammo juda keng panorama bo‘lib ko‘rinadi va pastida «Oynadagi buyumlar ko‘ringanidan yaqinroq!» degan ogohlantirish yozilgan bo‘ladi. Kosmetik yoki stomatologik ko‘zguga yaqin qarasangiz esa aksincha — tasvir ulkan bo‘lib kattalashadi! Xuddi o‘sha yorug‘lik qaytish qonuni sirt ozgina egilishi bilan qanday qilib teleskop va avtomobil ko‘zgulariga aylanadi?",
+      "phenomenonRu": "Обращали ли вы внимание на правое боковое зеркало автомобиля? Машины позади кажутся в нём меньше, но охватывают широкую панораму, а внизу часто есть предупреждение: «Объекты в зеркале ближе, чем кажутся!» В косметическом же или стоматологическом зеркале при приближении изображение, наоборот, становится огромным! Как один и тот же закон отражения света при небольшом искривлении поверхности превращает зеркало в телескоп или автомобильное зеркало?",
       "explanation": [
         "**1. Yassi ko‘zgu xossalari:** Yassi ko‘zgu buyumning ko‘zgu tekisligiga nisbatan **simmetrik**, o‘ziga teng ($\\Gamma = 1$), to‘g‘ri va **mavhum** tasvirini (qaytgan nurlar davomi kesishgan joyda, $|f| = d$) hosil qiladi (chap va o‘ng tomon o‘rin almashadi). Muhim kinematik va geometrik natijalar: 1) Agar odam ko‘zguga $v$ tezlik bilan yaqinlashsa, tasvir ko‘zguga $v$, odamning o‘ziga nisbatan esa **$2v$** tezlik bilan yaqinlashadi; ko‘zguning o‘zi qo‘zg‘almas buyumga $u$ tezlikda surilsa ham tasvir **$2u$** tezlikda siljiydi! 2) Bo‘yi $H$ bo‘lgan inson o‘zini yassi ko‘zguda boshidan oyog‘igacha to‘liq ko‘rishi uchun ko‘zguning eng kichik vertikal balandligi **$h_{\\min} = \\frac{H}{2}$** ga teng va bu natija insonning ko‘zgudan qancha uzoqda turganiga BOG‘LIQ EMAS! 3) O‘zaro $\\varphi$ burchak ostida qo‘yilgan ikki yassi ko‘zgudagi tasvirlar soni (simmetrik holda) $N = \\frac{360^\\circ}{\\varphi} - 1$ ta bo‘ladi.",
         "**2. Botiq va qavariq sferik ko‘zgular:** Ichki silliq sirti qaytaruvchi sfera bo‘lagi **botiq (yig‘uvchi) sferik ko‘zgu**, tashqi qabariq sirti qaytaruvchi bo‘lsa **qavariq (sochuvchi) sferik ko‘zgu** deyiladi. Ko‘zgu qutbi $P$ va sfera optik markazi $C$ orqali o‘tuvchi to‘g‘ri chiziq **bosh optik o‘q**dir. Bosh optik o‘qqa parallel kelgan paraksial nurlar qaytgach kesishadigan (yoki davomi kesishadigan) $F$ nuqta **bosh fokus** deyiladi va u har doim egrilik radiusi $R$ ning yarmida yotadi: **$F = \\frac{R}{2}$** (botiq ko‘zguda $F = +\\frac{R}{2} > 0$ haqiqiy fokus; qavariq ko‘zguda $F = -\\frac{|R|}{2} < 0$ ko‘zgu ortidagi mavhum fokus!).",
         "**3. Sferik ko‘zgu formulasi va tasvir turlari:** Yupqa linza bilan bir xil matematik shakldagi **sferik ko‘zgu formulasi** ishlaydi: $\\frac{1}{F} = \\frac{1}{d} + \\frac{1}{f}$, chiziqli kattalashtirish esa $\\Gamma = \\frac{H}{h} = \\frac{|f|}{d}$. Ishoralar qoidasi: **haqiqiy tasvir** (qaytgan nurlarning o‘zi ko‘zgu OLDIDA kesishadi, ekranda tutish mumkin, teskari) uchun $f > 0$; **mavhum tasvir** (nurlar davomi ko‘zgu ORTIDA kesishadi, to‘g‘ri) uchun $f < 0$! **Qavariq ko‘zgu** ($F < 0$) istalgan $d > 0$ da DOIMO ko‘zgu ortida **mavhum, to‘g‘ri va kichraytirilgan** ($\\Gamma < 1$) tasvir beradi — shu tufayli avtomobil yon oynasi va chorraha ko‘zgularida keng ko‘rish burchagini ta’minlaydi! **Botiq ko‘zgu** ($F > 0$) esa: $d > R$ ($d > 2F$) da — haqiqiy, teskari, kichraygan (reflektor teleskop); $d = R = 2F$ da — o‘ziga teng haqiqiy teskari ($f = R,\\; \\Gamma = 1$); $F < d < 2F$ da — haqiqiy, teskari, kattalashgan; $d = F$ da — parallel nurlar dastasi (avtomobil farasi va projektor!); $d < F$ da — ko‘zgu ortida **mavhum, to‘g‘ri, kattalashgan** (stomatolog va pardoz ko‘zgusi!)."
       ],
+      "explanationRu": [
+        "**1. Свойства плоского зеркала:** Плоское зеркало даёт **симметричное** относительно плоскости зеркала, равное предмету ($\\Gamma = 1$), прямое и **мнимое** изображение (в точке пересечения продолжений отражённых лучей, $|f| = d$), причём правая и левая стороны меняются местами. Важные кинематические и геометрические следствия: 1) Если человек приближается к зеркалу со скоростью $v$, его изображение движется к зеркалу со скоростью $v$, а относительно самого человека — со скоростью **$2v$**; если само зеркало движется к неподвижному предмету со скоростью $u$, изображение также перемещается со скоростью **$2u$**! 2) Чтобы человек ростом $H$ полностью видел себя в плоском зеркале с головы до ног, минимальная вертикальная высота зеркала равна **$h_{\\min} = \\frac{H}{2}$**, и этот результат НЕ ЗАВИСИТ от того, как далеко человек стоит от зеркала! 3) Число изображений в двух плоских зеркалах, поставленных под углом $\\varphi$ друг к другу (в симметричном случае), равно $N = \\frac{360^\\circ}{\\varphi} - 1$.",
+        "**2. Вогнутые и выпуклые сферические зеркала:** Часть сферы с внутренней зеркальной поверхностью называется **вогнутым (собирающим) сферическим зеркалом**, а с внешней — **выпуклым (рассеивающим) сферическим зеркалом**. Прямая, проходящая через полюс зеркала $P$ и центр кривизны сферы $C$, называется **главной оптической осью**. Точка $F$, в которой после отражения пересекаются параксиальные лучи, падавшие параллельно главной оптической оси (или их продолжения), называется **главным фокусом**; она всегда лежит ровно на половине радиуса кривизны $R$: **$F = \\frac{R}{2}$** (у вогнутого зеркала $F = +\\frac{R}{2} > 0$ — действительный фокус; у выпуклого $F = -\\frac{|R|}{2} < 0$ — мнимый фокус за зеркалом!).",
+        "**3. Формула сферического зеркала и виды изображений:** Для сферического зеркала действует формула такого же математического вида, что и для тонкой линзы: $\\frac{1}{F} = \\frac{1}{d} + \\frac{1}{f}$, а линейное увеличение равно $\\Gamma = \\frac{H}{h} = \\frac{|f|}{d}$. Правило знаков: для **действительного изображения** (сами отражённые лучи пересекаются ПЕРЕД зеркалом, изображение перевёрнутое, его можно получить на экране) $f > 0$; для **мнимого изображения** (пересекаются продолжения лучей ЗА зеркалом, изображение прямое) $f < 0$! **Выпуклое зеркало** ($F < 0$) при любом $d > 0$ ВСЕГДА даёт за зеркалом **мнимое, прямое и уменьшенное** ($\\Gamma < 1$) изображение — благодаря этому оно обеспечивает широкий угол обзора в автомобильных и дорожных зеркалах! **Вогнутое зеркало** ($F > 0$) даёт: при $d > R$ ($d > 2F$) — действительное, перевёрнутое, уменьшенное (телескоп-рефлектор); при $d = R = 2F$ — действительное, перевёрнутое, равное по размеру ($f = R,\\; \\Gamma = 1$); при $F < d < 2F$ — действительное, перевёрнутое, увеличенное; при $d = F$ — параллельный пучок лучей (автомобильная фара и прожектор!); при $d < F$ — за зеркалом **мнимое, прямое, увеличенное** (зеркало стоматолога и косметическое зеркало!)."
+      ],
       "lawOriginAndLimits": "$F = R/2$ va $\\frac{1}{F} = \\frac{1}{d} + \\frac{1}{f}$ formulalari bosh optik o‘qqa yaqin **paraksial nurlar** uchun o‘rinli. Katta aperturali sferik ko‘zguda chetki nurlar fokusdan biroz yaqinroqda kesishib **sferik aberratsiya** yuzaga keladi; buni butunlay yo‘qotish uchun projektorlar, avtomobil faralari, sun’iy yo‘ldosh antennalari va zamonaviy teleskoplar sferik emas, aynan **parabolik** ko‘zgu shaklida yasaladi!",
+      "lawOriginAndLimitsRu": "Формулы $F = R/2$ и $\\frac{1}{F} = \\frac{1}{d} + \\frac{1}{f}$ справедливы для **параксиальных лучей**, идущих близко к главной оптической оси. В широкоапертурном сферическом зеркале крайние лучи пересекаются чуть ближе фокуса, вызывая **сферическую аберрацию**; чтобы полностью её устранить, прожекторы, автомобильные фары, спутниковые антенны и современные телескопы изготавливают не сферическими, а именно **параболическими**!",
       "terms": [
         {
           "term": "Yassi ko‘zgu minimal balandligi",
           "symbol": "h_min = H / 2",
           "siUnit": "m",
           "meaning": "Bo‘yi H bo‘lgan inson o‘z aksini boshidan oyog‘igacha to‘liq ko‘ra oladigan eng kichik vertikal ko‘zgu o‘lchami.",
+          "meaningRu": "Наименьший вертикальный размер плоского зеркала, позволяющий человеку ростом H видеть своё отражение с головы до ног.",
           "en": "Minimum full-length plane mirror",
           "ru": "Минимальная высота плоского зеркала"
         },
@@ -369,6 +567,7 @@
           "symbol": "F = ± R / 2",
           "siUnit": "m (sm)",
           "meaning": "Sferik ko‘zgu qutbidan bosh fokusigacha bo‘lgan masofa (egrilik radiusining yarmi).",
+          "meaningRu": "Расстояние от полюса сферического зеркала до его главного фокуса (половина радиуса кривизны).",
           "en": "Focal length of spherical mirror",
           "ru": "Фокусное расстояние сферического зеркала"
         },
@@ -377,6 +576,7 @@
           "symbol": "F = +R/2 > 0",
           "siUnit": "m",
           "meaning": "Parallel nurlarni haqiqiy fokusga yig‘uvchi ichki sferik qaytaruvchi sirt (teleskop, fara, quyosh pechi).",
+          "meaningRu": "Внутренняя сферическая отражающая поверхность, собирающая параллельные лучи в действительном фокусе (телескоп, фара, солнечная печь).",
           "en": "Concave mirror",
           "ru": "Вогнутое сферическое зеркало"
         },
@@ -385,6 +585,7 @@
           "symbol": "F = −|R|/2 < 0",
           "siUnit": "m",
           "meaning": "Parallel nurlarni sochib, doimo kichraygan to‘g‘ri mavhum tasvir va keng ko‘rish maydoni beruvchi tashqi sferik sirt.",
+          "meaningRu": "Внешняя сферическая отражающая поверхность, рассеивающая параллельные лучи и всегда дающая уменьшенное прямое мнимое изображение с широким полем зрения.",
           "en": "Convex mirror",
           "ru": "Выпуклое сферическое зеркало"
         }
@@ -392,120 +593,188 @@
       "formula": {
         "latex": "F = \\frac{R}{2}, \\qquad \\frac{1}{F} = \\frac{1}{d} + \\frac{1}{f} = \\frac{2}{R}, \\qquad \\Gamma = \\frac{H}{h} = \\frac{|f|}{d}, \\qquad h_{\\min} = \\frac{H_{\\text{odam}}}{2}",
         "description": "Sferik ko‘zgu fokusi, ko‘zgu tenglamasi, chiziqli kattalashtirish va yassi ko‘zgu qoidasi.",
+        "descriptionRu": "Фокусное расстояние сферического зеркала, уравнение зеркала, линейное увеличение и правило плоского зеркала.",
         "variables": [
           {
             "symbol": "R (+botiq, −qavariq)",
-            "meaning": "Sferik ko‘zguning egrilik radiusi (C markazgacha masofa R = 2F)"
+            "meaning": "Sferik ko‘zguning egrilik radiusi (C markazgacha masofa R = 2F)",
+            "meaningRu": "Радиус кривизны сферического зеркала (расстояние до центра кривизны C равно R = 2F)"
           },
           {
             "symbol": "f > 0 (ko‘zgu oldida)",
-            "meaning": "Linzadan farqli ravishda ko‘zguda HAQIQIY tasvir ko‘zguning OLD tomonida (buyum tomonda!) hosil bo‘ladi!"
+            "meaning": "Linzadan farqli ravishda ko‘zguda HAQIQIY tasvir ko‘zguning OLD tomonida (buyum tomonda!) hosil bo‘ladi!",
+            "meaningRu": "В отличие от линзы, в зеркале ДЕЙСТВИТЕЛЬНОЕ изображение формируется ПЕРЕД зеркалом (со стороны предмета!)"
           },
           {
             "symbol": "f < 0 (ko‘zgu ortida)",
-            "meaning": "Mavhum to‘g‘ri tasvir ko‘zgu sirti ORTIDA yotadi"
+            "meaning": "Mavhum to‘g‘ri tasvir ko‘zgu sirti ORTIDA yotadi",
+            "meaningRu": "Мнимое прямое изображение расположено ЗА поверхностью зеркала"
           }
         ]
       },
       "workedExamples": [
         {
           "title": "1-masala (Standart): Botiq sferik ko‘zguda haqiqiy tasvir va kattalashtirish",
+          "titleRu": "Задача 1 (Стандарт): Действительное изображение и увеличение в вогнутом сферическом зеркале",
           "problem": "Egrilik radiusi R = 24 sm bo‘lgan botiq sferik ko‘zgudan d = 36 sm masofada balandligi h = 4 sm bo‘lgan sham turibdi. Ko‘zguning fokus masofasini, tasvirgacha masofani va tasvir balandligini toping.",
+          "problemRu": "Перед вогнутым сферическим зеркалом с радиусом кривизны R = 24 см на расстоянии d = 36 см стоит свеча высотой h = 4 см. Найдите фокусное расстояние зеркала, расстояние до изображения и высоту изображения.",
           "given": "R = +24 sm; d = 36 sm; h = 4 sm",
+          "givenRu": "R = +24 см; d = 36 см; h = 4 см",
           "formulaLatex": "F = \\frac{R}{2}, \\qquad \\frac{1}{f} = \\frac{1}{F} - \\frac{1}{d}, \\qquad H = h\\frac{|f|}{d}",
           "solutionSteps": [
             "Botiq ko‘zgu fokus masofasi: F = R / 2 = +24 / 2 = +12 sm.",
             "Ko‘zgu formulasidan: 1/f = 1/12 − 1/36 = (3 − 1) / 36 = 2 / 36 = 1 / 18 ⇒ f = +18 sm (f > 0, demak ko‘zgu oldida haqiqiy, teskari tasvir).",
             "Chiziqli kattalashtirish Γ = 18 / 36 = 0,5; tasvir balandligi H = 0,5 · 4 sm = 2 sm."
           ],
-          "answer": "F = 12 sm; f = 18 sm (haqiqiy, teskari); H = 2 sm"
+          "solutionStepsRu": [
+            "Фокусное расстояние вогнутого зеркала: F = R / 2 = +24 / 2 = +12 см.",
+            "Из формулы зеркала: 1/f = 1/12 − 1/36 = (3 − 1) / 36 = 2 / 36 = 1 / 18 ⇒ f = +18 см (f > 0, значит перед зеркалом получается действительное перевёрнутое изображение).",
+            "Линейное увеличение Γ = 18 / 36 = 0,5; высота изображения H = 0,5 · 4 см = 2 см."
+          ],
+          "answer": "F = 12 sm; f = 18 sm (haqiqiy, teskari); H = 2 sm",
+          "answerRu": "F = 12 см; f = 18 см (действительное, перевёрнутое); H = 2 см"
         },
         {
           "title": "2-masala (Milliy sertifikat): Avtomobilning qavariq yon ko‘zgusi",
+          "titleRu": "Задача 2 (Национальный сертификат): Выпуклое боковое зеркало автомобиля",
           "problem": "Avtomobilning qavariq yon ko‘zgusining egrilik radiusi |R| = 80 sm ga teng. Ko‘zgudan d = 3,6 m orqada ketayotgan yuk mashinasining mavhum tasviri ko‘zgudan qanday masofada ko‘rinadi va necha marta kichraygan bo‘ladi?",
+          "problemRu": "Радиус кривизны выпуклого бокового зеркала автомобиля равен |R| = 80 см. На каком расстоянии от зеркала наблюдается мнимое изображение грузовика, едущего на расстоянии d = 3,6 m позади зеркала, и во сколько раз оно уменьшено?",
           "given": "R = −80 sm = −0,8 m; d = 3,6 m",
+          "givenRu": "R = −80 см = −0,8 m; d = 3,6 m",
           "formulaLatex": "F = \\frac{R}{2} = -0{,}4\\text{ m}, \\qquad \\frac{1}{f} = \\frac{1}{F} - \\frac{1}{d}, \\qquad \\Gamma = \\frac{|f|}{d}",
           "solutionSteps": [
             "Qavariq ko‘zgu uchun fokus manfiy: F = −0,8 / 2 = −0,4 m.",
             "1/f = −1/0,4 − 1/3,6 = −9/3,6 − 1/3,6 = −10/3,6 ⇒ f = −0,36 m = −36 sm (ko‘zgu ortida 36 sm masofada mavhum to‘g‘ri tasvir).",
             "Kattalashtirish Γ = 0,36 / 3,6 = 0,1 (10 marta kichraygan ko‘ringani uchun haydovchiga uzoqdagidek tuyuladi — oynadagi ogohlantirish sababi aynan shu!)."
           ],
-          "answer": "|f| = 36 sm (mavhum, to‘g‘ri); Γ = 0,1 (10 marta kichraygan)"
+          "solutionStepsRu": [
+            "Для выпуклого зеркала фокусное расстояние отрицательно: F = −0,8 / 2 = −0,4 m.",
+            "1/f = −1/0,4 − 1/3,6 = −9/3,6 − 1/3,6 = −10/3,6 ⇒ f = −0,36 m = −36 см (мнимое прямое изображение на расстоянии 36 см за зеркалом).",
+            "Увеличение Γ = 0,36 / 3,6 = 0,1 (поскольку изображение уменьшено в 10 раз, грузовик кажется водителю дальше, чем есть на самом деле — именно поэтому на зеркале размещают предупреждение!)."
+          ],
+          "answer": "|f| = 36 sm (mavhum, to‘g‘ri); Γ = 0,1 (10 marta kichraygan)",
+          "answerRu": "|f| = 36 см (мнимое, прямое); Γ = 0,1 (уменьшено в 10 раз)"
         }
       ],
       "visual": {
         "kind": "optics",
         "simKind": "spherical_mirror_lab",
         "title": "Sferik ko‘zguda bosh optik o‘qqa parallel nur (→ F) va qutb nuri (α = β) kesishishidan tasvir hosil bo‘lishi",
+        "titleRu": "Построение изображения в сферическом зеркале с помощью луча, параллельного главной оси (→ F), и луча через полюс (α = β)",
         "caption": "Linzadan farqli ravishda ko‘zgu nurlarni o‘tkazmay qaytaradi: shu sababli botiq ko‘zgudagi haqiqiy tasvir (f > 0) ko‘zgu oldida, mavhum tasvir (f < 0) esa ko‘zgu ortida yotadi!",
+        "captionRu": "В отличие от линзы, зеркало не пропускает лучи, а отражает их: поэтому действительное изображение (f > 0) в вогнутом зеркале лежит перед зеркалом, а мнимое (f < 0) — за зеркалом!",
         "altText": "Sferik ko‘zgu yoyi, F fokus va C = 2F egrilik markazi hamda buyumdan qaytgan ikki tayanch nurning kesishishi",
+        "altTextRu": "Дуга сферического зеркала, фокус F, центр кривизны C = 2F и пересечение двух опорных лучей, отражённых от предмета",
         "callouts": [
           {
             "symbol": "F = R / 2",
             "label": "Fokus egrilik radiusining qoq yarmida",
-            "valueHint": "Shisha sindirish ko‘rsatkichi n ga bog‘liq EMAS!"
+            "labelRu": "Фокус расположен ровно на половине радиуса кривизны",
+            "valueHint": "Shisha sindirish ko‘rsatkichi n ga bog‘liq EMAS!",
+            "valueHintRu": "НЕ зависит от показателя преломления n стекла!"
           },
           {
             "symbol": "d = F (botiq)",
             "label": "Projektor va avtomobil farasi rejimi",
-            "valueHint": "Lampochka fokusda tursa parallel dasta chiqadi"
+            "labelRu": "Режим прожектора и автомобильной фары",
+            "valueHint": "Lampochka fokusda tursa parallel dasta chiqadi",
+            "valueHintRu": "Если лампа в фокусе, выходит параллельный пучок"
           },
           {
             "symbol": "R < 0 (qavariq)",
             "label": "Doim mavhum, to‘g‘ri, kichraygan tasvir",
-            "valueHint": "Keng ko‘rish maydoni (avtomobil yon oynasi)"
+            "labelRu": "Всегда мнимое, прямое, уменьшенное изображение",
+            "valueHint": "Keng ko‘rish maydoni (avtomobil yon oynasi)",
+            "valueHintRu": "Широкое поле зрения (боковое зеркало автомобиля)"
           }
         ]
       },
       "lab": {
         "simKind": "spherical_mirror_lab",
         "title": "Botiq, qavariq va yassi ko‘zgular optik stendi",
+        "titleRu": "Оптический стенд вогнутых, выпуклых и плоских зеркал",
         "goal": "Egrilik radiusi R (+botiq, 0=yassi, −qavariq) va buyum masofasi d ni o‘zgartirib, F = R/2 hamda tasvir turlari almashinishini tekshiring.",
+        "goalRu": "Изменяя радиус кривизны R (+вогнутое, 0=плоское, −выпуклое) и расстояние до предмета d, проверьте соотношение F = R/2 и переходы между видами изображений.",
         "formulaLatex": "F = \\frac{R}{2}, \\qquad f = \\frac{d \\cdot F}{d - F}, \\qquad \\Gamma = \\left|\\frac{f}{d}\\right|",
         "predictionPrompt": "Egrilik radiusi R = +24 sm (fokus F = +12 sm) bo‘lgan botiq ko‘zgu oldidagi buyum d = 36 sm nuqtadan fokus ichiga — d = 8 sm nuqtaga yaqinlashtirilsa, tasvir qanday o‘zgaradi?",
+        "predictionPromptRu": "Если предмет перед вогнутым зеркалом с радиусом кривизны R = +24 см (фокус F = +12 см) переместить из точки d = 36 см внутрь фокусного расстояния — в точку d = 8 см, как изменится изображение?",
         "predictionOptions": [
           "Ko‘zgu oldidagi haqiqiy teskari tasvirdan (f = +18 sm, Γ = 0,5) ko‘zgu ortidagi mavhum, to‘g‘ri va 3 marta kattalashgan tasvirga (f = −24 sm, Γ = 3,0) o‘tadi",
           "Ko‘zgu oldida qolib f = +8 sm va Γ = 1,0 bo‘ladi",
           "Ko‘zgu ortida 3 marta kichraygan mavhum tasvir hosil bo‘ladi",
           "Fokus masofasi F 12 sm dan 4 sm ga kamayadi"
         ],
+        "predictionOptionsRu": [
+          "Перейдёт от действительного перевёрнутого перед зеркалом (f = +18 см, Γ = 0,5) к мнимому, прямому и увеличенному в 3 раза за зеркалом (f = −24 см, Γ = 3,0)",
+          "Останется перед зеркалом при f = +8 см и Γ = 1,0",
+          "Образуется мнимое изображение за зеркалом, уменьшенное в 3 раза",
+          "Фокусное расстояние F уменьшится с 12 см до 4 см"
+        ],
         "correctPredictionIndex": 0,
         "predictionExplanation": "d = 8 sm < F = 12 sm bo‘lganda f = (8 · 12) / (8 − 12) = 96 / (−4) = −24 sm (ko‘zgu ortida mavhum, to‘g‘ri tasvir) va Γ = |−24| / 8 = 3,0 marta kattalashadi!",
+        "predictionExplanationRu": "При d = 8 см < F = 12 см получаем f = (8 · 12) / (8 − 12) = 96 / (−4) = −24 см (мнимое прямое изображение за зеркалом) и увеличение Γ = |−24| / 8 = 3,0 раза!",
         "instructions": [
           "R = +24 sm (botiq, F = 12 sm) da d = 36 sm, d = 24 sm (C = 2F nuqta: f = +24 sm, Γ = 1!) va d = 8 sm nuqtalarni jadvalga yozing.",
           "R = 0 sm (yassi ko‘zgu: f = −d, Γ = 1) hamda R = −24 sm (qavariq ko‘zgu: doim f < 0 va Γ < 1) rejimlarini solishtiring."
         ],
+        "instructionsRu": [
+          "При R = +24 см (вогнутое, F = 12 см) запишите в таблицу значения для d = 36 см, d = 24 см (точка C = 2F: f = +24 см, Γ = 1!) и d = 8 см.",
+          "Сравните режимы R = 0 см (плоское зеркало: f = −d, Γ = 1) и R = −24 см (выпуклое зеркало: всегда f < 0 и Γ < 1)."
+        ],
         "conclusion": "Ko‘zgu fokus masofasi faqat sirt egrilik radiusiga bog‘liq (F = R/2) va rangi turlicha bo‘lgan barcha nurlarni dispersiyasiz bir xil nuqtaga yig‘adi (shu bois ulkan astronomik teleskoplar linzali emas, ko‘zguli — reflektor qilib quriladi!).",
+        "conclusionRu": "Фокусное расстояние зеркала зависит только от радиуса кривизны поверхности (F = R/2) и собирает лучи всех цветов в одной точке без дисперсии (поэтому гигантские астрономические телескопы делают зеркальными — рефлекторами!).",
         "safetyLevel": "safe_home",
-        "safetyNote": "Botiq sferik ko‘zgu Quyosh nurlarini bitta nuqtaga kuchli fokuslaydi — botiq pardoz ko‘zgusini deraza oldida Quyosh nuri tushadigan joyda ochiq qoldirmang (yong‘in xavfi bor!)."
+        "safetyNote": "Botiq sferik ko‘zgu Quyosh nurlarini bitta nuqtaga kuchli fokuslaydi — botiq pardoz ko‘zgusini deraza oldida Quyosh nuri tushadigan joyda ochiq qoldirmang (yong‘in xavfi bor!).",
+        "safetyNoteRu": "Вогнутое сферическое зеркало сильно фокусирует солнечные лучи в одну точку — не оставляйте вогнутое косметическое зеркало открытым у окна под прямыми лучами Солнца (опасность возгорания!)."
       },
       "graphAnalysis": "Botiq ko‘zguda |f(d)| grafigi d = F = R/2 da vertikal asimptotaga ega: d < F sohada ko‘zgu ortidagi mavhum tasvir, d > F sohada esa ko‘zgu oldidagi haqiqiy tasvir tarmog‘i yotadi; d = R = 2F da |f| = d simmetriya nuqtasidan o‘tadi.",
+      "graphAnalysisRu": "У вогнутого зеркала график |f(d)| имеет вертикальную асимптоту при d = F = R/2: в области d < F лежит ветвь мнимых изображений за зеркалом, а при d > F — ветвь действительных изображений перед зеркалом; в точке симметрии d = R = 2F выполняется |f| = d.",
       "practicalActivity": {
         "title": "Oshxona metall qoshig‘ining ichki (botiq) va tashqi (qavariq) sirtlarida tasvirlarni tadqiq etish",
+        "titleRu": "Исследование изображений на внутренней (вогнутой) и внешней (выпуклой) поверхностях металлической ложки",
         "goal": "Yaltiroq zanglamas po‘lat qoshiqning ikki tomonida qavariq va botiq sferik ko‘zgu rejimlarini jonli kuzatish!",
+        "goalRu": "Вживую пронаблюдать режимы выпуклого и вогнутого сферических зеркал на двух сторонах блестящей ложки из нержавеющей стали!",
         "safetyLevel": "safe_home",
         "safetyRules": [
           "Oddiy silliq osh qoshig‘i va xona yorug‘ligidan foydalaning — to‘liq xavfsiz."
+        ],
+        "safetyRulesRu": [
+          "Используйте обычную гладкую столовую ложку при комнатном освещении — опыт полностью безопасен."
         ],
         "measuredQuantities": [
           "Qoshiqning qavariq orqa tomonidagi tasvir yo‘nalishi (to‘g‘ri/teskari)",
           "Botiq ichki tomonidagi uzoq va juda yaqin tasvir o‘zgarishi"
         ],
+        "measuredQuantitiesRu": [
+          "Ориентация изображения на выпуклой тыльной стороне ложки (прямое/перевёрнутое)",
+          "Смена вида изображения на вогнутой внутренней стороне издалека и вблизи"
+        ],
         "steps": [
           "Yaltiroq osh qoshig‘ining tashqi QAVARIQ tomoniga istalgan masofadan qarang: yuzingiz doimo TO‘G‘RI va kichraygan ko‘rinishiga ishonch hosil qiling.",
           "Endi qoshiqning ichki BOTIQ tomoniga 25–30 sm masofadan (d > R) qarang — aksingiz TESKARI bo‘lib turibdi! Qoshiqni burningizga juda yaqin (1–2 sm, d < F) olib kelsangiz aksingiz TO‘G‘RI va kattalashgan holatga aylanishini kuzating."
         ],
-        "expectedOutcome": "Bitta oddiy qoshiqda sferik ko‘zgu nazariyasining barcha 3 ta asosiy rejimi bir daqiqada o‘z isbotini topadi."
+        "stepsRu": [
+          "Посмотрите на внешнюю ВЫПУКЛУЮ сторону блестящей столовой ложки с любого расстояния: убедитесь, что ваше лицо всегда выглядит ПРЯМЫМ и уменьшенным.",
+          "Теперь посмотрите на внутреннюю ВОГНУТУЮ сторону с расстояния 25–30 см (d > R) — ваше отражение ПЕРЕВЁРНУТО! Поднесите ложку совсем близко к носу (1–2 см, d < F) и пронаблюдайте, как отражение становится ПРЯМЫМ и увеличенным."
+        ],
+        "expectedOutcome": "Bitta oddiy qoshiqda sferik ko‘zgu nazariyasining barcha 3 ta asosiy rejimi bir daqiqada o‘z isbotini topadi.",
+        "expectedOutcomeRu": "На одной обычной ложке за одну минуту наглядно подтверждаются все 3 основных режима теории сферических зеркал."
       },
       "commonMistakes": [
         "«Sferik ko‘zgu suvga (n = 1,33) tushirilsa fokus masofasi o‘zgaradi» deb o‘ylash — linzada sinish bo‘lgani uchun suvda F ortadi, ammo KO‘ZGUDA faqat qaytish qonuni (α = β) ishlagani uchun suvda ham, havoda ham F = R / 2 MUTLAQO O‘ZGARMAYDI!",
         "Inson yassi ko‘zguda o‘zini to‘liq ko‘rishi uchun «ko‘zgudan uzoqroqqa orqaga yursa kichik ko‘zgu ham yetadi» deb o‘ylash — o‘xshash uchburchaklardan ko‘zgu balandligi h_min = H / 2 masofa d ga umuman bog‘liq emas!",
         "Odam yassi ko‘zguga 1,5 m/s tezlikda yaqinlashsa «o‘z tasviriga ham 1,5 m/s tezlikda yaqinlashadi» deb olish — tasvir qarama-qarshi tomondan xuddi shunday 1,5 m/s tezlikda kelgani uchun nisbiy yaqinlashish tezligi 2v = 3,0 m/s bo‘ladi!"
       ],
+      "commonMistakesRu": [
+        "Считать, что «если опустить сферическое зеркало в воду (n = 1,33), его фокусное расстояние изменится» — в линзе из-за преломления F в воде возрастает, а в ЗЕРКАЛЕ работает только закон отражения (α = β), поэтому и в воде, и в воздухе F = R / 2 АБСОЛЮТНО НЕ МЕНЯЕТСЯ!",
+        "Думать, что для обзора себя в полный рост «достаточно отойти подальше от маленького плоского зеркала» — из подобия треугольников минимальная высота зеркала h_min = H / 2 вообще не зависит от расстояния d!",
+        "Считать, что если человек подходит к плоскому зеркалу со скоростью 1,5 m/s, то «к своему изображению он тоже приближается со скоростью 1,5 m/s» — поскольку изображение движется навстречу с такой же скоростью 1,5 m/s, относительная скорость сближения равна 2v = 3,0 m/s!"
+      ],
       "flashcards": [
         {
           "id": "fc_phys_06_02_01",
           "front": "Yassi ko‘zguda bo‘yi H bo‘lgan odam o‘zini to‘liq ko‘rishi uchun minimal ko‘zgu balandligi qancha va odam v tezlikda yursa tasvir unga qanday tezlikda yaqinlashadi?",
+          "frontRu": "Какова минимальная высота плоского зеркала, чтобы человек ростом H видел себя в полный рост, и с какой скоростью изображение сближается с ним при его движении к зеркалу со скоростью v?",
           "backUz": "Minimal ko‘zgu balandligi h_min = H / 2 (odamdan ko‘zgugacha masofaga bog‘liq emas!). Odam ko‘zguga v tezlikda yaqinlashsa, tasvir odamning o‘ziga nisbatan 2v tezlikda yaqinlashadi!",
           "backRu": "Минимальная высота зеркала h_min = H / 2 (не зависит от расстояния!). Относительная скорость сближения человека со своим изображением равна 2v!",
           "example": "Bo‘yi 180 sm odam uchun 90 sm balandlikdagi vertikal yassi ko‘zgu yetarli.",
@@ -515,6 +784,7 @@
         {
           "id": "fc_phys_06_02_02",
           "front": "Sferik ko‘zguning fokus masofasi F nimaga teng va ko‘zgu suvga tushirilsa F o‘zgaradimi?",
+          "frontRu": "Чему равно фокусное расстояние F сферического зеркала и изменится ли F при погружении зеркала в воду?",
           "backUz": "F = R / 2 (botiq ko‘zguda +R/2, qavariq ko‘zguda −|R|/2). Ko‘zgu suvga yoki boshqa shaffof suyuqlikka tushirilsa fokus masofasi O‘ZGARMAYDI, chunki qaytish burchagi muhitning n ko‘rsatkichiga bog‘liq emas!",
           "backRu": "F = ± R / 2. При погружении зеркала в воду фокусное расстояние НЕ МЕНЯЕТСЯ (в отличие от линзы)!",
           "example": "Shisha linza suvda fokusini uzaytiradi, sferik ko‘zgu esa F = R/2 ligicha saqlaydi!",
@@ -524,6 +794,7 @@
         {
           "id": "fc_phys_06_02_03",
           "front": "Botiq sferik ko‘zgu oldida buyum C egrilik markazida (d = R = 2F) tursa tasvir qayerda va qanday hosil bo‘ladi?",
+          "frontRu": "Где и какое изображение получится перед вогнутым сферическим зеркалом, если предмет находится в центре кривизны C (d = R = 2F)?",
           "backUz": "Tasvir aynan shu C markazning o‘zida (f = R = 2F), haqiqiy, teskari va buyumga teng o‘lchamda (Γ = 1) hosil bo‘ladi!",
           "backRu": "Изображение формируется в том же центре кривизны C (f = R = 2F) — действительное, перевёрнутое и равное по размеру (Γ = 1)!",
           "example": "1/f = 1/F − 1/(2F) = 1/(2F) ⇒ f = 2F = R.",
@@ -537,11 +808,18 @@
           "tier": "beginner",
           "difficulty": "easy",
           "prompt": "Bo‘yi H = 1,76 m bo‘lgan o‘quvchi vertikal devorga osilgan yassi ko‘zguda o‘zini boshidan oyog‘igacha to‘liq ko‘ra olishi uchun ko‘zguning eng kichik vertikal balandligi necha santimetr bo‘lishi kerak?",
+          "promptRu": "Какой должна быть минимальная вертикальная высота плоского зеркала (в сантиметрах), повешенного на вертикальной стене, чтобы ученик ростом H = 1,76 m мог полностью видеть себя с головы до ног?",
           "options": [
             "88 sm",
             "176 sm",
             "44 sm",
             "132 sm"
+          ],
+          "optionsRu": [
+            "88 см",
+            "176 см",
+            "44 см",
+            "132 см"
           ],
           "correctIndex": 0,
           "explanations": [
@@ -549,6 +827,12 @@
             "176 sm — odamning to‘liq bo‘yi; ko‘zdan oyoq uchigacha boruvchi nur o‘rtadagi nuqtadan qaytgani uchun yarmi kifoya.",
             "44 sm = H / 4 bo‘lsa inson tanasining faqat yarmini ko‘ra oladi.",
             "132 sm = 3H / 4 ortiqcha balandlikdir."
+          ],
+          "explanationsRu": [
+            "Из закона отражения и подобия треугольников минимальная высота плоского зеркала равна половине роста человека: h_min = 176 см / 2 = 88 см.",
+            "176 см — полный рост человека; поскольку луч от носков к глазам отражается на половине высоты, достаточно половины роста.",
+            "При высоте 44 см = H / 4 человек увидит лишь половину своего тела.",
+            "132 см = 3H / 4 — избыточная высота."
           ]
         },
         {
@@ -556,7 +840,14 @@
           "tier": "intermediate",
           "difficulty": "medium",
           "prompt": "Qo‘zg‘almas nuqtaviy yorug‘lik manbai oldida turgan vertikal yassi ko‘zgu o‘z normali bo‘ylab manbadan v = 0,6 m/s tezlik bilan UZOQLASHTIRILMOQDA. Manbaning ko‘zgudagi mavhum tasviri qo‘zg‘almas manbaga nisbatan qanday tezlik bilan uzoqlashadi?",
+          "promptRu": "Вертикальное плоское зеркало, стоящее перед неподвижным точечным источником света, УДАЛЯЮТ от источника вдоль нормали со скоростью v = 0,6 m/s. С какой скоростью мнимое изображение источника удаляется от неподвижного источника?",
           "options": [
+            "1,2 m/s",
+            "0,6 m/s",
+            "0,3 m/s",
+            "0 m/s"
+          ],
+          "optionsRu": [
             "1,2 m/s",
             "0,6 m/s",
             "0,3 m/s",
@@ -568,6 +859,12 @@
             "0,6 m/s — ko‘zguning o‘z harakat tezligi, tasvir undan ikki barobar tez siljiydi.",
             "Tezlik ikkiga bo‘linmaydi, ikkiga ko‘paytiriladi.",
             "Ko‘zgu surilganda simmetriya tekisligi surilgani sababli tasvir joyida qolmaydi."
+          ],
+          "explanationsRu": [
+            "Расстояние от источника до изображения равно L = 2d. Если расстояние d до зеркала увеличивается на 0,6 m каждую секунду, то расстояние 2d до изображения увеличивается со скоростью 2 · 0,6 = 1,2 m/s!",
+            "0,6 m/s — это скорость самого зеркала, а изображение смещается вдвое быстрее.",
+            "Скорость не делится на два, а удваивается.",
+            "При сдвиге зеркала смещается плоскость симметрии, поэтому изображение не остаётся на месте."
           ]
         },
         {
@@ -575,11 +872,18 @@
           "tier": "advanced",
           "difficulty": "medium",
           "prompt": "Egrilik radiusi R = 40 sm bo‘lgan botiq sferik ko‘zgudan d = 30 sm masofada buyum joylashgan. Hosil bo‘lgan haqiqiy tasvir ko‘zgudan qanday f masofada yotadi va chiziqli kattalashtirishi Γ nimaga teng?",
+          "promptRu": "Предмет расположен на расстоянии d = 30 см от вогнутого сферического зеркала с радиусом кривизны R = 40 см. На каком расстоянии f от зеркала находится получившееся действительное изображение и чему равно линейное увеличение Γ?",
           "options": [
             "f = 60 sm ; Γ = 2",
             "f = 120 sm ; Γ = 4",
             "f = 12 sm ; Γ = 0,4",
             "f = 60 sm ; Γ = 0,5"
+          ],
+          "optionsRu": [
+            "f = 60 см ; Γ = 2",
+            "f = 120 см ; Γ = 4",
+            "f = 12 см ; Γ = 0,4",
+            "f = 60 см ; Γ = 0,5"
           ],
           "correctIndex": 0,
           "explanations": [
@@ -587,6 +891,12 @@
             "120 sm egrilik radiusi R = 40 sm ni adashib fokus F o‘rniga (1/40 − 1/30) ishlatish bilan bog‘liq xatodir.",
             "12 sm = (20·30)/(20+30) — bu qavariq (sochuvchi, F = −20 sm) ko‘zgu natijasi!",
             "Γ = f / d = 60 / 30 = 2 bo‘ladi, d / f = 0,5 teskari nisbatdir."
+          ],
+          "explanationsRu": [
+            "Фокусное расстояние вогнутого зеркала F = R / 2 = 40 / 2 = 20 см. Из формулы зеркала 1/f = 1/20 − 1/30 = (3 − 2)/60 = 1/60 ⇒ f = 60 см. Увеличение Γ = f / d = 60 / 30 = 2.",
+            "120 см возникает из-за ошибочной подстановки радиуса кривизны R = 40 см вместо фокусного расстояния F (1/40 − 1/30).",
+            "12 см = (20·30)/(20+30) — это результат для выпуклого (рассеивающего, F = −20 см) зеркала!",
+            "Γ = f / d = 60 / 30 = 2, а d / f = 0,5 — обратное отношение."
           ]
         },
         {
@@ -594,11 +904,18 @@
           "tier": "national_certificate",
           "difficulty": "hard",
           "prompt": "Egrilik radiusi |R| = 60 sm bo‘lgan QAVARIQ sferik ko‘zgudan d = 60 sm masofada balandligi h = 9 sm bo‘lgan buyum turibdi. Hosil bo‘lgan mavhum tasvirning balandligi H ni toping.",
+          "promptRu": "На расстоянии d = 60 см перед ВЫПУКЛЫМ сферическим зеркалом с радиусом кривизны |R| = 60 см стоит предмет высотой h = 9 см. Найдите высоту H получившегося мнимого изображения.",
           "options": [
             "3 sm",
             "4,5 sm",
             "9 sm",
             "27 sm"
+          ],
+          "optionsRu": [
+            "3 см",
+            "4,5 см",
+            "9 см",
+            "27 см"
           ],
           "correctIndex": 0,
           "explanations": [
@@ -606,6 +923,12 @@
             "4,5 sm R = −60 sm ni fokus deb olib f = −30 sm va Γ = 1/2 topishdan chiqadi!",
             "9 sm faqat yassi ko‘zguda yoki botiq ko‘zguning d = R nuqtasida chiqadi.",
             "Qavariq ko‘zgu hech qachon haqiqiy buyumni kattalashtirib (27 sm qilib) ko‘rsatmaydi!"
+          ],
+          "explanationsRu": [
+            "Фокусное расстояние выпуклого зеркала F = −|R| / 2 = −30 см. 1/f = −1/30 − 1/60 = −3/60 = −1/20 ⇒ f = −20 см. Увеличение Γ = |f| / d = 20 / 60 = 1/3 ⇒ H = 9 см / 3 = 3 см.",
+            "4,5 см получается, если принять R = −60 см за фокусное расстояние и получить f = −30 см и Γ = 1/2!",
+            "9 см получается только в плоском зеркале либо в вогнутом зеркале при d = R.",
+            "Выпуклое зеркало никогда не даёт увеличенного изображения (27 см) действительного предмета!"
           ]
         },
         {
@@ -613,11 +936,18 @@
           "tier": "aplus_challenge",
           "difficulty": "hard",
           "prompt": "Fokus masofasi F = 18 sm bo‘lgan botiq sferik ko‘zgu buyumning 3 marta kattalashgan (Γ = 3) TO‘G‘RI (mavhum) tasvirini hosil qildi. Buyum ko‘zgudan qanday d masofada joylashgan va ko‘zgu tiniq suvga (n = 4/3) tushirilsa ko‘zguning fokus masofasi necha santimetr bo‘ladi?",
+          "promptRu": "Вогнутое сферическое зеркало с фокусным расстоянием F = 18 см дало ПРЯМОЕ (мнимое) изображение предмета, увеличенное в 3 раза (Γ = 3). На каком расстоянии d от зеркала находится предмет и каким станет фокусное расстояние зеркала (в сантиметрах), если опустить его в прозрачную воду (n = 4/3)?",
           "options": [
             "d = 12 sm ; suvda ham F = 18 sm (o‘zgarmaydi)",
             "d = 24 sm ; suvda ham F = 18 sm",
             "d = 12 sm ; suvda F = 24 sm bo‘ladi",
             "d = 6 sm ; suvda F = 13,5 sm bo‘ladi"
+          ],
+          "optionsRu": [
+            "d = 12 см ; в воде тоже F = 18 см (не меняется)",
+            "d = 24 см ; в воде тоже F = 18 см",
+            "d = 12 см ; в воде станет F = 24 см",
+            "d = 6 см ; в воде станет F = 13,5 см"
           ],
           "correctIndex": 0,
           "explanations": [
@@ -625,6 +955,12 @@
             "d = 24 sm (> F) da f = +72 sm bo‘lib, Γ = 3 marta kattalashgan HAQIQIY TESKARI tasvir chiqadi (shartda TO‘G‘RI tasvir so‘ralgan!).",
             "Suvda fokus masofasi faqat sinuvchi linzada o‘zgaradi, qaytaruvchi ko‘zguda o‘zgarmaydi!",
             "d = F / 3 = 6 sm da Γ = 1,5 chiqadi."
+          ],
+          "explanationsRu": [
+            "Поскольку прямое изображение мнимое, f = −3d. Из формулы зеркала 1/18 = 1/d − 1/(3d) = 2/(3d) ⇒ 3d = 36 ⇒ d = 12 см (< F). Так как закон отражения не зависит от показателя преломления среды, в воде F = R/2 = 18 см не меняется!",
+            "При d = 24 см (> F) получается f = +72 см — это ДЕЙСТВИТЕЛЬНОЕ ПЕРЕВЁРНУТОЕ изображение с Γ = 3 (а в условии требуется ПРЯМОЕ!).",
+            "В воде фокусное расстояние меняется только у преломляющей линзы, а у отражающего зеркала оно неизменно!",
+            "При d = F / 3 = 6 см увеличение равно Γ = 1,5."
           ]
         }
       ],
@@ -633,11 +969,18 @@
         "tier": "beginner",
         "difficulty": "easy",
         "prompt": "O‘zaro φ = 60° burchak hosil qilib joylashgan ikkita yassi ko‘zgu burchagi bissektrisasida yonib turgan shamning ko‘zgularda jami nechta mavhum tasviri hosil bo‘ladi?",
+        "promptRu": "Сколько всего мнимых изображений горящей свечи, стоящей на биссектрисе угла φ = 60° между двумя плоскими зеркалами, образуется в этих зеркалах?",
         "options": [
           "5 ta",
           "6 ta",
           "4 ta",
           "3 ta"
+        ],
+        "optionsRu": [
+          "5 изображений",
+          "6 изображений",
+          "4 изображения",
+          "3 изображения"
         ],
         "correctIndex": 0,
         "explanations": [
@@ -645,13 +988,24 @@
           "6 ta — aylanadagi jami simmetrik nuqtalar soni, ulardan bittasi buyumning o‘zidir.",
           "φ = 72° burchak bo‘lgandagina 4 ta tasvir chiqadi.",
           "φ = 90° to‘g‘ri burchakli ko‘zgulardagina 3 ta tasvir hosil bo‘ladi."
+        ],
+        "explanationsRu": [
+          "По формуле для угловых зеркал N = (360° / φ) − 1 = (360° / 60°) − 1 = 6 − 1 = 5 изображений (6-я точка — сама свеча!).",
+          "6 — это общее число симметричных точек на окружности, одна из которых — сам предмет.",
+          "4 изображения получаются при угле φ = 72°.",
+          "3 изображения образуются в перпендикулярных зеркалах (φ = 90°)."
         ]
       },
       "summary": [
         "Yassi ko‘zgu buyumga simmetrik mavhum tasvir beradi (|f| = d, Γ = 1); inson o‘zini to‘liq ko‘rishi uchun h_min = H/2 yetarli.",
         "Sferik ko‘zguda fokus F = ±R/2 muhitga bog‘liq emas va 1/F = 1/d + 1/f tenglamasi botiq hamda qavariq ko‘zgularning barcha rejimlarini ifodalaydi."
       ],
+      "summaryRu": [
+        "Плоское зеркало даёт симметричное мнимое изображение (|f| = d, Γ = 1); чтобы видеть себя в полный рост, достаточно зеркала высотой h_min = H/2.",
+        "Фокусное расстояние сферического зеркала F = ±R/2 не зависит от среды, а уравнение 1/F = 1/d + 1/f описывает все режимы вогнутых и выпуклых зеркал."
+      ],
       "nextStepBridge": "Qaytish asosida ishlovchi ko‘zgularni o‘zlashtirdik! Endi yorug‘likni ikki sferik sirtda sindirib yig‘uvchi va sochuvchi yupqa linzalar hamda lupa, mikroskop va teleskop kabi optik asboblarga o‘tamiz!",
+      "nextStepBridgeRu": "Мы освоили зеркала, работающие на отражении! Теперь перейдём к собирающим и рассеивающим тонким линзам, преломляющим свет на двух сферических поверхностях, а также к оптическим приборам — лупе, микроскопу и телескопу!",
       "provenance": [
         "UZBMB Fizika fanidan Milliy sertifikat spetsifikatsiyasi (Yassi va sferik ko‘zgular, tasvir yasash va ko‘zgu formulasi)",
         "OpenStax University Physics Volume 3, Chapter 2.1–2.2: Images Formed by Plane Mirrors and Spherical Mirrors (CC BY 4.0)"
@@ -659,8 +1013,11 @@
     },
     {
       "id": "lesson_phys_06_03",
+      "translationSource": "ai",
       "title": "Yupqa linzalar, linza formulasi hamda optik asboblar (ko‘z, lupa, mikroskop, teleskop)",
+      "titleRu": "Тонкие линзы, формула тонкой линзы и оптические приборы (глаз, лупа, микроскоп, телескоп)",
       "description": "Yig‘uvchi va sochuvchi linzalar, optik kuch D = 1/F, yupqa linza formulasi 1/F = 1/d + 1/f, chiziqli kattalashtirish, ko‘z optikasi va optik asboblar.",
+      "descriptionRu": "Собирающие и рассеивающие линзы, оптическая сила D = 1/F, формула тонкой линзы 1/F = 1/d + 1/f, линейное увеличение, оптика глаза и оптические приборы.",
       "estimatedMinutes": 17,
       "prerequisites": [
         "lesson_phys_06_02"
@@ -670,24 +1027,41 @@
         "Yorug‘likning Snell sinish qonuni (lesson_phys_06_01)",
         "O‘xshash uchburchaklar proporsiyasi va kasrli tenglamalar"
       ],
+      "priorKnowledgeRu": [
+        "Закон преломления света Снеллиуса (lesson_phys_06_01)",
+        "Пропорции подобных треугольников и дробные уравнения"
+      ],
       "objectives": [
         "Linza optik kuchi D = 1/F (dptr) hamda taqab qo‘yilgan linzalar tizimi D = D₁ + D₂ ni hisoblaydi.",
         "Yupqa linza formulasi ±1/|F| = 1/d ± 1/|f| va chiziqli kattalashtirish Γ = H/h = |f|/d yordamida tasvir o‘rni va turini topadi.",
         "Ko‘z optikasi (yaqindan va uzoqdan ko‘rarlik) hamda lupa (Γ = d₀/F), mikroskop va teleskop (Γ = F_ob/F_ok) optik asboblarining ishlash prinsipini hisoblaydi."
       ],
+      "objectivesRu": [
+        "Вычисляет оптическую силу линзы D = 1/F (дптр) и оптическую силу системы сложенных вплотную линз D = D₁ + D₂.",
+        "Определяет положение и вид изображения с помощью формулы тонкой линзы ±1/|F| = 1/d ± 1/|f| и линейного увеличения Γ = H/h = |f|/d.",
+        "Объясняет оптику глаза (близорукость и дальнозоркость) и рассчитывает работу оптических приборов — лупы (Γ = d₀/F), микроскопа и телескопа (Γ = F_об/F_ок)."
+      ],
       "phenomenon": "Qavariq shisha lupa Quyosh nurlarini bitta yorqin nuqtaga yig‘ib qog‘ozni qizdira oladi, kitob ustiga yaqin tutsangiz harflarni ulkan qilib ko‘rsatadi, uzoqdagi daraxtga qarasangiz esa uni teskari aylantirib qo‘yadi! Bitta oddiy shisha linza qanday qilib ham haqiqiy, ham mavhum, ham katta, ham kichik tasvirlarni yarata oladi?",
+      "phenomenonRu": "Выпуклая стеклянная лупа способна собрать солнечные лучи в одну ослепительно яркую точку и нагреть бумагу, при поднесении близко к книге делает буквы огромными, а при взгляде на далёкое дерево переворачивает его вверх ногами! Как одна простая стеклянная линза может создавать и действительные, и мнимые, и увеличенные, и уменьшенные изображения?",
       "explanation": [
         "Ikki sferik sirt bilan chegaralangan shaffof jism **linza** deyiladi (qalinligi egrilik radiuslaridan ancha kichik bo‘lsa — **yupqa linza**). Havoda o‘rtasi chetidan qalin linza **yig‘uvchi** ($F > 0$), o‘rtasi ingichka linza esa **sochuvchi** ($F < 0$) bo‘ladi. Fokus masofasiga teskari kattalik **linzaning optik kuchi**: $D = \\frac{1}{F}$ (bu yerda $F$ ALBATTA **metrda** qo‘yiladi! Birligi **dioptriya**: $1\\text{ dptr} = 1\\text{ m}^{-1}$). Bir-biriga zich taqab qo‘yilgan yupqa linzalar tizimining optik kuchi algebraik qo‘shiladi: $D = D_1 + D_2$.",
         "**Yupqa linza formulasi** (ishoralar qoidasi bilan yagona universal shaklda): $\\frac{1}{F} = \\frac{1}{d} + \\frac{1}{f}$. Bu yerda: yig‘uvchi linzada $F > 0$, sochuvchi linzada $F < 0$; haqiqiy buyum uchun $d > 0$; agar tasvir **haqiqiy** (ekranda tutib bo‘ladigan, nurlarning o‘zi kesishgan) bo‘lsa $f > 0$, agar tasvir **mavhum** (ekranda tutilmaydigan, nurlar davomi kesishgan, to‘g‘ri tasvir) bo‘lsa $f < 0$! **Chiziqli kattalashtirish:** $\\Gamma = \\frac{H}{h} = \\frac{|f|}{d}$.",
         "Tasvir xaritasi va **optik asboblar**: 1) **Sochuvchi linza** ($F < 0$) istalgan $d > 0$ da DOIMO **mavhum, to‘g‘ri va kichraytirilgan** ($\\Gamma < 1$) tasvir beradi! 2) **Yig‘uvchi linza** ($F > 0$): $d > 2F$ da — haqiqiy, teskari, kichraytirilgan (**fotoapparat** va **inson ko‘zi**); $d = 2F$ da — haqiqiy, teskari, o‘ziga teng ($f = 2F,\\; \\Gamma = 1$); $F < d < 2F$ da — haqiqiy, teskari, kattalashtirilgan (**proyektor**); $d < F$ da — **mavhum, to‘g‘ri, kattalashtirilgan** (**lupa**, normal ko‘zning eng yaxshi ko‘rish masofasi $d_0 = 25\\text{ sm}$ uchun burchak kattalashtirishi $\\Gamma_{\\text{lupa}} = \\frac{d_0}{F}$, ko‘z zo‘riqmay cheksizlikka qaraganda; maksimali $\\frac{d_0}{F} + 1$). **Mikroskop** ikki yig‘uvchi linzadan tuzilgan: qisqa fokusli **obyektiv** ($F_{\\text{ob}} < d < 2F_{\\text{ob}}$) buyumning haqiqiy kattalashgan oraliq tasvirini hosil qiladi, **okulyar** esa uni lupa kabi yana kattalashtiradi: $\\Gamma_{\\text{mik}} = \\Gamma_{\\text{ob}} \\cdot \\Gamma_{\\text{ok}} \\approx \\frac{\\Delta \\cdot d_0}{F_{\\text{ob}} F_{\\text{ok}}}$ ($\\Delta$ — optik tubus uzunligi). Uzoq osmon jismlarini kuzatuvchi **teleskop**da esa uzun fokusli obyektiv ($F_{\\text{ob}}$) va qisqa fokusli okulyar ($F_{\\text{ok}}$) fokuslari ustma-ust tushirilib (teleskop uzunligi $L \\approx F_{\\text{ob}} + F_{\\text{ok}}$), burchak kattalashtirishi $\\Gamma_{\\text{tel}} = \\frac{F_{\\text{ob}}}{F_{\\text{ok}}}$ ga teng bo‘ladi! Ko‘z nuqsonlarida yaqindan ko‘rarlik (miopiya) **sochuvchi** ($D < 0$), uzoqdan ko‘rarlik (gipermetropiya) esa **yig‘uvchi** ($D > 0$) ko‘zoynak bilan tuzatiladi."
       ],
+      "explanationRu": [
+        "Прозрачное тело, ограниченное двумя сферическими поверхностями, называется **линзой** (если её толщина много меньше радиусов кривизны — это **тонкая линза**). В воздухе линза, у которой середина толще краёв, является **собирающей** ($F > 0$), а с более тонкой серединой — **рассеивающей** ($F < 0$). Величина, обратная фокусному расстоянию, называется **оптической силой линзы**: $D = \\frac{1}{F}$ (здесь $F$ ОБЯЗАТЕЛЬНО подставляется в **метрах**! Единица измерения — **диоптрия**: $1\\text{ дптр} = 1\\text{ m}^{-1}$). Оптическая сила системы тонких линз, сложенных вплотную друг к другу, равна алгебраической сумме их оптических сил: $D = D_1 + D_2$.",
+        "**Формула тонкой линзы** (в единой универсальной записи с правилом знаков): $\\frac{1}{F} = \\frac{1}{d} + \\frac{1}{f}$. Здесь: для собирающей линзы $F > 0$, для рассеивающей $F < 0$; для действительного предмета $d > 0$; если изображение **действительное** (его можно поймать на экране, пересекаются сами преломлённые лучи), то $f > 0$, а если **мнимое** (на экране не получается, пересекаются продолжения лучей, изображение прямое), то $f < 0$! **Линейное увеличение:** $\\Gamma = \\frac{H}{h} = \\frac{|f|}{d}$.",
+        "Карта изображений и **оптические приборы**: 1) **Рассеивающая линза** ($F < 0$) при любом $d > 0$ ВСЕГДА даёт **мнимое, прямое и уменьшенное** ($\\Gamma < 1$) изображение! 2) **Собирающая линза** ($F > 0$): при $d > 2F$ — действительное, перевёрнутое, уменьшенное (**фотоаппарат** и **глаз человека**); при $d = 2F$ — действительное, перевёрнутое, равное предмету ($f = 2F,\\; \\Gamma = 1$); при $F < d < 2F$ — действительное, перевёрнутое, увеличенное (**проектор**); при $d < F$ — **мнимое, прямое, увеличенное** (**лупа**, для расстояния наилучшего зрения нормального глаза $d_0 = 25\\text{ см}$ угловое увеличение равно $\\Gamma_{\\text{лупы}} = \\frac{d_0}{F}$ при наблюдении без напряжения на бесконечность; максимальное — $\\frac{d_0}{F} + 1$). **Микроскоп** состоит из двух собирающих линз: короткофокусный **объектив** ($F_{\\text{об}} < d < 2F_{\\text{об}}$) формирует действительное увеличенное промежуточное изображение, а **окуляр**, как лупа, увеличивает его ещё раз: $\\Gamma_{\\text{мик}} = \\Gamma_{\\text{об}} \\cdot \\Gamma_{\\text{ок}} \\approx \\frac{\\Delta \\cdot d_0}{F_{\\text{об}} F_{\\text{ок}}}$ ($\\Delta$ — оптическая длина тубуса). В **телескопе** для наблюдения далёких небесных тел совмещают фокусы длиннофокусного объектива ($F_{\\text{об}}$) и короткофокусного окуляра ($F_{\\text{ок}}$) (длина трубы $L \\approx F_{\\text{об}} + F_{\\text{ок}}$), и угловое увеличение равно $\\Gamma_{\\text{тел}} = \\frac{F_{\\text{об}}}{F_{\\text{ок}}}$! Дефекты зрения: близорукость (миопия) корректируется **рассеивающими** очками ($D < 0$), а дальнозоркость (гиперметропия) — **собирающими** ($D > 0$)."
+      ],
       "lawOriginAndLimits": "Yupqa linza formulasi $\\frac{1}{F} = \\frac{1}{d} + \\frac{1}{f}$ linza qalinligi fokus masofasidan juda kichik bo‘lganda hamda bosh optik o‘qqa yaqin va kichik burchak ostida boruvchi (**paraksial**) nurlar uchungina aniq bajariladi. Shuningdek shisha qavariq linza o‘zidan ham optik zichroq suyuqlikka ($n_{\\text{suyuq}} > n_{\\text{linza}}$) tushirilsa, u yig‘uvchidan sochuvchiga aylanib qoladi!",
+      "lawOriginAndLimitsRu": "Формула тонкой линзы $\\frac{1}{F} = \\frac{1}{d} + \\frac{1}{f}$ точна только тогда, когда толщина линзы много меньше фокусного расстояния, а лучи идут близко к главной оптической оси под малыми углами (**параксиальные** лучи). Кроме того, если поместить стеклянную выпуклую линзу в оптически ещё более плотную жидкость ($n_{\\text{жидк}} > n_{\\text{линзы}}$), она превратится из собирающей в рассеивающую!",
       "terms": [
         {
           "term": "Optik kuch",
           "symbol": "D = 1 / F",
           "siUnit": "dptr (m⁻¹)",
           "meaning": "Metrda ifodalangan fokus masofasiga teskari ishorali kattalik; linzaning nurlarni sindirish darajasi.",
+          "meaningRu": "Величина со знаком, обратная фокусному расстоянию в метрах; характеризует преломляющую способность линзы.",
           "en": "Optical power",
           "ru": "Оптическая сила"
         },
@@ -696,6 +1070,7 @@
           "symbol": "f > 0 ; f < 0",
           "siUnit": "m",
           "meaning": "Singan nurlarning bevosita kesishishidan (haqiqiy, ekranga tushadigan) yoki ularning davomi kesishishidan (mavhum) hosil bo‘lgan tasvir.",
+          "meaningRu": "Изображение, образованное непосредственным пересечением преломлённых лучей (действительное, проецируется на экран) или пересечением их продолжений (мнимое).",
           "en": "Real and virtual image",
           "ru": "Действительное и мнимое изображение"
         },
@@ -704,6 +1079,7 @@
           "symbol": "Γ = H/h = |f|/d",
           "siUnit": "—",
           "meaning": "Tasvir chiziqli o‘lchamining buyum chiziqli o‘lchamiga nisbati.",
+          "meaningRu": "Отношение линейного размера изображения к линейному размеру предмета.",
           "en": "Linear magnification",
           "ru": "Линейное увеличение"
         },
@@ -712,6 +1088,7 @@
           "symbol": "d₀ = 25 sm",
           "siUnit": "m",
           "meaning": "Normal inson ko‘zi zo‘riqmasdan mayda detallarni o‘qiy oladigan standart masofa (lupa kattalashtirishi Γ ≈ d₀/F).",
+          "meaningRu": "Стандартное расстояние, на котором нормальный глаз человека без напряжения различает мелкие детали (увеличение лупы Γ ≈ d₀/F).",
           "en": "Least distance of distinct vision",
           "ru": "Расстояние наилучшего зрения"
         }
@@ -719,121 +1096,190 @@
       "formula": {
         "latex": "D = \\frac{1}{F}, \\quad \\frac{1}{F} = \\frac{1}{d} + \\frac{1}{f}, \\quad \\Gamma = \\frac{H}{h} = \\frac{|f|}{d}, \\quad \\Gamma_{\\text{lupa}} = \\frac{d_0}{F}, \\quad \\Gamma_{\\text{mik}} \\approx \\frac{\\Delta \\cdot d_0}{F_{\\text{ob}} F_{\\text{ok}}}, \\quad \\Gamma_{\\text{tel}} = \\frac{F_{\\text{ob}}}{F_{\\text{ok}}}",
         "description": "Linza optik kuchi, yupqa linza tenglamasi va chiziqli kattalashtirish formulalari.",
+        "descriptionRu": "Формулы оптической силы линзы, уравнения тонкой линзы, линейного увеличения и оптических приборов.",
         "variables": [
           {
             "symbol": "d",
-            "meaning": "Buyumdan linza optik markazigacha bo‘lgan masofa (m yoki sm)"
+            "meaning": "Buyumdan linza optik markazigacha bo‘lgan masofa (m yoki sm)",
+            "meaningRu": "Расстояние от предмета до оптического центра линзы (m или см)"
           },
           {
             "symbol": "f",
-            "meaning": "Linzadan tasvirgacha masofa (haqiqiy tasvirda +, mavhum tasvirda − ishora bilan!)"
+            "meaning": "Linzadan tasvirgacha masofa (haqiqiy tasvirda +, mavhum tasvirda − ishora bilan!)",
+            "meaningRu": "Расстояние от линзы до изображения (со знаком + для действительного и − для мнимого!)"
           },
           {
             "symbol": "L = d + f (f > 0)",
-            "meaning": "Buyum va ekrandagi haqiqiy tasvir orasidagi masofa (eng kichik qiymati L_min = 4F!)"
+            "meaning": "Buyum va ekrandagi haqiqiy tasvir orasidagi masofa (eng kichik qiymati L_min = 4F!)",
+            "meaningRu": "Расстояние между предметом и действительным изображением на экране (наименьшее значение L_min = 4F!)"
           }
         ]
       },
       "workedExamples": [
         {
           "title": "1-masala (Standart): Yig‘uvchi linzada haqiqiy tasvir va kattalashtirish",
+          "titleRu": "Задача 1 (Стандарт): Действительное изображение и увеличение в собирающей линзе",
           "problem": "Fokus masofasi F = 20 sm bo‘lgan yig‘uvchi linzadan d = 30 sm masofada balandligi h = 4 sm bo‘lgan buyum joylashgan. Linzaning optik kuchini, tasvirgacha masofani va tasvir balandligini toping.",
+          "problemRu": "На расстоянии d = 30 см от собирающей линзы с фокусным расстоянием F = 20 см расположен предмет высотой h = 4 см. Найдите оптическую силу линзы, расстояние до изображения и высоту изображения.",
           "given": "F = +20 sm = +0,20 m; d = 30 sm; h = 4 sm",
+          "givenRu": "F = +20 см = +0,20 m; d = 30 см; h = 4 см",
           "formulaLatex": "D = \\frac{1}{F}, \\qquad \\frac{1}{f} = \\frac{1}{F} - \\frac{1}{d}, \\qquad H = h\\frac{|f|}{d}",
           "solutionSteps": [
             "Optik kuchni metrda topamiz: D = 1 / 0,20 m = +5 dptr.",
             "Linza formulasidan: 1/f = 1/20 − 1/30 = (3 − 2)/60 = 1/60 ⇒ f = +60 sm (f > 0, demak haqiqiy va teskari tasvir).",
             "Kattalashtirish Γ = 60 / 30 = 2; tasvir balandligi H = 2 · 4 sm = 8 sm."
           ],
-          "answer": "D = +5 dptr; f = 60 sm (haqiqiy, teskari); H = 8 sm"
+          "solutionStepsRu": [
+            "Находим оптическую силу, переведя фокус в метры: D = 1 / 0,20 m = +5 дптр.",
+            "Из формулы тонкой линзы: 1/f = 1/20 − 1/30 = (3 − 2)/60 = 1/60 ⇒ f = +60 см (f > 0, следовательно, изображение действительное и перевёрнутое).",
+            "Увеличение Γ = 60 / 30 = 2; высота изображения H = 2 · 4 см = 8 см."
+          ],
+          "answer": "D = +5 dptr; f = 60 sm (haqiqiy, teskari); H = 8 sm",
+          "answerRu": "D = +5 дптр; f = 60 см (действительное, перевёрнутое); H = 8 см"
         },
         {
           "title": "2-masala (Milliy sertifikat): Sochuvchi linzada mavhum tasvir",
+          "titleRu": "Задача 2 (Национальный сертификат): Мнимое изображение в рассеивающей линзе",
           "problem": "Fokus masofasi |F| = 15 sm bo‘lgan sochuvchi linzadan d = 30 sm masofada buyum turibdi. Tasvir linzadan qancha masofada hosil bo‘ladi va kattalashtirishi nimaga teng?",
+          "problemRu": "Предмет стоит на расстоянии d = 30 см от рассеивающей линзы с фокусным расстоянием |F| = 15 см. На каком расстоянии от линзы образуется изображение и чему равно его увеличение?",
           "given": "F = −15 sm; d = 30 sm",
+          "givenRu": "F = −15 см; d = 30 см",
           "formulaLatex": "\\frac{1}{F} = \\frac{1}{d} + \\frac{1}{f} \\implies \\frac{1}{f} = -\\frac{1}{|F|} - \\frac{1}{d}",
           "solutionSteps": [
             "Sochuvchi linza uchun F = −15 sm olamiz: 1/f = −1/15 − 1/30 = −3/30 = −1/10.",
             "Demak f = −10 sm (minus ishora tasvir mavhum va buyum tomonda 10 sm masofada ekanini bildiradi).",
             "Kattalashtirish: Γ = |f| / d = 10 / 30 = 1/3 (3 marta kichraytirilgan, to‘g‘ri tasvir)."
           ],
-          "answer": "|f| = 10 sm (mavhum, to‘g‘ri); Γ = 1/3"
+          "solutionStepsRu": [
+            "Для рассеивающей линзы берём F = −15 см: 1/f = −1/15 − 1/30 = −3/30 = −1/10.",
+            "Отсюда f = −10 см (знак минус показывает, что изображение мнимое и лежит по ту же сторону, что и предмет, в 10 см от линзы).",
+            "Увеличение: Γ = |f| / d = 10 / 30 = 1/3 (прямое изображение, уменьшенное в 3 раза)."
+          ],
+          "answer": "|f| = 10 sm (mavhum, to‘g‘ri); Γ = 1/3",
+          "answerRu": "|f| = 10 см (мнимое, прямое); Γ = 1/3"
         }
       ],
       "visual": {
         "kind": "optics",
         "simKind": "thin_lens_optics",
         "title": "Yupqa linzada 3 ta tayanch nur yordamida tasvir yasash geometriyasi",
+        "titleRu": "Геометрия построения изображения в тонкой линзе с помощью 3 опорных лучей",
         "caption": "1) Bosh optik o‘qqa parallel nur singach fokus F orqali o‘tadi; 2) Optik markaz O orqali o‘tgan nur sinmaydi; 3) Old fokus orqali kelgan nur bosh o‘qqa parallel chiqadi.",
+        "captionRu": "1) Луч, параллельный главной оптической оси, после преломления проходит через фокус F; 2) луч через оптический центр O не преломляется; 3) луч через передний фокус выходит параллельно главной оси.",
         "altText": "Yig‘uvchi linza bosh optik o‘qi, F va 2F nuqtalari hamda uchta asosiy nur kesishishidan tasvir hosil bo‘lishi",
+        "altTextRu": "Главная оптическая ось собирающей линзы, точки F и 2F и построение изображения пересечением трёх основных лучей",
         "callouts": [
           {
             "symbol": "d = 2F → f = 2F",
             "label": "Simmetrik nuqta (Γ = 1)",
-            "valueHint": "Haqiqiy tasvir uchun buyum-ekran min masofasi 4F!"
+            "labelRu": "Симметричная точка (Γ = 1)",
+            "valueHint": "Haqiqiy tasvir uchun buyum-ekran min masofasi 4F!",
+            "valueHintRu": "Мин. расстояние предмет–экран для действительного изображения равно 4F!"
           },
           {
             "symbol": "0 < d < F (F > 0)",
             "label": "Lupa rejimi: mavhum kattalashgan tasvir",
-            "valueHint": "f < 0, tasvir to‘g‘ri bo‘ladi"
+            "labelRu": "Режим лупы: мнимое увеличенное изображение",
+            "valueHint": "f < 0, tasvir to‘g‘ri bo‘ladi",
+            "valueHintRu": "f < 0, изображение получается прямым"
           },
           {
             "symbol": "F < 0 (sochuvchi)",
             "label": "Doim mavhum va kichraygan tasvir",
-            "valueHint": "Yaqindan ko‘rarlik ko‘zoynagida ishlatiladi"
+            "labelRu": "Всегда мнимое и уменьшенное изображение",
+            "valueHint": "Yaqindan ko‘rarlik ko‘zoynagida ishlatiladi",
+            "valueHintRu": "Применяется в очках при близорукости"
           }
         ]
       },
       "lab": {
         "simKind": "thin_lens_optics",
         "title": "Optik skameyka: yig‘uvchi va sochuvchi yupqa linzalar stendi",
+        "titleRu": "Оптическая скамья: стенд собирающих и рассеивающих тонких линз",
         "goal": "Fokus masofasi F (+yig‘uvchi, −sochuvchi) va buyum masofasi d ni surib, haqiqiy/mavhum tasvir o‘tishlarini hamda D optik kuchni tekshiring.",
+        "goalRu": "Изменяя фокусное расстояние F (+собирающая, −рассеивающая) и расстояние до предмета d, проверьте переходы между действительными и мнимыми изображениями, а также оптическую силу D.",
         "formulaLatex": "D = \\frac{100}{F_{\\text{sm}}}, \\qquad f = \\frac{d \\cdot F}{d - F}, \\qquad \\Gamma = \\left|\\frac{f}{d}\\right|",
         "predictionPrompt": "Fokus masofasi F = +12 sm bo‘lgan yig‘uvchi linza oldidagi buyum d = 24 sm (2F) nuqtadan linza tomonga d = 8 sm (d < F) nuqtaga surilsa, tasvir qanday o‘zgaradi?",
+        "predictionPromptRu": "Если предмет перед собирающей линзой с фокусным расстоянием F = +12 см передвинуть из точки d = 24 см (2F) ближе к линзе — в точку d = 8 см (d < F), как изменится изображение?",
         "predictionOptions": [
           "Haqiqiy teskari tasvirdan (f = +24 sm, Γ = 1) mavhum to‘g‘ri va 3 marta kattalashgan tasvirga (f = −24 sm, Γ = 3) o‘tadi",
           "Haqiqiy tasvir bo‘lib qoladi va f = +8 sm ga yaqinlashadi",
           "Tasvir 3 marta kichrayib mavhum bo‘lib qoladi",
           "Tasvir butunlay yo‘qolib cheksizlikda qoladi"
         ],
+        "predictionOptionsRu": [
+          "Перейдёт от действительного перевёрнутого (f = +24 см, Γ = 1) к мнимому прямому, увеличенному в 3 раза (f = −24 см, Γ = 3)",
+          "Останется действительным и приблизится до f = +8 см",
+          "Станет мнимым и уменьшится в 3 раза",
+          "Полностью исчезнет и останется на бесконечности"
+        ],
         "correctPredictionIndex": 0,
         "predictionExplanation": "d = 24 sm = 2F da f = +24 sm (Γ = 1). Buyum fokus ichiga (d = 8 sm < 12 sm) kirganda f = (8·12)/(8−12) = −24 sm (mavhum, lupa rejimi!) va Γ = |−24|/8 = 3 marta kattalashadi!",
+        "predictionExplanationRu": "При d = 24 см = 2F получаем f = +24 см (Γ = 1). Когда предмет попадает внутрь фокуса (d = 8 см < 12 см), имеем f = (8·12)/(8−12) = −24 см (мнимое, режим лупы!) и увеличение Γ = |−24|/8 = 3 раза!",
         "instructions": [
           "F = +12 sm ni o‘rnatib, d = 36 sm (>2F), d = 24 sm (=2F), d = 18 sm (F..2F) va d = 8 sm (<F) nuqtalarida f va Γ ni jadvalga yozing.",
           "F = −12 sm (sochuvchi linza) ga o‘tkazib, d istalgancha o‘zgartirilsa ham f doimo manfiy (mavhum) va Γ < 1 chiqishini tekshiring."
         ],
+        "instructionsRu": [
+          "Установите F = +12 см и запишите в таблицу f и Γ для точек d = 36 см (>2F), d = 24 см (=2F), d = 18 см (F..2F) и d = 8 см (<F).",
+          "Переключите на F = −12 см (рассеивающая линза) и убедитесь, что при любых изменениях d значение f всегда отрицательно (мнимое), а Γ < 1."
+        ],
         "conclusion": "Yig‘uvchi linza d > F da ekranga tushadigan haqiqiy teskari tasvir, d < F da esa kattalashgan mavhum to‘g‘ri tasvir beradi; sochuvchi linza faqat kichraygan mavhum tasvir hosil qiladi.",
+        "conclusionRu": "Собирающая линза при d > F даёт действительное перевёрнутое изображение на экране, а при d < F — увеличенное мнимое прямое изображение; рассеивающая линза всегда даёт уменьшенное мнимое изображение.",
         "safetyLevel": "safe_home",
-        "safetyNote": "Yig‘uvchi linza (lupa yoki musbat ko‘zoynak) orqali HECH QACHON Quyoshga qaramang va Quyosh nurlarini teriga yoki yonuvchan qog‘oz/matoga fokuslab qoldirmang (yong‘in xavfi bor!)."
+        "safetyNote": "Yig‘uvchi linza (lupa yoki musbat ko‘zoynak) orqali HECH QACHON Quyoshga qaramang va Quyosh nurlarini teriga yoki yonuvchan qog‘oz/matoga fokuslab qoldirmang (yong‘in xavfi bor!).",
+        "safetyNoteRu": "НИКОГДА не смотрите на Солнце через собирающую линзу (лупу или плюсовые очки) и не оставляйте сфокусированные солнечные лучи на коже или горючей бумаге/ткани (опасность пожара!)."
       },
       "graphAnalysis": "F > 0 uchun |f(d)| grafigida d = F vertikal asimptota mavjud: buyum fokusga yaqinlashganda tasvir cheksizlikka (|f| → ∞) uzoqlashadi; d → ∞ (uzoq yulduz nurlari) da esa grafik gorizontal asimptota f → F (fokus tekisligiga) intiladi.",
+      "graphAnalysisRu": "На графике |f(d)| при F > 0 имеется вертикальная асимптота d = F: по мере приближения предмета к фокусу изображение удаляется в бесконечность (|f| → ∞); при d → ∞ (лучи далёких звёзд) график стремится к горизонтальной асимптоте f → F (в фокальную плоскость).",
       "practicalActivity": {
         "title": "Uy lupasi (yoki o‘qish ko‘zoynagi) fokus masofasini va optik kuchini topish",
+        "titleRu": "Определение фокусного расстояния и оптической силы домашней лупы (или очков для чтения)",
         "goal": "Uzoqdagi deraza manzarasining oq qog‘ozdagi aniq teskari tasviridan F va D ni o‘lchash.",
+        "goalRu": "Измерить F и D по чёткому перевёрнутому изображению далёкого окна на листе белой бумаги.",
         "safetyLevel": "safe_home",
         "safetyRules": [
           "QUYOSH NURINI FOKUSLAMANG! Faqat xona ichida turib derazadan ko‘rinayotgan uzoq bino yoki shiftdagi chiroq tasviridan foydalaning.",
           "Shisha linzani tushirib sindirishdan ehtiyot bo‘ling."
         ],
+        "safetyRulesRu": [
+          "НЕ ФОКУСИРУЙТЕ СОЛНЕЧНЫЙ СВЕТ! Используйте только изображение далёкого здания за окном или потолочной лампы, находясь внутри комнаты.",
+          "Будьте осторожны, чтобы не уронить и не разбить стеклянную линзу."
+        ],
         "measuredQuantities": [
           "Linzadan oq qog‘oz ekrangacha masofa f ≈ F (sm → m)",
           "Hisoblangan optik kuch D = 1/F (dptr)"
+        ],
+        "measuredQuantitiesRu": [
+          "Расстояние от линзы до бумажного экрана f ≈ F (см → m)",
+          "Вычисленная оптическая сила D = 1/F (дптр)"
         ],
         "steps": [
           "Xona ichida derazaga qarama-qarshi devor oldida oq qog‘oz varaq tuting va uning oldida yig‘uvchi lupani oldinga-orqaga suring.",
           "Qog‘ozda deraza va tashqi daraxtlarning aniq, kichraygan TESKARI tasviri hosil bo‘lgan lahzada linza va qog‘oz orasidagi masofani (d ≫ F bo‘lgani uchun f ≈ F!) o‘lchang va D = 1/F ni hisoblang."
         ],
-        "expectedOutcome": "Masalan, F = 12,5 sm = 0,125 m chiqsa, lupaning optik kuchi D = +8 dptr ekani aniqlanadi."
+        "stepsRu": [
+          "Встаньте в комнате у стены напротив окна, держите белый лист бумаги и плавно перемещайте перед ним собирающую лупу вперёд-назад.",
+          "В момент появления на бумаге резкого уменьшенного ПЕРЕВЁРНУТОГО изображения окна и деревьев измерьте расстояние между линзой и бумагой (так как d ≫ F, то f ≈ F!) и вычислите D = 1/F."
+        ],
+        "expectedOutcome": "Masalan, F = 12,5 sm = 0,125 m chiqsa, lupaning optik kuchi D = +8 dptr ekani aniqlanadi.",
+        "expectedOutcomeRu": "Например, если получилось F = 12,5 см = 0,125 m, то оптическая сила лупы равна D = +8 дптр."
       },
       "commonMistakes": [
         "Fokus masofasi F = 20 sm berilganda optik kuchni D = 1/20 = 0,05 dptr deb topish — dioptriya m⁻¹ birligi bo‘lgani uchun F ALBATTA METRDA (0,20 m ⇒ D = +5 dptr) olinishi shart!",
         "Yig‘uvchi linza «3 marta kattalashgan tasvir berdi» deyilganda faqat haqiqiy tasvirni (f = +3d) ko‘rib, ikkinchi yechim — mavhum lupa rejimini (f = −3d) unutib qo‘yish!",
         "Linzaning yarmini qora qog‘oz bilan to‘sib qo‘ysa «tasvirning yarmi yo‘qolib qoladi» deb o‘ylash — buyumning har bir nuqtasidan linzaning ochiq yarmiga baribir nurlar tushgani uchun tasvir TO‘LIQ hosil bo‘ladi, faqat yorug‘ligi (ravshanligi) 2 marta xiralashadi!"
       ],
+      "commonMistakesRu": [
+        "При F = 20 см вычислять оптическую силу как D = 1/20 = 0,05 дптр — поскольку диоптрия равна m⁻¹, фокусное расстояние F ОБЯЗАТЕЛЬНО нужно перевести в МЕТРЫ (0,20 m ⇒ D = +5 дптр)!",
+        "Если в задаче сказано, что собирающая линза «дала увеличенное в 3 раза изображение», рассматривать только действительное (f = +3d) и забывать о втором решении — мнимом изображении в режиме лупы (f = −3d)!",
+        "Считать, что если закрыть половину линзы чёрной бумагой, то «пропадёт половина изображения» — от каждой точки предмета лучи всё равно попадают на открытую половину линзы, поэтому изображение сохраняется ПОЛНОСТЬЮ, но его яркость уменьшается вдвое!"
+      ],
       "flashcards": [
         {
           "id": "fc_phys_06_03_01",
           "front": "Yupqa linza formulasi va ishoralar qoidasi qanday?",
+          "frontRu": "Как записывается формула тонкой линзы и каково правило знаков в ней?",
           "backUz": "1/F = 1/d + 1/f. Yig‘uvchi linza: F > 0, sochuvchi: F < 0. Haqiqiy tasvir (ekranda): f > 0, mavhum tasvir: f < 0. Optik kuch D = 1 / F(m) [dptr].",
           "backRu": "1/F = 1/d + 1/f. Собирающая: F > 0, рассеивающая: F < 0. Действительное изображение: f > 0, мнимое: f < 0.",
           "example": "F = +25 sm = +0,25 m ⇒ D = +4 dptr.",
@@ -843,6 +1289,7 @@
         {
           "id": "fc_phys_06_03_02",
           "front": "Linzaning yarmini noshaffof ekran bilan berkitib qo‘ysak ekrandagi tasvir qanday o‘zgaradi?",
+          "frontRu": "Как изменится изображение на экране, если закрыть половину линзы непрозрачным экраном?",
           "backUz": "Tasvir o‘lchami ham, shakli ham TO‘LIQ saqlanib qoladi! Faqat linzadan o‘tayotgan yorug‘lik oqimi kamaygani sababli tasvir xiraroq (kamroq yorug‘) bo‘ladi.",
           "backRu": "Изображение остаётся ПОЛНЫМ (не обрезается пополам!), но его яркость уменьшается в 2 раза.",
           "example": "Xuddi ko‘zni qisib qaraganda manzara yarim bo‘lib qolmaganidek!",
@@ -852,6 +1299,7 @@
         {
           "id": "fc_phys_06_03_03",
           "front": "Yaqindan ko‘rarlik va uzoqdan ko‘rarlik ko‘z nuqsonlari qanday linzali ko‘zoynak bilan tuzatiladi?",
+          "frontRu": "Очками с какими линзами корректируют близорукость и дальнозоркость?",
           "backUz": "Yaqindan ko‘rarlikda tasvir to‘r pardadan oldinda yig‘iladi → SOCHUVCHI (D < 0, manfiy) linza kerak. Uzoqdan ko‘rarlikda to‘r parda ortiga tushadi → YIG‘UVCHI (D > 0, musbat) linza kerak.",
           "backRu": "Близорукость корректируется рассеивающей линзой (D < 0), дальнозоркость — собирающей линзой (D > 0).",
           "example": "«−2,5 dptr» ko‘zoynak F = −40 sm fokusli sochuvchi linzadir.",
@@ -865,11 +1313,18 @@
           "tier": "beginner",
           "difficulty": "easy",
           "prompt": "Fokus masofasi F = +25 sm bo‘lgan yig‘uvchi linzaning optik kuchini toping.",
+          "promptRu": "Найдите оптическую силу собирающей линзы с фокусным расстоянием F = +25 см.",
           "options": [
             "+4 dptr",
             "+0,04 dptr",
             "+2,5 dptr",
             "−4 dptr"
+          ],
+          "optionsRu": [
+            "+4 дптр",
+            "+0,04 дптр",
+            "+2,5 дптр",
+            "−4 дптр"
           ],
           "correctIndex": 0,
           "explanations": [
@@ -877,6 +1332,12 @@
             "Santimetrni metrga o‘tkazmasdan 1/25 olinganda 0,04 chiqadi.",
             "F = 40 sm bo‘lgandagina +2,5 dptr chiqardi.",
             "Yig‘uvchi linzaning optik kuchi musbat (+), manfiy ishora sochuvchi linzaga xos."
+          ],
+          "explanationsRu": [
+            "F = +25 см = +0,25 m. D = 1 / F = 1 / 0,25 m = +4 дптр.",
+            "0,04 получается, если подставить 1/25 без перевода сантиметров в метры.",
+            "+2,5 дптр соответствовало бы фокусному расстоянию F = 40 см.",
+            "Оптическая сила собирающей линзы положительна (+), а знак минус характерен для рассеивающей линзы."
           ]
         },
         {
@@ -884,11 +1345,18 @@
           "tier": "intermediate",
           "difficulty": "medium",
           "prompt": "Fokus masofasi F = 12 sm bo‘lgan yig‘uvchi linzadan buyumni qanday d masofada joylashtirganda ekranda buyumga teng o‘lchamdagi (Γ = 1) haqiqiy tasvir hosil bo‘ladi?",
+          "promptRu": "На каком расстоянии d от собирающей линзы с фокусным расстоянием F = 12 см нужно поместить предмет, чтобы на экране получилось действительное изображение, равное по размеру предмету (Γ = 1)?",
           "options": [
             "24 sm",
             "12 sm",
             "6 sm",
             "36 sm"
+          ],
+          "optionsRu": [
+            "24 см",
+            "12 см",
+            "6 см",
+            "36 см"
           ],
           "correctIndex": 0,
           "explanations": [
@@ -896,6 +1364,12 @@
             "d = F = 12 sm da nurlar linzadan parallel chiqib, ekranda tasvir hosil bo‘lmaydi.",
             "d = 6 sm < F da tasvir mavhum va 2 marta kattalashgan bo‘ladi (ekranga tushmaydi).",
             "d = 36 sm = 3F da f = 18 sm bo‘lib, tasvir 2 marta kichraygan chiqadi."
+          ],
+          "explanationsRu": [
+            "Для действительного изображения Γ = f / d = 1 ⇒ f = d. Из формулы линзы 1/12 = 1/d + 1/d = 2/d ⇒ d = 2F = 24 см.",
+            "При d = F = 12 см лучи выходят из линзы параллельным пучком и изображение на экране не образуется.",
+            "При d = 6 см < F изображение мнимое и увеличенное в 2 раза (на экран не проецируется).",
+            "При d = 36 см = 3F получается f = 18 см, и изображение уменьшено в 2 раза."
           ]
         },
         {
@@ -903,7 +1377,14 @@
           "tier": "advanced",
           "difficulty": "medium",
           "prompt": "Fokus masofasi F = 15 sm bo‘lgan yig‘uvchi linzadan (lupadan) d = 10 sm masofada marka joylashgan. Hosil bo‘lgan mavhum tasvirning chiziqli kattalashtirishi Γ ni toping.",
+          "promptRu": "Марка находится на расстоянии d = 10 см от собирающей линзы (лупы) с фокусным расстоянием F = 15 см. Найдите линейное увеличение Γ получившегося мнимого изображения.",
           "options": [
+            "3",
+            "1,5",
+            "0,6",
+            "2"
+          ],
+          "optionsRu": [
             "3",
             "1,5",
             "0,6",
@@ -915,6 +1396,12 @@
             "1,5 = F / d nisbat chiziqli kattalashtirish formulasi emas.",
             "1/f = 1/15 + 1/10 = 5/30 ⇒ f = 6 sm deb ishora adashtirilsa 6/10 = 0,6 chiqadi.",
             "d = 7,5 sm = F/2 bo‘lgandagina Γ = 2 chiqadi."
+          ],
+          "explanationsRu": [
+            "1/f = 1/F − 1/d = 1/15 − 1/10 = (2 − 3)/30 = −1/30 ⇒ f = −30 см. Увеличение Γ = |f| / d = 30 / 10 = 3.",
+            "Отношение 1,5 = F / d не является формулой линейного увеличения.",
+            "При ошибочном знаке 1/f = 1/15 + 1/10 = 5/30 ⇒ f = 6 см получается 6/10 = 0,6.",
+            "Увеличение Γ = 2 получается только при d = 7,5 см = F/2."
           ]
         },
         {
@@ -922,11 +1409,18 @@
           "tier": "national_certificate",
           "difficulty": "hard",
           "prompt": "Optik kuchlari D₁ = +7 dptr va D₂ = −3 dptr bo‘lgan ikkita yupqa linza umumiy bosh optik o‘q bo‘ylab bir-biriga zich taqab qo‘yildi. Hosil bo‘lgan optik tizimning fokus masofasini toping.",
+          "promptRu": "Две тонкие линзы с оптическими силами D₁ = +7 дптр и D₂ = −3 дптр сложили вплотную вдоль общей главной оптической оси. Найдите фокусное расстояние получившейся оптической системы.",
           "options": [
             "+25 sm",
             "+10 sm",
             "−25 sm",
             "+4 sm"
+          ],
+          "optionsRu": [
+            "+25 см",
+            "+10 см",
+            "−25 см",
+            "+4 см"
           ],
           "correctIndex": 0,
           "explanations": [
@@ -934,6 +1428,12 @@
             "+10 sm ishorani inobatga olmay 7 + 3 = 10 dptr deb qo‘shishdan chiqadi.",
             "Yig‘indi optik kuch +4 dptr musbat bo‘lgani uchun tizim yig‘uvchi (+25 sm) bo‘ladi.",
             "+4 — bu dioptriyadagi optik kuch, santimetrdagi fokus masofasi emas."
+          ],
+          "explanationsRu": [
+            "Для сложенных вплотную тонких линз D = D₁ + D₂ = 7 + (−3) = +4 дптр. Фокусное расстояние F = 1 / D = 1 / 4 m = 0,25 m = +25 см.",
+            "+10 см получается при сложении без учёта знака: 7 + 3 = 10 дптр.",
+            "Суммарная оптическая сила +4 дптр положительна, значит система собирающая (+25 см).",
+            "+4 — это оптическая сила в диоптриях, а не фокусное расстояние в сантиметрах."
           ]
         },
         {
@@ -941,11 +1441,18 @@
           "tier": "aplus_challenge",
           "difficulty": "hard",
           "prompt": "Yoritilgan buyum va qo‘zg‘almas ekran orasidagi masofa L = 90 sm ga teng. Ular orasiga fokus masofasi F = 20 sm bo‘lgan yig‘uvchi linzani buyumdan qanday ikki xil masofada qo‘yganda ekranda aniq tasvir hosil bo‘ladi?",
+          "promptRu": "Расстояние между освещённым предметом и неподвижным экраном равно L = 90 см. На каких двух различных расстояниях от предмета нужно поместить между ними собирающую линзу с фокусным расстоянием F = 20 см, чтобы на экране получилось резкое изображение?",
           "options": [
             "30 sm va 60 sm",
             "25 sm va 65 sm",
             "20 sm va 70 sm",
             "45 sm (faqat bitta vaziyatda)"
+          ],
+          "optionsRu": [
+            "30 см и 60 см",
+            "25 см и 65 см",
+            "20 см и 70 см",
+            "45 см (только в одном положении)"
           ],
           "correctIndex": 0,
           "explanations": [
@@ -953,6 +1460,12 @@
             "25 · 65 = 1625 ≠ 1800, demak F = 18,05 sm bo‘lib qolardi.",
             "d = 20 sm = F da tasvir cheksizlikka ketib, 70 sm uzoqlikdagi ekranga tushmaydi.",
             "d = f = 45 sm bo‘lishi uchun F = 22,5 sm (L = 4F) bo‘lishi kerak edi."
+          ],
+          "explanationsRu": [
+            "d + f = 90 и 1/d + 1/f = 1/20 ⇒ (d + f)/(df) = 1/20 ⇒ df = 90 · 20 = 1800. По теореме Виета корнями системы d₁ + d₂ = 90 и d₁·d₂ = 1800 являются 30 см и 60 см!",
+            "25 · 65 = 1625 ≠ 1800, что соответствовало бы F = 18,05 см.",
+            "При d = 20 см = F изображение уходит в бесконечность и не попадает на экран на расстоянии 70 см.",
+            "Единственное положение d = f = 45 см было бы при F = 22,5 см (L = 4F)."
           ]
         }
       ],
@@ -961,11 +1474,18 @@
         "tier": "intermediate",
         "difficulty": "easy",
         "prompt": "Fokus masofasi |F| = 20 sm bo‘lgan sochuvchi linzadan d = 20 sm masofada joylashgan buyumning mavhum tasviri linzadan qancha masofada hosil bo‘ladi?",
+        "promptRu": "На каком расстоянии от рассеивающей линзы с фокусным расстоянием |F| = 20 см образуется мнимое изображение предмета, расположенного на расстоянии d = 20 см от линзы?",
         "options": [
           "10 sm",
           "20 sm",
           "40 sm",
           "Tasvir cheksizlikda"
+        ],
+        "optionsRu": [
+          "10 см",
+          "20 см",
+          "40 см",
+          "Изображение в бесконечности"
         ],
         "correctIndex": 0,
         "explanations": [
@@ -973,13 +1493,24 @@
           "20 sm buyumning o‘z joylashuv masofasidir.",
           "40 sm = 2F yig‘uvchi linzada d = 40 sm bo‘lgandagi haqiqiy tasvir o‘rni.",
           "Tasvir cheksizlikka ketishi faqat yig‘uvchi linzada (F = +20 sm, d = 20 sm) yuz beradi, sochuvchi linzada emas!"
+        ],
+        "explanationsRu": [
+          "Для рассеивающей линзы F = −20 см: 1/f = −1/20 − 1/20 = −2/20 = −1/10 ⇒ f = −10 см, то есть на расстоянии 10 см от линзы.",
+          "20 см — это расстояние до самого предмета.",
+          "40 см = 2F — положение действительного изображения в собирающей линзе при d = 40 см.",
+          "Изображение уходит в бесконечность только в собирающей линзе (F = +20 см, d = 20 см), но не в рассеивающей!"
         ]
       },
       "summary": [
         "Linza optik kuchi D = 1/F (metrda!) dioptriyada o‘lchanadi; zich taqalgan yupqa linzalarning optik kuchlari algebraik qo‘shiladi.",
         "Yupqa linza formulasi 1/F = 1/d + 1/f barcha linza va tasvir turlarini qamrab oladi; chiziqli kattalashtirish Γ = H/h = |f|/d ga teng."
       ],
+      "summaryRu": [
+        "Оптическая сила линзы D = 1/F (в метрах!) измеряется в диоптриях; оптические силы тонких линз, сложенных вплотную, складываются алгебраически.",
+        "Формула тонкой линзы 1/F = 1/d + 1/f охватывает все виды линз и изображений; линейное увеличение равно Γ = H/h = |f|/d."
+      ],
       "nextStepBridge": "Agar tirqish juda toraytirilsa yorug‘lik to‘g‘ri chiziqdan og‘ib, rang-barang yo‘llar hosil qiladi! Keyingi darsda to‘lqin optikasi — interferensiya, difraksiya va dispersiyani o‘rganamiz.",
+      "nextStepBridgeRu": "Если сделать щель очень узкой, свет отклоняется от прямой линии и образует разноцветные полосы! В следующем уроке изучим волновую оптику — интерференцию, дифракцию и дисперсию.",
       "provenance": [
         "UZBMB Fizika fanidan Milliy sertifikat spetsifikatsiyasi (Linzalar, yupqa linza formulasi va optik asboblar)",
         "OpenStax University Physics Volume 3, Chapter 2: Geometric Optics and Image Formation (CC BY 4.0)"
@@ -987,8 +1518,11 @@
     },
     {
       "id": "lesson_phys_06_04",
+      "translationSource": "ai",
       "title": "To‘lqin optikasi: interferensiya, difraksiya va yorug‘lik dispersiyasi",
+      "titleRu": "Волновая оптика: интерференция, дифракция и дисперсия света",
       "description": "Kogerent to‘lqinlar, Yung tajribasi, maksimum va minimum shartlari, yupqa pardalar, difraksion panjara d·sinφ = kλ hamda Nyuton dispersiya hodisasi.",
+      "descriptionRu": "Когерентные волны, опыт Юнга, условия максимума и минимума, тонкие плёнки, дифракционная решётка d·sinφ = kλ и явление дисперсии Ньютона.",
       "estimatedMinutes": 17,
       "prerequisites": [
         "lesson_phys_06_03"
@@ -998,24 +1532,41 @@
         "To‘lqin uzunligi λ va fazalar farqi Δφ = (2π/λ)·Δx (lesson_phys_05_03)",
         "Yorug‘likning muhitda sinishi n = c / v (lesson_phys_06_01)"
       ],
+      "priorKnowledgeRu": [
+        "Длина волны λ и разность фаз Δφ = (2π/λ)·Δx (lesson_phys_05_03)",
+        "Преломление света в среде n = c / v (lesson_phys_06_01)"
+      ],
       "objectives": [
         "Kogerent yorug‘lik to‘lqinlari uchun interferension maksimum (Δ = kλ) va minimum (Δ = (2k+1)λ/2) shartlarini hamda Yung yo‘l kengligi Δy = λL/d ni hisoblaydi.",
         "Difraksion panjara tenglamasi d·sinφ = kλ yordamida spektr burchaklarini va maksimal tartiblar soni (N = 2⌊d/λ⌋ + 1) ni topadi.",
         "Yorug‘lik dispersiyasi (n_binafsha > n_qizil) va kamalak/prizma spektridagi ranglar tartibini tushuntiradi."
       ],
+      "objectivesRu": [
+        "Вычисляет условия интерференционного максимума (Δ = kλ) и минимума (Δ = (2k+1)λ/2) для когерентных световых волн, а также ширину полосы Юнга Δy = λL/d.",
+        "Находит углы спектров и максимальное число порядков (N = 2⌊d/λ⌋ + 1) с помощью уравнения дифракционной решётки d·sinφ = kλ.",
+        "Объясняет дисперсию света (n_фиол > n_кр) и порядок цветов в спектре радуги и призмы."
+      ],
       "phenomenon": "Oddiy shaffof sovun pufagi yoki yomg‘irdan keyingi asfalt ustidagi yupqa moy qatlami hech qanday bo‘yoqsiz tovus patidek kamalak ranglarida tovlanadi; kompakt-disk (CD/DVD) sirtiga tushgan oq chiroq esa kamalak spektriga yoyiladi! Qanday qilib ikkita yorug‘lik nuri qo‘shilib... qorong‘ilikni hosil qilishi mumkin?",
+      "phenomenonRu": "Обычный прозрачный мыльный пузырь или тонкая масляная плёнка на мокром асфальте после дождя без каких-либо красителей переливаются всеми цветами радуги, словно павлинье перо; а белый свет на поверхности компакт-диска (CD/DVD) раскладывается в радужный спектр! Как два световых луча, сложившись вместе, могут создать... темноту?",
       "explanation": [
         "Chastotalari aynan teng va fazalar farqi vaqt bo‘yicha o‘zgarmas bo‘lgan to‘lqinlar **kogerent to‘lqinlar** deyiladi. Ikki kogerent yorug‘lik to‘lqini fazoda ustma-ust tushganda energiyaning barqaror qayta taqsimlanib, yorug‘ va qorong‘i yo‘llar hosil bo‘lishi **interferensiya**dir (Tomas Yung, 1801). Agar ikki to‘lqinning **optik yo‘llar farqi** $\\Delta$ butun sonli to‘lqin uzunligiga teng bo‘lsa — **maksimum** (yorug‘lik kuchayadi): $\\Delta = k\\lambda$ ($k = 0, \\pm 1, \\pm 2, \\dots$); toq sonli yarim to‘lqin uzunligiga teng bo‘lsa — **minimum** (yorug‘lik + yorug‘lik = qorong‘ilik!): $\\Delta = (2k + 1)\\frac{\\lambda}{2}$. Yung ikki tirqishli tajribasida ekrandagi qo‘shni maksimumlar orasi (interferension yo‘l kengligi): $\\Delta y = \\frac{\\lambda L}{d}$.",
         "To‘lqinlarning to‘siq va tor tirqishlarni aylanib o‘tib, geometrik soya sohasiga og‘ishi **difraksiya** deyiladi (Gyuygens–Frenel prinsipi) va to‘siq o‘lchami $d \\sim \\lambda$ bo‘lganda kuchli namoyon bo‘ladi. Minglab teng masofali parallel tirqishlardan iborat **difraksion panjara**ning davri $d = \\frac{l}{N} = \\frac{1}{N_0}$ ($N_0$ — birlik uzunlikdagi chiziqlar soni). Normal tushuvchi nur uchun panjara bosh maksimumlari sharti: $d\\sin\\varphi = k\\lambda$. $\\sin\\varphi \\le 1$ bo‘lgani uchun eng yuqori tartib $k_{\\max} = \\lfloor d / \\lambda \\rfloor$, ekrandagi jami maksimumlar soni esa (markaziy $k = 0$ bilan birga) $N_{\\text{jami}} = 2k_{\\max} + 1$ ga teng!",
         "Muhit sindirish ko‘rsatkichi $n$ ning yorug‘lik chastotasi (to‘lqin uzunligi) ga bog‘liqligi **yorug‘lik dispersiyasi** deyiladi (Isaak Nyuton, 1666). Oq yorug‘lik shisha prizmadan o‘tganda 7 ta spektr rangiga ajraladi (**qizil, zarg‘aldoq, sariq, yashil, havo rang, ko‘k, binafsha**): qizil nurning to‘lqin uzunligi eng katta ($\\lambda_{\\text{qiz}} \\approx 760\\text{ nm}$), shishada tezligi eng katta va sindirish ko‘rsatkichi eng kichik bo‘lgani uchun **eng kam og‘adi**; binafsha nur ($\\lambda_{\\text{bin}} \\approx 380\\text{ nm}$) esa **eng ko‘p sinadi** ($n_{\\text{bin}} > n_{\\text{qiz}}$)!"
       ],
+      "explanationRu": [
+        "Волны с одинаковыми частотами и постоянной во времени разностью фаз называются **когерентными волнами**. Устойчивое перераспределение энергии в пространстве при наложении двух когерентных световых волн с образованием чередующихся светлых и тёмных полос называется **интерференцией** (Томас Юнг, 1801). Если **оптическая разность хода** $\\Delta$ двух волн равна целому числу длин волн, наблюдается **максимум** (усиление света): $\\Delta = k\\lambda$ ($k = 0, \\pm 1, \\pm 2, \\dots$); если нечётному числу полуволн — **минимум** (свет + свет = темнота!): $\\Delta = (2k + 1)\\frac{\\lambda}{2}$. В двухщелевом опыте Юнга расстояние между соседними максимумами на экране (ширина интерференционной полосы) равно: $\\Delta y = \\frac{\\lambda L}{d}$.",
+        "Огибание волнами препятствий и узких щелей с проникновением в область геометрической тени называется **дифракцией** (принцип Гюйгенса — Френеля) и ярко проявляется, когда размер препятствия соизмерим с длиной волны ($d \\sim \\lambda$). Период **дифракционной решётки**, состоящей из тысяч равноотстоящих параллельных штрихов, равен $d = \\frac{l}{N} = \\frac{1}{N_0}$ ($N_0$ — число штрихов на единицу длины). При нормальном падении луча условие главных максимумов решётки имеет вид: $d\\sin\\varphi = k\\lambda$. Поскольку $\\sin\\varphi \\le 1$, наибольший порядок равен $k_{\\max} = \\lfloor d / \\lambda \\rfloor$, а общее число максимумов на экране (включая центральный $k = 0$) составляет $N_{\\text{всего}} = 2k_{\\max} + 1$!",
+        "Зависимость показателя преломления среды $n$ от частоты (длины волны) света называется **дисперсией света** (Исаак Ньютон, 1666). Проходя через стеклянную призму, белый свет раскладывается на 7 спектральных цветов (**красный, оранжевый, жёлтый, зелёный, голубой, синий, фиолетовый**): у красного луча наибольшая длина волны ($\\lambda_{\\text{кр}} \\approx 760\\text{ nm}$), наибольшая скорость в стекле и наименьший показатель преломления, поэтому он **отклоняется меньше всего**; фиолетовый же луч ($\\lambda_{\\text{фиол}} \\approx 380\\text{ nm}$) **преломляется сильнее всего** ($n_{\\text{фиол}} > n_{\\text{кр}}$)!"
+      ],
       "lawOriginAndLimits": "Ikki mustaqil oddiy cho‘g‘lanma lampa yorug‘ligi barqaror interferensiya manzarasini bermaydi, chunki ulardagi atomlar bir-biridan mustaqil tasodifiy fazalarda nurlanadi (nokogerent!). Barqaror interferensiya olish uchun yoki bitta manbadan chiqqan to‘lqin ikkiga ajratiladi (Yung tirqishlari, yupqa parda), yoki lazer kogerent nurlanishidan foydalaniladi.",
+      "lawOriginAndLimitsRu": "Свет от двух независимых обычных ламп накаливания не даёт устойчивой интерференционной картины, так как атомы в них излучают независимо друг от друга со случайными фазами (некогерентно!). Для получения устойчивой интерференции либо разделяют волну от одного источника на две части (щели Юнга, тонкая плёнка), либо используют когерентное излучение лазера.",
       "terms": [
         {
           "term": "Interferensiya",
           "symbol": "Δ = kλ ; (2k+1)λ/2",
           "siUnit": "m",
           "meaning": "Kogerent to‘lqinlar qo‘shilganda fazoda maksimum va minimum intensivlik sohalarining barqaror hosil bo‘lishi.",
+          "meaningRu": "Устойчивое образование областей максимальной и минимальной интенсивности в пространстве при сложении когерентных волн.",
           "en": "Interference",
           "ru": "Интерференция"
         },
@@ -1024,6 +1575,7 @@
           "symbol": "d·sinφ = kλ",
           "siUnit": "m",
           "meaning": "To‘lqinlarning tor to‘siqlarni aylanib o‘tishi hamda davriy tirqishlar tizimida o‘tkir spektral maksimumlar hosil bo‘lishi.",
+          "meaningRu": "Огибание волнами узких препятствий, а также формирование резких спектральных максимумов системой периодических щелей.",
           "en": "Diffraction and diffraction grating",
           "ru": "Дифракция и дифракционная решётка"
         },
@@ -1032,6 +1584,7 @@
           "symbol": "n = n(λ)",
           "siUnit": "—",
           "meaning": "Modda sindirish ko‘rsatkichining yorug‘lik chastotasi (to‘lqin uzunligi) ga bog‘liqligi va oq nurning spektrga ajralishi.",
+          "meaningRu": "Зависимость показателя преломления вещества от частоты (длины волны) света и разложение белого света в спектр.",
           "en": "Dispersion of light",
           "ru": "Дисперсия света"
         },
@@ -1040,6 +1593,7 @@
           "symbol": "λ = λ₀ / n",
           "siUnit": "nm",
           "meaning": "Yorug‘lik n sindirish ko‘rsatkichli muhitga kirganda chastota saqlanib, to‘lqin uzunligining n marta qisqarishi.",
+          "meaningRu": "Уменьшение длины световой волны в n раз при входе света в среду с показателем преломления n при неизменной частоте.",
           "en": "Wavelength in medium",
           "ru": "Длина волны в среде"
         }
@@ -1047,120 +1601,188 @@
       "formula": {
         "latex": "\\Delta_{\\max} = k\\lambda, \\quad \\Delta_{\\min} = (2k+1)\\frac{\\lambda}{2}, \\quad \\Delta y = \\frac{\\lambda L}{d}, \\quad d\\sin\\varphi = k\\lambda, \\quad \\lambda = \\frac{\\lambda_0}{n}",
         "description": "Interferensiya maksimum/minimum shartlari, Yung yo‘l kengligi va difraksion panjara formulasi.",
+        "descriptionRu": "Условия интерференционных максимумов и минимумов, ширина полосы Юнга и формула дифракционной решётки.",
         "variables": [
           {
             "symbol": "d = 1 / N₀",
-            "meaning": "Difraksion panjara davri (masalan, 1 mm da 500 chiziq bo‘lsa d = 10⁻³ m / 500 = 2·10⁻⁶ m)"
+            "meaning": "Difraksion panjara davri (masalan, 1 mm da 500 chiziq bo‘lsa d = 10⁻³ m / 500 = 2·10⁻⁶ m)",
+            "meaningRu": "Период дифракционной решётки (например, при 500 штрихах на 1 mm: d = 10⁻³ m / 500 = 2·10⁻⁶ m)"
           },
           {
             "symbol": "k = 0, 1, 2, ...",
-            "meaning": "Interferension yoki difraksion spektr maksimumi tartibi"
+            "meaning": "Interferension yoki difraksion spektr maksimumi tartibi",
+            "meaningRu": "Порядок интерференционного или дифракционного спектрального максимума"
           },
           {
             "symbol": "1 nm = 10⁻⁹ m",
-            "meaning": "Optik to‘lqin uzunliklarining asosiy birligi (ko‘rinadigan spektr: 380–760 nm)"
+            "meaning": "Optik to‘lqin uzunliklarining asosiy birligi (ko‘rinadigan spektr: 380–760 nm)",
+            "meaningRu": "Основная единица оптических длин волн (видимый спектр: 380–760 nm)"
           }
         ]
       },
       "workedExamples": [
         {
           "title": "1-masala (Standart): Yung ikki tirqishli tajribasida yo‘l kengligi",
+          "titleRu": "Задача 1 (Стандарт): Ширина полосы в двухщелевом опыте Юнга",
           "problem": "Yung tajribasida ikki tirqish orasidagi masofa d = 0,25 mm, tirqishlardan ekrangacha masofa L = 1,5 m ga teng. Tirqishlar λ = 500 nm yashil monoxromatik nur bilan yoritilganda ekrandagi qo‘shni yorug‘ yo‘llar orasi Δy ni toping.",
+          "problemRu": "В опыте Юнга расстояние между двумя щелями d = 0,25 mm, а расстояние от щелей до экрана L = 1,5 m. Щели освещаются зелёным монохроматическим светом с длиной волны λ = 500 nm. Найдите расстояние Δy между соседними светлыми полосами на экране.",
           "given": "d = 2,5·10⁻⁴ m; L = 1,5 m; λ = 5·10⁻⁷ m",
+          "givenRu": "d = 2,5·10⁻⁴ m; L = 1,5 m; λ = 5·10⁻⁷ m",
           "formulaLatex": "\\Delta y = \\frac{\\lambda L}{d}",
           "solutionSteps": [
             "Barcha kattaliklarni SI (metr) ga o‘tkazamiz: λ = 500·10⁻⁹ = 5·10⁻⁷ m, d = 0,25·10⁻³ = 2,5·10⁻⁴ m.",
             "Formulaga qo‘yamiz: Δy = (5·10⁻⁷ · 1,5) / (2,5·10⁻⁴) = 2 · 1,5 · 10⁻³ = 3·10⁻³ m = 3 mm."
           ],
-          "answer": "Δy = 3 mm"
+          "solutionStepsRu": [
+            "Переводим все величины в СИ (метры): λ = 500·10⁻⁹ = 5·10⁻⁷ m, d = 0,25·10⁻³ = 2,5·10⁻⁴ m.",
+            "Подставляем в формулу: Δy = (5·10⁻⁷ · 1,5) / (2,5·10⁻⁴) = 2 · 1,5 · 10⁻³ = 3·10⁻³ m = 3 mm."
+          ],
+          "answer": "Δy = 3 mm",
+          "answerRu": "Δy = 3 mm"
         },
         {
           "title": "2-masala (Milliy sertifikat): Difraksion panjara davri va eng katta tartib",
+          "titleRu": "Задача 2 (Национальный сертификат): Период дифракционной решётки и максимальный порядок",
           "problem": "Har 1 mm uzunligida N₀ = 500 ta chizig‘i bo‘lgan difraksion panjaraga λ = 600 nm to‘lqin uzunlikli lazer nuri normal tushmoqda. 1-tartibli maksimum sin(φ₁) qiymatini va panjara hosil qiladigan eng katta maksimum tartibi k_max ni toping.",
+          "problemRu": "На дифракционную решётку, имеющую N₀ = 500 штрихов на каждый 1 mm длины, нормально падает лазерный луч с длиной волны λ = 600 nm. Найдите значение sin(φ₁) для максимума 1-го порядка и наибольший порядок максимума k_max, даваемого решёткой.",
           "given": "N₀ = 500 mm⁻¹; λ = 6·10⁻⁷ m",
+          "givenRu": "N₀ = 500 mm⁻¹; λ = 6·10⁻⁷ m",
           "formulaLatex": "d = \\frac{1\\text{ mm}}{500}, \\qquad d\\sin\\varphi_1 = 1\\cdot\\lambda, \\qquad k_{\\max} = \\left\\lfloor\\frac{d}{\\lambda}\\right\\rfloor",
           "solutionSteps": [
             "Panjara davrini topamiz: d = 10⁻³ m / 500 = 2·10⁻⁶ m = 2000 nm.",
             "1-tartibli maksimum uchun: sin(φ₁) = λ / d = 600 nm / 2000 nm = 0,3.",
             "sin(φ) ≤ 1 shartidan k ≤ d / λ = 2000 / 600 = 3,33 ⇒ butun qismini olsak k_max = 3 (jami maksimumlar soni esa 2·3 + 1 = 7 ta!)."
           ],
-          "answer": "sin(φ₁) = 0,3; k_max = 3 (jami 7 ta maksimum)"
+          "solutionStepsRu": [
+            "Находим период решётки: d = 10⁻³ m / 500 = 2·10⁻⁶ m = 2000 nm.",
+            "Для максимума 1-го порядка: sin(φ₁) = λ / d = 600 nm / 2000 nm = 0,3.",
+            "Из условия sin(φ) ≤ 1 следует k ≤ d / λ = 2000 / 600 = 3,33 ⇒ взяв целую часть, получаем k_max = 3 (а всего наблюдается 2·3 + 1 = 7 максимумов!)."
+          ],
+          "answer": "sin(φ₁) = 0,3; k_max = 3 (jami 7 ta maksimum)",
+          "answerRu": "sin(φ₁) = 0,3; k_max = 3 (всего 7 максимумов)"
         }
       ],
       "visual": {
         "kind": "optics",
         "simKind": "double_slit_interference",
         "title": "Yung ikki tirqishli tajribasida kogerent to‘lqinlar qo‘shilishi va I(y) intensivlik yo‘llari",
+        "titleRu": "Сложение когерентных волн и полосы интенсивности I(y) в двухщелевом опыте Юнга",
         "caption": "Qizil nur (700 nm) kengroq interferension yo‘llar bersa, binafsha nur (400 nm) qisqaroq to‘lqin uzunligi tufayli bir-biriga zich joylashgan yo‘llar hosil qiladi.",
+        "captionRu": "Красный свет (700 nm) даёт более широкие интерференционные полосы, а фиолетовый (400 nm) из-за меньшей длины волны образует более густо расположенные полосы.",
         "altText": "S1 va S2 tirqishlardan chiqqan kogerent yorug‘lik to‘lqinlarining ekranda yorug‘ va qorong‘i interferension yo‘llar hosil qilishi",
+        "altTextRu": "Образование светлых и тёмных интерференционных полос на экране при наложении когерентных световых волн из щелей S1 и S2",
         "callouts": [
           {
             "symbol": "Δ = k·λ → Maksimum",
             "label": "To‘lqin o‘rkachi o‘rkachga tushadi",
-            "valueHint": "I_max = 4·I₀ (amplituda 2A ⇒ intensivlik 4 marta!)"
+            "labelRu": "Гребень волны совпадает с гребнем",
+            "valueHint": "I_max = 4·I₀ (amplituda 2A ⇒ intensivlik 4 marta!)",
+            "valueHintRu": "I_max = 4·I₀ (амплитуда 2A ⇒ интенсивность в 4 раза больше!)"
           },
           {
             "symbol": "Δ = (2k+1)λ/2 → Minimum",
             "label": "O‘rkach botiqlikni so‘ndiradi",
-            "valueHint": "Qorong‘i yo‘l: I_min = 0"
+            "labelRu": "Гребень гасит впадину",
+            "valueHint": "Qorong‘i yo‘l: I_min = 0",
+            "valueHintRu": "Тёмная полоса: I_min = 0"
           },
           {
             "symbol": "Prizma vs Panjara",
             "label": "Qizil va binafsha og‘ishi teskari!",
-            "valueHint": "Prizmada binafsha ko‘p og‘adi, panjarada QIZIL ko‘p og‘adi!"
+            "labelRu": "Отклонение красного и фиолетового противоположны!",
+            "valueHint": "Prizmada binafsha ko‘p og‘adi, panjarada QIZIL ko‘p og‘adi!",
+            "valueHintRu": "В призме сильнее отклоняется фиолетовый, в решётке — КРАСНЫЙ!"
           }
         ]
       },
       "lab": {
         "simKind": "double_slit_interference",
         "title": "Yung ikki tirqishli interferensiya spektrometri",
+        "titleRu": "Двухщелевой интерференционный спектрометр Юнга",
         "goal": "Yorug‘lik to‘lqin uzunligi λ (400–700 nm), tirqishlar orasi d (mm) va ekran masofasi L (m) ni o‘zgartirib, Δy = λL/d yo‘l kengligini o‘lchang.",
+        "goalRu": "Изменяя длину волны света λ (400–700 nm), расстояние между щелями d (mm) и расстояние до экрана L (m), измерьте ширину полосы Δy = λL/d.",
         "formulaLatex": "\\Delta y = \\frac{\\lambda L}{d}, \\qquad I(y) = I_{\\max}\\cos^2\\left(\\frac{\\pi d}{\\lambda L}y\\right)",
         "predictionPrompt": "Ekrangacha masofa L = 1,5 m va λ = 550 nm o‘zgarmagan holda tirqishlar orasidagi masofa d = 0,25 mm dan d = 0,50 mm gacha (2 marta) kengaytirilsa, ekrandagi interferension yo‘l kengligi Δy qanday o‘zgaradi?",
+        "predictionPromptRu": "Если при неизменных L = 1,5 m и λ = 550 nm увеличить расстояние между щелями с d = 0,25 mm до d = 0,50 mm (в 2 раза), как изменится ширина интерференционной полосы Δy на экране?",
         "predictionOptions": [
           "2 marta torayadi (3,30 mm dan 1,65 mm ga tushadi — yo‘llar zichlashadi)",
           "2 marta kengayadi (3,30 mm dan 6,60 mm ga chiqadi)",
           "O‘zgarmaydi, chunki to‘lqin uzunligi λ o‘zgarmadi",
           "4 marta torayadi"
         ],
+        "predictionOptionsRu": [
+          "Сузится в 2 раза (уменьшится с 3,30 mm до 1,65 mm — полосы станут гуще)",
+          "Расширится в 2 раза (увеличится с 3,30 mm до 6,60 mm)",
+          "Не изменится, так как длина волны λ осталась прежней",
+          "Сузится в 4 раза"
+        ],
         "correctPredictionIndex": 0,
         "predictionExplanation": "Δy = λL / d formulasida tirqishlar orasi d maxrajda joylashgan: d 2 marta oshganda yo‘llar kengligi Δy 2 marta qisqarib, yo‘llar ekranda zichlashadi!",
+        "predictionExplanationRu": "В формуле Δy = λL / d расстояние между щелями d стоит в знаменателе: при увеличении d в 2 раза ширина полос Δy уменьшается в 2 раза, и полосы на экране располагаются плотнее!",
         "instructions": [
           "λ = 550 nm, d = 0,25 mm, L = 1,5 m holatida Δy = 3,30 mm ni jadvalga yozing.",
           "d = 0,50 mm ga ko‘tarib Δy = 1,65 mm ga torayishini, so‘ng λ ni 400 nm (binafsha) dan 700 nm (qizil) gacha surib yo‘llar rang va kenglik o‘zgarishini kuzating."
         ],
+        "instructionsRu": [
+          "При λ = 550 nm, d = 0,25 mm, L = 1,5 m запишите в таблицу Δy = 3,30 mm.",
+          "Увеличьте d до 0,50 mm, чтобы увидеть сужение до Δy = 1,65 mm, а затем меняйте λ от 400 nm (фиолетовый) до 700 nm (красный), наблюдая изменение цвета и ширины полос."
+        ],
         "conclusion": "Interferension yo‘l kengligi Δy to‘lqin uzunligi λ ga to‘g‘ri va tirqishlar orasi d ga teskari proporsional; aynan shu usul bilan Yung ilk bor yorug‘lik to‘lqin uzunligini o‘lchagan!",
+        "conclusionRu": "Ширина интерференционной полосы Δy прямо пропорциональна длине волны λ и обратно пропорциональна расстоянию между щелями d; именно этим методом Юнг впервые измерил длину световой волны!",
         "safetyLevel": "safe_home",
-        "safetyNote": "Difraksiya tajribalarida quyoshga qurollanmagan ko‘z bilan qaramang va lazer ishlatilsa nurni ko‘z sathidan pastda, mat oq devorga yo‘naltiring."
+        "safetyNote": "Difraksiya tajribalarida quyoshga qurollanmagan ko‘z bilan qaramang va lazer ishlatilsa nurni ko‘z sathidan pastda, mat oq devorga yo‘naltiring.",
+        "safetyNoteRu": "В опытах по дифракции не смотрите на Солнце невооружённым глазом, а при работе с лазером направляйте луч ниже уровня глаз на матовую белую стену."
       },
       "graphAnalysis": "Ekrandagi intensivlik taqsimoti I(y) = I_max·cos²(πy / Δy) davriy grafigida har bir maksimum balandligi 4I₀ ga, minimumlar esa 0 ga teng bo‘lib, o‘rtacha intensivlik 2I₀ ni tashkil etadi — demak interferensiyada energiya yo‘qolmaydi, shunchaki qorong‘i yo‘llardan yorug‘ yo‘llarga ko‘chiriladi!",
+      "graphAnalysisRu": "На периодическом графике распределения интенсивности на экране I(y) = I_max·cos²(πy / Δy) высота каждого максимума равна 4I₀, минимумов — 0, а средняя интенсивность составляет 2I₀: энергия при интерференции не исчезает, а лишь перераспределяется из тёмных полос в светлые!",
       "practicalActivity": {
         "title": "CD/DVD disk va sovun pardasida difraksiya hamda interferensiyani kuzatish",
+        "titleRu": "Наблюдение дифракции и интерференции на CD/DVD-диске и мыльной плёнке",
         "goal": "Kundalik buyumlarda yupqa parda interferensiyasi va aks ettiruvchi difraksion panjara spektrini tahlil qilish.",
+        "goalRu": "Проанализировать интерференцию в тонких плёнках и спектр отражающей дифракционной решётки на повседневных предметах.",
         "safetyLevel": "safe_home",
         "safetyRules": [
           "CD/DVD diskdan qaytgan nurni faqat xona chirog‘ida kuzating (Quyosh nuri ko‘zni qamashtiradi).",
           "Sovun eritmasi ko‘zga tegishidan saqlaning."
         ],
+        "safetyRulesRu": [
+          "Наблюдайте свет, отражённый от CD/DVD-диска, только от комнатной лампы (солнечный зайчик ослепляет глаза).",
+          "Избегайте попадания мыльного раствора в глаза."
+        ],
         "measuredQuantities": [
           "CD/DVD sirtida spektr ranglari ketma-ketligi (binafshadan qizilga)",
           "Sovun pufagi qalinligi kamayishi bilan rang yo‘llarining o‘zgarishi"
+        ],
+        "measuredQuantitiesRu": [
+          "Последовательность цветов спектра на поверхности CD/DVD (от фиолетового к красному)",
+          "Изменение цветных полос по мере утончения мыльной плёнки"
         ],
         "steps": [
           "Eski CD yoki DVD diskning yaltiroq tomonini xonadagi oq LED chiroqqa qiya tutib, mikroskopik yo‘lakchalar (d ≈ 1,6 μm — CD, d ≈ 0,74 μm — DVD) hosil qilgan difraksion kamalak spektrini kuzating.",
           "Sim halqada sovun pardasi hosil qilib vertikal tuting: og‘irlik tufayli suyuqlik pastga oqib parda yuqoridan qalinligi xanjar shaklini olganda gorizontal rangli interferension yo‘llar paydo bo‘lishini kuzating!"
         ],
-        "expectedOutcome": "Sovun pardasining eng yuqori qismi λ/4 dan ham yupqalashib ketganda old va orqa sirtlardan qaytgan nurlar qarama-qarshi fazada qo‘shilib, pufak yorilishidan oldin yuqorisi qoramtir («yupqa parda minimumi») bo‘lib ko‘rinadi!"
+        "stepsRu": [
+          "Наклоните блестящую сторону старого CD или DVD-диска к белой комнатной LED-лампе и пронаблюдайте дифракционный радужный спектр, создаваемый микроскопическими дорожками (d ≈ 1,6 μm у CD, d ≈ 0,74 μm у DVD).",
+          "Получите мыльную плёнку на проволочном кольце и держите его вертикально: когда под действием силы тяжести жидкость стечёт вниз и плёнка примет клиновидный профиль, пронаблюдайте появление горизонтальных цветных интерференционных полос!"
+        ],
+        "expectedOutcome": "Sovun pardasining eng yuqori qismi λ/4 dan ham yupqalashib ketganda old va orqa sirtlardan qaytgan nurlar qarama-qarshi fazada qo‘shilib, pufak yorilishidan oldin yuqorisi qoramtir («yupqa parda minimumi») bo‘lib ko‘rinadi!",
+        "expectedOutcomeRu": "Когда самая верхняя часть мыльной плёнки становится тоньше λ/4, лучи, отражённые от передней и задней поверхностей, складываются в противофазе, и перед разрывом верх плёнки кажется тёмным («минимум тонкой плёнки»)!"
       },
       "commonMistakes": [
         "Shisha prizma va difraksion panjarada ranglar og‘ishini bir xil deb o‘ylash — PRIZMADA dispersiya tufayli BINAFSHA eng ko‘p og‘adi (n_bin > n_qiz); DIFRAKSION PANJARADA esa sinφ = kλ/d ga ko‘ra λ eng katta bo‘lgan QIZIL nur eng katta burchakka og‘adi!",
         "Difraksion panjarada k_max = 4 chiqsa «ekranda jami 4 ta yoki 8 ta maksimum bor» deb yozish — markaziy 0-tartibli oq/yorug‘ maksimum ham borligi uchun jami N = 2·k_max + 1 = 9 ta maksimum bo‘ladi!",
         "Yorug‘lik havodan shishaga o‘tganda to‘lqin uzunligi o‘zgarmaydi yoki rangi o‘zgaradi deb o‘ylash — muhitda λ = λ₀ / n marta QISQARADI, ammo inson ko‘zi rangni to‘lqin uzunligiga emas, o‘zgarmas CHASTOTA f ga qarab his etadi!"
       ],
+      "commonMistakesRu": [
+        "Считать, что отклонение цветов в стеклянной призме и дифракционной решётке одинаково — в ПРИЗМЕ из-за дисперсии сильнее всего отклоняется ФИОЛЕТОВЫЙ свет (n_фиол > n_кр); а в ДИФРАКЦИОННОЙ РЕШЁТКЕ по sinφ = kλ/d на наибольший угол отклоняется КРАСНЫЙ луч с наибольшей длиной волны λ!",
+        "Получив для дифракционной решётки k_max = 4, отвечать «всего на экране 4 или 8 максимумов» — из-за центрального белого/яркого максимума нулевого порядка общее число максимумов равно N = 2·k_max + 1 = 9!",
+        "Думать, что при переходе света из воздуха в стекло длина волны не меняется или меняется цвет — в среде длина волны УКОРАЧИВАЕТСЯ в n раз (λ = λ₀ / n), но человеческий глаз воспринимает цвет не по длине волны, а по неизменной ЧАСТОТЕ f!"
+      ],
       "flashcards": [
         {
           "id": "fc_phys_06_04_01",
           "front": "Shisha prizma va difraksion panjarada qizil hamda binafsha nurlardan qaysi biri ko‘proq burchakka og‘adi?",
+          "frontRu": "Какой луч — красный или фиолетовый — отклоняется на больший угол в стеклянной призме, а какой — в дифракционной решётке?",
           "backUz": "Shisha prizmada BINAFSHA nur eng ko‘p og‘adi (n_bin > n_qiz). Difraksion panjarada esa QIZIL nur eng ko‘p og‘adi (sinφ = kλ/d va λ_qiz > λ_bin)!",
           "backRu": "В стеклянной призме сильнее отклоняется ФИОЛЕТОВЫЙ луч, а в дифракционной решётке — КРАСНЫЙ луч!",
           "example": "Ikki spektrning ranglar tartibi bir-biriga teskari joylashadi.",
@@ -1170,6 +1792,7 @@
         {
           "id": "fc_phys_06_04_02",
           "front": "Difraksion panjara tenglamasi va ekranda kuzatiladigan jami bosh maksimumlar soni qanday topiladi?",
+          "frontRu": "Как записывается уравнение дифракционной решётки и как находится общее число главных максимумов, наблюдаемых на экране?",
           "backUz": "d·sinφ = k·λ (bu yerda d = l / N). Eng yuqori tartib k_max = ⌊d / λ⌋, jami maksimumlar soni esa N_jami = 2·k_max + 1 (markaziy k = 0 bilan!).",
           "backRu": "d·sinφ = k·λ. Наибольший порядок k_max = ⌊d / λ⌋, полное число максимумов N = 2·k_max + 1.",
           "example": "d / λ = 4,4 bo‘lsa k_max = 4 va ekranda jami 2·4 + 1 = 9 ta maksimum bor.",
@@ -1179,6 +1802,7 @@
         {
           "id": "fc_phys_06_04_03",
           "front": "Ikki kogerent to‘lqin uchun interferension maksimum va minimum shartlari qanday?",
+          "frontRu": "Каковы условия интерференционного максимума и минимума для двух когерентных волн?",
           "backUz": "Maksimum: Δ = k·λ = 2k·(λ/2) (juft sonli yarim to‘lqin). Minimum: Δ = (2k + 1)·(λ/2) (toq sonli yarim to‘lqin), k = 0, 1, 2, ...",
           "backRu": "Максимум: Δ = k·λ (чётное число полуволн). Минимум: Δ = (2k + 1)·(λ/2) (нечётное число полуволн).",
           "example": "Δ = 2,5·λ bo‘lsa (5 ta yarim to‘lqin — toq!), bu nuqtada minimum (qorong‘ilik) kuzatiladi.",
@@ -1192,11 +1816,18 @@
           "tier": "beginner",
           "difficulty": "easy",
           "prompt": "Ingichka oq yorug‘lik dastasi uchburchakli shisha prizmadan o‘tib kamalak spektriga ajraldi (dispersiya). Qaysi rangdagi nur dastlabki yo‘nalishidan ENG KO‘P burchakka og‘adi?",
+          "promptRu": "Узкий пучок белого света, пройдя через треугольную стеклянную призму, разложился в радужный спектр (дисперсия). Луч какого цвета отклонился от первоначального направления на НАИБОЛЬШИЙ угол?",
           "options": [
             "Binafsha nur",
             "Qizil nur",
             "Yashil nur",
             "Barcha ranglar bir xil burchakka og‘adi"
+          ],
+          "optionsRu": [
+            "Фиолетовый луч",
+            "Красный луч",
+            "Зелёный луч",
+            "Все цвета отклоняются на одинаковый угол"
           ],
           "correctIndex": 0,
           "explanations": [
@@ -1204,6 +1835,12 @@
             "Qizil nurning sindirish ko‘rsatkichi eng kichik bo‘lib, u prizmada ENG KAM og‘adi.",
             "Yashil nur spektrning o‘rta qismida joylashgan.",
             "Prizmada turli ranglar turli tezlikka ega bo‘lgani uchun har xil burchakka og‘adi."
+          ],
+          "explanationsRu": [
+            "Показатель преломления стекла наибольший для фиолетового луча с наименьшей длиной волны и наибольшей частотой (n_фиол > n_кр), поэтому он преломляется сильнее всего.",
+            "У красного луча показатель преломления наименьший, поэтому в призме он отклоняется МЕНЬШЕ всего.",
+            "Зелёный луч занимает среднюю часть спектра.",
+            "Поскольку разные цвета имеют разную скорость в стекле, они отклоняются на разные углы."
           ]
         },
         {
@@ -1211,11 +1848,18 @@
           "tier": "intermediate",
           "difficulty": "medium",
           "prompt": "To‘lqin uzunligi λ = 600 nm bo‘lgan ikki kogerent monoxromatik yorug‘lik nuri ekrandagi A nuqtaga Δ = 1,8 μm optik yo‘llar farqi bilan yetib keldi. A nuqtada nima kuzatiladi?",
+          "promptRu": "Два когерентных монохроматических световых луча с длиной волны λ = 600 nm пришли в точку A экрана с оптической разностью хода Δ = 1,8 μm. Что наблюдается в точке A?",
           "options": [
             "3-tartibli interferension maksimum",
             "3-tartibli interferension minimum",
             "6-tartibli interferension maksimum",
             "Interferension minimum (to‘liq so‘nish)"
+          ],
+          "optionsRu": [
+            "Интерференционный максимум 3-го порядка",
+            "Интерференционный минимум 3-го порядка",
+            "Интерференционный максимум 6-го порядка",
+            "Интерференционный минимум (полное гашение)"
           ],
           "correctIndex": 0,
           "explanations": [
@@ -1223,6 +1867,12 @@
             "Minimum bo‘lishi uchun Δ / λ kasr (0,5; 1,5; 2,5...) chiqishi kerak edi.",
             "6 — yarim to‘lqin uzunliklari soni (6 · λ/2 = 3λ), tartib k esa 3 ga teng.",
             "Juft sonli yarim to‘lqinlarda so‘nish emas, kuchayish yuz beradi."
+          ],
+          "explanationsRu": [
+            "Приведём единицы к одним: Δ = 1,8 μm = 1800 nm. Отношение k = Δ / λ = 1800 / 600 = 3 (целое число!), значит Δ = 3λ, и образуется максимум 3-го порядка.",
+            "Для минимума отношение Δ / λ должно быть полуцелым (0,5; 1,5; 2,5...).",
+            "6 — это число полуволн (6 · λ/2 = 3λ), а порядок максимума k равен 3.",
+            "При чётном числе полуволн происходит не гашение, а усиление."
           ]
         },
         {
@@ -1230,7 +1880,14 @@
           "tier": "advanced",
           "difficulty": "medium",
           "prompt": "Yung ikki tirqishli tajribasida tirqishlar orasi d = 0,3 mm, ekrangacha masofa L = 1,8 m va yorug‘lik to‘lqin uzunligi λ = 550 nm ga teng. Ekrandagi qo‘shni interferension maksimumlar orasidagi masofa Δy ni toping.",
+          "promptRu": "В двухщелевом опыте Юнга расстояние между щелями d = 0,3 mm, расстояние до экрана L = 1,8 m, а длина волны света λ = 550 nm. Найдите расстояние Δy между соседними интерференционными максимумами на экране.",
           "options": [
+            "3,3 mm",
+            "1,1 mm",
+            "9,9 mm",
+            "0,33 mm"
+          ],
+          "optionsRu": [
             "3,3 mm",
             "1,1 mm",
             "9,9 mm",
@@ -1242,6 +1899,12 @@
             "L = 1,8 m ni 3 ga bo‘lganda 0,6 o‘rniga 0,2 olib yuborish 1,1 mm beradi.",
             "3·10⁻⁴ ga bo‘lish o‘rniga ko‘paytirib daraja almashtirilsa 9,9 chiqadi.",
             "Nanometrdan metrga o‘tishda bir o‘nlik daraja yo‘qotilsa 0,33 mm chiqadi."
+          ],
+          "explanationsRu": [
+            "По формуле опыта Юнга: Δy = λ·L / d = (5,5·10⁻⁷ m · 1,8 m) / (3·10⁻⁴ m) = 5,5·10⁻⁷ · 6·10³ = 3,3·10⁻³ m = 3,3 mm.",
+            "1,1 mm получается, если при делении 1,8 m на 3 вместо 0,6 взять 0,2.",
+            "9,9 mm возникает при ошибочном умножении на 3 вместо деления и сдвиге порядка.",
+            "0,33 mm получается при потере одного десятичного порядка при переводе нанометров в метры."
           ]
         },
         {
@@ -1249,7 +1912,14 @@
           "tier": "national_certificate",
           "difficulty": "hard",
           "prompt": "Har 1 mm uzunligida 250 ta tirqishi bo‘lgan difraksion panjaraga to‘lqin uzunligi λ = 500 nm bo‘lgan monoxromatik lazer nuri tik tushmoqda. 4-tartibli difraksion maksimum qanday burchak ostida kuzatiladi?",
+          "promptRu": "На дифракционную решётку, содержащую 250 штрихов на каждый 1 mm длины, перпендикулярно падает монохроматический лазерный свет с длиной волны λ = 500 nm. Под каким углом наблюдается дифракционный максимум 4-го порядка?",
           "options": [
+            "30°",
+            "60°",
+            "45°",
+            "14,5°"
+          ],
+          "optionsRu": [
             "30°",
             "60°",
             "45°",
@@ -1261,6 +1931,12 @@
             "60° sinus 0,5 ni kosinus bilan almashtirishdan chiqadi.",
             "sin45° ≈ 0,707 bu shartga to‘g‘ri kelmaydi.",
             "14,5° = arcsin(0,25) — bu 4-tartibli emas, 2-tartibli maksimum burchagi."
+          ],
+          "explanationsRu": [
+            "Период решётки d = 10⁻³ m / 250 = 4·10⁻⁶ m = 4000 nm. d·sinφ₄ = 4λ ⇒ sinφ₄ = (4 · 500) / 4000 = 0,5 ⇒ φ₄ = 30°.",
+            "60° получается, если перепутать синус 0,5 с косинусом.",
+            "sin45° ≈ 0,707 не удовлетворяет условию задачи.",
+            "14,5° = arcsin(0,25) — это угол для максимума 2-го, а не 4-го порядка."
           ]
         },
         {
@@ -1268,11 +1944,18 @@
           "tier": "aplus_challenge",
           "difficulty": "hard",
           "prompt": "Davri d = 2,2 μm bo‘lgan difraksion panjaraga to‘lqin uzunligi λ = 500 nm bo‘lgan monoxromatik yorug‘lik sirtga normal ravishda tushmoqda. Panjara ortida JAMI nechta bosh difraksion maksimum kuzatiladi?",
+          "promptRu": "На дифракционную решётку с периодом d = 2,2 μm нормально падает монохроматический свет с длиной волны λ = 500 nm. Сколько ВСЕГО главных дифракционных максимумов наблюдается за решёткой?",
           "options": [
             "9 ta",
             "4 ta",
             "8 ta",
             "11 ta"
+          ],
+          "optionsRu": [
+            "9 максимумов",
+            "4 максимума",
+            "8 максимумов",
+            "11 максимумов"
           ],
           "correctIndex": 0,
           "explanations": [
@@ -1280,6 +1963,12 @@
             "4 — bu faqat bir tomondagi eng yuqori tartib k_max, jami maksimumlar soni emas.",
             "8 = 2·4 — markaziy 0-tartibli bosh maksimum hisobga olinmay qolgan.",
             "4,4 ni yuqoriga yaxlitlab 5 deb olish mumkin emas, chunki k = 5 da sinφ = 2500/2200 > 1 bo‘lib qoladi!"
+          ],
+          "explanationsRu": [
+            "Из условия sinφ ≤ 1 имеем k_max = ⌊d / λ⌋ = ⌊2200 nm / 500 nm⌋ = ⌊4,4⌋ = 4. Есть центральный (k = 0) максимум и по 4 симметричных максимума с каждой стороны: N = 2·4 + 1 = 9!",
+            "4 — это лишь наибольший порядок k_max с одной стороны, а не общее число максимумов.",
+            "8 = 2·4 — не учтён центральный главный максимум нулевого порядка.",
+            "Округлять 4,4 вверх до 5 нельзя, так как при k = 5 получается sinφ = 2500/2200 > 1!"
           ]
         }
       ],
@@ -1288,7 +1977,14 @@
         "tier": "beginner",
         "difficulty": "easy",
         "prompt": "Vakuumdagi to‘lqin uzunligi λ₀ = 600 nm bo‘lgan zarg‘aldoq yorug‘lik nuri sindirish ko‘rsatkichi n = 1,5 bo‘lgan shishaga kirganda uning to‘lqin uzunligi necha nanometr bo‘ladi?",
+        "promptRu": "Оранжевый световой луч с длиной волны в вакууме λ₀ = 600 nm входит в стекло с показателем преломления n = 1,5. Чему равна его длина волны в стекле (в нанометрах)?",
         "options": [
+          "400 nm",
+          "900 nm",
+          "600 nm",
+          "300 nm"
+        ],
+        "optionsRu": [
           "400 nm",
           "900 nm",
           "600 nm",
@@ -1300,13 +1996,24 @@
           "λ₀ · n = 900 nm ko‘paytma xato, chunki shishada yorug‘lik sekinlashib to‘lqin qisqaradi.",
           "O‘zgarmaydigan kattalik — chastota f, to‘lqin uzunligi emas.",
           "300 nm faqat n = 2,0 bo‘lgan muhitda chiqadi."
+        ],
+        "explanationsRu": [
+          "В среде частота не меняется, а скорость уменьшается в n раз, поэтому λ = λ₀ / n = 600 / 1,5 = 400 nm.",
+          "Умножение λ₀ · n = 900 nm неверно, так как в стекле свет замедляется и волна укорачивается.",
+          "Неизменной величиной является частота f, а не длина волны.",
+          "300 nm получилось бы только в среде с n = 2,0."
         ]
       },
       "summary": [
         "Kogerent yorug‘lik nurlari qo‘shilganda Δ = kλ nuqtalarda maksimum va Δ = (2k+1)λ/2 nuqtalarda minimum hosil bo‘ladi; Yung tajribasida Δy = λL/d.",
         "Difraksion panjara bosh maksimumlari d·sinφ = kλ shartiga bo‘ysunadi (N_jami = 2⌊d/λ⌋ + 1); shisha prizmada dispersiya tufayli binafsha nur eng ko‘p, qizil nur eng kam og‘adi."
       ],
+      "summaryRu": [
+        "При сложении когерентных световых лучей максимумы возникают при Δ = kλ, а минимумы — при Δ = (2k+1)λ/2; в опыте Юнга Δy = λL/d.",
+        "Главные максимумы дифракционной решётки подчиняются условию d·sinφ = kλ (N_всего = 2⌊d/λ⌋ + 1); в стеклянной призме из-за дисперсии фиолетовый луч отклоняется сильнее всего, а красный — слабее всего."
+      ],
       "nextStepBridge": "Interferensiya va difraksiya yorug‘likning to‘lqin ekanini ko‘rsatdi, lekin u bo‘ylamami yoki ko‘ndalangmi? Optika modulining yakuniy darsida yorug‘likning qutblanishi (Malyus qonuni) va nurlanish spektrlarini o‘rganamiz!",
+      "nextStepBridgeRu": "Интерференция и дифракция доказали, что свет — это волна, но продольная или поперечная? В заключительном уроке модуля оптики изучим поляризацию света (закон Малюса) и спектры излучения!",
       "provenance": [
         "UZBMB Fizika fanidan Milliy sertifikat spetsifikatsiyasi (To‘lqin optikasi: interferensiya, difraksiya va dispersiya)",
         "OpenStax University Physics Volume 3, Chapters 3–4: Interference and Diffraction (CC BY 4.0)"
@@ -1314,8 +2021,11 @@
     },
     {
       "id": "lesson_phys_06_05",
+      "translationSource": "ai",
       "title": "Yorug‘likning qutblanishi (Malyus va Bryuster qonunlari) hamda nurlanish spektrlari",
+      "titleRu": "Поляризация света (законы Малюса и Брюстера) и спектры излучения",
       "description": "Tabiiy va chiziqli qutblangan yorug‘lik, Malyus qonuni I = I₀·cos²θ, Bryuster burchagi tan(α_B) = n₂/n₁ hamda tutash, chiziqli va yo‘l-yo‘l spektrlar.",
+      "descriptionRu": "Естественный и линейно поляризованный свет, закон Малюса I = I₀·cos²θ, угол Брюстера tan(α_B) = n₂/n₁, а также сплошные, линейчатые и полосатые спектры.",
       "estimatedMinutes": 16,
       "prerequisites": [
         "lesson_phys_06_04"
@@ -1325,24 +2035,41 @@
         "Elektromagnit to‘lqinning ko‘ndalangligi E⃗ ⊥ B⃗ ⊥ c⃗ (lesson_phys_05_04)",
         "Snell sinish qonuni va dispersiya (lesson_phys_06_01, 06_03)"
       ],
+      "priorKnowledgeRu": [
+        "Поперечность электромагнитной волны E⃗ ⊥ B⃗ ⊥ c⃗ (lesson_phys_05_04)",
+        "Закон преломления Снеллиуса и дисперсия (lesson_phys_06_01, 06_03)"
+      ],
       "objectives": [
         "Yorug‘likning qutblanishi uning ko‘ndalang to‘lqin ekanining tajribaviy isboti ekanini asoslaydi.",
         "Tabiiy yorug‘likning polyaroiddan o‘tishi (I₁ = I_tab / 2), Malyus qonuni I = I₀·cos²θ va Bryuster qonuni tan(α_B) = n₂/n₁ ni hisoblaydi.",
         "Tutash, chiziqli, yo‘l-yo‘l nurlanish hamda yutilish spektrlarini modda agregat holati bilan moslashtiradi."
       ],
+      "objectivesRu": [
+        "Обосновывает, что поляризация света служит экспериментальным доказательством его поперечности.",
+        "Применяет закон прохождения естественного света через поляроид (I₁ = I_ест / 2), закон Малюса I = I₀·cos²θ и закон Брюстера tan(α_B) = n₂/n₁.",
+        "Сопоставляет сплошные, линейчатые, полосатые спектры излучения и спектры поглощения с агрегатным состоянием вещества."
+      ],
       "phenomenon": "Baliqchilar va haydovchilar taqadigan maxsus polyarizatsion ko‘zoynak suv yoki ho‘l asfalt yuzasidagi ko‘zni qamashtiruvchi yaltiroq shu’lani sehrgarchilikdek olib tashlaydi va suv ostidagi baliqlarni aniq ko‘rsatadi! Shuningdek, 3D kinoteatr ko‘zoynagi va smartfoningizning LCD ekrani ham aynan shu fizik hodisa evaziga tasvir ko‘rsatadi!",
+      "phenomenonRu": "Специальные поляризационные очки, которые носят рыболовы и водители, словно по волшебству убирают ослепляющие блики с поверхности воды или мокрого асфальта и позволяют ясно видеть рыбу под водой! Точно так же очки в 3D-кинотеатре и LCD-экран вашего смартфона создают изображение благодаря тому же физическому явлению!",
       "explanation": [
         "Interferensiya va difraksiya har qanday to‘lqinda (bo‘ylama tovushda ham!) uchraydi, ammo **qutblanish** FAQAT **ko‘ndalang to‘lqinlarga** xos! Quyosh yoki oddiy lampa chiqaradigan **tabiiy yorug‘lik**da $\\vec{E}$ elektr maydon vektori nurga tik tekislikdagi barcha yo‘nalishlarda bir xil ehtimollik bilan tartibsiz tebranadi. Agar tabiiy yorug‘lik maxsus kristal (turmalin yoki polyaroid — **qutblagich**) dan o‘tkazilsa, u faqat bitta o‘q bo‘ylab tebranishni o‘tkazib, **chiziqli (yassi) qutblangan yorug‘lik** hosil qiladi va intensivlik teng yarmiga tushadi: $I_1 = \\frac{1}{2} I_{\\text{tab}}$.",
         "Chiziqli qutblangan $I_0$ intensivlikli nur ikkinchi polyaroid — **analizator**ga tushganda (o‘tkazish o‘qlari orasidagi burchak $\\theta$), faqat $E = E_0\\cos\\theta$ proyeksiya o‘tadi; intensivlik amplituda kvadratiga proporsional ($I \\sim E^2$) bo‘lgani uchun **Malyus qonuni** kelib chiqadi: $I = I_0 \\cos^2\\theta$! $\\theta = 0^\\circ$ da $I = I_0$ (to‘liq o‘tadi), $\\theta = 90^\\circ$ da esa $I = 0$ (yorug‘lik to‘liq to‘siladi!). Shuningdek tabiiy nur dielektrik sirtidan (suv, oyna) qaytganda qisman qutblanadi; agar qaytgan va singan nurlar o‘zaro tik bo‘lsa ($\\alpha_B + \\gamma = 90^\\circ$), qaytgan nur $100\\%$ chiziqli qutblangan bo‘ladi — **Bryuster qonuni**: $\\tan\\alpha_B = \\frac{n_2}{n_1}$.",
         "Moddalarning nurlatadigan elektromagnit to‘lqinlari chastota taqsimoti **spektr** deyiladi: 1) **Tutash spektr** — yuqori haroratgacha qizdirilgan qattiq va suyuq jismlar hamda o‘ta zich plazma (cho‘g‘lanma tola, erigan metall) uzluksiz barcha ranglarni nurlatadi; 2) **Chiziqli spektr** — siyraklashgan **atomar** gaz yoki bug‘ (neon, vodorod, simob bug‘i) faqat o‘sha kimyoviy elementga xos alohida rangli chiziqlarni chiqaradi (atomning «barmoq izi» — **spektral tahlil**!); 3) **Yo‘l-yo‘l spektr** — bir-biriga yaqin joylashgan chiziqlar yo‘laklari bo‘lib, **molekulyar** gazlarga xos. Kirxgof qonuni: atom qaysi to‘lqin uzunliklarini nurlatsa, sovuq gaz holatida oq yorug‘likdan aynan o‘sha chiziqlarni yutib qoladi (**yutilish spektri**, Quyosh spektridagi qora Fraungofer chiziqlari!)."
       ],
+      "explanationRu": [
+        "Интерференция и дифракция наблюдаются у любых волн (даже у продольного звука!), но **поляризация** присуща ТОЛЬКО **поперечным волнам**! В **естественном свете**, излучаемом Солнцем или обычной лампой, вектор напряжённости электрического поля $\\vec{E}$ беспорядочно и равновероятно колеблется во всех направлениях в плоскости, перпендикулярной лучу. Если пропустить естественный свет через специальный кристалл (турмалин или поляроид — **поляризатор**), он пропустит колебания лишь вдоль одной оси, превратив свет в **линейно (плоско-) поляризованный**, а интенсивность уменьшится ровно вдвое: $I_1 = \\frac{1}{2} I_{\\text{ест}}$.",
+        "Когда линейно поляризованный луч интенсивностью $I_0$ падает на второй поляроид — **анализатор** (угол между осями пропускания равен $\\theta$), проходит только проекция $E = E_0\\cos\\theta$; поскольку интенсивность пропорциональна квадрату амплитуды ($I \\sim E^2$), вытекает **закон Малюса**: $I = I_0 \\cos^2\\theta$! При $\\theta = 0^\\circ$ имеем $I = I_0$ (свет проходит полностью), а при $\\theta = 90^\\circ$ получаем $I = 0$ (свет полностью гасится!). Кроме того, естественный свет частично поляризуется при отражении от поверхности диэлектрика (воды, стекла); если отражённый и преломлённый лучи взаимно перпендикулярны ($\\alpha_B + \\gamma = 90^\\circ$), то отражённый луч поляризован линейно на $100\\%$ — **закон Брюстера**: $\\tan\\alpha_B = \\frac{n_2}{n_1}$.",
+        "Распределение излучаемых веществом электромагнитных волн по частотам называется **спектром**: 1) **Сплошной спектр** — нагретые до высокой температуры твёрдые и жидкие тела, а также сверхплотная плазма (нить накаливания, расплавленный металл) непрерывно излучают все цвета; 2) **Линейчатый спектр** — разрежённый **атомарный** газ или пар (неон, водород, пары ртути) излучает отдельные цветные линии, уникальные для данного химического элемента («отпечаток пальца» атома — **спектральный анализ**!); 3) **Полосатый спектр** — полосы из тесно расположенных линий, характерные для **молекулярных** газов. Закон Кирхгофа: холодный газ поглощает из белого света ровно те длины волн, которые сам излучает в нагретом состоянии (**спектр поглощения**, тёмные фраунгоферовы линии в спектре Солнца!)."
+      ],
       "lawOriginAndLimits": "Malyus qonuni $I = I_0\\cos^2\\theta$ faqat tushayotgan nur allaqachon **to‘liq chiziqli qutblangan** bo‘lganda hamda ideal (yutmaydigan) analizator uchun qo‘llanadi! Agar birinchi polyaroidga tabiiy (qutblanmagan) $I_{\\text{tab}}$ nur tushayotgan bo‘lsa, u birinchi polyaroidni qaysi burchakka aylantirmang baribir $\\langle\\cos^2\\theta\\rangle = \\frac{1}{2}$ bo‘yicha $I_1 = \\frac{1}{2}I_{\\text{tab}}$ o‘tkazadi, va faqat ikkinchi polyaroidda $\\cos^2\\theta$ ko‘paytiriladi: $I_2 = \\frac{1}{2}I_{\\text{tab}}\\cos^2\\theta$!",
+      "lawOriginAndLimitsRu": "Закон Малюса $I = I_0\\cos^2\\theta$ применим только в том случае, когда падающий свет уже **полностью линейно поляризован**, и для идеального (непоглощающего) анализатора! Если же на первый поляроид падает естественный (неполяризованный) свет $I_{\\text{ест}}$, то на какой бы угол вы ни поворачивали первый поляроид, по среднему $\\langle\\cos^2\\theta\\rangle = \\frac{1}{2}$ он всё равно пропустит $I_1 = \\frac{1}{2}I_{\\text{ест}}$, и лишь на втором поляроиде появится множитель $\\cos^2\\theta$: $I_2 = \\frac{1}{2}I_{\\text{ест}}\\cos^2\\theta$!",
       "terms": [
         {
           "term": "Chiziqli qutblangan yorug‘lik",
           "symbol": "E⃗ bir tekislikda",
           "siUnit": "W/m²",
           "meaning": "Elektr maydon kuchlanganligi vektori E⃗ faqat bitta tayin tekislikda tebranadigan ko‘ndalang elektromagnit to‘lqin.",
+          "meaningRu": "Поперечная электромагнитная волна, в которой вектор напряжённости электрического поля E⃗ колеблется только в одной определённой плоскости.",
           "en": "Linearly polarized light",
           "ru": "Линейно поляризованный свет"
         },
@@ -1351,6 +2078,7 @@
           "symbol": "I = I₀·cos²θ",
           "siUnit": "W/m²",
           "meaning": "Ideal analizatordan o‘tgan chiziqli qutblangan yorug‘lik intensivligining qutblanish o‘qlari burchagiga bog‘liqlik qonuni.",
+          "meaningRu": "Закон зависимости интенсивности линейно поляризованного света, прошедшего через идеальный анализатор, от угла между осями поляризации.",
           "en": "Malus's law",
           "ru": "Закон Малюса"
         },
@@ -1359,6 +2087,7 @@
           "symbol": "tan(α_B) = n₂/n₁",
           "siUnit": "°",
           "meaning": "Dielektrik sirtidan qaytgan nur to‘liq chiziqli qutblanadigan va singan nurga perpendikulyar bo‘ladigan tushish burchagi.",
+          "meaningRu": "Угол падения на поверхность диэлектрика, при котором отражённый луч полностью линейно поляризован и перпендикулярен преломлённому лучу.",
           "en": "Brewster's angle",
           "ru": "Угол Брюстера"
         },
@@ -1367,6 +2096,7 @@
           "symbol": "λ₁, λ₂, ...",
           "siUnit": "nm",
           "meaning": "O‘zaro bog‘lanmagan uyg‘ongan erkin atomlar (siyrak gaz) chiqaradigan diskret monoxromatik chiziqlar to‘plami.",
+          "meaningRu": "Набор дискретных монохроматических линий, излучаемых свободными возбуждёнными атомами (разрежённым газом), не связанными друг с другом.",
           "en": "Atomic line spectrum",
           "ru": "Линейчатый атомный спектр"
         }
@@ -1374,119 +2104,186 @@
       "formula": {
         "latex": "I_1 = \\frac{1}{2}I_{\\text{tab}}, \\qquad I = I_0\\cos^2\\theta, \\qquad \\tan\\alpha_B = \\frac{n_2}{n_1}, \\qquad \\alpha_B + \\gamma = 90^\\circ",
         "description": "Tabiiy yorug‘likning qutblanishi, Malyus qonuni va Bryuster burchagi munosabatlari.",
+        "descriptionRu": "Соотношения поляризации естественного света, закона Малюса и угла Брюстера.",
         "variables": [
           {
             "symbol": "I_tab",
-            "meaning": "Birinchi qutblagichga tushayotgan tabiiy (qutblanmagan) yorug‘lik intensivligi (W/m²)"
+            "meaning": "Birinchi qutblagichga tushayotgan tabiiy (qutblanmagan) yorug‘lik intensivligi (W/m²)",
+            "meaningRu": "Интенсивность естественного (неполяризованного) света, падающего на первый поляризатор (W/m²)"
           },
           {
             "symbol": "θ",
-            "meaning": "Qutblangan nur E⃗ tebranish yo‘nalishi bilan analizator o‘tkazish o‘qi orasidagi burchak"
+            "meaning": "Qutblangan nur E⃗ tebranish yo‘nalishi bilan analizator o‘tkazish o‘qi orasidagi burchak",
+            "meaningRu": "Угол между направлением колебаний E⃗ поляризованного луча и осью пропускания анализатора"
           },
           {
             "symbol": "α_B",
-            "meaning": "Qaytgan nur 100% qutblanadigan Bryuster tushish burchagi"
+            "meaning": "Qaytgan nur 100% qutblanadigan Bryuster tushish burchagi",
+            "meaningRu": "Угол падения Брюстера, при котором отражённый луч поляризован на 100%"
           }
         ]
       },
       "workedExamples": [
         {
           "title": "1-masala (Standart): Tabiiy yorug‘likning qutblagich va analizatordan o‘tishi",
+          "titleRu": "Задача 1 (Стандарт): Прохождение естественного света через поляризатор и анализатор",
           "problem": "Intensivligi I_tab = 160 W/m² bo‘lgan tabiiy yorug‘lik dastasi ketma-ket o‘rnatilgan ikkita ideal polyaroiddan (qutblagich va analizatordan) o‘tmoqda. Ularning o‘tkazish o‘qlari orasidagi burchak θ = 60° bo‘lsa, chiqishdagi intensivlikni toping.",
+          "problemRu": "Пучок естественного света интенсивностью I_ест = 160 W/m² проходит последовательно через два идеальных поляроида (поляризатор и анализатор). Найдите интенсивность света на выходе, если угол между их осями пропускания равен θ = 60°.",
           "given": "I_tab = 160 W/m²; θ = 60°",
+          "givenRu": "I_ест = 160 W/m²; θ = 60°",
           "formulaLatex": "I_1 = \\frac{I_{\\text{tab}}}{2}, \\qquad I_2 = I_1 \\cos^2\\theta",
           "solutionSteps": [
             "Birinchi polyaroid tabiiy yorug‘likni chiziqli qutblaydi va intensivlikni ikki barobar kamaytiradi: I₁ = 160 / 2 = 80 W/m².",
             "Ikkinchi polyaroid (analizator) uchun Malyus qonunini qo‘llaymiz (cos60° = 0,5): I₂ = 80 · (0,5)² = 80 · 0,25 = 20 W/m²."
           ],
-          "answer": "I₂ = 20 W/m²"
+          "solutionStepsRu": [
+            "Первый поляроид линейно поляризует естественный свет и уменьшает его интенсивность вдвое: I₁ = 160 / 2 = 80 W/m².",
+            "Для второго поляроида (анализатора) применяем закон Малюса (cos60° = 0,5): I₂ = 80 · (0,5)² = 80 · 0,25 = 20 W/m²."
+          ],
+          "answer": "I₂ = 20 W/m²",
+          "answerRu": "I₂ = 20 W/m²"
         },
         {
           "title": "2-masala (Milliy sertifikat): Bryuster burchagi va sinish burchagi",
+          "titleRu": "Задача 2 (Национальный сертификат): Угол Брюстера и угол преломления",
           "problem": "Tabiiy yorug‘lik havodan (n₁ = 1) sindirish ko‘rsatkichi n₂ = √3 bo‘lgan shisha sirtiga qanday tushish burchagi ostida tushganda qaytgan nur to‘liq chiziqli qutblanadi? Bu holda sinish burchagi γ necha gradus bo‘ladi?",
+          "problemRu": "Под каким углом падения естественный свет должен падать из воздуха (n₁ = 1) на поверхность стекла с показателем преломления n₂ = √3, чтобы отражённый луч оказался полностью линейно поляризованным? Чему при этом равен угол преломления γ?",
           "given": "n₁ = 1; n₂ = √3",
+          "givenRu": "n₁ = 1; n₂ = √3",
           "formulaLatex": "\\tan\\alpha_B = \\frac{n_2}{n_1}, \\qquad \\alpha_B + \\gamma = 90^\\circ",
           "solutionSteps": [
             "Bryuster qonunidan: tan(α_B) = √3 / 1 = √3 ⇒ α_B = 60°.",
             "Bryuster burchagida qaytgan va singan nurlar o‘zaro tik bo‘lgani uchun: γ = 90° − 60° = 30°."
           ],
-          "answer": "α_B = 60°; γ = 30°"
+          "solutionStepsRu": [
+            "Из закона Брюстера: tan(α_B) = √3 / 1 = √3 ⇒ α_B = 60°.",
+            "Поскольку при угле Брюстера отражённый и преломлённый лучи взаимно перпендикулярны: γ = 90° − 60° = 30°."
+          ],
+          "answer": "α_B = 60°; γ = 30°",
+          "answerRu": "α_B = 60°; γ = 30°"
         }
       ],
       "visual": {
         "kind": "optics",
         "simKind": "polarization_malus",
         "title": "Tabiiy nurning qutblagichda saralanishi va analizator burchagi θ bo‘yicha Malyus qonuni",
+        "titleRu": "Поляризация естественного луча в поляризаторе и закон Малюса при повороте анализатора на угол θ",
         "caption": "Birinchi panjara faqat vertikal E⃗ tebranishni o‘tkazadi; ikkinchi analizator θ = 90° ga burilganda vertikal tebranish ham kesilib, chiqishda to‘liq qorong‘ilik yuzaga keladi.",
+        "captionRu": "Первая решётка пропускает только вертикальные колебания E⃗; при повороте второго анализатора на θ = 90° вертикальные колебания также отсекаются, и на выходе наступает полная темнота.",
         "altText": "Tabiiy yorug‘likning qutblagich va theta burchakka burilgan analizatordan o‘tish sxemasi",
+        "altTextRu": "Схема прохождения естественного света через поляризатор и анализатор, повёрнутый на угол тета",
         "callouts": [
           {
             "symbol": "Tabiiy → I_tab / 2",
             "label": "1-polyaroidda 50% o‘tadi",
-            "valueHint": "1-polyaroid aylantirilsa ham I₁ o‘zgarmaydi!"
+            "labelRu": "Через 1-й поляроид проходит 50%",
+            "valueHint": "1-polyaroid aylantirilsa ham I₁ o‘zgarmaydi!",
+            "valueHintRu": "Даже при вращении 1-го поляроида I₁ не меняется!"
           },
           {
             "symbol": "I = I₀·cos²θ",
             "label": "Malyus qonuni (qutblangan nur uchun)",
-            "valueHint": "θ = 45° da cos²45° = 0,5 (50%)"
+            "labelRu": "Закон Малюса (для поляризованного луча)",
+            "valueHint": "θ = 45° da cos²45° = 0,5 (50%)",
+            "valueHintRu": "При θ = 45° имеем cos²45° = 0,5 (50%)"
           },
           {
             "symbol": "θ = 90° → I = 0",
             "label": "Kesishtirilgan polyaroidlar",
-            "valueHint": "LCD displey piksellari yorug‘likni shunday boshqaradi"
+            "labelRu": "Скрещённые поляроиды",
+            "valueHint": "LCD displey piksellari yorug‘likni shunday boshqaradi",
+            "valueHintRu": "Именно так пиксели LCD-дисплея управляют светом"
           }
         ]
       },
       "lab": {
         "simKind": "polarization_malus",
         "title": "Malyus qonuni optik polyarimetri",
+        "titleRu": "Оптический поляриметр закона Малюса",
         "goal": "Chiziqli qutblangan nur intensivligi I₀ va analizator burilish burchagi θ (0°–180°) ni o‘zgartirib, I(θ) = I₀·cos²θ qonunini tekshiring.",
+        "goalRu": "Изменяя интенсивность линейно поляризованного луча I₀ и угол поворота анализатора θ (0°–180°), проверьте закон I(θ) = I₀·cos²θ.",
         "formulaLatex": "I(\\theta) = I_0\\cos^2\\theta",
         "predictionPrompt": "Analizatorga I₀ = 100 W/m² intensivlikli chiziqli qutblangan yorug‘lik tushmoqda. Analizator o‘qi θ = 60° burchakka burilganda o‘tgan nur intensivligi necha W/m² bo‘ladi?",
+        "predictionPromptRu": "На анализатор падает линейно поляризованный свет интенсивностью I₀ = 100 W/m². Чему станет равна интенсивность прошедшего луча (в W/m²), если ось анализатора повернуть на угол θ = 60°?",
         "predictionOptions": [
           "25 W/m² (chunki cos60° = 0,5 va cos²60° = 0,25)",
           "50 W/m² (cos60° = 0,5 bo‘lgani uchun)",
           "75 W/m²",
           "0 W/m²"
         ],
+        "predictionOptionsRu": [
+          "25 W/m² (так как cos60° = 0,5 и cos²60° = 0,25)",
+          "50 W/m² (потому что cos60° = 0,5)",
+          "75 W/m²",
+          "0 W/m²"
+        ],
         "correctPredictionIndex": 0,
         "predictionExplanation": "Elektr maydon amplitudasi cos60° = 0,5 marta kamayadi, intensivlik esa amplituda kvadratiga proporsional bo‘lgani uchun cos²60° = 0,25 marta, ya’ni 25 W/m² bo‘ladi!",
+        "predictionExplanationRu": "Амплитуда электрического поля уменьшается в cos60° = 0,5 раза, а интенсивность пропорциональна квадрату амплитуды, поэтому она уменьшается до cos²60° = 0,25, то есть до 25 W/m²!",
         "instructions": [
           "I₀ = 100 W/m² da θ = 0°, 30°, 45°, 60° va 90° burchaklardagi I qiymatlarini jadvalga yozib oling.",
           "θ = 90° dan 180° gacha burishda yorug‘lik yana qayta ochilib, θ = 180° da I = 100 W/m² ga qaytishini tasdiqlang."
         ],
+        "instructionsRu": [
+          "При I₀ = 100 W/m² запишите в таблицу значения I для углов θ = 0°, 30°, 45°, 60° и 90°.",
+          "Поворачивая анализатор от θ = 90° до 180°, убедитесь, что свет снова пропускается и при θ = 180° интенсивность возвращается к I = 100 W/m²."
+        ],
         "conclusion": "Yorug‘likning analizator burilishiga qarab so‘nishi va qayta ochilishi uning ko‘ndalang elektromagnit to‘lqin ekanini va Malyus qonuni cos²θ bo‘yicha ishlashini isbotlaydi.",
+        "conclusionRu": "Гашение и повторное просветление света при повороте анализатора доказывает, что свет является поперечной электромагнитной волной и подчиняется закону Малюса с зависимостью cos²θ.",
         "safetyLevel": "safe_home",
-        "safetyNote": "Polyarizatsion quyosh ko‘zoynagi suv va yo‘l yaltirashidan himoya qiladi, ammo Quyosh tutilishini oddiy quyosh ko‘zoynagi orqali kuzatib bo‘lmaydi — maxsus ISO 12312-2 filtri talab etiladi!"
+        "safetyNote": "Polyarizatsion quyosh ko‘zoynagi suv va yo‘l yaltirashidan himoya qiladi, ammo Quyosh tutilishini oddiy quyosh ko‘zoynagi orqali kuzatib bo‘lmaydi — maxsus ISO 12312-2 filtri talab etiladi!",
+        "safetyNoteRu": "Поляризационные солнцезащитные очки защищают от бликов на воде и дороге, но наблюдать солнечное затмение через обычные солнцезащитные очки нельзя — для этого нужен специальный фильтр ISO 12312-2!"
       },
       "graphAnalysis": "Malyus grafigi I(θ) = I₀·cos²θ manfiy qiymat olmaydigan silliq to‘lqinsimon egri chiziq bo‘lib, θ = 0° va θ = 180° da I₀ maksimumga, θ = 90° da esa I = 0 minimumga tegadi; θ = 45° va 135° nuqtalarda aynan simmetrik I₀/2 qiymatdan o‘tadi.",
+      "graphAnalysisRu": "График Малюса I(θ) = I₀·cos²θ представляет собой плавную волнообразную кривую, не принимающую отрицательных значений: при θ = 0° и θ = 180° она достигает максимума I₀, при θ = 90° касается минимума I = 0, а в точках θ = 45° и 135° симметрично проходит через значение I₀/2.",
       "practicalActivity": {
         "title": "Noutbuk/monitor LCD ekrani va polyarizatsion ko‘zoynak tajribasi",
+        "titleRu": "Опыт с LCD-экраном ноутбука/монитора и поляризационными очками",
         "goal": "Zamonaviy LCD ekranlar chiqaradigan yorug‘lik chiziqli qutblangan ekanini amalda tekshirish.",
+        "goalRu": "На практике убедиться, что свет, излучаемый современными LCD-экранами, линейно поляризован.",
         "safetyLevel": "safe_home",
         "safetyRules": [
           "Ekran yuzasiga qattiq buyum tekkizmang.",
           "Tajribani polyarizatsion ko‘zoynakni qo‘lda ushlab 20–30 sm masofadan bajaring."
         ],
+        "safetyRulesRu": [
+          "Не касайтесь поверхности экрана твёрдыми предметами.",
+          "Проводите опыт, держа поляризационные очки в руках на расстоянии 20–30 см от экрана."
+        ],
         "measuredQuantities": [
           "Maksimal yorug‘lik ko‘rinadigan burchak (θ = 0°)",
           "Ekran qop-qora bo‘lib qoladigan burchak (θ = 90°)"
+        ],
+        "measuredQuantitiesRu": [
+          "Угол максимальной яркости изображения (θ = 0°)",
+          "Угол полного потемнения экрана (θ = 90°)"
         ],
         "steps": [
           "Agar polyarizatsion quyosh ko‘zoynagingiz bo‘lsa, uni oq fon ochilgan noutbuk yoki kalkulyator LCD ekrani oldida ushlang.",
           "Ko‘zoynakni sekin o‘z tekisligida 90° ga aylantiring va ekran tasviri ko‘zoynak linzasi ortida to‘liq qorayib ko‘rinmay qolishini kuzating!"
         ],
-        "expectedOutcome": "Haqiqiy polyarizatsion ko‘zoynak 90° aylantirilganda LCD ekran nurlarini to‘liq kesadi (shu usul bilan do‘konda ko‘zoynak haqiqiy polyaroid ekanini 3 soniyada tekshirish mumkin!)."
+        "stepsRu": [
+          "Если у вас есть поляризационные солнцезащитные очки, поднесите их к LCD-экрану ноутбука или калькулятора с открытым белым фоном.",
+          "Медленно поверните очки в их собственной плоскости на 90° и пронаблюдайте, как изображение экрана за линзой очков полностью темнеет и пропадает!"
+        ],
+        "expectedOutcome": "Haqiqiy polyarizatsion ko‘zoynak 90° aylantirilganda LCD ekran nurlarini to‘liq kesadi (shu usul bilan do‘konda ko‘zoynak haqiqiy polyaroid ekanini 3 soniyada tekshirish mumkin!).",
+        "expectedOutcomeRu": "Настоящие поляризационные очки при повороте на 90° полностью перекрывают свет от LCD-экрана (этим способом в магазине можно за 3 секунды проверить, настоящие ли поляроиды стоят в очках!)."
       },
       "commonMistakes": [
         "Tabiiy yorug‘lik ikki polyaroiddan o‘tganda birinchi polyaroiddagi ½ ko‘paytuvchini unutib I = I_tab·cos²θ deb yozish — tabiiy nur uchun I = ½·I_tab·cos²θ, allaqachon qutblangan nur uchungina I = I₀·cos²θ!",
         "Malyus qonunida cosθ ning o‘zini olib kvadratga oshirishni unutish (masalan, θ = 60° da 0,5 deb olish, aslida cos²60° = 0,25!).",
         "Qizigan gaz har doim tutash spektr beradi deb o‘ylash — siyraklashgan atomar gaz CHIZIQLI spektr beradi, faqat qattiq/suyuq jism va o‘ta yuqori bosimli zich plazmagina tutash spektr chiqaradi."
       ],
+      "commonMistakesRu": [
+        "При прохождении естественного света через два поляроида забывать множитель ½ на первом поляроиде и писать I = I_ест·cos²θ — для естественного света I = ½·I_ест·cos²θ, а I = I₀·cos²θ справедливо только для уже поляризованного луча!",
+        "Забывать возводить cosθ в квадрат в законе Малюса (например, брать при θ = 60° значение 0,5 вместо cos²60° = 0,25!).",
+        "Считать, что нагретый газ всегда даёт сплошной спектр — разрежённый атомарный газ даёт ЛИНЕЙЧАТЫЙ спектр, а сплошной излучают только твёрдые/жидкие тела и сверхплотная плазма под высоким давлением."
+      ],
       "flashcards": [
         {
           "id": "fc_phys_06_05_01",
           "front": "Tabiiy yorug‘lik I_tab o‘qlari orasidagi burchak θ bo‘lgan ikkita ketma-ket ideal polyaroiddan o‘tganda intensivligi nimaga teng bo‘ladi?",
+          "frontRu": "Чему равна интенсивность естественного света I_ест после прохождения через два последовательных идеальных поляроида с углом θ между их осями?",
           "backUz": "I = ½ · I_tab · cos²θ. Birinchi polyaroid tabiiy nurni qutblab intensivlikni 2 marta kamaytiradi, ikkinchisida Malyus qonuni ishlaydi!",
           "backRu": "I = ½ · I_ест · cos²θ. Первый поляроид уменьшает интенсивность естественного света вдвое, на втором действует закон Малюса!",
           "example": "I_tab = 100 W/m², θ = 45° ⇒ I = 50 · 0,5 = 25 W/m².",
@@ -1496,6 +2293,7 @@
         {
           "id": "fc_phys_06_05_02",
           "front": "Bryuster qonuni formulasi va u bajarilganda qaytgan hamda singan nurlar orasidagi burchak qanday bo‘ladi?",
+          "frontRu": "Как записывается закон Брюстера и чему равен угол между отражённым и преломлённым лучами при его выполнении?",
           "backUz": "tan(α_B) = n₂ / n₁. Bu burchakda sirtdan qaytgan nur 100% chiziqli qutblanadi va qaytgan nur bilan singan nur o‘zaro PERPENDIKULYAR (90°) bo‘ladi!",
           "backRu": "tan(α_B) = n₂ / n₁. При этом отражённый луч полностью поляризован и перпендикулярен преломлённому лучу (90°)!",
           "example": "Havodan n = √3 shishaga tushishda α_B = 60° va γ = 30°.",
@@ -1505,6 +2303,7 @@
         {
           "id": "fc_phys_06_05_03",
           "front": "Tutash, chiziqli va yo‘l-yo‘l nurlanish spektrlarini qanday moddalar chiqaradi?",
+          "frontRu": "Какие вещества излучают сплошной, линейчатый и полосатый спектры?",
           "backUz": "Tutash spektr — cho‘g‘langan qattiq va suyuq jismlar (va zich plazma); Chiziqli spektr — siyraklashgan atomar gaz/bug‘; Yo‘l-yo‘l spektr — molekulyar gazlar.",
           "backRu": "Сплошной — нагретые твёрдые/жидкие тела; Линейчатый — разрежённый атомарный газ; Полосатый — молекулярный газ.",
           "example": "Geliy elementi Yerdan avval Quyosh spektral tahlili orqali kashf etilgan!",
@@ -1518,11 +2317,18 @@
           "tier": "beginner",
           "difficulty": "easy",
           "prompt": "Yorug‘likning qaysi hodisasi uning bo‘ylama to‘lqin emas, balki aynan KO‘NDALANG elektromagnit to‘lqin ekanini tajribada tasdiqlaydi?",
+          "promptRu": "Какое явление света экспериментально доказывает, что свет является не продольной, а именно ПОПЕРЕЧНОЙ электромагнитной волной?",
           "options": [
             "Yorug‘likning qutblanishi",
             "Yorug‘lik interferensiyasi",
             "Yorug‘lik difraksiyasi",
             "Yorug‘likning sinishi"
+          ],
+          "optionsRu": [
+            "Поляризация света",
+            "Интерференция света",
+            "Дифракция света",
+            "Преломление света"
           ],
           "correctIndex": 0,
           "explanations": [
@@ -1530,6 +2336,12 @@
             "Interferensiya ham bo‘ylama (tovush), ham ko‘ndalang to‘lqinlarda kuzatiladi.",
             "Difraksiya har qanday turdagi to‘lqinning to‘siqlarni aylanib o‘tish xossasidir.",
             "Sinish tovush va suv to‘lqinlarida ham mavjud."
+          ],
+          "explanationsRu": [
+            "Продольная волна симметрична относительно оси распространения и не может поляризоваться; свойством поляризации обладают только поперечные волны!",
+            "Интерференция наблюдается как у продольных (звук), так и у поперечных волн.",
+            "Дифракция — свойство огибания препятствий, присущее волнам любого типа.",
+            "Преломление также существует у звуковых и водных волн."
           ]
         },
         {
@@ -1537,7 +2349,14 @@
           "tier": "intermediate",
           "difficulty": "medium",
           "prompt": "Intensivligi I₀ = 120 W/m² bo‘lgan chiziqli qutblangan yorug‘lik nuri qutblanish tekisligiga θ = 30° burchak ostida yo‘nalgan ideal analizatorga tushmoqda. Analizatordan o‘tgan nur intensivligini toping.",
+          "promptRu": "Линейно поляризованный световой луч интенсивностью I₀ = 120 W/m² падает на идеальный анализатор, ось которого составляет угол θ = 30° с плоскостью поляризации луча. Найдите интенсивность прошедшего луча.",
           "options": [
+            "90 W/m²",
+            "30 W/m²",
+            "60 W/m²",
+            "104 W/m²"
+          ],
+          "optionsRu": [
             "90 W/m²",
             "30 W/m²",
             "60 W/m²",
@@ -1549,6 +2368,12 @@
             "30 W/m² cos²30° o‘rniga sin²30° = 1/4 ko‘paytirilganda chiqadi.",
             "Nur oldindan qutblangan bo‘lgani uchun 2 ga bo‘linmaydi.",
             "104 W/m² = 120·cos30° — kosinusni kvadratga ko‘tarmaslik natijasidir."
+          ],
+          "explanationsRu": [
+            "По закону Малюса: I = I₀·cos²30° = 120 · (√3 / 2)² = 120 · (3 / 4) = 90 W/m².",
+            "30 W/m² получается при ошибочном умножении на sin²30° = 1/4 вместо cos²30°.",
+            "Поскольку свет уже предварительно поляризован, делить на 2 не нужно.",
+            "104 W/m² = 120·cos30° — результат без возведения косинуса в квадрат."
           ]
         },
         {
@@ -1556,7 +2381,14 @@
           "tier": "advanced",
           "difficulty": "medium",
           "prompt": "Intensivligi I_tab = 200 W/m² bo‘lgan tabiiy (qutblanmagan) yorug‘lik o‘tkazish o‘qlari orasidagi burchak 45° bo‘lgan ikkita ketma-ket ideal polyaroiddan o‘tdi. Tizimdan chiqqan nur intensivligini toping.",
+          "promptRu": "Естественный (неполяризованный) свет интенсивностью I_ест = 200 W/m² прошёл последовательно через два идеальных поляроида с углом 45° между их осями пропускания. Найдите интенсивность света на выходе системы.",
           "options": [
+            "50 W/m²",
+            "100 W/m²",
+            "70,7 W/m²",
+            "25 W/m²"
+          ],
+          "optionsRu": [
             "50 W/m²",
             "100 W/m²",
             "70,7 W/m²",
@@ -1568,6 +2400,12 @@
             "100 W/m² tabiiy nurning birinchi polyaroidda 2 marta susayishini hisobga olmaslikdan chiqadi.",
             "70,7 W/m² = 100·cos45° kvadratni tashlab ketishdan chiqadi.",
             "25 W/m² θ = 60° burchakka mos keladi."
+          ],
+          "explanationsRu": [
+            "После первого поляроида I₁ = 200 / 2 = 100 W/m². После второго I₂ = 100 · cos²45° = 100 · (1/2) = 50 W/m².",
+            "100 W/m² получается, если не учесть двукратное ослабление естественного света на первом поляроиде.",
+            "70,7 W/m² = 100·cos45° возникает при потере квадрата косинуса.",
+            "25 W/m² соответствует углу θ = 60°."
           ]
         },
         {
@@ -1575,11 +2413,18 @@
           "tier": "national_certificate",
           "difficulty": "hard",
           "prompt": "Yorug‘lik manbalari va ular chiqaradigan nurlanish spektrlari turi o‘rtasidagi moslikni aniqlang: 1) Cho‘g‘lanma lampaning qizigan volfram tolasi; 2) Siyraklashgan neon atomar gazi; 3) Uyg‘ongan molekulyar gaz. A) Chiziqli spektr; B) Tutash spektr; C) Yo‘l-yo‘l spektr.",
+          "promptRu": "Установите соответствие между источниками света и типом излучаемого ими спектра: 1) раскалённая вольфрамовая нить лампы накаливания; 2) разрежённый атомарный газ неон; 3) возбуждённый молекулярный газ. А) Линейчатый спектр; Б) Сплошной спектр; В) Полосатый спектр.",
           "options": [
             "1-B, 2-A, 3-C",
             "1-A, 2-B, 3-C",
             "1-B, 2-C, 3-A",
             "1-C, 2-A, 3-B"
+          ],
+          "optionsRu": [
+            "1-Б, 2-А, 3-В",
+            "1-А, 2-Б, 3-В",
+            "1-Б, 2-В, 3-А",
+            "1-В, 2-А, 3-Б"
           ],
           "correctIndex": 0,
           "explanations": [
@@ -1587,6 +2432,12 @@
             "Qattiq jismda atomlar zich bog‘langani uchun chiziqli emas, tutash spektr chiqadi.",
             "Erkin atomlar chiziqli, molekulalar esa tebranma-aylanma sathlar tufayli yo‘l-yo‘l spektr beradi.",
             "Tutash va yo‘l-yo‘l spektrlar manbalari o‘rni almashib qolgan."
+          ],
+          "explanationsRu": [
+            "Раскалённая твёрдая вольфрамовая нить даёт сплошной спектр (1-Б), разрежённый атомарный неон — линейчатый (2-А), а молекулярный газ — полосатый (3-В).",
+            "В твёрдом теле атомы тесно связаны, поэтому оно излучает сплошной, а не линейчатый спектр.",
+            "Свободные атомы дают линейчатый спектр, а молекулы из-за колебательно-вращательных уровней — полосатый.",
+            "Источники сплошного и полосатого спектров перепутаны местами."
           ]
         },
         {
@@ -1594,9 +2445,16 @@
           "tier": "aplus_challenge",
           "difficulty": "hard",
           "prompt": "O‘tkazish o‘qlari o‘zaro perpendikulyar (90°) joylashtirilgan ikkita ideal polyaroid orasiga o‘tkazish o‘qi ularning har ikkalasi bilan 45° burchak hosil qiladigan uchinchi ideal polyaroid kiritildi. Tizimga intensivligi I₀ bo‘lgan TABIIY yorug‘lik tushsa, chiqishda intensivlik nimaga teng bo‘ladi?",
+          "promptRu": "Между двумя идеальными поляроидами со взаимно перпендикулярными (90°) осями пропускания поместили третий идеальный поляроид, ось которого образует угол 45° с каждым из них. Чему будет равна интенсивность на выходе, если на систему падает ЕСТЕСТВЕННЫЙ свет интенсивностью I₀?",
           "options": [
             "I₀ / 8",
             "0 (yorug‘lik o‘tmaydi)",
+            "I₀ / 4",
+            "I₀ / 2"
+          ],
+          "optionsRu": [
+            "I₀ / 8",
+            "0 (свет не проходит)",
             "I₀ / 4",
             "I₀ / 2"
           ],
@@ -1606,6 +2464,12 @@
             "0 faqat o‘rtada uchinchi polyaroid BO‘LMAGANDA chiqadi; oraliq polyaroid qutblanish vektorini 45° burib yorug‘likka «ko‘prik» ochadi!",
             "I₀ / 4 tushuvchi nur tabiiy emas, 1-polyaroid o‘qi bo‘ylab oldindan qutblangan bo‘lganda chiqardi.",
             "I₀ / 2 faqat birinchi polyaroiddan keyingi qiymat."
+          ],
+          "explanationsRu": [
+            "После 1-го поляроида I₁ = I₀ / 2. Средний 2-й поляроид поворачивает плоскость поляризации на 45°: I₂ = I₁·cos²45° = (I₀/2)·(1/2) = I₀ / 4. Теперь 3-й поляроид стоит под углом 45° к 2-му! Значит I₃ = I₂·cos²45° = (I₀/4)·(1/2) = I₀ / 8!",
+            "0 получается только при ОТСУТСТВИИ третьего поляроида посередине; промежуточный поляроид поворачивает вектор поляризации на 45°, открывая свету «мост»!",
+            "I₀ / 4 получилось бы, если бы падающий свет был не естественным, а заранее поляризованным вдоль оси 1-го поляроида.",
+            "I₀ / 2 — это интенсивность только после первого поляроида."
           ]
         }
       ],
@@ -1614,7 +2478,14 @@
         "tier": "intermediate",
         "difficulty": "easy",
         "prompt": "Tabiiy yorug‘lik havodan (n₁ = 1) sindirish ko‘rsatkichi n₂ = √3 bo‘lgan shisha plastinaga tushmoqda. Qaytgan nur to‘liq chiziqli qutblanishi uchun tushish burchagi (Bryuster burchagi) necha gradus bo‘lishi kerak?",
+        "promptRu": "Естественный свет падает из воздуха (n₁ = 1) на стеклянную пластину с показателем преломления n₂ = √3. Каким должен быть угол падения (угол Брюстера, в градусах), чтобы отражённый луч оказался полностью линейно поляризованным?",
         "options": [
+          "60°",
+          "30°",
+          "45°",
+          "90°"
+        ],
+        "optionsRu": [
           "60°",
           "30°",
           "45°",
@@ -1626,13 +2497,24 @@
           "30° — bu holdagi sinish burchagi γ = 90° − 60°, tushish burchagi emas.",
           "45° faqat n₂ = n₁ = 1 bo‘lganda tan45° = 1 berardi.",
           "90° sirpanuvchi tushish bo‘lib, Bryuster burchagiga teng emas."
+        ],
+        "explanationsRu": [
+          "По закону Брюстера tan(α_B) = n₂ / n₁ = √3 ⇒ α_B = 60°.",
+          "30° — это соответствующий угол преломления γ = 90° − 60°, а не угол падения.",
+          "45° давало бы tan45° = 1, что соответствует n₂ = n₁ = 1.",
+          "90° — скользящее падение, не являющееся углом Брюстера."
         ]
       },
       "summary": [
         "Yorug‘likning qutblanishi uning ko‘ndalang to‘lqinligini isbotlaydi; tabiiy nur birinchi polyaroidda I₁ = I_tab/2 bo‘ladi, qutblangan nur uchun Malyus qonuni I = I₀·cos²θ ishlaydi.",
         "Cho‘g‘langan qattiq/suyuq jismlar tutash, siyrak atomar gazlar chiziqli va molekulyar gazlar yo‘l-yo‘l spektr chiqaradi."
       ],
+      "summaryRu": [
+        "Поляризация света доказывает его поперечность; естественный свет на первом поляроиде ослабляется до I₁ = I_ест/2, а для поляризованного света действует закон Малюса I = I₀·cos²θ.",
+        "Раскалённые твёрдые и жидкие тела излучают сплошной спектр, разрежённые атомарные газы — линейчатый, а молекулярные газы — полосатый."
+      ],
       "nextStepBridge": "Klassik fizika va Optika bo‘limlarini tugatdik! Endi XX asr fizikasining ikki ulkan inqilobi — Eynshteynning Maxsus nisbiylik nazariyasi (7-modul) va Kvant-yadro fizikasiga (8-modul) qadam qo‘yamiz!",
+      "nextStepBridgeRu": "Мы завершили классическую физику и раздел оптики! Теперь шагнём в две великие революции физики XX века — Специальную теорию относительности Эйнштейна (модуль 7) и Квантово-ядерную физику (модуль 8)!",
       "provenance": [
         "UZBMB Fizika fanidan Milliy sertifikat spetsifikatsiyasi (Yorug‘likning qutblanishi, Malyus qonuni va nurlanish spektrlari)",
         "OpenStax University Physics Volume 3, Chapter 1.7: Polarization (CC BY 4.0)"

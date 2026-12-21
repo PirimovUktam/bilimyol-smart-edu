@@ -35,7 +35,8 @@
           "siUnit": "m",
           "meaning": "Tebranayotgan jismning muvozanat vaziyatidan eng katta chetlanish masofasi.",
           "en": "Amplitude",
-          "ru": "Амплитуда"
+          "ru": "Амплитуда",
+          "meaningRu": "Наибольшее расстояние отклонения колеблющегося тела от положения равновесия."
         },
         {
           "term": "Tebranish davri va chastotasi",
@@ -43,7 +44,8 @@
           "siUnit": "s, Hz (gers)",
           "meaning": "Bir to‘la tebranish vaqti (T) hamda 1 soniyadagi to‘la tebranishlar soni (f).",
           "en": "Period and frequency",
-          "ru": "Период и частота"
+          "ru": "Период и частота",
+          "meaningRu": "Время одного полного колебания (T) и число полных колебаний за 1 секунду (f)."
         },
         {
           "term": "Siklik chastota",
@@ -51,7 +53,8 @@
           "siUnit": "rad/s",
           "meaning": "2π soniya ichidagi tebranishlar soni; fazaning o‘zgarish tezligi.",
           "en": "Angular frequency",
-          "ru": "Циклическая частота"
+          "ru": "Циклическая частота",
+          "meaningRu": "Число колебаний за 2π секунд; скорость изменения фазы колебаний."
         },
         {
           "term": "Matematik mayatnik",
@@ -59,7 +62,8 @@
           "siUnit": "s",
           "meaning": "Uzunligi l bo‘lgan vaznsiz cho‘zilmas ipga osilgan kichik og‘ir sharchaning ideallashtirilgan modeli.",
           "en": "Simple pendulum",
-          "ru": "Математический маятник"
+          "ru": "Математический маятник",
+          "meaningRu": "Идеализированная модель небольшого тяжёлого шарика, подвешенного на невесомой нерастяжимой нити длиной l."
         }
       ],
       "formula": {
@@ -68,17 +72,21 @@
         "variables": [
           {
             "symbol": "s(1 davr) = 4A",
-            "meaning": "Bir to‘la davr ichida tebranuvchi jism bosib o‘tgan yo‘l"
+            "meaning": "Bir to‘la davr ichida tebranuvchi jism bosib o‘tgan yo‘l",
+            "meaningRu": "Путь, пройденный колеблющимся телом за один полный период"
           },
           {
             "symbol": "k_ket = k₁k₂/(k₁+k₂); k_par = k₁+k₂",
-            "meaning": "Prujinalarni ketma-ket va parallel ulashdagi umumiy bikirlik"
+            "meaning": "Prujinalarni ketma-ket va parallel ulashdagi umumiy bikirlik",
+            "meaningRu": "Общая жёсткость при последовательном и параллельном соединении пружин"
           },
           {
             "symbol": "l ≈ 1 m ⇒ T ≈ 2 s",
-            "meaning": "Yerda (g ≈ π² ≈ 9,87 m/s²) 1 metrli mayatnik davri 2 soniyaga juda yaqin!"
+            "meaning": "Yerda (g ≈ π² ≈ 9,87 m/s²) 1 metrli mayatnik davri 2 soniyaga juda yaqin!",
+            "meaningRu": "На Земле (g ≈ π² ≈ 9,87 m/s²) период секундного маятника длиной 1 m очень близок к 2 секундам!"
           }
-        ]
+        ],
+        "descriptionRu": "Кинематика гармонических колебаний и периоды пружинного и математического маятников."
       },
       "workedExamples": [
         {
@@ -91,7 +99,16 @@
             "Maksimal tezlik: v_max = 20 · 0,06 = 1,2 m/s.",
             "Maksimal tezlanish: a_max = 20² · 0,06 = 400 · 0,06 = 24 m/s²."
           ],
-          "answer": "ω = 20 rad/s; v_max = 1,2 m/s; a_max = 24 m/s²"
+          "answer": "ω = 20 rad/s; v_max = 1,2 m/s; a_max = 24 m/s²",
+          "titleRu": "Задача 1 (Стандарт): Максимальная скорость и ускорение пружинного маятника",
+          "problemRu": "Груз массой m = 0,25 kg, закреплённый на пружине жёсткостью k = 100 N/m, совершает гармонические колебания с амплитудой A = 6 см. Найдите циклическую частоту, максимальную скорость и максимальное ускорение.",
+          "givenRu": "k = 100 N/m; m = 0,25 kg; A = 0,06 m",
+          "solutionStepsRu": [
+            "Циклическая частота: ω = √(100 / 0,25) = √400 = 20 rad/s.",
+            "Максимальная скорость: v_max = 20 · 0,06 = 1,2 m/s.",
+            "Максимальное ускорение: a_max = 20² · 0,06 = 400 · 0,06 = 24 m/s²."
+          ],
+          "answerRu": "ω = 20 рад/с; v_max = 1,2 м/с; a_max = 24 м/с²"
         },
         {
           "title": "2-masala (Milliy sertifikat): Liftdagi matematik mayatnik",
@@ -103,7 +120,16 @@
             "Davrlar nisbati: T / T₀ = √(10 / 2,5) = √4 = 2.",
             "Demak yangi davr T = 2 · 2 s = 4 s (agar erkin tushsa a = g ⇒ T → ∞, mayatnik tebranmay qoladi!)."
           ],
-          "answer": "T = 4 s"
+          "answer": "T = 4 s",
+          "titleRu": "Задача 2 (Национальный сертификат): Математический маятник в лифте",
+          "problemRu": "Период колебаний математического маятника в неподвижной кабине лифта равен T₀ = 2 s. Чему станет равен период маятника (в секундах), если лифт начнёт опускаться вертикально ВНИЗ с ускорением a = 7,5 m/s²? (g = 10 m/s²)",
+          "givenRu": "T₀ = 2 s; a = 7,5 m/s² (вниз); g = 10 m/s²",
+          "solutionStepsRu": [
+            "При движении лифта с ускорением вниз эффективное ускорение свободного падения уменьшается: g_eff = g − a = 10 − 7,5 = 2,5 m/s².",
+            "Отношение периодов: T / T₀ = √(10 / 2,5) = √4 = 2.",
+            "Следовательно, новый период T = 2 · 2 s = 4 s (при свободном падении a = g ⇒ T → ∞, маятник перестаёт колебаться!)."
+          ],
+          "answerRu": "T = 4 s"
         }
       ],
       "visual": {
@@ -116,19 +142,28 @@
           {
             "symbol": "x = 0 → |v| = v_max",
             "label": "Muvozanat nuqtasida tezlik eng katta",
-            "valueHint": "Bu nuqtada F = 0 va a = 0!"
+            "valueHint": "Bu nuqtada F = 0 va a = 0!",
+            "labelRu": "В положении равновесия скорость максимальна",
+            "valueHintRu": "В этой точке F = 0 и a = 0!"
           },
           {
             "symbol": "|x| = A → |a| = a_max",
             "label": "Chetki nuqtada tezlanish eng katta",
-            "valueHint": "Bu lahzada v = 0, ammo tezlanish NOL EMAS!"
+            "valueHint": "Bu lahzada v = 0, ammo tezlanish NOL EMAS!",
+            "labelRu": "В крайней точке ускорение максимально",
+            "valueHintRu": "В этот момент v = 0, но ускорение НЕ РАВНО НУЛЮ!"
           },
           {
             "symbol": "T ≠ f(A)",
             "label": "Davr amplitudaga bog‘liq emas",
-            "valueHint": "Galiley kashf etgan izoxronlik xossasi"
+            "valueHint": "Galiley kashf etgan izoxronlik xossasi",
+            "labelRu": "Период не зависит от амплитуды",
+            "valueHintRu": "Свойство изохронности, открытое Галилеем"
           }
-        ]
+        ],
+        "titleRu": "Движение пружинного маятника и построение косинусоиды x(t) = A·cos(ωt)",
+        "captionRu": "Если груз отклонить на большую амплитуду A, возвращающая сила F = −kx также возрастает и разгоняет груз быстрее — в результате время одного периода T = 2π√(m/k) остаётся неизменным!",
+        "altTextRu": "Колебания груза на пружине около положения равновесия и соответствующий график косинусоиды зависимости координаты от времени"
       },
       "lab": {
         "simKind": "harmonic_oscillator",
@@ -150,7 +185,23 @@
         ],
         "conclusion": "Garmonik osillyator davri faqat tizimning o‘z inersiyasi (m) va elastikligiga (k) bog‘liq bo‘lib, boshlang‘ich chetlanish amplitudasiga bog‘liq emas.",
         "safetyLevel": "safe_home",
-        "safetyNote": "Uyda ipga bog‘langan kichik yukcha (kalit yoki o‘chirg‘ich) bilan mayatnik yasaganda ip mustahkamligini tekshiring va shisha buyumlardan uzoqroqda tajriba qiling."
+        "safetyNote": "Uyda ipga bog‘langan kichik yukcha (kalit yoki o‘chirg‘ich) bilan mayatnik yasaganda ip mustahkamligini tekshiring va shisha buyumlardan uzoqroqda tajriba qiling.",
+        "titleRu": "Виртуальная лаборатория гармонического осциллятора (пружинного маятника)",
+        "goalRu": "Изменяя массу груза m, жёсткость пружины k и амплитуду A, проверьте закономерности периода T = 2π√(m/k) и максимальной скорости v_max = ωA.",
+        "predictionPromptRu": "Если при неизменной массе груза m = 1,0 kg и жёсткости k = 25 N/m увеличить амплитуду колебаний с A = 10 см до A = 20 см (в 2 раза), как изменятся период колебаний T и максимальная скорость v_max?",
+        "predictionOptionsRu": [
+          "Период T не изменится (1,26 s), максимальная скорость v_max увеличится в 2 раза (с 0,50 m/s до 1,00 m/s)",
+          "И период T, и максимальная скорость v_max увеличатся в 2 раза",
+          "Период T увеличится в 2 раза, максимальная скорость не изменится",
+          "Период T увеличится в 4 раза"
+        ],
+        "predictionExplanationRu": "T = 2π√(m/k) = 2π√(1/25) ≈ 1,26 s не зависит от амплитуды; поскольку ω = 5 rad/s не меняется, v_max = ωA растёт в 2 раза вместе с амплитудой!",
+        "instructionsRu": [
+          "При m = 1,0 kg, k = 25 N/m и A = 10 см запишите значения T и v_max, затем измените A на 20 см и убедитесь, что T не меняется.",
+          "Увеличьте массу до m = 4,0 kg (в 4 раза) и зафиксируйте в таблице увеличение периода до T = 2,51 s (в √4 = 2 раза)."
+        ],
+        "conclusionRu": "Период гармонического осциллятора определяется только инертностью (m) и упругостью (k) самой системы и не зависит от начальной амплитуды отклонения.",
+        "safetyNoteRu": "Изготавливая дома маятник из небольшого груза на нити (ключа или ластика), проверьте прочность нити и проводите опыт подальше от стеклянных предметов."
       },
       "graphAnalysis": "x(t) grafigida ikki qo‘shni cho‘qqi (maksimum) orasidagi gorizontal vaqt masofasi aynan tebranish davri T ni, ordinata cho‘qqisi esa amplituda A ni beradi. Grafik qiyaligi eng tik bo‘lgan x = 0 kesishuv nuqtalarida tezlik moduli maksimal, cho‘qqilarda esa qiyalik gorizontal (v = 0) bo‘ladi.",
       "practicalActivity": {
@@ -170,7 +221,23 @@
           "Uzunligi l = 0,80 m yoki 1,00 m bo‘lgan ipga o‘chirg‘ich bog‘lab, uni 5–7 sm chetga og‘dirib qo‘yib yuboring.",
           "Telefon sekundomerida 20 ta to‘la borib-kelish vaqtini o‘lchang, T = t₂₀ / 20 ni toping va g = 4 · 9,87 · l / T² ni hisoblang."
         ],
-        "expectedOutcome": "1,00 m ipda 20 ta tebranish taxminan 40,1 s chiqadi (T ≈ 2,005 s) va g ≈ 9,8 m/s² yuqori aniqlikda hosil bo‘ladi!"
+        "expectedOutcome": "1,00 m ipda 20 ta tebranish taxminan 40,1 s chiqadi (T ≈ 2,005 s) va g ≈ 9,8 m/s² yuqori aniqlikda hosil bo‘ladi!",
+        "titleRu": "Измерение ускорения свободного падения g с помощью домашнего математического маятника",
+        "goalRu": "Измерить длину нити l и время N = 20 полных колебаний, чтобы найти ускорение свободного падения на Земле по формуле g = 4π²l / T²!",
+        "safetyRulesRu": [
+          "Не подвешивайте тяжёлые или острые предметы — достаточно ластика или гайки массой 30–50 g.",
+          "Поддерживайте угол отклонения малым (5°–10°)."
+        ],
+        "measuredQuantitiesRu": [
+          "Длина нити l (например, 1,00 m)",
+          "Время 20 полных колебаний t₂₀ (s)",
+          "Период T = t₂₀ / 20 (s) и g (m/s²)"
+        ],
+        "stepsRu": [
+          "Привяжите ластик к нити длиной l = 0,80 m или 1,00 m, отклоните его в сторону на 5–7 см и отпустите.",
+          "Измерьте секундомером на телефоне время 20 полных колебаний туда и обратно, найдите T = t₂₀ / 20 и вычислите g = 4 · 9,87 · l / T²."
+        ],
+        "expectedOutcomeRu": "При длине нити 1,00 m время 20 колебаний составит около 40,1 s (T ≈ 2,005 s), и значение g ≈ 9,8 m/s² получится с высокой точностью!"
       },
       "commonMistakes": [
         "Chetki nuqtada (|x| = A) tezlik v = 0 bo‘lgani uchun «tezlanish ham 0 bo‘ladi» deb o‘ylash — aksincha, chetki nuqtada prujina eng ko‘p cho‘zilgan bo‘lib, qaytaruvchi kuch va tezlanish MAKSIMAL (a_max = ω²A) bo‘ladi!",
@@ -185,7 +252,8 @@
           "backRu": "Пружинный: T = 2π√(m/k) (не зависит от g). Математический: T = 2π√(l/g) (не зависит от массы m).",
           "example": "Oyda prujinali mayatnik davri o‘zgarmaydi, matematik mayatnik davri ortadi.",
           "exampleUz": "Ikki mayatnikni taqqoslash testlarining asosi.",
-          "exampleRu": "Основа задач на сравнение маятников."
+          "exampleRu": "Основа задач на сравнение маятников.",
+          "frontRu": "Каковы формулы периода колебаний пружинного и математического маятников?"
         },
         {
           "id": "fc_phys_05_01_02",
@@ -194,7 +262,8 @@
           "backRu": "v_max = ω·A (в положении равновесия), a_max = ω²·A (в крайних точках). Путь за период s = 4A.",
           "example": "ω = a_max / v_max va A = v_max² / a_max tezkor nisbatlari juda foydali!",
           "exampleUz": "Vaqt berilmagan masalalarni 5 soniyada yechadi.",
-          "exampleRu": "Решает задачи без времени за несколько секунд."
+          "exampleRu": "Решает задачи без времени за несколько секунд.",
+          "frontRu": "Чему равны v_max, a_max и путь за один период при гармонических колебаниях?"
         },
         {
           "id": "fc_phys_05_01_03",
@@ -203,7 +272,8 @@
           "backRu": "Ускорение вверх: T = 2π√(l / (g + a)). Ускорение вниз: T = 2π√(l / (g − a)).",
           "example": "Erkin tushayotgan kabinada (a = g) matematik mayatnik tebranmaydi (vaznsizlik)!",
           "exampleUz": "Tezlanish tezlik yo‘nalishiga emas, a⃗ vektor yo‘nalishiga bog‘liq!",
-          "exampleRu": "Зависит именно от направления вектора ускорения a⃗!"
+          "exampleRu": "Зависит именно от направления вектора ускорения a⃗!",
+          "frontRu": "Как находится период математического маятника в лифте, движущемся вверх или вниз с ускорением a?"
         }
       ],
       "quiz": [
@@ -224,6 +294,19 @@
             "2,5 Hz — bu davr emas, tebranish chastotasi f = 1/T.",
             "Amplituda va davr o‘rni almashtirib yuborilgan.",
             "0,08 m ikkiga ko‘paytirilgan (2A — tebranish qulochi, amplituda emas)."
+          ],
+          "promptRu": "Материальная точка совершает гармонические колебания по закону x(t) = 0,08·cos(5πt) (m). Найдите амплитуду и период колебаний.",
+          "optionsRu": [
+            "A = 8 см; T = 0,4 с",
+            "A = 8 см; T = 2,5 с",
+            "A = 0,4 м; T = 0,08 с",
+            "A = 16 см; T = 0,2 с"
+          ],
+          "explanationsRu": [
+            "Множитель перед косинусом даёт амплитуду A = 0,08 m = 8 см. Циклическая частота ω = 5π = 2π / T ⇒ T = 2 / 5 = 0,4 s.",
+            "2,5 Hz — это частота колебаний f = 1/T, а не период.",
+            "Амплитуда и период перепутаны местами.",
+            "0,08 m умножено на 2 (2A — размах колебаний, а не амплитуда)."
           ]
         },
         {
@@ -243,6 +326,19 @@
             "√4 · √9 = 6 deb hisoblash prujinali va matematik mayatnik formulalarini aralashtirishdan chiqadi.",
             "Uzunlik oshganda mayatnik sekinroq tebranadi, davr kamaymaydi.",
             "l ildiz ostida qatnashgani uchun 4 emas, √4 = 2 marta ortadi."
+          ],
+          "promptRu": "Как изменится период малых колебаний математического маятника, если длину его нити увеличить в 4 раза, а массу подвешенного груза увеличить в 9 раз?",
+          "optionsRu": [
+            "Увеличится в 2 раза",
+            "Увеличится в 6 раз",
+            "Уменьшится в 1,5 раза",
+            "Увеличится в 4 раза"
+          ],
+          "explanationsRu": [
+            "Период математического маятника T = 2π√(l/g) не зависит от массы груза! Так как длина нити увеличилась в 4 раза, период возрастёт в √4 = 2 раза.",
+            "Результат √4 · √9 = 6 получается из-за смешения формул пружинного и математического маятников.",
+            "При увеличении длины маятник колеблется медленнее, период не уменьшается.",
+            "Поскольку длина l стоит под знаком корня, период растёт в √4 = 2 раза, а не в 4 раза."
           ]
         },
         {
@@ -262,6 +358,19 @@
             "20 rad/s — bu siklik chastota (yoki a_max = 20 m/s²), tezlik emas.",
             "k/m ni 400 o‘rniga 1600 olishdan 2,0 m/s chiqadi.",
             "200 · 0,5 = 100 deb ko‘paytirib √100 = 10 rad/s olinganda 0,5 m/s chiqadi."
+          ],
+          "promptRu": "Груз массой m = 0,5 kg на пружине жёсткостью k = 200 N/m колеблется с амплитудой A = 5 см. Найдите максимальную скорость груза.",
+          "optionsRu": [
+            "1,0 m/s",
+            "20 m/s",
+            "2,0 m/s",
+            "0,5 m/s"
+          ],
+          "explanationsRu": [
+            "ω = √(k / m) = √(200 / 0,5) = √400 = 20 rad/s. Максимальная скорость v_max = ω · A = 20 · 0,05 m = 1,0 m/s.",
+            "20 rad/s — это циклическая частота (или a_max = 20 m/s²), а не скорость.",
+            "2,0 m/s получается, если ошибочно принять k/m за 1600 вместо 400.",
+            "0,5 m/s получается при ошибочном умножении 200 · 0,5 = 100 и взятии ω = √100 = 10 rad/s."
           ]
         },
         {
@@ -281,6 +390,19 @@
             "Amplitudani 32 sm = 0,32 m deb olish (4 ga bo‘lmaslik) 0,4² / 0,32 = 0,5 m/s² beradi.",
             "5,0 rad/s — bu siklik chastota ω, uni yana v_max = 0,4 m/s ga ko‘paytirish shart.",
             "Yo‘lni 2A = 32 sm ⇒ A = 0,16 m deb olish 0,4² / 0,16 = 1,0–1,25 m/s² atrofida natija beradi."
+          ],
+          "promptRu": "Тело, совершающее гармонические колебания, за один полный период проходит путь 32 см. Найдите максимальное ускорение тела, если его максимальная скорость равна 0,4 m/s.",
+          "optionsRu": [
+            "2,0 m/s²",
+            "0,5 m/s²",
+            "5,0 m/s²",
+            "1,25 m/s²"
+          ],
+          "explanationsRu": [
+            "Путь за период s = 4A = 32 см ⇒ A = 8 см = 0,08 m. Тогда ω = v_max / A = 0,4 / 0,08 = 5 rad/s, и a_max = ω · v_max = 5 · 0,4 = 2,0 m/s².",
+            "Если принять за амплитуду весь путь 32 см = 0,32 m (не разделив на 4), получится 0,4² / 0,32 = 0,5 m/s².",
+            "5,0 rad/s — это циклическая частота ω; её нужно ещё умножить на v_max = 0,4 m/s.",
+            "Если принять путь за 2A = 32 см ⇒ A = 0,16 m, получается ошибочный результат около 1,0–1,25 m/s²."
           ]
         },
         {
@@ -300,6 +422,19 @@
             "0,296 s prujinalarni parallel ulangandek k = 30 + 60 = 90 N/m deb olishdan chiqadi.",
             "2π o‘rniga π ko‘paytirilganda 0,314 s chiqadi.",
             "√(0,01) ni 0,2 deb olishdan ikki barobar katta 1,256 s kelib chiqadi."
+          ],
+          "promptRu": "Две невесомые пружины жёсткостью k₁ = 30 N/m и k₂ = 60 N/m соединены ПОСЛЕДОВАТЕЛЬНО, и к ним подвешен груз массой m = 0,2 kg. Найдите период свободных колебаний полученной системы (π ≈ 3,14).",
+          "optionsRu": [
+            "0,628 s",
+            "0,296 s",
+            "0,314 s",
+            "1,256 s"
+          ],
+          "explanationsRu": [
+            "Общая жёсткость последовательно соединённых пружин: k_общ = (30·60)/(30+60) = 20 N/m. Период T = 2π√(m / k_общ) = 6,28 · √(0,2 / 20) = 6,28 · 0,1 = 0,628 s.",
+            "0,296 s получается, если посчитать пружины соединёнными параллельно: k = 30 + 60 = 90 N/m.",
+            "0,314 s возникает при умножении на π вместо 2π.",
+            "Ошибка при извлечении √0,01 как 0,2 даёт вдвое завышенный ответ 1,256 s."
           ]
         }
       ],
@@ -320,6 +455,19 @@
           "f / t bo‘lish amali birlik o‘lchamligiga to‘g‘ri kelmaydi.",
           "Chastota va vaqtni qo‘shib bo‘lmaydi.",
           "Vaqtning yarmiga ko‘paytirib yuborilgan."
+        ],
+        "promptRu": "Сколько полных колебаний совершит камертон с частотой f = 25 Hz за 4 секунды?",
+        "optionsRu": [
+          "100 колебаний",
+          "6,25 колебания",
+          "29 колебаний",
+          "50 колебаний"
+        ],
+        "explanationsRu": [
+          "Поскольку 1 Hz — это 1 колебание в секунду, N = f · t = 25 Hz · 4 s = 100 колебаний.",
+          "Деление f / t не соответствует размерности числа колебаний.",
+          "Частоту и время нельзя складывать.",
+          "Выполнено умножение на половину заданного времени."
         ]
       },
       "summary": [
@@ -330,7 +478,37 @@
       "provenance": [
         "UZBMB Fizika fanidan Milliy sertifikat spetsifikatsiyasi (Mexanik tebranishlar, matematik va prujinali mayatniklar)",
         "OpenStax University Physics Volume 1, Chapter 15: Oscillations (CC BY 4.0)"
-      ]
+      ],
+      "translationSource": "ai",
+      "titleRu": "Гармонические колебания: математический и пружинный маятники",
+      "descriptionRu": "Уравнение гармонических колебаний, амплитуда, период, частота и фаза, амплитуды скорости и ускорения, а также периоды математического и пружинного маятников.",
+      "priorKnowledgeRu": [
+        "Закон Гука F = −kx и второй закон Ньютона (lesson_phys_02_03)",
+        "Тригонометрические функции sin(φ), cos(φ) и периодичность"
+      ],
+      "objectivesRu": [
+        "По уравнению гармонических колебаний x(t) = A·cos(ωt + φ₀) находит амплитуду A, период T, частоту f, v_max = ωA и a_max = ω²A.",
+        "Применяет формулы периода пружинного маятника T = 2π√(m/k) и математического маятника T = 2π√(l/g).",
+        "Рассчитывает изменение периода математического маятника в ускоренно движущейся системе (в лифте) через g_eff = g ± a."
+      ],
+      "phenomenonRu": "В 1583 году юный Галилей, наблюдая в Пизанском соборе за раскачиванием огромной люстры на ветру и измеряя время по биению собственного пульса, сделал поразительное открытие: независимо от того, описывает ли люстра широкую дугу или затухает до малой дуги, время одного полного колебания туда и обратно оставалось почти неизменным! Почему маятник, проходящий большее расстояние, не отстаёт?",
+      "explanationRu": [
+        "Движение, периодически повторяющееся во времени около положения равновесия, называется **колебательным движением**. В системе, где возвращающая сила пропорциональна смещению и направлена противоположно ему ($F = -kx$), возникают **гармонические колебания**: $x(t) = A\\cos(\\omega t + \\varphi_0)$. Здесь $A = x_{\\max}$ — **амплитуда** (m), $T$ — **период** одного полного колебания (s), $f = 1/T$ — **частота** ($1\\text{ Hz} = 1\\text{ s}^{-1}$), $\\omega = \\frac{2\\pi}{T} = 2\\pi f$ — **циклическая частота** (rad/s). Запомните: за один полный период перемещение тела равно $\\Delta x = 0$, а пройденный путь равен $s = 4A$!",
+        "Дифференцируя смещение по времени, находим скорость $v(t) = -\\omega A\\sin(\\omega t + \\varphi_0)$ и ускорение $a(t) = -\\omega^2 x(t)$. Следовательно, максимальная скорость достигается в **положении равновесия** ($x = 0$): $v_{\\max} = \\omega A$; а максимальное ускорение — в **крайних точках** ($|x| = A$, где мгновенная скорость $v = 0$!): $a_{\\max} = \\omega^2 A$.",
+        "Две базовые модели: 1) период **пружинного маятника** $T = 2\\pi\\sqrt{\\frac{m}{k}}$ (НЕ зависит ни от ускорения свободного падения $g$, ни от амплитуды — работает даже в невесомости на космической станции!); 2) период **математического маятника** (материальной точки, подвешенной на невесомой нерастяжимой нити) при малых углах отклонения ($\\alpha \\lesssim 5^\\circ\\text{–}10^\\circ$) подчиняется формуле Гюйгенса: $T = 2\\pi\\sqrt{\\frac{l}{g}}$ (НЕ зависит от массы груза $m$!). Если маятник находится в лифте, движущемся с вертикальным ускорением $a$, вместо $g$ подставляется эффективное ускорение $g_{\\text{eff}} = g + a$ (ускорение вверх) или $g_{\\text{eff}} = g - a$ (ускорение вниз)."
+      ],
+      "lawOriginAndLimitsRu": "Изохронность математического маятника (независимость периода от амплитуды) вытекает из приближения малых углов $\\sin\\alpha \\approx \\alpha$ (в радианах). При больших углах (например, $\\alpha = 60^\\circ$) истинный период примерно на $7\\%$ больше значения по формуле $T = 2\\pi\\sqrt{l/g}$. Для пружинного маятника в пределах упругости, где выполняется закон Гука, формула $T = 2\\pi\\sqrt{m/k}$ точна при любой амплитуде!",
+      "graphAnalysisRu": "На графике x(t) горизонтальный временной интервал между двумя соседними вершинами (максимумами) точно равен периоду колебаний T, а высота вершины по оси ординат — амплитуде A. В точках пересечения x = 0, где наклон графика наиболее крутой, модуль скорости максимален, а в вершинах касательная горизонтальна (v = 0).",
+      "commonMistakesRu": [
+        "Считать, что раз в крайней точке (|x| = A) скорость v = 0, то «ускорение тоже равно 0» — наоборот, в крайней точке пружина максимально деформирована, поэтому возвращающая сила и ускорение МАКСИМАЛЬНЫ (a_max = ω²A)!",
+        "Путать и считать, что при увеличении массы груза математического маятника в 4 раза период вырастет в 2 раза — период математического маятника T = 2π√(l/g) НЕ зависит от массы груза (множитель √m есть только у пружинного маятника!).",
+        "Думать, что на Луне (g_Луны = g_Земли / 6) пружинные часы тоже замедлятся — на Луне период математического маятника вырастет в √6 раз, а период пружинного маятника T = 2π√(m/k) не изменится!"
+      ],
+      "summaryRu": [
+        "При гармонических колебаниях тело проходит за один период путь s = 4A; максимальная скорость v_max = ωA достигается в положении равновесия, а максимальное ускорение a_max = ω²A — в крайних точках.",
+        "Период пружинного маятника T = 2π√(m/k) и период математического маятника T = 2π√(l/g) при малых колебаниях не зависят от амплитуды."
+      ],
+      "nextStepBridgeRu": "На следующем уроке мы изучим периодическое превращение кинетической и потенциальной энергии при колебаниях, затухание в реальных средах и явление резонанса, способное разрушать мосты!"
     },
     {
       "id": "lesson_phys_05_02",
@@ -364,7 +542,8 @@
           "siUnit": "J",
           "meaning": "Tebranuvchi tizimning chetki nuqtadagi maksimal potensial (yoki muvozanatdagi maksimal kinetik) energiyasi.",
           "en": "Total oscillation energy",
-          "ru": "Полная энергия колебаний"
+          "ru": "Полная энергия колебаний",
+          "meaningRu": "Максимальная потенциальная энергия колеблющейся системы в крайней точке (или максимальная кинетическая в положении равновесия)."
         },
         {
           "term": "So‘nuvchi tebranishlar",
@@ -372,7 +551,8 @@
           "siUnit": "m",
           "meaning": "Ishqalanish va muhit qarshiligi tufayli energiyasi kamayib boruvchi erkin tebranishlar.",
           "en": "Damped oscillations",
-          "ru": "Затухающие колебания"
+          "ru": "Затухающие колебания",
+          "meaningRu": "Свободные колебания, энергия которых постепенно убывает из-за трения и сопротивления среды."
         },
         {
           "term": "Majburiy tebranishlar",
@@ -380,7 +560,8 @@
           "siUnit": "Hz",
           "meaning": "Davriy o‘zgaruvchi tashqi kuch ta’sirida o‘sha tashqi kuch chastotasi bilan kechadigan tebranishlar.",
           "en": "Forced oscillations",
-          "ru": "Вынужденные колебания"
+          "ru": "Вынужденные колебания",
+          "meaningRu": "Колебания, совершаемые под действием периодически изменяющейся внешней силы с частотой этой внешней силы."
         },
         {
           "term": "Rezonans",
@@ -388,7 +569,8 @@
           "siUnit": "rad/s",
           "meaning": "Majburlovchi kuch chastotasi xususiy chastotaga tenglashganda majburiy tebranish amplitudasining keskin o‘sishi.",
           "en": "Resonance",
-          "ru": "Резонанс"
+          "ru": "Резонанс",
+          "meaningRu": "Резкое возрастание амплитуды вынужденных колебаний при совпадении частоты вынуждающей силы с собственной частотой системы."
         }
       ],
       "formula": {
@@ -397,17 +579,21 @@
         "variables": [
           {
             "symbol": "v(x) = ω√(A² − x²)",
-            "meaning": "Ixtiyoriy x siljish nuqtasidagi oniy tezlik ifodasi"
+            "meaning": "Ixtiyoriy x siljish nuqtasidagi oniy tezlik ifodasi",
+            "meaningRu": "Выражение для мгновенной скорости при произвольном смещении x"
           },
           {
             "symbol": "T_tashqi = L / v",
-            "meaning": "Oralig‘i L bo‘lgan notekisliklarda v tezlikda ketayotgan g‘ildirakka turtki davri"
+            "meaning": "Oralig‘i L bo‘lgan notekisliklarda v tezlikda ketayotgan g‘ildirakka turtki davri",
+            "meaningRu": "Период толчков на колесо, движущееся со скоростью v по неровностям с шагом L"
           },
           {
             "symbol": "β",
-            "meaning": "Muhit qarshiligini tavsiflovchi so‘nish koeffitsiyenti (s⁻¹)"
+            "meaning": "Muhit qarshiligini tavsiflovchi so‘nish koeffitsiyenti (s⁻¹)",
+            "meaningRu": "Коэффициент затухания, характеризующий сопротивление среды (s⁻¹)"
           }
-        ]
+        ],
+        "descriptionRu": "Сохранение энергии при колебаниях, частота изменения энергии и условие резонанса."
       },
       "workedExamples": [
         {
@@ -420,7 +606,16 @@
             "x = 0,06 m nuqtadagi potensial energiya: E_p = 0,5 · 80 · (0,06)² = 40 · 0,0036 = 0,144 J.",
             "Shu lahzadagi kinetik energiya: E_k = 0,40 − 0,144 = 0,256 J."
           ],
-          "answer": "E = 0,40 J; E_p = 0,144 J; E_k = 0,256 J"
+          "answer": "E = 0,40 J; E_p = 0,144 J; E_k = 0,256 J",
+          "titleRu": "Задача 1 (Стандарт): Потенциальная и кинетическая энергия при заданном смещении",
+          "problemRu": "Груз на пружине жёсткостью k = 80 N/m совершает гармонические колебания с амплитудой A = 10 см. Найдите его полную, потенциальную и кинетическую энергии в момент, когда груз находится на расстоянии x = 6 см от положения равновесия.",
+          "givenRu": "k = 80 N/m; A = 0,10 m; x = 0,06 m",
+          "solutionStepsRu": [
+            "Полная механическая энергия: E = 0,5 · 80 · (0,10)² = 40 · 0,01 = 0,40 J.",
+            "Потенциальная энергия в точке x = 0,06 m: E_p = 0,5 · 80 · (0,06)² = 40 · 0,0036 = 0,144 J.",
+            "Кинетическая энергия в этот момент: E_k = 0,40 − 0,144 = 0,256 J."
+          ],
+          "answerRu": "E = 0,40 J; E_p = 0,144 J; E_k = 0,256 J"
         },
         {
           "title": "2-masala (Milliy sertifikat): Poyezd vagonining rels tutashmalarida rezonansi",
@@ -432,7 +627,16 @@
             "Tezlikni m/s da topamiz: v_rez = 12,8 m / 0,8 s = 16 m/s.",
             "km/soat ga o‘tkazamiz: v_rez = 16 · 3,6 = 57,6 km/soat."
           ],
-          "answer": "v_rez = 16 m/s = 57,6 km/soat"
+          "answer": "v_rez = 16 m/s = 57,6 km/soat",
+          "titleRu": "Задача 2 (Национальный сертификат): Резонанс железнодорожного вагона на стыках рельсов",
+          "problemRu": "Период собственных вертикальных колебаний рессор железнодорожного вагона равен T₀ = 0,8 s. При какой скорости движения поезда (в км/ч) вагон будет раскачиваться сильнее всего из-за резонанса, если длина каждого рельса L = 12,8 m?",
+          "givenRu": "T₀ = 0,8 s; L = 12,8 m",
+          "solutionStepsRu": [
+            "Для возникновения резонанса период ударов колеса о стыки рельсов L/v должен совпадать с собственным периодом вагона T₀.",
+            "Находим скорость в m/s: v_рез = 12,8 m / 0,8 s = 16 m/s.",
+            "Переводим в км/ч: v_рез = 16 · 3,6 = 57,6 км/ч."
+          ],
+          "answerRu": "v_рез = 16 m/s = 57,6 км/ч"
         }
       ],
       "visual": {
@@ -445,19 +649,28 @@
           {
             "symbol": "ω = ω₀",
             "label": "Rezonans cho‘qqisi",
-            "valueHint": "Tashqi kuch tezlik bilan bir fazada ish bajaradi"
+            "valueHint": "Tashqi kuch tezlik bilan bir fazada ish bajaradi",
+            "labelRu": "Резонансный пик",
+            "valueHintRu": "Внешняя сила совершает работу в одной фазе со скоростью"
           },
           {
             "symbol": "β kichik → A_rez katta",
             "label": "Ishqalanish kam bo‘lsa cho‘qqi o‘tkir",
-            "valueHint": "Avtomobil amortizatori β ni oshirib silkinishni bosadi"
+            "valueHint": "Avtomobil amortizatori β ni oshirib silkinishni bosadi",
+            "labelRu": "При малом трении пик острый",
+            "valueHintRu": "Амортизатор автомобиля увеличивает β и гасит раскачку"
           },
           {
             "symbol": "E ~ A²",
             "label": "Energiya amplituda kvadratiga mos",
-            "valueHint": "Amplituda 3 marta ortsa energiya 9 marta ortadi"
+            "valueHint": "Amplituda 3 marta ortsa energiya 9 marta ortadi",
+            "labelRu": "Энергия пропорциональна квадрату амплитуды",
+            "valueHintRu": "При росте амплитуды в 3 раза энергия возрастает в 9 раз"
           }
-        ]
+        ],
+        "titleRu": "Резонансная кривая A(ω) и влияние коэффициента затухания β",
+        "captionRu": "При совпадении вынуждающей частоты ω с собственной частотой ω₀ энергия передаётся синфазно на каждом периоде, и амплитуда резко возрастает до максимума.",
+        "altTextRu": "Резонансный график зависимости амплитуды вынужденных колебаний от внешней частоты для разных коэффициентов затухания"
       },
       "lab": {
         "simKind": "resonance_damping",
@@ -479,7 +692,23 @@
         ],
         "conclusion": "Rezonans faqat ω ≈ ω₀ yaqinida yuzaga keladi; konstruksiyalarni rezonans halokatidan himoyalash uchun yoki ω₀ chastota o‘zgartiriladi, yoki dempfer yordamida β so‘nish oshiriladi.",
         "safetyLevel": "safe_home",
-        "safetyNote": "Kir yuvish mashinasi siqish (otjim) rejimiga o‘tayotganda baraban muvozanatsiz yuklansa rezonans silkinishi yuz beradi — mashinani tekis polga o‘rnating va haddan ortiq bir tomonlama yuklamang."
+        "safetyNote": "Kir yuvish mashinasi siqish (otjim) rejimiga o‘tayotganda baraban muvozanatsiz yuklansa rezonans silkinishi yuz beradi — mashinani tekis polga o‘rnating va haddan ortiq bir tomonlama yuklamang.",
+        "titleRu": "Спектрометр вынужденных колебаний и резонанса",
+        "goalRu": "Изменяя собственную частоту ω₀, частоту вынуждающей силы ω и коэффициент затухания β, исследуйте резонансную кривую A(ω).",
+        "predictionPromptRu": "Если в момент резонанса (ω = ω₀ = 6 rad/s) увеличить коэффициент затухания среды с β = 0,6 s⁻¹ до β = 1,2 s⁻¹ (в 2 раза), как изменится амплитуда в резонансном пике A_рез?",
+        "predictionOptionsRu": [
+          "Уменьшится в 2 раза (с 1,39 см до 0,69 см)",
+          "Увеличится в 2 раза",
+          "Уменьшится в 4 раза",
+          "Не изменится, так как сохраняется условие ω = ω₀"
+        ],
+        "predictionExplanationRu": "В точке ω = ω₀ первая скобка в знаменателе обращается в ноль, и A_рез = (F₀/m) / (2βω₀) уменьшается обратно пропорционально коэффициенту затухания β — ровно в 2 раза.",
+        "instructionsRu": [
+          "Зафиксировав ω₀ = 6 rad/s и β = 0,6 s⁻¹, запишите в таблицу амплитуды при ω = 2 rad/s, 6 rad/s (резонанс!) и 10 rad/s.",
+          "Оставаясь при ω = 6 rad/s, увеличьте β до 1,2 s⁻¹ и пронаблюдайте снижение высоты резонансного пика вдвое и его уплощение."
+        ],
+        "conclusionRu": "Резонанс возникает только вблизи ω ≈ ω₀; для защиты конструкций от резонансного разрушения либо изменяют собственную частоту ω₀, либо повышают затухание β с помощью демпферов.",
+        "safetyNoteRu": "При переходе стиральной машины в режим отжима неравномерная загрузка барабана вызывает резонансную вибрацию — устанавливайте машину на ровный пол и избегайте сильного перекоса белья."
       },
       "graphAnalysis": "Rezonans grafigi A(ω) chap tomonda ω → 0 da statik og‘ish A(0) = F₀/(mω₀²) = F₀/k qiymatidan boshlanadi (nol emas!), ω ≈ ω₀ da maksimumga erishadi va yuqori chastotalarda (ω ≫ ω₀) massa ulgurmay qolgani sababli A → 0 ga tushib ketadi.",
       "practicalActivity": {
@@ -499,7 +728,23 @@
           "Ikki stul orasiga tarang tortilgan ipga uchta kichik mayatnik osing: ikkitasining uzunligi bir xil (30 sm), uchinchisiniki qisqa (15 sm) bo‘lsin.",
           "Faqat 30 sm li birinchi mayatnikni tebratib qo‘yib yuboring va 15–20 soniya davomida qolgan ikki mayatnikni kuzating."
         ],
-        "expectedOutcome": "Xususiy davri teng bo‘lgan ikkinchi 30 sm li mayatnik rezonansga kirib katta amplituda oladi, 15 sm li mayatnik esa deyarli qimirlamaydi!"
+        "expectedOutcome": "Xususiy davri teng bo‘lgan ikkinchi 30 sm li mayatnik rezonansga kirib katta amplituda oladi, 15 sm li mayatnik esa deyarli qimirlamaydi!",
+        "titleRu": "Маятники Бартона: резонансная передача энергии между двумя маятниками на общей нити",
+        "goalRu": "Наблюдать резонансный обмен энергией между маятниками одинаковой длины в безопасном домашнем опыте.",
+        "safetyRulesRu": [
+          "Используйте лёгкие предметы (скрепки или небольшие ластики).",
+          "Закрепите горизонтально натянутую нить ниже уровня глаз."
+        ],
+        "measuredQuantitiesRu": [
+          "Длина 1-го (ведущего) маятника l₁ = 30 см",
+          "Длина 2-го маятника l₂ = 30 см и 3-го маятника l₃ = 15 см",
+          "Какой из маятников начнёт сильно раскачиваться"
+        ],
+        "stepsRu": [
+          "На туго натянутую между двумя стульями нить подвесьте три лёгких маятника: два одинаковой длины (30 см) и третий покороче (15 см).",
+          "Раскачайте и отпустите только первый маятник длиной 30 см и наблюдайте за двумя остальными в течение 15–20 секунд."
+        ],
+        "expectedOutcomeRu": "Второй маятник длиной 30 см с таким же собственным периодом войдёт в резонанс и раскачается с большой амплитудой, а маятник длиной 15 см останется почти неподвижным!"
       },
       "commonMistakes": [
         "Siljish x = A/2 bo‘lgan nuqtada «potensial va kinetik energiyalar o‘zaro teng bo‘ladi» deb o‘ylash — E_p ~ x² bo‘lgani uchun x = A/2 da E_p = ¼ E va E_k = ¾ E bo‘ladi! Energiyalar tenglashadigan nuqta x = A/√2 ≈ 0,71 A dir!",
@@ -514,7 +759,8 @@
           "backRu": "При |x| = A / √2 ≈ 0,707·A! Так как E_p = ½E требует x² = A²/2.",
           "example": "A = 10 sm bo‘lsa, E_p = E_k bo‘ladigan nuqta 5 sm emas, ≈ 7,07 sm!",
           "exampleUz": "Milliy sertifikatda eng ko‘p tuzoq qo‘yiladigan savol.",
-          "exampleRu": "Классическая ловушка в тестах сертификата."
+          "exampleRu": "Классическая ловушка в тестах сертификата.",
+          "frontRu": "При каком смещении x потенциальная и кинетическая энергии гармонических колебаний равны (E_p = E_k)?"
         },
         {
           "id": "fc_phys_05_02_02",
@@ -523,7 +769,8 @@
           "backRu": "Частота энергии f_E = 2f (в 2 раза больше), а период T_E = T / 2 (в 2 раза меньше).",
           "example": "f = 5 Hz tebranishda kinetik energiya har soniyada 10 marta maksimumga erishadi.",
           "exampleUz": "cos²(ωt) = (1 + cos(2ωt))/2 trigonometrik ayniyatidan kelib chiqadi.",
-          "exampleRu": "Следует из формулы понижения степени cos²(ωt)."
+          "exampleRu": "Следует из формулы понижения степени cos²(ωt).",
+          "frontRu": "С какой частотой и каким периодом изменяется кинетическая энергия тела, совершающего гармонические колебания с частотой f и периодом T?"
         },
         {
           "id": "fc_phys_05_02_03",
@@ -532,7 +779,8 @@
           "backRu": "Совпадение частоты внешней силы с собственной частотой: ω = ω₀. На дороге v_рез = L / T₀ = L · f₀.",
           "example": "L = 12 m, T₀ = 0,6 s ⇒ v_rez = 20 m/s = 72 km/soat.",
           "exampleUz": "Amaliy mexanik rezonans masalalarining yagona formulasi.",
-          "exampleRu": "Универсальная формула задач на путевой резонанс."
+          "exampleRu": "Универсальная формула задач на путевой резонанс.",
+          "frontRu": "В чём состоит условие резонанса и как найти резонансную скорость транспорта на стыках рельсов или неровностях дороги?"
         }
       ],
       "quiz": [
@@ -553,6 +801,19 @@
             "3 marta ortish maksimal tezlik v_max = ωA ga tegishli, energiyaga emas.",
             "Darajaga oshirish o‘rniga 2·3 ko‘paytma olingan.",
             "Amplitudaga bog‘liq bo‘lmagan kattalik — tebranish davri T, energiya emas."
+          ],
+          "promptRu": "Во сколько раз увеличится полная механическая энергия пружинного маятника, если амплитуду его гармонических колебаний увеличить в 3 раза?",
+          "optionsRu": [
+            "Увеличится в 9 раз",
+            "Увеличится в 3 раза",
+            "Увеличится в 6 раз",
+            "Не изменится"
+          ],
+          "explanationsRu": [
+            "Полная энергия E = ½ k A² пропорциональна квадрату амплитуды, поэтому она увеличится в 3² = 9 раз.",
+            "В 3 раза возрастает максимальная скорость v_max = ωA, а не энергия.",
+            "Вместо возведения в квадрат взято произведение 2·3.",
+            "От амплитуды не зависит период колебаний T, а энергия зависит."
           ]
         },
         {
@@ -572,6 +833,19 @@
             "L ni T₀ ga bo‘lish o‘rniga ko‘paytirib yuborilsa 6,25 chiqadi.",
             "T₀ = 1 s deb olingandagina 12,5 m/s chiqardi.",
             "Yarim davrga bo‘lib yuborish 50 m/s beradi."
+          ],
+          "promptRu": "Период собственных вертикальных колебаний пружин вагона, движущегося по железной дороге с длиной каждого рельса L = 12,5 m, равен T₀ = 0,5 s. При какой скорости поезда (в m/s) в вагоне возникнет резонанс?",
+          "optionsRu": [
+            "25 m/s",
+            "6,25 m/s",
+            "12,5 m/s",
+            "50 m/s"
+          ],
+          "explanationsRu": [
+            "При резонансе время прохождения стыков рельсов равно собственному периоду: T₀ = L / v ⇒ v = 12,5 / 0,5 = 25 m/s.",
+            "6,25 получается при умножении L на T₀ вместо деления.",
+            "12,5 m/s получилось бы лишь при T₀ = 1 s.",
+            "Деление на половину периода даёт 50 m/s."
           ]
         },
         {
@@ -591,6 +865,19 @@
             "4 Hz — koordinata, tezlik va tezlanishning o‘zgarish chastotasi.",
             "Davr 2 marta qisqarganda chastota 2 marta kamaymaydi, aksincha 2 marta ortadi.",
             "Chastota kvadratga ko‘tarilmaydi, ikkiga ko‘paytiriladi."
+          ],
+          "promptRu": "Координата тела, совершающего гармонические колебания, изменяется с частотой f = 4 Hz. С какой частотой периодически изменяется кинетическая энергия тела?",
+          "optionsRu": [
+            "8 Hz",
+            "4 Hz",
+            "2 Hz",
+            "16 Hz"
+          ],
+          "explanationsRu": [
+            "За один полный период колебаний тело дважды проходит положение равновесия с максимальной скоростью, поэтому частота E_k равна f_E = 2f = 2 · 4 = 8 Hz.",
+            "4 Hz — это частота изменения координаты, скорости и ускорения.",
+            "При уменьшении периода в 2 раза частота не уменьшается вдвое, а, наоборот, увеличивается в 2 раза.",
+            "Частота не возводится в квадрат, а умножается на 2."
           ]
         },
         {
@@ -610,6 +897,19 @@
             "2,5 sm = A/4 — bu ildiz olmasdan A ni 4 ga bo‘lib yuborishdan chiqadi.",
             "7,07 sm = A/√2 — bu E_k = E_p bo‘ladigan nuqta.",
             "3,33 sm = A/3 — to‘la energiya E = 4E_p ekanini hisobga olmaslik natijasi."
+          ],
+          "promptRu": "На каком расстоянии |x| от положения равновесия при гармонических колебаниях с амплитудой A = 10 см кинетическая энергия тела в 3 раза больше потенциальной (E_k = 3E_p)?",
+          "optionsRu": [
+            "5 см",
+            "2,5 см",
+            "7,07 см",
+            "3,33 см"
+          ],
+          "explanationsRu": [
+            "E = E_k + E_p = 3E_p + E_p = 4E_p ⇒ ½kA² = 4 · (½kx²) ⇒ x² = A² / 4 ⇒ |x| = A / 2 = 10 / 2 = 5 см.",
+            "2,5 см = A/4 получается при делении A на 4 без извлечения квадратного корня.",
+            "7,07 см = A/√2 — это точка, в которой E_k = E_p.",
+            "3,33 см = A/3 — результат игнорирования того, что полная энергия E = 4E_p."
           ]
         },
         {
@@ -629,6 +929,19 @@
             "4 marta — bu amplitudaning kamayish karraligi, energiyaniki emas.",
             "2³ = 8 marta 15 s dagi energiya yoki 30 s dagi amplituda o‘zgarishiga to‘g‘ri keladi.",
             "2 marta faqat 5 s dagi energiya yoki 10 s dagi amplituda kamayishidir."
+          ],
+          "promptRu": "Амплитуда затухающих колебаний маятника из-за сопротивления среды уменьшается в 2 раза каждые 10 секунд. Во сколько раз уменьшится полная механическая энергия маятника спустя 20 секунд от начального момента?",
+          "optionsRu": [
+            "В 16 раз",
+            "В 4 раза",
+            "В 8 раз",
+            "В 2 раза"
+          ],
+          "explanationsRu": [
+            "За 20 s проходят два интервала по 10 s, поэтому амплитуда уменьшается в 2 · 2 = 4 раза (A₂ = A₀ / 4). Так как энергия E ~ A², она уменьшится в 4² = 16 раз!",
+            "В 4 раза уменьшается амплитуда, а не энергия.",
+            "В 2³ = 8 раз энергия уменьшится за 15 s (или амплитуда за 30 s).",
+            "В 2 раза уменьшается энергия за 5 s либо амплитуда за 10 s."
           ]
         }
       ],
@@ -649,6 +962,19 @@
           "½ koeffitsiyentisiz 150 · 0,0016 = 0,24 J chiqadi.",
           "A² o‘rniga A = 0,04 m ni birinchi darajada ko‘paytirish 3,0 J beradi.",
           "0,04² ni 0,016 deb olishdan 1,2 J chiqadi."
+        ],
+        "promptRu": "Тело, закреплённое на пружине жёсткостью k = 150 N/m, совершает гармонические колебания с амплитудой A = 4 см. Найдите полную механическую энергию колебаний.",
+        "optionsRu": [
+          "0,12 J",
+          "0,24 J",
+          "3,0 J",
+          "1,2 J"
+        ],
+        "explanationsRu": [
+          "A = 4 см = 0,04 m. E = ½ k A² = 0,5 · 150 · 0,0016 = 75 · 0,0016 = 0,12 J.",
+          "Без коэффициента ½ произведение 150 · 0,0016 даёт 0,24 J.",
+          "Умножение на первую степень A = 0,04 m вместо A² даёт 3,0 J.",
+          "Ошибочное вычисление 0,04² = 0,016 приводит к 1,2 J."
         ]
       },
       "summary": [
@@ -659,7 +985,37 @@
       "provenance": [
         "UZBMB Fizika fanidan Milliy sertifikat spetsifikatsiyasi (Tebranishlar energiyasi, majburiy tebranishlar va rezonans)",
         "OpenStax University Physics Volume 1, Chapter 15.5–15.6: Damped and Forced Oscillations (CC BY 4.0)"
-      ]
+      ],
+      "translationSource": "ai",
+      "titleRu": "Превращение энергии при колебаниях, затухающие колебания и резонанс",
+      "descriptionRu": "Полная механическая энергия гармонического осциллятора, изменение энергии с частотой 2f, затухающие и вынужденные колебания, условие резонанса.",
+      "priorKnowledgeRu": [
+        "Потенциальная энергия пружины E_p = ½kx² и кинетическая энергия E_k = ½mv² (lesson_phys_02_04)",
+        "Циклическая частота ω и период T = 2π/ω (lesson_phys_05_01)"
+      ],
+      "objectivesRu": [
+        "Применяет формулу полной механической энергии гармонических колебаний E = ½kA² = ½mv_max² = ½kx² + ½mv².",
+        "Объясняет, почему при частоте колебаний f кинетическая и потенциальная энергии изменяются с частотой 2f.",
+        "Анализирует условие резонанса при вынужденных колебаниях (ω ≈ ω₀, T_внеш = T₀) и влияние коэффициента затухания на высоту резонансного пика."
+      ],
+      "phenomenonRu": "В 1940 году огромный подвесной Такомский мост в США под действием умеренного, даже не ураганного ветра начал скручиваться волнами и рухнул; а обычные детские качели можно раскачать до самого неба лёгкими толчками пальца, если подталкивать их точно в такт! Как малая периодическая сила способна раскачать гигантскую амплитуду?",
+      "explanationRu": [
+        "В идеальной колебательной системе без трения полная механическая энергия сохраняется постоянной и в любой момент равна сумме потенциальной и кинетической энергий: $E = E_p + E_k = \\frac{1}{2}kx^2 + \\frac{1}{2}mv^2 = \\frac{1}{2}kA^2 = \\frac{1}{2}mv_{\\max}^2$. Обратите внимание: полная энергия пропорциональна **квадрату** амплитуды ($E \\sim A^2$)! За один полный период колебаний $T$ груз проходит положение равновесия **дважды** и достигает крайних точек тоже **дважды** — поэтому $E_k$ и $E_p$ изменяются с частотой, в **2 раза большей** частоты колебаний ($f_E = 2f$, период $T_E = T/2$)!",
+        "В реальной среде из-за сопротивления воздуха и трения механическая энергия постепенно переходит во внутреннюю тепловую энергию — возникают **затухающие колебания** с убывающей во времени амплитудой ($A(t) = A_0 e^{-\\beta t}$, где $\\beta$ — коэффициент затухания). Чтобы колебания не затухали, на систему должна действовать периодическая внешняя сила $F(t) = F_0\\cos(\\omega t)$; такие колебания называются **вынужденными**, и в установившемся режиме тело колеблется не с собственной частотой $\\omega_0$, а именно с частотой внешней силы $\\omega$!",
+        "**Резонанс** — явление резкого возрастания амплитуды вынужденных колебаний при приближении частоты внешней вынуждающей силы $\\omega$ к собственной частоте колебаний системы $\\omega_0$ ($\\omega \\approx \\omega_0$ или $T_{\\text{внеш}} \\approx T_0$)! Чем меньше затухание (сопротивление $\\beta$), тем выше и острее резонансный пик. Резонанс полезен при настройке радиоприёмника на нужную волну и в медицинской МРТ-томографии, но опасен для мостов, крыльев самолётов и валов двигателей, поэтому там его гасят специальными демпферами (амортизаторами)."
+      ],
+      "lawOriginAndLimitsRu": "При малом затухании ($\\beta \\ll \\omega_0$) амплитудный резонанс наблюдается строго в точке $\\omega = \\omega_0$; в среде с сильным вязким сопротивлением резонансный пик смещается к чуть меньшей частоте ($\\omega_{\\text{рез}} = \\sqrt{\\omega_0^2 - 2\\beta^2}$), а при $\\beta \\ge \\omega_0 / \\sqrt{2}$ резонансный пик исчезает полностью.",
+      "graphAnalysisRu": "Резонансная кривая A(ω) слева при ω → 0 начинается не с нуля, а со статического отклонения A(0) = F₀/(mω₀²) = F₀/k, достигает максимума вблизи ω ≈ ω₀ и спадает к A → 0 на высоких частотах (ω ≫ ω₀), когда масса не успевает следовать за быстрыми толчками.",
+      "commonMistakesRu": [
+        "Считать, что при смещении x = A/2 «потенциальная и кинетическая энергии равны» — поскольку E_p ~ x², при x = A/2 имеем E_p = ¼ E и E_k = ¾ E! Энергии равны в точке x = A/√2 ≈ 0,71 A!",
+        "Полагать, что при частоте колебаний f энергия тоже меняется с частотой f — из-за возведения в квадрат энергия не зависит от знака и колеблется с частотой 2f (периодом T/2).",
+        "Думать, что установившиеся вынужденные колебания происходят с собственной частотой ω₀ — вынужденные колебания ВСЕГДА происходят с частотой внешней силы ω!"
+      ],
+      "summaryRu": [
+        "Полная энергия гармонических колебаний E = ½kA² = ½mv_max² пропорциональна квадрату амплитуды, причём энергии E_k и E_p переходят друг в друга с частотой 2f.",
+        "При приближении частоты внешней вынуждающей силы к собственной частоте системы (ω ≈ ω₀) амплитуда вынужденных колебаний резко возрастает — возникает явление резонанса."
+      ],
+      "nextStepBridgeRu": "Что произойдёт, если колебания из одной точки начнут передаваться частицам упругой среды? На следующем уроке мы откроем для себя механические волны, физику звука и эффект Доплера!"
     },
     {
       "id": "lesson_phys_05_03",
@@ -693,7 +1049,8 @@
           "siUnit": "m",
           "meaning": "To‘lqinning bir tebranish davri T ichida tarqalish masofasi; qo‘shni ikki do‘nglik orasidagi masofa.",
           "en": "Wavelength",
-          "ru": "Длина волны"
+          "ru": "Длина волны",
+          "meaningRu": "Расстояние, на которое распространяется волна за один период колебаний T; расстояние между двумя соседними гребнями."
         },
         {
           "term": "Ko‘ndalang va bo‘ylama to‘lqin",
@@ -701,7 +1058,8 @@
           "siUnit": "—",
           "meaning": "Muhit zarralari tarqalish yo‘nalishiga tik (ko‘ndalang) yoki parallel (bo‘ylama) tebranadigan to‘lqin turlari.",
           "en": "Transverse and longitudinal waves",
-          "ru": "Поперечная и продольная волны"
+          "ru": "Поперечная и продольная волны",
+          "meaningRu": "Виды волн, в которых частицы среды колеблются перпендикулярно (поперечная) или параллельно (продольная) направлению распространения."
         },
         {
           "term": "Ultratovush va exolokatsiya",
@@ -709,7 +1067,8 @@
           "siUnit": "Hz, m",
           "meaning": "Yuqori chastotali yo‘naltirilgan tovush impulslarining qaytish vaqtidan masofani aniqlash usuli.",
           "en": "Ultrasound and echolocation",
-          "ru": "Ультразвук и эхолокация"
+          "ru": "Ультразвук и эхолокация",
+          "meaningRu": "Метод определения расстояния по времени возвращения отражённых высокочастотных направленных звуковых импульсов."
         },
         {
           "term": "Dopler effekti",
@@ -717,7 +1076,8 @@
           "siUnit": "Hz",
           "meaning": "Manba va kuzatuvchining nisbiy harakati tufayli qabul qilinadigan to‘lqin chastotasining o‘zgarishi.",
           "en": "Doppler effect",
-          "ru": "Эффект Доплера"
+          "ru": "Эффект Доплера",
+          "meaningRu": "Изменение воспринимаемой частоты волны вследствие относительного движения источника и наблюдателя."
         }
       ],
       "formula": {
@@ -726,17 +1086,21 @@
         "variables": [
           {
             "symbol": "v_havo ≈ 340 m/s",
-            "meaning": "20 °C haroratda havoda tovushning tarqalish tezligi (suvda ~1500 m/s, po‘latda ~5000 m/s)"
+            "meaning": "20 °C haroratda havoda tovushning tarqalish tezligi (suvda ~1500 m/s, po‘latda ~5000 m/s)",
+            "meaningRu": "Скорость распространения звука в воздухе при 20 °C (в воде ~1500 m/s, в стали ~5000 m/s)"
           },
           {
             "symbol": "Δx = λ/2 → Δφ = π",
-            "meaning": "Qarama-qarshi fazada tebranuvchi eng yaqin nuqtalar orasi yarim to‘lqin uzunligiga teng"
+            "meaning": "Qarama-qarshi fazada tebranuvchi eng yaqin nuqtalar orasi yarim to‘lqin uzunligiga teng",
+            "meaningRu": "Расстояние между ближайшими точками, колеблющимися в противофазе, равно половине длины волны"
           },
           {
             "symbol": "+v_k va −v_m",
-            "meaning": "Dopler formulasida yaqinlashishda surat qo‘shiladi, maxraj ayiriladi (f' > f₀)"
+            "meaning": "Dopler formulasida yaqinlashishda surat qo‘shiladi, maxraj ayiriladi (f' > f₀)",
+            "meaningRu": "В формуле Доплера при сближении в числителе ставится «+», а в знаменателе «−» (f' > f₀)"
           }
-        ]
+        ],
+        "descriptionRu": "Длина волны, разность фаз, расстояние при эхолокации и акустический эффект Доплера."
       },
       "workedExamples": [
         {
@@ -748,7 +1112,15 @@
             "Ultratovush impulsi tubga tushib va qaytib chiqib jami 2h yo‘lni bosib o‘tadi.",
             "Demak chuqurlik: h = (1500 m/s · 1,6 s) / 2 = 2400 / 2 = 1200 m."
           ],
-          "answer": "h = 1200 m"
+          "answer": "h = 1200 m",
+          "titleRu": "Задача 1 (Стандарт): Измерение глубины моря с помощью эхолота",
+          "problemRu": "Эхолот научно-исследовательского судна принял отражённый от морского дна ультразвуковой сигнал спустя t = 1,6 s после его отправки. Найдите глубину моря в этом месте, если скорость звука в морской воде v = 1500 m/s.",
+          "givenRu": "t = 1,6 s; v = 1500 m/s",
+          "solutionStepsRu": [
+            "Ультразвуковой импульс доходит до дна и возвращается обратно, проходя суммарный путь 2h.",
+            "Следовательно, глубина равна: h = (1500 m/s · 1,6 s) / 2 = 2400 / 2 = 1200 m."
+          ],
+          "answerRu": "h = 1200 m"
         },
         {
           "title": "2-masala (Milliy sertifikat): Tovushning havodan suvga o‘tishi",
@@ -760,7 +1132,16 @@
             "Havodagi to‘lqin uzunligi: λ₁ = 340 / 680 = 0,5 m.",
             "Suvdagi to‘lqin uzunligi: λ₂ = 1360 / 680 = 2,0 m (tezlik 4 marta ortgani uchun λ ham 4 marta ortdi)."
           ],
-          "answer": "f = 680 Hz (o‘zgarmaydi); λ₁ = 0,5 m; λ₂ = 2,0 m"
+          "answer": "f = 680 Hz (o‘zgarmaydi); λ₁ = 0,5 m; λ₂ = 2,0 m",
+          "titleRu": "Задача 2 (Национальный сертификат): Переход звука из воздуха в воду",
+          "problemRu": "Звуковая волна частотой f = 680 Hz перешла из воздуха (v₁ = 340 m/s) в воду (v₂ = 1360 m/s). Найдите частоту и длины волн звука в обеих средах.",
+          "givenRu": "f = 680 Hz; v₁ = 340 m/s; v₂ = 1360 m/s",
+          "solutionStepsRu": [
+            "При переходе в другую среду частота колебаний не меняется: f₁ = f₂ = 680 Hz.",
+            "Длина волны в воздухе: λ₁ = 340 / 680 = 0,5 m.",
+            "Длина волны в воде: λ₂ = 1360 / 680 = 2,0 m (поскольку скорость возросла в 4 раза, λ также возросла в 4 раза)."
+          ],
+          "answerRu": "f = 680 Hz (не меняется); λ₁ = 0,5 m; λ₂ = 2,0 m"
         }
       ],
       "visual": {
@@ -773,19 +1154,28 @@
           {
             "symbol": "λ = v / f",
             "label": "Bir davrdagi fazoviy qadam",
-            "valueHint": "Bir xil muhitda (v=const) f ortsa λ qisqaradi"
+            "valueHint": "Bir xil muhitda (v=const) f ortsa λ qisqaradi",
+            "labelRu": "Пространственный шаг за один период",
+            "valueHintRu": "В одной среде (v=const) с ростом f длина волны λ уменьшается"
           },
           {
             "symbol": "v = f(muhit)",
             "label": "Tezlikni muhit belgilaydi",
-            "valueHint": "v_qattiq > v_suyuq > v_gaz; vakuumda 0"
+            "valueHint": "v_qattiq > v_suyuq > v_gaz; vakuumda 0",
+            "labelRu": "Скорость определяется средой",
+            "valueHintRu": "v_тв > v_жидк > v_газ; в вакууме 0"
           },
           {
             "symbol": "f = f(manba)",
             "label": "Chastotani manba belgilaydi",
-            "valueHint": "Muhitdan muhitga o‘tganda f o‘zgarmaydi!"
+            "valueHint": "Muhitdan muhitga o‘tganda f o‘zgarmaydi!",
+            "labelRu": "Частота определяется источником",
+            "valueHintRu": "При переходе из среды в среду f не меняется!"
           }
-        ]
+        ],
+        "titleRu": "Профиль бегущей плоской волны y(x, t) и локальные колебания частиц",
+        "captionRu": "Гребень волны движется вправо со скоростью v, однако выделенная частица среды лишь колеблется вверх-вниз на своём месте!",
+        "altTextRu": "Схема длины синусоидальной волны λ и скорости колебания частиц в упругой среде"
       },
       "lab": {
         "simKind": "wave_propagation",
@@ -807,7 +1197,23 @@
         ],
         "conclusion": "To‘lqin tarqalish tezligi faqat muhitning elastiklik va zichlik xossalariga, chastota faqat manbaga, to‘lqin uzunligi λ = v/f esa ikkalasining nisbatiga bog‘liq.",
         "safetyLevel": "safe_home",
-        "safetyNote": "Quloqchinlarda (naushnikda) uzoq vaqt yuqori ovoz balandligida (85 dB dan yuqori) tovush tinglash eshitish hujayralariga qaytarilmas zarar yetkazadi — ovozni me’yorda saqlang."
+        "safetyNote": "Quloqchinlarda (naushnikda) uzoq vaqt yuqori ovoz balandligida (85 dB dan yuqori) tovush tinglash eshitish hujayralariga qaytarilmas zarar yetkazadi — ovozni me’yorda saqlang.",
+        "titleRu": "Генератор механических волн и исследовательский стенд λ = v / f",
+        "goalRu": "Изменяя частоту источника f, скорость волны в среде v и амплитуду A, проверьте изменение длины волны λ и волнового числа k = 2π/λ.",
+        "predictionPromptRu": "Если в одной и той же среде (v = 8 m/s постоянно) частоту источника колебаний увеличить с f = 2,0 Hz до f = 4,0 Hz (в 2 раза), как изменится длина волны λ?",
+        "predictionOptionsRu": [
+          "Уменьшится в 2 раза (с 4,00 m до 2,00 m)",
+          "Увеличится в 2 раза (с 4,00 m до 8,00 m)",
+          "Не изменится, так как среда осталась прежней",
+          "Уменьшится в 4 раза"
+        ],
+        "predictionExplanationRu": "Поскольку среда не изменилась, v = 8 m/s остаётся постоянной; при вдвое более частых колебаниях источника гребни располагаются вдвое ближе друг к другу: λ = 8 / 4 = 2,00 m.",
+        "instructionsRu": [
+          "При f = 2,0 Hz, v = 8 m/s и A = 6 см занесите в таблицу λ = 4,00 m.",
+          "Сначала установите f = 4,0 Hz и пронаблюдайте уменьшение λ, затем увеличьте v = 16 m/s (переход в более упругую среду) и сравните в таблице возвращение λ к 4,00 m."
+        ],
+        "conclusionRu": "Скорость распространения волны зависит только от упругих и плотностных свойств среды, частота — только от источника, а длина волны λ = v/f — от их отношения.",
+        "safetyNoteRu": "Длительное прослушивание громкого звука в наушниках (свыше 85 дБ) необратимо повреждает слуховые клетки — поддерживайте умеренный уровень громкости."
       },
       "graphAnalysis": "To‘lqinning ikki xil grafigini aslo adashtirmang! y(t) grafigida gorizontal o‘q VAQT (s) bo‘lib, qo‘shni cho‘qqilar orasi davr T ni beradi; y(x) «fotosurat» grafigida esa gorizontal o‘q KOORDINATA (m) bo‘lib, qo‘shni cho‘qqilar orasi to‘lqin uzunligi λ ni beradi! Ikkala grafik birga berilsa, tezlik v = λ / T darhol topiladi!",
       "practicalActivity": {
@@ -826,7 +1232,22 @@
           "Aks-sado uchun: baland devordan L = 85 m masofada turib keskin chapak chaling va aks-sado qaytish vaqti t ≈ 2L / 340 ≈ 0,5 s ekanini tekshiring.",
           "Yoki chaqmoq chaqnagan lahzadan ovoz kelguncha o‘tgan soniyalarni sanab, har 3 soniya taxminan 1 km (3 · 340 ≈ 1020 m) masofaga tengligini baholang."
         ],
-        "expectedOutcome": "Tovush havoda har 1 km masofani taxminan 3 soniyada bosib o‘tishi yaqqol his etiladi."
+        "expectedOutcome": "Tovush havoda har 1 km masofani taxminan 3 soniyada bosib o‘tishi yaqqol his etiladi.",
+        "titleRu": "Определение расстояния в воздухе по молнии и грому (или по эху)",
+        "goalRu": "Вычислить расстояние, используя разницу между скоростью света (c = 300 000 km/s — мгновенно) и скоростью звука (v ≈ 340 m/s).",
+        "safetyRulesRu": [
+          "Во время грозы ведите наблюдение только из закрытого помещения (через окно) — не стойте на открытой местности или под деревьями!",
+          "Опыт с эхом можно провести, хлопнув в ладоши на расстоянии не менее 50–60 m от стены высокого здания."
+        ],
+        "measuredQuantitiesRu": [
+          "Задержка между вспышкой молнии и раскатом грома Δt (s) или время возврата эха t (s)",
+          "Вычисленное расстояние s (m)"
+        ],
+        "stepsRu": [
+          "Для опыта с эхом: встаньте на расстоянии L = 85 m от высокой стены, резко хлопните в ладоши и убедитесь, что эхо возвращается примерно через t ≈ 2L / 340 ≈ 0,5 s.",
+          "Либо отсчитайте секунды от вспышки молнии до раската грома и оцените расстояние, зная, что каждые 3 секунды соответствуют примерно 1 km (3 · 340 ≈ 1020 m)."
+        ],
+        "expectedOutcomeRu": "Становится наглядно ощутимо, что звук проходит каждый километр в воздухе примерно за 3 секунды."
       },
       "commonMistakes": [
         "Exolot va aks-sado masalalarida s = v·t deb 2 ga bo‘lishni unutish — signal to‘siqqa borib va QAYTIB kelgani uchun s = v·t / 2 bo‘ladi!",
@@ -841,7 +1262,8 @@
           "backRu": "Частота f (и период T) НЕ МЕНЯЕТСЯ! Скорость v и длина волны λ = v/f изменяются в одинаковое число раз.",
           "example": "Havodan suvga o‘tganda tovush tezligi ~4,4 marta ortsa, λ ham ~4,4 marta uzayadi.",
           "exampleUz": "Ham mexanik to‘lqinlar, ham yorug‘lik to‘lqinlari uchun umumiy qonun!",
-          "exampleRu": "Универсальный закон и для звука, и для света!"
+          "exampleRu": "Универсальный закон и для звука, и для света!",
+          "frontRu": "Какая величина не изменяется, а какие изменяются при переходе волны из одной среды в другую?"
         },
         {
           "id": "fc_phys_05_03_02",
@@ -850,7 +1272,8 @@
           "backRu": "Продольные волны распространяются во всех средах; поперечные — только в твёрдых телах (и на поверхности жидкости).",
           "example": "Havodagi tovush — sof bo‘ylama mexanik to‘lqin; vakuumda esa tovush tarqalmaydi.",
           "exampleUz": "Nazariy testlarda muntazam so‘raladigan savol.",
-          "exampleRu": "Частый теоретический вопрос на экзамене."
+          "exampleRu": "Частый теоретический вопрос на экзамене.",
+          "frontRu": "Какие типы механических волн могут распространяться в газах, жидкостях и твёрдых телах?"
         },
         {
           "id": "fc_phys_05_03_03",
@@ -859,7 +1282,8 @@
           "backRu": "Δφ = (2π / λ) · Δx. При Δx = k·λ — в одной фазе, при Δx = (2k+1)·λ/2 — в противофазе.",
           "example": "Δx = λ / 4 bo‘lsa, fazalar farqi Δφ = π / 2 rad (90°).",
           "exampleUz": "Interferensiya mavzusi uchun ham poydevor formula.",
-          "exampleRu": "Базовая формула также для темы интерференции."
+          "exampleRu": "Базовая формула также для темы интерференции.",
+          "frontRu": "Как найти разность фаз Δφ между двумя точками, находящимися на расстоянии Δx вдоль направления распространения волны?"
         }
       ],
       "quiz": [
@@ -880,6 +1304,19 @@
             "Manba o‘zgarmasa chastota o‘zgarishi mumkin emas.",
             "Suvda tovush tezligi kamaymaydi, aksincha ~4,4 marta ortadi.",
             "Chastota muhit almashinuvida doimiy saqlanadi."
+          ],
+          "promptRu": "Как изменяются частота колебаний (f) и длина волны (λ) звуковой волны при её переходе из воздуха в воду?",
+          "optionsRu": [
+            "Частота не меняется, длина волны увеличивается",
+            "Частота увеличивается, длина волны не меняется",
+            "Частота не меняется, длина волны уменьшается",
+            "Частота уменьшается, длина волны увеличивается"
+          ],
+          "explanationsRu": [
+            "Поскольку частоту задаёт источник колебаний, при смене среды она не меняется; скорость звука в воде выше, чем в воздухе, поэтому длина волны λ = v/f увеличивается.",
+            "Если источник не меняется, частота измениться не может.",
+            "Скорость звука в воде не уменьшается, а возрастает примерно в 4,4 раза.",
+            "При переходе из одной среды в другую частота остаётся постоянной."
           ]
         },
         {
@@ -899,6 +1336,19 @@
             "3600 m — tovush bosib o‘tgan jami borib-kelish yo‘li (2h), uni 2 ga bo‘lish zarur.",
             "v / t nisbat uzunlik o‘lchamligini bermaydi.",
             "2,4 s o‘rniga 1,6 s ko‘paytirilganda 1200 m chiqadi."
+          ],
+          "promptRu": "Судовой эхолот принял отражённый ультразвуковой сигнал, посланный вертикально вниз, спустя 2,4 s. Найдите глубину моря, если скорость звука в воде равна 1500 m/s.",
+          "optionsRu": [
+            "1800 m",
+            "3600 m",
+            "625 m",
+            "1200 m"
+          ],
+          "explanationsRu": [
+            "Поскольку звук проходит путь до дна и обратно, h = v · t / 2 = (1500 · 2,4) / 2 = 1800 m.",
+            "3600 m — это полный путь звука туда и обратно (2h); его нужно разделить на 2.",
+            "Отношение v / t не имеет размерности длины.",
+            "1200 m получается при умножении на 1,6 s вместо 2,4 s."
           ]
         },
         {
@@ -918,6 +1368,19 @@
             "π rad Δx = λ/2 = 2 m masofadagi nuqtalarga mos keladi.",
             "2π o‘rniga π qo‘llanganda π/4 rad chiqadi.",
             "2π rad Δx = λ = 4 m masofaga mos keladi."
+          ],
+          "promptRu": "Найдите разность фаз колебаний двух точек, лежащих на расстоянии Δx = 1 m друг от друга вдоль луча плоской волны, распространяющейся со скоростью v = 12 m/s и частотой f = 3 Hz.",
+          "optionsRu": [
+            "π / 2 рад",
+            "π рад",
+            "π / 4 рад",
+            "2π рад"
+          ],
+          "explanationsRu": [
+            "Длина волны λ = v / f = 12 / 3 = 4 m. Разность фаз Δφ = (2π / λ) · Δx = (2π / 4) · 1 = π / 2 рад.",
+            "π рад соответствует точкам на расстоянии Δx = λ/2 = 2 m.",
+            "π / 4 рад получается при подстановке π вместо 2π.",
+            "2π рад соответствует расстоянию Δx = λ = 4 m."
           ]
         },
         {
@@ -937,6 +1400,19 @@
             "f ni t/N = 0,5 Hz deb teskari olish 1,5 · 0,5 = 0,75 m/s beradi.",
             "Chastotani 1 Hz deb olishdan 1,5 m/s chiqadi.",
             "10 s ga bo‘lish qadamini qoldirib ketish 30 m/s beradi."
+          ],
+          "promptRu": "Рыболовный поплавок на поверхности озера под действием волн поднялся и опустился 20 раз за 10 секунд. Найдите скорость распространения волны, если расстояние между двумя соседними гребнями равно 1,5 m.",
+          "optionsRu": [
+            "3,0 m/s",
+            "0,75 m/s",
+            "1,5 m/s",
+            "30 m/s"
+          ],
+          "explanationsRu": [
+            "Частота f = N / t = 20 / 10 = 2 Hz. Расстояние между соседними гребнями λ = 1,5 m. Скорость v = λ · f = 1,5 · 2 = 3,0 m/s.",
+            "При обратном вычислении f = t/N = 0,5 Hz получается 1,5 · 0,5 = 0,75 m/s.",
+            "1,5 m/s получается, если принять частоту за 1 Hz.",
+            "Если пропустить деление на 10 s, получится 30 m/s."
           ]
         },
         {
@@ -956,6 +1432,19 @@
             "604 Hz manba kuzatuvchidan uzoqlashganda f₀ · 340 / 360 dan chiqadi.",
             "Kuzatuvchi harakatlanayotgan formulani f₀(v + v_m)/v = 640 · 360 / 340 ≈ 678 Hz deb qo‘llash akustikada manba harakatidan farq qiladi!",
             "600 Hz = 640 · 320 / 340 surat va maxraj o‘rni almashganda chiqadi."
+          ],
+          "promptRu": "Специальный автомобиль с сиреной собственной частоты f₀ = 640 Hz движется прямо к неподвижному наблюдателю со скоростью v_и = 20 m/s. Какую частоту звука услышит наблюдатель, если скорость звука в воздухе v = 340 m/s?",
+          "optionsRu": [
+            "680 Hz",
+            "604 Hz",
+            "678 Hz",
+            "600 Hz"
+          ],
+          "explanationsRu": [
+            "При приближении источника к неподвижному наблюдателю формула Доплера даёт: f' = f₀ · v / (v − v_и) = 640 · 340 / (340 − 20) = 640 · 340 / 320 = 2 · 340 = 680 Hz.",
+            "604 Hz получается при удалении источника: f₀ · 340 / 360.",
+            "Применение формулы для движущегося наблюдателя f₀(v + v_и)/v = 640 · 360 / 340 ≈ 678 Hz ошибочно — в акустике движение источника и наблюдателя несимметричны!",
+            "600 Hz = 640 · 320 / 340 возникает при перестановке числителя и знаменателя."
           ]
         }
       ],
@@ -976,6 +1465,19 @@
           "f / v = 400 / 340 ≈ 1,18 m⁻¹ teskari nisbat olingan.",
           "v va f ko‘paytirilganda fizik ma’nosiz son hosil bo‘ladi.",
           "O‘nlik vergul bir xona surilib ketgan."
+        ],
+        "promptRu": "Найдите длину волны музыкального звука в воздухе с частотой колебаний 400 Hz и скоростью распространения 340 m/s.",
+        "optionsRu": [
+          "0,85 m",
+          "1,18 m",
+          "136 m",
+          "8,5 m"
+        ],
+        "explanationsRu": [
+          "Длина волны равна: λ = v / f = 340 m/s / 400 Hz = 0,85 m.",
+          "f / v = 400 / 340 ≈ 1,18 m⁻¹ — взято обратное отношение.",
+          "Перемножение v и f не имеет физического смысла для длины волны.",
+          "Десятичная запятая сдвинута на один разряд."
         ]
       },
       "summary": [
@@ -986,7 +1488,37 @@
       "provenance": [
         "UZBMB Fizika fanidan Milliy sertifikat spetsifikatsiyasi (Mexanik to‘lqinlar, tovush va Dopler effekti)",
         "OpenStax University Physics Volume 1, Chapters 16–17: Waves and Sound (CC BY 4.0)"
-      ]
+      ],
+      "translationSource": "ai",
+      "titleRu": "Механические волны, свойства звука и эффект Доплера",
+      "descriptionRu": "Поперечные и продольные волны, длина волны λ = vT = v/f, разность фаз, высота и громкость звука, эхолот и эффект Доплера.",
+      "priorKnowledgeRu": [
+        "Период колебаний T, частота f и фаза φ (lesson_phys_05_01)",
+        "Упругость и агрегатные состояния вещества (твёрдое, жидкое, газообразное)"
+      ],
+      "objectivesRu": [
+        "Различает поперечные и продольные волны, применяет формулы λ = vT = v/f и Δφ = (2π/λ)·Δx.",
+        "Учитывает неизменность частоты звука при переходе из одной среды в другую (f = const) и рассчитывает расстояние по эху / эхолоту s = vt/2.",
+        "Применяет формулу эффекта Доплера f' = f₀(v ± v_н)/(v ∓ v_и) для движущихся источника и наблюдателя."
+      ],
+      "phenomenonRu": "Во время «живой волны» на стадионе зрители не уходят со своих мест — они лишь встают и садятся, но сама волна за считанные секунды обегает весь стадион! А замечали ли вы, что сирена приближающейся машины скорой помощи звучит тоньше (выше), но как только машина проезжает мимо и начинает удаляться, звук сразу становится ниже?",
+      "explanationRu": [
+        "Процесс распространения колебаний в упругой среде с течением времени называется **механической волной**. Важный физический факт: при распространении волны частицы среды не переносятся вместе с ней — волна переносит **не вещество, а энергию и импульс**! Если частицы колеблются перпендикулярно направлению распространения волны, образуется **поперечная волна** (только в твёрдых телах и на поверхности жидкости); если колебания сжатия-разрежения происходят вдоль направления распространения — образуется **продольная волна** (в газах, жидкостях и твёрдых телах!).",
+        "Расстояние, на которое волна распространяется за один период $T$ (или расстояние между двумя ближайшими точками, колеблющимися в одинаковой фазе), называется **длиной волны**: $\\lambda = v T = \\frac{v}{f}$. Разность фаз двух точек, находящихся на расстоянии $\\Delta x$ вдоль луча волны, равна $\\Delta\\varphi = \\frac{2\\pi}{\\lambda}\\Delta x$. При переходе волны из одной среды в другую **частота колебаний не меняется** ($f = \\text{const}$, так как её задаёт источник!), а скорость $v$ и длина волны $\\lambda$ изменяются в одинаковое число раз ($\\lambda_2 / \\lambda_1 = v_2 / v_1$).",
+        "Человеческое ухо слышит продольные механические волны в диапазоне от $16\\text{ Hz}$ до $20\\,000\\text{ Hz}$ — **звук** ($f < 16\\text{ Hz}$ — инфразвук, $f > 20\\text{ kHz}$ — ультразвук). **Высота** (тон) звука определяется частотой $f$, а **громкость** (интенсивность) — амплитудой $A$; в вакууме механические волны не распространяются! При эхе и эхолокации звук проходит путь туда и обратно, поэтому расстояние до препятствия равно $s = \\frac{v t}{2}$. При движении источника ($v_m$) или наблюдателя ($v_k$) относительно среды воспринимаемая частота изменяется — это **эффект Доплера**: при сближении частота растёт, при удалении уменьшается: $f' = f_0 \\frac{v \\pm v_k}{v \\mp v_m}$ (верхние знаки соответствуют сближению)."
+      ],
+      "lawOriginAndLimitsRu": "Для распространения механической волны необходима упругая материальная среда — в космическом вакууме звук взрыва не слышен! Формула Доплера $f' = f_0(v \\pm v_k)/(v \\mp v_m)$ справедлива, пока скорости источника и наблюдателя меньше скорости звука в среде ($v_m < v$); если же $v_m > v$ (сверхзвуковой самолёт), возникает коническая ударная волна (конус Маха).",
+      "graphAnalysisRu": "Никогда не путайте два вида графиков волны! На графике y(t) по горизонтальной оси отложено ВРЕМЯ (s), и расстояние между соседними гребнями даёт период T; а на «мгновенной фотографии» y(x) по горизонтали отложена КООРДИНАТА (m), и расстояние между соседними гребнями даёт длину волны λ! Если даны оба графика, скорость v = λ / T находится мгновенно!",
+      "commonMistakesRu": [
+        "Забывать делить на 2 в задачах на эхолот и эхо, используя s = v·t — сигнал доходит до преграды и возвращается ОБРАТНО, поэтому s = v·t / 2!",
+        "Думать, что при переходе звука из воздуха в воду «меняется частота» или «звук замедляется, потому что вода плотнее» — частота НЕ МЕНЯЕТСЯ, а из-за очень малой сжимаемости (высокой упругости) воды звук в ней распространяется примерно в 4,4 раза БЫСТРЕЕ, чем в воздухе!",
+        "Считать, что от 1-го до 5-го гребня волны укладывается 5λ — между 1-м и 5-м гребнем не 5, а 5 − 1 = 4 длины волны (4λ)!"
+      ],
+      "summaryRu": [
+        "Механическая волна переносит энергию в упругой среде без переноса вещества; λ = vT = v/f, причём при смене среды частота f сохраняется.",
+        "В эхолокации расстояние до преграды s = vt/2, а для движущихся источника и наблюдателя воспринимаемая частота определяется эффектом Доплера."
+      ],
+      "nextStepBridgeRu": "Механические волны не могут распространяться в вакууме — как же тогда солнечный свет и сигналы связи преодолевают пустоту? На следующем уроке мы изучим колебательный LC-контур и электромагнитные волны!"
     },
     {
       "id": "lesson_phys_05_04",
@@ -1020,7 +1552,8 @@
           "siUnit": "H, F",
           "meaning": "Kondensator va induktivlik g‘altagidan tashkil topgan, erkin elektromagnit tebranishlar hosil qiluvchi zanjir.",
           "en": "LC circuit",
-          "ru": "Колебательный контур"
+          "ru": "Колебательный контур",
+          "meaningRu": "Электрическая цепь из конденсатора и катушки индуктивности, в которой возникают свободные электромагнитные колебания."
         },
         {
           "term": "Tomson formulasi",
@@ -1028,7 +1561,8 @@
           "siUnit": "s",
           "meaning": "Ideal tebranish konturida erkin elektromagnit tebranishlarning xususiy davrini aniqlovchi formula.",
           "en": "Thomson's formula",
-          "ru": "Формула Томсона"
+          "ru": "Формула Томсона",
+          "meaningRu": "Формула, определяющая собственный период свободных электромагнитных колебаний в идеальном колебательном контуре."
         },
         {
           "term": "Elektromagnit to‘lqin",
@@ -1036,7 +1570,8 @@
           "siUnit": "c = 3·10⁸ m/s",
           "meaning": "Fazoda bir-birini hosil qilib tarqaluvchi o‘zgaruvchan elektr va magnit maydonlar majmui.",
           "en": "Electromagnetic wave",
-          "ru": "Электромагнитная волна"
+          "ru": "Электромагнитная волна",
+          "meaningRu": "Совокупность взаимно порождающих друг друга переменных электрического и магнитного полей, распространяющихся в пространстве."
         },
         {
           "term": "Elektromagnit to‘lqinlar shkalasi",
@@ -1044,7 +1579,8 @@
           "siUnit": "m, Hz",
           "meaning": "Radioto‘lqinlardan tortib gamma-nurlargacha bo‘lgan barcha elektromagnit nurlanishlarning chastota/to‘lqin uzunligi bo‘yicha yagona tasnifi.",
           "en": "Electromagnetic spectrum",
-          "ru": "Шкала электромагнитных волн"
+          "ru": "Шкала электромагнитных волн",
+          "meaningRu": "Единая классификация всех видов электромагнитного излучения по частоте и длине волны — от радиоволн до гамма-лучей."
         }
       ],
       "formula": {
@@ -1053,17 +1589,21 @@
         "variables": [
           {
             "symbol": "I_m = ω·q_m = U_m√(C/L)",
-            "meaning": "Tebranish konturidagi tok kuchi amplitudasi"
+            "meaning": "Tebranish konturidagi tok kuchi amplitudasi",
+            "meaningRu": "Амплитуда силы тока в колебательном контуре"
           },
           {
             "symbol": "c = 3·10⁸ m/s",
-            "meaning": "Elektromagnit to‘lqinlarning (yorug‘likning) vakuumdagi tezligi"
+            "meaning": "Elektromagnit to‘lqinlarning (yorug‘likning) vakuumdagi tezligi",
+            "meaningRu": "Скорость распространения электромагнитных волн (света) в вакууме"
           },
           {
             "symbol": "n = √(εμ)",
-            "meaning": "Muhitning sindirish ko‘rsatkichi (nodielektrik ferromagnit bo‘lmagan shaffof muhitda μ ≈ 1, n ≈ √ε)"
+            "meaning": "Muhitning sindirish ko‘rsatkichi (nodielektrik ferromagnit bo‘lmagan shaffof muhitda μ ≈ 1, n ≈ √ε)",
+            "meaningRu": "Показатель преломления среды (для немагнитной прозрачной среды μ ≈ 1, n ≈ √ε)"
           }
-        ]
+        ],
+        "descriptionRu": "Период Томсона, энергетический баланс LC-контура и формулы длины электромагнитной волны."
       },
       "workedExamples": [
         {
@@ -1075,7 +1615,15 @@
             "Tomson formulasidan: T = 2 · 3,14 · √(10⁻² · 10⁻⁶) = 6,28 · 10⁻⁴ s = 0,628 ms.",
             "Energiya saqlanishidan maksimal tok: I_m = 10 · √(10⁻⁶ / 10⁻²) = 10 · 10⁻² = 0,1 A."
           ],
-          "answer": "T = 0,628 ms; I_m = 0,1 A"
+          "answer": "T = 0,628 ms; I_m = 0,1 A",
+          "titleRu": "Задача 1 (Стандарт): Период колебаний и максимальный ток в LC-контуре",
+          "problemRu": "В идеальном контуре, состоящем из катушки индуктивностью L = 10 mH и конденсатора ёмкостью C = 1 μF, максимальное напряжение на конденсаторе равно U_m = 10 V. Найдите период колебаний и максимальную силу тока (π ≈ 3,14).",
+          "givenRu": "L = 10⁻² H; C = 10⁻⁶ F; U_m = 10 V",
+          "solutionStepsRu": [
+            "По формуле Томсона: T = 2 · 3,14 · √(10⁻² · 10⁻⁶) = 6,28 · 10⁻⁴ s = 0,628 ms.",
+            "Из закона сохранения энергии максимальный ток: I_m = 10 · √(10⁻⁶ / 10⁻²) = 10 · 10⁻² = 0,1 A."
+          ],
+          "answerRu": "T = 0,628 ms; I_m = 0,1 A"
         },
         {
           "title": "2-masala (Milliy sertifikat): Radiopriyomnik konturini to‘lqinga sozlash",
@@ -1087,7 +1635,16 @@
             "λ ~ T ~ √C bo‘lgani sababli sig‘im 4 marta oshganda kontur davri va mos to‘lqin uzunligi √4 = 2 marta ortadi.",
             "Yangi to‘lqin uzunligi: λ₂ = 2 · 3 m = 6 m (chastotasi esa 50 MHz ga tushadi)."
           ],
-          "answer": "λ₁ = 3 m; λ₂ = 6 m"
+          "answer": "λ₁ = 3 m; λ₂ = 6 m",
+          "titleRu": "Задача 2 (Национальный сертификат): Настройка контура радиоприёмника на волну",
+          "problemRu": "Входной LC-контур FM-радиоприёмника настроен на станцию с частотой f = 100 MHz. Найдите длину этой радиоволны в воздухе и определите, какой станет принимаемая длина волны (в метрах), если ёмкость конденсатора контура увеличить в 4 раза (c = 3·10⁸ m/s).",
+          "givenRu": "f = 10⁸ Hz; c = 3·10⁸ m/s; C₂ = 4 C₁",
+          "solutionStepsRu": [
+            "Начальная длина волны: λ₁ = 3·10⁸ / 10⁸ = 3 m.",
+            "Так как λ ~ T ~ √C, при увеличении ёмкости в 4 раза период контура и соответствующая длина волны возрастут в √4 = 2 раза.",
+            "Новая длина волны: λ₂ = 2 · 3 m = 6 m (а частота снизится до 50 MHz)."
+          ],
+          "answerRu": "λ₁ = 3 m; λ₂ = 6 m"
         }
       ],
       "visual": {
@@ -1100,19 +1657,28 @@
           {
             "symbol": "T = 2π√(LC)",
             "label": "Tomson xususiy davr formulasi",
-            "valueHint": "U_m yoki q_m o‘zgarsa ham T o‘zgarmaydi!"
+            "valueHint": "U_m yoki q_m o‘zgarsa ham T o‘zgarmaydi!",
+            "labelRu": "Формула Томсона для собственного периода",
+            "valueHintRu": "Даже при изменении U_m или q_m период T не меняется!"
           },
           {
             "symbol": "q = 0 → |i| = I_m",
             "label": "Kondensator bo‘shagan lahzada tok maksimal",
-            "valueHint": "G‘altak o‘zinduksiyasi tokni davom ettiradi"
+            "valueHint": "G‘altak o‘zinduksiyasi tokni davom ettiradi",
+            "labelRu": "При разрядке конденсатора ток максимален",
+            "valueHintRu": "Самоиндукция катушки поддерживает ток"
           },
           {
             "symbol": "E⃗ ⊥ B⃗ ⊥ c⃗",
             "label": "Elektromagnit to‘lqin ko‘ndalang",
-            "valueHint": "E va B bir xil fazada tebranadi!"
+            "valueHint": "E va B bir xil fazada tebranadi!",
+            "labelRu": "Электромагнитная волна поперечна",
+            "valueHintRu": "Векторы E и B колеблются в одной фазе!"
           }
-        ]
+        ],
+        "titleRu": "Колебания энергии W_e ↔ W_m в LC-контуре и поперечная электромагнитная волна",
+        "captionRu": "Каждую четверть периода (T/4) энергия электрического поля конденсатора полностью переходит в энергию магнитного поля катушки, а за следующую четверть — обратно в электрическую.",
+        "altTextRu": "Схема LC-контура из конденсатора и катушки, а также электромагнитная волна с взаимно перпендикулярными векторами E и B"
       },
       "lab": {
         "simKind": "lc_electromagnetic_wave",
@@ -1134,7 +1700,23 @@
         ],
         "conclusion": "LC kontur davri √(LC) ko‘paytmaga, to‘lqin qarshiligi esa √(L/C) nisbatga bog‘liq; aynan o‘zgaruvchan sig‘imli kondensator yordamida radiopriyomnik istalgan stansiya chastotasiga rezonans qilinadi.",
         "safetyLevel": "virtual_only",
-        "safetyNote": "Yuqori chastotali mikroto‘lqinli generatorlar (masalan, mikroto‘lqinli pech magnetroni) kuchli elektromagnit nurlanish va bir necha kilovolt xavfli kuchlanishga ega — korpusi yoki eshik himoyasi buzilgan mikroto‘lqinli pechni aslo ishlatmang!"
+        "safetyNote": "Yuqori chastotali mikroto‘lqinli generatorlar (masalan, mikroto‘lqinli pech magnetroni) kuchli elektromagnit nurlanish va bir necha kilovolt xavfli kuchlanishga ega — korpusi yoki eshik himoyasi buzilgan mikroto‘lqinli pechni aslo ishlatmang!",
+        "titleRu": "Виртуальная лаборатория колебательного LC-контура Томсона",
+        "goalRu": "Управляя индуктивностью катушки L (mH), ёмкостью конденсатора C (μF) и максимальным напряжением U_m (V), проверьте период Томсона T, частоту f и максимальный ток I_m.",
+        "predictionPromptRu": "Если в LC-контуре с L = 10 mH и C = 10 μF увеличить индуктивность катушки до L = 40 mH (в 4 раза) при неизменных C и U_m = 20 V, как изменятся период колебаний T и максимальная сила тока I_m?",
+        "predictionOptionsRu": [
+          "Период T увеличится в 2 раза, максимальный ток I_m уменьшится в 2 раза",
+          "Период T увеличится в 4 раза, максимальный ток I_m не изменится",
+          "Период T увеличится в 2 раза, максимальный ток I_m также увеличится в 2 раза",
+          "Период T уменьшится в 2 раза, максимальный ток I_m уменьшится в 2 раза"
+        ],
+        "predictionExplanationRu": "В формуле T = 2π√(LC) при росте L в 4 раза период T возрастает в √4 = 2 раза (с 1,99 ms до 3,97 ms); так как W_max = ½CU_m² неизменна, из ½LI_m² = const следует, что I_m = U_m√(C/L) уменьшается в 2 раза (с 0,63 A до 0,32 A)!",
+        "instructionsRu": [
+          "При L = 10 mH, C = 10 μF и U_m = 20 V запишите в таблицу значения T, f, I_m и W_max.",
+          "Увеличьте L до 40 mH и убедитесь в удвоении T, затем увеличьте C до 40 μF, подтвердив возврат I_m к исходным 0,63 A и рост T в сумме в 4 раза."
+        ],
+        "conclusionRu": "Период LC-контура зависит от произведения √(LC), а волновое сопротивление — от отношения √(L/C); именно конденсатором переменной ёмкости радиоприёмник настраивается в резонанс на частоту нужной станции.",
+        "safetyNoteRu": "Высокочастотные микроволновые генераторы (например, магнетрон СВЧ-печи) создают мощное электромагнитное излучение и опасное напряжение в несколько киловольт — никогда не используйте микроволновую печь с повреждённым корпусом или дверцей!"
       },
       "graphAnalysis": "LC konturda u(t) = U_m·cos(ωt) bo‘lganda tok kuchi i(t) = −I_m·sin(ωt) ko‘rinishida tebranadi. Elektromagnit to‘lqinda esa LC konturdan muhim farq bor: fazoda yugurayotgan erkin elektromagnit to‘lqinda E⃗(x, t) va B⃗(x, t) vektorlari π/2 ga siljimagan — ular aynan BIR XIL FAZADA bir vaqtda nolga va bir vaqtda maksimumga erishadi!",
       "practicalActivity": {
@@ -1153,7 +1735,22 @@
           "Smartfonda Wi-Fi va mobil tarmoq ishlab turganini tekshiring.",
           "Smartfonni tirqish qoldirmasdan 2 qavat oshxona alyuminiy folgasiga zich o‘rang va boshqa telefondan unga qo‘ng‘iroq qilib ko‘ring."
         ],
-        "expectedOutcome": "Metall folgadagi erkin elektronlar kelayotgan elektromagnit to‘lqin maydonini kompensatsiyalab qaytaradi (Faradey qafasi) va telefon «tarmoq doirasidan tashqarida» bo‘lib qoladi."
+        "expectedOutcome": "Metall folgadagi erkin elektronlar kelayotgan elektromagnit to‘lqin maydonini kompensatsiyalab qaytaradi (Faradey qafasi) va telefon «tarmoq doirasidan tashqarida» bo‘lib qoladi.",
+        "titleRu": "Проверка эффекта клетки Фарадея (экранирования радиоволн) в домашних условиях",
+        "goalRu": "Проверить, что проводящая металлическая оболочка отражает и экранирует электромагнитные радиоволны.",
+        "safetyRulesRu": [
+          "Оборачивайте телефон ТОЛЬКО в сухую пищевую алюминиевую фольгу; ни в коем случае НЕ кладите телефон или фольгу в микроволновую печь!",
+          "После опыта снимите фольгу."
+        ],
+        "measuredQuantitiesRu": [
+          "Число делений мобильного и Wi-Fi сигнала в открытом состоянии",
+          "Пропадание сигнала при плотном оборачивании алюминиевой фольгой"
+        ],
+        "stepsRu": [
+          "Убедитесь, что на смартфоне работают Wi-Fi и мобильная сеть.",
+          "Плотно оберните смартфон без зазоров двумя слоями пищевой алюминиевой фольги и попробуйте позвонить на него с другого телефона."
+        ],
+        "expectedOutcomeRu": "Свободные электроны в металлической фольге компенсируют и отражают поле падающей электромагнитной волны (клетка Фарадея), и телефон оказывается «вне зоны действия сети»."
       },
       "commonMistakes": [
         "Elektromagnit to‘lqinda «E maksimum bo‘lganda B nol bo‘ladi» deb LC kontur bilan adashtirish — LC konturda U va I teskari fazada (π/2 siljigan), ammo tarqalayotgan elektromagnit to‘lqinda E⃗ va B⃗ BIR XIL FAZADA tebranadi!",
@@ -1168,7 +1765,8 @@
           "backRu": "T = 2π√(LC). Полная энергия: W = q_m²/(2C) = CU_m²/2 = LI_m²/2 = q²/(2C) + Li²/2.",
           "example": "I_m = ω·q_m = (2π/T)·q_m xuddi mexanikadagi v_max = ω·A ga o‘xshaydi!",
           "exampleUz": "Mexanik-elektromagnit analogiya formulalarni eslab qolishni osonlashtiradi.",
-          "exampleRu": "Электромеханическая аналогия упрощает запоминание формул."
+          "exampleRu": "Электромеханическая аналогия упрощает запоминание формул.",
+          "frontRu": "Как записываются формула Томсона и выражение полной энергии LC-контура?"
         },
         {
           "id": "fc_phys_05_04_02",
@@ -1177,7 +1775,8 @@
           "backRu": "1) Радиоволны → 2) Инфракрасное → 3) Видимый свет → 4) Ультрафиолет → 5) Рентген → 6) Гамма-лучи.",
           "example": "Vakuumda barchasining tezligi bir xil: c = 3·10⁸ m/s!",
           "exampleUz": "Eng katta chastota va kvant energiyasi gamma-nurlarda.",
-          "exampleRu": "Наибольшая частота и энергия фотона — у гамма-лучей."
+          "exampleRu": "Наибольшая частота и энергия фотона — у гамма-лучей.",
+          "frontRu": "Как расположена шкала электромагнитных волн в порядке убывания длины волны λ (возрастания частоты f)?"
         },
         {
           "id": "fc_phys_05_04_03",
@@ -1186,7 +1785,8 @@
           "backRu": "Все три вектора взаимно перпендикулярны (E⃗ ⊥ B⃗ ⊥ c⃗), причём E и B колеблются СИНФАЗНО.",
           "example": "E nolga teng bo‘lgan nuqtada shu lahzada B ham nolga teng bo‘ladi.",
           "exampleUz": "Milliy sertifikat nazariy savollarida ko‘p tekshiriladigan fakt.",
-          "exampleRu": "Важный теоретический факт для сертификационных тестов."
+          "exampleRu": "Важный теоретический факт для сертификационных тестов.",
+          "frontRu": "Как взаимно направлены векторы E⃗, B⃗ и скорости c⃗ в свободной электромагнитной волне и какова их фаза?"
         }
       ],
       "quiz": [
@@ -1207,6 +1807,19 @@
             "f / c teskari nisbat olinganda 0,33 m⁻¹ chiqadi.",
             "100 MHz ni 10⁷ Hz deb olish 30 m beradi.",
             "Mega (10⁶) ni kilo (10³) bilan almashtirish yuzlab marta farq beradi."
+          ],
+          "promptRu": "FM-радиостанция ведёт вещание на частоте f = 100 MHz. Найдите длину этой электромагнитной волны в вакууме (воздухе) при c = 3·10⁸ m/s.",
+          "optionsRu": [
+            "3,0 m",
+            "0,33 m",
+            "30 m",
+            "300 m"
+          ],
+          "explanationsRu": [
+            "Переведём частоту: 100 MHz = 100·10⁶ Hz = 10⁸ Hz. Длина волны: λ = c / f = 3·10⁸ / 10⁸ = 3,0 m.",
+            "Обратное отношение f / c даёт 0,33 m⁻¹.",
+            "При ошибочном переводе 100 MHz как 10⁷ Hz получается 30 m.",
+            "Замена приставки мега- (10⁶) на кило- (10³) искажает ответ в сотни раз."
           ]
         },
         {
@@ -1226,6 +1839,19 @@
             "2,25 = 9 / 4 kvadrat ildiz olmaslik natijasidir.",
             "L ko‘proq marta oshgani uchun davr kamaymaydi, ortadi.",
             "√9 · √4 = 3 · 2 = 6 ko‘paytma sig‘im ham 4 marta oshirilganda chiqardi."
+          ],
+          "promptRu": "Как изменится период свободных электромагнитных колебаний идеального колебательного контура, если индуктивность катушки увеличить в 9 раз, а ёмкость конденсатора уменьшить в 4 раза?",
+          "optionsRu": [
+            "Увеличится в 1,5 раза",
+            "Увеличится в 2,25 раза",
+            "Уменьшится в 1,5 раза",
+            "Увеличится в 6 раз"
+          ],
+          "explanationsRu": [
+            "По формуле Томсона T = 2π√(LC). Значит, T' / T = √(9 / 4) = 3 / 2 = 1,5 — период увеличится в 1,5 раза.",
+            "2,25 = 9 / 4 получается без извлечения квадратного корня.",
+            "Поскольку L выросло в большее число раз, чем уменьшилось C, период увеличится, а не уменьшится.",
+            "Произведение √9 · √4 = 3 · 2 = 6 получилось бы, если бы ёмкость тоже увеличили в 4 раза."
           ]
         },
         {
@@ -1245,6 +1871,19 @@
             "10 mH ni 10⁻⁴ H deb olish o‘n marta katta 1,2 A beradi.",
             "Kvadrat ildiz ichida 4 dan ildiz olmay qoldirish 0,024 A atrofidagi qiymatga olib boradi.",
             "U_m va darajalar nisbati aralashtirilganda 0,30 A chiqadi."
+          ],
+          "promptRu": "В идеальном LC-контуре с конденсатором ёмкостью C = 4 μF и катушкой индуктивностью L = 10 mH максимальное напряжение на конденсаторе равно U_m = 6 V. Найдите максимальную силу тока I_m в катушке.",
+          "optionsRu": [
+            "0,12 A",
+            "1,2 A",
+            "0,024 A",
+            "0,30 A"
+          ],
+          "explanationsRu": [
+            "Из закона сохранения энергии ½CU_m² = ½LI_m² ⇒ I_m = U_m·√(C / L) = 6 · √(4·10⁻⁶ / 10⁻²) = 6 · 2·10⁻² = 0,12 A.",
+            "Перевод 10 mH как 10⁻⁴ H даёт в десять раз больший ответ 1,2 A.",
+            "Если не извлечь корень из 4 под знаком радикала, получается значение порядка 0,024 A.",
+            "Ошибка при работе с U_m и степенями приводит к 0,30 A."
           ]
         },
         {
@@ -1264,6 +1903,19 @@
             "Bu qator to‘lqin uzunligining kamayishi emas, aksincha ORTIB borishi (chastotaning kamayishi) tartibida yozilgan.",
             "Infraqizil nurlarning to‘lqin uzunligi ko‘rinadigan yorug‘likdan katta, ultrabinafshaniki esa kichik.",
             "Radioto‘lqinlar infraqizildan uzunroq, rentgen esa ultrabinafshadan qisqaroq to‘lqin uzunligiga ega."
+          ],
+          "promptRu": "Выберите вариант, в котором виды электромагнитного излучения расположены правильно в порядке УБЫВАНИЯ длины волны λ в вакууме (возрастания частоты f).",
+          "optionsRu": [
+            "Радиоволны → Инфракрасные лучи → Видимый свет → Ультрафиолетовые лучи → Рентгеновские лучи",
+            "Рентгеновские лучи → Ультрафиолетовые лучи → Видимый свет → Инфракрасные лучи → Радиоволны",
+            "Радиоволны → Ультрафиолетовые лучи → Видимый свет → Инфракрасные лучи → Рентгеновские лучи",
+            "Инфракрасные лучи → Радиоволны → Видимый свет → Рентгеновские лучи → Ультрафиолетовые лучи"
+          ],
+          "explanationsRu": [
+            "Наибольшая длина волны λ у радиоволн (км–мм), далее следуют инфракрасное излучение, видимый свет (760–380 nm), ультрафиолет, а ещё короче λ у рентгеновских и гамма-лучей.",
+            "Этот ряд записан в порядке ВОЗРАСТАНИЯ длины волны (убывания частоты), а не убывания.",
+            "У инфракрасных лучей длина волны больше, чем у видимого света, а у ультрафиолетовых — меньше.",
+            "Радиоволны длиннее инфракрасных лучей, а рентгеновские короче ультрафиолетовых."
           ]
         },
         {
@@ -1283,6 +1935,19 @@
             "36% — shu lahzadagi kondensatorning ELEKTR maydon energiyasi ulushi, g‘altak magnit energiyasi emas!",
             "40% = 1 − 0,6 energiyaning zaryad kvadratiga emas, birinchi darajasiga bog‘liq deb olinishidan chiqadi.",
             "80% = √0,64 — bu i / I_m tok kuchi ulushi (i = 0,8·I_m), energiya ulushi esa uning kvadrati 64% dir!"
+          ],
+          "promptRu": "Максимальный заряд конденсатора в идеальном колебательном LC-контуре равен q_m. Сколько процентов от полной энергии контура составляет энергия магнитного поля катушки в момент, когда заряд конденсатора равен q = 0,6·q_m?",
+          "optionsRu": [
+            "64 %",
+            "36 %",
+            "40 %",
+            "80 %"
+          ],
+          "explanationsRu": [
+            "Доля энергии конденсатора W_e / W = (q² / 2C) / (q_m² / 2C) = (q / q_m)² = (0,6)² = 0,36 (36%). По закону сохранения энергии доля магнитной энергии W_m = W − W_e = 100% − 36% = 64%!",
+            "36% — это доля ЭЛЕКТРИЧЕСКОЙ энергии конденсатора в данный момент, а не магнитной энергии катушки!",
+            "40% = 1 − 0,6 получается, если считать энергию пропорциональной первой степени заряда, а не квадрату.",
+            "80% = √0,64 — это доля силы тока i / I_m (i = 0,8·I_m), а доля энергии равна её квадрату — 64%!"
           ]
         }
       ],
@@ -1303,6 +1968,19 @@
           "Tabiatda hech bir signal c = 300 000 km/s dan tez tarqala olmaydi (c·n ko‘paytirish mumkin emas).",
           "Moddiy muhitda (n > 1) yorug‘lik vakuumdagidan sekinroq tarqaladi.",
           "150 000 km/s n = 2,0 bo‘lgan muhitgagina mos keladi."
+        ],
+        "promptRu": "Электромагнитная волна (свет) перешла из вакуума в стекло с показателем преломления n = 1,5. Найдите скорость распространения волны в стекле (c = 300 000 km/s).",
+        "optionsRu": [
+          "200 000 km/s",
+          "450 000 km/s",
+          "300 000 km/s",
+          "150 000 km/s"
+        ],
+        "explanationsRu": [
+          "Скорость электромагнитной волны в среде v = c / n = 300 000 / 1,5 = 200 000 km/s.",
+          "В природе никакой сигнал не может распространяться быстрее c = 300 000 km/s (умножать c·n нельзя).",
+          "В материальной среде (n > 1) свет распространяется медленнее, чем в вакууме.",
+          "150 000 km/s соответствует среде с показателем преломления n = 2,0."
         ]
       },
       "summary": [
@@ -1313,7 +1991,39 @@
       "provenance": [
         "UZBMB Fizika fanidan Milliy sertifikat spetsifikatsiyasi (Elektromagnit tebranishlar, Tomson formulasi va elektromagnit to‘lqinlar)",
         "OpenStax University Physics Volume 2, Chapters 14 & 16: Electromagnetic Oscillations and Electromagnetic Waves (CC BY 4.0)"
-      ]
+      ],
+      "translationSource": "ai",
+      "titleRu": "Электромагнитные колебания (LC-контур Томсона) и электромагнитные волны",
+      "descriptionRu": "Идеальный колебательный LC-контур, формула Томсона T = 2π√(LC), превращение электрической и магнитной энергий, электромагнитные волны Максвелла — Герца и их шкала.",
+      "priorKnowledgeRu": [
+        "Энергия конденсатора W_e = CU²/2 = q²/(2C) и энергия катушки W_m = LI²/2 (lesson_phys_04_02, 04_05)",
+        "Гармонические колебания и длина волны λ = v/f (lesson_phys_05_01, 05_03)"
+      ],
+      "objectivesRu": [
+        "Вычисляет собственный период идеального колебательного контура по формуле Томсона T = 2π√(LC).",
+        "Применяет закон сохранения полной электромагнитной энергии в LC-контуре q_m²/(2C) = CU_m²/2 = LI_m²/2 = q²/(2C) + Li²/2.",
+        "Анализирует поперечность электромагнитных волн (E⃗ ⊥ B⃗ ⊥ c⃗), соотношение λ = c/f = 2πc√(LC) и шкалу электромагнитного излучения."
+      ],
+      "phenomenonRu": "Невидимая волна от вашего Wi-Fi-роутера проходит сквозь стены прямо к смартфону, а космический телескоп улавливает радиосигналы от галактик за миллиарды световых лет! Как крошечная электрическая цепь из конденсатора и катушки без всякой материальной среды порождает электромагнитную волну, летящую в космической пустоте со скоростью света?",
+      "explanationRu": [
+        "Замкнутая электрическая цепь, состоящая из заряженного конденсатора ёмкостью $C$ и катушки индуктивностью $L$, называется **колебательным контуром** (LC-контуром). При разрядке конденсатора через катушку энергия его электрического поля ($\\frac{q^2}{2C}$) переходит в энергию магнитного поля катушки ($\\frac{Li^2}{2}$); вследствие самоиндукции ток не прекращается мгновенно и перезаряжает конденсатор с обратной полярностью — точно так же, как у пружинного маятника, возникают свободные гармонические электромагнитные колебания! Механическая аналогия: индуктивность $L \\leftrightarrow$ масса $m$, обратная ёмкость $1/C \\leftrightarrow$ жёсткость $k$, заряд $q \\leftrightarrow$ смещение $x$, сила тока $i = q' \\leftrightarrow$ скорость $v$!",
+        "В 1853 году Уильям Томсон (лорд Кельвин) вывел формулу собственного периода идеального LC-контура: $T = 2\\pi\\sqrt{LC}$, циклическая частота $\\omega = \\frac{1}{\\sqrt{LC}}$. В контуре без сопротивления ($R = 0$) сохраняется полная электромагнитная энергия: $W = \\frac{q_m^2}{2C} = \\frac{CU_m^2}{2} = \\frac{LI_m^2}{2} = \\frac{q^2}{2C} + \\frac{Li^2}{2}$, откуда максимальный ток $I_m = \\omega q_m = U_m\\sqrt{\\frac{C}{L}}$. Обратите внимание: между напряжением (зарядом) и силой тока существует сдвиг фаз $\\pi/2$ — в момент максимального заряда конденсатора ток $i = 0$, а когда заряд $q = 0$, ток достигает максимума ($|i| = I_m$)!",
+        "В 1865 году Джеймс Клерк Максвелл теоретически предсказал, что переменное магнитное поле порождает вихревое электрическое поле, а переменное электрическое — вихревое магнитное, образуя **электромагнитную волну**, распространяющуюся в вакууме со скоростью $c = \\frac{1}{\\sqrt{\\varepsilon_0\\mu_0}} \\approx 3 \\cdot 10^8\\text{ m/s}$, а Генрих Герц в 1887 году доказал это экспериментально! Электромагнитная волна всегда **поперечна** ($\\vec{E} \\perp \\vec{B} \\perp \\vec{c}$) и излучается зарядами, движущимися с ускорением ($P_{\\text{изл}} \\sim \\omega^4$!). В вакууме $\\lambda = \\frac{c}{f} = cT = 2\\pi c\\sqrt{LC}$, а в среде $v = \\frac{c}{n} = \\frac{c}{\\sqrt{\\varepsilon\\mu}}$. Шкала электромагнитных волн (в порядке убывания $\\lambda$ и возрастания $f$): **радиоволны → инфракрасное излучение → видимый свет → ультрафиолет → рентгеновское излучение → гамма-лучи ($\\gamma$)**."
+      ],
+      "lawOriginAndLimitsRu": "Формула Томсона $T = 2\\pi\\sqrt{LC}$ справедлива для замкнутой квазистационарной цепи с очень малым активным сопротивлением ($R \\ll 2\\sqrt{L/C}$). Замкнутый LC-контур почти не излучает волны в пространство; для эффективного излучения радиоволн Герц раздвинул обкладки конденсатора, превратив контур в высокочастотный **открытый колебательный контур — антенну**.",
+      "graphAnalysisRu": "В LC-контуре при u(t) = U_m·cos(ωt) сила тока колеблется по закону i(t) = −I_m·sin(ωt). Однако в электромагнитной волне есть важное отличие от LC-контура: в свободной бегущей электромагнитной волне векторы E⃗(x, t) и B⃗(x, t) НЕ сдвинуты на π/2 — они колеблются СТРОГО В ОДНОЙ ФАЗЕ, одновременно проходя через ноль и одновременно достигая максимума!",
+      "commonMistakesRu": [
+        "Путать электромагнитную волну с LC-контуром и думать, что «при максимуме E поле B равно нулю» — в LC-контуре U и I сдвинуты по фазе на π/2, а в распространяющейся электромагнитной волне E⃗ и B⃗ колеблются СИНФАЗНО!",
+        "Считать, что скорость рентгеновских и гамма-лучей в вакууме больше, чем у радиоволн — в вакууме ВСЕ электромагнитные волны (от радиоволн до гамма-лучей) распространяются с одинаковой скоростью c = 3·10⁸ m/s!",
+        "Думать, что покоящийся или движущийся равномерно и прямолинейно заряд излучает электромагнитные волны — для излучения волны заряд ОБЯЗАТЕЛЬНО должен двигаться с ускорением!"
+      ],
+      "summaryRu": [
+        "В идеальном колебательном LC-контуре электрическая и магнитная энергии переходят друг в друга с периодом T = 2π√(LC), а полная энергия CU_m²/2 = LI_m²/2 сохраняется.",
+        "Электромагнитные волны являются поперечными (E⃗ ⊥ B⃗ ⊥ c⃗), распространяются в вакууме со скоростью c = 3·10⁸ m/s и подчиняются соотношению λ = c / f."
+      ],
+      "nextStepBridgeRu": "Вы завершили 5-й модуль! Теперь отправляемся к самой красивой, видимой глазу части шкалы электромагнитных волн — к Свету и Оптике (6-й модуль)!"
     }
-  ]
+  ],
+  "titleRu": "Колебания и волны",
+  "descriptionRu": "Механические гармонические колебания, математический и пружинный маятники, превращение энергии, резонанс, механические и звуковые волны, LC-контур и электромагнитные волны."
 }

@@ -19,7 +19,7 @@
         "Berilgan kattaliklarni (km/soat, g/sm³, daqiqa, litr) masalani yechishdan oldin SI tizimiga xatosiz o‘tkazadi.",
         "O‘lchamliklar tahlili orqali formulaning fizik jihatdan to‘g‘ri yoki xato yozilganini tekshiradi."
       ],
-      "phenomenon": "1999-yilda Mars Climate Orbiter kosmik apparati Mars orbitasiga kirishda halokatga uchradi. Sababi oddiy, ammo juda qimmat xato edi: bir muhandislar guruhi kuchni ingliz funt-kuchida hisoblagan, bort dasturi esa uni SI tizimidagi nyuton (N) deb qabul qilgan! Nima uchun butun dunyo olimlari yagona Xalqaro birliklar tizimi — SI dan foydalanadi va har qanday fizik masalaning yarmi birliklarni to‘g‘ri tekshirishdan boshlanadi?",
+      "phenomenon": "1999-yilda Mars Climate Orbiter kosmik apparati Mars orbitasiga kirishda halokatga uchradi. Sababi oddiy, ammo juda qimmat xato edi: bir muhandislar guruhi kuchni ingliz funt-kuchida hisoblagan, bort dasturi esa uni SI tizimidagi nyuton (N) deb qabul qilgan! Nima uchun butun dunyo olimlari yagona Xalqaro birliklar tizimi — SI dan foydalanadi va har qanday fizik masalaning yechimi birliklarni to‘g‘ri tekshirishdan boshlanadi?",
       "explanation": [
         "Fizika — tabiatdagi harakat, materiya, energiya va o‘zaro ta’sir qonunlarini tajriba hamda matematika yordamida o‘rganuvchi fan. Fizik kattalik deb tajribada miqdoriy o‘lchash va son hamda birlik orqali ifodalash mumkin bo‘lgan xossaga aytiladi. Masalan, $L = 2{,}5\\text{ m}$ yozuvida $2{,}5$ — son qiymat, $\\text{m}$ — o‘lchov birligidir; birliksiz yozilgan son fizik ma’noga ega emas.",
         "1960-yilda qabul qilingan Xalqaro birliklar tizimi (SI — Système International) 7 ta asosiy kattalik ustiga qurilgan: uzunlik — metr ($\\text{m}$), massa — kilogramm ($\\text{kg}$), vaqt — sekund ($\\text{s}$), elektr tok kuchi — amper ($\\text{A}$), termodinamik harorat — kelvin ($\\text{K}$), modda miqdori — mol ($\\text{mol}$) va yorug‘lik kuchi — kandela ($\\text{cd}$). Qolgan barcha birliklar (tezlik $\\text{m/s}$, kuch $\\text{N} = \\text{kg}\\cdot\\text{m/s}^2$, energiya $\\text{J} = \\text{N}\\cdot\\text{m}$) shu 7 ta asosiy birlikdan algebraik ko‘paytirish va bo‘lish orqali hosil qilinadi.",
@@ -33,7 +33,8 @@
           "siUnit": "—",
           "meaning": "Hodisa yoki jismning tajribada o‘lchab, son va birlik bilan ifodalanadigan miqdoriy xossasi.",
           "en": "Physical quantity",
-          "ru": "Физическая величина"
+          "ru": "Физическая величина",
+          "meaningRu": "Количественное свойство явления или тела, измеряемое в эксперименте и выражаемое числом и единицей измерения."
         },
         {
           "term": "SI asosiy birliklari",
@@ -41,7 +42,8 @@
           "siUnit": "SI",
           "meaning": "Boshqa birliklarga bog‘liq bo‘lmagan yettita tayanch xalqaro o‘lchov birligi.",
           "en": "SI base units",
-          "ru": "Основные единицы СИ"
+          "ru": "Основные единицы СИ",
+          "meaningRu": "Семь независимых базовых международных единиц измерения, не сводимых к другим единицам."
         },
         {
           "term": "Hosilaviy birlik",
@@ -49,7 +51,8 @@
           "siUnit": "kg^a·m^b·s^c",
           "meaning": "Fizik qonun va ta’rif formulasi orqali asosiy birliklardan keltirib chiqarilgan birlik.",
           "en": "Derived unit",
-          "ru": "Производная единица"
+          "ru": "Производная единица",
+          "meaningRu": "Единица, полученная из основных единиц с помощью физического закона или определяющей формулы."
         },
         {
           "term": "O‘lchamlik",
@@ -57,7 +60,8 @@
           "siUnit": "L^a M^b T^c",
           "meaning": "Kattalikning asosiy fizik kattaliklar darajalari orqali ifodasi.",
           "en": "Dimension",
-          "ru": "Размерность"
+          "ru": "Размерность",
+          "meaningRu": "Выражение физической величины через степени основных физических величин."
         }
       ],
       "formula": {
@@ -66,17 +70,21 @@
         "variables": [
           {
             "symbol": "m, kg, s",
-            "meaning": "Uzunlik (metr), massa (kilogramm) va vaqt (sekund) asosiy SI birliklari"
+            "meaning": "Uzunlik (metr), massa (kilogramm) va vaqt (sekund) asosiy SI birliklari",
+            "meaningRu": "Основные единицы СИ для длины (метр), массы (килограмм) и времени (секунда)"
           },
           {
             "symbol": "1 L = 10⁻³ m³",
-            "meaning": "Hajmni litrdan kub metrga o‘tkazish koeffitsiyenti"
+            "meaning": "Hajmni litrdan kub metrga o‘tkazish koeffitsiyenti",
+            "meaningRu": "Коэффициент перевода объёма из литров в кубические метры"
           },
           {
             "symbol": "1 g/sm³ = 1000 kg/m³",
-            "meaning": "Zichlikni SI birligiga o‘tkazish munosabati"
+            "meaning": "Zichlikni SI birligiga o‘tkazish munosabati",
+            "meaningRu": "Соотношение для перевода плотности в единицы СИ"
           }
-        ]
+        ],
+        "descriptionRu": "Перевод скорости в единицу СИ и выражение размерности силы через основные единицы СИ."
       },
       "workedExamples": [
         {
@@ -90,7 +98,17 @@
             "Massani kilogrammga o‘tkazamiz: m = 400 × 1000 = 4 · 10⁵ kg.",
             "Yo‘lni hisoblaymiz: s = 20 m/s × 150 s = 3000 m."
           ],
-          "answer": "v = 20 m/s; t = 150 s; m = 4·10⁵ kg; s = 3000 m"
+          "answer": "v = 20 m/s; t = 150 s; m = 4·10⁵ kg; s = 3000 m",
+          "titleRu": "Задача 1 (Стандартная): Перевод смешанных единиц в систему СИ",
+          "problemRu": "Скоростной поезд двигался с постоянной скоростью v = 72 км/ч в течение t = 2,5 минут. Масса поезда m = 400 тонн. Переведите все величины в систему СИ и найдите пройденный путь.",
+          "givenRu": "v = 72 км/ч; t = 2,5 мин; m = 400 т",
+          "solutionStepsRu": [
+            "Переведём скорость в единицы СИ: v = 72 / 3,6 = 20 м/с.",
+            "Переведём время в секунды: t = 2,5 × 60 = 150 с.",
+            "Переведём массу в килограммы: m = 400 × 1000 = 4 · 10⁵ кг.",
+            "Вычислим пройденный путь: s = 20 м/с × 150 с = 3000 м."
+          ],
+          "answerRu": "v = 20 м/с; t = 150 с; m = 4·10⁵ кг; s = 3000 м"
         },
         {
           "title": "2-masala (Milliy sertifikat): O‘lchamliklar tahlili",
@@ -102,7 +120,16 @@
             "Demak, 1 J = 1 kg·m²·s⁻².",
             "Quvvat o‘lchamligini topish uchun energiya o‘lchamligini vaqt birligi s ga bo‘lamiz: [P] = (kg·m²·s⁻²) / s = kg·m²·s⁻³."
           ],
-          "answer": "1 J = kg·m²·s⁻²; 1 W = kg·m²·s⁻³"
+          "answer": "1 J = kg·m²·s⁻²; 1 W = kg·m²·s⁻³",
+          "titleRu": "Задача 2 (Национальный сертификат): Анализ размерностей",
+          "problemRu": "Используя формулы кинетической энергии E_k = ½ m v² и механической мощности P = E_k / t, найдите выражения для джоуля (J) и ватта (W) через основные единицы СИ.",
+          "givenRu": "[m] = кг; [v] = м/с; [t] = с",
+          "solutionStepsRu": [
+            "Безразмерный коэффициент 1/2 не влияет на размерность: [E_k] = кг · (м/с)² = кг·м²·с⁻².",
+            "Следовательно, 1 Дж = 1 кг·м²·с⁻².",
+            "Чтобы найти размерность мощности, разделим размерность энергии на единицу времени с: [P] = (кг·м²·с⁻²) / с = кг·м²·с⁻³."
+          ],
+          "answerRu": "1 Дж = кг·м²·с⁻²; 1 Вт = кг·м²·с⁻³"
         }
       ],
       "visual": {
@@ -115,19 +142,28 @@
           {
             "symbol": "L_SI",
             "label": "Metr — uzunlikning asosiy SI birligi",
-            "valueHint": "1 m = 100 sm = 1000 mm"
+            "valueHint": "1 m = 100 sm = 1000 mm",
+            "labelRu": "Метр — основная единица длины в СИ",
+            "valueHintRu": "1 м = 100 см = 1000 мм"
           },
           {
             "symbol": "t_SI",
             "label": "Sekund — vaqtning asosiy SI birligi",
-            "valueHint": "1 min = 60 s, 1 soat = 3600 s"
+            "valueHint": "1 min = 60 s, 1 soat = 3600 s",
+            "labelRu": "Секунда — основная единица времени в СИ",
+            "valueHintRu": "1 мин = 60 с, 1 ч = 3600 с"
           },
           {
             "symbol": "m_SI",
             "label": "Kilogramm — massaning asosiy SI birligi",
-            "valueHint": "1 kg = 1000 g"
+            "valueHint": "1 kg = 1000 g",
+            "labelRu": "Килограмм — основная единица массы в СИ",
+            "valueHintRu": "1 кг = 1000 г"
           }
-        ]
+        ],
+        "titleRu": "Согласованное измерение длины, времени и массы в системе СИ",
+        "captionRu": "Формулы дают верный результат только тогда, когда исходные измерения в сантиметрах, минутах и граммах приведены к единой базе СИ (м, с, кг).",
+        "altTextRu": "Схема перевода длины предмета, измеренной линейкой и штангенциркулем, в метры системы СИ"
       },
       "lab": {
         "simKind": "measurement_si",
@@ -149,7 +185,23 @@
         ],
         "conclusion": "Har qanday hisobiy masalada sonlarni formulaga qo‘yishdan avval barcha kattaliklarni yagona SI tizimiga (m, kg, s) keltirish ko‘p karrali xatolarning oldini oladi.",
         "safetyLevel": "safe_home",
-        "safetyNote": "Uyda metall chizg‘ich va oshxona tarozisidan foydalanganda o‘tkir qirralarga ehtiyot bo‘ling va tarozining maksimal yuk chegarasidan oshmang."
+        "safetyNote": "Uyda metall chizg‘ich va oshxona tarozisidan foydalanganda o‘tkir qirralarga ehtiyot bo‘ling va tarozining maksimal yuk chegarasidan oshmang.",
+        "titleRu": "Конвертер СИ и стенд физических измерений",
+        "goalRu": "Изменяя значения длины (см), времени (мин) и массы (г), проверьте перевод в единицы СИ и изменение производных скорости и веса.",
+        "predictionPromptRu": "Если подставить в формулу длину в см напрямую вместо м, а время в мин вместо с (например, 120 см и 2 мин), во сколько раз вычисленная скорость будет отличаться от истинного значения в СИ?",
+        "predictionOptionsRu": [
+          "Окажется больше в 6000 раз",
+          "Окажется меньше в 60 раз",
+          "Окажется больше в 100 раз",
+          "Ошибки не будет, отношение не изменится"
+        ],
+        "predictionExplanationRu": "Получится 120 / 2 = 60, тогда как в СИ 1,2 м / 120 с = 0,01 м/с! Значит, возникает ошибка в 60 / 0,01 = 6000 раз.",
+        "instructionsRu": [
+          "Установите на ползунках значения L = 180 см, t = 1,5 мин и m = 2500 г.",
+          "Нажмите кнопку «Записать измерение», чтобы внести результат в таблицу, и проверьте столбец СИ."
+        ],
+        "conclusionRu": "Приведение всех величин к единой системе СИ (м, кг, с) до подстановки чисел в формулу предотвращает кратные ошибки в любых расчётных задачах.",
+        "safetyNoteRu": "При использовании дома металлической линейки и кухонных весов будьте осторожны с острыми краями и не превышайте предельную нагрузку весов."
       },
       "graphAnalysis": "SI konvertatsiya grafigi L(m) = 0,01 · L(sm) koordinata boshidan o‘tuvchi to‘g‘ri chiziqdan iborat bo‘lib, uning burchak koeffitsiyenti k = 0,01 m/sm o‘zgarmas o‘tkazish ko‘paytuvchisini bildiradi. Chiziqli o‘tkazishlarda grafik qiyaligi ikki birlikning o‘zaro nisbatiga teng.",
       "practicalActivity": {
@@ -169,7 +221,23 @@
           "Dars stolining bo‘yi va enini santimetrda o‘lchab, metrga o‘tkazing va yuzasini S = a·b (m²) da hisoblang.",
           "Telefon sekundomeri yordamida 5 metr masofani oddiy qadamda bosib o‘tish vaqtini o‘lchang va v = s/t (m/s) hamda km/soat dagi tezligingizni toping."
         ],
-        "expectedOutcome": "Oddiy piyoda tezligi taxminan 1,1–1,5 m/s (4–5,4 km/soat) oralig‘ida chiqishi kuzatiladi."
+        "expectedOutcome": "Oddiy piyoda tezligi taxminan 1,1–1,5 m/s (4–5,4 km/soat) oralig‘ida chiqishi kuzatiladi.",
+        "titleRu": "Паспортизация трёх предметов в комнате в единицах СИ",
+        "goalRu": "Определить длину, площадь и среднюю скорость ходьбы в системе СИ с помощью простых измерительных приборов.",
+        "safetyRulesRu": [
+          "Для измерения скорости ходьбы выберите ровный участок без препятствий.",
+          "При измерении объёма стеклянной посудой остерегайтесь выскальзывания."
+        ],
+        "measuredQuantitiesRu": [
+          "Длина и ширина стола (см → м)",
+          "Площадь стола (м²)",
+          "Расстояние и время 10 шагов (с)"
+        ],
+        "stepsRu": [
+          "Измерьте длину и ширину учебного стола в сантиметрах, переведите в метры и вычислите площадь S = a·b (в м²).",
+          "С помощью секундомера на телефоне измерьте время прохождения 5 метров обычным шагом и найдите свою скорость v = s/t в м/с и км/ч."
+        ],
+        "expectedOutcomeRu": "Обычная скорость пешехода находится примерно в пределах 1,1–1,5 м/с (4–5,4 км/ч)."
       },
       "commonMistakes": [
         "Massaning asosiy SI birligini gramm (g) deb o‘ylash — SI da asosiy birlik kilogramm (kg) hisoblanadi.",
@@ -184,7 +252,8 @@
           "backRu": "Метр (м), килограмм (кг), секунда (с), ампер (А), кельвин (К), моль (моль), кандела (кд).",
           "example": "F = m·a formulasidan 1 N = 1 kg·m/s² hosilaviy birligi chiqadi.",
           "exampleUz": "Kuch birligi nyuton uchta asosiy SI birligidan tuzilgan.",
-          "exampleRu": "Единица силы ньютон выражается через три основные единицы СИ."
+          "exampleRu": "Единица силы ньютон выражается через три основные единицы СИ.",
+          "frontRu": "Какие 7 единиц являются основными в системе СИ?"
         },
         {
           "id": "fc_phys_01_01_02",
@@ -193,7 +262,8 @@
           "backRu": "Делим км/ч на 3,6 (36 км/ч = 10 м/с). Для плотности: 1 г/см³ = 1000 кг/м³.",
           "example": "72 km/soat = 20 m/s; suv zichligi 1 g/sm³ = 1000 kg/m³.",
           "exampleUz": "Milliy sertifikat masalalarida eng ko‘p uchraydigan ikki o‘tkazish.",
-          "exampleRu": "Два самых частых перевода единиц в задачах сертификата."
+          "exampleRu": "Два самых частых перевода единиц в задачах сертификата.",
+          "frontRu": "Как перевести скорость из км/ч в м/с и плотность из г/см³ в кг/м³?"
         },
         {
           "id": "fc_phys_01_01_03",
@@ -202,7 +272,8 @@
           "backRu": "1 см² = 10⁻⁴ м²; 1 л = 1 дм³ = 10⁻³ м³ = 1000 см³.",
           "example": "S = 25 sm² = 25 · 10⁻⁴ m²; V = 4 L = 0,004 m³.",
           "exampleUz": "Kvadrat va kub birliklarda o‘nlik daraja ham kvadrat yoki kubga oshadi.",
-          "exampleRu": "При возведении единицы в степень показатель степени умножается."
+          "exampleRu": "При возведении единицы в степень показатель степени умножается.",
+          "frontRu": "Чему равны 1 см² и 1 литр (л) в м² и м³?"
         }
       ],
       "quiz": [
@@ -223,6 +294,19 @@
             "Gramm asosiy birlik emas (kg asosiy), nyuton va joul esa hosilaviy birliklardir.",
             "Kilometr va soat karrali birliklar, volt va vatt esa hosilaviy birliklardir.",
             "Nyuton, paskal va kulon hosilaviy birliklar, asosiy harorat birligi esa kelvin (K) hisoblanadi."
+          ],
+          "promptRu": "В какой из приведённых строк указаны только основные единицы Международной системы единиц (СИ)?",
+          "optionsRu": [
+            "метр (m), килограмм (kg), секунда (s), ампер (A), кельвин (K)",
+            "метр (m), грамм (g), секунда (s), ньютон (N), джоуль (J)",
+            "километр (km), килограмм (kg), час (h), вольт (V), ватт (W)",
+            "метр (m), ньютон (N), паскаль (Pa), кулон (C), градус Цельсия (°C)"
+          ],
+          "explanationsRu": [
+            "Метр, килограмм, секунда, ампер и кельвин входят в число 7 основных единиц системы СИ.",
+            "Грамм не является основной единицей (основная — килограмм), а ньютон и джоуль — производные единицы.",
+            "Километр и час — кратные/внесистемные единицы, а вольт и ватт — производные единицы.",
+            "Ньютон, паскаль и кулон — производные единицы, а основной единицей температуры является кельвин (K)."
           ]
         },
         {
@@ -242,6 +326,19 @@
             "54 ni 2 ga ko‘paytirish birliklarni SI tizimiga keltirmaslik oqibatidir.",
             "15 m/s tezlikni 120 s o‘rniga 2 ga ko‘paytirish vaqtni sekundga o‘tkazmaslikdan kelib chiqadi.",
             "54 ni 3,6 ga bo‘lish o‘rniga ko‘paytirib yuborilganda shu qiymat hosil bo‘ladi."
+          ],
+          "promptRu": "Автомобиль двигался по прямой дороге с постоянной скоростью 54 км/ч в течение 2 минут. Найдите пройденный путь в основной единице СИ.",
+          "optionsRu": [
+            "1800 m",
+            "108 m",
+            "30 m",
+            "388,8 m"
+          ],
+          "explanationsRu": [
+            "Переводим в СИ: v = 54 / 3,6 = 15 м/с, t = 2 · 60 = 120 с. Путь s = v · t = 15 · 120 = 1800 м.",
+            "Умножение 54 на 2 — следствие того, что величины не были приведены к системе СИ.",
+            "Умножение скорости 15 м/с на 2 вместо 120 с возникает, если не перевести минуты в секунды.",
+            "Такое значение получается, если умножить 54 на 3,6 вместо деления."
           ]
         },
         {
@@ -261,6 +358,19 @@
             "Bosim va quvvat ifodalari o‘rni almashib qolgan.",
             "Kuchda uzunlik darajasi +1 bo‘ladi, −1 emas.",
             "kg·m²·s⁻³ quvvatning o‘lchamligi bo‘lib, kuchga tegishli emas."
+          ],
+          "promptRu": "Установите правильное соответствие между производными физическими величинами и их выражением через основные единицы СИ: 1) Сила (N); 2) Давление (Pa); 3) Мощность (W). A) kg·m²·s⁻³; B) kg·m·s⁻²; C) kg·m⁻¹·s⁻².",
+          "optionsRu": [
+            "1-B, 2-C, 3-A",
+            "1-B, 2-A, 3-C",
+            "1-C, 2-B, 3-A",
+            "1-A, 2-C, 3-B"
+          ],
+          "explanationsRu": [
+            "1 N = kg·m·s⁻² (B); 1 Pa = N/m² = kg·m⁻¹·s⁻² (C); 1 W = J/s = kg·m²·s⁻³ (A). Значит, 1-B, 2-C, 3-A.",
+            "Выражения для давления и мощности перепутаны местами.",
+            "В размерности силы показатель степени длины равен +1, а не −1.",
+            "kg·m²·s⁻³ — это размерность мощности, а не силы."
           ]
         },
         {
@@ -280,6 +390,19 @@
             "Hajm yoki zichlik o‘nlik darajasida bitta nol kam olingan.",
             "Massani topishda V ni ρ ga bo‘lish emas, ko‘paytirish kerak (m = ρV).",
             "1 L = 10⁻³ m³ o‘rniga 10⁻² m³ olinganda 10 marta katta natija chiqadi."
+          ],
+          "promptRu": "В сосуд налили 25 л керосина плотностью 0,8 г/см³. Определите массу жидкости в основной единице СИ (кг).",
+          "optionsRu": [
+            "20 kg",
+            "2 kg",
+            "31,25 kg",
+            "200 kg"
+          ],
+          "explanationsRu": [
+            "В СИ: ρ = 0,8 · 1000 = 800 кг/м³ и V = 25 · 10⁻³ = 0,025 м³. Масса m = ρ · V = 800 · 0,025 = 20 кг.",
+            "В степени десяти для объёма или плотности потерян один порядок.",
+            "Для нахождения массы нужно умножать ρ на V (m = ρV), а не делить V на ρ.",
+            "Если вместо 1 л = 10⁻³ м³ взять 10⁻² м³, результат окажется завышен в 10 раз."
           ]
         },
         {
@@ -299,6 +422,19 @@
             "kg·m⁻¹·s⁻¹ dinamik qovushoqlik o‘lchamligi bo‘lib, C_d ga mos emas.",
             "m·s⁻² tezlanish o‘lchamligi hisoblanadi.",
             "Zichlik va yuza ko‘paytmasi inobatga olinganda birliklar to‘liq qisqaradi."
+          ],
+          "promptRu": "В аэродинамике сила сопротивления воздуха, действующая на движущееся тело, выражается формулой F = C_d · ρ · S · v² / 2 (ρ — плотность воздуха, S — площадь поперечного сечения, v — скорость). Найдите размерность коэффициента сопротивления C_d в системе СИ.",
+          "optionsRu": [
+            "Безразмерная величина (1)",
+            "kg · m⁻¹ · s⁻¹",
+            "m · s⁻²",
+            "N · s / m"
+          ],
+          "explanationsRu": [
+            "[ρ · S · v²] = (кг·м⁻³) · м² · (м²·с⁻²) = кг·м·с⁻² = [F]. Поскольку размерности левой и правой частей равны, C_d является безразмерной величиной (1).",
+            "кг·м⁻¹·с⁻¹ — это размерность динамической вязкости, она не соответствует C_d.",
+            "м·с⁻² — это размерность ускорения.",
+            "С учётом произведения плотности и площади все единицы полностью сокращаются."
           ]
         }
       ],
@@ -319,6 +455,19 @@
           "Hajmni hisoblashda 5³ o‘rniga 50 olingan.",
           "Grammdan kilogrammga o‘tishda 1000 o‘rniga 100 ga bo‘lingan.",
           "Hajmni topishda 5² = 25 sm² yuza olingan."
+        ],
+        "promptRu": "Сплошной медный кубик с ребром 5 см имеет плотность 8,9 г/см³. Найдите массу кубика в основной единице СИ (кг).",
+        "optionsRu": [
+          "1,1125 kg",
+          "0,445 kg",
+          "11,125 kg",
+          "0,2225 kg"
+        ],
+        "explanationsRu": [
+          "Объём куба V = (5 см)³ = 125 см³. Масса m = 8,9 г/см³ · 125 см³ = 1112,5 г = 1,1125 кг.",
+          "При вычислении объёма вместо 5³ взято 50.",
+          "При переводе из граммов в килограммы выполнено деление на 100 вместо 1000.",
+          "Вместо объёма взята площадь грани 5² = 25 см²."
         ]
       },
       "summary": [
@@ -330,7 +479,37 @@
         "UZBMB Fizika fanidan Milliy sertifikat spetsifikatsiyasi (Fizika asoslari va SI birliklari bo‘limi)",
         "BIPM SI Brochure (9th edition) — International System of Units",
         "OpenStax University Physics Volume 1, Chapter 1 (CC BY 4.0 — mustaqil metodik qayta ishlangan)"
-      ]
+      ],
+      "translationSource": "ai",
+      "titleRu": "Физические величины, система единиц СИ и анализ размерностей",
+      "descriptionRu": "Перевод явлений природы на язык измеряемых величин, 7 основных единиц СИ и проверка размерностей формул.",
+      "priorKnowledgeRu": [
+        "Четыре арифметических действия (+, −, ×, ÷) над обыкновенными числами и десятичными дробями",
+        "Начальное представление о длине, времени и весе из повседневной жизни"
+      ],
+      "objectivesRu": [
+        "Чётко различает основные и производные единицы СИ, а также вычисляет десятичные приставки (милли-, микро-, кило-, мега-).",
+        "Безошибочно переводит заданные величины (км/ч, г/см³, минуты, литры) в систему СИ до начала решения задачи.",
+        "С помощью анализа размерностей проверяет, правильно или ошибочно записана физическая формула."
+      ],
+      "phenomenonRu": "В 1999 году космический аппарат Mars Climate Orbiter потерпел крушение при выходе на орбиту Марса. Причиной стала простая, но очень дорогая ошибка: одна группа инженеров рассчитывала силу в английских фунт-силах, а бортовая программа принимала её как ньютоны (Н) системы СИ! Почему учёные всего мира используют единую Международную систему единиц — СИ, и почему решение любой физической задачи начинается с правильной проверки единиц измерения?",
+      "explanationRu": [
+        "Физика — наука, изучающая законы движения, материи, энергии и взаимодействий в природе с помощью эксперимента и математики. Физической величиной называется свойство, которое можно количественно измерить в опыте и выразить числом и единицей измерения. Например, в записи $L = 2{,}5\\text{ m}$ число $2{,}5$ — это числовое значение, а $\\text{m}$ — единица измерения; число без единицы не имеет физического смысла.",
+        "Принятая в 1960 году Международная система единиц (СИ — Système International) построена на 7 основных величинах: длина — метр ($\\text{m}$), масса — килограмм ($\\text{kg}$), время — секунда ($\\text{s}$), сила электрического тока — ампер ($\\text{A}$), термодинамическая температура — кельвин ($\\text{K}$), количество вещества — моль ($\\text{mol}$) и сила света — кандела ($\\text{cd}$). Все остальные единицы (скорость $\\text{m/s}$, сила $\\text{N} = \\text{kg}\\cdot\\text{m/s}^2$, энергия $\\text{J} = \\text{N}\\cdot\\text{m}$) образуются из этих 7 основных единиц путём алгебраического умножения и деления.",
+        "Для удобной записи очень больших и очень малых чисел мы используем **степени числа 10** ($10^n$): положительный показатель означает количество нулей после цифры $1$ ($10^3 = 1000$, $10^6 = 1\\,000\\,000$), а отрицательный — деление на соответствующую степень десяти ($10^{-2} = \\frac{1}{100} = 0{,}01$, $10^{-3} = 0{,}001$). При умножении показатели степеней складываются ($10^5 \\cdot 10^{-2} = 10^3$), при делении вычитаются ($10^3 / 10^{-3} = 10^6$). Соответствующие приставки СИ: нано ($\\text{n} = 10^{-9}$), микро ($\\mu = 10^{-6}$), милли ($\\text{m} = 10^{-3}$), санти ($\\text{c} = 10^{-2}$), кило ($\\text{k} = 10^3$), мега ($\\text{M} = 10^6$), гига ($\\text{G} = 10^9$). Запомните: основная единица массы в СИ — не грамм, а именно килограмм ($\\text{kg}$)!"
+      ],
+      "lawOriginAndLimitsRu": "Принцип однородности размерностей (Жозеф Фурье, 1822): левая и правая части любого верного физического уравнения, а также каждое слагаемое в нём обязаны иметь строго одинаковую физическую размерность. Нельзя складывать метры с секундами! Однако анализ размерностей не позволяет определить безразмерный числовой коэффициент в формуле (например, $\\frac{1}{2}$ в $E_k = \\frac{1}{2}mv^2$ или $2\\pi$ в $T = 2\\pi\\sqrt{l/g}$) — для этого необходим эксперимент или точный теоретический вывод.",
+      "graphAnalysisRu": "График перевода в СИ L(м) = 0,01 · L(см) представляет собой прямую, проходящую через начало координат, угловой коэффициент которой k = 0,01 м/см равен постоянному переводному множителю. При линейных переводах наклон графика равен отношению двух единиц.",
+      "commonMistakesRu": [
+        "Считать основной единицей массы в СИ грамм (г) — основной единицей в СИ является килограмм (кг).",
+        "Умножать на 3,6 вместо деления при переводе км/ч в м/с (запомните контрольный ориентир: 36 км/ч = 10 м/с!).",
+        "Забывать возводить переводной множитель в степень для площади и объёма: 1 м² ≠ 100 см², а 1 м² = (100 см)² = 10⁴ см²; 1 м³ = 10⁶ см³."
+      ],
+      "summaryRu": [
+        "В физике каждая величина записывается с числовым значением и единицей измерения; перед расчётами все данные переводятся в систему СИ (м, кг, с, А, К, моль, кд).",
+        "Анализ размерностей позволяет за секунду проверить конечный ответ любой решённой задачи."
+      ],
+      "nextStepBridgeRu": "На следующем уроке мы изучим погрешности, присущие любому реальному измерительному прибору, цену деления шкалы и правила стандартного вида чисел."
     },
     {
       "id": "lesson_phys_01_02",
@@ -364,7 +543,8 @@
           "siUnit": "[X]",
           "meaning": "Asbob shkalasidagi ikki qo‘shni chiziqcha orasiga mos keladigan kattalik miqdori.",
           "en": "Scale division value",
-          "ru": "Цена деления"
+          "ru": "Цена деления",
+          "meaningRu": "Значение измеряемой величины, соответствующее промежутку между двумя соседними штрихами шкалы прибора."
         },
         {
           "term": "Absolyut noaniqlik",
@@ -372,7 +552,8 @@
           "siUnit": "[X]",
           "meaning": "O‘lchangan qiymatning haqiqiy qiymatdan maksimal chetlanish chegarasi.",
           "en": "Absolute uncertainty",
-          "ru": "Абсолютная погрешность"
+          "ru": "Абсолютная погрешность",
+          "meaningRu": "Максимальная граница отклонения измеренного значения от истинного."
         },
         {
           "term": "Nisbiy noaniqlik",
@@ -380,7 +561,8 @@
           "siUnit": "%",
           "meaning": "Absolyut noaniqlikning o‘rtacha o‘lchangan qiymatga nisbati (foizda).",
           "en": "Relative uncertainty",
-          "ru": "Относительная погрешность"
+          "ru": "Относительная погрешность",
+          "meaningRu": "Отношение абсолютной погрешности к среднему измеренному значению (в процентах)."
         },
         {
           "term": "Ilmiy yozuv",
@@ -388,7 +570,8 @@
           "siUnit": "—",
           "meaning": "Sonni 1 ≤ A < 10 mantissa va 10 ning butun darajasi ko‘paytmasi shaklida yozish.",
           "en": "Scientific notation",
-          "ru": "Стандартный вид числа"
+          "ru": "Стандартный вид числа",
+          "meaningRu": "Запись числа в виде произведения мантиссы 1 ≤ A < 10 и целой степени числа 10."
         }
       ],
       "formula": {
@@ -397,17 +580,21 @@
         "variables": [
           {
             "symbol": "A, B va n",
-            "meaning": "Shkaladagi ikki yozuvli belgi va ular orasidagi bo‘laklar soni"
+            "meaning": "Shkaladagi ikki yozuvli belgi va ular orasidagi bo‘laklar soni",
+            "meaningRu": "Две подписанные отметки на шкале и число промежутков между ними"
           },
           {
             "symbol": "ΔX = c / 2",
-            "meaning": "Standart shkalali asbobning o‘qish noaniqligi"
+            "meaning": "Standart shkalali asbobning o‘qish noaniqligi",
+            "meaningRu": "Погрешность отсчёта стандартного шкального прибора"
           },
           {
             "symbol": "ε (%)",
-            "meaning": "O‘lchash sifatini baholovchi o‘lchamsiz nisbiy ko‘rsatkich"
+            "meaning": "O‘lchash sifatini baholovchi o‘lchamsiz nisbiy ko‘rsatkich",
+            "meaningRu": "Безразмерный относительный показатель, оценивающий качество измерения"
           }
-        ]
+        ],
+        "descriptionRu": "Формулы цены деления шкалы, доверительного интервала и относительной погрешности."
       },
       "workedExamples": [
         {
@@ -420,7 +607,16 @@
             "Absolyut noaniqlik: ΔL = 0,1 / 2 = 0,05 sm.",
             "Nisbiy noaniqlik: ε = (0,05 / 12,5) × 100% = 0,4%."
           ],
-          "answer": "L = (12,50 ± 0,05) sm; ε = 0,4%"
+          "answer": "L = (12,50 ± 0,05) sm; ε = 0,4%",
+          "titleRu": "Задача 1 (Стандартная): Точность линейки и относительная погрешность",
+          "problemRu": "На линейке промежуток между отметками 2 см и 3 см разделён на 10 равных делений. Длина карандаша оказалась равна 12,5 см. Запишите результат с учётом ΔL и найдите относительную погрешность.",
+          "givenRu": "A = 2 см, B = 3 см, n = 10; L̄ = 12,5 см",
+          "solutionStepsRu": [
+            "Цена деления: c = 1 см / 10 = 0,1 см = 1 мм.",
+            "Абсолютная погрешность: ΔL = 0,1 / 2 = 0,05 см.",
+            "Относительная погрешность: ε = (0,05 / 12,5) × 100% = 0,4%."
+          ],
+          "answerRu": "L = (12,50 ± 0,05) см; ε = 0,4%"
         },
         {
           "title": "2-masala (Milliy sertifikat): Bilvosita yuza o‘lchovi noaniqligi",
@@ -433,7 +629,17 @@
             "Ko‘paytma uchun nisbiy noaniqliklar qo‘shiladi: ε_S = 2% + 1% = 3%.",
             "Absolyut noaniqlik: ΔS = 250 × 0,03 = 7,5 sm²."
           ],
-          "answer": "S = (250,0 ± 7,5) sm²; ε_S = 3%"
+          "answer": "S = (250,0 ± 7,5) sm²; ε_S = 3%",
+          "titleRu": "Задача 2 (Национальный сертификат): Погрешность косвенного измерения площади",
+          "problemRu": "Длина прямоугольной пластинки a = (25,0 ± 0,5) см, ширина b = (10,0 ± 0,1) см. Найдите относительную и абсолютную погрешности вычисления площади пластинки S = a·b.",
+          "givenRu": "a = 25,0 см, Δa = 0,5 см; b = 10,0 см, Δb = 0,1 см",
+          "solutionStepsRu": [
+            "Средняя площадь: S = 25,0 × 10,0 = 250 см².",
+            "Относительные погрешности сторон: ε_a = (0,5 / 25,0)·100% = 2%; ε_b = (0,1 / 10,0)·100% = 1%.",
+            "Для произведения относительные погрешности складываются: ε_S = 2% + 1% = 3%.",
+            "Абсолютная погрешность: ΔS = 250 × 0,03 = 7,5 см²."
+          ],
+          "answerRu": "S = (250,0 ± 7,5) см²; ε_S = 3%"
         }
       ],
       "visual": {
@@ -446,19 +652,26 @@
           {
             "symbol": "c",
             "label": "Eng kichik bo‘linma qiymati",
-            "valueHint": "c = (B − A) / n"
+            "valueHint": "c = (B − A) / n",
+            "labelRu": "Наименьшая цена деления шкалы"
           },
           {
             "symbol": "±ΔL",
             "label": "Ishonchli chegara kengligi",
-            "valueHint": "ΔL = c / 2"
+            "valueHint": "ΔL = c / 2",
+            "labelRu": "Ширина доверительной границы"
           },
           {
             "symbol": "ε",
             "label": "Nisbiy aniqlik ko‘rsatkichi",
-            "valueHint": "Buyum kattalashsa ε kamayadi"
+            "valueHint": "Buyum kattalashsa ε kamayadi",
+            "labelRu": "Показатель относительной точности",
+            "valueHintRu": "С увеличением размера тела ε уменьшается"
           }
-        ]
+        ],
+        "titleRu": "Цена деления шкалы и зона доверительного интервала ±ΔL",
+        "captionRu": "Жёлтая полупрозрачная область показывает доверительный интервал [L̄ − ΔL; L̄ + ΔL], в котором лежит истинная длина предмета.",
+        "altTextRu": "Изображение длины тела и границ погрешности на миллиметровой шкале"
       },
       "lab": {
         "simKind": "measurement_error",
@@ -480,7 +693,23 @@
         ],
         "conclusion": "Kichik buyumlarni katta bo‘linmali chizg‘ichda o‘lchash katta nisbiy noaniqlik beradi; kichik o‘lchamlar uchun shtangensirkul yoki mikrometr tanlanadi.",
         "safetyLevel": "safe_home",
-        "safetyNote": "O‘lchash vaqtida ko‘zni shkala chizig‘iga tik (perpendikulyar) tuting — yon tomondan qarash parallaks buzilishini keltirib chiqaradi."
+        "safetyNote": "O‘lchash vaqtida ko‘zni shkala chizig‘iga tik (perpendikulyar) tuting — yon tomondan qarash parallaks buzilishini keltirib chiqaradi.",
+        "titleRu": "Лаборатория точности измерений и относительной погрешности",
+        "goalRu": "Изменяя длину предмета L₀, цену деления шкалы c и число повторных измерений N, исследуйте изменение относительной погрешности ε(%).",
+        "predictionPromptRu": "Если одной и той же линейкой (ΔL = 0,5 мм) измерить гвоздь длиной 25 мм и карандаш длиной 100 мм, в каком случае относительная погрешность ε будет меньше (то есть измерение точнее)?",
+        "predictionOptionsRu": [
+          "У карандаша длиной 100 мм будет в 4 раза меньше (точнее)",
+          "У гвоздя длиной 25 мм будет в 4 раза меньше",
+          "У обоих будет одинаковой, так как линейка одна и та же",
+          "Относительная погрешность не зависит от длины предмета"
+        ],
+        "predictionExplanationRu": "ε = (ΔL / L₀)·100%: поскольку длина карандаша в 4 раза больше, для него ε = 0,5%, а для гвоздя ε = 2,0% (в 4 раза большая погрешность).",
+        "instructionsRu": [
+          "При c = 1 мм установите сначала L₀ = 25 мм, затем L₀ = 100 мм и запишите оба результата в таблицу.",
+          "Уменьшите цену деления c до 0,5 мм и пронаблюдайте, как повышается точность."
+        ],
+        "conclusionRu": "Измерение малых предметов линейкой с крупными делениями даёт большую относительную погрешность; для малых размеров выбирают штангенциркуль или микрометр.",
+        "safetyNoteRu": "Во время измерения держите глаза перпендикулярно линии шкалы — взгляд сбоку вызывает искажение из-за параллакса."
       },
       "graphAnalysis": "Nisbiy noaniqlik grafigi ε(L) = (ΔL / L)·100% teskari proporsionallik (giperbola) egri chizig‘idir: L kichik sohada grafik tik ko‘tariladi (noaniqlik keskin ortadi), L katta sohada esa gorizontal o‘qqa yaqinlashadi.",
       "practicalActivity": {
@@ -499,7 +728,22 @@
           "Kitobning 1-betidan 200-betigacha (100 ta varaq!) qismini chizg‘ich bilan o‘lchang.",
           "Olingan H va ΔH = 0,5 mm qiymatlarini 100 ga bo‘lib, bitta varaq qalinligini (d ± Δd) mm va m da ilmiy yozuvda ifodalang."
         ],
-        "expectedOutcome": "100 ta varaq birgalikda o‘lchangani sababli bitta varaq uchun absolyut noaniqlik 100 marta kamayib, Δd = 0,005 mm = 5·10⁻⁶ m aniqlikka erishiladi!"
+        "expectedOutcome": "100 ta varaq birgalikda o‘lchangani sababli bitta varaq uchun absolyut noaniqlik 100 marta kamayib, Δd = 0,005 mm = 5·10⁻⁶ m aniqlikka erishiladi!",
+        "titleRu": "Определение толщины книжного листа методом рядов с высокой точностью",
+        "goalRu": "Измерить толщину листа, меньшую 1 мм, с помощью обычной миллиметровой линейки.",
+        "safetyRulesRu": [
+          "Плотно прижмите страницы книги при измерении, не перегибая их."
+        ],
+        "measuredQuantitiesRu": [
+          "Общая толщина 200 страниц (100 листов) H (мм)",
+          "Толщина одного листа d = H / 100 (мм)",
+          "Абсолютная погрешность Δd = ΔH / 100"
+        ],
+        "stepsRu": [
+          "Измерьте линейкой толщину блока с 1-й по 200-ю страницу книги (это 100 листов!).",
+          "Разделите полученные H и ΔH = 0,5 мм на 100 и запишите толщину одного листа (d ± Δd) в мм и в м в стандартном виде."
+        ],
+        "expectedOutcomeRu": "Благодаря одновременному измерению 100 листов абсолютная погрешность для одного листа уменьшается в 100 раз и достигает Δd = 0,005 мм = 5·10⁻⁶ м!"
       },
       "commonMistakes": [
         "Bo‘linma qiymatini topishda oraliqlar (bo‘laklar) soni o‘rniga chiziqchalar soniga bo‘lib yuborish.",
@@ -514,7 +758,8 @@
           "backRu": "c = (B − A) / n: разность двух соседних числовых отметок делится на число делений между ними.",
           "example": "20 mL va 40 mL orasida 4 bo‘lak bo‘lsa, c = (40 − 20)/4 = 5 mL.",
           "exampleUz": "Chiziqchalar emas, oraliqlar sanaladi!",
-          "exampleRu": "Считаем промежутки, а не штрихи!"
+          "exampleRu": "Считаем промежутки, а не штрихи!",
+          "frontRu": "Как определить цену деления шкалы прибора?"
         },
         {
           "id": "fc_phys_01_02_02",
@@ -523,7 +768,8 @@
           "backRu": "ε = (ΔX / X̄) · 100%. Безразмерная величина в процентах, характеризующая точность измерения.",
           "example": "L = (50,0 ± 0,5) mm bo‘lsa, ε = (0,5 / 50)·100% = 1%.",
           "exampleUz": "ε qancha kichik bo‘lsa, o‘lchash shuncha sifatli.",
-          "exampleRu": "Чем меньше ε, тем точнее эксперимент."
+          "exampleRu": "Чем меньше ε, тем точнее эксперимент.",
+          "frontRu": "Как вычисляется относительная погрешность ε?"
         },
         {
           "id": "fc_phys_01_02_03",
@@ -532,7 +778,8 @@
           "backRu": "При умножении и делении относительные погрешности складываются: ε_Z = ε_X + ε_Y.",
           "example": "ε_a = 1% va ε_b = 2% bo‘lsa, yuza S = a·b uchun ε_S = 3%.",
           "exampleUz": "X² daraja bo‘lsa ε_(X²) = 2·ε_X bo‘ladi.",
-          "exampleRu": "Для степени Xⁿ относительная погрешность равна n·ε_X."
+          "exampleRu": "Для степени Xⁿ относительная погрешность равна n·ε_X.",
+          "frontRu": "Как найти относительную погрешность произведения двух величин Z = X · Y?"
         }
       ],
       "quiz": [
@@ -553,6 +800,19 @@
             "Oraliqlar soni 5 ta bo‘lganda ichki chiziqchalar 4 ta bo‘ladi; 4 ga bo‘lish odatiy adashishdir.",
             "1 A ni 2 ga bo‘lish shkala bo‘laklariga mos kelmaydi.",
             "0,1 A chiqishi uchun 1 A va 2 A orasida 10 ta bo‘lak bo‘lishi kerak edi."
+          ],
+          "promptRu": "На шкале лабораторного амперметра между отметками 1 А и 2 А имеется 5 равных делений (промежутков). Чему равна цена деления прибора?",
+          "optionsRu": [
+            "0,2 A",
+            "0,25 A",
+            "0,5 A",
+            "0,1 A"
+          ],
+          "explanationsRu": [
+            "Цена деления: c = (2 А − 1 А) / 5 = 1 / 5 = 0,2 А.",
+            "При 5 промежутках внутренних штрихов 4; деление на 4 — типичная ошибка.",
+            "Деление 1 А на 2 не соответствует числу делений на шкале.",
+            "Чтобы получить 0,1 А, между 1 А и 2 А должно быть 10 делений."
           ]
         },
         {
@@ -572,6 +832,19 @@
             "0,4 mm — bu millimetrda berilgan absolyut ko‘rsatkich, foizdagi nisbiy qiymat emas.",
             "80 ni 40 deb olib hisoblanganda 2% chiqadi.",
             "Vergul o‘rnida 10 marta adashilganda 5,0% hosil bo‘ladi."
+          ],
+          "promptRu": "Длина металлического стержня записана в виде L = (80,0 ± 0,4) мм. Чему равна относительная погрешность данного измерения в процентах?",
+          "optionsRu": [
+            "0,5 %",
+            "0,4 %",
+            "2,0 %",
+            "5,0 %"
+          ],
+          "explanationsRu": [
+            "Относительная погрешность: ε = (ΔL / L̄) · 100% = (0,4 / 80,0) · 100% = 0,5%.",
+            "0,4 мм — это абсолютная погрешность в миллиметрах, а не относительная в процентах.",
+            "2% получается, если ошибочно взять длину 40 вместо 80.",
+            "5,0% возникает при сдвиге десятичной запятой на один разряд."
           ]
         },
         {
@@ -591,6 +864,19 @@
             "12,5 s — bu 10 ta to‘liq tebranishga ketgan umumiy o‘rtacha vaqt.",
             "12,5 s ni 10 o‘rniga 5 (tajribalar soni) ga bo‘lib yuborilgan.",
             "Faqat eng kichik o‘lchov (12,3 s) olinib 10 ga bo‘lingan."
+          ],
+          "promptRu": "Время 10 колебаний маятника измерили пять раз: 12,4 с; 12,6 с; 12,5 с; 12,3 с; 12,7 с. Найдите среднее значение периода одного колебания.",
+          "optionsRu": [
+            "1,25 s",
+            "12,5 s",
+            "2,50 s",
+            "1,23 s"
+          ],
+          "explanationsRu": [
+            "Среднее время 10 колебаний t̄ = (12,4+12,6+12,5+12,3+12,7)/5 = 12,5 с. Период одного колебания T = t̄ / 10 = 1,25 с.",
+            "12,5 с — это среднее суммарное время 10 полных колебаний.",
+            "12,5 с ошибочно разделено на число опытов (5) вместо числа колебаний (10).",
+            "Взято только наименьшее измерение (12,3 с) и разделено на 10."
           ]
         },
         {
@@ -610,6 +896,19 @@
             "Yuza birligida darajani kvadratga oshirmasdan 10⁻³ ga ko‘paytirilgan.",
             "0,045 = 4,5 · 10⁻² o‘rniga 4,5 · 10⁻¹ deb olingan.",
             "Standart ilmiy yozuvda mantissa 1 ≤ A < 10 oralig‘ida bo‘lishi shart (0,45 standart emas)."
+          ],
+          "promptRu": "Площадь поперечного сечения тонкой проволоки равна S = 0,045 мм². Выразите эту площадь в основной единице СИ (м²) в стандартном научном виде.",
+          "optionsRu": [
+            "4,5 · 10⁻⁸ m²",
+            "4,5 · 10⁻⁵ m²",
+            "4,5 · 10⁻⁷ m²",
+            "0,45 · 10⁻⁷ m²"
+          ],
+          "explanationsRu": [
+            "Так как 1 мм = 10⁻³ м, то 1 мм² = (10⁻³ м)² = 10⁻⁶ м². Значит, 0,045 мм² = 4,5 · 10⁻² · 10⁻⁶ м² = 4,5 · 10⁻⁸ м².",
+            "Для площади использовано умножение на 10⁻³ без возведения в квадрат.",
+            "Число 0,045 принято за 4,5 · 10⁻¹ вместо 4,5 · 10⁻².",
+            "В стандартном научном виде мантисса обязана лежать в пределах 1 ≤ A < 10 (0,45 не является стандартной записью)."
           ]
         },
         {
@@ -629,6 +928,19 @@
             "Nisbiy qiymatlarni qo‘shish o‘rniga ularning o‘rtacha arifmetigi olingan.",
             "0,2 + 0,3 = 0,5 sm absolyut yig‘indi foiz deb qabul qilingan.",
             "Faqat ikkinchi tomonning nisbiy noaniqligi olingan."
+          ],
+          "promptRu": "Стороны тонкой прямоугольной пластинки измерены с точностью a = (20,0 ± 0,2) см и b = (10,0 ± 0,3) см. Чему равна относительная погрешность вычисления площади пластинки (S = a · b) в процентах?",
+          "optionsRu": [
+            "4,0 %",
+            "2,0 %",
+            "0,5 %",
+            "3,0 %"
+          ],
+          "explanationsRu": [
+            "ε_a = (0,2 / 20,0)·100% = 1,0%; ε_b = (0,3 / 10,0)·100% = 3,0%. Для произведения ε_S = ε_a + ε_b = 1,0% + 3,0% = 4,0%.",
+            "Вместо суммы относительных погрешностей взято их среднее арифметическое.",
+            "Сумма абсолютных погрешностей 0,2 + 0,3 = 0,5 см ошибочно принята за проценты.",
+            "Учтена относительная погрешность только второй стороны."
           ]
         }
       ],
@@ -649,6 +961,19 @@
           "100 mL ni 10 ga bo‘lish ikki yozuv orasidagi farqni olmaslikdan chiqadi.",
           "2,5 mL — bu c/2 yarim bo‘linma qiymati, bo‘linma qiymatining o‘zi esa 5 mL.",
           "150 mL ni 10 ga bo‘lish boshlang‘ich 100 mL belgisini ayirmaslik natijasidir."
+        ],
+        "promptRu": "На мензурке промежуток между отметками 100 мл и 150 мл разделён на 10 равных делений. Найдите цену одного деления мензурки.",
+        "optionsRu": [
+          "5 mL",
+          "10 mL",
+          "2,5 mL",
+          "15 mL"
+        ],
+        "explanationsRu": [
+          "c = (150 мл − 100 мл) / 10 = 50 / 10 = 5 мл.",
+          "Деление 100 мл на 10 игнорирует разность между двумя соседними отметками.",
+          "2,5 мл — это половина цены деления c/2, а сама цена деления равна 5 мл.",
+          "Деление 150 мл на 10 не учитывает вычитание начальной отметки 100 мл."
         ]
       },
       "summary": [
@@ -660,7 +985,37 @@
         "UZBMB Fizika fanidan Milliy sertifikat laboratoriya va asbob ko‘rsatkichlarini o‘qish talablari",
         "JCGM 100:2008 (GUM) — Evaluation of measurement data",
         "ISLE Physics Laboratory Methodology (Eugenia Etkina)"
-      ]
+      ],
+      "translationSource": "ai",
+      "titleRu": "Погрешность измерений, точность прибора и стандартный вид числа",
+      "descriptionRu": "Цена деления прибора, абсолютная и относительная погрешности, среднее значение повторных измерений и запись чисел в стандартном научном виде.",
+      "priorKnowledgeRu": [
+        "Основные единицы СИ и десятичные приставки (lesson_phys_01_01)",
+        "Понятие процентов и среднего арифметического"
+      ],
+      "objectivesRu": [
+        "Самостоятельно определяет цену деления шкального прибора и его абсолютную погрешность измерения.",
+        "Вычисляет абсолютную и относительную погрешности, записывая результат в виде X = X̄ ± ΔX.",
+        "Записывает микро- и макровеличины в стандартном научном виде A · 10ⁿ (1 ≤ A < 10)."
+      ],
+      "phenomenonRu": "Два ученика измерили один и тот же металлический стержень: один получил школьной линейкой «50 мм», другой штангенциркулем — «50,05 мм». Какой результат надёжнее? И одинаково ли значимы отклонение на 1 метр при измерении пути автомобиля и отклонение на 1 миллиметр в микрохирургии глаза? В физике не бывает абсолютно идеальных измерений — настоящий исследователь всегда знает границы точности своего измерения!",
+      "explanationRu": [
+        "При работе со шкальным прибором (линейкой, мензуркой, амперметром, термометром) первый шаг — определить цену деления ($c$). Для этого разность двух соседних подписанных чисел на шкале делят на число делений (промежутков, а не штрихов!) между ними: $c = (B - A)/n$. Для большинства учебных приборов абсолютную приборную погрешность принимают равной половине цены деления: $\\Delta X_{\\text{приб}} = c / 2$.",
+        "Абсолютная погрешность ($\\Delta X$) выражается в тех же единицах, что и измеряемая величина, и задаёт доверительный интервал $[\\bar{X} - \\Delta X;\\; \\bar{X} + \\Delta X]$, в котором лежит истинное значение. Однако для сравнения качества разных измерений используют относительную погрешность $\\varepsilon = (\\Delta X / \\bar{X}) \\cdot 100\\%$. Чем меньше относительная погрешность, тем точнее выполнен эксперимент.",
+        "Чтобы уменьшить влияние случайных факторов, опыт повторяют $N$ раз и находят среднее арифметическое $\\bar{X} = (X_1 + X_2 + \\dots + X_N)/N$. Очень большие и очень малые числа записывают в стандартном научном виде $A \\cdot 10^n$ ($1 \\le A < 10$, $n \\in \\mathbb{Z}$): например, заряд электрона $e = 1{,}6 \\cdot 10^{-19}\\text{ C}$."
+      ],
+      "lawOriginAndLimitsRu": "Правило переноса погрешностей при косвенных измерениях: при сложении или вычитании величин складываются их абсолютные погрешности ($\\Delta(a \\pm b) = \\Delta a + \\Delta b$), а при умножении или делении складываются их относительные погрешности ($\\varepsilon_{a\\cdot b} = \\varepsilon_a + \\varepsilon_b$). Эта линейная формула справедлива в стандартных лабораторных условиях, когда относительная погрешность мала ($\\varepsilon \\ll 100\\%$).",
+      "graphAnalysisRu": "График относительной погрешности ε(L) = (ΔL / L)·100% представляет собой гиперболу (обратную пропорциональность): в области малых L график круто поднимается вверх (погрешность резко растёт), а при больших L приближается к горизонтальной оси.",
+      "commonMistakesRu": [
+        "Делить при нахождении цены деления на число штрихов вместо числа промежутков (делений).",
+        "Ошибка параллакса: считывание показаний под косым углом к шкале.",
+        "Оставлять в стандартном виде запись 45 · 10⁻⁸ — мантисса обязана удовлетворять условию 1 ≤ A < 10: правильно 4,5 · 10⁻⁷."
+      ],
+      "summaryRu": [
+        "Предел точности любого измерительного прибора определяется ценой деления c = (B − A)/n.",
+        "Качественный эксперимент характеризуется малой относительной погрешностью ε = (ΔX / X̄)·100%; многократные измерения и метод рядов повышают точность."
+      ],
+      "nextStepBridgeRu": "На следующем уроке мы укрепим математический аппарат физики (формулы, пропорции, теорему Пифагора и тригонометрию), чтобы свободно работать с векторами."
     },
     {
       "id": "lesson_phys_01_03",
@@ -694,7 +1049,8 @@
           "siUnit": "m, N, m/s",
           "meaning": "To‘g‘ri burchakli uchburchakda 90° qarshisidagi tomon (c) va to‘g‘ri burchakni hosil qiluvchi ikki tik tomon (a, b).",
           "en": "Hypotenuse and legs",
-          "ru": "Гипотенуза и катеты"
+          "ru": "Гипотенуза и катеты",
+          "meaningRu": "Сторона напротив угла 90° (c) и две взаимно перпендикулярные стороны (a, b), образующие прямой угол в прямоугольном треугольнике."
         },
         {
           "term": "Sinus va kosinus",
@@ -702,7 +1058,8 @@
           "siUnit": "— (o‘lchamsiz)",
           "meaning": "O‘tkir burchak qarshisidagi (sin) va burchakka yopishgan (cos) katetning gipotenuzaga o‘lchamsiz nisbati.",
           "en": "Sine and cosine",
-          "ru": "Синус и косинус"
+          "ru": "Синус и косинус",
+          "meaningRu": "Безразмерные отношения противолежащего (sin) и прилежащего (cos) к острому углу катетов к гипотенузе."
         },
         {
           "term": "Tangens va burchak qiyaligi",
@@ -710,7 +1067,8 @@
           "siUnit": "—",
           "meaning": "Qarshi katetning yopishgan katetga nisbati; grafikda to‘g‘ri chiziqning gorizontal o‘qqa qiyalik koeffitsiyenti.",
           "en": "Tangent (slope)",
-          "ru": "Тангенс (угловой коэффициент)"
+          "ru": "Тангенс (угловой коэффициент)",
+          "meaningRu": "Отношение противолежащего катета к прилежащему; угловой коэффициент наклона прямой к горизонтальной оси на графике."
         },
         {
           "term": "Proporsionallik darajasi",
@@ -718,7 +1076,8 @@
           "siUnit": "—",
           "meaning": "Argument k marta o‘zgarganda funksiyaning kⁿ marta o‘zgarish qonuniyati (n = −2 bo‘lsa teskari kvadrat qonuni).",
           "en": "Power-law scaling",
-          "ru": "Степенная пропорциональность"
+          "ru": "Степенная пропорциональность",
+          "meaningRu": "Закономерность, при которой изменение аргумента в k раз вызывает изменение функции в kⁿ раз (при n = −2 — закон обратных квадратов)."
         }
       ],
       "formula": {
@@ -727,17 +1086,21 @@
         "variables": [
           {
             "symbol": "a = c·sin α",
-            "meaning": "α burchak QARSHISIDA yotgan katet (masalan, qiya tekislikda mg·sin α sirpantiruvchi kuch!)"
+            "meaning": "α burchak QARSHISIDA yotgan katet (masalan, qiya tekislikda mg·sin α sirpantiruvchi kuch!)",
+            "meaningRu": "Катет, ПРОТИВОЛЕЖАЩИЙ углу α (например, скатывающая сила mg·sin α на наклонной плоскости!)"
           },
           {
             "symbol": "b = c·cos α",
-            "meaning": "α burchakka YOPISHGAN katet (masalan, qiya tekislikka tik bosuvchi mg·cos α kuch!)"
+            "meaning": "α burchakka YOPISHGAN katet (masalan, qiya tekislikka tik bosuvchi mg·cos α kuch!)",
+            "meaningRu": "Катет, ПРИЛЕЖАЩИЙ к углу α (например, сила давления mg·cos α, перпендикулярная наклонной плоскости!)"
           },
           {
             "symbol": "1 rad ≈ 57,3°",
-            "meaning": "Yoy uzunligi radiusga teng bo‘lgan markaziy burchak: π rad = 180°, 2π rad = 360°"
+            "meaning": "Yoy uzunligi radiusga teng bo‘lgan markaziy burchak: π rad = 180°, 2π rad = 360°",
+            "meaningRu": "Центральный угол, опирающийся на дугу, равную радиусу: π рад = 180°, 2π рад = 360°"
           }
-        ]
+        ],
+        "descriptionRu": "Главные математические инструменты физических задач: теорема Пифагора, тригонометрические проекции и правила степеней."
       },
       "workedExamples": [
         {
@@ -750,7 +1113,16 @@
             "Sonlarni SI da qo‘yamiz: v² = (2 · 180) / (4 · 10⁻³) = 360 / (4 · 10⁻³) = 90 · 10³ = 9 · 10⁴ m²/s².",
             "Kvadrat ildiz olamiz: v = √(9 · 10⁴) = 3 · 10² m/s = 300 m/s."
           ],
-          "answer": "v = 300 m/s"
+          "answer": "v = 300 m/s",
+          "titleRu": "Задача 1 (Стандартная): Выражение неизвестной из формулы и действия с 10ⁿ",
+          "problemRu": "Выразите скорость v из формулы кинетической энергии E_k = ½ m v² и вычислите скорость пули массой m = 4 г = 4·10⁻³ кг, обладающей кинетической энергией E_k = 180 Дж.",
+          "givenRu": "m = 4·10⁻³ кг; E_k = 180 Дж",
+          "solutionStepsRu": [
+            "Умножим уравнение на 2 и разделим на m: v² = 2E_k / m, затем извлечём корень: v = √(2E_k / m).",
+            "Подставим числа в СИ: v² = (2 · 180) / (4 · 10⁻³) = 360 / (4 · 10⁻³) = 90 · 10³ = 9 · 10⁴ м²/с².",
+            "Извлечём квадратный корень: v = √(9 · 10⁴) = 3 · 10² м/с = 300 м/с."
+          ],
+          "answerRu": "v = 300 м/с"
         },
         {
           "title": "2-masala (Milliy sertifikat): Qiya tekislikda og‘irlik kuchini sin va cos ga ajratish",
@@ -762,7 +1134,16 @@
             "Geometrik o‘xshashlikdan tekislik bo‘ylab yo‘nalgan katet α = 30° qarshisida yotadi: F_∥ = 60 · sin 30° = 60 · 0,5 = 30 N.",
             "Tekislikka tik bosuvchi katet α = 30° burchakka yopishgan: F_⊥ = 60 · cos 30° = 60 · (√3 / 2) = 30√3 ≈ 52 N (Pifagor tekshiruvi: 30² + (30√3)² = 900 + 2700 = 3600 = 60²!)."
           ],
-          "answer": "F_∥ = 30 N; F_⊥ = 30√3 ≈ 52 N"
+          "answer": "F_∥ = 30 N; F_⊥ = 30√3 ≈ 52 N",
+          "titleRu": "Задача 2 (Национальный сертификат): Разложение силы тяжести на наклонной плоскости через sin и cos",
+          "problemRu": "На наклонной плоскости, образующей с горизонтом угол α = 30°, находится груз массой m = 6 кг (g = 10 м/с²). Найдите составляющие силы тяжести mg, параллельную плоскости (скатывающую F_∥) и перпендикулярную ей (прижимающую F_⊥).",
+          "givenRu": "m = 6 кг; α = 30°; g = 10 м/с²",
+          "solutionStepsRu": [
+            "Сила тяжести служит гипотенузой: F_g = m·g = 6 · 10 = 60 Н.",
+            "Из геометрического подобия катет вдоль плоскости лежит напротив угла α = 30°: F_∥ = 60 · sin 30° = 60 · 0,5 = 30 Н.",
+            "Катет, перпендикулярный плоскости, прилежит к углу α = 30°: F_⊥ = 60 · cos 30° = 60 · (√3 / 2) = 30√3 ≈ 52 Н (проверка по Пифагору: 30² + (30√3)² = 900 + 2700 = 3600 = 60²!)."
+          ],
+          "answerRu": "F_∥ = 30 Н; F_⊥ = 30√3 ≈ 52 Н"
         }
       ],
       "visual": {
@@ -775,19 +1156,28 @@
           {
             "symbol": "a = c·sin α",
             "label": "α burchak qarshisidagi katet",
-            "valueHint": "α = 30° da a = 0,5·c"
+            "valueHint": "α = 30° da a = 0,5·c",
+            "labelRu": "Катет, противолежащий углу α",
+            "valueHintRu": "При α = 30°: a = 0,5·c"
           },
           {
             "symbol": "b = c·cos α",
             "label": "α burchakka yopishgan katet",
-            "valueHint": "α = 60° da b = 0,5·c"
+            "valueHint": "α = 60° da b = 0,5·c",
+            "labelRu": "Катет, прилежащий к углу α",
+            "valueHintRu": "При α = 60°: b = 0,5·c"
           },
           {
             "symbol": "a² + b² = c²",
             "label": "Pifagor invarianti (sin²α + cos²α = 1)",
-            "valueHint": "Burchak o‘zgarsa ham c o‘zgarmaydi!"
+            "valueHint": "Burchak o‘zgarsa ham c o‘zgarmaydi!",
+            "labelRu": "Инвариант Пифагора (sin²α + cos²α = 1)",
+            "valueHintRu": "Даже при изменении угла c не меняется!"
           }
-        ]
+        ],
+        "titleRu": "Разложение гипотенузы c прямоугольного треугольника на катеты a = c·sinα и b = c·cosα",
+        "captionRu": "Прилежащая к углу сторона всегда находится через cos α, а противолежащая — через sin α; сумма их квадратов равна квадрату гипотенузы.",
+        "altTextRu": "Диаграмма прямоугольного треугольника с гипотенузой c, острым углом α и катетами b = c cos α и a = c sin α"
       },
       "lab": {
         "simKind": "math_trig_toolkit",
@@ -809,7 +1199,23 @@
         ],
         "conclusion": "Fizikada kuch va tezliklarni koordinata o‘qlariga proyeksiyalash to‘g‘ri burchakli uchburchakning cos α (yopishgan) va sin α (qarshi) qoidalariga tayanadi.",
         "safetyLevel": "safe_home",
-        "safetyNote": "Transportir va chizg‘ich bilan geometrik o‘lchashlar to‘liq xavfsiz amaliy mashq hisoblanadi."
+        "safetyNote": "Transportir va chizg‘ich bilan geometrik o‘lchashlar to‘liq xavfsiz amaliy mashq hisoblanadi.",
+        "titleRu": "Тренажёр-лаборатория по тригонометрии, теореме Пифагора и степеням 10ⁿ",
+        "goalRu": "Управляя гипотенузой c, углом α и показателем степени n, проверьте пересечение проекций sin α и cos α и тождество Пифагора.",
+        "predictionPromptRu": "При постоянной гипотенузе c = 20 Н угол α увеличивают от 30° до 60°. Как изменятся противолежащий катет a = c·sinα и прилежащий катет b = c·cosα?",
+        "predictionOptionsRu": [
+          "Значения a и b поменяются местами: a вырастет с 10 Н до 17,32 Н, а b уменьшится с 17,32 Н до 10 Н",
+          "И a, и b увеличатся в 2 раза",
+          "a вырастет с 10 Н до 20 Н, а b упадёт до 0 Н",
+          "Оба станут равны 14,14 Н"
+        ],
+        "predictionExplanationRu": "Поскольку sin 60° = cos 30° = √3/2 ≈ 0,866 и cos 60° = sin 30° = 0,5, для дополнительных углов (30° + 60° = 90°) катеты точно меняются местами!",
+        "instructionsRu": [
+          "При c = 20 Н задайте углы α = 30°, α = 45° и α = 60°, запишите каждый случай в таблицу и убедитесь, что равенство a = b выполняется только при α = 45°.",
+          "Проверьте, что при любом угле α значение √(a² + b²) остаётся строго равным c = 20 Н."
+        ],
+        "conclusionRu": "Проецирование сил и скоростей на координатные оси в физике опирается на правило прямоугольного треугольника: прилежащий катет — cos α, противолежащий — sin α.",
+        "safetyNoteRu": "Геометрические измерения с помощью транспортира и линейки являются полностью безопасным практическим упражнением."
       },
       "graphAnalysis": "a(α) = c·sinα egri chizig‘i 0° dan 90° gacha 0 dan c gacha ravon o‘sadi, b(α) = c·cosα esa c dan 0 gacha kamayadi. Ikki grafik aynan α = 45° nuqtada (sin 45° = cos 45° = √2/2 ≈ 0,707·c) kesishadi!",
       "practicalActivity": {
@@ -828,7 +1234,22 @@
           "Uzunligi c = 20–25 sm bo‘lgan kitobning bir chetini c/2 balandlikkacha ko‘tarib tirab qo‘ying va sin α = a/c = 0,5 bo‘lganda transportir α = 30° ni ko‘rsatishini tekshiring.",
           "Gorizontal asos b ni chizg‘ichda o‘lchab, a² + b² yig‘indisi c² ga teng chiqishini hisoblang."
         ],
-        "expectedOutcome": "a = 0,5·c bo‘lganda b ≈ 0,87·c va qiyalik burchagi 30° chiqishi geometriya va fizikani amalda birlashtiradi."
+        "expectedOutcome": "a = 0,5·c bo‘lganda b ≈ 0,87·c va qiyalik burchagi 30° chiqishi geometriya va fizikani amalda birlashtiradi.",
+        "titleRu": "Живая проверка теоремы Пифагора и sin α с помощью наклонной книги и транспортира",
+        "goalRu": "Экспериментально подтвердить sin α = a/c по длине наклонно поставленной книги (гипотенуза c), её высоте (a) и основанию (b).",
+        "safetyRulesRu": [
+          "Чтобы книга в твёрдом переплёте не соскользнула, подоприте её нижний край ластиком."
+        ],
+        "measuredQuantitiesRu": [
+          "Длина книги c (см)",
+          "Высота верхнего края над столом a (см)",
+          "Горизонтальное основание b (см)"
+        ],
+        "stepsRu": [
+          "Приподнимите один край книги длиной c = 20–25 см на высоту c/2, зафиксируйте её и проверьте, что при sin α = a/c = 0,5 транспортир показывает α = 30°.",
+          "Измерьте линейкой горизонтальное основание b и проверьте, что сумма a² + b² совпадает с c²."
+        ],
+        "expectedOutcomeRu": "При a = 0,5·c получается b ≈ 0,87·c и угол наклона 30°, что наглядно связывает геометрию с физикой."
       },
       "commonMistakes": [
         "«Gorizontal o‘q har doim cos α, vertikal o‘q har doim sin α bo‘ladi» deb ko‘r-ko‘rona yodlab olish — agar burchak vertikal o‘qqa nisbatan berilgan bo‘lsa (masalan mayatnik ipi va optikada!), vertikal proyeksiya cos α, gorizontal proyeksiya esa sin α bo‘ladi! Har doim «yopishgan = cos, qarshi = sin» qoidasiga qarang!",
@@ -843,7 +1264,8 @@
           "backRu": "Прилежащий к углу α катет всегда равен c·cos α, а противолежащий углу α катет — всегда c·sin α!",
           "example": "α = 30°: sin 30° = 1/2 = 0,5; cos 30° = √3/2 ≈ 0,866; tg 45° = 1.",
           "exampleUz": "Burchak qaysi o‘qdan o‘lchanganiga qarab yopishgan tomonni toping.",
-          "exampleRu": "Всегда смотрите, к какой оси прилегает заданный угол."
+          "exampleRu": "Всегда смотрите, к какой оси прилегает заданный угол.",
+          "frontRu": "Как безошибочно определить в физике, когда писать cos α, а когда sin α?"
         },
         {
           "id": "fc_phys_01_03_02",
@@ -852,7 +1274,8 @@
           "backRu": "(3, 4, 5), (6, 8, 10), (9, 12, 15), (5, 12, 13) и (8, 15, 17) — позволяют мгновенно находить гипотенузу устно!",
           "example": "F_x = 5 N, F_y = 12 N ⇒ F = √(25 + 144) = 13 N.",
           "exampleUz": "Vektorlar, impedans Z = √(R² + X²) va relyativistik energiyada ham xuddi shu uchliklar ishlaydi!",
-          "exampleRu": "Те же тройки работают в векторах и переменном токе Z = √(R² + X²)."
+          "exampleRu": "Те же тройки работают в векторах и переменном токе Z = √(R² + X²).",
+          "frontRu": "Какие пифагоровы тройки чаще всего встречаются на Национальном сертификате?"
         },
         {
           "id": "fc_phys_01_03_03",
@@ -861,7 +1284,8 @@
           "backRu": "При умножении показатели складываются: 10ᵃ⁺ᵇ; при делении вычитаются: 10ᵃ⁻ᵇ; (10ᵃ)ᵇ = 10ᵃ·ᵇ.",
           "example": "10⁻³ / 10⁻⁹ = 10⁻³⁻⁽⁻⁹⁾ = 10⁶.",
           "exampleUz": "Kulon qonuni (10⁹, 10⁻⁶) va kvant fizikasida (10⁻³⁴, 10⁻¹⁹) hal qiluvchi ko‘nikma.",
-          "exampleRu": "Ключевой навык для электростатики и квантовой физики."
+          "exampleRu": "Ключевой навык для электростатики и квантовой физики.",
+          "frontRu": "Каково правило действий со степенями 10ᵃ · 10ᵇ и 10ᵃ / 10ᵇ?"
         }
       ],
       "quiz": [
@@ -882,6 +1306,19 @@
             "T² suratda bo‘lishi kerak, maxrajga tushsa birlik s⁻² bo‘lib ketadi.",
             "Ildizdan qutulish uchun T va 2π kvadratga oshirilishi shart.",
             "g maxrajga emas, suratga ko‘paytiriladi (aks holda [l] = s⁴/m chiqib qoladi!)."
+          ],
+          "promptRu": "Выразите длину нити математического маятника l из формулы периода колебаний T = 2π·√(l / g).",
+          "optionsRu": [
+            "l = (g · T²) / (4π²)",
+            "l = (4π² · g) / T²",
+            "l = (g · T) / (2π)",
+            "l = T² / (4π² · g)"
+          ],
+          "explanationsRu": [
+            "Возведём обе части в квадрат: T² = 4π²·(l / g); отсюда l = g·T² / (4π²).",
+            "T² должно стоять в числителе — в знаменателе размерность превратится в с⁻².",
+            "Чтобы избавиться от корня, необходимо возвести в квадрат и T, и 2π.",
+            "Ускорение g умножается на числитель, а не уходит в знаменатель (иначе получится [l] = с⁴/м!)."
           ]
         },
         {
@@ -901,6 +1338,19 @@
             "Maxrajdagi −2 darajani ayirish o‘rniga qo‘shib 3 + (−2) = 1 olinganda 3·10¹ chiqadi.",
             "24 ni 8 ga bo‘lish o‘rniga ko‘paytirilgan.",
             "8 + (−5) o‘rniga 8 + 5 olinganda 10¹¹ tartibi chiqadi."
+          ],
+          "promptRu": "Найдите значение выражения N = (6 · 10⁸ · 4 · 10⁻⁵) / (8 · 10⁻²), встречающегося в физическом расчёте.",
+          "optionsRu": [
+            "3 · 10⁵",
+            "3 · 10¹",
+            "1,92 · 10²",
+            "3 · 10¹¹"
+          ],
+          "explanationsRu": [
+            "В числителе 6·4 · 10⁸⁻⁵ = 24 · 10³. Делим на знаменатель: (24 / 8) · 10³⁻⁽⁻²⁾ = 3 · 10⁵.",
+            "3·10¹ получается, если прибавить −2 вместо вычитания: 3 + (−2) = 1.",
+            "Вместо деления 24 на 8 выполнено умножение.",
+            "Порядок 10¹¹ получается, если вместо 8 + (−5) сложить 8 + 5."
           ]
         },
         {
@@ -920,6 +1370,19 @@
             "cos60° va sin60° qiymatlari (30° dagidek) o‘zaro almashtirib yuborilgan.",
             "F_x = F_y tengligi faqat α = 45° burchakda (20√2 N dan) bo‘ladi.",
             "Tashkil etuvchilardan biri gipotenuzaga (40 N) teng bo‘lsa ikkinchisi 0 bo‘lishi kerak edi."
+          ],
+          "promptRu": "Верёвку санок тянут с силой F = 40 Н под углом α = 60° к горизонту. Найдите горизонтальную (F_x) и вертикальную (F_y) составляющие этой силы.",
+          "optionsRu": [
+            "F_x = 20 N ; F_y = 20√3 ≈ 34,6 N",
+            "F_x = 20√3 ≈ 34,6 N ; F_y = 20 N",
+            "F_x = 20 N ; F_y = 20 N",
+            "F_x = 40 N ; F_y = 20 N"
+          ],
+          "explanationsRu": [
+            "Угол α = 60° прилежит к горизонту, поэтому F_x = F·cos60° = 40 · 0,5 = 20 Н; вертикальная составляющая F_y = F·sin60° = 40 · (√3/2) = 20√3 ≈ 34,6 Н.",
+            "Значения cos60° и sin60° перепутаны местами (как для угла 30°).",
+            "Равенство F_x = F_y выполняется только при α = 45° (по 20√2 Н).",
+            "Если одна из составляющих равна гипотенузе (40 Н), то другая должна быть равна 0."
           ]
         },
         {
@@ -939,6 +1402,19 @@
             "17 m — bu bosib o‘tilgan yo‘l (12 + 5), gipotenuza emas.",
             "12/13 — bu yopishgan katet nisbati cos α, sin α emas.",
             "sin α qarshi katetning gipotenuzaga nisbati (5/13), tg α esa katetlar nisbatidir (5/12)."
+          ],
+          "promptRu": "Дрон пролетел сначала b = 12 м на восток, затем перпендикулярно на север a = 5 м. Найдите гипотенузу результирующего перемещения c, а также sin α и tg α для угла поворота α относительно восточного направления.",
+          "optionsRu": [
+            "c = 13 m ; sin α = 5/13 ; tg α = 5/12",
+            "c = 17 m ; sin α = 5/17 ; tg α = 12/5",
+            "c = 13 m ; sin α = 12/13 ; tg α = 12/5",
+            "c = 7 m ; sin α = 5/12 ; tg α = 5/13"
+          ],
+          "explanationsRu": [
+            "По теореме Пифагора c = √(12² + 5²) = √169 = 13 м. Восток (b = 12 м) — прилежащий катет, север (a = 5 м) — противолежащий, поэтому sin α = a/c = 5/13 и tg α = a/b = 5/12.",
+            "17 м — это пройденный путь (12 + 5), а не гипотенуза.",
+            "12/13 — это отношение прилежащего катета к гипотенузе cos α, а не sin α.",
+            "sin α равен отношению противолежащего катета к гипотенузе (5/13), а tg α — отношению катетов (5/12)."
           ]
         },
         {
@@ -958,6 +1434,19 @@
             "Faqat bitta zaryad 3 marta emas, ikkalasi ko‘payib maxraj kvadratga oshirilmaganda (3/6 = 1/2) 2 marta chiqadi.",
             "9 / 6 = 1,5 — maxrajdagi r ni kvadratga oshirish esdan chiqqanda hosil bo‘ladi.",
             "Kuch o‘zgarmas qolishi uchun masofa 3 marta ortishi kerak edi (9 / 3² = 1)."
+          ],
+          "promptRu": "Сила взаимодействия двух точечных зарядов описывается формулой F = k·(q₁·q₂) / r². Как изменится сила F, если каждый из зарядов увеличить в 3 раза, а расстояние r между ними увеличить в 6 раз?",
+          "optionsRu": [
+            "Уменьшится в 4 раза",
+            "Уменьшится в 2 раза",
+            "Увеличится в 1,5 раза",
+            "Не изменится"
+          ],
+          "explanationsRu": [
+            "Числитель за счёт q₁·q₂ вырастет в 3 · 3 = 9 раз, а знаменатель за счёт r² — в 6² = 36 раз. Отношение: F₂ / F₁ = 9 / 36 = 1/4, то есть сила уменьшится в 4 раза!",
+            "Уменьшение в 2 раза получается при отношении 3/6 = 1/2, если учесть только один заряд и забыть квадрат расстояния.",
+            "9 / 6 = 1,5 получается, если забыть возвести расстояние r в знаменателе в квадрат.",
+            "Чтобы сила не изменилась, расстояние должно было увеличиться в 3 раза (9 / 3² = 1)."
           ]
         }
       ],
@@ -978,6 +1467,19 @@
           "24 sm = d − F oddiy ayirmaning o‘zi; kasrlarni to‘g‘ridan-to‘g‘ri ayirib bo‘lmaydi.",
           "9 sm = Fd / (d + F) — ayirish o‘rniga 1/12 + 1/36 qo‘shilganda chiqadi.",
           "48 sm = d + F yig‘indisi tenglamani qanoatlantirmaydi."
+        ],
+        "promptRu": "Выразите f из уравнения тонкой линзы 1/F = 1/d + 1/f и вычислите его значение при F = 12 см и d = 36 см.",
+        "optionsRu": [
+          "f = 18 см",
+          "f = 24 см",
+          "f = 9 см",
+          "f = 48 см"
+        ],
+        "explanationsRu": [
+          "1/f = 1/F − 1/d = (d − F)/(Fd) ⇒ f = Fd / (d − F) = (12 · 36) / (36 − 12) = 432 / 24 = 18 см.",
+          "24 см = d − F — простая разность величин; обратные дроби нельзя вычитать напрямую.",
+          "9 см = Fd / (d + F) получается при сложении 1/12 + 1/36 вместо вычитания.",
+          "Сумма 48 см = d + F не удовлетворяет исходному уравнению."
         ]
       },
       "summary": [
@@ -988,7 +1490,37 @@
       "provenance": [
         "UZBMB Fizika fanidan Milliy sertifikat spetsifikatsiyasi (Fizik masalalarni yechishning matematik apparati)",
         "OpenStax College Physics 2e, Chapter 1 & Appendix A: Mathematical Phrases, Proportions, and Trigonometry (CC BY 4.0)"
-      ]
+      ],
+      "translationSource": "ai",
+      "titleRu": "Математическая база для физики: преобразование формул, пропорции, теорема Пифагора и тригонометрия",
+      "descriptionRu": "Выражение неизвестной величины из физических уравнений, прямая и обратная пропорциональность, степени 10ⁿ, а также sin, cos, tg и теорема Пифагора в прямоугольном треугольнике.",
+      "priorKnowledgeRu": [
+        "Единицы СИ и начальные действия со степенями 10ⁿ (lesson_phys_01_01)",
+        "Понятие дробей, квадратного корня и прямого угла (90°)"
+      ],
+      "objectivesRu": [
+        "Безошибочно алгебраически выражает искомую неизвестную величину из любой физической формулы (дробной, квадратичной и с корнем).",
+        "С помощью пропорций и показателей степеней определяет, во сколько раз изменится результат физического закона при изменении аргументов.",
+        "Находит составляющие сил и скоростей в прямоугольном треугольнике с помощью теоремы Пифагора (c² = a² + b²) и функций sin α, cos α и tg α."
+      ],
+      "phenomenonRu": "Многие начинающие изучать физику отлично понимают сами природные явления, но при решении задач затрудняются: «Как выразить скорость v из E_k = ½mv²?» или «Почему на наклонной плоскости в одном месте написали sin 30°, а в другом cos 30°?». На самом деле математика — это краткий и точный язык физики! Освоив всего четыре математических инструмента, вы сможете решать даже самые сложные задачи Национального сертификата как простой конструктор.",
+      "explanationRu": [
+        "**1. Выражение неизвестного из формулы и пропорции:** Левую и правую части равенства можно умножать и делить на одно и то же ненулевое число, возводить в квадрат или извлекать корень. Например, чтобы выразить $v$ из $E_k = \\frac{1}{2}mv^2$, сначала умножим обе части на $2$ ($2E_k = mv^2$), затем разделим на $m$ ($v^2 = \\frac{2E_k}{m}$) и извлечём положительный квадратный корень: $v = \\sqrt{\\frac{2E_k}{m}}$! В уравнениях с суммой обратных дробей сначала приводим к общему знаменателю: $\\frac{1}{F} = \\frac{1}{d} + \\frac{1}{f} \\implies \\frac{1}{f} = \\frac{1}{F} - \\frac{1}{d} = \\frac{d - F}{Fd} \\implies f = \\frac{Fd}{d - F}$. При анализе пропорций следите за показателем степени: в законе $F = k\\frac{q_1 q_2}{r^2}$ при увеличении расстояния $r$ в $3$ раза сила **уменьшится** в $3^2 = 9$ раз, так как в знаменателе стоит квадрат!",
+        "**2. Правила действий со степенями десяти ($10^n$):** В расчётах микромира и космоса действуют три золотых правила: при умножении показатели степеней **складываются** ($10^a \\cdot 10^b = 10^{a+b}$), при делении **вычитаются** ($\\frac{10^a}{10^b} = 10^{a-b}$), а при возведении степени в степень **умножаются** ($(10^a)^b = 10^{a\\cdot b}$). Будьте внимательны: при делении на отрицательную степень минус на минус даёт плюс, например $\\frac{10^3}{10^{-6}} = 10^{3 - (-6)} = 10^9$!",
+        "**3. Теорема Пифагора и тригонометрия ($\\sin, \\cos, \\tan$):** Для гипотенузы $c$ (самой длинной стороны, лежащей напротив прямого угла $90^\\circ$) и катетов $a, b$ справедлива **теорема Пифагора**: $c^2 = a^2 + b^2 \\implies c = \\sqrt{a^2 + b^2}$ (знаменитые пифагоровы тройки: $3\\text{--}4\\text{--}5$, $6\\text{--}8\\text{--}10$, $5\\text{--}12\\text{--}13$). Для острого угла $\\alpha$: **синус** — отношение противолежащего катета к гипотенузе ($\\sin\\alpha = \\frac{a}{c} \\implies a = c\\sin\\alpha$); **косинус** — отношение прилежащего катета к гипотенузе ($\\cos\\alpha = \\frac{b}{c} \\implies b = c\\cos\\alpha$); **тангенс** — отношение противолежащего катета к прилежащему ($\\tan\\alpha = \\frac{a}{b} = \\frac{\\sin\\alpha}{\\cos\\alpha}$). Табличные значения: $\\sin 30^\\circ = \\cos 60^\\circ = 0{,}5$; $\\sin 45^\\circ = \\cos 45^\\circ = \\frac{\\sqrt{2}}{2} \\approx 0{,}707$; $\\cos 30^\\circ = \\sin 60^\\circ = \\frac{\\sqrt{3}}{2} \\approx 0{,}866$; $\\sin 0^\\circ = 0,\\; \\cos 0^\\circ = 1$; $\\sin 90^\\circ = 1,\\; \\cos 90^\\circ = 0$."
+      ],
+      "lawOriginAndLimitsRu": "Теорема Пифагора ($c^2 = a^2 + b^2$) и соотношения $\\sin\\alpha = a/c,\\; \\cos\\alpha = b/c$ применимы напрямую только к **прямоугольным** (содержащим угол $90^\\circ$) плоским евклидовым треугольникам! Если угол между двумя силами или перемещениями не равен $90^\\circ$ (произвольный угол $\\theta$), применяют обобщённую теорему косинусов (её мы изучим на следующем уроке о векторах). Кроме того, при малых углах ($\\alpha \\le 5^\\circ$, в радианах) приближение $\\sin\\alpha \\approx \\tan\\alpha \\approx \\alpha_{\\text{рад}}$ широко используется при выводе формул математического маятника и оптики.",
+      "graphAnalysisRu": "Кривая a(α) = c·sinα плавно возрастает от 0 до c при изменении угла от 0° до 90°, тогда как b(α) = c·cosα убывает от c до 0. Оба графика пересекаются ровно в точке α = 45° (sin 45° = cos 45° = √2/2 ≈ 0,707·c)!",
+      "commonMistakesRu": [
+        "Бездумно заучивать, что «горизонтальная ось — всегда cos α, а вертикальная — всегда sin α»: если угол отсчитывается от вертикали (например, нить маятника или оптика!), то вертикальная проекция — это cos α, а горизонтальная — sin α! Всегда используйте правило «прилежащий = cos, противолежащий = sin»!",
+        "Складывать показатели при делении 10³ на 10⁻⁴ и получать 10⁻¹ — при делении показатели вычитаются: 3 − (−4) = +7, то есть 10⁷!",
+        "Раскрывать корень √(a² + b²) как «a + b» — на самом деле √(3² + 4²) = √25 = 5, а вовсе не 3 + 4 = 7!"
+      ],
+      "summaryRu": [
+        "Выражая неизвестное из физической формулы, выполняем обратные действия; при анализе пропорций учитываем показатель степени каждой переменной.",
+        "В прямоугольном треугольнике гипотенуза c = √(a² + b²), прилежащая проекция равна c·cosα, а противолежащая — c·sinα."
+      ],
+      "nextStepBridgeRu": "Теперь ваши инструменты Пифагора и sin/cos готовы! На следующем уроке применим их к важнейшему понятию физики — действиям над векторами!"
     },
     {
       "id": "lesson_phys_01_04",
@@ -1022,7 +1554,8 @@
           "siUnit": "—",
           "meaning": "Fazoda yo‘nalishga ega bo‘lmagan, faqat son va birlik bilan ifodalanuvchi kattalik.",
           "en": "Scalar quantity",
-          "ru": "Скалярная величина"
+          "ru": "Скалярная величина",
+          "meaningRu": "Величина, не имеющая направления в пространстве и задаваемая только числом и единицей измерения."
         },
         {
           "term": "Vektor kattalik",
@@ -1030,7 +1563,8 @@
           "siUnit": "—",
           "meaning": "Ham son qiymatga (modulga), ham fazodagi yo‘nalishga ega bo‘lgan kattalik.",
           "en": "Vector quantity",
-          "ru": "Векторная величина"
+          "ru": "Векторная величина",
+          "meaningRu": "Величина, обладающая как числовым значением (модулем), так и направлением в пространстве."
         },
         {
           "term": "Ko‘chish",
@@ -1038,7 +1572,8 @@
           "siUnit": "m",
           "meaning": "Boshlang‘ich nuqtadan oxirgi nuqtaga yo‘nalgan to‘g‘ri kesma (vektor).",
           "en": "Displacement",
-          "ru": "Перемещение"
+          "ru": "Перемещение",
+          "meaningRu": "Направленный отрезок (вектор), проведённый из начальной точки траектории в конечную."
         },
         {
           "term": "Vektor proyeksiyasi",
@@ -1046,7 +1581,8 @@
           "siUnit": "[A]",
           "meaning": "Vektor uchi va boshidan koordinata o‘qiga tushirilgan perpendikulyarlar orasidagi ishorali kesma.",
           "en": "Vector projection",
-          "ru": "Проекция вектора"
+          "ru": "Проекция вектора",
+          "meaningRu": "Взятый со знаком отрезок на координатной оси между перпендикулярами, опущенными из начала и конца вектора."
         }
       ],
       "formula": {
@@ -1055,17 +1591,21 @@
         "variables": [
           {
             "symbol": "A, B va θ",
-            "meaning": "Qo‘shiluvchi vektorlar modullari va ularning boshlari bir nuqtada bo‘lgandagi burchak"
+            "meaning": "Qo‘shiluvchi vektorlar modullari va ularning boshlari bir nuqtada bo‘lgandagi burchak",
+            "meaningRu": "Модули складываемых векторов и угол между ними при совмещении их начал в одной точке"
           },
           {
             "symbol": "|A − B| ≤ R ≤ A + B",
-            "meaning": "Natijaviy vektor moduli qabul qilishi mumkin bo‘lgan qiymatlar oralig‘i"
+            "meaning": "Natijaviy vektor moduli qabul qilishi mumkin bo‘lgan qiymatlar oralig‘i",
+            "meaningRu": "Диапазон возможных значений модуля результирующего вектора"
           },
           {
             "symbol": "|A⃗ − B⃗| = √(A² + B² − 2AB cos θ)",
-            "meaning": "Ikki vektor ayirmasining moduli formulasi"
+            "meaning": "Ikki vektor ayirmasining moduli formulasi",
+            "meaningRu": "Формула модуля разности двух векторов"
           }
-        ]
+        ],
+        "descriptionRu": "Модуль суммы двух векторов и проекции вектора на оси координат."
       },
       "workedExamples": [
         {
@@ -1078,7 +1618,16 @@
             "Shimol va sharq yo‘nalishlari o‘zaro perpendikulyar (90°).",
             "Pifagor teoremasidan ko‘chish moduli: |Δr⃗| = √(600² + 800²) = √(360000 + 640000) = 1000 m."
           ],
-          "answer": "s = 1400 m; |Δr⃗| = 1000 m"
+          "answer": "s = 1400 m; |Δr⃗| = 1000 m",
+          "titleRu": "Задача 1 (Стандартная): Различие между путём и вектором перемещения",
+          "problemRu": "Дрон пролетел 600 м на север, затем повернул на восток и пролетел ещё 800 м. Найдите пройденный дроном путь s и модуль вектора перемещения |Δr⃗|.",
+          "givenRu": "s₁ = 600 м (север); s₂ = 800 м (восток); θ = 90°",
+          "solutionStepsRu": [
+            "Путь — скалярная величина, поэтому длины участков складываются: s = 600 + 800 = 1400 м.",
+            "Направления на север и на восток взаимно перпендикулярны (90°).",
+            "По теореме Пифагора модуль перемещения: |Δr⃗| = √(600² + 800²) = √(360000 + 640000) = 1000 м."
+          ],
+          "answerRu": "s = 1400 м; |Δr⃗| = 1000 м"
         },
         {
           "title": "2-masala (Milliy sertifikat): Burchak ostidagi kuchlarni qo‘shish",
@@ -1090,7 +1639,16 @@
             "Ildiz ostini hisoblaymiz: 25 + 9 + 15 = 49.",
             "Ildiz chiqaramiz: F = √49 = 7 N."
           ],
-          "answer": "F = 7 N"
+          "answer": "F = 7 N",
+          "titleRu": "Задача 2 (Национальный сертификат): Сложение сил под углом",
+          "problemRu": "К телу в одной точке под углом 60° друг к другу приложены силы F₁ = 5 Н и F₂ = 3 Н. Найдите модуль равнодействующей силы (cos 60° = 0,5).",
+          "givenRu": "F₁ = 5 Н; F₂ = 3 Н; θ = 60°",
+          "solutionStepsRu": [
+            "Подставим значения в теорему косинусов: F = √(5² + 3² + 2 · 5 · 3 · 0,5).",
+            "Вычислим подкоренное выражение: 25 + 9 + 15 = 49.",
+            "Извлечём корень: F = √49 = 7 Н."
+          ],
+          "answerRu": "F = 7 Н"
         }
       ],
       "visual": {
@@ -1103,19 +1661,26 @@
           {
             "symbol": "A⃗, B⃗",
             "label": "Tashkil etuvchi kuch vektorlari",
-            "valueHint": "Yo‘nalish va modulga ega"
+            "valueHint": "Yo‘nalish va modulga ega",
+            "labelRu": "Составляющие векторы сил",
+            "valueHintRu": "Имеют направление и модуль"
           },
           {
             "symbol": "R⃗ = A⃗ + B⃗",
             "label": "Parallelogramm diagonali — natijaviy vektor",
-            "valueHint": "R = √(R_x² + R_y²)"
+            "valueHint": "R = √(R_x² + R_y²)",
+            "labelRu": "Диагональ параллелограмма — результирующий вектор"
           },
           {
             "symbol": "R_x, R_y",
             "label": "Dekart o‘qlaridagi ishorali proyeksiyalar",
-            "valueHint": "R_x = A_x + B_x"
+            "valueHint": "R_x = A_x + B_x",
+            "labelRu": "Знаковые проекции на декартовы оси"
           }
-        ]
+        ],
+        "titleRu": "Сложение векторов по правилу параллелограмма и проецирование",
+        "captionRu": "При увеличении угла θ между векторами A⃗ и B⃗ от 0° до 180° результирующая диагональ R⃗ плавно уменьшается от A+B до |A−B|.",
+        "altTextRu": "Диаграмма векторов A и B и их результирующей суммы R на координатной плоскости"
       },
       "lab": {
         "simKind": "vector_addition",
@@ -1137,7 +1702,23 @@
         ],
         "conclusion": "Vektorlar yig‘indisi faqat ularning modullariga emas, orasidagi burchakka ham bog‘liq; burchak ortishi bilan yig‘indi modul A+B dan |A−B| gacha kamayadi.",
         "safetyLevel": "safe_home",
-        "safetyNote": "Prujinali dinamometrlar bilan kuchlarni burchak ostida tortib sinaganda prujinani uzilish chegarasigacha cho‘zmang va yuzga yaqin tutmang."
+        "safetyNote": "Prujinali dinamometrlar bilan kuchlarni burchak ostida tortib sinaganda prujinani uzilish chegarasigacha cho‘zmang va yuzga yaqin tutmang.",
+        "titleRu": "2D-конструктор векторов и стенд сложения сил",
+        "goalRu": "Управляя модулями векторов A и B и углом θ между ними, проверьте результирующий вектор R и зависимость графика R(θ).",
+        "predictionPromptRu": "Если угол θ между двумя равными силами A = 10 Н и B = 10 Н установить равным 120°, чему будет равна их сумма R?",
+        "predictionOptionsRu": [
+          "Будет равна ровно 10 Н",
+          "Будет равна 20 Н",
+          "Будет равна 0 Н",
+          "Будет равна 14,1 Н"
+        ],
+        "predictionExplanationRu": "Так как cos 120° = −0,5, получаем R = √(100 + 100 + 2·100·(−0,5)) = √100 = 10 Н (образуется равносторонний треугольник!).",
+        "instructionsRu": [
+          "Установите ползунками A = 10 Н, B = 10 Н и θ = 120°, проверьте, что R = 10 Н, и запишите результат в таблицу.",
+          "Изменяйте угол θ до 0°, 90° и 180° и сравните максимальную и минимальную границы для R."
+        ],
+        "conclusionRu": "Сумма векторов зависит не только от их модулей, но и от угла между ними; с ростом угла модуль суммы убывает от A+B до |A−B|.",
+        "safetyNoteRu": "При экспериментальной проверке сложения сил под углом с помощью пружинных динамометров не растягивайте пружину до предела разрыва и не держите её близко к лицу."
       },
       "graphAnalysis": "R(θ) grafigida θ = 0° nuqtada eng yuqori cho‘qqi R_max = A + B, θ = 90° da Pifagor nuqtasi √(A² + B²), θ = 180° da esa eng quyi qiymat R_min = |A − B| joylashadi. Agar A = B bo‘lsa, θ = 180° da grafik R = 0 nuqtaga tushadi (to‘liq muvozanat).",
       "practicalActivity": {
@@ -1156,7 +1737,22 @@
           "Xonaning bir burchagidan devor bo‘ylab ikkinchi burchakka (a), undan uchinchi burchakka (b) yurib s = a + b yo‘lni toping.",
           "Ip yoki ruletka bilan boshlang‘ich va oxirgi nuqtani to‘g‘ri tutashtirib d ni o‘lchang va √(a² + b²) bilan solishtiring."
         ],
-        "expectedOutcome": "To‘g‘ri chiziqli harakat bo‘lmagan har qanday traektoriyada ko‘chish moduli bosib o‘tilgan yo‘ldan kichik (|Δr⃗| < s) ekani tasdiqlanadi."
+        "expectedOutcome": "To‘g‘ri chiziqli harakat bo‘lmagan har qanday traektoriyada ko‘chish moduli bosib o‘tilgan yo‘ldan kichik (|Δr⃗| < s) ekani tasdiqlanadi.",
+        "titleRu": "Сравнение пути и перемещения от угла комнаты до двери",
+        "goalRu": "На практике измерить различие между скалярным путём и векторным перемещением на прямоугольном маршруте.",
+        "safetyRulesRu": [
+          "При автоматическом сматывании ленты рулетки держите пальцы подальше от её краёв."
+        ],
+        "measuredQuantitiesRu": [
+          "Расстояние вдоль 1-й стены a (м)",
+          "Расстояние вдоль 2-й стены b (м)",
+          "Диагональное перемещение d (м)"
+        ],
+        "stepsRu": [
+          "Пройдите от одного угла комнаты вдоль стены до второго угла (a), а затем до третьего угла (b) и найдите путь s = a + b.",
+          "Соедините напрямую начальную и конечную точки нитью или рулеткой, измерьте d и сравните с √(a² + b²)."
+        ],
+        "expectedOutcomeRu": "Подтверждается, что для любой непрямолинейной траектории модуль перемещения меньше пройденного пути (|Δr⃗| < s)."
       },
       "commonMistakes": [
         "Vektor ayirmasi |A⃗ − B⃗| ni topishda kosinuslar teoremasidagi ishorani adashtirish: yig‘indida +2AB cos θ, ayirmada esa −2AB cos θ bo‘ladi!",
@@ -1171,16 +1767,18 @@
           "backRu": "Путь (s) — длина траектории (скаляр). Перемещение (Δr⃗) — вектор из начальной точки в конечную (|Δr⃗| ≤ s).",
           "example": "Stadionni 1 marta aylanib startga qaytsangiz: s = 400 m, |Δr⃗| = 0 m.",
           "exampleUz": "Faqat bir yo‘nalishdagi to‘g‘ri chiziqli harakatdagina |Δr⃗| = s bo‘ladi.",
-          "exampleRu": "Только при прямолинейном движении без разворота |Δr⃗| = s."
+          "exampleRu": "Только при прямолинейном движении без разворота |Δr⃗| = s.",
+          "frontRu": "В чём главное различие между путём (s) и перемещением (Δr⃗)?"
         },
         {
           "id": "fc_phys_01_04_02",
           "front": "θ burchak ostidagi A⃗ va B⃗ vektorlar yig‘indisi va ayirmasi modullari formulasi qanday?",
           "backUz": "|A⃗ + B⃗| = √(A² + B² + 2AB cos θ); |A⃗ − B⃗| = √(A² + B² − 2AB cos θ).",
-          "backRu": "|A⃗ + B⃗| = √(A² + B² + 2AB cos θ); |A⃗ − B⃗| = √(A² + B² − 2AB cos θ).",
+          "backRu": "Модуль суммы: |A⃗ + B⃗| = √(A² + B² + 2AB cos θ); модуль разности: |A⃗ − B⃗| = √(A² + B² − 2AB cos θ).",
           "example": "A = 6 N, B = 8 N, θ = 90° bo‘lsa, yig‘indi ham, ayirma ham 10 N ga teng.",
           "exampleUz": "θ ikkala vektor boshlari bir nuqtadan chiqqandagi burchak!",
-          "exampleRu": "θ — угол между векторами, отложенными от одной точки!"
+          "exampleRu": "θ — угол между векторами, отложенными от одной точки!",
+          "frontRu": "Как записываются формулы модулей суммы и разности векторов A⃗ и B⃗ под углом θ?"
         },
         {
           "id": "fc_phys_01_04_03",
@@ -1189,7 +1787,8 @@
           "backRu": "Обе величины скалярные! (Векторами являются сила F⃗ и плотность тока j⃗.)",
           "example": "Simni buksangiz ham zanjirdagi tok kuchi I = q/t oddiy skalyar qoidasi bilan hisoblanadi.",
           "exampleUz": "Imtihonlarda ko‘p tushadigan nazariy tuzoq savol.",
-          "exampleRu": "Частая теоретическая ловушка на экзаменах."
+          "exampleRu": "Частая теоретическая ловушка на экзаменах.",
+          "frontRu": "Давление и сила электрического тока — векторные или скалярные величины?"
         }
       ],
       "quiz": [
@@ -1210,6 +1809,19 @@
             "Yo‘l, massa va energiya skalyar kattaliklardir.",
             "Vaqt, harorat, bosim va quvvat yo‘nalishga ega bo‘lmagan skalyar kattaliklardir.",
             "Mexanik ish, hajm, zichlik va elektr zaryadi skalyar kattaliklardir."
+          ],
+          "promptRu": "В какой из приведённых строк указаны только векторные физические величины?",
+          "optionsRu": [
+            "Перемещение, скорость, ускорение, сила, импульс",
+            "Путь, скорость, масса, сила, энергия",
+            "Перемещение, время, температура, давление, мощность",
+            "Сила, работа, объём, плотность, электрический заряд"
+          ],
+          "explanationsRu": [
+            "Перемещение, скорость, ускорение, сила и импульс обладают и числовым значением, и направлением в пространстве, то есть являются векторами.",
+            "Путь, масса и энергия — скалярные величины.",
+            "Время, температура, давление и мощность не имеют направления и являются скалярами.",
+            "Механическая работа, объём, плотность и электрический заряд — скалярные величины."
           ]
         },
         {
@@ -1229,6 +1841,19 @@
             "21 N faqat kuchlar bir tomonga (θ = 0°) yo‘nalganda hosil bo‘ladi.",
             "3 N faqat kuchlar qarama-qarshi (θ = 180°) yo‘nalganda hosil bo‘ladi.",
             "O‘rtacha arifmetik olish vektorlarni qo‘shish qoidasiga zid."
+          ],
+          "promptRu": "На одну точку тела под углом 90° друг к другу действуют две силы с модулями 9 Н и 12 Н. Найдите модуль равнодействующей силы.",
+          "optionsRu": [
+            "15 N",
+            "21 N",
+            "3 N",
+            "10,5 N"
+          ],
+          "explanationsRu": [
+            "При θ = 90° имеем cos 90° = 0: R = √(9² + 12²) = √(81 + 144) = √225 = 15 Н.",
+            "21 Н получается только при сонаправленных силах (θ = 0°).",
+            "3 Н получается только при противоположно направленных силах (θ = 180°).",
+            "Среднее арифметическое противоречит правилу сложения векторов."
           ]
         },
         {
@@ -1248,6 +1873,19 @@
             "+10 m/s da o‘tmas burchak kosinusining manfiy ishorasi e’tibordan chetda qolgan.",
             "sin 120° ≈ 0,866 ishlatilgan; OX o‘qqa burchak berilganda cos olinadi.",
             "20 m/s faqat burchak 0° bo‘lgandagina v_x ga teng bo‘ladi."
+          ],
+          "promptRu": "Вектор скорости с модулем 20 м/с образует угол 120° с положительным направлением оси OX. Найдите проекцию скорости v_x на ось OX.",
+          "optionsRu": [
+            "−10 m/s",
+            "10 m/s",
+            "−17,3 m/s",
+            "20 m/s"
+          ],
+          "explanationsRu": [
+            "v_x = v · cos 120° = 20 · (−0,5) = −10 м/с. Для тупого угла проекция отрицательна.",
+            "В ответе +10 м/с не учтён отрицательный знак косинуса тупого угла.",
+            "Использовано значение sin 120° ≈ 0,866; когда угол задан к оси OX, берётся косинус.",
+            "Значение 20 м/с равно v_x только при угле 0°."
           ]
         },
         {
@@ -1267,6 +1905,19 @@
             "6 N kuchlar qarama-qarshi (180°) yo‘nalganda hosil bo‘ladigan minimal qiymat.",
             "16 N [6 N; 22 N] oraliq ichida yotgani uchun ma’lum o‘tkir burchakda hosil bo‘ladi.",
             "22 N kuchlar bir yo‘nalishda (0°) bo‘lganda hosil bo‘ladigan maksimal qiymat."
+          ],
+          "promptRu": "Чему НЕ МОЖЕТ быть равен модуль равнодействующей двух сил с модулями 8 Н и 14 Н, приложенных к одной точке?",
+          "optionsRu": [
+            "4 N",
+            "6 N",
+            "16 N",
+            "22 N"
+          ],
+          "explanationsRu": [
+            "Модуль суммы двух векторов лежит в пределах |14 − 8| ≤ R ≤ 14 + 8, то есть [6 Н; 22 Н]. Значение 4 Н выходит за эти пределы!",
+            "6 Н — минимальное значение, достигаемое при противоположно направленных силах (180°).",
+            "16 Н лежит внутри отрезка [6 Н; 22 Н] и реализуется при некотором остром угле.",
+            "22 Н — максимальное значение, достигаемое при сонаправленных силах (0°)."
           ]
         },
         {
@@ -1286,6 +1937,19 @@
             "Yig‘indi 10 N bo‘lganda parallelogrammning ikkinchi diagonali (ayirma) undan katta bo‘ladi.",
             "Ayirma 0 N bo‘lishi uchun θ = 0° bo‘lishi kerak edi, u holda yig‘indi 20 N chiqardi.",
             "20 N faqat θ = 180° bo‘lganda ayirma moduliga teng bo‘ladi."
+          ],
+          "promptRu": "Модуль суммы двух равных по модулю векторов (|A⃗| = |B⃗| = 10 Н) также равен 10 Н (|A⃗ + B⃗| = 10 Н). Найдите модуль разности этих векторов (|A⃗ − B⃗|).",
+          "optionsRu": [
+            "10√3 N (≈ 17,3 N)",
+            "10 N",
+            "0 N",
+            "20 N"
+          ],
+          "explanationsRu": [
+            "|A⃗ + B⃗|² = A² + A² + 2A² cos θ = A² ⇒ cos θ = −0,5 (θ = 120°). Тогда |A⃗ − B⃗| = √(A² + A² − 2A²(−0,5)) = √(3A²) = 10√3 Н ≈ 17,3 Н.",
+            "Когда сумма равна 10 Н, вторая диагональ параллелограмма (разность) длиннее первой.",
+            "Разность была бы равна 0 Н только при θ = 0°, но тогда сумма составила бы 20 Н.",
+            "20 Н равно модулю разности только при θ = 180°."
           ]
         }
       ],
@@ -1306,6 +1970,19 @@
           "314 m va 0 m to‘liq bir marta aylanib chiqqan holatga tegishli.",
           "Ko‘chish moduli hech qachon bosib o‘tilgan yo‘ldan katta bo‘la olmaydi.",
           "Yarim aylanada boshlang‘ich va oxirgi nuqtalar orasi radius R emas, diametr 2R ga teng."
+        ],
+        "promptRu": "Велосипедист проехал половину круговой дорожки радиусом R = 50 м и остановился (π ≈ 3,14). Найдите пройденный им путь s и модуль перемещения |Δr⃗|.",
+        "optionsRu": [
+          "s = 157 m; |Δr⃗| = 100 m",
+          "s = 314 m; |Δr⃗| = 0 m",
+          "s = 100 m; |Δr⃗| = 157 m",
+          "s = 157 m; |Δr⃗| = 50 m"
+        ],
+        "explanationsRu": [
+          "Длина полуокружности s = πR = 3,14 · 50 = 157 м; кратчайшее расстояние между начальной и противоположной точками равно диаметру |Δr⃗| = 2R = 100 м.",
+          "314 м и 0 м соответствуют полному обороту по окружности.",
+          "Модуль перемещения никогда не может превышать пройденный путь.",
+          "Для полуокружности расстояние между начальной и конечной точками равно диаметру 2R, а не радиусу R."
         ]
       },
       "summary": [
@@ -1316,7 +1993,37 @@
       "provenance": [
         "UZBMB Fizika fanidan Milliy sertifikat spetsifikatsiyasi (Vektorlar va kinematika kirish qismi)",
         "OpenStax University Physics Volume 1, Chapter 2: Vectors (CC BY 4.0)"
-      ]
+      ],
+      "translationSource": "ai",
+      "titleRu": "Скалярные и векторные величины: сложение, вычитание и проекции",
+      "descriptionRu": "Величины с направлением, различие между путём и перемещением, теорема косинусов и метод проекций на координатные оси.",
+      "priorKnowledgeRu": [
+        "Прямоугольный треугольник, теорема Пифагора, функции sin и cos",
+        "Декартовы оси координат (OX, OY)"
+      ],
+      "objectivesRu": [
+        "Различает скалярные (масса, время, путь, энергия) и векторные (перемещение, скорость, сила, импульс) величины по их физическому смыслу.",
+        "Складывает и вычитает два вектора по правилам треугольника и параллелограмма.",
+        "Проецирует векторы на оси OX и OY, вычисляя сумму произвольно направленных векторов."
+      ],
+      "phenomenonRu": "Два мальчика тянут тележку, каждый с силой 100 Н. Но равнодействующая сила в одном случае оказалась равна 200 Н, в другом — 141 Н, а в третьем — 0 Н! В обычной арифметике 100 + 100 всегда равно 200 — почему же в физике сумма двух сил может оказаться равной нулю?",
+      "explanationRu": [
+        "Физические величины делятся на два вида. Скалярные величины (масса $m$, время $t$, температура $T$, пройденный путь $s$, работа $A$, энергия $E$) полностью определяются числовым значением и единицей измерения и складываются по обычным алгебраическим правилам. Векторные величины (перемещение $\\Delta\\vec{r}$, скорость $\\vec{v}$, ускорение $\\vec{a}$, сила $\\vec{F}$, импульс $\\vec{p}$, напряжённость электрического поля $\\vec{E}$) помимо числового значения (модуля) имеют также определённое направление в пространстве.",
+        "Для сложения двух векторов $\\vec{A}$ и $\\vec{B}$ применяют правило треугольника (перенос начала второго вектора к концу первого) или правило параллелограмма. Если угол между ними равен $\\theta$, модуль суммарного вектора находят по теореме косинусов: $R = \\sqrt{A^2 + B^2 + 2AB\\cos\\theta}$. Отсюда следует важная граница: $|A - B| \\le R \\le A + B$. В частности, при $\\theta = 0^\\circ$ получаем $R = A + B$, при $\\theta = 90^\\circ$ — $R = \\sqrt{A^2 + B^2}$, а при $\\theta = 180^\\circ$ — $R = |A - B|$.",
+        "Самый мощный и универсальный способ решения задач со многими векторами — проецирование на оси координат. Если вектор $\\vec{A}$ образует угол $\\alpha$ с положительным направлением оси $OX$, его проекции равны $A_x = A\\cos\\alpha$ и $A_y = A\\sin\\alpha$. Проекция может быть положительной, отрицательной или нулевой, а модуль вектора всегда неотрицателен: $A = \\sqrt{A_x^2 + A_y^2} \\ge 0$."
+      ],
+      "lawOriginAndLimitsRu": "Принцип суперпозиции (сложения) векторов строго выполняется во всех классических и электродинамических процессах, где пространство подчиняется евклидовой геометрии (силы, скорости при $v \\ll c$, напряжённости электрического и магнитного полей). Обратите внимание: при скоростях, близких к скорости света ($v \\sim c$), скорости складываются не по простому векторному правилу, а по релятивистскому закону Эйнштейна (модуль 7).",
+      "graphAnalysisRu": "На графике R(θ) максимальный пик R_max = A + B находится при θ = 0°, пифагорова точка √(A² + B²) — при θ = 90°, а наименьшее значение R_min = |A − B| — при θ = 180°. Если A = B, то при θ = 180° график опускается до R = 0 (полное равновесие).",
+      "commonMistakesRu": [
+        "Путать знак в теореме косинусов при нахождении модуля разности |A⃗ − B⃗|: для суммы ставится +2AB cos θ, а для разности — −2AB cos θ!",
+        "Путать проекцию вектора с модулем: проекция A_x может быть отрицательной (если вектор направлен против оси), но модуль |A⃗| никогда не бывает отрицательным.",
+        "Забывать, что при полном обходе замкнутой окружности с возвратом в исходную точку путь равен s = 2πR, а перемещение Δr⃗ = 0."
+      ],
+      "summaryRu": [
+        "Векторные величины складываются с учётом направления по правилам треугольника, параллелограмма или методом проекций на оси координат.",
+        "Модуль суммы любых двух векторов заключён в границах |A − B| ≤ R ≤ A + B."
+      ],
+      "nextStepBridgeRu": "На следующем уроке мы научимся читать изменения физических величин во времени и пространстве на языке графиков — с помощью наклона и площади под кривой."
     },
     {
       "id": "lesson_phys_01_05",
@@ -1350,7 +2057,8 @@
           "siUnit": "[y]/[x]",
           "meaning": "Vertikal o‘zgarishning gorizontal o‘zgarishga nisbati; fizik o‘zgarish tezligini bildiradi.",
           "en": "Graph slope",
-          "ru": "Наклон графика"
+          "ru": "Наклон графика",
+          "meaningRu": "Отношение вертикального приращения к горизонтальному; показывает физическую скорость изменения величины."
         },
         {
           "term": "Grafik ostidagi yuza",
@@ -1358,7 +2066,8 @@
           "siUnit": "[x]·[y]",
           "meaning": "Grafik chizig‘i va gorizontal o‘q orasidagi geometrik shaklning fizik yuzasi.",
           "en": "Area under curve",
-          "ru": "Площадь под графиком"
+          "ru": "Площадь под графиком",
+          "meaningRu": "Физическая площадь геометрической фигуры между линией графика и горизонтальной осью."
         },
         {
           "term": "Uchrashish nuqtasi",
@@ -1366,7 +2075,8 @@
           "siUnit": "(s, m)",
           "meaning": "x₁(t) va x₂(t) grafiklar kesishgan nuqta — ikki jism bir vaqtda bir joyda bo‘lgan lahza.",
           "en": "Intersection point",
-          "ru": "Точка встречи"
+          "ru": "Точка встречи",
+          "meaningRu": "Точка пересечения графиков x₁(t) и x₂(t) — момент, когда два тела одновременно находятся в одном месте."
         }
       ],
       "formula": {
@@ -1375,17 +2085,21 @@
         "variables": [
           {
             "symbol": "S_+",
-            "meaning": "v_x(t) grafikning vaqt o‘qidan yuqoridagi (v_x > 0) qismi yuzasi (m)"
+            "meaning": "v_x(t) grafikning vaqt o‘qidan yuqoridagi (v_x > 0) qismi yuzasi (m)",
+            "meaningRu": "Площадь части графика v_x(t) выше оси времени (v_x > 0) в метрах"
           },
           {
             "symbol": "S_-",
-            "meaning": "v_x(t) grafikning vaqt o‘qidan pastdagi (v_x < 0) qismi yuzasi moduli (m)"
+            "meaning": "v_x(t) grafikning vaqt o‘qidan pastdagi (v_x < 0) qismi yuzasi moduli (m)",
+            "meaningRu": "Модуль площади части графика v_x(t) ниже оси времени (v_x < 0) в метрах"
           },
           {
             "symbol": "S_trap = (a + b)·h / 2",
-            "meaning": "Trapetsiya yuzasi formulasi — grafik masalalarining eng tezkor quroli"
+            "meaning": "Trapetsiya yuzasi formulasi — grafik masalalarining eng tezkor quroli",
+            "meaningRu": "Формула площади трапеции — самый быстрый инструмент для графических задач"
           }
-        ]
+        ],
+        "descriptionRu": "Определение скорости по наклону x(t), а также перемещения и пути по площади под v_x(t)."
       },
       "workedExamples": [
         {
@@ -1398,7 +2112,16 @@
             "8t_u = 24 ⇒ t_u = 3 s.",
             "Uchrashuv koordinatasi: x_u = 4 + 5 · 3 = 19 m (tekshiruv: 28 − 3 · 3 = 19 m)."
           ],
-          "answer": "t_u = 3 s da x_u = 19 m nuqtada"
+          "answer": "t_u = 3 s da x_u = 19 m nuqtada",
+          "titleRu": "Задача 1 (Стандартная): Нахождение встречи по пересечению графиков x(t)",
+          "problemRu": "Уравнения движения двух велосипедистов имеют вид x₁(t) = 4 + 5t и x₂(t) = 28 − 3t (м). Когда и где они встретятся?",
+          "givenRu": "x₁ = 4 + 5t; x₂ = 28 − 3t",
+          "solutionStepsRu": [
+            "В момент встречи координаты обоих тел равны: 4 + 5t_u = 28 − 3t_u.",
+            "8t_u = 24 ⇒ t_u = 3 с.",
+            "Координата встречи: x_u = 4 + 5 · 3 = 19 м (проверка: 28 − 3 · 3 = 19 м)."
+          ],
+          "answerRu": "В момент t_u = 3 с в точке x_u = 19 м"
         },
         {
           "title": "2-masala (Milliy sertifikat): v_x(t) grafik yuzasidan yo‘l va ko‘chishni topish",
@@ -1409,7 +2132,15 @@
             "Tezlik doimo musbat bo‘lgani uchun ko‘chish trapetsiya yuzasiga teng.",
             "S = ((10 + 6) / 2) × 12 = 8 × 12 = 96 m."
           ],
-          "answer": "Δx = 96 m"
+          "answer": "Δx = 96 m",
+          "titleRu": "Задача 2 (Национальный сертификат): Нахождение пути и перемещения по площади под v_x(t)",
+          "problemRu": "На графике v_x(t) скорость тела линейно возросла от 0 до 12 м/с за время от 0 до 4 с, а затем с 4 с до 10 с оставалась постоянной и равной 12 м/с. Найдите перемещение за 10 с.",
+          "givenRu": "Основания трапеции: нижнее a = 10 с, верхнее b = 10 − 4 = 6 с; высота h = 12 м/с",
+          "solutionStepsRu": [
+            "Так как скорость всё время положительна, перемещение равно площади трапеции.",
+            "S = ((10 + 6) / 2) × 12 = 8 × 12 = 96 м."
+          ],
+          "answerRu": "Δx = 96 м"
         }
       ],
       "visual": {
@@ -1422,19 +2153,25 @@
           {
             "symbol": "x_0",
             "label": "t = 0 paytdagi boshlang‘ich koordinata (vertikal o‘q kesishuvi)",
-            "valueHint": "m"
+            "valueHint": "m",
+            "labelRu": "Начальная координата при t = 0 (пересечение с вертикальной осью)"
           },
           {
             "symbol": "v = Δx/Δt",
             "label": "To‘g‘ri chiziq qiyaligi — tezlik proyeksiyasi",
-            "valueHint": "m/s"
+            "valueHint": "m/s",
+            "labelRu": "Наклон прямой — проекция скорости"
           },
           {
             "symbol": "Δx = v·t",
             "label": "v(t) grafik ostidagi yuza — ko‘chish",
-            "valueHint": "m"
+            "valueHint": "m",
+            "labelRu": "Площадь под графиком v(t) — перемещение"
           }
-        ]
+        ],
+        "titleRu": "Живая связь координатной оси и графика x(t) = x₀ + v·t",
+        "captionRu": "При положительной скорости прямая x(t) поднимается вверх, при v = 0 она горизонтальна, а при v < 0 наклонена вниз.",
+        "altTextRu": "Схема движения тела вдоль оси координат и наклона прямой графика x(t)"
       },
       "lab": {
         "simKind": "motion_graphs",
@@ -1456,7 +2193,23 @@
         ],
         "conclusion": "x(t) grafigida tiklik tezlik kattaligini, yuqori/pastga yo‘nalish esa harakat yo‘nalishini bildiradi; yo‘l s hech qachon manfiy bo‘lmaydi.",
         "safetyLevel": "safe_home",
-        "safetyNote": "Harakat jadvalini tuzishda vaqt va masofa o‘lchovlarini xavfsiz yopiq xona yoki piyodalar yo‘lagida bajaring."
+        "safetyNote": "Harakat jadvalini tuzishda vaqt va masofa o‘lchovlarini xavfsiz yopiq xona yoki piyodalar yo‘lagida bajaring.",
+        "titleRu": "Лаборатория чтения графиков координаты и скорости",
+        "goalRu": "Изменяя начальную координату x₀, скорость v и время наблюдения t, пронаблюдайте наклон x(t) и соотношение между путём и перемещением.",
+        "predictionPromptRu": "Если задать x₀ = 15 м и скорость v = −3 м/с, где окажется тело через t = 5 с и чему будет равен пройденный им путь s?",
+        "predictionOptionsRu": [
+          "Придёт в точку x = 0 м, а пройденный путь составит s = 15 м",
+          "Придёт в точку x = 30 м, путь составит s = 15 м",
+          "Придёт в точку x = 0 м, а пройденный путь также будет s = 0 м",
+          "Перейдёт в точку x = −15 м, путь составит s = −15 м"
+        ],
+        "predictionExplanationRu": "x(5) = 15 + (−3)·5 = 0 м (тело приходит в начало координат). Перемещение Δx = −15 м, а пройденный путь — положительный скаляр s = |−3|·5 = 15 м!",
+        "instructionsRu": [
+          "Установите x₀ = 15 м, v = −3 м/с и t = 5 с, проверьте приход тела в начало координат и запишите результат в таблицу.",
+          "Задайте v = +4 м/с и сравните, как меняется знак наклона графика."
+        ],
+        "conclusionRu": "Крутизна графика x(t) отражает величину скорости, а подъём или спуск — направление движения; путь s никогда не бывает отрицательным.",
+        "safetyNoteRu": "При составлении таблицы движения проводите измерения времени и расстояния в безопасном помещении или на пешеходной дорожке."
       },
       "graphAnalysis": "Agar ikki jismning v₁(t) va v₂(t) tezlik grafiklari biror t* nuqtada kesishsa, bu ular uchrashganini EMAS, balki faqat shu lahzada ularning tezliklari tenglashganini bildiradi! Jismlar uchrashishi uchun ularning x₁(t) va x₂(t) koordinatalari teng bo‘lishi kerak.",
       "practicalActivity": {
@@ -1475,7 +2228,22 @@
           "1-qavatdan 3-qavatga ko‘tarilishda har bir qavat uchun ketgan vaqtni yozib oling.",
           "Daftar kataklarida h(t) grafigini chizing va qaysi qavatda qiyalik (tezlik) kattaroq bo‘lganini aniqlang."
         ],
-        "expectedOutcome": "Tezroq ko‘tarilgan oraliqda h(t) kesmasi tikroq chiqishi amalda ko‘rinadi."
+        "expectedOutcome": "Tezroq ko‘tarilgan oraliqda h(t) kesmasi tikroq chiqishi amalda ko‘rinadi.",
+        "titleRu": "Составление таблицы и графика v(t) движения лифта или подъёма по лестнице",
+        "goalRu": "Представить реальное движение по интервалам времени в виде таблицы и ступенчатого графика.",
+        "safetyRulesRu": [
+          "Не смотрите в телефон во время ходьбы по лестнице: записывайте время только остановившись на площадке каждого этажа."
+        ],
+        "measuredQuantitiesRu": [
+          "Высота каждого этажа h (м)",
+          "Время подъёма Δt (с)",
+          "Средняя вертикальная скорость v = h/Δt (м/с)"
+        ],
+        "stepsRu": [
+          "Зафиксируйте время, затраченное на подъём на каждый этаж с 1-го по 3-й.",
+          "Постройте в тетради в клетку график h(t) и определите, на каком пролёте наклон (скорость) оказался больше."
+        ],
+        "expectedOutcomeRu": "На практике видно, что на участке более быстрого подъёма отрезок графика h(t) проходит круче."
       },
       "commonMistakes": [
         "v(t) grafiklarning kesishish nuqtasini «ikki jism uchrashgan vaqt» deb o‘ylash — u yerda faqat tezliklar tenglashadi!",
@@ -1490,7 +2258,8 @@
           "backRu": "Наклон x(t) → проекция скорости v_x = Δx/Δt. Наклон v_x(t) → проекция ускорения a_x = Δv_x/Δt.",
           "example": "x(t) gorizontal chiziq bo‘lsa qiyalik 0 ⇒ v_x = 0 (jism tinch turibdi).",
           "exampleUz": "Qiyalik = vertikal o‘zgarish / gorizontal o‘zgarish.",
-          "exampleRu": "Наклон равен отношению приращения ординаты к приращению абсциссы."
+          "exampleRu": "Наклон равен отношению приращения ординаты к приращению абсциссы.",
+          "frontRu": "Какие физические величины определяются наклоном (тангенсом) графиков x(t) и v_x(t)?"
         },
         {
           "id": "fc_phys_01_05_02",
@@ -1499,7 +2268,8 @@
           "backRu": "Площадь под F_x(x) → работа силы A; под p(V) → работа газа; под I(t) → прошедший заряд q.",
           "example": "O‘zgaruvchan kuch ishini topishda formula o‘rniga F(x) ostidagi trapetsiya yuzasi hisoblanadi.",
           "exampleUz": "Milliy sertifikatdagi grafik savollarining 80% qismi shu qoida bilan yechiladi!",
-          "exampleRu": "Универсальный метод для графических задач всех разделов физики."
+          "exampleRu": "Универсальный метод для графических задач всех разделов физики.",
+          "frontRu": "Что означает площадь под графиками F_x(x), p(V) и I(t)?"
         },
         {
           "id": "fc_phys_01_05_03",
@@ -1508,7 +2278,8 @@
           "backRu": "Нет! Пересечение на графике v_x(t) означает лишь равенство скоростей в данный момент, а не встречу.",
           "example": "Boshlang‘ich nuqtasi bir xil bo‘lsa, uchrashuv v₁(t) va v₂(t) ostidagi yuzalar tenglashganda sodir bo‘ladi.",
           "exampleUz": "Eng ko‘p tushadigan kinematik grafik tuzog‘i.",
-          "exampleRu": "Самая частая ловушка в графических задачах кинематики."
+          "exampleRu": "Самая частая ловушка в графических задачах кинематики.",
+          "frontRu": "Является ли точка пересечения двух линий на графике v_x(t) точкой встречи тел?"
         }
       ],
       "quiz": [
@@ -1529,6 +2300,19 @@
             "Tezlanish x(t) emas, balki v_x(t) grafikning qiyaligidan topiladi.",
             "Bosib o‘tilgan yo‘l v(t) grafik ostidagi yuzadan topiladi.",
             "Kuchni topish uchun tezlanish va massa ma’lum bo‘lishi kerak."
+          ],
+          "promptRu": "Какую физическую величину выражает наклон (Δx / Δt) графика зависимости координаты от времени x(t) к оси времени?",
+          "optionsRu": [
+            "Проекцию скорости v_x",
+            "Проекцию ускорения a_x",
+            "Пройденный путь s",
+            "Силу, действующую на тело"
+          ],
+          "explanationsRu": [
+            "Отношение изменения координаты к интервалу времени Δx / Δt равно проекции скорости v_x.",
+            "Ускорение находят по наклону графика v_x(t), а не x(t).",
+            "Пройденный путь определяют по площади под графиком v(t).",
+            "Для нахождения силы необходимо знать ускорение и массу тела."
           ]
         },
         {
@@ -1548,6 +2332,19 @@
             "18 — bu t = 0 dagi boshlang‘ich koordinata x₀ (m).",
             "3 — bu jismning tezlik moduli |v| = 3 m/s.",
             "18 ni 3 o‘rniga 2 ga bo‘lib yuborilgan."
+          ],
+          "promptRu": "Уравнение движения материальной точки имеет вид x(t) = 18 − 3t (м). Через сколько секунд после начала движения тело пройдёт через начало координат (x = 0)?",
+          "optionsRu": [
+            "6 s",
+            "18 s",
+            "3 s",
+            "9 s"
+          ],
+          "explanationsRu": [
+            "В начале координат x = 0: 18 − 3t = 0 ⇒ 3t = 18 ⇒ t = 6 с.",
+            "18 — это начальная координата x₀ (в м) при t = 0.",
+            "3 — это модуль скорости тела |v| = 3 м/с.",
+            "18 ошибочно разделено на 2 вместо 3."
           ]
         },
         {
@@ -1567,6 +2364,19 @@
             "Yo‘l har doim ko‘chish modulidan katta yoki teng bo‘ladi (s ≥ |Δx|); bu variantda ularning o‘rni almashgan.",
             "Ikkinchi vaqt oralig‘idagi (5..8 s) harakat hisobga olinmagan.",
             "Ko‘chish hisobida dastlabki 40 m ayirilib qolgan."
+          ],
+          "promptRu": "Согласно графику v_x(t), тело в первые 0..5 с двигалось с постоянной скоростью v_x = +8 м/с, а в следующие 5..8 с — со скоростью v_x = −4 м/с. Найдите перемещение Δx и пройденный путь s за 8 с.",
+          "optionsRu": [
+            "Δx = 28 m; s = 52 m",
+            "Δx = 52 m; s = 28 m",
+            "Δx = 40 m; s = 40 m",
+            "Δx = 12 m; s = 52 m"
+          ],
+          "explanationsRu": [
+            "Верхняя площадь S_+ = 5 · 8 = 40 м, модуль нижней площади S_- = 3 · 4 = 12 м. Перемещение Δx = 40 − 12 = 28 м, путь s = 40 + 12 = 52 м.",
+            "Путь всегда больше или равен модулю перемещения (s ≥ |Δx|); в этом варианте они поменяны местами.",
+            "Движение на втором интервале времени (5..8 с) не учтено.",
+            "При вычислении перемещения неверно исключены исходные 40 м."
           ]
         },
         {
@@ -1586,6 +2396,19 @@
             "4 soni uchrashish vaqti (t = 4 s), koordinata esa x(4) = 18 m.",
             "26 − 2t o‘rniga 26 + 2t qo‘shib yuborilgan.",
             "−10 + 26 yig‘indisi olingan; to‘g‘ri yechim t = 4 s ni tenglamaga qo‘yishdir."
+          ],
+          "promptRu": "Координаты двух тел, движущихся вдоль одной прямой, изменяются по законам x₁(t) = −10 + 7t и x₂(t) = 26 − 2t (м). Найдите координату точки их встречи.",
+          "optionsRu": [
+            "18 m",
+            "4 m",
+            "34 m",
+            "16 m"
+          ],
+          "explanationsRu": [
+            "Условие встречи x₁ = x₂: −10 + 7t = 26 − 2t ⇒ 9t = 36 ⇒ t = 4 с. Координата x = −10 + 7·4 = 18 м.",
+            "Число 4 — это время встречи (t = 4 с), а координата равна x(4) = 18 м.",
+            "Вместо 26 − 2t ошибочно сложено 26 + 2t.",
+            "Взята сумма −10 + 26; верный способ — подставить t = 4 с в уравнение движения."
           ]
         },
         {
@@ -1605,6 +2428,19 @@
             "Trapetsiya balandligi 6 m o‘rniga 4,5 m deb olingan.",
             "Ikkinchi soha o‘zgaruvchan ekani inobatga olinmay, o‘zgarmas 30 N · 6 m = 180 J deb qo‘shilgan.",
             "Faqat ikkinchi sohadagi (4..10 m) trapetsiya ishi hisoblangan, dastlabki 60 J unutilgan."
+          ],
+          "promptRu": "На графике зависимости силы F_x(x), действующей вдоль направления движения тела, сила линейно возросла от 0 до 30 Н на участке от x = 0 до x = 4 м, затем линейно уменьшилась от 30 Н до 10 Н на участке от x = 4 м до x = 10 м. Найдите полную совершённую механическую работу.",
+          "optionsRu": [
+            "180 J",
+            "150 J",
+            "240 J",
+            "120 J"
+          ],
+          "explanationsRu": [
+            "Работа равна площади под графиком F_x(x): площадь 1-го треугольника A₁ = ½ · 4 · 30 = 60 Дж; площадь 2-й трапеции A₂ = ((30 + 10)/2) · (10 − 4) = 20 · 6 = 120 Дж. Итого A = 60 + 120 = 180 Дж.",
+            "Вместо высоты трапеции 6 м взято 4,5 м.",
+            "Не учтено убывание силы на втором участке: прибавлено постоянное произведение 30 Н · 6 м = 180 Дж.",
+            "Вычислена только работа трапеции на втором участке (4..10 м), а первые 60 Дж забыты."
           ]
         }
       ],
@@ -1625,6 +2461,19 @@
           "To‘g‘ri to‘rtburchak yuzasini uchburchak kabi 2 ga bo‘lish o‘rinsiz.",
           "15 ni 6 ga bo‘lish grafik yuzasi emas.",
           "6 va 15 ni qo‘shish birliklar o‘lchamligiga zid."
+        ],
+        "promptRu": "График скорости v(t) представляет собой горизонтальную прямую, параллельную оси времени (v = 6 м/с). Какое расстояние даёт площадь фигуры под графиком за 15 с?",
+        "optionsRu": [
+          "90 m",
+          "45 m",
+          "2,5 m",
+          "21 m"
+        ],
+        "explanationsRu": [
+          "Площадь прямоугольника s = v · t = 6 м/с · 15 с = 90 м.",
+          "Делить площадь прямоугольника на 2, как для треугольника, неверно.",
+          "Деление 15 на 6 не даёт площадь под графиком.",
+          "Сложение 6 и 15 противоречит размерности физических величин."
         ]
       },
       "summary": [
@@ -1635,7 +2484,39 @@
       "provenance": [
         "UZBMB Fizika fanidan Milliy sertifikat grafik va jadvallarni tahlil qilish kompetensiyalari",
         "Physics Education Research: Kinematics Graph Interpretation (McDermott, Rosenquist & van Zee)"
-      ]
+      ],
+      "translationSource": "ai",
+      "titleRu": "Чтение физических процессов по графикам и таблицам (смысл наклона и площади)",
+      "descriptionRu": "Геометрический смысл графиков координаты и скорости: решение задач через тангенс угла наклона и площадь под графиком.",
+      "priorKnowledgeRu": [
+        "Линейная функция y = b + kx и её угловой коэффициент k",
+        "Формулы площади прямоугольника, треугольника и трапеции"
+      ],
+      "objectivesRu": [
+        "Определяет проекцию скорости по наклону графика x(t), а также время и место встречи двух тел.",
+        "Находит перемещение по знаковой площади под графиком v_x(t) и пройденный путь по сумме модулей площадей.",
+        "Применяет метод наклона и площади к общим физическим графикам: находит работу по F(x) и заряд по I(t)."
+      ],
+      "phenomenonRu": "Сложные на вид многошаговые задачи экзамена Национального сертификата одни абитуриенты решают за 6 минут, исписав полстраницы уравнениями, а опытный физик безошибочно находит ответ за 20 секунд, вычислив площадь простой трапеции под графиком! График — это не просто рисунок, а готовая карта решения с двумя секретными ключами (наклоном и площадью).",
+      "explanationRu": [
+        "Первый универсальный ключ — **наклон графика (скорость изменения)**. На графике координаты $x(t)$ отношение изменения $\\Delta x = x_2 - x_1$ за интервал времени $\\Delta t$ даёт проекцию скорости $k = \\Delta x / \\Delta t = v_x$. Если график идёт вверх, то $v_x > 0$; если горизонтально — $v_x = 0$ (тело покоится); если вниз — $v_x < 0$ (тело движется против оси координат). Аналогично наклон графика $v_x(t)$ даёт проекцию ускорения $a_x = \\Delta v_x / \\Delta t$!",
+        "Второй универсальный ключ — **площадь под графиком (накопленный результат)**. Площадь фигуры, ограниченной графиком скорости $v_x(t)$ и осью времени, равна перемещению тела! Если график лежит выше оси времени ($v_x > 0$), площадь $S_+ > 0$; если ниже ($v_x < 0$), она берётся со знаком минус: перемещение равно $\\Delta x = S_+ - S_-$, а пройденный путь — $s = S_+ + S_-$.",
+        "Эти два правила действуют одинаково во всех разделах физики: площадь под графиком зависимости силы от перемещения $F_x(x)$ равна совершённой механической работе $A$; площадь под графиком давления от объёма $p(V)$ — работе газа; площадь под графиком силы тока от времени $I(t)$ — прошедшему электрическому заряду $q$!"
+      ],
+      "lawOriginAndLimitsRu": "В математическом анализе (Ньютон и Лейбниц) наклон касательной к графику называется производной ($v_x = dx/dt$), а площадь под графиком — определённым интегралом ($\\Delta x = \\int_{t_1}^{t_2} v_x(t)\\,dt$). Когда участки графика представляют собой отрезки прямых, интеграл находится точно без сложных вычислений — через площади треугольников и трапеций. Будьте внимательны: всегда в первую очередь проверяйте, какие величины и в каких единицах ($\\text{см}$ или $\\text{m}$, $\\text{ms}$ или $\\text{s}$) отложены на осях!",
+      "graphAnalysisRu": "Если графики скоростей v₁(t) и v₂(t) двух тел пересекаются в некоторый момент t*, это НЕ означает, что тела встретились — в этот момент лишь сравнялись их скорости! Для встречи тел должны совпасть их координаты x₁(t) и x₂(t).",
+      "commonMistakesRu": [
+        "Считать точку пересечения графиков v(t) «временем встречи двух тел» — в этой точке равны только их скорости!",
+        "Принимать график x(t) за пространственную траекторию тела: даже если x(t) — наклонная прямая, тело движется вдоль одной прямой оси OX.",
+        "Не замечать приставки на осях графика (например, t(мс) или F(кН)) и получать ответ с ошибкой в 1000 раз."
+      ],
+      "summaryRu": [
+        "Увидев физический график, сразу задайте два вопроса: какая величина равна наклону (Δy/Δx) и какая величина равна площади под графиком (x·y)?",
+        "Разность площадей под графиком v_x(t) даёт перемещение, а их сумма — пройденный путь."
+      ],
+      "nextStepBridgeRu": "Поздравляем! Вы освоили фундамент физики — после контрольной работы по 1-му модулю мы войдём в мир Механики!"
     }
-  ]
+  ],
+  "titleRu": "Основы физики: единицы СИ, математическая база, векторы и графики",
+  "descriptionRu": "Физические величины, Международная система единиц (СИ), степени 10ⁿ, погрешности измерений, пропорции и тригонометрия для физики (sin, cos, tg, теорема Пифагора), векторы и графики."
 }

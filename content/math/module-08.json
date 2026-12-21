@@ -1,12 +1,15 @@
 {
   "courseId": "course_math_01",
+  "moduleTitleRu": "Основы тригонометрии",
   "roadmapOrderStart": 122,
   "skills": [
     {
       "id": "skill_math_trigonometry",
       "name": "Trigonometriya",
+      "nameRu": "Тригонометрия",
       "code": "MATH_TRIG",
       "description": "Trigonometrik nisbatlar, maxsus burchaklar, birlik aylana, ayniyatlar, grafiklar va eng sodda tenglamalar.",
+      "descriptionRu": "Тригонометрические соотношения, особые углы, единичная окружность, тождества, графики и простейшие уравнения.",
       "order": 9,
       "icon": "functions"
     }
@@ -16,52 +19,116 @@
       "id": "lesson_math_trig_ratios_01",
       "node": "node_math_trig_ratios",
       "skill": "skill_math_trigonometry",
+      "translationSource": "ai",
       "title": "Trigonometrik nisbatlar",
+      "titleRu": "Тригонометрические соотношения",
       "summary": "To‘g‘ri burchakli uchburchakda sin, cos, tan ta’riflari.",
+      "summaryRu": "Определения sin, cos, tan в прямоугольном треугольнике.",
       "minutes": 9,
       "hook": "Narvon devorga suyalsa, devor, pol va narvon to‘g‘ri burchakli uchburchak hosil qiladi. Narvon qanchalik tik turishini faqat burchak orqali qanday ifodalash mumkin? Bunga trigonometrik nisbatlar yordam beradi.",
+      "hookRu": "Когда лестница приставлена к стене, стена, пол и лестница образуют прямоугольный треугольник. Как выразить крутизну наклона лестницы с помощью одного только угла? В этом помогают тригонометрические соотношения.",
       "rule": "O‘tkir burchak α uchun: 1) sin α = qarshi katet / gipotenuza; 2) cos α = yopishgan katet / gipotenuza; 3) tan α = qarshi katet / yopishgan katet. Bu yerda gipotenuza — to‘g‘ri burchak qarshisidagi eng uzun tomon, qarshi katet α qarshisida, yopishgan katet esa α ga tutash. Nisbatlar faqat burchakka bog‘liq, uchburchak kattaligiga emas.",
+      "ruleRu": "Для острого угла α: 1) sin α = противолежащий катет / гипотенуза; 2) cos α = прилежащий катет / гипотенуза; 3) tan α = противолежащий катет / прилежащий катет. Здесь гипотенуза — самая длинная сторона напротив прямого угла, противолежащий катет лежит напротив α, а прилежащий прилегает к α. Эти отношения зависят только от угла, а не от размеров треугольника.",
       "example": "Katetlari 3 va 4, gipotenuzasi 5 bo‘lsin, α burchak 3 katet qarshisida. 1) sin α = qarshi / gipotenuza = 3/5 = 0,6. 2) cos α = yopishgan / gipotenuza = 4/5 = 0,8. 3) tan α = qarshi / yopishgan = 3/4 = 0,75. Tekshirish: tan α = sin α / cos α = 0,6 / 0,8 = 0,75.",
+      "exampleRu": "Пусть катеты равны 3 и 4, гипотенуза равна 5, а угол α лежит напротив катета 3. 1) sin α = противолежащий / гипотенуза = 3/5 = 0,6. 2) cos α = прилежащий / гипотенуза = 4/5 = 0,8. 3) tan α = противолежащий / прилежащий = 3/4 = 0,75. Проверка: tan α = sin α / cos α = 0,6 / 0,8 = 0,75.",
       "guided": "Narvon uzunligi 5 m, uy devordan 3 m uzoqlikda. Narvon pol bilan qanday burchak hosil qiladi? 1) Uchinchi tomon (balandlik): √(5² − 3²) = 4 m. 2) Bu burchak uchun qarshi katet 4, gipotenuza 5: sin α = 4/5 = 0,8. Xato: qarshi va yopishgan katetni almashtirish; nisbat noto‘g‘ri chiqadi, chunki gipotenuzaga bo‘linadigan tomon burchak qarshisida yotishi kerak. Maslahat: avval qaysi burchak haqida gapirayotganingizni chizmada belgilang.",
+      "guidedRu": "Длина лестницы 5 м, её основание находится в 3 м от стены дома. Какой угол образует лестница с полом? 1) Третья сторона (высота): √(5² − 3²) = 4 м. 2) Для этого угла противолежащий катет равен 4, гипотенуза — 5: sin α = 4/5 = 0,8. Ошибка: перепутать противолежащий и прилежащий катеты; отношение получится неверным, потому что для синуса на гипотенузу делится катет напротив угла. Совет: сначала отметьте на чертеже, о каком именно угле идёт речь.",
       "recall": "sin α = qarshi / gipotenuza, cos α = yopishgan / gipotenuza, tan α = qarshi / yopishgan. Nisbatlar faqat burchakka bog‘liq.",
+      "recallRu": "sin α = противолежащий / гипотенуза, cos α = прилежащий / гипотенуза, tan α = противолежащий / прилежащий. Отношения зависят только от угла.",
       "finish": "Trigonometrik nisbatlarni o‘rgandingiz, keyingi darsda 30°, 45° va 60° burchaklarning aniq qiymatlarini topamiz.",
+      "finishRu": "Вы изучили тригонометрические соотношения, а на следующем уроке найдём точные значения для углов 30°, 45° и 60°.",
       "checks": [
         {
           "text": "Tomonlari 6, 8, 10 bo‘lgan to‘g‘ri burchakli uchburchakda eng kichik burchakning sinusi nechchi?",
-          "options": ["0,6", "0,8", "0,75"],
+          "textRu": "Чему равен синус наименьшего угла в прямоугольном треугольнике со сторонами 6, 8, 10?",
+          "options": [
+            "0,6",
+            "0,8",
+            "0,75"
+          ],
+          "optionsRu": [
+            "0,6",
+            "0,8",
+            "0,75"
+          ],
           "correctIndex": 0,
           "explanation": "Eng kichik burchak eng kichik katet 6 qarshisida: sin = 6/10 = 0,6.",
+          "explanationRu": "Наименьший угол лежит напротив наименьшего катета 6: sin = 6/10 = 0,6.",
           "checkpoint": "application",
           "verify": "n(answer) === 6 / 10"
         },
         {
           "text": "O‘sha uchburchakda eng kichik burchakning kosinusi nechchi?",
-          "options": ["0,8", "0,6", "1,25"],
+          "textRu": "Чему равен косинус наименьшего угла в том же треугольнике?",
+          "options": [
+            "0,8",
+            "0,6",
+            "1,25"
+          ],
+          "optionsRu": [
+            "0,8",
+            "0,6",
+            "1,25"
+          ],
           "correctIndex": 0,
           "explanation": "Yopishgan katet 8, gipotenuza 10: cos = 8/10 = 0,8.",
+          "explanationRu": "Прилежащий катет равен 8, гипотенуза — 10: cos = 8/10 = 0,8.",
           "checkpoint": "application",
           "verify": "n(answer) === 8 / 10"
         },
         {
           "text": "Tomonlari 5, 12, 13 bo‘lgan uchburchakda 5 katet qarshisidagi burchakning tangensi nechchi?",
-          "options": ["5/12", "12/13", "5/13"],
+          "textRu": "Чему равен тангенс угла, лежащего напротив катета 5, в треугольнике со сторонами 5, 12, 13?",
+          "options": [
+            "5/12",
+            "12/13",
+            "5/13"
+          ],
+          "optionsRu": [
+            "5/12",
+            "12/13",
+            "5/13"
+          ],
           "correctIndex": 0,
           "explanation": "tan = qarshi / yopishgan = 5/12.",
+          "explanationRu": "tan = противолежащий / прилежащий = 5/12.",
           "checkpoint": "application",
           "verify": "n(answer.split('/')[0]) / n(answer.split('/')[1]) === 5 / 12"
         },
         {
           "text": "O‘tkir burchakning sinusi qanday aniqlanadi?",
-          "options": ["Qarshi katet / gipotenuza", "Yopishgan katet / gipotenuza", "Qarshi katet / yopishgan katet"],
+          "textRu": "Как определяется синус острого угла?",
+          "options": [
+            "Qarshi katet / gipotenuza",
+            "Yopishgan katet / gipotenuza",
+            "Qarshi katet / yopishgan katet"
+          ],
+          "optionsRu": [
+            "Противолежащий катет / гипотенуза",
+            "Прилежащий катет / гипотенуза",
+            "Противолежащий катет / прилежащий катет"
+          ],
           "correctIndex": 0,
           "explanation": "Sinus qarshi katetning gipotenuzaga nisbati.",
+          "explanationRu": "Синус — это отношение противолежащего катета к гипотенузе.",
           "checkpoint": "retrieval"
         },
         {
           "text": "tan α nimaga teng?",
-          "options": ["sin α / cos α", "cos α / sin α", "sin α · cos α"],
+          "textRu": "Чему равен tan α?",
+          "options": [
+            "sin α / cos α",
+            "cos α / sin α",
+            "sin α · cos α"
+          ],
+          "optionsRu": [
+            "sin α / cos α",
+            "cos α / sin α",
+            "sin α · cos α"
+          ],
           "correctIndex": 0,
           "explanation": "tan α = qarshi/yopishgan = (qarshi/gipotenuza) ÷ (yopishgan/gipotenuza) = sin α / cos α.",
+          "explanationRu": "tan α = противолежащий/прилежащий = (противолежащий/гипотенуза) ÷ (прилежащий/гипотенуза) = sin α / cos α.",
           "checkpoint": "retrieval"
         }
       ]
@@ -70,52 +137,116 @@
       "id": "lesson_math_special_angles_01",
       "node": "node_math_special_angles",
       "skill": "skill_math_trigonometry",
+      "translationSource": "ai",
       "title": "Maxsus burchaklar: 30°, 45°, 60°",
+      "titleRu": "Особые углы: 30°, 45°, 60°",
       "summary": "30°, 45° va 60° burchaklarning aniq qiymatlari.",
+      "summaryRu": "Точные тригонометрические значения для углов 30°, 45° и 60°.",
       "minutes": 9,
       "hook": "Qurilishda tom yopilishi, zinapoya va pandus burchaklari ko‘pincha 30°, 45° yoki 60° bo‘ladi. Ularning sinus va kosinusini kalkulyatorsiz qanday hisoblash mumkin? Maxsus burchaklarning aniq qiymatlarini bilish yetarli.",
+      "hookRu": "В строительстве углы наклона крыш, лестниц и пандусов часто составляют 30°, 45° или 60°. Как вычислить их синус и косинус без калькулятора? Достаточно знать точные значения для особых углов.",
       "rule": "1) 30°: sin 30° = 1/2, cos 30° = √3/2, tan 30° = √3/3. 2) 45°: sin 45° = cos 45° = √2/2, tan 45° = 1. 3) 60°: sin 60° = √3/2, cos 60° = 1/2, tan 60° = √3. O‘tkir burchak 0° dan 90° gacha oshganda sinus oshadi, kosinus esa kamayadi.",
+      "ruleRu": "1) 30°: sin 30° = 1/2, cos 30° = √3/2, tan 30° = √3/3. 2) 45°: sin 45° = cos 45° = √2/2, tan 45° = 1. 3) 60°: sin 60° = √3/2, cos 60° = 1/2, tan 60° = √3. При увеличении острого угла от 0° до 90° синус возрастает, а косинус убывает.",
       "example": "1) sin 30° + cos 60° = 1/2 + 1/2 = 1. 2) tan 45° + sin 30° = 1 + 1/2 = 1,5. 3) (√2/2)² = 2/4 = 1/2. Tekshirish: sin 30° = cos 60° bo‘lgani uchun birinchi yig‘indi 2 × 1/2 = 1.",
+      "exampleRu": "1) sin 30° + cos 60° = 1/2 + 1/2 = 1. 2) tan 45° + sin 30° = 1 + 1/2 = 1,5. 3) (√2/2)² = 2/4 = 1/2. Проверка: так как sin 30° = cos 60°, первая сумма равна 2 × 1/2 = 1.",
       "guided": "Teng tomonli uchburchakni balandlik bo‘ylab yarmiga bo‘lsak, tomonlari 1, √3 va 2 bo‘lgan to‘g‘ri burchakli uchburchak chiqadi: sin 60° = √3/2, cos 60° = 1/2. Xato: sinus va kosinusni bir vaqtda katta deb hisoblash; aslida sin² α + cos² α = 1 bo‘lgani uchun biri oshsa, ikkinchisi kamayadi. Maslahat: har safar sin² α + cos² α = 1 bilan natijani tekshiring.",
+      "guidedRu": "Если разделить равносторонний треугольник по высоте пополам, получится прямоугольный треугольник со сторонами 1, √3 и 2: sin 60° = √3/2, cos 60° = 1/2. Ошибка: считать, что синус и косинус велики одновременно; на самом деле sin² α + cos² α = 1, поэтому при росте одного из них другой убывает. Совет: каждый раз проверяйте результат с помощью равенства sin² α + cos² α = 1.",
       "recall": "sin 30° = cos 60° = 1/2; sin 45° = cos 45° = √2/2; sin 60° = cos 30° = √3/2.",
+      "recallRu": "Табличные значения: sin 30° = cos 60° = 1/2; sin 45° = cos 45° = √2/2; sin 60° = cos 30° = √3/2.",
       "finish": "Maxsus burchaklarni o‘rgandingiz, keyingi darsda birlik aylana bilan tanishamiz.",
+      "finishRu": "Вы изучили значения особых углов, а на следующем уроке познакомимся с единичной окружностью.",
       "checks": [
         {
           "text": "sin 45° nimaga teng?",
-          "options": ["√2/2", "1/2", "√3/2"],
+          "textRu": "Чему равен sin 45°?",
+          "options": [
+            "√2/2",
+            "1/2",
+            "√3/2"
+          ],
+          "optionsRu": [
+            "√2/2",
+            "1/2",
+            "√3/2"
+          ],
           "correctIndex": 0,
           "explanation": "sin 45° = √2/2 ≈ 0,707.",
+          "explanationRu": "Табличное значение: sin 45° = √2/2 ≈ 0,707.",
           "checkpoint": "application",
           "verify": "answer === '√2/2'"
         },
         {
           "text": "cos 60° nimaga teng?",
-          "options": ["1/2", "√3/2", "√2/2"],
+          "textRu": "Чему равен cos 60°?",
+          "options": [
+            "1/2",
+            "√3/2",
+            "√2/2"
+          ],
+          "optionsRu": [
+            "1/2",
+            "√3/2",
+            "√2/2"
+          ],
           "correctIndex": 0,
           "explanation": "cos 60° = 1/2: 60° da kosinus 30° dagidan kichik.",
+          "explanationRu": "cos 60° = 1/2: при 60° косинус меньше, чем при 30°.",
           "checkpoint": "application",
           "verify": "n(answer.split('/')[0]) / n(answer.split('/')[1]) === 0.5"
         },
         {
           "text": "tan 45° + sin 30° nechchi?",
-          "options": ["1,5", "1", "2"],
+          "textRu": "Чему равно выражение tan 45° + sin 30°?",
+          "options": [
+            "1,5",
+            "1",
+            "2"
+          ],
+          "optionsRu": [
+            "1,5",
+            "1",
+            "2"
+          ],
           "correctIndex": 0,
           "explanation": "tan 45° = 1, sin 30° = 1/2, demak 1 + 1/2 = 1,5.",
+          "explanationRu": "tan 45° = 1, sin 30° = 1/2, значит 1 + 1/2 = 1,5.",
           "checkpoint": "application",
           "verify": "n(answer) === 1.5"
         },
         {
           "text": "Burchak 0° dan 90° gacha oshganda sinus qanday o‘zgaradi?",
-          "options": ["Oshadi", "Kamayadi", "O‘zgarmaydi"],
+          "textRu": "Как изменяется синус при увеличении угла от 0° до 90°?",
+          "options": [
+            "Oshadi",
+            "Kamayadi",
+            "O‘zgarmaydi"
+          ],
+          "optionsRu": [
+            "Возрастает",
+            "Убывает",
+            "Не изменяется"
+          ],
           "correctIndex": 0,
           "explanation": "Birlik aylanada y koordinata oshadi: sin 0° = 0, sin 90° = 1.",
+          "explanationRu": "На единичной окружности координата y растёт: sin 0° = 0, sin 90° = 1.",
           "checkpoint": "retrieval"
         },
         {
           "text": "sin 60° nimaga teng?",
-          "options": ["√3/2", "1/2", "√2/2"],
+          "textRu": "Чему равен sin 60°?",
+          "options": [
+            "√3/2",
+            "1/2",
+            "√2/2"
+          ],
+          "optionsRu": [
+            "√3/2",
+            "1/2",
+            "√2/2"
+          ],
           "correctIndex": 0,
           "explanation": "sin 60° = √3/2 ≈ 0,866.",
+          "explanationRu": "Табличное значение: sin 60° = √3/2 ≈ 0,866.",
           "checkpoint": "retrieval"
         }
       ]
@@ -124,51 +255,115 @@
       "id": "lesson_math_unit_circle_01",
       "node": "node_math_unit_circle",
       "skill": "skill_math_trigonometry",
+      "translationSource": "ai",
       "title": "Birlik aylana",
+      "titleRu": "Единичная окружность",
       "summary": "Burchakka mos nuqta koordinatalari: (cos α; sin α).",
+      "summaryRu": "Координаты точки, соответствующей углу: (cos α; sin α).",
       "minutes": 9,
       "hook": "Radiusi 1 bo‘lgan aylanada burchakni yoy bilan belgilaymiz: 90°, 180°, 270°, 360° — to‘liq aylanish. Bu sinus va kosinusni 90° dan katta burchaklarga qanday davom ettirishga imkon beradi? Birlik aylana shu savolga javob beradi.",
+      "hookRu": "На окружности радиуса 1 угол отмечают дугой: 90°, 180°, 270°, 360° — полный оборот. Как это позволяет распространить синус и косинус на углы больше 90°? Ответ даёт единичная окружность.",
       "rule": "Birlik aylanada α burchakka mos nuqtaning koordinatalari (cos α; sin α): x koordinata kosinusga, y koordinata sinusga teng. 0° → (1; 0), 90° → (0; 1), 180° → (−1; 0), 270° → (0; −1). Nuqta aylana ustida yotgani uchun sin² α + cos² α = 1.",
+      "ruleRu": "На единичной окружности точка, соответствующая углу α, имеет координаты (cos α; sin α): координата x равна косинусу, а координата y — синусу. 0° → (1; 0), 90° → (0; 1), 180° → (−1; 0), 270° → (0; −1). Поскольку точка лежит на окружности радиуса 1, выполняется sin² α + cos² α = 1.",
       "example": "1) 180° da nuqta (−1; 0), demak cos 180° = −1, sin 180° = 0. 2) 270° da nuqta (0; −1), demak cos 270° = 0, sin 270° = −1. Tekshirish: (−1)² + 0² = 1 va 0² + (−1)² = 1.",
+      "exampleRu": "1) При 180° точка имеет координаты (−1; 0), значит cos 180° = −1, sin 180° = 0. 2) При 270° точка — (0; −1), значит cos 270° = 0, sin 270° = −1. Проверка: (−1)² + 0² = 1 и 0² + (−1)² = 1.",
       "guided": "270° nuqtasini topaylik: u aylananing pastida, (0; −1). Demak sin 270° = −1, cos 270° = 0. Xato: koordinatalarni almashtirish; x har doim kosinus, y esa sinus, shuning uchun javoblar teskari chiqadi. Maslahat: choraklarni yodda tuting: I da ikkalasi musbat, II da sinus musbat, III da ikkalasi manfiy, IV da kosinus musbat.",
+      "guidedRu": "Найдём точку для 270°: она расположена в нижней части окружности, в точке (0; −1). Значит, sin 270° = −1, cos 270° = 0. Ошибка: перепутать координаты; x всегда соответствует косинусу, а y — синусу, иначе ответы получатся перевёрнутыми. Совет: запомните четверти: в I оба положительны, во II положителен синус, в III оба отрицательны, в IV положителен косинус.",
       "recall": "Birlik aylanada α ga mos nuqta (cos α; sin α); x — kosinus, y — sinus; sin² α + cos² α = 1.",
+      "recallRu": "На единичной окружности углу α соответствует точка (cos α; sin α); x — косинус, y — синус; sin² α + cos² α = 1.",
       "finish": "Birlik aylanani o‘rgandingiz, keyingi darsda asosiy trigonometrik ayniyatlarni keltirib chiqaramiz.",
+      "finishRu": "Вы изучили единичную окружность, а на следующем уроке выведем основные тригонометрические тождества.",
       "checks": [
         {
           "text": "90° burchakka birlik aylanada qaysi nuqta mos?",
-          "options": ["(0; 1)", "(1; 0)", "(0; −1)"],
+          "textRu": "Какая точка на единичной окружности соответствует углу 90°?",
+          "options": [
+            "(0; 1)",
+            "(1; 0)",
+            "(0; −1)"
+          ],
+          "optionsRu": [
+            "(0; 1)",
+            "(1; 0)",
+            "(0; −1)"
+          ],
           "correctIndex": 0,
           "explanation": "90° da x = cos 90° = 0, y = sin 90° = 1.",
+          "explanationRu": "При 90° имеем x = cos 90° = 0, y = sin 90° = 1.",
           "checkpoint": "application"
         },
         {
           "text": "cos 180° nechchi?",
-          "options": ["−1", "0", "1"],
+          "textRu": "Чему равен cos 180°?",
+          "options": [
+            "−1",
+            "0",
+            "1"
+          ],
+          "optionsRu": [
+            "−1",
+            "0",
+            "1"
+          ],
           "correctIndex": 0,
           "explanation": "180° nuqta (−1; 0), x koordinata −1.",
+          "explanationRu": "Углу 180° соответствует точка (−1; 0), её координата x равна −1.",
           "checkpoint": "application",
           "verify": "n(answer) === -1"
         },
         {
           "text": "sin 270° nechchi?",
-          "options": ["−1", "1", "0"],
+          "textRu": "Чему равен sin 270°?",
+          "options": [
+            "−1",
+            "1",
+            "0"
+          ],
+          "optionsRu": [
+            "−1",
+            "1",
+            "0"
+          ],
           "correctIndex": 0,
           "explanation": "270° nuqta (0; −1), y koordinata −1.",
+          "explanationRu": "Углу 270° соответствует точка (0; −1), её координата y равна −1.",
           "checkpoint": "application",
           "verify": "n(answer) === -1"
         },
         {
           "text": "Birlik aylanadagi nuqtaning x koordinatasi nimaga teng?",
-          "options": ["cos α", "sin α", "tan α"],
+          "textRu": "Чему равна координата x точки на единичной окружности?",
+          "options": [
+            "cos α",
+            "sin α",
+            "tan α"
+          ],
+          "optionsRu": [
+            "cos α",
+            "sin α",
+            "tan α"
+          ],
           "correctIndex": 0,
           "explanation": "Ta’rif bo‘yicha x = cos α, y = sin α.",
+          "explanationRu": "По определению x = cos α, y = sin α.",
           "checkpoint": "retrieval"
         },
         {
           "text": "Birlik aylanadagi nuqtaning y koordinatasi nimaga teng?",
-          "options": ["sin α", "cos α", "tan α"],
+          "textRu": "Чему равна координата y точки на единичной окружности?",
+          "options": [
+            "sin α",
+            "cos α",
+            "tan α"
+          ],
+          "optionsRu": [
+            "sin α",
+            "cos α",
+            "tan α"
+          ],
           "correctIndex": 0,
           "explanation": "y koordinata sinus: y = sin α.",
+          "explanationRu": "Координата y равна синусу: y = sin α.",
           "checkpoint": "retrieval"
         }
       ]
@@ -177,53 +372,117 @@
       "id": "lesson_math_trig_identities_01",
       "node": "node_math_trig_identities",
       "skill": "skill_math_trigonometry",
+      "translationSource": "ai",
       "title": "Asosiy ayniyatlar",
+      "titleRu": "Основные тригонометрические тождества",
       "summary": "sin²α + cos²α = 1 va tan α = sin α / cos α.",
+      "summaryRu": "Тождества sin²α + cos²α = 1 и tan α = sin α / cos α.",
       "minutes": 9,
       "hook": "Bir burchakning sinusi va kosinusi mustaqil emas: ularning kvadratlari yig‘indisi doim 1 ga teng. Nega bunday? Bu birlik aylanadagi Pifagor teoremasining bevosita natijasi.",
+      "hookRu": "Синус и косинус одного и того же угла не независимы: сумма их квадратов всегда равна 1. Почему так? Это прямое следствие теоремы Пифагора на единичной окружности.",
       "rule": "1) sin² α + cos² α = 1. 2) tan α = sin α / cos α (cos α ≠ 0 bo‘lganda). 3) 1 + tan² α = 1 / cos² α. O‘tkir burchakda barcha nisbatlar musbat, shuning uchun ildizdan musbat qiymat olinadi.",
+      "ruleRu": "1) sin² α + cos² α = 1. 2) tan α = sin α / cos α (при cos α ≠ 0). 3) 1 + tan² α = 1 / cos² α. Для острого угла все соотношения положительны, поэтому при извлечении корня берётся положительное значение.",
       "example": "sin α = 0,6, α o‘tkir bo‘lsin. 1) cos² α = 1 − 0,6² = 1 − 0,36 = 0,64. 2) α o‘tkir bo‘lgani uchun cos α = 0,8. 3) tan α = 0,6 / 0,8 = 0,75. Tekshirish: 0,6² + 0,8² = 0,36 + 0,64 = 1.",
+      "exampleRu": "Пусть sin α = 0,6 и угол α острый. 1) cos² α = 1 − 0,6² = 1 − 0,36 = 0,64. 2) Поскольку α острый, cos α = 0,8. 3) tan α = 0,6 / 0,8 = 0,75. Проверка: 0,6² + 0,8² = 0,36 + 0,64 = 1.",
       "guided": "cos α = 0,8 bo‘lsin. sin² α = 1 − 0,8² = 1 − 0,64 = 0,36, demak sin α = 0,6. Xato: 1 dan kosinusning o‘zini ayirish; kvadratini ayirish kerak: 1 − 0,8² to‘g‘ri, 1 − 0,8 noto‘g‘ri. Maslahat: topilgan qiymatlarni ayniyatga qo‘yib, darhol tekshiring.",
+      "guidedRu": "Пусть cos α = 0,8. Тогда sin² α = 1 − 0,8² = 1 − 0,64 = 0,36, значит sin α = 0,6. Ошибка: вычитать из 1 сам косинус вместо его квадрата; правильно 1 − 0,8², а не 1 − 0,8. Совет: сразу подставляйте найденные значения в тождество для проверки.",
       "recall": "sin² α + cos² α = 1; tan α = sin α / cos α; 1 + tan² α = 1 / cos² α.",
+      "recallRu": "Основные тождества: sin² α + cos² α = 1; tan α = sin α / cos α; 1 + tan² α = 1 / cos² α.",
       "finish": "Ayniyatlarni o‘rgandingiz, keyingi darsda sinus va kosinus grafiklarini chizamiz.",
+      "finishRu": "Вы изучили основные тождества, а на следующем уроке построим графики синуса и косинуса.",
       "checks": [
         {
           "text": "sin α = 0,6 va α o‘tkir bo‘lsa, cos α nechchi?",
-          "options": ["0,8", "0,4", "0,6"],
+          "textRu": "Если sin α = 0,6 и угол α острый, чему равен cos α?",
+          "options": [
+            "0,8",
+            "0,4",
+            "0,6"
+          ],
+          "optionsRu": [
+            "0,8",
+            "0,4",
+            "0,6"
+          ],
           "correctIndex": 0,
           "explanation": "cos α = √(1 − 0,36) = 0,8.",
+          "explanationRu": "Из основного тождества: cos α = √(1 − 0,36) = 0,8.",
           "checkpoint": "application",
           "verify": "Math.abs(n(answer) - Math.sqrt(1 - 0.36)) < 1e-9"
         },
         {
           "text": "cos α = 0,8 va α o‘tkir bo‘lsa, sin α nechchi?",
-          "options": ["0,6", "0,2", "0,8"],
+          "textRu": "Если cos α = 0,8 и угол α острый, чему равен sin α?",
+          "options": [
+            "0,6",
+            "0,2",
+            "0,8"
+          ],
+          "optionsRu": [
+            "0,6",
+            "0,2",
+            "0,8"
+          ],
           "correctIndex": 0,
           "explanation": "sin α = √(1 − 0,64) = 0,6.",
+          "explanationRu": "Из основного тождества: sin α = √(1 − 0,64) = 0,6.",
           "checkpoint": "application",
           "verify": "Math.abs(n(answer) - Math.sqrt(1 - 0.64)) < 1e-9"
         },
         {
           "text": "sin α = 0,6 va cos α = 0,8 bo‘lsa, tan α nechchi?",
-          "options": ["0,75", "1,33", "0,48"],
+          "textRu": "Если sin α = 0,6 и cos α = 0,8, чему равен tan α?",
+          "options": [
+            "0,75",
+            "1,33",
+            "0,48"
+          ],
+          "optionsRu": [
+            "0,75",
+            "1,33",
+            "0,48"
+          ],
           "correctIndex": 0,
           "explanation": "tan α = 0,6 / 0,8 = 0,75.",
+          "explanationRu": "По определению тангенса: tan α = 0,6 / 0,8 = 0,75.",
           "checkpoint": "application",
           "verify": "Math.abs(n(answer) - 0.6 / 0.8) < 1e-9"
         },
         {
           "text": "sin² α + cos² α nimaga teng?",
-          "options": ["1", "0", "2"],
+          "textRu": "Чему равна сумма sin² α + cos² α?",
+          "options": [
+            "1",
+            "0",
+            "2"
+          ],
+          "optionsRu": [
+            "1",
+            "0",
+            "2"
+          ],
           "correctIndex": 0,
           "explanation": "Birlik aylanadagi nuqta uchun x² + y² = 1.",
+          "explanationRu": "Для любой точки на единичной окружности x² + y² = 1.",
           "checkpoint": "retrieval",
           "verify": "n(answer) === 1"
         },
         {
           "text": "tan α qanday ifodalanadi?",
-          "options": ["sin α / cos α", "cos α / sin α", "1 − cos α"],
+          "textRu": "Как выражается tan α?",
+          "options": [
+            "sin α / cos α",
+            "cos α / sin α",
+            "1 − cos α"
+          ],
+          "optionsRu": [
+            "sin α / cos α",
+            "cos α / sin α",
+            "1 − cos α"
+          ],
           "correctIndex": 0,
           "explanation": "Ta’rif bo‘yicha tan α = sin α / cos α.",
+          "explanationRu": "По определению tan α = sin α / cos α.",
           "checkpoint": "retrieval"
         }
       ]
@@ -232,52 +491,116 @@
       "id": "lesson_math_trig_graphs_01",
       "node": "node_math_trig_graphs",
       "skill": "skill_math_trigonometry",
+      "translationSource": "ai",
       "title": "Sinus va kosinus grafiklari",
+      "titleRu": "Графики синуса и косинуса",
       "summary": "y = sin x va y = cos x: davr, qiymatlar sohasi.",
+      "summaryRu": "y = sin x и y = cos x: период и область значений.",
       "minutes": 9,
       "hook": "Mayatnik tebranishi, tovush to‘lqini, o‘zgaruvchan tok: barchasi davriy jarayonlar. Ularni tasvirlash uchun qaysi funksiya eng sodda? Sinus va kosinus grafiklari.",
+      "hookRu": "Колебания маятника, звуковая волна, переменный ток — всё это периодические процессы. Какие функции описывают их проще всего? Графики синуса и косинуса.",
       "rule": "y = sin x: qiymatlari [−1; 1], davri 360° (2π); sin 0° = 0, sin 90° = 1, sin 180° = 0, sin 270° = −1. y = cos x: cos 0° = 1, davri ham 360°, grafigi sinus grafigidan 90° chapga surilgan.",
+      "ruleRu": "y = sin x: область значений [−1; 1], период 360° (2π); sin 0° = 0, sin 90° = 1, sin 180° = 0, sin 270° = −1. y = cos x: cos 0° = 1, период также 360°, а график сдвинут на 90° влево относительно графика синуса.",
       "example": "1) sin 30° = 0,5 va sin 150° = 0,5: bir davr ichida bir xil qiymat ikki marta uchraydi. 2) Grafik 0° dan 90° gacha ko‘tariladi, 90° dan 270° gacha tushadi. Tekshirish: sin 270° = −1, ya’ni bu grafikning eng past nuqtasi.",
+      "exampleRu": "1) sin 30° = 0,5 и sin 150° = 0,5: на одном периоде одно и то же значение встречается дважды. 2) График возрастает от 0° до 90° и убывает от 90° до 270°. Проверка: sin 270° = −1 — это самая нижняя точка графика.",
       "guided": "y = sin x grafigi (0; 0) dan boshlanadi, y = cos x esa (0; 1) dan. Xato: ikkala grafikni bir xil deb hisoblash; ular bir-biridan 90° ga surilgan, shuning uchun bir xil nuqtalarda qiymatlari farq qiladi. Maslahat: asosiy nuqtalarni (0°, 90°, 180°, 270°) jadvalga yozib, grafikni ular orqali chizing.",
+      "guidedRu": "График y = sin x начинается в точке (0; 0), а график y = cos x — в точке (0; 1). Ошибка: считать оба графика одинаковыми; они сдвинуты друг относительно друга на 90°, поэтому в одних и тех же точках их значения различаются. Совет: составьте таблицу ключевых точек (0°, 90°, 180°, 270°) и проведите график через них.",
       "recall": "sin x davri 360°, qiymatlari [−1; 1], sin 0° = 0. cos x davri ham 360°, cos 0° = 1.",
+      "recallRu": "У sin x период 360°, область значений [−1; 1], sin 0° = 0. У cos x период тоже 360°, cos 0° = 1.",
       "finish": "Grafiklarni o‘rgandingiz, keyingi darsda eng sodda trigonometrik tenglamalarni yechamiz.",
+      "finishRu": "Вы изучили графики синуса и косинуса, а на следующем уроке научимся решать простейшие тригонометрические уравнения.",
       "checks": [
         {
           "text": "y = sin x ning eng katta qiymati nechchi?",
-          "options": ["1", "2", "180"],
+          "textRu": "Чему равно наибольшее значение функции y = sin x?",
+          "options": [
+            "1",
+            "2",
+            "180"
+          ],
+          "optionsRu": [
+            "1",
+            "2",
+            "180"
+          ],
           "correctIndex": 0,
           "explanation": "Qiymatlar sohasi [−1; 1], eng katta qiymat 1 (90° da).",
+          "explanationRu": "Область значений [−1; 1], наибольшее значение равно 1 (при 90°).",
           "checkpoint": "application",
           "verify": "n(answer) === 1"
         },
         {
           "text": "cos 0° nechchi?",
-          "options": ["1", "0", "−1"],
+          "textRu": "Чему равен cos 0°?",
+          "options": [
+            "1",
+            "0",
+            "−1"
+          ],
+          "optionsRu": [
+            "1",
+            "0",
+            "−1"
+          ],
           "correctIndex": 0,
           "explanation": "cos 0° = 1: birlik aylanada nuqta (1; 0).",
+          "explanationRu": "cos 0° = 1: на единичной окружности это точка (1; 0).",
           "checkpoint": "application",
           "verify": "n(answer) === 1"
         },
         {
           "text": "sin 270° nechchi?",
-          "options": ["−1", "0", "1"],
+          "textRu": "Чему равен sin 270°?",
+          "options": [
+            "−1",
+            "0",
+            "1"
+          ],
+          "optionsRu": [
+            "−1",
+            "0",
+            "1"
+          ],
           "correctIndex": 0,
           "explanation": "270° da nuqta (0; −1), demak sin 270° = −1.",
+          "explanationRu": "При 270° точка имеет координаты (0; −1), значит sin 270° = −1.",
           "checkpoint": "application",
           "verify": "n(answer) === -1"
         },
         {
           "text": "y = sin x funksiyaning davri nechchi?",
-          "options": ["360°", "180°", "90°"],
+          "textRu": "Чему равен период функции y = sin x?",
+          "options": [
+            "360°",
+            "180°",
+            "90°"
+          ],
+          "optionsRu": [
+            "360°",
+            "180°",
+            "90°"
+          ],
           "correctIndex": 0,
           "explanation": "Grafik 360° (2π) dan keyin to‘liq takrorlanadi.",
+          "explanationRu": "График полностью повторяется через каждые 360° (2π).",
           "checkpoint": "retrieval"
         },
         {
           "text": "y = cos x grafigi qaysi nuqtadan boshlanadi?",
-          "options": ["(0; 1)", "(0; 0)", "(1; 0)"],
+          "textRu": "Из какой точки начинается график функции y = cos x?",
+          "options": [
+            "(0; 1)",
+            "(0; 0)",
+            "(1; 0)"
+          ],
+          "optionsRu": [
+            "(0; 1)",
+            "(0; 0)",
+            "(1; 0)"
+          ],
           "correctIndex": 0,
           "explanation": "cos 0° = 1, shuning uchun grafik (0; 1) nuqtadan boshlanadi.",
+          "explanationRu": "cos 0° = 1, поэтому график начинается в точке (0; 1).",
           "checkpoint": "retrieval"
         }
       ]
@@ -286,52 +609,116 @@
       "id": "lesson_math_trig_equations_01",
       "node": "node_math_trig_equations",
       "skill": "skill_math_trigonometry",
+      "translationSource": "ai",
       "title": "Eng sodda trigonometrik tenglamalar",
+      "titleRu": "Простейшие тригонометрические уравнения",
       "summary": "sin x = a va cos x = a tenglamalarni birlik aylana orqali yechish.",
+      "summaryRu": "Решение уравнений sin x = a и cos x = a с помощью единичной окружности.",
       "minutes": 10,
       "hook": "Tebranayotgan ip qachon ma’lum balandlikka chiqadi? O‘zgaruvchan tok qachon ma’lum qiymatga yetadi? Bu savollar sin x = a yoki cos x = a ko‘rinishidagi tenglamalarga olib keladi.",
+      "hookRu": "В какой момент колеблющаяся струна достигает заданной высоты? Когда переменный ток достигает нужного значения? Эти вопросы приводят к уравнениям вида sin x = a или cos x = a.",
       "rule": "1) Tekshiring: |a| ≤ 1 bo‘lsagina yechim bor. 2) 0°–360° oralig‘ida asosiy yechimni toping. 3) Ikkinchi yechimni qo‘shing: sin x = a → x va 180° − x; cos x = a → x va 360° − x. 4) Umumiy yechim: sin x = a → x = (−1)ⁿ arcsin a + 180°n, cos x = a → x = ± arccos a + 360°k.",
+      "ruleRu": "1) Проверьте условие: решения существуют только при |a| ≤ 1. 2) Найдите основное решение на промежутке 0°–360°. 3) Добавьте второе решение: для sin x = a → x и 180° − x; для cos x = a → x и 360° − x. 4) Общее решение: для sin x = a → x = (−1)ⁿ arcsin a + 180°n, для cos x = a → x = ± arccos a + 360°k.",
       "example": "1) sin x = 0,5: asosiy yechim 30°, ikkinchisi 180° − 30° = 150°. 2) cos x = 0,5: asosiy yechim 60°, ikkinchisi 360° − 60° = 300°. Tekshirish: sin 150° = 0,5 va cos 300° = 0,5.",
+      "exampleRu": "1) sin x = 0,5: основное решение 30°, второе — 180° − 30° = 150°. 2) cos x = 0,5: основное решение 60°, второе — 360° − 60° = 300°. Проверка: sin 150° = 0,5 и cos 300° = 0,5.",
       "guided": "sin x = √2/2. 1) Tayanch burchak 45°. 2) Sinus I va II choraklarda musbat, demak x = 45° yoki 135°. Xato: faqat bitta yechim yozish; bir davr ichida odatda ikki yechim bor (sin x = ±1 holatlardan tashqari). Maslahat: yechishdan oldin har doim |a| ≤ 1 shartini tekshiring.",
+      "guidedRu": "sin x = √2/2. 1) Опорный угол равен 45°. 2) Синус положителен в I и II четвертях, значит x = 45° или 135°. Ошибка: записать только одно решение; на одном периоде обычно два решения (кроме случаев sin x = ±1). Совет: перед решением всегда проверяйте условие |a| ≤ 1.",
       "recall": "|a| > 1 bo‘lsa yechim yo‘q; sin x = a → x va 180° − x; cos x = a → x va 360° − x.",
+      "recallRu": "При |a| > 1 решений нет; для sin x = a → x и 180° − x; для cos x = a → x и 360° − x.",
       "finish": "Trigonometriya asoslarini yakunladingiz, keyingi modulda trigonometrik formulalar va amaliy masalalar davom etadi.",
+      "finishRu": "Вы завершили основы тригонометрии; в следующем модуле продолжим изучать тригонометрические формулы и прикладные задачи.",
       "checks": [
         {
           "text": "sin x = 1 tenglamaning eng kichik musbat yechimi nechchi gradus?",
-          "options": ["90", "0", "180"],
+          "textRu": "Сколько градусов составляет наименьшее положительное решение уравнения sin x = 1?",
+          "options": [
+            "90",
+            "0",
+            "180"
+          ],
+          "optionsRu": [
+            "90",
+            "0",
+            "180"
+          ],
           "correctIndex": 0,
           "explanation": "sin 90° = 1: birlik aylanada eng yuqori nuqta.",
+          "explanationRu": "sin 90° = 1: это самая верхняя точка на единичной окружности.",
           "checkpoint": "application",
           "verify": "n(answer) === 90"
         },
         {
           "text": "cos x = 0 tenglamaning 0°–360° oralig‘ida nechta yechimi bor?",
-          "options": ["2", "1", "4"],
+          "textRu": "Сколько решений имеет уравнение cos x = 0 на промежутке 0°–360°?",
+          "options": [
+            "2",
+            "1",
+            "4"
+          ],
+          "optionsRu": [
+            "2",
+            "1",
+            "4"
+          ],
           "correctIndex": 0,
           "explanation": "x = 90° va x = 270°: ikkita yechim.",
+          "explanationRu": "x = 90° и x = 270°: два решения.",
           "checkpoint": "application",
           "verify": "n(answer) === 2"
         },
         {
           "text": "sin x = 0,5 tenglamaning bitta yechimi 30°. 0°–360° oralig‘idagi ikkinchisi nechchi gradus?",
-          "options": ["150", "330", "60"],
+          "textRu": "Одно из решений уравнения sin x = 0,5 равно 30°. Сколько градусов составляет второе решение на промежутке 0°–360°?",
+          "options": [
+            "150",
+            "330",
+            "60"
+          ],
+          "optionsRu": [
+            "150",
+            "330",
+            "60"
+          ],
           "correctIndex": 0,
           "explanation": "180° − 30° = 150°: sinus II chorakda ham musbat.",
+          "explanationRu": "180° − 30° = 150°: во II четверти синус также положителен.",
           "checkpoint": "application",
           "verify": "n(answer) === 180 - 30"
         },
         {
           "text": "|a| > 1 bo‘lsa, sin x = a tenglama qanday yechiladi?",
-          "options": ["Yechimga ega emas", "Bitta yechimga ega", "Cheksiz ko‘p yechimga ega"],
+          "textRu": "Что можно сказать о решении уравнения sin x = a, если |a| > 1?",
+          "options": [
+            "Yechimga ega emas",
+            "Bitta yechimga ega",
+            "Cheksiz ko‘p yechimga ega"
+          ],
+          "optionsRu": [
+            "Не имеет решений",
+            "Имеет одно решение",
+            "Имеет бесконечно много решений"
+          ],
           "correctIndex": 0,
           "explanation": "Sinus qiymatlari [−1; 1] dan chiqmaydi, shuning uchun yechim yo‘q.",
+          "explanationRu": "Значения синуса не выходят за пределы [−1; 1], поэтому решений нет.",
           "checkpoint": "retrieval"
         },
         {
           "text": "sin x = 0 tenglamaning umumiy yechimi qanday ko‘rinishda?",
-          "options": ["180°k", "90° + 360°k", "360°k"],
+          "textRu": "Какой вид имеет общее решение уравнения sin x = 0?",
+          "options": [
+            "180°k",
+            "90° + 360°k",
+            "360°k"
+          ],
+          "optionsRu": [
+            "180°k",
+            "90° + 360°k",
+            "360°k"
+          ],
           "correctIndex": 0,
           "explanation": "Sinus 0° va 180° da nolga teng, yechimlar har 180° da takrorlanadi.",
+          "explanationRu": "Синус равен нулю при 0° и 180°, решения повторяются через каждые 180°.",
           "checkpoint": "retrieval"
         }
       ]

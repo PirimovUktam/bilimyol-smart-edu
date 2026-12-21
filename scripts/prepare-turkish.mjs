@@ -1594,43 +1594,39 @@ ON CONFLICT (id) DO UPDATE SET
 NOTIFY pgrst, 'reload schema';
 ` : ''}`;
 
-// Compute changed/new lessons vs frozen Production baseline 47692bb
+// Compute changed/new lessons vs frozen Production release commit c62950d (2026122010* already applied)
+// NEVER modify already-applied 2026121912*, 20261219140000*, 202612191401*, or 2026122010* migrations!
 let baselineLessonsById = new Map();
-try {
-  const baselineJson = execFileSync('git', ['show', '47692bb:content/turkish/published.json'], {
-    cwd: root,
-    encoding: 'utf8',
-    maxBuffer: 32 * 1024 * 1024,
-  });
-  const baselinePublished = JSON.parse(baselineJson);
-  for (const bl of baselinePublished.lessons ?? []) {
-    baselineLessonsById.set(bl.id, JSON.stringify(bl));
+for (const ref of ['c62950d', '47692bb']) {
+  try {
+    const baselineJson = execFileSync('git', ['show', `${ref}:content/turkish/published.json`], {
+      cwd: root,
+      encoding: 'utf8',
+      maxBuffer: 64 * 1024 * 1024,
+    });
+    const baselinePublished = JSON.parse(baselineJson);
+    for (const bl of baselinePublished.lessons ?? []) {
+      baselineLessonsById.set(bl.id, JSON.stringify(bl));
+    }
+    break;
+  } catch {
+    baselineLessonsById = new Map();
   }
-} catch {
-  baselineLessonsById = new Map();
 }
 
 const changedOrNewLessons = allLessons.filter(
   (l) => baselineLessonsById.get(l.id) !== JSON.stringify(l),
 );
 
-// Emit ONLY NEW expansion migrations (20261220100000_* and 2026122010MMSS_turkish_expansion_partN.sql).
-// NEVER touch already-applied 2026121912*, 20261219140000*, or 202612191401* migrations!
 const migDir = path.join(root, 'supabase', 'migrations');
 for (const existing of fs.readdirSync(migDir)) {
-  if (/^2026122010\d{4}_turkish_expansion_part\d+\.sql$/.test(existing)) {
+  if (/^202612222200\d{2}_turkish_audit_fixes_part\d+\.sql$/.test(existing)) {
     fs.rmSync(path.join(migDir, existing), { force: true });
   }
 }
 
-fs.writeFileSync(
-  path.join(migDir, '20261220100000_turkish_expansion_rpcs.sql'),
-  buildExpansionRpcsSql(),
-  'utf8',
-);
-
-// Split new/changed lessons dynamically by byte size so every migration stays strictly < 700 KB (target <= 520 KB)
-const MAX_BATCH_BYTES = 520 * 1024;
+// Split changed lessons dynamically by byte size so every additive migration stays strictly < 700 KB (target <= 500 KB)
+const MAX_BATCH_BYTES = 500 * 1024;
 const lessonBatches = [];
 let currentBatch = [];
 let currentBytes = 0;
@@ -1645,6 +1641,10 @@ for (const lesson of changedOrNewLessons) {
   currentBytes += rowBytes;
 }
 if (currentBatch.length > 0) lessonBatches.push(currentBatch);
+if (lessonBatches.length === 0) {
+  // Always emit at least 1 metadata/placement sync batch for Turkish audit fixes
+  lessonBatches.push([]);
+}
 
 // Keep roadmap + placement metadata in a dedicated final batch if appending it to the last lesson batch would approach 700 KB
 if (lessonBatches.length > 0) {
@@ -1659,24 +1659,19 @@ if (lessonBatches.length > 0) {
   }
 }
 
-// Always emit at least 1 metadata/roadmap sync batch when there are new/changed lessons or roadmap/placement changes
-if (lessonBatches.length > 0) {
-  lessonBatches.forEach((slice, idx) => {
-    const partNum = idx + 1;
-    const isLast = idx === lessonBatches.length - 1;
-    const mm = String(1 + Math.floor(idx / 60)).padStart(2, '0');
-    const ss = String(idx % 60).padStart(2, '0');
-    const stamp = `2026122010${mm}${ss}`;
-    const filename = `${stamp}_turkish_expansion_part${partNum}.sql`;
-    const sql = buildExpansionBatchSql(partNum, lessonBatches.length, slice, isLast);
-    if (Buffer.byteLength(sql, 'utf8') >= 700 * 1024) {
-      fail(`Generated migration ${filename} exceeds 700 KB (${Buffer.byteLength(sql, 'utf8')} bytes)`);
-    }
-    fs.writeFileSync(path.join(migDir, filename), sql, 'utf8');
-  });
-}
+lessonBatches.forEach((slice, idx) => {
+  const partNum = idx + 1;
+  const isLast = idx === lessonBatches.length - 1;
+  const stamp = `202612222200${String(idx).padStart(2, '0')}`;
+  const filename = `${stamp}_turkish_audit_fixes_part${partNum}.sql`;
+  const sql = buildExpansionBatchSql(partNum, lessonBatches.length, slice, isLast);
+  if (Buffer.byteLength(sql, 'utf8') >= 700 * 1024) {
+    fail(`Generated migration ${filename} exceeds 700 KB (${Buffer.byteLength(sql, 'utf8')} bytes)`);
+  }
+  fs.writeFileSync(path.join(migDir, filename), sql, 'utf8');
+});
 
 const assessmentCount = allLessons.filter((l) => isCheckpointOrMockId(l.id)).length;
 console.log(
-  `Turk tili tizimi kompilyatsiya qilindi: ${modules.length} modul, ${allLessons.length} ta dars (${allLessons.length - assessmentCount} o‘quv + ${assessmentCount} daraja/TYS sinovi), ${flashcardEntries.length} ta flashcard, ${placementQuestions.length} ta diagnostika savoli (jami ${seenQuestionIds.size} ta noyob savol), ${dartParts.length} ta Dart part, ${lessonBatches.length} ta expansion SQL batch (${changedOrNewLessons.length} ta yangi/yangilangan dars).`,
+  `Turk tili tizimi kompilyatsiya qilindi: ${modules.length} modul, ${allLessons.length} ta dars (${allLessons.length - assessmentCount} o‘quv + ${assessmentCount} daraja/TYS sinovi), ${flashcardEntries.length} ta flashcard, ${placementQuestions.length} ta diagnostika savoli (jami ${seenQuestionIds.size} ta noyob savol), ${dartParts.length} ta Dart part, ${lessonBatches.length} ta additive audit SQL batch (${changedOrNewLessons.length} ta yangilangan dars).`,
 );
