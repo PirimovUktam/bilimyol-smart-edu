@@ -18,7 +18,9 @@ interface AuthoredPhysicsQuestion {
   tier: PhysicsAssessmentTier;
   difficulty: 'easy' | 'medium' | 'hard';
   prompt: string;
+  promptRu?: string;
   options: string[];
+  optionsRu?: string[];
   correctIndex: number;
   explanations: string[];
   explanationsRu?: string[];
@@ -26,40 +28,70 @@ interface AuthoredPhysicsQuestion {
 
 interface AuthoredPhysicsLesson {
   id: string;
+  translationSource?: 'ai' | 'human';
   title: string;
+  titleRu?: string;
   description: string;
+  descriptionRu?: string;
   estimatedMinutes: number;
   prerequisites: string[];
   nextLessonId: string | null;
   priorKnowledge: string[];
+  priorKnowledgeRu?: string[];
   objectives: string[];
+  objectivesRu?: string[];
   phenomenon: string;
+  phenomenonRu?: string;
   explanation: string[];
+  explanationRu?: string[];
   lawOriginAndLimits: string;
-  terms: PhysicsLessonContent['terms'];
+  lawOriginAndLimitsRu?: string;
+  terms: Array<PhysicsLessonContent['terms'][number] & { meaningRu?: string }>;
   formula: {
     latex: string;
     description: string;
-    variables: { symbol: string; meaning: string }[];
+    descriptionRu?: string;
+    variables: { symbol: string; meaning: string; meaningRu?: string }[];
   };
-  workedExamples: PhysicsWorkedExample[];
-  visual: PhysicsVisual;
-  lab: PhysicsLabConfig;
+  workedExamples: Array<
+    PhysicsWorkedExample & {
+      titleRu?: string;
+      problemRu?: string;
+      givenRu?: string;
+      solutionStepsRu?: string[];
+      answerRu?: string;
+    }
+  >;
+  visual: PhysicsVisual & { titleRu?: string; captionRu?: string };
+  lab: PhysicsLabConfig & { titleRu?: string; goalRu?: string };
   graphAnalysis: string;
-  practicalActivity: PhysicsPracticalActivity;
+  graphAnalysisRu?: string;
+  practicalActivity: PhysicsPracticalActivity & {
+    titleRu?: string;
+    goalRu?: string;
+    safetyRulesRu?: string[];
+    stepsRu?: string[];
+    expectedOutcomeRu?: string;
+  };
   commonMistakes: string[];
+  commonMistakesRu?: string[];
   flashcards: LessonFlashcard[];
   quiz: AuthoredPhysicsQuestion[];
   reinforcement: AuthoredPhysicsQuestion;
   summary: string[];
+  summaryRu?: string[];
   nextStepBridge: string;
+  nextStepBridgeRu?: string;
 }
 
 interface AuthoredPhysicsAssessment {
   id: string;
   kind: 'unit_checkpoint' | 'level_assessment';
+  translationSource?: 'ai' | 'human';
   title: string;
+  titleRu?: string;
   description: string;
+  descriptionRu?: string;
   requiredScore: number;
   estimatedMinutes: number;
   questions: AuthoredPhysicsQuestion[];
@@ -68,7 +100,9 @@ interface AuthoredPhysicsAssessment {
 interface AuthoredPhysicsModule {
   id: string;
   title: string;
+  titleRu?: string;
   description: string;
+  descriptionRu?: string;
   assessment: AuthoredPhysicsAssessment;
   lessons: AuthoredPhysicsLesson[];
 }
@@ -110,7 +144,9 @@ function questionFrom(
     skillId,
     ...(skillDomain ? { skillDomain } : {}),
     text: q.prompt,
+    ...(q.promptRu ? { textRu: q.promptRu } : {}),
     options: q.options,
+    ...(q.optionsRu && q.optionsRu.length === q.options.length ? { optionsRu: q.optionsRu } : {}),
     correctIndex: q.correctIndex,
     difficulty: q.difficulty,
     physicsTier: q.tier,
@@ -165,6 +201,15 @@ const teachingLessons: Record<string, Lesson> = Object.fromEntries(
         )
         .join('\n\n');
 
+      const workedTextRu = lesson.workedExamples
+        .map(
+          (we) =>
+            `${we.titleRu ?? we.title}\nУсловие: ${we.problemRu ?? we.problem}\nДано: ${we.givenRu ?? we.given}\n${(we.solutionStepsRu ?? we.solutionSteps)
+              .map((s, idx) => `${idx + 1}) ${s}`)
+              .join('\n')}\nОтвет: ${we.answerRu ?? we.resultText ?? we.answer}`,
+        )
+        .join('\n\n');
+
       // Note: provenance is intentionally omitted from physicsContent so external bibliography is never rendered in learner UI.
       const physicsContent: PhysicsLessonContent = {
         moduleId: moduleData.id,
@@ -192,28 +237,53 @@ const teachingLessons: Record<string, Lesson> = Object.fromEntries(
         moduleId: moduleData.id,
         prerequisites: lesson.prerequisites,
         title: lesson.title,
+        ...(lesson.titleRu ? { titleRu: lesson.titleRu } : {}),
         estimatedMinutes: lesson.estimatedMinutes,
         summary: lesson.description,
+        ...(lesson.descriptionRu ? { summaryRu: lesson.descriptionRu } : {}),
+        translationSource: lesson.translationSource ?? 'ai',
         steps: [
           makeStep('concept', '1. Fizik hodisa va dars maqsadi', lesson.phenomenon, {
+            titleRu: '1. Физическое явление и цель урока',
             subtitle: `Tayanch bilimlar: ${lesson.priorKnowledge.join(' · ')}`,
+            subtitleRu: `Опорные знания: ${(lesson.priorKnowledgeRu ?? lesson.priorKnowledge).join(' · ')}`,
+            ...(lesson.phenomenonRu ? { contentRu: lesson.phenomenonRu } : {}),
             highlightNotes: lesson.objectives,
+            ...(lesson.objectivesRu ? { highlightNotesRu: lesson.objectivesRu } : {}),
           }),
           makeStep('visual_example', `2. Fizik model: ${lesson.visual.title}`, lesson.visual.caption, {
+            titleRu: `2. Физическая модель: ${lesson.visual.titleRu ?? lesson.visual.title}`,
+            ...(lesson.visual.captionRu ? { contentRu: lesson.visual.captionRu } : {}),
             physicsVisual: lesson.visual,
           }),
-          makeStep('concept', '3. Sodda va chuqur ilmiy tushuntirish', lesson.explanation.join('\n\n')),
+          makeStep('concept', '3. Sodda va chuqur ilmiy tushuntirish', lesson.explanation.join('\n\n'), {
+            titleRu: '3. Понятное и глубокое научное объяснение',
+            ...(lesson.explanationRu ? { contentRu: lesson.explanationRu.join('\n\n') } : {}),
+          }),
           makeStep('concept', '4. Qonunning kelib chiqishi, chegarasi va atamalar', lesson.lawOriginAndLimits, {
+            titleRu: '4. Происхождение закона, границы применимости и термины',
+            ...(lesson.lawOriginAndLimitsRu ? { contentRu: lesson.lawOriginAndLimitsRu } : {}),
             highlightNotes: lesson.terms.map(
               (t) =>
                 `${t.term}${t.symbol ? ` (${t.symbol})` : ''}${t.siUnit ? ` [${t.siUnit}]` : ''}: ${t.meaning} · EN: ${t.en} · RU: ${t.ru}`,
             ),
+            highlightNotesRu: lesson.terms.map(
+              (t) =>
+                `${t.ru}${t.symbol ? ` (${t.symbol})` : ''}${t.siUnit ? ` [${t.siUnit}]` : ''}: ${t.meaningRu ?? t.meaning} · EN: ${t.en}`,
+            ),
           }),
           makeStep('formula', '5. Formulalar, kattaliklar va SI birliklari', lesson.formula.description, {
+            titleRu: '5. Формулы, величины и единицы СИ',
+            ...(lesson.formula.descriptionRu ? { contentRu: lesson.formula.descriptionRu } : {}),
             formulaData: lesson.formula,
           }),
-          makeStep('concept', '6. Bosqichma-bosqich yechilgan masalalar', workedText),
+          makeStep('concept', '6. Bosqichma-bosqich yechilgan masalalar', workedText, {
+            titleRu: '6. Пошаговые примеры решений',
+            contentRu: workedTextRu,
+          }),
           makeStep('visual_example', `7. Virtual laboratoriya: ${lesson.lab.title}`, lesson.lab.goal, {
+            titleRu: `7. Виртуальная лаборатория: ${lesson.lab.titleRu ?? lesson.lab.title}`,
+            ...(lesson.lab.goalRu ? { contentRu: lesson.lab.goalRu } : {}),
             physicsLab: lesson.lab,
           }),
           makeStep(
@@ -221,10 +291,19 @@ const teachingLessons: Record<string, Lesson> = Object.fromEntries(
             '8. Grafik tahlil va amaliy tadqiqot',
             `${lesson.graphAnalysis}\n\nAmaliy o‘rganish — ${lesson.practicalActivity.title}: ${lesson.practicalActivity.goal}`,
             {
+              titleRu: '8. Графический анализ и практическое исследование',
+              contentRu: `${lesson.graphAnalysisRu ?? lesson.graphAnalysis}\n\nПрактика — ${lesson.practicalActivity.titleRu ?? lesson.practicalActivity.title}: ${lesson.practicalActivity.goalRu ?? lesson.practicalActivity.goal}`,
               highlightNotes: [
                 ...lesson.practicalActivity.safetyRules.map((r) => `Xavfsizlik: ${r}`),
                 ...lesson.practicalActivity.steps,
                 `Kutilayotgan natija: ${lesson.practicalActivity.expectedOutcome}`,
+              ],
+              highlightNotesRu: [
+                ...(lesson.practicalActivity.safetyRulesRu ?? lesson.practicalActivity.safetyRules).map(
+                  (r) => `Безопасность: ${r}`,
+                ),
+                ...(lesson.practicalActivity.stepsRu ?? lesson.practicalActivity.steps),
+                `Ожидаемый результат: ${lesson.practicalActivity.expectedOutcomeRu ?? lesson.practicalActivity.expectedOutcome}`,
               ],
             },
           ),
@@ -232,13 +311,22 @@ const teachingLessons: Record<string, Lesson> = Object.fromEntries(
             'concept',
             '9. Tipik xatolar va noto‘g‘ri tasavvurlar',
             'Masalalar yechish va Milliy sertifikat sinovlarida o‘quvchilar eng ko‘p yo‘l qo‘yadigan xatolarni diqqat bilan ko‘rib chiqing:',
-            { highlightNotes: lesson.commonMistakes },
+            {
+              titleRu: '9. Типичные ошибки и заблуждения',
+              contentRu:
+                'Внимательно разберите ошибки, которые чаще всего встречаются при решении задач и на экзаменах:',
+              highlightNotes: lesson.commonMistakes,
+              ...(lesson.commonMistakesRu ? { highlightNotesRu: lesson.commonMistakesRu } : {}),
+            },
           ),
           makeStep(
             'interactive_question',
             `10. Mustahkamlash mashqlari — amaliy mashq (${PHYSICS_TIER_LABELS[reinforcementExercise.physicsTier ?? 'beginner'].uz})`,
             'Asosiy fizik qonun va SI birliklarini qo‘llab mustahkamlash mashqini yeching. Javobdan keyin to‘liq yechim izohini tahlil qiling.',
             {
+              titleRu: `10. Закрепление — практическая задача (${PHYSICS_TIER_LABELS[reinforcementExercise.physicsTier ?? 'beginner'].ru})`,
+              contentRu:
+                'Решите задачу на закрепление, применяя физический закон и единицы СИ. После ответа разберите пояснение.',
               masteryCheckpoint: 'retrieval',
               interactiveQuestion: reinforcementExercise,
             },
@@ -247,7 +335,11 @@ const teachingLessons: Record<string, Lesson> = Object.fromEntries(
             'flashcard',
             '11. Flashcardlar — faol xotira mashqi',
             'Kartochkalarni aylantirib asosiy fizik qonunlar, formulalar va birliklarni eslab qoling.',
-            { flashcards: lesson.flashcards },
+            {
+              titleRu: '11. Карточки — активное повторение',
+              contentRu: 'Переворачивайте карточки, чтобы запомнить основные законы, формулы и единицы СИ.',
+              flashcards: lesson.flashcards,
+            },
           ),
           ...quiz.map((question, qIndex) =>
             makeStep(
@@ -255,6 +347,8 @@ const teachingLessons: Record<string, Lesson> = Object.fromEntries(
               `${12 + qIndex}. Bilim tekshiruvi (${PHYSICS_TIER_LABELS[question.physicsTier ?? 'beginner'].uz})`,
               'Masalani SI birliklarida tahlil qilib to‘g‘ri javobni belgilang. Har bir javobdan keyin fizik yechim izohini ko‘rib chiqing.',
               {
+                titleRu: `${12 + qIndex}. Проверка знаний (${PHYSICS_TIER_LABELS[question.physicsTier ?? 'beginner'].ru})`,
+                contentRu: 'Проанализируйте задачу в единицах СИ и выберите правильный ответ.',
                 masteryCheckpoint: qIndex >= 3 ? 'application' : 'retrieval',
                 interactiveQuestion: question,
               },
@@ -264,7 +358,12 @@ const teachingLessons: Record<string, Lesson> = Object.fromEntries(
             'concept',
             '17. Yakuniy xulosa va keyingi qadam',
             `${lesson.summary.join('\n\n')}\n\nKeyingi qadam: ${lesson.nextStepBridge}`,
-            { highlightNotes: lesson.objectives },
+            {
+              titleRu: '17. Итог и следующий шаг',
+              contentRu: `${(lesson.summaryRu ?? lesson.summary).join('\n\n')}\n\nСледующий шаг: ${lesson.nextStepBridgeRu ?? lesson.nextStepBridge}`,
+              highlightNotes: lesson.objectives,
+              ...(lesson.objectivesRu ? { highlightNotesRu: lesson.objectivesRu } : {}),
+            },
           ),
         ],
         reinforcementExercise,
@@ -333,13 +432,20 @@ function buildAssessmentLesson(
     moduleId,
     prerequisites: [],
     title: assessment.title,
+    ...(assessment.titleRu ? { titleRu: assessment.titleRu } : {}),
     estimatedMinutes: assessment.estimatedMinutes,
     summary: assessment.description,
+    ...(assessment.descriptionRu ? { summaryRu: assessment.descriptionRu } : {}),
+    translationSource: assessment.translationSource ?? 'ai',
     steps: [
       makeStep(
         'concept',
         'Sinov yo‘riqnomasi va Milliy sertifikat mezonlari',
         `${assessment.description}\n\nStandart doimiylar (agar savolda boshqacha aytilmagan bo‘lsa): g = 10 m/s², c = 3·10⁸ m/s, R = 8,31 J/(mol·K). Muvaffaqiyatli o‘tish uchun kamida ${assessment.requiredScore}% savolga to‘g‘ri javob bering.`,
+        {
+          titleRu: 'Инструкция и критерии экзамена',
+          contentRu: `${assessment.descriptionRu ?? assessment.description}\n\nСтандартные константы: g = 10 м/с², c = 3·10⁸ м/с, R = 8,31 Дж/(моль·К). Проходной порог: ${assessment.requiredScore}%.`,
+        },
       ),
       ...quiz.map((question, idx) =>
         makeStep(
@@ -347,6 +453,8 @@ function buildAssessmentLesson(
           `${idx + 1}-savol (${PHYSICS_TIER_LABELS[question.physicsTier ?? 'national_certificate'].uz})`,
           'Shartni va o‘lchov birliklarini tekshirib javobni tanlang.',
           {
+            titleRu: `Вопрос ${idx + 1} (${PHYSICS_TIER_LABELS[question.physicsTier ?? 'national_certificate'].ru})`,
+            contentRu: 'Проверьте условие и единицы измерения, затем выберите правильный ответ.',
             masteryCheckpoint: 'application',
             interactiveQuestion: question,
           },
@@ -356,6 +464,11 @@ function buildAssessmentLesson(
         'concept',
         'Sinov yakuni va xatolar tahlili',
         'Barcha javob izohlarini ko‘zdan kechiring. Agar natija 80% dan past bo‘lsa, tegishli dars va virtual laboratoriyani qayta ishlab sinovni qayta topshiring.',
+        {
+          titleRu: 'Итоги проверки и разбор ошибок',
+          contentRu:
+            'Просмотрите пояснения ко всем ответам. Если результат ниже 80%, повторите соответствующие уроки и виртуальные лаборатории.',
+        },
       ),
     ],
     reinforcementExercise: quiz[0],
@@ -401,8 +514,11 @@ for (const [moduleIndex, moduleData] of authored.modules.entries()) {
       skillId,
       moduleId: moduleData.id,
       moduleTitle: moduleData.title,
+      ...(moduleData.titleRu ? { moduleTitleRu: moduleData.titleRu } : {}),
       title: lesson.title,
+      ...(lesson.titleRu ? { titleRu: lesson.titleRu } : {}),
       description: lesson.description,
+      ...(lesson.descriptionRu ? { descriptionRu: lesson.descriptionRu } : {}),
       canDoObjective: lesson.objectives.join(' '),
       prerequisites: previousPhysicsNodeId ? [previousPhysicsNodeId] : [],
       requiredScore: 80,

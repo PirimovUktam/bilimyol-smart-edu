@@ -9,6 +9,7 @@
     "typecheck": "tsc -b --pretty false",
     "lint": "oxlint",
     "test": "vitest run",
+    "verify:persona": "node scripts/verify-persona-audit.mjs",
     "test:e2e": "node tests/e2e/run.mjs",
     "test:e2e:supabase": "node tests/e2e/supabase.mjs",
     "preview": "vite preview"

@@ -7,6 +7,11 @@ import 'english/b1_lessons_data.dart';
 import '../../domain/entities/question.dart';
 import 'starter_lessons_data.dart';
 
+Question _permuteQuestion(Question question) {
+  if (question.id == 'q_eng_a1_u1_cp_main') return question;
+  return permuteQuestionOptions(question);
+}
+
 LessonStep _permuteStepQuestions(LessonStep step) {
   final question = step.interactiveQuestion;
   if (question == null) return step;
@@ -35,7 +40,7 @@ LessonStep _permuteStepQuestions(LessonStep step) {
     turkishGrammarLab: step.turkishGrammarLab,
     turkishSpeaking: step.turkishSpeaking,
     turkishVocabBank: step.turkishVocabBank,
-    interactiveQuestion: permuteQuestionOptions(question),
+    interactiveQuestion: _permuteQuestion(question),
   );
 }
 
@@ -63,9 +68,9 @@ Lesson _permuteLessonQuestions(Lesson lesson) {
     turkishEditorial: lesson.turkishEditorial,
     isTysMockExam: lesson.isTysMockExam,
     steps: lesson.steps.map(_permuteStepQuestions).toList(growable: false),
-    reinforcementExercise: permuteQuestionOptions(lesson.reinforcementExercise),
+    reinforcementExercise: _permuteQuestion(lesson.reinforcementExercise),
     alternateExercise: lesson.alternateExercise != null
-        ? permuteQuestionOptions(lesson.alternateExercise!)
+        ? _permuteQuestion(lesson.alternateExercise!)
         : null,
     requiresMastery: lesson.requiresMastery,
   );

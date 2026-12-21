@@ -6,7 +6,9 @@ import type { Question } from '@/domain/entities/Question';
 interface AuthoredQuestion {
   id: string;
   prompt: string;
+  promptRu?: string;
   options: string[];
+  optionsRu?: string[];
   correctIndex: number;
   explanations: string[];
   explanationsRu?: string[];
@@ -14,22 +16,32 @@ interface AuthoredQuestion {
 
 interface AuthoredLesson {
   id: string;
+  translationSource?: 'ai' | 'human';
   title: string;
+  titleRu?: string;
   description: string;
+  descriptionRu?: string;
   estimatedMinutes: number;
   objectives: string[];
+  objectivesRu?: string[];
   introduction: string;
+  introductionRu?: string;
   explanation: string[];
-  terms: ComputerLessonContent['terms'];
-  demonstration: { action: string; detail: string; en: string; ru: string }[];
-  visual: NonNullable<Lesson['steps'][number]['computerVisual']>;
-  activity: NonNullable<Lesson['steps'][number]['computerActivity']>;
+  explanationRu?: string[];
+  terms: Array<ComputerLessonContent['terms'][number] & { meaningRu?: string }>;
+  demonstration: { action: string; actionRu?: string; detail: string; detailRu?: string; en: string; ru: string }[];
+  visual: NonNullable<Lesson['steps'][number]['computerVisual']> & { titleRu?: string; captionRu?: string };
+  activity: NonNullable<Lesson['steps'][number]['computerActivity']> & { goalRu?: string };
   examples: string[];
-  assignment: ComputerLessonContent['assignment'];
+  examplesRu?: string[];
+  assignment: ComputerLessonContent['assignment'] & { instructionsRu?: string[]; criteriaRu?: string[] };
   quiz: AuthoredQuestion[];
   summary: string[];
+  summaryRu?: string[];
   commonMistakes: string[];
+  commonMistakesRu?: string[];
   reminder: string;
+  reminderRu?: string;
   sources: string[];
   prerequisites: string[];
 }
@@ -37,7 +49,9 @@ interface AuthoredLesson {
 interface AuthoredModule {
   id: string;
   title: string;
+  titleRu?: string;
   description: string;
+  descriptionRu?: string;
   assessment: AuthoredAssessment;
   lessons: AuthoredLesson[];
 }
@@ -45,8 +59,11 @@ interface AuthoredModule {
 interface AuthoredAssessment {
   id: string;
   kind: 'unit_checkpoint' | 'level_assessment';
+  translationSource?: 'ai' | 'human';
   title: string;
+  titleRu?: string;
   description: string;
+  descriptionRu?: string;
   requiredScore: number;
   estimatedMinutes: number;
   questions: AuthoredQuestion[];
@@ -74,7 +91,11 @@ const questionFrom = (lessonId: string, skillId: string, authoredQuestion: Autho
   courseId: authored.course.id,
   skillId,
   text: authoredQuestion.prompt,
+  ...(authoredQuestion.promptRu ? { textRu: authoredQuestion.promptRu } : {}),
   options: authoredQuestion.options,
+  ...(authoredQuestion.optionsRu && authoredQuestion.optionsRu.length === authoredQuestion.options.length
+    ? { optionsRu: authoredQuestion.optionsRu }
+    : {}),
   correctIndex: authoredQuestion.correctIndex,
   difficulty: 'easy',
   explanation: authoredQuestion.explanations[authoredQuestion.correctIndex],
@@ -127,22 +148,67 @@ const teachingLessons: Record<string, Lesson> = Object.fromEntries(
       moduleId: module.id,
       prerequisites: lesson.prerequisites,
       title: lesson.title,
+      ...(lesson.titleRu ? { titleRu: lesson.titleRu } : {}),
       estimatedMinutes: lesson.estimatedMinutes,
       summary: lesson.description,
+      ...(lesson.descriptionRu ? { summaryRu: lesson.descriptionRu } : {}),
+      translationSource: lesson.translationSource ?? 'ai',
       steps: [
-        makeStep('concept', 'Kirish va maqsad', lesson.introduction, { highlightNotes: lesson.objectives }),
-        ...lesson.explanation.map((paragraph, index) => makeStep('concept', `Asosiy tushuncha ${index + 1}`, paragraph)),
+        makeStep('concept', 'Kirish va maqsad', lesson.introduction, {
+          titleRu: 'Введение и цель',
+          ...(lesson.introductionRu ? { contentRu: lesson.introductionRu } : {}),
+          highlightNotes: lesson.objectives,
+          ...(lesson.objectivesRu ? { highlightNotesRu: lesson.objectivesRu } : {}),
+        }),
+        ...lesson.explanation.map((paragraph, index) =>
+          makeStep('concept', `Asosiy tushuncha ${index + 1}`, paragraph, {
+            titleRu: `Основная тема ${index + 1}`,
+            ...(lesson.explanationRu?.[index] ? { contentRu: lesson.explanationRu[index] } : {}),
+          }),
+        ),
         makeStep('concept', 'Muhim atamalar', 'Har bir yangi so‘zni o‘zingiz biladigan buyum yoki vazifa bilan bog‘lang.', {
+          titleRu: 'Важные термины',
+          contentRu: 'Свяжите каждый новый термин со знакомым предметом или действием.',
           highlightNotes: lesson.terms.map((term) => `${term.term}: ${term.meaning} · EN: ${term.en} · RU: ${term.ru}`),
+          highlightNotesRu: lesson.terms.map((term) => `${term.ru}: ${term.meaningRu ?? term.meaning} · EN: ${term.en}`),
         }),
         makeStep('visual_example', 'Birga bajaramiz', 'Qadamlarni sekin bajaring. Tugma nomlari inglizcha va ruscha Windows’da boshqacha ko‘rinishi mumkin.', {
+          titleRu: 'Выполняем вместе',
+          contentRu: 'Выполняйте шаги последовательно. Названия кнопок зависят от языка интерфейса Windows.',
           highlightNotes: lesson.demonstration.map((step, index) => `${index + 1}. ${step.action}: ${step.detail} · ${step.en} · ${step.ru}`),
+          highlightNotesRu: lesson.demonstration.map((step, index) => `${index + 1}. ${step.actionRu ?? step.action}: ${step.detailRu ?? step.detail} · ${step.en} · ${step.ru}`),
         }),
-        makeStep('visual_example', lesson.visual.title, lesson.visual.caption, { computerVisual: lesson.visual }),
-        makeStep('visual_example', 'Amaliy simulyatsiya', lesson.activity.goal, { computerActivity: lesson.activity }),
-        ...quiz.map((question) => makeStep('interactive_question', 'Bilimingizni tekshiring', 'Javobni tanlang. Xato javobdan keyin izohni o‘qib, qayta urinib ko‘ring.', { interactiveQuestion: question })),
-        makeStep('visual_example', 'Amaliy topshiriq', lesson.assignment.instructions.join('\n'), { highlightNotes: lesson.assignment.criteria }),
-        makeStep('concept', 'Xulosa va keyingi qadam', [...lesson.summary, `Ko‘p uchraydigan xato: ${lesson.commonMistakes.join(' ')}`, `Eslatma: ${lesson.reminder}`].join('\n'), { highlightNotes: lesson.examples }),
+        makeStep('visual_example', lesson.visual.title, lesson.visual.caption, {
+          ...(lesson.visual.titleRu ? { titleRu: lesson.visual.titleRu } : {}),
+          ...(lesson.visual.captionRu ? { contentRu: lesson.visual.captionRu } : {}),
+          computerVisual: lesson.visual,
+        }),
+        makeStep('visual_example', 'Amaliy simulyatsiya', lesson.activity.goal, {
+          titleRu: 'Практическая симуляция',
+          ...(lesson.activity.goalRu ? { contentRu: lesson.activity.goalRu } : {}),
+          computerActivity: lesson.activity,
+        }),
+        ...quiz.map((question) => makeStep('interactive_question', 'Bilimingizni tekshiring', 'Javobni tanlang. Xato javobdan keyin izohni o‘qib, qayta urinib ko‘ring.', {
+          titleRu: 'Проверьте свои знания',
+          contentRu: 'Выберите правильный вариант. При ошибке прочитайте пояснение и попробуйте снова.',
+          interactiveQuestion: question,
+        })),
+        makeStep('visual_example', 'Amaliy topshiriq', lesson.assignment.instructions.join('\n'), {
+          titleRu: 'Практическое задание',
+          ...(lesson.assignment.instructionsRu ? { contentRu: lesson.assignment.instructionsRu.join('\n') } : {}),
+          highlightNotes: lesson.assignment.criteria,
+          ...(lesson.assignment.criteriaRu ? { highlightNotesRu: lesson.assignment.criteriaRu } : {}),
+        }),
+        makeStep('concept', 'Xulosa va keyingi qadam', [...lesson.summary, `Ko‘p uchraydigan xato: ${lesson.commonMistakes.join(' ')}`, `Eslatma: ${lesson.reminder}`].join('\n'), {
+          titleRu: 'Итог и следующий шаг',
+          contentRu: [
+            ...(lesson.summaryRu ?? lesson.summary),
+            `Частая ошибка: ${(lesson.commonMistakesRu ?? lesson.commonMistakes).join(' ')}`,
+            `Памятка: ${lesson.reminderRu ?? lesson.reminder}`,
+          ].join('\n'),
+          highlightNotes: lesson.examples,
+          ...(lesson.examplesRu ? { highlightNotesRu: lesson.examplesRu } : {}),
+        }),
       ],
       reinforcementExercise: quiz[0],
       computerContent,
@@ -184,12 +250,25 @@ function assessmentLesson(
     moduleId,
     prerequisites: [],
     title: assessment.title,
+    ...(assessment.titleRu ? { titleRu: assessment.titleRu } : {}),
     estimatedMinutes: assessment.estimatedMinutes,
     summary: assessment.description,
+    ...(assessment.descriptionRu ? { summaryRu: assessment.descriptionRu } : {}),
+    translationSource: assessment.translationSource ?? 'ai',
     steps: [
-      makeStep('concept', 'Baholash maqsadi', `${assessment.description} Barcha savollarga javob bering; kamida ${assessment.requiredScore}% to‘g‘ri javob kerak.`),
-      ...quiz.map((question) => makeStep('interactive_question', 'Amaliy baholash', 'Vaziyatni o‘qing, eng xavfsiz va to‘g‘ri amalni tanlang. Xato javob izohini o‘qib, qayta urinishingiz mumkin.', { interactiveQuestion: question })),
-      makeStep('concept', 'Baholash yakuni', 'Natijani ko‘rib chiqing. O‘tish chegarasiga yetmasangiz, modul darslarini takrorlab, baholashni qayta topshiring.'),
+      makeStep('concept', 'Baholash maqsadi', `${assessment.description} Barcha savollarga javob bering; kamida ${assessment.requiredScore}% to‘g‘ri javob kerak.`, {
+        titleRu: 'Цель проверки',
+        contentRu: `${assessment.descriptionRu ?? assessment.description} Ответьте на все вопросы; проходной порог — ${assessment.requiredScore}%.`,
+      }),
+      ...quiz.map((question) => makeStep('interactive_question', 'Amaliy baholash', 'Vaziyatni o‘qing, eng xavfsiz va to‘g‘ri amalni tanlang. Xato javob izohini o‘qib, qayta urinishingiz mumkin.', {
+        titleRu: 'Практическая проверка',
+        contentRu: 'Прочитайте ситуацию и выберите наиболее безопасное и правильное действие.',
+        interactiveQuestion: question,
+      })),
+      makeStep('concept', 'Baholash yakuni', 'Natijani ko‘rib chiqing. O‘tish chegarasiga yetmasangiz, modul darslarini takrorlab, baholashni qayta topshiring.', {
+        titleRu: 'Итог проверки',
+        contentRu: 'Просмотрите результат. Если проходной порог не достигнут, повторите уроки модуля и пройдите проверку снова.',
+      }),
     ],
     reinforcementExercise: quiz[0],
     computerContent,
@@ -232,8 +311,11 @@ for (const [moduleIndex, module] of authored.modules.entries()) {
       skillId,
       moduleId: module.id,
       moduleTitle: module.title,
+      ...(module.titleRu ? { moduleTitleRu: module.titleRu } : {}),
       title: lesson.title,
+      ...(lesson.titleRu ? { titleRu: lesson.titleRu } : {}),
       description: lesson.description,
+      ...(lesson.descriptionRu ? { descriptionRu: lesson.descriptionRu } : {}),
       canDoObjective: lesson.objectives.join(' '),
       prerequisites: previousComputerNodeId ? [previousComputerNodeId] : [],
       requiredScore: 80,

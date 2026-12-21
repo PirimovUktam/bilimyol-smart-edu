@@ -2540,7 +2540,7 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
         canonLessons: canonicalA1.lessons,
         webRawMap: ENGLISH_A1_LESSONS,
         dartRawMap: dartA1LessonsMap,
-        seedPermutedInDart: false,
+        seedPermutedInDart: true,
       },
       {
         level: 'A2',
@@ -2585,7 +2585,7 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
         expect(webLesson).toEqual(canonLesson);
         expect(dartRawLesson).toEqual(canonLesson);
 
-        // Runtime seedLessons parity: A1 unpermuted on Dart; A2/B1 identically permuted on Web & Dart
+        // Runtime seedLessons parity: A1, A2, and B1 identically permuted on Web & Dart
         if (bucket.seedPermutedInDart) {
           expect(dartSeedLesson).toEqual(normWebSeed);
         } else {
@@ -2769,7 +2769,8 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
         webRawQuestions: ENGLISH_A1_QUESTIONS,
         dartRawMap: dartA1LessonsMap,
         expectedCount: 42,
-        seedPermutedInDart: false,
+        seedPermutedInDart: true,
+        rawCorrectIndexAlwaysZero: false,
       },
       {
         level: 'A2',
@@ -2778,6 +2779,7 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
         dartRawMap: dartA2LessonsMap,
         expectedCount: 27,
         seedPermutedInDart: true,
+        rawCorrectIndexAlwaysZero: true,
       },
       {
         level: 'B1',
@@ -2786,6 +2788,7 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
         dartRawMap: dartB1LessonsMap,
         expectedCount: 29,
         seedPermutedInDart: true,
+        rawCorrectIndexAlwaysZero: true,
       },
     ];
 
@@ -2858,7 +2861,7 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
           }
         });
       } else {
-        // A2 & B1: raw correctIndex === 0, Web SEED_LESSONS === Dart seedLessons 1:1
+        // A1, A2 & B1: Web SEED_LESSONS === Dart seedLessons 1:1 (A1 keeps q_eng_a1_u1_cp_main unpermuted)
         const distinctPermutedIndices = new Set<number>();
         expect(webSeedQuestions).toEqual(dartSeedQuestions);
         expect(webSeedQuestions).toHaveLength(spec.expectedCount);
@@ -2866,8 +2869,18 @@ describe('EnglishCurriculumParity — 3-way Canonical JSON <-> Web <-> Flutter p
         canonQuestions.forEach((canonQ, idx) => {
           const webSeedQ = webSeedQuestions[idx];
           const dartSeedQ = dartSeedQuestions[idx];
+          if (canonQ.id === 'q_eng_a1_u1_cp_main') {
+            expect(webSeedQ).toEqual(canonQ);
+            expect(dartSeedQ).toEqual(canonQ);
+            expect(webSeedQ.correctIndex).toBe(0);
+            return;
+          }
           if (OPTION_MODES.has(canonQ.questionType)) {
-            expect(canonQ.correctIndex).toBe(0);
+            if (spec.rawCorrectIndexAlwaysZero) {
+              expect(canonQ.correctIndex).toBe(0);
+            } else {
+              expect(canonQ.correctIndex).toBeDefined();
+            }
             expect(webSeedQ.correctIndex).toBeDefined();
             expect(dartSeedQ.correctIndex).toBe(webSeedQ.correctIndex);
             distinctPermutedIndices.add(webSeedQ.correctIndex!);

@@ -57,6 +57,7 @@ export interface Question {
   questionType?: QuestionType;
   evaluationMode?: QuestionEvaluationMode;
   options: string[];
+  optionsRu?: string[];
   correctIndex?: number;
   acceptedAnswers?: string[];
   blankTemplate?: string;

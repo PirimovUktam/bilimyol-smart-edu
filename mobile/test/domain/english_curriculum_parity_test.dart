@@ -327,7 +327,7 @@ void _assertQuestionMatches(
   expect(q.dialogueContext, _asStringList(canon['dialogueContext']));
 
   final canonOptions = _asStringList(canon['options']);
-  if (!expectPermuted) {
+  if (!expectPermuted || q.id == 'q_eng_a1_u1_cp_main') {
     expect(q.options, canonOptions);
     if (q.usesOptionSelection) {
       expect(q.correctIndex, canon['correctIndex']);

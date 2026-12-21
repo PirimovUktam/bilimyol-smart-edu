@@ -26,6 +26,9 @@ function normalizeMathQuestion(raw: Record<string, unknown>, courseId: string, s
   const options = Array.isArray(raw.options)
     ? raw.options.map((opt) => updatedCourseText(String(opt), courseId))
     : [];
+  const optionsRu = Array.isArray(raw.optionsRu)
+    ? raw.optionsRu.map((opt) => String(opt))
+    : undefined;
   const baseQuestion: Question = {
     id: String(raw.id ?? ''),
     courseId,
@@ -33,6 +36,7 @@ function normalizeMathQuestion(raw: Record<string, unknown>, courseId: string, s
     text: updatedCourseText(String(raw.text ?? ''), courseId),
     ...(typeof raw.textRu === 'string' ? { textRu: raw.textRu } : {}),
     options,
+    ...(optionsRu && optionsRu.length === options.length ? { optionsRu } : {}),
     correctIndex: typeof raw.correctIndex === 'number' ? raw.correctIndex : 0,
     difficulty: (raw.difficulty === 'easy' || raw.difficulty === 'medium' || raw.difficulty === 'hard')
       ? raw.difficulty

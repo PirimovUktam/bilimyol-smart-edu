@@ -441,7 +441,7 @@ void main() {
     });
     expect(cpNode.nodeKind, LearningNodeKind.unitCheckpoint);
     expect(cpNode.isCheckpoint, isTrue);
-    expect(cpNode.title, contains('o‘lchash va ko‘chish'));
+    expect(cpNode.title, contains('ölçaş va köçiş'));
 
     final parsedLesson = SupabaseLessonRepository.parseLearnerLesson({
       'id': 'lesson_phys_01_01',
