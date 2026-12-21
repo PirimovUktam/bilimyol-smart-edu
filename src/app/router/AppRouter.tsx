@@ -63,6 +63,9 @@ const LazyDemoShowcaseView = lazyAnimated(() =>
 const LazyCosmicRunnerView = lazy(() =>
   import('@/features/game/CosmicRunnerView').then((m) => ({ default: m.CosmicRunnerView }))
 );
+const LazyTafakkurTarmogiView = lazy(() =>
+  import('@/features/tafakkur/TafakkurTarmogiView').then((m) => ({ default: m.TafakkurTarmogiView }))
+);
 const LazyAdminDashboardView = lazy(() =>
   import('@/features/admin-platform/AdminPlatformView').then((m) => ({ default: m.AdminPlatformView }))
 );
@@ -112,7 +115,7 @@ const RouteFallback = () => {
 };
 
 const views = [
-  'pitch', 'demo', 'game', 'tour', 'course-selection', 'onboarding', 'placement', 'knowledge-map',
+  'pitch', 'demo', 'game', 'tafakkur', 'tour', 'course-selection', 'onboarding', 'placement', 'knowledge-map',
   'roadmap', 'lesson', 'dashboard', 'ai-tutor', 'progress', 'login', 'register',
   'forgot-password', 'reset-password', 'profile', 'admin', 'welcome', 'help',
 ] as const;
@@ -135,7 +138,7 @@ const readRoute = (): { view: AppView; lessonId: string | null; planOrigin: 'roa
   };
 };
 
-const standaloneViews = new Set<AppView>(['welcome', 'tour', 'login', 'register', 'forgot-password', 'reset-password', 'pitch', 'demo', 'game', 'help']);
+const standaloneViews = new Set<AppView>(['welcome', 'tour', 'login', 'register', 'forgot-password', 'reset-password', 'pitch', 'demo', 'game', 'tafakkur', 'help']);
 const learningViews = new Set<AppView>(['lesson', 'placement', 'roadmap', 'knowledge-map', 'ai-tutor']);
 
 export { type AppView };
@@ -260,7 +263,7 @@ export function AppRouter() {
   }, [notification, waitingForNotification, isLoading, hasUsableAuth, isPasswordRecovery, readyLearner, pushAccount, navigate]);
 
   useEffect(() => {
-    if (isLoading || isShowcase || isTourView || view === 'game' || view === 'reset-password') return;
+    if (isLoading || isShowcase || isTourView || view === 'game' || view === 'tafakkur' || view === 'reset-password') return;
     if (isPasswordRecovery) navigate('reset-password', undefined, true);
     else if (!hasUsableAuth && (isWorkspace || (notification && view === 'welcome'))) navigate('login', undefined, true);
     else if (hasUsableAuth && !isWorkspace) {
@@ -350,7 +353,7 @@ export function AppRouter() {
       );
     }
     if (isWorkspace && learnerId && view !== 'admin' && view !== 'profile' && (!learnerProfile || readyLearner !== learnerId)) return <RouteFallback />;
-    if (!isWorkspace && !isShowcase && !isTourView && view !== 'game' && view !== 'reset-password' && hasUsableAuth) return <RouteFallback />;
+    if (!isWorkspace && !isShowcase && !isTourView && view !== 'game' && view !== 'tafakkur' && view !== 'reset-password' && hasUsableAuth) return <RouteFallback />;
 
     switch (view) {
       case 'welcome':
@@ -387,6 +390,8 @@ export function AppRouter() {
           onNavigatePitch={() => navigate('pitch')} />;
       case 'game':
         return <LazyCosmicRunnerView />;
+      case 'tafakkur':
+        return <LazyTafakkurTarmogiView />;
       case 'login':
         return <LazyLoginView onNavigateRegister={() => navigate('register')} onNavigateForgotPassword={() => navigate('forgot-password')} />;
       case 'register':
@@ -436,7 +441,7 @@ export function AppRouter() {
             description={t('shell.chooseLesson')} />
             <Button className="mt-4" onClick={openRoadmap}>{t('lesson.backPath')}</Button></div>;
       case 'dashboard':
-        return <LazyDashboardView onOpenGame={() => navigate('game')} onContinueLesson={continueLesson} onOpenRoadmap={openRoadmap}
+        return <LazyDashboardView onOpenGame={() => navigate('game')} onOpenTafakkur={() => navigate('tafakkur')} onContinueLesson={continueLesson} onOpenRoadmap={openRoadmap}
           onOpenKnowledgeMap={openKnowledgeMap}
           onOpenCourses={() => navigate('course-selection')}
           onOpenOnboarding={() => navigate('onboarding')}

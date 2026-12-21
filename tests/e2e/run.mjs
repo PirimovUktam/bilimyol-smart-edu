@@ -12,7 +12,7 @@ const mode = 'e2e-offline';
 await build({ mode, build: { outDir } });
 const server = await preview({ mode, build: { outDir }, preview: { host, port, strictPort: true } });
 try {
-  for (const script of ['tests/e2e/product-tour.mjs', 'tests/e2e/journey.mjs', 'tests/e2e/computer-literacy.mjs', 'tests/e2e/physics-education.mjs', 'tests/e2e/cosmic-runner.mjs']) {
+  for (const script of ['tests/e2e/product-tour.mjs', 'tests/e2e/journey.mjs', 'tests/e2e/computer-literacy.mjs', 'tests/e2e/physics-education.mjs', 'tests/e2e/cosmic-runner.mjs', 'tests/e2e/tafakkur-tarmogi.mjs']) {
     const run = spawn(process.execPath, [script], {
       stdio: 'inherit',
       env: { ...process.env, BASE_URL: 'http://' + host + ':' + port },
