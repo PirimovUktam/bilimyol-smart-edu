@@ -316,6 +316,13 @@ class _RoadmapScreenState extends ConsumerState<RoadmapScreen> {
         ),
         actions: [
           IconButton(
+            key: const Key('open_group_assignments_action'),
+            icon: const Icon(Icons.assignment_outlined),
+            tooltip: s.groupAssignmentsTitle,
+            constraints: const BoxConstraints(minWidth: 44, minHeight: 44),
+            onPressed: () => context.push('/assignments'),
+          ),
+          IconButton(
             icon: const Icon(Icons.hub_rounded),
             tooltip: s.knowledgeMapTitle,
             constraints: const BoxConstraints(minWidth: 44, minHeight: 44),

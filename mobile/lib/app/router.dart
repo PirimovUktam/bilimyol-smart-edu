@@ -24,6 +24,7 @@ import '../features/lesson/interactive_lesson_screen.dart';
 import '../features/dashboard/dashboard_screen.dart';
 import '../features/progress/progress_screen.dart';
 import '../features/ai_tutor/ai_tutor_screen.dart';
+import '../features/assignments/group_assignments_screen.dart';
 
 /// Bridges Supabase auth state changes into a [Listenable] so GoRouter can
 /// re-evaluate its redirect guard whenever the session appears or disappears.
@@ -213,6 +214,10 @@ final GoRouter appRouter = GoRouter(
     GoRoute(
       path: '/ai-tutor',
       builder: (context, state) => const AITutorScreen(),
+    ),
+    GoRoute(
+      path: '/assignments',
+      builder: (context, state) => const GroupAssignmentsScreen(),
     ),
   ],
   errorBuilder: (context, state) {

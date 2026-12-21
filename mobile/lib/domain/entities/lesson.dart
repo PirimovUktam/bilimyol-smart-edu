@@ -481,6 +481,7 @@ class Lesson {
   final String? summaryRu;
   final String? officialCefrDisclaimerUz;
   final String? officialCefrDisclaimerRu;
+  final String? translationSource;
   final TurkishEditorialStatus? turkishEditorial;
   final bool isTysMockExam;
   final List<LessonStep> steps;
@@ -507,6 +508,7 @@ class Lesson {
     this.summaryRu,
     this.officialCefrDisclaimerUz,
     this.officialCefrDisclaimerRu,
+    this.translationSource,
     this.turkishEditorial,
     this.isTysMockExam = false,
     required this.steps,

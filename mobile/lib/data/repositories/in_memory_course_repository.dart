@@ -48,6 +48,9 @@ class InMemoryCourseRepository implements ICourseRepository {
     // Placement seed rows carry correctIndex. Never use them as a fallback in
     // configured/online mode when the learner should receive server content.
     if (SupabaseConfig.hasRemoteConfiguration) return const [];
+    if (courseId == computerLiteracyCourseId) {
+      return List.unmodifiable(computerLiteracyPlacementQuestions);
+    }
     if (courseId == physicsCourseId) {
       return List.unmodifiable(physicsPlacementQuestions);
     }

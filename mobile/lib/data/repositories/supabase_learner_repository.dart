@@ -1,6 +1,7 @@
 import 'dart:math';
 
 import 'package:supabase_flutter/supabase_flutter.dart';
+import '../../core/auth/auth_error_message.dart';
 import '../../domain/repositories/i_learner_repository.dart';
 import '../../domain/entities/learner_profile.dart';
 import '../../core/l10n/uzbek_alphabet.dart';
@@ -15,7 +16,7 @@ import 'supabase_course_repository.dart';
 
 class SupabaseLearnerRepository extends ILearnerRepository {
   static const _profileColumns =
-      'id, first_name, last_name, display_name, email, avatar_url, username';
+      'id, first_name, last_name, display_name, email, avatar_url, username, role, account_status, status_reason';
   final InMemoryLearnerRepository _fallbackRepo;
   Future<void> _srsWriteChain = Future<void>.value();
   ({String scope, String key})? _pendingMasteryAnswer;
@@ -152,6 +153,19 @@ class SupabaseLearnerRepository extends ILearnerRepository {
             .single();
       }
 
+      final accountStatus =
+          (userProfile['account_status'] as String?)?.trim() ?? 'active';
+      if (accountStatus != 'active') {
+        try {
+          await client.auth.signOut(scope: SignOutScope.local);
+        } catch (_) {
+          // Always block suspended access even if local sign-out fails.
+        }
+        throw AccountSuspendedException(
+          reason: userProfile['status_reason'] as String?,
+        );
+      }
+
       // Fetch learner profile
       final learnerData = await client
           .from('learner_profiles')
@@ -263,6 +277,11 @@ class SupabaseLearnerRepository extends ILearnerRepository {
         lastName: userProfile['last_name'] as String? ?? '',
         username: userProfile['username'] as String?,
         avatarUrl: userProfile['avatar_url'] as String?,
+        role: (userProfile['role'] as String?)?.trim().isNotEmpty == true
+            ? (userProfile['role'] as String).trim()
+            : 'student',
+        accountStatus: accountStatus,
+        statusReason: userProfile['status_reason'] as String?,
         selectedCourseId:
             learnerData?['selected_course_id'] ?? 'course_math_01',
         goal: _parseGoal(learnerData?['goal']),

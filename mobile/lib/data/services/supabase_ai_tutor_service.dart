@@ -1,3 +1,6 @@
+import 'dart:async';
+import 'dart:io';
+
 import 'package:flutter/foundation.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'i_ai_tutor_service.dart';
@@ -9,7 +12,8 @@ import '../../core/config/supabase_config.dart';
 /// a clear, recoverable error instead of pretending the AI answered.
 class AITutorUnavailableException implements Exception {
   final String message;
-  const AITutorUnavailableException(this.message);
+  final int? statusCode;
+  const AITutorUnavailableException(this.message, {this.statusCode});
   @override
   String toString() => message;
 }
@@ -17,10 +21,96 @@ class AITutorUnavailableException implements Exception {
 class SupabaseAITutorService implements IAITutorService {
   final DemoAITutorService _fallbackService = DemoAITutorService();
 
+  static bool _indicatesSuspended(Object? details, String? reason) {
+    final raw = '${details ?? ''} ${reason ?? ''}'.toLowerCase();
+    return raw.contains('suspended') ||
+        raw.contains('account_status') ||
+        raw.contains('töxtatilgan') ||
+        raw.contains('to‘xtatilgan') ||
+        raw.contains('приостановлен');
+  }
+
+  static AITutorUnavailableException mapHttpStatus(
+    int status, {
+    required bool isRu,
+    Object? details,
+    String? reason,
+  }) {
+    if (status == 429) {
+      return AITutorUnavailableException(
+        isRu
+            ? 'Дневной лимит запросов Yölçi AI исчерпан. Попробуйте снова завтра.'
+            : 'Kunlik Yölçi AI sörovlar limiti tugadi. Ertaga qayta urinib köring.',
+        statusCode: status,
+      );
+    }
+    if (status == 401 || status == 403) {
+      if (_indicatesSuspended(details, reason)) {
+        return AITutorUnavailableException(
+          isRu
+              ? 'Ваш аккаунт временно приостановлен. Обратитесь к администрации.'
+              : 'Hisobingiz vaqtinça töxtatilgan. Ma’muriyat bilan boğlaning.',
+          statusCode: status,
+        );
+      }
+      return AITutorUnavailableException(
+        isRu
+            ? 'Сессия истекла или доступ ограничен. Войдите в аккаунт снова.'
+            : 'Sessiyangiz muddati tugagan yoki ruxsat çeklangan. Qayta tizimga kiring.',
+        statusCode: status,
+      );
+    }
+    if (status >= 500) {
+      return AITutorUnavailableException(
+        isRu
+            ? 'Сервер Yölçi AI временно недоступен. Попробуйте чуть позже.'
+            : 'Yölçi AI serveri vaqtinça band. Birozdan söng qayta urinib köring.',
+        statusCode: status,
+      );
+    }
+    return AITutorUnavailableException(
+      isRu
+          ? 'Yölçi AI пока не смог обработать запрос. Попробуйте ещё раз.'
+          : 'Yölçi AI sörovni bajara olmadi. Qayta urinib köring.',
+      statusCode: status,
+    );
+  }
+
+  static AITutorUnavailableException mapError(
+    Object err, {
+    required bool isRu,
+  }) {
+    if (err is AITutorUnavailableException) return err;
+    if (err is FunctionException) {
+      return mapHttpStatus(
+        err.status,
+        isRu: isRu,
+        details: err.details,
+        reason: err.reasonPhrase,
+      );
+    }
+    if (err is AuthException) {
+      return mapHttpStatus(401, isRu: isRu, reason: err.message);
+    }
+    if (err is TimeoutException || err is SocketException) {
+      return AITutorUnavailableException(
+        isRu
+            ? 'Не удалось подключиться к Yölçi AI. Проверьте интернет-соединение и попробуйте снова.'
+            : 'Yölçi AI xizmatiga ulanib bölmadi. Internet aloqasini tekşirib qayta urinib köring.',
+      );
+    }
+    return AITutorUnavailableException(
+      isRu
+          ? 'Не удалось подключиться к Yölçi AI. Проверьте интернет и попробуйте снова.'
+          : 'Yölçi AI xizmatiga ulanib bölmadi. Internet aloqasini tekşirib qayta urinib köring.',
+    );
+  }
+
   @override
   Future<AIExplanationResponse> explainMistake(
     AIExplanationRequest request,
   ) async {
+    final isRu = request.language == 'ru';
     try {
       final client = Supabase.instance.client;
       final session = client.auth.currentSession;
@@ -40,9 +130,13 @@ class SupabaseAITutorService implements IAITutorService {
           'learnerName': request.learnerName,
           if (request.lessonId != null) 'lessonId': request.lessonId,
           if (request.topic != null) 'topic': request.topic,
-          'language': request.language == 'ru' ? 'ru' : 'uz',
+          'language': isRu ? 'ru' : 'uz',
         },
       );
+
+      if (res.status >= 400) {
+        throw mapHttpStatus(res.status, isRu: isRu, details: res.data);
+      }
 
       final data = res.data;
       if (data != null && data is Map<String, dynamic>) {
@@ -63,8 +157,10 @@ class SupabaseAITutorService implements IAITutorService {
       }
 
       if (SupabaseConfig.hasRemoteConfiguration) {
-        throw const AITutorUnavailableException(
-          'Yölçi AI hozirça javob bera olmadi. Iltimos, qayta urinib köring.',
+        throw AITutorUnavailableException(
+          isRu
+              ? 'Yölçi AI пока не смог ответить. Пожалуйста, попробуйте ещё раз.'
+              : 'Yölçi AI hozirça javob bera olmadi. Iltimos, qayta urinib köring.',
         );
       }
       debugPrint(
@@ -73,10 +169,7 @@ class SupabaseAITutorService implements IAITutorService {
       return _fallbackService.explainMistake(request);
     } catch (err) {
       if (SupabaseConfig.hasRemoteConfiguration) {
-        if (err is AITutorUnavailableException) rethrow;
-        throw const AITutorUnavailableException(
-          'Yölçi AI xizmatiga ulanib bölmadi. Internetni tekşirib qayta urinib köring.',
-        );
+        throw mapError(err, isRu: isRu);
       }
       debugPrint(
         '[AITutor] explainMistake failed ($err) — using deterministic fallback.',
@@ -108,6 +201,10 @@ class SupabaseAITutorService implements IAITutorService {
           'learnerScore': request.learnerScore,
         },
       );
+
+      if (res.status >= 400) {
+        throw mapHttpStatus(res.status, isRu: false, details: res.data);
+      }
 
       final data = res.data;
       if (data != null &&
@@ -142,10 +239,7 @@ class SupabaseAITutorService implements IAITutorService {
       return _fallbackService.generateLesson(request);
     } catch (err) {
       if (SupabaseConfig.hasRemoteConfiguration) {
-        if (err is AITutorUnavailableException) rethrow;
-        throw const AITutorUnavailableException(
-          'Dars kontenti xizmatiga ulanib bölmadi. Internetni tekşirib qayta urinib köring.',
-        );
+        throw mapError(err, isRu: false);
       }
       debugPrint(
         '[AITutor] generateLesson failed ($err) — using deterministic fallback.',
@@ -195,6 +289,10 @@ class SupabaseAITutorService implements IAITutorService {
         },
       );
 
+      if (res.status >= 400) {
+        throw mapHttpStatus(res.status, isRu: isRu, details: res.data);
+      }
+
       final data = res.data;
       if (data is Map<String, dynamic> &&
           data['isAiGenerated'] == true &&
@@ -218,11 +316,7 @@ class SupabaseAITutorService implements IAITutorService {
       rethrow;
     } catch (err) {
       debugPrint('[AITutor] askTutor failed: $err');
-      throw AITutorUnavailableException(
-        isRu
-            ? 'Не удалось подключиться к Yölçi AI. Проверьте интернет и попробуйте снова.'
-            : 'Yölçi AI xizmatiga ulanib bölmadi. Internet aloqasini tekşirib qayta urinib köring.',
-      );
+      throw mapError(err, isRu: isRu);
     }
   }
 }

@@ -27,6 +27,14 @@ LessonStep _permuteStepQuestions(LessonStep step) {
     visualModelData: step.visualModelData,
     media: step.media,
     flashcards: step.flashcards,
+    computerVisual: step.computerVisual,
+    computerActivity: step.computerActivity,
+    physicsVisual: step.physicsVisual,
+    physicsLab: step.physicsLab,
+    turkishCarousel: step.turkishCarousel,
+    turkishGrammarLab: step.turkishGrammarLab,
+    turkishSpeaking: step.turkishSpeaking,
+    turkishVocabBank: step.turkishVocabBank,
     interactiveQuestion: permuteQuestionOptions(question),
   );
 }
@@ -51,6 +59,9 @@ Lesson _permuteLessonQuestions(Lesson lesson) {
     summaryRu: lesson.summaryRu,
     officialCefrDisclaimerUz: lesson.officialCefrDisclaimerUz,
     officialCefrDisclaimerRu: lesson.officialCefrDisclaimerRu,
+    translationSource: lesson.translationSource,
+    turkishEditorial: lesson.turkishEditorial,
+    isTysMockExam: lesson.isTysMockExam,
     steps: lesson.steps.map(_permuteStepQuestions).toList(growable: false),
     reinforcementExercise: permuteQuestionOptions(lesson.reinforcementExercise),
     alternateExercise: lesson.alternateExercise != null
@@ -367,7 +378,10 @@ final Map<String, Lesson> seedLessons = {
     ),
   ),
 
-  ...a1LessonsData,
+  ...starterLessons,
+  ...a1LessonsData.map(
+    (id, lesson) => MapEntry(id, _permuteLessonQuestions(lesson)),
+  ),
   ...a2LessonsData.map(
     (id, lesson) => MapEntry(id, _permuteLessonQuestions(lesson)),
   ),
@@ -375,6 +389,5 @@ final Map<String, Lesson> seedLessons = {
     (id, lesson) => MapEntry(id, _permuteLessonQuestions(lesson)),
   ),
 
-  ...starterLessons,
   ...logicLessons,
 };

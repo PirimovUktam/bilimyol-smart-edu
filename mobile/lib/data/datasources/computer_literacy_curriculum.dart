@@ -46,7 +46,11 @@ List<String> _strings(Object? value) => value is List
     ? value.whereType<String>().toList(growable: false)
     : const [];
 
-Question _question(Map<String, dynamic> raw, String skillId) {
+Question _question(
+  Map<String, dynamic> raw,
+  String fallbackSkillId, {
+  bool isPlacement = false,
+}) {
   final options = _strings(raw['options']);
   final explanations = _strings(raw['explanations']);
   final explanationsRu = _strings(raw['explanationsRu']);
@@ -63,22 +67,43 @@ Question _question(Map<String, dynamic> raw, String skillId) {
   }
   final explanation = correctIndex >= 0 && correctIndex < explanations.length
       ? explanations[correctIndex]
-      : '';
+      : _string(raw['explanation']);
+  final explanationRu =
+      correctIndex >= 0 && correctIndex < explanationsRu.length
+      ? explanationsRu[correctIndex]
+      : (raw['explanationRu'] as String?);
+  final skillId = _string(raw['skillId']).isNotEmpty
+      ? _string(raw['skillId'])
+      : fallbackSkillId;
   return Question(
     id: _string(raw['id']),
     courseId: computerLiteracyCourseId,
     skillId: skillId,
-    text: _string(raw['prompt']),
+    text: _string(raw['prompt']).isNotEmpty
+        ? _string(raw['prompt'])
+        : _string(raw['text']),
+    textRu: (raw['promptRu'] ?? raw['textRu']) as String?,
     options: options,
     correctIndex: correctIndex,
     difficulty: QuestionDifficulty.easy,
     explanation: explanation,
-    explanationRu: correctIndex >= 0 && correctIndex < explanationsRu.length
-        ? explanationsRu[correctIndex]
-        : null,
+    explanationRu: explanationRu,
     mistakeFeedbackByOption: feedback,
+    isPlacement: isPlacement || raw['isPlacement'] == true,
   );
 }
+
+final List<Question> computerLiteracyPlacementQuestions =
+    (_document['placementQuestions'] as List? ?? const [])
+        .whereType<Map>()
+        .map(
+          (item) => _question(
+            Map<String, dynamic>.from(item),
+            _moduleSkillId(0),
+            isPlacement: true,
+          ),
+        )
+        .toList(growable: false);
 
 final List<String> computerLiteracyTeachingLessonIds = _modules
     .expand(
@@ -193,8 +218,11 @@ Lesson _assessmentLesson(
     moduleId: finalAssessment ? 'computer_m10' : _string(module['id']),
     prerequisites: const [],
     title: _string(assessment['title']),
+    titleRu: assessment['titleRu'] as String?,
     estimatedMinutes: _int(assessment['estimatedMinutes'], 10),
     summary: _string(assessment['description']),
+    summaryRu: assessment['descriptionRu'] as String?,
+    translationSource: assessment['translationSource'] as String?,
     steps: steps,
     reinforcementExercise: questions.first,
   );
@@ -235,7 +263,6 @@ Lesson _computerLesson(
   final summary = _strings(authored['summary']);
   final mistakes = _strings(authored['commonMistakes']);
   final assignment = Map<String, dynamic>.from(authored['assignment'] as Map);
-  final sourceNotes = _strings(authored['sources']);
   final visual = Map<String, dynamic>.from(authored['visual'] as Map);
   final activity = Map<String, dynamic>.from(authored['activity'] as Map);
   final steps = <LessonStep>[
@@ -329,14 +356,6 @@ Lesson _computerLesson(
       ].join('\n'),
       highlightNotes: examples,
     ),
-    LessonStep(
-      id: '${lessonId}_sources',
-      stepNumber: explanation.length + 8 + quiz.length,
-      type: LessonStepType.concept,
-      title: 'Foydalanilgan manbalar',
-      content: 'Darsdagi yo‘riqni rasmiy qo‘llanmalar bilan solishtiring.',
-      highlightNotes: sourceNotes,
-    ),
   ];
   return Lesson(
     id: lessonId,
@@ -345,8 +364,11 @@ Lesson _computerLesson(
     moduleId: _string(module['id']),
     prerequisites: _strings(authored['prerequisites']),
     title: _string(authored['title']),
+    titleRu: authored['titleRu'] as String?,
     estimatedMinutes: _int(authored['estimatedMinutes'], 10),
     summary: _string(authored['description']),
+    summaryRu: authored['descriptionRu'] as String?,
+    translationSource: authored['translationSource'] as String?,
     steps: steps,
     reinforcementExercise: quiz.first,
   );

@@ -722,6 +722,11 @@ class SupabaseLessonRepository implements ILessonRepository {
       officialCefrDisclaimerRu:
           raw['officialCefrDisclaimerRu'] as String? ??
           raw['official_cefr_disclaimer_ru'] as String?,
+      translationSource:
+          raw['translationSource'] as String? ??
+          raw['translation_source'] as String? ??
+          (raw['metadata'] as Map?)?['translationSource'] as String? ??
+          (raw['metadata'] as Map?)?['translation_source'] as String?,
       turkishEditorial: TurkishEditorialStatus.tryParse(
         ((raw['turkish_content'] ?? raw['turkishContent']) as Map?)?['editorial'],
       ),

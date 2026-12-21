@@ -1,13 +1,18 @@
 import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:supabase_flutter/supabase_flutter.dart' show SignOutScope;
 import '../core/audio/lesson_audio_controller.dart';
+import '../core/auth/auth_error_message.dart';
 import '../core/auth/demo_session.dart';
 import '../core/config/supabase_config.dart';
 import '../core/l10n/app_strings.dart';
+import '../core/services/external_links_service.dart';
 import '../core/storage/local_storage_service.dart';
 import '../data/repositories/supabase_course_repository.dart';
 import '../data/repositories/supabase_lesson_repository.dart';
+import '../data/services/group_assignments_service.dart';
+import '../domain/entities/group_assignment.dart';
 import '../domain/repositories/i_course_repository.dart';
 import '../domain/repositories/i_learner_repository.dart';
 import '../domain/repositories/i_lesson_repository.dart';
@@ -196,6 +201,18 @@ final learnerRepositoryProvider = Provider<ILearnerRepository>(
 final notificationFeedServiceProvider = Provider<INotificationFeedService>(
   (ref) => const SupabaseNotificationFeedService(),
 );
+final externalLinksServiceProvider = Provider<ExternalLinksService>(
+  (ref) => const ExternalLinksService(),
+);
+final groupAssignmentsServiceProvider = Provider<IGroupAssignmentsService>(
+  (ref) => const SupabaseGroupAssignmentsService(),
+);
+final studentGroupAssignmentsProvider =
+    FutureProvider<List<GroupAssignment>>((ref) {
+      return ref
+          .watch(groupAssignmentsServiceProvider)
+          .listStudentAssignments();
+    });
 final notificationFeedNotifierProvider =
     StateNotifierProvider<NotificationFeedNotifier, NotificationFeedState>(
       (ref) => NotificationFeedNotifier(
@@ -314,8 +331,25 @@ class LearnerStateNotifier extends StateNotifier<AsyncValue<LearnerProfile>> {
           isCurrent?.call() == false) {
         return;
       }
+      if (profile.isSuspended) {
+        throw AccountSuspendedException(reason: profile.statusReason);
+      }
       state = AsyncValue.data(profile);
       _syncHasStartedCourse(profile);
+    } on AccountSuspendedException catch (e, st) {
+      if (!mounted ||
+          generation != _loadGeneration ||
+          isCurrent?.call() == false) {
+        return;
+      }
+      final isRu =
+          ref.read(appSettingsProvider).localeCode == 'ru' ||
+          _isRuPlatformLocale();
+      suspendedAccountNotice.value = suspendedAccountMessage(isRu: isRu);
+      try {
+        await SupabaseConfig.client?.auth.signOut(scope: SignOutScope.local);
+      } catch (_) {}
+      state = AsyncValue.error(e, st);
     } catch (e, st) {
       if (!mounted ||
           generation != _loadGeneration ||
