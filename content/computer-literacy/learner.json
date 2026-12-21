@@ -768,8 +768,8 @@
           ],
           "introduction": "Siz matn terasiz, ekranda ko‘rasiz va uni faylga saqlaysiz. Bu ishni faqat klaviatura yoki faqat dastur bajarmaydi: jismoniy qismlar va dasturlar hamkorlik qiladi.",
           "explanation": [
-            "Hardware — ushlash yoki ko‘rish mumkin bo‘lgan kompyuter qismlari: monitor, klaviatura, protsessor, xotira va kabellar. Qurilmaning qaysi vazifani bajarishini nomidan emas, ishlatib ko‘rish orqali ham bilib olasiz.",
-            "Software — kompyuterga nima qilishni aytadigan dasturiy ko‘rsatmalar. Windows operatsion tizimi qurilma, fayl va ilovalarning ishini muvofiqlashtiradi. Matn muharriri esa hujjat yaratish kabi aniq vazifaga xizmat qiladi.",
+            "Hardware: ushlash yoki ko‘rish mumkin bo‘lgan kompyuter qismlari, masalan monitor, klaviatura, protsessor, xotira va kabellar. Qurilmaning qaysi vazifani bajarishini nomidan emas, ishlatib ko‘rish orqali ham bilib olasiz.",
+            "Software: kompyuterga nima qilishni aytadigan dasturiy ko‘rsatmalar. Windows operatsion tizimi qurilma, fayl va ilovalarning ishini muvofiqlashtiradi. Matn muharriri esa hujjat yaratish kabi aniq vazifaga xizmat qiladi.",
             "Masalan, klaviatura harfni kiritadi, Windows kiritishni faol ilovaga yetkazadi, matn muharriri harfni hujjatda ko‘rsatadi, monitor uni chiqaradi. Dastur ishlashi uchun hardware kerak; hardwaredan foydalanish esa dastur ko‘rsatmalari bilan osonlashadi."
           ],
           "terms": [
@@ -907,7 +907,7 @@
             }
           ],
           "summary": [
-            "Hardware — jismoniy qurilmalar; software — dastur va ko‘rsatmalar.",
+            "Hardware: jismoniy qurilmalar; software: dastur va ko‘rsatmalar.",
             "Windows operatsion tizim sifatida ilovalar va qurilmalarni muvofiqlashtiradi."
           ],
           "commonMistakes": [
@@ -1920,7 +1920,7 @@
           "introduction": "Kompyuter yoqilgach ish stoli paydo bo‘ladi, ilovalar ochiladi va fayllar saqlanadi. Windows shu ishlarning ortida qanday yordam berishini bilsangiz, kundalik amallar tushunarli bo‘ladi.",
           "explanation": [
             "Operatsion tizim kompyuterning asosiy dasturiy qatlami. Windows protsessor, xotira, ekran va boshqa qurilmalar bilan ishlashni muvofiqlashtiradi, fayllarga kirish va ilovalarni ishga tushirishga yo‘l beradi. Qurilma yoqilganda Windows ishga tushishi uchun vaqt kerak bo‘ladi.",
-            "Windows ilova bilan bir xil emas. Windows — muhit, Paint yoki brauzer esa alohida vazifa bajaradigan ilovalar. Bir nechta ilovadan foydalanib, ularning oynalari orasida almashishingiz mumkin. Dastur yangilanishi yoki qurilma xususiyatiga qarab ko‘rinish biroz farq qiladi.",
+            "Windows ilova bilan bir xil emas. Windows: muhit, Paint yoki brauzer esa alohida vazifa bajaradigan ilovalar. Bir nechta ilovadan foydalanib, ularning oynalari orasida almashishingiz mumkin. Dastur yangilanishi yoki qurilma xususiyatiga qarab ko‘rinish biroz farq qiladi.",
             "Windows 10 bilan hali ishlash mumkin, ammo uning odatiy qo‘llab-quvvatlashi 2025-yil 14-oktabrda tugagan. Microsoft kengaytirilgan xavfsizlik yangilanishlarini (ESU) alohida shartlarga mos qurilma va foydalanuvchilarga taklif qiladi. Maktab yoki ish qurilmasi bo‘lsa, yangilashni IT mas’uli bilan rejalashtiring va almashtirishdan oldin muhim fayllarni zaxiralang.",
             "Ishdan qisqa muddatga ketayotgan bo‘lsangiz Windows+L bilan qulflang. Akkauntni yopmoqchi bo‘lsangiz Start > profil belgisidan Sign outni tanlang. Ishni tugatgach fayllarni saqlab Start > Power > Shut downni tanlang. Restart qayta yuklaydi; u o‘chirish bilan bir xil emas."
           ],
@@ -2091,7 +2091,7 @@
           ],
           "introduction": "Dars hujjatini tez ochish kerak, lekin ish stolida ko‘p belgi bor. Desktop, Start va Taskbar nimaga xizmat qilishini bilish ilovaga yo‘l topishni osonlashtiradi.",
           "explanation": [
-            "Desktop — Windowsga kirgandan keyin ko‘rinadigan ish maydoni. Unda fon, yorliqlar, fayl va papkalar bo‘lishi mumkin. Yorliq dastur yoki faylning o‘ziga olib boradi; yorliqni o‘chirish odatda asl faylni o‘chirish bilan bir xil emas.",
+            "Desktop: Windowsga kirgandan keyin ko‘rinadigan ish maydoni. Unda fon, yorliqlar, fayl va papkalar bo‘lishi mumkin. Yorliq dastur yoki faylning o‘ziga olib boradi; yorliqni o‘chirish odatda asl faylni o‘chirish bilan bir xil emas.",
             "Start menyusi ilovalar, qidiruv va quvvat amallariga kirish beradi. Windows 11da Start tugmasi odatda Taskbar markazida, Windows 10da odatda chap tomonda turadi; foydalanuvchi joylashuvni o‘zgartirishi mumkin. Windows tugmasi Startni ochadi.",
             "Taskbar Windows 10da ekran chetiga ko‘chirilishi mumkin; Windows 11da odatda pastda turadi va belgilarini chap yoki markazga tekislash mumkin. U ochiq oynalar va mahkamlangan ilovalarni ko‘rsatadi. Belgini tanlab oynaga o‘ting; kontekst menyusidan ilovani Taskbarga mahkamlash yoki olib tashlash mumkin. Versiyaga qarab menyu ko‘rinishi farqlanadi."
           ],
@@ -2427,7 +2427,7 @@
           ],
           "introduction": "Kompyuterda ovoz balandligini yoki ekran yorqinligini o‘zgartirish kerak. Kerakli sozlama qayerdaligini bilmasangiz ham, Settings qidiruvi yo‘l topishga yordam beradi.",
           "explanation": [
-            "Settings — Windows tizim sozlamalarini boshqaradigan ilova. Windows 11da Start > Settings yoki Windows+I orqali ochiladi. Windows 10da ham Windows+I ishlaydi; kategoriyalar nomi va joyi versiya yangilanishiga qarab farq qilishi mumkin.",
+            "Settings: Windows tizim sozlamalarini boshqaradigan ilova. Windows 11da Start > Settings yoki Windows+I orqali ochiladi. Windows 10da ham Windows+I ishlaydi; kategoriyalar nomi va joyi versiya yangilanishiga qarab farq qilishi mumkin.",
             "Settings ichida System, Bluetooth & devices, Network & internet, Personalization, Apps, Accounts va boshqa bo‘limlar mavjud. Qidiruv maydoniga ‘sound’ yoki ‘display’ kabi so‘z yozib, mos natijani toping. Ruscha Windowsda sozlama nomlari rus tilida ko‘rinadi.",
             "Sozlamani o‘zgartirishdan oldin qaysi qurilma yoki foydalanuvchiga ta’sir qilishini o‘qing. Ba’zi amallar administrator ruxsati talab qiladi. Noma’lum qiymatni almashtirmang; tavsiya qilingan yoki mavjud holatni qayd qilib, zarur bo‘lsa kattalardan yoki IT yordamidan so‘rang."
           ],
@@ -2834,8 +2834,8 @@
           ],
           "introduction": "Siz o‘tgan haftadagi topshiriqni topmoqchisiz, lekin Downloads ichida ko‘p fayl bor. Fayl va papka farqini tushunish hujjatni yo‘qotib qo‘ymaslikka yordam beradi.",
           "explanation": [
-            "Fayl — nomi bor saqlangan ma’lumot. Hujjat, rasm, musiqa va jadval fayl bo‘lishi mumkin. Faylni nomi va belgisi bilan taniysiz; uning turi ko‘pincha nom oxiridagi kengaytmada ko‘rsatiladi.",
-            "Papka — fayllarni va boshqa papkalarni tartib bilan saqlaydigan joy. Uni javon bo‘limiga o‘xshatish mumkin. Papka ichida yana papka yaratish mumkin, ammo nomlarni sodda va mazmunli tanlash topishni osonlashtiradi.",
+            "Fayl: nomi bor saqlangan ma’lumot. Hujjat, rasm, musiqa va jadval fayl bo‘lishi mumkin. Faylni nomi va belgisi bilan taniysiz; uning turi ko‘pincha nom oxiridagi kengaytmada ko‘rsatiladi.",
+            "Papka: fayllarni va boshqa papkalarni tartib bilan saqlaydigan joy. Uni javon bo‘limiga o‘xshatish mumkin. Papka ichida yana papka yaratish mumkin, ammo nomlarni sodda va mazmunli tanlash topishni osonlashtiradi.",
             "Fayl joylashuvi uning qaysi disk va papkada ekanini bildiradi, masalan Documents\\Maktab\\Tarix. Xuddi bir xil nomli fayllar boshqa papkalarda bo‘lishi mumkin. Faylni boshqa joyga saqlash uning ichidagi matnni emas, joylashuvini o‘zgartiradi."
           ],
           "terms": [
@@ -2958,7 +2958,7 @@
               "options": [
                 "Ikki fayl albatta bitta hujjat",
                 "Papka fayl nomini avtomatik o‘chiradi",
-                "Windows har doim bir xil adni butun kompyuterda taqiqlaydi",
+                "Windows butun kompyuterda bir xil nomni taqiqlaydi",
                 "Fayl nomlari turli papkalarda takrorlanishi mumkin"
               ]
             },
@@ -3174,7 +3174,7 @@
           ],
           "introduction": "Siz yangi loyiha boshladingiz, lekin nomlanmagan faylni keyin topish qiyin bo‘ladi. Tushunarli nom va to‘g‘ri papka ishni tartibga soladi.",
           "explanation": [
-            "File Explorerda manzilni tanlang. Windows 11da New > Folder (Создать > Папку), Windows 10da Home > New folder (Главная > Создать папку) yoki bo‘sh joyda right-click > New > Folder (правый щелчок > Создать > Папку) orqali papka yaratiladi. Ctrl+Shift+N ham yangi papka yaratadi. Oynadagi tugmalar versiya va ko‘rinishga qarab farq qilishi mumkin.",
+            "File Explorerda manzilni tanlang. Papka yaratish uchun Windows 11da New > Folder (Создать > Папку), Windows 10da Home > New folder (Главная > Создать папку) ni bosing. Yana bir yo‘l: bo‘sh joyda right-click > New > Folder (правый щелчок > Создать > Папку). Ctrl+Shift+N ham yangi papka yaratadi. Oynadagi tugmalar versiya va ko‘rinishga qarab farq qilishi mumkin.",
             "Fayl yoki papkani tanlab F2 bosing, yangi nom kiriting va Enter bosing. Nomga fan yoki mavzu va sana kabi foydali ma’lumotni qo‘shing. Kengaytmani ko‘rinib turgan bo‘lsa, .docx kabi oxirgi qismni tasodifan o‘zgartirmang.",
             "Nusxa olish uchun Ctrl+C, yangi joyda Ctrl+V bosing; asl fayl qoladi. Ko‘chirish uchun Ctrl+X, keyin Ctrl+V; asl fayl yangi joyga o‘tadi. Fayl bir xil papkada turgan bo‘lsa, nom ziddiyatida Replace yoki Keep both kabi tanlovni o‘qib chiqing."
           ],
@@ -3345,7 +3345,7 @@
           ],
           "introduction": "Siz tasodifan kerakli loyiha faylini o‘chirdingiz. Recycle Bin qachon yordam berishini va qachon unga tayanib bo‘lmasligini bilish muhim.",
           "explanation": [
-            "Oddiy Delete orqali o‘chirilgan ko‘p mahalliy fayllar Recycle Bin (Windows 11) yoki Recycle Bin (Windows 10) ichiga o‘tadi. Faylni o‘chirishdan oldin nomini va qaysi papkadaligini tekshiring. Fayl katta, tashqi yoki tarmoq joyida bo‘lsa, xatti-harakat boshqacha bo‘lishi mumkin.",
+            "Oddiy Delete orqali o‘chirilgan ko‘p mahalliy fayllar Recycle Bin (Savat) ichiga o‘tadi. Faylni o‘chirishdan oldin nomini va qaysi papkadaligini tekshiring. Fayl katta, tashqi yoki tarmoq joyida bo‘lsa, xatti-harakat boshqacha bo‘lishi mumkin.",
             "Tiklash uchun Recycle Binni ochib, kerakli faylni tanlang va Restore buyrug‘ini bosing. Fayl odatda oldingi joyiga qaytadi; agar oldingi joy o‘chirilgan yoki mavjud bo‘lmasa, qaytarish muvaffaqiyatsiz bo‘lishi mumkin. Tiklangach File Explorerda joyini tekshiring.",
             "Recycle Bin bo‘shatilgach faylni oddiy Restore orqali qaytarib bo‘lmaydi. Shift+Delete kabi doimiy o‘chirish usullaridan boshlovchi ehtiyot bo‘lsin. Muhim ish uchun Recycle Bin yagona zaxira emas; alohida nusxa kerak bo‘lishi mumkin."
           ],
@@ -3517,7 +3517,7 @@
           "introduction": "Ustoz bir nechta suratni bitta arxivda yuborishni so‘radi, muhim fayllarni esa fleshkaga saqlamoqchisiz. Fayl turi va nusxaning holatini tekshirish ma’lumotni yo‘qotmaslikka yordam beradi.",
           "explanation": [
             "Kengaytma fayl nomining oxiridagi tur belgisi: .docx hujjat, .xlsx jadval, .pdf hujjat almashish nusxasi, .jpg yoki .png rasm, .zip esa arxiv bo‘lishi mumkin. Windows 11 File Explorerda View > Show > File name extensions, Windows 10da View tab > File name extensions orqali ko‘rsatish mumkin.",
-            "ZIP bir nechta fayl yoki papkani bitta arxivga jamlaydi va ko‘pincha hajmni kichraytiradi. U parol bilan himoyalangan bo‘ladi degani emas. Windows 11 versiyasiga qarab right-click > Compress to ZIP file yoki Show more options > Send to > Compressed (zipped) folder; Windows 10da odatda Send to > Compressed (zipped) folderni tanlang. Ochishda Extract all yoki Extract buyrug‘idan foydalaning.",
+            "ZIP bir nechta fayl yoki papkani bitta arxivga jamlaydi va ko‘pincha hajmni kichraytiradi. U parol bilan himoyalangan bo‘ladi degani emas. Arxivlash uchun faylni right-click qiling. Windows 11 versiyasiga qarab Compress to ZIP file yoki Show more options > Send to > Compressed (zipped) folder ni tanlang; Windows 10da odatda Send to > Compressed (zipped) folder bor. Ochishda Extract all yoki Extract buyrug‘idan foydalaning.",
             "USB fleshka tashqi saqlash joyi, zaxira esa alohida nusxa. Ko‘chirish tugaganini, fayl ochilishini va kerakli hamma narsa nusxalanganini tekshiring. Windows taskbaridagi Safely Remove Hardware and Eject Media yoki qurilmaga mos Eject amali bilan chiqarish xavfsizroq. Cloud sync o‘zgarishni boshqa joyga ham tarqatishi mumkin, shuning uchun sync har doim mustaqil backup degani emas."
           ],
           "terms": [
@@ -4507,7 +4507,7 @@
           ],
           "introduction": "Uyda telefon Wi-Fi ga ulangan, lekin sayt ochilmayapti. Bu holatda Wi-Fi belgisi internetning o‘zi ishlayotganini kafolatlamaydi. Ulanishning qaysi qismi uzilganini bosqichma-bosqich ajratamiz.",
           "explanation": [
-            "Internet — dunyodagi ko‘plab tarmoqlarni bog‘lab, qurilmalar o‘rtasida ma’lumot almashishga imkon beradigan aloqa tizimi. Saytni ochganingizda so‘rov qurilmangizdan tarmoq orqali xizmat ko‘rsatuvchi kompyuterga boradi, javob esa qaytadi.",
+            "Internet: dunyodagi ko‘plab tarmoqlarni bog‘lab, qurilmalar o‘rtasida ma’lumot almashishga imkon beradigan aloqa tizimi. Saytni ochganingizda so‘rov qurilmangizdan tarmoq orqali xizmat ko‘rsatuvchi kompyuterga boradi, javob esa qaytadi.",
             "Wi-Fi qurilmangizni yaqin atrofdagi routerga simsiz ulaydi. Router uy ichidagi telefon, noutbuk va boshqa qurilmalar uchun tarmoqni boshqaradi. Modem yoki optik terminal provayder tarmog‘i bilan aloqani ta’minlashi mumkin; ayrim qurilmalarda modem va router bitta qutida bo‘ladi.",
             "Wi-Fi ga ulangan bo‘lish internetga chiqish bor degani emas. Router provayder tarmog‘idan uzilgan, xizmat vaqtincha ishlamayotgan yoki faqat bitta qurilmada muammo bo‘lishi mumkin. Avval boshqa sayt yoki boshqa qurilmani tekshiring, keyin Wi-Fi ni o‘chirib-yoqing; routerdagi simlarni tortmang va sozlamani o‘zgartirishdan oldin tarmoq egasidan so‘rang."
           ],
@@ -4682,8 +4682,8 @@
           ],
           "introduction": "Onlayn darsga kirish uchun Chrome belgisini bosdingiz. Brauzer saytni ko‘rsatadi; sayt va Google qidiruvi esa brauzerning o‘zi emas. Ularni ajratib olsak, kerakli oynani tez topamiz.",
           "explanation": [
-            "Brauzer — veb-sahifalarni ochib ko‘rsatadigan dastur. Microsoft Edge, Google Chrome va Mozilla Firefox keng tarqalgan brauzerlardir. Windows bilan Edge kelishi Chrome yoki Firefox hamma kompyuterda o‘rnatilgan degani emas.",
-            "Yuqoridagi manzil satriga sayt manzilini yozishingiz yoki qidiruv so‘zini kiritishingiz mumkin. Tab — bitta brauzer oynasidagi alohida sahifa. Tablar ko‘paysa, sarlavha yoki belgi orqali kerakli sahifani tanlang; yangi tabni Ctrl+T bilan ochish mumkin.",
+            "Brauzer: veb-sahifalarni ochib ko‘rsatadigan dastur. Microsoft Edge, Google Chrome va Mozilla Firefox keng tarqalgan brauzerlardir. Windows bilan Edge kelishi Chrome yoki Firefox hamma kompyuterda o‘rnatilgan degani emas.",
+            "Yuqoridagi manzil satriga sayt manzilini yozishingiz yoki qidiruv so‘zini kiritishingiz mumkin. Tab: bitta brauzer oynasidagi alohida sahifa. Tablar ko‘paysa, sarlavha yoki belgi orqali kerakli sahifani tanlang; yangi tabni Ctrl+T bilan ochish mumkin.",
             "Orqaga va oldinga tugmalari hozirgi tabning ko‘rgan sahifalari bo‘ylab yuradi. Yangilash sahifani qayta so‘raydi; u saqlanmagan shaklni yubormasligi mumkin. Umumiy kompyuterda akkauntdan chiqish va brauzerni yopish muhim, chunki tabni yopishning o‘zi har doim akkauntdan chiqarmaydi."
           ],
           "terms": [
@@ -4858,7 +4858,7 @@
           ],
           "introduction": "Siz bank xizmatiga kirmoqchisiz, qidiruvda o‘xshash nomli bir nechta natija chiqdi. Natija sarlavhasiga qarab bosishdan oldin haqiqiy manzilni tekshirish odatini mashq qilamiz.",
           "explanation": [
-            "URL — veb-sahifaning manzili. Masalan, https://www.example.uz/yangiliklar ichida https aloqa usuli, www.example.uz esa domen, /yangiliklar sahifaning yo‘liga o‘xshaydi. Domenning asosiy nomini diqqat bilan o‘qing; qo‘shimcha harf yoki boshqa domen firibgar nusxani yashirishi mumkin.",
+            "URL: veb-sahifaning manzili. Masalan, https://www.example.uz/yangiliklar ichida https aloqa usuli, www.example.uz esa domen, /yangiliklar sahifaning yo‘liga o‘xshaydi. Domenning asosiy nomini diqqat bilan o‘qing; qo‘shimcha harf yoki boshqa domen firibgar nusxani yashirishi mumkin.",
             "Google kabi qidiruv tizimi siz kiritgan so‘zlarga mos sahifalarni tartiblaydi. Natijaning tepasida “Ad” yoki “Sponsored” deb belgilangan reklama bo‘lishi mumkin. Reklama avtomatik ravishda firibgarlik degani emas, lekin u organik natijadan farq qiladi; rasmiy xizmatni qidirganda manzilni mustaqil tekshiring.",
             "HTTPS brauzer bilan sayt orasidagi aloqani shifrlashga yordam beradi va aloqa o‘zgartirilmaganini tekshiradi. U sayt egasining ishonchli ekanini kafolatlamaydi: firibgar sayt ham HTTPS ishlatishi mumkin. Maxfiy ma’lumot kiritishdan oldin domenni rasmiy hujjat yoki ishonchli manbadan solishtiring."
           ],
@@ -4912,13 +4912,13 @@
             "kind": "diagram",
             "title": "URL ning qismlari",
             "labels": [
-              "https:// — aloqa protokoli",
-              "example.uz — ro‘yxatdan o‘tgan domen; portal.example.uz — xost",
-              "/darslar/1 — sahifa yo‘li",
-              "Reklama — pulli natija belgisi"
+              "https://: aloqa protokoli",
+              "example.uz: ro‘yxatdan o‘tgan domen; portal.example.uz: xost",
+              "/darslar/1: sahifa yo‘li",
+              "Reklama: pulli natija belgisi"
             ],
             "caption": "Shifrlangan aloqa foydali, ammo siz kiritayotgan domen baribir to‘g‘ri ekanini alohida tekshiring.",
-            "altText": "URL ning qismlari. https:// — aloqa protokoli. example.uz — ro‘yxatdan o‘tgan domen; portal.example.uz — xost. /darslar/1 — sahifa yo‘li. Reklama — pulli natija belgisi. Shifrlangan aloqa foydali, ammo siz kiritayotgan domen baribir to‘g‘ri ekanini alohida tekshiring.",
+            "altText": "URL ning qismlari. https://: aloqa protokoli. example.uz: ro‘yxatdan o‘tgan domen; portal.example.uz: xost. /darslar/1: sahifa yo‘li. Reklama: pulli natija belgisi. Shifrlangan aloqa foydali, ammo siz kiritayotgan domen baribir to‘g‘ri ekanini alohida tekshiring.",
             "assetSource": "O‘quv mavzusiga mos, ilova ichida semantik HTML/SVG ko‘rinishida chiziladi; tashqi rasm ishlatilmaydi."
           },
           "activity": {
@@ -5208,7 +5208,7 @@
           ],
           "introduction": "O‘qituvchi topshiriqni PDF qilib yubordi; siz uni kompyuterda saqlab, keyin portalga javob yuklashingiz kerak. Bu ikki amal qarama-qarshi yo‘nalishda ketadi va ikkalasida ham faylni tekshirish muhim.",
           "explanation": [
-            "Yuklab olish (download) — internetdagi manbadan faylni o‘z qurilmangizga olish. Yuklash (upload) — qurilmangizdagi faylni sayt yoki bulut xizmatiga yuborish. Yuklab olingan fayl ko‘pincha Downloads papkasida paydo bo‘ladi, ammo brauzer sozlamasi yoki tanlangan joy buni o‘zgartirishi mumkin.",
+            "Yuklab olish (download): internetdagi manbadan faylni o‘z qurilmangizga olish. Yuklash (upload): qurilmangizdagi faylni sayt yoki bulut xizmatiga yuborish. Yuklab olingan fayl ko‘pincha Downloads papkasida paydo bo‘ladi, ammo brauzer sozlamasi yoki tanlangan joy buni o‘zgartirishi mumkin.",
             "Faylni qidiruvdagi tasodifiy havoladan emas, ishlab chiqaruvchi yoki tashkilotning rasmiy saytidan oling. Yuklashdan oldin domen, fayl nomi, turi va nima uchun kerakligini tekshiring. Hujjatlar uchun PDF, DOCX yoki XLSX bo‘lishi mumkin; noma’lum .exe dasturini ochmang, chunki u kompyuterda buyruqlar bajarishi mumkin.",
             "Yuklash oynasida tanlangan fayl nomi va qabul qiluvchi saytni tekshiring. Pasport, tibbiy ma’lumot yoki ish hujjatini ruxsatsiz saytga yuklamang. Fayl yuborilgach, sayt tasdiq xabari yoki fayl nomini ko‘rsatganini ko‘ring; umumiy kompyuterda nusxani qoldirmang."
           ],
@@ -5268,8 +5268,8 @@
               "Upload: qurilma → xizmat",
               "Qabul qiluvchini tekshirish"
             ],
-            "caption": "Fayl manbasi va qabul qiluvchi — ikkala yo‘nalishda ham xavfsizlik qarorining muhim qismi.",
-            "altText": "Fayl qaysi tomonga yuradi?. Download: internet → qurilma. Rasmiy manbani tekshirish. Downloads papkasini ko‘rish. Upload: qurilma → xizmat. Qabul qiluvchini tekshirish. Fayl manbasi va qabul qiluvchi — ikkala yo‘nalishda ham xavfsizlik qarorining muhim qismi.",
+            "caption": "Fayl manbasi va qabul qiluvchi: ikkala yo‘nalishda ham xavfsizlik qarorining muhim qismi.",
+            "altText": "Fayl qaysi tomonga yuradi?. Download: internet → qurilma. Rasmiy manbani tekshirish. Downloads papkasini ko‘rish. Upload: qurilma → xizmat. Qabul qiluvchini tekshirish. Fayl manbasi va qabul qiluvchi: ikkala yo‘nalishda ham xavfsizlik qarorining muhim qismi.",
             "assetSource": "O‘quv mavzusiga mos, ilova ichida semantik HTML/SVG ko‘rinishida chiziladi; tashqi rasm ishlatilmaydi."
           },
           "activity": {
@@ -5452,7 +5452,7 @@
           ],
           "introduction": "O‘qituvchi topshiriqni email bilan yuborganini aytdi. Siz xatni qayerdan topish va kerakli xabarni qanday tanishni bilishingiz kerak; email manzili noto‘g‘ri bo‘lsa, xabar boshqa kishiga borishi mumkin.",
           "explanation": [
-            "Email — internet orqali yuboriladigan elektron xat. Manzilda odatda foydalanuvchi nomi, @ belgisi va domen bo‘ladi: dilnoza@example.uz. @ belgisidan oldingi qismni va domenni to‘g‘ri yozish muhim; bitta harf xatosi boshqa manzilga olib borishi mumkin.",
+            "Email: internet orqali yuboriladigan elektron xat. Manzilda odatda foydalanuvchi nomi, @ belgisi va domen bo‘ladi: dilnoza@example.uz. @ belgisidan oldingi qismni va domenni to‘g‘ri yozish muhim; bitta harf xatosi boshqa manzilga olib borishi mumkin.",
             "Pochta xizmatida Inbox/Входящие kelgan xatlar, Sent/Отправленные yuborilganlar, Drafts/Черновики tugallanmagan xatlar, Spam/Спам esa xizmat shubhali deb belgilagan xatlar uchun ishlatiladi. Spam filtri xato qilishi mumkin; kutilgan xat ko‘rinmasa, spamni ehtiyotkorlik bilan ko‘ring.",
             "Xatning ko‘rinadigan ismiga qarab yuboruvchini tasdiqlab bo‘lmaydi. Manzilning domenini va nima so‘rayotganini tekshiring. Parol, tasdiqlash kodi yoki pulni shoshiltirib so‘rash xavf belgisi. Kutilmagan xatni ichidagi telefon yoki havola orqali tekshirmang; tanish rasmiy kanalni o‘zingiz oching."
           ],
@@ -5628,8 +5628,8 @@
           ],
           "introduction": "O‘qituvchiga topshiriqni kechikish sababini tushuntirib, muddat so‘ramoqchisiz. Qisqa va hurmatli xat oluvchiga vaziyatni tez tushunishga yordam beradi.",
           "explanation": [
-            "Yaxshi email mavzusi xat nima haqida ekanini qisqa aytadi: “Matematika topshirig‘i — 8-B, Dilnoza”. Matnda salomlashuv, maqsad, kerakli tafsilot va muloyim yakun bo‘ladi. Bitta xatda bitta asosiy vazifa bo‘lsin.",
-            "To — asosiy qabul qiluvchi, Cc — boshqalarga ochiq nusxa, Bcc — boshqa qabul qiluvchilar manzilini o‘zaro ko‘rsatmasdan nusxa yuborish uchun. Bcc ni maxfiylik ehtiyoji bo‘lsa va tashkilot qoidasi ruxsat etsa ishlating; bu yashirin nazorat uchun emas.",
+            "Yaxshi email mavzusi xat nima haqida ekanini qisqa aytadi: “Matematika topshirig‘i: 8-B, Dilnoza”. Matnda salomlashuv, maqsad, kerakli tafsilot va muloyim yakun bo‘ladi. Bitta xatda bitta asosiy vazifa bo‘lsin.",
+            "To: asosiy qabul qiluvchi, Cc: boshqalarga ochiq nusxa, Bcc: boshqa qabul qiluvchilar manzilini o‘zaro ko‘rsatmasdan nusxa yuborish uchun. Bcc ni maxfiylik ehtiyoji bo‘lsa va tashkilot qoidasi ruxsat etsa ishlating; bu yashirin nazorat uchun emas.",
             "Yuborish tugmasi xatni darhol jo‘natishi mumkin. Avval oluvchi manzilini, ayniqsa avtomatik to‘ldirish tanlovini, mavzuni, ohangni, imlo va ilovani tekshiring. Xato yuborsangiz, xizmatda qisqa “undo send” muddati bo‘lishi mumkin, lekin bunga tayanmang."
           ],
           "terms": [
@@ -5728,7 +5728,7 @@
               "options": [
                 "Salom",
                 "Tez oching!!!",
-                "Tarix loyihasi — muddat bo‘yicha savol",
+                "Tarix loyihasi: muddat bo‘yicha savol",
                 "Bo‘sh qoldirish"
               ]
             },
@@ -5979,7 +5979,7 @@
           ],
           "introduction": "Guruh loyihasiga uch kishi turli joydan hissa qo‘shishi kerak. Faylni emailda qayta-qayta yuborish o‘rniga bir nusxada hamkorlik qilish mumkin, ammo ruxsat darajasi ehtiyotkor tanlanadi.",
           "explanation": [
-            "Bulut xotira — fayllar internet xizmatida saqlanadigan joy. Google Drive kabi xizmat faylga turli qurilmadan kirishga va hamkorlikka yordam beradi. Internet bo‘lmasa, xizmatdagi onlayn nusxaga kira olmasligingiz mumkin; ayrim xizmatlar offline rejimni alohida yoqishni talab qiladi.",
+            "Bulut xotira: fayllar internet xizmatida saqlanadigan joy. Google Drive kabi xizmat faylga turli qurilmadan kirishga va hamkorlikka yordam beradi. Internet bo‘lmasa, xizmatdagi onlayn nusxaga kira olmasligingiz mumkin; ayrim xizmatlar offline rejimni alohida yoqishni talab qiladi.",
             "Ulashish ruxsatlari odatda Viewer ko‘rish, Commenter izoh qoldirish, Editor tahrirlash imkonini beradi. Eng kam kerakli huquqni bering: hujjatni faqat ko‘rishi kerak odamga Editor bermang. Link access sozlamasi barcha internet foydalanuvchilariga ochilishi mumkin, shuning uchun “restricted” yoki aniq odamlarni tanlang.",
             "Bir nechta odam bir hujjatda ishlaganda izoh va versiyalar foydali. Fayl egasi ruxsatni keyin tekshirishi, o‘zgartirishi yoki olib tashlashi mumkin. Bulutga saqlashning o‘zi to‘liq zaxira kafolati emas; muhim fayl uchun xizmat siyosati va tashkilot zaxira qoidalariga amal qiling."
           ],
@@ -6221,7 +6221,7 @@
           ],
           "introduction": "Siz ona tili fanidan insho yozishingiz kerak, ammo kompyuterda Word belgisi ko‘rinmayapti. Hujjat tayyorlashning bir nechta qonuniy yo‘li bor; avval qaysi dastur mavjudligini va saqlash joyini aniqlaymiz.",
           "explanation": [
-            "Word — matnli hujjat yaratish dasturi; Google Docs brauzer orqali ishlaydigan muqobil, LibreOffice Writer esa kompyuterga o‘rnatiladigan bepul, ochiq manbali muqobildir. Word desktop versiyasi odatda tegishli litsenziya yoki Microsoft 365 obunasini talab qiladi. Microsoft Word for the web ayrim asosiy vazifalarni bepul Microsoft account bilan beradi; ayrim imkoniyatlar reja va hisob turiga bog‘liq.",
+            "Word: matnli hujjat yaratish dasturi; Google Docs brauzer orqali ishlaydigan muqobil, LibreOffice Writer esa kompyuterga o‘rnatiladigan bepul, ochiq manbali muqobildir. Word desktop versiyasi odatda tegishli litsenziya yoki Microsoft 365 obunasini talab qiladi. Microsoft Word for the web ayrim asosiy vazifalarni bepul Microsoft account bilan beradi; ayrim imkoniyatlar reja va hisob turiga bog‘liq.",
             "Google Docs shaxsiy Google account bilan ishlatilishi mumkin; maktab yoki ish tashkiloti alohida Google Workspace rejasini boshqarishi mumkin. Foydalanuvchi shartlari, saqlash hajmi va tashkilot siyosati farq qiladi. Dastur “aktivator”ini yoki buzilgan nusxasini yuklamang; o‘qituvchi yoki administrator bergan qonuniy litsenziyadan foydalaning.",
             "Bo‘sh hujjat ochgach, sarlavha va matnni kiriting. Save/Сохранить yoki Ctrl+S bilan faylga nom va joy tanlang, masalan Documents/Maktab/Insho.docx. DOCX ko‘p muharrirlar orasida almashishga yordam beradi, PDF esa ko‘rinishni saqlab tarqatish uchun qulay; format almashganda maketni qayta tekshiring."
           ],
@@ -6752,7 +6752,7 @@
           ],
           "introduction": "Oilaviy xarajatlar qog‘ozda yozilgani uchun oy oxirida jami topish qiyin. Elektron jadval ma’lumotni kataklarga tartiblaydi va keyin hisoblashga tayyorlaydi.",
           "explanation": [
-            "Elektron jadval qator va ustunlardan iborat. Ustunlar harf bilan (A, B, C), qatorlar raqam bilan (1, 2, 3) belgilanadi. A1 birinchi ustun va birinchi qator kesishgan katakdir. Katak — bitta qiymat yoki formula kiritiladigan joy.",
+            "Elektron jadval qator va ustunlardan iborat. Ustunlar harf bilan (A, B, C), qatorlar raqam bilan (1, 2, 3) belgilanadi. A1 birinchi ustun va birinchi qator kesishgan katakdir. Katak: bitta qiymat yoki formula kiritiladigan joy.",
             "Jadvalni avval sarlavhalardan boshlang: Sana, Kategoriya, Izoh, Summa (so‘m). Har bir qator bitta yozuvni ifodalasin. Masalan, “08.12.2026 | Yo‘l kira | Avtobus | 5 000”. Bir ustunda sanalarni sana, summalarni son sifatida izchil kiriting.",
             "Katakka raqam o‘rniga “besh ming so‘m” kabi matn kiritilsa, summa yig‘indisiga qo‘shilmasligi mumkin. Ko‘rinish uchun katak formatini Currency/Валюта qilib o‘zgartiring, qiymatning o‘zini matnga aylantirmang. Ishni .xlsx yoki xizmatning o‘z formatida saqlang; CSV oddiy qiymatlarni saqlaydi, ammo ba’zi format va bir nechta varaqlarni saqlamasligi mumkin."
           ],
@@ -6810,10 +6810,10 @@
               "B ustuni: Kategoriya",
               "C ustuni: Izoh",
               "D ustuni: Summa (so‘m)",
-              "D3 — ustun D, qator 3"
+              "D3: ustun D, qator 3"
             ],
             "caption": "Har bir qator bitta xarajat. Birinchi qator sarlavhalari keyin saralash va filtrlashni tushunarli qiladi.",
-            "altText": "Xarajatlar jadvalining kataklari. A ustuni: Sana. B ustuni: Kategoriya. C ustuni: Izoh. D ustuni: Summa (so‘m). D3 — ustun D, qator 3. Har bir qator bitta xarajat. Birinchi qator sarlavhalari keyin saralash va filtrlashni tushunarli qiladi.",
+            "altText": "Xarajatlar jadvalining kataklari. A ustuni: Sana. B ustuni: Kategoriya. C ustuni: Izoh. D ustuni: Summa (so‘m). D3: ustun D, qator 3. Har bir qator bitta xarajat. Birinchi qator sarlavhalari keyin saralash va filtrlashni tushunarli qiladi.",
             "assetSource": "O‘quv mavzusiga mos, ilova ichida semantik HTML/SVG ko‘rinishida chiziladi; tashqi rasm ishlatilmaydi."
           },
           "activity": {
@@ -6929,7 +6929,7 @@
           "introduction": "Beshta xarajatni kalkulyatorda alohida qo‘shish o‘rniga jadvalning o‘zi jami va o‘rtachani hisoblay oladi. Formula qiymatlarga bog‘langan bo‘lsa, raqam o‘zgarganda natija ham yangilanadi.",
           "explanation": [
             "Formula tenglik belgisi (=) bilan boshlanadi. Masalan, =B2+B3 ikkita katakni qo‘shadi. SUM funksiyasi =SUM(B2:B6) ko‘rinishida B2 dan B6 gacha bo‘lgan kataklar diapazonini yig‘adi. Ikki nuqta diapazon boshlanishi va oxirini bildiradi.",
-            "AVERAGE diapazondagi raqamlarning o‘rtachasini hisoblaydi: =AVERAGE(B2:B6). Bo‘sh katak va matn kiritilgan kataklar odatiy holatda hisobga boshqacha ta’sir qiladi; formula natijasini kutilgan son bilan taqqoslab ko‘ring. Bu oddiy o‘rtacha qiymat, og‘irliklangan o‘rtacha emas.",
+            "AVERAGE diapazondagi raqamlarning o‘rtachasini hisoblaydi: =AVERAGE(B2:B6). AVERAGE bo‘sh va matnli kataklarni hisobga olmaydi, faqat raqamlarning o‘rtachasini oladi; nol kiritilgan katak esa hisobga kiradi. Formula natijasini kutilgan son bilan taqqoslab ko‘ring. Bu oddiy o‘rtacha qiymat, og‘irliklangan o‘rtacha emas.",
             "Funksiya nomi dastur tili va hudud sozlamasiga qarab mahalliy nomda ko‘rinishi mumkin: ingliz Excel da SUM, AVERAGE; rus lokalizatsiyasida ko‘pincha СУММ, СРЗНАЧ. Argument ajratgichi ham sozlamaga qarab vergul yoki nuqta-vergul bo‘lishi mumkin. Xatolik chiqsa, formula tili, qavs, diapazon va katak turi to‘g‘riligini tekshiring."
           ],
           "terms": [
@@ -7011,7 +7011,7 @@
           ],
           "assignment": {
             "instructions": [
-              "Oylik xarajat jadvaliga 5–8 ta xayoliy summa kiriting.",
+              "Oylik xarajat jadvaliga 5-8 ta xayoliy summa kiriting.",
               "Jami va o‘rtacha qiymatni alohida formulalar bilan hisoblang.",
               "Bitta qiymatni o‘zgartirib, natija avtomatik yangilanganini tekshiring."
             ],
@@ -7284,7 +7284,7 @@
           ],
           "introduction": "Siz Navro‘z an’analari haqida sinfga 3 daqiqalik taqdimot qilasiz. Slaydlar gapirishingizga yordam berishi kerak; ular uzun inshoni ekranga ko‘chirish uchun emas.",
           "explanation": [
-            "Yaxshi taqdimot avval auditoriya va maqsadni aniqlaydi: tinglovchi nimani eslab qolishi kerak? Uch daqiqalik mavzuga kirish, 2–3 asosiy fikr va yakun yetishi mumkin. Har bir slaydda bitta asosiy xabar bo‘lsin; umumiy slayd soni vazifa va nutq vaqtiga bog‘liq.",
+            "Yaxshi taqdimot avval auditoriya va maqsadni aniqlaydi: tinglovchi nimani eslab qolishi kerak? Uch daqiqalik mavzuga kirish, 2-3 asosiy fikr va yakun yetishi mumkin. Har bir slaydda bitta asosiy xabar bo‘lsin; umumiy slayd soni vazifa va nutq vaqtiga bog‘liq.",
             "Matnni qisqa qiling: sarlavha va bir nechta tayanch ibora, qolganini og‘zaki izohlang. Matn bilan fon kontrasti yetarli bo‘lsin, mayda yozuv va bezakli animatsiya diqqatni chalg‘itadi. Rasm yoki diagramma fikrni tushuntirsin, manbasi ko‘rsatilishi kerak.",
             "Slayd-shouni boshidan yoki joriy slayddan boshlash mumkin; prezentatsiya paytida o‘qituvchi boshqaruvi va qurilma sozlamasi farqlanishi mumkin. Taqdimotni .pptx sifatida tahrir uchun saqlang; agar ko‘rish kifoya bo‘lsa, topshiriq ruxsat etsa PDF eksport qiling. Boshqa kompyuterda shrift va video kabi elementlar boshqacha ko‘rinishi mumkin, shuning uchun oldindan ko‘ring."
           ],
@@ -7367,7 +7367,7 @@
           ],
           "assignment": {
             "instructions": [
-              "Navro‘z yoki o‘qish mavzusida 5–7 slaydli taqdimot yarating.",
+              "Navro‘z yoki o‘qish mavzusida 5-7 slaydli taqdimot yarating.",
               "Sarlavha, 3 asosiy fikr, dalil yoki mos rasm va yakun kiriting.",
               "Slayd-shouni sinab, faylni .pptx sifatida saqlang."
             ],
@@ -7703,7 +7703,7 @@
           ],
           "introduction": "Telefoningizga “hisobingiz bir soatda yopiladi, shu havolaga kiring” degan SMS keldi. Shoshiltirish sizni tekshirmasdan bosishga undaydi; biz xabarni xavfsiz tekshiramiz.",
           "explanation": [
-            "Phishing — firibgar o‘zini bank, maktab, yetkazib beruvchi yoki tanish odamdek ko‘rsatib, parol, pul yoki shaxsiy ma’lumot olishga urinadigan usul. Xabar email, SMS, qo‘ng‘iroq, ijtimoiy tarmoq yoki QR kod orqali kelishi mumkin.",
+            "Phishing: firibgar o‘zini bank, maktab, yetkazib beruvchi yoki tanish odamdek ko‘rsatib, parol, pul yoki shaxsiy ma’lumot olishga urinadigan usul. Xabar email, SMS, qo‘ng‘iroq, ijtimoiy tarmoq yoki QR kod orqali kelishi mumkin.",
             "Belgilar: kutilmagan shoshilinch tahdid, sovrin va’dasi, notanish yuboruvchi, domen imlosidagi farq, parol yoki MFA kodini so‘rash, kutilmagan fayl yoki to‘lov talabi. Bitta belgi o‘zi xatni firibgar deb isbotlamasligi mumkin, lekin tekshirishga sabab bo‘ladi.",
             "Havolani bosmasdan rasmiy manzilni brauzerga o‘zingiz kiriting yoki xizmatning tanish raqami orqali bog‘laning. Xabarni tashkilotning report/junk funksiyasi yoki IT mas’uliga yuboring. Agar ma’lumot kiritib qo‘ygan bo‘lsangiz, qurilmangizda rasmiy saytdan parolni yangilang, MFA ni tekshiring va moliyaviy ma’lumot bo‘lsa bankka darhol xabar bering."
           ],
@@ -8056,7 +8056,7 @@
           "explanation": [
             "Antivirus zararli dasturlarni topish va bloklashga yordam beradi. Windows 11 dagi Windows Security/Microsoft Defender ko‘plab qurilmalarda ichki himoyani beradi; menyu va boshqaruv tashkilot siyosatiga qarab farq qilishi mumkin. Antivirus barcha firibgarlik yoki xatoni to‘xtatmaydi, shuning uchun ehtiyotkor xatti-harakat ham zarur.",
             "Windows va dastur yangilanishlari xavfsizlik tuzatishlari va barqarorlik yaxshilanishlarini olib kelishi mumkin. Windows Update holatini Settings dan ko‘ring. Yangilash vaqtida quvvat va internet kerak bo‘lishi mumkin; noutbukni quvvatga ulang, ishni saqlang va noma’lum “update” havolasini bosmang.",
-            "Backup — asl fayldan alohida saqlangan nusxa; asl disk buzilsa yoki fayl xato o‘chsa tiklashga yordam beradi. Muhim hujjatni ruxsatli bulutga yoki tashqi diskka nusxalang. Bulut sinxronlash o‘chirishni ham tarqatishi mumkin, shuning uchun versiya tarixi yoki alohida nusxani tekshiring. Zaxira borligini bilish uchun vaqti-vaqti bilan faylni ochib ko‘ring."
+            "Backup: asl fayldan alohida saqlangan nusxa; asl disk buzilsa yoki fayl xato o‘chsa tiklashga yordam beradi. Muhim hujjatni ruxsatli bulutga yoki tashqi diskka nusxalang. Bulut sinxronlash o‘chirishni ham tarqatishi mumkin, shuning uchun versiya tarixi yoki alohida nusxani tekshiring. Zaxira borligini bilish uchun vaqti-vaqti bilan faylni ochib ko‘ring."
           ],
           "terms": [
             {
@@ -8230,8 +8230,8 @@
           ],
           "introduction": "AI yordamchisi “2026-yilgi stipendiya muddati 31-dekabr” dedi, ammo havola ko‘rsatmadi. Bu javobni asos qilib hujjat topshirish xavfli; avval AI matnini dalil bilan tekshiramiz.",
           "explanation": [
-            "Internet etiketi — xabar va munozarada boshqalarga hurmat bilan muomala qilish. Fikrga javob bering, odamni haqorat qilmang; kinoya yoki katta harflar noto‘g‘ri talqin qilinishi mumkin. Guruhga yozishdan oldin kim o‘qishini va xabar ulashishga ruxsatingiz borligini o‘ylang.",
-            "Raqamli iz — post, rasm, izoh va ulashilgan fayllarning vaqt o‘tib ham qolishi mumkin bo‘lgan izi. “Faqat do‘stlar ko‘radi” sozlamasi ham skrinshot yoki qayta ulashishni to‘liq to‘xtatmaydi. Boshqa odamning rasmi yoki telefonini ruxsatsiz joylamang; keyin o‘chirish ham nusxalarni yo‘q qilmaydi.",
+            "Internet etiketi: xabar va munozarada boshqalarga hurmat bilan muomala qilish. Fikrga javob bering, odamni haqorat qilmang; kinoya yoki katta harflar noto‘g‘ri talqin qilinishi mumkin. Guruhga yozishdan oldin kim o‘qishini va xabar ulashishga ruxsatingiz borligini o‘ylang.",
+            "Raqamli iz: post, rasm, izoh va ulashilgan fayllarning vaqt o‘tib ham qolishi mumkin bo‘lgan izi. “Faqat do‘stlar ko‘radi” sozlamasi ham skrinshot yoki qayta ulashishni to‘liq to‘xtatmaydi. Boshqa odamning rasmi yoki telefonini ruxsatsiz joylamang; keyin o‘chirish ham nusxalarni yo‘q qilmaydi.",
             "Generativ AI foydali qoralama yoki izoh beradi, lekin ba’zan ishonchli ohangda noto‘g‘ri fakt, sana yoki mavjud bo‘lmagan manbani chiqarishi mumkin. Muhim javobni rasmiy birlamchi manbada mustaqil tekshiring, hujjat sanasi va hisob-kitobni solishtiring. AI ga parol, bank rekviziti, pasport yoki boshqa birovning maxfiy ma’lumotini kiritmang. O‘qish topshirig‘ida AI dan foydalanish qoidalariga amal qilib, AI yaratgan ishni o‘zingizniki deb ko‘rsatmang."
           ],
           "terms": [
@@ -9006,7 +9006,7 @@
           ],
           "introduction": "Topshiriqni chop etish kerak, lekin Windows joy kamligini va printer Offline ekanini ko‘rsatmoqda. Avval fayllarni shoshilib o‘chirmay joyni, keyin printer ulanishini tekshiramiz.",
           "explanation": [
-            "Diskda bo‘sh joy kam bo‘lsa, Settings / Параметры / Sozlamalar → System / Система / Tizim → Storage / Память / Xotira orqali foydalanish toifalarini ko‘ring. Downloads / Загрузки / Yuklamalar va Recycle Bin / Корзина / Savat ichidagi o‘zingizning fayllarni ochib ko‘ring, faqat kerak emasligini bilsangiz o‘chiring. Temporary files / Временные файлы / Vaqtinchalik fayllar va Storage Sense / Контроль памяти / Xotira nazorati kabi vositalar Windows sozlamalarida bor, lekin tanlovlarini o‘qib chiqing; Windows yoki Program Files / Программные файлы / Dastur fayllari papkalarini qo‘lda o‘chirmang.",
+            "Diskda bo‘sh joy kam bo‘lsa, Settings / Параметры / Sozlamalar → System / Система / Tizim → Storage / Память / Xotira orqali foydalanish toifalarini ko‘ring. Downloads / Загрузки / Yuklamalar va Recycle Bin / Корзина / Savat ichidagi o‘zingizning fayllarni ochib ko‘ring, faqat kerak emasligini bilsangiz o‘chiring. Temporary files / Временные файлы / Vaqtinchalik fayllar va Storage Sense / Контроль памяти / Xotira nazorati kabi vositalar Windows sozlamalarida bor. Lekin tanlovlarini o‘qib chiqing. Windows yoki Program Files / Программные файлы / Dastur fayllari papkalarini qo‘lda o‘chirmang.",
             "Windows Update yangilanish o‘rnatayotgan bo‘lsa, qurilmani tokdan ajratmang va qayta-qayta majburan o‘chirmang. Noutbuk quvvatga ulangan bo‘lsin, ishni saqlang va Settings / Параметры / Sozlamalar holatini tekshiring. Tashkilot qurilmasida yangilanish vaqti IT siyosati bilan boshqarilishi mumkin.",
             "Printer ishlamasa, to‘g‘ri printer tanlanganmi, quvvat va kabel/Wi-Fi ulanganmi, qog‘oz va siyoh/toner bormi tekshiring. Windows printer queue/navbatida hujjat kutib qolgan bo‘lishi mumkin; o‘zingiz yuborgan keraksiz ishni bekor qiling. Drayverni noma’lum saytdan olmang; ishlab chiqaruvchi yoki tashkilotning rasmiy yordamini ishlating."
           ],
@@ -9185,7 +9185,7 @@
           ],
           "introduction": "Mahallada kitobxonlik tadbiri bo‘ladi. Sizga e’lon, taxminiy xarajatlar va uch daqiqalik taqdimot tayyorlash topshirildi. Bu yakuniy loyiha fayl boshqaruvi, ofis dasturlari, internet va xavfsizlik ko‘nikmalarini birlashtiradi.",
           "explanation": [
-            "Loyihani bajarishga taxminan 45–60 daqiqa ajrating; xohlasangiz saqlangan holatda bir necha o‘tirishda davom ettiring. Ishni Tadbir_Kitobxonlik papkasidan boshlang: Hujjatlar, Jadval, Taqdimot va PDF kabi bo‘limlar yarating. Faylga sana yoki mazmunni bildiradigan nom bering. Tushunarli nom va papka tuzilmasi natijani topish, tekshirish va ulashishni osonlashtiradi.",
+            "Loyihani bajarishga taxminan 45-60 daqiqa ajrating; xohlasangiz saqlangan holatda bir necha o‘tirishda davom ettiring. Ishni Tadbir_Kitobxonlik papkasidan boshlang: Hujjatlar, Jadval, Taqdimot va PDF kabi bo‘limlar yarating. Faylga sana yoki mazmunni bildiradigan nom bering. Tushunarli nom va papka tuzilmasi natijani topish, tekshirish va ulashishni osonlashtiradi.",
             "Matn hujjatida tadbir maqsadi, vaqt-joy va aloqa usulini yozing; sarlavha va jadval bilan o‘qiladigan qiling. Elektron jadvalda kamida beshta xayoliy xarajatni alohida qatorga kiriting, SUM bilan jami hisoblang va natijani qo‘lda taxminan tekshiring. Taqdimotda kirish, asosiy fikrlar va yakun bo‘lsin; slaydlar uzun matn emas, tayanch fikrlarni ko‘rsatsin.",
             "Hujjatni PDF ga eksport qilib, ochib sahifa soni va matnni tekshiring. Tahrir uchun asl DOCX yoki boshqa ishchi nusxani saqlang. Yakuniy fayllarni kursdosh bilan ulashishda faqat zarur ko‘rish/tahrir ruxsatini tanlang; umumiy linkni va qabul qiluvchini tekshiring. Yakunda shaxsiy ma’lumot yo‘qligi va fayllar saqlanganini tekshirib, umumiy qurilmadan chiqib keting."
           ],
@@ -9242,12 +9242,12 @@
               "Papka: Tadbir_Kitobxonlik",
               "Hujjat: e’lon + jadval",
               "Jadval: 5+ xarajat + SUM",
-              "Taqdimot: 5–7 slayd",
+              "Taqdimot: 5-7 slayd",
               "PDF: eksport + qayta ko‘rish",
               "Ulashish: aniq ruxsat + xavfsizlik"
             ],
             "caption": "Har mahsulot boshqasini qo‘llaydi. Yuborishdan oldin format, hisob, fayl nomi va qabul qiluvchini tekshiring.",
-            "altText": "Yakuniy loyiha mahsulotlari va tekshiruv oqimi. Papka: Tadbir_Kitobxonlik. Hujjat: e’lon + jadval. Jadval: 5+ xarajat + SUM. Taqdimot: 5–7 slayd. PDF: eksport + qayta ko‘rish. Ulashish: aniq ruxsat + xavfsizlik. Har mahsulot boshqasini qo‘llaydi. Yuborishdan oldin format, hisob, fayl nomi va qabul qiluvchini tekshiring.",
+            "altText": "Yakuniy loyiha mahsulotlari va tekshiruv oqimi. Papka: Tadbir_Kitobxonlik. Hujjat: e’lon + jadval. Jadval: 5+ xarajat + SUM. Taqdimot: 5-7 slayd. PDF: eksport + qayta ko‘rish. Ulashish: aniq ruxsat + xavfsizlik. Har mahsulot boshqasini qo‘llaydi. Yuborishdan oldin format, hisob, fayl nomi va qabul qiluvchini tekshiring.",
             "assetSource": "O‘quv mavzusiga mos, ilova ichida semantik HTML/SVG ko‘rinishida chiziladi; tashqi rasm ishlatilmaydi."
           },
           "activity": {
@@ -9274,7 +9274,7 @@
               "Documents/Документы ichida Tadbir_Kitobxonlik papkasini yarating; ichida Hujjatlar, Jadval, Taqdimot va PDF bo‘limlarini tashkil qiling.",
               "Hujjat muharririda e’lon yozing: mavzu, maqsad, sana/vaqt, joy va tartibli sarlavha/jadval qo‘shing.",
               "Excel, Sheets yoki Calc da besh yoki undan ko‘p xayoliy xarajat kiriting; SUM bilan jami hisoblab, natijani tekshiring.",
-              "PowerPoint, Slides yoki Impress da 5–7 slaydlik taqdimot yarating; bitta slaydda bitta asosiy fikr va tegishli vizual bo‘lsin.",
+              "PowerPoint, Slides yoki Impress da 5-7 slaydlik taqdimot yarating; bitta slaydda bitta asosiy fikr va tegishli vizual bo‘lsin.",
               "E’lonni PDF ga eksport qiling, qayta ochib tekshiring va barcha fayllarni mos papkaga saqlang.",
               "Simulyatsiyada ustozga hujjatni ko‘rish yoki izoh, guruh rahbariga tahrir ruxsatini bering; ommaviy linkni yoqmang.",
               "Ruxsat berilgan shaxsiy yoki maktab joyiga yakuniy fayllarni saqlang; ularni qayta ochib nomi, joyi va mazmunini tekshiring. Umumiy qurilmadagi vaqtinchalik shaxsiy nusxalarni faqat zaxira joyi tekshirilgach olib tashlang va akkauntdan chiqing."
