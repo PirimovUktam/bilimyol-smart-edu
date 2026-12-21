@@ -1,0 +1,1053 @@
+{
+  "id": "lesson_tr_tys_07",
+  "skillId": "skill_tr_speaking",
+  "skillDomain": "speaking",
+  "cefrLevel": "C1",
+  "estimatedMinutes": 30,
+  "episodeTitle": "7-qism · TYS Konuşma ustaxonasi: 1 monolog + 7 savolda B2 vs C1 farqi",
+  "title": "TYS Konuşma ustaxonasi: 1 mustaqil monolog + 7 interaktiv savolda B2 va C1 javob farqi",
+  "titleRu": "Мастерская TYS Konuşma: разница между ответами B2 и C1 в 1 независимом монологе и 7 интерактивных вопросах",
+  "summary": "TYS 3. Oturum Konuşma sessiyasida (15 daq, 25 ball, majburiy baraj ≥16/25; 1 ta mustaqil monolog + 7 ta interaktiv savol) B2 va C1 javoblar o‘rtasidagi hal qiluvchi farqlarni jonli tahlil qilish: `hazırlık notu`, `konuyu çerçevelemek`, `ikili bakış açısı`, `avantaj-dezavantaj dengesi`, `gerekçelendirme derinliği`, `kendiliğindenlik`, `dolgu sesi` va `lafı dolandırmak` dan qochish, `dil sürçmesi` ni xotirjam tuzatish hamda `nokta atışı yapmak`.",
+  "summaryRu": "Практическая мастерская 3-й сессии TYS Konuşma (15 мин, 25 баллов, обязательный порог ≥16/25; 1 независимый монолог + 7 интерактивных вопросов): диагностика разницы между ответами B2 и C1, работа с краткими заметками (`hazırlık notu`), двусторонняя аргументация (`ikili bakış açısı`), глубина обоснования, спонтанность, отказ от пауз-заполнителей и точные ответы на уточняющие вопросы.",
+  "canDoUz": "TYS Konuşma 3-sessiyasida 5 daqiqalik mustaqil monologni 3 bandli `hazırlık notu` asosida chegaralab (`konuyu çerçevelemek`), ikki tomonlama nuqtayi nazar va jamlovchi xulosa bilan yakunlay olaman; 7 interaktiv savolda esa yuzaki qolmay (`yüzeysel kalmak`), `kanaatimce`, `madalyonun diğer yüzü` va `uzun vadede bakıldığında` ko‘priklari bilan C1 darajasida erkin javob bera olaman.",
+  "canDoRu": "Могу выстроить 5-минутный независимый монолог TYS по краткому плану (`hazırlık notu`) с чётким обрамлением темы, двусторонним анализом и итоговым обобщением, а также давать развёрнутые спонтанные ответы уровня C1 на все 7 интерактивных вопросов с точными дискурсивными связками.",
+  "sceneVisualId": "scene_academic_seminar",
+  "sceneVisualAltUz": "Akademik seminar xonasida TYS og‘zaki imtihon murabbiylari va nomzodlar 5 daqiqalik mustaqil monolog hamda 7 interaktiv savol yozuvlarini B2 va C1 mezonlari bo‘yicha tahlil qilmoqda.",
+  "sceneVisualAltRu": "В аудитории академического семинара тренеры и кандидаты TYS разбирают записи 5-минутного монолога и 7 интерактивных вопросов по критериям B2 и C1.",
+  "hookUz": "TYS 3. Oturumda atigi 15 daqiqangiz bor — 1 ta mustaqil monolog (~5 daq) + 7 ta interaktiv savol (~10 daq) — va Konuşma baraji naq 16/25 ball! Nega grammatikasi to‘g‘ri ko‘p nomzodlar 16–17 ballda (B2) qolib ketadi, boshqalar esa 22–24 ballga (C1) chiqadi? Bugun Prof. Dr. Selin, Eğitmen Kerem hamda nomzodlar Zeynep va Kamran bilan ikki daraja orasidagi aniq chiziqni jonli misollarda ochamiz!",
+  "hookRu": "В 3-й сессии TYS у вас всего 15 минут — 1 независимый монолог (~5 мин) и 7 интерактивных вопросов (~10 мин) — при обязательном пороге 16 из 25 баллов! Почему кандидаты с верной грамматикой застревают на B2 (16–17 б.), а другие выходят на C1 (22–24 б.)? Вместе с проф. Селин, тренером Керемом, Зейнеп и Камраном разберём живой контраст!",
+  "dialogueAudioId": "audio_tr_tys_07",
+  "dialogueLines": [
+    {
+      "speaker": "Prof. Dr. Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Değerli adaylar, TYS Konuşma atölyemize hoş geldiniz. Üçüncü oturum yalnızca on beş dakika sürer ama beş dakikalık bağımsız konuşma ve on dakikalık yedi karşılıklı soru birlikte toplam puanın dörtte birini oluşturur. Hatırlatayım: Konuşma barajı en az on altı puandır; bu sınır aşılmadan B2 veya C1 sertifikası alınamaz.",
+      "uz": "Hurmatli nomzodlar, TYS Konuşma ustaxonamizga xush kelibsiz. Uchinchi sessiya atigi o‘n besh daqiqa davom etadi; biroq besh daqiqalik mustaqil nutq va o‘n daqiqalik yettita interaktiv savol birgalikda umumiy ballning to‘rtdan birini tashkil qiladi. Eslatib o‘taman: Konuşma baraji kamida 16 ball; bu chegaradan o‘tilmasa, B2 yoki C1 sertifikati berilmaydi.",
+      "ru": "Уважаемые кандидаты, добро пожаловать на мастерскую TYS Konuşma. Третья сессия длится всего пятнадцать минут, но 5-минутный монолог и 7 интерактивных вопросов дают четверть итогового балла. Напомню: обязательный порог Konuşma — минимум 16 баллов, без него сертификат B2 или C1 не выдаётся."
+    },
+    {
+      "speaker": "Eğitmen Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Bugün en sık sorulan soruyu somut örneklerle çözelim: B2 düzeyinde akıcı konuşan bir adayla C1 düzeyindeki adayı değerlendirici ilk iki dakikada nasıl ayırt eder? Aslında temel fark hız değil; konuyu çerçevelemek, ikili bakış açısı kurmak ve gerekçelendirme derinliği sergilemektir.",
+      "uz": "Bugun eng ko‘p beriladigan savolni aniq misollar bilan yechaylik: B2 darajasida ravon gapiradigan nomzod bilan C1 darajasidagi nomzodni baholovchi dastlabki ikki daqiqada qanday ajratadi? Aslida asosiy farq tezlik emas — mavzu doirasini belgilash (`konuyu çerçevelemek`), ikki tomonlama nuqtayi nazar qurish va asoslash chuqurligini ko‘rsatishdir.",
+      "ru": "Разберём сегодня самый частый вопрос на живых примерах: как экзаменатор за первые две минуты отличает беглого кандидата B2 от C1? Главное отличие не в скорости, а в умении очертить рамки темы, задать двусторонний взгляд и показать глубину аргументации."
+    },
+    {
+      "speaker": "Aday Zeynep",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Hocam, bağımsız konuşma kartını elime aldığımda hazırlık süresinde neredeyse bütün konuşmayı tam cümlelerle kâğıda yazmaya çalışıyorum. Sonra da sürem yetmeyince panikleyip «eee, ııı» gibi dolgu seslerine takılıyorum.",
+      "uz": "Ustoz, mustaqil nutq kartasini qo‘limga olganimda tayyorgarlik vaqtida deyarli butun nutqni to‘liq gaplar bilan qog‘ozga yozishga urinaman. Keyin esa vaqtim yetmay qolsa vahimaga tushib «eee, iii» kabi to‘ldiruvchi tovushlarga qadalib qolaman.",
+      "ru": "Профессор, когда я беру карточку монолога, за время подготовки я пытаюсь записать почти всю речь полными предложениями. Потом не успеваю, паникую и начинаю вставлять «эээ, ммм»."
+    },
+    {
+      "speaker": "Prof. Dr. Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Tam cümle yazmak konuşmanın kendiliğindenliğini öldürür, Zeynep. Bunun yerine üç anahtar başlıktan oluşan bir hazırlık notu çıkar: birinci maddede konuyu çerçevele, ikinci maddede avantaj-dezavantaj dengesi için iki somut örnek yaz, üçüncü maddede toparlayıcı sonuç mesajını tek kavramla not et. Kâğıda bağlı kalmadığında akıcılık ve tutarlılık hemen yükselir.",
+      "uz": "To‘liq gaplar yozish nutqning tabiiy erkinligini (`kendiliğindenlik`) o‘ldiradi, Zeynep. Buning o‘rniga uchta tayanch banddan iborat qisqa tayyorgarlik qaydi (`hazırlık notu`) tuz: birinchi bandda mavzuni chegarala, ikkinchi bandda afzallik–kamchilik muvozanati uchun ikkita aniq misol yoz, uchinchi bandda esa jamlovchi xulosa xabarini bitta tushuncha bilan qayd et. Qog‘ozga bog‘lanib qolmaganingda ravonlik va izchillik darhol oshadi.",
+      "ru": "Запись полных предложений убивает спонтанность, Зейнеп. Вместо этого сделай краткие заметки из трёх ключевых пунктов: рамка темы, два конкретных примера для баланса плюсов и минусов и одно слово-якорь для обобщающего финала. Без привязки к листу беглость и связность сразу растут."
+    },
+    {
+      "speaker": "Aday Kamran",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Peki Kerem Hocam, yedi etkileşimli soruda ne yapmalıyız? Bazen soru o kadar beklenmedik geliyor ki hemen «bence iyi» deyip kısa kesiyorum, sonra yanıtımın yüzeysel kaldığını fark ediyorum.",
+      "uz": "Xo‘sh, Kerem ustoz, yettita interaktiv savolda nima qilishimiz kerak? Ba’zan savol shu qadar kutilmagan bo‘ladiki, darhol «menimcha yaxshi» deb qisqa to‘xtayman, keyin javobim yuzaki qolganini payqayman.",
+      "ru": "А как действовать в семи интерактивных вопросах, Керем-ходжа? Порой вопрос настолько неожиданный, что я сразу говорю «по-моему, хорошо» и замолкаю, а потом понимаю, что ответ остался поверхностным."
+    },
+    {
+      "speaker": "Eğitmen Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "İşte B2 ile C1 ayrımının kalbi burası, Kamran! Diyelim ki sınav görevlisi «Yapay zekâ öğrencilerin araştırma alışkanlığını nasıl değiştiriyor?» diye sordu. B2 adayı «Bence faydalı çünkü ödevleri hızlandırıyor ama bazen tembellik yapıyor» der ve susar. C1 adayı ise önce soruyu açımlar, sonra derinleştirir.",
+      "uz": "Mana, B2 bilan C1 farqining yuragi xuddi shu yerda, Kamran! Aytaylik, imtihon oluvchi «Sun’iy intellekt talabalarning tadqiqot odatini qanday o‘zgartiryapti?» deb so‘radi. B2 nomzodi «Menimcha foydali, chunki vazifalarni tezlashtiradi, lekin ba’zan dangasalik qiladi» deb jim qoladi. C1 nomzodi esa avval savolni kengaytiradi (`soruyu açımlamak`), so‘ng chuqurlashtiradi (`derinleştirmek`).",
+      "ru": "Вот сердце различия между B2 и C1, Камран! Допустим, экзаменатор спрашивает: «Как ИИ меняет исследовательские привычки студентов?» Кандидат B2 скажет: «По-моему, полезно, ускоряет задания, но иногда вызывает лень» — и замолчит. А кандидат C1 сначала разворачивает аспекты вопроса, а затем углубляет анализ."
+    },
+    {
+      "speaker": "Aday Zeynep",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Bir dakika, C1 adayının yanıtını ben deneyebilir miyim? «Doğrusu, bu dönüşümü tek boyutlu görmek güç. Kanaatimce yapay zekâ kaynak taramasını hızlandırarak zaman kazandırıyor ancak işin bir de şu yönü var ki eleştirel okuma disiplini zayıflayabiliyor. Uzun vadede bakıldığında, rehberli kullanım en sağlıklı yol olacaktır.» Nasıl oldu hocam?",
+      "uz": "Bir daqiqa, C1 nomzodining javobini men sinab ko‘rsam bo‘ladimi? «To‘g‘risi, bu o‘zgarishni bir tomonlama ko‘rish qiyin. Mening fikrimcha, sun’iy intellekt manba izlashni tezlashtirib vaqt tejaydi; biroq masalaning yana mana bu tomoni ham borki, tanqidiy o‘qish intizomi zaiflashishi mumkin. Uzoq muddatli istiqboldan qaralganda, yo‘naltirilgan foydalanish eng sog‘lom yo‘l bo‘ladi.» Qanday chiqdi, ustoz?",
+      "ru": "Секунду, можно я попробую дать ответ уровня C1? «По правде говоря, эту перемену трудно оценивать односторонне. По моему убеждению, ИИ экономит время на поиске источников, но у вопроса есть и другая сторона: может ослабнуть дисциплина критического чтения. В долгосрочной перспективе самым здоровым путём станет направляемое использование». Как получилось?"
+    },
+    {
+      "speaker": "Eğitmen Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Tebrikler Zeynep, tam anlamıyla nokta atışı yaptın! Dikkat edin: Sürekli «bence» ve «iyi-kötü» demek yerine «doğrusu, kanaatimce, işin bir de şu yönü var, uzun vadede bakıldığında» bağlarıyla sözcük dağarcığı zenginliğini ve çok yönlü muhakemeyi tek nefeste gösterdin. Üstelik lafı dolandırmadan kırk beş saniyede net bir duruş sergiledin.",
+      "uz": "Tabriklayman, Zeynep, tom ma’noda aniq nishonga urding (`nokta atışı yaptın`)! E’tibor bering: doim «bence» va «iyi-kötü» deyaverish o‘rniga «doğrusu, kanaatimce, işin bir de şu yönü var, uzun vadede bakıldığında» bog‘lovchilari bilan so‘z boyligi rang-barangligini va ko‘p qirrali mulohazani bir nafasda ko‘rsatding. Ustiga-ustak, gapni aylantirmay (`lafı dolandırmadan`) 45 soniyada aniq pozitsiya bildirding.",
+      "ru": "Поздравляю, Зейнеп, ты попала точно в цель! Обратите внимание: вместо вечных «bence» и «хорошо/плохо» связки «doğrusu, kanaatimce, işin bir de şu yönü var, uzun vadede bakıldığında» в одном дыхании показали лексическое богатство и многосторонний анализ — и без хождения вокруг да около!"
+    },
+    {
+      "speaker": "Aday Kamran",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Peki konuşurken küçük bir dil sürçmesi yaparsam veya bir an kelimenin Türkçesini hatırlayamazsam puanım hemen B2'ye mi düşer?",
+      "uz": "Xo‘sh, gapirayotganda kichik til toyishi (`dil sürçmesi`) qilsam yoki bir lahza so‘zning turkchasini eslay olmasam, ballim darhol B2 ga tushib ketadimi?",
+      "ru": "А если во время речи я допущу небольшую оговорку (`dil sürçmesi`) или на секунду забуду турецкое слово, мой балл сразу упадёт до B2?"
+    },
+    {
+      "speaker": "Prof. Dr. Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Hayır, Kamran; ana dili konuşucuları bile zaman zaman dil sürçmesi yaşar. Önemli olan durup özür dilemek değil, «diğer bir deyişle» ya da «daha doğrusu» diyerek akışı bozmadan kendini düzeltmektir. Düşünme zamanı kazanmak için de soruyu kısa bir cümleyle açımlayabilirsin; sessiz kalmaktan ya da dolgu sesi çıkarmaktan çok daha doğaldır.",
+      "uz": "Yo‘q, Kamran; hatto ona tilida so‘zlashuvchilarda ham vaqti-vaqti bilan til toyishi yuz beradi. Muhimi — to‘xtab uzr so‘rash emas, «diğer bir deyişle» yoki «daha doğrusu» deya oqimni buzmasdan o‘zingni tuzatishdir. O‘ylash uchun vaqt yutishda esa savolni qisqa gap bilan kengaytirib ochishing mumkin; jim qolishdan yoki to‘ldiruvchi tovush chiqarishdan ancha tabiiydir.",
+      "ru": "Нет, Камран, даже носители языка иногда оговариваются. Важно не останавливаться с извинениями, а плавно поправить себя через «diğer bir deyişle» или «daha doğrusu». А чтобы выиграть время на размышление, кратко перефразируй аспект вопроса — это гораздо естественнее тишины или «эээ»."
+    },
+    {
+      "speaker": "Aday Kamran",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Bir de telaffuz konusu var: Hafif Özbekçe aksanım yüzünden C1 alamam diye çekiniyordum ama önemli olan telaffuz netliği, değil mi?",
+      "uz": "Yana talaffuz masalasi ham bor: yengil o‘zbekcha aksentim tufayli C1 ololmayman deb hadiksirardim; ammo eng muhimi talaffuz aniqligi (`telaffuz netliği`), shundaymi?",
+      "ru": "И ещё насчёт произношения: я переживал, что из-за лёгкого узбекского акцента не получу C1, но ведь главное — чёткость произношения (`telaffuz netliği`), верно?"
+    },
+    {
+      "speaker": "Prof. Dr. Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Kesinlikle öyle! Hafif bir aksan hiçbir zaman puan kırmaz; yeter ki anlamı ayıran ünlüleri, örneğin «ö, ü, ı» seslerini ve vurguyu net çıkarın. Hâl böyle olunca netice itibarıyla hem monoloğu toparlayıcı bir cümleyle kapatır hem de yedi etkileşimli soruya anında tepki verirseniz C1 bandına güvenle ulaşırsınız.",
+      "uz": "Albatta shunday! Yengil aksent hech qachon ball kamaytirmaydi; faqat ma’noni farqlovchi unlilarni, masalan «ö, ü, ı» tovushlari va urg‘uni aniq talaffuz qiling. Ahvol shunday bo‘lgach, pirovardida ham monologni jamlovchi gap bilan yakunlasangiz, ham yettita interaktiv savolga zudlik bilan javob qaytarsangiz, C1 darajasiga ishonch bilan chiqasiz.",
+      "ru": "Именно так! Лёгкий акцент никогда не снижает балл — достаточно чётко произносить смыслоразличительные гласные «ö, ü, ı» и верно ставить ударение. При таком подходе, завершив монолог обобщающей фразой и уверенно ответив на все 7 вопросов, вы выйдете на уровень C1."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_tys_07_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "TYS Konuşma ustaxonasidagi dialogga ko‘ra Prof. Dr. Selin va Eğitmen Kerem B2 dan C1 ga o‘tishda qaysi amaliy tamoyillarni ta’kidladilar?",
+    "textRu": "Какие практические принципы перехода от B2 к C1 подчеркнули проф. Селин и тренер Керем в диалоге мастерской TYS Konuşma?",
+    "options": [
+      "Monolog oldidan to‘liq gaplar emas 3 bandli qisqa tayyorgarlik qaydi tuzish, interaktiv savollarda ikki tomonlama tahlil bilan javobni chuqurlashtirish, til toyishini oqimni buzmay tuzatish va aksentdan emas talaffuz aniqligidan (`ö, ü, ı`) g‘am yeyish",
+      "Monolog matnini tayyorgarlik paytida so‘zma-so‘z qog‘ozga yozib olish va imtihon oluvchiga ko‘zini ko‘tarmay o‘qib berish",
+      "7 interaktiv savolning har biriga qisqa «bence iyi» deb javob berish va kichik til toyishi bo‘lganda darhol to‘xtab uzoq uzr so‘rash",
+      "Ona tilidagi yengil aksent butunlay yo‘qolmaguncha C1 darajasiga intilmaslik va Konuşma bo‘limida kamida 6 ball olish bilan kifoyalanish"
+    ],
+    "correctIndex": 0,
+    "explanation": "Prof. Dr. Selin 3 bandli `hazırlık notu`, `dil sürçmesi` ni «diğer bir deyişle / daha doğrusu» bilan silliq tuzatish va aksent emas `telaffuz netliği` muhimligini; Eğitmen Kerem esa `ikili bakış açısı`, `soruyu açımlamak` va `derinleştirmek` ni alohida uqtirdi.",
+    "explanationRu": "Проф. Селин выделила 3-пунктовый план (`hazırlık notu`), плавную самокоррекцию и чёткость произношения вместо страха акцента, а тренер Керем — двусторонний взгляд, раскрытие и углубление ответа.",
+    "explanations": [
+      "To‘g‘ri! Ustaxonadagi barcha to‘rtta C1 strategiyasi aniq va to‘liq aks etgan.",
+      "Prof. Dr. Selin to‘liq gaplar yozish `kendiliğindenlik` ni o‘ldirishini ochiq aytdi.",
+      "Eğitmen Kerem «bence iyi» ni yuzaki B2 xatosi, Prof. Dr. Selin esa to‘xtab uzr so‘rashni noto‘g‘ri reaksiya deb tushuntirdi.",
+      "Aksent ball tushirmaydi; Konuşma baraji esa 6 emas, kamida 16/25 balldir."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "TYS 3. Oturum · 15 daq · 25 ball · Baraj ≥16",
+      "badgeRu": "TYS 3-я сессия · 15 мин · 25 б. · Порог ≥16",
+      "title": "1 monolog + 7 interaktiv savolda B2 va C1 chegarasi",
+      "titleRu": "Граница между B2 и C1 в 1 монологе и 7 вопросах",
+      "turkishText": "Bağımsız Konuşma (~5 dk, 10 puan) + Karşılıklı Konuşma (7 soru, ~10 dk, 15 puan)  |  Konuşma barajı: ≥16/25",
+      "pronunciation": "2026-11-23 YEE TYS (180 dk): Okuma ≥8 · Dinleme ≥6 · Yazma ≥16 · Konuşma ≥16 | B2: 46-69 · C1: 70-100",
+      "uzExplanation": "TYS Konuşma 15 daqiqada 8 topshiriqdan iborat va 16/25 majburiy barajga ega. B2 nomzodi mavzuni tushunarli tilda yoritadi, lekin bir tomonlama fikr, takroriy so‘zlar (`bence`, `iyi/kötü`) va qisqa javoblarda qoladi. C1 nomzodi esa `akıcılık ve tutarlılık`, `gerekçelendirme derinliği`, `sözcük dağarcığı zenginliği`, `kendiliğindenlik` va `telaffuz netliği` bo‘yicha sezilarli ustunlik ko‘rsatadi.",
+      "ruExplanation": "Секция Konuşma длится 15 минут (8 заданий, порог ≥16/25). Кандидат B2 говорит понятно, но односторонне и с повторами (`bence`, `iyi/kötü`). Кандидат C1 выделяется беглостью и связностью, глубиной аргументации, лексическим разнообразием, спонтанностью и чёткостью артикуляции."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Bağımsız Konuşma · 5 daq · 3 Bandli Reja",
+      "badgeRu": "Bağımsız Konuşma · 5 мин · План из 3 пунктов",
+      "title": "To‘liq matn emas — 3 bandli «hazırlık notu» texnikasi",
+      "titleRu": "Краткий план «hazırlık notu» вместо полного конспекта",
+      "turkishText": "1) Konuyu çerçevelemek (30 sn) → 2) İkili bakış açısı ve avantaj-dezavantaj dengesi (3.5 dk) → 3) Toparlayıcı kapanış (30-45 sn)",
+      "pronunciation": "[ha-zır-LIK no-tu · ko-nu-YU çer-çe-ve-le-mek · to-par-la-yı-CI ka-pa-nış]",
+      "uzExplanation": "Tayyorgarlikda butun gaplarni yozish `kendiliğindenlik` ni buzadi va o‘qish ohangini beradi. Qog‘ozga faqat 3 tayanch qayd yozing: 1) mavzu chegarasi + 2 tushuncha; 2) ijobiy jihat + aniq misol va `madalyonun diğer yüzü` (salbiy jihat + yechim); 3) `netice itibarıyla` / `sözün kısası` bilan yakuniy xulosa.",
+      "ruExplanation": "Запись целых предложений лишает речь спонтанности. Запишите на лист только 3 якоря: 1) рамка темы; 2) баланс плюсов и минусов (`avantaj-dezavantaj dengesi`) + 2 примера; 3) обобщающее завершение (`netice itibarıyla` / `sözün kısası`)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Karşılıklı Konuşma · 7 Savolda C1 Ko‘priklari",
+      "badgeRu": "Karşılıklı Konuşma · Связки C1 для 7 вопросов",
+      "title": "«Bence / Ama / Kısaca» dan C1 diskursiv ko‘priklariga",
+      "titleRu": "От базовых «Bence / Ama» к дискурсивным связкам C1",
+      "turkishText": "Kanaatimce · Doğrusu · İşin bir de şu yönü var · Madalyonun diğer yüzü · Uzun vadede bakıldığında · Diğer bir deyişle · Hâl böyle olunca · Netice itibarıyla",
+      "pronunciation": "[ka-na-a-tim-CE · do:-ru-SU · ha:l böy-LE o-lun-ca · ne-ti-CE i-ti-ba-rıy-la]",
+      "uzExplanation": "Har bir interaktiv savolda 45–65 soniyalik 4 qadamli C1 formulani qo‘llang: 1) **Kirish & pozitsiya** (`Doğrusu...`, `Kanaatimce...`) → 2) **Asos + misol** (`Örneğin...`) → 3) **2-qirra / burilish** (`İşin bir de şu yönü var ki...`, `Madalyonun diğer yüzünde...`) → 4) **Istiqbolli yakun** (`Uzun vadede bakıldığında...`, `Hâl böyle olunca...`).",
+      "ruExplanation": "В каждом из 7 вопросов используйте 4-шаговую модель (45–65 сек): 1) позиция (`Kanaatimce`, `Doğrusu`) → 2) аргумент и пример → 3) второй аспект (`İşin bir de şu yönü var`, `Madalyonun diğer yüzü`) → 4) перспективный вывод (`Uzun vadede bakıldığında`, `Hâl böyle olunca`)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "B2 vs C1 · 4 Xavfli Tuzoq va Yechim",
+      "badgeRu": "B2 vs C1 · 4 ловушки и решения",
+      "title": "«Yüzeysel kalmak», «dolgu sesi» va «lafı dolandırmak» ni yengish",
+      "titleRu": "Преодоление поверхностности, «эээ» и хождения вокруг да около",
+      "turkishText": "yüzeysel kalmak → soruyu açımlamak ve derinleştirmek  |  dolgu sesi → düşünme zamanı kazanmak  |  lafı dolandırmak → nokta atışı yapmak  |  dil sürçmesi → diğer bir deyişle",
+      "pronunciation": "[so-ru-YU a-çım-la-mak · nok-TA a-tı-şı yap-mak · dil sürç-me-Sİ]",
+      "uzExplanation": "Imtihonda 4 xato ballni B2 da ushlab qoladi: 1) 1–2 gapda to‘xtash (`yüzeysel kalmak`); 2) har pauzada «eee, ııı» deyish (`dolgu sesi`); 3) savolga bevosita javob bermay gapni cho‘zish (`lafı dolandırmak`); 4) kichik til toyishida (`dil sürçmesi`) vahimaga tushish. Bularning C1 davosi — savolni qisqa ochish, tabiiy ko‘prik bilan vaqt yutish va aniq misol bilan `nokta atışı yapmak`!",
+      "ruExplanation": "4 ловушки удерживают на B2: поверхностные короткие ответы (`yüzeysel kalmak`), звуки-заполнители (`dolgu sesi`), хождение вокруг да около (`lafı dolandırmak`) и паника из-за оговорки (`dil sürçmesi`). Решение C1 — развернуть вопрос, выиграть время связкой и дать точный пример (`nokta atışı yapmak`)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Og‘zaki Kalka Tuzog‘i",
+      "badgeRu": "Узбекский ↔ Турецкий · Устные кальки",
+      "title": "«Soruyu düşündüm» va «bence iyi» dan C1 tabiiyligiga",
+      "titleRu": "От «soruyu düşündüm» и «bence iyi» к естественной речи C1",
+      "turkishText": "Soruyu çok yönlü değerlendirecek olursak...  |  Kanaatimce meseleye ikili bakış açısıyla yaklaşmak gerekir.",
+      "pronunciation": "«Fikrimcha» = kanaatimce / kanımca  ·  «Savolni tushundim» = soruyu anladım",
+      "uzExplanation": "O‘zbek nomzodlarda 3 og‘zaki odat ko‘p uchraydi: 1) «savolni tushundim» o‘rniga «soruyu düşündüm» deyish (`düşünmek` = o‘ylamoq!); 2) har javobni «bence...» va «eee...» bilan boshlab, «yaxshi / yomon» sifati bilan cheklanish; 3) «qisqasi, qo‘shilaman» deb darhol to‘xtash (`yüzeysel kalmak`). Buning o‘rniga `doğrusu`, `kanaatimce`, `çok yönlü` va `uzun vadede bakıldığında` bilan javobni kengaytiring.",
+      "ruExplanation": "Частые устные ошибки: 1) калька «soruyu düşündüm» вместо «soruyu anladım»; 2) постоянный повтор «bence» и «eee...» с бедными оценками «iyi/kötü»; 3) обрыв ответа на одной фразе (`yüzeysel kalmak`). Заменяйте их связками `doğrusu`, `kanaatimce`, `çok yönlü`, `uzun vadede bakıldığında`.",
+      "wrongUzbekTransfer": "Eee, sorunuzu çok iyi düşündüm, bence iyi bir fikir, kısaca katılıyorum. (❌)",
+      "naturalTurkish": "Doğrusu, oldukça çok yönlü bir soru. Kanaatimce kısa vadede pratik yarar sağlasa da madalyonun diğer yüzünde uzun vadeli riskler de göz önünde bulundurulmalıdır."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Konuşma Leksikasi!",
+      "badgeRu": "Ложные друзья · Лексика устной речи!",
+      "title": "incelik (ma’no nozikligi) ≠ ingichkalik! · doğrusu (ochig‘i) ≠ to‘g‘ri javob! · yüzeysel (yuzaki/sayoz) ≠ tashqi yuza!",
+      "titleRu": "incelik (смысловой нюанс) · doğrusu (по правде говоря) · yüzeysel (поверхностный)",
+      "turkishText": "kavramlar arasındaki incelik  |  Doğrusu, bu konuda temkinliyim  |  yüzeysel bir yanıt",
+      "pronunciation": "[in-ce-LİK · do:-ru-SU · yü-zey-SEL]",
+      "uzExplanation": "1) **`incelik`**: faqat jismoniy «ingichkalik» emas; TYS Konuşmada ikki yaqin tushuncha orasidagi **nozik ma’no farqi / nutq nafisligi** (`anlam inceliği`).\n2) **`doğrusu`**: jumla boshida kelganda «to‘g‘ri javob» (`doğru yanıt`) emas, balki **«to‘g‘risi, ochig‘ini aytganda»** ma’nosidagi tabiiy C1 kirish so‘zidir!\n3) **`yüzeysel`**: faqat geometrik yuza emas; og‘zaki baholashda **«dalilsiz, sayoz, chuqur o‘ylanmagan (yuzaki)»** degan salbiy mezon atamasidir (`yüzeysel kalmak`).",
+      "ruExplanation": "1) **`incelik`** в устной речи — «тонкий смысловой оттенок, нюанс» (`anlam inceliği`), а не только «тонкость предмета». 2) **`doğrusu`** в начале фразы — вводное слово «по правде говоря, честно сказать». 3) **`yüzeysel`** в оценке речи означает «поверхностный, неглубокий» (`yüzeysel kalmak`).",
+      "wrongUzbekTransfer": "Bu sorunun doğrusu çok ince ve yüzeysel olarak iyi görünüyor. (❌)",
+      "naturalTurkish": "Doğrusu, bu sorudaki anlam inceliğini yakalamadan verilecek her yanıt içerik bakımından yüzeysel kalacaktır."
+    }
+  ],
+  "grammarLab": {
+    "title": "C1 dalillash zanjiri: gerek → gerekçe → gerekçelen → gerekçelendir → gerekçelendirme",
+    "titleRu": "Цепочка аргументации C1: gerek → gerekçe → gerekçelen → gerekçelendir → gerekçelendirme",
+    "root": "gerek",
+    "rootMeaningUz": "kerak, zarur",
+    "rootMeaningRu": "нужный, необходимый",
+    "harmonyType": "2-way/4-way (ince: e/i) + ünsüz benzeşmesi (-çe)",
+    "chain": [
+      {
+        "suffix": "-çe",
+        "surfaceForm": "gerekçe",
+        "triggerVowel": "e (ince) + k (sert ünsüz) → -çe",
+        "ruleNoteUz": "`gerek` jarangsiz `k` bilan tugagani uchun `-ce` jarangsizlashib `-çe` bo‘ladi va «asos, dalil, mantiqiy sabab» otini yasaydi.",
+        "ruleNoteRu": "После глухой `k` аффикс `-ce` оглушается в `-çe`, образуя существительное «обоснование, довод, основание».",
+        "meaningUz": "asos, dalil, sabab",
+        "meaningRu": "обоснование, аргумент"
+      },
+      {
+        "suffix": "-len",
+        "surfaceForm": "gerekçelenmek",
+        "triggerVowel": "e (ince) → -len",
+        "ruleNoteUz": "Otdan fe’l yasovchi `-len` ingichka unli uyg‘unligida qo‘shilib «asoslanmoq, dalilga ega bo‘lmoq» fe’lini beradi.",
+        "ruleNoteRu": "Глаголообразующий аффикс `-len` по мягкой гармонии даёт «обосновываться, обретать довод».",
+        "meaningUz": "asoslanmoq, dalillanmoq",
+        "meaningRu": "обосновываться"
+      },
+      {
+        "suffix": "-dir",
+        "surfaceForm": "gerekçelendirmek",
+        "triggerVowel": "e (ince, düz) → -dir",
+        "ruleNoteUz": "Orttirma (ettirgen) `-dir` qo‘shilib «o‘z fikrini dalillar bilan asoslab bermoq» faol fe’lini hosil qiladi.",
+        "ruleNoteRu": "Понудительный аффикс `-dir` образует активный глагол «аргументировать, обосновывать свою позицию».",
+        "meaningUz": "asoslab bermoq, dalillamoq",
+        "meaningRu": "аргументировать, обосновывать"
+      },
+      {
+        "suffix": "-me",
+        "surfaceForm": "gerekçelendirme",
+        "triggerVowel": "i (ince) → -me",
+        "ruleNoteUz": "Harakat nomi `-me` bilan TYS Konuşma baholashining asosiy C1 mezoni hosil bo‘ladi: `gerekçelendirme derinliği` (asoslash chuqurligi).",
+        "ruleNoteRu": "Отглагольное имя `-me` формирует ключевой критерий TYS Konuşma: `gerekçelendirme derinliği` (глубина аргументации).",
+        "meaningUz": "asoslash, dalillash",
+        "meaningRu": "аргументация, обоснование"
+      }
+    ],
+    "challengePromptUz": "«Har bir fikrni chuqur asoslab berish» ma’nosini beruvchi `gerekçe` o‘zagidan yasalgan to‘g‘ri C1 birikmasi qaysi?",
+    "challengePromptRu": "Какая морфологически верная форма от основы `gerekçe` передаёт «глубина аргументации»?",
+    "challengeStem": "gerek + -ce/-çe + -len + -dir + -me derinliği",
+    "challengeOptions": [
+      "gerekçelendirme derinliği",
+      "gerekcelendirme derinliği",
+      "gerekçelandırma derinliği",
+      "gerekçelendirma derinliği"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "`gerek` jarangsiz `k` bilan tugagani uchun `-çe` (`gerekçe`), barcha unlilari ingichka (`e, i`) bo‘lgani uchun esa `-len-dir-me` shaklida ulanadi: **`gerekçelendirme derinliği`**.",
+    "explanationRu": "После глухой `k` ставится `-çe`, а по переднерядной гармонии гласных (`e, i`) присоединяются `-len-dir-me`: **`gerekçelendirme derinliği`**."
+  },
+  "speaking": {
+    "scenario": "TYS Karşılıklı Konuşma interaktiv savoliga B2 qisqaligidan chiqib, 50 soniyada C1 ikki tomonlama javob berish",
+    "scenarioRu": "Развёрнутый двусторонний ответ уровня C1 за 50 секунд на интерактивный вопрос TYS Karşılıklı Konuşma",
+    "targetPhrase": "Kanaatimce kısa vadede büyük kolaylık sağlasa da madalyonun diğer yüzünde uzun vadeli sosyal etkileri de titizlikle değerlendirmek gerekir.",
+    "pronunciationGuide": "[ka-na-a-tim-CE kı-sa va:-de-de ko-lay-lık sa:-la-sa da · ma-dal-yo-NUN di-yer yü-zün-de de-yer-len-dir-mek ge-re-kir]",
+    "meaningUz": "Mening fikrimcha, qisqa muddatda katta qulaylik yaratsa-da, medalning narigi tomonida uzoq muddatli ijtimoiy ta’sirlarni ham sinchkovlik bilan baholash zarur.",
+    "meaningRu": "По моему убеждению, хотя в краткосрочной перспективе это даёт большое удобство, на обратной стороне медали нужно тщательно оценивать и долгосрочные социальные последствия.",
+    "roleplayPromptTr": "Karşılıklı Konuşma (Soru 6/7): Sizce büyük kentlerde tarihî mahallelerin yalnızca turizme ayrılması o kentin kültürel kimliğini korur mu yoksa zedeler mi? Lütfen ikili bakış açısıyla yanıtlayınız.",
+    "roleplayPromptUz": "Karşılıklı Konuşma (6/7-savol): Sizningcha, yirik shaharlarda tarixiy mahallalarning faqat turizmga ajratilishi o‘sha shaharning madaniy o‘zligini asraydimi yoki unga putur yetkazadimi? Iltimos, ikki tomonlama nuqtayi nazar bilan javob bering.",
+    "roleplayPromptRu": "Karşılıklı Konuşma (Вопрос 6/7): На ваш взгляд, превращение исторических кварталов мегаполисов исключительно в туристические зоны сохраняет культурную идентичность города или вредит ей? Ответьте с двух сторон.",
+    "modelReplies": [
+      "Doğrusu, bu soruya tek bir cepheden yanıt vermek yanıltıcı olur. Kanaatimce turizm gelirlerinin artması, tarihî yapıların onarılması ve uluslararası tanıtımı bakımından önemli bir kaynak yaratıyor. Ancak işin bir de şu yönü var ki yerel esnaf ve mahalle sakinleri yükselen kiralar yüzünden bölgeden uzaklaştığında, o sokaklar yaşayan bir kültür alanı olmaktan çıkıp yalnızca bir dekora dönüşebiliyor. Uzun vadede bakıldığında, yerel yaşamı destekleyen dengeli bir koruma politikası şarttır.",
+      "İlginç bir inceliğe değindiniz; bence burada avantaj-dezavantaj dengesini iyi kurmak gerekiyor. Bir yandan turizm yatırımları unutulmaya yüz tutmuş zanaatlara nefes aldırabiliyor; diğer bir deyişle ekonomik canlılık kültürel mirası görünür kılıyor. Madalyonun diğer yüzünde ise yalnızca ziyaretçilere göre biçimlenen bir mahalle özgün ruhunu yitirme riski taşıyor. Hâl böyle olunca netice itibarıyla hem turizmi hem de mahalle kültürünü birlikte yaşatan karma modeller en sağlıklı çözüm olacaktır."
+    ],
+    "tipsUz": [
+      "Interaktiv savolni eshitganingizda darhol «eee...» demasdan, 1 soniya nafas oling va `Doğrusu...` yoki `Oldukça çok yönlü bir soru...` bilan `düşünme zamanı kazanmak` usulini qo‘llang.",
+      "Har javobda kamida 1 ta qarama-qarshi nuqtayi nazar (`madalyonun diğer yüzü` / `işin bir de şu yönü var`) va 1 ta hayotiy misol keltirib, oxirida `netice itibarıyla` yoki `uzun vadede bakıldığında` bilan chiroyli nuqta qo‘ying."
+    ],
+    "tipsRu": [
+      "Услышав вопрос, не произносите «эээ...»: сделайте секундный вдох и начните с `Doğrusu...` или `Oldukça çok yönlü bir soru...`, чтобы естественно выиграть время.",
+      "Включайте минимум один контрастный аспект (`madalyonun diğer yüzü` / `işin bir de şu yönü var`), конкретный пример и завершающую связку (`netice itibarıyla`)."
+    ]
+  },
+  "reading": {
+    "title": "TYS Konuşma baholash ustaxonasi: 1 monolog + 7 savolda B2 va C1 farqining jonli anatomiyasi",
+    "titleRu": "Оценочная мастерская TYS Konuşma: живая анатомия различий B2 и C1 в монологе и 7 вопросах",
+    "passageTr": "TYS üçüncü oturumunda adaylar yaklaşık on beş dakika içinde iki aşamalı bir sözlü değerlendirmeden geçer: İlk beş dakikada verilen konu kartı etrafında bir bağımsız konuşma (on puan), ardından yaklaşık on dakika içinde sınav görevlisinin yönelttiği yedi karşılıklı konuşma sorusu (on beş puan). Toplam yirmi beş puanlık bu bölümde en az on altı puanlık barajı aşmak zorunludur. Zira diğer üç beceride yüksek puan alınsa dahi Konuşma barajının altında kalındığında sertifika düzenlenmez. Peki aynı konuda hem anlaşılır hem de büyük ölçüde doğru cümleler kuran iki adaydan biri neden on yedi puanla B2 bandında kalırken diğeri yirmi üç puanla C1 bandına yükselir?\n\nBağımsız konuşmada «Dijital çağda yerel gazeteciliğin geleceği» kartını alan B2 düzeyindeki aday, hazırlık süresinde metni satır satır yazmaya çalışmış, süre bitince yarım kalan kâğıda bakarak konuşmaya başlamıştır. Giriş cümlesi genelgeçer kalmış, üç dakika boyunca yalnızca «internet hızlıdır, gazete az okunuyor, bence haberler önemlidir» ekseninde benzer fikirleri tekrarlamış ve son kırk saniyede ne ekleyeceğini bilemeden konuşmayı aniden kesmiştir. Buna karşılık C1 düzeyindeki aday üç maddelik kısa bir hazırlık notuyla ilk otuz saniyede konuyu çerçevelemiş, basılı yerel gazetelerin ekonomik daralması ile dijital haberciliğin erişim hızı arasında avantaj-dezavantaj dengesi kurmuştur. Kendi şehrindeki bir mahalle gazetesinin dijital arşive geçişini somut örnek olarak aktardıktan sonra son otuz saniyede «sözün kısası» bağlacıyla toparlayıcı bir kapanış yapmıştır.\n\nYedi etkileşimli soruda ayrım daha da belirginleşir. Sınav görevlisi «Sosyal medyada herkesin haber paylaşabilmesi toplumu daha mı bilinçli kılar?» diye sorduğunda B2 adayı «Eee, bence bazen iyi, bazen kötü çünkü yalan haber de var» diyerek on beş saniyede susmuş; dolayısıyla içerik bakımından yüzeysel kalmıştır. C1 adayı ise dolgu sesi çıkarmadan soruyu kısaca açımlayarak düşünme zamanı kazanmış, «Kanaatimce erişim hızı yurttaş katılımını artırıyor ancak madalyonun diğer yüzünde doğrulama süzgeci eksikliği bilgi kirliliğine yol açıyor. Hâl böyle olunca uzun vadede bakıldığında medya okuryazarlığı belirleyici olacaktır» diyerek kırk beş saniyede nokta atışı yapmıştır. Üstelik bir cümlede küçük bir dil sürçmesi yaşadığında paniklemeyip «daha doğrusu» ifadesiyle akışı korumuştur. Kısacası C1 konuşması ezber hızından değil; ikili bakış açısı, gerekçelendirme derinliği, sözcük dağarcığı zenginliği ve kendiliğindenlikten doğar.",
+    "question": {
+      "id": "q_tr_tys_07_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Matndagi qiyosiy tahlilga ko‘ra B2 nomzodi 5 daqiqalik mustaqil monologda qaysi tuzilmaviy va tayyorgarlik xatolariga yo‘l qo‘ygan?",
+      "textRu": "Какие структурные и подготовительные ошибки допустил кандидат B2 в 5-минутном независимом монологе согласно тексту?",
+      "options": [
+        "Tayyorgarlik vaqtida matnni satrma-satr yozishga uringan, yarim qolgan qog‘ozga tayanib umumiy fikrlarni takrorlagan va oxirida jamlovchi xulosasiz nutqni to‘satdan uzib qo‘ygan",
+        "Mavzu kartasidagi «mahalliy jurnalistika» o‘rniga butunlay boshqa sport mavzusida 10 daqiqa davomida uzluksiz gapirgan",
+        "Hech qanday grammatik xato qilmay, uch bandli tayyorgarlik qaydi asosida aniq mahalliy misol keltirgan, ammo aksenti tufayli past ball olgan",
+        "Tayyorgarlik qog‘oziga umuman qaramasdan 5 daqiqa davomida faqat imtihon oluvchiga qarshi savollar berib o‘tirgan"
+      ],
+      "correctIndex": 0,
+      "explanation": "Matnning 2-abzatsida B2 nomzodining 3 xatosi aniq ko‘rsatilgan: satrma-satr yozishga urinish, yarim qolgan qog‘ozga qarab bir xil umumiy fikrlarni takrorlash hamda oxirgi 40 soniyada nutqni to‘satdan uzib qo‘yish.",
+      "explanationRu": "Во 2-м абзаце прямо указаны 3 ошибки кандидата B2: попытка записать текст построчно, повторение общих мыслей по недописанному листку и внезапный обрыв речи без вывода.",
+      "explanations": [
+        "To‘g‘ri! 2-abzatsdagi barcha uchta zaif nuqta aniq jamlangan.",
+        "Nomzod mavzudan sportga o‘tib ketmagan, balki jurnalistika mavzusida umumiy gaplarni takrorlagan.",
+        "3 bandli `hazırlık notu` va mahalliy misol B2 emas, C1 nomzodiga tegishli; aksent haqida bu yerda past ball sababi berilmagan.",
+        "B2 nomzodi aksincha yarim qolgan qog‘ozga qarab gapirgan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_tys_07_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Ijtimoiy tarmoqlardagi xabarlar haqidagi interaktiv savolda C1 nomzodining javobi B2 nomzodidan qaysi aniq jihatlari bilan ustun kelgan?",
+        "textRu": "Какими конкретными чертами ответ кандидата C1 на интерактивный вопрос о новостях в соцсетях превзошёл ответ B2?",
+        "options": [
+          "To‘ldiruvchi tovushsiz savolni qisqa ochib vaqt yutgan, `kanaatimce` va `madalyonun diğer yüzü` bilan ikki qirrani qiyoslagan, `uzun vadede bakıldığında` bilan 45 soniyada aniq xulosa qilgan hamda til toyishini xotirjam tuzatgan",
+          "O‘n besh soniyada qisqa «bazen iyi, bazen kötü» deb tugatib, imtihon oluvchining vaqtini tejagan",
+          "Oldindan yodlab olingan 5 daqiqalik ma’ruzani savolga bog‘lamasdan juda tez tempda o‘qib bergan",
+          "Kichik til toyishi qilganida darhol to‘xtab, savolni boshqa mavzuga almashtirishni iltimos qilgan"
+        ],
+        "correctIndex": 0,
+        "explanation": "Matnning 3-abzatsida C1 nomzodi `dolgu sesi` chiqarmasdan savolni ochgani, ikki tomonlama tahlil qilgani (`madalyonun diğer yüzü`), media savodxonligi bilan yakunlab 45 soniyada `nokta atışı` qilgani va `dil sürçmesi` ni «daha doğrusu» bilan tuzatgani bayon etilgan.",
+        "explanationRu": "В 3-м абзаце описано, что кандидат C1 избежал «эээ», раскрыл обе стороны (`madalyonun diğer yüzü`), дал чёткий вывод за 45 секунд и спокойно исправил оговорку через «daha doğrusu».",
+        "explanations": [
+          "To‘g‘ri! Barcha 4 ta C1 nutq ustunligi matn bilan to‘liq tasdiqlanadi.",
+          "15 soniyalik «bazen iyi, bazen kötü» javobi C1 emas, B2 nomzodiga tegishli.",
+          "Matn yakunida C1 nutqi yodlash tezligidan (`ezber hızından`) emas, `kendiliğindenlik` dan tug‘ilishi alohida uqtirilgan.",
+          "C1 nomzodi vahimaga tushmagan va mavzu almashtirishni so‘ramagan, aksincha «daha doğrusu» bilan oqimni saqlagan."
+        ]
+      },
+      {
+        "id": "q_tr_tys_07_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matn muallifining umumiy xulosasiga ko‘ra TYS Konuşmada C1 darajasini belgilaydigan asosiy omil nima?",
+        "textRu": "Что, согласно итоговому выводу текста, является главным фактором уровня C1 в TYS Konuşma?",
+        "options": [
+          "Yodlangan qoliplarni tez aytish emas, balki ikki tomonlama nuqtayi nazar, asoslash chuqurligi, boy lug‘at zaxirasi va tabiiy spontanlik (`kendiliğindenlik`)",
+          "Boshqa uchta bo‘limdan maksimal 75 ball to‘plab, Konuşma bo‘limida 12 ball bilan kifoyalanish",
+          "Har bir interaktiv savolga faqat bitta qisqa jumla bilan javob berish va gapni cho‘zmaslik",
+          "Imtihon paytida birorta ham kichik til toyishiga yo‘l qo‘ymaslik uchun har gapni avval qog‘ozga yozib olish"
+        ],
+        "correctIndex": 0,
+        "explanation": "Matnning yakuniy gapi: «Kısacası C1 konuşması ezber hızından değil; ikili bakış açısı, gerekçelendirme derinliği, sözcük dağarcığı zenginliği ve kendiliğindenlikten doğar.»",
+        "explanationRu": "Финальная фраза текста: «C1 konuşması ezber hızından değil; ikili bakış açısı, gerekçelendirme derinliği, sözcük dağarcığı zenginliği ve kendiliğindenlikten doğar».",
+        "explanations": [
+          "To‘g‘ri! Matndagi yakuniy xulosa aynan shu to‘rtta C1 mezonini keltiradi.",
+          "1-abzatsda Konuşma baraji ≥16/25 dan past bo‘lsa, boshqa bo‘limlar yuqori bo‘lsa ham sertifikat berilmasligi aniq yozilgan.",
+          "Bitta qisqa jumla `yüzeysel kalmak` xatosidir.",
+          "Qog‘ozga yozib olish B2 xatosi sifatida tanqid qilingan; kichik `dil sürçmesi` ni silliq tuzatish C1 darajasini buzmaydi."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_tys_07_write",
+      "skillDomain": "speaking",
+      "questionType": "sentence_order",
+      "difficulty": "hard",
+      "text": "TYS interaktiv savolida ikki tomonlama tahlilni («Mening fikrimcha, masofaviy ta’lim qulaylik yaratsa-da, medalning narigi tomonida yuzma-yuz muloqotning zaiflashish xavfi mavjud») ifodalovchi C1 og‘zaki nutq gapini to‘g‘ri tartibda yig‘ing:",
+      "textRu": "Соберите в правильном порядке устное предложение уровня C1 со смыслом «По моему убеждению, хотя дистанционное обучение обеспечивает удобство доступа, на обратной стороне медали существует риск ослабления очного взаимодействия»:",
+      "orderedTokens": [
+        "Kanaatimce",
+        "uzaktan eğitim erişim kolaylığı sağlasa da",
+        "madalyonun diğer yüzünde",
+        "yüz yüze etkileşimin zayıflama riski",
+        "bulunmaktadır"
+      ],
+      "acceptedAnswers": [
+        "Kanaatimce uzaktan eğitim erişim kolaylığı sağlasa da madalyonun diğer yüzünde yüz yüze etkileşimin zayıflama riski bulunmaktadır.",
+        "Kanaatimce uzaktan eğitim erişim kolaylığı sağlasa da madalyonun diğer yüzünde yüz yüze etkileşimin zayıflama riski bulunmaktadır"
+      ],
+      "explanation": "Avval C1 pozitsiya kirishi (`Kanaatimce`), so‘ng ijobiy tomonni tan oluvchi to‘siqsiz ergash gap (`uzaktan eğitim erişim kolaylığı sağlasa da`), burilish iborasi (`madalyonun diğer yüzünde`), qarshi xavf egasi (`yüz yüze etkileşimin zayıflama riski`) va yakuniy kesim (`bulunmaktadır`) keladi.",
+      "explanationRu": "Сначала вводное `Kanaatimce`, затем уступительная часть (`... sağlasa da`), маркер разворота (`madalyonun diğer yüzünde`), группа подлежащего и завершающее сказуемое `bulunmaktadır`.",
+      "wrongFeedback": "Gapni «Kanaatimce» bilan boshlang, keyin «uzaktan eğitim erişim kolaylığı sağlasa da», «madalyonun diğer yüzünde», «yüz yüze etkileşimin zayıflama riski» va oxirida «bulunmaktadır» ni qo‘ying.",
+      "wrongFeedbackRu": "Начните с «Kanaatimce», далее поставьте «uzaktan eğitim erişim kolaylığı sağlasa da», «madalyonun diğer yüzünde», «yüz yüze etkileşimin zayıflama riski» и завершите «bulunmaktadır»."
+    },
+    "freePrompt": {
+      "id": "q_tr_tys_07_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 125,
+      "text": "TYS 3. Oturum Konuşma tayyorgarlik ssenariysi (≥125 so‘z): «Büyük kentlerde gençlerin ortak çalışma alanlarını (paylaşımlı ofis / kütüphane) evden çalışmaya tercih etmesi» mavzusida C1 darajasidagi mustaqil monologning kengaytirilgan nutq matnini (yoki 1 monolog + 1 interaktiv qo‘shimcha savol javobini) yozing. Matnda mavzuni chegaralash (`konuyu çerçevelemek`), ikki tomonlama nuqtayi nazar (`avantaj-dezavantaj dengesi`), aniq hayotiy misol va kamida 4 ta C1 nutq ko‘prigini (`kanaatimce`, `doğrusu`, `madalyonun diğer yüzü`, `işin bir de şu yönü var`, `uzun vadede bakıldığında`, `netice itibarıyla`, `sözün kısası`) qo‘llang.",
+      "textRu": "Сценарий подготовки к TYS Konuşma (≥125 слов): напишите развёрнутый устный скрипт уровня C1 (монолог + ответ на уточняющий вопрос) на тему предпочтения молодёжью коворкингов и библиотек работе из дома. Включите обрамление темы, баланс плюсов и минусов, конкретный пример и не менее 4 дискурсивных связок C1 (`kanaatimce`, `doğrusu`, `madalyonun diğer yüzü`, `uzun vadede bakıldığında`, `netice itibarıyla`).",
+      "contextSnippet": "3 bandli hazırlık notu:\n1) Konuyu çerçevelemek: Masofaviy ish davrida makon tanlovi (uy vs umumiy ish maydoni).\n2) İkili bakış açısı: Afzalliklar (intizom, ijtimoiy aloqa, ilhom) vs `madalyonun diğer yüzü` (xarajat, yo‘l vaqti, shovqin) + aniq misol.\n3) Toparlayıcı kapanış: `Uzun vadede bakıldığında` / `Netice itibarıyla` bilan muvozanatli yechim.",
+      "sampleResponse": "Doğrusu, uzaktan çalışma modelinin yaygınlaşmasıyla birlikte gençlerin yalnızca ne iş yaptıkları değil, hangi mekânda çalıştıkları da belirleyici bir tartışma konusu hâline gelmiştir. Bugün konuyu hem bireysel verimlilik hem de toplumsal etkileşim ekseninde çerçevelemek istiyorum.\n\nKanaatimce gençlerin paylaşımlı çalışma alanlarını ve kütüphaneleri ev ortamına tercih etmesinin başlıca nedeni, iş ile dinlenme alanı arasında net bir zihinsel sınır kurabilmektir. Örneğin benim çevremdeki birçok üniversite mezunu, evde dikkat dağınıklığı yaşadığını ancak ortak bir çalışma masasında disiplinli bir ritim yakaladığını dile getiriyor. Üstelik farklı mesleklerden insanlarla aynı ortamı paylaşmak, beklenmedik fikir alışverişlerini de besliyor.\n\nAncak işin bir de şu yönü var: Madalyonun diğer yüzünde düzenli ulaşım süresi, günlük bütçe yükü ve zaman zaman ortaya çıkan gürültü gibi somut dezavantajlar bulunuyor. Hâl böyle olunca her gün dışarıda çalışmak herkes için sürdürülebilir olmayabilir. Uzun vadede bakıldığında, haftanın belirli günlerinde evin sakinliğinden yararlanıp belirli günlerinde ortak alanların enerjisine katılan karma bir düzenin en verimli çözüm olacağına inanıyorum. Netice itibarıyla, mekân seçimi bir moda değil, kişisel çalışma disiplinini destekleyen bilinçli bir denge meselesidir.",
+      "rubricCriteria": [
+        {
+          "id": "tys_07_w_c1",
+          "labelUz": "Hajm va monolog arxitekturasi: kamida 125 so‘z (maqsad 150–190 so‘z); kirishda mavzuni aniq chegaralash, o‘rtada dalil + misol va yakunda jamlovchi xulosa mavjud",
+          "labelRu": "Объём и структура монолога: минимум 125 слов (цель 150–190); чёткое обрамление темы, аргументы с примером и обобщающий финал"
+        },
+        {
+          "id": "tys_07_w_c2",
+          "labelUz": "Ikki tomonlama tahlil (`ikili bakış açısı`): ham ijobiy omillar, ham `madalyonun diğer yüzü` / kamchiliklar aniq misol bilan muvozanatli yoritilgan",
+          "labelRu": "Двусторонний взгляд (`ikili bakış açısı`): сбалансированно раскрыты плюсы, минусы (`madalyonun diğer yüzü`) и конкретный пример"
+        },
+        {
+          "id": "tys_07_w_c3",
+          "labelUz": "C1 og‘zaki diskurs ko‘priklari: «bence / iyi / kötü» takrori o‘rniga kamida 4 ta C1 ko‘prik (`doğrusu`, `kanaatimce`, `işin bir de şu yönü var`, `hâl böyle olunca`, `uzun vadede bakıldığında`, `netice itibarıyla`) tabiiy bog‘langan",
+          "labelRu": "Устные связки C1: вместо повторов «bence / iyi / kötü» естественно вплетены минимум 4 связки C1"
+        },
+        {
+          "id": "tys_07_w_c4",
+          "labelUz": "Tabiiylik va til aniqligi: o‘zbekcha kalkalarsiz (`düşünmek` ≠ tushunmoq), izchil turkcha birikmalar va to‘g‘ri imlo-tinish belgilari saqlangan",
+          "labelRu": "Естественность и грамотность: нет узбекских калек, выдержана естественная турецкая сочетаемость и пунктуация"
+        }
+      ],
+      "explanation": "Namunaviy nutq matni 165 so‘zdan iborat bo‘lib, `Doğrusu`, `Kanaatimce`, `işin bir de şu yönü var`, `Madalyonun diğer yüzünde`, `Hâl böyle olunca`, `Uzun vadede bakıldığında` va `Netice itibarıyla` ko‘priklari bilan haqiqiy C1 monolog mezonlarini namoyish etadi.",
+      "explanationRu": "Образец (165 слов) наглядно демонстрирует критерии монолога C1 с естественными связками `Doğrusu`, `Kanaatimce`, `Madalyonun diğer yüzünde`, `Hâl böyle olunca`, `Uzun vadede bakıldığında` и `Netice itibarıyla`."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_tys_07_trap",
+      "skillDomain": "speaking",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "TYS interaktiv savolida nomzod o‘zbekcha interferensiya (`sorunuzu düşündüm`, `hazır`) va yuzaki B2 qoliplari bilan javob berdi. False-friendlarsiz, C1 darajasidagi eng tabiiy turkcha javobni tanlang:",
+      "textRu": "В интерактивном ответе TYS кандидат допустил узбекские ложные друзья (`sorunuzu düşündüm`, `hazır`) и поверхностную формулу. Выберите наиболее естественный ответ уровня C1:",
+      "sentenceWithError": "Eee, sorunuzu çok iyi düşündüm, hazır cevap vereyim: bence bu konu iyi ama biraz da kötü, kısaca böyle.",
+      "options": [
+        "Doğrusu, oldukça çok yönlü bir soru. Kanaatimce ilk aşamada verimliliği artırsa da madalyonun diğer yüzünde uzun vadeli uyum zorlukları doğurabilir; bu yüzden kademeli geçiş en sağlıklı yol olacaktır.",
+        "Sorunuzu çok iyi düşündüm, şimdi cevap vereyim: bence bu konu iyi ama biraz da kötüdür.",
+        "Sorunuzu anladım, hazır cevap vereyim: bu konunun doğrusu çok ince ve yüzeysel olarak doğrudur.",
+        "Eee, affedersiniz, bu konuda hiçbir fikrim yok, isterseniz başka bir soruya geçelim."
+      ],
+      "correctIndex": 0,
+      "explanation": "To‘g‘ri variant `eee` to‘ldiruvchi tovushidan, `düşündüm` (= o‘yladim, tushundim emas) va `hazır` (= tayyor, hozir emas) false-friendlaridan butunlay xoli hamda `doğrusu`, `kanaatimce`, `madalyonun diğer yüzü` bilan mukammal C1 ikki tomonlama javob beradi.",
+      "explanationRu": "Верный вариант полностью свободен от «эээ» и ложных друзей (`düşündüm`, `hazır`), раскрывая двустороннюю позицию C1 со связками `doğrusu`, `kanaatimce`, `madalyonun diğer yüzü`.",
+      "explanations": [
+        "To‘g‘ri! Ham false-friendlar bartaraf etilgan, ham B2 yuzakiligi C1 dalilli tahliliga aylantirilgan.",
+        "`Sorunuzu düşündüm` false-friend xatosi saqlanib qolgan va javob `yüzeysel` (yuzaki) darajada qolgan.",
+        "`Hazır` («tayyor», «hozir» emas) hamda `doğrusu / yüzeysel` noto‘g‘ri ma’noda ishlatilgan.",
+        "Savoldan qochish Konuşma bo‘limida muloqot va ravonlik ballini keskin tushiradi."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_tys_07_001",
+      "lemma": "hazırlık notu",
+      "pos": "tamlama",
+      "uz": "tayyorgarlik qaydi (monolog oldidan qisqa reja)",
+      "ru": "подготовительные заметки (краткий план перед монологом)",
+      "exampleTr": "Bağımsız konuşma öncesinde tam cümleler yazmak yerine üç anahtar başlıktan oluşan kısa bir hazırlık notu çıkarmak daha etkilidir.",
+      "exampleUz": "Mustaqil nutq oldidan to‘liq gaplar yozish o‘rniga uchta kalit banddan iborat qisqa tayyorgarlik qaydi tuzish samaraliroq.",
+      "exampleRu": "Перед независимым монологом эффективнее набросать краткие подготовительные заметки из трёх ключевых пунктов, чем писать полные предложения.",
+      "topic": "TYS Konuşma ustaxonasi: 1 mustaqil monolog + 7 interaktiv savolda B2 va C1 javob farqi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_07_002",
+      "lemma": "konuyu çerçevelemek",
+      "pos": "fiil",
+      "uz": "mavzuni chegaralab belgilab olmoq (kirish qismida doirani chizish)",
+      "ru": "очертить рамки темы, задать контекст выступления",
+      "exampleTr": "Monoloğun ilk otuz saniyesinde konuyu çerçevelemek, beş dakika boyunca dağınık konuşmanızı önler.",
+      "exampleUz": "Monologning dastlabki o‘ttiz soniyasida mavzu doirasini belgilab olish besh daqiqa davomida tarqoq gapirib ketishingizning oldini oladi.",
+      "exampleRu": "Чёткое обозначение рамок темы в первые тридцать секунд монолога не даст вам сбиться в течение всех пяти минут.",
+      "topic": "TYS Konuşma ustaxonasi: 1 mustaqil monolog + 7 interaktiv savolda B2 va C1 javob farqi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_07_003",
+      "lemma": "ikili bakış açısı",
+      "pos": "tamlama",
+      "uz": "ikki tomonlama nuqtayi nazar (ijobiy va salbiy jihatni qiyoslash)",
+      "ru": "двусторонний взгляд, рассмотрение с двух сторон",
+      "exampleTr": "C1 adayını B2 adayından ayıran başlıca özellik, tartışmalı bir soruya tek yargıyla değil, ikili bakış açısıyla yaklaşmasıdır.",
+      "exampleUz": "C1 nomzodini B2 nomzodidan ajratib turuvchi asosiy xususiyat — bahsli savolga bir tomonlama hukm bilan emas, ikki tomonlama nuqtayi nazar bilan yondashishidir.",
+      "exampleRu": "Главная черта, отличающая кандидата C1 от B2, — умение подойти к спорному вопросу с двусторонней позиции, а не с односторонним суждением.",
+      "topic": "TYS Konuşma ustaxonasi: 1 mustaqil monolog + 7 interaktiv savolda B2 va C1 javob farqi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_07_004",
+      "lemma": "avantaj-dezavantaj dengesi",
+      "pos": "tamlama",
+      "uz": "afzallik va kamchiliklar muvozanati",
+      "ru": "баланс преимуществ и недостатков",
+      "exampleTr": "Uzaktan çalışmayı değerlendirirken yalnızca rahatlığından söz etmek yerine avantaj-dezavantaj dengesini kurmak yanıtınızı güçlendirir.",
+      "exampleUz": "Masofaviy ishni baholashda faqat uning qulayligini aytish o‘rniga afzallik va kamchiliklar muvozanatini ko‘rsatish javobingizni kuchaytiradi.",
+      "exampleRu": "Оценивая удалённую работу, лучше выстроить баланс преимуществ и недостатков, а не говорить лишь об удобстве — это усилит ваш ответ.",
+      "topic": "TYS Konuşma ustaxonasi: 1 mustaqil monolog + 7 interaktiv savolda B2 va C1 javob farqi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_07_005",
+      "lemma": "gerekçelendirme derinliği",
+      "pos": "tamlama",
+      "uz": "asoslash (dalillash) chuqurligi",
+      "ru": "глубина аргументации, обоснованность ответа",
+      "exampleTr": "Yedi etkileşimli soruda puanı belirleyen etken hızlı konuşmak değil, her görüşte sergilenen gerekçelendirme derinliğidir.",
+      "exampleUz": "Yettita interaktiv savolda ballni belgilovchi omil tez gapirish emas, balki har bir fikrda namoyon bo‘ladigan asoslash chuqurligidir.",
+      "exampleRu": "В семи интерактивных вопросах балл определяет не скорость речи, а глубина аргументации каждой высказанной мысли.",
+      "topic": "TYS Konuşma ustaxonasi: 1 mustaqil monolog + 7 interaktiv savolda B2 va C1 javob farqi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_07_006",
+      "lemma": "sözcük dağarcığı zenginliği",
+      "pos": "tamlama",
+      "uz": "so‘z boyligi (leksik zaxira) rang-barangligi",
+      "ru": "богатство словарного запаса, лексическое разнообразие",
+      "exampleTr": "Sürekli \"iyi\" veya \"kötü\" demek yerine yerinde eş anlamlılar kullanmak, sözcük dağarcığı zenginliğini doğrudan yansıtır.",
+      "exampleUz": "Doim «yaxshi» yoki «yomon» deyaverish o‘rniga o‘rinli ma’nodoshlarni qo‘llash so‘z boyligi rang-barangligini bevosita ko‘rsatadi.",
+      "exampleRu": "Уместное использование синонимов вместо постоянного повторения «хорошо» и «плохо» напрямую демонстрирует богатство словарного запаса.",
+      "topic": "TYS Konuşma ustaxonasi: 1 mustaqil monolog + 7 interaktiv savolda B2 va C1 javob farqi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_07_007",
+      "lemma": "kendiliğindenlik",
+      "pos": "isim",
+      "uz": "tabiiy erkinlik, oldindan yodlamay ravon javob berish (spontanlik)",
+      "ru": "спонтанность, естественность речи",
+      "exampleTr": "Ezberlenmiş kalıpları sıralamak konuşmanın kendiliğindenliğini zedeler; sınav görevlileri doğal ve esnek tepkileri ödüllendirir.",
+      "exampleUz": "Yodlangan qoliplarni qatorlashtirib aytish nutqning tabiiy erkinligiga putur yetkazadi; imtihon oluvchilar tabiiy va moslashuvchan javoblarni yuqori baholaydi.",
+      "exampleRu": "Нанизывание заученных шаблонов разрушает спонтанность речи; экзаменаторы высоко оценивают естественные и гибкие реакции.",
+      "topic": "TYS Konuşma ustaxonasi: 1 mustaqil monolog + 7 interaktiv savolda B2 va C1 javob farqi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_07_008",
+      "lemma": "akıcılık ve tutarlılık",
+      "pos": "tamlama",
+      "uz": "ravonlik va mantiqiy izchillik (TYS Konuşma baholash mezoni)",
+      "ru": "беглость и связность речи",
+      "exampleTr": "TYS Konuşma değerlendirmesinde akıcılık ve tutarlılık, cümlelerin duraksamadan ve mantıksal bağlarla ilerlemesiyle ölçülür.",
+      "exampleUz": "TYS Konuşma baholashida ravonlik va mantiqiy izchillik gaplarning uzilishlarsiz hamda mantiqiy bog‘lanishlar bilan rivojlanishi orqali o‘lchanadi.",
+      "exampleRu": "В оценке секции TYS Konuşma беглость и связность измеряются тем, насколько плавно и логично развивается высказывание без сбоев.",
+      "topic": "TYS Konuşma ustaxonasi: 1 mustaqil monolog + 7 interaktiv savolda B2 va C1 javob farqi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_07_009",
+      "lemma": "telaffuz netliği",
+      "pos": "tamlama",
+      "uz": "talaffuz aniqligi va ravshanligi",
+      "ru": "чёткость произношения, внятность артикуляции",
+      "exampleTr": "Sınavda hafif bir aksan sorun oluşturmaz; asıl beklenen, anlamı ayıran ünlülerin telaffuz netliğiyle söylenmesidir.",
+      "exampleUz": "Imtihonda yengil aksent muammo tug‘dirmaydi; eng muhimi — ma’noni farqlovchi unlilarning talaffuz aniqligi bilan aytilishidir.",
+      "exampleRu": "Лёгкий акцент на экзамене не является проблемой; главное — чёткость произношения смыслоразличительных гласных.",
+      "topic": "TYS Konuşma ustaxonasi: 1 mustaqil monolog + 7 interaktiv savolda B2 va C1 javob farqi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_07_010",
+      "lemma": "dil sürçmesi",
+      "pos": "tamlama",
+      "uz": "til toyishi, gapirish chog‘ida beixtiyor yanglishish",
+      "ru": "оговорка",
+      "exampleTr": "Küçük bir dil sürçmesi yaşadığınızda paniklemek yerine sakin biçimde düzeltip akışı sürdürmek yüksek yeterlik göstergesidir.",
+      "exampleUz": "Kichik til toyishi yuz berganda vahimaga tushish o‘rniga xotirjam tuzatib nutq oqimini davom ettirish yuqori malaka belgisidir.",
+      "exampleRu": "Спокойно исправить небольшую оговорку и продолжить речь без паники — признак высокого уровня владения языком.",
+      "topic": "TYS Konuşma ustaxonasi: 1 mustaqil monolog + 7 interaktiv savolda B2 va C1 javob farqi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_07_011",
+      "lemma": "dolgu sesi",
+      "pos": "tamlama",
+      "uz": "to‘ldiruvchi tovush («eee», «iii» kabi keraksiz pauza tovushi)",
+      "ru": "звук-заполнитель паузы («эээ», «ммм»)",
+      "exampleTr": "Her cümlenin başında dolgu sesi çıkarmak yerine kısa bir nefes alıp doğal bir geçiş ifadesiyle devam etmek çok daha profesyonel duyulur.",
+      "exampleUz": "Har bir gap boshida to‘ldiruvchi tovush chiqarish o‘rniga qisqa nafas olib tabiiy o‘tish iborasi bilan davom etish ancha kasbiy eshitiladi.",
+      "exampleRu": "Вместо звуков-заполнителей в начале каждой фразы гораздо профессиональнее сделать короткую паузу и использовать естественную речевую связку.",
+      "topic": "TYS Konuşma ustaxonasi: 1 mustaqil monolog + 7 interaktiv savolda B2 va C1 javob farqi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_07_012",
+      "lemma": "düşünme zamanı kazanmak",
+      "pos": "fiil",
+      "uz": "o‘ylash uchun tabiiy vaqt yutmoq",
+      "ru": "выиграть время на размышление",
+      "exampleTr": "Zor bir etkileşimli soru geldiğinde soruyu kısaca özetlemek, sessiz kalmadan düşünme zamanı kazanmanızı sağlar.",
+      "exampleUz": "Qiyin interaktiv savol berilganda savolni qisqacha takrorlab jamlash jim qolmasdan o‘ylash uchun vaqt yutishingizga yordam beradi.",
+      "exampleRu": "При сложном интерактивном вопросе краткое перефразирование вопроса помогает выиграть время на размышление без неловкой тишины.",
+      "topic": "TYS Konuşma ustaxonasi: 1 mustaqil monolog + 7 interaktiv savolda B2 va C1 javob farqi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_07_013",
+      "lemma": "soruyu açımlamak",
+      "pos": "fiil",
+      "uz": "savolni kengaytirib ochib bermoq (tarkibiy qismlarga ajratib javob berish)",
+      "ru": "раскрыть вопрос шире, развернуть его аспекты",
+      "exampleTr": "Kısa bir \"evet\" yerine soruyu açımlayarak ekonomik ve kültürel boyutlarını ayrı ayrı değerlendiren aday C1 bandına yükselir.",
+      "exampleUz": "Qisqa «ha» o‘rniga savolni kengaytirib, uning iqtisodiy va madaniy jihatlarini alohida baholagan nomzod C1 darajasiga ko‘tariladi.",
+      "exampleRu": "Кандидат, который вместо краткого «да» разворачивает вопрос и отдельно оценивает его экономический и культурный аспекты, выходит на уровень C1.",
+      "topic": "TYS Konuşma ustaxonasi: 1 mustaqil monolog + 7 interaktiv savolda B2 va C1 javob farqi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_07_014",
+      "lemma": "derinleştirmek",
+      "pos": "fiil",
+      "uz": "(javobni yoki tahlilni) chuqurlashtirmoq",
+      "ru": "углубить (ответ, анализ, аргументацию)",
+      "exampleTr": "Kişisel bir gözlemi toplumsal bir eğilime bağlamak, konuşma yanıtınızı bir üst seviyeye taşıyarak derinleştirir.",
+      "exampleUz": "Shaxsiy kuzatuvni ijtimoiy tendensiya bilan bog‘lash og‘zaki javobingizni yuqori bosqichga olib chiqib chuqurlashtiradi.",
+      "exampleRu": "Связывание личного наблюдения с общественной тенденцией углубляет ваш устный ответ и выводит его на более высокий уровень.",
+      "topic": "TYS Konuşma ustaxonasi: 1 mustaqil monolog + 7 interaktiv savolda B2 va C1 javob farqi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_07_015",
+      "lemma": "yüzeysel kalmak",
+      "pos": "fiil",
+      "uz": "yuzaki qolmoq (chuqur dalilsiz umumiy gapda to‘xtab qolish)",
+      "ru": "остаться поверхностным (о недостаточно развёрнутом ответе)",
+      "exampleTr": "Örnek ve gerekçe eklenmeden verilen genelgeçer yanıtlar, gramer doğru olsa bile içerik bakımından yüzeysel kalır.",
+      "exampleUz": "Misol va asos keltirilmay berilgan umumiy javoblar grammatikasi to‘g‘ri bo‘lsa ham mazmun jihatidan yuzaki qoladi.",
+      "exampleRu": "Общие ответы без примеров и обоснований остаются содержательно поверхностными, даже если грамматически они безупречны.",
+      "topic": "TYS Konuşma ustaxonasi: 1 mustaqil monolog + 7 interaktiv savolda B2 va C1 javob farqi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_07_016",
+      "lemma": "anında tepki vermek",
+      "pos": "fiil",
+      "uz": "zudlik bilan (interaktiv savolga) javob qaytarmoq",
+      "ru": "реагировать мгновенно, без промедления отвечать в диалоге",
+      "exampleTr": "Karşılıklı konuşma bölümünde beklenmedik bir takip sorusuna anında tepki vermek, gerçek iletişim becerisini kanıtlar.",
+      "exampleUz": "Suhbat bo‘limida kutilmagan qo‘shimcha savolga zudlik bilan javob qaytarish haqiqiy muloqot mahoratini isbotlaydi.",
+      "exampleRu": "Умение без промедления отреагировать на неожиданный уточняющий вопрос в диалоге доказывает реальную коммуникативную компетенцию.",
+      "topic": "TYS Konuşma ustaxonasi: 1 mustaqil monolog + 7 interaktiv savolda B2 va C1 javob farqi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_07_017",
+      "lemma": "çok yönlü",
+      "pos": "sıfat",
+      "uz": "ko‘p qirrali, har tomonlama",
+      "ru": "многосторонний, всесторонний",
+      "exampleTr": "Yapay zekânın eğitimdeki rolünü çok yönlü değerlendirebilmek için hem öğrenci hem öğretmen perspektifine değindim.",
+      "exampleUz": "Sun’iy intellektning ta’limdagi rolini har tomonlama baholash uchun ham talaba, ham o‘qituvchi nuqtayi nazariga to‘xtaldim.",
+      "exampleRu": "Чтобы всесторонне оценить роль искусственного интеллекта в образовании, я затронул позиции и студента, и преподавателя.",
+      "topic": "TYS Konuşma ustaxonasi: 1 mustaqil monolog + 7 interaktiv savolda B2 va C1 javob farqi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_07_018",
+      "lemma": "toparlayıcı",
+      "pos": "sıfat",
+      "uz": "jamlovchi, yakunlovchi",
+      "ru": "обобщающий, подытоживающий",
+      "exampleTr": "Beş dakikalık monoloğu havada bırakmak yerine son yirmi saniyede toparlayıcı bir cümle kurmak güçlü bir izlenim bırakır.",
+      "exampleUz": "Besh daqiqalik monologni yarim yo‘lda qoldirish o‘rniga oxirgi yigirma soniyada jamlovchi gap tuzish kuchli taassurot qoldiradi.",
+      "exampleRu": "Вместо того чтобы обрывать пятиминутный монолог на полуслове, лучше в последние двадцать секунд произнести обобщающую фразу.",
+      "topic": "TYS Konuşma ustaxonasi: 1 mustaqil monolog + 7 interaktiv savolda B2 va C1 javob farqi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_07_019",
+      "lemma": "incelik",
+      "pos": "isim",
+      "uz": "nozik ma’no farqi, nutq nafisligi",
+      "ru": "тонкость, смысловой оттенок, речевая тонкость",
+      "exampleTr": "İki yakın kavram arasındaki inceliği sözlü anlatımda açıkça gösterebilmek, ileri düzey dil hâkimiyetinin kanıtıdır.",
+      "exampleUz": "Ikki yaqin tushuncha o‘rtasidagi nozik farqni og‘zaki nutqda aniq ko‘rsata olish yuqori darajadagi til mahoratining isbotidir.",
+      "exampleRu": "Способность чётко передать смысловой оттенок между двумя близкими понятиями в устной речи свидетельствует о высоком владении языком.",
+      "topic": "TYS Konuşma ustaxonasi: 1 mustaqil monolog + 7 interaktiv savolda B2 va C1 javob farqi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_07_020",
+      "lemma": "kanaatimce",
+      "pos": "zarf",
+      "uz": "mening fikrimcha, e’tiqodimcha (C1 uslubida «bence» o‘rniga)",
+      "ru": "по моему убеждению, на мой взгляд",
+      "exampleTr": "Kanaatimce dil öğreniminde en kalıcı ilerleme, hata yapma kaygısını aşarak düzenli konuşma pratiği yapmakla sağlanır.",
+      "exampleUz": "Mening fikrimcha, til o‘rganishda eng barqaror siljish xato qilish xavotirini yengib, muntazam gapirish mashqi bilan ta’minlanadi.",
+      "exampleRu": "По моему убеждению, наиболее устойчивый прогресс в изучении языка достигается благодаря регулярной разговорной практике без страха ошибок.",
+      "topic": "TYS Konuşma ustaxonasi: 1 mustaqil monolog + 7 interaktiv savolda B2 va C1 javob farqi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_07_021",
+      "lemma": "doğrusu",
+      "pos": "zarf",
+      "uz": "to‘g‘risi, ochig‘ini aytganda",
+      "ru": "по правде говоря, честно сказать",
+      "exampleTr": "Doğrusu, bu konuda kesin bir formül önermek güç ancak dengeli bir düzenleme hem bireyi hem toplumu koruyabilir.",
+      "exampleUz": "To‘g‘risi, bu borada qat’iy formula taklif qilish qiyin; biroq muvozanatli tartib ham shaxsni, ham jamiyatni himoya qila oladi.",
+      "exampleRu": "По правде говоря, в этом вопросе трудно предложить однозначную формулу, но взвешенное регулирование способно защитить и личность, и общество.",
+      "topic": "TYS Konuşma ustaxonasi: 1 mustaqil monolog + 7 interaktiv savolda B2 va C1 javob farqi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_07_022",
+      "lemma": "uzun vadede bakıldığında",
+      "pos": "ifade",
+      "uz": "uzoq muddatli istiqboldan qaralganda (B2 dan C1 ga kengaytirish ko‘prigi)",
+      "ru": "если смотреть в долгосрочной перспективе",
+      "exampleTr": "Kısa dönemde maliyetli görünse de uzun vadede bakıldığında erken yaşta çevre eğitimi topluma büyük kazanç sağlar.",
+      "exampleUz": "Qisqa muddatda qimmatdek ko‘rinsa-da, uzoq muddatli istiqboldan qaralganda erta yoshdagi ekologik ta’lim jamiyatga katta foyda keltiradi.",
+      "exampleRu": "Хотя в краткосрочном плане это кажется затратным, если смотреть в долгосрочной перспективе, раннее экологическое образование приносит обществу огромную пользу.",
+      "topic": "TYS Konuşma ustaxonasi: 1 mustaqil monolog + 7 interaktiv savolda B2 va C1 javob farqi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_07_023",
+      "lemma": "diğer bir deyişle",
+      "pos": "ifade",
+      "uz": "boshqacha aytganda (fikrni qayta ta’kidlash ko‘prigi)",
+      "ru": "иными словами, другими словами",
+      "exampleTr": "Teknoloji amaç değil, araçtır; diğer bir deyişle, verimliliği belirleyen unsur aracın kendisi değil, onu kullanma biçimimizdir.",
+      "exampleUz": "Texnologiya maqsad emas, vositadir; boshqacha aytganda, samaradorlikni belgilovchi omil vositaning o‘zi emas, undan foydalanish usulimizdir.",
+      "exampleRu": "Технология — не цель, а инструмент; иными словами, эффективность определяет не сам инструмент, а то, как мы им пользуемся.",
+      "topic": "TYS Konuşma ustaxonasi: 1 mustaqil monolog + 7 interaktiv savolda B2 va C1 javob farqi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_07_024",
+      "lemma": "hâl böyle olunca",
+      "pos": "ifade",
+      "uz": "ahvol shunday bo‘lgach, shunday ekan (mantiqiy xulosa bog‘lovchisi)",
+      "ru": "при таком положении дел, раз уж так сложилось",
+      "exampleTr": "Büyük kentlerde yaşam maliyetleri hızla yükseliyor; hâl böyle olunca birçok genç daha sakin şehirlere yönelmeyi düşünüyor.",
+      "exampleUz": "Yirik shaharlarda yashash xarajatlari tez oshmoqda; ahvol shunday bo‘lgach, ko‘plab yoshlar tinchroq shaharlarga ko‘chishni o‘ylamoqda.",
+      "exampleRu": "Стоимость жизни в мегаполисах стремительно растёт; при таком положении дел многие молодые люди задумываются о переезде в более спокойные города.",
+      "topic": "TYS Konuşma ustaxonasi: 1 mustaqil monolog + 7 interaktiv savolda B2 va C1 javob farqi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_07_025",
+      "lemma": "netice itibarıyla",
+      "pos": "ifade",
+      "uz": "natija e’tibori bilan, pirovardida (yakunlash qolipi)",
+      "ru": "в конечном счёте, по итогу",
+      "exampleTr": "Netice itibarıyla, her iki yöntemin güçlü yanlarını birleştiren karma bir sistemin en sağlıklı sonucu vereceğine inanıyorum.",
+      "exampleUz": "Pirovardida, har ikki usulning kuchli jihatlarini birlashtirgan aralash tizim eng sog‘lom natija berishiga ishonaman.",
+      "exampleRu": "В конечном счёте я убеждён, что наиболее здоровый результат даст смешанная система, объединяющая сильные стороны обоих методов.",
+      "topic": "TYS Konuşma ustaxonasi: 1 mustaqil monolog + 7 interaktiv savolda B2 va C1 javob farqi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_07_026",
+      "lemma": "sözün kısası",
+      "pos": "ifade",
+      "uz": "gapning qisqasi, xulosa qilib aytganda",
+      "ru": "короче говоря, словом",
+      "exampleTr": "Sözün kısası, yabancı bir ülkede yaşamak kişisel gelişimi hızlandırsa da kültürel uyum için sabır gerektirir.",
+      "exampleUz": "Gapning qisqasi, xorijiy mamlakatda yashash shaxsiy rivojlanishni tezlashtirsa-da, madaniy moslashuv uchun sabr talab qiladi.",
+      "exampleRu": "Короче говоря, жизнь в чужой стране ускоряет личностный рост, но требует терпения для культурной адаптации.",
+      "topic": "TYS Konuşma ustaxonasi: 1 mustaqil monolog + 7 interaktiv savolda B2 va C1 javob farqi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_07_027",
+      "lemma": "işin bir de şu yönü var",
+      "pos": "ifade",
+      "uz": "masalaning yana mana bu tomoni ham bor (C1 nuqtayi nazar burilishi)",
+      "ru": "у этого вопроса есть ещё и такая сторона",
+      "exampleTr": "Sosyal medya bilgiye erişimi kolaylaştırıyor ancak işin bir de şu yönü var ki yanlış haberler aynı hızla yayılıyor.",
+      "exampleUz": "Ijtimoiy tarmoqlar axborotga kirishni osonlashtirmoqda; biroq masalaning yana mana bu tomoni ham borki, yolg‘on xabarlar xuddi shu tezlikda tarqalmoqda.",
+      "exampleRu": "Соцсети облегчают доступ к информации, но у этого вопроса есть и другая сторона: ложные новости распространяются с той же скоростью.",
+      "topic": "TYS Konuşma ustaxonasi: 1 mustaqil monolog + 7 interaktiv savolda B2 va C1 javob farqi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_07_028",
+      "lemma": "madalyonun diğer yüzü",
+      "pos": "deyim",
+      "uz": "medalning narigi tomoni (masalaning ikkinchi, ko‘pincha salbiy jihati)",
+      "ru": "обратная сторона медали",
+      "exampleTr": "Küreselleşme kültürel etkileşimi artırsa da madalyonun diğer yüzünde yerel dillerin zayıflama riski bulunuyor.",
+      "exampleUz": "Globallashuv madaniy aloqalarni kuchaytirsa-da, medalning narigi tomonida mahalliy tillarning zaiflashish xavfi mavjud.",
+      "exampleRu": "Хотя глобализация усиливает культурный обмен, на обратной стороне медали лежит риск ослабления местных языков.",
+      "topic": "TYS Konuşma ustaxonasi: 1 mustaqil monolog + 7 interaktiv savolda B2 va C1 javob farqi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_07_029",
+      "lemma": "lafı dolandırmak",
+      "pos": "deyim",
+      "uz": "gapni aylantirmoq, asosiy javobdan uzoqlashib cho‘zmoq",
+      "ru": "ходить вокруг да около",
+      "exampleTr": "Karşılıklı konuşma bölümünde süre kısıtlı olduğu için lafı dolandırmadan doğrudan kendi tutumunuzu belirtmeniz beklenir.",
+      "exampleUz": "Suhbat bo‘limida vaqt cheklanganligi sababli gapni aylantirmasdan bevosita o‘z pozitsiyangizni bildirishingiz kutiladi.",
+      "exampleRu": "Поскольку время в диалоговой части ограничено, от вас ждут прямого изложения своей позиции без хождения вокруг да около.",
+      "topic": "TYS Konuşma ustaxonasi: 1 mustaqil monolog + 7 interaktiv savolda B2 va C1 javob farqi",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_07_030",
+      "lemma": "nokta atışı yapmak",
+      "pos": "deyim",
+      "uz": "aniq nishonga urmoq, savolga lo‘nda va nihoyatda o‘rinli javob bermoq",
+      "ru": "попасть точно в цель, дать предельно точный и меткий ответ",
+      "exampleTr": "Sınav görevlisinin son sorusuna tek bir çarpıcı örnekle nokta atışı yaparak konuşmasını yüksek bir tempoda tamamladı.",
+      "exampleUz": "Imtihon oluvchining oxirgi savoliga bitta ta’sirli misol bilan aniq nishonga urib, nutqini yuqori sur’atda yakunladi.",
+      "exampleRu": "На последний вопрос экзаменатора он попал точно в цель одним ярким примером и завершил выступление на высокой ноте.",
+      "topic": "TYS Konuşma ustaxonasi: 1 mustaqil monolog + 7 interaktiv savolda B2 va C1 javob farqi",
+      "cefrLevel": "C1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_tys_07_1",
+      "front": "Konuyu çerçevelemek",
+      "ipa": "[ko-nu-YU çer-çe-ve-le-mek]",
+      "partOfSpeech": "fiil",
+      "backUz": "Mavzuni chegaralab belgilab olmoq (monolog kirishida nutq doirasini chizish)",
+      "backRu": "Очертить рамки темы, задать контекст выступления",
+      "example": "Monoloğun ilk otuz saniyesinde konuyu çerçevelemek, beş dakika boyunca dağınık konuşmanızı önler.",
+      "exampleUz": "Monologning dastlabki o‘ttiz soniyasida mavzu doirasini belgilab olish besh daqiqa davomida tarqoq gapirib ketishingizning oldini oladi.",
+      "exampleRu": "Чёткое обозначение рамок темы в первые тридцать секунд монолога не даст вам сбиться в течение всех пяти минут."
+    },
+    {
+      "id": "fc_tr_tys_07_2",
+      "front": "İkili bakış açısı",
+      "ipa": "[i-ki-Lİ ba-kış a-çı-sı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Ikki tomonlama nuqtayi nazar (ijobiy va salbiy jihatni qiyoslash)",
+      "backRu": "Двусторонний взгляд, рассмотрение с двух сторон",
+      "example": "C1 adayını B2 adayından ayıran başlıca özellik, tartışmalı bir soruya tek yargıyla değil, ikili bakış açısıyla yaklaşmasıdır.",
+      "exampleUz": "C1 nomzodini B2 nomzodidan ajratib turuvchi asosiy xususiyat — bahsli savolga bir tomonlama hukm bilan emas, ikki tomonlama nuqtayi nazar bilan yondashishidir.",
+      "exampleRu": "Главная черта, отличающая кандидата C1 от B2, — умение подойти к спорному вопросу с двусторонней позиции."
+    },
+    {
+      "id": "fc_tr_tys_07_3",
+      "front": "Gerekçelendirme derinliği",
+      "ipa": "[ge-rek-çe-len-dir-ME de-rin-li-i]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Asoslash (dalillash) chuqurligi",
+      "backRu": "Глубина аргументации, обоснованность ответа",
+      "example": "Yedi etkileşimli soruda puanı belirleyen etken hızlı konuşmak değil, her görüşte sergilenen gerekçelendirme derinliğidir.",
+      "exampleUz": "Yettita interaktiv savolda ballni belgilovchi omil tez gapirish emas, balki har bir fikrda namoyon bo‘ladigan asoslash chuqurligidir.",
+      "exampleRu": "В семи интерактивных вопросах балл определяет не скорость речи, а глубина аргументации каждой высказанной мысли."
+    },
+    {
+      "id": "fc_tr_tys_07_4",
+      "front": "Kendiliğindenlik",
+      "ipa": "[ken-di-li-in-den-LİK]",
+      "partOfSpeech": "isim",
+      "backUz": "Tabiiy erkinlik, oldindan yodlamay ravon javob berish (spontanlik)",
+      "backRu": "Спонтанность, естественность речи",
+      "example": "Ezberlenmiş kalıpları sıralamak konuşmanın kendiliğindenliğini zedeler; sınav görevlileri doğal ve esnek tepkileri ödüllendirir.",
+      "exampleUz": "Yodlangan qoliplarni qatorlashtirib aytish nutqning tabiiy erkinligiga putur yetkazadi; imtihon oluvchilar tabiiy va moslashuvchan javoblarni yuqori baholaydi.",
+      "exampleRu": "Нанизывание заученных шаблонов разрушает спонтанность речи; экзаменаторы высоко оценивают естественные и гибкие реакции."
+    },
+    {
+      "id": "fc_tr_tys_07_5",
+      "front": "Dil sürçmesi",
+      "ipa": "[DİL sürç-me-si]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Til toyishi, gapirish chog‘ida beixtiyor yanglishish",
+      "backRu": "Оговорка",
+      "example": "Küçük bir dil sürçmesi yaşadığınızda paniklemek yerine sakin biçimde düzeltip akışı sürdürmek yüksek yeterlik göstergesidir.",
+      "exampleUz": "Kichik til toyishi yuz berganda vahimaga tushish o‘rniga xotirjam tuzatib nutq oqimini davom ettirish yuqori malaka belgisidir.",
+      "exampleRu": "Спокойно исправить небольшую оговорку и продолжить речь без паники — признак высокого уровня владения языком."
+    },
+    {
+      "id": "fc_tr_tys_07_6",
+      "front": "Kanaatimce",
+      "ipa": "[ka-na-a-tim-CE]",
+      "partOfSpeech": "zarf",
+      "backUz": "Mening fikrimcha, e’tiqodimcha (C1 uslubida «bence» o‘rniga)",
+      "backRu": "По моему убеждению, на мой взгляд",
+      "example": "Kanaatimce dil öğreniminde en kalıcı ilerleme, hata yapma kaygısını aşarak düzenli konuşma pratiği yapmakla sağlanır.",
+      "exampleUz": "Mening fikrimcha, til o‘rganishda eng barqaror siljish xato qilish xavotirini yengib, muntazam gapirish mashqi bilan ta’minlanadi.",
+      "exampleRu": "По моему убеждению, наиболее устойчивый прогресс достигается регулярной разговорной практикой без страха ошибок."
+    },
+    {
+      "id": "fc_tr_tys_07_7",
+      "front": "Madalyonun diğer yüzü",
+      "ipa": "[ma-dal-yo-NUN di-yer yü-zü]",
+      "partOfSpeech": "deyim",
+      "backUz": "Medalning narigi tomoni (masalaning ikkinchi, ko‘pincha salbiy jihati)",
+      "backRu": "Обратная сторона медали",
+      "example": "Küreselleşme kültürel etkileşimi artırsa da madalyonun diğer yüzünde yerel dillerin zayıflama riski bulunuyor.",
+      "exampleUz": "Globallashuv madaniy aloqalarni kuchaytirsa-da, medalning narigi tomonida mahalliy tillarning zaiflashish xavfi mavjud.",
+      "exampleRu": "Хотя глобализация усиливает культурный обмен, на обратной стороне медали лежит риск ослабления местных языков."
+    },
+    {
+      "id": "fc_tr_tys_07_8",
+      "front": "Nokta atışı yapmak",
+      "ipa": "[nok-TA a-tı-şı yap-mak]",
+      "partOfSpeech": "deyim",
+      "backUz": "Aniq nishonga urmoq, savolga lo‘nda va nihoyatda o‘rinli javob bermoq",
+      "backRu": "Попасть точно в цель, дать предельно меткий ответ",
+      "example": "Sınav görevlisinin son sorusuna tek bir çarpıcı örnekle nokta atışı yaparak konuşmasını yüksek bir tempoda tamamladı.",
+      "exampleUz": "Imtihon oluvchining oxirgi savoliga bitta ta’sirli misol bilan aniq nishonga urib, nutqini yuqori sur’atda yakunladi.",
+      "exampleRu": "На последний вопрос экзаменатора он попал точно в цель одним ярким примером и завершил выступление на высокой ноте."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_tys_07_m1",
+      "skillDomain": "speaking",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Sınav Görevlisi (Karşılıklı Konuşma · Soru 7/7): Sizce üniversite öğrencilerinin lisans döneminde yarı zamanlı çalışması akademik başarılarını olumsuz mu etkiler yoksa mesleki olgunluklarını mı hızlandırır?",
+        "Aday: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Yakuniy 7-interaktiv savolda C1 darajasidagi eng yetuk, ikki tomonlama va aniq misolli javobni tanlang:",
+      "textRu": "Выберите наиболее зрелый двусторонний ответ уровня C1 с конкретным примером на 7-й интерактивный вопрос:",
+      "options": [
+        "Doğrusu, burada belirleyici olan çalışma saatlerinin ders yüküyle kurduğu dengedir. Kanaatimce haftada on on beş saatlik alanıyla ilgili bir iş, öğrencinin öz güvenini ve zaman yönetimini güçlendirir ancak işin bir de şu yönü var ki ağır vardiyalar sınav hazırlığını aksatabilir. Uzun vadede bakıldığında, üniversitelerin ders programıyla uyumlu esnek staj olanakları sunması en sağlıklı çözümdür.",
+        "Bence yarı zamanlı çalışmak çok iyidir çünkü para kazanılır, başka bir sakıncası yoktur.",
+        "Eee, ben hiç çalışmadım, bu yüzden hem iyi olabilir hem kötü olabilir, kesin bir şey diyemem.",
+        "Üniversiteler hakkında genel konuşmak gerekirse eğitim önemlidir ve her öğrenci çok kitap okumalıdır."
+      ],
+      "correctIndex": 0,
+      "explanation": "To‘g‘ri variant `Doğrusu`, `Kanaatimce`, `işin bir de şu yönü var ki` va `Uzun vadede bakıldığında` orqali `ikili bakış açısı`, aniq raqamli misol (haftada 10–15 soat) va konstruktiv yechimni birlashtiradi.",
+      "explanationRu": "Верный вариант объединяет связки C1 (`Doğrusu`, `Kanaatimce`, `işin bir de şu yönü var`, `Uzun vadede bakıldığında`), двустороннюю оценку и конкретику (10–15 часов в неделю).",
+      "explanations": [
+        "To‘g‘ri! Chegaralangan pozitsiya + afzallik/kamchilik muvozanati + aniq me’yor + yakuniy yechim = mukammal C1.",
+        "Bir tomonlama va nihoyatda qisqa (`yüzeysel`) B1/B2 javobi.",
+        "`Dolgu sesi` («eee») va dalilsiz chekinish C1 talabini bajarmaydi.",
+        "Savoldan chetga chiqib umumiy gapga o‘tish (`lafı dolandırmak`) mazmun ballini tushiradi."
+      ]
+    },
+    {
+      "id": "q_tr_tys_07_m2",
+      "skillDomain": "speaking",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "TYS Bağımsız Konuşma (5 daqiqalik mustaqil monolog) da 3 bandli `hazırlık notu` yozishning to‘liq matn yozib olishdan asosiy afzalligi nimada?",
+      "textRu": "В чём главное преимущество краткого 3-пунктового плана (`hazırlık notu`) перед записью полного текста монолога TYS Bağımsız Konuşma?",
+      "options": [
+        "Nomzod qog‘ozga bog‘lanib o‘qish ohangiga tushmaydi; `kendiliğindenlik`, ko‘z aloqasi, `akıcılık ve tutarlılık` hamda 5 daqiqa davomida vaqt nazorati saqlanadi",
+        "Qog‘ozga faqat 3 ta so‘z yozilsa, monologni 1 daqiqada tugatib imtihondan erta chiqish mumkin bo‘ladi",
+        "Tayyorgarlik qaydi imtihon oluvchiga topshirilib, Yazma bo‘limining 1-topshirig‘i o‘rnida baholanadi",
+        "To‘liq matn yozish rasmiy qoidalar bo‘yicha qat’iyan taqiqlangan, lekin 3 bandli reja grammatika xatolarini avtomatik bekor qiladi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Qisqa 3 bandli `hazırlık notu` (kirish ramkasi + ikki qirrali dalil va misollar + jamlovchi xulosa) qog‘ozdan o‘qish xavfini yo‘qotadi, tabiiy `kendiliğindenlik` va `akıcılık ve tutarlılık` ni yuksaltiradi.",
+      "explanationRu": "Краткий план из 3 пунктов избавляет от «эффекта чтения с листа», сохраняя спонтанность (`kendiliğindenlik`), зрительный контакт, связность и контроль времени.",
+      "explanations": [
+        "To‘g‘ri! Qisqa reja jonli muloqot ohangi, mantiqiy izchillik va 5 daqiqalik muvozanatni ta’minlaydi.",
+        "Monolog ~5 daqiqalik hajmni to‘ldirishi kerak; 1 daqiqada tugatish ballni keskin pasaytiradi.",
+        "Konuşma qaydlari Yazma balliga qo‘shilmaydi; ular alohida sessiyalardir.",
+        "3 bandli reja grammatika xatolarini avtomatik bekor qilmaydi, balki nutq oqimi va tuzilmasini boshqarishga xizmat qiladi."
+      ]
+    },
+    {
+      "id": "q_tr_tys_07_m3",
+      "skillDomain": "speaking",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Rasmiy 2026-11-23 YEE TYS formatida Konuşma bo‘limi natijasi va kichik `dil sürçmesi` / yengil aksent borasida qaysi hukm to‘g‘ri?",
+      "textRu": "Какое утверждение верно относительно порога Konuşma в формате YEE TYS (2026-11-23), небольших оговорок (`dil sürçmesi`) и лёгкого акцента?",
+      "options": [
+        "Konuşma (15 daq, 25 ball) baraji kamida 16/25 ball; yengil aksent ball tushirmaydi, ma’noni farqlovchi unlilar (`ö, ü, ı`) aniqligi va til toyishini «daha doğrusu / diğer bir deyişle» bilan xotirjam tuzatish yuqori malaka sanaladi",
+        "Konuşma baraji 8/25 ball bo‘lib, bitta til toyishi yoki yengil aksent sezilsa nomzod avtomatik ravishda B2 ga tushiriladi",
+        "Okuma va Dinleme dan jami 50 ball to‘plagan nomzod Konuşma dan 14 ball olsa ham C1 sertifikatini oladi",
+        "Konuşma sessiyasida 1 ta emas, 3 ta alohida 5 daqiqalik monolog bor va interaktiv savollar berilmaydi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Rasmiy 2026-11-23 TYS qoidalarida 4 bo‘lim baraji: Okuma ≥8, Dinleme ≥6, Yazma ≥16, Konuşma ≥16 (B2 46–69, C1 70–100 + barcha barajlar). Aksent emas, `telaffuz netliği` va xotirjam o‘zini tuzatish C1 ko‘rsatkichidir.",
+      "explanationRu": "В официальном формате TYS (2026-11-23) пороги: Okuma ≥8, Dinleme ≥6, Yazma ≥16, Konuşma ≥16. Важны чёткость произношения (`telaffuz netliği`) и спокойная самокоррекция, а не отсутствие акцента.",
+      "explanations": [
+        "To‘g‘ri! Majburiy ≥16/25 baraj, `telaffuz netliği` va silliq o‘zini tuzatish tamoyili aniq berilgan.",
+        "Konuşma baraji 8 emas ≥16 ball; yengil aksent va silliq tuzatilgan til toyishi C1 ga to‘sqinlik qilmaydi.",
+        "Istalgan bitta bo‘lim barajidan past ball (14 < 16) olinganda umumiy balldan qat’i nazar sertifikat berilmaydi.",
+        "TYS Konuşma 1 ta mustaqil monolog + 7 ta interaktiv savoldan iborat."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_tys_07_reinf",
+    "skillDomain": "speaking",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Mustahkamlash: 5 daqiqalik Bağımsız Konuşma monologini vaqt tugashidan 30 soniya oldin havada qoldirmasdan C1 uslubida chiroyli yakunlash uchun eng munosib boshlanish qaysi?",
+    "textRu": "Закрепление: какое начало наиболее уместно для завершающей обобщающей фразы уровня C1 за 30 секунд до конца 5-минутного монолога Bağımsız Konuşma?",
+    "options": [
+      "Netice itibarıyla, her iki yaklaşımın güçlü yanlarını birleştiren dengeli bir politika uzun vadede topluma en kalıcı katkıyı sağlayacaktır.",
+      "Benim söyleyeceklerim bu kadardı, artık başka aklıma bir şey gelmiyor, teşekkürler.",
+      "Eee, zamanım bitti galiba, o yüzden şimdi ikinci konuya geçmek istiyorum.",
+      "Öncelikle bu konuya yeni bir örnek daha ekleyip baştan anlatmak isterim."
+    ],
+    "correctIndex": 0,
+    "explanation": "`Netice itibarıyla` + `uzun vadede` ikki qirrali nutqni mantiqiy sintez qilib, monologni yuqori C1 ohangida yakunlovchi `toparlayıcı` jumla hosil qiladi.",
+    "explanationRu": "Связки `Netice itibarıyla` и `uzun vadede` создают сильный обобщающий финал (`toparlayıcı`), достойно завершающий монолог уровня C1.",
+    "explanations": [
+      "To‘g‘ri! Jamlovchi C1 bog‘lovchisi + muvozanatli sintez yakuni.",
+      "«Aklıma bir şey gelmiyor» nutqni zaif va tayyorgarliksiz qiyofada uzib qo‘yadi.",
+      "`Dolgu sesi` va «ikkinchi mavzuga o‘tish» monolog yakuniga mutlaqo mos emas.",
+      "Oxirgi 30 soniyada yangi misolni boshdan boshlash vaqt yetmay gapning yarmida to‘xtashga olib keladi."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "incelik",
+      "turkishMeaningUz": "nozik ma’no farqi, nutq nafisligi va didli yondashuv (`anlam inceliği`)",
+      "turkishMeaningRu": "тонкий смысловой оттенок, речевой нюанс (`anlam inceliği`)",
+      "uzbekLookalike": "ingichkalik",
+      "uzbekMeaning": "ko‘pincha faqat jismoniy yupqalik/ingichkalik (turkcha og‘zaki nutq va bahsda `incelik` nozik ma’no qatlamidir)",
+      "exampleTr": "İki yakın kavram arasındaki inceliği sözlü anlatımda gösterebilmek, C1 yeterliğinin açık göstergesidir."
+    },
+    {
+      "turkish": "doğrusu",
+      "turkishMeaningUz": "gap boshida kirish so‘z sifatida «to‘g‘risi, ochig‘ini aytganda»",
+      "turkishMeaningRu": "вводное слово в начале высказывания: «по правде говоря, честно сказать»",
+      "uzbekLookalike": "to‘g‘ri javob / to‘g‘risi (faqat to‘g‘rilik ma’nosida)",
+      "uzbekMeaning": "o‘zbekchada «buning to‘g‘risi» ba’zan to‘g‘ri variantni bildiradi; turkchada «to‘g‘ri javob» = `doğru yanıt`, `Doğrusu,...` esa C1 samimiy kirish ko‘prigidir",
+      "exampleTr": "Doğrusu, bu konuda tek bir kesin formül önermek güç ancak dengeli bir yaklaşım mümkün."
+    },
+    {
+      "turkish": "yüzeysel",
+      "turkishMeaningUz": "yuzaki, sayoz, chuqur dalil va tahlildan mahrum (`yüzeysel kalmak`)",
+      "turkishMeaningRu": "поверхностный, неглубокий, лишённый аргументации (`yüzeysel kalmak`)",
+      "uzbekLookalike": "yuzaga oid / tashqi qatlam",
+      "uzbekMeaning": "o‘zbekchada «yuza» ko‘proq sirtni bildiradi; TYS baholashida `yüzeysel` — dalilsiz B2 javobini tasvirlovchi salbiy atama",
+      "exampleTr": "Örnek ve gerekçe eklenmeden verilen genelgeçer yanıtlar içerik bakımından yüzeysel kalır."
+    }
+  ],
+  "coversAuditGaps": [
+    "TYS Konuşma (15 min, 25 pts, mandatory ≥16/25 threshold under 2026-11-23 YEE format) dedicated B2 vs C1 comparative workshop covering both 1 independent monologue (~5 min, 10 pts) and 7 interactive questions (~10 min, 15 pts)",
+    "Oral C1 discourse management and spontaneity: 3-point hazırlık notu framing (konuyu çerçevelemek), balanced two-sided argumentation (ikili bakış açısı, avantaj-dezavantaj dengesi), filler-free thinking strategies, and calm self-repair of dil sürçmesi",
+    "Uzbek-L1 speaking interference remediation: eliminating soruyu düşündüm / hazır false friends, replacing repetitive bence/iyi/kötü with C1 oral bridges (kanaatimce, doğrusu, madalyonun diğer yüzü, uzun vadede bakıldığında, netice itibarıyla), and clarifying intelligibility (telaffuz netliği) over accent anxiety"
+  ],
+  "culturalNoteUz": "TYS 3. Oturum (Konuşma) xonasiga kirganda samimiy va vazmin salomlashuv («Merhaba, hoş bulduk»), suhbat davomida imtihon oluvchilar bilan tabiiy ko‘z aloqasi, savolni tushunmay qolganda xushmuomala qayta so‘rash («Affedersiniz, soruyu yeniden ifade edebilir misiniz?») va yakunda «Zaman ayırdığınız için teşekkür ederim, iyi günler» deya xayrlashish yuksak muloqot madaniyatini ko‘rsatadi. Muhim eslatma: BilimYo‘l TYS ustaxonalari 2026-11-23 Yunus Emre Enstitüsü imtihon formatiga muvofiq mustaqil tayyorgarlik uchun yaratilgan bo‘lib, rasmiy YEE sertifikati yoki empirik MTT/Rasch o‘lchovi o‘rnini bosmaydi.",
+  "culturalNoteRu": "На 3-й сессии TYS (Konuşma) спокойное приветствие («Merhaba, hoş bulduk»), естественный зрительный контакт, вежливый переспрос при необходимости и прощание («Zaman ayırdığınız için teşekkür ederim, iyi günler») формируют уверенный образ кандидата. Важно: мастерские BilimYo‘l созданы для независимой подготовки по формату Yunus Emre Enstitüsü (2026-11-23) и не заменяют официальную сертификацию YEE или эмпирическую шкалу MTT/Rasch.",
+  "reviewStatus": "published"
+}

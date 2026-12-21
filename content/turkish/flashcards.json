@@ -38190,5 +38190,997 @@
         ]
       }
     }
+  },
+  {
+    "lessonId": "lesson_tr_tys_04",
+    "moduleId": "tr_tys_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_04_1",
+      "front": "Çeldirici seçenek",
+      "backUz": "Chalg‘ituvchi variant (distraktor — testda to‘g‘ri javobga o‘xshatib qo‘yilgan xato variant)",
+      "backRu": "Отвлекающий вариант ответа (дистрактор)",
+      "ipa": "[çel-di-ri-Cİ se-çe-nek]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "TYS Okuma sorularında en güçlü çeldirici seçenek, genellikle parçanın yalnızca bir kısmını yansıtır.",
+      "exampleUz": "TYS Okuma savollarida eng kuchli chalg‘ituvchi variant odatda matnning faqat bir qismini aks ettiradi.",
+      "exampleRu": "В заданиях TYS Okuma самый сильный дистрактор обычно отражает лишь часть текста.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_04_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_tys_exam.png",
+      "alt": "TYS tayyorgarlik markazida koordinator, tilshunos maslahatchi va C1 nomzodlar o‘qish daftarchasi, optik javob varaqasi hamda taymer ustida distraktor tuzoqlarini tahlil qilmoqda.",
+      "altRu": "В центре подготовки к TYS координатор, консультант-лингвист и кандидаты уровня C1 разбирают ловушки дистракторов с экзаменационным буклетом, оптическим бланком и таймером.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_04",
+    "moduleId": "tr_tys_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_04_2",
+      "front": "Olumsuz soru kökü",
+      "backUz": "Inkor shakldagi savol o‘zagi («değinilmemiştir», «çıkarılamaz», «ulaşılamaz»)",
+      "backRu": "Отрицательная формулировка вопроса («не упомянуто», «нельзя вывести»)",
+      "ipa": "[o-lum-SUZ so-ru kö-kü]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Olumsuz soru köklerinde önce seçeneklere göz atmak, metinde hangisinin geçmediğini hızla görmenizi sağlar.",
+      "exampleUz": "Inkor shakldagi savol o‘zaklarida avval variantlarga ko‘z yugurtirish matnda qaysi biri uchramasligini tez ilg‘ashingizga yordam beradi.",
+      "exampleRu": "В вопросах с отрицательной формулировкой предварительный просмотр вариантов помогает быстрее заметить, чего нет в тексте.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_04_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_tys_exam.png",
+      "alt": "TYS tayyorgarlik markazida koordinator, tilshunos maslahatchi va C1 nomzodlar o‘qish daftarchasi, optik javob varaqasi hamda taymer ustida distraktor tuzoqlarini tahlil qilmoqda.",
+      "altRu": "В центре подготовки к TYS координатор, консультант-лингвист и кандидаты уровня C1 разбирают ловушки дистракторов с экзаменационным буклетом, оптическим бланком и таймером.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_04",
+    "moduleId": "tr_tys_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_04_3",
+      "front": "Akışı bozan cümle",
+      "backUz": "Mantiqiy oqimni buzuvchi gap (TYS paragraf kompozitsiyasi savol turi)",
+      "backRu": "Предложение, нарушающее логику изложения",
+      "ipa": "[a-kı-ŞI bo-zan cüm-le]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Akışı bozan cümle, çoğu zaman ana konuyla aynı alana ait olsa da konunun farklı bir yönüne sapar.",
+      "exampleUz": "Mantiqiy oqimni buzuvchi gap ko‘pincha asosiy mavzu bilan bir sohaga tegishli bo‘lsa-da, mavzuning boshqa tomoniga og‘ib ketadi.",
+      "exampleRu": "Предложение, нарушающее логику изложения, часто относится к той же тематической области, но уводит к другому аспекту темы.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_04_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_tys_exam.png",
+      "alt": "TYS tayyorgarlik markazida koordinator, tilshunos maslahatchi va C1 nomzodlar o‘qish daftarchasi, optik javob varaqasi hamda taymer ustida distraktor tuzoqlarini tahlil qilmoqda.",
+      "altRu": "В центре подготовки к TYS координатор, консультант-лингвист и кандидаты уровня C1 разбирают ловушки дистракторов с экзаменационным буклетом, оптическим бланком и таймером.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_04",
+    "moduleId": "tr_tys_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_04_4",
+      "front": "Kapsam kayması",
+      "backUz": "Qamrov siljishi (matn chegarasini asossiz kengaytirish yoki toraytirish distraktor tuzog‘i)",
+      "backRu": "Смещение объёма понятия (расширение или сужение рамок текста)",
+      "ipa": "[kap-SAM kay-ma-sı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Yalnızca kent merkezini ele alan bir raporu tüm ülkeye mal etmek, TYS çeldiricilerinde sık kullanılan bir kapsam kaymasıdır.",
+      "exampleUz": "Faqat shahar markazini o‘rgangan hisobotni butun mamlakatga tatbiq etish TYS distraktorlarida ko‘p uchraydigan qamrov siljishidir.",
+      "exampleRu": "Перенос выводов отчёта, касающегося только центра города, на всю страну — частый приём смещения объёма в дистракторах TYS.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_04_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_tys_exam.png",
+      "alt": "TYS tayyorgarlik markazida koordinator, tilshunos maslahatchi va C1 nomzodlar o‘qish daftarchasi, optik javob varaqasi hamda taymer ustida distraktor tuzoqlarini tahlil qilmoqda.",
+      "altRu": "В центре подготовки к TYS координатор, консультант-лингвист и кандидаты уровня C1 разбирают ловушки дистракторов с экзаменационным буклетом, оптическим бланком и таймером.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_04",
+    "moduleId": "tr_tys_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_04_5",
+      "front": "Kısmi doğruluk tuzağı",
+      "backUz": "Qisman to‘g‘rilik tuzog‘i (boshlanishi matnga mos, yakuni buzilgan chalg‘ituvchi variant)",
+      "backRu": "Ловушка частичной истинности (верная первая часть, неверная вторая)",
+      "ipa": "[kıs-Mİ do:-ru-luk tu-za-ı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Seçeneğin ilk yarısı metinle tamamen uyuşup ikinci yarısı çarpıtıldığında kısmi doğruluk tuzağına düşmek çok kolaydır.",
+      "exampleUz": "Variantning birinchi yarmi matnga to‘liq mos kelib, ikkinchi yarmi buzib ko‘rsatilganda qisman to‘g‘rilik tuzog‘iga tushish juda oson.",
+      "exampleRu": "Когда первая половина варианта полностью совпадает с текстом, а вторая искажена, очень легко попасться в ловушку частичной истинности.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_04_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_tys_exam.png",
+      "alt": "TYS tayyorgarlik markazida koordinator, tilshunos maslahatchi va C1 nomzodlar o‘qish daftarchasi, optik javob varaqasi hamda taymer ustida distraktor tuzoqlarini tahlil qilmoqda.",
+      "altRu": "В центре подготовки к TYS координатор, консультант-лингвист и кандидаты уровня C1 разбирают ловушки дистракторов с экзаменационным буклетом, оптическим бланком и таймером.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_04",
+    "moduleId": "tr_tys_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_04_6",
+      "front": "Ayıklamak",
+      "backUz": "Saralab chiqarmoq, matnga zid variantlarni elakdan o‘tkazib tashlamoq",
+      "backRu": "Отсеивать, отбирать, очищать от лишнего",
+      "ipa": "[a-yık-la-MAK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "C1",
+      "example": "Zor bir paragraf sorusunda önce metinle açıkça çelişen iki seçeneği ayıklamak, doğru cevaba ulaşma şansını ikiye katlar.",
+      "exampleUz": "Qiyin abzats savolida avval matnga ochiq zid bo‘lgan ikkita variantni saralab tashlash to‘g‘ri javobni topish imkoniyatini ikki baravar oshiradi.",
+      "exampleRu": "В сложном вопросе по абзацу предварительное отсеивание двух явно противоречащих тексту вариантов удваивает шанс найти верный ответ.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_04_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_tys_exam.png",
+      "alt": "TYS tayyorgarlik markazida koordinator, tilshunos maslahatchi va C1 nomzodlar o‘qish daftarchasi, optik javob varaqasi hamda taymer ustida distraktor tuzoqlarini tahlil qilmoqda.",
+      "altRu": "В центре подготовки к TYS координатор, консультант-лингвист и кандидаты уровня C1 разбирают ловушки дистракторов с экзаменационным буклетом, оптическим бланком и таймером.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_04",
+    "moduleId": "tr_tys_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_04_7",
+      "front": "Saltık",
+      "backUz": "Mutlaq, hech qanday istisnosiz (keskin distraktor belgisi)",
+      "backRu": "Абсолютный, безоговорочный",
+      "ipa": "[sal-TIK]",
+      "partOfSpeech": "sıfat",
+      "cefrLevel": "C1",
+      "example": "Akademik metinler nadiren saltık doğrular öne sürer; bu yüzden kesinlik bildiren seçenekler kuşkulu karşılanmalıdır.",
+      "exampleUz": "Ilmiy matnlar kamdan-kam hollarda mutlaq haqiqatlarni ilgari suradi; shu sababli qat’iylik bildiruvchi variantlarga shubha bilan qarash lozim.",
+      "exampleRu": "Академические тексты редко утверждают абсолютные истины, поэтому категоричные варианты должны вызывать подозрение.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_04_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_tys_exam.png",
+      "alt": "TYS tayyorgarlik markazida koordinator, tilshunos maslahatchi va C1 nomzodlar o‘qish daftarchasi, optik javob varaqasi hamda taymer ustida distraktor tuzoqlarini tahlil qilmoqda.",
+      "altRu": "В центре подготовки к TYS координатор, консультант-лингвист и кандидаты уровня C1 разбирают ловушки дистракторов с экзаменационным буклетом, оптическим бланком и таймером.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_04",
+    "moduleId": "tr_tys_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_04_8",
+      "front": "Turlama tekniği",
+      "backUz": "Aylanma yechish usuli (90 soniyadan oshgan qiyin savolni keyinga qoldirib vaqt yutish)",
+      "backRu": "Техника прохода в два круга (пропуск трудных заданий с возвратом)",
+      "ipa": "[tur-la-MA tek-ni-i]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Altmış dakikada kırk soruyu yetiştirmenin en güvenli yolu, takıldığınız soruyu işaretleyip turlama tekniğini uygulamaktır.",
+      "exampleUz": "Oltmish daqiqada qirq savolga ulgurishning eng ishonchli yo‘li — qiynalgan savolni belgilab qo‘yib, aylanma yechish usulini qo‘llashdir.",
+      "exampleRu": "Самый надёжный способ успеть решить сорок вопросов за шестьдесят минут — отметить трудный вопрос и применить технику двух кругов.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_04_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_tys_exam.png",
+      "alt": "TYS tayyorgarlik markazida koordinator, tilshunos maslahatchi va C1 nomzodlar o‘qish daftarchasi, optik javob varaqasi hamda taymer ustida distraktor tuzoqlarini tahlil qilmoqda.",
+      "altRu": "В центре подготовки к TYS координатор, консультант-лингвист и кандидаты уровня C1 разбирают ловушки дистракторов с экзаменационным буклетом, оптическим бланком и таймером.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_05",
+    "moduleId": "tr_tys_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_05_1",
+      "front": "Yüklem bekleyişi",
+      "backUz": "Kesimni kutish (turkcha gap oxiridagi inkor va modal ma’noni to‘liq eshitib olish qoidasi)",
+      "backRu": "Ожидание сказуемого (дослушивание конца фразы в турецком языке)",
+      "ipa": "[yük-LEM bek-le-yi-şi]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Türkçede olumsuzluk ve olasılık anlamı cümle sonunda belirginleştiği için dinlemede yüklem bekleyişi hayati önem taşır.",
+      "exampleUz": "Turk tilida inkor va ehtimol ma’nosi gap oxirida aniq bo‘lishi sababli tinglashda kesimni kutish nihoyatda muhim ahamiyatga ega.",
+      "exampleRu": "Поскольку в турецком языке отрицание и модальность раскрываются в конце предложения, ожидание сказуемого при аудировании критически важно.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_05_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Jonli efirdagi radio va panel studiyasida boshlovchi hamda uch nafar mehmon mutaxassis mikrofonlar qarshisida shahar kutubxonalarini raqamlashtirish bo‘yicha bahs olib bormoqda.",
+      "altRu": "В студии прямого радиоэфира ведущая и три приглашённых эксперта за микрофонами ведут панельную дискуссию о цифровизации городских библиотек.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_05",
+    "moduleId": "tr_tys_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_05_2",
+      "front": "Görüş değişikliği",
+      "backUz": "Qarash (fikr) o‘zgarishi (dastur davomida spiker pozitsiyasining yangilanishi)",
+      "backRu": "Изменение взглядов, смена мнения",
+      "ipa": "[gö-RÜŞ de-yi-şik-li-i]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Konuşmacının program boyunca yaşadığı görüş değişikliği, sorudaki çeldirici ile doğru yanıt arasındaki temel farkı oluşturuyor.",
+      "exampleUz": "Spikerning dastur davomida boshdan kechirgan qarash o‘zgarishi savoldagi distraktor bilan to‘g‘ri javob o‘rtasidagi asosiy farqni tashkil etadi.",
+      "exampleRu": "Смена мнения, произошедшая со спикером в ходе передачи, составляет главное отличие между дистрактором и правильным ответом.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_05_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Jonli efirdagi radio va panel studiyasida boshlovchi hamda uch nafar mehmon mutaxassis mikrofonlar qarshisida shahar kutubxonalarini raqamlashtirish bo‘yicha bahs olib bormoqda.",
+      "altRu": "В студии прямого радиоэфира ведущая и три приглашённых эксперта за микрофонами ведут панельную дискуссию о цифровизации городских библиотек.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_05",
+    "moduleId": "tr_tys_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_05_3",
+      "front": "Çark etmek",
+      "backUz": "Avvalgi fikridan keskin qaytmoq, pozitsiyasini teskarisiga burmoq",
+      "backRu": "Резко пойти на попятную, изменить прежнюю позицию",
+      "ipa": "[ÇARK et-mek]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "C1",
+      "example": "Karşı istatistikler masaya konunca ilk konuşmacı önceki sert tutumundan hızla çark etti.",
+      "exampleUz": "Qarshi statistik ma’lumotlar o‘rtaga qo‘yilgach, birinchi spiker avvalgi keskin pozitsiyasidan tezda qaytdi.",
+      "exampleRu": "Когда на стол легли встречные статистические данные, первый спикер быстро отказался от своей прежней жёсткой позиции.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_05_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Jonli efirdagi radio va panel studiyasida boshlovchi hamda uch nafar mehmon mutaxassis mikrofonlar qarshisida shahar kutubxonalarini raqamlashtirish bo‘yicha bahs olib bormoqda.",
+      "altRu": "В студии прямого радиоэфира ведущая и три приглашённых эксперта за микрофонами ведут панельную дискуссию о цифровизации городских библиотек.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_05",
+    "moduleId": "tr_tys_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_05_4",
+      "front": "Revize etmek",
+      "backUz": "Qayta ko‘rib chiqib tuzatmoq (yangi dalillar asosida fikr yoki taxminni yangilamoq)",
+      "backRu": "Пересматривать, корректировать (мнение или прогноз)",
+      "ipa": "[re-vi-ZE et-mek]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "C1",
+      "example": "Yeni verileri inceledikten sonra ilk öngörüsünü revize ettiğini söyleyen konuk, daha temkinli bir tablo çizdi.",
+      "exampleUz": "Yangi ma’lumotlarni o‘rganib chiqqach, dastlabki taxminini qayta ko‘rib chiqqanini aytgan mehmon yanada ehtiyotkor manzara chizdi.",
+      "exampleRu": "Гость, заявивший, что пересмотрел первоначальный прогноз после изучения новых данных, обрисовал более осторожную картину.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_05_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Jonli efirdagi radio va panel studiyasida boshlovchi hamda uch nafar mehmon mutaxassis mikrofonlar qarshisida shahar kutubxonalarini raqamlashtirish bo‘yicha bahs olib bormoqda.",
+      "altRu": "В студии прямого радиоэфира ведущая и три приглашённых эксперта за микрофонами ведут панельную дискуссию о цифровизации городских библиотек.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_05",
+    "moduleId": "tr_tys_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_05_5",
+      "front": "Şerh koymak",
+      "backUz": "Izohli cheklov (shart) qo‘ymoq, e’tirozli alohida qayd kiritmoq («sharh» emas!)",
+      "backRu": "Вносить оговорку, выражать особое мнение",
+      "ipa": "[ŞERH koy-mak]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "C1",
+      "example": "Sosyolog, dijitalleşmenin erişimi kolaylaştırdığına katılmakla birlikte içerik kalitesi noktasında önemli bir şerh koydu.",
+      "exampleUz": "Sotsiolog raqamlashtirish imkoniyatni osonlashtirganiga qo‘shilsa-da, mazmun sifati borasida muhim shartli e’tiroz bildirdi.",
+      "exampleRu": "Социолог согласился, что цифровизация упростила доступ, но внёс существенную оговорку относительно качества контента.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_05_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Jonli efirdagi radio va panel studiyasida boshlovchi hamda uch nafar mehmon mutaxassis mikrofonlar qarshisida shahar kutubxonalarini raqamlashtirish bo‘yicha bahs olib bormoqda.",
+      "altRu": "В студии прямого радиоэфира ведущая и три приглашённых эксперта за микрофонами ведут панельную дискуссию о цифровизации городских библиотек.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_05",
+    "moduleId": "tr_tys_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_05_6",
+      "front": "Üstü kapalı itiraz",
+      "backUz": "Yashirin (pardali, bilvosita) e’tiroz (ko‘pincha `kısmi onay` dan keyin keladi)",
+      "backRu": "Завуалированное (скрытое) возражение",
+      "ipa": "[üs-tü ka-pa-LI i-ti-raz]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "\"Kulağa hoş geliyor fakat uygulamada pek karşılığı yok.\" sözü, nezaket perdesi ardındaki üstü kapalı itirazı ele verir.",
+      "exampleUz": "«Quloqqa yoqimli eshitiladi, biroq amalda deyarli natijasi yo‘q» degan gap nazokat pardasi ortidagi yashirin e’tirozni fosh qiladi.",
+      "exampleRu": "Фраза «звучит приятно, но на практике почти не работает» выдаёт завуалированное возражение под маской вежливости.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_05_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Jonli efirdagi radio va panel studiyasida boshlovchi hamda uch nafar mehmon mutaxassis mikrofonlar qarshisida shahar kutubxonalarini raqamlashtirish bo‘yicha bahs olib bormoqda.",
+      "altRu": "В студии прямого радиоэфира ведущая и три приглашённых эксперта за микрофонами ведут панельную дискуссию о цифровизации городских библиотек.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_05",
+    "moduleId": "tr_tys_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_05_7",
+      "front": "Mütereddit",
+      "backUz": "Taraddudli, ikkilanib turgan, shubhali (qat’iy qarorga kelmagan spiker holati)",
+      "backRu": "Колеблющийся, неуверенный, сомневающийся",
+      "ipa": "[mü-te-red-DİT]",
+      "partOfSpeech": "sıfat",
+      "cefrLevel": "C1",
+      "example": "Sesindeki duraksamalardan uzman konuğun bu takvimin uygulanabilirliği konusunda mütereddit olduğu anlaşılıyor.",
+      "exampleUz": "Ovozidagi to‘xtalishlardan mehmon mutaxassis ushbu jadvalning amalga oshirilishiga shubha bilan qarayotgani seziladi.",
+      "exampleRu": "По паузам в голосе понятно, что приглашённый эксперт сомневается в выполнимости этого графика.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_05_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Jonli efirdagi radio va panel studiyasida boshlovchi hamda uch nafar mehmon mutaxassis mikrofonlar qarshisida shahar kutubxonalarini raqamlashtirish bo‘yicha bahs olib bormoqda.",
+      "altRu": "В студии прямого радиоэфира ведущая и три приглашённых эксперта за микрофонами ведут панельную дискуссию о цифровизации городских библиотек.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_05",
+    "moduleId": "tr_tys_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_05_8",
+      "front": "İronik tonlama",
+      "backUz": "Kinoyali ohang (yuzaki maqtov so‘zlarni ohang orqali tanqidga aylantirish)",
+      "backRu": "Ироничная интонация",
+      "ipa": "[i-ro-NİK ton-la-ma]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Sadece metne bakıldığında övgü gibi duran ifade, konuşmacının ironik tonlaması sayesinde açık bir eleştiriye dönüşüyor.",
+      "exampleUz": "Faqat matnga qaraganda maqtovdek ko‘rinadigan ibora spikerning kinoyali ohangi tufayli ochiq tanqidga aylanadi.",
+      "exampleRu": "Фраза, выглядящая на бумаге как похвала, благодаря ироничной интонации спикера превращается в открытую критику.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_05_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Jonli efirdagi radio va panel studiyasida boshlovchi hamda uch nafar mehmon mutaxassis mikrofonlar qarshisida shahar kutubxonalarini raqamlashtirish bo‘yicha bahs olib bormoqda.",
+      "altRu": "В студии прямого радиоэфира ведущая и три приглашённых эксперта за микрофонами ведут панельную дискуссию о цифровизации городских библиотек.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_06",
+    "moduleId": "tr_tys_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_06_1",
+      "front": "Genel eğilim",
+      "backUz": "Umumiy tendensiya (grafik sharhining kirish abzatsida beriladigan bosh yo‘nalish)",
+      "backRu": "Общая тенденция, основной тренд",
+      "ipa": "[ge-NEL e-yi-lim]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "C1 düzeyinde bir grafik yorumu, her sayıyı tek tek sıralamak yerine ilk paragrafta genel eğilimi özetler.",
+      "exampleUz": "C1 darajasidagi grafik sharhi har bir raqamni birma-bir sanash o‘rniga birinchi abzatsda umumiy tendensiyani umumlashtiradi.",
+      "exampleRu": "Комментарий к графику уровня C1 вместо перечисления всех чисел обобщает общую тенденцию в первом абзаце.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_06_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_finance_economy.png",
+      "alt": "TYS yozma ustaxonasida ustozlar va nomzodlar ekrandagi qiyosiy jadval, ustunli grafik va B2 hamda C1 namuna sharhlarini solishtirib tahlil qilmoqda.",
+      "altRu": "На мастерской письменной части TYS преподаватели и кандидаты разбирают на экране сравнительную таблицу, столбчатую диаграмму и сопоставляют образцы уровня B2 и C1.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_06",
+    "moduleId": "tr_tys_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_06_2",
+      "front": "Yatay seyir",
+      "backUz": "Gorizontal (o‘zgarmas, bir maromdagi) kechish",
+      "backRu": "Стабильная (горизонтальная) динамика, плато",
+      "ipa": "[ya-TAY se-yir]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "İki yıl boyunca sert değişimler yaşayan işsizlik oranı, 2023 sonrasında yatay seyir izlemiştir.",
+      "exampleUz": "Ikki yil davomida keskin o‘zgarishlarni boshdan kechirgan ishsizlik darajasi 2023-yildan keyin barqaror gorizontal kechishga o‘tgan.",
+      "exampleRu": "Уровень безработицы, переживший резкие колебания в течение двух лет, после 2023 года вышел на стабильную горизонтальную динамику.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_06_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_finance_economy.png",
+      "alt": "TYS yozma ustaxonasida ustozlar va nomzodlar ekrandagi qiyosiy jadval, ustunli grafik va B2 hamda C1 namuna sharhlarini solishtirib tahlil qilmoqda.",
+      "altRu": "На мастерской письменной части TYS преподаватели и кандидаты разбирают на экране сравнительную таблицу, столбчатую диаграмму и сопоставляют образцы уровня B2 и C1.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_06",
+    "moduleId": "tr_tys_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_06_3",
+      "front": "İvme kazanmak",
+      "backUz": "Sur’at olmoq, jadallashmoq",
+      "backRu": "Набирать темп, ускоряться",
+      "ipa": "[iv-ME ka-zan-mak]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "C1",
+      "example": "Uzaktan eğitim platformlarına kayıtlar 2020'nin ikinci çeyreğinden itibaren hızla ivme kazanmıştır.",
+      "exampleUz": "Masofaviy ta’lim platformalarida ro‘yxatdan o‘tish 2020-yilning ikkinchi choragidan boshlab tez sur’at olgan.",
+      "exampleRu": "Регистрация на платформах дистанционного обучения начала стремительно набирать темп со второго квартала 2020 года.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_06_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_finance_economy.png",
+      "alt": "TYS yozma ustaxonasida ustozlar va nomzodlar ekrandagi qiyosiy jadval, ustunli grafik va B2 hamda C1 namuna sharhlarini solishtirib tahlil qilmoqda.",
+      "altRu": "На мастерской письменной части TYS преподаватели и кандидаты разбирают на экране сравнительную таблицу, столбчатую диаграмму и сопоставляют образцы уровня B2 и C1.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_06",
+    "moduleId": "tr_tys_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_06_4",
+      "front": "Zirve yapmak",
+      "backUz": "Eng yuqori cho‘qqiga chiqmoq",
+      "backRu": "Достигать пика, выходить на максимум",
+      "ipa": "[zir-VE yap-mak]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "C1",
+      "example": "Çevrim içi kurslara başvuru sayısı 2022 yılında 480 bin kişiyle zirve yapmış, ertesi yıl kısmen gerilemiştir.",
+      "exampleUz": "Onlayn kurslarga arizalar soni 2022-yilda 480 ming kishi bilan eng yuqori cho‘qqiga chiqqan, keyingi yili qisman pasaygan.",
+      "exampleRu": "Число заявок на онлайн-курсы достигло пика в 2022 году на отметке 480 тысяч человек, а затем немного снизилось.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_06_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_finance_economy.png",
+      "alt": "TYS yozma ustaxonasida ustozlar va nomzodlar ekrandagi qiyosiy jadval, ustunli grafik va B2 hamda C1 namuna sharhlarini solishtirib tahlil qilmoqda.",
+      "altRu": "На мастерской письменной части TYS преподаватели и кандидаты разбирают на экране сравнительную таблицу, столбчатую диаграмму и сопоставляют образцы уровня B2 и C1.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_06",
+    "moduleId": "tr_tys_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_06_5",
+      "front": "Teşkil etmek",
+      "backUz": "Tashkil etmoq (C1 rasmiy-akademik grafik va hisobot uslubida)",
+      "backRu": "Составлять, образовывать (высокий академический стиль)",
+      "ipa": "[teş-KİL et-mek]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "C1",
+      "example": "Hizmet sektörü, toplam istihdamın %56'sını teşkil ederek diğer tüm alanların açık ara önünde yer almaktadır.",
+      "exampleUz": "Xizmat ko‘rsatish sohasi umumiy bandlikning 56 foizini tashkil etib, boshqa barcha sohalardan yaqqol oldinda turibdi.",
+      "exampleRu": "Сфера услуг составляет 56% общей занятости, с большим отрывом опережая все остальные отрасли.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_06_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_finance_economy.png",
+      "alt": "TYS yozma ustaxonasida ustozlar va nomzodlar ekrandagi qiyosiy jadval, ustunli grafik va B2 hamda C1 namuna sharhlarini solishtirib tahlil qilmoqda.",
+      "altRu": "На мастерской письменной части TYS преподаватели и кандидаты разбирают на экране сравнительную таблицу, столбчатую диаграмму и сопоставляют образцы уровня B2 и C1.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_06",
+    "moduleId": "tr_tys_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_06_6",
+      "front": "Makas kapanmak",
+      "backUz": "Ikki ko‘rsatkich o‘rtasidagi tafovut (oraliq) qisqarmoq",
+      "backRu": "Сокращаться (о разрыве между двумя показателями)",
+      "ipa": "[ma-KAS ka-pan-mak]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "C1",
+      "example": "Kadın ve erkek mezunların mühendislik bölümlerindeki temsil oranları arasında yıllar içinde makas kapanmıştır.",
+      "exampleUz": "Muhandislik yo‘nalishlarida ayol va erkak bitiruvchilar ulushi o‘rtasidagi tafovut yillar davomida qisqargan.",
+      "exampleRu": "Разрыв в доле выпускниц и выпускников инженерных факультетов с годами сократился.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_06_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_finance_economy.png",
+      "alt": "TYS yozma ustaxonasida ustozlar va nomzodlar ekrandagi qiyosiy jadval, ustunli grafik va B2 hamda C1 namuna sharhlarini solishtirib tahlil qilmoqda.",
+      "altRu": "На мастерской письменной части TYS преподаватели и кандидаты разбирают на экране сравнительную таблицу, столбчатую диаграмму и сопоставляют образцы уровня B2 и C1.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_06",
+    "moduleId": "tr_tys_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_06_7",
+      "front": "Yüzde puan",
+      "backUz": "Foiz punkti (ikki foiz ko‘rsatkich orasidagi mutlaq farq)",
+      "backRu": "Процентный пункт",
+      "ipa": "[yüz-DE pu-an]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Okuryazarlık oranı bir önceki döneme göre %88'den %92'ye çıkarak dört yüzde puanlık bir iyileşme göstermiştir.",
+      "exampleUz": "Savodxonlik darajasi oldingi davrga nisbatan 88% dan 92% ga ko‘tarilib, to‘rt foiz punktlik yaxshilanish ko‘rsatgan.",
+      "exampleRu": "Уровень грамотности вырос с 88% до 92%, показав улучшение на четыре процентных пункта.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_06_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_finance_economy.png",
+      "alt": "TYS yozma ustaxonasida ustozlar va nomzodlar ekrandagi qiyosiy jadval, ustunli grafik va B2 hamda C1 namuna sharhlarini solishtirib tahlil qilmoqda.",
+      "altRu": "На мастерской письменной части TYS преподаватели и кандидаты разбирают на экране сравнительную таблицу, столбчатую диаграмму и сопоставляют образцы уровня B2 и C1.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_06",
+    "moduleId": "tr_tys_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_06_8",
+      "front": "Kırılma yılı",
+      "backUz": "Burilish yili (grafikda tendensiya keskin o‘zgargan yil)",
+      "backRu": "Переломный год (год резкого изменения тренда)",
+      "ipa": "[kı-rıl-MA yı-lı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Tablodaki veriler açısından 2020 yılı, uzaktan çalışma alışkanlıklarını kalıcı biçimde değiştiren bir kırılma yılı olmuştur.",
+      "exampleUz": "Jadvaldagi ma’lumotlar nuqtayi nazaridan 2020-yil masofaviy ish odatlarini doimiy o‘zgartirgan burilish yili bo‘lgan.",
+      "exampleRu": "С точки зрения данных таблицы 2020 год стал переломным годом, необратимо изменившим практики удалённой работы.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_06_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_finance_economy.png",
+      "alt": "TYS yozma ustaxonasida ustozlar va nomzodlar ekrandagi qiyosiy jadval, ustunli grafik va B2 hamda C1 namuna sharhlarini solishtirib tahlil qilmoqda.",
+      "altRu": "На мастерской письменной части TYS преподаватели и кандидаты разбирают на экране сравнительную таблицу, столбчатую диаграмму и сопоставляют образцы уровня B2 и C1.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_07",
+    "moduleId": "tr_tys_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_07_1",
+      "front": "Konuyu çerçevelemek",
+      "backUz": "Mavzuni chegaralab belgilab olmoq (monolog kirishida nutq doirasini chizish)",
+      "backRu": "Очертить рамки темы, задать контекст выступления",
+      "ipa": "[ko-nu-YU çer-çe-ve-le-mek]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "C1",
+      "example": "Monoloğun ilk otuz saniyesinde konuyu çerçevelemek, beş dakika boyunca dağınık konuşmanızı önler.",
+      "exampleUz": "Monologning dastlabki o‘ttiz soniyasida mavzu doirasini belgilab olish besh daqiqa davomida tarqoq gapirib ketishingizning oldini oladi.",
+      "exampleRu": "Чёткое обозначение рамок темы в первые тридцать секунд монолога не даст вам сбиться в течение всех пяти минут.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_07_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Akademik seminar xonasida TYS og‘zaki imtihon murabbiylari va nomzodlar 5 daqiqalik mustaqil monolog hamda 7 interaktiv savol yozuvlarini B2 va C1 mezonlari bo‘yicha tahlil qilmoqda.",
+      "altRu": "В аудитории академического семинара тренеры и кандидаты TYS разбирают записи 5-минутного монолога и 7 интерактивных вопросов по критериям B2 и C1.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_07",
+    "moduleId": "tr_tys_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_07_2",
+      "front": "İkili bakış açısı",
+      "backUz": "Ikki tomonlama nuqtayi nazar (ijobiy va salbiy jihatni qiyoslash)",
+      "backRu": "Двусторонний взгляд, рассмотрение с двух сторон",
+      "ipa": "[i-ki-Lİ ba-kış a-çı-sı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "C1 adayını B2 adayından ayıran başlıca özellik, tartışmalı bir soruya tek yargıyla değil, ikili bakış açısıyla yaklaşmasıdır.",
+      "exampleUz": "C1 nomzodini B2 nomzodidan ajratib turuvchi asosiy xususiyat — bahsli savolga bir tomonlama hukm bilan emas, ikki tomonlama nuqtayi nazar bilan yondashishidir.",
+      "exampleRu": "Главная черта, отличающая кандидата C1 от B2, — умение подойти к спорному вопросу с двусторонней позиции.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_07_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Akademik seminar xonasida TYS og‘zaki imtihon murabbiylari va nomzodlar 5 daqiqalik mustaqil monolog hamda 7 interaktiv savol yozuvlarini B2 va C1 mezonlari bo‘yicha tahlil qilmoqda.",
+      "altRu": "В аудитории академического семинара тренеры и кандидаты TYS разбирают записи 5-минутного монолога и 7 интерактивных вопросов по критериям B2 и C1.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_07",
+    "moduleId": "tr_tys_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_07_3",
+      "front": "Gerekçelendirme derinliği",
+      "backUz": "Asoslash (dalillash) chuqurligi",
+      "backRu": "Глубина аргументации, обоснованность ответа",
+      "ipa": "[ge-rek-çe-len-dir-ME de-rin-li-i]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Yedi etkileşimli soruda puanı belirleyen etken hızlı konuşmak değil, her görüşte sergilenen gerekçelendirme derinliğidir.",
+      "exampleUz": "Yettita interaktiv savolda ballni belgilovchi omil tez gapirish emas, balki har bir fikrda namoyon bo‘ladigan asoslash chuqurligidir.",
+      "exampleRu": "В семи интерактивных вопросах балл определяет не скорость речи, а глубина аргументации каждой высказанной мысли.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_07_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Akademik seminar xonasida TYS og‘zaki imtihon murabbiylari va nomzodlar 5 daqiqalik mustaqil monolog hamda 7 interaktiv savol yozuvlarini B2 va C1 mezonlari bo‘yicha tahlil qilmoqda.",
+      "altRu": "В аудитории академического семинара тренеры и кандидаты TYS разбирают записи 5-минутного монолога и 7 интерактивных вопросов по критериям B2 и C1.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_07",
+    "moduleId": "tr_tys_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_07_4",
+      "front": "Kendiliğindenlik",
+      "backUz": "Tabiiy erkinlik, oldindan yodlamay ravon javob berish (spontanlik)",
+      "backRu": "Спонтанность, естественность речи",
+      "ipa": "[ken-di-li-in-den-LİK]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C1",
+      "example": "Ezberlenmiş kalıpları sıralamak konuşmanın kendiliğindenliğini zedeler; sınav görevlileri doğal ve esnek tepkileri ödüllendirir.",
+      "exampleUz": "Yodlangan qoliplarni qatorlashtirib aytish nutqning tabiiy erkinligiga putur yetkazadi; imtihon oluvchilar tabiiy va moslashuvchan javoblarni yuqori baholaydi.",
+      "exampleRu": "Нанизывание заученных шаблонов разрушает спонтанность речи; экзаменаторы высоко оценивают естественные и гибкие реакции.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_07_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Akademik seminar xonasida TYS og‘zaki imtihon murabbiylari va nomzodlar 5 daqiqalik mustaqil monolog hamda 7 interaktiv savol yozuvlarini B2 va C1 mezonlari bo‘yicha tahlil qilmoqda.",
+      "altRu": "В аудитории академического семинара тренеры и кандидаты TYS разбирают записи 5-минутного монолога и 7 интерактивных вопросов по критериям B2 и C1.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_07",
+    "moduleId": "tr_tys_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_07_5",
+      "front": "Dil sürçmesi",
+      "backUz": "Til toyishi, gapirish chog‘ida beixtiyor yanglishish",
+      "backRu": "Оговорка",
+      "ipa": "[DİL sürç-me-si]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C1",
+      "example": "Küçük bir dil sürçmesi yaşadığınızda paniklemek yerine sakin biçimde düzeltip akışı sürdürmek yüksek yeterlik göstergesidir.",
+      "exampleUz": "Kichik til toyishi yuz berganda vahimaga tushish o‘rniga xotirjam tuzatib nutq oqimini davom ettirish yuqori malaka belgisidir.",
+      "exampleRu": "Спокойно исправить небольшую оговорку и продолжить речь без паники — признак высокого уровня владения языком.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_07_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Akademik seminar xonasida TYS og‘zaki imtihon murabbiylari va nomzodlar 5 daqiqalik mustaqil monolog hamda 7 interaktiv savol yozuvlarini B2 va C1 mezonlari bo‘yicha tahlil qilmoqda.",
+      "altRu": "В аудитории академического семинара тренеры и кандидаты TYS разбирают записи 5-минутного монолога и 7 интерактивных вопросов по критериям B2 и C1.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_07",
+    "moduleId": "tr_tys_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_07_6",
+      "front": "Kanaatimce",
+      "backUz": "Mening fikrimcha, e’tiqodimcha (C1 uslubida «bence» o‘rniga)",
+      "backRu": "По моему убеждению, на мой взгляд",
+      "ipa": "[ka-na-a-tim-CE]",
+      "partOfSpeech": "zarf",
+      "cefrLevel": "C1",
+      "example": "Kanaatimce dil öğreniminde en kalıcı ilerleme, hata yapma kaygısını aşarak düzenli konuşma pratiği yapmakla sağlanır.",
+      "exampleUz": "Mening fikrimcha, til o‘rganishda eng barqaror siljish xato qilish xavotirini yengib, muntazam gapirish mashqi bilan ta’minlanadi.",
+      "exampleRu": "По моему убеждению, наиболее устойчивый прогресс достигается регулярной разговорной практикой без страха ошибок.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_07_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Akademik seminar xonasida TYS og‘zaki imtihon murabbiylari va nomzodlar 5 daqiqalik mustaqil monolog hamda 7 interaktiv savol yozuvlarini B2 va C1 mezonlari bo‘yicha tahlil qilmoqda.",
+      "altRu": "В аудитории академического семинара тренеры и кандидаты TYS разбирают записи 5-минутного монолога и 7 интерактивных вопросов по критериям B2 и C1.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_07",
+    "moduleId": "tr_tys_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_07_7",
+      "front": "Madalyonun diğer yüzü",
+      "backUz": "Medalning narigi tomoni (masalaning ikkinchi, ko‘pincha salbiy jihati)",
+      "backRu": "Обратная сторона медали",
+      "ipa": "[ma-dal-yo-NUN di-yer yü-zü]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "C1",
+      "example": "Küreselleşme kültürel etkileşimi artırsa da madalyonun diğer yüzünde yerel dillerin zayıflama riski bulunuyor.",
+      "exampleUz": "Globallashuv madaniy aloqalarni kuchaytirsa-da, medalning narigi tomonida mahalliy tillarning zaiflashish xavfi mavjud.",
+      "exampleRu": "Хотя глобализация усиливает культурный обмен, на обратной стороне медали лежит риск ослабления местных языков.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_07_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Akademik seminar xonasida TYS og‘zaki imtihon murabbiylari va nomzodlar 5 daqiqalik mustaqil monolog hamda 7 interaktiv savol yozuvlarini B2 va C1 mezonlari bo‘yicha tahlil qilmoqda.",
+      "altRu": "В аудитории академического семинара тренеры и кандидаты TYS разбирают записи 5-минутного монолога и 7 интерактивных вопросов по критериям B2 и C1.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_tys_07",
+    "moduleId": "tr_tys_b",
+    "cefrLevel": "C1",
+    "card": {
+      "id": "fc_tr_tys_07_8",
+      "front": "Nokta atışı yapmak",
+      "backUz": "Aniq nishonga urmoq, savolga lo‘nda va nihoyatda o‘rinli javob bermoq",
+      "backRu": "Попасть точно в цель, дать предельно меткий ответ",
+      "ipa": "[nok-TA a-tı-şı yap-mak]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "C1",
+      "example": "Sınav görevlisinin son sorusuna tek bir çarpıcı örnekle nokta atışı yaparak konuşmasını yüksek bir tempoda tamamladı.",
+      "exampleUz": "Imtihon oluvchining oxirgi savoliga bitta ta’sirli misol bilan aniq nishonga urib, nutqini yuqori sur’atda yakunladi.",
+      "exampleRu": "На последний вопрос экзаменатора он попал точно в цель одним ярким примером и завершил выступление на высокой ноте.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_tys_07_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_academic_seminar.png",
+      "alt": "Akademik seminar xonasida TYS og‘zaki imtihon murabbiylari va nomzodlar 5 daqiqalik mustaqil monolog hamda 7 interaktiv savol yozuvlarini B2 va C1 mezonlari bo‘yicha tahlil qilmoqda.",
+      "altRu": "В аудитории академического семинара тренеры и кандидаты TYS разбирают записи 5-минутного монолога и 7 интерактивных вопросов по критериям B2 и C1.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
   }
 ]

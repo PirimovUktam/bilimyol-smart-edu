@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "aiQaVersion": "turkish-ai-qa-2026-12-19",
   "auditedAt": "2026-12-19",
-  "totalLessons": 179,
+  "totalLessons": 184,
   "humanApprovedCount": 0,
-  "humanPendingCount": 179,
-  "totalAiFindingsFixed": 1040,
+  "humanPendingCount": 184,
+  "totalAiFindingsFixed": 1064,
   "placementAiFindingsFixed": 5,
   "moduleMetaAiFindingsFixed": 14,
   "policy": "AI QA pass is tracked separately from human expert sign-off. A lesson may only set humanReviewStatus=\"approved\" with non-empty humanReviewer and ISO humanReviewedAt.",
@@ -1438,6 +1438,46 @@
       "aiQaStatus": "passed",
       "aiQaVersion": "turkish-expansion-ai-qa-2026-12-21",
       "aiFindingsFixed": 6,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_tys_04": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-expansion-ai-qa-2026-12-21",
+      "aiFindingsFixed": 4,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_tys_05": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-expansion-ai-qa-2026-12-21",
+      "aiFindingsFixed": 4,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_tys_06": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-expansion-ai-qa-2026-12-21",
+      "aiFindingsFixed": 5,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_tys_07": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-expansion-ai-qa-2026-12-21",
+      "aiFindingsFixed": 6,
+      "humanReviewStatus": "pending",
+      "humanReviewer": null,
+      "humanReviewedAt": null
+    },
+    "lesson_tr_tys_mock_02": {
+      "aiQaStatus": "passed",
+      "aiQaVersion": "turkish-expansion-ai-qa-2026-12-21",
+      "aiFindingsFixed": 5,
       "humanReviewStatus": "pending",
       "humanReviewer": null,
       "humanReviewedAt": null

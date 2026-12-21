@@ -1,0 +1,1043 @@
+{
+  "id": "lesson_tr_tys_04",
+  "skillId": "skill_tr_reading",
+  "skillDomain": "reading",
+  "cefrLevel": "C1",
+  "estimatedMinutes": 30,
+  "episodeTitle": "4-qism · TYS Okuma ilg‘or strategiyasi: distraktor tuzoqlari va paragraf mantiqi",
+  "title": "TYS Okuma ilg‘or strategiyasi: distraktor tuzoqlari, paragraf mantiqi va vaqt taqsimoti",
+  "titleRu": "Продвинутая стратегия TYS Okuma: ловушки дистракторов, логика абзаца и распределение времени",
+  "summary": "Yunus Emre Enstitüsü 2026-11-23 TYS formatiga (60 daq, 40 savol, min. baraj ≥8/25; jami 180 daq) mos ilg‘or Okuma texnikalari: inkor savol o‘zaklari (`çıkarılamaz`, `ulaşılamaz`), 5 turdagi distraktor tuzog‘i (`abartılı genelleme`, `kapsam kayması`, `kısmi doğruluk tuzağı`, `dış bilgi tuzağı`, `sözcük avcılığı`), `akışı bozan cümle`, `paragraf bölme`, `turlama tekniği` va `optik form` vaqt taqsimoti.",
+  "summaryRu": "Продвинутые техники TYS Okuma по формату Yunus Emre Enstitüsü 2026-11-23 (60 мин, 40 вопросов, порог ≥8/25; всего 180 мин): отрицательные формулировки (`çıkarılamaz`, `ulaşılamaz`), 5 типов дистракторов (`abartılı genelleme`, `kapsam kayması`, `kısmi doğruluk tuzağı`, `dış bilgi tuzağı`, `sözcük avcılığı`), `akışı bozan cümle`, `paragraf bölme`, `turlama tekniği` и тайм-менеджмент с `optik form`.",
+  "canDoUz": "TYS 1. Oturumdagi 40 ta Okuma savolini 60 daqiqa ichida tizimli vaqt taqsimoti (`zaman bütçelemesi` va `turlama tekniği`) bilan yechib, 5 turdagi distraktor tuzog‘ini fosh eta olaman hamda `akışı bozan cümle` va `paragraf bölme` topshiriqlarida abzats mantiqini aniq dalillarga tayantirib topa olaman.",
+  "canDoRu": "Могу решать 40 заданий секции TYS Okuma за 60 минут с системным распределением времени (`zaman bütçelemesi` и `turlama tekniği`), распознавать 5 типов ловушек-дистракторов и безошибочно выполнять задания `akışı bozan cümle` и `paragraf bölme` с опорой на текстовые доказательства.",
+  "sceneVisualId": "scene_tys_exam",
+  "sceneVisualAltUz": "TYS tayyorgarlik markazida koordinator, tilshunos maslahatchi va C1 nomzodlar o‘qish daftarchasi, optik javob varaqasi hamda taymer ustida distraktor tuzoqlarini tahlil qilmoqda.",
+  "sceneVisualAltRu": "В центре подготовки к TYS координатор, консультант-лингвист и кандидаты уровня C1 разбирают ловушки дистракторов с экзаменационным буклетом, оптическим бланком и таймером.",
+  "hookUz": "TYS 1. Oturumda 60 daqiqada 40 ta Okuma savolini yechishingiz bilanoq hech qanday tanaffussiz 45 daqiqalik Dinleme boshlanadi! Ko‘pchilik nomzodlar tilni bilmagani uchun emas, balki `sözcük avcılığı`, `kısmi doğruluk tuzağı` va oxirgi daqiqadagi `optik form` shoshilinchligi sababli C1 chegarasidan (70–100 ball va 4 bo‘lim baraji: 8/6/16/16) bir necha ball kam to‘plab qoladi. Bugun Selin, Burak, Melis va Kerem bilan TYS Okuma distraktorlari me’morchiligini ochib tashlaymiz!",
+  "hookRu": "В 1-й сессии TYS сразу после 60 минут Okuma (40 вопросов) без перерыва начинаются 45 минут Dinleme! Многие кандидаты недобирают до полосы C1 (70–100 баллов при соблюдении 4 минимумов: 8/6/16/16) не из-за незнания языка, а из-за `sözcük avcılığı`, `kısmi doğruluk tuzağı` и спешки с `optik form`. Разберём архитектуру дистракторов TYS Okuma вместе с Селин, Бураком, Мелис и Керемом!",
+  "dialogueAudioId": "audio_tr_tys_04",
+  "dialogueLines": [
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "TYS Okuma strateji atölyemize hoş geldiniz. Yunus Emre Enstitüsünün 2026-11-23 tarihli sınav düzenine göre toplam yüz seksen dakikalık sınavın ilk altmış dakikasında kırk okuma sorusu çözüyoruz; hemen ardından mola olmadan kırk beş dakikalık dinleme başlıyor. Dünkü deneme analizinizde en çok hangi noktada zorlandınız?",
+      "uz": "TYS Okuma strategiya ustaxonamizga xush kelibsiz. Yunus Emre Enstitüsü ning 2026-11-23 sanali imtihon tartibiga ko‘ra jami 180 daqiqalik imtihonning dastlabki 60 daqiqasida 40 ta o‘qish savolini yechamiz; darhol ortidan tanaffussiz 45 daqiqalik tinglash boshlanadi. Kechagi sinov tahlilingizda eng ko‘p qaysi nuqtada qiynaldingiz?",
+      "ru": "Добро пожаловать в мастерскую стратегии TYS Okuma. По регламенту Yunus Emre Enstitüsü от 2026-11-23 в первые 60 минут 180-минутного экзамена мы решаем 40 вопросов по чтению, после чего без перерыва начинаются 45 минут аудирования. Что вызвало у вас наибольшие трудности на вчерашнем пробнике?"
+    },
+    {
+      "speaker": "Burak",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Benim asıl sorunum zaman bütçelemesi oldu, Selin Hanım. İlk yirmi beş soruda her paragrafı iki kez okuduğum için son on soruya yalnızca yedi dakikam kaldı; optik forma işaretleme yaparken de neredeyse satır kaydıracaktım.",
+      "uz": "Mening asosiy muammom vaqt taqsimoti bo‘ldi, Selin xonim. Dastlabki yigirma besh savolda har bir abzatsni ikki martadan o‘qiganim uchun oxirgi o‘n savolga atigi yetti daqiqam qoldi; optik javob varaqasiga belgilayotganda esa qator adashtirib yuborishimga bir bahya qoldi.",
+      "ru": "Моей главной проблемой стало распределение времени, Селин-ханым. В первых двадцати пяти вопросах я перечитывал каждый абзац по два раза, поэтому на последние десять вопросов осталось всего семь минут, а при переносе на оптический бланк я едва не сбил строки."
+    },
+    {
+      "speaker": "Melis",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Bende ise süre yetti fakat çeldirici seçenekler yüzünden altı net kaybettim. Özellikle metinde geçen ifadeleri aynen tekrarlayan şıklar beni çok çeldirdi; bir de olumsuz soru köklerinde hep son anda iki seçenek arasında kaldım.",
+      "uz": "Menda esa vaqt yetdi, biroq chalg‘ituvchi variantlar tufayli oltita to‘g‘ri javob yo‘qotdim. Ayniqsa matnda uchragan iboralarni aynan takrorlaydigan variantlar meni juda chalg‘itdi; yana inkor shakldagi savol o‘zaklarida doim oxirgi lahzada ikki variant orasida ikkilanib qoldim.",
+      "ru": "У меня времени хватило, но я потеряла шесть верных ответов из-за дистракторов. Особенно сбивали с толку варианты, дословно повторяющие фразы из текста, а в отрицательных вопросах я каждый раз застревала между двумя ответами."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Melis'in yaşadığı durum aslında TYS Okuma'daki en klasik tuzak: sözcük avcılığı. Sınav kurgulayıcıları, parçadaki kilit bir sözcüğü alıp bambaşka bir yargıyla birleştirir; doğru cevap ise çoğu kez metindeki düşüncenin eş anlamlı yapılarla yeniden kurulmuş hâlidir.",
+      "uz": "Melis duch kelgan holat aslida TYS Okuma dagi eng klassik tuzoq — so‘z ovchiligidir. Test tuzuvchilar matndagi kalit so‘zni olib, butunlay boshqa hukm bilan birlashtiradi; to‘g‘ri javob esa ko‘pincha matndagi fikrning ma’nodosh tuzilmalar orqali qayta ifodalangan shaklidir.",
+      "ru": "То, с чем столкнулась Мелис, — классическая ловушка TYS Okuma: «охота за словами». Составители берут ключевое слово из текста и соединяют его с чуждым суждением, тогда как верный ответ почти всегда представляет собой синонимичный парафраз."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Ayrıca C1 bandına, yani yetmiş ve üzeri puana ulaşmak ve dört bölüm barajını da güvenceye almak için dört çeldirici türünü refleks hâline getirmeliyiz: abartılı genelleme, kapsam kayması, kısmi doğruluk tuzağı ve dış bilgi tuzağı.",
+      "uz": "Bundan tashqari, C1 darajasiga — ya’ni 70 va undan yuqori ballga chiqish hamda barcha to‘rt bo‘lim barajini kafolatlash uchun to‘rtta distraktor turini refleks darajasida ajratishimiz zarur: bo‘rttirilgan umumlashtirish, qamrov siljishi, qisman to‘g‘rilik tuzog‘i va tashqi bilim tuzog‘i.",
+      "ru": "Кроме того, чтобы выйти на полосу C1 — от 70 баллов и выше — и уверенно пройти все четыре секционных минимума, нужно до автоматизма узнавать четыре типа дистракторов: чрезмерное обобщение, смещение объёма, ловушку частичной истинности и ловушку фоновых знаний."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Burada küçük bir örnek vereyim. Metin «kimi kentlerde belirli kesimler» diyorken seçenek «tüm ülkede herkes» diyorsa orada hem kapsam kayması hem abartılı genelleme vardır. Seçeneğin ilk yarısı parçaya tamamen uyup ikinci yarısı saltık bir yargıya kayıyorsa bu da kısmi doğruluk tuzağıdır.",
+      "uz": "Bu yerda kichik bir misol keltiray. Matnda «ayrim shaharlarda muayyan qatlamlar» deyilgani holda variantda «butun mamlakatda hamma» deyilsa, u yerda ham qamrov siljishi, ham bo‘rttirilgan umumlashtirish bor. Variantning birinchi yarmi matnga to‘liq mos kelib, ikkinchi yarmi mutlaq hukmga og‘ib ketsa, bu esa qisman to‘g‘rilik tuzog‘idir.",
+      "ru": "Приведу краткий пример. Если в тексте сказано «определённые слои в некоторых городах», а в варианте — «все по всей стране», здесь одновременно смещение объёма и чрезмерное обобщение. А если первая половина варианта верна, но вторая уходит в категоричное искажение — это ловушка частичной истинности."
+    },
+    {
+      "speaker": "Burak",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Peki dış bilgi tuzağını nasıl ayıklayacağız? Geçen denemede yenilenebilir enerjiyle ilgili bir soruda gerçek hayatta doğru bildiğim bir istatistiği işaretledim ama cevap anahtarı onu yanlış gösterdi.",
+      "uz": "Xo‘sh, tashqi bilim tuzog‘ini qanday saralab tashlaymiz? O‘tgan sinovda qayta tiklanuvchi energiyaga oid savolda real hayotda to‘g‘ri deb bilgan statistikani belgiladim, ammo javob kaliti uni xato ko‘rsatdi.",
+      "ru": "А как отсеивать ловушку фоновых знаний? На прошлом пробнике в вопросе о возобновляемой энергии я выбрал факт, который точно верен в реальной жизни, но в ключе он оказался неверным."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Çünkü TYS genel kültürünüzü değil, yalnızca önünüzdeki parçaya dayandırdığınız okuma becerinizi ölçer. Seçtiğiniz her yargıyı metindeki somut bir cümleye dayandıramıyorsanız, dış dünyada ne kadar doğru olursa olsun o seçeneği tereddütsüz ayıklamalısınız.",
+      "uz": "Chunki TYS umumiy dunyoqarashingizni emas, faqat oldingizdagi matnga asoslagan o‘qish ko‘nikmangizni o‘lchaydi. Tanlagan har bir hukmingizni matndagi aniq bir gapga tayantira olmasangiz, tashqi hayotda qanchalik to‘g‘ri bo‘lmasin, u variantni ikkilanmasdan chiqarib tashlashingiz shart.",
+      "ru": "Потому что TYS проверяет не эрудицию, а навык чтения с опорой исключительно на данный текст. Если вы не можете опереть суждение на конкретную фразу отрывка, отсеивайте вариант без колебаний, сколь бы верным он ни был в жизни."
+    },
+    {
+      "speaker": "Melis",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Bir de paragraf kurgusu sorularında, özellikle akışı bozan cümle ve paragraf bölme maddelerinde bütün cümleler aynı konudan söz ediyormuş gibi geliyor; püf noktası tam olarak nedir?",
+      "uz": "Yana abzats qurilishi savollarida, ayniqsa mantiqiy oqimni buzuvchi gap va abzatsni bo‘lish topshiriqlarida barcha gaplar bitta mavzudan so‘z yuritayotgandek tuyuladi; eng nozik siri aynan nimada?",
+      "ru": "А в заданиях на композицию абзаца — особенно в поиске лишнего предложения и делении на абзацы — кажется, что все фразы об одной теме; в чём здесь главный секрет?"
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Püf noktası, konunun genel başlığına değil, bakış açısının ve bağlantı ögelerinin sürekliliğine bakmaktır. Akışı bozan cümle aynı alandan söz etse de alt boyutu koparır; onu çıkardığınızda önceki ve sonraki cümle birbirine kusursuz biçimde bağlanır. Paragraf bölmede ise ikinci paragrafın ilk cümlesi asla «bu nedenle, oysa, buna karşın» gibi önceki cümleye yaslanan bir işaret ögesiyle başlamaz.",
+      "uz": "Eng nozik siri — mavzuning umumiy sarlavhasiga emas, balki nuqtayi nazar va bog‘lovchi unsurlarning uzluksizligiga qarashdir. Oqimni buzuvchi gap o‘sha sohadan gapirsa ham kichik yo‘nalishni uzib qo‘yadi; uni chiqarib tashlasangiz oldingi va keyingi gap bir-biriga mukammal ulanadi. Abzats bo‘lishda esa ikkinchi abzatsning ilk gapi hech qachon «bu nedenle, oysa, buna karşın» kabi oldingi gapga tayangan ishora unsuri bilan boshlanmaydi.",
+      "ru": "Секрет в том, чтобы следить не за общей темой, а за непрерывностью угла зрения и связок. Нарушающее поток предложение меняет аспект: если его убрать, соседние фразы идеально стыкуются. А при делении на абзацы первое предложение нового абзаца никогда не начинается с отсылки вроде «bu nedenle» или «oysa»."
+    },
+    {
+      "speaker": "Burak",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Peki altmış dakikayı kırk soruya nasıl bölelim? B2 için toplam kırk altı ila altmış dokuz puan ve Okuma'da en az sekiz puan barajı gerekiyor ama benim hedefim C1 bandı.",
+      "uz": "Xo‘sh, oltmish daqiqani qirq savolga qanday taqsimlaylik? B2 uchun jami 46–69 ball va Okuma da kamida 8 ballik baraj kerak, lekin mening maqsadim C1 darajasi.",
+      "ru": "А как распределить 60 минут на 40 вопросов? Для B2 нужно 46–69 баллов и минимум 8 в Okuma, но моя цель — уровень C1."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Turlama tekniğiyle ilerleyin: ilk kırk dakikada kısa ve net soruları çözün, doksan saniyeyi aşan karmaşık paragrafları işaretleyip geçin. Kalan on beş dakikada o sorulara dönün ve son beş dakikayı nefes molası ile optik form kontrolüne ayırın. Üstelik yanıtları son dakikaya bırakmadan her sayfanın sonunda optik forma aktarmak büyük ölçüde hata riskini sıfırlar.",
+      "uz": "Aylanma yechish usuli bilan harakatlaning: dastlabki qirq daqiqada qisqa va aniq savollarni yeching, to‘qson soniyadan oshgan murakkab abzatslarni belgilab o‘tib keting. Qolgan o‘n besh daqiqada o‘sha savollarga qayting va oxirgi besh daqiqani nafas rostlash hamda optik varaqa tekshiruviga ajrating. Boz ustiga, javoblarni oxirgi daqiqaga qoldirmay har sahifa yakunida optik varaqaga ko‘chirish xato xavfini katta darajada yo‘qqa chiqaradi.",
+      "ru": "Идите по технике двух кругов: за первые 40 минут решите более ясные вопросы, помечая и пропуская абзацы, отнимающие больше 90 секунд. В следующие 15 минут вернитесь к отмеченным, а последние 5 минут оставьте на передышку и проверку бланка. Перенос ответов на оптический бланк в конце каждой страницы в значительной степени устраняет риск смещения."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_tys_04_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "TYS Okuma ustaxonasi suhbatiga ko‘ra, Kerem `dış bilgi tuzağı` haqida qanday mezon qo‘ydi va Selin `optik form` hamda `turlama tekniği` bo‘yicha qaysi tartibni tavsiya qildi?",
+    "textRu": "Какой критерий для `dış bilgi tuzağı` назвал Керем и какой порядок для `optik form` и `turlama tekniği` рекомендовала Селин в диалоге мастерской?",
+    "options": [
+      "Kerem hayotda to‘g‘ri bo‘lgan har qanday statistik fakt matnda bo‘lmasa ham belgilanishi kerakligini aytdi; Selin esa barcha 40 javobni eng oxirgi 5 daqiqada optik varaqaga ko‘chirishni buyurdi",
+      "Kerem tanlangan har bir hukm matndagi aniq gapga tayantirilmasa, real hayotda to‘g‘ri bo‘lsa ham uni darhol chiqarib tashlash (`ayıklamak`) shartligini aytdi; Selin esa 90 soniyadan oshgan qiyin savollarni belgilab o‘tib ketish (`turlama tekniği`), javoblarni har sahifa yakunida optik varaqaga ko‘chirish va oxirgi 5 daqiqani tekshiruv hamda nafas rostlashga ajratishni tavsiya qildi",
+      "Kerem faqat savol o‘zagidagi so‘z bilan bir xil so‘z qatnashgan variantni tanlashni maslahat berdi; Selin esa ikkinchi abzats doim «bu nedenle» yoki «oysa» bilan boshlanishini tushuntirdi",
+      "Kerem va Selin Okuma bilan Dinleme o‘rtasida 15 daqiqalik tanaffus borligi sababli oxirgi 5 daqiqa zaxira qoldirish shart emasligini ta’kidladilar"
+    ],
+    "correctIndex": 1,
+    "explanation": "Kerem 8-replikada TYS umumiy bilimni emas, matnga tayantirilgan o‘qishni o‘lchashini va matnda tayanchi yo‘q tashqi faktni `ayıklamak` shartligini aytadi; Selin esa 12-replikada `turlama tekniği` (40 + 15 + 5 daq), 90 soniya chegarasi va har sahifa yakunida `optik form` ga ko‘chirishni tavsiya qiladi.",
+    "explanationRu": "Керем подчёркивает, что любой факт без текстовой опоры нужно отсеивать, а Селин рекомендует технику двух кругов (40 + 15 + 5 мин), лимит 90 секунд и перенос ответов на бланк в конце каждой страницы.",
+    "explanations": [
+      "Aksincha, Kerem tashqi faktni matn tasdiqlamasa chiqarib tashlashni, Selin esa oxirgi daqiqaga qoldirmay har sahifa yakunida ko‘chirishni tavsiya qilgan.",
+      "To‘g‘ri! Keremning matnga asoslash (`dayandırmak`) qoidasi va Selinning 40+15+5 daqiqalik aylanma strategiyasi dialogga 100% mos.",
+      "Kerem aynan `sözcük avcılığı` ni eng xavfli tuzoq deb ogohlantirdi; Selin esa ikkinchi abzats aslo «bu nedenle / oysa» bilan boshlanmasligini aytdi.",
+      "Selin 1-replikada Okuma dan so‘ng tanaffussiz («mola olmadan») darhol Dinleme boshlanishini ta’kidladi."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "TYS 1. Oturum · 60 daqiqa / 40 savol",
+      "badgeRu": "1-я сессия TYS · 60 минут / 40 вопросов",
+      "title": "60 daqiqalik `zaman bütçelemesi` va `turlama tekniği` xaritasi",
+      "titleRu": "Карта распределения 60 минут (`zaman bütçelemesi`) и `turlama tekniği`",
+      "turkishText": "40 dk (1. tur: net sorular) + 15 dk (2. tur: zor paragraflar) + 5 dk (optik form + nefes)  |  Baraj: Okuma >= 8/25",
+      "pronunciation": "[za-MAN büt-çe-le-me-si · tur-la-MA tek-ni-i · op-TİK form]",
+      "uzExplanation": "YEE 2026-11-23 TYS qoidasiga ko‘ra 180 daqiqalik imtihonning 1-sessiyasida 60 daqiqa Okuma (40 savol, 25 ball, min. baraj ≥8) tugashi bilanoq TANAFFUSSIZ 45 daqiqa Dinleme (30 savol, min. ≥6) boshlanadi (B2: 46–69, C1: 70–100; Yazma ≥16, Konuşma ≥16). Bitta qiyin abzatsda 4 daqiqa qolib ketmaslik uchun `turlama tekniği` ni qo‘llang: 90 soniyadan oshgan savolni belgilab o‘ting, javoblarni har sahifa yakunida `optik form` ga ko‘chiring va oxirgi 5 daqiqani tekshiruv hamda Dinleme ga ruhan tayyorlanishga saqlang.",
+      "ruExplanation": "По регламенту YEE TYS от 2026-11-23 в 1-й сессии 180-минутного экзамена сразу после 60 минут Okuma (40 вопр., 25 б., минимум ≥8) БЕЗ ПЕРЕРЫВА начинаются 45 минут Dinleme (минимум ≥6; B2: 46–69, C1: 70–100; Yazma ≥16, Konuşma ≥16). Используйте `turlama tekniği` (40+15+5 мин) и переносите ответы на `optik form` после каждой страницы."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Soru Kökü Kodlari · Inkor & Tasdiq",
+      "badgeRu": "Коды формулировок вопросов",
+      "title": "Avval `soru kökü` ni o‘qing: inkor o‘zaklarda strategiya teskari!",
+      "titleRu": "Сначала читайте `soru kökü`: в отрицательных вопросах стратегия обратная!",
+      "turkishText": "Olumsuz: çıkarılamaz · ulaşılamaz · yer verilmemiştir · söz konusu edilmemiştir  |  Olumlu: asıl vurgulanmak istenen · anlamca en yakın",
+      "pronunciation": "[o-lum-SUZ so-ru kö-kü · çı-ka-rı-la-MAZ · u-la-şı-la-MAZ]",
+      "uzExplanation": "• **Inkor savol o‘zaklarida** (`olumsuz soru kökü`: `çıkarılamaz`, `ulaşılamaz`, `yer verilmemiştir`, `söz konusu edilmemiştir`) uzun matndan oldin 4 ta variantga ko‘z yugurtirib kalit so‘zlarni belgilang, so‘ng matnni o‘qib 3 ta tasdiqlangan variantni birma-bir chizib tashlang (`ayıklamak`).\n• **Tasdiq savol o‘zaklarida** (`asıl vurgulanmak istenen`, `altı çizili söz`, `anlamca en yakın`) avval matnni yaxlit (`bütünlüklü`) tushunib o‘z xulosangizni shakllantiring, shundan keyingina variantlarni qiyoslang — aks holda `çeldirici seçenek` diqqatingizni og‘diradi.",
+      "ruExplanation": "• В **отрицательных вопросах** (`çıkarılamaz`, `ulaşılamaz`, `yer verilmemiştir`) сначала просмотрите 4 варианта и вычеркните 3 подтверждённых текстом (`ayıklamak`).\n• В **утвердительных вопросах** (`asıl vurgulanmak istenen`, `altı çizili söz`, `anlamca en yakın`) сначала сформулируйте целостную (`bütünlüklü`) мысль текста, и только потом сверяйтесь с вариантами."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "5 ta Distraktor Tuzog‘i · Detektor",
+      "badgeRu": "5 ловушек дистракторов · Детектор",
+      "title": "TYS `çeldirici seçenek` me’morchiligidagi 5 asosiy tuzoq",
+      "titleRu": "5 главных ловушек в архитектуре дистракторов TYS",
+      "turkishText": "abartılı genelleme · kapsam kayması · kısmi doğruluk tuzağı · dış bilgi tuzağı · sözcük avcılığı · saltık",
+      "pronunciation": "[a-bar-tı-LI ge-nel-le-me · kap-SAM kay-ma-sı · sal-TIK]",
+      "uzExplanation": "1) `Abartılı genelleme`: matnda «büyük ölçüde / bazı» desa, variantda `saltık` («tümü, her zaman, yalnızca, kesinlikle») ishlatiladi.\n2) `Kapsam kayması`: faqat bir shahar yoki guruhga oid fikrni butun mamlakatga yoyish (yoki aksincha toraytirish).\n3) `Kısmi doğruluk tuzağı`: variantning birinchi yarmi 100% to‘g‘ri, ikkinchi yarmi esa matnga zid yoki buzilgan.\n4) `Dış bilgi tuzağı`: hayotda haqiqatan to‘g‘ri, ammo matnda `yer verilmek` holati yo‘q ma’lumot.\n5) `Sözcük avcılığı`: matndagi so‘zni aynan ko‘chirib, boshqa sabab-oqibatga ulash.",
+      "ruExplanation": "1) `Abartılı genelleme` — подмена сдержанной оценки (`büyük ölçüde`) категоричным (`saltık`) обобщением.\n2) `Kapsam kayması` — незаконное расширение или сужение области действия тезиса.\n3) `Kısmi doğruluk tuzağı` — верное начало, искажённое окончание.\n4) `Dış bilgi tuzağı` — верный в жизни факт, не подтверждённый отрывком.\n5) `Sözcük avcılığı` — механический повтор слов текста в неверной логической связке."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Paragraf Kurgusu · Mantiqiy Zanjir",
+      "badgeRu": "Композиция абзаца · Логическая цепь",
+      "title": "`Akışı bozan cümle`, `paragraf bölme` va `düşüncenin akışına göre`",
+      "titleRu": "`Akışı bozan cümle`, `paragraf bölme` и `düşüncenin akışına göre`",
+      "turkishText": "akışı bozan cümle · paragraf bölme · düşüncenin akışına göre · paragraf kurgusu · püf noktası",
+      "pronunciation": "[a-kı-ŞI bo-zan cüm-le · pa-rag-RAF böl-me · PÜF nok-ta-sı]",
+      "uzExplanation": "• `Akışı bozan cümle`: 5 ta raqamlangan gap bitta sohada bo‘lsa-da, bittasi kichik mavzuni yoki vaqt/uslub o‘qini uzadi. Sinov qoidasi (`püf noktası`): shubhali gapni o‘chirib o‘qing — oldingi va keyingi gap ishora olmoshlari (`bu yaklaşım`, `söz konusu etki`) bilan silliq ulansa, topdingiz!\n• `Paragraf bölme`: yangi abzats boshlanadigan gap mustaqil kirish gapi bo‘ladi — u hech qachon «Bu yüzden», «Ancak», «Oysa», «Bununla birlikte» kabi oldingi gapga bog‘liq so‘z bilan boshlanmaydi!\n• `Düşüncenin akışına göre`: bo‘shliqdan avvalgi va keyingi gapning ega–kesim va bog‘lovchi mantiqini tutashtiring (`bağdaştırmak`).",
+      "ruExplanation": "• `Akışı bozan cümle`: удалите подозреваемое предложение — если соседние фразы безупречно стыкуются по смыслу и местоимениям, оно лишнее.\n• `Paragraf bölme`: первое предложение второго абзаца самостоятельно и никогда не начинается с отсылочных связок («Bu yüzden», «Oysa», «Ancak»).\n• `Düşüncenin akışına göre`: согласуйте пропуск одновременно с предыдущей и следующей фразой (`bağdaştırmak`)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · O‘qish Xatosi",
+      "badgeRu": "Узбекский ↔ Турецкий · Ошибки чтения",
+      "title": "`Sözcük avcılığı` emas — parafraz (`anlamca en yakın`) va matn dalili!",
+      "titleRu": "Не `sözcük avcılığı`, а парафраз (`anlamca en yakın`) и текстовая опора!",
+      "turkishText": "Metin: «büyük ölçüde etkili olmak»  ↔  Doğru parafraza: «önemli paya sahip olmak»  |  Çeldirici: «tek belirleyici olmak»",
+      "pronunciation": "Har bir javobni matndagi aniq dalilga tayantiring (`dayandırmak`)!",
+      "uzExplanation": "O‘zbek tilida so‘zlovchilar turk tilidagi ko‘plab o‘zaklarni darhol tanigani uchun tezkor o‘qishda ikkita tuzoqqa ko‘p tushadi: 1) Matndagi tanish so‘zni variantda ko‘rishi bilanoq («mana shu so‘z bor ekan!») `sözcük avcılığı` qilib xato variantni belgilaydi; 2) O‘z hayotiy bilimi bilan mantiqan to‘g‘ri ko‘ringan `dış bilgi tuzağı` ni matndan tekshirmay tanlaydi. TYS C1 da to‘g‘ri javob deyarli har doim **parafraz** shaklida keladi!",
+      "ruExplanation": "Узбекоязычные кандидаты часто узнают корни слов и попадаются на `sözcük avcılığı` (выбор варианта по знакомому слову без проверки смысла) и `dış bilgi tuzağı` (опора на фоновые знания вместо текста). На уровне C1 правильный ответ почти всегда дан в виде синонимичного парафраза.",
+      "wrongUzbekTransfer": "Metinde «dijital eğitim» geçtiği için, «Dijital eğitim her zaman yüz yüze eğitimin yerini alır» seçeneğini hemen işaretledim. (❌)",
+      "naturalTurkish": "Metin dijital eğitimin büyük ölçüde esneklik sunduğunu belirtse de yüz yüze eğitimi bütünüyle ikame ettiği yargısına ulaşılamaz."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · TYS Okuma Tuzoqlari!",
+      "badgeRu": "Ложные друзья · Ловушки TYS Okuma!",
+      "title": "kesim ≠ grammatik kesim (`yüklem`)! · kurgu ≠ texnik qurilma! · kaynak ≠ qaynoq!",
+      "titleRu": "kesim ≠ сказуемое (`yüklem`)! · kurgu ≠ прибор! · kaynak ≠ кипяток!",
+      "turkishText": "farklı toplumsal kesimler  |  paragraf kurgusu  |  güvenilir akademik kaynak",
+      "pronunciation": "[ke-SİM = qatlam/sektor · kur-GU = kompozitsiya · kay-NAK = manba]",
+      "uzExplanation": "TYS Okuma matnlarida o‘zbek qulog‘ini chalg‘itadigan 3 muhim atama:\n1) `kesim`: o‘zbekchada «gap kesimi» (turkchada u `yüklem`!). Turk akademik matnlarida esa `kesim` — **jamiyat qatlami, aholi guruhi yoki tarmoq** (`genç kesim`, `kırsal kesim`, `sanat kesimi`).\n2) `kurgu`: texnik «qurilma» (`cihaz`) emas, balki **matn kompozitsiyasi, mantiqiy qurilish** (`paragraf kurgusu`, `roman kurgusu`).\n3) `kaynak`: o‘zbekcha «qaynoq» (`kaynar / çok sıcak`) emas, balki **ilmiy manba, dalil asosi, resurs** (`güvenilir kaynak`, `su kaynakları`).",
+      "ruExplanation": "Три опасных термина в текстах TYS Okuma:\n1) `kesim` — не грамматическое сказуемое (`yüklem`), а **слой общества, группа, сектор** (`genç kesim`).\n2) `kurgu` — не прибор (`cihaz`), а **композиция, логическое построение текста** (`paragraf kurgusu`).\n3) `kaynak` — не «горячий/кипящий» (`kaynar`), а **источник, ресурс** (`bilimsel kaynak`).",
+      "wrongUzbekTransfer": "Bu paragrafın kesimi çok kaynar bir kaynaktan alınmış bir kurgu cihazıdır. (❌)",
+      "naturalTurkish": "Bu parçada farklı toplumsal kesimlerin beklentileri, güvenilir kaynaklara dayanan tutarlı bir paragraf kurgusuyla ele alınmıştır."
+    }
+  ],
+  "grammarLab": {
+    "title": "TYS inkor savol o‘zagi zanjiri: çıkar → çıkarıl → çıkarıla → çıkarılamaz",
+    "titleRu": "Цепочка отрицательной формулировки TYS: çıkar → çıkarıl → çıkarıla → çıkarılamaz",
+    "root": "çıkar",
+    "rootMeaningUz": "chiqar- / xulosa chiqar-",
+    "rootMeaningRu": "выводить / извлекать (вывод)",
+    "harmonyType": "4-way (edilgen) + 2-way (yeterlik olumsuzu)",
+    "chain": [
+      {
+        "suffix": "-ıl (edilgen çatı)",
+        "surfaceForm": "çıkarılmak",
+        "triggerVowel": "a (kalın, düz) → -ıl",
+        "ruleNoteUz": "Majhul nisbat qo‘shimchasi `-ıl` bilan «chiqarilmoq, matndan kelib chiqmoq» ma’nosi hosil bo‘ladi.",
+        "ruleNoteRu": "Аффикс страдательного залога `-ıl` образует форму «выводиться из текста».",
+        "meaningUz": "xulosa qilib chiqarilmoq",
+        "meaningRu": "выводиться (как вывод)"
+      },
+      {
+        "suffix": "-a (yeterlik olumsuzu tabanı)",
+        "surfaceForm": "çıkarıla-",
+        "triggerVowel": "ı (kalın) → -a",
+        "ruleNoteUz": "Imkonsizlik zamonining qalin negizi `-a` (`-(y)a + -maz`) imkoniyatning inkoriga zamin tayyorlaydi.",
+        "ruleNoteRu": "Твёрдый показатель невозможности `-a` перед `-maz` задаёт значение «невозможно».",
+        "meaningUz": "chiqarib bo‘lmaslik asosi",
+        "meaningRu": "основа невозможности вывода"
+      },
+      {
+        "suffix": "-maz (geniş zaman olumsuzu)",
+        "surfaceForm": "çıkarılamaz",
+        "triggerVowel": "a (kalın) → -maz",
+        "ruleNoteUz": "TYS Okuma dagi eng asosiy inkor savol o‘zagi: «bu matndan quyidagilardan qaysi biri xulosa qilib chiqarib bo‘lmaydi?» (`ulaşılamaz`, `söylenemez` bilan ma’nodosh).",
+        "ruleNoteRu": "Ключевая отрицательная формулировка TYS Okuma: «чего нельзя вывести из текста?» (синоним `ulaşılamaz`, `söylenemez`).",
+        "meaningUz": "xulosa chiqarib bo‘lmaydi",
+        "meaningRu": "нельзя сделать вывод"
+      }
+    ],
+    "challengePromptUz": "«Ushbu matnda xalqaro savdo hajmiga to‘xtalib o‘tilgan, biroq mahalliy ishlab chiqaruvchilarning xarajatlariga o‘rin berilmagan; shu bois ularning foydasi haqida qat’iy hukmga kelib bo‘lmaydi» gapida TYS akademik o‘qish qoliplariga to‘liq mos juftlikni tanlang:",
+    "challengePromptRu": "Выберите пару форм, безупречно соответствующую академическим формулировкам TYS Okuma для смысла «...затратам местных производителей не уделено места, поэтому нельзя прийти к однозначному выводу...»:",
+    "challengeStem": "Bu parçada uluslararası ticaret hacmi söz konusu edilmiş ancak yerel üreticilerin maliyetlerine ___; dolayısıyla kâr oranlarına ilişkin kesin bir yargıya ___.",
+    "challengeOptions": [
+      "yer verilmemiş · ulaşılamaz",
+      "yer verilmiş · ulaşılabilir",
+      "yer vermemiş · ulaştırmaz",
+      "yer verilecek · ulaşılmış"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "Matnda biror mavzuga o‘rin berilmasligi majhul nisbatda `yer verilmemiştir / yer verilmemiş`, xulosaga kelib bo‘lmasligi esa majhul + imkonsizlik shaklida `ulaşılamaz` deb ifodalanadi.",
+    "explanationRu": "Отсутствие темы в тексте выражается пассивом `yer verilmemiş`, а невозможность вывода — пассивной формой невозможности `ulaşılamaz`."
+  },
+  "speaking": {
+    "scenario": "TYS Okuma tayyorgarlik klubida qiyin paragraf savolidagi distraktorlarni og‘zaki tahlil qilib, to‘g‘ri javobni matn daliliga tayantirish",
+    "scenarioRu": "Устный разбор дистракторов сложного вопроса TYS Okuma в подготовительном клубе с опорой на текстовые доказательства",
+    "targetPhrase": "Bu seçeneği ilk bakışta metinle örtüşüyor gibi görünse de saltık bir genellemeye kaydığı için ayıklıyor, yanıtımı parçadaki somut ipucuna dayandırıyorum.",
+    "pronunciationGuide": "[bu se-çe-ne-İ ilk ba-kış-TA me-tin-LE ör-tü-ŞÜ-yor gi-bi gö-rün-SE de sal-TIK bir ge-nel-le-me-YE kay-dı-I i-çin a-yık-LI-yo-rum]",
+    "meaningUz": "Bu variant ilk qarashda matn bilan mos tushayotgandek ko‘rinsa-da, mutlaq umumlashtirishga og‘ib ketgani uchun uni saralab tashlayman va javobimni matndagi aniq ishoraga asoslayman.",
+    "meaningRu": "Хотя этот вариант на первый взгляд кажется совпадающим с текстом, я отсеиваю его из-за перехода к категоричному обобщению и опираю ответ на конкретную текстовую подсказку.",
+    "roleplayPromptTr": "TYS Okuma denemesinde olumsuz bir soru kökünde iki güçlü çeldirici seçenek arasında kaldınız ve süreniz azalıyor. Hangi adımlarla karar verirsiniz?",
+    "roleplayPromptUz": "TYS Okuma sinovida inkor savol o‘zagida ikki kuchli chalg‘ituvchi variant orasida qoldingiz va vaqtingiz kamayib boryapti. Qaysi qadamlar bilan qaror qabul qilasiz?",
+    "roleplayPromptRu": "На пробнике TYS Okuma вы застряли между двумя сильными дистракторами в отрицательном вопросе, а время истекает. По каким шагам вы примете решение?",
+    "modelReplies": [
+      "Öncelikle iki seçeneğin de ikinci yarısını dikkatle okurum çünkü kısmi doğruluk tuzağında çarpıtma genellikle yükleme yakın bölümde gizlenir. Ardından her iki yargıyı parçadaki somut cümleyle karşılaştırıp kapsam kayması ya da abartılı genelleme barındıranı ayıklarım; doksan saniyeyi aşıyorsa işaret koyup turlama tekniğiyle devam ederim.",
+      "Sözcük avcılığına kapılmadan seçeneklerdeki kesinlik bildiren sözcükleri kontrol ederim. Metnin yalnızca belirli bir kesime odaklandığı yerde tüm toplumu kapsayan bir önerme görürsem onu dış bilgi ya da kapsam kayması olarak eler, kalan seçeneği metindeki bağlaç ve özne ilişkisine dayandırarak doğrularım."
+    ],
+    "tipsUz": [
+      "«A-yık-la-mak», «çel-di-ri-ci», «büt-çe-le-me», «bütünlüklü» kabi uzun C1 atamalarini bo‘g‘inlarga bo‘lib ravon talaffuz qiling.",
+      "Fikrni asoslashda `büyük ölçüde`, `söz konusu edildiği üzere`, `kapsam kayması barındırdığı için` kabi akademik bog‘lamalardan foydalaning."
+    ],
+    "tipsRu": [
+      "Чётко артикулируйте длинные термины C1 (`ayıklamak`, `çeldirici`, `bütünlüklü`, `bütçeleme`) без проглатывания гласных.",
+      "Используйте аналитические связки `büyük ölçüde`, `söz konusu edildiği üzere`, `kapsam kayması barındırdığı için`."
+    ]
+  },
+  "reading": {
+    "title": "Sözcük Avcılığından Bütünlüklü Okumaya: TYS Okuma Bölümünde Çeldirici Mimarisi ve Zaman Yönetimi",
+    "titleRu": "От «охоты за словами» к целостному чтению: архитектура дистракторов и тайм-менеджмент в TYS Okuma",
+    "passageTr": "Yunus Emre Enstitüsünün 2026-11-23 tarihli TYS uygulama çerçevesi, adaydan toplam yüz seksen dakikalık üç oturum boyunca hem yüksek dilsel yeterlik hem de disiplinli bir sınav stratejisi talep eder. B2 sertifikası için kırk altı ila altmış dokuz, C1 sertifikası için ise yetmiş ila yüz toplam puana ulaşmak tek başına yeterli değildir; adayın aynı zamanda Okuma'da en az sekiz, Dinleme'de altı, Yazma'da on altı ve Konuşma'da on altı puanlık bölüm barajlarını eksiksiz aşması zorunludur. Bu düzen içinde birinci oturumun ilk altmış dakikasını oluşturan kırk soruluk Okuma bölümü, hemen ardından mola verilmeden kırk beş dakikalık Dinleme bölümüne geçilmesi nedeniyle zihinsel dayanıklılık bakımından belirleyici bir eşiktir. Dolayısıyla Okuma başarısı, yalnızca zengin bir sözcük dağarcığına değil, büyük ölçüde paragraf kurgusunu hızla çözmeye ve bilinçli bir zaman bütçelemesi yürütmeye bağlıdır.\n\nDeneme analizleri, ileri düzey adayların bile Okuma bölümünde en çok beş tür çeldirici seçenek karşısında puan kaybettiğini ortaya koymaktadır. İlk tuzak olan sözcük avcılığı, parçada geçen çarpıcı bir kavramın anlam ilişkisi değiştirilerek yanlış bir seçenekte aynen yinelenmesine dayanır. Oysa doğru yanıt çoğu kez düşüncenin eş anlamlı yapılarla yeniden kurulmuş biçimidir. İkinci olarak abartılı genelleme ve kapsam kayması, metnin belirli bir toplumsal kesime ya da sınırlı bir döneme özgü tuttuğu saptamaları saltık ve evrensel yargılara dönüştürerek adayı çeldirir. Üçüncü ve belki de en sinsi mekanizma olan kısmi doğruluk tuzağında ise seçeneğin ilk yarısı metinle bire bir örtüşürken ikinci yarısı parçada yer verilmeyen bir sonuca savrulur. Benzer biçimde dış bilgi tuzağı, genel kültür bakımından doğru olan fakat parçada söz konusu edilmeyen önermeleri cazip gösterir. Bu nedenle aday, her tercihini kişisel sezgisine değil, parçadaki somut bir ifadeye dayandırmalı ve çelişen şıkları sistematik biçimde ayıklamalıdır.\n\nParagraf mantığını ölçen sorularda da yüzeysel okuma yerine bütünlüklü bir bakış şarttır. Olumsuz soru köklerinde önce seçenekleri taramak metinde neyin eksik kaldığını hızla görünür kılarken asıl vurgulanmak istenen düşünceyi soran maddelerde önce parçanın ana eksenini kavramak gerekir. Akışı bozan cümle sorularının püf noktası, konunun genel başlığına değil, alt odak ve bağlantı sürekliliğine bakmaktır; nitekim sorunlu cümle çıkarıldığında önceki ve sonraki cümleler birbirini kusursuz biçimde bağdaştırır. Paragraf bölme sorularında ise yeni paragrafın ilk cümlesi, geriye gönderme yapan zamir ve bağlaçlarla başlamayan bağımsız bir giriş taşır. Süreyi korumak için uygulanan turlama tekniği, doksan saniyeyi aşan karmaşık maddeleri geçici olarak işaretleyip ikinci tura bırakmayı, yanıtları ise kaydırma riskine karşı her sayfanın sonunda optik forma aktarmayı öngörür. Böylece son beş dakikada zihnini dinlendiren aday, mola olmadan başlayan Dinleme oturumuna da yüksek odakla geçebilir.",
+    "question": {
+      "id": "q_tr_tys_04_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Yuqoridagi matnda asosiy ta’kidlanmoqchi bo‘lgan fikr (`asıl vurgulanmak istenen`) qaysi?",
+      "textRu": "Какова главная мысль (`asıl vurgulanmak istenen`) приведённого отрывка?",
+      "options": [
+        "TYS Okuma dagi muvaffaqiyat faqat lug‘at boyligi emas, balki distraktor tuzoqlarini matn dalili asosida saralab tashlash, abzats mantiqini yaxlit ko‘rish hamda `turlama tekniği` orqali vaqt va diqqatni tanaffussiz Dinleme ga qadar asrashga bog‘liq",
+        "TYS sertifikatini olish uchun umumiy ball 70 dan yuqori bo‘lsa yetarli, Okuma va Dinleme barajlaridan o‘tish shart emas",
+        "Okuma savollarida eng tez natija beradigan usul — matndagi so‘zlar bilan aynan bir xil so‘z qatnashgan variantni darhol belgilashdir",
+        "Barcha TYS savollarini birinchi urinishda ketma-ket yechib, optik varaqani faqat 60-daqiqada to‘ldirish xatolarni kamaytiradi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Matnning uchala xatboshisi birgalikda TYS Okuma dagi yutuq lug‘atdan tashqari 5 distraktorni dalil bilan `ayıklamak`, abzats mantiqini `bütünlüklü` anglash va `turlama tekniği` + sahifama-sahifa `optik form` boshqaruvi orqali mola berilmaydigan Dinleme ga tetik o‘tishga tayanishini asoslaydi.",
+      "explanationRu": "Все три абзаца в комплексе доказывают, что успех в TYS Okuma зависит от отсеивания дистракторов с текстовой опорой, целостного понимания логики абзаца и тайм-менеджмента по технике двух кругов с сохранением фокуса к Dinleme.",
+      "explanations": [
+        "To‘g‘ri! Matnning barcha asosiy ustunlarini (distraktor tahlili, paragraf mantiqi, vaqt boshqaruvi va Dinleme ga o‘tish) yaxlit ifodalagan.",
+        "1-xatboshiga ochiq zid: barcha 4 bo‘lim barajini (8/6/16/16) bajarish majburiy ekani aniq yozilgan.",
+        "2-xatboshida bu usul (`sözcük avcılığı`) eng xavfli tuzoq sifatida tanqid qilingan.",
+        "3-xatboshida qiyin savollarni 2-turga qoldirish va javoblarni har sahifa yakunida ko‘chirish tavsiya qilingan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_tys_04_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Ushbu parchadan quyidagi xulosalardan qaysi biri CHIQARILAMAYDI (`çıkarılamaz`)?",
+        "textRu": "Какой из следующих выводов НЕЛЬЗЯ сделать (`çıkarılamaz`) из данного отрывка?",
+        "options": [
+          "Umumiy madaniyat va hayotiy bilim jihatidan to‘g‘ri bo‘lgan fikr matnda tasdiqlanmasa, u distraktor sifatida chiqarib tashlanishi kerak",
+          "`Kısmi doğruluk tuzağı` da variantning birinchi yarmi matnga to‘liq mos kelib, ikkinchi yarmi matnda yo‘q xulosaga og‘ishi mumkin",
+          "C1 darajasidagi nomzodlar so‘z boyligi yuqori bo‘lgani uchun TYS Okuma dagi distraktor tuzoqlariga deyarli hech qachon tushmaydi",
+          "Inkor savol o‘zagida avval variantlarga ko‘z yugurtirish, asosiy g‘oya savolida esa avval matnni yaxlit anglash samaraliroq"
+        ],
+        "correctIndex": 2,
+        "explanation": "2-xatboshi boshida «ileri düzey adayların bile Okuma bölümünde en çok beş tür çeldirici seçenek karşısında puan kaybettiğini» aniq yozilgan; demak C1 nomzodlar ham bu tuzoqlarga tushmaydi degan fikr matnga ziddir (`çıkarılamaz`).",
+        "explanationRu": "Во 2-м абзаце прямо указано, что даже продвинутые кандидаты теряют баллы на пяти типах дистракторов, поэтому утверждение об обратном противоречит тексту.",
+        "explanations": [
+          "Matnda `dış bilgi tuzağı` bo‘yicha aynan shu qoida tasdiqlangan.",
+          "2-xatboshida `kısmi doğruluk tuzağı` xuddi shunday ta’riflangan.",
+          "To‘g‘ri (`çıkarılamaz`)! Matnda ilg‘or nomzodlar ham 5 turdagi distraktorda ball yo‘qotishi ochiq aytilgan.",
+          "3-xatboshida inkor savol o‘zagi va asosiy g‘oya savoli uchun aynan shu ikki xil ketma-ketlik keltirilgan."
+        ]
+      },
+      {
+        "id": "q_tr_tys_04_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning 3-xatboshisiga ko‘ra, `akışı bozan cümle` va `paragraf bölme` savollarini yechishning hal qiluvchi mezoni nima?",
+        "textRu": "Каков решающий критерий решения заданий `akışı bozan cümle` и `paragraf bölme` согласно 3-му абзацу текста?",
+        "options": [
+          "`Akışı bozan cümle` chiqarib tashlanganda qo‘shni gaplar mantiqan mukammal ulanadi; `paragraf bölme` da esa ikkinchi abzatsning birinchi gapi oldingi gapga ishora qiluvchi olmosh va bog‘lovchilarsiz mustaqil kirish bilan boshlanadi",
+          "Ikkala savol turida ham eng uzun va murakkab grammatik tuzilmaga ega gap avtomatik ravishda kalit yechim sifatida tanlanadi",
+          "`Paragraf bölme` da yangi abzats albatta «bu nedenle» yoki «oysa» bog‘lovchisi bilan boshlanishi shart",
+          "`Akışı bozan cümle` doim matnning asosiy mavzusidan butunlay begona boshqa fan sohasidan olinadi"
+        ],
+        "correctIndex": 0,
+        "explanation": "3-xatboshida muammoli gap chiqarilganda oldingi va keyingi gaplar bir-birini `kusursuz biçimde bağdaştırır` deyilgan, `paragraf bölme` da esa yangi abzatsning birinchi gapi orqaga ishora qiluvchi olmosh va bog‘lovchilarsiz mustaqil kirishga ega bo‘lishi qayd etilgan.",
+        "explanationRu": "В 3-м абзаце указано: при удалении лишней фразы соседние идеально стыкуются, а первый абзацный зачин при делении не содержит отсылочных местоимений и союзов.",
+        "explanations": [
+          "To‘g‘ri! Ikkala paragraf savol turining aniq strukturaviy mezoni matndan to‘liq tasdiqlanadi.",
+          "Gap uzunligi paragraf mantiqi mezoni sifatida matnda umuman tilga olinmagan.",
+          "Aksincha, yangi abzats `geriye gönderme yapan` (orqaga ishora qiluvchi) bog‘lovchi bilan boshlanmaydi.",
+          "Matnda oqimni buzuvchi gap umumiy mavzu doirasida qolib, kichik yo‘nalishni (`alt odak`) uzishi ta’kidlangan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_tys_04_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "hard",
+      "text": "Test savollarida to‘g‘ri javob bilan raqobatlashib nomzodni chalg‘itish maqsadida tuzilgan noto‘g‘ri variantni bildiruvchi TYS atamasini («chalg‘ituvchi») yozing:",
+      "textRu": "Впишите турецкий тестологический термин («отвлекающий / дистрактор») для неверного варианта, сбивающего кандидата с толку:",
+      "blankTemplate": "Test sorularında doğru yanıtla rekabet ederek adayı yanıltmak amacıyla tasarlanan yanlış seçeneğe ___ seçenek denir.",
+      "acceptedAnswers": [
+        "çeldirici",
+        "Çeldirici"
+      ],
+      "explanation": "Turk testshunosligida va TYS tayyorgarligida distraktor variant `çeldirici seçenek` (yoki qisqacha `çeldirici`) deb ataladi (`çeldirmek` fe’lidan).",
+      "explanationRu": "В турецкой тестологии отвлекающий вариант называется `çeldirici seçenek` (от глагола `çeldirmek`).",
+      "wrongFeedback": "«Chalg‘itmoq» (`çeldirmek`) fe’lidan yasalgan sifatni yozing: `çeldirici`.",
+      "wrongFeedbackRu": "Напишите причастие от глагола `çeldirmek`: `çeldirici`."
+    },
+    "freePrompt": {
+      "id": "q_tr_tys_04_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 125,
+      "text": "TYS ga mustaqil tayyorlanayotgan talabalar klubi uchun «TYS Okuma Bölümünde 60 Dakikada 40 Soru: Çeldiricilerden Kaçınma ve Zaman Bütçelemesi Kılavuzu» mavzusida kamida 125 so‘zlik C1 darajadagi amaliy yo‘riqnoma yozing. Matningizda `soru kökü`, `çeldirici seçenek`, `abartılı genelleme`, `kapsam kayması`, `turlama tekniği`, `optik form` va `büyük ölçüde` iboralaridan kamida 6 tasini tabiiy qo‘llang.",
+      "textRu": "Напишите практическое руководство уровня C1 объёмом не менее 125 слов для клуба подготовки к TYS на тему «TYS Okuma Bölümünde 60 Dakikada 40 Soru: Çeldiricilerden Kaçınma ve Zaman Bütçelemesi Kılavuzu». Естественно включите не менее 6 терминов (`soru kökü`, `çeldirici seçenek`, `abartılı genelleme`, `kapsam kayması`, `turlama tekniği`, `optik form`, `büyük ölçüde`).",
+      "contextSnippet": "Tavsiya etilgan reja (145–180 so‘z): 1) 60 daqiqa / 40 savol va tanaffussiz Dinleme konteksti → 2) `soru kökü` va distraktorlarni (`abartılı genelleme`, `kapsam kayması`, `dış bilgi tuzağı`) saralash → 3) `turlama tekniği` hamda sahifama-sahifa `optik form` rejasi.",
+      "sampleResponse": "TYS'nin birinci oturumunda altmış dakika içinde kırk Okuma sorusunu yüksek doğrulukla çözebilmek, büyük ölçüde sistemli bir yöntem ve bilinçli bir zaman bütçelemesi gerektirir. Bu bölümün hemen ardından mola verilmeden kırk beş dakikalık Dinleme oturumu başladığı için zihinsel enerjinizi ilk yarım saatte tüketmemeniz büyük önem taşır.\n\nHer soruya metinden önce soru kökünü okuyarak başlayın. Olumsuz soru köklerinde önce dört seçeneğe hızla göz atmak, parçada hangisine yer verilmediğini tespit etmenizi kolaylaştırır. Yanıt ararken sözcük avcılığına kapılmayın çünkü güçlü bir çeldirici seçenek genellikle parçadaki bir ifadeyi aynen tekrarlayıp kapsam kayması ya da abartılı genelleme yaratır. Ayrıca gerçek yaşamda doğru bildiğiniz ancak parçada desteklenmeyen önermeleri dış bilgi tuzağı olarak ayıklamalı, her tercihinizi metindeki somut bir cümleye dayandırmalısınız.\n\nZaman yönetiminde ise turlama tekniğini uygulayın: doksan saniyeyi aşan karmaşık paragraf kurgusu maddelerini işaretleyip ikinci tura bırakın. Kaydırma hatasını önlemek adına yanıtlarınızı her sayfanın sonunda optik forma aktarın ve son beş dakikayı sakin bir kontrol ile Dinleme öncesi kısa bir nefes molasına ayırın.",
+      "rubricCriteria": [
+        {
+          "id": "tys_04_w_c1",
+          "labelUz": "Kamida 125 ta turkcha so‘z (tavsiya: 145–180 so‘z) va 3 qismli mantiqiy yo‘riqnoma tuzilmasi",
+          "labelRu": "Минимум 125 турецких слов (рекомендуется 145–180) и чёткая 3-частная структура руководства"
+        },
+        {
+          "id": "tys_04_w_c2",
+          "labelUz": "Kamida 6 ta dars atamasi (`soru kökü`, `çeldirici seçenek`, `kapsam kayması`, `abartılı genelleme`, `turlama tekniği`, `optik form`, `ayıklamak`, `dayandırmak`) to‘g‘ri kontekstda qo‘llangan",
+          "labelRu": "Верно употреблены не менее 6 целевых терминов урока в точном контексте"
+        },
+        {
+          "id": "tys_04_w_c3",
+          "labelUz": "YEE TYS 1. Oturum vaqt tuzilmasi (60 daq / 40 savol + tanaffussiz Dinleme) aniq aks ettirilgan",
+          "labelRu": "Точно отражена временная структура 1-й сессии YEE TYS (60 мин / 40 вопр. + Dinleme без перерыва)"
+        },
+        {
+          "id": "tys_04_w_c4",
+          "labelUz": "C1 bog‘lovchilari (`bu nedenle`, `çünkü`, `ayrıca`, `ancak`), nuqtali vergul va TDK imlosi xatosiz",
+          "labelRu": "Безошибочные связки C1, точка с запятой и орфография TDK"
+        }
+      ],
+      "explanation": "Namunaviy yo‘riqnoma 156 so‘zdan iborat bo‘lib, TYS 1. Oturum vaqt tuzilmasi, `soru kökü`, `çeldirici seçenek`, `sözcük avcılığı`, `kapsam kayması`, `abartılı genelleme`, `dış bilgi tuzağı`, `ayıklamak`, `dayandırmak`, `turlama tekniği` va `optik form` strategiyalarini C1 akademik aniqlikda jamlagan.",
+      "explanationRu": "Образец руководства объёмом 156 слов объединяет структуру 1-й сессии TYS и все ключевые стратегии чтения с высокой академической точностью уровня C1."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_tys_04_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek nomzod «Ushbu matnda turli ijtimoiy qatlamlarning fikrlari ishonchli manbalarga tayangan puxta abzats qurilishi bilan qiyoslangan» gapida `kesim`, `kaynak` va `kurgu` atamalarini o‘zbekcha soxta do‘stlar bilan adashtirib yozdi. To‘liq to‘g‘ri turkcha variantni tanlang:",
+      "textRu": "Кандидат допустил ложных друзей при переводе слов «слои общества», «источники» и «композиция абзаца». Выберите полностью верный турецкий вариант:",
+      "sentenceWithError": "Bu parçada farklı toplumsal yüklemlerin görüşleri, güvenilir kaynarlara dayanan tutarlı bir paragraf cihazıyla karşılaştırılmıştır.",
+      "options": [
+        "Bu parçada farklı toplumsal kesimlerin görüşleri, güvenilir kaynaklara dayanan tutarlı bir paragraf kurgusuyla karşılaştırılmıştır.",
+        "Bu parçada farklı toplumsal yüklemlerin görüşleri, güvenilir kaynaklara dayanan tutarlı bir paragraf kurgusuyla karşılaştırılmıştır.",
+        "Bu parçada farklı toplumsal kesimlerin görüşleri, güvenilir kaynarlara dayanan tutarlı bir paragraf kurgusuyla karşılaştırılmıştır.",
+        "Bu parçada farklı toplumsal kesimlerin görüşleri, güvenilir kaynaklara dayanan tutarlı bir paragraf cihazıyla karşılaştırılmıştır."
+      ],
+      "correctIndex": 0,
+      "explanation": "1) «ijtimoiy qatlamlar» = `toplumsal kesimler` (`yüklem` — grammatik kesim!); 2) «ishonchli manbalar» = `güvenilir kaynaklar` (`kaynar` — qaynagan/o‘ta issiq!); 3) «abzats qurilishi» = `paragraf kurgusu` (`cihaz` — texnik qurilma!).",
+      "explanationRu": "1) «слои общества» = `toplumsal kesimler` (а не `yüklem`); 2) «источники» = `kaynaklar` (а не `kaynar`); 3) «композиция абзаца» = `paragraf kurgusu` (а не `cihaz`).",
+      "explanations": [
+        "To‘g‘ri! Uchala atama (`toplumsal kesimler`, `güvenilir kaynaklar`, `paragraf kurgusu`) TYS C1 uslubiga 100% mos.",
+        "`yüklem` — grammatik gap kesimi; aholi qatlami uchun `kesim` kerak.",
+        "`kaynar` — qaynoq/qaynab turgan; ilmiy manba uchun `kaynak` kerak.",
+        "`cihaz` — texnik uskuna; matn kompozitsiyasi uchun `kurgu` kerak."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_tys_04_001",
+      "lemma": "çeldirmek",
+      "pos": "fiil",
+      "uz": "chalg‘itmoq, to‘g‘ri javobdan og‘dirmoq (distraktor orqali)",
+      "ru": "сбивать с толку, отвлекать от верного ответа (о дистракторе)",
+      "exampleTr": "Metinde geçen bir sözcüğü aynen tekrarlayan seçenek, dikkatsiz adayı kolayca çeldirebilir.",
+      "exampleUz": "Matnda uchragan so‘zni aynan takrorlaydigan variant e’tiborsiz nomzodni osongina chalg‘itishi mumkin.",
+      "exampleRu": "Вариант, дословно повторяющий слово из текста, легко может сбить с толку невнимательного кандидата.",
+      "topic": "TYS Okuma ilg‘or strategiyasi: distraktor tuzoqlari, paragraf mantiqi va vaqt taqsimoti",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_04_002",
+      "lemma": "çeldirici seçenek",
+      "pos": "tamlama",
+      "uz": "chalg‘ituvchi variant (distraktor)",
+      "ru": "отвлекающий вариант ответа (дистрактор)",
+      "exampleTr": "TYS Okuma sorularında en güçlü çeldirici seçenek, genellikle parçanın yalnızca bir kısmını yansıtır.",
+      "exampleUz": "TYS Okuma savollarida eng kuchli chalg‘ituvchi variant odatda matnning faqat bir qismini aks ettiradi.",
+      "exampleRu": "В заданиях TYS Okuma самый сильный дистрактор обычно отражает лишь часть текста.",
+      "topic": "TYS Okuma ilg‘or strategiyasi: distraktor tuzoqlari, paragraf mantiqi va vaqt taqsimoti",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_04_003",
+      "lemma": "soru kökü",
+      "pos": "tamlama",
+      "uz": "savol o‘zagi (test topshirig‘ining asosiy sharti)",
+      "ru": "формулировка вопроса, основа тестового вопроса",
+      "exampleTr": "Uzun bir parçayı okumaya başlamadan önce soru kökünü incelemek, neyi aradığınızı baştan netleştirir.",
+      "exampleUz": "Uzun matnni o‘qishni boshlashdan oldin savol o‘zagini ko‘zdan kechirish nimani izlayotganingizni avvaldan aniqlashtiradi.",
+      "exampleRu": "Изучение формулировки вопроса до чтения длинного текста сразу проясняет, что именно вы ищете.",
+      "topic": "TYS Okuma ilg‘or strategiyasi: distraktor tuzoqlari, paragraf mantiqi va vaqt taqsimoti",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_04_004",
+      "lemma": "olumsuz soru kökü",
+      "pos": "tamlama",
+      "uz": "inkor shakldagi savol o‘zagi («değinilmemiştir», «çıkarılamaz»)",
+      "ru": "отрицательная формулировка вопроса («не упомянуто», «нельзя вывести»)",
+      "exampleTr": "Olumsuz soru köklerinde önce seçeneklere göz atmak, metinde hangisinin geçmediğini hızla görmenizi sağlar.",
+      "exampleUz": "Inkor shakldagi savol o‘zaklarida avval variantlarga ko‘z yugurtirish matnda qaysi biri uchramasligini tez ilg‘ashingizga yordam beradi.",
+      "exampleRu": "В вопросах с отрицательной формулировкой предварительный просмотр вариантов помогает быстрее заметить, чего нет в тексте.",
+      "topic": "TYS Okuma ilg‘or strategiyasi: distraktor tuzoqlari, paragraf mantiqi va vaqt taqsimoti",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_04_005",
+      "lemma": "asıl vurgulanmak istenen",
+      "pos": "ifade",
+      "uz": "asosiy ta’kidlanmoqchi bo‘lgan fikr (TYS Okuma savol qolipi)",
+      "ru": "главная мысль, которую автор хочет подчеркнуть",
+      "exampleTr": "Parçada örnekler bolca yer alsa da asıl vurgulanmak istenen düşünce son iki cümlede yoğunlaşır.",
+      "exampleUz": "Matnda misollar ko‘p keltirilgan bo‘lsa-da, asosiy ta’kidlanmoqchi bo‘lgan fikr oxirgi ikki gapda jamlanadi.",
+      "exampleRu": "Хотя в отрывке много примеров, главная мысль, которую хочет подчеркнуть автор, сосредоточена в двух последних предложениях.",
+      "topic": "TYS Okuma ilg‘or strategiyasi: distraktor tuzoqlari, paragraf mantiqi va vaqt taqsimoti",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_04_006",
+      "lemma": "ulaşılamaz",
+      "pos": "ifade",
+      "uz": "(xulosaga) kelib bo‘lmaydi, (bu fikrga) yetib bo‘lmaydi",
+      "ru": "нельзя прийти к выводу, не следует из текста",
+      "exampleTr": "Verilen istatistiklerden hareketle kırsal bölgelerdeki okuma alışkanlığına ilişkin kesin bir yargıya ulaşılamaz.",
+      "exampleUz": "Keltirilgan statistik ma’lumotlarga tayanib, qishloq hududlaridagi mutolaa odati borasida qat’iy xulosaga kelib bo‘lmaydi.",
+      "exampleRu": "На основе приведённой статистики нельзя прийти к однозначному выводу о читательских привычках в сельской местности.",
+      "topic": "TYS Okuma ilg‘or strategiyasi: distraktor tuzoqlari, paragraf mantiqi va vaqt taqsimoti",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_04_007",
+      "lemma": "çıkarılamaz",
+      "pos": "ifade",
+      "uz": "xulosa chiqarib bo‘lmaydi (TYS Okuma inkor savol qolipi)",
+      "ru": "нельзя сделать вывод (типовая формулировка TYS Okuma)",
+      "exampleTr": "Bu parçadan, yazarın dijital yayınları basılı kitaplardan bütünüyle üstün gördüğü anlamı çıkarılamaz.",
+      "exampleUz": "Ushbu matndan muallif raqamli nashrlarni bosma kitoblardan butunlay ustun qo‘yadi degan ma’no chiqarib bo‘lmaydi.",
+      "exampleRu": "Из этого отрывка нельзя сделать вывод, что автор считает цифровые издания полностью превосходящими печатные книги.",
+      "topic": "TYS Okuma ilg‘or strategiyasi: distraktor tuzoqlari, paragraf mantiqi va vaqt taqsimoti",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_04_008",
+      "lemma": "yer verilmek",
+      "pos": "fiil",
+      "uz": "o‘rin berilmoq, matnda keltirilmoq (tilga olinmoq)",
+      "ru": "упоминаться, быть представленным в тексте",
+      "exampleTr": "Makalede tarihsel gelişime geniş biçimde yer verilmiş ancak ekonomik maliyetlere değinilmemiştir.",
+      "exampleUz": "Maqolada tarixiy rivojlanishga keng o‘rin berilgan, biroq iqtisodiy xarajatlarga to‘xtalib o‘tilmagan.",
+      "exampleRu": "В статье историческому развитию уделено значительное место, однако экономические издержки не затронуты.",
+      "topic": "TYS Okuma ilg‘or strategiyasi: distraktor tuzoqlari, paragraf mantiqi va vaqt taqsimoti",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_04_009",
+      "lemma": "söz konusu edilmek",
+      "pos": "fiil",
+      "uz": "so‘z yuritilmoq, mavzu qilib ko‘tarilmoq",
+      "ru": "затрагиваться, обсуждаться, упоминаться",
+      "exampleTr": "Paragrafta yerel yönetimlerin sorumluluğu söz konusu edilmekte, bireysel tercihler ise dışarıda bırakılmaktadır.",
+      "exampleUz": "Abzatsda mahalliy boshqaruv organlarining mas’uliyati haqida so‘z yuritilmoqda, shaxsiy tanlovlar esa chetda qoldirilmoqda.",
+      "exampleRu": "В абзаце обсуждается ответственность местных властей, тогда как личный выбор остаётся за скобками.",
+      "topic": "TYS Okuma ilg‘or strategiyasi: distraktor tuzoqlari, paragraf mantiqi va vaqt taqsimoti",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_04_010",
+      "lemma": "altı çizili söz",
+      "pos": "tamlama",
+      "uz": "tagiga chizilgan so‘z yoki ibora (TYS ma’no savoli)",
+      "ru": "подчёркнутое выражение (в тестовом задании)",
+      "exampleTr": "Altı çizili sözün anlamını çözerken sözlük karşılığından çok cümlenin mecazlı bağlamına odaklanmak gerekir.",
+      "exampleUz": "Tagiga chizilgan iboraning ma’nosini aniqlashda lug‘aviy muqobilidan ko‘ra gapning ko‘chma kontekstiga e’tibor qaratish lozim.",
+      "exampleRu": "Определяя значение подчёркнутого выражения, нужно опираться не столько на словарное значение, сколько на переносный контекст предложения.",
+      "topic": "TYS Okuma ilg‘or strategiyasi: distraktor tuzoqlari, paragraf mantiqi va vaqt taqsimoti",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_04_011",
+      "lemma": "anlamca en yakın",
+      "pos": "ifade",
+      "uz": "ma’no jihatidan eng yaqin (parafraz savol qolipi)",
+      "ru": "наиболее близкий по смыслу",
+      "exampleTr": "Numaralanmış cümlelerden hangilerinin anlamca en yakın olduğunu bulmak için özne ve yüklem ilişkisini karşılaştırın.",
+      "exampleUz": "Raqamlangan gaplardan qaysilari ma’no jihatidan eng yaqin ekanini topish uchun ega va kesim munosabatini qiyoslang.",
+      "exampleRu": "Чтобы найти наиболее близкие по смыслу предложения среди пронумерованных, сопоставьте отношения подлежащего и сказуемого.",
+      "topic": "TYS Okuma ilg‘or strategiyasi: distraktor tuzoqlari, paragraf mantiqi va vaqt taqsimoti",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_04_012",
+      "lemma": "düşüncenin akışına göre",
+      "pos": "ifade",
+      "uz": "fikr oqimiga ko‘ra (gapni to‘ldirish savol qolipi)",
+      "ru": "согласно ходу мысли, по логике изложения",
+      "exampleTr": "Düşüncenin akışına göre boş bırakılan yere, önceki cümledeki itirazı gerekçelendiren bir ifade getirilmelidir.",
+      "exampleUz": "Fikr oqimiga ko‘ra bo‘sh qoldirilgan o‘ringa oldingi gapdagi e’tirozni asoslaydigan ifoda qo‘yilishi kerak.",
+      "exampleRu": "По логике изложения на место пропуска необходимо поставить фразу, обосновывающую возражение из предыдущего предложения.",
+      "topic": "TYS Okuma ilg‘or strategiyasi: distraktor tuzoqlari, paragraf mantiqi va vaqt taqsimoti",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_04_013",
+      "lemma": "akışı bozan cümle",
+      "pos": "tamlama",
+      "uz": "mantiqiy oqimni buzuvchi gap (TYS paragraf savol turi)",
+      "ru": "предложение, нарушающее логику изложения",
+      "exampleTr": "Akışı bozan cümle, çoğu zaman ana konuyla aynı alana ait olsa da konunun farklı bir yönüne sapar.",
+      "exampleUz": "Mantiqiy oqimni buzuvchi gap ko‘pincha asosiy mavzu bilan bir sohaga tegishli bo‘lsa-da, mavzuning boshqa tomoniga og‘ib ketadi.",
+      "exampleRu": "Предложение, нарушающее логику изложения, часто относится к той же тематической области, но уводит к другому аспекту темы.",
+      "topic": "TYS Okuma ilg‘or strategiyasi: distraktor tuzoqlari, paragraf mantiqi va vaqt taqsimoti",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_04_014",
+      "lemma": "paragraf bölme",
+      "pos": "tamlama",
+      "uz": "abzatsni ikkiga ajratish (mavzu o‘zgarish nuqtasini aniqlash)",
+      "ru": "деление текста на абзацы (поиск границы смены микротемы)",
+      "exampleTr": "Paragraf bölme sorularında ikinci paragrafın ilk cümlesi, kendisinden önceki cümleye işaret eden zamirlerle başlamaz.",
+      "exampleUz": "Abzatsni ikkiga ajratish savollarida ikkinchi abzatsning birinchi gapi o‘zidan oldingi gapga ishora qiluvchi olmoshlar bilan boshlanmaydi.",
+      "exampleRu": "В заданиях на деление на абзацы первое предложение второго абзаца не начинается с местоимений, отсылающих к предыдущей фразе.",
+      "topic": "TYS Okuma ilg‘or strategiyasi: distraktor tuzoqlari, paragraf mantiqi va vaqt taqsimoti",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_04_015",
+      "lemma": "paragraf kurgusu",
+      "pos": "tamlama",
+      "uz": "abzats qurilishi, kompozitsion tuzilmasi",
+      "ru": "композиция абзаца, логическое построение абзаца",
+      "exampleTr": "Paragraf kurgusunu çözebilen bir aday, uzun metinlerde dahi yazarın hangi noktada karşı sav sunduğunu hemen yakalar.",
+      "exampleUz": "Abzats qurilishini tahlil qila oladigan nomzod uzun matnlarda ham muallif qaysi nuqtada qarshi dalil keltirganini darhol ilg‘aydi.",
+      "exampleRu": "Кандидат, понимающий композицию абзаца, даже в длинных текстах мгновенно замечает, где автор вводит контраргумент.",
+      "topic": "TYS Okuma ilg‘or strategiyasi: distraktor tuzoqlari, paragraf mantiqi va vaqt taqsimoti",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_04_016",
+      "lemma": "abartılı genelleme",
+      "pos": "tamlama",
+      "uz": "bo‘rttirilgan umumlashtirish (keskin so‘zli distraktor tuzog‘i)",
+      "ru": "чрезмерное обобщение (ловушка дистрактора)",
+      "exampleTr": "Metin \"bazı araştırmacılar\" ifadesini kullanırken seçenekte \"tüm bilim dünyası\" geçmesi tipik bir abartılı genellemedir.",
+      "exampleUz": "Matnda ba’zi tadqiqotchilar haqida so‘z borar ekan, variantda butun ilm olami iborasining kelishi tipik bo‘rttirilgan umumlashtirishdir.",
+      "exampleRu": "Когда в тексте говорится о некоторых исследователях, а в варианте — обо всём научном мире, это типичное чрезмерное обобщение.",
+      "topic": "TYS Okuma ilg‘or strategiyasi: distraktor tuzoqlari, paragraf mantiqi va vaqt taqsimoti",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_04_017",
+      "lemma": "kapsam kayması",
+      "pos": "tamlama",
+      "uz": "qamrov siljishi (matn chegarasini kengaytirish yoki toraytirish tuzog‘i)",
+      "ru": "смещение объёма понятия (расширение или сужение рамок текста)",
+      "exampleTr": "Yalnızca kent merkezini ele alan bir raporu tüm ülkeye mal etmek, TYS çeldiricilerinde sık kullanılan bir kapsam kaymasıdır.",
+      "exampleUz": "Faqat shahar markazini o‘rgangan hisobotni butun mamlakatga tatbiq etish TYS distraktorlarida ko‘p uchraydigan qamrov siljishidir.",
+      "exampleRu": "Перенос выводов отчёта, касающегося только центра города, на всю страну — частый приём смещения объёма в дистракторах TYS.",
+      "topic": "TYS Okuma ilg‘or strategiyasi: distraktor tuzoqlari, paragraf mantiqi va vaqt taqsimoti",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_04_018",
+      "lemma": "kısmi doğruluk tuzağı",
+      "pos": "tamlama",
+      "uz": "qisman to‘g‘rilik tuzog‘i (boshlanishi to‘g‘ri, yakuni xato variant)",
+      "ru": "ловушка частичной истинности (верная первая часть, неверная вторая)",
+      "exampleTr": "Seçeneğin ilk yarısı metinle tamamen uyuşup ikinci yarısı çarpıtıldığında kısmi doğruluk tuzağına düşmek çok kolaydır.",
+      "exampleUz": "Variantning birinchi yarmi matnga to‘liq mos kelib, ikkinchi yarmi buzib ko‘rsatilganda qisman to‘g‘rilik tuzog‘iga tushish juda oson.",
+      "exampleRu": "Когда первая половина варианта полностью совпадает с текстом, а вторая искажена, очень легко попасться в ловушку частичной истинности.",
+      "topic": "TYS Okuma ilg‘or strategiyasi: distraktor tuzoqlari, paragraf mantiqi va vaqt taqsimoti",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_04_019",
+      "lemma": "dış bilgi tuzağı",
+      "pos": "tamlama",
+      "uz": "tashqi bilim tuzog‘i (matnda yo‘q, ammo hayotda to‘g‘ri ma’lumot)",
+      "ru": "ловушка фоновых знаний (факт верный в жизни, но отсутствующий в тексте)",
+      "exampleTr": "Genel kültür açısından doğru olan bir önerme parçada desteklenmiyorsa dış bilgi tuzağı olarak elenmelidir.",
+      "exampleUz": "Umumiy dunyoqarash jihatidan to‘g‘ri bo‘lgan fikr matnda tasdiqlanmagan bo‘lsa, tashqi bilim tuzog‘i sifatida chiqarib tashlanishi kerak.",
+      "exampleRu": "Если утверждение верно с точки зрения общих знаний, но не подтверждено отрывком, его следует отбросить как ловушку фоновых знаний.",
+      "topic": "TYS Okuma ilg‘or strategiyasi: distraktor tuzoqlari, paragraf mantiqi va vaqt taqsimoti",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_04_020",
+      "lemma": "sözcük avcılığı",
+      "pos": "tamlama",
+      "uz": "so‘z ovchiligi (ma’noni emas, faqat bir xil so‘zni qidirish xatosi)",
+      "ru": "«охота за словами» (механический поиск совпадений слов без понимания смысла)",
+      "exampleTr": "Sözcük avcılığı yapmak yerine metindeki yargının hangi eş anlamlı yapıyla yeniden kurulduğuna bakmak gerekir.",
+      "exampleUz": "So‘z ovchiligi bilan shug‘ullanish o‘rniga matndagi fikr qaysi ma’nodosh tuzilma orqali qayta ifodalanganiga qarash kerak.",
+      "exampleRu": "Вместо механического поиска знакомых слов нужно смотреть, какой синонимичной конструкцией перефразирована мысль текста.",
+      "topic": "TYS Okuma ilg‘or strategiyasi: distraktor tuzoqlari, paragraf mantiqi va vaqt taqsimoti",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_04_021",
+      "lemma": "saltık",
+      "pos": "sıfat",
+      "uz": "mutlaq, hech qanday istisnosiz (keskin distraktor belgisi)",
+      "ru": "абсолютный, безоговорочный",
+      "exampleTr": "Akademik metinler nadiren saltık doğrular öne sürer; bu yüzden kesinlik bildiren seçenekler kuşkulu karşılanmalıdır.",
+      "exampleUz": "Ilmiy matnlar kamdan-kam hollarda mutlaq haqiqatlarni ilgari suradi; shu sababli qat’iylik bildiruvchi variantlarga shubha bilan qarash lozim.",
+      "exampleRu": "Академические тексты редко утверждают абсолютные истины, поэтому категоричные варианты должны вызывать подозрение.",
+      "topic": "TYS Okuma ilg‘or strategiyasi: distraktor tuzoqlari, paragraf mantiqi va vaqt taqsimoti",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_04_022",
+      "lemma": "bütünlüklü",
+      "pos": "sıfat",
+      "uz": "yaxlit, bir butun, tizimli",
+      "ru": "целостный, комплексный, системный",
+      "exampleTr": "Ana düşünceyi doğru seçebilmek için tek bir cümleye takılmak yerine metne bütünlüklü bir gözle bakmalısınız.",
+      "exampleUz": "Asosiy g‘oyani to‘g‘ri tanlash uchun bitta gapga yopishib qolmay, matnga yaxlit nazar bilan qarashingiz kerak.",
+      "exampleRu": "Чтобы верно выбрать главную мысль, нужно смотреть на текст целостно, а не цепляться за одно предложение.",
+      "topic": "TYS Okuma ilg‘or strategiyasi: distraktor tuzoqlari, paragraf mantiqi va vaqt taqsimoti",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_04_023",
+      "lemma": "bağdaştırmak",
+      "pos": "fiil",
+      "uz": "uyg‘unlashtirmoq, bir-biriga muvofiqlashtirmoq",
+      "ru": "согласовывать, совмещать, примирять",
+      "exampleTr": "Yazar, geleneksel zanaat anlayışıyla çağdaş tasarım ilkelerini aynı çerçevede bağdaştırmaya çalışıyor.",
+      "exampleUz": "Muallif an’anaviy hunarmandchilik qarashi bilan zamonaviy dizayn tamoyillarini bir doirada uyg‘unlashtirishga intilmoqda.",
+      "exampleRu": "Автор стремится совместить в единых рамках традиционный подход к ремеслу и принципы современного дизайна.",
+      "topic": "TYS Okuma ilg‘or strategiyasi: distraktor tuzoqlari, paragraf mantiqi va vaqt taqsimoti",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_04_024",
+      "lemma": "ayıklamak",
+      "pos": "fiil",
+      "uz": "saralab chiqarmoq, noto‘g‘ri variantlarni elakdan o‘tkazib tashlamoq",
+      "ru": "отсеивать, отбирать, очищать от лишнего",
+      "exampleTr": "Zor bir paragraf sorusunda önce metinle açıkça çelişen iki seçeneği ayıklamak, doğru cevaba ulaşma şansını ikiye katlar.",
+      "exampleUz": "Qiyin abzats savolida avval matnga ochiq zid bo‘lgan ikkita variantni saralab tashlash to‘g‘ri javobni topish imkoniyatini ikki baravar oshiradi.",
+      "exampleRu": "В сложном вопросе по абзацу предварительное отсеивание двух явно противоречащих тексту вариантов удваивает шанс найти верный ответ.",
+      "topic": "TYS Okuma ilg‘or strategiyasi: distraktor tuzoqlari, paragraf mantiqi va vaqt taqsimoti",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_04_025",
+      "lemma": "dayandırmak",
+      "pos": "fiil",
+      "uz": "asoslamoq, (matndagi aniq dalilga) tayantirmoq",
+      "ru": "основывать, опирать (вывод на конкретный аргумент)",
+      "exampleTr": "Seçtiğiniz her yanıtı kişisel yorumunuza değil, parçadaki somut bir ipucuna dayandırmanız gerekir.",
+      "exampleUz": "Tanlagan har bir javobingizni shaxsiy talqiningizga emas, matndagi aniq bir ishoraga asoslashingiz zarur.",
+      "exampleRu": "Каждый выбранный ответ необходимо основывать не на личной трактовке, а на конкретной текстовой опоре.",
+      "topic": "TYS Okuma ilg‘or strategiyasi: distraktor tuzoqlari, paragraf mantiqi va vaqt taqsimoti",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_04_026",
+      "lemma": "büyük ölçüde",
+      "pos": "ifade",
+      "uz": "katta darajada, aksariyat qismida (ehtiyotkor C1 me’yorlovchisi)",
+      "ru": "в значительной степени, по большей части",
+      "exampleTr": "Okuma bölümündeki başarı, yalnızca sözcük bilgisine değil, büyük ölçüde paragraf mantığını hızla kavramaya bağlıdır.",
+      "exampleUz": "Okuma bo‘limidagi muvaffaqiyat nafaqat so‘z boyligiga, balki katta darajada abzats mantiqini tez anglashga ham bog‘liq.",
+      "exampleRu": "Успех в секции Okuma зависит не только от словарного запаса, но в значительной степени от быстрого понимания логики абзаца.",
+      "topic": "TYS Okuma ilg‘or strategiyasi: distraktor tuzoqlari, paragraf mantiqi va vaqt taqsimoti",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_04_027",
+      "lemma": "turlama tekniği",
+      "pos": "tamlama",
+      "uz": "aylanma yechish usuli (qiyin savolni keyinga qoldirib vaqt yutish)",
+      "ru": "техника прохода в два круга (пропуск трудных заданий с возвратом)",
+      "exampleTr": "Altmış dakikada kırk soruyu yetiştirmenin en güvenli yolu, takıldığınız soruyu işaretleyip turlama tekniğini uygulamaktır.",
+      "exampleUz": "Oltmish daqiqada qirq savolga ulgurishning eng ishonchli yo‘li — qiynalgan savolni belgilab qo‘yib, aylanma yechish usulini qo‘llashdir.",
+      "exampleRu": "Самый надёжный способ успеть решить сорок вопросов за шестьдесят минут — отметить трудный вопрос и применить технику двух кругов.",
+      "topic": "TYS Okuma ilg‘or strategiyasi: distraktor tuzoqlari, paragraf mantiqi va vaqt taqsimoti",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_04_028",
+      "lemma": "zaman bütçelemesi",
+      "pos": "tamlama",
+      "uz": "vaqt taqsimoti, vaqt budjetini rejalashtirish",
+      "ru": "бюджетирование времени, распределение временного лимита",
+      "exampleTr": "Gerçekçi bir zaman bütçelemesi yapmayan adaylar, son on soruyu telaş içinde rastgele işaretlemek zorunda kalıyor.",
+      "exampleUz": "Oqilona vaqt taqsimoti qilmagan nomzodlar oxirgi o‘n savolni shoshilib, tavakkal belgilashga majbur bo‘lmoqda.",
+      "exampleRu": "Кандидаты, не спланировавшие реалистичное распределение времени, вынуждены в спешке наугад отмечать последние десять вопросов.",
+      "topic": "TYS Okuma ilg‘or strategiyasi: distraktor tuzoqlari, paragraf mantiqi va vaqt taqsimoti",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_04_029",
+      "lemma": "optik form",
+      "pos": "tamlama",
+      "uz": "optik javob varaqasi",
+      "ru": "оптический бланк ответов",
+      "exampleTr": "Kaydırma hatası yaşamamak için yanıtları her sayfanın sonunda optik forma aktarmak, son dakikaya bırakmaktan çok daha güvenlidir.",
+      "exampleUz": "Qator adashtirish xatosiga yo‘l qo‘ymaslik uchun javoblarni har sahifa yakunida optik varaqaga ko‘chirish oxirgi daqiqaga qoldirishdan ancha xavfsiz.",
+      "exampleRu": "Чтобы избежать смещения строк, гораздо безопаснее переносить ответы на оптический бланк в конце каждой страницы, а не в последнюю минуту.",
+      "topic": "TYS Okuma ilg‘or strategiyasi: distraktor tuzoqlari, paragraf mantiqi va vaqt taqsimoti",
+      "cefrLevel": "C1"
+    },
+    {
+      "id": "vb_tr_tys_04_030",
+      "lemma": "püf noktası",
+      "pos": "deyim",
+      "uz": "eng nozik jihat, hal qiluvchi sir (kalit nuqta)",
+      "ru": "тонкость, ключевой секрет, главная хитрость",
+      "exampleTr": "Cümle yerleştirme sorularının püf noktası, eklenecek cümledeki bağlantı ögelerini önceki ve sonraki cümleyle eşleştirmektir.",
+      "exampleUz": "Gap joylashtirish savollarining eng nozik jihati — qo‘yiladigan gapdagi bog‘lovchi unsurlarni oldingi va keyingi gaplar bilan moslashtirishdir.",
+      "exampleRu": "Ключевой секрет заданий на вставку предложения — согласовать связующие элементы вставляемой фразы с предыдущим и следующим предложениями.",
+      "topic": "TYS Okuma ilg‘or strategiyasi: distraktor tuzoqlari, paragraf mantiqi va vaqt taqsimoti",
+      "cefrLevel": "C1"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_tys_04_1",
+      "front": "Çeldirici seçenek",
+      "ipa": "[çel-di-ri-Cİ se-çe-nek]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Chalg‘ituvchi variant (distraktor — testda to‘g‘ri javobga o‘xshatib qo‘yilgan xato variant)",
+      "backRu": "Отвлекающий вариант ответа (дистрактор)",
+      "example": "TYS Okuma sorularında en güçlü çeldirici seçenek, genellikle parçanın yalnızca bir kısmını yansıtır.",
+      "exampleUz": "TYS Okuma savollarida eng kuchli chalg‘ituvchi variant odatda matnning faqat bir qismini aks ettiradi.",
+      "exampleRu": "В заданиях TYS Okuma самый сильный дистрактор обычно отражает лишь часть текста."
+    },
+    {
+      "id": "fc_tr_tys_04_2",
+      "front": "Olumsuz soru kökü",
+      "ipa": "[o-lum-SUZ so-ru kö-kü]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Inkor shakldagi savol o‘zagi («değinilmemiştir», «çıkarılamaz», «ulaşılamaz»)",
+      "backRu": "Отрицательная формулировка вопроса («не упомянуто», «нельзя вывести»)",
+      "example": "Olumsuz soru köklerinde önce seçeneklere göz atmak, metinde hangisinin geçmediğini hızla görmenizi sağlar.",
+      "exampleUz": "Inkor shakldagi savol o‘zaklarida avval variantlarga ko‘z yugurtirish matnda qaysi biri uchramasligini tez ilg‘ashingizga yordam beradi.",
+      "exampleRu": "В вопросах с отрицательной формулировкой предварительный просмотр вариантов помогает быстрее заметить, чего нет в тексте."
+    },
+    {
+      "id": "fc_tr_tys_04_3",
+      "front": "Akışı bozan cümle",
+      "ipa": "[a-kı-ŞI bo-zan cüm-le]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Mantiqiy oqimni buzuvchi gap (TYS paragraf kompozitsiyasi savol turi)",
+      "backRu": "Предложение, нарушающее логику изложения",
+      "example": "Akışı bozan cümle, çoğu zaman ana konuyla aynı alana ait olsa da konunun farklı bir yönüne sapar.",
+      "exampleUz": "Mantiqiy oqimni buzuvchi gap ko‘pincha asosiy mavzu bilan bir sohaga tegishli bo‘lsa-da, mavzuning boshqa tomoniga og‘ib ketadi.",
+      "exampleRu": "Предложение, нарушающее логику изложения, часто относится к той же тематической области, но уводит к другому аспекту темы."
+    },
+    {
+      "id": "fc_tr_tys_04_4",
+      "front": "Kapsam kayması",
+      "ipa": "[kap-SAM kay-ma-sı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Qamrov siljishi (matn chegarasini asossiz kengaytirish yoki toraytirish distraktor tuzog‘i)",
+      "backRu": "Смещение объёма понятия (расширение или сужение рамок текста)",
+      "example": "Yalnızca kent merkezini ele alan bir raporu tüm ülkeye mal etmek, TYS çeldiricilerinde sık kullanılan bir kapsam kaymasıdır.",
+      "exampleUz": "Faqat shahar markazini o‘rgangan hisobotni butun mamlakatga tatbiq etish TYS distraktorlarida ko‘p uchraydigan qamrov siljishidir.",
+      "exampleRu": "Перенос выводов отчёта, касающегося только центра города, на всю страну — частый приём смещения объёма в дистракторах TYS."
+    },
+    {
+      "id": "fc_tr_tys_04_5",
+      "front": "Kısmi doğruluk tuzağı",
+      "ipa": "[kıs-Mİ do:-ru-luk tu-za-ı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Qisman to‘g‘rilik tuzog‘i (boshlanishi matnga mos, yakuni buzilgan chalg‘ituvchi variant)",
+      "backRu": "Ловушка частичной истинности (верная первая часть, неверная вторая)",
+      "example": "Seçeneğin ilk yarısı metinle tamamen uyuşup ikinci yarısı çarpıtıldığında kısmi doğruluk tuzağına düşmek çok kolaydır.",
+      "exampleUz": "Variantning birinchi yarmi matnga to‘liq mos kelib, ikkinchi yarmi buzib ko‘rsatilganda qisman to‘g‘rilik tuzog‘iga tushish juda oson.",
+      "exampleRu": "Когда первая половина варианта полностью совпадает с текстом, а вторая искажена, очень легко попасться в ловушку частичной истинности."
+    },
+    {
+      "id": "fc_tr_tys_04_6",
+      "front": "Ayıklamak",
+      "ipa": "[a-yık-la-MAK]",
+      "partOfSpeech": "fiil",
+      "backUz": "Saralab chiqarmoq, matnga zid variantlarni elakdan o‘tkazib tashlamoq",
+      "backRu": "Отсеивать, отбирать, очищать от лишнего",
+      "example": "Zor bir paragraf sorusunda önce metinle açıkça çelişen iki seçeneği ayıklamak, doğru cevaba ulaşma şansını ikiye katlar.",
+      "exampleUz": "Qiyin abzats savolida avval matnga ochiq zid bo‘lgan ikkita variantni saralab tashlash to‘g‘ri javobni topish imkoniyatini ikki baravar oshiradi.",
+      "exampleRu": "В сложном вопросе по абзацу предварительное отсеивание двух явно противоречащих тексту вариантов удваивает шанс найти верный ответ."
+    },
+    {
+      "id": "fc_tr_tys_04_7",
+      "front": "Saltık",
+      "ipa": "[sal-TIK]",
+      "partOfSpeech": "sıfat",
+      "backUz": "Mutlaq, hech qanday istisnosiz (keskin distraktor belgisi)",
+      "backRu": "Абсолютный, безоговорочный",
+      "example": "Akademik metinler nadiren saltık doğrular öne sürer; bu yüzden kesinlik bildiren seçenekler kuşkulu karşılanmalıdır.",
+      "exampleUz": "Ilmiy matnlar kamdan-kam hollarda mutlaq haqiqatlarni ilgari suradi; shu sababli qat’iylik bildiruvchi variantlarga shubha bilan qarash lozim.",
+      "exampleRu": "Академические тексты редко утверждают абсолютные истины, поэтому категоричные варианты должны вызывать подозрение."
+    },
+    {
+      "id": "fc_tr_tys_04_8",
+      "front": "Turlama tekniği",
+      "ipa": "[tur-la-MA tek-ni-i]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Aylanma yechish usuli (90 soniyadan oshgan qiyin savolni keyinga qoldirib vaqt yutish)",
+      "backRu": "Техника прохода в два круга (пропуск трудных заданий с возвратом)",
+      "example": "Altmış dakikada kırk soruyu yetiştirmenin en güvenli yolu, takıldığınız soruyu işaretleyip turlama tekniğini uygulamaktır.",
+      "exampleUz": "Oltmish daqiqada qirq savolga ulgurishning eng ishonchli yo‘li — qiynalgan savolni belgilab qo‘yib, aylanma yechish usulini qo‘llashdir.",
+      "exampleRu": "Самый надёжный способ успеть решить сорок вопросов за шестьдесят минут — отметить трудный вопрос и применить технику двух кругов."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_tys_04_m1",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "TYS Okuma amaliyoti (`akışı bozan cümle`): Quyidagi raqamlangan abzatsda qaysi gap fikrning mantiqiy oqimini buzmoqda?\n«(I) Büyük kentlerde sesli kitap kullanımı son beş yılda özellikle toplu taşıma yolcuları arasında belirgin biçimde yaygınlaştı. (II) Uzun yolculuk sürelerini verimli değerlendirmek isteyen okurlar, basılı kitap taşımak yerine kulaklık aracılığıyla edebiyat eserlerine erişmeyi tercih ediyor. (III) Sesli kitapların profesyonel tiyatro sanatçıları tarafından seslendirilmesi de bu ilginin artmasında önemli pay sahibi oluyor. (IV) Türkiye'de ilk matbaanın on sekizinci yüzyılda kurulması basılı yayın tarihinin dönüm noktalarından biridir. (V) Buna karşın kimi araştırmacılar, yalnızca dinlemeye dayalı okumanın karmaşık akademik metinlerde derin çözümlemeyi güçleştirebildiğine dikkat çekiyor.»",
+      "textRu": "Практика TYS Okuma (`akışı bozan cümle`): какое предложение в пронумерованном абзаце нарушает логику изложения?",
+      "options": [
+        "(II) — chunki u yo‘lovchilarning quloqchin orqali kitob tinglash sababini tushuntiradi",
+        "(III) — chunki u teatr aktyorlari ovozlashtirishining ta’sirini keltiradi",
+        "(IV) — chunki u zamonaviy audiokitob odatlari oqimini uzib, XVIII asr matbaa tarixiga og‘ib ketadi; uni chiqarganda (III) va (V) bir-biriga mukammal ulanadi",
+        "(V) — chunki u «Buna karşın» bog‘lovchisi bilan qarama-qarshi tadqiqot natijasini kiritadi"
+      ],
+      "correctIndex": 2,
+      "explanation": "(I), (II), (III) va (V) gaplar zamonaviy audiokitoblarning ommalashuvi va cheklovlari haqida yaxlit zanjir hosil qiladi. (IV) gap XVIII asr bosmaxona tarixiga sakrab mavzu o‘qini uzadi; uni olib tashlasangiz (III) dagi qiziqish o‘sishiga (V) dagi «Buna karşın» tabiiy qarshi fikr bo‘lib ulanadi.",
+      "explanationRu": "Предложения (I)–(III) и (V) посвящены современным аудиокнигам, а (IV) уводит в историю книгопечатания XVIII века; при его удалении (V) с «Buna karşın» идеально стыкуется с (III).",
+      "explanations": [
+        "(II) gap (I) gapdagi jamoat transporti yo‘lovchilari odatini bevosita izohlaydi.",
+        "(III) gap «bu ilginin artmasında» iborasi bilan (II) gapga mahkam bog‘langan.",
+        "To‘g‘ri! (IV) gap `akışı bozan cümle` bo‘lib, olib tashlanganda (III) → (V) mantiqiy ko‘prigi tiklanadi.",
+        "(V) gap audiokitoblarga bo‘lgan qiziqishga («Buna karşın») ehtiyotkor ilmiy muvozanat kiritadi."
+      ]
+    },
+    {
+      "id": "q_tr_tys_04_m2",
+      "skillDomain": "reading",
+      "questionType": "word_match",
+      "difficulty": "hard",
+      "text": "TYS Okuma dagi to‘rtta distraktor tuzog‘ini ularning aniq ta’riflari bilan juftlang:",
+      "textRu": "Соотнесите четыре ловушки дистракторов TYS Okuma с их точными определениями:",
+      "matchPairs": [
+        {
+          "left": "Abartılı genelleme",
+          "right": "Matndagi ehtiyotkor bahoni «tümü, her zaman, saltık» kabi keskin hukmga aylantirish"
+        },
+        {
+          "left": "Kapsam kayması",
+          "right": "Faqat bir hudud yoki qatlamga oid xulosani butun mamlakatga yoyish (yoki asossiz toraytirish)"
+        },
+        {
+          "left": "Kısmi doğruluk tuzağı",
+          "right": "Variantning birinchi yarmini matnga mos berib, ikkinchi yarmida ma’noni buzib ko‘rsatish"
+        },
+        {
+          "left": "Dış bilgi tuzağı",
+          "right": "Real hayotda to‘g‘ri bo‘lsa ham oldingizdagi matnda umuman tilga olinmagan faktni kiritish"
+        }
+      ],
+      "explanation": "To‘rtala distraktor mexanizmini nomma-nom ajrata olish TYS Okuma da noto‘g‘ri variantlarni soniyalar ichida `ayıklamak` imkonini beradi.",
+      "explanationRu": "Точное различение всех четырёх механизмов дистракторов позволяет за секунды отсеивать неверные варианты в TYS Okuma."
+    },
+    {
+      "id": "q_tr_tys_04_m3",
+      "skillDomain": "reading",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Aday: Paragraf bölme sorularında iki paragrafın sınırını bulmakta zorlanıyorum, ayrıca altmış dakikanın sonunda optik formda kaydırma yapmaktan çekiniyorum. Ne önerirsiniz?",
+        "TYS Danışmanı: ___"
+      ],
+      "difficulty": "hard",
+      "text": "TYS maslahatchisining `paragraf bölme`, `turlama tekniği` va `optik form` qoidalariga 100% mos javobini tanlang:",
+      "textRu": "Выберите ответ консультанта TYS, полностью соответствующий правилам `paragraf bölme`, `turlama tekniği` и `optik form`:",
+      "options": [
+        "İkinci paragrafı mutlaka «oysa» ya da «bu nedenle» bağlacıyla başlayan cümleden bölün; optik formu ise altmışıncı dakikada topluca doldurun.",
+        "Paragraf bölmede konunun farklı bir yönüne geçen ve önceki cümleye işaret eden zamirlerle başlamayan bağımsız giriş cümlesini arayın; zaman yönetiminde ise turlama tekniğini kullanıp yanıtları her sayfanın sonunda optik forma aktarın.",
+        "Zor sorularda beş dakika bekleyip emin olmadan asla sonraki sayfaya geçmeyin; zaten Dinleme öncesinde uzun bir mola veriliyor.",
+        "Paragraf bölme sorularında yalnızca en kısa cümleyi seçmek ve seçeneklerdeki kelimeleri metinle bire bir eşleştirmek yeterlidir."
+      ],
+      "correctIndex": 1,
+      "explanation": "Yangi abzats oldingi gapga bog‘liq bo‘lmagan mustaqil kirish gapi bilan boshlanadi; vaqtni tejash va qator adashtirmaslik uchun esa `turlama tekniği` hamda har sahifa yakunida `optik form` ga ko‘chirish qo‘llanadi.",
+      "explanationRu": "Новый абзац начинается с самостоятельной фразы без отсылочных местоимений; для экономии времени и защиты от смещения строк применяются `turlama tekniği` и постраничный перенос на `optik form`.",
+      "explanations": [
+        "«Oysa / bu nedenle» bilan boshlangan gap oldingi gapning davomi bo‘lib, yangi abzats boshi bo‘la olmaydi; oxirgi daqiqada ko‘chirish esa qator siljishi xavfini oshiradi.",
+        "To‘g‘ri! Ham `paragraf bölme` mezoni, ham `turlama tekniği` + sahifama-sahifa `optik form` strategiyasi benuqson berilgan.",
+        "Bitta savolda 5 daqiqa qolib ketish 40 savolga ulgurmaslikka olib keladi va Okuma–Dinleme o‘rtasida tanaffus yo‘q.",
+        "Gap uzunligi mezon emas, so‘zma-so‘z qidirish esa `sözcük avcılığı` tuzog‘idir."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_tys_04_reinf",
+    "skillDomain": "reading",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Mustahkamlash: Matnda «Pilot ilçelerde yaygınlaştırılan bisiklet yolları, kısa mesafeli araç trafiğini büyük ölçüde azaltmıştır» deyilgan. Qaysi variant ham `kapsam kayması`, ham `abartılı genelleme` (keskin `saltık` hukm) tuzog‘iga tushgan?",
+    "textRu": "Закрепление: в тексте сказано «Pilot ilçelerde yaygınlaştırılan bisiklet yolları, kısa mesafeli araç trafiğini büyük ölçüde azaltmıştır». Какой вариант попадает одновременно в ловушки `kapsam kayması` и `abartılı genelleme`?",
+    "options": [
+      "Bisiklet yolları, uygulandığı pilot bölgelerde kısa mesafeli taşıt yoğunluğunun düşmesinde önemli rol oynamıştır.",
+      "Bisiklet yolları, ülkenin tüm kentlerinde her türlü trafik sorununu kesinlikle ve tamamen ortadan kaldırmıştır.",
+      "Araştırmaya göre kısa mesafeli ulaşımda bisiklet altyapısının kayda değer bir etkisi gözlenmektedir.",
+      "Pilot ilçelerdeki ulaşım düzenlemesi, kısa yolculuklarda otomobil kullanımını belirgin biçimde geriletmiştir."
+    ],
+    "correctIndex": 1,
+    "explanation": "Matn faqat «pilot ilçeler» va «kısa mesafeli trafik» haqida «büyük ölçüde azaltmıştır» deydi. To‘g‘ri variant buni «ülkenin tüm kentlerinde» (`kapsam kayması`) va «her türlü trafik sorununu kesinlikle ve tamamen» (`abartılı genelleme` / `saltık`) darajasiga bo‘rttirib yuborgan!",
+    "explanationRu": "Текст ограничен пилотными районами, короткими поездками и сдержанным «büyük ölçüde»; верный вариант незаконно расширяет его на все города страны (`kapsam kayması`) и абсолютизирует до «kesinlikle ve tamamen» (`abartılı genelleme`).",
+    "explanations": [
+      "Bu matnning «pilot bölgeler» va «önemli rol» bilan berilgan aniq parafrazidir.",
+      "To‘g‘ri! Ham «ülkenin tüm kentlerinde» (`kapsam kayması`), ham «kesinlikle ve tamamen» (`abartılı genelleme`) tuzog‘i yaqqol ko‘rinib turibdi.",
+      "«Kısa mesafeli» va «kayda değer etki» matndagi ehtiyotkor chegarani saqlagan.",
+      "«Belirgin biçimde geriletmiştir» — «büyük ölçüde azaltmıştır» ning aniq ma’nodoshidir."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "kesim",
+      "turkishMeaningUz": "jamiyat qatlami, aholi guruhi yoki tarmoq (`genç kesim`, `kırsal kesim`; grammatik kesim esa `yüklem`)",
+      "turkishMeaningRu": "слой общества, социальная группа, сектор (а грамматическое сказуемое — `yüklem`)",
+      "uzbekLookalike": "kesim",
+      "uzbekMeaning": "gapning grammatik kesimi (predikat — TR: `yüklem`)",
+      "exampleTr": "Raporda özellikle dar gelirli kesimlerin ulaşım giderleri ayrıntılı biçimde incelenmiştir."
+    },
+    {
+      "turkish": "kurgu",
+      "turkishMeaningUz": "matn yoki abzatsning mantiqiy tuzilishi, kompozitsiyasi (`paragraf kurgusu`, `roman kurgusu`)",
+      "turkishMeaningRu": "композиция, логическое построение текста или сюжета",
+      "uzbekLookalike": "qurilma / qurgu",
+      "uzbekMeaning": "texnik uskuna, mexanizm yoki apparat (TR: `cihaz / düzenek`)",
+      "exampleTr": "Paragraf kurgusunu hızla çözümleyen adaylar, akışı bozan cümle sorularında yüksek başarı gösterir."
+    },
+    {
+      "turkish": "kaynak",
+      "turkishMeaningUz": "ilmiy manba, dalil asosi, resurs (`güvenilir kaynak`, `su kaynakları`)",
+      "turkishMeaningRu": "источник, ресурс, первоисточник",
+      "uzbekLookalike": "qaynoq",
+      "uzbekMeaning": "o‘ta issiq, qaynab turgan (TR: `kaynar / çok sıcak`)",
+      "exampleTr": "Metindeki her savın hangi bilimsel kaynağa dayandırıldığı dikkatle kontrol edilmelidir."
+    }
+  ],
+  "coversAuditGaps": [
+    "TYS Okuma C1 distractor taxonomy (abartılı genelleme, kapsam kayması, kısmi doğruluk tuzağı, dış bilgi tuzağı, sözcük avcılığı) and evidence-based elimination (ayıklamak / dayandırmak)",
+    "TYS paragraph-cohesion question types (akışı bozan cümle, paragraf bölme, düşüncenin akışına göre) and negative-stem reading order (olumsuz soru kökü: çıkarılamaz, ulaşılamaz)",
+    "YEE 2026-11-23 TYS 1. Oturum time budgeting (60 min / 40q Okuma min >=8 followed without break by 45 min / 30q Dinleme min >=6), two-pass turlama tekniği, and page-by-page optik form safety"
+  ],
+  "culturalNoteUz": "Yunus Emre Enstitüsü ning 2026-11-23 rasmiy TYS tartibida 1. Oturum (Okuma 60 daq + tanaffussiz Dinleme 45 daq) eng yuqori aqliy chidamlilikni talab etadi. B2 (46–69) va C1 (70–100) sertifikati uchun umumiy balldan tashqari 4 bo‘lim minimumi (Okuma ≥8, Dinleme ≥6, Yazma ≥16, Konuşma ≥16) to‘liq bajarilishi shart. Eslatma: BilimYo‘l darslari va mashqlari mustaqil tayyorgarlik qo‘llanmasi bo‘lib, rasmiy YEE imtihon sertifikati o‘rnini bosmaydi.",
+  "culturalNoteRu": "В официальном регламенте TYS Yunus Emre Enstitüsü от 2026-11-23 1-я сессия (Okuma 60 мин + Dinleme 45 мин без перерыва) требует максимальной концентрации. Для сертификатов B2 (46–69) и C1 (70–100) необходимо выполнить все 4 секционных порога (Okuma ≥8, Dinleme ≥6, Yazma ≥16, Konuşma ≥16). Примечание: материалы BilimYo‘l предназначены для независимой подготовки и не заменяют официальную сертификацию YEE.",
+  "reviewStatus": "published"
+}
