@@ -1,0 +1,1611 @@
+{
+  "id": "lesson_tr_c2_24",
+  "skillId": "skill_tr_grammar",
+  "skillDomain": "grammar",
+  "cefrLevel": "C2",
+  "estimatedMinutes": 35,
+  "episodeTitle": "24-qism · Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+  "title": "Ellipsis (`eksiltili anlatım`), bog‘lovchisiz bog‘lanish (`bağlaçsız anlatım`) va matn koheziyasi",
+  "titleRu": "Эллипсис (`eksiltili anlatım`), бессоюзная связь (`bağlaçsız anlatım`) и когезия текста",
+  "summary": "Turk matn tilshunosligida (`metin dil bilimi`) ellipsis turlari (`eksiltili tümce`, `yüklem düşmesi`, `nesne eksiltisi`, `ek eksiltisi`, `ortak yüklem / özne / tümleç`), nol referentsiya (`sıfır gönderim`, `gönderim zinciri`, `yerine koyma`), bog‘lovchisiz sintaksis (`bağlaçsız anlatım`, `yan yana dizilim` ↔ `alt sıralı bağlantı`, `örtük bağlaç`, `bağımsız parça`, `söz kesme`) hamda `dil bilgisel / sözcüksel bağlaşıklık` va `metin tutarlılığı` me’morchiligi.",
+  "summaryRu": "Типы эллипсиса в турецкой лингвистике текста (`eksiltili tümce`, `yüklem düşmesi`, `nesne eksiltisi`, `ek eksiltisi`), нулевая анафора (`sıfır gönderim`, `gönderim zinciri`, `yerine koyma`), бессоюзный синтаксис (`bağlaçsız anlatım`, паратаксис ↔ гипотаксис, `örtük bağlaç`, парцелляция и умолчание), а также грамматическая/лексическая когезия (`bağlaşıklık`) и когерентность (`metin tutarlılığı`).",
+  "canDoUz": "Murakkab turkcha adabiy, publitsistik va ilmiy matnlarda `eksiltili tümce`, `ek eksiltisi`, `sıfır gönderim` va `bağlaçsız geçiş` mexanizmlarini aniq tahlil qila olaman; ortiqcha olmosh hamda bog‘lovchi takrorlarini `fazlalığı budamak` yo‘li bilan tozalab, `izlek-yorum dizilimi`, `gönderim zinciri` va `metin tutarlılığı`ga tayangan zich, tejamkor (`ekonomik anlatım`) C2 matnlar yarata olaman.",
+  "canDoRu": "Могу точно анализировать механизмы эллипсиса (`eksiltili tümce`, `ek eksiltisi`), нулевой анафоры (`sıfır gönderim`) и бессоюзных переходов (`bağlaçsız geçiş`) в художественных и научных текстах; умею устранять избыточные повторы местоимений и союзов, создавая ёмкие и когерентные тексты уровня C2 с выверенным актуальным членением (`izlek-yorum dizilimi`).",
+  "sceneVisualId": "scene_university_lecture",
+  "sceneVisualAltUz": "Universitet doktorantura seminar zalida professor va tadqiqotchilar ekrandagi turkcha adabiy-ilmiy matnlarning ellipsis, nol referentsiya va koheziya zanjirlarini tahlil qilmoqda.",
+  "sceneVisualAltRu": "В университетской аудитории аспирантского семинара профессор и исследователи разбирают на экране цепочки эллипсиса, нулевой референции и когезии в турецких текстах.",
+  "hookUz": "Ba’zan matnning eng kuchli so‘zi — muallif ataylab **yozmay qoldirgan** so‘zdir! Turk tilida «Men qahva ichdim, u choy ichdi; u keldi va u o‘tirdi va u gapirdi» deyish o‘rniga `Ben kahve, o çay içti` va `Gelip oturdu, konuşmadı` deyilishi shunchaki qisqalik emas — bu `sıfır gönderim`, `yüklem düşmesi` va `örtük bağlaç` san’atidir. Bugun Prof. Dr. Selim, Doç. Dr. Defne, doktorantlar Beren va Tolga bilan universitet `metin dil bilimi` seminarida koheziya (`bağlaşıklık`) va kogerentlik (`metin tutarlılığı`) sirlarini ochamiz!",
+  "hookRu": "Порой самое сильное слово в тексте — то, которое автор намеренно **опустил**! В турецком языке вместо громоздкого повтора глаголов, местоимений и союзов работает тонкая система `eksiltili tümce`, `sıfır gönderim` и `bağlaçsız anlatım`. Сегодня на университетском семинаре по лингвистике текста (`metin dil bilimi`) с проф. Селимом, доц. Дефне, Берен и Толгой разберём архитектуру когезии и когерентности уровня C2!",
+  "dialogueAudioId": "audio_tr_c2_24",
+  "dialogueLines": [
+    {
+      "speaker": "Prof. Dr. Selim",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Günaydın arkadaşlar. Bugünkü metin dil bilimi seminerimizde cümle sınırının dışına çıkıp metin dokusunu ayakta tutan görünmez mimariye, yani eksiltili anlatım ile bağlaçsız geçiş mekanizmalarına bakacağız. Masanın üstünde iki metin var: biri usta bir öykücüden, diğeri ise bol bağlaçlı bir tez taslağından.",
+      "uz": "Xayrli tong, do‘stlar. Bugungi matn tilshunosligi seminarimizda gap chegarasidan chiqib, matn to‘qimasini (`metin dokusu`) tutib turuvchi ko‘rinmas me’morchilikka — ya’ni ellipsis (`eksiltili anlatım`) va bog‘lovchisiz o‘tish (`bağlaçsız geçiş`) mexanizmlariga qaraymiz. Stol ustida ikkita matn turibdi: biri mohir hikoyanavisdan, ikkinchisi esa bog‘lovchilarga to‘lib ketgan dissertatsiya qoralamasidan.",
+      "ru": "Доброе утро, коллеги. На сегодняшнем семинаре по лингвистике текста мы выйдем за границы предложения и рассмотрим невидимую архитектуру текстуры текста — механизмы эллипсиса (`eksiltili anlatım`) и бессоюзных переходов (`bağlaçsız geçiş`). На столе два текста: один принадлежит мастеру рассказа, другой — перегруженному союзами черновику диссертации."
+    },
+    {
+      "speaker": "Doç. Dr. Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Tez taslağındaki ilk paragrafı yüksek sesle okuyunca insanın nefesi daralıyor, değil mi? Yazar her cümlenin başına «O araştırmacı», «Ve ayrıca», «Bundan dolayı» diye işaret koymuş; sanki okurun hafızası üç saniyede siliniyormuş gibi. Oysa Türkçenin doğasında sıfır gönderim ve sağlam bir gönderim zinciri vardır.",
+      "uz": "Dissertatsiya qoralamasidagi birinchi abzasni ovoz chiqarib o‘qiganda kishining nafasi qisilishi rost-a? Muallif har bir gap boshiga «O araştırmacı», «Ve ayrıca», «Bundan dolayı» deb belgi qo‘yib chiqqan; go‘yo o‘quvchining xotirasi uch soniyada o‘chib ketayotgandek. Holbuki turk tilining tabiatida nol referentsiya (`sıfır gönderim`) va mustahkam referensial zanjir (`gönderim zinciri`) bor.",
+      "ru": "Когда читаешь вслух первый абзац диссертационного черновика, прямо дыхания не хватает, верно? Автор в начале каждой фразы расставил «O araştırmacı», «Ve ayrıca», «Bundan dolayı», словно память читателя стирается каждые три секунды. Между тем в природе турецкого языка заложены нулевая анафора (`sıfır gönderim`) и прочная референциальная цепочка."
+    },
+    {
+      "speaker": "Beren",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Ben öykü metnini çözümledim, hocam. Altı satırda tek bir «ve» ya da «çünkü» geçmiyor ama okurken hiçbir bağlantı kopukluğu hissetmiyoruz. Yazar yan yana dizilimi, yani parataksisi virgülle bağlama ve örtük bağlaç gücüyle kurmuş: «Kapı açıldı, ışık söndü, kimse dönüp bakmadı.» Nedensellik ve zamansallık açıkça yazılmadan bağlamdan çıkıyor.",
+      "uz": "Men hikoya matnini tahlil qildim, ustoz. Olti satrda bitta ham «ve» yoki «çünkü» uchramaydi; ammo o‘qiyotganda hech qanday bog‘lanish uzilishini (`bağlantı kopukluğu`) sezmaymiz. Muallif yonma-yon tizilishni (`yan yana dizilim`), ya’ni parataksisini vergul bilan bog‘lash va yashirin bog‘lovchi (`örtük bağlaç`) qudrati bilan qurgan: «Kapı açıldı, ışık söndü, kimse dönüp bakmadı.» Sababiyat va zamoniylik ochiq yozilmasdan kontekstdan chiqib kelyapti.",
+      "ru": "Я разобрала текст рассказа, профессор. На шести строках нет ни одного «ve» или «çünkü», но при чтении не ощущается никакого разрыва связности (`bağlantı kopukluğu`). Автор построил паратаксис (`yan yana dizilim`) через бессоюзное соединение запятой и силу имплицитного союза: «Kapı açıldı, ışık söndü, kimse dönüp bakmadı.» Причинность и последовательность считываются прямо из контекста."
+    },
+    {
+      "speaker": "Tolga",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Üstelik aynı öyküde yazarın bilinçli biçimde kullandığı bağımsız parçalar ve kesik tümceler ritmi bıçak gibi kesiyor: «Bekledi. Saatlerce. Yine de gelmeyince...» Burada hem söz kesme, yani aposiopez var hem de söylenmeyeni sezdirmek yoluyla okur katkısını harekete geçiren incelikli bir boşluk doldurma stratejisi.",
+      "uz": "Ustiga-ustak o‘sha hikoyada muallif ongli ravishda qo‘llagan mustaqil partsellyatlar (`bağımsız parça`) va uzilgan gaplar (`kesik tümce`) ritmni pichoqdek kesadi: «Bekledi. Saatlerce. Yine de gelmeyince...» Bu yerda ham nutqni yarim yo‘lda to‘xtatish (`söz kesme` — aposiopeza), ham aytilmaganni sezdirish orqali o‘quvchi hissasini (`okur katkısı`) ishga tushiruvchi nozik bo‘shliq to‘ldirish (`boşluk doldurma`) strategiyasi bor.",
+      "ru": "Более того, в том же рассказе осознанные парцелляты (`bağımsız parça`) и усечённые предложения (`kesik tümce`) рассекают ритм как лезвие: «Bekledi. Saatlerce. Yine de gelmeyince...» Здесь сочетаются умолчание (`söz kesme`) и тонкая стратегия заполнения лакун, активирующая читательский вклад (`okur katkısı`)."
+    },
+    {
+      "speaker": "Prof. Dr. Selim",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok güzel bir gözlem, Tolga. Şimdi akademik metne dönelim çünkü orada edebî söz kesme değil, ölçülü bir tümce sıkıştırma ve ekonomik anlatım ararız. Türkçenin sondan eklemeli yapısı bize müthiş bir araç sunar: ek eksiltisi ve ortak yüklem. «İstanbul'dan ve Ankara'dan gelen belgeleri inceledik» yerine «İstanbul ve Ankara'dan gelen belgeleri inceledik» dediğimizde ek ortaklığı gereksiz ağırlığı atar.",
+      "uz": "Juda chiroyli kuzatuv, Tolga. Endi akademik matnga qaytaylik; chunki u yerda badiiy aposiopeza emas, balki me’yorli sintaktik kompressiya (`tümce sıkıştırma`) va tejamkor bayon (`ekonomik anlatım`) izlaymiz. Turk tilining agglyutinativ tuzilishi bizga ajoyib qurol beradi: qo‘shimcha ellipsisi (`ek eksiltisi`) va umumiy kesim (`ortak yüklem`). «İstanbul'dan ve Ankara'dan gelen belgeleri inceledik» o‘rniga «İstanbul ve Ankara'dan gelen belgeleri inceledik» deganimizda qo‘shimcha umumiyligi (`ek ortaklığı`) keraksiz og‘irlikni olib tashlaydi.",
+      "ru": "Прекрасное наблюдение, Толга. Теперь вернёмся к академическому тексту, где нам нужно не художественное умолчание, а выверенная синтаксическая компрессия (`tümce sıkıştırma`) и экономия средств. Агглютинативный строй турецкого даёт нам великолепный инструмент — групповое оформление (`ek eksiltisi`) и общее сказуемое (`ortak yüklem`): «İstanbul ve Ankara'dan gelen belgeleri inceledik» сбрасывает лишний вес."
+    },
+    {
+      "speaker": "Tolga",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Yalnız burada tehlikeli bir eşik yok mu, hocam? Geçen hafta düzelttiğim bir makalede yazar «Eski yazmalara ve yeni derlemelere incelendi» gibi bir yüklem ve ek uyumsuzluğu yapmış! Ortak yüklem ya da ek eksiltisi kullanırken tüm ögelerin aynı durum ekini ve aynı çatı yapısını paylaşması şart; aksi hâlde eksilti değil, açık bir anlatım bozukluğu doğar.",
+      "uz": "Faqat bu yerda xavfli bir chegara yo‘qmi, ustoz? O‘tgan hafta tahrir qilgan maqolamda muallif «Eski yazmalara ve yeni derlemelere incelendi» kabi kesim va qo‘shimcha nomuvofiqligiga yo‘l qo‘yibdi! Umumiy kesim yoki qo‘shimcha ellipsisini qo‘llaganda barcha bo‘laklar bir xil kelishik va bir xil nisbat talabiga bo‘ysunishi shart; aks holda bu ellipsis emas, balki ochiq uslubiy nuqson (`anlatım bozukluğu`) tug‘iladi.",
+      "ru": "Но разве здесь нет опасного порога, профессор? В статье, которую я правил на прошлой неделе, автор допустил рассогласование падежа и сказуемого в духе «Eski yazmalara ve yeni derlemelere incelendi»! При общем сказуемом и групповой аффиксации все однородные члены обязаны разделять одинаковое управление; иначе вместо эллипсиса возникает грубая стилистическая ошибка."
+    },
+    {
+      "speaker": "Doç. Dr. Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Tolga haklı; bu ayrım dil bilgisel bağlaşıklık ile metin tutarlılığı arasındaki farkı anlamak için de anahtar niteliğinde. Bir metinde bolca işaret zamiri, bağlaç ve sözcük tekrarı bulunabilir; yani yüzeyde bağlaşıklık varmış gibi görünebilir. Ama fikirler arasında mantıksal bir anlam köprüsü kurulmamışsa ve ani bir düşünce sıçraması yaşanıyorsa ortada metin tutarlılığı yoktur.",
+      "uz": "Tolga haq; bu farqlash grammatik koheziya (`dil bilgisel bağlaşıklık`) bilan matn kogerentligi (`metin tutarlılığı`) o‘rtasidagi farqni tushunish uchun ham kalit ahamiyatga ega. Bir matnda ko‘plab ko‘rsatish olmoshlari, bog‘lovchilar va leksik takrorlar bo‘lishi, ya’ni sirtdan koheziya bordek ko‘rinishi mumkin. Biroq fikrlar orasida mantiqiy ma’noviy ko‘prik (`anlam köprüsü`) qurilmagan bo‘lsa va keskin fikr sakrashi (`düşünce sıçraması`) yuz bersa, u yerda matn kogerentligi mavjud bo‘lmaydi.",
+      "ru": "Толга прав; это разграничение ключом открывает и разницу между грамматической когезией (`dil bilgisel bağlaşıklık`) и когерентностью (`metin tutarlılığı`). В тексте может быть полно указательных местоимений, союзов и повторов — то есть видимость связности. Но если между мыслями нет логического смыслового моста (`anlam köprüsü`) и происходит скачок мысли, когерентности нет."
+    },
+    {
+      "speaker": "Beren",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Bunu özellikle sözcüksel bağlaşıklık ağıyla birleştirince metin bambaşka bir derinlik kazanıyor. Aynı sözcüğü mekanik biçimde yinelemek yerine üst anlamlı sözcük, alt anlamlı sözcük, parça-bütün ilişkisi ve yeniden adlandırma kullanıldığında eş gönderimlilik bozulmadan konu sürekliliği sağlanıyor. Örneğin ilk cümlede «On dokuzuncu yüzyıl el yazması» deyip sonra «bu tarihî belge», ardından «varaklar» ve «yapıt» diye ilerlemek gibi.",
+      "uz": "Buni ayniqsa leksik koheziya (`sözcüksel bağlaşıklık`) tarmog‘i bilan birlashtirganda matn butunlay boshqacha chuqurlik kasb etadi. Bir so‘zni mexanik takrorlash o‘rniga giperonim (`üst anlamlı sözcük`), giponim (`alt anlamlı sözcük`), qism-butun munosabati (`parça-bütün ilişkisi`) va qayta nomlash (`yeniden adlandırma`) qo‘llanganda koreferentsiya (`eş gönderimlilik`) buzilmay mavzu davomiyligi (`konu sürekliliği`) ta’minlanadi. Masalan, ilk gapda «On dokuzuncu yüzyıl el yazması» deb, keyin «bu tarihî belge», so‘ngra «varaklar» va «yapıt» tarzida davom etish kabi.",
+      "ru": "А в сочетании с сетью лексической когезии (`sözcüksel bağlaşıklık`) текст обретает особую глубину. Вместо механического повтора одного слова гиперонимы, гипонимы, меронимия (`parça-bütün ilişkisi`) и перифрастическое переименование поддерживают кореферентность и непрерывность темы: например, цепочка «el yazması → bu tarihî belge → varaklar → yapıt»."
+    },
+    {
+      "speaker": "Prof. Dr. Selim",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "İşte bu noktada izlek-yorum dizilimi ve bilgi akışı devreye giriyor. Türkçede bilinen bilgi, yani izlek genellikle cümle başında yer alır; yeni ve vurgulu bilgi, yani yorum ise yükleme en yakın konumda odaklanır. Eğer öncül öge ile ardıl öge arasındaki bu bilgi paketleme dengesi bozulursa okur farkında olmadan konu kayması yaşar ve metnin kabul edilebilirliği düşer.",
+      "uz": "Aynan shu nuqtada tema-rema joylashuvi (`izlek-yorum dizilimi`) va axborot oqimi (`bilgi akışı`) ishga tushadi. Turk tilida ma’lum axborot, ya’ni tema (`izlek`) odatda gap boshida turadi; yangi va urg‘uli axborot, ya’ni rema (`yorum`) esa kesimga eng yaqin o‘rinda fokuslanadi. Agar antetsedent (`öncül öge`) bilan anaforik unsur (`ardıl öge`) o‘rtasidagi ushbu axborot qadoqlash (`bilgi paketleme`) muvozanati buzilsa, o‘quvchi beixtiyor mavzu siljishiga (`konu kayması`) duch keladi va matnning qabul qilinuvchanligi (`kabul edilebilirlik`) pasayadi.",
+      "ru": "Именно здесь вступает актуальное членение (`izlek-yorum dizilimi`) и информационный поток. В турецком известная информация (тема, `izlek`) обычно стоит в начале фразы, а новая и выделенная (рема, `yorum`) концентрируется непосредственно перед сказуемым. Если нарушить баланс упаковки информации между антецедентом и анафором, возникает сдвиг темы (`konu kayması`) и падает приемлемость текста."
+    },
+    {
+      "speaker": "Doç. Dr. Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Üstelik Türkçe bu bilgi paketlemeyi salt bağlaçlarla değil, zarf-fiille bağlama ve eylemsiyle daraltma üzerinden yürütür. «Araştırmacılar arşivleri taradı ve sonra verileri sınıflandırdı ve ardından raporu yayımladı» yerine «Arşivleri tarayıp verileri sınıflandıran araştırmacılar raporu yayımladı» dediğimizde hem ortak özne tek seferde kurulur hem de alt sıralı bağlantı sayesinde duraksız bir akış elde edilir.",
+      "uz": "Ustiga-ustak turk tili ushbu axborot qadoqlashni faqat bog‘lovchilar bilan emas, balki ravishdosh bilan bog‘lash (`zarf-fiille bağlama`) va fe’l shakllari orqali ixchamlashtirish (`eylemsiyle daraltma`) orqali amalga oshiradi. «Araştırmacılar arşivleri taradı ve sonra verileri sınıflandırdı ve ardından raporu yayımladı» o‘rniga «Arşivleri tarayıp verileri sınıflandıran araştırmacılar raporu yayımladı» desak, ham umumiy ega bir marta o‘rnatiladi, ham tobe bog‘lanish (`alt sıralı bağlantı`) tufayli to‘xtovsiz oqim (`duraksız akış`) hosil bo‘ladi.",
+      "ru": "Причём турецкий осуществляет эту упаковку не столько союзами, сколько через деепричастную связку (`zarf-fiille bağlama`) и свёртывание отглагольными формами (`eylemsiyle daraltma`). Вместо цепочки из трёх «ve» фраза «Arşivleri tarayıp verileri sınıflandıran araştırmacılar raporu yayımladı» задаёт общее подлежащее и непрерывный поток изложения."
+    },
+    {
+      "speaker": "Tolga",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Bir de adlaşmış sıfat-fiillerin yarattığı sessiz eksilti var, Defne Hocam! «Toplantıya katılan delegeler karar metnini imzaladı, katılmayan delegeler ise şerh düştü» yerine «Katılanlar imzaladı, katılmayanlar şerh düştü» dediğimizde hem nesne eksiltisi hem de adlaşmış sıfat-fiil birlikte çalışarak metne neredeyse özdeyiş kıvamında özlü anlatım kazandırıyor.",
+      "uz": "Yana otlashgan sifatdoshlar (`adlaşmış sıfat-fiil`) yaratadigan sokin ellipsis ham bor, Defne ustoz! «Toplantıya katılan delegeler karar metnini imzaladı, katılmayan delegeler ise şerh düştü» o‘rniga «Katılanlar imzaladı, katılmayanlar şerh düştü» deganimizda ham to‘ldiruvchi ellipsisi (`nesne eksiltisi`), ham otlashgan sifatdosh birgalikda ishlab matnga deyarli hikmat maqomidagi lo‘nda ifoda (`özlü anlatım`) bag‘ishlaydi.",
+      "ru": "А ещё есть незаметный эллипсис субстантивированных причастий (`adlaşmış sıfat-fiil`), профессор Дефне! Вместо громоздкого повтора «delegeler» и «karar metnini» фраза «Katılanlar imzaladı, katılmayanlar şerh düştü» объединяет эллипсис дополнения с субстантивацией и придаёт речи лапидарную выразительность."
+    },
+    {
+      "speaker": "Beren",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Peki hocam, fazlalığı budamak uğruna fazla ileri gidersek ne olur? Yani bağlaçsız anlatım ile sıfır gönderim ne zaman okuru yoran bir belirsizliğe dönüşür?",
+      "uz": "Xo‘sh, ustoz, ortiqchasini kesib tozalash (`fazlalığı budamak`) yo‘lida haddan oshib ketsak nima bo‘ladi? Ya’ni bog‘lovchisiz bayon va nol referentsiya qachon o‘quvchini charchatadigan noaniqlikka aylanadi?",
+      "ru": "А что произойдёт, профессор, если в стремлении отсечь лишнее (`fazlalığı budamak`) зайти слишком далеко? Когда бессоюзие и нулевая анафора превращаются в утомительную неясность?"
+    },
+    {
+      "speaker": "Prof. Dr. Selim",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Tam isabetli bir soru, Beren! Metinsellik ölçütlerinden bilgisellik ve durumsallık burada sınır çizer. İki ayrı özne aynı anda sahnedeyse sıfır gönderim belirsizlik doğurur; orada yerine koyma ya da işaret zamiriyle gönderim zorunludur. Aynı biçimde karmaşık bir karşıtlık yahut koşul ilişkisini örtük geçişe bırakmak riskliyse açık bir metin içi işaretleyici kullanmak gerekir.",
+      "uz": "Ayni nishonga urilgan savol, Beren! Matnlik mezonlaridan (`metinsellik ölçütü`) axborotiylik (`bilgisellik`) va vaziyatlilik (`durumsallık`) bu yerda chegara chizadi. Ikki alohida ega bir paytda sahnada bo‘lsa, nol referentsiya noaniqlik tug‘diradi; u yerda substitutsiya (`yerine koyma`) yoki ko‘rsatish olmoshi orqali havola (`işaret zamiriyle gönderim`) shart. Xuddi shunday murakkab ziddiyat yo shart aloqasini yashirin o‘tishga (`örtük geçiş`) tashlab qo‘yish xavfli bo‘lsa, ochiq matn ichidagi yo‘lko‘rsatkich (`metin içi işaretleyici`) ishlatish kerak.",
+      "ru": "Вопрос в самую точку, Берен! Здесь границу проводят критерии текстуальности — информативность (`bilgisellik`) и ситуативность (`durumsallık`). Если в кадре два разных субъекта, нулевая анафора породит двусмысленность — там обязательны субституция или указательная референция. Точно так же, если сложное противопоставление рискованно оставлять на имплицитный переход, нужен явный текстовый маркер."
+    },
+    {
+      "speaker": "Doç. Dr. Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Öyleyse atölye aşamasına geçelim: Önümüzdeki hantal tez paragrafını satır atlamaksızın tarayıp önce fazlalığı budayacağız, ardından sağlam bir izlence akışı ve duraksız bilgi paketleme kurarak metni yarı hacmine indirip anlam yoğunluğunu iki katına çıkaracağız!",
+      "uz": "Unday bo‘lsa amaliy ustaxona bosqichiga o‘taylik: oldimizdagi og‘ir dissertatsiya abzasini biror satr qoldirmay (`satır atlamaksızın`) ko‘rib chiqib, avval ortiqchasini kesamiz, so‘ngra mustahkam tematik progressiya (`izlence akışı`) va to‘xtovsiz axborot qadoqlash orqali matn hajmini yarmiga qisqartirib, mazmun zichligini ikki barobar oshiramiz!",
+      "ru": "Тогда переходим к практикуму: пройдём громоздкий абзац диссертации, не пропуская ни строки (`satır atlamaksızın`), отсечём лишнее и, выстроив тематическую прогрессию (`izlence akışı`) и плотную упаковку информации, сократим объём вдвое при удвоенной смысловой плотности!"
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_c2_24_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Matn tilshunosligi seminarida Tolga `ortak yüklem` va `ek eksiltisi`da qanday xavfli chegarani ko‘rsatdi, Prof. Dr. Selim esa `sıfır gönderim` va `örtük geçiş` qachon noaniqlikka aylanishini qanday izohladi?",
+    "textRu": "На какой опасный порог при `ortak yüklem` и `ek eksiltisi` указал Толга и как проф. Селим объяснил пределы `sıfır gönderim` и `örtük geçiş` на семинаре?",
+    "options": [
+      "Tolga uyushiq bo‘laklar bir xil kelishik va nisbat talabiga bo‘ysunmasa ellipsis o‘rniga `anlatım bozukluğu` tug‘ilishini aytdi; Selim esa sahnada ikki alohida ega bo‘lganda `sıfır gönderim` noaniqlik yaratishini va murakkab ziddiyat/shart aloqasida `metin içi işaretleyici` zarurligini ta’kidladi",
+      "Tolga `ek eksiltisi` faqat badiiy she’riyatda joiz ekanini, Selim esa akademik matnlarda barcha bog‘lovchilarni butunlay olib tashlash shartligini aytdi",
+      "Tolga `sıfır gönderim` har doim `metin tutarlılığı`ni buzishini, Selim esa har bir gap boshida egasi va «ve ayrıca» bog‘lovchisini takrorlash kerakligini bildirdi",
+      "Tolga `adlaşmış sıfat-fiil` ishlatish `konu kayması`ga olib kelishini, Selim esa `bilgisellik` va `durumsallık` mezonlari faqat og‘zaki nutqqa tegishli ekanini tushuntirdi"
+    ],
+    "correctIndex": 0,
+    "explanation": "6-replikada Tolga `ortak yüklem` va `ek eksiltisi`da barcha bo‘laklar bir xil kelishik va nisbat tuzilishini bo‘lishishi shartligini, aks holda `anlatım bozukluğu` yuzaga kelishini aytadi; 13-replikada Prof. Selim `bilgisellik` va `durumsallık` mezonlari chegarani chizishini, ikki ega mavjudligida `yerine koyma` / `işaret zamiriyle gönderim`, murakkab mantiqiy aloqalarda esa `metin içi işaretleyici` kerakligini izohlaydi.",
+    "explanationRu": "В 6-й реплике Толга предупреждает, что без совпадения падежного управления и залога возникает ошибка (`anlatım bozukluğu`), а в 13-й проф. Селим объясняет, что при двух субъектах нужна субституция или указательное местоимение, а при сложной логической связи — явный текстовый маркер.",
+    "explanations": [
+      "To‘g‘ri! Ham Tolganing kelishik/nisbat uyg‘unligi sharti, ham Selimning ikki ega va murakkab aloqalar chegarasi seminarga 100% mos.",
+      "Selim `ek eksiltisi`ni aynan akademik matn misolida («İstanbul ve Ankara'dan gelen belgeleri inceledik») ko‘rsatgan va barcha bog‘lovchilarni o‘chirishni yoqlamagan.",
+      "Defne har gapda «O araştırmacı» va «Ve ayrıca» takrorlanishini tanqid qilgan; `sıfır gönderim` turk tilining tabiiy vositasi ekani ta’kidlangan.",
+      "Tolga `adlaşmış sıfat-fiil`ni `özlü anlatım` manbai sifatida maqtagan; `bilgisellik` va `durumsallık` esa yozma matn mezonlari sifatida ko‘rsatilgan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Eksiltili Anlatım · C2",
+      "badgeRu": "Эллиптичность и сжатие · C2",
+      "title": "Aytilmaganni sezdirish: ellipsis (`eksiltili anlatım`) va `bağlaçsız anlatım` qudrati",
+      "titleRu": "Сила недосказанного: эллипсис (`eksiltili anlatım`) и бессоюзие (`bağlaçsız anlatım`)",
+      "turkishText": "Kapı açıldı, ışık söndü, kimse dönüp bakmadı.  |  Katılanlar imzaladı, katılmayanlar şerh düştü.  |  Bekledi. Saatlerce.",
+      "pronunciation": "«Az sözle öz anlatım»: `ekonomik anlatım` + `örtük bağlaç` + `okur katkısı` → matn nafas oladi va oqim tezlashadi!",
+      "uzExplanation": "C2 darajadagi turkcha nasr va ilmiy uslubda ortiqcha so‘zlarni ketma-ket tizish emas, balki kontekstdan o‘zi tiklanadigan bo‘laklarni ongli tushirib qoldirish (`eksiltili tümce`, `bağlamsal tamamlama`) yuksak mahorat belgisidir. `Bağlaçsız anlatım` va `yan yana dizilim` (parataksis) keskin ritm hamda `akışı hızlandırmak` ta’sirini beradi; `bağımsız parça` (partsellyat) va `söz kesme` (aposiopeza) esa `söylenmeyeni sezdirmek` orqali o‘quvchini faol hammuallifga (`okur katkısı`, `boşluk doldurma`) aylantiradi.",
+      "ruExplanation": "На уровне C2 признаком мастерства служит не нагромождение служебных слов, а осознанный эллипсис (`eksiltili tümce`), восполняемый из контекста (`bağlamsal tamamlama`). Бессоюзие (`bağlaçsız anlatım`) и паратаксис ускоряют ритм (`akışı hızlandırmak`), а парцелляция (`bağımsız parça`) и умолчание (`söz kesme`) включают активное домысливание читателя (`okur katkısı`)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Ellipsis Mexanikasi · 4 Tur",
+      "badgeRu": "Механика эллипсиса · 4 типа",
+      "title": "`Yüklem düşmesi`, `nesne eksiltisi`, `ek eksiltisi` va `adlaşmış sıfat-fiil`",
+      "titleRu": "`Yüklem düşmesi`, `nesne eksiltisi`, `ek eksiltisi` и `adlaşmış sıfat-fiil`",
+      "turkishText": "1. Ben tarih, o edebiyat okudu. (yüklem düşmesi)  |  2. Mektubu yazdı, hemen gönderdi. (nesne eksiltisi)  |  3. İstanbul ve Ankara'da (ek eksiltisi)  |  4. Gelenler oturdu. (adlaşmış sıfat-fiil)",
+      "pronunciation": "QAT’IY SHART: `ortak yüklem` va `ek ortaklığı`da barcha uyushiq bo‘laklar bir xil kelishik va nisbat boshqaruviga ega bo‘lishi shart!",
+      "uzExplanation": "Turk tilida sintaktik kompressiya (`tümce sıkıştırma`) to‘rt asosiy mexanizmga tayanadi:\n• `Yüklem düşmesi` (`ortak yüklem`): «İlk bölüm yöntemi, ikinci bölüm bulguları özetler.»\n• `Nesne eksiltisi` va `ortak özne / tümleç`: «Metni okudu, kenarına notlar düştü.» (takroriy `metni` va `o` tushadi).\n• `Ek eksiltisi` (`ek ortaklığı`): «kuramsal ve uygulama bakımından» yoki «kitap ve dergileri» — umumiy qo‘shimcha faqat oxirgi uyushiq bo‘lakka ulanadi.\n• `Adlaşmış sıfat-fiil` va `eylemsiyle daraltma`: «eleştirilenler», «arşivleri tarayıp verileri sınıflandıran uzmanlar» (`zarf-fiille bağlama`).",
+      "ruExplanation": "Синтаксическая компрессия (`tümce sıkıştırma`) опирается на 4 механизма: 1) эллипсис сказуемого (`yüklem düşmesi`, `ortak yüklem`); 2) эллипсис дополнения и общие члены (`nesne eksiltisi`, `ortak özne/tümleç`); 3) групповое оформление (`ek eksiltisi`, `ek ortaklığı`); 4) субстантивация причастий (`adlaşmış sıfat-fiil`) и свёртывание отглагольными формами (`eylemsiyle daraltma`, `zarf-fiille bağlama`)."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Koheziya vs Kogerentlik",
+      "badgeRu": "Когезия vs Когерентность",
+      "title": "`Gönderim zinciri`, `sıfır gönderim`, `izlek-yorum dizilimi` va `metin tutarlılığı`",
+      "titleRu": "`Gönderim zinciri`, `sıfır gönderim`, актуальное членение и `metin tutarlılığı`",
+      "turkishText": "öncül öge → ardıl öge / sıfır gönderim / yerine koyma  |  izlek (bilinen, baş) → yorum (yeni, yüklem önü)  |  bağlaşıklık (yüzey) ≠ tutarlılık (derin mantık)",
+      "pronunciation": "Eslab qoling: sirtki bog‘lovchilar borligi (`dil bilgisel bağlaşıklık`) hali `metin tutarlılığı` (mantiqiy yaxlitlik) borligini anglatmaydi!",
+      "uzExplanation": "• `Dil bilgisel bağlaşıklık`: `sıfır gönderim` (pro-drop), `metin içi gönderim` (`öncül öge` → `ardıl öge`), `zamirleştirme`, `işaret zamiriyle gönderim` («Bunun sonucunda...»), `yerine koyma` («aynı yaklaşım», «bu yöntem»), `virgülle bağlama` va `noktalama işlevi`.\n• `İzlek-yorum dizilimi` (tema → rema) va `izlence akışı`: oldingi gapning yangi axboroti (`yorum`) keyingi gapda ma’lum tayanch (`izlek`)ga aylanib, `konu sürekliliği` va `duraksız akış`ni saqlaydi.\n• `Metin tutarlılığı`: `amaçlılık`, `kabul edilebilirlik`, `bilgisellik`, `durumsallık` kabi `metinsellik ölçütü` bajarilmasa, `konu kayması`, `bağlantı kopukluğu` va `düşünce sıçraması` yuz beradi.",
+      "ruExplanation": "Грамматическая когезия (`dil bilgisel bağlaşıklık`) строится через `sıfır gönderim`, `gönderim zinciri`, `zamirleştirme`, `yerine koyma` и пунктуацию. Актуальное членение (`izlek-yorum dizilimi`) выводит известное в начало, а новое — перед сказуемым. Без глубокого смыслового моста (`anlam köprüsü`) даже обилие союзов не спасёт от `konu kayması` и потери `metin tutarlılığı`."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Leksik Koheziya · Öztürkçe ↔ O‘zlashma",
+      "badgeRu": "Лексическая когезия · Дублеты",
+      "title": "`Sözcüksel bağlaşıklık` tarmog‘i va uslubiy juftliklar",
+      "titleRu": "Сеть `sözcüksel bağlaşıklık` и стилистические дублеты",
+      "turkishText": "üst anlamlı ↔ alt anlamlı sözcük · parça-bütün ilişkisi · yeniden adlandırma  ||  tümce ↔ cümle · eylemsi ↔ fiilimsi · eksilti ↔ hazif · özlü ↔ veciz · öge ↔ unsur",
+      "pronunciation": "[ba:-la-şık-LIK · eş gön-de-rim-li-LİK · iz-lek yo-RUM di-zi-li-mi · par-ÇA bü-tün i-liş-ki-si]",
+      "uzExplanation": "C2 matnda bitta so‘zni quruq takrorlamasdan `eş gönderimlilik` (koreferentsiya)ni saqlash uchun to‘rt leksik vosita ishlaydi:\n1) `Üst anlamlı sözcük` (giperonim): `el yazması` → `tarihî belge` → `kaynak`.\n2) `Alt anlamlı sözcük` (giponim): `bilimsel yayın` → `monografi`, `makale`.\n3) `Parça-bütün ilişkisi` (meronimiya): `kitap` → `ön söz`, `bölüm`, `dipnot`.\n4) `Yeniden adlandırma`: «Yazar» → «bu keskin gözlemci».\nUslubiy juftliklarda esa ilmiy tilda `tümce / cümle`, `bağlaşıklık / kohezyon`, `eylemsi / fiilimsi`, `eksilti / hazif`, `özlü / veciz` juftlaridan matn registriga mosini izchil tanlang.",
+      "ruExplanation": "Для поддержания кореферентности (`eş gönderimlilik`) без монотонных повторов работают гиперонимы (`üst anlamlı sözcük`), гипонимы (`alt anlamlı sözcük`), меронимия (`parça-bütün ilişkisi`) и переименование (`yeniden adlandırma`). В научных текстах выдерживайте единый выбор среди дублетов `tümce/cümle`, `eylemsi/fiilimsi`, `eksilti/hazif`, `özlü/veciz`."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Interferensiya",
+      "badgeRu": "Узбекский ↔ Турецкий · Интерференция",
+      "title": "Ortiqcha «O ..., ve ...» zanjiri va buzilgan `ortak yüklem`dan saqlaning!",
+      "titleRu": "Избегайте избыточных цепочек «O ..., ve ...» и неверного `ortak yüklem`!",
+      "turkishText": "Yazar arşivi tarayıp bulguları sınıflandırdı, raporu yayımladı. (✅)  |  İstanbul ve Ankara'daki arşivleri (✅)",
+      "pronunciation": "Turkchada ketma-ket harakatlarda «ve» o‘rniga `-ıp` (`zarf-fiille bağlama`), bir xil ega saqlanganda esa `sıfır gönderim` tanlanadi!",
+      "uzExplanation": "O‘zbek tilidan C2 turkchaga yozishda uchta yashirin xato tez uchraydi:\n1. **Olmosh va `ve` ortiqchaligi**: «O, kitabı okudu ve o, not aldı ve o, makaleyi yazdı» — turkchada juda sun’iy; tabiiysi: `Kitabı okuyup notlar aldı, ardından makalesini yazdı.`\n2. **Buzilgan `ortak yüklem` / `ek eksiltisi`**: `*Öğrencilere destek verdi ve korudu` (XATO: `destek vermek` jo‘nalish `-e`, `korumak` tushum `-i` boshqaradi → `Öğrencilere destek verdi ve onları korudu`!).\n3. **Yolg‘on `bağlaçsız geçiş`**: mantiqiy ziddiyat keskin bo‘lganda `oysa / ne var ki` tushib qolsa `düşünce sıçraması` yuzaga keladi.",
+      "ruExplanation": "Три частые ошибки при переходе с узбекского на турецкий C2: 1) избыточный повтор местоимений «o» и союза «ve» вместо `sıfır gönderim` и `-ıp`; 2) ошибочное совмещение глаголов с разным падежным управлением (`*Öğrencilere destek verdi ve korudu` → `... ve onları korudu`); 3) резкое бессоюзие при сильном контрасте, порождающее скачок мысли (`düşünce sıçraması`).",
+      "wrongUzbekTransfer": "O, eski kayıtlara dikkatle inceledi ve o, yeni belgeleri de karşılaştırdı ve o, neticeyi metin tertibinde özetledi. (❌)",
+      "naturalTurkish": "Eski kayıtları dikkatle inceleyip yeni belgelerle karşılaştırdı, elde ettiği bulguları tutarlı bir metin düzeninde özetledi."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Matn Tilshunosligi!",
+      "badgeRu": "Ложные друзья · Лингвистика текста!",
+      "title": "bağlam ≠ bog‘lam (dasta/paket) · tertip ≠ tartib (düzen/dizilim)!",
+      "titleRu": "bağlam ≠ связка/пачка (demet) · tertip ≠ порядок (düzen/dizilim)!",
+      "turkishText": "bağlam (= metin ve durum ortamı) ≠ demet / deste / paket  |  tertip (= düzmece / dizgi düzeni) ≠ düzen / dizilim / sıra",
+      "pronunciation": "[ba:-LAM = kontekst · ter-TİP = uyushtirilgan o‘yin/fitna · dü-ZEN / di-zi-LİM = tartib]",
+      "uzExplanation": "Matn tilshunosligi va sintaksis muhokamalarida ikki makkor `yalancı eş değer`:\n1) **`Bağlam`**: turk tilida faqat **kontekst, matn va vaziyat muhiti** (`bağlamdan çıkarmak`, `bağlamsal tamamlama`). O‘zbekcha «bir bog‘lam ko‘kat / bir bog‘lam qog‘oz» = turkcha `bir demet / bir deste / bir paket`!\n2) **`Tertip`**: o‘zbekchada «so‘z tartibi, gap tartibi, kun tartibi» deymiz; turk tilida esa `tertip` zamonaviy nutqda ko‘pincha **uyushtirilgan o‘yin, fitna** (`bu bir tertip!`) yoki eski ma’noda matbaa terimi / harbiy chaqiruv davri demakdir. «So‘z/gap tartibi» uchun `söz dizimi`, `izlek-yorum dizilimi`, `düzen`, «kun tartibi» uchun esa `gündem` ishlating!",
+      "ruExplanation": "Два коварных ложных друга в синтаксисе и лингвистике текста:\n1) **`Bağlam`** — по-турецки только «контекст» (`bağlamdan çıkarmak`), а узбекское «bog‘lam» (пучок, связка, пачка) по-турецки — `demet / deste / paket`!\n2) **`Tertip`** — в современном турецком чаще означает «подстроенная интрига, провокация» или типографский набор; узбекское «tartib» (порядок слов, повестка) передаётся через `düzen / dizilim / sıra` и `gündem`!",
+      "wrongUzbekTransfer": "Bu tümce tertibinde yazar, elindeki bir bağlam belgeyi okumadan bağlam dışına çıktı. (❌)",
+      "naturalTurkish": "Bu tümce diziliminde yazar, elindeki bir deste belgeyi incelemeden sözünü bağlamından kopardı."
+    }
+  ],
+  "grammarLab": {
+    "title": "Koheziya atamasi morfologiyasi: bağ → bağla → bağlaş → bağlaşık → bağlaşıklık",
+    "titleRu": "Морфология термина когезии: bağ → bağla → bağlaş → bağlaşık → bağlaşıklık",
+    "root": "bağ",
+    "rootMeaningUz": "bog‘, rishta, aloqa",
+    "rootMeaningRu": "связь, узел, связка",
+    "harmonyType": "2-way/4-way (kalın düz: a/ı) + işteş (-ş) + sıfat (-ık) + soyut ad (-lık)",
+    "chain": [
+      {
+        "suffix": "-la",
+        "surfaceForm": "bağla",
+        "triggerVowel": "a (kalın) → -la (isimden fiil)",
+        "ruleNoteUz": "Qalin «a» unlisidan keyin `-la` qo‘shimchasi qo‘shilib «bog‘lamoq» o‘timli fe’lini yasaydi.",
+        "ruleNoteRu": "После твёрдой «a» суффикс `-la` образует переходный глагол «связывать».",
+        "meaningUz": "bog‘lamoq",
+        "meaningRu": "связывать, соединять"
+      },
+      {
+        "suffix": "-ş",
+        "surfaceForm": "bağlaş",
+        "triggerVowel": "a (ünlü sonrası) → -ş (işteş çatı)",
+        "ruleNoteUz": "Unli bilan tugagan `bağla-` fe’liga birgalik nisbati `-ş` ulanib «o‘zaro bog‘lanmoq, tutashmoq» ma’nosini beradi.",
+        "ruleNoteRu": "После гласной основы суффикс взаимного залога `-ş` даёт значение «взаимно связываться».",
+        "meaningUz": "o‘zaro bog‘lanmoq, tutashmoq",
+        "meaningRu": "взаимно сцепляться, связываться"
+      },
+      {
+        "suffix": "-ık",
+        "surfaceForm": "bağlaşık",
+        "triggerVowel": "a (kalın, düz) → -ık (fiilden sıfat)",
+        "ruleNoteUz": "4-yo‘nalishli `-ık` qo‘shimchasi «o‘zaro bog‘langan, koheziv» sifatini hosil qiladi.",
+        "ruleNoteRu": "Четырёхсторонний суффикс `-ık` образует прилагательное «связный, когезивный».",
+        "meaningUz": "o‘zaro bog‘langan, koheziv",
+        "meaningRu": "взаимосвязанный, когезивный"
+      },
+      {
+        "suffix": "-lık",
+        "surfaceForm": "bağlaşıklık",
+        "triggerVowel": "ı (kalın, düz) → -lık (soyut ad / terim)",
+        "ruleNoteUz": "Mavhum ot yasovchi `-lık` qo‘shilib matn tilshunosligining asosiy atamasini yaratadi: `bağlaşıklık` (koheziya).",
+        "ruleNoteRu": "Суффикс абстрактного имени `-lık` формирует ключевой термин лингвистики текста: `bağlaşıklık` (когезия).",
+        "meaningUz": "matn koheziyasi, lisoniy bog‘langanlik",
+        "meaningRu": "когезия (языковая связность текста)"
+      }
+    ],
+    "challengePromptUz": "«Matnda grammatik va leksik koheziya (`...`) unsurlari mavjud bo‘lsa-da, mantiqiy ma’noviy ko‘priksiz haqiqiy kogerentlik (`metin tutarlılığı`) hosil bo‘lmaydi» gapida to‘g‘ri shaklni tanlang:",
+    "challengePromptRu": "Выберите верную форму для предложения «Даже при наличии элементов когезии (`...`) без смыслового моста не возникает подлинной когерентности (`metin tutarlılığı`)»:",
+    "challengeStem": "Metinde dil bilgisel ve sözcüksel ___ ögeleri bulunsa da mantıksal bir anlam köprüsü kurulmadan gerçek bir metin tutarlılığı oluşmaz.",
+    "challengeOptions": [
+      "bağlaşıklık",
+      "bağlaşiklik",
+      "bağlaşıkılık",
+      "bağlaçsızlık"
+    ],
+    "correctOptionIndex": 0,
+    "explanationUz": "Qalin lablanmagan unlilar uyg‘unligi (`a-a-ı-ı`) va `bağ + la + ş + ık + lık` morfologik zanjiri faqat `bağlaşıklık` (koheziya) shaklida benuqson bajarilgan.",
+    "explanationRu": "Гармония твёрдых негубных гласных и цепочка `bağ + la + ş + ık + lık` точно соблюдены только в термине `bağlaşıklık` (когезия)."
+  },
+  "speaking": {
+    "scenario": "Universitet tahririyati va matn tilshunosligi seminarida og‘ir, takrorli qoralamani ellipsis (`eksiltili anlatım`) va `bağlaşıklık` tamoyillari bilan ixchamlashtirishni asoslab tushuntirish",
+    "scenarioRu": "Аргументированное объяснение правки громоздкого черновика через эллипсис (`eksiltili anlatım`) и принципы когезии (`bağlaşıklık`) на университетском семинаре",
+    "targetPhrase": "Gereksiz zamir ve bağlaç yığınlarını budayıp sıfır gönderim, ek eksiltisi ve sağlam bir izlek-yorum dizilimi kurduğumuzda metin hem ekonomik bir anlatıma hem de kesintisiz bir tutarlılığa kavuşur.",
+    "pronunciationGuide": "[ge-rek-SİZ za-MİR ve ba:-LAÇ yı-ın-la-rı-nı bu-da-YIP · sı-FIR gön-de-RİM · EK ek-sil-ti-si ve sa:-LAM bir iz-LEK yo-RUM di-zi-li-mi kur-du-u-muz-DA · me-TİN hem e-ko-no-MİK bir an-la-tı-MA hem de ke-sin-ti-SİZ bir tu-tar-lı-lı-A ka-vu-ŞUR]",
+    "meaningUz": "Keraksiz olmosh va bog‘lovchi uyumlarini kesib tashlab, nol referentsiya, qo‘shimcha ellipsisi va mustahkam tema-rema joylashuvini qurganimizda matn ham tejamkor bayonga, ham uzluksiz kogerentlikka erishadi.",
+    "meaningRu": "Отсекая нагромождение лишних местоимений и союзов и выстраивая нулевую анафору, групповую аффиксацию и чёткое актуальное членение, мы придаём тексту лаконичность и непрерывную когерентность.",
+    "roleplayPromptTr": "Doktora seminerinde bir arkadaşınız, «Bağlaçsız anlatım ve eksiltili tümceler akademik metinde anlaşılmayı zorlaştırır; her ögeyi ve her bağlacı tek tek yazmak daha güvenlidir» görüşünü savundu. Metin dil bilimi kavramlarıyla bu iddiaya nasıl dengeli ve ikna edici bir yanıt verirsiniz?",
+    "roleplayPromptUz": "Doktorantura seminarida hamkasbingiz «Bog‘lovchisiz bayon va elliptik gaplar akademik matnda tushunishni qiyinlashtiradi; har bir bo‘lak va har bir bog‘lovchini birma-bir yozish xavfsizroq» degan fikrni himoya qildi. Matn tilshunosligi tushunchalari bilan bu da’voga qanday muvozanatli va ishontiruvchi javob berasiz?",
+    "roleplayPromptRu": "На аспирантском семинаре коллега заявил: «Бессоюзие и эллиптические предложения затрудняют понимание научного текста; безопаснее выписывать каждый член и каждый союз». Как вы сбалансированно и убедительно возразите с опорой на термины лингвистики текста?",
+    "modelReplies": [
+      "Kaygını anlıyorum; elbette iki farklı öznenin çatıştığı ya da karmaşık bir karşıtlığın kurulduğu yerlerde açık bir metin içi işaretleyici kullanmak bilgisellik açısından gereklidir. Ancak Türkçede her cümlede özneyi ve bağlacı yinelemek açıklık değil, tam tersine dikkat dağınıklığı yaratır. Uygun noktalarda sıfır gönderim, ek ortaklığı ve zarf-fiille bağlama kullanıldığında gönderim zinciri sıkılaşır, izlek-yorum dizilimi berraklaşır ve okur bilgi akışını çok daha rahat izler.",
+      "Güvenli yazmak adına her ögeyi tekrar etmek, dil bilgisel bağlaşıklık ile metin tutarlılığını birbirine karıştırmaktır. İyi kurgulanmış bir öncül-ardıl öge ilişkisi, üst anlamlı sözcükler ve ölçülü yüklem düşmesi anlam kaybı doğurmaz; aksine, fazlalığı budayarak okurun mantıksal bağlara odaklanmasını sağlar. Önemli olan eksiltiyi keyfî biçimde değil, ortak çatı ve durum eki uyumunu gözeterek bağlamsal tamamlamaya elverişli yerlerde uygulamaktır."
+    ],
+    "tipsUz": [
+      "`Sıfır gönderim`, `ek eksiltisi` va `izlek-yorum dizilimi` uchligini sanayotganda har bir tamlama oxirida yarim soniyalik tiniq pauza bering.",
+      "Bahsda keskin inkordan ko‘ra shartli e’tirof (`Kaygını anlıyorum; elbette ..., ancak ...`) usulidan foydalanib qachon ellipsis o‘rinli va qachon xavfli ekanini chegaralab bering."
+    ],
+    "tipsRu": [
+      "Перечисляя триаду `sıfır gönderim`, `ek eksiltisi`, `izlek-yorum dizilimi`, делайте короткую отчётливую паузу после каждого термина.",
+      "В научной полемике используйте сбалансированную уступку (`Kaygını anlıyorum; elbette ..., ancak ...`), чётко очерчивая границы уместности эллипсиса."
+    ]
+  },
+  "reading": {
+    "title": "Söylenmeyenin Mimarisi: Türkçede Eksiltili Anlatım, Bağlaçsız Geçiş ve Metin Koheziyası",
+    "titleRu": "Архитектура недосказанного: эллипсис, бессоюзные переходы и когезия текста в турецком языке",
+    "passageTr": "Bir metnin olgunluğu, yalnızca sayfaya dökülen sözcüklerin zenginliğiyle değil, yazarın hangi ögeleri bilinçli biçimde söylemeden bırakabildiğiyle de ölçülür. Metin dil bilimi açısından bakıldığında her tümcede özneyi, nesneyi ve mantıksal bağlacı sil baştan tekrar eden bir anlatım açık değil, hantaldır. Buna karşılık ekonomik anlatım ve özlü anlatım geleneğine yaslanan Türkçe, sondan eklemeli yapısı ve güçlü bağlam duyarlılığı sayesinde eksiltili anlatım için son derece verimli bir zemin sunar. Eksiltili tümce, rastgele yarım bırakılmış bir söz parçası değildir; tersine, metnin önceki ya da sonraki katmanlarından güvenle geri çağrılabilen ögelerin ayıklanmasıyla kurulan yüksek yoğunluklu bir tümce sıkıştırma tekniğidir. «Birinci bölüm yöntemi, ikinci bölüm ise bulguları çözümler» tümcesindeki yüklem düşmesi, «Mektubu yazdı, masanın kenarına bıraktı» dizisindeki nesne eksiltisi yahut «İstanbul ve Ankara'daki arşivler» tamlamasındaki ek eksiltisi, ortak yüklem, ortak özne ve ek ortaklığı yoluyla metne hem hız hem de zarafet kazandırır.\n\nNe var ki eksilti mekanizması, ancak dil bilgisel bağlaşıklık ve sağlam bir metin içi gönderim ağıyla desteklendiğinde işler. Türkçenin kişi ekleri eylem üzerinde özneyi zaten kodladığı için, aynı özne boyunca işleyen sıfır gönderim metnin doğal omurgasını oluşturur. Öncül öge ilk cümlede açıkça kurulduktan sonra ardıl ögeler ya kişi ekiyle sessizce taşınır ya da gerektiğinde zamirleştirme, işaret zamiriyle gönderim ve yerine koyma yoluyla yenilenir. Bu gramatik omurgayı besleyen ikinci damar ise sözcüksel bağlaşıklık ağıdır. Aynı sözcüğü mekanik bir sözcük tekrarı hâline getirmek yerine, üst anlamlı sözcükler, alt anlamlı sözcükler, parça-bütün ilişkisi ve incelikli yeniden adlandırma stratejileri kullanıldığında eş gönderimlilik bozulmadan konu sürekliliği korunur. Böylece bir tarih araştırmasında «el yazması» kavramı metin boyunca sırasıyla «bu nadir belge», «sayfa kenarındaki derkenarlar» ve «tarihî yapıt» biçiminde örülerek zengin bir gönderim zinciri oluşturur.\n\nMetin örgüsüne dinamizm katan bir diğer temel araç, bağlaçsız anlatım ve bağlaçsız geçiştir. Geleneksel olarak alt sıralı bağlantı, yani hipotaksis, karmaşık bilimsel akıl yürütmelerde neden, amaç ve koşul hiyerarşisini açıkça kurar; Türkçe bu hiyerarşiyi özellikle zarf-fiille bağlama, eylemsiyle daraltma ve adlaşmış sıfat-fiil yapılarıyla duraksız bir akışa dönüştürür. Öte yandan yan yana dizilim, yani parataksis ve eş güdümlü bağlanma, bağlaçları geri çekip noktalama işlevini öne çıkardığında bambaşka bir ritmik güç doğurur. Virgülle bağlama üzerinden kurulan kısa soluklu tümceler akışı hızlandırır; iki cümle arasındaki nedensellik yahut karşıtlık açık bir bağlaç yerine örtük bağlaç ve örtük geçiş olarak okurun zihninde tamamlanır. Yazınsal anlatılarda bu etki daha da ileri taşınabilir: Ana tümceden noktayla koparılan bağımsız parça (parselasyon ögesi), duygusal ağırlığı tek bir sözcükte toplar; üç noktayla havada bırakılan kesik tümce ve söz kesme ise söylenmeyeni sezdirmek yoluyla okur katkısını ve boşluk doldurma sürecini etkinleştirir.\n\nAncak yüzeydeki bağlaşıklık işaretlerinin kusursuz görünmesi, tek başına metin tutarlılığı anlamına gelmez. Metin dil biliminde belirlenen metinsellik ölçütleri — özellikle amaçlılık, kabul edilebilirlik, bilgisellik ve durumsallık — metnin derin mantık haritasını denetler. Bir paragraf, «bu nedenle», «öte yandan» ve «bununla birlikte» gibi metin içi işaretleyicilerle dolu olsa bile, cümleler arasında gerçek bir anlam köprüsü kurulmamışsa okur bir bağlantı kopukluğu ve düşünce sıçraması hisseder. Bu kopukluğu önlemenin yolu, izlence akışı ile izlek-yorum dizilimini bilinçli biçimde yönetmektir. Türkçede bilgi akışı, bilinen bilgiyi yani izleği tümce başında tutup yeni ve odaklı bilgiyi yani yorumu yükleme yaklaştırarak ilerler; bir cümlenin yorumu, sonraki cümlenin izleğine dönüşerek kesintisiz bir bilgi paketleme düzeni yaratır. Bu denge ihmal edildiğinde fark edilmeden konu kayması doğar ve metin dokusu dağılır.\n\nSonuç olarak ileri düzey bir Türkçe kullanıcısının ustalığı, fazlalığı budamak ile açıklığı korumak arasındaki ince çizgiyi görebilmesinde yatar. Ortak tümleç yahut ortak yüklem kurulurken tüm ögelerin aynı durum eki ve çatı gereksinimini karşılayıp karşılamadığı mutlaka denetlenmelidir çünkü tek bir uyumsuzluk, zarif bir eksiltiyi kaba bir anlatım bozukluğuna çevirir. Benzer biçimde, bağlamsal tamamlamanın yetersiz kaldığı çok aktörlü sahnelerde sıfır gönderim ısrarı belirsizliğe yol açar; orada net bir işaret zamiri ya da yeniden adlandırma şarttır. Kısacası, eksiltili anlatım, bağlaçsız geçiş, zarf-fiille daraltma ve sözcüksel yineleme birer süs değil, okurla kurulan zihinsel iş birliğinin en incelikli araçlarıdır. İyi örülmüş bir metinde okur, satır atlamaksızın ilerlerken hem yazarın bıraktığı boşlukları bağlamdan çıkarır hem de her cümlenin bir sonrakini sessizce taşıdığı o kusursuz mimariyi doğrudan hisseder.",
+    "question": {
+      "id": "q_tr_c2_24_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Matnning 1 va 5-xatboshilariga ko‘ra, `eksiltili anlatım` (ellipsis) nima uchun tasodifiy qisqartirish emas va uni qo‘llashda qaysi grammatik-kontekstual cheklov buzilsa nuqson tug‘iladi?",
+      "textRu": "Почему согласно 1-му и 5-му абзацам `eksiltili anlatım` (эллипсис) не является случайным сокращением и нарушение каких ограничений превращает его в ошибку?",
+      "options": [
+        "Chunki u matnning oldingi/keyingi qatlamlaridan aniq tiklanuvchi bo‘laklarni olib tashlaydigan ongli `tümce sıkıştırma` texnikasidir; biroq `ortak yüklem / tümleç`da kelishik va nisbat mosligi buzilsa `anlatım bozukluğu`, ko‘p subyektli vaziyatda `sıfır gönderim`ga tayanilsa esa noaniqlik yuzaga keladi",
+        "Chunki ellipsis faqat she’riyatda ishlatiladi va ilmiy matnlarda `ek eksiltisi` hamda `yüklem düşmesi` mutlaqo taqiqlanadi",
+        "Chunki `eksiltili tümce`da barcha fe’llar o‘chirilishi shart, aks holda `metin içi gönderim` ishlamay qoladi",
+        "Chunki `sıfır gönderim` ko‘p subyektli sahnalarda ham doim aniq bo‘ladi va `yeniden adlandırma`ga hech qachon ehtiyoj tug‘ilmaydi"
+      ],
+      "correctIndex": 0,
+      "explanation": "1-xatboshida `eksiltili tümce`ning kontekstdan qayta tiklanadigan ongli `tümce sıkıştırma` ekani, 5-xatboshida esa `ortak yüklem / tümleç`da kelishik-nisbat mosligi buzilishi `anlatım bozukluğu`ga, ko‘p aktyorli sahnalarda `sıfır gönderim`da qat’iy turish esa noaniqlikka olib kelishi aniq bayon qilingan.",
+      "explanationRu": "В 1-м абзаце эллипсис определён как осознанная техника компрессии восстанавливаемых из контекста элементов, а в 5-м указано, что несовпадение управления/залога порождает стилистическую ошибку, а упорство в нулевой анафоре при нескольких субъектах — двусмысленность.",
+      "explanations": [
+        "To‘g‘ri! Ellipsisning ongli tabiati va uning ikki asosiy chegarasi matnning 1 va 5-xatboshilariga to‘liq mos.",
+        "1-xatboshida aynan ilmiy uslub misollari («Birinci bölüm yöntemi, ikinci bölüm ise bulguları çözümler») keltirilgan.",
+        "Matnda barcha fe’llarni o‘chirish haqida emas, balki umumiy bo‘laklarni ongli ixchamlashtirish haqida so‘z boradi.",
+        "5-xatboshida aynan ko‘p aktyorli sahnalarda `sıfır gönderim` noaniqlik tug‘dirishi va aniq olmosh yo `yeniden adlandırma` shartligi aytilgan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_c2_24_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning 3-xatboshisida `alt sıralı bağlantı` (gipotaksis) bilan `yan yana dizilim` (parataksis) hamda `bağımsız parça / söz kesme` uslubiy vazifalari qanday farqlangan?",
+        "textRu": "Как в 3-м абзаце разграничены стилистические функции гипотаксиса (`alt sıralı bağlantı`), паратаксиса (`yan yana dizilim`) и приёмов `bağımsız parça` / `söz kesme`?",
+        "options": [
+          "Gipotaksis (`zarf-fiille bağlama`, `eylemsiyle daraltma`, `adlaşmış sıfat-fiil`) ilmiy fikrlashda sabab-maqsad-shart iyerarxiyasini to‘xtovsiz oqimga aylantiradi; parataksis va `virgülle bağlama` esa bog‘lovchini yashirib ritmni tezlashtiradi, `bağımsız parça` va `söz kesme` esa badiiy matnda `okur katkısı` va `boşluk doldurma`ni faollashtiradi",
+          "Gipotaksis faqat qisqa hikoyalarda, parataksis esa faqat huquqiy shartnomalarda qo‘llanadi",
+          "Parataksis tinish belgilarini butunlay bekor qiladi, gipotaksis esa `örtük bağlaç`dan voz kechib faqat uch nuqta qo‘yadi",
+          "`Bağımsız parça` va `söz kesme` matndagi barcha mantiqiy aloqalarni yo‘q qilib `bağlantı kopukluğu` hosil qilish uchun ishlatiladi"
+        ],
+        "correctIndex": 0,
+        "explanation": "3-xatboshida gipotaksis (`zarf-fiil`, `eylemsi`, `adlaşmış sıfat-fiil`) ilmiy iyerarxiya va `duraksız akış` uchun, parataksis + `virgülle bağlama` ritm tezligi va `örtük bağlaç` uchun, `bağımsız parça` va `söz kesme` esa `söylenmeyeni sezdirmek` va `okur katkısı` uchun xizmat qilishi batafsil taqqoslangan.",
+        "explanationRu": "В 3-м абзаце гипотаксис с отглагольными формами отнесён к научной иерархии причин и целей, паратаксис с запятой — к динамике и имплицитным связям, а парцеллят и умолчание — к активации читательского домысливания в художественном тексте.",
+        "explanations": [
+          "To‘g‘ri! Har uch sintaktik strategiyaning registr va vazifalari 3-xatboshiga 100% mos.",
+          "Matnda aynan teskarisi: gipotaksis murakkab ilmiy akıl yürütme uchun, `bağımsız parça` va `söz kesme` esa badiiy anlatı uchun ko‘rsatilgan.",
+          "Parataksis tinish belgilarini bekor qilmaydi, aksincha `noktalama işlevi`ni oldinga olib chiqadi.",
+          "`Bağımsız parça` va `söz kesme` tasodifiy uzilish emas, ongli ravishda `okur katkısı`ni uyg‘otuvchi badiiy vositadir."
+        ]
+      },
+      {
+        "id": "q_tr_c2_24_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning 4-xatboshisiga ko‘ra, «bu nedenle», «öte yandan» kabi `metin içi işaretleyici`lar mavjud bo‘lgan abzasda ham nima sababdan `metin tutarlılığı` yetishmasligi va `konu kayması` sodir bo‘lishi mumkin?",
+        "textRu": "Почему согласно 4-му абзацу даже в абзаце с обилием текстовых маркеров («bu nedenle», «öte yandan») может отсутствовать `metin tutarlılığı` и происходить `konu kayması`?",
+        "options": [
+          "Chunki sirtki koheziya belgilari chuqur mantiqiy `anlam köprüsü` o‘rnini bosa olmaydi; `metinsellik ölçütü` hamda oldingi gapning `yorum`ini keyingi gapning `izlek`iga bog‘lovchi `izlek-yorum dizilimi` buzilganda `düşünce sıçraması` va `konu kayması` yuz beradi",
+          "Chunki «bu nedenle» va «öte yandan» iboralari turk tilida grammatik jihatdan eskirgan va `dil bilgisel bağlaşıklık`ni buzadi",
+          "Chunki turk tilida yangi axborot (`yorum`) har doim gapning eng boshida, ma’lum axborot (`izlek`) esa kesimdan keyin kelishi kerak",
+          "Chunki `bilgisellik` mezoni har bir abzasda kamida beshta bir xil so‘zning mexanik takrorlanishini talab qiladi"
+        ],
+        "correctIndex": 0,
+        "explanation": "4-xatboshida sirtki bog‘lovchilar `anlam köprüsü`siz `metin tutarlılığı` yaratmasligi, `izlek` (ma’lum, gap boshi) → `yorum` (yangi, kesim oldi) progressiyasi buzilganda esa `konu kayması` va `düşünce sıçraması` tug‘ilishi ko‘rsatilgan.",
+        "explanationRu": "В 4-м абзаце доказано, что внешние маркеры не заменяют глубинный смысловой мост (`anlam köprüsü`), а нарушение прогрессии «тема (`izlek`) → рема (`yorum`)» ведёт к скачку мысли и сдвигу темы.",
+        "explanations": [
+          "To‘g‘ri! Sirtki `bağlaşıklık` vs chuqur `metin tutarlılığı` farqi va `izlek-yorum dizilimi` mexanizmi benuqson ifodalangan.",
+          "Bu iboralar zamonaviy turk tilining normal `metin içi işaretleyici`laridir; muammo ularning mantiqiy ko‘priksiz ishlatilishida.",
+          "Matnda buning aksi yozilgan: `izlek` gap boshida, `yorum` esa kesimga yaqin o‘rinda turadi.",
+          "2-xatboshida aynan mexanik so‘z takroridan qochib giperonim/giponim/meronimiya ishlatish tavsiya qilingan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_c2_24_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "hard",
+      "text": "Ellipsis va matn koheziyasining C2 tamoyilini ifodalovchi quyidagi turkcha akademik jumlani to‘g‘ri sintaktik tartibda yig‘ing («Ortiqcha olmosh va bog‘lovchi takrorlarini ongli ravishda kesib, umumiy kesim hamda nol referentsiyani tema-rema oqimi bilan uyg‘unlashtirgan muallif matn kogerentligini mustahkamlab o‘quvchiga uzluksiz ma’no ko‘prigi taqdim etadi»):",
+      "textRu": "Соберите академическое предложение уровня C2 о принципе эллипсиса и когезии текста в верном синтаксическом порядке:",
+      "orderedTokens": [
+        "Gereksiz zamir ve bağlaç tekrarlarını bilinçli biçimde budayıp",
+        "ortak yüklem ile sıfır gönderimi",
+        "izlek-yorum dizilimiyle uyumlu kılan yazar,",
+        "metin tutarlılığını pekiştirerek",
+        "okura kesintisiz bir anlam köprüsü sunar"
+      ],
+      "acceptedAnswers": [
+        "Gereksiz zamir ve bağlaç tekrarlarını bilinçli biçimde budayıp ortak yüklem ile sıfır gönderimi izlek-yorum dizilimiyle uyumlu kılan yazar, metin tutarlılığını pekiştirerek okura kesintisiz bir anlam köprüsü sunar.",
+        "Gereksiz zamir ve bağlaç tekrarlarını bilinçli biçimde budayıp ortak yüklem ile sıfır gönderimi izlek-yorum dizilimiyle uyumlu kılan yazar, metin tutarlılığını pekiştirerek okura kesintisiz bir anlam köprüsü sunar"
+      ],
+      "explanation": "Sintaktik oqim: `-ıp` ravishdoshli bog‘lama (`... budayıp`) → to‘ldiruvchi juftligi (`ortak yüklem ile sıfır gönderimi`) → sifatdoshli ega guruhi (`izlek-yorum dizilimiyle uyumlu kılan yazar,`) → usul ravishdoshi (`metin tutarlılığını pekiştirerek`) → yakuniy kesim guruhi (`okura kesintisiz bir anlam köprüsü sunar`).",
+      "explanationRu": "Синтаксический порядок: деепричастный оборот на `-ıp` → прямое дополнение → причастная группа подлежащего (`... uyumlu kılan yazar,`) → деепричастие образа действия (`... pekiştirerek`) → сказуемое (`... anlam köprüsü sunar`).",
+      "wrongFeedback": "Tartib: 1) «Gereksiz zamir ve bağlaç tekrarlarını bilinçli biçimde budayıp» → 2) «ortak yüklem ile sıfır gönderimi» → 3) «izlek-yorum dizilimiyle uyumlu kılan yazar,» → 4) «metin tutarlılığını pekiştirerek» → 5) «okura kesintisiz bir anlam köprüsü sunar».",
+      "wrongFeedbackRu": "Порядок: 1) «Gereksiz zamir ve bağlaç tekrarlarını bilinçli biçimde budayıp» → 2) «ortak yüklem ile sıfır gönderimi» → 3) «izlek-yorum dizilimiyle uyumlu kılan yazar,» → 4) «metin tutarlılığını pekiştirerek» → 5) «okura kesintisiz bir anlam köprüsü sunar»."
+    },
+    "freePrompt": {
+      "id": "q_tr_c2_24_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 250,
+      "text": "Matn tilshunosligi mutaxassisi sifatida quyidagi og‘ir, takrorli va `konu kayması`ga uchragan talaba qoralamasini tahlil qilib, kamida 250 so‘zlik turkcha ikki qismli tahlil va qayta yozish hisobotini yozing:\nQoralama: «O araştırmacı İstanbul'daki arşivleri taradı ve o araştırmacı Ankara'daki arşivleri de taradı ve o araştırmacı sonra eski defterleri inceledi ve yeni haritaları inceledi. Ve ayrıca eski defterler çok yıpranmıştı ve bunun sonucunda bu arada kütüphanenin yeni binası geçen yıl açıldı. Araştırmacının birinci raporu ticaret yollarını anlattı ve araştırmacının ikinci raporu ise vergi kayıtlarını anlattı.»\n1) Qoralamadagi ortiqcha olmosh/bog‘lovchi takrori, `bağlantı kopukluğu`, `konu kayması` va buzilgan `izlek-yorum dizilimi`ni `metin dil bilimi` atamalari bilan tashxislang;\n2) Matnni `fazlalığı budamak`, `sıfır gönderim`, `ek eksiltisi`, `yüklem düşmesi`, `zarf-fiille bağlama`, `bağlaçsız geçiş` va `sözcüksel bağlaşıklık` (`üst anlamlı sözcük`, `parça-bütün ilişkisi`, `yeniden adlandırma`) bilan qayta yozing;\n3) Ellipsis qachon `ekonomik anlatım` yaratishi va qachon noaniqlik yo `anlatım bozukluğu` tug‘dirishini qisqacha nazariy izohlang.",
+      "textRu": "В роли специалиста по лингвистике текста разберите приведённый в задании громоздкий черновик со сдвигом темы (`konu kayması`) и напишите на турецком аналитический отчёт и переработанный вариант объёмом не менее 250 слов: 1) диагностируйте избыточные повторы, `bağlantı kopukluğu`, `konu kayması` и сбой `izlek-yorum dizilimi`; 2) перепишите текст с помощью `sıfır gönderim`, `ek eksiltisi`, `yüklem düşmesi`, `zarf-fiille bağlama`, `bağlaçsız geçiş` и `sözcüksel bağlaşıklık`; 3) сформулируйте теоретические границы уместности эллипсиса.",
+      "contextSnippet": "Uch bo‘limli tuzilma: [1. Metin Dil Bilimsel Tanı] → [2. Eksiltili ve Tutarlı Yeniden Yazım] → [3. Ekonomik Anlatım ile Açıklık Dengesi].",
+      "sampleResponse": "1. Metin Dil Bilimsel Tanı:\nİncelenen taslak paragraf, yüzeydeki bağlaç yoğunluğuna karşın hem dil bilgisel bağlaşıklık hem de metin tutarlılığı bakımından ciddi kusurlar taşımaktadır. İlk olarak «o araştırmacı» öznesi ile «ve» bağlacının her cümlede mekanik biçimde yinelenmesi, Türkçenin doğal sıfır gönderim ve zarf-fiille bağlama olanaklarını bütünüyle göz ardı etmektedir. İkinci olarak «İstanbul'daki arşivler» ve «Ankara'daki arşivler» tamlamalarında ek eksiltisi uygulanmadığı gibi, «ticaret yollarını anlattı / vergi kayıtlarını anlattı» dizisinde açık bir yüklem düşmesi fırsatı da kaçırılmıştır. Üçüncü ve en ağır sorun ise ikinci cümlede patlak veren bağlantı kopukluğu ve konu kaymasıdır: «Bunun sonucunda» gibi nedensel bir metin içi işaretleyici kullanılmasına karşın, yıpranmış defterlerden kütüphanenin yeni binasının açılışına geçilmesi belirgin bir düşünce sıçraması yaratmakta ve kabul edilebilirlik ölçütünü zedelemektedir.\n\n2. Eksiltili ve Tutarlı Yeniden Yazım:\nAraştırmacı, İstanbul ve Ankara'daki arşivleri tarayıp eski defterler ile yeni haritaları karşılaştırmalı biçimde inceledi. Özellikle on dokuzuncu yüzyıldan kalan yazmaların varakları oldukça yıpranmıştı; bu tarihî belgeleri dijital ortama aktarmadan çözümlemeye geçmedi. Ardından iki kapsamlı rapor yayımladı: Birincisi ticaret yollarını, ikincisi ise vergi kayıtlarını çözümlüyordu. Titizlikle korunan bu kayıtlar, dönemin ekonomik dokusuna dair yeni bir anlam köprüsü sundu.\n\n3. Ekonomik Anlatım ile Açıklık Dengesi:\nYeniden yazımda önce fazlalığı budamak ilkesiyle yinelenen özneler sıfır gönderime devredilmiş, «İstanbul ve Ankara'daki» tamlamasında ek ortaklığı, son cümlede ise yüklem düşmesi ve adlaşmış sayı sıfatlarıyla özlü anlatım sağlanmıştır. Ayrıca «eski defterler → yazmaların varakları → bu tarihî belgeler → kayıtlar» gönderim zinciriyle parça-bütün ilişkisi ve üst anlamlı sözcük üzerinden sözcüksel bağlaşıklık kurulmuş, kütüphane binasına dair konu kayması ayıklanarak kesintisiz bir izlence akışı elde edilmiştir. Ne var ki eksiltili anlatım, yalnızca öncül ögenin tek anlamlı biçimde bağlamdan çıkarılabildiği ve ortak yüklemin aynı durum eki ile çatı gereksinimini paylaştığı yerlerde güvenlidir; iki farklı öznenin çakıştığı noktalarda açık bir işaret zamiriyle gönderim yahut yeniden adlandırma kullanmak metin tutarlılığının vazgeçilmez koşuludur.",
+      "rubricCriteria": [
+        {
+          "id": "c2_24_w_c1",
+          "labelUz": "Kamida 250 ta tabiiy akademik turkcha so‘z va uch bo‘limli matn tilshunosligi tahlili izchil tuzilgan",
+          "labelRu": "Не менее 250 естественных академических турецких слов и чёткая трёхчастная структура анализа"
+        },
+        {
+          "id": "c2_24_w_c2",
+          "labelUz": "Qoralamadagi `sıfır gönderim` yetishmasligi, `bağlantı kopukluğu`, `konu kayması` va yolg‘on `metin içi işaretleyici` (`bunun sonucunda`) aniq tashxislangan",
+          "labelRu": "Точно диагностированы нехватка `sıfır gönderim`, разрыв связности, сдвиг темы и ложный маркер `bunun sonucunda`"
+        },
+        {
+          "id": "c2_24_w_c3",
+          "labelUz": "Qayta yozilgan matnda `ek eksiltisi`, `yüklem düşmesi`, `zarf-fiille bağlama`, `bağlaçsız geçiş` va leksik `gönderim zinciri` tabiiy qo‘llangan",
+          "labelRu": "В переработанном тексте естественно применены `ek eksiltisi`, `yüklem düşmesi`, `zarf-fiille bağlama`, `bağlaçsız geçiş` и лексическая цепочка"
+        },
+        {
+          "id": "c2_24_w_c4",
+          "labelUz": "Ellipsis va `sıfır gönderim`ning grammatik-pragmatik chegaralari (`ortak yüklem` kelishik uyg‘unligi, ko‘p egali sahna) aniq asoslangan",
+          "labelRu": "Чётко обоснованы грамматические и прагматические границы эллипсиса и нулевой анафоры"
+        }
+      ],
+      "explanation": "Namunaviy javob (290+ so‘z) matn tilshunosligi tashxisini, `ek eksiltisi`, `yüklem düşmesi`, `sıfır gönderim` va leksik koheziya zanjiriga tayangan qayta yozishni hamda ellipsis chegaralarini mukammal birlashtiradi.",
+      "explanationRu": "Образцовый ответ (более 290 слов) объединяет лингвотекстовую диагностику, переработанный вариант с эллипсисом и лексической когезией, а также теоретическое обоснование границ эллипсиса."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_c2_24_trap",
+      "skillDomain": "grammar",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek talaba turkcha ilmiy gapda bir yo‘la uchta xatoga yo‘l qo‘ydi: 1) `ortak yüklem`da turlicha kelishik boshqaruvini qo‘shib yubordi; 2) `sıfır gönderim` o‘rniga «o» va «ve» ni hadeb takrorladi; 3) `tertip` va `bağlam` soxta ekvivalentlarini adashtirdi. Benuqson C2 turkcha tuzatishni tanlang:",
+      "textRu": "Студент допустил три ошибки сразу: совместил глаголы с разным падежным управлением, нагромоздил «o» и «ve» вместо нулевой анафоры и перепутал ложные друзья `tertip` и `bağlam`. Выберите безупречное исправление уровня C2:",
+      "sentenceWithError": "O, arşiv belgelerine titizlikle inceledi ve korudu, ve o, bu bir bağlam kâğıdı tümce tertibine göre sınıflandırdı.",
+      "options": [
+        "Arşiv belgelerini titizlikle inceleyip korudu, ardından bu bir deste kâğıdı tutarlı bir tümce dizilimine göre sınıflandırdı.",
+        "O, arşiv belgelerine inceleyip korudu ve o, bir bağlam kâğıdı tertibe göre ayırdı.",
+        "Arşiv belgelerine titizlikle inceledi ve onları korudu, sonra bu bir bağlam belgeyi tümce tertibinde topladı.",
+        "Arşiv belgelerini titizlikle inceledi ve o, korudu; bu bir deste kâğıdı ise tümce tertibine göre sınıflandırdı."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variantda barcha xatolar tuzatilgan: `incelemek` va `korumak` tushum kelishigini (`belgelerini`) boshqaradi, `inceleyip korudu` bilan ortiqcha «o» va «ve» olib tashlangan, «bir bog‘lam qog‘oz» = `bir deste kâğıt` (`bağlam` = kontekst!), «gap tartibi» esa `tümce dizilimi` (`tertip` = fitna/o‘yin!).",
+      "explanationRu": "В 1-м варианте исправлены все ошибки: верное управление винительным падежом (`belgelerini`), естественная деепричастная связка с нулевой анафорой, `bir deste kâğıt` вместо `bağlam` и `tümce dizilimi` вместо `tertip`.",
+      "explanations": [
+        "To‘g‘ri! Ham kelishik uyg‘unligi (`belgelerini`), ham `sıfır gönderim` + `zarf-fiille bağlama`, ham `deste / dizilim` tuzatishlari 100% to‘g‘ri.",
+        "`belgelerine inceleyip` kelishik xatosi saqlangan, «o» takrori hamda `bağlam / tertip` soxta ekvivalentlari tuzatilmagan.",
+        "`belgelerine inceledi` noto‘g‘ri boshqaruv, `bir bağlam belge` va `tümce tertibi` ham soxta do‘st xatosidir.",
+        "`ve o, korudu` g‘ayritabiiy takror, `tümce tertibi` esa «gap tartibi» ma’nosida noto‘g‘ri soxta ekvivalent."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_c2_24_001",
+      "lemma": "eksiltili tümce",
+      "pos": "tamlama",
+      "uz": "to‘liqsiz (elliptik) gap (ayrim bo‘lagi tushirib qoldirilgan gap)",
+      "ru": "эллиптическое предложение",
+      "exampleTr": "Yazar, 'Dışarıda ince bir yağmur, içeride çay kokusu...' gibi eksiltili tümcelerle yüklemi okurun imgelemine bırakarak sahneyi yoğunlaştırır.",
+      "exampleUz": "Muallif 'Tashqarida mayin yomg‘ir, ichkarida choy hidi...' kabi to‘liqsiz gaplar bilan kesimni o‘quvchi tasavvuriga havola qilib sahnani quyuqlashtiradi.",
+      "exampleRu": "Используя эллиптические предложения вроде «Снаружи мелкий дождь, внутри аромат чая...», автор оставляет сказуемое воображению читателя и сгущает атмосферу.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_002",
+      "lemma": "sıfır gönderim",
+      "pos": "tamlama",
+      "uz": "nol referentsiya, nol anafora (olmosh qo‘ymasdan ham gap bo‘lagini tushunish)",
+      "ru": "нулевая анафора (нулевая референция)",
+      "exampleTr": "Türkçenin zengin kişi ekleri sayesinde özne yinelenmeden ilerleyen sıfır gönderim, paragraf boyunca akıcılığı koruyan temel bir bağlaşıklık aracıdır.",
+      "exampleUz": "Turk tilining boy shaxs qo‘shimchalari tufayli ega takrorlanmay davom etadigan nol anafora abzas davomida ravonlikni saqlovchi asosiy koheziya vositasidir.",
+      "exampleRu": "Благодаря богатым личным аффиксам турецкого языка нулевая анафора без повторения подлежащего служит ключевым средством связности абзаца.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_003",
+      "lemma": "metin içi gönderim",
+      "pos": "tamlama",
+      "uz": "endoforik havola, matn ichidagi o‘zaro ishora",
+      "ru": "внутритекстовая (эндофорическая) референция",
+      "exampleTr": "Zamirler ve işaret sıfatları üzerinden kurulan metin içi gönderim, okurun önceki paragrafta tanıtılan kavramla bağını koparmamasını sağlar.",
+      "exampleUz": "Olmoshlar va ko‘rsatish sifatlari orqali quriladigan matn ichidagi havola o‘quvchining oldingi abzasda kiritilgan tushuncha bilan aloqasini uzmasligini ta’minlaydi.",
+      "exampleRu": "Внутритекстовая референция с помощью местоимений и указательных слов позволяет читателю удерживать связь с понятием, введённым в предыдущем абзаце.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_004",
+      "lemma": "gönderim zinciri",
+      "pos": "tamlama",
+      "uz": "referensial zanjir (matn bo‘ylab bir subyektni bog‘lab boruvchi ifodalar tizmasi)",
+      "ru": "референциальная цепочка",
+      "exampleTr": "Uzun bir makalede 'tasarı', 'bu düzenleme', 'söz konusu metin' şeklinde ilerleyen gönderim zinciri, sıkıcı tekrara düşmeden bütünlüğü sağlar.",
+      "exampleUz": "Uzun maqolada 'loyiha', 'ushbu tartib', 'mazkur matn' tarzida davom etadigan referensial zanjir zerikarli takrorga tushmay yaxlitlikni ta’minlaydi.",
+      "exampleRu": "Референциальная цепочка «проект — данное положение — указанный документ» в длинной статье поддерживает цельность без монотонного повтора.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_005",
+      "lemma": "eş gönderimlilik",
+      "pos": "isim",
+      "uz": "koreferentsiya (turli ifodalarning bir xil obyektga ishora qilishi)",
+      "ru": "кореферентность",
+      "exampleTr": "Aynı paragrafta iki farklı kişinin adından sonra tekil bir zamir kullanmak, eş gönderimlilik bulanıklığı yaratarak okuru duraksatır.",
+      "exampleUz": "Bir abzasda ikki xil shaxs nomidan so‘ng birlikdagi olmosh qo‘llash koreferentsiya noaniqligini keltirib chiqarib, o‘quvchini to‘xtatib qo‘yadi.",
+      "exampleRu": "Употребление единственного местоимения после упоминания двух разных лиц в одном абзаце создаёт неоднозначность кореферентности и сбивает читателя.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_006",
+      "lemma": "yerine koyma",
+      "pos": "tamlama",
+      "uz": "substitutsiya (takrordan qochib so‘z o‘rniga umumiy o‘rinbosar qo‘yish)",
+      "ru": "субституция, замещение (как средство когезии)",
+      "exampleTr": "'İlk rapor eksikti ama yenisi hayli kapsamlı' örneğindeki 'yenisi' biçimi, sözcük tekrarını önleyen zarif bir yerine koyma işlevi görür.",
+      "exampleUz": "'Birinchi hisobot chala edi, ammo yangisi ancha keng qamrovli' misolidagi 'yangisi' shakli so‘z takrorining oldini oluvchi nafis substitutsiya vazifasini bajaradi.",
+      "exampleRu": "Форма 'yenisi' в примере «Первый отчёт был неполным, но новый весьма обстоятелен» выполняет изящную функцию замещения, избавляя от повтора.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_007",
+      "lemma": "sözcüksel bağlaşıklık",
+      "pos": "tamlama",
+      "uz": "leksik koheziya (sinonim, antonim va bir mavzu maydonidagi so‘zlar orqali bog‘lanish)",
+      "ru": "лексическая когезия",
+      "exampleTr": "Aynı anlam alanına ait terimler ve eş anlamlılar aracılığıyla örülen sözcüksel bağlaşıklık, bağlaç kullanılmadan bile paragrafları sımsıkı birbirine bağlar.",
+      "exampleUz": "Bir ma’no maydoniga mansub atamalar va sinonimlar orqali to‘qiladigan leksik koheziya bog‘lovchi ishlatilmaganda ham abzaslarni mahkam bog‘laydi.",
+      "exampleRu": "Лексическая когезия, выстроенная через термины одного смыслового поля и синонимы, плотно сцепляет абзацы даже без единого союза.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_008",
+      "lemma": "dil bilgisel bağlaşıklık",
+      "pos": "tamlama",
+      "uz": "grammatik koheziya (olmosh, ellipsis, bog‘lovchi va zamon uyg‘unligi orqali bog‘lanish)",
+      "ru": "грамматическая когезия",
+      "exampleTr": "Gönderim, eksilti, yerine koyma ve bağlaç sistemlerinin eş güdümlü işlemesi, akademik metinde sağlam bir dil bilgisel bağlaşıklık oluşturur.",
+      "exampleUz": "Referentsiya, ellipsis, substitutsiya va bog‘lovchi tizimlarining uyg‘un ishlashi akademik matnda mustahkam grammatik koheziyani hosil qiladi.",
+      "exampleRu": "Слаженная работа референции, эллипсиса, замещения и союзов формирует в академическом тексте прочную грамматическую когезию.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_009",
+      "lemma": "metin tutarlılığı",
+      "pos": "tamlama",
+      "uz": "matn kogerentligi, mantiqiy-mazmuniy yaxlitlik",
+      "ru": "когерентность (смысловая цельность) текста",
+      "exampleTr": "Biçimsel bağlaçlar yerli yerinde kullanılsa bile önermeler arasında mantıksal bir akış kurulmadıkça gerçek bir metin tutarlılığından söz edilemez.",
+      "exampleUz": "Shakliy bog‘lovchilar o‘rnida qo‘llangan bo‘lsa ham, mulohazalar o‘rtasida mantiqiy oqim qurilmaguncha haqiqiy matn kogerentligi haqida so‘z yuritib bo‘lmaydi.",
+      "exampleRu": "Даже при грамотной расстановке союзов нельзя говорить о подлинной когерентности текста, если между суждениями отсутствует логическое движение.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_010",
+      "lemma": "izlence akışı",
+      "pos": "tamlama",
+      "uz": "tematik progressiya, mavzuning matn bo‘ylab izchil rivojlanishi",
+      "ru": "тематическая прогрессия",
+      "exampleTr": "Bir cümlenin sonunda tanıtılan yeni bilginin sonraki cümlenin başında konu konumuna geçmesi, okuru yormayan doğrusal bir izlence akışı yaratır.",
+      "exampleUz": "Bir gap oxirida kiritilgan yangi axborotning keyingi gap boshida mavzu o‘rniga o‘tishi o‘quvchini charchatmaydigan chiziqli tematik progressiya yaratadi.",
+      "exampleRu": "Переход новой информации из конца одной фразы в позицию темы следующей создаёт линейную тематическую прогрессию, не утомляющую читателя.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_011",
+      "lemma": "konu sürekliliği",
+      "pos": "tamlama",
+      "uz": "mavzu davomiyligi, bitta asosiy mavzuni uzmay olib borish",
+      "ru": "непрерывность (устойчивость) темы",
+      "exampleTr": "Paragraf boyunca aynı özne etrafında kurulan konu sürekliliği, özellikle kuramsal tartışmalarda bilişsel yükü belirgin biçimde azaltır.",
+      "exampleUz": "Abzas davomida bitta subyekt atrofida qurilgan mavzu davomiyligi, ayniqsa nazariy bahslarda kognitiv yuklamani sezilarli kamaytiradi.",
+      "exampleRu": "Непрерывность темы вокруг одного субъекта на протяжении абзаца ощутимо снижает когнитивную нагрузку в теоретических рассуждениях.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_012",
+      "lemma": "konu kayması",
+      "pos": "tamlama",
+      "uz": "mavzu siljishi (bir mavzudan ikkinchisiga o‘tish yoki og‘ib ketish)",
+      "ru": "сдвиг темы, смена топика",
+      "exampleTr": "Yeni bir paragrafa geçmeden yapılan ani konu kayması, okurun kurduğu anlam şemasını kırarak metni dağınık gösterir.",
+      "exampleUz": "Yangi abzasga o‘tmasdan qilingan keskin mavzu siljishi o‘quvchi tuzgan ma’no sxemasini buzib, matnni tarqoq ko‘rsatadi.",
+      "exampleRu": "Резкий сдвиг темы без перехода к новому абзацу разрушает выстроенную читателем смысловую схему и делает текст рыхлым.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_013",
+      "lemma": "izlek-yorum dizilimi",
+      "pos": "tamlama",
+      "uz": "tema-rema joylashuvi (ma’lum axborotdan yangi urg‘uli axborotga tartib)",
+      "ru": "актуальное членение (порядок «тема — рема»)",
+      "exampleTr": "Türkçede yeni ve vurgulu bilginin yüklemin hemen önüne yerleştirilmesi, izlek-yorum diziliminin söz dizimine doğrudan yansımasıdır.",
+      "exampleUz": "Turk tilida yangi va urg‘uli ma’lumotning kesimdan darhol oldinga qo‘yilishi tema-rema tartibining sintaksisda bevosita aks etishidir.",
+      "exampleRu": "Размещение новой и акцентированной информации непосредственно перед сказуемым в турецком напрямую отражает порядок «тема — рема».",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_014",
+      "lemma": "bilgi akışı",
+      "pos": "tamlama",
+      "uz": "axborot oqimi (matnda ma’lumotlarning bosqichma-bosqich ochilishi)",
+      "ru": "информационный поток (в тексте)",
+      "exampleTr": "Dengeli bir bilgi akışı, okura önce bilinen zemini hatırlatıp ardından yeni savı kademeli biçimde sunmayı gerektirir.",
+      "exampleUz": "Muvozanatli axborot oqimi o‘quvchiga avval ma’lum zaminni eslatib, so‘ng yangi tezisni bosqichma-bosqich taqdim etishni talab qiladi.",
+      "exampleRu": "Сбалансированный информационный поток требует сначала напомнить читателю известную основу, а затем постепенно вводить новый тезис.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_015",
+      "lemma": "bilgi paketleme",
+      "pos": "tamlama",
+      "uz": "axborotni qadoqlash (qaysi ma’lumotni bosh gapga, qaysisini ergash gapga joylash tanlovi)",
+      "ru": "упаковка информации (в синтаксическую структуру)",
+      "exampleTr": "Aynı olayı etken, edilgen ya da devrik tümceyle aktarmak, yazarın hangi unsuru öne çıkarmak istediğine bağlı bir bilgi paketleme stratejisidir.",
+      "exampleUz": "Bir xil voqeani aniq, majhul yoki inversiyali gap bilan bayon etish muallif qaysi unsurga urg‘u bermoqchiligiga bog‘liq axborotni qadoqlash strategiyasidir.",
+      "exampleRu": "Передача одного события в действительном, страдательном или инверсионном строе представляет собой стратегию упаковки информации под нужный фокус автора.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_016",
+      "lemma": "öncül öge",
+      "pos": "tamlama",
+      "uz": "antetsedent (olmosh yoki ellipsis ishora qilayotgan oldingi birlik)",
+      "ru": "антецедент",
+      "exampleTr": "Zamir ile öncül öge arasına çok sayıda uzun yan tümce girdiğinde okurun anlam bağını kurması güçleşir.",
+      "exampleUz": "Olmosh bilan uning antetsedenti orasiga ko‘plab uzun ergash gaplar kirib qolganda o‘quvchi uchun ma’no bog‘liqligini tiklash qiyinlashadi.",
+      "exampleRu": "Когда между местоимением и его антецедентом вклинивается слишком много длинных придаточных, читателю становится трудно восстановить смысловую связь.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_017",
+      "lemma": "ardıl öge",
+      "pos": "tamlama",
+      "uz": "anaforik/keyingi unsur (oldingi tushunchani matnda davom ettiruvchi shakl)",
+      "ru": "анафор, последующий кореферентный элемент",
+      "exampleTr": "Eksiltili bir tümcede düşürülen ardıl öge ancak önceki tümcenin yapısal paralelliği korunduğu sürece belirsizlik yaratmadan çözümlenir.",
+      "exampleUz": "Elliptik gapda tushirib qoldirilgan keyingi unsur faqat oldingi gapning tarkibiy parallelligi saqlangandagina noaniqliksiz anglanadi.",
+      "exampleRu": "Опущенный в эллиптическом предложении последующий элемент однозначно восстанавливается лишь при сохранении структурного параллелизма с предыдущей фразой.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_018",
+      "lemma": "bağlaçsız anlatım",
+      "pos": "tamlama",
+      "uz": "asindeton, bog‘lovchisiz ifoda usuli",
+      "ru": "бессоюзие, асиндетон",
+      "exampleTr": "'Geldim, gördüm, yendim' örneğindeki bağlaçsız anlatım, gereksiz geçiş sözcüklerini atarak eylemlerin ardışık hızını ve kesinliğini vurgular.",
+      "exampleUz": "'Keldim, ko‘rdim, yengdim' misolidagi bog‘lovchisiz bayon ortiqcha o‘tish so‘zlarini olib tashlab, harakatlarning ketma-ket shiddati va qat’iyligini ta’kidlaydi.",
+      "exampleRu": "Бессоюзие в примере «Пришёл, увидел, победил» отбрасывает лишние связки и подчёркивает стремительность и решительность действий.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_019",
+      "lemma": "bağlaçsız geçiş",
+      "pos": "tamlama",
+      "uz": "bog‘lovchisiz o‘tish (mantiqiy aloqasi kontekstdan anglashiladigan bog‘lanish)",
+      "ru": "бессоюзный переход",
+      "exampleTr": "Usta deneme yazarları, 'dolayısıyla' veya 'oysa' gibi ağır bağlaçları yığmak yerine keskin bir bağlaçsız geçişle okuru doğrudan sonuca çarptırır.",
+      "exampleUz": "Usta esse mualliflari 'binobarin' yoki 'holbuki' kabi og‘ir bog‘lovchilarni qalashtirish o‘rniga keskin bog‘lovchisiz o‘tish bilan o‘quvchini bevosita xulosaga olib chiqadi.",
+      "exampleRu": "Опытные эссеисты вместо нагромождения тяжеловесных союзов используют резкий бессоюзный переход, сталкивая читателя напрямую с выводом.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_020",
+      "lemma": "yan yana dizilim",
+      "pos": "tamlama",
+      "uz": "parataksis (gaplarni teng huquqli ravishda yonma-yon joylashtirish)",
+      "ru": "паратаксис, соположение предложений",
+      "exampleTr": "Hiyerarşik yan tümceler yerine eşit ağırlıklı tümcelerin yan yana dizilimi, modern öyküde nesnel bir kamera gözü etkisi doğurur.",
+      "exampleUz": "Iyerarxik ergash gaplar o‘rniga teng vaznli gaplarning yonma-yon joylashuvi zamonaviy hikoyada xolis kamera nigohi samarasini beradi.",
+      "exampleRu": "Соположение равноправных предложений вместо сложных подчинённых конструкций создаёт в современном рассказе эффект беспристрастного объектива камеры.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_021",
+      "lemma": "alt sıralı bağlantı",
+      "pos": "tamlama",
+      "uz": "gipotaksis, tobe bog‘lanish (asosiy va ergash gaplar iyerarxiyasi)",
+      "ru": "гипотаксис, подчинительная связь",
+      "exampleTr": "Nedensellik, koşul ve amaç ilişkilerini tek bir uzun tümcede ören alt sıralı bağlantı, akademik ve hukuki metinlerin başlıca yapı taşını oluşturur.",
+      "exampleUz": "Sababiyat, shart va maqsad munosabatlarini bitta uzun gap ichida to‘qiydigan tobe bog‘lanish akademik va huquqiy matnlarning asosiy tayanchini tashkil etadi.",
+      "exampleRu": "Гипотаксис, сплетающий отношения причины, условия и цели в одной развёрнутой фразе, служит главным строительным блоком научных и юридических текстов.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_022",
+      "lemma": "eş güdümlü bağlanma",
+      "pos": "tamlama",
+      "uz": "teng bog‘lanish, koordinatsiya",
+      "ru": "сочинительная связь, координация",
+      "exampleTr": "İki bağımsız yargı arasında eş güdümlü bağlanma kurulurken yüklem kiplerinin ve çatıların birbiriyle uyumlu olmasına özen gösterilmelidir.",
+      "exampleUz": "Ikki mustaqil hukm o‘rtasida teng bog‘lanish o‘rnatilar ekan, kesim mayllari va nisbatlarining o‘zaro uyg‘un bo‘lishiga e’tibor qaratish lozim.",
+      "exampleRu": "При построении сочинительной связи между двумя самостоятельными суждениями важно следить за согласованием наклонений и залогов сказуемых.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_023",
+      "lemma": "yüklem düşmesi",
+      "pos": "tamlama",
+      "uz": "kesim ellipsisi, gapda takrorlanuvchi kesimning tushirib qoldirilishi",
+      "ru": "эллипсис сказуемого (гэппинг)",
+      "exampleTr": "'Tarihçi belgeleri tarar, sosyolog toplumu' örneğindeki yüklem düşmesi, karşılaştırmayı sıkılaştırarak cümleye veciz bir ritim kazandırır.",
+      "exampleUz": "'Tarixchi hujjatlarni o‘rganadi, sotsiolog jamiyatni' misolidagi kesim ellipsisi qiyosni tig‘izlashtirib gapga lo‘nda ritm baxsh etadi.",
+      "exampleRu": "Эллипсис сказуемого в фразе «Историк изучает документы, социолог — общество» сжимает сравнение и придаёт предложению афористический ритм.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_024",
+      "lemma": "nesne eksiltisi",
+      "pos": "tamlama",
+      "uz": "to‘ldiruvchi ellipsisi (kontekstdan aniq bo‘lgan to‘ldiruvchini tushirish)",
+      "ru": "эллипсис дополнения",
+      "exampleTr": "'Raporu dün akşam okudum, bu sabah da kurulun önüne koydum' cümlesinde ikinci yargıdaki nesne eksiltisi, Türkçenin doğal ekonomisini gösterir.",
+      "exampleUz": "'Hisobotni kecha oqshom o‘qidim, bugun ertalab esa kengash oldiga qo‘ydim' gapida ikkinchi qismdagi to‘ldiruvchi ellipsisi turk tilining tabiiy tejamkorligini ko‘rsatadi.",
+      "exampleRu": "Эллипсис дополнения во второй части фразы «Отчёт я прочёл вчера вечером, а сегодня утром вынес на совет» отражает естественную экономию турецкого языка.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_025",
+      "lemma": "ek eksiltisi",
+      "pos": "tamlama",
+      "uz": "qo‘shimcha ellipsisi (uyushiq bo‘laklarda umumiy qo‘shimchani oxirgisiga qo‘shish)",
+      "ru": "групповое оформление (подвешенная аффиксация)",
+      "exampleTr": "'Okul, kütüphane ve arşivlerde' yapısında olduğu gibi yalnızca son ögeye getirilen ek eksiltisi, Türkçede ek yığılmasını önleyen zarif bir kuraldır.",
+      "exampleUz": "'Maktab, kutubxona va arxivlarda' tuzilmasidagidek faqat oxirgi bo‘lakka qo‘shiladigan qo‘shimcha ellipsisi turk tilida affiks yig‘ilib ketishining oldini oluvchi nafis qoidadir.",
+      "exampleRu": "Подвешенная аффиксация, как в конструкции «в школах, библиотеках и архивах» с общим окончанием в конце, избавляет турецкую речь от нагромождения аффиксов.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_026",
+      "lemma": "ortak yüklem",
+      "pos": "tamlama",
+      "uz": "umumiy kesim (bir nechta gap qismiga baravar xizmat qiluvchi kesim)",
+      "ru": "общее сказуемое",
+      "exampleTr": "İki farklı öznenin tek bir ortak yükleme bağlandığı sıralı tümcelerde kişi ve sayı uyumunun bozulmamasına dikkat etmek şarttır.",
+      "exampleUz": "Ikki xil eganing yagona umumiy kesimga bog‘langan qator gaplarida shaxs va son moslashuvi buzilmasligiga diqqat qilish shart.",
+      "exampleRu": "В бессоюзных рядах, где два разных подлежащих подчинены общему сказуемому, необходимо следить за соблюдением согласования в лице и числе.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_027",
+      "lemma": "ortak özne",
+      "pos": "tamlama",
+      "uz": "umumiy ega",
+      "ru": "общее подлежащее",
+      "exampleTr": "Aynı kişinin peş peşe yaptığı eylemleri tek bir ortak özne altında toplamak, anlatımı gereksiz zamir yükünden arındırır.",
+      "exampleUz": "Bir shaxsning ketma-ket bajargan harakatlarini yagona umumiy ega ostida jamlash bayonni ortiqcha olmosh yukidan xalos qiladi.",
+      "exampleRu": "Объединение последовательных действий одного лица под общим подлежащим очищает повествование от избыточных местоимений.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_028",
+      "lemma": "ortak tümleç",
+      "pos": "tamlama",
+      "uz": "umumiy ikkinchi darajali bo‘lak (hol yoki to‘ldiruvchi)",
+      "ru": "общий второстепенный член предложения",
+      "exampleTr": "Farklı hâl ekleri isteyen iki fiilin aynı ortak tümlece bağlanması, Türkçede en sık rastlanan anlatım bozukluklarından birini doğurur.",
+      "exampleUz": "Turli kelishik qo‘shimchalarini talab qiladigan ikki fe’lni bitta umumiy bo‘lakka bog‘lash turk tilida eng ko‘p uchraydigan uslubiy xatolardan birini keltirib chiqaradi.",
+      "exampleRu": "Подчинение двух глаголов с разным падежным управлением одному общему дополнению порождает одну из самых частых стилистических ошибок в турецком.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_029",
+      "lemma": "bağımsız parça",
+      "pos": "tamlama",
+      "uz": "partsellyat, uslubiy maqsadda alohida ajratilgan mustaqil parcha",
+      "ru": "парцеллят, обособленный фрагмент фразы",
+      "exampleTr": "'Karar kesinleşti. Hem de oy birliğiyle.' örneğinde noktayla ayrılan bağımsız parça, vurguyu ikinci unsura çekerek etkiyi katlar.",
+      "exampleUz": "'Qaror qat’iylashdi. Tag‘in bir ovozdan.' misolida nuqta bilan ajratilgan mustaqil parcha urg‘uni ikkinchi unsurga tortib ta’sirni oshiradi.",
+      "exampleRu": "Вынесенный за точку фрагмент в примере «Решение утверждено. Причём единогласно.» переносит акцент на второе звено и усиливает выразительность.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_030",
+      "lemma": "kesik tümce",
+      "pos": "tamlama",
+      "uz": "uzilgan gap (tugallanmay qolgan, ko‘p nuqta bilan uzilgan ifoda)",
+      "ru": "усечённое (незаконченное) предложение",
+      "exampleTr": "Diyalogda duygu yoğunluğunun doruğa çıktığı anda bırakılan kesik tümce, söylenmeyen sözün ağırlığını okura doğrudan hissettirir.",
+      "exampleUz": "Dialogda his-tuyg‘u shiddati cho‘qqiga chiqqan paytda qoldirilgan uzilgan gap aytilmagan so‘zning zalvorini o‘quvchiga bevosita sezdiradi.",
+      "exampleRu": "Усечённое предложение, оставленное в кульминации эмоционального диалога, заставляет читателя ощутить весомость недосказанного.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_031",
+      "lemma": "söz kesme",
+      "pos": "tamlama",
+      "uz": "aposiopeza, nutqni ataylab yarim yo‘lda to‘xtatish uslubiy usuli",
+      "ru": "умолчание, апозиопезис",
+      "exampleTr": "Hatip, 'Bu uyarıyı dikkate almazsak...' diyerek başvurduğu söz kesme sanatıyla olası sonucu dinleyicinin zihninde yankılandırdı.",
+      "exampleUz": "Notiq 'Bu ogohlantirishni inobatga olmasak...' deya murojaat qilgan nutqni uzish san’ati orqali ehtimoliy oqibatning tinglovchi ongida aks-sado berishiga erishdi.",
+      "exampleRu": "Прибегнув к приёму умолчания словами «Если мы проигнорируем это предупреждение...», оратор заставил вероятный итог прозвучать в сознании аудитории.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_032",
+      "lemma": "örtük bağlaç",
+      "pos": "tamlama",
+      "uz": "yashirin bog‘lovchi (yozilmagan, ammo ikki gap orasida sezilib turadigan mantiqiy aloqa)",
+      "ru": "имплицитный союз (подразумеваемая логическая связка)",
+      "exampleTr": "'Bütçe kısıtlıydı; ekip projeyi yine de tamamladı' cümlesinde noktalı virgül, açıkça yazılmayan karşıtlık ilişkisi için örtük bağlaç işlevi taşır.",
+      "exampleUz": "'Byudjet cheklangan edi; jamoa loyihani baribir yakunladi' gapida nuqtali vergul ochiq yozilmagan ziddiyat munosabati uchun yashirin bog‘lovchi vazifasini bajaradi.",
+      "exampleRu": "В предложении «Бюджет был ограничен; команда всё же завершила проект» точка с запятой служит имплицитным союзом для невыраженного противопоставления.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_033",
+      "lemma": "örtük geçiş",
+      "pos": "tamlama",
+      "uz": "yashirin o‘tish (ochiq bog‘lovchisiz, ma’noviy ko‘prik orqali keyingi fikrga o‘tish)",
+      "ru": "скрытый (имплицитный) переход",
+      "exampleTr": "Usta yazarlar, paragraf başlarında mekanik geçiş kalıpları yerine son cümlenin anahtar imgesini devralan örtük geçişleri yeğler.",
+      "exampleUz": "Usta yozuvchilar abzas boshlarida mexanik o‘tish qoliplari o‘rniga oxirgi gapning tayanch obrazini qabul qilib oluvchi yashirin o‘tishlarni afzal ko‘radilar.",
+      "exampleRu": "Мастера слова предпочитают в начале абзацев не шаблонные связки, а скрытые переходы, подхватывающие ключевой образ предыдущей фразы.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_034",
+      "lemma": "tümce sıkıştırma",
+      "pos": "tamlama",
+      "uz": "gapni zichlash, sintaktik kompressiya",
+      "ru": "синтаксическая компрессия, сжатие фразы",
+      "exampleTr": "Sıfat-fiil öbekleri ve eksilti yoluyla yapılan tümce sıkıştırma, haber başlıklarında ve akademik özetlerde az sözle yüksek yoğunluk sağlar.",
+      "exampleUz": "Sifatdosh iboralari va ellipsis orqali amalga oshiriladigan gapni zichlash yangilik sarlavhalari hamda ilmiy annotatsiyalarda oz so‘z bilan yuqori zichlik beradi.",
+      "exampleRu": "Синтаксическая компрессия с помощью причастных оборотов и эллипсиса обеспечивает в заголовках и аннотациях высокую плотность смысла при минимуме слов.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_035",
+      "lemma": "ekonomik anlatım",
+      "pos": "tamlama",
+      "uz": "tejamkor bayon, ortiqcha so‘zlarsiz lo‘nda ifoda",
+      "ru": "экономное изложение, лаконичность речи",
+      "exampleTr": "Ekonomik anlatım yalnızca kısa cümleler kurmak değil, her sözcüğün metinde yeri doldurulamaz bir görev üstlenmesini sağlamaktır.",
+      "exampleUz": "Tejamkor bayon faqat qisqa gaplar tuzish emas, balki har bir so‘z matnda o‘rnini bosib bo‘lmaydigan vazifa bajarishini ta’minlashdir.",
+      "exampleRu": "Экономное изложение заключается не просто в коротких фразах, а в том, чтобы каждое слово выполняло в тексте незаменимую функцию.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_036",
+      "lemma": "özlü anlatım",
+      "pos": "tamlama",
+      "uz": "lo‘nda va mazmunli ifoda, hikmatli qisqalik",
+      "ru": "сжатое и ёмкое изложение, лапидарность",
+      "exampleTr": "Klasik deneme geleneğinin en güçlü özelliği, uzun açıklamalara boğulmadan okurun zihninde genişleyen özlü anlatımıdır.",
+      "exampleUz": "Mumtoz esse an’anasining eng kuchli xususiyati uzun izohlarga botib ketmay, o‘quvchi ongida kengayadigan lo‘nda va mazmunli bayonidir.",
+      "exampleRu": "Сильнейшая черта классической эссеистики — её ёмкое и лапидарное изложение, раскрывающееся в сознании читателя без лишних пояснений.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_037",
+      "lemma": "dolaysız geçiş",
+      "pos": "tamlama",
+      "uz": "bevosita o‘tish (oraliq kirish so‘zlarsiz to‘g‘ridan-to‘g‘ri keyingi qismga o‘tish)",
+      "ru": "прямой, непосредственный переход",
+      "exampleTr": "Betimlemeden doğrudan iç monoloğa yapılan dolaysız geçiş, romanın temposunu hızlandırarak okuru karakterin bilincine çeker.",
+      "exampleUz": "Tasvirdan to‘g‘ridan-to‘g‘ri ichki monologga qilingan bevosita o‘tish roman tempini tezlashtirib, o‘quvchini qahramon ongiga tortadi.",
+      "exampleRu": "Прямой переход от описания сразу к внутреннему монологу ускоряет темп романа и погружает читателя непосредственно в сознание героя.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_038",
+      "lemma": "kısa soluklu tümce",
+      "pos": "tamlama",
+      "uz": "qisqa nafasli keskin gap (dinamika va taranglik beruvchi qisqa jumla)",
+      "ru": "короткая, отрывистая фраза",
+      "exampleTr": "Uzun bir çözümleme paragrafının sonunda yer alan tek bir kısa soluklu tümce, okurun dikkatini bıçak gibi ana noktaya sabitler.",
+      "exampleUz": "Uzun tahliliy abzas oxirida keladigan yagona qisqa keskin gap o‘quvchi diqqatini tig‘dek asosiy nuqtaga qadaydi.",
+      "exampleRu": "Единственная короткая, отрывистая фраза в конце длинного аналитического абзаца мгновенно приковывает внимание читателя к главному выводу.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_039",
+      "lemma": "akışı hızlandırmak",
+      "pos": "fiil",
+      "uz": "matn oqimini tezlashtirmoq, ritmni jonlantirmoq",
+      "ru": "ускорить течение текста, придать динамику",
+      "exampleTr": "Olay örgüsünün tırmandığı bölümde bağlaçsız sıralı tümceler kullanmak, anlatının akışını hızlandırarak gerilimi canlı tutar.",
+      "exampleUz": "Sujet keskinlashgan qismda bog‘lovchisiz qator gaplarni qo‘llash hikoya oqimini tezlashtirib, taranglikni jonli saqlaydi.",
+      "exampleRu": "Использование бессоюзных рядов в момент нарастания сюжета ускоряет течение повествования и поддерживает напряжение.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_040",
+      "lemma": "metin dokusu",
+      "pos": "tamlama",
+      "uz": "matn to‘qimasi, tekstura (birliklarni bir-biriga bog‘lab turuvchi ichki struktura)",
+      "ru": "текстура (ткань) текста",
+      "exampleTr": "Gönderim, eksilti ve eş anlamlı seçimleri uyum içinde işlediğinde metin dokusu, dışarıdan bakıldığında dikiş yeri görünmeyen bir bütünlük kazanır.",
+      "exampleUz": "Referentsiya, ellipsis va sinonim tanlovlari uyg‘un ishlaganda matn to‘qimasi tashqaridan chok o‘rni sezilmaydigan yaxlitlik kasb etadi.",
+      "exampleRu": "Когда референция, эллипсис и синонимические замены работают согласованно, ткань текста обретает бесшовную цельность.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_041",
+      "lemma": "metin örgüsü",
+      "pos": "tamlama",
+      "uz": "matn arxitektonikasi, kompozitsion to‘qilishi",
+      "ru": "композиционное переплетение (архитектоника) текста",
+      "exampleTr": "Çok katmanlı bir makalede alt başlıkların ve geri gönderimlerin kurduğu metin örgüsü, okura karmaşık savlar arasında yönünü buldurur.",
+      "exampleUz": "Ko‘p qatlamli maqolada kichik sarlavhalar va ortga ishoralar qurgan matn to‘qilishi o‘quvchiga murakkab dalillar orasida yo‘l topishga yordam beradi.",
+      "exampleRu": "Архитектоника текста, созданная подзаголовками и обратными отсылками в многослойной статье, помогает читателю ориентироваться среди сложных доводов.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_042",
+      "lemma": "metin dil bilimi",
+      "pos": "tamlama",
+      "uz": "matn tilshunosligi (gap doirasidan chiqib butun matn tuzilishini o‘rganuvchi soha)",
+      "ru": "лингвистика текста",
+      "exampleTr": "Cümle sınırının ötesine geçen metin dil bilimi, bir tümce yığınının hangi koşullarda anlamlı bir iletişim birimine dönüştüğünü araştırır.",
+      "exampleUz": "Gap chegarasidan tashqariga chiqadigan matn tilshunosligi gaplar yig‘indisi qaysi sharoitlarda mazmunli muloqot birligiga aylanishini tadqiq etadi.",
+      "exampleRu": "Выходя за пределы отдельной фразы, лингвистика текста исследует, при каких условиях набор предложений становится осмысленной единицей коммуникации.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_043",
+      "lemma": "metinsellik ölçütü",
+      "pos": "tamlama",
+      "uz": "matnlik mezoni (koheziya, kogerentlik, maqsadlilik kabi yetti mezon)",
+      "ru": "критерий текстуальности",
+      "exampleTr": "Bağlaşıklık ve tutarlılık başta olmak üzere yedi temel metinsellik ölçütünden yoksun bir yazı, okurun zihninde kopuk notlar yığını olarak kalır.",
+      "exampleUz": "Koheziya va kogerentlik boshchiligidagi yetti asosiy matnlik mezonidan mahrum yozuv o‘quvchi ongida uzuq-yuluq qaydlar to‘plami bo‘lib qoladi.",
+      "exampleRu": "Запись, лишённая семи базовых критериев текстуальности во главе с когезией и когерентностью, остаётся в сознании читателя разрозненным набором заметок.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_044",
+      "lemma": "kabul edilebilirlik",
+      "pos": "isim",
+      "uz": "qabul qilinuvchanlik (o‘quvchining matnni mantiqli va o‘rinli deb qabul qilishi)",
+      "ru": "приемлемость (критерий текстуальности)",
+      "exampleTr": "Aşırı yoğun eksiltilerle dolu bir metin dil bilgisi açısından doğru olsa bile okur nezdinde kabul edilebilirlik sınırını zorlayabilir.",
+      "exampleUz": "Haddan ortiq zich ellipsislar bilan to‘la matn grammatik jihatdan to‘g‘ri bo‘lsa ham, o‘quvchi nazarida qabul qilinuvchanlik chegarasini zo‘riqtirishi mumkin.",
+      "exampleRu": "Текст, перегруженный эллипсисами, даже оставаясь грамматически верным, может нарушить порог приемлемости для читателя.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_045",
+      "lemma": "bilgisellik",
+      "pos": "isim",
+      "uz": "axborotiylik (matndagi kutilgan va yangi ma’lumotlar nisbati)",
+      "ru": "информативность (критерий текстуальности)",
+      "exampleTr": "Her cümlesi bilinen gerçekleri yineleyen bir yazının bilgisellik düzeyi düşük kalır ve okurun ilgisini hızla yitirir.",
+      "exampleUz": "Har bir gapi ma’lum haqiqatlarni takrorlaydigan yozuvning axborotiylik darajasi past bo‘lib qoladi va o‘quvchi qiziqishini tez yo‘qotadi.",
+      "exampleRu": "У текста, каждая фраза которого повторяет общеизвестные истины, остаётся низкий уровень информативности, и он быстро теряет интерес читателя.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_046",
+      "lemma": "durumsallık",
+      "pos": "isim",
+      "uz": "vaziyatlilik (matnning aniq muloqot holati va sharoitiga mosligi)",
+      "ru": "ситуативность (критерий текстуальности)",
+      "exampleTr": "Kısa bir uyarı levhasının tek sözcükle tam bir anlam iletebilmesi, metin dil biliminde durumsallık ilkesinin en somut kanıtıdır.",
+      "exampleUz": "Qisqa ogohlantirish lavhasining birgina so‘z bilan to‘liq ma’no yetkaza olishi matn tilshunosligida vaziyatlilik tamoyilining eng aniq dalilidir.",
+      "exampleRu": "Способность короткой предупреждающей таблички передать законченный смысл одним словом — наглядное доказательство принципа ситуативности в лингвистике текста.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_047",
+      "lemma": "amaçlılık",
+      "pos": "isim",
+      "uz": "maqsadlilik, intensionallik (muallifning koherent matn yaratish niyati)",
+      "ru": "интенциональность, целенаправленность (критерий текстуальности)",
+      "exampleTr": "Yazarın bilerek kurduğu eksiltili yapıların arkasındaki amaçlılık sezildiğinde okur, boşlukları rastgele eksiklik değil, bilinçli bir üslup tercihi olarak okur.",
+      "exampleUz": "Muallif ataylab qurgan elliptik tuzilmalar ortidagi maqsadlilik sezilganda o‘quvchi bo‘shliqlarni tasodifiy nuqson emas, balki ongli uslubiy tanlov deb o‘qiydi.",
+      "exampleRu": "Когда угадывается интенциональность эллиптических конструкций автора, читатель воспринимает пропуски не как небрежность, а как осознанный стилистический приём.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_048",
+      "lemma": "bağlantı kopukluğu",
+      "pos": "tamlama",
+      "uz": "bog‘lanish uzilishi, koheziya sinishi",
+      "ru": "разрыв связности, логический сбой между частями",
+      "exampleTr": "İki paragraf arasındaki bağlantı kopukluğu, çoğu zaman yazarın zihninde apaçık olan ara basamağı kâğıda aktarmayı unutmasından doğar.",
+      "exampleUz": "Ikki abzas o‘rtasidagi bog‘lanish uzilishi ko‘pincha muallif ongida ravshan bo‘lgan oraliq bosqichni qog‘ozga tushirishni unutganidan kelib chiqadi.",
+      "exampleRu": "Разрыв связности между двумя абзацами чаще всего возникает из-за того, что автор забывает перенести на бумагу промежуточное звено, очевидное в его уме.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_049",
+      "lemma": "düşünce sıçraması",
+      "pos": "tamlama",
+      "uz": "fikr sakrashi (oraliq mantiqiy bo‘g‘insiz keskin boshqa fikrga o‘tish)",
+      "ru": "скачок мысли",
+      "exampleTr": "Taslağın ilk okumasında fark edilen düşünce sıçramaları, eklenen kısa bir köprü tümceyle giderilerek anlatım akıcılaştırıldı.",
+      "exampleUz": "Qoralamani ilk o‘qishda sezilgan fikr sakrashlari qo‘shilgan qisqa ko‘prik gap bilan bartaraf etilib, bayon ravonlashtirildi.",
+      "exampleRu": "Скачки мысли, замеченные при первом чтении черновика, были устранены короткими связующими фразами, что сделало изложение плавным.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_050",
+      "lemma": "üst anlamlı sözcük",
+      "pos": "tamlama",
+      "uz": "giperonim, umumlashtiruvchi yuqori tushuncha so‘zi",
+      "ru": "гипероним",
+      "exampleTr": "İlk cümlede geçen 'sürdürülebilir tahvil' kavramını ikinci cümlede 'bu finansal araç' biçiminde üst anlamlı sözcükle karşılamak, metne zarafet katar.",
+      "exampleUz": "Birinchi gapda kelgan 'barqaror obligatsiya' tushunchasini ikkinchi gapda 'ushbu moliyaviy vosita' tarzida giperonim bilan almashtirish matnga nafislik beradi.",
+      "exampleRu": "Замена понятия «устойчивая облигация» из первой фразы гиперонимом «этот финансовый инструмент» во второй придаёт тексту стилистическую точность.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_051",
+      "lemma": "alt anlamlı sözcük",
+      "pos": "tamlama",
+      "uz": "giponim, xususiy ma’noli tushuncha so‘zi",
+      "ru": "гипоним",
+      "exampleTr": "Genel bir 'ulaşım altyapısı' yargısının ardından 'banliyö hattı' ve 'liman demir yolu' gibi alt anlamlı sözcüklerin gelmesi, metni somutlaştırarak bağlar.",
+      "exampleUz": "Umumiy 'transport infratuzilmasi' fikridan keyin 'shahar atrofi liniyasi' va 'port temir yo‘li' kabi giponimlarning kelishi matnni konkretlashtirib bog‘laydi.",
+      "exampleRu": "Появление гипонимов вроде «пригородная линия» и «портовая железная дорога» после общего тезиса о транспортной инфраструктуре конкретизирует и скрепляет текст.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_052",
+      "lemma": "parça-bütün ilişkisi",
+      "pos": "tamlama",
+      "uz": "qism va butun munosabati, meronimiya",
+      "ru": "отношение «часть — целое», меронимия",
+      "exampleTr": "'Tarihî külliye restore edildi; kubbe kurşunları ve revak kemerleri yenilendi' cümlesinde bağlaşıklık, doğrudan parça-bütün ilişkisiyle sağlanır.",
+      "exampleUz": "'Tarixiy majmua restavratsiya qilindi; gumbaz qo‘rg‘oshinlari va ravoq arkalari yangilandi' gapida koheziya bevosita qism-butun munosabati orqali ta’minlanadi.",
+      "exampleRu": "В предложении «Исторический комплекс отреставрирован; свинцовая кровля купола и арки галереи обновлены» когезия строится напрямую на отношении «часть — целое».",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_053",
+      "lemma": "sözcük tekrarı",
+      "pos": "tamlama",
+      "uz": "leksik takror (uslubiy urg‘u yoki koheziya uchun so‘zni qayta keltirish)",
+      "ru": "лексический повтор",
+      "exampleTr": "Hukuki ve bilimsel metinlerde belirsizliği sıfıra indirmek amacıyla bilinçli yapılan sözcük tekrarı, kusur değil, kesinlik güvencesidir.",
+      "exampleUz": "Huquqiy va ilmiy matnlarda noaniqlikni nolga tushirish uchun ongli ravishda qilinadigan leksik takror nuqson emas, balki aniqlik kafolatidir.",
+      "exampleRu": "Осознанный лексический повтор в юридических и научных текстах ради исключения двусмысленности является не недостатком, а гарантией точности.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_054",
+      "lemma": "yeniden adlandırma",
+      "pos": "tamlama",
+      "uz": "qayta nomlash (bir tushunchani matn davomida yangi baholovchi ifoda bilan atash)",
+      "ru": "переименование, перифрастическая номинация",
+      "exampleTr": "Köşe yazarı, aynı ekonomik önlemi sonraki paragrafta 'bu geçici pansuman' şeklinde yeniden adlandırma yoluyla hem bağı kurdu hem de eleştirel tutumunu sezdirmiş oldu.",
+      "exampleUz": "Ustun muallifi o‘sha iqtisodiy chorani keyingi abzasda 'bu vaqtinchalik malham' deya qayta nomlash orqali ham bog‘liqlik o‘rnatdi, ham tanqidiy munosabatini bildirdi.",
+      "exampleRu": "Переименовав ту же экономическую меру в следующем абзаце во «временную припарку», колумнист одновременно связал текст и выразил критическую позицию.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_055",
+      "lemma": "zamirleştirme",
+      "pos": "isim",
+      "uz": "pronominalizatsiya (ot birikmasini olmosh bilan almashtirish)",
+      "ru": "прономинализация",
+      "exampleTr": "Uzun bir tamlamayı her tümcede yinelemek yerine yerinde zamirleştirme uygulamak, metni hafifletirken gönderim yönünü net tutar.",
+      "exampleUz": "Uzun ot birikmasini har gapda takrorlash o‘rniga o‘rinli pronominalizatsiya qo‘llash matnni yengillashtirib, ishora yo‘nalishini aniq saqlaydi.",
+      "exampleRu": "Уместная прономинализация вместо повтора длинного именного словосочетания в каждой фразе облегчает текст и сохраняет ясность отсылки.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_056",
+      "lemma": "işaret zamiriyle gönderim",
+      "pos": "tamlama",
+      "uz": "ko‘rsatish olmoshi orqali havola ('bu', 'şu', 'bunun' bilan oldingi fikrga ishora)",
+      "ru": "указательная (дейктическая) референция",
+      "exampleTr": "Önceki paragrafın tümünü özetleyen 'Bunu yalnızca ekonomik etkenlerle açıklayamayız' cümlesinde işaret zamiriyle gönderim güçlü bir geçiş köprüsü kurar.",
+      "exampleUz": "Oldingi abzasning hammasini jamlovchi 'Buni faqat iqtisodiy omillar bilan izohlay olmaymiz' gapida ko‘rsatish olmoshi orqali havola kuchli o‘tish ko‘prigi quradi.",
+      "exampleRu": "В предложении «Это нельзя объяснить одними экономическими факторами» указательная референция обобщает весь предыдущий абзац и создаёт прочный мостик.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_057",
+      "lemma": "bağlamsal tamamlama",
+      "pos": "tamlama",
+      "uz": "kontekstual to‘ldirish (tushirib qoldirilgan bo‘lakni vaziyat va matndan tiklash)",
+      "ru": "контекстуальное восполнение",
+      "exampleTr": "Edebiyat çevirmeni, kaynak metindeki eksiltileri gereksizce açıklamak yerine erek okurun da aynı bağlamsal tamamlamayı yapabilmesine olanak tanır.",
+      "exampleUz": "Badiiy tarjimon asl matndagi ellipsislarni ortiqcha sharhlab tashlash o‘rniga maqsad o‘quvchisiga ham o‘sha kontekstual to‘ldirishni bajarish imkonini qoldiradi.",
+      "exampleRu": "Художественный переводчик не разжёвывает эллипсисы оригинала, а оставляет читателю перевода возможность самому выполнить контекстуальное восполнение.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_058",
+      "lemma": "okur katkısı",
+      "pos": "tamlama",
+      "uz": "o‘quvchi hissasi (matndagi yashirin bo‘g‘inlarni faol anglash jarayoni)",
+      "ru": "читательский вклад, активное домысливание читателя",
+      "exampleTr": "Her şeyi son noktasına kadar açıklayan didaktik metinlerin aksine eksiltili anlatım, anlamın tamamlanmasında bilinçli bir okur katkısı davet eder.",
+      "exampleUz": "Hamma narsani oxirgi nuqtasigacha chaynab beradigan didaktik matnlardan farqli o‘laroq, elliptik bayon ma’noni to‘ldirishda ongli o‘quvchi hissasini taklif qiladi.",
+      "exampleRu": "В отличие от дидактических текстов, разжёвывающих всё до мелочей, эллиптический стиль приглашает активный читательский вклад в достраивание смысла.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_059",
+      "lemma": "boşluk doldurma",
+      "pos": "tamlama",
+      "uz": "bo‘shliqni to‘ldirish (o‘quvchi ongida qoldirilgan sintaktik yo mantiqiy bo‘shliqni tiklash)",
+      "ru": "заполнение смысловых лакун",
+      "exampleTr": "Bağlaçsız iki tümce arasındaki neden ya da karşıtlık ilişkisini çözmek, zihnin okuma sırasında anlık olarak yürüttüğü boşluk doldurma işlemine dayanır.",
+      "exampleUz": "Bog‘lovchisiz ikki gap o‘rtasidagi sabab yoki ziddiyat munosabatini yechish ongning o‘qish paytida bir lahzada bajaradigan bo‘shliqni to‘ldirish amaliga tayanadi.",
+      "exampleRu": "Распознавание причины или противопоставления между двумя бессоюзными фразами опирается на мгновенное заполнение смысловых лакун в сознании читателя.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_060",
+      "lemma": "noktalama işlevi",
+      "pos": "tamlama",
+      "uz": "tinish belgilarining koheziv va sintaktik vazifasi",
+      "ru": "связующая и синтаксическая функция пунктуации",
+      "exampleTr": "Bağlaçsız sıralamalarda iki nokta açıklama, noktalı virgül ise denge ve karşıtlık kurarak doğrudan söz dizimsel bir noktalama işlevi üstlenir.",
+      "exampleUz": "Bog‘lovchisiz qatorlarda ikki nuqta izoh, nuqtali vergul esa muvozanat va ziddiyat yaratib, bevosita sintaktik tinish belgisi vazifasini bajaradi.",
+      "exampleRu": "В бессоюзных рядах двоеточие задаёт пояснение, а точка с запятой — баланс или контраст, беря на себя прямую синтаксическую функцию пунктуации.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_061",
+      "lemma": "virgülle bağlama",
+      "pos": "tamlama",
+      "uz": "vergul bilan bog‘lash (turkcha sıralı cümle tuzilishida bog‘lovchi o‘rnida vergul)",
+      "ru": "бессоюзное соединение через запятую",
+      "exampleTr": "Türkçede 'Kapı açıldı, içeriden soğuk bir rüzgâr girdi' örneğindeki virgülle bağlama, İngilizcenin aksine tamamen kurallı ve yaygın bir sıralı tümce biçimidir.",
+      "exampleUz": "Turk tilida 'Eshik ochildi, ichkaridan sovuq shamol kirdi' misolidagi vergul bilan bog‘lash ingliz tilidan farqli ravishda to‘liq me’yoriy va keng tarqalgan qator gap shaklidir.",
+      "exampleRu": "Соединение частей через запятую в турецкой фразе «Дверь открылась, внутрь ворвался холодный ветер» является абсолютно нормативной бессоюзной конструкцией.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_062",
+      "lemma": "duraksız akış",
+      "pos": "tamlama",
+      "uz": "to‘xtovsiz oqim (ortiqcha to‘siq va uzilishlarsiz silliq matn harakati)",
+      "ru": "бесперебойный (непрерывный) поток изложения",
+      "exampleTr": "Zarf-fiillerle örülü uzun bir betimlemenin sunduğu duraksız akış, okura olayın kesintisiz gerçekleştiği hissini verir.",
+      "exampleUz": "Ravishdoshlar bilan to‘qilgan uzun tasvir beradigan to‘xtovsiz oqim o‘quvchiga voqea uzluksiz kechayotganidek tuyg‘u bag‘ishlaydi.",
+      "exampleRu": "Непрерывный поток описания, сплетённого из деепричастных оборотов, передаёт читателю ощущение безостановочного развёртывания действия.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_063",
+      "lemma": "zincirleme tümce",
+      "pos": "tamlama",
+      "uz": "zanjirsimon gap (bir-biriga bog‘langan ketma-ket gaplar tizimi)",
+      "ru": "цепочечное предложение (синтаксическая цепочка)",
+      "exampleTr": "Bir önceki eylemin sonucunu bir sonrakinin başlangıcı yapan zincirleme tümceler, özellikle tarihsel süreç anlatımlarında güçlü bir nedensellik hissi doğurur.",
+      "exampleUz": "Oldingi harakat natijasini keyingisining boshlanishiga aylantiruvchi zanjirsimon gaplar, ayniqsa tarixiy jarayonlar bayonida kuchli sababiyat hissini tug‘diradi.",
+      "exampleRu": "Цепочечные предложения, превращающие итог одного действия в отправную точку следующего, создают сильное ощущение причинности в историческом повествовании.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_064",
+      "lemma": "zarf-fiille bağlama",
+      "pos": "tamlama",
+      "uz": "ravishdosh bilan bog‘lash (-ıp, -arak, -ınca orqali bog‘lovchisiz biriktirish)",
+      "ru": "соединение с помощью деепричастия",
+      "exampleTr": "Türkçede 've' bağlacını tekrarlamak yerine '-ıp' ekiyle kurulan zarf-fiille bağlama, anlatımı çok daha doğal ve yoğun kılar.",
+      "exampleUz": "Turk tilida 've' bog‘lovchisini takrorlash o‘rniga '-ıp' qo‘shimchasi bilan quriladigan ravishdoshli bog‘lash bayonni ancha tabiiy va zich qiladi.",
+      "exampleRu": "В турецком языке соединение действий деепричастием на '-ıp' вместо повторения союза 've' делает речь заметно естественнее и плотнее.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_065",
+      "lemma": "eylemsiyle daraltma",
+      "pos": "tamlama",
+      "uz": "fe’l shakllari (fiilimsi) yordamida ergash gapni ixchamlashtirish",
+      "ru": "свёртывание придаточного с помощью отглагольных форм",
+      "exampleTr": "İki ayrı uzun cümleyi tek bir yargıda birleştiren eylemsiyle daraltma, akademik Türkçenin yüksek bilgi yoğunluğunun temel mekanizmasıdır.",
+      "exampleUz": "Ikki alohida uzun gapni bitta hukmda birlashtiruvchi fe’l shakllari bilan ixchamlashtirish akademik turk tilining yuqori axborot zichligining asosiy mexanizmidir.",
+      "exampleRu": "Свёртывание двух длинных фраз в одно суждение через причастия и деепричастия является базовым механизмом информационной плотности академического турецкого.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_066",
+      "lemma": "adlaşmış sıfat-fiil",
+      "pos": "tamlama",
+      "uz": "otlashgan sifatdosh (masalan, 'gelenler', 'söylenenler' — ot tushirilgan eksilti shakli)",
+      "ru": "субстантивированное причастие",
+      "exampleTr": "'Törene katılan kişiler' yerine kısaca 'katılanlar' biçiminde kullanılan adlaşmış sıfat-fiil, Türkçede en işlek yapısal eksilti türlerinden biridir.",
+      "exampleUz": "'Marosimda qatnashgan kishilar' o‘rniga qisqacha 'katılanlar' tarzida ishlatiladigan otlashgan sifatdosh turk tilidagi eng faol tarkibiy ellipsis turlaridan biridir.",
+      "exampleRu": "Субстантивированное причастие вроде 'katılanlar' вместо 'törene katılan kişiler' представляет собой один из самых продуктивных видов структурного эллипсиса в турецком.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_067",
+      "lemma": "söylenmeyeni sezdirmek",
+      "pos": "fiil",
+      "uz": "aytilmagan fikrni sezdirmoq, jimlik va tushirib qoldirish orqali ma’no singdirmoq",
+      "ru": "дать почувствовать недосказанное",
+      "exampleTr": "Usta bir öykücü için eksiltinin asıl değeri sözcük tasarrufu değil, boşluklar aracılığıyla söylenmeyeni sezdirmektir.",
+      "exampleUz": "Usta hikoyanavis uchun ellipsisning asl qiymati so‘z tejash emas, balki bo‘shliqlar orqali aytilmagan fikrni sezdirishdir.",
+      "exampleRu": "Для мастера рассказа подлинная ценность эллипсиса состоит не в экономии слов, а в умении через паузы и пропуски дать почувствовать недосказанное.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_068",
+      "lemma": "fazlalığı budamak",
+      "pos": "deyim",
+      "uz": "ortiqchasini kesib tozalamoq, matnni keraksiz so‘zlardan xalos qilmoq",
+      "ru": "отсечь лишнее, вычистить словесный балласт",
+      "exampleTr": "Son düzeltme aşamasında cümlelerdeki fazlalığı budamak, metnin hem bağlaşıklık çizgisini hem de ikna gücünü belirgin biçimde berraklaştırır.",
+      "exampleUz": "So‘nggi tahrir bosqichida gaplardagi ortiqcha qismlarni kesib tozalash matnning ham koheziya chizig‘ini, ham ishontirish kuchini yaqqol tiniqlashtiradi.",
+      "exampleRu": "Отсечение лишнего на этапе финальной правки заметно проясняет как линию связности текста, так и силу его убеждения.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_069",
+      "lemma": "iki sözcükle özetlemek",
+      "pos": "ifade",
+      "uz": "ikki og‘iz so‘z bilan xulosalamoq",
+      "ru": "резюмировать в двух словах",
+      "exampleTr": "Sayfalar süren değerlendirme raporunu iki sözcükle özetlemek gerekirse eksiklik kaynakta değil, eş güdümde yatıyor.",
+      "exampleUz": "Sahifalab davom etadigan baholash hisobotini ikki og‘iz so‘z bilan xulosalash kerak bo‘lsa, kamchilik resursda emas, balki muvofiqlashtirishda yotibdi.",
+      "exampleRu": "Если резюмировать многостраничный отчёт в двух словах, проблема кроется не в ресурсах, а в координации.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_070",
+      "lemma": "satır atlamaksızın",
+      "pos": "zarf",
+      "uz": "biror satrni qoldirmay, uzilishsiz va sinchkovlik bilan",
+      "ru": "не пропуская ни строки, последовательно и безотрывно",
+      "exampleTr": "Metindeki eksiltili geçişleri yakalayabilmek için hukuki gerekçeyi satır atlamaksızın, her noktalama işaretine dikkat ederek okumak gerekir.",
+      "exampleUz": "Matndagi elliptik o‘tishlarni ilg‘ab olish uchun huquqiy asosnomani biror satr qoldirmay, har bir tinish belgisiga e’tibor berib o‘qish kerak.",
+      "exampleRu": "Чтобы уловить все эллиптические переходы, юридическую мотивировку следует читать не пропуская ни строки, внимательно следя за каждым знаком препинания.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_071",
+      "lemma": "bağlamdan çıkarmak",
+      "pos": "fiil",
+      "uz": "kontekstdan anglab olmoq, matn muhitidan keltirib chiqarmoq",
+      "ru": "вывести (понять) из контекста",
+      "exampleTr": "Yetkin bir C2 okuru, metinde açıkça adlandırılmayan özneyi ya da düşürülmüş koşul bağlacını önceki cümlelerin bağlamından anında çıkarır.",
+      "exampleUz": "Yetuk C2 o‘quvchisi matnda ochiq nomlanmagan egani yoki tushirilgan shart bog‘lovchisini oldingi gaplar kontekstidan darhol anglab oladi.",
+      "exampleRu": "Зрелый читатель уровня C2 мгновенно выводит из контекста предыдущих фраз неназванное подлежащее или опущенный условный союз.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_072",
+      "lemma": "ek ortaklığı",
+      "pos": "tamlama",
+      "uz": "qo‘shimcha umumiyligi (bir qo‘shimchaning bir necha uyushiq bo‘lakka tegishliligi)",
+      "ru": "общность аффикса (в однородном ряду)",
+      "exampleTr": "'Bilimsel ve sanatsal çalışmalardan' tamlamasında son sözcükte kurulan ek ortaklığı, cümlenin ses dengesini korur ve gereksiz uzamayı engeller.",
+      "exampleUz": "'Ilmiy va badiiy ishlardan' birikmasida oxirgi so‘zda qurilgan qo‘shimcha umumiyligi gapning tovush muvozanatini saqlaydi va ortiqcha cho‘zilishining oldini oladi.",
+      "exampleRu": "Общность аффикса на последнем слове сочетания «из научных и художественных трудов» сохраняет звуковой баланс фразы и избавляет от громоздкости.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_073",
+      "lemma": "anlam köprüsü",
+      "pos": "tamlama",
+      "uz": "ma’noviy ko‘prik (ikki qismni ichki mantiq orqali tutashtiruvchi unsur)",
+      "ru": "смысловой мост",
+      "exampleTr": "İlk paragrafta kurulan metaforu kapanış cümlesinde yeniden yankılandırmak, metnin başı ile sonu arasında unutulmaz bir anlam köprüsü örer.",
+      "exampleUz": "Birinchi abzasda yaratilgan metaforani yakunlovchi gapda qayta aks-sado berdirish matnning boshi bilan oxiri o‘rtasida unutilmas ma’noviy ko‘prik quradi.",
+      "exampleRu": "Повторный отклик метафоры первого абзаца в заключительной фразе перебрасывает запоминающийся смысловой мост между началом и концом текста.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_074",
+      "lemma": "metin içi işaretleyici",
+      "pos": "tamlama",
+      "uz": "matn ichidagi yo‘lko‘rsatkich (o‘quvchini tuzilma bo‘ylab yetaklovchi ifoda)",
+      "ru": "внутритекстовый маркер (навигатор текста)",
+      "exampleTr": "'Yukarıda anılan ilke' veya 'aşağıda ele alınacak istisna' gibi metin içi işaretleyiciler, hacimli belgelerde okurun zihinsel haritasını diri tutar.",
+      "exampleUz": "'Yuqorida zikr etilgan tamoyil' yoki 'quyida ko‘rib chiqiladigan istisno' kabi matn ichidagi yo‘lko‘rsatkichlar katta hujjatlarda o‘quvchining aqliy xaritasini sergak tutadi.",
+      "exampleRu": "Внутритекстовые маркеры вроде «упомянутый выше принцип» или «рассматриваемое ниже исключение» поддерживают у читателя ясную карту объёмного документа.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_24_075",
+      "lemma": "sözcüksel yineleme",
+      "pos": "tamlama",
+      "uz": "leksik takrorlanish (koheziya tarmog‘ini mustahkamlovchi izchil so‘z qaytishi)",
+      "ru": "лексическая реитерация (повторение ключевых слов)",
+      "exampleTr": "Belirli aralıklarla anahtar kavramı odağa taşıyan bilinçli sözcüksel yineleme, özellikle bağlaçların azaltıldığı metinlerde bütünlüğü güvence altına alır.",
+      "exampleUz": "Muayyan oraliqlarda tayanch tushunchani markazga qaytaradigan ongli leksik takrorlanish, ayniqsa bog‘lovchilar kamaytirilgan matnlarda yaxlitlikni kafolatlaydi.",
+      "exampleRu": "Осознанная лексическая реитерация, периодически возвращающая ключевое понятие в фокус, гарантирует связность особенно в текстах с минимумом союзов.",
+      "topic": "Ellipsis (eksiltili anlatım), bog‘lovchisiz bog‘lanish va matn koheziyasi",
+      "cefrLevel": "C2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_c2_24_1",
+      "front": "Eksiltili tümce",
+      "ipa": "[ek-sil-ti-Lİ tüm-ce]",
+      "partOfSpeech": "tamlama",
+      "backUz": "To‘liqsiz (elliptik) gap — kontekstdan aniq tiklanuvchi bo‘lagi ongli tushirib qoldirilgan gap",
+      "backRu": "Эллиптическое предложение с осознанно опущенным, но контекстно восстановимым членом",
+      "example": "Romanın açılışındaki eksiltili tümceler, gereksiz ayrıntıları ayıklayarak anlatıma keskin bir ritim kazandırdı.",
+      "exampleUz": "Romanning kirishidagi elliptik gaplar keraksiz tafsilotlarni tozalab bayonga keskin ritm baxsh etdi.",
+      "exampleRu": "Эллиптические предложения в зачине романа отсекли лишние детали и придали повествованию острый ритм."
+    },
+    {
+      "id": "fc_tr_c2_24_2",
+      "front": "Sıfır gönderim",
+      "ipa": "[sı-FIR gön-de-rim]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Nol referentsiya / nol anafora — olmoshni takrorlamasdan shaxs qo‘shimchasi va kontekst orqali subyektni bog‘lash",
+      "backRu": "Нулевая анафора (нулевая референция) — связывание субъекта без повтора местоимения",
+      "example": "Türkçede kişi ekleri özneyi zaten işaretlediği için aynı özne boyunca sıfır gönderim metne akıcılık kazandırır.",
+      "exampleUz": "Turk tilida shaxs qo‘shimchalari egani shundoq ham ko‘rsatgani uchun bitta ega davomida nol referentsiya matnga ravonlik beradi.",
+      "exampleRu": "Поскольку личные аффиксы в турецком уже маркируют субъект, нулевая анафора при сохранении подлежащего делает текст плавным."
+    },
+    {
+      "id": "fc_tr_c2_24_3",
+      "front": "Gönderim zinciri",
+      "ipa": "[gön-de-RİM zin-ci-ri]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Referensial zanjir — matn bo‘ylab bitta subyekt yoki tushunchani bog‘lab boruvchi ifodalar tizmasi",
+      "backRu": "Референциальная цепочка — ряд языковых средств, связывающих один референт через весь текст",
+      "example": "Makalede «el yazması», «bu tarihî belge» ve «yapıt» ögeleri kesintisiz bir gönderim zinciri kurmaktadır.",
+      "exampleUz": "Maqolada «el yazması», «bu tarihî belge» va «yapıt» unsurlari uzluksiz referensial zanjir hosil qilmoqda.",
+      "exampleRu": "В статье элементы «el yazması», «bu tarihî belge» и «yapıt» выстраивают непрерывную референциальную цепочку."
+    },
+    {
+      "id": "fc_tr_c2_24_4",
+      "front": "Sözcüksel bağlaşıklık",
+      "ipa": "[söz-cük-SEL ba:-la-şık-lık]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Leksik koheziya — giperonim, giponim, meronimiya va sinonimlar tarmog‘i orqali matnni bog‘lash",
+      "backRu": "Лексическая когезия — связность текста через гиперонимы, гипонимы, меронимию и синонимы",
+      "example": "Üst anlamlı sözcükler ve parça-bütün ilişkisiyle kurulan sözcüksel bağlaşıklık, monoton tekrarları önler.",
+      "exampleUz": "Giperonimlar va qism-butun munosabati bilan qurilgan leksik koheziya zerikarli takrorlarning oldini oladi.",
+      "exampleRu": "Лексическая когезия через гиперонимы и отношение «часть — целое» избавляет текст от монотонных повторов."
+    },
+    {
+      "id": "fc_tr_c2_24_5",
+      "front": "Metin tutarlılığı",
+      "ipa": "[me-TİN tu-tar-lı-lı-ı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Matn kogerentligi — qismlar o‘rtasidagi chuqur mantiqiy va mazmuniy yaxlitlik",
+      "backRu": "Когерентность текста — глубинная логическая и смысловая цельность",
+      "example": "Yüzeyde bolca bağlaç bulunsa bile düşünce sıçramaları varsa gerçek bir metin tutarlılığından söz edilemez.",
+      "exampleUz": "Sirtdan ko‘plab bog‘lovchilar bo‘lsa ham, fikr sakrashlari mavjud bo‘lsa haqiqiy matn kogerentligi haqida gapirib bo‘lmaydi.",
+      "exampleRu": "Даже при обилии внешних союзов нельзя говорить о подлинной когерентности, если в тексте есть скачки мысли."
+    },
+    {
+      "id": "fc_tr_c2_24_6",
+      "front": "İzlek-yorum dizilimi",
+      "ipa": "[iz-LEK yo-RUM di-zi-li-mi]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Tema-rema joylashuvi — ma’lum axborotni gap boshida, yangi urg‘uli axborotni kesim oldida joylashtirish tartibi",
+      "backRu": "Актуальное членение (порядок «тема — рема») — распределение известной и новой информации",
+      "example": "İzlek-yorum dizilimi dengeli kurulduğunda önceki cümlenin yeni bilgisi sonraki cümlenin bilinen dayanağına dönüşür.",
+      "exampleUz": "Tema-rema joylashuvi muvozanatli qurilganda oldingi gapning yangi axboroti keyingi gapning ma’lum tayanchiga aylanadi.",
+      "exampleRu": "При сбалансированном актуальном членении новая информация предыдущей фразы становится известной опорой следующей."
+    },
+    {
+      "id": "fc_tr_c2_24_7",
+      "front": "Bağlaçsız anlatım",
+      "ipa": "[ba:-laç-SIZ an-la-tım]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Asindeton, bog‘lovchisiz ifoda — mantiqiy aloqani kontekst va tinish belgilari zimmasiga yuklash usuli",
+      "backRu": "Бессоюзие, асиндетон — передача логических связей через пунктуацию и контекст без союзов",
+      "example": "Öykünün gerilimli sahnesinde bağlaçsız anlatım ve virgülle bağlama, okuma temposunu belirgin biçimde hızlandırdı.",
+      "exampleUz": "Hikoyaning keskin sahnasida bog‘lovchisiz bayon va vergul bilan bog‘lash o‘qish sur’atini sezilarli tezlashtirdi.",
+      "exampleRu": "В напряжённой сцене рассказа бессоюзие и соединение через запятую заметно ускорили темп чтения."
+    },
+    {
+      "id": "fc_tr_c2_24_8",
+      "front": "Ek eksiltisi",
+      "ipa": "[EK ek-sil-ti-si]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Qo‘shimcha ellipsisi — uyushiq bo‘laklarda umumiy qo‘shimchani faqat oxirgi unsurga qo‘shish",
+      "backRu": "Групповое оформление (подвешенная аффиксация) — присоединение общего аффикса к последнему однородному члену",
+      "example": "«Taşkent ve Semerkant'taki yazmalar» tamlamasında uygulanan ek eksiltisi, ifadeyi gereksiz tekrardan kurtarır.",
+      "exampleUz": "«Taşkent ve Semerkant'taki yazmalar» birikmasida qo‘llangan qo‘shimcha ellipsisi iborani keraksiz takrordan xalos qiladi.",
+      "exampleRu": "Групповое оформление в сочетании «Taşkent ve Semerkant'taki yazmalar» избавляет фразу от лишнего повтора."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_c2_24_m1",
+      "skillDomain": "grammar",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Yüksek Lisans Öğrencisi: Hocam, tezimin bu bölümünde «dolayısıyla», «bununla birlikte» ve «öte yandan» bağlaçlarını her paragrafta düzenli kullandım; o hâlde metin tutarlılığım kusursuz sayılmaz mı?",
+        "Danışman Profesör: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Sirtki bog‘lovchilar ko‘pligini `metin tutarlılığı` kafolati deb o‘ylayotgan magistrantga ilmiy rahbar sifatida eng aniq C2 matn tilshunosligi javobini tanlang:",
+      "textRu": "Выберите наиболее точный ответ научного руководителя уровня C2 магистранту, который считает обилие союзов гарантией когерентности (`metin tutarlılığı`):",
+      "options": [
+        "Yüzeydeki metin içi işaretleyiciler yalnızca dil bilgisel bağlaşıklık görünümü verir; cümleler arasında gerçek bir anlam köprüsü ve tutarlı bir izlek-yorum dizilimi kurulmamışsa bağlaç bolluğu düşünce sıçramasını ve konu kaymasını gizleyemez. Önce izlence akışını denetleyip fazlalık bağlaçları budayalım.",
+        "Elbette, her cümlenin başına en az bir bağlaç ve tam özne koyduysanız metin tutarlılığı otomatik olarak güvence altına alınmış demektir.",
+        "Akademik tezlerde tüm bağlaçları ve işaret zamirlerini silmek zorunludur; yalnızca kesik tümce ve söz kesme kullanarak bilimsel tutarlılık kurulabilir.",
+        "Metin tutarlılığı yalnızca sözcük tekrarına bağlıdır; bu yüzden üst anlamlı sözcük veya yerine koyma kullanmadan aynı terimi her cümlede yineleyin."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variant `dil bilgisel bağlaşıklık` (sirtki belgilar) bilan `metin tutarlılığı` (chuqur mantiqiy `anlam köprüsü`, `izlence akışı`, `izlek-yorum dizilimi`) farqini C2 darajasida mukammal tushuntiradi.",
+      "explanationRu": "1-й вариант точно разводит внешнюю когезию и глубинную когерентность, указывая на необходимость смыслового моста, тематической прогрессии и актуального членения.",
+      "explanations": [
+        "To‘g‘ri! Sirtki bog‘lovchilar `düşünce sıçraması` va `konu kayması`ni yopa olmasligi aniq va ilmiy asoslangan.",
+        "Bog‘lovchi va ega takrori avtomatik tarzda `metin tutarlılığı` yaratmaydi.",
+        "`Kesik tümce` va `söz kesme` ilmiy tezisning asosiy usuli emas, badiiy-uslubiy vositalardir.",
+        "Mexanik takror o‘rniga `üst anlamlı sözcük`, `yerine koyma` va `yeniden adlandırma` leksik koheziyani boyitadi."
+      ]
+    },
+    {
+      "id": "q_tr_c2_24_m2",
+      "skillDomain": "grammar",
+      "questionType": "word_match",
+      "difficulty": "hard",
+      "text": "Matn tilshunosligining to‘rtta C2 tushunchasini ularning aniq ta’rifi bilan juftlang:",
+      "textRu": "Сопоставьте четыре понятия лингвистики текста уровня C2 с их точными определениями:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "sıfır gönderim",
+          "right": "Egani olmosh bilan takrorlamasdan kesimdagi shaxs qo‘shimchasi va kontekst orqali bog‘lash"
+        },
+        {
+          "id": "p2",
+          "left": "ek eksiltisi",
+          "right": "Uyushiq bo‘laklar uchun umumiy bo‘lgan kelishik yoki yasovchi qo‘shimchani faqat oxirgisiga ulash"
+        },
+        {
+          "id": "p3",
+          "left": "bağımsız parça",
+          "right": "Uslubiy urg‘u va ritmik ta’sir uchun bosh gapdan nuqta bilan ajratib berilgan alohida partsellyat"
+        },
+        {
+          "id": "p4",
+          "left": "izlek-yorum dizilimi",
+          "right": "Ma’lum axborotni gap boshida, yangi va fokusli axborotni kesimga yaqin joylashtirish tartibi"
+        }
+      ],
+      "explanation": "Har to‘rtala matn tilshunosligi tushunchasi o‘zining aniq sintaktik va pragmatik ta’rifi bilan to‘g‘ri juftlandi.",
+      "explanationRu": "Все четыре понятия лингвистики текста точно соотнесены со своими синтаксическими и прагматическими определениями."
+    },
+    {
+      "id": "q_tr_c2_24_m3",
+      "skillDomain": "grammar",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "«Kurul üyeleri birinci öneriyi onayladı ve kurul üyeleri ikinci öneriyi reddetti ve kurul üyeleri toplantıyı kapattı» degan takrorli gapni `ekonomik anlatım`, `sıfır gönderim`, `yüklem düşmesi` / `zarf-fiille bağlama` hamda `bağlaçsız geçiş` bilan eng tabiiy C2 shaklga keltirgan variant qaysi?",
+      "textRu": "Какой вариант наиболее естественно преобразует громоздкую фразу «Kurul üyeleri birinci öneriyi onayladı ve kurul üyeleri ikinci öneriyi reddetti ve kurul üyeleri toplantıyı kapattı» средствами уровня C2 (`ekonomik anlatım`, `sıfır gönderim`, `zarf-fiille bağlama`)?",
+      "options": [
+        "Kurul üyeleri birinci öneriyi onaylayıp ikincisini reddetti, ardından toplantıyı kapattı.",
+        "Kurul üyeleri birinci ve ikinci öneriye onayladı ve reddetti, sonra kurul üyeleri kapattı.",
+        "Birinci öneriyi onaylayan kurul üyeleri ve ikinci öneriyi reddeden kurul üyeleri, onlar toplantıyı kapattı.",
+        "Kurul üyeleri onayladı, reddetti, kapattı."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variant barcha mazmuniy unsurlarni saqlagan holda `ikincisini` (substitutsiya/ellipsis), `onaylayıp` (`zarf-fiille bağlama`), `sıfır gönderim` va `virgülle bağlama` orqali benuqson C2 sintaktik zichlik yaratadi.",
+      "explanationRu": "1-й вариант сохраняет весь смысл и достигает безупречной компрессии через `ikincisini`, деепричастие `onaylayıp`, нулевую анафору и бессоюзный переход.",
+      "explanations": [
+        "To‘g‘ri! Hech bir ma’no yo‘qolmagan, ortiqcha ega va `ve` zanjiri esa mukammal tozalangan.",
+        "`öneriye onayladı` kelishik xatosi (`-i` kerak), `onayladı ve reddetti` mantiqiy noaniqlik, `kurul üyeleri` esa ortiqcha takror.",
+        "Uch marta ega takrori (`kurul üyeleri`, `kurul üyeleri`, `onlar`) `tümce sıkıştırma`ga mutlaqo zid.",
+        "Barcha to‘ldiruvchilar (`birinci öneri`, `ikinci öneri`, `toplantı`) kontekstsiz o‘chirilib yuborilgan — ma’no tiklab bo‘lmaydigan darajada yo‘qolgan."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_c2_24_reinf",
+    "skillDomain": "grammar",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: «Tarihî köprü onarıldı; bu mimari yapıt artık kente yeniden nefes aldırıyor, kimse bunun bu kadar çabuk biteceğini ummuyordu.» jumlasida 1) `tarihî köprü → bu mimari yapıt`; 2) `bunun` (oldingi voqeaga ishora); 3) verguldan keyin bog‘lovchisiz berilgan ikki tez voqeani birlashtiruvchi yashirin aloqa — turk matn tilshunosligida ketma-ket qaysi atamalar bilan nomlanadi?",
+    "textRu": "Закрепление: какими терминами турецкой лингвистики текста последовательно обозначаются 1) переход `tarihî köprü → bu mimari yapıt`, 2) отсылка через `bunun` и 3) подразумеваемая логическая связка при бессоюзии?",
+    "options": [
+      "üst anlamlı sözcük (yeniden adlandırma) — işaret zamiriyle gönderim — örtük bağlaç",
+      "kesik tümce — söz kesme — düşünce sıçraması",
+      "ek eksiltisi — ortak yüklem — konu kayması",
+      "bağımsız parça — bağlantı kopukluğu — sözcük tekrarı"
+    ],
+    "correctIndex": 0,
+    "explanation": "1) `köprü → mimari yapıt` = giperonim / qayta nomlash (`üst anlamlı sözcük` / `yeniden adlandırma`); 2) `bunun` = ko‘rsatish olmoshi orqali havola (`işaret zamiriyle gönderim`); 3) yozilmagan, kontekstdan anglashiladigan mantiqiy aloqa = `örtük bağlaç`.",
+    "explanationRu": "1) `köprü → mimari yapıt` — гипероним/переименование; 2) `bunun` — указательная референция (`işaret zamiriyle gönderim`); 3) подразумеваемая связь без союза — `örtük bağlaç`.",
+    "explanations": [
+      "To‘g‘ri! Har uch koheziya vositasi aniq tartibda to‘g‘ri nomlangan.",
+      "Bular aposiopeza va mantiqiy uzilish atamalari bo‘lib, berilgan hodisalarga mos emas.",
+      "Bu yerda `ek eksiltisi` ham, `konu kayması` ham yo‘q.",
+      "`Bağlantı kopukluğu` — koheziya buzilishi, namunadagi matn esa izchil bog‘langan."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "bağlam",
+      "turkishMeaningUz": "kontekst, matn va vaziyat muhiti (`bağlamdan çıkarmak`, `bağlamsal tamamlama`); bog‘lam/dasta = `demet / deste / paket`",
+      "turkishMeaningRu": "контекст (`bağlamdan çıkarmak`); связка/пучок/пачка = `demet / deste / paket`",
+      "uzbekLookalike": "bog‘lam",
+      "uzbekMeaning": "o‘zbekchada bir-biriga bog‘langan dasta, tutam, tugun (masalan, «bir bog‘lam qog‘oz» — TR: `bir deste kâğıt`)",
+      "exampleTr": "Eksiltili bir tümcenin gerçek anlamını ancak metnin bütün bağlamından çıkarabilirsiniz."
+    },
+    {
+      "turkish": "tertip",
+      "turkishMeaningUz": "uyushtirilgan o‘yin/fitna («bu bir tertip!»), matbaa terimi yoki eski rasmiy tartib; gap/so‘z tartibi = `düzen / dizilim / sıra`",
+      "turkishMeaningRu": "подстроенная интрига/провокация или типографский набор; порядок слов/текста = `düzen / dizilim / sıra`",
+      "uzbekLookalike": "tartib",
+      "uzbekMeaning": "o‘zbekchada «izchillik, navbat, gap tartibi, kun tartibi» (TR: `düzen / dizilim / sıra / gündem`)",
+      "exampleTr": "Akademik metinde izlek-yorum dizilimi ve mantıksal düzen, okurun bilgi akışını zahmetsizce izlemesini sağlar."
+    }
+  ],
+  "coversAuditGaps": [
+    "C2 Turkish text linguistics (metin dil bilimi): ellipsis mechanisms (eksiltili tümce, yüklem düşmesi, nesne eksiltisi, ek eksiltisi, ortak yüklem/özne/tümleç, adlaşmış sıfat-fiil) and grammatical constraints against anlatım bozukluğu",
+    "Asyndeton and cohesion architecture (bağlaçsız anlatım, yan yana dizilim vs alt sıralı bağlantı, örtük bağlaç, bağımsız parça, söz kesme, sıfır gönderim, gönderim zinciri, sözcüksel bağlaşıklık, izlek-yorum dizilimi, metin tutarlılığı)"
+  ],
+  "culturalNoteUz": "Zamonaviy turk nasri (Sait Faik Abasıyanık, Yusuf Atılgan, Bilge Karasu, Oğuz Atay) va nufuzli ilmiy esselarda `eksiltili tümce`, `bağlaçsız geçiş` va `sıfır gönderim` matnga «nafas va sukunat» beruvchi eng yuksak uslubiy belgilar sanaladi. Turk o‘quvchisi barcha bog‘lovchilari chizib berilgan og‘ir matndan ko‘ra, aqlini faol ishga soluvchi (`okur katkısı`) ixcham va tiniq sintaksisni qadrlaydi.",
+  "culturalNoteRu": "В современной турецкой прозе (Саит Фаик, Юсуф Атылган, Бильге Карасу, Огуз Атай) и научной эссеистике эллипсис, бессоюзие и нулевая анафора считаются высшими признаками стилевого мастерства, придающими тексту «воздух и ритм» и вовлекающими читателя в активное сотворчество (`okur katkısı`).",
+  "reviewStatus": "published"
+}

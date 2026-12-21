@@ -1,0 +1,1613 @@
+{
+  "id": "lesson_tr_c2_21",
+  "skillId": "skill_tr_listening",
+  "skillDomain": "listening",
+  "cefrLevel": "C2",
+  "estimatedMinutes": 35,
+  "episodeTitle": "21-qism · Sotsiolingvistika va ijtimoiy registrlarni anglash",
+  "title": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+  "titleRu": "Социолингвистика, региональные фонетические маркеры и распознавание социального регистра",
+  "summary": "Adabiy-me’yoriy til (`ölçünlü dil`) va mintaqaviy shevalar (`bölgesel ağız`, `lehçe` ↔ `şive` ↔ `ağız`), fonetik o‘zgarishlar (`göçüşme`, `büzülme`, `ünlü daralması`, `tonlama eğrisi`), yashirin va ochiq nufuz (`örtük saygınlık` ↔ `açık saygınlık`), giperkorreksiya (`aşırı düzeltme`), lisoniy akkomodatsiya (`dilsel uyumlanma`: `yakınsama` / `ayrışma`) hamda ijtimoiy registr va murojaat tizimi (`hitap biçimi`, `güç asimetrisi`, `dayanışma dili`).",
+  "summaryRu": "Литературный стандарт (`ölçünlü dil`) и региональные говоры (`bölgesel ağız`, `lehçe` ↔ `şive` ↔ `ağız`), фонетические маркеры (`göçüşme`, `büzülme`, `ünlü daralması`, `tonlama eğrisi`), скрытый и явный престиж (`örtük saygınlık` ↔ `açık saygınlık`), гиперкоррекция (`aşırı düzeltme`), языковая аккомодация (`dilsel uyumlanma`) и социальный регистр (`hitap biçimi`, `güç asimetrisi`, `dayanışma dili`).",
+  "canDoUz": "Turli mintaqa va ijtimoiy qatlamlarga mansub turkcha jonli nutqni tinglaganda fonetik-prosodik ishoralarni (`büzülme`, `göçüşme`, `tonlama eğrisi`, `ezgi kalıbı`), `düzenek değiştirme` va `dilsel uyumlanma` strategiyalarini, shuningdek `aşırı düzeltme` hamda `kitabi dil` ortidagi ijtimoiy nufuz va kinoyani nozik darajada anglay olaman.",
+  "canDoRu": "Могу распознавать в живой турецкой речи разных регионов и социальных групп фонетико-просодические маркеры (`büzülme`, `göçüşme`, `tonlama eğrisi`), стратегии `düzenek değiştirme` и `dilsel uyumlanma`, а также социальные сигналы и иронию за `aşırı düzeltme` и `kitabi dil`.",
+  "sceneVisualId": "scene_cultural_festival",
+  "sceneVisualAltUz": "Anadolu madaniyati va jonli til festivali ochiq sahnasi yonida sotsiolingvist, dialektolog, diksiya murabbiyi va dramaturg turk tilining mintaqaviy shevalari hamda ijtimoiy registrlari haqida davra suhbati olib bormoqda.",
+  "sceneVisualAltRu": "У открытой площадки фестиваля анатолийской культуры и живого слова социолингвист, диалектолог, педагог по сценической речи и драматург ведут дискуссию о региональных говорах и социальных регистрах турецкого языка.",
+  "hookUz": "Turkiyada kimningdir qayerdan ekanini, qaysi ijtimoiy davrada so‘zlayotganini va suhbatdoshiga qanchalik yaqin yo masofali turganini bitta jumlaning ohangi (`tonlama eğrisi`), qisqargan bo‘g‘ini (`büzülme`) yoki murojaat shakli (`hitap biçimi`) darhol fosh etadi! Nega ba’zi teleboshlovchilar «yapacağım» deb haddan ortiq sun’iy to‘g‘rilik (`aşırı düzeltme`) ko‘rsatib kulgiga qoladi, nega esa ko‘chada yoki mahallada o‘z shevasini saqlash yashirin nufuz (`örtük saygınlık`) beradi? Bugun Prof. Dr. Sevda, dialektolog Kerem, nutq tadqiqotchisi Selin va dramaturg Ozan bilan festival davra suhbatida sotsiolingvistik quloqni C2 darajada charxlaymiz!",
+  "hookRu": "В Турции интонационный контур (`tonlama eğrisi`), стяжение слогов (`büzülme`) или форма обращения (`hitap biçimi`) мгновенно выдают региональную принадлежность, социальную дистанцию и регистр говорящего. Почему гиперкоррекция (`aşırı düzeltme`) в эфире звучит неестественно, а местный говор в своём кругу обладает скрытым престижем (`örtük saygınlık`)? Сегодня на фестивальной панели с проф. Севдой, диалектологом Керемом, исследовательницей Селин и драматургом Озаном оттачиваем социолингвистический слух уровня C2!",
+  "dialogueAudioId": "audio_tr_c2_21",
+  "dialogueLines": [
+    {
+      "speaker": "Prof. Dr. Sevda",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Anadolu Kültür ve Yaşayan Dil Festivali'nin bu oturumuna hoş geldiniz. Bugün kulağımızı topluma çeviriyoruz: Bölgesel ağızlar, ölçünlü dil ve toplumsal lehçeler arasındaki geçişleri dinlerken aslında neleri duyuyoruz, neleri de ön yargıyla damgalıyoruz?",
+      "uz": "Anadolu madaniyati va tirik til festivalining ushbu sessiyasiga xush kelibsiz. Bugun qulog‘imizni jamiyatga qaratamiz: mintaqaviy shevalar (`bölgesel ağız`), adabiy-me’yoriy til (`ölçünlü dil`) va sotsiolektlar (`toplumsal lehçe`) o‘rtasidagi o‘tishlarni tinglaganda aslida nimalarni eshitamiz-u, nimalarga esa xurofot bilan tamg‘a bosamiz (`damgalamak`)?",
+      "ru": "Добро пожаловать на сессию Фестиваля анатолийской культуры и живого языка. Сегодня мы прислушаемся к обществу: что именно мы слышим в переходах между региональными говорами, литературным стандартом и социолектами, а что навешиваем ярлыком из предвзятости?"
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Sevda Hocam, ağız atlası için son beş yılda kırk iki ilde saha kaydı aldım. İlk dikkat çeken şey şu: İnsanlar hâlâ lehçe, şive ve ağız terimlerini birbirine karıştırıyor. Oysa Türkiye içindeki yerel konuşma farkları lehçe değil, bölgesel ağızdır; eş dilli çizgiler boyunca ünlü daralması, ötümlüleşme ya da toprak yerine torpak dediğimiz göçüşme örnekleri son derece düzenli bir fonetik sistem izler.",
+      "uz": "Sevda ustoz, dialektologik atlas (`ağız atlası`) uchun so‘nggi besh yilda qirq ikki viloyatda dala yozuvlari oldim. Birinchi ko‘zga tashlanadigan jihat shuki, odamlar hanuz `lehçe`, `şive` va `ağız` atamalarini aralashtirib yuboradi. Holbuki Turkiya ichidagi mahalliy nutq farqlari `lehçe` emas, mintaqaviy `bölgesel ağız`dir; izoglossalar (`eş dilli çizgi`) bo‘ylab unli torayishi (`ünlü daralması`), jaranglilashuv (`ötümlüleşme`) yoki `toprak` o‘rniga `torpak` deyiladigan metateza (`göçüşme`) namunalari o‘ta tartibli fonetik tizimga bo‘ysunadi.",
+      "ru": "Профессор Севда, за последние пять лет я собрал полевые записи для диалектологического атласа в сорока двух провинциях. Первое наблюдение: люди до сих пор путают термины `lehçe`, `şive` и `ağız`. Между тем локальные различия внутри Турции — это региональные говоры (`bölgesel ağız`), и вдоль изоглосс сужение гласных, озвончение или метатеза вроде `torpak` вместо `toprak` подчиняются строгой фонетической системе."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Kerem'in saha bulgularına ben de yayın stüdyosundan ironik bir karşı örnek ekleyeyim. Hani bazı sunucular ölçünlü dilde çok saygın görünmek uğruna «yapacağım, gideceğim» derken yumuşak g'yi zorla telaffuz edip adeta harf harf okurlar ya! İşte toplum dil biliminde buna aşırı düzeltme diyoruz: Kişi açık saygınlık kazanmaya çalışırken doğal konuşma temposunu kaybedip yapay bir kitabi dile düşüyor.",
+      "uz": "Keremning dala topilmalariga men ham efir studiyasidan kinoyali aks misol qo‘shay. Hali ayrim boshlovchilar adabiy tilda o‘ta nufuzli ko‘rinish yo‘lida «yapacağım, gideceğim» deganda `ğ` ni zo‘rma-zo‘raki talaffuz qilib, go‘yo harfma-harf o‘qiydilar-ku! Mana, sotsiolingvistikada buni giperkorreksiya (`aşırı düzeltme`) deymiz: inson ochiq nufuz (`açık saygınlık`) qozonishga urinib tabiiy nutq tempini yo‘qotadi va sun’iy kitobiy tilga (`kitabi dil`) tushib qoladi.",
+      "ru": "К полевым данным Керема добавлю ироничный контрпример из телестудии. Знаете, как некоторые ведущие ради солидности пытаются произносить «yapacağım, gideceğim» чуть ли не по буквам, насильно озвучивая `ğ`? В социолингвистике это называется гиперкоррекцией (`aşırı düzeltme`): стремясь к явному престижу, говорящий теряет естественный темп речи и впадает в искусственный книжный слог."
+    },
+    {
+      "speaker": "Ozan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Ah, o yapay diksiyonu tiyatro sahnesinde komedi unsuru olarak sıkça kullanıyoruz, Selin! «Efendim, ben şimdi çarşıya gide-ce-ğim ve oradan bir şey alaca-ğım!» deyince bütün salon kahkahayı basıyor. Oysa ana dili konuşuru doğal akışta büzülme ve kaynaşma yaparak «gidicem, alıcam» der; sorun büzülmede değil, konuşucunun bu değişkeyi hangi bağlamda kullandığında.",
+      "uz": "Eh, o‘sha sun’iy diksiyani teatr sahnasida komediya unsuri sifatida tez-tez ishlatamiz, Selin! «Afandim, men hozir bozorga bo-ra-jak-man va u yerdan bir narsa o-la-jak-man!» deb yuborganda butun zal kulib yuboradi. Holbuki ona tili sohibi (`ana dili konuşuru`) tabiiy oqimda qisqarish (`büzülme`) va qo‘shilib ketish (`kaynaşma`) bilan «gidicem, alıcam» deydi; muammo qisqarishda emas, so‘zlovchi ushbu variantni (`değişke`) qaysi kontekstda qo‘llayotganidadir.",
+      "ru": "О, эту искусственную дикцию мы часто используем на сцене как комический приём, Селин! Стоит произнести «gide-ce-ğim» по слогам, и весь зал смеётся. Ведь носитель языка в естественном потоке использует стяжение (`büzülme`) и слияние (`kaynaşma`) — «gidicem, alıcam»; дело не в стяжении, а в уместности контекста."
+    },
+    {
+      "speaker": "Prof. Dr. Sevda",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Çok isabetli bir ayrım, Ozan. Tam da bu noktada düzenek değiştirme devreye giriyor. Yetkin bir dil kullanıcısı, mahkeme salonunda ya da bilimsel bir panelde ölçünlü dile ve mesleki terimceye geçerken hemşehrilerinin ya da yakın dostlarının arasında yöresel ezgi kalıbına ve dayanışma diline dönebilir. Kaldı ki tek bir standart kayıtla her ortamda konuşmak dilsel yetkinlik değil, aksine, pragmatik katılıktır.",
+      "uz": "Juda aniq ajratish, Ozan. Aynan shu nuqtada kod almashtirish (`düzenek değiştirme`) ishga tushadi. Yetuk til sohibi sud zalida yoki ilmiy panelda adabiy til va kasbiy terminologiyaga (`mesleki terimce`) o‘tsa, hamyurtlari yo yaqin do‘stlari davrasida mintaqaviy ohang qolipi (`ezgi kalıbı`) va birdamlik registriga (`dayanışma dili`) qaytishi mumkin. Qolaversa, har qanday muhitda faqat bitta standart registrda gapirish lisoniy yetuklik emas, aksincha pragmatik qattiqlikdir.",
+      "ru": "Очень точное разграничение, Озан. Именно здесь вступает в игру переключение кодов (`düzenek değiştirme`). Зрелый носитель в зале суда или на научной панели переходит на стандартный язык и профессиональную терминологию, а среди земляков или близких друзей возвращается к местной интонации и языку солидарности. Говорить везде одним застывшим регистром — не языковая зрелость, а прагматическая скованность."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Gelgelelim toplumda dil tutumları her zaman bu kadar hoşgörülü değil, Hocam. Kayıtlarımızda şunu gördük: Büyükşehirlere yeni taşınan gençler, kendi bölgesel ağızları toplumsal damga yediği için iş görüşmelerinde panikle seslerini bastırıyor. Meğer aynı gençler, kendi mahallelerine döndüklerinde ölçünlü dilde konuşurlarsa bu kez «züppeleşmekle» suçlanıyorlarmış! Yani bir yanda kurumların açık saygınlığı, öte yanda yerel grubun örtük saygınlığı arasında sıkışıyorlar.",
+      "uz": "Biroq jamiyatda tilga munosabatlar (`dil tutumu`) har doim ham bu qadar bag‘rikeng emas, ustoz. Yozuvlarimizda shuni ko‘rdik: katta shaharlarga yangi ko‘chib kelgan yoshlar o‘z mintaqaviy shevalari ijtimoiy tamg‘aga (`toplumsal damga`) uchragani uchun ish suhbatlarida sarosima bilan tovushlarini bo‘g‘ishadi. Ma’lum bo‘lishicha, xuddi o‘sha yoshlar o‘z mahallalariga qaytganlarida adabiy tilda gapirsalar, bu gal «takabburlashib ketishda» ayblanar ekanlar! Ya’ni bir tomonda muassasalarning ochiq nufuzi (`açık saygınlık`), boshqa tomonda mahalliy guruhning yashirin nufuzi (`örtük saygınlık`) orasida siqilib qolishyapti.",
+      "ru": "Однако языковые установки в обществе не всегда столь терпимы, профессор. В наших записях видно: молодые люди, переехавшие в мегаполис, из-за социальной стигматизации своего говора зажимаются на собеседованиях. А вернувшись в родной квартал, они же, заговорив на литературном стандарте, получают упрёк в снобизме! Они зажаты между явным престижем институтов и скрытым престижем локального сообщества."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "İşte bu gerilim, konuşma anında dilsel uyumlanma mekanizmalarını tetikliyor. Konuşucu karşısındakine yakınlık kurmak ve toplumsal mesafeyi azaltmak istediğinde dilsel yakınsama yapar: Tonlama eğrisini, durak süresini, hatta sözcük seçimini muhatabına yaklaştırır. Tersine, bir güç asimetrisi hissettiğinde ya da kimliğini keskin biçimde korumak istediğinde dilsel ayrışmaya yönelir.",
+      "uz": "Mana shu taranglik nutq lahzasida lisoniy akkomodatsiya (`dilsel uyumlanma`) mexanizmlarini ishga tushiradi. So‘zlovchi suhbatdoshiga yaqinlik o‘rnatish va ijtimoiy masofani (`toplumsal mesafe`) kamaytirishni istaganda lisoniy konvergensiya (`dilsel yakınsama`) qiladi: intonatsiya egri chizig‘ini (`tonlama eğrisi`), pauza muddatini (`durak süresi`), hatto so‘z tanlovini ham muhatabiga yaqinlashtiradi. Aksincha, mavqe tengsizligi (`güç asimetrisi`)ni sezganida yoki o‘zligini keskin himoya qilishni xohlaganida lisoniy divergensiya (`dilsel ayrışma`)ga yuzlanadi.",
+      "ru": "Именно это напряжение запускает механизмы языковой аккомодации (`dilsel uyumlanma`). Желая сблизиться с собеседником и сократить социальную дистанцию, говорящий прибегает к конвергенции (`dilsel yakınsama`): подстраивает интонацию, длительность пауз и лексику. Напротив, ощутив асимметрию власти или желая подчеркнуть границы идентичности, он переходит к дивергенции (`dilsel ayrışma`)."
+    },
+    {
+      "speaker": "Ozan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Bunu en çıplak hâliyle hitap biçimlerinde görüyoruz. Bir bakanlık koridorunda müdürün memura «sen» deyip memurun müdüre «Efendim, siz» demesi açık bir güç asimetrisi göstergesidir. Ama aynı iki kişi bir mahalle maçında yan yana gelince müdürün birden «kardeşim» diye ağız değiştirmesi, samimiyet göstergesi üzerinden hızlı bir dayanışma dili kurma çabasıdır.",
+      "uz": "Buni eng yaqqol ko‘rinishda murojaat shakllarida (`hitap biçimi`) ko‘ramiz. Vazirlik yo‘lagida boshliq xodimga «sen» deb, xodim boshliqqa «Afandim, siz» deyishi ochiq mavqe asimmetriyasi (`güç asimetrisi`) belgisidir. Ammo xuddi o‘sha ikki kishi mahalla futbolida yonma-yon kelib qolganda boshliqning to‘satdan «ukam» deb ohangini o‘zgartirishi (`ağız değiştirmek`), samimiyat belgisi (`samimiyet göstergesi`) orqali tezkor birdamlik registri (`dayanışma dili`) qurish urinishidir.",
+      "ru": "Нагляднее всего это проявляется в формах обращения (`hitap biçimi`). Когда в коридоре министерства начальник говорит сотруднику «sen», а сотрудник отвечает «Efendim, siz», перед нами открытая асимметрия власти. Но стоит им оказаться рядом на дворовом матче, как начальник вдруг меняет тон (`ağız değiştirmek`) на «kardeşim», пытаясь через маркер близости быстро выстроить язык солидарности."
+    },
+    {
+      "speaker": "Prof. Dr. Sevda",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Peki gençlik dili ile sokak ağzını nasıl ayırıyoruz? Dinleyicilerimizden gelen sorularda sıkça «Gençlerin argo ve kısaltmaları dili bozuyor mu?» kaygısı var. Doğrusu, gençlik dilini doğrudan ağzını bozmakla eş tutmak büyük bir kuramsal hata olur çünkü gençler dijital dil teması içinde yeni düzenek karıştırma biçimleri ve yaratıcı mecazlar üretirken hangi ortamda lafını bilip dilini tutacağını da gayet iyi ayırt ediyor.",
+      "uz": "Xo‘sh, yoshlar tili (`gençlik dili`) bilan ko‘cha tilini (`sokak ağzı`) qanday ajratamiz? Tinglovchilarimizdan kelgan savollarda ko‘pincha «Yoshlarning argo va qisqartmalari tilni buzyaptimi?» degan xavotir bor. Rosti, yoshlar tilini bevosita qo‘pol so‘kish (`ağzını bozmak`) bilan tenglashtirish katta nazariy xato bo‘ladi; chunki yoshlar raqamli til kontakti (`dil teması`) ichida yangi kod aralashtirish (`düzenek karıştırma`) shakllari va ijodiy metaforalar yaratar ekan, qaysi davrada gapini bilib (`lafını bilmek`) tilini tiyishni (`dilini tutmak`) ham juda yaxshi ajratadi.",
+      "ru": "А как разграничить молодёжный язык (`gençlik dili`) и грубое просторечие (`sokak ağzı`)? В вопросах слушателей часто звучит тревога: не портят ли молодёжные сокращения язык? Приравнивать молодёжную речь к сквернословию (`ağzını bozmak`) — серьёзная теоретическая ошибка: в условиях цифрового языкового контакта молодёжь создаёт смешение кодов и свежие метафоры, но прекрасно различает, где нужно держать язык за зубами и соблюдать регистр."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Asıl tehlike gençlik dilinde değil, medya ve kentleşme baskısıyla hızlanan tektipleşmede, Hocam. Eski kuşaklardaki zengin ağız çeşitliliği zayıflarken bazı küçük dil topluluklarında kuşaklar arası dil kayması ve dil aşınması gözlemliyoruz. Eğer bilinçli bir dil planlaması ve yerel kayıtları belgeleyen dil canlandırma çalışmaları yürütülmezse dilin tarihî alt katman izleri sessizce silinip gidecek.",
+      "uz": "Asl xavf yoshlar tilida emas, balki OAV va urbanizatsiya bosimi ostida tezlashayotgan bir xillashuvda (`tektipleşme`), ustoz. Keksa avlodlardagi boy sheva xilma-xilligi susayib borar ekan, ayrim kichik til jamoalarida (`dil topluluğu`) avlodlararo til siljishi (`dil kayması`) va til yemirilishi (`dil aşınması`) kuzatilyapti. Agar ongli til rejalashtiruvi (`dil planlaması`) va mahalliy yozuvlarni hujjatlashtiruvchi tilni jonlantirish (`dil canlandırma`) ishlari olib borilmasa, tilning tarixiy substrat izlari jimjitlikda o‘chib ketadi.",
+      "ru": "Настоящая угроза не в молодёжном языке, а в ускоряющейся под давлением медиа и урбанизации унификации (`tektipleşme`), профессор. Пока богатство говоров старшего поколения угасает, в малых языковых сообществах идут языковой сдвиг (`dil kayması`) и аттриция (`dil aşınması`). Без продуманного языкового планирования и программ ревитализации исторические субстратные следы исчезнут бесследно."
+    },
+    {
+      "speaker": "Selin",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Bir de cinsiyete duyarlı dil boyutunu atlamayalım. Eskiden konuşma topluluklarında belirli saygı unvanları ve kalıplar farkında olunmadan sınıf belirteci ya da cinsiyetçi kalıp üretiyordu. Bugün kurumsal iletişimde «bilim adamı» yerine «bilim insanı» demek, dil bilincinin yalnızca doğru telaffuzdan ibaret olmadığını, toplumsal eşitlik duyarlılığını da kapsadığını kanıtlıyor.",
+      "uz": "Yana genderga sezgir til (`cinsiyete duyarlı dil`) o‘lchamini ham unutmaylik. Ilgari nutqiy jamoalarda (`konuşma topluluğu`) muayyan hurmat unvonlari (`saygı unvanı`) va qoliplar bilib-bilmay ijtimoiy tabaqa ko‘rsatkichi (`sınıf belirteci`) yoki jinsiy stereotip yaratar edi. Bugun institutsional muloqotda «bilim adamı» o‘rniga «bilim insanı» deyish til ongi (`dil bilinci`) faqat to‘g‘ri talaffuzdan iborat emasligini, balki ijtimoiy tenglik sezgirligini ham qamrab olishini isbotlaydi.",
+      "ru": "Не забудем и о гендерно чувствительном языке (`cinsiyete duyarlı dil`). Прежде определённые титулы и речевые формулы незаметно воспроизводили классовые маркеры или гендерные стереотипы. Сегодня переход от «bilim adamı» к «bilim insanı» доказывает, что языковое сознание включает не только произношение, но и этику социального равенства."
+    },
+    {
+      "speaker": "Ozan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Ayrıca her bireyin kendine özgü bir bireysel dili, yani idiyolekti olduğunu unutuyoruz. İki kişi aynı ilden, aynı sınıftan ve aynı meslekten gelse bile sözcük ritimleri, durak süreleri ve mecaz tercihleri bambaşkadır. İyi bir dinleyici ya da yazar, insanları tek bir bölgesel klişeye hapsetmek yerine bu ince bireysel imzayı duyar.",
+      "uz": "Bundan tashqari har bir shaxsning o‘ziga xos individual tili (`bireysel dil`), ya’ni idiolekti borligini unutamiz. Ikki kishi bitta viloyatdan, bitta tabaqadan va bitta kasbdan chiqqan bo‘lsa ham, so‘z maromlari, pauza davomiyliklari va metafora tanlovlari butkul boshqacha bo‘ladi. Yaxshi tinglovchi yoki yozuvchi insonlarni bitta mintaqaviy qolipga qamab qo‘yish o‘rniga ana shu nozik shaxsiy imzoni eshitadi.",
+      "ru": "Кроме того, мы забываем, что у каждого человека есть собственный идиолект (`bireysel dil`). Даже двое выходцев из одного города, класса и профессии различаются ритмом речи, паузами и выбором метафор. Внимательный слушатель или писатель улавливает эту индивидуальную подпись, а не загоняет человека в региональный штамп."
+    },
+    {
+      "speaker": "Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Üstelik çok dillilik ve iki dillilik ortamlarında ortak iletişim dili gelişirken ana dilinin bölgesel renklerini korumak bir çelişki değil, tam tersine zihinsel esneklik kaynağıdır. Hem ölçünlü dilde kusursuz makale yazıp hem de köyündeki ninelerin deyişlerindeki damaksıllaşmayı ve ünlü uzamasını anlayabilmek gerçek bir dilsel zenginliktir.",
+      "uz": "Ustiga-ustak ko‘p tillilik (`çok dillilik`) va ikki tillilik (`iki dillilik`) muhitlarida umumiy muloqot tili (`ortak iletişim dili`) rivojlanar ekan, ona tilining mintaqaviy bo‘yoqlarini saqlab qolish ziddiyat emas, aksincha tafakkur moslashuvchanligi manbaidir. Ham adabiy tilda benuqson maqola yozib, ham qishlog‘idagi momolar aytimlaridagi palatalizatsiya (`damaksıllaşma`) va unli cho‘zilishini (`ünlü uzaması`) anglay olish haqiqiy lisoniy boylikdir.",
+      "ru": "Более того, в среде двуязычия и многоязычия при развитии общего языка общения сохранение региональных красок родной речи — не противоречие, а источник когнитивной гибкости. Уметь писать безупречные статьи на литературном стандарте и одновременно чувствовать палатализацию и долготу гласных в речи деревенских бабушек — подлинное языковое богатство."
+    },
+    {
+      "speaker": "Prof. Dr. Sevda",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Sözün özü: Ölçünlü dil ortak çatımızdır, ancak dilsel çeşitlilik bu çatının altındaki canlı nefestir. Bir konuşucunun bölgesel ağzını ya da toplumsal lehçesini damgalamak yerine, sesin ardındaki kültürel tarihi ve bağlamsal işlevi duymayı öğrenelim. Şimdi festival kayıtlarından seçtiğimiz üç canlı örneği birlikte dinleyip çözümleyelim.",
+      "uz": "So‘zning xulosasi: adabiy-me’yoriy til umumiy tomimizdir, ammo lisoniy xilma-xillik (`dilsel çeşitlilik`) bu tom ostidagi tirik nafasdir. Biror so‘zlovchining mintaqaviy shevasini yoki sotsiolektini tamg‘alash o‘rniga tovush ortidagi madaniy tarix va kontekstual vazifani eshitishni o‘rganaylik. Endi festival yozuvlaridan tanlab olingan uchta jonli namunani birga tinglab tahlil qilaylik.",
+      "ru": "Подводя итог: литературный стандарт — наша общая крыша, но языковое разнообразие — живое дыхание под ней. Вместо стигматизации говора или социолекта научимся слышать за звуком его культурную историю и контекстную функцию. Теперь прослушаем и разберём три живых отрывка из фестивальных записей."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_c2_21_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Festival davra suhbatida Selin bilan Ozan `aşırı düzeltme` (giperkorreksiya) hodisasini qanday kinoyali misol bilan izohladi va Kerem katta shaharga ko‘chgan yoshlar duch keladigan qaysi ikki tomonlama nufuz ziddiyatini ta’kidladi?",
+    "textRu": "Каким ироничным примером Селин и Озан объяснили гиперкоррекцию (`aşırı düzeltme`) и какой двойной конфликт престижа у переехавшей в мегаполис молодёжи выделил Керем?",
+    "options": [
+      "Selin va Ozan efirda nufuzli ko‘rinish uchun «yapacağım / gideceğim»ni `ğ` ni zo‘rma-zo‘raki talaffuz qilib sun’iy `kitabi dil`ga tushishni tanqid qildi (vaholanki jonli nutqda `büzülme` tabiiy); Kerem esa yoshlar shaharda `açık saygınlık` bosimi va `toplumsal damga`ga, o‘z mahallasida esa adabiy til bilan gapirsa `örtük saygınlık` bosimiga duch kelib ikki o‘t orasida qolishini aytdi",
+      "Selin va Ozan barcha boshlovchilar «gidicem» kabi qisqartmalardan mutlaqo voz kechib harfma-harf `kitabi dil`da gapirishi shartligini, Kerem esa qishloqlarda adabiy til hamma tomonidan so‘zsiz qadrlanishini ta’kidladi",
+      "Selin va Ozan `göçüşme` va `büzülme` hodisalari faqat yoshlar slengida uchraydigan qo‘pol xatolar ekanini, Kerem esa `tektipleşme` mintaqaviy shevalarni saqlab qolishning eng samarali usuli ekanini aytdi",
+      "Selin va Ozan `hitap biçimi`dagi farqlar hech qanday ijtimoiy ma’no tashimasligini, Kerem esa Turkiya ichidagi barcha mintaqaviy farqlar alohida `lehçe` sifatida tasniflanishini bildirdi"
+    ],
+    "correctIndex": 0,
+    "explanation": "3–4-replikalarda Selin va Ozan «yapacağım / gideceğim»ni harfma-harf aytishni `aşırı düzeltme` va sun’iy `kitabi dil` deb izohlaydi; 6-replikada Kerem shahardagi `açık saygınlık` / `toplumsal damga` bilan mahalladagi `örtük saygınlık` o‘rtasidagi ziddiyatni ochib beradi.",
+    "explanationRu": "В 3–4-й репликах Селин и Озан приводят ироничный пример гиперкоррекции (`gide-ce-ğim`), а в 6-й реплике Керем описывает конфликт между явным престижем (`açık saygınlık`) и скрытым престижем (`örtük saygınlık`).",
+    "explanations": [
+      "To‘g‘ri! Ham `aşırı düzeltme` / `büzülme` tahlili, ham `açık saygınlık` vs `örtük saygınlık` ziddiyati dialogga 100% mos.",
+      "Selin va Ozan aynan harfma-harf sun’iy talaffuzni kinoya bilan tanqid qilgan; Kerem esa mahallada adabiy tilda gapirgan yoshlar «züppeleşmek»da ayblanishini aytgan.",
+      "Ozan `büzülme`ni ona tili sohibining tabiiy nutq hodisasi deb himoya qiladi, Kerem esa `tektipleşme`ni sheva boyligi uchun xavf deb ataydi.",
+      "Ozan `hitap biçimi`ni `güç asimetrisi`ning yaqqol belgisi deydi, Kerem esa Turkiya ichidagi farqlarni `lehçe` emas, `bölgesel ağız` deb tasniflaydi."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Sotsiolingvistika · C2",
+      "badgeRu": "Социолингвистика · C2",
+      "title": "`Lehçe`, `Şive`, `Ağız` va `Ölçünlü Dil`: turkologiyadagi qat’iy chegara",
+      "titleRu": "`Lehçe`, `Şive`, `Ağız` и `Ölçünlü Dil`: строгая граница в тюркологии",
+      "turkishText": "lehçe (uzak tarihî kol: Çuvaşça, Yakutça)  |  şive (yakın tarihî kol / bölgesel söyleyiş)  |  bölgesel ağız (Karadeniz ağzı, Ege ağzı)  |  ölçünlü dil (İstanbul Türkçesi temelli standart)",
+      "pronunciation": "[leh-ÇE · şi-VE · a-IZ · öl-çün-LÜ dil · top-lum-SAL leh-çe (sotsiolekt) · bi-rey-SEL dil (idiolekt)]",
+      "uzExplanation": "Turk tilshunosligida hududiy va ijtimoiy til variantlari (`dil değişkesi`) aniq iyerarxiyaga ega:\n• `Ölçünlü dil`: ta’lim, OAV va rasmiy hujjatlarning standart tili (Istanbul nutqiga tayanadi).\n• `Bölgesel ağız`: mamlakat ichidagi hududiy shevalar (`ağız atlası`da `eş dilli çizgi` — izoglossalar bilan belgilanadi).\n• `Toplumsal lehçe` (sotsiolekt): yosh, kasb, ta’lim yoki ijtimoiy guruhga xos til shakli (`gençlik dili`, `mesleki terimce`).\n• `Bireysel dil` (idiolekt): alohida shaxsning o‘ziga xos ritmi, pauza va so‘z imzosi.",
+      "ruExplanation": "В турецком языкознании языковые разновидности (`dil değişkesi`) строго разграничены: `ölçünlü dil` — литературный стандарт; `bölgesel ağız` — региональный говор (границы на `ağız atlası` задаются изоглоссами `eş dilli çizgi`); `toplumsal lehçe` — социолект; `bireysel dil` — идиолект отдельного говорящего."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Fonetik va Prosodik Ishoralar",
+      "badgeRu": "Фонетические и просодические маркеры",
+      "title": "Jonli turkcha nutqdagi `büzülme`, `göçüşme` va `tonlama eğrisi`ni tinglab anglash",
+      "titleRu": "Распознавание `büzülme`, `göçüşme` и `tonlama eğrisi` в живой турецкой речи",
+      "turkishText": "yapacağım → yapıcam (büzülme)  |  ne haber → naber (kaynaşma)  |  toprak → torpak · kirpik → kiprik (göçüşme)  |  geliyorum → geliyom (bölgesel ağız daralması)",
+      "pronunciation": "Diqqat: jonli standart nutqdagi `büzülme` xato emas! Aksincha, `ğ` ni zo‘rma-zo‘raki harfma-harf o‘qish `aşırı düzeltme` (giperkorreksiya) hisoblanadi.",
+      "uzExplanation": "C2 darajadagi tinglab tushunish yozma matnni eshitishdan farqli o‘laroq fonetik jarayonlarni real vaqtda yechishni talab qiladi:\n• `Büzülme` va `kaynaşma`: tezkor jonli nutqda bo‘g‘inlar yig‘ilishi (`gideceğim → gidicem`, `bir şey → bi şey`) — bu tabiiy `ana dili konuşuru` me’yori.\n• `Göçüşme` (metateza): mintaqaviy shevalarda undoshlar o‘rin almashishi (`ekşi → eşki`, `toprak → torpak`).\n• `Ünlü daralması`, `ötümlüleşme`, `damaksıllaşma`, `genizsilleşme` hamda `tonlama eğrisi` va `ezgi kalıbı` so‘zlovchining mintaqasi va emotsional maqsadini bir zumda ochib beradi.",
+      "ruExplanation": "Аудирование уровня C2 требует мгновенно декодировать живые фонетические процессы: естественное стяжение (`büzülme`: `gideceğim → gidicem`) и слияние (`kaynaşma`), диалектную метатезу (`göçüşme`: `toprak → torpak`), озвончение (`ötümlüleşme`), палатализацию (`damaksıllaşma`), а также интонационный контур (`tonlama eğrisi`) и длительность пауз (`durak süresi`)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Nufuz va Akkomodatsiya · C2",
+      "badgeRu": "Престиж и аккомодация · C2",
+      "title": "`Açık saygınlık` ↔ `Örtük saygınlık` va `Dilsel uyumlanma` mexanizmlari",
+      "titleRu": "`Açık saygınlık` ↔ `Örtük saygınlık` и механизмы `dilsel uyumlanma`",
+      "turkishText": "açık saygınlık ↔ örtük saygınlık  |  aşırı düzeltme → kitabi dil  |  dilsel uyumlanma = dilsel yakınsama (yakınlaşma) ↔ dilsel ayrışma (mesafe koyma)",
+      "pronunciation": "[ör-TÜK say-gın-lık · a-şı-RI dü-zelt-me · dil-SEL u-yum-lan-ma · dil-SEL ya-kın-sa-ma · dil-SEL ay-rış-ma]",
+      "uzExplanation": "• `Açık saygınlık` (ochiq nufuz): maktab, sud, televideniye va rasmiy institutlar tan olgan standart til prestiji (`saygın değişke`).\n• `Örtük saygınlık` (yashirin nufuz): norasmiy guruh, mahalla yoki tengdoshlar davrasida mahalliy sheva yo yoshlar tilining «o‘zimizniki, samimiy» degan obro‘si.\n• `Dilsel uyumlanma`: suhbatdosh bilan ijtimoiy masofani qisqartirish uchun nutqni moslashtirish (`dilsel yakınsama`) yoki o‘z chegarasini ta’kidlash uchun ataylab farqlash (`dilsel ayrışma`).",
+      "ruExplanation": "• `Açık saygınlık` — явный престиж стандартного языка в официальных институтах.\n• `Örtük saygınlık` — скрытый престиж локального говора или группового социолекта как знака «своего круга».\n• `Dilsel uyumlanma` (аккомодация) распадается на сближение (`dilsel yakınsama`) и отстранение (`dilsel ayrışma`)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Registr, Murojaat va Til Ekologiyasi",
+      "badgeRu": "Регистр, обращения и экология языка",
+      "title": "`Güç asimetrisi`, `hitap biçimi` va tillararo aloqa dinamikasi",
+      "titleRu": "`Güç asimetrisi`, `hitap biçimi` и динамика языковых контактов",
+      "turkishText": "hitap biçimi · saygı unvanı · samimiyet göstergesi · dayanışma dili ↔ güç asimetrisi  |  ikili dil durumu · düzenek değiştirme · dil kayması · dil canlandırma",
+      "pronunciation": "[GÜÇ a-si-met-ri-si · da-ya-nış-MA di-li · hi-TAP bi-çi-mi · dü-ze-NEK de-iş-tir-me]",
+      "uzExplanation": "Ijtimoiy registrni eshitish uchun quyidagi to‘rt signalga quloq soling:\n1. **Murojaat va maqom**: `hitap biçimi`, `saygı unvanı` va bir tomonlama «sen / siz» almashinuvi (`güç asimetrisi` ↔ `dayanışma dili`).\n2. **Kod boshqaruvi**: `ikili dil durumu` (diglossiya), vaziyatga qarab `düzenek değiştirme` (kod almashtirish) va jumla ichidagi `düzenek karıştırma`.\n3. **Til ekologiyasi**: `dil teması` (til kontakti), `alt katman dili` (substrat) / `üst katman dili` (superstrat), `dil kayması`, `dil aşınması`, `dil ölümü` va `dil canlandırma`.\n4. **Ijtimoiy etika**: `toplumsal damga`dan qochish, `cinsiyete duyarlı dil` va `dil bilinci`.",
+      "ruExplanation": "Четыре ориентира социального регистра: 1) формы обращения (`hitap biçimi`, `saygı unvanı`, `güç asimetrisi` ↔ `dayanışma dili`); 2) переключение и смешение кодов (`düzenek değiştirme`, `düzenek karıştırma`, `ikili dil durumu`); 3) языковая экология (`dil teması`, `dil kayması`, `dil aşınması`, `dil canlandırma`); 4) языковая этика (`cinsiyete duyarlı dil`, `dil bilinci`)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Uslub va Termin Juftliklari",
+      "badgeRu": "Узбекский ↔ Турецкий · Дублеты и терминология",
+      "title": "Öztürkçe ↔ Xalqaro sotsiolingvistika juftliklari va jonli talaffuz me’yori",
+      "titleRu": "Дублеты Öztürkçe ↔ международные термины и норма живого произношения",
+      "turkishText": "ölçünlü dil ↔ standart dil  |  toplumsal lehçe ↔ sosyolekt  |  bireysel dil ↔ idiyolekt  |  düzenek değiştirme ↔ kod değiştirme  |  göçüşme ↔ metatez  |  eş dilli çizgi ↔ izoglos",
+      "pronunciation": "O‘zbek talabasi «yapacağım» ni yozilganidek qattiq [ya-pa-ca-gım] deb o‘qisa, turk qulog‘iga `aşırı düzeltme` yoki sun’iy `kitabi dil` kabi eshitiladi!",
+      "uzExplanation": "O‘zbek tilida qattiq «g‘» (`ğ`) tovushi aniq undosh sifatida talaffuz qilinadi. Turk tilida esa `ğ` alohida bo‘g‘iz tovushi emas: u oldingi unlini cho‘zadi (`dağ → [da:]`) yoki `e/i` yonida yumshoq `y` ga yaqinlashadi (`değil → [de-İL]`), `-acak/-ecek` qo‘shimchasida esa tabiiy jonli nutqda `büzülme` bilan qisqaradi (`gideceğim → [gi-di-cem]`, rasmiy nutqda `[gi-de-ce-im]`). Qattiq o‘zbekcha «g‘» bilan talaffuz qilish darhol chet ellik aksenti yoki sun’iy `aşırı düzeltme` taassurotini beradi. Ilmiy bahslarda esa Öztürkçe (`ölçünlü dil`, `göçüşme`, `düzenek değiştirme`) va xalqaro (`standart dil`, `metatez`, `kod değiştirme`) juftliklarining ikkalasini ham erkin tushunish shart.",
+      "ruExplanation": "В узбекском «g‘» — чёткий согласный, тогда как в турецком `ğ` не произносится как твёрдый фрикативный: он удлиняет предшествующий гласный (`dağ → [da:]`), смягчается рядом с `e/i`, а в будущем времени в живой речи стягивается (`gideceğim → [gi-di-cem]`). Твёрдое произношение `ğ` сразу звучит как акцент или искусственная `aşırı düzeltme`.",
+      "wrongUzbekTransfer": "Ben yarın konferansta bölgesel lehçeler hakkında çok ciddi bir konuşma yapa-ca-ğım! (❌)",
+      "naturalTurkish": "Yarınki konferansta bölgesel ağızlar ve ölçünlü dil ilişkisi üzerine bir konuşma yapacağım."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Sotsiolingvistika!",
+      "badgeRu": "Ложные друзья · Социолингвистика!",
+      "title": "şive ≠ sheva (ağız) · ağız ≠ faqat og‘iz · hitap ≠ xitob (murojaat shakli)!",
+      "titleRu": "şive ≠ сельский говор (ağız) · ağız = диалект · hitap ≠ воззвание (форма обращения)!",
+      "turkishText": "bölgesel ağız (= yöresel konuşma)  |  şive (= bölgesel söyleyiş ezgisi)  |  lehçe (= uzak tarihî kol)  |  hitap biçimi (= seslenme tarzı)",
+      "pronunciation": "[a-IZ = sheva · şi-VE = aksent / talaffuz ohangi · hi-TAP = murojaat tarzi · a:-zı-NI boz-mak = so‘kinishga o‘tish]",
+      "uzExplanation": "Sotsiolingvistikada o‘zbekcha–turkcha uchta muhim `yalancı eş değer`:\n1) `Ağız` ↔ `Şive`: O‘zbekchada «sheva» (masalan, Farg‘ona shevasi, Xorazm shevasi) turk tilshunosligida `bölgesel ağız` deyiladi (`Karadeniz ağzı`, `ağız atlası`). Turkcha `şive` esa ilmda qardosh turkiy adabiy tillarni (`Özbek şivesi`), kundalik nutqda esa kishining mintaqaviy aksentini bildiradi!\n2) `Ağız değiştirmek` / `ağzını bozmak`: bu yerda `ağız` anatomik a’zo emas, «nutq tarzi, ohang» ma’nosida keladi (`ağız değiştirmek` = pozitsiya yo ohangini o‘zgartirmoq; `ağzını bozmak` = qo‘pol so‘kinishga o‘tmoq).\n3) `Hitap`: o‘zbekcha «xitob» — tantanali murojaatnoma yoki nido; turkcha `hitap` / `hitap biçimi` esa har kungi suhbatda «sen/siz», «Hocam», «Hanımefendi» kabi murojaat shaklini tanlashdir!",
+      "ruExplanation": "Три социолингвистических ложных друга:\n1) Узб. «sheva» (региональный говор) в турецкой диалектологии — `bölgesel ağız` (`ağız atlası`), а `şive` в быту чаще означает региональный выговор/акцент.\n2) `Ağız` входит в прагматические идиомы речи (`ağız değiştirmek` — сменить тон/позицию; `ağzını bozmak` — перейти на грубую брань).\n3) `Hitap` — не торжественное воззвание («xitob»), а повседневная форма обращения (`hitap biçimi`).",
+      "wrongUzbekTransfer": "Bu akademisyen Karadeniz lehçesi üzerine şive atlası hazırlamış ve dinleyicilere sert bir hitap okumuştur. (❌)",
+      "naturalTurkish": "Bu akademisyen Karadeniz ağzı üzerine kapsamlı bir ağız atlası hazırlamış ve söyleşide samimi bir hitap biçimi seçmiştir."
+    }
+  ],
+  "grammarLab": {
+    "title": "Standartlashtirish morfologiyasi: ölçün → ölçünlü → ölçünlüleş → ölçünlüleştir → ölçünlüleştirme",
+    "titleRu": "Морфология стандартизации: ölçün → ölçünlü → ölçünlüleş → ölçünlüleştir → ölçünlüleştirme",
+    "root": "ölçün",
+    "rootMeaningUz": "me’yor, andoza, standart (`ölç-` o‘zagidan)",
+    "rootMeaningRu": "норма, стандарт (от корня `ölç-`)",
+    "harmonyType": "4-way (yuvarlak ince: ö/ü) + 2-way (ince: e/i) + ünsüz benzeşmesi (ş+t)",
+    "chain": [
+      {
+        "suffix": "-lü",
+        "surfaceForm": "ölçünlü",
+        "triggerVowel": "ü (ince, yuvarlak) → -lü (isimden sıfat)",
+        "ruleNoteUz": "Ingichka lablangan «ü» unlisidan keyin 4-yo‘nalishli `-lü` qo‘shilib «me’yoriy, standart» sifatini yasaydi (`ölçünlü dil`).",
+        "ruleNoteRu": "После мягкой огублённой «ü» аффикс `-lü` образует прилагательное «стандартный, нормативный».",
+        "meaningUz": "me’yoriy, adabiy-standart",
+        "meaningRu": "стандартный, литературный"
+      },
+      {
+        "suffix": "-leş",
+        "surfaceForm": "ölçünlüleş",
+        "triggerVowel": "ü (ince) → -leş (isimden oluş fiili)",
+        "ruleNoteUz": "2-yo‘nalishli ingichka unli uyg‘unligida `-leş` qo‘shilib «me’yorlashmoq, standart tus olmoq» fe’lini hosil qiladi.",
+        "ruleNoteRu": "По двухсторонней гармонии мягких гласных суффикс `-leş` образует глагол «стандартизироваться».",
+        "meaningUz": "standartlashmoq, me’yorlashmoq",
+        "meaningRu": "стандартизироваться"
+      },
+      {
+        "suffix": "-tir",
+        "surfaceForm": "ölçünlüleştir",
+        "triggerVowel": "e (ince, düz) + ş (sert ünsüz) → -tir (ettirgen çatı)",
+        "ruleNoteUz": "Jarangsiz «ş» undoshidan keyin `ünsüz benzeşmesi` bilan `d→t` o‘zgaradi, «e» unlisiga ko‘ra `-tir` orttirma nisbat hosil qiladi.",
+        "ruleNoteRu": "После глухого «ş» происходит оглушение `d→t` (`ünsüz benzeşmesi`), а после «e» следует `-tir` (понудительный залог).",
+        "meaningUz": "standartlashtirmoq, me’yorga keltirmoq",
+        "meaningRu": "стандартизировать"
+      },
+      {
+        "suffix": "-me",
+        "surfaceForm": "ölçünlüleştirme",
+        "triggerVowel": "i (ince) → -me (isim-fiil)",
+        "ruleNoteUz": "Ingichka «i» unlisidan keyin `-me` harakat nomi qo‘shilib «standartlashtirish» sotsiolingvistik atamasini yakunlaydi.",
+        "ruleNoteRu": "После мягкой «i» аффикс отглагольного имени `-me` формирует термин «стандартизация».",
+        "meaningUz": "standartlashtirish (tilni yagona me’yorga solish)",
+        "meaningRu": "стандартизация (языка)"
+      }
+    ],
+    "challengePromptUz": "«Mahalliy tus berish / mintaqaviylashtirish» ma’nosini beruvchi `yöre` (mintaqa) + `-sel` + `-leş` + `-tir` + `-me` zanjirining unli uyg‘unligi va `ünsüz benzeşmesi`ga to‘liq mos shakli qaysi?",
+    "challengePromptRu": "Выберите форму цепочки `yöre` + `-sel` + `-leş` + `-tir` + `-me`, полностью соответствующую гармонии гласных и `ünsüz benzeşmesi`:",
+    "challengeStem": "Medyadaki tektipleşmeye karşı yerel seslerin ___ çabası (yöre + -sel + -leş + -tir + -me)",
+    "challengeOptions": [
+      "yöreselleşdirme",
+      "yöreselleştirme",
+      "yöresellaştırma",
+      "yöraselleştirme"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "`yöre` ingichka unlilar bilan davom etadi (`yö-re-sel-leş-tir-me`), jarangsiz `ş` dan keyin esa `d→t` benzeşmesi shart: `yöreselleştirme`.",
+    "explanationRu": "Основа `yöre` сохраняет ряд мягких гласных, а после глухого `ş` обязательно оглушение `d→t`: `yöreselleştirme`."
+  },
+  "speaking": {
+    "scenario": "Madaniyat festivali davra suhbatida mintaqaviy shevalarga nisbatan ijtimoiy tamg‘aga (`toplumsal damga`) qarshi chiqish va `ölçünlü dil` bilan `bölgesel ağız` muvozanatini asoslash",
+    "scenarioRu": "Выступление на фестивальной панели против стигматизации региональных говоров (`toplumsal damga`) и аргументация баланса `ölçünlü dil` и `bölgesel ağız`",
+    "targetPhrase": "Ölçünlü dil kamusal alanda ortak iletişim güvencemizdir; ancak bölgesel ağızları toplumsal damga altında ezmek yerine, bağlama göre düzenek değiştirme becerisini ve dilsel çeşitlilik bilincini geliştirmeliyiz.",
+    "pronunciationGuide": "[öl-çün-LÜ dil ka-mu-SAL a-lan-da or-TAK i-le-ti-şim gü-ven-ce-MİZ-dir · an-cak böl-ge-SEL a-ız-la-rı top-lum-SAL dam-ga al-tın-da ez-mek ye-ri-NE · ba:-la-ma gö-RE dü-ze-nek de-iş-tir-me be-ce-ri-si-ni ve dil-SEL çe-şit-li-lik bi-lin-ci-ni ge-liş-tir-me-Lİ-yiz]",
+    "meaningUz": "Adabiy-me’yoriy til ijtimoiy makondagi umumiy muloqot kafolatimizdir; biroq mintaqaviy shevalarni ijtimoiy tamg‘a ostida ezish o‘rniga vaziyatga qarab kod almashtirish ko‘nikmasini va lisoniy xilma-xillik ongini rivojlantirishimiz zarur.",
+    "meaningRu": "Литературный стандарт — гарантия нашего общего общения в публичном пространстве; однако вместо стигматизации региональных говоров следует развивать навык переключения кодов по контексту и осознание языкового разнообразия.",
+    "roleplayPromptTr": "Bir televizyon tartışma programında konuklardan biri «Bölgesel ağızla konuşan gençler Türkçeyi bozuyor, herkes evinde bile yalnızca katı bir ölçünlü dil konuşmalı» diyor. Toplum dil bilimci olarak hem ölçünlü dilin işlevini koruyan hem de aşırı düzeltme ve toplumsal damgayı eleştiren dengeli bir C2 yanıtı nasıl verirsiniz?",
+    "roleplayPromptUz": "Teledasturdagi bahsda mehmonlardan biri «Mintaqaviy shevada gapiradigan yoshlar turk tilini buzyapti, hamma hatto uyida ham faqat qat’iy adabiy tilda gapirishi kerak» demoqda. Sotsiolingvist sifatida ham `ölçünlü dil`ning vazifasini himoya qiluvchi, ham `aşırı düzeltme` va `toplumsal damga`ni tanqid qiluvchi muvozanatli C2 javobini qanday berasiz?",
+    "roleplayPromptRu": "На теледебатах гость утверждает: «Молодёжь с региональным говором портит турецкий, все должны даже дома говорить строго на литературном языке». Как социолингвист, какой взвешенный ответ уровня C2 вы дадите, защитив функцию стандарта и раскритиковав гиперкоррекцию и стигматизацию?",
+    "modelReplies": [
+      "Ölçünlü dilin eğitim, hukuk ve kamusal iletişimdeki birleştirici rolüne elbette hepimiz katılıyoruz; ancak bölgesel ağızları «bozuk Türkçe» diye damgalamak dil bilimsel açıdan temelsizdir. Her ağız yüzyıllık ses kuralları ve ezgi kalıpları taşır. Üstelik ev içinde dahi katı bir tek tipçilik dayatmak, konuşucuları ya yapay bir kitabi dile ve aşırı düzeltmeye sürükler ya da yerel topluluğun örtük saygınlığıyla çatıştırır. Hedefimiz tektipleşme değil, bağlama göre bilinçli düzenek değiştirme yetkinliğidir.",
+      "Haklı olduğunuz nokta, resmî ve akademik ortamlarda ortak bir ölçünlü dile duyulan gereksinimdir. Gelgelelim günlük yaşamda bölgesel ağızların varlığı dili yoksullaştırmaz, tersine kültürel belleği besler. Kaldı ki doğal konuşmadaki büzülmeleri ya da yöresel tonlamaları sınıf belirteci hâline getirip toplumsal damga üretmek, dil bilincine değil, ön yargıya hizmet eder. Asıl ustalık, resmî kürsüde ölçünlü dili, samimi sohbet ortamında ise dayanışma dilini doğallıkla kullanabilmektir."
+    ],
+    "tipsUz": [
+      "`ölçünlü dil`, `toplumsal damga`, `düzenek değiştirme` va `dilsel çeşitlilik` tayanch tushunchalarida qisqa ritmik pauza (`durak süresi`) qilib, ohangni tabiiy pastlatib-ko‘taring; `ğ` harfini aslo qattiq o‘zbekcha «g‘» qilib aytmang.",
+      "Qarshi taraf fikrini biryo‘la rad etish o‘rniga avval umumiy asosni tan oling (`elbette hepimiz katılıyoruz`), so‘ng `ancak / gelgelelim / kaldı ki` bog‘lamalari bilan ilmiy raddiya bering."
+    ],
+    "tipsRu": [
+      "Выделяйте ключевые термины (`ölçünlü dil`, `toplumsal damga`, `düzenek değiştirme`) лёгкой смысловой паузой (`durak süresi`) и избегайте твёрдого узбекского «g‘» в словах с `ğ`.",
+      "Начинайте возражение с частичного согласия (`elbette katılıyoruz`), затем мягко и аргументированно разворачивайте контраргумент через `ancak`, `gelgelelim`, `kaldı ki`."
+    ]
+  },
+  "reading": {
+    "title": "Sesin Toplumsal Haritası: Türkiye Türkçesinde Bölgesel Ağızlar, Ölçünlü Dil ve Gizli Saygınlık",
+    "titleRu": "Социальная карта звука: региональные говоры, литературный стандарт и скрытый престиж в турецком языке",
+    "passageTr": "Bir konuşucunun ağzından çıkan ilk iki cümle, yalnızca ne söylediğine değil, nereden geldiğine, hangi toplumsal ağ içinde yer aldığına ve muhatabıyla arasında nasıl bir mesafe kurduğuna dair zengin bir ses haritası sunar. Toplum dil bilimi ve ağız bilimi perspektifinden bakıldığında hiçbir doğal dil tekdüze, homojen bir blok değildir; aksine, her dil, coğrafi ve toplumsal eksenlerde katmanlaşan dinamik bir dil değişkesi sistemidir. Türkiye Türkçesi bağlamında bu sistemin tepesinde eğitim, yayıncılık, hukuk ve diplomasi alanlarının ortak iletişim çatısını kuran ölçünlü dil yer alır. Ne var ki günlük hayatta sıklıkla birbirine karıştırılan lehçe, şive ve ağız kavramlarının sınırlarını netleştirmek gerekir: Dil bilimi ölçütlerine göre Anadolu ve Rumeli coğrafyasındaki yöresel söyleyiş farklılıkları bağımsız lehçeler değil, ortak bir ölçünlü çatı altında yaşayan bölgesel ağızlardır. Ağız atlası çalışmalarında eş dilli çizgiler boyunca izlenen bu değişkeler, sanıldığı gibi kuralsız savrulmalar değil; yüzlerce yıllık iç ses yasalarının düzenli ürünleridir.\n\nNitekim dikkatli bir dinleyici, bölgesel ağızların fonetik dokusunu yalnızca tek tek sözcüklerden değil, yinelenen ses olayları ve bürünsel ipuçlarından okur. Bazı yörelerde boğumlanma noktasının kaymasıyla ortaya çıkan damaksıllaşma ve genizsilleşme, başka bölgelerde ötümlüleşme ya da ötümsüzleşme eğilimleri belirginleşir; örneğin standart söyleyişte korunan kimi ünsüzler kimi Anadolu ağızlarında ünsüz yumuşaması yahut «toprak» yerine «torpak», «kirpik» yerine «kiprik» biçimindeki göçüşme örnekleriyle farklılaşır. Bununla birlikte konuşmayı yalnızca bölgesel özellikler biçimlendirmez: Ana dili konuşurlarının neredeyse tamamı hızlı ve samimi etkileşimde büzülme ve kaynaşma yoluna gider; «yapacağım, gideceğim» gibi çekimli eylemler doğal konuşma temposunda kısalarak akışkanlaşır. Buna karşılık tonlama eğrisi, ezgi kalıbı ve durak süresi gibi bürünsel katmanlar, çoğu zaman sözcüklerin kendisinden daha güçlü bir coğrafi ve duygusal kimlik işareti işlevi görür.\n\nNe var ki sesin bu masum çeşitliliği, toplumsal hiyerarşiyle kesiştiği anda karmaşık dil tutumları doğurur. Modern kent yaşamında ölçünlü dil, eğitim ve mesleki yükselme yollarını açtığı için yüksek bir açık saygınlık taşır ve saygın değişke konumuna yerleşir. Bu durum, ne yazık ki bölgesel ağızların yahut belirli toplumsal lehçelerin medya ve gündelik söylemde alay konusu edilmesine, giderek sınıf belirteci hâline getirilip toplumsal damga yemesine yol açabilmektedir. Tam da bu baskı, toplum dil biliminin en çarpıcı olgularından biri olan aşırı düzeltmeyi tetikler: Yöresel söyleyişini gizleyerek kurumsal onay arayan kimi konuşucular, ölçünlü dilin doğallığını aşan yapay bir telaffuza kayar; yumuşak g'yi harf harf seslendirmeye çabalayarak katı, soğuk bir kitabi dile düşerler. Oysa madalyonun öteki yüzünde örtük saygınlık vardır: Aynı konuşucu kendi mahallesine, ailesine ya da eski dost halkasına döndüğünde ölçünlü dilin aşırı mesafeli tınısı samimiyetsiz algılanabilir; yöresel ezgiyi ve ortak söz kalıplarını korumak, grubun iç dayanışmasını pekiştiren güçlü bir aidiyet simgesine dönüşür.\n\nBu çift yönlü gerilimi yöneten temel iletişim becerisi, bağlama duyarlı düzenek değiştirme ve dilsel uyumlanmadır. Toplumsal etkileşim sırasında konuşucular, muhataplarıyla aralarındaki toplumsal mesafeyi ve güç asimetrisini anlık olarak tartar. Yakınlık, güven ve ortak zemin kurmak istediklerinde dilsel yakınsama yaparak konuşma temposunu, ses tonunu ve hitap biçimini karşı tarafa uydururlar; böylece resmiyetin soğukluğunu kırıp sıcak bir dayanışma dili oluştururlar. Buna karşılık mesafeyi korumak, otoriteyi vurgulamak ya da kurumsal sınırları çizmek gerektiğinde saygı unvanları, mesleki terimce ve daha ölçülü bir tonlama üzerinden dilsel ayrışma devreye girer. İki dillilik ve çok dillilik ortamlarında ya da dijital gençlik dilinde gözlemlenen düzenek karıştırma eğilimleri de çoğu zaman bir yetersizlik göstergesi değil, kimlik ve nüans ifade etmeye yarayan yaratıcı bir iletişim stratejisidir; yeter ki konuşucu hangi bağlamda lafını bilip dilini tutacağını, ne zaman sokak ağzından uzak duracağını kestirebilsin.\n\nSon tahlilde, yirmi birinci yüzyılda kitle iletişim araçlarının ve hızlı kentleşmenin doğurduğu tektipleşme dalgası karşısında sağlıklı bir dil politikası ve bilinçli bir dil planlaması her zamankinden daha büyük önem taşımaktadır. Bir yandan herkesin eğitimde ve kamusal yaşamda ölçünlü dile eşit erişimini güvence altına almak, öte yandan dil kayması ve dil aşınması tehdidi altındaki yerel söz varlıklarını belgeleyerek dil canlandırma çabalarını desteklemek birbiriyle çelişmez. Cinsiyete duyarlı dil yaklaşımıyla birleşen olgun bir dil bilinci, ne bölgesel ağızları damgalar ne de ölçünlü dilin ortak iletişim gücünü küçümser; aksine, her bireysel dilin ve her toplumsal değişkenin insan sesine kattığı eşsiz kültürel zenginliği saygıyla duymayı öğretir.",
+    "question": {
+      "id": "q_tr_c2_21_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Matnning 3-xatboshisiga ko‘ra, `açık saygınlık` bosimi ostida yuzaga keladigan `aşırı düzeltme` (giperkorreksiya) qanday paradoksal natijaga olib keladi va `örtük saygınlık` unga qanday muvozanat hosil qiladi?",
+      "textRu": "К какому парадоксальному результату, согласно 3-му абзацу, приводит гиперкоррекция (`aşırı düzeltme`) под давлением `açık saygınlık`, и как ей противостоит `örtük saygınlık`?",
+      "options": [
+        "Rasmiy ma’qullov izlab mintaqaviy talaffuzini yashirishga uringan so‘zlovchi `ğ` ni harfma-harf aytib adabiy til tabiiyligidan uzoqlashadi va sun’iy `kitabi dil`ga tushib qoladi; `örtük saygınlık` esa aksincha, o‘z mahallasi va yaqin davrasida mahalliy ohangni samimiyat va ichki birdamlik ramzi sifatida qadrlaydi",
+        "`Aşırı düzeltme` so‘zlovchining mintaqaviy shevasini yanada kuchaytiradi, `örtük saygınlık` esa faqat rasmiy sud va diplomatiya yig‘ilishlarida amal qiladi",
+        "`Açık saygınlık` barcha mintaqaviy shevalarni teng darajada rasmiy standartga aylantiradi, `örtük saygınlık` esa til ongining susayishini bildiradi",
+        "`Aşırı düzeltme` faqat qadimiy `lehçe`larda kuzatiladi, `örtük saygınlık` esa televideniye diktorlarining asosiy kasbiy talabidir"
+      ],
+      "correctIndex": 0,
+      "explanation": "3-xatboshida `aşırı düzeltme`ga tushgan so‘zlovchining `ğ` ni harfma-harf o‘qib sovuq `kitabi dil`ga og‘ishi, `örtük saygınlık`da esa mahalliy ohang o‘z guruhi ichida samimiyat va mansublik (`aidiyet`) ramzi bo‘lishi aniq ko‘rsatilgan.",
+      "explanationRu": "В 3-м абзаце показано, что `aşırı düzeltme` приводит к неестественному `kitabi dil`, тогда как `örtük saygınlık` наделяет локальную интонацию ценностью искренности и солидарности внутри своего круга.",
+      "explanations": [
+        "To‘g‘ri! Ikkala nufuz turi (`açık saygınlık` va `örtük saygınlık`) hamda giperkorreksiya paradoksi matnga to‘liq mos.",
+        "`Örtük saygınlık` rasmiy sud-diplomatiyada emas, aksincha mahalla, oila va yaqin do‘stlar davrasida amal qiladi.",
+        "`Açık saygınlık` mintaqaviy shevalarni standartga aylantirmaydi, balki ko‘pincha `toplumsal damga` bosimini keltirib chiqaradi.",
+        "`Aşırı düzeltme` zamonaviy shahar muloqotidagi giperkorreksiya hodisasidir, qadimiy lahjalarga xos emas."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_c2_21_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning 2-xatboshisiga binoan, ona tili sohiblarining (`ana dili konuşuru`) deyarli barchasida uchraydigan fonetik hodisalar bilan mintaqaviy shevalarni farqlovchi prosodik va fonetik belgilar qaysi variantda to‘g‘ri ajratilgan?",
+        "textRu": "В каком варианте, согласно 2-му абзацу, верно разграничены фонетические явления, свойственные почти всем носителям в живой речи, и региональные фонетико-просодические маркеры?",
+        "options": [
+          "Tez va samimiy nutqdagi `büzülme` hamda `kaynaşma` («yapacağım / gideceğim»ning qisqarishi) deyarli barcha ona tili sohiblariga xos tabiiy hodisa; `damaksıllaşma`, `genizsilleşme`, `göçüşme` («torpak / kiprik») hamda `tonlama eğrisi` va `ezgi kalıbı` esa hududiy va hissiy o‘zlikni ajratib ko‘rsatadi",
+          "`Büzülme` va `kaynaşma` faqat chekka qishloqlarda kuzatiladigan savodsizlik belgisi, `göçüşme` esa rasmiy televideniye talaffuzining majburiy qoidasidir",
+          "`Tonlama eğrisi` va `durak süresi` so‘zlovchining mintaqasi yoki his-tuyg‘usi haqida hech qanday ma’lumot bermaydi",
+          "`Ötümlüleşme` va `ünsüz yumuşaması` faqat yozma matnlarda uchraydi, og‘zaki nutqda esa umuman sezilmaydi"
+        ],
+        "correctIndex": 0,
+        "explanation": "2-xatboshida `ana dili konuşuru`larning deyarli barchasi tez va samimiy nutqda `büzülme` va `kaynaşma` qilishi, mintaqaviy va hissiy kimlik esa `damaksıllaşma`, `genizsilleşme`, `göçüşme`, `tonlama eğrisi`, `ezgi kalıbı` va `durak süresi` orqali ko‘rinishi aniq yozilgan.",
+        "explanationRu": "Во 2-м абзаце `büzülme` и `kaynaşma` описаны как естественные черты речи почти всех носителей, а `damaksıllaşma`, `genizsilleşme`, `göçüşme`, `tonlama eğrisi` и `ezgi kalıbı` — как региональные и эмоциональные маркеры.",
+        "explanations": [
+          "To‘g‘ri! Umumxalq jonli nutq hodisalari bilan mintaqaviy-prosodik ishoralar matndagi aniq mezon bo‘yicha ajratilgan.",
+          "Matnda `büzülme` ona tili sohiblarining tabiiy nutq tempi mahsuli ekani, `göçüşme` esa ayrim Anadolu shevalariga xosligi ta’kidlangan.",
+          "2-xatboshi oxirida prosodik qatlamlar (`tonlama eğrisi`, `ezgi kalıbı`, `durak süresi`) ko‘pincha so‘zlarning o‘zidan ham kuchliroq kimlik belgisi ekani aytilgan.",
+          "Fonetik o‘zgarishlar aynan og‘zaki nutqda va shevalarda bevosita eshitiladi."
+        ]
+      },
+      {
+        "id": "q_tr_c2_21_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning 4 va 5-xatboshilaridan kelib chiqib, muallifning `dilsel uyumlanma` (`yakınsama` / `ayrışma`), `düzenek karıştırma` va XXI asr `dil politikası` haqidagi asosiy xulosasi qaysi?",
+        "textRu": "Какой главный вывод о `dilsel uyumlanma`, `düzenek karıştırma` и языковой политике XXI века следует из 4-го и 5-го абзацев?",
+        "options": [
+          "So‘zlovchilar yaqinlik uchun `dilsel yakınsama` va `dayanışma dili`ni, masofa va rasmiy chegara uchun `dilsel ayrışma`ni qo‘llaydi; `düzenek karıştırma` ko‘pincha ijodiy muloqot strategiyasidir; yetuk `dil politikası` esa `ölçünlü dil`ga teng imkoniyatni `dil canlandırma` va `dilsel çeşitlilik` bilan uyg‘unlashtiradi",
+          "`Dilsel yakınsama` har doim hokimiyat masofasini oshirish uchun ishlatiladi, `düzenek karıştırma` esa faqat tilni bilmaslik alomatidir",
+          "Urbanizatsiya va `tektipleşme`ni tezlashtirish orqali barcha mintaqaviy shevalarni yo‘qotish eng to‘g‘ri `dil planlaması` hisoblanadi",
+          "`Cinsiyete duyarlı dil` va `dil bilinci` faqat adabiy tildan voz kechgandagina shakllanishi mumkin"
+        ],
+        "correctIndex": 0,
+        "explanation": "4–5-xatboshilarda `dilsel yakınsama` (yaqinlik) vs `dilsel ayrışma` (masofa/chegara), `düzenek karıştırma`ning ijodiy strategiya ekani hamda `ölçünlü dil`ga teng kirish bilan `dil canlandırma` bir-biriga zid emasligi ochiq xulosalangan.",
+        "explanationRu": "4–5-й абзацы показывают функциональное различие конвергенции и дивергенции, творческую роль смешения кодов и совместимость равного доступа к стандарту с политикой ревитализации и языкового разнообразия.",
+        "explanations": [
+          "To‘g‘ri! Barcha uch komponent — akkomodatsiya, kod aralashtirish va til siyosati — muallif tezisiga to‘liq mos.",
+          "`Dilsel yakınsama` masofani qisqartirish uchun xizmat qiladi, `düzenek karıştırma` esa matnda «yetersizlik göstergesi değil» deb baholangan.",
+          "Muallif `tektipleşme`ga qarshi `dil canlandırma` va mahalliy lug‘atlarni hujjatlashtirishni himoya qiladi.",
+          "5-xatboshida yetuk `dil bilinci` adabiy tilning umumiy muloqot kuchini kamsitmasligi ta’kidlangan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_c2_21_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "hard",
+      "text": "Turk fonetikasi va dialektologiyasida so‘z ichida ikki tovushning o‘rin almashishi (masalan, «toprak → torpak», «kirpik → kiprik») hodisasining 7 harfli Öztürkçe atamasini yozing:",
+      "textRu": "Впишите 7-буквенный исконно турецкий (Öztürkçe) термин фонетики и диалектологии для метатезы (перестановки звуков, например «toprak → torpak», «kirpik → kiprik»):",
+      "blankTemplate": "Bazı Anadolu ağızlarında «ekşi» yerine «eşki», «toprak» yerine «torpak» söylenmesi, dil biliminde ___ olarak adlandırılan düzenli bir ses olayıdır.",
+      "acceptedAnswers": [
+        "göçüşme",
+        "Göçüşme"
+      ],
+      "explanation": "So‘z ichida tovushlarning o‘rin almashishi (metateza) turk tilshunosligida `göçüşme` (`göç-` — ko‘chmoq o‘zagidan) deb ataladi.",
+      "explanationRu": "Перестановка звуков внутри слова (метатеза) в турецком языкознании называется `göçüşme`.",
+      "wrongFeedback": "`göç-` (ko‘chmoq) o‘zagidan yasalgan 7 harfli atamani kiriting: göçüşme.",
+      "wrongFeedbackRu": "Впишите 7-буквенный термин от корня `göç-`: göçüşme."
+    },
+    "freePrompt": {
+      "id": "q_tr_c2_21_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 250,
+      "text": "Sotsiolingvist sifatida quyidagi jonli kuzatuv asosida kamida 250 so‘zlik turkcha tahliliy esse yozing: Anadoluning kichik shahridan Istanbulga kelgan yosh tadbirkor rasmiy bank yig‘ilishida `aşırı düzeltme`ga berilib sun’iy `kitabi dil`da gapiradi, tanaffusda esa hamyurtlari bilan uchrashgach bir zumda `bölgesel ağız` va `dayanışma dili`ga o‘tadi. Matningizda: 1) `açık saygınlık`, `örtük saygınlık` va `toplumsal damga` nuqtayi nazaridan ushbu xatti-harakatni tahlil qiling; 2) `büzülme`, `tonlama eğrisi`, `hitap biçimi`, `güç asimetrisi`, `düzenek değiştirme` va `dilsel uyumlanma` (`yakınsama` / `ayrışma`) atamalarini aniq kontekstda qo‘llang; 3) `tektipleşme` xavfiga qarshi `dil bilinci` va `dilsel çeşitlilik`ni himoya qiluvchi amaliy tavsiya bering.",
+      "textRu": "В роли социолингвиста напишите аналитическое эссе на турецком языке объёмом не менее 250 слов: молодой предприниматель из небольшого анатолийского города на официальном совещании в Стамбуле впадает в `aşırı düzeltme` и `kitabi dil`, а в перерыве с земляками мгновенно переходит на `bölgesel ağız` и `dayanışma dili`. Проанализируйте поведение через `açık saygınlık`, `örtük saygınlık`, `toplumsal damga`, `büzülme`, `tonlama eğrisi`, `hitap biçimi`, `güç asimetrisi`, `düzenek değiştirme` и `dilsel uyumlanma`, и предложите вывод в защиту `dilsel çeşitlilik`.",
+      "contextSnippet": "Tavsiya etilgan reja: [1. İki Farklı Ses Kaydı ve Toplumsal Baskı] → [2. Aşırı Düzeltme, Güç Asimetrisi ve Dilsel Uyumlanma] → [3. Tektipleşmeye Karşı Dil Bilinci ve Öneriler].",
+      "sampleResponse": "Anadolu'nun küçük bir kentinden İstanbul'a gelen genç bir girişimcinin aynı gün içinde iki bambaşka ses kaydına bürünmesi, çağdaş Türkiye'de dil ile toplumsal kimlik arasındaki gerilimi çarpıcı biçimde gözler önüne sermektedir. Banka yöneticileriyle yürütülen resmî toplantıda girişimcinin her sözcüğü adeta yazılışındaki harflere sadık kalarak telaffuz etmesi ve doğal konuşmadaki büzülmelerden özenle kaçınması, toplum dil biliminde aşırı düzeltme olarak tanımlanan tipik bir savunma tepkisidir. Bunun ardında, kurumsal ortamda ölçünlü dilin taşıdığı açık saygınlık baskısı ile bölgesel ağzının sınıf belirteci olarak algılanıp toplumsal damga yeme kaygısı yatmaktadır. Ancak bu kaygı, konuşucunun doğal konuşma temposunu, durak süresini ve tonlama eğrisini bozarak onu inandırıcılığı zayıf, soğuk bir kitabi dile hapsetmektedir.\n\nToplantı arasının hemen ardından hemşehrileriyle karşılaştığında girişimcinin hitap biçimini, ezgi kalıbını ve sözcük seçimini saniyeler içinde değiştirmesi ise yüksek bir düzenek değiştirme becerisine işaret eder. Az önce banka salonundaki güç asimetrisi karşısında temkinli bir dilsel ayrışma sergileyen konuşucu, kendi topluluğuna döndüğünde toplumsal mesafeyi hızla daraltan bir dilsel yakınsamaya yönelir. Zira bu samimi çevrede resmî dilin mesafeli tınısı yabancılaşma işareti sayılırken bölgesel ağız ve yerel deyimler güçlü bir örtük saygınlık ile dayanışma dili işlevi görür. Böylece dilsel uyumlanma, konuşucunun iki farklı sosyal dünyada ayakta kalmasını sağlayan incelikli bir denge aracına dönüşür.\n\nSonuç olarak medyanın ve kentleşmenin hızlandırdığı tektipleşme karşısında çözüm, ne bölgesel ağızları bastırmak ne de ölçünlü dilin ortak iletişim değerini yadsımaktır. Genç konuşuculara sunulması gereken asıl kazanım, aşırı düzeltmeye sığınmadan ölçünlü dili doğal akıcılığıyla kullanabilme güveni, bağlama duyarlı düzenek değiştirme alışkanlığı ve dilsel çeşitliliğe saygı duyan olgun bir dil bilincidir. Kurumlar ve eğitim programları yerel ağızları damgalamaktan vazgeçtiğinde bireyler kendi bireysel dillerini ve kültürel köklerini gizlemeden kamusal alanda öz güvenle var olabilecektir.",
+      "rubricCriteria": [
+        {
+          "id": "c2_21_w_c1",
+          "labelUz": "Kamida 250 ta tabiiy akademik turkcha so‘z hamda uch qismli izchil sotsiolingvistik tahlil tuzilmasi saqlangan",
+          "labelRu": "Не менее 250 естественных академических турецких слов и чёткая трёхчастная структура социолингвистического анализа"
+        },
+        {
+          "id": "c2_21_w_c2",
+          "labelUz": "`Aşırı düzeltme`, `kitabi dil`, `açık saygınlık`, `örtük saygınlık` va `toplumsal damga` tushunchalari sabab-oqibat aloqasida aniq qo‘llangan",
+          "labelRu": "Понятия `aşırı düzeltme`, `kitabi dil`, `açık saygınlık`, `örtük saygınlık` и `toplumsal damga` точно связаны причинно-следственной логикой"
+        },
+        {
+          "id": "c2_21_w_c3",
+          "labelUz": "`Büzülme`, `tonlama eğrisi`, `hitap biçimi`, `güç asimetrisi`, `düzenek değiştirme` va `dilsel uyumlanma` (`yakınsama` / `ayrışma`) to‘g‘ri talqin qilingan",
+          "labelRu": "Верно интерпретированы `büzülme`, `tonlama eğrisi`, `hitap biçimi`, `güç asimetrisi`, `düzenek değiştirme` и `dilsel uyumlanma`"
+        },
+        {
+          "id": "c2_21_w_c4",
+          "labelUz": "Xulosada `tektipleşme`ga qarshi `ölçünlü dil` va `dilsel çeşitlilik` muvozanatini himoya qiluvchi yetuk tavsiya berilgan",
+          "labelRu": "В заключении сформулирована зрелая рекомендация по балансу `ölçünlü dil` и `dilsel çeşitlilik` вопреки `tektipleşme`"
+        }
+      ],
+      "explanation": "Namunaviy esse (265+ so‘z) giperkorreksiya, yashirin va ochiq nufuz hamda lisoniy akkomodatsiyani C2 darajadagi izchil sotsiolingvistik dalillar bilan ochib beradi.",
+      "explanationRu": "Образцовое эссе (более 265 слов) раскрывает гиперкоррекцию, явный/скрытый престиж и языковую аккомодацию в аргументированном стиле C2."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_c2_21_trap",
+      "skillDomain": "listening",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek tadqiqotchisi sotsiolingvistik ma’ruzasida `lehçe / şive / ağız` farqini buzdi va `hitap` so‘zini o‘zbekcha «xitobnoma» ma’nosida noto‘g‘ri qo‘lladi. Turk sotsiolingvistikasiga 100% mos C2 tuzatishni tanlang:",
+      "textRu": "Исследователь в социолингвистическом докладе смешал термины `lehçe / şive / ağız` и употребил `hitap` в узбекском значении «воззвание». Выберите безупречное исправление уровня C2:",
+      "sentenceWithError": "Ege bölgesinin yerel lehçelerini inceleyen bu şive atlası, konuşucuların birbirine okuduğu resmî hitapları ve sokak lehçesini belgelemektedir.",
+      "options": [
+        "Ege bölgesinin yerel ağızlarını inceleyen bu ağız atlası, konuşucuların birbirine yönelttiği hitap biçimlerini ve toplumsal değişkeleri belgelemektedir.",
+        "Ege bölgesinin yerel şivelerini inceleyen bu lehçe atlası, konuşucuların birbirine yazdığı resmî hitapları ve sokak dilini belgelemektedir.",
+        "Ege bölgesinin yerel lehçelerini inceleyen bu ağız atlası, konuşucuların birbirine okuduğu hitapları ve kitabi dili belgelemektedir.",
+        "Ege bölgesinin yerel ağızlarını inceleyen bu şive atlası, konuşucuların birbirine okuduğu resmî hitapları belgelemektedir."
+      ],
+      "correctIndex": 0,
+      "explanation": "Turkiya ichidagi hududiy shevalar `yerel ağız` (va xaritasi `ağız atlası`), suhbatdoshga murojaat qilish tarzi esa `hitap biçimi` (`yönelttiği hitap biçimleri`, «o‘qilgan xitobnoma» emas!) deb ataladi.",
+      "explanationRu": "Региональные говоры внутри Турции называются `yerel ağız` (карта — `ağız atlası`), а обращение к собеседнику — `hitap biçimi`.",
+      "explanations": [
+        "To‘g‘ri! `yerel ağız`, `ağız atlası`, `hitap biçimi` va `toplumsal değişkeler` turk sotsiolingvistikasining aniq atamalaridir.",
+        "`lehçe atlası` va `yazdığı resmî hitaplar` atamalarni yana aralashtirib qo‘ygan.",
+        "Ege mintaqasidagi nutq farqlari `lehçe` emas, `ağız`; «okuduğu hitaplar» esa o‘zbekcha kalka.",
+        "`şive atlası` va `okuduğu resmî hitaplar` terminologik hamda kollokatsion xatolarni saqlab qolgan."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_c2_21_001",
+      "lemma": "lehçe",
+      "pos": "isim",
+      "uz": "lahja (tarixiy rivojlanish jarayonida alohida tarmoqqa ajralgan til shakli)",
+      "ru": "диалект, наречие (исторически обособившаяся ветвь языка)",
+      "exampleTr": "Tarihsel dil bilimi, bir dilin karanlık dönemlerde ayrılmış uzak kollarını ağız yerine lehçe kavramıyla sınıflandırır.",
+      "exampleUz": "Tarixiy tilshunoslik tilning qadimiy davrlarda ajralib chiqqan uzoq tarmoqlarini sheva emas, balki lahja tushunchasi bilan tasniflaydi.",
+      "exampleRu": "Историческое языкознание классифицирует отдалённые ветви языка, отделившиеся в древние эпохи, понятием диалекта, а не говора.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_002",
+      "lemma": "şive",
+      "pos": "isim",
+      "uz": "mintaqaviy talaffuz ohangi, aksent; qiyosiy turkologiyada yaqin turkiy til",
+      "ru": "выговор, акцент, региональная манера речи",
+      "exampleTr": "Dinleyici, konuşmacının Ege bölgesine özgü şivesini ilk birkaç cümlede sezse de akademik bağlamda bu unsur iletişimi engellemedi.",
+      "exampleUz": "Tinglovchi notiqning Egey mintaqasiga xos talaffuz ohangini (aksentini) dastlabki bir necha jumladayoq sezgan bo‘lsa-da, akademik kontekstda bu jihat muloqotga xalaqit bermadi.",
+      "exampleRu": "Хотя слушатель уже в первых фразах уловил эгейский выговор оратора, в академическом контексте это не помешало общению.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_003",
+      "lemma": "ölçünlü dil",
+      "pos": "tamlama",
+      "uz": "adabiy-me’yoriy til, standart til",
+      "ru": "литературный (стандартный) язык",
+      "exampleTr": "Eğitim kurumları ve kamusal yayıncılık, bölgeler arası anlaşılabilirliği sağlamak üzere ölçünlü dili temel başvuru çerçevesi olarak benimser.",
+      "exampleUz": "Ta’lim muassasalari va ommaviy eshittirishlar mintaqalararo tushunishni ta’minlash uchun adabiy-me’yoriy tilni asosiy tayanch sifatida qabul qiladi.",
+      "exampleRu": "Образовательные учреждения и общественное вещание принимают стандартный язык в качестве базовой нормы для обеспечения межрегиональной понятности.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_004",
+      "lemma": "ölçünlüleştirme",
+      "pos": "isim",
+      "uz": "standartlashtirish, tilni yagona me’yorga keltirish",
+      "ru": "стандартизация языка",
+      "exampleTr": "Ulus devletlerin kuruluş süreçlerinde yürütülen ölçünlüleştirme çalışmaları, genellikle başkent ağzını merkeze alarak yerel biçimleri geri plana iter.",
+      "exampleUz": "Milliy davlatlar shakllanishi jarayonida olib boriladigan standartlashtirish ishlari odatda poytaxt shevasini markazga qo‘yib, mahalliy shakllarni orqa planga suradi.",
+      "exampleRu": "Процессы стандартизации, проводимые в период становления национальных государств, обычно ставят в центр столичный говор и оттесняют местные формы.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_005",
+      "lemma": "toplumsal lehçe",
+      "pos": "tamlama",
+      "uz": "sotsiolekt, ijtimoiy guruh tili",
+      "ru": "социолект",
+      "exampleTr": "Büyük kentlerde meslek, eğitim düzeyi ve gelir grubuna göre biçimlenen toplumsal lehçeler, konuşurun toplumsal konumuna dair ince ipuçları verir.",
+      "exampleUz": "Yirik shaharlarda kasb, ta’lim darajasi va daromad guruhiga ko‘ra shakllanadigan sotsiolektlar so‘zlovchining ijtimoiy mavqei haqida nozik ishoralar beradi.",
+      "exampleRu": "Формирующиеся в мегаполисах по профессиональному, образовательному и доходному признакам социолекты дают тонкие сигналы о социальном положении говорящего.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_006",
+      "lemma": "bireysel dil",
+      "pos": "tamlama",
+      "uz": "idiolekt (alohida shaxsga xos nutqiy xususiyatlar majmui)",
+      "ru": "идиолект",
+      "exampleTr": "Adli dil bilimi uzmanları, anonim bir metnin yazarını belirlerken sık kullanılan bağlaçlar ve söz dizimi alışkanlıkları üzerinden bireysel dili çözümler.",
+      "exampleUz": "Sud tilshunosligi mutaxassislari anonim matn muallifini aniqlashda ko‘p ishlatiladigan bog‘lovchilar va sintaktik odatlar orqali idiolektni tahlil qiladi.",
+      "exampleRu": "Специалисты по судебной лингвистике при установлении автора анонимного текста анализируют идиолект по частотным союзам и синтаксическим привычкам.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_007",
+      "lemma": "iki dillilik",
+      "pos": "isim",
+      "uz": "ikki tillilik, bilingvizm",
+      "ru": "двуязычие, билингвизм",
+      "exampleTr": "Erken çocuklukta kazanılan dengeli iki dillilik, konuşurun hem üst dil farkındalığını hem de bağlam geçişlerindeki esnekliğini güçlendirir.",
+      "exampleUz": "Erta bolalikda egallangan muvozanatli ikki tillilik so‘zlovchining ham metatil anglashini, ham kontekst almashinuvidagi moslashuvchanligini kuchaytiradi.",
+      "exampleRu": "Сбалансированное двуязычие, усвоенное в раннем детстве, усиливает у говорящего как метаязыковую осознанность, так и гибкость при смене контекста.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_008",
+      "lemma": "çok dillilik",
+      "pos": "isim",
+      "uz": "ko‘p tillilik, polilingvizm",
+      "ru": "многоязычие, полилингвизм",
+      "exampleTr": "Tarih boyunca ticaret yollarının kesişiminde yer alan liman kentleri, gündelik yaşamda doğal bir çok dillilik kültürü geliştirmiştir.",
+      "exampleUz": "Tarix davomida savdo yo‘llari chorrahasida joylashgan port shaharlari kundalik hayotda tabiiy ko‘p tillilik madaniyatini rivojlantirgan.",
+      "exampleRu": "Портовые города, исторически находившиеся на пересечении торговых путей, выработали в повседневной жизни естественную культуру многоязычия.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_009",
+      "lemma": "ikili dil durumu",
+      "pos": "tamlama",
+      "uz": "diglossiya (bir jamiyatda yuqori va quyi til shakllarining funksional taqsimoti)",
+      "ru": "диглоссия",
+      "exampleTr": "Resmî törenlerde yüksek değişkenin, ev içi sohbetlerde ise yerel ağzın zorunlu kılındığı toplumlarda belirgin bir ikili dil durumu gözlemlenir.",
+      "exampleUz": "Rasmiy marosimlarda yuqori registr, uy ichidagi suhbatlarda esa mahalliy sheva qo‘llanishi shart bo‘lgan jamiyatlarda yaqqol diglossiya kuzatiladi.",
+      "exampleRu": "В обществах, где на официальных церемониях требуется высокий вариант, а в домашнем общении — местный говор, наблюдается выраженная диглоссия.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_010",
+      "lemma": "düzenek değiştirme",
+      "pos": "tamlama",
+      "uz": "kod almashtirish (nutq davomida bir til yoki registrdan boshqasiga o‘tish)",
+      "ru": "переключение кодов",
+      "exampleTr": "İki dilli konuşurlar, yalnızca sözcük bulamadıklarında değil, toplumsal yakınlık ya da vurgu yaratmak istediklerinde de bilinçli biçimde düzenek değiştirme yaparlar.",
+      "exampleUz": "Ikki tilli so‘zlovchilar faqat so‘z topolmaganda emas, balki ijtimoiy yaqinlik yoki urg‘u hosil qilmoqchi bo‘lganda ham ongli ravishda kod almashtirishga murojaat qiladilar.",
+      "exampleRu": "Билингвы прибегают к осознанному переключению кодов не только при нехватке слова, но и для создания социальной близости или смыслового акцента.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_011",
+      "lemma": "düzenek karıştırma",
+      "pos": "tamlama",
+      "uz": "kod aralashtirish (bir jumla ichida ikki til unsurlarini qo‘shib ishlatish)",
+      "ru": "смешение кодов",
+      "exampleTr": "Göçmen toplulukların ikinci kuşağında tek bir tümce içinde iki dilin ek ve köklerini birleştiren düzenek karıştırma oldukça yaygındır.",
+      "exampleUz": "Muhojir jamoalarning ikkinchi avlodida bitta gap ichida ikki tilning o‘zak va qo‘shimchalarini birlashtiruvchi kod aralashtirish ancha keng tarqalgan.",
+      "exampleRu": "Во втором поколении мигрантских сообществ весьма распространено смешение кодов, объединяющее корни и аффиксы двух языков внутри одного предложения.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_012",
+      "lemma": "dil topluluğu",
+      "pos": "tamlama",
+      "uz": "til jamoasi (umumiy til me’yorlari va baholash mezonlariga ega guruh)",
+      "ru": "языковое сообщество",
+      "exampleTr": "Aynı dil topluluğu içinde yer alan bireyler, farklı ağızları konuşsalar bile hangi biçimin daha saygın sayıldığı konusunda ortak sezgilere sahiptir.",
+      "exampleUz": "Bir til jamoasiga mansub shaxslar turli shevalarda so‘zlashsalar-da, qaysi shakl nufuzliroq sanalishi borasida umumiy sezgiga ega bo‘ladilar.",
+      "exampleRu": "Члены одного языкового сообщества, даже говоря на разных диалектах, разделяют общее чутьё относительно того, какая форма считается более престижной.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_013",
+      "lemma": "konuşma topluluğu",
+      "pos": "tamlama",
+      "uz": "nutqiy jamoa (muayyan muloqot qoidalarini baham ko‘ruvchi muhit)",
+      "ru": "речевое сообщество",
+      "exampleTr": "Her konuşma topluluğu, selamlaşmadan söz sırası almaya kadar kendine özgü yazılı olmayan etkileşim kuralları üretir.",
+      "exampleUz": "Har bir nutqiy jamoa salomlashishdan tortib so‘z navbatini olishgacha o‘ziga xos yozilmagan muloqot qoidalarini yaratadi.",
+      "exampleRu": "Каждое речевое сообщество вырабатывает собственные неписаные правила взаимодействия — от приветствий до смены реплик.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_014",
+      "lemma": "dil değişkesi",
+      "pos": "tamlama",
+      "uz": "til varianti, lingvistik raznovidnost",
+      "ru": "языковая разновидность, вариант языка",
+      "exampleTr": "Modern toplum dil bilimi, hiçbir dil değişkesini diğerinden yapısal olarak üstün görmez; farklılıkları toplumsal bağlamla açıklar.",
+      "exampleUz": "Zamonaviy sotsiolingvistika hech bir til variantini boshqasidan tarkiban ustun deb bilmaydi; farqlarni ijtimoiy kontekst orqali izohlaydi.",
+      "exampleRu": "Современная социолингвистика не считает ни одну языковую разновидность структурно выше другой, объясняя различия социальным контекстом.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_015",
+      "lemma": "saygın değişke",
+      "pos": "tamlama",
+      "uz": "nufuzli (prestijli) til varianti",
+      "ru": "престижный вариант языка",
+      "exampleTr": "İş görüşmelerinde adayların kendi bölgesel söyleyişlerini bastırarak saygın değişkeye yönelmeleri, toplumsal beklentilerin dil üzerindeki etkisini gösterir.",
+      "exampleUz": "Ish suhbatlarida nomzodlarning o‘z mintaqaviy talaffuzini bosib, nufuzli til variantiga intilishi ijtimoiy kutishlarning tilga ta’sirini ko‘rsatadi.",
+      "exampleRu": "Стремление кандидатов на собеседованиях подавлять региональный выговор и переходить на престижный вариант показывает влияние социальных ожиданий на речь.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_016",
+      "lemma": "örtük saygınlık",
+      "pos": "tamlama",
+      "uz": "yashirin nufuz (norasmiy guruh ichida mahalliy yoki argo shaklning qadrlanishi)",
+      "ru": "скрытый престиж",
+      "exampleTr": "Ölçünlü olmayan yerel biçimlerin nesiller boyunca silinmeden yaşamasını, grup içi aidiyeti pekiştiren örtük saygınlık mekanizması açıklar.",
+      "exampleUz": "Standart bo‘lmagan mahalliy shakllarning avlodlar osha yo‘qolib ketmay yashab qolishini guruh ichidagi mansublikni mustahkamlovchi yashirin nufuz mexanizmi izohlaydi.",
+      "exampleRu": "Сохранение нестандартных местных форм на протяжении поколений объясняется механизмом скрытого престижа, укрепляющего внутригрупповую принадлежность.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_017",
+      "lemma": "açık saygınlık",
+      "pos": "tamlama",
+      "uz": "ochiq nufuz (jamiyat va rasmiy institutlar tomonidan tan olingan til prestiji)",
+      "ru": "явный (открытый) престиж",
+      "exampleTr": "Akademi, hukuk ve ulusal medya aracılığıyla desteklenen açık saygınlık, bireyleri kamusal alanda ölçünlü biçimleri benimsemeye teşvik eder.",
+      "exampleUz": "Akademiya, huquq va milliy media orqali qo‘llab-quvvatlanadigan ochiq nufuz shaxslarni ommaviy maydonda standart shakllarni qabul qilishga undaydi.",
+      "exampleRu": "Явный престиж, поддерживаемый академией, правом и национальными СМИ, побуждает людей переходить в публичном пространстве к стандартным формам.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_018",
+      "lemma": "aşırı düzeltme",
+      "pos": "tamlama",
+      "uz": "giperkorreksiya (o‘ta to‘g‘ri gapirishga urinib me’yordan og‘ib ketish)",
+      "ru": "гиперкоррекция",
+      "exampleTr": "Konuşurun resmî görünme kaygısıyla ölçünlü dilde bile bulunmayan yapay bir söyleyişe sapması, dil biliminde aşırı düzeltme olarak adlandırılır.",
+      "exampleUz": "So‘zlovchining rasmiy ko‘rinish tashvishi bilan hatto adabiy tilda ham mavjud bo‘lmagan sun’iy talaffuzga og‘ib ketishi tilshunoslikda giperkorreksiya deb ataladi.",
+      "exampleRu": "Отклонение говорящего к искусственному произношению, отсутствующему даже в литературном языке, из стремления звучать официально называется гиперкоррекцией.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_019",
+      "lemma": "dilsel uyumlanma",
+      "pos": "tamlama",
+      "uz": "lisoniy akkomodatsiya (suhbatdosh nutqiga moslashish jarayoni)",
+      "ru": "языковая аккомодация",
+      "exampleTr": "Saha görüşmelerinde araştırmacının ses tonunu ve sözcük seçimini karşısındaki kişiye yaklaştırması, güven kuran bir dilsel uyumlanma örneğidir.",
+      "exampleUz": "Dala suhbatlarida tadqiqotchining ovoz ohangi va so‘z tanlovini suhbatdoshiga yaqinlashtirishi ishonch uyg‘otuvchi lisoniy akkomodatsiya namunasidir.",
+      "exampleRu": "Сближение интонации и лексического выбора исследователя с речью собеседника в полевых интервью служит примером языковой аккомодации, укрепляющей доверие.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_020",
+      "lemma": "dilsel ayrışma",
+      "pos": "tamlama",
+      "uz": "lisoniy divergensiya (guruh chegarasini ajratish uchun nutq farqini kuchaytirish)",
+      "ru": "языковая дивергенция",
+      "exampleTr": "Kendi bölgesel kimliğini vurgulamak isteyen konuşur, karşısındaki ölçünlü konuşsa dahi bilinçli bir dilsel ayrışma sergileyebilir.",
+      "exampleUz": "O‘z mintaqaviy o‘zligini ta’kidlamoqchi bo‘lgan so‘zlovchi suhbatdoshi standart tilda gapirsa ham ongli ravishda lisoniy divergensiya namoyon etishi mumkin.",
+      "exampleRu": "Говорящий, желающий подчеркнуть свою региональную идентичность, может проявлять осознанную языковую дивергенцию, даже если собеседник говорит на стандарте.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_021",
+      "lemma": "dilsel yakınsama",
+      "pos": "tamlama",
+      "uz": "lisoniy konvergensiya (muloqotda til shakllarining o‘zaro yaqinlashuvi)",
+      "ru": "языковая конвергенция",
+      "exampleTr": "Uzun süre aynı ofiste çalışan farklı yörelerden uzmanlar arasında zamanla belirgin bir dilsel yakınsama meydana gelir.",
+      "exampleUz": "Uzoq muddat bir ofisda ishlaydigan turli hudud vakillari o‘rtasida vaqt o‘tishi bilan sezilarli lisoniy konvergensiya yuzaga keladi.",
+      "exampleRu": "Между специалистами из разных регионов, долго работающими в одном офисе, со временем возникает заметная языковая конвергенция.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_022",
+      "lemma": "dil tutumu",
+      "pos": "tamlama",
+      "uz": "tilga munosabat (ma’lum til yoki shevaga nisbatan ijobiy yo salbiy qarash)",
+      "ru": "языковая установка, отношение к языку",
+      "exampleTr": "Eşleştirilmiş kılık deneyleri, katılımcıların açıkça dile getirmekten çekindikleri örtük dil tutumlarını ortaya çıkarmada etkili bir araçtır.",
+      "exampleUz": "Juftlashtirilgan niqob tajribalari ishtirokchilarning ochiq aytishdan tortinadigan yashirin til munosabatlarini aniqlashda samarali vositadir.",
+      "exampleRu": "Эксперименты с подставным диктором эффективно выявляют скрытые языковые установки, которые участники стесняются высказывать открыто.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_023",
+      "lemma": "dil bilinci",
+      "pos": "tamlama",
+      "uz": "til ongi, tilni nozik his etish va mas’uliyat bilan qo‘llash",
+      "ru": "языковое сознание",
+      "exampleTr": "Gelişmiş bir dil bilinci, konuşurun yalnızca dil bilgisi kurallarını bilmesini değil, sözün toplumsal yankısını da tartmasını gerektirir.",
+      "exampleUz": "Rivojlangan til ongi so‘zlovchidan faqat grammatika qoidalarini bilishni emas, balki so‘zning ijtimoiy aks-sadosini ham taroziga solishni talab etadi.",
+      "exampleRu": "Развитое языковое сознание требует от говорящего не только знания грамматических правил, но и умения взвешивать социальный отклик слова.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_024",
+      "lemma": "dil politikası",
+      "pos": "tamlama",
+      "uz": "til siyosati",
+      "ru": "языковая политика",
+      "exampleTr": "Eğitim ve yayıncılık alanındaki dil politikası tercihleri, bir ülkedeki azınlık dillerinin kamusal görünürlüğünü doğrudan belirler.",
+      "exampleUz": "Ta’lim va nashriyot sohasidagi til siyosati tanlovlari mamlakatdagi ozchilik tillarining ommaviy ko‘rinishini bevosita belgilaydi.",
+      "exampleRu": "Выбор языковой политики в сфере образования и вещания напрямую определяет публичную видимость языков меньшинств в стране.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_025",
+      "lemma": "dil planlaması",
+      "pos": "tamlama",
+      "uz": "til rejalashtiruvi (til maqomi va korpusini ongli rivojlantirish)",
+      "ru": "языковое планирование",
+      "exampleTr": "Cumhuriyetin ilk yıllarındaki dil planlaması hamleleri, hem yeni terim üretmeyi hem de okuryazarlığı tabana yaymayı eş zamanlı hedeflemiştir.",
+      "exampleUz": "Respublikaning dastlabki yillaridagi til rejalashtiruvi qadamlari ham yangi atamalar yaratishni, ham savodxonlikni keng yoyishni bir vaqtda ko‘zlagan.",
+      "exampleRu": "Меры языкового планирования первых лет республики одновременно были нацелены на создание новой терминологии и массовое распространение грамотности.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_026",
+      "lemma": "dil teması",
+      "pos": "tamlama",
+      "uz": "til kontakti, tillararo o‘zaro ta’sir",
+      "ru": "языковой контакт",
+      "exampleTr": "Yüzyıllar süren yoğun dil teması, Anadolu ağızlarının yalnızca söz varlığını değil, yer yer tümce ezgisini de biçimlendirmiştir.",
+      "exampleUz": "Asrlar davom etgan faol til kontakti Anadolu shevalarining faqat lug‘at boyligini emas, balki ayrim o‘rinlarda gap ohangini ham shakllantirgan.",
+      "exampleRu": "Многовековой интенсивный языковой контакт сформировал в анатолийских говорах не только лексику, но местами и интонационный строй фразы.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_027",
+      "lemma": "dil kayması",
+      "pos": "tamlama",
+      "uz": "til siljishi (jamoaning avlodlar osha bir tildan boshqa tilga o‘tib ketishi)",
+      "ru": "языковой сдвиг",
+      "exampleTr": "Kente göçle birlikte baskın dilin ekonomik çekim gücü arttığında üç kuşak içinde geri dönüşü güç bir dil kayması yaşanabilmektedir.",
+      "exampleUz": "Shaharga ko‘chish ortidan ustun tilning iqtisodiy jozibasi ortgach, uch avlod ichida ortga qaytarish qiyin bo‘lgan til siljishi yuz berishi mumkin.",
+      "exampleRu": "Когда при переезде в город возрастает экономическая притягательность доминирующего языка, за три поколения может произойти труднообратимый языковой сдвиг.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_028",
+      "lemma": "dil aşınması",
+      "pos": "tamlama",
+      "uz": "til yemirilishi, ona tilini kam qo‘llash tufayli ko‘nikma susayishi",
+      "ru": "языковая аттриция, утрата языковых навыков",
+      "exampleTr": "Ana dilini uzun yıllar kamusal bağlamda kullanmayan göçmenlerde önce soyut sözcüklerde, ardından karmaşık yan tümcelerde dil aşınması görülür.",
+      "exampleUz": "Ona tilini uzoq yillar ommaviy muhitda qo‘llamagan muhojirlarda avval mavhum so‘zlarda, so‘ng murakkab ergash gaplarda til yemirilishi kuzatiladi.",
+      "exampleRu": "У мигрантов, годами не использующих родной язык в публичной сфере, языковая аттриция сначала затрагивает абстрактную лексику, а затем сложные придаточные.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_029",
+      "lemma": "dil ölümü",
+      "pos": "tamlama",
+      "uz": "tilning yo‘q bo‘lib ketishi, til o‘limi",
+      "ru": "вымирание (смерть) языка",
+      "exampleTr": "Bir dilin son akıcı konuşurunun yitirilmesiyle gerçekleşen dil ölümü, beraberinde eşsiz bir sözlü kültür ve ekolojik bilgi birikimini de siler.",
+      "exampleUz": "Tilning so‘nggi ravon so‘zlovchisi vafoti bilan yuz beradigan til o‘limi o‘zi bilan betakror og‘zaki madaniyat va ekologik bilim zaxirasini ham o‘chiradi.",
+      "exampleRu": "Смерть языка с уходом его последнего свободно владеющего носителя стирает вместе с собой уникальную устную культуру и пласт экологических знаний.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_030",
+      "lemma": "dil canlandırma",
+      "pos": "tamlama",
+      "uz": "tilni jonlantirish, yo‘qolib borayotgan tilni qayta tiklash",
+      "ru": "ревитализация языка",
+      "exampleTr": "Çocuk yuvalarında başlatılan yerel etkileşim programları, tehlike altındaki diller için en etkili dil canlandırma yöntemlerinden biri sayılır.",
+      "exampleUz": "Bolalar bog‘chalarida yo‘lga qo‘yilgan mahalliy muloqot dasturlari xavf ostidagi tillar uchun eng samarali til jonlantirish usullaridan biri hisoblanadi.",
+      "exampleRu": "Программы локального погружения в детских садах считаются одним из наиболее эффективных методов ревитализации языков, находящихся под угрозой.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_031",
+      "lemma": "alt katman dili",
+      "pos": "tamlama",
+      "uz": "substrat til (keyingi tilga fonetik yo leksik iz qoldirgan avvalgi til)",
+      "ru": "язык-субстрат",
+      "exampleTr": "Bölgede yerleşen yeni dilin ses sistemindeki beklenmedik dönüşümler, çoğu zaman o coğrafyada daha önce konuşulmuş alt katman dilinin izlerini taşır.",
+      "exampleUz": "Hududda o‘rnashgan yangi tilning tovush tizimidagi kutilmagan o‘zgarishlar ko‘pincha shu makonda ilgari so‘zlashilgan substrat til izlarini saqlaydi.",
+      "exampleRu": "Неожиданные сдвиги в фонетической системе закрепившегося в регионе языка нередко несут следы языка-субстрата, на котором там говорили ранее.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_032",
+      "lemma": "üst katman dili",
+      "pos": "tamlama",
+      "uz": "superstrat til (siyosiy yo madaniy ustunlik bilan ta’sir ko‘rsatgan til)",
+      "ru": "язык-суперстрат",
+      "exampleTr": "Yönetici zümrenin kullandığı üst katman dili zamanla halk dilinin içinde erise de hukuk ve idare söz varlığında kalıcı bir tabaka bırakır.",
+      "exampleUz": "Hukmron tabaqa qo‘llagan superstrat til vaqt o‘tishi bilan xalq tiliga singib ketsa-da, huquq va boshqaruv leksikasida barqaror qatlam qoldiradi.",
+      "exampleRu": "Хотя язык-суперстрат правящего сословия со временем растворяется в народной речи, он оставляет устойчивый пласт в правовой и административной лексике.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_033",
+      "lemma": "ortak iletişim dili",
+      "pos": "tamlama",
+      "uz": "lingua franka, turli til vakillari o‘rtasidagi umumiy muloqot tili",
+      "ru": "лингва франка, общий язык общения",
+      "exampleTr": "Çok uluslu araştırma konsorsiyumlarında ortak iletişim dili kullanılması, teknik hız kazandırsa da yerel kavramsal incelikleri daraltabilmektedir.",
+      "exampleUz": "Ko‘p millatli tadqiqot konsorsiumlarida umumiy muloqot tilidan foydalanish texnik tezlik bersa-da, mahalliy konseptual nozikliklarni toraytirishi mumkin.",
+      "exampleRu": "Использование лингва франка в международных исследовательских консорциумах ускоряет работу, но способно сужать локальные понятийные оттенки.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_034",
+      "lemma": "bölgesel ağız",
+      "pos": "tamlama",
+      "uz": "mintaqaviy sheva",
+      "ru": "региональный говор",
+      "exampleTr": "Karadeniz ile İç Anadolu'nun bölgesel ağızları arasındaki ünsüz uyumu ve şimdiki zaman eki farkları, uzman bir kulağa anında coğrafi bilgi verir.",
+      "exampleUz": "Qoradengiz va Markaziy Anadolu mintaqaviy shevalari o‘rtasidagi undosh uyg‘unligi hamda hozirgi zamon qo‘shimchasi farqlari bilimdon quloqqa darhol geografik ma’lumot beradi.",
+      "exampleRu": "Различия в согласовании согласных и аффиксах настоящего времени между черноморским и центральноанатолийским говорами мгновенно сообщают знатоку географию говорящего.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_035",
+      "lemma": "ağız atlası",
+      "pos": "tamlama",
+      "uz": "dialektologik atlas, shevalar xaritasi",
+      "ru": "диалектологический атлас",
+      "exampleTr": "Saha kayıtlarıyla oluşturulan kapsamlı bir ağız atlası, bir sözcüğün sesletim sınırlarının coğrafi engellerle nasıl örtüştüğünü gözler önüne serer.",
+      "exampleUz": "Dala yozuvlari asosida tuzilgan keng qamrovli dialektologik atlas so‘zning talaffuz chegaralari geografik to‘siqlar bilan qanday mos tushishini ko‘rsatib beradi.",
+      "exampleRu": "Обстоятельный диалектологический атлас, составленный по полевым записям, наглядно показывает совпадение границ произношения слов с географическими преградами.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_036",
+      "lemma": "eş dilli çizgi",
+      "pos": "tamlama",
+      "uz": "izoglossa (til xususiyati tarqalish chegarasini ko‘rsatuvchi chiziq)",
+      "ru": "изоглосса",
+      "exampleTr": "Harita üzerinde birden fazla eş dilli çizginin aynı koridorda kümelenmesi, iki ayrı ağız bölgesi arasındaki belirgin geçiş sınırını işaret eder.",
+      "exampleUz": "Xaritada bir nechta izoglossaning bitta yo‘lakda to‘planishi ikki alohida sheva hududi o‘rtasidagi aniq o‘tish chegarasini ko‘rsatadi.",
+      "exampleRu": "Скопление нескольких изоглосс вдоль одного коридора на карте указывает на отчётливую переходную границу между двумя диалектными ареалами.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_037",
+      "lemma": "boğumlanma noktası",
+      "pos": "tamlama",
+      "uz": "artikulyatsiya o‘rni (tovush hosil bo‘ladigan nutq a’zosi nuqtasi)",
+      "ru": "место артикуляции",
+      "exampleTr": "Aynı ünsüzün farklı yörelerde boğumlanma noktasının damaktan gırtlağa doğru kayması, dinleyicinin hemen ayırt ettiği akustik bir tını doğurur.",
+      "exampleUz": "Bir xil undoshning turli hududlarda artikulyatsiya o‘rni tanglaydan bo‘g‘iz tomon siljishi tinglovchi darhol farqlaydigan akustik tembr hosil qiladi.",
+      "exampleRu": "Смещение места артикуляции одного и того же согласного с нёба к гортани в разных регионах создаёт акустический оттенок, сразу улавливаемый слушателем.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_038",
+      "lemma": "genizsilleşme",
+      "pos": "isim",
+      "uz": "nazallashuv, tovushning burun ohangini olishi",
+      "ru": "назализация",
+      "exampleTr": "Eski Anadolu Türkçesindeki nazal n sesinin izleri, bugün bazı kırsal ağızlarda komşu ünlülerde hafif bir genizsilleşme biçiminde sürmektedir.",
+      "exampleUz": "Qadimgi Anadolu turkchasidagi burun n tovushining izlari bugun ayrim qishloq shevalarida qo‘shni unlilarda yengil nazallashuv shaklida saqlanib qolgan.",
+      "exampleRu": "Следы назального звука n из староанатолийского тюркского сегодня сохраняются в ряде сельских говоров в виде лёгкой назализации соседних гласных.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_039",
+      "lemma": "damaksıllaşma",
+      "pos": "isim",
+      "uz": "palatalizatsiya, undoshning yumshab tanglaylashuvi",
+      "ru": "палатализация",
+      "exampleTr": "İnce ünlülerden önce gelen art damak ünsüzlerindeki damaksıllaşma, İstanbul Türkçesinin karakteristik inceliğini belirleyen başlıca fonetik özelliklerdendir.",
+      "exampleUz": "Ingichka unlilardan oldin keluvchi tilorqa undoshlaridagi palatalizatsiya Istanbul turkchasining o‘ziga xos mayinligini belgilaydigan asosiy fonetik xususiyatlardandir.",
+      "exampleRu": "Палатализация задненёбных согласных перед гласными переднего ряда является одной из главных фонетических черт, задающих мягкость стамбульского произношения.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_040",
+      "lemma": "ötümlüleşme",
+      "pos": "isim",
+      "uz": "jaranglilashuv (jarangsiz undoshning jarangliga aylanishi)",
+      "ru": "озвончение",
+      "exampleTr": "Söz başındaki k ve t seslerinin g ve d seslerine dönüşmesiyle ortaya çıkan ötümlüleşme, Oğuz grubu ağızlarında sıkça belgelenir.",
+      "exampleUz": "So‘z boshidagi k va t tovushlarining g va d tovushlariga aylanishi orqali yuzaga keladigan jaranglilashuv o‘g‘uz guruhi shevalarida tez-tez qayd etiladi.",
+      "exampleRu": "Озвончение, при котором начальные k и t переходят в g и d, часто фиксируется в говорах огузской группы.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_041",
+      "lemma": "ötümsüzleşme",
+      "pos": "isim",
+      "uz": "jarangsizlashuv (jarangli undoshning jarangsizga aylanishi)",
+      "ru": "оглушение",
+      "exampleTr": "Hızlı ve vurgulu konuşmada söz sonundaki bazı ünsüzlerde görülen ötümsüzleşme, bölgesel sesletim profillerini ayırt etmede önemli bir göstergedir.",
+      "exampleUz": "Tez va urg‘uli nutqda so‘z oxiridagi ayrim undoshlarda kuzatiladigan jarangsizlashuv mintaqaviy talaffuz profillarini farqlashda muhim ko‘rsatkichdir.",
+      "exampleRu": "Оглушение отдельных конечных согласных в быстрой и акцентированной речи служит важным показателем для различения региональных профилей произношения.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_042",
+      "lemma": "ünlü daralması",
+      "pos": "tamlama",
+      "uz": "unli torayishi (keng unlining y/yor ta’sirida tor unliga o‘tishi)",
+      "ru": "сужение гласного",
+      "exampleTr": "Yazı dilinde korunmayan birçok fiil kökünde gündelik konuşma sırasında ünlü daralması gerçekleşir; örneğin 'başlayacak' biçimi 'başlıycak' gibi duyulur.",
+      "exampleUz": "Yozma tilda aks etmaydigan ko‘plab fe’l o‘zaklarida jonli nutq paytida unli torayishi yuz beradi; masalan, 'başlayacak' shakli 'başlıycak' tarzida eshitiladi.",
+      "exampleRu": "Во многих глагольных основах, не отражающих этого на письме, в живой речи происходит сужение гласного; например, 'başlayacak' слышится как 'başlıycak'.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_043",
+      "lemma": "ünlü yuvarlaklaşması",
+      "pos": "tamlama",
+      "uz": "unli lablanishi (dudak undoshlari ta’sirida unlining lablanishi)",
+      "ru": "лабиализация (огубление) гласного",
+      "exampleTr": "Dudak ünsüzlerinin komşuluğunda ortaya çıkan ünlü yuvarlaklaşması, halk ağzında 'kavurma' veya 'yağmur' benzeri sözcüklerin tarihsel gelişimini de açıklar.",
+      "exampleUz": "Lab undoshlari yonida yuzaga keladigan unli lablanishi xalq shevasida 'kavurma' yoki 'yağmur' kabi so‘zlarning tarixiy rivojini ham izohlaydi.",
+      "exampleRu": "Лабиализация гласных в соседстве с губными согласными объясняет и историческое развитие таких слов, как 'kavurma' или 'yağmur', в народной речи.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_044",
+      "lemma": "ünlü uzaması",
+      "pos": "tamlama",
+      "uz": "unli cho‘zilishi (tushgan undosh o‘rnida yoki alohida shevada cho‘ziq talaffuz)",
+      "ru": "удлинение гласного",
+      "exampleTr": "Yumuşak g sesinin erimesiyle ortaya çıkan telafi edici ünlü uzaması, standart İstanbul konuşmasının doğal ritmini oluşturan temel etkenlerdendir.",
+      "exampleUz": "Yumshoq g tovushining singib ketishi natijasida yuzaga keladigan kompensator unli cho‘zilishi standart Istanbul nutqining tabiiy ritmini belgilovchi asosiy omillardandir.",
+      "exampleRu": "Компенсаторное удлинение гласного при ослаблении yumuşak g является одним из ключевых факторов, формирующих естественный ритм стамбульской речи.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_045",
+      "lemma": "ünsüz yumuşaması",
+      "pos": "tamlama",
+      "uz": "undosh yumshashi (p, ç, t, k ning b, c, d, ğ ga o‘tishi)",
+      "ru": "озвончение (смягчение) согласного",
+      "exampleTr": "Alıntı sözcüklerde ünsüz yumuşaması uygulanıp uygulanmaması, konuşurun eğitim düzeyinden çok sözcüğün dildeki yerleşiklik derecesiyle ilişkilidir.",
+      "exampleUz": "O‘zlashma so‘zlarda undosh yumshashining qo‘llanishi yoki qo‘llanmasligi so‘zlovchining ta’lim darajasidan ko‘ra so‘zning tilda qanchalik o‘rnashgani bilan bog‘liq.",
+      "exampleRu": "Применение или неприменение озвончения согласных в заимствованных словах зависит не столько от уровня образования говорящего, сколько от степени освоенности слова.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_046",
+      "lemma": "ünsüz benzeşmesi",
+      "pos": "tamlama",
+      "uz": "undosh assimilyatsiyasi (tovushlarning jaranglilik jihatdan moslashuvi)",
+      "ru": "ассимиляция согласных",
+      "exampleTr": "Yazı dilinde kurallı işleyen ünsüz benzeşmesi, kimi yerel ağızlarda 'anlamak' fiilinin 'annamak' biçimine dönmesi gibi ilerleyici benzeşmelerle genişler.",
+      "exampleUz": "Yozma tilda qoidaga muvofiq kechadigan undosh assimilyatsiyasi ayrim mahalliy shevalarda 'anlamak' fe’lining 'annamak' shakliga o‘tishi kabi progressiv assimilyatsiyalar bilan kengayadi.",
+      "exampleRu": "Регулярная в письменном языке ассимиляция согласных в ряде местных говоров расширяется за счёт прогрессивной ассимиляции, как в переходе 'anlamak' в 'annamak'.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_047",
+      "lemma": "göçüşme",
+      "pos": "isim",
+      "uz": "metateza (so‘z ichida ikki tovushning o‘rin almashishi, mas. toprak -> torpak)",
+      "ru": "метатеза (перестановка звуков в слове)",
+      "exampleTr": "Halk ağızlarında 'kirpik' yerine 'kiprik' veya 'toprak' yerine 'torpak' denilmesi, söyleyiş kolaylığı sağlayan göçüşme olayının tipik örnekleridir.",
+      "exampleUz": "Xalq shevalarida 'kirpik' o‘rniga 'kiprik' yoki 'toprak' o‘rniga 'torpak' deyilishi talaffuz qulayligini ta’minlovchi metateza hodisasining tipik namunalaridir.",
+      "exampleRu": "Произнесение в народных говорах 'kiprik' вместо 'kirpik' или 'torpak' вместо 'toprak' служит типичным примером метатезы, облегчающей артикуляцию.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_048",
+      "lemma": "kaynaşma",
+      "pos": "isim",
+      "uz": "tovush qo‘shilib ketishi, fuziya (tez nutqda ikki shaklning birikib ketishi)",
+      "ru": "слияние, фузия звуков",
+      "exampleTr": "Doğal diyaloglarda 'ne asıl' ifadesinin 'nasıl' biçiminde tarihsel olarak kalıplaşması gibi, bugün de hızlı konuşmada yeni kaynaşmalar oluşmaktadır.",
+      "exampleUz": "Tabiiy dialoglarda 'ne asıl' ifodasining tarixan 'nasıl' shaklida qotib qolganidek, bugun ham tez nutqda yangi tovush birikishlari yuzaga kelmoqda.",
+      "exampleRu": "Подобно тому как в истории языка 'ne asıl' срослось в 'nasıl', в быстрой живой речи и сегодня формируются новые звуковые слияния.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_049",
+      "lemma": "büzülme",
+      "pos": "isim",
+      "uz": "qisqarish, kontraksiya (jonli nutqda bo‘g‘inlarning yig‘ilib qisqarishi)",
+      "ru": "стяжение, контракция",
+      "exampleTr": "Gündelik konuşmada 'geliyorum' biçiminin 'geliyom' şeklinde kısalması, teklifsiz kayıtta sık karşılaşılan bir büzülme olgusudur.",
+      "exampleUz": "Kundalik nutqda 'geliyorum' shaklining 'geliyom' tarzida qisqarishi norasmiy registrda tez-tez uchraydigan kontraksiya hodisasidir.",
+      "exampleRu": "Сокращение формы 'geliyorum' до 'geliyom' в повседневной речи представляет собой типичное для непринуждённого регистра стяжение.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_050",
+      "lemma": "tonlama eğrisi",
+      "pos": "tamlama",
+      "uz": "intonatsiya egri chizig‘i, ohang konturi",
+      "ru": "интонационный контур",
+      "exampleTr": "Cümle sonunda aniden yükselen tonlama eğrisi, soru eki bulunmasa bile dinleyiciye bunun bir onay arayışı olduğunu sezdirir.",
+      "exampleUz": "Gap oxirida keskin ko‘tariladigan intonatsiya egri chizig‘i so‘roq yuklamasi bo‘lmasa ham tinglovchiga bu tasdiq izlash ekanini sezdiradi.",
+      "exampleRu": "Резко восходящий в конце фразы интонационный контур даёт слушателю понять, что перед ним запрос на подтверждение, даже без вопросительной частицы.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_051",
+      "lemma": "ezgi kalıbı",
+      "pos": "tamlama",
+      "uz": "prosodik ohang qolipi, nutq musiqiy modeli",
+      "ru": "интонационно-мелодическая модель",
+      "exampleTr": "Doğu ve Batı Anadolu ağızları yalnızca sözcükleriyle değil, ünlem ve soru tümcelerinde kullandıkları özgün ezgi kalıplarıyla da birbirinden ayrılır.",
+      "exampleUz": "Sharqiy va G‘arbiy Anadolu shevalari faqat so‘zlari bilan emas, balki undov va so‘roq gaplarda qo‘llaydigan o‘ziga xos ohang qoliplari bilan ham ajralib turadi.",
+      "exampleRu": "Восточно- и западноанатолийские говоры различаются не только лексикой, но и своеобразными мелодическими моделями в восклицательных и вопросительных фразах.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_052",
+      "lemma": "konuşma temposu",
+      "pos": "tamlama",
+      "uz": "nutq tempi, gapirish sur’ati",
+      "ru": "темп речи",
+      "exampleTr": "Hızlı konuşma temposu kimi bölgelerde canlılık ve samimiyet göstergesi sayılırken resmî diplomatik ortamlarda acelecilik olarak algılanabilir.",
+      "exampleUz": "Tez nutq tempi ayrim hududlarda jo‘shqinlik va samimiylik belgisi sanalsa, rasmiy diplomatik muhitlarda shoshqaloqlik sifatida qabul qilinishi mumkin.",
+      "exampleRu": "Если в одних регионах быстрый темп речи воспринимается как признак живости и искренности, то в официальной дипломатической среде он может казаться поспешностью.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_053",
+      "lemma": "durak süresi",
+      "pos": "tamlama",
+      "uz": "pauza davomiyligi, nutqdagi to‘xtam muddati",
+      "ru": "длительность паузы",
+      "exampleTr": "Konuşmacının yanıt vermeden önceki durak süresi, muhatabına tereddüt mü yoksa ölçülü bir düşünme payı mı sergilediği konusunda kritik ipucu sunar.",
+      "exampleUz": "Notiqning javob berishdan oldingi pauza davomiyligi suhbatdoshga bu ikkilanishmi yoki bosiq mulohaza ekanini ko‘rsatuvchi muhim ishora beradi.",
+      "exampleRu": "Длительность паузы перед ответом даёт собеседнику важную подсказку: свидетельствует ли она о колебании или о взвешенном обдумывании.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_054",
+      "lemma": "toplumsal damga",
+      "pos": "tamlama",
+      "uz": "ijtimoiy stigma, tamg‘a (muayyan nutq shakliga nisbatan salbiy ijtimoiy baho)",
+      "ru": "социальная стигма",
+      "exampleTr": "Kimi kırsal sesletim özelliklerine yüklenen toplumsal damga, konuşurların kendi aile ağızlarını kamusal alanda gizlemesine yol açabilmektedir.",
+      "exampleUz": "Ayrim qishloq talaffuz xususiyatlariga yuklanadigan ijtimoiy stigma so‘zlovchilarning o‘z oilaviy shevalarini ommaviy joylarda yashirishiga olib kelishi mumkin.",
+      "exampleRu": "Социальная стигма, приписываемая отдельным сельским чертам произношения, нередко заставляет носителей скрывать свой семейный говор в публичном пространстве.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_055",
+      "lemma": "damgalamak",
+      "pos": "fiil",
+      "uz": "tamg‘alamoq, stigmatizatsiya qilmoq",
+      "ru": "стигматизировать, навешивать ярлык",
+      "exampleTr": "Televizyon dizilerinde yerel ağızların yalnızca güldürü ögesi olarak sunulması, o yörelerin konuşurlarını haksız biçimde damgalamaktadır.",
+      "exampleUz": "Televizion seriallarda mahalliy shevalarning faqat kulgi vositasi sifatida ko‘rsatilishi o‘sha hudud so‘zlovchilarini nohaq ravishda tamg‘alaydi.",
+      "exampleRu": "Использование местных говоров в телесериалах исключительно ради комического эффекта несправедливо стигматизирует их носителей.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_056",
+      "lemma": "toplumsal mesafe",
+      "pos": "tamlama",
+      "uz": "ijtimoiy masofa",
+      "ru": "социальная дистанция",
+      "exampleTr": "Konuşmanın ortasında 'sen' hitabından tekrar 'siz' biçimine geçilmesi, taraflar arasında bilinçli bir toplumsal mesafe kurulduğunu gösterir.",
+      "exampleUz": "Suhbat o‘rtasida 'sen' murojaatidan yana 'siz' shakliga o‘tilishi tomonlar o‘rtasida ongli ijtimoiy masofa o‘rnatilganini ko‘rsatadi.",
+      "exampleRu": "Возврат в середине беседы от обращения на 'ты' к форме на 'вы' сигнализирует о сознательном выстраивании социальной дистанции между сторонами.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_057",
+      "lemma": "dayanışma dili",
+      "pos": "tamlama",
+      "uz": "birdamlik registri, yaqinlik va tenglikka asoslangan nutq uslubi",
+      "ru": "язык солидарности",
+      "exampleTr": "Gönüllü ekipler sahada hiyerarşik emir kipleri yerine ortak sorumluluğu vurgulayan sıcak bir dayanışma dili tercih etti.",
+      "exampleUz": "Ko‘ngilli jamoalar maydonda iyerarxik buyruq mayllari o‘rniga umumiy mas’uliyatni ta’kidlovchi iliq birdamlik registrini afzal ko‘rdi.",
+      "exampleRu": "Волонтёрские группы на месте предпочли вместо иерархических приказов тёплый язык солидарности, подчёркивающий общую ответственность.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_058",
+      "lemma": "güç asimetrisi",
+      "pos": "tamlama",
+      "uz": "hokimiyat/mavqe asimmetriyasi (suhbatdoshlar o‘rtasidagi tengsiz maqom)",
+      "ru": "асимметрия власти (статуса)",
+      "exampleTr": "Mahkeme salonunda hâkim ile tanık arasındaki soru-cevap dağılımı, kurumsal bağlamın yarattığı güç asimetrisini açıkça yansıtır.",
+      "exampleUz": "Sud zalida sudya bilan guvoh o‘rtasidagi savol-javob taqsimoti institutsional muhit yaratgan mavqe asimmetriyasini yaqqol aks ettiradi.",
+      "exampleRu": "Распределение вопросов и ответов между судьёй и свидетелем в зале суда отчётливо отражает институциональную асимметрию власти.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_059",
+      "lemma": "hitap biçimi",
+      "pos": "tamlama",
+      "uz": "murojaat shakli (unvon, olmosh va hurmat shakllari tanlovi)",
+      "ru": "форма обращения",
+      "exampleTr": "Türkçede 'hocam', 'beyefendi' veya 'kardeşim' gibi hitap biçimleri yalnızca yaş farkını değil, konuşurun kurmak istediği ilişki türünü de belirler.",
+      "exampleUz": "Turk tilida 'hocam', 'beyefendi' yoki 'kardeşim' kabi murojaat shakllari faqat yosh farqini emas, balki so‘zlovchi o‘rnatmoqchi bo‘lgan munosabat turini ham belgilaydi.",
+      "exampleRu": "В турецком языке такие формы обращения, как 'hocam', 'beyefendi' или 'kardeşim', отражают не только разницу в возрасте, но и желаемый тип отношений.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_060",
+      "lemma": "saygı unvanı",
+      "pos": "tamlama",
+      "uz": "hurmat unvoni, ehtiromli murojaat so‘zi",
+      "ru": "почтительный титул, гоноратив",
+      "exampleTr": "Yazışmalarda muhatabın mesleki konumuna uygun saygı unvanı seçilmemesi, içerik ne kadar güçlü olursa olsun soğuk bir izlenim yaratabilir.",
+      "exampleUz": "Yozishmalarda suhbatdoshning kasbiy mavqeiga mos hurmat unvoni tanlanmasligi mazmun qanchalik kuchli bo‘lmasin, sovuq taassurot qoldirishi mumkin.",
+      "exampleRu": "Выбор в переписке неподходящего статусу адресата почтительного обращения способен создать холодное впечатление независимо от силы аргументов.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_061",
+      "lemma": "samimiyet göstergesi",
+      "pos": "tamlama",
+      "uz": "yaqinlik va samimiyat belgisi",
+      "ru": "маркер близости (неформальности)",
+      "exampleTr": "Özel adın kısaltılmış biçimiyle ya da küçültme ekiyle seslenmek, Türk kültüründe güçlü bir samimiyet göstergesi olarak işlev görür.",
+      "exampleUz": "Atoqli ismning qisqartirilgan shakli yoki erkalash qo‘shimchasi bilan chaqirish turk madaniyatida kuchli samimiyat belgisi sifatida xizmat qiladi.",
+      "exampleRu": "Обращение с использованием сокращённой формы имени или уменьшительно-ласкательного суффикса выступает в турецкой культуре ярким маркером близости.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_062",
+      "lemma": "sınıf belirteci",
+      "pos": "tamlama",
+      "uz": "ijtimoiy sinf ko‘rsatkichi (til orqali seziladigan tabaqa belgisi)",
+      "ru": "классовый (социальный) маркер",
+      "exampleTr": "Yabancı sözcüklerin telaffuzundan sofra ve mekân adlarına kadar pek çok dilsel tercih, kent sosyolojisinde örtük bir sınıf belirteci olarak okunur.",
+      "exampleUz": "Xorijiy so‘zlar talaffuzidan tortib taom va makon nomlarigacha ko‘plab lisoniy tanlovlar shahar sotsiologiyasida yashirin sinf ko‘rsatkichi sifatida talqin qilinadi.",
+      "exampleRu": "Многие языковые предпочтения — от произношения иностранных слов до названий заведений — считываются в городской социологии как скрытый классовый маркер.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_063",
+      "lemma": "cinsiyete duyarlı dil",
+      "pos": "tamlama",
+      "uz": "genderga sezgir til, kamsituvchi jinsiy qoliplardan xoli til",
+      "ru": "гендерно-чувствительный язык",
+      "exampleTr": "Kurumsal kılavuzlar artık 'bilim adamı' yerine 'bilim insanı' gibi kapsayıcı karşılıkları öne çıkararak cinsiyete duyarlı dili yaygınlaştırmaktadır.",
+      "exampleUz": "Korporativ qo‘llanmalar endi 'bilim adamı' o‘rniga 'bilim insanı' kabi qamrab oluvchi muqobillarni ilgari surib, genderga sezgir tilni keng yoymoqda.",
+      "exampleRu": "Корпоративные руководства всё активнее распространяют гендерно-чувствительный язык, предлагая инклюзивные замены вроде 'bilim insanı' вместо 'bilim adamı'.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_064",
+      "lemma": "gençlik dili",
+      "pos": "tamlama",
+      "uz": "yoshlar tili, yoshlar slengi va nutqiy uslubi",
+      "ru": "молодёжный язык (сленг)",
+      "exampleTr": "Dijital platformlarda hızla türeyip birkaç yılda eskiyen sözcüklerle beslenen gençlik dili, dilin yenilenme dinamiklerini canlı biçimde yansıtır.",
+      "exampleUz": "Raqamli platformalarda tez paydo bo‘lib, bir necha yilda eskiradigan so‘zlar bilan boyib boruvchi yoshlar tili tilning yangilanish dinamikasini jonli aks ettiradi.",
+      "exampleRu": "Молодёжный язык, подпитываемый словами, которые стремительно возникают в цифровой среде и за пару лет устаревают, живо отражает динамику обновления языка.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_065",
+      "lemma": "mesleki terimce",
+      "pos": "tamlama",
+      "uz": "kasbiy terminologiya, ma’lum soha mutaxassislari lug‘ati",
+      "ru": "профессиональная терминология (специальный лексикон)",
+      "exampleTr": "Hekimlerin kendi aralarında zaman kazanmak için kullandığı mesleki terimce, hasta yakınlarıyla konuşurken anlaşılır bir dile çevrilmelidir.",
+      "exampleUz": "Shifokorlarning o‘zaro vaqt tejash uchun qo‘llaydigan kasbiy terminologiyasi bemor yaqinlari bilan suhbatda tushunarli tilga o‘girilishi lozim.",
+      "exampleRu": "Профессиональная терминология, которую врачи используют между собой ради экономии времени, должна переводиться на понятный язык в беседе с близкими пациента.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_066",
+      "lemma": "sokak ağzı",
+      "pos": "tamlama",
+      "uz": "ko‘cha tili, dag‘al norasmiy so‘zlashuv uslubi",
+      "ru": "уличный жаргон, просторечие",
+      "exampleTr": "Edebiyatçı, kenar mahalle karakterlerinin inandırıcılığını korumak için yer yer sokak ağzına başvursa da metnin bütününde estetik ölçüyü elden bırakmadı.",
+      "exampleUz": "Adib chekka mahalla qahramonlarining ishonarliligini saqlash uchun ba’zan ko‘cha tiliga murojaat qilgan bo‘lsa-da, butun matnda estetik me’yorni qo‘ldan bermadi.",
+      "exampleRu": "Хотя писатель местами обращался к уличному просторечию ради достоверности героев окраин, во всём тексте он сохранил эстетическую меру.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_067",
+      "lemma": "kitabi dil",
+      "pos": "tamlama",
+      "uz": "kitobiy til (jonli suhbatda sun’iy va haddan ortiq rasmiy tuyuladigan til)",
+      "ru": "книжный (излишне официальный) язык",
+      "exampleTr": "Gündelik bir kahvehane sohbetinde aşırı kitabi dil kullanmak, konuşuru çevresindekilerden uzaklaştırarak yapay bir mesafe yaratır.",
+      "exampleUz": "Kundalik choyxona suhbatida haddan ortiq kitobiy til qo‘llash so‘zlovchini atrofdagilardan uzoqlashtirib, sun’iy masofa hosil qiladi.",
+      "exampleRu": "Использование излишне книжного языка в непринуждённой беседе в кофейне отдаляет говорящего от окружающих и создаёт искусственную дистанцию.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_068",
+      "lemma": "ağzını bozmak",
+      "pos": "deyim",
+      "uz": "og‘zini buzmoq, qo‘pol va haqoratli so‘zlarga o‘tmoq",
+      "ru": "перейти на грубость, начать сквернословить",
+      "exampleTr": "Tartışma ne kadar kızışırsa kızışsın kamusal alanda ağzını bozmak, konuşmacının haklı argümanlarının bile inandırıcılığını gölgeler.",
+      "exampleUz": "Bahs qanchalik qizimasin, ommaviy maydonda og‘zini buzish notiqning hatto haqli dalillarining ham ishonarliligiga soya soladi.",
+      "exampleRu": "Как бы ни накалялся спор, переход на грубость в публичном пространстве подрывает убедительность даже самых справедливых доводов оратора.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_069",
+      "lemma": "dilini tutmak",
+      "pos": "deyim",
+      "uz": "tilini tiymoq, o‘rinsiz gapdan o‘zini saqlamoq",
+      "ru": "держать язык за зубами, сдерживаться в словах",
+      "exampleTr": "Protokol gereği hassas bir görüşme sırasında dilini tutmayı başaran genç diplomat, krizin büyümesini engelledi.",
+      "exampleUz": "Protokol talabiga ko‘ra nozik uchrashuv paytida tilini tiya olgan yosh diplomat inqirozning kattalashishining oldini oldi.",
+      "exampleRu": "Молодой дипломат, сумевший по протоколу сдержать язык во время деликатной встречи, предотвратил разрастание кризиса.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_070",
+      "lemma": "lafını bilmek",
+      "pos": "deyim",
+      "uz": "gapini bilmoq, o‘rniga va registrga munosib so‘zlamoq",
+      "ru": "знать меру в словах, говорить к месту",
+      "exampleTr": "Meclisin ağırlığını kavrayan ve nerede nasıl konuşacağını tartarak lafını bilen bir konuşmacı, her kesimden saygı görür.",
+      "exampleUz": "Majlisning vazminligini anglaydigan va qayerda qanday gapirishni o‘lchab gapini biladigan notiq barcha qatlamlardan hurmat topadi.",
+      "exampleRu": "Оратор, чувствующий серьёзность собрания и умеющий взвешенно подбирать слова, пользуется уважением во всех кругах.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_071",
+      "lemma": "ağız değiştirmek",
+      "pos": "deyim",
+      "uz": "gapini/ohangini o‘zgartirmoq, vaziyatga qarab registr yo pozitsiyani almashtirmoq",
+      "ru": "переменить тон, заговорить по-другому",
+      "exampleTr": "Kapalı kapılar ardında sert konuşan yetkilinin kameralar açılınca bir anda ağız değiştirmesi, gözlemcilerin dikkatinden kaçmadı.",
+      "exampleUz": "Yopiq eshiklar ortida keskin gapirgan mas’ulning kameralar yoqilishi bilan birdan ohangini o‘zgartirishi kuzatuvchilar nazaridan chetda qolmadi.",
+      "exampleRu": "То, что чиновник, резко говоривший за закрытыми дверями, при включении камер мгновенно переменил тон, не ускользнуло от наблюдателей.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_072",
+      "lemma": "yöreselleşmek",
+      "pos": "fiil",
+      "uz": "mahalliylashmoq, mintaqaviy tus olmoq",
+      "ru": "приобретать региональный колорит, локализоваться",
+      "exampleTr": "Merkezden yayılan yeni kavramlar, kırsal iletişim ağlarına girdikçe yerel ses kalıplarına uyarlanarak hızla yöreselleşir.",
+      "exampleUz": "Markazdan tarqalgan yangi tushunchalar qishloq muloqot tarmoqlariga kirib borgan sari mahalliy tovush qoliplariga moslashib tezda mahalliylashadi.",
+      "exampleRu": "Новые понятия, распространяющиеся из центра, попадая в сельские сети общения, быстро локализуются и подстраиваются под местную фонетику.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_073",
+      "lemma": "tektipleşme",
+      "pos": "isim",
+      "uz": "bir xillashuv, gomogenizatsiya (sheva va uslublarning o‘xshashib ketishi)",
+      "ru": "унификация, гомогенизация",
+      "exampleTr": "Ulusal yayınların ve sosyal medyanın artan erişimi, bölgesel ağızlardaki özgün ayrımları azaltarak belirgin bir tektipleşme doğurmaktadır.",
+      "exampleUz": "Milliy efir va ijtimoiy tarmoqlarning ortib borayotgan qamrovi mintaqaviy shevalardagi betakror farqlarni kamaytirib, sezilarli bir xillashuvni keltirib chiqarmoqda.",
+      "exampleRu": "Растущий охват национального вещания и соцсетей стирает самобытные различия региональных говоров, порождая заметную унификацию.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_074",
+      "lemma": "ana dili konuşuru",
+      "pos": "tamlama",
+      "uz": "ona tili sohibi, tilning tabiiy so‘zlovchisi",
+      "ru": "носитель языка (как родного)",
+      "exampleTr": "Üst düzey bir dinleyici, ana dili konuşurunun hızla yuttuğu heceleri ve örtük kayıt değişimlerini bağlam yardımıyla zahmetsizce tamamlar.",
+      "exampleUz": "Yuqori darajadagi tinglovchi ona tili sohibining tezda yutib yuborgan bo‘g‘inlari va yashirin registr almashinuvlarini kontekst yordamida qiynalmasdan tiklay oladi.",
+      "exampleRu": "Слушатель высокого уровня без труда восстанавливает по контексту редуцированные слоги и скрытые смены регистра в быстрой речи носителя языка.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_21_075",
+      "lemma": "dilsel çeşitlilik",
+      "pos": "tamlama",
+      "uz": "lisoniy xilma-xillik, til rang-barangligi",
+      "ru": "языковое разнообразие",
+      "exampleTr": "Ağızların ve yerel söyleyişlerin belgelenip korunması, bir ülkenin dilsel çeşitliliğini kültürel zenginlik olarak geleceğe taşımanın ön koşuludur.",
+      "exampleUz": "Sheva va mahalliy talaffuzlarni hujjatlashtirib asrash mamlakatning lisoniy xilma-xilligini madaniy boylik sifatida kelajakka yetkazishning zaruriy shartidir.",
+      "exampleRu": "Фиксация и сохранение говоров и местных произносительных традиций являются необходимым условием передачи языкового разнообразия страны будущим поколениям.",
+      "topic": "Sotsiolingvistika, mintaqaviy talaffuz ishoralari va ijtimoiy registrni anglash",
+      "cefrLevel": "C2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_c2_21_1",
+      "front": "Ölçünlü dil",
+      "ipa": "[öl-çün-LÜ dil]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Adabiy-me’yoriy til, standart til (ta’lim, OAV va rasmiy muloqot me’yori)",
+      "backRu": "Литературный (стандартный) язык",
+      "example": "Ölçünlü dil kamusal iletişimde ortak anlayış sağlarken bölgesel ağızlar dilin kültürel çeşitliliğini yaşatır.",
+      "exampleUz": "Adabiy-me’yoriy til ijtimoiy muloqotda umumiy tushunishni ta’minlasa, mintaqaviy shevalar tilning madaniy xilma-xilligini yashatadi.",
+      "exampleRu": "Литературный язык обеспечивает взаимопонимание в публичной сфере, а региональные говоры хранят культурное разнообразие."
+    },
+    {
+      "id": "fc_tr_c2_21_2",
+      "front": "Toplumsal lehçe",
+      "ipa": "[top-lum-SAL leh-çe]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Sotsiolekt (yosh, kasb, ta’lim yoki ijtimoiy qatlamga xos til shakli)",
+      "backRu": "Социолект (языковая разновидность социальной группы)",
+      "example": "Aynı kentte yaşayan farklı meslek ve yaş grupları, kendilerine özgü toplumsal lehçeler geliştirir.",
+      "exampleUz": "Bitta shaharda yashovchi turli kasb va yosh guruhlari o‘zlariga xos sotsiolektlar shakllantiradi.",
+      "exampleRu": "Разные профессиональные и возрастные группы одного города вырабатывают собственные социолекты."
+    },
+    {
+      "id": "fc_tr_c2_21_3",
+      "front": "Düzenek değiştirme",
+      "ipa": "[dü-ze-NEK de-iş-tir-me]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Kod almashtirish (vaziyatga ko‘ra bir til yoki ijtimoiy registrdan boshqasiga o‘tish)",
+      "backRu": "Переключение кодов (переход между языками или регистрами в речи)",
+      "example": "Resmî bir toplantıdan çıkıp yakın dostlarıyla buluşan konuşucu, farkında bile olmadan düzenek değiştirme yapar.",
+      "exampleUz": "Rasmiy yig‘ilishdan chiqib yaqin do‘stlari bilan uchrashgan so‘zlovchi o‘zi ham sezmagan holda kod almashtiradi.",
+      "exampleRu": "Выйдя с официального совещания и встретив близких друзей, говорящий почти незаметно переключает речевой код."
+    },
+    {
+      "id": "fc_tr_c2_21_4",
+      "front": "Örtük saygınlık",
+      "ipa": "[ör-TÜK say-gın-lık]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Yashirin nufuz (norasmiy guruh ichida mahalliy sheva yoki slengning qadrlanishi)",
+      "backRu": "Скрытый престиж (ценность локального говора или социолекта внутри своей группы)",
+      "example": "Mahalle dayanışmasında yöresel söyleyişin taşıdığı örtük saygınlık, çoğu zaman kurumsal ölçünlü dilden daha etkilidir.",
+      "exampleUz": "Mahalla birdamligida mintaqaviy talaffuzning yashirin nufuzi ko‘pincha rasmiy adabiy tildan ko‘ra kuchliroq ta’sir qiladi.",
+      "exampleRu": "В локальной солидарности скрытый престиж местного говора нередко действует сильнее официального стандарта."
+    },
+    {
+      "id": "fc_tr_c2_21_5",
+      "front": "Aşırı düzeltme",
+      "ipa": "[a-şı-RI dü-zelt-me]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Giperkorreksiya (o‘ta to‘g‘ri va nufuzli gapirishga urinib sun’iy xatoga yo‘l qo‘yish)",
+      "backRu": "Гиперкоррекция (чрезмерное стремление к «правильности», ведущее к искусственности)",
+      "example": "Canlı yayında yumuşak g'yi harf harf seslendirmeye çalışmak, dinleyicinin hemen fark ettiği bir aşırı düzeltme örneğidir.",
+      "exampleUz": "Jonli efirda yumshoq `ğ` ni harfma-harf talaffuz qilishga urinish tinglovchi darhol sezadigan giperkorreksiya namunasidir.",
+      "exampleRu": "Попытка в прямом эфире по слогам озвучивать `ğ` — хрестоматийный пример гиперкоррекции."
+    },
+    {
+      "id": "fc_tr_c2_21_6",
+      "front": "Dilsel uyumlanma",
+      "ipa": "[dil-SEL u-yum-lan-ma]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Lisoniy akkomodatsiya (suhbatdosh nutqiga yaqinlashish yo masofa saqlash jarayoni)",
+      "backRu": "Языковая аккомодация (подстройка речи под собеседника или дистанцирование)",
+      "example": "Etkili bir arabulucu, farklı topluluklarla görüşürken konuşma temposunu ve tonlamasını dilsel uyumlanma yoluyla dengeler.",
+      "exampleUz": "Samarali mediator turli jamoalar bilan muloqotda nutq tempi va intonatsiyasini lisoniy akkomodatsiya orqali muvozanatlaydi.",
+      "exampleRu": "Опытный медиатор в общении с разными группами выравнивает темп и интонацию через языковую аккомодацию."
+    },
+    {
+      "id": "fc_tr_c2_21_7",
+      "front": "Toplumsal damga",
+      "ipa": "[top-lum-SAL dam-ga]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Ijtimoiy stigma, tamg‘a (muayyan sheva yoki nutq xususiyatiga nisbatan salbiy baho)",
+      "backRu": "Социальная стигма (негативная оценка определённого говора или речевой черты)",
+      "example": "Televizyon dizilerinde bölgesel ağızların yalnızca mizah malzemesi yapılması, gereksiz bir toplumsal damga üretmektedir.",
+      "exampleUz": "Televizion seriallarda mintaqaviy shevalarning faqat hazil vositasiga aylantirilishi noo‘rin ijtimoiy tamg‘a yaratmoqda.",
+      "exampleRu": "Использование региональных говоров в сериалах исключительно ради комизма порождает социальную стигму."
+    },
+    {
+      "id": "fc_tr_c2_21_8",
+      "front": "Göçüşme",
+      "ipa": "[gö-çüş-ME]",
+      "partOfSpeech": "isim",
+      "backUz": "Metateza (so‘z ichida ikki tovushning o‘rin almashishi, mas. toprak → torpak)",
+      "backRu": "Метатеза (перестановка двух звуков внутри слова, напр. toprak → torpak)",
+      "example": "Anadolu ağızlarında «kirpik» sözcüğünün «kiprik» biçiminde söylenmesi, düzenli bir göçüşme örneğidir.",
+      "exampleUz": "Anadolu shevalarida «kirpik» so‘zining «kiprik» shaklida aytilishi muntazam metateza namunasidir.",
+      "exampleRu": "Произношение «kiprik» вместо «kirpik» в анатолийских говорах — регулярный пример метатезы."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_c2_21_m1",
+      "skillDomain": "listening",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Genç Spiker: Hocam, haber bülteninde hiç yöresel iz kalmasın diye «yapacağım, geleceğim» sözcüklerindeki yumuşak g'leri bastırarak tek tek okuyorum ama yönetmen «çok yapay ve soğuk tınlıyor» dedi. Nerede hata yapıyorum?",
+        "Diksiyon ve Toplum Dil Bilimi Uzmanı: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Jonli efirda haddan tashqari zo‘rma-zo‘raki talaffuz qilib sun’iy ohangga tushib qolgan yosh boshlovchiga sotsiolingvist sifatida eng aniq C2 maslahatini tanlang:",
+      "textRu": "Выберите наиболее точный совет социолингвиста уровня C2 молодому телеведущему, который из-за пословного озвучивания `ğ` звучит неестественно в эфире:",
+      "options": [
+        "Açık saygınlık kaygısıyla aşırı düzeltme yapıp yapay bir kitabi dile düşmüşsünüz. Ölçünlü dilde yumuşak g harf harf okunmaz; sesliyi doğal biçimde uzatıp ölçülü bir akışla konuştuğunuzda hem saygınlığınız hem de samimiyetiniz korunur.",
+        "Yönetmeniniz yanılıyor; ölçünlü dilde gerçek prestij kazanmak için tüm ünsüzleri yazılışındaki gibi tek tek ayırıp konuşma temposunu yarıya düşürmeniz gerekir.",
+        "Haber bülteninde tüm ölçünlü dil kurallarını bırakıp doğrudan sokak ağzına ve gençlik diline geçerseniz dinleyiciyle tam bir dayanışma dili kurarsınız.",
+        "Bu sorun tamamen iki dillilikten kaynaklanıyor; haber metinlerindeki bütün gelecek zaman eklerini silip yalnızca geniş zaman kullanmalısınız."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variant muammoni aniq diagnostika qiladi (`açık saygınlık` bosimi → `aşırı düzeltme` → sun’iy `kitabi dil`) va standart turkcha talaffuzning haqiqiy me’yorini (unli cho‘zilishi va tabiiy oqim) ko‘rsatadi.",
+      "explanationRu": "1-й вариант точно диагностирует гиперкоррекцию (`aşırı düzeltme`) и книжность (`kitabi dil`), объясняя норму естественного удлинения гласного в `ölçünlü dil`.",
+      "explanations": [
+        "To‘g‘ri! `Aşırı düzeltme` diagnostikasi hamda tabiiy `ölçünlü dil` fonetikasi benuqson asoslangan.",
+        "Harflarni tekis ajratib sekin o‘qish `aşırı düzeltme`ni yanada kuchaytiradi.",
+        "Yangiliklar byulletenining registri `sokak ağzı` emas, tabiiy `ölçünlü dil`ni talab qiladi.",
+        "Bu hodisa `iki dillilik` emas, balki ichki fonetik giperkorreksiya bilan bog‘liq."
+      ]
+    },
+    {
+      "id": "q_tr_c2_21_m2",
+      "skillDomain": "listening",
+      "questionType": "word_match",
+      "difficulty": "hard",
+      "text": "Sotsiolingvistika va dialektologiyaning to‘rtta C2 atamasini ularning aniq ilmiy ta’rifi bilan juftlang:",
+      "textRu": "Сопоставьте четыре термина социолингвистики и диалектологии уровня C2 с их точными научными определениями:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "örtük saygınlık",
+          "right": "Norasmiy guruh yoki mahalla ichida mahalliy sheva va o‘ziga xos nutq shaklining samimiyat belgisi sifatida qadrlanishi"
+        },
+        {
+          "id": "p2",
+          "left": "aşırı düzeltme",
+          "right": "O‘ta to‘g‘ri va nufuzli ko‘rinishga intilib, standart me’yordan ham oshib sun’iy talaffuzga tushib qolish"
+        },
+        {
+          "id": "p3",
+          "left": "dilsel yakınsama",
+          "right": "Suhbatdosh bilan ijtimoiy masofani qisqartirish uchun intonatsiya, temp va so‘z tanlovini unga yaqinlashtirish"
+        },
+        {
+          "id": "p4",
+          "left": "eş dilli çizgi",
+          "right": "Dialektologik atlasda muayyan fonetik yoki leksik xususiyatning tarqalish chegarasini ko‘rsatuvchi chiziq (izoglossa)"
+        }
+      ],
+      "explanation": "Har to‘rtala sotsiolingvistik tushuncha (`örtük saygınlık`, `aşırı düzeltme`, `dilsel yakınsama`, `eş dilli çizgi`) o‘zining aniq ta’rifi bilan to‘g‘ri juftlandi.",
+      "explanationRu": "Все четыре социолингвистических термина точно соотнесены со своими определениями."
+    },
+    {
+      "id": "q_tr_c2_21_m3",
+      "skillDomain": "listening",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Tinglash paytida bir kompaniya rahbari yig‘ilishda xodimlariga «Arkadaşlar, raporları cuma akşamına dek eksiksiz iletmenizi rica ediyorum» deb, tushlikda esa hamyurti bo‘lgan ustaga «Ustam, gel hele bir çay içelim, memleketten ne haber?» deya murojaat qildi. Ushbu registr almashinuvining eng aniq sotsiolingvistik tahlili qaysi?",
+      "textRu": "На совещании руководитель говорит: «Arkadaşlar, raporları cuma akşamına dek eksiksiz iletmenizi rica ediyorum», а на обеде земляку-мастеру: «Ustam, gel hele bir çay içelim, memleketten ne haber?». Какой социолингвистический анализ этого переключения наиболее точен?",
+      "options": [
+        "Rahbar rasmiy yig‘ilishdagi `ölçünlü dil` va institutsional masofadan norasmiy muloqotdagi `düzenek değiştirme` orqali `dayanışma dili`, `samimiyet göstergesi` va `dilsel yakınsama`ga o‘tmoqda",
+        "Rahbar ikkinchi gapda `ağzını bozmak` darajasidagi `sokak ağzı`ga tushib `dil aşınması`ni namoyish qilmoqda",
+        "Rahbar birinchi gapda `göçüşme` va `bölgesel ağız`, ikkinchi gapda esa `aşırı düzeltme` va `kitabi dil` qo‘llamoqda",
+        "Rahbar ikki alohida tildan so‘z aralashtirib `ikili dil durumu` (diglossiya) va `dil ölümü` jarayonini boshlamoqda"
+      ],
+      "correctIndex": 0,
+      "explanation": "Birinchi gap — rasmiy `ölçünlü dil` va institutsional masofa; ikkinchi gap (`Ustam`, `gel hele`, `memleketten ne haber`) — vaziyatga mos `düzenek değiştirme`, `samimiyet göstergesi`, `dayanışma dili` va `dilsel yakınsama`.",
+      "explanationRu": "Первая фраза — официальный `ölçünlü dil`, вторая (`Ustam, gel hele...`) — уместное `düzenek değiştirme` к `dayanışma dili`, `samimiyet göstergesi` и `dilsel yakınsama`.",
+      "explanations": [
+        "To‘g‘ri! Kontekstual kod almashtirish (`düzenek değiştirme`) va birdamlik registri (`dayanışma dili`) aniq tahlil qilingan.",
+        "«Ustam, gel hele bir çay içelim» iliq hurmat va samimiyat ifodasi bo‘lib, qo‘pol `sokak ağzı` emas.",
+        "Bu variant birinchi va ikkinchi gaplarning registr belgilarini butkul teskari aralashtirgan.",
+        "Bu yerda tillararo `dil ölümü` emas, bir til ichidagi sog‘lom registr almashinuvi sodir bo‘lmoqda."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_c2_21_reinf",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: Bir kishining o‘ziga xos nutq uslubi (idiolekt), ma’lum ijtimoiy guruh tili (sotsiolekt) hamda bir jamiyatda yuqori va quyi til shakllarining funksional taqsimoti (diglossiya) turk tilshunosligida ketma-ket qaysi uch Öztürkçe atama bilan nomlanadi?",
+    "textRu": "Закрепление: какими тремя терминами Öztürkçe в турецком языкознании последовательно обозначаются идиолект, социолект и диглоссия?",
+    "options": [
+      "bireysel dil — toplumsal lehçe — ikili dil durumu",
+      "ölçünlü dil — bölgesel ağız — eş dilli çizgi",
+      "alt katman dili — üst katman dili — ortak iletişim dili",
+      "kitabi dil — sokak ağzı — gençlik dili"
+    ],
+    "correctIndex": 0,
+    "explanation": "1) idiolekt = `bireysel dil`, 2) sotsiolekt = `toplumsal lehçe`, 3) diglossiya = `ikili dil durumu`.",
+    "explanationRu": "1) идиолект = `bireysel dil`, 2) социолект = `toplumsal lehçe`, 3) диглоссия = `ikili dil durumu`.",
+    "explanations": [
+      "To‘g‘ri! Har uchala sotsiolingvistik atama aniq tartibda berilgan.",
+      "Bular standart til, mintaqaviy sheva va izoglossa atamalaridir.",
+      "Bular substrat, superstrat va lingua franka atamalaridir.",
+      "Bular uslubiy registr va yoshlar tili tushunchalaridir."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "şive",
+      "turkishMeaningUz": "mintaqaviy talaffuz ohangi / aksent; qiyosiy turkologiyada yaqin turkiy adabiy til (`Özbek şivesi`); mahalliy sheva = `bölgesel ağız`",
+      "turkishMeaningRu": "региональный выговор/акцент; в тюркологии — близкородственный тюркский язык; местный говор = `bölgesel ağız`",
+      "uzbekLookalike": "sheva",
+      "uzbekMeaning": "o‘zbekchada mamlakat ichidagi mahalliy-hududiy nutq varianti (TR: `bölgesel ağız`, `ağız atlası`)",
+      "exampleTr": "Türkiye içindeki yerel konuşma farkları dil biliminde lehçe değil, bölgesel ağız olarak sınıflandırılır; şive ise günlük dilde daha çok söyleyiş ezgisini anlatır."
+    },
+    {
+      "turkish": "ağız",
+      "turkishMeaningUz": "tilshunoslikda hududiy sheva (`Karadeniz ağzı`, `ağız atlası`) va nutq uslubi (`sokak ağzı`, `ağız değiştirmek`)",
+      "turkishMeaningRu": "в лингвистике — региональный говор (`Karadeniz ağzı`, `ağız atlası`) и речевая манера (`ağız değiştirmek`)",
+      "uzbekLookalike": "og‘iz",
+      "uzbekMeaning": "o‘zbekchada asosan tana a’zosi (anatomik ma’no); «mintaqaviy sheva» ma’nosida ishlatilmaydi",
+      "exampleTr": "Anadolu ağız atlası, yüzlerce köydeki ses ve sözcük değişimlerini eş dilli çizgilerle görünür kılar."
+    },
+    {
+      "turkish": "hitap",
+      "turkishMeaningUz": "suhbatdoshga murojaat qilish shakli (`hitap biçimi`: sen/siz, Hocam, Beyefendi); tantanali xitobnoma = `sesleniş / bildiri`",
+      "turkishMeaningRu": "форма обращения к собеседнику (`hitap biçimi`); торжественное воззвание = `sesleniş / bildiri`",
+      "uzbekLookalike": "xitob",
+      "uzbekMeaning": "o‘zbekchada ommaga qaratilgan tantanali chaqiriq, murojaatnoma yoki ritorik nido",
+      "exampleTr": "Kurumsal görüşmelerde doğru hitap biçimini ve saygı unvanını seçmek, toplumsal mesafeyi incitmeden korur."
+    }
+  ],
+  "coversAuditGaps": [
+    "C2 sociolinguistics and spoken-register perception: distinguishing lehçe/şive/bölgesel ağız/ölçünlü dil/toplumsal lehçe/bireysel dil, phonetic-prosodic cues (büzülme, kaynaşma, göçüşme, damaksıllaşma, genizsilleşme, tonlama eğrisi, ezgi kalıbı), and hypercorrection (aşırı düzeltme vs kitabi dil)",
+    "Pragmatic register management and language ecology: açık saygınlık vs örtük saygınlık, dilsel uyumlanma (dilsel yakınsama & dilsel ayrışma), düzenek değiştirme/karıştırma, güç asimetrisi vs dayanışma dili, hitap biçimi, toplumsal damga, cinsiyete duyarlı dil, and Uzbek-Turkish sociolinguistic false friends (şive/ağız/hitap)"
+  ],
+  "culturalNoteUz": "Turkiyada kundalik muloqotda murojaat (`hitap biçimi`) ijtimoiy yaqinlik va mavqening eng nozik barometridir: universitet muhitida o‘qituvchiga ham, katta hamkasbga ham «Hocam», hunarmand va tajribali mutaxassisga «Ustam», kichik do‘konda esa «Ağabey / Abla» deyish samimiy `dayanışma dili` yaratadi. Ayni paytda Anadolu shevalari (Karadeniz, Ege, İç Anadolu, Güneydoğu) turk madaniyatining tirik boyligi sifatida qadrlanadi; C2 darajadagi tinglovchi bu shevalardagi `tonlama eğrisi`, `büzülme` va `göçüşme`ni tushunib, hech bir talaffuzga `toplumsal damga` bosmasdan vaziyatga mos registr tanlay oladi.",
+  "culturalNoteRu": "В турецкой речевой культуре форма обращения (`hitap biçimi`) — тончайший барометр дистанции и солидарности: «Hocam» в университетской и интеллектуальной среде, «Ustam» к мастеру, «Ağabey / Abla» в доверительном общении создают живой `dayanışma dili`. Региональные говоры Анатолии — важная часть культурного богатства, и слушатель уровня C2 свободно распознаёт их фонетику и интонацию, не поддаваясь социальной стигматизации.",
+  "reviewStatus": "published"
+}

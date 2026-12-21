@@ -1,0 +1,1619 @@
+{
+  "id": "lesson_tr_c2_28",
+  "skillId": "skill_tr_reading",
+  "skillDomain": "reading",
+  "cefrLevel": "C2",
+  "estimatedMinutes": 35,
+  "episodeTitle": "28-qism · Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+  "title": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolar (safsatalar) va yashirin asoslarni fosh etish",
+  "titleRu": "Выявление логических ошибок (софизмов) и скрытых посылок в многослойном аргументативном тексте",
+  "summary": "Murakkab publitsistik va akademik matnlarda formal va noformal mantiqiy xatolarni (`biçimsel safsata`, `biçimsel olmayan safsata`), yashirin asoslarni (`örtük öncül`, `eksik kıyas`), nutqiy manipulyatsiyalarni (`korkuluk safsatası`, `kayan zemin safsatası`, `sahte ikilem`, `kiraz toplama`, `kale direğini kaydırma`, `sözcük kaydırma`, `batık maliyet yanılgısı`, `hayatta kalma yanlılığı`) fosh etish hamda `iyi niyet ilkesi` va `çelik adam yöntemi` asosida C2 tanqidiy o‘qish mahorati.",
+  "summaryRu": "Распознавание формальных и неформальных логических ошибок (`biçimsel / biçimsel olmayan safsata`), скрытых посылок (`örtük öncül`, `eksik kıyas`) и риторических манипуляций (`korkuluk safsatası`, `kayan zemin`, `sahte ikilem`, `kiraz toplama`, `kale direğini kaydırma`, `sözcük kaydırma`, `batık maliyet`, `hayatta kalma yanlılığı`), а также критическое чтение уровня C2 с опорой на `iyi niyet ilkesi` и `çelik adam yöntemi`.",
+  "canDoUz": "Ko‘p qatlamli argumentativ matnning yaltiroq ritorikasi ortidagi yashirin asos (`örtük öncül`), mantiqiy sakrash (`mantıksal sıçrama`) va bir-biriga singib ketgan safsatalarni (`safsata`, `mugalata`) aniq fosh eta olaman; `argüman haritası`, `karşıt örnek`, `saçmaya indirgeme`, `iyi niyet ilkesi` va `çelik adam yöntemi` yordamida C2 darajasida vazmin, ammo murosasiz tanqidiy tahlil yoza olaman.",
+  "canDoRu": "Могу вскрывать скрытые посылки (`örtük öncül`), логические скачки (`mantıksal sıçrama`) и многослойные софизмы (`safsata`, `mugalata`) за блестящей риторикой сложных текстов, а также строить взвешенный критический разбор уровня C2 с помощью `argüman haritası`, `karşıt örnek`, `saçmaya indirgeme`, `iyi niyet ilkesi` и `çelik adam yöntemi`.",
+  "sceneVisualId": "scene_problem_solution",
+  "sceneVisualAltUz": "Tahliliy jurnal tahririyatida to‘rt nafar mutaxassis doskadagi argumentlar xaritasi oldida shov-shuvli maqolaning mantiqiy xatolarini tekshirmoqda.",
+  "sceneVisualAltRu": "Четверо экспертов в редакции аналитического журнала разбирают логические ошибки резонансной статьи у доски с картой аргументов.",
+  "hookUz": "Tasavvur qiling: ijtimoiy tarmoqlarda yuz minglab odam ulashgan «aqlli va balandparvoz» maqolani o‘qiyapsiz. Ilk qaraganda hamma gap silliq va go‘zal ko‘rinadi; ammo diqqat bilan qarasangiz, muallif «erkinlik» so‘zining ma’nosini uchinchi xatboshida sezdirmay almashtirib qo‘ygan (`sözcük kaydırma`), dalil so‘raganda mezoni o‘zgarib ketgan (`kale direğini kaydırma`), o‘quvchiga esa faqat ikki soxta tanlov qoldirgan (`sahte ikilem`)! Bugun Prof. Dr. Leyla, muharrir Mert, tadqiqotchi İpek va Doç. Dr. Sinan bilan yaltiroq ritorika niqobini (`maskeyi düşürmek`) yechib, haqiqiy C2 tanqidiy o‘qish jarrohligini o‘rganamiz!",
+  "hookRu": "Представьте: вы читаете резонансную колонку, которую переслали сотни тысяч человек. На первый взгляд всё звучит гладко и убедительно, но при внимательном чтении автор незаметно подменяет значение слова (`sözcük kaydırma`), сдвигает критерии при первых возражениях (`kale direğini kaydırma`) и навязывает ложную дилемму (`sahte ikilem`). Сегодня вместе с четырьмя экспертами научимся снимать маску с блестящей риторики (`maskeyi düşürmek`) на уровне C2!",
+  "dialogueAudioId": "audio_tr_c2_28",
+  "dialogueLines": [
+    {
+      "speaker": "Prof. Dr. Leyla",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Eleştirel Akıl ve Metin Çözümleme Atölyesi'ne hoş geldiniz. Önümüzde geçen hafta büyük yankı uyandıran şu çok katmanlı köşe yazısı var: «Ya bireysel otomobil özgürlüğünü koruruz ya da kent ekonomisini kendi elimizle boğarız.» Mert Bey, metnin ilk yarısındaki retorik dokuyu nasıl okudunuz?",
+      "uz": "«Tanqidiy aql va matn tahlili ustaxonasi»ga xush kelibsiz. Oldimizda o‘tgan hafta katta aks-sado bergan ko‘p qatlamli maqola turibdi: «Yo shaxsiy avtomobil erkinligini saqlab qolamiz, yo shahar iqtisodiyotini o‘z qo‘limiz bilan bo‘g‘amiz.» Mert bey, matnning birinchi yarmidagi ritorik to‘qimani qanday o‘qidingiz?",
+      "ru": "Добро пожаловать в мастерскую критического мышления и анализа текста. Перед нами вызвавшая большой резонанс многослойная колонка: «Либо мы защитим свободу личного автомобиля, либо своими руками задушим городскую экономику». Господин Мерт, как вы прочитали риторическую ткань первой половины текста?"
+    },
+    {
+      "speaker": "Editör Mert",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Açıkçası yazı ilk bakışta göz kamaştıran bir laf cambazlığıyla kurulmuş, Leyla Hocam; ne var ki cümleleri soyunca altından resmen bir safsata müzesi çıkıyor. Daha başlıkta klasik bir sahte ikilem var; sanki toplu ulaşımı güçlendirmekle ticari lojistiği korumak aynı anda mümkün değilmiş gibi! Arkasından da hemen kayan zemin safsatası geliyor: «Bugün bir bulvarı yayalaştırırsanız yarın bütün esnaf kepenk kapatır, ertesi yıl kent hayalet kasabaya döner.»",
+      "uz": "Ochiqchasiga aytganda, maqola ilk qarashda ko‘zni qamashtiradigan so‘z o‘yinbozligi (`laf cambazlığı`) bilan qurilgan, Leyla ustoz; biroq jumlalarni yechib tashlasangiz, tagidan ro‘yi-rost safsatalar muzeyi chiqib keladi. Sarlavhadayoq klassik soxta dilemma (`sahte ikilem`) bor: go‘yo jamoat transportini kuchaytirish bilan savdo logistikasini himoyalash bir vaqtda mumkin emasdek! Ortidan esa darhol sirpanchiq qiyalik xatosi (`kayan zemin safsatası`) keladi: «Bugun bitta xiyobonni piyodalar hududiga aylantirsangiz, ertaga barcha do‘kondor eshigini yopadi, keyingi yili shahar sharpalar shaharchasiga aylanadi.»",
+      "ru": "Откровенно говоря, на первый взгляд статья построена с ослепительной словесной эквилибристикой (`laf cambazlığı`), профессор Лейла, но стоит снять внешний лоск — и перед нами настоящий музей софизмов. Уже в заголовке классическая ложная дилемма (`sahte ikilem`), будто нельзя одновременно развивать общественный транспорт и сохранять логистику. А следом идёт скользкая дорожка (`kayan zemin`): сделаете пешеходным один бульвар — завтра закроются все лавки, а через год город опустеет."
+    },
+    {
+      "speaker": "Doç. Dr. Sinan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "İzin verirseniz burada biçimsel olmayan safsata ile yapısal mantık hatası arasındaki sınırı netleştirelim. Yazarın üçüncü paragraftaki çıkarımı klasik bir eksik kıyas biçiminde gizlenmiş. «Tarihî merkezde araç trafiği kısıtlandıktan iki ay sonra üç mağaza kapandı; demek ki kısıtlama ticareti öldürdü» diyor. Burada hem sonuçtan nedene atlama hem de kiraz toplama var; aynı caddede açılan on iki yeni işletmeden hiç söz etmiyor.",
+      "uz": "Ijozat bersangiz, bu yerda noformal safsata (`biçimsel olmayan safsata`) bilan tarkibiy mantiq xatosi o‘rtasidagi chegarani aniqlashtirib olaylik. Muallifning uchinchi xatboshidagi xulosasi klassik to‘liqsiz sillogizm (`eksik kıyas`) shaklida yashirilgan. «Tarixiy markazda avtomobil harakati cheklanganidan ikki oy o‘tib uchta do‘kon yopildi; demak cheklov savdoni o‘ldirdi» deydi. Bu yerda ham «undan keyin — demak uning sababidan» (`sonuçtan nedene atlama`), ham tanlab terib olish (`kiraz toplama`) bor; xuddi shu ko‘chada ochilgan o‘n ikkita yangi korxona haqida lom-mim demaydi.",
+      "ru": "С вашего позволения уточним границу между неформальной ошибкой и структурным сбоем. Вывод автора в третьем абзаце замаскирован под неполный силлогизм (`eksik kıyas`): «Через два месяца после ограничения движения закрылись три магазина — значит, запрет убил торговлю». Здесь одновременно ошибка «после — значит вследствие» (`sonuçtan nedene atlama`) и выборочный отбор фактов (`kiraz toplama`): о двенадцати открывшихся на той же улице заведениях он умалчивает."
+    },
+    {
+      "speaker": "Araştırmacı İpek",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Sinan Hocam, bir de beşinci paragraftaki sinsi sözcük kaydırmasına dikkatinizi çekmek isterim. Yazar girişte «özgürlük» derken anayasal seyahat hakkından söz ediyor; ancak sonuç cümlesine gelindiğinde aynı sözcüğü «kaldırım kenarına ücretsiz park etme ayrıcalığı» anlamına kaydırıyor. Özdeşlik ilkesini sessizce ihlal ederek okuyucunun gözünü boyuyor.",
+      "uz": "Sinan ustoz, beshinchi xatboshidagi pinhona so‘z ma’nosini siljitishga (`sözcük kaydırma`) ham e’tiboringizni qaratmoqchiman. Muallif kirishda «erkinlik» deganda konstitutsiyaviy harakatlanish huquqini nazarda tutadi; biroq xulosa jumlasiga kelganda ayni so‘zni «yo‘lak chetiga bepul mashina qo‘yish imtiyozi» ma’nosiga siljitib yuboradi. Ayniyat qonunini (`özdeşlik ilkesi`) bildirmasdan buzib, o‘quvchining ko‘zini bo‘yaydi.",
+      "ru": "Господин Синан, обращу внимание и на коварную подмену смысла слова (`sözcük kaydırma`) в пятом абзаце. Во введении «свобода» означает конституционное право передвижения, а в выводе то же слово незаметно смещается к «привилегии бесплатной парковки у тротуара». Тихо нарушая закон тождества (`özdeşlik ilkesi`), автор пускает пыль в глаза читателю."
+    },
+    {
+      "speaker": "Editör Mert",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Üstelik eleştirmenlere verdiği yanıt bölümü tam bir mugalata şöleni! Şehir plancılarını önce «kent sakinlerini Orta Çağ'a döndürmek isteyen hayalperestler» diye karikatürize edip kendi kurduğu saman adamı alkışlar eşliğinde yere seriyor. Ardından da «Zaten bu projeye yıllarca milyarlar harcadık, şimdi yol politikasından dönemeyiz» diyerek ders kitaplık bir batık maliyet yanılgısına saplanıyor.",
+      "uz": "Boz ustiga tanqidchilarga bergan javob qismi haqiqiy mug‘olata bazmi! Shaharsozlarni avval «shahar aholisini o‘rta asrlarga qaytarmoqchi bo‘lgan xayolparastlar» deb karikatura qilib, o‘zi yasagan somon odamni (`saman adam kurmak`) qarsaklar ostida yerga qulatadi. Ortidan esa «Baribir bu loyihaga yillab milliardlar sarfladik, endi yo‘l siyosatidan qayta olmaymiz» deb darslikbop qaytmas xarajat xatosiga (`batık maliyet yanılgısı`) botib qoladi.",
+      "ru": "К тому же раздел ответов критикам — просто пиршество казуистики (`mugalata`)! Сначала автор рисует из урбанистов карикатуру «фантазёров, желающих вернуть горожан в Средневековье» и под аплодисменты громит созданное им самим чучело (`saman adam kurmak`). А затем заявляет: «Мы уже вложили миллиарды, менять политику поздно» — классическая ошибка невозвратных затрат (`batık maliyet yanılgısı`)."
+    },
+    {
+      "speaker": "Prof. Dr. Leyla",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Peki yedinci paragraftaki şu cümlede hangi iki safsata iç içe geçmiş, dersiniz? «Bu projenin trafiği rahatlattığını henüz kesin kanıtlayamadığınıza göre proje başarısızdır; kaldı ki karşı çıkan uzmanların biri geçen yıl kendi aracına ceza yemiş!»",
+      "uz": "Xo‘sh, yettinchi xatboshidagi mana bu jumlada qaysi ikki safsata ichma-ich kirishib ketgan deb o‘ylaysiz? «Bu loyiha tirbandlikni yumshatganini hanuz qat’iy isbotlay olmaganingizga ko‘ra loyiha muvaffaqiyatsizdir; boz ustiga qarshi chiqqan ekspertlardan biri o‘tgan yili o‘z mashinasida jarima to‘lagan ekan!»",
+      "ru": "А какие две ошибки переплелись в следующей фразе седьмого абзаца? «Раз вы ещё не доказали окончательно, что проект разгрузил трафик, значит он провалился; тем более один из экспертов-оппонентов в прошлом году сам получил штраф на своей машине!»"
+    },
+    {
+      "speaker": "Doç. Dr. Sinan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Birincisi açıkça cehalete başvurma ile ispat yükünü tersine çevirme bileşimi: Henüz tam kanıtlanmamış olmayı başarısızlık kanıtı sayıyor. İkincisi ise sen de safsatası ile beslenen bir adam karalama safsatası; uzmanın trafik cezası yemiş olması, sunduğu istatistiksel modelin geçerliliğini zerre kadar değiştirmez.",
+      "uz": "Birinchisi ochiqdan-ochiq bilmaslikka tayanish (`cehalete başvurma`) bilan isbotlash majburiyatini teskari o‘girish (`ispat yükünü tersine çevirme`) birikmasidir: hali to‘liq isbotlanmaganini muvaffaqiyatsizlik dalili sanayapti. Ikkinchisi esa «sen ham o‘shandaysan» (`sen de safsatası`) bilan oziqlangan shaxsiyatga o‘tish (`adam karalama safsatası`); ekspertning yo‘l jarimasi to‘lagani u taqdim etgan statistik modelning mantiqiy yaroqliligini zarracha o‘zgartirmaydi.",
+      "ru": "Первое — явное сочетание апелляции к незнанию (`cehalete başvurma`) и перекладывания бремени доказывания (`ispat yükünü tersine çevirme`): отсутствие исчерпывающего доказательства выдаётся за доказательство провала. Второе — переход на личности (`adam karalama`) в форме «ты сам такой» (`sen de safsatası`): штраф эксперта ничуть не отменяет валидность его статистической модели."
+    },
+    {
+      "speaker": "Araştırmacı İpek",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Hepsi son derece isabetli; gelgelelim burada kendimize de yöntemli bir fren koymalıyız. Eleştirel okuma, metnin üzerine yalnızca Latince ya da Türkçe safsata etiketleri yapıştırıp zafer ilan etmek değildir. İyi niyet ilkesi gereği önce yazarın gerçekten kayda değer bir örtük kaygısı olup olmadığını sormamız gerekir.",
+      "uz": "Barchasi nihoyatda aniq; biroq bu yerda o‘zimizga ham metodologik tormoz qo‘yishimiz zarur. Tanqidiy o‘qish matn ustiga shunchaki lotincha yoki turkcha safsata yorliqlarini yopishtirib g‘alaba e’lon qilish emas. Xayrixoh talqin tamoyili (`iyi niyet ilkesi`) talabiga ko‘ra, avvalo muallifning chindan ham e’tiborga molik yashirin xavotiri bormi-yo‘qmi deb so‘rashimiz kerak.",
+      "ru": "Всё предельно точно, однако здесь нам стоит притормозить и самих себя. Критическое чтение — это не просто наклеивание ярлыков логических ошибок с объявлением победы. По принципу милосердия (`iyi niyet ilkesi`) мы обязаны сначала спросить, нет ли у автора действительно весомого скрытого опасения."
+    },
+    {
+      "speaker": "Editör Mert",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Yani bu kadar demagoji ve göz boyacılık karşısında bir de çelik adam yöntemi mi uygulayacağız, İpek Hanım? Doğrusu okur o yazının ipliğini pazara çıkaran sert bir yanıt bekliyor.",
+      "uz": "Ya’ni shuncha demagogiya va ko‘zbo‘yamachilik qarshisida yana po‘lat odam usulini (`çelik adam yöntemi`) ham qo‘llaymizmi, İpek xonim? Rosti, o‘quvchi o‘sha maqolaning misini chiqaradigan (`ipliğini pazara çıkaran`) keskin javob kutmoqda.",
+      "ru": "То есть перед лицом всей этой демагогии и очковтирательства мы ещё и метод «стального человека» (`çelik adam yöntemi`) применим, госпожа Ипек? Признаться, читатель ждёт жёсткого разоблачения этой статьи."
+    },
+    {
+      "speaker": "Araştırmacı İpek",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Tam da bu yüzden çelik adam yöntemi en yıkıcı ve en dürüst silahımızdır, Mert Bey! Yazarın dağınık metninden en sağlam çekirdeği çıkarırız: «Alternatif servis hatları kurulmadan araç kısıtlamasına gidilirse küçük esnafın tedarik maliyeti artar.» Bakın, bu sav su götürür olsa da temelsiz değildir. Ardından o en güçlü hâli verilerle ve karşıt örneklerle yanıtladığınızda, artık yazarın kale direğini kaydırma şansı kalmaz.",
+      "uz": "Aynan shuning uchun po‘lat odam usuli eng yengilmas va eng halol qurolimizdir, Mert bey! Muallifning tarqoq matnidan eng mustahkam yadroni ajratib olamiz: «Muqobil xizmat yo‘nalishlari yo‘lga qo‘yilmasdan avtomobil chekloviga o‘tilsa, kichik tadbirkorning ta’minot xarajati oshadi.» Qarang, bu tezis bahsli (`su götürür`) bo‘lsa-da, asossiz emas. Shundan keyin aynan o‘sha eng kuchli shaklga dalillar va qarshi misollar (`karşıt örnek`) bilan javob berganingizda, muallifning darvoza ustunini siljitish (`kale direğini kaydırma`) imkoniyati qolmaydi.",
+      "ru": "Именно поэтому метод «стального человека» — наше самое сильное и честное оружие, господин Мерт! Мы извлекаем из рыхлого текста самое прочное ядро: «Если ограничить въезд без альтернативной логистики, вырастут издержки малого бизнеса». Этот тезис небесспорен (`su götürür`), но не пуст. И когда вы опровергаете данными именно эту сильнейшую форму, у автора не остаётся шансов сдвинуть ворота (`kale direğini kaydırma`)."
+    },
+    {
+      "speaker": "Doç. Dr. Sinan",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Harika bir denge. Üstelik yazarın «kent merkezine her türlü müdahale ticareti batırır» yönündeki örtük öncülünü, saçmaya indirgeme yoluyla da sınayabiliriz: Aynı mantıkla trafik ışıkları ve tek yönlü sokaklar da ticareti batırıyor olmalıydı; oysa tam tersine düzenli erişim ticareti besler. Böylece tek hamlede hem tutarsızlığı açığa çıkarır hem de metnin maskesini düşürürüz.",
+      "uz": "Ajoyib muvozanat. Boz ustiga muallifning «shahar markaziga har qanday aralashuv savdoni cho‘ktiradi» degan yashirin asosini (`örtük öncül`) bema’nilikka keltirish (`saçmaya indirgeme`) orqali ham sinab ko‘rishimiz mumkin: ayni mantiqqa ko‘ra svetoforlar va bir tomonlama ko‘chalar ham savdoni cho‘ktirishi kerak edi; holbuki aksincha, tartibli kirish savdoni oziqlantiradi. Shu tariqa bitta yurish bilan ham izchilsizlikni fosh etamiz, ham matnning niqobini yechamiz (`maskeyi düşürürüz`).",
+      "ru": "Прекрасный баланс. Кроме того, скрытую посылку автора («любое вмешательство в центр губит торговлю») можно проверить доведением до абсурда (`saçmaya indirgeme`): по той же логике светофоры и односторонние улицы тоже должны губить торговлю, тогда как упорядоченный доступ, напротив, питает её. Одним ходом мы вскрываем противоречие и снимаем маску с текста."
+    },
+    {
+      "speaker": "Prof. Dr. Leyla",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Peki yazarın sonunda «En doğrusu ne tam yasak ne tam serbestlik; orta yolda buluşalım» demesi size güven verdi mi? Yoksa orada da sinsi bir orta yol yanılgısı mı gizleniyor?",
+      "uz": "Xo‘sh, muallifning oxirida «Eng to‘g‘risi na to‘liq taqiq, na to‘liq erkinlik; o‘rta yo‘lda uchrashaylik» deyishi sizda ishonch uyg‘otdimi? Yoki u yerda ham pinhona o‘rta yo‘l xatosi (`orta yol yanılgısı`) yashiringanmi?",
+      "ru": "А внушила ли вам доверие концовка автора: «Лучше ни полный запрет, ни полная свобода — сойдёмся посередине»? Или там тоже скрыта ловушка золотой середины (`orta yol yanılgısı`)?"
+    },
+    {
+      "speaker": "Editör Mert",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Kesinlikle orta yol yanılgısı, Hocam! Zira yazar önce bir ucu abartılı bir korkuluk hâline getirdi, sonra da kendi istediği mevcut düzeni makul uzlaşı gibi pazarladı. Argüman haritasını tahtaya çizdiğimizde, o uzlaşı pozunun da ne kadar dayanaksız ve havada kaldığı su götürmez biçimde görülüyor.",
+      "uz": "Mutlaqo o‘rta yo‘l xatosi, ustoz! Zero muallif avval bir chekkani bo‘rttirilgan qo‘riqchiga (`korkuluk`) aylantirdi, so‘ngra o‘zi istagan mavjud tartibni oqilona kelishuvdek taqdim etdi. Argumentlar xaritasini (`argüman haritası`) doskaga chizganimizda, o‘sha murosasoz qiyofa ham naqadar asossiz va havoda muallaq qolishi (`havada kalmak`) shubhasiz (`su götürmez`) ko‘rinib turibdi.",
+      "ru": "Безусловно, ошибка золотой середины, профессор! Ведь сначала автор превратил один полюс в гротескное чучело, а затем продал желаемый статус-кво под видом разумного компромисса. Стоит начертить на доске карту аргументов (`argüman haritası`), и бесспорно (`su götürmez`) видно, насколько эта поза повисает в воздухе."
+    },
+    {
+      "speaker": "Prof. Dr. Leyla",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Mükemmel bir ortak çözümleme oldu. Demek ki C2 düzeyinde eleştirel okuma, önce argüman haritasıyla örtük öncülleri görünür kılmak, ardından çelik adam yöntemiyle safsataları demagojiye düşmeden çürütmektir.",
+      "uz": "Mukammal jamoaviy tahlil bo‘ldi. Demak, C2 darajasidagi tanqidiy o‘qish — avval argumentlar xaritasi bilan yashirin asoslarni ko‘rinadigan qilish, so‘ngra po‘lat odam usuli orqali safsatalarni demagogiyaga berilmasdan puchga chiqarishdir.",
+      "ru": "Получился блестящий совместный разбор. Значит, критическое чтение уровня C2 — это умение сначала проявить скрытые посылки через карту аргументов, а затем опровергнуть софизмы методом «стального человека», не скатываясь в встречную демагогию."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_c2_28_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Tahririyat ustaxonasidagi bahsda tadqiqotchi İpek nima uchun muharrir Mertning keskin fosh etish taklifiga qarshi aynan `çelik adam yöntemi` va `iyi niyet ilkesi`ni eng kuchli qurol deb himoya qildi?",
+    "textRu": "Почему в редакционной дискуссии исследовательница Ипек защитила именно `çelik adam yöntemi` и `iyi niyet ilkesi` как самое сильное оружие в ответ на предложение Мерта о жёстком разоблачении?",
+    "options": [
+      "Muallif matnining eng kuchli va oqilona yadrosini tiklab dalillar hamda `karşıt örnek` bilan javob berganda, tanqidning o‘zi yorliq yopishtirishga aylanmaydi va muallifga `kale direğini kaydırma` uchun bo‘shliq qolmaydi",
+      "Chunki u maqolada hech qanday `safsata` yo‘qligiga ishonadi va muallifning barcha xulosalarini `su götürmez` deb qabul qiladi",
+      "Chunki `çelik adam yöntemi` raqib fikrini yanada zaiflashtirib masxara qilishga va tezda `orta yol yanılgısı`ga kelishga yordam beradi",
+      "Chunki İpek faqat `biçimsel safsata`larni tahlil qilish mumkin, `biçimsel olmayan safsata`larni esa tanqid qilib bo‘lmaydi deb hisoblaydi"
+    ],
+    "correctIndex": 0,
+    "explanation": "8 va 10-replikalarda İpek tanqidiy o‘qish faqat yorliq yopishtirish emasligini, `iyi niyet ilkesi` bilan eng kuchli yadroni (`çelik adam yöntemi`) tiklab uni dalillar va `karşıt örnek` orqali javoblaganda muallifda `kale direğini kaydırma` imkoni qolmasligini ta’kidlaydi.",
+    "explanationRu": "В 8-й и 10-й репликах Ипек объясняет, что критическое чтение — не наклеивание ярлыков: реконструировав сильнейшую версию аргумента и ответив на неё контрпримерами, критик лишает автора возможности прибегнуть к `kale direğini kaydırma`.",
+    "explanations": [
+      "To‘g‘ri! İpekning metodologik pozitsiyasi va strategik asoslashi dialogga to‘liq mos.",
+      "İpek 4-replikada o‘zi `sözcük kaydırma` va `özdeşlik ilkesi` buzilishini fosh qilgan, ya’ni maqolani benuqson demagan.",
+      "Raqib fikrini zaiflashtirib masxara qilish `çelik adam` emas, balki uning aksi — `korkuluk safsatası` (`saman adam kurmak`)dir.",
+      "İpek noformal safsatalarni tanqid qilishni rad etmaydi, balki ularni halol metodologiya bilan fosh etishni yoqlaydi."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Mantiqiy Jarrohlik · C2",
+      "badgeRu": "Логическая хирургия · C2",
+      "title": "Valid (`geçerli`) ≠ Mustahkam (`sağlam`): ko‘p qatlamli matn anatomiyasi",
+      "titleRu": "Валидный (`geçerli`) ≠ Обоснованный (`sağlam`): анатомия многослойного текста",
+      "turkishText": "tasım (büyük önerme + küçük önerme → sonuç önermesi)  |  eksik kıyas  →  örtük öncül  |  geçerli çıkarım ≠ sağlam argüman  |  çürük argüman",
+      "pronunciation": "[ta-SIM · ek-SİK kı-yas · ör-TÜK ön-cül · sa:-LAM ar-gü-man]",
+      "uzExplanation": "Klassik mantiqda `geçerli çıkarım` (mantiqan yaroqli xulosa) shunchaki tuzilmaning to‘g‘riligini bildiradi — agar boshlang‘ich asos yolg‘on bo‘lsa, natija ham yolg‘on bo‘lishi mumkin! **`Sağlam argüman`** bo‘lishi uchun ham xulosa chiqarish shakli `geçerli`, ham barcha asoslar haqiqatga mos bo‘lishi shart. Publitsistik matnlar esa ko‘pincha `eksik kıyas` (entimema) shaklida yozilib, eng bahsli farazni `örtük öncül` (yashirin asos) sifatida o‘quvchidan berkitadi.",
+      "ruExplanation": "В логике `geçerli çıkarım` (валидный вывод) гарантирует лишь корректность формы, но при ложной посылке вывод всё равно неверен. **`Sağlam argüman`** (состоятельный аргумент) требует и валидной формы, и истинных посылок. В публицистике спорную посылку часто прячут в неполном силлогизме (`eksik kıyas`) как `örtük öncül`."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Diskurs Tuzoqlari · C2",
+      "badgeRu": "Дискурсивные ловушки · C2",
+      "title": "Safsatani fosh etuvchi 5 sintaktik-tahliliy C2 qolip",
+      "titleRu": "5 синтаксических формул C2 для разоблачения софизмов",
+      "turkishText": "Sanki ... -miş gibi (sahte ikilem)  |  ... olduğuna göre ... (mantıksal sıçrama)  |  Aynı mantıkla ... olmalıydı (saçmaya indirgeme)  |  ... ne kadar ... olsa da (çelik adam)  |  Söz konusu sav ... nedeniyle havada kalmaktadır.",
+      "pronunciation": "Diqqat: `sanki ... -miş gibi` va `aynı mantıkla ... -malıydı` konstruksiyalari matndagi yashirin farazni fosh etishda juda samarali!",
+      "uzExplanation": "Tanqidiy o‘qish va yozuvda safsatani quruq ayblovsiz fosh etish qoliplari:\n• **Soxta dilemmani ochish**: `Yazar, sanki üçüncü bir seçenek yokmuş gibi okuru sahte bir ikileme sıkıştırıyor.`\n• **Bema’nilikka keltirish (`saçmaya indirgeme`)**: `Aynı mantıkla ... da geçersiz sayılmalıydı; oysa durum bunun tam tersidir.`\n• **Yashirin asosni chiqarish**: `Bu çıkarımın gerisinde, kanıtlanmamış bir örtük öncül yatmaktadır.`\n• **Baholash**: `Söz konusu sav, seçici alıntı ve kavram kaydırması nedeniyle havada kalmaktadır.`",
+      "ruExplanation": "Аналитические конструкции C2 для точного разбора ошибок без встречной демагогии:\n• Вскрытие ложной дилеммы: `Yazar, sanki üçüncü bir seçenek yokmuş gibi...`\n• Доведение до абсурда: `Aynı mantıkla ... olmalıydı; oysa...`\n• Выявление скрытой посылки: `Bu çıkarımın gerisinde ... yönünde bir örtük öncül yatmaktadır.`"
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Öztürkçe ↔ Arab-Fors Juftliklari",
+      "badgeRu": "Дублеты: Öztürkçe ↔ Арабо-персидские",
+      "title": "Mantiq va tanqidiy tahlildagi C2 uslubiy juftliklar",
+      "titleRu": "Стилистические дублеты C2 в логике и критическом анализе",
+      "turkishText": "tasım ↔ kıyas  |  sav ↔ iddia / tez  |  öncül ↔ mukaddime  |  safsata ↔ mugalata  |  tutarlılık ↔ insicam  |  çelişmezlik ↔ tenakuzsuzluk  |  korkuluk safsatası ↔ saman adam kurmak",
+      "pronunciation": "[ta-SIM · kı-YAS · mu-ga-la-TA · in-si-CAM · te-na:-kuz-suz-LUK]",
+      "uzExplanation": "Turk falsafiy va tanqidiy tahlil tilida Öztürkçe va klassik arab-fors ildizli atamalar bir-birini nozik to‘ldiradi:\n• `tasım` (zamonaviy mantiq darsligi) ↔ `kıyas` (`eksik kıyas`, klassik falsafa va huquq)\n• `safsata` (ilmiy-mantiqiy atama) ↔ `mugalata` (ataylab so‘z o‘yini bilan chalg‘itish, `mugalatacı`, `laf cambazlığı`)\n• `sav` (ixcham Öztürkçe) ↔ `iddia` (keng qo‘llaniladigan betaraf da’vo)\n• `korkuluk safsatası` (rasmiy mantiq atamasi) ↔ `saman adam kurmak` (jonli tahliliy ibora).",
+      "ruExplanation": "В турецкой логической и критической прозе сосуществуют дублеты:\n• `tasım` (современная логика) ↔ `kıyas` (классическая традиция, `eksik kıyas`)\n• `safsata` (логическая ошибка) ↔ `mugalata` (преднамеренная словесная софистика)\n• `korkuluk safsatası` (термин) ↔ `saman adam kurmak` (живой оборот)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Safsatalar Xaritasi · C2",
+      "badgeRu": "Карта софизмов · C2",
+      "title": "Eng ko‘p uchraydigan 4 oiladagi yashirin mantiqiy tuzoqlar",
+      "titleRu": "Четыре семейства скрытых логических ловушек",
+      "turkishText": "1. Saptırma: adam karalama · sen de · konuyu saptırma · korkuluk  |  2. Kanıt çarpıtma: kiraz toplama · hayatta kalma yanlılığı · sonuçtan nedene atlama · acele genelleme  |  3. Kavram hilesi: sözcük kaydırma · yüklü soru · kale direğini kaydırma · gerçek İskoçyalı  |  4. Duygu baskısı: duygu sömürüsü · korkuya başvurma · çoğunluğa / geleneğe başvurma",
+      "pronunciation": "[ki-RAZ top-la-ma · ka-LE di-re-i-ni kay-dır-ma · yük-LÜ so-ru · ba-TIK ma:-li-yet]",
+      "uzExplanation": "• **Raqibni yoki mavzuni almashtirish**: `adam karalama safsatası`, `sen de safsatası`, `konuyu saptırma`, `korkuluk safsatası`.\n• **Sababiyat va dalilni buzish**: `sonuçtan nedene atlama`, `kiraz toplama`, `seçici alıntı`, `hayatta kalma yanlılığı`, `batık maliyet yanılgısı`, `parçadan bütüne` / `bütünden parçaya yanılgısı`.\n• **Ta’rif va mezon hiylalari**: `sözcük kaydırma` / `kavram kaydırması`, `yüklü soru`, `kale direğini kaydırma`, `gerçek İskoçyalı safsatası`, `ispat yükünü tersine çevirme`, `döngüsel akıl yürütme`.\n• **Tuzoqqa qarshi 3 qalqon**: `argüman haritası`, `iyi niyet ilkesi`, `çelik adam yöntemi`!",
+      "ruExplanation": "• Подмена оппонента/темы: `adam karalama`, `sen de`, `konuyu saptırma`, `korkuluk`.\n• Искажение данных и причинности: `sonuçtan nedene atlama`, `kiraz toplama`, `hayatta kalma yanlılığı`, `batık maliyet yanılgısı`.\n• Подмена определений и критериев: `sözcük kaydırma`, `yüklü soru`, `kale direğini kaydırma`, `gerçek İskoçyalı`, `döngüsel akıl yürütme`.\n• Три инструмента защиты: `argüman haritası`, `iyi niyet ilkesi`, `çelik adam yöntemi`."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Teskari Ma’no Tuzog‘i!",
+      "badgeRu": "Узбекский ↔ Турецкий · Ловушка обратного смысла!",
+      "title": "`su götürür` = «ishonarli» EMAS, balki «bahsli / zaif»! `su götürmez` = «shubhasiz»!",
+      "titleRu": "`su götürür` ≠ «убедительный», а наоборот «спорный»! `su götürmez` = «бесспорный»!",
+      "turkishText": "su götürmez bir gerçek  ≠  su götürür bir iddia  |  maskeyi düşürmek  ·  ipliğini pazara çıkarmak  ·  havada kalmak",
+      "pronunciation": "[SU gö-tür-mez = bahsga o‘rin yo‘q · SU gö-tü-rür = hali shubha/bahs ko‘taradi!]",
+      "uzExplanation": "C2 o‘quvchilar eng ko‘p adashadigan ikki turkcha sifat:\n• **`su götürmez`** — so‘zma-so‘z «suv olmaydigan» (ya’ni zich, teshiksiz) → **shubhasiz, rad etib bo‘lmaydigan, mutlaqo aniq** (`su götürmez bir kanıt`).\n• **`su götürür`** — inglizcha «holds water» («ishonarli») iborasiga o‘xshab tuyulsa-da, turkchada **TESKARI** ma’no beradi: «hali ko‘p suv shimadigan / qattiq bo‘lmagan» → **bahsli, shubhali, zaif nuqtalari bor** (`Bu sav oldukça su götürür`)!\nYana bir noziklik: `maskeyi düşürmek` («niqobini yechmoq») rasmiy tahlilda ham ishlaydi, `ipliğini pazara çıkarmak` esa biroz keskinroq, publitsistik-kinoyali bo‘yoqqa ega.",
+      "ruExplanation": "Коварная пара уровня C2:\n• **`su götürmez`** — «бесспорный, неопровержимый» (`su götürmez bir kanıt`).\n• **`su götürür`** — вопреки ассоциации с английским «holds water», в турецком означает ПРОТИВОПОЛОЖНОЕ: «спорный, сомнительный, уязвимый» (`Bu iddia hâlâ su götürür`).",
+      "wrongUzbekTransfer": "Yazarın kanıtı çok sağlam olduğu için kesinlikle su götürür bir argümandır. (❌)",
+      "naturalTurkish": "Yazarın dayanakları su götürmez biçimde sağlamdır; buna karşılık, rakip metindeki çıkarım hâlâ oldukça su götürür."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Mantiqiy Atamalar!",
+      "badgeRu": "Ложные друзья · Логическая терминология!",
+      "title": "kıyas (sillogizm) ≠ qiyos! · iddia (betaraf tezis) ≠ kibrli iddao! · cehalet (bilmaslik) ≠ jaholat!",
+      "titleRu": "kıyas (силлогизм) ≠ сравнение! · iddia (нейтральный тезис) ≠ претензия! · cehalet (незнание) ≠ фанатизм!",
+      "turkishText": "eksik kıyas · tasım ≠ karşılaştırma  |  iddia / sav  |  cehalete başvurma ≠ bağnazlık",
+      "pronunciation": "[ek-SİK kı-yas · id-di-A: · ce-ha:-le-TE baş-vur-ma]",
+      "uzExplanation": "1) **`kıyas` vs `qiyos`**: o‘zbekchada «qiyos» = solishtirish (`karşılaştırma`) yoki analogiya (`benzetme`); turk mantiq fanida esa **`kıyas`** (`eksik kıyas`, `tasım`) — **sillogizm, deduktiv xulosa chiqarish shakli**!\n2) **`iddia` vs `iddao`**: o‘zbekchada «iddao» ko‘pincha salbiy, kibrli talab ma’nosini beradi; turk akademik va mantiqiy matnida **`iddia`** — mutlaqo **betaraf «da’vo, tezis, bayonot»** (u `sağlam` ham, `dayanaksız` ham bo‘lishi mumkin).\n3) **`cehalet` (`cehalete başvurma`) vs `jaholat`**: o‘zbekchada «jaholat» odatda qoloqlik va mutaassiblik (`bağnazlık`)ni anglatadi; turk mantiq atamasi `cehalete başvurma`da esa **`cehalet`** aniq ma’noda **«bilmaslik, dalilning hali mavjud emasligi»**ni (inkor qilinmagani uchun rost deb da’vo qilish xatosini) bildiradi!",
+      "ruExplanation": "1) **`kıyas`** в турецкой логике — это «силлогизм / дедуктивное умозаключение» (`eksik kıyas`), а не просто «сравнение» (`karşılaştırma`). 2) **`iddia`** в турецком — нейтральное «утверждение, тезис», без обязательного негативного оттенка узбекского «iddao». 3) **`cehalet`** в `cehalete başvurma` означает «отсутствие знания/доказательств» (апелляция к незнанию), а не «мракобесие/фанатизм» (`bağnazlık`).",
+      "wrongUzbekTransfer": "Bu metinde iki ülkenin kıyasını yaptım; yazarın cehalete başvurması ise dinî bağnazlık anlamına geliyor. (❌)",
+      "naturalTurkish": "Bu metinde iki ülkenin karşılaştırmasını yaptım; yazarın cehalete başvurması ise kanıt yokluğunu karşıt savın ispatı sayması anlamına geliyor."
+    }
+  ],
+  "grammarLab": {
+    "title": "Mantiqiy izchilsizlik morfologiyasi: tut → tutar → tutarsız → tutarsızlık → tutarsızlığı",
+    "titleRu": "Морфология логической противоречивости: tut → tutar → tutarsız → tutarsızlık → tutarsızlığı",
+    "root": "tut",
+    "rootMeaningUz": "tutmoq, bir-birini ushlab mos kelmoq",
+    "rootMeaningRu": "держать, сходиться, согласовываться",
+    "harmonyType": "2-way/4-way (kalın: u/a/ı) + -ar (geniş zaman sıfatı) + -sız (yokluk) + -lık (soyut isim) + -ı (belirtme + k→ğ yumuşaması)",
+    "chain": [
+      {
+        "suffix": "-ar",
+        "surfaceForm": "tutar",
+        "triggerVowel": "u (kalın) → -ar",
+        "ruleNoteUz": "`tut` fe’lidan `-ar` keng zamon sifatdoshi bilan «bir-biriga to‘g‘ri keladigan, muvofiq» asos hosil bo‘ladi (`tutarlı`).",
+        "ruleNoteRu": "От глагола `tut` с аффиксом `-ar` образуется основа согласованности (`tutarlı`).",
+        "meaningUz": "muvofiq, bir-biriga tutashgan (asos)",
+        "meaningRu": "согласующийся, сходящийся (основа)"
+      },
+      {
+        "suffix": "-sız",
+        "surfaceForm": "tutarsız",
+        "triggerVowel": "a (kalın, düz) → -sız",
+        "ruleNoteUz": "Yo‘qlik qo‘shimchasi `-sız` qalin lablanmagan «a» dan so‘ng ulanib «izchilsiz, o‘ziga zid» sifatini yasaydi.",
+        "ruleNoteRu": "Аффикс отсутствия `-sız` после твёрдой «a» образует прилагательное «непоследовательный, противоречивый».",
+        "meaningUz": "izchilsiz, o‘z-o‘ziga zid",
+        "meaningRu": "непоследовательный, противоречивый"
+      },
+      {
+        "suffix": "-lık",
+        "surfaceForm": "tutarsızlık",
+        "triggerVowel": "ı (kalın, düz) → -lık",
+        "ruleNoteUz": "Mavhum ot yasovchi `-lık` sifatdan «izchilsizlik, ichki ziddiyat» otini hosil qiladi.",
+        "ruleNoteRu": "Аффикс `-lık` образует абстрактное существительное «противоречивость, несогласованность».",
+        "meaningUz": "izchilsizlik, ziddiyat",
+        "meaningRu": "противоречивость, непоследовательность"
+      },
+      {
+        "suffix": "-ı (k→ğ)",
+        "surfaceForm": "tutarsızlığı",
+        "triggerVowel": "ı (kalın, düz) + ünsüz yumuşaması (k → ğ)",
+        "ruleNoteUz": "Tushum kelishigi `-ı` qo‘shilganda so‘z oxiridagi «k» undoshi «ğ» ga yumshaydi: `tutarsızlığı açığa çıkarmak`!",
+        "ruleNoteRu": "При присоединении винительного падежа `-ı` конечное «k» озвончается в «ğ»: `tutarsızlığı açığa çıkarmak`!",
+        "meaningUz": "izchilsizlikni (tushum kelishigi)",
+        "meaningRu": "противоречивость (винительный падеж)"
+      }
+    ],
+    "challengePromptUz": "«Mantiqiy jihatdan bir narsa bir vaqtda ham rost, ham yolg‘on bo‘la olmasligi tamoyili» (ziddiyatsizlik qonuni) qaysi morfologik shaklda to‘g‘ri yozilgan?",
+    "challengePromptRu": "В какой морфологической форме верно записан термин «принцип непротиворечия» (çeliş + ... + ilkesi)?",
+    "challengeStem": "çeliş + -mez (olumsuz geniş zaman) + ___ + ilkesi",
+    "challengeOptions": [
+      "çelişmezlık ilkesi",
+      "çelişmezlik ilkesi",
+      "çelişmazlik ilkesi",
+      "çelişmezliği ilkesi"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "`çeliş` ingichka unlili bo‘lgani uchun bo‘lishsiz keng zamon `-mez`, undan keyin ingichka mavhum ot qo‘shimchasi `-lik` ulanadi; `ilkesi` bilan belgisiz isim tamlaması hosil qilgani uchun `çelişmezlik` egaliksiz qoladi: **`çelişmezlik ilkesi`**.",
+    "explanationRu": "Переднерядная основа `çeliş` принимает `-mez` и `-lik`; в неоформленном изафете с `ilkesi` первое слово остаётся без притяжательного аффикса: **`çelişmezlik ilkesi`**."
+  },
+  "speaking": {
+    "scenario": "Tahliliy seminarda shov-shuvli maqoladagi yashirin safsatalarni `çelik adam yöntemi` bilan vazmin fosh etish",
+    "scenarioRu": "Взвешенное разоблачение скрытых софизмов резонансной статьи на аналитическом семинаре с опорой на `çelik adam yöntemi`",
+    "targetPhrase": "İyi niyet ilkesi gereği önce yazarın en güçlü savını çelik adam yöntemiyle kuralım; ancak yine de kavram kaydırması ve kiraz toplama nedeniyle temel çıkarım havada kalıyor.",
+    "pronunciationGuide": "[i-Yİ ni-yet il-ke-si ge-re-i ön-ce ya-za-rın en güç-LÜ sa-vı-nı çe-LİK a-dam yön-te-miy-le ku-ra-LIM · an-cak yi-ne de kav-RAM kay-dır-ma-sı ve ki-RAZ top-la-ma ne-de-niy-le te-MEL çı-ka-rım ha-va-da ka-LI-yor]",
+    "meaningUz": "Xayrixoh talqin tamoyiliga ko‘ra avval muallifning eng kuchli tezisini po‘lat odam usuli bilan tiklab olaylik; ammo shunga qaramay tushuncha siljitish va tanlab fakt terish tufayli asosiy xulosa havoda muallaq qolmoqda.",
+    "meaningRu": "По принципу милосердия сначала сформулируем сильнейшую версию тезиса автора методом «стального человека»; однако даже при этом главный вывод повисает в воздухе из-за подмены понятий и выборочного отбора фактов.",
+    "roleplayPromptTr": "Bir panel konuşmacısı şöyle diyor: «Ya bu yapay zekâ yasasını hemen reddederiz ya da bütün teknoloji girişimleri ülkeden kaçar; zaten tasarıyı destekleyen hukukçuların hiçbiri yazılım şirketi kurmamış!» Bu iki katmanlı argümandaki mantık hatalarını sakin ve ikna edici biçimde nasıl açığa çıkarırsınız?",
+    "roleplayPromptUz": "Panel ma’ruzachisi shunday deydi: «Yo ushbu sun’iy intellekt qonunini darhol rad etamiz, yo barcha texnologiya startaplari mamlakatdan qochib ketadi; boz ustiga loyihani qo‘llayotgan huquqshunoslardan birortasi ham dasturiy ta’minot kompaniyasi ochmagan!» Ushbu ikki qatlamli dalildagi mantiqiy xatolarni vazmin va ishonarli tarzda qanday fosh etasiz?",
+    "roleplayPromptRu": "Участник панели заявляет: «Либо мы немедленно отклоним закон об ИИ, либо все технологические стартапы сбегут из страны; тем более ни один юрист, поддерживающий проект, сам не создавал софтверную компанию!» Как вы спокойно и убедительно вскроете логические ошибки этого высказывания?",
+    "modelReplies": [
+      "Öncelikle iyi niyet ilkesiyle temel kaygınızı teslim edeyim: Aşırı katı bir düzenleme gerçekten yenilikçiliği yavaşlatabilir. Gelgelelim sorununuz iki ayrı safsataya yaslanıyor: İlk cümlede sanki ölçülü ve kademeli bir düzenleme mümkün değilmiş gibi sahte ikilem ve kayan zemin kurulmuş; ikinci cümlede ise hukukçuların şirket kurmamış olması üzerinden adam karalama safsatasına başvurulmuş. Yasanın niteliğini, savunucularının öz geçmişiyle değil, somut maddelerinin etkisiyle değerlendirmemiz gerekir.",
+      "Burada argüman haritasına baktığımızda iki kritik kırılma görüyoruz: İlki, tüm girişimlerin kaçacağını varsayan bağlantısız sonuç ve korkuya başvurma retoriği; ikincisi ise düzenlemenin içeriğini tartışmak yerine konuyu saptıran bir kişiselleştirme. Çelik adam yöntemiyle baktığımızda bile, veri güvenliğini koruyan dengeli mevzuatın yatırımları kaçırdığına değil, aksine öngörülebilirlik sağladığına dair pek çok karşıt örnek bulunuyor."
+    ],
+    "tipsUz": [
+      "Fosh etishda «Siz safsata qilyapsiz!» deb hujum qilmasdan, e’tiborni matn tuzilmasiga buring (`ilk cümlede ... kurulmuş`, `bu çıkarım ... dayanıyor`).",
+      "`su götürmez` (shubhasiz) va `su götürür` (bahsli) sifatlarini aralashtirib yubormaslik uchun ularni kontekstli juftlikda mashq qiling."
+    ],
+    "tipsRu": [
+      "Направляйте критику на структуру текста (`ilk cümlede ... kurulmuş`), а не на личность оппонента — так вы сами не впадёте в `adam karalama`.",
+      "Закрепите контраст `su götürmez` (бесспорный) и `su götürür` (спорный), чтобы не перепутать их в живой полемике."
+    ]
+  },
+  "reading": {
+    "title": "Süslü Retoriğin Altındaki Çatlaklar: Çok Katmanlı Bir Argüman Metninde Safsataları Çözümlemek",
+    "titleRu": "Трещины под блестящей риторикой: разбор софизмов в многослойном аргументативном тексте",
+    "passageTr": "Kamusal tartışmalarda dolaşıma giren metinlerin en yanıltıcı olanları, kaba hakaretler içeren ya da açıkça çelişen yazılar değildir; asıl zorlayıcı olan, sakin bir uzman edasıyla kaleme alınmış, veri parçaları ve akademik çağrışımlarla örülmüş çok katmanlı savlardır. Bu tür bir metinde safsata, ders kitaplarındaki yalın tek cümlelik örnekler gibi çıplak durmaz; aksine, yanlı çerçeveleme, seçici alıntı ve pürüzsüz geçiş bağlaçlarının içine gömülür. Eleştirel okurun ilk ayrımı, biçimsel safsata ile biçimsel olmayan safsata arasında kurması gerekir. Klasik mantıkta tasım adı verilen çıkarım yapısı, büyük önerme ve küçük önermeden zorunlu bir sonuç önermesi türetir; yapı kurallara uyuyorsa buna geçerli çıkarım denir. Ancak bir geçerli çıkarım, öncüllerinden biri gerçeğe aykırıysa hâlâ sağlam argüman sayılmaz; tam tersine ilk ciddi sınamada dağılan çürük argüman kategorisine düşer. Gazete ve politika metinlerinde ise yazarlar çoğu zaman öncüllerden birini gizleyen eksik kıyas yoluna gider; dolayısıyla, okurun ilk görevi, metinde hiç yazılmamış o örtük öncülü görünür kılmaktır.\n\nSomut bir örnek üzerinden ilerleyelim. Geçtiğimiz aylarda bir ekonomi dergisinde yayımlanan ve kent içi toplu ulaşım reformuna karşı çıkan bir yazı, ilk paragraftan itibaren ustaca bir laf cambazlığı sergiliyordu. Yazar okura şöyle sesleniyordu: «Belediyelerin esnafı iflasa sürükleyen bu yasakçı projesine daha ne kadar sessiz kalacağız? Ya bireysel araç özgürlüğünü koruyacağız ya da kent ekonomisinin nefesini keseceğiz.» Tek bir kesitte üç ayrı tuzak iç içe geçmiştir: Birinci cümle, projenin esnafı iflasa sürüklediğini kanıtlamadan doğru kabul eden bir yüklü soru barındırır. İkinci cümle, aşamalı geçiş, yükleme saatleri ve alternatif servis hatları gibi sayısız ara çözümü yok sayan keskin bir sahte ikilem kurar. İzleyen paragrafta ise «bugün bir bulvarı kapatırsanız yarın tüm merkez boşalır» diyen kayan zemin safsatası devreye girer; böylece laf kalabalığı ve göz boyacılık, aslında hiçbir nedensel köprü taşımayan bir mantıksal sıçrama ile bağlantısız sonuç üretir.\n\nMetnin orta katmanında manipülasyon daha incelikli bir kılığa bürünür. Yazar, girişte anayasal dolaşım hakkı olarak tanımladığı «özgürlük» kavramını, dördüncü paragrafta hiç hissettirmeden «tarihî sokaklara ücretsiz park etme hakkı»na indirger. Klasik mantığın özdeşlik ilkesini ihlal eden bu sözcük kaydırma ve kavram kaydırması, okurun zihninde iki ilgisiz hakkı aynı çatı altında birleştirir. Hemen ardından «yayalaştırma ticareti bitirir çünkü araç giremeyen caddeye müşteri gelmez; müşteri gelmeyen cadde ise ticaretin bittiği yerdir» biçiminde kendi kendini tekrarlayan bir döngüsel akıl yürütme gelir. Üstelik yazar, kısıtlamadan iki ay sonra kapanan üç dükkânı gösterip aynı dönemdeki kira artışlarını gizleyerek sonuçtan nedene atlama, acele genelleme ve kiraz toplama hatalarını aynı paragrafta buluşturur. Ünlü bir şehir plancısının uzun makalesinden yalnızca olumsuz tek bir cümleyi bağlamından koparmak suretiyle sunduğu seçici alıntı ile yalnızca ayakta kalan birkaç eski oto galerisinin cirosuna bakarak oluşturduğu hayatta kalma yanlılığı da bu kurguyu besler.\n\nMetin olası itirazları karşılarken savunma amaçlı safsatalar devreye girer. Eleştirmenlerin «esnafı tamamen yok etmek istediği» iddiası, tipik bir korkuluk safsatası ve saman adam kurmak örneğidir. Yazar, karşıt veriler sunulduğunda önce «gerçek bir kentli özel aracından vazgeçmez» diyerek gerçek İskoçyalı safsatasına sığınır, ardından verilerin yalnızca beş yıllık dönemi kapsadığını öne sürerek kale direğini kaydırma taktiğine başvurur. Daha da ileri giderek projeyi savunan bir akademisyenin özel hayatına değinir ve adam karalama safsatası ile sen de safsatasını birleştirerek konuyu saptırma yoluna gider. Öte yandan, eski yol yatırımına harcanan bütçeyi gerekçe gösterip dönüşümü reddetmesi batık maliyet yanılgısı, projenin kusursuz kanıtlanmamış olmasını başarısızlık sayması ise cehalete başvurma ve ispat yükünü tersine çevirme örneğidir. Kapanışta ise bir yanda «atalarımızdan beri böyle» diyen geleneğe başvurma, öte yanda korkuya başvurma, duygu sömürüsü, çoğunluğa başvurma, alan dışı bir sanatçının sözüne dayanan otoriteye başvurma, doğaya başvurma, yeniliğe başvurma ve en sonunda iki abartılı ucun tam ortasını hakikat sanan orta yol yanılgısı art arda sıralanır.\n\nBu tür bir mugalata örgüsünü çözmek için okurun elinde dört temel mantık ölçütü — özdeşlik ilkesi, çelişmezlik ilkesi, üçüncü hâlin imkânsızlığı ve yeter sebep ilkesi — ile güçlü analitik yöntemler bulunur. Ayrıca metnin tek bir sokağın verisini bütün kente genellemesi parçadan bütüne yanılgısı, kent ortalamasını her esnafa bire bir yüklemesi ise bütünden parçaya yanılgısı doğurur; kent içi ulaşımı insan bedenindeki kan dolaşımına indirgeyen yanlış benzetme de yapay bir zorunluluk hissi yaratır. Eleştirel okur, öncülleri ve ara çıkarımları görselleştiren bir argüman haritası çıkardığında hangi iddianın temelsiz sav ve dayanaksız iddia olduğu derhâl belirginleşir. Ardından tek bir doğrulanmış karşıt örnek ya da yazarın öncülünü mantıksal uç noktasına taşıyıp çelişkisini sergileyen saçmaya indirgeme hamlesiyle tutarsızlığı açığa çıkarmak, böylece süslü söylemin maskesini düşürmek ve demagogun ipliğini pazara çıkarmak mümkün olur.\n\nBununla birlikte gerçek bir C2 okuru, safsatacılık avına çıkarken kendisi de yeni bir demagoji ve mugalatacı üslubuna savrulmaktan titizlikle kaçınır. Bir metinde safsata bulunması, yazarın dile getirdiği her kaygının mutlaka yanlış olduğu anlamına gelmez. İyi niyet ilkesi ve çelik adam yöntemi, eleştirmene önce muhatabın savının en tutarlı biçimini kurma, su götürmez olgular ile su götürür yorumları birbirinden ayırma sorumluluğu yükler. Zira karşıt görüşü en güçlü hâliyle çürütmeyen bir eleştiri, ne kadar parlak görünürse görünsün, entelektüel dürüstlük sınamasında havada kalmaya mahkûmdur.",
+    "question": {
+      "id": "q_tr_c2_28_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Matnning 2- va 3-xatboshilarida tahlil qilingan maqola muallifi «özgürlük» so‘zi hamda yopilgan uchta do‘kon misoli orqali qaysi mantiqiy xatolarni birlashtirgan?",
+      "textRu": "Какие логические ошибки объединил автор разбираемой статьи через слово «özgürlük» и пример трёх закрывшихся магазинов во 2-м и 3-м абзацах?",
+      "options": [
+        "«Özgürlük» atamasining ma’nosini konstitutsiyaviy harakatlanish huquqidan bepul parkovkaga siljitib `sözcük kaydırma` (`özdeşlik ilkesi`ni buzish) qilgan; uchta do‘kon misolida esa ijara oshishini yashirib `sonuçtan nedene atlama`, `acele genelleme` va `kiraz toplama`ni birlashtirgan",
+        "«Özgürlük» so‘zini aniq `tasım` qoidasiga mos ishlatgan, uchta do‘kon misolida esa faqat `batık maliyet yanılgısı` va `geleneğe başvurma`ga yo‘l qo‘ygan",
+        "Har ikkala misolda ham faqat `biçimsel safsata` va `çelişmezlik ilkesi` buzilishi kuzatilgan, hech qanday dalil tanlash xatosi bo‘lmagan",
+        "Uchta do‘kon misoli orqali `çelik adam yöntemi` va `iyi niyet ilkesi`ni namoyish etib, o‘z tezisini `sağlam argüman`ga aylantirgan"
+      ],
+      "correctIndex": 0,
+      "explanation": "3-xatboshida «özgürlük» so‘zining konstitutsiyaviy huquqdan bepul parkovkaga siljitilishi `sözcük kaydırma` / `kavram kaydırması` va `özdeşlik ilkesi` buzilishi sifatida; uch do‘kon misoli esa ijara oshishini yashirgan holda `sonuçtan nedene atlama`, `acele genelleme` va `kiraz toplama` sifatida tahlil qilingan.",
+      "explanationRu": "В 3-м абзаце подмена значения «özgürlük» показана как `sözcük kaydırma` (нарушение `özdeşlik ilkesi`), а пример трёх магазинов с умолчанием роста аренды — как сочетание `sonuçtan nedene atlama`, `acele genelleme` и `kiraz toplama`.",
+      "explanations": [
+        "To‘g‘ri! 3-xatboshidagi barcha mantiqiy mexanizmlar aniq va xatosiz umumlashtirilgan.",
+        "`batık maliyet yanılgısı` va `geleneğe başvurma` 4-xatboshida boshqa misollarda (eski yo‘l xarajati va an’ana) uchraydi.",
+        "3-xatboshida aynan dalil tanlash (`kiraz toplama`, `seçici alıntı`, `hayatta kalma yanlılığı`) keng ko‘rsatilgan.",
+        "Maqola muallifi `çelik adam` emas, aksincha 4-xatboshida `saman adam kurmak` usulini qo‘llagan."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_c2_28_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning 4-xatboshisiga ko‘ra maqola muallifi qarshi dalillarga duch kelganda `gerçek İskoçyalı safsatası` va `kale direğini kaydırma` taktikalarini qanday ketma-ketlikda qo‘llagan?",
+        "textRu": "Как согласно 4-му абзацу автор статьи последовательно применил `gerçek İskoçyalı safsatası` и `kale direğini kaydırma`, столкнувшись с контрданными?",
+        "options": [
+          "Avval «haqiqiy shaharlik shaxsiy avtomobilidan voz kechmaydi» deb ta’rifni keyindan toraytirgan (`gerçek İskoçyalı`), so‘ngra ma’lumotlar faqat besh yillik davrni qamraganini bahona qilib dalil mezonini yanada qiyinlashtirgan (`kale direğini kaydırma`)",
+          "Avval besh yillik ma’lumotlarni to‘liq qabul qilib uzr so‘ragan, so‘ngra o‘z maqolasini tahrir qilib `argüman haritası` chizgan",
+          "Avval akademikning shaxsiy hayotini maqtab chiqqan, so‘ngra barcha qarshi misollarni `su götürmez` deb tan olgan",
+          "Ikkala taktika ham faqat matnning kirish sarlavhasidagi `yüklü soru`da qo‘llangan"
+        ],
+        "correctIndex": 0,
+        "explanation": "4-xatboshida aynan shunday deyiladi: «önce 'gerçek bir kentli özel aracından vazgeçmez' diyerek gerçek İskoçyalı safsatasına sığınır, ardından verilerin yalnızca beş yıllık dönemi kapsadığını öne sürerek kale direğini kaydırma taktiğine başvurur.»",
+        "explanationRu": "В 4-м абзаце прямо описана эта связка: сначала сужение определения («настоящий горожанин не откажется от авто»), затем сдвиг критериев («данные охватывают только пять лет»).",
+        "explanations": [
+          "To‘g‘ri! 4-xatboshidagi ikki himoya hiylasining ketma-ketligi va mexanizmi benuqson ko‘rsatilgan.",
+          "Muallif uzr so‘ramagan, aksincha himoyaviy safsatalar zanjiriga kirishgan.",
+          "4-xatboshida muallif akademikni maqtamagan, balki `adam karalama safsatası` bilan uning shaxsiy hayotiga o‘tgan.",
+          "`yüklü soru` 2-xatboshida tahlil qilingan, bu ikki taktika esa 4-xatboshidagi e’tirozga javob qismida keladi."
+        ]
+      },
+      {
+        "id": "q_tr_c2_28_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning 1- va 6-xatboshilariga ko‘ra haqiqiy C2 tanqidiy o‘quvchini oddiy «safsata ovchisi»dan ajratib turuvchi ikki asosiy fazilat qaysi?",
+        "textRu": "Какие два главных качества, согласно 1-му и 6-му абзацам, отличают подлинного критического читателя C2 от простого «охотника за софизмами»?",
+        "options": [
+          "Matndagi yashirin asosni (`örtük öncül`) ochib `geçerli` va `sağlam` o‘rtasidagi farqni ajrata bilish hamda `iyi niyet ilkesi` va `çelik adam yöntemi`ga tayanib o‘zi ham `demagoji`ga tushmasdan dalilning eng kuchli shaklini baholash",
+          "Har qanday matnda birorta safsata topsa, muallifning barcha mulohazalarini hech tekshirmasdan to‘liq yolg‘on deb e’lon qilish",
+          "Faqat `biçimsel safsata`larni hisobga olib, `yanlı çerçeveleme`, `seçici alıntı` va `örtük öncül`larga umuman e’tibor bermaslik",
+          "Barcha bahslarda `orta yol yanılgısı`ga tayanib ikki qarama-qarshi fikrning naq o‘rtasini tanlash"
+        ],
+        "correctIndex": 0,
+        "explanation": "1-xatboshi `örtük öncül`ni ochish va `geçerli` vs `sağlam` farqini ta’kidlaydi; 6-xatboshi esa safsata topish muallifning har bir xavotirini avtomatik yolg‘on qilmasligini, C2 o‘quvchi `iyi niyet ilkesi` va `çelik adam yöntemi` bilan adolatli baholashi shartligini uqtiradi.",
+        "explanationRu": "1-й абзац учит вскрывать `örtük öncül` и различать `geçerli` и `sağlam`, а 6-й предостерегает от «охоты за софизмами», требуя опоры на `iyi niyet ilkesi` и `çelik adam yöntemi`.",
+        "explanations": [
+          "To‘g‘ri! 1- va 6-xatboshilarning nazariy hamda axloqiy yadrosi mukammal birlashtirilgan.",
+          "6-xatboshida aynan «Bir metinde safsata bulunması, yazarın dile getirdiği her kaygının mutlaka yanlış olduğu anlamına gelmez» deb bu xatodan ogohlantiriladi.",
+          "1-xatboshi aynan `yanlı çerçeveleme`, `seçici alıntı` va `örtük öncül`ni aniqlashni birinchi vazifa qilib qo‘yadi.",
+          "`orta yol yanılgısı` fazilat emas, balki 4-xatboshida fosh etilgan mantiqiy xatodir."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_c2_28_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "hard",
+      "text": "C2 tanqidiy o‘qish tamoyilini ifodalovchi ushbu murakkab turkcha jumlani to‘g‘ri sintaktik tartibda yig‘ing («Ko‘p qatlamli matndagi yashirin asosni aniqlab, xayrixoh talqin tamoyili bilan muallif tezisining eng kuchli shaklini tiklagan tanqidchi safsatalarni demagogiyaga berilmasdan fosh etadi»):",
+      "textRu": "Соберите сложное академическое предложение уровня C2 о принципе критического чтения в верном синтаксическом порядке:",
+      "orderedTokens": [
+        "Çok katmanlı bir metindeki örtük öncülü",
+        "saptayıp iyi niyet ilkesiyle yazarın savının",
+        "en güçlü biçimini kuran eleştirmen,",
+        "safsataları demagojiye düşmeden",
+        "ikna edici biçimde açığa çıkarır"
+      ],
+      "acceptedAnswers": [
+        "Çok katmanlı bir metindeki örtük öncülü saptayıp iyi niyet ilkesiyle yazarın savının en güçlü biçimini kuran eleştirmen, safsataları demagojiye düşmeden ikna edici biçimde açığa çıkarır.",
+        "Çok katmanlı bir metindeki örtük öncülü saptayıp iyi niyet ilkesiyle yazarın savının en güçlü biçimini kuran eleştirmen, safsataları demagojiye düşmeden ikna edici biçimde açığa çıkarır"
+      ],
+      "explanation": "Avval yoyiq sifatdoshli ega guruhi (`Çok katmanlı bir metindeki örtük öncülü` → `saptayıp iyi niyet ilkesiyle yazarın savının` → `en güçlü biçimini kuran eleştirmen,`), so‘ngra tushum to‘ldiruvchisi va hol (`safsataları demagojiye düşmeden`) hamda yakuniy kesim (`ikna edici biçimde açığa çıkarır`) keladi.",
+      "explanationRu": "Порядок: распространённое причастное подлежащее (3 сегмента) → прямое дополнение с обстоятельством (`safsataları demagojiye düşmeden`) → сказуемое (`ikna edici biçimde açığa çıkarır`).",
+      "wrongFeedback": "Tartib: 1) «Çok katmanlı bir metindeki örtük öncülü» → 2) «saptayıp iyi niyet ilkesiyle yazarın savının» → 3) «en güçlü biçimini kuran eleştirmen,» → 4) «safsataları demagojiye düşmeden» → 5) «ikna edici biçimde açığa çıkarır».",
+      "wrongFeedbackRu": "Порядок: 1) «Çok katmanlı bir metindeki örtük öncülü» → 2) «saptayıp iyi niyet ilkesiyle yazarın savının» → 3) «en güçlü biçimini kuran eleştirmen,» → 4) «safsataları demagojiye düşmeden» → 5) «ikna edici biçimde açığa çıkarır»."
+    },
+    "freePrompt": {
+      "id": "q_tr_c2_28_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 250,
+      "text": "Quyidagi qisqa polemik da’voni nashr darajasida kamida 250 so‘zlik turkcha tanqidiy tahlil (`eleştirel metin çözümlemesi`) orqali fosh eting: «Ya ishga olishni to‘liq sun’iy intellektga topshiramiz, ya da kompaniyalarimiz raqobatda sinadi; eng yangi tizim bo‘lgani uchun algoritm insondan ko‘ra adolatliroq, bu tizimni sinagan ikki yirik firma rekord foyda ko‘rdi, tanqidchilar esa texnologiyadan qo‘rqadigan eskilik tarafdorlaridir.» Matningizda `argüman haritası`, `örtük öncül`, kamida beshta aniq safsata (`sahte ikilem`, `yeniliğe başvurma`, `hayatta kalma yanlılığı` / `kiraz toplama`, `korkuluk safsatası`, `adam karalama safsatası` va b.), `karşıt örnek` yoki `saçmaya indirgeme` hamda `iyi niyet ilkesi` / `çelik adam yöntemi`dan foydalaning.",
+      "textRu": "Напишите критический разбор уровня C2 объёмом не менее 250 слов на приведённый полемический тезис о полном переходе к алгоритмическому найму. Постройте `argüman haritası`, выявите `örtük öncül`, разоблачите не менее пяти конкретных софизмов (`sahte ikilem`, `yeniliğe başvurma`, `kiraz toplama`, `hayatta kalma yanlılığı`, `korkuluk safsatası`, `adam karalama`), примените `karşıt örnek` или `saçmaya indirgeme` и завершите оценкой по `iyi niyet ilkesi` и `çelik adam yöntemi`.",
+      "contextSnippet": "Tuzilma: [1. Argüman Haritası va Örtük Öncül] → [2. Sahte İkilem, Yeniliğe Başvurma va Kiraz Toplama Tahlili] → [3. Korkuluk, Adam Karalama va Saçmaya İndirgeme] → [4. İyi Niyet İlkesi va Çelik Adam Yöntemi bilan Yakun].",
+      "sampleResponse": "İşe alım süreçlerinin tümüyle algoritmik sistemlere devredilmesini savunan bu kısa ama yoğun metin, yüzeyde çağdaş verimlilik dilini kullansa da bir argüman haritası çıkarıldığında ciddi mantıksal çatlaklar barındırdığı açıkça görülür. Öncelikle metnin tamamı, açıkça söylenmemiş şu örtük öncül üzerine kuruludur: Bir sürecin insan denetiminden arındırılması onu kendiliğinden nesnel ve hatasız kılar. Oysa algoritmaların geçmiş insan kararlarıyla eğitildiği düşünüldüğünde bu başlangıç varsayımı yalnızca su götürür değil, doğrudan ampirik bulgularla çelişen bir temelsiz savdır.\n\nMetnin ilk cümlesinde, insan denetimli hibrit modellerin varlığını bütünüyle dışlayan klasik bir sahte ikilem ve buna eşlik eden korkuya başvurma retoriği yer alır; sanki tam otomasyon ile iflas arasında hiçbir orta tasarım mümkün değilmiş gibi bir çerçeve çizilir. Hemen ardından «en yeni sistem olduğu için daha adildir» çıkarımı, ders kitaplık bir yeniliğe başvurma safsatasına ve bağlantısız sonuca işaret eder çünkü teknolojik yenilik tek başına etik adalet üretmez. İki büyük firmanın rekor kâr elde etmesine dayanılarak genel üstünlük ilan edilmesi ise aynı anda acele genelleme, kiraz toplama ve hayatta kalma yanlılığı üretir; nitekim algoritmik ön yargı nedeniyle davalarla karşılaşan ya da sistemi sessizce iptal eden başarısız örnekler metnin dışında bırakılmıştır.\n\nEleştirmenlerin «teknolojiden korkan eskilik taraftarları» biçiminde yaftalanması, hem adam karalama safsatası hem de korkuluk safsatası yoluyla saman adam kurmak anlamına gelir. Bu öncülü saçmaya indirgeme yöntemiyle sınadığımızda çelişki daha da netleşir: Yeni olan her mekanizma otomatik olarak daha adilse denetimsiz her finansal aracın da tartışmasız güvenli sayılması gerekirdi; oysa karşıt örnekler bunun tersini su götürmez biçimde göstermiştir.\n\nBununla birlikte iyi niyet ilkesi ve çelik adam yöntemi gereği yazarın meşru kaygısını teslim etmek gerekir: İnsan değerlendirmesindeki keyfî ön yargıları azaltmak gerçekten değerlidir. Ne var ki bu hedefe, algoritmayı mutlak otorite ilan eden mugalatayla değil, şeffaf denetim ve insan gözetimi altında yürütülen hesap verebilir bir karma modelle ulaşılabilir.",
+      "rubricCriteria": [
+        {
+          "id": "c2_28_w_c1",
+          "labelUz": "Kamida 250 ta tabiiy akademik turkcha so‘z va izchil to‘rt bosqichli tanqidiy tahlil tuzilmasi saqlangan",
+          "labelRu": "Минимум 250 естественных академических турецких слов и стройная четырёхчастная структура критического разбора"
+        },
+        {
+          "id": "c2_28_w_c2",
+          "labelUz": "Yashirin asos (`örtük öncül`) ochib berilgan va kamida 5 ta aniq safsata aniq atamalari bilan fosh etilgan",
+          "labelRu": "Выявлена скрытая посылка (`örtük öncül`) и точно разоблачены не менее 5 логических ошибок"
+        },
+        {
+          "id": "c2_28_w_c3",
+          "labelUz": "`Saçmaya indirgeme` yoki `karşıt örnek` orqali mantiqiy raddiya berilgan hamda `su götürmez`/`su götürür` to‘g‘ri qo‘llangan",
+          "labelRu": "Применены `saçmaya indirgeme` или `karşıt örnek`, а также верно использованы `su götürmez`/`su götürür`"
+        },
+        {
+          "id": "c2_28_w_c4",
+          "labelUz": "Yakuniy qismda `iyi niyet ilkesi` va `çelik adam yöntemi` bilan vazmin, demagogiyasiz muqobil yechim taklif etilgan",
+          "labelRu": "В заключении применены `iyi niyet ilkesi` и `çelik adam yöntemi` без встречной демагогии"
+        }
+      ],
+      "explanation": "Namunaviy tanqidiy tahlil (280+ so‘z) avval `argüman haritası` va `örtük öncül`ni ochadi, so‘ng yettita safsatani (`sahte ikilem`, `korkuya başvurma`, `yeniliğe başvurma`, `acele genelleme`, `kiraz toplama`, `hayatta kalma yanlılığı`, `adam karalama` / `korkuluk`) fosh etib, `saçmaya indirgeme` va `çelik adam yöntemi` bilan nashr darajasida yakunlaydi.",
+      "explanationRu": "Образцовый разбор (более 280 слов) вскрывает `örtük öncül`, точно диагностирует семь софизмов, применяет `saçmaya indirgeme` и завершается взвешенной оценкой по `iyi niyet ilkesi` и `çelik adam yöntemi`."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_c2_28_trap",
+      "skillDomain": "reading",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek talaba C2 tanqidiy tahlil matnida uchta nozik interferensiya xatosiga yo‘l qo‘ydi: `karşılaştırma` o‘rniga `kıyas` (mantiqdagi sillogizm!), `su götürmez` o‘rniga teskari ma’noli `su götürür` va `cehalete başvurma`ni diniy mutaassiblik ma’nosida noto‘g‘ri talqin qildi. Eng to‘g‘ri C2 tahririni tanlang:",
+      "textRu": "Студент допустил три тонкие ошибки интерференции: употребил `kıyas` вместо `karşılaştırma`, спутал `su götürür` с `su götürmez` и неверно истолковал `cehalete başvurma`. Выберите безупречное исправление уровня C2:",
+      "sentenceWithError": "Bu iki makalenin kıyasından çıkan sonuç kesinlikle su götürür bir gerçektir; yazarın cehalete başvurması ise dinî bağnazlık yaptığını gösterir.",
+      "options": [
+        "Bu iki makalenin karşılaştırmasından çıkan sonuç su götürmez bir gerçektir; yazarın cehalete başvurması ise kanıt yokluğunu kendi savının ispatı saydığını gösterir.",
+        "Bu iki makalenin kıyasından çıkan sonuç su götürmez bir gerçektir; yazarın cehalete başvurması ise geleneksel bağnazlık yaptığını gösterir.",
+        "Bu iki makalenin karşılaştırmasından çıkan sonuç kesinlikle su götürür bir gerçektir; yazarın cehalete başvurması ise bilgi eksikliğini kabul ettiğini gösterir.",
+        "Bu iki makalenin tasımından çıkan sonuç tamamen havada kalan bir gerçektir; yazarın cehalete başvurması ise iyi niyet ilkesidir."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variantda barcha uchala tuzoq to‘g‘ri yechilgan: ikki maqolani solishtirish = `karşılaştırma`, shubhasiz haqiqat = `su götürmez bir gerçek`, `cehalete başvurma` = dalil yo‘qligini o‘z tezisining isboti deb hisoblash xatosi.",
+      "explanationRu": "В 1-м варианте верно исправлены все три ловушки: `karşılaştırma` (сравнение), `su götürmez bir gerçek` (бесспорный факт) и точное определение `cehalete başvurma`.",
+      "explanations": [
+        "To‘g‘ri! Barcha mantiqiy atamalar va frazeologik ziddiyat benuqson tuzatilgan.",
+        "`kıyas` sillogizm ma’nosida qolib ketgan, `cehalete başvurma` esa hanuz `bağnazlık` bilan chalkashtirilgan.",
+        "`su götürür bir gerçek` o‘ziga zid (bahsli haqiqat!), `cehalete başvurma` esa bilim yetishmasligini halol tan olish emas, balki uni dalil qilib ko‘rsatish safsatasidir.",
+        "`tasım` sillogizm degani, `havada kalan bir gerçek` ziddiyatli, `cehalete başvurma` esa `iyi niyet ilkesi` emas."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_c2_28_001",
+      "lemma": "safsata",
+      "pos": "isim",
+      "uz": "safsata, mantiqiy xato (tashqaridan ishonarli ko‘rinsa-da mantiqan buzilgan dalil)",
+      "ru": "логическая ошибка, софизм, ложный довод",
+      "exampleTr": "İlk bakışta ikna edici görünen bir konuşmanın içindeki gizli safsatayı teşhis edebilmek, eleştirel okumanın en yüksek basamağıdır.",
+      "exampleUz": "Bir qarashda ishonarli ko‘rinadigan nutq ichidagi yashirin safsatani aniqlay olish tanqidiy o‘qishning eng yuksak bosqichidir.",
+      "exampleRu": "Умение распознать скрытую логическую ошибку в речи, на первый взгляд кажущейся убедительной, составляет высшую ступень критического чтения.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_002",
+      "lemma": "safsatacılık",
+      "pos": "isim",
+      "uz": "safsatabozlik, sofistika (haqiqat emas, bahsda yutish uchun mantiqiy hiylalar qo‘llash)",
+      "ru": "софистика, демагогическое крючкотворство",
+      "exampleTr": "Hakikat arayışını bir kenara bırakıp yalnızca rakibi susturmayı amaçlayan safsatacılık, kamusal aklın gelişimini sekteye uğratır.",
+      "exampleUz": "Haqiqat izlashni chetga surib faqat raqibning ovozini o‘chirishni ko‘zlaydigan safsatabozlik ijtimoiy tafakkur rivojiga to‘siq bo‘ladi.",
+      "exampleRu": "Софистика, отбрасывающая поиск истины ради одной лишь задачи заставить оппонента замолчать, тормозит развитие общественного разума.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_003",
+      "lemma": "biçimsel safsata",
+      "pos": "tamlama",
+      "uz": "formal mantiqiy xato (mazmunidan qat’i nazar xulosa chiqarish qolipining o‘zi noto‘g‘ri bo‘lishi)",
+      "ru": "формальная логическая ошибка",
+      "exampleTr": "'Yağmur yağarsa yer ıslanır; yer ıslak olduğuna göre kesin yağmur yağmıştır' çıkarımı, mantık yapısı gereği klasik bir biçimsel safsatadır.",
+      "exampleUz": "'Yomg‘ir yog‘sa yer ho‘l bo‘ladi; yer ho‘l ekan, demak albatta yomg‘ir yog‘gan' xulosasi mantiqiy tuzilishi jihatidan klassik formal xatodir.",
+      "exampleRu": "Умозаключение «если идёт дождь, земля мокрая; земля мокрая, значит точно шёл дождь» представляет собой классическую формальную логическую ошибку.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_004",
+      "lemma": "biçimsel olmayan safsata",
+      "pos": "tamlama",
+      "uz": "noformal mantiqiy xato (til noaniqligi, chalg‘itish yoki noto‘g‘ri dalil mazmunidan kelib chiqadigan xato)",
+      "ru": "неформальная логическая ошибка",
+      "exampleTr": "Gündelik tartışmalarda ve köşe yazılarında en sık karşılaşılan yanıltmalar, dil ve bağlam oyunlarına yaslanan biçimsel olmayan safsatalardır.",
+      "exampleUz": "Kundalik bahslar va publitsistik ustunlarda eng ko‘p uchraydigan chalg‘itishlar til va kontekst o‘yinlariga tayangan noformal mantiqiy xatolardir.",
+      "exampleRu": "Наиболее частые уловки в повседневных спорах и колонках — это неформальные логические ошибки, опирающиеся на игру слов и контекста.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_005",
+      "lemma": "adam karalama safsatası",
+      "pos": "tamlama",
+      "uz": "shaxsiyatga o‘tish xatosi (ad hominem — dalilni emas, uni aytgan kishini yomonlash)",
+      "ru": "переход на личности (ошибка ad hominem)",
+      "exampleTr": "Araştırmanın yöntemini tartışmak yerine araştırmacının geçmişteki bir açıklamasına saldırmak, tartışmayı saptıran açık bir adam karalama safsatasıdır.",
+      "exampleUz": "Tadqiqot metodini muhokama qilish o‘rniga tadqiqotchining o‘tmishdagi bir bayonotiga hujum qilish bahsni burib yuboruvchi ochiq ad hominem xatosidir.",
+      "exampleRu": "Нападать на прежние высказывания учёного вместо обсуждения методологии его работы — очевидная ошибка перехода на личности (ad hominem).",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_006",
+      "lemma": "korkuluk safsatası",
+      "pos": "tamlama",
+      "uz": "qo‘riqchi/somon odam xatosi (raqib fikrini buzib zaiflashtirib, so‘ng osonlikcha inkor etish)",
+      "ru": "подмена тезиса, аргумент к чучелу (соломенному человеку)",
+      "exampleTr": "Kent merkezinde araç hızını düşürme önerisini 'tüm ulaşımı yasaklamak istiyorlar' diye çarpıtmak, tipik bir korkuluk safsatası örneğidir.",
+      "exampleUz": "Shahar markazida avtomobil tezligini pasaytirish taklifini 'barcha transportni taqiqlamoqchilar' deya buzib ko‘rsatish tipik somon odam xatosidir.",
+      "exampleRu": "Искажать предложение снизить скорость в центре города фразой «они хотят запретить весь транспорт» — типичная ошибка подмены тезиса («чучело»).",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_007",
+      "lemma": "kayan zemin safsatası",
+      "pos": "tamlama",
+      "uz": "sirpanchiq qiyalik xatosi (bitta kichik qadam muqarrar falokatlar zanjirini boshlaydi deb da’vo qilish)",
+      "ru": "ошибка скользкой дорожки (наклонной плоскости)",
+      "exampleTr": "Küçük bir yönetmelik değişikliğinin ara basamaklarını kanıtlamadan 'buna izin verirsek bütün hukuk sistemi çöker' demek, kayan zemin safsatasına düşmektir.",
+      "exampleUz": "Kichik nizom o‘zgarishining oraliq bosqichlarini isbotlamasdan 'bunga yo‘l bersak butun huquq tizimi qulaydi' deyish sirpanchiq qiyalik xatosiga tushishdir.",
+      "exampleRu": "Заявлять без доказательства промежуточных звеньев, что мелкая поправка в регламент обрушит всю правовую систему, — значит совершать ошибку скользкой дорожки.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_008",
+      "lemma": "sahte ikilem",
+      "pos": "tamlama",
+      "uz": "soxta dilemma (ko‘p yechim bor paytda ataylab faqat ikki keskin tanlov qoldirish)",
+      "ru": "ложная дилемма (ложная дихотомия)",
+      "exampleTr": "'Ya sanayiyi kapatırız ya da doğayı feda ederiz' şeklindeki sahte ikilem, temiz teknoloji ve verimlilik gibi gerçekçi üçüncü seçenekleri gizler.",
+      "exampleUz": "'Yo sanoatni yopamiz, yo tabiatni qurbon qilamiz' tarzidagi soxta dilemma toza texnologiya va samaradorlik kabi real uchinchi muqobillarni yashiradi.",
+      "exampleRu": "Ложная дилемма «либо закрываем заводы, либо жертвуем природой» скрывает реальные альтернативы вроде чистых технологий и энергоэффективности.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_009",
+      "lemma": "otoriteye başvurma",
+      "pos": "tamlama",
+      "uz": "nufuzga/avtoritetga murojaat xatosi (sohaga aloqasiz mashhur shaxs fikrini mutlaq dalil qilish)",
+      "ru": "апелляция к авторитету (ошибка ad verecundiam)",
+      "exampleTr": "Ünlü bir sinema oyuncusunun tıp alanındaki görüşünü kanıt gibi sunmak, uzmanlık sınırını aşan geçersiz bir otoriteye başvurma yanılgısıdır.",
+      "exampleUz": "Mashhur kino aktyorining tibbiyot sohasidagi fikrini dalil qilib ko‘rsatish mutaxassislik chegarasidan chiquvchi noto‘g‘ri avtoritetga murojaat xatosidir.",
+      "exampleRu": "Приводить мнение известного актёра в области медицины как доказательство — несостоятельная апелляция к ложному авторитету.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_010",
+      "lemma": "çoğunluğa başvurma",
+      "pos": "tamlama",
+      "uz": "ko‘pchilik fikriga tayanish xatosi (ad populum — ko‘plar ishongani uchun haqiqat deb hisoblash)",
+      "ru": "апелляция к большинству (ошибка ad populum)",
+      "exampleTr": "Bir iddianın milyonlarca kez paylaşılması onu bilimsel açıdan doğru kılmaz; yaygınlığı hakikat ölçütü saymak, klasik bir çoğunluğa başvurma hatasıdır.",
+      "exampleUz": "Bir da’voning millionlab marta ulashilishi uni ilmiy jihatdan to‘g‘ri qilib qo‘ymaydi; keng tarqalganlikni haqiqat mezoni sanash klassik ko‘pchilikka tayanish xatosidir.",
+      "exampleRu": "Миллионы репостов не делают утверждение научно верным; принимать популярность за критерий истины — классическая апелляция к большинству.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_011",
+      "lemma": "geleneğe başvurma",
+      "pos": "tamlama",
+      "uz": "an’anaga tayanish xatosi (bir odat qadimdan borligi uchungina to‘g‘ri deb hisoblash)",
+      "ru": "апелляция к традиции",
+      "exampleTr": "'Yüz yıldır bu sistemle yürüdük, değiştirmeye gerek yok' savı, uygulamanın bugünkü verimliliğini sınamadan kabul eden bir geleneğe başvurma safsatasıdır.",
+      "exampleUz": "'Yuz yildan beri shu tizimda yurganmiz, o‘zgartirish shart emas' da’vosi amaliyotning bugungi samaradorligini tekshirmay ma’qullovchi an’anaga tayanish xatosidir.",
+      "exampleRu": "Довод «мы сто лет так делали, незачем менять» представляет собой апелляцию к традиции без проверки сегодняшней эффективности практики.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_012",
+      "lemma": "duygu sömürüsü",
+      "pos": "tamlama",
+      "uz": "hissiyotdan foydalanish/ekspluatatsiya xatosi (dalil o‘rniga achinish yo g‘azab qo‘zg‘ash)",
+      "ru": "апелляция к эмоциям, эмоциональная манипуляция",
+      "exampleTr": "Bütçe gerekçesini rakamlarla savunmak yerine dinleyiciyi gözyaşına boğmaya çalışan metin, rasyonel tartışmayı gölgeleyen açık bir duygu sömürüsü içeriyor.",
+      "exampleUz": "Byudjet asosini raqamlar bilan himoya qilish o‘rniga tinglovchida ko‘z yoshi uyg‘otishga uringan matn oqilona bahsga soya soluvchi ochiq hissiy manipulyatsiyadan iborat.",
+      "exampleRu": "Текст, пытающийся вызвать слёзы вместо расчётного обоснования бюджета, содержит откровенную эмоциональную манипуляцию, заслоняющую рациональный спор.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_013",
+      "lemma": "korkuya başvurma",
+      "pos": "tamlama",
+      "uz": "qo‘rquvga murojaat xatosi (ad metum — mantiq o‘rniga vahima orqali ko‘ndirish)",
+      "ru": "апелляция к страху (ошибка ad metum)",
+      "exampleTr": "Kanıtsız felaket senaryoları çizerek eleştirel soruları bastırmaya çalışmak, kitleleri hızla ikna etmeyi hedefleyen bir korkuya başvurma taktiğidir.",
+      "exampleUz": "Dalilsiz falokat ssenariylarini chizib tanqidiy savollarni bostirishga urinish ommani tez ko‘ndirishni ko‘zlaydigan qo‘rquvga murojaat taktikasidir.",
+      "exampleRu": "Попытка подавить критические вопросы бездоказательными сценариями катастрофы — классическая тактика апелляции к страху.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_014",
+      "lemma": "cehalete başvurma",
+      "pos": "tamlama",
+      "uz": "bilmaslikka tayanish xatosi (ad ignorantiam — inkor qilinmagani uchun rost deb da’vo qilish)",
+      "ru": "апелляция к невежеству (ошибка ad ignorantiam)",
+      "exampleTr": "'Bu maddenin zararlı olmadığı kanıtlanmadığına göre kesinlikle tehlikelidir' yargısı, kanıt yokluğunu kanıt sayan bir cehalete başvurma yanılgısıdır.",
+      "exampleUz": "'Bu moddaning zararsizligi isbotlanmagan ekan, demak u albatta xavfli' hukmi dalil yo‘qligini dalil deb hisoblovchi bilmaslikka tayanish xatosidir.",
+      "exampleRu": "Суждение «раз безвредность вещества не доказана, оно точно опасно» — ошибка апелляции к невежеству, принимающая отсутствие доказательств за доказательство.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_015",
+      "lemma": "doğaya başvurma",
+      "pos": "tamlama",
+      "uz": "tabiiylikka murojaat xatosi ('tabiiy' bo‘lgan har narsa albatta foydali yo axloqiy deb hisoblash)",
+      "ru": "апелляция к природе",
+      "exampleTr": "Doğada ölümcül zehirlerin de bulunduğu gerçeğini unutup her bitkisel karışımı zararsız ilan etmek, reklamlarda sık kullanılan bir doğaya başvurma safsatasıdır.",
+      "exampleUz": "Tabiatda halokatli zaharlar ham borligini unutib har bir o‘simlik aralashmasini zararsiz deb e’lon qilish reklamalarda ko‘p ishlatiladigan tabiiylikka murojaat xatosidir.",
+      "exampleRu": "Забывать о существовании природных ядов и объявлять любую травяную смесь безвредной — распространённая в рекламе ошибка апелляции к природе.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_016",
+      "lemma": "yeniliğe başvurma",
+      "pos": "tamlama",
+      "uz": "yangilikka murojaat xatosi (faqat eng yangi bo‘lgani uchungina eng yaxshi deb hisoblash)",
+      "ru": "апелляция к новизне",
+      "exampleTr": "Eski öğretim yönteminin verimini ölçmeden yalnızca son teknoloji ürünü olduğu için yeni uygulamayı üstün saymak, tipik bir yeniliğe başvurma yanılgısıdır.",
+      "exampleUz": "Eski o‘qitish usulining samarasini o‘lchamasdan, faqat so‘nggi texnologiya mahsuli bo‘lgani uchun yangi dasturni ustun sanash tipik yangilikka murojaat xatosidir.",
+      "exampleRu": "Считать новое приложение лучше лишь за его технологическую новизну, не измерив эффективность прежнего метода, — типичная апелляция к новизне.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_017",
+      "lemma": "sen de safsatası",
+      "pos": "tamlama",
+      "uz": "'sen ham o‘shandaysan' xatosi (tu quoque — tanqidga javoban raqibning xatosini pesh qilish)",
+      "ru": "ошибка «а ты сам» (tu quoque)",
+      "exampleTr": "Çevre kirliliği eleştirisine 'geçen yıl siz de benzer ihlaller yapmıştınız' diye karşılık vermek, mevcut hatayı haklı çıkarmayan bir sen de safsatasıdır.",
+      "exampleUz": "Ekologik ifloslanish tanqidiga 'o‘tgan yili sizlar ham shunday qoidabuzarlik qilgandingiz' deya javob berish mavjud xatoni oqlamaydigan 'sen ham' safsatasidir.",
+      "exampleRu": "Отвечать на критику загрязнения репликой «в прошлом году вы сами нарушали» — ошибка tu quoque, не отменяющая самого нарушения.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_018",
+      "lemma": "konuyu saptırma",
+      "pos": "tamlama",
+      "uz": "mavzudan chalg‘itish xatosi ('qizil seld' / red herring — e’tiborni boshqa masalaga burish)",
+      "ru": "отвлечение внимания, ложный след (red herring)",
+      "exampleTr": "İhale şeffaflığına dair somut soru sorulurken bir anda kültürel miras başarılarını anlatmaya geçmek, okurun dikkatini dağıtan bilinçli bir konuyu saptırma hamlesidir.",
+      "exampleUz": "Tender shaffofligi bo‘yicha aniq savol berilganda birdan madaniy meros yutuqlarini gapirishga o‘tib ketish o‘quvchi diqqatini chalg‘ituvchi ongli mavzuni burish usulidir.",
+      "exampleRu": "Внезапный переход к успехам в охране культуры в ответ на конкретный вопрос о прозрачности тендера — сознательный манёвр отвлечения внимания.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_019",
+      "lemma": "döngüsel akıl yürütme",
+      "pos": "tamlama",
+      "uz": "aylana fikrlash, isbotlanishi kerak bo‘lgan tezisni o‘ziga dalil qilib olish (petitio principii)",
+      "ru": "круговая аргументация, порочный круг в доказательстве",
+      "exampleTr": "'Bu yasa adildir çünkü tüm adil yasalar bu meclisten çıkar' savı, kanıtlanması gereken sonucu öncül diye kullanan açık bir döngüsel akıl yürütmedir.",
+      "exampleUz": "'Bu qonun adolatli, chunki barcha adolatli qonunlar shu parlamentdan chiqadi' da’vosi isbotlanishi kerak bo‘lgan natijani asos qilib oluvchi ochiq aylana fikrlashdir.",
+      "exampleRu": "Довод «этот закон справедлив, так как все справедливые законы принимает этот парламент» — очевидная круговая аргументация, где вывод спрятан в посылке.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_020",
+      "lemma": "sonuçtan nedene atlama",
+      "pos": "tamlama",
+      "uz": "'undan keyin — demak uning sababidan' xatosi (post hoc ergo propter hoc)",
+      "ru": "ошибка «после этого — значит вследствие этого» (post hoc)",
+      "exampleTr": "Yeni yönetici atandıktan hemen sonra satışların artmasını doğrudan ona bağlamak, mevsimsel etkenleri gözden kaçıran bir sonuçtan nedene atlama hatasıdır.",
+      "exampleUz": "Yangi rahbar tayinlangandan darhol keyin sotuvlar oshishini bevosita unga bog‘lash mavsumiy omillarni nazardan qochiruvchi post hoc xatosidir.",
+      "exampleRu": "Приписывать рост продаж сразу после назначения нового директора исключительно ему, забыв о сезонности, — ошибка post hoc.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_021",
+      "lemma": "acele genelleme",
+      "pos": "tamlama",
+      "uz": "shoshilinch umumlashtirish (yetarli bo‘lmagan 1–2 misoldan umumiy qonuniyat chiqarish)",
+      "ru": "поспешное обобщение",
+      "exampleTr": "Yalnızca iki olumsuz müşteri deneyimine bakarak bütün sektörün güvenilmez olduğunu ilan etmek, örneklemi yetersiz bir acele genellemedir.",
+      "exampleUz": "Faqat ikkita salbiy mijoz tajribasiga qarab butun tarmoqni ishonchsiz deb e’lon qilish tanlami yetarsiz shoshilinch umumlashtirishdir.",
+      "exampleRu": "Объявлять всю отрасль ненадёжной на основании двух неудачных отзывов клиентов — поспешное обобщение по нерепрезентативной выборке.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_022",
+      "lemma": "yanlış benzetme",
+      "pos": "tamlama",
+      "uz": "noto‘g‘ri analogiya (muhim jihatlari bir-biriga mos kelmaydigan ikki hodisani tenglashtirish)",
+      "ru": "ложная аналогия",
+      "exampleTr": "Merkez bankası para basma yetkisine sahip bir devletin bütçesini sıradan bir hane bütçesiyle bire bir özdeşleştirmek, iktisadi açıdan yanlış benzetmedir.",
+      "exampleUz": "Markaziy banki pul emissiyasi vakolatiga ega davlat byudjetini oddiy oila byudjeti bilan aynan tenglashtirish iqtisodiy jihatdan noto‘g‘ri analogiyadir.",
+      "exampleRu": "Буквальное приравнивание бюджета государства с собственной валютной эмиссией к семейному бюджету является экономической ложной аналогией.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_023",
+      "lemma": "kiraz toplama",
+      "pos": "tamlama",
+      "uz": "tanlab terib olish, cherri-piking (faqat o‘z tezisini tasdiqlovchi faktlarni olib, qolganini yashirish)",
+      "ru": "выборочное представление фактов (черри-пикинг)",
+      "exampleTr": "On yıllık iklim serisinden yalnızca soğuk geçen tek bir kışı seçip küresel ısınmayı inkâr etmek, veri analizinde klasik bir kiraz toplama örneğidir.",
+      "exampleUz": "O‘n yillik iqlim qatoridan faqat sovuq kelgan bitta qishni tanlab olib global isishni inkor etish ma’lumot tahlilida klassik cherri-piking namunasidir.",
+      "exampleRu": "Выбирать из десятилетнего климатического ряда одну холодную зиму ради отрицания глобального потепления — классический пример черри-пикинга.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_024",
+      "lemma": "kale direğini kaydırma",
+      "pos": "deyim",
+      "uz": "darvoza ustunini siljitish (dalil keltirilgach, bahs mezonini ataylab o‘zgartirib yanada qiyin talab qo‘yish)",
+      "ru": "сдвиг ворот (подмена критериев доказательства по ходу спора)",
+      "exampleTr": "İstenen bağımsız denetim raporu sunulunca bu kez yeni ve ölçülmesi imkânsız koşullar ileri sürmek, tartışmada açık bir kale direğini kaydırma manevrasıdır.",
+      "exampleUz": "So‘ralgan mustaqil audit hisoboti taqdim etilgach, bu safar yangi va o‘lchab bo‘lmaydigan shartlarni ilgari surish bahsda ochiq darvoza ustunini siljitish hiylasidir.",
+      "exampleRu": "Выдвигать новые невыполнимые требования сразу после предъявления запрошенного аудита — явный приём сдвига ворот в дискуссии.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_025",
+      "lemma": "gerçek İskoçyalı safsatası",
+      "pos": "tamlama",
+      "uz": "'haqiqiy shotland' safsatasi (qarshi misol chiqqanda ta’rifni keyindan o‘zgartirib istisno qilish)",
+      "ru": "ошибка «ни один истинный шотландец»",
+      "exampleTr": "Karşıt örnek gösterildiğinde 'öyleyse o gerçek bir bilim insanı değildir' diye tanımı daraltmak, savı yanlışlanamaz kılan gerçek İskoçyalı safsatasıdır.",
+      "exampleUz": "Qarshi misol keltirilganda 'unday bo‘lsa u haqiqiy olim emas' deya ta’rifni toraytirish da’voni raddiya qilib bo‘lmas holga keltiruvchi 'haqiqiy shotland' safsatasidir.",
+      "exampleRu": "Сужать определение при появлении контрпримера фразой «значит, это не настоящий учёный» — ошибка «ни один истинный шотландец», делающая тезис неопровержимым.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_026",
+      "lemma": "parçadan bütüne yanılgısı",
+      "pos": "tamlama",
+      "uz": "kompozitsiya xatosi (qismlarga xos xususiyat albatta butun tizimga ham xos deb o‘ylash)",
+      "ru": "ошибка композиции (перенос свойств части на целое)",
+      "exampleTr": "Her bir hane harcamasını kıstığında kendi bütçesini kurtarabilir; oysa bütün toplum aynı anda tüketimi durdurursa ekonomi daralır ve bunu görmemek parçadan bütüne yanılgısıdır.",
+      "exampleUz": "Har bir oila xarajatini qisqartirib o‘z byudjetini saqlashi mumkin; ammo butun jamiyat bir vaqtda iste’molni to‘xtatsa iqtisodiyot torayadi va buni ko‘rmaslik kompozitsiya xatosidir.",
+      "exampleRu": "Отдельная семья может сберечь бюджет экономией, но одновременное сжатие расходов всем обществом обрушит экономику; игнорирование этого — ошибка композиции.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_027",
+      "lemma": "bütünden parçaya yanılgısı",
+      "pos": "tamlama",
+      "uz": "bo‘linish xatosi (butun guruhga xos xususiyat har bir a’zoga ham tegishli deb hisoblash)",
+      "ru": "ошибка деления (перенос свойств целого на часть)",
+      "exampleTr": "Üniversitenin araştırma sıralamasında ilk onda yer almasından yola çıkarak her bölümünün kusursuz olduğunu ileri sürmek, bütünden parçaya yanılgısına örnektir.",
+      "exampleUz": "Universitet tadqiqot reytingida birinchi o‘ntalikda turganidan kelib chiqib uning har bir fakulteti mukammal deb da’vo qilish bo‘linish xatosiga misoldir.",
+      "exampleRu": "Утверждать, что каждая кафедра безупречна, лишь потому что университет входит в десятку рейтинга, — пример ошибки деления.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_028",
+      "lemma": "sözcük kaydırma",
+      "pos": "tamlama",
+      "uz": "ekvivokatsiya, so‘z ma’nosini siljitish (bitta atamani bir dalil ichida ikki xil ma’noda qo‘llash)",
+      "ru": "эквивокация, подмена значения слова",
+      "exampleTr": "'Yasa' sözcüğünü ilk öncülde doğa kanunu, sonuçta ise meclis kanunu anlamında kullanmak, metne sinsice yerleştirilmiş bir sözcük kaydırma hilesidir.",
+      "exampleUz": "'Qonun' so‘zini birinchi asosda tabiat qonuni, xulosada esa parlament qonuni ma’nosida ishlatish matnga ayyorona kiritilgan ekvivokatsiya hiylasidir.",
+      "exampleRu": "Использовать слово «закон» в посылке как закон природы, а в выводе как юридический акт — тонкая уловка эквивокации.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_029",
+      "lemma": "yüklü soru",
+      "pos": "tamlama",
+      "uz": "tuzoq/yuklangan savol (hali isbotlanmagan ayblovni savol ichiga oldindan singdirib yuborish)",
+      "ru": "провокационный (нагруженный) вопрос с ложной пресуппозицией",
+      "exampleTr": "'Kamu kaynaklarını israf etmeyi ne zaman bırakacaksınız?' biçimindeki yüklü soru, henüz kanıtlanmamış bir suçlamayı baştan doğru kabul ederek muhatabı köşeye sıkıştırır.",
+      "exampleUz": "'Davlat mablag‘larini isrof qilishni qachon to‘xtatasiz?' ko‘rinishidagi yuklangan savol hali isbotlanmagan ayblovni boshidanoq rost deb qabul qilib suhbatdoshni burchakka qisadi.",
+      "exampleRu": "Нагруженный вопрос «Когда вы прекратите растрачивать бюджет?» заранее вшивает недоказанное обвинение и загоняет собеседника в ловушку.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_030",
+      "lemma": "ispat yükünü tersine çevirme",
+      "pos": "tamlama",
+      "uz": "isbotlash majburiyatini teskari o‘girish (da’vogar o‘zi isbotlash o‘rniga raqibdan inkor talab qilishi)",
+      "ru": "перекладывание бремени доказывания",
+      "exampleTr": "Olağanüstü bir iddiada bulunup ardından 'yanlış olduğunu sen kanıtla' demek, hukukta da mantıkta da kabul görmeyen bir ispat yükünü tersine çevirme yanılgısıdır.",
+      "exampleUz": "Favqulodda da’vo aytib, ortidan 'noto‘g‘riligini o‘zing isbotla' deyish huquqda ham, mantiqda ham qabul qilinmaydigan isbot yukini ag‘darish xatosidir.",
+      "exampleRu": "Выдвинуть смелое утверждение и затем потребовать от оппонента доказать его ложность — недопустимое в логике и праве перекладывание бремени доказывания.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_031",
+      "lemma": "orta yol yanılgısı",
+      "pos": "tamlama",
+      "uz": "o‘rta yo‘l xatosi (haqiqat har doim ikki qarama-qarshi fikrning naq o‘rtasida yotadi deb o‘ylash)",
+      "ru": "ошибка золотой середины (ложного компромисса)",
+      "exampleTr": "Bir taraf aşının etkili olduğunu, diğer taraf tamamen sahte olduğunu söylerken 'gerçek ikisinin ortasındadır' demek, bilimsel veriyi yok sayan bir orta yol yanılgısıdır.",
+      "exampleUz": "Bir tomon vaksina samarali, boshqa tomon mutlaqo soxta deyotganda 'haqiqat ikkalasining o‘rtasida' deyish ilmiy dalilni inkor etuvchi o‘rta yo‘l xatosidir.",
+      "exampleRu": "Утверждать, что истина ровно посередине между доказанной эффективностью вакцины и её полным отрицанием, — ошибка ложного компромисса.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_032",
+      "lemma": "batık maliyet yanılgısı",
+      "pos": "tamlama",
+      "uz": "qaytmas xarajat xatosi (ilgari ko‘p mablag‘ sarflangani uchungina foydasiz loyihani davom ettirish)",
+      "ru": "ошибка невозвратных издержек",
+      "exampleTr": "Başarısızlığı kesinleşmiş bir projeye 'şimdiye dek çok para harcadık, geri dönemeyiz' diyerek ek bütçe aktarmak, tipik bir batık maliyet yanılgısıdır.",
+      "exampleUz": "Muvaffaqiyatsizligi aniq bo‘lgan loyihaga 'shu paytgacha ko‘p pul sarfladik, ortga qaytolmaymiz' deya qo‘shimcha mablag‘ ajratish tipik qaytmas xarajat xatosidir.",
+      "exampleRu": "Вливать новый бюджет в заведомо провальный проект со словами «мы уже столько потратили» — классическая ошибка невозвратных издержек.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_033",
+      "lemma": "hayatta kalma yanlılığı",
+      "pos": "tamlama",
+      "uz": "omon qolganlar xatosi (faqat muvaffaqiyat qozonganlarga qarab, yutqazgan ko‘pchilikni hisobga olmaslik)",
+      "ru": "систематическая ошибка выжившего",
+      "exampleTr": "Üniversiteyi bırakıp milyarder olan üç girişimciye bakarak eğitimi gereksiz ilan etmek, batan binlerce girişimi görmeyen ağır bir hayatta kalma yanlılığıdır.",
+      "exampleUz": "Universitetni tashlab milliarder bo‘lgan uch tadbirkorga qarab ta’limni keraksiz deb e’lon qilish kasodga uchragan minglab urinishlarni ko‘rmaydigan og‘ir omon qolganlar xatosidir.",
+      "exampleRu": "Объявлять учёбу лишней по примеру трёх миллиардеров без диплома, не замечая тысяч разорившихся, — грубая систематическая ошибка выжившего.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_034",
+      "lemma": "saman adam kurmak",
+      "pos": "deyim",
+      "uz": "somon odam yasamoq (raqibning asl so‘zini buzib, oson yengiladigan karikatura yasash)",
+      "ru": "строить соломенное чучело (искажать тезис оппонента)",
+      "exampleTr": "Eleştiriye yanıt vermek yerine yazarın hiç savunmadığı aşırı bir görüşü ona yükleyerek saman adam kurmak, tartışmanın dürüstlüğünü zedeler.",
+      "exampleUz": "Tanqidga javob berish o‘rniga muallif hech qachon himoya qilmagan keskin fikrni unga yuklab somon odam yasash bahsning halolligiga putur yetkazadi.",
+      "exampleRu": "Приписывать автору крайнюю позицию, которой он не занимал, строя соломенное чучело вместо ответа по существу, подрывает честность дискуссии.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_035",
+      "lemma": "çelik adam yöntemi",
+      "pos": "tamlama",
+      "uz": "po‘lat odam usuli (stilmenning — raqib dalilining eng kuchli va mukammal shaklini olib bahslashish)",
+      "ru": "метод «стального человека» (стилменнинг)",
+      "exampleTr": "Karşıt görüşü en zayıf hâliyle alaya almak yerine en güçlü biçimini kurup yanıtlayan çelik adam yöntemi, entelektüel olgunluğun başlıca ölçütüdür.",
+      "exampleUz": "Qarshi fikrni eng zaif shaklida masxara qilish o‘rniga uning eng kuchli ko‘rinishini tiklab javob beradigan po‘lat odam usuli intellektual yetuklikning asosiy mezonidir.",
+      "exampleRu": "Метод «стального человека», при котором отвечают на самую сильную версию аргумента оппонента вместо осмеяния слабой, служит мерилом интеллектуальной зрелости.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_036",
+      "lemma": "iyi niyet ilkesi",
+      "pos": "tamlama",
+      "uz": "xayrixoh talqin tamoyili (falsafada raqib matnini eng mantiqli va izchil ma’nosida tushunish qoidasi)",
+      "ru": "принцип милосердия (благожелательного толкования)",
+      "exampleTr": "Felsefi çözümlemede iyi niyet ilkesi, bir metni eleştirmeden önce muğlak cümlelerini yazarına en tutarlı ve makul anlamı verecek biçimde yorumlamayı gerektirir.",
+      "exampleUz": "Falsafiy tahlilda xayrixoh talqin tamoyili matnni tanqid qilishdan oldin uning noaniq jumlalarini muallifga eng izchil va ma’qul ma’no beradigan tarzda o‘qishni talab qiladi.",
+      "exampleRu": "Принцип милосердия в философском анализе требует перед критикой толковать неясные фразы текста в наиболее связном и разумном для автора смысле.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_037",
+      "lemma": "demagoji",
+      "pos": "isim",
+      "uz": "demagogiya (keng ommaning hissiyotlari va xurofotlarini qo‘zg‘ab chalg‘ituvchi nutq)",
+      "ru": "демагогия",
+      "exampleTr": "Veri ve bütçe gerçekleri yerine yüksek perdeden hamasete yaslanan demagoji, kısa vadede alkış toplasa da yapısal sorunların hiçbirini çözmez.",
+      "exampleUz": "Dalil va byudjet haqiqatlari o‘rniga balandparvoz shiorbozlikka tayanadigan demagogiya qisqa muddatda qarsak yig‘sa-da, tizimli muammolarning birortasini hal qilmaydi.",
+      "exampleRu": "Демагогия, опирающаяся на громкий пафос вместо фактов и бюджетных расчётов, собирает аплодисменты в моменте, но не решает ни одной системной проблемы.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_038",
+      "lemma": "demagog",
+      "pos": "isim",
+      "uz": "demagog, hissiy manipulyatsiya bilan ommani aldaydigan notiq",
+      "ru": "демагог",
+      "exampleTr": "Usta bir demagog, karmaşık ekonomik krizlere tek bir günah keçisi göstererek kitlelerin eleştirel sorgulama refleksini ustaca uyutur.",
+      "exampleUz": "Mohir demagog murakkab iqtisodiy inqirozlarga yagona aybdor ko‘rsatib, ommaning tanqidiy savol berish refleksini ustalik bilan uxlatib qo‘yadi.",
+      "exampleRu": "Искусный демагог, указывая единственного виновника сложных экономических кризисов, умело усыпляет критический рефлекс аудитории.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_039",
+      "lemma": "mugalatacı",
+      "pos": "isim",
+      "uz": "safsataboz, so‘z o‘yini bilan haqiqatni chalg‘ituvchi bahschi",
+      "ru": "софист, крючкотвор, словоблуд",
+      "exampleTr": "Tartışmayı terim oyunlarına boğup asıl soruyu görünmez kılan mugalatacı tavır, akademik seminerlerde hızla teşhis edilip etkisizleştirilir.",
+      "exampleUz": "Bahsni atama o‘yinlariga ko‘mib asosiy savolni ko‘rinmas qilib qo‘yuvchi safsatabozona tutum akademik seminarlarda tez aniqlanib zararsizlantiriladi.",
+      "exampleRu": "Софистическая манера топить спор в словесных увёртках, скрывая главный вопрос, на научных семинарах быстро распознаётся и нейтрализуется.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_040",
+      "lemma": "mugalata",
+      "pos": "isim",
+      "uz": "mug‘olata, aldovchi so‘z o‘yini va chalg‘ituvchi sofistika",
+      "ru": "софизм, словесная казуистика, пустословие",
+      "exampleTr": "Okur, metindeki süslü retoriği soyduğunda bütün savunmanın tek bir somut kanıt içermeyen kuru bir mugalatadan ibaret olduğunu gördü.",
+      "exampleUz": "O‘quvchi matndagi jimjimador ritorikani yechib tashlagach, butun himoya birorta aniq dalilsiz quruq mug‘olatadan iborat ekanini ko‘rdi.",
+      "exampleRu": "Сняв с текста слой пышной риторики, читатель обнаружил, что вся защита сводится к пустой казуистике без единого твёрдого факта.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_041",
+      "lemma": "laf cambazlığı",
+      "pos": "tamlama",
+      "uz": "so‘z o‘yinbozligi, ayyorona nutqiy qochirimlar",
+      "ru": "словесная эквилибристика, жонглирование словами",
+      "exampleTr": "Sözleşmedeki açık ihlali yeni tanımlarla gizlemeye çalışan bu laf cambazlığı, yargıçların keskin soruları karşısında birkaç dakikada çöktü.",
+      "exampleUz": "Shartnomadagi ochiq qoidabuzarlikni yangi ta’riflar bilan yashirishga uringan bu so‘z o‘yinbozligi sudyalarning o‘tkir savollari oldida bir necha daqiqada quladi.",
+      "exampleRu": "Эта словесная эквилибристика, пытавшаяся прикрыть прямое нарушение контракта новыми определениями, рухнула за пару минут под вопросами судей.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_042",
+      "lemma": "laf kalabalığı",
+      "pos": "tamlama",
+      "uz": "ko‘p gapirib mohiyatni ko‘mib yuborish, quruq so‘z uyumi",
+      "ru": "словоблудие, нагромождение пустых фраз",
+      "exampleTr": "Sayfalar dolusu laf kalabalığı arasına gizlenen tek zayıf öncül, argüman haritası çıkarıldığında bütün açıklığıyla ortaya serildi.",
+      "exampleUz": "Sahifalab quruq so‘z uyumi orasiga yashiringan yagona zaif asos dalillar xaritasi chizilganda butun ochiqligi bilan ko‘rinib qoldi.",
+      "exampleRu": "Единственная слабая посылка, спрятанная за страницами словоблудия, обнажилась во всей очевидности при составлении карты аргументов.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_043",
+      "lemma": "göz boyacılık",
+      "pos": "isim",
+      "uz": "ko‘zbo‘yamachilik, tashqi yaltiroqlik bilan chalg‘itish",
+      "ru": "очковтирательство, пускание пыли в глаза",
+      "exampleTr": "Temel soruna dokunmadan yalnızca grafiklerin ölçeğini değiştirip başarı tablosu çizmek, veri sunumunda kabul edilemez bir göz boyacılıktır.",
+      "exampleUz": "Asosiy muammoga tegmay, faqat grafiklar masshtabini o‘zgartirib muvaffaqiyat manzarasini chizish ma’lumot taqdimotida yo‘l qo‘yib bo‘lmas ko‘zbo‘yamachilikdir.",
+      "exampleRu": "Менять масштаб осей на графиках ради красивой картины успехов, не решая самой проблемы, — недопустимое очковтирательство в подаче данных.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_044",
+      "lemma": "geçersiz çıkarım",
+      "pos": "tamlama",
+      "uz": "noo‘rin/yaroqsiz xulosa (asoslardan mantiqan kelib chiqmaydigan natija)",
+      "ru": "невалидное (неправомерное) умозаключение",
+      "exampleTr": "Öncüllerin her biri tek başına doğru olsa bile aralarındaki bağ sonucu zorunlu kılmıyorsa ortada mantıksal olarak geçersiz bir çıkarım vardır.",
+      "exampleUz": "Asoslarning har biri alohida rost bo‘lsa ham, ular o‘rtasidagi bog‘liqlik xulosani muqarrar qilmasa, mantiqan yaroqsiz xulosa yuzaga keladi.",
+      "exampleRu": "Даже если каждая посылка по отдельности истинна, отсутствие логической необходимости между ними и выводом делает умозаключение невалидным.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_045",
+      "lemma": "geçerli çıkarım",
+      "pos": "tamlama",
+      "uz": "mantiqan yaroqli/to‘g‘ri xulosa (asoslar rost bo‘lganda xulosa albatta rost bo‘ladigan tuzilma)",
+      "ru": "валидное (логически правильное) умозаключение",
+      "exampleTr": "Mantık dersinde öğrencilere, geçerli çıkarımın öncüllerin doğruluğundan ziyade sonuçla kurulan biçimsel zorunluluk ilişkisiyle ilgili olduğu öğretilir.",
+      "exampleUz": "Mantiq darsida talabalarga yaroqli xulosa asoslarning rostligidan ko‘ra xulosa bilan qurilgan formal zaruriyat aloqasiga bog‘liqligi o‘rgatiladi.",
+      "exampleRu": "На занятиях по логике поясняют, что валидность умозаключения определяется формальной необходимостью следования вывода, а не самой по себе истинностью посылок.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_046",
+      "lemma": "sağlam argüman",
+      "pos": "tamlama",
+      "uz": "mustahkam va asosli argument (ham mantiqan to‘g‘ri, ham barcha asoslari haqiqatga mos dalil)",
+      "ru": "обоснованный (безупречный) аргумент",
+      "exampleTr": "Yalnızca biçimsel geçerlilik yetmez; bir tezin akademik jüriden geçebilmesi için tüm öncülleri olgularla doğrulanan sağlam bir argümana dönüşmesi gerekir.",
+      "exampleUz": "Faqat shakliy to‘g‘rilik yetmaydi; tezis akademik hay’atdan o‘tishi uchun barcha asoslari faktlar bilan tasdiqlangan mustahkam argumentga aylanishi kerak.",
+      "exampleRu": "Одной формальной правильности мало: чтобы тезис выдержал академическую защиту, он должен стать обоснованным аргументом с истинными посылками.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_047",
+      "lemma": "çürük argüman",
+      "pos": "tamlama",
+      "uz": "chirik/zaif dalil (ilk jiddiy sinovda qulab tushadigan asossiz argument)",
+      "ru": "несостоятельный (шаткий) аргумент",
+      "exampleTr": "Yüksek sesle yinelenen bu çürük argüman, karşıt örnekler ve tarihsel veriler masaya konulduğu anda ikna ediciliğini büsbütün yitirdi.",
+      "exampleUz": "Baland ovozda takrorlangan bu zaif dalil qarshi misollar va tarixiy ma’lumotlar stolga qo‘yilgan zahoti ishonarliligini butunlay yo‘qotdi.",
+      "exampleRu": "Этот шаткий аргумент, повторяемый громким тоном, мгновенно утратил убедительность, как только на стол легли контрпримеры и исторические данные.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_048",
+      "lemma": "temelsiz sav",
+      "pos": "tamlama",
+      "uz": "asossiz tezis, poydevorsiz da’vo",
+      "ru": "беспочвенный тезис",
+      "exampleTr": "Hakem raporu, makalenin sonuç bölümünde yer alan genellemenin bulgularla desteklenmeyen temelsiz bir sav olduğunu açıkça belirtti.",
+      "exampleUz": "Taqriz hisoboti maqolaning xulosa qismidagi umumlashtirish natijalar bilan quvvatlanmagan asossiz tezis ekanini ochiq qayd etdi.",
+      "exampleRu": "Рецензент прямо указал, что обобщение в заключении статьи является беспочвенным тезисом, не подкреплённым полученными данными.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_049",
+      "lemma": "dayanaksız iddia",
+      "pos": "tamlama",
+      "uz": "dalilsiz iddao, isbotsiz ayblov",
+      "ru": "голословное утверждение",
+      "exampleTr": "Belgeye ya da doğrulanabilir tanıklığa yaslanmayan her dayanaksız iddia, kamusal tartışmayı bilgi paylaşımından dedikodu düzeyine çeker.",
+      "exampleUz": "Hujjatga yoki tekshiriladigan guvohlikka tayanmaydigan har qanday dalilsiz iddao ommaviy munozarani bilim almashinuvidan mish-mish darajasiga tushiradi.",
+      "exampleRu": "Любое голословное утверждение без документа или проверяемого свидетельства опускает публичную дискуссию до уровня слухов.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_050",
+      "lemma": "örtük öncül",
+      "pos": "tamlama",
+      "uz": "yashirin/implied asos (gapda ochiq aytilmagan, ammo xulosa unga tayanib turgan faraz)",
+      "ru": "скрытая (подразумеваемая) посылка",
+      "exampleTr": "Çok katmanlı bir köşe yazısındaki hatayı yakalamanın ilk adımı, yazarın dile getirmeden varsaydığı örtük öncülü açık cümleye dökmektir.",
+      "exampleUz": "Ko‘p qatlamli publitsistik maqoladagi xatoni tutishning birinchi qadami muallif tilga olmay nazarda tutgan yashirin asosni ochiq jumlaga aylantirishdir.",
+      "exampleRu": "Первый шаг к выявлению ошибки в многослойной статье — сформулировать в явном виде скрытую посылку, которую автор подразумевает без проговаривания.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_051",
+      "lemma": "eksik kıyas",
+      "pos": "tamlama",
+      "uz": "entimema, to‘liqsiz sillogizm (asoslaridan biri tushirib qoldirilgan mantiqiy xulosa)",
+      "ru": "энтимема (сокращённый силлогизм)",
+      "exampleTr": "Retorikte sık kullanılan eksik kıyas, bir öncülü dinleyicinin zihnine bırakarak gizli varsayımın sorgulanmadan geçmesini kolaylaştırabilir.",
+      "exampleUz": "Ritorikada ko‘p ishlatiladigan entimema asoslardan birini tinglovchi ongiga qoldirib, yashirin farazning savolsiz qabul qilinishini osonlashtirishi mumkin.",
+      "exampleRu": "Часто применяемая в риторике энтимема оставляет одну из посылок в уме слушателя, облегчая незаметное протаскивание спорного допущения.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_052",
+      "lemma": "tasım",
+      "pos": "isim",
+      "uz": "sillogizm (ikki asosdan uchinchi zaruriy xulosa chiqaruvchi mantiqiy shakl)",
+      "ru": "силлогизм",
+      "exampleTr": "Aristoteles mantığının omurgasını oluşturan tasım, orta terimin her iki öncülde aynı kapsamla kullanılmaması hâlinde anında geçerliliğini yitirir.",
+      "exampleUz": "Arastu mantig‘ining umurtqasini tashkil etuvchi sillogizm o‘rta atama har ikki asosda bir xil hajmda qo‘llanmagan taqdirda darhol yaroqliligini yo‘qotadi.",
+      "exampleRu": "Силлогизм, составляющий стержень аристотелевской логики, мгновенно теряет валидность, если средний термин используется в посылках в разном объёме.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_053",
+      "lemma": "büyük önerme",
+      "pos": "tamlama",
+      "uz": "katta asos (sillogizmdagi umumiy qoidani ifodalovchi birinchi mulohaza)",
+      "ru": "большая посылка (силлогизма)",
+      "exampleTr": "Kıyasın ilk basamağı olan büyük önerme yanlış bir genellemeye dayanıyorsa çıkarım biçimsel olarak kusursuz görünse bile sonuç güvenilir olamaz.",
+      "exampleUz": "Sillogizmning birinchi bosqichi bo‘lgan katta asos noto‘g‘ri umumlashtirishga tayansa, xulosa shaklan mukammal ko‘rinsa ham natija ishonchli bo‘lolmaydi.",
+      "exampleRu": "Если большая посылка, открывающая силлогизм, опирается на ложное обобщение, вывод не может быть надёжным даже при безупречной форме.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_054",
+      "lemma": "küçük önerme",
+      "pos": "tamlama",
+      "uz": "kichik asos (sillogizmdagi xususiy holatni umumiy qoidaga bog‘lovchi ikkinchi mulohaza)",
+      "ru": "меньшая посылка (силлогизма)",
+      "exampleTr": "Hukuki muhakemede genel yasa maddesi büyük önermeyi, somut davanın belgelenmiş olguları ise küçük önermeyi oluşturur.",
+      "exampleUz": "Huquqiy fikrlashda umumiy qonun moddasi katta asosni, aniq ishning hujjatlashtirilgan faktlari esa kichik asosni tashkil etadi.",
+      "exampleRu": "В юридическом рассуждении общая норма закона выступает большой посылкой, а установленные факты конкретного дела — меньшей посылкой.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_055",
+      "lemma": "sonuç önermesi",
+      "pos": "tamlama",
+      "uz": "xulosa mulohazasi (asoslardan keltirib chiqarilgan yakuniy hukm)",
+      "ru": "заключение (выводное суждение)",
+      "exampleTr": "Paragrafın başında ilan edilen sonuç önermesi, takip eden cümlelerdeki verilerin kapsamını açıkça aştığı için eleştirmenlerce geçersiz bulundu.",
+      "exampleUz": "Abzas boshida e’lon qilingan xulosa mulohazasi keyingi gaplardagi ma’lumotlar doirasidan ochiqchasiga chiqib ketgani uchun tanqidchilar tomonidan yaroqsiz topildi.",
+      "exampleRu": "Выводное суждение, заявленное в начале абзаца, было признано критиками несостоятельным, поскольку выходило далеко за рамки последующих данных.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_056",
+      "lemma": "çelişmezlik ilkesi",
+      "pos": "tamlama",
+      "uz": "ziddiyatsizlik qonuni (bir narsa bir vaqtda ham rost, ham yolg‘on bo‘la olmasligi tamoyili)",
+      "ru": "закон непротиворечия",
+      "exampleTr": "Aynı metinde bir politikayı hem 'tamamen başarısız' hem de 'bölgeye model olacak başarıda' nitelemek, temel çelişmezlik ilkesini doğrudan ihlal eder.",
+      "exampleUz": "Bir matnning o‘zida bitta siyosatni ham 'mutlaqo muvaffaqiyatsiz', ham 'mintaqaga namuna bo‘ladigan darajada muvaffaqiyatli' deb ta’riflash asosiy ziddiyatsizlik qonunini bevosita buzadi.",
+      "exampleRu": "Называть одну и ту же политику в одном тексте одновременно «полным провалом» и «образцовым успехом» прямо нарушает закон непротиворечия.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_057",
+      "lemma": "üçüncü hâlin imkânsızlığı",
+      "pos": "tamlama",
+      "uz": "uchinchisini istisno qonuni (ikki zid hukmdan biri albatta rost bo‘lishi haqidagi klassik mantiq qonuni)",
+      "ru": "закон исключённого третьего",
+      "exampleTr": "Klasik mantıktaki üçüncü hâlin imkânsızlığı ilkesi matematik ispatlarda güçlü bir araçtır ama gri alanlar içeren toplumsal konularda yanlış kullanıldığında sahte ikilem doğurur.",
+      "exampleUz": "Klassik mantiqdagi uchinchisini istisno qonuni matematik isbotlarda kuchli vosita, ammo oraliq holatlarga boy ijtimoiy mavzularda noto‘g‘ri qo‘llanganda soxta dilemma tug‘diradi.",
+      "exampleRu": "Закон исключённого третьего силён в математических доказательствах, но при неуместном переносе на сложные социальные темы порождает ложные дилеммы.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_058",
+      "lemma": "özdeşlik ilkesi",
+      "pos": "tamlama",
+      "uz": "ayniyat qonuni (bahs davomida tushuncha o‘z ma’nosiga aynan sodiq qolishi sharti)",
+      "ru": "закон тождества",
+      "exampleTr": "Tartışma boyunca aynı kavramı sabit bir tanımla kullanmayı gerektiren özdeşlik ilkesi bozulduğunda taraflar aynı sözcüğü söyleyip farklı gerçeklerden söz eder hâle gelir.",
+      "exampleUz": "Bahs davomida bitta tushunchani barqaror ta’rifda qo‘llashni talab qiluvchi ayniyat qonuni buzilganda tomonlar bir xil so‘zni aytib boshqa-boshqa voqelikdan gapirib qoladilar.",
+      "exampleRu": "При нарушении закона тождества, требующего постоянства значения понятия в споре, стороны произносят одно и то же слово, говоря о разных вещах.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_059",
+      "lemma": "yeter sebep ilkesi",
+      "pos": "tamlama",
+      "uz": "yetarli asos qonuni (har bir rost hukm ishonchli va yetarli dalil bilan asoslanishi sharti)",
+      "ru": "закон достаточного основания",
+      "exampleTr": "Bilimsel akıl yürütmenin temeli olan yeter sebep ilkesi, hiçbir iddianın yalnızca otoriteye ya da sezgiye dayanılarak doğru kabul edilemeyeceğini bildirir.",
+      "exampleUz": "Ilmiy tafakkurning poydevori bo‘lgan yetarli asos qonuni hech bir da’vo faqat nufuzga yoki sezgiga tayanib haqiqat deb qabul qilinmasligini uqtiradi.",
+      "exampleRu": "Закон достаточного основания, лежащий в фундаменте научного мышления, гласит, что ни один тезис нельзя принимать за истину лишь по авторитету или интуиции.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_060",
+      "lemma": "saçmaya indirgeme",
+      "pos": "tamlama",
+      "uz": "bema’nilikka keltirish (reductio ad absurdum — bir farazni oxirigacha olib borib ziddiyatini isbotlash)",
+      "ru": "доведение до абсурда (reductio ad absurdum)",
+      "exampleTr": "Konuşmacı, rakibin önerisini mantıksal sonuçlarına dek izleyip çelişkisini sergileyen zarif bir saçmaya indirgeme yöntemiyle savı etkisiz kıldı.",
+      "exampleUz": "Notiq raqib taklifini mantiqiy oqibatlarigacha olib borib ziddiyatini ko‘rsatadigan nafis bema’nilikka keltirish usuli bilan da’voni puchga chiqardi.",
+      "exampleRu": "Проследив предложение оппонента до его логических последствий и показав противоречие, оратор опроверг тезис изящным доведением до абсурда.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_061",
+      "lemma": "karşıt örnek",
+      "pos": "tamlama",
+      "uz": "qarshi misol, kontrmisol (umumiy da’voni bitta aniq fakt bilan inkor etuvchi namuna)",
+      "ru": "контрпример",
+      "exampleTr": "'Tüm ada ekonomileri dışa kapalıdır' şeklindeki keskin genellemeyi çürütmek için tek bir belgeli karşıt örnek göstermek mantıken yeterlidir.",
+      "exampleUz": "'Barcha orol iqtisodiyotlari tashqi dunyoga yopiq' kabi keskin umumlashtirishni rad etish uchun bitta hujjatli qarshi misol keltirish mantiqan kifoya.",
+      "exampleRu": "Чтобы опровергнуть категоричное обобщение «все островные экономики закрыты», логически достаточно привести один документальный контрпример.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_062",
+      "lemma": "mantıksal sıçrama",
+      "pos": "tamlama",
+      "uz": "mantiqiy sakrash (non sequitur — dalillar va yakuniy xulosa orasidagi uzilish)",
+      "ru": "логический скачок (non sequitur)",
+      "exampleTr": "Raporda veri setinin küçük olduğu belirtildikten sonra kesin bir ulusal politika önerisine geçilmesi, ciddi bir mantıksal sıçrama olarak eleştirildi.",
+      "exampleUz": "Hisobotda ma’lumotlar to‘plami kichikligi qayd etilgach, darhol qat’iy milliy siyosat taklifiga o‘tilishi jiddiy mantiqiy sakrash sifatida tanqid qilindi.",
+      "exampleRu": "Переход в отчёте от признания малой выборки сразу к категорическим общенациональным рекомендациям подвергся критике как серьёзный логический скачок.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_063",
+      "lemma": "bağlantısız sonuç",
+      "pos": "tamlama",
+      "uz": "bog‘lanmagan xulosa (oldingi asoslardan hech qanday tarzda kelib chiqmaydigan yakun)",
+      "ru": "не вытекающий из посылок вывод",
+      "exampleTr": "Uzun bir tarihî özetin ardından hiçbir köprü kurulmadan ekonomik yaptırım savunusuna bağlanan paragraf, tipik bir bağlantısız sonuç örneği sergiliyor.",
+      "exampleUz": "Uzun tarixiy sharhdan so‘ng hech bir mantiqiy ko‘priksiz iqtisodiy sanksiya himoyasiga o‘tib ketgan abzas tipik bog‘lanmagan xulosa namunasini ko‘rsatadi.",
+      "exampleRu": "Абзац, который после длинного исторического обзора без всякой связки переходит к защите санкций, демонстрирует классический не вытекающий из посылок вывод.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_064",
+      "lemma": "kavram kaydırması",
+      "pos": "tamlama",
+      "uz": "tushuncha siljitish (bahs jarayonida tayanch atamaning chegarasini sezdirmay o‘zgartirish)",
+      "ru": "подмена (дрейф) понятия",
+      "exampleTr": "Metnin başında 'eleştiri' diye adlandırılan tutumu sonuç bölümünde 'yıkıcılık' şeklinde yeniden etiketlemek, okuru yönlendiren sinsi bir kavram kaydırmasıdır.",
+      "exampleUz": "Matn boshida 'tanqid' deb atalgan pozitsiyani xulosa qismida 'buzg‘unchilik' deya qayta nomlash o‘quvchini chalg‘ituvchi ayyorona tushuncha siljitishdir.",
+      "exampleRu": "Переименовать позицию, названную в начале «критикой», в «подрывную деятельность» в финале — скрытая подмена понятия ради манипуляции читателем.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_065",
+      "lemma": "yanlı çerçeveleme",
+      "pos": "tamlama",
+      "uz": "tarafdorona ramkalash (bir faktga ataylab yukli so‘zlar bilan oldindan baho singdirish)",
+      "ru": "предвзятое фреймирование (подача)",
+      "exampleTr": "Aynı kamu harcamasını bir yerde 'geleceğe yatırım', başka bir yerde 'savurganlık yükü' diye sunan yanlı çerçeveleme, okurun kararını daha veri okunmadan etkiler.",
+      "exampleUz": "Bir xil davlat xarajatini bir joyda 'kelajakka sarmoya', boshqa joyda 'isrof yuki' deb beruvchi tarafdorona ramkalash o‘quvchi qaroriga dalillar o‘qilmasidanoq ta’sir o‘tkazadi.",
+      "exampleRu": "Предвзятое фреймирование, подающее одну и ту же бюджетную статью то как «инвестицию в будущее», то как «расточительство», влияет на читателя ещё до фактов.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_066",
+      "lemma": "seçici alıntı",
+      "pos": "tamlama",
+      "uz": "tanlab olingan iqtibos (manbaning umumiy fikriga zid keladigan qisqa parchani kesib olish)",
+      "ru": "выборочное (вырванное) цитирование",
+      "exampleTr": "Yazarın yalnızca ara cümlesini alıp ardından gelen karşıt çekinceyi gizleyen seçici alıntı, akademik dürüstlük ve eleştirel okuma ilkelerine aykırıdır.",
+      "exampleUz": "Muallifning faqat oraliq jumlasini olib, ortidan keladigan e’tirozli shartni yashiradigan tanlab olingan iqtibos akademik halollik va tanqidiy o‘qish tamoyillariga ziddir.",
+      "exampleRu": "Выборочное цитирование одной вводной фразы автора с сокрытием следующей за ней оговорки противоречит академической честности и критическому чтению.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_067",
+      "lemma": "bağlamından koparmak",
+      "pos": "fiil",
+      "uz": "kontekstdan uzib olmoq (iborani asl muhitidan ayirib teskari ma’no yuklamoq)",
+      "ru": "вырвать из контекста",
+      "exampleTr": "Tarihsel bir raporun tek bir satırını bağlamından koparıp bugünkü bir polemiğe malzeme yapmak, gerçeği açığa çıkarmak değil, çarpıtmaktır.",
+      "exampleUz": "Tarixiy hisobotning yagona satrini kontekstidan uzib olib bugungi polemikaga qurol qilish haqiqatni ochish emas, balki buzib ko‘rsatishdir.",
+      "exampleRu": "Вырывать одну строку исторического отчёта из контекста ради сегодняшней полемики означает не раскрывать истину, а искажать её.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_068",
+      "lemma": "tutarsızlığı açığa çıkarmak",
+      "pos": "fiil",
+      "uz": "izchilsizlik va ziddiyatni fosh etmoq",
+      "ru": "вскрыть (разоблачить) противоречивость",
+      "exampleTr": "Eleştirel okurun görevi öfkelenmek değil, metnin birinci ve beşinci paragrafındaki gizli tutarsızlığı soğukkanlı biçimde açığa çıkarmaktır.",
+      "exampleUz": "Tanqidiy o‘quvchining vazifasi g‘azablanish emas, balki matnning birinchi va beshinchi abzasidagi yashirin ziddiyatni bosiqlik bilan fosh etishdir.",
+      "exampleRu": "Задача критического читателя — не возмущаться, а хладнокровно вскрыть скрытое противоречие между первым и пятым абзацами текста.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_069",
+      "lemma": "maskeyi düşürmek",
+      "pos": "deyim",
+      "uz": "niqobini yechmoq (yaltiroq ritorika ortidagi asl manipulyatsiyani fosh etmoq)",
+      "ru": "сорвать маску (разоблачить риторическую уловку)",
+      "exampleTr": "Bilimsel terimlerle süslenmiş reklam metnindeki sahte korelasyonu belgelerle göstermek, yanıltıcı kampanyanın maskesini bir çırpıda düşürdü.",
+      "exampleUz": "Ilmiy atamalar bilan bezatilgan reklama matnidagi soxta korrelyatsiyani dalillar bilan ko‘rsatish chalg‘ituvchi kampaniyaning niqobini bir zarbada yechib tashladi.",
+      "exampleRu": "Документальное разоблачение ложной корреляции в рекламе, прикрытой научными терминами, мгновенно сорвало маску с вводящей в заблуждение кампании.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_070",
+      "lemma": "ipliğini pazara çıkarmak",
+      "pos": "deyim",
+      "uz": "sir-asrorini/qallobligini elga oshkor qilmoq, misini chiqarmoq",
+      "ru": "вывести на чистую воду, разоблачить перед всеми",
+      "exampleTr": "Bağımsız doğrulama ekibi, uydurma istatistiklerle kamuoyunu yönlendiren raporun bütün tutarsızlıklarını sıralayarak ipliğini pazara çıkardı.",
+      "exampleUz": "Mustaqil tekshiruv jamoasi to‘qima statistikalar bilan jamoatchilikni chalg‘itayotgan hisobotning barcha ziddiyatlarini fosh etib uning misini chiqardi.",
+      "exampleRu": "Независимые фактчекеры перечислили все подтасовки в отчёте с выдуманной статистикой и вывели его авторов на чистую воду.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_071",
+      "lemma": "havada kalmak",
+      "pos": "deyim",
+      "uz": "havoda muallaq qolmoq (dalilsiz va asoslanmay qolib ishonchsiz ko‘rinmoq)",
+      "ru": "повиснуть в воздухе, остаться бездоказательным",
+      "exampleTr": "Yazarın iddialı giriş cümlesi, gövde paragraflarında tek bir karşılaştırmalı veriyle beslenmediği için ne yazık ki tamamen havada kaldı.",
+      "exampleUz": "Muallifning da’vodor kirish jumlasi asosiy abzaslarda birorta qiyosiy dalil bilan quvvatlanmagani bois afsuski mutlaqo havoda muallaq qoldi.",
+      "exampleRu": "Громкий вводный тезис автора, к сожалению, полностью повис в воздухе, поскольку в основной части не нашлось ни одного сравнительного факта.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_072",
+      "lemma": "su götürmez",
+      "pos": "sıfat",
+      "uz": "shubhasiz, bahsga o‘rin qoldirmaydigan, suv o‘tmas darajada mustahkam",
+      "ru": "неоспоримый, бесспорный, железобетонный",
+      "exampleTr": "Üç bağımsız laboratuvarın aynı sonuçları tekrarlaması, deney bulgularına tartışma kabul etmeyen su götürmez bir kesinlik kazandırdı.",
+      "exampleUz": "Uchta mustaqil laboratoriyaning bir xil natijalarni takrorlashi tajriba xulosalariga bahsga o‘rin qoldirmaydigan shubhasiz aniqlik berdi.",
+      "exampleRu": "Воспроизведение тех же результатов тремя независимыми лабораториями придало выводам эксперимента бесспорную достоверность.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_073",
+      "lemma": "su götürür",
+      "pos": "sıfat",
+      "uz": "bahsli, shubhali, zaif nuqtalari bor",
+      "ru": "спорный, сомнительный, допускающий возражения",
+      "exampleTr": "Raporun yöntem kısmı hayli titiz hazırlanmış olsa da gelecek beş yıla dair iyimser tahminleri hâlâ ciddi biçimde su götürür görünüyor.",
+      "exampleUz": "Hisobotning metod qismi ancha sinchkov tayyorlangan bo‘lsa-da, kelgusi besh yilga oid nekbin taxminlari hanuz jiddiy bahsli ko‘rinmoqda.",
+      "exampleRu": "Хотя методологическая часть отчёта выполнена тщательно, оптимистичные прогнозы на ближайшие пять лет всё ещё выглядят весьма спорными.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_074",
+      "lemma": "argüman haritası",
+      "pos": "tamlama",
+      "uz": "argumentlar xaritasi (matndagi asoslar, kichik da’volar va e’tirozlarning vizual mantiqiy chizmasi)",
+      "ru": "карта аргументов",
+      "exampleTr": "Uzun bir polemik makalenin argüman haritasını çıkarmak, hangi öncülün ana tezi gerçekten taşıdığını ve nerede mantıksal kopukluk olduğunu anında görünür kılar.",
+      "exampleUz": "Uzun polemik maqolaning argumentlar xaritasini chizish qaysi asos bosh tezisni haqiqatan ko‘tarib turgani va qayerda mantiqiy uzilish borligini darhol ko‘rsatadi.",
+      "exampleRu": "Составление карты аргументов длинной полемической статьи мгновенно показывает, какие посылки реально держат главный тезис и где скрыт разрыв логики.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_28_075",
+      "lemma": "çok katmanlı sav",
+      "pos": "tamlama",
+      "uz": "ko‘p qatlamli tezis/dalil (ichma-ich joylashgan yordamchi asoslar va ehtiyot shartlar tizimi)",
+      "ru": "многослойный тезис (разветвлённый аргумент)",
+      "exampleTr": "Tarihsel, hukuki ve ekonomik öncülleri iç içe geçiren çok katmanlı bir savı çürütmek için her katmanı ayrı ayrı ayıklayıp kendi ölçütüyle sınamak gerekir.",
+      "exampleUz": "Tarixiy, huquqiy va iqtisodiy asoslarni bir-biriga ulab yuborgan ko‘p qatlamli dalilni raddiya qilish uchun har bir qatlamni alohida ajratib o‘z mezoni bilan tekshirish kerak.",
+      "exampleRu": "Чтобы разобрать многослойный тезис, переплетающий исторические, правовые и экономические посылки, каждый его слой нужно выделить и проверить по собственным критериям.",
+      "topic": "Ko‘p qatlamli argumentativ matndagi mantiqiy xatolarni (safsatalar) fosh etish",
+      "cefrLevel": "C2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_c2_28_1",
+      "front": "Korkuluk safsatası",
+      "ipa": "[kor-ku-LUK saf-sa-ta-sı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Qo‘riqchi/somon odam xatosi (raqib fikrini buzib zaiflashtirib, so‘ng osonlikcha inkor etish)",
+      "backRu": "Соломенное чучело (искажение и ослабление позиции оппонента ради лёгкого опровержения)",
+      "example": "Eleştirmenlerin ölçülü önerisini tam yasak çağrısı gibi sunmak, ders kitaplık bir korkuluk safsatasıdır.",
+      "exampleUz": "Tanqidchilarning o‘lchovli taklifini to‘liq taqiq chaqirig‘idek ko‘rsatish darslikbop qo‘riqchi safsatasidir.",
+      "exampleRu": "Выдавать взвешенное предложение критиков за призыв к полному запрету — хрестоматийная ошибка соломенного чучела."
+    },
+    {
+      "id": "fc_tr_c2_28_2",
+      "front": "Çelik adam yöntemi",
+      "ipa": "[çe-LİK a-dam yön-te-mi]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Po‘lat odam usuli (raqib dalilining eng kuchli va mukammal shaklini tiklab bahslashish)",
+      "backRu": "Метод «стального человека» (ответ на сильнейшую версию аргумента оппонента)",
+      "example": "Karşıt görüşü karikatürize etmek yerine en güçlü hâliyle kuran çelik adam yöntemi, eleştirel olgunluğun temel ölçütüdür.",
+      "exampleUz": "Qarshi fikrni karikatura qilish o‘rniga uning eng kuchli shaklini tiklaydigan po‘lat odam usuli tanqidiy yetuklikning asosiy mezonidir.",
+      "exampleRu": "Метод «стального человека», реконструирующий сильнейшую форму чужой позиции вместо карикатуры, — главный критерий критической зрелости."
+    },
+    {
+      "id": "fc_tr_c2_28_3",
+      "front": "Kayan zemin safsatası",
+      "ipa": "[ka-YAN ze-min saf-sa-ta-sı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Sirpanchiq qiyalik xatosi (bitta kichik qadam muqarrar falokatlar zanjirini boshlaydi deb da’vo qilish)",
+      "backRu": "Ошибка скользкой дорожки (утверждение о неизбежной цепочке катастроф после малого шага)",
+      "example": "Tek bir caddenin yayalaştırılmasını tüm kentin ekonomik çöküşüne bağlamak, belirgin bir kayan zemin safsatasıdır.",
+      "exampleUz": "Bitta ko‘chaning piyodalar hududiga aylantirilishini butun shaharning iqtisodiy inqiroziga bog‘lash yaqqol sirpanchiq qiyalik xatosidir.",
+      "exampleRu": "Связывать превращение одной улицы в пешеходную с экономическим крахом всего города — явная ошибка скользкой дорожки."
+    },
+    {
+      "id": "fc_tr_c2_28_4",
+      "front": "Örtük öncül",
+      "ipa": "[ör-TÜK ön-cül]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Yashirin asos (matnda ochiq aytilmagan, ammo xulosa unga tayanib turgan faraz)",
+      "backRu": "Скрытая (подразумеваемая) посылка аргумента",
+      "example": "Çok katmanlı bir yazıyı çözümlemenin ilk adımı, yazarın kanıtlamadan varsaydığı örtük öncülü açık cümleye dökmektir.",
+      "exampleUz": "Ko‘p qatlamli maqolani tahlil qilishning birinchi qadami muallif isbotlamay faraz qilgan yashirin asosni ochiq jumlaga aylantirishdir.",
+      "exampleRu": "Первый шаг в разборе многослойного текста — сформулировать в явном виде скрытую посылку, принятую автором без доказательств."
+    },
+    {
+      "id": "fc_tr_c2_28_5",
+      "front": "Kiraz toplama",
+      "ipa": "[ki-RAZ top-la-ma]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Tanlab terib olish, cherri-piking (faqat o‘z tezisini tasdiqlovchi faktlarni olib, qolganini yashirish)",
+      "backRu": "Выборочное представление фактов (черри-пикинг)",
+      "example": "Kapanan üç mağazayı öne çıkarıp aynı caddede açılan on iki işletmeyi gizlemek, tipik bir kiraz toplama manipülasyonudur.",
+      "exampleUz": "Yopilgan uchta do‘konni pesh qilib, ayni ko‘chada ochilgan o‘n ikkita korxonani yashirish tipik tanlab terib olish manipulyatsiyasidir.",
+      "exampleRu": "Выпячивать три закрывшихся магазина и умалчивать о двенадцати открывшихся на той же улице — классический черри-пикинг."
+    },
+    {
+      "id": "fc_tr_c2_28_6",
+      "front": "Kale direğini kaydırma",
+      "ipa": "[ka-LE di-re-i-ni kay-dır-ma]",
+      "partOfSpeech": "deyim",
+      "backUz": "Darvoza ustunini siljitish (dalil keltirilgach, bahs mezonini ataylab o‘zgartirib yanada qiyin talab qo‘yish)",
+      "backRu": "Сдвиг ворот (подмена критериев оценки после того, как оппонент привёл доказательства)",
+      "example": "İstenen beş yıllık veriler sunulduktan sonra yirmi yıllık seri talep etmek, tartışmada açıkça kale direğini kaydırmaktır.",
+      "exampleUz": "So‘ralgan besh yillik ma’lumotlar keltirilgach yigirma yillik qator talab qilish bahsda ochiqdan-ochiq darvoza ustunini siljitishdir.",
+      "exampleRu": "Требовать двадцатилетнюю статистику после того, как вам предъявили запрошенные пятилетние данные, — явный сдвиг ворот."
+    },
+    {
+      "id": "fc_tr_c2_28_7",
+      "front": "Saçmaya indirgeme",
+      "ipa": "[saç-ma-YA in-dir-ge-me]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Bema’nilikka keltirish (bir farazni mantiqiy oxirigacha olib borib ziddiyatini isbotlash usuli)",
+      "backRu": "Доведение до абсурда (логическое опровержение через выявление абсурдного следствия)",
+      "example": "Trafik kurallarının da ticareti batırması gerektiğini gösteren zarif bir saçmaya indirgeme hamlesi, yazarın gizli varsayımını çökertti.",
+      "exampleUz": "Yo‘l qoidalari ham savdoni cho‘ktirishi kerakligini ko‘rsatuvchi nafis bema’nilikka keltirish yurishi muallifning yashirin farazini qulatdi.",
+      "exampleRu": "Изящное доведение до абсурда, показавшее, что тогда и правила дорожного движения должны губить торговлю, разрушило скрытую посылку автора."
+    },
+    {
+      "id": "fc_tr_c2_28_8",
+      "front": "Batık maliyet yanılgısı",
+      "ipa": "[ba-TIK ma:-li-yet ya-nıl-gı-sı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Qaytmas xarajat xatosi (ilgari ko‘p mablag‘ sarflangani uchungina samarasiz loyihani davom ettirish)",
+      "backRu": "Ошибка невозвратных затрат (продолжение провального проекта лишь из-за прошлых вложений)",
+      "example": "Verimsizliği kanıtlanmış bir projeyi yalnızca geçmişte yüksek bütçe harcandığı için sürdürmek, batık maliyet yanılgısıdır.",
+      "exampleUz": "Samarasizligi isbotlangan loyihani faqat o‘tmishda katta byudjet sarflangani uchungina davom ettirish qaytmas xarajat xatosidir.",
+      "exampleRu": "Продолжать доказанно неэффективный проект лишь потому, что на него уже потрачен большой бюджет, — ошибка невозвратных затрат."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_c2_28_m1",
+      "skillDomain": "reading",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Polemikçi: «Bu yeni eğitim programının öğrencilere zarar vermediğini kimse kesin kanıtlamadı; ayrıca programı savunan müdür geçen yıl kendi okulunda disiplin sorunu yaşamış. O hâlde program tamamen çöptür!»",
+        "Eleştirel Okur: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Polemikchining ikki qismli nutqidagi mantiqiy xatolarni aniq atamalar va C2 akademik vazminligi bilan fosh etuvchi eng yaxshi javobni tanlang:",
+      "textRu": "Выберите лучший ответ уровня C2, спокойно и терминологически точно разоблачающий обе логические ошибки полемиста:",
+      "options": [
+        "İki ayrı safsata iç içe geçmiş: İlki, zarar vermediğinin kanıtlanmamasını başarısızlık delili sayan cehalete başvurma ve ispat yükünü tersine çevirme; ikincisi ise müdürün okulundaki disiplin sorununu programın içeriğine bağlayan adam karalama ve konuyu saptırma hatasıdır.",
+        "Bu sözler yalnızca batık maliyet yanılgısı ile gerçek İskoçyalı safsatasının birleşimidir; dolayısıyla, program kesinlikle su götürür biçimde kusursuzdur.",
+        "Haklısınız, müdür kendi okulunda sorun yaşadığına göre sunduğu hiçbir veri geçerli çıkarım sayılamaz; çünkü özdeşlik ilkesi bunu yasaklar.",
+        "İyi niyet ilkesi gereği bu sözleri hiç sorgulamadan kabul etmeliyiz; çünkü orta yol yanılgısı her eleştirinin yarısının doğru olduğunu söyler."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-qism («zarar yetkazmasligi isbotlanmagan, demak yaroqsiz») = `cehalete başvurma` + `ispat yükünü tersine çevirme`; 2-qism (direktor maktabidagi intizom muammosini dastur mazmuniga qarshi ishlatish) = `adam karalama` + `konuyu saptırma`!",
+      "explanationRu": "Первая часть — классические `cehalete başvurma` и `ispat yükünü tersine çevirme`, вторая — `adam karalama` и `konuyu saptırma`.",
+      "explanations": [
+        "To‘g‘ri! Har ikkala safsata o‘zining aniq turkcha mantiqiy atamasi bilan vazmin va xatosiz fosh etilgan.",
+        "`batık maliyet` va `gerçek İskoçyalı` bu dialogda yo‘q; ustiga-ustak `su götürür biçimde kusursuz` o‘ziga zid (bahsli + mukammal!).",
+        "Shaxsning xatosi dalilning mantiqiy yaroqliligini bekor qilmaydi — bu xuddi o‘sha `adam karalama` tuzog‘iga tushishdir.",
+        "`iyi niyet ilkesi` savolsiz rozi bo‘lish emas, `orta yol yanılgısı` esa mantiq qonuni emas, xatodir."
+      ]
+    },
+    {
+      "id": "q_tr_c2_28_m2",
+      "skillDomain": "reading",
+      "questionType": "word_match",
+      "difficulty": "hard",
+      "text": "Argumentativ matnlarda uchraydigan to‘rtta nozik mantiqiy xatoni ularning aniq mexanizmi bilan juftlang:",
+      "textRu": "Сопоставьте четыре тонкие логические ошибки в аргументативных текстах с их точным механизмом:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "sözcük kaydırma",
+          "right": "Bitta tayanch so‘zni argument davomida ikki xil ma’noda qo‘llab o‘quvchini chalg‘itish (`özdeşlik ilkesi` buzilishi)"
+        },
+        {
+          "id": "p2",
+          "left": "hayatta kalma yanlılığı",
+          "right": "Faqat muvaffaqiyat qozonib omon qolgan namunalarga qarab, sinib ko‘rinmay qolgan ko‘pchilikni hisobga olmaslik"
+        },
+        {
+          "id": "p3",
+          "left": "gerçek İskoçyalı safsatası",
+          "right": "Qarshi misol keltirilganda umumiy da’voni qayta ko‘rish o‘rniga ta’rifni keyindan toraytirib istisno chiqarish"
+        },
+        {
+          "id": "p4",
+          "left": "parçadan bütüne yanılgısı",
+          "right": "Alohida qism yoki bitta ko‘chaga xos xususiyat albatta butun tizim yoki shaharga ham xos deb xulosa chiqarish"
+        }
+      ],
+      "explanation": "Har to‘rtala C2 mantiqiy xato (`sözcük kaydırma`, `hayatta kalma yanlılığı`, `gerçek İskoçyalı safsatası`, `parçadan bütüne yanılgısı`) o‘z mexanizmi bilan benuqson juftlandi.",
+      "explanationRu": "Все четыре логические ошибки точно соотнесены со своими механизмами."
+    },
+    {
+      "id": "q_tr_c2_28_m3",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Klassik mantiqda `geçerli çıkarım` (mantiqan yaroqli xulosa) bilan `sağlam argüman` (mustahkam argument) o‘rtasidagi asosiy farq qaysi variantda to‘g‘ri ko‘rsatilgan?",
+      "textRu": "В каком варианте верно указано принципиальное различие между `geçerli çıkarım` и `sağlam argüman` в логике?",
+      "options": [
+        "`Geçerli çıkarım` faqat xulosa chiqarish qolipining tuzilmaviy to‘g‘riligini kafolatlaydi (asoslardan biri yolg‘on bo‘lishi mumkin); `sağlam argüman` bo‘lishi uchun esa ham shakl `geçerli`, ham barcha asoslar haqiqatga mos bo‘lishi shart",
+        "`Geçerli çıkarım` faqat og‘zaki bahslarda, `sağlam argüman` esa faqat rasmiy qonun matnlarida qo‘llanadi",
+        "Har qanday `geçerli çıkarım` avtomatik ravishda `sağlam argüman` hisoblanadi, chunki asoslarning rostligi ahamiyatga ega emas",
+        "`Sağlam argüman`da kamida bitta `örtük öncül` va bitta `biçimsel olmayan safsata` bo‘lishi shart"
+      ],
+      "correctIndex": 0,
+      "explanation": "1-xatboshida ta’kidlanganidek, `geçerli çıkarım` faqat mantiqiy shaklning to‘g‘riligini bildiradi; `sağlam argüman` esa «geçerlilik + barcha asoslarning haqiqiyligi» talabiga javob beradi.",
+      "explanationRu": "Как указано в 1-м абзаце, `geçerli çıkarım` отражает лишь структурную валидность формы, тогда как `sağlam argüman` требует одновременно валидной формы и истинности всех посылок.",
+      "explanations": [
+        "To‘g‘ri! Formal mantiqning eng muhim poydevor farqi aniq va lo‘nda ifodalangan.",
+        "Bu farq og‘zaki/yozma janrga emas, mantiqiy shakl va asoslarning haqiqiyligiga bog‘liq.",
+        "Asosi yolg‘on bo‘lgan `geçerli çıkarım` `sağlam argüman` bo‘la olmaydi — natija xato chiqishi mumkin.",
+        "`biçimsel olmayan safsata` bor matn `sağlam argüman` emas, `çürük argüman` sanaladi."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_c2_28_reinf",
+    "skillDomain": "reading",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: Quyidagi uchta C2 mantiqiy atama — 1) hali isbotlanmagan ayblovni savol ichiga singdirib yuborish; 2) isbotlanishi kerak bo‘lgan tezisni o‘ziga dalil qilib olish; 3) bitta voqea ikkinchisidan keyin sodir bo‘lgani uchungina uni sabab deb e’lon qilish — qaysi qatorda benuqson berilgan?",
+    "textRu": "Закрепление: в каком ряду безошибочно названы 1) вопрос с подвохом, 2) круговая аргументация и 3) ошибка «после — значит вследствие»?",
+    "options": [
+      "yüklü soru — döngüsel akıl yürütme — sonuçtan nedene atlama",
+      "eksik kıyas — saçmaya indirgeme — acele genelleme",
+      "sahte ikilem — bütünden parçaya yanılgısı — yanlış benzetme",
+      "örtük öncül — orta yol yanılgısı — konuyu saptırma"
+    ],
+    "correctIndex": 0,
+    "explanation": "1) `yüklü soru` (tuzoq/yuklangan savol); 2) `döngüsel akıl yürütme` (aylana fikrlash); 3) `sonuçtan nedene atlama` (vaqt ketma-ketligini sababiyat bilan adashtirish).",
+    "explanationRu": "1) `yüklü soru` (нагруженный / провокационный вопрос); 2) `döngüsel akıl yürütme` (круговая аргументация); 3) `sonuçtan nedene atlama` (ложная причинно-следственная связь, post hoc).",
+    "explanations": [
+      "To‘g‘ri! Har uchala mantiqiy xato atamasi o‘z ta’rifiga 100% mos.",
+      "`eksik kıyas` entimema, `saçmaya indirgeme` esa fosh etish usulidir.",
+      "`sahte ikilem` soxta ikki tanlov, `yanlış benzetme` esa noto‘g‘ri analogiyadir.",
+      "`örtük öncül` yashirin asos, `konuyu saptırma` esa mavzudan chalg‘itishdir."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "kıyas",
+      "turkishMeaningUz": "klassik va formal mantiqda sillogizm, deduktiv xulosa chiqarish shakli (`eksik kıyas`, `tasım`; oddiy solishtirish = `karşılaştırma`!)",
+      "turkishMeaningRu": "в классической и формальной логике: силлогизм, дедуктивное умозаключение (`eksik kıyas`; сравнение = `karşılaştırma`!)",
+      "uzbekLookalike": "qiyos",
+      "uzbekMeaning": "solishtirish, taqqoslash, analogiya (TR: `karşılaştırma / benzetme`)",
+      "exampleTr": "Köşe yazarının argümanı, büyük önermesi okurdan gizlenmiş ustaca bir eksik kıyas üzerine kuruluydu."
+    },
+    {
+      "turkish": "iddia",
+      "turkishMeaningUz": "mantiq va akademik matnda betaraf «tezis, da’vo, bayonot» (`dayanaksız iddia`, `ana iddia`)",
+      "turkishMeaningRu": "в логике и академических текстах нейтральное «утверждение, тезис»",
+      "uzbekLookalike": "iddao",
+      "uzbekMeaning": "odatda salbiy bo‘yoqli, kibrli yoki asossiz talab",
+      "exampleTr": "Her bilimsel iddia, yeter sebep ilkesi uyarınca doğrulanabilir verilerle desteklenmek zorundadır."
+    },
+    {
+      "turkish": "cehalet (cehalete başvurma)",
+      "turkishMeaningUz": "mantiqda bilmaslik, dalilning hali mavjud emasligi (`cehalete başvurma`; diniy-madaniy mutaassiblik = `bağnazlık / yobazlık`!)",
+      "turkishMeaningRu": "в логике: отсутствие знания или доказательств (`cehalete başvurma`; фанатизм = `bağnazlık`!)",
+      "uzbekLookalike": "jaholat",
+      "uzbekMeaning": "qoloqlik, mutaassiblik, zulmat («jaholatga qarshi ma’rifat»)",
+      "exampleTr": "Bir savın henüz çürütülmemiş olmasını onun kesin doğruluğuna kanıt saymak, tipik bir cehalete başvurma safsatasıdır."
+    }
+  ],
+  "coversAuditGaps": [
+    "C2 critical reading and multi-layered fallacy dissection (75 terms: formal vs informal fallacies, tasım/eksik kıyas/örtük öncül, korkuluk/saman adam vs çelik adam yöntemi, kayan zemin, sahte ikilem, kiraz toplama, kale direğini kaydırma, sözcük kaydırma, batık maliyet, hayatta kalma yanlılığı, saçmaya indirgeme, iyi niyet ilkesi)",
+    "Distinguishing structural validity (geçerli çıkarım) from soundness (sağlam argüman), reversing Uzbek/English calque traps (su götürür vs su götürmez, kıyas vs karşılaştırma, iddia, cehalete başvurma)"
+  ],
+  "culturalNoteUz": "Turk mantiq va bahs-munozara an’anasida klassik islom falsafasi (`kıyas`, `mugalata`, `tenakuz`) bilan zamonaviy Öztürkçe mantiq terminologiyasi (`tasım`, `öncül`, `çelişmezlik ilkesi`, `saçmaya indirgeme`) yonma-yon yashaydi. Bugungi Turkiya tahliliy jurnalistikasi va universitet seminarlarida `iyi niyet ilkesi` hamda `çelik adam yöntemi` tushunchalari tobora ommalashib, quruq qutblashuv (`polemik`, `mugalata`) o‘rniga dalilli bahs madaniyatining bosh mezoniga aylanmoqda.",
+  "culturalNoteRu": "В турецкой традиции логики и полемики классическая терминология (`kıyas`, `mugalata`, `tenakuz`) гармонично сосуществует с современной Öztürkçe (`tasım`, `öncül`, `çelişmezlik ilkesi`, `saçmaya indirgeme`). В современной турецкой аналитической журналистике и университетских семинарах принципы `iyi niyet ilkesi` и `çelik adam yöntemi` всё чаще выступают мерилом зрелой культуры аргументации вместо пустой полемики.",
+  "reviewStatus": "published"
+}

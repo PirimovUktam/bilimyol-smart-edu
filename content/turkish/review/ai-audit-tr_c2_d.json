@@ -1,0 +1,281 @@
+{
+  "moduleId": "tr_c2_d",
+  "aiQaVersion": "turkish-expansion-ai-qa-2026-12-21",
+  "auditedAt": "2026-12-21",
+  "humanReviewStatus": "pending",
+  "humanReviewNote": "Independent AI editorial pass complete; native Turkish human linguist sign-off remains pending.",
+  "totalLessonsAudited": 8,
+  "totalFindingsFixed": 37,
+  "lessons": {
+    "lesson_tr_c2_21": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 5,
+      "findings": [
+        {
+          "severity": "critical",
+          "field": "dialogueLines[2].tr, speaking.roleplayPromptTr, reading.passageTr, writing.freePrompt.sampleResponse, masteryQuestions[0].dialogueContext[1]",
+          "issue": "Terminological error: «toplumbilim» (sociology) was used 6 times instead of «toplum dil bilimi» (sociolinguistics), contradicting vb_tr_c2_21_014 and the lesson's sociolinguistic subject matter.",
+          "fix": "Replaced all 6 occurrences with TDK-accurate «toplum dil bilimi» / «toplum dil bilimci»."
+        },
+        {
+          "severity": "moderate",
+          "field": "vocabBank[1] (vb_tr_c2_21_002: şive)",
+          "issue": "Internal false-friend contradiction: carousel[5] and falseFriends[0] explicitly warn that Turkish «şive» is NOT Uzbek «sheva» (dialect = «bölgesel ağız»), yet vb_tr_c2_21_002 defined «şive» as «sheva» / «говор» and translated «şivesini» as «shevasini».",
+          "fix": "Revised uz, ru, and exampleUz to «mintaqaviy talaffuz ohangi, aksent» / «выговор, акцент» aligned with the lesson's false-friend teaching, and synced vocab/tr_c2_d.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[0,4,8,9,12].tr, carousel[4].wrongUzbekTransfer, carousel[5].uzExplanation, speaking.modelReplies[1], reading.passageTr, writing.freePrompt.sampleResponse, flashcards[0].example, masteryQuestions[0].dialogueContext[0], vocabBank[26].exampleTr",
+          "issue": "TDK orthography, punctuation, forbidden-char, and style errors: Uzbek parenthetical containing forbidden Turkish chars («q», «‘») inside Turkish field carousel[4].wrongUzbekTransfer, joined compounds («önyargı», «özgüven», «eşdeğer»), semicolons before «çünkü» and «ama», commas after single converbs/conditionals («geçerken,», «üretirken,», «yürütülmezse,», «gelişirken,», «sayılırken,», «vazgeçtiğinde,», «sağlarken,», «arttığında,»), missing commas after «değil» / «aksine», and lexical tautology «Cinsiyete duyarlı dil duyarlılığıyla» in reading.passageTr.",
+          "fix": "Stripped Uzbek parenthetical from carousel[4].wrongUzbekTransfer to match all other lessons, corrected all TDK spellings and punctuation across all affected fields, replaced the tautology with «Cinsiyete duyarlı dil yaklaşımıyla», and synced vocab/tr_c2_d.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "writing.freePrompt.explanation, writing.freePrompt.explanationRu, carousel[3,4,5], speaking.pronunciationGuide",
+          "issue": "Word-count overstatement claimed «280+» words whereas sampleResponse has 267 words (passes >=250), plus Turkish stress/vowel-length notation errors («güç a-si-met-ri-Sİ», «de-YİL», short «a» in «a-zı-NI» and «ba-la-ma»).",
+          "fix": "Updated both word-count claims to «265+» and standardized standard Turkish stress and long-vowel notation («GÜÇ a-si-met-ri-si», «de-İL», «a:-zı-NI», «ba:-la-ma»)."
+        },
+        {
+          "severity": "minor",
+          "field": "vocabBank[68].exampleUz (vb_tr_c2_21_069)",
+          "issue": "Uzbek case-government error: «kattalashishini oldini oldi» used accusative instead of genitive before «oldini olmoq».",
+          "fix": "Corrected to «inqirozning kattalashishining oldini oldi» and synced vocab/tr_c2_d.json."
+        }
+      ]
+    },
+    "lesson_tr_c2_22": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 5,
+      "findings": [
+        {
+          "severity": "critical",
+          "field": "vocabBank[32,41,58,67,71] (vb_tr_c2_22_033, 042, 059, 068, 072)",
+          "issue": "Turkish consonant-voicing error «iç tenkite» («iç tenkide»); factual Uzbek gloss error in kronoloji («zamonaviy tartibi» = modern order); unnatural «hukuki geçerliliğini resmen mühürledi»; «hikâyesini kurguladı» (fictionalized) contradicting UZ/RU archival reconstruction; and 1918 «salgın» mistranslated as Uzbek «vabo» (cholera).",
+          "fix": "Corrected all five vocabBank entries («iç tenkide», «vaqt bo‘yicha tartibi», natural «belgeyi şahsi mührüyle resmen mühürledi» with aligned UZ/RU, «hikâyesini ortaya çıkardı», «epidemiya qaydnomalari») and synced vocab/tr_c2_d.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "carousel[2].titleRu",
+          "issue": "Missing Russian translation: titleRu contained zero Cyrillic characters and listed only raw Turkish archival terms.",
+          "fix": "Prepended Russian heading «Османские архивные жанры:» while preserving all six Turkish terms."
+        },
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[5,8,11].tr, reading.passageTr, writing.freePrompt.sampleResponse, uzbekTrap.question, vocabBank[41].exampleTr",
+          "issue": "TDK orthography and punctuation violations: joined «yıldönümleri» («yıl dönümleri») and «eşdeğer» («eş değer»), missing circumflex «dini berat gecesi» («dinî»), semicolon before «ama», commas after single converbs («düzenlenirken,», «açılmışken,», «yansıtırken,», «yapılmadığında,»), and missing contrastive comma after «değil».",
+          "fix": "Corrected all TDK spellings, circumflexes, and punctuation across dialogue, reading, writing, uzbekTrap, and vocabBank, and synced vocab/tr_c2_d.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "writing.freePrompt.explanation, writing.freePrompt.explanationRu, carousel[1,2,3].pronunciation, speaking.pronunciationGuide, flashcards[5].ipa",
+          "issue": "Word-count overstatement claimed «280+» words whereas sampleResponse contains 275 words (passes >=250), plus Turkish syllabification and stress errors («şer-iy-YE», «ge-çmi-Şİ», «ge-çmiş-LE», «de-yil», «ti-tiz-lik-LE», «tıp-kı-ba-SIM», «dış ten-KİT»).",
+          "fix": "Updated word-count claims to «270+» and standardized Turkish CV syllabification and stress notation across carousel, speaking, and flashcards[5]."
+        },
+        {
+          "severity": "minor",
+          "field": "reading.followUpQuestions[0].options[0] (q_tr_c2_22_read2), vocabBank[28].exampleUz (vb_tr_c2_22_029)",
+          "issue": "Turkish calque «sorg‘ulovi» in Uzbek reading option and missing accusative suffix on «ko‘rsatish» before «oqlab bo‘lmaydi».",
+          "fix": "Replaced «sorg‘ulovi» with natural Uzbek «tahlili», fixed «ko‘rsatishni», and synced vocab/tr_c2_d.json."
+        }
+      ]
+    },
+    "lesson_tr_c2_23": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 6,
+      "findings": [
+        {
+          "severity": "critical",
+          "field": "grammarLab.title, grammarLab.titleRu",
+          "issue": "Morphological and internal mismatch: both titles listed phantom causative step «deyimleştir → deyimleşme» absent from grammarLab.chain (and «deyimleştir-» + «-me» yields «deyimleştirme», not «deyimleşme»).",
+          "fix": "Corrected both titles to «de → deyim → deyimleş → deyimleşme» matching grammarLab.chain and Turkish derivation rules."
+        },
+        {
+          "severity": "critical",
+          "field": "dialogueLines[2].uz, dialogueLines[3,7,12].tr, masteryQuestions[2].options[0] (q_tr_c2_23_m3)",
+          "issue": "Phonetic mistranslation («sert patlamalı ünsüzler» rendered as Uzbek «jarangli-portlovchi» = voiced); wrong case government «tek bir açıklamada bile gerek kalmadan» (requires dative «açıklamaya»); awkward «bütün «eski çamlar bardak oldu»»; missing definite accusative «kullanımları görünce» and awkward «ikna edemeyeceği tutuyor»; and illogical idiom subject «işlerin iki ayağını bir pabuca sokunca».",
+          "fix": "Corrected Uzbek to «jarangsiz portlovchi», fixed dative «açıklamaya», refined dialogueLines[7,12] to natural C2 Turkish («pervasızca», «kullanımlarını görünce insan ... hissediyor»), and changed «işlerin» to «ustaların» in masteryQuestions[2].options[0]."
+        },
+        {
+          "severity": "moderate",
+          "field": "reinforcement.explanationRu (q_tr_c2_23_reinf)",
+          "issue": "Missing Russian translation: field contained zero Cyrillic text and listed only raw Turkish idioms.",
+          "fix": "Added accurate Russian idiomatic glosses for all three Turkish idioms."
+        },
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[2,3,10,11].tr, carousel[4,5], speaking.modelReplies[0], reading.passageTr, writing.freePrompt.sampleResponse, uzbekTrap.question, masteryQuestions[0,2], vocabBank[3,57,71].exampleTr",
+          "issue": "TDK orthography, punctuation, and collocation issues: joined «anadil» («ana dil»), «eşdeğer» («eş değer»), separated «ara bulucu» («arabulucu»), lowercase «orta çağ» («Orta Çağ») and «Editör bey» («Editör Bey»), missing circumflex «edebi» («edebî») vs non-TDK «secî» («seci»), commas/semicolons before «ama» and «çünkü», commas after single converbs across dialogue/reading/masteryQuestions[2], missing comma after «şöyle dursun», and debatable non-collocation example «'şiddetli eleştiri'» in vb_tr_c2_23_072.",
+          "fix": "Fixed all TDK spellings, capitalizations, and punctuation across all sections, replaced «'şiddetli eleştiri'» with unambiguous «'kalın eleştiri'», and synced vocab/tr_c2_d.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "writing.freePrompt.explanation, writing.freePrompt.explanationRu, carousel[1,2,5].pronunciation, speaking.pronunciationGuide, flashcards[4].ipa",
+          "issue": "Word-count overstatement claimed «285+» words whereas sampleResponse has 271 words (passes >=250), plus Turkish stress errors («dar-ma-da-IN», «çam de-vir-MEK», «boş bu-lun-MAK», «ay-lar-DIR», «fark-sız-dır», «tı-kır tı-KIR»).",
+          "fix": "Updated word-count claims to «270+» and corrected all stress guides («DAR-ma-da-ın», «ÇAM de-vir-mek», «BOŞ bu-lun-mak», «ay-LAR-dır», «fark-SIZ-dır», «tı-KIR tı-kır»)."
+        },
+        {
+          "severity": "minor",
+          "field": "vocabBank[37].exampleUz (vb_tr_c2_23_038), vocabBank[54].uz (vb_tr_c2_23_055)",
+          "issue": "Spurious possessive suffix «kam daromadlilarini» and misspelled Uzbek «ma’nisiz» («ma’nosiz»).",
+          "fix": "Corrected to «kam daromadlilarni» and «ma’nosiz» and synced vocab/tr_c2_d.json."
+        }
+      ]
+    },
+    "lesson_tr_c2_24": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 5,
+      "findings": [
+        {
+          "severity": "critical",
+          "field": "dialogueLines[3].tr/uz, carousel[0].uzExplanation, reading.passageTr, masteryQuestions[1].matchPairs[2].right, vocabBank[28].uz",
+          "issue": "Russian linguistic loanwords leaked into unadapted Turkish text («gipotaksis», «parcellat», «aposiopeza»), while Uzbek prose used non-standard spelling «parcellat» instead of «partsellyat».",
+          "fix": "Replaced Russian forms in Turkish text with authentic Turkish terms («hipotaksis», «parselasyon ögesi», «aposiopez»), standardized Uzbek spelling to «partsellyat» across all 4 locations, and synced vocab/tr_c2_d.json."
+        },
+        {
+          "severity": "critical",
+          "field": "reinforcement.text (q_tr_c2_24_reinf)",
+          "issue": "Internal contradiction: prompt item 3 asked for an asyndetic implicit connector («örtük bağlaç») after the comma, yet the quoted Turkish sentence contained the explicit conjunction «oysa» right after the comma.",
+          "fix": "Removed explicit «oysa» from the quoted sentence so the comma-linked clause genuinely exemplifies «örtük bağlaç» matching the answer key."
+        },
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[2,4].tr, carousel[3,5].uzExplanation, speaking.modelReplies[1], reading.passageTr, vocabBank[46,52,68].exampleTr",
+          "issue": "TDK orthography and punctuation violations: joined «önsöz» («ön söz») and «eşdeğer» («eş değer»), missing circumflex «edebi» («edebî»), semicolons before «ama» and «çünkü», comma after single converb «bakıldığında,», missing comma after «; aksine,», and missing contrastive commas after «değil» in 3 vocabBank examples.",
+          "fix": "Corrected all TDK spellings, circumflexes, and punctuation across all fields and synced vocab/tr_c2_d.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "writing.freePrompt.explanation, writing.freePrompt.explanationRu, carousel[3,5].pronunciation, speaking.pronunciationGuide, flashcards[3,6,7].ipa",
+          "issue": "Word-count overstatement claimed «300+» words whereas sampleResponse has 295 words (passes >=250), plus pronounced «ğ» before consonants («bağ-», «sağ-») and misplaced compound stress «ek ek-sil-ti-Sİ».",
+          "fix": "Updated word-count claims to «290+», replaced pre-consonantal «ğ» with vowel-length notation («ba:-», «sa:-»), and fixed compound stress to «EK ek-sil-ti-si»."
+        },
+        {
+          "severity": "minor",
+          "field": "reading.question.explanation, reading.question.explanations[3], vocabBank[30,56,71].exampleUz",
+          "issue": "Turkish character «ö» leaked into Uzbek word «aktörli» (2 occurrences), plus Uzbek case-suffix errors («oqibatni ... berishiga», «ellipsislarini», «cho‘zilishni oldini oladi»).",
+          "fix": "Corrected «aktörli» to «aktyorli», fixed all three Uzbek case suffixes («oqibatning», «ellipsislarni», «cho‘zilishining oldini oladi»), and synced vocab/tr_c2_d.json."
+        }
+      ]
+    },
+    "lesson_tr_c2_25": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 4,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[1,5].tr, carousel[4].naturalTurkish, carousel[5].uzExplanation, reading.passageTr, uzbekTrap.question.text, vocabBank[33].exampleTr",
+          "issue": "TDK orthography and punctuation violations: comma after conjunction «ki» («alışmış ki,»), missing circumflex on adjective «tarihi taş kemerin» («tarihî»), semicolon before «ama», joined «eşdeğer» («eş değer»), missing comma after «; aksine,», and missing contrastive comma after «değil» in vb_tr_c2_25_034.",
+          "fix": "Corrected all TDK spellings, circumflexes, and punctuation across all affected fields and synced vocab/tr_c2_d.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "vocabBank[70] (vb_tr_c2_25_071: alıntıyla güçlendirmek)",
+          "issue": "Redundant duplicate instrumental phrase «tek bir edebî cümleyle savını alıntıyla güçlendirmek» stacked two «-(y)lA» adjuncts expressing the same quotation.",
+          "fix": "Revised exampleTr to natural Turkish «savını yerinde bir edebî alıntıyla güçlendirmek», aligned exampleUz, and synced vocab/tr_c2_d.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "writing.freePrompt.explanation, writing.freePrompt.explanationRu, speaking.pronunciationGuide",
+          "issue": "Word-count overstatement claimed «295+» words whereas sampleResponse has 288 words (passes >=260), plus Turkish stress and pre-consonantal «ğ» errors («yar-gı-lar-LA», «göz-lem-LE», «he-def-li-YO-rum», «çağ-rı», «sağ-LAM»).",
+          "fix": "Updated word-count claims to «285+» and standardized pre-stressing suffix stress and vowel length («yar-gı-LAR-la», «göz-LEM-le», «he-def-Lİ-yo-rum», «ça:-rı», «sa:-LAM»)."
+        },
+        {
+          "severity": "minor",
+          "field": "vocabBank[50].exampleUz (vb_tr_c2_25_051)",
+          "issue": "Uzbek case-government error: «sochilib ketishini oldini olib» used accusative instead of genitive.",
+          "fix": "Corrected to «matnning sochilib ketishining oldini olib» and synced vocab/tr_c2_d.json."
+        }
+      ]
+    },
+    "lesson_tr_c2_26": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 4,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "carousel[2], vocabBank[3,20,37,39,40,42,72] (including vb_tr_c2_26_043 lemma)",
+          "issue": "TDK spelling error: «arabulucu» was written separately as «ara bulucu» across carousel[2] and 7 vocabBank entries (including lemma «ara bulucu dil»), inconsistent with «arabuluculuk» elsewhere in the lesson.",
+          "fix": "Unified all occurrences and lemma vb_tr_c2_26_043 to TDK-standard «arabulucu» / «arabulucu dil» (0 registry collisions) and synced vocab/tr_c2_d.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[3,5].tr, carousel[4,5], reading.passageTr, writing.freePrompt.sampleResponse, uzbekTrap.question, vocabBank[2,29,74].exampleTr",
+          "issue": "TDK punctuation and circumflex violations: semicolons before «fakat», «zira», and «ama»; commas after single conditional/converb clauses («büyürse,», «başladığında,», «konuşulmadığında,»); missing commas after «; aksine,», «; buna karşılık,», and contrastive «değil»; joined «eşdeğer»; and missing circumflex in «aksaması halinde» («hâlinde»).",
+          "fix": "Corrected all TDK spellings, circumflexes, and punctuation across all sections and synced vocab/tr_c2_d.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "writing.freePrompt.explanation, writing.freePrompt.explanationRu, speaking.pronunciationGuide, flashcards[0,1].ipa",
+          "issue": "Word-count overstatement claimed «300+» words whereas sampleResponse has 279 words (passes >=250), plus Turkish stress and «ğ» notation errors («es-ne-me-YEN», «ko-şul-lar-LA», «bağ-lam-lı», «yüz kur-tar-MA»).",
+          "fix": "Updated word-count claims to «275+» and standardized Turkish stress and long-vowel notation («es-NE-me-yen», «ko-şul-LAR-la», «ba:-lam-lı», «YÜZ kur-tar-ma»)."
+        },
+        {
+          "severity": "minor",
+          "field": "vocabBank[1,17,27].exampleUz (vb_tr_c2_26_002, 018, 028)",
+          "issue": "Uzbek case-suffix errors: accusative before «oldini oladi» in two entries («inqirozlarni», «ishonch inqirozini») and missing accusative on «bu band qabul qilib bo‘lmaydi».",
+          "fix": "Corrected to «inqirozlarning», «ishonch inqirozining», and «bu bandni qabul qilib bo‘lmaydi», and synced vocab/tr_c2_d.json."
+        }
+      ]
+    },
+    "lesson_tr_c2_27": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 4,
+      "findings": [
+        {
+          "severity": "moderate",
+          "field": "reinforcement.explanationRu (q_tr_c2_27_reinf)",
+          "issue": "Missing Russian translation: field contained zero Cyrillic text and listed only raw Turkish economic terms.",
+          "fix": "Added accurate Russian economic equivalents for all three terms."
+        },
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[1,6,8,9,10,12].tr, speaking.modelReplies[0], reading.passageTr, writing.question.blankTemplate, writing.freePrompt.sampleResponse, masteryQuestions[2].options[0..2], vocabBank[44].exampleTr",
+          "issue": "TDK orthography and punctuation violations: joined «hammaddeye» («ham maddeye»), missing circumflex «tarihi ekolojik borç» («tarihî»), comma/semicolon before «fakat» and «zira», lowercase independent clause after colon («gösteriyor: karbon»), missing commas after «; dolayısıyla,», «; buna karşılık,», and contrastive «değil», and commas after single converbs/conditionals across dialogue, reading, writing, and masteryQuestions[2].",
+          "fix": "Corrected all TDK spellings, circumflexes, capitalization, and punctuation across all affected fields and synced vocab/tr_c2_d.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "writing.freePrompt.explanation, writing.freePrompt.explanationRu, carousel[2].pronunciation, speaking.pronunciationGuide, flashcards[3].ipa",
+          "issue": "Word-count overstatement claimed «280+» words whereas sampleResponse has 263 words (passes >=250), plus Turkish stress and «ğ» notation errors («an-CAK», «a-ğı», «gö-rün-me-YEN», double primary stress «ik-ti-sa:-Dİ: mu-ka:-ve-MET»).",
+          "fix": "Updated word-count claims to «260+» and standardized Turkish stress and phonemic guides («AN-cak», «a-ı», «gö-RÜN-me-yen», «ik-ti-sa:-Dİ: mu-ka:-ve-met»)."
+        },
+        {
+          "severity": "minor",
+          "field": "vocabBank[29,55].exampleUz (vb_tr_c2_27_030, 056)",
+          "issue": "Uzbek case-government error («buzishini oldini oladi») and misspelled loanword «assimetrik» («asimmetrik»).",
+          "fix": "Corrected to «buzishining oldini oladi» and «asimmetrik» and synced vocab/tr_c2_d.json."
+        }
+      ]
+    },
+    "lesson_tr_c2_28": {
+      "aiQaStatus": "passed",
+      "findingsFixed": 4,
+      "findings": [
+        {
+          "severity": "critical",
+          "field": "dialogueLines[5].ru",
+          "issue": "Russian translation meaning inversion: Turkish «karşı çıkan uzmanların biri» (opposing experts) and Uzbek «qarshi chiqqan ekspertlardan biri» were mistranslated as «один из экспертов-сторонников» (supporter experts).",
+          "fix": "Corrected Russian translation to «один из экспертов-оппонентов» restoring full semantic parity with TR and UZ."
+        },
+        {
+          "severity": "moderate",
+          "field": "reinforcement.explanationRu (q_tr_c2_28_reinf)",
+          "issue": "Missing Russian translation: field contained zero Cyrillic text and listed only raw Turkish logical-fallacy terms.",
+          "fix": "Added accurate Russian translations for all three fallacy terms."
+        },
+        {
+          "severity": "moderate",
+          "field": "dialogueLines[1,4,6].tr, carousel[4,5], speaking.modelReplies[0], reading.passageTr, writing.freePrompt.sampleResponse, uzbekTrap.question.sentenceWithError, masteryQuestions[0].options[1], vocabBank[57,66].exampleTr",
+          "issue": "TDK orthography, punctuation, and clarity issues: lowercase epoch «orta çağa» («Orta Çağ'a»), missing circumflex «dini bağnazlık» («dinî»), joined «önyargı» (2× in sampleResponse), lowercase full clauses after colons, comma/semicolon before «çünkü» and «zira», commas after single conditional/converb clauses («çıkardığında,», «daha adilse,», «bozulduğunda,»), missing commas after «; aksine,», «; dolayısıyla,», «; buna karşılık,», and contrastive «değil», plus ambiguous negation «su götürür değil» in sampleResponse.",
+          "fix": "Corrected all TDK spellings, capitalizations, circumflexes, and punctuation across all sections, clarified sampleResponse to «yalnızca su götürür değil», and synced vocab/tr_c2_d.json."
+        },
+        {
+          "severity": "moderate",
+          "field": "writing.freePrompt.explanation, writing.freePrompt.explanationRu, speaking.pronunciationGuide",
+          "issue": "Word-count overstatement claimed «295+» words whereas sampleResponse has 286 words (passes >=250), plus Turkish pre-stressing «-yor» stress error («ka-lı-YOR»).",
+          "fix": "Updated word-count claims to «280+» and corrected stress notation to «ka-LI-yor»."
+        }
+      ]
+    }
+  }
+}

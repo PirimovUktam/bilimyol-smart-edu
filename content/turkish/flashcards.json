@@ -34348,6 +34348,1990 @@
     }
   },
   {
+    "lessonId": "lesson_tr_c2_21",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_21_1",
+      "front": "Ölçünlü dil",
+      "backUz": "Adabiy-me’yoriy til, standart til (ta’lim, OAV va rasmiy muloqot me’yori)",
+      "backRu": "Литературный (стандартный) язык",
+      "ipa": "[öl-çün-LÜ dil]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Ölçünlü dil kamusal iletişimde ortak anlayış sağlarken bölgesel ağızlar dilin kültürel çeşitliliğini yaşatır.",
+      "exampleUz": "Adabiy-me’yoriy til ijtimoiy muloqotda umumiy tushunishni ta’minlasa, mintaqaviy shevalar tilning madaniy xilma-xilligini yashatadi.",
+      "exampleRu": "Литературный язык обеспечивает взаимопонимание в публичной сфере, а региональные говоры хранят культурное разнообразие.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_21_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Anadolu madaniyati va jonli til festivali ochiq sahnasi yonida sotsiolingvist, dialektolog, diksiya murabbiyi va dramaturg turk tilining mintaqaviy shevalari hamda ijtimoiy registrlari haqida davra suhbati olib bormoqda.",
+      "altRu": "У открытой площадки фестиваля анатолийской культуры и живого слова социолингвист, диалектолог, педагог по сценической речи и драматург ведут дискуссию о региональных говорах и социальных регистрах турецкого языка.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_21",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_21_2",
+      "front": "Toplumsal lehçe",
+      "backUz": "Sotsiolekt (yosh, kasb, ta’lim yoki ijtimoiy qatlamga xos til shakli)",
+      "backRu": "Социолект (языковая разновидность социальной группы)",
+      "ipa": "[top-lum-SAL leh-çe]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Aynı kentte yaşayan farklı meslek ve yaş grupları, kendilerine özgü toplumsal lehçeler geliştirir.",
+      "exampleUz": "Bitta shaharda yashovchi turli kasb va yosh guruhlari o‘zlariga xos sotsiolektlar shakllantiradi.",
+      "exampleRu": "Разные профессиональные и возрастные группы одного города вырабатывают собственные социолекты.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_21_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Anadolu madaniyati va jonli til festivali ochiq sahnasi yonida sotsiolingvist, dialektolog, diksiya murabbiyi va dramaturg turk tilining mintaqaviy shevalari hamda ijtimoiy registrlari haqida davra suhbati olib bormoqda.",
+      "altRu": "У открытой площадки фестиваля анатолийской культуры и живого слова социолингвист, диалектолог, педагог по сценической речи и драматург ведут дискуссию о региональных говорах и социальных регистрах турецкого языка.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_21",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_21_3",
+      "front": "Düzenek değiştirme",
+      "backUz": "Kod almashtirish (vaziyatga ko‘ra bir til yoki ijtimoiy registrdan boshqasiga o‘tish)",
+      "backRu": "Переключение кодов (переход между языками или регистрами в речи)",
+      "ipa": "[dü-ze-NEK de-iş-tir-me]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Resmî bir toplantıdan çıkıp yakın dostlarıyla buluşan konuşucu, farkında bile olmadan düzenek değiştirme yapar.",
+      "exampleUz": "Rasmiy yig‘ilishdan chiqib yaqin do‘stlari bilan uchrashgan so‘zlovchi o‘zi ham sezmagan holda kod almashtiradi.",
+      "exampleRu": "Выйдя с официального совещания и встретив близких друзей, говорящий почти незаметно переключает речевой код.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_21_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Anadolu madaniyati va jonli til festivali ochiq sahnasi yonida sotsiolingvist, dialektolog, diksiya murabbiyi va dramaturg turk tilining mintaqaviy shevalari hamda ijtimoiy registrlari haqida davra suhbati olib bormoqda.",
+      "altRu": "У открытой площадки фестиваля анатолийской культуры и живого слова социолингвист, диалектолог, педагог по сценической речи и драматург ведут дискуссию о региональных говорах и социальных регистрах турецкого языка.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_21",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_21_4",
+      "front": "Örtük saygınlık",
+      "backUz": "Yashirin nufuz (norasmiy guruh ichida mahalliy sheva yoki slengning qadrlanishi)",
+      "backRu": "Скрытый престиж (ценность локального говора или социолекта внутри своей группы)",
+      "ipa": "[ör-TÜK say-gın-lık]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Mahalle dayanışmasında yöresel söyleyişin taşıdığı örtük saygınlık, çoğu zaman kurumsal ölçünlü dilden daha etkilidir.",
+      "exampleUz": "Mahalla birdamligida mintaqaviy talaffuzning yashirin nufuzi ko‘pincha rasmiy adabiy tildan ko‘ra kuchliroq ta’sir qiladi.",
+      "exampleRu": "В локальной солидарности скрытый престиж местного говора нередко действует сильнее официального стандарта.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_21_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Anadolu madaniyati va jonli til festivali ochiq sahnasi yonida sotsiolingvist, dialektolog, diksiya murabbiyi va dramaturg turk tilining mintaqaviy shevalari hamda ijtimoiy registrlari haqida davra suhbati olib bormoqda.",
+      "altRu": "У открытой площадки фестиваля анатолийской культуры и живого слова социолингвист, диалектолог, педагог по сценической речи и драматург ведут дискуссию о региональных говорах и социальных регистрах турецкого языка.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_21",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_21_5",
+      "front": "Aşırı düzeltme",
+      "backUz": "Giperkorreksiya (o‘ta to‘g‘ri va nufuzli gapirishga urinib sun’iy xatoga yo‘l qo‘yish)",
+      "backRu": "Гиперкоррекция (чрезмерное стремление к «правильности», ведущее к искусственности)",
+      "ipa": "[a-şı-RI dü-zelt-me]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Canlı yayında yumuşak g'yi harf harf seslendirmeye çalışmak, dinleyicinin hemen fark ettiği bir aşırı düzeltme örneğidir.",
+      "exampleUz": "Jonli efirda yumshoq `ğ` ni harfma-harf talaffuz qilishga urinish tinglovchi darhol sezadigan giperkorreksiya namunasidir.",
+      "exampleRu": "Попытка в прямом эфире по слогам озвучивать `ğ` — хрестоматийный пример гиперкоррекции.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_21_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Anadolu madaniyati va jonli til festivali ochiq sahnasi yonida sotsiolingvist, dialektolog, diksiya murabbiyi va dramaturg turk tilining mintaqaviy shevalari hamda ijtimoiy registrlari haqida davra suhbati olib bormoqda.",
+      "altRu": "У открытой площадки фестиваля анатолийской культуры и живого слова социолингвист, диалектолог, педагог по сценической речи и драматург ведут дискуссию о региональных говорах и социальных регистрах турецкого языка.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_21",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_21_6",
+      "front": "Dilsel uyumlanma",
+      "backUz": "Lisoniy akkomodatsiya (suhbatdosh nutqiga yaqinlashish yo masofa saqlash jarayoni)",
+      "backRu": "Языковая аккомодация (подстройка речи под собеседника или дистанцирование)",
+      "ipa": "[dil-SEL u-yum-lan-ma]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Etkili bir arabulucu, farklı topluluklarla görüşürken konuşma temposunu ve tonlamasını dilsel uyumlanma yoluyla dengeler.",
+      "exampleUz": "Samarali mediator turli jamoalar bilan muloqotda nutq tempi va intonatsiyasini lisoniy akkomodatsiya orqali muvozanatlaydi.",
+      "exampleRu": "Опытный медиатор в общении с разными группами выравнивает темп и интонацию через языковую аккомодацию.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_21_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Anadolu madaniyati va jonli til festivali ochiq sahnasi yonida sotsiolingvist, dialektolog, diksiya murabbiyi va dramaturg turk tilining mintaqaviy shevalari hamda ijtimoiy registrlari haqida davra suhbati olib bormoqda.",
+      "altRu": "У открытой площадки фестиваля анатолийской культуры и живого слова социолингвист, диалектолог, педагог по сценической речи и драматург ведут дискуссию о региональных говорах и социальных регистрах турецкого языка.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_21",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_21_7",
+      "front": "Toplumsal damga",
+      "backUz": "Ijtimoiy stigma, tamg‘a (muayyan sheva yoki nutq xususiyatiga nisbatan salbiy baho)",
+      "backRu": "Социальная стигма (негативная оценка определённого говора или речевой черты)",
+      "ipa": "[top-lum-SAL dam-ga]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Televizyon dizilerinde bölgesel ağızların yalnızca mizah malzemesi yapılması, gereksiz bir toplumsal damga üretmektedir.",
+      "exampleUz": "Televizion seriallarda mintaqaviy shevalarning faqat hazil vositasiga aylantirilishi noo‘rin ijtimoiy tamg‘a yaratmoqda.",
+      "exampleRu": "Использование региональных говоров в сериалах исключительно ради комизма порождает социальную стигму.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_21_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Anadolu madaniyati va jonli til festivali ochiq sahnasi yonida sotsiolingvist, dialektolog, diksiya murabbiyi va dramaturg turk tilining mintaqaviy shevalari hamda ijtimoiy registrlari haqida davra suhbati olib bormoqda.",
+      "altRu": "У открытой площадки фестиваля анатолийской культуры и живого слова социолингвист, диалектолог, педагог по сценической речи и драматург ведут дискуссию о региональных говорах и социальных регистрах турецкого языка.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_21",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_21_8",
+      "front": "Göçüşme",
+      "backUz": "Metateza (so‘z ichida ikki tovushning o‘rin almashishi, mas. toprak → torpak)",
+      "backRu": "Метатеза (перестановка двух звуков внутри слова, напр. toprak → torpak)",
+      "ipa": "[gö-çüş-ME]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C2",
+      "example": "Anadolu ağızlarında «kirpik» sözcüğünün «kiprik» biçiminde söylenmesi, düzenli bir göçüşme örneğidir.",
+      "exampleUz": "Anadolu shevalarida «kirpik» so‘zining «kiprik» shaklida aytilishi muntazam metateza namunasidir.",
+      "exampleRu": "Произношение «kiprik» вместо «kirpik» в анатолийских говорах — регулярный пример метатезы.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_21_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Anadolu madaniyati va jonli til festivali ochiq sahnasi yonida sotsiolingvist, dialektolog, diksiya murabbiyi va dramaturg turk tilining mintaqaviy shevalari hamda ijtimoiy registrlari haqida davra suhbati olib bormoqda.",
+      "altRu": "У открытой площадки фестиваля анатолийской культуры и живого слова социолингвист, диалектолог, педагог по сценической речи и драматург ведут дискуссию о региональных говорах и социальных регистрах турецкого языка.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_22",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_22_1",
+      "front": "Tarih yazımı",
+      "backUz": "Tarixshunoslik, istoriografiya (tarixni tadqiq etish va yozish metodologiyasi hamda an’analari)",
+      "backRu": "Историография (методология и традиция исторического описания)",
+      "ipa": "[ta-RİH ya-zı-mı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Çağdaş tarih yazımı, yalnızca siyasi olayları sıralamak yerine toplumsal yapıları ve bellek katmanlarını çözümler.",
+      "exampleUz": "Zamonaviy tarixshunoslik faqat siyosiy voqealarni sanash o‘rniga ijtimoiy tuzilmalar va xotira qatlamlarini tahlil qiladi.",
+      "exampleRu": "Современная историография анализирует социальные структуры и пласты памяти, а не просто перечисляет политические события.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_22_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Qo‘lyozmalar va davlat arxivi tadqiqot zalida tarixshunos, paleograf, mikrotarixchi va matnshunos eski daftarlar, hoshiyadagi qaydlar va tanqidiy nashr nusxalarini qiyoslamoqda.",
+      "altRu": "В читальном зале архива и отдела рукописей историограф, палеограф, специалист по микроистории и текстолог сверяют старинные реестры, маргиналии и критические издания.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_22",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_22_2",
+      "front": "Anakronizm",
+      "backUz": "Anaxronizm (bir davrga xos bo‘lmagan tushuncha, narsa yo qarashni o‘sha davrga ko‘chirish xatosi)",
+      "backRu": "Анахронизм (перенесение понятий или реалий одной эпохи в другую)",
+      "ipa": "[a-nak-ro-NİZM]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C2",
+      "example": "On yedinci yüzyıl sefaretnamesini modern diplomasi hukukunun ölçütleriyle yargılamak açık bir anakronizm hatasıdır.",
+      "exampleUz": "XVII asr saforatnomasini zamonaviy diplomatiya huquqi mezonlari bilan baholash ochiq anaxronizm xatosidir.",
+      "exampleRu": "Судить о посольском отчёте XVII века мерками современного дипломатического права — явный анахронизм.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_22_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Qo‘lyozmalar va davlat arxivi tadqiqot zalida tarixshunos, paleograf, mikrotarixchi va matnshunos eski daftarlar, hoshiyadagi qaydlar va tanqidiy nashr nusxalarini qiyoslamoqda.",
+      "altRu": "В читальном зале архива и отдела рукописей историограф, палеограф, специалист по микроистории и текстолог сверяют старинные реестры, маргиналии и критические издания.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_22",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_22_3",
+      "front": "Bellek mekânı",
+      "backUz": "Xotira makoni (jamoaviy madaniy xotira jamlangan tarixiy maydon, bino, yodgorlik yoki ramz)",
+      "backRu": "Место памяти (символическое пространство коллективной культурной памяти)",
+      "ipa": "[bel-LEK me-ka:-nı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Tarihî kervansaray, vakfiye kayıtları ve kent arşiviyle birlikte sergilendiğinde yaşayan bir bellek mekânına dönüşür.",
+      "exampleUz": "Tarixiy karvonsaroy vaqfnoma qaydlari va shahar arxivi bilan birga namoyish etilganda tirik xotira makoniga aylanadi.",
+      "exampleRu": "Исторический караван-сарай, представленный вместе с вакфными записями и архивом, превращается в живое место памяти.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_22_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Qo‘lyozmalar va davlat arxivi tadqiqot zalida tarixshunos, paleograf, mikrotarixchi va matnshunos eski daftarlar, hoshiyadagi qaydlar va tanqidiy nashr nusxalarini qiyoslamoqda.",
+      "altRu": "В читальном зале архива и отдела рукописей историограф, палеограф, специалист по микроистории и текстолог сверяют старинные реестры, маргиналии и критические издания.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_22",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_22_4",
+      "front": "İcat edilmiş gelenek",
+      "backUz": "Ixtiro qilingan an’ana (aslida yaqin davrda yaratilib, qadimiy merosdek taqdim etiladigan odat)",
+      "backRu": "Изобретённая традиция (недавняя практика, подаваемая как древний обычай)",
+      "ipa": "[i:-CAT e-dil-miş ge-le-nek]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Arşiv belgeleri incelendiğinde «yüzyıllık tören» diye tanıtılan birçok uygulamanın aslında icat edilmiş gelenek olduğu anlaşılır.",
+      "exampleUz": "Arxiv hujjatlari tekshirilganda «asrlar osha kelayotgan marosim» deb tanishtirilgan ko‘plab odatlar aslida ixtiro qilingan an’ana ekani ma’lum bo‘ladi.",
+      "exampleRu": "Архивная проверка нередко показывает, что многие «вековые церемонии» на деле являются изобретёнными традициями.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_22_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Qo‘lyozmalar va davlat arxivi tadqiqot zalida tarixshunos, paleograf, mikrotarixchi va matnshunos eski daftarlar, hoshiyadagi qaydlar va tanqidiy nashr nusxalarini qiyoslamoqda.",
+      "altRu": "В читальном зале архива и отдела рукописей историограф, палеограф, специалист по микроистории и текстолог сверяют старинные реестры, маргиналии и критические издания.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_22",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_22_5",
+      "front": "Arşiv sessizliği",
+      "backUz": "Arxiv sukunati (hujjatlarda qayd etilmay qolgan qatlamlar, ovozlar va tarixiy bo‘shliqlar)",
+      "backRu": "Архивное молчание (умолчания и пробелы в документальном корпусе)",
+      "ipa": "[ar-ŞİV ses-siz-li-i]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Mikro tarih ve sözlü tarih yöntemleri, resmî belgelerin ardındaki arşiv sessizliğini görünür kılmaya yardımcı olur.",
+      "exampleUz": "Mikrotarix va og‘zaki tarix usullari rasmiy hujjatlar ortidagi arxiv sukunatini ko‘rinadigan qilishga yordam beradi.",
+      "exampleRu": "Методы микроистории и устной истории помогают сделать видимым архивное молчание за официальными делами.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_22_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Qo‘lyozmalar va davlat arxivi tadqiqot zalida tarixshunos, paleograf, mikrotarixchi va matnshunos eski daftarlar, hoshiyadagi qaydlar va tanqidiy nashr nusxalarini qiyoslamoqda.",
+      "altRu": "В читальном зале архива и отдела рукописей историограф, палеограф, специалист по микроистории и текстолог сверяют старинные реестры, маргиналии и критические издания.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_22",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_22_6",
+      "front": "Şeriyye sicili",
+      "backUz": "Shar’iya sijili (qozixona hukmlari, meros, oldi-sotdi va kundalik shahar hayoti qayd etilgan daftar)",
+      "backRu": "Шариатский сиджиль (реестр кадийского суда и повседневных сделок)",
+      "ipa": "[şe-riy-YE si-ci-li]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "On sekizinci yüzyıl şeriyye sicilleri, kentteki esnaf davalarını ve gündelik ticaret ilişkilerini eşsiz bir ayrıntıyla belgeler.",
+      "exampleUz": "XVIII asr shar’iya sijillari shahardagi hunarmandlar nizolari va kundalik savdo munosabatlarini betakror tafsilot bilan hujjatlashtiradi.",
+      "exampleRu": "Кадийские сиджили XVIII века с уникальной детальностью фиксируют ремесленные тяжбы и повседневную торговлю.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_22_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Qo‘lyozmalar va davlat arxivi tadqiqot zalida tarixshunos, paleograf, mikrotarixchi va matnshunos eski daftarlar, hoshiyadagi qaydlar va tanqidiy nashr nusxalarini qiyoslamoqda.",
+      "altRu": "В читальном зале архива и отдела рукописей историограф, палеограф, специалист по микроистории и текстолог сверяют старинные реестры, маргиналии и критические издания.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_22",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_22_7",
+      "front": "Tenkitli neşir",
+      "backUz": "Tanqidiy matn nashri (barcha qo‘lyozma nusxalari qiyoslanib, `nüsha farkı` ko‘rsatilgan ilmiy nashr)",
+      "backRu": "Критическое издание текста (научное издание со сверкой всех списков и разночтений)",
+      "ipa": "[ten-kit-Lİ ne-şir]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Dört farklı yazma nüsha karşılaştırılarak hazırlanan tenkitli neşir, önceki basımlardaki ciddi metin kopukluklarını giderdi.",
+      "exampleUz": "To‘rtta alohida qo‘lyozma nusxasini qiyoslab tayyorlangan tanqidiy nashr avvalgi bosmalardagi jiddiy matn uzilishlarini bartaraf etdi.",
+      "exampleRu": "Критическое издание, подготовленное по четырём рукописным спискам, устранило серьёзные лакуны прежних публикаций.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_22_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Qo‘lyozmalar va davlat arxivi tadqiqot zalida tarixshunos, paleograf, mikrotarixchi va matnshunos eski daftarlar, hoshiyadagi qaydlar va tanqidiy nashr nusxalarini qiyoslamoqda.",
+      "altRu": "В читальном зале архива и отдела рукописей историограф, палеограф, специалист по микроистории и текстолог сверяют старинные реестры, маргиналии и критические издания.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_22",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_22_8",
+      "front": "Teleolojik okuma",
+      "backUz": "Teleologik talqin (tarixni oldindan belgilangan yagona yakuniy maqsad sari muqarrar harakatdek o‘qish)",
+      "backRu": "Телеологическое прочтение (интерпретация истории как предопределённого движения к сегодняшнему итогу)",
+      "ipa": "[te-le-o-lo-JİK o-ku-ma]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Teleolojik okuma, geçmiş dönem aktörlerinin yaşadığı belirsizlikleri ve gerçekleşmemiş seçenekleri görünmez hâle getirir.",
+      "exampleUz": "Teleologik talqin o‘tmish davr ishtirokchilari boshdan kechirgan noaniqliklar va ro‘yobga chiqmagan muqobillarni ko‘rinmas qilib qo‘yadi.",
+      "exampleRu": "Телеологическое прочтение делает невидимыми неопределённость эпохи и нереализованные исторические альтернативы.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_22_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_library_research.png",
+      "alt": "Qo‘lyozmalar va davlat arxivi tadqiqot zalida tarixshunos, paleograf, mikrotarixchi va matnshunos eski daftarlar, hoshiyadagi qaydlar va tanqidiy nashr nusxalarini qiyoslamoqda.",
+      "altRu": "В читальном зале архива и отдела рукописей историограф, палеограф, специалист по микроистории и текстолог сверяют старинные реестры, маргиналии и критические издания.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_23",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_23_1",
+      "front": "Allak bullak",
+      "backUz": "Ostin-ustun, chalg‘ib-chalkashib ketgan (tartibsiz yoki sarosimali holat)",
+      "backRu": "Перевёрнутый вверх дном, в полном смятении",
+      "ipa": "[al-LAK bul-lak]",
+      "partOfSpeech": "sıfat",
+      "cefrLevel": "C2",
+      "example": "Beklenmedik karar, aylardır özenle kurulan yayın programını bir anda allak bullak etti.",
+      "exampleUz": "Kutilmagan qaror oylab sinchkovlik bilan tuzilgan nashr dasturini bir zumda ostin-ustun qilib yubordi.",
+      "exampleRu": "Неожиданное решение вмиг перевернуло вверх дном издательскую программу, строившуюся месяцами.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_23_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Istanbul adabiyot va hikoyachilik festivali ustaxonasida leksikolog, hajvchi yozuvchi, shoira va teatr rejissyori turkcha ikkilamchi so‘zlar, taqlid tovushlar va noyob iboralar haqida jonli suhbat qurmoqda.",
+      "altRu": "На мастерской стамбульского фестиваля литературы и словесности лексиколог, писатель-сатирик, поэтесса и театральный режиссёр обсуждают турецкие парные слова, звукосимволизм и редкие идиомы.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_23",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_23_2",
+      "front": "Apar topar",
+      "backUz": "Shosha-pisha, hovliqib, shoshilinch ravishda",
+      "backRu": "Впопыхах, наспех, в спешке",
+      "ipa": "[a-PAR to-par]",
+      "partOfSpeech": "zarf",
+      "cefrLevel": "C2",
+      "example": "Fırtına uyarısı gelince açık hava sahnesindeki bütün ses cihazları apar topar içeri taşındı.",
+      "exampleUz": "Bo‘ron ogohlantirishi kelgach, ochiq sahnadagi barcha ovoz uskunalari shosha-pisha ichkariga olib kirildi.",
+      "exampleRu": "После штормового предупреждения всю аппаратуру с открытой сцены впопыхах перенесли внутрь.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_23_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Istanbul adabiyot va hikoyachilik festivali ustaxonasida leksikolog, hajvchi yozuvchi, shoira va teatr rejissyori turkcha ikkilamchi so‘zlar, taqlid tovushlar va noyob iboralar haqida jonli suhbat qurmoqda.",
+      "altRu": "На мастерской стамбульского фестиваля литературы и словесности лексиколог, писатель-сатирик, поэтесса и театральный режиссёр обсуждают турецкие парные слова, звукосимволизм и редкие идиомы.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_23",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_23_3",
+      "front": "Paldır küldür",
+      "backUz": "Taraqa-turuq qilib, o‘ylab o‘tirmay shovqin bilan, to‘satdan",
+      "backRu": "С шумом и грохотом, сломя голову, очертя голову",
+      "ipa": "[pal-DIR kül-dür]",
+      "partOfSpeech": "zarf",
+      "cefrLevel": "C2",
+      "example": "Tartışmayı dinlemeden salona paldır küldür girip hüküm vermesi herkesi şaşırttı.",
+      "exampleUz": "Bahsni tinglamasdan zalga shovqin bilan kirib hukm chiqarishi hammani hayron qoldirdi.",
+      "exampleRu": "Всех поразило, что он с шумом ворвался в зал и вынес суждение, даже не выслушав дискуссию.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_23_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Istanbul adabiyot va hikoyachilik festivali ustaxonasida leksikolog, hajvchi yozuvchi, shoira va teatr rejissyori turkcha ikkilamchi so‘zlar, taqlid tovushlar va noyob iboralar haqida jonli suhbat qurmoqda.",
+      "altRu": "На мастерской стамбульского фестиваля литературы и словесности лексиколог, писатель-сатирик, поэтесса и театральный режиссёр обсуждают турецкие парные слова, звукосимволизм и редкие идиомы.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_23",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_23_4",
+      "front": "Mırın kırın etmek",
+      "backUz": "G‘ing‘ishimoq, bahona topib istar-istamas bo‘yin tovlamoq",
+      "backRu": "Мяться, отнекиваться, неохотно увиливать",
+      "ipa": "[mı-RIN kı-rın et-mek]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "C2",
+      "example": "Görev paylaşımında herkes gönüllü olurken yalnızca o mırın kırın edip sorumluluktan kaçtı.",
+      "exampleUz": "Vazifa taqsimotida hamma ko‘ngilli bo‘lib turganda faqat u g‘ing‘ishib mas’uliyatdan qochdi.",
+      "exampleRu": "При распределении обязанностей все вызвались добровольно, и лишь он мялся, уходя от ответственности.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_23_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Istanbul adabiyot va hikoyachilik festivali ustaxonasida leksikolog, hajvchi yozuvchi, shoira va teatr rejissyori turkcha ikkilamchi so‘zlar, taqlid tovushlar va noyob iboralar haqida jonli suhbat qurmoqda.",
+      "altRu": "На мастерской стамбульского фестиваля литературы и словесности лексиколог, писатель-сатирик, поэтесса и театральный режиссёр обсуждают турецкие парные слова, звукосимволизм и редкие идиомы.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_23",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_23_5",
+      "front": "Çam devirmek",
+      "backUz": "Qovun tushirmoq, noqulay va o‘rinsiz gap aytib uyatga qolmoq",
+      "backRu": "Сказать бестактность, попасть впросак, сесть в лужу",
+      "ipa": "[ÇAM de-vir-mek]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "C2",
+      "example": "Konuğun geçmişini bilmeden alaycı bir şaka yapınca bütün salonun önünde büyük bir çam devirdi.",
+      "exampleUz": "Mehmonning o‘tmishini bilmasdan kinoyali hazil qilib yuborgach, butun zal oldida katta qovun tushirdi.",
+      "exampleRu": "Отпустив язвительную шутку, не зная биографии гостя, он чудовищно оплошал перед всем залом.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_23_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Istanbul adabiyot va hikoyachilik festivali ustaxonasida leksikolog, hajvchi yozuvchi, shoira va teatr rejissyori turkcha ikkilamchi so‘zlar, taqlid tovushlar va noyob iboralar haqida jonli suhbat qurmoqda.",
+      "altRu": "На мастерской стамбульского фестиваля литературы и словесности лексиколог, писатель-сатирик, поэтесса и театральный режиссёр обсуждают турецкие парные слова, звукосимволизм и редкие идиомы.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_23",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_23_6",
+      "front": "Zülfüyâre dokunmak",
+      "backUz": "Nozik joyiga tegmoq (nufuzli shaxs yo tizimning og‘riqli, xavfli nuqtasiga tegib ketmoq)",
+      "backRu": "Задеть за живое влиятельных лиц, наступить на больную мозоль",
+      "ipa": "[zül-fü-ya:-RE do-kun-mak]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "C2",
+      "example": "Araştırmacı gazetecinin mali denetim yazısı zülfüyâre dokununca dergide hararetli bir tartışma başladı.",
+      "exampleUz": "Tadqiqotchi jurnalistning moliyaviy nazorat haqidagi maqolasi nozik joyga tegib ketgach, jurnalda qizg‘in bahs boshlandi.",
+      "exampleRu": "Когда расследование журналиста о финансовом контроле задело влиятельных лиц за живое, в редакции разгорелся жаркий спор.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_23_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Istanbul adabiyot va hikoyachilik festivali ustaxonasida leksikolog, hajvchi yozuvchi, shoira va teatr rejissyori turkcha ikkilamchi so‘zlar, taqlid tovushlar va noyob iboralar haqida jonli suhbat qurmoqda.",
+      "altRu": "На мастерской стамбульского фестиваля литературы и словесности лексиколог, писатель-сатирик, поэтесса и театральный режиссёр обсуждают турецкие парные слова, звукосимволизм и редкие идиомы.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_23",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_23_7",
+      "front": "Yansıma sözcük",
+      "backUz": "Taqlid so‘z, onomatopeya (tabiat va harakat tovushlariga taqlid qilib yasalgan so‘z)",
+      "backRu": "Звукоподражательное слово, ономатопея",
+      "ipa": "[yan-sı-MA söz-cük]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "«Şırıl şırıl» ve «patır kütür» gibi yansıma sözcükler, Türkçenin anlatımına eşsiz bir işitsel canlılık katar.",
+      "exampleUz": "«Şırıl şırıl» va «patır kütür» kabi taqlid so‘zlar turk tilining ifodasiga betakror eshitish jonliligi baxsh etadi.",
+      "exampleRu": "Звукоподражательные слова вроде «şırıl şırıl» и «patır kütür» придают турецкой речи редкую акустическую живость.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_23_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Istanbul adabiyot va hikoyachilik festivali ustaxonasida leksikolog, hajvchi yozuvchi, shoira va teatr rejissyori turkcha ikkilamchi so‘zlar, taqlid tovushlar va noyob iboralar haqida jonli suhbat qurmoqda.",
+      "altRu": "На мастерской стамбульского фестиваля литературы и словесности лексиколог, писатель-сатирик, поэтесса и театральный режиссёр обсуждают турецкие парные слова, звукосимволизм и редкие идиомы.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_23",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_23_8",
+      "front": "Deyimleşme",
+      "backUz": "Frazeologizatsiya (erkin so‘z birikmasining ko‘chma ma’noli turg‘un iboraga aylanishi)",
+      "backRu": "Фразеологизация, идиоматизация",
+      "ipa": "[de-yim-leş-ME]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C2",
+      "example": "Yüzyıllar süren deyimleşme süreci sayesinde sıradan fiil öbekleri keskin toplumsal mecazlara dönüşür.",
+      "exampleUz": "Asrlar davom etgan frazeologizatsiya jarayoni tufayli oddiy fe’l birikmalari o‘tkir ijtimoiy metaforalarga aylanadi.",
+      "exampleRu": "Благодаря многовековому процессу фразеологизации обычные глагольные сочетания превращаются в меткие социальные метафоры.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_23_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_cultural_festival.png",
+      "alt": "Istanbul adabiyot va hikoyachilik festivali ustaxonasida leksikolog, hajvchi yozuvchi, shoira va teatr rejissyori turkcha ikkilamchi so‘zlar, taqlid tovushlar va noyob iboralar haqida jonli suhbat qurmoqda.",
+      "altRu": "На мастерской стамбульского фестиваля литературы и словесности лексиколог, писатель-сатирик, поэтесса и театральный режиссёр обсуждают турецкие парные слова, звукосимволизм и редкие идиомы.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_24",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_24_1",
+      "front": "Eksiltili tümce",
+      "backUz": "To‘liqsiz (elliptik) gap — kontekstdan aniq tiklanuvchi bo‘lagi ongli tushirib qoldirilgan gap",
+      "backRu": "Эллиптическое предложение с осознанно опущенным, но контекстно восстановимым членом",
+      "ipa": "[ek-sil-ti-Lİ tüm-ce]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Romanın açılışındaki eksiltili tümceler, gereksiz ayrıntıları ayıklayarak anlatıma keskin bir ritim kazandırdı.",
+      "exampleUz": "Romanning kirishidagi elliptik gaplar keraksiz tafsilotlarni tozalab bayonga keskin ritm baxsh etdi.",
+      "exampleRu": "Эллиптические предложения в зачине романа отсекли лишние детали и придали повествованию острый ритм.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_24_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet doktorantura seminar zalida professor va tadqiqotchilar ekrandagi turkcha adabiy-ilmiy matnlarning ellipsis, nol referentsiya va koheziya zanjirlarini tahlil qilmoqda.",
+      "altRu": "В университетской аудитории аспирантского семинара профессор и исследователи разбирают на экране цепочки эллипсиса, нулевой референции и когезии в турецких текстах.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_24",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_24_2",
+      "front": "Sıfır gönderim",
+      "backUz": "Nol referentsiya / nol anafora — olmoshni takrorlamasdan shaxs qo‘shimchasi va kontekst orqali subyektni bog‘lash",
+      "backRu": "Нулевая анафора (нулевая референция) — связывание субъекта без повтора местоимения",
+      "ipa": "[sı-FIR gön-de-rim]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Türkçede kişi ekleri özneyi zaten işaretlediği için aynı özne boyunca sıfır gönderim metne akıcılık kazandırır.",
+      "exampleUz": "Turk tilida shaxs qo‘shimchalari egani shundoq ham ko‘rsatgani uchun bitta ega davomida nol referentsiya matnga ravonlik beradi.",
+      "exampleRu": "Поскольку личные аффиксы в турецком уже маркируют субъект, нулевая анафора при сохранении подлежащего делает текст плавным.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_24_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet doktorantura seminar zalida professor va tadqiqotchilar ekrandagi turkcha adabiy-ilmiy matnlarning ellipsis, nol referentsiya va koheziya zanjirlarini tahlil qilmoqda.",
+      "altRu": "В университетской аудитории аспирантского семинара профессор и исследователи разбирают на экране цепочки эллипсиса, нулевой референции и когезии в турецких текстах.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_24",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_24_3",
+      "front": "Gönderim zinciri",
+      "backUz": "Referensial zanjir — matn bo‘ylab bitta subyekt yoki tushunchani bog‘lab boruvchi ifodalar tizmasi",
+      "backRu": "Референциальная цепочка — ряд языковых средств, связывающих один референт через весь текст",
+      "ipa": "[gön-de-RİM zin-ci-ri]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Makalede «el yazması», «bu tarihî belge» ve «yapıt» ögeleri kesintisiz bir gönderim zinciri kurmaktadır.",
+      "exampleUz": "Maqolada «el yazması», «bu tarihî belge» va «yapıt» unsurlari uzluksiz referensial zanjir hosil qilmoqda.",
+      "exampleRu": "В статье элементы «el yazması», «bu tarihî belge» и «yapıt» выстраивают непрерывную референциальную цепочку.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_24_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet doktorantura seminar zalida professor va tadqiqotchilar ekrandagi turkcha adabiy-ilmiy matnlarning ellipsis, nol referentsiya va koheziya zanjirlarini tahlil qilmoqda.",
+      "altRu": "В университетской аудитории аспирантского семинара профессор и исследователи разбирают на экране цепочки эллипсиса, нулевой референции и когезии в турецких текстах.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_24",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_24_4",
+      "front": "Sözcüksel bağlaşıklık",
+      "backUz": "Leksik koheziya — giperonim, giponim, meronimiya va sinonimlar tarmog‘i orqali matnni bog‘lash",
+      "backRu": "Лексическая когезия — связность текста через гиперонимы, гипонимы, меронимию и синонимы",
+      "ipa": "[söz-cük-SEL ba:-la-şık-lık]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Üst anlamlı sözcükler ve parça-bütün ilişkisiyle kurulan sözcüksel bağlaşıklık, monoton tekrarları önler.",
+      "exampleUz": "Giperonimlar va qism-butun munosabati bilan qurilgan leksik koheziya zerikarli takrorlarning oldini oladi.",
+      "exampleRu": "Лексическая когезия через гиперонимы и отношение «часть — целое» избавляет текст от монотонных повторов.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_24_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet doktorantura seminar zalida professor va tadqiqotchilar ekrandagi turkcha adabiy-ilmiy matnlarning ellipsis, nol referentsiya va koheziya zanjirlarini tahlil qilmoqda.",
+      "altRu": "В университетской аудитории аспирантского семинара профессор и исследователи разбирают на экране цепочки эллипсиса, нулевой референции и когезии в турецких текстах.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_24",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_24_5",
+      "front": "Metin tutarlılığı",
+      "backUz": "Matn kogerentligi — qismlar o‘rtasidagi chuqur mantiqiy va mazmuniy yaxlitlik",
+      "backRu": "Когерентность текста — глубинная логическая и смысловая цельность",
+      "ipa": "[me-TİN tu-tar-lı-lı-ı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Yüzeyde bolca bağlaç bulunsa bile düşünce sıçramaları varsa gerçek bir metin tutarlılığından söz edilemez.",
+      "exampleUz": "Sirtdan ko‘plab bog‘lovchilar bo‘lsa ham, fikr sakrashlari mavjud bo‘lsa haqiqiy matn kogerentligi haqida gapirib bo‘lmaydi.",
+      "exampleRu": "Даже при обилии внешних союзов нельзя говорить о подлинной когерентности, если в тексте есть скачки мысли.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_24_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet doktorantura seminar zalida professor va tadqiqotchilar ekrandagi turkcha adabiy-ilmiy matnlarning ellipsis, nol referentsiya va koheziya zanjirlarini tahlil qilmoqda.",
+      "altRu": "В университетской аудитории аспирантского семинара профессор и исследователи разбирают на экране цепочки эллипсиса, нулевой референции и когезии в турецких текстах.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_24",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_24_6",
+      "front": "İzlek-yorum dizilimi",
+      "backUz": "Tema-rema joylashuvi — ma’lum axborotni gap boshida, yangi urg‘uli axborotni kesim oldida joylashtirish tartibi",
+      "backRu": "Актуальное членение (порядок «тема — рема») — распределение известной и новой информации",
+      "ipa": "[iz-LEK yo-RUM di-zi-li-mi]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "İzlek-yorum dizilimi dengeli kurulduğunda önceki cümlenin yeni bilgisi sonraki cümlenin bilinen dayanağına dönüşür.",
+      "exampleUz": "Tema-rema joylashuvi muvozanatli qurilganda oldingi gapning yangi axboroti keyingi gapning ma’lum tayanchiga aylanadi.",
+      "exampleRu": "При сбалансированном актуальном членении новая информация предыдущей фразы становится известной опорой следующей.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_24_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet doktorantura seminar zalida professor va tadqiqotchilar ekrandagi turkcha adabiy-ilmiy matnlarning ellipsis, nol referentsiya va koheziya zanjirlarini tahlil qilmoqda.",
+      "altRu": "В университетской аудитории аспирантского семинара профессор и исследователи разбирают на экране цепочки эллипсиса, нулевой референции и когезии в турецких текстах.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_24",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_24_7",
+      "front": "Bağlaçsız anlatım",
+      "backUz": "Asindeton, bog‘lovchisiz ifoda — mantiqiy aloqani kontekst va tinish belgilari zimmasiga yuklash usuli",
+      "backRu": "Бессоюзие, асиндетон — передача логических связей через пунктуацию и контекст без союзов",
+      "ipa": "[ba:-laç-SIZ an-la-tım]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Öykünün gerilimli sahnesinde bağlaçsız anlatım ve virgülle bağlama, okuma temposunu belirgin biçimde hızlandırdı.",
+      "exampleUz": "Hikoyaning keskin sahnasida bog‘lovchisiz bayon va vergul bilan bog‘lash o‘qish sur’atini sezilarli tezlashtirdi.",
+      "exampleRu": "В напряжённой сцене рассказа бессоюзие и соединение через запятую заметно ускорили темп чтения.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_24_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet doktorantura seminar zalida professor va tadqiqotchilar ekrandagi turkcha adabiy-ilmiy matnlarning ellipsis, nol referentsiya va koheziya zanjirlarini tahlil qilmoqda.",
+      "altRu": "В университетской аудитории аспирантского семинара профессор и исследователи разбирают на экране цепочки эллипсиса, нулевой референции и когезии в турецких текстах.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_24",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_24_8",
+      "front": "Ek eksiltisi",
+      "backUz": "Qo‘shimcha ellipsisi — uyushiq bo‘laklarda umumiy qo‘shimchani faqat oxirgi unsurga qo‘shish",
+      "backRu": "Групповое оформление (подвешенная аффиксация) — присоединение общего аффикса к последнему однородному члену",
+      "ipa": "[EK ek-sil-ti-si]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "«Taşkent ve Semerkant'taki yazmalar» tamlamasında uygulanan ek eksiltisi, ifadeyi gereksiz tekrardan kurtarır.",
+      "exampleUz": "«Taşkent ve Semerkant'taki yazmalar» birikmasida qo‘llangan qo‘shimcha ellipsisi iborani keraksiz takrordan xalos qiladi.",
+      "exampleRu": "Групповое оформление в сочетании «Taşkent ve Semerkant'taki yazmalar» избавляет фразу от лишнего повтора.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_24_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_university_lecture.png",
+      "alt": "Universitet doktorantura seminar zalida professor va tadqiqotchilar ekrandagi turkcha adabiy-ilmiy matnlarning ellipsis, nol referentsiya va koheziya zanjirlarini tahlil qilmoqda.",
+      "altRu": "В университетской аудитории аспирантского семинара профессор и исследователи разбирают на экране цепочки эллипсиса, нулевой референции и когезии в турецких текстах.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_25",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_25_1",
+      "front": "Yazar sesi",
+      "backUz": "Muallif ovozi — matnda muallifning o‘ziga xos ohangi, didi va dunyoqarashi",
+      "backRu": "Авторский голос — узнаваемая интонация, оптика и стилевая индивидуальность автора",
+      "ipa": "[ya-ZAR se-si]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Okur, nitelikli bir köşe yazısını daha ilk paragraftaki özgün yazar sesinden tanır.",
+      "exampleUz": "O‘quvchi sifatli publitsistik ustunni ilk abzasdayoq o‘ziga xos muallif ovozidan taniydi.",
+      "exampleRu": "Читатель узнаёт качественную колонку уже с первого абзаца по неповторимому авторскому голосу.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_25_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Mustaqil madaniy-tahliliy nashr va media studiyasi tahririyatida tajribali sharhlovchi, madaniyat muharriri, yosh publitsist va faktcheking muharriri ertangi sonning köşe yazısı qoralamasini muhokama qilmoqda.",
+      "altRu": "В редакции независимого культурно-аналитического издания и медиастудии опытный колумнист, редактор культуры, молодой публицист и редактор фактчекинга обсуждают черновик завтрашней колонки.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_25",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_25_2",
+      "front": "Açılış kancası",
+      "backUz": "Boshlang‘ich ilgak — o‘quvchi diqqatini birinchi satrdanoq tortadigan kirish usuli",
+      "backRu": "Вступительный крючок — зачин, мгновенно захватывающий внимание читателя",
+      "ipa": "[a-çı-LIŞ kan-ca-sı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Gündelik bir gözlemle kurulan güçlü bir açılış kancası, basmakalıp girişlerin aksine okuru hemen metne çeker.",
+      "exampleUz": "Kundalik kuzatuv asosida qurilgan kuchli boshlang‘ich ilgak siyqa kirishlardan farqli o‘laroq o‘quvchini darhol matnga tortadi.",
+      "exampleRu": "Сильный вступительный крючок на основе повседневного наблюдения сразу вовлекает читателя в текст.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_25_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Mustaqil madaniy-tahliliy nashr va media studiyasi tahririyatida tajribali sharhlovchi, madaniyat muharriri, yosh publitsist va faktcheking muharriri ertangi sonning köşe yazısı qoralamasini muhokama qilmoqda.",
+      "altRu": "В редакции независимого культурно-аналитического издания и медиастудии опытный колумнист, редактор культуры, молодой публицист и редактор фактчекинга обсуждают черновик завтрашней колонки.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_25",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_25_3",
+      "front": "Kapanış vurgusu",
+      "backUz": "Yakuniy zarba / urg‘u — maqola oxirida xotirada uzoq qoladigan ta’sirchan xulosa nuqtasi",
+      "backRu": "Финальный акцент — сильная концовка, закрепляющая впечатление от статьи",
+      "ipa": "[ka-pa-NIŞ vur-gu-su]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Açılıştaki imgeye ustaca dönen kapanış vurgusu, yazının okur zihninde kalıcı izlenim bırakmasını sağladı.",
+      "exampleUz": "Kirishdagi obrazga mohirona qaytgan yakuniy urg‘u maqolaning o‘quvchi xotirasida barqaror iz qoldirishini ta’minladi.",
+      "exampleRu": "Финальный акцент, изящно возвращающийся к образу из зачина, обеспечил статье стойкое впечатление.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_25_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Mustaqil madaniy-tahliliy nashr va media studiyasi tahririyatida tajribali sharhlovchi, madaniyat muharriri, yosh publitsist va faktcheking muharriri ertangi sonning köşe yazısı qoralamasini muhokama qilmoqda.",
+      "altRu": "В редакции независимого культурно-аналитического издания и медиастудии опытный колумнист, редактор культуры, молодой публицист и редактор фактчекинга обсуждают черновик завтрашней колонки.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_25",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_25_4",
+      "front": "Mesafeli ironi",
+      "backUz": "Bosiq va masofali kinoya — g‘azabga berilmay nazokatli va aql bilan istehzo qilish usuli",
+      "backRu": "Отстранённая (сдержанная) ирония — изящная насмешка без злобы и крика",
+      "ipa": "[me-sa:-fe-Lİ i-ro-ni]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Yazar, sert suçlamalar yerine mesafeli ironi kullanarak toplumsal çelişkiyi çok daha etkili biçimde gösterdi.",
+      "exampleUz": "Muallif keskin ayblovlar o‘rniga bosiq kinoya qo‘llab ijtimoiy ziddiyatni ancha ta’sirchan ko‘rsatdi.",
+      "exampleRu": "Используя сдержанную иронию вместо резких обвинений, автор куда убедительнее вскрыл социальное противоречие.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_25_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Mustaqil madaniy-tahliliy nashr va media studiyasi tahririyatida tajribali sharhlovchi, madaniyat muharriri, yosh publitsist va faktcheking muharriri ertangi sonning köşe yazısı qoralamasini muhokama qilmoqda.",
+      "altRu": "В редакции независимого культурно-аналитического издания и медиастудии опытный колумнист, редактор культуры, молодой публицист и редактор фактчекинга обсуждают черновик завтрашней колонки.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_25",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_25_5",
+      "front": "İnce dokundurma",
+      "backUz": "Nozik chimchilash — parda ortidagi nafis, ammo nishonga aniq teguvchi tanqid",
+      "backRu": "Тонкая шпилька — изящный, меткий критический намёк",
+      "ipa": "[in-CE do-kun-dur-ma]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Paragrafın sonundaki ince dokundurma, kimseyi kırmadan tartışmanın asıl düğümüne parmak bastı.",
+      "exampleUz": "Abzas oxiridagi nozik chimchilash hech kimni ranjitmay bahsning asl tuguniga aniq barmoq bosdi.",
+      "exampleRu": "Тонкая шпилька в конце абзаца, никого не оскорбляя, точно указала на главный узел спора.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_25_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Mustaqil madaniy-tahliliy nashr va media studiyasi tahririyatida tajribali sharhlovchi, madaniyat muharriri, yosh publitsist va faktcheking muharriri ertangi sonning köşe yazısı qoralamasini muhokama qilmoqda.",
+      "altRu": "В редакции независимого культурно-аналитического издания и медиастудии опытный колумнист, редактор культуры, молодой публицист и редактор фактчекинга обсуждают черновик завтрашней колонки.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_25",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_25_6",
+      "front": "Basmakalıp ifade",
+      "backUz": "Siyqasi chiqqan qolip ibora, klishe",
+      "backRu": "Штамп, избитое выражение, клише",
+      "ipa": "[bas-ma-ka-LIP i-fa:-de]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Sözcük seçiciliği yüksek bir denemede basmakalıp ifadelere ve yapmacık süslemelere kesinlikle yer yoktur.",
+      "exampleUz": "So‘z tanlash talabchanligi yuksak esseda siyqasi chiqqan iboralar va yasama bezaklarga aslo o‘rin yo‘q.",
+      "exampleRu": "В эссе с высокой лексической взыскательностью нет места штампам и вычурным украшениям.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_25_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Mustaqil madaniy-tahliliy nashr va media studiyasi tahririyatida tajribali sharhlovchi, madaniyat muharriri, yosh publitsist va faktcheking muharriri ertangi sonning köşe yazısı qoralamasini muhokama qilmoqda.",
+      "altRu": "В редакции независимого культурно-аналитического издания и медиастудии опытный колумнист, редактор культуры, молодой публицист и редактор фактчекинга обсуждают черновик завтрашней колонки.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_25",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_25_7",
+      "front": "Demlendirmek",
+      "backUz": "Dam yedirmoq — qoralamani biroz tindirib, his-hayajonsiz sovuq ko‘z bilan tahrirga tayyorlamoq",
+      "backRu": "Дать тексту отлежаться (вызреть) перед холодной редактурой",
+      "ipa": "[dem-len-dir-MEK]",
+      "partOfSpeech": "fiil",
+      "cefrLevel": "C2",
+      "example": "İlk taslağı bir gün demlendirmek, yazarın kendi metnine yabancı bir editör gözüyle bakmasını sağlar.",
+      "exampleUz": "Dastlabki qoralamani bir kun dam yedirish muallifning o‘z matniga begona muharrir ko‘zi bilan qarashini ta’minlaydi.",
+      "exampleRu": "Сутки выдержки черновика позволяют автору взглянуть на собственный текст глазами стороннего редактора.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_25_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Mustaqil madaniy-tahliliy nashr va media studiyasi tahririyatida tajribali sharhlovchi, madaniyat muharriri, yosh publitsist va faktcheking muharriri ertangi sonning köşe yazısı qoralamasini muhokama qilmoqda.",
+      "altRu": "В редакции независимого культурно-аналитического издания и медиастудии опытный колумнист, редактор культуры, молодой публицист и редактор фактчекинга обсуждают черновик завтрашней колонки.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_25",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_25_8",
+      "front": "İkna dengesi",
+      "backUz": "Ishontirish muvozanati — ritorikada etos (ishonchlilik), logos (mantiq) va pafos (hissiyot) uyg‘unligi",
+      "backRu": "Баланс убеждения — соразмерность этоса, логоса и пафоса в публицистике",
+      "ipa": "[ik-NA: den-ge-si]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Güçlü bir köşe yazısı, yazar güvenilirliği ile mantıksal ve duygusal çağrılar arasında ince bir ikna dengesi kurar.",
+      "exampleUz": "Kuchli publitsistik ustun muallif ishonchliligi bilan mantiqiy hamda hissiy murojaatlar o‘rtasida nozik ishontirish muvozanatini quradi.",
+      "exampleRu": "Сильная колонка выстраивает тонкий баланс убеждения между авторитетом автора, логикой и эмоцией.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_25_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_news_studio.png",
+      "alt": "Mustaqil madaniy-tahliliy nashr va media studiyasi tahririyatida tajribali sharhlovchi, madaniyat muharriri, yosh publitsist va faktcheking muharriri ertangi sonning köşe yazısı qoralamasini muhokama qilmoqda.",
+      "altRu": "В редакции независимого культурно-аналитического издания и медиастудии опытный колумнист, редактор культуры, молодой публицист и редактор фактчекинга обсуждают черновик завтрашней колонки.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_26",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_26_1",
+      "front": "Yüksek bağlamlı kültür",
+      "backUz": "Yuqori kontekstli madaniyat — ma’noning katta qismi ohang, ishora va munosabatdan anglanadigan madaniyat",
+      "backRu": "Высококонтекстная культура — культура, где значительная часть смысла передаётся тоном, намёком и контекстом",
+      "ipa": "[yük-SEK ba:-lam-lı kül-tür]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Yüksek bağlamlı kültürlerde doğrudan ve sert bir reddediş, karşı tarafın itibarını zedeleyen kaba bir tavır sayılabilir.",
+      "exampleUz": "Yuqori kontekstli madaniyatlarda keskin va to‘g‘ridan-to‘g‘ri rad etish qarshi tomon obro‘siga putur yetkazuvchi qo‘pol munosabat sanalishi mumkin.",
+      "exampleRu": "В высококонтекстных культурах резкий прямой отказ может восприниматься как грубое ущемление репутации партнёра.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_26_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_workplace_meeting.png",
+      "alt": "Istanbuldagi xalqaro konsorsium muzokara zalida bosh vositachi hamda Turkiya, O‘zbekiston va Yevropa delegatsiyalari vakillari taranglikni yumshatib umumiy kelishuv paketini muhokama qilmoqda.",
+      "altRu": "В переговорном зале международного консорциума в Стамбуле главный медиатор и представители делегаций Турции, Узбекистана и Европы снимают напряжённость и согласовывают пакетное решение.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_26",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_26_2",
+      "front": "Yüz kurtarma",
+      "backUz": "Yuzini (obro‘sini) saqlab qolish — muzokarada sherik sha’nini yo‘qotmasdan chekinishi yoki kelishishi uchun imkon",
+      "backRu": "Сохранение лица — прагматическая стратегия, позволяющая партнёру пойти на компромисс без утраты достоинства",
+      "ipa": "[YÜZ kur-tar-ma]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Arabulucu, karşı tarafa yüz kurtarma alanı açtığında en katı heyet bile uzlaşı masasına onurla dönebilir.",
+      "exampleUz": "Vositachi qarshi tomonga yuz saqlash maydonini ochganda eng qattiq delegatsiya ham murosa stoliga sha’ni bilan qayta oladi.",
+      "exampleRu": "Когда медиатор оставляет партнёру пространство для сохранения лица, даже самая жёсткая делегация возвращается к компромиссу с достоинством.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_26_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_workplace_meeting.png",
+      "alt": "Istanbuldagi xalqaro konsorsium muzokara zalida bosh vositachi hamda Turkiya, O‘zbekiston va Yevropa delegatsiyalari vakillari taranglikni yumshatib umumiy kelishuv paketini muhokama qilmoqda.",
+      "altRu": "В переговорном зале международного консорциума в Стамбуле главный медиатор и представители делегаций Турции, Узбекистана и Европы снимают напряжённость и согласовывают пакетное решение.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_26",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_26_3",
+      "front": "Yeniden çerçeveleme",
+      "backUz": "Qayta ramkalash (refreyming) — shaxsiy ayblov va nizoni umumiy yechim talab qiluvchi neytral muammo sifatida qayta ifodalash",
+      "backRu": "Рефрейминг — переформулирование обвинения и спора в нейтральную общую задачу",
+      "ipa": "[ye-ni-DEN çer-çe-ve-le-me]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C2",
+      "example": "Baş arabulucunun yaptığı ustaca yeniden çerçeveleme, kişisel suçlamaları ortak bir teknik çözüm arayışına dönüştürdü.",
+      "exampleUz": "Bosh vositachining mohirona qayta ramkalashi shaxsiy ayblovlarni umumiy texnik yechim izlashga aylantirdi.",
+      "exampleRu": "Мастерский рефрейминг главного медиатора превратил личные обвинения в совместный поиск технического решения.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_26_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_workplace_meeting.png",
+      "alt": "Istanbuldagi xalqaro konsorsium muzokara zalida bosh vositachi hamda Turkiya, O‘zbekiston va Yevropa delegatsiyalari vakillari taranglikni yumshatib umumiy kelishuv paketini muhokama qilmoqda.",
+      "altRu": "В переговорном зале международного консорциума в Стамбуле главный медиатор и представители делегаций Турции, Узбекистана и Европы снимают напряжённость и согласовывают пакетное решение.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_26",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_26_4",
+      "front": "Yansıtıcı dinleme",
+      "backUz": "Aks ettiruvchi tinglash — suhbatdosh fikri va xavotirini o‘z so‘zi bilan xolis tasdiqlab qaytarish usuli",
+      "backRu": "Рефлексивное слушание — беспристрастное перефразирование и подтверждение услышанного от партнёра",
+      "ipa": "[yan-sı-tı-CI din-le-me]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Yansıtıcı dinleme sayesinde her iki heyet de kendi kaygısının gerçekten anlaşıldığını hissedip savunmadan çıktı.",
+      "exampleUz": "Aks ettiruvchi tinglash tufayli har ikki delegatsiya ham o‘z xavotiri chindan tushunilganini his etib himoya holatidan chiqdi.",
+      "exampleRu": "Благодаря рефлексивному слушанию обе делегации почувствовали, что их тревога услышана, и вышли из обороны.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_26_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_workplace_meeting.png",
+      "alt": "Istanbuldagi xalqaro konsorsium muzokara zalida bosh vositachi hamda Turkiya, O‘zbekiston va Yevropa delegatsiyalari vakillari taranglikni yumshatib umumiy kelishuv paketini muhokama qilmoqda.",
+      "altRu": "В переговорном зале международного консорциума в Стамбуле главный медиатор и представители делегаций Турции, Узбекистана и Европы снимают напряжённость и согласовывают пакетное решение.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_26",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_26_5",
+      "front": "İhtiyaç odaklı müzakere",
+      "backUz": "Ehtiyoj va manfaatlarga yo‘naltirilgan muzokara — qattiq pozitsiya o‘rniga asl tub maqsadlarni uyg‘unlashtirish",
+      "backRu": "Переговоры, ориентированные на интересы — согласование глубинных потребностей вместо жёсткого торга",
+      "ipa": "[ih-ti-YAÇ o-dak-lı mü-za:-ke-re]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Konum pazarlığından ihtiyaç odaklı müzakereye geçildiğinde taraflar kısa sürede karşılıklı kazanım paketini kurdu.",
+      "exampleUz": "Pozitsiyaviy savdolashuvdan ehtiyojga yo‘naltirilgan muzokaraga o‘tilganda tomonlar qisqa vaqtda o‘zaro manfaatli paketni tuzdi.",
+      "exampleRu": "Перейдя от позиционного торга к переговорам по интересам, стороны быстро собрали взаимовыгодный пакет.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_26_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_workplace_meeting.png",
+      "alt": "Istanbuldagi xalqaro konsorsium muzokara zalida bosh vositachi hamda Turkiya, O‘zbekiston va Yevropa delegatsiyalari vakillari taranglikni yumshatib umumiy kelishuv paketini muhokama qilmoqda.",
+      "altRu": "В переговорном зале международного консорциума в Стамбуле главный медиатор и представители делегаций Турции, Узбекистана и Европы снимают напряжённость и согласовывают пакетное решение.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_26",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_26_6",
+      "front": "Asgari müşterek",
+      "backUz": "Eng kam umumiy kelishuv nuqtasi, barcha tomonlar qabul qila oladigan tayanch asos",
+      "backRu": "Минимальный общий знаменатель, базовый консенсус сторон",
+      "ipa": "[as-ga-Rİ: müş-te-rek]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Görüşmeler tıkandığında önce tüm tarafların üzerinde uzlaştığı asgari müşterekten başlamak güveni yeniden kurar.",
+      "exampleUz": "Muzokaralar to‘xtab qolganda avval barcha tomonlar rozi bo‘lgan eng kam umumiy asosdan boshlash ishonchni qayta tiklaydi.",
+      "exampleRu": "Когда переговоры заходят в тупик, опора на минимальный общий знаменатель помогает заново выстроить доверие.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_26_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_workplace_meeting.png",
+      "alt": "Istanbuldagi xalqaro konsorsium muzokara zalida bosh vositachi hamda Turkiya, O‘zbekiston va Yevropa delegatsiyalari vakillari taranglikni yumshatib umumiy kelishuv paketini muhokama qilmoqda.",
+      "altRu": "В переговорном зале международного консорциума в Стамбуле главный медиатор и представители делегаций Турции, Узбекистана и Европы снимают напряжённость и согласовывают пакетное решение.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_26",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_26_7",
+      "front": "Müzakere marjı",
+      "backUz": "Muzokara zaxirasi / oralig‘i — tomon oqilona moslashuvchanlik ko‘rsata oladigan chegaralar",
+      "backRu": "Пространство для манёвра на переговорах, переговорный люфт",
+      "ipa": "[mü-za:-ke-RE mar-jı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Esnemeyen koşulumuz güvenlik denetimidir; ancak ara teslim tarihlerinde geniş bir müzakere marjımız bulunuyor.",
+      "exampleUz": "O‘zgarmas shartimiz xavfsizlik auditidir; biroq oraliq topshirish sanalarida keng muzokara zaxiramiz mavjud.",
+      "exampleRu": "Наше жёсткое условие — аудит безопасности, однако в сроках промежуточных этапов у нас широкий переговорный люфт.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_26_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_workplace_meeting.png",
+      "alt": "Istanbuldagi xalqaro konsorsium muzokara zalida bosh vositachi hamda Turkiya, O‘zbekiston va Yevropa delegatsiyalari vakillari taranglikni yumshatib umumiy kelishuv paketini muhokama qilmoqda.",
+      "altRu": "В переговорном зале международного консорциума в Стамбуле главный медиатор и представители делегаций Турции, Узбекистана и Европы снимают напряжённость и согласовывают пакетное решение.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_26",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_26_8",
+      "front": "Sürdürülebilir uzlaşı",
+      "backUz": "Barqaror va uzoq muddatli kelishuv — barcha tomonlar ixtiyoriy bajara oladigan mustahkam konsensus",
+      "backRu": "Устойчивый консенсус — долгосрочное соглашение, опирающееся на баланс интересов",
+      "ipa": "[sür-dü-rü-le-bi-LİR uz-la-şı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Kademeli güven adımları ve açık iletişimle örülen sürdürülebilir uzlaşı, geçici bir ateşkesin çok ötesine geçer.",
+      "exampleUz": "Bosqichma-bosqich ishonch qadamlari va ochiq muloqot bilan qurilgan barqaror kelishuv vaqtinchalik sulhdan ancha uzoqqa boradi.",
+      "exampleRu": "Устойчивый консенсус, построенный на пошаговых мерах доверия и открытом диалоге, прочнее любого временного перемирия.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_26_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_workplace_meeting.png",
+      "alt": "Istanbuldagi xalqaro konsorsium muzokara zalida bosh vositachi hamda Turkiya, O‘zbekiston va Yevropa delegatsiyalari vakillari taranglikni yumshatib umumiy kelishuv paketini muhokama qilmoqda.",
+      "altRu": "В переговорном зале международного консорциума в Стамбуле главный медиатор и представители делегаций Турции, Узбекистана и Европы снимают напряжённость и согласовывают пакетное решение.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_27",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_27_1",
+      "front": "Gömülülük",
+      "backUz": "Ijtimoiy muhitga singganlik, ukorenyonnost (Karl Polani va Mark Granovetter tushunchasi)",
+      "backRu": "Укоренённость (встроенность экономики в социальные связи и нормы)",
+      "ipa": "[gö-mü-lü-LÜK]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C2",
+      "example": "Karl Polanyi'nin gömülülük kavramı, ekonomik ilişkilerin toplumsal ağlardan ve ahlaki normlardan büsbütün kopamayacağını savunur.",
+      "exampleUz": "Karl Polanining ijtimoiy singganlik tushunchasi iqtisodiy munosabatlar ijtimoiy tarmoqlar va axloqiy me’yorlardan butunlay uzila olmasligini ta’kidlaydi.",
+      "exampleRu": "Понятие укоренённости Карла Поланьи утверждает, что экономические отношения не могут полностью оторваться от социальных сетей и моральных норм.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_27_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_finance_economy.png",
+      "alt": "Istanbuldagi zamonaviy iqtisodiyot va sotsiologiya tadqiqot markazida to‘rt nafar ekspert global transformatsiya va mehnat bozori ma’lumotlarini muhokama qilmoqda.",
+      "altRu": "Четверо экспертов в современном исследовательском центре экономики и социологии в Стамбуле обсуждают данные о глобальной трансформации и рынке труда.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_27",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_27_2",
+      "front": "Finansallaşma",
+      "backUz": "Moliyaviylashuv, finansializatsiya (real ishlab chiqarish ustidan moliya sektori ustunligi)",
+      "backRu": "Финансиализация (доминирование финансового сектора над реальным производством)",
+      "ipa": "[fi-nan-sal-laş-MA]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C2",
+      "example": "Konutun barınma hakkından çıkıp küresel yatırım aracına dönüşmesi, çağdaş kentlerdeki finansallaşma dalgasının en çarpıcı göstergesidir.",
+      "exampleUz": "Uy-joyning yashash huquqidan chiqib global sarmoya vositasiga aylanishi zamonaviy shaharlardagi moliyaviylashuv to‘lqinining eng yaqqol belgisidir.",
+      "exampleRu": "Превращение жилья из права на кров в глобальный инвестиционный инструмент — ярчайший показатель современной финансиализации городов.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_27_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_finance_economy.png",
+      "alt": "Istanbuldagi zamonaviy iqtisodiyot va sotsiologiya tadqiqot markazida to‘rt nafar ekspert global transformatsiya va mehnat bozori ma’lumotlarini muhokama qilmoqda.",
+      "altRu": "Четверо экспертов в современном исследовательском центре экономики и социологии в Стамбуле обсуждают данные о глобальной трансформации и рынке труда.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_27",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_27_3",
+      "front": "Güvencesizleştirme",
+      "backUz": "Prekarizatsiya (mehnat kafolatlarining tizimli ravishda qisqarishi)",
+      "backRu": "Прекаризация (системное сокращение трудовых гарантий)",
+      "ipa": "[gü-ven-ce-siz-leş-tir-ME]",
+      "partOfSpeech": "isim",
+      "cefrLevel": "C2",
+      "example": "Platforma dayalı parça başı çalışma biçimleri, yüksek eğitimli hizmet alanlarında dahi derin bir güvencesizleştirme süreci başlatmıştır.",
+      "exampleUz": "Platformaga tayangan ishbay mehnat shakllari hatto oliy ma’lumotli xizmat sohalarida ham chuqur prekarizatsiya jarayonini boshlab berdi.",
+      "exampleRu": "Платформенные формы сдельной занятости запустили глубокий процесс прекаризации даже в высокообразованных сферах услуг.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_27_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_finance_economy.png",
+      "alt": "Istanbuldagi zamonaviy iqtisodiyot va sotsiologiya tadqiqot markazida to‘rt nafar ekspert global transformatsiya va mehnat bozori ma’lumotlarini muhokama qilmoqda.",
+      "altRu": "Четверо экспертов в современном исследовательском центре экономики и социологии в Стамбуле обсуждают данные о глобальной трансформации и рынке труда.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_27",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_27_4",
+      "front": "Görünmeyen emek",
+      "backUz": "Ko‘rinmas mehnat (YIMda hisobga olinmaydigan haq to‘lanmaydigan uy va parvarish mehnati)",
+      "backRu": "Невидимый (неоплачиваемый) домашний труд и труд по уходу",
+      "ipa": "[gö-RÜN-me-yen e-mek]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Hanelerdeki karşılıksız bakım işlerinden oluşan görünmeyen emek, ücretli iş gücü piyasasının sessiz ama vazgeçilmez altyapısıdır.",
+      "exampleUz": "Xonadonlardagi haq to‘lanmaydigan parvarish ishlaridan iborat ko‘rinmas mehnat yollanma mehnat bozorining jimjit, ammo ajralmas poydevoridir.",
+      "exampleRu": "Невидимый неоплачиваемый труд по уходу в домохозяйствах служит тихим, но незаменимым фундаментом рынка наёмного труда.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_27_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_finance_economy.png",
+      "alt": "Istanbuldagi zamonaviy iqtisodiyot va sotsiologiya tadqiqot markazida to‘rt nafar ekspert global transformatsiya va mehnat bozori ma’lumotlarini muhokama qilmoqda.",
+      "altRu": "Четверо экспертов в современном исследовательском центре экономики и социологии в Стамбуле обсуждают данные о глобальной трансформации и рынке труда.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_27",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_27_5",
+      "front": "Adil geçiş",
+      "backUz": "Adolatli o‘tish (yashil iqtisodiyotga o‘tishda ko‘mir va og‘ir sanoat ishchilarini himoyalash tamoyili)",
+      "backRu": "Справедливый переход (социальная защита работников при зелёной трансформации)",
+      "ipa": "[a:-DİL ge-çiş]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Kömür havzalarında yeni beceri kazandırma ve gelir desteği olmadan tasarlanan bir yeşil dönüşüm, adil geçiş ilkesini karşılayamaz.",
+      "exampleUz": "Ko‘mir havzalarida qayta kasbga o‘qitish va daromad qo‘llovisiz tuzilgan yashil transformatsiya adolatli o‘tish tamoyiliga javob bera olmaydi.",
+      "exampleRu": "Зелёная трансформация без переобучения и поддержки доходов в угольных регионах не соответствует принципу справедливого перехода.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_27_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_finance_economy.png",
+      "alt": "Istanbuldagi zamonaviy iqtisodiyot va sotsiologiya tadqiqot markazida to‘rt nafar ekspert global transformatsiya va mehnat bozori ma’lumotlarini muhokama qilmoqda.",
+      "altRu": "Четверо экспертов в современном исследовательском центре экономики и социологии в Стамбуле обсуждают данные о глобальной трансформации и рынке труда.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_27",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_27_6",
+      "front": "Yeşil aklama",
+      "backUz": "Yashil niqoblanish, grinvoshing (ekologik zararli faoliyatni reklama bilan toza qilib ko‘rsatish)",
+      "backRu": "Гринвошинг (маскировка экологически вредной деятельности под «зелёную»)",
+      "ipa": "[ye-ŞİL ak-la-ma]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Emisyonlarını gerçekten düşürmeden doğa dostu ambalaj reklamı yapan şirketler, bağımsız denetçilerce yeşil aklama yapmakla eleştiriliyor.",
+      "exampleUz": "Chiqindilarini chindan ham kamaytirmay turib tabiatga do‘st qadoq reklamasi qiluvchi kompaniyalar mustaqil auditorlar tomonidan yashil niqoblanishda tanqid qilinmoqda.",
+      "exampleRu": "Компании, рекламирующие «экологичную» упаковку без реального сокращения выбросов, подвергаются критике за гринвошинг.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_27_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_finance_economy.png",
+      "alt": "Istanbuldagi zamonaviy iqtisodiyot va sotsiologiya tadqiqot markazida to‘rt nafar ekspert global transformatsiya va mehnat bozori ma’lumotlarini muhokama qilmoqda.",
+      "altRu": "Четверо экспертов в современном исследовательском центре экономики и социологии в Стамбуле обсуждают данные о глобальной трансформации и рынке труда.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_27",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_27_7",
+      "front": "Patika bağımlılığı",
+      "backUz": "Yo‘lga/izga bog‘liqlik (oldingi tarixiy qarorlar bugungi institutsional tanlovlarni cheklab turishi)",
+      "backRu": "Зависимость от предшествующей траектории развития (path dependence)",
+      "ipa": "[pa-ti-KA ba-ım-lı-lı-ı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Kurumsal iktisatçılar, verimsiz bir vergi yapısının on yıllarca değişmeden sürmesini tarihsel patika bağımlılığı ile açıklar.",
+      "exampleUz": "Institutsional iqtisodchilar samarasiz soliq tuzilmasining o‘n yillab o‘zgarmay saqlanishini tarixiy yo‘lga bog‘liqlik bilan izohlaydi.",
+      "exampleRu": "Институциональные экономисты объясняют многолетнее сохранение неэффективной налоговой системы исторической зависимостью от пройденного пути.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_27_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_finance_economy.png",
+      "alt": "Istanbuldagi zamonaviy iqtisodiyot va sotsiologiya tadqiqot markazida to‘rt nafar ekspert global transformatsiya va mehnat bozori ma’lumotlarini muhokama qilmoqda.",
+      "altRu": "Четверо экспертов в современном исследовательском центре экономики и социологии в Стамбуле обсуждают данные о глобальной трансформации и рынке труда.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_27",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_27_8",
+      "front": "Gösterişçi tüketim",
+      "backUz": "Ko‘z-ko‘z qilish iste’moli (Torsteyn Veblen tushunchasi — ehtiyoj uchun emas, maqom namoyishi uchun sarf)",
+      "backRu": "Демонстративное (престижное) потребление (концепция Торстейна Веблена)",
+      "ipa": "[gös-te-riş-Çİ tü-ke-tim]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Sosyal medyanın tetiklediği gösterişçi tüketim yarışı, orta gelirli haneleri işlevsel ihtiyaçların çok ötesinde kredi borcuna sürüklüyor.",
+      "exampleUz": "Ijtimoiy tarmoqlar qo‘zg‘atayotgan ko‘z-ko‘z qilish iste’moli poygasi o‘rta daromadli xonadonlarni amaliy ehtiyojlardan ancha ortiq kredit qarziga yetaklamoqda.",
+      "exampleRu": "Гонка демонстративного потребления, подогреваемая соцсетями, загоняет домохозяйства среднего достатка в кредитные долги далеко за пределами реальных нужд.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_27_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_finance_economy.png",
+      "alt": "Istanbuldagi zamonaviy iqtisodiyot va sotsiologiya tadqiqot markazida to‘rt nafar ekspert global transformatsiya va mehnat bozori ma’lumotlarini muhokama qilmoqda.",
+      "altRu": "Четверо экспертов в современном исследовательском центре экономики и социологии в Стамбуле обсуждают данные о глобальной трансформации и рынке труда.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_28",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_28_1",
+      "front": "Korkuluk safsatası",
+      "backUz": "Qo‘riqchi/somon odam xatosi (raqib fikrini buzib zaiflashtirib, so‘ng osonlikcha inkor etish)",
+      "backRu": "Соломенное чучело (искажение и ослабление позиции оппонента ради лёгкого опровержения)",
+      "ipa": "[kor-ku-LUK saf-sa-ta-sı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Eleştirmenlerin ölçülü önerisini tam yasak çağrısı gibi sunmak, ders kitaplık bir korkuluk safsatasıdır.",
+      "exampleUz": "Tanqidchilarning o‘lchovli taklifini to‘liq taqiq chaqirig‘idek ko‘rsatish darslikbop qo‘riqchi safsatasidir.",
+      "exampleRu": "Выдавать взвешенное предложение критиков за призыв к полному запрету — хрестоматийная ошибка соломенного чучела.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_28_1.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_problem_solution.png",
+      "alt": "Tahliliy jurnal tahririyatida to‘rt nafar mutaxassis doskadagi argumentlar xaritasi oldida shov-shuvli maqolaning mantiqiy xatolarini tekshirmoqda.",
+      "altRu": "Четверо экспертов в редакции аналитического журнала разбирают логические ошибки резонансной статьи у доски с картой аргументов.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_28",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_28_2",
+      "front": "Çelik adam yöntemi",
+      "backUz": "Po‘lat odam usuli (raqib dalilining eng kuchli va mukammal shaklini tiklab bahslashish)",
+      "backRu": "Метод «стального человека» (ответ на сильнейшую версию аргумента оппонента)",
+      "ipa": "[çe-LİK a-dam yön-te-mi]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Karşıt görüşü karikatürize etmek yerine en güçlü hâliyle kuran çelik adam yöntemi, eleştirel olgunluğun temel ölçütüdür.",
+      "exampleUz": "Qarshi fikrni karikatura qilish o‘rniga uning eng kuchli shaklini tiklaydigan po‘lat odam usuli tanqidiy yetuklikning asosiy mezonidir.",
+      "exampleRu": "Метод «стального человека», реконструирующий сильнейшую форму чужой позиции вместо карикатуры, — главный критерий критической зрелости.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_28_2.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_problem_solution.png",
+      "alt": "Tahliliy jurnal tahririyatida to‘rt nafar mutaxassis doskadagi argumentlar xaritasi oldida shov-shuvli maqolaning mantiqiy xatolarini tekshirmoqda.",
+      "altRu": "Четверо экспертов в редакции аналитического журнала разбирают логические ошибки резонансной статьи у доски с картой аргументов.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_28",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_28_3",
+      "front": "Kayan zemin safsatası",
+      "backUz": "Sirpanchiq qiyalik xatosi (bitta kichik qadam muqarrar falokatlar zanjirini boshlaydi deb da’vo qilish)",
+      "backRu": "Ошибка скользкой дорожки (утверждение о неизбежной цепочке катастроф после малого шага)",
+      "ipa": "[ka-YAN ze-min saf-sa-ta-sı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Tek bir caddenin yayalaştırılmasını tüm kentin ekonomik çöküşüne bağlamak, belirgin bir kayan zemin safsatasıdır.",
+      "exampleUz": "Bitta ko‘chaning piyodalar hududiga aylantirilishini butun shaharning iqtisodiy inqiroziga bog‘lash yaqqol sirpanchiq qiyalik xatosidir.",
+      "exampleRu": "Связывать превращение одной улицы в пешеходную с экономическим крахом всего города — явная ошибка скользкой дорожки.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_28_3.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_problem_solution.png",
+      "alt": "Tahliliy jurnal tahririyatida to‘rt nafar mutaxassis doskadagi argumentlar xaritasi oldida shov-shuvli maqolaning mantiqiy xatolarini tekshirmoqda.",
+      "altRu": "Четверо экспертов в редакции аналитического журнала разбирают логические ошибки резонансной статьи у доски с картой аргументов.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_28",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_28_4",
+      "front": "Örtük öncül",
+      "backUz": "Yashirin asos (matnda ochiq aytilmagan, ammo xulosa unga tayanib turgan faraz)",
+      "backRu": "Скрытая (подразумеваемая) посылка аргумента",
+      "ipa": "[ör-TÜK ön-cül]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Çok katmanlı bir yazıyı çözümlemenin ilk adımı, yazarın kanıtlamadan varsaydığı örtük öncülü açık cümleye dökmektir.",
+      "exampleUz": "Ko‘p qatlamli maqolani tahlil qilishning birinchi qadami muallif isbotlamay faraz qilgan yashirin asosni ochiq jumlaga aylantirishdir.",
+      "exampleRu": "Первый шаг в разборе многослойного текста — сформулировать в явном виде скрытую посылку, принятую автором без доказательств.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_28_4.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_problem_solution.png",
+      "alt": "Tahliliy jurnal tahririyatida to‘rt nafar mutaxassis doskadagi argumentlar xaritasi oldida shov-shuvli maqolaning mantiqiy xatolarini tekshirmoqda.",
+      "altRu": "Четверо экспертов в редакции аналитического журнала разбирают логические ошибки резонансной статьи у доски с картой аргументов.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_28",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_28_5",
+      "front": "Kiraz toplama",
+      "backUz": "Tanlab terib olish, cherri-piking (faqat o‘z tezisini tasdiqlovchi faktlarni olib, qolganini yashirish)",
+      "backRu": "Выборочное представление фактов (черри-пикинг)",
+      "ipa": "[ki-RAZ top-la-ma]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Kapanan üç mağazayı öne çıkarıp aynı caddede açılan on iki işletmeyi gizlemek, tipik bir kiraz toplama manipülasyonudur.",
+      "exampleUz": "Yopilgan uchta do‘konni pesh qilib, ayni ko‘chada ochilgan o‘n ikkita korxonani yashirish tipik tanlab terib olish manipulyatsiyasidir.",
+      "exampleRu": "Выпячивать три закрывшихся магазина и умалчивать о двенадцати открывшихся на той же улице — классический черри-пикинг.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_28_5.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_problem_solution.png",
+      "alt": "Tahliliy jurnal tahririyatida to‘rt nafar mutaxassis doskadagi argumentlar xaritasi oldida shov-shuvli maqolaning mantiqiy xatolarini tekshirmoqda.",
+      "altRu": "Четверо экспертов в редакции аналитического журнала разбирают логические ошибки резонансной статьи у доски с картой аргументов.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_28",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_28_6",
+      "front": "Kale direğini kaydırma",
+      "backUz": "Darvoza ustunini siljitish (dalil keltirilgach, bahs mezonini ataylab o‘zgartirib yanada qiyin talab qo‘yish)",
+      "backRu": "Сдвиг ворот (подмена критериев оценки после того, как оппонент привёл доказательства)",
+      "ipa": "[ka-LE di-re-i-ni kay-dır-ma]",
+      "partOfSpeech": "deyim",
+      "cefrLevel": "C2",
+      "example": "İstenen beş yıllık veriler sunulduktan sonra yirmi yıllık seri talep etmek, tartışmada açıkça kale direğini kaydırmaktır.",
+      "exampleUz": "So‘ralgan besh yillik ma’lumotlar keltirilgach yigirma yillik qator talab qilish bahsda ochiqdan-ochiq darvoza ustunini siljitishdir.",
+      "exampleRu": "Требовать двадцатилетнюю статистику после того, как вам предъявили запрошенные пятилетние данные, — явный сдвиг ворот.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_28_6.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_problem_solution.png",
+      "alt": "Tahliliy jurnal tahririyatida to‘rt nafar mutaxassis doskadagi argumentlar xaritasi oldida shov-shuvli maqolaning mantiqiy xatolarini tekshirmoqda.",
+      "altRu": "Четверо экспертов в редакции аналитического журнала разбирают логические ошибки резонансной статьи у доски с картой аргументов.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_28",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_28_7",
+      "front": "Saçmaya indirgeme",
+      "backUz": "Bema’nilikka keltirish (bir farazni mantiqiy oxirigacha olib borib ziddiyatini isbotlash usuli)",
+      "backRu": "Доведение до абсурда (логическое опровержение через выявление абсурдного следствия)",
+      "ipa": "[saç-ma-YA in-dir-ge-me]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Trafik kurallarının da ticareti batırması gerektiğini gösteren zarif bir saçmaya indirgeme hamlesi, yazarın gizli varsayımını çökertti.",
+      "exampleUz": "Yo‘l qoidalari ham savdoni cho‘ktirishi kerakligini ko‘rsatuvchi nafis bema’nilikka keltirish yurishi muallifning yashirin farazini qulatdi.",
+      "exampleRu": "Изящное доведение до абсурда, показавшее, что тогда и правила дорожного движения должны губить торговлю, разрушило скрытую посылку автора.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_28_7.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_problem_solution.png",
+      "alt": "Tahliliy jurnal tahririyatida to‘rt nafar mutaxassis doskadagi argumentlar xaritasi oldida shov-shuvli maqolaning mantiqiy xatolarini tekshirmoqda.",
+      "altRu": "Четверо экспертов в редакции аналитического журнала разбирают логические ошибки резонансной статьи у доски с картой аргументов.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
+    "lessonId": "lesson_tr_c2_28",
+    "moduleId": "tr_c2_d",
+    "cefrLevel": "C2",
+    "card": {
+      "id": "fc_tr_c2_28_8",
+      "front": "Batık maliyet yanılgısı",
+      "backUz": "Qaytmas xarajat xatosi (ilgari ko‘p mablag‘ sarflangani uchungina samarasiz loyihani davom ettirish)",
+      "backRu": "Ошибка невозвратных затрат (продолжение провального проекта лишь из-за прошлых вложений)",
+      "ipa": "[ba-TIK ma:-li-yet ya-nıl-gı-sı]",
+      "partOfSpeech": "tamlama",
+      "cefrLevel": "C2",
+      "example": "Verimsizliği kanıtlanmış bir projeyi yalnızca geçmişte yüksek bütçe harcandığı için sürdürmek, batık maliyet yanılgısıdır.",
+      "exampleUz": "Samarasizligi isbotlangan loyihani faqat o‘tmishda katta byudjet sarflangani uchungina davom ettirish qaytmas xarajat xatosidir.",
+      "exampleRu": "Продолжать доказанно неэффективный проект лишь потому, что на него уже потрачен большой бюджет, — ошибка невозвратных затрат.",
+      "audioSrc": "/lesson-media/turkish/fc_tr_c2_28_8.mp3",
+      "imageSrc": "/lesson-media/turkish/scene_problem_solution.png",
+      "alt": "Tahliliy jurnal tahririyatida to‘rt nafar mutaxassis doskadagi argumentlar xaritasi oldida shov-shuvli maqolaning mantiqiy xatolarini tekshirmoqda.",
+      "altRu": "Четверо экспертов в редакции аналитического журнала разбирают логические ошибки резонансной статьи у доски с картой аргументов.",
+      "srsDefaults": {
+        "initialBucket": 0,
+        "intervalsDays": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      }
+    }
+  },
+  {
     "lessonId": "lesson_tr_tys_01",
     "moduleId": "tr_tys",
     "cefrLevel": "C1",

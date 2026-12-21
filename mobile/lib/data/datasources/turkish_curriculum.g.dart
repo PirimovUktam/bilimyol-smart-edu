@@ -7,6 +7,7 @@ import 'turkish_curriculum_part5.g.dart';
 import 'turkish_curriculum_part6.g.dart';
 import 'turkish_curriculum_part7.g.dart';
 import 'turkish_curriculum_part8.g.dart';
+import 'turkish_curriculum_part9.g.dart';
 
 final String turkishCurriculumJson = <String>[
   turkishCurriculumJsonPart1,
@@ -17,4 +18,5 @@ final String turkishCurriculumJson = <String>[
   turkishCurriculumJsonPart6,
   turkishCurriculumJsonPart7,
   turkishCurriculumJsonPart8,
+  turkishCurriculumJsonPart9,
 ].join();

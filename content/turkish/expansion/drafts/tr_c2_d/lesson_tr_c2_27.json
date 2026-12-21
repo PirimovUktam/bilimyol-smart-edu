@@ -1,0 +1,1613 @@
+{
+  "id": "lesson_tr_c2_27",
+  "skillId": "skill_tr_vocab",
+  "skillDomain": "vocab",
+  "cefrLevel": "C2",
+  "estimatedMinutes": 35,
+  "episodeTitle": "27-qism · Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+  "title": "Iqtisodiy sotsiologiya, mehnat bozori va global transformatsiya leksikasi",
+  "titleRu": "Лексика экономической социологии, рынка труда и глобальной трансформации",
+  "summary": "Iqtisodiy munosabatlarning ijtimoiy ildizlari (`ekonomi sosyolojisi`, `gömülülük`, `piyasa toplumu`, `metalaşma`), moliyaviylashuv va platforma mehnati (`finansallaşma`, `güvencesizleştirme`, `algoritmik yönetim`, `görünmeyen emek`), yashil va geoiqtisodiy transformatsiya (`adil geçiş`, `yeşil aklama`, `patika bağımlılığı`, `yaratıcı yıkım`) hamda Öztürkçe ↔ arab-fors uslubiy juftliklari.",
+  "summaryRu": "Социальные основания экономики (`ekonomi sosyolojisi`, `gömülülük`, `piyasa toplumu`, `metalaşma`), финансиализация и платформенный труд (`finansallaşma`, `güvencesizleştirme`, `algoritmik yönetim`, `görünmeyen emek`), зелёная и геоэкономическая трансформация (`adil geçiş`, `yeşil aklama`, `patika bağımlılığı`, `yaratıcı yıkım`), а также стилистические дублеты Öztürkçe и арабо-персидских терминов.",
+  "canDoUz": "Iqtisodiy sotsiologiya, global tengsizlik, platforma mehnati va yashil transformatsiyaga oid yuksak C2 atamalarini nozik ma’no farqlari va Öztürkçe ↔ arab-fors uslubiy juftliklari bilan aniq qo‘llay olaman; akademik davra suhbatlari va tahliliy matnlardagi kinoyali ishoralar hamda institutsional ziddiyatlarni chuqur sharhlay olaman.",
+  "canDoRu": "Могу точно использовать терминологию экономической социологии, глобального неравенства, платформенного труда и зелёной трансформации на уровне C2, различая стилистические дублеты и тонкие смысловые оттенки в экспертных дискуссиях и аналитических текстах.",
+  "sceneVisualId": "scene_finance_economy",
+  "sceneVisualAltUz": "Istanbuldagi zamonaviy iqtisodiyot va sotsiologiya tadqiqot markazida to‘rt nafar ekspert global transformatsiya va mehnat bozori ma’lumotlarini muhokama qilmoqda.",
+  "sceneVisualAltRu": "Четверо экспертов в современном исследовательском центре экономики и социологии в Стамбуле обсуждают данные о глобальной трансформации и рынке труда.",
+  "hookUz": "Tasavvur qiling: Istanbulda «Global transformatsiya va iqtisodiy sotsiologiya» davra suhbatidasiz. Bir olim «iqtisod bozorga emas, jamiyatga singgan» (`gömülülük`) desa, boshqasi raqamli ilovalar orqali ishlaydigan kuryerlarning kafolatsiz mehnati (`güvencesizleştirme`, `algoritmik yönetim`) haqida kinoya bilan gap ochadi, uchinchisi esa korporatsiyalarning ekologik ko‘zbo‘yamachiligini (`yeşil aklama`) fosh etadi. Bugun Prof. Dr. Sema, Dr. Kerem, iqtisodchi Defne va Prof. Dr. Haluk bilan zamonaviy iqtisodiy sotsiologiya tilini C2 darajasida egallaymiz!",
+  "hookRu": "Представьте: вы на круглом столе по экономической социологии в Стамбуле. Один учёный говорит об укоренённости экономики в обществе (`gömülülük`), другой с тонкой иронией разбирает прекаризацию платформенного труда (`güvencesizleştirme`, `algoritmik yönetim`), а третий разоблачает корпоративный гринвошинг (`yeşil aklama`). Сегодня вместе с четырьмя экспертами освоим высший лексический пласт глобальной трансформации уровня C2!",
+  "dialogueAudioId": "audio_tr_c2_27",
+  "dialogueLines": [
+    {
+      "speaker": "Prof. Dr. Sema",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Küresel Dönüşüm ve Ekonomi Sosyolojisi Forumu'nun son oturumuna hoş geldiniz. Bugün tek bir can alıcı sorunun peşindeyiz: Piyasalar gerçekten kendi kendini dengeleyen yalıtılmış bir düzenek midir, yoksa toplumsal bağların içine gömülü kırılgan bir kurumsal yapı mı? Sözü önce Dr. Kerem Bey'e bırakayım.",
+      "uz": "«Global transformatsiya va iqtisodiy sotsiologiya forumi»ning yakuniy majlisiga xush kelibsiz. Bugun bitta hal qiluvchi savol izidan boramiz: bozorlar rostdan ham o‘z-o‘zini muvozanatlashtiradigan yakkalangan mexanizmmi yoki ijtimoiy rishtalar ichiga singgan zaif institutsional tuzilmami? So‘zni avval Dr. Kerem beyga beray.",
+      "ru": "Добро пожаловать на заключительную сессию Форума глобальной трансформации и экономической социологии. Сегодня мы ищем ответ на один ключевой вопрос: являются ли рынки изолированным саморегулирующимся механизмом или хрупкой институциональной структурой, укоренённой в социальных связях? Передаю слово доктору Керему."
+    },
+    {
+      "speaker": "Dr. Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Teşekkürler Sema Hocam. Doğrusu piyasanın her derde deva bir terazi olduğu masalına hâlâ inanan kaldıysa bugünün büyük kentlerindeki konut krizine bakması yeter. Karl Polanyi'nin on yıllar önce uyardığı gibi, barınma ve emek hızla metalaşıyor; üstelik bu kez yalnızca piyasa toplumu değil, dizginsiz bir finansallaşma söz konusu.",
+      "uz": "Rahmat, Sema ustoz. Rosti, bozor hamma dardga davo tarozi degan ertakka hanuz ishonadiganlar qolgan bo‘lsa, bugungi yirik shaharlardagi uy-joy inqiroziga qarashining o‘zi yetarli. Karl Polani o‘n yillar avval ogohlantirganidek, boshpana va mehnat shiddat bilan tovarlashyapti (`metalaşıyor`); boz ustiga bu gal faqat bozor jamiyati emas, jilovsiz moliyaviylashuv (`finansallaşma`) haqida gap bormoqda.",
+      "ru": "Благодарю, профессор Сема. Признаться, если кто-то ещё верит в сказку о рынке как идеальных весах от всех бед, достаточно взглянуть на жилищный кризис в современных мегаполисах. Как десятилетия назад предупреждал Карл Поланьи, жильё и труд стремительно превращаются в товар (`metalaşıyor`), причём на сей раз речь идёт не просто о рыночном обществе, а о безудержной финансиализации."
+    },
+    {
+      "speaker": "Ekonomist Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Kerem Bey'in vurgusu çarpıcı; gelgelelim tabloyu yalnızca finansal sermayenin açgözlülüğüne indirgemek de eksik kalır. Küresel değer zincirleri kökten yeniden biçimleniyor. Pandemi sonrası üretimin geri çekilmesi ve yakın coğrafyadan tedarik eğilimi, bazı gelişen ekonomilere yeniden sanayileşme penceresi açtı; tabii bu fırsatı değerlendirebilecek kurumsal iktisat zemini varsa.",
+      "uz": "Kerem beyning urg‘usi ta’sirchan; biroq manzarani faqat moliyaviy kapitalning ochko‘zligiga tushirib qo‘yish ham chala bo‘lib qoladi. Global qo‘shilgan qiymat zanjirlari tubdan qayta shakllanmoqda. Pandemiyadan so‘ng ishlab chiqarishni mamlakatga qaytarish (`üretimin geri çekilmesi`) va yaqin hududdan ta’minot olish (`yakın coğrafyadan tedarik`) tendensiyasi ayrim rivojlanayotgan iqtisodiyotlarga qayta sanoatlashish (`yeniden sanayileşme`) darichasini ochdi — albatta, bu imkoniyatdan foydalana oladigan institutsional iqtisodiyot poydevori bo‘lsa.",
+      "ru": "Акцент Керема ярок, однако сводить картину лишь к алчности финансового капитала тоже неполно. Глобальные цепочки добавленной стоимости радикально перестраиваются. После пандемии решоринг (`üretimin geri çekilmesi`) и ниршоринг (`yakın coğrafyadan tedarik`) открыли для ряда развивающихся экономик окно реиндустриализации — разумеется, при наличии прочной базы институциональной экономики."
+    },
+    {
+      "speaker": "Prof. Dr. Haluk",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Tam da can damarına bastınız, Defne Hanım: «varsa»! Nitekim kurumsal tarih bize patika bağımlılığı denen acımasız bir gerçeği hatırlatır. Yıllar boyu kuralsızlaştırma ve kemer sıkma politikası sarmalında kalan, borç tuzağına düşmüş ya da kaynak lanetiyle malul ülkeler, bir gecede merkez-çevre ilişkisini kıramıyor.",
+      "uz": "Xuddi nozik nuqtasiga tegdingiz, Defne xonim: «bo‘lsa»! Zero institutsional tarix bizga yo‘lga bog‘liqlik (`patika bağımlılığı`) degan shafqatsiz haqiqatni eslatib turadi. Yillar davomida deregulyatsiya (`kuralsızlaştırma`) va qattiq tejamkorlik siyosati (`kemer sıkma politikası`) girdobida qolgan, qarz tuzog‘iga tushgan yoki resurs la’natiga chalingan mamlakatlar bir kechada markaz–periferiya munosabatini uzib tashlay olmaydi.",
+      "ru": "Вы попали точно в нерв проблемы, госпожа Дефне: «если есть»! Институциональная история напоминает нам о безжалостной зависимости от предшествующей траектории (`patika bağımlılığı`). Страны, годами зажатые в спирали дерегулирования и жёсткой экономии, попавшие в долговую ловушку или поражённые ресурсным проклятием, не могут за одну ночь разорвать отношения центра и периферии."
+    },
+    {
+      "speaker": "Dr. Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Üstelik bu kırılma yalnızca ülkeler arasında değil, aynı küresel kentin iki caddesi arasında da yaşanıyor. Bir yanda veri kapitalizmi ve gözetim ekonomisinin yarattığı akıl almaz bir servet yoğunlaşması, diğer yanda platform ekonomisinde parça başı çalışan, algoritmik yönetim altında nefes alan yüz binlerce güvencesiz emekçi... Adına da pek kibar biçimde «esnek çalışma» veya «paylaşım ekonomisi» diyorlar!",
+      "uz": "Boz ustiga bu yoriq faqat mamlakatlar o‘rtasida emas, bitta global shaharning ikki ko‘chasi orasida ham kechmoqda. Bir tomonda ma’lumotlar kapitalizmi va kuzatuv iqtisodiyoti yaratgan aql bovar qilmas boylik konsentratsiyasi (`servet yoğunlaşması`), ikkinchi tomonda platforma iqtisodiyotida ishbay (`parça başı`) ishlayotgan, algoritmik boshqaruv ostida nafas olayotgan yuz minglab kafolatsiz ishchilar... Nomini ham juda muloyim qilib «moslashuvchan mehnat» yoki «ulashish iqtisodiyoti» deb atashadi!",
+      "ru": "Причём этот разлом проходит не только между странами, но и между двумя улицами одного глобального города. На одном полюсе — невероятная концентрация богатства, порождённая капитализмом данных и экономикой слежки, на другом — сотни тысяч незащищённых работников платформенной экономики на сдельной оплате под алгоритмическим управлением... И называют это весьма учтиво «гибкой занятостью» или «экономикой совместного потребления»!"
+    },
+    {
+      "speaker": "Prof. Dr. Sema",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "İroni bir yana, Kerem Bey'in işaret ettiği emek piyasası kutuplaşması rakamlarla da sabit. Orta sınıf erimesi derinleşirken tam zamanlı çalıştığı hâlde temel ihtiyaçlarını karşılayamayan kesimlerde çalışan yoksulluğu kronikleşiyor. Peki bu tabloda bakım ekonomisi ve görünmeyen emek neden hâlâ ulusal gelir hesaplarının dışında bırakılıyor?",
+      "uz": "Kinoya bir chetda tursin, Kerem bey ishora qilgan mehnat bozori qutblashuvi raqamlar bilan ham tasdiqlangan. O‘rta sinf yemirilishi (`orta sınıf erimesi`) chuqurlashar ekan, to‘liq stavkada ishlasa ham asosiy ehtiyojlarini qoplay olmaydigan qatlamlarda ishlayotgan kambag‘allik (`çalışan yoksulluğu`) surunkali tus olmoqda. Xo‘sh, bu manzarada parvarish iqtisodiyoti va ko‘rinmas mehnat nima uchun hanuz milliy daromad hisoblaridan tashqarida qoldirilmoqda?",
+      "ru": "Шутки в сторону, но отмеченная Керемом поляризация рынка труда подтверждается цифрами. На фоне размывания среднего класса в группах, занятых полный день, но не покрывающих базовых нужд, становится хронической бедность работающих (`çalışan yoksulluğu`). Почему же экономика ухода и невидимый труд до сих пор остаются за рамками расчётов национального дохода?"
+    },
+    {
+      "speaker": "Ekonomist Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Açıkçası demografik dönüşüm ve hızla yaşlanan nüfus, bakım ekonomisini artık görmezden gelinemez bir stratejik sektöre dönüştürdü. Kayıt dışı ekonomi içinde sıkışmış milyonlarca bakım işçisi ve ev içi karşılıksız emek olmasa yüksek ücretli finans ve teknoloji plazaları tek bir hafta bile ayakta kalamaz. Ne var ki istatistiklerimiz hâlâ yalnızca piyasa fiyatı biçilen çıktıyı ölçmeye ayarlı.",
+      "uz": "Ochiqchasiga aytganda, demografik transformatsiya va tez qarib borayotgan aholi parvarish iqtisodiyotini endi ko‘z yumib bo‘lmaydigan strategik sohaga aylantirdi. Yashirin iqtisodiyot (`kayıt dışı ekonomi`) ichida qisilib qolgan millionlab parvarish xodimlari va uydagi haq to‘lanmaydigan mehnat bo‘lmaganida, yuqori maoshli moliya va texnologiya biznes markazlari bir hafta ham oyoqda turolmasdi. Biroq statistikamiz hanuz faqat bozor narxi qo‘yilgan mahsulotni o‘lchashga moslashgan.",
+      "ru": "Откровенно говоря, демографический переход и стремительное старение населения уже превратили экономику ухода в стратегический сектор, который невозможно игнорировать. Без миллионов работников ухода в теневой экономике и неоплачиваемого домашнего труда высокооплачиваемые финансовые и технологические башни не продержались бы и недели. Но наша статистика по-прежнему настроена измерять лишь то, что имеет рыночную цену."
+    },
+    {
+      "speaker": "Prof. Dr. Haluk",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "İşte ekonomi sosyolojisinin asıl katkısı da burada beliriyor: Görmezden gelinenin görünür kılınması! Bakınız, bir de yeşil dönüşüm cephesinde benzer bir perdeleme var. Büyük şirketler karbon fiyatlaması baskısı artınca gerçek yapısal dönüşüm yerine rengârenk sürdürülebilirlik raporlarıyla yeşil aklama yarışına giriyor; oysa ekolojik borç her yıl katlanarak büyüyor.",
+      "uz": "Iqtisodiy sotsiologiyaning asl hissasi ham aynan shu yerda ko‘rinadi: e’tiborsiz qoldirilgan narsani ko‘rinadigan qilish! Qarang, yashil transformatsiya jabhasida ham shunga o‘xshash pardalash bor. Yirik kompaniyalar uglerod narxlash (`karbon fiyatlaması`) bosimi kuchaygach, haqiqiy tarkibiy o‘zgarish o‘rniga rang-barang barqarorlik hisobotlari bilan yashil niqoblanish (`yeşil aklama`) poygasiga kirishmoqda; holbuki ekologik qarz har yili karra-karra o‘sib boryapti.",
+      "ru": "Именно здесь и проявляется главный вклад экономической социологии: сделать видимым то, что игнорируется! Взгляните, на фронте зелёной трансформации происходит схожая маскировка. Когда усиливается давление углеродного ценообразования, крупные корпорации вместо реальной перестройки соревнуются в гринвошинге (`yeşil aklama`) с красочными отчётами об устойчивости, тогда как экологический долг ежегодно множится."
+    },
+    {
+      "speaker": "Ekonomist Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Haklısınız Haluk Hocam; ancak yeşil aklama eleştirisi bizi yeşil dönüşümün kendisini reddetme noktasına da savurmamalı. Kömür ve ağır sanayi havzalarındaki emekçilere yeni beceri kazandırma programları ve güçlü bir sosyal koruma ağı sunulursa adil geçiş yalnızca bir slogan değil, bölgesel kalkınma motoru olabilir.",
+      "uz": "Haqsiz, Haluk ustoz, ammo yashil niqoblanishni tanqid qilish bizni yashil transformatsiyaning o‘zini inkor etish chegarasiga ham uloqtirib yubormasligi kerak. Ko‘mir va og‘ir sanoat havzalaridagi ishchilarga qayta kasbga o‘qitish (`yeni beceri kazandırma`) dasturlari hamda mustahkam ijtimoiy himoya tarmog‘i taqdim etilsa, adolatli o‘tish (`adil geçiş`) shunchaki shior emas, balki mintaqaviy taraqqiyot lokomotivi bo‘la oladi.",
+      "ru": "Вы правы, профессор Халук, но критика гринвошинга не должна подталкивать нас к отрицанию самой зелёной трансформации. Если работникам угольных и промышленных регионов предложить программы переобучения (`yeni beceri kazandırma`) и прочную сеть социальной защиты, справедливый переход (`adil geçiş`) станет не лозунгом, а двигателем регионального развития."
+    },
+    {
+      "speaker": "Dr. Kerem",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Peki o yeni beceriyi edinen genç mühendisi ya da hekimi ülkede tutabilecek miyiz? Kuşaklar arası hareketlilik tıkandığında ve fırsat eşitliği kâğıt üzerinde kaldığında vasıfsızlaştırma tehdidinden kaçan nitelikli iş gücü çareyi beyin göçünde arıyor. Tersine beyin göçü ise hamasetle değil, öngörülebilir hukuk ve adil gelir dağılımıyla mümkün.",
+      "uz": "Xo‘sh, o‘sha yangi ko‘nikmani egallagan yosh muhandis yoki shifokorni mamlakatda ushlab qola olamizmi? Avlodlararo ijtimoiy harakatchanlik (`kuşaklar arası hareketlilik`) to‘xtab qolganda va imkoniyatlar tengligi qog‘ozda qolib ketganda, malakasizlantirish (`vasıfsızlaştırma`) xavfidan qochgan malakali kadrlar chorani aqllar oqimidan (`beyin göçü`) izlaydi. Teskari aqllar oqimi esa balandparvoz shiorlar bilan emas, balki oldindan ko‘ra bilish mumkin bo‘lgan huquq va adolatli daromad taqsimoti bilan amalga oshadi.",
+      "ru": "А сможем ли мы удержать в стране молодого инженера или врача, освоившего эти навыки? Когда социальная мобильность между поколениями заблокирована, а равенство возможностей остаётся на бумаге, квалифицированные кадры, бегущие от угрозы деквалификации, выбирают утечку мозгов. Обратная же утечка мозгов достигается не пафосом, а предсказуемым правом и справедливым распределением доходов."
+    },
+    {
+      "speaker": "Prof. Dr. Haluk",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Çok isabetli bir tespit. Bir de madalyonun kültürel yüzü var: Derin yoksulluk ve toplumsal dışlanma sürerken dikkat ekonomisinin pompaladığı gösterişçi tüketim kalıpları hane halklarını ağır bir borçlanmaya sürüklüyor. Yani yapısal eşitsizlik yalnızca üretimde değil, tüketim alışkanlıklarının sembolik dilinde de yeniden üretiliyor.",
+      "uz": "Juda aniq tashxis. Medalning madaniy tomoni ham bor: chuqur qashshoqlik va ijtimoiy chetlatilish (`toplumsal dışlanma`) davom etar ekan, diqqat iqtisodiyoti (`dikkat ekonomisi`) singdirayotgan ko‘z-ko‘z qilish iste’moli (`gösterişçi tüketim`) qoliplari uy xo‘jaliklarini og‘ir qarzdorlikka yetaklamoqda. Demak, tizimli tengsizlik faqat ishlab chiqarishda emas, iste’mol odatlarining ramziy tilida ham qayta ishlab chiqarilmoqda.",
+      "ru": "Весьма точное наблюдение. Есть и культурная сторона медали: пока сохраняются глубокая бедность и социальное исключение, навязываемые экономикой внимания модели демонстративного потребления (`gösterişçi tüketim`) загоняют домохозяйства в тяжёлые долги. То есть структурное неравенство воспроизводится не только в производстве, но и в символическом языке потребления."
+    },
+    {
+      "speaker": "Prof. Dr. Sema",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "O hâlde kapanışta somut çıkış yollarına bakalım: Refah devleti ve yeniden dağıtım mekanizmaları çağdaş şoklara tek başına yetişebiliyor mu, yoksa evrensel temel gelir, kooperatifçilik ve dayanışma ekonomisi gibi yeni kurumsal tasarımlara mı yönelmeliyiz?",
+      "uz": "U holda yakuniy qismda aniq chiqish yo‘llariga qaraylik: ijtimoiy farovonlik davlati (`refah devleti`) va qayta taqsimlash (`yeniden dağıtım`) mexanizmlari zamonaviy zarbalarga yakka o‘zi yetisha olyaptimi yoki universal bazaviy daromad, kooperativchilik hamda birdamlik iqtisodiyoti kabi yangi institutsional loyihalarga yuzlanishimiz kerakmi?",
+      "ru": "Тогда в завершение обратимся к конкретным выходам: справляются ли государство всеобщего благосостояния и механизмы перераспределения в одиночку с современными шоками, или нам следует переходить к новым институциональным моделям — безусловному базовому доходу, кооперативам и экономике солидарности?"
+    },
+    {
+      "speaker": "Ekonomist Defne",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Bence ikisi birbirinin rakibi değil, tamamlayıcısıdır. Yaratıcı yıkım süreçlerinde dijital uçurumu kapatan güçlü bir kamu altyapısı ile yerelleşmeye dayalı kooperatifçilik yan yana yürürse gerçek bir ekonomik dayanıklılık inşa edebiliriz.",
+      "uz": "Menimcha, bu ikkisi bir-biriga raqib emas, balki to‘ldiruvchidir. Bunyodkor vayronagarchilik (`yaratıcı yıkım`) jarayonlarida raqamli tafovutni (`dijital uçurum`) yopuvchi kuchli davlat infratuzilmasi bilan mahalliylashuvga tayangan kooperativchilik yonma-yon yursa, haqiqiy iqtisodiy barqarorlik (`ekonomik dayanıklılık`) qura olamiz.",
+      "ru": "На мой взгляд, они не соперники, а дополняют друг друга. Если в эпоху созидательного разрушения мощная государственная инфраструктура, закрывающая цифровой разрыв, будет идти рука об руку с локальным кооперативным движением, мы сможем построить подлинную экономическую устойчивость."
+    },
+    {
+      "speaker": "Prof. Dr. Sema",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Özetle, küresel dönüşümü soğuk bir piyasa denklemi olarak değil, toplumsal sözleşmenin yeniden yazımı olarak okumak zorundayız. Değerli katkılarınız için her birinize ayrı ayrı teşekkür ediyorum.",
+      "uz": "Xulosa qilib aytganda, global transformatsiyani sovuq bozor tenglamasi sifatida emas, balki ijtimoiy shartnomaning qayta yozilishi sifatida o‘qishimiz shart. Qimmatli hissalaringiz uchun har biringizga alohida rahmat aytaman.",
+      "ru": "Подводя итог, мы обязаны читать глобальную трансформацию не как сухое рыночное уравнение, а как переписывание общественного договора. Благодарю каждого из вас за ценный вклад."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_c2_27_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Iqtisodiy sotsiologiya forumidagi suhbatda Prof. Dr. Haluk va iqtisodchi Defne `yeşil dönüşüm` hamda `yeniden sanayileşme` masalalarida qanday nozik ilmiy muvozanatni ilgari surdilar?",
+    "textRu": "Какой тонкий научный баланс сформулировали профессор Халук и экономист Дефне в дискуссии по вопросам `yeşil dönüşüm` и `yeniden sanayileşme`?",
+    "options": [
+      "Prof. Dr. Haluk `patika bağımlılığı` va `yeşil aklama` xavflaridan ogohlantirdi; Defne esa bu tanqid yashil transformatsiyaning o‘zini inkor etishga olib bormasligi, aksincha `yeni beceri kazandırma` va `sosyal koruma ağı` orqali `adil geçiş`ni rivojlanish omiliga aylantirish mumkinligini ta’kidladi",
+      "Prof. Dr. Haluk ham, Defne ham yashil transformatsiyani to‘liq korporativ aldov deb baholab, og‘ir sanoatni o‘zgarishsiz saqlab qolishni yoqladilar",
+      "Defne `kuralsızlaştırma` va `kemer sıkma politikası`ni rivojlanayotgan mamlakatlar uchun yagona najot yo‘li deb ko‘rsatdi, Haluk esa uning fikrini so‘zsiz qo‘llab-quvvatladi",
+      "Ikkala ekspert ham `bakım ekonomisi` va `kooperatifçilik`ni global raqobatbardoshlikka zid tushunchalar sifatida rad etdi"
+    ],
+    "correctIndex": 0,
+    "explanation": "4 va 8-replikalarda Haluk `patika bağımlılığı`, `borç tuzağı` va korporativ `yeşil aklama` xavfini ochib beradi; 9 va 13-replikalarda esa Defne yashil transformatsiyani inkor etmay, `yeni beceri kazandırma`, `sosyal koruma ağı` va `adil geçiş` bilan `ekonomik dayanıklılık` qurish zarurligini ta’kidlaydi.",
+    "explanationRu": "Профессор Халук предупреждает об инерции `patika bağımlılığı` и гринвошинге (`yeşil aklama`), а Дефне уточняет, что критика гринвошинга не должна вести к отказу от зелёной трансформации: при наличии переобучения и социальной защиты возможен подлинный `adil geçiş`.",
+    "explanations": [
+      "To‘g‘ri! Ikkala mutaxassisning ham tanqidiy, ham konstruktiv nuqtayi nazari dialog mazmuniga to‘liq mos.",
+      "Defne 9-replikada aynan «yeşil aklama eleştirisi bizi yeşil dönüşümün kendisini reddetme noktasına da savurmamalı» deb bu qarashni rad etgan.",
+      "Aksincha, Haluk 4-replikada `kuralsızlaştırma` va `kemer sıkma politikası` girdobini tarkibiy muammo sifatida tanqid qilgan.",
+      "Defne 7 va 13-replikalarda ham `bakım ekonomisi`ni strategik soha, ham `kooperatifçilik`ni `ekonomik dayanıklılık` ustuni sifatida himoya qilgan."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Iqtisodiy Sotsiologiya · C2",
+      "badgeRu": "Экономическая социология · C2",
+      "title": "Bozor jamiyat ustidami yoki jamiyat ichida? (`gömülülük` o‘qi)",
+      "titleRu": "Рынок над обществом или внутри него? (ось `gömülülük`)",
+      "turkishText": "ekonomi sosyolojisi  ·  gömülülük  ·  piyasa toplumu  ·  metalaşma  ·  finansallaşma  ·  kurumsal iktisat  ·  patika bağımlılığı",
+      "pronunciation": "[gö-mü-lü-LÜK · me-ta-laş-MA · fi-nan-sal-laş-MA · pa-ti-KA ba-ım-lı-lı-ı]",
+      "uzExplanation": "Klassik iqtisodiy sotsiologiyada Karl Polani va Mark Granovetter kiritgan `gömülülük` (ijtimoiy singganlik) tushunchasi iqtisodiyot hech qachon jamiyatdan ajralgan vakuumda ishlamasligini ko‘rsatadi. `Piyasa toplumu` (bozor jamiyati) bosqichida uy-joy, mehnat va tabiat `metalaşma` (tovarlashtirish)ga uchraydi; `finansallaşma` davrida esa real ishlab chiqarish ustidan moliya vositalari hukmronlik qiladi. Institutlarning tarixiy inersiyasi esa `patika bağımlılığı` (yo‘lga bog‘liqlik) deb ataladi.",
+      "ruExplanation": "Понятие `gömülülük` (укоренённость), введённое Карлом Поланьи и развитое Марком Грановеттером, показывает, что экономика встроена в социальные сети и нормы. В `piyasa toplumu` жильё, труд и природа подвергаются коммодификации (`metalaşma`), а в эпоху `finansallaşma` финансовый сектор доминирует над реальным производством."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Morfologik Qolip · -sız-laş-tır-ma",
+      "badgeRu": "Словообразовательная модель · -sız-laş-tır-ma",
+      "title": "Iqtisodiy jarayon otlari: `-laşma` (o‘z-o‘zidan) ↔ `-laştırma` (tizimli ta’sir)",
+      "titleRu": "Процессные существительные: `-laşma` (спонтанный) ↔ `-laştırma` (целенаправленный)",
+      "turkishText": "metalaşma ↔ metalaştırma  |  güvencesizleşme ↔ güvencesizleştirme  |  sanayisizleşme ↔ vasıfsızlaştırma  |  kuralsızlaştırma ↔ özelleştirme",
+      "pronunciation": "Diqqat: `-laş-ma` jarayonning kechishini, `-laş-tır-ma` esa orttirma (ettirgen) ta’sir va siyosiy-tizimli mexanizmni urg‘ulaydi!",
+      "uzExplanation": "Turk iqtisodiy sotsiologiyasida `-laşma` va `-laştırma` o‘rtasidagi bitta `-tır` (orttirma nisbat) qo‘shimchasi kuchli nazariy ma’no yuklaydi:\n• `metalaşma` / `finansallaşma` / `sanayisizleşme` — tarkibiy tendensiya sifatida tovarlashuv, moliyaviylashuv, deindustrializatsiya;\n• `güvencesizleştirme` (prekarizatsiya), `vasıfsızlaştırma` (malakasizlantirish), `kuralsızlaştırma` (deregulyatsiya), `özelleştirme` (xususiylashtirish) — aniq institutsional qarorlar va siyosat oqibatida yuzaga keltiriladigan faol jarayonlar!",
+      "ruExplanation": "В турецкой терминологии экономической социологии наличие понудительного аффикса `-tır/-tir` меняет фокус агентности:\n• `-laşma` (`metalaşma`, `finansallaşma`, `sanayisizleşme`) описывает структурную тенденцию;\n• `-laştırma` (`güvencesizleştirme`, `vasıfsızlaştırma`, `kuralsızlaştırma`, `özelleştirme`) подчёркивает активную институциональную политику и системное воздействие."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Öztürkçe ↔ Arab-Fors Juftliklari",
+      "badgeRu": "Дублеты: Öztürkçe ↔ Арабо-персидские",
+      "title": "Iqtisodiy sotsiologiya va tahliliy nasrdagi C2 uslubiy juftliklar",
+      "titleRu": "Стилистические дублеты C2 в языке экономической социологии",
+      "turkishText": "servet yoğunlaşması ↔ servet temerküzü  |  güvencesizleştirme ↔ teminatsızlaştırma  |  kuralsızlaştırma ↔ düzenleme gevşetmesi  |  ekonomik dayanıklılık ↔ iktisadi mukavemet  |  yeniden dağıtım ↔ adil tevzi",
+      "pronunciation": "[te-mer-KÜZ · ik-ti-sa:-Dİ: mu-ka:-ve-met · te-mi:-nat-sız-laş-tır-MA]",
+      "uzExplanation": "Turk akademik va publitsistik matnlarida Öztürkçe atamalar hamda an’anaviy arab-fors ildizli juftlar registrni nozik boshqarishga xizmat qiladi:\n• `ekonomi` / `ekonomik dayanıklılık` (zamonaviy tahliliy) ↔ `iktisat` / `iktisadi mukavemet` (`kurumsal iktisat` kabi klassik ilmiy nomlarda!)\n• `servet yoğunlaşması` (zamonaviy sotsiologiya) ↔ `servet temerküzü` (yuksak akademik-tarixiy uslub)\n• `kırılgan istihdam` / `güvencesiz çalışma` (mehnat sotsiologiyasi) ↔ `parça başı çalışma` (jonli tahliliy tasvir)\n• `görünmeyen emek` (feminist iqtisodiyot) ↔ `karşılıksız bakım emeği` (rasmiy hisobot uslubi).",
+      "ruExplanation": "В турецкой аналитической прозе переключение между Öztürkçe и классическими арабо-персидскими дублетами задаёт регистр:\n• `ekonomi` / `ekonomik dayanıklılık` ↔ `iktisat` / `iktisadi mukavemet` (ср. `kurumsal iktisat`)\n• `servet yoğunlaşması` ↔ `servet temerküzü`\n• `kırılgan istihdam` / `güvencesiz çalışma` ↔ `parça başı çalışma`."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Raqamli va Yashil Transformatsiya",
+      "badgeRu": "Цифровая и зелёная трансформация",
+      "title": "Platforma iqtisodiyoti, kuzatuv kapitalizmi va adolatli o‘tish",
+      "titleRu": "Платформенная экономика, экономика слежки и справедливый переход",
+      "turkishText": "platform ekonomisi · algoritmik yönetim · veri kapitalizmi · gözetim ekonomisi · dikkat ekonomisi  |  yeşil dönüşüm · adil geçiş · karbon fiyatlaması · yeşil aklama · ekolojik borç",
+      "pronunciation": "[al-go-rit-MİK yö-ne-tim · gö-ze-TİM e-ko-no-mi-si · a:-DİL ge-çiş · ye-ŞİL ak-la-ma]",
+      "uzExplanation": "• **Raqamli mehnat va nazorat**: `platform ekonomisi`da xodimlar `parça başı çalışma` va `algoritmik yönetim` (reyting, jarima, buyurtma taqsimoti) ostida ishlaydi; `veri kapitalizmi`, `gözetim ekonomisi` va `dikkat ekonomisi` esa inson diqqati va xulq-atvor ma’lumotlarini daromad manbasiga aylantiradi.\n• **Ekologik transformatsiya**: `yeşil dönüşüm` jarayonida korporatsiyalarning soxta ekologik reklamasi `yeşil aklama` (grinvoshing) deb ataladi; haqiqiy o‘tish esa `karbon fiyatlaması`, `ekolojik borç`ni kamaytirish va eski sanoat ishchilarini himoyalovchi `adil geçiş` + `yeni beceri kazandırma`ni talab qiladi.",
+      "ruExplanation": "• **Цифровой труд**: в `platform ekonomisi` работники действуют в условиях `parça başı çalışma` и `algoritmik yönetim`; `veri kapitalizmi`, `gözetim ekonomisi` и `dikkat ekonomisi` монетизируют данные и внимание.\n• **Зелёная трансформация**: имитация экологичности — это `yeşil aklama` (гринвошинг), тогда как реальный переход требует `karbon fiyatlaması`, сокращения `ekolojik borç` и социально защищённого `adil geçiş`."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Iqtisodiy Tushuncha",
+      "badgeRu": "Узбекский ↔ Турецкий · Экономические понятия",
+      "title": "O‘zbekcha iqtisodiy kalkalardan qochish: «koyish» emas, aniq turkcha birikmalar!",
+      "titleRu": "Уход от экономических калек: точные турецкие коллокации уровня C2",
+      "turkishText": "kayıt dışı ekonomi  |  kemer sıkma politikası  |  yeni beceri kazandırma  |  gösterişçi tüketim  |  beyin göçü ↔ tersine beyin göçü",
+      "pronunciation": "E’tibor bering: turkchada «gizli ekonomi» o‘rniga rasmiy va ilmiy matnda deyarli doim `kayıt dışı ekonomi` ishlatiladi!",
+      "uzExplanation": "O‘zbek tilidan to‘g‘ridan-to‘g‘ri tarjima qilinganda tez-tez uchraydigan uslubiy og‘ishlar:\n• «yashirin iqtisodiyot» → `gizli ekonomi` emas, **`kayıt dışı ekonomi`**;\n• «aqllar oqimi» → `akıl akışı` emas, **`beyin göçü`** (qaytishi: **`tersine beyin göçü`**);\n• «daromadlar adolatli taqsimoti» → **`gelir dağılımı adaleti`** va **`yeniden dağıtım`**;\n• «qayta sanoatlashuv / ishlab chiqarishni qaytarish» → **`yeniden sanayileşme`** va **`üretimin geri çekilmesi`**;\n• «ishlayotgan kambag‘allik» → **`çalışan yoksulluğu`**.",
+      "ruExplanation": "Частые ловушки дословного переноса из узбекского в турецкую экономическую терминологию:\n• теневая экономика → `kayıt dışı ekonomi` (а не `gizli ekonomi`);\n• утечка мозгов → `beyin göçü` (возвращение: `tersine beyin göçü`);\n• политика жёсткой экономии → `kemer sıkma politikası`;\n• бедность работающих → `çalışan yoksulluğu`.",
+      "wrongUzbekTransfer": "Gizli ekonomi büyürken akıl akışı hızlanıyor ve şirketler yeşil haklı çıkarma yapıyor. (❌)",
+      "naturalTurkish": "Kayıt dışı ekonomi genişlerken beyin göçü hızlanıyor; büyük şirketler ise yapısal dönüşüm yerine yeşil aklamaya yöneliyor."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Iqtisodiy Tuzoqlar!",
+      "badgeRu": "Ложные друзья · Экономические ловушки!",
+      "title": "maliyet ≠ moliya! · tasarruf (iqtisod) ≠ tasarruf/ixtiyor! · aklama ≠ oqlash!",
+      "titleRu": "maliyet ≠ финансы! · tasarruf ≠ распоряжение! · aklama ≠ оправдание!",
+      "turkishText": "maliyet ≠ maliye / finans  |  tasarruf oranı  |  yeşil aklama · kara para aklama ≠ haklı çıkarmak",
+      "pronunciation": "[ma:-li-YET = xarajat/tannarx · ma:-li-YE = moliya · ta-sar-RUF = jamg‘arma/tejamkorlik · ak-la-MA = niqoblash/yuvish]",
+      "uzExplanation": "1) **`maliyet` vs `moliya`**: o‘zbekchada «moliya» = turkchada **`finans`** yoki **`maliye`** (`Maliye Bakanlığı`)! Turkchada **`maliyet`** esa **xarajat, tannarx** (`üretim maliyeti`, `toplumsal maliyet`) demakdir.\n2) **`tasarruf`**: o‘zbekchada «uning tasarrufida» (ixtiyorida/mulkida) deymiz; iqtisodiy turk tilida **`tasarruf`** birinchi navbatda **tejamkorlik, jamg‘arma** (`tasarruf oranı`, `tasarruf politikası`) ma’nosini beradi («ixtiyor/vakolat» uchun `yetki` yoki `kontrol`).\n3) **`aklama` (`yeşil aklama`)**: o‘zbekchada «oqlamoq» — haqli deb topmoq (`haklı çıkarmak`); turk iqtisodiy-huquqiy tilida **`aklama`** (masalan, `yeşil aklama`, `kara para aklama`) ko‘pincha salbiy **«kirni yuvish, yaltiroq reklama bilan zararli faoliyatni niqoblash»** ma’nosida keladi!",
+      "ruExplanation": "1) **`maliyet`** в турецком — это «издержки, себестоимость», а НЕ «финансы» (`finans / maliye`). 2) **`tasarruf`** в экономическом турецком означает «сбережения, экономия», а не «распоряжение/владение» (`yetki / mülkiyet`). 3) **`aklama`** в `yeşil aklama` (гринвошинг) и `kara para aklama` (отмывание денег) означает «отмывание/маскировка», а не «обоснованное оправдание» (`haklı çıkarmak`).",
+      "wrongUzbekTransfer": "Küresel maliyet sektörü büyüdü ama hükümetin tasarrufunda yeterli yeşil aklama kanıtı yok. (❌)",
+      "naturalTurkish": "Küresel finans sektörü büyüdü; ancak yüksek toplumsal maliyetler karşısında şirketlerin yeşil aklama girişimleri denetim altına alınmalıdır."
+    }
+  ],
+  "grammarLab": {
+    "title": "Iqtisodiy sotsiologiya so‘z yasalish zanjiri: güven → güvence → güvencesiz → güvencesizleş → güvencesizleştirme",
+    "titleRu": "Словообразовательная цепочка экономической социологии: güven → güvence → güvencesiz → güvencesizleş → güvencesizleştirme",
+    "root": "güven",
+    "rootMeaningUz": "ishonch, xavfsizlik tayanchi",
+    "rootMeaningRu": "доверие, опора безопасности",
+    "harmonyType": "2-way/4-way (ince düz: e/i) + -ce (isim) + -siz (yokluk) + -leş (dönüşüm) + -tir (ettirgen) + -me (eylemlik)",
+    "chain": [
+      {
+        "suffix": "-ce",
+        "surfaceForm": "güvence",
+        "triggerVowel": "e (ince, düz) → -ce",
+        "ruleNoteUz": "`güven` o‘zagiga `-ce` qo‘shilib «huquqiy yoki ijtimoiy kafolat» (`iş güvencesi`) ma’nosidagi ot yasaladi.",
+        "ruleNoteRu": "Аффикс `-ce` образует от `güven` существительное «гарантия, защищённость» (`iş güvencesi`).",
+        "meaningUz": "kafolat, ijtimoiy himoya tayanchi",
+        "meaningRu": "гарантия, защищённость"
+      },
+      {
+        "suffix": "-siz",
+        "surfaceForm": "güvencesiz",
+        "triggerVowel": "e (ince, düz) → -siz",
+        "ruleNoteUz": "Yo‘qlik sifat yasovchisi `-siz` ingichka unli uyg‘unligida qo‘shilib «kafolatsiz, prekar» sifatini beradi (`güvencesiz çalışma`).",
+        "ruleNoteRu": "Аффикс отсутствия `-siz` по переднерядной гармонии образует прилагательное «незащищённый, прекарный».",
+        "meaningUz": "kafolatsiz, himoyasiz (prekar)",
+        "meaningRu": "незащищённый, лишённый гарантий"
+      },
+      {
+        "suffix": "-leş",
+        "surfaceForm": "güvencesizleş",
+        "triggerVowel": "i (ince) → -leş (oluş fiili)",
+        "ruleNoteUz": "`-leş` qo‘shimchasi sifatdan holatga o‘tish fe’lini («kafolatsizlanmoq») yasaydi (`güvencesizleşme`).",
+        "ruleNoteRu": "Аффикс `-leş` образует непереходный глагол становления состояния («становиться незащищённым»).",
+        "meaningUz": "kafolatsiz holga kelmoq",
+        "meaningRu": "становиться прекарным"
+      },
+      {
+        "suffix": "-tir-me",
+        "surfaceForm": "güvencesizleştirme",
+        "triggerVowel": "ş (sert ünsüz) → -tir (ünsüz benzeşmesi) + -me",
+        "ruleNoteUz": "Jarangsiz «ş» dan so‘ng orttirma `-tir` (undosh moslashuvi!) va harakat nomi `-me` ulanib «tizimli prekarizatsiya» atamasini yaratadi.",
+        "ruleNoteRu": "После глухого «ş» по ассимиляции согласных присоединяется каузатив `-tir` и имя действия `-me`, образуя термин «прекаризация».",
+        "meaningUz": "prekarizatsiya (mehnat kafolatlarini tizimli qisqartirish)",
+        "meaningRu": "прекаризация (системное лишение трудовых гарантий)"
+      }
+    ],
+    "challengePromptUz": "«Qoidalar va davlat nazoratini tizimli ravishda olib tashlash / yumshatish» (deregulyatsiya) ma’nosidagi to‘g‘ri turkcha orttirma jarayon otini tanlang:",
+    "challengePromptRu": "Выберите морфологически верное отглагольное существительное со значением «дерегулирование» (системное снятие правил):",
+    "challengeStem": "kural + -sız + -laş + ___ (ettirgen + isim-fiil)",
+    "challengeOptions": [
+      "kuralsızlaşdırma",
+      "kuralsızlaştırma",
+      "kuralsızleştırma",
+      "kuralsızlaştırmek"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "`kural` qalin unlili bo‘lgani uchun `-sız-laş` keladi; jarangsiz «ş» undoshidan keyin `d → t` jarangsizlashuvi (ünsüz benzeşmesi) bilan `-tır` va harakat nomi `-ma` qo‘shiladi: **`kuralsızlaştırma`**.",
+    "explanationRu": "Твёрдорядная основа `kural` требует `-sız-laş`; после глухого «ş» по ассимиляции следует `-tır` и имя действия `-ma`: **`kuralsızlaştırma`**."
+  },
+  "speaking": {
+    "scenario": "Xalqaro iqtisodiy sotsiologiya panelida platforma mehnati va yashil o‘tish bo‘yicha C2 ekspert munosabati bildirish",
+    "scenarioRu": "Экспертная реплика уровня C2 о платформенном труде и справедливом зелёном переходе на международной панели",
+    "targetPhrase": "Finansallaşma ve algoritmik yönetim altında derinleşen güvencesizleştirme, ancak adil geçiş ilkeleriyle desteklenen güçlü bir sosyal koruma ağı sayesinde aşılabilir.",
+    "pronunciationGuide": "[fi-nan-sal-laş-MA ve al-go-rit-MİK yö-ne-tim al-tın-DA de-rin-le-şen gü-ven-ce-siz-leş-tir-ME · AN-cak a:-DİL ge-çiş il-ke-le-riy-le des-tek-le-nen güç-LÜ bir sos-yal ko-ru-MA a-ı sa-ye-sin-de a-şı-la-bi-LİR]",
+    "meaningUz": "Moliyaviylashuv va algoritmik boshqaruv ostida chuqurlashayotgan prekarizatsiyani faqat adolatli o‘tish tamoyillari bilan mustahkamlangan kuchli ijtimoiy himoya tarmog‘i orqali yengib o‘tish mumkin.",
+    "meaningRu": "Прекаризацию, углубляющуюся под воздействием финансиализации и алгоритмического управления, можно преодолеть лишь благодаря прочной сети социальной защиты, подкреплённой принципами справедливого перехода.",
+    "roleplayPromptTr": "Panelde bir katılımcı şöyle soruyor: «Platform ekonomisi ve yeşil dönüşüm, yaratıcı yıkımın kaçınılmaz bedelidir; devletin yeniden dağıtım ve sosyal koruma ağıyla müdahale etmesi ekonomik dayanıklılığı zayıflatmaz mı?» Buna ekonomi sosyolojisi perspektifinden nasıl yanıt verirsiniz?",
+    "roleplayPromptUz": "Panelda bir ishtirokchi shunday so‘raydi: «Platforma iqtisodiyoti va yashil transformatsiya bunyodkor vayronagarchilikning muqarrar bahosidir; davlatning qayta taqsimlash va ijtimoiy himoya tarmog‘i orqali aralashuvi iqtisodiy barqarorlikni zaiflashtirmaydimi?» Bunga iqtisodiy sotsiologiya nuqtayi nazaridan qanday javob berasiz?",
+    "roleplayPromptRu": "Участник панели спрашивает: «Платформенная экономика и зелёный переход — неизбежная цена созидательного разрушения; разве вмешательство государства через перераспределение и социальную защиту не ослабит экономическую устойчивость?» Как вы ответите с позиций экономической социологии?",
+    "modelReplies": [
+      "Ekonomi sosyolojisi bize piyasaların toplumsal bağlardan kopuk olmadığını, yani derin bir gömülülük içinde işlediğini gösterir. Güvencesizleştirme ve çalışan yoksulluğu orta sınıf erimesini hızlandırdığında toplumsal güven de aşınır; dolayısıyla, yeni beceri kazandırma ve adil geçiş politikaları ekonomik dayanıklılığı zayıflatmaz, aksine onun kurumsal teminatıdır.",
+      "Yaratıcı yıkımın toplumsal maliyetini görmezden gelmek, uzun vadede yapısal eşitsizliği ve beyin göçünü derinleştirir. Oysa kayıt dışı ekonomiyi daraltan, görünmeyen emeği tanıyan ve kooperatifçilik gibi dayanışma ekonomisi araçlarını güçlendiren bir yeniden dağıtım mimarisi, piyasayı boğmak yerine sürdürülebilir kılar."
+    ],
+    "tipsUz": [
+      "Arab-fors ildizli so‘zlarda cho‘ziq unlilarga e’tibor bering: `adil` [a:-DİL], `iktisadi` [ik-ti-sa:-Dİ:], `maliyet` [ma:-li-YET], `temerküz` [te-mer-KÜZ].",
+      "Tahliliy nutqda sabab–oqibat va ziddiyat bog‘lamalarini (`nitekim`, `gelgelelim`, `aksine`, `tam da bu nedenle`) pauza va intonatsiya bilan ajratib ayting."
+    ],
+    "tipsRu": [
+      "Соблюдайте долготу гласных в книжных заимствованиях: `adil` [a:-DİL], `iktisadi` [ik-ti-sa:-Dİ:], `maliyet` [ma:-li-YET].",
+      "Выделяйте аналитические связки (`nitekim`, `gelgelelim`, `aksine`) короткой смысловой паузой и нисходяще-восходящей интонацией."
+    ]
+  },
+  "reading": {
+    "title": "Gömülülükten Gözetim Ekonomisine: Küresel Dönüşümün Sosyolojik Anatomisi",
+    "titleRu": "От укоренённости к экономике слежки: социологическая анатомия глобальной трансформации",
+    "passageTr": "Ana akım iktisat kuramı, uzun süre piyasayı toplumsal ilişkilerden, kültürel normlardan ve siyasal iktidar dengelerinden yalıtılmış kendiliğinden dengeye ulaşan bir düzenek biçiminde tasarladı. Oysa ekonomi sosyolojisi bu soyutlamayı kökten sorgular. Karl Polanyi'nin klasikleşmiş gömülülük kavramı ile Mark Granovetter'in toplumsal ağ çözümlemeleri, ekonomik eylemin hiçbir zaman saf bir çıkar hesabından ibaret olmadığını, aksine güven ilişkileri, hukuk kurumları ve tarihsel alışkanlıklar içine gömülü olduğunu ortaya koyar. Piyasayı toplumun üstüne yerleştiren piyasa toplumu projesi, emeği, toprağı ve parayı hızla metalaştırarak toplumsal dokuyu zorlar. Üstelik kurumsal iktisat literatürünün vurguladığı patika bağımlılığı, aynı makroekonomik reçetenin neden farklı refah rejimi yapılarına sahip ülkelerde bambaşka sonuçlar doğurduğunu açıklar çünkü geçmişte kurulan mülkiyet ve temsil kurumları, bugünün politika seçeneklerinin sınırlarını sessizce çizer.\n\nSon kırk yılın küresel dönüşüm dalgası, bu gerilimi benzeri görülmemiş bir finansallaşma düzlemine taşıdı. Reel üretimden kopuk finansal araçların ulusal gelir içindeki payı büyüdükçe, konut, eğitim ve sağlık gibi temel toplumsal alanlar dahi küresel sermaye akışlarının spekülatif varlıklarına dönüştü. Kuralsızlaştırma ve yaygın özelleştirme hamleleri, özellikle finansal krizlerin ardından uygulanan sert kemer sıkma politikası ile birleşince, pek çok küresel kentte çarpıcı bir servet yoğunlaşması ve buna paralel bir orta sınıf erimesi baş gösterdi. Artık yoksulluk yalnızca işsizlikle açıklanamıyor; tam zamanlı istihdamda yer aldığı hâlde kira ve gıda giderlerini karşılayamayan geniş kesimlerde çalışan yoksulluğu kalıcılaşıyor. Kuşaklar arası hareketlilik kanalları daralırken fırsat eşitliği retoriği ile fiilî toplumsal dışlanma ve derin yoksulluk arasındaki uçurum her geçen yıl daha görünür hâle geliyor.\n\nDijital çağın getirdiği platform ekonomisi ve ilk yıllarda iyimser bir dille sunulan paylaşım ekonomisi, çalışma ilişkilerini bir kez daha dönüştürdü. Geleneksel iş sözleşmelerinin yerini parça başı çalışma ve kırılgan istihdam biçimleri aldıkça yalnızca güvencesiz çalışma yaygınlaşmakla kalmadı, kurumlar düzeyinde bilinçli bir güvencesizleştirme süreci ivme kazandı. Kuryelerden yazılım destek çalışanlarına dek milyonlarca kişi, insan yöneticiler yerine puanlama ve ceza ölçütlerini anlık belirleyen algoritmik yönetim altında faaliyet yürütüyor. Aynı dönemde veri kapitalizmi, gözetim ekonomisi ve dikkat ekonomisi üçgeni, bireylerin gündelik davranışlarını ve odaklanma süresini ham maddeye dönüştürerek yeni bir emek sömürüsü ve dijital uçurum biçimi doğurdu. Otomasyonun orta vasıflı işleri aşındırmasıyla emek piyasası kutuplaşması keskinleşirken kimi sektörlerde vasıfsızlaştırma artıyor; buna karşılık, gerçek bir yeni beceri kazandırma seferberliği hâlâ yetersiz kalıyor.\n\nKüresel dönüşümün istatistik tablolara yansımayan bir diğer taşıyıcı kolonu ise bakım ekonomisi ve görünmeyen emektir. Hızla ilerleyen demografik dönüşüm ve yaşlanan nüfus, çocuk, hasta ve yaşlı bakımına duyulan ihtiyacı katlarken bu yükün ağır bölümü hâlâ hanelerdeki karşılıksız kadın emeğine ya da kayıt dışı ekonomi içinde güvencesiz çalışan göçmen iş gücüne devredilmektedir. Uluslararası işçi göçü gelişmiş ekonomilerin bakım açığını kapatırken yüksek eğitimli gençlerin beyin göçü çevre ülkelerin yenilik kapasitesini törpülemekte; tersine beyin göçü ise ancak öngörülebilir hukuk ve saygın çalışma koşullarıyla mümkün olabilmektedir. Bu yapısal eşitsizlik ortamında, Thorstein Veblen'in bir asır önce tanımladığı gösterişçi tüketim kalıpları sosyal medya vitrinleriyle birleşerek haneleri gelirlerinin çok ötesinde borçlanmaya itmekte, sınıf atlama hayalini kırılgan bir kredi yanılsamasına dönüştürmektedir.\n\nJeoekonomik ölçekte ise küreselleşme ile küreselleşme karşıtlığı arasındaki sarkaç yeni bir evreye girdi. Çok uluslu şirketlerin on yıllarca kurduğu küresel değer zinciri, salgın ve bölgesel çatışmaların ardından üretimin geri çekilmesi ve yakın coğrafyadan tedarik stratejileriyle yeniden tasarlanıyor. Batı'da sanayisizleşme sonrası yeniden sanayileşme tartışmaları alevlenirken ham maddeye bağımlı birçok ülke kaynak laneti, ekonomik bağımlılık ve yüksek faizli borç tuzağı nedeniyle merkez-çevre ilişkisinin alt basamaklarında sıkışıp kalıyor. Benzer bir asimetri yeşil dönüşüm sürecinde de kendini gösteriyor: Karbon fiyatlaması ve sınırda düzenlemeler çevre ekonomileri baskılarken pek çok küresel marka köklü arındırma yatırımları yerine yeşil aklama kampanyalarına sığınıyor ve tarihî ekolojik borç tartışmasını gölgelemeye çalışıyor.\n\nJoseph Schumpeter'in yaratıcı yıkım dediği yenilik dalgaları, tek başına toplumsal adalet üretmez; toplumu ayakta tutan şey, bu yıkımı dengeleyen siyasal ve ahlaki kurumların direncidir. Bu nedenle çağdaş refah devleti, yalnızca kriz sonrası yara saran bir araç değil, gelir dağılımı adaleti ve akıllı yeniden dağıtım mekanizmalarıyla donatılmış proaktif bir sosyal koruma ağı olmak zorundadır. Evrensel temel gelir denemelerinden adil geçiş fonlarına, yerelleşme odaklı kooperatifçilik girişimlerinden dayanışma ekonomisi modellerine uzanan yeni arayışlar, piyasayı bütünüyle yok etmeyi değil, onu yeniden toplumun içine gömerek uzun vadeli bir ekonomik dayanıklılık kurmayı amaçlamaktadır.",
+    "question": {
+      "id": "q_tr_c2_27_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Matnning 1- va 6-xatboshilari o‘rtasidagi nazariy halqa muallifning asosiy tezisini qanday umumlashtiradi?",
+      "textRu": "Как теоретическая рамка между 1-м и 6-м абзацами обобщает главный тезис автора?",
+      "options": [
+        "1-xatboshidagi Karl Polanining `gömülülük` g‘oyasi 6-xatboshida yana qayta tiklanadi: maqsad bozorni butunlay yo‘q qilish emas, balki `yaratıcı yıkım` zarbalarini `sosyal koruma ağı`, `adil geçiş` va `dayanışma ekonomisi` orqali jamiyat ichiga qayta singdirib `ekonomik dayanıklılık` qurishdir",
+        "1-xatboshida iqtisodiyotning to‘liq `kuralsızlaştırma`si yoqlanadi, 6-xatboshida esa barcha davlat aralashuvlari bekor qilinishi shartligi xulosa qilinadi",
+        "Muallif `yaratıcı yıkım` jarayonlari hech qanday institutsional aralashuvsiz o‘z-o‘zidan ijtimoiy adolat va `gelir dağılımı adaleti` yaratishini isbotlaydi",
+        "Muallif `patika bağımlılığı` tufayli hech bir `refah devleti` va `kooperatifçilik` islohoti ijobiy samara bermasligini ta’kidlab umidsiz yakun yasaydi"
+      ],
+      "correctIndex": 0,
+      "explanation": "1-xatboshi Polanining `gömülülük` tushunchasi bilan ochiladi, 6-xatboshi esa «piyasayı bütünüyle yok etmeyi değil, onu yeniden toplumun içine gömerek uzun vadeli bir ekonomik dayanıklılık kurmayı amaçlamaktadır» jumlasi bilan halqani yopadi.",
+      "explanationRu": "Текст открывается понятием `gömülülük` Карла Поланьи и завершается мыслью о том, что новые институты стремятся не уничтожить рынок, а заново укоренить его в обществе ради долгосрочной `ekonomik dayanıklılık`.",
+      "explanations": [
+        "To‘g‘ri! Matnning boshlang‘ich va yakuniy konseptual halqasi aniq va to‘liq aks ettirilgan.",
+        "Muallif `kuralsızlaştırma`ni yechim sifatida emas, 2-xatboshida tengsizlik va `orta sınıf erimesi`ni chuqurlashtiruvchi omil sifatida tanqid qiladi.",
+        "6-xatboshining ilk jumlasidayoq «yaratıcı yıkım dediği yenilik dalgaları, tek başına toplumsal adalet üretmez» deyilgan.",
+        "6-xatboshi umidsizlik emas, balki `adil geçiş`, `kooperatifçilik` va `dayanışma ekonomisi` kabi faol institutsional izlanishlar bilan yakunlanadi."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_c2_27_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning 3- va 4-xatboshilariga ko‘ra `algoritmik yönetim` va `görünmeyen emek` zamonaviy iqtisodiy tengsizlikni qaysi jihatdan ochib beradi?",
+        "textRu": "Как согласно 3-му и 4-му абзацам `algoritmik yönetim` и `görünmeyen emek` раскрывают природу современного экономического неравенства?",
+        "options": [
+          "`Algoritmik yönetim` platforma ishchilarini reyting va jazo mezonlari ostida `güvencesizleştirme`ga tortsa, `görünmeyen emek` va `bakım ekonomisi` esa rasmiy statistika hisobga olmaydigan, ko‘pincha ayollar va muhojirlar yelkasiga yuklangan ko‘rinmas poydevorni tashkil etadi",
+          "`Algoritmik yönetim` barcha `kırılgan istihdam` turlarini tugatgan, `bakım ekonomisi` esa faqat yuqori maoshli raqamli tarmoqlarni qamrab oladi",
+          "`Görünmeyen emek` faqat rivojlanayotgan mamlakatlardagi `kaynak laneti` bilan bog‘liq bo‘lib, `yaşlanan nüfus` muammosiga aloqasi yo‘q",
+          "Ikkala hodisa ham `gösterişçi tüketim`ni kamaytirib, `kuşaklar arası hareketlilik`ni avtomatik kuchaytiradi"
+        ],
+        "correctIndex": 0,
+        "explanation": "3-xatboshida `algoritmik yönetim` kuryerlar va xodimlarni `parça başı çalışma` hamda `güvencesizleştirme` ostiga olishi, 4-xatboshida esa `bakım ekonomisi` va `görünmeyen emek` rasmiy jadvalga kirmagan holda ayollar va muhojirlar zimmasiga tushishi batafsil bayon qilingan.",
+        "explanationRu": "В 3-м абзаце `algoritmik yönetim` связывается с прекаризацией платформенного труда, а в 4-м `bakım ekonomisi` и `görünmeyen emek` показаны как неучтённый статистикой фундамент, ложащийся на домохозяйства и мигрантов.",
+        "explanations": [
+          "To‘g‘ri! Har ikkala xatboshidagi tarkibiy mexanizm aniq va dalilli umumlashtirilgan.",
+          "3-xatboshida `algoritmik yönetim` `kırılgan istihdam`ni tugatmagani, aksincha kuchaytirgani ko‘rsatilgan.",
+          "4-xatboshi `bakım ekonomisi`ni aynan `demografik dönüşüm` va `yaşlanan nüfus` bilan bevosita bog‘laydi.",
+          "Matn `gösterişçi tüketim` hanuz qarzdorlikni oshirayotgani va `kuşaklar arası hareketlilik` torayganini qayd etadi."
+        ]
+      },
+      {
+        "id": "q_tr_c2_27_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning 5-xatboshisida global geoiqtisodiyot va `yeşil dönüşüm` o‘rtasida qanday umumiy asimmetriya ko‘rsatib o‘tilgan?",
+        "textRu": "Какая общая асимметрия между глобальной геоэкономикой и `yeşil dönüşüm` показана в 5-м абзаце текста?",
+        "options": [
+          "Ta’minot zanjirlari `üretimin geri çekilmesi` va `yakın coğrafyadan tedarik` tomon qayta tuzilar ekan, xomashyoga qaram mamlakatlar `kaynak laneti` va `borç tuzağı`da qolib ketmoqda; xuddi shunday yashil o‘tishda ham `karbon fiyatlaması` chetki iqtisodiyotlarni bosim ostiga olgan paytda yirik brendlar `yeşil aklama` bilan `ekolojik borç`ni pardalamoqda",
+          "`Küresel değer zinciri` to‘liq tugab, `merkez-çevre ilişkisi` o‘rnini barcha mamlakatlar uchun teng daromadli yagona bozor egallagan",
+          "`Karbon fiyatlaması` faqat rivojlanayotgan mamlakatlarga foyda keltirib, `kaynak laneti` va `borç tuzağı`ni darhol bartaraf etgan",
+          "`Yeşil aklama` kampaniyalari ko‘mir havzalari ishchilari uchun eng samarali `adil geçiş` moliyalashtirish vositasi ekani ta’kidlangan"
+        ],
+        "correctIndex": 0,
+        "explanation": "5-xatboshida bir tomondan `merkez-çevre ilişkisi`, `kaynak laneti` va `borç tuzağı`, ikkinchi tomondan esa «Benzer bir asimetri yeşil dönüşüm sürecinde de kendini gösteriyor» deb `karbon fiyatlaması`, `yeşil aklama` va `ekolojik borç` o‘rtasidagi parallel tengsizlik ochib beriladi.",
+        "explanationRu": "В 5-м абзаце проводится прямая параллель между геоэкономической асимметрией (`kaynak laneti`, `borç tuzağı`, `merkez-çevre ilişkisi`) и зелёной асимметрией (`karbon fiyatlaması`, `yeşil aklama`, `ekolojik borç`).",
+        "explanations": [
+          "To‘g‘ri! 5-xatboshining ikkala qismidagi parallel asimmetriya benuqson aks etgan.",
+          "Matnda `merkez-çevre ilişkisi` yo‘qolmagani, aksincha ko‘plab davlatlar quyi pog‘onada qolib ketayotgani aytilgan.",
+          "`Karbon fiyatlaması` va chegara tartiblari matnda chetki iqtisodiyotlarga bosim o‘tkazuvchi omil sifatida ko‘rsatilgan.",
+          "`Yeşil aklama` haqiqiy sarmoya o‘rniga niqoblanish (salbiy hodisa) sifatida tanqid qilingan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_c2_27_write",
+      "skillDomain": "writing",
+      "questionType": "fill_blank",
+      "difficulty": "hard",
+      "text": "Iqtisodiy sotsiologiya matnidagi bo‘shliqni «korporatsiyalarning zararli faoliyatini ekologik reklama bilan yashirishi» ma’nosini beruvchi 2 so‘zlik turkcha tamlama bilan to‘ldiring:",
+      "textRu": "Заполните пропуск в тексте по экономической социологии точным турецким двусловным термином со значением «гринвошинг»:",
+      "blankTemplate": "Karbon fiyatlaması baskısı arttığında bazı çok uluslu şirketler gerçek yapısal dönüşüm yerine parıltılı sürdürülebilirlik raporlarıyla ___ kampanyalarına yönelmektedir.",
+      "acceptedAnswers": [
+        "yeşil aklama",
+        "Yeşil aklama"
+      ],
+      "explanation": "Ekologik zararli faoliyatni yaltiroq hisobot va reklama bilan toza qilib ko‘rsatish (grinvoshing) turk tilida **`yeşil aklama`** deb ataladi.",
+      "explanationRu": "Имитация экологической ответственности в рекламе и отчётах (гринвошинг) по-турецки называется **`yeşil aklama`**.",
+      "wrongFeedback": "«Grinvoshing» uchun turkcha aniq tamlamani yozing: yeşil aklama.",
+      "wrongFeedbackRu": "Введите точный турецкий термин для гринвошинга: yeşil aklama."
+    },
+    "freePrompt": {
+      "id": "q_tr_c2_27_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 250,
+      "text": "Nufuzli turk tahliliy jurnali uchun kamida 250 so‘zlik C2 darajasidagi iqtisodiy-sotsiologik maqola (analitik tahlil) yozing. Mavzu: «Platforma iqtisodiyoti va yashil transformatsiya davrida `ekonomik dayanıklılık` hamda ijtimoiy adolatni qanday uyg‘unlashtirish mumkin?» Matnda `gömülülük`, `finansallaşma`, `güvencesizleştirme`, `algoritmik yönetim`, `görünmeyen emek`, `yeşil aklama`, `adil geçiş`, `patika bağımlılığı`, `sosyal koruma ağı` va `dayanışma ekonomisi` atamalaridan kamida sakkiztasini tabiiy akademik sintaksisda qo‘llang.",
+      "textRu": "Напишите аналитическую статью уровня C2 объёмом не менее 250 слов на тему: «Как совместить `ekonomik dayanıklılık` и социальную справедливость в эпоху платформенной экономики и зелёной трансформации?» Органично включите не менее восьми терминов урока (`gömülülük`, `finansallaşma`, `güvencesizleştirme`, `algoritmik yönetim`, `görünmeyen emek`, `yeşil aklama`, `adil geçiş`, `patika bağımlılığı`, `sosyal koruma ağı`, `dayanışma ekonomisi`).",
+      "contextSnippet": "Tuzilma: [1. Gömülülük va Finansallaşma Tashxisi] → [2. Platforma Mehnati, Algoritmik Boshqaruv va Ko‘rinmas Mehnat] → [3. Yashil Aklama vs Adil Geçiş] → [4. Kooperatifçilik, Ijtimoiy Himoya va Xulosa].",
+      "sampleResponse": "Yirmi birinci yüzyılın çifte eşiği olan dijitalleşme ve yeşil dönüşüm, iktisadi kalkınma kavramını salt büyüme oranlarının ötesinde yeniden tanımlamayı zorunlu kılmaktadır. Ekonomi sosyolojisinin temel dayanağı olan gömülülük ilkesi uyarınca piyasalar toplumsal rızadan ve kurumsal güvenden bağımsız biçimde uzun süre işleyemez. Oysa son on yıllarda derinleşen finansallaşma ve kuralsızlaştırma dalgası, reel üretimi geri plana iterek servet yoğunlaşmasını hızlandırmış, kentlerde orta sınıf erimesi ile çalışan yoksulluğu olgusunu sıradanlaştırmıştır.\n\nBu yapısal kırılganlık, platform ekonomisi içinde daha da keskinleşmektedir. Parça başı çalışma ve algoritmik yönetim düzenekleri, yüksek verimlilik vaadiyle milyonlarca emekçiyi kapsamlı bir güvencesizleştirme kıskacına alırken veri kapitalizmi ve gözetim ekonomisi toplumsal eşitsizliği dijital uçurum üzerinden yeniden üretmektedir. Aynı anda, hızla yaşlanan nüfus karşısında hayati önem kazanan bakım ekonomisi ve hanelerdeki görünmeyen emek hâlâ ulusal gelir ölçütlerinin ve sosyal güvenlik şemsiyesinin dışında bırakılmaktadır. Patika bağımlılığı nedeniyle kısa vadeli kemer sıkma politikası alışkanlığını sürdüren yönetimler, bu çok katmanlı kırılmayı derinleştirmekte, fırsat eşitliğini zedelemekte ve nitelikli gençlerin beyin göçünü hızlandırmaktadır.\n\nBenzer bir sınama ekolojik cephede de bütün ağırlığıyla geçerlidir. Karbon fiyatlaması ve sınırda düzenleme baskısı karşısında bazı çok uluslu şirketlerin köklü arındırma yatırımları yerine parıltılı yeşil aklama stratejilerine yönelmesi, kamuoyunda dönüşüm karşıtı bir güvensizlik doğurmaktadır. Oysa gerçek bir yeşil dönüşüm, kömür ve ağır sanayi havzalarındaki emekçiler için planlı yeni beceri kazandırma programları, bölgesel yenilenme yatırımları ve kapsamlı bir adil geçiş fonu olmadan toplumsal meşruiyet kazanamaz.\n\nSonuç olarak yaratıcı yıkımın toplumsal maliyetini azaltmak ve uzun vadeli bir ekonomik dayanıklılık inşa etmek için, kayıt dışı ekonomiyi daraltan, gelir dağılımı adaletini gözeten proaktif bir sosyal koruma ağı ile yerel kooperatifçilik ve dayanışma ekonomisi pratiklerini bütünleştiren yeni bir toplumsal sözleşmeye acilen ihtiyaç vardır.",
+      "rubricCriteria": [
+        {
+          "id": "c2_27_w_c1",
+          "labelUz": "Kamida 250 ta tabiiy akademik turkcha so‘z va izchil to‘rt bo‘limli tahliliy kompozitsiya saqlangan",
+          "labelRu": "Минимум 250 естественных академических турецких слов и стройная четырёхчастная композиция"
+        },
+        {
+          "id": "c2_27_w_c2",
+          "labelUz": "Iqtisodiy sotsiologiya, platforma mehnati va yashil o‘tishga oid kamida 8 ta C2 atama aniq kontekstda qo‘llangan",
+          "labelRu": "Точно и контекстно использованы не менее 8 терминов C2 из экономической социологии, платформенного труда и зелёного перехода"
+        },
+        {
+          "id": "c2_27_w_c3",
+          "labelUz": "Öztürkçe va arab-fors uslubiy muvozanati (`iktisadi`, `meşruiyet`, `gömülülük`, `dayanıklılık`) hamda tahliliy bog‘lamalar (`oysa`, `aynı anda`, `sonuç olarak`) o‘rinli ishlatilgan",
+          "labelRu": "Выдержан стилистический баланс дублетов и академических связок высокого регистра"
+        },
+        {
+          "id": "c2_27_w_c4",
+          "labelUz": "`maliyet`/`finans`, `tasarruf` va `yeşil aklama` kabi o‘zbekcha interferensiya xatolaridan mutlaqo xoli",
+          "labelRu": "Полное отсутствие лексической интерференции (`maliyet`/`finans`, `tasarruf`, `yeşil aklama`)"
+        }
+      ],
+      "explanation": "Namunaviy tahliliy maqola (260+ so‘z) `gömülülük`dan tortib `algoritmik yönetim`, `görünmeyen emek`, `patika bağımlılığı`, `yeşil aklama`, `adil geçiş`, `sosyal koruma ağı` va `dayanışma ekonomisi`gacha bo‘lgan 20 dan ortiq C2 atamani nashr darajasidagi yaxlit sintaksisda birlashtirgan.",
+      "explanationRu": "Образцовая аналитическая статья (более 260 слов) органично объединяет свыше 20 терминов C2 — от `gömülülük` и `algoritmik yönetim` до `yeşil aklama`, `adil geçiş` и `dayanışma ekonomisi` — в публикационном регистре."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_c2_27_trap",
+      "skillDomain": "vocab",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek tadqiqotchi iqtisodiy sotsiologiya maqolasida uchta jiddiy interferensiya xatosiga yo‘l qo‘ydi: `finans` o‘rniga `maliyet`, `kayıt dışı ekonomi` o‘rniga `gizli ekonomi`, `beyin göçü` o‘rniga `akıl akışı` hamda `yeşil aklama` o‘rniga `yeşil haklı çıkarma` yozdi. Benuqson C2 tahririni tanlang:",
+      "textRu": "Исследователь допустил в статье по экономической социологии сразу несколько ошибок интерференции (`maliyet` вместо `finans`, `gizli ekonomi`, `akıl akışı`, `yeşil haklı çıkarma`). Выберите безупречную редакцию уровня C2:",
+      "sentenceWithError": "Küresel maliyet sektöründeki büyüme gizli ekonomiyi daraltmadı; akıl akışı hızlanırken şirketler yeşil haklı çıkarma yapıyor.",
+      "options": [
+        "Küresel finans sektöründeki büyüme kayıt dışı ekonomiyi daraltmadı; beyin göçü hızlanırken şirketler yeşil aklama yapıyor.",
+        "Küresel maliyet sektöründeki büyüme kayıt dışı ekonomiyi daraltmadı; beyin göçü hızlanırken şirketler yeşil haklı çıkarma yapıyor.",
+        "Küresel finans sektöründeki büyüme gizli ekonomiyi daraltmadı; akıl akışı hızlanırken şirketler yeşil aklama yapıyor.",
+        "Küresel tasarruf sektöründeki büyüme yerel ekonomiyi daraltmadı; işçi göçü hızlanırken şirketler karbon aklama yapıyor."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variantda barcha to‘rtta leksik kalka va yalancı eş değer xatosi to‘liq tuzatilgan: `finans sektörü`, `kayıt dışı ekonomi`, `beyin göçü` va `yeşil aklama`.",
+      "explanationRu": "В 1-м варианте безупречно исправлены все четыре ошибки: `finans sektörü`, `kayıt dışı ekonomi`, `beyin göçü` и `yeşil aklama`.",
+      "explanations": [
+        "To‘g‘ri! Har to‘rtala turkcha iqtisodiy sotsiologiya atamasi TDK va akademik me’yorga 100% mos.",
+        "`maliyet sektörü` (xarajat sektori?!) va `yeşil haklı çıkarma` hali ham xato.",
+        "`gizli ekonomi` va `akıl akışı` o‘zbekcha so‘zma-so‘z kalkalar bo‘lib qolgan.",
+        "`tasarruf sektörü`, `yerel ekonomi` va `karbon aklama` asl jumla mazmunini va terminologiyani buzadi."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_c2_27_001",
+      "lemma": "ekonomi sosyolojisi",
+      "pos": "tamlama",
+      "uz": "iqtisodiy sotsiologiya (iqtisodiy munosabatlarni ijtimoiy tarmoq va institutlar ichida o‘rganuvchi fan)",
+      "ru": "экономическая социология",
+      "exampleTr": "Ekonomi sosyolojisi, piyasa aktörlerini yalıtılmış hesap makineleri olarak değil, toplumsal ağlar ve kültürel normlar içinde karar alan özneler olarak çözümler.",
+      "exampleUz": "Iqtisodiy sotsiologiya bozor ishtirokchilarini ajralgan hisoblagichlar sifatida emas, balki ijtimoiy tarmoqlar va madaniy me’yorlar ichida qaror qabul qiluvchi subyektlar sifatida tahlil qiladi.",
+      "exampleRu": "Экономическая социология рассматривает участников рынка не как изолированных калькуляторов, а как субъектов, принимающих решения внутри социальных сетей и норм.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_002",
+      "lemma": "gömülülük",
+      "pos": "isim",
+      "uz": "ijtimoiy muhitga singganlik, ukorenyonnost (Karl Polani va Mark Granovetter tushunchasi)",
+      "ru": "укоренённость (встроенность экономики в социальные отношения)",
+      "exampleTr": "Karl Polanyi'nin geliştirdiği gömülülük kavramı, ekonomik ilişkilerin hiçbir zaman toplumsal bağlardan ve ahlaki kurallardan büsbütün kopamayacağını savunur.",
+      "exampleUz": "Karl Polani ishlab chiqqan ijtimoiy singganlik tushunchasi iqtisodiy munosabatlar hech qachon ijtimoiy rishtalar va axloqiy qoidalardan butunlay uzila olmasligini ta’kidlaydi.",
+      "exampleRu": "Понятие укоренённости, разработанное Карлом Поланьи, утверждает, что экономические отношения никогда не могут полностью оторваться от социальных связей и морали.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_003",
+      "lemma": "piyasa toplumu",
+      "pos": "tamlama",
+      "uz": "bozor jamiyati (barcha ijtimoiy munosabatlar bozor qonunlariga bo‘ysundirilgan tuzum)",
+      "ru": "рыночное общество",
+      "exampleTr": "Piyasası olan bir toplum ile tüm insani değerleri alım satım mantığına göre düzenleyen bir piyasa toplumu arasında köklü bir yapısal ayrım vardır.",
+      "exampleUz": "Bozori mavjud jamiyat bilan barcha insoniy qadriyatlarni oldi-sotdi mantig‘iga bo‘ysundiradigan bozor jamiyati o‘rtasida tub tarkibiy farq mavjud.",
+      "exampleRu": "Между обществом, в котором есть рынок, и рыночным обществом, подчиняющим все человеческие ценности логике купли-продажи, лежит коренное структурное различие.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_004",
+      "lemma": "metalaşma",
+      "pos": "isim",
+      "uz": "tovarlashtirish, kommodifikatsiya (notovar ne’matlarning bozor mahsulotiga aylanishi)",
+      "ru": "коммодификация, превращение в товар",
+      "exampleTr": "Eğitim, sağlık ve temiz su gibi temel kamusal hakların hızla metalaşması, yurttaşlık kavramını tüketici kimliğine indirgeme riski taşır.",
+      "exampleUz": "Ta’lim, sog‘liqni saqlash va toza suv kabi asosiy ijtimoiy huquqlarning tezda tovarlashuvi fuqarolik tushunchasini iste’molchi maqomiga tushirib qo‘yish xavfini tug‘diradi.",
+      "exampleRu": "Стремительная коммодификация образования, медицины и чистой воды несёт риск сведения понятия гражданства к роли простого потребителя.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_005",
+      "lemma": "metalaştırmak",
+      "pos": "fiil",
+      "uz": "tovarga aylantirmoq, bozor narxiga solmoq",
+      "ru": "коммодифицировать, превращать в предмет торга",
+      "exampleTr": "Dijital platformlar, kullanıcıların boş zamanlarını ve toplumsal etkileşimlerini bile ölçülebilir verilere dönüştürerek metalaştırmaktadır.",
+      "exampleUz": "Raqamli platformalar foydalanuvchilarning bo‘sh vaqti va ijtimoiy muloqotlarini ham o‘lchanadigan ma’lumotlarga aylantirib tovarlashtirmoqda.",
+      "exampleRu": "Цифровые платформы коммодифицируют даже свободное время и социальное общение пользователей, превращая их в измеримые данные.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_006",
+      "lemma": "finansallaşma",
+      "pos": "isim",
+      "uz": "moliyaviylashuv, finansializatsiya (real ishlab chiqarish ustidan moliya sektori ustunligi)",
+      "ru": "финансиализация",
+      "exampleTr": "Konutun bir barınma hakkı olmaktan çıkıp küresel yatırım aracına dönüşmesi, çağdaş kentlerdeki derin finansallaşma eğiliminin en somut örneğidir.",
+      "exampleUz": "Uy-joyning yashash huquqidan chiqib global sarmoya vositasiga aylanishi zamonaviy shaharlardagi chuqur moliyaviylashuv tendensiyasining eng yaqqol namunasidir.",
+      "exampleRu": "Превращение жилья из права на кров в глобальный инвестиционный актив — самое наглядное проявление современной финансиализации городов.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_007",
+      "lemma": "küreselleşme",
+      "pos": "isim",
+      "uz": "globallashuv",
+      "ru": "глобализация",
+      "exampleTr": "Son kırk yılın hızlanan küreselleşme dalgası, mal ve sermaye dolaşımını sınır ötesine taşırken yerel üretim ekosistemlerinde köklü kırılmalar yarattı.",
+      "exampleUz": "So‘nggi qirq yillik jadal globallashuv to‘lqini tovar va kapital harakatini chegaralardan oshirib yuborar ekan, mahalliy ishlab chiqarish ekotizimlarida chuqur sinishlar keltirib chiqardi.",
+      "exampleRu": "Волна ускоренной глобализации последних сорока лет вынесла потоки товаров и капитала за границы, вызвав глубокие сдвиги в локальных производственных системах.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_008",
+      "lemma": "küreselleşme karşıtlığı",
+      "pos": "tamlama",
+      "uz": "globallashuvga qarshilik, antiglobalizm",
+      "ru": "антиглобализм",
+      "exampleTr": "Yükselen küreselleşme karşıtlığı, yalnızca kültürel korumacılıktan değil, sanayi istihdamını yitiren bölgelerin somut ekonomik kaygılarından da beslenmektedir.",
+      "exampleUz": "Kuchayib borayotgan antiglobalizm faqat madaniy himoyachilikdan emas, balki sanoat ish o‘rinlarini yo‘qotgan hududlarning aniq iqtisodiy xavotirlaridan ham oziqlanmoqda.",
+      "exampleRu": "Растущий антиглобализм питается не только культурным протекционизмом, но и конкретной экономической тревогой регионов, потерявших промышленную занятость.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_009",
+      "lemma": "yerelleşme",
+      "pos": "isim",
+      "uz": "mahalliylashuv, lokalizatsiya (global modellarning mahalliy sharoitga moslashuvi)",
+      "ru": "локализация",
+      "exampleTr": "Tedarik kırılganlıklarını azaltmak isteyen şirketler, küresel ölçekli üretimle yerel tüketici beklentilerini dengeleyen bir yerelleşme stratejisine yöneliyor.",
+      "exampleUz": "Ta’minot zaifligini kamaytirishni istagan kompaniyalar global ishlab chiqarish bilan mahalliy iste’molchi talablarini muvozanatlovchi mahalliylashuv strategiyasiga o‘tmoqda.",
+      "exampleRu": "Стремясь снизить уязвимость поставок, корпорации переходят к стратегии локализации, балансируя глобальный масштаб с местными запросами.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_010",
+      "lemma": "küresel dönüşüm",
+      "pos": "tamlama",
+      "uz": "global transformatsiya, jahon miqyosidagi tub o‘zgarishlar",
+      "ru": "глобальная трансформация",
+      "exampleTr": "İklim krizi, yapay zekâ ve demografik yaşlanmanın kesiştiği bu küresel dönüşüm çağında geleneksel kalkınma reçeteleri yetersiz kalıyor.",
+      "exampleUz": "Iqlim inqirozi, sun’iy intellekt va demografik qarish kesishgan bu global transformatsiya davrida an’anaviy taraqqiyot retseptlari yetarli bo‘lmay qolmoqda.",
+      "exampleRu": "В эпоху глобальной трансформации на стыке климатического кризиса, искусственного интеллекта и старения населения прежние рецепты развития оказываются недостаточными.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_011",
+      "lemma": "küresel eşitsizlik",
+      "pos": "tamlama",
+      "uz": "global tengsizlik (mamlakatlararo va global sinflar o‘rtasidagi daromad tafovuti)",
+      "ru": "глобальное неравенство",
+      "exampleTr": "Teknoloji patentlerinin ve finansal kaynakların birkaç merkezde yoğunlaşması, ülkeler arasındaki küresel eşitsizlik makasını daha da açmaktadır.",
+      "exampleUz": "Texnologiya patentlari va moliyaviy resurslarning bir nechta markazda jamlanishi mamlakatlar o‘rtasidagi global tengsizlik tafovutini yanada kengaytirmoqda.",
+      "exampleRu": "Концентрация технологических патентов и финансовых ресурсов в нескольких центрах ещё сильнее расширяет разрыв глобального неравенства между странами.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_012",
+      "lemma": "küresel değer zinciri",
+      "pos": "tamlama",
+      "uz": "global qo‘shilgan qiymat zanjiri",
+      "ru": "глобальная цепочка создания стоимости",
+      "exampleTr": "Yalnızca düşük maliyetli montaja dayanan ekonomiler, tasarım ve yazılımın kârı topladığı küresel değer zincirinin üst basamaklarına çıkmakta zorlanıyor.",
+      "exampleUz": "Faqat arzon yig‘ish bosqichiga tayanadigan iqtisodiyotlar dizayn va dasturiy ta’minot foydani yig‘ib oladigan global qiymat zanjirining yuqori pog‘onalariga chiqishda qiynalmoqda.",
+      "exampleRu": "Экономики, опирающиеся лишь на дешёвую сборку, с трудом поднимаются на верхние звенья глобальной цепочки стоимости, где концентрируется прибыль от дизайна и ПО.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_013",
+      "lemma": "küresel kent",
+      "pos": "tamlama",
+      "uz": "global shahar (xalqaro moliya, xizmat va boshqaruv markazi bo‘lgan megapolis)",
+      "ru": "глобальный город",
+      "exampleTr": "Finans, hukuk ve yaratıcı endüstrilerin komuta merkezine dönüşen küresel kentler, bir yandan yüksek ücretli uzmanları çekerken diğer yandan hizmet işçilerini çepere itmektedir.",
+      "exampleUz": "Moliya, huquq va ijodiy sohalarning boshqaruv markaziga aylangan global shaharlar bir tomondan yuqori maoshli mutaxassislarni tortib, boshqa tomondan xizmat xodimlarini chekkaga surmoqda.",
+      "exampleRu": "Глобальные города, ставшие командными центрами финансов и креативных индустрий, притягивают высокооплачиваемых специалистов и одновременно вытесняют работников сферы услуг на окраины.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_014",
+      "lemma": "çok uluslu şirket",
+      "pos": "tamlama",
+      "uz": "transmilliy korporatsiya, ko‘p millatli kompaniya",
+      "ru": "транснациональная корпорация (ТНК)",
+      "exampleTr": "Vergi rejimlerindeki boşluklardan yararlanan dev çok uluslu şirketler, ulus devletlerin maliye politikası üzerindeki düzenleyici kapasitesini zorlamaktadır.",
+      "exampleUz": "Soliq tizimlaridagi bo‘shliqlardan foydalanadigan ulkan transmilliy korporatsiyalar milliy davlatlarning moliya siyosatini tartibga solish salohiyatini qiyinlashtirmoqda.",
+      "exampleRu": "Крупнейшие транснациональные корпорации, используя пробелы в налоговых режимах, ограничивают регулирующие возможности фискальной политики национальных государств.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_015",
+      "lemma": "platform ekonomisi",
+      "pos": "tamlama",
+      "uz": "platforma iqtisodiyoti (raqamli vositachi ilovalar orqali ishlaydigan bozor modeli)",
+      "ru": "платформенная экономика",
+      "exampleTr": "Ulaşım ve teslimat sektörlerini dönüştüren platform ekonomisi, esnek çalışma vaadiyle birlikte işçi statüsü ve sosyal güvenlik tartışmalarını da büyüttü.",
+      "exampleUz": "Transport va yetkazib berish tarmoqlarini o‘zgartirgan platforma iqtisodiyoti moslashuvchan ish va’dasi bilan birga xodim maqomi va ijtimoiy himoya bahslarini ham kuchaytirdi.",
+      "exampleRu": "Платформенная экономика, преобразовавшая транспорт и доставку, наряду с обещанием гибкости обострила споры о статусе работников и соцгарантиях.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_016",
+      "lemma": "paylaşım ekonomisi",
+      "pos": "tamlama",
+      "uz": "ulashish (shering) iqtisodiyoti",
+      "ru": "экономика совместного потребления (шеринговая экономика)",
+      "exampleTr": "Başlangıçta atıl kaynakların dayanışmacı kullanımını vadeden paylaşım ekonomisi, zamanla büyük risk sermayesi fonlarının yönettiği ticari bir piyasaya evrildi.",
+      "exampleUz": "Dastlab bo‘sh turgan resurslardan hamkorlikda foydalanishni va’da qilgan ulashish iqtisodiyoti vaqt o‘tishi bilan yirik venchur fondlari boshqaradigan tijorat bozoriga aylandi.",
+      "exampleRu": "Экономика совместного потребления, изначально обещавшая солидарное использование простаивающих ресурсов, со временем превратилась в рынок под контролем венчурных фондов.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_017",
+      "lemma": "parça başı çalışma",
+      "pos": "tamlama",
+      "uz": "ishbay/gig ishlash (doimiy oyliksiz, har bir alohida topshiriq uchun haq olish)",
+      "ru": "сдельная работа, гиг-занятость",
+      "exampleTr": "Dijital uygulamalar üzerinden yaygınlaşan parça başı çalışma modeli, çalışanları düzenli gelir ve öngörülebilir mesai güvencesinden yoksun bırakabiliyor.",
+      "exampleUz": "Raqamli ilovalar orqali kengaygan ishbay ishlash modeli xodimlarni barqaror daromad va oldindan bashorat qilinadigan ish soati kafolatidan mahrum qilishi mumkin.",
+      "exampleRu": "Распространяемая через цифровые приложения модель сдельной гиг-занятости способна лишать работников стабильного дохода и предсказуемого графика.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_018",
+      "lemma": "güvencesiz çalışma",
+      "pos": "tamlama",
+      "uz": "kafolatsiz mehnat, prekar bandlik",
+      "ru": "прекарная (незащищённая) занятость",
+      "exampleTr": "Kısa dönemli sözleşmelerle büyüyen güvencesiz çalışma biçimleri, genç kuşakların uzun vadeli yaşam ve konut planı kurmasını ciddi biçimde zorlaştırıyor.",
+      "exampleUz": "Qisqa muddatli shartnomalar bilan kengayayotgan kafolatsiz mehnat shakllari yosh avlodning uzoq muddatli hayot va uy-joy rejalarini tuzishini jiddiy qiyinlashtirmoqda.",
+      "exampleRu": "Формы прекарной занятости с краткосрочными контрактами серьёзно осложняют молодому поколению долгосрочное планирование жизни и жилья.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_019",
+      "lemma": "güvencesizleştirme",
+      "pos": "isim",
+      "uz": "prekarizatsiya (mehnat kafolatlarining tizimli ravishda qisqarishi)",
+      "ru": "прекаризация",
+      "exampleTr": "Akademi ve medya gibi yüksek eğitimli sektörlerde bile yaygınlaşan güvencesizleştirme, çağdaş çalışma sosyolojisinin en sıcak araştırma alanlarından biridir.",
+      "exampleUz": "Hatto akademiya va media kabi oliy ma’lumotli sohalarda ham yoyilayotgan prekarizatsiya zamonaviy mehnat sotsiologiyasining eng dolzarb tadqiqot mavzularidandir.",
+      "exampleRu": "Прекаризация, охватившая даже высокообразованные сферы вроде науки и медиа, является одной из острейших тем современной социологии труда.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_020",
+      "lemma": "kırılgan istihdam",
+      "pos": "tamlama",
+      "uz": "zaif/himoyasiz bandlik (iqtisodiy zarbalarda birinchi bo‘lib yo‘qoladigan ish o‘rinlari)",
+      "ru": "уязвимая занятость",
+      "exampleTr": "Ekonomik daralma dönemlerinde sosyal koruması zayıf kırılgan istihdam alanlarında çalışanlar gelir kaybını en ağır biçimde hisseder.",
+      "exampleUz": "Iqtisodiy pasayish davrlarida ijtimoiy himoyasi zaif bandlik sohalarida ishlovchilar daromad yo‘qotishini eng og‘ir tarzda boshdan kechiradilar.",
+      "exampleRu": "В периоды экономического спада работники в секторе уязвимой занятости со слабой соцзащитой острее всех ощущают потерю дохода.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_021",
+      "lemma": "emek sömürüsü",
+      "pos": "tamlama",
+      "uz": "mehnat ekspluatatsiyasi",
+      "ru": "эксплуатация труда",
+      "exampleTr": "Uluslararası tedarik zincirlerinin alt halkalarındaki denetimsiz atölyelerde ortaya çıkan emek sömürüsü, küresel markaları etik şeffaflık baskısı altında bırakıyor.",
+      "exampleUz": "Xalqaro ta’minot zanjirlarining quyi bo‘g‘inlaridagi nazoratsiz ustaxonalarda yuzaga chiqadigan mehnat ekspluatatsiyasi global brendlarni axloqiy shaffoflik bosimi ostida qoldirmoqda.",
+      "exampleRu": "Эксплуатация труда в неконтролируемых цехах нижних звеньев глобальных цепочек поставок ставит мировые бренды под давление этического аудита.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_022",
+      "lemma": "emek piyasası kutuplaşması",
+      "pos": "tamlama",
+      "uz": "mehnat bozori qutblashuvi (o‘rta malakali kasblar qisqarib, yuqori va quyi qutbning o‘sishi)",
+      "ru": "поляризация рынка труда",
+      "exampleTr": "Otomasyonun rutin orta düzey ofis işlerini azaltması, bir uçta yüksek teknoloji uzmanlarının öbür uçta düşük ücretli hizmetlerin arttığı bir emek piyasası kutuplaşması doğurdu.",
+      "exampleUz": "Avtomatlashtirishning o‘rta darajadagi bir xil ofis ishlarini qisqartirishi bir chetda yuqori texnologiya mutaxassislari, boshqa chetda kam maoshli xizmatlar o‘sadigan mehnat bozori qutblashuvini keltirib chiqardi.",
+      "exampleRu": "Сокращение рутинных офисных должностей из-за автоматизации породило поляризацию рынка труда между высокооплачиваемыми технарями и низкооплачиваемым сервисом.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_023",
+      "lemma": "vasıfsızlaştırma",
+      "pos": "isim",
+      "uz": "malakasizlantirish, deskilling (ish jarayonini maydalab xodim mahoratini kamaytirish)",
+      "ru": "десквалификация труда",
+      "exampleTr": "Zanaat bilgisini algoritmik komutlara parçalayan aşırı standartlaşma, uzun vadede iş gücünde ciddi bir vasıfsızlaştırma tehlikesi barındırmaktadır.",
+      "exampleUz": "Kasbiy bilimni algoritmik buyruqlarga bo‘lib yuboradigan haddan ortiq standartlashtirish uzoq muddatda ishchi kuchida jiddiy malakasizlantirish xavfini saqlaydi.",
+      "exampleRu": "Чрезмерная стандартизация, дробящая мастерство на алгоритмические команды, таит в долгосрочной перспективе угрозу десквалификации рабочей силы.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_024",
+      "lemma": "yeni beceri kazandırma",
+      "pos": "tamlama",
+      "uz": "qayta kasbga o‘qitish, yangi ko‘nikma berish (reskilling)",
+      "ru": "переквалификация, обучение новым навыкам",
+      "exampleTr": "Dijital dönüşümün yarattığı istihdam kaybını dengelemenin tek sürdürülebilir yolu, kamu destekli ve sürekli yeni beceri kazandırma programları kurmaktır.",
+      "exampleUz": "Raqamli transformatsiya keltirgan ish o‘rinlari yo‘qotishini muvozanatlashning yagona barqaror yo‘li davlat ko‘magidagi uzluksiz qayta o‘qitish dasturlarini yo‘lga qo‘yishdir.",
+      "exampleRu": "Единственный устойчивый способ компенсировать потерю рабочих мест от цифровизации — выстроить постоянные государственные программы переквалификации.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_025",
+      "lemma": "bakım ekonomisi",
+      "pos": "tamlama",
+      "uz": "parvarish iqtisodiyoti (bolalar, keksalar va bemorlar parvarishi bilan bog‘liq mehnat sektori)",
+      "ru": "экономика заботы (ухода)",
+      "exampleTr": "Yaşlanan nüfusla birlikte çocuk ve yaşlı bakımını kapsayan bakım ekonomisi, ulusal refah hesaplarında artık göz ardı edilemez bir ağırlık kazanmıştır.",
+      "exampleUz": "Aholining qarishi bilan birga bola va keksa parvarishini qamrab oluvchi parvarish iqtisodiyoti milliy farovonlik hisoblarida endi e’tibordan chetda qoldirib bo‘lmaydigan salmoqqa ega bo‘ldi.",
+      "exampleRu": "По мере старения населения экономика заботы, охватывающая уход за детьми и пожилыми, приобрела в расчётах благосостояния вес, который уже невозможно игнорировать.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_026",
+      "lemma": "görünmeyen emek",
+      "pos": "tamlama",
+      "uz": "ko‘rinmas mehnat (YIMda hisobga olinmaydigan haq to‘lanmaydigan uy va g‘amxo‘rlik mehnati)",
+      "ru": "невидимый (неоплачиваемый) труд",
+      "exampleTr": "Feminist iktisatçılar, ev içi karşılıksız bakım işlerinden oluşan görünmeyen emeğin tüm ücretli üretim sisteminin sessiz altyapısı olduğunu vurgular.",
+      "exampleUz": "Feminist iqtisodchilar uy ichidagi haq to‘lanmaydigan parvarish ishlaridan iborat ko‘rinmas mehnat butun yollanma ishlab chiqarish tizimining jimjit poydevori ekanini ta’kidlaydi.",
+      "exampleRu": "Феминистские экономисты подчёркивают, что невидимый неоплачиваемый домашний труд служит тихим фундаментом всей системы наёмного производства.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_027",
+      "lemma": "kayıt dışı ekonomi",
+      "pos": "tamlama",
+      "uz": "yashirin (norasmiy) iqtisodiyot",
+      "ru": "теневая (неформальная) экономика",
+      "exampleTr": "Yüksek kayıt dışı ekonomi oranı, yalnızca devletin vergi gelirlerini aşındırmakla kalmaz; çalışanları emeklilik ve iş güvenliği haklarından da mahrum bırakır.",
+      "exampleUz": "Yashirin iqtisodiyot ulushining yuqoriligi faqat davlatning soliq tushumlarini yemirmay, xodimlarni pensiya va mehnat xavfsizligi huquqlaridan ham mahrum qiladi.",
+      "exampleRu": "Высокая доля теневой экономики не только размывает налоговые поступления государства, но и лишает работников пенсионных прав и охраны труда.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_028",
+      "lemma": "refah devleti",
+      "pos": "tamlama",
+      "uz": "ijtimoiy farovonlik davlati (kuchli ijtimoiy himoya tizimiga ega davlat modeli)",
+      "ru": "государство всеобщего благосостояния",
+      "exampleTr": "İkinci Dünya Savaşı sonrasında Avrupa'da güçlenen refah devleti modeli, küresel sermaye hareketliliği ve bütçe baskıları altında yeni bir dönüşüm sınavından geçiyor.",
+      "exampleUz": "Ikkinchi jahon urushidan so‘ng Yevropada mustahkamlangan farovonlik davlati modeli global kapital harakatchanligi va byudjet bosimlari ostida yangi transformatsiya sinovidan o‘tmoqda.",
+      "exampleRu": "Модель государства всеобщего благосостояния, окрепшая в Европе после войны, проходит сегодня испытание мобильностью глобального капитала и бюджетным давлением.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_029",
+      "lemma": "refah rejimi",
+      "pos": "tamlama",
+      "uz": "farovonlik rejimi (davlat, bozor va oila o‘rtasidagi ijtimoiy himoya taqsimoti tipi)",
+      "ru": "режим благосостояния",
+      "exampleTr": "Karşılaştırmalı siyaset sosyolojisi, sosyal hakların devlet, piyasa ve aile arasında nasıl bölüşüldüğüne göre farklı refah rejimleri tanımlar.",
+      "exampleUz": "Qiyosiy siyosiy sotsiologiya ijtimoiy huquqlar davlat, bozor va oila o‘rtasida qanday taqsimlanishiga qarab turli farovonlik rejimlarini ajratadi.",
+      "exampleRu": "Сравнительная политическая социология выделяет разные режимы благосостояния по тому, как социальная защита делится между государством, рынком и семьёй.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_030",
+      "lemma": "yeniden dağıtım",
+      "pos": "tamlama",
+      "uz": "qayta taqsimlash (soliq va ijtimoiy transferlar orqali daromad tafovutini yumshatish)",
+      "ru": "перераспределение (доходов и благ)",
+      "exampleTr": "Artan oranlı vergiler ve hedefli kamu hizmetleriyle işleyen etkin bir yeniden dağıtım mekanizması, piyasa eşitsizliklerinin toplumsal barışı bozmasını önler.",
+      "exampleUz": "Progressiv soliqlar va maqsadli davlat xizmatlari orqali ishlaydigan samarali qayta taqsimlash mexanizmi bozor tengsizliklari ijtimoiy tinchlikni buzishining oldini oladi.",
+      "exampleRu": "Действенный механизм перераспределения через прогрессивные налоги и общественные услуги не даёт рыночному неравенству подорвать социальный мир.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_031",
+      "lemma": "gelir dağılımı adaleti",
+      "pos": "tamlama",
+      "uz": "daromadlar taqsimoti adolati",
+      "ru": "справедливость распределения доходов",
+      "exampleTr": "Yüksek büyüme oranları tek başına toplumsal refahı garantilemez; büyümenin kalitesi, uzun vadede gelir dağılımı adaletiyle ölçülür.",
+      "exampleUz": "Yuqori o‘sish sur’atlarining o‘zi ijtimoiy farovonlikni kafolatlamaydi; o‘sish sifati uzoq muddatda daromadlar taqsimoti adolati bilan o‘lchanadi.",
+      "exampleRu": "Высокие темпы роста сами по себе не гарантируют общественного благополучия; качество роста в перспективе измеряется справедливостью распределения доходов.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_032",
+      "lemma": "servet yoğunlaşması",
+      "pos": "tamlama",
+      "uz": "boylik konsentratsiyasi (aktivlarning tor qatlam qo‘lida to‘planishi)",
+      "ru": "концентрация богатства",
+      "exampleTr": "Sermaye getirilerinin ücret artışlarının önüne geçmesi, küresel ölçekte kuşaktan kuşağa devredilen tarihsel bir servet yoğunlaşması üretmektedir.",
+      "exampleUz": "Kapital daromadlarining ish haqi o‘sishidan o‘zib ketishi global miqyosda avloddan avlodga o‘tadigan tarixiy boylik konsentratsiyasini keltirib chiqarmoqda.",
+      "exampleRu": "Опережение доходностью капитала темпов роста зарплат порождает в мировом масштабе историческую концентрацию богатства, передаваемую по наследству.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_033",
+      "lemma": "sınıf atlama",
+      "pos": "tamlama",
+      "uz": "yuqori ijtimoiy tabaqaga ko‘tarilish",
+      "ru": "восходящая социальная мобильность, переход в более высокий класс",
+      "exampleTr": "Nitelikli kamusal eğitime erişimin daralması, geçmişte fırsat kapısı olan üniversite diplomasının sınıf atlama gücünü belirgin biçimde zayıflatmıştır.",
+      "exampleUz": "Sifatli ommaviy ta’limga kirish imkoniyatining torayishi ilgari imkoniyat eshigi bo‘lgan universitet diplomining yuqori tabaqaga ko‘tarish kuchini sezilarli susaytirdi.",
+      "exampleRu": "Сужение доступа к качественному государственному образованию ощутимо ослабило роль университетского диплома как лифта восходящей социальной мобильности.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_034",
+      "lemma": "orta sınıf erimesi",
+      "pos": "tamlama",
+      "uz": "o‘rta sinfning yemirilishi/qisqarishi",
+      "ru": "размывание (вымывание) среднего класса",
+      "exampleTr": "Konut ve eğitim maliyetlerinin ücretlerden hızlı yükselmesi, birçok sanayi ülkesinde demokratik istikrarı sarsan bir orta sınıf erimesi tartışmasını gündeme taşıdı.",
+      "exampleUz": "Uy-joy va ta’lim xarajatlarining maoshlardan tez oshishi ko‘plab sanoat mamlakatlarida demokratik barqarorlikni silkituvchi o‘rta sinf yemirilishi bahsini kun tartibiga olib chiqdi.",
+      "exampleRu": "Опережающий рост цен на жильё и образование по сравнению с зарплатами вывел на повестку многих стран проблему размывания среднего класса, подтачивающую стабильность.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_035",
+      "lemma": "çalışan yoksulluğu",
+      "pos": "tamlama",
+      "uz": "ishlayotgan kambag‘allik (to‘liq band bo‘lsa ham tirikchilik chegarasidan chiqolmaslik)",
+      "ru": "бедность работающих",
+      "exampleTr": "Tam zamanlı istihdamın bile temel barınma ve beslenme giderlerini karşılayamaması, çağdaş kentlerde çalışan yoksulluğu olgusunu yapısal bir soruna dönüştürdü.",
+      "exampleUz": "Hatto to‘liq stavkada ishlash ham asosiy uy-joy va oziq-ovqat xarajatlarini qoplay olmasligi zamonaviy shaharlarda ishlayotgan kambag‘allik hodisasini tizimli muammoga aylantirdi.",
+      "exampleRu": "Неспособность даже полной занятости покрыть базовые расходы на жильё и питание превратила бедность работающих в структурную проблему современных городов.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_036",
+      "lemma": "derin yoksulluk",
+      "pos": "tamlama",
+      "uz": "chuqur qashshoqlik (avlodlararo takrorlanuvchi surunkali muhtojlik)",
+      "ru": "глубокая (крайняя) бедность",
+      "exampleTr": "Geçici nakit yardımları acil açlığı hafifletse de derin yoksulluk döngüsünü kırmak için çocuk beslenmesi, barınma ve eğitimde eş zamanlı politikalar gerekir.",
+      "exampleUz": "Vaqtinchalik naqd yordamlar o‘tkir muhtojlikni yengillatsa-da, chuqur qashshoqlik doirasini uzish uchun bola ovqatlanishi, boshpana va ta’limda birgalikdagi siyosat zarur.",
+      "exampleRu": "Хотя разовые выплаты смягчают острую нужду, разрыв круга глубокой бедности требует одновременных мер в питании детей, жилье и образовании.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_037",
+      "lemma": "toplumsal dışlanma",
+      "pos": "tamlama",
+      "uz": "ijtimoiy chetlatilish, eksklyuziya (iqtisodiy va madaniy hayotdan uzilib qolish)",
+      "ru": "социальное исключение (эксклюзия)",
+      "exampleTr": "İstihdam, ulaşım ve dijital hizmetlere erişimin aynı anda kesilmesi, bireyleri kamusal yaşamın dışına iten çok boyutlu bir toplumsal dışlanma yaratır.",
+      "exampleUz": "Bandlik, transport va raqamli xizmatlarga kirishning bir vaqtda uzilishi shaxslarni jamoat hayotidan chetga suruvchi ko‘p o‘lchovli ijtimoiy chetlatilishni keltirib chiqaradi.",
+      "exampleRu": "Одновременное отсечение от работы, транспорта и цифровых сервисов порождает многомерное социальное исключение, выталкивающее людей из общественной жизни.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_038",
+      "lemma": "fırsat eşitliği",
+      "pos": "tamlama",
+      "uz": "imkoniyatlar tengligi",
+      "ru": "равенство возможностей",
+      "exampleTr": "Başlangıç koşullarındaki derin uçurumlar giderilmeden yalnızca yarış kurallarının aynı olması, gerçek bir fırsat eşitliği sağlandığı anlamına gelmez.",
+      "exampleUz": "Boshlang‘ich sharoitlardagi chuqur jarliklar bartaraf etilmasdan faqat musobaqa qoidalarining bir xilligi haqiqiy imkoniyatlar tengligi ta’minlanganini anglatmaydi.",
+      "exampleRu": "Одинаковые правила состязания без устранения глубокого разрыва в стартовых условиях ещё не означают реального равенства возможностей.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_039",
+      "lemma": "kuşaklar arası hareketlilik",
+      "pos": "tamlama",
+      "uz": "avlodlararo ijtimoiy harakatchanlik",
+      "ru": "межпоколенческая социальная мобильность",
+      "exampleTr": "Ebeveyn gelirinin çocuğun gelecekteki statüsünü neredeyse tamamen belirlediği toplumlarda kuşaklar arası hareketlilik tıkanma noktasına gelir.",
+      "exampleUz": "Ota-ona daromadi farzandning kelajakdagi maqomini deyarli to‘liq belgilaydigan jamiyatlarda avlodlararo harakatchanlik to‘xtab qolish darajasiga yetadi.",
+      "exampleRu": "В обществах, где доход родителей почти полностью предопределяет будущий статус ребёнка, межпоколенческая мобильность фактически замирает.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_040",
+      "lemma": "beyin göçü",
+      "pos": "tamlama",
+      "uz": "aqllar oqimi, yuqori malakali kadrlarning chet elga ketishi",
+      "ru": "утечка мозгов",
+      "exampleTr": "Hekim, mühendis ve araştırmacıların yüksek gelir ve akademik özgürlük arayışıyla yurt dışına yönelmesi, gelişmekte olan ülkelerde ciddi bir beyin göçü baskısı oluşturuyor.",
+      "exampleUz": "Shifokor, muhandis va tadqiqotchilarning yuqori daromad hamda akademik erkinlik izlab xorijga yo‘l olishi rivojlanayotgan mamlakatlarda jiddiy aqllar oqimi bosimini tug‘dirmoqda.",
+      "exampleRu": "Отъезд врачей, инженеров и исследователей за рубеж в поисках достойной оплаты и академической свободы создаёт в развивающихся странах острую утечку мозгов.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_041",
+      "lemma": "tersine beyin göçü",
+      "pos": "tamlama",
+      "uz": "teskari aqllar oqimi (xorijdagi malakali vatandoshlarning qaytishi)",
+      "ru": "обратная утечка мозгов (приток умов)",
+      "exampleTr": "Güçlü araştırma laboratuvarları ve liyakate dayalı kariyer olanakları sunabilen ülkeler, yurt dışındaki uzmanları çekerek tersine beyin göçünü teşvik edebiliyor.",
+      "exampleUz": "Kuchli tadqiqot laboratoriyalari va munosiblikka asoslangan karyera imkoniyatlarini taklif qila oladigan davlatlar xorijdagi mutaxassislarni jalb etib teskari aqllar oqimini rag‘batlantira oladi.",
+      "exampleRu": "Страны, способные предложить сильные лаборатории и меритократическую карьеру, стимулируют обратную утечку мозгов, возвращая специалистов из-за рубежа.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_042",
+      "lemma": "işçi göçü",
+      "pos": "tamlama",
+      "uz": "mehnat migratsiyasi",
+      "ru": "трудовая миграция",
+      "exampleTr": "Altmışlı yıllarda Avrupa'ya yönelen kitlesel işçi göçü, hem gönderen hem de kabul eden ülkelerin kent kültürünü ve aile yapılarını kalıcı biçimde dönüştürdü.",
+      "exampleUz": "Oltmishinchi yillarda Yevropaga yo‘nalgan ommaviy mehnat migratsiyasi ham jo‘natuvchi, ham qabul qiluvchi mamlakatlarning shahar madaniyati va oila tuzilmasini abadiy o‘zgartirdi.",
+      "exampleRu": "Массовая трудовая миграция в Европу в шестидесятых годах навсегда преобразила городскую культуру и семейный уклад как отправляющих, так и принимающих стран.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_043",
+      "lemma": "demografik dönüşüm",
+      "pos": "tamlama",
+      "uz": "demografik transformatsiya/o‘tish (tug‘ilish va o‘lim ko‘rsatkichlarining bosqichma-bosqich o‘zgarishi)",
+      "ru": "демографический переход (трансформация)",
+      "exampleTr": "Doğurganlık hızının hızla düştüğü demografik dönüşüm süreci, emeklilik sistemlerinden eğitim yatırımlarına kadar tüm kamu bütçesini yeniden tasarlamayı zorunlu kılıyor.",
+      "exampleUz": "Tug‘ilish darajasi tez pasayayotgan demografik o‘tish jarayoni pensiya tizimlaridan ta’lim sarmoyalarigacha butun davlat byudjetini qayta loyihalashni taqozo etmoqda.",
+      "exampleRu": "Демографический переход со стремительным снижением рождаемости вынуждает перестраивать весь государственный бюджет — от пенсий до расходов на образование.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_044",
+      "lemma": "yaşlanan nüfus",
+      "pos": "tamlama",
+      "uz": "qarib borayotgan aholi",
+      "ru": "стареющее население",
+      "exampleTr": "Yaşlanan nüfus olgusu, bir yandan çalışma çağındaki iş gücünü daraltırken diğer yandan sağlık ve uzun süreli bakım harcamalarını istikrarlı biçimde artırmaktadır.",
+      "exampleUz": "Qarib borayotgan aholi hodisasi bir tomondan mehnatga layoqatli ishchi kuchini qisqartirib, boshqa tomondan tibbiyot va uzoq muddatli parvarish xarajatlarini barqaror oshirmoqda.",
+      "exampleRu": "Старение населения одновременно сокращает долю трудоспособных граждан и неуклонно увеличивает расходы на медицину и долговременный уход.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_045",
+      "lemma": "yeşil dönüşüm",
+      "pos": "tamlama",
+      "uz": "yashil transformatsiya (past uglerodli va ekologik toza iqtisodiyotga o‘tish)",
+      "ru": "зелёный переход (трансформация)",
+      "exampleTr": "Sanayi altyapısını düşük karbonlu üretime uyarlayan yeşil dönüşüm, yalnızca çevresel bir zorunluluk değil, yeni rekabet kurallarının da belirleyicisidir.",
+      "exampleUz": "Sanoat infratuzilmasini past uglerodli ishlab chiqarishga moslashtiruvchi yashil transformatsiya faqat ekologik zarurat emas, balki yangi raqobat qoidalarining ham belgilovchisidir.",
+      "exampleRu": "Зелёный переход, перестраивающий промышленность под низкоуглеродное производство, является не только экологическим требованием, но и новым правилом конкуренции.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_046",
+      "lemma": "adil geçiş",
+      "pos": "tamlama",
+      "uz": "adolatli o‘tish (yashil iqtisodiyotga o‘tishda ko‘mir va og‘ir sanoat ishchilarini himoyalash tamoyili)",
+      "ru": "справедливый переход (при декарбонизации)",
+      "exampleTr": "Kömür havzalarının kapatılması sırasında bölge işçilerine gelir güvencesi ve yeni iş alanları sunan adil geçiş planı, iklim politikalarına toplumsal destek kazandırır.",
+      "exampleUz": "Ko‘mir havzalari yopilayotganda hudud ishchilariga daromad kafolati va yangi ish o‘rinlari beruvchi adolatli o‘tish rejasi iqlim siyosatiga ijtimoiy tayanch yaratadi.",
+      "exampleRu": "План справедливого перехода, обеспечивающий работникам закрываемых угольных регионов доход и новые рабочие места, укрепляет общественную поддержку климатических реформ.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_047",
+      "lemma": "karbon fiyatlaması",
+      "pos": "tamlama",
+      "uz": "uglerod narxlash mexanizmi (chiqindilar uchun soliq yoki kvota narxi belgilash)",
+      "ru": "углеродное ценообразование",
+      "exampleTr": "Sınırda karbon fiyatlaması uygulamaları, ihracatçı sanayi tesislerini temiz enerjiye geçmeye zorlayan güçlü bir ekonomik kaldıraç işlevi görmektedir.",
+      "exampleUz": "Chegarada uglerod narxlash amaliyotlari eksportchi sanoat korxonalarini toza energiyaga o‘tishga undovchi kuchli iqtisodiy dastak vazifasini o‘tamoqda.",
+      "exampleRu": "Механизмы пограничного углеродного ценообразования служат мощным экономическим рычагом, подталкивающим экспортные предприятия к чистой энергии.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_048",
+      "lemma": "yeşil aklama",
+      "pos": "tamlama",
+      "uz": "yashil niqoblanish, grinvoshing (ekologik zararli faoliyatni reklama bilan toza qilib ko‘rsatish)",
+      "ru": "гринвошинг («зелёный камуфляж»)",
+      "exampleTr": "Fosil yakıt yatırımlarını artırırken yalnızca çevreci reklam kampanyaları yürüten şirketler, sivil toplum kuruluşlarınca açık bir yeşil aklama yapmakla eleştiriliyor.",
+      "exampleUz": "Qazilma yoqilg‘i sarmoyalarini oshira turib faqat ekologik reklama kampaniyalari yuritayotgan kompaniyalar fuqarolik jamiyati tomonidan ochiq grinvoshingda ayblanmoqda.",
+      "exampleRu": "Компании, наращивающие инвестиции в ископаемое топливо при одновременном запуске «экологичной» рекламы, подвергаются критике за откровенный гринвошинг.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_049",
+      "lemma": "ekolojik borç",
+      "pos": "tamlama",
+      "uz": "ekologik qarz (tabiiy resurslarni tiklanish quvvatidan ortiq sarflashdan hosil bo‘lgan qarzdorlik)",
+      "ru": "экологический долг",
+      "exampleTr": "İklim müzakerelerinde gelişmekte olan ülkeler, tarihsel emisyonları yüksek sanayi devletlerinin güney yarım küreye karşı biriken ekolojik borcuna dikkat çekmektedir.",
+      "exampleUz": "Iqlim muzokaralarida rivojlanayotgan davlatlar tarixiy chiqindilari yuqori sanoat mamlakatlarining janubiy yarim sharga nisbatan to‘plangan ekologik qarziga e’tibor qaratmoqda.",
+      "exampleRu": "На климатических переговорах развивающиеся страны указывают на накопленный экологический долг индустриальных держав с высокими историческими выбросами.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_050",
+      "lemma": "kaynak laneti",
+      "pos": "tamlama",
+      "uz": "resurs la’nati (tabiiy boylikka boy mamlakatlarda institutsional zaiflik va bir tomonlama rivojlanish paradoksi)",
+      "ru": "ресурсное проклятие",
+      "exampleTr": "İktisat literatüründe kaynak laneti olarak anılan paradoks, ham madde gelirlerinin kurumsal hesap verebilirliği zayıflatıp üretken sektörleri geriletmesini açıklar.",
+      "exampleUz": "Iqtisodiy adabiyotda resurs la’nati deb ataladigan paradoks xomashyo daromadlari institutsional hisobdorlikni susaytirib, ishlab chiqarish tarmoqlarini orqaga tortishini izohlaydi.",
+      "exampleRu": "Парадокс, известный как ресурсное проклятие, объясняет, почему сырьевые доходы ослабляют подотчётность институтов и тормозят обрабатывающие отрасли.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_051",
+      "lemma": "sanayisizleşme",
+      "pos": "isim",
+      "uz": "deindustrializatsiya (iqtisodiyotda qayta ishlash sanoati ulushining qisqarishi)",
+      "ru": "деиндустриализация",
+      "exampleTr": "İmalat fabrikalarının ucuz emek bölgelerine kaymasıyla hızlanan sanayisizleşme, eski işçi kentlerinde derin toplumsal ve siyasal kırılmalar bıraktı.",
+      "exampleUz": "Ishlab chiqarish zavodlarining arzon ishchi kuchi hududlariga ko‘chishi bilan tezlashgan deindustrializatsiya eski ishchi shaharlarida chuqur ijtimoiy-siyosiy yoriqlar qoldirdi.",
+      "exampleRu": "Деиндустриализация, ускорившаяся с переносом заводов в регионы дешёвого труда, оставила глубокие социальные и политические разломы в старых промышленных городах.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_052",
+      "lemma": "yeniden sanayileşme",
+      "pos": "tamlama",
+      "uz": "reindustrializatsiya (strategik ishlab chiqarish quvvatlarini qayta tiklash)",
+      "ru": "реиндустриализация",
+      "exampleTr": "Yarı iletken ve batarya gibi stratejik alanlarda kamu teşvikleriyle desteklenen yeniden sanayileşme politikaları, devletin ekonomideki rolünü yeniden tanımlıyor.",
+      "exampleUz": "Yarimo‘tkazgichlar va batareyalar kabi strategik sohalarda davlat rag‘batlari bilan quvvatlanayotgan reindustrializatsiya siyosati davlatning iqtisodiyotdagi o‘rnini qayta belgilamoqda.",
+      "exampleRu": "Политика реиндустриализации с господдержкой в стратегических отраслях полупроводников и батарей заново определяет роль государства в экономике.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_053",
+      "lemma": "üretimin geri çekilmesi",
+      "pos": "tamlama",
+      "uz": "ishlab chiqarishni mamlakatga qaytarish, reshoring",
+      "ru": "решоринг, возвращение производства в страну",
+      "exampleTr": "Salgın ve jeopolitik krizlerin ardından gündeme gelen üretimin geri çekilmesi, maliyet avantajından çok tedarik güvenliğini önceliklendiren yeni dönemi simgeliyor.",
+      "exampleUz": "Pandemiya va geosiyosiy inqirozlardan so‘ng kun tartibiga chiqqan ishlab chiqarishni qaytarish xarajat tejamidan ko‘ra ta’minot xavfsizligini ustun qo‘yuvchi yangi davr ramzidir.",
+      "exampleRu": "Решоринг, ставший актуальным после пандемии и геополитических кризисов, символизирует новую эпоху, где безопасность поставок важнее минимальной себестоимости.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_054",
+      "lemma": "yakın coğrafyadan tedarik",
+      "pos": "tamlama",
+      "uz": "yaqin hududdan ta’minot olish, nirshoring",
+      "ru": "ниаршоринг (перенос поставок в географически близкие страны)",
+      "exampleTr": "Avrupa pazarlarına lojistik yakınlığıyla öne çıkan Türkiye, küresel firmaların yakın coğrafyadan tedarik arayışında stratejik bir üretim üssüne dönüşebilir.",
+      "exampleUz": "Yevropa bozorlariga logistik yaqinligi bilan ajralib turadigan Turkiya global firmalarning yaqin hududdan ta’minot izlashida strategik ishlab chiqarish bazasiga aylanishi mumkin.",
+      "exampleRu": "Турция, выделяющаяся логистической близостью к Европе, способна стать стратегическим производственным узлом в тренде глобальных компаний на ниаршоринг.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_055",
+      "lemma": "ekonomik bağımlılık",
+      "pos": "tamlama",
+      "uz": "iqtisodiy qaramlik",
+      "ru": "экономическая зависимость",
+      "exampleTr": "Tek bir enerji kaynağına ya da tek bir ihracat pazarına dayalı ekonomik bağımlılık, dış şoklar karşısında ülkenin politika özerkliğini kırılganlaştırır.",
+      "exampleUz": "Yagona energiya manbasiga yoki bitta eksport bozoriga tayangan iqtisodiy qaramlik tashqi zarbalar qarshisida mamlakatning siyosiy mustaqilligini zaiflashtiradi.",
+      "exampleRu": "Экономическая зависимость от одного источника энергии или единственного экспортного рынка делает автономию страны уязвимой перед внешними шоками.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_056",
+      "lemma": "merkez-çevre ilişkisi",
+      "pos": "tamlama",
+      "uz": "markaz va periferiya munosabati (jahon tizimi nazariyasidagi tengsiz mehnat taqsimoti)",
+      "ru": "отношения «центр — периферия»",
+      "exampleTr": "Dünya sistemi kuramı, yüksek teknolojili sermaye ile ucuz ham madde arasındaki asimetrik mübadeleyi tarihsel bir merkez-çevre ilişkisi olarak çözümler.",
+      "exampleUz": "Jahon tizimi nazariyasi yuqori texnologiyali kapital bilan arzon xomashyo o‘rtasidagi asimmetrik almashinuvni tarixiy markaz-periferiya munosabati sifatida tahlil qiladi.",
+      "exampleRu": "Мир-системная теория анализирует асимметричный обмен между высокотехнологичным капиталом и дешёвым сырьём как исторические отношения «центр — периферия».",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_057",
+      "lemma": "borç tuzağı",
+      "pos": "tamlama",
+      "uz": "qarz tuzog‘i (qarzni to‘lash uchun yana qarz olishga majbur qolish holati)",
+      "ru": "долговая ловушка",
+      "exampleTr": "Verimsiz altyapı harcamalarını yüksek faizli dış krediyle finanse eden ekonomiler, kısa sürede egemen karar alma alanını daraltan bir borç tuzağına sürüklenebilir.",
+      "exampleUz": "Samarasiz infratuzilma xarajatlarini yuqori foizli tashqi kredit bilan moliyalashtirgan iqtisodiyotlar tez orada suveren qaror maydonini toraytiruvchi qarz tuzog‘iga tushib qolishi mumkin.",
+      "exampleRu": "Экономики, финансирующие неэффективные проекты дорогими внешними займами, рискуют быстро попасть в долговую ловушку, сужающую суверенитет решений.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_058",
+      "lemma": "kemer sıkma politikası",
+      "pos": "tamlama",
+      "uz": "qattiq tejamkorlik siyosati (davlat xarajatlari va ijtimoiy dasturlarni keskin qisqartirish)",
+      "ru": "политика жёсткой экономии",
+      "exampleTr": "Bütçe açığını hızla kapatmak için uygulanan sert kemer sıkma politikası, kamusal sağlık ve eğitim hizmetlerini kısarak toplumsal hoşnutsuzluğu büyüttü.",
+      "exampleUz": "Byudjet taqchilligini tez yopish uchun qo‘llangan qattiq tejamkorlik siyosati davlat tibbiyoti va ta’lim xizmatlarini qisqartirib, ijtimoiy norozilikni kuchaytirdi.",
+      "exampleRu": "Жёсткая политика экономии ради быстрого сокращения дефицита бюджета урезала медицину и образование, усилив общественное недовольство.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_059",
+      "lemma": "özelleştirme",
+      "pos": "isim",
+      "uz": "xususiylashtirish, privatizatsiya",
+      "ru": "приватизация",
+      "exampleTr": "Doğal tekel niteliğindeki enerji dağıtım ağlarının etkin denetim mekanizmaları kurulmadan yürütülen özelleştirme süreci, hizmet kalitesine dair tartışmaları derinleştirdi.",
+      "exampleUz": "Tabiiy monopoliya xususiyatiga ega energiya taqsimlash tarmoqlarini samarali nazoratsiz xususiylashtirish jarayoni xizmat sifati borasidagi bahslarni chuqurlashtirdi.",
+      "exampleRu": "Приватизация энергораспределительных сетей с признаками естественной монополии без сильного регулятора обострила споры о качестве услуг.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_060",
+      "lemma": "kuralsızlaştırma",
+      "pos": "isim",
+      "uz": "deregulyatsiya, bozor ustidagi davlat cheklov va qoidalarini yumshatish",
+      "ru": "дерегулирование",
+      "exampleTr": "Seksenli yıllarda finans piyasalarında hızlanan kuralsızlaştırma dalgası, kısa vadede işlem hacmini büyütse de 2008 krizine giden sistemik riskleri biriktirdi.",
+      "exampleUz": "Saksoninchi yillarda moliya bozorlarida tezlashgan deregulyatsiya to‘lqini qisqa muddatda aylanma hajmini oshirgan bo‘lsa-da, 2008-yil inqiroziga eltgan tizimli xatarlarni to‘pladi.",
+      "exampleRu": "Волна дерегулирования финансовых рынков в восьмидесятые нарастила обороты в моменте, но накопила системные риски, приведшие к кризису 2008 года.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_061",
+      "lemma": "kurumsal iktisat",
+      "pos": "tamlama",
+      "uz": "institutsional iqtisodiyot (qonun ustuvorligi, odatlar va institutlarning iqtisodga ta’sirini o‘rganuvchi maktab)",
+      "ru": "институциональная экономика",
+      "exampleTr": "Kurumsal iktisat yaklaşımı, benzer doğal kaynaklara sahip iki ülkenin neden taban tabana zıt refah düzeylerine ulaştığını hukuk ve mülkiyet kurumlarıyla açıklar.",
+      "exampleUz": "Institutsional iqtisodiyot yondashuvi bir xil tabiiy boylikka ega ikki davlat nima uchun tubdan farqli farovonlik darajasiga yetishini huquq va mulk institutlari bilan izohlaydi.",
+      "exampleRu": "Институциональная экономика объясняет через институты права и собственности, почему страны со схожими ресурсами достигают полярно разного благосостояния.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_062",
+      "lemma": "patika bağımlılığı",
+      "pos": "tamlama",
+      "uz": "yo‘l/izga bog‘liqlik (oldingi tarixiy qarorlar bugungi tanlovlarni cheklab turishi)",
+      "ru": "эффект колеи, зависимость от предшествующего пути",
+      "exampleTr": "Daha verimli bir teknoloji geliştirilse bile mevcut altyapıya yapılan dev yatırımlar nedeniyle kurumların eski sistemde ısrar etmesi, patika bağımlılığıyla açıklanır.",
+      "exampleUz": "Samaraliroq texnologiya yaratilgan bo‘lsa ham, mavjud infratuzilmaga qilingan ulkan sarmoyalar tufayli tashkilotlarning eski tizimda qolib ketishi izga bog‘liqlik bilan izohlanadi.",
+      "exampleRu": "Упорное сохранение старой системы при наличии более эффективной технологии из-за прошлых вложений в инфраструктуру объясняется эффектом колеи.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_063",
+      "lemma": "yaratıcı yıkım",
+      "pos": "tamlama",
+      "uz": "bunyodkor vayronagarchilik (Yozef Shumpeter tushunchasi — innovatsiya eski tarmoqlarni siqib chiqarishi)",
+      "ru": "созидательное разрушение",
+      "exampleTr": "Joseph Schumpeter'in yaratıcı yıkım olarak tanımladığı yenilik süreci, yeni sektörler doğururken eski becerilere sahip işçiler için sancılı bir uyum dönemi getirir.",
+      "exampleUz": "Yozef Shumpeter bunyodkor vayronagarchilik deb ta’riflagan innovatsiya jarayoni yangi tarmoqlarni tug‘dirib, eski ko‘nikmali xodimlar uchun og‘riqli moslashuv davrini keltirib chiqaradi.",
+      "exampleRu": "Инновационный процесс, названный Йозефом Шумпетером созидательным разрушением, рождает новые отрасли, но обрекает работников старых профессий на трудный переход.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_064",
+      "lemma": "dijital uçurum",
+      "pos": "tamlama",
+      "uz": "raqamli tafovut/jarlik (internet va raqamli ko‘nikmalarga kirishdagi tengsizlik)",
+      "ru": "цифровой разрыв (неравенство)",
+      "exampleTr": "Uzaktan eğitim ve e-devlet hizmetlerinin zorunlu hâle geldiği bir dünyada kırsal ile kent arasındaki dijital uçurum, doğrudan yurttaşlık haklarına erişimi etkilemektedir.",
+      "exampleUz": "Masofaviy ta’lim va elektron hukumat xizmatlari zaruratga aylangan dunyoda qishloq bilan shahar o‘rtasidagi raqamli jarlik fuqarolik huquqlaridan foydalanishga bevosita ta’sir qilmoqda.",
+      "exampleRu": "В мире обязательного онлайн-образования и цифровых госуслуг цифровой разрыв между городом и селом напрямую влияет на реализацию гражданских прав.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_065",
+      "lemma": "veri kapitalizmi",
+      "pos": "tamlama",
+      "uz": "ma’lumotlar kapitalizmi (foydalanuvchi ma’lumotlarini asosiy xomashyo va daromad manbasiga aylantirgan model)",
+      "ru": "капитализм данных",
+      "exampleTr": "Arama geçmişinden sağlık izlerine kadar her dijital eylemi kâra çeviren veri kapitalizmi, mahremiyet ile piyasa gücü arasındaki sınırları kökten sarsmıştır.",
+      "exampleUz": "Qidiruv tarixidan salomatlik belgilarigacha har bir raqamli harakatni foydaga aylantiradigan ma’lumotlar kapitalizmi maxfiylik bilan bozor qudrati o‘rtasidagi chegaralarni tubdan larzaga keltirdi.",
+      "exampleRu": "Капитализм данных, монетизирующий каждый цифровой след — от истории поиска до медицинских показателей — радикально перекроил границу между приватностью и рынком.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_066",
+      "lemma": "gözetim ekonomisi",
+      "pos": "tamlama",
+      "uz": "kuzatuv iqtisodiyoti (xulq-atvorni kuzatib bashorat qilish va yo‘naltirishga qurilgan biznes modeli)",
+      "ru": "экономика надзора (наблюдения)",
+      "exampleTr": "Kullanıcı davranışlarını sürekli izleyerek tüketim tercihlerini yönlendiren gözetim ekonomisi, bireysel özerklik açısından yeni anayasal güvenceler gerektirmektedir.",
+      "exampleUz": "Foydalanuvchi xulq-atvorini uzluksiz kuzatib iste’mol tanlovlarini yo‘naltiruvchi kuzatuv iqtisodiyoti shaxsiy muxtoriyat nuqtayi nazaridan yangi konstitutsiyaviy kafolatlarni talab qilmoqda.",
+      "exampleRu": "Экономика надзора, непрерывно отслеживающая поведение ради управления потребительским выбором, требует новых конституционных гарантий личной автономии.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_067",
+      "lemma": "dikkat ekonomisi",
+      "pos": "tamlama",
+      "uz": "diqqat iqtisodiyoti (inson diqqatini eng tanqis va qimmat resurs sifatida raqobatga soluvchi muhit)",
+      "ru": "экономика внимания",
+      "exampleTr": "Bilginin bollaşıp insan odağının kıtlaştığı dikkat ekonomisinde medya platformları, kullanıcıyı ekranda tutmak için kutuplaştırıcı içerikleri öne çıkarabilmektedir.",
+      "exampleUz": "Axborot ko‘payib inson e’tibori tanqis bo‘lib qolgan diqqat iqtisodiyotida media platformalar foydalanuvchini ekranda ushlab qolish uchun qutblashtiruvchi kontentni oldinga chiqarishi mumkin.",
+      "exampleRu": "В экономике внимания, где информации избыток, а человеческий фокус в дефиците, платформы склонны продвигать поляризующий контент ради удержания у экрана.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_068",
+      "lemma": "algoritmik yönetim",
+      "pos": "tamlama",
+      "uz": "algoritmik boshqaruv (xodimlar ish vaqti, reytingi va jazolarini dasturiy algoritmlar belgilashi)",
+      "ru": "алгоритмическое управление (трудом)",
+      "exampleTr": "Kuryelerin hızını, güzergâhını ve primini insan yöneticiler yerine yazılımların belirlediği algoritmik yönetim, iş hukukunda şeffaflık taleplerini büyüttü.",
+      "exampleUz": "Kuryerlarning tezligi, yo‘nalishi va mukofotini inson rahbarlar o‘rniga dasturlar belgilaydigan algoritmik boshqaruv mehnat huquqida shaffoflik talablarini kuchaytirdi.",
+      "exampleRu": "Алгоритмическое управление, при котором скорость, маршруты и премии курьеров назначает код, а не живой начальник, усилило запросы на прозрачность в трудовом праве.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_069",
+      "lemma": "sosyal koruma ağı",
+      "pos": "tamlama",
+      "uz": "ijtimoiy himoya tarmog‘i (inqirozda muhtoj fuqarolarni ushlab qoluvchi davlat kafolatlari)",
+      "ru": "система социальной защиты (страховочная сеть)",
+      "exampleTr": "Güçlü bir sosyal koruma ağı, yalnızca yoksullukla mücadele aracı değil, ekonomik kriz dönemlerinde iç talebi ayakta tutan makroekonomik bir dengeleyicidir.",
+      "exampleUz": "Kuchli ijtimoiy himoya tarmog‘i faqat kambag‘allikka qarshi kurash vositasi emas, balki iqtisodiy inqiroz davrlarida ichki talabni ushlab turuvchi makroiqtisodiy muvozanatlovchidir.",
+      "exampleRu": "Надёжная система социальной защиты служит не только инструментом борьбы с бедностью, но и макроэкономическим стабилизатором внутреннего спроса в кризис.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_070",
+      "lemma": "evrensel temel gelir",
+      "pos": "tamlama",
+      "uz": "umumjahon/universal bazaviy daromad (har bir fuqaroga shartsiz beriladigan oylik minimal to‘lov g‘oyasi)",
+      "ru": "безусловный базовый доход",
+      "exampleTr": "Yapay zekâ kaynaklı işsizlik senaryoları tartışıldıkça her yurttaşa koşulsuz düzenli ödeme yapılmasını öngören evrensel temel gelir önerisi yeniden gündeme geliyor.",
+      "exampleUz": "Sun’iy intellekt bilan bog‘liq ishsizlik ssenariylari muhokama qilingani sari har bir fuqaroga shartsiz muntazam to‘lovni ko‘zda tutuvchi universal bazaviy daromad taklifi yana kun tartibiga chiqmoqda.",
+      "exampleRu": "По мере обсуждения сценариев технологической безработицы идея безусловного базового дохода для каждого гражданина вновь возвращается в центр дискуссий.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_071",
+      "lemma": "dayanışma ekonomisi",
+      "pos": "tamlama",
+      "uz": "birdamlik iqtisodiyoti (foydadan ko‘ra jamoaviy ehtiyoj va teng sheriklikka asoslangan xo‘jalik modeli)",
+      "ru": "экономика солидарности",
+      "exampleTr": "Üretici ile tüketiciyi aracısız buluşturan yerel gıda toplulukları, kâr maksimizasyonu yerine adil paylaşımı merkeze alan dayanışma ekonomisinin canlı örnekleridir.",
+      "exampleUz": "Ishlab chiqaruvchi bilan iste’molchini vositachisiz bog‘laydigan mahalliy oziq-ovqat jamoalari foyda maksimallashtirish o‘rniga adolatli taqsimotni markazga qo‘yuvchi birdamlik iqtisodiyotining jonli namunalaridir.",
+      "exampleRu": "Местные продовольственные кооперативы, соединяющие фермеров и горожан без посредников, служат живыми примерами экономики солидарности.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_072",
+      "lemma": "kooperatifçilik",
+      "pos": "isim",
+      "uz": "kooperativchilik, shirkat asosida birgalikda ishlab chiqarish harakati",
+      "ru": "кооперативное движение, кооперация",
+      "exampleTr": "Kadın girişimcilerin kırsal kalkınmada başlattığı demokratik kooperatifçilik modelleri, yerel emeğin değerini koruyarak bölgesel göçü yavaşlatmaktadır.",
+      "exampleUz": "Ayol tadbirkorlar qishloq taraqqiyotida yo‘lga qo‘ygan demokratik kooperativchilik modellari mahalliy mehnat qadrini himoya qilib, hududiy migratsiyani sekinlashtirmoqda.",
+      "exampleRu": "Демократические модели женской сельской кооперации защищают стоимость локального труда и замедляют отток населения из регионов.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_073",
+      "lemma": "ekonomik dayanıklılık",
+      "pos": "tamlama",
+      "uz": "iqtisodiy barqarorlik/bardoshlilik (tashqi zarbalardan tez tiklanish qobiliyati)",
+      "ru": "экономическая устойчивость (резильентность)",
+      "exampleTr": "Çeşitlendirilmiş üretim yapısı ve güçlü yerel kurumlar, küresel kriz dalgaları karşısında bir ülkenin ekonomik dayanıklılığını belirleyen temel unsurlardır.",
+      "exampleUz": "Diversifikatsiya qilingan ishlab chiqarish tarkibi va kuchli mahalliy institutlar global inqiroz to‘lqinlari qarshisida mamlakatning iqtisodiy bardoshliligini belgilovchi asosiy omillardir.",
+      "exampleRu": "Диверсифицированное производство и сильные локальные институты выступают главными опорами экономической устойчивости страны перед мировыми кризисами.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_074",
+      "lemma": "yapısal eşitsizlik",
+      "pos": "tamlama",
+      "uz": "tizimli/tarkibiy tengsizlik (alohida shaxslardan qat’i nazar institutlar orqali qayta ishlab chiqariladigan tengsizlik)",
+      "ru": "структурное неравенство",
+      "exampleTr": "Bölgesel altyapı açıklarını ve nitelikli okul dağılımındaki dengesizliği görmezden gelen çözümler, kuşaklar boyu süren yapısal eşitsizliği ortadan kaldıramaz.",
+      "exampleUz": "Mintaqaviy infratuzilma yetishmovchiligi va sifatli maktablar taqsimotidagi nomutanosiblikni chetlab o‘tgan yechimlar avlodlar osha davom etuvchi tarkibiy tengsizlikni yo‘qota olmaydi.",
+      "exampleRu": "Решения, игнорирующие региональные провалы инфраструктуры и дисбаланс в качестве школ, не способны преодолеть воспроизводящееся поколениями структурное неравенство.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_27_075",
+      "lemma": "gösterişçi tüketim",
+      "pos": "tamlama",
+      "uz": "ko‘z-ko‘z qilish iste’moli (Torsteyn Veblen tushunchasi — ehtiyoj uchun emas, maqom namoyishi uchun sarf)",
+      "ru": "демонстративное (престижное) потребление",
+      "exampleTr": "Sosyal medyanın hızlandırdığı gösterişçi tüketim kültürü, bireylerin gerçek kullanım değerinden çok statü sinyali taşıyan markalara borçlanmasına yol açmaktadır.",
+      "exampleUz": "Ijtimoiy tarmoqlar tezlashtirgan ko‘z-ko‘z qilish iste’moli madaniyati odamlarning haqiqiy foydadan ko‘ra maqom belgisi beruvchi brendlar uchun qarzga botishiga olib kelmoqda.",
+      "exampleRu": "Культура демонстративного потребления, усиленная соцсетями, толкает людей в долги ради статусных брендов, а не реальной полезности вещей.",
+      "topic": "Iqtisodiy sotsiologiya va global transformatsiya leksikasi",
+      "cefrLevel": "C2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_c2_27_1",
+      "front": "Gömülülük",
+      "ipa": "[gö-mü-lü-LÜK]",
+      "partOfSpeech": "isim",
+      "backUz": "Ijtimoiy muhitga singganlik, ukorenyonnost (Karl Polani va Mark Granovetter tushunchasi)",
+      "backRu": "Укоренённость (встроенность экономики в социальные связи и нормы)",
+      "example": "Karl Polanyi'nin gömülülük kavramı, ekonomik ilişkilerin toplumsal ağlardan ve ahlaki normlardan büsbütün kopamayacağını savunur.",
+      "exampleUz": "Karl Polanining ijtimoiy singganlik tushunchasi iqtisodiy munosabatlar ijtimoiy tarmoqlar va axloqiy me’yorlardan butunlay uzila olmasligini ta’kidlaydi.",
+      "exampleRu": "Понятие укоренённости Карла Поланьи утверждает, что экономические отношения не могут полностью оторваться от социальных сетей и моральных норм."
+    },
+    {
+      "id": "fc_tr_c2_27_2",
+      "front": "Finansallaşma",
+      "ipa": "[fi-nan-sal-laş-MA]",
+      "partOfSpeech": "isim",
+      "backUz": "Moliyaviylashuv, finansializatsiya (real ishlab chiqarish ustidan moliya sektori ustunligi)",
+      "backRu": "Финансиализация (доминирование финансового сектора над реальным производством)",
+      "example": "Konutun barınma hakkından çıkıp küresel yatırım aracına dönüşmesi, çağdaş kentlerdeki finansallaşma dalgasının en çarpıcı göstergesidir.",
+      "exampleUz": "Uy-joyning yashash huquqidan chiqib global sarmoya vositasiga aylanishi zamonaviy shaharlardagi moliyaviylashuv to‘lqinining eng yaqqol belgisidir.",
+      "exampleRu": "Превращение жилья из права на кров в глобальный инвестиционный инструмент — ярчайший показатель современной финансиализации городов."
+    },
+    {
+      "id": "fc_tr_c2_27_3",
+      "front": "Güvencesizleştirme",
+      "ipa": "[gü-ven-ce-siz-leş-tir-ME]",
+      "partOfSpeech": "isim",
+      "backUz": "Prekarizatsiya (mehnat kafolatlarining tizimli ravishda qisqarishi)",
+      "backRu": "Прекаризация (системное сокращение трудовых гарантий)",
+      "example": "Platforma dayalı parça başı çalışma biçimleri, yüksek eğitimli hizmet alanlarında dahi derin bir güvencesizleştirme süreci başlatmıştır.",
+      "exampleUz": "Platformaga tayangan ishbay mehnat shakllari hatto oliy ma’lumotli xizmat sohalarida ham chuqur prekarizatsiya jarayonini boshlab berdi.",
+      "exampleRu": "Платформенные формы сдельной занятости запустили глубокий процесс прекаризации даже в высокообразованных сферах услуг."
+    },
+    {
+      "id": "fc_tr_c2_27_4",
+      "front": "Görünmeyen emek",
+      "ipa": "[gö-RÜN-me-yen e-mek]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Ko‘rinmas mehnat (YIMda hisobga olinmaydigan haq to‘lanmaydigan uy va parvarish mehnati)",
+      "backRu": "Невидимый (неоплачиваемый) домашний труд и труд по уходу",
+      "example": "Hanelerdeki karşılıksız bakım işlerinden oluşan görünmeyen emek, ücretli iş gücü piyasasının sessiz ama vazgeçilmez altyapısıdır.",
+      "exampleUz": "Xonadonlardagi haq to‘lanmaydigan parvarish ishlaridan iborat ko‘rinmas mehnat yollanma mehnat bozorining jimjit, ammo ajralmas poydevoridir.",
+      "exampleRu": "Невидимый неоплачиваемый труд по уходу в домохозяйствах служит тихим, но незаменимым фундаментом рынка наёмного труда."
+    },
+    {
+      "id": "fc_tr_c2_27_5",
+      "front": "Adil geçiş",
+      "ipa": "[a:-DİL ge-çiş]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Adolatli o‘tish (yashil iqtisodiyotga o‘tishda ko‘mir va og‘ir sanoat ishchilarini himoyalash tamoyili)",
+      "backRu": "Справедливый переход (социальная защита работников при зелёной трансформации)",
+      "example": "Kömür havzalarında yeni beceri kazandırma ve gelir desteği olmadan tasarlanan bir yeşil dönüşüm, adil geçiş ilkesini karşılayamaz.",
+      "exampleUz": "Ko‘mir havzalarida qayta kasbga o‘qitish va daromad qo‘llovisiz tuzilgan yashil transformatsiya adolatli o‘tish tamoyiliga javob bera olmaydi.",
+      "exampleRu": "Зелёная трансформация без переобучения и поддержки доходов в угольных регионах не соответствует принципу справедливого перехода."
+    },
+    {
+      "id": "fc_tr_c2_27_6",
+      "front": "Yeşil aklama",
+      "ipa": "[ye-ŞİL ak-la-ma]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Yashil niqoblanish, grinvoshing (ekologik zararli faoliyatni reklama bilan toza qilib ko‘rsatish)",
+      "backRu": "Гринвошинг (маскировка экологически вредной деятельности под «зелёную»)",
+      "example": "Emisyonlarını gerçekten düşürmeden doğa dostu ambalaj reklamı yapan şirketler, bağımsız denetçilerce yeşil aklama yapmakla eleştiriliyor.",
+      "exampleUz": "Chiqindilarini chindan ham kamaytirmay turib tabiatga do‘st qadoq reklamasi qiluvchi kompaniyalar mustaqil auditorlar tomonidan yashil niqoblanishda tanqid qilinmoqda.",
+      "exampleRu": "Компании, рекламирующие «экологичную» упаковку без реального сокращения выбросов, подвергаются критике за гринвошинг."
+    },
+    {
+      "id": "fc_tr_c2_27_7",
+      "front": "Patika bağımlılığı",
+      "ipa": "[pa-ti-KA ba-ım-lı-lı-ı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Yo‘lga/izga bog‘liqlik (oldingi tarixiy qarorlar bugungi institutsional tanlovlarni cheklab turishi)",
+      "backRu": "Зависимость от предшествующей траектории развития (path dependence)",
+      "example": "Kurumsal iktisatçılar, verimsiz bir vergi yapısının on yıllarca değişmeden sürmesini tarihsel patika bağımlılığı ile açıklar.",
+      "exampleUz": "Institutsional iqtisodchilar samarasiz soliq tuzilmasining o‘n yillab o‘zgarmay saqlanishini tarixiy yo‘lga bog‘liqlik bilan izohlaydi.",
+      "exampleRu": "Институциональные экономисты объясняют многолетнее сохранение неэффективной налоговой системы исторической зависимостью от пройденного пути."
+    },
+    {
+      "id": "fc_tr_c2_27_8",
+      "front": "Gösterişçi tüketim",
+      "ipa": "[gös-te-riş-Çİ tü-ke-tim]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Ko‘z-ko‘z qilish iste’moli (Torsteyn Veblen tushunchasi — ehtiyoj uchun emas, maqom namoyishi uchun sarf)",
+      "backRu": "Демонстративное (престижное) потребление (концепция Торстейна Веблена)",
+      "example": "Sosyal medyanın tetiklediği gösterişçi tüketim yarışı, orta gelirli haneleri işlevsel ihtiyaçların çok ötesinde kredi borcuna sürüklüyor.",
+      "exampleUz": "Ijtimoiy tarmoqlar qo‘zg‘atayotgan ko‘z-ko‘z qilish iste’moli poygasi o‘rta daromadli xonadonlarni amaliy ehtiyojlardan ancha ortiq kredit qarziga yetaklamoqda.",
+      "exampleRu": "Гонка демонстративного потребления, подогреваемая соцсетями, загоняет домохозяйства среднего достатка в кредитные долги далеко за пределами реальных нужд."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_c2_27_m1",
+      "skillDomain": "vocab",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Moderatör: Enerji dönüşümü sürecinde eski maden kentlerindeki işsizlik dalgasını görmezden gelirsek toplumsal direnç büyür; öte yandan sadece reklam panolarında doğa dostu görünmek de güveni tüketiyor. Bu iki açmazı ekonomi sosyolojisi terimleriyle nasıl özetlersiniz?",
+        "Uzman: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Moderatorning ikki qismli savolini (eski sanoat hududlaridagi ishchilar himoyasi + soxta ekologik reklama) eng aniq C2 iqtisodiy sotsiologiya atamalari bilan ifodalovchi javobni tanlang:",
+      "textRu": "Выберите реплику, наиболее точно резюмирующую оба аспекта вопроса модератора в терминах экономической социологии уровня C2:",
+      "options": [
+        "İlk açmaz, yeni beceri kazandırma ve güçlü bir sosyal koruma ağı içeren adil geçiş politikasını zorunlu kılar; ikinci açmaz ise şirketlerin yapısal dönüşüm yerine yeşil aklamaya sığınmasının doğrudan sonucudur.",
+        "İlk açmaz gösterişçi tüketimin doğal uzantısıdır; ikinci açmaz ise kayıt dışı ekonominin finansallaşma yoluyla tasfiye edilmesidir.",
+        "İlk açmaz yalnızca tersine beyin göçüyle çözülebilir; ikinci açmaz ise patika bağımlılığı sayesinde piyasada kendiliğinden ortadan kalkar.",
+        "İlk açmaz dikkat ekonomisinin bir yan etkisidir; ikinci açmaz ise kooperatifçilik ve dayanışma ekonomisinin aşırı büyümesinden kaynaklanır."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-muammo (konchi shaharlari ishchilarini himoyalash) = `yeni beceri kazandırma` + `sosyal koruma ağı` + `adil geçiş`; 2-muammo (reklama taxtalarida soxta ekologik ko‘rinish) = `yeşil aklama`!",
+      "explanationRu": "Первая дилемма решается через `adil geçiş`, переобучение и соцзащиту; вторая точно обозначается термином `yeşil aklama` (гринвошинг).",
+      "explanations": [
+        "To‘g‘ri! Har ikkala muammoga aynan mos keladigan C2 atamalar aniq sintaktik muvozanatda ishlatilgan.",
+        "`gösterişçi tüketim` maqom namoyishi xarajatiga, `finansallaşma` esa moliya sektori ustunligiga tegishli — bu yerda mavzuga zid.",
+        "`tersine beyin göçü` va `patika bağımlılığı` bu ikki ekologik-ijtimoiy muammoni avtomatik hal qilmaydi.",
+        "`dikkat ekonomisi` raqamli e’tibor raqobati, `dayanışma ekonomisi` esa korporativ soxta reklama emas."
+      ]
+    },
+    {
+      "id": "q_tr_c2_27_m2",
+      "skillDomain": "vocab",
+      "questionType": "word_match",
+      "difficulty": "hard",
+      "text": "Iqtisodiy sotsiologiya va global transformatsiyaning to‘rtta tayanch tushunchasini ularning aniq ta’rifi bilan juftlang:",
+      "textRu": "Сопоставьте четыре ключевых понятия экономической социологии и глобальной трансформации с их точными определениями:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "patika bağımlılığı",
+          "right": "O‘tmishda qabul qilingan institutsional qarorlar va odatlarning bugungi iqtisodiy tanlov doirasini cheklab turishi"
+        },
+        {
+          "id": "p2",
+          "left": "kaynak laneti",
+          "right": "Tabiiy boyliklarga serob mamlakatlarda institutsional zaiflik va bir tomonlama xomashyoga qaramlik paradoksi"
+        },
+        {
+          "id": "p3",
+          "left": "çalışan yoksulluğu",
+          "right": "To‘liq band bo‘lib mehnat qilayotgan bo‘lsa-da, daromadi asosiy tirikchilik chegarasini qoplay olmaslik holati"
+        },
+        {
+          "id": "p4",
+          "left": "yaratıcı yıkım",
+          "right": "Texnologik va tashkiliy innovatsiyalar eski tarmoqlarni siqib chiqarib yangi iqtisodiy tuzilma yaratish jarayoni"
+        }
+      ],
+      "explanation": "Har to‘rtala C2 atama (yo‘lga bog‘liqlik, resurs la’nati, ishlayotgan kambag‘allik va Shumpeterning bunyodkor vayronagarchiligi) o‘z ta’rifi bilan aniq juftlandi.",
+      "explanationRu": "Все четыре понятия (`patika bağımlılığı`, `kaynak laneti`, `çalışan yoksulluğu`, `yaratıcı yıkım`) точно соотнесены с их определениями."
+    },
+    {
+      "id": "q_tr_c2_27_m3",
+      "skillDomain": "vocab",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Turk iqtisodiy sotsiologiyasida `maliyet`, `maliye/finans` va `tasarruf` so‘zlari o‘rtasidagi semantik chegara qaysi jumlada benuqson saqlangan?",
+      "textRu": "В каком предложении безупречно соблюдены смысловые границы между словами `maliyet`, `maliye/finans` и `tasarruf`?",
+      "options": [
+        "Küresel finans piyasalarındaki dalgalanma üretim maliyetini artırırken hane halklarının tasarruf oranını ciddi biçimde düşürdü.",
+        "Küresel maliyet piyasalarındaki dalgalanma üretim finansını artırırken bakanlığın tasarrufunda yeni bir fabrika bulunmuyor.",
+        "Maliye artışları yüzünden enerji maliyeti düşerken şirketler tasarruf sektörüne yatırım yapmaktan vazgeçti.",
+        "Üretim maliyesi yükseldiği için finansal tasarrufların tümü yeşil aklama maliyetine dönüştürüldü."
+      ],
+      "correctIndex": 0,
+      "explanation": "`finans piyasaları` (moliya bozorlari), `üretim maliyeti` (ishlab chiqarish xarajati/tannarxi) va `tasarruf oranı` (jamg‘arma/tejamkorlik darajasi) — uchala so‘z ham aniq turkcha iqtisodiy ma’nosida qo‘llangan.",
+      "explanationRu": "В 1-м варианте точно употреблены `finans piyasaları` (финансовые рынки), `üretim maliyeti` (издержки производства) и `tasarruf oranı` (норма сбережений).",
+      "explanations": [
+        "To‘g‘ri! Barcha uchala so‘z o‘zbekcha yalancı eş değer xatosiz, sof turkcha iqtisodiy registrda qo‘llangan.",
+        "`maliyet piyasaları` va `üretim finansı` o‘zbekcha `moliya` interferensiyasi tufayli chalkashib ketgan.",
+        "`Maliye` davlat moliyasi/vazirligini anglatadi; `tasarruf sektörü` ham g‘ayritabiiy birikma.",
+        "`Üretim maliyesi` xato (`üretim maliyeti` bo‘lishi kerak)."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_c2_27_reinf",
+    "skillDomain": "vocab",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: Quyidagi uchta C2 tushuncha — 1) mehnat bozorida o‘rta malakali kasblar qisqarib, yuqori va quyi qutbning o‘sishi; 2) ishlab chiqarishni yaqin geografik hududdan ta’minlash strategiyasi; 3) foydadan ko‘ra jamoaviy ehtiyoj va teng sheriklikka asoslangan xo‘jalik modeli — qaysi qatorda aniq berilgan?",
+    "textRu": "Закрепление: в каком ряду точно приведены 1) поляризация рынка труда, 2) ниршоринг и 3) экономика солидарности?",
+    "options": [
+      "emek piyasası kutuplaşması — yakın coğrafyadan tedarik — dayanışma ekonomisi",
+      "vasıfsızlaştırma — üretimin geri çekilmesi — gösterişçi tüketim",
+      "kırılgan istihdam — merkez-çevre ilişkisi — dikkat ekonomisi",
+      "çalışan yoksulluğu — küresel değer zinciri — gözetim ekonomisi"
+    ],
+    "correctIndex": 0,
+    "explanation": "1) `emek piyasası kutuplaşması` (mehnat bozori qutblashuvi); 2) `yakın coğrafyadan tedarik` (nirshoring); 3) `dayanışma ekonomisi` (birdamlik iqtisodiyoti).",
+    "explanationRu": "1) `emek piyasası kutuplaşması` (поляризация рынка труда); 2) `yakın coğrafyadan tedarik` (ближний сорсинг / ниаршоринг); 3) `dayanışma ekonomisi` (экономика солидарности).",
+    "explanations": [
+      "To‘g‘ri! Har uchala C2 iqtisodiy sotsiologiya atamasi aniq mos tushdi.",
+      "`üretimin geri çekilmesi` reshoring (mamlakatga qaytarish), `gösterişçi tüketim` esa maqom namoyishi iste’molidir.",
+      "`dikkat ekonomisi` inson diqqati uchun raqobat modelidir, birdamlik iqtisodiyoti emas.",
+      "`gözetim ekonomisi` xulq-atvor ma’lumotlarini kuzatishga qurilgan biznes modelidir."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "maliyet",
+      "turkishMeaningUz": "tannarx, xarajat, ijtimoiy yoki iqtisodiy baho (`üretim maliyeti`, `toplumsal maliyet`; moliya = `finans / maliye`!)",
+      "turkishMeaningRu": "издержки, себестоимость, затраты (финансы = `finans / maliye`!)",
+      "uzbekLookalike": "moliya",
+      "uzbekMeaning": "moliya tizimi, pul mablag‘lari (TR: `finans / maliye`)",
+      "exampleTr": "Yeşil dönüşümün toplumsal maliyetini adil geçiş fonlarıyla dengelemeden kalıcı bir uzlaşı sağlanamaz."
+    },
+    {
+      "turkish": "tasarruf",
+      "turkishMeaningUz": "iqtisodiy kontekstda tejamkorlik, jamg‘arma (`tasarruf oranı`, `enerji tasarrufu`; ixtiyor/vakolat = `yetki / kontrol`)",
+      "turkishMeaningRu": "в экономическом контексте: сбережения, экономия (распоряжение/владение = `yetki / mülkiyet`)",
+      "uzbekLookalike": "tasarruf",
+      "uzbekMeaning": "ixtiyor, mulkchilik doirasi («uning tasarrufida»)",
+      "exampleTr": "Yüksek enflasyon ve gösterişçi tüketim baskısı altında orta sınıf hanelerin tasarruf eğilimi hızla geriliyor."
+    },
+    {
+      "turkish": "aklama (yeşil aklama)",
+      "turkishMeaningUz": "zararli yoki noqonuniy faoliyatni yaltiroq reklama yo moliyaviy hiyla bilan toza qilib ko‘rsatish (grinvoshing / pul yuvish; asosli oqlash = `haklı çıkarmak`)",
+      "turkishMeaningRu": "отмывание или камуфляж вредной деятельности (гринвошинг / отмывание денег; оправдание = `haklı çıkarmak`)",
+      "uzbekLookalike": "oqlash / oqlamoq",
+      "uzbekMeaning": "asosli deb topish, aybsizligini isbotlash yoki ishonchni oqlash",
+      "exampleTr": "Tüketiciler artık gerçek karbon indirimi ile süslü yeşil aklama kampanyaları arasındaki farkı çok daha kolay ayırt ediyor."
+    }
+  ],
+  "coversAuditGaps": [
+    "C2 economic sociology and global transformation lexicon (75 terms: Polanyi embeddedness/gömülülük, finansallaşma, platform ekonomisi, algoritmik yönetim, bakım ekonomisi, görünmeyen emek, yeşil dönüşüm, adil geçiş, yeşil aklama, patika bağımlılığı, yaratıcı yıkım, dayanışma ekonomisi)",
+    "Productive Turkish economic-process nominalization (-sız-laş-tır-ma vs -laş-ma), Öztürkçe vs Arabic-Persian stylistic doublets (servet yoğunlaşması/temerküzü, ekonomik dayanıklılık/iktisadi mukavemet), and Uzbek economic false-friend elimination (maliyet/moliya, tasarruf, aklama)"
+  ],
+  "culturalNoteUz": "Turkiya iqtisodiy tafakkurida «ekonomi» va «iktisat» so‘zlari yonma-yon yashaydi: universitet fakultetlari ko‘pincha an’anaviy «İktisat Fakültesi» (masalan, İstanbul Üniversitesi İktisat Fakültesi), ilmiy yo‘nalishlar esa «kurumsal iktisat» yoki «ekonomi sosyolojisi» deb ataladi. Shuningdek, Anadolu madaniyatida tarixiy «imece» va «ahilik» an’analari bugungi `dayanışma ekonomisi` hamda `kooperatifçilik` muhokamalarida tez-tez madaniy tayanch sifatida tilga olinadi.",
+  "culturalNoteRu": "В турецкой академической культуре слова «ekonomi» и «iktisat» сосуществуют: экономические факультеты традиционно называются «İktisat Fakültesi», а направления — «kurumsal iktisat» и «ekonomi sosyolojisi». В дискуссиях о `dayanışma ekonomisi` и `kooperatifçilik` нередко обращаются к историческим анатолийским традициям взаимопомощи (`imece`) и ремесленной этики (`ahilik`).",
+  "reviewStatus": "published"
+}

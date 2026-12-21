@@ -1,0 +1,1619 @@
+{
+  "id": "lesson_tr_c2_22",
+  "skillId": "skill_tr_reading",
+  "skillDomain": "reading",
+  "cefrLevel": "C2",
+  "estimatedMinutes": 35,
+  "episodeTitle": "22-qism · Tarixshunoslik, madaniy xotira va arxiv ocherklari",
+  "title": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+  "titleRu": "Историография, культурная память и чтение архивных очерков (600+ слов)",
+  "summary": "Zamonaviy tarixshunoslik (`tarih yazımı`, `uzun erimli tarih`, `mikro tarih`, `sözlü tarih`, `zihniyet tarihi`, `anakronizm`, `teleolojik okuma`), madaniy xotira (`bellek mekânı`, `bellek politikası`, `karşı bellek`, `icat edilmiş gelenek`, `geçmişle yüzleşme`) hamda Usmonli–turkiy arxivshunoslik va matnshunoslik (`dış tenkit` / `iç tenkit`, `tahrir defteri`, `şeriyye sicili`, `mühimme defteri`, `vakfiye`, `derkenar`, `çeviri yazı`, `tenkitli neşir`, `arşiv sessizliği`).",
+  "summaryRu": "Современная историография (`tarih yazımı`, `uzun erimli tarih`, `mikro tarih`, `sözlü tarih`, `zihniyet tarihi`, `anakronizm`, `teleolojik okuma`), культурная память (`bellek mekânı`, `bellek politikası`, `karşı bellek`, `icat edilmiş gelenek`) и архивно-источниковедческий анализ (`dış tenkit`, `iç tenkit`, `şeriyye sicili`, `mühimme defteri`, `tahrir defteri`, `derkenar`, `tenkitli neşir`, `arşiv sessizliği`).",
+  "canDoUz": "600+ so‘zlik murakkab tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qib, rasmiy narrativ (`resmî anlatı`) bilan `karşı bellek` o‘rtasidagi taranglikni, `dış tenkit` / `iç tenkit` bosqichlarini, Usmonli–turkiy arxiv turlarini (`şeriyye sicili`, `mühimme defteri`, `tahrir defteri`, `vakfiye`) hamda `anakronizm` va `teleolojik okuma` tuzoqlarini tanqidiy tahlil qila olaman.",
+  "canDoRu": "Могу критически анализировать историографические и архивные очерки объёмом 600+ слов, различая `resmî anlatı` и `karşı bellek`, этапы `dış tenkit` и `iç tenkit`, виды османско-тюркских архивных источников (`şeriyye sicili`, `mühimme defteri`, `tahrir defteri`, `vakfiye`), а также ошибки `anakronizm` и `teleolojik okuma`.",
+  "sceneVisualId": "scene_library_research",
+  "sceneVisualAltUz": "Qo‘lyozmalar va davlat arxivi tadqiqot zalida tarixshunos, paleograf, mikrotarixchi va matnshunos eski daftarlar, hoshiyadagi qaydlar va tanqidiy nashr nusxalarini qiyoslamoqda.",
+  "sceneVisualAltRu": "В читальном зале архива и отдела рукописей историограф, палеограф, специалист по микроистории и текстолог сверяют старинные реестры, маргиналии и критические издания.",
+  "hookUz": "Arxiv hujjati o‘tmishning tayyor fotosurati emas — u o‘z davrining kuchi, sukuti va ehtiyojlari bilan yozilgan murakkab guvohlikdir! Nega bitta qozixona daftarining (`şeriyye sicili`) chetiga yozilgan ikki qatorlik `derkenar` rasmiy saroy solnomasidan (`vekayiname`) ko‘ra chuqurroq haqiqatni ochib berishi mumkin? Nega `arşiv sessizliği`ni eshitish va `anakronizm` hamda `teleolojik okuma` tuzog‘iga tushmaslik C2 tarixiy mutolaaning yuragidir? Bugun Prof. Dr. Feride, arxiv paleografi Tarık, mikrotarixchi Merve va matnshunos Cemil bilan qo‘lyozmalar zalida tarixiy ocherklar olamiga kiramiz!",
+  "hookRu": "Архивный документ — не беспристрастная фотография прошлого, а свидетельство, несущее следы власти, умолчаний и эпохи. Почему двухстрочная помета на полях (`derkenar`) в кадийском реестре (`şeriyye sicili`) порой глубже придворной хроники (`vekayiname`), и как читать `arşiv sessizliği`, избегая `anakronizm` и `teleolojik okuma`? Сегодня вместе с проф. Фериде, палеографом Тарыком, микроисториком Мерве и текстологом Джемилем разбираем архивные очерки на уровне C2!",
+  "dialogueAudioId": "audio_tr_c2_22",
+  "dialogueLines": [
+    {
+      "speaker": "Prof. Dr. Feride",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Günaydın arkadaşlar. Yazma eserler salonundaki bu haftaki arşiv atölyemizde on sekizinci yüzyıl Anadolu vakıf kayıtları ile aynı dönemin resmî vekayinamelerini yan yana okuyacağız. Amacımız yalnızca belge okumak değil, tarih yazımı ile bellek politikası arasındaki o ince eşiği görmek.",
+      "uz": "Xayrli tong, do‘stlar. Qo‘lyozma asarlar zalidagi bu haftalik arxiv ustaxonamizda XVIII asr Anadolu vaqf qaydlarini aynan o‘sha davrning rasmiy voqeanomalari (`vekayiname`) bilan yonma-yon o‘qiymiz. Maqsadimiz shunchaki hujjat o‘qish emas, tarixshunoslik (`tarih yazımı`) bilan xotira siyosati (`bellek politikası`) o‘rtasidagi o‘sha nozik chegarani ko‘rishdir.",
+      "ru": "Доброе утро, коллеги. На сегодняшнем архивном семинаре в зале рукописей мы будем читать рядом анатолийские вакфные записи XVIII века и официальные хроники (`vekayiname`) той же эпохи. Наша цель — увидеть тонкую грань между историографией и политикой памяти."
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Feride Hocam, geçen hafta başlattığımız arşiv taraması gerçekten meyvesini verdi. Tasnif edilmiş maliye fonunda, yıllardır tozlu raflarda kalmış üç tahrir defteri özetiyle bir vakfiye nüshası gün yüzüne çıkardık. Üstelik vakfiyenin kenarında kadı tarafından düşülmüş ve mühürlenmiş çarpıcı bir derkenar var!",
+      "uz": "Feride ustoz, o‘tgan hafta boshlagan arxiv izlanishimiz (`arşiv taraması`) rostdan ham samara berdi. Tasniflangan moliya fondida (`fon`) yillar davomida chang bosgan javonlarda qolib ketgan (`tozlu raflarda kalmak`) uchta `tahrir defteri` xulosasi bilan bitta `vakfiye` nusxasini yuzaga chiqardik (`gün yüzüne çıkarmak`). Ustiga-ustak vaqfnomaning chetida qozi tomonidan tushirilgan va muhrlangan (`mühürlemek`) hayratlanarli hoshiya qaydi (`derkenar`) bor!",
+      "ru": "Профессор Фериде, начатый на прошлой неделе архивный поиск действительно принёс плоды. В разобранном финансовом фонде мы вывели на свет три выписки из `tahrir defteri` и список `vakfiye`, годами лежавшие на пыльных полках. Более того, на полях вакфнаме есть скреплённая печатью кадия поразительная помета (`derkenar`)!"
+    },
+    {
+      "speaker": "Merve",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Tarık, heyecanını paylaşıyorum ama hemen mikro tarihçi refleksimle sorayım: Bu belgeyi hangi tarihsel kaynak eleştirisi aşamalarından geçirdik? Kâğıt filigranı, mürekkep ve yazı karakteri üzerinden dış tenkit tamamlanmadan, bir de anlatının çıkar çatışmalarını tartan iç tenkit yapılmadan hiçbir derkenara mutlak gerçekmiş gibi sarılamayız.",
+      "uz": "Tarık, hayajoningga sherikman, lekin darhol mikrotarixchi refleksim bilan so‘ray: ushbu hujjatni tarixiy manbashunoslik tanqidining (`tarihsel kaynak eleştirisi`) qaysi bosqichlaridan o‘tkazdik? Qog‘oz suv belgisi, siyoh va xat xususiyati bo‘yicha tashqi tanqid (`dış tenkit`) yakunlanmasdan, yana bayondagi manfaatlar to‘qnashuvini o‘lchaydigan ichki tanqid (`iç tenkit`) qilinmasdan hech bir `derkenar`ga mutlaq haqiqatdek yopishib ololmaymiz.",
+      "ru": "Тарык, разделяю твой энтузиазм, но сразу спрошу как специалист по микроистории: какие этапы критики источников прошёл этот документ? Пока не завершены внешняя критика (`dış tenkit`) бумаги, чернил и почерка и внутренняя критика (`iç tenkit`) содержания, мы не вправе принимать маргиналию за абсолютную истину."
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Elbette Merve, paleografya ve diplomatik açısından belge doğrulama sürecini tamamladık. Yazı biçimi dönemin divani ve rika gelenekleriyle bire bir örtüşüyor; ferman ve berat üslubuyla kıyasladığımızda formülasyonlarda hiçbir anakronizm yok. Asıl ilginç olan, mühimme defterlerindeki resmî emir ile bu şeriyye sicili derkenarının yerel uygulamada nasıl ayrıştığı.",
+      "uz": "Albatta, Merve, paleografiya (`paleografya`) va diplomatika (`diplomatik`) nuqtayi nazaridan hujjat verifikatsiyasi (`belge doğrulama`) jarayonini tugatdik. Xat shakli davrning devoniy va riq’a an’analariga birma-bir mos keladi; `ferman` va `berat` uslubi bilan solishtirganimizda formulalarda hech qanday `anakronizm` yo‘q. Asl qiziq jihati — `mühimme defteri`dagi rasmiy buyruq bilan ushbu `şeriyye sicili` hoshiyasidagi qayd mahalliy ijroda qanday farqlanishidadir.",
+      "ru": "Конечно, Мерве, мы провели верификацию с позиций палеографии и дипломатики. Почерк точно соответствует эпохе, а формуляры при сопоставлении с `ferman` и `berat` свободны от анахронизмов. Самое поразительное — расхождение между официальным указом в `mühimme defteri` и реальной местной практикой в этой помете `şeriyye sicili`."
+    },
+    {
+      "speaker": "Cemil",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "İşte metin tenkidinin büyüsü tam burada başlıyor! Aynı döneme ait vakanüvis anlatısını okurken üç ayrı yazma nüsha karşılaştırdım. Meğer en yaygın basılı sürümde önemli bir haşiye atlanmış; nüsha farklarını yan yana koyunca dönem tanıklığının rengi bütünüyle değişiyor. Bu yüzden yalnızca sadeleştirilmiş bir çeviri yazı değil, tıpkıbasımı da içeren kapsamlı bir tenkitli neşir hazırlamamız şart.",
+      "uz": "Mana, matn tanqidining sehri aynan shu yerda boshlanadi! Aynan o‘sha davrga oid saroy tarixchisi (`vakanüvis`) bayonini o‘qiyotganda uchta alohida qo‘lyozma nusxani (`nüsha`) solishtirdim. Ma’lum bo‘lishicha, eng ommabop bosma variantda muhim bir `haşiye` tushirib qoldirilgan ekan; nusxalararo farqlarni (`nüsha farkı`) yonma-yon qo‘yganda davr guvohligining (`dönem tanıklığı`) rangi butkul o‘zgarib ketadi. Shu bois faqat soddalashtirilgan transkripsiya (`çeviri yazı`) emas, faksimile (`tıpkıbasım`)ni ham o‘z ichiga olgan mukammal tanqidiy nashr (`tenkitli neşir`) tayyorlashimiz shart.",
+      "ru": "Вот где начинается магия текстологии! Читая хронику придворного летописца (`vakanüvis`), я сверил три рукописных списка (`nüsha`). Оказалось, что в самом популярном печатном издании опущена важная глосса (`haşiye`); стоит сопоставить разночтения (`nüsha farkı`), и картина эпохи резко меняется. Поэтому нам необходимо полное критическое издание (`tenkitli neşir`) с факсимиле (`tıpkıbasım`), а не просто транскрипция."
+    },
+    {
+      "speaker": "Prof. Dr. Feride",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Cemil'in yakaladığı bu nüsha farkı bize tarihçiliğin temel dersini hatırlatıyor: Her resmî tarih, belirli bir dönemleştirme ve seçici bir unutma ve hatırlama mekanizması üzerine kurulur. Bir olayı anıtlaştırmak ya da efsaneleştirmek için anma törenleri düzenlenirken başka toplumsal kesimlerin deneyimleri arşiv sessizliğine itilebilir.",
+      "uz": "Cemil topgan ushbu `nüsha farkı` bizga tarixchilikning (`tarihçilik`) bosh sabog‘ini eslatadi: har bir rasmiy tarix (`resmî tarih`) muayyan davrlashtirish (`dönemleştirme`) hamda tanlovchan unutish va xotirlash (`unutma ve hatırlama`) mexanizmiga tayanadi. Biror voqeani yodgorlikka aylantirish (`anıtlaştırmak`) yoki afsonalashtirish (`efsaneleştirmek`) uchun xotirlash marosimlari (`anma töreni`) o‘tkazilar ekan, boshqa ijtimoiy qatlamlarning tajribasi arxiv sukunatiga (`arşiv sessizliği`) surib qo‘yilishi mumkin.",
+      "ru": "Найденное Джемилем разночтение напоминает главный урок исторической науки: всякая официальная история строится на определённой периодизации и избирательном механизме забвения и припоминания. Пока одни события монументализируют и мифологизируют, опыт других слоёв может вытесняться в архивное молчание (`arşiv sessizliği`)."
+    },
+    {
+      "speaker": "Merve",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Kesinlikle, Hocam! Ben bu arşiv sessizliğini kırabilmek için yazılı belgeleri sözlü tarih görüşmeleriyle ve toplumsal tarih verileriyle çapraz okuyorum. Kimi zaman küçük bir kasabadaki esnaf loncasının kuşaktan kuşağa aktardığı karşı bellek, merkezdeki resmî anlatının göremediği zihniyet tarihini mucizevi biçimde aydınlatıyor.",
+      "uz": "Mutlaqo, ustoz! Men ushbu `arşiv sessizliği`ni yorib o‘tish uchun yozma hujjatlarni og‘zaki tarix (`sözlü tarih`) suhbatlari va ijtimoiy tarix (`toplumsal tarih`) ma’lumotlari bilan kesishma tarzda o‘qiyman. Ba’zan kichik bir shaharchadagi hunarmandlar uyushmasi avloddan avlodga yetkazib kelgan qarshi xotira (`karşı bellek`) markazdagi rasmiy narrativ (`resmî anlatı`) ko‘rmagan mentalitetlar tarixini (`zihniyet tarihi`) mo‘jizaviy tarzda yoritib beradi.",
+      "ru": "Именно так, профессор! Чтобы преодолеть это архивное молчание, я перекрёстно сверяю письменные дела с интервью устной истории (`sözlü tarih`) и социальной историей. Порой контрпамять (`karşı bellek`), передаваемая ремесленниками из поколения в поколение, освещает историю ментальностей там, где молчит официальный нарратив."
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Yalnız burada sözlü tarih ile mitoloji üretimi arasındaki sınırı çok titiz çizmek gerek, Merve. Biliyorsun, popüler tarih dizileri ve kimi yerel anlatılar daha yüz yıl bile geçmişi olmayan uygulamaları «bin yıllık kadim örf» diye sunuyor; yani tipik bir icat edilmiş gelenek üretimiyle karşı karşıyayız. Oysa salnamelere ve seyahatnamelere baktığımızda uygulamanın çok daha yeni olduğu belgeleniyor.",
+      "uz": "Faqat bu yerda og‘zaki tarix bilan mif yaratish (`mitoloji üretimi`) o‘rtasidagi chegarani juda sinchkov chizish kerak, Merve. Bilasan, ommabop tarixiy seriallar va ayrim mahalliy rivoyatlar hali yuz yil ham bo‘lmagan odatlarni «ming yillik qadimiy urf» deb taqdim etadi; ya’ni tipik ixtiro qilingan an’ana (`icat edilmiş gelenek`) ishlab chiqarilishi bilan yuzma-yuzmiz. Holbuki `salname`lar va `seyahatname`larga qarasak, bu amaliyot ancha yangi ekani hujjatlar bilan tasdiqlanadi.",
+      "ru": "Только здесь нужно строго проводить грань между устной историей и мифотворчеством (`mitoloji üretimi`), Мерве. Популярные сериалы и иные локальные легенды выдают обычай столетней давности за «тысячелетнюю традицию» — перед нами классическая изобретённая традиция (`icat edilmiş gelenek`). А стоит открыть `salname` и `seyahatname`, как выясняется её куда более позднее происхождение."
+    },
+    {
+      "speaker": "Cemil",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Popüler dizilerden söz açılmışken insanın gülümsemeden edemediği şu teleolojik okuma ve anakronizm furyasına ne demeli! Sanki on yedinci yüzyıl sefaretnamesini kaleme alan elçi, bugünün uluslararası hukuk terimleriyle basın bülteni yazıyor; bütün tarih de sanki kaçınılmaz olarak bugünkü sonucu doğurmak için adım adım kurgulanmış gibi anlatılıyor!",
+      "uz": "Ommabop seriallardan so‘z ochilgan ekan, kishi jilmaymay turolmaydigan mana bu teleologik talqin (`teleolojik okuma`) va anaxronizm to‘lqiniga nima deysiz! Go‘yo XVII asr saforatnomasini (`sefaretname`) bitgan elchi bugungi xalqaro huquq atamalari bilan matbuot bayonoti yozayotgandek; butun tarix esa go‘yo muqarrar ravishda bugungi natijani tug‘dirish uchun qadamma-qadam rejalashtirilgandek hikoya qilinadi!",
+      "ru": "Раз уж зашла речь о сериалах, как не усмехнуться над повальным увлечением телеологическим чтением (`teleolojik okuma`) и анахронизмом! Словно посол XVII века, писавший `sefaretname`, диктует современный пресс-релиз, а вся история заранее выстроена как неизбежный марш к сегодняшнему дню!"
+    },
+    {
+      "speaker": "Prof. Dr. Feride",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Cemil tam can damarına bastı: Teleolojik okuma, geçmişin kendi belirsizliklerini ve açık ihtimallerini yok sayar. Oysa olgun bir tarihselcilik, her metni kendi tarihsel bağlamı ve tarihsel arka planı içinde değerlendirir; hatta zaman zaman ölçülü bir karşı olgusal tarih sorusu sorarak başka olasılıkların neden gerçekleşmediğini de irdeler.",
+      "uz": "Cemil aynan jon tomiriga tegdi: `teleolojik okuma` o‘tmishning o‘z noaniqliklari va ochiq imkoniyatlarini inkor qiladi. Holbuki yetuk tarixiylik falsafasi (`tarihselcilik`) har bir matnni o‘z tarixiy konteksti (`tarihsel bağlam`) va tarixiy zamini (`tarihsel arka plan`) ichida baholaydi; hatto ba’zan me’yorli kontrafaktik tarix (`karşı olgusal tarih`) savolini qo‘yib, boshqa ehtimollar nega ro‘yobga chiqmaganini ham o‘rganadi.",
+      "ru": "Джемиль попал в самую точку: телеологическое чтение стирает неопределённость прошлого. Зрелый историзм (`tarihselcilik`) оценивает текст в его собственном историческом контексте и порой задаёт взвешенный контрфактический вопрос (`karşı olgusal tarih`), выясняя, почему иные сценарии не осуществились."
+    },
+    {
+      "speaker": "Merve",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+5%",
+      "pitch": "+5Hz",
+      "tr": "Üstelik yalnızca kısa süreli siyasi kırılmalara odaklanmak yerine uzun erimli tarih perspektifiyle baktığımızda, süreklilik ve kopuş arasındaki karmaşık denge çok daha berrak görünür. Kurumlar ve isimler değişse bile kentlerin gündelik yaşamında derin bir kültürel tortu ve tarihsel süreklilik varlığını sürdürür.",
+      "uz": "Ustiga-ustak faqat qisqa muddatli siyosiy burilishlarga qadalib qolish o‘rniga uzoq muddatli tarix (`uzun erimli tarih`) nuqtayi nazaridan qaraganimizda, vorisiylik va uzilish (`süreklilik ve kopuş`) o‘rtasidagi murakkab muvozanat ancha tiniqroq ko‘rinadi. Institutlar va nomlar o‘zgarsa ham, shaharlarning kundalik hayotida chuqur madaniy qatlam (`kültürel tortu`) va tarixiy uzviylik (`tarihsel süreklilik`) yashab qolaveradi.",
+      "ru": "Кроме того, если смотреть с дистанции истории большой длительности (`uzun erimli tarih`), баланс преемственности и разрыва (`süreklilik ve kopuş`) становится намного яснее. Даже при смене институтов в городской повседневности сохраняется глубокий культурный осадок (`kültürel tortu`)."
+    },
+    {
+      "speaker": "Tarık",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Bunu bir taş kitabedeki epigrafi kayıtlarıyla kentsel bellek mekânlarını karşılaştırırken bizzat yaşadım. Eski bir kervansaray, restore edilip yalnızca turistik bir vitrine dönüştürüldüğünde canlı işlevini yitiriyor ama o yapının vakfiyesi ve arşiv belgeleriyle geçmişi yeniden inşa edildiğinde gerçek bir bellek mekânına dönüşüyor.",
+      "uz": "Buni tosh bitikdagi epigrafika (`epigrafi`) qaydlari bilan shahar xotira makonlarini (`bellek mekânı`) solishtirayotganimda shaxsan his qildim. Qadimiy karvonsaroy ta’mirlanib faqat turistik vitrinaga aylantirilganda tirik vazifasini yo‘qotadi; ammo o‘sha inshootning `vakfiye`si va arxiv hujjatlari bilan o‘tmishi qayta tiklanganda (`yeniden inşa etmek`) haqiqiy xotira makoniga aylanadi.",
+      "ru": "Я сам убедился в этом, сопоставляя эпиграфические надписи с городскими местами памяти (`bellek mekânı`). Старый караван-сарай, превращённый лишь в туристическую витрину, теряет живую функцию; но реконструированный через его `vakfiye` и архивные дела, он становится подлинным местом памяти."
+    },
+    {
+      "speaker": "Cemil",
+      "voice": "tr-TR-AhmetNeural",
+      "rate": "-4%",
+      "pitch": "-5Hz",
+      "tr": "Öte yandan tarihsel öznelliğimizi de dürüstçe kabul etmeliyiz. Hiçbir tarihçi tümüyle tarafsız bir boşlukta yazmaz; önemli olan, kapsamlı bir kaynakça taraması ve şeffaf kronolojiyle iddialarımızı denetlenebilir kılmak, bellek yitimine ve tarihsel travmalara karşı sakin bir geçmişle yüzleşme kültürü geliştirmektir.",
+      "uz": "Boshqa tomondan, tarixiy subyektivligimizni (`tarihsel öznellik`) ham halol tan olishimiz kerak. Hech bir tarixchi mutlaqo betaraf bo‘shliqda yozmaydi; muhimi — keng qamrovli bibliografik izlanish (`kaynakça taraması`) va shaffof xronologiya (`kronoloji`) bilan da’volarimizni tekshiriladigan qilish, xotira yo‘qolishi (`bellek yitimi`) va tarixiy travmalarga qarshi bosiq o‘tmish bilan yuzlashish (`geçmişle yüzleşme`) madaniyatini rivojlantirishdir.",
+      "ru": "В то же время стоит честно признать нашу историческую субъективность (`tarihsel öznellik`). Ни один историк не пишет в стерильном вакууме; важно делать выводы проверяемыми через строгую библиографию и хронологию, развивая спокойную культуру осмысления прошлого (`geçmişle yüzleşme`)."
+    },
+    {
+      "speaker": "Prof. Dr. Feride",
+      "voice": "tr-TR-EmelNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "tr": "Mükemmel bir çerçeve çizdik. Unutmayalım: Arşivde bir belgenin izini sürmek yalnızca geçmişe bakmak değil, geleceğe sorumlu biçimde tarihe not düşmektir. Şimdi önümüzdeki şeriyye sicili tıpkıbasımı ile vakanüvis metnini karşılaştırmalı tarih merceğinden okumaya başlayalım.",
+      "uz": "Mukammal doira chizdik. Unutmaylik: arxivda bir hujjatning izidan borish (`izini sürmek`) faqat o‘tmishga qarash emas, balki kelajak uchun mas’uliyat bilan tarix sahifasiga muhrlab qoldirish (`tarihe not düşmek`)dir. Endi oldimizdagi `şeriyye sicili` faksimilesi bilan `vakanüvis` matnini qiyosiy tarix (`karşılaştırmalı tarih`) linzasidan o‘qishni boshlaylik.",
+      "ru": "Прекрасная методологическая рамка. Помним: идти по следу документа в архиве (`izini sürmek`) — значит не только смотреть назад, но и ответственно оставлять запись для истории (`tarihe not düşmek`). Начнём сопоставительное чтение факсимиле `şeriyye sicili` и текста летописца."
+    }
+  ],
+  "listeningQuestion": {
+    "id": "q_tr_c2_22_listen",
+    "skillDomain": "listening",
+    "questionType": "multiple_choice",
+    "difficulty": "hard",
+    "text": "Arxiv ustaxonasidagi munozarada Merve `dış tenkit` va `iç tenkit` talabini nima uchun ko‘tardi, Tarık esa `sözlü tarih` bilan bog‘liq qaysi nozik chegara haqida ogohlantirdi?",
+    "textRu": "Зачем Мерве подняла требование `dış tenkit` и `iç tenkit` на архивном семинаре, и о какой тонкой границе в работе с `sözlü tarih` предупредил Тарык?",
+    "options": [
+      "Merve qog‘oz, siyoh va xatni tekshiruvchi `dış tenkit` hamda matn ichidagi manfaatlar to‘qnashuvini baholovchi `iç tenkit`siz hech bir `derkenar`ga mutlaq haqiqatdek ishonib bo‘lmasligini aytdi; Tarık esa `sözlü tarih`ni `mitoloji üretimi` va `icat edilmiş gelenek`dan ajratish uchun uni `salname` va `seyahatname`lar bilan qiyoslash zarurligidan ogohlantirdi",
+      "Merve `dış tenkit` faqat `seyahatname`larda qo‘llanishini, Tarık esa `sözlü tarih` yozma arxiv hujjatlarining o‘rnini to‘liq bosa olishini ta’kidladi",
+      "Merve `tenkitli neşir` o‘rniga faqat soddalashtirilgan `çeviri yazı` kifoya ekanini, Tarık esa barcha mahalliy an’analar ming yillik o‘zgarmas haqiqat ekanini aytdi",
+      "Merve `arşiv sessizliği`ni bartaraf etish uchun faqat `vakanüvis` solnomalariga tayanishni, Tarık esa `teleolojik okuma`ni eng to‘g‘ri tarixiy usul sifatida qo‘llashni taklif qildi"
+    ],
+    "correctIndex": 0,
+    "explanation": "3-replikada Merve `dış tenkit` va `iç tenkit`ni majburiy manba tanqidi sharti sifatida qo‘yadi; 8-replikada Tarık `sözlü tarih` bilan `mitoloji üretimi` / `icat edilmiş gelenek` chegarasini `salname` va `seyahatname` orqali tekshirish lozimligini ta’kidlaydi.",
+    "explanationRu": "В 3-й реплике Мерве требует внешней и внутренней критики (`dış tenkit`, `iç tenkit`), а в 8-й Тарык предупреждает об отличии устной истории от мифотворчества и `icat edilmiş gelenek`.",
+    "explanations": [
+      "To‘g‘ri! Merve qo‘ygan ikki bosqichli manba tanqidi va Tarıkning `icat edilmiş gelenek` ogohlantirishi dialogga 100% mos.",
+      "Merve `dış tenkit`ni topilgan `vakfiye` va `derkenar`ga nisbatan aytgan; Tarık esa yozma manbalar (`salname`, `seyahatname`) bilan tekshirish zarurligini ta’kidlagan.",
+      "Cemil soddalashtirilgan `çeviri yazı` yetarli emasligini va `tenkitli neşir` shartligini aytgan; Tarık esa «ming yillik urf» da’volarini tanqid qilgan.",
+      "Merve `arşiv sessizliği`ni yorish uchun `sözlü tarih` va `toplumsal tarih`ni qo‘shadi; Cemil va Feride esa `teleolojik okuma`ni qat’iyan tanqid qiladi."
+    ]
+  },
+  "carousel": [
+    {
+      "kind": "hook",
+      "badgeUz": "Tarixshunoslik Paradigmalari · C2",
+      "badgeRu": "Парадигмы историографии · C2",
+      "title": "Zamonaviy `tarih yazımı`: saroy xronikasidan `uzun erimli` va `mikro tarih`gacha",
+      "titleRu": "Современная `tarih yazımı`: от придворных хроник к `uzun erimli` и `mikro tarih`",
+      "turkishText": "vakanüvis / vekayiname  →  uzun erimli tarih · mikro tarih · sözlü tarih · zihniyet tarihi · toplumsal tarih · karşılaştırmalı tarih",
+      "pronunciation": "[ta-RİH ya-zı-mı · va-ka-nü-VİS · ve-ka-yi-na:-ME · zih-ni-YET ta-ri-hi · te-le-o-lo-JİK o-ku-ma]",
+      "uzExplanation": "C2 darajadagi tarixiy ocherklar voqealarni shunchaki sana bo‘yicha (`kronoloji`) sanamaydi, balki metodologik nuqtayi nazarni muhokama qiladi:\n• `Uzun erimli tarih`: asrlar osha sekin o‘zgaradigan iqlim, iqtisod va turmush tuzilmalari (Fernan Brodelning «longue durée» yondashuvi).\n• `Mikro tarih`: bitta qishloq, bitta mahkama ishi yoki bitta `derkenar` orqali butun davr tizimini ochish.\n• `Sözlü tarih` va `zihniyet tarihi`: guvohlar xotirasi va davr tafakkur qoliplari.\n• Ikki metodologik xato: `anakronizm` (bugungi tushunchani o‘tmishga ko‘chirish) va `teleolojik okuma` (tarixni oldindan belgilangan maqsad sari muqarrar harakatdek talqin qilish).",
+      "ruExplanation": "Исторические очерки C2 оперируют методологическими парадигмами: `uzun erimli tarih` (история большой длительности), `mikro tarih` (микроистория), `sözlü tarih` (устная история), `zihniyet tarihi` (история ментальностей), противопоставляя их двум главным ошибкам — `anakronizm` и `teleolojik okuma`."
+    },
+    {
+      "kind": "grammar",
+      "badgeUz": "Manbashunoslik Tanqidi",
+      "badgeRu": "Критика исторических источников",
+      "title": "`Dış tenkit`, `iç tenkit` va `tenkitli neşir` akademik zanjiri",
+      "titleRu": "Научная цепочка `dış tenkit`, `iç tenkit` и `tenkitli neşir`",
+      "turkishText": "arşiv taraması → tasnif etmek (fon) → belge doğrulama [dış tenkit: paleografya · diplomatik · epigrafi] → iç tenkit → çeviri yazı + tıpkıbasım → tenkitli neşir (nüsha farkı · haşiye)",
+      "pronunciation": "[DIŞ ten-kit · İÇ ten-kit · pa-le-og-RAF-ya · dip-lo-ma-TİK · ten-kit-Lİ ne-şir · TIP-kı-ba-sım]",
+      "uzExplanation": "Tarixiy ocherk va ilmiy taqrizlarda manba ishonchliligi ikki bosqichli elakdan o‘tkaziladi:\n1. **`Dış tenkit`** (tashqi tanqid): hujjat moddiy jihatdan haqiqiymi? Qog‘oz, siyoh, muhr (`mühürlemek`), xat turi (`paleografya`), rasmiy qolip (`diplomatik`) va bitik (`epigrafi`) tekshiriladi.\n2. **`İç tenkit`** (ichki tanqid): muallif xolis edimi? Hujjat boshqa mustaqil manbalar bilan mos keladimi?\n3. **Akademik nashr**: faqat lotin harfiga o‘girish (`çeviri yazı`) yetmaydi; barcha `el yazması` variantlaridagi `nüsha farkı` va `haşiye`larni solishtirib, `tıpkıbasım` ilovali `tenkitli neşir` tayyorlanadi.",
+      "ruExplanation": "Научная верификация источника включает: 1) `dış tenkit` (материальная подлинность: `paleografya`, `diplomatik`, `epigrafi`, печать); 2) `iç tenkit` (достоверность содержания и предвзятость автора); 3) публикацию `tenkitli neşir` с учётом всех `nüsha farkı`, `haşiye` и факсимиле (`tıpkıbasım`)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Usmonli va Turkiy Arxiv Turlari",
+      "badgeRu": "Типы османских и тюркских архивных дел",
+      "title": "`Ferman`, `Berat`, `Tahrir Defteri`, `Şeriyye Sicili`, `Mühimme Defteri`, `Vakfiye`",
+      "titleRu": "Османские архивные жанры: `Ferman`, `Berat`, `Tahrir Defteri`, `Şeriyye Sicili`, `Mühimme Defteri`, `Vakfiye`",
+      "turkishText": "ferman · berat  |  mühimme defteri · tahrir defteri · şeriyye sicili  |  vakfiye · salname · sefaretname · seyahatname  |  derkenar · haşiye",
+      "pronunciation": "[şe-riy-YE si-ci-li · mü-him-ME def-te-ri · tah-RİR def-te-ri · vak-fi-YE · der-ke-NAR · ha:-şi-YE]",
+      "uzExplanation": "Turk tarixiy ocherklarida har bir hujjat turi o‘ziga xos ijtimoiy qatlamni ochib beradi:\n• `Ferman` (oliy sulton buyrug‘i) va `Berat` (lavozim/imtiyoz yorlig‘i).\n• `Mühimme defteri`: Devoni Humoyunning eng muhim davlat qarorlari registri.\n• `Tahrir defteri`: aholi, yer-mulk va soliq ro‘yxatga olish daftari.\n• `Şeriyye sicili`: qozixona sud hukmlari, meros, nikoh va kundalik bitimlar daftari (mikrotarix xazinasi!).\n• `Vakfiye`: vaqf mulki nizomnomasi; `Salname`: viloyat/davlat yilligi; `Sefaretname`: elchi hisoboti; `Derkenar`: hujjat chetidagi rasmiy qayd.",
+      "ruExplanation": "Каждый тип документа открывает свой слой истории: `ferman` (высочайший указ), `berat` (жалованная грамота на должность/привилегию), `mühimme defteri` (реестр решений Дивана), `tahrir defteri` (переписной и налоговый реестр), `şeriyye sicili` (книга кадийского суда), `vakfiye` (вакфная грамота), `salname` (ежегодник), `sefaretname` (посольский отчёт), `derkenar` (помета на полях)."
+    },
+    {
+      "kind": "vocab",
+      "badgeUz": "Madaniy Xotira Siyosati",
+      "badgeRu": "Политика культурной памяти",
+      "title": "`Bellek mekânı`, `karşı bellek`, `icat edilmiş gelenek` va `arşiv sessizliği`",
+      "titleRu": "`Bellek mekânı`, `karşı bellek`, `icat edilmiş gelenek` и `arşiv sessizliği`",
+      "turkishText": "resmî tarih / resmî anlatı ↔ karşı bellek  |  bellek mekânı · bellek politikası · bellek yitimi  |  icat edilmiş gelenek · arşiv sessizliği · geçmişle yüzleşme",
+      "pronunciation": "[bel-LEK me-ka:-nı · kar-ŞI bel-lek · ar-ŞİV ses-siz-li-i · geç-MİŞ-le yüz-leş-me]",
+      "uzExplanation": "Zamonaviy madaniy xotira tadqiqotlarining tayanch tushunchalari:\n• `Bellek mekânı`: jamoaviy xotira jamlangan tarixiy inshoot, maydon, yodgorlik yoki ramz (Pyer Noraning «lieu de mémoire» tushunchasi).\n• `Bellek politikası` va `unutma ve hatırlama`: davlat yoki jamiyatning nimani `anıtlaştırmak` / `efsaneleştirmek`, nimani esa unutishga qoldirish tanlovi.\n• `İcat edilmiş gelenek`: aslida yaqinda yaratilib, «qadimiy an’ana» sifatida taqdim etiladigan marosimlar (Erik Xobsbaum).\n• `Arşiv sessizliği`: hujjatlarga kiritilmay qolgan (ayollar, kambag‘allar, kichik guruhlar) ovozlar bo‘shlig‘i.",
+      "ruExplanation": "Ключевые понятия исследований памяти: `bellek mekânı` (место памяти), `bellek politikası` и избирательность `unutma ve hatırlama`, `karşı bellek` (контрпамять), `icat edilmiş gelenek` (изобретённая традиция), `arşiv sessizliği` (архивное молчание) и `geçmişle yüzleşme` (осмысление прошлого)."
+    },
+    {
+      "kind": "uzbek_contrast",
+      "badgeUz": "Özbekçe ↔ Türkçe · Tarixshunoslik Juftliklari",
+      "badgeRu": "Узбекский ↔ Турецкий · Дублеты историографии",
+      "title": "Öztürkçe ↔ Usmonli/Arab-fors tarixshunoslik uslubiy juftliklari",
+      "titleRu": "Стилистические дублеты Öztürkçe ↔ османско-арабские термины",
+      "turkishText": "bellek ↔ hafıza  |  çeviri yazı ↔ transkripsiyon  |  tıpkıbasım ↔ faksimile  |  tenkitli neşir ↔ eleştirel basım  |  tarih yazımı ↔ vakanüvislik / istoriografya  |  dönem tanıklığı ↔ devir şahitliği",
+      "pronunciation": "Turk akademik esselarida `bellek` (Öztürkçe) bilan `hafıza` (arabcha), `tenkit` bilan `eleştiri` yonma-yon va nozik uslubiy farq bilan ishlatiladi!",
+      "uzExplanation": "Turk tarixiy ocherklarini o‘qishda Öztürkçe va klassik arab-fors qatlam juftliklari doimiy ravishda uchrab turadi:\n• Nazariy-zamonaviy tushunchalarda ko‘pincha Öztürkçe ustunlik qiladi: `bellek mekânı`, `bellek yitimi`, `çeviri yazı`, `tıpkıbasım`, `uzun erimli tarih`, `karşı olgusal tarih`, `tarihsel öznellik`.\n• Filologik va Usmonli arxiv an’anasida esa klassik atamalar saqlangan: `dış tenkit / iç tenkit`, `tenkitli neşir`, `tasnif etmek`, `nüsha farkı`, `derkenar`, `haşiye`, `vakanüvis`.\n• O‘zbekcha matndan tarjima qilganda turkcha `tarihe mal olmak` (tarix mulkiga aylanmoq) va `tarihe not düşmek` (tarixga qayd qilib qoldirmoq) kabi tabiiy idiomalardan foydalanish matnga C2 nafislik beradi.",
+      "ruExplanation": "В турецких исторических очерках органично сосуществуют два лексических пласта: современные термины Öztürkçe (`bellek mekânı`, `çeviri yazı`, `tıpkıbasım`, `uzun erimli tarih`) и классическая архивно-филологическая терминология (`dış tenkit`, `tenkitli neşir`, `nüsha farkı`, `derkenar`, `haşiye`, `vakanüvis`).",
+      "wrongUzbekTransfer": "Tarihçi eski redaksiyon defterindeki barot gecesi belgesini tarif ederek tarihe iz koymuştur. (❌)",
+      "naturalTurkish": "Tarihçi, eski tahrir defterindeki berat kaydını tasnif edip dış ve iç tenkitten geçirerek tarihe not düşmüştür."
+    },
+    {
+      "kind": "false_friend",
+      "badgeUz": "Yalancı Eş Değer · Arxiv va Tarix!",
+      "badgeRu": "Ложные друзья · Архив и история!",
+      "title": "tahrir defteri ≠ tahririyat · berat ≠ Baroat kechasi · tasnif ≠ tavsif!",
+      "titleRu": "tahrir defteri ≠ редакция · berat ≠ ночь Бараат · tasnif ≠ описание!",
+      "turkishText": "tahrir defteri (= vergi ve nüfus kayıt defteri) ≠ redaksiyon  |  berat (= görev veya imtiyaz belgesi)  |  tasnif etmek (= arşiv fonunu sınıflandırmak) ≠ betimlemek",
+      "pronunciation": "[tah-RİR def-te-ri = soliq-aholi registri · be-RAT = podshoh yorlig‘i · tas-NİF = tartibga solish/tasniflash]",
+      "uzExplanation": "Tarixiy va arxiv matnlarida o‘zbek o‘quvchisi ko‘p adashadigan uchta so‘z:\n1) `Tahrir` (`tahrir defteri`): o‘zbekchada «tahrir» deganda darhol gazeta tahririyati yoki matnni tuzatish (`redaksiyon`) esga keladi. Usmonli tarixshunosligida esa `tahrir defteri` — **aholi, yer-mulk va soliq manbalarini ro‘yxatga olish daftari**!\n2) `Berat`: o‘zbekchada «barot» deganda deyarli faqat diniy «Baroat kechasi» tushuniladi. Turk arxivshunosligida `berat` — **sulton tomonidan lavozim, maosh yoki imtiyoz beruvchi rasmiy podshoh yorlig‘i** (diniy kecha esa `Berat Kandili` deyiladi).\n3) `Tasnif` ↔ `Tavsif`: `tasnif etmek` — hujjatlarni fond va mavzular bo‘yicha **klassifikatsiya qilish**; o‘zbekcha «tavsif» (tasvirlash) esa turkchada `betimleme / tasvir`!",
+      "ruExplanation": "Три архивных ложных друга для узбекоязычного читателя:\n1) `Tahrir defteri` — НЕ редакторская правка, а османская переписная и налоговая книга.\n2) `Berat` в архивоведении — НЕ религиозная ночь («Baroat kechasi», по-турецки `Berat Kandili`), а султанская жалованная грамота на должность или привилегию.\n3) `Tasnif etmek` — классифицировать архивный фонд, а не описывать (`tavsif` → `betimleme`).",
+      "wrongUzbekTransfer": "Osmanlı tahrir defteri, saray gazetelerinin tahrir işlerini ve berat gecesi törenlerini anlatan bir kitaptır. (❌)",
+      "naturalTurkish": "Osmanlı tahrir defteri, eyaletlerdeki vergi mükelleflerini ve arazi gelirlerini kaydeden temel maliye ve nüfus kaynağıdır; berat ise görev veya imtiyaz tanıyan resmî belgedir."
+    }
+  ],
+  "grammarLab": {
+    "title": "Tarixiy davrlashtirish morfologiyasi: dön → dönem → dönemleş → dönemleştir → dönemleştirme",
+    "titleRu": "Морфология периодизации: dön → dönem → dönemleş → dönemleştir → dönemleştirme",
+    "root": "dön",
+    "rootMeaningUz": "aylanmoq, burilmoq, davr qilmoq",
+    "rootMeaningRu": "вращаться, поворачиваться, сменяться циклом",
+    "harmonyType": "2-way/4-way (ince: ö/e/i) + ünsüz benzeşmesi (ş+t) + isim-fiil (-me)",
+    "chain": [
+      {
+        "suffix": "-em",
+        "surfaceForm": "dönem",
+        "triggerVowel": "ö (ince) → -em (fiilden isim)",
+        "ruleNoteUz": "«dön-» fe’l o‘zagidan `-em` qo‘shimchasi bilan tarixiy «davr, bosqich» oti yasaladi (`dönem tanıklığı`).",
+        "ruleNoteRu": "От глагольного корня «dön-» суффикс `-em` образует существительное «период, эпоха».",
+        "meaningUz": "davr, tarixiy bosqich",
+        "meaningRu": "период, эпоха"
+      },
+      {
+        "suffix": "-leş",
+        "surfaceForm": "dönemleş",
+        "triggerVowel": "e (ince) → -leş (isimden oluş fiili)",
+        "ruleNoteUz": "Ingichka «e» unlisidan keyin `-leş` qo‘shilib «davrlarga bo‘linmoq, davrlashmoq» fe’lini hosil qiladi.",
+        "ruleNoteRu": "После мягкой «e» присоединяется `-leş`, образуя глагол «делиться на периоды».",
+        "meaningUz": "davrlashmoq, bosqichlarga ajralmoq",
+        "meaningRu": "распадаться на периоды"
+      },
+      {
+        "suffix": "-tir",
+        "surfaceForm": "dönemleştir",
+        "triggerVowel": "e (ince, düz) + ş (sert ünsüz) → -tir (ettirgen çatı)",
+        "ruleNoteUz": "Jarangsiz «ş» undoshidan keyin `ünsüz benzeşmesi` tufayli `d→t` o‘zgarib, `-tir` orttirma nisbati «davrlashtirmoq» ma’nosini beradi.",
+        "ruleNoteRu": "После глухого «ş» происходит оглушение `d→t` (`ünsüz benzeşmesi`), а `-tir` образует переходный глагол «периодизировать».",
+        "meaningUz": "davrlashtirmoq (tarixni bosqichlarga ajratmoq)",
+        "meaningRu": "периодизировать"
+      },
+      {
+        "suffix": "-me",
+        "surfaceForm": "dönemleştirme",
+        "triggerVowel": "i (ince) → -me (isim-fiil)",
+        "ruleNoteUz": "Ingichka «i» unlisidan keyin `-me` harakat nomi qo‘shilib tarixshunoslikdagi «davrlashtirish» atamasini yakunlaydi.",
+        "ruleNoteRu": "После мягкой «i» суффикс `-me` образует историографический термин «периодизация».",
+        "meaningUz": "davrlashtirish (tarixshunoslik tasnifi)",
+        "meaningRu": "периодизация (в историографии)"
+      }
+    ],
+    "challengePromptUz": "«Yodgorlikka aylantirish / abadiylashtirish» ma’nosidagi `an-` → `anıt` + `-laş` + `-tır` + `-ma` zanjirining qalin unli uyg‘unligi va `ünsüz benzeşmesi`ga to‘liq mos shakli qaysi?",
+    "challengePromptRu": "Выберите форму цепочки `anıt` + `-laş` + `-tır` + `-ma`, полностью соблюдающую гармонию твёрдых гласных и `ünsüz benzeşmesi`:",
+    "challengeStem": "Bellek politikasında geçmişin seçilmiş bir olayını ___ eğilimi (anıt + -laş + -tır + -ma)",
+    "challengeOptions": [
+      "anıtlaşdırma",
+      "anıtlaştırma",
+      "anıtleştirme",
+      "anıtleşdirme"
+    ],
+    "correctOptionIndex": 1,
+    "explanationUz": "`anıt` qalin unli bilan tugaydi (`-laş`, `-tır`, `-ma`), jarangsiz `ş` dan keyin esa `d→t` benzeşmesi majburiy: `anıtlaştırma`.",
+    "explanationRu": "Основа `anıt` требует твёрдых аффиксов (`-laş`, `-tır`, `-ma`), а после глухого `ş` обязательно оглушение `d→t`: `anıtlaştırma`."
+  },
+  "speaking": {
+    "scenario": "Tarixshunoslik simpoziumida ommabop tarixiy afsonalarga (`mitoloji üretimi`, `icat edilmiş gelenek`) qarshi manbashunoslik tanqidi (`dış tenkit` / `iç tenkit`) va `arşiv sessizliği` tamoyillarini himoya qilish",
+    "scenarioRu": "Выступление на историографическом симпозиуме в защиту критики источников (`dış tenkit` / `iç tenkit`) и работы с `arşiv sessizliği` против `mitoloji üretimi` и `icat edilmiş gelenek`",
+    "targetPhrase": "Eleştirel tarih yazımı, geçmişi bugünün yargılarıyla anakronizme düşerek efsaneleştirmek değil; arşiv belgelerini dış ve iç tenkitten geçirip arşiv sessizliğinin ardındaki izleri titizlikle gün yüzüne çıkarmaktır.",
+    "pronunciationGuide": "[e-leş-ti-REL ta-rih ya-zı-mı · geç-mi-Şİ bu-gü-nün yar-gı-la-rıy-la a-nak-ro-niz-ME dü-şe-rek ef-sa-ne-leş-tir-MEK de-İL · ar-ŞİV bel-ge-le-ri-ni dış ve iç ten-kit-TEN ge-çi-rip ar-şiv ses-siz-li-i-nin ar-dın-da-ki iz-le-ri ti-tiz-LİK-le gün yü-zü-ne çı-kar-MAK-tır]",
+    "meaningUz": "Tanqidiy tarixshunoslik o‘tmishni bugungi hukmlar bilan anaxronizmga tushib afsonalashtirish emas, balki arxiv hujjatlarini tashqi va ichki tanqiddan o‘tkazib, arxiv sukunati ortidagi izlarni sinchkovlik bilan yuzaga chiqarishdir.",
+    "meaningRu": "Критическая историография — это не мифологизация прошлого с позиции сегодняшних суждений и анахронизмов, а внешняя и внутренняя критика архивных документов и бережное выявление следов за архивным молчанием.",
+    "roleplayPromptTr": "Bir tarih sempozyumunda dinleyicilerden biri «Arşivde yazılı bir belge bulduysak tartışma bitmiştir; sözlü tarih ya da iç tenkit gibi kavramlar tarihi gereksiz yere karmaşıklaştırıyor» diyerek itiraz ediyor. Bir tarihçi olarak arşiv belgelerinin güvenilirliği, arşiv sessizliği ve tarihsel öznellik hakkında nasıl ikna edici bir C2 yanıtı verirsiniz?",
+    "roleplayPromptUz": "Tarix simpoziumida tinglovchilardan biri «Arxivda yozma hujjat topgan bo‘lsak, bahs tugadi; og‘zaki tarix yoki ichki tanqid kabi tushunchalar tarixni keraksiz ravishda murakkablashtiryapti» deb e’tiroz bildirdi. Tarixchi sifatida arxiv hujjatlarining ishonchliligi, `arşiv sessizliği` va `tarihsel öznellik` haqida qanday ishontiruvchi C2 javobini berasiz?",
+    "roleplayPromptRu": "На историческом симпозиуме слушатель возражает: «Если найден письменный архивный документ, спор закрыт; устная история и внутренняя критика лишь усложняют дело». Как историк, какой убедительный ответ уровня C2 вы дадите о критике источников, `arşiv sessizliği` и `tarihsel öznellik`?",
+    "modelReplies": [
+      "Yazılı arşiv belgesi elbette tarihçiliğin omurgasıdır; ancak tek bir belgenin varlığı tek başına mutlak hakikati garanti etmez. Bir ferman ya da vakanüvis kaydı, yazıldığı kurumun bakış açısını ve o dönemin bellek politikasını taşır. Bu yüzden önce paleografya ve diplomatik yoluyla dış tenkit, ardından yazarın amacını ve çelişkileri sınayan iç tenkit yapmadan sağlıklı bir yeniden inşa kuramayız. Kaldı ki yazıya geçmeyen kesimlerin yaşantılarını, yani arşiv sessizliğini aşabilmek için şeriyye sicillerini, derkenarları ve sözlü tarih verilerini çapraz okumak zorundayız.",
+      "Arşiv belgesinin vazgeçilmezliği konusunda sizinle aynı fikirdeyim; sorun belgeye değer vermek değil, onu sorgusuz sualsiz mutlaklaştırmaktır. Tarihsel kaynak eleştirisi tarihi karmaşıklaştırmaz, tersine anakronizm ve teleolojik okuma tuzaklarından korur. Örneğin merkezden gönderilen bir mühimme defteri emri ile taşradaki şeriyye sicili uygulaması her zaman örtüşmez. Farklı nüshaları karşılaştırmak ve gerektiğinde sözlü tarihle karşı belleği dinlemek, tarihsel öznelliği en aza indirmenin en güvenilir bilimsel yoludur."
+    ],
+    "tipsUz": [
+      "`...değil; ...çıkarmaktır` qarshilantirishida `değil` dan keyin yaqqol yarim soniyalik pauza qiling, so‘ngra ijobiy ilmiy tezisni bosiq va ishonchli ohangda yakunlang.",
+      "Tarixiy dalil keltirayotganda umumiy gaplardan qochib aniq arxiv manbalarini (`mühimme defteri`, `şeriyye sicili`, `derkenar`, `vakfiye`) misol qilib keltiring."
+    ],
+    "tipsRu": [
+      "В антитезе `...değil; ...çıkarmaktır` выдержите чёткую смысловую паузу после `değil` и уверенно доведите положительный тезис до конца.",
+      "Подкрепляйте методологическую позицию конкретными типами источников (`mühimme defteri`, `şeriyye sicili`, `derkenar`, `vakfiye`)."
+    ]
+  },
+  "reading": {
+    "title": "Tozlu Raflardan Bellek Mekânlarına: Arşiv Belgeleri, Sessizlikler ve Eleştirel Tarih Yazımı",
+    "titleRu": "От пыльных полок к местам памяти: архивные документы, умолчания и критическая историография",
+    "passageTr": "Uzun yüzyıllar boyunca tarihçilik, sarayların ve siyasi merkezlerin büyük olaylarını kronoloji sırasıyla kaydetmekten ibaret görüldü. Osmanlı geleneğinde devletin resmî tarihçisi sayılan vakanüvislerin kaleme aldığı vekayinameler, seferleri, taht değişikliklerini ve üst düzey atamaları merkezî bir bakış açısıyla aktarırdı. Ne var ki yirminci yüzyılın ikinci yarısından itibaren modern tarih yazımı köklü bir yön değişikliği yaşadı. Siyasi tarihin dar çemberini aşan araştırmacılar, yalnızca hükümdarların ve diplomatların sesini değil, yüzyıllara yayılan demografik, ekonomik ve zihinsel yapıları inceleyen uzun erimli tarih yaklaşımına yöneldi. Buna koşut olarak toplumsal tarih, zihniyet tarihi ve tek bir kasabanın yahut sıradan bir zanaatkârın izini sürerek bütün bir çağın dokusunu çözümleyen mikro tarih disiplini gelişti. Böylece tozlu raflarda kalmış vergi kayıtları, mahkeme tutanakları ve yerel mektuplar, en az büyük antlaşma metinleri kadar kıymetli birer dönem tanıklığı hâline geldi.\n\nBu genişleme, arşiv belgesine nasıl yaklaşılacağı sorusunu da merkezî bir metodoloji tartışmasına dönüştürdü. Eski belgelerle çalışan bir araştırmacı için arşiv taraması ve tasnif edilmiş bir fonda belge bulmak sürecin yalnızca başlangıcıdır. Eleştirel tarihçiliğin temel şartı olan tarihsel kaynak eleştirisi iki zorunlu kademeden geçer. İlk aşama olan dış tenkit, belgenin maddi gerçekliğini sınar: Paleografya aracılığıyla yazı karakteri, diplomatik kuralları çerçevesinde resmî hitap ve kalıplar, varsa taş yahut maden üzerindeki epigrafi kayıtlarıyla paralellikler incelenir; kâğıdın niteliği, mühürleme biçimi ve tarih kaydı üzerinden belge doğrulama yapılır. İkinci aşama olan iç tenkit ise belgenin satır aralarını sorgular: Metni kim, hangi kurumsal çıkarla, hangi muhatap için kaleme almıştır? Örneğin devletin yüksek kararlarını içeren bir mühimme defteri hükmü, merkezin neyi buyurduğunu gösterir; ancak taşrada o buyruğun nasıl uygulandığını ya da ne ölçüde esnetildiğini anlamak için kadı mahkemelerinin tuttuğu şeriyye sicillerine, arazi ve vergi dengelerini gösteren tahrir defterlerine, hayır kurumlarının işleyişini belgeleyen vakfiyelere ve belgelerin kenarına düşülmüş küçük derkenarlara bakmak gerekir.\n\nBenzer bir titizlik, el yazması metinlerin modern okura kazandırılmasında da geçerlidir. Bir salnamenin, bir sefaretnamenin yahut bir seyahatnamenin yalnızca tek bir yazmasına dayanarak yapılan aceleci çeviri yazı çalışmaları, çoğu zaman önemli anlam kayıplarına ve yanlış yorumlara zemin hazırlar. Metin tenkidi geleneği, elde bulunan tüm nüshaların bir araya getirilmesini, nüsha farklarının ve kenarlara eklenmiş bilimsel haşiyelerin eksiksiz gösterilmesini gerektirir. Güvenilir bir tıpkıbasım ile desteklenen tenkitli neşir, yalnızca eseri gün yüzüne çıkarmakla kalmaz, sonraki araştırmacıların da aynı kaynakça taraması üzerinde bağımsız denetim yapabilmesini sağlar. Üstelik bir araştırmacı bu belgeleri okurken iki büyük düşünsel tuzağa karşı sürekli tetikte olmalıdır: Bugünün kavramlarını ve değer yargılarını geçmiş yüzyıllara yansıtan anakronizm ile tarihin bütün dolambaçlı akışını sanki kaçınılmaz biçimde bugünkü duruma ulaşmak için tasarlanmış tek bir çizgiymiş gibi okuyan teleolojik okuma. Sağlam bir tarihselcilik, her olayı kendi tarihsel bağlamı ve tarihsel arka planı içinde kavrar; gerektiğinde ölçülü bir karşı olgusal tarih sorgulamasıyla o dönemin açık kalmış başka olasılıklarını da görünür kılar.\n\nAncak en eksiksiz arşiv bile her şeyi söylemez; tam tersine her arşiv, neyi saklayıp neyi dışarıda bıraktığıyla kendi suskunluğunu da üretir. Modern kuramda arşiv sessizliği olarak adlandırılan bu olgu, okuryazar olmayan geniş halk kesimlerinin, marjinal grupların ya da resmî kayıtlara geçmeye değer görülmeyen gündelik emek süreçlerinin belgelerde görünmez kalmasını anlatır. Bu sessizliği dengelemek isteyen tarihçiler, yazılı kaynakları sözlü tarih görüşmeleriyle ve karşılaştırmalı tarih verileriyle birlikte değerlendirir. Bu noktada tarih ile kültürel bellek arasındaki gerilim belirginleşir. Resmî tarih ve resmî anlatı, çoğu kez belirli bir dönemleştirme seçerek ve seçici bir unutma ve hatırlama pratiği işleterek güçlü bir bellek politikası kurar. Bazı mekânlar ve yıl dönümleri anma törenleriyle anıtlaştırılır, kimi figürler efsaneleştirilir; hatta modern çağda mitoloji üretimi yoluyla gerçekte çok yeni olan uygulamalar köklü birer icat edilmiş gelenek olarak topluma sunulabilir. Buna karşılık yerel toplulukların kuşaktan kuşağa aktardığı karşı bellek, resmî anlatının dışarıda bıraktığı deneyimleri ve kültürel tortuyu canlı tutar.\n\nDolayısıyla eski bir meydan, bir kütüphane ya da bir arşiv binası, yalnızca taş ve kâğıttan ibaret değildir; toplumun geçmişle kurduğu ilişkinin somutlaştığı birer bellek mekânıdır. Tarihsel süreklilik ile kopuş arasındaki karmaşık dokuyu anlamaya çalışan bir araştırmacı, kendi tarihsel öznelliğinin farkında olarak hem bellek yitimine hem de romantik nostaljiye karşı mesafeli durmalıdır. Tarihe mal olmuş acı olayları ve tarihsel travmaları yok saymak yerine soğukkanlı bir geçmişle yüzleşme kültürü geliştirmek, geçmişi yargılamak değil, onu bütün katmanlarıyla anlamak demektir. Sonuç olarak arşivde sabırla belge izini sürmek ve geçmişi kaynaklara sadık kalarak yeniden inşa etmek, hem bilimsel dürüstlüğün hem de geleceğe sorumlulukla tarihe not düşmenin en soylu biçimidir.",
+    "question": {
+      "id": "q_tr_c2_22_read",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Matnning 2-xatboshisiga ko‘ra, `mühimme defteri`dagi hukmni o‘qishning o‘zi nima uchun yetarli emas va uni qaysi boshqa arxiv hujjatlari bilan to‘ldirish zarur?",
+      "textRu": "Почему, согласно 2-му абзацу, недостаточно прочесть лишь указ в `mühimme defteri`, и какими архивными источниками его необходимо дополнять?",
+      "options": [
+        "`Mühimme defteri` faqat markaz nimani buyurganini ko‘rsatadi; o‘sha buyruqning viloyatlarda amalda qanday ijro etilgani yoki qay darajada moslashtirilganini ko‘rish uchun `şeriyye sicili`, `tahrir defteri`, `vakfiye` va hujjat chetidagi `derkenar`larni o‘rganish shart",
+        "`Mühimme defteri` faqat badiiy adabiyot namunalari saqlanadigan daftar bo‘lib, davlat qarorlarini o‘z ichiga olmaydi",
+        "`Mühimme defteri`da `dış tenkit` o‘tkazib bo‘lmaydi, shu sababli u hech qachon tarixiy manba sifatida qabul qilinmaydi",
+        "`Şeriyye sicili` va `tahrir defteri` markaziy saroy solnomalaridan ko‘chirilgani uchun ularni o‘qish faqat bezak vazifasini bajaradi"
+      ],
+      "correctIndex": 0,
+      "explanation": "2-xatboshida `mühimme defteri` markazning buyrug‘ini ko‘rsatishi, mahalliy amaliyot va ijro darajasini anglash uchun esa `şeriyye sicili`, `tahrir defteri`, `vakfiye` va `derkenar`larga murojaat qilish shartligi aniq izohlangan.",
+      "explanationRu": "Во 2-м абзаце указано: `mühimme defteri` отражает волю центра, а реальное исполнение на местах раскрывают `şeriyye sicili`, `tahrir defteri`, `vakfiye` и `derkenar`.",
+      "explanations": [
+        "To‘g‘ri! Markaziy farmoyish (`mühimme defteri`) bilan mahalliy ijro manbalari (`şeriyye sicili`, `tahrir defteri`, `vakfiye`, `derkenar`) o‘rtasidagi funksional farq aniq berilgan.",
+        "Matnda `mühimme defteri` davlatning yuksak qarorlarini o‘z ichiga olishi ochiq yozilgan.",
+        "`Mühimme defteri` ham `dış tenkit` va `iç tenkit`dan o‘tadigan eng muhim birlamchi manbalardan biridir.",
+        "Matnga ko‘ra bu mahalliy daftarlar saroy solnomasidan ko‘chirma emas, aksincha markaziy buyruqning real hayotdagi aksini ko‘rsatuvchi mustaqil guvohliklardir."
+      ]
+    },
+    "followUpQuestions": [
+      {
+        "id": "q_tr_c2_22_read2",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning 3-xatboshisida tilga olingan ikki metodologik tuzoq (`anakronizm` va `teleolojik okuma`) qanday farqlanadi va muallif ularga qarshi qanday yondashuvni tavsiya etadi?",
+        "textRu": "Как в 3-м абзаце разграничены две методологические ловушки (`anakronizm` и `teleolojik okuma`) и какой подход автор противопоставляет им?",
+        "options": [
+          "`Anakronizm` bugungi tushuncha va baholarni o‘tmish asrlarga ko‘chirishdir, `teleolojik okuma` esa tarixning barcha burilishlarini go‘yo muqarrar ravishda bugungi holatga yetish uchun tuzilgan yagona chiziqdek talqin qilishdir; ularga qarshi har bir voqeani o‘z `tarihsel bağlam`ida ko‘ruvchi `tarihselcilik` va o‘lchovli `karşı olgusal tarih` tahlili tavsiya etiladi",
+          "`Anakronizm` qo‘lyozma nusxalarini qiyoslash, `teleolojik okuma` esa `tıpkıbasım` nashr tayyorlash usulidir",
+          "`Anakronizm` faqat `sözlü tarih`da uchraydi, `teleolojik okuma` esa `tenkitli neşir`ning majburiy talabidir",
+          "Muallif ikkala usulni ham tarixiy ocherkni o‘quvchiga qiziqarli qilish uchun keng qo‘llashni tavsiya etadi"
+        ],
+        "correctIndex": 0,
+        "explanation": "3-xatboshida `anakronizm` (bugungi tushuncha va qadriyatlarni o‘tmishga yopishtirish) va `teleolojik okuma` (tarixni bugungi natija sari muqarrar bitta chiziqdek o‘qish) aniq ta’riflanib, ularga qarshi `tarihselcilik`, `tarihsel bağlam` va o‘lchovli `karşı olgusal tarih` tavsiya qilinadi.",
+        "explanationRu": "В 3-м абзаце даны точные определения `anakronizm` и `teleolojik okuma`, которым противопоставлены `tarihselcilik`, опора на `tarihsel bağlam` и взвешенный `karşı olgusal tarih`.",
+        "explanations": [
+          "To‘g‘ri! Ikkala metodologik xato va muallifning ilmiy yechimi matnga 100% mos.",
+          "Qo‘lyozma nusxalarini qiyoslash va `tıpkıbasım` — matn tanqidi (`tenkitli neşir`) bosqichlari, xato emas.",
+          "Ikkala tuzoq ham yozma va ommabop tarixshunoslikda uchraydigan metodologik nuqsonlardir.",
+          "Muallif tadqiqotchi bu ikki tuzoqqa qarshi doimo hushyor («sürekli tetikte») bo‘lishi kerakligini uqtiradi."
+        ]
+      },
+      {
+        "id": "q_tr_c2_22_read3",
+        "skillDomain": "reading",
+        "questionType": "multiple_choice",
+        "difficulty": "hard",
+        "text": "Matnning 4 va 5-xatboshilariga ko‘ra, `arşiv sessizliği`, `bellek politikası` va `karşı bellek` o‘rtasidagi munosabat qaysi bandda eng aniq ifodalangan?",
+        "textRu": "В каком варианте наиболее точно передана взаимосвязь между `arşiv sessizliği`, `bellek politikası` и `karşı bellek` согласно 4-му и 5-му абзацам?",
+        "options": [
+          "Har bir arxiv nimani saqlab nimani chetda qoldirishi orqali `arşiv sessizliği`ni yaratadi; `resmî anlatı` tanlovchan `unutma ve hatırlama` va hatto `icat edilmiş gelenek` orqali `bellek politikası` qursa, `sözlü tarih` va mahalliy jamoalarning `karşı bellek`i bu sukutdagi tajriba va `kültürel tortu`ni tirik saqlaydi",
+          "To‘liq tasniflangan davlat arxivi o‘tmishdagi har bir ijtimoiy qatlam ovozini istisnosiz saqlaydi va hech qachon `arşiv sessizliği` hosil qilmaydi",
+          "`Karşı bellek` har doim `mitoloji üretimi`ga teng bo‘lib, tarixchi uni butunlay rad etishi va faqat `resmî tarih`ga tayanishi kerak",
+          "`Geçmişle yüzleşme` o‘tmishdagi travmalarni unutish va faqat romantik nostalgiyaga berilishni anglatadi"
+        ],
+        "correctIndex": 0,
+        "explanation": "4–5-xatboshilar `arşiv sessizliği` (hujjatlarga kirmagan ovozlar), `bellek politikası` (`unutma ve hatırlama`, `icat edilmiş gelenek`) va `karşı bellek` / `sözlü tarih` (chetda qolgan tajriba va `kültürel tortu`ni saqlash) dialektikasini mukammal ochib beradi.",
+        "explanationRu": "4–5-й абзацы раскрывают диалектику `arşiv sessizliği`, избирательной `bellek politikası` и живой `karşı bellek`, дополняемой устной историей.",
+        "explanations": [
+          "To‘g‘ri! Uch tushuncha o‘rtasidagi funksional va tanqidiy aloqa matnga 100% mos.",
+          "4-xatboshi aynan «en eksiksiz arşiv bile her şeyi söylemez» deya boshlanadi.",
+          "Matnda `karşı bellek` rasmiy bayon chetlab o‘tgan tajriba va madaniy qatlamni saqlovchi manba sifatida baholangan.",
+          "5-xatboshida tadqiqotchi ham `bellek yitimi`ga, ham romantik nostalgiyaga masofali turib bosiq `geçmişle yüzleşme` olib borishi ta’kidlangan."
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "question": {
+      "id": "q_tr_c2_22_write",
+      "skillDomain": "writing",
+      "questionType": "sentence_order",
+      "difficulty": "hard",
+      "text": "Tanqidiy tarixshunoslik tamoyilini ifodalovchi ushbu C2 turkcha jumlani to‘g‘ri sintaktik tartibda yig‘ing («Tanqidiy tarixshunoslik arxiv hujjatlarini tashqi va ichki tanqiddan o‘tkazib, rasmiy narrativlar soyasida qolgan arxiv sukunatini yuzaga chiqaradi»):",
+      "textRu": "Соберите историографическое предложение уровня C2 в верном турецком синтаксическом порядке:",
+      "orderedTokens": [
+        "Eleştirel tarih yazımı,",
+        "arşiv belgelerini dış ve iç tenkitten geçirerek",
+        "resmî anlatıların gölgesinde kalan",
+        "arşiv sessizliğini",
+        "gün yüzüne çıkarır"
+      ],
+      "acceptedAnswers": [
+        "Eleştirel tarih yazımı, arşiv belgelerini dış ve iç tenkitten geçirerek resmî anlatıların gölgesinde kalan arşiv sessizliğini gün yüzüne çıkarır.",
+        "Eleştirel tarih yazımı, arşiv belgelerini dış ve iç tenkitten geçirerek resmî anlatıların gölgesinde kalan arşiv sessizliğini gün yüzüne çıkarır"
+      ],
+      "explanation": "Ega (`Eleştirel tarih yazımı,`) → ravishdosh oboroti (`arşiv belgelerini dış ve iç tenkitten geçirerek`) → sifatdoshli aniqlovchi (`resmî anlatıların gölgesinde kalan`) → tushum to‘ldiruvchisi (`arşiv sessizliğini`) → frazeologik kesim (`gün yüzüne çıkarır`).",
+      "explanationRu": "Порядок: подлежащее → деепричастный оборот (`geçirerek`) → причастное определение (`kalan`) → прямое дополнение (`arşiv sessizliğini`) → фразеологическое сказуемое (`gün yüzüne çıkarır`).",
+      "wrongFeedback": "Tartib: 1) «Eleştirel tarih yazımı,» → 2) «arşiv belgelerini dış ve iç tenkitten geçirerek» → 3) «resmî anlatıların gölgesinde kalan» → 4) «arşiv sessizliğini» → 5) «gün yüzüne çıkarır».",
+      "wrongFeedbackRu": "Порядок: 1) «Eleştirel tarih yazımı,» → 2) «arşiv belgelerini dış ve iç tenkitten geçirerek» → 3) «resmî anlatıların gölgesinde kalan» → 4) «arşiv sessizliğini» → 5) «gün yüzüne çıkarır»."
+    },
+    "freePrompt": {
+      "id": "q_tr_c2_22_write_free",
+      "skillDomain": "writing",
+      "questionType": "writing_prompt",
+      "evaluationMode": "self_assessed",
+      "difficulty": "hard",
+      "minWords": 250,
+      "text": "Tarixchi-tadqiqotchi sifatida kamida 250 so‘zlik turkcha `arşiv denemesi` / metodologik maqola yozing: XVIII asr shahar solig‘i nizosi bo‘yicha markaziy `mühimme defteri`dagi rasmiy hukm bilan mahalliy `şeriyye sicili` chetidagi `derkenar` o‘zaro ziddiyatli chiqdi. Matningizda: 1) ikki hujjatni `dış tenkit` (`paleografya`, `diplomatik`, `belge doğrulama`) va `iç tenkit`dan qanday o‘tkazishingizni bayon qiling; 2) `resmî anlatı` bilan `mikro tarih`, `sözlü tarih`, `karşı bellek` va `arşiv sessizliği` o‘rtasidagi muvozanatni tahlil eting; 3) `anakronizm` va `teleolojik okuma`dan saqlangan holda `nüsha farkı`, `çeviri yazı`, `tıpkıbasım` va `tenkitli neşir` rejangizni asoslang.",
+      "textRu": "В роли историка-исследователя напишите на турецком языке архивно-методологический очерк объёмом не менее 250 слов: официальный указ из `mühimme defteri` по налоговому спору XVIII века противоречит помете `derkenar` в местном `şeriyye sicili`. Опишите 1) этапы `dış tenkit` и `iç tenkit`; 2) баланс `resmî anlatı`, `mikro tarih`, `sözlü tarih`, `karşı bellek` и `arşiv sessizliği`; 3) защиту от `anakronizm` и `teleolojik okuma` и план `tenkitli neşir` с `nüsha farkı`, `çeviri yazı` и `tıpkıbasım`.",
+      "contextSnippet": "Tavsiya etilgan reja: [1. Çelişen İki Kaynak ve Dış/İç Tenkit] → [2. Resmî Anlatı, Mikro Tarih ve Arşiv Sessizliği] → [3. Anakronizmden Kaçınma ve Tenkitli Neşir Planı].",
+      "sampleResponse": "On sekizinci yüzyıl Anadolu kent tarihine dair yürütülen bir arşiv taramasında, merkezî yönetimin mühimme defterine kaydettiği kesin vergi buyruğu ile taşradaki şeriyye sicilinin kenarına düşülmüş derkenar arasında belirgin bir çelişki saptanması, tarihçi için bir engel değil, son derece verimli bir araştırma başlangıcıdır. Böyle bir çelişki karşısında ilk adım, tarihsel kaynak eleştirisinin iki temel aşamasını eksiksiz uygulamaktır. Dış tenkit aşamasında her iki belgenin kâğıt yapısı, mürekkep özellikleri, mühürleme düzeni ve yazı biçimi paleografya ile diplomatik ölçütlerine göre incelenerek belge doğrulama süreci tamamlanmalıdır. Ardından iç tenkit aşamasında belgelerin hangi kurumsal konumdan ve hangi muhatap için üretildiği tartılır: Mühimme defteri merkezin normatif iradesini yansıtırken şeriyye sicili ve derkenar yerel esnafın itirazlarını, vergi ödeme güçlüklerini ve kadının sahadaki uzlaştırıcı tutumunu açığa çıkarır.\n\nBu iki kaynağı tahrir defterleri ve dönemin vakfiyeleriyle karşılaştırdığımızda, resmî anlatının dümdüz çizdiği tablo yerini çok katmanlı bir toplumsal tarih ve mikro tarih sahnesine bırakır. Zira merkezî kayıtlarda yer bulamayan küçük zanaatkârların ve yoksul hane reislerinin deneyimi, çoğu kez arşiv sessizliği içinde kaybolur. Yazılı belgeleri bölgenin sözlü tarih aktarımları ve yerel karşı bellek izleriyle dikkatle çapraz okumak, bu sessizliği aşmaya yardımcı olur; ancak yerel söylencelerin mitoloji üretimine yahut icat edilmiş geleneğe kayıp kaymadığı mutlaka salnameler, seyahatnameler ve dönem tanıklıklarıyla denetlenmelidir.\n\nSon olarak yorum aşamasında ne bugünün maliye kavramlarını geçmişe taşıyan bir anakronizme ne de yerel itirazı modern siyasal süreçlerin kaçınılmaz habercisi sayan bir teleolojik okumaya düşülmemelidir. Metinlerin tüm yazma nüshaları derlenerek nüsha farkları ve haşiyeler şeffaf biçimde işaretlenmeli; yalnızca sade bir çeviri yazı ile yetinilmeyip tıpkıbasımı da içeren kapsamlı bir tenkitli neşir yayımlanmalıdır. Böylece kendi tarihsel öznelliğini bilen, kaynakça taramasına ve tarihsel bağlama sadık kalarak geçmişi denetlenebilir biçimde yeniden inşa eden olgun bir tarih yazımı gerçekleştirilmiş olur.",
+      "rubricCriteria": [
+        {
+          "id": "c2_22_w_c1",
+          "labelUz": "Kamida 250 ta tabiiy ilmiy turkcha so‘z hamda uch bo‘limli metodologik ocherk tuzilmasi saqlangan",
+          "labelRu": "Не менее 250 естественных научных турецких слов и чёткая трёхчастная структура методологического очерка"
+        },
+        {
+          "id": "c2_22_w_c2",
+          "labelUz": "`Mühimme defteri`, `şeriyye sicili`, `derkenar` ziddiyati `dış tenkit` (`paleografya`, `diplomatik`) va `iç tenkit` orqali aniq tahlil qilingan",
+          "labelRu": "Противоречие между `mühimme defteri`, `şeriyye sicili` и `derkenar` разобрано через `dış tenkit` и `iç tenkit`"
+        },
+        {
+          "id": "c2_22_w_c3",
+          "labelUz": "`Resmî anlatı`, `mikro tarih`, `arşiv sessizliği`, `sözlü tarih`, `karşı bellek` va `icat edilmiş gelenek` chegaralari to‘g‘ri ko‘rsatilgan",
+          "labelRu": "Точно разграничены `resmî anlatı`, `mikro tarih`, `arşiv sessizliği`, `sözlü tarih`, `karşı bellek` и `icat edilmiş gelenek`"
+        },
+        {
+          "id": "c2_22_w_c4",
+          "labelUz": "`Anakronizm` va `teleolojik okuma`ga qarshi chora hamda `nüsha farkı`, `çeviri yazı`, `tıpkıbasım` va `tenkitli neşir` rejasi asoslangan",
+          "labelRu": "Обоснована защита от `anakronizm` и `teleolojik okuma`, а также план `tenkitli neşir` с `nüsha farkı`, `çeviri yazı` и `tıpkıbasım`"
+        }
+      ],
+      "explanation": "Namunaviy arxiv ocherki (270+ so‘z) ikki ziddiyatli hujjatni manbashunoslik tanqidi, mikrotarix va tanqidiy matn nashri tamoyillari asosida C2 ilmiy saviyasida yechib beradi.",
+      "explanationRu": "Образцовый очерк (более 270 слов) методично разбирает конфликт двух архивных источников через критику источников, микроисторию и план критического издания."
+    }
+  },
+  "uzbekTrap": {
+    "question": {
+      "id": "q_tr_c2_22_trap",
+      "skillDomain": "reading",
+      "questionType": "error_correction",
+      "difficulty": "hard",
+      "text": "O‘zbek talabasi Usmonli arxivi haqidagi maqolasida `tahrir defteri`, `berat` va `tasnif etmek` atamalarini o‘zbekcha o‘xshash so‘zlar ta’sirida noto‘g‘ri qo‘lladi. Tarixshunoslik me’yoriga to‘liq mos C2 tuzatishni tanlang:",
+      "textRu": "Студент в статье об османских архивах ошибочно употребил `tahrir defteri`, `berat` и `tasnif etmek` под влиянием узбекских паронимов. Выберите безупречное исправление уровня C2:",
+      "sentenceWithError": "Arşivci, saray gazetelerinin tahrir defterini ve kandil gecesi beratını uzun uzun tasnif ederek betimledi.",
+      "options": [
+        "Arşivci, eyaletin vergi ve nüfus kayıtlarını içeren tahrir defteri ile görev yetkisi tanıyan beratı ilgili fonda tasnif ederek dış ve iç tenkitten geçirdi.",
+        "Arşivci, saray dergilerinin tahrir defteri ile dinî berat gecesi tutanağını fon dışında betimleyip sadeleştirdi.",
+        "Arşivci, şeriyye sicilindeki tahrir redaksiyonunu ve berat törenini anakronizmle tasvir etti.",
+        "Arşivci, vergi kayıtlarını içeren tahrir defterini kandil beratıyla birlikte tasnif etmek yerine sadece okudu."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variant barcha uchta atamani aniq tarixshunoslik ma’nosida tuzatadi: `tahrir defteri` (soliq va aholi ro‘yxat daftari), `berat` (lavozim/vakolat beruvchi podshoh yorlig‘i), `ilgili fonda tasnif etmek` (fond bo‘yicha tasniflash).",
+      "explanationRu": "1-й вариант точно исправляет все три термина: `tahrir defteri` (переписной и налоговый реестр), `berat` (жалованная грамота на должность) и `tasnif etmek` (систематизация в фонде).",
+      "explanations": [
+        "To‘g‘ri! Barcha uchta arxiv atamasi va manba tanqidi jarayoni tarixshunoslikka 100% mos.",
+        "«saray dergilerinin tahrir defteri» va «dinî berat gecesi» o‘zbekcha `yalancı eş değer` xatolarini saqlab qolgan.",
+        "«tahrir redaksiyonu» va «anakronizmle tasvir etti» ham atama, ham metodologiya jihatidan xato.",
+        "«kandil beratı» podshoh yorlig‘i bo‘lgan arxiv `berat`ini diniy kecha bilan aralashtirib yuborgan."
+      ]
+    }
+  },
+  "vocabBank": [
+    {
+      "id": "vb_tr_c2_22_001",
+      "lemma": "tarih yazımı",
+      "pos": "tamlama",
+      "uz": "tarixshunoslik, istoriografiya",
+      "ru": "историография",
+      "exampleTr": "Yirminci yüzyıl tarih yazımı, yalnızca hükümdarların ve savaşların kronolojisini aktarmaktan çıkarak sıradan insanların gündelik yaşamına yönelmiştir.",
+      "exampleUz": "Yigirmanchi asr tarixshunosligi faqat hukmdorlar va urushlar xronologiyasini bayon qilishdan chekinib, oddiy insonlarning kundalik hayotiga yuzlandi.",
+      "exampleRu": "Историография двадцатого века вышла за рамки хронологии правителей и войн, обратившись к повседневной жизни обычных людей.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_002",
+      "lemma": "tarihçilik",
+      "pos": "isim",
+      "uz": "tarixchilik, tarixiy tadqiqot san’ati va sohasi",
+      "ru": "историческая наука, ремесло историка",
+      "exampleTr": "Eleştirel tarihçilik, tek bir kroniğe teslim olmadan farklı arşivlerdeki birbiriyle çelişen kayıtları yan yana okumayı zorunlu kılar.",
+      "exampleUz": "Tanqidiy tarixchilik yagona solnomaga tayanib qolmasdan, turli arxivlardagi bir-biriga zid yozuvlarni yonma-yon o‘qishni shart qilib qo‘yadi.",
+      "exampleRu": "Критическая историческая наука обязывает сопоставлять противоречащие друг другу записи из разных архивов, не полагаясь слепо на одну хронику.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_003",
+      "lemma": "tarihselcilik",
+      "pos": "isim",
+      "uz": "tarixiylik falsafasi, istorizm (hodisani o‘z davri sharoitida baholash)",
+      "ru": "историзм, историцизм",
+      "exampleTr": "Metodolojik tarihselcilik, geçmişteki kurum ve düşünceleri bugünün ölçütleriyle yargılamak yerine kendi döneminin koşulları içinde anlamayı savunur.",
+      "exampleUz": "Metodologik istorizm o‘tmishdagi muassasa va g‘oyalarni bugungi mezonlar bilan hukm qilish o‘rniga o‘z davri sharoiti ichida tushunishni himoya qiladi.",
+      "exampleRu": "Методологический историзм отстаивает понимание прошлых институтов и идей в контексте их эпохи, а не суждение о них по меркам современности.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_004",
+      "lemma": "anakronizm",
+      "pos": "isim",
+      "uz": "anaxronizm (bir davrga xos bo‘lmagan tushunchani o‘sha davrga ko‘chirish xatosi)",
+      "ru": "анахронизм",
+      "exampleTr": "On altıncı yüzyıl lonca düzenini modern sendikacılık terimleriyle açıklamak, tarih metodolojisinde ciddi bir anakronizm hatasına düşmektir.",
+      "exampleUz": "O‘n oltinchi asr hunarmandlar gildiyasi tartibini zamonaviy kasaba uyushmalari atamalari bilan izohlash tarix metodologiyasida jiddiy anaxronizm xatosiga yo‘l qo‘yishdir.",
+      "exampleRu": "Объяснение цехового устройства шестнадцатого века терминами современного профсоюзного движения представляет собой серьёзный методологический анахронизм.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_005",
+      "lemma": "dönemleştirme",
+      "pos": "isim",
+      "uz": "davrlashtirish, tarixni bosqichlarga ajratish",
+      "ru": "периодизация",
+      "exampleTr": "Her dönemleştirme girişimi masum bir takvim bölmesi değil, hangi olayın kırılma sayılacağına dair kuramsal bir tercihtir.",
+      "exampleUz": "Har qanday davrlashtirish urinishi shunchaki taqvim taqsimoti emas, balki qaysi voqeani burilish nuqtasi deb hisoblash borasidagi nazariy tanlovdir.",
+      "exampleRu": "Любая попытка периодизации — не нейтральное деление календаря, а теоретический выбор того, какое событие считать переломным.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_006",
+      "lemma": "süreklilik ve kopuş",
+      "pos": "ifade",
+      "uz": "vorisiylik va uzilish (tarixiy o‘zgarishlar dialektikasi)",
+      "ru": "преемственность и разрыв",
+      "exampleTr": "İmparatorluktan ulus devlete geçişi incelerken yalnızca devrimci dönüşümlere değil, kurumsal yapıdaki süreklilik ve kopuş dengesine de bakmak gerekir.",
+      "exampleUz": "Imperiyadan milliy davlatga o‘tishni o‘rganar ekan, faqat inqilobiy o‘zgarishlarga emas, balki institutsional tuzilmadagi vorisiylik va uzilish muvozanatiga ham qarash kerak.",
+      "exampleRu": "Изучая переход от империи к национальному государству, следует учитывать не только революционные сдвиги, но и баланс преемственности и разрыва в институтах.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_007",
+      "lemma": "uzun erimli tarih",
+      "pos": "tamlama",
+      "uz": "uzoq muddatli tarix (Fernan Brodelning 'longue durée' yondashuvi)",
+      "ru": "история большой длительности (longue durée)",
+      "exampleTr": "Annales okulunun geliştirdiği uzun erimli tarih yaklaşımı, siyasi olayların gürültüsü altında yavaşça değişen iklim ve ticaret yapılarını öne çıkarır.",
+      "exampleUz": "Annallar maktabi ishlab chiqqan uzoq muddatli tarix yondashuvi siyosiy voqealar shovqini ostida sekin o‘zgarib boradigan iqlim va savdo tuzilmalarini oldinga chiqaradi.",
+      "exampleRu": "Подход истории большой длительности, разработанный школой Анналов, выдвигает на первый план медленно меняющиеся структуры климата и торговли под шумом политики.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_008",
+      "lemma": "mikro tarih",
+      "pos": "tamlama",
+      "uz": "mikrotarix (bitta qishloq, shaxs yo hujjat orqali butun davrni ochish)",
+      "ru": "микроистория",
+      "exampleTr": "Tek bir mahalledeki miras davasını merceğe alan mikro tarih çalışmaları, büyük ölçekli istatistiklerin gizlediği insani ayrıntıları görünür kılar.",
+      "exampleUz": "Yagona mahalladagi meros da’vosini tadqiqot markaziga olgan mikrotarix ishlari yirik statistikalar yashirib qoldiradigan insoniy tafsilotlarni ko‘rsatib beradi.",
+      "exampleRu": "Микроисторические исследования, берущие под увеличительное стекло одно дело о наследстве в квартале, раскрывают человеческие детали, скрытые за сухой статистикой.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_009",
+      "lemma": "sözlü tarih",
+      "pos": "tamlama",
+      "uz": "og‘zaki tarix (guvohlar xotiralari va suhbatlariga asoslangan tarixiy manba)",
+      "ru": "устная история",
+      "exampleTr": "Resmî arşivlerde sesi duyulmayan zanaatkârların ve kadınların deneyimleri, titizlikle kaydedilen sözlü tarih görüşmeleri sayesinde kayıt altına alınır.",
+      "exampleUz": "Rasmiy arxivlarda ovozi eshitilmaydigan hunarmandlar va ayollarning tajribalari sinchkovlik bilan yozib olingan og‘zaki tarix suhbatlari orqali muhrlanadi.",
+      "exampleRu": "Опыт ремесленников и женщин, чьи голоса не слышны в официальных архивах, фиксируется благодаря тщательно проведённым интервью устной истории.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_010",
+      "lemma": "zihniyet tarihi",
+      "pos": "tamlama",
+      "uz": "mentalitetlar tarixi (davrlarning dunyoqarash va tafakkur qoliplari tarixi)",
+      "ru": "история ментальностей",
+      "exampleTr": "Zihniyet tarihi, bir çağın ölüm, zaman ve adalet karşısındaki kolektif duyuş biçimlerini vasiyetnameler ile edebî metinler üzerinden izler.",
+      "exampleUz": "Mentalitetlar tarixi ma’lum bir davrning o‘lim, vaqt va adolat oldidagi jamoaviy his-tuyg‘u shakllarini vasiyatnomalar hamda badiiy matnlar orqali kuzatadi.",
+      "exampleRu": "История ментальностей прослеживает коллективное восприятие смерти, времени и справедливости в эпоху через завещания и литературные памятники.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_011",
+      "lemma": "toplumsal tarih",
+      "pos": "tamlama",
+      "uz": "ijtimoiy tarix",
+      "ru": "социальная история",
+      "exampleTr": "Toplumsal tarih araştırmaları, vergi defterlerini ve kent salnamelerini kullanarak farklı zümrelerin yaşam standartlarındaki dönüşümü belgeler.",
+      "exampleUz": "Ijtimoiy tarix tadqiqotlari soliq daftarlari va shahar yilnomalaridan foydalanib, turli tabaqalarning turmush darajasidagi o‘zgarishlarni hujjatlashtiradi.",
+      "exampleRu": "Исследования по социальной истории, опираясь на налоговые реестры и городские ежегодники, документируют изменения уровня жизни разных сословий.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_012",
+      "lemma": "karşılaştırmalı tarih",
+      "pos": "tamlama",
+      "uz": "qiyosiy tarix",
+      "ru": "сравнительная история",
+      "exampleTr": "Osmanlı ve Habsburg toprak reformlarını aynı çerçevede inceleyen karşılaştırmalı tarih, yerel sanılan pek çok sorunun bölgesel ölçekte ortak olduğunu kanıtlar.",
+      "exampleUz": "Usmonli va Gabsburg yer islohotlarini bir doirada o‘rganuvchi qiyosiy tarix mahalliy deb o‘ylangan ko‘plab muammolar mintaqaviy miqyosda umumiy ekanini isbotlaydi.",
+      "exampleRu": "Сравнительная история, рассматривающая земельные реформы Османской и Габсбургской империй в единой рамке, доказывает региональную общность многих проблем.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_013",
+      "lemma": "karşı olgusal tarih",
+      "pos": "tamlama",
+      "uz": "kontrafaktik tarix ('agar shunday bo‘lganida...' turidagi tahlil)",
+      "ru": "контрфактическая история",
+      "exampleTr": "Disiplinli biçimde kurgulanan karşı olgusal tarih soruları, belirli bir kararın gerçekten kaçınılmaz olup olmadığını sınamaya yardımcı olur.",
+      "exampleUz": "Intizom bilan tuzilgan kontrafaktik tarix savollari muayyan qarorning haqiqatan ham muqarrar bo‘lgan-bo‘lmaganini sinab ko‘rishga yordam beradi.",
+      "exampleRu": "Методически выстроенные вопросы контрфактической истории помогают проверить, действительно ли конкретное историческое решение было неизбежным.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_014",
+      "lemma": "resmî tarih",
+      "pos": "tamlama",
+      "uz": "rasmiy tarix (davlat muassasalari tasdiqlagan tarix talqini)",
+      "ru": "официальная история",
+      "exampleTr": "Bağımsız arşiv araştırmaları ilerledikçe resmî tarih anlatısının dışarıda bıraktığı ara dönemler ve alternatif tanıklıklar yeniden tartışmaya açılır.",
+      "exampleUz": "Mustaqil arxiv tadqiqotlari rivojlangani sari rasmiy tarix bayoni chetda qoldirgan oraliq davrlar va muqobil guvohliklar qayta muhokamaga chiqadi.",
+      "exampleRu": "По мере развития независимых архивных изысканий переходные периоды и альтернативные свидетельства, оставленные за рамками официальной истории, вновь выходят на обсуждение.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_015",
+      "lemma": "resmî anlatı",
+      "pos": "tamlama",
+      "uz": "rasmiy narrativ, hukmron talqin",
+      "ru": "официальный нарратив",
+      "exampleTr": "Ders kitapları ve ulusal anıtlar üzerinden dolaşıma sokulan resmî anlatı, kolektif kimliği birleştirirken çatışmalı hatıraları törpüleme eğilimi taşır.",
+      "exampleUz": "Darsliklar va milliy yodgorliklar orqali muomalaga kiritiladigan rasmiy narrativ jamoaviy o‘zlikni birlashtirish bilan birga ziddiyatli xotiralarni silliqlashga moyil bo‘ladi.",
+      "exampleRu": "Официальный нарратив, распространяемый через учебники и национальные монументы, сплачивает коллективную идентичность, но стремится сглаживать конфликтные воспоминания.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_016",
+      "lemma": "karşı bellek",
+      "pos": "tamlama",
+      "uz": "qarshi xotira (rasmiy xotiraga muqobil ravishda yashovchi jamoaviy xotira)",
+      "ru": "контрпамять",
+      "exampleTr": "Aile albümleri, ağıtlar ve yerel tanıklıklarla yaşatılan karşı bellek, tek sesli geçmiş tasarımlarına eleştirel bir denge oluşturur.",
+      "exampleUz": "Oilaviy albomlar, marsiyalar va mahalliy guvohliklar orqali yashab keladigan qarshi xotira bir ovozli o‘tmish tasavvurlariga tanqidiy muvozanat yaratadi.",
+      "exampleRu": "Контрпамять, поддерживаемая семейными альбомами, плачами и местными свидетельствами, создаёт критический противовес одноголосым образам прошлого.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_017",
+      "lemma": "bellek mekânı",
+      "pos": "tamlama",
+      "uz": "xotira makoni (Pyer Noraning 'lieu de mémoire' tushunchasi)",
+      "ru": "место памяти",
+      "exampleTr": "Tarihî bir tren garı ya da eski bir kütüphane, kuşakların ortak yaşanmışlıklarını simgesel olarak topladığı için güçlü bir bellek mekânına dönüşür.",
+      "exampleUz": "Tarixiy vokzal yoki qadimiy kutubxona avlodlarning umumiy kechinmalarini ramziy tarzda jamlagani uchun kuchli xotira makoniga aylanadi.",
+      "exampleRu": "Исторический вокзал или старинная библиотека превращаются в сильное место памяти, символически аккумулируя общий опыт поколений.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_018",
+      "lemma": "bellek politikası",
+      "pos": "tamlama",
+      "uz": "xotira siyosati (nimani eslash va nimani unutishni boshqarish amaliyoti)",
+      "ru": "политика памяти",
+      "exampleTr": "Sokak adlarının değiştirilmesinden müze kürasyonuna uzanan bellek politikası, toplumun geçmişle kurduğu duygusal bağı doğrudan yönlendirir.",
+      "exampleUz": "Ko‘cha nomlarini o‘zgartirishdan muzey ekspozitsiyasigacha cho‘ziladigan xotira siyosati jamiyatning o‘tmish bilan hissiy aloqasini bevosita yo‘naltiradi.",
+      "exampleRu": "Политика памяти, простирающаяся от переименования улиц до музейного кураторства, напрямую направляет эмоциональную связь общества с прошлым.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_019",
+      "lemma": "bellek yitimi",
+      "pos": "tamlama",
+      "uz": "xotira yo‘qolishi, ijtimoiy amneziya",
+      "ru": "утрата памяти, социальная амнезия",
+      "exampleTr": "Kentsel dönüşümle tarihî mahallelerin bir gecede silinmesi, kent sakinlerinde derin bir kültürel bellek yitimi duygusu bırakmaktadır.",
+      "exampleUz": "Shahar rekonstruksiyasi bilan tarixiy mahallalarning bir kechada yo‘q qilinishi shahar aholisida chuqur madaniy xotira yo‘qolishi tuyg‘usini qoldiradi.",
+      "exampleRu": "Стремительное исчезновение исторических кварталов при реновации оставляет у горожан глубокое ощущение утраты культурной памяти.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_020",
+      "lemma": "tarihsel travma",
+      "pos": "tamlama",
+      "uz": "tarixiy travma (avloddan avlodga o‘tuvchi jamoaviy ruhiy jarohat)",
+      "ru": "историческая травма",
+      "exampleTr": "Zorunlu göçlerin ve büyük yıkımların bıraktığı tarihsel travma, doğrudan yaşamamış sonraki kuşakların anlatılarında bile yankılanmayı sürdürür.",
+      "exampleUz": "Majburiy ko‘chishlar va katta vayronagarchiliklar qoldirgan tarixiy travma buni bevosita boshdan kechirmagan keyingi avlodlar hikoyalarida ham aks-sado berib turadi.",
+      "exampleRu": "Историческая травма, оставленная вынужденными переселениями и потрясениями, продолжает отзываться в рассказах поколений, не переживших их лично.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_021",
+      "lemma": "geçmişle yüzleşme",
+      "pos": "tamlama",
+      "uz": "o‘tmish bilan yuzlashish, tarixiy haqiqatlarni xolis tan olish",
+      "ru": "осмысление прошлого, преодоление трудного прошлого",
+      "exampleTr": "Sağlıklı bir geçmişle yüzleşme süreci, suçlayıcı polemiklerden çok belgeli hakikat arayışı ve empatik dinleme kültürü gerektirir.",
+      "exampleUz": "Sog‘lom o‘tmish bilan yuzlashish jarayoni ayblovchi polemikalardan ko‘ra hujjatli haqiqat izlash va empatik tinglash madaniyatini talab etadi.",
+      "exampleRu": "Здоровый процесс осмысления прошлого требует не обвинительной полемики, а документального поиска истины и культуры эмпатического слушания.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_022",
+      "lemma": "unutma ve hatırlama",
+      "pos": "ifade",
+      "uz": "unutish va xotirlash (madaniy xotira tanlovchanligi)",
+      "ru": "забвение и припоминание",
+      "exampleTr": "Kültürel bellek kuramcıları, toplumsal kimliğin yalnızca anımsananlarla değil, unutma ve hatırlama arasındaki seçici dengeyle kurulduğunu vurgular.",
+      "exampleUz": "Madaniy xotira nazariyotchilari ijtimoiy o‘zlik faqat eslab qolinganlar bilan emas, balki unutish va xotirlash o‘rtasidagi tanlovchan muvozanat bilan qurilishini ta’kidlaydi.",
+      "exampleRu": "Теоретики культурной памяти подчёркивают, что общественная идентичность строится не только на сохранённом, но и на избирательном балансе забвения и припоминания.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_023",
+      "lemma": "anma töreni",
+      "pos": "tamlama",
+      "uz": "xotirlash marosimi",
+      "ru": "памятная церемония, церемония поминовения",
+      "exampleTr": "Her yıl aynı meydanda düzenlenen anma töreni, tarihsel olayı kuru bir ders kitabı bilgisinden çıkarıp yaşayan bir toplumsal ritüele dönüştürüyor.",
+      "exampleUz": "Har yili o‘sha maydonda o‘tkaziladigan xotirlash marosimi tarixiy voqeani quruq darslik ma’lumotidan tirik ijtimoiy marosimga aylantirmoqda.",
+      "exampleRu": "Ежегодная памятная церемония на той же площади превращает историческое событие из сухой строчки учебника в живой общественный ритуал.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_024",
+      "lemma": "anıtlaştırmak",
+      "pos": "fiil",
+      "uz": "yodgorlikka aylantirmoq, abadiylashtirmoq",
+      "ru": "монументализировать, увековечивать в памятнике",
+      "exampleTr": "Toplumlar çoğu zaman karmaşık ve çelişkili figürleri taş heykellerle anıtlaştırırken onların eleştirel yönlerini bilinçli biçimde yumuşatır.",
+      "exampleUz": "Jamiyatlar ko‘pincha murakkab va ziddiyatli shaxslarni tosh haykallar bilan abadiylashtirar ekan, ularning tanqidiy jihatlarini ongli ravishda yumshatadi.",
+      "exampleRu": "Монументализируя сложные и противоречивые исторические фигуры в камне, общества нередко сознательно сглаживают их спорные черты.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_025",
+      "lemma": "efsaneleştirmek",
+      "pos": "fiil",
+      "uz": "afsonalashtirmoq, mifologizatsiya qilmoq",
+      "ru": "мифологизировать, превращать в легенду",
+      "exampleTr": "Belgesiz kahramanlık anlatıları geçmişi efsaneleştirdikçe tarihçinin görevi, o parlak kabuğun altındaki somut neden-sonuç zincirini açığa çıkarmaktır.",
+      "exampleUz": "Hujjatsiz qahramonlik rivoyatlari o‘tmishni afsonalashtirgani sari tarixchining vazifasi o‘sha yaltiroq qobiq ostidagi aniq sabab-oqibat zanjirini ochib berishdir.",
+      "exampleRu": "По мере того как неподтверждённые героические сказания мифологизируют прошлое, задача историка — выявить под этой яркой оболочкой реальную цепочку причин и следствий.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_026",
+      "lemma": "mitoloji üretimi",
+      "pos": "tamlama",
+      "uz": "mif yaratish, tarixiy afsonalar ishlab chiqish",
+      "ru": "мифотворчество",
+      "exampleTr": "Kriz dönemlerinde yoğunlaşan siyasal mitoloji üretimi, karmaşık tarihsel süreçleri kolay tüketilir bir dost-düşman ikiliğine indirger.",
+      "exampleUz": "Inqiroz davrlarida kuchayadigan siyosiy mif yaratish murakkab tarixiy jarayonlarni oson hazm bo‘ladigan do‘st-dushman juftligiga qisqartiradi.",
+      "exampleRu": "Политическое мифотворчество, усиливающееся в кризисные эпохи, сводит сложные исторические процессы к удобной дихотомии «свои — чужие».",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_027",
+      "lemma": "icat edilmiş gelenek",
+      "pos": "tamlama",
+      "uz": "ixtiro qilingan an’ana (Erik Xobsbaum tushunchasi)",
+      "ru": "изобретённая традиция",
+      "exampleTr": "Çağdaş tarih kuramında kavramsallaştırılan icat edilmiş gelenek, aslında yakın dönemde kurgulanan törenlere kadim bir köken görüntüsü kazandırır.",
+      "exampleUz": "Zamonaviy tarix nazariyasida ishlab chiqilgan ixtiro qilingan an’ana aslida yaqin davrda tuzilgan marosimlarga qadimiy ildiz ko‘rinishini beradi.",
+      "exampleRu": "Концептуализированная в современной исторической теории «изобретённая традиция» придаёт обрядам, созданным в недавнее время, видимость древнего происхождения.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_028",
+      "lemma": "tarihsel arka plan",
+      "pos": "tamlama",
+      "uz": "tarixiy zamin, tarixiy fon",
+      "ru": "исторический фон, историческая подоплёка",
+      "exampleTr": "Antlaşma maddelerinin satır aralarındaki çekinceler ancak on dokuzuncu yüzyıl sonundaki diplomatik tarihsel arka plan bilindiğinde anlam kazanır.",
+      "exampleUz": "Shartnoma bandlari orasidagi ehtiyot shartlar faqat o‘n to‘qqizinchi asr oxiridagi diplomatik tarixiy zamin bilingandagina ma’no kasb etadi.",
+      "exampleRu": "Оговорки между строк статей договора обретают подлинный смысл лишь при знании дипломатического исторического фона конца девятнадцатого века.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_029",
+      "lemma": "tarihsel bağlam",
+      "pos": "tamlama",
+      "uz": "tarixiy kontekst",
+      "ru": "исторический контекст",
+      "exampleTr": "Bir mektuptaki tek bir cümleyi tarihsel bağlamından koparıp bugünkü bir tartışmaya kanıt göstermek, yöntemsel açıdan savunulamaz.",
+      "exampleUz": "Maktubdagi bitta jumlani tarixiy kontekstidan uzib olib bugungi bahsga dalil qilib ko‘rsatishni metodologik jihatdan oqlab bo‘lmaydi.",
+      "exampleRu": "Вырывать отдельную фразу из письма вне её исторического контекста и приводить её как аргумент в сегодняшнем споре методологически несостоятельно.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_030",
+      "lemma": "tarihsel öznellik",
+      "pos": "tamlama",
+      "uz": "tarixiy subyektivlik (tarixchining davri va qarashlarining talqinga ta’siri)",
+      "ru": "историческая субъективность",
+      "exampleTr": "Tarihçi belgeleri ne kadar nesnel taramaya çalışsa da soru seçimi ve kurgu aşamasında belirli bir tarihsel öznellikten büsbütün arınamaz.",
+      "exampleUz": "Tarixchi hujjatlarni qanchalik xolis o‘rganishga urinmasin, savol tanlash va kompozitsiya bosqichida muayyan tarixiy subyektivlikdan butunlay xoli bo‘lolmaydi.",
+      "exampleRu": "Как бы объективно историк ни работал с документами, на этапе постановки вопросов и построения повествования он не может полностью избавиться от исторической субъективности.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_031",
+      "lemma": "tarihsel kaynak eleştirisi",
+      "pos": "tamlama",
+      "uz": "tarixiy manbashunoslik tanqidi",
+      "ru": "критика исторических источников",
+      "exampleTr": "Arşivde bulunan her belge mutlak hakikat sayılmaz; önce kimin, hangi amaçla ve ne zaman kaleme aldığını sorgulayan tarihsel kaynak eleştirisinden geçirilir.",
+      "exampleUz": "Arxivdan topilgan har bir hujjat mutlaq haqiqat sanalmaydi; avval kim, qanday maqsadda va qachon yozganini tekshiruvchi tarixiy manba tanqididan o‘tkaziladi.",
+      "exampleRu": "Не каждый найденный в архиве документ считается абсолютной истиной; прежде он проходит критику исторических источников — кто, зачем и когда его составил.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_032",
+      "lemma": "dış tenkit",
+      "pos": "tamlama",
+      "uz": "tashqi tanqid (hujjat qog‘ozi, siyohi, muhri va haqiqiyligini tekshirish)",
+      "ru": "внешняя критика источника",
+      "exampleTr": "Dış tenkit aşamasında belgenin kâğıt filigranı, mürekkep bileşimi ve mühür kalıbı incelenerek sahtecilik olasılığı elenir.",
+      "exampleUz": "Tashqi tanqid bosqichida hujjatning qog‘oz suvbelgisi, siyoh tarkibi va muhr qolipi tekshirilib, qalbakilik ehtimoli istisno qilinadi.",
+      "exampleRu": "На этапе внешней критики изучаются водяные знаки бумаги, состав чернил и оттиск печати, чтобы исключить вероятность подделки.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_033",
+      "lemma": "iç tenkit",
+      "pos": "tamlama",
+      "uz": "ichki tanqid (hujjat mazmunining xolisligi va ichki izchilligini baholash)",
+      "ru": "внутренняя критика источника",
+      "exampleTr": "Özgünlüğü doğrulanan bir hatırat bile yazarının siyasal eğilimleri ve bellek yanılmaları bakımından mutlaka titiz bir iç tenkide tabi tutulur.",
+      "exampleUz": "Aslligi tasdiqlangan xotiranoma ham muallifning siyosiy moyilliklari va xotira xatolari jihatidan albatta sinchkov ichki tanqiddan o‘tkaziladi.",
+      "exampleRu": "Даже мемуары с подтверждённой подлинностью непременно подвергаются тщательной внутренней критике с учётом политических пристрастий автора и сбоев памяти.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_034",
+      "lemma": "arşiv belgesi",
+      "pos": "tamlama",
+      "uz": "arxiv hujjati",
+      "ru": "архивный документ",
+      "exampleTr": "Yüzyıl boyunca tasnif edilmeden bekleyen bir arşiv belgesi, bölgedeki ticaret loncalarının mali özerkliğini kanıtlayan ilk doğrudan delil oldu.",
+      "exampleUz": "Bir asr davomida tasniflanmay yotgan arxiv hujjati mintaqadagi savdo gildiyalarining moliyaviy muxtoriyatini tasdiqlovchi ilk bevosita dalil bo‘ldi.",
+      "exampleRu": "Архивный документ, пролежавший столетие без каталогизации, стал первым прямым доказательством финансовой автономии местных торговых гильдий.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_035",
+      "lemma": "arşiv taraması",
+      "pos": "tamlama",
+      "uz": "arxiv izlanishi, fondlarni ko‘zdan kechirish",
+      "ru": "архивный поиск, работа с архивными фондами",
+      "exampleTr": "Üç ayrı ülkede yürütülen kapsamlı arşiv taraması, diplomatik yazışmalar arasındaki kırk yıllık boşluğu nihayet doldurmayı başardı.",
+      "exampleUz": "Uch alohida mamlakatda olib borilgan keng qamrovli arxiv izlanishi diplomatik yozishmalar o‘rtasidagi qirq yillik bo‘shliqni nihoyat to‘ldirishga muvaffaq bo‘ldi.",
+      "exampleRu": "Масштабный архивный поиск, проведённый в трёх странах, наконец позволил заполнить сорокалетний пробел в дипломатической переписке.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_036",
+      "lemma": "tasnif etmek",
+      "pos": "fiil",
+      "uz": "tasniflamoq, fond va mavzular bo‘yicha tartibga solmoq",
+      "ru": "классифицировать, систематизировать (архивные дела)",
+      "exampleTr": "Uzmanlar, Osmanlı maliyesine ait binlerce dağınık kâğıdı tarih ve kalem dairesi esasına göre yeniden tasnif ederek araştırmacıların erişimine açtı.",
+      "exampleUz": "Mutaxassislar Usmonli moliyasiga oid minglab tarqoq qog‘ozlarni sana va devon bo‘linmasi asosida qayta tasniflab, tadqiqotchilar ixtiyoriga ochdi.",
+      "exampleRu": "Специалисты заново систематизировали тысячи разрозненных османских финансовых бумаг по датам и ведомствам и открыли их для исследователей.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_037",
+      "lemma": "fon",
+      "pos": "isim",
+      "uz": "arxiv fondi (bir muassasa yo shaxs faoliyatidan hosil bo‘lgan hujjatlar majmui)",
+      "ru": "архивный фонд",
+      "exampleTr": "Arşivcilikte köken ilkesi gereği farklı kurumlardan gelen evraklar birbirine karıştırılmaz; her kurumun kaydı kendi fonu içinde korunur.",
+      "exampleUz": "Arxivshunoslikda kelib chiqish tamoyiliga ko‘ra turli muassasalardan kelgan hujjatlar aralashtirilmaydi; har bir muassasaning yozuvlari o‘z fondi ichida saqlanadi.",
+      "exampleRu": "Согласно архивному принципу происхождения документы разных учреждений не смешиваются; материалы каждого ведомства хранятся в собственном фонде.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_038",
+      "lemma": "belge doğrulama",
+      "pos": "tamlama",
+      "uz": "hujjat haqiqiyligini tasdiqlash, verifikatsiya",
+      "ru": "верификация (подтверждение подлинности) документа",
+      "exampleTr": "Dijital ortama aktarılan tarihî kayıtların alıntılanmadan önce katalog numarası ve özgün görüntü üzerinden belge doğrulama işleminden geçmesi şarttır.",
+      "exampleUz": "Raqamli muhitga o‘tkazilgan tarixiy yozuvlar iqtibos qilinishidan oldin katalog raqami va asl tasvir orqali hujjat verifikatsiyasidan o‘tishi shart.",
+      "exampleRu": "Оцифрованные исторические записи перед цитированием обязательно должны проходить верификацию по каталожному номеру и оригинальному скану.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_039",
+      "lemma": "paleografya",
+      "pos": "isim",
+      "uz": "paleografiya (qadimiy yozuv turlari va xat uslublarini o‘rganuvchi fan)",
+      "ru": "палеография",
+      "exampleTr": "Siyakat ve divani gibi karmaşık hat türlerini çözebilmek, Osmanlı arşiv araştırmacısı için ileri düzey bir paleografya eğitimi gerektirir.",
+      "exampleUz": "Siyoqat va devoniy kabi murakkab xat turlarini o‘qiy olish Usmonli arxivi tadqiqotchisidan yuqori darajadagi paleografiya tayyorgarligini talab qiladi.",
+      "exampleRu": "Расшифровка таких сложных почерков, как сиякат и дивани, требует от исследователя османских архивов продвинутой палеографической подготовки.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_040",
+      "lemma": "diplomatik",
+      "pos": "isim",
+      "uz": "diplomatika (rasmiy tarixiy hujjatlarning shakli va tuzilishini o‘rganuvchi fan)",
+      "ru": "дипломатика",
+      "exampleTr": "Diplomatik bilimi sayesinde bir fermanın yalnızca metninden değil, tuğra yerleşiminden ve dua kalıplarından da hangi döneme ait olduğu anlaşılır.",
+      "exampleUz": "Diplomatika fani sharofati bilan farmonning faqat matnidan emas, balki tug‘ro joylashuvi va duo qoliplaridan ham qaysi davrga oidligi aniqlanadi.",
+      "exampleRu": "Благодаря дипломатике эпоху создания фирмана можно определить не только по тексту, но и по расположению тугры и формулам благопожелания.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_041",
+      "lemma": "epigrafi",
+      "pos": "isim",
+      "uz": "epigrafika (tosh, metall va me’moriy yodgorliklardagi bitiklarni o‘rganuvchi fan)",
+      "ru": "эпиграфика",
+      "exampleTr": "Çeşme ve cami kitabelerini çözümleyen epigrafi uzmanları, kentin kayıp mimarları ve hayırseverleri hakkında arşivlerde bulunmayan bilgilere ulaşır.",
+      "exampleUz": "Chashma va masjid bitiklarini o‘qiydigan epigrafika mutaxassislari shaharning unutilgan me’morlari va saxovatpeshalari haqida arxivlarda yo‘q ma’lumotlarga ega bo‘ladilar.",
+      "exampleRu": "Специалисты по эпиграфике, расшифровывающие надписи на фонтанах и мечетях, добывают сведения о забытых зодчих и меценатах, отсутствующие в архивах.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_042",
+      "lemma": "kronoloji",
+      "pos": "isim",
+      "uz": "xronologiya (voqealarning vaqt bo‘yicha tartibi va taqvim hisobi)",
+      "ru": "хронология",
+      "exampleTr": "Hicri, Rumi ve Miladi takvimler arasında doğru dönüşüm yapılmadığında arşiv metinlerindeki olayların kronolojisi kolayca birbirine karışabilir.",
+      "exampleUz": "Hijriy, Rumiy va Milodiy taqvimlar o‘rtasida to‘g‘ri o‘tkazma qilinmaganda, arxiv matnlaridagi voqealar xronologiyasi osonlik bilan chalkashib ketishi mumkin.",
+      "exampleRu": "Без точного пересчёта между хиджрийским, румийским и григорианским календарями хронология событий в архивных текстах легко путается.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_043",
+      "lemma": "vakanüvis",
+      "pos": "isim",
+      "uz": "voqeanavis (Usmonli saroyining rasmiy tarixchisi)",
+      "ru": "ваканювис (официальный османский придворный летописец)",
+      "exampleTr": "Resmî vakanüvislerin kaleme aldığı tarihler sarayın bakışını yansıttığından, tarihçiler bu metinleri dönemin yabancı elçi raporlarıyla karşılaştırarak okur.",
+      "exampleUz": "Rasmiy voqeanavislar bitgan tarixlar saroy nuqtayi nazarini aks ettirgani uchun tarixchilar bu matnlarni o‘sha davr xorijiy elchilari hisobotlari bilan qiyoslab o‘qiydilar.",
+      "exampleRu": "Поскольку хроники официальных ваканювисов отражают взгляд двора, историки читают их в сопоставлении с донесениями иностранных послов той эпохи.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_044",
+      "lemma": "vekayiname",
+      "pos": "isim",
+      "uz": "voqeanoma, solnoma",
+      "ru": "летопись, хроника событий",
+      "exampleTr": "On sekizinci yüzyılda tutulan bu vekayiname, yalnızca sefer tarihlerini değil, İstanbul'daki büyük yangınları ve buğday fiyatlarını da ayrıntısıyla kaydeder.",
+      "exampleUz": "O‘n sakkizinchi asrda yuritilgan bu voqeanoma faqat harbiy yurish sanalarini emas, balki Istanbuldagi katta yong‘inlar va bug‘doy narxlarini ham batafsil qayd etadi.",
+      "exampleRu": "Эта хроника восемнадцатого века подробно фиксирует не только даты походов, но и крупные пожары в Стамбуле, а также цены на пшеницу.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_045",
+      "lemma": "salname",
+      "pos": "isim",
+      "uz": "solnoma, viloyat yoki davlat yillik ma’lumotnomasi",
+      "ru": "сальнаме (османский ежегодник-справочник)",
+      "exampleTr": "Vilayet salnameleri, on dokuzuncu yüzyıl taşra kentlerindeki okul sayısından memur kadrolarına kadar paha biçilmez nicel veriler barındırır.",
+      "exampleUz": "Viloyat solnomalari o‘n to‘qqizinchi asr viloyat shaharlaridagi maktablar sonidan amaldorlar shtatigacha bebaho miqdoriy ma’lumotlarni o‘z ichiga oladi.",
+      "exampleRu": "Вилайетские сальнаме содержат бесценные количественные данные о провинциальных городах девятнадцатого века — от числа школ до состава чиновников.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_046",
+      "lemma": "ferman",
+      "pos": "isim",
+      "uz": "farmon (sultonning tug‘roli oliy buyrug‘i)",
+      "ru": "фирман (султанский указ)",
+      "exampleTr": "Padişahın tuğrasını taşıyan ferman, yerel kadıya ulaştığında mahkeme siciline eksiksiz kaydedilerek halkın önünde ilan edilirdi.",
+      "exampleUz": "Podshoh tug‘rosi tushirilgan farmon mahalliy qoziga yetib borgach, mahkama daftariga to‘liq ko‘chirilib xalq oldida e’lon qilinar edi.",
+      "exampleRu": "Когда фирман с султанской тугрой поступал к местному кадию, его полностью переписывали в судебный реестр и зачитывали перед народом.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_047",
+      "lemma": "berat",
+      "pos": "isim",
+      "uz": "barot (lavozim, imtiyoz yoki vakolat beruvchi podshoh yorlig‘i)",
+      "ru": "берат (султанская жалованная грамота о назначении или привилегии)",
+      "exampleTr": "Atama ve imtiyaz belgesi niteliğindeki berat, bir görevlinin yalnızca yetki sınırlarını değil, alacağı maaşın kaynağını da açıkça belirlerdi.",
+      "exampleUz": "Tayinlov va imtiyoz hujjati sanalgan barot amaldorning faqat vakolat chegaralarini emas, balki oladigan maoshi manbasini ham aniq belgilab berardi.",
+      "exampleRu": "Берат, служивший грамотой о назначении и привилегиях, чётко определял не только полномочия должностного лица, но и источник его жалованья.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_048",
+      "lemma": "tahrir defteri",
+      "pos": "tamlama",
+      "uz": "tahrir daftari (Usmonli aholi va soliq ro‘yxatga olish daftari)",
+      "ru": "тахрир-дефтер (османский налогово-податной и переписной реестр)",
+      "exampleTr": "Klasik döneme ait tahrir defterleri, bir sancağın köy nüfusunu, tarımsal üretim çeşitliliğini ve vergi yükünü yüzyıllar öncesinden izlemeye olanak tanır.",
+      "exampleUz": "Klassik davrga oid tahrir daftarlari sanjoqning qishloq aholisi, qishloq xo‘jaligi mahsulotlari xilma-xilligi va soliq yukini asrlar osha kuzatish imkonini beradi.",
+      "exampleRu": "Тахрир-дефтеры классического периода позволяют спустя столетия проследить сельское население санджака, структуру урожаев и налоговую нагрузку.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_049",
+      "lemma": "şeriyye sicili",
+      "pos": "tamlama",
+      "uz": "shar’iya sijili (qozixona hukmlari va kundalik bitimlar daftari)",
+      "ru": "шариатский сиджиль (судебный реестр кадия)",
+      "exampleTr": "Kadı mahkemelerinde tutulan şeriyye sicilleri, tereke kayıtları ve alacak davaları sayesinde Osmanlı kent yaşamının en canlı tanıkları arasında yer alır.",
+      "exampleUz": "Qozi mahkamalarida yuritilgan shar’iya sijillari meros ro‘yxatlari va qarz da’volari orqali Usmonli shahar hayotining eng jonli guvohlari sirasiga kiradi.",
+      "exampleRu": "Шариатские сиджили судов кадия благодаря описям имущества и долговым искам относятся к самым живым свидетельствам османской городской жизни.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_050",
+      "lemma": "mühimme defteri",
+      "pos": "tamlama",
+      "uz": "muhimma daftari (Devoni Humoyunning eng muhim davlat qarorlari daftari)",
+      "ru": "мюхимме-дефтер (реестр важнейших постановлений Дивана)",
+      "exampleTr": "Divan-ı Hümayun kararlarının özetlendiği mühimme defterleri, merkez ile taşra arasındaki siyasal ve askerî iletişimin nabzını tutar.",
+      "exampleUz": "Devoni Humoyun qarorlari jamlangan muhimma daftarlari markaz bilan viloyatlar o‘rtasidagi siyosiy va harbiy aloqa pulsini yaqqol ko‘rsatadi.",
+      "exampleRu": "Реестры мюхимме-дефтер, в которых сводились решения Имперского Дивана, отражают пульс политического и военного взаимодействия центра с провинцией.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_051",
+      "lemma": "vakfiye",
+      "pos": "isim",
+      "uz": "vaqfnoma (vaqf mulki va uning boshqaruv shartlarini belgilovchi hujjat)",
+      "ru": "вакфие (учредительная грамота вакфа)",
+      "exampleTr": "Külliyenin vakfiyesi, imarette günlük pişirilecek çorbanın malzemesinden kütüphane hafızıkütübünün maaşına kadar ince kurallar içerir.",
+      "exampleUz": "Majmuaning vaqfnomasi imoratda har kuni pishiriladigan sho‘rva masallig‘idan tortib kutubxonachi maoshigacha nozik qoidalarni o‘z ichiga oladi.",
+      "exampleRu": "Учредительная грамота вакфа комплекса содержит детальные предписания — от состава ежедневного супа в богадельне до жалованья хранителя библиотеки.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_052",
+      "lemma": "sefaretname",
+      "pos": "isim",
+      "uz": "saforatnoma (xorijiy davlatga yuborilgan elchining hisobot-sayohatnomasi)",
+      "ru": "сефаретнаме (дипломатический отчёт-записки османского посла)",
+      "exampleTr": "Yirmisekiz Çelebi Mehmed Efendi'nin Paris sefaretnamesi, Osmanlı aydınlarının Avrupa kurumlarıyla kurduğu ilk sistemli gözlem penceresi olarak değerlendirilir.",
+      "exampleUz": "Yirmisekiz Chalabiy Mehmed Afandining Parij saforatnomasi Usmonli ziyolilarining Yevropa muassasalarini ilk tizimli kuzatish oynasi sifatida baholanadi.",
+      "exampleRu": "Парижское сефаретнаме Йирмисекиза Челеби Мехмед-эфенди расценивается как первое системное окно османской интеллигенции в мир европейских институтов.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_053",
+      "lemma": "seyahatname",
+      "pos": "isim",
+      "uz": "sayohatnoma",
+      "ru": "путевые записки, книга путешествий",
+      "exampleTr": "Evliya Çelebi'nin on ciltlik seyahatnamesi, yer yer abartılı anlatımına rağmen on yedinci yüzyıl Anadolu ve Balkan kentlerinin eşsiz bir panoramasını sunar.",
+      "exampleUz": "Avliyo Chalabiyning o‘n jildlik sayohatnomasi ayrim o‘rinlarda mubolag‘ali bo‘lishiga qaramay, o‘n yettinchi asr Anadolu va Bolqon shaharlarining betakror manzarasini taqdim etadi.",
+      "exampleRu": "Десятитомная книга путешествий Эвлии Челеби, несмотря на местами преувеличенный слог, даёт неповторимую панораму городов Анатолии и Балкан семнадцатого века.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_054",
+      "lemma": "el yazması",
+      "pos": "tamlama",
+      "uz": "qo‘lyozma asar",
+      "ru": "рукопись, манускрипт",
+      "exampleTr": "Süleymaniye Kütüphanesindeki nadir el yazması, nem ve ışık dengesini koruyan iklimlendirilmiş depolarda dijitalleştirilerek okura sunuluyor.",
+      "exampleUz": "Sulaymoniya kutubxonasidagi nodir qo‘lyozma namlik va yorug‘lik muvozanatini saqlaydigan iqlimlashtirilgan xonalarda raqamlashtirilib o‘quvchilarga taqdim etilmoqda.",
+      "exampleRu": "Редкая рукопись из библиотеки Сулеймание хранится в климатических хранилищах с контролем влажности и света и предоставляется читателям в оцифрованном виде.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_055",
+      "lemma": "nüsha",
+      "pos": "isim",
+      "uz": "nusxa (qo‘lyozma yoki bosma asarning alohida varianti)",
+      "ru": "список, экземпляр (рукописи или издания)",
+      "exampleTr": "Müellifin sağlığında bizzat kontrol ettiği müellif hattı nüsha, sonraki yüzyıllarda istinsah edilen kopyalar arasında en güvenilir referans sayılır.",
+      "exampleUz": "Muallif hayotligida shaxsan tekshirgan dastxat nusxa keyingi asrlarda ko‘chirilgan nusxalar orasida eng ishonchli tayanch hisoblanadi.",
+      "exampleRu": "Авторский список, проверенный самим сочинителем при жизни, считается наиболее надёжным ориентиром среди копий, переписанных в последующие века.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_056",
+      "lemma": "nüsha farkı",
+      "pos": "tamlama",
+      "uz": "nusxalararo farq (turli qo‘lyozmalardagi matn tafovuti)",
+      "ru": "разночтение между списками",
+      "exampleTr": "Filolog, beş ayrı kütüphaneden derlediği kopyalardaki her nüsha farkını dipnotlarda göstererek metnin zaman içindeki dönüşümünü belgeledi.",
+      "exampleUz": "Filolog beshta alohida kutubxonadan to‘plagan nusxalardagi har bir matn tafovutini hoshiyalarda ko‘rsatib, matnning vaqt o‘tishi bilan o‘zgarishini hujjatlashtirdi.",
+      "exampleRu": "Филолог зафиксировал в сносках каждое разночтение из списков пяти библиотек, задокументировав эволюцию текста во времени.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_057",
+      "lemma": "derkenar",
+      "pos": "isim",
+      "uz": "hujjat chetiga yozilgan izoh, hoshiyadagi rasmiy qayd",
+      "ru": "маргиналия, помета на полях документа",
+      "exampleTr": "Arzuhalin sol kenarına maliye kalemince düşülen kısa derkenar, dilekçenin hangi gerekçeyle reddedildiğini tek satırda aydınlatıyordu.",
+      "exampleUz": "Arizaning chap chetiga moliya devoni tomonidan tushirilgan qisqa hoshiya qaydi iltimosnoma qaysi asos bilan rad etilganini bir satrda ochib berardi.",
+      "exampleRu": "Краткая помета финансовой канцелярии на левом поле прошения в одной строке проясняла причину отказа.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_058",
+      "lemma": "haşiye",
+      "pos": "isim",
+      "uz": "hoshiya (asosiy matn yoki sharhga yozilgan qo‘shimcha ilmiy izoh)",
+      "ru": "глосса, субкомментарий на полях",
+      "exampleTr": "Medrese müderrislerinin klasik şerhler üzerine düştüğü haşiyeler, dönemin entelektüel tartışma geleneğinin sanılandan çok daha dinamik olduğunu gösterir.",
+      "exampleUz": "Madrasa mudarrislarining mumtoz sharhlar ustiga bitgan hoshiyalari o‘sha davr intellektual munozara an’anasi o‘ylanganidan ancha jo‘shqin bo‘lganini ko‘rsatadi.",
+      "exampleRu": "Субкомментарии преподавателей медресе к классическим толкованиям показывают, что интеллектуальные дискуссии эпохи были гораздо живее, чем принято считать.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_059",
+      "lemma": "mühürlemek",
+      "pos": "fiil",
+      "uz": "muhrlamoq, rasmiy muhr bilan tasdiqlamoq",
+      "ru": "скреплять печатью, опечатывать",
+      "exampleTr": "Kadı, tanıkların ifadelerini sicile geçirdikten sonra hukuki geçerlilik kazandırmak üzere belgeyi şahsi mührüyle resmen mühürledi.",
+      "exampleUz": "Qozi guvohlarning ko‘rsatmalarini daftarga tushirgach, huquqiy kuch berish maqsadida hujjatni shaxsiy muhri bilan rasman muhrladi.",
+      "exampleRu": "Записав показания свидетелей в реестр, кадий официально скрепил документ личной печатью, придав ему юридическую силу.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_060",
+      "lemma": "çeviri yazı",
+      "pos": "tamlama",
+      "uz": "transkripsiya / transliteratsiya (eski yozuvdagi matnni lotin alifbosiga o‘girish)",
+      "ru": "транскрипция, транслитерация (старописьменного текста)",
+      "exampleTr": "Bilimsel bir çeviri yazı çalışmasında her harfin ses değeri tutarlı işaretlerle gösterilir ve metnin özgün imlasına keyfî müdahale yapılmaz.",
+      "exampleUz": "Ilmiy transkripsiya ishida har bir harfning tovush qiymati izchil belgilar bilan ko‘rsatiladi hamda matnning asl imlosiga o‘zboshimchalik bilan aralashilmaydi.",
+      "exampleRu": "В научной транслитерации звуковое значение каждой буквы передаётся последовательной системой знаков без произвольного вмешательства в орфографию оригинала.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_061",
+      "lemma": "tıpkıbasım",
+      "pos": "isim",
+      "uz": "faksimile nashr (qadimiy asarning aynan fotokopiya nashri)",
+      "ru": "факсимильное издание",
+      "exampleTr": "Yayınevi, eserin çeviri yazısının sonuna el yazmasının yüksek çözünürlüklü tıpkıbasımını da ekleyerek okurun okumaları denetlemesini sağladı.",
+      "exampleUz": "Nashriyot asarning transkripsiyasi oxiriga qo‘lyozmaning yuqori sifatli faksimile nashrini ham ilova qilib, o‘quvchiga o‘qishlarni tekshirish imkonini berdi.",
+      "exampleRu": "Издательство приложило к транслитерации высококачественное факсимильное издание рукописи, позволив читателю самостоятельно проверять прочтения.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_062",
+      "lemma": "tenkitli neşir",
+      "pos": "tamlama",
+      "uz": "tanqidiy matn nashri (barcha nusxalar qiyoslanib tayyorlangan akademik nashr)",
+      "ru": "критическое издание текста",
+      "exampleTr": "Sekiz yıl süren karşılaştırmalı inceleme sonunda hazırlanan tenkitli neşir, şairin divanına sonradan sızmış yakıştırma beyitleri ayıkladı.",
+      "exampleUz": "Sakkiz yil davom etgan qiyosiy tadqiqot yakunida tayyorlangan tanqidiy matn nashri shoir devoniga keyinchalik kirib qolgan begona baytlarni saralab chiqdi.",
+      "exampleRu": "Критическое издание, подготовленное после восьми лет сличительной работы, очистило диван поэта от позднейших приписанных ему бейтов.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_063",
+      "lemma": "kaynakça taraması",
+      "pos": "tamlama",
+      "uz": "bibliografik izlanish, manbalar ro‘yxatini tizimli ko‘rib chiqish",
+      "ru": "библиографический поиск",
+      "exampleTr": "Arşive girmeden önce yapılan sistemli kaynakça taraması, daha önce yayımlanmış belgelerin yeniden keşfedilmesi gibi zaman kayıplarını önler.",
+      "exampleUz": "Arxivga kirishdan oldin o‘tkazilgan tizimli bibliografik izlanish ilgari e’lon qilingan hujjatlarni qaytadan kashf etish kabi vaqt yo‘qotishlarining oldini oladi.",
+      "exampleRu": "Систематический библиографический поиск до начала работы в архиве предотвращает потерю времени на повторное открытие уже опубликованных документов.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_064",
+      "lemma": "gün yüzüne çıkarmak",
+      "pos": "deyim",
+      "uz": "yuzaga chiqarmoq, unutilgan hujjat yo haqiqatni kashf etib ommalashtirmoq",
+      "ru": "извлечь на свет, открыть миру (забытое)",
+      "exampleTr": "Genç araştırmacı, taşra müzesinin deposunda unutulmuş mektupları gün yüzüne çıkararak dönemin edebiyat tarihine yeni bir sayfa ekledi.",
+      "exampleUz": "Yosh tadqiqotchi viloyat muzeyi omborida unutilib yotgan maktublarni yuzaga chiqarib, o‘sha davr adabiyot tarixiga yangi sahifa qo‘shdi.",
+      "exampleRu": "Молодой исследователь извлёк на свет забытые в запасниках провинциального музея письма и добавил новую страницу в историю литературы той эпохи.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_065",
+      "lemma": "tozlu raflarda kalmak",
+      "pos": "deyim",
+      "uz": "chang bosgan javonlarda qolib ketmoq, e’tibordan chetda unutilmoq",
+      "ru": "пылиться на полках, остаться в забвении",
+      "exampleTr": "Dijital erişim projeleri sayesinde on yıllardır tozlu raflarda kalan yerel gazeteler, bugün dünyanın dört bir yanındaki tarihçilere ulaşıyor.",
+      "exampleUz": "Raqamli kirish loyihalari tufayli o‘nlab yillar chang bosgan javonlarda qolib ketgan mahalliy gazetalar bugun dunyoning to‘rt burchagidagi tarixchilarga yetib bormoqda.",
+      "exampleRu": "Благодаря проектам оцифровки местные газеты, десятилетиями пылившиеся на полках, сегодня стали доступны историкам по всему миру.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_066",
+      "lemma": "tarihe mal olmak",
+      "pos": "deyim",
+      "uz": "tarix mulkiga aylanmoq, umumxalq va tarixiy meros bo‘lib qolmoq",
+      "ru": "войти в историю, стать достоянием истории",
+      "exampleTr": "Artık kişisel mülkiyetin sınırlarını aşarak tarihe mal olmuş yazışmaların kamusal arşivlere bağışlanması, bilim dünyası adına büyük bir sorumluluktur.",
+      "exampleUz": "Endi shaxsiy mulk doirasidan chiqib tarix mulkiga aylangan yozishmalarni ommaviy arxivlarga hadya qilish ilm ahli oldidagi ulkan mas’uliyatdir.",
+      "exampleRu": "Передача в публичные архивы переписки, переросшей рамки частной собственности и ставшей достоянием истории, является высокой ответственностью перед наукой.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_067",
+      "lemma": "tarihe not düşmek",
+      "pos": "deyim",
+      "uz": "tarix sahifasiga muhrlamoq, kelajak avlodlar uchun qayd qilib qoldirmoq",
+      "ru": "оставить запись для истории, запечатлеть для потомков",
+      "exampleTr": "Arşiv denemesi yazarı, kendi kuşağının sessiz tanıklıklarını gelecek nesillere aktarmak ve tarihe not düşmek amacıyla bu günceleri yayımladı.",
+      "exampleUz": "Arxiv ocherki muallifi o‘z avlodining jimjit guvohliklarini kelgusi nasllarga yetkazish va tarixga muhrlash maqsadida ushbu kundaliklarni chop ettirdi.",
+      "exampleRu": "Автор архивного очерка опубликовал эти дневники, чтобы передать будущим поколениям тихие свидетельства своего времени и оставить запись для истории.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_068",
+      "lemma": "izini sürmek",
+      "pos": "deyim",
+      "uz": "izidan bormoq, tarixiy manbalarda sinchkovlik bilan qidirib topmoq",
+      "ru": "идти по следу, прослеживать",
+      "exampleTr": "Yazar, bir aile fotoğrafının arkasındaki silik mührün izini sürerek üç kıtaya dağılmış bir ticaret ağının hikâyesini ortaya çıkardı.",
+      "exampleUz": "Muallif oilaviy surat orqasidagi xira muhr izidan borib, uch qit’aga yoyilgan savdo tarmog‘ining tarixini qayta tikladi.",
+      "exampleRu": "Идя по следу выцветшего штампа на обороте семейной фотографии, автор восстановил историю торговой сети, раскинувшейся на три континента.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_069",
+      "lemma": "kuşaktan kuşağa aktarmak",
+      "pos": "ifade",
+      "uz": "avloddan avlodga yetkazmoq",
+      "ru": "передавать из поколения в поколение",
+      "exampleTr": "Yazılı kayıtların yokluğunda yerel destanlar ve zanaat sırları, sözlü gelenek aracılığıyla yüzyıllar boyunca kuşaktan kuşağa aktarılmıştır.",
+      "exampleUz": "Yozma qaydlar bo‘lmagan sharoitda mahalliy dostonlar va hunarmandchilik sirlari og‘zaki an’ana orqali asrlar davomida avloddan avlodga yetkazilgan.",
+      "exampleRu": "В отсутствие письменных источников местные эпосы и секреты ремёсел веками передавались из поколения в поколение через устную традицию.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_070",
+      "lemma": "kültürel tortu",
+      "pos": "tamlama",
+      "uz": "madaniy qatlam/cho‘kindi (o‘tmish davrlardan bugungacha saqlanib qolgan izlar)",
+      "ru": "культурное напластование, осадок эпох",
+      "exampleTr": "Eski bir ticaret kentinin mutfağında, dilinde ve bayramlarında farklı uygarlıkların bıraktığı zengin bir kültürel tortu hissedilir.",
+      "exampleUz": "Qadimiy savdo shahrining oshxonasi, tili va bayramlarida turli tamaddunlar qoldirgan boy madaniy qatlam yaqqol seziladi.",
+      "exampleRu": "В кухне, языке и праздниках старинного торгового города ощущается богатое культурное напластование, оставленное разными цивилизациями.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_071",
+      "lemma": "tarihsel süreklilik",
+      "pos": "tamlama",
+      "uz": "tarixiy uzviylik, davomiylik",
+      "ru": "историческая преемственность",
+      "exampleTr": "Siyasal rejimler köklü biçimde değişse de bürokratik yazışma kalıplarında ve vergi alışkanlıklarında şaşırtıcı bir tarihsel süreklilik gözlemlenir.",
+      "exampleUz": "Siyosiy tuzumlar tubdan o‘zgarsa ham, byurokratik yozishma qoliplari va soliq odatlarida hayratlanarli tarixiy uzviylik kuzatiladi.",
+      "exampleRu": "Даже при коренной смене политических режимов в канцелярских формулах и налоговых практиках сохраняется поразительная историческая преемственность.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_072",
+      "lemma": "dönem tanıklığı",
+      "pos": "tamlama",
+      "uz": "davr guvohligi (o‘z zamonasi voqealarini bevosita aks ettiruvchi yozuv)",
+      "ru": "свидетельство эпохи",
+      "exampleTr": "Bir taşra hekiminin 1918 yılına ait salgın notları, istatistiklerin soğuk dilini aşan sarsıcı bir dönem tanıklığı niteliği taşıyor.",
+      "exampleUz": "Viloyat shifokorining 1918-yilgi epidemiya qaydnomalari statistikaning sovuq tilidan ustun turuvchi larzaga soluvchi davr guvohligi xususiyatiga ega.",
+      "exampleRu": "Заметки провинциального врача об эпидемии 1918 года представляют собой потрясающее свидетельство эпохи, превосходящее сухой язык статистики.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_073",
+      "lemma": "arşiv sessizliği",
+      "pos": "tamlama",
+      "uz": "arxiv sukunati (hujjatlarda ataylab yo tasodifan qayd etilmay qolgan bo‘shliqlar)",
+      "ru": "архивное молчание (лакуны и умолчания в архивах)",
+      "exampleTr": "Modern tarihçi yalnızca belgelerin söylediklerine değil, iktidar ilişkileri nedeniyle kayda geçirilmeyen derin arşiv sessizliğine de kulak kesilir.",
+      "exampleUz": "Zamonaviy tarixchi faqat hujjatlar aytgan so‘zlarga emas, balki hokimiyat munosabatlari tufayli qayd etilmay qolgan chuqur arxiv sukunatiga ham quloq tutadi.",
+      "exampleRu": "Современный историк прислушивается не только к тому, что говорят документы, но и к глубокому архивному молчанию вокруг не зафиксированных властью сюжетов.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_074",
+      "lemma": "yeniden inşa etmek",
+      "pos": "fiil",
+      "uz": "qayta tiklamoq, rekonstruksiya qilmoq (o‘tmish manzarasini manbalar asosida)",
+      "ru": "реконструировать, воссоздавать",
+      "exampleTr": "Yazar, dağınık gümrük defterleri ile gemi jurnallerini birleştirerek on dokuzuncu yüzyıl İzmir limanının gündelik hareketliliğini başarıyla yeniden inşa etti.",
+      "exampleUz": "Muallif tarqoq bojxona daftarlari bilan kema jurnallarini birlashtirib, o‘n to‘qqizinchi asr Izmir portining kundalik jo‘shqinligini muvaffaqiyatli qayta tikladi.",
+      "exampleRu": "Объединив разрозненные таможенные книги и судовые журналы, автор успешно реконструировал повседневную жизнь измирского порта девятнадцатого века.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    },
+    {
+      "id": "vb_tr_c2_22_075",
+      "lemma": "teleolojik okuma",
+      "pos": "tamlama",
+      "uz": "teleologik talqin (tarixni oldindan belgilangan yakuniy maqsad tomon harakatdek o‘qish)",
+      "ru": "телеологическое прочтение (истории)",
+      "exampleTr": "Tarihi bugünkü sonucun kaçınılmaz hazırlığı gibi gören teleolojik okuma, geçmiş aktörlerin önündeki alternatif yolları ve belirsizlikleri siler.",
+      "exampleUz": "Tarixni bugungi natijaning muqarrar tayyorgarligi sifatida ko‘radigan teleologik talqin o‘tmish ishtirokchilari oldidagi muqobil yo‘llar va noaniqliklarni o‘chiradi.",
+      "exampleRu": "Телеологическое прочтение, видящее в истории неизбежную подготовку к сегодняшнему итогу, стирает альтернативы и неопределённости, стоявшие перед людьми прошлого.",
+      "topic": "Tarixshunoslik, madaniy xotira va arxiv ocherklarini o‘qish (600+ so‘z)",
+      "cefrLevel": "C2"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "fc_tr_c2_22_1",
+      "front": "Tarih yazımı",
+      "ipa": "[ta-RİH ya-zı-mı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Tarixshunoslik, istoriografiya (tarixni tadqiq etish va yozish metodologiyasi hamda an’analari)",
+      "backRu": "Историография (методология и традиция исторического описания)",
+      "example": "Çağdaş tarih yazımı, yalnızca siyasi olayları sıralamak yerine toplumsal yapıları ve bellek katmanlarını çözümler.",
+      "exampleUz": "Zamonaviy tarixshunoslik faqat siyosiy voqealarni sanash o‘rniga ijtimoiy tuzilmalar va xotira qatlamlarini tahlil qiladi.",
+      "exampleRu": "Современная историография анализирует социальные структуры и пласты памяти, а не просто перечисляет политические события."
+    },
+    {
+      "id": "fc_tr_c2_22_2",
+      "front": "Anakronizm",
+      "ipa": "[a-nak-ro-NİZM]",
+      "partOfSpeech": "isim",
+      "backUz": "Anaxronizm (bir davrga xos bo‘lmagan tushuncha, narsa yo qarashni o‘sha davrga ko‘chirish xatosi)",
+      "backRu": "Анахронизм (перенесение понятий или реалий одной эпохи в другую)",
+      "example": "On yedinci yüzyıl sefaretnamesini modern diplomasi hukukunun ölçütleriyle yargılamak açık bir anakronizm hatasıdır.",
+      "exampleUz": "XVII asr saforatnomasini zamonaviy diplomatiya huquqi mezonlari bilan baholash ochiq anaxronizm xatosidir.",
+      "exampleRu": "Судить о посольском отчёте XVII века мерками современного дипломатического права — явный анахронизм."
+    },
+    {
+      "id": "fc_tr_c2_22_3",
+      "front": "Bellek mekânı",
+      "ipa": "[bel-LEK me-ka:-nı]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Xotira makoni (jamoaviy madaniy xotira jamlangan tarixiy maydon, bino, yodgorlik yoki ramz)",
+      "backRu": "Место памяти (символическое пространство коллективной культурной памяти)",
+      "example": "Tarihî kervansaray, vakfiye kayıtları ve kent arşiviyle birlikte sergilendiğinde yaşayan bir bellek mekânına dönüşür.",
+      "exampleUz": "Tarixiy karvonsaroy vaqfnoma qaydlari va shahar arxivi bilan birga namoyish etilganda tirik xotira makoniga aylanadi.",
+      "exampleRu": "Исторический караван-сарай, представленный вместе с вакфными записями и архивом, превращается в живое место памяти."
+    },
+    {
+      "id": "fc_tr_c2_22_4",
+      "front": "İcat edilmiş gelenek",
+      "ipa": "[i:-CAT e-dil-miş ge-le-nek]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Ixtiro qilingan an’ana (aslida yaqin davrda yaratilib, qadimiy merosdek taqdim etiladigan odat)",
+      "backRu": "Изобретённая традиция (недавняя практика, подаваемая как древний обычай)",
+      "example": "Arşiv belgeleri incelendiğinde «yüzyıllık tören» diye tanıtılan birçok uygulamanın aslında icat edilmiş gelenek olduğu anlaşılır.",
+      "exampleUz": "Arxiv hujjatlari tekshirilganda «asrlar osha kelayotgan marosim» deb tanishtirilgan ko‘plab odatlar aslida ixtiro qilingan an’ana ekani ma’lum bo‘ladi.",
+      "exampleRu": "Архивная проверка нередко показывает, что многие «вековые церемонии» на деле являются изобретёнными традициями."
+    },
+    {
+      "id": "fc_tr_c2_22_5",
+      "front": "Arşiv sessizliği",
+      "ipa": "[ar-ŞİV ses-siz-li-i]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Arxiv sukunati (hujjatlarda qayd etilmay qolgan qatlamlar, ovozlar va tarixiy bo‘shliqlar)",
+      "backRu": "Архивное молчание (умолчания и пробелы в документальном корпусе)",
+      "example": "Mikro tarih ve sözlü tarih yöntemleri, resmî belgelerin ardındaki arşiv sessizliğini görünür kılmaya yardımcı olur.",
+      "exampleUz": "Mikrotarix va og‘zaki tarix usullari rasmiy hujjatlar ortidagi arxiv sukunatini ko‘rinadigan qilishga yordam beradi.",
+      "exampleRu": "Методы микроистории и устной истории помогают сделать видимым архивное молчание за официальными делами."
+    },
+    {
+      "id": "fc_tr_c2_22_6",
+      "front": "Şeriyye sicili",
+      "ipa": "[şe-riy-YE si-ci-li]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Shar’iya sijili (qozixona hukmlari, meros, oldi-sotdi va kundalik shahar hayoti qayd etilgan daftar)",
+      "backRu": "Шариатский сиджиль (реестр кадийского суда и повседневных сделок)",
+      "example": "On sekizinci yüzyıl şeriyye sicilleri, kentteki esnaf davalarını ve gündelik ticaret ilişkilerini eşsiz bir ayrıntıyla belgeler.",
+      "exampleUz": "XVIII asr shar’iya sijillari shahardagi hunarmandlar nizolari va kundalik savdo munosabatlarini betakror tafsilot bilan hujjatlashtiradi.",
+      "exampleRu": "Кадийские сиджили XVIII века с уникальной детальностью фиксируют ремесленные тяжбы и повседневную торговлю."
+    },
+    {
+      "id": "fc_tr_c2_22_7",
+      "front": "Tenkitli neşir",
+      "ipa": "[ten-kit-Lİ ne-şir]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Tanqidiy matn nashri (barcha qo‘lyozma nusxalari qiyoslanib, `nüsha farkı` ko‘rsatilgan ilmiy nashr)",
+      "backRu": "Критическое издание текста (научное издание со сверкой всех списков и разночтений)",
+      "example": "Dört farklı yazma nüsha karşılaştırılarak hazırlanan tenkitli neşir, önceki basımlardaki ciddi metin kopukluklarını giderdi.",
+      "exampleUz": "To‘rtta alohida qo‘lyozma nusxasini qiyoslab tayyorlangan tanqidiy nashr avvalgi bosmalardagi jiddiy matn uzilishlarini bartaraf etdi.",
+      "exampleRu": "Критическое издание, подготовленное по четырём рукописным спискам, устранило серьёзные лакуны прежних публикаций."
+    },
+    {
+      "id": "fc_tr_c2_22_8",
+      "front": "Teleolojik okuma",
+      "ipa": "[te-le-o-lo-JİK o-ku-ma]",
+      "partOfSpeech": "tamlama",
+      "backUz": "Teleologik talqin (tarixni oldindan belgilangan yagona yakuniy maqsad sari muqarrar harakatdek o‘qish)",
+      "backRu": "Телеологическое прочтение (интерпретация истории как предопределённого движения к сегодняшнему итогу)",
+      "example": "Teleolojik okuma, geçmiş dönem aktörlerinin yaşadığı belirsizlikleri ve gerçekleşmemiş seçenekleri görünmez hâle getirir.",
+      "exampleUz": "Teleologik talqin o‘tmish davr ishtirokchilari boshdan kechirgan noaniqliklar va ro‘yobga chiqmagan muqobillarni ko‘rinmas qilib qo‘yadi.",
+      "exampleRu": "Телеологическое прочтение делает невидимыми неопределённость эпохи и нереализованные исторические альтернативы."
+    }
+  ],
+  "masteryQuestions": [
+    {
+      "id": "q_tr_c2_22_m1",
+      "skillDomain": "reading",
+      "questionType": "conversation_completion",
+      "dialogueContext": [
+        "Doktora Öğrencisi: Hocam, kütüphanede bulduğum tek bir el yazması vekayinameyi günümüz Türkçesine aktarıp doğrudan yayımlamayı düşünüyorum; başka kütüphanelerdeki nüshalara bakmaya ve kâğıt-mühür incelemesi yapmaya gerek var mı?",
+        "Danışman Profesör: ___"
+      ],
+      "difficulty": "hard",
+      "text": "Faqat bitta qo‘lyozma nusxasini tashqi tekshiruvsiz va boshqa nusxalar bilan qiyoslamasdan chop etmoqchi bo‘lgan doktorantga ilmiy rahbar sifatida eng to‘g‘ri C2 ko‘rsatmani tanlang:",
+      "textRu": "Выберите наиболее точное научное указание уровня C2 докторанту, собирающемуся издать хронику по одной рукописи без внешней проверки и сверки списков:",
+      "options": [
+        "Tek nüshaya dayalı acele bir çeviri yazı akademik standartları karşılamaz. Önce paleografya ve diplomatik ölçütleriyle dış tenkit ve iç tenkit yapmalı, ardından diğer yazmalardaki nüsha farklarını ve haşiyeleri karşılaştırarak tıpkıbasım destekli bir tenkitli neşir hazırlamalısın.",
+        "Tek bir yazma nüsha bulduysan dış tenkit yapmaya hiç gerek yoktur; metni bugünün siyasal kavramlarıyla yeniden yazarak okura daha akıcı bir anlatı sunabilirsin.",
+        "Vekayinameler resmî tarih metinleri olduğu için iç tenkit gerektirmez; sadece tarih sırasını koruman yeterlidir.",
+        "Nüsha farkları okurun dikkatini dağıttığı için haşiyeleri ve derkenarları tamamen silip en kısa metni yayımlamak en bilimsel yöntemdir."
+      ],
+      "correctIndex": 0,
+      "explanation": "1-variant akademik matnshunoslikning barcha talablarini qamraydi: `dış tenkit` (`paleografya`, `diplomatik`), `iç tenkit`, barcha nusxalardagi `nüsha farkı` va `haşiye`larni solishtirish hamda `tıpkıbasım` ilovali `tenkitli neşir`.",
+      "explanationRu": "1-й вариант охватывает все стандарты текстологии и источниковедения: `dış tenkit`, `iç tenkit`, сверку `nüsha farkı` и `haşiye`, а также подготовку `tenkitli neşir` с факсимиле.",
+      "explanations": [
+        "To‘g‘ri! Manbashunoslik va tanqidiy nashr metodologiyasi mukammal bayon qilingan.",
+        "Bugungi siyosiy tushunchalar bilan qayta yozish to‘g‘ridan-to‘g‘ri `anakronizm`ga olib keladi.",
+        "Aynan rasmiy `vekayiname`lar kurumsal qarashni tashigani uchun jiddiy `iç tenkit` talab qiladi.",
+        "`Haşiye` va `derkenar`larni o‘chirish qimmatli davr guvohligini yo‘qotadi va tanqidiy nashr tamoyilini buzadi."
+      ]
+    },
+    {
+      "id": "q_tr_c2_22_m2",
+      "skillDomain": "reading",
+      "questionType": "word_match",
+      "difficulty": "hard",
+      "text": "Usmonli–turkiy arxivshunoslikning to‘rtta asosiy hujjat turini ularning aniq mazmuniy vazifasi bilan juftlang:",
+      "textRu": "Сопоставьте четыре основных типа османско-тюркских архивных документов с их точным функциональным назначением:",
+      "matchPairs": [
+        {
+          "id": "p1",
+          "left": "mühimme defteri",
+          "right": "Devoni Humoyunning eng muhim davlat va boshqaruv qarorlari qayd etilgan markaziy daftar"
+        },
+        {
+          "id": "p2",
+          "left": "şeriyye sicili",
+          "right": "Qozixona mahkamasi hukmlari, meros, nikoh va shahar aholisining kundalik bitimlari daftari"
+        },
+        {
+          "id": "p3",
+          "left": "tahrir defteri",
+          "right": "Viloyatlardagi soliq to‘lovchilar, aholi va yer-mulk daromadlari ro‘yxatga olingan moliya daftari"
+        },
+        {
+          "id": "p4",
+          "left": "vakfiye",
+          "right": "Xayriya vaqf mulkining chegaralari, daromad manbalari va boshqaruv shartlarini belgilovchi hujjat"
+        }
+      ],
+      "explanation": "Har to‘rtala asosiy arxiv manbasi (`mühimme defteri`, `şeriyye sicili`, `tahrir defteri`, `vakfiye`) o‘z aniq tarixiy vazifasi bilan to‘g‘ri juftlandi.",
+      "explanationRu": "Все четыре типа архивных источников точно соотнесены со своими историческими функциями."
+    },
+    {
+      "id": "q_tr_c2_22_m3",
+      "skillDomain": "reading",
+      "questionType": "multiple_choice",
+      "difficulty": "hard",
+      "text": "Quyidagi tarixiy izohlar orasidan qaysi birida bir vaqtning o‘zida ham `anakronizm`, ham `teleolojik okuma` xatosi sodir etilgan?",
+      "textRu": "В каком из приведённых исторических суждений одновременно допущены ошибки `anakronizm` и `teleolojik okuma`?",
+      "options": [
+        "«On altıncı yüzyıl lonca ustaları, yirmi birinci yüzyılın serbest piyasa anayasasını kurmak amacıyla bilinçli bir ekonomik yol haritası izlemiştir.»",
+        "«On sekizinci yüzyıl şeriyye sicilleri, taşra kentlerindeki zanaatkârların vergi itirazlarını kendi dönemlerinin hukuki diliyle yansıtmaktadır.»",
+        "«Uzun erimli tarih perspektifi, siyasi iktidar değişikliklerine rağmen kent yaşamındaki kültürel tortunun nasıl sürdüğünü inceler.»",
+        "«Farklı kütüphanelerdeki yazma nüshaların karşılaştırılması, önceki basımlarda gözden kaçan önemli bir haşiyeyi gün yüzüne çıkarmıştır.»"
+      ],
+      "correctIndex": 0,
+      "explanation": "1-jumlada XXI asrning «serbest piyasa anayasası» tushunchasi XVI asrga ko‘chirilgan (`anakronizm`) va XVI asr ustalarining harakati go‘yo oldindan XXI asr natijasini qurish maqsadiga yo‘naltirilgandek ko‘rsatilgan (`teleolojik okuma`).",
+      "explanationRu": "В 1-й фразе понятие XXI века перенесено в XVI век (`anakronizm`), а действия ремесленников поданы как сознательное движение к современному итогу (`teleolojik okuma`).",
+      "explanations": [
+        "To‘g‘ri! Ham zamonaviy tushunchani XVI asrga ko‘chirish (`anakronizm`), ham tarixni muqarrar yakuniy maqsadga bog‘lash (`teleolojik okuma`) yaqqol ko‘rinib turibdi.",
+        "Bu jumla hujjatni o‘z davrining huquqiy tilida ko‘rib `tarihselcilik` tamoyiliga to‘liq amal qilgan.",
+        "Bu jumla `uzun erimli tarih` va `kültürel tortu` tushunchalarini metodologik jihatdan to‘g‘ri ifodalagan.",
+        "Bu jumla `nüsha farkı` va `haşiye` asosidagi matn tanqidini xolis bayon etgan."
+      ]
+    }
+  ],
+  "reinforcement": {
+    "id": "q_tr_c2_22_reinf",
+    "skillDomain": "reading",
+    "questionType": "multiple_choice",
+    "difficulty": "medium",
+    "text": "Mustahkamlash: 1) Hujjatning qog‘oz, siyoh, xat va muhr haqiqiyligini tekshirish; 2) hujjat mazmunining xolisligi va ichki izchilligini baholash; 3) rasmiy hujjatlarning tashqi qolipi va formulalarini o‘rganuvchi yordamchi fan — turk tarixshunosligida ketma-ket qaysi uch atama bilan nomlanadi?",
+    "textRu": "Закрепление: какими тремя терминами турецкой историографии последовательно называются 1) проверка материальной подлинности документа, 2) оценка достоверности содержания и 3) вспомогательная дисциплина о формулярах официальных актов?",
+    "options": [
+      "dış tenkit — iç tenkit — diplomatik",
+      "bellek yitimi — karşı bellek — mitoloji üretimi",
+      "çeviri yazı — tıpkıbasım — salname",
+      "kronoloji — epigrafi — sefaretname"
+    ],
+    "correctIndex": 0,
+    "explanation": "1) `dış tenkit` (tashqi tanqid), 2) `iç tenkit` (ichki tanqid), 3) `diplomatik` (rasmiy tarixiy hujjatlarning shakli va formulalarini o‘rganuvchi fan).",
+    "explanationRu": "1) `dış tenkit` (внешняя критика), 2) `iç tenkit` (внутренняя критика), 3) `diplomatik` (дипломатика).",
+    "explanations": [
+      "To‘g‘ri! Har uchala manbashunoslik atamasi aniq tartibda berilgan.",
+      "Bular madaniy xotira va mifologizatsiyaga oid tushunchalar.",
+      "Bular matn nashri turlari va yillik ma’lumotnoma atamalari.",
+      "Bular vaqt hisobi, tosh bitiklar fani va elchi hisobotnomasi atamalari."
+    ]
+  },
+  "falseFriends": [
+    {
+      "turkish": "tahrir defteri",
+      "turkishMeaningUz": "Usmonli davlatining aholi, yer-mulk va soliq manbalarini ro‘yxatga olish daftari; matn tahriri = `redaksiyon / metin tahriri`",
+      "turkishMeaningRu": "османский переписной и налоговый реестр; редактура текста = `redaksiyon`",
+      "uzbekLookalike": "tahrir (tahririyat)",
+      "uzbekMeaning": "o‘zbekchada asosan matnni tahrirlash, tuzatish yoki nashriyot tahririyati",
+      "exampleTr": "On altıncı yüzyıl tahrir defterleri, Anadolu köylerindeki nüfus yoğunluğunu ve tarımsal vergi dağılımını ayrıntıyla gösterir."
+    },
+    {
+      "turkish": "berat",
+      "turkishMeaningUz": "lavozim, maosh, imtiyoz yoki vakolat beruvchi rasmiy podshoh yorlig‘i (diniy kecha = `Berat Kandili`)",
+      "turkishMeaningRu": "султанская жалованная грамота на должность или привилегию (религиозная ночь = `Berat Kandili`)",
+      "uzbekLookalike": "barot (Baroat kechasi)",
+      "uzbekMeaning": "o‘zbekchada kundalik ongda asosan diniy «Baroat kechasi» ma’nosida qo‘llanadi",
+      "exampleTr": "Mütevelli atamasına ilişkin bu mühürlü berat, vakfın yönetim yetkilerini tek tek sıralamaktadır."
+    },
+    {
+      "turkish": "tasnif etmek",
+      "turkishMeaningUz": "arxiv hujjatlarini fond, sana va mavzular bo‘yicha tizimli tartibga solib klassifikatsiya qilmoq; tavsiflamoq = `betimlemek / tasvir etmek`",
+      "turkishMeaningRu": "классифицировать и систематизировать архивные дела по фондам; описывать = `betimlemek / tasvir etmek`",
+      "uzbekLookalike": "tavsif (etmoq)",
+      "uzbekMeaning": "o‘zbekchada «ta’riflab, tasvirlab bermoq» ma’nosidagi `tavsif` bilan tez-tez adashtiriladi",
+      "exampleTr": "Uzmanlar, yeni devralınan koleksiyondaki üç bin belgeyi kronolojik sırayla tasnif ederek araştırmacıların erişimine açtı."
+    }
+  ],
+  "coversAuditGaps": [
+    "C2 unadapted 600+ word historiographical and archival reading comprehension: tarih yazımı, uzun erimli tarih, mikro tarih, sözlü tarih, zihniyet tarihi, süreklilik ve kopuş, anakronizm, teleolojik okuma, and tarihselcilik",
+    "Cultural memory theory and Ottoman-Turkic archival source criticism: dış tenkit / iç tenkit (paleografya, diplomatik, epigrafi), mühimme defteri, şeriyye sicili, tahrir defteri, vakfiye, derkenar, haşiye, nüsha farkı, çeviri yazı, tıpkıbasım, tenkitli neşir, bellek mekânı, karşı bellek, icat edilmiş gelenek, and arşiv sessizliği"
+  ],
+  "culturalNoteUz": "Istanbuldagi Usmonli arxivi (Devlet Arşivleri Başkanlığı) va Sulaymoniya qo‘lyozmalar kutubxonasi nafaqat Turkiya, balki butun Markaziy Osiyo va Yevroosiyo tarixi uchun millionlab `ferman`, `mühimme defteri`, `şeriyye sicili`, `tahrir defteri` va `vakfiye`larni saqlaydi. O‘zbekistonlik tarixchi va sharqshunoslar uchun bu fondlarda ishlashda `çeviri yazı`, `tenkitli neşir`, `dış/iç tenkit` hamda `tahrir defteri` ↔ `berat` atamalarini aniq farqlash xalqaro ilmiy maqola va arxiv ocherklari yozishda hal qiluvchi ustunlik beradi.",
+  "culturalNoteRu": "Стамбульский османский архив (Devlet Arşivleri Başkanlığı) и библиотека рукописей Сулеймание хранят миллионы `ferman`, `mühimme defteri`, `şeriyye sicili`, `tahrir defteri` и `vakfiye`, ценных и для истории Центральной Азии. Уверенное владение терминами `tenkitli neşir`, `dış/iç tenkit`, `derkenar` и точное разграничение архивных понятий открывает доступ к международной историографической работе.",
+  "reviewStatus": "published"
+}
