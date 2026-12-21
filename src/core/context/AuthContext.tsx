@@ -29,6 +29,7 @@ export interface UserProfile {
   email: string;
   avatarUrl?: string;
   role?: AppRole;
+  accountStatus?: 'active' | 'suspended';
 }
 
 interface AuthContextType {
@@ -38,6 +39,8 @@ interface AuthContextType {
   isLoading: boolean;
   isDemoMode: boolean;
   isPasswordRecovery: boolean;
+  suspendedMessage: string | null;
+  clearSuspendedMessage: () => void;
   signIn: (email: string, password: string) => Promise<{ error: Error | null; profile?: UserProfile | null }>;
   signUp: (email: string, password: string, firstName: string, lastName: string) => Promise<{ error: Error | null; requiresEmailConfirmation?: boolean }>;
   signOut: (scope?: 'local' | 'global') => Promise<void>;
@@ -60,8 +63,16 @@ const defaultDemoProfile: UserProfile = {
 };
 
 const DEMO_SESSION_KEY = 'bilimyol_demo_session';
-const profileColumns = 'id, first_name, last_name, display_name, username, email, avatar_url, role';
+const ACCOUNT_SUSPENDED_MESSAGE = 'Hisobingiz vaqtinça töxtatilgan. Ma’muriyat bilan boğlaning.';
+const profileColumns = 'id, first_name, last_name, display_name, username, email, avatar_url, role, account_status';
 const usernamePattern = /^[a-z0-9_]{3,24}$/;
+
+class AccountSuspendedError extends Error {
+  constructor() {
+    super(ACCOUNT_SUSPENDED_MESSAGE);
+    this.name = 'AccountSuspendedError';
+  }
+}
 
 function readDemoProfile(): UserProfile | null {
   try {
@@ -92,6 +103,7 @@ interface ProfileFetchOptions {
     lastName: string;
   };
   throwOnError?: boolean;
+  throwOnSuspended?: boolean;
 }
 
 const AuthContext = createContext<AuthContextType | undefined>(undefined);
@@ -103,6 +115,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   const [isLoading, setIsLoading] = useState<boolean>(true);
   const [isDemoMode, setIsDemoMode] = useState<boolean>(false);
   const [isPasswordRecovery, setIsPasswordRecovery] = useState(false);
+  const [suspendedMessage, setSuspendedMessage] = useState<string | null>(null);
   const profileRequest = useRef(0);
   const authRevision = useRef(0);
   const authAction = useRef(0);
@@ -112,6 +125,10 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   const authOperations = useRef(new Map<number, string>());
   const signingOut = useRef<number | null>(null);
   const recoveryUserId = useRef<string | null>(null);
+
+  const clearSuspendedMessage = useCallback(() => {
+    setSuspendedMessage(null);
+  }, []);
 
   const setRecoveryUser = useCallback((userId: string | null) => {
     recoveryUserId.current = userId;
@@ -167,6 +184,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     setProfile(null);
     setIsDemoMode(false);
     setRecoveryUser(null);
+    setSuspendedMessage(null);
     setIsLoading(true);
     return request;
   };
@@ -231,6 +249,25 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         data = provisioned;
       }
 
+      if (data && data.id === userId && data.account_status !== undefined && data.account_status !== 'active') {
+        setSuspendedMessage(ACCOUNT_SUSPENDED_MESSAGE);
+        activeUserId.current = null;
+        setDemoRuntimeActive(false);
+        storeDemoProfile(null);
+        clearSessionStores();
+        setUser(null);
+        setSession(null);
+        setProfile(null);
+        setIsDemoMode(false);
+        setRecoveryUser(null);
+        try {
+          await supabase.auth.signOut({ scope: 'local' });
+        } catch {
+          // Local session state is already cleared even if remote revocation fails.
+        }
+        throw new AccountSuspendedError();
+      }
+
       if (data && data.id === userId && (APP_ROLES as readonly string[]).includes(data.role)) {
         // Authoritative role from public.profiles
         const userRole = data.role as NonNullable<UserProfile['role']>;
@@ -243,8 +280,10 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
           email: data.email || email,
           avatarUrl: data.avatar_url || '',
           role: userRole,
+          ...(data.account_status === 'active' ? { accountStatus: 'active' as const } : {}),
         };
 
+        setSuspendedMessage(null);
         setProfile(userProfile);
         return userProfile;
       }
@@ -254,6 +293,12 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         ? 'Profil serverda yaratildi, ammo authoritative roli öqilmadi. Qayta urinib köring.'
         : 'Profil serverda topilmadi. Qayta urinib köring.');
     } catch (err) {
+      if (err instanceof AccountSuspendedError) {
+        if (options.throwOnError || options.throwOnSuspended) {
+          throw err;
+        }
+        return null;
+      }
       if (!isCurrent()) return null;
       console.warn('Error resolving authenticated profile from Supabase:', err);
       setProfile(null);
@@ -266,7 +311,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     } finally {
       if (isCurrent()) setIsLoading(false);
     }
-  }, []);
+  }, [clearSessionStores, setRecoveryUser]);
 
   const refreshProfile = useCallback(async (): Promise<UserProfile | null> => {
     if (isDemoMode) return profile;
@@ -455,12 +500,15 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       activeUserId.current = authData.user.id;
       setUser(authData.user);
       setSession(authData.session);
-      const resolved = await fetchProfile(authData.user.id, authData.user.email ?? email);
+      const resolved = await fetchProfile(authData.user.id, authData.user.email ?? email, { throwOnSuspended: true });
       if (request !== authAction.current) return { error: staleActionError() };
       return resolved
         ? { error: null, profile: resolved }
         : { error: new LocalizedError('errors.profileLoad') };
     } catch (err) {
+      if (err instanceof AccountSuspendedError) {
+        return { error: err };
+      }
       return { error: request !== authAction.current ? staleActionError() : err instanceof Error ? err : new LocalizedError('errors.loginFailed') };
     } finally {
       authOperations.current.delete(request);
@@ -532,6 +580,9 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         ? { error: null }
         : { error: new LocalizedError('errors.profileLoad') };
     } catch (err) {
+      if (err instanceof AccountSuspendedError) {
+        return { error: err };
+      }
       return { error: request !== authAction.current ? staleActionError() : err instanceof Error ? err : new LocalizedError('errors.register') };
     } finally {
       authOperations.current.delete(request);
@@ -676,6 +727,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
 
   const setDemoUser = () => {
     clearAuthState();
+    setSuspendedMessage(null);
     setDemoRuntimeActive(true);
     setProfile(defaultDemoProfile);
     setIsDemoMode(true);
@@ -691,6 +743,8 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         isLoading,
         isDemoMode,
         isPasswordRecovery,
+        suspendedMessage,
+        clearSuspendedMessage,
         signIn,
         signUp,
         signOut,
