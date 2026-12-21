@@ -1,9 +1,25 @@
 # BilimYo‘l Turk Tili (`course_turkish_01`) — Production Chiqarish va Xavfsiz Migratsiya Rejasi
 
-**Holat:** Staging (`ncidqtwzykziwcgbeyaw`) to‘liq tasdiqlangan · **Production (`jlqbenwojcgbloamfyis`) HALI O‘ZGARTIRILMAGAN**  
-**Tayyorlangan branch:** `feat/turkish-curriculum-expansion` (bazaviy Production commit: `47692bb`)  
-**Sana:** 2026-12-21  
-**Maqsadli kengayish:** `7` modul / `43` dars / `139` core lug‘at / `18` placement / `1` TYS mock → **`27` modul / `189` dars / `7 579` unikal faol lug‘at / `36` A1–C2 placement / `3` ta 180 daqiqalik TYS mock**.
+**Holat:** **PRODUCTION'GA CHIQARILDI VA TO‘LIQ TASDIQLANDI (2026-12-21)**  
+**Chiqarilgan kod commit SHA:** `ba4b00526c943d495e62d72b5e6d6ab2b66127be` (`ba4b005`, `origin/main` va `feat/turkish-curriculum-expansion` sinxron; `475aed5` + `47692bb` + `052ab64` + `vercel.json` `/lesson-media/*` tuzatishi birlashtirilgan)  
+**Vercel Production deployment:** `dpl_EqRmq7UEqmxQ9P5LFbRHbv8o3o6h` (`Ready` — `https://bilimyol.uz` va `https://www.bilimyol.uz`)  
+**Yakuniy hajm (Production'da faol):** **`27` modul / `189` dars / `7 579` unikal faol lug‘at (`7 440` kengaytma + `139` core) / `36` A1–C2 placement / `3` ta 180 daqiqalik TYS mock**.
+
+---
+
+## 0.1. Production (`https://bilimyol.uz` & `jlqbenwojcgbloamfyis`) Yakuniy Tasdiqlash Dalillari
+
+| Tekshiruv yo‘nalishi | Production tasdiqlangan natija |
+|---|---|
+| **Git muvofiqlashtirish** | `origin/main` (`475aed5`, 5 ta Ziyo parvozi o‘yin commiti) va `feat/turkish-curriculum-expansion` (`052ab64`, bazaviy TYS hardening `47692bb`) konfliktsiz birlashtirildi (`b37482a`), `vercel.json` SPA rewrite `/lesson-media/*` tuzatishi qo‘shildi (`ba4b005`) |
+| **Jonli CDN media auditi (`https://bilimyol.uz`)** | **`2 058 / 2 058` PASSED (`0` xato)**: `1 751 / 1 751` masofaviy MP3 + `271 / 271` core MP3 (`HTTP 200`, `audio/mpeg`, baytma-bayt mos), `22 / 22` PNG (`image/png`), `7 / 7` MP4 (`video/mp4`), `7 / 7` VTT (`text/vtt`), `15 / 15` binary magic-byte tekshiruvi, manfiy 404 tekshiruvi (`__nonexistent_check_2026__.mp3` → `HTTP 404 text/plain`) |
+| **Migration ledger pariteti (Staging ↔ Production)** | Staging (`ncidqtwzykziwcgbeyaw`) va Production (`jlqbenwojcgbloamfyis`) da barcha **`62 / 62`** `20261220100000`..`20261220100200` migratsiya `supabase_migrations.schema_migrations` da bir martadan qayd etilgan (`0` qayta qo‘llash; `10` muzlatilgan `20261219*` migratsiya daxlsiz) |
+| **Production DB inventari (`jlqbenwojcgbloamfyis`)** | `course_turkish_01`: **`27`** faol modul, **`189`** faol dars, **`189`** faol `roadmap_nodes`, **`7 440`** `turkishVocabBank` birligi (`+ 139` core = **`7 579`**), **`36`** placement (`6×6`), **`3`** `tysExam` (`lesson_tr_tys_99`, `lesson_tr_tys_mock_02`, `lesson_tr_tys_mock_03` — har biri `86` qadam), barcha `9` checkpoint/mock prerequisite aniq |
+| **Xavfsizlik va RLS (Production)** | `public.learner_lessons` (`authenticated` roli bilan): `189` ko‘rinuvchi dars, **`0`** `correctIndex`, **`0`** `acceptedAnswers`, **`0`** `mistakeFeedbackByOption`, **`0`** `provenance` sizishi; `rowsecurity = true` (`9/9` jadval); `get_advisors(security)` **`0` yangi ogohlantirish** |
+| **Boshqa fanlar va o‘quvchilar daxlsizligi (Production)** | `course_computer_literacy_01` (`62L/62N`), `course_eng_01` (`6L/4N/17P`), `course_it` (`0L/0N`), `course_logic` (`12L/12N/6P`), `course_math_01` (`79L/79N/42P`), `course_physics_01` (`51L/51N/24P`) hamda `profiles` (`16`), `lesson_progress` (`18`), `answer_attempts` (`112`), `placement_attempts` (`3`) — **100% saqlangan** |
+| **Jonli `https://bilimyol.uz` o‘quvchi interfeysi (Playwright)** | Fanlar katalogida `0 / 189 dars`, Roadmap'da `27 modul · 189 dars` va `27` modul bo‘limi (`0` overflow `1440×900` & `390×844`); **3 ta jonli modul** ochildi va tekshirildi: **A1 (`tr_a1_b · lesson_tr_a1_07`)** (`module_tr_a1_b-DrL1Y3IL.js`, `Qadam 1 / 17`, `audio_tr_a1_07.mp3` `200 audio/mpeg`), **C2 (`tr_c2_b · lesson_tr_c2_05`)** (`module_tr_c2_b-DHx9sUjG.js`, `audio_tr_c2_05.mp3` `200 audio/mpeg`), **TYS Mock #2 (`tr_tys_b · lesson_tr_tys_mock_02`)** (`module_tr_tys_mock_02-CLOwzL2L.js`, `Qadam 1 / 86`, `Rasmiy sertifikat bermaydi`, `audio_tr_tys2_l01.mp3` `200 audio/mpeg`); barchasida `Ekspert tekshiruvi kutilmoqda`, **`0` page/console xato** |
+| **Web va Flutter testlari (`ba4b005`)** | Web: `tsc -b` (`0`), `oxlint` (`0`), `vitest` (**`82/82` fayl · `573/573` test**), `vite build` (`10.93s`); Flutter: `flutter analyze --no-pub` (`No issues found!`), `flutter test --no-pub` (**`+588 ~2: All tests passed!`**) |
+| **Inson ekspertizasi holati** | `189 / 189` `aiQaStatus: "passed"` (`1 106` topilma tuzatildi), **`189 / 189` `humanReviewStatus: "pending"`** (`humanApprovedCount: 0` — inson tasdig‘i sun’iy qo‘yilmagan) |
 
 ---
 
