@@ -65,7 +65,14 @@ function parseWordMatchSubmission(rawAnswer: string): Record<string, string> {
   try {
     const parsed = JSON.parse(rawAnswer) as unknown;
     if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) {
-      return parsed as Record<string, string>;
+      const safe: Record<string, string> = {};
+      for (const [key, value] of Object.entries(parsed as Record<string, unknown>)) {
+        if (key === '__proto__' || key === 'constructor' || key === 'prototype') continue;
+        if (typeof value === 'string') {
+          safe[key] = value;
+        }
+      }
+      return safe;
     }
   } catch { /* fallback empty */ }
   return {};

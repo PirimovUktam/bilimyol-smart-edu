@@ -498,9 +498,9 @@ describe('M3.3 Web CEFR A2 & B1 Curriculum Suite', () => {
     const a2MatchQ = SEED_LESSONS['lesson_eng_a2_m2_shopping'].steps.find(
       (s) => s.interactiveQuestion?.id === 'q_eng_a2_m2_word_match',
     )!.interactiveQuestion!;
-    const a2RightPairs = Object.fromEntries(a2MatchQ.matchPairs!.map((p) => [p.id, p.id]));
+    const a2RightPairs = Object.fromEntries(a2MatchQ.matchPairs!.map((p) => [p.id, p.right]));
     const a2WrongPairs = Object.fromEntries(
-      a2MatchQ.matchPairs!.map((p, idx, arr) => [p.id, arr[(idx + 1) % arr.length].id]),
+      a2MatchQ.matchPairs!.map((p, idx, arr) => [p.id, arr[(idx + 1) % arr.length].right]),
     );
     expect(
       (

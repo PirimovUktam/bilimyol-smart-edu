@@ -936,7 +936,7 @@ describe('M5.1 English Placement, Adaptive/SRS, Deferred B2-C2 & Yolchi AI', () 
     await supabaseLearnerRepository.resetAll();
     await useRoadmapStore.getState().loadRoadmap('course_eng_01');
     const validPairsJson = JSON.stringify(
-      Object.fromEntries((reinfMatchQ.matchPairs ?? []).map((p) => [p.id, p.id])),
+      Object.fromEntries((reinfMatchQ.matchPairs ?? []).map((p) => [p.id, p.right])),
     );
     const reinfResult = await useRoadmapStore.getState().completeReinforcement(
       'course_eng_01',
